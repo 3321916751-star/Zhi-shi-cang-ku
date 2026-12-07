@@ -1,0 +1,32 @@
+# 证据表 · dada-journal
+# 生成：scripts/build_evidence.py（evidence_id / source_id / source_span / original_quote 不要手改）
+# 手填：field =「<字段组>/<项目>」，claim_scope = 五级之一
+# 空 field 或空 claim_scope 视为未登记，check_evidence.py 报 E。
+schema_version: 1
+kind: evidence-table
+ku_id: publications/dada-journal.md
+ku_type: publication
+doc_id: ch18-avant-garde
+independence_group: book_ch18-avant-garde
+evidence:
+- evidence_id: evd-dada-journal-001
+  field: 基本信息/发行
+  source_id: ch18-avant-garde
+  source_span: L565
+  original_quote: 相比意大利或俄罗斯的未来主义者，苏黎世达达派的图形表达没那么混乱。
+  claim_scope: basic_fact
+  accessed_date: null
+- evidence_id: evd-dada-journal-002
+  field: 创作过程/早期
+  source_id: ch18-avant-garde
+  source_span: L565
+  original_quote: 他们的第一份出版物是《伏尔泰酒馆》，仅发行了一期。
+  claim_scope: basic_fact
+  accessed_date: null
+- evidence_id: evd-dada-journal-003
+  field: 创作过程/后期
+  source_id: ch18-avant-garde
+  source_span: L565
+  original_quote: 杂志最具创新性的贡献是其出版的理查德·胡森贝克、马塞 尔·简科和特里斯坦·扎拉的“同时诗”（poème simultanée）。
+  claim_scope: basic_fact
+  accessed_date: null

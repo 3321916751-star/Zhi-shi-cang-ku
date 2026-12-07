@@ -1,0 +1,950 @@
+generated_by: scripts/adapt_instances.py
+generated_at: 2026-12-03 23:52
+do_not_edit: 脚本生成。原件未修改；这里只是判定，不是改写后的卡。
+contract: 02-instance/instance-schema.yaml
+cards:
+- slug: christian-jurgensen-thomsen
+  path: 04-knowledge\units\persons\christian-jurgensen-thomsen.md
+  type_declared: person
+  type_routed: person
+  routing_proposal: []
+  routing_near_miss: []
+  relations_table: 1
+  relations_mirror: 1
+  sources: 1
+  status_declared: source_backed
+  status_ceiling: source_backed
+  groups: 5/10
+  headings: 5/5
+  counts:
+    E: 0
+    W: 0
+    I: 2
+  findings:
+  - code: FIELD.GROUP_MISSING
+    level: I
+    message: 契约分组未出现：称号与头衔、亲缘、家族归属、教育与师承、作品
+    line: 0
+  - code: REL.PRED_PROPOSED
+    level: I
+    message: 使用待确认谓词（第三步章节校验后再定）：formulates
+    line: 0
+- slug: daniel-wilson
+  path: 04-knowledge\units\persons\daniel-wilson.md
+  type_declared: person
+  type_routed: person
+  routing_proposal: []
+  routing_near_miss: []
+  relations_table: 1
+  relations_mirror: 0
+  sources: 1
+  status_declared: source_backed
+  status_ceiling: source_backed
+  groups: 5/10
+  headings: 5/5
+  counts:
+    E: 0
+    W: 0
+    I: 1
+  findings:
+  - code: FIELD.GROUP_MISSING
+    level: I
+    message: 契约分组未出现：称号与头衔、亲缘、家族归属、教育与师承、作品
+    line: 0
+- slug: louis-leakey
+  path: 04-knowledge\units\persons\louis-leakey.md
+  type_declared: person
+  type_routed: person
+  routing_proposal: []
+  routing_near_miss: []
+  relations_table: 1
+  relations_mirror: 0
+  sources: 1
+  status_declared: source_backed
+  status_ceiling: source_backed
+  groups: 5/10
+  headings: 5/5
+  counts:
+    E: 0
+    W: 0
+    I: 1
+  findings:
+  - code: FIELD.GROUP_MISSING
+    level: I
+    message: 契约分组未出现：称号与头衔、亲缘、家族归属、教育与师承、作品
+    line: 0
+- slug: ajjer-plateau
+  path: 04-knowledge\units\places\ajjer-plateau.md
+  type_declared: place
+  type_routed: place
+  routing_proposal: []
+  routing_near_miss: []
+  relations_table: 1
+  relations_mirror: 1
+  sources: 1
+  status_declared: source_backed
+  status_ceiling: source_backed
+  groups: 6/7
+  headings: 6/6
+  counts:
+    E: 0
+    W: 0
+    I: 2
+  findings:
+  - code: FIELD.GROUP_MISSING
+    level: I
+    message: 契约分组未出现：空间沿革
+    line: 0
+  - code: REL.PRED_PROPOSED
+    level: I
+    message: 使用待确认谓词（第三步章节校验后再定）：bears
+    line: 0
+- slug: arnhem-land
+  path: 04-knowledge\units\places\arnhem-land.md
+  type_declared: place
+  type_routed: place
+  routing_proposal: []
+  routing_near_miss: []
+  relations_table: 1
+  relations_mirror: 1
+  sources: 1
+  status_declared: source_backed
+  status_ceiling: source_backed
+  groups: 6/7
+  headings: 6/6
+  counts:
+    E: 0
+    W: 0
+    I: 2
+  findings:
+  - code: FIELD.GROUP_MISSING
+    level: I
+    message: 契约分组未出现：空间沿革
+    line: 0
+  - code: REL.PRED_PROPOSED
+    level: I
+    message: 使用待确认谓词（第三步章节校验后再定）：bears
+    line: 0
+- slug: auditorium-cave
+  path: 04-knowledge\units\places\auditorium-cave.md
+  type_declared: place
+  type_routed: place
+  routing_proposal: []
+  routing_near_miss: []
+  relations_table: 1
+  relations_mirror: 1
+  sources: 1
+  status_declared: source_backed
+  status_ceiling: source_backed
+  groups: 6/7
+  headings: 6/6
+  counts:
+    E: 0
+    W: 0
+    I: 2
+  findings:
+  - code: FIELD.GROUP_MISSING
+    level: I
+    message: 契约分组未出现：空间沿革
+    line: 0
+  - code: REL.PRED_PROPOSED
+    level: I
+    message: 使用待确认谓词（第三步章节校验后再定）：bears
+    line: 0
+- slug: byblos
+  path: 04-knowledge\units\places\byblos.md
+  type_declared: place
+  type_routed: place
+  routing_proposal: []
+  routing_near_miss: []
+  relations_table: 1
+  relations_mirror: 0
+  sources: 1
+  status_declared: source_backed
+  status_ceiling: source_backed
+  groups: 7/7
+  headings: 7/7
+  counts:
+    E: 0
+    W: 0
+    I: 0
+  findings: []
+- slug: erlitou
+  path: 04-knowledge\units\places\erlitou.md
+  type_declared: place
+  type_routed: place
+  routing_proposal: []
+  routing_near_miss: []
+  relations_table: 1
+  relations_mirror: 1
+  sources: 1
+  status_declared: source_backed
+  status_ceiling: source_backed
+  groups: 7/7
+  headings: 7/7
+  counts:
+    E: 0
+    W: 0
+    I: 0
+  findings: []
+- slug: mohenjo-daro
+  path: 04-knowledge\units\places\mohenjo-daro.md
+  type_declared: place
+  type_routed: place
+  routing_proposal: []
+  routing_near_miss: []
+  relations_table: 1
+  relations_mirror: 0
+  sources: 1
+  status_declared: source_backed
+  status_ceiling: source_backed
+  groups: 7/7
+  headings: 7/7
+  counts:
+    E: 0
+    W: 0
+    I: 0
+  findings: []
+- slug: olary
+  path: 04-knowledge\units\places\olary.md
+  type_declared: place
+  type_routed: place
+  routing_proposal: []
+  routing_near_miss: []
+  relations_table: 1
+  relations_mirror: 1
+  sources: 1
+  status_declared: source_backed
+  status_ceiling: source_backed
+  groups: 6/7
+  headings: 6/6
+  counts:
+    E: 0
+    W: 0
+    I: 2
+  findings:
+  - code: FIELD.GROUP_MISSING
+    level: I
+    message: 契约分组未出现：空间沿革
+    line: 0
+  - code: REL.PRED_PROPOSED
+    level: I
+    message: 使用待确认谓词（第三步章节校验后再定）：bears
+    line: 0
+- slug: olduvai-gorge
+  path: 04-knowledge\units\places\olduvai-gorge.md
+  type_declared: place
+  type_routed: place
+  routing_proposal: []
+  routing_near_miss: []
+  relations_table: 1
+  relations_mirror: 1
+  sources: 1
+  status_declared: source_backed
+  status_ceiling: source_backed
+  groups: 6/7
+  headings: 6/6
+  counts:
+    E: 0
+    W: 0
+    I: 2
+  findings:
+  - code: FIELD.GROUP_MISSING
+    level: I
+    message: 契约分组未出现：空间沿革
+    line: 0
+  - code: REL.PRED_PROPOSED
+    level: I
+    message: 使用待确认谓词（第三步章节校验后再定）：namesake_of
+    line: 0
+- slug: saint-acheul
+  path: 04-knowledge\units\places\saint-acheul.md
+  type_declared: place
+  type_routed: place
+  routing_proposal: []
+  routing_near_miss: []
+  relations_table: 1
+  relations_mirror: 1
+  sources: 1
+  status_declared: source_backed
+  status_ceiling: source_backed
+  groups: 7/7
+  headings: 7/7
+  counts:
+    E: 0
+    W: 0
+    I: 1
+  findings:
+  - code: REL.PRED_PROPOSED
+    level: I
+    message: 使用待确认谓词（第三步章节校验后再定）：namesake_of
+    line: 0
+- slug: vallon-pont-d-arc
+  path: 04-knowledge\units\places\vallon-pont-d-arc.md
+  type_declared: place
+  type_routed: place
+  routing_proposal: []
+  routing_near_miss: []
+  relations_table: 1
+  relations_mirror: 1
+  sources: 1
+  status_declared: source_backed
+  status_ceiling: source_backed
+  groups: 6/7
+  headings: 6/6
+  counts:
+    E: 0
+    W: 0
+    I: 2
+  findings:
+  - code: FIELD.GROUP_MISSING
+    level: I
+    message: 契约分组未出现：空间沿革
+    line: 0
+  - code: REL.PRED_PROPOSED
+    level: I
+    message: 使用待确认谓词（第三步章节校验后再定）：bears
+    line: 0
+- slug: acheulean-industry
+  path: 04-knowledge\units\procedures\acheulean-industry.md
+  type_declared: procedure
+  type_routed: procedure
+  routing_proposal: []
+  routing_near_miss: []
+  relations_table: 2
+  relations_mirror: 2
+  sources: 1
+  status_declared: source_backed
+  status_ceiling: source_backed
+  groups: 8/8
+  headings: 8/8
+  counts:
+    E: 0
+    W: 0
+    I: 1
+  findings:
+  - code: REL.PRED_PROPOSED
+    level: I
+    message: 使用待确认谓词（第三步章节校验后再定）：follows、named_after
+    line: 0
+- slug: aurignacian-industry
+  path: 04-knowledge\units\procedures\aurignacian-industry.md
+  type_declared: procedure
+  type_routed: procedure
+  routing_proposal: []
+  routing_near_miss: []
+  relations_table: 1
+  relations_mirror: 1
+  sources: 1
+  status_declared: source_backed
+  status_ceiling: source_backed
+  groups: 5/8
+  headings: 5/5
+  counts:
+    E: 0
+    W: 0
+    I: 2
+  findings:
+  - code: FIELD.GROUP_MISSING
+    level: I
+    message: 契约分组未出现：参与角色、规则与例外、实施案例
+    line: 0
+  - code: REL.PRED_PROPOSED
+    level: I
+    message: 使用待确认谓词（第三步章节校验后再定）：follows
+    line: 0
+- slug: bronze-casting
+  path: 04-knowledge\units\procedures\bronze-casting.md
+  type_declared: procedure
+  type_routed: procedure
+  routing_proposal: []
+  routing_near_miss: []
+  relations_table: 1
+  relations_mirror: 0
+  sources: 1
+  status_declared: source_backed
+  status_ceiling: source_backed
+  groups: 8/8
+  headings: 8/8
+  counts:
+    E: 0
+    W: 0
+    I: 0
+  findings: []
+- slug: glassmaking
+  path: 04-knowledge\units\procedures\glassmaking.md
+  type_declared: procedure
+  type_routed: procedure
+  routing_proposal: []
+  routing_near_miss: []
+  relations_table: 1
+  relations_mirror: 0
+  sources: 1
+  status_declared: source_backed
+  status_ceiling: source_backed
+  groups: 8/8
+  headings: 8/8
+  counts:
+    E: 0
+    W: 0
+    I: 0
+  findings: []
+- slug: ironworking
+  path: 04-knowledge\units\procedures\ironworking.md
+  type_declared: procedure
+  type_routed: procedure
+  routing_proposal: []
+  routing_near_miss: []
+  relations_table: 1
+  relations_mirror: 0
+  sources: 1
+  status_declared: source_backed
+  status_ceiling: source_backed
+  groups: 8/8
+  headings: 8/8
+  counts:
+    E: 0
+    W: 0
+    I: 0
+  findings: []
+- slug: levallois-technique
+  path: 04-knowledge\units\procedures\levallois-technique.md
+  type_declared: procedure
+  type_routed: procedure
+  routing_proposal: []
+  routing_near_miss: []
+  relations_table: 2
+  relations_mirror: 2
+  sources: 1
+  status_declared: source_backed
+  status_ceiling: source_backed
+  groups: 6/8
+  headings: 6/6
+  counts:
+    E: 0
+    W: 0
+    I: 2
+  findings:
+  - code: FIELD.GROUP_MISSING
+    level: I
+    message: 契约分组未出现：参与角色、实施案例
+    line: 0
+  - code: REL.PRED_PROPOSED
+    level: I
+    message: 使用待确认谓词（第三步章节校验后再定）：evolved_from、precedes
+    line: 0
+- slug: oldowan-industry
+  path: 04-knowledge\units\procedures\oldowan-industry.md
+  type_declared: procedure
+  type_routed: procedure
+  routing_proposal: []
+  routing_near_miss: []
+  relations_table: 1
+  relations_mirror: 1
+  sources: 1
+  status_declared: source_backed
+  status_ceiling: source_backed
+  groups: 6/8
+  headings: 6/6
+  counts:
+    E: 0
+    W: 0
+    I: 2
+  findings:
+  - code: FIELD.GROUP_MISSING
+    level: I
+    message: 契约分组未出现：规则与例外、历史变化
+    line: 0
+  - code: REL.PRED_PROPOSED
+    level: I
+    message: 使用待确认谓词（第三步章节校验后再定）：named_after
+    line: 0
+- slug: phoenician-shipbuilding
+  path: 04-knowledge\units\procedures\phoenician-shipbuilding.md
+  type_declared: procedure
+  type_routed: procedure
+  routing_proposal: []
+  routing_near_miss: []
+  relations_table: 1
+  relations_mirror: 0
+  sources: 1
+  status_declared: source_backed
+  status_ceiling: source_backed
+  groups: 8/8
+  headings: 8/8
+  counts:
+    E: 0
+    W: 0
+    I: 0
+  findings: []
+- slug: kaogongji
+  path: 04-knowledge\units\publications\kaogongji.md
+  type_declared: publication
+  type_routed: publication
+  routing_proposal: []
+  routing_near_miss: []
+  relations_table: 1
+  relations_mirror: 0
+  sources: 1
+  status_declared: source_backed
+  status_ceiling: source_backed
+  groups: ''
+  headings: ''
+  counts:
+    E: 0
+    W: 0
+    I: 0
+  findings: []
+- slug: chinese-script
+  path: 04-knowledge\units\terms\chinese-script.md
+  type_declared: term
+  type_routed: term
+  routing_proposal: []
+  routing_near_miss: []
+  relations_table: 1
+  relations_mirror: 0
+  sources: 1
+  status_declared: source_backed
+  status_ceiling: source_backed
+  groups: 7/7
+  headings: 7/7
+  counts:
+    E: 0
+    W: 0
+    I: 0
+  findings: []
+- slug: city-state
+  path: 04-knowledge\units\terms\city-state.md
+  type_declared: term
+  type_routed: term
+  routing_proposal: []
+  routing_near_miss: []
+  relations_table: 1
+  relations_mirror: 0
+  sources: 1
+  status_declared: source_backed
+  status_ceiling: source_backed
+  groups: 7/7
+  headings: 7/7
+  counts:
+    E: 0
+    W: 0
+    I: 0
+  findings: []
+- slug: composite-tool
+  path: 04-knowledge\units\terms\composite-tool.md
+  type_declared: term
+  type_routed: term
+  routing_proposal: []
+  routing_near_miss: []
+  relations_table: 1
+  relations_mirror: 1
+  sources: 1
+  status_declared: source_backed
+  status_ceiling: source_backed
+  groups: 6/7
+  headings: 6/6
+  counts:
+    E: 0
+    W: 0
+    I: 2
+  findings:
+  - code: FIELD.GROUP_MISSING
+    level: I
+    message: 契约分组未出现：基本信息
+    line: 0
+  - code: REL.PRED_PROPOSED
+    level: I
+    message: 使用待确认谓词（第三步章节校验后再定）：has_instance
+    line: 0
+- slug: cuneiform
+  path: 04-knowledge\units\terms\cuneiform.md
+  type_declared: term
+  type_routed: term
+  routing_proposal: []
+  routing_near_miss: []
+  relations_table: 1
+  relations_mirror: 0
+  sources: 1
+  status_declared: source_backed
+  status_ceiling: source_backed
+  groups: 7/7
+  headings: 7/7
+  counts:
+    E: 0
+    W: 0
+    I: 0
+  findings: []
+- slug: oracle-bone-script
+  path: 04-knowledge\units\terms\oracle-bone-script.md
+  type_declared: term
+  type_routed: term
+  routing_proposal: []
+  routing_near_miss: []
+  relations_table: 1
+  relations_mirror: 0
+  sources: 1
+  status_declared: source_backed
+  status_ceiling: source_backed
+  groups: 7/7
+  headings: 7/7
+  counts:
+    E: 0
+    W: 0
+    I: 0
+  findings: []
+- slug: papyrus
+  path: 04-knowledge\units\terms\papyrus.md
+  type_declared: term
+  type_routed: term
+  routing_proposal: []
+  routing_near_miss: []
+  relations_table: 1
+  relations_mirror: 0
+  sources: 1
+  status_declared: source_backed
+  status_ceiling: source_backed
+  groups: 7/7
+  headings: 7/7
+  counts:
+    E: 0
+    W: 0
+    I: 0
+  findings: []
+- slug: phoenician-alphabet
+  path: 04-knowledge\units\terms\phoenician-alphabet.md
+  type_declared: term
+  type_routed: term
+  routing_proposal: []
+  routing_near_miss: []
+  relations_table: 1
+  relations_mirror: 0
+  sources: 1
+  status_declared: source_backed
+  status_ceiling: source_backed
+  groups: 7/7
+  headings: 7/7
+  counts:
+    E: 0
+    W: 0
+    I: 0
+  findings: []
+- slug: rock-art
+  path: 04-knowledge\units\terms\rock-art.md
+  type_declared: term
+  type_routed: term
+  routing_proposal: []
+  routing_near_miss: []
+  relations_table: 5
+  relations_mirror: 5
+  sources: 1
+  status_declared: source_backed
+  status_ceiling: source_backed
+  groups: 6/7
+  headings: 6/6
+  counts:
+    E: 0
+    W: 0
+    I: 2
+  findings:
+  - code: FIELD.GROUP_MISSING
+    level: I
+    message: 契约分组未出现：来源实例
+    line: 0
+  - code: REL.PRED_PROPOSED
+    level: I
+    message: 使用待确认谓词（第三步章节校验后再定）：attested_at
+    line: 0
+- slug: three-age-system
+  path: 04-knowledge\units\terms\three-age-system.md
+  type_declared: term
+  type_routed: term
+  routing_proposal: []
+  routing_near_miss: []
+  relations_table: 1
+  relations_mirror: 1
+  sources: 1
+  status_declared: source_backed
+  status_ceiling: source_backed
+  groups: 6/7
+  headings: 6/6
+  counts:
+    E: 0
+    W: 0
+    I: 2
+  findings:
+  - code: FIELD.GROUP_MISSING
+    level: I
+    message: 契约分组未出现：来源实例
+    line: 0
+  - code: REL.PRED_PROPOSED
+    level: I
+    message: 使用待确认谓词（第三步章节校验后再定）：formulated_by
+    line: 0
+- slug: acheulean-handaxe
+  path: 04-knowledge\units\works\acheulean-handaxe.md
+  type_declared: work
+  type_routed: work
+  routing_proposal: []
+  routing_near_miss: []
+  relations_table: 1
+  relations_mirror: 1
+  sources: 1
+  status_declared: source_backed
+  status_ceiling: source_backed
+  groups: 6/10
+  headings: 6/6
+  counts:
+    E: 0
+    W: 0
+    I: 2
+  findings:
+  - code: FIELD.GROUP_MISSING
+    level: I
+    message: 契约分组未出现：尺寸、委托与赞助、所有权与流传、保管与存放
+    line: 0
+  - code: REL.PRED_PROPOSED
+    level: I
+    message: 使用待确认谓词（第三步章节校验后再定）：belongs_to
+    line: 0
+- slug: bronze-ding
+  path: 04-knowledge\units\works\bronze-ding.md
+  type_declared: work
+  type_routed: work
+  routing_proposal: []
+  routing_near_miss: []
+  relations_table: 1
+  relations_mirror: 0
+  sources: 1
+  status_declared: source_backed
+  status_ceiling: source_backed
+  groups: 10/10
+  headings: 10/10
+  counts:
+    E: 0
+    W: 0
+    I: 0
+  findings: []
+- slug: cylinder-seal
+  path: 04-knowledge\units\works\cylinder-seal.md
+  type_declared: work
+  type_routed: work
+  routing_proposal: []
+  routing_near_miss: []
+  relations_table: 1
+  relations_mirror: 0
+  sources: 1
+  status_declared: source_backed
+  status_ceiling: source_backed
+  groups: 10/10
+  headings: 10/10
+  counts:
+    E: 0
+    W: 0
+    I: 0
+  findings: []
+- slug: folding-stool
+  path: 04-knowledge\units\works\folding-stool.md
+  type_declared: work
+  type_routed: work
+  routing_proposal: []
+  routing_near_miss: []
+  relations_table: 1
+  relations_mirror: 0
+  sources: 1
+  status_declared: source_backed
+  status_ceiling: source_backed
+  groups: 10/10
+  headings: 10/10
+  counts:
+    E: 0
+    W: 0
+    I: 0
+  findings: []
+- slug: gui-vessel
+  path: 04-knowledge\units\works\gui-vessel.md
+  type_declared: work
+  type_routed: work
+  routing_proposal: []
+  routing_near_miss: []
+  relations_table: 1
+  relations_mirror: 0
+  sources: 1
+  status_declared: source_backed
+  status_ceiling: source_backed
+  groups: 10/10
+  headings: 10/10
+  counts:
+    E: 0
+    W: 0
+    I: 0
+  findings: []
+- slug: holmgaard-bow
+  path: 04-knowledge\units\works\holmgaard-bow.md
+  type_declared: work
+  type_routed: work
+  routing_proposal: []
+  routing_near_miss: []
+  relations_table: 1
+  relations_mirror: 1
+  sources: 1
+  status_declared: source_backed
+  status_ceiling: source_backed
+  groups: 5/10
+  headings: 5/5
+  counts:
+    E: 0
+    W: 0
+    I: 2
+  findings:
+  - code: FIELD.GROUP_MISSING
+    level: I
+    message: 契约分组未出现：尺寸、创作者、委托与赞助、所有权与流传、保管与存放
+    line: 0
+  - code: REL.PRED_PROPOSED
+    level: I
+    message: 使用待确认谓词（第三步章节校验后再定）：instance_of
+    line: 0
+- slug: jomon-pottery
+  path: 04-knowledge\units\works\jomon-pottery.md
+  type_declared: work
+  type_routed: work
+  routing_proposal: []
+  routing_near_miss: []
+  relations_table: 0
+  relations_mirror: 0
+  sources: 1
+  status_declared: source_backed
+  status_ceiling: source_backed
+  groups: 5/10
+  headings: 5/5
+  counts:
+    E: 0
+    W: 0
+    I: 2
+  findings:
+  - code: FIELD.GROUP_MISSING
+    level: I
+    message: 契约分组未出现：尺寸、创作者、委托与赞助、所有权与流传、保管与存放
+    line: 0
+  - code: REL.NONE
+    level: I
+    message: 全卡没有任何关系——孤立卡无法进入知识发现层
+    line: 0
+- slug: langdale-polished-axe
+  path: 04-knowledge\units\works\langdale-polished-axe.md
+  type_declared: work
+  type_routed: work
+  routing_proposal: []
+  routing_near_miss: []
+  relations_table: 0
+  relations_mirror: 0
+  sources: 1
+  status_declared: source_backed
+  status_ceiling: source_backed
+  groups: 5/10
+  headings: 5/5
+  counts:
+    E: 0
+    W: 0
+    I: 2
+  findings:
+  - code: FIELD.GROUP_MISSING
+    level: I
+    message: 契约分组未出现：尺寸、创作者、委托与赞助、所有权与流传、保管与存放
+    line: 0
+  - code: REL.NONE
+    level: I
+    message: 全卡没有任何关系——孤立卡无法进入知识发现层
+    line: 0
+- slug: lydian-coin
+  path: 04-knowledge\units\works\lydian-coin.md
+  type_declared: work
+  type_routed: work
+  routing_proposal: []
+  routing_near_miss: []
+  relations_table: 1
+  relations_mirror: 1
+  sources: 1
+  status_declared: source_backed
+  status_ceiling: source_backed
+  groups: 10/10
+  headings: 10/10
+  counts:
+    E: 0
+    W: 0
+    I: 0
+  findings: []
+- slug: plough
+  path: 04-knowledge\units\works\plough.md
+  type_declared: work
+  type_routed: work
+  routing_proposal: []
+  routing_near_miss: []
+  relations_table: 1
+  relations_mirror: 0
+  sources: 1
+  status_declared: source_backed
+  status_ceiling: source_backed
+  groups: 10/10
+  headings: 10/10
+  counts:
+    E: 0
+    W: 0
+    I: 0
+  findings: []
+- slug: potters-wheel
+  path: 04-knowledge\units\works\potters-wheel.md
+  type_declared: work
+  type_routed: work
+  routing_proposal: []
+  routing_near_miss: []
+  relations_table: 1
+  relations_mirror: 0
+  sources: 1
+  status_declared: source_backed
+  status_ceiling: source_backed
+  groups: 10/10
+  headings: 10/10
+  counts:
+    E: 0
+    W: 0
+    I: 0
+  findings: []
+- slug: trireme
+  path: 04-knowledge\units\works\trireme.md
+  type_declared: work
+  type_routed: work
+  routing_proposal: []
+  routing_near_miss: []
+  relations_table: 1
+  relations_mirror: 1
+  sources: 1
+  status_declared: source_backed
+  status_ceiling: source_backed
+  groups: 10/10
+  headings: 10/10
+  counts:
+    E: 0
+    W: 0
+    I: 0
+  findings: []
+- slug: tutankhamun-throne
+  path: 04-knowledge\units\works\tutankhamun-throne.md
+  type_declared: work
+  type_routed: work
+  routing_proposal: []
+  routing_near_miss: []
+  relations_table: 1
+  relations_mirror: 0
+  sources: 1
+  status_declared: source_backed
+  status_ceiling: source_backed
+  groups: 10/10
+  headings: 10/10
+  counts:
+    E: 0
+    W: 0
+    I: 0
+  findings: []
+rejected: []

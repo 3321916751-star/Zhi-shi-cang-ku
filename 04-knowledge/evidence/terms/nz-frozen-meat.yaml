@@ -1,0 +1,46 @@
+# 证据表 · nz-frozen-meat
+# 生成：scripts/build_evidence.py（evidence_id / source_id / source_span / original_quote 不要手改）
+# 手填：field =「<字段组>/<项目>」，claim_scope = 五级之一
+# 空 field 或空 claim_scope 视为未登记，check_evidence.py 报 E。
+schema_version: 1
+kind: evidence-table
+ku_id: terms/nz-frozen-meat.md
+ku_type: term
+doc_id: ch14-canada-australia-nz
+independence_group: book_ch14-canada-australia-nz
+evidence:
+- evidence_id: evd-nz-frozen-meat-001
+  field: 题名/中文名
+  source_id: ch14-canada-australia-nz
+  source_span: L338
+  original_quote: 肉类出口取得了重大突破，这就是将冷冻技术用于远洋帆船，使之能够将鲜肉从新西兰运往海外市场，尤其是英国。
+  claim_scope: basic_fact
+  accessed_date: null
+- evidence_id: evd-nz-frozen-meat-002
+  field: 创作过程/先驱
+  source_id: ch14-canada-australia-nz
+  source_span: L338
+  original_quote: 加拿大人威廉·戴维森（William Davidson, 1826—1924年）是这项事业的先驱。
+  claim_scope: basic_fact
+  accessed_date: null
+- evidence_id: evd-nz-frozen-meat-003
+  field: 创作过程/设备
+  source_id: ch14-canada-australia-nz
+  source_span: L338
+  original_quote: 戴维森有一 个名叫托马斯·布赖登（Thomas Brydone, 1837—1904年）的雇员，他们一起把一台贝尔科尔曼压缩式制冷机（这台机器已证明可以运送美国冻牛肉）安装在一艘名为达尼丁的远洋帆船上。
+  claim_scope: basic_fact
+  accessed_date: null
+- evidence_id: evd-nz-frozen-meat-004
+  field: 创作过程/首航
+  source_id: ch14-canada-australia-nz
+  source_span: L338
+  original_quote: 这艘船于1882年首次将来自新西兰的一船冻肉成功运往欧洲。
+  claim_scope: basic_fact
+  accessed_date: null
+- evidence_id: evd-nz-frozen-meat-005
+  field: 创作过程/产业
+  source_id: ch14-canada-australia-nz
+  source_span: L338
+  original_quote: 后来，其他船只也纷纷安装了贝尔科尔曼制冷机，这使新西兰牛肉产业兴旺起来。
+  claim_scope: basic_fact
+  accessed_date: null

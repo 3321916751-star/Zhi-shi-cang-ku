@@ -1,0 +1,39 @@
+# 证据表 · art-deco-style
+# 生成：scripts/build_evidence.py（evidence_id / source_id / source_span / original_quote 不要手改）
+# 手填：field =「<字段组>/<项目>」，claim_scope = 五级之一
+# 空 field 或空 claim_scope 视为未登记，check_evidence.py 报 E。
+schema_version: 1
+kind: evidence-table
+ku_id: terms/art-deco-style.md
+ku_type: term
+doc_id: ch22-france
+independence_group: book_ch22-france
+evidence:
+- evidence_id: evd-art-deco-style-001
+  field: 基本信息/性质
+  source_id: ch22-france
+  source_span: L22
+  original_quote: 这次展览与一种今天被称为“装饰艺术”风格的风格相关，虽然，这个词语直到20世纪60年代才出现。
+  claim_scope: basic_fact
+  accessed_date: null
+- evidence_id: evd-art-deco-style-002
+  field: 创作过程/来源
+  source_id: ch22-france
+  source_span: L22
+  original_quote: 然而，这种风格难以界定，它一方面无疑来自历史主义和新艺术运动的华丽的装饰，另一方面也受到源自风格派和构成主义的极简主义和几何化的影响。
+  claim_scope: basic_fact
+  accessed_date: null
+- evidence_id: evd-art-deco-style-003
+  field: 创作过程/来源
+  source_id: ch22-france
+  source_span: L24
+  original_quote: 它也追捧非洲艺术强烈的形式，东方设计的富丽堂皇也有所体现，还有俄罗斯芭蕾舞的服饰，以及前哥伦布时期的玛雅或阿兹特克建筑的主题。
+  claim_scope: basic_fact
+  accessed_date: null
+- evidence_id: evd-art-deco-style-004
+  field: 创作过程/演变
+  source_id: ch22-france
+  source_span: L24
+  original_quote: 但在20世纪30年代，它逐渐认同了钢铁、混凝土和玻璃等工业材料
+  claim_scope: basic_fact
+  accessed_date: null

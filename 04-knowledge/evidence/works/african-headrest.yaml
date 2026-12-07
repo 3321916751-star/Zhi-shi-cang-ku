@@ -1,0 +1,25 @@
+# 证据表 · african-headrest
+# 生成：scripts/build_evidence.py（evidence_id / source_id / source_span / original_quote 不要手改）
+# 手填：field =「<字段组>/<项目>」，claim_scope = 五级之一
+# 空 field 或空 claim_scope 视为未登记，check_evidence.py 报 E。
+schema_version: 1
+kind: evidence-table
+ku_id: works/african-headrest.md
+ku_type: work
+doc_id: ch07-cultural-encounters
+independence_group: book_ch07-cultural-encounters
+evidence:
+- evidence_id: evd-african-headrest-001
+  field: 创作过程/形制
+  source_id: ch07-cultural-encounters
+  source_span: L39
+  original_quote: 头枕是非洲历史上一件非常流行的家具，它枕面不高，带有一定的弧度以支撑头部。
+  claim_scope: basic_fact
+  accessed_date: null
+- evidence_id: evd-african-headrest-002
+  field: 评价与研究/宗教政治功能
+  source_id: ch07-cultural-encounters
+  source_span: L39
+  original_quote: 头枕的历史最早可以追溯到11世纪，它具有多种功能：一个是宗教或政治功能，使受尊敬的精神领袖或政治首脑的头部免于接触地面；另一个则是其杰出的实用性，用来避免弄乱精致的发型（彩图
+  claim_scope: source_claim
+  accessed_date: null

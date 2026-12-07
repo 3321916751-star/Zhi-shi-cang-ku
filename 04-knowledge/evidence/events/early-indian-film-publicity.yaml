@@ -1,0 +1,40 @@
+# 证据表 · early-indian-film-publicity
+# 生成：scripts/build_evidence.py（evidence_id / source_id / source_span / original_quote 不要手改）
+# 手填：field =「<字段组>/<项目>」，claim_scope = 五级之一
+# 空 field 或空 claim_scope 视为未登记，check_evidence.py 报 E。
+schema_version: 1
+kind: evidence-table
+ku_id: events/early-indian-film-publicity.md
+ku_type: event
+doc_id: ch34-asia-india-burma
+independence_group: book_ch34-asia-india-burma
+evidence:
+- evidence_id: evd-early-indian-film-publicity-001
+  field: 创作过程/广告
+  source_id: ch34-asia-india-burma
+  source_span: L250
+  original_quote: 第一幅电影广告是1896年在《印度时代周刊》上为推广“电影放映机”而刊登的，仅于数月之前法国人卢米埃尔兄弟才在巴黎介绍过它。
+  claim_scope: basic_fact
+  accessed_date: null
+- evidence_id: evd-early-indian-film-publicity-002
+  field: 创作过程/电影
+  source_id: ch34-asia-india-burma
+  source_span: L250
+  original_quote: 17年之后的1913年，D.G.帕克（D.G.Phalke）出品并编导了第一部印度电影《哈里什昌德拉国王》（Raja Harishchandra），其神话的戏剧视觉风格来自拉维·瓦尔马，而帕克对于瓦尔马绘画作品的了解始自其1905年在艺术家绘画工作室工作时的接触。
+  claim_scope: basic_fact
+  accessed_date: null
+- evidence_id: evd-early-indian-film-publicity-003
+  field: 创作过程/公司
+  source_id: ch34-asia-india-burma
+  source_span: L250
+  original_quote: 1917年，帕克创办了印度电影公司，随后，此类公司便如雨后春笋般地出现了，如德林·甘吉林（Dhiren Ganguley）的莲花电影公司（Lotus Film Company）、巴伯拉·佩因特（Baburao Painter）的马哈施特拉邦电影公司（Maharashtra Film Company）、普拉 巴特电影公司（Prabhat Film Company）、孟买之音（Bombay
+    Talkies）以及瓦迪亚有声电影公司（Wadia Movietone）。
+  claim_scope: basic_fact
+  accessed_date: null
+- evidence_id: evd-early-indian-film-publicity-004
+  field: 创作过程/中心
+  source_id: ch34-asia-india-burma
+  source_span: L250
+  original_quote: 由于绝大多数工作室都设在孟买，因此，这里成为了印度电影工业的中心，但是在南印度还有其他的工作室，尤其是马德拉斯也发展成为了坦米尔语电影的制作中心。
+  claim_scope: basic_fact
+  accessed_date: null

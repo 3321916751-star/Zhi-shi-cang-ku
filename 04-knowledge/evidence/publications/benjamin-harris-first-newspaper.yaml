@@ -1,0 +1,39 @@
+# 证据表 · benjamin-harris-first-newspaper
+# 生成：scripts/build_evidence.py（evidence_id / source_id / source_span / original_quote 不要手改）
+# 手填：field =「<字段组>/<项目>」，claim_scope = 五级之一
+# 空 field 或空 claim_scope 视为未登记，check_evidence.py 报 E。
+schema_version: 1
+kind: evidence-table
+ku_id: publications/benjamin-harris-first-newspaper.md
+ku_type: publication
+doc_id: ch07-cultural-encounters
+independence_group: book_ch07-cultural-encounters
+evidence:
+- evidence_id: evd-benjamin-harris-first-newspaper-001
+  field: 基本信息/发行
+  source_id: ch07-cultural-encounters
+  source_span: L285
+  original_quote: 本杰明·哈里斯（Benjamin Harris, 1673—1716年）于1690年发行了殖民地首份报纸《国内外公共事件报》（Publik Occurrences Both Foreign and Domestik）。
+  claim_scope: basic_fact
+  accessed_date: null
+- evidence_id: evd-benjamin-harris-first-newspaper-002
+  field: 创作过程/版式
+  source_id: ch07-cultural-encounters
+  source_span: L285
+  original_quote: 报纸在早先的活页单张格式的基础上扩展到四页，留出最后一张空白页供读者发表意见。
+  claim_scope: basic_fact
+  accessed_date: null
+- evidence_id: evd-benjamin-harris-first-newspaper-003
+  field: 评价与研究/结局
+  source_id: ch07-cultural-encounters
+  source_span: L285
+  original_quote: 因为没有出版许可证，报纸出版了一期之后就遭英国当局查封，哈里斯也被关进了监狱。
+  claim_scope: basic_fact
+  accessed_date: null
+- evidence_id: evd-benjamin-harris-first-newspaper-004
+  field: 评价与研究/背景
+  source_id: ch07-cultural-encounters
+  source_span: L285
+  original_quote: 印刷业快速膨胀的一个重要推力是新闻出版业的兴起，它的出现增进了13块殖民地之间的交流，为政治问题的讨论提供了关键平台。
+  claim_scope: source_claim
+  accessed_date: null

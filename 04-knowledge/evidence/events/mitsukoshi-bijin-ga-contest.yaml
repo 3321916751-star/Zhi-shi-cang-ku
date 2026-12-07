@@ -1,0 +1,39 @@
+# 证据表 · mitsukoshi-bijin-ga-contest
+# 生成：scripts/build_evidence.py（evidence_id / source_id / source_span / original_quote 不要手改）
+# 手填：field =「<字段组>/<项目>」，claim_scope = 五级之一
+# 空 field 或空 claim_scope 视为未登记，check_evidence.py 报 E。
+schema_version: 1
+kind: evidence-table
+ku_id: events/mitsukoshi-bijin-ga-contest.md
+ku_type: event
+doc_id: ch36-asia-japan
+independence_group: book_ch36-asia-japan
+evidence:
+- evidence_id: evd-mitsukoshi-bijin-ga-contest-001
+  field: 创作过程/比赛
+  source_id: ch36-asia-japan
+  source_span: L257
+  original_quote: 感受到美人画的广告效应后，三越百货公司便在1911年举办了美人画海报比赛。
+  claim_scope: basic_fact
+  accessed_date: null
+- evidence_id: evd-mitsukoshi-bijin-ga-contest-002
+  field: 创作过程/桥口五叶
+  source_id: ch36-asia-japan
+  source_span: L257
+  original_quote: 该比赛有300多个人参赛，获胜者是桥口五叶（1880—1921），他曾就读于东京美术学院的日本画和西洋画专业，而后成为一名书籍设计师和插画家。
+  claim_scope: basic_fact
+  accessed_date: null
+- evidence_id: evd-mitsukoshi-bijin-ga-contest-003
+  field: 创作过程/浮世绘
+  source_id: ch36-asia-japan
+  source_span: L257
+  original_quote: 此外，他对浮世绘传统艺术尤为感兴趣，而浮世绘艺术需要运用多种颜色在版画上多层印刷。
+  claim_scope: basic_fact
+  accessed_date: null
+- evidence_id: evd-mitsukoshi-bijin-ga-contest-004
+  field: 创作过程/作品
+  source_id: ch36-asia-japan
+  source_span: L257
+  original_quote: 他在三越海报比赛中所创造的画作 采用了彩色平版印刷的方式，需要经过35道独立的工序才能创造出如此丰富多彩的色样（彩图79）。
+  claim_scope: basic_fact
+  accessed_date: null

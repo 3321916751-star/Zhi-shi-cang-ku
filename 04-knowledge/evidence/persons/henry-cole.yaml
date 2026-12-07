@@ -1,0 +1,39 @@
+# 证据表 · henry-cole
+# 生成：scripts/build_evidence.py（evidence_id / source_id / source_span / original_quote 不要手改）
+# 手填：field =「<字段组>/<项目>」，claim_scope = 五级之一
+# 空 field 或空 claim_scope 视为未登记，check_evidence.py 报 E。
+schema_version: 1
+kind: evidence-table
+ku_id: persons/henry-cole.md
+ku_type: person
+doc_id: ch09-exhibitions-britain
+independence_group: book_ch09-exhibitions-britain
+evidence:
+- evidence_id: evd-henry-cole-001
+  field: 基本信息/身份
+  source_id: ch09-exhibitions-britain
+  source_span: L27
+  original_quote: 英国公务员亨利·科尔（1808—1882年）曾就职于档案局，并在此开始他的行政生涯，因而对于改组计划方面很在行，他被委任重启开办设计学校的计划。
+  claim_scope: basic_fact
+  accessed_date: null
+- evidence_id: evd-henry-cole-002
+  field: 评价与研究/角色
+  source_id: ch09-exhibitions-britain
+  source_span: L27
+  original_quote: 科尔在设计史上所扮演的角色是改革者，他希望保持现有体系并做出进一步的改善。
+  claim_scope: interpretive_claim
+  accessed_date: null
+- evidence_id: evd-henry-cole-003
+  field: 创作过程/展览倡议
+  source_id: ch09-exhibitions-britain
+  source_span: L69
+  original_quote: 作为一种引发关于设计理念和设计质量新讨论的方式，他在1849年创办了一份设计杂志《设计与制造学报》（Journal of Design and Manufactures）。
+  claim_scope: basic_fact
+  accessed_date: null
+- evidence_id: evd-henry-cole-004
+  field: 创作过程/博物馆
+  source_id: ch09-exhibitions-britain
+  source_span: L95
+  original_quote: 在那里，科尔建成了产品博物馆，1857年改称为南肯辛顿博物馆（译者注：后改称“维多利亚和阿尔伯特博物馆”）。
+  claim_scope: basic_fact
+  accessed_date: null

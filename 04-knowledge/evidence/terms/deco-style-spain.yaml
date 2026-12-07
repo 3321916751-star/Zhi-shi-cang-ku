@@ -1,0 +1,32 @@
+# 证据表 · deco-style-spain
+# 生成：scripts/build_evidence.py（evidence_id / source_id / source_span / original_quote 不要手改）
+# 手填：field =「<字段组>/<项目>」，claim_scope = 五级之一
+# 空 field 或空 claim_scope 视为未登记，check_evidence.py 报 E。
+schema_version: 1
+kind: evidence-table
+ku_id: terms/deco-style-spain.md
+ku_type: term
+doc_id: ch24-western-southern-europe
+independence_group: book_ch24-western-southern-europe
+evidence:
+- evidence_id: evd-deco-style-spain-001
+  field: 基本信息/时期
+  source_id: ch24-western-southern-europe
+  source_span: L750
+  original_quote: 20世纪30年代，时尚的法国风格插画被更加具有流线型及程式化的装饰风格（Deco style）取代。
+  claim_scope: basic_fact
+  accessed_date: null
+- evidence_id: evd-deco-style-spain-002
+  field: 创作过程/特征
+  source_id: ch24-western-southern-europe
+  source_span: L750
+  original_quote: 装饰风格有以下特征：更突出的容量、不同寻常的角度和富有表现力的字体。
+  claim_scope: basic_fact
+  accessed_date: null
+- evidence_id: evd-deco-style-spain-003
+  field: 创作过程/来源
+  source_id: ch24-western-southern-europe
+  source_span: L750
+  original_quote: 也有人认为虽然装饰美学是从法国传播开来，但法国并非唯一的来源地。
+  claim_scope: basic_fact
+  accessed_date: null

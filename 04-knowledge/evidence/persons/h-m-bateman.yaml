@@ -1,0 +1,18 @@
+# 证据表 · h-m-bateman
+# 生成：scripts/build_evidence.py（evidence_id / source_id / source_span / original_quote 不要手改）
+# 手填：field =「<字段组>/<项目>」，claim_scope = 五级之一
+# 空 field 或空 claim_scope 视为未登记，check_evidence.py 报 E。
+schema_version: 1
+kind: evidence-table
+ku_id: persons/h-m-bateman.md
+ku_type: person
+doc_id: ch23-britain
+independence_group: book_ch23-britain
+evidence:
+- evidence_id: evd-h-m-bateman-001
+  field: 创作过程/作用
+  source_id: ch23-britain
+  source_span: L229
+  original_quote: 壳牌公司主要雇用了艺术家乔治·德诺姆·阿默（George Denholm Armour, 1864—1949），这名艺术家在画英国运动员方面很有名，还有漫画师H. M. 贝特曼（1887—1970），这名漫画师是将壳牌产品与上层中产阶级联接在一起的人。
+  claim_scope: basic_fact
+  accessed_date: null

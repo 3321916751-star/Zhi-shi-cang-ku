@@ -1,0 +1,32 @@
+# 证据表 · persia-oil-economy
+# 生成：scripts/build_evidence.py（evidence_id / source_id / source_span / original_quote 不要手改）
+# 手填：field =「<字段组>/<项目>」，claim_scope = 五级之一
+# 空 field 或空 claim_scope 视为未登记，check_evidence.py 报 E。
+schema_version: 1
+kind: evidence-table
+ku_id: events/persia-oil-economy.md
+ku_type: event
+doc_id: ch32-middle-east
+independence_group: book_ch32-middle-east
+evidence:
+- evidence_id: evd-persia-oil-economy-001
+  field: 创作过程/部门
+  source_id: ch32-middle-east
+  source_span: L965
+  original_quote: 艾哈迈德国王（Ahmad Shah）在1900年创建了商务和公共事业部，他并不懂得如何发展生产力经济，仍将向外国人低价出卖商品作为主要收入来源。
+  claim_scope: basic_fact
+  accessed_date: null
+- evidence_id: evd-persia-oil-economy-002
+  field: 创作过程/发现
+  source_id: ch32-middle-east
+  source_span: L965
+  original_quote: 1908年和1913年，人们在这里发现了石油，随着石油公司的成立，波斯成为该地区第一个商业化产油国家。
+  claim_scope: basic_fact
+  accessed_date: null
+- evidence_id: evd-persia-oil-economy-003
+  field: 创作过程/炼油
+  source_id: ch32-middle-east
+  source_span: L965
+  original_quote: 该公司建成了世界上最大的炼油基地，在这个小型贸易和农业经济占主导地位的国家，这是唯一拥有的先进的工业发展。
+  claim_scope: basic_fact
+  accessed_date: null

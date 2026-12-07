@@ -1,0 +1,46 @@
+# 证据表 · electrolux
+# 生成：scripts/build_evidence.py（evidence_id / source_id / source_span / original_quote 不要手改）
+# 手填：field =「<字段组>/<项目>」，claim_scope = 五级之一
+# 空 field 或空 claim_scope 视为未登记，check_evidence.py 报 E。
+schema_version: 1
+kind: evidence-table
+ku_id: institutions/electrolux.md
+ku_type: institution
+doc_id: ch26-scandinavia
+independence_group: book_ch26-scandinavia
+evidence:
+- evidence_id: evd-electrolux-001
+  field: 基本信息/性质
+  source_id: ch26-scandinavia
+  source_span: L83
+  original_quote: 勒克斯吸尘器（Lux vacuum）公司和另一家斯德哥尔摩公司在1919年共同创立了伊莱克斯（Elektrolux），并于1921年推出了V型真空吸尘器。
+  claim_scope: basic_fact
+  accessed_date: null
+- evidence_id: evd-electrolux-002
+  field: 创作过程/吸尘器
+  source_id: ch26-scandinavia
+  source_span: L83
+  original_quote: 阿克塞尔·温纳·格伦（Axel Wenner Gren, 1881—1961）发明了第一个真空吸尘器，模型V借鉴了它的装置原理，采用了滑动圆筒并且带有一个清洁器连接一个延长软管上。
+  claim_scope: basic_fact
+  accessed_date: null
+- evidence_id: evd-electrolux-003
+  field: 创作过程/冰箱
+  source_id: ch26-scandinavia
+  source_span: L85
+  original_quote: 在 1925 年，该公司购买了一台由两个瑞典工程专业学生制作的机器的产权，该机器可以将高温转换为低温，并由此生产出了第一台冰箱伊莱克斯 L1（1931—1937）。
+  claim_scope: basic_fact
+  accessed_date: null
+- evidence_id: evd-electrolux-004
+  field: 创作过程/海外
+  source_id: ch26-scandinavia
+  source_span: L85
+  original_quote: 该公司继续生产大容量冰箱，到 20 世纪 30 年代中期，该公司在大不列颠、法国和美国纷纷建立了工厂，从而生产出越来越多的电器。
+  claim_scope: basic_fact
+  accessed_date: null
+- evidence_id: evd-electrolux-005
+  field: 创作过程/设计
+  source_id: ch26-scandinavia
+  source_span: L91
+  original_quote: 莱克斯委任美国工业设计师 Raymond Loewy 进行流线型风格产品的设计，因而产品销量猛增，特别是气缸真空吸尘器、地板打蜡机和程式化的 L3000 冰箱销量很可观。
+  claim_scope: basic_fact
+  accessed_date: null

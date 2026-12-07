@@ -1,0 +1,39 @@
+# 证据表 · latin-america-workshop-industry
+# 生成：scripts/build_evidence.py（evidence_id / source_id / source_span / original_quote 不要手改）
+# 手填：field =「<字段组>/<项目>」，claim_scope = 五级之一
+# 空 field 或空 claim_scope 视为未登记，check_evidence.py 报 E。
+schema_version: 1
+kind: evidence-table
+ku_id: terms/latin-america-workshop-industry.md
+ku_type: term
+doc_id: ch29-latin-america-caribbean
+independence_group: book_ch29-latin-america-caribbean
+evidence:
+- evidence_id: evd-latin-america-workshop-industry-001
+  field: 创作过程/零散
+  source_id: ch29-latin-america-caribbean
+  source_span: L14
+  original_quote: 和欧洲或美国不同，这些发达国家的新机器和设备的发明帮助将小型的手工艺作坊转化成大型的机械化工厂，在拉美，工业化的进程以一种更为零散的方式发生。
+  claim_scope: basic_fact
+  accessed_date: null
+- evidence_id: evd-latin-america-workshop-industry-002
+  field: 创作过程/并进
+  source_id: ch29-latin-america-caribbean
+  source_span: L14
+  original_quote: 正如经济史学家科林·刘易斯（Colin Lewis）所指出的那样，小作坊一直与更为先进的工厂同步发展，这也使整个社会的工业化变得不太可能。
+  claim_scope: basic_fact
+  accessed_date: null
+- evidence_id: evd-latin-america-workshop-industry-003
+  field: 创作过程/修理
+  source_id: ch29-latin-america-caribbean
+  source_span: L14
+  original_quote: 这使这些商店能够制造自己机器，随后也能在国内市场上售卖。
+  claim_scope: basic_fact
+  accessed_date: null
+- evidence_id: evd-latin-america-workshop-industry-004
+  field: 创作过程/融资
+  source_id: ch29-latin-america-caribbean
+  source_span: L16
+  original_quote: 对于小型劳动密集型企业而言，另一个阻碍它们成为更大工厂店的原因，在于银行不愿意为扩张提供资金。
+  claim_scope: basic_fact
+  accessed_date: null

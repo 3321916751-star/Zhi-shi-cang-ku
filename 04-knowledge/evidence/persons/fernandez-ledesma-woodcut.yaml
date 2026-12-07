@@ -1,0 +1,39 @@
+# 证据表 · fernandez-ledesma-woodcut
+# 生成：scripts/build_evidence.py（evidence_id / source_id / source_span / original_quote 不要手改）
+# 手填：field =「<字段组>/<项目>」，claim_scope = 五级之一
+# 空 field 或空 claim_scope 视为未登记，check_evidence.py 报 E。
+schema_version: 1
+kind: evidence-table
+ku_id: persons/fernandez-ledesma-woodcut.md
+ku_type: person
+doc_id: ch29-latin-america-caribbean
+independence_group: book_ch29-latin-america-caribbean
+evidence:
+- evidence_id: evd-fernandez-ledesma-woodcut-001
+  field: 创作过程/参与
+  source_id: ch29-latin-america-caribbean
+  source_span: L386
+  original_quote: 费尔南德斯·莱德斯马也加入了瓦斯康塞洛斯的平民艺术教育项目。
+  claim_scope: basic_fact
+  accessed_date: null
+- evidence_id: evd-fernandez-ledesma-woodcut-002
+  field: 创作过程/木刻
+  source_id: ch29-latin-america-caribbean
+  source_span: L386
+  original_quote: 在这里，他对由法国艺术家让·夏洛（Jean Charlot）引入露天学校的木刻技术产生了兴趣。
+  claim_scope: basic_fact
+  accessed_date: null
+- evidence_id: evd-fernandez-ledesma-woodcut-003
+  field: 创作过程/版面
+  source_id: ch29-latin-america-caribbean
+  source_span: L386
+  original_quote: 虽然可以运用现成的各种字体，但他们在每个故事中都加入了小幅的木刻版画插图和放大的首字母，以保持全书版面上的一致性。
+  claim_scope: basic_fact
+  accessed_date: null
+- evidence_id: evd-fernandez-ledesma-woodcut-004
+  field: 创作过程/装饰
+  source_id: ch29-latin-america-caribbean
+  source_span: L386
+  original_quote: 在每个故事结尾，都会出现一个小小的装饰图形，要么是前西班牙图案，要么是动物的造型。
+  claim_scope: basic_fact
+  accessed_date: null

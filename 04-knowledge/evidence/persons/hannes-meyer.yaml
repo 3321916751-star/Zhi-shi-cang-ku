@@ -1,0 +1,39 @@
+# 证据表 · hannes-meyer
+# 生成：scripts/build_evidence.py（evidence_id / source_id / source_span / original_quote 不要手改）
+# 手填：field =「<字段组>/<项目>」，claim_scope = 五级之一
+# 空 field 或空 claim_scope 视为未登记，check_evidence.py 报 E。
+schema_version: 1
+kind: evidence-table
+ku_id: persons/hannes-meyer.md
+ku_type: person
+doc_id: ch21-weimar-germany
+independence_group: book_ch21-weimar-germany
+evidence:
+- evidence_id: evd-hannes-meyer-001
+  field: 基本信息/身份
+  source_id: ch21-weimar-germany
+  source_span: L343
+  original_quote: 汉斯·迈耶成为新的校长。1927年，格罗皮乌斯聘请这位瑞士建筑师担任第一建筑学院的领导者。
+  claim_scope: basic_fact
+  accessed_date: null
+- evidence_id: evd-hannes-meyer-002
+  field: 创作过程/理念
+  source_id: ch21-weimar-germany
+  source_span: L343
+  original_quote: 实际上，迈耶与格罗皮乌斯并无太大的差异，在政见上，他与格罗皮乌斯一样，都是左倾现代社会主义理念的拥护者，在建筑方面，他更关注如何从社会和经济的角度上去建造合理合用的房屋，而非单纯从设计的角度考量。
+  claim_scope: basic_fact
+  accessed_date: null
+- evidence_id: evd-hannes-meyer-003
+  field: 创作过程/举措
+  source_id: ch21-weimar-germany
+  source_span: L349
+  original_quote: 格罗皮乌斯在任职期间始终希望能够保持包豪斯在政治上的中立态度，然而，迈耶却容许共 产党员进入到学校中来，并与莫斯科保持着紧密的联系。
+  claim_scope: basic_fact
+  accessed_date: null
+- evidence_id: evd-hannes-meyer-004
+  field: 评价与研究/结局
+  source_id: ch21-weimar-germany
+  source_span: L349
+  original_quote: 1930年，这种政治态度使得德绍市政委员会最终决定命他辞去校长一职，他将一部分学生带去了苏联，这支被称作“包豪斯旅”（Bauhaus Brigade）的团队也以饱满的热情参加了“斯大林第一个五年计划”（Stalin's First Five-Year Plan）中一个充满野心的建筑项目。
+  claim_scope: basic_fact
+  accessed_date: null

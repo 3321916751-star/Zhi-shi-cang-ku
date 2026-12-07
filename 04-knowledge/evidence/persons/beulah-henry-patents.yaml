@@ -1,0 +1,39 @@
+# 证据表 · beulah-henry-patents
+# 生成：scripts/build_evidence.py（evidence_id / source_id / source_span / original_quote 不要手改）
+# 手填：field =「<字段组>/<项目>」，claim_scope = 五级之一
+# 空 field 或空 claim_scope 视为未登记，check_evidence.py 报 E。
+schema_version: 1
+kind: evidence-table
+ku_id: persons/beulah-henry-patents.md
+ku_type: person
+doc_id: ch28-united-states
+independence_group: book_ch28-united-states
+evidence:
+- evidence_id: evd-beulah-henry-patents-001
+  field: 基本信息/身份
+  source_id: ch28-united-states
+  source_span: L446
+  original_quote: 一位居住在纽约的白人妇女比乌拉·路易斯·亨利（Beulah Louise Henry，1887—1973）经常被称为“爱迪生女士”。
+  claim_scope: basic_fact
+  accessed_date: null
+- evidence_id: evd-beulah-henry-patents-002
+  field: 创作过程/专利
+  source_id: ch28-united-states
+  source_span: L446
+  original_quote: 亨利一生中获得了多达110项专利。
+  claim_scope: basic_fact
+  accessed_date: null
+- evidence_id: evd-beulah-henry-patents-003
+  field: 创作过程/公司
+  source_id: ch28-united-states
+  source_span: L446
+  original_quote: 亨利创办了“亨利雨伞和阳伞公司”销售她的阳伞，还创办了第二家亨利公司，销售其他专利，包括一种带弹簧腿的玩偶，玩偶的海绵中间能放置肥皂，以及一款制造海绵的机器。
+  claim_scope: basic_fact
+  accessed_date: null
+- evidence_id: evd-beulah-henry-patents-004
+  field: 创作过程/复印
+  source_id: ch28-united-states
+  source_span: L446
+  original_quote: 1930年她为一款被称为“原型图”的设备申请了专利，它能生成一份原始打字的文件和4份复制件，而无须使用碳纸。
+  claim_scope: basic_fact
+  accessed_date: null

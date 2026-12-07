@@ -1,0 +1,46 @@
+# 证据表 · european-import-competition
+# 生成：scripts/build_evidence.py（evidence_id / source_id / source_span / original_quote 不要手改）
+# 手填：field =「<字段组>/<项目>」，claim_scope = 五级之一
+# 空 field 或空 claim_scope 视为未登记，check_evidence.py 报 E。
+schema_version: 1
+kind: evidence-table
+ku_id: terms/european-import-competition.md
+ku_type: term
+doc_id: ch33-africa
+independence_group: book_ch33-africa
+evidence:
+- evidence_id: evd-european-import-competition-001
+  field: 创作过程/竞争
+  source_id: ch33-africa
+  source_span: L60
+  original_quote: 20世纪二三十年代，尽管遍及东非和西非各地社区的手工业持续活跃，但来自欧洲进口商品的竞争成为迫使其改变的重要因素。
+  claim_scope: basic_fact
+  accessed_date: null
+- evidence_id: evd-european-import-competition-002
+  field: 创作过程/航运
+  source_id: ch33-africa
+  source_span: L60
+  original_quote: 由于往返于英国与非洲的轮船逐步增多，19世纪60年代时非洲与欧洲的商业交流得到强化。
+  claim_scope: basic_fact
+  accessed_date: null
+- evidence_id: evd-european-import-competition-003
+  field: 创作过程/船型
+  source_id: ch33-africa
+  source_span: L60
+  original_quote: 英国造船业学会制造超浅吃水船只，这种船的船底更接近吃水线，能够在尼日尔河以及类似的水道航行。
+  claim_scope: basic_fact
+  accessed_date: null
+- evidence_id: evd-european-import-competition-004
+  field: 创作过程/特许
+  source_id: ch33-africa
+  source_span: L60
+  original_quote: 19世纪末，英国的贸易公司获得从事西非进出口贸易的政府特许，如皇家尼日尔公司。
+  claim_scope: basic_fact
+  accessed_date: null
+- evidence_id: evd-european-import-competition-005
+  field: 创作过程/垄断
+  source_id: ch33-africa
+  source_span: L60
+  original_quote: 至1930年，非洲联合公司（the United Africa Company）、法国西非公司（the Compagnie Française de l'Afrique Occidentale）和西非贸易公司（the Société Commerciale de l'Ouest Africain）等三大公司垄断了西非与欧洲的贸易。
+  claim_scope: basic_fact
+  accessed_date: null

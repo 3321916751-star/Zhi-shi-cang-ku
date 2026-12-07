@@ -1,0 +1,32 @@
+# 证据表 · zdenka-rossman
+# 生成：scripts/build_evidence.py（evidence_id / source_id / source_span / original_quote 不要手改）
+# 手填：field =「<字段组>/<项目>」，claim_scope = 五级之一
+# 空 field 或空 claim_scope 视为未登记，check_evidence.py 报 E。
+schema_version: 1
+kind: evidence-table
+ku_id: persons/zdenka-rossman.md
+ku_type: person
+doc_id: ch25-central-eastern-europe
+independence_group: book_ch25-central-eastern-europe
+evidence:
+- evidence_id: evd-zdenka-rossman-001
+  field: 基本信息/身份
+  source_id: ch25-central-eastern-europe
+  source_span: L268
+  original_quote: 除了苏特纳尔外，登涅克·罗斯曼也是一位领先的功能主义平面设计师。
+  claim_scope: basic_fact
+  accessed_date: null
+- evidence_id: evd-zdenka-rossman-002
+  field: 创作过程/教学
+  source_id: ch25-central-eastern-europe
+  source_span: L268
+  original_quote: 如前所述，罗斯曼成为 布拉迪斯拉发应用艺术学院、平面设计课程的负责人，他于1931年从德国归来，并引进功能主义课程。
+  claim_scope: basic_fact
+  accessed_date: null
+- evidence_id: evd-zdenka-rossman-003
+  field: 创作过程/著作
+  source_id: ch25-central-eastern-europe
+  source_span: L268
+  original_quote: 在1938年，他出版了一本重要的书，《广告中的文字与图片》（Lettering and Photography in Advertising），代表着功能主义美学。
+  claim_scope: basic_fact
+  accessed_date: null

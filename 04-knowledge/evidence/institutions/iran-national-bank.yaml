@@ -1,0 +1,32 @@
+# 证据表 · iran-national-bank
+# 生成：scripts/build_evidence.py（evidence_id / source_id / source_span / original_quote 不要手改）
+# 手填：field =「<字段组>/<项目>」，claim_scope = 五级之一
+# 空 field 或空 claim_scope 视为未登记，check_evidence.py 报 E。
+schema_version: 1
+kind: evidence-table
+ku_id: institutions/iran-national-bank.md
+ku_type: institution
+doc_id: ch32-middle-east
+independence_group: book_ch32-middle-east
+evidence:
+- evidence_id: evd-iran-national-bank-001
+  field: 创作过程/支持
+  source_id: ch32-middle-east
+  source_span: L975
+  original_quote: 国王极力支持本国的工业化。他和土耳其的阿塔图尔克（Ataturk）想法相同，希望伊朗在经济上自给自足。
+  claim_scope: basic_fact
+  accessed_date: null
+- evidence_id: evd-iran-national-bank-002
+  field: 创作过程/银行
+  source_id: ch32-middle-east
+  source_span: L975
+  original_quote: 1927年，他在德黑兰成立了伊朗国家银行（the Bank Melli, National Bank），目的是推动工业的发展。
+  claim_scope: basic_fact
+  accessed_date: null
+- evidence_id: evd-iran-national-bank-003
+  field: 创作过程/建筑
+  source_id: ch32-middle-east
+  source_span: L975
+  original_quote: 德国的一位建筑师按照强大的阿契美尼德王朝（Achaemenid Empire, 550—330 bce）的风格建造了这一纪念碑式建筑，阿契美尼德王朝的文化造就了波斯帝国前期的辉煌成就。
+  claim_scope: basic_fact
+  accessed_date: null

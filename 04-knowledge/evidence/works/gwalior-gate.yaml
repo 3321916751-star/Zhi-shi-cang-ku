@@ -1,0 +1,32 @@
+# 证据表 · gwalior-gate
+# 生成：scripts/build_evidence.py（evidence_id / source_id / source_span / original_quote 不要手改）
+# 手填：field =「<字段组>/<项目>」，claim_scope = 五级之一
+# 空 field 或空 claim_scope 视为未登记，check_evidence.py 报 E。
+schema_version: 1
+kind: evidence-table
+ku_id: works/gwalior-gate.md
+ku_type: work
+doc_id: ch16-asia-africa-preindustrial
+independence_group: book_ch16-asia-africa-preindustrial
+evidence:
+- evidence_id: evd-gwalior-gate-001
+  field: 题名/中文名
+  source_id: ch16-asia-africa-preindustrial
+  source_span: L96
+  original_quote: 展会的标志是瓜廖尔大门石刻，人们把它从印度装船运到展会，并把它用作展览中宫殿分会场的入口。
+  claim_scope: basic_fact
+  accessed_date: null
+- evidence_id: evd-gwalior-gate-002
+  field: 创作过程/构想
+  source_id: ch16-asia-africa-preindustrial
+  source_span: L96
+  original_quote: 这个大门的想法来自J.B.基思（J.B.Keith，生卒年不详），印度
+  claim_scope: basic_fact
+  accessed_date: null
+- evidence_id: evd-gwalior-gate-003
+  field: 创作过程/语境
+  source_id: ch16-asia-africa-preindustrial
+  source_span: L107
+  original_quote: 会展中的印度展区使用木雕屏风和取材于印度不同地方的建筑材料作为装饰，约翰·洛克伍德·吉卜林召集了一个团队来完成这部分的工作。
+  claim_scope: basic_fact
+  accessed_date: null

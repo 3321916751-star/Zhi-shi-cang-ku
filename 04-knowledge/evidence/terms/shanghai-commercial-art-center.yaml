@@ -1,0 +1,25 @@
+# 证据表 · shanghai-commercial-art-center
+# 生成：scripts/build_evidence.py（evidence_id / source_id / source_span / original_quote 不要手改）
+# 手填：field =「<字段组>/<项目>」，claim_scope = 五级之一
+# 空 field 或空 claim_scope 视为未登记，check_evidence.py 报 E。
+schema_version: 1
+kind: evidence-table
+ku_id: terms/shanghai-commercial-art-center.md
+ku_type: term
+doc_id: ch35-asia-china-siam
+independence_group: book_ch35-asia-china-siam
+evidence:
+- evidence_id: evd-shanghai-commercial-art-center-001
+  field: 创作过程/群体
+  source_id: ch35-asia-china-siam
+  source_span: L134
+  original_quote: 作为领跑中国的商业城市，上海也是全国商业美术的中心，如同纽约、伦敦、巴黎或东京，上海拥有大量的画家、出版商、广告代理商以及艺术学校，他们都对繁荣商业文化起到了推动的作用，在书籍装帧、杂志插图以及包装这类广告图像中总是十分明显地展示出了中国传统与西方现代性的交融，例如，月份牌所采用的西方绘制技法总是用以表现中国早期的视觉传统，在其他商业图像中，装饰艺术是最为主要的一种视觉风格，这不仅表现在绘画技巧中，还表现在了字体设计中。
+  claim_scope: basic_fact
+  accessed_date: null
+- evidence_id: evd-shanghai-commercial-art-center-002
+  field: 创作过程/版画
+  source_id: ch35-asia-china-siam
+  source_span: L134
+  original_quote: 五四运动后兴起的版画协会不仅重拾中国本土的复制技法，同时也受到了德国及苏联革命性图像的影响。
+  claim_scope: basic_fact
+  accessed_date: null

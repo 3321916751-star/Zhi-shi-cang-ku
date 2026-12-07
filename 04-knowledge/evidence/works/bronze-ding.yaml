@@ -1,0 +1,46 @@
+# 证据表 · bronze-ding
+# 生成：scripts/build_evidence.py（evidence_id / source_id / source_span / original_quote 不要手改）
+# 手填：field =「<字段组>/<项目>」，claim_scope = 五级之一
+# 空 field 或空 claim_scope 视为未登记，check_evidence.py 报 E。
+schema_version: 1
+kind: evidence-table
+ku_id: works/bronze-ding.md
+ku_type: work
+doc_id: ch02-early-civilizations
+independence_group: book_ch02-early-civilizations
+evidence:
+- evidence_id: evd-bronze-ding-001
+  field: 评价与研究/用铜背景
+  source_id: ch02-early-civilizations
+  source_span: L230
+  original_quote: 然而，青铜还是被更多地用于制作各种礼器。
+  claim_scope: source_claim
+  accessed_date: null
+- evidence_id: evd-bronze-ding-002
+  field: 基本信息/器型
+  source_id: ch02-early-civilizations
+  source_span: L230
+  original_quote: 一种流行的器型被称作“鼎”，它有几种变体：立鼎，圆腹三足，通常其三足呈三角形态分布；方鼎，方腹四足，鼎口处有两耳（图2.10）。
+  claim_scope: basic_fact
+  accessed_date: null
+- evidence_id: evd-bronze-ding-003
+  field: 评价与研究/功能判断
+  source_id: ch02-early-civilizations
+  source_span: L230
+  original_quote: 鼎具有精心装饰的表面，包括人物肖像、抽象纹饰和兽面，极有可能具备一些礼器功能。
+  claim_scope: source_claim
+  accessed_date: null
+- evidence_id: evd-bronze-ding-004
+  field: 评价与研究/名称问题
+  source_id: ch02-early-civilizations
+  source_span: L230
+  original_quote: 虽然“饕餮”一词可能是用来描述商朝时期的兽面形象，但它也有可能是在较晚年代才被设计出来的。
+  claim_scope: interpretive_claim
+  accessed_date: null
+- evidence_id: evd-bronze-ding-005
+  field: 基本信息/年代
+  source_id: ch02-early-civilizations
+  source_span: L238
+  original_quote: 图 2.10：青铜方鼎，商朝，公元前 16 世纪。
+  claim_scope: basic_fact
+  accessed_date: null

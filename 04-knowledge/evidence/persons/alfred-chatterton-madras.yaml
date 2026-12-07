@@ -1,0 +1,32 @@
+# 证据表 · alfred-chatterton-madras
+# 生成：scripts/build_evidence.py（evidence_id / source_id / source_span / original_quote 不要手改）
+# 手填：field =「<字段组>/<项目>」，claim_scope = 五级之一
+# 空 field 或空 claim_scope 视为未登记，check_evidence.py 报 E。
+schema_version: 1
+kind: evidence-table
+ku_id: persons/alfred-chatterton-madras.md
+ku_type: person
+doc_id: ch34-asia-india-burma
+independence_group: book_ch34-asia-india-burma
+evidence:
+- evidence_id: evd-alfred-chatterton-madras-001
+  field: 创作过程/到来
+  source_id: ch34-asia-india-burma
+  source_span: L129
+  original_quote: 年轻的英国工程师阿尔弗雷德·查特顿（Alfred Chatterton, 1866—1958）在1888年来到印度，任教于马德拉斯大学的工程学院。
+  claim_scope: basic_fact
+  accessed_date: null
+- evidence_id: evd-alfred-chatterton-madras-002
+  field: 创作过程/推动
+  source_id: ch34-asia-india-burma
+  source_span: L129
+  original_quote: 他是英国殖民者中少见的印度工业化推动者，他将这一理念也推广到了中小型企业中。
+  claim_scope: basic_fact
+  accessed_date: null
+- evidence_id: evd-alfred-chatterton-madras-003
+  field: 创作过程/任职
+  source_id: ch34-asia-india-burma
+  source_span: L129
+  original_quote: 在马德拉斯省政府与1906年成立了一个至臻成熟的工业部之后，查特顿担任了工业与技术调查部的主管。
+  claim_scope: basic_fact
+  accessed_date: null

@@ -1,0 +1,39 @@
+# 证据表 · harper-and-brothers
+# 生成：scripts/build_evidence.py（evidence_id / source_id / source_span / original_quote 不要手改）
+# 手填：field =「<字段组>/<项目>」，claim_scope = 五级之一
+# 空 field 或空 claim_scope 视为未登记，check_evidence.py 报 E。
+schema_version: 1
+kind: evidence-table
+ku_id: institutions/harper-and-brothers.md
+ku_type: institution
+doc_id: ch13-united-states
+independence_group: book_ch13-united-states
+evidence:
+- evidence_id: evd-harper-and-brothers-001
+  field: 题名/中文名
+  source_id: ch13-united-states
+  source_span: L565
+  original_quote: 哈珀兄弟公司（Harper & Brothers）是在1833年以书籍出版起家的，但80年代转而成为出版集团，旗下拥有一大批杂志。
+  claim_scope: basic_fact
+  accessed_date: null
+- evidence_id: evd-harper-and-brothers-002
+  field: 基本信息/代表刊物
+  source_id: ch13-united-states
+  source_span: L573
+  original_quote: Magazine)出现在1850年，《哈珀周刊》(Harper's Weekly)出现在1857年，女性杂志《时尚芭莎》（Harper's Bazar）出现于1867年，而在1879该公司又增添了一种儿童期刊——《哈珀少年》(Harper's Young People)，后来称为《哈珀圆桌》（Harper's Round Table）。
+  claim_scope: basic_fact
+  accessed_date: null
+- evidence_id: evd-harper-and-brothers-003
+  field: 创作过程/新月刊
+  source_id: ch13-united-states
+  source_span: L573
+  original_quote: 它连载了许多英国和美国的小说，并收纳了当时许多著名作家的文章。
+  claim_scope: basic_fact
+  accessed_date: null
+- evidence_id: evd-harper-and-brothers-004
+  field: 创作过程/周刊
+  source_id: ch13-united-states
+  source_span: L573
+  original_quote: 相比之下，《哈珀周刊》是早期“图片新闻”的典范。
+  claim_scope: basic_fact
+  accessed_date: null

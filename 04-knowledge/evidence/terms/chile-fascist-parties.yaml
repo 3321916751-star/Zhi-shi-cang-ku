@@ -1,0 +1,32 @@
+# 证据表 · chile-fascist-parties
+# 生成：scripts/build_evidence.py（evidence_id / source_id / source_span / original_quote 不要手改）
+# 手填：field =「<字段组>/<项目>」，claim_scope = 五级之一
+# 空 field 或空 claim_scope 视为未登记，check_evidence.py 报 E。
+schema_version: 1
+kind: evidence-table
+ku_id: terms/chile-fascist-parties.md
+ku_type: term
+doc_id: ch30-latin-america-south
+independence_group: book_ch30-latin-america-south
+evidence:
+- evidence_id: evd-chile-fascist-parties-001
+  field: 创作过程/PNF
+  source_id: ch30-latin-america-south
+  source_span: L19
+  original_quote: 1938年，另一个名字直接取自意大利法西斯党的集团，国家法西斯党（Partido Nacional Facista，简称PNF）出台了一个反犹太 人的方案，比原来MNS采取的策略更甚。
+  claim_scope: basic_fact
+  accessed_date: null
+- evidence_id: evd-chile-fascist-parties-002
+  field: 创作过程/刊物
+  source_id: ch30-latin-america-south
+  source_span: L19
+  original_quote: PNF也拥有自己的出版物《祖国》（La Patria），但它在成立几年后就垮台了，而其追随者也屈指可数。
+  claim_scope: basic_fact
+  accessed_date: null
+- evidence_id: evd-chile-fascist-parties-003
+  field: 创作过程/第三党
+  source_id: ch30-latin-america-south
+  source_span: L19
+  original_quote: 1940年，第三个党派，国家社会主义运动（Movimiento Nacional Socialista）出现了，但就像它之前的PNF一样，该组织不仅追随者寥寥，而且也没有持续多久。
+  claim_scope: basic_fact
+  accessed_date: null

@@ -1,0 +1,46 @@
+# 证据表 · siege-machinery
+# 生成：scripts/build_evidence.py（evidence_id / source_id / source_span / original_quote 不要手改）
+# 手填：field =「<字段组>/<项目>」，claim_scope = 五级之一
+# 空 field 或空 claim_scope 视为未登记，check_evidence.py 报 E。
+schema_version: 1
+kind: evidence-table
+ku_id: terms/siege-machinery.md
+ku_type: term
+doc_id: ch03-classical-byzantine
+independence_group: book_ch03-classical-byzantine
+evidence:
+- evidence_id: evd-siege-machinery-001
+  field: 基本信息/使用者
+  source_id: ch03-classical-byzantine
+  source_span: L73
+  original_quote: 希腊人的确制造了大量用于战争的攻城机器，它们后来被罗马人采用并加以改进。
+  claim_scope: source_claim
+  accessed_date: null
+- evidence_id: evd-siege-machinery-002
+  field: 来源实例/龟盾攻城车（tortoise）
+  source_id: ch03-classical-byzantine
+  source_span: L73
+  original_quote: 这些设备包括能显著提高弓的投掷能力的投石器，以轮子驱动攻击要塞城墙的龟盾攻城车（tortoise，成一定角度的组装木板，类似房顶）。当罗马士兵攻城时，它可以起到保护作用。
+  claim_scope: basic_fact
+  accessed_date: null
+- evidence_id: evd-siege-machinery-003
+  field: 历史用法/攻城槌的来源
+  source_id: ch03-classical-byzantine
+  source_span: L73
+  original_quote: 希腊人还采用了古代中东文明中亚述人曾使用过的攻城槌，即一种通过绳索悬挂在木框上的大型木桩。
+  claim_scope: basic_fact
+  accessed_date: null
+- evidence_id: evd-siege-machinery-004
+  field: 来源实例/床弩炮（ballista）
+  source_id: ch03-classical-byzantine
+  source_span: L97
+  original_quote: 罗马工程师在军事科技方面投入了很多精力，例如各种型号的弹射器，包括一种射击远程目标的投射工具床弩炮（ballista），一类由马车驱动的可移动火炮，轻弩炮（carroballista），并且同弩炮一起联合使用；蝎式弩（scorpio），是一种小型类似弹弓的武器，同其他各种弩炮相比，该武器可单人操作。
+  claim_scope: basic_fact
+  accessed_date: null
+- evidence_id: evd-siege-machinery-005
+  field: 评价与研究/本章判断
+  source_id: ch03-classical-byzantine
+  source_span: L97
+  original_quote: 这些攻城机械设备结构十分复杂，我们可以把它们视为人力驱动的武器装备。
+  claim_scope: interpretive_claim
+  accessed_date: null

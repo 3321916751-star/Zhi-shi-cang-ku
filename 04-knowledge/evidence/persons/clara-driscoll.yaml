@@ -1,0 +1,32 @@
+# 证据表 · clara-driscoll
+# 生成：scripts/build_evidence.py（evidence_id / source_id / source_span / original_quote 不要手改）
+# 手填：field =「<字段组>/<项目>」，claim_scope = 五级之一
+# 空 field 或空 claim_scope 视为未登记，check_evidence.py 报 E。
+schema_version: 1
+kind: evidence-table
+ku_id: persons/clara-driscoll.md
+ku_type: person
+doc_id: ch12-art-nouveau
+independence_group: book_ch12-art-nouveau
+evidence:
+- evidence_id: evd-clara-driscoll-001
+  field: 题名/中文名
+  source_id: ch12-art-nouveau
+  source_span: L665
+  original_quote: 设计师克拉拉·德里斯科尔（Clara Driscoll, 1861—1944年），1887年起开始为蒂芙尼工作，组织了一个玻璃切割工作室，设计了很多蒂芙尼铅釉玻璃灯。
+  claim_scope: basic_fact
+  accessed_date: null
+- evidence_id: evd-clara-driscoll-002
+  field: 创作过程/蜻蜓灯
+  source_id: ch12-art-nouveau
+  source_span: L665
+  original_quote: 1900年，她因为蜻蜓灯而在巴黎国际博览会上获奖（图12.32）。
+  claim_scope: basic_fact
+  accessed_date: null
+- evidence_id: evd-clara-driscoll-003
+  field: 创作过程/收入
+  source_id: ch12-art-nouveau
+  source_span: L665
+  original_quote: 到1904年，她成为美国收入最高的女工人之一。
+  claim_scope: basic_fact
+  accessed_date: null

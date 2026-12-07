@@ -1,0 +1,46 @@
+# 证据表 · art-in-australia-magazine
+# 生成：scripts/build_evidence.py（evidence_id / source_id / source_span / original_quote 不要手改）
+# 手填：field =「<字段组>/<项目>」，claim_scope = 五级之一
+# 空 field 或空 claim_scope 视为未登记，check_evidence.py 报 E。
+schema_version: 1
+kind: evidence-table
+ku_id: publications/art-in-australia-magazine.md
+ku_type: publication
+doc_id: ch31-commonwealth
+independence_group: book_ch31-commonwealth
+evidence:
+- evidence_id: evd-art-in-australia-magazine-001
+  field: 创作过程/家
+  source_id: ch31-commonwealth
+  source_span: L534
+  original_quote: 随后的4年里，史密斯启动了《澳大利亚艺术》。
+  claim_scope: basic_fact
+  accessed_date: null
+- evidence_id: evd-art-in-australia-magazine-002
+  field: 创作过程/标准
+  source_id: ch31-commonwealth
+  source_span: L534
+  original_quote: 作为他的第一本出版物，《澳大利亚艺术》在印刷质量和艺术方面都树立了极高的标准。
+  claim_scope: basic_fact
+  accessed_date: null
+- evidence_id: evd-art-in-australia-magazine-003
+  field: 创作过程/模仿
+  source_id: ch31-commonwealth
+  source_span: L534
+  original_quote: 《家》在一定程度上模仿了《时尚》（Vogue）和《时尚芭莎》，它用与室内装饰、时尚、建筑、艺术的相关文章，以及诗歌和文学艺术宣扬了一种现代化的生活方式。
+  claim_scope: basic_fact
+  accessed_date: null
+- evidence_id: evd-art-in-australia-magazine-004
+  field: 创作过程/国际化
+  source_id: ch31-commonwealth
+  source_span: L534
+  original_quote: 相比于其他的澳大利亚杂志，它不加掩饰的现代主义更加国际化，并且利用国外建筑、设计和艺术上的最新发展趋势，成功地吸引到了自己的读者——主要是地位较高的中产阶 级家庭主妇。
+  claim_scope: basic_fact
+  accessed_date: null
+- evidence_id: evd-art-in-australia-magazine-005
+  field: 创作过程/封面
+  source_id: ch31-commonwealth
+  source_span: L534
+  original_quote: 与当时的其他杂志一样，《家》也非常注重封面设计，即使是它聘请的艺术家也倾向于借鉴法国时尚插画的爵士时代（Jazz Age）技法，而不是使用传统的插画风格。
+  claim_scope: basic_fact
+  accessed_date: null

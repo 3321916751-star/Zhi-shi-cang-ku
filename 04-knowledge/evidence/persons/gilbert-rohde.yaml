@@ -1,0 +1,53 @@
+# 证据表 · gilbert-rohde
+# 生成：scripts/build_evidence.py（evidence_id / source_id / source_span / original_quote 不要手改）
+# 手填：field =「<字段组>/<项目>」，claim_scope = 五级之一
+# 空 field 或空 claim_scope 视为未登记，check_evidence.py 报 E。
+schema_version: 1
+kind: evidence-table
+ku_id: persons/gilbert-rohde.md
+ku_type: person
+doc_id: ch28-united-states
+independence_group: book_ch28-united-states
+evidence:
+- evidence_id: evd-gilbert-rohde-001
+  field: 基本信息/身份
+  source_id: ch28-united-states
+  source_span: L125
+  original_quote: 吉尔伯特·罗德（Gilbert Rohde, 1894—1944），是个橱柜制造商的儿子，和戴思凯一样 受到巴黎装饰艺术博览会的影响。
+  claim_scope: basic_fact
+  accessed_date: null
+- evidence_id: evd-gilbert-rohde-002
+  field: 创作过程/转折
+  source_id: ch28-united-states
+  source_span: L125
+  original_quote: 参观这次展会后，罗德开始设计家具，并通过纽约百货公司亚伯拉罕和斯特劳斯（Abraham and Strauss）销售他早期的作品。
+  claim_scope: basic_fact
+  accessed_date: null
+- evidence_id: evd-gilbert-rohde-003
+  field: 创作过程/转折
+  source_id: ch28-united-states
+  source_span: L125
+  original_quote: 作为一名着迷于德国家具的现代主义者，罗德使用镀铬、胶木以及其他一些现代材料。
+  claim_scope: basic_fact
+  accessed_date: null
+- evidence_id: evd-gilbert-rohde-004
+  field: 创作过程/弯木椅
+  source_id: ch28-united-states
+  source_span: L125
+  original_quote: 罗德在美国早期的大批量制造的现代家具之一是为这家公司设计的一张弯木座椅。
+  claim_scope: basic_fact
+  accessed_date: null
+- evidence_id: evd-gilbert-rohde-005
+  field: 创作过程/弯木椅
+  source_id: ch28-united-states
+  source_span: L125
+  original_quote: 这张座椅在不到10年内销售了25万张。
+  claim_scope: basic_fact
+  accessed_date: null
+- evidence_id: evd-gilbert-rohde-006
+  field: 创作过程/米勒
+  source_id: ch28-united-states
+  source_span: L125
+  original_quote: 然而罗德最著名的是他将现代设计带到赫尔曼·米勒公司，1933年他被这家公司聘为设计总监。
+  claim_scope: basic_fact
+  accessed_date: null

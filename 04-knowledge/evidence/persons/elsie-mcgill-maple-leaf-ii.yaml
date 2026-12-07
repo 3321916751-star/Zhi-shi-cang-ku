@@ -1,0 +1,46 @@
+# 证据表 · elsie-mcgill-maple-leaf-ii
+# 生成：scripts/build_evidence.py（evidence_id / source_id / source_span / original_quote 不要手改）
+# 手填：field =「<字段组>/<项目>」，claim_scope = 五级之一
+# 空 field 或空 claim_scope 视为未登记，check_evidence.py 报 E。
+schema_version: 1
+kind: evidence-table
+ku_id: persons/elsie-mcgill-maple-leaf-ii.md
+ku_type: person
+doc_id: ch31-commonwealth
+independence_group: book_ch31-commonwealth
+evidence:
+- evidence_id: evd-elsie-mcgill-maple-leaf-ii-001
+  field: 创作过程/聘任
+  source_id: ch31-commonwealth
+  source_span: L165
+  original_quote: 1938年，加拿大汽车铸造厂（Canada Car and Foundry）聘请了埃尔西·麦吉尔（Elsie McGill, 1905—1980）为其首席航空工程师，她是首位拥有该职位的女性。
+  claim_scope: basic_fact
+  accessed_date: null
+- evidence_id: evd-elsie-mcgill-maple-leaf-ii-002
+  field: 创作过程/设计项目
+  source_id: ch31-commonwealth
+  source_span: L165
+  original_quote: 她的主要项目是枫叶II（Maple Leaf II），一种在高海拔地区性能优异的新型的训练飞机。
+  claim_scope: basic_fact
+  accessed_date: null
+- evidence_id: evd-elsie-mcgill-maple-leaf-ii-003
+  field: 创作过程/改造
+  source_id: ch31-commonwealth
+  source_span: L165
+  original_quote: 麦吉尔仅仅改造了公司早期生产的训练飞机上的几个部件，却创造出了一个全新的设计。
+  claim_scope: basic_fact
+  accessed_date: null
+- evidence_id: evd-elsie-mcgill-maple-leaf-ii-004
+  field: 创作过程/采用
+  source_id: ch31-commonwealth
+  source_span: L165
+  original_quote: 虽然，由于该飞机对更高素质的训练师提出了要求，因此并没有被加拿大空军采用，却在墨西哥得到了大量生产。
+  claim_scope: basic_fact
+  accessed_date: null
+- evidence_id: evd-elsie-mcgill-maple-leaf-ii-005
+  field: 创作过程/性能
+  source_id: ch31-commonwealth
+  source_span: L165
+  original_quote: 它的特殊性能特别适用于许多情况各异的小型机场。
+  claim_scope: basic_fact
+  accessed_date: null

@@ -1,0 +1,32 @@
+# 证据表 · aston-martin
+# 生成：scripts/build_evidence.py（evidence_id / source_id / source_span / original_quote 不要手改）
+# 手填：field =「<字段组>/<项目>」，claim_scope = 五级之一
+# 空 field 或空 claim_scope 视为未登记，check_evidence.py 报 E。
+schema_version: 1
+kind: evidence-table
+ku_id: institutions/aston-martin.md
+ku_type: institution
+doc_id: ch23-britain
+independence_group: book_ch23-britain
+evidence:
+- evidence_id: evd-aston-martin-001
+  field: 评价与研究/定位
+  source_id: ch23-britain
+  source_span: L208
+  original_quote: 这些车型后来被跑车所改进，曾成为英国阿斯顿·马丁和捷豹先驱性的奢侈汽车的另外一种样式。
+  claim_scope: basic_fact
+  accessed_date: null
+- evidence_id: evd-aston-martin-002
+  field: 创作过程/管理
+  source_id: ch23-britain
+  source_span: L208
+  original_quote: 该公司聘请奥古斯托（Augusto）和恩里科·贝尔泰利（Enrico Bertelli，生卒不详）来管理公司和设计汽车。
+  claim_scope: basic_fact
+  accessed_date: null
+- evidence_id: evd-aston-martin-003
+  field: 创作过程/设计
+  source_id: ch23-britain
+  source_span: L208
+  original_quote: 1927年，后来的跑车类型设计建立在T类型汽车基础之上，将有着汽车仪表盘的赛车与更高层次汽车的圆形挡泥板的特点结合起来。
+  claim_scope: basic_fact
+  accessed_date: null

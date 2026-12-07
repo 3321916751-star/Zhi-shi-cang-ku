@@ -1,0 +1,39 @@
+# 证据表 · pavilion-celestial-flight
+# 生成：scripts/build_evidence.py（evidence_id / source_id / source_span / original_quote 不要手改）
+# 手填：field =「<字段组>/<项目>」，claim_scope = 五级之一
+# 空 field 或空 claim_scope 视为未登记，check_evidence.py 报 E。
+schema_version: 1
+kind: evidence-table
+ku_id: works/pavilion-celestial-flight.md
+ku_type: work
+doc_id: ch32-middle-east
+independence_group: book_ch32-middle-east
+evidence:
+- evidence_id: evd-pavilion-celestial-flight-001
+  field: 创作过程/航行
+  source_id: ch32-middle-east
+  source_span: L552
+  original_quote: 与在通用汽车公司由盖茨（Norman Bel Geddes）设计的未来世界展示馆一样，观众们通过内部空间经历了一场天际航行。
+  claim_scope: basic_fact
+  accessed_date: null
+- evidence_id: evd-pavilion-celestial-flight-002
+  field: 创作过程/楼梯
+  source_id: ch32-middle-east
+  source_span: L552
+  original_quote: 他们登上一段楼梯，那里展示着移民者的兴起，在顶部见到了开拓者的雕像。
+  claim_scope: basic_fact
+  accessed_date: null
+- evidence_id: evd-pavilion-celestial-flight-003
+  field: 创作过程/画廊
+  source_id: ch32-middle-east
+  source_span: L552
+  original_quote: 经过改革厅后是许多相互连通的画廊，那里展示了一幅幅描绘巴勒斯坦犹太人精神生活的图画。
+  claim_scope: basic_fact
+  accessed_date: null
+- evidence_id: evd-pavilion-celestial-flight-004
+  field: 创作过程/洛特
+  source_id: ch32-middle-east
+  source_span: L552
+  original_quote: 洛特（Lot）妻子的雕像象征着定居者勇往直前的决心。
+  claim_scope: basic_fact
+  accessed_date: null

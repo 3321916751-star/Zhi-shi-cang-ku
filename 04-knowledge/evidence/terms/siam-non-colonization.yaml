@@ -1,0 +1,39 @@
+# 证据表 · siam-non-colonization
+# 生成：scripts/build_evidence.py（evidence_id / source_id / source_span / original_quote 不要手改）
+# 手填：field =「<字段组>/<项目>」，claim_scope = 五级之一
+# 空 field 或空 claim_scope 视为未登记，check_evidence.py 报 E。
+schema_version: 1
+kind: evidence-table
+ku_id: terms/siam-non-colonization.md
+ku_type: term
+doc_id: ch16-asia-africa-preindustrial
+independence_group: book_ch16-asia-africa-preindustrial
+evidence:
+- evidence_id: evd-siam-non-colonization-001
+  field: 题名/中文名
+  source_id: ch16-asia-africa-preindustrial
+  source_span: L266
+  original_quote: 直至 1939 年，暹罗才成为泰国。
+  claim_scope: basic_fact
+  accessed_date: null
+- evidence_id: evd-siam-non-colonization-002
+  field: 基本信息/地位
+  source_id: ch16-asia-africa-preindustrial
+  source_span: L266
+  original_quote: 它是东南亚唯一没有被欧洲人殖民统治的国家，尽管接受西方列强建立贸易关系的需求以及遵守其他外交协定确实会在某种程度上使暹罗丧失部分主权。
+  claim_scope: basic_fact
+  accessed_date: null
+- evidence_id: evd-siam-non-colonization-003
+  field: 创作过程/城市
+  source_id: ch16-asia-africa-preindustrial
+  source_span: L268
+  original_quote: 至19世纪中叶，暹罗首都曼谷由一个小村庄发展成一个拥有40多万人口的繁荣都市。
+  claim_scope: basic_fact
+  accessed_date: null
+- evidence_id: evd-siam-non-colonization-004
+  field: 创作过程/贸易
+  source_id: ch16-asia-africa-preindustrial
+  source_span: L268
+  original_quote: 许多中国人在此定居，并且他们的商业和贸易活动极大地促进了当地经济。
+  claim_scope: basic_fact
+  accessed_date: null

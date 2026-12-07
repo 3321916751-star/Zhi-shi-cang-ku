@@ -1,0 +1,18 @@
+# 证据表 · women-electrical-association
+# 生成：scripts/build_evidence.py（evidence_id / source_id / source_span / original_quote 不要手改）
+# 手填：field =「<字段组>/<项目>」，claim_scope = 五级之一
+# 空 field 或空 claim_scope 视为未登记，check_evidence.py 报 E。
+schema_version: 1
+kind: evidence-table
+ku_id: institutions/women-electrical-association.md
+ku_type: institution
+doc_id: ch23-britain
+independence_group: book_ch23-britain
+evidence:
+- evidence_id: evd-women-electrical-association-001
+  field: 创作过程/活动
+  source_id: ch23-britain
+  source_span: L188
+  original_quote: 美国的高效电器使用专家们促使了女性电器协会的成立，并组织现代厨房模型的展览，还赞助了名为《家务劳动研究》的影片。
+  claim_scope: basic_fact
+  accessed_date: null

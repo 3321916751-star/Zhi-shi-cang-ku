@@ -1,0 +1,46 @@
+# 证据表 · japan-art-education
+# 生成：scripts/build_evidence.py（evidence_id / source_id / source_span / original_quote 不要手改）
+# 手填：field =「<字段组>/<项目>」，claim_scope = 五级之一
+# 空 field 或空 claim_scope 视为未登记，check_evidence.py 报 E。
+schema_version: 1
+kind: evidence-table
+ku_id: institutions/japan-art-education.md
+ku_type: institution
+doc_id: ch15-other-industrialization
+independence_group: book_ch15-other-industrialization
+evidence:
+- evidence_id: evd-japan-art-education-001
+  field: 题名/中文名
+  source_id: ch15-other-industrialization
+  source_span: L304
+  original_quote: 在1876年，公共工程部建立了神户美术学校，这所学校是帝国工程学院的一部分。
+  claim_scope: basic_fact
+  accessed_date: null
+- evidence_id: evd-japan-art-education-002
+  field: 创作过程/国家博览
+  source_id: ch15-other-industrialization
+  source_span: L304
+  original_quote: 1877年，日本举办了自己的国家博览会，以鼓励本国的制造业。
+  claim_scope: basic_fact
+  accessed_date: null
+- evidence_id: evd-japan-art-education-003
+  field: 基本信息/术语
+  source_id: ch15-other-industrialization
+  source_span: L306
+  original_quote: 美术是明治时代创制的术语，意指西方的视觉艺术这一概念，与固有的工艺（kogei，技能学习）相对立，而这一术语的意思接近于实用艺术。
+  claim_scope: basic_fact
+  accessed_date: null
+- evidence_id: evd-japan-art-education-004
+  field: 基本信息/人物
+  source_id: ch15-other-industrialization
+  source_span: L308
+  original_quote: 教授设计的学校也纷纷建立起来，例如纳富介次郎（Notomi Kaijiro, 1844—1918年）建立的金沢工业学校，而纳富介次郎则被认为是日本第一代设计教育家之一。
+  claim_scope: basic_fact
+  accessed_date: null
+- evidence_id: evd-japan-art-education-005
+  field: 创作过程/金沢工校
+  source_id: ch15-other-industrialization
+  source_span: L310
+  original_quote: 按照设计史家藤田晴彦(Haruhiko Fujita)的观点，该校绘画部专事各类绘画在产品表面上的运用，如植物画和风景画；美术工艺部包括各个分部，如蜡雕、陶绘，木雕、石雕和牙雕以及刺绣；普通工艺从事日常用品的设计，它的分部包括印染、铸铜、缝纫、漆艺以及制陶。
+  claim_scope: source_claim
+  accessed_date: null

@@ -1,0 +1,53 @@
+# 证据表 · glassmaking
+# 生成：scripts/build_evidence.py（evidence_id / source_id / source_span / original_quote 不要手改）
+# 手填：field =「<字段组>/<项目>」，claim_scope = 五级之一
+# 空 field 或空 claim_scope 视为未登记，check_evidence.py 报 E。
+schema_version: 1
+kind: evidence-table
+ku_id: procedures/glassmaking.md
+ku_type: procedure
+doc_id: ch02-early-civilizations
+independence_group: book_ch02-early-civilizations
+evidence:
+- evidence_id: evd-glassmaking-001
+  field: 基本信息/最早实物
+  source_id: ch02-early-civilizations
+  source_span: L142
+  original_quote: 埃及也因玻璃制造而闻名。最早的玻璃物品大都是不透明的珠子，在公元前3500年被发现于埃及和美索不达米亚东部，而在美索不达米亚 被发现的玻璃花瓶大约可追溯至公元前1600年左右。
+  claim_scope: basic_fact
+  accessed_date: null
+- evidence_id: evd-glassmaking-002
+  field: 基本信息/关键节点
+  source_id: ch02-early-civilizations
+  source_span: L142
+  original_quote: 公元前1500年左右，埃及工匠在新王朝时期开始时发现了一种生产玻璃壶的特殊方法。
+  claim_scope: basic_fact
+  accessed_date: null
+- evidence_id: evd-glassmaking-003
+  field: 规则与例外/生产限制
+  source_id: ch02-early-civilizations
+  source_span: L142
+  original_quote: 然而，玻璃物品的制造被严格限制在雇用了专业玻璃工人的皇家工坊中进行，并不向普通民众提供，只有包括祭司阶层成员在内的埃及上层社会才能委托工坊制造这些物品。
+  claim_scope: basic_fact
+  accessed_date: null
+- evidence_id: evd-glassmaking-004
+  field: 实施案例/香水小瓶
+  source_id: ch02-early-civilizations
+  source_span: L142
+  original_quote: 在这些物品中，有为富有的客户制造的用于装香水的小瓶子。
+  claim_scope: basic_fact
+  accessed_date: null
+- evidence_id: evd-glassmaking-005
+  field: 步骤/器形制作
+  source_id: ch02-early-civilizations
+  source_span: L142
+  original_quote: 这些瓶子有的采用了天马行空的形状设计，比如鱼形（彩图2）。
+  claim_scope: basic_fact
+  accessed_date: null
+- evidence_id: evd-glassmaking-006
+  field: 步骤/吹制技术
+  source_id: ch02-early-civilizations
+  source_span: L95
+  original_quote: 一些学者认为腓尼基人在公元前50年左右发明了吹制玻璃技术。
+  claim_scope: interpretive_claim
+  accessed_date: null

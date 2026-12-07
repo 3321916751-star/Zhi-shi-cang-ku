@@ -1,0 +1,39 @@
+# 证据表 · bezalel-craft-tradition
+# 生成：scripts/build_evidence.py（evidence_id / source_id / source_span / original_quote 不要手改）
+# 手填：field =「<字段组>/<项目>」，claim_scope = 五级之一
+# 空 field 或空 claim_scope 视为未登记，check_evidence.py 报 E。
+schema_version: 1
+kind: evidence-table
+ku_id: terms/bezalel-craft-tradition.md
+ku_type: term
+doc_id: ch32-middle-east
+independence_group: book_ch32-middle-east
+evidence:
+- evidence_id: evd-bezalel-craft-tradition-001
+  field: 创作过程/技术
+  source_id: ch32-middle-east
+  source_span: L389
+  original_quote: 斯科特兹（Boris Schatz）向海外犹太社区大力推销贝扎雷学校的产品，但该学校没有向该地区引进任何新的生产技术。
+  claim_scope: basic_fact
+  accessed_date: null
+- evidence_id: evd-bezalel-craft-tradition-002
+  field: 创作过程/传统
+  source_id: ch32-middle-east
+  source_span: L389
+  original_quote: 巴勒斯坦的犹太人和阿拉伯人通过沿袭几代人的技术，已经积累了丰富的工艺传统。
+  claim_scope: basic_fact
+  accessed_date: null
+- evidence_id: evd-bezalel-craft-tradition-003
+  field: 创作过程/行业
+  source_id: ch32-middle-east
+  source_span: L389
+  original_quote: 手工艺人专门从事地毯编织、纺织品印染、陶器、玻璃工艺、制鞋等皮革工艺、锻造农具、木器和石工行业。
+  claim_scope: basic_fact
+  accessed_date: null
+- evidence_id: evd-bezalel-craft-tradition-004
+  field: 创作过程/市场
+  source_id: ch32-middle-east
+  source_span: L389
+  original_quote: 一部 分手工艺人在老城向游客出售珠宝、象牙以及宗教制品，另一部分生产日用品满足着人们的日常生活需求。
+  claim_scope: basic_fact
+  accessed_date: null

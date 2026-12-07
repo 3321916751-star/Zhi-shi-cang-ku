@@ -1,0 +1,25 @@
+# 证据表 · jeanne-lanvin
+# 生成：scripts/build_evidence.py（evidence_id / source_id / source_span / original_quote 不要手改）
+# 手填：field =「<字段组>/<项目>」，claim_scope = 五级之一
+# 空 field 或空 claim_scope 视为未登记，check_evidence.py 报 E。
+schema_version: 1
+kind: evidence-table
+ku_id: persons/jeanne-lanvin.md
+ku_type: person
+doc_id: ch22-france
+independence_group: book_ch22-france
+evidence:
+- evidence_id: evd-jeanne-lanvin-001
+  field: 基本信息/身份
+  source_id: ch22-france
+  source_span: L70
+  original_quote: 阿曼德-阿尔伯特·拉托（Armand-Albert Rateau, 1882—1938）是一位不那么知名但很活跃的家具、室内和装饰艺术品设计师，他为第一位制作男装、女装和童装的女裁缝让娜·朗文（Jeanne Lanvin, 1867—1946）装修了公寓。
+  claim_scope: basic_fact
+  accessed_date: null
+- evidence_id: evd-jeanne-lanvin-002
+  field: 创作过程/作品
+  source_id: ch22-france
+  source_span: L70
+  original_quote: 在朗文的公寓中，他创作了庞贝风格的青铜家具，还为他的顾客设计了一个球形的香水瓶，它还刻上了描绘朗文和她的女儿保罗·艾里布的标志。
+  claim_scope: basic_fact
+  accessed_date: null

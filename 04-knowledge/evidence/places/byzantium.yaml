@@ -1,0 +1,53 @@
+# 证据表 · byzantium
+# 生成：scripts/build_evidence.py（evidence_id / source_id / source_span / original_quote 不要手改）
+# 手填：field =「<字段组>/<项目>」，claim_scope = 五级之一
+# 空 field 或空 claim_scope 视为未登记，check_evidence.py 报 E。
+schema_version: 1
+kind: evidence-table
+ku_id: places/byzantium.md
+ku_type: place
+doc_id: ch03-classical-byzantine
+independence_group: book_ch03-classical-byzantine
+evidence:
+- evidence_id: evd-byzantium-001
+  field: 历史角色/文明地位
+  source_id: ch03-classical-byzantine
+  source_span: L166
+  original_quote: 作为罗马帝国的延伸，只有拜占庭达到了能同希腊和罗马相匹敌的发展水平。
+  claim_scope: source_claim
+  accessed_date: null
+- evidence_id: evd-byzantium-002
+  field: 分期归属/公元前667年
+  source_id: ch03-classical-byzantine
+  source_span: L166
+  original_quote: 据史料记载，公元前667年，希腊殖民者发现了后来作为拜占庭帝国首都的城市，他们以希腊国王“拜占斯”（Byzas）之名为其命名。
+  claim_scope: basic_fact
+  accessed_date: null
+- evidence_id: evd-byzantium-003
+  field: 历史角色/贸易
+  source_id: ch03-classical-byzantine
+  source_span: L166
+  original_quote: 由于占据欧洲及亚洲间有利地理位置，拜占斯起初是一个贸易城市。
+  claim_scope: basic_fact
+  accessed_date: null
+- evidence_id: evd-byzantium-004
+  field: 分期归属/330年
+  source_id: ch03-classical-byzantine
+  source_span: L166
+  original_quote: 其绝佳的地理位置吸引了罗马康斯坦丁（Constantine）大帝，康斯坦丁于330年在这里重建皇宫。
+  claim_scope: basic_fact
+  accessed_date: null
+- evidence_id: evd-byzantium-005
+  field: 分期归属/337年
+  source_id: ch03-classical-byzantine
+  source_span: L166
+  original_quote: 337年，康斯坦丁大帝去世后，这座城市更名为君士坦丁堡。
+  claim_scope: basic_fact
+  accessed_date: null
+- evidence_id: evd-byzantium-006
+  field: 分期归属/1453年
+  source_id: ch03-classical-byzantine
+  source_span: L166
+  original_quote: 它延续了千年之久，直到1453年奥斯曼土耳其对其发动进攻。
+  claim_scope: basic_fact
+  accessed_date: null

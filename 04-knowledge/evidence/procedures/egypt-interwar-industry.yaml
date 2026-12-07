@@ -1,0 +1,32 @@
+# 证据表 · egypt-interwar-industry
+# 生成：scripts/build_evidence.py（evidence_id / source_id / source_span / original_quote 不要手改）
+# 手填：field =「<字段组>/<项目>」，claim_scope = 五级之一
+# 空 field 或空 claim_scope 视为未登记，check_evidence.py 报 E。
+schema_version: 1
+kind: evidence-table
+ku_id: procedures/egypt-interwar-industry.md
+ku_type: procedure
+doc_id: ch32-middle-east
+independence_group: book_ch32-middle-east
+evidence:
+- evidence_id: evd-egypt-interwar-industry-001
+  field: 创作过程/过渡
+  source_id: ch32-middle-east
+  source_span: L186
+  original_quote: 在两次世界大战期间，埃及有相当一部分实业公司从原材料生产过渡到商品生产，因而埃及的独立性越来越强。
+  claim_scope: basic_fact
+  accessed_date: null
+- evidence_id: evd-egypt-interwar-industry-002
+  field: 创作过程/产品
+  source_id: ch32-middle-east
+  source_span: L186
+  original_quote: 当地工厂生产酒精和啤酒、香烟、火柴、鞋子、水泥、玻璃灯具和家具。
+  claim_scope: basic_fact
+  accessed_date: null
+- evidence_id: evd-egypt-interwar-industry-003
+  field: 创作过程/参展
+  source_id: ch32-middle-east
+  source_span: L186
+  original_quote: 为促进工业向海外扩展，埃及政府组织参加了1936年的伊兹密尔国际展览会以及1937年的巴黎国际博览会。
+  claim_scope: basic_fact
+  accessed_date: null

@@ -1,0 +1,32 @@
+# 证据表 · taj-mahal
+# 生成：scripts/build_evidence.py（evidence_id / source_id / source_span / original_quote 不要手改）
+# 手填：field =「<字段组>/<项目>」，claim_scope = 五级之一
+# 空 field 或空 claim_scope 视为未登记，check_evidence.py 报 E。
+schema_version: 1
+kind: evidence-table
+ku_id: works/taj-mahal.md
+ku_type: work
+doc_id: ch07-cultural-encounters
+independence_group: book_ch07-cultural-encounters
+evidence:
+- evidence_id: evd-taj-mahal-001
+  field: 创作过程/布局
+  source_id: ch07-cultural-encounters
+  source_span: L404
+  original_quote: 作为世界上最伟大的建筑和工艺的结合体之一，这一精巧的复合建筑被一座典型的莫卧儿花园和一弯倒映陵墓的池水包围，具有高耸的圆形穹顶，并被四座尖塔围绕。
+  claim_scope: source_claim
+  accessed_date: null
+- evidence_id: evd-taj-mahal-002
+  field: 基本信息/材质
+  source_id: ch07-cultural-encounters
+  source_span: L404
+  original_quote: 主楼的建筑材料是镶嵌着宝石的白色大理石。
+  claim_scope: basic_fact
+  accessed_date: null
+- evidence_id: evd-taj-mahal-003
+  field: 创作过程/劳力
+  source_id: ch07-cultural-encounters
+  source_span: L404
+  original_quote: 这样一座设计卓绝的建筑不仅需要建筑师、工匠和书法家，更要动用成千上万的劳力。
+  claim_scope: basic_fact
+  accessed_date: null

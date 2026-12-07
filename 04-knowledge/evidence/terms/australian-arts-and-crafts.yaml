@@ -1,0 +1,53 @@
+# 证据表 · australian-arts-and-crafts
+# 生成：scripts/build_evidence.py（evidence_id / source_id / source_span / original_quote 不要手改）
+# 手填：field =「<字段组>/<项目>」，claim_scope = 五级之一
+# 空 field 或空 claim_scope 视为未登记，check_evidence.py 报 E。
+schema_version: 1
+kind: evidence-table
+ku_id: terms/australian-arts-and-crafts.md
+ku_type: term
+doc_id: ch14-canada-australia-nz
+independence_group: book_ch14-canada-australia-nz
+evidence:
+- evidence_id: evd-australian-arts-and-crafts-001
+  field: 题名/中文名
+  source_id: ch14-canada-australia-nz
+  source_span: L214
+  original_quote: 如同在新西兰一样，英国美学和工艺美术运动的影响也传至澳大利亚。
+  claim_scope: basic_fact
+  accessed_date: null
+- evidence_id: evd-australian-arts-and-crafts-002
+  field: 创作过程/反古典
+  source_id: ch14-canada-australia-nz
+  source_span: L214
+  original_quote: 它反对建筑和家具中的厚重的古典风格。
+  claim_scope: basic_fact
+  accessed_date: null
+- evidence_id: evd-australian-arts-and-crafts-003
+  field: 创作过程/比照
+  source_id: ch14-canada-australia-nz
+  source_span: L214
+  original_quote: 而八年前在另一次墨尔本大展中的日本厅展出的简朴的日本展品则与此形成比照，它们以其亲近自然而得到人们的赞赏。
+  claim_scope: basic_fact
+  accessed_date: null
+- evidence_id: evd-australian-arts-and-crafts-004
+  field: 创作过程/拉斯金
+  source_id: ch14-canada-australia-nz
+  source_span: L220
+  original_quote: 19世纪后期澳大利亚艺术与设计之争的核心内容。
+  claim_scope: basic_fact
+  accessed_date: null
+- evidence_id: evd-australian-arts-and-crafts-005
+  field: 创作过程/组织期刊
+  source_id: ch14-canada-australia-nz
+  source_span: L220
+  original_quote: 在1895年，他们创建了一份名为《工艺美术》（Arts and Crafts）的期刊，它一直持续到1898年。
+  claim_scope: basic_fact
+  accessed_date: null
+- evidence_id: evd-australian-arts-and-crafts-006
+  field: 创作过程/三项改革
+  source_id: ch14-canada-australia-nz
+  source_span: L220
+  original_quote: 尽管如此，她还是认可了它对于三个重大改革的提倡：一是建立艺术教育体制，二是形成手工业行会，三是定期举办艺术和工艺展会。
+  claim_scope: basic_fact
+  accessed_date: null

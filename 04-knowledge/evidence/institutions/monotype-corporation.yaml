@@ -1,0 +1,32 @@
+# 证据表 · monotype-corporation
+# 生成：scripts/build_evidence.py（evidence_id / source_id / source_span / original_quote 不要手改）
+# 手填：field =「<字段组>/<项目>」，claim_scope = 五级之一
+# 空 field 或空 claim_scope 视为未登记，check_evidence.py 报 E。
+schema_version: 1
+kind: evidence-table
+ku_id: institutions/monotype-corporation.md
+ku_type: institution
+doc_id: ch23-britain
+independence_group: book_ch23-britain
+evidence:
+- evidence_id: evd-monotype-corporation-001
+  field: 创作过程/供应
+  source_id: ch23-britain
+  source_span: L341
+  original_quote: 在这一时期，莫里森帮助蒙纳公司成为英国机器活字印刷的主要供应商。
+  claim_scope: basic_fact
+  accessed_date: null
+- evidence_id: evd-monotype-corporation-002
+  field: 创作过程/转型
+  source_id: ch23-britain
+  source_span: L345
+  original_quote: 在蒙纳公司，莫里森推进将传统手动类型机器印刷改变成商业印刷机。
+  claim_scope: basic_fact
+  accessed_date: null
+- evidence_id: evd-monotype-corporation-003
+  field: 创作过程/刊物
+  source_id: ch23-britain
+  source_span: L376
+  original_quote: 通过杂志《蒙纳纪事》（Monotype Recorder）的影响提升了自身的声誉，蒙纳公司 的活动传递到大众之中，《蒙纳纪事》这本杂志是由美国印刷学者比阿特莉斯·沃德（Beatrice Warde, 1900—1969）从1927年开始编辑的。
+  claim_scope: basic_fact
+  accessed_date: null

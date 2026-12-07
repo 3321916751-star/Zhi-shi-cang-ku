@@ -1,0 +1,32 @@
+# 证据表 · modern-ornamentation
+# 生成：scripts/build_evidence.py（evidence_id / source_id / source_span / original_quote 不要手改）
+# 手填：field =「<字段组>/<项目>」，claim_scope = 五级之一
+# 空 field 或空 claim_scope 视为未登记，check_evidence.py 报 E。
+schema_version: 1
+kind: evidence-table
+ku_id: publications/modern-ornamentation.md
+ku_type: publication
+doc_id: ch09-exhibitions-britain
+independence_group: book_ch09-exhibitions-britain
+evidence:
+- evidence_id: evd-modern-ornamentation-001
+  field: 创作过程/背景
+  source_id: ch09-exhibitions-britain
+  source_span: L141
+  original_quote: 德雷瑟在他感兴趣的各种文化类型装饰品中，对日本设计的兴趣尤其深厚，他在1876年作为英国政府的代表出访日本。
+  claim_scope: basic_fact
+  accessed_date: null
+- evidence_id: evd-modern-ornamentation-002
+  field: 基本信息/出版年
+  source_id: ch09-exhibitions-britain
+  source_span: L141
+  original_quote: 他对日本艺术、建筑和手工艺的深入研究很可能影响了他后来简洁设计风格的形成，但是直到1886年，他才将此写于《现代装饰品》（Modern Ornamentation）中。
+  claim_scope: basic_fact
+  accessed_date: null
+- evidence_id: evd-modern-ornamentation-003
+  field: 创作过程/观点
+  source_id: ch09-exhibitions-britain
+  source_span: L141
+  original_quote: 他表示自己确是受到某种特殊的民族风格的启发才取得如今的成就：这取决于“我在多大程度上受到了中国人或者阿拉伯人等民族的影响，我需要向他们学习”。
+  claim_scope: source_claim
+  accessed_date: null

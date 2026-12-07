@@ -1,0 +1,18 @@
+# 证据表 · french-liners-standard
+# 生成：scripts/build_evidence.py（evidence_id / source_id / source_span / original_quote 不要手改）
+# 手填：field =「<字段组>/<项目>」，claim_scope = 五级之一
+# 空 field 或空 claim_scope 视为未登记，check_evidence.py 报 E。
+schema_version: 1
+kind: evidence-table
+ku_id: terms/french-liners-standard.md
+ku_type: term
+doc_id: ch23-britain
+independence_group: book_ch23-britain
+evidence:
+- evidence_id: evd-french-liners-standard-001
+  field: 创作过程/来源
+  source_id: ch23-britain
+  source_span: L287
+  original_quote: 在20世纪20年代与30年代早期，法国游轮的室内装饰设计——巴黎地区与诺曼底——为世界其他航线的游轮建立了一种新的设计标准。
+  claim_scope: basic_fact
+  accessed_date: null

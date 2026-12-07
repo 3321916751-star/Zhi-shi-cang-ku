@@ -1,0 +1,25 @@
+# 证据表 · lu-xun-early-book-covers
+# 生成：scripts/build_evidence.py（evidence_id / source_id / source_span / original_quote 不要手改）
+# 手填：field =「<字段组>/<项目>」，claim_scope = 五级之一
+# 空 field 或空 claim_scope 视为未登记，check_evidence.py 报 E。
+schema_version: 1
+kind: evidence-table
+ku_id: works/lu-xun-early-book-covers.md
+ku_type: work
+doc_id: ch35-asia-china-siam
+independence_group: book_ch35-asia-china-siam
+evidence:
+- evidence_id: evd-lu-xun-early-book-covers-001
+  field: 创作过程/1909
+  source_id: ch35-asia-china-siam
+  source_span: L266
+  original_quote: 作为一名短篇小说作家、诗人、散文家和翻译家，鲁迅出版了大量的著作，1909年，他为自己早期的短篇小说集设计了封面，其上运用一幅小巧的具有新艺术主义风格的线描图插画搭配由专业书法家题写的书名，这个封面展示出了鲁迅将欧洲与中国文化结合的早期设计倾向，不过他在后来的封面中并未如此明显地表现出这一点。
+  claim_scope: basic_fact
+  accessed_date: null
+- evidence_id: evd-lu-xun-early-book-covers-002
+  field: 创作过程/1923
+  source_id: ch35-asia-china-siam
+  source_span: L266
+  original_quote: 事实上，他在1923年为神话译著《桃色的云》（Peach Colored Cloud）所做的设计中并未展现出西方的影响，这些源自汉代的装饰纹样完美地结合了他的书法手迹。
+  claim_scope: basic_fact
+  accessed_date: null

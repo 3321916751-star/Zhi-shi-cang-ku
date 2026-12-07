@@ -1,0 +1,32 @@
+# 证据表 · zig-zag-other-journals
+# 生成：scripts/build_evidence.py（evidence_id / source_id / source_span / original_quote 不要手改）
+# 手填：field =「<字段组>/<项目>」，claim_scope = 五级之一
+# 空 field 或空 claim_scope 视为未登记，check_evidence.py 报 E。
+schema_version: 1
+kind: evidence-table
+ku_id: terms/zig-zag-other-journals.md
+ku_type: term
+doc_id: ch30-latin-america-south
+independence_group: book_ch30-latin-america-south
+evidence:
+- evidence_id: evd-zig-zag-other-journals-001
+  field: 创作过程/功绩
+  source_id: ch30-latin-america-south
+  source_span: L128
+  original_quote: 爱德华兹·马克-克鲁尔的主要功绩便在于将数量众多且各有所长的艺术家们吸引到他的出版事业中。
+  claim_scope: basic_fact
+  accessed_date: null
+- evidence_id: evd-zig-zag-other-journals-002
+  field: 创作过程/刊物
+  source_id: ch30-latin-america-south
+  source_span: L128
+  original_quote: 在《蜿蜒》发行的几年间，他还引进了一些其他刊物，包括1908年的儿童杂志《青年》（El Peneca）和《奔跑者》（Corre-Viela）、1909年的艺术评论杂志《选择》（Selecta）和女性读物《家庭》（Familia）以及1913年的《太平洋杂志》（Pacifico Magazine）。
+  claim_scope: basic_fact
+  accessed_date: null
+- evidence_id: evd-zig-zag-other-journals-003
+  field: 创作过程/出售
+  source_id: ch30-latin-america-south
+  source_span: L128
+  original_quote: 1919年，爱德华兹转战其他行业，并将蜿蜒出版社出售给自己的竞争对手宇宙印刷公司的老板古斯塔夫·赫夫曼（Gustavo Helfmann）。
+  claim_scope: basic_fact
+  accessed_date: null

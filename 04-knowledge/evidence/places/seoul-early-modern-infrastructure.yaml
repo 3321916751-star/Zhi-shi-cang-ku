@@ -1,0 +1,32 @@
+# 证据表 · seoul-early-modern-infrastructure
+# 生成：scripts/build_evidence.py（evidence_id / source_id / source_span / original_quote 不要手改）
+# 手填：field =「<字段组>/<项目>」，claim_scope = 五级之一
+# 空 field 或空 claim_scope 视为未登记，check_evidence.py 报 E。
+schema_version: 1
+kind: evidence-table
+ku_id: places/seoul-early-modern-infrastructure.md
+ku_type: place
+doc_id: ch36-asia-japan
+independence_group: book_ch36-asia-japan
+evidence:
+- evidence_id: evd-seoul-early-modern-infrastructure-001
+  field: 创作过程/领先
+  source_id: ch36-asia-japan
+  source_span: L508
+  original_quote: 18世纪后期，受益于对外贸易，当时韩国的汉城，也就是韩国的首都，成为了东亚第一个拥有电力、汽车以及电报系统（图36.14）的城市。
+  claim_scope: basic_fact
+  accessed_date: null
+- evidence_id: evd-seoul-early-modern-infrastructure-002
+  field: 创作过程/企业
+  source_id: ch36-asia-japan
+  source_span: L508
+  original_quote: 这得益于韩美合资企业的发展，当时的韩美合资企业包括汉阳电力公司和汉阳电车公司。
+  claim_scope: basic_fact
+  accessed_date: null
+- evidence_id: evd-seoul-early-modern-infrastructure-003
+  field: 创作过程/农业
+  source_id: ch36-asia-japan
+  source_span: L508
+  original_quote: 除去这些新型工业，韩国原本是一个以农业为主导的国家，直到1910年，日本占领了韩国，并将其变为自己的殖民地。
+  claim_scope: basic_fact
+  accessed_date: null

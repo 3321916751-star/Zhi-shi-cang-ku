@@ -1,0 +1,46 @@
+# 证据表 · second-futurism
+# 生成：scripts/build_evidence.py（evidence_id / source_id / source_span / original_quote 不要手改）
+# 手填：field =「<字段组>/<项目>」，claim_scope = 五级之一
+# 空 field 或空 claim_scope 视为未登记，check_evidence.py 报 E。
+schema_version: 1
+kind: evidence-table
+ku_id: terms/second-futurism.md
+ku_type: term
+doc_id: ch27-italy-germany-ussr-portugal
+independence_group: book_ch27-italy-germany-ussr-portugal
+evidence:
+- evidence_id: evd-second-futurism-001
+  field: 基本信息/性质
+  source_id: ch27-italy-germany-ussr-portugal
+  source_span: L73
+  original_quote: 第一次世界大战前，墨索里尼和未来主义的奠基者菲利波·托马索·马里内蒂（Filippo Tommaso Marinetti）来往甚密。
+  claim_scope: basic_fact
+  accessed_date: null
+- evidence_id: evd-second-futurism-002
+  field: 创作过程/马里内蒂
+  source_id: ch27-italy-germany-ussr-portugal
+  source_span: L73
+  original_quote: 但与政治家相比，他更是一位诗人，他对变革的极端渴望很快与墨索里尼务实而有策略的方式形成了矛盾。
+  claim_scope: basic_fact
+  accessed_date: null
+- evidence_id: evd-second-futurism-003
+  field: 创作过程/特征
+  source_id: ch27-italy-germany-ussr-portugal
+  source_span: L75
+  original_quote: 他们属于后来所称的“第二未来主义运动”，以区别于早期的那场广受争议的先锋派艺术运动。
+  claim_scope: basic_fact
+  accessed_date: null
+- evidence_id: evd-second-futurism-004
+  field: 创作过程/飞行绘画
+  source_id: ch27-italy-germany-ussr-portugal
+  source_span: L75
+  original_quote: 尽管20世纪20年代的各种未来主义展览更多展现的是过去和现在，而不是未来，但马里内蒂在1929年确实举办了一场新的未来主义的宣言——“飞行绘画”展（Aeropittura），展出一些与航空相关的绘画和雕塑。
+  claim_scope: basic_fact
+  accessed_date: null
+- evidence_id: evd-second-futurism-005
+  field: 创作过程/飞行绘画
+  source_id: ch27-italy-germany-ussr-portugal
+  source_span: L75
+  original_quote: 未来主义对飞机和飞翔的兴趣与法西斯对飞行的兴趣如出一辙。
+  claim_scope: basic_fact
+  accessed_date: null

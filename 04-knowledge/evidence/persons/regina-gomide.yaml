@@ -1,0 +1,25 @@
+# 证据表 · regina-gomide
+# 生成：scripts/build_evidence.py（evidence_id / source_id / source_span / original_quote 不要手改）
+# 手填：field =「<字段组>/<项目>」，claim_scope = 五级之一
+# 空 field 或空 claim_scope 视为未登记，check_evidence.py 报 E。
+schema_version: 1
+kind: evidence-table
+ku_id: persons/regina-gomide.md
+ku_type: person
+doc_id: ch29-latin-america-caribbean
+independence_group: book_ch29-latin-america-caribbean
+evidence:
+- evidence_id: evd-regina-gomide-001
+  field: 创作过程/领域
+  source_id: ch29-latin-america-caribbean
+  source_span: L469
+  original_quote: 丽贾娜·戈米德则主要在各类装饰艺术领域进行创作。
+  claim_scope: basic_fact
+  accessed_date: null
+- evidence_id: evd-regina-gomide-002
+  field: 创作过程/作品
+  source_id: ch29-latin-america-caribbean
+  source_span: L469
+  original_quote: 她不仅创作了一些现代母题的枕头和挂毯，也曾设计过一些几何形状的地毯。
+  claim_scope: basic_fact
+  accessed_date: null

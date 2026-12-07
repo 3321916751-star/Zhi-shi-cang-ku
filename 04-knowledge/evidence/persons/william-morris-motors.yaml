@@ -1,0 +1,32 @@
+# 证据表 · william-morris-motors
+# 生成：scripts/build_evidence.py（evidence_id / source_id / source_span / original_quote 不要手改）
+# 手填：field =「<字段组>/<项目>」，claim_scope = 五级之一
+# 空 field 或空 claim_scope 视为未登记，check_evidence.py 报 E。
+schema_version: 1
+kind: evidence-table
+ku_id: persons/william-morris-motors.md
+ku_type: person
+doc_id: ch23-britain
+independence_group: book_ch23-britain
+evidence:
+- evidence_id: evd-william-morris-motors-001
+  field: 基本信息/身份
+  source_id: ch23-britain
+  source_span: L212
+  original_quote: 威廉·莫里斯（William Morris, 1877—1963）在开始向汽车生产转行前生产自行车，这里的莫里斯与工艺美术运动的创始人莫里斯要区分开来。
+  claim_scope: basic_fact
+  accessed_date: null
+- evidence_id: evd-william-morris-motors-002
+  field: 创作过程/策略
+  source_id: ch23-britain
+  source_span: L212
+  original_quote: 英国第一个汽车制造厂效仿亨利·福特（Henry Ford），重视汽车体量设计与低价销售，莫里斯努力了三年的汽车“牛津”（Oxford）在1913年开始进入市场。
+  claim_scope: basic_fact
+  accessed_date: null
+- evidence_id: evd-william-morris-motors-003
+  field: 评价与研究/定位
+  source_id: ch23-britain
+  source_span: L214
+  original_quote: 截至1924年，莫里斯超越了福特成为英国最大的汽车制造商。
+  claim_scope: basic_fact
+  accessed_date: null

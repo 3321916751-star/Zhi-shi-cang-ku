@@ -1,0 +1,32 @@
+# 证据表 · iran-e-bastan-magazine
+# 生成：scripts/build_evidence.py（evidence_id / source_id / source_span / original_quote 不要手改）
+# 手填：field =「<字段组>/<项目>」，claim_scope = 五级之一
+# 空 field 或空 claim_scope 视为未登记，check_evidence.py 报 E。
+schema_version: 1
+kind: evidence-table
+ku_id: publications/iran-e-bastan-magazine.md
+ku_type: publication
+doc_id: ch32-middle-east
+independence_group: book_ch32-middle-east
+evidence:
+- evidence_id: evd-iran-e-bastan-magazine-001
+  field: 创作过程/宣传
+  source_id: ch32-middle-east
+  source_span: L1039
+  original_quote: 有几家宣传杂志中也经常使用照片，如纳粹支持者萨义夫·阿扎德（Sayf Azad）编辑的《古代伊朗》（Iran-e Bastan, Ancient Iran）。
+  claim_scope: basic_fact
+  accessed_date: null
+- evidence_id: evd-iran-e-bastan-magazine-002
+  field: 创作过程/报头
+  source_id: ch32-middle-east
+  source_span: L1039
+  original_quote: 该杂志封面的报头包括了表现主义的nastaliq字体和表达伊朗古代辉煌的绘画，但是该形象和标题会令人误解。
+  claim_scope: basic_fact
+  accessed_date: null
+- evidence_id: evd-iran-e-bastan-magazine-003
+  field: 创作过程/描绘
+  source_id: ch32-middle-east
+  source_span: L1039
+  original_quote: 杂志声称要向外国人介绍伊朗，但是，它更多描 绘的却是第三帝国生活的照片描述。
+  claim_scope: basic_fact
+  accessed_date: null

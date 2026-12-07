@@ -1,0 +1,18 @@
+# 证据表 · guangdong-industrial-art-school
+# 生成：scripts/build_evidence.py（evidence_id / source_id / source_span / original_quote 不要手改）
+# 手填：field =「<字段组>/<项目>」，claim_scope = 五级之一
+# 空 field 或空 claim_scope 视为未登记，check_evidence.py 报 E。
+schema_version: 1
+kind: evidence-table
+ku_id: institutions/guangdong-industrial-art-school.md
+ku_type: institution
+doc_id: ch35-asia-china-siam
+independence_group: book_ch35-asia-china-siam
+evidence:
+- evidence_id: evd-guangdong-industrial-art-school-001
+  field: 创作过程/任命
+  source_id: ch35-asia-china-siam
+  source_span: L83
+  original_quote: 在广州，1917年重组后的国民党对南方地区有着绝对的掌控权，孙中山任命画家高剑父（Gao Jianfu, 1879—1951）负责广东省工业美术委员会（Industrial Art Commission of Guangdong province），并担任工业美术学校（Industrial Art School）校长。
+  claim_scope: basic_fact
+  accessed_date: null

@@ -1,0 +1,32 @@
+# 证据表 · 1867-paris-exhibition-cheap-design
+# 生成：scripts/build_evidence.py（evidence_id / source_id / source_span / original_quote 不要手改）
+# 手填：field =「<字段组>/<项目>」，claim_scope = 五级之一
+# 空 field 或空 claim_scope 视为未登记，check_evidence.py 报 E。
+schema_version: 1
+kind: evidence-table
+ku_id: events/1867-paris-exhibition-cheap-design.md
+ku_type: event
+doc_id: ch11-exhibitions-europe
+independence_group: book_ch11-exhibitions-europe
+evidence:
+- evidence_id: evd-1867-paris-exhibition-cheap-design-001
+  field: 创作过程/内容
+  source_id: ch11-exhibitions-europe
+  source_span: L30
+  original_quote: 在 1867 年的世界博览会中，拿破仑三世对于贫民生活的担 忧非常明显。
+  claim_scope: source_claim
+  accessed_date: null
+- evidence_id: evd-1867-paris-exhibition-cheap-design-002
+  field: 评价与研究/转向
+  source_id: ch11-exhibitions-europe
+  source_span: L30
+  original_quote: 如历史学家保罗·格林哈尔希（Paul Greenhalgh）所注意到的，展览中对于为劳动阶级而设计的强调将焦点从对风格的质疑转向了设计的社会目的。
+  claim_scope: source_claim
+  accessed_date: null
+- evidence_id: evd-1867-paris-exhibition-cheap-design-003
+  field: 创作过程/规模
+  source_id: ch11-exhibitions-europe
+  source_span: L30
+  original_quote: 尽管这可能很容易就表现为屈尊俯就，500家法国及一些其他国家公司的廉价商品的展示无疑凸显了廉价商品市场的重要性。
+  claim_scope: basic_fact
+  accessed_date: null

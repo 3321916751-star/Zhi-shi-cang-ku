@@ -1,0 +1,53 @@
+# 证据表 · guido-marangoni
+# 生成：scripts/build_evidence.py（evidence_id / source_id / source_span / original_quote 不要手改）
+# 手填：field =「<字段组>/<项目>」，claim_scope = 五级之一
+# 空 field 或空 claim_scope 视为未登记，check_evidence.py 报 E。
+schema_version: 1
+kind: evidence-table
+ku_id: persons/guido-marangoni.md
+ku_type: person
+doc_id: ch27-italy-germany-ussr-portugal
+independence_group: book_ch27-italy-germany-ussr-portugal
+evidence:
+- evidence_id: evd-guido-marangoni-001
+  field: 基本信息/身份
+  source_id: ch27-italy-germany-ussr-portugal
+  source_span: L139
+  original_quote: 组织者中有一位是艺术批评家和出版商吉都·马瑞高尼（Guido Marangoni，生卒不详）。
+  claim_scope: basic_fact
+  accessed_date: null
+- evidence_id: evd-guido-marangoni-002
+  field: 创作过程/人道主义协会
+  source_id: ch27-italy-germany-ussr-portugal
+  source_span: L139
+  original_quote: “人道主义协会”在1893年成立于米兰，致力于改善工人阶级的生活条件。
+  claim_scope: basic_fact
+  accessed_date: null
+- evidence_id: evd-guido-marangoni-003
+  field: 创作过程/人道主义协会
+  source_id: ch27-italy-germany-ussr-portugal
+  source_span: L139
+  original_quote: 这所学校的理念来自威廉·莫里斯的艺术与手工艺的思想，吸引了一些米兰顶级的家具设计师和装饰艺术家任教，其中包括都里奥·坎贝尔洛蒂（Duilio Cambellotti, 1876—1960）和亚历山德罗·马祖考 特历（Alessandro Mazzucotelli, 1865—1938）。
+  claim_scope: basic_fact
+  accessed_date: null
+- evidence_id: evd-guido-marangoni-004
+  field: 创作过程/ISIA
+  source_id: ch27-italy-germany-ussr-portugal
+  source_span: L141
+  original_quote: 在几年间，这两件事都在蒙扎小镇得以实现，1921年开办了学校，1923年举办了展览。
+  claim_scope: basic_fact
+  accessed_date: null
+- evidence_id: evd-guido-marangoni-005
+  field: 创作过程/ISIA
+  source_id: ch27-italy-germany-ussr-portugal
+  source_span: L141
+  original_quote: 这所叫作ISIA（国家艺术工业学院）的学校，历史学家安提·潘塞拉（Anty Pansera）将它比作意大利的包豪斯，很快发展了一套课程，从培养本地手工艺转向教授现代应用艺术。
+  claim_scope: basic_fact
+  accessed_date: null
+- evidence_id: evd-guido-marangoni-006
+  field: 评价与研究/定位
+  source_id: ch27-italy-germany-ussr-portugal
+  source_span: L141
+  original_quote: 虽然意大利也有其他一些应用艺术学校，但ISIA成为了其中最重视为当代世界培养设计人才的。
+  claim_scope: basic_fact
+  accessed_date: null

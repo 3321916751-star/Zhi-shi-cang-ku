@@ -1,0 +1,19 @@
+# 证据表 · liangyou-and-womens-pictorials
+# 生成：scripts/build_evidence.py（evidence_id / source_id / source_span / original_quote 不要手改）
+# 手填：field =「<字段组>/<项目>」，claim_scope = 五级之一
+# 空 field 或空 claim_scope 视为未登记，check_evidence.py 报 E。
+schema_version: 1
+kind: evidence-table
+ku_id: publications/liangyou-and-womens-pictorials.md
+ku_type: publication
+doc_id: ch35-asia-china-siam
+independence_group: book_ch35-asia-china-siam
+evidence:
+- evidence_id: evd-liangyou-and-womens-pictorials-001
+  field: 创作过程/推动
+  source_id: ch35-asia-china-siam
+  source_span: L236
+  original_quote: 虽然《良友画报》中的大部分文章和主题都与女性有着密切的联系，杂志却并非针对她们而设，不过，它毫无疑问地对其他出版物起到了推动作用，如《妇女杂志》（The Ladies' Journal）、《紫罗兰》（Violet）和《妇人画报》（The Woman's Pictorial），虽然它们部分地使用了女性的照片来设计封面，但人们却将它们视作多样的展示媒介，从杭稗英工作室的月份牌人物像，到看似直接来自巴黎《时尚品味杂志》（Gazette
+    du Bon Ton）中的装饰艺术风格绘画，都在这些杂志上有所表现。
+  claim_scope: basic_fact
+  accessed_date: null

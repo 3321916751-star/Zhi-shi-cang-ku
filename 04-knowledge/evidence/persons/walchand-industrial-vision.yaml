@@ -1,0 +1,39 @@
+# 证据表 · walchand-industrial-vision
+# 生成：scripts/build_evidence.py（evidence_id / source_id / source_span / original_quote 不要手改）
+# 手填：field =「<字段组>/<项目>」，claim_scope = 五级之一
+# 空 field 或空 claim_scope 视为未登记，check_evidence.py 报 E。
+schema_version: 1
+kind: evidence-table
+ku_id: persons/walchand-industrial-vision.md
+ku_type: person
+doc_id: ch34-asia-india-burma
+independence_group: book_ch34-asia-india-burma
+evidence:
+- evidence_id: evd-walchand-industrial-vision-001
+  field: 创作过程/竞争
+  source_id: ch34-asia-india-burma
+  source_span: L167
+  original_quote: 塔塔、沃尔昌德以及柏拉都是富有见地的企业家，他们坚信印度一旦独立，必将与早已完成工业化进程的国家展开竞争。
+  claim_scope: basic_fact
+  accessed_date: null
+- evidence_id: evd-walchand-industrial-vision-002
+  field: 创作过程/自主
+  source_id: ch34-asia-india-burma
+  source_span: L167
+  original_quote: 在1943年的一次演讲中，沃尔昌德憧憬着印度终有一天不再依赖进口，而是能够自主生产汽车、飞机、公共汽车、机车、火车车厢、轮船以及其他所有进步工业文化中的产品。
+  claim_scope: basic_fact
+  accessed_date: null
+- evidence_id: evd-walchand-industrial-vision-003
+  field: 创作过程/繁荣
+  source_id: ch34-asia-india-burma
+  source_span: L167
+  original_quote: 于他而言，印度一旦能够自主设计和生产产品，便一定能够缓解贫困的面貌，并带领所有人走向富裕繁荣的生活。
+  claim_scope: basic_fact
+  accessed_date: null
+- evidence_id: evd-walchand-industrial-vision-004
+  field: 创作过程/社会
+  source_id: ch34-asia-india-burma
+  source_span: L167
+  original_quote: 带着无尽的渴望，沃尔昌德将工业化与大生产的能力视作社会进步的表现，他试图从整个社会的层面去改良印度资本主义，而非仅为少数人累积财富。
+  claim_scope: basic_fact
+  accessed_date: null

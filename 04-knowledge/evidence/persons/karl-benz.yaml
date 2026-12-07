@@ -1,0 +1,46 @@
+# 证据表 · karl-benz
+# 生成：scripts/build_evidence.py（evidence_id / source_id / source_span / original_quote 不要手改）
+# 手填：field =「<字段组>/<项目>」，claim_scope = 五级之一
+# 空 field 或空 claim_scope 视为未登记，check_evidence.py 报 E。
+schema_version: 1
+kind: evidence-table
+ku_id: persons/karl-benz.md
+ku_type: person
+doc_id: ch17-modern-design
+independence_group: book_ch17-modern-design
+evidence:
+- evidence_id: evd-karl-benz-001
+  field: 题名/中文名
+  source_id: ch17-modern-design
+  source_span: L34
+  original_quote: 1834—1900年）、威廉·迈巴赫（Wilhelm Maybach, 1846—1929年）以及卡尔·本茨（Karl Benz, 1844—1929年）在19世纪80年代中期完善了内燃机并制造出第一批机动车。
+  claim_scope: basic_fact
+  accessed_date: null
+- evidence_id: evd-karl-benz-002
+  field: 创作过程/三轮车
+  source_id: ch17-modern-design
+  source_span: L34
+  original_quote: 次年，本茨设计制作了一辆由发动机驱动的三轮燃油汽车（图17.01），这在汽油动力汽车生产领域，本茨是功不可没的。
+  claim_scope: basic_fact
+  accessed_date: null
+- evidence_id: evd-karl-benz-003
+  field: 创作过程/试驾
+  source_id: ch17-modern-design
+  source_span: L34
+  original_quote: 起初众人对他的这项发明持怀疑态度，但在他妻子和两个儿子共乘完成了65英里的试驾之后，大众开始购买这款车。
+  claim_scope: basic_fact
+  accessed_date: null
+- evidence_id: evd-karl-benz-004
+  field: 创作过程/系列
+  source_id: ch17-modern-design
+  source_span: L36
+  original_quote: 次年，本茨的奔驰一号系列获得专利，这也是第一辆系列型汽车。
+  claim_scope: basic_fact
+  accessed_date: null
+- evidence_id: evd-karl-benz-005
+  field: 创作过程/公交
+  source_id: ch17-modern-design
+  source_span: L36
+  original_quote: 两年后，本茨的公司生产了第一台机动公交车，在很多城市中最终取代了早期公共交通系统中的马车。
+  claim_scope: basic_fact
+  accessed_date: null

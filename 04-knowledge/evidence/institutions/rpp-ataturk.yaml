@@ -1,0 +1,39 @@
+# 证据表 · rpp-ataturk
+# 生成：scripts/build_evidence.py（evidence_id / source_id / source_span / original_quote 不要手改）
+# 手填：field =「<字段组>/<项目>」，claim_scope = 五级之一
+# 空 field 或空 claim_scope 视为未登记，check_evidence.py 报 E。
+schema_version: 1
+kind: evidence-table
+ku_id: institutions/rpp-ataturk.md
+ku_type: institution
+doc_id: ch32-middle-east
+independence_group: book_ch32-middle-east
+evidence:
+- evidence_id: evd-rpp-ataturk-001
+  field: 创作过程/建党
+  source_id: ch32-middle-east
+  source_span: L31
+  original_quote: 阿塔图尔克与一群拥护西方文化的知识分子创建了自己的政党，即革命人民党（Revolutionary People's Party，RPP），自上而下实行了阿塔图尔克的改革举措，促使革命人民党在文化、法律、经济领域畅通无阻地实行变革。
+  claim_scope: basic_fact
+  accessed_date: null
+- evidence_id: evd-rpp-ataturk-002
+  field: 创作过程/商业银行
+  source_id: ch32-middle-east
+  source_span: L31
+  original_quote: 1924年，阿塔图尔克创立了Iş Bankası（一家私营商业银行与金融机构）。
+  claim_scope: basic_fact
+  accessed_date: null
+- evidence_id: evd-rpp-ataturk-003
+  field: 创作过程/工业银行
+  source_id: ch32-middle-east
+  source_span: L31
+  original_quote: 次年，国民议会成立国有土耳其工业和矿业银行，培育国有工业发展。
+  claim_scope: basic_fact
+  accessed_date: null
+- evidence_id: evd-rpp-ataturk-004
+  field: 创作过程/行会
+  source_id: ch32-middle-east
+  source_span: L31
+  original_quote: 行会被赋予了一系列权力，如促进手工艺品和交易、教授学徒和提升工匠的技能，以及从总体上提高手工艺人的就业条件等。
+  claim_scope: basic_fact
+  accessed_date: null

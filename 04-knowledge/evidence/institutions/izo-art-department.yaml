@@ -1,0 +1,39 @@
+# 证据表 · izo-art-department
+# 生成：scripts/build_evidence.py（evidence_id / source_id / source_span / original_quote 不要手改）
+# 手填：field =「<字段组>/<项目>」，claim_scope = 五级之一
+# 空 field 或空 claim_scope 视为未登记，check_evidence.py 报 E。
+schema_version: 1
+kind: evidence-table
+ku_id: institutions/izo-art-department.md
+ku_type: institution
+doc_id: ch20-soviet-union
+independence_group: book_ch20-soviet-union
+evidence:
+- evidence_id: evd-izo-art-department-001
+  field: 基本信息/性质
+  source_id: ch20-soviet-union
+  source_span: L126
+  original_quote: 为了完成广泛的教育任务，委员会设立了艺术部。
+  claim_scope: basic_fact
+  accessed_date: null
+- evidence_id: evd-izo-art-department-002
+  field: 创作过程/职责
+  source_id: ch20-soviet-union
+  source_span: L126
+  original_quote: 该部的责任包括组织各种美术展会，设立新博物馆并且推行应用艺术。
+  claim_scope: basic_fact
+  accessed_date: null
+- evidence_id: evd-izo-art-department-003
+  field: 评价与研究/地位
+  source_id: ch20-soviet-union
+  source_span: L105
+  original_quote: 内战期间，践行先锋派画风的两大重要中心一个是位于大规模犹太人居住地——栅栏区（Pale of Settlement）的维特伯斯克艺术学院（The Vitebsk Art Institute），另一个是人民教育委员会的艺术部（IZO）。
+  claim_scope: basic_fact
+  accessed_date: null
+- evidence_id: evd-izo-art-department-004
+  field: 创作过程/目标
+  source_id: ch20-soviet-union
+  source_span: L132
+  original_quote: 1920年3月由艺术部设立的“艺术文化学院”（INKhUK）就是争论的中心。
+  claim_scope: basic_fact
+  accessed_date: null

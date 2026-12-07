@@ -1,0 +1,39 @@
+# 证据表 · cape-cottage-furniture
+# 生成：scripts/build_evidence.py（evidence_id / source_id / source_span / original_quote 不要手改）
+# 手填：field =「<字段组>/<项目>」，claim_scope = 五级之一
+# 空 field 或空 claim_scope 视为未登记，check_evidence.py 报 E。
+schema_version: 1
+kind: evidence-table
+ku_id: works/cape-cottage-furniture.md
+ku_type: work
+doc_id: ch33-africa
+independence_group: book_ch33-africa
+evidence:
+- evidence_id: evd-cape-cottage-furniture-001
+  field: 创作过程/优势
+  source_id: ch33-africa
+  source_span: L270
+  original_quote: 20世纪初，开普敦及其周边地区仍然是南非主要的家具生产区域，主要是由于开普家具制造的悠久传统，并且该市拥有大量本土木材和丰 富的熟练劳动力供应。
+  claim_scope: basic_fact
+  accessed_date: null
+- evidence_id: evd-cape-cottage-furniture-002
+  field: 创作过程/生产
+  source_id: ch33-africa
+  source_span: L270
+  original_quote: 开普敦生产商能够与美国大急流城、密歇根州的公司相媲美，为家庭、学校、教堂和办公室生产家具。
+  claim_scope: basic_fact
+  accessed_date: null
+- evidence_id: evd-cape-cottage-furniture-003
+  field: 创作过程/风格
+  source_id: ch33-africa
+  source_span: L270
+  original_quote: 它生产的家具中，大部分的风格简单朴素，因而被称为“乡村家具”（cottage furniture）。
+  claim_scope: basic_fact
+  accessed_date: null
+- evidence_id: evd-cape-cottage-furniture-004
+  field: 创作过程/乔斯林
+  source_id: ch33-africa
+  source_span: L270
+  original_quote: 在约翰内斯堡，乔斯林的约翰内斯堡（Jocelyne's of Johannesburg）拥有自己的设计人员，生产的纯木家具包括餐边柜、安乐椅、梳妆台和茶叶罐，专门针对中产阶级市场。
+  claim_scope: basic_fact
+  accessed_date: null

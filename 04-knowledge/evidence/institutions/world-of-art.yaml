@@ -1,0 +1,26 @@
+# 证据表 · world-of-art
+# 生成：scripts/build_evidence.py（evidence_id / source_id / source_span / original_quote 不要手改）
+# 手填：field =「<字段组>/<项目>」，claim_scope = 五级之一
+# 空 field 或空 claim_scope 视为未登记，check_evidence.py 报 E。
+schema_version: 1
+kind: evidence-table
+ku_id: institutions/world-of-art.md
+ku_type: institution
+doc_id: ch20-soviet-union
+independence_group: book_ch20-soviet-union
+evidence:
+- evidence_id: evd-world-of-art-001
+  field: 基本信息/性质
+  source_id: ch20-soviet-union
+  source_span: L12
+  original_quote: 一些漫画家像谢罗夫一样，成为“艺术世界”（World of Art）的成员。
+  claim_scope: basic_fact
+  accessed_date: null
+- evidence_id: evd-world-of-art-002
+  field: 创作过程/成员
+  source_id: ch20-soviet-union
+  source_span: L27
+  original_quote: 在“艺术世界”团体中为讽刺期刊创作漫画的画家有鲍里斯·安斯菲尔德（Boris Anisfeld, 1879—1973）、伊凡·比利平（Ivan Bilibin, 1876—1942）、姆斯季斯拉夫·多布金斯基（Mstislav Dobuzhinsky, 1875—1957）、叶夫根尼·兰瑟（Yevgeny Lancere, 1875—1946）和鲍里斯·库斯妥基耶夫（Boris
+    Kustodiev, 1878—1927）。
+  claim_scope: basic_fact
+  accessed_date: null

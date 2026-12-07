@@ -1,0 +1,25 @@
+# 证据表 · persian-script-and-nastaliq
+# 生成：scripts/build_evidence.py（evidence_id / source_id / source_span / original_quote 不要手改）
+# 手填：field =「<字段组>/<项目>」，claim_scope = 五级之一
+# 空 field 或空 claim_scope 视为未登记，check_evidence.py 报 E。
+schema_version: 1
+kind: evidence-table
+ku_id: terms/persian-script-and-nastaliq.md
+ku_type: term
+doc_id: ch32-middle-east
+independence_group: book_ch32-middle-east
+evidence:
+- evidence_id: evd-persian-script-and-nastaliq-001
+  field: 创作过程/语言
+  source_id: ch32-middle-east
+  source_span: L1001
+  original_quote: 波斯的语言是波斯语，自7世纪阿拉伯人占领波斯后，采用阿拉伯语书写。
+  claim_scope: basic_fact
+  accessed_date: null
+- evidence_id: evd-persian-script-and-nastaliq-002
+  field: 创作过程/字体
+  source_id: ch32-middle-east
+  source_span: L1001
+  original_quote: 传统的波斯字体是一种比较潦草的书写风格，比Naskh字体更为流畅，被用来书写信件和官方文件，Naskh字体成为了阿拉伯字体设计的标准样式（图32.44）。
+  claim_scope: basic_fact
+  accessed_date: null

@@ -1,0 +1,74 @@
+# 证据表 · papyrus
+# 生成：scripts/build_evidence.py（evidence_id / source_id / source_span / original_quote 不要手改）
+# 手填：field =「<字段组>/<项目>」，claim_scope = 五级之一
+# 空 field 或空 claim_scope 视为未登记，check_evidence.py 报 E。
+schema_version: 1
+kind: evidence-table
+ku_id: terms/papyrus.md
+ku_type: term
+doc_id: ch02-early-civilizations
+independence_group: book_ch02-early-civilizations
+evidence:
+- evidence_id: evd-papyrus-001
+  field: 评价与研究/本章评价
+  source_id: ch02-early-civilizations
+  source_span: L136
+  original_quote: 然而，埃及人发展了一种与苏美尔人相比更实用的记录书写方式。
+  claim_scope: basic_fact
+  accessed_date: null
+- evidence_id: evd-papyrus-002
+  field: 释义/制法
+  source_id: ch02-early-civilizations
+  source_span: L136
+  original_quote: 这种材料是将纸莎草植物编制成薄条带，浸湿后在阳光下晒干，以便胶状的植物汁液将纸莎草条带黏合在一起。
+  claim_scope: basic_fact
+  accessed_date: null
+- evidence_id: evd-papyrus-003
+  field: 名称/得名
+  source_id: ch02-early-civilizations
+  source_span: L136
+  original_quote: “纸莎草纸”（papyrus）得名于同名植物，这种材料发展出一种保存信息的新事物：书。
+  claim_scope: basic_fact
+  accessed_date: null
+- evidence_id: evd-papyrus-004
+  field: 释义/成品形态
+  source_id: ch02-early-civilizations
+  source_span: L136
+  original_quote: 其过渡形式是埃及卷轴，记录员在上面用最早被称为“祭祀体”（hieratic）的流线型象形文字来记录文本。
+  claim_scope: basic_fact
+  accessed_date: null
+- evidence_id: evd-papyrus-005
+  field: 历史用法/后续字体
+  source_id: ch02-early-civilizations
+  source_span: L136
+  original_quote: 这使得之后出现的更受欢迎且更容易驾驭的书写形式被希腊人称为“世俗体”（demotic）。
+  claim_scope: basic_fact
+  accessed_date: null
+- evidence_id: evd-papyrus-006
+  field: 历史用法/图文组合
+  source_id: ch02-early-civilizations
+  source_span: L138
+  original_quote: 埃及人开始将文本和图片组合在一起，意识到图像可以在叙述时对更抽象的象形文字符号进行补充。
+  claim_scope: basic_fact
+  accessed_date: null
+- evidence_id: evd-papyrus-007
+  field: 历史用法/文本实例
+  source_id: ch02-early-civilizations
+  source_span: L138
+  original_quote: 最著名的埃及卷轴是《死亡之书》（Book of the Dead），它是被放置于死者陵墓之中用来帮助死者在来世渡过难关的一段咒语。
+  claim_scope: basic_fact
+  accessed_date: null
+- evidence_id: evd-papyrus-008
+  field: 历史用法/抄本制度
+  source_id: ch02-early-civilizations
+  source_span: L138
+  original_quote: 《死亡之书》不止有一个版本，因为一些富人委托制作了属于他们自己的抄本。
+  claim_scope: basic_fact
+  accessed_date: null
+- evidence_id: evd-papyrus-009
+  field: 来源实例/制作分工
+  source_id: ch02-early-civilizations
+  source_span: L138
+  original_quote: 抄写员记录象形文字文本，艺术家用有限的几种有色颜料绘制图片，他们共同制作了这些精美的卷轴。
+  claim_scope: basic_fact
+  accessed_date: null

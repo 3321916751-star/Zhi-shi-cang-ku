@@ -1,0 +1,46 @@
+# 证据表 · chile-book-publishing
+# 生成：scripts/build_evidence.py（evidence_id / source_id / source_span / original_quote 不要手改）
+# 手填：field =「<字段组>/<项目>」，claim_scope = 五级之一
+# 空 field 或空 claim_scope 视为未登记，check_evidence.py 报 E。
+schema_version: 1
+kind: evidence-table
+ku_id: terms/chile-book-publishing.md
+ku_type: term
+doc_id: ch30-latin-america-south
+independence_group: book_ch30-latin-america-south
+evidence:
+- evidence_id: evd-chile-book-publishing-001
+  field: 创作过程/增长
+  source_id: ch30-latin-america-south
+  source_span: L136
+  original_quote: 除了日渐增长的杂志数量，20世纪20年代和30年代，书籍的发行量也得到了显著增长。
+  claim_scope: basic_fact
+  accessed_date: null
+- evidence_id: evd-chile-book-publishing-002
+  field: 创作过程/转移
+  source_id: ch30-latin-america-south
+  source_span: L136
+  original_quote: 早期像塞万提斯印刷、宇宙印刷公司和巴塞罗那平版印刷此类既是出版商又是印刷者的大型印刷企业，把部分文学市场拱手让给了既出版书 籍又发行杂志的新兴出版社，如蜿蜒出版社，以及埃尔西利亚出版社（Editorial Ercilla），一家拥有堪与《蜿蜒》匹敌的自营插图杂志的书籍出版商。
+  claim_scope: basic_fact
+  accessed_date: null
+- evidence_id: evd-chile-book-publishing-003
+  field: 创作过程/出版社
+  source_id: ch30-latin-america-south
+  source_span: L136
+  original_quote: 其他大型图书出版商包括奥西里斯出版社（Editorial Osiris）、纳西门托出版社（Editorial Nascimento）和文化出版社（Editorial Cultura）。
+  claim_scope: basic_fact
+  accessed_date: null
+- evidence_id: evd-chile-book-publishing-004
+  field: 创作过程/忽视
+  source_id: ch30-latin-america-south
+  source_span: L136
+  original_quote: 然而，如伯纳德·苏伯利克斯所论及的那样，大多数出版商并没有重视自家书籍或封面的设计。
+  claim_scope: basic_fact
+  accessed_date: null
+- evidence_id: evd-chile-book-publishing-005
+  field: 创作过程/例外
+  source_id: ch30-latin-america-south
+  source_span: L136
+  original_quote: 唯一例外的是纳西门托出版社，它相当重视印刷和排版。
+  claim_scope: basic_fact
+  accessed_date: null

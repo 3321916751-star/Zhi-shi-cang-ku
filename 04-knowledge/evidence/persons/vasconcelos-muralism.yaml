@@ -1,0 +1,32 @@
+# 证据表 · vasconcelos-muralism
+# 生成：scripts/build_evidence.py（evidence_id / source_id / source_span / original_quote 不要手改）
+# 手填：field =「<字段组>/<项目>」，claim_scope = 五级之一
+# 空 field 或空 claim_scope 视为未登记，check_evidence.py 报 E。
+schema_version: 1
+kind: evidence-table
+ku_id: persons/vasconcelos-muralism.md
+ku_type: person
+doc_id: ch29-latin-america-caribbean
+independence_group: book_ch29-latin-america-caribbean
+evidence:
+- evidence_id: evd-vasconcelos-muralism-001
+  field: 创作过程/发起
+  source_id: ch29-latin-america-caribbean
+  source_span: L192
+  original_quote: 瓦斯康塞洛斯也是墨西哥壁画运动的发起人。
+  claim_scope: basic_fact
+  accessed_date: null
+- evidence_id: evd-vasconcelos-muralism-002
+  field: 创作过程/聘用
+  source_id: ch29-latin-america-caribbean
+  source_span: L192
+  original_quote: 他聘用了许多艺术家如迭戈·里弗拉（Diego Rivera）、乔斯·奥罗兹科（José Orozco）和戴维·阿尔法罗·锡奎罗斯（David Alfaro Siquieros）等在学校里及墨西哥城里的新公共教育秘书处（Secretariat of Public Education）创作壁画。
+  claim_scope: basic_fact
+  accessed_date: null
+- evidence_id: evd-vasconcelos-muralism-003
+  field: 创作过程/题材
+  source_id: ch29-latin-america-caribbean
+  source_span: L192
+  original_quote: 瓦斯康塞洛斯鼓励壁画家们利用本土题材创作，并将之作为一种强调民族身份的手段，体现对拉丁人民精神的忠实。
+  claim_scope: basic_fact
+  accessed_date: null

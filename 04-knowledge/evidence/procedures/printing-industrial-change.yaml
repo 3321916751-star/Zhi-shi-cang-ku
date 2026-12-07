@@ -1,0 +1,32 @@
+# 证据表 · printing-industrial-change
+# 生成：scripts/build_evidence.py（evidence_id / source_id / source_span / original_quote 不要手改）
+# 手填：field =「<字段组>/<项目>」，claim_scope = 五级之一
+# 空 field 或空 claim_scope 视为未登记，check_evidence.py 报 E。
+schema_version: 1
+kind: evidence-table
+ku_id: procedures/printing-industrial-change.md
+ku_type: procedure
+doc_id: ch09-exhibitions-britain
+independence_group: book_ch09-exhibitions-britain
+evidence:
+- evidence_id: evd-printing-industrial-change-001
+  field: 创作过程/设备
+  source_id: ch09-exhibitions-britain
+  source_span: L183
+  original_quote: 与英国所有的贸易一样，印刷业也深受工业革命的影响，印刷业的变革因素包括两个方面：第一，新式印刷设备的引进，特别是斯坦霍普印刷机以及后来柯尼希（Koenig）团队发明的蒸汽平版印刷机，使得短时期完成印刷任务成为可能，也为出版社减轻了工作流程上的压力；第二，当时对于印刷品的需求巨大，如报纸和期刊、传单和大型墙体海报等。
+  claim_scope: basic_fact
+  accessed_date: null
+- evidence_id: evd-printing-industrial-change-002
+  field: 创作过程/社会条件
+  source_id: ch09-exhibitions-britain
+  source_span: L183
+  original_quote: 城市生活的扩张则支撑了消费文化的发展，也促使更多人口在城市聚集。
+  claim_scope: source_claim
+  accessed_date: null
+- evidence_id: evd-printing-industrial-change-003
+  field: 评价与研究/结果
+  source_id: ch09-exhibitions-britain
+  source_span: L183
+  original_quote: 19世纪下半叶，广告成为联系商家与潜在消费者的纽带，它带动了产品、服务和娱乐业的稳步发展。
+  claim_scope: source_claim
+  accessed_date: null

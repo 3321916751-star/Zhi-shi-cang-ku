@@ -1,0 +1,39 @@
+# 证据表 · thoreau-macdonald
+# 生成：scripts/build_evidence.py（evidence_id / source_id / source_span / original_quote 不要手改）
+# 手填：field =「<字段组>/<项目>」，claim_scope = 五级之一
+# 空 field 或空 claim_scope 视为未登记，check_evidence.py 报 E。
+schema_version: 1
+kind: evidence-table
+ku_id: persons/thoreau-macdonald.md
+ku_type: person
+doc_id: ch31-commonwealth
+independence_group: book_ch31-commonwealth
+evidence:
+- evidence_id: evd-thoreau-macdonald-001
+  field: 创作过程/专攻
+  source_id: ch31-commonwealth
+  source_span: L213
+  original_quote: 麦克唐纳之子梭罗（Toreau, 1905—1989）也是一名商业艺术家，他专攻书籍设计和插画。
+  claim_scope: basic_fact
+  accessed_date: null
+- evidence_id: evd-thoreau-macdonald-002
+  field: 创作过程/色盲
+  source_id: ch31-commonwealth
+  source_span: L213
+  original_quote: 由于是名色盲患者，梭罗凭借着自己的黑白钢 笔和墨水画而出名。
+  claim_scope: basic_fact
+  accessed_date: null
+- evidence_id: evd-thoreau-macdonald-003
+  field: 创作过程/技巧
+  source_id: ch31-commonwealth
+  source_span: L213
+  original_quote: 和父亲一样，梭罗有着娴熟的刻字和绘画的技巧。
+  claim_scope: basic_fact
+  accessed_date: null
+- evidence_id: evd-thoreau-macdonald-004
+  field: 创作过程/崇拜
+  source_id: ch31-commonwealth
+  source_span: L213
+  original_quote: 他崇拜英国和美国当代刻字艺术家和印刷字体设计师，如爱德华·约翰斯顿（Edward Johnston）、埃里克·吉尔（Eric Gill）、威廉·阿迪森·道维金斯（William Addison Dwiggins）和弗雷德·古迪（Fred Goudy）。
+  claim_scope: basic_fact
+  accessed_date: null

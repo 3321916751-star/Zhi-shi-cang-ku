@@ -1,0 +1,39 @@
+# 证据表 · uruguay-industry-exhibitions
+# 生成：scripts/build_evidence.py（evidence_id / source_id / source_span / original_quote 不要手改）
+# 手填：field =「<字段组>/<项目>」，claim_scope = 五级之一
+# 空 field 或空 claim_scope 视为未登记，check_evidence.py 报 E。
+schema_version: 1
+kind: evidence-table
+ku_id: events/uruguay-industry-exhibitions.md
+ku_type: event
+doc_id: ch30-latin-america-south
+independence_group: book_ch30-latin-america-south
+evidence:
+- evidence_id: evd-uruguay-industry-exhibitions-001
+  field: 创作过程/展览
+  source_id: ch30-latin-america-south
+  source_span: L476
+  original_quote: 1928年的国家工业展览会（Exposición de las Industrias Nacionales）和1931年的乌拉圭周（Semana Uruguaya）使国家工业得到了推广。
+  claim_scope: basic_fact
+  accessed_date: null
+- evidence_id: evd-uruguay-industry-exhibitions-002
+  field: 创作过程/成立
+  source_id: ch30-latin-america-south
+  source_span: L476
+  original_quote: 随着工业艺术课程在全国的成功普及，政府在1942年成立了新的机构——工作大学（Universidad del Trabajo）。
+  claim_scope: basic_fact
+  accessed_date: null
+- evidence_id: evd-uruguay-industry-exhibitions-003
+  field: 创作过程/推手
+  source_id: ch30-latin-america-south
+  source_span: L476
+  original_quote: 何塞·F.阿里亚斯博士（José F. Arias，生卒不详）是该大学成立的主要推手，早在1925年他就提出过要建立这样一所大学。
+  claim_scope: basic_fact
+  accessed_date: null
+- evidence_id: evd-uruguay-industry-exhibitions-004
+  field: 创作过程/声望
+  source_id: ch30-latin-america-south
+  source_span: L476
+  original_quote: 阿里亚斯是一位政府官员，一直试图提高技术教育的声望，反对轻视工业学校的倾向。
+  claim_scope: basic_fact
+  accessed_date: null

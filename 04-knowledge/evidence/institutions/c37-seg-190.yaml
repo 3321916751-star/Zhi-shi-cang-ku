@@ -1,0 +1,32 @@
+# 证据表 · c37-seg-190
+# 生成：scripts/build_evidence.py（evidence_id / source_id / source_span / original_quote 不要手改）
+# 手填：field =「<字段组>/<项目>」，claim_scope = 五级之一
+# 空 field 或空 claim_scope 视为未登记，check_evidence.py 报 E。
+schema_version: 1
+kind: evidence-table
+ku_id: institutions/c37-seg-190.md
+ku_type: institution
+doc_id: ch37-second-world-war
+independence_group: book_ch37-second-world-war
+evidence:
+- evidence_id: evd-c37-seg-190-001
+  field: 创作过程/要点1
+  source_id: ch37-second-world-war
+  source_span: L542
+  original_quote: 机械工程师查尔斯·斯塔克·德拉普尔（Charles Stark Draper, 1901—1987）为首的仪表实验室主要从事指挥和控制系统研究。
+  claim_scope: basic_fact
+  accessed_date: null
+- evidence_id: evd-c37-seg-190-002
+  field: 创作过程/要点2
+  source_id: ch37-second-world-war
+  source_span: L542
+  original_quote: 德拉普尔在20世纪20年代末开始在麻省理工学院教授飞行仪器，并且成为该领域的领先专家。
+  claim_scope: basic_fact
+  accessed_date: null
+- evidence_id: evd-c37-seg-190-003
+  field: 创作过程/要点3
+  source_id: ch37-second-world-war
+  source_span: L542
+  original_quote: 德拉普尔实验室的关键发明马克14瞄准器是一个与伺服系统实验室合作设计的小型光学装置设计，它使用了陀螺装置来提高高射炮的精准度。
+  claim_scope: basic_fact
+  accessed_date: null

@@ -1,0 +1,32 @@
+# 证据表 · hungarian-quality-work-association
+# 生成：scripts/build_evidence.py（evidence_id / source_id / source_span / original_quote 不要手改）
+# 手填：field =「<字段组>/<项目>」，claim_scope = 五级之一
+# 空 field 或空 claim_scope 视为未登记，check_evidence.py 报 E。
+schema_version: 1
+kind: evidence-table
+ku_id: institutions/hungarian-quality-work-association.md
+ku_type: institution
+doc_id: ch25-central-eastern-europe
+independence_group: book_ch25-central-eastern-europe
+evidence:
+- evidence_id: evd-hungarian-quality-work-association-001
+  field: 基本信息/成立
+  source_id: ch25-central-eastern-europe
+  source_span: L606
+  original_quote: 虽然该计划没有如期实现，但是德意志制造联盟的消息刺激了在布达佩斯成立了一个类似的组织，在1913年成立的匈牙利质量工作协会。
+  claim_scope: basic_fact
+  accessed_date: null
+- evidence_id: evd-hungarian-quality-work-association-002
+  field: 创作过程/宗旨
+  source_id: ch25-central-eastern-europe
+  source_span: L606
+  original_quote: 该协会的章程表明，创始人希望通过艺术家、工业家和手工匠人的合作提高工业产品的质量。
+  claim_scope: basic_fact
+  accessed_date: null
+- evidence_id: evd-hungarian-quality-work-association-003
+  field: 创作过程/成员
+  source_id: ch25-central-eastern-europe
+  source_span: L606
+  original_quote: 创始成员包括建筑师和应用艺术家，如匈牙利领导新艺术运动的建筑师奥多·莱克纳（Ödon Lechner, 1845—1945）；乔赛夫·瓦戈（József Vago, 1877—1947）；拉齐斯·克兹玛（Lajos Kozma, 1884—1948），这位建筑师成为匈牙利商店门面、室内设计、家具、书籍以及著名设计教育家的主要设计师之一。
+  claim_scope: basic_fact
+  accessed_date: null

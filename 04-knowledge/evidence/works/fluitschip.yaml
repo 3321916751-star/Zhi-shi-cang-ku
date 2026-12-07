@@ -1,0 +1,46 @@
+# 证据表 · fluitschip
+# 生成：scripts/build_evidence.py（evidence_id / source_id / source_span / original_quote 不要手改）
+# 手填：field =「<字段组>/<项目>」，claim_scope = 五级之一
+# 空 field 或空 claim_scope 视为未登记，check_evidence.py 报 E。
+schema_version: 1
+kind: evidence-table
+ku_id: works/fluitschip.md
+ku_type: work
+doc_id: ch06-renaissance-ottoman
+independence_group: book_ch06-renaissance-ottoman
+evidence:
+- evidence_id: evd-fluitschip-001
+  field: 评价与研究/历史评价
+  source_id: ch06-renaissance-ottoman
+  source_span: L114
+  original_quote: 为了在海外贸易中抢得先机，荷兰发明了快速平底船（fluitschip），这是15世纪后期到19世纪间船舶设计中最伟大的创新。
+  claim_scope: source_claim
+  accessed_date: null
+- evidence_id: evd-fluitschip-002
+  field: 创作过程/形制
+  source_id: ch06-renaissance-ottoman
+  source_span: L114
+  original_quote: 快速平底船采用了长窄造型，安装有三根桅杆，单层甲板下面设计有大型货仓；相比于笨重的葡萄牙克拉克帆船兼具的贸易和战争双重用途，荷兰船只设计的主要用途就是装货。
+  claim_scope: basic_fact
+  accessed_date: null
+- evidence_id: evd-fluitschip-003
+  field: 创作过程/用途
+  source_id: ch06-renaissance-ottoman
+  source_span: L114
+  original_quote: 快速平底船因为要运输谷物、木材等大宗货物而特别设计了货舱，其功能类似于今天的大型油轮。
+  claim_scope: basic_fact
+  accessed_date: null
+- evidence_id: evd-fluitschip-004
+  field: 评价与研究/成本优势
+  source_id: ch06-renaissance-ottoman
+  source_span: L114
+  original_quote: 由于设计的简便性和高效的船只组装方法，荷兰能够以相比于其他国家远为低廉的价格制造船只。
+  claim_scope: source_claim
+  accessed_date: null
+- evidence_id: evd-fluitschip-005
+  field: 评价与研究/影响
+  source_id: ch06-renaissance-ottoman
+  source_span: L114
+  original_quote: 这个 发明让荷兰这一小国成功在17世纪登上了海洋霸主的地位。
+  claim_scope: source_claim
+  accessed_date: null

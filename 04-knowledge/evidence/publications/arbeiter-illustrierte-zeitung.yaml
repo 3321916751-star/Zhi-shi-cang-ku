@@ -1,0 +1,32 @@
+# 证据表 · arbeiter-illustrierte-zeitung
+# 生成：scripts/build_evidence.py（evidence_id / source_id / source_span / original_quote 不要手改）
+# 手填：field =「<字段组>/<项目>」，claim_scope = 五级之一
+# 空 field 或空 claim_scope 视为未登记，check_evidence.py 报 E。
+schema_version: 1
+kind: evidence-table
+ku_id: publications/arbeiter-illustrierte-zeitung.md
+ku_type: publication
+doc_id: ch21-weimar-germany
+independence_group: book_ch21-weimar-germany
+evidence:
+- evidence_id: evd-arbeiter-illustrierte-zeitung-001
+  field: 基本信息/类型
+  source_id: ch21-weimar-germany
+  source_span: L573
+  original_quote: 明岑贝格的出版冒险发生在新德国出版社（Neue Deutsche Verlag），这个项目从一个左翼图书俱乐部画报周刊《工人画报》（Arbeiter Illustrierte Zeitung）起，自1924年开始出版以来，它已拥有了广泛的工人读者群体，正如《柏林画报》和《慕尼黑画报》在中产阶级中有着数量不菲的受众群体一样。
+  claim_scope: basic_fact
+  accessed_date: null
+- evidence_id: evd-arbeiter-illustrierte-zeitung-002
+  field: 创作过程/前身
+  source_id: ch21-weimar-germany
+  source_span: L573
+  original_quote: 《工人画报》的前身是《苏联画报》，明岑贝格在3年前创办了这份左翼画报，他复制了资产阶级画报周刊的格式，但杂志中充满着针砭资本主义社会的评论性文章。
+  claim_scope: basic_fact
+  accessed_date: null
+- evidence_id: evd-arbeiter-illustrierte-zeitung-003
+  field: 创作过程/发行
+  source_id: ch21-weimar-germany
+  source_span: L577
+  original_quote: 1930年，哈特菲尔德开始为发行量已达到45万册的AIZ杂志工作，他创造的蒙太奇图配文方式不仅被用于封面设计，还可单独用于封底。
+  claim_scope: basic_fact
+  accessed_date: null

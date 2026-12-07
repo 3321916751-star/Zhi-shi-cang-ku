@@ -1,0 +1,53 @@
+# 证据表 · olivetti-adjacent
+# 生成：scripts/build_evidence.py（evidence_id / source_id / source_span / original_quote 不要手改）
+# 手填：field =「<字段组>/<项目>」，claim_scope = 五级之一
+# 空 field 或空 claim_scope 视为未登记，check_evidence.py 报 E。
+schema_version: 1
+kind: evidence-table
+ku_id: persons/olivetti-adjacent.md
+ku_type: person
+doc_id: ch27-italy-germany-ussr-portugal
+independence_group: book_ch27-italy-germany-ussr-portugal
+evidence:
+- evidence_id: evd-olivetti-adjacent-001
+  field: 基本信息/身份
+  source_id: ch27-italy-germany-ussr-portugal
+  source_span: L280
+  original_quote: 对奥利维蒂而言，公司创始人的儿子阿德里亚诺·奥利维蒂（1901—1960），1929年担任奥利维蒂的总经理，主导 了公司设计的转变。
+  claim_scope: basic_fact
+  accessed_date: null
+- evidence_id: evd-olivetti-adjacent-002
+  field: 创作过程/改革
+  source_id: ch27-italy-germany-ussr-portugal
+  source_span: L280
+  original_quote: 他前往美国，考察了企业组织和生产中的新理性主义的方法，开始将其用于自己的企业来应对1929年的经济危机。
+  claim_scope: basic_fact
+  accessed_date: null
+- evidence_id: evd-olivetti-adjacent-003
+  field: 创作过程/改革
+  source_id: ch27-italy-germany-ussr-portugal
+  source_span: L280
+  original_quote: 他将单件作业改为更高效的生产方式，将打字机的制造时间从12个小时降到4小时，并且产量增加了30%。
+  claim_scope: basic_fact
+  accessed_date: null
+- evidence_id: evd-olivetti-adjacent-004
+  field: 创作过程/部门
+  source_id: ch27-italy-germany-ussr-portugal
+  source_span: L289
+  original_quote: 1931年，他组建了“开发与公共实务部”，将具有现代主义视角的艺术家、设计师和诗人集合在一起。
+  claim_scope: basic_fact
+  accessed_date: null
+- evidence_id: evd-olivetti-adjacent-005
+  field: 创作过程/工厂镇
+  source_id: ch27-italy-germany-ussr-portugal
+  source_span: L289
+  original_quote: 两年后，他任命“七人建筑师组织”成员菲吉尼和波里尼扩建奥利维蒂的伊夫雷亚（Ivrea）工厂，使其适应现代化的需要，后来还委托他们设计了新的总部大楼、工人住宅以及公共设施。
+  claim_scope: basic_fact
+  accessed_date: null
+- evidence_id: evd-olivetti-adjacent-006
+  field: 创作过程/工厂镇
+  source_id: ch27-italy-germany-ussr-portugal
+  source_span: L289
+  original_quote: 和他的父亲一样，阿德里亚诺致力于提高工人福利，他将伊夫雷亚设想为理想的工厂小镇，能为工人提供适宜的生活和娱乐设施。
+  claim_scope: basic_fact
+  accessed_date: null

@@ -1,0 +1,32 @@
+# 证据表 · british-car-culture
+# 生成：scripts/build_evidence.py（evidence_id / source_id / source_span / original_quote 不要手改）
+# 手填：field =「<字段组>/<项目>」，claim_scope = 五级之一
+# 空 field 或空 claim_scope 视为未登记，check_evidence.py 报 E。
+schema_version: 1
+kind: evidence-table
+ku_id: terms/british-car-culture.md
+ku_type: term
+doc_id: ch23-britain
+independence_group: book_ch23-britain
+evidence:
+- evidence_id: evd-british-car-culture-001
+  field: 创作过程/扩张
+  source_id: ch23-britain
+  source_span: L218
+  original_quote: 福特、莫里斯和奥斯丁的投入生产，以及大 众家庭对汽车的使用，促进了小汽车在英国的扩张，也带来了英国乡村大道的建设，让乡村、村庄与城市变得通达。
+  claim_scope: basic_fact
+  accessed_date: null
+- evidence_id: evd-british-car-culture-002
+  field: 创作过程/重心
+  source_id: ch23-britain
+  source_span: L218
+  original_quote: 这种新兴汽车文化的重心是汽车加油泵。
+  claim_scope: basic_fact
+  accessed_date: null
+- evidence_id: evd-british-car-culture-003
+  field: 创作过程/起点
+  source_id: ch23-britain
+  source_span: L218
+  original_quote: 加油车的使用使英国在1914年引进了第一个路边汽油泵。
+  claim_scope: basic_fact
+  accessed_date: null

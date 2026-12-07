@@ -1,0 +1,53 @@
+# 证据表 · giuseppe-terragni
+# 生成：scripts/build_evidence.py（evidence_id / source_id / source_span / original_quote 不要手改）
+# 手填：field =「<字段组>/<项目>」，claim_scope = 五级之一
+# 空 field 或空 claim_scope 视为未登记，check_evidence.py 报 E。
+schema_version: 1
+kind: evidence-table
+ku_id: persons/giuseppe-terragni.md
+ku_type: person
+doc_id: ch27-italy-germany-ussr-portugal
+independence_group: book_ch27-italy-germany-ussr-portugal
+evidence:
+- evidence_id: evd-giuseppe-terragni-001
+  field: 基本信息/身份
+  source_id: ch27-italy-germany-ussr-portugal
+  source_span: L63
+  original_quote: 这些项目的建筑师中有朱赛普·特拉尼（Giuseppe Terragni，1904—1943），他常与新兴的理性主义运动联系在一起。
+  claim_scope: basic_fact
+  accessed_date: null
+- evidence_id: evd-giuseppe-terragni-002
+  field: 创作过程/展览
+  source_id: ch27-italy-germany-ussr-portugal
+  source_span: L63
+  original_quote: 他设计的1922年展厅中，戏剧化地展现了法西斯主义者接管政权之前的一些事件，特拉尼用了一系列夸张的手法，一些灵感似乎来自印象派的舞台设计，另一些来自1928年科隆印刷展上李茨斯基设计的苏联印刷品。
+  claim_scope: basic_fact
+  accessed_date: null
+- evidence_id: evd-giuseppe-terragni-003
+  field: 创作过程/展览
+  source_id: ch27-italy-germany-ussr-portugal
+  source_span: L65
+  original_quote: 特拉尼将实体模型、戏剧化的灯光、蒙太奇和巨大的剪影图像组合在一起，庆祝法西斯政党骨干们的“英勇”行为。
+  claim_scope: basic_fact
+  accessed_date: null
+- evidence_id: evd-giuseppe-terragni-004
+  field: 创作过程/大集会
+  source_id: ch27-italy-germany-ussr-portugal
+  source_span: L65
+  original_quote: 他的标志性设计是一堵被命名为“大集会”的三维墙结构。
+  claim_scope: basic_fact
+  accessed_date: null
+- evidence_id: evd-giuseppe-terragni-005
+  field: 创作过程/大集会
+  source_id: ch27-italy-germany-ussr-portugal
+  source_span: L65
+  original_quote: 它以几个巨大的飞机螺旋桨为特色，螺旋桨的叶片上覆盖着大众集会的照片，背景是数以百计摆出法西斯致 敬手势的石膏手臂。
+  claim_scope: basic_fact
+  accessed_date: null
+- evidence_id: evd-giuseppe-terragni-006
+  field: 创作过程/大集会
+  source_id: ch27-italy-germany-ussr-portugal
+  source_span: L65
+  original_quote: 这些手臂指向天空，正如一名批评家所写的那样，它们代表了“法西斯的崛起”。
+  claim_scope: basic_fact
+  accessed_date: null

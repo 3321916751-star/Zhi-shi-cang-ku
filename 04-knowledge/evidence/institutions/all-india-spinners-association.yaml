@@ -1,0 +1,18 @@
+# 证据表 · all-india-spinners-association
+# 生成：scripts/build_evidence.py（evidence_id / source_id / source_span / original_quote 不要手改）
+# 手填：field =「<字段组>/<项目>」，claim_scope = 五级之一
+# 空 field 或空 claim_scope 视为未登记，check_evidence.py 报 E。
+schema_version: 1
+kind: evidence-table
+ku_id: institutions/all-india-spinners-association.md
+ku_type: institution
+doc_id: ch34-asia-india-burma
+independence_group: book_ch34-asia-india-burma
+evidence:
+- evidence_id: evd-all-india-spinners-association-001
+  field: 创作过程/目标
+  source_id: ch34-asia-india-burma
+  source_span: L111
+  original_quote: 1925年，甘地成立了全印度纺织者协会（All-India Spinners Association），在这里，他希望手工纺织业能够成为经济改革的辅助工具，这个组织在村庄中收集和分发纺纱，并开设了一大批销售印度土布的商店，最终，它所带来的影响令印度的广大乡村 得以在转变中采取更雄心勃勃的计划，并获得更好的资助。
+  claim_scope: basic_fact
+  accessed_date: null

@@ -1,0 +1,39 @@
+# 证据表 · jamshedpur-industrial-town
+# 生成：scripts/build_evidence.py（evidence_id / source_id / source_span / original_quote 不要手改）
+# 手填：field =「<字段组>/<项目>」，claim_scope = 五级之一
+# 空 field 或空 claim_scope 视为未登记，check_evidence.py 报 E。
+schema_version: 1
+kind: evidence-table
+ku_id: places/jamshedpur-industrial-town.md
+ku_type: place
+doc_id: ch34-asia-india-burma
+independence_group: book_ch34-asia-india-burma
+evidence:
+- evidence_id: evd-jamshedpur-industrial-town-001
+  field: 创作过程/选址
+  source_id: ch34-asia-india-burma
+  source_span: L159
+  original_quote: 首先，塔塔的大儿子经营着塔塔钢铁公司，他负责为公司寻找合适的成立地点，最终，工厂、职工住房以及其他设施都被安置于詹谢普尔（Jamshedpur）。
+  claim_scope: basic_fact
+  accessed_date: null
+- evidence_id: evd-jamshedpur-industrial-town-002
+  field: 创作过程/技术学院
+  source_id: ch34-asia-india-burma
+  source_span: L159
+  original_quote: 1921年，塔塔公司的管理层开办了詹谢普尔技术学院，这里训练出来的印度学生既可担任管理者，也可胜任高水平的技术工作，这一举措直接淘汰了国外的竞争者，印度人最终占据了最为重要的工作岗位。
+  claim_scope: basic_fact
+  accessed_date: null
+- evidence_id: evd-jamshedpur-industrial-town-003
+  field: 创作过程/学徒学校
+  source_id: ch34-asia-india-burma
+  source_span: L159
+  original_quote: 1927年，公司开办了一家学徒学校，这里训练流水线上的工作人员，如电焊工、机修工、铁匠、样板师等等。
+  claim_scope: basic_fact
+  accessed_date: null
+- evidence_id: evd-jamshedpur-industrial-town-004
+  field: 创作过程/非难
+  source_id: ch34-asia-india-burma
+  source_span: L159
+  original_quote: 塔塔公司的所有岗位几乎都能够由印度人担任，在成立20年后还依然受到英国管理者陈词滥调的激烈非难，他们认为由印度人来开展工业冒险是不适当的。
+  claim_scope: basic_fact
+  accessed_date: null

@@ -1,0 +1,25 @@
+# 证据表 · lu-xun-new-culture
+# 生成：scripts/build_evidence.py（evidence_id / source_id / source_span / original_quote 不要手改）
+# 手填：field =「<字段组>/<项目>」，claim_scope = 五级之一
+# 空 field 或空 claim_scope 视为未登记，check_evidence.py 报 E。
+schema_version: 1
+kind: evidence-table
+ku_id: persons/lu-xun-new-culture.md
+ku_type: person
+doc_id: ch35-asia-china-siam
+independence_group: book_ch35-asia-china-siam
+evidence:
+- evidence_id: evd-lu-xun-new-culture-001
+  field: 创作过程/任职
+  source_id: ch35-asia-china-siam
+  source_span: L264
+  original_quote: 1911年，蔡元培在为孙中山政府执掌教育部时，曾邀请鲁迅负责文化事务（译者注：时任教育部社会教育司第一科科长）。
+  claim_scope: basic_fact
+  accessed_date: null
+- evidence_id: evd-lu-xun-new-culture-002
+  field: 创作过程/收藏
+  source_id: ch35-asia-china-siam
+  source_span: L264
+  original_quote: “新文化运动”激发了鲁迅的创作激情，此后，他率先撰写并出版具有西方风格的短篇小说，作为一位作家、学者，无论是在视觉还是文学上，鲁迅都对中国传统文化有着广泛的认知，他还是一位古代印章、碑文、碑帖以及古籍木刻插画的狂热收藏者。
+  claim_scope: basic_fact
+  accessed_date: null

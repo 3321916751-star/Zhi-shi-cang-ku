@@ -1,0 +1,39 @@
+# 证据表 · bauhaus-in-japan
+# 生成：scripts/build_evidence.py（evidence_id / source_id / source_span / original_quote 不要手改）
+# 手填：field =「<字段组>/<项目>」，claim_scope = 五级之一
+# 空 field 或空 claim_scope 视为未登记，check_evidence.py 报 E。
+schema_version: 1
+kind: evidence-table
+ku_id: terms/bauhaus-in-japan.md
+ku_type: term
+doc_id: ch36-asia-japan
+independence_group: book_ch36-asia-japan
+evidence:
+- evidence_id: evd-bauhaus-in-japan-001
+  field: 创作过程/崭露头角
+  source_id: ch36-asia-japan
+  source_span: L73
+  original_quote: 1924年，作为少数几个到访魏玛学校的日本人，艺术家和批判家中田真之介（Nakata Sadanosuke, 1888—1970）在艺术杂志《米佐》发表了一系列文章，从而包豪斯开始在日本崭露头角。
+  claim_scope: basic_fact
+  accessed_date: null
+- evidence_id: evd-bauhaus-in-japan-002
+  field: 创作过程/学生
+  source_id: ch36-asia-japan
+  source_span: L73
+  original_quote: 日本曾有三位学生就读于德绍包豪斯，他们分别是于1927年至1929年就读于包豪斯的建筑师三岛由纪夫（Mizutani Takehito, 1902—1969），建筑师兼三岛由纪夫的学生山胁岩（1898—1987）和纺织设计师山胁道子（1910—2000）夫妇。
+  claim_scope: basic_fact
+  accessed_date: null
+- evidence_id: evd-bauhaus-in-japan-003
+  field: 创作过程/学校
+  source_id: ch36-asia-japan
+  source_span: L75
+  original_quote: 1931年，基于包豪斯的创校原则，设计师川喜田七郎（1902—1975）在东京开办了一个短期的私人学校，名为新建筑工业艺术大学（Shin-kenchiku-Kogei-Gakuin）。
+  claim_scope: basic_fact
+  accessed_date: null
+- evidence_id: evd-bauhaus-in-japan-004
+  field: 创作过程/传承
+  source_id: ch36-asia-japan
+  source_span: L75
+  original_quote: 川本优子是山胁道子的学生，毕业后从事设计工作，1954年以包豪斯为模型，开办了桑泽设计研究所。
+  claim_scope: basic_fact
+  accessed_date: null

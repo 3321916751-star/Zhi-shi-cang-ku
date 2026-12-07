@@ -1,0 +1,39 @@
+# 证据表 · berlin-dada
+# 生成：scripts/build_evidence.py（evidence_id / source_id / source_span / original_quote 不要手改）
+# 手填：field =「<字段组>/<项目>」，claim_scope = 五级之一
+# 空 field 或空 claim_scope 视为未登记，check_evidence.py 报 E。
+schema_version: 1
+kind: evidence-table
+ku_id: terms/berlin-dada.md
+ku_type: term
+doc_id: ch21-weimar-germany
+independence_group: book_ch21-weimar-germany
+evidence:
+- evidence_id: evd-berlin-dada-001
+  field: 创作过程/手段
+  source_id: ch21-weimar-germany
+  source_span: L33
+  original_quote: 在苏黎世，达达主义者常常不定期地在伏尔泰酒馆（the Cabarbet Voltaive）中组织分裂抗议活动，但是在柏林，他们起初专注于用艺术来抗诉统治者将德国推入第一次世界大战的战场，战后则开始从政治的角度攻击新的魏玛共和国政权。
+  claim_scope: basic_fact
+  accessed_date: null
+- evidence_id: evd-berlin-dada-002
+  field: 创作过程/起源
+  source_id: ch21-weimar-germany
+  source_span: L35
+  original_quote: 1917年年初，当理查德·胡尔森贝克（Richard Huelsenbeck）从苏黎世回到柏林后便带回了“达达”这个名字。
+  claim_scope: basic_fact
+  accessed_date: null
+- evidence_id: evd-berlin-dada-003
+  field: 创作过程/手段
+  source_id: ch21-weimar-germany
+  source_span: L54
+  original_quote: 达达主义的蒙太奇创作重点是对原始图像进行重新排版以赋予其截然相反的含义。
+  claim_scope: basic_fact
+  accessed_date: null
+- evidence_id: evd-berlin-dada-004
+  field: 创作过程/高潮
+  source_id: ch21-weimar-germany
+  source_span: L80
+  original_quote: 一场名为“第一国际达达展”（the First International Dada Fair）的展览成为他们运动的高潮，一连串的画作、物品以及标识唤醒了前来观展的公众，令他们严肃正视达达有关于艺术终结的宣言。
+  claim_scope: basic_fact
+  accessed_date: null

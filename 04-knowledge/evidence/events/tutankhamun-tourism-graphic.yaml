@@ -1,0 +1,39 @@
+# 证据表 · tutankhamun-tourism-graphic
+# 生成：scripts/build_evidence.py（evidence_id / source_id / source_span / original_quote 不要手改）
+# 手填：field =「<字段组>/<项目>」，claim_scope = 五级之一
+# 空 field 或空 claim_scope 视为未登记，check_evidence.py 报 E。
+schema_version: 1
+kind: evidence-table
+ku_id: events/tutankhamun-tourism-graphic.md
+ku_type: event
+doc_id: ch32-middle-east
+independence_group: book_ch32-middle-east
+evidence:
+- evidence_id: evd-tutankhamun-tourism-graphic-001
+  field: 创作过程/发现
+  source_id: ch32-middle-east
+  source_span: L318
+  original_quote: 1922年图坦卡蒙王墓室的重大发现，大力提升了埃及历史对于游客的吸引力。
+  claim_scope: basic_fact
+  accessed_date: null
+- evidence_id: evd-tutankhamun-tourism-graphic-002
+  field: 创作过程/现代
+  source_id: ch32-middle-east
+  source_span: L318
+  original_quote: 到20世纪30年代，铁路局在图像识别方面变得更加富有经验并越来越现代化。
+  claim_scope: basic_fact
+  accessed_date: null
+- evidence_id: evd-tutankhamun-tourism-graphic-003
+  field: 创作过程/戈里
+  source_id: ch32-middle-east
+  source_span: L318
+  original_quote: 他们委托土耳其平面设计师伊哈珀·胡鲁斯·戈里（Ihap Hulusi Gorey）设计了一些海报，设计师使用更为当代的语言描绘过去的事物，在其中一幅海报中甚至将埃及描绘为神秘浪漫之地。
+  claim_scope: basic_fact
+  accessed_date: null
+- evidence_id: evd-tutankhamun-tourism-graphic-004
+  field: 创作过程/卡尔法
+  source_id: ch32-middle-east
+  source_span: L318
+  original_quote: 铁路局委托开罗的阿特里耶·卡尔法（Ateliers Kalfa）设计的一幅海报，设计师避免使用胡鲁斯·戈里（Ihap Hulusi Gorey）那种朦胧浪漫的图像，而是代之以一座清真寺，似乎是位于开罗市中心的扎耶德清真寺（Grand Mosque）（图32.17）。
+  claim_scope: basic_fact
+  accessed_date: null

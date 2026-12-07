@@ -1,0 +1,39 @@
+# 证据表 · calligramme
+# 生成：scripts/build_evidence.py（evidence_id / source_id / source_span / original_quote 不要手改）
+# 手填：field =「<字段组>/<项目>」，claim_scope = 五级之一
+# 空 field 或空 claim_scope 视为未登记，check_evidence.py 报 E。
+schema_version: 1
+kind: evidence-table
+ku_id: terms/calligramme.md
+ku_type: term
+doc_id: ch18-avant-garde
+independence_group: book_ch18-avant-garde
+evidence:
+- evidence_id: evd-calligramme-001
+  field: 基本信息/提出者
+  source_id: ch18-avant-garde
+  source_span: L111
+  original_quote: 阿波利奈尔被马拉美这种通过用文字和图像对本质的刺激性呼唤所打动，这激发纪尧姆·阿波利奈尔构思一种他自己的诗文形式，叫“视觉诗”（calligramme）。
+  claim_scope: basic_fact
+  accessed_date: null
+- evidence_id: evd-calligramme-002
+  field: 创作过程/意义
+  source_id: ch18-avant-garde
+  source_span: L111
+  original_quote: 这种诗文形式由一个成像的文本组成，并且图像与诗歌主题相吻合。
+  claim_scope: basic_fact
+  accessed_date: null
+- evidence_id: evd-calligramme-003
+  field: 创作过程/形式要素
+  source_id: ch18-avant-garde
+  source_span: L111
+  original_quote: 具体取决于字体的大小，所选用的字体风格，文字在页面中和图形中的位置。
+  claim_scope: basic_fact
+  accessed_date: null
+- evidence_id: evd-calligramme-004
+  field: 评价与研究/定位
+  source_id: ch18-avant-garde
+  source_span: L122
+  original_quote: 阿波利奈尔《视觉诗》比马拉美的《骰子一掷，不会改变偶然》更加世俗化和多变，《视觉诗》影响了众多国家的诗人，那些诗人想创造一种现代诗的形式，这种诗的形式与其他作品中的同步性体验一致。
+  claim_scope: basic_fact
+  accessed_date: null

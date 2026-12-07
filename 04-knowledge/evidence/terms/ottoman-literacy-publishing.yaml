@@ -1,0 +1,32 @@
+# 证据表 · ottoman-literacy-publishing
+# 生成：scripts/build_evidence.py（evidence_id / source_id / source_span / original_quote 不要手改）
+# 手填：field =「<字段组>/<项目>」，claim_scope = 五级之一
+# 空 field 或空 claim_scope 视为未登记，check_evidence.py 报 E。
+schema_version: 1
+kind: evidence-table
+ku_id: terms/ottoman-literacy-publishing.md
+ku_type: term
+doc_id: ch32-middle-east
+independence_group: book_ch32-middle-east
+evidence:
+- evidence_id: evd-ottoman-literacy-publishing-001
+  field: 创作过程/语言
+  source_id: ch32-middle-east
+  source_span: L21
+  original_quote: 奥斯曼以土耳其语、波斯语和阿拉伯语为主，只使用阿拉伯字母书写。
+  claim_scope: basic_fact
+  accessed_date: null
+- evidence_id: evd-ottoman-literacy-publishing-002
+  field: 创作过程/识字
+  source_id: ch32-middle-east
+  source_span: L21
+  original_quote: 尽管精英阶层拥有着良好的文化素养，但直至19世纪末期，仅有 $15\%$ 的民众拥有阅读能力。
+  claim_scope: basic_fact
+  accessed_date: null
+- evidence_id: evd-ottoman-literacy-publishing-003
+  field: 创作过程/出版
+  source_id: ch32-middle-east
+  source_span: L21
+  original_quote: 尽管如此，有为数众多的报纸、大批量的杂志发行和书籍出版，它们大多由出版业的员工或者印刷人员设计。
+  claim_scope: basic_fact
+  accessed_date: null

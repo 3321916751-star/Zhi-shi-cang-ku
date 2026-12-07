@@ -1,0 +1,32 @@
+# 证据表 · loewy-client-expansion
+# 生成：scripts/build_evidence.py（evidence_id / source_id / source_span / original_quote 不要手改）
+# 手填：field =「<字段组>/<项目>」，claim_scope = 五级之一
+# 空 field 或空 claim_scope 视为未登记，check_evidence.py 报 E。
+schema_version: 1
+kind: evidence-table
+ku_id: persons/loewy-client-expansion.md
+ku_type: person
+doc_id: ch28-united-states
+independence_group: book_ch28-united-states
+evidence:
+- evidence_id: evd-loewy-client-expansion-001
+  field: 创作过程/客户
+  source_id: ch28-united-states
+  source_span: L338
+  original_quote: 有两年时间他为西屋公司管理收音机的设计。
+  claim_scope: basic_fact
+  accessed_date: null
+- evidence_id: evd-loewy-client-expansion-002
+  field: 创作过程/客户
+  source_id: ch28-united-states
+  source_span: L338
+  original_quote: 他也为谢尔顿织布机（Shelton Looms）进行纺织品设计，并且通过1934年的霍普莫比尔（Hupmobile）汽车设计进入了最难的汽车制造领域。
+  claim_scope: basic_fact
+  accessed_date: null
+- evidence_id: evd-loewy-client-expansion-003
+  field: 创作过程/传播
+  source_id: ch28-united-states
+  source_span: L338
+  original_quote: 这一时期，罗维广泛地发布了一系列效果图，展示了从电话、轮船到汽车和服装，各种不同产品从传统风格转变为流线型风格后会发生怎样的变化。
+  claim_scope: basic_fact
+  accessed_date: null

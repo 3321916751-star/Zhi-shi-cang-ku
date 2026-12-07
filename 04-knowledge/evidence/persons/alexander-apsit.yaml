@@ -1,0 +1,32 @@
+# 证据表 · alexander-apsit
+# 生成：scripts/build_evidence.py（evidence_id / source_id / source_span / original_quote 不要手改）
+# 手填：field =「<字段组>/<项目>」，claim_scope = 五级之一
+# 空 field 或空 claim_scope 视为未登记，check_evidence.py 报 E。
+schema_version: 1
+kind: evidence-table
+ku_id: persons/alexander-apsit.md
+ku_type: person
+doc_id: ch20-soviet-union
+independence_group: book_ch20-soviet-union
+evidence:
+- evidence_id: evd-alexander-apsit-001
+  field: 基本信息/生卒
+  source_id: ch20-soviet-union
+  source_span: L53
+  original_quote: 也许这种风格的主要代表人物就是拉脱维亚·亚历山大·艾普斯特（Latvian Alexander Apsit, 1880—1944），他曾经是一位出色的插画师和海报画家。
+  claim_scope: basic_fact
+  accessed_date: null
+- evidence_id: evd-alexander-apsit-002
+  field: 创作过程/题材
+  source_id: ch20-soviet-union
+  source_span: L53
+  original_quote: 他在其他海报中描绘了战斗中的士兵和海军；沙皇、基督教徒和革命前的贵族压迫可怜的俄国农民；一个英勇的工人对抗一个多头怪兽，怪兽象征着俄国帝国主义政权。
+  claim_scope: basic_fact
+  accessed_date: null
+- evidence_id: evd-alexander-apsit-003
+  field: 评价与研究/事迹
+  source_id: ch20-soviet-union
+  source_span: L53
+  original_quote: 艾普斯特某个最 著名的海报作品促成了乡村图书室的设立，帮助农民识字。
+  claim_scope: basic_fact
+  accessed_date: null

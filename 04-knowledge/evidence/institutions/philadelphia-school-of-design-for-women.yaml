@@ -1,0 +1,32 @@
+# 证据表 · philadelphia-school-of-design-for-women
+# 生成：scripts/build_evidence.py（evidence_id / source_id / source_span / original_quote 不要手改）
+# 手填：field =「<字段组>/<项目>」，claim_scope = 五级之一
+# 空 field 或空 claim_scope 视为未登记，check_evidence.py 报 E。
+schema_version: 1
+kind: evidence-table
+ku_id: institutions/philadelphia-school-of-design-for-women.md
+ku_type: institution
+doc_id: ch13-united-states
+independence_group: book_ch13-united-states
+evidence:
+- evidence_id: evd-philadelphia-school-of-design-for-women-001
+  field: 题名/中文名
+  source_id: ch13-united-states
+  source_span: L139
+  original_quote: 费城女性艺术与设计学院创建于1844年，它的宗旨是为富家小姐们提供装饰艺术方面的教育，使她们能够找到与社会地位和天性相符的合适的工作，并去美化她们的环境。
+  claim_scope: basic_fact
+  accessed_date: null
+- evidence_id: evd-philadelphia-school-of-design-for-women-002
+  field: 基本信息/校长
+  source_id: ch13-united-states
+  source_span: L141
+  original_quote: 与此同时，校长托马斯·布雷德伍德（Thomas Braidwood, 1818—1906 年）想要将亨利科尔的艺术与工业的观念引入费城，这位苏格兰人将科尔对于艺术能够改进工业品质量的论述作为学校教程的框架。
+  claim_scope: basic_fact
+  accessed_date: null
+- evidence_id: evd-philadelphia-school-of-design-for-women-003
+  field: 创作过程/实习
+  source_id: ch13-united-states
+  source_span: L143
+  original_quote: 学校一直注重实践，它承接各种订单，包括素描和色彩、图案设计以及版画，既有石版，又有木刻。
+  claim_scope: basic_fact
+  accessed_date: null

@@ -1,0 +1,39 @@
+# 证据表 · german-brute-posters
+# 生成：scripts/build_evidence.py（evidence_id / source_id / source_span / original_quote 不要手改）
+# 手填：field =「<字段组>/<项目>」，claim_scope = 五级之一
+# 空 field 或空 claim_scope 视为未登记，check_evidence.py 报 E。
+schema_version: 1
+kind: evidence-table
+ku_id: terms/german-brute-posters.md
+ku_type: term
+doc_id: ch19-first-world-war
+independence_group: book_ch19-first-world-war
+evidence:
+- evidence_id: evd-german-brute-posters-001
+  field: 基本信息/对象
+  source_id: ch19-first-world-war
+  source_span: L80
+  original_quote: 在最令人发指的种族刻板印象中，美国其他海报艺术家将德国人描绘成野兽。
+  claim_scope: basic_fact
+  accessed_date: null
+- evidence_id: evd-german-brute-posters-002
+  field: 创作过程/图像
+  source_id: ch19-first-world-war
+  source_span: L80
+  original_quote: 插画 家亨利·罗利（Henry Raleigh, 1880—1944 年）绘制的“野人或家庭”（Hun or Home）描绘了一名笨重的、不知名的德国士兵正在攻击一名抱着婴儿的年轻妇女。
+  claim_scope: basic_fact
+  accessed_date: null
+- evidence_id: evd-german-brute-posters-003
+  field: 创作过程/图像
+  source_id: ch19-first-world-war
+  source_span: L80
+  original_quote: 约翰·沃伦·诺顿（John Warren Norton, 1876—1934 年）设计的海报“远离美国”（Keep These off the USA）中显示了一双被血湿透的德国靴子，表示了德国劫掠的欲望。
+  claim_scope: basic_fact
+  accessed_date: null
+- evidence_id: evd-german-brute-posters-004
+  field: 创作过程/图像
+  source_id: ch19-first-world-war
+  source_span: L80
+  original_quote: 哈利·R. 霍普斯（H. R. Hopps, 1869—1937 年）绘制的“毁灭这只怪兽”（Destroy This Mad Brute），描绘了一个可怕的猿猴戴着德军头盔怀抱着一个晕倒的女人（彩图 71）。
+  claim_scope: basic_fact
+  accessed_date: null

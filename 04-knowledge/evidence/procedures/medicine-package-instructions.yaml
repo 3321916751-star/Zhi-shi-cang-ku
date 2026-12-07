@@ -1,0 +1,25 @@
+# 证据表 · medicine-package-instructions
+# 生成：scripts/build_evidence.py（evidence_id / source_id / source_span / original_quote 不要手改）
+# 手填：field =「<字段组>/<项目>」，claim_scope = 五级之一
+# 空 field 或空 claim_scope 视为未登记，check_evidence.py 报 E。
+schema_version: 1
+kind: evidence-table
+ku_id: procedures/medicine-package-instructions.md
+ku_type: procedure
+doc_id: ch34-asia-india-burma
+independence_group: book_ch34-asia-india-burma
+evidence:
+- evidence_id: evd-medicine-package-instructions-001
+  field: 创作过程/插图
+  source_id: ch34-asia-india-burma
+  source_span: L296
+  original_quote: 设计师必须考虑的是令消费者懂得如何使用药物，为了描述这个过程，一些生产商采用了儿童教科书中那样的简单插图，这些插图描绘出了药物的各种使用情况，此外还通过绘制身体部位或穴位以帮助达到正确的医学效用。
+  claim_scope: basic_fact
+  accessed_date: null
+- evidence_id: evd-medicine-package-instructions-002
+  field: 创作过程/保证
+  source_id: ch34-asia-india-burma
+  source_span: L296
+  original_quote: 有一些包装还包括了一张设计精良且难以仿制的保证书以防假冒。
+  claim_scope: basic_fact
+  accessed_date: null

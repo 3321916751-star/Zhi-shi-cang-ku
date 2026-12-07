@@ -1,0 +1,32 @@
+# 证据表 · krasna-jizba
+# 生成：scripts/build_evidence.py（evidence_id / source_id / source_span / original_quote 不要手改）
+# 手填：field =「<字段组>/<项目>」，claim_scope = 五级之一
+# 空 field 或空 claim_scope 视为未登记，check_evidence.py 报 E。
+schema_version: 1
+kind: evidence-table
+ku_id: institutions/krasna-jizba.md
+ku_type: institution
+doc_id: ch25-central-eastern-europe
+independence_group: book_ch25-central-eastern-europe
+evidence:
+- evidence_id: evd-krasna-jizba-001
+  field: 基本信息/性质
+  source_id: ch25-central-eastern-europe
+  source_span: L104
+  original_quote: 应用艺术中的功能主义最突出地体现在一个隶属于布拉格出版社合作工坊（Družstevní práce）且专注于品质设计的零售商店美丽家装（Krasnajizba）上。
+  claim_scope: basic_fact
+  accessed_date: null
+- evidence_id: evd-krasna-jizba-002
+  field: 创作过程/艺术总监
+  source_id: ch25-central-eastern-europe
+  source_span: L104
+  original_quote: 在1929年到1939年间，美丽家装的艺术总监是曾就读于布拉格应用艺术学院的平面设计师拉迪斯拉夫·苏特纳尔（Ladislav Sutnar, 1897—1976）。
+  claim_scope: basic_fact
+  accessed_date: null
+- evidence_id: evd-krasna-jizba-003
+  field: 创作过程/对标
+  source_id: ch25-central-eastern-europe
+  source_span: L112
+  original_quote: 作为现代家用品商场，美丽家装可以与苏黎世的沃恩贝达夫（wohnbedarf）、哥本哈根的BO和斯德哥尔摩的Svenskt Tenn相媲美，这些商场都致力于以适中的价格向中产阶级提供设计精良的家用品。
+  claim_scope: basic_fact
+  accessed_date: null

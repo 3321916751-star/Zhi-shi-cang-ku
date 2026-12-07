@@ -1,0 +1,25 @@
+# 证据表 · modernist-book-covers
+# 生成：scripts/build_evidence.py（evidence_id / source_id / source_span / original_quote 不要手改）
+# 手填：field =「<字段组>/<项目>」，claim_scope = 五级之一
+# 空 field 或空 claim_scope 视为未登记，check_evidence.py 报 E。
+schema_version: 1
+kind: evidence-table
+ku_id: terms/modernist-book-covers.md
+ku_type: term
+doc_id: ch29-latin-america-caribbean
+independence_group: book_ch29-latin-america-caribbean
+evidence:
+- evidence_id: evd-modernist-book-covers-001
+  field: 创作过程/作者
+  source_id: ch29-latin-america-caribbean
+  source_span: L569
+  original_quote: 大量有名的书籍设计，尤其是封面设计，都是为与巴西现代主义运动有关的作者设计的，其中不乏奥斯瓦尔德和马里奥·德·安德拉德，诗人劳尔·波普（Raul Bopp），批评家兼散文家吉列尔梅·德·阿尔梅达（Guilherme de Almeida），以及安东尼奥·德·阿尔坎塔拉·马查多（Antônio de Alcântara Machado）等人。
+  claim_scope: basic_fact
+  accessed_date: null
+- evidence_id: evd-modernist-book-covers-002
+  field: 创作过程/不足
+  source_id: ch29-latin-america-caribbean
+  source_span: L569
+  original_quote: 不过，虽然这些书籍设计视觉上富于戏剧性，但绝大多数都缺乏圣·罗沙的设计那样的在图像、排版和字体之间的统一性。
+  claim_scope: basic_fact
+  accessed_date: null

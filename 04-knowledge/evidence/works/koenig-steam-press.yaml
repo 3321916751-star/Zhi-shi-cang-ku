@@ -1,0 +1,46 @@
+# 证据表 · koenig-steam-press
+# 生成：scripts/build_evidence.py（evidence_id / source_id / source_span / original_quote 不要手改）
+# 手填：field =「<字段组>/<项目>」，claim_scope = 五级之一
+# 空 field 或空 claim_scope 视为未登记，check_evidence.py 报 E。
+schema_version: 1
+kind: evidence-table
+ku_id: works/koenig-steam-press.md
+ku_type: work
+doc_id: ch08-industrial-revolution
+independence_group: book_ch08-industrial-revolution
+evidence:
+- evidence_id: evd-koenig-steam-press-001
+  field: 创作过程/发明
+  source_id: ch08-industrial-revolution
+  source_span: L542
+  original_quote: 德国印刷匠弗雷德里希·康尼格（Friedrich Koenig, 1774—1833年）发明的蒸汽滚筒印刷机在印刷速度上取得了重大突破。
+  claim_scope: source_claim
+  accessed_date: null
+- evidence_id: evd-koenig-steam-press-002
+  field: 创作过程/资金
+  source_id: ch08-industrial-revolution
+  source_span: L542
+  original_quote: 康尼格1804年来到伦敦，并从一位英国资助人那里获得了发明所需的资金。
+  claim_scope: basic_fact
+  accessed_date: null
+- evidence_id: evd-koenig-steam-press-003
+  field: 创作过程/专利
+  source_id: ch08-industrial-revolution
+  source_span: L542
+  original_quote: 他在1810年获得专利的第一台印刷机与蒸汽手动印刷机类似。
+  claim_scope: basic_fact
+  accessed_date: null
+- evidence_id: evd-koenig-steam-press-004
+  field: 评价与研究/提速
+  source_id: ch08-industrial-revolution
+  source_span: L544
+  original_quote: 这是源于威廉·柯珀（William Cowper，生卒年不详）用纸胶模具（papier-mâché mold）制作的曲面金属铅版。
+  claim_scope: basic_fact
+  accessed_date: null
+- evidence_id: evd-koenig-steam-press-005
+  field: 评价与研究/应用
+  source_id: ch08-industrial-revolution
+  source_span: L546
+  original_quote: 在《泰晤士报》资助下高速印刷领域发明实际上还是应用于文本印刷，而非图片印刷。
+  claim_scope: source_claim
+  accessed_date: null

@@ -1,0 +1,32 @@
+# 证据表 · vienna-furniture-company
+# 生成：scripts/build_evidence.py（evidence_id / source_id / source_span / original_quote 不要手改）
+# 手填：field =「<字段组>/<项目>」，claim_scope = 五级之一
+# 空 field 或空 claim_scope 视为未登记，check_evidence.py 报 E。
+schema_version: 1
+kind: evidence-table
+ku_id: institutions/vienna-furniture-company.md
+ku_type: institution
+doc_id: ch25-central-eastern-europe
+independence_group: book_ch25-central-eastern-europe
+evidence:
+- evidence_id: evd-vienna-furniture-company-001
+  field: 基本信息/性质
+  source_id: ch25-central-eastern-europe
+  source_span: L500
+  original_quote: 市政府成立了维也纳家居用品公司，为这些新住宅提供家具。
+  claim_scope: basic_fact
+  accessed_date: null
+- evidence_id: evd-vienna-furniture-company-002
+  field: 创作过程/设施
+  source_id: ch25-central-eastern-europe
+  source_span: L500
+  original_quote: 为了完善住所，房地产项目还包括公共设施如洗衣店、澡堂、医疗诊所、图书馆、幼儿园和商店。
+  claim_scope: basic_fact
+  accessed_date: null
+- evidence_id: evd-vienna-furniture-company-003
+  field: 创作过程/争议
+  source_id: ch25-central-eastern-europe
+  source_span: L500
+  original_quote: 媒体上关于公共厨房等集体设施是否具有优势存在着相当大的争论，但是维也纳的工人们拒绝了这些集体设施的提议，他们更倾向于传统住宅的传统布局。
+  claim_scope: basic_fact
+  accessed_date: null

@@ -1,0 +1,25 @@
+# 证据表 · chatterton-small-enterprise-view
+# 生成：scripts/build_evidence.py（evidence_id / source_id / source_span / original_quote 不要手改）
+# 手填：field =「<字段组>/<项目>」，claim_scope = 五级之一
+# 空 field 或空 claim_scope 视为未登记，check_evidence.py 报 E。
+schema_version: 1
+kind: evidence-table
+ku_id: terms/chatterton-small-enterprise-view.md
+ku_type: term
+doc_id: ch34-asia-india-burma
+independence_group: book_ch34-asia-india-burma
+evidence:
+- evidence_id: evd-chatterton-small-enterprise-view-001
+  field: 创作过程/能力
+  source_id: ch34-asia-india-burma
+  source_span: L137
+  original_quote: 查特顿相信，印度工匠们应当懂得所有能够获得成功的方式，如资金、组织技术以及适当的工具。
+  claim_scope: basic_fact
+  accessed_date: null
+- evidence_id: evd-chatterton-small-enterprise-view-002
+  field: 创作过程/规模
+  source_id: ch34-asia-india-burma
+  source_span: L137
+  original_quote: 即便在对抗印度的典型英国商人时，他还是坚持保持企业的小型规模，即便如此，他依然是英国规则的支持者，并对“抵制英国货运动”持有怀疑态度，同时，他还确信印度人将一直需要英国为之做出高标准的榜样。
+  claim_scope: basic_fact
+  accessed_date: null

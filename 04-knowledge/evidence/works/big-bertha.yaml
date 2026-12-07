@@ -1,0 +1,25 @@
+# 证据表 · big-bertha
+# 生成：scripts/build_evidence.py（evidence_id / source_id / source_span / original_quote 不要手改）
+# 手填：field =「<字段组>/<项目>」，claim_scope = 五级之一
+# 空 field 或空 claim_scope 视为未登记，check_evidence.py 报 E。
+schema_version: 1
+kind: evidence-table
+ku_id: works/big-bertha.md
+ku_type: work
+doc_id: ch19-first-world-war
+independence_group: book_ch19-first-world-war
+evidence:
+- evidence_id: evd-big-bertha-001
+  field: 基本信息/类型
+  source_id: ch19-first-world-war
+  source_span: L17
+  original_quote: 该公司最强大的炮是“贝尔莎大炮”（Big Bertha），这是一种会移动的榴弹炮，可以发射重达一吨且超过9英里距离的炮弹。
+  claim_scope: basic_fact
+  accessed_date: null
+- evidence_id: evd-big-bertha-002
+  field: 创作过程/战例
+  source_id: ch19-first-world-war
+  source_span: L17
+  original_quote: 在战争的最初几天，由于“贝尔莎大炮”摧毁了比利时的一个关键堡垒，使德国军队途经比利时向法国前进的道路上畅通无阻。
+  claim_scope: basic_fact
+  accessed_date: null

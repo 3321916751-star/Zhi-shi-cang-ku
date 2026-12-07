@@ -1,0 +1,46 @@
+# 证据表 · atelier-martine
+# 生成：scripts/build_evidence.py（evidence_id / source_id / source_span / original_quote 不要手改）
+# 手填：field =「<字段组>/<项目>」，claim_scope = 五级之一
+# 空 field 或空 claim_scope 视为未登记，check_evidence.py 报 E。
+schema_version: 1
+kind: evidence-table
+ku_id: institutions/atelier-martine.md
+ku_type: institution
+doc_id: ch17-modern-design
+independence_group: book_ch17-modern-design
+evidence:
+- evidence_id: evd-atelier-martine-001
+  field: 题名/中文名
+  source_id: ch17-modern-design
+  source_span: L357
+  original_quote: 回到巴黎后，他成立了马丁工作室（Atelier Martine），这是一个装饰艺术工作室，主要由工人家庭的年轻女孩组成。
+  claim_scope: basic_fact
+  accessed_date: null
+- evidence_id: evd-atelier-martine-002
+  field: 创作过程/教育
+  source_id: ch17-modern-design
+  source_span: L357
+  original_quote: 波烈在他建立的学校——École Martine教这些年轻的女孩们刺绣、修花、编织，并且安排她们去工厂学习陶瓷绘画。
+  claim_scope: basic_fact
+  accessed_date: null
+- evidence_id: evd-atelier-martine-003
+  field: 创作过程/产品
+  source_id: ch17-modern-design
+  source_span: L357
+  original_quote: 工作室自1911年成立，一直运营到1929年，由工作室的女孩们负责商品销售。
+  claim_scope: basic_fact
+  accessed_date: null
+- evidence_id: evd-atelier-martine-004
+  field: 创作过程/风格
+  source_id: ch17-modern-design
+  source_span: L357
+  original_quote: 而在成立马丁工作室的6个月内，波烈在艺术家盖伊－皮尔·福孔内（Guy-Pierre Fauconnet, 1882—1920年）的指导下又开了一家名为马丁之家（la Maison Martine）的商店，里面的商品各式各样，特色的印刷织物有窗帘、墙纸、玻璃、风扇、陶瓷、刺绣、地毯等，一切室内装饰应有尽有。
+  claim_scope: basic_fact
+  accessed_date: null
+- evidence_id: evd-atelier-martine-005
+  field: 创作过程/销售
+  source_id: ch17-modern-design
+  source_span: L357
+  original_quote: 这些室内装饰的共同特点，不论是地毯，或是丝绸，都描绘着浓厚色彩的树状图案（彩图62）。
+  claim_scope: basic_fact
+  accessed_date: null

@@ -1,0 +1,46 @@
+# 证据表 · matthew-boulton-soho
+# 生成：scripts/build_evidence.py（evidence_id / source_id / source_span / original_quote 不要手改）
+# 手填：field =「<字段组>/<项目>」，claim_scope = 五级之一
+# 空 field 或空 claim_scope 视为未登记，check_evidence.py 报 E。
+schema_version: 1
+kind: evidence-table
+ku_id: persons/matthew-boulton-soho.md
+ku_type: person
+doc_id: ch08-industrial-revolution
+independence_group: book_ch08-industrial-revolution
+evidence:
+- evidence_id: evd-matthew-boulton-soho-001
+  field: 评价与研究/背景
+  source_id: ch08-industrial-revolution
+  source_span: L95
+  original_quote: 到了1750年，伯明翰成为纽扣、带扣、扣钩等金属“小玩意儿”的生产中心。
+  claim_scope: basic_fact
+  accessed_date: null
+- evidence_id: evd-matthew-boulton-soho-002
+  field: 创作过程/合伙
+  source_id: ch08-industrial-revolution
+  source_span: L95
+  original_quote: 尽管当时大部分金属生产是在小工坊中完成，但马修·博尔顿眼光放得更远，他与约翰·福瑟吉尔（John Fothergill, 1730—1782年）于1762年成立了合伙公司。
+  claim_scope: basic_fact
+  accessed_date: null
+- evidence_id: evd-matthew-boulton-soho-003
+  field: 评价与研究/地位
+  source_id: ch08-industrial-revolution
+  source_span: L95
+  original_quote: 作为大胆的英国企业家新成员的代表，博尔顿特别关注生产的规模化。
+  claim_scope: source_claim
+  accessed_date: null
+- evidence_id: evd-matthew-boulton-soho-004
+  field: 创作过程/规模化
+  source_id: ch08-industrial-revolution
+  source_span: L95
+  original_quote: 1766年，他与福瑟吉尔所办的工厂将水车驱动的省力机械与劳动分工结合起来，后者组织起600多名工人协同作业并明晰各自的分工。
+  claim_scope: basic_fact
+  accessed_date: null
+- evidence_id: evd-matthew-boulton-soho-005
+  field: 创作过程/产品
+  source_id: ch08-industrial-revolution
+  source_span: L97
+  original_quote: 博尔顿扩展了公司的生产范围，包括花瓶、 茶水壶、枝状烛台、汤锅和其他为中产阶级和贵族家庭供应的产品。
+  claim_scope: basic_fact
+  accessed_date: null

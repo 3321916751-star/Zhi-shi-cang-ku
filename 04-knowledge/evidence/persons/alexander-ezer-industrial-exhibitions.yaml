@@ -1,0 +1,39 @@
+# 证据表 · alexander-ezer-industrial-exhibitions
+# 生成：scripts/build_evidence.py（evidence_id / source_id / source_span / original_quote 不要手改）
+# 手填：field =「<字段组>/<项目>」，claim_scope = 五级之一
+# 空 field 或空 claim_scope 视为未登记，check_evidence.py 报 E。
+schema_version: 1
+kind: evidence-table
+ku_id: persons/alexander-ezer-industrial-exhibitions.md
+ku_type: person
+doc_id: ch32-middle-east
+independence_group: book_ch32-middle-east
+evidence:
+- evidence_id: evd-alexander-ezer-industrial-exhibitions-001
+  field: 创作过程/展览
+  source_id: ch32-middle-east
+  source_span: L516
+  original_quote: 推动以上新产业在巴勒斯坦和海外发展的主要方式，是20世纪20年代早期举办的一系列工业展览。
+  claim_scope: basic_fact
+  accessed_date: null
+- evidence_id: evd-alexander-ezer-industrial-exhibitions-002
+  field: 创作过程/迁徙
+  source_id: ch32-middle-east
+  source_span: L526
+  original_quote: 泽尔出生在乌克兰，1921年从上海来到巴勒斯坦。
+  claim_scope: basic_fact
+  accessed_date: null
+- evidence_id: evd-alexander-ezer-industrial-exhibitions-003
+  field: 创作过程/国际
+  source_id: ch32-middle-east
+  source_span: L526
+  original_quote: 通过自己的贸易和工业公司，泽尔在1929年将展览推广到国际范围。
+  claim_scope: basic_fact
+  accessed_date: null
+- evidence_id: evd-alexander-ezer-industrial-exhibitions-004
+  field: 创作过程/黎凡特
+  source_id: ch32-middle-east
+  source_span: L526
+  original_quote: 第一届黎凡特（Levant）展览会在1932年开办（Levant：指代包括今天的地中海大部分地区和西亚部分地区在内的区域）。
+  claim_scope: basic_fact
+  accessed_date: null

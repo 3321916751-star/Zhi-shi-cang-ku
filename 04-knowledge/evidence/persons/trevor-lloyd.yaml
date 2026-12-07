@@ -1,0 +1,39 @@
+# 证据表 · trevor-lloyd
+# 生成：scripts/build_evidence.py（evidence_id / source_id / source_span / original_quote 不要手改）
+# 手填：field =「<字段组>/<项目>」，claim_scope = 五级之一
+# 空 field 或空 claim_scope 视为未登记，check_evidence.py 报 E。
+schema_version: 1
+kind: evidence-table
+ku_id: persons/trevor-lloyd.md
+ku_type: person
+doc_id: ch31-commonwealth
+independence_group: book_ch31-commonwealth
+evidence:
+- evidence_id: evd-trevor-lloyd-001
+  field: 创作过程/工作
+  source_id: ch31-commonwealth
+  source_span: L660
+  original_quote: 劳埃德也为《每周新闻》（Weekly News）工作，作为该报的插画师、平面艺术家和漫画家。
+  claim_scope: basic_fact
+  accessed_date: null
+- evidence_id: evd-trevor-lloyd-002
+  field: 创作过程/鹬鸵
+  source_id: ch31-commonwealth
+  source_span: L660
+  original_quote: 据说他是第一个绘制鹬鸵的卡通形象，并以该形象代表新西兰的人。
+  claim_scope: basic_fact
+  accessed_date: null
+- evidence_id: evd-trevor-lloyd-003
+  field: 创作过程/技法
+  source_id: ch31-commonwealth
+  source_span: L660
+  original_quote: 尽管后来曾为《新西兰先驱报》的周六增刊创作了不少钢笔和水笔速写，但劳埃德的早期作品大多都 还是线描和淡彩画。
+  claim_scope: basic_fact
+  accessed_date: null
+- evidence_id: evd-trevor-lloyd-004
+  field: 创作过程/毛利
+  source_id: ch31-commonwealth
+  source_span: L660
+  original_quote: 劳埃德对毛利文化特别感兴趣，经常使用毛利的图案以及新西兰的动植物图形进行《每周新闻》页面中的边框装饰。
+  claim_scope: basic_fact
+  accessed_date: null

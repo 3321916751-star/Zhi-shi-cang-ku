@@ -1,0 +1,32 @@
+# 证据表 · cnna-aircraft
+# 生成：scripts/build_evidence.py（evidence_id / source_id / source_span / original_quote 不要手改）
+# 手填：field =「<字段组>/<项目>」，claim_scope = 五级之一
+# 空 field 或空 claim_scope 视为未登记，check_evidence.py 报 E。
+schema_version: 1
+kind: evidence-table
+ku_id: institutions/cnna-aircraft.md
+ku_type: institution
+doc_id: ch29-latin-america-caribbean
+independence_group: book_ch29-latin-america-caribbean
+evidence:
+- evidence_id: evd-cnna-aircraft-001
+  field: 创作过程/M-7
+  source_id: ch29-latin-america-caribbean
+  source_span: L508
+  original_quote: 1936年，在热图利奥·瓦加斯的支持下，国家航空航天公司（Companhia Nacional de Navegaçao Aérea，缩写为CNNA）制造了最早两架由盖德斯·穆尼斯设计的M-7飞机，随后又生产了其他飞机。
+  claim_scope: basic_fact
+  accessed_date: null
+- evidence_id: evd-cnna-aircraft-002
+  field: 创作过程/M-11
+  source_id: ch29-latin-america-caribbean
+  source_span: L508
+  original_quote: 后者是一架小型单翼飞机，类似于派珀卡铂（Piper Cub）飞机，它是完全由巴西的木材制成。
+  claim_scope: basic_fact
+  accessed_date: null
+- evidence_id: evd-cnna-aircraft-003
+  field: 创作过程/滑翔机
+  source_id: ch29-latin-america-caribbean
+  source_span: L508
+  original_quote: 伊皮让加航空公司（Empresa Aeronáutica Ypiranga）首先制造了那两架分别被称为“初级”（Primary）和“中级”（Secondary）的滑翔机。
+  claim_scope: basic_fact
+  accessed_date: null

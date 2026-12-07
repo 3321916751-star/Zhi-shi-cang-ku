@@ -1,0 +1,25 @@
+# 证据表 · wujing-zongyao
+# 生成：scripts/build_evidence.py（evidence_id / source_id / source_span / original_quote 不要手改）
+# 手填：field =「<字段组>/<项目>」，claim_scope = 五级之一
+# 空 field 或空 claim_scope 视为未登记，check_evidence.py 报 E。
+schema_version: 1
+kind: evidence-table
+ku_id: publications/wujing-zongyao.md
+ku_type: publication
+doc_id: ch05-asia-africa-americas
+independence_group: book_ch05-asia-africa-americas
+evidence:
+- evidence_id: evd-wujing-zongyao-001
+  field: 基本信息/年代
+  source_id: ch05-asia-africa-americas
+  source_span: L72
+  original_quote: 火药的配方最早被记录于1044年出版的《武经总要》（最重要军事技术的集合）中，早早领先于1250年罗吉尔·培根的《论艺术和自然界的秘密以及论魔法的荒诞的信》中提到的火药成分。
+  claim_scope: basic_fact
+  accessed_date: null
+- evidence_id: evd-wujing-zongyao-002
+  field: 版本/印刷
+  source_id: ch05-asia-africa-americas
+  source_span: L72
+  original_quote: 这本插图丰富的中文专著涵盖了从海军战舰、火攻船到喷火器、发射机等许多类型的武器，同时也是令人印象深刻的雕版印刷代表作。
+  claim_scope: source_claim
+  accessed_date: null

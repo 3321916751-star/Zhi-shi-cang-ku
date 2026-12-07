@@ -1,0 +1,39 @@
+# 证据表 · emece-nova-seoane
+# 生成：scripts/build_evidence.py（evidence_id / source_id / source_span / original_quote 不要手改）
+# 手填：field =「<字段组>/<项目>」，claim_scope = 五级之一
+# 空 field 或空 claim_scope 视为未登记，check_evidence.py 报 E。
+schema_version: 1
+kind: evidence-table
+ku_id: persons/emece-nova-seoane.md
+ku_type: person
+doc_id: ch30-latin-america-south
+independence_group: book_ch30-latin-america-south
+evidence:
+- evidence_id: evd-emece-nova-seoane-001
+  field: 创作过程/影响
+  source_id: ch30-latin-america-south
+  source_span: L301
+  original_quote: 在布宜诺斯艾利斯，对书籍设计产生深刻影响的其他移民平面设计师是德国雅各布·赫梅林（Jacobo Hermelin，生卒不详）和西班牙艺术家、印刷制作人路易斯·塞亚内（Luis Seoane, 1910—1979）。
+  claim_scope: basic_fact
+  accessed_date: null
+- evidence_id: evd-emece-nova-seoane-002
+  field: 创作过程/系列
+  source_id: ch30-latin-america-south
+  source_span: L301
+  original_quote: 从1939年开始，塞亚内为艾莫西出版社（Emecé Editores）设计了重要的系列书籍。
+  claim_scope: basic_fact
+  accessed_date: null
+- evidence_id: evd-emece-nova-seoane-003
+  field: 创作过程/创社
+  source_id: ch30-latin-america-south
+  source_span: L301
+  original_quote: 1943年，他创建了诺瓦出版社（Editorial Nova），并为其继续设计了许多知名的系列书籍。
+  claim_scope: basic_fact
+  accessed_date: null
+- evidence_id: evd-emece-nova-seoane-004
+  field: 创作过程/刊物
+  source_id: ch30-latin-america-south
+  source_span: L301
+  original_quote: 同年，他与人合伙创立了文学评论《文学邮件》（Correo Literario），该杂志在1943年至1945年发行期间的排版设计引发了很大的关注。
+  claim_scope: basic_fact
+  accessed_date: null

@@ -1,0 +1,25 @@
+# 证据表 · anni-albers-weaving
+# 生成：scripts/build_evidence.py（evidence_id / source_id / source_span / original_quote 不要手改）
+# 手填：field =「<字段组>/<项目>」，claim_scope = 五级之一
+# 空 field 或空 claim_scope 视为未登记，check_evidence.py 报 E。
+schema_version: 1
+kind: evidence-table
+ku_id: persons/anni-albers-weaving.md
+ku_type: person
+doc_id: ch28-united-states
+independence_group: book_ch28-united-states
+evidence:
+- evidence_id: evd-anni-albers-weaving-001
+  field: 创作过程/车间
+  source_id: ch28-united-states
+  source_span: L721
+  original_quote: 安妮·亚伯斯负责编织和纺织品设计车间，培养学生为工业生产设计。
+  claim_scope: basic_fact
+  accessed_date: null
+- evidence_id: evd-anni-albers-weaving-002
+  field: 创作过程/作品
+  source_id: ch28-united-states
+  source_span: L721
+  original_quote: 这些图案是几何形的，它们以线为材料，色彩被限定为最基本的黑、白和自然纤维色。
+  claim_scope: basic_fact
+  accessed_date: null

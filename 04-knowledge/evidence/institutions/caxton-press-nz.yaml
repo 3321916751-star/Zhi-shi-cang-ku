@@ -1,0 +1,53 @@
+# 证据表 · caxton-press-nz
+# 生成：scripts/build_evidence.py（evidence_id / source_id / source_span / original_quote 不要手改）
+# 手填：field =「<字段组>/<项目>」，claim_scope = 五级之一
+# 空 field 或空 claim_scope 视为未登记，check_evidence.py 报 E。
+schema_version: 1
+kind: evidence-table
+ku_id: institutions/caxton-press-nz.md
+ku_type: institution
+doc_id: ch31-commonwealth
+independence_group: book_ch31-commonwealth
+evidence:
+- evidence_id: evd-caxton-press-nz-001
+  field: 创作过程/俱乐部
+  source_id: ch31-commonwealth
+  source_span: L670
+  original_quote: 20世纪30年代格洛弗在坎特伯雷大学上学时组织了一个印刷俱乐部，并命名为卡克斯顿俱乐部出版社（Caxton Club Press）。
+  claim_scope: basic_fact
+  accessed_date: null
+- evidence_id: evd-caxton-press-nz-002
+  field: 创作过程/改名
+  source_id: ch31-commonwealth
+  source_span: L670
+  original_quote: 后来由于和校方产生矛盾，出版社搬离校园并改名为卡克斯顿出版社（Caxton Press）。
+  claim_scope: basic_fact
+  accessed_date: null
+- evidence_id: evd-caxton-press-nz-003
+  field: 创作过程/运营
+  source_id: ch31-commonwealth
+  source_span: L670
+  original_quote: 格洛弗负责做一些零散的印刷工作，与此同时也出版一些新西兰作家著作，既包括一些刚刚崭露头角的新人，也有一些业已成名的作家。
+  claim_scope: basic_fact
+  accessed_date: null
+- evidence_id: evd-caxton-press-nz-004
+  field: 创作过程/本斯曼
+  source_id: ch31-commonwealth
+  source_span: L672
+  original_quote: 与格洛弗合作的是艺术家利奥·本斯曼（Leo Bensemann, 1912—1986），俩人共同负责卡克斯顿出版社书籍的印刷和制作。
+  claim_scope: basic_fact
+  accessed_date: null
+- evidence_id: evd-caxton-press-nz-005
+  field: 创作过程/插图
+  source_id: ch31-commonwealth
+  source_span: L672
+  original_quote: 作为一位平面艺术家，本斯曼设计了大量的装饰元素，例如首字母、章节标题和装饰结尾，同时他也设计了精美的插图，反映出他对神话、民间传说以及怪诞风格的浓厚兴趣。
+  claim_scope: basic_fact
+  accessed_date: null
+- evidence_id: evd-caxton-press-nz-006
+  field: 创作过程/手工
+  source_id: ch31-commonwealth
+  source_span: L672
+  original_quote: 另一家在20世纪30年代成立的私人出版社是诺埃尔·霍格（Noel Hoggard）的手工出版社（Handcraft Press），和同行一样，这家出版社也用优良的设计以及手持式的印刷来与高质量的文学作品相匹配。
+  claim_scope: basic_fact
+  accessed_date: null

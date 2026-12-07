@@ -1,0 +1,46 @@
+# 证据表 · teotihuacan
+# 生成：scripts/build_evidence.py（evidence_id / source_id / source_span / original_quote 不要手改）
+# 手填：field =「<字段组>/<项目>」，claim_scope = 五级之一
+# 空 field 或空 claim_scope 视为未登记，check_evidence.py 报 E。
+schema_version: 1
+kind: evidence-table
+ku_id: places/teotihuacan.md
+ku_type: place
+doc_id: ch05-asia-africa-americas
+independence_group: book_ch05-asia-africa-americas
+evidence:
+- evidence_id: evd-teotihuacan-001
+  field: 基本信息/人口
+  source_id: ch05-asia-africa-americas
+  source_span: L204
+  original_quote: 阿尔班山地区仅有大约25,000人，而位于今天的墨西哥城不远的特奥蒂瓦坎（Teotihuacán）是一个可能有多达20万居民的大都市。
+  claim_scope: basic_fact
+  accessed_date: null
+- evidence_id: evd-teotihuacan-002
+  field: 历史角色/地位
+  source_id: ch05-asia-africa-americas
+  source_span: L204
+  original_quote: 它在公元600年左右发展至顶峰，是中美洲发现的第一个具有一系列陶器和其他瓷制品制造痕迹的地方。
+  claim_scope: source_claim
+  accessed_date: null
+- evidence_id: evd-teotihuacan-003
+  field: 历史角色/人口规模
+  source_id: ch05-asia-africa-americas
+  source_span: L204
+  original_quote: 巨大的人口创造出了巨大的家庭用品需求，陶器生产作坊超过150个并遍布城市，生产出了这些用品。
+  claim_scope: basic_fact
+  accessed_date: null
+- evidence_id: evd-teotihuacan-004
+  field: 相关活动/陶器生产
+  source_id: ch05-asia-africa-americas
+  source_span: L204
+  original_quote: 在一个作坊中，考古学家发现了15,000多个用来制造碗的基本形状的陶土模具，这些碗带有盖子和腿。
+  claim_scope: basic_fact
+  accessed_date: null
+- evidence_id: evd-teotihuacan-005
+  field: 相关活动/贸易
+  source_id: ch05-asia-africa-americas
+  source_span: L214
+  original_quote: 不过特奥蒂瓦坎陶瓷曾在中美洲被广泛用于交易，用以换取绿咬鹃（quetzal）的羽毛等奢侈品。
+  claim_scope: source_claim
+  accessed_date: null

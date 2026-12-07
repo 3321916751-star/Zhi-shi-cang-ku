@@ -1,0 +1,25 @@
+# 证据表 · greek-shipbuilding
+# 生成：scripts/build_evidence.py（evidence_id / source_id / source_span / original_quote 不要手改）
+# 手填：field =「<字段组>/<项目>」，claim_scope = 五级之一
+# 空 field 或空 claim_scope 视为未登记，check_evidence.py 报 E。
+schema_version: 1
+kind: evidence-table
+ku_id: procedures/greek-shipbuilding.md
+ku_type: procedure
+doc_id: ch03-classical-byzantine
+independence_group: book_ch03-classical-byzantine
+evidence:
+- evidence_id: evd-greek-shipbuilding-001
+  field: 基本信息/技术水准
+  source_id: ch03-classical-byzantine
+  source_span: L75
+  original_quote: 除了对陆战感兴趣，由于希腊人的生活与海息息相关，他们在船舶建造方面的技术也达到了较高的水平。
+  claim_scope: source_claim
+  accessed_date: null
+- evidence_id: evd-greek-shipbuilding-002
+  field: 规则与例外/借鉴
+  source_id: ch03-classical-byzantine
+  source_span: L75
+  original_quote: 他们对由桨手驱动的战船和帆船都进行了许多革新，但也大量借鉴了腓尼基人和埃及人的早期设计，尤其是三排桨座战船(trireme)。
+  claim_scope: source_claim
+  accessed_date: null

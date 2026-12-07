@@ -1,0 +1,32 @@
+# 证据表 · west-african-trading-companies
+# 生成：scripts/build_evidence.py（evidence_id / source_id / source_span / original_quote 不要手改）
+# 手填：field =「<字段组>/<项目>」，claim_scope = 五级之一
+# 空 field 或空 claim_scope 视为未登记，check_evidence.py 报 E。
+schema_version: 1
+kind: evidence-table
+ku_id: institutions/west-african-trading-companies.md
+ku_type: institution
+doc_id: ch33-africa
+independence_group: book_ch33-africa
+evidence:
+- evidence_id: evd-west-african-trading-companies-001
+  field: 创作过程/推销
+  source_id: ch33-africa
+  source_span: L62
+  original_quote: 它们的主要角色是向非洲市场推销欧洲商品，并确保将非洲的出口商品销往各工业国。
+  claim_scope: basic_fact
+  accessed_date: null
+- evidence_id: evd-west-african-trading-companies-002
+  field: 创作过程/竞争
+  source_id: ch33-africa
+  source_span: L62
+  original_quote: 它们与非洲贸易商形成竞争关系，并对培训非洲人现代商业经营理念缺乏兴趣。
+  claim_scope: basic_fact
+  accessed_date: null
+- evidence_id: evd-west-african-trading-companies-003
+  field: 创作过程/供应
+  source_id: ch33-africa
+  source_span: L62
+  original_quote: 这些公司也持有欧洲公司的股份，并向其供应类似橄榄油木桶那样由非洲人自己生产的产品。
+  claim_scope: basic_fact
+  accessed_date: null

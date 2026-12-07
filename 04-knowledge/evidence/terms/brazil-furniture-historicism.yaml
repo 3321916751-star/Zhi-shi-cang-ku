@@ -1,0 +1,25 @@
+# 证据表 · brazil-furniture-historicism
+# 生成：scripts/build_evidence.py（evidence_id / source_id / source_span / original_quote 不要手改）
+# 手填：field =「<字段组>/<项目>」，claim_scope = 五级之一
+# 空 field 或空 claim_scope 视为未登记，check_evidence.py 报 E。
+schema_version: 1
+kind: evidence-table
+ku_id: terms/brazil-furniture-historicism.md
+ku_type: term
+doc_id: ch29-latin-america-caribbean
+independence_group: book_ch29-latin-america-caribbean
+evidence:
+- evidence_id: evd-brazil-furniture-historicism-001
+  field: 创作过程/风格
+  source_id: ch29-latin-america-caribbean
+  source_span: L463
+  original_quote: 与之形成鲜明对比的是，家具业却采用了欧洲各个时代的风格：从传统的各种历史时期到装饰艺术风格和德国现代主义。
+  claim_scope: basic_fact
+  accessed_date: null
+- evidence_id: evd-brazil-furniture-historicism-002
+  field: 创作过程/公司
+  source_id: ch29-latin-america-caribbean
+  source_span: L463
+  original_quote: 专门从事历史风格的家具和室内设计的大型公司之一是劳布与赫斯（Laub&Hirth）公司，雇用超过350人，包括家具工、木匠、室内装潢师和其他能为公司客户定制完成现有历史风格样板的各类工种。
+  claim_scope: basic_fact
+  accessed_date: null

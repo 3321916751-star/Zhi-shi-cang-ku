@@ -1,0 +1,32 @@
+# 证据表 · thonet
+# 生成：scripts/build_evidence.py（evidence_id / source_id / source_span / original_quote 不要手改）
+# 手填：field =「<字段组>/<项目>」，claim_scope = 五级之一
+# 空 field 或空 claim_scope 视为未登记，check_evidence.py 报 E。
+schema_version: 1
+kind: evidence-table
+ku_id: institutions/thonet.md
+ku_type: institution
+doc_id: ch25-central-eastern-europe
+independence_group: book_ch25-central-eastern-europe
+evidence:
+- evidence_id: evd-thonet-001
+  field: 基本信息/性质
+  source_id: ch25-central-eastern-europe
+  source_span: L543
+  original_quote: 它实际上是一家奥地利家具公司，索耐特（Thonet）在管状钢家具中占据欧洲市场的主导地位。
+  claim_scope: basic_fact
+  accessed_date: null
+- evidence_id: evd-thonet-002
+  field: 创作过程/影响
+  source_id: ch25-central-eastern-europe
+  source_span: L547
+  original_quote: 弯木制家具还受到了勒·柯布西耶的额外推崇，他在早期的室内设计中就开始使用它，并认为它的设计很经典。
+  claim_scope: basic_fact
+  accessed_date: null
+- evidence_id: evd-thonet-003
+  field: 创作过程/大赛
+  source_id: ch25-central-eastern-europe
+  source_span: L549
+  original_quote: 在 1929 年，索耐特公司赞助了维也纳的一场椅子设计大赛，以引出新的弯木制设计。
+  claim_scope: basic_fact
+  accessed_date: null

@@ -1,0 +1,18 @@
+# 证据表 · zheng-mantuo-rub-and-paint
+# 生成：scripts/build_evidence.py（evidence_id / source_id / source_span / original_quote 不要手改）
+# 手填：field =「<字段组>/<项目>」，claim_scope = 五级之一
+# 空 field 或空 claim_scope 视为未登记，check_evidence.py 报 E。
+schema_version: 1
+kind: evidence-table
+ku_id: persons/zheng-mantuo-rub-and-paint.md
+ku_type: person
+doc_id: ch35-asia-china-siam
+independence_group: book_ch35-asia-china-siam
+evidence:
+- evidence_id: evd-zheng-mantuo-rub-and-paint-001
+  field: 创作过程/技法
+  source_id: ch35-asia-china-siam
+  source_span: L150
+  original_quote: 周柏生的画风受到郑曼陀（Zheng Mantuo, 1888—1961）的影响，自1914年左右起，郑曼陀开始对设计、产品以及月份牌的主题进行改革，他将传统的“擦笔水彩画”（rub-and-paint）技法引入到海报的设计中，这种画法使用黑色炭精粉做出明暗层次，然后覆盖上水彩颜色，这种画法中的微妙色调层次是竞争对手周慕桥的线绘法所无法表现的，因此，它也令许多曾受周慕桥影响的月份牌画家改变了画风。
+  claim_scope: basic_fact
+  accessed_date: null

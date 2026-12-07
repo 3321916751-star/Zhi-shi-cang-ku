@@ -1,0 +1,25 @@
+# 证据表 · unit-one
+# 生成：scripts/build_evidence.py（evidence_id / source_id / source_span / original_quote 不要手改）
+# 手填：field =「<字段组>/<项目>」，claim_scope = 五级之一
+# 空 field 或空 claim_scope 视为未登记，check_evidence.py 报 E。
+schema_version: 1
+kind: evidence-table
+ku_id: institutions/unit-one.md
+ku_type: institution
+doc_id: ch23-britain
+independence_group: book_ch23-britain
+evidence:
+- evidence_id: evd-unit-one-001
+  field: 基本信息/性质
+  source_id: ch23-britain
+  source_span: L120
+  original_quote: “第一单元”是一个关于画家、雕刻家和建筑师的共同组织，这些成员聚集在一起，通过出版物和展览来致力于推广现代主义。
+  claim_scope: basic_fact
+  accessed_date: null
+- evidence_id: evd-unit-one-002
+  field: 创作过程/成员
+  source_id: ch23-britain
+  source_span: L120
+  original_quote: 除了科茨之外，成员中还有画家本·尼克尔森（Ben Nicholson, 1894—1982）、雕刻家亨利·摩尔（Henry Moore, 1898—1986）与芭芭拉·赫普沃斯（Barbara Hepworth, 1903—1975）、批评家赫伯特·里德（1893—1968）以及艺术家与设计师保罗·纳什（Paul Nash）。
+  claim_scope: basic_fact
+  accessed_date: null

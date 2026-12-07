@@ -1,0 +1,25 @@
+# 证据表 · olary
+# 生成：scripts/build_evidence.py（evidence_id / source_id / source_span / original_quote 不要手改）
+# 手填：field =「<字段组>/<项目>」，claim_scope = 五级之一
+# 空 field 或空 claim_scope 视为未登记，check_evidence.py 报 E。
+schema_version: 1
+kind: evidence-table
+ku_id: places/olary.md
+ku_type: place
+doc_id: ch01-prehistory
+independence_group: book_ch01-prehistory
+evidence:
+- evidence_id: evd-olary-001
+  field: 基本信息/母题
+  source_id: ch01-prehistory
+  source_span: L114
+  original_quote: 更多早期岩石艺术的例子还有在澳大利亚南部欧莱里（Olary）地区发现的石刻，包括圆形、轨道形和杯形等几何形状。
+  claim_scope: basic_fact
+  accessed_date: null
+- evidence_id: evd-olary-002
+  field: 评价与研究/母题分布
+  source_id: ch01-prehistory
+  source_span: L114
+  original_quote: 这样的形状也出现在澳大利亚其他地区和世界各地。
+  claim_scope: basic_fact
+  accessed_date: null

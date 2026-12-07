@@ -1,0 +1,39 @@
+# 证据表 · oskar-kokoschka
+# 生成：scripts/build_evidence.py（evidence_id / source_id / source_span / original_quote 不要手改）
+# 手填：field =「<字段组>/<项目>」，claim_scope = 五级之一
+# 空 field 或空 claim_scope 视为未登记，check_evidence.py 报 E。
+schema_version: 1
+kind: evidence-table
+ku_id: persons/oskar-kokoschka.md
+ku_type: person
+doc_id: ch18-avant-garde
+independence_group: book_ch18-avant-garde
+evidence:
+- evidence_id: evd-oskar-kokoschka-001
+  field: 基本信息/身份
+  source_id: ch18-avant-garde
+  source_span: L56
+  original_quote: 在维也纳，艺术家奥斯卡·柯克西卡（Oskar Kokoshka, 1886—1980 年）、马克斯·奥本海姆 （Max Oppenheim, 1885—1954 年）和埃贡·席勒（Egon Schiele, 1890—1918 年）有感而发地创作了平版印刷的海报去为艺术展和戏剧表演做宣传。
+  claim_scope: basic_fact
+  accessed_date: null
+- evidence_id: evd-oskar-kokoschka-002
+  field: 创作过程/字体
+  source_id: ch18-avant-garde
+  source_span: L56
+  original_quote: 在维也纳浓厚的文化环境和精神温室中工作，这些艺术家画的画带有极端的情绪和绝望的情感，在他们的海报中使用几行重黑色的刻字，这大概是由鲁道夫·冯·拉里奇（Rudolph von Larisch）的刻字理论中衍生出来的，而拉里奇前些年曾对维也纳分离派艺术家的绘画方式产生了重要的影响。
+  claim_scope: basic_fact
+  accessed_date: null
+- evidence_id: evd-oskar-kokoschka-003
+  field: 创作过程/媒材
+  source_id: ch18-avant-garde
+  source_span: L56
+  original_quote: 柯克西卡在 1908 年维也纳艺术展中为戏剧表演绘制的海报，展现了他对《圣母怜子》（Pietà）特有的诠释，海报描绘的是两个危险人物，画面的顶部和底部都被大量黑色的字体所包围。
+  claim_scope: basic_fact
+  accessed_date: null
+- evidence_id: evd-oskar-kokoschka-004
+  field: 创作过程/媒材
+  source_id: ch18-avant-garde
+  source_span: L58
+  original_quote: 柯克西卡曾经用木版画去表现他1908年创作的诗“睡梦中的男孩”（Die Träumenden Knaben）（Dreaming Boys），并运用了弗洛伊德对梦的解析的理论。
+  claim_scope: basic_fact
+  accessed_date: null

@@ -1,0 +1,53 @@
+# 证据表 · orion-orcades
+# 生成：scripts/build_evidence.py（evidence_id / source_id / source_span / original_quote 不要手改）
+# 手填：field =「<字段组>/<项目>」，claim_scope = 五级之一
+# 空 field 或空 claim_scope 视为未登记，check_evidence.py 报 E。
+schema_version: 1
+kind: evidence-table
+ku_id: works/orion-orcades.md
+ku_type: work
+doc_id: ch23-britain
+independence_group: book_ch23-britain
+evidence:
+- evidence_id: evd-orion-orcades-001
+  field: 基本信息/时间
+  source_id: ch23-britain
+  source_span: L299
+  original_quote: 另外，有着现代室内设计风格的两艘轮船是“俄里翁（Orion）”和“奥卡德斯（Orcades）”，前者完成于1935年，比“玛丽女王”早一年，而后者是在1937年建成。
+  claim_scope: basic_fact
+  accessed_date: null
+- evidence_id: evd-orion-orcades-002
+  field: 创作过程/设计
+  source_id: ch23-britain
+  source_span: L299
+  original_quote: 安德森和罗克在不想复制传统室内设 计方面取得了一致意见。
+  claim_scope: basic_fact
+  accessed_date: null
+- evidence_id: evd-orion-orcades-003
+  field: 创作过程/厂商
+  source_id: ch23-britain
+  source_span: L299
+  original_quote: 爱丁堡纺织厂为他们提供了地毯设计，麦克莱特·考福尔、马里恩·多恩曾是这家地毯设计的雇员。
+  claim_scope: basic_fact
+  accessed_date: null
+- evidence_id: evd-orion-orcades-004
+  field: 创作过程/家具
+  source_id: ch23-britain
+  source_span: L299
+  original_quote: 罗克亲自为轮船设计家具，他在设计中系统地使用了铬合金和人造树胶。
+  claim_scope: basic_fact
+  accessed_date: null
+- evidence_id: evd-orion-orcades-005
+  field: 创作过程/设备
+  source_id: ch23-britain
+  source_span: L301
+  original_quote: 俄里翁游轮是世界上第一艘装有空调设备的轮船，不过空调只限于餐厅使用。
+  claim_scope: basic_fact
+  accessed_date: null
+- evidence_id: evd-orion-orcades-006
+  field: 评价与研究/定位
+  source_id: ch23-britain
+  source_span: L301
+  original_quote: 因此，轮船的室内设计具有现代风格，但是没有像“玛丽王后”号游轮的头等舱房间那样奢侈。
+  claim_scope: basic_fact
+  accessed_date: null

@@ -1,0 +1,32 @@
+# 证据表 · c37-seg-209
+# 生成：scripts/build_evidence.py（evidence_id / source_id / source_span / original_quote 不要手改）
+# 手填：field =「<字段组>/<项目>」，claim_scope = 五级之一
+# 空 field 或空 claim_scope 视为未登记，check_evidence.py 报 E。
+schema_version: 1
+kind: evidence-table
+ku_id: terms/c37-seg-209.md
+ku_type: term
+doc_id: ch37-second-world-war
+independence_group: book_ch37-second-world-war
+evidence:
+- evidence_id: evd-c37-seg-209-001
+  field: 创作过程/要点1
+  source_id: ch37-second-world-war
+  source_span: L597
+  original_quote: 包括海报、传单、小册子、报纸还有杂志在内的宣传印刷品，在二战期间都受到了广播和有声电影这类新媒体的冲击。
+  claim_scope: basic_fact
+  accessed_date: null
+- evidence_id: evd-c37-seg-209-002
+  field: 创作过程/要点2
+  source_id: ch37-second-world-war
+  source_span: L597
+  original_quote: 飞行技术的进步使投放到敌方领域的传单比一战时更为密集。
+  claim_scope: basic_fact
+  accessed_date: null
+- evidence_id: evd-c37-seg-209-003
+  field: 创作过程/要点3
+  source_id: ch37-second-world-war
+  source_span: L597
+  original_quote: 无线电可以让听众直接听到他们的领导人的声音，而有声电影则让观众可以同时看到他们的样子，这些媒介在二战期间都被德国和意大利充分地使用。
+  claim_scope: basic_fact
+  accessed_date: null

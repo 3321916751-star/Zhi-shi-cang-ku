@@ -1,0 +1,53 @@
+# 证据表 · french-mandate-syria-lebanon
+# 生成：scripts/build_evidence.py（evidence_id / source_id / source_span / original_quote 不要手改）
+# 手填：field =「<字段组>/<项目>」，claim_scope = 五级之一
+# 空 field 或空 claim_scope 视为未登记，check_evidence.py 报 E。
+schema_version: 1
+kind: evidence-table
+ku_id: events/french-mandate-syria-lebanon.md
+ku_type: event
+doc_id: ch32-middle-east
+independence_group: book_ch32-middle-east
+evidence:
+- evidence_id: evd-french-mandate-syria-lebanon-001
+  field: 创作过程/瓜分
+  source_id: ch32-middle-east
+  source_span: L830
+  original_quote: 圣雷莫会议（The San Remo conference）于1920年召开，与会国为第一次世界大战中四个同盟国的主要成员——英国、法国、意大利和日本，它们共同瓜分了奥斯曼帝国，使以前的包含在帝国领土里的叙利亚和黎巴嫩分别变成英国和法国的被托管国。
+  claim_scope: basic_fact
+  accessed_date: null
+- evidence_id: evd-french-mandate-syria-lebanon-002
+  field: 创作过程/划分
+  source_id: ch32-middle-east
+  source_span: L830
+  original_quote: 英国获得托管权的时候，该地区被划分为巴勒斯坦、伊拉克和约旦。
+  claim_scope: basic_fact
+  accessed_date: null
+- evidence_id: evd-french-mandate-syria-lebanon-003
+  field: 创作过程/费萨尔
+  source_id: ch32-middle-east
+  source_span: L830
+  original_quote: 同年，国王费萨尔一世（King Faisal I）夺取大叙利亚的统治权后，法国入侵叙利亚，试图按照圣雷莫协议（the San Remo accord）中的规定将他们的权利扩大至该区域。
+  claim_scope: basic_fact
+  accessed_date: null
+- evidence_id: evd-french-mandate-syria-lebanon-004
+  field: 创作过程/联盟
+  source_id: ch32-middle-east
+  source_span: L830
+  original_quote: 两年后，新成立的国际联盟（League of Nations）规范了英国和法国的托管权。
+  claim_scope: basic_fact
+  accessed_date: null
+- evidence_id: evd-french-mandate-syria-lebanon-005
+  field: 创作过程/自治
+  source_id: ch32-middle-east
+  source_span: L832
+  original_quote: 托管的目的是帮助欧洲监管下的地区走向自治，但是英法两国并不急于放下手中的权利。
+  claim_scope: basic_fact
+  accessed_date: null
+- evidence_id: evd-french-mandate-syria-lebanon-006
+  field: 创作过程/独立
+  source_id: ch32-middle-east
+  source_span: L832
+  original_quote: 虽然德国占领了他们自己的国家，自由法国人（Free French）在 英国的支持下，宣告这两个地区的独立。
+  claim_scope: basic_fact
+  accessed_date: null

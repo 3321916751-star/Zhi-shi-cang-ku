@@ -1,0 +1,18 @@
+# 证据表 · munip-fehim
+# 生成：scripts/build_evidence.py（evidence_id / source_id / source_span / original_quote 不要手改）
+# 手填：field =「<字段组>/<项目>」，claim_scope = 五级之一
+# 空 field 或空 claim_scope 视为未登记，check_evidence.py 报 E。
+schema_version: 1
+kind: evidence-table
+ku_id: persons/munip-fehim.md
+ku_type: person
+doc_id: ch32-middle-east
+independence_group: book_ch32-middle-east
+evidence:
+- evidence_id: evd-munip-fehim-001
+  field: 创作过程/活跃
+  source_id: ch32-middle-east
+  source_span: L150
+  original_quote: 穆尼·费西姆（Munip Fehim）是其中一位比较著名的插画家（生卒不详），同时也是一位比较积极的书籍封面设计师。
+  claim_scope: basic_fact
+  accessed_date: null

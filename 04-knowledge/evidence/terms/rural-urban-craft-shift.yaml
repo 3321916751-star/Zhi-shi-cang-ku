@@ -1,0 +1,25 @@
+# 证据表 · rural-urban-craft-shift
+# 生成：scripts/build_evidence.py（evidence_id / source_id / source_span / original_quote 不要手改）
+# 手填：field =「<字段组>/<项目>」，claim_scope = 五级之一
+# 空 field 或空 claim_scope 视为未登记，check_evidence.py 报 E。
+schema_version: 1
+kind: evidence-table
+ku_id: terms/rural-urban-craft-shift.md
+ku_type: term
+doc_id: ch34-asia-india-burma
+independence_group: book_ch34-asia-india-burma
+evidence:
+- evidence_id: evd-rural-urban-craft-shift-001
+  field: 创作过程/乡村实践
+  source_id: ch34-asia-india-burma
+  source_span: L33
+  original_quote: 乡村中的手工艺实践几乎从未改变过，本土手工艺人从他们的顾客那里接收原材料，然后对此进行加工制成物品。
+  claim_scope: basic_fact
+  accessed_date: null
+- evidence_id: evd-rural-urban-craft-shift-002
+  field: 创作过程/创业方式
+  source_id: ch34-asia-india-burma
+  source_span: L33
+  original_quote: 与之不同的是，城市中不断增长的中小型作坊则有了更多的创业方式，较之于简单的以劳动换取报酬，他们更乐意寻找成品市场，然而，市场对高品质生产需求的降低这一事实却是城市手工业者必须面对的，这一点尤其突出地表现在木工艺、象牙雕刻以及金属加工这几种手工艺门类中，究其原因当为皇室订单的减少以及不断增加的城市人口对廉价物品的需求量亦逐年上升。
+  claim_scope: basic_fact
+  accessed_date: null

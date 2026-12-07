@@ -1,0 +1,32 @@
+# 证据表 · bengal-swadeshi-service-shift
+# 生成：scripts/build_evidence.py（evidence_id / source_id / source_span / original_quote 不要手改）
+# 手填：field =「<字段组>/<项目>」，claim_scope = 五级之一
+# 空 field 或空 claim_scope 视为未登记，check_evidence.py 报 E。
+schema_version: 1
+kind: evidence-table
+ku_id: terms/bengal-swadeshi-service-shift.md
+ku_type: term
+doc_id: ch34-asia-india-burma
+independence_group: book_ch34-asia-india-burma
+evidence:
+- evidence_id: evd-bengal-swadeshi-service-shift-001
+  field: 创作过程/转型
+  source_id: ch34-asia-india-burma
+  source_span: L53
+  original_quote: 1908年，孟加拉的企业家们认识到，即便如银行、保险这些企业也会有筹集营运资金方面的困难，但所谓成功的生产都只不过是镜花水月的故事，故而纷纷向服务型行业转型。
+  claim_scope: basic_fact
+  accessed_date: null
+- evidence_id: evd-bengal-swadeshi-service-shift-002
+  field: 创作过程/未果
+  source_id: ch34-asia-india-burma
+  source_span: L53
+  original_quote: 总之，孟加拉的“抵制英国货运动”最终还是未能如其领导者最初所设想的那样通过生产实现经济上的复兴，其中一部分原因是那些受过教育的孟加拉人没能调动为数众多的农村人群加入到这场运动中来。
+  claim_scope: basic_fact
+  accessed_date: null
+- evidence_id: evd-bengal-swadeshi-service-shift-003
+  field: 创作过程/遗产
+  source_id: ch34-asia-india-burma
+  source_span: L53
+  original_quote: 但“抵制英国货运动”还是令许多孟加拉人在经济独立的问题上展开了思考，同时也为20世纪20年代由圣人甘地召集的规模宏大的抵抗英国货运动奠定了基础，在那场运动中，人们不再购买英国棉布，而是以印度土布取而代之。
+  claim_scope: basic_fact
+  accessed_date: null

@@ -1,0 +1,39 @@
+# 证据表 · social-magazine
+# 生成：scripts/build_evidence.py（evidence_id / source_id / source_span / original_quote 不要手改）
+# 手填：field =「<字段组>/<项目>」，claim_scope = 五级之一
+# 空 field 或空 claim_scope 视为未登记，check_evidence.py 报 E。
+schema_version: 1
+kind: evidence-table
+ku_id: publications/social-magazine.md
+ku_type: publication
+doc_id: ch29-latin-america-caribbean
+independence_group: book_ch29-latin-america-caribbean
+evidence:
+- evidence_id: evd-social-magazine-001
+  field: 创作过程/出版
+  source_id: ch29-latin-america-caribbean
+  source_span: L96
+  original_quote: 1916年，马萨格尔出版了第一期《社交》杂志，这是一本持续发行至1938年的月刊。
+  claim_scope: basic_fact
+  accessed_date: null
+- evidence_id: evd-social-magazine-002
+  field: 创作过程/内容
+  source_id: ch29-latin-america-caribbean
+  source_span: L96
+  original_quote: 它 印刷精美，其内容涵盖从艺术与建筑，到运动、卫生、时尚以及政治（图29.01）。
+  claim_scope: basic_fact
+  accessed_date: null
+- evidence_id: evd-social-magazine-003
+  field: 创作过程/创作
+  source_id: ch29-latin-america-caribbean
+  source_span: L96
+  original_quote: 除了亲自绘制绝大多数封面，马萨格尔还创作了商标，以及部分版块的标题、插图和讽刺漫画。
+  claim_scope: basic_fact
+  accessed_date: null
+- evidence_id: evd-social-magazine-004
+  field: 创作过程/形象
+  source_id: ch29-latin-america-caribbean
+  source_span: L96
+  original_quote: 其中，他塑造的马萨女孩（Massa-Girl）颇具特色，这是一个充满活力的年轻女性形象，也是马萨格尔版本的美国贝蒂女孩（American Petty girl）。
+  claim_scope: basic_fact
+  accessed_date: null

@@ -1,0 +1,39 @@
+# 证据表 · holmgaard-bow
+# 生成：scripts/build_evidence.py（evidence_id / source_id / source_span / original_quote 不要手改）
+# 手填：field =「<字段组>/<项目>」，claim_scope = 五级之一
+# 空 field 或空 claim_scope 视为未登记，check_evidence.py 报 E。
+schema_version: 1
+kind: evidence-table
+ku_id: works/holmgaard-bow.md
+ku_type: work
+doc_id: ch01-prehistory
+independence_group: book_ch01-prehistory
+evidence:
+- evidence_id: evd-holmgaard-bow-001
+  field: 基本信息/年代
+  source_id: ch01-prehistory
+  source_span: L79
+  original_quote: 现存最古老完好的弓是来自丹麦的候姆皋弓（Holmgaard bow），它可以追溯到大约公元前9,000年
+  claim_scope: basic_fact
+  accessed_date: null
+- evidence_id: evd-holmgaard-bow-002
+  field: 创作过程/一 取料
+  source_id: ch01-prehistory
+  source_span: L79
+  original_quote: 基础的木条必须由大木块削制，之后塑形以便赋予它拉伸的强度。木材必须有弹性，这样拉弓时才会弯曲，这就意味着制作人或设计人需要熟悉射箭过程中各个部分是如何结合在一起的
+  claim_scope: source_claim
+  accessed_date: null
+- evidence_id: evd-holmgaard-bow-003
+  field: 评价与研究/技术评价
+  source_id: ch01-prehistory
+  source_span: L79
+  original_quote: 这是那个时代的先进物品，今天人们仍然遵循这种设计来制造弓箭
+  claim_scope: interpretive_claim
+  accessed_date: null
+- evidence_id: evd-holmgaard-bow-004
+  field: 评价与研究/复合性
+  source_id: ch01-prehistory
+  source_span: L79
+  original_quote: 一些学者认为弓和箭是第一种复合的抛射武器，尽管箭本身就被定义为一种复合工具
+  claim_scope: basic_fact
+  accessed_date: null

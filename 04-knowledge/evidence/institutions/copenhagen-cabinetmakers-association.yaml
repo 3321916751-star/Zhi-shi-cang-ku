@@ -1,0 +1,39 @@
+# 证据表 · copenhagen-cabinetmakers-association
+# 生成：scripts/build_evidence.py（evidence_id / source_id / source_span / original_quote 不要手改）
+# 手填：field =「<字段组>/<项目>」，claim_scope = 五级之一
+# 空 field 或空 claim_scope 视为未登记，check_evidence.py 报 E。
+schema_version: 1
+kind: evidence-table
+ku_id: institutions/copenhagen-cabinetmakers-association.md
+ku_type: institution
+doc_id: ch26-scandinavia
+independence_group: book_ch26-scandinavia
+evidence:
+- evidence_id: evd-copenhagen-cabinetmakers-association-001
+  field: 基本信息/性质
+  source_id: ch26-scandinavia
+  source_span: L118
+  original_quote: 在丹麦，工艺品与设计协会（Landsforeningen Dansk Kunsthaandvaerk）于1907年成立，但是不似其对瑞典产生的强烈影响，这个协会并没有促进丹麦发展新的设计方向。
+  claim_scope: basic_fact
+  accessed_date: null
+- evidence_id: evd-copenhagen-cabinetmakers-association-002
+  field: 创作过程/相关组织
+  source_id: ch26-scandinavia
+  source_span: L118
+  original_quote: 相反，一些组织如丹麦装饰艺术博物馆（Danske Kunstindustrimuseum）、丹麦皇家美术学院（Det Kongelige Danske Kunstakakademi）的家具与室内艺术部门和哥本哈根橱柜制造商协会（Københavns Snedkerlaug）都沿着普通的生产线工作。
+  claim_scope: basic_fact
+  accessed_date: null
+- evidence_id: evd-copenhagen-cabinetmakers-association-003
+  field: 创作过程/展览
+  source_id: ch26-scandinavia
+  source_span: L120
+  original_quote: 从 1927 年开始，橱柜制造商协会发起了一年一度的展览盛会，后来在装饰艺术博物馆展开的竞争促进了新式家具的设计。
+  claim_scope: basic_fact
+  accessed_date: null
+- evidence_id: evd-copenhagen-cabinetmakers-association-004
+  field: 创作过程/人物
+  source_id: ch26-scandinavia
+  source_span: L120
+  original_quote: 20 世纪 20 年代协会的主要人物是卡雷·克林特（Kaare Klint, 1888—1954），他在 1924 年皇家美术学院建立家具和室内装饰部门以前是位训练有素的建筑师。
+  claim_scope: basic_fact
+  accessed_date: null

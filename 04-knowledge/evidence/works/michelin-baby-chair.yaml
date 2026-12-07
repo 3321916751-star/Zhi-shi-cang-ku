@@ -1,0 +1,25 @@
+# 证据表 · michelin-baby-chair
+# 生成：scripts/build_evidence.py（evidence_id / source_id / source_span / original_quote 不要手改）
+# 手填：field =「<字段组>/<项目>」，claim_scope = 五级之一
+# 空 field 或空 claim_scope 视为未登记，check_evidence.py 报 E。
+schema_version: 1
+kind: evidence-table
+ku_id: works/michelin-baby-chair.md
+ku_type: work
+doc_id: ch22-france
+independence_group: book_ch22-france
+evidence:
+- evidence_id: evd-michelin-baby-chair-001
+  field: 创作过程/设计
+  source_id: ch22-france
+  source_span: L140
+  original_quote: 格雷喜欢将软硬材料混合起来使用，正如她设计的“米其林宝宝”座椅，有一个带软垫的座位和两个覆盖纺织品的填充靠枕，模仿了“米其林轮胎人”圆形的多层身体，这个米其林的商标形象的名字就是“米其林宝宝”。
+  claim_scope: basic_fact
+  accessed_date: null
+- evidence_id: evd-michelin-baby-chair-002
+  field: 评价与研究/评价
+  source_id: ch22-france
+  source_span: L140
+  original_quote: 格雷的许多家具可以投入大批量生产，但她并没有宣传她的设计，其中一些家具直到她长寿的一生的后期，人们对她的作品的兴趣恢复时，才投入大批量生产。
+  claim_scope: basic_fact
+  accessed_date: null

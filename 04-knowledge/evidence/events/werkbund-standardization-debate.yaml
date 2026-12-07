@@ -1,0 +1,39 @@
+# 证据表 · werkbund-standardization-debate
+# 生成：scripts/build_evidence.py（evidence_id / source_id / source_span / original_quote 不要手改）
+# 手填：field =「<字段组>/<项目>」，claim_scope = 五级之一
+# 空 field 或空 claim_scope 视为未登记，check_evidence.py 报 E。
+schema_version: 1
+kind: evidence-table
+ku_id: events/werkbund-standardization-debate.md
+ku_type: event
+doc_id: ch17-modern-design
+independence_group: book_ch17-modern-design
+evidence:
+- evidence_id: evd-werkbund-standardization-debate-001
+  field: 题名/中文名
+  source_id: ch17-modern-design
+  source_span: L235
+  original_quote: 赫尔曼·穆特修斯传阅了参与者的十种不同主张，提出了标准化形式的意见，他称之为类型化或创作的形式。
+  claim_scope: basic_fact
+  accessed_date: null
+- evidence_id: evd-werkbund-standardization-debate-002
+  field: 创作过程/凡·德·维尔德
+  source_id: ch17-modern-design
+  source_span: L237
+  original_quote: 凡·德·维尔德将艺术家形容为“燃烧的理想主义者，自由不羁的创作者”，作为艺术家不能够将自己从属于某一个强制的品位。
+  claim_scope: basic_fact
+  accessed_date: null
+- evidence_id: evd-werkbund-standardization-debate-003
+  field: 创作过程/立场
+  source_id: ch17-modern-design
+  source_span: L247
+  original_quote: 穆特修斯代表了企业的立场，这种立场将个人的创造力限制在公司统一的方针之内。
+  claim_scope: basic_fact
+  accessed_date: null
+- evidence_id: evd-werkbund-standardization-debate-004
+  field: 创作过程/讽刺
+  source_id: ch17-modern-design
+  source_span: L247
+  original_quote: 卡尔·阿诺德（Karl Arnold, 1883—1953年）是一个为慕尼黑幽默杂志同步画派（Simplicissimus）工作的漫画家，他在一组漫画中嘲讽了凡·德·维尔德和穆特修斯。
+  claim_scope: basic_fact
+  accessed_date: null

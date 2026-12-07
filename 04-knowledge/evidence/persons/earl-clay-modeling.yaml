@@ -1,0 +1,32 @@
+# 证据表 · earl-clay-modeling
+# 生成：scripts/build_evidence.py（evidence_id / source_id / source_span / original_quote 不要手改）
+# 手填：field =「<字段组>/<项目>」，claim_scope = 五级之一
+# 空 field 或空 claim_scope 视为未登记，check_evidence.py 报 E。
+schema_version: 1
+kind: evidence-table
+ku_id: persons/earl-clay-modeling.md
+ku_type: person
+doc_id: ch28-united-states
+independence_group: book_ch28-united-states
+evidence:
+- evidence_id: evd-earl-clay-modeling-001
+  field: 创作过程/工艺
+  source_id: ch28-united-states
+  source_span: L506
+  original_quote: 厄尔画画并不好，但他在加利福尼亚开发出一种雕塑油泥模型的工艺向客户呈现他的造型理念。
+  claim_scope: basic_fact
+  accessed_date: null
+- evidence_id: evd-earl-clay-modeling-002
+  field: 创作过程/模型
+  source_id: ch28-united-states
+  source_span: L506
+  original_quote: 在通用公司，厄尔的模型师会制作在木质骨架上附油泥的全比例模型。
+  claim_scope: basic_fact
+  accessed_date: null
+- evidence_id: evd-earl-clay-modeling-003
+  field: 创作过程/效果
+  source_id: ch28-united-states
+  source_span: L506
+  original_quote: 虽然其他制造商早在1916年就开始使用油泥和木模型，但通用公司“艺术与色彩部”的全比例模型传达出一种与以前模型不同的戏剧般的表演效果。
+  claim_scope: basic_fact
+  accessed_date: null

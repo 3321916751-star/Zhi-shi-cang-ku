@@ -1,0 +1,32 @@
+# 证据表 · barbican-exhibition
+# 生成：scripts/build_evidence.py（evidence_id / source_id / source_span / original_quote 不要手改）
+# 手填：field =「<字段组>/<项目>」，claim_scope = 五级之一
+# 空 field 或空 claim_scope 视为未登记，check_evidence.py 报 E。
+schema_version: 1
+kind: evidence-table
+ku_id: events/barbican-exhibition.md
+ku_type: event
+doc_id: ch25-central-eastern-europe
+independence_group: book_ch25-central-eastern-europe
+evidence:
+- evidence_id: evd-barbican-exhibition-001
+  field: 基本信息/性质
+  source_id: ch25-central-eastern-europe
+  source_span: L247
+  original_quote: 巴巴安居展是艺术和工艺协会一个雄心勃勃的项目，以展示该协会在1932年组织建造的功能主义住房。
+  claim_scope: basic_fact
+  accessed_date: null
+- evidence_id: evd-barbican-exhibition-002
+  field: 创作过程/设计
+  source_id: ch25-central-eastern-europe
+  source_span: L247
+  original_quote: 苏特纳尔亲自为展览设计了标识、标志以及所有宣传材料和目录的信笺。
+  claim_scope: basic_fact
+  accessed_date: null
+- evidence_id: evd-barbican-exhibition-003
+  field: 创作过程/灵感
+  source_id: ch25-central-eastern-europe
+  source_span: L247
+  original_quote: 他通过参与巴巴项目进入当代捷克关于现代住房的辩论中心，其许多灵感均来自捷克功能主义建筑师参与的国际建筑师协会会议（CIAM）。
+  claim_scope: basic_fact
+  accessed_date: null

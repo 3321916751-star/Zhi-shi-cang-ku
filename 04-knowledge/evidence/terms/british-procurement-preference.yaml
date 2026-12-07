@@ -1,0 +1,32 @@
+# 证据表 · british-procurement-preference
+# 生成：scripts/build_evidence.py（evidence_id / source_id / source_span / original_quote 不要手改）
+# 手填：field =「<字段组>/<项目>」，claim_scope = 五级之一
+# 空 field 或空 claim_scope 视为未登记，check_evidence.py 报 E。
+schema_version: 1
+kind: evidence-table
+ku_id: terms/british-procurement-preference.md
+ku_type: term
+doc_id: ch34-asia-india-burma
+independence_group: book_ch34-asia-india-burma
+evidence:
+- evidence_id: evd-british-procurement-preference-001
+  field: 创作过程/铁路
+  source_id: ch34-asia-india-burma
+  source_span: L127
+  original_quote: 一直以来，政府就很少支持印度的企业生产铁路机车及车厢。
+  claim_scope: basic_fact
+  accessed_date: null
+- evidence_id: evd-british-procurement-preference-002
+  field: 创作过程/采购
+  source_id: ch34-asia-india-burma
+  source_span: L127
+  original_quote: 同样的，在处理其他物资需求时，政府也宁愿从英国购买并运至印度，如印度及英国警察使用的装备，供水、供气及排污系统，医院设备乃至行政办公室中所用的文具。
+  claim_scope: basic_fact
+  accessed_date: null
+- evidence_id: evd-british-procurement-preference-003
+  field: 创作过程/优先
+  source_id: ch34-asia-india-burma
+  source_span: L127
+  original_quote: 即便印度明显拥有专业人士以及企业能够提供价格更为 优惠的本地同类产品，但是英国的商品与服务还是享受着优先政策。
+  claim_scope: basic_fact
+  accessed_date: null

@@ -1,0 +1,25 @@
+# 证据表 · andre-groult
+# 生成：scripts/build_evidence.py（evidence_id / source_id / source_span / original_quote 不要手改）
+# 手填：field =「<字段组>/<项目>」，claim_scope = 五级之一
+# 空 field 或空 claim_scope 视为未登记，check_evidence.py 报 E。
+schema_version: 1
+kind: evidence-table
+ku_id: persons/andre-groult.md
+ku_type: person
+doc_id: ch22-france
+independence_group: book_ch22-france
+evidence:
+- evidence_id: evd-andre-groult-001
+  field: 创作过程/作品
+  source_id: ch22-france
+  source_span: L30
+  original_quote: 一边安德烈·格鲁特（André Groult, 1884—1967）为大使夫人设计的卧室反映了传统法式的奢侈品位。
+  claim_scope: basic_fact
+  accessed_date: null
+- evidence_id: evd-andre-groult-002
+  field: 评价与研究/定位
+  source_id: ch22-france
+  source_span: L30
+  original_quote: 虽然他不是顶级的法国家具设计师之一，但他为大使夫人 卧室设计的五斗橱，覆盖鲨鱼皮，点缀象牙装饰，代表了20世纪20年代装饰风格较柔和的一面（图22.01）。
+  claim_scope: basic_fact
+  accessed_date: null

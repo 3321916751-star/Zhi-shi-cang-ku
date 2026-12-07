@@ -1,0 +1,39 @@
+# 证据表 · bida-glass-beads
+# 生成：scripts/build_evidence.py（evidence_id / source_id / source_span / original_quote 不要手改）
+# 手填：field =「<字段组>/<项目>」，claim_scope = 五级之一
+# 空 field 或空 claim_scope 视为未登记，check_evidence.py 报 E。
+schema_version: 1
+kind: evidence-table
+ku_id: procedures/bida-glass-beads.md
+ku_type: procedure
+doc_id: ch33-africa
+independence_group: book_ch33-africa
+evidence:
+- evidence_id: evd-bida-glass-beads-001
+  field: 创作过程/销售
+  source_id: ch33-africa
+  source_span: L48
+  original_quote: 比达（Bida）的专业从事手镯和珠子制作的玻璃艺人，其产品销售遍及整个尼日利亚。
+  claim_scope: basic_fact
+  accessed_date: null
+- evidence_id: evd-bida-glass-beads-002
+  field: 创作过程/原料
+  source_id: ch33-africa
+  source_span: L48
+  original_quote: 他们拥有固定的市场，在此购买玻璃瓶并将其融化作为原材料，再通过该市场将制成品出售给商人及当地的消费者。
+  claim_scope: basic_fact
+  accessed_date: null
+- evidence_id: evd-bida-glass-beads-003
+  field: 创作过程/类似
+  source_id: ch33-africa
+  source_span: L48
+  original_quote: 其他行会中的手工业者，如编织工和珠宝匠人也遵循着类似的模式。
+  claim_scope: basic_fact
+  accessed_date: null
+- evidence_id: evd-bida-glass-beads-004
+  field: 创作过程/网络
+  source_id: ch33-africa
+  source_span: L48
+  original_quote: 如纳德尔所描述的，这是被嵌入到复杂的生产与消费系统中的手工业活动，这个系统包含家庭成员，同样也涉及邻居以及遥远市镇的商人与买家。
+  claim_scope: basic_fact
+  accessed_date: null

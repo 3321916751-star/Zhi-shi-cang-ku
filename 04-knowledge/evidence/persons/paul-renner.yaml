@@ -1,0 +1,32 @@
+# 证据表 · paul-renner
+# 生成：scripts/build_evidence.py（evidence_id / source_id / source_span / original_quote 不要手改）
+# 手填：field =「<字段组>/<项目>」，claim_scope = 五级之一
+# 空 field 或空 claim_scope 视为未登记，check_evidence.py 报 E。
+schema_version: 1
+kind: evidence-table
+ku_id: persons/paul-renner.md
+ku_type: person
+doc_id: ch21-weimar-germany
+independence_group: book_ch21-weimar-germany
+evidence:
+- evidence_id: evd-paul-renner-001
+  field: 基本信息/身份
+  source_id: ch21-weimar-germany
+  source_span: L485
+  original_quote: 德意志制造联盟的早期支持者保罗·伦纳（Paul Renner, 1878—1956）也是工艺美术运动的倾慕者，在法兰克福工艺美术学校为期一年的教学时间里，他首次接触到了功能主义设计，自1925年抵达后，他遇到了建筑师和家具设计师费迪南·克莱默。
+  claim_scope: basic_fact
+  accessed_date: null
+- evidence_id: evd-paul-renner-002
+  field: 创作过程/职务
+  source_id: ch21-weimar-germany
+  source_span: L487
+  original_quote: 1927年，他又成为当年开办的“德国图书印刷大师学校”的领头人，在这里，伦纳为设计师们创造了一个全新的环境，同时聘请“新版式”的倡导者，版式设计师扬·奇肖尔德前来任教。
+  claim_scope: basic_fact
+  accessed_date: null
+- evidence_id: evd-paul-renner-003
+  field: 评价与研究/定位
+  source_id: ch21-weimar-germany
+  source_span: L489
+  original_quote: 1927年，鲍尔铸字厂使用了“未来”字体，因此，它很快就成为广告设计和现代文学作品中最为常用的字体。
+  claim_scope: basic_fact
+  accessed_date: null

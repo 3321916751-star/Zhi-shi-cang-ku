@@ -1,0 +1,32 @@
+# 证据表 · meiji-era-industrial-rise
+# 生成：scripts/build_evidence.py（evidence_id / source_id / source_span / original_quote 不要手改）
+# 手填：field =「<字段组>/<项目>」，claim_scope = 五级之一
+# 空 field 或空 claim_scope 视为未登记，check_evidence.py 报 E。
+schema_version: 1
+kind: evidence-table
+ku_id: terms/meiji-era-industrial-rise.md
+ku_type: term
+doc_id: ch36-asia-japan
+independence_group: book_ch36-asia-japan
+evidence:
+- evidence_id: evd-meiji-era-industrial-rise-001
+  field: 创作过程/崛起
+  source_id: ch36-asia-japan
+  source_span: L7
+  original_quote: 日本在从1868年到1912年明治天皇逝世的明治时代（The Meiji era）开始崛起成为亚洲主要的经济军事力量强国。
+  claim_scope: basic_fact
+  accessed_date: null
+- evidence_id: evd-meiji-era-industrial-rise-002
+  field: 创作过程/战争
+  source_id: ch36-asia-japan
+  source_span: L7
+  original_quote: 在此期间，日本野心勃勃地开展工业，刺激重工业的快速增长，并在1894年至1895年的甲午中日战争和1904年至1905年的日俄战争中获得了胜利。
+  claim_scope: basic_fact
+  accessed_date: null
+- evidence_id: evd-meiji-era-industrial-rise-003
+  field: 创作过程/租界
+  source_id: ch36-asia-japan
+  source_span: L7
+  original_quote: 日本在第一次世界大战中支持同盟国，并在战后获得了中国德租界地的控制权。
+  claim_scope: basic_fact
+  accessed_date: null

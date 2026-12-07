@@ -1,0 +1,53 @@
+# 证据表 · italian-appliances
+# 生成：scripts/build_evidence.py（evidence_id / source_id / source_span / original_quote 不要手改）
+# 手填：field =「<字段组>/<项目>」，claim_scope = 五级之一
+# 空 field 或空 claim_scope 视为未登记，check_evidence.py 报 E。
+schema_version: 1
+kind: evidence-table
+ku_id: terms/italian-appliances.md
+ku_type: term
+doc_id: ch27-italy-germany-ussr-portugal
+independence_group: book_ch27-italy-germany-ussr-portugal
+evidence:
+- evidence_id: evd-italian-appliances-001
+  field: 基本信息/性质
+  source_id: ch27-italy-germany-ussr-portugal
+  source_span: L250
+  original_quote: 虽然爱迪生公司能够为“电屋”的每个房间都装上电器，但在法西斯的时代，只有少数意大利家庭通电，也只有很少数的公司为国内市场生产新电器。
+  claim_scope: basic_fact
+  accessed_date: null
+- evidence_id: evd-italian-appliances-002
+  field: 创作过程/产品
+  source_id: ch27-italy-germany-ussr-portugal
+  source_span: L250
+  original_quote: 1928年，本地电器制造商SCAEM，采用一种马瑞利电机，基于国外，主要是瑞典的伊莱克斯的产品生产了一款真空吸尘器。
+  claim_scope: basic_fact
+  accessed_date: null
+- evidence_id: evd-italian-appliances-003
+  field: 创作过程/产品
+  source_id: ch27-italy-germany-ussr-portugal
+  source_span: L250
+  original_quote: 然而，它配的一组刷子的木把手是手工艺人制作的。
+  claim_scope: basic_fact
+  accessed_date: null
+- evidence_id: evd-italian-appliances-004
+  field: 创作过程/产品
+  source_id: ch27-italy-germany-ussr-portugal
+  source_span: L250
+  original_quote: 这款产品最初模仿了美国胜家缝纫机（Singer），1934年耐奇开发了更原创的产品BDA，它成为了一种成功的大批量制造的产品。
+  claim_scope: basic_fact
+  accessed_date: null
+- evidence_id: evd-italian-appliances-005
+  field: 创作过程/宣传
+  source_id: ch27-italy-germany-ussr-portugal
+  source_span: L252
+  original_quote: 意大利没有与法国相似的家居艺术沙龙，在那里新款国产电器可以被推介给公众。
+  claim_scope: basic_fact
+  accessed_date: null
+- evidence_id: evd-italian-appliances-006
+  field: 创作过程/宣传
+  source_id: ch27-italy-germany-ussr-portugal
+  source_span: L252
+  original_quote: 同时，顶级设计杂志《多姆斯》和Casabella仅仅宣传一种重视建筑、室内和家居装饰的文化，而不是工业产品。
+  claim_scope: basic_fact
+  accessed_date: null

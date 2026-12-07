@@ -1,0 +1,25 @@
+# 证据表 · c37-seg-255
+# 生成：scripts/build_evidence.py（evidence_id / source_id / source_span / original_quote 不要手改）
+# 手填：field =「<字段组>/<项目>」，claim_scope = 五级之一
+# 空 field 或空 claim_scope 视为未登记，check_evidence.py 报 E。
+schema_version: 1
+kind: evidence-table
+ku_id: events/c37-seg-255.md
+ku_type: event
+doc_id: ch37-second-world-war
+independence_group: book_ch37-second-world-war
+evidence:
+- evidence_id: evd-c37-seg-255-001
+  field: 创作过程/要点1
+  source_id: ch37-second-world-war
+  source_span: L724
+  original_quote: 他们的作品结合了俄罗斯建构主义、包豪斯运动和其他现代运动。
+  claim_scope: basic_fact
+  accessed_date: null
+- evidence_id: evd-c37-seg-255-002
+  field: 创作过程/要点2
+  source_id: ch37-second-world-war
+  source_span: L724
+  original_quote: 在斯特勒为游击队设计的作品中有一些反法西斯海报，其中一张画着墨索里尼和希特勒尸体上方的锤子和镰刀，另外一张利用蒙太奇手法，将墨索里尼的照片与墓地的照片相比例，墓地上面还有无数标志着坟墓的十字架。
+  claim_scope: basic_fact
+  accessed_date: null

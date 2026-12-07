@@ -1,0 +1,32 @@
+# 证据表 · ottoman-industrial-policy
+# 生成：scripts/build_evidence.py（evidence_id / source_id / source_span / original_quote 不要手改）
+# 手填：field =「<字段组>/<项目>」，claim_scope = 五级之一
+# 空 field 或空 claim_scope 视为未登记，check_evidence.py 报 E。
+schema_version: 1
+kind: evidence-table
+ku_id: events/ottoman-industrial-policy.md
+ku_type: event
+doc_id: ch32-middle-east
+independence_group: book_ch32-middle-east
+evidence:
+- evidence_id: evd-ottoman-industrial-policy-001
+  field: 创作过程/立法
+  source_id: ch32-middle-east
+  source_span: L19
+  original_quote: 继1908年土耳其革命之后，奥斯曼帝国在1909年和1913年通过立法的方式，采取更为积极的举措鼓励工业化大生产。
+  claim_scope: basic_fact
+  accessed_date: null
+- evidence_id: evd-ottoman-industrial-policy-002
+  field: 创作过程/机械
+  source_id: ch32-middle-east
+  source_span: L19
+  original_quote: 正如经济学家查尔斯·伊萨维（Charles Issawi）指出，进口机械变得更加容易，这促进了对新工厂的大量投资，尽管如此，生产范围仍然有限，主导产业有造纸、罐头和玻璃制造。
+  claim_scope: basic_fact
+  accessed_date: null
+- evidence_id: evd-ottoman-industrial-policy-003
+  field: 创作过程/杂志
+  source_id: ch32-middle-east
+  source_span: L19
+  original_quote: 1918年，现代化革新派通过一本名为《工业》（Sanayi, Industry）的杂志为工业化助阵，该刊物在土耳其共和国建立以后以新的名称继续发行。
+  claim_scope: basic_fact
+  accessed_date: null

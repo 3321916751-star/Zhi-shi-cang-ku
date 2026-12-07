@@ -1,0 +1,32 @@
+# 证据表 · venezuela-foreign-advertisers
+# 生成：scripts/build_evidence.py（evidence_id / source_id / source_span / original_quote 不要手改）
+# 手填：field =「<字段组>/<项目>」，claim_scope = 五级之一
+# 空 field 或空 claim_scope 视为未登记，check_evidence.py 报 E。
+schema_version: 1
+kind: evidence-table
+ku_id: terms/venezuela-foreign-advertisers.md
+ku_type: term
+doc_id: ch30-latin-america-south
+independence_group: book_ch30-latin-america-south
+evidence:
+- evidence_id: evd-venezuela-foreign-advertisers-001
+  field: 创作过程/品类
+  source_id: ch30-latin-america-south
+  source_span: L432
+  original_quote: 国内外特色产品包括食品、化妆品、香水、香烟和服装。
+  claim_scope: basic_fact
+  accessed_date: null
+- evidence_id: evd-venezuela-foreign-advertisers-002
+  field: 创作过程/公司
+  source_id: ch30-latin-america-south
+  source_span: L432
+  original_quote: 此期间内，在委内瑞拉宣传的外国公司有美国胜利唱机公司、巴勒斯（Burroughs）、高露洁（Colgate）、米其林（Michelin）和拜耳。
+  claim_scope: basic_fact
+  accessed_date: null
+- evidence_id: evd-venezuela-foreign-advertisers-003
+  field: 创作过程/拜耳
+  source_id: ch30-latin-america-south
+  source_span: L432
+  original_quote: 尽管大多数早期的广告只是平凡的复制和插图，但拜耳公司为其药品推出了一系列复杂的广告，内容包括长篇叙述性的文字和不同风格的插图， 比如回顾新艺术风格的精美图画。
+  claim_scope: basic_fact
+  accessed_date: null

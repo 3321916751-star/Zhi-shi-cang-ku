@@ -1,0 +1,32 @@
+# 证据表 · korea-daily-1905
+# 生成：scripts/build_evidence.py（evidence_id / source_id / source_span / original_quote 不要手改）
+# 手填：field =「<字段组>/<项目>」，claim_scope = 五级之一
+# 空 field 或空 claim_scope 视为未登记，check_evidence.py 报 E。
+schema_version: 1
+kind: evidence-table
+ku_id: publications/korea-daily-1905.md
+ku_type: publication
+doc_id: ch36-asia-japan
+independence_group: book_ch36-asia-japan
+evidence:
+- evidence_id: evd-korea-daily-1905-001
+  field: 创作过程/刊发
+  source_id: ch36-asia-japan
+  source_span: L545
+  original_quote: 在日本正式宣布韩国为其殖民地之前，为了反抗日本对韩国官方语言的限制和审查，一名英国记者欧内斯特·贝瑟尔与其韩国同事一起，于1905年刊发了双语版的《韩国日报》。
+  claim_scope: basic_fact
+  accessed_date: null
+- evidence_id: evd-korea-daily-1905-002
+  field: 创作过程/语言
+  source_id: ch36-asia-japan
+  source_span: L545
+  original_quote: 报纸最初是以汉字以及韩国语形式同时呈现的，但是后来，为了使更多的人能够有机会阅读这份报纸，韩文字符成为呈现报纸内容的唯一形式。
+  claim_scope: basic_fact
+  accessed_date: null
+- evidence_id: evd-korea-daily-1905-003
+  field: 创作过程/影响
+  source_id: ch36-asia-japan
+  source_span: L545
+  original_quote: 《韩国日报》发行之后，其他报纸期刊的发行也在帮助提高韩国人民的政治意识方面起到积极作用。
+  claim_scope: basic_fact
+  accessed_date: null

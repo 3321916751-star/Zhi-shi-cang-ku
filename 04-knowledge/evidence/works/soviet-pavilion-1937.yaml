@@ -1,0 +1,25 @@
+# 证据表 · soviet-pavilion-1937
+# 生成：scripts/build_evidence.py（evidence_id / source_id / source_span / original_quote 不要手改）
+# 手填：field =「<字段组>/<项目>」，claim_scope = 五级之一
+# 空 field 或空 claim_scope 视为未登记，check_evidence.py 报 E。
+schema_version: 1
+kind: evidence-table
+ku_id: works/soviet-pavilion-1937.md
+ku_type: work
+doc_id: ch22-france
+independence_group: book_ch22-france
+evidence:
+- evidence_id: evd-soviet-pavilion-1937-001
+  field: 基本信息/设计者
+  source_id: ch22-france
+  source_span: L272
+  original_quote: 俄罗斯展厅由建筑师鲍里斯·艾芬（Boris Iofan, 1891—1976）设计，顶部是拉·穆欣娜（Vera Mukhina）的巨型雕塑《工人和集体农场的女孩》。
+  claim_scope: basic_fact
+  accessed_date: null
+- evidence_id: evd-soviet-pavilion-1937-002
+  field: 评价与研究/评价
+  source_id: ch22-france
+  source_span: L272
+  original_quote: 这种权力观念的象征性的对峙很大程度上预示了欧洲不久的未来，尽管法国政府野心勃勃的建造计划和乐观 的展览让每个人都相信另一面。
+  claim_scope: basic_fact
+  accessed_date: null

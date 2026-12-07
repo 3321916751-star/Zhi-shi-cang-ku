@@ -1,0 +1,32 @@
+# 证据表 · donald-deskey
+# 生成：scripts/build_evidence.py（evidence_id / source_id / source_span / original_quote 不要手改）
+# 手填：field =「<字段组>/<项目>」，claim_scope = 五级之一
+# 空 field 或空 claim_scope 视为未登记，check_evidence.py 报 E。
+schema_version: 1
+kind: evidence-table
+ku_id: persons/donald-deskey.md
+ku_type: person
+doc_id: ch28-united-states
+independence_group: book_ch28-united-states
+evidence:
+- evidence_id: evd-donald-deskey-001
+  field: 创作过程/转折
+  source_id: ch28-united-states
+  source_span: L123
+  original_quote: 唐纳德·戴斯凯（Donald Deskey, 1894—1989）参观了巴黎博览会后对设计很感兴趣，并且可能最感兴趣的是德绍包豪斯。
+  claim_scope: basic_fact
+  accessed_date: null
+- evidence_id: evd-donald-deskey-002
+  field: 创作过程/事务
+  source_id: ch28-united-states
+  source_span: L123
+  original_quote: 1926年他在纽约开设事务所后，第一个委托来自弗兰克·西蒙和萨克斯第五大道的第一家现代百货商场的橱窗设计。
+  claim_scope: basic_fact
+  accessed_date: null
+- evidence_id: evd-donald-deskey-003
+  field: 创作过程/工作室
+  source_id: ch28-united-states
+  source_span: L123
+  original_quote: 这使他结识了几位制造商，收到了纺织品、织物、地毯以及墙纸等方面的设计委托，1927年，戴斯凯与菲利普·沃尔曼（生卒不详）合作创办了戴斯凯-沃尔曼工作室完成这些委托设计。
+  claim_scope: basic_fact
+  accessed_date: null

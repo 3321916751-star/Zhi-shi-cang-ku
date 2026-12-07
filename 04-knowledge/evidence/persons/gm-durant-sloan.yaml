@@ -1,0 +1,39 @@
+# 证据表 · gm-durant-sloan
+# 生成：scripts/build_evidence.py（evidence_id / source_id / source_span / original_quote 不要手改）
+# 手填：field =「<字段组>/<项目>」，claim_scope = 五级之一
+# 空 field 或空 claim_scope 视为未登记，check_evidence.py 报 E。
+schema_version: 1
+kind: evidence-table
+ku_id: persons/gm-durant-sloan.md
+ku_type: person
+doc_id: ch28-united-states
+independence_group: book_ch28-united-states
+evidence:
+- evidence_id: evd-gm-durant-sloan-001
+  field: 创作过程/杜兰特
+  source_id: ch28-united-states
+  source_span: L500
+  original_quote: 他随后非常快速地一连串成功收购或帮助建立了一系列其他汽车制造厂，包括奥兹莫比尔（Oldsmobile）、凯迪拉克、埃尔莫尔（Elmore）、奥克兰（后来称为庞蒂克）和雪佛兰。
+  claim_scope: basic_fact
+  accessed_date: null
+- evidence_id: evd-gm-durant-sloan-002
+  field: 创作过程/更替
+  source_id: ch28-united-states
+  source_span: L500
+  original_quote: 1920年，由于累积债务的叠加和新车市场反应不佳，杜兰特失去了通用汽车的控制权，1923年，通用汽车过去的副总裁阿尔弗雷德·斯隆（Alfred Sloan, 1875—1966）成为了总裁。
+  claim_scope: basic_fact
+  accessed_date: null
+- evidence_id: evd-gm-durant-sloan-003
+  field: 创作过程/策略
+  source_id: ch28-united-states
+  source_span: L500
+  original_quote: 斯隆为通用汽车制定了一种年度换型策略，并且将通用汽车的各种车型根据价格结构组织生产，从低端的雪佛兰到高端的凯迪拉克不等。
+  claim_scope: basic_fact
+  accessed_date: null
+- evidence_id: evd-gm-durant-sloan-004
+  field: 创作过程/策略
+  source_id: ch28-united-states
+  source_span: L500
+  original_quote: 他为顾客提供了不同价位的通用汽车，让他们随着收入增加升级更贵的车型。
+  claim_scope: basic_fact
+  accessed_date: null

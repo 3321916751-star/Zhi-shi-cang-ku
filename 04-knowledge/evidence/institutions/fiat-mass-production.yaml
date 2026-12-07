@@ -1,0 +1,53 @@
+# 证据表 · fiat-mass-production
+# 生成：scripts/build_evidence.py（evidence_id / source_id / source_span / original_quote 不要手改）
+# 手填：field =「<字段组>/<项目>」，claim_scope = 五级之一
+# 空 field 或空 claim_scope 视为未登记，check_evidence.py 报 E。
+schema_version: 1
+kind: evidence-table
+ku_id: institutions/fiat-mass-production.md
+ku_type: institution
+doc_id: ch27-italy-germany-ussr-portugal
+independence_group: book_ch27-italy-germany-ussr-portugal
+evidence:
+- evidence_id: evd-fiat-mass-production-001
+  field: 基本信息/方法
+  source_id: ch27-italy-germany-ussr-portugal
+  source_span: L316
+  original_quote: 菲亚特公司采用了美国大批量生产的方法，改变了意大利汽车制造系统，而在过去，工厂只提供给车身制造厂一个底盘，车身制造厂会为底盘安上定制设计的车身。
+  claim_scope: basic_fact
+  accessed_date: null
+- evidence_id: evd-fiat-mass-production-002
+  field: 创作过程/巴利拉
+  source_id: ch27-italy-germany-ussr-portugal
+  source_span: L316
+  original_quote: 1932年，菲亚特推出了508型汽车，并使用了一个非常爱国的名字“巴利拉”。
+  claim_scope: basic_fact
+  accessed_date: null
+- evidence_id: evd-fiat-mass-production-003
+  field: 创作过程/巴利拉
+  source_id: ch27-italy-germany-ussr-portugal
+  source_span: L316
+  original_quote: 这也是意大利第一款低价车，到1937年已销售113000辆。
+  claim_scope: basic_fact
+  accessed_date: null
+- evidence_id: evd-fiat-mass-production-004
+  field: 创作过程/流线型
+  source_id: ch27-italy-germany-ussr-portugal
+  source_span: L318
+  original_quote: 菲亚特也是第一家挑战欧洲车身造型传统的公司，1934年当它推出菲亚特1500时，受到了“克莱斯勒气流”流线型设计的影响。
+  claim_scope: basic_fact
+  accessed_date: null
+- evidence_id: evd-fiat-mass-production-005
+  field: 创作过程/Topolino
+  source_id: ch27-italy-germany-ussr-portugal
+  source_span: L318
+  original_quote: 菲亚特公司不断学习美国模式，推出了一款便宜的大批量生产的两座车——菲亚特500型。
+  claim_scope: basic_fact
+  accessed_date: null
+- evidence_id: evd-fiat-mass-production-006
+  field: 创作过程/Topolino
+  source_id: ch27-italy-germany-ussr-portugal
+  source_span: L318
+  original_quote: 1936年，菲亚特500开始生产的时候，是世界上最小的汽车之一，它便宜的价格也使其比“巴利拉”车更容易被消费者接受。
+  claim_scope: basic_fact
+  accessed_date: null

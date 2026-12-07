@@ -1,0 +1,46 @@
+# 证据表 · plaatje-publishing
+# 生成：scripts/build_evidence.py（evidence_id / source_id / source_span / original_quote 不要手改）
+# 手填：field =「<字段组>/<项目>」，claim_scope = 五级之一
+# 空 field 或空 claim_scope 视为未登记，check_evidence.py 报 E。
+schema_version: 1
+kind: evidence-table
+ku_id: persons/plaatje-publishing.md
+ku_type: person
+doc_id: ch33-africa
+independence_group: book_ch33-africa
+evidence:
+- evidence_id: evd-plaatje-publishing-001
+  field: 创作过程/语言
+  source_id: ch33-africa
+  source_span: L347
+  original_quote: 普拉特耶精通至少七种语言，他使用英语写作，也关注茨瓦纳语（Setswana language）的保护，首次编译了语音读本。
+  claim_scope: basic_fact
+  accessed_date: null
+- evidence_id: evd-plaatje-publishing-002
+  field: 创作过程/印刷厂
+  source_id: ch33-africa
+  source_span: L349
+  original_quote: 为了发表文章，普拉特耶创建了贝专纳印刷厂（the Bechuana Printing Works），它涉及购买印刷机和雇佣印刷工。
+  claim_scope: basic_fact
+  accessed_date: null
+- evidence_id: evd-plaatje-publishing-003
+  field: 创作过程/编辑
+  source_id: ch33-africa
+  source_span: L349
+  original_quote: 公报创办后，他成为该报纸的负责人，还兼任其他两个报纸——《贝专纳人之友》（Tsala ea Becoana）和《人民之友》（Tsala ea Batho）的编辑，持续的时间很有限。
+  claim_scope: basic_fact
+  accessed_date: null
+- evidence_id: evd-plaatje-publishing-004
+  field: 创作过程/斗争
+  source_id: ch33-africa
+  source_span: L349
+  original_quote: 像其他黑人编辑一样，普拉特耶积极参与到南非黑人争取公平的斗争之中，特别是反对种族隔离和不公平的土地分配。
+  claim_scope: basic_fact
+  accessed_date: null
+- evidence_id: evd-plaatje-publishing-005
+  field: 创作过程/秘书长
+  source_id: ch33-africa
+  source_span: L349
+  original_quote: 他被选为南非人国民大会第一任秘书长，该大会于1923年更名为非洲国民大会。
+  claim_scope: basic_fact
+  accessed_date: null

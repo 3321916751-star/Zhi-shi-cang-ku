@@ -1,0 +1,32 @@
+# 证据表 · lithography-rotogravure-japan
+# 生成：scripts/build_evidence.py（evidence_id / source_id / source_span / original_quote 不要手改）
+# 手填：field =「<字段组>/<项目>」，claim_scope = 五级之一
+# 空 field 或空 claim_scope 视为未登记，check_evidence.py 报 E。
+schema_version: 1
+kind: evidence-table
+ku_id: procedures/lithography-rotogravure-japan.md
+ku_type: procedure
+doc_id: ch36-asia-japan
+independence_group: book_ch36-asia-japan
+evidence:
+- evidence_id: evd-lithography-rotogravure-japan-001
+  field: 创作过程/引进
+  source_id: ch36-asia-japan
+  source_span: L202
+  original_quote: 1906年由美国发明的平版印刷引进日本。
+  claim_scope: basic_fact
+  accessed_date: null
+- evidence_id: evd-lithography-rotogravure-japan-002
+  field: 创作过程/原理
+  source_id: ch36-asia-japan
+  source_span: L202
+  original_quote: 平版印刷主要用于印刷艺术作品，它和平版石运用了相同的印刷原理，除了它的图像是通过凸版印刷逼真地转印在纸上。
+  claim_scope: basic_fact
+  accessed_date: null
+- evidence_id: evd-lithography-rotogravure-japan-003
+  field: 创作过程/质量
+  source_id: ch36-asia-japan
+  source_span: L202
+  original_quote: 日本从美国和欧洲引进的这些新印刷技术，在短短几年内便大大地改善了其大量发行物的印刷颜色质量。
+  claim_scope: basic_fact
+  accessed_date: null

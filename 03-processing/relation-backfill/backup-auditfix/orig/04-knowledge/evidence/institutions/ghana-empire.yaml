@@ -1,0 +1,32 @@
+# 证据表 · ghana-empire
+# 生成：scripts/build_evidence.py（evidence_id / source_id / source_span / original_quote 不要手改）
+# 手填：field =「<字段组>/<项目>」，claim_scope = 五级之一
+# 空 field 或空 claim_scope 视为未登记，check_evidence.py 报 E。
+schema_version: 1
+kind: evidence-table
+ku_id: institutions/ghana-empire.md
+ku_type: institution
+doc_id: ch05-asia-africa-americas
+independence_group: book_ch05-asia-africa-americas
+evidence:
+- evidence_id: evd-ghana-empire-001
+  field: 基本信息/建立者
+  source_id: ch05-asia-africa-americas
+  source_span: L192
+  original_quote: 加纳由索宁克（Soninke）人的先民建立，全盛时期的帝国非常富有。
+  claim_scope: basic_fact
+  accessed_date: null
+- evidence_id: evd-ghana-empire-002
+  field: 创设与组织/财富来源
+  source_id: ch05-asia-africa-americas
+  source_span: L192
+  original_quote: 这个王国通过贸易和农业积攒了财富，虽然其统治者也用奴隶和铜交换纺织品、珠子和其他制成品，但黄金是其财富的主要来源。
+  claim_scope: source_claim
+  accessed_date: null
+- evidence_id: evd-ghana-empire-003
+  field: 活动与变更/贸易角色
+  source_id: ch05-asia-africa-americas
+  source_span: L192
+  original_quote: 在撒哈拉沙漠贸易之路的南部终点，昆比撒勒城是这里的贸易中心，其重要性是无可比拟的，而所处的地理位置也令其有理由对贸易课税。
+  claim_scope: source_claim
+  accessed_date: null

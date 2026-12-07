@@ -1,0 +1,32 @@
+# 证据表 · bauhaus-manifesto
+# 生成：scripts/build_evidence.py（evidence_id / source_id / source_span / original_quote 不要手改）
+# 手填：field =「<字段组>/<项目>」，claim_scope = 五级之一
+# 空 field 或空 claim_scope 视为未登记，check_evidence.py 报 E。
+schema_version: 1
+kind: evidence-table
+ku_id: publications/bauhaus-manifesto.md
+ku_type: publication
+doc_id: ch21-weimar-germany
+independence_group: book_ch21-weimar-germany
+evidence:
+- evidence_id: evd-bauhaus-manifesto-001
+  field: 基本信息/作者
+  source_id: ch21-weimar-germany
+  source_span: L132
+  original_quote: 在包豪斯成立宣言中，他展现了自己的乌托邦理想。
+  claim_scope: basic_fact
+  accessed_date: null
+- evidence_id: evd-bauhaus-manifesto-002
+  field: 创作过程/封面
+  source_id: ch21-weimar-germany
+  source_span: L132
+  original_quote: 绘有社会主义大教堂的宣言封面是由包豪斯教员里奥奈尔·法宁格（Lyonel Feininger, 1871—1956）创作的木刻版画（图21.07）。
+  claim_scope: basic_fact
+  accessed_date: null
+- evidence_id: evd-bauhaus-manifesto-003
+  field: 创作过程/理念
+  source_id: ch21-weimar-germany
+  source_span: L134
+  original_quote: 在格罗皮乌斯看来，这座遵循着共同目的而建的大教堂，是由不同的手工业门类汇聚到一起后所呈现出来的伟大建筑奇迹。
+  claim_scope: basic_fact
+  accessed_date: null

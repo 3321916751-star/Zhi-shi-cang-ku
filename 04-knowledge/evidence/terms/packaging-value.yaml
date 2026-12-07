@@ -1,0 +1,25 @@
+# 证据表 · packaging-value
+# 生成：scripts/build_evidence.py（evidence_id / source_id / source_span / original_quote 不要手改）
+# 手填：field =「<字段组>/<项目>」，claim_scope = 五级之一
+# 空 field 或空 claim_scope 视为未登记，check_evidence.py 报 E。
+schema_version: 1
+kind: evidence-table
+ku_id: terms/packaging-value.md
+ku_type: term
+doc_id: ch28-united-states
+independence_group: book_ch28-united-states
+evidence:
+- evidence_id: evd-packaging-value-001
+  field: 创作过程/卡尔金斯
+  source_id: ch28-united-states
+  source_span: L864
+  original_quote: 恩斯特·艾莫·卡尔金斯认为“美丽”是一种新的广告工具，他承认诱人的包装能提高产品销售。
+  claim_scope: basic_fact
+  accessed_date: null
+- evidence_id: evd-packaging-value-002
+  field: 创作过程/研究
+  source_id: ch28-united-states
+  source_span: L864
+  original_quote: 1939年出版的一本包装案例研究的著作指出：许多公司研究表明，改进包装能提升20%到200%的销售额。
+  claim_scope: basic_fact
+  accessed_date: null

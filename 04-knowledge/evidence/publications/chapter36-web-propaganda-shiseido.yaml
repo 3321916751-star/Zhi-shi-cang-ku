@@ -1,0 +1,27 @@
+# 证据表 · chapter36-web-propaganda-shiseido
+# 生成：scripts/build_evidence.py（evidence_id / source_id / source_span / original_quote 不要手改）
+# 手填：field =「<字段组>/<项目>」，claim_scope = 五级之一
+# 空 field 或空 claim_scope 视为未登记，check_evidence.py 报 E。
+schema_version: 1
+kind: evidence-table
+ku_id: publications/chapter36-web-propaganda-shiseido.md
+ku_type: publication
+doc_id: ch36-asia-japan
+independence_group: book_ch36-asia-japan
+evidence:
+- evidence_id: evd-chapter36-web-propaganda-shiseido-001
+  field: 创作过程/资生堂
+  source_id: ch36-asia-japan
+  source_span: L935
+  original_quote: 'Greimer, Andrea, Visual Propaganda in Wartime East Asia—The Case of Natori Yonosuke, The Asia-Paci c Journal; Japan Focus, http://www.japanfocus.org/-Andrea-Germer/3530 (accessed Weisenfeld,
+    Gennifer, Selling Shiseido: Cosmetics Advertising & Design in Early 20th-Century Japan, MIT Visualizing Cultures, http://ocw.mit.edu/ans7870/21f/21f.027/shiseido_01/sh_essay03.html (accessed October
+    2, 2014).'
+  claim_scope: basic_fact
+  accessed_date: null
+- evidence_id: evd-chapter36-web-propaganda-shiseido-002
+  field: 创作过程/交流
+  source_id: ch36-asia-japan
+  source_span: L939
+  original_quote: Mori, Hitoshi, Japanese and American Design rough Russel Wright, www.livingwithgooddesign.org/essay_3/html (accessed October 2, 2014).
+  claim_scope: basic_fact
+  accessed_date: null

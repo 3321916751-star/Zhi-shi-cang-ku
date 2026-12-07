@@ -1,0 +1,39 @@
+# 证据表 · yanagi-mass-production-orientalism
+# 生成：scripts/build_evidence.py（evidence_id / source_id / source_span / original_quote 不要手改）
+# 手填：field =「<字段组>/<项目>」，claim_scope = 五级之一
+# 空 field 或空 claim_scope 视为未登记，check_evidence.py 报 E。
+schema_version: 1
+kind: evidence-table
+ku_id: terms/yanagi-mass-production-orientalism.md
+ku_type: term
+doc_id: ch36-asia-japan
+independence_group: book_ch36-asia-japan
+evidence:
+- evidence_id: evd-yanagi-mass-production-orientalism-001
+  field: 创作过程/批量
+  source_id: ch36-asia-japan
+  source_span: L132
+  original_quote: 博览会结束时，柳宗悦发布了一篇文章，表明对批量生产桌子、椅子和其他西式家具的支持。
+  claim_scope: basic_fact
+  accessed_date: null
+- evidence_id: evd-yanagi-mass-production-orientalism-002
+  field: 创作过程/契合
+  source_id: ch36-asia-japan
+  source_span: L132
+  original_quote: 他的这番言论其实与生活方式改革家和家具设计师的想法不谋而合。
+  claim_scope: basic_fact
+  accessed_date: null
+- evidence_id: evd-yanagi-mass-production-orientalism-003
+  field: 创作过程/东方主义
+  source_id: ch36-asia-japan
+  source_span: L132
+  original_quote: 从这篇文章可以看出，柳宗悦认为民间艺术象征着一种“东方主义精神”，与亚洲认同感密切相关。
+  claim_scope: basic_fact
+  accessed_date: null
+- evidence_id: evd-yanagi-mass-production-orientalism-004
+  field: 创作过程/军事
+  source_id: ch36-asia-japan
+  source_span: L132
+  original_quote: 几年后，该精神运用于日本军事中。
+  claim_scope: basic_fact
+  accessed_date: null

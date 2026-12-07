@@ -1,0 +1,25 @@
+# 证据表 · colombia-thousand-days-war
+# 生成：scripts/build_evidence.py（evidence_id / source_id / source_span / original_quote 不要手改）
+# 手填：field =「<字段组>/<项目>」，claim_scope = 五级之一
+# 空 field 或空 claim_scope 视为未登记，check_evidence.py 报 E。
+schema_version: 1
+kind: evidence-table
+ku_id: events/colombia-thousand-days-war.md
+ku_type: event
+doc_id: ch30-latin-america-south
+independence_group: book_ch30-latin-america-south
+evidence:
+- evidence_id: evd-colombia-thousand-days-war-001
+  field: 创作过程/开端
+  source_id: ch30-latin-america-south
+  source_span: L307
+  original_quote: 哥伦比亚在保守党和自由党之间的千日战争（Thousand Days War）中迎来了20世纪。
+  claim_scope: basic_fact
+  accessed_date: null
+- evidence_id: evd-colombia-thousand-days-war-002
+  field: 创作过程/结果
+  source_id: ch30-latin-america-south
+  source_span: L309
+  original_quote: 从1899年到1902年，战争导致了自由党的失败和大量人员的死亡。
+  claim_scope: basic_fact
+  accessed_date: null

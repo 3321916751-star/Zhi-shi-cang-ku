@@ -1,0 +1,39 @@
+# 证据表 · burlington-zephyr
+# 生成：scripts/build_evidence.py（evidence_id / source_id / source_span / original_quote 不要手改）
+# 手填：field =「<字段组>/<项目>」，claim_scope = 五级之一
+# 空 field 或空 claim_scope 视为未登记，check_evidence.py 报 E。
+schema_version: 1
+kind: evidence-table
+ku_id: works/burlington-zephyr.md
+ku_type: work
+doc_id: ch28-united-states
+independence_group: book_ch28-united-states
+evidence:
+- evidence_id: evd-burlington-zephyr-001
+  field: 创作过程/构造
+  source_id: ch28-united-states
+  source_span: L592
+  original_quote: “和风”和M-10000不同，安装了一台柴油发动机，并且由不锈钢制成。
+  claim_scope: basic_fact
+  accessed_date: null
+- evidence_id: evd-burlington-zephyr-002
+  field: 创作过程/焊接
+  source_id: ch28-united-states
+  source_span: L592
+  original_quote: “和风”火车由爱德华·巴迪（Edward Budd）制造公司为芝加哥、伯灵顿和昆西铁路制造，它具有一项重要的设计革新：巴迪公司拥有一项叫作“脉冲焊接”的专利技术，它能使车身浑然一体。
+  claim_scope: basic_fact
+  accessed_date: null
+- evidence_id: evd-burlington-zephyr-003
+  field: 创作过程/焊接
+  source_id: ch28-united-states
+  source_span: L592
+  original_quote: 传统的焊接技术会破坏连接处的金属件强度，而脉冲焊接使两片金属壳彼此压紧，再让电流通过连接处使它们熔为一体。
+  claim_scope: basic_fact
+  accessed_date: null
+- evidence_id: evd-burlington-zephyr-004
+  field: 创作过程/外观
+  source_id: ch28-united-states
+  source_span: L594
+  original_quote: “和风”号火车外观的主设计师是一位航空工程师艾伯特·加德纳·迪安（Albert Gardner Dean，生卒不详），他创造了斜车头造型。
+  claim_scope: basic_fact
+  accessed_date: null

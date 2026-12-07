@@ -1,0 +1,32 @@
+# 证据表 · airport-terminal-design
+# 生成：scripts/build_evidence.py（evidence_id / source_id / source_span / original_quote 不要手改）
+# 手填：field =「<字段组>/<项目>」，claim_scope = 五级之一
+# 空 field 或空 claim_scope 视为未登记，check_evidence.py 报 E。
+schema_version: 1
+kind: evidence-table
+ku_id: terms/airport-terminal-design.md
+ku_type: term
+doc_id: ch28-united-states
+independence_group: book_ch28-united-states
+evidence:
+- evidence_id: evd-airport-terminal-design-001
+  field: 创作过程/法案
+  source_id: ch28-united-states
+  source_span: L673
+  original_quote: 1926年，《美国航空商务法案》通过，为了创建一个国家航空交通网络，提出由地方政府建设机场，而联邦政府保留导航援助和航线的设计权，就如同它对国家水运的控制一样。
+  claim_scope: basic_fact
+  accessed_date: null
+- evidence_id: evd-airport-terminal-design-002
+  field: 创作过程/模式
+  source_id: ch28-united-states
+  source_span: L673
+  original_quote: 第一批航站楼的设计采纳了两种模式：一种是将候机室和办公室与飞机库结合起来的航站飞机库；另一种是模仿火车站的“简单航站楼”。
+  claim_scope: basic_fact
+  accessed_date: null
+- evidence_id: evd-airport-terminal-design-003
+  field: 创作过程/变化
+  source_id: ch28-united-states
+  source_span: L673
+  original_quote: 20世纪30年代，随着空中交通的快速扩张，这些航站楼无论在规模和设计上都发生了巨大的改变。
+  claim_scope: basic_fact
+  accessed_date: null

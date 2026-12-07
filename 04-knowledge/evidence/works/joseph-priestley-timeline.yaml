@@ -1,0 +1,32 @@
+# 证据表 · joseph-priestley-timeline
+# 生成：scripts/build_evidence.py（evidence_id / source_id / source_span / original_quote 不要手改）
+# 手填：field =「<字段组>/<项目>」，claim_scope = 五级之一
+# 空 field 或空 claim_scope 视为未登记，check_evidence.py 报 E。
+schema_version: 1
+kind: evidence-table
+ku_id: works/joseph-priestley-timeline.md
+ku_type: work
+doc_id: ch08-industrial-revolution
+independence_group: book_ch08-industrial-revolution
+evidence:
+- evidence_id: evd-joseph-priestley-timeline-001
+  field: 创作过程/设计
+  source_id: ch08-industrial-revolution
+  source_span: L523
+  original_quote: 科学家和神学家约瑟夫·普利斯特里（Joseph Priestley, 1733—1804 年）在 1765 年取得了突破并发布了第一幅时间线图，该图表的不同栏目中分别呈现出约两千位历史人物的生平。
+  claim_scope: basic_fact
+  accessed_date: null
+- evidence_id: evd-joseph-priestley-timeline-002
+  field: 创作过程/需求
+  source_id: ch08-industrial-revolution
+  source_span: L523
+  original_quote: 借势科技进步、贸易扩张和政治参与的拓展，人们需要一种展示科学、经济和社会数据的新方法。
+  claim_scope: source_claim
+  accessed_date: null
+- evidence_id: evd-joseph-priestley-timeline-003
+  field: 评价与研究/反响
+  source_id: ch08-industrial-revolution
+  source_span: L523
+  original_quote: 用时间线来呈现历史事件的设计在当时还是新奇的想法，普利斯特里的发明迅速在公众中取得了成功。
+  claim_scope: source_claim
+  accessed_date: null

@@ -1,0 +1,40 @@
+# 证据表 · ver-sacrum
+# 生成：scripts/build_evidence.py（evidence_id / source_id / source_span / original_quote 不要手改）
+# 手填：field =「<字段组>/<项目>」，claim_scope = 五级之一
+# 空 field 或空 claim_scope 视为未登记，check_evidence.py 报 E。
+schema_version: 1
+kind: evidence-table
+ku_id: publications/ver-sacrum.md
+ku_type: publication
+doc_id: ch12-art-nouveau
+independence_group: book_ch12-art-nouveau
+evidence:
+- evidence_id: evd-ver-sacrum-001
+  field: 题名/中文名
+  source_id: ch12-art-nouveau
+  source_span: L522
+  original_quote: 维也纳的平面艺术基本局限于“分离派”于1897至1903年出版的艺术杂志《圣春》（Ver Sacrum）以及为“分离派”展览所做的海报，偶尔有为“维也纳工作室”所做的海报、商标和字母组合。
+  claim_scope: basic_fact
+  accessed_date: null
+- evidence_id: evd-ver-sacrum-002
+  field: 创作过程/目标
+  source_id: ch12-art-nouveau
+  source_span: L522
+  original_quote: 1897年首次面世，一 直持续到1903年的《圣春》试图推广“分离派”的理想和计划。
+  claim_scope: basic_fact
+  accessed_date: null
+- evidence_id: evd-ver-sacrum-003
+  field: 创作过程/设计
+  source_id: ch12-art-nouveau
+  source_span: L522
+  original_quote: 正文，大部分是诗和散文，以一种浓重的衬线体予以排版，尽管它们被从花到螺旋线以及方块组成的几何图案所包围（图12.26）。
+  claim_scope: basic_fact
+  accessed_date: null
+- evidence_id: evd-ver-sacrum-004
+  field: 创作过程/作者
+  source_id: ch12-art-nouveau
+  source_span: L522
+  original_quote: 主要的“分离派”艺术家和设计师——克里姆特、奥布里兹、霍夫曼和穆萨就像一些少为人知的人一样，都为该杂志创作了图画和装饰设计，比如利奥波德·鲍尔（Leopold Bauer, 1872—1938年）、威廉·利斯塔（Wilhelm List, 1864—1918年）、阿尔弗雷德·罗勒（Alfred Roller, 1864—1935年）和他的学生诺拉·埃克斯讷（Nora
+    Exner, 1879—1915年）。
+  claim_scope: basic_fact
+  accessed_date: null

@@ -1,0 +1,39 @@
+# 证据表 · luterma
+# 生成：scripts/build_evidence.py（evidence_id / source_id / source_span / original_quote 不要手改）
+# 手填：field =「<字段组>/<项目>」，claim_scope = 五级之一
+# 空 field 或空 claim_scope 视为未登记，check_evidence.py 报 E。
+schema_version: 1
+kind: evidence-table
+ku_id: institutions/luterma.md
+ku_type: institution
+doc_id: ch25-central-eastern-europe
+independence_group: book_ch25-central-eastern-europe
+evidence:
+- evidence_id: evd-luterma-001
+  field: 基本信息/成立
+  source_id: ch25-central-eastern-europe
+  source_span: L787
+  original_quote: 波罗的海国家最强企业之一在爱沙尼亚，即AM路德机械木工公司（Luther），该公司成立于1877年，1883年首先开始生产家具。
+  claim_scope: basic_fact
+  accessed_date: null
+- evidence_id: evd-luterma-002
+  field: 创作过程/维涅斯塔
+  source_id: ch25-central-eastern-europe
+  source_span: L791
+  original_quote: 到20世纪30年代，维涅斯塔成为参与设计和生产英国最现代家具的合作伙伴。
+  claim_scope: basic_fact
+  accessed_date: null
+- evidence_id: evd-luterma-003
+  field: 创作过程/政府
+  source_id: ch25-central-eastern-europe
+  source_span: L791
+  original_quote: 独立后，路特马与知名的爱沙尼亚建筑师合作，为重要的政府委员会，如爱沙尼亚首都塔林设计新议会大楼。
+  claim_scope: basic_fact
+  accessed_date: null
+- evidence_id: evd-luterma-004
+  field: 创作过程/标准化
+  source_id: ch25-central-eastern-europe
+  source_span: L791
+  original_quote: 该公司拥抱标准化类型的概念，如赫曼·玛斯西斯在1914年在科隆举行的Werkbund展览中所展示的，而不是创造特殊的装饰设计。
+  claim_scope: basic_fact
+  accessed_date: null

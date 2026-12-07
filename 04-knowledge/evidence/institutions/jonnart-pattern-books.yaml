@@ -1,0 +1,46 @@
+# 证据表 · jonnart-pattern-books
+# 生成：scripts/build_evidence.py（evidence_id / source_id / source_span / original_quote 不要手改）
+# 手填：field =「<字段组>/<项目>」，claim_scope = 五级之一
+# 空 field 或空 claim_scope 视为未登记，check_evidence.py 报 E。
+schema_version: 1
+kind: evidence-table
+ku_id: institutions/jonnart-pattern-books.md
+ku_type: institution
+doc_id: ch33-africa
+independence_group: book_ch33-africa
+evidence:
+- evidence_id: evd-jonnart-pattern-books-001
+  field: 创作过程/收集
+  source_id: ch33-africa
+  source_span: L165
+  original_quote: 杰拉德（Jonnart）赞助一个团队收集地毯和刺绣的图案书籍，以及纺织染料的传统配方。
+  claim_scope: basic_fact
+  accessed_date: null
+- evidence_id: evd-jonnart-pattern-books-002
+  field: 创作过程/分发
+  source_id: ch33-africa
+  source_span: L165
+  original_quote: 其 目的是将它们分发给众多工作坊学校中的年轻学生，在这里，这些资料被作为进行新创作的基础。
+  claim_scope: basic_fact
+  accessed_date: null
+- evidence_id: evd-jonnart-pattern-books-003
+  field: 创作过程/成立
+  source_id: ch33-africa
+  source_span: L165
+  original_quote: 1908年，杰拉德（Jonnart）成立了本土艺术办公室，聘请普洛斯珀·里卡德（Prosper Ricard, 1874—1952）经营本土艺术办公室的陈列室，里卡德是北非建筑和装饰艺术方面的专家。
+  claim_scope: basic_fact
+  accessed_date: null
+- evidence_id: evd-jonnart-pattern-books-004
+  field: 创作过程/展示
+  source_id: ch33-africa
+  source_span: L165
+  original_quote: 陈列室的任务是用照片或者绘画形式如实展示阿尔及利亚的传统工艺，尤其是建筑的细部与高品质的手工制品。
+  claim_scope: basic_fact
+  accessed_date: null
+- evidence_id: evd-jonnart-pattern-books-005
+  field: 创作过程/模型
+  source_id: ch33-africa
+  source_span: L165
+  original_quote: 这些资料随后会分发给各工作坊，那里的学生被指导根据展示的模型来创作装饰艺术。
+  claim_scope: basic_fact
+  accessed_date: null

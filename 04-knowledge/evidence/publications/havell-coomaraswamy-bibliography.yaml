@@ -1,0 +1,26 @@
+# 证据表 · havell-coomaraswamy-bibliography
+# 生成：scripts/build_evidence.py（evidence_id / source_id / source_span / original_quote 不要手改）
+# 手填：field =「<字段组>/<项目>」，claim_scope = 五级之一
+# 空 field 或空 claim_scope 视为未登记，check_evidence.py 报 E。
+schema_version: 1
+kind: evidence-table
+ku_id: publications/havell-coomaraswamy-bibliography.md
+ku_type: publication
+doc_id: ch34-asia-india-burma
+independence_group: book_ch34-asia-india-burma
+evidence:
+- evidence_id: evd-havell-coomaraswamy-bibliography-001
+  field: 创作过程/研究
+  source_id: ch34-asia-india-burma
+  source_span: L302
+  original_quote: '有关E.B.哈弗尔及阿南达·库马拉斯瓦米的信息可在以下资料中寻获：德巴什希·班纳吉（Debashish Banerji）发表于《第三文本》2002年3月第1期[Third Text 16, no. 1 (March 2002)]的《E.B.哈弗尔的东方主义》（The Orientalism of E.B. Havell）、罗杰·利普西（Roger Lipsey）的《库马拉斯瓦米：他的生活与工作》（Coomaraswamy:
+    His Life and Work）以及维什瓦纳斯·S.纳拉文（Vishwanath S. Naravene）的《阿南达·K.库马拉斯瓦米》（Ananda K. Coomaraswamy）。'
+  claim_scope: basic_fact
+  accessed_date: null
+- evidence_id: evd-havell-coomaraswamy-bibliography-002
+  field: 创作过程/主张
+  source_id: ch34-asia-india-burma
+  source_span: L302
+  original_quote: 他们自己的著作，尤其是哈弗尔的《印度艺术与工业复兴的基础》（The Basis for Artistic and Industrial Revival in India）和库马拉斯瓦米的《印度的工匠与艺术以及“抵制英国货运动”》（The Indian Craftsman and Art and Swadeshi）充分地显示了这两人对待印度手工业的态度以及反抗工业化的主张。
+  claim_scope: basic_fact
+  accessed_date: null

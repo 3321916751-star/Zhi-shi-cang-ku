@@ -1,0 +1,25 @@
+# 证据表 · five-dollar-useful-homewares
+# 生成：scripts/build_evidence.py（evidence_id / source_id / source_span / original_quote 不要手改）
+# 手填：field =「<字段组>/<项目>」，claim_scope = 五级之一
+# 空 field 或空 claim_scope 视为未登记，check_evidence.py 报 E。
+schema_version: 1
+kind: evidence-table
+ku_id: events/five-dollar-useful-homewares.md
+ku_type: event
+doc_id: ch28-united-states
+independence_group: book_ch28-united-states
+evidence:
+- evidence_id: evd-five-dollar-useful-homewares-001
+  field: 创作过程/方式
+  source_id: ch28-united-states
+  source_span: L168
+  original_quote: 包豪斯展览期间，现代艺术博物馆尝试采用一种不同的方式影响大众趣味，那就是展出“5美元以下的有用的家居产品”，这是第1届年展，这种年展持续多年，物品的价格每年提高一点。
+  claim_scope: basic_fact
+  accessed_date: null
+- evidence_id: evd-five-dollar-useful-homewares-002
+  field: 创作过程/局限
+  source_id: ch28-united-states
+  source_span: L168
+  original_quote: 由于博物馆严格的美学观念和策展人对流线型的反感，这些展览的影响力很难与理查德·巴赫在大都会博物馆日常举办的包容性更强的设计展相媲美。
+  claim_scope: basic_fact
+  accessed_date: null

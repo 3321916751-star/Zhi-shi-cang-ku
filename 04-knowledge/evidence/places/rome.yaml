@@ -1,0 +1,46 @@
+# 证据表 · rome
+# 生成：scripts/build_evidence.py（evidence_id / source_id / source_span / original_quote 不要手改）
+# 手填：field =「<字段组>/<项目>」，claim_scope = 五级之一
+# 空 field 或空 claim_scope 视为未登记，check_evidence.py 报 E。
+schema_version: 1
+kind: evidence-table
+ku_id: places/rome.md
+ku_type: place
+doc_id: ch03-classical-byzantine
+independence_group: book_ch03-classical-byzantine
+evidence:
+- evidence_id: evd-rome-001
+  field: 分期归属/公元2世纪
+  source_id: ch03-classical-byzantine
+  source_span: L14
+  original_quote: 他们致力于扩张，到公元2世纪，罗马帝国从近东的幼发拉底河扩展至非洲北部，最北至苏格兰。
+  claim_scope: basic_fact
+  accessed_date: null
+- evidence_id: evd-rome-002
+  field: 分期归属/公元前6世纪
+  source_id: ch03-classical-byzantine
+  source_span: L14
+  original_quote: 罗马人最初以务农为主，但到公元前6世纪，首都罗马已经成为活跃的贸易和运输中心。
+  claim_scope: basic_fact
+  accessed_date: null
+- evidence_id: evd-rome-003
+  field: 分期归属/公元前5世纪
+  source_id: ch03-classical-byzantine
+  source_span: L14
+  original_quote: 一个世纪之后，当希腊文化在雅典伯里克利（Pericles）的统治下繁荣发展之时，罗马向包括希腊在内的周边地区发动了一系列的进攻。而这些战争构筑了幅员更为辽阔的罗马帝国。
+  claim_scope: basic_fact
+  accessed_date: null
+- evidence_id: evd-rome-004
+  field: 历史角色/贸易与运输
+  source_id: ch03-classical-byzantine
+  source_span: L16
+  original_quote: 与此同时，通过促进遥远生产中心之间的贸易交换，罗马帝国发展成为广阔的贸易区。
+  claim_scope: source_claim
+  accessed_date: null
+- evidence_id: evd-rome-005
+  field: 分期归属/476年
+  source_id: ch03-classical-byzantine
+  source_span: L20
+  original_quote: 大约从公元前900年起，直至公元476年罗马陷落，德国侵略者废黜罗慕路斯·奥古斯都（Romulus Augustus）大帝，希腊和罗马文明一直是地中海地区以及欧洲最为先进的文明。
+  claim_scope: basic_fact
+  accessed_date: null

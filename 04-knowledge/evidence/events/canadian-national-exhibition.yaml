@@ -1,0 +1,18 @@
+# 证据表 · canadian-national-exhibition
+# 生成：scripts/build_evidence.py（evidence_id / source_id / source_span / original_quote 不要手改）
+# 手填：field =「<字段组>/<项目>」，claim_scope = 五级之一
+# 空 field 或空 claim_scope 视为未登记，check_evidence.py 报 E。
+schema_version: 1
+kind: evidence-table
+ku_id: events/canadian-national-exhibition.md
+ku_type: event
+doc_id: ch31-commonwealth
+independence_group: book_ch31-commonwealth
+evidence:
+- evidence_id: evd-canadian-national-exhibition-001
+  field: 创作过程/场所
+  source_id: ch31-commonwealth
+  source_span: L171
+  original_quote: 加拿大国内用于展示加拿大新发明及制造业产品，如家具、家用电器与许多其他产品的主要场所是加拿大国家展览（Canadian National Exhibition），其年展始于1879年的多伦多，当时，它被命名为多伦多工业展览会（Toronto Industrial Exhibition），直到1912年才改为现在的名称。
+  claim_scope: basic_fact
+  accessed_date: null

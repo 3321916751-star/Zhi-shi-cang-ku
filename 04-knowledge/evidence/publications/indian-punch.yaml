@@ -1,0 +1,32 @@
+# 证据表 · indian-punch
+# 生成：scripts/build_evidence.py（evidence_id / source_id / source_span / original_quote 不要手改）
+# 手填：field =「<字段组>/<项目>」，claim_scope = 五级之一
+# 空 field 或空 claim_scope 视为未登记，check_evidence.py 报 E。
+schema_version: 1
+kind: evidence-table
+ku_id: publications/indian-punch.md
+ku_type: publication
+doc_id: ch16-asia-africa-preindustrial
+independence_group: book_ch16-asia-africa-preindustrial
+evidence:
+- evidence_id: evd-indian-punch-001
+  field: 题名/中文名
+  source_id: ch16-asia-africa-preindustrial
+  source_span: L139
+  original_quote: 在为英国殖民统治者出版的作品中间，有几部幽默杂志是模仿英国的木偶戏，譬如，《德里速写集》（Delhi Sketchbook）（图16.05），《印度潘趣》（IndianPunch），以及《印度喧闹》（The Indian Charivari）。
+  claim_scope: basic_fact
+  accessed_date: null
+- evidence_id: evd-indian-punch-002
+  field: 创作过程/视觉
+  source_id: ch16-asia-africa-preindustrial
+  source_span: L139
+  original_quote: 它们的封面和插图的视觉风格都是参照伦敦模式，这些出版物表现的漫画色彩都是在强化英国的殖民政策，不断地批评和诋毁印度文化、政治，甚至人体特性。
+  claim_scope: basic_fact
+  accessed_date: null
+- evidence_id: evd-indian-punch-003
+  field: 创作过程/回应
+  source_id: ch16-asia-africa-preindustrial
+  source_span: L139
+  original_quote: 为了回应这些出版物，还出现了几部印度版本的木偶戏，印地木偶、奥德木偶和Basantak，以幽默来反击英国人侮辱性的殖民论调（图16.06）。
+  claim_scope: basic_fact
+  accessed_date: null

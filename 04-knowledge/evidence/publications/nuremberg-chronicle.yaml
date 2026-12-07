@@ -1,0 +1,39 @@
+# 证据表 · nuremberg-chronicle
+# 生成：scripts/build_evidence.py（evidence_id / source_id / source_span / original_quote 不要手改）
+# 手填：field =「<字段组>/<项目>」，claim_scope = 五级之一
+# 空 field 或空 claim_scope 视为未登记，check_evidence.py 报 E。
+schema_version: 1
+kind: evidence-table
+ku_id: publications/nuremberg-chronicle.md
+ku_type: publication
+doc_id: ch06-renaissance-ottoman
+independence_group: book_ch06-renaissance-ottoman
+evidence:
+- evidence_id: evd-nuremberg-chronicle-001
+  field: 评价与研究/历史地位
+  source_id: ch06-renaissance-ottoman
+  source_span: L207
+  original_quote: 15世纪晚期，最出名的一本插图书是1493年出版的《纽伦堡纪事》（Liber Chronicarium）。
+  claim_scope: source_claim
+  accessed_date: null
+- evidence_id: evd-nuremberg-chronicle-002
+  field: 创作过程/出版商
+  source_id: ch06-renaissance-ottoman
+  source_span: L207
+  original_quote: 其出版商是位于纽伦堡的安东·克伯格（Anton Koberger，约1440/1445—1513年）公司，它是15世纪至16世纪最大的印刷商。
+  claim_scope: basic_fact
+  accessed_date: null
+- evidence_id: evd-nuremberg-chronicle-003
+  field: 评价与研究/生产规模
+  source_id: ch06-renaissance-ottoman
+  source_span: L207
+  original_quote: 克伯格公司拥有24家出版社，雇用工匠数目超过100人，包括排字工人、校审、印刷工、彩饰工和装订工等。
+  claim_scope: basic_fact
+  accessed_date: null
+- evidence_id: evd-nuremberg-chronicle-004
+  field: 创作过程/插图
+  source_id: ch06-renaissance-ottoman
+  source_span: L207
+  original_quote: 六百页的《纽伦堡纪事》是哈特曼·斯科德（Hartmann Schedel）对从创世纪开始的世界历史的宏伟叙述，共使用645块原创雕版组成了1,800多幅木刻插图。
+  claim_scope: basic_fact
+  accessed_date: null

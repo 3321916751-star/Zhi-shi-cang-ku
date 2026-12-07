@@ -1,0 +1,25 @@
+# 证据表 · caste-system-india
+# 生成：scripts/build_evidence.py（evidence_id / source_id / source_span / original_quote 不要手改）
+# 手填：field =「<字段组>/<项目>」，claim_scope = 五级之一
+# 空 field 或空 claim_scope 视为未登记，check_evidence.py 报 E。
+schema_version: 1
+kind: evidence-table
+ku_id: terms/caste-system-india.md
+ku_type: term
+doc_id: ch05-asia-africa-americas
+independence_group: book_ch05-asia-africa-americas
+evidence:
+- evidence_id: evd-caste-system-india-001
+  field: 释义/核心约束
+  source_id: ch05-asia-africa-americas
+  source_span: L139
+  original_quote: 原因之一是种姓制度，它严格限制个人，只能做特定的工作。
+  claim_scope: source_claim
+  accessed_date: null
+- evidence_id: evd-caste-system-india-002
+  field: 历史用法/社会层级
+  source_id: ch05-asia-africa-americas
+  source_span: L139
+  original_quote: 在一个高度分层的文化中，这些物品显然是为皇室成员生产的，而工匠们的社会等级远在战士、艺术家和管理员之下。
+  claim_scope: source_claim
+  accessed_date: null

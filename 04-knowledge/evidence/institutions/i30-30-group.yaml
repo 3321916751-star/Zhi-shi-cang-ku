@@ -1,0 +1,39 @@
+# 证据表 · i30-30-group
+# 生成：scripts/build_evidence.py（evidence_id / source_id / source_span / original_quote 不要手改）
+# 手填：field =「<字段组>/<项目>」，claim_scope = 五级之一
+# 空 field 或空 claim_scope 视为未登记，check_evidence.py 报 E。
+schema_version: 1
+kind: evidence-table
+ku_id: institutions/i30-30-group.md
+ku_type: institution
+doc_id: ch29-latin-america-caribbean
+independence_group: book_ch29-latin-america-caribbean
+evidence:
+- evidence_id: evd-i30-30-group-001
+  field: 创作过程/创立
+  source_id: ch29-latin-america-caribbean
+  source_span: L390
+  original_quote: 也正是在那年，他和费尔南德斯·莱德斯马以及其他28位艺术家一起创立了“30-30集团”（i30—30；Group），旨在挑战美术院校的传统艺术教育，寻求将之与贸易学校融合的机会，并希望将之转变成服务于大众，而非精英小团体的一所公共艺术学校。
+  claim_scope: basic_fact
+  accessed_date: null
+- evidence_id: evd-i30-30-group-002
+  field: 创作过程/出版
+  source_id: ch29-latin-america-caribbean
+  source_span: L390
+  original_quote: 该集团发行了几期小杂志和几个宣言，全面回顾了19世纪政治简报的发展情况。
+  claim_scope: basic_fact
+  accessed_date: null
+- evidence_id: evd-i30-30-group-003
+  field: 创作过程/工坊
+  source_id: ch29-latin-america-caribbean
+  source_span: L390
+  original_quote: 在该团体的鼓舞下，1929年，美术学院的主任任命迪亚斯·德·莱昂负责一间印刷工坊。
+  claim_scope: basic_fact
+  accessed_date: null
+- evidence_id: evd-i30-30-group-004
+  field: 创作过程/培训
+  source_id: ch29-latin-america-caribbean
+  source_span: L390
+  original_quote: 该工坊被迪亚斯命名为“书的艺术”（Artes del Libro），也正是在这里迪亚斯开始对书籍插画师进行培训，不仅包括木刻，也有蚀刻和版画技艺的训练。
+  claim_scope: basic_fact
+  accessed_date: null

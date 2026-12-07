@@ -1,0 +1,32 @@
+# 证据表 · rondo-cubism
+# 生成：scripts/build_evidence.py（evidence_id / source_id / source_span / original_quote 不要手改）
+# 手填：field =「<字段组>/<项目>」，claim_scope = 五级之一
+# 空 field 或空 claim_scope 视为未登记，check_evidence.py 报 E。
+schema_version: 1
+kind: evidence-table
+ku_id: terms/rondo-cubism.md
+ku_type: term
+doc_id: ch25-central-eastern-europe
+independence_group: book_ch25-central-eastern-europe
+evidence:
+- evidence_id: evd-rondo-cubism-001
+  field: 基本信息/性质
+  source_id: ch25-central-eastern-europe
+  source_span: L45
+  original_quote: 当这种被称为回旋立体主义（Rondo-Cubism）的新方法与民族颜色红、白、蓝相混融且结合多种民俗元素时，便被认为是一种潜在的民族风格。
+  claim_scope: basic_fact
+  accessed_date: null
+- evidence_id: evd-rondo-cubism-002
+  field: 创作过程/代表
+  source_id: ch25-central-eastern-europe
+  source_span: L47
+  original_quote: 这种风格表达在1925年巴黎国际装饰艺术博览会的捷克展馆中达到了顶峰。
+  claim_scope: basic_fact
+  accessed_date: null
+- evidence_id: evd-rondo-cubism-003
+  field: 评价与研究/定位
+  source_id: ch25-central-eastern-europe
+  source_span: L47
+  original_quote: 对于捷克人来说，回旋立体主义在建筑和家具设计上出现衰落，并很快被更普遍的功能主义（Functionalism）所取代，而后者主导了20世纪20年代末到二战开始期间内捷克的设计。
+  claim_scope: basic_fact
+  accessed_date: null

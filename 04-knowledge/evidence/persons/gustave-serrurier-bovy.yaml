@@ -1,0 +1,60 @@
+# 证据表 · gustave-serrurier-bovy
+# 生成：scripts/build_evidence.py（evidence_id / source_id / source_span / original_quote 不要手改）
+# 手填：field =「<字段组>/<项目>」，claim_scope = 五级之一
+# 空 field 或空 claim_scope 视为未登记，check_evidence.py 报 E。
+schema_version: 1
+kind: evidence-table
+ku_id: persons/gustave-serrurier-bovy.md
+ku_type: person
+doc_id: ch12-art-nouveau
+independence_group: book_ch12-art-nouveau
+evidence:
+- evidence_id: evd-gustave-serrurier-bovy-001
+  field: 题名/中文名
+  source_id: ch12-art-nouveau
+  source_span: L33
+  original_quote: 在 1884 年的一次对英国的访问中，建筑师与家具设计师瑟瑞·博威对拉斯金的哲学和莫里斯的作品产生了深刻印象。
+  claim_scope: basic_fact
+  accessed_date: null
+- evidence_id: evd-gustave-serrurier-bovy-002
+  field: 创作过程/家具
+  source_id: ch12-art-nouveau
+  source_span: L33
+  original_quote: 在1894年的第一次“自由美学”展上，瑟瑞·博威展出了一项全套家具，在该研究中所有的家具构成为一套或一个整体。
+  claim_scope: basic_fact
+  accessed_date: null
+- evidence_id: evd-gustave-serrurier-bovy-003
+  field: 创作过程/社会关怀
+  source_id: ch12-art-nouveau
+  source_span: L35
+  original_quote: 艺术应该是日常生活的一部分的观念是展览构想的一部分，也是比利时接受一种新美学的基础，瑟瑞·博威注意到只有新艺术对所有阶层都开放，新艺术才可以开花结果。
+  claim_scope: source_claim
+  accessed_date: null
+- evidence_id: evd-gustave-serrurier-bovy-004
+  field: 创作过程/社会关怀
+  source_id: ch12-art-nouveau
+  source_span: L35
+  original_quote: 在这次展览十年之后，为劳动者而设计对他而言依然很重要，引导他在1905年创造了一个劳动者家庭的模型。
+  claim_scope: basic_fact
+  accessed_date: null
+- evidence_id: evd-gustave-serrurier-bovy-005
+  field: 创作过程/形式创新
+  source_id: ch12-art-nouveau
+  source_span: L37
+  original_quote: 起初，作为比利时最强有力的艺术与手工艺美学传播者，瑟瑞－博威还是涵盖面更为广泛的展览“艺术品”（L'Oeuvre Artistique）的组织者，该展览1895年在列日开幕，展现了比利时精英对欧洲现代艺术的国际性态度。
+  claim_scope: basic_fact
+  accessed_date: null
+- evidence_id: evd-gustave-serrurier-bovy-006
+  field: 创作过程/形式创新
+  source_id: ch12-art-nouveau
+  source_span: L37
+  original_quote: 他还引入了一些原创性的形式创新，尤其是在对边柜及相关物品的设计中，有意识地融入不对称的运用，比如他在一个单个设计中将家具的几个部分组合起来。
+  claim_scope: basic_fact
+  accessed_date: null
+- evidence_id: evd-gustave-serrurier-bovy-007
+  field: 评价与研究/定位
+  source_id: ch12-art-nouveau
+  source_span: L37
+  original_quote: 展览展出的主要装饰艺术是比利时、法国、荷兰和英国艺术家的作品，包括插图版书籍、海报、壁纸、陶器、金属器和建筑项目。
+  claim_scope: basic_fact
+  accessed_date: null

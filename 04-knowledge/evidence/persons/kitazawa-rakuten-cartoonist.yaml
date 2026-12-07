@@ -1,0 +1,32 @@
+# 证据表 · kitazawa-rakuten-cartoonist
+# 生成：scripts/build_evidence.py（evidence_id / source_id / source_span / original_quote 不要手改）
+# 手填：field =「<字段组>/<项目>」，claim_scope = 五级之一
+# 空 field 或空 claim_scope 视为未登记，check_evidence.py 报 E。
+schema_version: 1
+kind: evidence-table
+ku_id: persons/kitazawa-rakuten-cartoonist.md
+ku_type: person
+doc_id: ch36-asia-japan
+independence_group: book_ch36-asia-japan
+evidence:
+- evidence_id: evd-kitazawa-rakuten-cartoonist-001
+  field: 创作过程/开创
+  source_id: ch36-asia-japan
+  source_span: L200
+  original_quote: 北泽乐天是日本最早的专业漫画师，同时也被公认为日本漫画的开创人。
+  claim_scope: basic_fact
+  accessed_date: null
+- evidence_id: evd-kitazawa-rakuten-cartoonist-002
+  field: 创作过程/师从
+  source_id: ch36-asia-japan
+  source_span: L200
+  original_quote: 他曾受训成为一名画家，后来师从澳大利亚艺术家弗兰克·南基维尔（Frank Nankivell），学习卡通编辑。
+  claim_scope: basic_fact
+  accessed_date: null
+- evidence_id: evd-kitazawa-rakuten-cartoonist-003
+  field: 创作过程/连环画
+  source_id: ch36-asia-japan
+  source_span: L200
+  original_quote: 1902年，受《黄孩子》和其他美国连环画的启迪，北泽乐天创造了日本第一部连环画《东京莫库贝观光》。
+  claim_scope: basic_fact
+  accessed_date: null

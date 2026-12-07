@@ -1,0 +1,32 @@
+# 证据表 · cai-yuanpei-aesthetic-education
+# 生成：scripts/build_evidence.py（evidence_id / source_id / source_span / original_quote 不要手改）
+# 手填：field =「<字段组>/<项目>」，claim_scope = 五级之一
+# 空 field 或空 claim_scope 视为未登记，check_evidence.py 报 E。
+schema_version: 1
+kind: evidence-table
+ku_id: persons/cai-yuanpei-aesthetic-education.md
+ku_type: person
+doc_id: ch35-asia-china-siam
+independence_group: book_ch35-asia-china-siam
+evidence:
+- evidence_id: evd-cai-yuanpei-aesthetic-education-001
+  field: 创作过程/倡导
+  source_id: ch35-asia-china-siam
+  source_span: L75
+  original_quote: 蔡元培（Cai Yuanpei, 1868—1940）是现代艺术教育的先锋，他曾在孙中山及袁世凯时期短暂地担任过教育部长，在任职期间，他积极地倡导艺术训练与美育，这也是他所提出的教育学五条方针之一。
+  claim_scope: basic_fact
+  accessed_date: null
+- evidence_id: evd-cai-yuanpei-aesthetic-education-002
+  field: 创作过程/美育
+  source_id: ch35-asia-china-siam
+  source_span: L75
+  original_quote: 1917年，蔡元培出任北京大学校长，他试图以美育取代宗教，使之成为精神和情感价值的表达。
+  claim_scope: basic_fact
+  accessed_date: null
+- evidence_id: evd-cai-yuanpei-aesthetic-education-003
+  field: 创作过程/新文化
+  source_id: ch35-asia-china-siam
+  source_span: L75
+  original_quote: 蔡元培也是1917年至1923年新文化运动的中坚力量，他对传统的儒家价值观采取了批判的态度，并强烈呼吁引入截然不同的文化，其中包括西方的政治、艺术及科学思想。
+  claim_scope: basic_fact
+  accessed_date: null

@@ -1,0 +1,32 @@
+# 证据表 · onchi-arusu-book-design
+# 生成：scripts/build_evidence.py（evidence_id / source_id / source_span / original_quote 不要手改）
+# 手填：field =「<字段组>/<项目>」，claim_scope = 五级之一
+# 空 field 或空 claim_scope 视为未登记，check_evidence.py 报 E。
+schema_version: 1
+kind: evidence-table
+ku_id: works/onchi-arusu-book-design.md
+ku_type: work
+doc_id: ch36-asia-japan
+independence_group: book_ch36-asia-japan
+evidence:
+- evidence_id: evd-onchi-arusu-book-design-001
+  field: 创作过程/关注
+  source_id: ch36-asia-japan
+  source_span: L249
+  original_quote: 作为一名富有创造力的版画家，恩地孝四郎关注文本和插画的关系以及字体和纸质的选择，同时他也经常为他的书籍设计封面和插画，制作彩色木版画。
+  claim_scope: basic_fact
+  accessed_date: null
+- evidence_id: evd-onchi-arusu-book-design-002
+  field: 创作过程/Arusu
+  source_id: ch36-asia-japan
+  source_span: L249
+  original_quote: Arusu 主要从事高级读物的出版，而恩地孝四郎为它设计的书籍一般为欧洲文学的日译版和日本诗人的新作。
+  claim_scope: basic_fact
+  accessed_date: null
+- evidence_id: evd-onchi-arusu-book-design-003
+  field: 创作过程/技法
+  source_id: ch36-asia-japan
+  source_span: L249
+  original_quote: 以劳尔·杜飞和安德列·德兰等著名的艺术家绘画插图的欧洲收藏家书籍为例，恩地孝四郎经常运用 3 到 4 个颜色到封面上绘画抽象图案和创作新颖版式和木版插画。
+  claim_scope: basic_fact
+  accessed_date: null

@@ -1,0 +1,32 @@
+# 证据表 · harley-earl-appointment
+# 生成：scripts/build_evidence.py（evidence_id / source_id / source_span / original_quote 不要手改）
+# 手填：field =「<字段组>/<项目>」，claim_scope = 五级之一
+# 空 field 或空 claim_scope 视为未登记，check_evidence.py 报 E。
+schema_version: 1
+kind: evidence-table
+ku_id: persons/harley-earl-appointment.md
+ku_type: person
+doc_id: ch28-united-states
+independence_group: book_ch28-united-states
+evidence:
+- evidence_id: evd-harley-earl-appointment-001
+  field: 创作过程/聘用
+  source_id: ch28-united-states
+  source_span: L502
+  original_quote: 斯隆是第一位认识到造型的重要性的汽车管理者，1927年他聘用亨利·厄尔（Harley Earl, 1893—1969）领导通用公司新成立的“艺术与色彩部”。
+  claim_scope: basic_fact
+  accessed_date: null
+- evidence_id: evd-harley-earl-appointment-002
+  field: 创作过程/背景
+  source_id: ch28-united-states
+  source_span: L502
+  original_quote: 厄尔曾是一位加利福尼亚的车身制造商，他的父亲从1889年起就开始经营这门生意。
+  claim_scope: basic_fact
+  accessed_date: null
+- evidence_id: evd-harley-earl-appointment-003
+  field: 创作过程/背景
+  source_id: ch28-united-states
+  source_span: L502
+  original_quote: 进入通用公司之前，厄尔在洛杉矶管理厄尔汽车工厂，这是他的父亲1908年创办的一家企业，后来它被卖给了当地的凯迪拉克经销商。
+  claim_scope: basic_fact
+  accessed_date: null

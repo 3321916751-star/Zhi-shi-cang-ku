@@ -1,0 +1,1652 @@
+schema_version: 1
+kind: instance-contract
+generated_by: scripts/build_instance_contract.py
+generated_at: 2026-12-03 01:07
+do_not_edit: 本文件由脚本生成。要改规则，改 00-config/instance-adaptation.yaml 后重跑。
+lineage:
+  decision: pnp
+  accepted: pnp
+  rejected: info-ku
+  reason: D:/知识库 的 18 篇 PNP 卡用 9 个顶层键；INFO-KU 那 8 份示范卡用 20 个以上 （tags、primary_domain、primary_theme、topic_memberships、hierarchy_scope_note…）。
+    后者与 H1「任何类型不得新增元数据字段」直接冲突；且把 Topic/Theme/Domain 写进卡内，会让主题结构随单卡漂移，与"结构由语义涌现、不预设"相悖。
+  cost: 放弃 v2 的 tags / domain 检索便利。若第三步确需主题归属， 写入卡外的结构文件并只留 slug 引用，不在卡内新增键。
+  evidence:
+  - 18 篇 PNP 卡顶层键实测：title/name_en/type/evidence_status/sources/created/updated/process_ref/relations
+  - 8 份 INFO-KU 卡顶层键实测：含 tags/topic_memberships/primary_theme 等 12 个 PNP 没有的键
+  open_question: Q5
+top_level_keys:
+  required_any:
+  - title
+  - name_en
+  - type
+  - evidence_status
+  - sources
+  - created
+  - updated
+  optional:
+  - process_ref
+  - relations
+  - sub_type
+  - tags
+  forbidden_examples:
+  - topic_memberships
+  - primary_theme
+  - primary_domain
+  - hierarchy_scope_note
+  - role_in_theme
+  - name_zh
+  - language_original
+  - translation_status
+skeleton:
+  required_sections:
+  - '## 内容'
+  - '## 关系与证据'
+  description_heading: 描述
+  field_table:
+    required_columns:
+    - 项目
+    - 内容
+    - 依据
+    basis_required: true
+    note: 依据列写 S 编号；无编号说明该行没有来源支撑，属编造嫌疑
+  relation_table:
+    required_columns:
+    - 方向与关系
+    - 关联知识元
+    - 语境与证据
+  language:
+    description_must_have_zh_and_en: true
+    reason: 设计史文献多语种，中英并置便于交叉核对；缺英文不阻塞建卡，只提示
+relation_source:
+  primary: 正文「关系记录」表
+  mirror: frontmatter.relations
+  rule: 镜像只能是表的子集（允许只为部分关系建机器索引），不得出现表中没有的端点
+  reason: 18 篇里 13 篇有关系表，仅 8 篇有 frontmatter.relations，且数量互不相等 （02 号卡 11 条 vs 67 条，11 号卡 26 条 vs 387 条）。两处都当权威必然冲突，
+    只能裁一个：正文表在阅读时可见、带语境，选它。
+  enforcement: check_instance.py REL.FM_NOT_IN_TABLE
+type_routing:
+  detectors:
+  - id: R1
+    from: archive
+    to: publication
+    action: propose
+    min_signals: 2
+    signals:
+    - id: isbn
+      pattern: 97[89][-\s]?[0-9][-\s0-9]{8,}[0-9Xx]
+    - id: publisher_word
+      pattern: (出版社|Press|Verlag|Éditions|Editions|University Press|Publishing)
+    - id: edition_word
+      pattern: (\bed\.|edition|reprinted|版\b|第[一二三四五六七八九十0-9]+版)
+    - id: periodical
+      pattern: (\bvol\.|\bno\.|\bpp\.\(?\s*(19|20)\d{2}|ISSN)
+    - id: isbn_field
+      field: isbn
+    note: 原 PNP 体系把书、图录、期刊放在 archive 下；本系统第一步已引入 publication。 出版物若仍记 archive，会让 publication 类型永远空置，并把"已刊出版物"与 "未刊档案"混为一类——这两类在证据独立性上完全不同。
+  boundary_rule: 已刊行、有出版者与版次的出版物流通物 → publication； 未刊书信、账册、合同原件、登记簿、机构文书 → archive； 已刊史料汇编（书信集、文献集）→ 倾向 publication，但因含原始文本，
+    需在 publication 卡内用 contents 说明所含档案，不得因刊行而抹去档案属性。
+source_object:
+  required:
+  - citation
+  - location
+  - sentence_summary
+  recommended:
+  - evidence_ref
+  evidence_ref_keys:
+  - doc_id
+  - source_file
+  - source_span
+  quote_requirement:
+    at_least_one_per_card: true
+    min_chars: 15
+    reason: 全卡一条原文都没有，等于没取过原文，只能是 unverified
+  independence:
+    key: 归一化 citation（去标点空白、截前 120 字符）
+    rule: 同一 citation 多次登记只算一个独立组；同一来源的不同页码不算第二来源
+    observed_trap: 01 号卡 8 条来源、7 段引文，归一后只有 2 个独立来源（Haskell 1980、Hope 2002）， 其余是同一本书的不同章节与页码。
+  domain_classes:
+    authority:
+    - '*.gov'
+    - '*.gov.*'
+    - '*.edu'
+    - '*.ac.*'
+    - worldcat.org
+    - viaf.org
+    - getty.edu
+    - si.edu
+    - metmuseum.org
+    - britishmuseum.org
+    - catalogo.fondazionezeri.unibo.it
+    repository:
+    - archive.org
+    - gallica.bnf.fr
+    - books.google.com
+    open_reference:
+    - wikipedia.org
+    - '*.wikipedia.org'
+    - '*.fandom.com'
+  authority_note: 权威域只说明"该记录由机构维护"，不等于该条陈述已被核验。
+status_ceiling:
+  rule:
+    no_source: unverified
+    no_quote_anywhere: unverified
+    one_group: source_backed
+    two_plus_groups: partially_verified
+    two_plus_groups_with_authority: externally_verified
+  enforcement:
+    declared_above_ceiling: ERROR
+    declared_below_ceiling: INFO
+  reason: 状态必须由脚本算，不能手填。但脚本只能算"结构上最多能到哪一级"， 不能替人判断每条陈述是否真的被两份独立来源支持。 因此这里只做超声明拦截，不自动升级。
+predicates:
+  created_by:
+    name: created_by
+    zh: 由…创作
+    inverse: creator_of
+    domain:
+    - work
+    - publication
+    - institution
+    - place
+    range:
+    - person
+    - institution
+    status: observed
+  creator_of:
+    name: creator_of
+    zh: 创作了
+    inverse: created_by
+    domain:
+    - person
+    - institution
+    range:
+    - work
+    - publication
+    - institution
+    - place
+    status: observed
+  commissioned_by:
+    name: commissioned_by
+    zh: 受…委托
+    inverse: commissioner_of
+    domain:
+    - work
+    range:
+    - person
+    - institution
+    status: observed
+  commissioner_of:
+    name: commissioner_of
+    zh: 委托了
+    inverse: commissioned_by
+    domain:
+    - person
+    - institution
+    range:
+    - work
+    status: proposed_inverse
+  located_at:
+    name: located_at
+    zh: 位于
+    inverse: location_of
+    domain:
+    - work
+    - institution
+    - place
+    range:
+    - place
+    status: observed
+  location_of:
+    name: location_of
+    zh: 所在地包含
+    inverse: located_at
+    domain:
+    - place
+    range:
+    - work
+    - institution
+    - place
+    status: observed
+  contains:
+    name: contains
+    zh: 包含
+    inverse: contained_in
+    domain: &id002
+    - family
+    - archive
+    - institution
+    - place
+    range: &id001
+    - person
+    - work
+    - archive
+    - place
+    status: observed
+  supported_by:
+    name: supported_by
+    zh: 受…支持
+    inverse: supports
+    domain: &id004
+    - person
+    - institution
+    - work
+    - publication
+    range: &id003
+    - person
+    - institution
+    status: observed
+  contributed_by:
+    name: contributed_by
+    zh: 有…参与
+    inverse: contributed_to
+    domain: &id006
+    - work
+    - publication
+    - event
+    range: &id005
+    - person
+    - institution
+    status: observed
+  has_participant:
+    name: has_participant
+    zh: 参与者
+    inverse: participated_in
+    domain:
+    - event
+    range:
+    - person
+    - institution
+    status: observed
+  participated_in:
+    name: participated_in
+    zh: 参与了
+    inverse: has_participant
+    domain:
+    - person
+    - institution
+    range:
+    - event
+    status: observed
+  has_subject:
+    name: has_subject
+    zh: 题材为
+    inverse: subject_of
+    domain:
+    - work
+    - event
+    range:
+    - person
+    - term
+    - event
+    - place
+    - work
+    status: observed
+    note: 题材／所涉对象；事件用它指「本次涉及的那件东西」
+    bounds_from: 00-config/boundary-rules.yaml
+  subject_of:
+    name: subject_of
+    zh: 是…的题材
+    inverse: has_subject
+    domain:
+    - person
+    - term
+    - event
+    - place
+    - work
+    range:
+    - work
+    - event
+    status: observed
+    bounds_from: 00-config/boundary-rules.yaml
+  cites:
+    name: cites
+    zh: 引用
+    inverse: cited_by_alias
+    domain: &id008
+    - publication
+    - archive
+    - work
+    range: &id007
+    - publication
+    - archive
+    status: observed
+  published_by:
+    name: published_by
+    zh: 由…出版
+    inverse: publisher_of
+    domain: &id010
+    - publication
+    - archive
+    range: &id009
+    - institution
+    status: observed
+  compiled_by:
+    name: compiled_by
+    zh: 由…编纂
+    inverse: compiler_of
+    domain: &id012
+    - publication
+    - archive
+    range: &id011
+    - person
+    - institution
+    status: observed
+  friend_of:
+    name: friend_of
+    zh: 与…为友
+    inverse: friend_of
+    symmetric: true
+    domain:
+    - person
+    range:
+    - person
+    status: observed
+  spouse_of:
+    name: spouse_of
+    zh: 配偶
+    inverse: spouse_of
+    symmetric: true
+    domain:
+    - person
+    range:
+    - person
+    status: observed
+  trained_by:
+    name: trained_by
+    zh: 受…训练
+    inverse: trained
+    domain: &id014
+    - person
+    range: &id013
+    - person
+    - institution
+    status: observed
+  advised_by:
+    name: advised_by
+    zh: 受…指导
+    inverse: advised
+    domain: &id016
+    - person
+    range: &id015
+    - person
+    status: observed
+  introduced_by:
+    name: introduced_by
+    zh: 由…引见
+    inverse: introduced
+    domain: &id018
+    - person
+    range: &id017
+    - person
+    status: observed
+  educated_at:
+    name: educated_at
+    zh: 就读于
+    inverse: educated
+    domain: &id020
+    - person
+    range: &id019
+    - institution
+    status: observed
+  employed_by:
+    name: employed_by
+    zh: 受雇于
+    inverse: employed
+    domain: &id022
+    - person
+    range: &id021
+    - institution
+    status: observed
+  member_of:
+    name: member_of
+    zh: 成员
+    inverse: has_member
+    domain: &id024
+    - person
+    range: &id023
+    - institution
+    - family
+    status: observed
+  patronized_by:
+    name: patronized_by
+    zh: 受…赞助
+    inverse: patron_of
+    domain: &id026
+    - person
+    - work
+    range: &id025
+    - person
+    - institution
+    status: observed
+  acquired_by:
+    name: acquired_by
+    zh: 由…获得
+    inverse: acquired
+    domain: &id028
+    - work
+    - archive
+    range: &id027
+    - person
+    - institution
+    status: observed
+  owned_by:
+    name: owned_by
+    zh: 由…所有
+    inverse: owns
+    domain: &id030
+    - work
+    - archive
+    range: &id029
+    - person
+    - institution
+    status: observed
+  held_by:
+    name: held_by
+    zh: 由…藏
+    inverse: holder_of
+    domain:
+    - work
+    - archive
+    range:
+    - institution
+    status: observed
+  holder_of:
+    name: holder_of
+    zh: 藏有
+    inverse: held_by
+    domain:
+    - institution
+    range:
+    - work
+    - archive
+    status: observed
+  influenced_by:
+    name: influenced_by
+    zh: 受…影响
+    inverse: influences
+    domain: &id032
+    - person
+    - work
+    range: &id031
+    - person
+    - work
+    status: observed
+  supplied_by:
+    name: supplied_by
+    zh: 由…供给
+    inverse: supplied
+    domain: &id034
+    - work
+    range: &id033
+    - person
+    - institution
+    status: observed
+  installed_at:
+    name: installed_at
+    zh: 安置于
+    inverse: installation_of
+    domain: &id036
+    - work
+    range: &id035
+    - place
+    status: observed
+  site_of_manifestation:
+    name: site_of_manifestation
+    zh: 体现于
+    inverse: manifested_in
+    domain: &id038
+    - place
+    range: &id037
+    - work
+    - procedure
+    status: observed
+  scene_of:
+    name: scene_of
+    zh: 发生于
+    inverse: occurred_at
+    domain: &id040
+    - place
+    range: &id039
+    - event
+    status: observed
+  disputed_with:
+    name: disputed_with
+    zh: 与…争议
+    inverse: disputed_with
+    symmetric: true
+    domain:
+    - institution
+    - person
+    range:
+    - institution
+    - person
+    status: observed
+  privilege_granted_by:
+    name: privilege_granted_by
+    zh: 由…授予特权
+    inverse: granted_privilege_to
+    domain: &id042
+    - institution
+    - person
+    range: &id041
+    - institution
+    status: observed
+  uses_procedure:
+    name: uses_procedure
+    zh: 采用程序
+    inverse: used_by
+    domain: &id044
+    - work
+    - event
+    - institution
+    range: &id043
+    - procedure
+    status: observed
+  derived_from:
+    name: derived_from
+    zh: 源自
+    inverse: source_of_derivation
+    domain: &id046
+    - work
+    - publication
+    range: &id045
+    - work
+    - publication
+    status: observed
+  designed_by:
+    name: designed_by
+    zh: 由…设计
+    inverse: designer_of
+    reason: 设计史以"设计者—设计物"为主轴，与美术史的 created_by 不可混同；建筑/场所也同属被设计端
+    status: proposed
+    domain:
+    - work
+    - publication
+    - place
+    range:
+    - person
+    - institution
+    bounds_from: 00-config/boundary-rules.yaml
+  designer_of:
+    name: designer_of
+    zh: 由…设计（反向）
+    inverse: designed_by
+    status: proposed
+    domain:
+    - person
+    - institution
+    range:
+    - work
+    - publication
+    - place
+    bounds_from: 00-config/boundary-rules.yaml
+  manufactured_by:
+    name: manufactured_by
+    zh: 由…制造
+    inverse: manufacturer_of
+    reason: 工业化生产把设计者与制造者分开，委托/创作谓词盖不住
+    status: proposed
+    domain:
+    - work
+    range:
+    - person
+    - institution
+    note: 手工与工场均可，机构优先
+    bounds_from: 00-config/boundary-rules.yaml
+  manufacturer_of:
+    name: manufacturer_of
+    zh: 由…制造（反向）
+    inverse: manufactured_by
+    status: proposed
+    domain:
+    - person
+    - institution
+    range:
+    - work
+    bounds_from: 00-config/boundary-rules.yaml
+  distributed_by:
+    name: distributed_by
+    zh: 由…经销
+    inverse: distributor_of
+    reason: 样本册、目录、零售渠道是设计流通的关键环节
+    status: proposed
+    domain:
+    - work
+    - publication
+    range:
+    - institution
+    - person
+    bounds_from: 00-config/boundary-rules.yaml
+  distributor_of:
+    name: distributor_of
+    zh: 由…经销（反向）
+    inverse: distributed_by
+    status: proposed
+    domain:
+    - institution
+    - person
+    range:
+    - work
+    - publication
+    bounds_from: 00-config/boundary-rules.yaml
+  published_in:
+    name: published_in
+    zh: 刊载于
+    inverse: publishes
+    reason: 设计刊物、年鉴、厂商样本册的发表关系区别于出版关系
+    status: proposed
+    domain:
+    - work
+    - archive
+    range:
+    - publication
+    note: 图版、文章被收录进某出版物
+    bounds_from: 00-config/boundary-rules.yaml
+  publishes:
+    name: publishes
+    zh: 刊载于（反向）
+    inverse: published_in
+    status: proposed
+    domain:
+    - institution
+    - person
+    range:
+    - publication
+    bounds_from: 00-config/boundary-rules.yaml
+  exhibited_at:
+    name: exhibited_at
+    zh: 展出于
+    inverse: exhibited
+    reason: 博览会与展览是设计史断代与接受史的主要证据
+    status: proposed
+    domain:
+    - work
+    range:
+    - place
+    - institution
+    bounds_from: 00-config/boundary-rules.yaml
+  exhibited:
+    name: exhibited
+    zh: 展出于（反向）
+    inverse: exhibited_at
+    status: proposed
+    domain:
+    - place
+    - institution
+    range:
+    - work
+    bounds_from: 00-config/boundary-rules.yaml
+  documented_in:
+    name: documented_in
+    zh: 见于
+    inverse: documents
+    reason: 设计物常缺失原件，靠图录、照片、档案记载留痕
+    status: proposed
+    domain:
+    - work
+    - person
+    - place
+    - event
+    - procedure
+    - term
+    - institution
+    range:
+    - publication
+    - archive
+    bounds_from: 00-config/boundary-rules.yaml
+  documents:
+    name: documents
+    zh: 见于（反向）
+    inverse: documented_in
+    status: proposed
+    domain:
+    - publication
+    - archive
+    range:
+    - work
+    - person
+    - place
+    - event
+    - procedure
+    - term
+    - institution
+    bounds_from: 00-config/boundary-rules.yaml
+  based_on:
+    name: based_on
+    zh: 取材于
+    inverse: source_of
+    reason: 纹样、型制、样式的沿用与改写
+    status: proposed
+    domain:
+    - work
+    - term
+    - publication
+    - procedure
+    range:
+    - work
+    - term
+    - publication
+    - procedure
+    note: 主体必须是「被做出来的东西」或「一套体系」，不能是人。 人对体系的改造应写成该人的著作 based_on 体系，或另立 revises（proposals.P4）。
+    bounds_from: 00-config/boundary-rules.yaml
+  source_of:
+    name: source_of
+    zh: 取材于（反向）
+    inverse: based_on
+    status: proposed
+    domain:
+    - publication
+    - archive
+    range:
+    - work
+    - person
+    - place
+    - event
+    - procedure
+    - term
+    bounds_from: 00-config/boundary-rules.yaml
+  part_of:
+    name: part_of
+    zh: 属于
+    inverse: has_part
+    reason: 成套家具、系列产品、建筑构件的整体与部件
+    status: proposed
+    domain:
+    - work
+    - place
+    - institution
+    - archive
+    range:
+    - work
+    - place
+    - institution
+    - archive
+    same_level: strict
+    note: 部件与整体同层——作品的构件仍是作品，建筑的一部分仍是空间
+    bounds_from: 00-config/boundary-rules.yaml
+  has_part:
+    name: has_part
+    zh: 属于（反向）
+    inverse: part_of
+    status: proposed
+    domain:
+    - work
+    - place
+    - institution
+    - archive
+    range:
+    - work
+    - place
+    - institution
+    - archive
+    same_level: strict
+    bounds_from: 00-config/boundary-rules.yaml
+  style_of:
+    name: style_of
+    zh: 风格归属
+    inverse: styled_by
+    reason: 风格/流派若作为 term 建卡，需要可核的关系而非形容词
+    status: proposed
+    domain:
+    - work
+    - person
+    - institution
+    range:
+    - term
+    bounds_from: 00-config/boundary-rules.yaml
+  styled_by:
+    name: styled_by
+    zh: 风格归属（反向）
+    inverse: style_of
+    status: proposed
+    domain:
+    - term
+    range:
+    - work
+    - person
+    - institution
+    bounds_from: 00-config/boundary-rules.yaml
+  restored_by:
+    name: restored_by
+    zh: 由…修复
+    inverse: restored
+    reason: 修复改变实物状态，直接影响"存世形态"的断言
+    status: proposed
+    domain:
+    - work
+    - place
+    - archive
+    range:
+    - person
+    - institution
+    bounds_from: 00-config/boundary-rules.yaml
+  restored:
+    name: restored
+    zh: 由…修复（反向）
+    inverse: restored_by
+    status: proposed
+    domain:
+    - person
+    - institution
+    range:
+    - work
+    - place
+    - archive
+    bounds_from: 00-config/boundary-rules.yaml
+  discovered_by:
+    name: discovered_by
+    zh: 由…发现
+    inverse: discoverer_of
+    reason: 奥杜韦工具由利基 1930 年代在奥杜韦峡谷发现——考古发现事件不等于创作
+    status: proposed
+    domain:
+    - place
+    - work
+    - archive
+    range:
+    - person
+    - institution
+    note: 被发现的是「物」或「址」，不是「做法」或「分类」。 第一章 L38 写「发现第一批这类工具」，被发现的端点是工具，不是奥杜韦文化。
+    bounds_from: 00-config/boundary-rules.yaml
+  discoverer_of:
+    name: discoverer_of
+    zh: 发现了
+    inverse: discovered_by
+    reason: 上条反向
+    status: proposed
+    domain:
+    - person
+    - institution
+    range:
+    - place
+    - work
+    - archive
+    bounds_from: 00-config/boundary-rules.yaml
+  named_after:
+    name: named_after
+    zh: 得名于
+    inverse: namesake_of
+    reason: 奥杜韦文化得名于奥杜韦峡谷、阿舍利得名于圣阿舍利——命名关系常被误写成 located_at
+    status: proposed
+    domain:
+    - work
+    - procedure
+    - term
+    - place
+    - institution
+    - event
+    range:
+    - place
+    - person
+    - work
+    - term
+    - publication
+    note: 得名来源；方向是从「被命名者」指向「命名依据」；期刊名也可作为命名依据
+    bounds_from: 00-config/boundary-rules.yaml
+  namesake_of:
+    name: namesake_of
+    zh: 是…的命名来源
+    inverse: named_after
+    reason: 上条反向
+    status: proposed
+    domain:
+    - place
+    - person
+    - work
+    - term
+    - publication
+    range:
+    - work
+    - procedure
+    - term
+    - place
+    - institution
+    - event
+    bounds_from: 00-config/boundary-rules.yaml
+  precedes:
+    name: precedes
+    zh: 早于
+    inverse: follows
+    reason: Mode 1→2→3→4→5 是技术序列而非派生关系，用 derived_from 会把编年说成因果
+    status: proposed
+    domain:
+    - procedure
+    - work
+    - term
+    - event
+    range:
+    - procedure
+    - work
+    - term
+    - event
+    same_level: warn
+    note: 跨层编年须在卡内说明是给哪一端断代；能用同层两端时不得跨层
+    bounds_from: 00-config/boundary-rules.yaml
+  follows:
+    name: follows
+    zh: 晚于
+    inverse: precedes
+    reason: 上条反向
+    status: proposed
+    domain:
+    - procedure
+    - work
+    - term
+    - event
+    range:
+    - procedure
+    - work
+    - term
+    - event
+    same_level: warn
+    bounds_from: 00-config/boundary-rules.yaml
+  instance_of:
+    name: instance_of
+    zh: 属于（类）
+    inverse: has_instance
+    reason: 候姆皋弓之于复合工具：具体器物属于一个类型，不是整体与部件
+    status: proposed
+    domain:
+    - work
+    - archive
+    range:
+    - work
+    - term
+    note: 实例指向类；range 含 term 是「term 借作类」的临时做法（见 level_pairs.TERM_AS_CLASS）
+    bounds_from: 00-config/boundary-rules.yaml
+  has_instance:
+    name: has_instance
+    zh: 实例
+    inverse: instance_of
+    reason: 上条反向
+    status: proposed
+    domain:
+    - work
+    - term
+    range:
+    - work
+    - archive
+    bounds_from: 00-config/boundary-rules.yaml
+  formulated_by:
+    name: formulated_by
+    zh: 由…提出
+    inverse: formulates
+    reason: 三时代体系由托姆森系统总结——分类体系不是被创作的，用 created_by 会误导
+    status: proposed
+    domain:
+    - term
+    - procedure
+    range:
+    - person
+    - institution
+    bounds_from: 00-config/boundary-rules.yaml
+  formulates:
+    name: formulates
+    zh: 提出了
+    inverse: formulated_by
+    reason: 上条反向
+    status: proposed
+    domain:
+    - person
+    - institution
+    range:
+    - term
+    - procedure
+    bounds_from: 00-config/boundary-rules.yaml
+  evolved_from:
+    name: evolved_from
+    zh: 由…演变而来
+    inverse: evolves_into
+    reason: L75「Mode 3 由阿舍利石器演变而来」——derived_from 只覆盖作品衍生，技术谱系套它会与器物衍生混成一个谓词
+    status: proposed
+    domain:
+    - procedure
+    - term
+    range:
+    - procedure
+    - term
+    note: 技术／术语谱系；器物衍生仍用 derived_from
+    bounds_from: 00-config/boundary-rules.yaml
+  evolves_into:
+    name: evolves_into
+    zh: 演变为
+    inverse: evolved_from
+    reason: 上条反向
+    status: proposed
+    domain:
+    - procedure
+    - term
+    range:
+    - procedure
+    - term
+    bounds_from: 00-config/boundary-rules.yaml
+  belongs_to:
+    name: belongs_to
+    zh: 属于（工业／传统）
+    inverse: includes
+    reason: 手斧是阿舍利工业组合中的一类器型；原计划用 instance_of，但它的域是类—实例，工业不是类，用它会把手斧说成阿舍利的一个实例
+    status: proposed
+    domain:
+    - work
+    - procedure
+    - term
+    range:
+    - procedure
+    note: 器物或其器型归属某工业／技术传统。跨层是刻意的：instance_of 讲「类—实例」， 工业不是类；part_of 要求两端同层；follows 只说先后。三层都不覆盖「归属」。 勿与 contains（机构、地点含人／物）混用——contains
+      说的是容器，不是传统。
+    bounds_from: 00-config/boundary-rules.yaml
+  includes:
+    name: includes
+    zh: 含（器物）
+    inverse: belongs_to
+    reason: 上条反向
+    status: proposed
+    domain:
+    - procedure
+    range:
+    - work
+    - procedure
+    - term
+    bounds_from: 00-config/boundary-rules.yaml
+  bears:
+    name: bears
+    zh: 出有（某类作品）
+    inverse: attested_at
+    reason: 遗址出有某类作品的实例。不写成 instance_of，是因为实例是图像、不是遗址；对象只填类别术语，单件建卡后应改用 has_instance
+    status: proposed
+    domain:
+    - place
+    range:
+    - term
+    note: 遗址出有某类作品的实例；object 只填类别术语（term 当类目用，见 level_pairs.TERM_AS_CLASS）。 跨层是刻意的，四个近邻都不合：instance_of 的域是 work/archive，写出来是「遗址是岩画的实例」，
+      主体说反了——实例是图像，不是遗址；has_instance 的值域同样是 work/archive，装不下 place； part_of 要求两端同层，且类别不是遗址的部件；exhibited 说的是展出，语义不对。
+      只表示此处有该类的实例，不表示整处遗址被定为此类遗址。单件图像建卡后应改用 has_instance。
+    bounds_from: 00-config/boundary-rules.yaml
+  attested_at:
+    name: attested_at
+    zh: 见于
+    inverse: bears
+    reason: 上条反向
+    status: proposed
+    domain:
+    - term
+    range:
+    - place
+    note: 上条反向：某类作品见于某遗址。
+    bounds_from: 00-config/boundary-rules.yaml
+  contained_in:
+    name: contained_in
+    zh: 包含（反向）
+    inverse: contains
+    status: derived_inverse
+    domain: *id001
+    range: *id002
+  supports:
+    name: supports
+    zh: 受…支持（反向）
+    inverse: supported_by
+    status: derived_inverse
+    domain: *id003
+    range: *id004
+  contributed_to:
+    name: contributed_to
+    zh: 有…参与（反向）
+    inverse: contributed_by
+    status: derived_inverse
+    domain: *id005
+    range: *id006
+  cited_by_alias:
+    name: cited_by_alias
+    zh: 引用（反向）
+    inverse: cites
+    status: derived_inverse
+    domain: *id007
+    range: *id008
+  publisher_of:
+    name: publisher_of
+    zh: 由…出版（反向）
+    inverse: published_by
+    status: derived_inverse
+    domain: *id009
+    range: *id010
+  compiler_of:
+    name: compiler_of
+    zh: 由…编纂（反向）
+    inverse: compiled_by
+    status: derived_inverse
+    domain: *id011
+    range: *id012
+  trained:
+    name: trained
+    zh: 受…训练（反向）
+    inverse: trained_by
+    status: derived_inverse
+    domain: *id013
+    range: *id014
+  advised:
+    name: advised
+    zh: 受…指导（反向）
+    inverse: advised_by
+    status: derived_inverse
+    domain: *id015
+    range: *id016
+  introduced:
+    name: introduced
+    zh: 由…引见（反向）
+    inverse: introduced_by
+    status: derived_inverse
+    domain: *id017
+    range: *id018
+  educated:
+    name: educated
+    zh: 就读于（反向）
+    inverse: educated_at
+    status: derived_inverse
+    domain: *id019
+    range: *id020
+  employed:
+    name: employed
+    zh: 受雇于（反向）
+    inverse: employed_by
+    status: derived_inverse
+    domain: *id021
+    range: *id022
+  has_member:
+    name: has_member
+    zh: 成员（反向）
+    inverse: member_of
+    status: derived_inverse
+    domain: *id023
+    range: *id024
+  patron_of:
+    name: patron_of
+    zh: 受…赞助（反向）
+    inverse: patronized_by
+    status: derived_inverse
+    domain: *id025
+    range: *id026
+  acquired:
+    name: acquired
+    zh: 由…获得（反向）
+    inverse: acquired_by
+    status: derived_inverse
+    domain: *id027
+    range: *id028
+  owns:
+    name: owns
+    zh: 由…所有（反向）
+    inverse: owned_by
+    status: derived_inverse
+    domain: *id029
+    range: *id030
+  influences:
+    name: influences
+    zh: 受…影响（反向）
+    inverse: influenced_by
+    status: derived_inverse
+    domain: *id031
+    range: *id032
+  supplied:
+    name: supplied
+    zh: 由…供给（反向）
+    inverse: supplied_by
+    status: derived_inverse
+    domain: *id033
+    range: *id034
+  installation_of:
+    name: installation_of
+    zh: 安置于（反向）
+    inverse: installed_at
+    status: derived_inverse
+    domain: *id035
+    range: *id036
+  manifested_in:
+    name: manifested_in
+    zh: 体现于（反向）
+    inverse: site_of_manifestation
+    status: derived_inverse
+    domain: *id037
+    range: *id038
+  occurred_at:
+    name: occurred_at
+    zh: 发生于（反向）
+    inverse: scene_of
+    status: derived_inverse
+    domain: *id039
+    range: *id040
+  granted_privilege_to:
+    name: granted_privilege_to
+    zh: 由…授予特权（反向）
+    inverse: privilege_granted_by
+    status: derived_inverse
+    domain: *id041
+    range: *id042
+  used_by:
+    name: used_by
+    zh: 采用程序（反向）
+    inverse: uses_procedure
+    status: derived_inverse
+    domain: *id043
+    range: *id044
+  source_of_derivation:
+    name: source_of_derivation
+    zh: 源自（反向）
+    inverse: derived_from
+    status: derived_inverse
+    domain: *id045
+    range: *id046
+predicate_bounds:
+  source: 00-config/boundary-rules.yaml
+  bounded: 97
+  unbounded: []
+predicate_aliases:
+  influenced: influenced_by
+  authored_by: created_by
+  author_of: creator_of
+  cited_by: cites
+checks:
+  META.NO_FRONTMATTER:
+    level: E
+    meaning: 没有可解析的 YAML frontmatter
+  META.UNKNOWN_KEY:
+    level: E
+    meaning: 顶层键不在白名单（违反 H1）
+  META.REQUIRED:
+    level: E
+    meaning: 缺类型层规定的必填顶层键
+  META.TYPE:
+    level: E
+    meaning: type 不在注册表枚举内
+  META.STATUS_VALUE:
+    level: E
+    meaning: evidence_status 不在受控值内
+  META.STATUS_OVERCLAIM:
+    level: E
+    meaning: 声明状态高于结构上限
+  META.STATUS_UNDERCLAIM:
+    level: I
+    meaning: 声明低于结构上限，可能可升级
+  META.SUBTYPE_UNKNOWN:
+    level: W
+    meaning: sub_type 不在该类型登记的子类词表内
+  META.TAGS_SHAPE:
+    level: W
+    meaning: tags 不是字符串列表／元素过长／重复
+  STRUCT.NO_CONTENT:
+    level: E
+    meaning: 缺「## 内容」一节
+  STRUCT.NO_EVIDENCE:
+    level: E
+    meaning: 缺「## 关系与证据」一节
+  STRUCT.NO_DESCRIPTION:
+    level: W
+    meaning: 内容节下没有「描述」子节
+  LANG.NO_EN:
+    level: W
+    meaning: 描述缺英文段
+  SRC.NONE:
+    level: E
+    meaning: sources 为空——无来源不建卡
+  SRC.NO_CITATION:
+    level: E
+    meaning: 来源缺 citation
+  SRC.NO_LOCATION:
+    level: E
+    meaning: 来源缺 location（页码/行号/档号）
+  SRC.NO_SUMMARY:
+    level: E
+    meaning: 来源缺 sentence_summary，无法说明它支撑了什么
+  SRC.QUOTE_EMPTY:
+    level: E
+    meaning: original_quotes 存在但 text 为空或过短
+  SRC.MIMIC:
+    level: E
+    meaning: 引文与句意摘要几乎相同，属摘要冒充引文（H3）
+  SRC.NO_QUOTE_ANY:
+    level: E
+    meaning: 全卡没有任何原文引文
+  SRC.DUP_CITATION:
+    level: W
+    meaning: 同一条 citation 重复登记，可能虚增来源数
+  SRC.NO_EVIDENCE_REF:
+    level: I
+    meaning: 有引文但缺 evidence_ref，无法回查文件与行号
+  EVID.DANGLING_S:
+    level: E
+    meaning: 正文引用了 S5 但只有 3 条来源
+  EVID.BASIS_EMPTY:
+    level: W
+    meaning: 字段表某行「依据」为空
+  FIELD.NO_BASIS_COL:
+    level: W
+    meaning: 字段表缺「依据」列
+  FIELD.GROUP_UNKNOWN:
+    level: I
+    meaning: 字段组标题多数不落在类型层分组内——契约分组是骨架，实际卡按内容组织，只作提示
+  FIELD.GROUP_MISSING:
+    level: I
+    meaning: 类型层登记的分组未在本卡出现
+  REL.PRED_UNKNOWN:
+    level: W
+    meaning: 关系谓词未登记
+  REL.PRED_ALIAS:
+    level: W
+    meaning: 使用了别名谓词，应改主名
+  REL.PRED_PROPOSED:
+    level: I
+    meaning: 使用了待第三步确认的拟增谓词
+  REL.TARGET_MISSING:
+    level: W
+    meaning: 关系端点没有对应卡片（进入待建卡队列）
+  REL.NO_EVIDENCE:
+    level: W
+    meaning: 关系行没有证据列内容
+  REL.FM_NOT_IN_TABLE:
+    level: W
+    meaning: frontmatter 镜像出现表里没有的端点
+  REL.NONE:
+    level: I
+    meaning: 全卡没有任何关系
+  PROC.NOISE:
+    level: W
+    meaning: 正文残留工作流水账用语
+  PROC.REF_MISSING:
+    level: I
+    meaning: 缺 process_ref，无法回溯到工作记录
+  PATH.FOREIGN_ABS:
+    level: E
+    meaning: 出现他人机器的绝对路径（H4）
+  LINEAGE.OTHER:
+    level: E
+    meaning: 血统不符（INFO-KU v2 卡），本契约不接收
+  BND.DIR_MISMATCH:
+    level: E
+    meaning: 卡片所在目录与该类型登记目录不符
+  BND.SUBTYPE_FOREIGN:
+    level: E
+    meaning: 子类属于另一类型，通常意味卡片放错了类型
+  BND.REL_DOMAIN:
+    level: E
+    meaning: 关系主体类型不在谓词定义域内
+  BND.REL_RANGE:
+    level: E
+    meaning: 关系目标类型不在谓词值域内
+  BND.REL_LEVEL:
+    level: E
+    meaning: 构成类关系跨了层（如 part_of）
+  BND.REL_LEVEL_WARN:
+    level: W
+    meaning: 编年关系跨了层，可能是借代，须说明给哪一端断代
+  BND.REL_RANGE_UNKNOWN:
+    level: I
+    meaning: 目标无卡且推不出类型，值域未校验
+  BND.GROUP_FOREIGN:
+    level: W
+    meaning: 使用了另一类型专属的分组
+  BND.TITLE_SIGNAL:
+    level: W
+    meaning: 名称词形按判据更像另一类型
+  BND.KIND_ITEM_MIX:
+    level: W
+    meaning: 器型与单件混在同一张 work 卡
+  BND.KIND_ONLY:
+    level: I
+    meaning: work 卡实为器型，实例须另建卡
+  BND.INDUSTRY_QUESTION:
+    level: I
+    meaning: procedure 名称含文化/工业，须按定义句确认
+  BND.INVERSE_MISSING:
+    level: I
+    meaning: 关系有反向谓词但对方未回指
+  BND.PRED_UNBOUNDED:
+    level: I
+    meaning: 谓词没有定义域/值域，越界无法判定
+open_questions:
+- id: Q5
+  question: 主题归属（Topic/Theme/Domain）放卡内还是卡外？
+  current: 卡外结构文件，卡内不新增键
+  need: 章节建卡后看是否需要按主题反查；若需要，做卡外索引而不是改卡
+  status: decided
+  decision: 卡外。卡内不新增主题键，主题在 ⑧ 结构层涌现后写 structure/。
+  basis: 主题是结构层的涌现物；写进卡等于把「涌现」写死，违反手册 P7（知识发现靠语义推理，不预设）。
+  decided_at: 2026-12-02
+  decided_by: run-2026-12-02
+- id: Q6
+  question: 设计史的"风格/流派"建 term 卡还是只作标签？
+  current: 倾向 term 卡 + style_of 谓词，理由是可核证据
+  status: decided
+  decision: 建 term 卡 + style_of 谓词；不降为标签。
+  basis: 标签不能被引用、不能被证伪、不能挂证据；term 卡可以。与 Q1 同答（类型不新增，仍用 term）。
+  decided_at: 2026-12-02
+  decided_by: run-2026-12-02
+- id: Q7
+  question: 实物缺失时（仅存照片/图录）work 卡的 current_location 怎么填？
+  current: 填"未查清／原件不存"，并用 documented_in 连到图录；不得留空
+  status: decided
+  decision: 填「本章未记收藏机构与编号」，不填「未查清」，不留空；图片版权与图录信息另记附注，不进 location。
+  basis: 绳文陶罐卡实证：原写「图1.05 版权署 The British Museum」把图片版权当成藏品归属，已改。版权行只说照片由谁提供，不证明藏品藏于该馆。
+  decided_at: 2026-12-02
+  decided_by: run-2026-12-02
+- id: Q8
+  question: 建筑与室内是否仍归 place 的 building 子类？
+  current: 继承第一步，不新增类型
+  status: merged
+  decision: 继承 place.building 子类，不新增类型；建筑作设计对象时按 Q2 建 work 卡。
+  merged_into: Q2
+  basis: 见 Q2。
+  decided_at: 2026-12-02
+  decided_by: run-2026-12-02
+types:
+  enum:
+  - person
+  - family
+  - institution
+  - place
+  - work
+  - publication
+  - archive
+  - term
+  - procedure
+  - event
+  required:
+  - title
+  - name_en
+  - type
+  - evidence_status
+  - sources
+  - created
+  - updated
+  groups:
+    person:
+    - 姓名
+    - 称号与头衔
+    - 基本信息
+    - 身份
+    - 亲缘
+    - 家族归属
+    - 教育与师承
+    - 职业与生平履历
+    - 作品
+    - 评价与研究
+    family:
+    - 名称
+    - 基本信息
+    - 起源与支系
+    - 成员
+    - 联姻
+    - 称号与继承
+    - 赞助活动
+    - 财产与收藏
+    - 家族沿革
+    - 评价与研究
+    institution:
+    - 名称
+    - 基本信息
+    - 地点
+    - 创设与组织
+    - 负责人
+    - 成员
+    - 活动与变更
+    - 赞助与收藏
+    - 评价与研究
+    place:
+    - 名称
+    - 基本信息
+    - 分期归属
+    - 历史角色
+    - 空间沿革
+    - 相关活动
+    - 评价与研究
+    work:
+    - 题名
+    - 基本信息
+    - 尺寸
+    - 创作者
+    - 委托与赞助
+    - 创作过程
+    - 版本与存世
+    - 所有权与流传
+    - 保管与存放
+    - 评价与研究
+    publication: []
+    archive:
+    - 题名
+    - 基本信息
+    - 责任者
+    - 通信对象
+    - 成文
+    - 版本
+    - 出版
+    - 保管
+    - 刊录与转引
+    - 相关研究
+    term:
+    - 名称
+    - 基本信息
+    - 释义
+    - 历史用法
+    - 概念辨析
+    - 来源实例
+    - 评价与研究
+    procedure:
+    - 名称
+    - 基本信息
+    - 参与角色
+    - 步骤
+    - 规则与例外
+    - 历史变化
+    - 实施案例
+    - 评价与研究
+    event:
+    - 名称
+    - 基本信息
+    - 参与者
+    - 背景与缘起
+    - 经过
+    - 结果与后续
+    - 相关对象
+    - 不同叙述与研究
+  field_counts:
+    person: 21
+    family: 0
+    institution: 19
+    place: 16
+    work: 22
+    publication: 26
+    archive: 0
+    term: 21
+    procedure: 19
+    event: 17
+  role:
+    person: core
+    family: conditional
+    institution: core
+    place: core
+    work: core
+    publication: core
+    archive: core
+    term: core
+    procedure: core
+    event: core
+  sub_types:
+    person:
+    - designer
+    - craftsman
+    - entrepreneur
+    - educator
+    - critic
+    - patron
+    - engineer
+    - scholar
+    family:
+    - dynasty
+    - family_firm
+    institution:
+    - school
+    - company
+    - factory
+    - museum
+    - association
+    - government_body
+    - workshop
+    place:
+    - city
+    - building
+    - factory_site
+    - exhibition_venue
+    - district
+    - site
+    work:
+    - furniture
+    - graphic
+    - typeface
+    - product
+    - interior
+    - textile
+    - ceramics
+    - metalwork
+    - glass
+    - vehicle
+    - exhibition_design
+    - tool
+    - weapon
+    - vessel
+    publication:
+    - periodical
+    - monograph
+    - catalogue
+    - trade_catalogue
+    - annual
+    - manual
+    archive:
+    - drawing
+    - manuscript
+    - correspondence
+    - contract
+    - photograph
+    - sample_book
+    term:
+    - style
+    - technique
+    - material
+    - craft_terminology
+    - professional_title
+    - periodization
+    procedure:
+    - craft_process
+    - manufacturing
+    - commissioning
+    - pedagogy
+    - printing
+    event:
+    - exhibition
+    - competition
+    - founding
+    - reform
+    - strike
+    - commission
+counts:
+  checks: 52
+  predicates: 97
+  alias: 4
+  types: 10
+  required_keys: 7

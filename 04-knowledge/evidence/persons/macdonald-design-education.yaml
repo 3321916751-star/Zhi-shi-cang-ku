@@ -1,0 +1,39 @@
+# 证据表 · macdonald-design-education
+# 生成：scripts/build_evidence.py（evidence_id / source_id / source_span / original_quote 不要手改）
+# 手填：field =「<字段组>/<项目>」，claim_scope = 五级之一
+# 空 field 或空 claim_scope 视为未登记，check_evidence.py 报 E。
+schema_version: 1
+kind: evidence-table
+ku_id: persons/macdonald-design-education.md
+ku_type: person
+doc_id: ch31-commonwealth
+independence_group: book_ch31-commonwealth
+evidence:
+- evidence_id: evd-macdonald-design-education-001
+  field: 创作过程/任职
+  source_id: ch31-commonwealth
+  source_span: L207
+  original_quote: 麦克唐纳是七人画派资深成员，于1921年加入安大略艺术学院设计与应用艺术系，随后成为系主任。
+  claim_scope: basic_fact
+  accessed_date: null
+- evidence_id: evd-macdonald-design-education-002
+  field: 创作过程/校长
+  source_id: ch31-commonwealth
+  source_span: L207
+  original_quote: 1929年，他担任校长一职，直至1932年去世。
+  claim_scope: basic_fact
+  accessed_date: null
+- evidence_id: evd-macdonald-design-education-003
+  field: 创作过程/手册
+  source_id: ch31-commonwealth
+  source_span: L207
+  original_quote: 1909年，他为多伦多肖函授学校（Shaw Correspondence School）的商业设计课程的学生设计了第一套此类招生的系列手册，并因此参与到商业艺术教育中。
+  claim_scope: basic_fact
+  accessed_date: null
+- evidence_id: evd-macdonald-design-education-004
+  field: 创作过程/系主任
+  source_id: ch31-commonwealth
+  source_span: L207
+  original_quote: 次年，麦克唐纳成为该校商业设计系的系主任，并在此后的几年里继续担任该职务。
+  claim_scope: basic_fact
+  accessed_date: null

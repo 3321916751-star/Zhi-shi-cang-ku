@@ -1,0 +1,46 @@
+# 证据表 · raffaello-bertieri
+# 生成：scripts/build_evidence.py（evidence_id / source_id / source_span / original_quote 不要手改）
+# 手填：field =「<字段组>/<项目>」，claim_scope = 五级之一
+# 空 field 或空 claim_scope 视为未登记，check_evidence.py 报 E。
+schema_version: 1
+kind: evidence-table
+ku_id: persons/raffaello-bertieri.md
+ku_type: person
+doc_id: ch27-italy-germany-ussr-portugal
+independence_group: book_ch27-italy-germany-ussr-portugal
+evidence:
+- evidence_id: evd-raffaello-bertieri-001
+  field: 基本信息/身份
+  source_id: ch27-italy-germany-ussr-portugal
+  source_span: L413
+  original_quote: 从世纪之交到第二次世界大战，意大利书籍装帧艺术和版式设计的最重要的人物是拉斐尔·贝蒂瑞（Raffaello Bertieri, 1875—1945），他是一位有印刷背景的出版商。
+  claim_scope: basic_fact
+  accessed_date: null
+- evidence_id: evd-raffaello-bertieri-002
+  field: 创作过程/主张
+  source_id: ch27-italy-germany-ussr-portugal
+  source_span: L415
+  original_quote: 贝蒂瑞是一名民族主义者，他呼吁将铸字厂、字体设计和平面设计艺术学校联合起来，建立意大利印刷局。
+  claim_scope: basic_fact
+  accessed_date: null
+- evidence_id: evd-raffaello-bertieri-003
+  field: 创作过程/主张
+  source_id: ch27-italy-germany-ussr-portugal
+  source_span: L415
+  original_quote: 贝蒂瑞支持将意大利文艺复兴时期的字体作为现代字体的模板。
+  claim_scope: basic_fact
+  accessed_date: null
+- evidence_id: evd-raffaello-bertieri-004
+  field: 创作过程/主张
+  source_id: ch27-italy-germany-ussr-portugal
+  source_span: L415
+  original_quote: 在他的杂志上，他专门撰写了关于印刷艺术的文章，强烈倡导字体的易读性以及在不同种类的书籍上合理使用不同字体。
+  claim_scope: basic_fact
+  accessed_date: null
+- evidence_id: evd-raffaello-bertieri-005
+  field: 创作过程/合作
+  source_id: ch27-italy-germany-ussr-portugal
+  source_span: L425
+  original_quote: 贝蒂瑞也和都灵的内比奥罗铸字厂（Nebiolo foundry）联系密切，与他们合作生产了许多印刷字体。
+  claim_scope: basic_fact
+  accessed_date: null

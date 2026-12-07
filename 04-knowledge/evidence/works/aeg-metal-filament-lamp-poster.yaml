@@ -1,0 +1,39 @@
+# 证据表 · aeg-metal-filament-lamp-poster
+# 生成：scripts/build_evidence.py（evidence_id / source_id / source_span / original_quote 不要手改）
+# 手填：field =「<字段组>/<项目>」，claim_scope = 五级之一
+# 空 field 或空 claim_scope 视为未登记，check_evidence.py 报 E。
+schema_version: 1
+kind: evidence-table
+ku_id: works/aeg-metal-filament-lamp-poster.md
+ku_type: work
+doc_id: ch17-modern-design
+independence_group: book_ch17-modern-design
+evidence:
+- evidence_id: evd-aeg-metal-filament-lamp-poster-001
+  field: 题名/中文名
+  source_id: ch17-modern-design
+  source_span: L222
+  original_quote: 如图17.09中贝伦斯为德国通用电力公司的“金属线程灯”（metal Ifaden lampe）所做的海报，就是典型的这种风格。
+  claim_scope: basic_fact
+  accessed_date: null
+- evidence_id: evd-aeg-metal-filament-lamp-poster-002
+  field: 创作过程/核心
+  source_id: ch17-modern-design
+  source_span: L222
+  original_quote: 海报中最核心的图案——白炽灯泡，从一个圆圈中的三角形的顶端倒挂下来，这个圆圈同时又内切于海报的形状之中。
+  claim_scope: basic_fact
+  accessed_date: null
+- evidence_id: evd-aeg-metal-filament-lamp-poster-003
+  field: 创作过程/版面
+  source_id: ch17-modern-design
+  source_span: L222
+  original_quote: 公司的名称以贝伦斯的独创 字体西文粗体字呈现，虚线将海报划分为几部分，灯泡周围的一束点状图案描绘了灯泡的集中照明。
+  claim_scope: basic_fact
+  accessed_date: null
+- evidence_id: evd-aeg-metal-filament-lamp-poster-004
+  field: 创作过程/对照
+  source_id: ch17-modern-design
+  source_span: L222
+  original_quote: 这张海报围绕着一个中心图案：灯泡，但是海报版面的划分以及文字的排版，让整个画面构成呈现出一种有条理的格调，让人不再以1888年路易斯·施密特（Louis Schmidt）所做的海报那样，以传统的视角去看待这个灯泡。
+  claim_scope: basic_fact
+  accessed_date: null

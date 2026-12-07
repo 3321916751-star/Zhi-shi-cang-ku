@@ -1,0 +1,39 @@
+# 证据表 · mehemed-fehmy-agha
+# 生成：scripts/build_evidence.py（evidence_id / source_id / source_span / original_quote 不要手改）
+# 手填：field =「<字段组>/<项目>」，claim_scope = 五级之一
+# 空 field 或空 claim_scope 视为未登记，check_evidence.py 报 E。
+schema_version: 1
+kind: evidence-table
+ku_id: persons/mehemed-fehmy-agha.md
+ku_type: person
+doc_id: ch22-france
+independence_group: book_ch22-france
+evidence:
+- evidence_id: evd-mehemed-fehmy-agha-001
+  field: 基本信息/身份
+  source_id: ch22-france
+  source_span: L382
+  original_quote: 其中重要的实践者中有两名移民设计师，一名是在乌克兰出生的土耳其人穆罕默德·费迈·阿迦博士（Mehemed Fehmy Agha, 1896—1978），还有一名是布尔什维克革命造成的俄国难民阿列 克谢·布罗多维奇。
+  claim_scope: basic_fact
+  accessed_date: null
+- evidence_id: evd-mehemed-fehmy-agha-002
+  field: 创作过程/经历
+  source_id: ch22-france
+  source_span: L382
+  original_quote: 阿迦是一位天才的漫画家和插画家，曾在基辅短暂地读过艺术学校，后来到巴黎学习东方语言，但拿到文凭后，他辞去了在大型国际广告公司“多兰社”的工作。
+  claim_scope: basic_fact
+  accessed_date: null
+- evidence_id: evd-mehemed-fehmy-agha-003
+  field: 创作过程/贡献
+  source_id: ch22-france
+  source_span: L382
+  original_quote: 在巴黎他通过将优雅的法国时装画和法国排版中新的富有装饰性的现代主义组合起来，帮助将《时尚》杂志法国版的广告部分改为现代风格。
+  claim_scope: basic_fact
+  accessed_date: null
+- evidence_id: evd-mehemed-fehmy-agha-004
+  field: 创作过程/职业
+  source_id: ch22-france
+  source_span: L382
+  original_quote: 他的作品令《时尚》杂志的出版商康泰纳仕印象深刻，他们1928年聘请他前往柏林，担任了《时尚》德国版的美术总监，此后他又前往纽约为康泰纳仕工作。
+  claim_scope: basic_fact
+  accessed_date: null

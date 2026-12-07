@@ -1,0 +1,39 @@
+# 证据表 · simplicissimus
+# 生成：scripts/build_evidence.py（evidence_id / source_id / source_span / original_quote 不要手改）
+# 手填：field =「<字段组>/<项目>」，claim_scope = 五级之一
+# 空 field 或空 claim_scope 视为未登记，check_evidence.py 报 E。
+schema_version: 1
+kind: evidence-table
+ku_id: publications/simplicissimus.md
+ku_type: publication
+doc_id: ch12-art-nouveau
+independence_group: book_ch12-art-nouveau
+evidence:
+- evidence_id: evd-simplicissimus-001
+  field: 题名/中文名
+  source_id: ch12-art-nouveau
+  source_span: L400
+  original_quote: 重要的青年风格出版物还包括讽刺周刊《同步画派》（Simplicissimus），1896年首次发行于慕尼黑，与《青年》杂志同一年。
+  claim_scope: basic_fact
+  accessed_date: null
+- evidence_id: evd-simplicissimus-002
+  field: 创作过程/内容
+  source_id: ch12-art-nouveau
+  source_span: L400
+  original_quote: 然而，《同步画派》以传统幽默插图和政治卡通为特色（图12.19），而不是神秘人物或抽象装饰。
+  claim_scope: basic_fact
+  accessed_date: null
+- evidence_id: evd-simplicissimus-003
+  field: 基本信息/创办者
+  source_id: ch12-art-nouveau
+  source_span: L400
+  original_quote: 《同步画派》联合创办人汤姆斯·西奥多·黑恩（Thomas Theodore Heine, 1867—1948年）是杂志背后的主要人物，他的图画和促销海报批评从中产阶级和贵族阶级到军人的所有人。
+  claim_scope: basic_fact
+  accessed_date: null
+- evidence_id: evd-simplicissimus-004
+  field: 创作过程/艺术家
+  source_id: ch12-art-nouveau
+  source_span: L400
+  original_quote: 其他为《同步画派》绘图的艺术家包括奥乐夫·古尔布朗森（Olaf Gulbrannson, 1873—1958年）、约瑟夫·斯 卡特勒(Josef Sattler, 1867—1931年)、埃米尔·普利特留斯（Emil Preetorius, 1883—1973年）和布鲁诺·保罗（Bruno Paul, 1874—1968年）。
+  claim_scope: basic_fact
+  accessed_date: null

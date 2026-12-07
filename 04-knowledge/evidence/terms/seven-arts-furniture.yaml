@@ -1,0 +1,39 @@
+# 证据表 · seven-arts-furniture
+# 生成：scripts/build_evidence.py（evidence_id / source_id / source_span / original_quote 不要手改）
+# 手填：field =「<字段组>/<项目>」，claim_scope = 五级之一
+# 空 field 或空 claim_scope 视为未登记，check_evidence.py 报 E。
+schema_version: 1
+kind: evidence-table
+ku_id: terms/seven-arts-furniture.md
+ku_type: term
+doc_id: ch24-western-southern-europe
+independence_group: book_ch24-western-southern-europe
+evidence:
+- evidence_id: evd-seven-arts-furniture-001
+  field: 基本信息/性质
+  source_id: ch24-western-southern-europe
+  source_span: L384
+  original_quote: 虽然他们对批量生产很感兴趣，但是他们大多设计单一物体，并通常应用于特定的室内设计上。
+  claim_scope: basic_fact
+  accessed_date: null
+- evidence_id: evd-seven-arts-furniture-002
+  field: 创作过程/巴格涅特
+  source_id: ch24-western-southern-europe
+  source_span: L384
+  original_quote: 马塞尔·巴格涅特（Marcel Baugniet）是一位画家及图形艺术家，擅长创作木制家具以及用于盛大庆典活动的镀铬和玻璃制品。
+  claim_scope: basic_fact
+  accessed_date: null
+- evidence_id: evd-seven-arts-furniture-003
+  field: 创作过程/1925年
+  source_id: ch24-western-southern-europe
+  source_span: L384
+  original_quote: 在1925年 的展览会上，维克多·塞尔夫朗克、休·何斯德以及室内设计师及摄影师威利·凯塞尔斯（Willy Kessels, 1898—1974）为比利时馆创作了一个功能主义风格的室内装饰。
+  claim_scope: basic_fact
+  accessed_date: null
+- evidence_id: evd-seven-arts-furniture-004
+  field: 创作过程/梅斯
+  source_id: ch24-western-southern-europe
+  source_span: L384
+  original_quote: 卡尔·梅斯最喜欢家具设计，他设计餐厅套房、椅子、床以及由布鲁塞尔维克多·德·康塞尔（Victor de Cunsel）家具工厂生产的木质展示柜。
+  claim_scope: basic_fact
+  accessed_date: null

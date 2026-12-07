@@ -1,0 +1,39 @@
+# 证据表 · escola-dart
+# 生成：scripts/build_evidence.py（evidence_id / source_id / source_span / original_quote 不要手改）
+# 手填：field =「<字段组>/<项目>」，claim_scope = 五级之一
+# 空 field 或空 claim_scope 视为未登记，check_evidence.py 报 E。
+schema_version: 1
+kind: evidence-table
+ku_id: institutions/escola-dart.md
+ku_type: institution
+doc_id: ch24-western-southern-europe
+independence_group: book_ch24-western-southern-europe
+evidence:
+- evidence_id: evd-escola-dart-001
+  field: 基本信息/成立
+  source_id: ch24-western-southern-europe
+  source_span: L734
+  original_quote: 1906年，弗朗西斯·阿西斯·加里（Francesc d'Assis Galí, 1880—1956）在巴塞罗那成立了一所重要的艺术学院——名为“艺术学校”（Escola d'Art），艺术家米罗曾在这里学习。
+  claim_scope: basic_fact
+  accessed_date: null
+- evidence_id: evd-escola-dart-002
+  field: 创作过程/教学
+  source_id: ch24-western-southern-europe
+  source_span: L734
+  original_quote: 作为老师，阿西斯讲授传统的艺术风格，从温和友善的希腊和佛罗伦萨艺术到立体主义形式和野兽派色彩。
+  claim_scope: basic_fact
+  accessed_date: null
+- evidence_id: evd-escola-dart-003
+  field: 创作过程/传播
+  source_id: ch24-western-southern-europe
+  source_span: L734
+  original_quote: 到了20世纪20年代，他将这种教学方法传播到加泰罗尼亚其他的艺术学校。
+  claim_scope: basic_fact
+  accessed_date: null
+- evidence_id: evd-escola-dart-004
+  field: 创作过程/海报
+  source_id: ch24-western-southern-europe
+  source_span: L734
+  original_quote: 他也活跃于商业和文化类海报设计领域，其作品以强有力的中心图像为特征，并通常具有对比鲜明的背景视角。
+  claim_scope: basic_fact
+  accessed_date: null

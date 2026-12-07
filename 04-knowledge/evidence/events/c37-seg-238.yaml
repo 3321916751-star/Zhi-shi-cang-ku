@@ -1,0 +1,32 @@
+# 证据表 · c37-seg-238
+# 生成：scripts/build_evidence.py（evidence_id / source_id / source_span / original_quote 不要手改）
+# 手填：field =「<字段组>/<项目>」，claim_scope = 五级之一
+# 空 field 或空 claim_scope 视为未登记，check_evidence.py 报 E。
+schema_version: 1
+kind: evidence-table
+ku_id: events/c37-seg-238.md
+ku_type: event
+doc_id: ch37-second-world-war
+independence_group: book_ch37-second-world-war
+evidence:
+- evidence_id: evd-c37-seg-238-001
+  field: 创作过程/要点1
+  source_id: ch37-second-world-war
+  source_span: L680
+  original_quote: 维莱莫为维希政权设计了三款海报，海报反映了维希政权想要表达的最新主题。
+  claim_scope: basic_fact
+  accessed_date: null
+- evidence_id: evd-c37-seg-238-002
+  field: 创作过程/要点2
+  source_id: ch37-second-world-war
+  source_span: L680
+  original_quote: 第一幅海报是劳动中的工匠和农民，第二幅是一对年迈的农村夫妇，第三幅是小镇上的元首贝当的半身像（彩图85）。
+  claim_scope: basic_fact
+  accessed_date: null
+- evidence_id: evd-c37-seg-238-003
+  field: 创作过程/要点3
+  source_id: ch37-second-world-war
+  source_span: L680
+  original_quote: 这三幅海报都传达了一种隐晦的含义，即法国是一个传统的工匠和农民为主的国家，贝当元帅是这个国家的元首，激发着法国永远前进的步伐。
+  claim_scope: basic_fact
+  accessed_date: null

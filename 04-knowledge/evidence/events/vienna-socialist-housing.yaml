@@ -1,0 +1,32 @@
+# 证据表 · vienna-socialist-housing
+# 生成：scripts/build_evidence.py（evidence_id / source_id / source_span / original_quote 不要手改）
+# 手填：field =「<字段组>/<项目>」，claim_scope = 五级之一
+# 空 field 或空 claim_scope 视为未登记，check_evidence.py 报 E。
+schema_version: 1
+kind: evidence-table
+ku_id: events/vienna-socialist-housing.md
+ku_type: event
+doc_id: ch25-central-eastern-europe
+independence_group: book_ch25-central-eastern-europe
+evidence:
+- evidence_id: evd-vienna-socialist-housing-001
+  field: 基本信息/性质
+  source_id: ch25-central-eastern-europe
+  source_span: L498
+  original_quote: 奥地利社会党中央计划（SDAP），也被称为奥地利-马克思主义计划（Austro-Marxists），是一个公益住房计划，在1919年到1934年期间建造了近70000新住所、几乎有59000人都住在里面。
+  claim_scope: basic_fact
+  accessed_date: null
+- evidence_id: evd-vienna-socialist-housing-002
+  field: 创作过程/风格
+  source_id: ch25-central-eastern-europe
+  source_span: L498
+  original_quote: 不像德国，德国的房地产项目与新形式的现代建筑都结合到了一起，那些负责维也纳住房的项目选择了混合的过时风格，这似乎证实了工人是典型的维也纳身份，而非与国际现代化接轨。
+  claim_scope: basic_fact
+  accessed_date: null
+- evidence_id: evd-vienna-socialist-housing-003
+  field: 创作过程/代表
+  source_id: ch25-central-eastern-europe
+  source_span: L498
+  original_quote: 其中一个最巨型最像堡垒般的“人民的宫殿”，是卡尔·马克思大院（Karl Marx Hof），它是由城市规划师卡尔恩以前的一 个学生奥托·瓦格纳（1884—1957）设计的。
+  claim_scope: basic_fact
+  accessed_date: null

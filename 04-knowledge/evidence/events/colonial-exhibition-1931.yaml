@@ -1,0 +1,32 @@
+# 证据表 · colonial-exhibition-1931
+# 生成：scripts/build_evidence.py（evidence_id / source_id / source_span / original_quote 不要手改）
+# 手填：field =「<字段组>/<项目>」，claim_scope = 五级之一
+# 空 field 或空 claim_scope 视为未登记，check_evidence.py 报 E。
+schema_version: 1
+kind: evidence-table
+ku_id: events/colonial-exhibition-1931.md
+ku_type: event
+doc_id: ch22-france
+independence_group: book_ch22-france
+evidence:
+- evidence_id: evd-colonial-exhibition-1931-001
+  field: 基本信息/时间
+  source_id: ch22-france
+  source_span: L231
+  original_quote: 1931年“国际殖民地展”举办前，1906年到1922年曾在马赛举办过其他几次展览，1931年殖民地展将整个帝国的代表物品带到巴黎，向法国人展示了殖民地的重要性（彩图12）。
+  claim_scope: basic_fact
+  accessed_date: null
+- evidence_id: evd-colonial-exhibition-1931-002
+  field: 创作过程/目的
+  source_id: ch22-france
+  source_span: L231
+  original_quote: 这次展览的潜在目的以及法国对 待殖民地的态度是，政府的教化使命，即将这个帝国的外来人转变为良好的法国人，教会他们应该怎么做。
+  claim_scope: basic_fact
+  accessed_date: null
+- evidence_id: evd-colonial-exhibition-1931-003
+  field: 创作过程/内容
+  source_id: ch22-france
+  source_span: L241
+  original_quote: 中心舞台属于法国，它搭建了一排展厅，展示了生活在非洲、近东、远东以及太平洋国家的人民的本土建筑。
+  claim_scope: basic_fact
+  accessed_date: null

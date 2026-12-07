@@ -1,0 +1,32 @@
+# 证据表 · arts-graphiques-magazine
+# 生成：scripts/build_evidence.py（evidence_id / source_id / source_span / original_quote 不要手改）
+# 手填：field =「<字段组>/<项目>」，claim_scope = 五级之一
+# 空 field 或空 claim_scope 视为未登记，check_evidence.py 报 E。
+schema_version: 1
+kind: evidence-table
+ku_id: publications/arts-graphiques-magazine.md
+ku_type: publication
+doc_id: ch22-france
+independence_group: book_ch22-france
+evidence:
+- evidence_id: evd-arts-graphiques-magazine-001
+  field: 基本信息/创办
+  source_id: ch22-france
+  source_span: L376
+  original_quote: 1927年他出版了一本新的设计杂志《工艺美术图形》，并且持续出版到1939年。
+  claim_scope: basic_fact
+  accessed_date: null
+- evidence_id: evd-arts-graphiques-magazine-002
+  field: 创作过程/视角
+  source_id: ch22-france
+  source_span: L376
+  original_quote: 可能受到它的德国前辈《工艺美术工作者》（Gebrauchsgraphik）的影响，《工艺美术图形》杂志以更宽泛的文化视角对待排版和设计，不特别关注当代平面设计师的作品，而更关注与印刷史相关的文章，限量版书的评论，以及与字体相关的文章，尽管佩尼奥也会刊发一些成功艺术家和平面设计师的作品。
+  claim_scope: basic_fact
+  accessed_date: null
+- evidence_id: evd-arts-graphiques-magazine-003
+  field: 创作过程/动力
+  source_id: ch22-france
+  source_span: L376
+  original_quote: 这本杂志的整个编辑动力来自佩尼奥将排版和布局与纯艺术更紧密地联系在一起的渴望。
+  claim_scope: basic_fact
+  accessed_date: null

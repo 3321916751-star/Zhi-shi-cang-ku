@@ -1,0 +1,39 @@
+# 证据表 · rise-of-newspapers
+# 生成：scripts/build_evidence.py（evidence_id / source_id / source_span / original_quote 不要手改）
+# 手填：field =「<字段组>/<项目>」，claim_scope = 五级之一
+# 空 field 或空 claim_scope 视为未登记，check_evidence.py 报 E。
+schema_version: 1
+kind: evidence-table
+ku_id: terms/rise-of-newspapers.md
+ku_type: term
+doc_id: ch06-renaissance-ottoman
+independence_group: book_ch06-renaissance-ottoman
+evidence:
+- evidence_id: evd-rise-of-newspapers-001
+  field: 基本信息/类别
+  source_id: ch06-renaissance-ottoman
+  source_span: L625
+  original_quote: 17世纪见证了信息传播新形式的出现，例如报纸这一文字传播媒介。
+  claim_scope: basic_fact
+  accessed_date: null
+- evidence_id: evd-rise-of-newspapers-002
+  field: 创作过程/最早报纸
+  source_id: ch06-renaissance-ottoman
+  source_span: L625
+  original_quote: 尽管新闻传单或阔幅说明书在15世纪末期已经出现，但最古老的正式报纸《通告——报道或新闻报》（Avisa Relation oder Zeitung）在德国的沃尔芬比特尔（Wolfenbüttel）发行，时间可能要追溯到1604年。
+  claim_scope: source_claim
+  accessed_date: null
+- evidence_id: evd-rise-of-newspapers-003
+  field: 创作过程/英国
+  source_id: ch06-renaissance-ottoman
+  source_span: L625
+  original_quote: 其第一个正规名称是“新闻周报”（The Weekly News），于1622年首次出现，之后在17世纪40和50年代经历了书籍或传单等形式的变迁，并多次更换名称。
+  claim_scope: basic_fact
+  accessed_date: null
+- evidence_id: evd-rise-of-newspapers-004
+  field: 评价与研究/意义
+  source_id: ch06-renaissance-ottoman
+  source_span: L627
+  original_quote: 作为大众媒体的第一个标志，报纸的传播与中产阶级的崛起和教育文化程度的提升相伴相生。
+  claim_scope: interpretive_claim
+  accessed_date: null

@@ -1,0 +1,25 @@
+# 证据表 · canadian-handicrafts-guild
+# 生成：scripts/build_evidence.py（evidence_id / source_id / source_span / original_quote 不要手改）
+# 手填：field =「<字段组>/<项目>」，claim_scope = 五级之一
+# 空 field 或空 claim_scope 视为未登记，check_evidence.py 报 E。
+schema_version: 1
+kind: evidence-table
+ku_id: institutions/canadian-handicrafts-guild.md
+ku_type: institution
+doc_id: ch31-commonwealth
+independence_group: book_ch31-commonwealth
+evidence:
+- evidence_id: evd-canadian-handicrafts-guild-001
+  field: 创作过程/建立
+  source_id: ch31-commonwealth
+  source_span: L81
+  original_quote: 加拿大手工艺品行会（the Canadian Handicrafts Guild）是由两名蒙特利尔女性爱丽丝·佩克（Alice Peck，生卒不详）和玛丽菲·利普斯（Mary Phillips,1856—1937）于1905年建立的。
+  claim_scope: basic_fact
+  accessed_date: null
+- evidence_id: evd-canadian-handicrafts-guild-002
+  field: 创作过程/推动
+  source_id: ch31-commonwealth
+  source_span: L81
+  original_quote: 多年来，该行会是最积极推动加拿大手工艺品的组织。
+  claim_scope: basic_fact
+  accessed_date: null

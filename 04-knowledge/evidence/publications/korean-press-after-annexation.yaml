@@ -1,0 +1,39 @@
+# 证据表 · korean-press-after-annexation
+# 生成：scripts/build_evidence.py（evidence_id / source_id / source_span / original_quote 不要手改）
+# 手填：field =「<字段组>/<项目>」，claim_scope = 五级之一
+# 空 field 或空 claim_scope 视为未登记，check_evidence.py 报 E。
+schema_version: 1
+kind: evidence-table
+ku_id: publications/korean-press-after-annexation.md
+ku_type: publication
+doc_id: ch36-asia-japan
+independence_group: book_ch36-asia-japan
+evidence:
+- evidence_id: evd-korean-press-after-annexation-001
+  field: 创作过程/改名
+  source_id: ch36-asia-japan
+  source_span: L547
+  original_quote: 1910年韩国合并之后，《韩国日报》是少数存活下来的报刊之一。
+  claim_scope: basic_fact
+  accessed_date: null
+- evidence_id: evd-korean-press-after-annexation-002
+  field: 创作过程/失声
+  source_id: ch36-asia-japan
+  source_span: L547
+  original_quote: 但在当时，日本政府将其改名为《日报》，从此它成为了日本总督的代言人。
+  claim_scope: basic_fact
+  accessed_date: null
+- evidence_id: evd-korean-press-after-annexation-003
+  field: 创作过程/新刊
+  source_id: ch36-asia-japan
+  source_span: L547
+  original_quote: 因此，在很长一段时间内，韩国民众失去了能够报道他们所关心的新闻的媒体平台。
+  claim_scope: basic_fact
+  accessed_date: null
+- evidence_id: evd-korean-press-after-annexation-004
+  field: 创作过程/创办
+  source_id: ch36-asia-japan
+  source_span: L547
+  original_quote: 其中包括《高丽日报》和《通亚日报》，《通亚日报》由韩国汉城纺织公司的所有者金宋苏所创办。
+  claim_scope: basic_fact
+  accessed_date: null

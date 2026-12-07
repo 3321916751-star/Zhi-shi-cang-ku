@@ -1,0 +1,32 @@
+# 证据表 · nederlandsche-jaarbeurs
+# 生成：scripts/build_evidence.py（evidence_id / source_id / source_span / original_quote 不要手改）
+# 手填：field =「<字段组>/<项目>」，claim_scope = 五级之一
+# 空 field 或空 claim_scope 视为未登记，check_evidence.py 报 E。
+schema_version: 1
+kind: evidence-table
+ku_id: events/nederlandsche-jaarbeurs.md
+ku_type: event
+doc_id: ch24-western-southern-europe
+independence_group: book_ch24-western-southern-europe
+evidence:
+- evidence_id: evd-nederlandsche-jaarbeurs-001
+  field: 基本信息/首次
+  source_id: ch24-western-southern-europe
+  source_span: L32
+  original_quote: 1917年，荷兰工业博览会举办了其第一次展览会。
+  claim_scope: basic_fact
+  accessed_date: null
+- evidence_id: evd-nederlandsche-jaarbeurs-002
+  field: 创作过程/目标
+  source_id: ch24-western-southern-europe
+  source_span: L32
+  original_quote: 起初展览组织者的目的是想让荷兰产品更为人所知，但1921年后，其他国家也被邀请参加展览。
+  claim_scope: basic_fact
+  accessed_date: null
+- evidence_id: evd-nederlandsche-jaarbeurs-003
+  field: 创作过程/海报
+  source_id: ch24-western-southern-europe
+  source_span: L32
+  original_quote: 知名设计师创作的展览会年度海报也反映出荷兰图形风格的变化：从新艺术的装饰设计变为受现代思潮影响的更简洁的设计（图24.01）。
+  claim_scope: basic_fact
+  accessed_date: null

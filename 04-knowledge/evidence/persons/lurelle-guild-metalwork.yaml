@@ -1,0 +1,39 @@
+# 证据表 · lurelle-guild-metalwork
+# 生成：scripts/build_evidence.py（evidence_id / source_id / source_span / original_quote 不要手改）
+# 手填：field =「<字段组>/<项目>」，claim_scope = 五级之一
+# 空 field 或空 claim_scope 视为未登记，check_evidence.py 报 E。
+schema_version: 1
+kind: evidence-table
+ku_id: persons/lurelle-guild-metalwork.md
+ku_type: person
+doc_id: ch28-united-states
+independence_group: book_ch28-united-states
+evidence:
+- evidence_id: evd-lurelle-guild-metalwork-001
+  field: 基本信息/身份
+  source_id: ch28-united-states
+  source_span: L367
+  original_quote: 其他纽约的第一代工业设计除了前面提及的约瑟夫·西奈尔，还有卢瑞利·吉尔德（Lurelle Guild, 1898—1985），他早期学习纯艺术，开始为时尚杂志绘制室内插画。
+  claim_scope: basic_fact
+  accessed_date: null
+- evidence_id: evd-lurelle-guild-metalwork-002
+  field: 创作过程/产量
+  source_id: ch28-united-states
+  source_span: L367
+  original_quote: 成为一名工业设计师后，他为许多客户绘制草图，他一度声称一年重新设计了1000件产品。
+  claim_scope: basic_fact
+  accessed_date: null
+- evidence_id: evd-lurelle-guild-metalwork-003
+  field: 创作过程/产品
+  source_id: ch28-united-states
+  source_span: L367
+  original_quote: 他也是一名熟练的金属工艺师，为蔡斯黄铜和青铜公司设计了大量配件，还为美国铝业（Alcoa）设计了许多广泛销售的铝质锅、水壶、碗、水罐和花瓶。
+  claim_scope: basic_fact
+  accessed_date: null
+- evidence_id: evd-lurelle-guild-metalwork-004
+  field: 创作过程/展厅
+  source_id: ch28-united-states
+  source_span: L367
+  original_quote: 在1936年吉尔德为美国铝业设计的纽约展厅中，通过将铝用于展厅本身，制作为灯具、家具和展架等，他拓展了公司对铝的宣传。
+  claim_scope: basic_fact
+  accessed_date: null

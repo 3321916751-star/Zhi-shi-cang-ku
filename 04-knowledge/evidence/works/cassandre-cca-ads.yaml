@@ -1,0 +1,39 @@
+# 证据表 · cassandre-cca-ads
+# 生成：scripts/build_evidence.py（evidence_id / source_id / source_span / original_quote 不要手改）
+# 手填：field =「<字段组>/<项目>」，claim_scope = 五级之一
+# 空 field 或空 claim_scope 视为未登记，check_evidence.py 报 E。
+schema_version: 1
+kind: evidence-table
+ku_id: works/cassandre-cca-ads.md
+ku_type: work
+doc_id: ch28-united-states
+independence_group: book_ch28-united-states
+evidence:
+- evidence_id: evd-cassandre-cca-ads-001
+  field: 创作过程/委托
+  source_id: ch28-united-states
+  source_span: L837
+  original_quote: 1937年科恩委托法国海报艺术家A.M.卡桑德拉为美国集装箱公司设计的12张黑白报纸广告就是如此。
+  claim_scope: basic_fact
+  accessed_date: null
+- evidence_id: evd-cassandre-cca-ads-002
+  field: 创作过程/风格
+  source_id: ch28-united-states
+  source_span: L837
+  original_quote: 除了卡桑德拉采用了模棱两可的超现实主义图像，这些广告还去除了说明性的文案，只使用单个的单词和句子，这一点也同样激进。
+  claim_scope: basic_fact
+  accessed_date: null
+- evidence_id: evd-cassandre-cca-ads-003
+  field: 创作过程/风格
+  source_id: ch28-united-states
+  source_span: L837
+  original_quote: 这个环被单词“Concentration”（专注）所环绕着，代表了CCA致力于研发的品质。
+  claim_scope: basic_fact
+  accessed_date: null
+- evidence_id: evd-cassandre-cca-ads-004
+  field: 创作过程/技法
+  source_id: ch28-united-states
+  source_span: L837
+  original_quote: 这些作品主要由来自欧洲的设计师完成，他们运用了先进的视觉技术——拼贴、蒙太奇和带倾角的线条。
+  claim_scope: basic_fact
+  accessed_date: null

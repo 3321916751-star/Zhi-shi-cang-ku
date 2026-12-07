@@ -1,0 +1,39 @@
+# 证据表 · cuba-tourism
+# 生成：scripts/build_evidence.py（evidence_id / source_id / source_span / original_quote 不要手改）
+# 手填：field =「<字段组>/<项目>」，claim_scope = 五级之一
+# 空 field 或空 claim_scope 视为未登记，check_evidence.py 报 E。
+schema_version: 1
+kind: evidence-table
+ku_id: terms/cuba-tourism.md
+ku_type: term
+doc_id: ch29-latin-america-caribbean
+independence_group: book_ch29-latin-america-caribbean
+evidence:
+- evidence_id: evd-cuba-tourism-001
+  field: 创作过程/兴起
+  source_id: ch29-latin-america-caribbean
+  source_span: L56
+  original_quote: 旅游业1915年左右起步时还较慢，但到了20世纪20年代中期，它开始取代糖和烟草成为古巴国民收入的主要来源。
+  claim_scope: basic_fact
+  accessed_date: null
+- evidence_id: evd-cuba-tourism-002
+  field: 创作过程/形象
+  source_id: ch29-latin-america-caribbean
+  source_span: L56
+  original_quote: 赌博和色情业是主要卖点，旅游经营者则竭尽全力塑造一个热带天堂的古巴形象。
+  claim_scope: basic_fact
+  accessed_date: null
+- evidence_id: evd-cuba-tourism-003
+  field: 创作过程/定制
+  source_id: ch29-latin-america-caribbean
+  source_span: L56
+  original_quote: 旅游体验是根据北美人的品味量身打造的，而旅行社则主打放松和娱乐来促销。
+  claim_scope: basic_fact
+  accessed_date: null
+- evidence_id: evd-cuba-tourism-004
+  field: 创作过程/传播
+  source_id: ch29-latin-america-caribbean
+  source_span: L56
+  original_quote: 这一形象在所有的旅游广告、促销材料和旅游纪念品中都十分明显，并成为了一系列轻音乐电影如《哈瓦那周末》（Weekend in Havana）及二战后类似电影的基调。
+  claim_scope: basic_fact
+  accessed_date: null

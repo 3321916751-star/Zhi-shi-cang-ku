@@ -1,0 +1,25 @@
+# 证据表 · burg-giebichenstein-halle
+# 生成：scripts/build_evidence.py（evidence_id / source_id / source_span / original_quote 不要手改）
+# 手填：field =「<字段组>/<项目>」，claim_scope = 五级之一
+# 空 field 或空 claim_scope 视为未登记，check_evidence.py 报 E。
+schema_version: 1
+kind: evidence-table
+ku_id: institutions/burg-giebichenstein-halle.md
+ku_type: institution
+doc_id: ch21-weimar-germany
+independence_group: book_ch21-weimar-germany
+evidence:
+- evidence_id: evd-burg-giebichenstein-halle-001
+  field: 基本信息/性质
+  source_id: ch21-weimar-germany
+  source_span: L361
+  original_quote: 与包豪斯关系最为紧密的当属成立于1915年的哈雷艺术和设计学院（Burg Giebichenstein in Halle），保罗·泰尔施（Paul Tiersch, 1879—1928）在创办这所学校时就试图通过大型的艺术项目和能够生产工业原型的工作室来实现制造联盟的理念。
+  claim_scope: basic_fact
+  accessed_date: null
+- evidence_id: evd-burg-giebichenstein-halle-002
+  field: 评价与研究/定位
+  source_id: ch21-weimar-germany
+  source_span: L361
+  original_quote: 当包豪斯迁至德绍后，魏玛时期的陶器工作室主管格哈德·马克斯前往哈雷艺术和设计学院任教，1928年，他成为该校的校长，自1925年至1930年，马克思在哈雷艺校与威廉·华根菲尔德一起为耶钠玻璃制品公司（Jena Glass Company）设计了那款著名的辛特拉咖啡渗滤壶（Sintrax coffee percolator）。
+  claim_scope: basic_fact
+  accessed_date: null

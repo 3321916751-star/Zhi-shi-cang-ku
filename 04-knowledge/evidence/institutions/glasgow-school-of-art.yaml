@@ -1,0 +1,46 @@
+# 证据表 · glasgow-school-of-art
+# 生成：scripts/build_evidence.py（evidence_id / source_id / source_span / original_quote 不要手改）
+# 手填：field =「<字段组>/<项目>」，claim_scope = 五级之一
+# 空 field 或空 claim_scope 视为未登记，check_evidence.py 报 E。
+schema_version: 1
+kind: evidence-table
+ku_id: institutions/glasgow-school-of-art.md
+ku_type: institution
+doc_id: ch12-art-nouveau
+independence_group: book_ch12-art-nouveau
+evidence:
+- evidence_id: evd-glasgow-school-of-art-001
+  field: 题名/中文名
+  source_id: ch12-art-nouveau
+  source_span: L286
+  original_quote: 文化也同样在格拉斯哥繁忙的工业气候之下繁荣起来，自19世纪80年代以来，该城市的主要文化机构之一是格拉斯哥艺术学院（Glasgow School of Art）。
+  claim_scope: basic_fact
+  accessed_date: null
+- evidence_id: evd-glasgow-school-of-art-002
+  field: 创作过程/女性支持
+  source_id: ch12-art-nouveau
+  source_span: L286
+  original_quote: 它与其他一些英国学校的不同之处在于它对女性艺术家和设计师所给予的支持。
+  claim_scope: basic_fact
+  accessed_date: null
+- evidence_id: evd-glasgow-school-of-art-003
+  field: 创作过程/分离
+  source_id: ch12-art-nouveau
+  source_span: L286
+  original_quote: 在1885年任该校校长的弗朗西斯·纽伯瑞（Francis Newbery, 1853—1946年）的指导和主持下，该校从英国系统中分离出来，作为一种新艺术中心的格拉斯哥艺术学院获得了国际声誉。
+  claim_scope: basic_fact
+  accessed_date: null
+- evidence_id: evd-glasgow-school-of-art-004
+  field: 创作过程/风格
+  source_id: ch12-art-nouveau
+  source_span: L286
+  original_quote: 这种新艺术被称作“苏格兰-大陆”新艺术或者更通俗地，就像《工作室》杂志的编辑格里森·怀特（Gleeson
+  claim_scope: basic_fact
+  accessed_date: null
+- evidence_id: evd-glasgow-school-of-art-005
+  field: 创作过程/女性支持
+  source_id: ch12-art-nouveau
+  source_span: L290
+  original_quote: 到1908年，该校有10名女性教员，这在当时任何地方的艺术院校都多少有些不正常。
+  claim_scope: basic_fact
+  accessed_date: null

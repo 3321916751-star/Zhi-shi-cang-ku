@@ -1,0 +1,32 @@
+# 证据表 · bifur-type
+# 生成：scripts/build_evidence.py（evidence_id / source_id / source_span / original_quote 不要手改）
+# 手填：field =「<字段组>/<项目>」，claim_scope = 五级之一
+# 空 field 或空 claim_scope 视为未登记，check_evidence.py 报 E。
+schema_version: 1
+kind: evidence-table
+ku_id: works/bifur-type.md
+ku_type: work
+doc_id: ch22-france
+independence_group: book_ch22-france
+evidence:
+- evidence_id: evd-bifur-type-001
+  field: 基本信息/设计者
+  source_id: ch22-france
+  source_span: L370
+  original_quote: 卡 桑德拉设计了“德贝尔尼和佩尼奥”公司最激进的一种字体“毕弗”体（Bifur），这种字体在1929年发布后成为一种重要的装饰艺术风格的字体（彩图15）。
+  claim_scope: basic_fact
+  accessed_date: null
+- evidence_id: evd-bifur-type-002
+  field: 创作过程/特征
+  source_id: ch22-france
+  source_span: L370
+  original_quote: 虽然它最初出现时并没有被广泛使用，但它的几何形状和粗细线条的组合将它与立体派美学联系在一起，20世纪20年代末和30年代的法国，立体派美学成为无论时装、家具还是银器等艺术设计门类的特色。
+  claim_scope: basic_fact
+  accessed_date: null
+- evidence_id: evd-bifur-type-003
+  field: 评价与研究/定位
+  source_id: ch22-france
+  source_span: L370
+  original_quote: 卡桑德拉将它看作一种实用的字体，他说这种字体的功能就像铁路标志一样明确。
+  claim_scope: basic_fact
+  accessed_date: null

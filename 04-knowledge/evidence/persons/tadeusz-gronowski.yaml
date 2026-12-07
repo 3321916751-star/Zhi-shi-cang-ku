@@ -1,0 +1,32 @@
+# 证据表 · tadeusz-gronowski
+# 生成：scripts/build_evidence.py（evidence_id / source_id / source_span / original_quote 不要手改）
+# 手填：field =「<字段组>/<项目>」，claim_scope = 五级之一
+# 空 field 或空 claim_scope 视为未登记，check_evidence.py 报 E。
+schema_version: 1
+kind: evidence-table
+ku_id: persons/tadeusz-gronowski.md
+ku_type: person
+doc_id: ch25-central-eastern-europe
+independence_group: book_ch25-central-eastern-europe
+evidence:
+- evidence_id: evd-tadeusz-gronowski-001
+  field: 基本信息/身份
+  source_id: ch25-central-eastern-europe
+  source_span: L385
+  original_quote: 其中最成功的是塔迪乌斯·格诺夫斯基（Tadeusz Gronowski, 1894—1990），他可能是波兰第一位拥抱海报广告现代风格的艺术家，而现代广告风格在欧洲其他地方备受追捧。
+  claim_scope: basic_fact
+  accessed_date: null
+- evidence_id: evd-tadeusz-gronowski-002
+  field: 创作过程/卡桑德尔
+  source_id: ch25-central-eastern-europe
+  source_span: L387
+  original_quote: 除了掌握喷枪等现代再生产技术之外，格诺夫斯基还有助于将波兰海报设计从说明风格转变为更具概念性的风格，从而使图像可以表达想法，而不仅仅是作为图像。
+  claim_scope: basic_fact
+  accessed_date: null
+- evidence_id: evd-tadeusz-gronowski-003
+  field: 创作过程/Radion
+  source_id: ch25-central-eastern-europe
+  source_span: L387
+  original_quote: 那是一个洗涤复合物的广告，为描述其功效，格诺夫斯基描绘了一个黑猫跳进一个肥皂水桶，然后另一只白色的猫跳出来的画面（彩图28）。
+  claim_scope: basic_fact
+  accessed_date: null

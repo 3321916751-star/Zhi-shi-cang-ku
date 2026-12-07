@@ -1,0 +1,39 @@
+# 证据表 · dwiggins-graphic-design-term
+# 生成：scripts/build_evidence.py（evidence_id / source_id / source_span / original_quote 不要手改）
+# 手填：field =「<字段组>/<项目>」，claim_scope = 五级之一
+# 空 field 或空 claim_scope 视为未登记，check_evidence.py 报 E。
+schema_version: 1
+kind: evidence-table
+ku_id: persons/dwiggins-graphic-design-term.md
+ku_type: person
+doc_id: ch28-united-states
+independence_group: book_ch28-united-states
+evidence:
+- evidence_id: evd-dwiggins-graphic-design-term-001
+  field: 创作过程/命名
+  source_id: ch28-united-states
+  source_span: L1062
+  original_quote: “平面设计”这个词最初来自W.A.德威金斯，他在1922年的一篇报纸短文《新印刷呼唤新设计》中最先使用这个词语。
+  claim_scope: basic_fact
+  accessed_date: null
+- evidence_id: evd-dwiggins-graphic-design-term-002
+  field: 创作过程/领域
+  source_id: ch28-united-states
+  source_span: L1062
+  original_quote: 在这篇文章中，他提出，传统设计方法不足以确保新机械化工艺制造出的高视觉品质的印刷材料，这些新工艺包括铜版雕刻、机器排版和凹版印刷。
+  claim_scope: basic_fact
+  accessed_date: null
+- evidence_id: evd-dwiggins-graphic-design-term-003
+  field: 创作过程/著作
+  source_id: ch28-united-states
+  source_span: L1064
+  original_quote: 1928年，德威金斯通过著作《广告排版》试图改善这种情况，《广告排版》与扬·奇肖尔德（Jan Tschichold）的《新排版设计》同年出版。
+  claim_scope: basic_fact
+  accessed_date: null
+- evidence_id: evd-dwiggins-graphic-design-term-004
+  field: 创作过程/方法
+  source_id: ch28-united-states
+  source_span: L1064
+  original_quote: 德威金斯在书中收录了所有种类的设计素材，从报纸、杂志广告到商标、信笺和包装，他支持一种广义的现代设计方法，但并不赞成像奇肖尔德那样的特殊项目。
+  claim_scope: basic_fact
+  accessed_date: null

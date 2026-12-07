@@ -1,0 +1,46 @@
+# 证据表 · sff
+# 生成：scripts/build_evidence.py（evidence_id / source_id / source_span / original_quote 不要手改）
+# 手填：field =「<字段组>/<项目>」，claim_scope = 五级之一
+# 空 field 或空 claim_scope 视为未登记，check_evidence.py 报 E。
+schema_version: 1
+kind: evidence-table
+ku_id: institutions/sff.md
+ku_type: institution
+doc_id: ch30-latin-america-south
+independence_group: book_ch30-latin-america-south
+evidence:
+- evidence_id: evd-sff-001
+  field: 创作过程/形成
+  source_id: ch30-latin-america-south
+  source_span: L27
+  original_quote: 或许战争也刺激了工业促进协会（Sociedad de Fomento Fabril，简称 SFF）的形成，这是一个于 1883 年成立的实业家组织。
+  claim_scope: basic_fact
+  accessed_date: null
+- evidence_id: evd-sff-002
+  field: 创作过程/活动
+  source_id: ch30-latin-america-south
+  source_span: L27
+  original_quote: SFF 的早期活动中，创建了大量工业培训学校，促进智利参与国际展览，以及倡导高进口税以防止外国竞争。
+  claim_scope: basic_fact
+  accessed_date: null
+- evidence_id: evd-sff-003
+  field: 创作过程/技术
+  source_id: ch30-latin-america-south
+  source_span: L27
+  original_quote: 20 世纪初，SFF 开设了一个专门办公室来促进国外技术人员的移民。
+  claim_scope: basic_fact
+  accessed_date: null
+- evidence_id: evd-sff-004
+  field: 创作过程/比较
+  source_id: ch30-latin-america-south
+  source_span: L29
+  original_quote: 在一定程度上，SFF 堪比德意志制造联盟，但 SFF 没有应用艺术家参与，因为应用艺术在智利的发展没有达到在德国发展的程度。
+  claim_scope: basic_fact
+  accessed_date: null
+- evidence_id: evd-sff-005
+  field: 创作过程/展览
+  source_id: ch30-latin-america-south
+  source_span: L29
+  original_quote: 1904 年，SFF 主办了一次工业和农业展览，展出了智利许多行业的高品质产品——食品和饮料、服装、针织品、皮革制品、鞋类、印刷和纸制品、木制品和家具、化工产品，以及铸造厂、机械车间和金属加工机构生产的一系列产品。
+  claim_scope: basic_fact
+  accessed_date: null

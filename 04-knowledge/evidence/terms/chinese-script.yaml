@@ -1,0 +1,74 @@
+# 证据表 · chinese-script
+# 生成：scripts/build_evidence.py（evidence_id / source_id / source_span / original_quote 不要手改）
+# 手填：field =「<字段组>/<项目>」，claim_scope = 五级之一
+# 空 field 或空 claim_scope 视为未登记，check_evidence.py 报 E。
+schema_version: 1
+kind: evidence-table
+ku_id: terms/chinese-script.md
+ku_type: term
+doc_id: ch02-early-civilizations
+independence_group: book_ch02-early-civilizations
+evidence:
+- evidence_id: evd-chinese-script-001
+  field: 基本信息/文字类型
+  source_id: ch02-early-civilizations
+  source_span: L266
+  original_quote: 中文作为一种语标文字系统得以发展，这意味着每个文字都代表一种不同的东西，不是代表一个物体就是代表一个语法要素。
+  claim_scope: source_claim
+  accessed_date: null
+- evidence_id: evd-chinese-script-002
+  field: 基本信息/字数
+  source_id: ch02-early-civilizations
+  source_span: L266
+  original_quote: 到公元前1400年，这一系统包含了大约2,500到3,000个 文字。
+  claim_scope: basic_fact
+  accessed_date: null
+- evidence_id: evd-chinese-script-003
+  field: 历史用法/字体分化
+  source_id: ch02-early-civilizations
+  source_span: L266
+  original_quote: 中国各地发展出不同的字体，直到公元前2世纪秦始皇统一文字。
+  claim_scope: basic_fact
+  accessed_date: null
+- evidence_id: evd-chinese-script-004
+  field: 释义/小篆
+  source_id: ch02-early-civilizations
+  source_span: L266
+  original_quote: 这一阶段的文字叫作“小篆”，比之前的字体更为抽象。
+  claim_scope: basic_fact
+  accessed_date: null
+- evidence_id: evd-chinese-script-005
+  field: 释义/楷书
+  source_id: ch02-early-civilizations
+  source_span: L266
+  original_quote: 最后一阶段字体被称为“真书”或“楷书”，即翻译为“规范”体。
+  claim_scope: basic_fact
+  accessed_date: null
+- evidence_id: evd-chinese-script-006
+  field: 基本信息/使用时长
+  source_id: ch02-early-civilizations
+  source_span: L266
+  original_quote: 这种字体使用了近2,000年，比先前的字体更流畅一些，并在限定范围内赋予书法家更大的灵活性来发展个人风格。
+  claim_scope: source_claim
+  accessed_date: null
+- evidence_id: evd-chinese-script-007
+  field: 历史用法/书写工具
+  source_id: ch02-early-civilizations
+  source_span: L266
+  original_quote: 苏美尔文字使用尖笔书写而成，埃及记录员用羽毛笔书写，而历史上中国书法家用毛笔书写，并通过笔画变化创造了书法。
+  claim_scope: basic_fact
+  accessed_date: null
+- evidence_id: evd-chinese-script-008
+  field: 历史用法/载体
+  source_id: ch02-early-civilizations
+  source_span: L266
+  original_quote: 在纸张发明之前，中国的史官在木条上记录较短的信息，而用皮绳或丝弦串连在一起的竹筒上记录较长的信息。
+  claim_scope: basic_fact
+  accessed_date: null
+- evidence_id: evd-chinese-script-009
+  field: 历史用法/其他载体
+  source_id: ch02-early-civilizations
+  source_span: L266
+  original_quote: 后来，人们用丝织的帛来书写，但是花费较大。
+  claim_scope: basic_fact
+  accessed_date: null

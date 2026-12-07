@@ -1,0 +1,39 @@
+# 证据表 · finmar
+# 生成：scripts/build_evidence.py（evidence_id / source_id / source_span / original_quote 不要手改）
+# 手填：field =「<字段组>/<项目>」，claim_scope = 五级之一
+# 空 field 或空 claim_scope 视为未登记，check_evidence.py 报 E。
+schema_version: 1
+kind: evidence-table
+ku_id: institutions/finmar.md
+ku_type: institution
+doc_id: ch23-britain
+independence_group: book_ch23-britain
+evidence:
+- evidence_id: evd-finmar-001
+  field: 基本信息/成立
+  source_id: ch23-britain
+  source_span: L144
+  original_quote: Shand, 1895—1960）和批评家杰弗里·邦弗瑞（Geoffrey Boumphrey, 1894—1969）成立了“芬玛（Finmar）有限责任公司”来销售芬兰建筑师阿尔瓦·阿尔托所设计的家具，他们两人都是工业设计协会的活跃分子。
+  claim_scope: basic_fact
+  accessed_date: null
+- evidence_id: evd-finmar-002
+  field: 创作过程/产品
+  source_id: ch23-britain
+  source_span: L144
+  original_quote: 阿尔瓦·阿尔托设计了很多现代木制家具，比如椅子、凳子和桌子，包括由弯曲桦木设计而成的悬臂椅，用的并不是钢管。
+  claim_scope: basic_fact
+  accessed_date: null
+- evidence_id: evd-finmar-003
+  field: 创作过程/市场
+  source_id: ch23-britain
+  source_span: L144
+  original_quote: 英国是阿尔瓦所设计家具的最大国外市场，由于芬兰的人工费比英国便宜，所以这些家具在价格上比较有竞争力，因而在一定意义上“芬玛有限责任公司”也是成功的。
+  claim_scope: basic_fact
+  accessed_date: null
+- evidence_id: evd-finmar-004
+  field: 创作过程/应用
+  source_id: ch23-britain
+  source_span: L144
+  original_quote: 其产品除了在家居市场中畅销之外，这些家具还广泛地被应用于现代主义的公共建筑，比如商店、卫生院、图书馆，甚至机场。
+  claim_scope: basic_fact
+  accessed_date: null

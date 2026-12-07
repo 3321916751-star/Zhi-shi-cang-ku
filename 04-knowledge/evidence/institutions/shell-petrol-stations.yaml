@@ -1,0 +1,32 @@
+# 证据表 · shell-petrol-stations
+# 生成：scripts/build_evidence.py（evidence_id / source_id / source_span / original_quote 不要手改）
+# 手填：field =「<字段组>/<项目>」，claim_scope = 五级之一
+# 空 field 或空 claim_scope 视为未登记，check_evidence.py 报 E。
+schema_version: 1
+kind: evidence-table
+ku_id: institutions/shell-petrol-stations.md
+ku_type: institution
+doc_id: ch23-britain
+independence_group: book_ch23-britain
+evidence:
+- evidence_id: evd-shell-petrol-stations-001
+  field: 创作过程/客户
+  source_id: ch23-britain
+  source_span: L227
+  original_quote: 汽油泵最主要的客户是壳牌汽油公司，那时壳牌公司会委派相关的设计任务。
+  claim_scope: basic_fact
+  accessed_date: null
+- evidence_id: evd-shell-petrol-stations-002
+  field: 创作过程/显示器
+  source_id: ch23-britain
+  source_span: L227
+  original_quote: 到1929年，大多数汽车加油泵装有计数加油数额的显示器，这样可以减少消费者对油费及其数据的怀疑。
+  claim_scope: basic_fact
+  accessed_date: null
+- evidence_id: evd-shell-petrol-stations-003
+  field: 创作过程/服务
+  source_id: ch23-britain
+  source_span: L227
+  original_quote: 最初，英国许多加油泵设在路边或者车库里，但最后汽油公司都建立了自己的加油站以提供加油服务，比如壳牌之类的汽油公司。
+  claim_scope: basic_fact
+  accessed_date: null

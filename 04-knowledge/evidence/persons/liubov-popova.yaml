@@ -1,0 +1,25 @@
+# 证据表 · liubov-popova
+# 生成：scripts/build_evidence.py（evidence_id / source_id / source_span / original_quote 不要手改）
+# 手填：field =「<字段组>/<项目>」，claim_scope = 五级之一
+# 空 field 或空 claim_scope 视为未登记，check_evidence.py 报 E。
+schema_version: 1
+kind: evidence-table
+ku_id: persons/liubov-popova.md
+ku_type: person
+doc_id: ch20-soviet-union
+independence_group: book_ch20-soviet-union
+evidence:
+- evidence_id: evd-liubov-popova-001
+  field: 基本信息/生卒
+  source_id: ch20-soviet-union
+  source_span: L214
+  original_quote: 瓦尔瓦拉·斯捷潘诺娃和柳博芙·波波娃响应号召在莫斯科国立第一纺织品印花厂成立了一个设计车间，她们过去都曾参与过艺术文化学院关于构成主义的辩论。
+  claim_scope: basic_fact
+  accessed_date: null
+- evidence_id: evd-liubov-popova-002
+  field: 创作过程/舞台设计
+  source_id: ch20-soviet-union
+  source_span: L253
+  original_quote: 波波娃从构成主义的角度为这部戏剧设计了场景道具，包括一个平台、两个旋转门和几个大的圆形物体（图20.12）。
+  claim_scope: basic_fact
+  accessed_date: null

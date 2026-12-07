@@ -1,0 +1,39 @@
+# 证据表 · gadfly-journal
+# 生成：scripts/build_evidence.py（evidence_id / source_id / source_span / original_quote 不要手改）
+# 手填：field =「<字段组>/<项目>」，claim_scope = 五级之一
+# 空 field 或空 claim_scope 视为未登记，check_evidence.py 报 E。
+schema_version: 1
+kind: evidence-table
+ku_id: publications/gadfly-journal.md
+ku_type: publication
+doc_id: ch20-soviet-union
+independence_group: book_ch20-soviet-union
+evidence:
+- evidence_id: evd-gadfly-journal-001
+  field: 基本信息/创办背景
+  source_id: ch20-soviet-union
+  source_span: L10
+  original_quote: 一些编辑和画家创办了近400个讽刺期刊来支持这项运动，年底开始出现一些名字激进的杂志，像是《机关枪》（Machine-Gun）、《弓箭》（Arrow）、《圈套》（Sting）、《鞭子》（Whip）、《地狱邮局》（Hell-Post）以及《牛虻》（Gadfly，图20.01）。
+  claim_scope: basic_fact
+  accessed_date: null
+- evidence_id: evd-gadfly-journal-002
+  field: 创作过程/表现手段
+  source_id: ch20-soviet-union
+  source_span: L14
+  original_quote: 俄国漫画家运用的两个主要表现手段就是寓言和讽刺。
+  claim_scope: basic_fact
+  accessed_date: null
+- evidence_id: evd-gadfly-journal-003
+  field: 创作过程/视觉特征
+  source_id: ch20-soviet-union
+  source_span: L14
+  original_quote: 同很多讽刺期 刊一样，刊头都是手写的，是为了唤起读者情绪上的共鸣而不仅仅是为版面看起来美观。
+  claim_scope: basic_fact
+  accessed_date: null
+- evidence_id: evd-gadfly-journal-004
+  field: 评价与研究/结局
+  source_id: ch20-soviet-union
+  source_span: L14
+  original_quote: 遗憾的是，到了1907年，大部分期刊不是被禁止发行就是受到政府控制，因此引起的争议也日益减少。
+  claim_scope: basic_fact
+  accessed_date: null

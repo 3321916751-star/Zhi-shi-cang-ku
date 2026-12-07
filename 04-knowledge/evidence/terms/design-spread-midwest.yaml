@@ -1,0 +1,32 @@
+# 证据表 · design-spread-midwest
+# 生成：scripts/build_evidence.py（evidence_id / source_id / source_span / original_quote 不要手改）
+# 手填：field =「<字段组>/<项目>」，claim_scope = 五级之一
+# 空 field 或空 claim_scope 视为未登记，check_evidence.py 报 E。
+schema_version: 1
+kind: evidence-table
+ku_id: terms/design-spread-midwest.md
+ku_type: term
+doc_id: ch28-united-states
+independence_group: book_ch28-united-states
+evidence:
+- evidence_id: evd-design-spread-midwest-001
+  field: 创作过程/蔓延
+  source_id: ch28-united-states
+  source_span: L375
+  original_quote: 由于公众看到了贝尔·盖迪斯和德雷夫斯等纽约设计师赋予产品的诱人外观，工业设计实践开始蔓延，特别是在中西部。
+  claim_scope: basic_fact
+  accessed_date: null
+- evidence_id: evd-design-spread-midwest-002
+  field: 创作过程/邮购商
+  source_id: ch28-united-states
+  source_span: L375
+  original_quote: 芝加哥的两家大型邮购供应商西尔斯·罗巴克和蒙哥马利·沃德早在20世纪30年代初都开始意识到设计的意义。
+  claim_scope: basic_fact
+  accessed_date: null
+- evidence_id: evd-design-spread-midwest-003
+  field: 创作过程/质量
+  source_id: ch28-united-states
+  source_span: L375
+  original_quote: 由于西尔斯百货多数商品来自外部的供应商，维持质量困难，因此公司的确开始更多地采用内部设计。
+  claim_scope: basic_fact
+  accessed_date: null

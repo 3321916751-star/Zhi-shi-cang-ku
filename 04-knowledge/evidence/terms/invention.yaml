@@ -1,0 +1,67 @@
+# 证据表 · invention
+# 生成：scripts/build_evidence.py（evidence_id / source_id / source_span / original_quote 不要手改）
+# 手填：field =「<字段组>/<项目>」，claim_scope = 五级之一
+# 空 field 或空 claim_scope 视为未登记，check_evidence.py 报 E。
+schema_version: 1
+kind: evidence-table
+ku_id: terms/invention.md
+ku_type: term
+doc_id: ch03-classical-byzantine
+independence_group: book_ch03-classical-byzantine
+evidence:
+- evidence_id: evd-invention-001
+  field: 基本信息/提出者
+  source_id: ch03-classical-byzantine
+  source_span: L12
+  original_quote: 或许是希腊人最早认识到在理解社会运转的过程中有必要对艺术和科技进行阐释。
+  claim_scope: source_claim
+  accessed_date: null
+- evidence_id: evd-invention-002
+  field: 基本信息/出现条件
+  source_id: ch03-classical-byzantine
+  source_span: L12
+  original_quote: 建筑学、金属加工甚至烹饪都不是上帝所制定的社会秩序中存在的简单元素，而是创造人类自己所要生活的途径。
+  claim_scope: source_claim
+  accessed_date: null
+- evidence_id: evd-invention-003
+  field: 基本信息/定义
+  source_id: ch03-classical-byzantine
+  source_span: L12
+  original_quote: 因此，发明作为一种设计新事物而非改进现有事物的独特思想活动出现了。
+  claim_scope: source_claim
+  accessed_date: null
+- evidence_id: evd-invention-004
+  field: 释义/与工程设计
+  source_id: ch03-classical-byzantine
+  source_span: L12
+  original_quote: 在希腊，尽管发明并未得到广泛实践，但其已经成为一种自发性活动，而罗马人把工程设计视为发明的一种形式，实现了一些前所未有的大型技术项目，如道路、桥梁、沟渠及下水道系统。
+  claim_scope: source_claim
+  accessed_date: null
+- evidence_id: evd-invention-005
+  field: 历史用法/罗马的投入方向
+  source_id: ch03-classical-byzantine
+  source_span: L14
+  original_quote: 罗马人把精力更多地投入到城镇、桥梁、道路及沟渠等建筑中，而不是科学或哲学。
+  claim_scope: source_claim
+  accessed_date: null
+- evidence_id: evd-invention-006
+  field: 历史用法/理论分离
+  source_id: ch03-classical-byzantine
+  source_span: L61
+  original_quote: 在发明史上，理论与产品制造的分离不仅是一个变革性的时刻，还带来了更大的想象空间，而“从直观改进到产品成型”的过程就无法做到这一点。
+  claim_scope: interpretive_claim
+  accessed_date: null
+- evidence_id: evd-invention-007
+  field: 历史用法/设计研究的前身
+  source_id: ch03-classical-byzantine
+  source_span: L61
+  original_quote: 若未能将某一观点拓展到一定的高度，我们可能会把这些理论型发明家视为早期的设计研究人员；原因是他们致力于发明新型设备，能够带来创新型科技应用。
+  claim_scope: interpretive_claim
+  accessed_date: null
+- evidence_id: evd-invention-008
+  field: 评价与研究/本章的反讽判断
+  source_id: ch03-classical-byzantine
+  source_span: L61
+  original_quote: 但有讽刺意味的是，希腊人和罗马人均未重视发明创造，因此也没有深入探索或促进这些力学理论的挖掘。
+  claim_scope: interpretive_claim
+  accessed_date: null

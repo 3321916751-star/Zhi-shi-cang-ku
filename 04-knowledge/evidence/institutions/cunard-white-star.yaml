@@ -1,0 +1,25 @@
+# 证据表 · cunard-white-star
+# 生成：scripts/build_evidence.py（evidence_id / source_id / source_span / original_quote 不要手改）
+# 手填：field =「<字段组>/<项目>」，claim_scope = 五级之一
+# 空 field 或空 claim_scope 视为未登记，check_evidence.py 报 E。
+schema_version: 1
+kind: evidence-table
+ku_id: institutions/cunard-white-star.md
+ku_type: institution
+doc_id: ch23-britain
+independence_group: book_ch23-britain
+evidence:
+- evidence_id: evd-cunard-white-star-001
+  field: 基本信息/时间
+  source_id: ch23-britain
+  source_span: L287
+  original_quote: 在英国，拥有英国最古老船队之一的丘纳德公司（Cunard），在1934年与其竞争对手白星（White Star）联合起来。
+  claim_scope: basic_fact
+  accessed_date: null
+- evidence_id: evd-cunard-white-star-002
+  field: 创作过程/新船
+  source_id: ch23-britain
+  source_span: L287
+  original_quote: 丘纳德公司意识到一战以前的船队有些过时了，比如罗马的阿基塔利亚（Aquitania）和毛利塔里亚（Mauretania），于是就建立了一艘新船“玛丽女王”（Queen Mary），这艘新船想成为当时世界上最大最快的游轮。
+  claim_scope: basic_fact
+  accessed_date: null

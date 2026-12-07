@@ -1,0 +1,550 @@
+schema_version: 1
+kind: evidence-fill
+note: 键：ku_id → evidence_id → [field, claim_scope]；由 scripts/make_cards.py 生成，可人工修订。
+fill:
+  terms/world-center-divide.md:
+    evd-world-center-divide-001:
+    - 题名/中文名
+    - basic_fact
+    evd-world-center-divide-002:
+    - 基本信息/外围
+    - basic_fact
+    evd-world-center-divide-003:
+    - 创作过程/半外围
+    - basic_fact
+    evd-world-center-divide-004:
+    - 创作过程/半外围
+    - source_claim
+  events/latin-america-independence.md:
+    evd-latin-america-independence-001:
+    - 题名/中文名
+    - basic_fact
+    evd-latin-america-independence-002:
+    - 基本信息/政治
+    - basic_fact
+    evd-latin-america-independence-003:
+    - 创作过程/基础设施
+    - basic_fact
+    evd-latin-america-independence-004:
+    - 创作过程/铁路
+    - basic_fact
+    evd-latin-america-independence-005:
+    - 创作过程/外资
+    - basic_fact
+    evd-latin-america-independence-006:
+    - 基本信息/外部势力
+    - basic_fact
+  institutions/obraje.md:
+    evd-obraje-001:
+    - 题名/中文名
+    - basic_fact
+    evd-obraje-002:
+    - 基本信息/起源
+    - basic_fact
+    evd-obraje-003:
+    - 创作过程/劳工
+    - basic_fact
+    evd-obraje-004:
+    - 创作过程/纺织
+    - basic_fact
+    evd-obraje-005:
+    - 创作过程/皮革
+    - basic_fact
+  terms/latin-america-consumer-goods.md:
+    evd-latin-america-consumer-goods-001:
+    - 题名/中文名
+    - basic_fact
+    evd-latin-america-consumer-goods-002:
+    - 创作过程/工艺传统
+    - basic_fact
+    evd-latin-america-consumer-goods-003:
+    - 创作过程/经济变化
+    - basic_fact
+    evd-latin-america-consumer-goods-004:
+    - 创作过程/本地品牌
+    - basic_fact
+    evd-latin-america-consumer-goods-005:
+    - 创作过程/工业国
+    - basic_fact
+  persons/ignacio-cumplido.md:
+    evd-ignacio-cumplido-001:
+    - 题名/中文名
+    - basic_fact
+    evd-ignacio-cumplido-002:
+    - 创作过程/开业
+    - basic_fact
+    evd-ignacio-cumplido-003:
+    - 创作过程/采购
+    - basic_fact
+    evd-ignacio-cumplido-004:
+    - 创作过程/墨西哥专辑
+    - basic_fact
+    evd-ignacio-cumplido-005:
+    - 创作过程/风格
+    - basic_fact
+  persons/jose-guadalupe-posada.md:
+    evd-jose-guadalupe-posada-001:
+    - 题名/中文名
+    - basic_fact
+    evd-jose-guadalupe-posada-002:
+    - 创作过程/技法
+    - basic_fact
+    evd-jose-guadalupe-posada-003:
+    - 创作过程/合作
+    - basic_fact
+    evd-jose-guadalupe-posada-004:
+    - 创作过程/封面插图
+    - basic_fact
+    evd-jose-guadalupe-posada-005:
+    - 创作过程/骷髅
+    - basic_fact
+  persons/julio-ruelas.md:
+    evd-julio-ruelas-001:
+    - 题名/中文名
+    - basic_fact
+    evd-julio-ruelas-002:
+    - 创作过程/现代评论
+    - basic_fact
+    evd-julio-ruelas-003:
+    - 创作过程/德国深造
+    - basic_fact
+  persons/francisco-de-paula-brito.md:
+    evd-francisco-de-paula-brito-001:
+    - 题名/中文名
+    - basic_fact
+    evd-francisco-de-paula-brito-002:
+    - 创作过程/工坊
+    - basic_fact
+    evd-francisco-de-paula-brito-003:
+    - 创作过程/出版设计
+    - basic_fact
+    evd-francisco-de-paula-brito-004:
+    - 创作过程/工坊
+    - source_claim
+  persons/henrique-fleiuss.md:
+    evd-henrique-fleiuss-001:
+    - 题名/中文名
+    - basic_fact
+    evd-henrique-fleiuss-002:
+    - 创作过程/印刷所
+    - basic_fact
+    evd-henrique-fleiuss-003:
+    - 创作过程/图画周刊
+    - basic_fact
+    evd-henrique-fleiuss-004:
+    - 创作过程/画报风格
+    - basic_fact
+    evd-henrique-fleiuss-005:
+    - 创作过程/走马灯
+    - basic_fact
+  persons/angelo-agostini.md:
+    evd-angelo-agostini-001:
+    - 题名/中文名
+    - basic_fact
+    evd-angelo-agostini-002:
+    - 基本信息/移居
+    - basic_fact
+    evd-angelo-agostini-003:
+    - 创作过程/系列故事
+    - basic_fact
+    evd-angelo-agostini-004:
+    - 创作过程/图说
+    - basic_fact
+    evd-angelo-agostini-005:
+    - 创作过程/图画评论
+    - source_claim
+  works/paris-cigarette-poster.md:
+    evd-paris-cigarette-poster-001:
+    - 题名/中文名
+    - basic_fact
+    evd-paris-cigarette-poster-002:
+    - 创作过程/大赛
+    - basic_fact
+    evd-paris-cigarette-poster-003:
+    - 创作过程/奖金
+    - basic_fact
+    evd-paris-cigarette-poster-004:
+    - 创作过程/图像
+    - basic_fact
+    evd-paris-cigarette-poster-005:
+    - 创作过程/字体
+    - basic_fact
+  publications/caras-y-caretas.md:
+    evd-caras-y-caretas-001:
+    - 题名/中文名
+    - basic_fact
+    evd-caras-y-caretas-002:
+    - 创作过程/内容
+    - basic_fact
+    evd-caras-y-caretas-003:
+    - 创作过程/编辑
+    - basic_fact
+    evd-caras-y-caretas-004:
+    - 创作过程/视觉
+    - basic_fact
+    evd-caras-y-caretas-005:
+    - 创作过程/曹
+    - basic_fact
+  terms/cuban-cigar-labels.md:
+    evd-cuban-cigar-labels-001:
+    - 题名/中文名
+    - basic_fact
+    evd-cuban-cigar-labels-002:
+    - 基本信息/工艺
+    - basic_fact
+    evd-cuban-cigar-labels-003:
+    - 基本信息/包装
+    - basic_fact
+    evd-cuban-cigar-labels-004:
+    - 创作过程/商标
+    - basic_fact
+    evd-cuban-cigar-labels-005:
+    - 创作过程/图像
+    - basic_fact
+    evd-cuban-cigar-labels-006:
+    - 创作过程/品牌名
+    - basic_fact
+    evd-cuban-cigar-labels-007:
+    - 创作过程/条带
+    - basic_fact
+  events/meiji-industrialization.md:
+    evd-meiji-industrialization-001:
+    - 题名/中文名
+    - basic_fact
+    evd-meiji-industrialization-002:
+    - 创作过程/开国
+    - basic_fact
+    evd-meiji-industrialization-003:
+    - 基本信息/维新
+    - basic_fact
+    evd-meiji-industrialization-004:
+    - 创作过程/西化
+    - basic_fact
+    evd-meiji-industrialization-005:
+    - 创作过程/产业
+    - basic_fact
+    evd-meiji-industrialization-006:
+    - 基本信息/战略
+    - basic_fact
+  works/japanese-railways.md:
+    evd-japanese-railways-001:
+    - 题名/中文名
+    - basic_fact
+    evd-japanese-railways-002:
+    - 创作过程/进口
+    - basic_fact
+  works/jinrikisha.md:
+    evd-jinrikisha-001:
+    - 题名/中文名
+    - basic_fact
+    evd-jinrikisha-002:
+    - 基本信息/特征
+    - source_claim
+    evd-jinrikisha-003:
+    - 创作过程/替代
+    - basic_fact
+    evd-jinrikisha-004:
+    - 创作过程/普及
+    - basic_fact
+  institutions/japan-art-education.md:
+    evd-japan-art-education-001:
+    - 题名/中文名
+    - basic_fact
+    evd-japan-art-education-002:
+    - 创作过程/国家博览
+    - basic_fact
+    evd-japan-art-education-003:
+    - 基本信息/术语
+    - basic_fact
+    evd-japan-art-education-004:
+    - 基本信息/人物
+    - basic_fact
+    evd-japan-art-education-005:
+    - 创作过程/金沢工校
+    - source_claim
+  terms/ukiyo-e.md:
+    evd-ukiyo-e-001:
+    - 题名/中文名
+    - basic_fact
+    evd-ukiyo-e-002:
+    - 基本信息/题材
+    - basic_fact
+    evd-ukiyo-e-003:
+    - 创作过程/分工
+    - basic_fact
+    evd-ukiyo-e-004:
+    - 创作过程/特性
+    - basic_fact
+    evd-ukiyo-e-005:
+    - 创作过程/西传
+    - basic_fact
+  publications/fukuzawa-western-books.md:
+    evd-fukuzawa-western-books-001:
+    - 题名/中文名
+    - basic_fact
+    evd-fukuzawa-western-books-002:
+    - 创作过程/西洋事情
+    - basic_fact
+    evd-fukuzawa-western-books-003:
+    - 创作过程/西洋衣食住
+    - basic_fact
+    evd-fukuzawa-western-books-004:
+    - 创作过程/家具
+    - basic_fact
+    evd-fukuzawa-western-books-005:
+    - 创作过程/影响
+    - basic_fact
+  terms/kamonn-kanban.md:
+    evd-kamonn-kanban-001:
+    - 题名/中文名
+    - basic_fact
+    evd-kamonn-kanban-002:
+    - 创作过程/商标化
+    - basic_fact
+    evd-kamonn-kanban-003:
+    - 创作过程/看板
+    - basic_fact
+    evd-kamonn-kanban-004:
+    - 创作过程/引札
+    - basic_fact
+    evd-kamonn-kanban-005:
+    - 创作过程/招贴
+    - basic_fact
+    evd-kamonn-kanban-006:
+    - 创作过程/平版
+    - basic_fact
+  places/treaty-ports.md:
+    evd-treaty-ports-001:
+    - 题名/中文名
+    - basic_fact
+    evd-treaty-ports-002:
+    - 基本信息/五口
+    - basic_fact
+    evd-treaty-ports-003:
+    - 创作过程/传播
+    - basic_fact
+    evd-treaty-ports-004:
+    - 基本信息/数量
+    - basic_fact
+    evd-treaty-ports-005:
+    - 创作过程/展演场
+    - basic_fact
+  events/yangwu-movement.md:
+    evd-yangwu-movement-001:
+    - 题名/中文名
+    - basic_fact
+    evd-yangwu-movement-002:
+    - 创作过程/冯桂芬
+    - basic_fact
+    evd-yangwu-movement-003:
+    - 创作过程/制造局
+    - basic_fact
+    evd-yangwu-movement-004:
+    - 创作过程/翻译
+    - basic_fact
+    evd-yangwu-movement-005:
+    - 创作过程/翻译
+    - source_claim
+  institutions/jiangnan-arsenal.md:
+    evd-jiangnan-arsenal-001:
+    - 题名/中文名
+    - basic_fact
+    evd-jiangnan-arsenal-002:
+    - 基本信息/相关
+    - basic_fact
+    evd-jiangnan-arsenal-003:
+    - 创作过程/人才
+    - basic_fact
+    evd-jiangnan-arsenal-004:
+    - 创作过程/转向
+    - basic_fact
+    evd-jiangnan-arsenal-005:
+    - 创作过程/企业
+    - basic_fact
+  publications/dianshizhai-pictorial.md:
+    evd-dianshizhai-pictorial-001:
+    - 题名/中文名
+    - basic_fact
+    evd-dianshizhai-pictorial-002:
+    - 创作过程/印刷背景
+    - basic_fact
+    evd-dianshizhai-pictorial-003:
+    - 创作过程/画刊
+    - basic_fact
+    evd-dianshizhai-pictorial-004:
+    - 创作过程/内容
+    - basic_fact
+    evd-dianshizhai-pictorial-005:
+    - 创作过程/画家
+    - basic_fact
+    evd-dianshizhai-pictorial-006:
+    - 创作过程/影响
+    - basic_fact
+  terms/chinese-calendar-posters.md:
+    evd-chinese-calendar-posters-001:
+    - 题名/中文名
+    - basic_fact
+    evd-chinese-calendar-posters-002:
+    - 创作过程/申报
+    - basic_fact
+    evd-chinese-calendar-posters-003:
+    - 创作过程/申报
+    - source_claim
+    evd-chinese-calendar-posters-004:
+    - 创作过程/灶君月份牌
+    - basic_fact
+    evd-chinese-calendar-posters-005:
+    - 创作过程/海报
+    - basic_fact
+    evd-chinese-calendar-posters-006:
+    - 创作过程/洋广告
+    - basic_fact
+  places/hong-kong-industry.md:
+    evd-hong-kong-industry-001:
+    - 题名/中文名
+    - basic_fact
+    evd-hong-kong-industry-002:
+    - 创作过程/陶瓷
+    - basic_fact
+    evd-hong-kong-industry-003:
+    - 创作过程/工厂
+    - basic_fact
+    evd-hong-kong-industry-004:
+    - 创作过程/消费品
+    - basic_fact
+    evd-hong-kong-industry-005:
+    - 创作过程/展览
+    - basic_fact
+    evd-hong-kong-industry-006:
+    - 创作过程/关伟农
+    - basic_fact
+    evd-hong-kong-industry-007:
+    - 创作过程/关伟农
+    - source_claim
+  institutions/ottoman-military-industry.md:
+    evd-ottoman-military-industry-001:
+    - 题名/中文名
+    - basic_fact
+    evd-ottoman-military-industry-002:
+    - 创作过程/集权
+    - basic_fact
+    evd-ottoman-military-industry-003:
+    - 创作过程/教育
+    - basic_fact
+    evd-ottoman-military-industry-004:
+    - 创作过程/海军
+    - basic_fact
+    evd-ottoman-military-industry-005:
+    - 创作过程/工厂
+    - basic_fact
+    evd-ottoman-military-industry-006:
+    - 创作过程/外援
+    - basic_fact
+  terms/ottoman-carpets.md:
+    evd-ottoman-carpets-001:
+    - 题名/中文名
+    - basic_fact
+    evd-ottoman-carpets-002:
+    - 创作过程/批量
+    - basic_fact
+    evd-ottoman-carpets-003:
+    - 创作过程/图案
+    - basic_fact
+    evd-ottoman-carpets-004:
+    - 创作过程/技术
+    - basic_fact
+    evd-ottoman-carpets-005:
+    - 创作过程/分工
+    - basic_fact
+    evd-ottoman-carpets-006:
+    - 创作过程/分工
+    - source_claim
+  events/ottoman-exhibitions.md:
+    evd-ottoman-exhibitions-001:
+    - 题名/中文名
+    - basic_fact
+    evd-ottoman-exhibitions-002:
+    - 创作过程/巴黎展
+    - basic_fact
+    evd-ottoman-exhibitions-003:
+    - 创作过程/戈蒂埃
+    - basic_fact
+    evd-ottoman-exhibitions-004:
+    - 基本信息/1863伊斯坦布尔
+    - basic_fact
+    evd-ottoman-exhibitions-005:
+    - 基本信息/1893
+    - basic_fact
+    evd-ottoman-exhibitions-006:
+    - 创作过程/东方主义
+    - source_claim
+  publications/description-de-legypte.md:
+    evd-description-de-legypte-001:
+    - 题名/中文名
+    - basic_fact
+    evd-description-de-legypte-002:
+    - 基本信息/出版
+    - basic_fact
+    evd-description-de-legypte-003:
+    - 创作过程/规模
+    - basic_fact
+    evd-description-de-legypte-004:
+    - 基本信息/插图
+    - basic_fact
+    evd-description-de-legypte-005:
+    - 创作过程/刊物
+    - basic_fact
+  institutions/bulak-press.md:
+    evd-bulak-press-001:
+    - 题名/中文名
+    - basic_fact
+    evd-bulak-press-002:
+    - 创作过程/学习
+    - basic_fact
+    evd-bulak-press-003:
+    - 基本信息/出版
+    - basic_fact
+    evd-bulak-press-004:
+    - 创作过程/报纸
+    - basic_fact
+    evd-bulak-press-005:
+    - 创作过程/杂志
+    - basic_fact
+    evd-bulak-press-006:
+    - 创作过程/流亡
+    - basic_fact
+  terms/turkish-calligraphy.md:
+    evd-turkish-calligraphy-001:
+    - 题名/中文名
+    - basic_fact
+    evd-turkish-calligraphy-002:
+    - 基本信息/载体
+    - basic_fact
+    evd-turkish-calligraphy-003:
+    - 创作过程/公共建筑
+    - basic_fact
+    evd-turkish-calligraphy-004:
+    - 基本信息/大师
+    - basic_fact
+    evd-turkish-calligraphy-005:
+    - 创作过程/画报
+    - basic_fact
+    evd-turkish-calligraphy-006:
+    - 创作过程/广告
+    - basic_fact
+  events/qajar-persia-modernisation.md:
+    evd-qajar-persia-modernisation-001:
+    - 题名/中文名
+    - basic_fact
+    evd-qajar-persia-modernisation-002:
+    - 基本信息/王朝
+    - source_claim
+    evd-qajar-persia-modernisation-003:
+    - 创作过程/学校
+    - basic_fact
+    evd-qajar-persia-modernisation-004:
+    - 创作过程/教学
+    - basic_fact
+    evd-qajar-persia-modernisation-005:
+    - 创作过程/改革
+    - basic_fact

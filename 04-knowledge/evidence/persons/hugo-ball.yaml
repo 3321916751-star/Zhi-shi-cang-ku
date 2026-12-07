@@ -1,0 +1,39 @@
+# 证据表 · hugo-ball
+# 生成：scripts/build_evidence.py（evidence_id / source_id / source_span / original_quote 不要手改）
+# 手填：field =「<字段组>/<项目>」，claim_scope = 五级之一
+# 空 field 或空 claim_scope 视为未登记，check_evidence.py 报 E。
+schema_version: 1
+kind: evidence-table
+ku_id: persons/hugo-ball.md
+ku_type: person
+doc_id: ch18-avant-garde
+independence_group: book_ch18-avant-garde
+evidence:
+- evidence_id: evd-hugo-ball-001
+  field: 基本信息/身份
+  source_id: ch18-avant-garde
+  source_span: L561
+  original_quote: 其中有两个德国人，雨果·鲍 尔(Hugo Ball, 1886—1927年)和他的搭档艾美·亨宁（Emmy Hennings, 1885—1948年），亨宁在1916年创立了伏尔泰酒馆（Cabaret Voltaire）。
+  claim_scope: basic_fact
+  accessed_date: null
+- evidence_id: evd-hugo-ball-002
+  field: 创作过程/创作
+  source_id: ch18-avant-garde
+  source_span: L561
+  original_quote: 鲍尔创作了语音诗（phonetic poem），由无意义音节组成，他有时在一个烦琐的圆柱形纸板服装上朗诵。
+  claim_scope: basic_fact
+  accessed_date: null
+- evidence_id: evd-hugo-ball-003
+  field: 创作过程/活动
+  source_id: ch18-avant-garde
+  source_span: L561
+  original_quote: 他将歌舞表演的活动描述为对现行的社会秩序的抵制。
+  claim_scope: basic_fact
+  accessed_date: null
+- evidence_id: evd-hugo-ball-004
+  field: 创作过程/活动
+  source_id: ch18-avant-garde
+  source_span: L625
+  original_quote: 鲍尔在达达主义运动中不再活跃，而扎拉搬到巴黎后，几年来，他一直活跃在一个艺术小圈子里，他们的小杂志和戏剧晚会保持了前卫的存在，这很快成为新生的超现实主义运动的基础。
+  claim_scope: basic_fact
+  accessed_date: null

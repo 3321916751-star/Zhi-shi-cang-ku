@@ -1,0 +1,39 @@
+# 证据表 · walter-chrysler-rise
+# 生成：scripts/build_evidence.py（evidence_id / source_id / source_span / original_quote 不要手改）
+# 手填：field =「<字段组>/<项目>」，claim_scope = 五级之一
+# 空 field 或空 claim_scope 视为未登记，check_evidence.py 报 E。
+schema_version: 1
+kind: evidence-table
+ku_id: persons/walter-chrysler-rise.md
+ku_type: person
+doc_id: ch28-united-states
+independence_group: book_ch28-united-states
+evidence:
+- evidence_id: evd-walter-chrysler-rise-001
+  field: 创作过程/创办
+  source_id: ch28-united-states
+  source_span: L530
+  original_quote: 面向大众市场的汽车制造商排名第三的是沃尔特·克莱斯勒（Walter Chrysler, 1875—1950）1925年创办的克莱斯勒公司。
+  claim_scope: basic_fact
+  accessed_date: null
+- evidence_id: evd-walter-chrysler-rise-002
+  field: 创作过程/出身
+  source_id: ch28-united-states
+  source_span: L530
+  original_quote: 克莱斯勒最初是一位铁路行业的机械工程师，1911年加入别克汽车公司转向汽车生产。
+  claim_scope: basic_fact
+  accessed_date: null
+- evidence_id: evd-walter-chrysler-rise-003
+  field: 创作过程/生产
+  source_id: ch28-united-states
+  source_span: L530
+  original_quote: 在那里他解决了许多生产问题，最终使别克汽车的产量从一天40辆上升到500辆。
+  claim_scope: basic_fact
+  accessed_date: null
+- evidence_id: evd-walter-chrysler-rise-004
+  field: 创作过程/晋升
+  source_id: ch28-united-states
+  source_span: L530
+  original_quote: 他担任了别克总裁，也被提名为别克公司的母公司通用汽车公司负责生产的副总裁。
+  claim_scope: basic_fact
+  accessed_date: null

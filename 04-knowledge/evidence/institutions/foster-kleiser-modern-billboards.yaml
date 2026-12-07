@@ -1,0 +1,39 @@
+# 证据表 · foster-kleiser-modern-billboards
+# 生成：scripts/build_evidence.py（evidence_id / source_id / source_span / original_quote 不要手改）
+# 手填：field =「<字段组>/<项目>」，claim_scope = 五级之一
+# 空 field 或空 claim_scope 视为未登记，check_evidence.py 报 E。
+schema_version: 1
+kind: evidence-table
+ku_id: institutions/foster-kleiser-modern-billboards.md
+ku_type: institution
+doc_id: ch28-united-states
+independence_group: book_ch28-united-states
+evidence:
+- evidence_id: evd-foster-kleiser-modern-billboards-001
+  field: 创作过程/先驱
+  source_id: ch28-united-states
+  source_span: L858
+  original_quote: 在户外广告业中，西海岸被认为最先将现代艺术用于户外广告，这里的福斯特和克莱泽公司（Foster and Kleiser），美国这个地区最大的广告公司，引领了这个方向。
+  claim_scope: basic_fact
+  accessed_date: null
+- evidence_id: evd-foster-kleiser-modern-billboards-002
+  field: 创作过程/美术部
+  source_id: ch28-united-states
+  source_span: L858
+  original_quote: 这家公司1917年组建了自己的美术部门，为客户和广告公司提供全套服务。
+  claim_scope: basic_fact
+  accessed_date: null
+- evidence_id: evd-foster-kleiser-modern-billboards-003
+  field: 创作过程/谢巴德
+  source_id: ch28-united-states
+  source_span: L858
+  original_quote: 谢巴德1917年开始为福斯特和克莱泽公司工作，他有商业美术方面的背景，1923年开始担任公司的美术总监，1929年离开。
+  claim_scope: basic_fact
+  accessed_date: null
+- evidence_id: evd-foster-kleiser-modern-billboards-004
+  field: 创作过程/谢巴德
+  source_id: ch28-united-states
+  source_span: L858
+  original_quote: 他来到芝加哥加入了制造口香糖的箭牌公司，1932年他担任了这家公司的美术总监。
+  claim_scope: basic_fact
+  accessed_date: null

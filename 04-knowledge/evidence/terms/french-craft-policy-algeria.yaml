@@ -1,0 +1,25 @@
+# 证据表 · french-craft-policy-algeria
+# 生成：scripts/build_evidence.py（evidence_id / source_id / source_span / original_quote 不要手改）
+# 手填：field =「<字段组>/<项目>」，claim_scope = 五级之一
+# 空 field 或空 claim_scope 视为未登记，check_evidence.py 报 E。
+schema_version: 1
+kind: evidence-table
+ku_id: terms/french-craft-policy-algeria.md
+ku_type: term
+doc_id: ch33-africa
+independence_group: book_ch33-africa
+evidence:
+- evidence_id: evd-french-craft-policy-algeria-001
+  field: 创作过程/对比
+  source_id: ch33-africa
+  source_span: L159
+  original_quote: 英国没有给予东非和西非殖民地手工业发展以较高的优先权，但是法国殖民地管理者重视手工业生产，尽管他们致力于从当地自主的行会系统中进行争夺，进而将其整合到明确由法国利益指导的经营和生产项目中。
+  claim_scope: basic_fact
+  accessed_date: null
+- evidence_id: evd-french-craft-policy-algeria-002
+  field: 创作过程/地位
+  source_id: ch33-africa
+  source_span: L161
+  original_quote: 正如罗杰·本杰明（Roger Benjamin）和哈米德·伊尔布（Hamid Irbouh）所表明的，在阿尔及利亚和摩洛哥，早期手工业政策在殖民统治的整体政策中占有显著地位。
+  claim_scope: basic_fact
+  accessed_date: null

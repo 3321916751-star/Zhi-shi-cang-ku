@@ -1,0 +1,46 @@
+# 证据表 · ubaid-culture
+# 生成：scripts/build_evidence.py（evidence_id / source_id / source_span / original_quote 不要手改）
+# 手填：field =「<字段组>/<项目>」，claim_scope = 五级之一
+# 空 field 或空 claim_scope 视为未登记，check_evidence.py 报 E。
+schema_version: 1
+kind: evidence-table
+ku_id: terms/ubaid-culture.md
+ku_type: term
+doc_id: ch02-early-civilizations
+independence_group: book_ch02-early-civilizations
+evidence:
+- evidence_id: evd-ubaid-culture-001
+  field: 名称/中文名
+  source_id: ch02-early-civilizations
+  source_span: L15
+  original_quote: 奥贝德人建立了一个聚居社会。他们发展了全年性的稳定农业，创设了包括纺织业、皮革业、金属制品业和陶器业等诸多行业，建立起一个广泛的贸易网络。
+  claim_scope: basic_fact
+  accessed_date: null
+- evidence_id: evd-ubaid-culture-002
+  field: 基本信息/资源条件
+  source_id: ch02-early-civilizations
+  source_span: L15
+  original_quote: 黏土资源在美索不达米亚非常丰富，而石头、木材、金属则较为稀缺。
+  claim_scope: basic_fact
+  accessed_date: null
+- evidence_id: evd-ubaid-culture-003
+  field: 历史用法/制陶成就
+  source_id: ch02-early-civilizations
+  source_span: L15
+  original_quote: 在奥贝德时期，工匠们创造了彩陶，包括广泛分布在整个地区深度各异的碗(图2.01)。
+  claim_scope: basic_fact
+  accessed_date: null
+- evidence_id: evd-ubaid-culture-004
+  field: 历史用法/工序分工
+  source_id: ch02-early-civilizations
+  source_span: L25
+  original_quote: 精于不同工序的工匠合作完成一项工作。
+  claim_scope: basic_fact
+  accessed_date: null
+- evidence_id: evd-ubaid-culture-005
+  field: 历史用法/分工的意义
+  source_id: ch02-early-civilizations
+  source_span: L25
+  original_quote: 后来在希腊出现了类似的情况，美索不达米亚的陶器生产可能是这种劳动分工的先例。
+  claim_scope: basic_fact
+  accessed_date: null

@@ -1,0 +1,60 @@
+# 证据表 · livraria-do-globo
+# 生成：scripts/build_evidence.py（evidence_id / source_id / source_span / original_quote 不要手改）
+# 手填：field =「<字段组>/<项目>」，claim_scope = 五级之一
+# 空 field 或空 claim_scope 视为未登记，check_evidence.py 报 E。
+schema_version: 1
+kind: evidence-table
+ku_id: institutions/livraria-do-globo.md
+ku_type: institution
+doc_id: ch29-latin-america-caribbean
+independence_group: book_ch29-latin-america-caribbean
+evidence:
+- evidence_id: evd-livraria-do-globo-001
+  field: 创作过程/突出
+  source_id: ch29-latin-america-caribbean
+  source_span: L571
+  original_quote: 其中特别突出的出版社是环球书店（Livraria do Globo），它位 于南里奥格兰德州省（Rio Grande do Sul）的阿雷格里港（Porto Alegre），一座许多德国移民定居的城市里。
+  claim_scope: basic_fact
+  accessed_date: null
+- evidence_id: evd-livraria-do-globo-002
+  field: 创作过程/活跃
+  source_id: ch29-latin-america-caribbean
+  source_span: L571
+  original_quote: 虽然早在1883年该社便成立了，但直到20世纪20年代末，环球书店才在书籍出版领域活跃起来。
+  claim_scope: basic_fact
+  accessed_date: null
+- evidence_id: evd-livraria-do-globo-003
+  field: 创作过程/期刊
+  source_id: ch29-latin-america-caribbean
+  source_span: L571
+  original_quote: 1929年，这个公司开始发行一本名为《环球评论》（Revista do Globo）的期刊，这份刊物以高品质的平面设计著称。
+  claim_scope: basic_fact
+  accessed_date: null
+- evidence_id: evd-livraria-do-globo-004
+  field: 创作过程/封面
+  source_id: ch29-latin-america-caribbean
+  source_span: L571
+  original_quote: 以从装饰艺术到写实主义的各种不同风格出现的大量封面设计，都是由索特罗·科姆（Sotero Cosme, 1905—1978），一位颇具天份的艺术家、版画家、卡通画家创作的。
+  claim_scope: basic_fact
+  accessed_date: null
+- evidence_id: evd-livraria-do-globo-005
+  field: 创作过程/译作
+  source_id: ch29-latin-america-caribbean
+  source_span: L573
+  original_quote: 蒙泰罗·洛巴托与何塞·奥林匹亚都强调巴西本土作家的作品，环球书店则以其译作出版而著称，尤其是英美作家的作品，以及部分德国、法国、俄罗斯作者的著作的翻译。
+  claim_scope: basic_fact
+  accessed_date: null
+- evidence_id: evd-livraria-do-globo-006
+  field: 创作过程/作家
+  source_id: ch29-latin-america-caribbean
+  source_span: L573
+  original_quote: 其中具有代表性的巴西作家是小说家埃里克·维瑞斯莫（Érico Veríssimo），他同时也主管环球书店的英语到葡萄牙语的翻译。
+  claim_scope: basic_fact
+  accessed_date: null
+- evidence_id: evd-livraria-do-globo-007
+  field: 创作过程/政府
+  source_id: ch29-latin-america-caribbean
+  source_span: L573
+  original_quote: 环球书店还与同样来自南里奥格兰德州省的热图利奥·瓦加斯发展了一种特殊的关系，并为政府的教育项目出版了不少道德说教材料。
+  claim_scope: basic_fact
+  accessed_date: null

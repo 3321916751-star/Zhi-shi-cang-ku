@@ -1,0 +1,25 @@
+# 证据表 · medellin-academy-designers
+# 生成：scripts/build_evidence.py（evidence_id / source_id / source_span / original_quote 不要手改）
+# 手填：field =「<字段组>/<项目>」，claim_scope = 五级之一
+# 空 field 或空 claim_scope 视为未登记，check_evidence.py 报 E。
+schema_version: 1
+kind: evidence-table
+ku_id: terms/medellin-academy-designers.md
+ku_type: term
+doc_id: ch30-latin-america-south
+independence_group: book_ch30-latin-america-south
+evidence:
+- evidence_id: evd-medellin-academy-designers-001
+  field: 创作过程/训练
+  source_id: ch30-latin-america-south
+  source_span: L360
+  original_quote: 大部分哥伦比亚早期平面设计师、广告艺术家、漫画家和插画家都是按照画家的模式接受 训练。
+  claim_scope: basic_fact
+  accessed_date: null
+- evidence_id: evd-medellin-academy-designers-002
+  field: 创作过程/学院
+  source_id: ch30-latin-america-south
+  source_span: L360
+  original_quote: 其中一部分人曾在创办于1910年的麦德林美术学院学习，包括里卡多·伦多（Ricardo Rendón, 1894—1931）、佩佩·墨西亚（Pepe Mexía, 1895—1978）、何塞·波萨达·埃切维里（José Posada Echeverri, 1906—1952）和埃拉迪奥·维莱兹（Eladio Vélez, 1897—1967）等。
+  claim_scope: basic_fact
+  accessed_date: null

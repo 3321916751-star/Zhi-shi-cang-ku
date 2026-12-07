@@ -1,0 +1,53 @@
+# 证据表 · klaxon-journal
+# 生成：scripts/build_evidence.py（evidence_id / source_id / source_span / original_quote 不要手改）
+# 手填：field =「<字段组>/<项目>」，claim_scope = 五级之一
+# 空 field 或空 claim_scope 视为未登记，check_evidence.py 报 E。
+schema_version: 1
+kind: evidence-table
+ku_id: publications/klaxon-journal.md
+ku_type: publication
+doc_id: ch29-latin-america-caribbean
+independence_group: book_ch29-latin-america-caribbean
+evidence:
+- evidence_id: evd-klaxon-journal-001
+  field: 创作过程/创办
+  source_id: ch29-latin-america-caribbean
+  source_span: L536
+  original_quote: 紧随艺术周，包括马里奥·德·安德拉德在内的一些展览组织者创办了一本文化评论期刊，并命名为《号角》（Klaxon），标志着他们期望大张旗鼓宣传这种新兴文化的出现。
+  claim_scope: basic_fact
+  accessed_date: null
+- evidence_id: evd-klaxon-journal-002
+  field: 创作过程/语言
+  source_id: ch29-latin-america-caribbean
+  source_span: L536
+  original_quote: 这本评论期刊，持续了仅9期，完全引入了苏联先锋派的视觉语言。
+  claim_scope: basic_fact
+  accessed_date: null
+- evidence_id: evd-klaxon-journal-003
+  field: 创作过程/内容
+  source_id: ch29-latin-america-caribbean
+  source_span: L538
+  original_quote: 《号角》用多种语言出版了大量文章和诗集，并刊载了不少引发巴西读者关注的欧洲先锋派的文章。
+  claim_scope: basic_fact
+  accessed_date: null
+- evidence_id: evd-klaxon-journal-004
+  field: 创作过程/立场
+  source_id: ch29-latin-america-caribbean
+  source_span: L538
+  original_quote: 然而，包括核心人物马里奥·德·安德拉德在内的编辑们，都坚持将自己与任何特定的先锋运动撇开关系。
+  claim_scope: basic_fact
+  accessed_date: null
+- evidence_id: evd-klaxon-journal-005
+  field: 创作过程/广告
+  source_id: ch29-latin-america-caribbean
+  source_span: L538
+  original_quote: ”该评论期刊的广告也十分有创意，甚至包括了对某家工厂的广告戏仿，这家公司生产十四行诗、情歌、叙事歌和quadrinhas——一种四节形式的诗歌。
+  claim_scope: basic_fact
+  accessed_date: null
+- evidence_id: evd-klaxon-journal-006
+  field: 创作过程/风格
+  source_id: ch29-latin-america-caribbean
+  source_span: L538
+  original_quote: 因此，这个由构成主义者语汇设计而成的封面与达达主义的精神融合在一起，同样在某些混杂了各种风格的折衷主义页面里得到了体现。
+  claim_scope: basic_fact
+  accessed_date: null

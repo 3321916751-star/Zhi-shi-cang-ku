@@ -1,0 +1,32 @@
+# 证据表 · belgium-1935-expo
+# 生成：scripts/build_evidence.py（evidence_id / source_id / source_span / original_quote 不要手改）
+# 手填：field =「<字段组>/<项目>」，claim_scope = 五级之一
+# 空 field 或空 claim_scope 视为未登记，check_evidence.py 报 E。
+schema_version: 1
+kind: evidence-table
+ku_id: events/belgium-1935-expo.md
+ku_type: event
+doc_id: ch24-western-southern-europe
+independence_group: book_ch24-western-southern-europe
+evidence:
+- evidence_id: evd-belgium-1935-expo-001
+  field: 基本信息/时间
+  source_id: ch24-western-southern-europe
+  source_span: L397
+  original_quote: 这次展览由一个保守派的委员会组织，出于政治原因将凡·德·威尔德排除在外，强调了比利时的传统，而不是其未来。
+  claim_scope: basic_fact
+  accessed_date: null
+- evidence_id: evd-belgium-1935-expo-002
+  field: 创作过程/组织
+  source_id: ch24-western-southern-europe
+  source_span: L397
+  original_quote: 装饰艺术馆的特色在于时尚的奢华物品而非批量生产的物品。
+  claim_scope: basic_fact
+  accessed_date: null
+- evidence_id: evd-belgium-1935-expo-003
+  field: 创作过程/内容
+  source_id: ch24-western-southern-europe
+  source_span: L397
+  original_quote: 比利时对这次展览的主要贡献是“古老的布鲁塞尔”，一个于 1750 年全面重建的布鲁塞尔。
+  claim_scope: basic_fact
+  accessed_date: null

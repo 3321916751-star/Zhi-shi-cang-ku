@@ -1,0 +1,32 @@
+# 证据表 · hungarians-at-bauhaus
+# 生成：scripts/build_evidence.py（evidence_id / source_id / source_span / original_quote 不要手改）
+# 手填：field =「<字段组>/<项目>」，claim_scope = 五级之一
+# 空 field 或空 claim_scope 视为未登记，check_evidence.py 报 E。
+schema_version: 1
+kind: evidence-table
+ku_id: terms/hungarians-at-bauhaus.md
+ku_type: term
+doc_id: ch25-central-eastern-europe
+independence_group: book_ch25-central-eastern-europe
+evidence:
+- evidence_id: evd-hungarians-at-bauhaus-001
+  field: 基本信息/性质
+  source_id: ch25-central-eastern-europe
+  source_span: L620
+  original_quote: 在贝拉·库恩短暂的共产主义共和国解体之后，大量的艺术家和知识分子离开了匈牙利。
+  claim_scope: basic_fact
+  accessed_date: null
+- evidence_id: evd-hungarians-at-bauhaus-002
+  field: 创作过程/莫霍利
+  source_id: ch25-central-eastern-europe
+  source_span: L620
+  original_quote: 拉兹洛·莫霍利-纳吉加入了柏林的前卫团体（avant-garde milieu），并且在几年后被邀请到魏玛成为包豪斯教职的一员。
+  claim_scope: basic_fact
+  accessed_date: null
+- evidence_id: evd-hungarians-at-bauhaus-003
+  field: 创作过程/库里集团
+  source_id: ch25-central-eastern-europe
+  source_span: L620
+  original_quote: 一些人组成了一个联盟，他们称为库里集团，游说莫霍利·纳吉当约翰·伊顿离开后任教师。
+  claim_scope: basic_fact
+  accessed_date: null

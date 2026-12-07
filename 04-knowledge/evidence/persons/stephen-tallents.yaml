@@ -1,0 +1,32 @@
+# 证据表 · stephen-tallents
+# 生成：scripts/build_evidence.py（evidence_id / source_id / source_span / original_quote 不要手改）
+# 手填：field =「<字段组>/<项目>」，claim_scope = 五级之一
+# 空 field 或空 claim_scope 视为未登记，check_evidence.py 报 E。
+schema_version: 1
+kind: evidence-table
+ku_id: persons/stephen-tallents.md
+ku_type: person
+doc_id: ch23-britain
+independence_group: book_ch23-britain
+evidence:
+- evidence_id: evd-stephen-tallents-001
+  field: 基本信息/身份
+  source_id: ch23-britain
+  source_span: L6
+  original_quote: 所有的媒介活动由营销管理局的局长史蒂芬·塔伦茨（Stephen Tallents, 1884—1958）来领导，史蒂芬·塔伦茨在很大程度上被看成英国公共关系的创始人。
+  claim_scope: basic_fact
+  accessed_date: null
+- evidence_id: evd-stephen-tallents-002
+  field: 创作过程/影视部
+  source_id: ch23-britain
+  source_span: L6
+  original_quote: 除了监管大量的广告活动，广告活动最后结果统计有多于600幅海报，塔伦茨还成立了行销管理局的影视部，影视部由约翰·格里尔逊（John Grierson）负责，而约翰·格里尔逊曾发明过记录电影的某种新形式。
+  claim_scope: basic_fact
+  accessed_date: null
+- evidence_id: evd-stephen-tallents-003
+  field: 创作过程/后续任职
+  source_id: ch23-britain
+  source_span: L426
+  original_quote: 1933年，史蒂芬·塔伦茨在邮政总局担任公关经理，而1933年帝国营销管理局（Empire Marketing Board）停止了运营。
+  claim_scope: basic_fact
+  accessed_date: null

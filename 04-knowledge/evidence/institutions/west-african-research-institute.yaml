@@ -1,0 +1,32 @@
+# 证据表 · west-african-research-institute
+# 生成：scripts/build_evidence.py（evidence_id / source_id / source_span / original_quote 不要手改）
+# 手填：field =「<字段组>/<项目>」，claim_scope = 五级之一
+# 空 field 或空 claim_scope 视为未登记，check_evidence.py 报 E。
+schema_version: 1
+kind: evidence-table
+ku_id: institutions/west-african-research-institute.md
+ku_type: institution
+doc_id: ch33-africa
+independence_group: book_ch33-africa
+evidence:
+- evidence_id: evd-west-african-research-institute-001
+  field: 创作过程/兴趣
+  source_id: ch33-africa
+  source_span: L115
+  original_quote: 迈耶罗维茨（Meyerowitz）同时对发展基于手工艺技能的企业感兴趣。
+  claim_scope: basic_fact
+  accessed_date: null
+- evidence_id: evd-west-african-research-institute-002
+  field: 创作过程/计划
+  source_id: ch33-africa
+  source_span: L115
+  original_quote: 任职后不久，他就开始计划筹办西非的艺术、工业与社会科学的研究所，这个机构将传统手工业与现代技术相结合来孵化小规模企业。
+  claim_scope: basic_fact
+  accessed_date: null
+- evidence_id: evd-west-african-research-institute-003
+  field: 创作过程/内容
+  source_id: ch33-africa
+  source_span: L115
+  original_quote: 研究所的具体研究内容有印刷、木工、金工、玻璃手工与森林产品的使用。
+  claim_scope: basic_fact
+  accessed_date: null

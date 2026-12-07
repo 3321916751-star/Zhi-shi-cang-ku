@@ -1,0 +1,18 @@
+# 证据表 · ilya-repin
+# 生成：scripts/build_evidence.py（evidence_id / source_id / source_span / original_quote 不要手改）
+# 手填：field =「<字段组>/<项目>」，claim_scope = 五级之一
+# 空 field 或空 claim_scope 视为未登记，check_evidence.py 报 E。
+schema_version: 1
+kind: evidence-table
+ku_id: persons/ilya-repin.md
+ku_type: person
+doc_id: ch20-soviet-union
+independence_group: book_ch20-soviet-union
+evidence:
+- evidence_id: evd-ilya-repin-001
+  field: 创作过程/身份
+  source_id: ch20-soviet-union
+  source_span: L12
+  original_quote: 很多漫画家为了俄国期刊发展到艺术学院接受训练，师从已有成就的画家，如圣彼得堡的伊利娅·列平（Ilya Repin, 1844—1930）和莫斯科的瓦伦汀·谢罗夫（Valentin Serov, 1865—1911）。
+  claim_scope: basic_fact
+  accessed_date: null

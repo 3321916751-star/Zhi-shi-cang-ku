@@ -1,0 +1,32 @@
+# 证据表 · ruby-lind
+# 生成：scripts/build_evidence.py（evidence_id / source_id / source_span / original_quote 不要手改）
+# 手填：field =「<字段组>/<项目>」，claim_scope = 五级之一
+# 空 field 或空 claim_scope 视为未登记，check_evidence.py 报 E。
+schema_version: 1
+kind: evidence-table
+ku_id: persons/ruby-lind.md
+ku_type: person
+doc_id: ch31-commonwealth
+independence_group: book_ch31-commonwealth
+evidence:
+- evidence_id: evd-ruby-lind-001
+  field: 创作过程/家庭
+  source_id: ch31-commonwealth
+  source_span: L507
+  original_quote: 林赛出生于一个艺术家庭，其兄长是莱昂内尔（Lionel, 1874—1961），其妹是笔名为鲁比·林德（Ruby Lind）的鲁比·妮·林赛（Ruby née Lindsay, 1885—1919）。
+  claim_scope: basic_fact
+  accessed_date: null
+- evidence_id: evd-ruby-lind-002
+  field: 创作过程/海报
+  source_id: ch31-commonwealth
+  source_span: L507
+  original_quote: 同时，鲁比的海报也很出名，她运用的各种单一色彩和缥缈的女性形象都让人回忆起了19世纪末期欧洲和美国的艺术海报设计师路易斯·拉德（Louis Rhead）和威尔·布拉德利（Will Bradley）等人的作品。
+  claim_scope: basic_fact
+  accessed_date: null
+- evidence_id: evd-ruby-lind-003
+  field: 创作过程/封面
+  source_id: ch31-commonwealth
+  source_span: L511
+  original_quote: 其中漫画艺术家和插画师鲁比·温克勒（Ruby Winkler，生卒不详）是首位为《孤独之手》设计封面的女性。
+  claim_scope: basic_fact
+  accessed_date: null

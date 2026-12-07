@@ -1,0 +1,25 @@
+# 证据表 · peripheral-capitalism-amin
+# 生成：scripts/build_evidence.py（evidence_id / source_id / source_span / original_quote 不要手改）
+# 手填：field =「<字段组>/<项目>」，claim_scope = 五级之一
+# 空 field 或空 claim_scope 视为未登记，check_evidence.py 报 E。
+schema_version: 1
+kind: evidence-table
+ku_id: terms/peripheral-capitalism-amin.md
+ku_type: term
+doc_id: ch33-africa
+independence_group: book_ch33-africa
+evidence:
+- evidence_id: evd-peripheral-capitalism-amin-001
+  field: 创作过程/引入
+  source_id: ch33-africa
+  source_span: L32
+  original_quote: 经济学家萨米尔·阿明（Samir Amin）引入了“外围资本主义”（peripheral capitalism）这一术语，来描述非洲的殖民经济体系。
+  claim_scope: basic_fact
+  accessed_date: null
+- evidence_id: evd-peripheral-capitalism-amin-002
+  field: 创作过程/融入
+  source_id: ch33-africa
+  source_span: L32
+  original_quote: 他认为非洲高度融入世界资本主义市场，而内部发展程度却依然处于低级阶段，与欧洲工业革命的主要区别在于，农业仍居于主导地位，农产品构成了非洲的主要出口商品。
+  claim_scope: basic_fact
+  accessed_date: null

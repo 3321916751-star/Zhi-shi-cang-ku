@@ -1,0 +1,32 @@
+# 证据表 · rea-beall-posters
+# 生成：scripts/build_evidence.py（evidence_id / source_id / source_span / original_quote 不要手改）
+# 手填：field =「<字段组>/<项目>」，claim_scope = 五级之一
+# 空 field 或空 claim_scope 视为未登记，check_evidence.py 报 E。
+schema_version: 1
+kind: evidence-table
+ku_id: works/rea-beall-posters.md
+ku_type: work
+doc_id: ch28-united-states
+independence_group: book_ch28-united-states
+evidence:
+- evidence_id: evd-rea-beall-posters-001
+  field: 基本信息/委托方
+  source_id: ch28-united-states
+  source_span: L1094
+  original_quote: 1937年，那时候还没有电，“农村电气化管理局”（REA）委托莱斯特·比尔设计一套招贴在农村地区宣传REA。
+  claim_scope: basic_fact
+  accessed_date: null
+- evidence_id: evd-rea-beall-posters-002
+  field: 创作过程/形象
+  source_id: ch28-united-states
+  source_span: L1094
+  original_quote: 比尔创作了一些简单的形象描述电力的优点，灯泡、水龙头、洗衣机，中间写着“radio”（收音机）（彩图48）。
+  claim_scope: basic_fact
+  accessed_date: null
+- evidence_id: evd-rea-beall-posters-003
+  field: 创作过程/照片
+  source_id: ch28-united-states
+  source_span: L1094
+  original_quote: 他还用照片设计了两种主要针对农村居民的其他系列的招贴，表达对这个项目的满意程度和项目的益处。
+  claim_scope: basic_fact
+  accessed_date: null

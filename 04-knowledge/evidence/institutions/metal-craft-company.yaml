@@ -1,0 +1,25 @@
+# 证据表 · metal-craft-company
+# 生成：scripts/build_evidence.py（evidence_id / source_id / source_span / original_quote 不要手改）
+# 手填：field =「<字段组>/<项目>」，claim_scope = 五级之一
+# 空 field 或空 claim_scope 视为未登记，check_evidence.py 报 E。
+schema_version: 1
+kind: evidence-table
+ku_id: institutions/metal-craft-company.md
+ku_type: institution
+doc_id: ch31-commonwealth
+independence_group: book_ch31-commonwealth
+evidence:
+- evidence_id: evd-metal-craft-company-001
+  field: 创作过程/产品
+  source_id: ch31-commonwealth
+  source_span: L25
+  original_quote: 多伦多的金属工艺公司（The Metal Craft Company）是一家为诊所、医院和医生办公室制造金属家具的公司，生产一系列由钢板或钢管制成的桌子、椅子和橱柜。
+  claim_scope: basic_fact
+  accessed_date: null
+- evidence_id: evd-metal-craft-company-002
+  field: 创作过程/遗存
+  source_id: ch31-commonwealth
+  source_span: L25
+  original_quote: 如今我们还可以在午餐柜台和咖啡馆里找到这样的镀铬钢凳，位于多伦多辛普森百货公司（Simpson's Department Store）地下室的那张金属凳子便是一例。
+  claim_scope: basic_fact
+  accessed_date: null

@@ -1,0 +1,39 @@
+# 证据表 · bata-advertising
+# 生成：scripts/build_evidence.py（evidence_id / source_id / source_span / original_quote 不要手改）
+# 手填：field =「<字段组>/<项目>」，claim_scope = 五级之一
+# 空 field 或空 claim_scope 视为未登记，check_evidence.py 报 E。
+schema_version: 1
+kind: evidence-table
+ku_id: institutions/bata-advertising.md
+ku_type: institution
+doc_id: ch25-central-eastern-europe
+independence_group: book_ch25-central-eastern-europe
+evidence:
+- evidence_id: evd-bata-advertising-001
+  field: 基本信息/性质
+  source_id: ch25-central-eastern-europe
+  source_span: L127
+  original_quote: 在公共关系方面，巴塔自身拥有超过60人的宣传部门，为其全国销售网络进行广告宣传。
+  claim_scope: basic_fact
+  accessed_date: null
+- evidence_id: evd-bata-advertising-002
+  field: 创作过程/海报
+  source_id: ch25-central-eastern-europe
+  source_span: L127
+  original_quote: 20世纪20年代，公司以平版印刷海报为特色，其中包括艺术家弗兰那·斯马特克（Frána Smatek, 1899—1978）那些表现穿戴或展示巴塔鞋的诱人女性形象的作品。
+  claim_scope: basic_fact
+  accessed_date: null
+- evidence_id: evd-bata-advertising-003
+  field: 创作过程/摄影
+  source_id: ch25-central-eastern-europe
+  source_span: L127
+  original_quote: 托马斯于1932年由于飞机失事而去世，他同父异母/同母异父的兄弟杨·巴塔（Jan Bata）接管了公司，之后公司于1933年聘请了专业的广告摄影师帕威尔·海德里奇卡（Pavel Hrdlička, 1911—1994）。
+  claim_scope: basic_fact
+  accessed_date: null
+- evidence_id: evd-bata-advertising-004
+  field: 创作过程/电影
+  source_id: ch25-central-eastern-europe
+  source_span: L127
+  original_quote: 1935年，公司成立了巴塔电影工作室以制作广告片，并引进了数名年轻制片人，包括埃尔默·哈桑（Elmer Has, 1910—1993）、弗兰迪赛克·派拉特（František Pilát, 1910—1987）和因实验摄影而闻名的亚历山德·哈肯史密德（Alexander Hackenschmied, 1907—2004）。
+  claim_scope: basic_fact
+  accessed_date: null

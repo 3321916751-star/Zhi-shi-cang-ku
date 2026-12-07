@@ -1,0 +1,46 @@
+# 证据表 · phoenician-alphabet
+# 生成：scripts/build_evidence.py（evidence_id / source_id / source_span / original_quote 不要手改）
+# 手填：field =「<字段组>/<项目>」，claim_scope = 五级之一
+# 空 field 或空 claim_scope 视为未登记，check_evidence.py 报 E。
+schema_version: 1
+kind: evidence-table
+ku_id: terms/phoenician-alphabet.md
+ku_type: term
+doc_id: ch02-early-civilizations
+independence_group: book_ch02-early-civilizations
+evidence:
+- evidence_id: evd-phoenician-alphabet-001
+  field: 基本信息/基础
+  source_id: ch02-early-civilizations
+  source_span: L124
+  original_quote: 除了船的创造，腓尼基人还在叙利亚北闪米特（North Semitic）字母的基础上发明了一种被认为是首个字母文字系统的音标字母系统。
+  claim_scope: source_claim
+  accessed_date: null
+- evidence_id: evd-phoenician-alphabet-002
+  field: 基本信息/现存最早实例
+  source_id: ch02-early-civilizations
+  source_span: L124
+  original_quote: 现存最早的腓尼基字母雕刻在比布鲁斯（Byblos）国王阿希雷姆（Ahiram）的石棺上，它可以追溯到公元前11世纪（图2.06）。
+  claim_scope: basic_fact
+  accessed_date: null
+- evidence_id: evd-phoenician-alphabet-003
+  field: 历史用法/传播
+  source_id: ch02-early-civilizations
+  source_span: L124
+  original_quote: 由于腓尼基商人将腓尼基字母传播至整个地中海地区，这成为该时期应用最广泛的文字系统。
+  claim_scope: source_claim
+  accessed_date: null
+- evidence_id: evd-phoenician-alphabet-004
+  field: 历史用法/后世演变
+  source_id: ch02-early-civilizations
+  source_span: L124
+  original_quote: 腓尼基字母是相当多形式不同的字母文字系统直接或间接的源头，它直接促进了希腊和罗马字母的形成，形式变化后 形成了阿拉伯和希伯来字母以及可能的印度婆罗米（Brahmi）字母，而人们对于后者还存在相当大的争议。
+  claim_scope: source_claim
+  accessed_date: null
+- evidence_id: evd-phoenician-alphabet-005
+  field: 来源实例/年代口径
+  source_id: ch02-early-civilizations
+  source_span: L119
+  original_quote: 图 2.06：比布鲁斯国王阿希雷姆石棺，石灰岩制，刻有腓尼基铭文，公元前 10 世纪。
+  claim_scope: basic_fact
+  accessed_date: null

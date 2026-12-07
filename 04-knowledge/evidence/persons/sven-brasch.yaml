@@ -1,0 +1,46 @@
+# 证据表 · sven-brasch
+# 生成：scripts/build_evidence.py（evidence_id / source_id / source_span / original_quote 不要手改）
+# 手填：field =「<字段组>/<项目>」，claim_scope = 五级之一
+# 空 field 或空 claim_scope 视为未登记，check_evidence.py 报 E。
+schema_version: 1
+kind: evidence-table
+ku_id: persons/sven-brasch.md
+ku_type: person
+doc_id: ch26-scandinavia
+independence_group: book_ch26-scandinavia
+evidence:
+- evidence_id: evd-sven-brasch-001
+  field: 基本信息/身份
+  source_id: ch26-scandinavia
+  source_span: L363
+  original_quote: 博拉西拥有敏锐的描述日常活动的能力，特别是那些丹麦中产阶级的生活。
+  claim_scope: basic_fact
+  accessed_date: null
+- evidence_id: evd-sven-brasch-002
+  field: 创作过程/题材
+  source_id: ch26-scandinavia
+  source_span: L363
+  original_quote: 他为流行杂志如Tik Tak、Pressens和Vore Damer设计封面，展示身着盛装甚至泳装的优雅男士和女士，同时这些人物也同时出现在了他为其他书或杂志设计的封面上。
+  claim_scope: basic_fact
+  accessed_date: null
+- evidence_id: evd-sven-brasch-003
+  field: 创作过程/电影海报
+  source_id: ch26-scandinavia
+  source_span: L363
+  original_quote: 博拉西因为他在平板和油布上创作的电影海报而众所周知。
+  claim_scope: basic_fact
+  accessed_date: null
+- evidence_id: evd-sven-brasch-004
+  field: 创作过程/电影海报
+  source_id: ch26-scandinavia
+  source_span: L363
+  original_quote: 在一战和30年代之间，他制作了大约500 个电影海报。
+  claim_scope: basic_fact
+  accessed_date: null
+- evidence_id: evd-sven-brasch-005
+  field: 评价与研究/定位
+  source_id: ch26-scandinavia
+  source_span: L363
+  original_quote: 这种灵活的商业艺术方法可能会放缓个人独特风格的发展，并使其作品更具国际知名度。
+  claim_scope: basic_fact
+  accessed_date: null

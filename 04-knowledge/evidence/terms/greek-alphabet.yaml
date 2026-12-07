@@ -1,0 +1,67 @@
+# 证据表 · greek-alphabet
+# 生成：scripts/build_evidence.py（evidence_id / source_id / source_span / original_quote 不要手改）
+# 手填：field =「<字段组>/<项目>」，claim_scope = 五级之一
+# 空 field 或空 claim_scope 视为未登记，check_evidence.py 报 E。
+schema_version: 1
+kind: evidence-table
+ku_id: terms/greek-alphabet.md
+ku_type: term
+doc_id: ch03-classical-byzantine
+independence_group: book_ch03-classical-byzantine
+evidence:
+- evidence_id: evd-greek-alphabet-001
+  field: 历史用法/读写水平
+  source_id: ch03-classical-byzantine
+  source_span: L79
+  original_quote: 尽管直到希腊社会后期才具备比较高的读写水平，但受教育阶层仍然存在，并在文本创作领域极其活跃。
+  claim_scope: source_claim
+  accessed_date: null
+- evidence_id: evd-greek-alphabet-002
+  field: 基本信息/系统性质
+  source_id: ch03-classical-byzantine
+  source_span: L79
+  original_quote: 以高水平的哲学论述为特点的希腊文化依赖于音标字母，它包括同代表音节或单词结合起来的音标。
+  claim_scope: source_claim
+  accessed_date: null
+- evidence_id: evd-greek-alphabet-003
+  field: 基本信息/来源
+  source_id: ch03-classical-byzantine
+  source_span: L79
+  original_quote: 大约在公元前1000年，早期希腊人采用了腓尼基字母并将它传播至周围的城邦。
+  claim_scope: basic_fact
+  accessed_date: null
+- evidence_id: evd-greek-alphabet-004
+  field: 释义/关键改造
+  source_id: ch03-classical-byzantine
+  source_span: L79
+  original_quote: 他们把一些腓尼基语辅音变成元音，并在公元前400年左右编制了字母表，这在整个希腊成为通用标准。
+  claim_scope: basic_fact
+  accessed_date: null
+- evidence_id: evd-greek-alphabet-005
+  field: 历史用法/石刻形态
+  source_id: ch03-classical-byzantine
+  source_span: L81
+  original_quote: 与陶艺画家、家具制造者及建筑师同属手工艺人阶层的希腊石刻家开发了结构对称 的字母，以此与使用粗糙记号的腓尼基人相区别（图3.04）。
+  claim_scope: source_claim
+  accessed_date: null
+- evidence_id: evd-greek-alphabet-006
+  field: 概念辨析/「率先使用拉丁字母」
+  source_id: ch03-classical-byzantine
+  source_span: L81
+  original_quote: 起初，希腊人像腓尼基人一样从右到左书写文字，但最后调换了书写顺序，并率先使用拉丁字母，与希腊或罗马起源关联的语言直至今日还被用于书写及阅读。
+  claim_scope: source_claim
+  accessed_date: null
+- evidence_id: evd-greek-alphabet-007
+  field: 历史用法/书写载体
+  source_id: ch03-classical-byzantine
+  source_span: L81
+  original_quote: 他们在莎草纸手稿上书写这些文字，这种形式成为记录希腊思想的一种主要方式，而这些字母也可见于木板、蜡板或泥板上。
+  claim_scope: basic_fact
+  accessed_date: null
+- evidence_id: evd-greek-alphabet-008
+  field: 来源实例/图版
+  source_id: ch03-classical-byzantine
+  source_span: L87
+  original_quote: 图 3.04：查士丁尼大帝门楣上雕刻的铭文，大理石，公元前 538 年。
+  claim_scope: bibliographic_fact
+  accessed_date: null

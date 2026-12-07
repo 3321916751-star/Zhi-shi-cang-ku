@@ -1,0 +1,32 @@
+# 证据表 · willow-tea-rooms
+# 生成：scripts/build_evidence.py（evidence_id / source_id / source_span / original_quote 不要手改）
+# 手填：field =「<字段组>/<项目>」，claim_scope = 五级之一
+# 空 field 或空 claim_scope 视为未登记，check_evidence.py 报 E。
+schema_version: 1
+kind: evidence-table
+ku_id: places/willow-tea-rooms.md
+ku_type: place
+doc_id: ch12-art-nouveau
+independence_group: book_ch12-art-nouveau
+evidence:
+- evidence_id: evd-willow-tea-rooms-001
+  field: 题名/中文名
+  source_id: ch12-art-nouveau
+  source_span: L324
+  original_quote: 她们中的领头人物是凯瑟琳·克兰斯顿（Catherine Cranston, 1849—1934年），在1901至1917年间，她委托麦金托什设计了四个公共茶馆。
+  claim_scope: basic_fact
+  accessed_date: null
+- evidence_id: evd-willow-tea-rooms-002
+  field: 创作过程/装饰
+  source_id: ch12-art-nouveau
+  source_span: L324
+  original_quote: 在柳茶茶馆（Willow Tea Rooms）中，其装饰元素详细表现了杨柳树和杨柳叶。
+  claim_scope: basic_fact
+  accessed_date: null
+- evidence_id: evd-willow-tea-rooms-003
+  field: 创作过程/家具
+  source_id: ch12-art-nouveau
+  source_span: L324
+  original_quote: 麦金托什的一些最有特色的家具就是为这些茶馆所设计的，这些家具为设计师提供了比家用家具市场所能接受的一些更具想象力东西的可能。
+  claim_scope: basic_fact
+  accessed_date: null

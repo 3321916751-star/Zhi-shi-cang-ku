@@ -1,0 +1,39 @@
+# 证据表 · chapman-taylor
+# 生成：scripts/build_evidence.py（evidence_id / source_id / source_span / original_quote 不要手改）
+# 手填：field =「<字段组>/<项目>」，claim_scope = 五级之一
+# 空 field 或空 claim_scope 视为未登记，check_evidence.py 报 E。
+schema_version: 1
+kind: evidence-table
+ku_id: persons/chapman-taylor.md
+ku_type: person
+doc_id: ch31-commonwealth
+independence_group: book_ch31-commonwealth
+evidence:
+- evidence_id: evd-chapman-taylor-001
+  field: 创作过程/工作坊
+  source_id: ch31-commonwealth
+  source_span: L618
+  original_quote: 新西兰著名的工艺美术设计师詹姆斯·沃尔特·查普曼-泰勒（James Walter Chapman-Taylor, 1878—1958）就开设了一个这样的工作坊，用英国乡村风格来概括其作品的特点是再合适不过了。
+  claim_scope: basic_fact
+  accessed_date: null
+- evidence_id: evd-chapman-taylor-002
+  field: 创作过程/风格
+  source_id: ch31-commonwealth
+  source_span: L618
+  original_quote: 像弗兰克·劳埃德·莱特（Frank Lloyd Wright）一样，查普曼·泰勒将他设计的家具如橱柜、书柜、衣柜和梳妆台大部分都融入到了房屋的设计中。
+  claim_scope: basic_fact
+  accessed_date: null
+- evidence_id: evd-chapman-taylor-003
+  field: 创作过程/独立
+  source_id: ch31-commonwealth
+  source_span: L618
+  original_quote: 但他也设计了一些独立的家具，如餐桌、莫里斯椅、角柜和火炉栏。
+  claim_scope: basic_fact
+  accessed_date: null
+- evidence_id: evd-chapman-taylor-004
+  field: 创作过程/美学
+  source_id: ch31-commonwealth
+  source_span: L618
+  original_quote: 后者在设计上的差异并不明显，但它们所展现的英国工艺美术美学引人注意。
+  claim_scope: basic_fact
+  accessed_date: null

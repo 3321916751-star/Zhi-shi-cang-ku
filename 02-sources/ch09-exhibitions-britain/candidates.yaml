@@ -1,0 +1,3186 @@
+doc_id: ch09-exhibitions-britain
+generated_by: scripts/scan_candidates.py
+rule: 词形信号只用于召回；type_hint 不构成类型判断，见 decisions.yaml
+counts:
+  candidates: 203
+candidates:
+- name: 《伦敦新闻画报》
+  name_en: ''
+  names_in_text:
+  - 《伦敦新闻画报》
+  type_hint: publication
+  hint_by:
+  - 书名号
+  segments:
+  - c09.s12.p05
+  - c09.s12.p06
+  - c09.s12.p07
+  - c09.s12.p09
+  - c09.s14.p05
+  lines:
+  - 191
+  - 193
+  - 195
+  - 199
+  - 269
+  sample_sentence: 在所有报纸中，《泰晤士报》持续领跑整个行业，它采用最新的印刷技术，然而其排版方法仍然保守，拒绝在头版和广告中使用图片。
+  mentions: 7
+  status: candidate
+  figures:
+  - 图9.07
+- name: 《装饰法则》
+  name_en: ''
+  names_in_text:
+  - 《装饰法则》
+  type_hint: publication
+  hint_by:
+  - 书名号
+  segments:
+  - c09.s08.p01
+  - c09.s08.p02
+  - c09.s08.p03
+  - c09.s08.p05
+  - c09.s09.p02
+  - c09.s09.p04
+  - c09.s16.p03
+  lines:
+  - 111
+  - 113
+  - 115
+  - 119
+  - 125
+  - 129
+  - 290
+  sample_sentence: 建筑师、设计师和理论家欧文·琼斯（1809—1874年）也是科尔的圈中好友，相对于森佩尔对于装饰的态度，也就是水晶宫时代的英国设计理念分歧，他在1856年《装饰
+  mentions: 7
+  status: candidate
+  figures: []
+- name: 《设计与制造学报》
+  name_en: ''
+  names_in_text:
+  - 《设计与制造学报》
+  type_hint: publication
+  hint_by:
+  - 书名号
+  segments:
+  - c09.s05.p01
+  - c09.s05.p02
+  - c09.s05.p04
+  - c09.s05.p06
+  - c09.s07.p01
+  lines:
+  - 69
+  - 71
+  - 83
+  - 87
+  - 103
+  sample_sentence: 普金的建筑和设计关注于精神领域，而亨利·科尔在设计改革中更加提倡完全世俗化的设计。
+  mentions: 6
+  status: candidate
+  figures: []
+- name: 维多利亚时期
+  name_en: ''
+  names_in_text:
+  - 维多利亚时期
+  type_hint: term
+  hint_by:
+  - 词尾「时期」
+  segments:
+  - c09.s16.p01
+  - c09.s16.p03
+  - c09.s16.p04
+  lines:
+  - 286
+  - 290
+  - 292
+  sample_sentence: 关于首届世界博览会和英国维多利亚时期设计文化有众多文献可以参考。
+  mentions: 5
+  status: candidate
+  figures: []
+- name: 消费文化
+  name_en: ''
+  names_in_text:
+  - 消费文化
+  type_hint: procedure
+  hint_by:
+  - 词尾「文化」
+  segments:
+  - c09.s12.p01
+  - c09.s12.p09
+  lines:
+  - 183
+  - 199
+  sample_sentence: 与英国所有的贸易一样，印刷业也深受工业革命的影响，印刷业的变革因素包括两个方面：第一，新式印刷设备的引进，特别是斯坦霍普印刷机以及后来柯尼希（Koenig）团队
+  mentions: 3
+  status: candidate
+  figures: []
+- name: 《十九世纪工业艺术》
+  name_en: ''
+  names_in_text:
+  - 《十九世纪工业艺术》
+  type_hint: publication
+  hint_by:
+  - 书名号
+  segments:
+  - c09.s12.p08
+  lines:
+  - 197
+  sample_sentence: 起初，相比新闻报纸或周刊来说，艺术总监的功能更清晰地定位于大规模发行的插画图书。
+  mentions: 2
+  status: candidate
+  figures: []
+- name: 《泰晤士报》
+  name_en: ''
+  names_in_text:
+  - 《泰晤士报》
+  type_hint: publication
+  hint_by:
+  - 书名号
+  segments:
+  - c09.s05.p07
+  - c09.s12.p05
+  lines:
+  - 89
+  - 191
+  sample_sentence: 水晶宫展览也使得欧洲第一次关注到来自美国制造体系的一系列产品，以及世界各地发明家设计的产品。
+  mentions: 2
+  status: candidate
+  figures: []
+- name: 《装饰艺术》
+  name_en: ''
+  names_in_text:
+  - 《装饰艺术》
+  type_hint: publication
+  hint_by:
+  - 书名号
+  segments:
+  - c09.s09.p04
+  - c09.s09.p05
+  lines:
+  - 129
+  - 139
+  sample_sentence: 除了在设计领域的大量工作，德雷瑟还发表过与设计相关的书籍和文章，并尝试过几次批发零售生意。
+  mentions: 2
+  status: candidate
+  figures: []
+- name: 伊丽莎白时代
+  name_en: ''
+  names_in_text:
+  - 伊丽莎白时代
+  type_hint: term
+  hint_by:
+  - 词尾「时代」
+  segments:
+  - c09.s05.p06
+  - c09.s08.p05
+  lines:
+  - 87
+  - 119
+  sample_sentence: 展览和目录册中的很多展品带有典型维多利亚式设计的特点：过度繁杂的装饰或装修、经不起推敲和蹩脚的仿古风格、很多展品运用廉价材料以及在产品中套用人物形象强调叙事情节
+  mentions: 2
+  status: candidate
+  figures: []
+- name: 便士法辛车
+  name_en: ''
+  names_in_text:
+  - 便士法辛车
+  type_hint: term
+  hint_by:
+  - 引号内术语
+  segments:
+  - c09.s10.p01
+  lines:
+  - 147
+  sample_sentence: 的标准，小型工坊中独立的机械师是不能算作设计师的，然而这并不能否定他们连续创作出杰出的新成果。
+  mentions: 2
+  status: candidate
+  figures: []
+- name: 勇士号
+  name_en: ''
+  names_in_text:
+  - 勇士号
+  type_hint: term
+  hint_by:
+  - 引号内术语
+  segments:
+  - c09.s11.p03
+  lines:
+  - 171
+  sample_sentence: 英国海军部对造船厂下达的第一项生产任务是1860年的英国皇家海军舰艇“勇士号”（HMS Warrior），这是一艘铁制船身的三桅帆船；紧接着的是1863年的英国
+  mentions: 2
+  status: candidate
+  figures: []
+- name: 十九世纪工业
+  name_en: ''
+  names_in_text:
+  - 十九世纪工业
+  type_hint: procedure
+  hint_by:
+  - 词尾「工业」
+  segments:
+  - c09.s12.p08
+  lines:
+  - 197
+  sample_sentence: 起初，相比新闻报纸或周刊来说，艺术总监的功能更清晰地定位于大规模发行的插画图书。
+  mentions: 2
+  status: candidate
+  figures: []
+- name: 欧文·琼斯
+  name_en: Owen Jones
+  names_in_text:
+  - 欧文·琼斯
+  - Owen Jones
+  type_hint: person
+  hint_by:
+  - 中文名+括号英文名
+  segments:
+  - c09.s07.p01
+  - c09.s16.p03
+  lines:
+  - 103
+  - 290
+  sample_sentence: 科尔在尝试课程设计的初期更倾向于制造实践的训练，德国建筑师和理论家戈特弗里德·森佩尔（Gottfried Semper, 1803—1879年）为他提供了帮助。
+  mentions: 2
+  status: candidate
+  figures: []
+- name: 水晶宫时代
+  name_en: ''
+  names_in_text:
+  - 水晶宫时代
+  type_hint: term
+  hint_by:
+  - 词尾「时代」
+  segments:
+  - c09.s07.p01
+  - c09.s08.p01
+  lines:
+  - 103
+  - 111
+  sample_sentence: 科尔在尝试课程设计的初期更倾向于制造实践的训练，德国建筑师和理论家戈特弗里德·森佩尔（Gottfried Semper, 1803—1879年）为他提供了帮助。
+  mentions: 2
+  status: candidate
+  figures: []
+- name: 牛头人号
+  name_en: ''
+  names_in_text:
+  - 牛头人号
+  type_hint: term
+  hint_by:
+  - 引号内术语
+  segments:
+  - c09.s11.p03
+  lines:
+  - 171
+  sample_sentence: 英国海军部对造船厂下达的第一项生产任务是1860年的英国皇家海军舰艇“勇士号”（HMS Warrior），这是一艘铁制船身的三桅帆船；紧接着的是1863年的英国
+  mentions: 2
+  status: candidate
+  figures: []
+- name: 绝伦号
+  name_en: ''
+  names_in_text:
+  - 绝伦号
+  type_hint: term
+  hint_by:
+  - 引号内术语
+  segments:
+  - c09.s11.p03
+  lines:
+  - 171
+  sample_sentence: 英国海军部对造船厂下达的第一项生产任务是1860年的英国皇家海军舰艇“勇士号”（HMS Warrior），这是一艘铁制船身的三桅帆船；紧接着的是1863年的英国
+  mentions: 2
+  status: candidate
+  figures: []
+- name: 维多利亚时代
+  name_en: ''
+  names_in_text:
+  - 维多利亚时代
+  type_hint: term
+  hint_by:
+  - 词尾「时代」
+  segments:
+  - c09.s04.p03
+  - c09.s08.p02
+  lines:
+  - 61
+  - 113
+  sample_sentence: 1836年，普金出版了一本蚀刻版画合集《对 照》（Contrasts），对中世纪城镇与现代工业城市的优点进行了对比。
+  mentions: 2
+  status: candidate
+  figures: []
+- name: ·怀亚特
+  name_en: Matthew Digby Wyatt
+  names_in_text:
+  - ·怀亚特
+  - Matthew Digby Wyatt
+  type_hint: person
+  hint_by:
+  - 中文名+括号英文名
+  segments:
+  - c09.s12.p08
+  lines:
+  - 197
+  sample_sentence: 起初，相比新闻报纸或周刊来说，艺术总监的功能更清晰地定位于大规模发行的插画图书。
+  mentions: 1
+  status: candidate
+  figures: []
+- name: ·斯坦顿
+  name_en: Phoebe Stanton
+  names_in_text:
+  - ·斯坦顿
+  - Phoebe Stanton
+  type_hint: person
+  hint_by:
+  - 中文名+括号英文名
+  segments:
+  - c09.s16.p03
+  lines:
+  - 290
+  sample_sentence: A Study of the Exhibits of 1851）以及《十九世纪建筑学作家介绍》（Some Architectural Writers of th
+  mentions: 1
+  status: candidate
+  figures: []
+- name: ·诺斯摩尔·普金
+  name_en: Augustus Welby Northmore Pugin
+  names_in_text:
+  - ·诺斯摩尔·普金
+  - Augustus Welby Northmore Pugin
+  type_hint: person
+  hint_by:
+  - 中文名+括号英文名+生卒年1812—1852
+  segments:
+  - c09.s04.p01
+  lines:
+  - 52
+  sample_sentence: 制造商们倾向于以装饰的手法使用复兴风格，建筑师奥古斯塔斯·威尔比·诺斯摩尔·普金（Augustus Welby Northmore Pugin, 1812—18
+  mentions: 1
+  status: candidate
+  figures: []
+- name: “安全浸游者” 自行车
+  name_en: ''
+  names_in_text:
+  - “安全浸游者” 自行车
+  type_hint: work
+  hint_by:
+  - 图版图9.05
+  segments: []
+  lines:
+  - 161
+  sample_sentence: “安全浸游者” 自行车，广告，1885 年。
+  mentions: 1
+  status: candidate
+  figures:
+  - 图9.05
+- name: 《1851年万国博览会：一个国家的展示》
+  name_en: ''
+  names_in_text:
+  - 《1851年万国博览会：一个国家的展示》
+  type_hint: publication
+  hint_by:
+  - 书名号
+  segments:
+  - c09.s16.p03
+  lines:
+  - 290
+  sample_sentence: A Study of the Exhibits of 1851）以及《十九世纪建筑学作家介绍》（Some Architectural Writers of th
+  mentions: 1
+  status: candidate
+  figures: []
+- name: 《1851年世界博览会：跨学科新研究》
+  name_en: ''
+  names_in_text:
+  - 《1851年世界博览会：跨学科新研究》
+  type_hint: publication
+  hint_by:
+  - 书名号
+  segments:
+  - c09.s16.p03
+  lines:
+  - 290
+  sample_sentence: A Study of the Exhibits of 1851）以及《十九世纪建筑学作家介绍》（Some Architectural Writers of th
+  mentions: 1
+  status: candidate
+  figures: []
+- name: 《Punch》
+  name_en: ''
+  names_in_text:
+  - 《Punch》
+  type_hint: publication
+  hint_by:
+  - 书名号
+  segments:
+  - c09.s01.p03
+  lines:
+  - 11
+  sample_sentence: “水晶宫”是第一届世界博览会的主场馆，它的名字源于英国幽默杂志《Punch》的一位编辑对于约瑟夫·帕克斯顿（Joseph Paxton）所设计的这座怪异工业建筑
+  mentions: 1
+  status: candidate
+  figures: []
+- name: 《从哥特式复兴到功能形式：维多利亚时期设计理论研究》
+  name_en: ''
+  names_in_text:
+  - 《从哥特式复兴到功能形式：维多利亚时期设计理论研究》
+  type_hint: publication
+  hint_by:
+  - 书名号
+  segments:
+  - c09.s16.p01
+  lines:
+  - 286
+  sample_sentence: 关于首届世界博览会和英国维多利亚时期设计文化有众多文献可以参考。
+  mentions: 1
+  status: candidate
+  figures: []
+- name: 《便士杂志》
+  name_en: ''
+  names_in_text:
+  - 《便士杂志》
+  type_hint: publication
+  hint_by:
+  - 书名号
+  segments:
+  - c09.s12.p05
+  lines:
+  - 191
+  sample_sentence: 在所有报纸中，《泰晤士报》持续领跑整个行业，它采用最新的印刷技术，然而其排版方法仍然保守，拒绝在头版和广告中使用图片。
+  mentions: 1
+  status: candidate
+  figures: []
+- name: 《克里斯托弗·德雷瑟》
+  name_en: ''
+  names_in_text:
+  - 《克里斯托弗·德雷瑟》
+  type_hint: publication
+  hint_by:
+  - 书名号
+  segments:
+  - c09.s16.p03
+  lines:
+  - 290
+  sample_sentence: A Study of the Exhibits of 1851）以及《十九世纪建筑学作家介绍》（Some Architectural Writers of th
+  mentions: 1
+  status: candidate
+  figures: []
+- name: 《克里斯托弗·德雷瑟，1834—1904：第一位工业设计师》
+  name_en: ''
+  names_in_text:
+  - 《克里斯托弗·德雷瑟，1834—1904：第一位工业设计师》
+  type_hint: publication
+  hint_by:
+  - 书名号
+  segments:
+  - c09.s16.p03
+  lines:
+  - 290
+  sample_sentence: A Study of the Exhibits of 1851）以及《十九世纪建筑学作家介绍》（Some Architectural Writers of th
+  mentions: 1
+  status: candidate
+  figures: []
+- name: 《前期和当代艺术学院》
+  name_en: ''
+  names_in_text:
+  - 《前期和当代艺术学院》
+  type_hint: publication
+  hint_by:
+  - 书名号
+  segments:
+  - c09.s16.p03
+  lines:
+  - 290
+  sample_sentence: A Study of the Exhibits of 1851）以及《十九世纪建筑学作家介绍》（Some Architectural Writers of th
+  mentions: 1
+  status: candidate
+  figures: []
+- name: 《十九世纪建筑学作家介绍》
+  name_en: ''
+  names_in_text:
+  - 《十九世纪建筑学作家介绍》
+  type_hint: publication
+  hint_by:
+  - 书名号
+  segments:
+  - c09.s16.p03
+  lines:
+  - 290
+  sample_sentence: A Study of the Exhibits of 1851）以及《十九世纪建筑学作家介绍》（Some Architectural Writers of th
+  mentions: 1
+  status: candidate
+  figures: []
+- name: 《十九世纪装饰型字型》
+  name_en: ''
+  names_in_text:
+  - 《十九世纪装饰型字型》
+  type_hint: publication
+  hint_by:
+  - 书名号
+  segments:
+  - c09.s16.p04
+  lines:
+  - 292
+  sample_sentence: 另外还有大量的文献研究了维多利亚时期的排版和商业艺术问题。
+  mentions: 1
+  status: candidate
+  figures: []
+- name: 《南肯辛顿博物馆：亨利·科尔家族的建筑》
+  name_en: ''
+  names_in_text:
+  - 《南肯辛顿博物馆：亨利·科尔家族的建筑》
+  type_hint: publication
+  hint_by:
+  - 书名号
+  segments:
+  - c09.s16.p03
+  lines:
+  - 290
+  sample_sentence: A Study of the Exhibits of 1851）以及《十九世纪建筑学作家介绍》（Some Architectural Writers of th
+  mentions: 1
+  status: candidate
+  figures: []
+- name: 《对 照》
+  name_en: ''
+  names_in_text:
+  - 《对 照》
+  type_hint: publication
+  hint_by:
+  - 书名号
+  segments:
+  - c09.s04.p03
+  lines:
+  - 61
+  sample_sentence: 1836年，普金出版了一本蚀刻版画合集《对 照》（Contrasts），对中世纪城镇与现代工业城市的优点进行了对比。
+  mentions: 1
+  status: candidate
+  figures: []
+- name: 《对照》
+  name_en: ''
+  names_in_text:
+  - 《对照》
+  type_hint: publication
+  hint_by:
+  - 书名号
+  segments:
+  - c09.s04.p01
+  lines:
+  - 52
+  sample_sentence: 制造商们倾向于以装饰的手法使用复兴风格，建筑师奥古斯塔斯·威尔比·诺斯摩尔·普金（Augustus Welby Northmore Pugin, 1812—18
+  mentions: 1
+  status: candidate
+  figures: []
+- name: 《对艺术总监的考察——十九世纪中期英国出版业的艺术总监实例》
+  name_en: ''
+  names_in_text:
+  - 《对艺术总监的考察——十九世纪中期英国出版业的艺术总监实例》
+  type_hint: publication
+  hint_by:
+  - 书名号
+  segments:
+  - c09.s16.p04
+  lines:
+  - 292
+  sample_sentence: 另外还有大量的文献研究了维多利亚时期的排版和商业艺术问题。
+  mentions: 1
+  status: candidate
+  figures: []
+- name: 《尖顶或基督教建筑的真正原理》
+  name_en: ''
+  names_in_text:
+  - 《尖顶或基督教建筑的真正原理》
+  type_hint: publication
+  hint_by:
+  - 书名号
+  segments:
+  - c09.s04.p03
+  lines:
+  - 61
+  sample_sentence: 1836年，普金出版了一本蚀刻版画合集《对 照》（Contrasts），对中世纪城镇与现代工业城市的优点进行了对比。
+  mentions: 1
+  status: candidate
+  figures: []
+- name: 《平面设计史》
+  name_en: ''
+  names_in_text:
+  - 《平面设计史》
+  type_hint: publication
+  hint_by:
+  - 书名号
+  segments:
+  - c09.s16.p04
+  lines:
+  - 292
+  sample_sentence: 另外还有大量的文献研究了维多利亚时期的排版和商业艺术问题。
+  mentions: 1
+  status: candidate
+  figures: []
+- name: 《快活姑娘》
+  name_en: ''
+  names_in_text:
+  - 《快活姑娘》
+  type_hint: publication
+  hint_by:
+  - 书名号
+  segments:
+  - c09.s16.p02
+  lines:
+  - 288
+  sample_sentence: 与贝格斯塔夫兄弟的海报一样，哈迪的设计特点是加工单个人物形象，使其具备图形展示效果。
+  mentions: 1
+  status: candidate
+  figures: []
+- name: 《快速印刷》
+  name_en: ''
+  names_in_text:
+  - 《快速印刷》
+  type_hint: publication
+  hint_by:
+  - 书名号
+  segments:
+  - c09.s16.p04
+  lines:
+  - 292
+  sample_sentence: 另外还有大量的文献研究了维多利亚时期的排版和商业艺术问题。
+  mentions: 1
+  status: candidate
+  figures: []
+- name: 《新连衣裙》
+  name_en: ''
+  names_in_text:
+  - 《新连衣裙》
+  type_hint: publication
+  hint_by:
+  - 书名号
+  segments:
+  - c09.s14.p06
+  lines:
+  - 271
+  sample_sentence: 英国广告商们由于没有意识到海报作为一种图形媒介所具有的美学价值，习惯更多依靠正宗可靠的学院派画作，因此设计出的海报形式单调乏味。
+  mentions: 1
+  status: candidate
+  figures: []
+- name: 《族长》
+  name_en: ''
+  names_in_text:
+  - 《族长》
+  type_hint: publication
+  hint_by:
+  - 书名号
+  segments:
+  - c09.s16.p02
+  lines:
+  - 288
+  sample_sentence: 与贝格斯塔夫兄弟的海报一样，哈迪的设计特点是加工单个人物形象，使其具备图形展示效果。
+  mentions: 1
+  status: candidate
+  figures: []
+- name: 《普金》
+  name_en: ''
+  names_in_text:
+  - 《普金》
+  type_hint: publication
+  hint_by:
+  - 书名号
+  segments:
+  - c09.s16.p03
+  lines:
+  - 290
+  sample_sentence: A Study of the Exhibits of 1851）以及《十九世纪建筑学作家介绍》（Some Architectural Writers of th
+  mentions: 1
+  status: candidate
+  figures: []
+- name: 《泡泡》
+  name_en: ''
+  names_in_text:
+  - 《泡泡》
+  type_hint: publication
+  hint_by:
+  - 书名号
+  segments:
+  - c09.s14.p05
+  lines:
+  - 269
+  sample_sentence: 在这幅海报中，图画与剧本标题共同营造出视觉效果。
+  mentions: 1
+  status: candidate
+  figures: []
+- name: 《消费社会的诞生：十八世纪英国的商业化》
+  name_en: ''
+  names_in_text:
+  - 《消费社会的诞生：十八世纪英国的商业化》
+  type_hint: publication
+  hint_by:
+  - 书名号
+  segments:
+  - c09.s16.p03
+  lines:
+  - 290
+  sample_sentence: A Study of the Exhibits of 1851）以及《十九世纪建筑学作家介绍》（Some Architectural Writers of th
+  mentions: 1
+  status: candidate
+  figures: []
+- name: 《现代装饰品》
+  name_en: ''
+  names_in_text:
+  - 《现代装饰品》
+  type_hint: publication
+  hint_by:
+  - 书名号
+  segments:
+  - c09.s09.p06
+  lines:
+  - 141
+  sample_sentence: 德雷瑟在他感兴趣的各种文化类型装饰品中，对日本设计的兴趣尤其深厚，他在1876年作为英国政府的代表出访日本。
+  mentions: 1
+  status: candidate
+  figures: []
+- name: 《现代设计的先驱们——从威廉·莫里斯到沃尔特·格罗皮乌斯》
+  name_en: ''
+  names_in_text:
+  - 《现代设计的先驱们——从威廉·莫里斯到沃尔特·格罗皮乌斯》
+  type_hint: publication
+  hint_by:
+  - 书名号
+  segments:
+  - c09.s16.p01
+  lines:
+  - 286
+  sample_sentence: 关于首届世界博览会和英国维多利亚时期设计文化有众多文献可以参考。
+  mentions: 1
+  status: candidate
+  figures: []
+- name: 《画报》
+  name_en: ''
+  names_in_text:
+  - 《画报》
+  type_hint: publication
+  hint_by:
+  - 书名号
+  segments:
+  - c09.s12.p05
+  lines:
+  - 191
+  sample_sentence: 在所有报纸中，《泰晤士报》持续领跑整个行业，它采用最新的印刷技术，然而其排版方法仍然保守，拒绝在头版和广告中使用图片。
+  mentions: 1
+  status: candidate
+  figures: []
+- name: 《白衣女郎》
+  name_en: ''
+  names_in_text:
+  - 《白衣女郎》
+  type_hint: publication
+  hint_by:
+  - 书名号
+  segments:
+  - c09.s14.p04
+  lines:
+  - 267
+  sample_sentence: 克·沃克（Frederick Walker, 1840—1875年）是一个例外，他认为海报可能发展成为一种新的艺术形式。
+  mentions: 1
+  status: candidate
+  figures: []
+- name: 《真正原理》
+  name_en: ''
+  names_in_text:
+  - 《真正原理》
+  type_hint: publication
+  hint_by:
+  - 书名号
+  segments:
+  - c09.s04.p03
+  lines:
+  - 61
+  sample_sentence: 1836年，普金出版了一本蚀刻版画合集《对 照》（Contrasts），对中世纪城镇与现代工业城市的优点进行了对比。
+  mentions: 1
+  status: candidate
+  figures: []
+- name: 《科学、工业与艺术》
+  name_en: ''
+  names_in_text:
+  - 《科学、工业与艺术》
+  type_hint: publication
+  hint_by:
+  - 书名号
+  segments:
+  - c09.s07.p01
+  lines:
+  - 103
+  sample_sentence: 科尔在尝试课程设计的初期更倾向于制造实践的训练，德国建筑师和理论家戈特弗里德·森佩尔（Gottfried Semper, 1803—1879年）为他提供了帮助。
+  mentions: 1
+  status: candidate
+  figures: []
+- name: 《维多利亚插画书》
+  name_en: ''
+  names_in_text:
+  - 《维多利亚插画书》
+  type_hint: publication
+  hint_by:
+  - 书名号
+  segments:
+  - c09.s16.p04
+  lines:
+  - 292
+  sample_sentence: 另外还有大量的文献研究了维多利亚时期的排版和商业艺术问题。
+  mentions: 1
+  status: candidate
+  figures: []
+- name: 《维多利亚时期英国的商品文化：广告与奇迹，1851—1914年》
+  name_en: ''
+  names_in_text:
+  - 《维多利亚时期英国的商品文化：广告与奇迹，1851—1914年》
+  type_hint: publication
+  hint_by:
+  - 书名号
+  segments:
+  - c09.s16.p03
+  lines:
+  - 290
+  sample_sentence: A Study of the Exhibits of 1851）以及《十九世纪建筑学作家介绍》（Some Architectural Writers of th
+  mentions: 1
+  status: candidate
+  figures: []
+- name: 《艺术分化：英国和北美的艺术机构与意识形态》
+  name_en: ''
+  names_in_text:
+  - 《艺术分化：英国和北美的艺术机构与意识形态》
+  type_hint: publication
+  hint_by:
+  - 书名号
+  segments:
+  - c09.s16.p03
+  lines:
+  - 290
+  sample_sentence: A Study of the Exhibits of 1851）以及《十九世纪建筑学作家介绍》（Some Architectural Writers of th
+  mentions: 1
+  status: candidate
+  figures: []
+- name: 《节目单：排版风格变迁》
+  name_en: ''
+  names_in_text:
+  - 《节目单：排版风格变迁》
+  type_hint: publication
+  hint_by:
+  - 书名号
+  segments:
+  - c09.s16.p04
+  lines:
+  - 292
+  sample_sentence: 另外还有大量的文献研究了维多利亚时期的排版和商业艺术问题。
+  mentions: 1
+  status: candidate
+  figures: []
+- name: 《装饰：从工业革命到当代》
+  name_en: ''
+  names_in_text:
+  - 《装饰：从工业革命到当代》
+  type_hint: publication
+  hint_by:
+  - 书名号
+  segments:
+  - c09.s16.p03
+  lines:
+  - 290
+  sample_sentence: A Study of the Exhibits of 1851）以及《十九世纪建筑学作家介绍》（Some Architectural Writers of th
+  mentions: 1
+  status: candidate
+  figures: []
+- name: 《设计史学报6，第四期》
+  name_en: ''
+  names_in_text:
+  - 《设计史学报6，第四期》
+  type_hint: publication
+  hint_by:
+  - 书名号
+  segments:
+  - c09.s16.p04
+  lines:
+  - 292
+  sample_sentence: 另外还有大量的文献研究了维多利亚时期的排版和商业艺术问题。
+  mentions: 1
+  status: candidate
+  figures: []
+- name: 《设计学校》
+  name_en: ''
+  names_in_text:
+  - 《设计学校》
+  type_hint: publication
+  hint_by:
+  - 书名号
+  segments:
+  - c09.s16.p03
+  lines:
+  - 290
+  sample_sentence: A Study of the Exhibits of 1851）以及《十九世纪建筑学作家介绍》（Some Architectural Writers of th
+  mentions: 1
+  status: candidate
+  figures: []
+- name: 《阿尔汉布拉宫的平面、立面、截面与细节》
+  name_en: ''
+  names_in_text:
+  - 《阿尔汉布拉宫的平面、立面、截面与细节》
+  type_hint: publication
+  hint_by:
+  - 书名号
+  segments:
+  - c09.s08.p01
+  lines:
+  - 111
+  sample_sentence: 建筑师、设计师和理论家欧文·琼斯（1809—1874年）也是科尔的圈中好友，相对于森佩尔对于装饰的态度，也就是水晶宫时代的英国设计理念分歧，他在1856年《装饰
+  mentions: 1
+  status: candidate
+  figures: []
+- name: 《高质量的维多利亚时期设计：1851年博览会研究》
+  name_en: ''
+  names_in_text:
+  - 《高质量的维多利亚时期设计：1851年博览会研究》
+  type_hint: publication
+  hint_by:
+  - 书名号
+  segments:
+  - c09.s16.p01
+  lines:
+  - 286
+  sample_sentence: 关于首届世界博览会和英国维多利亚时期设计文化有众多文献可以参考。
+  mentions: 1
+  status: candidate
+  figures: []
+- name: 一位时代
+  name_en: ''
+  names_in_text:
+  - 一位时代
+  type_hint: term
+  hint_by:
+  - 词尾「时代」
+  segments:
+  - c09.s09.p07
+  lines:
+  - 143
+  sample_sentence: 虽然，德雷瑟的葡萄酒壶、水罐和茶具设计让人联想起后来20世纪20年代现代主义运动中兴起的设计形式，但它们并不能算做新设计风格的先驱。
+  mentions: 1
+  status: candidate
+  figures: []
+- name: 一段时期
+  name_en: ''
+  names_in_text:
+  - 一段时期
+  type_hint: term
+  hint_by:
+  - 词尾「时期」
+  segments:
+  - c09.s12.p02
+  lines:
+  - 185
+  sample_sentence: 在 19 世纪初发明了粗黑体、埃及体和无衬线体等字体之后，英国的字体铸造师在 1850 年之后的一段时期内将精力集中投入到了对新奇字体的设计上，海报、传单甚至期
+  mentions: 1
+  status: candidate
+  figures: []
+- name: 万国工业
+  name_en: ''
+  names_in_text:
+  - 万国工业
+  type_hint: procedure
+  hint_by:
+  - 词尾「工业」
+  segments:
+  - c09.s01.p01
+  lines:
+  - 7
+  sample_sentence: 1851年5月，万国工业博览会（The Great Exhibition of the Works of Industry of All Nations）在位于
+  mentions: 1
+  status: candidate
+  figures: []
+- name: 丈夫阿尔伯特
+  name_en: Albert
+  names_in_text:
+  - 丈夫阿尔伯特
+  - Albert
+  type_hint: term
+  hint_by:
+  - 中文名+括号英文名
+  segments:
+  - c09.s01.p03
+  lines:
+  - 11
+  sample_sentence: “水晶宫”是第一届世界博览会的主场馆，它的名字源于英国幽默杂志《Punch》的一位编辑对于约瑟夫·帕克斯顿（Joseph Paxton）所设计的这座怪异工业建筑
+  mentions: 1
+  status: candidate
+  figures: []
+- name: 上海
+  name_en: ''
+  names_in_text:
+  - 上海
+  type_hint: term
+  hint_by:
+  - 引号内术语
+  segments:
+  - c09.s09.p06
+  lines:
+  - 141
+  sample_sentence: 德雷瑟在他感兴趣的各种文化类型装饰品中，对日本设计的兴趣尤其深厚，他在1876年作为英国政府的代表出访日本。
+  mentions: 1
+  status: candidate
+  figures: []
+- name: 世界文化
+  name_en: ''
+  names_in_text:
+  - 世界文化
+  type_hint: procedure
+  hint_by:
+  - 词尾「文化」
+  segments:
+  - c09.s08.p03
+  lines:
+  - 115
+  sample_sentence: 你必须先读完书中的37项设计原则，才能翻到选自世界各地的装饰插图，琼斯认为这些原则对于设计师们的装饰运用十分重要。
+  mentions: 1
+  status: candidate
+  figures: []
+- name: 世纪英国印刷文化
+  name_en: ''
+  names_in_text:
+  - 世纪英国印刷文化
+  type_hint: procedure
+  hint_by:
+  - 词尾「文化」
+  segments:
+  - c09.s16.p04
+  lines:
+  - 292
+  sample_sentence: 另外还有大量的文献研究了维多利亚时期的排版和商业艺术问题。
+  mentions: 1
+  status: candidate
+  figures: []
+- name: 两位学院派画家威廉·尼古尔森
+  name_en: William Nicholson
+  names_in_text:
+  - 两位学院派画家威廉·尼古尔森
+  - William Nicholson
+  type_hint: person
+  hint_by:
+  - 中文名+括号英文名+生卒年1872—1949
+  segments:
+  - c09.s14.p07
+  lines:
+  - 273
+  sample_sentence: 英国艺术机构中也存在一些针对海报的偏见。
+  mentions: 1
+  status: candidate
+  figures: []
+- name: 书籍包括约翰·里维斯
+  name_en: John Lewis
+  names_in_text:
+  - 书籍包括约翰·里维斯
+  - John Lewis
+  type_hint: person
+  hint_by:
+  - 中文名+括号英文名
+  segments:
+  - c09.s16.p04
+  lines:
+  - 292
+  sample_sentence: 另外还有大量的文献研究了维多利亚时期的排版和商业艺术问题。
+  mentions: 1
+  status: candidate
+  figures: []
+- name: 亨利·科尔（即费列克斯·萨默利）
+  name_en: ''
+  names_in_text:
+  - 亨利·科尔（即费列克斯·萨默利）
+  type_hint: work
+  hint_by:
+  - 图版图9.01
+  segments: []
+  lines:
+  - 35
+  sample_sentence: 亨利·科尔（即费列克斯·萨默利），茶具，1846—1871 年。
+  mentions: 1
+  status: candidate
+  figures:
+  - 图9.01
+- name: 伯明翰
+  name_en: Birmingham
+  names_in_text:
+  - 伯明翰
+  - Birmingham
+  type_hint: term
+  hint_by:
+  - 中文名+括号英文名
+  segments:
+  - c09.s02.p05
+  lines:
+  - 23
+  sample_sentence: 1842 到 1852 年间，总共有 21 家公办分校在曼彻斯特（Manchester）、伯明翰（Birmingham）、谢菲尔德（Sheffield）、纽卡斯
+  mentions: 1
+  status: candidate
+  figures: []
+- name: 低质量工业
+  name_en: ''
+  names_in_text:
+  - 低质量工业
+  type_hint: procedure
+  hint_by:
+  - 词尾「工业」
+  segments:
+  - c09.s07.p01
+  lines:
+  - 103
+  sample_sentence: 科尔在尝试课程设计的初期更倾向于制造实践的训练，德国建筑师和理论家戈特弗里德·森佩尔（Gottfried Semper, 1803—1879年）为他提供了帮助。
+  mentions: 1
+  status: candidate
+  figures: []
+- name: 佩西·米尔
+  name_en: Percy Muir
+  names_in_text:
+  - 佩西·米尔
+  - Percy Muir
+  type_hint: person
+  hint_by:
+  - 中文名+括号英文名
+  segments:
+  - c09.s16.p04
+  lines:
+  - 292
+  sample_sentence: 另外还有大量的文献研究了维多利亚时期的排版和商业艺术问题。
+  mentions: 1
+  status: candidate
+  figures: []
+- name: 使得短时期
+  name_en: ''
+  names_in_text:
+  - 使得短时期
+  type_hint: term
+  hint_by:
+  - 词尾「时期」
+  segments:
+  - c09.s12.p01
+  lines:
+  - 183
+  sample_sentence: 与英国所有的贸易一样，印刷业也深受工业革命的影响，印刷业的变革因素包括两个方面：第一，新式印刷设备的引进，特别是斯坦霍普印刷机以及后来柯尼希（Koenig）团队
+  mentions: 1
+  status: candidate
+  figures: []
+- name: 便士
+  name_en: ''
+  names_in_text:
+  - 便士
+  type_hint: term
+  hint_by:
+  - 引号内术语
+  segments:
+  - c09.s10.p01
+  lines:
+  - 147
+  sample_sentence: 的标准，小型工坊中独立的机械师是不能算作设计师的，然而这并不能否定他们连续创作出杰出的新成果。
+  mentions: 1
+  status: candidate
+  figures: []
+- name: 促使亨利·科尔建立产品博物馆
+  name_en: Museum of Manufactures
+  names_in_text:
+  - 促使亨利·科尔建立产品博物馆
+  - Museum of Manufactures
+  type_hint: person
+  hint_by:
+  - 中文名+括号英文名
+  segments:
+  - c09.s07.p01
+  lines:
+  - 103
+  sample_sentence: 科尔在尝试课程设计的初期更倾向于制造实践的训练，德国建筑师和理论家戈特弗里德·森佩尔（Gottfried Semper, 1803—1879年）为他提供了帮助。
+  mentions: 1
+  status: candidate
+  figures: []
+- name: 保证工业
+  name_en: ''
+  names_in_text:
+  - 保证工业
+  type_hint: procedure
+  hint_by:
+  - 词尾「工业」
+  segments:
+  - c09.s02.p02
+  lines:
+  - 17
+  sample_sentence: 英国产能过快的增长已经难以保证工业制造具备传统工匠手工制品所独有的品质。
+  mentions: 1
+  status: candidate
+  figures: []
+- name: 克·沃克
+  name_en: Frederick Walker
+  names_in_text:
+  - 克·沃克
+  - Frederick Walker
+  type_hint: person
+  hint_by:
+  - 中文名+括号英文名+生卒年1840—1875
+  segments:
+  - c09.s14.p04
+  lines:
+  - 267
+  sample_sentence: 克·沃克（Frederick Walker, 1840—1875年）是一个例外，他认为海报可能发展成为一种新的艺术形式。
+  mentions: 1
+  status: candidate
+  figures: []
+- name: 克瑞斯
+  name_en: J.G.Crace
+  names_in_text:
+  - 克瑞斯
+  - J.G.Crace
+  type_hint: term
+  hint_by:
+  - 中文名+括号英文名
+  segments:
+  - c09.s04.p04
+  lines:
+  - 63
+  sample_sentence: 除了建筑，普金不仅仅设计了礼拜仪式所用的物品，还包括许多建筑上的小型元素，比如锁、铰链和钉子。
+  mentions: 1
+  status: candidate
+  figures: []
+- name: 克里斯托弗·德雷瑟
+  name_en: Christopher Dresser
+  names_in_text:
+  - 克里斯托弗·德雷瑟
+  - Christopher Dresser
+  type_hint: person
+  hint_by:
+  - 中文名+括号英文名
+  segments:
+  - c09.s07.p03
+  lines:
+  - 107
+  sample_sentence: 在经历了改进英国设计教育体系的种种尝试后，特别是车间教学的相关改革，森佩尔已经精疲力竭，并于1855年离开英国，到苏黎世联邦理工学院（Zurich Polyte
+  mentions: 1
+  status: candidate
+  figures:
+  - 图9.04
+- name: 内弟詹姆斯·普莱德
+  name_en: James Pryde
+  names_in_text:
+  - 内弟詹姆斯·普莱德
+  - James Pryde
+  type_hint: person
+  hint_by:
+  - 中文名+括号英文名+生卒年1866—1941
+  segments:
+  - c09.s14.p07
+  lines:
+  - 273
+  sample_sentence: 英国艺术机构中也存在一些针对海报的偏见。
+  mentions: 1
+  status: candidate
+  figures: []
+- name: 出版商威廉·皮克林
+  name_en: William Pickering
+  names_in_text:
+  - 出版商威廉·皮克林
+  - William Pickering
+  type_hint: person
+  hint_by:
+  - 中文名+括号英文名+生卒年1796—1854
+  segments:
+  - c09.s12.p04
+  lines:
+  - 189
+  sample_sentence: 直到19世纪威廉·莫里斯设计的字型之前，英国铸造厂生产出来的字型都大同小异。
+  mentions: 1
+  status: candidate
+  figures: []
+- name: 利兹
+  name_en: Leeds
+  names_in_text:
+  - 利兹
+  - Leeds
+  type_hint: term
+  hint_by:
+  - 中文名+括号英文名
+  segments:
+  - c09.s02.p05
+  lines:
+  - 23
+  sample_sentence: 1842 到 1852 年间，总共有 21 家公办分校在曼彻斯特（Manchester）、伯明翰（Birmingham）、谢菲尔德（Sheffield）、纽卡斯
+  mentions: 1
+  status: candidate
+  figures: []
+- name: 到苏黎世联邦
+  name_en: ''
+  names_in_text:
+  - 到苏黎世联邦
+  type_hint: place
+  hint_by:
+  - 地名后缀「邦」
+  segments:
+  - c09.s07.p03
+  lines:
+  - 107
+  sample_sentence: 在经历了改进英国设计教育体系的种种尝试后，特别是车间教学的相关改革，森佩尔已经精疲力竭，并于1855年离开英国，到苏黎世联邦理工学院（Zurich Polyte
+  mentions: 1
+  status: candidate
+  figures: []
+- name: 到苏黎世联邦理工学院
+  name_en: Zurich Polytechnic
+  names_in_text:
+  - 到苏黎世联邦理工学院
+  - Zurich Polytechnic
+  type_hint: person
+  hint_by:
+  - 中文名+括号英文名
+  segments:
+  - c09.s07.p03
+  lines:
+  - 107
+  sample_sentence: 在经历了改进英国设计教育体系的种种尝试后，特别是车间教学的相关改革，森佩尔已经精疲力竭，并于1855年离开英国，到苏黎世联邦理工学院（Zurich Polyte
+  mentions: 1
+  status: candidate
+  figures: []
+- name: 化名费列克斯·萨默利
+  name_en: Felix Summerly
+  names_in_text:
+  - 化名费列克斯·萨默利
+  - Felix Summerly
+  type_hint: person
+  hint_by:
+  - 中文名+括号英文名
+  segments:
+  - c09.s03.p02
+  lines:
+  - 29
+  sample_sentence: 由于不满儿童书籍的质量，他化名费列克斯·萨默利（Felix Summerly）创作了一系列包含知名艺术家绘制插图的幼儿图书。
+  mentions: 1
+  status: candidate
+  figures: []
+- name: 印刷业也深受工业
+  name_en: ''
+  names_in_text:
+  - 印刷业也深受工业
+  type_hint: procedure
+  hint_by:
+  - 词尾「工业」
+  segments:
+  - c09.s12.p01
+  lines:
+  - 183
+  sample_sentence: 与英国所有的贸易一样，印刷业也深受工业革命的影响，印刷业的变革因素包括两个方面：第一，新式印刷设备的引进，特别是斯坦霍普印刷机以及后来柯尼希（Koenig）团队
+  mentions: 1
+  status: candidate
+  figures: []
+- name: 印刷技术
+  name_en: ''
+  names_in_text:
+  - 印刷技术
+  type_hint: procedure
+  hint_by:
+  - 词尾「技术」
+  segments:
+  - c09.s12.p05
+  lines:
+  - 191
+  sample_sentence: 在所有报纸中，《泰晤士报》持续领跑整个行业，它采用最新的印刷技术，然而其排版方法仍然保守，拒绝在头版和广告中使用图片。
+  mentions: 1
+  status: candidate
+  figures: []
+- name: 历史时期
+  name_en: ''
+  names_in_text:
+  - 历史时期
+  type_hint: term
+  hint_by:
+  - 词尾「时期」
+  segments:
+  - c09.s14.p07
+  lines:
+  - 273
+  sample_sentence: 英国艺术机构中也存在一些针对海报的偏见。
+  mentions: 1
+  status: candidate
+  figures: []
+- name: 历史陶器公司
+  name_en: Old Hall Earthenware Company
+  names_in_text:
+  - 历史陶器公司
+  - Old Hall Earthenware Company
+  type_hint: person
+  hint_by:
+  - 中文名+括号英文名
+  segments:
+  - c09.s09.p06
+  lines:
+  - 141
+  sample_sentence: 德雷瑟在他感兴趣的各种文化类型装饰品中，对日本设计的兴趣尤其深厚，他在1876年作为英国政府的代表出访日本。
+  mentions: 1
+  status: candidate
+  figures: []
+- name: 参加艺术协会
+  name_en: Society of Arts
+  names_in_text:
+  - 参加艺术协会
+  - Society of Arts
+  type_hint: term
+  hint_by:
+  - 中文名+括号英文名
+  segments:
+  - c09.s03.p03
+  lines:
+  - 42
+  sample_sentence: 在艺术制造领域，科尔唯一的作品是他在1846年为参加艺术协会（Society of Arts）举办的竞赛而设计的日用茶具（图9.01）。
+  mentions: 1
+  status: candidate
+  figures: []
+- name: 同时期
+  name_en: ''
+  names_in_text:
+  - 同时期
+  type_hint: term
+  hint_by:
+  - 词尾「时期」
+  segments:
+  - c09.s09.p07
+  lines:
+  - 143
+  sample_sentence: 虽然，德雷瑟的葡萄酒壶、水罐和茶具设计让人联想起后来20世纪20年代现代主义运动中兴起的设计形式，但它们并不能算做新设计风格的先驱。
+  mentions: 1
+  status: candidate
+  figures: []
+- name: 后来柯尼希
+  name_en: Koenig
+  names_in_text:
+  - 后来柯尼希
+  - Koenig
+  type_hint: term
+  hint_by:
+  - 中文名+括号英文名
+  segments:
+  - c09.s12.p01
+  lines:
+  - 183
+  sample_sentence: 与英国所有的贸易一样，印刷业也深受工业革命的影响，印刷业的变革因素包括两个方面：第一，新式印刷设备的引进，特别是斯坦霍普印刷机以及后来柯尼希（Koenig）团队
+  mentions: 1
+  status: candidate
+  figures: []
+- name: 商品文化
+  name_en: ''
+  names_in_text:
+  - 商品文化
+  type_hint: procedure
+  hint_by:
+  - 词尾「文化」
+  segments:
+  - c09.s16.p03
+  lines:
+  - 290
+  sample_sentence: A Study of the Exhibits of 1851）以及《十九世纪建筑学作家介绍》（Some Architectural Writers of th
+  mentions: 1
+  status: candidate
+  figures: []
+- name: 商明顿
+  name_en: Minton
+  names_in_text:
+  - 商明顿
+  - Minton
+  type_hint: term
+  hint_by:
+  - 中文名+括号英文名
+  segments:
+  - c09.s03.p03
+  lines:
+  - 42
+  sample_sentence: 在艺术制造领域，科尔唯一的作品是他在1846年为参加艺术协会（Society of Arts）举办的竞赛而设计的日用茶具（图9.01）。
+  mentions: 1
+  status: candidate
+  figures: []
+- name: 固特异
+  name_en: Goodyear
+  names_in_text:
+  - 固特异
+  - Goodyear
+  type_hint: term
+  hint_by:
+  - 中文名+括号英文名
+  segments:
+  - c09.s05.p07
+  lines:
+  - 89
+  sample_sentence: 水晶宫展览也使得欧洲第一次关注到来自美国制造体系的一系列产品，以及世界各地发明家设计的产品。
+  mentions: 1
+  status: candidate
+  figures: []
+- name: 地区同时期
+  name_en: ''
+  names_in_text:
+  - 地区同时期
+  type_hint: term
+  hint_by:
+  - 词尾「时期」
+  segments:
+  - c09.s11.p01
+  lines:
+  - 167
+  sample_sentence: 工程师伊桑巴德·金德姆·布鲁内尔成功设计了蒸汽船之后，英国造船行业受到巨大鼓舞，英国在19世纪发展出了当时世界上最大的造船工业。
+  mentions: 1
+  status: candidate
+  figures: []
+- name: 大力神赫拉克勒斯
+  name_en: Hercules
+  names_in_text:
+  - 大力神赫拉克勒斯
+  - Hercules
+  type_hint: term
+  hint_by:
+  - 中文名+括号英文名
+  segments:
+  - c09.s05.p06
+  lines:
+  - 87
+  sample_sentence: 展览和目录册中的很多展品带有典型维多利亚式设计的特点：过度繁杂的装饰或装修、经不起推敲和蹩脚的仿古风格、很多展品运用廉价材料以及在产品中套用人物形象强调叙事情节
+  mentions: 1
+  status: candidate
+  figures: []
+- name: 太平洋岛
+  name_en: ''
+  names_in_text:
+  - 太平洋岛
+  type_hint: place
+  hint_by:
+  - 地名后缀「岛」
+  segments:
+  - c09.s08.p02
+  lines:
+  - 113
+  sample_sentence: 《装饰法则》收纳了112幅平版印刷的彩页， 它是维多利亚时代彩色印刷的一本奇妙之作（彩图27）。
+  mentions: 1
+  status: candidate
+  figures: []
+- name: 奥尔巴赫
+  name_en: Jeffrey A. Auerbach
+  names_in_text:
+  - 奥尔巴赫
+  - Jeffrey A. Auerbach
+  type_hint: person
+  hint_by:
+  - 中文名+括号英文名
+  segments:
+  - c09.s16.p03
+  lines:
+  - 290
+  sample_sentence: A Study of the Exhibits of 1851）以及《十九世纪建筑学作家介绍》（Some Architectural Writers of th
+  mentions: 1
+  status: candidate
+  figures: []
+- name: 奥特尔陶器公司
+  name_en: Ault Pottery
+  names_in_text:
+  - 奥特尔陶器公司
+  - Ault Pottery
+  type_hint: person
+  hint_by:
+  - 中文名+括号英文名
+  segments:
+  - c09.s09.p06
+  lines:
+  - 141
+  sample_sentence: 德雷瑟在他感兴趣的各种文化类型装饰品中，对日本设计的兴趣尤其深厚，他在1876年作为英国政府的代表出访日本。
+  mentions: 1
+  status: candidate
+  figures: []
+- name: 威尔基·柯林斯
+  name_en: Wilkie Collins
+  names_in_text:
+  - 威尔基·柯林斯
+  - Wilkie Collins
+  type_hint: person
+  hint_by:
+  - 中文名+括号英文名
+  segments:
+  - c09.s14.p04
+  lines:
+  - 267
+  sample_sentence: 克·沃克（Frederick Walker, 1840—1875年）是一个例外，他认为海报可能发展成为一种新的艺术形式。
+  mentions: 1
+  status: candidate
+  figures: []
+- name: 威廉·戴斯
+  name_en: William Dyce
+  names_in_text:
+  - 威廉·戴斯
+  - William Dyce
+  type_hint: person
+  hint_by:
+  - 中文名+括号英文名+生卒年1806—1864
+  segments:
+  - c09.s02.p03
+  lines:
+  - 19
+  sample_sentence: 设计学校的成立也许是特选委员会调查与建议所能实现的最重要成就，其目的在于培养设计师，而不是像传统艺术学院一样培养艺术家。
+  mentions: 1
+  status: candidate
+  figures: []
+- name: 宅邸草莓山庄
+  name_en: Strawberry Hill
+  names_in_text:
+  - 宅邸草莓山庄
+  - Strawberry Hill
+  type_hint: person
+  hint_by:
+  - 中文名+括号英文名
+  segments:
+  - c09.s04.p02
+  lines:
+  - 59
+  sample_sentence: 式风格不仅仅是一种简单的图形样式。
+  mentions: 1
+  status: candidate
+  figures: []
+- name: 安全漫游者
+  name_en: ''
+  names_in_text:
+  - 安全漫游者
+  type_hint: term
+  hint_by:
+  - 引号内术语
+  segments:
+  - c09.s10.p01
+  lines:
+  - 147
+  sample_sentence: 的标准，小型工坊中独立的机械师是不能算作设计师的，然而这并不能否定他们连续创作出杰出的新成果。
+  mentions: 1
+  status: candidate
+  figures: []
+- name: 尼古拉斯·佩夫斯纳
+  name_en: Nikolaus Pevsner
+  names_in_text:
+  - 尼古拉斯·佩夫斯纳
+  - Nikolaus Pevsner
+  type_hint: person
+  hint_by:
+  - 中文名+括号英文名
+  segments:
+  - c09.s16.p01
+  lines:
+  - 286
+  sample_sentence: 关于首届世界博览会和英国维多利亚时期设计文化有众多文献可以参考。
+  mentions: 1
+  status: candidate
+  figures: []
+- name: 尼尔·麦肯德里克
+  name_en: Neil McKendrick
+  names_in_text:
+  - 尼尔·麦肯德里克
+  - Neil McKendrick
+  type_hint: person
+  hint_by:
+  - 中文名+括号英文名
+  segments:
+  - c09.s16.p03
+  lines:
+  - 290
+  sample_sentence: A Study of the Exhibits of 1851）以及《十九世纪建筑学作家介绍》（Some Architectural Writers of th
+  mentions: 1
+  status: candidate
+  figures: []
+- name: 尼科莱特·格雷
+  name_en: Nicolette Grey
+  names_in_text:
+  - 尼科莱特·格雷
+  - Nicolette Grey
+  type_hint: person
+  hint_by:
+  - 中文名+括号英文名
+  segments:
+  - c09.s16.p04
+  lines:
+  - 292
+  sample_sentence: 另外还有大量的文献研究了维多利亚时期的排版和商业艺术问题。
+  mentions: 1
+  status: candidate
+  figures: []
+- name: 工业技术
+  name_en: ''
+  names_in_text:
+  - 工业技术
+  type_hint: procedure
+  hint_by:
+  - 词尾「技术」
+  segments:
+  - c09.s06.p04
+  lines:
+  - 99
+  sample_sentence: 科尔在政府连任至1873年，当他出席1864年的特选委员会时，艺术学校的规模已经达到90所，培养约16,000名学生，同时专为贫困人群提供艺术教育的学校也接收了
+  mentions: 1
+  status: candidate
+  figures: []
+- name: 年贝尔法斯特
+  name_en: Belfast
+  names_in_text:
+  - 年贝尔法斯特
+  - Belfast
+  type_hint: term
+  hint_by:
+  - 中文名+括号英文名
+  segments:
+  - c09.s10.p01
+  lines:
+  - 147
+  sample_sentence: 的标准，小型工坊中独立的机械师是不能算作设计师的，然而这并不能否定他们连续创作出杰出的新成果。
+  mentions: 1
+  status: candidate
+  figures: []
+- name: 座怪异工业
+  name_en: ''
+  names_in_text:
+  - 座怪异工业
+  type_hint: procedure
+  hint_by:
+  - 词尾「工业」
+  segments:
+  - c09.s01.p03
+  lines:
+  - 11
+  sample_sentence: “水晶宫”是第一届世界博览会的主场馆，它的名字源于英国幽默杂志《Punch》的一位编辑对于约瑟夫·帕克斯顿（Joseph Paxton）所设计的这座怪异工业建筑
+  mentions: 1
+  status: candidate
+  figures: []
+- name: 建筑大师弗兰克·劳埃德·赖特
+  name_en: Frank Lloyd Wright
+  names_in_text:
+  - 建筑大师弗兰克·劳埃德·赖特
+  - Frank Lloyd Wright
+  type_hint: person
+  hint_by:
+  - 中文名+括号英文名
+  segments:
+  - c09.s07.p01
+  lines:
+  - 103
+  sample_sentence: 科尔在尝试课程设计的初期更倾向于制造实践的训练，德国建筑师和理论家戈特弗里德·森佩尔（Gottfried Semper, 1803—1879年）为他提供了帮助。
+  mentions: 1
+  status: candidate
+  figures: []
+- name: 弗里斯
+  name_en: W.P.Frith
+  names_in_text:
+  - 弗里斯
+  - W.P.Frith
+  type_hint: term
+  hint_by:
+  - 中文名+括号英文名
+  segments:
+  - c09.s14.p06
+  lines:
+  - 271
+  sample_sentence: 英国广告商们由于没有意识到海报作为一种图形媒介所具有的美学价值，习惯更多依靠正宗可靠的学院派画作，因此设计出的海报形式单调乏味。
+  mentions: 1
+  status: candidate
+  figures: []
+- name: 弗雷德里克·沃克
+  name_en: ''
+  names_in_text:
+  - 弗雷德里克·沃克
+  type_hint: work
+  hint_by:
+  - 图版图9.09
+  segments: []
+  lines:
+  - 264
+  sample_sentence: 弗雷德里克·沃克，《白衣女郎》，木刻雕版海报，1871 年。
+  mentions: 1
+  status: candidate
+  figures:
+  - 图9.09
+- name: 情感
+  name_en: ''
+  names_in_text:
+  - 情感
+  type_hint: term
+  hint_by:
+  - 引号内术语
+  segments:
+  - c09.s08.p04
+  lines:
+  - 117
+  sample_sentence: 琼斯的首要观点是装饰源自建筑，这种观点得到了建筑师沃尔特·格罗皮乌斯的赞同，他在1919年包豪斯建筑学派的创建宣言中提出了同样的主张。
+  mentions: 1
+  status: candidate
+  figures: []
+- name: 戈登·马丁
+  name_en: Gordon Martin
+  names_in_text:
+  - 戈登·马丁
+  - Gordon Martin
+  type_hint: person
+  hint_by:
+  - 中文名+括号英文名
+  segments:
+  - c09.s16.p04
+  lines:
+  - 292
+  sample_sentence: 另外还有大量的文献研究了维多利亚时期的排版和商业艺术问题。
+  mentions: 1
+  status: candidate
+  figures: []
+- name: 托马斯·理查德
+  name_en: Thomas Richard
+  names_in_text:
+  - 托马斯·理查德
+  - Thomas Richard
+  type_hint: person
+  hint_by:
+  - 中文名+括号英文名
+  segments:
+  - c09.s16.p03
+  lines:
+  - 290
+  sample_sentence: A Study of the Exhibits of 1851）以及《十九世纪建筑学作家介绍》（Some Architectural Writers of th
+  mentions: 1
+  status: candidate
+  figures: []
+- name: 技能
+  name_en: ''
+  names_in_text:
+  - 技能
+  type_hint: term
+  hint_by:
+  - 引号内术语
+  segments:
+  - c09.s02.p04
+  lines:
+  - 21
+  sample_sentence: 到 1840 年，数个分校在工业城市中成立，扩充了伦敦学校的规模。
+  mentions: 1
+  status: candidate
+  figures: []
+- name: 摩尔
+  name_en: Moorish
+  names_in_text:
+  - 摩尔
+  - Moorish
+  type_hint: term
+  hint_by:
+  - 中文名+括号英文名
+  segments:
+  - c09.s08.p01
+  lines:
+  - 111
+  sample_sentence: 建筑师、设计师和理论家欧文·琼斯（1809—1874年）也是科尔的圈中好友，相对于森佩尔对于装饰的态度，也就是水晶宫时代的英国设计理念分歧，他在1856年《装饰
+  mentions: 1
+  status: candidate
+  figures: []
+- name: 敷岛号
+  name_en: ''
+  names_in_text:
+  - 敷岛号
+  type_hint: term
+  hint_by:
+  - 引号内术语
+  segments:
+  - c09.s11.p03
+  lines:
+  - 171
+  sample_sentence: 英国海军部对造船厂下达的第一项生产任务是1860年的英国皇家海军舰艇“勇士号”（HMS Warrior），这是一艘铁制船身的三桅帆船；紧接着的是1863年的英国
+  mentions: 1
+  status: candidate
+  figures: []
+- name: 昆汀·贝尔
+  name_en: Quentin Bell
+  names_in_text:
+  - 昆汀·贝尔
+  - Quentin Bell
+  type_hint: person
+  hint_by:
+  - 中文名+括号英文名
+  segments:
+  - c09.s16.p03
+  lines:
+  - 290
+  sample_sentence: A Study of the Exhibits of 1851）以及《十九世纪建筑学作家介绍》（Some Architectural Writers of th
+  mentions: 1
+  status: candidate
+  figures: []
+- name: 明显提升英国工业
+  name_en: ''
+  names_in_text:
+  - 明显提升英国工业
+  type_hint: procedure
+  hint_by:
+  - 词尾「工业」
+  segments:
+  - c09.s03.p01
+  lines:
+  - 27
+  sample_sentence: 直至世博会召开，伦敦以及其他地区的设计学校并没有明显提升英国工业的设计水平。
+  mentions: 1
+  status: candidate
+  figures: []
+- name: 普拉姆
+  name_en: J.H. Plumb
+  names_in_text:
+  - 普拉姆
+  - J.H. Plumb
+  type_hint: term
+  hint_by:
+  - 中文名+括号英文名
+  segments:
+  - c09.s16.p03
+  lines:
+  - 290
+  sample_sentence: A Study of the Exhibits of 1851）以及《十九世纪建筑学作家介绍》（Some Architectural Writers of th
+  mentions: 1
+  status: candidate
+  figures: []
+- name: 普金同时代
+  name_en: ''
+  names_in_text:
+  - 普金同时代
+  type_hint: term
+  hint_by:
+  - 词尾「时代」
+  segments:
+  - c09.s04.p05
+  lines:
+  - 65
+  sample_sentence: 查尔斯·巴里爵士（Sir Charles Barry）与普金合作设计了哥特复兴风格的议会大厦（Houses of Parliament），这座建筑充分展示了普金
+  mentions: 1
+  status: candidate
+  figures: []
+- name: 曼彻斯特
+  name_en: Manchester
+  names_in_text:
+  - 曼彻斯特
+  - Manchester
+  type_hint: term
+  hint_by:
+  - 中文名+括号英文名
+  segments:
+  - c09.s02.p05
+  lines:
+  - 23
+  sample_sentence: 1842 到 1852 年间，总共有 21 家公办分校在曼彻斯特（Manchester）、伯明翰（Birmingham）、谢菲尔德（Sheffield）、纽卡斯
+  mentions: 1
+  status: candidate
+  figures: []
+- name: 朗特里可可公司
+  name_en: Rowntree Cocoa
+  names_in_text:
+  - 朗特里可可公司
+  - Rowntree Cocoa
+  type_hint: person
+  hint_by:
+  - 中文名+括号英文名
+  segments:
+  - c09.s14.p07
+  lines:
+  - 273
+  sample_sentence: 英国艺术机构中也存在一些针对海报的偏见。
+  mentions: 1
+  status: candidate
+  figures: []
+- name: 木刻活字技术
+  name_en: ''
+  names_in_text:
+  - 木刻活字技术
+  type_hint: procedure
+  hint_by:
+  - 词尾「技术」
+  segments:
+  - c09.s12.p05
+  lines:
+  - 191
+  sample_sentence: 在所有报纸中，《泰晤士报》持续领跑整个行业，它采用最新的印刷技术，然而其排版方法仍然保守，拒绝在头版和广告中使用图片。
+  mentions: 1
+  status: candidate
+  figures: []
+- name: 未取得英国工业
+  name_en: ''
+  names_in_text:
+  - 未取得英国工业
+  type_hint: procedure
+  hint_by:
+  - 词尾「工业」
+  segments:
+  - c09.s09.p01
+  lines:
+  - 123
+  sample_sentence: 把设计学校的重心放在绘画而不是工坊实践上，这种培养设计师的方式并未取得英国工业所预期的成效，不过仍会时不时地成就一位如克里斯托弗·德雷瑟（1834—1904年）
+  mentions: 1
+  status: candidate
+  figures: []
+- name: 本地工业
+  name_en: ''
+  names_in_text:
+  - 本地工业
+  type_hint: procedure
+  hint_by:
+  - 词尾「工业」
+  segments:
+  - c09.s02.p05
+  lines:
+  - 23
+  sample_sentence: 1842 到 1852 年间，总共有 21 家公办分校在曼彻斯特（Manchester）、伯明翰（Birmingham）、谢菲尔德（Sheffield）、纽卡斯
+  mentions: 1
+  status: candidate
+  figures: []
+- name: 机械院
+  name_en: Machine Court
+  names_in_text:
+  - 机械院
+  - Machine Court
+  type_hint: person
+  hint_by:
+  - 中文名+括号英文名
+  segments:
+  - c09.s05.p05
+  lines:
+  - 85
+  sample_sentence: 本次展览约有14,000名参展商，半数来自 外国，在长达八英里的会场上展出了十万多件独立展品（彩图26）。
+  mentions: 1
+  status: candidate
+  figures: []
+- name: 查尔斯·伊斯特莱克
+  name_en: Charles Eastlake
+  names_in_text:
+  - 查尔斯·伊斯特莱克
+  - Charles Eastlake
+  type_hint: person
+  hint_by:
+  - 中文名+括号英文名
+  segments:
+  - c09.s04.p03
+  lines:
+  - 61
+  sample_sentence: 1836年，普金出版了一本蚀刻版画合集《对 照》（Contrasts），对中世纪城镇与现代工业城市的优点进行了对比。
+  mentions: 1
+  status: candidate
+  figures: []
+- name: 查尔斯·巴里爵士
+  name_en: Sir Charles Barry
+  names_in_text:
+  - 查尔斯·巴里爵士
+  - Sir Charles Barry
+  type_hint: person
+  hint_by:
+  - 中文名+括号英文名
+  segments:
+  - c09.s04.p05
+  lines:
+  - 65
+  sample_sentence: 查尔斯·巴里爵士（Sir Charles Barry）与普金合作设计了哥特复兴风格的议会大厦（Houses of Parliament），这座建筑充分展示了普金
+  mentions: 1
+  status: candidate
+  figures: []
+- name: 植物学家
+  name_en: ''
+  names_in_text:
+  - 植物学家
+  type_hint: term
+  hint_by:
+  - 引号内术语
+  segments:
+  - c09.s09.p02
+  lines:
+  - 125
+  sample_sentence: 1847年，13岁的德雷瑟进入伦敦的老艺术学校，虽然当时的学校开始采取一系列改革措施， 但是在1854年之前还都是附属机构。
+  mentions: 1
+  status: candidate
+  figures: []
+- name: 水晶宫
+  name_en: ''
+  names_in_text:
+  - 水晶宫
+  type_hint: term
+  hint_by:
+  - 引号内术语
+  segments:
+  - c09.s01.p03
+  lines:
+  - 11
+  sample_sentence: “水晶宫”是第一届世界博览会的主场馆，它的名字源于英国幽默杂志《Punch》的一位编辑对于约瑟夫·帕克斯顿（Joseph Paxton）所设计的这座怪异工业建筑
+  mentions: 1
+  status: candidate
+  figures: []
+- name: 沃特·凯恩
+  name_en: Walter Crane
+  names_in_text:
+  - 沃特·凯恩
+  - Walter Crane
+  type_hint: person
+  hint_by:
+  - 中文名+括号英文名
+  segments:
+  - c09.s14.p07
+  lines:
+  - 273
+  sample_sentence: 英国艺术机构中也存在一些针对海报的偏见。
+  mentions: 1
+  status: candidate
+  figures: []
+- name: 法辛
+  name_en: ''
+  names_in_text:
+  - 法辛
+  type_hint: term
+  hint_by:
+  - 引号内术语
+  segments:
+  - c09.s10.p01
+  lines:
+  - 147
+  sample_sentence: 的标准，小型工坊中独立的机械师是不能算作设计师的，然而这并不能否定他们连续创作出杰出的新成果。
+  mentions: 1
+  status: candidate
+  figures: []
+- name: 波斯
+  name_en: ''
+  names_in_text:
+  - 波斯
+  type_hint: term
+  hint_by:
+  - 引号内术语
+  segments:
+  - c09.s09.p06
+  lines:
+  - 141
+  sample_sentence: 德雷瑟在他感兴趣的各种文化类型装饰品中，对日本设计的兴趣尤其深厚，他在1876年作为英国政府的代表出访日本。
+  mentions: 1
+  status: candidate
+  figures: []
+- name: 漫游者
+  name_en: ''
+  names_in_text:
+  - 漫游者
+  type_hint: term
+  hint_by:
+  - 引号内术语
+  segments:
+  - c09.s10.p01
+  lines:
+  - 147
+  sample_sentence: 的标准，小型工坊中独立的机械师是不能算作设计师的，然而这并不能否定他们连续创作出杰出的新成果。
+  mentions: 1
+  status: candidate
+  figures: []
+- name: 燃气水晶吊灯
+  name_en: Gas Chandelier
+  names_in_text:
+  - 燃气水晶吊灯
+  - Gas Chandelier
+  type_hint: person
+  hint_by:
+  - 中文名+括号英文名
+  segments:
+  - c09.s05.p06
+  lines:
+  - 87
+  sample_sentence: 展览和目录册中的很多展品带有典型维多利亚式设计的特点：过度繁杂的装饰或装修、经不起推敲和蹩脚的仿古风格、很多展品运用廉价材料以及在产品中套用人物形象强调叙事情节
+  mentions: 1
+  status: candidate
+  figures: []
+- name: 特定时代
+  name_en: ''
+  names_in_text:
+  - 特定时代
+  type_hint: term
+  hint_by:
+  - 词尾「时代」
+  segments:
+  - c09.s09.p04
+  lines:
+  - 129
+  sample_sentence: 除了在设计领域的大量工作，德雷瑟还发表过与设计相关的书籍和文章，并尝试过几次批发零售生意。
+  mentions: 1
+  status: candidate
+  figures: []
+- name: 特选委员会
+  name_en: Select Committee on Arts and Manufactures
+  names_in_text:
+  - 特选委员会
+  - Select Committee on Arts and Manufactures
+  type_hint: person
+  hint_by:
+  - 中文名+括号英文名
+  segments:
+  - c09.s02.p01
+  lines:
+  - 15
+  sample_sentence: 1849年提请召开世界博览会的决议实际要追溯到1835年，当时的英国政府感受到法国出口产品对于本国经济的威胁，于是成立了艺术与制造特选委员会（Select Co
+  mentions: 1
+  status: candidate
+  figures: []
+- name: 玛西亚·波因顿
+  name_en: Marcia Pointon
+  names_in_text:
+  - 玛西亚·波因顿
+  - Marcia Pointon
+  type_hint: person
+  hint_by:
+  - 中文名+括号英文名
+  segments:
+  - c09.s16.p03
+  lines:
+  - 290
+  sample_sentence: A Study of the Exhibits of 1851）以及《十九世纪建筑学作家介绍》（Some Architectural Writers of th
+  mentions: 1
+  status: candidate
+  figures: []
+- name: 现代工业
+  name_en: ''
+  names_in_text:
+  - 现代工业
+  type_hint: procedure
+  hint_by:
+  - 词尾「工业」
+  segments:
+  - c09.s04.p03
+  lines:
+  - 61
+  sample_sentence: 1836年，普金出版了一本蚀刻版画合集《对 照》（Contrasts），对中世纪城镇与现代工业城市的优点进行了对比。
+  mentions: 1
+  status: candidate
+  figures: []
+- name: 理查德·特维辛克思
+  name_en: Richard Trevithiks
+  names_in_text:
+  - 理查德·特维辛克思
+  - Richard Trevithiks
+  type_hint: person
+  hint_by:
+  - 中文名+括号英文名
+  segments:
+  - c09.s10.p01
+  lines:
+  - 147
+  sample_sentence: 的标准，小型工坊中独立的机械师是不能算作设计师的，然而这并不能否定他们连续创作出杰出的新成果。
+  mentions: 1
+  status: candidate
+  figures: []
+- name: 理查德·瑞德格瑞福
+  name_en: Richard Redgrave
+  names_in_text:
+  - 理查德·瑞德格瑞福
+  - Richard Redgrave
+  type_hint: person
+  hint_by:
+  - 中文名+括号英文名+生卒年1804—1888
+  segments:
+  - c09.s03.p04
+  lines:
+  - 44
+  sample_sentence: 1847年，科尔创建了英国最早的设计公司之一——萨默利艺术产品公司（Summerly's Art Manufactures），希望借此机会重扬“将最好的艺术与日
+  mentions: 1
+  status: candidate
+  figures: []
+- name: 理论家戈特弗里德·森佩尔
+  name_en: Gottfried Semper
+  names_in_text:
+  - 理论家戈特弗里德·森佩尔
+  - Gottfried Semper
+  type_hint: person
+  hint_by:
+  - 中文名+括号英文名+生卒年1803—1879
+  segments:
+  - c09.s07.p01
+  lines:
+  - 103
+  sample_sentence: 科尔在尝试课程设计的初期更倾向于制造实践的训练，德国建筑师和理论家戈特弗里德·森佩尔（Gottfried Semper, 1803—1879年）为他提供了帮助。
+  mentions: 1
+  status: candidate
+  figures: []
+- name: 皇家学院
+  name_en: Royal Academy
+  names_in_text:
+  - 皇家学院
+  - Royal Academy
+  type_hint: person
+  hint_by:
+  - 中文名+括号英文名
+  segments:
+  - c09.s14.p04
+  lines:
+  - 267
+  sample_sentence: 克·沃克（Frederick Walker, 1840—1875年）是一个例外，他认为海报可能发展成为一种新的艺术形式。
+  mentions: 1
+  status: candidate
+  figures: []
+- name: 皇家木偶剧院
+  name_en: ''
+  names_in_text:
+  - 皇家木偶剧院
+  type_hint: work
+  hint_by:
+  - 图版图9.08
+  segments: []
+  lines:
+  - 257
+  sample_sentence: 皇家木偶剧院，海报，1854 年。
+  mentions: 1
+  status: candidate
+  figures:
+  - 图9.08
+- name: 皮尔斯肥皂
+  name_en: Pears Soap
+  names_in_text:
+  - 皮尔斯肥皂
+  - Pears Soap
+  type_hint: person
+  hint_by:
+  - 中文名+括号英文名
+  segments:
+  - c09.s14.p05
+  lines:
+  - 269
+  sample_sentence: 在这幅海报中，图画与剧本标题共同营造出视觉效果。
+  mentions: 1
+  status: candidate
+  figures: []
+- name: 真干净
+  name_en: ''
+  names_in_text:
+  - 真干净
+  type_hint: term
+  hint_by:
+  - 引号内术语
+  segments:
+  - c09.s14.p06
+  lines:
+  - 271
+  sample_sentence: 英国广告商们由于没有意识到海报作为一种图形媒介所具有的美学价值，习惯更多依靠正宗可靠的学院派画作，因此设计出的海报形式单调乏味。
+  mentions: 1
+  status: candidate
+  figures: []
+- name: 研究文献包括斯图亚特·杜兰特
+  name_en: Stuart Durant
+  names_in_text:
+  - 研究文献包括斯图亚特·杜兰特
+  - Stuart Durant
+  type_hint: person
+  hint_by:
+  - 中文名+括号英文名
+  segments:
+  - c09.s16.p03
+  lines:
+  - 290
+  sample_sentence: A Study of the Exhibits of 1851）以及《十九世纪建筑学作家介绍》（Some Architectural Writers of th
+  mentions: 1
+  status: candidate
+  figures: []
+- name: 研究维多利亚时期
+  name_en: ''
+  names_in_text:
+  - 研究维多利亚时期
+  type_hint: term
+  hint_by:
+  - 词尾「时期」
+  segments:
+  - c09.s16.p01
+  lines:
+  - 286
+  sample_sentence: 关于首届世界博览会和英国维多利亚时期设计文化有众多文献可以参考。
+  mentions: 1
+  status: candidate
+  figures: []
+- name: 科学技术
+  name_en: ''
+  names_in_text:
+  - 科学技术
+  type_hint: procedure
+  hint_by:
+  - 词尾「技术」
+  segments:
+  - c09.s01.p01
+  lines:
+  - 7
+  sample_sentence: 1851年5月，万国工业博览会（The Great Exhibition of the Works of Industry of All Nations）在位于
+  mentions: 1
+  status: candidate
+  figures: []
+- name: 科尼利厄斯
+  name_en: Cornelius
+  names_in_text:
+  - 科尼利厄斯
+  - Cornelius
+  type_hint: term
+  hint_by:
+  - 中文名+括号英文名
+  segments:
+  - c09.s05.p06
+  lines:
+  - 87
+  sample_sentence: 展览和目录册中的很多展品带有典型维多利亚式设计的特点：过度繁杂的装饰或装修、经不起推敲和蹩脚的仿古风格、很多展品运用廉价材料以及在产品中套用人物形象强调叙事情节
+  mentions: 1
+  status: candidate
+  figures: []
+- name: 空想家
+  name_en: ''
+  names_in_text:
+  - 空想家
+  type_hint: term
+  hint_by:
+  - 引号内术语
+  segments:
+  - c09.s05.p06
+  lines:
+  - 87
+  sample_sentence: 展览和目录册中的很多展品带有典型维多利亚式设计的特点：过度繁杂的装饰或装修、经不起推敲和蹩脚的仿古风格、很多展品运用廉价材料以及在产品中套用人物形象强调叙事情节
+  mentions: 1
+  status: candidate
+  figures: []
+- name: 第一位工业
+  name_en: ''
+  names_in_text:
+  - 第一位工业
+  type_hint: procedure
+  hint_by:
+  - 词尾「工业」
+  segments:
+  - c09.s16.p03
+  lines:
+  - 290
+  sample_sentence: A Study of the Exhibits of 1851）以及《十九世纪建筑学作家介绍》（Some Architectural Writers of th
+  mentions: 1
+  status: candidate
+  figures: []
+- name: 约瑟夫·帕克斯顿
+  name_en: Joseph Paxton
+  names_in_text:
+  - 约瑟夫·帕克斯顿
+  - Joseph Paxton
+  type_hint: person
+  hint_by:
+  - 中文名+括号英文名
+  segments:
+  - c09.s01.p03
+  lines:
+  - 11
+  sample_sentence: “水晶宫”是第一届世界博览会的主场馆，它的名字源于英国幽默杂志《Punch》的一位编辑对于约瑟夫·帕克斯顿（Joseph Paxton）所设计的这座怪异工业建筑
+  mentions: 1
+  status: candidate
+  figures:
+  - 图9.03
+- name: 约翰·哈德曼
+  name_en: John Hardman
+  names_in_text:
+  - 约翰·哈德曼
+  - John Hardman
+  type_hint: person
+  hint_by:
+  - 中文名+括号英文名
+  segments:
+  - c09.s04.p04
+  lines:
+  - 63
+  sample_sentence: 除了建筑，普金不仅仅设计了礼拜仪式所用的物品，还包括许多建筑上的小型元素，比如锁、铰链和钉子。
+  mentions: 1
+  status: candidate
+  figures: []
+- name: 约翰·埃弗雷特·米莱斯
+  name_en: ''
+  names_in_text:
+  - 约翰·埃弗雷特·米莱斯
+  type_hint: work
+  hint_by:
+  - 图版图9.10
+  segments: []
+  lines:
+  - 279
+  sample_sentence: 约翰·埃弗雷特·米莱斯，《皮尔斯公司的肥皂》，海报，1888 年。版权信息：Victoria and Albert Museum, London
+  mentions: 1
+  status: candidate
+  figures:
+  - 图9.10
+- name: 约翰·埃弗雷特·米莱斯爵士
+  name_en: Sir John Everett Millais
+  names_in_text:
+  - 约翰·埃弗雷特·米莱斯爵士
+  - Sir John Everett Millais
+  type_hint: person
+  hint_by:
+  - 中文名+括号英文名
+  segments:
+  - c09.s14.p05
+  lines:
+  - 269
+  sample_sentence: 在这幅海报中，图画与剧本标题共同营造出视觉效果。
+  mentions: 1
+  status: candidate
+  figures: []
+- name: 约翰·布鲁尔
+  name_en: John Brewer
+  names_in_text:
+  - 约翰·布鲁尔
+  - John Brewer
+  type_hint: person
+  hint_by:
+  - 中文名+括号英文名
+  segments:
+  - c09.s16.p03
+  lines:
+  - 290
+  sample_sentence: A Study of the Exhibits of 1851）以及《十九世纪建筑学作家介绍》（Some Architectural Writers of th
+  mentions: 1
+  status: candidate
+  figures: []
+- name: 约翰·肯普·斯塔里
+  name_en: John Kemp Starley
+  names_in_text:
+  - 约翰·肯普·斯塔里
+  - John Kemp Starley
+  type_hint: person
+  hint_by:
+  - 中文名+括号英文名+生卒年1854—1901
+  segments:
+  - c09.s10.p01
+  lines:
+  - 147
+  sample_sentence: 的标准，小型工坊中独立的机械师是不能算作设计师的，然而这并不能否定他们连续创作出杰出的新成果。
+  mentions: 1
+  status: candidate
+  figures: []
+- name: 纹章
+  name_en: Heraldic
+  names_in_text:
+  - 纹章
+  - Heraldic
+  type_hint: term
+  hint_by:
+  - 中文名+括号英文名
+  segments:
+  - c09.s12.p03
+  lines:
+  - 187
+  sample_sentence: 这些设计不仅在字体上加入过度的花体字或复杂的装饰，有时甚至扭曲了它们本身的形态和比例。
+  mentions: 1
+  status: candidate
+  figures: []
+- name: 纽卡斯尔
+  name_en: Newcastle
+  names_in_text:
+  - 纽卡斯尔
+  - Newcastle
+  type_hint: term
+  hint_by:
+  - 中文名+括号英文名
+  segments:
+  - c09.s02.p05
+  lines:
+  - 23
+  sample_sentence: 1842 到 1852 年间，总共有 21 家公办分校在曼彻斯特（Manchester）、伯明翰（Birmingham）、谢菲尔德（Sheffield）、纽卡斯
+  mentions: 1
+  status: candidate
+  figures: []
+- name: 美国内战时期
+  name_en: ''
+  names_in_text:
+  - 美国内战时期
+  type_hint: term
+  hint_by:
+  - 词尾「时期」
+  segments:
+  - c09.s11.p05
+  lines:
+  - 179
+  sample_sentence: 进从中世纪一直沿用至今的火炮武器。
+  mentions: 1
+  status: candidate
+  figures: []
+- name: 考文垂
+  name_en: Coventry
+  names_in_text:
+  - 考文垂
+  - Coventry
+  type_hint: term
+  hint_by:
+  - 中文名+括号英文名
+  segments:
+  - c09.s02.p05
+  lines:
+  - 23
+  sample_sentence: 1842 到 1852 年间，总共有 21 家公办分校在曼彻斯特（Manchester）、伯明翰（Birmingham）、谢菲尔德（Sheffield）、纽卡斯
+  mentions: 1
+  status: candidate
+  figures: []
+- name: 而且获得德国耶拿
+  name_en: Jena
+  names_in_text:
+  - 而且获得德国耶拿
+  - Jena
+  type_hint: term
+  hint_by:
+  - 中文名+括号英文名
+  segments:
+  - c09.s09.p02
+  lines:
+  - 125
+  sample_sentence: 1847年，13岁的德雷瑟进入伦敦的老艺术学校，虽然当时的学校开始采取一系列改革措施， 但是在1854年之前还都是附属机构。
+  mentions: 1
+  status: candidate
+  figures: []
+- name: 艺术
+  name_en: ''
+  names_in_text:
+  - 艺术
+  type_hint: term
+  hint_by:
+  - 引号内术语
+  segments:
+  - c09.s07.p01
+  lines:
+  - 103
+  sample_sentence: 科尔在尝试课程设计的初期更倾向于制造实践的训练，德国建筑师和理论家戈特弗里德·森佩尔（Gottfried Semper, 1803—1879年）为他提供了帮助。
+  mentions: 1
+  status: candidate
+  figures: []
+- name: 艺术产品
+  name_en: ''
+  names_in_text:
+  - 艺术产品
+  type_hint: term
+  hint_by:
+  - 引号内术语
+  segments:
+  - c09.s09.p01
+  lines:
+  - 123
+  sample_sentence: 把设计学校的重心放在绘画而不是工坊实践上，这种培养设计师的方式并未取得英国工业所预期的成效，不过仍会时不时地成就一位如克里斯托弗·德雷瑟（1834—1904年）
+  mentions: 1
+  status: candidate
+  figures: []
+- name: 艺术学院
+  name_en: College of Applied Art
+  names_in_text:
+  - 艺术学院
+  - College of Applied Art
+  type_hint: term
+  hint_by:
+  - 中文名+括号英文名
+  segments:
+  - c09.s06.p02
+  lines:
+  - 95
+  sample_sentence: 展会后不久，科尔与阿尔伯特亲王商讨，制订了一系列计划：购入南肯辛顿（SouthKensington）的一块土地、建造一座产品博物馆，将设计学校改建为应用艺术学院
+  mentions: 1
+  status: candidate
+  figures: []
+- name: 艺术家约翰·考克特·霍斯利
+  name_en: John Callcott Horsley
+  names_in_text:
+  - 艺术家约翰·考克特·霍斯利
+  - John Callcott Horsley
+  type_hint: person
+  hint_by:
+  - 中文名+括号英文名+生卒年1817—1903
+  segments:
+  - c09.s03.p02
+  lines:
+  - 29
+  sample_sentence: 由于不满儿童书籍的质量，他化名费列克斯·萨默利（Felix Summerly）创作了一系列包含知名艺术家绘制插图的幼儿图书。
+  mentions: 1
+  status: candidate
+  figures: []
+- name: 艺术家范尼·麦克兰
+  name_en: Fanny Mclan
+  names_in_text:
+  - 艺术家范尼·麦克兰
+  - Fanny Mclan
+  type_hint: person
+  hint_by:
+  - 中文名+括号英文名+生卒年1814—1897
+  segments:
+  - c09.s02.p04
+  lines:
+  - 21
+  sample_sentence: 到 1840 年，数个分校在工业城市中成立，扩充了伦敦学校的规模。
+  mentions: 1
+  status: candidate
+  figures: []
+- name: 艺术总监
+  name_en: ''
+  names_in_text:
+  - 艺术总监
+  type_hint: term
+  hint_by:
+  - 引号内术语
+  segments:
+  - c09.s12.p07
+  lines:
+  - 195
+  sample_sentence: 以《伦敦新闻画报》为代表的每周画报的出版需要艺术师、木刻工、排版工、排字工和出版人等更多工种，这就引出了艺术总监这一需要 负责整个出版流程的新职位。
+  mentions: 1
+  status: candidate
+  figures: []
+- name: 艺术编辑
+  name_en: ''
+  names_in_text:
+  - 艺术编辑
+  type_hint: term
+  hint_by:
+  - 引号内术语
+  segments:
+  - c09.s12.p07
+  lines:
+  - 195
+  sample_sentence: 以《伦敦新闻画报》为代表的每周画报的出版需要艺术师、木刻工、排版工、排字工和出版人等更多工种，这就引出了艺术总监这一需要 负责整个出版流程的新职位。
+  mentions: 1
+  status: candidate
+  figures: []
+- name: 英国官员亨利·科尔
+  name_en: Henry Cole
+  names_in_text:
+  - 英国官员亨利·科尔
+  - Henry Cole
+  type_hint: person
+  hint_by:
+  - 中文名+括号英文名
+  segments:
+  - c09.s01.p03
+  lines:
+  - 11
+  sample_sentence: “水晶宫”是第一届世界博览会的主场馆，它的名字源于英国幽默杂志《Punch》的一位编辑对于约瑟夫·帕克斯顿（Joseph Paxton）所设计的这座怪异工业建筑
+  mentions: 1
+  status: candidate
+  figures: []
+- name: 英国维多利亚时期
+  name_en: ''
+  names_in_text:
+  - 英国维多利亚时期
+  type_hint: term
+  hint_by:
+  - 词尾「时期」
+  segments:
+  - c09.s16.p01
+  lines:
+  - 286
+  sample_sentence: 关于首届世界博览会和英国维多利亚时期设计文化有众多文献可以参考。
+  mentions: 1
+  status: candidate
+  figures: []
+- name: 英国设计教育体系
+  name_en: ''
+  names_in_text:
+  - 英国设计教育体系
+  type_hint: term
+  hint_by:
+  - 词尾「体系」
+  segments:
+  - c09.s07.p03
+  lines:
+  - 107
+  sample_sentence: 在经历了改进英国设计教育体系的种种尝试后，特别是车间教学的相关改革，森佩尔已经精疲力竭，并于1855年离开英国，到苏黎世联邦理工学院（Zurich Polyte
+  mentions: 1
+  status: candidate
+  figures: []
+- name: 范尼·帕斯
+  name_en: Vanni Pasca
+  names_in_text:
+  - 范尼·帕斯
+  - Vanni Pasca
+  type_hint: person
+  hint_by:
+  - 中文名+括号英文名
+  segments:
+  - c09.s16.p03
+  lines:
+  - 290
+  sample_sentence: A Study of the Exhibits of 1851）以及《十九世纪建筑学作家介绍》（Some Architectural Writers of th
+  mentions: 1
+  status: candidate
+  figures: []
+- name: 菲利普·梅格斯
+  name_en: Philip Meggs
+  names_in_text:
+  - 菲利普·梅格斯
+  - Philip Meggs
+  type_hint: person
+  hint_by:
+  - 中文名+括号英文名
+  segments:
+  - c09.s16.p04
+  lines:
+  - 292
+  sample_sentence: 另外还有大量的文献研究了维多利亚时期的排版和商业艺术问题。
+  mentions: 1
+  status: candidate
+  figures: []
+- name: 菲茨·库克
+  name_en: H.Fitz Cook
+  names_in_text:
+  - 菲茨·库克
+  - H.Fitz Cook
+  type_hint: person
+  hint_by:
+  - 中文名+括号英文名
+  segments:
+  - c09.s05.p06
+  lines:
+  - 87
+  sample_sentence: 展览和目录册中的很多展品带有典型维多利亚式设计的特点：过度繁杂的装饰或装修、经不起推敲和蹩脚的仿古风格、很多展品运用廉价材料以及在产品中套用人物形象强调叙事情节
+  mentions: 1
+  status: candidate
+  figures: []
+- name: 萨默利艺术产品公司
+  name_en: Summerly's Art Manufactures
+  names_in_text:
+  - 萨默利艺术产品公司
+  - Summerly's Art Manufactures
+  type_hint: term
+  hint_by:
+  - 中文名+括号英文名
+  segments:
+  - c09.s03.p04
+  lines:
+  - 44
+  sample_sentence: 1847年，科尔创建了英国最早的设计公司之一——萨默利艺术产品公司（Summerly's Art Manufactures），希望借此机会重扬“将最好的艺术与日
+  mentions: 1
+  status: candidate
+  figures: []
+- name: 装饰品艺术
+  name_en: ''
+  names_in_text:
+  - 装饰品艺术
+  type_hint: term
+  hint_by:
+  - 引号内术语
+  segments:
+  - c09.s02.p03
+  lines:
+  - 19
+  sample_sentence: 设计学校的成立也许是特选委员会调查与建议所能实现的最重要成就，其目的在于培养设计师，而不是像传统艺术学院一样培养艺术家。
+  mentions: 1
+  status: candidate
+  figures: []
+- name: 装饰规则
+  name_en: ''
+  names_in_text:
+  - 装饰规则
+  type_hint: term
+  hint_by:
+  - 引号内术语
+  segments:
+  - c09.s02.p03
+  lines:
+  - 19
+  sample_sentence: 设计学校的成立也许是特选委员会调查与建议所能实现的最重要成就，其目的在于培养设计师，而不是像传统艺术学院一样培养艺术家。
+  mentions: 1
+  status: candidate
+  figures: []
+- name: 西班牙格拉纳达
+  name_en: Granada
+  names_in_text:
+  - 西班牙格拉纳达
+  - Granada
+  type_hint: term
+  hint_by:
+  - 中文名+括号英文名
+  segments:
+  - c09.s08.p01
+  lines:
+  - 111
+  sample_sentence: 建筑师、设计师和理论家欧文·琼斯（1809—1874年）也是科尔的圈中好友，相对于森佩尔对于装饰的态度，也就是水晶宫时代的英国设计理念分歧，他在1856年《装饰
+  mentions: 1
+  status: candidate
+  figures: []
+- name: 议会大厦
+  name_en: Houses of Parliament
+  names_in_text:
+  - 议会大厦
+  - Houses of Parliament
+  type_hint: term
+  hint_by:
+  - 中文名+括号英文名
+  segments:
+  - c09.s04.p05
+  lines:
+  - 65
+  sample_sentence: 查尔斯·巴里爵士（Sir Charles Barry）与普金合作设计了哥特复兴风格的议会大厦（Houses of Parliament），这座建筑充分展示了普金
+  mentions: 1
+  status: candidate
+  figures: []
+- name: 设计文化
+  name_en: ''
+  names_in_text:
+  - 设计文化
+  type_hint: procedure
+  hint_by:
+  - 词尾「文化」
+  segments:
+  - c09.s16.p01
+  lines:
+  - 286
+  sample_sentence: 关于首届世界博览会和英国维多利亚时期设计文化有众多文献可以参考。
+  mentions: 1
+  status: candidate
+  figures: []
+- name: 谢菲尔德
+  name_en: Sheffield
+  names_in_text:
+  - 谢菲尔德
+  - Sheffield
+  type_hint: term
+  hint_by:
+  - 中文名+括号英文名
+  segments:
+  - c09.s02.p05
+  lines:
+  - 23
+  sample_sentence: 1842 到 1852 年间，总共有 21 家公办分校在曼彻斯特（Manchester）、伯明翰（Birmingham）、谢菲尔德（Sheffield）、纽卡斯
+  mentions: 1
+  status: candidate
+  figures: []
+- name: 贝格斯塔夫兄弟
+  name_en: ''
+  names_in_text:
+  - 贝格斯塔夫兄弟
+  type_hint: term
+  hint_by:
+  - 引号内术语
+  segments:
+  - c09.s14.p07
+  lines:
+  - 273
+  sample_sentence: 英国艺术机构中也存在一些针对海报的偏见。
+  mentions: 1
+  status: candidate
+  figures: []
+- name: 购入南肯辛顿
+  name_en: SouthKensington
+  names_in_text:
+  - 购入南肯辛顿
+  - SouthKensington
+  type_hint: term
+  hint_by:
+  - 中文名+括号英文名
+  segments:
+  - c09.s06.p02
+  lines:
+  - 95
+  sample_sentence: 展会后不久，科尔与阿尔伯特亲王商讨，制订了一系列计划：购入南肯辛顿（SouthKensington）的一块土地、建造一座产品博物馆，将设计学校改建为应用艺术学院
+  mentions: 1
+  status: candidate
+  figures: []
+- name: 贺瑞斯·沃普尔
+  name_en: Horace Walpole
+  names_in_text:
+  - 贺瑞斯·沃普尔
+  - Horace Walpole
+  type_hint: person
+  hint_by:
+  - 中文名+括号英文名
+  segments:
+  - c09.s04.p02
+  lines:
+  - 59
+  sample_sentence: 式风格不仅仅是一种简单的图形样式。
+  mentions: 1
+  status: candidate
+  figures: []
+- name: 跨时代
+  name_en: ''
+  names_in_text:
+  - 跨时代
+  type_hint: term
+  hint_by:
+  - 词尾「时代」
+  segments:
+  - c09.s11.p03
+  lines:
+  - 171
+  sample_sentence: 英国海军部对造船厂下达的第一项生产任务是1860年的英国皇家海军舰艇“勇士号”（HMS Warrior），这是一艘铁制船身的三桅帆船；紧接着的是1863年的英国
+  mentions: 1
+  status: candidate
+  figures: []
+- name: 路易丝·佩伯里克
+  name_en: Louise Purbrick
+  names_in_text:
+  - 路易丝·佩伯里克
+  - Louise Purbrick
+  type_hint: person
+  hint_by:
+  - 中文名+括号英文名
+  segments:
+  - c09.s16.p03
+  lines:
+  - 290
+  sample_sentence: A Study of the Exhibits of 1851）以及《十九世纪建筑学作家介绍》（Some Architectural Writers of th
+  mentions: 1
+  status: candidate
+  figures: []
+- name: 达德利·哈迪
+  name_en: Dudley Hardy
+  names_in_text:
+  - 达德利·哈迪
+  - Dudley Hardy
+  type_hint: person
+  hint_by:
+  - 中文名+括号英文名+生卒年1866—1922
+  segments:
+  - c09.s14.p07
+  lines:
+  - 273
+  sample_sentence: 英国艺术机构中也存在一些针对海报的偏见。
+  mentions: 1
+  status: candidate
+  figures: []
+- name: 运往伦敦海德公园
+  name_en: Hyde Park
+  names_in_text:
+  - 运往伦敦海德公园
+  - Hyde Park
+  type_hint: person
+  hint_by:
+  - 中文名+括号英文名
+  segments:
+  - c09.s05.p04
+  lines:
+  - 83
+  sample_sentence: 科尔在创办《设计与制造学报》的同年提出举办年度国家展览的倡议，作为先前皇家艺术协会所开办展览的补充。
+  mentions: 1
+  status: candidate
+  figures: []
+- name: 通过尝试教授工业
+  name_en: ''
+  names_in_text:
+  - 通过尝试教授工业
+  type_hint: procedure
+  hint_by:
+  - 词尾「工业」
+  segments:
+  - c09.s06.p04
+  lines:
+  - 99
+  sample_sentence: 科尔在政府连任至1873年，当他出席1864年的特选委员会时，艺术学校的规模已经达到90所，培养约16,000名学生，同时专为贫困人群提供艺术教育的学校也接收了
+  mentions: 1
+  status: candidate
+  figures: []
+- name: 造船工业
+  name_en: ''
+  names_in_text:
+  - 造船工业
+  type_hint: procedure
+  hint_by:
+  - 词尾「工业」
+  segments:
+  - c09.s11.p01
+  lines:
+  - 167
+  sample_sentence: 工程师伊桑巴德·金德姆·布鲁内尔成功设计了蒸汽船之后，英国造船行业受到巨大鼓舞，英国在19世纪发展出了当时世界上最大的造船工业。
+  mentions: 1
+  status: candidate
+  figures: []
+- name: 邓禄普
+  name_en: J. B. Dunlop
+  names_in_text:
+  - 邓禄普
+  - J. B. Dunlop
+  type_hint: person
+  hint_by:
+  - 中文名+括号英文名+生卒年1840—1921
+  segments:
+  - c09.s10.p01
+  lines:
+  - 147
+  sample_sentence: 的标准，小型工坊中独立的机械师是不能算作设计师的，然而这并不能否定他们连续创作出杰出的新成果。
+  mentions: 1
+  status: candidate
+  figures: []
+- name: 野蛮部落
+  name_en: ''
+  names_in_text:
+  - 野蛮部落
+  type_hint: term
+  hint_by:
+  - 引号内术语
+  segments:
+  - c09.s08.p02
+  lines:
+  - 113
+  sample_sentence: 《装饰法则》收纳了112幅平版印刷的彩页， 它是维多利亚时代彩色印刷的一本奇妙之作（彩图27）。
+  mentions: 1
+  status: candidate
+  figures: []
+- name: 铎黑体字
+  name_en: Old Tudor Black
+  names_in_text:
+  - 铎黑体字
+  - Old Tudor Black
+  type_hint: person
+  hint_by:
+  - 中文名+括号英文名
+  segments:
+  - c09.s12.p04
+  lines:
+  - 189
+  sample_sentence: 直到19世纪威廉·莫里斯设计的字型之前，英国铸造厂生产出来的字型都大同小异。
+  mentions: 1
+  status: candidate
+  figures: []
+- name: 阳光香皂
+  name_en: ''
+  names_in_text:
+  - 阳光香皂
+  type_hint: term
+  hint_by:
+  - 引号内术语
+  segments:
+  - c09.s14.p06
+  lines:
+  - 271
+  sample_sentence: 英国广告商们由于没有意识到海报作为一种图形媒介所具有的美学价值，习惯更多依靠正宗可靠的学院派画作，因此设计出的海报形式单调乏味。
+  mentions: 1
+  status: candidate
+  figures: []
+- name: 阿姆斯特朗公司
+  name_en: W. G. Armstrong
+  names_in_text:
+  - 阿姆斯特朗公司
+  - W. G. Armstrong
+  type_hint: term
+  hint_by:
+  - 中文名+括号英文名
+  segments:
+  - c09.s11.p04
+  lines:
+  - 173
+  sample_sentence: W. G. 阿姆斯特朗公司（W. G. Armstrong）是泰晤士钢铁公司的竞争对手，在19世纪90年代把海军舰船纳入自己的军备产品生产范围。
+  mentions: 1
+  status: candidate
+  figures: []
+- name: 阿尔伯特博物馆
+  name_en: ''
+  names_in_text:
+  - 阿尔伯特博物馆
+  type_hint: term
+  hint_by:
+  - 引号内术语
+  segments:
+  - c09.s06.p02
+  lines:
+  - 95
+  sample_sentence: 展会后不久，科尔与阿尔伯特亲王商讨，制订了一系列计划：购入南肯辛顿（SouthKensington）的一块土地、建造一座产品博物馆，将设计学校改建为应用艺术学院
+  mentions: 1
+  status: candidate
+  figures: []
+- name: 雷利公司
+  name_en: Raleigh Company
+  names_in_text:
+  - 雷利公司
+  - Raleigh Company
+  type_hint: person
+  hint_by:
+  - 中文名+括号英文名
+  segments:
+  - c09.s10.p01
+  lines:
+  - 147
+  sample_sentence: 的标准，小型工坊中独立的机械师是不能算作设计师的，然而这并不能否定他们连续创作出杰出的新成果。
+  mentions: 1
+  status: candidate
+  figures: []
+- name: 霍华德·莱瑟恩
+  name_en: Howard Leathlean
+  names_in_text:
+  - 霍华德·莱瑟恩
+  - Howard Leathlean
+  type_hint: person
+  hint_by:
+  - 中文名+括号英文名
+  segments:
+  - c09.s16.p04
+  lines:
+  - 292
+  sample_sentence: 另外还有大量的文献研究了维多利亚时期的排版和商业艺术问题。
+  mentions: 1
+  status: candidate
+  figures: []

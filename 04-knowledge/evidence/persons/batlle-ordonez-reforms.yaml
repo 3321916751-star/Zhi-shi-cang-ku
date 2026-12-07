@@ -1,0 +1,32 @@
+# 证据表 · batlle-ordonez-reforms
+# 生成：scripts/build_evidence.py（evidence_id / source_id / source_span / original_quote 不要手改）
+# 手填：field =「<字段组>/<项目>」，claim_scope = 五级之一
+# 空 field 或空 claim_scope 视为未登记，check_evidence.py 报 E。
+schema_version: 1
+kind: evidence-table
+ku_id: persons/batlle-ordonez-reforms.md
+ku_type: person
+doc_id: ch30-latin-america-south
+independence_group: book_ch30-latin-america-south
+evidence:
+- evidence_id: evd-batlle-ordonez-reforms-001
+  field: 创作过程/主政
+  source_id: ch30-latin-america-south
+  source_span: L444
+  original_quote: 何塞·巴特列·奥多涅斯（José Batlle y Ordóñez）是1903年至1907年和1911年至1915 年两届任期的总统，直到1929年去世前，他都主宰着乌拉圭的政治。
+  claim_scope: basic_fact
+  accessed_date: null
+- evidence_id: evd-batlle-ordonez-reforms-002
+  field: 创作过程/改革
+  source_id: ch30-latin-america-south
+  source_span: L446
+  original_quote: 他实行大量经济、社会和政治改革，包括通过总统和国家行政委员会分权的宪法修正案。
+  claim_scope: basic_fact
+  accessed_date: null
+- evidence_id: evd-batlle-ordonez-reforms-003
+  field: 创作过程/工业
+  source_id: ch30-latin-america-south
+  source_span: L446
+  original_quote: 与拉丁美洲其他领导人不同，巴特列·奥多涅斯坚决致力于该国的工业发展，结果之一就是广泛的工业艺术教育计划。
+  claim_scope: basic_fact
+  accessed_date: null

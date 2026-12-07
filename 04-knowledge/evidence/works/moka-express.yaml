@@ -1,0 +1,32 @@
+# 证据表 · moka-express
+# 生成：scripts/build_evidence.py（evidence_id / source_id / source_span / original_quote 不要手改）
+# 手填：field =「<字段组>/<项目>」，claim_scope = 五级之一
+# 空 field 或空 claim_scope 视为未登记，check_evidence.py 报 E。
+schema_version: 1
+kind: evidence-table
+ku_id: works/moka-express.md
+ku_type: work
+doc_id: ch27-italy-germany-ussr-portugal
+independence_group: book_ch27-italy-germany-ussr-portugal
+evidence:
+- evidence_id: evd-moka-express-001
+  field: 基本信息/设计者
+  source_id: ch27-italy-germany-ussr-portugal
+  source_span: L256
+  original_quote: 1933年，阿方索·比亚乐堤（Alfonso Bialetti, 1888—1970）开始销售摩卡壶（Moka Express），这是一种小型家用铝质炉面蒸馏咖啡机（图27.11）。
+  claim_scope: basic_fact
+  accessed_date: null
+- evidence_id: evd-moka-express-002
+  field: 创作过程/产品
+  source_id: ch27-italy-germany-ussr-portugal
+  source_span: L256
+  original_quote: 它的多面体造型暗示了与装饰艺术运动的关系，并且比亚乐堤是一位金属工艺师和发明家，而非装饰艺术家，才可能采用当时市场上更昂贵的银质“20世纪艺术运动”风格的茶具和咖啡具的设计风格。
+  claim_scope: basic_fact
+  accessed_date: null
+- evidence_id: evd-moka-express-003
+  field: 创作过程/生产
+  source_id: ch27-italy-germany-ussr-portugal
+  source_span: L256
+  original_quote: 虽然，20世纪30年代摩卡壶成为了意大利最先进的咖啡壶，但它一直采用手工艺的方式制造，直到二战结束后比亚乐堤的儿子雷纳托（Renato）时才通过大批量生产拓展了市场。
+  claim_scope: basic_fact
+  accessed_date: null

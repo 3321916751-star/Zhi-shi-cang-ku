@@ -1,0 +1,32 @@
+# 证据表 · wijdeveld-type
+# 生成：scripts/build_evidence.py（evidence_id / source_id / source_span / original_quote 不要手改）
+# 手填：field =「<字段组>/<项目>」，claim_scope = 五级之一
+# 空 field 或空 claim_scope 视为未登记，check_evidence.py 报 E。
+schema_version: 1
+kind: evidence-table
+ku_id: persons/wijdeveld-type.md
+ku_type: person
+doc_id: ch24-western-southern-europe
+independence_group: book_ch24-western-southern-europe
+evidence:
+- evidence_id: evd-wijdeveld-type-001
+  field: 创作过程/灵感
+  source_id: ch24-western-southern-europe
+  source_span: L71
+  original_quote: 韦德维尔德自己的设计灵感根植于19世纪晚期荷兰新艺术（Nieuwe Kunst）的密集装饰。
+  claim_scope: basic_fact
+  accessed_date: null
+- evidence_id: evd-wijdeveld-type-002
+  field: 创作过程/方法
+  source_id: ch24-western-southern-europe
+  source_span: L71
+  original_quote: 他以铅字盘中的元素设计自己的字体，用最小的铅框将它们挤在一起。
+  claim_scope: basic_fact
+  accessed_date: null
+- evidence_id: evd-wijdeveld-type-003
+  field: 创作过程/作品
+  source_id: ch24-western-southern-europe
+  source_span: L71
+  original_quote: 除了在《曲折》的工作之外，他还设计海报、书籍封面、藏书票、执照、文具、装饰品和字体。
+  claim_scope: basic_fact
+  accessed_date: null

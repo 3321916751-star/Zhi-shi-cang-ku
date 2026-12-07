@@ -1,0 +1,18 @@
+# 证据表 · john-grierson
+# 生成：scripts/build_evidence.py（evidence_id / source_id / source_span / original_quote 不要手改）
+# 手填：field =「<字段组>/<项目>」，claim_scope = 五级之一
+# 空 field 或空 claim_scope 视为未登记，check_evidence.py 报 E。
+schema_version: 1
+kind: evidence-table
+ku_id: persons/john-grierson.md
+ku_type: person
+doc_id: ch23-britain
+independence_group: book_ch23-britain
+evidence:
+- evidence_id: evd-john-grierson-001
+  field: 创作过程/贡献
+  source_id: ch23-britain
+  source_span: L6
+  original_quote: 除了监管大量的广告活动，广告活动最后结果统计有多于600幅海报，塔伦茨还成立了行销管理局的影视部，影视部由约翰·格里尔逊（John Grierson）负责，而约翰·格里尔逊曾发明过记录电影的某种新形式。
+  claim_scope: basic_fact
+  accessed_date: null

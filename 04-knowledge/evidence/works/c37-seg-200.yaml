@@ -1,0 +1,46 @@
+# 证据表 · c37-seg-200
+# 生成：scripts/build_evidence.py（evidence_id / source_id / source_span / original_quote 不要手改）
+# 手填：field =「<字段组>/<项目>」，claim_scope = 五级之一
+# 空 field 或空 claim_scope 视为未登记，check_evidence.py 报 E。
+schema_version: 1
+kind: evidence-table
+ku_id: works/c37-seg-200.md
+ku_type: work
+doc_id: ch37-second-world-war
+independence_group: book_ch37-second-world-war
+evidence:
+- evidence_id: evd-c37-seg-200-001
+  field: 创作过程/要点1
+  source_id: ch37-second-world-war
+  source_span: L575
+  original_quote: 万尼瓦尔·布什的微分分析仪压缩了计算时间，但它在速度方面有所欠缺。
+  claim_scope: basic_fact
+  accessed_date: null
+- evidence_id: evd-c37-seg-200-002
+  field: 创作过程/要点2
+  source_id: ch37-second-world-war
+  source_span: L575
+  original_quote: 被称为“马克一号”的自动顺序控制计算器取得了进展，它不仅比之前的机器更大，而且也是呈现在公众面前的第一台计算机。
+  claim_scope: basic_fact
+  accessed_date: null
+- evidence_id: evd-c37-seg-200-003
+  field: 创作过程/要点3
+  source_id: ch37-second-world-war
+  source_span: L575
+  original_quote: 许多学者认为它预示着计算机时代的开始。
+  claim_scope: basic_fact
+  accessed_date: null
+- evidence_id: evd-c37-seg-200-004
+  field: 创作过程/要点4
+  source_id: ch37-second-world-war
+  source_span: L575
+  original_quote: 这些与霍华德·艾肯（Howard Aiken, 1900—1973）的设想相一致，还是哈佛大学博士生的时候他就已经开始探索机械计算设备。
+  claim_scope: basic_fact
+  accessed_date: null
+- evidence_id: evd-c37-seg-200-005
+  field: 创作过程/要点5
+  source_id: ch37-second-world-war
+  source_span: L575
+  original_quote: 艾肯成功地使IBM公司对计算机器产生兴趣，IBM总裁托马斯·沃森（Thomas Watson）让公司工程师着手对这一领域进行设计，而其中大部分的资金实际上是由海军提供的。
+  claim_scope: basic_fact
+  accessed_date: null

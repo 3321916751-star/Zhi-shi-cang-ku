@@ -1,0 +1,53 @@
+# 证据表 · arabia-ceramics
+# 生成：scripts/build_evidence.py（evidence_id / source_id / source_span / original_quote 不要手改）
+# 手填：field =「<字段组>/<项目>」，claim_scope = 五级之一
+# 空 field 或空 claim_scope 视为未登记，check_evidence.py 报 E。
+schema_version: 1
+kind: evidence-table
+ku_id: institutions/arabia-ceramics.md
+ku_type: institution
+doc_id: ch26-scandinavia
+independence_group: book_ch26-scandinavia
+evidence:
+- evidence_id: evd-arabia-ceramics-001
+  field: 基本信息/性质
+  source_id: ch26-scandinavia
+  source_span: L233
+  original_quote: 阿拉伯公司（Arabia）是芬兰最大的陶瓷工厂，建立于1873年。
+  claim_scope: basic_fact
+  accessed_date: null
+- evidence_id: evd-arabia-ceramics-002
+  field: 创作过程/归属
+  source_id: ch26-scandinavia
+  source_span: L233
+  original_quote: 1916年芬兰投 资商们从罗斯特兰手中买下阿拉伯。
+  claim_scope: basic_fact
+  accessed_date: null
+- evidence_id: evd-arabia-ceramics-003
+  field: 创作过程/工业化
+  source_id: ch26-scandinavia
+  source_span: L233
+  original_quote: 在子承父位的卡尔·古斯塔夫·赫利茨（Carl Gustav Herlitz, 1882—1961）的领导下，阿拉伯公司开始了一项雄心勃勃的扩张计划，其中包括向工厂输送电力，增加一个实验室，并在1929年安装世界上最长的隧道。
+  claim_scope: basic_fact
+  accessed_date: null
+- evidence_id: evd-arabia-ceramics-004
+  field: 创作过程/工业化
+  source_id: ch26-scandinavia
+  source_span: L233
+  original_quote: 赫利茨还引进了一种更有效的方法来生产卫生洁具，如盥洗盆和马桶，并采用相同的技术使餐具生产降低了三分之一的成本。
+  claim_scope: basic_fact
+  accessed_date: null
+- evidence_id: evd-arabia-ceramics-005
+  field: 创作过程/规模
+  source_id: ch26-scandinavia
+  source_span: L233
+  original_quote: 虽然以高雅餐具著称，阿拉伯公司还广泛生产陶瓷制品，并在20世纪二三十年代成为欧洲最大的瓷器工厂。
+  claim_scope: basic_fact
+  accessed_date: null
+- evidence_id: evd-arabia-ceramics-006
+  field: 创作过程/规模
+  source_id: ch26-scandinavia
+  source_span: L233
+  original_quote: 该公司于1929年成立了出口部门，向邻国瑞典和爱沙尼亚出口商品，最终将业务扩展到30多个国家，包括北美洲和南美洲，并在美洲与阿根廷成为强大的贸易伙伴。
+  claim_scope: basic_fact
+  accessed_date: null

@@ -1,0 +1,46 @@
+# 证据表 · junk-ship
+# 生成：scripts/build_evidence.py（evidence_id / source_id / source_span / original_quote 不要手改）
+# 手填：field =「<字段组>/<项目>」，claim_scope = 五级之一
+# 空 field 或空 claim_scope 视为未登记，check_evidence.py 报 E。
+schema_version: 1
+kind: evidence-table
+ku_id: works/junk-ship.md
+ku_type: work
+doc_id: ch05-asia-africa-americas
+independence_group: book_ch05-asia-africa-americas
+evidence:
+- evidence_id: evd-junk-ship-001
+  field: 题名/中文名
+  source_id: ch05-asia-africa-americas
+  source_span: L37
+  original_quote: 一个明显的例子是被称为“舢板”（junk）的中国船舶设计。
+  claim_scope: entity_identity_only
+  accessed_date: null
+- evidence_id: evd-junk-ship-002
+  field: 创作过程/形制
+  source_id: ch05-asia-africa-americas
+  source_span: L37
+  original_quote: 它在许多方面不同于腓尼基人的船舶设计，其中之一是其方形船尾和平底船体（图5.02）。
+  claim_scope: basic_fact
+  accessed_date: null
+- evidence_id: evd-junk-ship-003
+  field: 创作者/评价者
+  source_id: ch05-asia-africa-americas
+  source_span: L37
+  original_quote: 历史学家H.沃灵顿·史密斯（H.Warrington Smyth）认为，中式帆船是一种高效的设计，特别适合航行于狂风暴雨的海区。
+  claim_scope: interpretive_claim
+  accessed_date: null
+- evidence_id: evd-junk-ship-004
+  field: 创作过程/帆装
+  source_id: ch05-asia-africa-americas
+  source_span: L37
+  original_quote: 与腓尼基战船的横帆不同，中式帆船的帆可以向内转向以适应顶风航行。
+  claim_scope: basic_fact
+  accessed_date: null
+- evidence_id: evd-junk-ship-005
+  field: 评价与研究/明代规模
+  source_id: ch05-asia-africa-americas
+  source_span: L37
+  original_quote: 到明朝（15至17世纪期间），军事指挥官 曾指挥着多达400艘船的舰队投入战斗。
+  claim_scope: source_claim
+  accessed_date: null

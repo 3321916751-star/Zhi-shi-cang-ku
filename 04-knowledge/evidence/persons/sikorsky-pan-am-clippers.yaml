@@ -1,0 +1,39 @@
+# 证据表 · sikorsky-pan-am-clippers
+# 生成：scripts/build_evidence.py（evidence_id / source_id / source_span / original_quote 不要手改）
+# 手填：field =「<字段组>/<项目>」，claim_scope = 五级之一
+# 空 field 或空 claim_scope 视为未登记，check_evidence.py 报 E。
+schema_version: 1
+kind: evidence-table
+ku_id: persons/sikorsky-pan-am-clippers.md
+ku_type: person
+doc_id: ch28-united-states
+independence_group: book_ch28-united-states
+evidence:
+- evidence_id: evd-sikorsky-pan-am-clippers-001
+  field: 创作过程/西科斯基
+  source_id: ch28-united-states
+  source_span: L644
+  original_quote: 西科斯基制造公司擅长制造水上飞机或飞艇，并且1928年将第一架实际生产的水陆两用飞行器——8座的S-36卖给了泛美航空。
+  claim_scope: basic_fact
+  accessed_date: null
+- evidence_id: evd-sikorsky-pan-am-clippers-002
+  field: 创作过程/西科斯基
+  source_id: ch28-united-states
+  source_span: L644
+  original_quote: 而在同一年，更大的9座S-38飞机吸引了来自10家航空公司以及美国海军的订单。
+  claim_scope: basic_fact
+  accessed_date: null
+- evidence_id: evd-sikorsky-pan-am-clippers-003
+  field: 创作过程/M-130
+  source_id: ch28-united-states
+  source_span: L644
+  original_quote: 尽管泛美航空1934年购买了另一款大型高效的飞艇S-42，用来开发跨大西洋和太平洋的航线，但意义更深远的更大型的飞艇是由格伦·L.马丁公司（Glenn L. Martin）制造的M-130，它也被称为“中国快艇”，1935年它的首航是穿越太平洋，从阿拉米达出发，经加利福尼亚，在火奴鲁鲁和多个太平洋岛屿停留后抵达马尼拉。
+  claim_scope: basic_fact
+  accessed_date: null
+- evidence_id: evd-sikorsky-pan-am-clippers-004
+  field: 创作过程/M-130
+  source_id: ch28-united-states
+  source_span: L644
+  original_quote: 这次到马尼拉的飞行唤起了公众的兴趣，后一年，“第一国家影像”公司出品了一部电影《中国快艇》，讲述了这艘飞机的机长亨弗莱·鲍嘉（Humphrey Bogart）早期的职责。
+  claim_scope: basic_fact
+  accessed_date: null

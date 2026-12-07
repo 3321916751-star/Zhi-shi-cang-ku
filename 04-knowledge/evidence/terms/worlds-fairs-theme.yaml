@@ -1,0 +1,39 @@
+# 证据表 · worlds-fairs-theme
+# 生成：scripts/build_evidence.py（evidence_id / source_id / source_span / original_quote 不要手改）
+# 手填：field =「<字段组>/<项目>」，claim_scope = 五级之一
+# 空 field 或空 claim_scope 视为未登记，check_evidence.py 报 E。
+schema_version: 1
+kind: evidence-table
+ku_id: terms/worlds-fairs-theme.md
+ku_type: term
+doc_id: ch28-united-states
+independence_group: book_ch28-united-states
+evidence:
+- evidence_id: evd-worlds-fairs-theme-001
+  field: 创作过程/两次
+  source_id: ch28-united-states
+  source_span: L733
+  original_quote: 联邦艺术项目提出的失业、种族、文化掠夺等问题，与20世纪30年代两次重要的世博会的想法相差很远，这两次世博会分别是1933年至1934年在芝加哥举办的“世纪进程展”和1939年至1940年在纽约城外的昆斯举办的“纽约世博会”，也叫作“明日的世界展”。
+  claim_scope: basic_fact
+  accessed_date: null
+- evidence_id: evd-worlds-fairs-theme-002
+  field: 创作过程/主题
+  source_id: ch28-united-states
+  source_span: L733
+  original_quote: 这两次展会共享的主题是科学和工业在帮助人们创造更美好生活中所起的作用。
+  claim_scope: basic_fact
+  accessed_date: null
+- evidence_id: evd-worlds-fairs-theme-003
+  field: 创作过程/芝加哥
+  source_id: ch28-united-states
+  source_span: L733
+  original_quote: 这个主题在芝加哥展会中表达得更加明确，组织者的目的是使产品的展示从属于“一种实际过程中的动态展示”。
+  claim_scope: basic_fact
+  accessed_date: null
+- evidence_id: evd-worlds-fairs-theme-004
+  field: 创作过程/芝加哥
+  source_id: ch28-united-states
+  source_span: L733
+  original_quote: 这次展会举办开幕式的同时，芝加哥的新“科学与工业博物馆”开馆，强化了这一目的。
+  claim_scope: basic_fact
+  accessed_date: null

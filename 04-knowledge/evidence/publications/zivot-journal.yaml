@@ -1,0 +1,32 @@
+# 证据表 · zivot-journal
+# 生成：scripts/build_evidence.py（evidence_id / source_id / source_span / original_quote 不要手改）
+# 手填：field =「<字段组>/<项目>」，claim_scope = 五级之一
+# 空 field 或空 claim_scope 视为未登记，check_evidence.py 报 E。
+schema_version: 1
+kind: evidence-table
+ku_id: publications/zivot-journal.md
+ku_type: publication
+doc_id: ch25-central-eastern-europe
+independence_group: book_ch25-central-eastern-europe
+evidence:
+- evidence_id: evd-zivot-journal-001
+  field: 基本信息/创办
+  source_id: ch25-central-eastern-europe
+  source_span: L59
+  original_quote: 泰格于1922年参与到《生活》（Život）杂志的出版，这是将国际前卫的思想理念引入捷克斯洛伐克的首批出版物之一。
+  claim_scope: basic_fact
+  accessed_date: null
+- evidence_id: evd-zivot-journal-002
+  field: 创作过程/封面
+  source_id: ch25-central-eastern-europe
+  source_span: L59
+  original_quote: 受到勒·柯布西耶（Le Corbusier）和吉那瑞德（Jeanneret）的杂志《新精神》（L'Esprit Nouveau）启发，《生活》杂志并列安放多立克立柱和汽车车轮的封面照片明显地体现出它的现代风格定位（图25.02）。
+  claim_scope: basic_fact
+  accessed_date: null
+- evidence_id: evd-zivot-journal-003
+  field: 创作过程/内容
+  source_id: ch25-central-eastern-europe
+  source_span: L59
+  original_quote: 其出版对象包括像勒·柯布西耶和奥则范特（Ozenfant）这样的西方著名建筑师和艺术家的文章，也包括曼·雷（Man Ray）的实验摄影，同时代的电影，美国的摩天大楼和俄国的构成主义等。
+  claim_scope: basic_fact
+  accessed_date: null

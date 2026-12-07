@@ -1,0 +1,32 @@
+# 证据表 · greek-metal-furniture
+# 生成：scripts/build_evidence.py（evidence_id / source_id / source_span / original_quote 不要手改）
+# 手填：field =「<字段组>/<项目>」，claim_scope = 五级之一
+# 空 field 或空 claim_scope 视为未登记，check_evidence.py 报 E。
+schema_version: 1
+kind: evidence-table
+ku_id: institutions/greek-metal-furniture.md
+ku_type: institution
+doc_id: ch24-western-southern-europe
+independence_group: book_ch24-western-southern-europe
+evidence:
+- evidence_id: evd-greek-metal-furniture-001
+  field: 创作过程/目录
+  source_id: ch24-western-southern-europe
+  source_span: L832
+  original_quote: 例如，位于塞萨洛尼基（Thessaloniki）的宇宙（Kosmos）冶金公司制作了希腊语和法语的双语目录，其中包括咖啡和茶杯、炊具和其他家居用品的插图。
+  claim_scope: basic_fact
+  accessed_date: null
+- evidence_id: evd-greek-metal-furniture-002
+  field: 创作过程/产品
+  source_id: ch24-western-southern-europe
+  source_span: L832
+  original_quote: 与此目录相似的是由另一家公司忒弥斯（Thermis）制作的广告传单，该公司制造钢制家具、炉子以及其他家用物品。
+  claim_scope: basic_fact
+  accessed_date: null
+- evidence_id: evd-greek-metal-furniture-003
+  field: 评价与研究/定位
+  source_id: ch24-western-southern-europe
+  source_span: L832
+  original_quote: 亚戈指出，忒弥斯的金属家具并不能与主导国内市场的木制家具成功竞争，这在其他生产金属家具的大多数国家也是如此。
+  claim_scope: basic_fact
+  accessed_date: null

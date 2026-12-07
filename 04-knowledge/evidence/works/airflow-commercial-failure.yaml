@@ -1,0 +1,39 @@
+# 证据表 · airflow-commercial-failure
+# 生成：scripts/build_evidence.py（evidence_id / source_id / source_span / original_quote 不要手改）
+# 手填：field =「<字段组>/<项目>」，claim_scope = 五级之一
+# 空 field 或空 claim_scope 视为未登记，check_evidence.py 报 E。
+schema_version: 1
+kind: evidence-table
+ku_id: works/airflow-commercial-failure.md
+ku_type: work
+doc_id: ch28-united-states
+independence_group: book_ch28-united-states
+evidence:
+- evidence_id: evd-airflow-commercial-failure-001
+  field: 创作过程/失败
+  source_id: ch28-united-states
+  source_span: L548
+  original_quote: 它整合了大量的技术革新，但在商业上却是失败的。
+  claim_scope: basic_fact
+  accessed_date: null
+- evidence_id: evd-airflow-commercial-failure-002
+  field: 创作过程/失败
+  source_id: ch28-united-states
+  source_span: L548
+  original_quote: 它的流线型设计太超前于公众趣味，销售并不理想，而最初的制造缺陷也降低了公众的接受度。
+  claim_scope: basic_fact
+  accessed_date: null
+- evidence_id: evd-airflow-commercial-failure-003
+  field: 创作过程/延续
+  source_id: ch28-united-states
+  source_span: L548
+  original_quote: 公司对车身设计进行了一些调 整，继续销售“气流”的其他版本直到1937年才中断。
+  claim_scope: basic_fact
+  accessed_date: null
+- evidence_id: evd-airflow-commercial-failure-004
+  field: 创作过程/保守
+  source_id: ch28-united-states
+  source_span: L548
+  original_quote: 部分上由于“气流”车不太成功，克莱斯勒汽车的造型在20世纪30年代后期趋于保守，管理层拒绝采纳任何还没有在其他地方证明过的设计。
+  claim_scope: basic_fact
+  accessed_date: null

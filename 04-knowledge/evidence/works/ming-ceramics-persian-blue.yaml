@@ -1,0 +1,46 @@
+# 证据表 · ming-ceramics-persian-blue
+# 生成：scripts/build_evidence.py（evidence_id / source_id / source_span / original_quote 不要手改）
+# 手填：field =「<字段组>/<项目>」，claim_scope = 五级之一
+# 空 field 或空 claim_scope 视为未登记，check_evidence.py 报 E。
+schema_version: 1
+kind: evidence-table
+ku_id: works/ming-ceramics-persian-blue.md
+ku_type: work
+doc_id: ch07-cultural-encounters
+independence_group: book_ch07-cultural-encounters
+evidence:
+- evidence_id: evd-ming-ceramics-persian-blue-001
+  field: 基本信息/时代
+  source_id: ch07-cultural-encounters
+  source_span: L430
+  original_quote: 明代（1368—1644年）的装饰艺术，尤其是陶瓷，受到了君王的慷慨支持。
+  claim_scope: basic_fact
+  accessed_date: null
+- evidence_id: evd-ming-ceramics-persian-blue-002
+  field: 创作过程/风格
+  source_id: ch07-cultural-encounters
+  source_span: L430
+  original_quote: 陶瓷工匠则谙熟于装饰艺术以迎合宫廷趣味，因而摒弃了宋代的单色瓷。
+  claim_scope: basic_fact
+  accessed_date: null
+- evidence_id: evd-ming-ceramics-persian-blue-003
+  field: 评价与研究/外来影响
+  source_id: ch07-cultural-encounters
+  source_span: L432
+  original_quote: 用于釉的蓝色颜料多来自于波斯，中国“青花瓷”的发明一定程度上受到波斯陶瓷风格的影响。
+  claim_scope: source_claim
+  accessed_date: null
+- evidence_id: evd-ming-ceramics-persian-blue-004
+  field: 评价与研究/传播
+  source_id: ch07-cultural-encounters
+  source_span: L432
+  original_quote: 1644年清朝建立之后，中国瓷器尤其是“青花瓷”开始广泛流行于欧洲。
+  claim_scope: basic_fact
+  accessed_date: null
+- evidence_id: evd-ming-ceramics-persian-blue-005
+  field: 创作过程/生产
+  source_id: ch07-cultural-encounters
+  source_span: L432
+  original_quote: 清代的陶瓷工匠建成了精细的生产流水线，较他们的明代前辈更易控制生产流程。
+  claim_scope: basic_fact
+  accessed_date: null

@@ -1,0 +1,46 @@
+# 证据表 · maison-cubiste
+# 生成：scripts/build_evidence.py（evidence_id / source_id / source_span / original_quote 不要手改）
+# 手填：field =「<字段组>/<项目>」，claim_scope = 五级之一
+# 空 field 或空 claim_scope 视为未登记，check_evidence.py 报 E。
+schema_version: 1
+kind: evidence-table
+ku_id: works/maison-cubiste.md
+ku_type: work
+doc_id: ch17-modern-design
+independence_group: book_ch17-modern-design
+evidence:
+- evidence_id: evd-maison-cubiste-001
+  field: 题名/中文名
+  source_id: ch17-modern-design
+  source_span: L378
+  original_quote: 艺术历史学家南锡·特洛伊（Nancy Troy）提到他记忆犹新的一个项目，那就是在1912年沙龙展出的立体派宅院（Maison Cubiste）。
+  claim_scope: basic_fact
+  accessed_date: null
+- evidence_id: evd-maison-cubiste-002
+  field: 创作过程/协作
+  source_id: ch17-modern-design
+  source_span: L378
+  original_quote: 相比弗朗西斯·乔代恩展出了两居的 布局方式，立体派宅院这个项目内部由三个房间组成，并且采用全尺寸的外观，这个项目总共有12位艺术家和立体派艺术家协作完成，并且由设计师安德烈·马尔（André Mare, 1885—1932年）领头。
+  claim_scope: basic_fact
+  accessed_date: null
+- evidence_id: evd-maison-cubiste-003
+  field: 创作过程/外观
+  source_id: ch17-modern-design
+  source_span: L378
+  original_quote: 由艺术家雷蒙德·杜尚－维伦（Raymond Duchamp-Villon, 1876—1918年）设计的对称外观基于经典的小平面元素，可以参照立体派艺术家对光滑平面中平面的远景和量的一种替代产物。
+  claim_scope: basic_fact
+  accessed_date: null
+- evidence_id: evd-maison-cubiste-004
+  field: 创作过程/内部
+  source_id: ch17-modern-design
+  source_span: L378
+  original_quote: 但是展示馆中的三居其实是设计的折中产物，家具、地毯和陶瓷都使用厚重的颜色和粗犷的艺术形式。
+  claim_scope: basic_fact
+  accessed_date: null
+- evidence_id: evd-maison-cubiste-005
+  field: 评价与研究/定位
+  source_id: ch17-modern-design
+  source_span: L378
+  original_quote: 这个项目对外观和内部的设计可能是对引入巴黎的绘画和雕塑，对20世纪法国艺术形式的冲击一种最直观的体现。
+  claim_scope: basic_fact
+  accessed_date: null

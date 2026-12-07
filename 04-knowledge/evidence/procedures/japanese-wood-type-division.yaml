@@ -1,0 +1,39 @@
+# 证据表 · japanese-wood-type-division
+# 生成：scripts/build_evidence.py（evidence_id / source_id / source_span / original_quote 不要手改）
+# 手填：field =「<字段组>/<项目>」，claim_scope = 五级之一
+# 空 field 或空 claim_scope 视为未登记，check_evidence.py 报 E。
+schema_version: 1
+kind: evidence-table
+ku_id: procedures/japanese-wood-type-division.md
+ku_type: procedure
+doc_id: ch07-cultural-encounters
+independence_group: book_ch07-cultural-encounters
+evidence:
+- evidence_id: evd-japanese-wood-type-division-001
+  field: 创作过程/家康
+  source_id: ch07-cultural-encounters
+  source_span: L507
+  original_quote: 1600年之前，他拥有十万片木制雕版，在1599年到1606年之间印制了以中文著作为主的大批书籍。
+  claim_scope: basic_fact
+  accessed_date: null
+- evidence_id: evd-japanese-wood-type-division-002
+  field: 评价与研究/学者
+  source_id: ch07-cultural-encounters
+  source_span: L507
+  original_quote: 彼得·科尼克基（Peter Kornicki，一位研究日本印刷的学者）提出此时日本的个人也开始使用活字印刷。
+  claim_scope: source_claim
+  accessed_date: null
+- evidence_id: evd-japanese-wood-type-division-003
+  field: 创作过程/木活字
+  source_id: ch07-cultural-encounters
+  source_span: L511
+  original_quote: 即便从欧洲和朝鲜舶来的印刷技术是基于铅字的，日本也因成本、制作刻板的技术等原因大多采用了木制活字。
+  claim_scope: source_claim
+  accessed_date: null
+- evidence_id: evd-japanese-wood-type-division-004
+  field: 创作过程/分工
+  source_id: ch07-cultural-encounters
+  source_span: L513
+  original_quote: 在德川幕府时代，木刻印刷被分成了一系列工序，每道工序有专门的工匠负责，如雕版刻工、印刷工和装订工。
+  claim_scope: basic_fact
+  accessed_date: null

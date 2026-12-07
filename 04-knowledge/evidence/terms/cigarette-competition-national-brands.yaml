@@ -1,0 +1,25 @@
+# 证据表 · cigarette-competition-national-brands
+# 生成：scripts/build_evidence.py（evidence_id / source_id / source_span / original_quote 不要手改）
+# 手填：field =「<字段组>/<项目>」，claim_scope = 五级之一
+# 空 field 或空 claim_scope 视为未登记，check_evidence.py 报 E。
+schema_version: 1
+kind: evidence-table
+ku_id: terms/cigarette-competition-national-brands.md
+ku_type: term
+doc_id: ch35-asia-china-siam
+independence_group: book_ch35-asia-china-siam
+evidence:
+- evidence_id: evd-cigarette-competition-national-brands-001
+  field: 创作过程/竞争
+  source_id: ch35-asia-china-siam
+  source_span: L146
+  original_quote: 卷烟制造业是中外公司最容易产生竞争的一个经济领域，因为，烟草生产比耐用品或机器设备更为廉价。
+  claim_scope: basic_fact
+  accessed_date: null
+- evidence_id: evd-cigarette-competition-national-brands-002
+  field: 创作过程/营销
+  source_id: ch35-asia-china-siam
+  source_span: L146
+  original_quote: 如金马（Golden Horse）和爱国者（Patriot）这类中国香烟品牌也为国货运动的成功做出了贡献，运动持续得益于中国企业越来越大胆的营销策略。
+  claim_scope: basic_fact
+  accessed_date: null

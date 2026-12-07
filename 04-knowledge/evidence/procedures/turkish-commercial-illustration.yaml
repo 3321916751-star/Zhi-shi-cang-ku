@@ -1,0 +1,53 @@
+# 证据表 · turkish-commercial-illustration
+# 生成：scripts/build_evidence.py（evidence_id / source_id / source_span / original_quote 不要手改）
+# 手填：field =「<字段组>/<项目>」，claim_scope = 五级之一
+# 空 field 或空 claim_scope 视为未登记，check_evidence.py 报 E。
+schema_version: 1
+kind: evidence-table
+ku_id: procedures/turkish-commercial-illustration.md
+ku_type: procedure
+doc_id: ch32-middle-east
+independence_group: book_ch32-middle-east
+evidence:
+- evidence_id: evd-turkish-commercial-illustration-001
+  field: 创作过程/调查
+  source_id: ch32-middle-east
+  source_span: L150
+  original_quote: 我们需要进行更多的调查来了解，当时是哪些人设计了这些杂志、提供了插图并制作了图片。
+  claim_scope: basic_fact
+  accessed_date: null
+- evidence_id: evd-turkish-commercial-illustration-002
+  field: 创作过程/摄影
+  source_id: ch32-middle-east
+  source_span: L150
+  original_quote: 商业摄影在奥斯曼帝国时期已经十分发达，例如为杂志提供作为插图的照片。
+  claim_scope: basic_fact
+  accessed_date: null
+- evidence_id: evd-turkish-commercial-illustration-003
+  field: 创作过程/培养
+  source_id: ch32-middle-east
+  source_span: L150
+  original_quote: 一些新的插画家无疑是从美术学院像艺术家那样被培养出来的，这 所学院由1877年建立的美术学校的基础上发展而来。
+  claim_scope: basic_fact
+  accessed_date: null
+- evidence_id: evd-turkish-commercial-illustration-004
+  field: 创作过程/转向
+  source_id: ch32-middle-east
+  source_span: L150
+  original_quote: 与许多国家一样，艺术家们为了生计而转向商业美术。
+  claim_scope: basic_fact
+  accessed_date: null
+- evidence_id: evd-turkish-commercial-illustration-005
+  field: 创作过程/封面
+  source_id: ch32-middle-east
+  source_span: L150
+  original_quote: 那些常常出现西方着装的迷人女性形象的封面设计，其版式以及边饰和伴有装饰字体的插图，都可以轻松地模仿西方杂志。
+  claim_scope: basic_fact
+  accessed_date: null
+- evidence_id: evd-turkish-commercial-illustration-006
+  field: 创作过程/字体
+  source_id: ch32-middle-east
+  source_span: L150
+  original_quote: 考虑到拉丁字体用起来比较麻烦，原因是每种使用的字体都要再创造出3个新的字母，所以可供使用的打印机字体是有限的。
+  claim_scope: basic_fact
+  accessed_date: null

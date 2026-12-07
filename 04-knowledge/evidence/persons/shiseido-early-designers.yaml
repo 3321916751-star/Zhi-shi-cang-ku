@@ -1,0 +1,32 @@
+# 证据表 · shiseido-early-designers
+# 生成：scripts/build_evidence.py（evidence_id / source_id / source_span / original_quote 不要手改）
+# 手填：field =「<字段组>/<项目>」，claim_scope = 五级之一
+# 空 field 或空 claim_scope 视为未登记，check_evidence.py 报 E。
+schema_version: 1
+kind: evidence-table
+ku_id: persons/shiseido-early-designers.md
+ku_type: person
+doc_id: ch36-asia-japan
+independence_group: book_ch36-asia-japan
+evidence:
+- evidence_id: evd-shiseido-early-designers-001
+  field: 创作过程/插画
+  source_id: ch36-asia-japan
+  source_span: L310
+  original_quote: 1930年，资生堂《家庭日历》等出版物包含了日本一些早期的蒙太奇照片。
+  claim_scope: basic_fact
+  accessed_date: null
+- evidence_id: evd-shiseido-early-designers-002
+  field: 创作过程/矢部季
+  source_id: ch36-asia-japan
+  source_span: L319
+  original_quote: 他的早期作品花纹包装纸获得了公众的认可，并帮助资生堂公司创立品牌形象。
+  claim_scope: basic_fact
+  accessed_date: null
+- evidence_id: evd-shiseido-early-designers-003
+  field: 创作过程/其他
+  source_id: ch36-asia-japan
+  source_span: L319
+  original_quote: 和矢部一样，泽微微改良了乔治教皇的长条形法国女性形象并在他一系列的海报中向乔治教皇致敬。
+  claim_scope: basic_fact
+  accessed_date: null

@@ -1,0 +1,39 @@
+# 证据表 · holy-grail-tapestries
+# 生成：scripts/build_evidence.py（evidence_id / source_id / source_span / original_quote 不要手改）
+# 手填：field =「<字段组>/<项目>」，claim_scope = 五级之一
+# 空 field 或空 claim_scope 视为未登记，check_evidence.py 报 E。
+schema_version: 1
+kind: evidence-table
+ku_id: works/holy-grail-tapestries.md
+ku_type: work
+doc_id: ch10-arts-crafts
+independence_group: book_ch10-arts-crafts
+evidence:
+- evidence_id: evd-holy-grail-tapestries-001
+  field: 基本信息/题材
+  source_id: ch10-arts-crafts
+  source_span: L96
+  original_quote: 他设计过一套六件的挂毯，上面描绘的是亚瑟王（King Arthur）及其寻找圣杯（Holy Grail）的传说。
+  claim_scope: basic_fact
+  accessed_date: null
+- evidence_id: evd-holy-grail-tapestries-002
+  field: 创作过程/委托
+  source_id: ch10-arts-crafts
+  source_span: L96
+  original_quote: 这套挂毯是受一个富有的主顾威廉·达西（William D'Arcy）所委托，为他在伦敦城外家中的餐厅所设计的。
+  claim_scope: basic_fact
+  accessed_date: null
+- evidence_id: evd-holy-grail-tapestries-003
+  field: 创作过程/分工
+  source_id: ch10-arts-crafts
+  source_span: L96
+  original_quote: 莫里斯将伯恩－琼斯介绍进这个项目里，他负责挂毯的纹章设计，约翰·亨利·戴勒（John Henry Dearle, 1860—1932年）负责前景花卉和背景图案。
+  claim_scope: basic_fact
+  accessed_date: null
+- evidence_id: evd-holy-grail-tapestries-004
+  field: 基本信息/完成
+  source_id: ch10-arts-crafts
+  source_span: L96
+  original_quote: 这套挂毯花了长达五年的时间，直到19世纪90年代初才完成。
+  claim_scope: basic_fact
+  accessed_date: null

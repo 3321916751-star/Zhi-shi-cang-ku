@@ -1,0 +1,46 @@
+# 证据表 · radio-city-legacy
+# 生成：scripts/build_evidence.py（evidence_id / source_id / source_span / original_quote 不要手改）
+# 手填：field =「<字段组>/<项目>」，claim_scope = 五级之一
+# 空 field 或空 claim_scope 视为未登记，check_evidence.py 报 E。
+schema_version: 1
+kind: evidence-table
+ku_id: events/radio-city-legacy.md
+ku_type: event
+doc_id: ch28-united-states
+independence_group: book_ch28-united-states
+evidence:
+- evidence_id: evd-radio-city-legacy-001
+  field: 创作过程/证明
+  source_id: ch28-united-states
+  source_span: L147
+  original_quote: 无线城音乐厅向更多大众展示了新的现代风格的室内设计，证明了它比以往金碧辉煌的剧院和电影院精巧的历史风格更适合现代生活。
+  claim_scope: basic_fact
+  accessed_date: null
+- evidence_id: evd-radio-city-legacy-002
+  field: 创作过程/证明
+  source_id: ch28-united-states
+  source_span: L147
+  original_quote: 这个项目的意义至少与展示了法国现代设计师多才多艺的艺术天赋的远洋轮船“诺曼底”号一样重要，并且从历史的角度而言，“无线城”奢华的室内设计也可以与欧洲伟大的皇家宫殿相提并论。
+  claim_scope: basic_fact
+  accessed_date: null
+- evidence_id: evd-radio-city-legacy-003
+  field: 创作过程/美国性
+  source_id: ch28-united-states
+  source_span: L147
+  original_quote: 它特有的美国品质就是它带来的创业精神，还有它对大众而非精英阶层的吸引力。
+  claim_scope: basic_fact
+  accessed_date: null
+- evidence_id: evd-radio-city-legacy-004
+  field: 创作过程/影响
+  source_id: ch28-united-states
+  source_span: L147
+  original_quote: 无线城对后来的如餐馆、赌场、俱乐部和酒店等其他公共场所的装修风格转变为现代设计产生了影响。
+  claim_scope: basic_fact
+  accessed_date: null
+- evidence_id: evd-radio-city-legacy-005
+  field: 创作过程/影响
+  source_id: ch28-united-states
+  source_span: L147
+  original_quote: 然而，直到第二次世界大战后，戴斯凯才赢得一个机会，将他从无线城室内设计中学到的东西用到一艘豪华远洋轮船“S.S.阿根廷”号的室内设计中，他聘请了罗兰·麦基弗、乔斯·德·里维拉和野口勇等一批著名的现代艺术家一起设计这个项目。
+  claim_scope: basic_fact
+  accessed_date: null

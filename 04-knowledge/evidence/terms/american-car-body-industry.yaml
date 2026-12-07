@@ -1,0 +1,39 @@
+# 证据表 · american-car-body-industry
+# 生成：scripts/build_evidence.py（evidence_id / source_id / source_span / original_quote 不要手改）
+# 手填：field =「<字段组>/<项目>」，claim_scope = 五级之一
+# 空 field 或空 claim_scope 视为未登记，check_evidence.py 报 E。
+schema_version: 1
+kind: evidence-table
+ku_id: terms/american-car-body-industry.md
+ku_type: term
+doc_id: ch17-modern-design
+independence_group: book_ch17-modern-design
+evidence:
+- evidence_id: evd-american-car-body-industry-001
+  field: 题名/中文名
+  source_id: ch17-modern-design
+  source_span: L100
+  original_quote: 在美国汽车制造业发展初期，很少有制造商自己生产车身。
+  claim_scope: basic_fact
+  accessed_date: null
+- evidence_id: evd-american-car-body-industry-002
+  field: 基本信息/流程
+  source_id: ch17-modern-design
+  source_span: L100
+  original_quote: 通常，车身制造商会制作一个模型以便在生产所需要汽车车身数量交付给汽车制造商之前进行讨论和修改。
+  claim_scope: basic_fact
+  accessed_date: null
+- evidence_id: evd-american-car-body-industry-003
+  field: 创作过程/类型
+  source_id: ch17-modern-design
+  source_span: L100
+  original_quote: 汽车车身行业很快分为三种类型：为大批量生产的车辆制作车身的制作商；车身定制设计师；生产小批量汽车车身的生产者，也称为半定制或系列定制。
+  claim_scope: basic_fact
+  accessed_date: null
+- evidence_id: evd-american-car-body-industry-004
+  field: 创作过程/垄断
+  source_id: ch17-modern-design
+  source_span: L100
+  original_quote: 其中后者由五家公司所垄断，即C.R.威尔逊公司（C.R.Wilson Co.）、费希博德公司（Fisher Body）、布里格制造有限公司 （Brigg Manufacturing Co.）、美国美利公司（Murray Corporation of America），以及爱德华·G.巴德制造有限公司（Edward G. Budd Manufacturing Co.）。
+  claim_scope: basic_fact
+  accessed_date: null

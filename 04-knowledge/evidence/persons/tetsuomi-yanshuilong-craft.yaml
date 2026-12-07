@@ -1,0 +1,32 @@
+# 证据表 · tetsuomi-yanshuilong-craft
+# 生成：scripts/build_evidence.py（evidence_id / source_id / source_span / original_quote 不要手改）
+# 手填：field =「<字段组>/<项目>」，claim_scope = 五级之一
+# 空 field 或空 claim_scope 视为未登记，check_evidence.py 报 E。
+schema_version: 1
+kind: evidence-table
+ku_id: persons/tetsuomi-yanshuilong-craft.md
+ku_type: person
+doc_id: ch36-asia-japan
+independence_group: book_ch36-asia-japan
+evidence:
+- evidence_id: evd-tetsuomi-yanshuilong-craft-001
+  field: 创作过程/铁臣
+  source_id: ch36-asia-japan
+  source_span: L477
+  original_quote: 铁臣是一名多产的插画家，是传统台湾民俗文化的忠实爱好者，他将台湾的民俗风情和文化内涵记录于木版画之中。
+  claim_scope: basic_fact
+  accessed_date: null
+- evidence_id: evd-tetsuomi-yanshuilong-craft-002
+  field: 创作过程/颜水龙
+  source_id: ch36-asia-japan
+  source_span: L477
+  original_quote: 到台湾之后，在当局的资助下，他完成了对台湾技艺领域的调查研究，并且，他创办了南亚手工艺品协会，并为其设计了大量的作品，包括购物袋、拖鞋、帽子及门垫等。
+  claim_scope: basic_fact
+  accessed_date: null
+- evidence_id: evd-tetsuomi-yanshuilong-craft-003
+  field: 创作过程/影响
+  source_id: ch36-asia-japan
+  source_span: L477
+  original_quote: 正如友希菊地所记载，颜水龙将他 的这些设计作品销往日本及中国其他地区，而这一活动的影响之一就是使台湾的乡村经济复苏，在一定程度上带动了台湾乡村经济的发展。
+  claim_scope: basic_fact
+  accessed_date: null

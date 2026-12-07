@@ -1,0 +1,18 @@
+# 证据表 · panama-canal-colombia
+# 生成：scripts/build_evidence.py（evidence_id / source_id / source_span / original_quote 不要手改）
+# 手填：field =「<字段组>/<项目>」，claim_scope = 五级之一
+# 空 field 或空 claim_scope 视为未登记，check_evidence.py 报 E。
+schema_version: 1
+kind: evidence-table
+ku_id: events/panama-canal-colombia.md
+ku_type: event
+doc_id: ch30-latin-america-south
+independence_group: book_ch30-latin-america-south
+evidence:
+- evidence_id: evd-panama-canal-colombia-001
+  field: 创作过程/拒绝
+  source_id: ch30-latin-america-south
+  source_span: L309
+  original_quote: 1903年年初，哥伦比亚议会拒绝了美国提出的建造一条横跨巴拿马地峡（Isthmus of Panama）运河的建议，由于该运河与哥伦比亚接壤，导致巴拿马人奋起反抗哥伦比亚，并与美国商定建造运河的条约。
+  claim_scope: basic_fact
+  accessed_date: null

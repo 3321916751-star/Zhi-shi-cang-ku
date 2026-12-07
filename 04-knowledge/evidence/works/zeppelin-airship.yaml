@@ -1,0 +1,39 @@
+# 证据表 · zeppelin-airship
+# 生成：scripts/build_evidence.py（evidence_id / source_id / source_span / original_quote 不要手改）
+# 手填：field =「<字段组>/<项目>」，claim_scope = 五级之一
+# 空 field 或空 claim_scope 视为未登记，check_evidence.py 报 E。
+schema_version: 1
+kind: evidence-table
+ku_id: works/zeppelin-airship.md
+ku_type: work
+doc_id: ch19-first-world-war
+independence_group: book_ch19-first-world-war
+evidence:
+- evidence_id: evd-zeppelin-airship-001
+  field: 创作过程/结构
+  source_id: ch19-first-world-war
+  source_span: L59
+  original_quote: 德国和英国使用的是另一种类型的飞机，也可称为飞船或飞艇，这是一个有顶的巨大的桁架，由内燃机提供动力。
+  claim_scope: basic_fact
+  accessed_date: null
+- evidence_id: evd-zeppelin-airship-002
+  field: 基本信息/命名
+  source_id: ch19-first-world-war
+  source_span: L59
+  original_quote: 最初的飞艇是以它的开发者命名的，斐迪南·冯·齐柏林（Count Ferdinand von Zeppelin, 1838—1917年），在1870至1871年普法战争围攻巴黎期间，他通过观察法国上空的热气球飞行，获得了飞艇最初的设计思路。飞艇在1900年首次试飞。
+  claim_scope: basic_fact
+  accessed_date: null
+- evidence_id: evd-zeppelin-airship-003
+  field: 创作过程/用途
+  source_id: ch19-first-world-war
+  source_span: L59
+  original_quote: 第一次世界大战期间，德国最高指挥部成功将飞艇作为轰炸机使用，因为他们有能力比常规轰炸机携带更大的炸弹，同时也比传统的飞机飞得更高（图19.04）。
+  claim_scope: basic_fact
+  accessed_date: null
+- evidence_id: evd-zeppelin-airship-004
+  field: 评价与研究/弱点
+  source_id: ch19-first-world-war
+  source_span: L59
+  original_quote: 然而，它们也有弱点，就是非常容易受到炮火的攻击。
+  claim_scope: basic_fact
+  accessed_date: null

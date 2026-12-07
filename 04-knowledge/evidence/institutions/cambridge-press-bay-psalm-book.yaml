@@ -1,0 +1,39 @@
+# 证据表 · cambridge-press-bay-psalm-book
+# 生成：scripts/build_evidence.py（evidence_id / source_id / source_span / original_quote 不要手改）
+# 手填：field =「<字段组>/<项目>」，claim_scope = 五级之一
+# 空 field 或空 claim_scope 视为未登记，check_evidence.py 报 E。
+schema_version: 1
+kind: evidence-table
+ku_id: institutions/cambridge-press-bay-psalm-book.md
+ku_type: institution
+doc_id: ch07-cultural-encounters
+independence_group: book_ch07-cultural-encounters
+evidence:
+- evidence_id: evd-cambridge-press-bay-psalm-book-001
+  field: 创作过程/首书
+  source_id: ch07-cultural-encounters
+  source_span: L250
+  original_quote: 英国锁匠史蒂芬·戴（Stephen Day，约 1594—1698 年）在马萨诸塞州的坎布里奇（Cambridge）成立了坎布里奇印刷厂，于 1640 年印刷了殖民地的第一本书《海湾圣诗》（Bay Psalm Book，图 7.11）。
+  claim_scope: basic_fact
+  accessed_date: null
+- evidence_id: evd-cambridge-press-bay-psalm-book-002
+  field: 创作过程/字体
+  source_id: ch07-cultural-encounters
+  source_span: L279
+  original_quote: 戴和其他同时期的印刷商沿用了欧洲的字体印刷，其中大部分来自英国。
+  claim_scope: basic_fact
+  accessed_date: null
+- evidence_id: evd-cambridge-press-bay-psalm-book-003
+  field: 创作过程/业务
+  source_id: ch07-cultural-encounters
+  source_span: L279
+  original_quote: 他们的业务效仿英国印刷同行的生意模式，一般是设计贸易票据、公共通告和其他印刷事务。
+  claim_scope: basic_fact
+  accessed_date: null
+- evidence_id: evd-cambridge-press-bay-psalm-book-004
+  field: 评价与研究/影响
+  source_id: ch07-cultural-encounters
+  source_span: L279
+  original_quote: 直到18世纪，卡斯隆体仍主导着殖民地所有的印刷字体，并最终应用到了《独立宣言》（Declaration of Independence）上（图7.12）。
+  claim_scope: source_claim
+  accessed_date: null

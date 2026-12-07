@@ -1,0 +1,32 @@
+# 证据表 · suprematism
+# 生成：scripts/build_evidence.py（evidence_id / source_id / source_span / original_quote 不要手改）
+# 手填：field =「<字段组>/<项目>」，claim_scope = 五级之一
+# 空 field 或空 claim_scope 视为未登记，check_evidence.py 报 E。
+schema_version: 1
+kind: evidence-table
+ku_id: terms/suprematism.md
+ku_type: term
+doc_id: ch20-soviet-union
+independence_group: book_ch20-soviet-union
+evidence:
+- evidence_id: evd-suprematism-001
+  field: 基本信息/创始人
+  source_id: ch20-soviet-union
+  source_span: L107
+  original_quote: 维特伯斯克艺术学院的主要人物是画家卡希米尔·马列维奇（Kazimir Malevich, 1878—1935），他曾在1915年发起了至上主义运动。
+  claim_scope: basic_fact
+  accessed_date: null
+- evidence_id: evd-suprematism-002
+  field: 创作过程/艺术语言
+  source_id: ch20-soviet-union
+  source_span: L107
+  original_quote: 对他来说，至上主义是一种用紧凑的形式将抽象的彩色图形组合成图案的艺术语言。
+  claim_scope: basic_fact
+  accessed_date: null
+- evidence_id: evd-suprematism-003
+  field: 评价与研究/应用
+  source_id: ch20-soviet-union
+  source_span: L228
+  original_quote: 他们将至上主义设计应用于茶壶、 茶杯和茶碟的现有形态，使它们适合这些物体的弯曲表面（图20.10）。
+  claim_scope: basic_fact
+  accessed_date: null

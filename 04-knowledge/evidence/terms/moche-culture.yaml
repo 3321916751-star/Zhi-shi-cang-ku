@@ -1,0 +1,32 @@
+# 证据表 · moche-culture
+# 生成：scripts/build_evidence.py（evidence_id / source_id / source_span / original_quote 不要手改）
+# 手填：field =「<字段组>/<项目>」，claim_scope = 五级之一
+# 空 field 或空 claim_scope 视为未登记，check_evidence.py 报 E。
+schema_version: 1
+kind: evidence-table
+ku_id: terms/moche-culture.md
+ku_type: term
+doc_id: ch05-asia-africa-americas
+independence_group: book_ch05-asia-africa-americas
+evidence:
+- evidence_id: evd-moche-culture-001
+  field: 基本信息/年代
+  source_id: ch05-asia-africa-americas
+  source_span: L216
+  original_quote: 大约在公元200到700年之间，莫希（Moche）文化主导着秘鲁北海岸，它同样使用陶瓷模具进行批量生产。
+  claim_scope: basic_fact
+  accessed_date: null
+- evidence_id: evd-moche-culture-002
+  field: 历史用法/器物
+  source_id: ch05-asia-africa-americas
+  source_span: L216
+  original_quote: 莫希陶工改善了马镫壶嘴，使之呈现为一种圆弧和直线管的结合形态，他们将其附着在模仿人类、动物、建筑形状的容器之上。
+  claim_scope: basic_fact
+  accessed_date: null
+- evidence_id: evd-moche-culture-003
+  field: 评价与研究/叙事性
+  source_id: ch05-asia-africa-americas
+  source_span: L216
+  original_quote: 在其他拉丁美洲古代文化中，只有玛雅文化比莫希文化的故事性更强，玛雅人在陶器上描绘了许多日常生活的不同场景。
+  claim_scope: source_claim
+  accessed_date: null

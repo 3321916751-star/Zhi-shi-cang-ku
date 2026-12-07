@@ -1,0 +1,25 @@
+# 证据表 · kosmos-art-nouveau
+# 生成：scripts/build_evidence.py（evidence_id / source_id / source_span / original_quote 不要手改）
+# 手填：field =「<字段组>/<项目>」，claim_scope = 五级之一
+# 空 field 或空 claim_scope 视为未登记，check_evidence.py 报 E。
+schema_version: 1
+kind: evidence-table
+ku_id: publications/kosmos-art-nouveau.md
+ku_type: publication
+doc_id: ch29-latin-america-caribbean
+independence_group: book_ch29-latin-america-caribbean
+evidence:
+- evidence_id: evd-kosmos-art-nouveau-001
+  field: 创作过程/影响
+  source_id: ch29-latin-america-caribbean
+  source_span: L585
+  original_quote: 进入20世纪后，法国平面设计风格的影响以另一种不同的形式持续产生着影响，新艺术运动装饰，特别是文字设计给新文化杂志以重大的影响，例如1904年出版并且持续到1909年的《科斯摩斯》（Kosmos）杂志等。
+  claim_scope: basic_fact
+  accessed_date: null
+- evidence_id: evd-kosmos-art-nouveau-002
+  field: 创作过程/延续
+  source_id: ch29-latin-america-caribbean
+  source_span: L585
+  original_quote: 尽管新艺术主义在1905年左右在欧洲渐渐消退，但它一直在影响着巴西出版物的外观，特别是书的封面和版式设计。
+  claim_scope: basic_fact
+  accessed_date: null

@@ -1,0 +1,39 @@
+# 证据表 · woman-in-white-poster
+# 生成：scripts/build_evidence.py（evidence_id / source_id / source_span / original_quote 不要手改）
+# 手填：field =「<字段组>/<项目>」，claim_scope = 五级之一
+# 空 field 或空 claim_scope 视为未登记，check_evidence.py 报 E。
+schema_version: 1
+kind: evidence-table
+ku_id: works/woman-in-white-poster.md
+ku_type: work
+doc_id: ch09-exhibitions-britain
+independence_group: book_ch09-exhibitions-britain
+evidence:
+- evidence_id: evd-woman-in-white-poster-001
+  field: 评价与研究/地位
+  source_id: ch09-exhibitions-britain
+  source_span: L267
+  original_quote: 克·沃克（Frederick Walker, 1840—1875年）是一个例外，他认为海报可能发展成为一种新的艺术形式。
+  claim_scope: source_claim
+  accessed_date: null
+- evidence_id: evd-woman-in-white-poster-002
+  field: 创作过程/绘制
+  source_id: ch09-exhibitions-britain
+  source_span: L267
+  original_quote: 然而沃克在这个领域的唯一贡献是为威尔基·柯林斯(Wilkie Collins)的《白衣女郎》(The Woman in White)改编剧绘制的宣传画(图9.09)。
+  claim_scope: basic_fact
+  accessed_date: null
+- evidence_id: evd-woman-in-white-poster-003
+  field: 创作过程/画面
+  source_id: ch09-exhibitions-britain
+  source_span: L267
+  original_quote: 沃克的绘画表现了一位神秘女郎从一幢建筑中走进漆黑的夜晚，之后另有人制作了海报的木刻雕版。
+  claim_scope: basic_fact
+  accessed_date: null
+- evidence_id: evd-woman-in-white-poster-004
+  field: 评价与研究/地位
+  source_id: ch09-exhibitions-britain
+  source_span: L267
+  original_quote: 这是第一份由皇家学院（Royal Academy）艺术家创作的海报。
+  claim_scope: basic_fact
+  accessed_date: null

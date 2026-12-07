@@ -1,0 +1,25 @@
+# 证据表 · meyerowitz-art-craft
+# 生成：scripts/build_evidence.py（evidence_id / source_id / source_span / original_quote 不要手改）
+# 手填：field =「<字段组>/<项目>」，claim_scope = 五级之一
+# 空 field 或空 claim_scope 视为未登记，check_evidence.py 报 E。
+schema_version: 1
+kind: evidence-table
+ku_id: persons/meyerowitz-art-craft.md
+ku_type: person
+doc_id: ch33-africa
+independence_group: book_ch33-africa
+evidence:
+- evidence_id: evd-meyerowitz-art-craft-001
+  field: 创作过程/聘任
+  source_id: ch33-africa
+  source_span: L113
+  original_quote: 最初，这些课程只是为了补充学院的正规课程，当H.V.迈耶罗维茨（H.V.Meyerowitz,1900—1945）被聘为艺术与手工艺的主管后，这一切在1937年发生了改变。
+  claim_scope: basic_fact
+  accessed_date: null
+- evidence_id: evd-meyerowitz-art-craft-002
+  field: 创作过程/新系
+  source_id: ch33-africa
+  source_span: L113
+  original_quote: 迈耶罗维茨（Meyerowitz）是一位在柏林应用艺术学校研究木雕的德国人，他创建了新的艺术与手工艺系，以基于当地技能和传统技艺的课程替代西方式的艺术教学。
+  claim_scope: basic_fact
+  accessed_date: null

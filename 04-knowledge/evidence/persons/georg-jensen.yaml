@@ -1,0 +1,39 @@
+# 证据表 · georg-jensen
+# 生成：scripts/build_evidence.py（evidence_id / source_id / source_span / original_quote 不要手改）
+# 手填：field =「<字段组>/<项目>」，claim_scope = 五级之一
+# 空 field 或空 claim_scope 视为未登记，check_evidence.py 报 E。
+schema_version: 1
+kind: evidence-table
+ku_id: persons/georg-jensen.md
+ku_type: person
+doc_id: ch17-modern-design
+independence_group: book_ch17-modern-design
+evidence:
+- evidence_id: evd-georg-jensen-001
+  field: 题名/中文名
+  source_id: ch17-modern-design
+  source_span: L528
+  original_quote: 尽管工艺美术运动在英国已经完成了，但它的原则和理念一直保持着影响性，工艺美术运动的理念对丹麦的银匠格奥尔格·詹森（Georg
+  claim_scope: basic_fact
+  accessed_date: null
+- evidence_id: evd-georg-jensen-002
+  field: 创作过程/工作室
+  source_id: ch17-modern-design
+  source_span: L538
+  original_quote: 在做过金属加工学徒并在雕塑方面有所训练后，他于1904年在哥本哈根开设了一个工作室，生产银制产品。
+  claim_scope: basic_fact
+  accessed_date: null
+- evidence_id: evd-georg-jensen-003
+  field: 创作过程/合作
+  source_id: ch17-modern-design
+  source_span: L538
+  original_quote: 詹森开设工作室后不久，另一个善于设计餐具和其他银制品的银匠约翰·罗德（Johan Rohde, 1856—1935年）加入了他的工作室。
+  claim_scope: basic_fact
+  accessed_date: null
+- evidence_id: evd-georg-jensen-004
+  field: 创作过程/规模
+  source_id: ch17-modern-design
+  source_span: L538
+  original_quote: 詹森于1935年离世，但他的公司一直很成功，最终拥有约90名设计师。
+  claim_scope: basic_fact
+  accessed_date: null

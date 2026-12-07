@@ -1,0 +1,46 @@
+# 证据表 · henrique-fleiuss
+# 生成：scripts/build_evidence.py（evidence_id / source_id / source_span / original_quote 不要手改）
+# 手填：field =「<字段组>/<项目>」，claim_scope = 五级之一
+# 空 field 或空 claim_scope 视为未登记，check_evidence.py 报 E。
+schema_version: 1
+kind: evidence-table
+ku_id: persons/henrique-fleiuss.md
+ku_type: person
+doc_id: ch15-other-industrialization
+independence_group: book_ch15-other-industrialization
+evidence:
+- evidence_id: evd-henrique-fleiuss-001
+  field: 题名/中文名
+  source_id: ch15-other-industrialization
+  source_span: L242
+  original_quote: 出生于德国的艺术家恩里克·弗洛伊斯（Henrique Fleuiss, 1824—1882年）是19世纪后期另一位重要的出版商、平面艺术家和美术指导。
+  claim_scope: basic_fact
+  accessed_date: null
+- evidence_id: evd-henrique-fleiuss-002
+  field: 创作过程/印刷所
+  source_id: ch15-other-industrialization
+  source_span: L242
+  original_quote: 他在1858年到达巴西，并和他的哥哥以及艺术家卡洛斯·林德（Carlos Linde）一起建立了平版印刷所。
+  claim_scope: basic_fact
+  accessed_date: null
+- evidence_id: evd-henrique-fleiuss-003
+  field: 创作过程/图画周刊
+  source_id: ch15-other-industrialization
+  source_span: L242
+  original_quote: 弗洛伊斯是一位才华横溢的漫画家，他的画常常出现在《图画周刊》（Semana Ilustrada）上，这家刊物是巴西首批重要的画报之一，创刊于1860年。
+  claim_scope: basic_fact
+  accessed_date: null
+- evidence_id: evd-henrique-fleiuss-004
+  field: 创作过程/画报风格
+  source_id: ch15-other-industrialization
+  source_span: L242
+  original_quote: 按照某位评论家的观点，《图画周刊》是里约日常生活的博物馆，它记述着这座城市的发展及其居民的风俗习惯（图15.03）。
+  claim_scope: basic_fact
+  accessed_date: null
+- evidence_id: evd-henrique-fleiuss-005
+  field: 创作过程/走马灯
+  source_id: ch15-other-industrialization
+  source_span: L242
+  original_quote: 《走马灯》（A Laterna Mágica）是巴西带插图杂志的早期典范，它出现在1844年，编辑者为诗人和画家曼努埃尔·阿罗约·波尔图-阿莱格里（Manuel Araújo Porto-Alegre, 1806—1879年）。
+  claim_scope: basic_fact
+  accessed_date: null

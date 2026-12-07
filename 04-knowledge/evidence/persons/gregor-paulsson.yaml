@@ -1,0 +1,32 @@
+# 证据表 · gregor-paulsson
+# 生成：scripts/build_evidence.py（evidence_id / source_id / source_span / original_quote 不要手改）
+# 手填：field =「<字段组>/<项目>」，claim_scope = 五级之一
+# 空 field 或空 claim_scope 视为未登记，check_evidence.py 报 E。
+schema_version: 1
+kind: evidence-table
+ku_id: persons/gregor-paulsson.md
+ku_type: person
+doc_id: ch26-scandinavia
+independence_group: book_ch26-scandinavia
+evidence:
+- evidence_id: evd-gregor-paulsson-001
+  field: 基本信息/身份
+  source_id: ch26-scandinavia
+  source_span: L13
+  original_quote: 协会秘书是批评家艾瑞克·韦特格伦（Erik Wettergren, 1883—1961），他与在瑞典国家博物馆工作的艺术史家格雷格尔·波尔森（Gregor Paulsson, 1889—1977）一起，致力于促进瑞典工业与试图创造适应规模化生产的现代审美的年轻设计师之间的合作。
+  claim_scope: basic_fact
+  accessed_date: null
+- evidence_id: evd-gregor-paulsson-002
+  field: 创作过程/著作
+  source_id: ch26-scandinavia
+  source_span: L15
+  original_quote: 格雷格尔·波尔森于1919年出版的重要的著作《更多美好的日用物品》（Vackrare vardagsvara），形成了一个要为大众提供外表有 吸引力的物品的强大号召。
+  claim_scope: basic_fact
+  accessed_date: null
+- evidence_id: evd-gregor-paulsson-003
+  field: 创作过程/主张
+  source_id: ch26-scandinavia
+  source_span: L15
+  original_quote: 他支持工业同盟呼吁一种工业化的美学和大批量化产品，以此来反对艾伦·凯喜欢的那种质朴的乡村风格和在工艺美术运动中威廉·莫里斯所持的理念。
+  claim_scope: basic_fact
+  accessed_date: null

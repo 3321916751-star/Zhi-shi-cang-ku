@@ -1,0 +1,32 @@
+# 证据表 · el-universal-ilustrado
+# 生成：scripts/build_evidence.py（evidence_id / source_id / source_span / original_quote 不要手改）
+# 手填：field =「<字段组>/<项目>」，claim_scope = 五级之一
+# 空 field 或空 claim_scope 视为未登记，check_evidence.py 报 E。
+schema_version: 1
+kind: evidence-table
+ku_id: publications/el-universal-ilustrado.md
+ku_type: publication
+doc_id: ch29-latin-america-caribbean
+independence_group: book_ch29-latin-america-caribbean
+evidence:
+- evidence_id: evd-el-universal-ilustrado-001
+  field: 创作过程/刊行
+  source_id: ch29-latin-america-caribbean
+  source_span: L286
+  original_quote: 1917年，《环球报》创办了一份画报周刊《环球画报》（EL Universal Ilustrado）。
+  claim_scope: basic_fact
+  accessed_date: null
+- evidence_id: evd-el-universal-ilustrado-002
+  field: 创作过程/摄影
+  source_id: ch29-latin-america-caribbean
+  source_span: L286
+  original_quote: 20世纪30年代，它是很多新兴摄影师工作的大本营。
+  claim_scope: basic_fact
+  accessed_date: null
+- evidence_id: evd-el-universal-ilustrado-003
+  field: 创作过程/更名
+  source_id: ch29-latin-america-caribbean
+  source_span: L286
+  original_quote: 《环球画报》于1928年更名为《画报》（El Ilustrado），传达了20世纪20年代至30年代间的一种全新的现代性的感受，这种感受集中体现为随着墨西哥革命后国家发展而日益增长的一种文化自信和对墨西哥国家面临问题和议题的一种参与感。
+  claim_scope: basic_fact
+  accessed_date: null

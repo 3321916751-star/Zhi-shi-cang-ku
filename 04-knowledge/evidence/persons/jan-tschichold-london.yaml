@@ -1,0 +1,18 @@
+# 证据表 · jan-tschichold-london
+# 生成：scripts/build_evidence.py（evidence_id / source_id / source_span / original_quote 不要手改）
+# 手填：field =「<字段组>/<项目>」，claim_scope = 五级之一
+# 空 field 或空 claim_scope 视为未登记，check_evidence.py 报 E。
+schema_version: 1
+kind: evidence-table
+ku_id: persons/jan-tschichold-london.md
+ku_type: person
+doc_id: ch23-britain
+independence_group: book_ch23-britain
+evidence:
+- evidence_id: evd-jan-tschichold-london-001
+  field: 创作过程/展览
+  source_id: ch23-britain
+  source_span: L412
+  original_quote: 1935年扬·奇肖尔德在这家画廊进行了首次展览，或许也正因为这次展览，让他随后接到伦德·汉弗莱斯与企 鹅图书出版社出版商艾伦·莱恩（Allen Lane）的设计任务。
+  claim_scope: basic_fact
+  accessed_date: null

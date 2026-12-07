@@ -1,0 +1,25 @@
+# 证据表 · gatling-gun
+# 生成：scripts/build_evidence.py（evidence_id / source_id / source_span / original_quote 不要手改）
+# 手填：field =「<字段组>/<项目>」，claim_scope = 五级之一
+# 空 field 或空 claim_scope 视为未登记，check_evidence.py 报 E。
+schema_version: 1
+kind: evidence-table
+ku_id: works/gatling-gun.md
+ku_type: work
+doc_id: ch16-asia-africa-preindustrial
+independence_group: book_ch16-asia-africa-preindustrial
+evidence:
+- evidence_id: evd-gatling-gun-001
+  field: 题名/中文名
+  source_id: ch16-asia-africa-preindustrial
+  source_span: L191
+  original_quote: 他们使用的主要武器包括加特林机枪，美国人理查德·乔丹·加特林（Richard Jordan Gatling, 1818—1903年）在1862年获得其专利权。
+  claim_scope: basic_fact
+  accessed_date: null
+- evidence_id: evd-gatling-gun-002
+  field: 创作过程/结构
+  source_id: ch16-asia-africa-preindustrial
+  source_span: L191
+  original_quote: 最初的加特林机枪在转动支架上安装了6支枪管，后期的机枪则由10支枪管组成，可使枪手在1分钟发射320发子弹。
+  claim_scope: basic_fact
+  accessed_date: null

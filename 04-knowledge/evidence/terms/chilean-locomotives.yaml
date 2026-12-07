@@ -1,0 +1,46 @@
+# 证据表 · chilean-locomotives
+# 生成：scripts/build_evidence.py（evidence_id / source_id / source_span / original_quote 不要手改）
+# 手填：field =「<字段组>/<项目>」，claim_scope = 五级之一
+# 空 field 或空 claim_scope 视为未登记，check_evidence.py 报 E。
+schema_version: 1
+kind: evidence-table
+ku_id: terms/chilean-locomotives.md
+ku_type: term
+doc_id: ch30-latin-america-south
+independence_group: book_ch30-latin-america-south
+evidence:
+- evidence_id: evd-chilean-locomotives-001
+  field: 创作过程/首台
+  source_id: ch30-latin-america-south
+  source_span: L35
+  original_quote: 作为生产铁路机车的少数拉美国家之一，智利于1886年在圣地亚哥的国有铸造厂制造了第一台机车。
+  claim_scope: basic_fact
+  accessed_date: null
+- evidence_id: evd-chilean-locomotives-002
+  field: 创作过程/私营
+  source_id: ch30-latin-america-south
+  source_span: L35
+  original_quote: 不过，紧随其后进行机车制造的却是私人公司。
+  claim_scope: basic_fact
+  accessed_date: null
+- evidence_id: evd-chilean-locomotives-003
+  field: 创作过程/产量
+  source_id: ch30-latin-america-south
+  source_span: L35
+  original_quote: 1887年，主要的私营桥梁和机车制造商智利社会铸造厂（Sociedad Fundición de Chile）生产了第126号机车，该机车以时任总统的名义命名为何塞·曼努埃尔·巴尔梅斯达（José Manuel Balmaceda）。
+  claim_scope: basic_fact
+  accessed_date: null
+- evidence_id: evd-chilean-locomotives-004
+  field: 创作过程/贡献
+  source_id: ch30-latin-america-south
+  source_span: L37
+  original_quote: 尽管大多数使用的机车是从欧洲或美国进口的，但当地制造的少数机车对于智利重型货物工业的形成的确做出了重要的贡献。
+  claim_scope: basic_fact
+  accessed_date: null
+- evidence_id: evd-chilean-locomotives-005
+  field: 创作过程/订单
+  source_id: ch30-latin-america-south
+  source_span: L37
+  original_quote: 不幸的是，政府没有给当地铸造厂持续的订单，这使它们不可能设立正常的装配线生产。
+  claim_scope: basic_fact
+  accessed_date: null

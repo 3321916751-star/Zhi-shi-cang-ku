@@ -1,0 +1,32 @@
+# 证据表 · abc-journal
+# 生成：scripts/build_evidence.py（evidence_id / source_id / source_span / original_quote 不要手改）
+# 手填：field =「<字段组>/<项目>」，claim_scope = 五级之一
+# 空 field 或空 claim_scope 视为未登记，check_evidence.py 报 E。
+schema_version: 1
+kind: evidence-table
+ku_id: publications/abc-journal.md
+ku_type: publication
+doc_id: ch24-western-southern-europe
+independence_group: book_ch24-western-southern-europe
+evidence:
+- evidence_id: evd-abc-journal-001
+  field: 基本信息/创刊
+  source_id: ch24-western-southern-europe
+  source_span: L533
+  original_quote: 他们将“ABC”作为其小组的名称以及该杂志的名称。
+  claim_scope: basic_fact
+  accessed_date: null
+- evidence_id: evd-abc-journal-002
+  field: 创作过程/封面
+  source_id: ch24-western-southern-europe
+  source_span: L533
+  original_quote: 利西茨基的封面设计经历了几次更迭，其中系列2大胆采用“ABC”三个大字，并配以纯色背景。
+  claim_scope: basic_fact
+  accessed_date: null
+- evidence_id: evd-abc-journal-003
+  field: 评价与研究/定位
+  source_id: ch24-western-southern-europe
+  source_span: L533
+  original_quote: ABC封面上的大写字母构成，而不是它的内文排布，代表了早期构成主义风格，并且很快成为瑞士平面设计的重要部分。
+  claim_scope: basic_fact
+  accessed_date: null

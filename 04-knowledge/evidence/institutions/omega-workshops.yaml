@@ -1,0 +1,18 @@
+# 证据表 · omega-workshops
+# 生成：scripts/build_evidence.py（evidence_id / source_id / source_span / original_quote 不要手改）
+# 手填：field =「<字段组>/<项目>」，claim_scope = 五级之一
+# 空 field 或空 claim_scope 视为未登记，check_evidence.py 报 E。
+schema_version: 1
+kind: evidence-table
+ku_id: institutions/omega-workshops.md
+ku_type: institution
+doc_id: ch23-britain
+independence_group: book_ch23-britain
+evidence:
+- evidence_id: evd-omega-workshops-001
+  field: 创作过程/成员
+  source_id: ch23-britain
+  source_span: L160
+  original_quote: 20世纪30年代早期，克利夫（Cliff）成为威尔金森公司的艺术总监，她管理着由许多著名艺术家所设计的陶瓷产品，这些艺术家包括保罗·纳什（Paul Nash）、邓肯·格朗特（Duncan Grant, 1885—1978）和凡奈莎·贝尔（Vanessa Bell, 1879—1961），他们都来自欧米茄工作坊。
+  claim_scope: basic_fact
+  accessed_date: null

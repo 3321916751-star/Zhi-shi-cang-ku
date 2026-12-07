@@ -1,0 +1,32 @@
+# 证据表 · sachplakat-debate
+# 生成：scripts/build_evidence.py（evidence_id / source_id / source_span / original_quote 不要手改）
+# 手填：field =「<字段组>/<项目>」，claim_scope = 五级之一
+# 空 field 或空 claim_scope 视为未登记，check_evidence.py 报 E。
+schema_version: 1
+kind: evidence-table
+ku_id: terms/sachplakat-debate.md
+ku_type: term
+doc_id: ch18-avant-garde
+independence_group: book_ch18-avant-garde
+evidence:
+- evidence_id: evd-sachplakat-debate-001
+  field: 基本信息/同期流派
+  source_id: ch18-avant-garde
+  source_span: L60
+  original_quote: 表现主义派的海报和书籍设计不可能远离同属一个时期的来自柏林和慕尼黑的“适当海报派”（Sachplakat）艺术家的图形。
+  claim_scope: basic_fact
+  accessed_date: null
+- evidence_id: evd-sachplakat-debate-002
+  field: 创作过程/设计取向
+  source_id: ch18-avant-garde
+  source_span: L60
+  original_quote: 即使表现主 义艺术家对商业艺术几乎没什么影响，但是他们的设计回归到了德国传统的书本插图和类似鲁道夫·库奇（一位受过专业训练的排字设计师）创作的字体。
+  claim_scope: basic_fact
+  accessed_date: null
+- evidence_id: evd-sachplakat-debate-003
+  field: 创作过程/立场
+  source_id: ch18-avant-garde
+  source_span: L60
+  original_quote: 表现主义艺术家在他们的海报和目录设计中保留了他们个人的姿态，因为机械的大规模复制在20世纪早期已在大众传播中占主导地位，表现主义艺术家的这些设计会继续传达他们对强大的机械复制品的顽强的抵抗。
+  claim_scope: basic_fact
+  accessed_date: null

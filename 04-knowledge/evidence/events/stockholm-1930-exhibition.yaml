@@ -1,0 +1,39 @@
+# 证据表 · stockholm-1930-exhibition
+# 生成：scripts/build_evidence.py（evidence_id / source_id / source_span / original_quote 不要手改）
+# 手填：field =「<字段组>/<项目>」，claim_scope = 五级之一
+# 空 field 或空 claim_scope 视为未登记，check_evidence.py 报 E。
+schema_version: 1
+kind: evidence-table
+ku_id: events/stockholm-1930-exhibition.md
+ku_type: event
+doc_id: ch26-scandinavia
+independence_group: book_ch26-scandinavia
+evidence:
+- evidence_id: evd-stockholm-1930-exhibition-001
+  field: 基本信息/性质
+  source_id: ch26-scandinavia
+  source_span: L99
+  original_quote: 尽管如此，功能主义者还是占了上风，在1930年，波尔森带领组织了斯德哥尔摩展览，广泛展示了一些家居用品和建筑，这些东西都具备功能主义设计的精华，其在瑞典的设计中占据主导地位。
+  claim_scope: basic_fact
+  accessed_date: null
+- evidence_id: evd-stockholm-1930-exhibition-002
+  field: 创作过程/建筑
+  source_id: ch26-scandinavia
+  source_span: L101
+  original_quote: 建筑师冈纳·阿斯普朗德设计了其主体结构，包括玻璃墙壁、屋顶花园和平坦的展览大厅。
+  claim_scope: basic_fact
+  accessed_date: null
+- evidence_id: evd-stockholm-1930-exhibition-003
+  field: 创作过程/展品
+  source_id: ch26-scandinavia
+  source_span: L101
+  original_quote: 展出的是全系列的家居用品，如家具、纺织品、杯具、陶瓷和金属制品。
+  claim_scope: basic_fact
+  accessed_date: null
+- evidence_id: evd-stockholm-1930-exhibition-004
+  field: 创作过程/影响
+  source_id: ch26-scandinavia
+  source_span: L101
+  original_quote: 展览为计划着“共享美丽事物”的社会注入了新的活力，并导致家具用品设计朝着低成本和大规模生产方向深入发展，诞生了大量功能性风格的商品。
+  claim_scope: basic_fact
+  accessed_date: null

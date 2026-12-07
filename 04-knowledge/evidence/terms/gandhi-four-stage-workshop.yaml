@@ -1,0 +1,18 @@
+# 证据表 · gandhi-four-stage-workshop
+# 生成：scripts/build_evidence.py（evidence_id / source_id / source_span / original_quote 不要手改）
+# 手填：field =「<字段组>/<项目>」，claim_scope = 五级之一
+# 空 field 或空 claim_scope 视为未登记，check_evidence.py 报 E。
+schema_version: 1
+kind: evidence-table
+ku_id: terms/gandhi-four-stage-workshop.md
+ku_type: term
+doc_id: ch34-asia-india-burma
+independence_group: book_ch34-asia-india-burma
+evidence:
+- evidence_id: evd-gandhi-four-stage-workshop-001
+  field: 创作过程/四阶段
+  source_id: ch34-asia-india-burma
+  source_span: L35
+  original_quote: 甘地认为城市手工作坊的发展共经历4个步骤，由此形成的新型企业为工匠们提供了所需的资金和原料。
+  claim_scope: basic_fact
+  accessed_date: null

@@ -1,0 +1,32 @@
+# 证据表 · chen-zhifo-career
+# 生成：scripts/build_evidence.py（evidence_id / source_id / source_span / original_quote 不要手改）
+# 手填：field =「<字段组>/<项目>」，claim_scope = 五级之一
+# 空 field 或空 claim_scope 视为未登记，check_evidence.py 报 E。
+schema_version: 1
+kind: evidence-table
+ku_id: persons/chen-zhifo-career.md
+ku_type: person
+doc_id: ch35-asia-china-siam
+independence_group: book_ch35-asia-china-siam
+evidence:
+- evidence_id: evd-chen-zhifo-career-001
+  field: 创作过程/学习
+  source_id: ch35-asia-china-siam
+  source_span: L270
+  original_quote: 陈之佛最初是纺织品设计师，自1919年开始，他在中国和日本学习设计，曾是东京艺术大学（Tokyo Academy of Arts）第一位外国学生。
+  claim_scope: basic_fact
+  accessed_date: null
+- evidence_id: evd-chen-zhifo-career-002
+  field: 创作过程/转向
+  source_id: ch35-asia-china-siam
+  source_span: L270
+  original_quote: 1923年，他定居上海，创办公司开始培训面料设计师，但是这家公司逐渐陷入困境，他也变成了上海平面艺术家中的领军者。
+  claim_scope: basic_fact
+  accessed_date: null
+- evidence_id: evd-chen-zhifo-career-003
+  field: 创作过程/封面
+  source_id: ch35-asia-china-siam
+  source_span: L270
+  original_quote: 印书馆另外还安排他为《短篇小说杂志》设计了系列封面，虽然陈之佛在20世纪30年代初设计的封面展现出了他对图案的兴趣，但他在1927年为《短篇杂志小说》所做的一期封面却如上海的其他众多平面设计师那样，受到了新艺术风格和法国时尚插画的强烈影响。
+  claim_scope: basic_fact
+  accessed_date: null

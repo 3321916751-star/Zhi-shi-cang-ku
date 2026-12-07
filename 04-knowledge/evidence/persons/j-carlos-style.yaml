@@ -1,0 +1,39 @@
+# 证据表 · j-carlos-style
+# 生成：scripts/build_evidence.py（evidence_id / source_id / source_span / original_quote 不要手改）
+# 手填：field =「<字段组>/<项目>」，claim_scope = 五级之一
+# 空 field 或空 claim_scope 视为未登记，check_evidence.py 报 E。
+schema_version: 1
+kind: evidence-table
+ku_id: persons/j-carlos-style.md
+ku_type: person
+doc_id: ch29-latin-america-caribbean
+independence_group: book_ch29-latin-america-caribbean
+evidence:
+- evidence_id: evd-j-carlos-style-001
+  field: 创作过程/规避
+  source_id: ch29-latin-america-caribbean
+  source_span: L587
+  original_quote: 卡洛斯有一双敏锐的眼睛，他擅长夸张所表现 主体的特征，并以喜剧的效果再现出来。
+  claim_scope: basic_fact
+  accessed_date: null
+- evidence_id: evd-j-carlos-style-002
+  field: 创作过程/夸张
+  source_id: ch29-latin-america-caribbean
+  source_span: L587
+  original_quote: 其画作线条流畅，并借助各种色彩的平涂来替代法国漫画家那种复杂的纹理阴影。
+  claim_scope: basic_fact
+  accessed_date: null
+- evidence_id: evd-j-carlos-style-003
+  field: 创作过程/线条
+  source_id: ch29-latin-america-caribbean
+  source_span: L587
+  original_quote: 不过，他的作品也不全是卡通式的。
+  claim_scope: basic_fact
+  accessed_date: null
+- evidence_id: evd-j-carlos-style-004
+  field: 创作过程/范围
+  source_id: ch29-latin-america-caribbean
+  source_span: L587
+  original_quote: 他也可以创作法式装饰风格的绘画。
+  claim_scope: basic_fact
+  accessed_date: null

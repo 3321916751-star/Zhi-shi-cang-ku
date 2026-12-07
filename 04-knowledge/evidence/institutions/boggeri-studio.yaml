@@ -1,0 +1,53 @@
+# 证据表 · boggeri-studio
+# 生成：scripts/build_evidence.py（evidence_id / source_id / source_span / original_quote 不要手改）
+# 手填：field =「<字段组>/<项目>」，claim_scope = 五级之一
+# 空 field 或空 claim_scope 视为未登记，check_evidence.py 报 E。
+schema_version: 1
+kind: evidence-table
+ku_id: institutions/boggeri-studio.md
+ku_type: institution
+doc_id: ch27-italy-germany-ussr-portugal
+independence_group: book_ch27-italy-germany-ussr-portugal
+evidence:
+- evidence_id: evd-boggeri-studio-001
+  field: 基本信息/性质
+  source_id: ch27-italy-germany-ussr-portugal
+  source_span: L452
+  original_quote: 他相信摄影也可以是现代广告的重要组成部分，因而1933年决定建立博格瑞工作室。
+  claim_scope: basic_fact
+  accessed_date: null
+- evidence_id: evd-boggeri-studio-002
+  field: 创作过程/人物
+  source_id: ch27-italy-germany-ussr-portugal
+  source_span: L452
+  original_quote: 安东尼奥·博格瑞（Antonio Boggeri, 1900—1989）最初是一名小提琴手，后来在看到莫霍利·纳吉重要的著作《绘画、摄影和电影》后，对抽象摄影产生了极大热情。
+  claim_scope: basic_fact
+  accessed_date: null
+- evidence_id: evd-boggeri-studio-003
+  field: 创作过程/人物
+  source_id: ch27-italy-germany-ussr-portugal
+  source_span: L454
+  original_quote: 他幸运地找到了1924年至1929年曾是包豪斯学生的瑞士艺术家桑迪·沙文斯基（Xanti Schawinsky）。
+  claim_scope: basic_fact
+  accessed_date: null
+- evidence_id: evd-boggeri-studio-004
+  field: 创作过程/风格
+  source_id: ch27-italy-germany-ussr-portugal
+  source_span: L458
+  original_quote: 博格瑞工作室与瑞士“新版式”风格有许多共同之处，我们可以在马克思·比尔、理查德·洛泽（Richard Lohse）、安东·斯坦科夫斯基（Anton Stankowski）或汉斯·纽博格（Hans Neuburg）的设计中看到。
+  claim_scope: basic_fact
+  accessed_date: null
+- evidence_id: evd-boggeri-studio-005
+  field: 创作过程/风格
+  source_id: ch27-italy-germany-ussr-portugal
+  source_span: L458
+  original_quote: 它们都偏爱使用照片，因为这种媒介适合许多工作室的企业客户，偏爱无衬线字体和有限的色彩系统，经常只使用黑或灰、白和红。
+  claim_scope: basic_fact
+  accessed_date: null
+- evidence_id: evd-boggeri-studio-006
+  field: 创作过程/系统
+  source_id: ch27-italy-germany-ussr-portugal
+  source_span: L458
+  original_quote: 工作室也采用了一些广告代理公司的策略，如设计包括标准字、展示、信头、产品目录以及标准的宣传材料在内的统一的平面系统。
+  claim_scope: basic_fact
+  accessed_date: null

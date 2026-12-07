@@ -1,0 +1,25 @@
+# 证据表 · nok-culture
+# 生成：scripts/build_evidence.py（evidence_id / source_id / source_span / original_quote 不要手改）
+# 手填：field =「<字段组>/<项目>」，claim_scope = 五级之一
+# 空 field 或空 claim_scope 视为未登记，check_evidence.py 报 E。
+schema_version: 1
+kind: evidence-table
+ku_id: terms/nok-culture.md
+ku_type: term
+doc_id: ch05-asia-africa-americas
+independence_group: book_ch05-asia-africa-americas
+evidence:
+- evidence_id: evd-nok-culture-001
+  field: 释义/铁器
+  source_id: ch05-asia-africa-americas
+  source_span: L168
+  original_quote: 最早铁制工艺品的证明来自于非洲西部的诺克文化（公元前1000—公元500年）。
+  claim_scope: basic_fact
+  accessed_date: null
+- evidence_id: evd-nok-culture-002
+  field: 评价与研究/陶俑
+  source_id: ch05-asia-africa-americas
+  source_span: L168
+  original_quote: 诺克的雕塑家也是使用陶瓦方面的专家，而且他们被认为是撒哈拉以南地区的第一批陶俑生产者。
+  claim_scope: source_claim
+  accessed_date: null

@@ -1,0 +1,46 @@
+# 证据表 · seikatsu-kaizen-league
+# 生成：scripts/build_evidence.py（evidence_id / source_id / source_span / original_quote 不要手改）
+# 手填：field =「<字段组>/<项目>」，claim_scope = 五级之一
+# 空 field 或空 claim_scope 视为未登记，check_evidence.py 报 E。
+schema_version: 1
+kind: evidence-table
+ku_id: institutions/seikatsu-kaizen-league.md
+ku_type: institution
+doc_id: ch36-asia-japan
+independence_group: book_ch36-asia-japan
+evidence:
+- evidence_id: evd-seikatsu-kaizen-league-001
+  field: 创作过程/倡导者
+  source_id: ch36-asia-japan
+  source_span: L120
+  original_quote: 历史学家藤原浩（Kashiwagi Hiroshi）指出，私人企业和政府同样都是改革运动的倡导者。
+  claim_scope: basic_fact
+  accessed_date: null
+- evidence_id: evd-seikatsu-kaizen-league-002
+  field: 创作过程/成立
+  source_id: ch36-asia-japan
+  source_span: L120
+  original_quote: 同年，它成立了生活方式促进同盟，涉及多个生活领域，包括住房、服饰、食物，甚至是社交。
+  claim_scope: basic_fact
+  accessed_date: null
+- evidence_id: evd-seikatsu-kaizen-league-003
+  field: 创作过程/报告
+  source_id: ch36-asia-japan
+  source_span: L120
+  original_quote: 1924年，委员会发布“居家家具改革”报道，介绍了六大主题，即就座于椅子上而非地板上，取缔居家结构设施，重新规划平面设计，从强调访客需求转向强调家庭的功能需求等。
+  claim_scope: basic_fact
+  accessed_date: null
+- evidence_id: evd-seikatsu-kaizen-league-004
+  field: 创作过程/地震
+  source_id: ch36-asia-japan
+  source_span: L120
+  original_quote: 由于1923年的关东大地震破坏了东京数以万计的住房，这份报告也呼吁家具设计的简化和牢固性的加强。
+  claim_scope: basic_fact
+  accessed_date: null
+- evidence_id: evd-seikatsu-kaizen-league-005
+  field: 创作过程/传播
+  source_id: ch36-asia-japan
+  source_span: L120
+  original_quote: 尽管生活方式促进同盟会无法强制改变社会，但它极力倡导一种新的生活方式，试图通过期刊和其他途径传播它的宗旨计划。
+  claim_scope: basic_fact
+  accessed_date: null

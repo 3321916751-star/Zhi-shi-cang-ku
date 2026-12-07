@@ -1,0 +1,39 @@
+# 证据表 · prague-art-workshops
+# 生成：scripts/build_evidence.py（evidence_id / source_id / source_span / original_quote 不要手改）
+# 手填：field =「<字段组>/<项目>」，claim_scope = 五级之一
+# 空 field 或空 claim_scope 视为未登记，check_evidence.py 报 E。
+schema_version: 1
+kind: evidence-table
+ku_id: institutions/prague-art-workshops.md
+ku_type: institution
+doc_id: ch25-central-eastern-europe
+independence_group: book_ch25-central-eastern-europe
+evidence:
+- evidence_id: evd-prague-art-workshops-001
+  field: 基本信息/成立
+  source_id: ch25-central-eastern-europe
+  source_span: L31
+  original_quote: 大多数立体主题家具都是在戈恰尔和亚那科于1912年建立的布拉格艺术工作坊Prague Art Worshops（PUD）进行生产。
+  claim_scope: basic_fact
+  accessed_date: null
+- evidence_id: evd-prague-art-workshops-002
+  field: 创作过程/方式
+  source_id: ch25-central-eastern-europe
+  source_span: L31
+  original_quote: 他们将每件家具都视作一件艺术品，像创造雕塑一样对待家具生产。
+  claim_scope: basic_fact
+  accessed_date: null
+- evidence_id: evd-prague-art-workshops-003
+  field: 创作过程/发展
+  source_id: ch25-central-eastern-europe
+  source_span: L31
+  original_quote: 到1913年，工作坊增加了一个壁毯编织室和一个为其家具、吊灯、地毯和家用纺织品提供常设展览的陈列室。
+  claim_scope: basic_fact
+  accessed_date: null
+- evidence_id: evd-prague-art-workshops-004
+  field: 评价与研究/定位
+  source_id: ch25-central-eastern-europe
+  source_span: L33
+  original_quote: 布拉格艺术工作坊在一战后便停止运作，但在他们短暂的存在时间内，成为科特拉及其追随者崇尚的更古板的英式室内设计的一种有力的替代可能。
+  claim_scope: basic_fact
+  accessed_date: null

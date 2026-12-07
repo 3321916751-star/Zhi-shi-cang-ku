@@ -1,0 +1,46 @@
+# 证据表 · treaty-ports
+# 生成：scripts/build_evidence.py（evidence_id / source_id / source_span / original_quote 不要手改）
+# 手填：field =「<字段组>/<项目>」，claim_scope = 五级之一
+# 空 field 或空 claim_scope 视为未登记，check_evidence.py 报 E。
+schema_version: 1
+kind: evidence-table
+ku_id: places/treaty-ports.md
+ku_type: place
+doc_id: ch15-other-industrialization
+independence_group: book_ch15-other-industrialization
+evidence:
+- evidence_id: evd-treaty-ports-001
+  field: 题名/中文名
+  source_id: ch15-other-industrialization
+  source_span: L374
+  original_quote: 这一行为引发了1840年至1842年之间的鸦片战争，并导致《南京条约》（1842年）的签订。
+  claim_scope: basic_fact
+  accessed_date: null
+- evidence_id: evd-treaty-ports-002
+  field: 基本信息/五口
+  source_id: ch15-other-industrialization
+  source_span: L374
+  original_quote: 条约的两个主要条款是香港成为英国殖民地以及中国设立五个“通商口岸”——上海、宁波、福州、厦门以及广州。
+  claim_scope: basic_fact
+  accessed_date: null
+- evidence_id: evd-treaty-ports-003
+  field: 创作过程/传播
+  source_id: ch15-other-industrialization
+  source_span: L376
+  original_quote: 国外产品和西洋技术也经由通商口岸进入中国，这些口岸沿中国海岸连成一线，并将中国的主要河流连接起来。
+  claim_scope: basic_fact
+  accessed_date: null
+- evidence_id: evd-treaty-ports-004
+  field: 基本信息/数量
+  source_id: ch15-other-industrialization
+  source_span: L376
+  original_quote: 到了1900年，口岸已多达50个，而到1930年已有100多个。
+  claim_scope: basic_fact
+  accessed_date: null
+- evidence_id: evd-treaty-ports-005
+  field: 创作过程/展演场
+  source_id: ch15-other-industrialization
+  source_span: L376
+  original_quote: 历史学家卡尔·格特（Carl Gerth）指出，随着时间的推移，它们已成为西方产品的展演场，并且在1911年清亡后起到了向中国人介绍西方时尚和设计的作用。
+  claim_scope: basic_fact
+  accessed_date: null

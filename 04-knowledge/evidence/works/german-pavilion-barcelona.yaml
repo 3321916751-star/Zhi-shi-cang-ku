@@ -1,0 +1,25 @@
+# 证据表 · german-pavilion-barcelona
+# 生成：scripts/build_evidence.py（evidence_id / source_id / source_span / original_quote 不要手改）
+# 手填：field =「<字段组>/<项目>」，claim_scope = 五级之一
+# 空 field 或空 claim_scope 视为未登记，check_evidence.py 报 E。
+schema_version: 1
+kind: evidence-table
+ku_id: works/german-pavilion-barcelona.md
+ku_type: work
+doc_id: ch24-western-southern-europe
+independence_group: book_ch24-western-southern-europe
+evidence:
+- evidence_id: evd-german-pavilion-barcelona-001
+  field: 基本信息/设计者
+  source_id: ch24-western-southern-europe
+  source_span: L701
+  original_quote: 优雅简约的德国馆是由密斯·凡·德·罗设计的（图24.28）。
+  claim_scope: basic_fact
+  accessed_date: null
+- evidence_id: evd-german-pavilion-barcelona-002
+  field: 创作过程/家具
+  source_id: ch24-western-southern-europe
+  source_span: L701
+  original_quote: 在场馆方面，密斯也设计了专属的家具，如带着弯曲铁制品和皮制软垫的长软椅，装着铬合金支柱的玻璃桌（见第21章）。
+  claim_scope: basic_fact
+  accessed_date: null

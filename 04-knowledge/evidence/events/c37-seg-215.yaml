@@ -1,0 +1,32 @@
+# 证据表 · c37-seg-215
+# 生成：scripts/build_evidence.py（evidence_id / source_id / source_span / original_quote 不要手改）
+# 手填：field =「<字段组>/<项目>」，claim_scope = 五级之一
+# 空 field 或空 claim_scope 视为未登记，check_evidence.py 报 E。
+schema_version: 1
+kind: evidence-table
+ku_id: events/c37-seg-215.md
+ku_type: event
+doc_id: ch37-second-world-war
+independence_group: book_ch37-second-world-war
+evidence:
+- evidence_id: evd-c37-seg-215-001
+  field: 创作过程/要点1
+  source_id: ch37-second-world-war
+  source_span: L611
+  original_quote: 纳粹党有自己的出版社，出版了各种有关宣传手段技术的教科书和手册。
+  claim_scope: basic_fact
+  accessed_date: null
+- evidence_id: evd-c37-seg-215-002
+  field: 创作过程/要点2
+  source_id: ch37-second-world-war
+  source_span: L611
+  original_quote: 1938年，纳粹党特别委托出版了一本介绍海报策略的《政治海报：心理反思》。
+  claim_scope: basic_fact
+  accessed_date: null
+- evidence_id: evd-c37-seg-215-003
+  field: 创作过程/要点3
+  source_id: ch37-second-world-war
+  source_span: L611
+  original_quote: 这本书是艾文·休克尔博士（Erwin Schockel）简写的，它对同盟国和轴心 国的海报进行了详细分析和说明研究，认为海报首先必须是重要的宣传活动的一部分，其次，为了达到理想效果，必须要有简洁而极具吸引力的图像。
+  claim_scope: basic_fact
+  accessed_date: null

@@ -1,0 +1,39 @@
+# 证据表 · aga-stove
+# 生成：scripts/build_evidence.py（evidence_id / source_id / source_span / original_quote 不要手改）
+# 手填：field =「<字段组>/<项目>」，claim_scope = 五级之一
+# 空 field 或空 claim_scope 视为未登记，check_evidence.py 报 E。
+schema_version: 1
+kind: evidence-table
+ku_id: works/aga-stove.md
+ku_type: work
+doc_id: ch26-scandinavia
+independence_group: book_ch26-scandinavia
+evidence:
+- evidence_id: evd-aga-stove-001
+  field: 基本信息/设计者
+  source_id: ch26-scandinavia
+  source_span: L74
+  original_quote: 例如，古斯塔夫·达伦（Gustav Dalén, 1869—1937）是Svenska AB气体蓄能器公司的首席工程师，于1922设计了革命AGA炉（彩图33）。
+  claim_scope: basic_fact
+  accessed_date: null
+- evidence_id: evd-aga-stove-002
+  field: 创作过程/结构
+  source_id: ch26-scandinavia
+  source_span: L74
+  original_quote: 它以该公司的首字母缩写命名，采用了两大电炉，能从内部存储单元传递强烈热量，从而取代了现有的燃气燃烧器。
+  claim_scope: basic_fact
+  accessed_date: null
+- evidence_id: evd-aga-stove-003
+  field: 创作过程/结构
+  source_id: ch26-scandinavia
+  source_span: L74
+  original_quote: 此炉具有双炉，两个炉和热源的距离互不相同，从而可以保持炉内的温度不同。
+  claim_scope: basic_fact
+  accessed_date: null
+- evidence_id: evd-aga-stove-004
+  field: 创作过程/传播
+  source_id: ch26-scandinavia
+  source_span: L74
+  original_quote: 最早在1929年，AGA被传入大不列颠并投入使用，并获得了巨大成功，从而促进了20世纪30年代瑞典的经济复苏。
+  claim_scope: basic_fact
+  accessed_date: null

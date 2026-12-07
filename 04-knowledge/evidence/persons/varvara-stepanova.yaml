@@ -1,0 +1,32 @@
+# 证据表 · varvara-stepanova
+# 生成：scripts/build_evidence.py（evidence_id / source_id / source_span / original_quote 不要手改）
+# 手填：field =「<字段组>/<项目>」，claim_scope = 五级之一
+# 空 field 或空 claim_scope 视为未登记，check_evidence.py 报 E。
+schema_version: 1
+kind: evidence-table
+ku_id: persons/varvara-stepanova.md
+ku_type: person
+doc_id: ch20-soviet-union
+independence_group: book_ch20-soviet-union
+evidence:
+- evidence_id: evd-varvara-stepanova-001
+  field: 基本信息/生卒
+  source_id: ch20-soviet-union
+  source_span: L132
+  original_quote: 第一小组最初的成员包括亚历山大·罗德琴科、他的妻子瓦尔瓦拉·斯捷潘诺娃（Varvara Stepanova, 1894—1958）和阿列克谢·甘（Alexei Gan, 1889—1940），后来弗拉基米尔·斯特伯格（Vladimir Stenberg, 1889—1982）和吉欧尔吉·斯特伯格（Gyorgy Stenberg, 1900—1933）兄弟等也加入了他们。
+  claim_scope: basic_fact
+  accessed_date: null
+- evidence_id: evd-varvara-stepanova-002
+  field: 创作过程/理论
+  source_id: ch20-soviet-union
+  source_span: L216
+  original_quote: 在1923年发表的一篇题为《现代服装——工作服》（Present Day Dress—Production Clothing）的文章中，斯捷潘诺娃从工业产品的角度讨论了服装设计。
+  claim_scope: basic_fact
+  accessed_date: null
+- evidence_id: evd-varvara-stepanova-003
+  field: 创作过程/作品
+  source_id: ch20-soviet-union
+  source_span: L255
+  original_quote: 斯捷潘诺娃则让演员们穿着宽松的服装、彩色条纹长袍、颜色分明的工作服、彩色的帽子和靴子，这些都预示着她的休闲服设计理论的产生。
+  claim_scope: basic_fact
+  accessed_date: null

@@ -1,0 +1,32 @@
+# 证据表 · mavo-group-murayama
+# 生成：scripts/build_evidence.py（evidence_id / source_id / source_span / original_quote 不要手改）
+# 手填：field =「<字段组>/<项目>」，claim_scope = 五级之一
+# 空 field 或空 claim_scope 视为未登记，check_evidence.py 报 E。
+schema_version: 1
+kind: evidence-table
+ku_id: institutions/mavo-group-murayama.md
+ku_type: institution
+doc_id: ch36-asia-japan
+independence_group: book_ch36-asia-japan
+evidence:
+- evidence_id: evd-mavo-group-murayama-001
+  field: 创作过程/发现
+  source_id: ch36-asia-japan
+  source_span: L348
+  original_quote: 前卫派的中心人物是多面派艺术家村山知义（1901—1977），他于1921年到1923年在柏林发现了欧洲的前卫派。
+  claim_scope: basic_fact
+  accessed_date: null
+- evidence_id: evd-mavo-group-murayama-002
+  field: 创作过程/成立
+  source_id: ch36-asia-japan
+  source_span: L348
+  original_quote: 返回日本后，他便成立了马沃（Mavo）小组，成员主要有艺术家柳濑正梦（Yanase Masamu, 1900—1945），尾形龟之助（Ogata Kamenosuke, 1900—1942），大浦周造（Oura Shuzo, 1890—1928）和冈田达夫（Okada Tatsuo, 1900—1937）以及诗人萩原恭次郎（Hagiwara Kyojiro, 1899—1938）。
+  claim_scope: basic_fact
+  accessed_date: null
+- evidence_id: evd-mavo-group-murayama-003
+  field: 创作过程/报名
+  source_id: ch36-asia-japan
+  source_span: L348
+  original_quote: 马沃是一个自创词，是该小组于1923年到1925年出版的短期日报的报名。
+  claim_scope: basic_fact
+  accessed_date: null

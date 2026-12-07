@@ -1,0 +1,26 @@
+# 证据表 · boris-kustodiev
+# 生成：scripts/build_evidence.py（evidence_id / source_id / source_span / original_quote 不要手改）
+# 手填：field =「<字段组>/<项目>」，claim_scope = 五级之一
+# 空 field 或空 claim_scope 视为未登记，check_evidence.py 报 E。
+schema_version: 1
+kind: evidence-table
+ku_id: persons/boris-kustodiev.md
+ku_type: person
+doc_id: ch20-soviet-union
+independence_group: book_ch20-soviet-union
+evidence:
+- evidence_id: evd-boris-kustodiev-001
+  field: 基本信息/所属团体
+  source_id: ch20-soviet-union
+  source_span: L27
+  original_quote: 在“艺术世界”团体中为讽刺期刊创作漫画的画家有鲍里斯·安斯菲尔德（Boris Anisfeld, 1879—1973）、伊凡·比利平（Ivan Bilibin, 1876—1942）、姆斯季斯拉夫·多布金斯基（Mstislav Dobuzhinsky, 1875—1957）、叶夫根尼·兰瑟（Yevgeny Lancere, 1875—1946）和鲍里斯·库斯妥基耶夫（Boris
+    Kustodiev, 1878—1927）。
+  claim_scope: basic_fact
+  accessed_date: null
+- evidence_id: evd-boris-kustodiev-002
+  field: 创作过程/后期
+  source_id: ch20-soviet-union
+  source_span: L27
+  original_quote: 例如，库斯妥基耶夫成为一位著名的海报设计师，他还在一场为苏联红军设计头巾和大衣的设计比赛中获胜。
+  claim_scope: basic_fact
+  accessed_date: null

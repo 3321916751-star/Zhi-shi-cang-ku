@@ -1,0 +1,39 @@
+# 证据表 · applied-arts-school-curriculum
+# 生成：scripts/build_evidence.py（evidence_id / source_id / source_span / original_quote 不要手改）
+# 手填：field =「<字段组>/<项目>」，claim_scope = 五级之一
+# 空 field 或空 claim_scope 视为未登记，check_evidence.py 报 E。
+schema_version: 1
+kind: evidence-table
+ku_id: terms/applied-arts-school-curriculum.md
+ku_type: term
+doc_id: ch30-latin-america-south
+independence_group: book_ch30-latin-america-south
+evidence:
+- evidence_id: evd-applied-arts-school-curriculum-001
+  field: 创作过程/开放
+  source_id: ch30-latin-america-south
+  source_span: L73
+  original_quote: 美术学院在 1928 年年底关闭，但是新的应用艺术学院即使在 20 世纪 30 年代初最艰苦的经济试验中仍然保持开放。
+  claim_scope: basic_fact
+  accessed_date: null
+- evidence_id: evd-applied-arts-school-curriculum-002
+  field: 创作过程/课程
+  source_id: ch30-latin-america-south
+  source_span: L73
+  original_quote: 课程涉及的一系列项目包括陶瓷、玻璃、编织、金属制品、金匠、木工、装饰雕塑、平面艺术和透视画法。
+  claim_scope: basic_fact
+  accessed_date: null
+- evidence_id: evd-applied-arts-school-curriculum-003
+  field: 创作过程/专业
+  source_id: ch30-latin-america-south
+  source_span: L73
+  original_quote: 比起之前的装饰艺术学院，这所新学校更期待为学生创造一个专业导向。
+  claim_scope: basic_fact
+  accessed_date: null
+- evidence_id: evd-applied-arts-school-curriculum-004
+  field: 创作过程/遗产
+  source_id: ch30-latin-america-south
+  source_span: L73
+  original_quote: 尽管如此，教授和学生们该如何利用智利国家遗产，创造具有本土身份认同的产品，而不是衍生自欧洲或美 国的产品等问题，依然是伊斯米特在该校中强调的议题。
+  claim_scope: basic_fact
+  accessed_date: null

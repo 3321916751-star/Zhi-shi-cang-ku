@@ -1,0 +1,39 @@
+# 证据表 · aalto-furniture-wood-choice
+# 生成：scripts/build_evidence.py（evidence_id / source_id / source_span / original_quote 不要手改）
+# 手填：field =「<字段组>/<项目>」，claim_scope = 五级之一
+# 空 field 或空 claim_scope 视为未登记，check_evidence.py 报 E。
+schema_version: 1
+kind: evidence-table
+ku_id: terms/aalto-furniture-wood-choice.md
+ku_type: term
+doc_id: ch26-scandinavia
+independence_group: book_ch26-scandinavia
+evidence:
+- evidence_id: evd-aalto-furniture-wood-choice-001
+  field: 基本信息/性质
+  source_id: ch26-scandinavia
+  source_span: L282
+  original_quote: 当奥托开始为他的公共委员会制造家具时，他决定用木材而不是钢管。
+  claim_scope: basic_fact
+  accessed_date: null
+- evidence_id: evd-aalto-furniture-wood-choice-002
+  field: 创作过程/选择
+  source_id: ch26-scandinavia
+  source_span: L282
+  original_quote: 作为一个实际问题，木材在芬兰是丰富的，但奥托认为它有更人性化的品质。
+  claim_scope: basic_fact
+  accessed_date: null
+- evidence_id: evd-aalto-furniture-wood-choice-003
+  field: 创作过程/堆叠凳
+  source_id: ch26-scandinavia
+  source_span: L282
+  original_quote: 他为维普瑞·莱布瑞设计了一个三腿堆叠凳，采用弯曲的L形桦木腿支撑可更换的圆顶（图26.14）。
+  claim_scope: basic_fact
+  accessed_date: null
+- evidence_id: evd-aalto-furniture-wood-choice-004
+  field: 创作过程/协助
+  source_id: ch26-scandinavia
+  source_span: L282
+  original_quote: 奥托·柯霍勒（Otto Korhonen 1884—1935）协助他完成如何使凳腿弯曲的研究，柯霍勒是在图尔库的家具和建筑工厂的联合创始人和总经理，这家工厂从事制造凳子和所有奥托的其他家具的任务。
+  claim_scope: basic_fact
+  accessed_date: null

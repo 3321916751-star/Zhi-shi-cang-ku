@@ -1,0 +1,39 @@
+# 证据表 · horatio-greenough
+# 生成：scripts/build_evidence.py（evidence_id / source_id / source_span / original_quote 不要手改）
+# 手填：field =「<字段组>/<项目>」，claim_scope = 五级之一
+# 空 field 或空 claim_scope 视为未登记，check_evidence.py 报 E。
+schema_version: 1
+kind: evidence-table
+ku_id: persons/horatio-greenough.md
+ku_type: person
+doc_id: ch13-united-states
+independence_group: book_ch13-united-states
+evidence:
+- evidence_id: evd-horatio-greenough-001
+  field: 题名/中文名
+  source_id: ch13-united-states
+  source_span: L23
+  original_quote: （Horatio Greenough, 1805—1852 年）提出了一个早期论点，将简洁视作美国设计美学的根基。
+  claim_scope: basic_fact
+  accessed_date: null
+- evidence_id: evd-horatio-greenough-002
+  field: 创作过程/批判
+  source_id: ch13-united-states
+  source_span: L23
+  original_quote: 在其主要关于建筑的著述中，格里诺批判古典样式与哥特样式的复兴，为一种基于实用与功能的建筑做出辩护。
+  claim_scope: basic_fact
+  accessed_date: null
+- evidence_id: evd-horatio-greenough-003
+  field: 创作过程/隐喻
+  source_id: ch13-united-states
+  source_span: L23
+  original_quote: 在一篇写于 1831 年的论文中，他将造船描述为建筑师的范例，因为船只的设计与功能完美地融合。
+  claim_scope: basic_fact
+  accessed_date: null
+- evidence_id: evd-horatio-greenough-004
+  field: 创作过程/著作
+  source_id: ch13-united-states
+  source_span: L23
+  original_quote: 在出版于 1852 年，一部名为《一个美国佬石匠的旅行、观察与经历》（The Travels, Observations, and Experience of a Yankee Stonecutter）的文集中，格里诺充分地表达了他的观点。
+  claim_scope: basic_fact
+  accessed_date: null

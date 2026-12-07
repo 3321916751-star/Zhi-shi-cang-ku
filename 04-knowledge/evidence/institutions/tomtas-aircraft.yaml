@@ -1,0 +1,39 @@
+# 证据表 · tomtas-aircraft
+# 生成：scripts/build_evidence.py（evidence_id / source_id / source_span / original_quote 不要手改）
+# 手填：field =「<字段组>/<项目>」，claim_scope = 五级之一
+# 空 field 或空 claim_scope 视为未登记，check_evidence.py 报 E。
+schema_version: 1
+kind: evidence-table
+ku_id: institutions/tomtas-aircraft.md
+ku_type: institution
+doc_id: ch32-middle-east
+independence_group: book_ch32-middle-east
+evidence:
+- evidence_id: evd-tomtas-aircraft-001
+  field: 创作过程/合资
+  source_id: ch32-middle-east
+  source_span: L33
+  original_quote: 同样在1925年，制造飞机和发动机的土耳其飞机协会与德国飞机制造商Junkers组建了TOMTAS公司，为土耳其空军生产飞机，这支 空军得以保留下来得益于奥斯曼政府早期对空军的建设。
+  claim_scope: basic_fact
+  accessed_date: null
+- evidence_id: evd-tomtas-aircraft-002
+  field: 创作过程/工厂
+  source_id: ch32-middle-east
+  source_span: L33
+  original_quote: 他们于开塞利（Kayseri）建成飞机制造厂，并于Eskişehir建立了一个维修厂。
+  claim_scope: basic_fact
+  accessed_date: null
+- evidence_id: evd-tomtas-aircraft-003
+  field: 创作过程/关停
+  source_id: ch32-middle-east
+  source_span: L33
+  original_quote: 该合资公司曾设想组建一个新的土耳其国家航空公司，但合资方之间产生了分歧，导致TOMTAS在运营3年后于1928年被关停。
+  claim_scope: basic_fact
+  accessed_date: null
+- evidence_id: evd-tomtas-aircraft-004
+  field: 创作过程/国家航空
+  source_id: ch32-middle-east
+  source_span: L33
+  original_quote: 土耳其政府在1933年创建了自己的航空公司——Devlet Hava Yollari（国家航空公司），其飞机全部来自海外采购，在第二次世界大战结束前，仅限于国内航线。
+  claim_scope: basic_fact
+  accessed_date: null

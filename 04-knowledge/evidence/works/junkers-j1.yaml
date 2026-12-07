@@ -1,0 +1,18 @@
+# 证据表 · junkers-j1
+# 生成：scripts/build_evidence.py（evidence_id / source_id / source_span / original_quote 不要手改）
+# 手填：field =「<字段组>/<项目>」，claim_scope = 五级之一
+# 空 field 或空 claim_scope 视为未登记，check_evidence.py 报 E。
+schema_version: 1
+kind: evidence-table
+ku_id: works/junkers-j1.md
+ku_type: work
+doc_id: ch19-first-world-war
+independence_group: book_ch19-first-world-war
+evidence:
+- evidence_id: evd-junkers-j1-001
+  field: 基本信息/完成
+  source_id: ch19-first-world-war
+  source_span: L57
+  original_quote: 虽然“容克斯J1”型飞机在重量方面有一些问题，但是在战争中它沉重的装甲在抵制地面敌人火力时并没有被击落。
+  claim_scope: basic_fact
+  accessed_date: null

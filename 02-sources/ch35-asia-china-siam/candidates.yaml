@@ -1,0 +1,5301 @@
+doc_id: ch35-asia-china-siam
+generated_by: scripts/scan_candidates.py
+rule: 词形信号只用于召回；type_hint 不构成类型判断，见 decisions.yaml
+counts:
+  candidates: 338
+candidates:
+- name: 民国时期
+  name_en: ''
+  names_in_text:
+  - 民国时期
+  type_hint: term
+  hint_by:
+  - 词尾「时期」
+  segments:
+  - c35.s03.p11
+  - c35.s04.p01
+  - c35.s09.p01
+  - c35.s09.p04
+  - c35.s10.p12
+  - c35.s11.p01
+  - c35.s11.p02
+  lines:
+  - 51
+  - 66
+  - 219
+  - 225
+  - 276
+  - 291
+  - 293
+  sample_sentence: 民国时期现代交通运输发展缓慢，在20世纪初期的城市中，使用最为广泛的交通工具是人力车。
+  mentions: 7
+  status: candidate
+  figures: []
+- name: 《上海漫画》
+  name_en: ''
+  names_in_text:
+  - 《上海漫画》
+  type_hint: publication
+  hint_by:
+  - 书名号
+  segments:
+  - c35.s12.p02
+  - c35.s12.p03
+  - c35.s12.p04
+  - c35.s12.p05
+  - c35.s18.p03
+  lines:
+  - 299
+  - 301
+  - 303
+  - 305
+  - 378
+  sample_sentence: 虽然丰子恺可被视作中国漫画的创始人，但在他之前便已有人自1912年始成为《真相画报》的政治漫画家了，不过，对于在1927年创办了上海漫画会的年轻漫画家团体而言，
+  mentions: 6
+  status: candidate
+  figures: []
+- name: 《真相画报》
+  name_en: ''
+  names_in_text:
+  - 《真相画报》
+  type_hint: publication
+  hint_by:
+  - 书名号
+  segments:
+  - c35.s09.p02
+  - c35.s09.p03
+  - c35.s09.p04
+  - c35.s09.p05
+  - c35.s12.p02
+  lines:
+  - 221
+  - 223
+  - 225
+  - 234
+  - 299
+  sample_sentence: 1904年，面对城市中产阶级的早期杂志之一——《东方杂志》（Dongfang zazhi），由商务印书馆推出，它的内容包括政治文章、文化评论、译文以及学术论文，
+  mentions: 6
+  status: candidate
+  figures: []
+- name: 《良友画报》
+  name_en: ''
+  names_in_text:
+  - 《良友画报》
+  type_hint: publication
+  hint_by:
+  - 书名号
+  segments:
+  - c35.s09.p05
+  - c35.s09.p06
+  - c35.s09.p07
+  - c35.s09.p08
+  - c35.s09.p09
+  - c35.s12.p04
+  lines:
+  - 234
+  - 236
+  - 238
+  - 240
+  - 242
+  - 303
+  sample_sentence: 不同于《真相画报》这种政治期刊，1925年，曾经任职于商务印书馆的伍联德创办的《良友画报》（Liangyou huabao）则是一本生活杂志，它运用大量的照片展
+  mentions: 6
+  status: candidate
+  figures: []
+- name: 《时代漫画》
+  name_en: ''
+  names_in_text:
+  - 《时代漫画》
+  type_hint: publication
+  hint_by:
+  - 书名号
+  segments:
+  - c35.s12.p05
+  - c35.s12.p06
+  lines:
+  - 305
+  - 314
+  sample_sentence: 在《上海画报》的影响下，至20世纪30年代中期已出现了将近20本其他的讽刺期刊，包括《时代漫画》（Modern Sketch）、《世界知识》（World Kno
+  mentions: 5
+  status: candidate
+  figures: []
+- name: 《新青年》
+  name_en: ''
+  names_in_text:
+  - 《新青年》
+  type_hint: publication
+  hint_by:
+  - 书名号
+  segments:
+  - c35.s10.p01
+  lines:
+  - 254
+  sample_sentence: 五四运动后井喷的出版业为平面设计带来了新的契机，这种机遇尤为明显地表现在大量书籍和期刊的封面创作中，其中许多出版物也催生了新文化运动，这最初是由1915年创刊的
+  mentions: 4
+  status: candidate
+  figures: []
+- name: 《短篇小说杂志》
+  name_en: ''
+  names_in_text:
+  - 《短篇小说杂志》
+  type_hint: publication
+  hint_by:
+  - 书名号
+  segments:
+  - c35.s10.p04
+  - c35.s10.p09
+  - c35.s10.p11
+  lines:
+  - 260
+  - 270
+  - 274
+  sample_sentence: 最初，大量新作家都加入了一个团体以推进他们的想法，其中两个最具影响力的团体是1920年成立的“文学社”与次年成立的“创造社”。
+  mentions: 4
+  status: candidate
+  figures: []
+- name: 杭州
+  name_en: ''
+  names_in_text:
+  - 杭州
+  type_hint: place
+  hint_by:
+  - 地名后缀「州」
+  segments:
+  - c35.s04.p04
+  - c35.s04.p05
+  - c35.s10.p08
+  - c35.s10.p10
+  lines:
+  - 79
+  - 81
+  - 268
+  - 272
+  sample_sentence: 1928年回到中国之后，蔡元培重新成为了国民党内负责教育的重要领导人，同年，他与有西方教育背景的中国画家林风眠（Lin Fengmian, 1900—1991）
+  mentions: 4
+  status: candidate
+  figures: []
+- name: 金丹
+  name_en: ''
+  names_in_text:
+  - 金丹
+  type_hint: term
+  hint_by:
+  - 引号内术语
+  segments:
+  - c35.s07.p17
+  - c35.s07.p18
+  lines:
+  - 191
+  - 193
+  sample_sentence: 杭穉英工作室为中法大药房绘制的海报是受黄楚九（Huang Chiuju）的委托，作为中国医药界的先驱，其制药厂内最主要的药品是模仿日本“金丹”（Jintan）或
+  mentions: 4
+  status: candidate
+  figures: []
+- name: 《东方杂志》
+  name_en: ''
+  names_in_text:
+  - 《东方杂志》
+  type_hint: publication
+  hint_by:
+  - 书名号
+  segments:
+  - c35.s09.p02
+  - c35.s09.p03
+  - c35.s10.p09
+  lines:
+  - 221
+  - 223
+  - 270
+  sample_sentence: 1904年，面对城市中产阶级的早期杂志之一——《东方杂志》（Dongfang zazhi），由商务印书馆推出，它的内容包括政治文章、文化评论、译文以及学术论文，
+  mentions: 3
+  status: candidate
+  figures: []
+- name: 《方舟》
+  name_en: ''
+  names_in_text:
+  - 《方舟》
+  type_hint: publication
+  hint_by:
+  - 书名号
+  segments:
+  - c35.s09.p11
+  - c35.s09.p13
+  lines:
+  - 246
+  - 250
+  sample_sentence: 《方舟》（The Ark）也许是其中最生动有趣的民族出版物，这本杂志自1934年出现，至
+  mentions: 3
+  status: candidate
+  figures: []
+- name: 《美术生活》
+  name_en: ''
+  names_in_text:
+  - 《美术生活》
+  type_hint: publication
+  hint_by:
+  - 书名号
+  segments:
+  - c35.s05.p02
+  - c35.s09.p09
+  lines:
+  - 89
+  - 242
+  sample_sentence: 上海也是现代中国关于设计定位的争论中心，正如历史学家嘉里·沃拉（Carrie Warra）所说，在大批量发行的杂志中，《工艺美术》（gongyi meishu）
+  mentions: 3
+  status: candidate
+  figures: []
+- name: 二十一条
+  name_en: ''
+  names_in_text:
+  - 二十一条
+  type_hint: term
+  hint_by:
+  - 引号内术语
+  segments:
+  - c35.s01.p03
+  - c35.s06.p02
+  - c35.s07.p18
+  lines:
+  - 13
+  - 117
+  - 193
+  sample_sentence: 1914年，日本对德国宣战并占领了其在中国山东省的租借地——胶州，在之后的时间里，日本提出了对华“二十一条”。
+  mentions: 3
+  status: candidate
+  figures: []
+- name: 关民国时期
+  name_en: ''
+  names_in_text:
+  - 关民国时期
+  type_hint: term
+  hint_by:
+  - 词尾「时期」
+  segments:
+  - c35.s18.p01
+  - c35.s18.p03
+  - c35.s18.p05
+  lines:
+  - 374
+  - 378
+  - 382
+  sample_sentence: 有关民国时期中国工业设计的专著及论文十分少见，王受之（Shou Zhi Wang）发表于《设计问题》第6期[Design Issues 6, no. 1（Fal
+  mentions: 3
+  status: candidate
+  figures: []
+- name: 新文化
+  name_en: ''
+  names_in_text:
+  - 新文化
+  type_hint: procedure
+  hint_by:
+  - 词尾「文化」
+  - 引号内术语
+  segments:
+  - c35.s10.p01
+  - c35.s10.p03
+  lines:
+  - 254
+  - 258
+  sample_sentence: 五四运动后井喷的出版业为平面设计带来了新的契机，这种机遇尤为明显地表现在大量书籍和期刊的封面创作中，其中许多出版物也催生了新文化运动，这最初是由1915年创刊的
+  mentions: 3
+  status: candidate
+  figures: []
+- name: 新生活运动
+  name_en: ''
+  names_in_text:
+  - 新生活运动
+  type_hint: term
+  hint_by:
+  - 引号内术语
+  segments:
+  - c35.s01.p07
+  - c35.s06.p06
+  - c35.s09.p09
+  lines:
+  - 21
+  - 132
+  - 242
+  sample_sentence: 1925年，孙中山逝世，政党的领导权被移交给曾领导军队发起北伐战争掌控中国南方及中部地区的蒋介石（Chiang Kai-shek），他不仅不再延续孙中山倡导的国
+  mentions: 3
+  status: candidate
+  figures: []
+- name: 《上海画报》
+  name_en: ''
+  names_in_text:
+  - 《上海画报》
+  type_hint: publication
+  hint_by:
+  - 书名号
+  segments:
+  - c35.s09.p04
+  - c35.s12.p05
+  lines:
+  - 225
+  - 305
+  sample_sentence: 在民国时期，用漫画针砭时事也许是《真相画报》的首创，它为20世纪20年代后期如《上海画报》（Shanghai Sketch）这类讽刺杂志提供 了大量的漫画。
+  mentions: 2
+  status: candidate
+  figures: []
+- name: 《创造月刊》
+  name_en: ''
+  names_in_text:
+  - 《创造月刊》
+  type_hint: publication
+  hint_by:
+  - 书名号
+  segments:
+  - c35.s10.p04
+  - c35.s10.p05
+  lines:
+  - 260
+  - 262
+  sample_sentence: 最初，大量新作家都加入了一个团体以推进他们的想法，其中两个最具影响力的团体是1920年成立的“文学社”与次年成立的“创造社”。
+  mentions: 2
+  status: candidate
+  figures: []
+- name: 《华中月报》
+  name_en: ''
+  names_in_text:
+  - 《华中月报》
+  type_hint: publication
+  hint_by:
+  - 书名号
+  segments:
+  - c35.s09.p09
+  - c35.s09.p10
+  lines:
+  - 242
+  - 244
+  sample_sentence: 《良友画报》对西方文化所持矛盾心理的早期迹象也在其他20世纪30年代发行的各类画报中有所表现，它们采取了一种更为公开的民族主义立场。
+  mentions: 2
+  status: candidate
+  figures: []
+- name: 东方巴黎
+  name_en: ''
+  names_in_text:
+  - 东方巴黎
+  type_hint: term
+  hint_by:
+  - 引号内术语
+  segments:
+  - c35.s05.p01
+  - c35.s09.p08
+  lines:
+  - 87
+  - 240
+  sample_sentence: 被称为“东方巴黎”的上海是中国最具现代化的城市，这座最大的通商口岸也是国家的贸易、经济、生产、印刷等活动中心，它同时也是西方商品进入中国最为重要的门户。
+  mentions: 2
+  status: candidate
+  figures: []
+- name: 中国工业
+  name_en: ''
+  names_in_text:
+  - 中国工业
+  type_hint: procedure
+  hint_by:
+  - 词尾「工业」
+  segments:
+  - c35.s03.p04
+  - c35.s18.p01
+  lines:
+  - 37
+  - 374
+  sample_sentence: 为了与通商口岸的大批量产品及其他海外商品竞争，中国的企业家们将注意力集中到那些无须复杂技术或巨大经济投资的项目上，即纺织品，但这些却是中国工业化过程初始阶段中粗
+  mentions: 2
+  status: candidate
+  figures: []
+- name: 亚兹莱
+  name_en: Aubrey Beardsley
+  names_in_text:
+  - 亚兹莱
+  - Aubrey Beardsley
+  type_hint: term
+  hint_by:
+  - 中文名+括号英文名
+  - 引号内术语
+  segments:
+  - c35.s10.p05
+  lines:
+  - 262
+  sample_sentence: 在《创造月刊》中，“世纪末的艺术家”奥伯利·比亚兹莱（Aubrey Beardsley），这位以充满性挑逗的画作震惊了维多利亚时代英国的艺术家第一次被介绍给了中
+  mentions: 2
+  status: candidate
+  figures: []
+- name: 仁丹
+  name_en: ''
+  names_in_text:
+  - 仁丹
+  type_hint: term
+  hint_by:
+  - 引号内术语
+  segments:
+  - c35.s07.p17
+  - c35.s07.p18
+  lines:
+  - 191
+  - 193
+  sample_sentence: 杭穉英工作室为中法大药房绘制的海报是受黄楚九（Huang Chiuju）的委托，作为中国医药界的先驱，其制药厂内最主要的药品是模仿日本“金丹”（Jintan）或
+  mentions: 2
+  status: candidate
+  figures: []
+- name: 卷尾猴
+  name_en: ''
+  names_in_text:
+  - 卷尾猴
+  type_hint: term
+  hint_by:
+  - 引号内术语
+  segments:
+  - c35.s07.p25
+  lines:
+  - 207
+  sample_sentence: 克劳的策略是将美国的营销诀窍与中国的视觉和语言习惯融合在一起，他的艺术部的规模几乎是上海之最，其中雇佣了许多中国艺术家，他们多数都以自由职业者的身份工作，由于这
+  mentions: 2
+  status: candidate
+  figures: []
+- name: 广州
+  name_en: ''
+  names_in_text:
+  - 广州
+  type_hint: place
+  hint_by:
+  - 地名后缀「州」
+  segments:
+  - c35.s04.p06
+  - c35.s10.p09
+  lines:
+  - 83
+  - 270
+  sample_sentence: 在上海，画家刘海粟（Liu Haisu, 1896—1994）也像林风眠那样拥有西方艺术的学习背景，他在1912年开办了一家小型艺术学校，到了1921年，这所学
+  mentions: 2
+  status: candidate
+  figures: []
+- name: 梁庄爱伦
+  name_en: Ellen Laing
+  names_in_text:
+  - 梁庄爱伦
+  - Ellen Laing
+  type_hint: person
+  hint_by:
+  - 中文名+括号英文名
+  segments:
+  - c35.s07.p02
+  - c35.s07.p23
+  lines:
+  - 140
+  - 203
+  sample_sentence: 英美烟草公司（BAT）于1915年创建了艺术部，当西方人的设计在广告竞争中铩羽而归后，该公司便聘请了中国艺术家加入设计团队，艺术部的工作从为报纸设计黑白广告到包
+  mentions: 2
+  status: candidate
+  figures: []
+- name: 胶州
+  name_en: ''
+  names_in_text:
+  - 胶州
+  type_hint: place
+  hint_by:
+  - 地名后缀「州」
+  segments:
+  - c35.s01.p04
+  - c35.s01.p05
+  lines:
+  - 15
+  - 17
+  sample_sentence: 在短暂地宣告复辟之后，袁世凯于1916年年中去世，这不仅令中国的政治出现了一个空窗期，也导致一段时间内国民党与中国军阀之间展开了争夺权力的混战。
+  mentions: 2
+  status: candidate
+  figures: []
+- name: 西方文化
+  name_en: ''
+  names_in_text:
+  - 西方文化
+  type_hint: procedure
+  hint_by:
+  - 词尾「文化」
+  segments:
+  - c35.s09.p09
+  - c35.s16.p04
+  lines:
+  - 242
+  - 364
+  sample_sentence: 《良友画报》对西方文化所持矛盾心理的早期迹象也在其他20世纪30年代发行的各类画报中有所表现，它们采取了一种更为公开的民族主义立场。
+  mentions: 2
+  status: candidate
+  figures: []
+- name: 视觉文化
+  name_en: ''
+  names_in_text:
+  - 视觉文化
+  type_hint: procedure
+  hint_by:
+  - 词尾「文化」
+  segments:
+  - c35.s18.p03
+  - c35.s18.p04
+  lines:
+  - 378
+  - 380
+  sample_sentence: '在平面设计中，梁庄爱伦撰写了有关于月份牌的专业著作《兜售幸福：上海20世纪初的月份牌和视觉文化》（Selling Happiness: Calendar Pos'
+  mentions: 2
+  status: candidate
+  figures: []
+- name: shibao
+  name_en: ''
+  names_in_text:
+  - shibao
+  type_hint: term
+  hint_by:
+  - 引号内术语
+  segments:
+  - c35.s21.p23
+  lines:
+  - 538
+  sample_sentence: 'Judge, Joan. “shibao” and the Culture of Reform in Late Qing China. Stanford: St'
+  mentions: 1
+  status: candidate
+  figures: []
+- name: ·李西茨基
+  name_en: El Lissitzky
+  names_in_text:
+  - ·李西茨基
+  - El Lissitzky
+  type_hint: person
+  hint_by:
+  - 中文名+括号英文名
+  segments:
+  - c35.s10.p12
+  lines:
+  - 276
+  sample_sentence: 1930年左右，钱君匋的设计风格开始转向俄罗斯构成派，其书籍和期刊封面设计尤重模仿亚历山大·罗德琴科（Alexander Rodchenko）、EL·李西茨基（
+  mentions: 1
+  status: candidate
+  figures: []
+- name: 《20世纪30—40年代的国家建筑与泰国绘画和雕塑艺术》
+  name_en: ''
+  names_in_text:
+  - 《20世纪30—40年代的国家建筑与泰国绘画和雕塑艺术》
+  type_hint: publication
+  hint_by:
+  - 书名号
+  segments:
+  - c35.s18.p06
+  lines:
+  - 384
+  sample_sentence: '有关泰国的背景资料可见于《剑桥东南亚史卷2，pt.I：从1800到1930s》（The Cambridge History of Southeast Asia '
+  mentions: 1
+  status: candidate
+  figures: []
+- name: 《20世纪中国平面设计》
+  name_en: ''
+  names_in_text:
+  - 《20世纪中国平面设计》
+  type_hint: publication
+  hint_by:
+  - 书名号
+  segments:
+  - c35.s18.p03
+  lines:
+  - 378
+  sample_sentence: '在平面设计中，梁庄爱伦撰写了有关于月份牌的专业著作《兜售幸福：上海20世纪初的月份牌和视觉文化》（Selling Happiness: Calendar Pos'
+  mentions: 1
+  status: candidate
+  figures: []
+- name: 《20世纪中国艺术与艺术家》
+  name_en: ''
+  names_in_text:
+  - 《20世纪中国艺术与艺术家》
+  type_hint: publication
+  hint_by:
+  - 书名号
+  segments:
+  - c35.s18.p05
+  lines:
+  - 382
+  sample_sentence: 苏立文（Michael Sullivan）的《20世纪中国艺术与艺术家》（Art and Artists of Twentieth-Century China）
+  mentions: 1
+  status: candidate
+  figures: []
+- name: 《一个世纪的危机：20世纪中国艺术的现代性与传统》
+  name_en: ''
+  names_in_text:
+  - 《一个世纪的危机：20世纪中国艺术的现代性与传统》
+  type_hint: publication
+  hint_by:
+  - 书名号
+  segments:
+  - c35.s18.p04
+  lines:
+  - 380
+  sample_sentence: Andrews）发表于古根海姆博物馆“商业艺术和中国的现代化”（Commercial Art and China's Modernization）展目录上的论文
+  mentions: 1
+  status: candidate
+  figures: []
+- name: 《万岁！拉玛六世国王和泰国民族主义的发展》
+  name_en: ''
+  names_in_text:
+  - 《万岁！拉玛六世国王和泰国民族主义的发展》
+  type_hint: publication
+  hint_by:
+  - 书名号
+  segments:
+  - c35.s18.p06
+  lines:
+  - 384
+  sample_sentence: '有关泰国的背景资料可见于《剑桥东南亚史卷2，pt.I：从1800到1930s》（The Cambridge History of Southeast Asia '
+  mentions: 1
+  status: candidate
+  figures: []
+- name: 《上海摩登：中国新都市文化的绽放，1930—1945》
+  name_en: ''
+  names_in_text:
+  - 《上海摩登：中国新都市文化的绽放，1930—1945》
+  type_hint: publication
+  hint_by:
+  - 书名号
+  segments:
+  - c35.s18.p04
+  lines:
+  - 380
+  sample_sentence: Andrews）发表于古根海姆博物馆“商业艺术和中国的现代化”（Commercial Art and China's Modernization）展目录上的论文
+  mentions: 1
+  status: candidate
+  figures: []
+- name: 《上海漫画，文学的新感觉派学校和城市生活场景》
+  name_en: ''
+  names_in_text:
+  - 《上海漫画，文学的新感觉派学校和城市生活场景》
+  type_hint: publication
+  hint_by:
+  - 书名号
+  segments:
+  - c35.s18.p03
+  lines:
+  - 378
+  sample_sentence: '在平面设计中，梁庄爱伦撰写了有关于月份牌的专业著作《兜售幸福：上海20世纪初的月份牌和视觉文化》（Selling Happiness: Calendar Pos'
+  mentions: 1
+  status: candidate
+  figures: []
+- name: 《上海的现代性：一个共和城市的商业与文化》
+  name_en: ''
+  names_in_text:
+  - 《上海的现代性：一个共和城市的商业与文化》
+  type_hint: publication
+  hint_by:
+  - 书名号
+  segments:
+  - c35.s18.p02
+  lines:
+  - 376
+  sample_sentence: 这里还有许多专著是介绍了中国的现代化进程，特别是其在上海的表现形式。
+  mentions: 1
+  status: candidate
+  figures: []
+- name: 《上海的视觉文化，1850s—1930s》
+  name_en: ''
+  names_in_text:
+  - 《上海的视觉文化，1850s—1930s》
+  type_hint: publication
+  hint_by:
+  - 书名号
+  segments:
+  - c35.s18.p04
+  lines:
+  - 380
+  sample_sentence: Andrews）发表于古根海姆博物馆“商业艺术和中国的现代化”（Commercial Art and China's Modernization）展目录上的论文
+  mentions: 1
+  status: candidate
+  figures: []
+- name: 《上海风格：战争中的艺术与设计》
+  name_en: ''
+  names_in_text:
+  - 《上海风格：战争中的艺术与设计》
+  type_hint: publication
+  hint_by:
+  - 书名号
+  segments:
+  - c35.s18.p02
+  lines:
+  - 376
+  sample_sentence: 这里还有许多专著是介绍了中国的现代化进程，特别是其在上海的表现形式。
+  mentions: 1
+  status: candidate
+  figures: []
+- name: 《世界知识》
+  name_en: ''
+  names_in_text:
+  - 《世界知识》
+  type_hint: publication
+  hint_by:
+  - 书名号
+  segments:
+  - c35.s12.p05
+  lines:
+  - 305
+  sample_sentence: 在《上海画报》的影响下，至20世纪30年代中期已出现了将近20本其他的讽刺期刊，包括《时代漫画》（Modern Sketch）、《世界知识》（World Kno
+  mentions: 1
+  status: candidate
+  figures: []
+- name: 《东亚的艺术装饰运动》
+  name_en: ''
+  names_in_text:
+  - 《东亚的艺术装饰运动》
+  type_hint: publication
+  hint_by:
+  - 书名号
+  segments:
+  - c35.s18.p02
+  lines:
+  - 376
+  sample_sentence: 这里还有许多专著是介绍了中国的现代化进程，特别是其在上海的表现形式。
+  mentions: 1
+  status: candidate
+  figures: []
+- name: 《中国 现代主义：建筑视觉与革命》
+  name_en: ''
+  names_in_text:
+  - 《中国 现代主义：建筑视觉与革命》
+  type_hint: publication
+  hint_by:
+  - 书名号
+  segments:
+  - c35.s18.p02
+  lines:
+  - 376
+  sample_sentence: 这里还有许多专著是介绍了中国的现代化进程，特别是其在上海的表现形式。
+  mentions: 1
+  status: candidate
+  figures: []
+- name: 《中国制造：消费文化和国家创造》
+  name_en: ''
+  names_in_text:
+  - 《中国制造：消费文化和国家创造》
+  type_hint: publication
+  hint_by:
+  - 书名号
+  segments:
+  - c35.s18.p01
+  lines:
+  - 374
+  sample_sentence: 有关民国时期中国工业设计的专著及论文十分少见，王受之（Shou Zhi Wang）发表于《设计问题》第6期[Design Issues 6, no. 1（Fal
+  mentions: 1
+  status: candidate
+  figures: []
+- name: 《中国季刊》
+  name_en: ''
+  names_in_text:
+  - 《中国季刊》
+  type_hint: publication
+  hint_by:
+  - 书名号
+  segments:
+  - c35.s18.p02
+  lines:
+  - 376
+  sample_sentence: 这里还有许多专著是介绍了中国的现代化进程，特别是其在上海的表现形式。
+  mentions: 1
+  status: candidate
+  figures: []
+- name: 《中国漫画》
+  name_en: ''
+  names_in_text:
+  - 《中国漫画》
+  type_hint: publication
+  hint_by:
+  - 书名号
+  segments:
+  - c35.s12.p05
+  lines:
+  - 305
+  sample_sentence: 在《上海画报》的影响下，至20世纪30年代中期已出现了将近20本其他的讽刺期刊，包括《时代漫画》（Modern Sketch）、《世界知识》（World Kno
+  mentions: 1
+  status: candidate
+  figures: []
+- name: 《中国现代设计：一次回顾》
+  name_en: ''
+  names_in_text:
+  - 《中国现代设计：一次回顾》
+  type_hint: publication
+  hint_by:
+  - 书名号
+  segments:
+  - c35.s18.p01
+  lines:
+  - 374
+  sample_sentence: 有关民国时期中国工业设计的专著及论文十分少见，王受之（Shou Zhi Wang）发表于《设计问题》第6期[Design Issues 6, no. 1（Fal
+  mentions: 1
+  status: candidate
+  figures: []
+- name: 《中国的工业化转型：20世纪的商品生产和经济发展》
+  name_en: ''
+  names_in_text:
+  - 《中国的工业化转型：20世纪的商品生产和经济发展》
+  type_hint: publication
+  hint_by:
+  - 书名号
+  segments:
+  - c35.s18.p01
+  lines:
+  - 374
+  sample_sentence: 有关民国时期中国工业设计的专著及论文十分少见，王受之（Shou Zhi Wang）发表于《设计问题》第6期[Design Issues 6, no. 1（Fal
+  mentions: 1
+  status: candidate
+  figures: []
+- name: 《中国的经济发展》
+  name_en: ''
+  names_in_text:
+  - 《中国的经济发展》
+  type_hint: publication
+  hint_by:
+  - 书名号
+  segments:
+  - c35.s18.p01
+  lines:
+  - 374
+  sample_sentence: 有关民国时期中国工业设计的专著及论文十分少见，王受之（Shou Zhi Wang）发表于《设计问题》第6期[Design Issues 6, no. 1（Fal
+  mentions: 1
+  status: candidate
+  figures: []
+- name: 《亚洲插画：漫画、幽默杂志和图画书》
+  name_en: ''
+  names_in_text:
+  - 《亚洲插画：漫画、幽默杂志和图画书》
+  type_hint: publication
+  hint_by:
+  - 书名号
+  segments:
+  - c35.s18.p04
+  lines:
+  - 380
+  sample_sentence: Andrews）发表于古根海姆博物馆“商业艺术和中国的现代化”（Commercial Art and China's Modernization）展目录上的论文
+  mentions: 1
+  status: candidate
+  figures: []
+- name: 《亚洲艺术的现代性》
+  name_en: ''
+  names_in_text:
+  - 《亚洲艺术的现代性》
+  type_hint: publication
+  hint_by:
+  - 书名号
+  segments:
+  - c35.s18.p06
+  lines:
+  - 384
+  sample_sentence: '有关泰国的背景资料可见于《剑桥东南亚史卷2，pt.I：从1800到1930s》（The Cambridge History of Southeast Asia '
+  mentions: 1
+  status: candidate
+  figures: []
+- name: 《兜售幸福：上海20世纪初的月份牌和视觉文化》
+  name_en: ''
+  names_in_text:
+  - 《兜售幸福：上海20世纪初的月份牌和视觉文化》
+  type_hint: publication
+  hint_by:
+  - 书名号
+  segments:
+  - c35.s18.p03
+  lines:
+  - 378
+  sample_sentence: '在平面设计中，梁庄爱伦撰写了有关于月份牌的专业著作《兜售幸福：上海20世纪初的月份牌和视觉文化》（Selling Happiness: Calendar Pos'
+  mentions: 1
+  status: candidate
+  figures: []
+- name: 《凡 《尔赛条约》
+  name_en: ''
+  names_in_text:
+  - 《凡 《尔赛条约》
+  type_hint: publication
+  hint_by:
+  - 书名号
+  segments:
+  - c35.s01.p04
+  lines:
+  - 15
+  sample_sentence: 在短暂地宣告复辟之后，袁世凯于1916年年中去世，这不仅令中国的政治出现了一个空窗期，也导致一段时间内国民党与中国军阀之间展开了争夺权力的混战。
+  mentions: 1
+  status: candidate
+  figures: []
+- name: 《创造南京路：上海的商业文化，1900—1945》
+  name_en: ''
+  names_in_text:
+  - 《创造南京路：上海的商业文化，1900—1945》
+  type_hint: publication
+  hint_by:
+  - 书名号
+  segments:
+  - c35.s18.p02
+  lines:
+  - 376
+  sample_sentence: 这里还有许多专著是介绍了中国的现代化进程，特别是其在上海的表现形式。
+  mentions: 1
+  status: candidate
+  figures: []
+- name: 《剑桥东南亚史卷2，pt.I：从1800到1930s》
+  name_en: ''
+  names_in_text:
+  - 《剑桥东南亚史卷2，pt.I：从1800到1930s》
+  type_hint: publication
+  hint_by:
+  - 书名号
+  segments:
+  - c35.s18.p06
+  lines:
+  - 384
+  sample_sentence: '有关泰国的背景资料可见于《剑桥东南亚史卷2，pt.I：从1800到1930s》（The Cambridge History of Southeast Asia '
+  mentions: 1
+  status: candidate
+  figures: []
+- name: 《华北新闻日报》
+  name_en: ''
+  names_in_text:
+  - 《华北新闻日报》
+  type_hint: publication
+  hint_by:
+  - 书名号
+  segments:
+  - c35.s07.p25
+  lines:
+  - 207
+  sample_sentence: 克劳的策略是将美国的营销诀窍与中国的视觉和语言习惯融合在一起，他的艺术部的规模几乎是上海之最，其中雇佣了许多中国艺术家，他们多数都以自由职业者的身份工作，由于这
+  mentions: 1
+  status: candidate
+  figures: []
+- name: 《南京条约》
+  name_en: ''
+  names_in_text:
+  - 《南京条约》
+  type_hint: publication
+  hint_by:
+  - 书名号
+  segments:
+  - c35.s03.p01
+  lines:
+  - 31
+  sample_sentence: 西方工业给中国带来的最初影响表现在通商口岸，1842年《南京条约》（the Treaty of Nanjing）签订后，这些口岸相继确立，并于
+  mentions: 1
+  status: candidate
+  figures: []
+- name: 《卡尔·劳尔——艰难的旧中国之手：一个美国人在上海的生活、时代和冒险》
+  name_en: ''
+  names_in_text:
+  - 《卡尔·劳尔——艰难的旧中国之手：一个美国人在上海的生活、时代和冒险》
+  type_hint: publication
+  hint_by:
+  - 书名号
+  segments:
+  - c35.s18.p04
+  lines:
+  - 380
+  sample_sentence: Andrews）发表于古根海姆博物馆“商业艺术和中国的现代化”（Commercial Art and China's Modernization）展目录上的论文
+  mentions: 1
+  status: candidate
+  figures: []
+- name: 《历史视野下的中国当代经济》
+  name_en: ''
+  names_in_text:
+  - 《历史视野下的中国当代经济》
+  type_hint: publication
+  hint_by:
+  - 书名号
+  segments:
+  - c35.s18.p01
+  lines:
+  - 374
+  sample_sentence: 有关民国时期中国工业设计的专著及论文十分少见，王受之（Shou Zhi Wang）发表于《设计问题》第6期[Design Issues 6, no. 1（Fal
+  mentions: 1
+  status: candidate
+  figures: []
+- name: 《古滕堡在上海：中国印刷资本主义，1876—1937》
+  name_en: ''
+  names_in_text:
+  - 《古滕堡在上海：中国印刷资本主义，1876—1937》
+  type_hint: publication
+  hint_by:
+  - 书名号
+  segments:
+  - c35.s18.p04
+  lines:
+  - 380
+  sample_sentence: Andrews）发表于古根海姆博物馆“商业艺术和中国的现代化”（Commercial Art and China's Modernization）展目录上的论文
+  mentions: 1
+  status: candidate
+  figures: []
+- name: 《图案过程》
+  name_en: ''
+  names_in_text:
+  - 《图案过程》
+  type_hint: publication
+  hint_by:
+  - 书名号
+  segments:
+  - c35.s10.p09
+  lines:
+  - 270
+  sample_sentence: 陈之佛最初是纺织品设计师，自1919年开始，他在中国和日本学习设计，曾是东京艺术大学（Tokyo Academy of Arts）第一位外国学生。
+  mentions: 1
+  status: candidate
+  figures: []
+- name: 《大爱》
+  name_en: ''
+  names_in_text:
+  - 《大爱》
+  type_hint: publication
+  hint_by:
+  - 书名号
+  segments:
+  - c35.s10.p11
+  lines:
+  - 274
+  sample_sentence: 在完成学业之后，钱君匋于1925年受雇于开明书店（Kaiming Book Company），丰子恺是这家上海专业出版社的董事。
+  mentions: 1
+  status: candidate
+  figures: []
+- name: 《女性生活》
+  name_en: ''
+  names_in_text:
+  - 《女性生活》
+  type_hint: publication
+  hint_by:
+  - 书名号
+  segments:
+  - c35.s09.p10
+  lines:
+  - 244
+  sample_sentence: 在20世纪20年代，一些设计师和摄影家开始对俄罗斯构成主义平面艺术产生兴趣，尤其是亚历山大·罗德琴科（Alexander Rodchenko）以及他为《建设中的
+  mentions: 1
+  status: candidate
+  figures: []
+- name: 《如何做广告》
+  name_en: ''
+  names_in_text:
+  - 《如何做广告》
+  type_hint: publication
+  hint_by:
+  - 书名号
+  segments:
+  - c35.s07.p22
+  lines:
+  - 201
+  sample_sentence: 当众多大公司纷纷设立宣传部之后，小公司只能通过外包来设计它们的广告。
+  mentions: 1
+  status: candidate
+  figures: []
+- name: 《妇人画报》
+  name_en: ''
+  names_in_text:
+  - 《妇人画报》
+  type_hint: publication
+  hint_by:
+  - 书名号
+  segments:
+  - c35.s09.p06
+  lines:
+  - 236
+  sample_sentence: 虽然《良友画报》中的大部分文章和主题都与女性有着密切的联系，杂志却并非针对她们而设，不过，它毫无疑问地对其他出版物起到了推动作用，如《妇女杂志》（The Lad
+  mentions: 1
+  status: candidate
+  figures: []
+- name: 《妇女杂志》
+  name_en: ''
+  names_in_text:
+  - 《妇女杂志》
+  type_hint: publication
+  hint_by:
+  - 书名号
+  segments:
+  - c35.s09.p06
+  lines:
+  - 236
+  sample_sentence: 虽然《良友画报》中的大部分文章和主题都与女性有着密切的联系，杂志却并非针对她们而设，不过，它毫无疑问地对其他出版物起到了推动作用，如《妇女杂志》（The Lad
+  mentions: 1
+  status: candidate
+  figures: []
+- name: 《子恺漫画》
+  name_en: ''
+  names_in_text:
+  - 《子恺漫画》
+  type_hint: publication
+  hint_by:
+  - 书名号
+  segments:
+  - c35.s12.p01
+  lines:
+  - 297
+  sample_sentence: 中国的“漫画”一词借用自日语中的“漫画（manga）”，是指“卡通”的意思，学者郑振铎在1925年首次用这个词语来描绘丰子恺发表于当年《文学周刊》（Litera
+  mentions: 1
+  status: candidate
+  figures: []
+- name: 《学生杂志》
+  name_en: ''
+  names_in_text:
+  - 《学生杂志》
+  type_hint: publication
+  hint_by:
+  - 书名号
+  segments:
+  - c35.s10.p11
+  lines:
+  - 274
+  sample_sentence: 在完成学业之后，钱君匋于1925年受雇于开明书店（Kaiming Book Company），丰子恺是这家上海专业出版社的董事。
+  mentions: 1
+  status: candidate
+  figures: []
+- name: 《工业艺术》
+  name_en: ''
+  names_in_text:
+  - 《工业艺术》
+  type_hint: publication
+  hint_by:
+  - 书名号
+  segments:
+  - c35.s05.p02
+  lines:
+  - 89
+  sample_sentence: 上海也是现代中国关于设计定位的争论中心，正如历史学家嘉里·沃拉（Carrie Warra）所说，在大批量发行的杂志中，《工艺美术》（gongyi meishu）
+  mentions: 1
+  status: candidate
+  figures: []
+- name: 《工艺美术》
+  name_en: ''
+  names_in_text:
+  - 《工艺美术》
+  type_hint: publication
+  hint_by:
+  - 书名号
+  segments:
+  - c35.s05.p02
+  lines:
+  - 89
+  sample_sentence: 上海也是现代中国关于设计定位的争论中心，正如历史学家嘉里·沃拉（Carrie Warra）所说，在大批量发行的杂志中，《工艺美术》（gongyi meishu）
+  mentions: 1
+  status: candidate
+  figures: []
+- name: 《广告心理学》
+  name_en: ''
+  names_in_text:
+  - 《广告心理学》
+  type_hint: publication
+  hint_by:
+  - 书名号
+  segments:
+  - c35.s07.p22
+  lines:
+  - 201
+  sample_sentence: 当众多大公司纷纷设立宣传部之后，小公司只能通过外包来设计它们的广告。
+  mentions: 1
+  status: candidate
+  figures: []
+- name: 《建设中的苏联》
+  name_en: ''
+  names_in_text:
+  - 《建设中的苏联》
+  type_hint: publication
+  hint_by:
+  - 书名号
+  segments:
+  - c35.s09.p10
+  lines:
+  - 244
+  sample_sentence: 在20世纪20年代，一些设计师和摄影家开始对俄罗斯构成主义平面艺术产生兴趣，尤其是亚历山大·罗德琴科（Alexander Rodchenko）以及他为《建设中的
+  mentions: 1
+  status: candidate
+  figures: []
+- name: 《彷徨》
+  name_en: ''
+  names_in_text:
+  - 《彷徨》
+  type_hint: publication
+  hint_by:
+  - 书名号
+  segments:
+  - c35.s10.p08
+  lines:
+  - 268
+  sample_sentence: 鲁迅撰写、编辑或翻译的众多书籍封面通常是由他邀请的艺术家设计完成，有时，他也会与他们合作设计这些封面，这些为书刊设计封面的民国艺术家中最具代表性的当属以下两位：
+  mentions: 1
+  status: candidate
+  figures: []
+- name: 《战前中国的经济增长》
+  name_en: ''
+  names_in_text:
+  - 《战前中国的经济增长》
+  type_hint: publication
+  hint_by:
+  - 书名号
+  segments:
+  - c35.s18.p01
+  lines:
+  - 374
+  sample_sentence: 有关民国时期中国工业设计的专著及论文十分少见，王受之（Shou Zhi Wang）发表于《设计问题》第6期[Design Issues 6, no. 1（Fal
+  mentions: 1
+  status: candidate
+  figures: []
+- name: 《拾穗者》
+  name_en: ''
+  names_in_text:
+  - 《拾穗者》
+  type_hint: publication
+  hint_by:
+  - 书名号
+  segments:
+  - c35.s13.p02
+  lines:
+  - 320
+  sample_sentence: 1930年，鲁迅在上海协助组织了一场苏联版画、漫画及海报展，他还是激进左翼作家联盟的支持者，1930年夏，在为联盟所做的一场有关于艺术的演讲中，鲁迅赞扬了19世
+  mentions: 1
+  status: candidate
+  figures: []
+- name: 《摩登上海，1919—1945》
+  name_en: ''
+  names_in_text:
+  - 《摩登上海，1919—1945》
+  type_hint: publication
+  hint_by:
+  - 书名号
+  segments:
+  - c35.s18.p02
+  lines:
+  - 376
+  sample_sentence: 这里还有许多专著是介绍了中国的现代化进程，特别是其在上海的表现形式。
+  mentions: 1
+  status: candidate
+  figures: []
+- name: 《文学周刊》
+  name_en: ''
+  names_in_text:
+  - 《文学周刊》
+  type_hint: publication
+  hint_by:
+  - 书名号
+  segments:
+  - c35.s12.p01
+  lines:
+  - 297
+  sample_sentence: 中国的“漫画”一词借用自日语中的“漫画（manga）”，是指“卡通”的意思，学者郑振铎在1925年首次用这个词语来描绘丰子恺发表于当年《文学周刊》（Litera
+  mentions: 1
+  status: candidate
+  figures: []
+- name: 《文艺月报》
+  name_en: ''
+  names_in_text:
+  - 《文艺月报》
+  type_hint: publication
+  hint_by:
+  - 书名号
+  segments:
+  - c35.s10.p12
+  lines:
+  - 276
+  sample_sentence: 1930年左右，钱君匋的设计风格开始转向俄罗斯构成派，其书籍和期刊封面设计尤重模仿亚历山大·罗德琴科（Alexander Rodchenko）、EL·李西茨基（
+  mentions: 1
+  status: candidate
+  figures: []
+- name: 《新女性》
+  name_en: ''
+  names_in_text:
+  - 《新女性》
+  type_hint: publication
+  hint_by:
+  - 书名号
+  segments:
+  - c35.s10.p11
+  lines:
+  - 274
+  sample_sentence: 在完成学业之后，钱君匋于1925年受雇于开明书店（Kaiming Book Company），丰子恺是这家上海专业出版社的董事。
+  mentions: 1
+  status: candidate
+  figures: []
+- name: 《旁妻》
+  name_en: ''
+  names_in_text:
+  - 《旁妻》
+  type_hint: publication
+  hint_by:
+  - 书名号
+  segments:
+  - c35.s10.p11
+  lines:
+  - 274
+  sample_sentence: 在完成学业之后，钱君匋于1925年受雇于开明书店（Kaiming Book Company），丰子恺是这家上海专业出版社的董事。
+  mentions: 1
+  status: candidate
+  figures: []
+- name: 《时与潮》
+  name_en: ''
+  names_in_text:
+  - 《时与潮》
+  type_hint: publication
+  hint_by:
+  - 书名号
+  segments:
+  - c35.s10.p11
+  lines:
+  - 274
+  sample_sentence: 在完成学业之后，钱君匋于1925年受雇于开明书店（Kaiming Book Company），丰子恺是这家上海专业出版社的董事。
+  mentions: 1
+  status: candidate
+  figures: []
+- name: 《时尚品味杂志》
+  name_en: ''
+  names_in_text:
+  - 《时尚品味杂志》
+  type_hint: publication
+  hint_by:
+  - 书名号
+  segments:
+  - c35.s09.p06
+  lines:
+  - 236
+  sample_sentence: 虽然《良友画报》中的大部分文章和主题都与女性有着密切的联系，杂志却并非针对她们而设，不过，它毫无疑问地对其他出版物起到了推动作用，如《妇女杂志》（The Lad
+  mentions: 1
+  status: candidate
+  figures: []
+- name: 《木刻界》
+  name_en: ''
+  names_in_text:
+  - 《木刻界》
+  type_hint: publication
+  hint_by:
+  - 书名号
+  segments:
+  - c35.s13.p04
+  lines:
+  - 324
+  sample_sentence: 广州曾是木刻版画的产业中心，这里活跃着许多团队。
+  mentions: 1
+  status: candidate
+  figures: []
+- name: 《桃色的云》
+  name_en: ''
+  names_in_text:
+  - 《桃色的云》
+  type_hint: publication
+  hint_by:
+  - 书名号
+  segments:
+  - c35.s10.p07
+  lines:
+  - 266
+  sample_sentence: 作为一名短篇小说作家、诗人、散文家和翻译家，鲁迅出版了大量的著作，1909年，他为自己早期的短篇小说集设计了封面，其上运用一幅小巧的具有新艺术主义风格的线描图插
+  mentions: 1
+  status: candidate
+  figures: []
+- name: 《泰国平面设计 百年》
+  name_en: ''
+  names_in_text:
+  - 《泰国平面设计 百年》
+  type_hint: publication
+  hint_by:
+  - 书名号
+  segments:
+  - c35.s18.p06
+  lines:
+  - 384
+  sample_sentence: '有关泰国的背景资料可见于《剑桥东南亚史卷2，pt.I：从1800到1930s》（The Cambridge History of Southeast Asia '
+  mentions: 1
+  status: candidate
+  figures: []
+- name: 《漫画家丰子恺：佛教面孔下的社会现实主义》
+  name_en: ''
+  names_in_text:
+  - 《漫画家丰子恺：佛教面孔下的社会现实主义》
+  type_hint: publication
+  hint_by:
+  - 书名号
+  segments:
+  - c35.s18.p05
+  lines:
+  - 382
+  sample_sentence: 苏立文（Michael Sullivan）的《20世纪中国艺术与艺术家》（Art and Artists of Twentieth-Century China）
+  mentions: 1
+  status: candidate
+  figures: []
+- name: 《漫画生活》
+  name_en: ''
+  names_in_text:
+  - 《漫画生活》
+  type_hint: publication
+  hint_by:
+  - 书名号
+  segments:
+  - c35.s12.p05
+  lines:
+  - 305
+  sample_sentence: 在《上海画报》的影响下，至20世纪30年代中期已出现了将近20本其他的讽刺期刊，包括《时代漫画》（Modern Sketch）、《世界知识》（World Kno
+  mentions: 1
+  status: candidate
+  figures: []
+- name: 《王先生》
+  name_en: ''
+  names_in_text:
+  - 《王先生》
+  type_hint: publication
+  hint_by:
+  - 书名号
+  segments:
+  - c35.s12.p04
+  lines:
+  - 303
+  sample_sentence: 以小报形式出版的《上海漫画》每一期中除了四页漫画之外，还包括照片、绘画和散文，如同《良友画报》一样，杂志的其他形象工作由当代摄影师郎静山和胡伯翔（Hu Boxi
+  mentions: 1
+  status: candidate
+  figures: []
+- name: 《现代中国的艺术与革命：岭南学校的绘画，1906—1951》
+  name_en: ''
+  names_in_text:
+  - 《现代中国的艺术与革命：岭南学校的绘画，1906—1951》
+  type_hint: publication
+  hint_by:
+  - 书名号
+  segments:
+  - c35.s18.p05
+  lines:
+  - 382
+  sample_sentence: 苏立文（Michael Sullivan）的《20世纪中国艺术与艺术家》（Art and Artists of Twentieth-Century China）
+  mentions: 1
+  status: candidate
+  figures: []
+- name: 《现代中国艺术家：传记辞典》
+  name_en: ''
+  names_in_text:
+  - 《现代中国艺术家：传记辞典》
+  type_hint: publication
+  hint_by:
+  - 书名号
+  segments:
+  - c35.s18.p05
+  lines:
+  - 382
+  sample_sentence: 苏立文（Michael Sullivan）的《20世纪中国艺术与艺术家》（Art and Artists of Twentieth-Century China）
+  mentions: 1
+  status: candidate
+  figures: []
+- name: 《现代学生》
+  name_en: ''
+  names_in_text:
+  - 《现代学生》
+  type_hint: publication
+  hint_by:
+  - 书名号
+  segments:
+  - c35.s10.p09
+  lines:
+  - 270
+  sample_sentence: 陈之佛最初是纺织品设计师，自1919年开始，他在中国和日本学习设计，曾是东京艺术大学（Tokyo Academy of Arts）第一位外国学生。
+  mentions: 1
+  status: candidate
+  figures: []
+- name: 《现代版画》
+  name_en: ''
+  names_in_text:
+  - 《现代版画》
+  type_hint: publication
+  hint_by:
+  - 书名号
+  segments:
+  - c35.s13.p04
+  lines:
+  - 324
+  sample_sentence: 广州曾是木刻版画的产业中心，这里活跃着许多团队。
+  mentions: 1
+  status: candidate
+  figures: []
+- name: 《画报周刊》
+  name_en: ''
+  names_in_text:
+  - 《画报周刊》
+  type_hint: publication
+  hint_by:
+  - 书名号
+  segments:
+  - c35.s09.p10
+  lines:
+  - 244
+  sample_sentence: 在20世纪20年代，一些设计师和摄影家开始对俄罗斯构成主义平面艺术产生兴趣，尤其是亚历山大·罗德琴科（Alexander Rodchenko）以及他为《建设中的
+  mentions: 1
+  status: candidate
+  figures: []
+- name: 《短篇杂志小说》
+  name_en: ''
+  names_in_text:
+  - 《短篇杂志小说》
+  type_hint: publication
+  hint_by:
+  - 书名号
+  segments:
+  - c35.s10.p09
+  lines:
+  - 270
+  sample_sentence: 陈之佛最初是纺织品设计师，自1919年开始，他在中国和日本学习设计，曾是东京艺术大学（Tokyo Academy of Arts）第一位外国学生。
+  mentions: 1
+  status: candidate
+  figures: []
+- name: 《紫罗兰》
+  name_en: ''
+  names_in_text:
+  - 《紫罗兰》
+  type_hint: publication
+  hint_by:
+  - 书名号
+  segments:
+  - c35.s09.p06
+  lines:
+  - 236
+  sample_sentence: 虽然《良友画报》中的大部分文章和主题都与女性有着密切的联系，杂志却并非针对她们而设，不过，它毫无疑问地对其他出版物起到了推动作用，如《妇女杂志》（The Lad
+  mentions: 1
+  status: candidate
+  figures: []
+- name: 《纳特·奈瑞》
+  name_en: ''
+  names_in_text:
+  - 《纳特·奈瑞》
+  type_hint: publication
+  hint_by:
+  - 书名号
+  segments:
+  - c35.s16.p05
+  lines:
+  - 366
+  sample_sentence: 此外，女性杂志在拉玛六世时期及之后迅速增多，如同通俗小说一样，它们也吸引着商业艺术家，杂志封面插画多领军者是萨尼赫·克莱克鲁安（Saneh Khlaikhlu'
+  mentions: 1
+  status: candidate
+  figures: []
+- name: 《苦闷的象征》
+  name_en: ''
+  names_in_text:
+  - 《苦闷的象征》
+  type_hint: publication
+  hint_by:
+  - 书名号
+  segments:
+  - c35.s10.p08
+  lines:
+  - 268
+  sample_sentence: 鲁迅撰写、编辑或翻译的众多书籍封面通常是由他邀请的艺术家设计完成，有时，他也会与他们合作设计这些封面，这些为书刊设计封面的民国艺术家中最具代表性的当属以下两位：
+  mentions: 1
+  status: candidate
+  figures: []
+- name: 《装饰艺术：1910—1939》
+  name_en: ''
+  names_in_text:
+  - 《装饰艺术：1910—1939》
+  type_hint: publication
+  hint_by:
+  - 书名号
+  segments:
+  - c35.s18.p02
+  lines:
+  - 376
+  sample_sentence: 这里还有许多专著是介绍了中国的现代化进程，特别是其在上海的表现形式。
+  mentions: 1
+  status: candidate
+  figures: []
+- name: 《觉醒、暹罗》
+  name_en: ''
+  names_in_text:
+  - 《觉醒、暹罗》
+  type_hint: publication
+  hint_by:
+  - 书名号
+  segments:
+  - c35.s15.p02
+  lines:
+  - 334
+  sample_sentence: 为了重振艺术及手工业，拉玛六世国王在1912年创办了艺术部，次年便启动了艺术及手工艺学校计划，这一计划一方面保留了传统做法，另一方面却从海外引进了新的技术。
+  mentions: 1
+  status: candidate
+  figures: []
+- name: 《设计问题》
+  name_en: ''
+  names_in_text:
+  - 《设计问题》
+  type_hint: publication
+  hint_by:
+  - 书名号
+  segments:
+  - c35.s18.p01
+  lines:
+  - 374
+  sample_sentence: 有关民国时期中国工业设计的专著及论文十分少见，王受之（Shou Zhi Wang）发表于《设计问题》第6期[Design Issues 6, no. 1（Fal
+  mentions: 1
+  status: candidate
+  figures: []
+- name: 《赤裸的真相：上海漫画中的裸体、性和现代化内容》
+  name_en: ''
+  names_in_text:
+  - 《赤裸的真相：上海漫画中的裸体、性和现代化内容》
+  type_hint: publication
+  hint_by:
+  - 书名号
+  segments:
+  - c35.s18.p04
+  lines:
+  - 380
+  sample_sentence: Andrews）发表于古根海姆博物馆“商业艺术和中国的现代化”（Commercial Art and China's Modernization）展目录上的论文
+  mentions: 1
+  status: candidate
+  figures: []
+- name: 《近代工艺美术》
+  name_en: ''
+  names_in_text:
+  - 《近代工艺美术》
+  type_hint: publication
+  hint_by:
+  - 书名号
+  segments:
+  - c35.s05.p02
+  lines:
+  - 89
+  sample_sentence: 上海也是现代中国关于设计定位的争论中心，正如历史学家嘉里·沃拉（Carrie Warra）所说，在大批量发行的杂志中，《工艺美术》（gongyi meishu）
+  mentions: 1
+  status: candidate
+  figures: []
+- name: 《连环画和漫画——旧上海的图画书与漫画》
+  name_en: ''
+  names_in_text:
+  - 《连环画和漫画——旧上海的图画书与漫画》
+  type_hint: publication
+  hint_by:
+  - 书名号
+  segments:
+  - c35.s18.p04
+  lines:
+  - 380
+  sample_sentence: Andrews）发表于古根海姆博物馆“商业艺术和中国的现代化”（Commercial Art and China's Modernization）展目录上的论文
+  mentions: 1
+  status: candidate
+  figures: []
+- name: 《飞影阁画报》
+  name_en: ''
+  names_in_text:
+  - 《飞影阁画报》
+  type_hint: publication
+  hint_by:
+  - 书名号
+  segments:
+  - c35.s07.p04
+  lines:
+  - 144
+  sample_sentence: 一些学者认为，周慕桥应该是第一位月份牌艺术家，因为，自19世纪80年代开始，他为吴友如（Wu Youru）的《飞影阁画报》（Feiyingge huabao）设
+  mentions: 1
+  status: candidate
+  figures: []
+- name: 一战时期
+  name_en: ''
+  names_in_text:
+  - 一战时期
+  type_hint: term
+  hint_by:
+  - 词尾「时期」
+  segments:
+  - c35.s06.p01
+  lines:
+  - 115
+  sample_sentence: 历史学家卡尔·格特（Karl Gerth）曾贴切地描述，那些穿着旗袍努力令自己变得摩登的中国女性正是大规模国货运动中的一个范例，这个运动起源于一战时期对美日商品
+  mentions: 1
+  status: candidate
+  figures: []
+- name: 三大件
+  name_en: ''
+  names_in_text:
+  - 三大件
+  type_hint: term
+  hint_by:
+  - 引号内术语
+  segments:
+  - c35.s03.p09
+  lines:
+  - 47
+  sample_sentence: 由于消费品的市场规模偏小，因此中国的企业家们除了生产纺织品以外，还将目光聚集在机械上。
+  mentions: 1
+  status: candidate
+  figures: []
+- name: 上海塑料制品公司
+  name_en: Shanghai Bakelite Products Company
+  names_in_text:
+  - 上海塑料制品公司
+  - Shanghai Bakelite Products Company
+  type_hint: person
+  hint_by:
+  - 中文名+括号英文名
+  segments:
+  - c35.s05.p02
+  lines:
+  - 89
+  sample_sentence: 上海也是现代中国关于设计定位的争论中心，正如历史学家嘉里·沃拉（Carrie Warra）所说，在大批量发行的杂志中，《工艺美术》（gongyi meishu）
+  mentions: 1
+  status: candidate
+  figures: []
+- name: 上海美术专科学校
+  name_en: Shanghai Academy of Art
+  names_in_text:
+  - 上海美术专科学校
+  - Shanghai Academy of Art
+  type_hint: person
+  hint_by:
+  - 中文名+括号英文名
+  segments:
+  - c35.s04.p06
+  lines:
+  - 83
+  sample_sentence: 在上海，画家刘海粟（Liu Haisu, 1896—1994）也像林风眠那样拥有西方艺术的学习背景，他在1912年开办了一家小型艺术学校，到了1921年，这所学
+  mentions: 1
+  status: candidate
+  figures: []
+- name: 上海风格
+  name_en: ''
+  names_in_text:
+  - 上海风格
+  type_hint: term
+  hint_by:
+  - 引号内术语
+  segments:
+  - c35.s10.p14
+  lines:
+  - 287
+  sample_sentence: 在中国的平面设计中，装饰艺术风格是最为流行的外国风格或平面语言，即便常常被融入传统图案格式或纹样这类中国元素，但它依然被广泛地使用在彩色书籍和期刊封面上，这种杂
+  mentions: 1
+  status: candidate
+  figures: []
+- name: 世界书局
+  name_en: World Books
+  names_in_text:
+  - 世界书局
+  - World Books
+  type_hint: person
+  hint_by:
+  - 中文名+括号英文名
+  segments:
+  - c35.s08.p01
+  lines:
+  - 215
+  sample_sentence: 上海不仅是中国的广告业枢纽，也是国家的出版中心。
+  mentions: 1
+  status: candidate
+  figures: []
+- name: 世纪朱拉隆功国王
+  name_en: King Chulalongkorn
+  names_in_text:
+  - 世纪朱拉隆功国王
+  - King Chulalongkorn
+  type_hint: person
+  hint_by:
+  - 中文名+括号英文名
+  segments:
+  - c35.s15.p01
+  lines:
+  - 332
+  sample_sentence: 暹罗的现代化改革开始于19世纪朱拉隆功国王（King Chulalongkorn）统治时期，他的统治直到1910年为止。
+  mentions: 1
+  status: candidate
+  figures: []
+- name: 东京艺术大学
+  name_en: Tokyo Academy of Arts
+  names_in_text:
+  - 东京艺术大学
+  - Tokyo Academy of Arts
+  type_hint: person
+  hint_by:
+  - 中文名+括号英文名
+  segments:
+  - c35.s10.p09
+  lines:
+  - 270
+  sample_sentence: 陈之佛最初是纺织品设计师，自1919年开始，他在中国和日本学习设计，曾是东京艺术大学（Tokyo Academy of Arts）第一位外国学生。
+  mentions: 1
+  status: candidate
+  figures: []
+- name: 东京艺术大学追随黑田清辉
+  name_en: Kuroda Seiki
+  names_in_text:
+  - 东京艺术大学追随黑田清辉
+  - Kuroda Seiki
+  type_hint: person
+  hint_by:
+  - 中文名+括号英文名
+  segments:
+  - c35.s10.p10
+  lines:
+  - 272
+  sample_sentence: 与陶元庆和陈之佛不同，钱君匋（Qian Juntao, 1907—1998）的职业始于平面设计师。
+  mentions: 1
+  status: candidate
+  figures: []
+- name: 东南亚地区
+  name_en: ''
+  names_in_text:
+  - 东南亚地区
+  type_hint: place
+  hint_by:
+  - 地名后缀「地区」
+  segments:
+  - c35.s01.p09
+  lines:
+  - 25
+  sample_sentence: 二战前，除了在1949年永久性改名为“泰国”的暹罗以外，东南亚地区基本都处于殖民统治之下。
+  mentions: 1
+  status: candidate
+  figures: []
+- name: 中三友实业社
+  name_en: Sanyou company
+  names_in_text:
+  - 中三友实业社
+  - Sanyou company
+  type_hint: term
+  hint_by:
+  - 中文名+括号英文名
+  segments:
+  - c35.s05.p06
+  lines:
+  - 111
+  sample_sentence: 小商场也有洋货，其中三友实业社（Sanyou company）的陈列室被称作“桃花源”（Peach Blossom Stream），这一名称来源于古代一则有关于
+  mentions: 1
+  status: candidate
+  figures: []
+- name: 中兴赛璐珞厂
+  name_en: Zhongxing Celluloid factory
+  names_in_text:
+  - 中兴赛璐珞厂
+  - Zhongxing Celluloid factory
+  type_hint: person
+  hint_by:
+  - 中文名+括号英文名
+  segments:
+  - c35.s05.p02
+  lines:
+  - 89
+  sample_sentence: 上海也是现代中国关于设计定位的争论中心，正如历史学家嘉里·沃拉（Carrie Warra）所说，在大批量发行的杂志中，《工艺美术》（gongyi meishu）
+  mentions: 1
+  status: candidate
+  figures: []
+- name: 中华书局
+  name_en: Zonghua Books
+  names_in_text:
+  - 中华书局
+  - Zonghua Books
+  type_hint: person
+  hint_by:
+  - 中文名+括号英文名
+  segments:
+  - c35.s08.p01
+  lines:
+  - 215
+  sample_sentence: 上海不仅是中国的广告业枢纽，也是国家的出版中心。
+  mentions: 1
+  status: candidate
+  figures: []
+- name: 中华国货
+  name_en: ''
+  names_in_text:
+  - 中华国货
+  type_hint: term
+  hint_by:
+  - 引号内术语
+  segments:
+  - c35.s07.p19
+  lines:
+  - 195
+  sample_sentence: 改名为“人丹”（Human Elixir），以此作为用以抵制日货的民族产品，他还将公司改名为“龙虎”（Dragon and Tiger Company），这一充
+  mentions: 1
+  status: candidate
+  figures: []
+- name: 中国
+  name_en: ''
+  names_in_text:
+  - 中国
+  type_hint: term
+  hint_by:
+  - 引号内术语
+  segments:
+  - c35.s16.p06
+  lines:
+  - 368
+  sample_sentence: 萨尼赫·克莱克鲁安和亨·维察孔都是十分活跃的广告艺术家，然而，这一时期的暹罗广告都未能有新的突破，虽然其中也会包含暹罗的图像，但其中最多的仍然是对西方广告的模仿
+  mentions: 1
+  status: candidate
+  figures: []
+- name: 中国传统文化
+  name_en: ''
+  names_in_text:
+  - 中国传统文化
+  type_hint: procedure
+  hint_by:
+  - 词尾「文化」
+  segments:
+  - c35.s10.p06
+  lines:
+  - 264
+  sample_sentence: 1911年，蔡元培在为孙中山政府执掌教育部时，曾邀请鲁迅负责文化事务（译者注：时任教育部社会教育司第一科科长）。
+  mentions: 1
+  status: candidate
+  figures: []
+- name: 中国文化
+  name_en: ''
+  names_in_text:
+  - 中国文化
+  type_hint: procedure
+  hint_by:
+  - 词尾「文化」
+  segments:
+  - c35.s10.p07
+  lines:
+  - 266
+  sample_sentence: 作为一名短篇小说作家、诗人、散文家和翻译家，鲁迅出版了大量的著作，1909年，他为自己早期的短篇小说集设计了封面，其上运用一幅小巧的具有新艺术主义风格的线描图插
+  mentions: 1
+  status: candidate
+  figures: []
+- name: 中国民国时期
+  name_en: ''
+  names_in_text:
+  - 中国民国时期
+  type_hint: term
+  hint_by:
+  - 词尾「时期」
+  segments:
+  - c35.s10.p05
+  lines:
+  - 262
+  sample_sentence: 在《创造月刊》中，“世纪末的艺术家”奥伯利·比亚兹莱（Aubrey Beardsley），这位以充满性挑逗的画作震惊了维多利亚时代英国的艺术家第一次被介绍给了中
+  mentions: 1
+  status: candidate
+  figures: []
+- name: 中国画家林风眠
+  name_en: Lin Fengmian
+  names_in_text:
+  - 中国画家林风眠
+  - Lin Fengmian
+  type_hint: person
+  hint_by:
+  - 中文名+括号英文名+生卒年1900—1991
+  segments:
+  - c35.s04.p04
+  lines:
+  - 79
+  sample_sentence: 1928年回到中国之后，蔡元培重新成为了国民党内负责教育的重要领导人，同年，他与有西方教育背景的中国画家林风眠（Lin Fengmian, 1900—1991）
+  mentions: 1
+  status: candidate
+  figures: []
+- name: 中国的舢舨
+  name_en: ''
+  names_in_text:
+  - 中国的舢舨
+  type_hint: work
+  hint_by:
+  - 图版图35.02
+  segments: []
+  lines:
+  - 72
+  sample_sentence: 中国的舢舨，美国国会图书馆，LC-USZ62-118501。
+  mentions: 1
+  status: candidate
+  figures:
+  - 图35.02
+- name: 中部地区
+  name_en: ''
+  names_in_text:
+  - 中部地区
+  type_hint: place
+  hint_by:
+  - 地名后缀「地区」
+  segments:
+  - c35.s01.p07
+  lines:
+  - 21
+  sample_sentence: 1925年，孙中山逝世，政党的领导权被移交给曾领导军队发起北伐战争掌控中国南方及中部地区的蒋介石（Chiang Kai-shek），他不仅不再延续孙中山倡导的国
+  mentions: 1
+  status: candidate
+  figures: []
+- name: 书写体系
+  name_en: ''
+  names_in_text:
+  - 书写体系
+  type_hint: term
+  hint_by:
+  - 词尾「体系」
+  segments:
+  - c35.s16.p03
+  lines:
+  - 362
+  sample_sentence: 作为一位多产的作家，拉玛六世国王通过他的小说、戏剧和散文展现出了强烈的民族主义情怀。
+  mentions: 1
+  status: candidate
+  figures: []
+- name: 买国货
+  name_en: ''
+  names_in_text:
+  - 买国货
+  type_hint: term
+  hint_by:
+  - 引号内术语
+  segments:
+  - c35.s06.p04
+  lines:
+  - 128
+  sample_sentence: 国货运动也影响了上海的百货商店，它们必须满足“买国货”的要求。
+  mentions: 1
+  status: candidate
+  figures: []
+- name: 亚历山大·罗德琴科
+  name_en: Alexander Rodchenko
+  names_in_text:
+  - 亚历山大·罗德琴科
+  - Alexander Rodchenko
+  type_hint: person
+  hint_by:
+  - 中文名+括号英文名
+  segments:
+  - c35.s09.p10
+  lines:
+  - 244
+  sample_sentence: 在20世纪20年代，一些设计师和摄影家开始对俄罗斯构成主义平面艺术产生兴趣，尤其是亚历山大·罗德琴科（Alexander Rodchenko）以及他为《建设中的
+  mentions: 1
+  status: candidate
+  figures: []
+- name: 亨·维察孔
+  name_en: Hem Wetchakon
+  names_in_text:
+  - 亨·维察孔
+  - Hem Wetchakon
+  type_hint: person
+  hint_by:
+  - 中文名+括号英文名+生卒年1903—1969
+  segments:
+  - c35.s16.p04
+  lines:
+  - 364
+  sample_sentence: 作为最早引起暹罗人兴趣的一种西方文化类别，大量如亨利·莱特·哈葛德（H. Rider Haggard）和阿瑟·柯南·道尔（Arthur Conan Doyle）
+  mentions: 1
+  status: candidate
+  figures: []
+- name: 人丹
+  name_en: ''
+  names_in_text:
+  - 人丹
+  type_hint: term
+  hint_by:
+  - 引号内术语
+  segments:
+  - c35.s07.p19
+  lines:
+  - 195
+  sample_sentence: 改名为“人丹”（Human Elixir），以此作为用以抵制日货的民族产品，他还将公司改名为“龙虎”（Dragon and Tiger Company），这一充
+  mentions: 1
+  status: candidate
+  figures: []
+- name: 仿宋体
+  name_en: ''
+  names_in_text:
+  - 仿宋体
+  type_hint: work
+  hint_by:
+  - 图版图35.10
+  segments: []
+  lines:
+  - 282
+  sample_sentence: 仿宋体, 1916 年, 周波 (Zhou Bo) 收藏。
+  mentions: 1
+  status: candidate
+  figures:
+  - 图35.10
+- name: 伦特
+  name_en: John A. Lent
+  names_in_text:
+  - 伦特
+  - John A. Lent
+  type_hint: person
+  hint_by:
+  - 中文名+括号英文名
+  segments:
+  - c35.s18.p04
+  lines:
+  - 380
+  sample_sentence: Andrews）发表于古根海姆博物馆“商业艺术和中国的现代化”（Commercial Art and China's Modernization）展目录上的论文
+  mentions: 1
+  status: candidate
+  figures: []
+- name: 体育文化
+  name_en: ''
+  names_in_text:
+  - 体育文化
+  type_hint: procedure
+  hint_by:
+  - 词尾「文化」
+  segments:
+  - c35.s09.p09
+  lines:
+  - 242
+  sample_sentence: 《良友画报》对西方文化所持矛盾心理的早期迹象也在其他20世纪30年代发行的各类画报中有所表现，它们采取了一种更为公开的民族主义立场。
+  mentions: 1
+  status: candidate
+  figures: []
+- name: 作家郭沫若
+  name_en: Kuo Mojo
+  names_in_text:
+  - 作家郭沫若
+  - Kuo Mojo
+  type_hint: person
+  hint_by:
+  - 中文名+括号英文名
+  segments:
+  - c35.s13.p03
+  lines:
+  - 322
+  sample_sentence: 在鲁迅的鼓舞下，涌现出了许多木刻艺术家团体，但是国民政府不满他们的左翼形象，对这些团体横加迫害。
+  mentions: 1
+  status: candidate
+  figures: []
+- name: 作家鲁迅
+  name_en: Lu Xun
+  names_in_text:
+  - 作家鲁迅
+  - Lu Xun
+  type_hint: person
+  hint_by:
+  - 中文名+括号英文名+生卒年1881—1936
+  segments:
+  - c35.s10.p05
+  lines:
+  - 262
+  sample_sentence: 在《创造月刊》中，“世纪末的艺术家”奥伯利·比亚兹莱（Aubrey Beardsley），这位以充满性挑逗的画作震惊了维多利亚时代英国的艺术家第一次被介绍给了中
+  mentions: 1
+  status: candidate
+  figures: []
+- name: 保罗·弗伦奇
+  name_en: Paul French
+  names_in_text:
+  - 保罗·弗伦奇
+  - Paul French
+  type_hint: person
+  hint_by:
+  - 中文名+括号英文名
+  segments:
+  - c35.s18.p04
+  lines:
+  - 380
+  sample_sentence: Andrews）发表于古根海姆博物馆“商业艺术和中国的现代化”（Commercial Art and China's Modernization）展目录上的论文
+  mentions: 1
+  status: candidate
+  figures: []
+- name: 先施
+  name_en: Sincere
+  names_in_text:
+  - 先施
+  - Sincere
+  type_hint: term
+  hint_by:
+  - 中文名+括号英文名
+  segments:
+  - c35.s05.p03
+  lines:
+  - 98
+  sample_sentence: 中国传统装饰艺术品因没有适应现代生活的新形势而备受批评，而没有增添工艺美术课程的艺术院校也同样饱受争议。
+  mentions: 1
+  status: candidate
+  figures: []
+- name: 先施百货公司
+  name_en: ''
+  names_in_text:
+  - 先施百货公司
+  type_hint: work
+  hint_by:
+  - 图版图35.05
+  segments: []
+  lines:
+  - 123
+  sample_sentence: 先施百货公司，家居用品部，拍摄日期未知，私人收藏。
+  mentions: 1
+  status: candidate
+  figures:
+  - 图35.05
+- name: 先进技术
+  name_en: ''
+  names_in_text:
+  - 先进技术
+  type_hint: procedure
+  hint_by:
+  - 词尾「技术」
+  segments:
+  - c35.s09.p09
+  lines:
+  - 242
+  sample_sentence: 《良友画报》对西方文化所持矛盾心理的早期迹象也在其他20世纪30年代发行的各类画报中有所表现，它们采取了一种更为公开的民族主义立场。
+  mentions: 1
+  status: candidate
+  figures: []
+- name: 克劳广告公司
+  name_en: ''
+  names_in_text:
+  - 克劳广告公司
+  type_hint: term
+  hint_by:
+  - 引号内术语
+  segments:
+  - c35.s07.p24
+  lines:
+  - 205
+  sample_sentence: Zilian，生卒不详）创办的“维罗广告公司”（Weiluo Advertising Agency）。
+  mentions: 1
+  status: candidate
+  figures: []
+- name: 关中国工业
+  name_en: ''
+  names_in_text:
+  - 关中国工业
+  type_hint: procedure
+  hint_by:
+  - 词尾「工业」
+  segments:
+  - c35.s18.p01
+  lines:
+  - 374
+  sample_sentence: 有关民国时期中国工业设计的专著及论文十分少见，王受之（Shou Zhi Wang）发表于《设计问题》第6期[Design Issues 6, no. 1（Fal
+  mentions: 1
+  status: candidate
+  figures: []
+- name: 典范当属大隆铁工厂
+  name_en: Ta-lung Machinery Works
+  names_in_text:
+  - 典范当属大隆铁工厂
+  - Ta-lung Machinery Works
+  type_hint: term
+  hint_by:
+  - 中文名+括号英文名
+  segments:
+  - c35.s03.p06
+  lines:
+  - 41
+  sample_sentence: 早期工坊的典范当属大隆铁工厂（Ta-lung Machinery Works），这是由严裕棠（Yan Yutang，生卒不详，译者注：严裕棠生卒年当为1880—
+  mentions: 1
+  status: candidate
+  figures: []
+- name: 内战时期
+  name_en: ''
+  names_in_text:
+  - 内战时期
+  type_hint: term
+  hint_by:
+  - 词尾「时期」
+  segments:
+  - c35.s18.p01
+  lines:
+  - 374
+  sample_sentence: 有关民国时期中国工业设计的专著及论文十分少见，王受之（Shou Zhi Wang）发表于《设计问题》第6期[Design Issues 6, no. 1（Fal
+  mentions: 1
+  status: candidate
+  figures: []
+- name: 军火工业
+  name_en: ''
+  names_in_text:
+  - 军火工业
+  type_hint: procedure
+  hint_by:
+  - 词尾「工业」
+  segments:
+  - c35.s03.p10
+  lines:
+  - 49
+  sample_sentence: 1916年袁世凯去世后，他的政府也随之倒台，混战中的军阀们对武器的需求量极大，他们开始兴建自己的兵工厂生产枪支弹药。
+  mentions: 1
+  status: candidate
+  figures: []
+- name: 军队领导人袁世凯
+  name_en: Yuan Shikai
+  names_in_text:
+  - 军队领导人袁世凯
+  - Yuan Shikai
+  type_hint: person
+  hint_by:
+  - 中文名+括号英文名
+  segments:
+  - c35.s01.p02
+  lines:
+  - 11
+  sample_sentence: 清王朝统治者反对改革的态度引起了当时社会的不满，这也直接引发了一场由孙中山（Sun Yat-sen）领导的革命运动，清王朝由此覆灭。
+  mentions: 1
+  status: candidate
+  figures: []
+- name: 创办者包括叶浅予
+  name_en: Ye Qianyu
+  names_in_text:
+  - 创办者包括叶浅予
+  - Ye Qianyu
+  type_hint: person
+  hint_by:
+  - 中文名+括号英文名+生卒年1907—1995
+  segments:
+  - c35.s12.p02
+  lines:
+  - 299
+  sample_sentence: 虽然丰子恺可被视作中国漫画的创始人，但在他之前便已有人自1912年始成为《真相画报》的政治漫画家了，不过，对于在1927年创办了上海漫画会的年轻漫画家团体而言，
+  mentions: 1
+  status: candidate
+  figures: []
+- name: 创造社
+  name_en: ''
+  names_in_text:
+  - 创造社
+  type_hint: term
+  hint_by:
+  - 引号内术语
+  segments:
+  - c35.s10.p04
+  lines:
+  - 260
+  sample_sentence: 最初，大量新作家都加入了一个团体以推进他们的想法，其中两个最具影响力的团体是1920年成立的“文学社”与次年成立的“创造社”。
+  mentions: 1
+  status: candidate
+  figures: []
+- name: 利皮特
+  name_en: Victor D. Lippit
+  names_in_text:
+  - 利皮特
+  - Victor D. Lippit
+  type_hint: person
+  hint_by:
+  - 中文名+括号英文名
+  segments:
+  - c35.s18.p01
+  lines:
+  - 374
+  sample_sentence: 有关民国时期中国工业设计的专著及论文十分少见，王受之（Shou Zhi Wang）发表于《设计问题》第6期[Design Issues 6, no. 1（Fal
+  mentions: 1
+  status: candidate
+  figures: []
+- name: 加入万国邮政联盟
+  name_en: Universal Postal Union
+  names_in_text:
+  - 加入万国邮政联盟
+  - Universal Postal Union
+  type_hint: person
+  hint_by:
+  - 中文名+括号英文名
+  segments:
+  - c35.s16.p01
+  lines:
+  - 358
+  sample_sentence: 较之于殖民地身份而言，暹罗更是一个独立的王国，因此，所有官方文件、货币和邮票都由它自主设计。
+  mentions: 1
+  status: candidate
+  figures: []
+- name: 助手李慕白
+  name_en: Li Mubai
+  names_in_text:
+  - 助手李慕白
+  - Li Mubai
+  type_hint: person
+  hint_by:
+  - 中文名+括号英文名+生卒年1913—1991
+  segments:
+  - c35.s07.p14
+  lines:
+  - 171
+  sample_sentence: 超越周慕桥成为上海最重要月份牌画家的非 杭穉英（Hang Zhiying, 1900—1947）莫属。
+  mentions: 1
+  status: candidate
+  figures: []
+- name: 北京电车公司
+  name_en: Beijing Streetcar Company
+  names_in_text:
+  - 北京电车公司
+  - Beijing Streetcar Company
+  type_hint: person
+  hint_by:
+  - 中文名+括号英文名
+  segments:
+  - c35.s03.p12
+  lines:
+  - 53
+  sample_sentence: 当城市中原有的粗糙土路被重新铺设后，人力车也变得更便于推拉了。
+  mentions: 1
+  status: candidate
+  figures: []
+- name: 华成烟草公司
+  name_en: Huacheng Tobacco Company
+  names_in_text:
+  - 华成烟草公司
+  - Huacheng Tobacco Company
+  type_hint: person
+  hint_by:
+  - 中文名+括号英文名
+  segments:
+  - c35.s07.p26
+  lines:
+  - 209
+  sample_sentence: 作为克劳公司至为关键的中国画家，谢之光（Xie Zhiguang, 1900—1976）的罗马名 T. K. Zia 广为人知。
+  mentions: 1
+  status: candidate
+  figures: []
+- name: 南京十年
+  name_en: ''
+  names_in_text:
+  - 南京十年
+  type_hint: term
+  hint_by:
+  - 引号内术语
+  segments:
+  - c35.s01.p07
+  lines:
+  - 21
+  sample_sentence: 1925年，孙中山逝世，政党的领导权被移交给曾领导军队发起北伐战争掌控中国南方及中部地区的蒋介石（Chiang Kai-shek），他不仅不再延续孙中山倡导的国
+  mentions: 1
+  status: candidate
+  figures: []
+- name: 南方地区
+  name_en: ''
+  names_in_text:
+  - 南方地区
+  type_hint: place
+  hint_by:
+  - 地名后缀「地区」
+  segments:
+  - c35.s04.p06
+  lines:
+  - 83
+  sample_sentence: 在上海，画家刘海粟（Liu Haisu, 1896—1994）也像林风眠那样拥有西方艺术的学习背景，他在1912年开办了一家小型艺术学校，到了1921年，这所学
+  mentions: 1
+  status: candidate
+  figures: []
+- name: 南洋兄弟烟草公司
+  name_en: Nanyang Brothers Tobacco Company
+  names_in_text:
+  - 南洋兄弟烟草公司
+  - Nanyang Brothers Tobacco Company
+  type_hint: person
+  hint_by:
+  - 中文名+括号英文名
+  segments:
+  - c35.s07.p06
+  lines:
+  - 148
+  sample_sentence: 英美烟草最大的竞争对手是南洋兄弟烟草公司（Nanyang Brothers Tobacco Company），20世纪初，南洋兄弟成立于香港并于1913年迁至上
+  mentions: 1
+  status: candidate
+  figures: []
+- name: 卡通
+  name_en: ''
+  names_in_text:
+  - 卡通
+  type_hint: term
+  hint_by:
+  - 引号内术语
+  segments:
+  - c35.s12.p01
+  lines:
+  - 297
+  sample_sentence: 中国的“漫画”一词借用自日语中的“漫画（manga）”，是指“卡通”的意思，学者郑振铎在1925年首次用这个词语来描绘丰子恺发表于当年《文学周刊》（Litera
+  mentions: 1
+  status: candidate
+  figures: []
+- name: 印刷技术
+  name_en: ''
+  names_in_text:
+  - 印刷技术
+  type_hint: procedure
+  hint_by:
+  - 词尾「技术」
+  segments:
+  - c35.s07.p12
+  lines:
+  - 167
+  sample_sentence: 1897年成立于上海的商务印书馆（Commercial Press）也是十分重要的月份牌及广告生产者，这家印书馆的出版活动极为丰富，无论是教材、技术手册，还是短
+  mentions: 1
+  status: candidate
+  figures: []
+- name: 历史学家卡尔·格特
+  name_en: Karl Gerth
+  names_in_text:
+  - 历史学家卡尔·格特
+  - Karl Gerth
+  type_hint: person
+  hint_by:
+  - 中文名+括号英文名
+  segments:
+  - c35.s06.p01
+  lines:
+  - 115
+  sample_sentence: 历史学家卡尔·格特（Karl Gerth）曾贴切地描述，那些穿着旗袍努力令自己变得摩登的中国女性正是大规模国货运动中的一个范例，这个运动起源于一战时期对美日商品
+  mentions: 1
+  status: candidate
+  figures: []
+- name: 发明
+  name_en: ''
+  names_in_text:
+  - 发明
+  type_hint: term
+  hint_by:
+  - 引号内术语
+  segments:
+  - c35.s11.p01
+  lines:
+  - 291
+  sample_sentence: 传教士出版社在19世纪开发了最为广泛使用的中文字体。
+  mentions: 1
+  status: candidate
+  figures: []
+- name: 受黄楚九
+  name_en: Huang Chiuju
+  names_in_text:
+  - 受黄楚九
+  - Huang Chiuju
+  type_hint: person
+  hint_by:
+  - 中文名+括号英文名
+  segments:
+  - c35.s07.p17
+  lines:
+  - 191
+  sample_sentence: 杭穉英工作室为中法大药房绘制的海报是受黄楚九（Huang Chiuju）的委托，作为中国医药界的先驱，其制药厂内最主要的药品是模仿日本“金丹”（Jintan）或
+  mentions: 1
+  status: candidate
+  figures: []
+- name: 叶文心
+  name_en: Wen-hsin Yeh
+  names_in_text:
+  - 叶文心
+  - Wen-hsin Yeh
+  type_hint: term
+  hint_by:
+  - 中文名+括号英文名
+  segments:
+  - c35.s18.p02
+  lines:
+  - 376
+  sample_sentence: 这里还有许多专著是介绍了中国的现代化进程，特别是其在上海的表现形式。
+  mentions: 1
+  status: candidate
+  figures: []
+- name: 叶灵凤
+  name_en: ''
+  names_in_text:
+  - 叶灵凤
+  type_hint: work
+  hint_by:
+  - 图版图35.11
+  segments: []
+  lines:
+  - 311
+  sample_sentence: 叶灵凤，《上海漫画》封面，1928年，私人收藏。
+  mentions: 1
+  status: candidate
+  figures:
+  - 图35.11
+- name: 吉斯林·伍德
+  name_en: Ghislaine Wood
+  names_in_text:
+  - 吉斯林·伍德
+  - Ghislaine Wood
+  type_hint: person
+  hint_by:
+  - 中文名+括号英文名
+  segments:
+  - c35.s18.p02
+  lines:
+  - 376
+  sample_sentence: 这里还有许多专著是介绍了中国的现代化进程，特别是其在上海的表现形式。
+  mentions: 1
+  status: candidate
+  figures: []
+- name: 同一时期
+  name_en: ''
+  names_in_text:
+  - 同一时期
+  type_hint: term
+  hint_by:
+  - 词尾「时期」
+  segments:
+  - c35.s03.p09
+  lines:
+  - 47
+  sample_sentence: 由于消费品的市场规模偏小，因此中国的企业家们除了生产纺织品以外，还将目光聚集在机械上。
+  mentions: 1
+  status: candidate
+  figures: []
+- name: 同父异母兄弟拉利斯王子
+  name_en: Prince Naris
+  names_in_text:
+  - 同父异母兄弟拉利斯王子
+  - Prince Naris
+  type_hint: person
+  hint_by:
+  - 中文名+括号英文名+生卒年1863—1947
+  segments:
+  - c35.s16.p03
+  lines:
+  - 362
+  sample_sentence: 作为一位多产的作家，拉玛六世国王通过他的小说、戏剧和散文展现出了强烈的民族主义情怀。
+  mentions: 1
+  status: candidate
+  figures: []
+- name: 吴友如
+  name_en: Wu Youru
+  names_in_text:
+  - 吴友如
+  - Wu Youru
+  type_hint: person
+  hint_by:
+  - 中文名+括号英文名
+  segments:
+  - c35.s07.p04
+  lines:
+  - 144
+  sample_sentence: 一些学者认为，周慕桥应该是第一位月份牌艺术家，因为，自19世纪80年代开始，他为吴友如（Wu Youru）的《飞影阁画报》（Feiyingge huabao）设
+  mentions: 1
+  status: candidate
+  figures: []
+- name: 告理论家沃尔特·迪尔·斯科特
+  name_en: Walter Dill Scott
+  names_in_text:
+  - 告理论家沃尔特·迪尔·斯科特
+  - Walter Dill Scott
+  type_hint: person
+  hint_by:
+  - 中文名+括号英文名
+  segments:
+  - c35.s07.p22
+  lines:
+  - 201
+  sample_sentence: 当众多大公司纷纷设立宣传部之后，小公司只能通过外包来设计它们的广告。
+  mentions: 1
+  status: candidate
+  figures: []
+- name: 周柏生
+  name_en: Zhou Bosheng
+  names_in_text:
+  - 周柏生
+  - Zhou Bosheng
+  type_hint: person
+  hint_by:
+  - 中文名+括号英文名+生卒年1887—1955
+  segments:
+  - c35.s07.p06
+  lines:
+  - 148
+  sample_sentence: 英美烟草最大的竞争对手是南洋兄弟烟草公司（Nanyang Brothers Tobacco Company），20世纪初，南洋兄弟成立于香港并于1913年迁至上
+  mentions: 1
+  status: candidate
+  figures: []
+- name: 命画家高剑父
+  name_en: Gao Jianfu
+  names_in_text:
+  - 命画家高剑父
+  - Gao Jianfu
+  type_hint: person
+  hint_by:
+  - 中文名+括号英文名+生卒年1879—1951
+  segments:
+  - c35.s04.p06
+  lines:
+  - 83
+  sample_sentence: 在上海，画家刘海粟（Liu Haisu, 1896—1994）也像林风眠那样拥有西方艺术的学习背景，他在1912年开办了一家小型艺术学校，到了1921年，这所学
+  mentions: 1
+  status: candidate
+  figures: []
+- name: 唐英伟
+  name_en: ''
+  names_in_text:
+  - 唐英伟
+  type_hint: work
+  hint_by:
+  - 图版图35.12
+  segments: []
+  lines:
+  - 348
+  sample_sentence: 唐英伟，《木刻界》封面，1936年，中央美术学院图书馆收藏，周波（Zhou Bo）供图。
+  mentions: 1
+  status: candidate
+  figures:
+  - 图35.12
+- name: 商业文化
+  name_en: ''
+  names_in_text:
+  - 商业文化
+  type_hint: procedure
+  hint_by:
+  - 词尾「文化」
+  segments:
+  - c35.s18.p02
+  lines:
+  - 376
+  sample_sentence: 这里还有许多专著是介绍了中国的现代化进程，特别是其在上海的表现形式。
+  mentions: 1
+  status: candidate
+  figures: []
+- name: 商务印书馆
+  name_en: Commercial Press
+  names_in_text:
+  - 商务印书馆
+  - Commercial Press
+  type_hint: person
+  hint_by:
+  - 中文名+括号英文名
+  segments:
+  - c35.s07.p12
+  lines:
+  - 167
+  sample_sentence: 1897年成立于上海的商务印书馆（Commercial Press）也是十分重要的月份牌及广告生产者，这家印书馆的出版活动极为丰富，无论是教材、技术手册，还是短
+  mentions: 1
+  status: candidate
+  figures: []
+- name: 四一二
+  name_en: ''
+  names_in_text:
+  - 四一二
+  type_hint: term
+  hint_by:
+  - 引号内术语
+  segments:
+  - c35.s12.p04
+  lines:
+  - 303
+  sample_sentence: 以小报形式出版的《上海漫画》每一期中除了四页漫画之外，还包括照片、绘画和散文，如同《良友画报》一样，杂志的其他形象工作由当代摄影师郎静山和胡伯翔（Hu Boxi
+  mentions: 1
+  status: candidate
+  figures: []
+- name: 国立美术学院
+  name_en: National Academy of Art
+  names_in_text:
+  - 国立美术学院
+  - National Academy of Art
+  type_hint: person
+  hint_by:
+  - 中文名+括号英文名
+  segments:
+  - c35.s04.p04
+  lines:
+  - 79
+  sample_sentence: 1928年回到中国之后，蔡元培重新成为了国民党内负责教育的重要领导人，同年，他与有西方教育背景的中国画家林风眠（Lin Fengmian, 1900—1991）
+  mentions: 1
+  status: candidate
+  figures: []
+- name: 国货之镜
+  name_en: ''
+  names_in_text:
+  - 国货之镜
+  type_hint: term
+  hint_by:
+  - 引号内术语
+  segments:
+  - c35.s06.p03
+  lines:
+  - 126
+  sample_sentence: 1927年，南京国民党政府成立后，这一运动得到了更为壮大的发展。
+  mentions: 1
+  status: candidate
+  figures: []
+- name: 国货标准
+  name_en: ''
+  names_in_text:
+  - 国货标准
+  type_hint: term
+  hint_by:
+  - 引号内术语
+  segments:
+  - c35.s06.p03
+  lines:
+  - 126
+  sample_sentence: 1927年，南京国民党政府成立后，这一运动得到了更为壮大的发展。
+  mentions: 1
+  status: candidate
+  figures: []
+- name: 图灵博览会
+  name_en: Turin Exhibition
+  names_in_text:
+  - 图灵博览会
+  - Turin Exhibition
+  type_hint: person
+  hint_by:
+  - 中文名+括号英文名
+  segments:
+  - c35.s15.p05
+  lines:
+  - 350
+  sample_sentence: 由本地艺术家和工匠制作的产品，到了1920年，家具、篮子以及银器和象牙制品成为了这些展览会上最具代表性的国产艺术品。
+  mentions: 1
+  status: candidate
+  figures: []
+- name: 地方手工业
+  name_en: ''
+  names_in_text:
+  - 地方手工业
+  type_hint: procedure
+  hint_by:
+  - 词尾「工业」
+  segments:
+  - c35.s01.p09
+  lines:
+  - 25
+  sample_sentence: 二战前，除了在1949年永久性改名为“泰国”的暹罗以外，东南亚地区基本都处于殖民统治之下。
+  mentions: 1
+  status: candidate
+  figures: []
+- name: 夏洛特·本顿
+  name_en: Charlotte Benton
+  names_in_text:
+  - 夏洛特·本顿
+  - Charlotte Benton
+  type_hint: person
+  hint_by:
+  - 中文名+括号英文名
+  segments:
+  - c35.s18.p02
+  lines:
+  - 376
+  sample_sentence: 这里还有许多专著是介绍了中国的现代化进程，特别是其在上海的表现形式。
+  mentions: 1
+  status: candidate
+  figures: []
+- name: 大世界
+  name_en: ''
+  names_in_text:
+  - 大世界
+  type_hint: term
+  hint_by:
+  - 引号内术语
+  segments:
+  - c35.s07.p21
+  lines:
+  - 199
+  sample_sentence: 黄楚九也十分清楚设计对于成功营销的重要性，并为新店制定了一套指南，其中包括使用巨大的平板玻璃窗以展示他的产品，以及取消楼梯以方便老弱病残者毫无障碍地进出店铺。
+  mentions: 1
+  status: candidate
+  figures: []
+- name: 大东书局
+  name_en: Great Eastern Book Company
+  names_in_text:
+  - 大东书局
+  - Great Eastern Book Company
+  type_hint: person
+  hint_by:
+  - 中文名+括号英文名
+  segments:
+  - c35.s08.p01
+  lines:
+  - 215
+  sample_sentence: 上海不仅是中国的广告业枢纽，也是国家的出版中心。
+  mentions: 1
+  status: candidate
+  figures: []
+- name: 大东亚共荣圈
+  name_en: ''
+  names_in_text:
+  - 大东亚共荣圈
+  type_hint: term
+  hint_by:
+  - 引号内术语
+  segments:
+  - c35.s01.p08
+  lines:
+  - 23
+  sample_sentence: 在两党斗争中渔翁得利的日本于1931年入侵中国东北，并在次年在东北建立了“日伪政府”。
+  mentions: 1
+  status: candidate
+  figures: []
+- name: 大众文化
+  name_en: ''
+  names_in_text:
+  - 大众文化
+  type_hint: procedure
+  hint_by:
+  - 词尾「文化」
+  segments:
+  - c35.s10.p02
+  lines:
+  - 256
+  sample_sentence: 在民国成立之后，这场政治与文化的改良运动对文学产生了极大的推动作用，进而也影响了书籍的物质形态。
+  mentions: 1
+  status: candidate
+  figures: []
+- name: 大新
+  name_en: Dah Sun
+  names_in_text:
+  - 大新
+  - Dah Sun
+  type_hint: person
+  hint_by:
+  - 中文名+括号英文名
+  segments:
+  - c35.s05.p03
+  lines:
+  - 98
+  sample_sentence: 中国传统装饰艺术品因没有适应现代生活的新形势而备受批评，而没有增添工艺美术课程的艺术院校也同样饱受争议。
+  mentions: 1
+  status: candidate
+  figures: []
+- name: 大昌烟草公司
+  name_en: Dachang Tobacco Company
+  names_in_text:
+  - 大昌烟草公司
+  - Dachang Tobacco Company
+  type_hint: person
+  hint_by:
+  - 中文名+括号英文名
+  segments:
+  - c35.s07.p08
+  lines:
+  - 152
+  sample_sentence: 除了擦笔水彩画法之外，郑曼陀还增添了月份牌的新形式，他所绘的半身人像早已在海外的广告海报中普及开来，这也是对周慕桥所坚持的传统中国绘画形式的一种决定性突破。
+  mentions: 1
+  status: candidate
+  figures: []
+- name: 大量如亨利·莱特·哈葛德
+  name_en: H. Rider Haggard
+  names_in_text:
+  - 大量如亨利·莱特·哈葛德
+  - H. Rider Haggard
+  type_hint: person
+  hint_by:
+  - 中文名+括号英文名
+  segments:
+  - c35.s16.p04
+  lines:
+  - 364
+  sample_sentence: 作为最早引起暹罗人兴趣的一种西方文化类别，大量如亨利·莱特·哈葛德（H. Rider Haggard）和阿瑟·柯南·道尔（Arthur Conan Doyle）
+  mentions: 1
+  status: candidate
+  figures: []
+- name: 天赐劳德啤酒厂
+  name_en: Boon Rawd Brewery
+  names_in_text:
+  - 天赐劳德啤酒厂
+  - Boon Rawd Brewery
+  type_hint: person
+  hint_by:
+  - 中文名+括号英文名
+  segments:
+  - c35.s16.p06
+  lines:
+  - 368
+  sample_sentence: 萨尼赫·克莱克鲁安和亨·维察孔都是十分活跃的广告艺术家，然而，这一时期的暹罗广告都未能有新的突破，虽然其中也会包含暹罗的图像，但其中最多的仍然是对西方广告的模仿
+  mentions: 1
+  status: candidate
+  figures: []
+- name: 如金马
+  name_en: Golden Horse
+  names_in_text:
+  - 如金马
+  - Golden Horse
+  type_hint: person
+  hint_by:
+  - 中文名+括号英文名
+  segments:
+  - c35.s07.p05
+  lines:
+  - 146
+  sample_sentence: 卷烟制造业是中外公司最容易产生竞争的一个经济领域，因为，烟草生产比耐用品或机器设备更为廉价。
+  mentions: 1
+  status: candidate
+  figures: []
+- name: 姜苦乐
+  name_en: John Clark
+  names_in_text:
+  - 姜苦乐
+  - John Clark
+  type_hint: person
+  hint_by:
+  - 中文名+括号英文名
+  segments:
+  - c35.s18.p06
+  lines:
+  - 384
+  sample_sentence: '有关泰国的背景资料可见于《剑桥东南亚史卷2，pt.I：从1800到1930s》（The Cambridge History of Southeast Asia '
+  mentions: 1
+  status: candidate
+  figures: []
+- name: 孙中山
+  name_en: Sun Yat-sen
+  names_in_text:
+  - 孙中山
+  - Sun Yat-sen
+  type_hint: person
+  hint_by:
+  - 中文名+括号英文名
+  segments:
+  - c35.s01.p02
+  lines:
+  - 11
+  sample_sentence: 清王朝统治者反对改革的态度引起了当时社会的不满，这也直接引发了一场由孙中山（Sun Yat-sen）领导的革命运动，清王朝由此覆灭。
+  mentions: 1
+  status: candidate
+  figures: []
+- name: 学校包括东方
+  name_en: Dongfang
+  names_in_text:
+  - 学校包括东方
+  - Dongfang
+  type_hint: term
+  hint_by:
+  - 中文名+括号英文名
+  segments:
+  - c35.s04.p06
+  lines:
+  - 83
+  sample_sentence: 在上海，画家刘海粟（Liu Haisu, 1896—1994）也像林风眠那样拥有西方艺术的学习背景，他在1912年开办了一家小型艺术学校，到了1921年，这所学
+  mentions: 1
+  status: candidate
+  figures: []
+- name: 安娜·杰克逊
+  name_en: Anna Jackson
+  names_in_text:
+  - 安娜·杰克逊
+  - Anna Jackson
+  type_hint: person
+  hint_by:
+  - 中文名+括号英文名
+  segments:
+  - c35.s18.p02
+  lines:
+  - 376
+  sample_sentence: 这里还有许多专著是介绍了中国的现代化进程，特别是其在上海的表现形式。
+  mentions: 1
+  status: candidate
+  figures: []
+- name: 家中推广西方文化
+  name_en: ''
+  names_in_text:
+  - 家中推广西方文化
+  type_hint: procedure
+  hint_by:
+  - 词尾「文化」
+  segments:
+  - c35.s04.p03
+  lines:
+  - 77
+  sample_sentence: 1924年旅居巴黎期间，蔡元培担任了斯特拉斯堡中国艺术、书法及手工艺展的名誉主席。
+  mentions: 1
+  status: candidate
+  figures: []
+- name: 小红书
+  name_en: ''
+  names_in_text:
+  - 小红书
+  type_hint: term
+  hint_by:
+  - 引号内术语
+  segments:
+  - c35.s06.p06
+  lines:
+  - 132
+  sample_sentence: 蒋介石的“新生活运动”也敦促人们“购买国货”，并将之上升到公民的义务层面。
+  mentions: 1
+  status: candidate
+  figures: []
+- name: 尖塔商店
+  name_en: ''
+  names_in_text:
+  - 尖塔商店
+  type_hint: term
+  hint_by:
+  - 引号内术语
+  segments:
+  - c35.s05.p03
+  lines:
+  - 98
+  sample_sentence: 中国传统装饰艺术品因没有适应现代生活的新形势而备受批评，而没有增添工艺美术课程的艺术院校也同样饱受争议。
+  mentions: 1
+  status: candidate
+  figures: []
+- name: 尼·伯尼·丹兹克
+  name_en: Jo-Anne Birnie Danzker
+  names_in_text:
+  - 尼·伯尼·丹兹克
+  - Jo-Anne Birnie Danzker
+  type_hint: person
+  hint_by:
+  - 中文名+括号英文名
+  segments:
+  - c35.s18.p02
+  lines:
+  - 376
+  sample_sentence: 这里还有许多专著是介绍了中国的现代化进程，特别是其在上海的表现形式。
+  mentions: 1
+  status: candidate
+  figures: []
+- name: 工业美术学校
+  name_en: Industrial Art School
+  names_in_text:
+  - 工业美术学校
+  - Industrial Art School
+  type_hint: person
+  hint_by:
+  - 中文名+括号英文名
+  segments:
+  - c35.s04.p06
+  lines:
+  - 83
+  sample_sentence: 在上海，画家刘海粟（Liu Haisu, 1896—1994）也像林风眠那样拥有西方艺术的学习背景，他在1912年开办了一家小型艺术学校，到了1921年，这所学
+  mentions: 1
+  status: candidate
+  figures: []
+- name: 市文化
+  name_en: ''
+  names_in_text:
+  - 市文化
+  type_hint: procedure
+  hint_by:
+  - 词尾「文化」
+  segments:
+  - c35.s18.p04
+  lines:
+  - 380
+  sample_sentence: Andrews）发表于古根海姆博物馆“商业艺术和中国的现代化”（Commercial Art and China's Modernization）展目录上的论文
+  mentions: 1
+  status: candidate
+  figures: []
+- name: 年新文化
+  name_en: ''
+  names_in_text:
+  - 年新文化
+  type_hint: procedure
+  hint_by:
+  - 词尾「文化」
+  segments:
+  - c35.s04.p02
+  lines:
+  - 75
+  sample_sentence: 蔡元培（Cai Yuanpei, 1868—1940）是现代艺术教育的先锋，他曾在孙中山及袁世凯时期短暂地担任过教育部长，在任职期间，他积极地倡导艺术训练与美育
+  mentions: 1
+  status: candidate
+  figures: []
+- name: 年暹罗王国展览会
+  name_en: Siamese Kingdom Exhibition
+  names_in_text:
+  - 年暹罗王国展览会
+  - Siamese Kingdom Exhibition
+  type_hint: person
+  hint_by:
+  - 中文名+括号英文名
+  segments:
+  - c35.s15.p06
+  lines:
+  - 352
+  sample_sentence: 拉玛六世国王在加强国家经济中所起到的最大的影响是他策划的1925年暹罗王国展览会（Siamese Kingdom Exhibition），他的目的是邀请世界各国
+  mentions: 1
+  status: candidate
+  figures: []
+- name: 广告技术
+  name_en: ''
+  names_in_text:
+  - 广告技术
+  type_hint: procedure
+  hint_by:
+  - 词尾「技术」
+  segments:
+  - c35.s07.p22
+  lines:
+  - 201
+  sample_sentence: 当众多大公司纷纷设立宣传部之后，小公司只能通过外包来设计它们的广告。
+  mentions: 1
+  status: candidate
+  figures: []
+- name: 广大农村地区
+  name_en: ''
+  names_in_text:
+  - 广大农村地区
+  type_hint: place
+  hint_by:
+  - 地名后缀「地区」
+  segments:
+  - c35.s01.p01
+  lines:
+  - 9
+  sample_sentence: 中国的工业化进程始于清末，当1937年日本入侵后，这一发展变得更为缓慢，开设于通商口岸的海外公司也在以农业为主要目的的广大农村地区异常缓慢地发展着，在众多的通商
+  mentions: 1
+  status: candidate
+  figures: []
+- name: 广宇
+  name_en: Guang Yu Ren
+  names_in_text:
+  - 广宇
+  - Guang Yu Ren
+  type_hint: person
+  hint_by:
+  - 中文名+括号英文名
+  segments:
+  - c35.s18.p02
+  lines:
+  - 376
+  sample_sentence: 这里还有许多专著是介绍了中国的现代化进程，特别是其在上海的表现形式。
+  mentions: 1
+  status: candidate
+  figures: []
+- name: 开明书店
+  name_en: Kaiming Book Company
+  names_in_text:
+  - 开明书店
+  - Kaiming Book Company
+  type_hint: person
+  hint_by:
+  - 中文名+括号英文名
+  segments:
+  - c35.s10.p11
+  lines:
+  - 274
+  sample_sentence: 在完成学业之后，钱君匋于1925年受雇于开明书店（Kaiming Book Company），丰子恺是这家上海专业出版社的董事。
+  mentions: 1
+  status: candidate
+  figures: []
+- name: 张光宇
+  name_en: ''
+  names_in_text:
+  - 张光宇
+  type_hint: work
+  hint_by:
+  - 图版图35.03
+  segments: []
+  lines:
+  - 95
+  sample_sentence: 张光宇，家具设计，20世纪30年代，百雅轩收藏。
+  mentions: 1
+  status: candidate
+  figures:
+  - 图35.03
+- name: 当印刷技术
+  name_en: ''
+  names_in_text:
+  - 当印刷技术
+  type_hint: procedure
+  hint_by:
+  - 词尾「技术」
+  segments:
+  - c35.s09.p05
+  lines:
+  - 234
+  sample_sentence: 不同于《真相画报》这种政治期刊，1925年，曾经任职于商务印书馆的伍联德创办的《良友画报》（Liangyou huabao）则是一本生活杂志，它运用大量的照片展
+  mentions: 1
+  status: candidate
+  figures: []
+- name: 当属英国人威廉·姜别利
+  name_en: William Gamble
+  names_in_text:
+  - 当属英国人威廉·姜别利
+  - William Gamble
+  type_hint: person
+  hint_by:
+  - 中文名+括号英文名+生卒年1830—1866
+  segments:
+  - c35.s11.p01
+  lines:
+  - 291
+  sample_sentence: 传教士出版社在19世纪开发了最为广泛使用的中文字体。
+  mentions: 1
+  status: candidate
+  figures: []
+- name: 成员叶灵凤
+  name_en: Ye Lingfeng
+  names_in_text:
+  - 成员叶灵凤
+  - Ye Lingfeng
+  type_hint: person
+  hint_by:
+  - 中文名+括号英文名+生卒年1905—1975
+  segments:
+  - c35.s10.p05
+  lines:
+  - 262
+  sample_sentence: 在《创造月刊》中，“世纪末的艺术家”奥伯利·比亚兹莱（Aubrey Beardsley），这位以充满性挑逗的画作震惊了维多利亚时代英国的艺术家第一次被介绍给了中
+  mentions: 1
+  status: candidate
+  figures: []
+- name: 手工业
+  name_en: ''
+  names_in_text:
+  - 手工业
+  type_hint: procedure
+  hint_by:
+  - 词尾「工业」
+  segments:
+  - c35.s15.p02
+  lines:
+  - 334
+  sample_sentence: 为了重振艺术及手工业，拉玛六世国王在1912年创办了艺术部，次年便启动了艺术及手工艺学校计划，这一计划一方面保留了传统做法，另一方面却从海外引进了新的技术。
+  mentions: 1
+  status: candidate
+  figures: []
+- name: 手工技术
+  name_en: ''
+  names_in_text:
+  - 手工技术
+  type_hint: procedure
+  hint_by:
+  - 词尾「技术」
+  segments:
+  - c35.s03.p03
+  lines:
+  - 35
+  sample_sentence: 阿尔伯特·费惟恺(Albert Feuerwerker)指出，在共和时期，手工业仍然是占有主导地位的生产方式，直到1933年，它们承担了70%的工业产出。
+  mentions: 1
+  status: candidate
+  figures: []
+- name: 托马斯·罗斯基
+  name_en: Tomas Rawski
+  names_in_text:
+  - 托马斯·罗斯基
+  - Tomas Rawski
+  type_hint: person
+  hint_by:
+  - 中文名+括号英文名
+  segments:
+  - c35.s03.p07
+  lines:
+  - 43
+  sample_sentence: 还有少数企业也如大隆一样获得了成功，托马斯·罗斯基（Tomas Rawski）认为，这类正处于萌芽的工程业几乎都位于上海，除大隆以外的其他公司还为棉纺厂和火柴厂
+  mentions: 1
+  status: candidate
+  figures: []
+- name: 执政时期
+  name_en: ''
+  names_in_text:
+  - 执政时期
+  type_hint: term
+  hint_by:
+  - 词尾「时期」
+  segments:
+  - c35.s01.p07
+  lines:
+  - 21
+  sample_sentence: 1925年，孙中山逝世，政党的领导权被移交给曾领导军队发起北伐战争掌控中国南方及中部地区的蒋介石（Chiang Kai-shek），他不仅不再延续孙中山倡导的国
+  mentions: 1
+  status: candidate
+  figures: []
+- name: 拉尔夫·克罗泽
+  name_en: Ralph Crozier
+  names_in_text:
+  - 拉尔夫·克罗泽
+  - Ralph Crozier
+  type_hint: person
+  hint_by:
+  - 中文名+括号英文名
+  segments:
+  - c35.s18.p05
+  lines:
+  - 382
+  sample_sentence: 苏立文（Michael Sullivan）的《20世纪中国艺术与艺术家》（Art and Artists of Twentieth-Century China）
+  mentions: 1
+  status: candidate
+  figures: []
+- name: 拉玛六世国王
+  name_en: King Vajiravudh
+  names_in_text:
+  - 拉玛六世国王
+  - King Vajiravudh
+  type_hint: person
+  hint_by:
+  - 中文名+括号英文名
+  segments:
+  - c35.s15.p01
+  lines:
+  - 332
+  sample_sentence: 暹罗的现代化改革开始于19世纪朱拉隆功国王（King Chulalongkorn）统治时期，他的统治直到1910年为止。
+  mentions: 1
+  status: candidate
+  figures: []
+- name: 拉玛六世时期
+  name_en: ''
+  names_in_text:
+  - 拉玛六世时期
+  type_hint: term
+  hint_by:
+  - 词尾「时期」
+  segments:
+  - c35.s16.p05
+  lines:
+  - 366
+  sample_sentence: 此外，女性杂志在拉玛六世时期及之后迅速增多，如同通俗小说一样，它们也吸引着商业艺术家，杂志封面插画多领军者是萨尼赫·克莱克鲁安（Saneh Khlaikhlu'
+  mentions: 1
+  status: candidate
+  figures: []
+- name: 擦笔水彩画
+  name_en: ''
+  names_in_text:
+  - 擦笔水彩画
+  type_hint: term
+  hint_by:
+  - 引号内术语
+  segments:
+  - c35.s07.p07
+  lines:
+  - 150
+  sample_sentence: 周柏生的画风受到郑曼陀（Zheng Mantuo, 1888—1961）的影响，自1914年左右起，郑曼陀开始对设计、产品以及月份牌的主题进行改革，他将传统的“
+  mentions: 1
+  status: candidate
+  figures: []
+- name: 文学家夏志清
+  name_en: C. T. Hsia
+  names_in_text:
+  - 文学家夏志清
+  - C. T. Hsia
+  type_hint: term
+  hint_by:
+  - 中文名+括号英文名
+  segments:
+  - c35.s10.p04
+  lines:
+  - 260
+  sample_sentence: 最初，大量新作家都加入了一个团体以推进他们的想法，其中两个最具影响力的团体是1920年成立的“文学社”与次年成立的“创造社”。
+  mentions: 1
+  status: candidate
+  figures: []
+- name: 文学社
+  name_en: ''
+  names_in_text:
+  - 文学社
+  type_hint: term
+  hint_by:
+  - 引号内术语
+  segments:
+  - c35.s10.p04
+  lines:
+  - 260
+  sample_sentence: 最初，大量新作家都加入了一个团体以推进他们的想法，其中两个最具影响力的团体是1920年成立的“文学社”与次年成立的“创造社”。
+  mentions: 1
+  status: candidate
+  figures: []
+- name: 斯科特·米尼克
+  name_en: Scott Minick
+  names_in_text:
+  - 斯科特·米尼克
+  - Scott Minick
+  type_hint: person
+  hint_by:
+  - 中文名+括号英文名
+  segments:
+  - c35.s18.p03
+  lines:
+  - 378
+  sample_sentence: '在平面设计中，梁庄爱伦撰写了有关于月份牌的专业著作《兜售幸福：上海20世纪初的月份牌和视觉文化》（Selling Happiness: Calendar Pos'
+  mentions: 1
+  status: candidate
+  figures: []
+- name: 新华艺专
+  name_en: Shinhua Art Academies
+  names_in_text:
+  - 新华艺专
+  - Shinhua Art Academies
+  type_hint: person
+  hint_by:
+  - 中文名+括号英文名
+  segments:
+  - c35.s04.p06
+  lines:
+  - 83
+  sample_sentence: 在上海，画家刘海粟（Liu Haisu, 1896—1994）也像林风眠那样拥有西方艺术的学习背景，他在1912年开办了一家小型艺术学校，到了1921年，这所学
+  mentions: 1
+  status: candidate
+  figures: []
+- name: 新文化运动
+  name_en: ''
+  names_in_text:
+  - 新文化运动
+  type_hint: term
+  hint_by:
+  - 引号内术语
+  segments:
+  - c35.s10.p06
+  lines:
+  - 264
+  sample_sentence: 1911年，蔡元培在为孙中山政府执掌教育部时，曾邀请鲁迅负责文化事务（译者注：时任教育部社会教育司第一科科长）。
+  mentions: 1
+  status: candidate
+  figures: []
+- name: 新新
+  name_en: Sun Sun
+  names_in_text:
+  - 新新
+  - Sun Sun
+  type_hint: person
+  hint_by:
+  - 中文名+括号英文名
+  segments:
+  - c35.s05.p03
+  lines:
+  - 98
+  sample_sentence: 中国传统装饰艺术品因没有适应现代生活的新形势而备受批评，而没有增添工艺美术课程的艺术院校也同样饱受争议。
+  mentions: 1
+  status: candidate
+  figures: []
+- name: 新闻工作者潘达微
+  name_en: Pan Dawei
+  names_in_text:
+  - 新闻工作者潘达微
+  - Pan Dawei
+  type_hint: person
+  hint_by:
+  - 中文名+括号英文名+生卒年1881—1929
+  segments:
+  - c35.s07.p06
+  lines:
+  - 148
+  sample_sentence: 英美烟草最大的竞争对手是南洋兄弟烟草公司（Nanyang Brothers Tobacco Company），20世纪初，南洋兄弟成立于香港并于1913年迁至上
+  mentions: 1
+  status: candidate
+  figures: []
+- name: 无锡茂伦丝缎厂
+  name_en: Wuxi Maolun Silk and Satin Factory
+  names_in_text:
+  - 无锡茂伦丝缎厂
+  - Wuxi Maolun Silk and Satin Factory
+  type_hint: person
+  hint_by:
+  - 中文名+括号英文名
+  segments:
+  - c35.s07.p11
+  lines:
+  - 165
+  sample_sentence: 1927年左右，郑曼陀为无锡茂伦丝缎厂（Wuxi Maolun Silk and Satin Factory）绘制的月份牌中刻画了两位身着丝质旗袍、脚蹬高跟鞋正
+  mentions: 1
+  status: candidate
+  figures: []
+- name: 无须复杂技术
+  name_en: ''
+  names_in_text:
+  - 无须复杂技术
+  type_hint: procedure
+  hint_by:
+  - 词尾「技术」
+  segments:
+  - c35.s03.p04
+  lines:
+  - 37
+  sample_sentence: 为了与通商口岸的大批量产品及其他海外商品竞争，中国的企业家们将注意力集中到那些无须复杂技术或巨大经济投资的项目上，即纺织品，但这些却是中国工业化过程初始阶段中粗
+  mentions: 1
+  status: candidate
+  figures: []
+- name: 日伪政府
+  name_en: ''
+  names_in_text:
+  - 日伪政府
+  type_hint: term
+  hint_by:
+  - 引号内术语
+  segments:
+  - c35.s01.p08
+  lines:
+  - 23
+  sample_sentence: 在两党斗争中渔翁得利的日本于1931年入侵中国东北，并在次年在东北建立了“日伪政府”。
+  mentions: 1
+  status: candidate
+  figures: []
+- name: 暹罗
+  name_en: ''
+  names_in_text:
+  - 暹罗
+  type_hint: term
+  hint_by:
+  - 引号内术语
+  segments:
+  - c35.s16.p01
+  lines:
+  - 358
+  sample_sentence: 较之于殖民地身份而言，暹罗更是一个独立的王国，因此，所有官方文件、货币和邮票都由它自主设计。
+  mentions: 1
+  status: candidate
+  figures: []
+- name: 月份牌
+  name_en: ''
+  names_in_text:
+  - 月份牌
+  type_hint: term
+  hint_by:
+  - 引号内术语
+  segments:
+  - c35.s07.p01
+  lines:
+  - 138
+  sample_sentence: 在共和时期，被称为“月份牌”的日历海报是最为主要的广告媒体，其中的美女肖像映射了那个时代的价值变迁，即从牢记传统转向拥抱现代。
+  mentions: 1
+  status: candidate
+  figures: []
+- name: 有辐条车轮的人力车
+  name_en: ''
+  names_in_text:
+  - 有辐条车轮的人力车
+  type_hint: work
+  hint_by:
+  - 图版图35.01
+  segments: []
+  lines:
+  - 59
+  sample_sentence: 有辐条车轮的人力车，日期不详。盖蒂供图。
+  mentions: 1
+  status: candidate
+  figures:
+  - 图35.01
+- name: 本地手工业
+  name_en: ''
+  names_in_text:
+  - 本地手工业
+  type_hint: procedure
+  hint_by:
+  - 词尾「工业」
+  segments:
+  - c35.s03.p02
+  lines:
+  - 33
+  sample_sentence: 1895年起向外国投资者开放，它们不仅是繁忙的工业活动中心，如同英国货在印度的情形一样，通商口岸上的工厂机制产品也与本地手工业产品展开了激烈的竞争。
+  mentions: 1
+  status: candidate
+  figures: []
+- name: 机械技术
+  name_en: ''
+  names_in_text:
+  - 机械技术
+  type_hint: procedure
+  hint_by:
+  - 词尾「技术」
+  segments:
+  - c35.s03.p06
+  lines:
+  - 41
+  sample_sentence: 早期工坊的典范当属大隆铁工厂（Ta-lung Machinery Works），这是由严裕棠（Yan Yutang，生卒不详，译者注：严裕棠生卒年当为1880—
+  mentions: 1
+  status: candidate
+  figures: []
+- name: 李欧梵
+  name_en: Leo Ou-fan Lee
+  names_in_text:
+  - 李欧梵
+  - Leo Ou-fan Lee
+  type_hint: person
+  hint_by:
+  - 中文名+括号英文名
+  segments:
+  - c35.s09.p05
+  lines:
+  - 234
+  sample_sentence: 不同于《真相画报》这种政治期刊，1925年，曾经任职于商务印书馆的伍联德创办的《良友画报》（Liangyou huabao）则是一本生活杂志，它运用大量的照片展
+  mentions: 1
+  status: candidate
+  figures: []
+- name: 杭穉英
+  name_en: Hang Zhiying
+  names_in_text:
+  - 杭穉英
+  - Hang Zhiying
+  type_hint: person
+  hint_by:
+  - 中文名+括号英文名+生卒年1900—1947
+  segments:
+  - c35.s07.p14
+  lines:
+  - 171
+  sample_sentence: 超越周慕桥成为上海最重要月份牌画家的非 杭穉英（Hang Zhiying, 1900—1947）莫属。
+  mentions: 1
+  status: candidate
+  figures: []
+- name: 林荫庭
+  name_en: Ken Lum
+  names_in_text:
+  - 林荫庭
+  - Ken Lum
+  type_hint: person
+  hint_by:
+  - 中文名+括号英文名
+  segments:
+  - c35.s18.p02
+  lines:
+  - 376
+  sample_sentence: 这里还有许多专著是介绍了中国的现代化进程，特别是其在上海的表现形式。
+  mentions: 1
+  status: candidate
+  figures: []
+- name: 柳博夫·波波娃
+  name_en: Liubov Popova
+  names_in_text:
+  - 柳博夫·波波娃
+  - Liubov Popova
+  type_hint: person
+  hint_by:
+  - 中文名+括号英文名
+  segments:
+  - c35.s10.p12
+  lines:
+  - 276
+  sample_sentence: 1930年左右，钱君匋的设计风格开始转向俄罗斯构成派，其书籍和期刊封面设计尤重模仿亚历山大·罗德琴科（Alexander Rodchenko）、EL·李西茨基（
+  mentions: 1
+  status: candidate
+  figures: []
+- name: 桃花源
+  name_en: ''
+  names_in_text:
+  - 桃花源
+  type_hint: term
+  hint_by:
+  - 引号内术语
+  segments:
+  - c35.s05.p06
+  lines:
+  - 111
+  sample_sentence: 小商场也有洋货，其中三友实业社（Sanyou company）的陈列室被称作“桃花源”（Peach Blossom Stream），这一名称来源于古代一则有关于
+  mentions: 1
+  status: candidate
+  figures: []
+- name: 梦幻
+  name_en: ''
+  names_in_text:
+  - 梦幻
+  type_hint: term
+  hint_by:
+  - 引号内术语
+  segments:
+  - c35.s09.p05
+  lines:
+  - 234
+  sample_sentence: 不同于《真相画报》这种政治期刊，1925年，曾经任职于商务印书馆的伍联德创办的《良友画报》（Liangyou huabao）则是一本生活杂志，它运用大量的照片展
+  mentions: 1
+  status: candidate
+  figures: []
+- name: 楷书
+  name_en: ''
+  names_in_text:
+  - 楷书
+  type_hint: term
+  hint_by:
+  - 引号内术语
+  segments:
+  - c35.s11.p02
+  lines:
+  - 293
+  sample_sentence: 较之于西方国家，其或是日本而言，汉字的字体数量极为有限，书籍期刊中的印刷字体远不如它们那些配以手绘形象的现代风格封面那般华丽，这些形象样式多变，有一些使用了复杂
+  mentions: 1
+  status: candidate
+  figures: []
+- name: 次级工业
+  name_en: ''
+  names_in_text:
+  - 次级工业
+  type_hint: procedure
+  hint_by:
+  - 词尾「工业」
+  segments:
+  - c35.s03.p08
+  lines:
+  - 45
+  sample_sentence: 1933 年，上海有超过 300 家机械工厂正处于运营状态，同时，在中国的一些次级工业中心如无锡、杭州及重庆，机械商店的发展亦如火如荼。
+  mentions: 1
+  status: candidate
+  figures: []
+- name: 正如历史学家嘉里·沃拉
+  name_en: Carrie Warra
+  names_in_text:
+  - 正如历史学家嘉里·沃拉
+  - Carrie Warra
+  type_hint: person
+  hint_by:
+  - 中文名+括号英文名
+  segments:
+  - c35.s05.p02
+  lines:
+  - 89
+  sample_sentence: 上海也是现代中国关于设计定位的争论中心，正如历史学家嘉里·沃拉（Carrie Warra）所说，在大批量发行的杂志中，《工艺美术》（gongyi meishu）
+  mentions: 1
+  status: candidate
+  figures: []
+- name: 殖民地时期
+  name_en: ''
+  names_in_text:
+  - 殖民地时期
+  type_hint: term
+  hint_by:
+  - 词尾「时期」
+  segments:
+  - c35.s15.p01
+  lines:
+  - 332
+  sample_sentence: 暹罗的现代化改革开始于19世纪朱拉隆功国王（King Chulalongkorn）统治时期，他的统治直到1910年为止。
+  mentions: 1
+  status: candidate
+  figures: []
+- name: 毗湿奴
+  name_en: Vishnu
+  names_in_text:
+  - 毗湿奴
+  - Vishnu
+  type_hint: term
+  hint_by:
+  - 中文名+括号英文名
+  segments:
+  - c35.s16.p03
+  lines:
+  - 362
+  sample_sentence: 作为一位多产的作家，拉玛六世国王通过他的小说、戏剧和散文展现出了强烈的民族主义情怀。
+  mentions: 1
+  status: candidate
+  figures: []
+- name: 毛泽东
+  name_en: Mao Zedong
+  names_in_text:
+  - 毛泽东
+  - Mao Zedong
+  type_hint: person
+  hint_by:
+  - 中文名+括号英文名
+  segments:
+  - c35.s01.p07
+  lines:
+  - 21
+  sample_sentence: 1925年，孙中山逝世，政党的领导权被移交给曾领导军队发起北伐战争掌控中国南方及中部地区的蒋介石（Chiang Kai-shek），他不仅不再延续孙中山倡导的国
+  mentions: 1
+  status: candidate
+  figures: []
+- name: 永安
+  name_en: Wing On
+  names_in_text:
+  - 永安
+  - Wing On
+  type_hint: person
+  hint_by:
+  - 中文名+括号英文名
+  segments:
+  - c35.s05.p03
+  lines:
+  - 98
+  sample_sentence: 中国传统装饰艺术品因没有适应现代生活的新形势而备受批评，而没有增添工艺美术课程的艺术院校也同样饱受争议。
+  mentions: 1
+  status: candidate
+  figures: []
+- name: 永安百货商场
+  name_en: ''
+  names_in_text:
+  - 永安百货商场
+  type_hint: work
+  hint_by:
+  - 图版图35.04
+  segments: []
+  lines:
+  - 104
+  sample_sentence: 永安百货商场，拍摄日期未知，私人收藏。
+  mentions: 1
+  status: candidate
+  figures:
+  - 图35.04
+- name: 汽车工业
+  name_en: ''
+  names_in_text:
+  - 汽车工业
+  type_hint: procedure
+  hint_by:
+  - 词尾「工业」
+  segments:
+  - c35.s05.p01
+  lines:
+  - 87
+  sample_sentence: 被称为“东方巴黎”的上海是中国最具现代化的城市，这座最大的通商口岸也是国家的贸易、经济、生产、印刷等活动中心，它同时也是西方商品进入中国最为重要的门户。
+  mentions: 1
+  status: candidate
+  figures: []
+- name: 沈揆一
+  name_en: Kuiyi Shen
+  names_in_text:
+  - 沈揆一
+  - Kuiyi Shen
+  type_hint: person
+  hint_by:
+  - 中文名+括号英文名
+  segments:
+  - c35.s18.p04
+  lines:
+  - 380
+  sample_sentence: Andrews）发表于古根海姆博物馆“商业艺术和中国的现代化”（Commercial Art and China's Modernization）展目录上的论文
+  mentions: 1
+  status: candidate
+  figures: []
+- name: 泰国
+  name_en: ''
+  names_in_text:
+  - 泰国
+  type_hint: term
+  hint_by:
+  - 引号内术语
+  segments:
+  - c35.s01.p09
+  lines:
+  - 25
+  sample_sentence: 二战前，除了在1949年永久性改名为“泰国”的暹罗以外，东南亚地区基本都处于殖民统治之下。
+  mentions: 1
+  status: candidate
+  figures: []
+- name: 海伦·迈克尔森
+  name_en: Helen Michaelsen
+  names_in_text:
+  - 海伦·迈克尔森
+  - Helen Michaelsen
+  type_hint: person
+  hint_by:
+  - 中文名+括号英文名
+  segments:
+  - c35.s18.p06
+  lines:
+  - 384
+  sample_sentence: '有关泰国的背景资料可见于《剑桥东南亚史卷2，pt.I：从1800到1930s》（The Cambridge History of Southeast Asia '
+  mentions: 1
+  status: candidate
+  figures: []
+- name: 海派
+  name_en: ''
+  names_in_text:
+  - 海派
+  type_hint: term
+  hint_by:
+  - 引号内术语
+  segments:
+  - c35.s10.p14
+  lines:
+  - 287
+  sample_sentence: 在中国的平面设计中，装饰艺术风格是最为流行的外国风格或平面语言，即便常常被融入传统图案格式或纹样这类中国元素，但它依然被广泛地使用在彩色书籍和期刊封面上，这种杂
+  mentions: 1
+  status: candidate
+  figures: []
+- name: 消费文化
+  name_en: ''
+  names_in_text:
+  - 消费文化
+  type_hint: procedure
+  hint_by:
+  - 词尾「文化」
+  segments:
+  - c35.s18.p01
+  lines:
+  - 374
+  sample_sentence: 有关民国时期中国工业设计的专著及论文十分少见，王受之（Shou Zhi Wang）发表于《设计问题》第6期[Design Issues 6, no. 1（Fal
+  mentions: 1
+  status: candidate
+  figures: []
+- name: 漫画
+  name_en: ''
+  names_in_text:
+  - 漫画
+  type_hint: term
+  hint_by:
+  - 引号内术语
+  segments:
+  - c35.s12.p01
+  lines:
+  - 297
+  sample_sentence: 中国的“漫画”一词借用自日语中的“漫画（manga）”，是指“卡通”的意思，学者郑振铎在1925年首次用这个词语来描绘丰子恺发表于当年《文学周刊》（Litera
+  mentions: 1
+  status: candidate
+  figures: []
+- name: 漫画家丰子恺
+  name_en: Feng Zikai
+  names_in_text:
+  - 漫画家丰子恺
+  - Feng Zikai
+  type_hint: person
+  hint_by:
+  - 中文名+括号英文名+生卒年1898—1975
+  segments:
+  - c35.s10.p10
+  lines:
+  - 272
+  sample_sentence: 与陶元庆和陈之佛不同，钱君匋（Qian Juntao, 1907—1998）的职业始于平面设计师。
+  mentions: 1
+  status: candidate
+  figures: []
+- name: 漫画（manga）
+  name_en: ''
+  names_in_text:
+  - 漫画（manga）
+  type_hint: term
+  hint_by:
+  - 引号内术语
+  segments:
+  - c35.s12.p01
+  lines:
+  - 297
+  sample_sentence: 中国的“漫画”一词借用自日语中的“漫画（manga）”，是指“卡通”的意思，学者郑振铎在1925年首次用这个词语来描绘丰子恺发表于当年《文学周刊》（Litera
+  mentions: 1
+  status: candidate
+  figures: []
+- name: 潘翎
+  name_en: Lynn Pan
+  names_in_text:
+  - 潘翎
+  - Lynn Pan
+  type_hint: person
+  hint_by:
+  - 中文名+括号英文名
+  segments:
+  - c35.s18.p02
+  lines:
+  - 376
+  sample_sentence: 这里还有许多专著是介绍了中国的现代化进程，特别是其在上海的表现形式。
+  mentions: 1
+  status: candidate
+  figures: []
+- name: 焦平
+  name_en: Jiao Ping
+  names_in_text:
+  - 焦平
+  - Jiao Ping
+  type_hint: person
+  hint_by:
+  - 中文名+括号英文名
+  segments:
+  - c35.s18.p03
+  lines:
+  - 378
+  sample_sentence: '在平面设计中，梁庄爱伦撰写了有关于月份牌的专业著作《兜售幸福：上海20世纪初的月份牌和视觉文化》（Selling Happiness: Calendar Pos'
+  mentions: 1
+  status: candidate
+  figures: []
+- name: 爱国者
+  name_en: Patriot
+  names_in_text:
+  - 爱国者
+  - Patriot
+  type_hint: term
+  hint_by:
+  - 中文名+括号英文名
+  segments:
+  - c35.s07.p05
+  lines:
+  - 146
+  sample_sentence: 卷烟制造业是中外公司最容易产生竞争的一个经济领域，因为，烟草生产比耐用品或机器设备更为廉价。
+  mentions: 1
+  status: candidate
+  figures: []
+- name: 爱德华·丹尼森
+  name_en: Edward Denison
+  names_in_text:
+  - 爱德华·丹尼森
+  - Edward Denison
+  type_hint: person
+  hint_by:
+  - 中文名+括号英文名
+  segments:
+  - c35.s18.p02
+  lines:
+  - 376
+  sample_sentence: 这里还有许多专著是介绍了中国的现代化进程，特别是其在上海的表现形式。
+  mentions: 1
+  status: candidate
+  figures: []
+- name: 版画家李桦
+  name_en: Li Hua
+  names_in_text:
+  - 版画家李桦
+  - Li Hua
+  type_hint: person
+  hint_by:
+  - 中文名+括号英文名+生卒年1907—1994
+  segments:
+  - c35.s13.p04
+  lines:
+  - 324
+  sample_sentence: 广州曾是木刻版画的产业中心，这里活跃着许多团队。
+  mentions: 1
+  status: candidate
+  figures: []
+- name: 王受之
+  name_en: Shou Zhi Wang
+  names_in_text:
+  - 王受之
+  - Shou Zhi Wang
+  type_hint: person
+  hint_by:
+  - 中文名+括号英文名
+  segments:
+  - c35.s18.p01
+  lines:
+  - 374
+  sample_sentence: 有关民国时期中国工业设计的专著及论文十分少见，王受之（Shou Zhi Wang）发表于《设计问题》第6期[Design Issues 6, no. 1（Fal
+  mentions: 1
+  status: candidate
+  figures: []
+- name: 现代化
+  name_en: ''
+  names_in_text:
+  - 现代化
+  type_hint: term
+  hint_by:
+  - 引号内术语
+  segments:
+  - c35.s18.p04
+  lines:
+  - 380
+  sample_sentence: Andrews）发表于古根海姆博物馆“商业艺术和中国的现代化”（Commercial Art and China's Modernization）展目录上的论文
+  mentions: 1
+  status: candidate
+  figures: []
+- name: 现代工业
+  name_en: ''
+  names_in_text:
+  - 现代工业
+  type_hint: procedure
+  hint_by:
+  - 词尾「工业」
+  segments:
+  - c35.s03.p03
+  lines:
+  - 35
+  sample_sentence: 阿尔伯特·费惟恺(Albert Feuerwerker)指出，在共和时期，手工业仍然是占有主导地位的生产方式，直到1933年，它们承担了70%的工业产出。
+  mentions: 1
+  status: candidate
+  figures: []
+- name: 现代摄影先锋郎静山
+  name_en: Lang Jingshan
+  names_in_text:
+  - 现代摄影先锋郎静山
+  - Lang Jingshan
+  type_hint: person
+  hint_by:
+  - 中文名+括号英文名+生卒年1892—1995
+  segments:
+  - c35.s09.p09
+  lines:
+  - 242
+  sample_sentence: 《良友画报》对西方文化所持矛盾心理的早期迹象也在其他20世纪30年代发行的各类画报中有所表现，它们采取了一种更为公开的民族主义立场。
+  mentions: 1
+  status: candidate
+  figures: []
+- name: 珀金斯
+  name_en: Dwight H. Perkins
+  names_in_text:
+  - 珀金斯
+  - Dwight H. Perkins
+  type_hint: person
+  hint_by:
+  - 中文名+括号英文名
+  segments:
+  - c35.s18.p01
+  lines:
+  - 374
+  sample_sentence: 有关民国时期中国工业设计的专著及论文十分少见，王受之（Shou Zhi Wang）发表于《设计问题》第6期[Design Issues 6, no. 1（Fal
+  mentions: 1
+  status: candidate
+  figures: []
+- name: 生产商
+  name_en: ''
+  names_in_text:
+  - 生产商
+  type_hint: term
+  hint_by:
+  - 引号内术语
+  segments:
+  - c35.s03.p03
+  lines:
+  - 35
+  sample_sentence: 阿尔伯特·费惟恺(Albert Feuerwerker)指出，在共和时期，手工业仍然是占有主导地位的生产方式，直到1933年，它们承担了70%的工业产出。
+  mentions: 1
+  status: candidate
+  figures: []
+- name: 画家刘海粟
+  name_en: Liu Haisu
+  names_in_text:
+  - 画家刘海粟
+  - Liu Haisu
+  type_hint: person
+  hint_by:
+  - 中文名+括号英文名+生卒年1896—1994
+  segments:
+  - c35.s04.p06
+  lines:
+  - 83
+  sample_sentence: 在上海，画家刘海粟（Liu Haisu, 1896—1994）也像林风眠那样拥有西方艺术的学习背景，他在1912年开办了一家小型艺术学校，到了1921年，这所学
+  mentions: 1
+  status: candidate
+  figures: []
+- name: 画风受到郑曼陀
+  name_en: Zheng Mantuo
+  names_in_text:
+  - 画风受到郑曼陀
+  - Zheng Mantuo
+  type_hint: person
+  hint_by:
+  - 中文名+括号英文名+生卒年1888—1961
+  segments:
+  - c35.s07.p07
+  lines:
+  - 150
+  sample_sentence: 周柏生的画风受到郑曼陀（Zheng Mantuo, 1888—1961）的影响，自1914年左右起，郑曼陀开始对设计、产品以及月份牌的主题进行改革，他将传统的“
+  mentions: 1
+  status: candidate
+  figures: []
+- name: 真相
+  name_en: ''
+  names_in_text:
+  - 真相
+  type_hint: term
+  hint_by:
+  - 引号内术语
+  segments:
+  - c35.s09.p03
+  lines:
+  - 223
+  sample_sentence: 编辑高奇峰（Gao Qifeng, 1889—1933）与其兄高剑父共同创办了《真相画报》，与《东方杂志》一样，该刊也以政治和文化类文章为主，不过，也许是为了声
+  mentions: 1
+  status: candidate
+  figures: []
+- name: 真相画报
+  name_en: ''
+  names_in_text:
+  - 真相画报
+  type_hint: term
+  hint_by:
+  - 引号内术语
+  segments:
+  - c35.s09.p03
+  lines:
+  - 223
+  sample_sentence: 编辑高奇峰（Gao Qifeng, 1889—1933）与其兄高剑父共同创办了《真相画报》，与《东方杂志》一样，该刊也以政治和文化类文章为主，不过，也许是为了声
+  mentions: 1
+  status: candidate
+  figures: []
+- name: 禪英工作室
+  name_en: ''
+  names_in_text:
+  - 禪英工作室
+  type_hint: work
+  hint_by:
+  - 图版图35.08
+  segments: []
+  lines:
+  - 188
+  sample_sentence: 禪英工作室，广生行化妆品有限公司，月份牌，1937 年，私人收藏。
+  mentions: 1
+  status: candidate
+  figures:
+  - 图35.08
+- name: 繁荣商业文化
+  name_en: ''
+  names_in_text:
+  - 繁荣商业文化
+  type_hint: procedure
+  hint_by:
+  - 词尾「文化」
+  segments:
+  - c35.s06.p07
+  lines:
+  - 134
+  sample_sentence: 作为领跑中国的商业城市，上海也是全国商业美术的中心，如同纽约、伦敦、巴黎或东京，上海拥有大量的画家、出版商、广告代理商以及艺术学校，他们都对繁荣商业文化起到了推
+  mentions: 1
+  status: candidate
+  figures: []
+- name: 红宝书
+  name_en: ''
+  names_in_text:
+  - 红宝书
+  type_hint: term
+  hint_by:
+  - 引号内术语
+  segments:
+  - c35.s06.p06
+  lines:
+  - 132
+  sample_sentence: 蒋介石的“新生活运动”也敦促人们“购买国货”，并将之上升到公民的义务层面。
+  mentions: 1
+  status: candidate
+  figures: []
+- name: 纳迦
+  name_en: Naga
+  names_in_text:
+  - 纳迦
+  - Naga
+  type_hint: term
+  hint_by:
+  - 中文名+括号英文名
+  segments:
+  - c35.s16.p03
+  lines:
+  - 362
+  sample_sentence: 作为一位多产的作家，拉玛六世国王通过他的小说、戏剧和散文展现出了强烈的民族主义情怀。
+  mentions: 1
+  status: candidate
+  figures: []
+- name: 纽约标准石油公司
+  name_en: Standard Oil of New York
+  names_in_text:
+  - 纽约标准石油公司
+  - Standard Oil of New York
+  type_hint: person
+  hint_by:
+  - 中文名+括号英文名
+  segments:
+  - c35.s07.p04
+  lines:
+  - 144
+  sample_sentence: 一些学者认为，周慕桥应该是第一位月份牌艺术家，因为，自19世纪80年代开始，他为吴友如（Wu Youru）的《飞影阁画报》（Feiyingge huabao）设
+  mentions: 1
+  status: candidate
+  figures: []
+- name: 统治时期
+  name_en: ''
+  names_in_text:
+  - 统治时期
+  type_hint: term
+  hint_by:
+  - 词尾「时期」
+  segments:
+  - c35.s15.p01
+  lines:
+  - 332
+  sample_sentence: 暹罗的现代化改革开始于19世纪朱拉隆功国王（King Chulalongkorn）统治时期，他的统治直到1910年为止。
+  mentions: 1
+  status: candidate
+  figures: []
+- name: 维多利亚时代
+  name_en: ''
+  names_in_text:
+  - 维多利亚时代
+  type_hint: term
+  hint_by:
+  - 词尾「时代」
+  segments:
+  - c35.s10.p05
+  lines:
+  - 262
+  sample_sentence: 在《创造月刊》中，“世纪末的艺术家”奥伯利·比亚兹莱（Aubrey Beardsley），这位以充满性挑逗的画作震惊了维多利亚时代英国的艺术家第一次被介绍给了中
+  mentions: 1
+  status: candidate
+  figures: []
+- name: 维罗广告公司
+  name_en: ''
+  names_in_text:
+  - 维罗广告公司
+  type_hint: term
+  hint_by:
+  - 引号内术语
+  segments:
+  - c35.s07.p24
+  lines:
+  - 205
+  sample_sentence: Zilian，生卒不详）创办的“维罗广告公司”（Weiluo Advertising Agency）。
+  mentions: 1
+  status: candidate
+  figures: []
+- name: 编辑高奇峰
+  name_en: Gao Qifeng
+  names_in_text:
+  - 编辑高奇峰
+  - Gao Qifeng
+  type_hint: person
+  hint_by:
+  - 中文名+括号英文名+生卒年1889—1933
+  segments:
+  - c35.s09.p03
+  lines:
+  - 223
+  sample_sentence: 编辑高奇峰（Gao Qifeng, 1889—1933）与其兄高剑父共同创办了《真相画报》，与《东方杂志》一样，该刊也以政治和文化类文章为主，不过，也许是为了声
+  mentions: 1
+  status: candidate
+  figures: []
+- name: 美丽牌香烟
+  name_en: ''
+  names_in_text:
+  - 美丽牌香烟
+  type_hint: term
+  hint_by:
+  - 引号内术语
+  segments:
+  - c35.s07.p27
+  lines:
+  - 211
+  sample_sentence: 作为熟练掌握中西方线描绘法的大师，谢之光也绘制月份牌和杂志广告，如同郑曼陀与杭穉英一样，他绘制的情色图像也十分有名，但较之于众多中国画家而言，他对传统的背离更为
+  mentions: 1
+  status: candidate
+  figures: []
+- name: 美华体
+  name_en: ''
+  names_in_text:
+  - 美华体
+  type_hint: term
+  hint_by:
+  - 引号内术语
+  segments:
+  - c35.s11.p01
+  lines:
+  - 291
+  sample_sentence: 传教士出版社在19世纪开发了最为广泛使用的中文字体。
+  mentions: 1
+  status: candidate
+  figures: []
+- name: 美国人卡尔·克劳
+  name_en: Carl Crow
+  names_in_text:
+  - 美国人卡尔·克劳
+  - Carl Crow
+  type_hint: person
+  hint_by:
+  - 中文名+括号英文名+生卒年1884—1945
+  segments:
+  - c35.s07.p24
+  lines:
+  - 205
+  sample_sentence: Zilian，生卒不详）创办的“维罗广告公司”（Weiluo Advertising Agency）。
+  mentions: 1
+  status: candidate
+  figures: []
+- name: 美国胜家
+  name_en: Singer
+  names_in_text:
+  - 美国胜家
+  - Singer
+  type_hint: term
+  hint_by:
+  - 中文名+括号英文名
+  segments:
+  - c35.s03.p09
+  lines:
+  - 47
+  sample_sentence: 由于消费品的市场规模偏小，因此中国的企业家们除了生产纺织品以外，还将目光聚集在机械上。
+  mentions: 1
+  status: candidate
+  figures: []
+- name: 老师李叔同
+  name_en: Li Shutong
+  names_in_text:
+  - 老师李叔同
+  - Li Shutong
+  type_hint: person
+  hint_by:
+  - 中文名+括号英文名+生卒年1880—1942
+  segments:
+  - c35.s10.p10
+  lines:
+  - 272
+  sample_sentence: 与陶元庆和陈之佛不同，钱君匋（Qian Juntao, 1907—1998）的职业始于平面设计师。
+  mentions: 1
+  status: candidate
+  figures: []
+- name: 者拉玛七世国王
+  name_en: King Prajadhipok
+  names_in_text:
+  - 者拉玛七世国王
+  - King Prajadhipok
+  type_hint: person
+  hint_by:
+  - 中文名+括号英文名
+  segments:
+  - c35.s15.p06
+  lines:
+  - 352
+  sample_sentence: 拉玛六世国王在加强国家经济中所起到的最大的影响是他策划的1925年暹罗王国展览会（Siamese Kingdom Exhibition），他的目的是邀请世界各国
+  mentions: 1
+  status: candidate
+  figures: []
+- name: 而非工业
+  name_en: ''
+  names_in_text:
+  - 而非工业
+  type_hint: procedure
+  hint_by:
+  - 词尾「工业」
+  segments:
+  - c35.s03.p03
+  lines:
+  - 35
+  sample_sentence: 阿尔伯特·费惟恺(Albert Feuerwerker)指出，在共和时期，手工业仍然是占有主导地位的生产方式，直到1933年，它们承担了70%的工业产出。
+  mentions: 1
+  status: candidate
+  figures: []
+- name: 胡伯翔
+  name_en: Hu Boxiang
+  names_in_text:
+  - 胡伯翔
+  - Hu Boxiang
+  type_hint: person
+  hint_by:
+  - 中文名+括号英文名
+  segments:
+  - c35.s12.p04
+  lines:
+  - 303
+  sample_sentence: 以小报形式出版的《上海漫画》每一期中除了四页漫画之外，还包括照片、绘画和散文，如同《良友画报》一样，杂志的其他形象工作由当代摄影师郎静山和胡伯翔（Hu Boxi
+  mentions: 1
+  status: candidate
+  figures: []
+- name: 自动扶梯等技术
+  name_en: ''
+  names_in_text:
+  - 自动扶梯等技术
+  type_hint: procedure
+  hint_by:
+  - 词尾「技术」
+  segments:
+  - c35.s05.p03
+  lines:
+  - 98
+  sample_sentence: 中国传统装饰艺术品因没有适应现代生活的新形势而备受批评，而没有增添工艺美术课程的艺术院校也同样饱受争议。
+  mentions: 1
+  status: candidate
+  figures: []
+- name: 舍曼·科克伦
+  name_en: Sherman Cochran
+  names_in_text:
+  - 舍曼·科克伦
+  - Sherman Cochran
+  type_hint: person
+  hint_by:
+  - 中文名+括号英文名
+  segments:
+  - c35.s05.p06
+  lines:
+  - 111
+  sample_sentence: 小商场也有洋货，其中三友实业社（Sanyou company）的陈列室被称作“桃花源”（Peach Blossom Stream），这一名称来源于古代一则有关于
+  mentions: 1
+  status: candidate
+  figures: []
+- name: 艺术家
+  name_en: ''
+  names_in_text:
+  - 艺术家
+  type_hint: term
+  hint_by:
+  - 引号内术语
+  segments:
+  - c35.s10.p05
+  lines:
+  - 262
+  sample_sentence: 在《创造月刊》中，“世纪末的艺术家”奥伯利·比亚兹莱（Aubrey Beardsley），这位以充满性挑逗的画作震惊了维多利亚时代英国的艺术家第一次被介绍给了中
+  mentions: 1
+  status: candidate
+  figures: []
+- name: 艺术家周慕桥
+  name_en: Zhou Muqiao
+  names_in_text:
+  - 艺术家周慕桥
+  - Zhou Muqiao
+  type_hint: person
+  hint_by:
+  - 中文名+括号英文名+生卒年1868—1922
+  segments:
+  - c35.s07.p03
+  lines:
+  - 142
+  sample_sentence: 在设立广告部之前，英美烟草就已有了自己的月份牌，艺术家周慕桥（Zhou Muqiao, 1868—1922）至迟在1908年开始为之设计月份牌，他以黑色墨线勾边
+  mentions: 1
+  status: candidate
+  figures: []
+- name: 花露水生产商家上海湘雅公司
+  name_en: Shanghai Xiangya Gongsi
+  names_in_text:
+  - 花露水生产商家上海湘雅公司
+  - Shanghai Xiangya Gongsi
+  type_hint: person
+  hint_by:
+  - 中文名+括号英文名
+  segments:
+  - c35.s07.p26
+  lines:
+  - 209
+  sample_sentence: 作为克劳公司至为关键的中国画家，谢之光（Xie Zhiguang, 1900—1976）的罗马名 T. K. Zia 广为人知。
+  mentions: 1
+  status: candidate
+  figures: []
+- name: 苏立文
+  name_en: Michael Sullivan
+  names_in_text:
+  - 苏立文
+  - Michael Sullivan
+  type_hint: person
+  hint_by:
+  - 中文名+括号英文名
+  segments:
+  - c35.s18.p05
+  lines:
+  - 382
+  sample_sentence: 苏立文（Michael Sullivan）的《20世纪中国艺术与艺术家》（Art and Artists of Twentieth-Century China）
+  mentions: 1
+  status: candidate
+  figures: []
+- name: 英国人罗利
+  name_en: Raleigh
+  names_in_text:
+  - 英国人罗利
+  - Raleigh
+  type_hint: term
+  hint_by:
+  - 中文名+括号英文名
+  segments:
+  - c35.s03.p09
+  lines:
+  - 47
+  sample_sentence: 由于消费品的市场规模偏小，因此中国的企业家们除了生产纺织品以外，还将目光聚集在机械上。
+  mentions: 1
+  status: candidate
+  figures: []
+- name: 英美烟草公司
+  name_en: BAT
+  names_in_text:
+  - 英美烟草公司
+  - BAT
+  type_hint: term
+  hint_by:
+  - 中文名+括号英文名
+  segments:
+  - c35.s07.p02
+  lines:
+  - 140
+  sample_sentence: 英美烟草公司（BAT）于1915年创建了艺术部，当西方人的设计在广告竞争中铩羽而归后，该公司便聘请了中国艺术家加入设计团队，艺术部的工作从为报纸设计黑白广告到包
+  mentions: 1
+  status: candidate
+  figures: []
+- name: 荷兰东印度群岛
+  name_en: ''
+  names_in_text:
+  - 荷兰东印度群岛
+  type_hint: place
+  hint_by:
+  - 地名后缀「岛」
+  segments:
+  - c35.s01.p09
+  lines:
+  - 25
+  sample_sentence: 二战前，除了在1949年永久性改名为“泰国”的暹罗以外，东南亚地区基本都处于殖民统治之下。
+  mentions: 1
+  status: candidate
+  figures: []
+- name: 莫邪
+  name_en: Christoph Harbsmeier
+  names_in_text:
+  - 莫邪
+  - Christoph Harbsmeier
+  type_hint: person
+  hint_by:
+  - 中文名+括号英文名
+  segments:
+  - c35.s18.p05
+  lines:
+  - 382
+  sample_sentence: 苏立文（Michael Sullivan）的《20世纪中国艺术与艺术家》（Art and Artists of Twentieth-Century China）
+  mentions: 1
+  status: candidate
+  figures: []
+- name: 蒂姆·本顿
+  name_en: Tim Benton
+  names_in_text:
+  - 蒂姆·本顿
+  - Tim Benton
+  type_hint: person
+  hint_by:
+  - 中文名+括号英文名
+  segments:
+  - c35.s18.p02
+  lines:
+  - 376
+  sample_sentence: 这里还有许多专著是介绍了中国的现代化进程，特别是其在上海的表现形式。
+  mentions: 1
+  status: candidate
+  figures: []
+- name: 蒋介石
+  name_en: Chiang Kai-shek
+  names_in_text:
+  - 蒋介石
+  - Chiang Kai-shek
+  type_hint: person
+  hint_by:
+  - 中文名+括号英文名
+  segments:
+  - c35.s01.p07
+  lines:
+  - 21
+  sample_sentence: 1925年，孙中山逝世，政党的领导权被移交给曾领导军队发起北伐战争掌控中国南方及中部地区的蒋介石（Chiang Kai-shek），他不仅不再延续孙中山倡导的国
+  mentions: 1
+  status: candidate
+  figures: []
+- name: 蔡元培
+  name_en: Cai Yuanpei
+  names_in_text:
+  - 蔡元培
+  - Cai Yuanpei
+  type_hint: person
+  hint_by:
+  - 中文名+括号英文名+生卒年1868—1940
+  segments:
+  - c35.s04.p02
+  lines:
+  - 75
+  sample_sentence: 蔡元培（Cai Yuanpei, 1868—1940）是现代艺术教育的先锋，他曾在孙中山及袁世凯时期短暂地担任过教育部长，在任职期间，他积极地倡导艺术训练与美育
+  mentions: 1
+  status: candidate
+  figures: []
+- name: 袁世凯时期
+  name_en: ''
+  names_in_text:
+  - 袁世凯时期
+  type_hint: term
+  hint_by:
+  - 词尾「时期」
+  segments:
+  - c35.s04.p02
+  lines:
+  - 75
+  sample_sentence: 蔡元培（Cai Yuanpei, 1868—1940）是现代艺术教育的先锋，他曾在孙中山及袁世凯时期短暂地担任过教育部长，在任职期间，他积极地倡导艺术训练与美育
+  mentions: 1
+  status: candidate
+  figures: []
+- name: 西方工业
+  name_en: ''
+  names_in_text:
+  - 西方工业
+  type_hint: procedure
+  hint_by:
+  - 词尾「工业」
+  segments:
+  - c35.s03.p01
+  lines:
+  - 31
+  sample_sentence: 西方工业给中国带来的最初影响表现在通商口岸，1842年《南京条约》（the Treaty of Nanjing）签订后，这些口岸相继确立，并于
+  mentions: 1
+  status: candidate
+  figures: []
+- name: 解放
+  name_en: ''
+  names_in_text:
+  - 解放
+  type_hint: term
+  hint_by:
+  - 引号内术语
+  segments:
+  - c35.s13.p05
+  lines:
+  - 326
+  sample_sentence: 唐英伟已完全响应了郭沫若有关于艺术当具有宣传性的号召，他为第四期杂志所做的封面表现了一群充满了斗志的男女在写有“解放”的横幅下示威前行。
+  mentions: 1
+  status: candidate
+  figures: []
+- name: 计尤重模仿亚历山大·罗德琴科
+  name_en: Alexander Rodchenko
+  names_in_text:
+  - 计尤重模仿亚历山大·罗德琴科
+  - Alexander Rodchenko
+  type_hint: person
+  hint_by:
+  - 中文名+括号英文名
+  segments:
+  - c35.s10.p12
+  lines:
+  - 276
+  sample_sentence: 1930年左右，钱君匋的设计风格开始转向俄罗斯构成派，其书籍和期刊封面设计尤重模仿亚历山大·罗德琴科（Alexander Rodchenko）、EL·李西茨基（
+  mentions: 1
+  status: candidate
+  figures: []
+- name: 许多工业
+  name_en: ''
+  names_in_text:
+  - 许多工业
+  type_hint: procedure
+  hint_by:
+  - 词尾「工业」
+  segments:
+  - c35.s03.p08
+  lines:
+  - 45
+  sample_sentence: 1933 年，上海有超过 300 家机械工厂正处于运营状态，同时，在中国的一些次级工业中心如无锡、杭州及重庆，机械商店的发展亦如火如荼。
+  mentions: 1
+  status: candidate
+  figures: []
+- name: 许多技术
+  name_en: ''
+  names_in_text:
+  - 许多技术
+  type_hint: procedure
+  hint_by:
+  - 词尾「技术」
+  segments:
+  - c35.s03.p05
+  lines:
+  - 39
+  sample_sentence: 最初，许多小工坊都是为了进行机械维修而成立的，但随后也有一些较好地转型成为工业产品的制造商。
+  mentions: 1
+  status: candidate
+  figures: []
+- name: 设计系负责人洪青
+  name_en: Hong Qing
+  names_in_text:
+  - 设计系负责人洪青
+  - Hong Qing
+  type_hint: person
+  hint_by:
+  - 中文名+括号英文名+生卒年1913—1979
+  segments:
+  - c35.s04.p06
+  lines:
+  - 83
+  sample_sentence: 在上海，画家刘海粟（Liu Haisu, 1896—1994）也像林风眠那样拥有西方艺术的学习背景，他在1912年开办了一家小型艺术学校，到了1921年，这所学
+  mentions: 1
+  status: candidate
+  figures: []
+- name: 谢之光
+  name_en: Xie Zhiguang
+  names_in_text:
+  - 谢之光
+  - Xie Zhiguang
+  type_hint: person
+  hint_by:
+  - 中文名+括号英文名+生卒年1900—1976
+  segments:
+  - c35.s07.p26
+  lines:
+  - 209
+  sample_sentence: 作为克劳公司至为关键的中国画家，谢之光（Xie Zhiguang, 1900—1976）的罗马名 T. K. Zia 广为人知。
+  mentions: 1
+  status: candidate
+  figures: []
+- name: 负责广东省工业
+  name_en: ''
+  names_in_text:
+  - 负责广东省工业
+  type_hint: procedure
+  hint_by:
+  - 词尾「工业」
+  segments:
+  - c35.s04.p06
+  lines:
+  - 83
+  sample_sentence: 在上海，画家刘海粟（Liu Haisu, 1896—1994）也像林风眠那样拥有西方艺术的学习背景，他在1912年开办了一家小型艺术学校，到了1921年，这所学
+  mentions: 1
+  status: candidate
+  figures: []
+- name: 购买国货
+  name_en: ''
+  names_in_text:
+  - 购买国货
+  type_hint: term
+  hint_by:
+  - 引号内术语
+  segments:
+  - c35.s06.p06
+  lines:
+  - 132
+  sample_sentence: 蒋介石的“新生活运动”也敦促人们“购买国货”，并将之上升到公民的义务层面。
+  mentions: 1
+  status: candidate
+  figures: []
+- name: 购买洋货可耻
+  name_en: ''
+  names_in_text:
+  - 购买洋货可耻
+  type_hint: term
+  hint_by:
+  - 引号内术语
+  segments:
+  - c35.s06.p06
+  lines:
+  - 132
+  sample_sentence: 蒋介石的“新生活运动”也敦促人们“购买国货”，并将之上升到公民的义务层面。
+  mentions: 1
+  status: candidate
+  figures: []
+- name: 贸易公司
+  name_en: Xiehe Trading Company
+  names_in_text:
+  - 贸易公司
+  - Xiehe Trading Company
+  type_hint: person
+  hint_by:
+  - 中文名+括号英文名
+  segments:
+  - c35.s07.p04
+  lines:
+  - 144
+  sample_sentence: 一些学者认为，周慕桥应该是第一位月份牌艺术家，因为，自19世纪80年代开始，他为吴友如（Wu Youru）的《飞影阁画报》（Feiyingge huabao）设
+  mentions: 1
+  status: candidate
+  figures: []
+- name: 连体书写体系
+  name_en: ''
+  names_in_text:
+  - 连体书写体系
+  type_hint: term
+  hint_by:
+  - 词尾「体系」
+  segments:
+  - c35.s16.p03
+  lines:
+  - 362
+  sample_sentence: 作为一位多产的作家，拉玛六世国王通过他的小说、戏剧和散文展现出了强烈的民族主义情怀。
+  mentions: 1
+  status: candidate
+  figures: []
+- name: 迦楼罗
+  name_en: Garuda
+  names_in_text:
+  - 迦楼罗
+  - Garuda
+  type_hint: term
+  hint_by:
+  - 中文名+括号英文名
+  segments:
+  - c35.s16.p03
+  lines:
+  - 362
+  sample_sentence: 作为一位多产的作家，拉玛六世国王通过他的小说、戏剧和散文展现出了强烈的民族主义情怀。
+  mentions: 1
+  status: candidate
+  figures: []
+- name: 邀请鲁迅负责文化
+  name_en: ''
+  names_in_text:
+  - 邀请鲁迅负责文化
+  type_hint: procedure
+  hint_by:
+  - 词尾「文化」
+  segments:
+  - c35.s10.p06
+  lines:
+  - 264
+  sample_sentence: 1911年，蔡元培在为孙中山政府执掌教育部时，曾邀请鲁迅负责文化事务（译者注：时任教育部社会教育司第一科科长）。
+  mentions: 1
+  status: candidate
+  figures: []
+- name: 郑曼陀
+  name_en: ''
+  names_in_text:
+  - 郑曼陀
+  type_hint: work
+  hint_by:
+  - 图版图35.06
+  segments: []
+  lines:
+  - 162
+  sample_sentence: 郑曼陀，“天津益昌洋行经理永保水火保险公司”月份牌，高建中收藏。
+  mentions: 1
+  status: candidate
+  figures:
+  - 图35.06
+  - 图35.07
+- name: 郑胜天
+  name_en: Zheng Shengtian
+  names_in_text:
+  - 郑胜天
+  - Zheng Shengtian
+  type_hint: person
+  hint_by:
+  - 中文名+括号英文名
+  segments:
+  - c35.s18.p02
+  lines:
+  - 376
+  sample_sentence: 这里还有许多专著是介绍了中国的现代化进程，特别是其在上海的表现形式。
+  mentions: 1
+  status: candidate
+  figures: []
+- name: 郭继生
+  name_en: Jason Kuo
+  names_in_text:
+  - 郭继生
+  - Jason Kuo
+  type_hint: person
+  hint_by:
+  - 中文名+括号英文名
+  segments:
+  - c35.s18.p04
+  lines:
+  - 380
+  sample_sentence: Andrews）发表于古根海姆博物馆“商业艺术和中国的现代化”（Commercial Art and China's Modernization）展目录上的论文
+  mentions: 1
+  status: candidate
+  figures: []
+- name: 醉上海
+  name_en: ''
+  names_in_text:
+  - 醉上海
+  type_hint: term
+  hint_by:
+  - 引号内术语
+  segments:
+  - c35.s09.p07
+  lines:
+  - 238
+  sample_sentence: 《良友画报》的编辑方式和排版都是向欧洲，尤其是德国的画报杂志学习的，虽然编辑们不如他们的欧洲同行那样善于排布摄影图片，但是，在20世纪30年代他们便已懂得使用现
+  mentions: 1
+  status: candidate
+  figures: []
+- name: 里德
+  name_en: Christopher A. Reed
+  names_in_text:
+  - 里德
+  - Christopher A. Reed
+  type_hint: person
+  hint_by:
+  - 中文名+括号英文名
+  segments:
+  - c35.s18.p04
+  lines:
+  - 380
+  sample_sentence: Andrews）发表于古根海姆博物馆“商业艺术和中国的现代化”（Commercial Art and China's Modernization）展目录上的论文
+  mentions: 1
+  status: candidate
+  figures: []
+- name: 金翅鸟
+  name_en: Garuda bird
+  names_in_text:
+  - 金翅鸟
+  - Garuda bird
+  type_hint: term
+  hint_by:
+  - 中文名+括号英文名
+  segments:
+  - c35.s16.p03
+  lines:
+  - 362
+  sample_sentence: 作为一位多产的作家，拉玛六世国王通过他的小说、戏剧和散文展现出了强烈的民族主义情怀。
+  mentions: 1
+  status: candidate
+  figures: []
+- name: 金雪尘
+  name_en: Jin Xuechen
+  names_in_text:
+  - 金雪尘
+  - Jin Xuechen
+  type_hint: person
+  hint_by:
+  - 中文名+括号英文名+生卒年1904—1997
+  segments:
+  - c35.s07.p14
+  lines:
+  - 171
+  sample_sentence: 超越周慕桥成为上海最重要月份牌画家的非 杭穉英（Hang Zhiying, 1900—1947）莫属。
+  mentions: 1
+  status: candidate
+  figures: []
+- name: 钱君匋
+  name_en: Qian Juntao
+  names_in_text:
+  - 钱君匋
+  - Qian Juntao
+  type_hint: person
+  hint_by:
+  - 中文名+括号英文名+生卒年1907—1998
+  segments:
+  - c35.s10.p10
+  lines:
+  - 272
+  sample_sentence: 与陶元庆和陈之佛不同，钱君匋（Qian Juntao, 1907—1998）的职业始于平面设计师。
+  mentions: 1
+  status: candidate
+  figures: []
+- name: 锡国际博览会
+  name_en: Leipzig International Exhibition
+  names_in_text:
+  - 锡国际博览会
+  - Leipzig International Exhibition
+  type_hint: person
+  hint_by:
+  - 中文名+括号英文名
+  segments:
+  - c35.s15.p05
+  lines:
+  - 350
+  sample_sentence: 由本地艺术家和工匠制作的产品，到了1920年，家具、篮子以及银器和象牙制品成为了这些展览会上最具代表性的国产艺术品。
+  mentions: 1
+  status: candidate
+  figures: []
+- name: 门户开放政策
+  name_en: ''
+  names_in_text:
+  - 门户开放政策
+  type_hint: term
+  hint_by:
+  - 引号内术语
+  segments:
+  - c35.s01.p05
+  lines:
+  - 17
+  sample_sentence: 1921 年至 1922 年间，一群外国势力召开了华盛顿会议，他们签署的条约中否认了日本对胶州的主权，同时也肯定了“门户开放政策”，这为他们在中国的通商口岸提供
+  mentions: 1
+  status: candidate
+  figures: []
+- name: 阿尔伯特·费惟恺
+  name_en: Albert Feuerwerker
+  names_in_text:
+  - 阿尔伯特·费惟恺
+  - Albert Feuerwerker
+  type_hint: person
+  hint_by:
+  - 中文名+括号英文名
+  segments:
+  - c35.s03.p03
+  lines:
+  - 35
+  sample_sentence: 阿尔伯特·费惟恺(Albert Feuerwerker)指出，在共和时期，手工业仍然是占有主导地位的生产方式，直到1933年，它们承担了70%的工业产出。
+  mentions: 1
+  status: candidate
+  figures: []
+- name: 阿瑟·柯南·道尔
+  name_en: Arthur Conan Doyle
+  names_in_text:
+  - 阿瑟·柯南·道尔
+  - Arthur Conan Doyle
+  type_hint: person
+  hint_by:
+  - 中文名+括号英文名
+  segments:
+  - c35.s16.p04
+  lines:
+  - 364
+  sample_sentence: 作为最早引起暹罗人兴趣的一种西方文化类别，大量如亨利·莱特·哈葛德（H. Rider Haggard）和阿瑟·柯南·道尔（Arthur Conan Doyle）
+  mentions: 1
+  status: candidate
+  figures: []
+- name: 阿纳克·纳维加穆
+  name_en: Anake Nawigamune
+  names_in_text:
+  - 阿纳克·纳维加穆
+  - Anake Nawigamune
+  type_hint: person
+  hint_by:
+  - 中文名+括号英文名
+  segments:
+  - c35.s18.p06
+  lines:
+  - 384
+  sample_sentence: '有关泰国的背景资料可见于《剑桥东南亚史卷2，pt.I：从1800到1930s》（The Cambridge History of Southeast Asia '
+  mentions: 1
+  status: candidate
+  figures: []
+- name: 陈之佛
+  name_en: Chen Zhifo
+  names_in_text:
+  - 陈之佛
+  - Chen Zhifo
+  type_hint: person
+  hint_by:
+  - 中文名+括号英文名+生卒年1896—1929
+  segments:
+  - c35.s10.p08
+  lines:
+  - 268
+  sample_sentence: 鲁迅撰写、编辑或翻译的众多书籍封面通常是由他邀请的艺术家设计完成，有时，他也会与他们合作设计这些封面，这些为书刊设计封面的民国艺术家中最具代表性的当属以下两位：
+  mentions: 1
+  status: candidate
+  figures: []
+- name: 陶元庆
+  name_en: Tao Yuanqing
+  names_in_text:
+  - 陶元庆
+  - Tao Yuanqing
+  type_hint: person
+  hint_by:
+  - 中文名+括号英文名+生卒年1893—1929
+  segments:
+  - c35.s10.p08
+  lines:
+  - 268
+  sample_sentence: 鲁迅撰写、编辑或翻译的众多书籍封面通常是由他邀请的艺术家设计完成，有时，他也会与他们合作设计这些封面，这些为书刊设计封面的民国艺术家中最具代表性的当属以下两位：
+  mentions: 1
+  status: candidate
+  figures: []
+- name: 韦拉
+  name_en: Walter F. Vella
+  names_in_text:
+  - 韦拉
+  - Walter F. Vella
+  type_hint: person
+  hint_by:
+  - 中文名+括号英文名
+  segments:
+  - c35.s18.p06
+  lines:
+  - 384
+  sample_sentence: '有关泰国的背景资料可见于《剑桥东南亚史卷2，pt.I：从1800到1930s》（The Cambridge History of Southeast Asia '
+  mentions: 1
+  status: candidate
+  figures: []
+- name: 马来半岛
+  name_en: ''
+  names_in_text:
+  - 马来半岛
+  type_hint: place
+  hint_by:
+  - 地名后缀「岛」
+  segments:
+  - c35.s01.p09
+  lines:
+  - 25
+  sample_sentence: 二战前，除了在1949年永久性改名为“泰国”的暹罗以外，东南亚地区基本都处于殖民统治之下。
+  mentions: 1
+  status: candidate
+  figures: []
+- name: 高奇峰
+  name_en: ''
+  names_in_text:
+  - 高奇峰
+  type_hint: work
+  hint_by:
+  - 图版图35.09
+  segments: []
+  lines:
+  - 231
+  sample_sentence: 高奇峰，《真相画报》封面，1912 年。上海图书馆藏，Zhang Fumei 供图。
+  mentions: 1
+  status: candidate
+  figures:
+  - 图35.09
+- name: 鲁少飞
+  name_en: Lu Shaofei
+  names_in_text:
+  - 鲁少飞
+  - Lu Shaofei
+  type_hint: person
+  hint_by:
+  - 中文名+括号英文名+生卒年1903—1995
+  segments:
+  - c35.s12.p02
+  lines:
+  - 299
+  sample_sentence: 虽然丰子恺可被视作中国漫画的创始人，但在他之前便已有人自1912年始成为《真相画报》的政治漫画家了，不过，对于在1927年创办了上海漫画会的年轻漫画家团体而言，
+  mentions: 1
+  status: candidate
+  figures: []
+- name: 鲁迅
+  name_en: ''
+  names_in_text:
+  - 鲁迅
+  type_hint: term
+  hint_by:
+  - 引号内术语
+  segments:
+  - c35.s13.p05
+  lines:
+  - 326
+  sample_sentence: 唐英伟已完全响应了郭沫若有关于艺术当具有宣传性的号召，他为第四期杂志所做的封面表现了一群充满了斗志的男女在写有“解放”的横幅下示威前行。
+  mentions: 1
+  status: candidate
+  figures: []
+- name: 鸳鸯蝴蝶派
+  name_en: ''
+  names_in_text:
+  - 鸳鸯蝴蝶派
+  type_hint: term
+  hint_by:
+  - 引号内术语
+  segments:
+  - c35.s10.p03
+  lines:
+  - 258
+  sample_sentence: 最广为人知的畅销文学流派当属“鸳鸯蝴蝶派”（Mandarin Duck and Butterfly School），与之形成对比的是态度严肃的“新文化”（New
+  mentions: 1
+  status: candidate
+  figures: []
+- name: 黑体
+  name_en: ''
+  names_in_text:
+  - 黑体
+  type_hint: term
+  hint_by:
+  - 引号内术语
+  segments:
+  - c35.s11.p02
+  lines:
+  - 293
+  sample_sentence: 较之于西方国家，其或是日本而言，汉字的字体数量极为有限，书籍期刊中的印刷字体远不如它们那些配以手绘形象的现代风格封面那般华丽，这些形象样式多变，有一些使用了复杂
+  mentions: 1
+  status: candidate
+  figures: []
+- name: 龙虎
+  name_en: ''
+  names_in_text:
+  - 龙虎
+  type_hint: term
+  hint_by:
+  - 引号内术语
+  segments:
+  - c35.s07.p19
+  lines:
+  - 195
+  sample_sentence: 改名为“人丹”（Human Elixir），以此作为用以抵制日货的民族产品，他还将公司改名为“龙虎”（Dragon and Tiger Company），这一充
+  mentions: 1
+  status: candidate
+  figures: []

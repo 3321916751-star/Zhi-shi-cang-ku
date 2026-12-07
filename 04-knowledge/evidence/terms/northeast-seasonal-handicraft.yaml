@@ -1,0 +1,25 @@
+# 证据表 · northeast-seasonal-handicraft
+# 生成：scripts/build_evidence.py（evidence_id / source_id / source_span / original_quote 不要手改）
+# 手填：field =「<字段组>/<项目>」，claim_scope = 五级之一
+# 空 field 或空 claim_scope 视为未登记，check_evidence.py 报 E。
+schema_version: 1
+kind: evidence-table
+ku_id: terms/northeast-seasonal-handicraft.md
+ku_type: term
+doc_id: ch31-commonwealth
+independence_group: book_ch31-commonwealth
+evidence:
+- evidence_id: evd-northeast-seasonal-handicraft-001
+  field: 创作过程/行会
+  source_id: ch31-commonwealth
+  source_span: L99
+  original_quote: 其他省份同样也创办了手工艺品行会，并开展了相关项目。
+  claim_scope: basic_fact
+  accessed_date: null
+- evidence_id: evd-northeast-seasonal-handicraft-002
+  field: 创作过程/变化
+  source_id: ch31-commonwealth
+  source_span: L99
+  original_quote: 然而在东北部地区，由于气候寒冷、地处偏远，现有的季节性工作阻碍了工业企业的建立，因此这些手工艺活动所带来的经济变化在当地表现得尤为明显。
+  claim_scope: basic_fact
+  accessed_date: null

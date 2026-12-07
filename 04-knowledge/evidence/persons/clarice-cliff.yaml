@@ -1,0 +1,46 @@
+# 证据表 · clarice-cliff
+# 生成：scripts/build_evidence.py（evidence_id / source_id / source_span / original_quote 不要手改）
+# 手填：field =「<字段组>/<项目>」，claim_scope = 五级之一
+# 空 field 或空 claim_scope 视为未登记，check_evidence.py 报 E。
+schema_version: 1
+kind: evidence-table
+ku_id: persons/clarice-cliff.md
+ku_type: person
+doc_id: ch23-britain
+independence_group: book_ch23-britain
+evidence:
+- evidence_id: evd-clarice-cliff-001
+  field: 创作过程/起步
+  source_id: ch23-britain
+  source_span: L160
+  original_quote: 克拉里斯·克利夫则开始在一个旧仓库中进行法国装饰风格的设计彩绘，这家仓库属于纽波特陶器厂，这是她老板A.J.威尔金森（A.J. Wilkinson）的一个子公司。
+  claim_scope: basic_fact
+  accessed_date: null
+- evidence_id: evd-clarice-cliff-002
+  field: 创作过程/生产线
+  source_id: ch23-britain
+  source_span: L160
+  original_quote: 1928年，克利夫开 始她在纽波特的生产线设计，并称这条生产线为“传奇器具”。
+  claim_scope: basic_fact
+  accessed_date: null
+- evidence_id: evd-clarice-cliff-003
+  field: 创作过程/形式
+  source_id: ch23-britain
+  source_span: L160
+  original_quote: 她的趣味在于角度形状和生动色彩，而这是她在巴黎装饰艺术展览会上所第一次见识到的。
+  claim_scope: basic_fact
+  accessed_date: null
+- evidence_id: evd-clarice-cliff-004
+  field: 创作过程/团队
+  source_id: ch23-britain
+  source_span: L160
+  original_quote: 为了更好地做出产品，她召集了一个年轻的艺术家队伍来专为她手绘陶瓷，同时也雇用了一群女性，也就是大家所知道的“传奇女孩”，负责参加英国周边的产品贸易展会以提升陶瓷品质。
+  claim_scope: basic_fact
+  accessed_date: null
+- evidence_id: evd-clarice-cliff-005
+  field: 创作过程/职务
+  source_id: ch23-britain
+  source_span: L160
+  original_quote: 20世纪30年代早期，克利夫（Cliff）成为威尔金森公司的艺术总监，她管理着由许多著名艺术家所设计的陶瓷产品，这些艺术家包括保罗·纳什（Paul Nash）、邓肯·格朗特（Duncan Grant, 1885—1978）和凡奈莎·贝尔（Vanessa Bell, 1879—1961），他们都来自欧米茄工作坊。
+  claim_scope: basic_fact
+  accessed_date: null

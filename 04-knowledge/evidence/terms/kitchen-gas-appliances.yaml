@@ -1,0 +1,39 @@
+# 证据表 · kitchen-gas-appliances
+# 生成：scripts/build_evidence.py（evidence_id / source_id / source_span / original_quote 不要手改）
+# 手填：field =「<字段组>/<项目>」，claim_scope = 五级之一
+# 空 field 或空 claim_scope 视为未登记，check_evidence.py 报 E。
+schema_version: 1
+kind: evidence-table
+ku_id: terms/kitchen-gas-appliances.md
+ku_type: term
+doc_id: ch36-asia-japan
+independence_group: book_ch36-asia-japan
+evidence:
+- evidence_id: evd-kitchen-gas-appliances-001
+  field: 创作过程/西式家具
+  source_id: ch36-asia-japan
+  source_span: L108
+  original_quote: 随着文化改革的进展，西式家具逐渐取代日本的传统习惯，如吃睡坐于地板上。
+  claim_scope: basic_fact
+  accessed_date: null
+- evidence_id: evd-kitchen-gas-appliances-002
+  field: 创作过程/两大改革
+  source_id: ch36-asia-japan
+  source_span: L108
+  original_quote: 厨房设计的两大改革主要是：引进更加高效技术用来进行食品备制，以及用新式燃气电力电器取代传统的小型的烧煤热板电器。
+  claim_scope: basic_fact
+  accessed_date: null
+- evidence_id: evd-kitchen-gas-appliances-003
+  field: 创作过程/燃气
+  source_id: ch36-asia-japan
+  source_span: L110
+  original_quote: 1904年早期，东京燃气公司便开始推广燃气电饭锅以及单烧嘴煤气炉。
+  claim_scope: basic_fact
+  accessed_date: null
+- evidence_id: evd-kitchen-gas-appliances-004
+  field: 创作过程/冰箱
+  source_id: ch36-asia-japan
+  source_span: L110
+  original_quote: 西式的烤箱和冰箱同样在市场上出售，但因其昂贵的价格和空间不足以及顾客对产品的不了解，几乎没有人购买。
+  claim_scope: basic_fact
+  accessed_date: null

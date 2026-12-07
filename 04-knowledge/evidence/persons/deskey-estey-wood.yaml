@@ -1,0 +1,25 @@
+# 证据表 · deskey-estey-wood
+# 生成：scripts/build_evidence.py（evidence_id / source_id / source_span / original_quote 不要手改）
+# 手填：field =「<字段组>/<项目>」，claim_scope = 五级之一
+# 空 field 或空 claim_scope 视为未登记，check_evidence.py 报 E。
+schema_version: 1
+kind: evidence-table
+ku_id: persons/deskey-estey-wood.md
+ku_type: person
+doc_id: ch28-united-states
+independence_group: book_ch28-united-states
+evidence:
+- evidence_id: evd-deskey-estey-wood-001
+  field: 创作过程/美学
+  source_id: ch28-united-states
+  source_span: L198
+  original_quote: 戴斯凯为埃斯（Estey）制造公司设计的木质家具更加新颖，采用了几何的现代主义美学风格。
+  claim_scope: basic_fact
+  accessed_date: null
+- evidence_id: evd-deskey-estey-wood-002
+  field: 创作过程/材料
+  source_id: ch28-united-states
+  source_span: L198
+  original_quote: 对于床架、衣柜、梳妆台、床头桌和其他卧室家具，戴斯凯将轻便而暗白色的冬青木和有树节的胡桃木面板和把手组合在一起，设计了抽象的直线型组合，与传统华丽的卧室家具形成了鲜明对比。
+  claim_scope: basic_fact
+  accessed_date: null

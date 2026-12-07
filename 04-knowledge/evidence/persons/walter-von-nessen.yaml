@@ -1,0 +1,46 @@
+# 证据表 · walter-von-nessen
+# 生成：scripts/build_evidence.py（evidence_id / source_id / source_span / original_quote 不要手改）
+# 手填：field =「<字段组>/<项目>」，claim_scope = 五级之一
+# 空 field 或空 claim_scope 视为未登记，check_evidence.py 报 E。
+schema_version: 1
+kind: evidence-table
+ku_id: persons/walter-von-nessen.md
+ku_type: person
+doc_id: ch28-united-states
+independence_group: book_ch28-united-states
+evidence:
+- evidence_id: evd-walter-von-nessen-001
+  field: 创作过程/工作室
+  source_id: ch28-united-states
+  source_span: L105
+  original_quote: 瓦尔特·冯·内森（Walter Von Nessen, 1889—1943）也是保罗的学生，1925年他来到纽约，两年后成立了设计并制作建筑照明和金属家具的内森工作室。
+  claim_scope: basic_fact
+  accessed_date: null
+- evidence_id: evd-walter-von-nessen-002
+  field: 创作过程/工作室
+  source_id: ch28-united-states
+  source_span: L105
+  original_quote: 在他服务过的客户中，有许多著名建筑师，他们委托他设计照明，并为他们的客户设计其他家居物品。
+  claim_scope: basic_fact
+  accessed_date: null
+- evidence_id: evd-walter-von-nessen-003
+  field: 创作过程/材料
+  source_id: ch28-united-states
+  source_span: L105
+  original_quote: 在20世纪20年代末和30年代初，冯·内森采用了一些新材料，如镀铬、纺铝、电木和玻璃纤维，作为现代灯具设计师他鲜有对手。
+  claim_scope: basic_fact
+  accessed_date: null
+- evidence_id: evd-walter-von-nessen-004
+  field: 创作过程/铜灯
+  source_id: ch28-united-states
+  source_span: L105
+  original_quote: 他最著名的设计之一是20世纪30年代早期设计的一款带摆臂的铜灯，尽管它没有被大批量制造，但在产业界建立了现代灯具的新标准。
+  claim_scope: basic_fact
+  accessed_date: null
+- evidence_id: evd-walter-von-nessen-005
+  field: 创作过程/铜灯
+  source_id: ch28-united-states
+  source_span: L105
+  original_quote: 冯·内森与来到美国之前在瑞典担任设计师时遇到的妻子格瑞塔（Greta, 1900—1978）建立了密切的合作关系。
+  claim_scope: basic_fact
+  accessed_date: null

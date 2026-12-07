@@ -1,0 +1,32 @@
+# 证据表 · pavillon-esprit-nouveau
+# 生成：scripts/build_evidence.py（evidence_id / source_id / source_span / original_quote 不要手改）
+# 手填：field =「<字段组>/<项目>」，claim_scope = 五级之一
+# 空 field 或空 claim_scope 视为未登记，check_evidence.py 报 E。
+schema_version: 1
+kind: evidence-table
+ku_id: works/pavillon-esprit-nouveau.md
+ku_type: work
+doc_id: ch22-france
+independence_group: book_ch22-france
+evidence:
+- evidence_id: evd-pavillon-esprit-nouveau-001
+  field: 基本信息/性质
+  source_id: ch22-france
+  source_span: L90
+  original_quote: 这座住宅叫作“新精神馆”，组织者将它安排在展位的边缘区域。
+  claim_scope: basic_fact
+  accessed_date: null
+- evidence_id: evd-pavillon-esprit-nouveau-002
+  field: 基本信息/资助者
+  source_id: ch22-france
+  source_span: L90
+  original_quote: 这座别墅得到了夏布里埃·伏瓦辛的资助，他曾是一位前卫飞机设计师和制造商，战后转做汽车设计。
+  claim_scope: basic_fact
+  accessed_date: null
+- evidence_id: evd-pavillon-esprit-nouveau-003
+  field: 评价与研究/影响
+  source_id: ch22-france
+  source_span: L101
+  original_quote: “新精神馆”使勒·柯布西耶首次得到了公众的认知，并帮他赢得了后面几年的几项重要的委托项目，包括波尔多市附近的佩萨克工人住宅、嘉尔西的斯坦别墅和巴黎外的萨伏耶别墅。
+  claim_scope: basic_fact
+  accessed_date: null

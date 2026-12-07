@@ -1,0 +1,32 @@
+# 证据表 · van-doesburg-interiors
+# 生成：scripts/build_evidence.py（evidence_id / source_id / source_span / original_quote 不要手改）
+# 手填：field =「<字段组>/<项目>」，claim_scope = 五级之一
+# 空 field 或空 claim_scope 视为未登记，check_evidence.py 报 E。
+schema_version: 1
+kind: evidence-table
+ku_id: persons/van-doesburg-interiors.md
+ku_type: person
+doc_id: ch24-western-southern-europe
+independence_group: book_ch24-western-southern-europe
+evidence:
+- evidence_id: evd-van-doesburg-interiors-001
+  field: 基本信息/身份
+  source_id: ch24-western-southern-europe
+  source_span: L89
+  original_quote: 杜斯伯格是位多才多艺的艺术家、诗人、散文家、室内设计师和建筑师。
+  claim_scope: basic_fact
+  accessed_date: null
+- evidence_id: evd-van-doesburg-interiors-002
+  field: 创作过程/主张
+  source_id: ch24-western-southern-europe
+  source_span: L93
+  original_quote: 凡·杜斯伯格并不认为绘画和雕塑属于独立的美学领域，相反，他把它们看作生活的一部分，并希望将艺术融入建筑和室内设计。
+  claim_scope: basic_fact
+  accessed_date: null
+- evidence_id: evd-van-doesburg-interiors-003
+  field: 创作过程/实例
+  source_id: ch24-western-southern-europe
+  source_span: L95
+  original_quote: 暖房设 计中，采用了黑、绿、橙三色的方形图案布置四面墙和天花板。
+  claim_scope: basic_fact
+  accessed_date: null

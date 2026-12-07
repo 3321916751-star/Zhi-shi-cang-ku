@@ -1,0 +1,46 @@
+# 证据表 · aztec-sun-stone
+# 生成：scripts/build_evidence.py（evidence_id / source_id / source_span / original_quote 不要手改）
+# 手填：field =「<字段组>/<项目>」，claim_scope = 五级之一
+# 空 field 或空 claim_scope 视为未登记，check_evidence.py 报 E。
+schema_version: 1
+kind: evidence-table
+ku_id: works/aztec-sun-stone.md
+ku_type: work
+doc_id: ch07-cultural-encounters
+independence_group: book_ch07-cultural-encounters
+evidence:
+- evidence_id: evd-aztec-sun-stone-001
+  field: 基本信息/材质
+  source_id: ch07-cultural-encounters
+  source_span: L64
+  original_quote: 阿兹特克人有一套精密的历法，并将其刻到一块巨大的圆形玄武岩石料上，即现今为人所知的太阳石（the Sun Stone）。
+  claim_scope: basic_fact
+  accessed_date: null
+- evidence_id: evd-aztec-sun-stone-002
+  field: 基本信息/年代
+  source_id: ch07-cultural-encounters
+  source_span: L64
+  original_quote: 太阳石刻成于1479年，并在特诺奇提特兰向公众展示。
+  claim_scope: basic_fact
+  accessed_date: null
+- evidence_id: evd-aztec-sun-stone-003
+  field: 基本信息/尺度
+  source_id: ch07-cultural-encounters
+  source_span: L64
+  original_quote: 太阳石直径12英尺（3.657,6米），重约24吨。
+  claim_scope: basic_fact
+  accessed_date: null
+- evidence_id: evd-aztec-sun-stone-004
+  field: 评价与研究/用途
+  source_id: ch07-cultural-encounters
+  source_span: L64
+  original_quote: 考古学家目前仍没确定它的具体用途，但最有可能的是用于宗教活动。
+  claim_scope: interpretive_claim
+  accessed_date: null
+- evidence_id: evd-aztec-sun-stone-005
+  field: 创作过程/图案
+  source_id: ch07-cultural-encounters
+  source_span: L64
+  original_quote: 太阳石正中心刻着阿兹特克人的太阳神托纳蒂乌（Tonatiuh）的脸，周围刻着一些代表月份和日期的符号，因此设计中加入了日历功能，而太阳神周围的四个矩形则可能代表着阿兹特克神话年表中的四个纪元。
+  claim_scope: basic_fact
+  accessed_date: null

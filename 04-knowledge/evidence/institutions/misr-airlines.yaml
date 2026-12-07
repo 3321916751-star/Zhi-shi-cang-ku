@@ -1,0 +1,53 @@
+# 证据表 · misr-airlines
+# 生成：scripts/build_evidence.py（evidence_id / source_id / source_span / original_quote 不要手改）
+# 手填：field =「<字段组>/<项目>」，claim_scope = 五级之一
+# 空 field 或空 claim_scope 视为未登记，check_evidence.py 报 E。
+schema_version: 1
+kind: evidence-table
+ku_id: institutions/misr-airlines.md
+ku_type: institution
+doc_id: ch32-middle-east
+independence_group: book_ch32-middle-east
+evidence:
+- evidence_id: evd-misr-airlines-001
+  field: 创作过程/成立
+  source_id: ch32-middle-east
+  source_span: L213
+  original_quote: 埃及银行旗下重要的公司之一，是成立于1932年的国家航空公司，初期命名为Misr Airwork，之后更名为Misr Airlines，最终定名为Misr Egyptian Airlines，即后来的埃及航空公司（Egypt Air）。
+  claim_scope: basic_fact
+  accessed_date: null
+- evidence_id: evd-misr-airlines-002
+  field: 创作过程/民族
+  source_id: ch32-middle-east
+  source_span: L213
+  original_quote: 航空公司的建立是20世纪30年代的埃及民族主义精神的一种体现。
+  claim_scope: basic_fact
+  accessed_date: null
+- evidence_id: evd-misr-airlines-003
+  field: 创作过程/进口
+  source_id: ch32-middle-east
+  source_span: L213
+  original_quote: 埃及银行试图参与到新的航空世界中，但又因无法自己生产飞机而不得不从海外进口，主要来自英国。
+  claim_scope: basic_fact
+  accessed_date: null
+- evidence_id: evd-misr-airlines-004
+  field: 创作过程/航线
+  source_id: ch32-middle-east
+  source_span: L213
+  original_quote: 最初主要是埃及国内航线以及少数的国际航线，但到20世纪30年代末期时，埃及航空公司（Misr Airlines）的国际航线可以到达许多国家，并且成为叙利亚、伊拉克、巴勒斯坦和塞浦路斯等中东及地中海国家的中转站。
+  claim_scope: basic_fact
+  accessed_date: null
+- evidence_id: evd-misr-airlines-005
+  field: 创作过程/标志
+  source_id: ch32-middle-east
+  source_span: L213
+  original_quote: 航空公司的标志是由阿拉伯字母构成的封闭的椭圆形以及两侧的一对翅膀构成。
+  claim_scope: basic_fact
+  accessed_date: null
+- evidence_id: evd-misr-airlines-006
+  field: 创作过程/图像
+  source_id: ch32-middle-east
+  source_span: L213
+  original_quote: 公司时刻表、说明图册、行李标签和海报上的图像，都出现了该公司的飞机飞跃金字塔、棕榈树以及古代遗迹的画面，这些是为人们所熟知的东方图标，不只埃及的旅游业广告，其他的广告与海报上也有，旨在吸引来自欧洲以及北美洲的游客（图32.10）。
+  claim_scope: basic_fact
+  accessed_date: null

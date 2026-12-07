@@ -1,0 +1,18 @@
+# 证据表 · cacau-cover
+# 生成：scripts/build_evidence.py（evidence_id / source_id / source_span / original_quote 不要手改）
+# 手填：field =「<字段组>/<项目>」，claim_scope = 五级之一
+# 空 field 或空 claim_scope 视为未登记，check_evidence.py 报 E。
+schema_version: 1
+kind: evidence-table
+ku_id: works/cacau-cover.md
+ku_type: work
+doc_id: ch29-latin-america-caribbean
+independence_group: book_ch29-latin-america-caribbean
+evidence:
+- evidence_id: evd-cacau-cover-001
+  field: 创作过程/结合
+  source_id: ch29-latin-america-caribbean
+  source_span: L567
+  original_quote: 圣·罗沙为阿马多的小说《可可》（Cacáu）创作了一个封面，将极富表现力的粗体标题与栩栩如生的插画结合起来，并将作者的名字排在下方（彩图54）。
+  claim_scope: basic_fact
+  accessed_date: null

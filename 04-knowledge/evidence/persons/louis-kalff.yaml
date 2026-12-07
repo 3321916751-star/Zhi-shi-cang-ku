@@ -1,0 +1,32 @@
+# 证据表 · louis-kalff
+# 生成：scripts/build_evidence.py（evidence_id / source_id / source_span / original_quote 不要手改）
+# 手填：field =「<字段组>/<项目>」，claim_scope = 五级之一
+# 空 field 或空 claim_scope 视为未登记，check_evidence.py 报 E。
+schema_version: 1
+kind: evidence-table
+ku_id: persons/louis-kalff.md
+ku_type: person
+doc_id: ch24-western-southern-europe
+independence_group: book_ch24-western-southern-europe
+evidence:
+- evidence_id: evd-louis-kalff-001
+  field: 基本信息/身份
+  source_id: ch24-western-southern-europe
+  source_span: L172
+  original_quote: 建筑师路易斯·卡尔夫（Louis Kalff, 1897—1976）曾在代尔夫特科技大学受训，并于1925年加入飞利浦公司，负责管理公司的广告、产品和建筑的艺术方面。
+  claim_scope: basic_fact
+  accessed_date: null
+- evidence_id: evd-louis-kalff-002
+  field: 创作过程/作品
+  source_id: ch24-western-southern-europe
+  source_span: L172
+  original_quote: 他创作了最初的灯具和无线阀门的包装，他为无线阀门设计的星星波浪状外包装，后演变为公司的标志。
+  claim_scope: basic_fact
+  accessed_date: null
+- evidence_id: evd-louis-kalff-003
+  field: 创作过程/部门
+  source_id: ch24-western-southern-europe
+  source_span: L174
+  original_quote: 卡尔夫在这个中心扮演着重要角色，并领导了艺术宣传部门，该部门负责海报、展牌、广告、宣传册以及展览方面的合作，例如1935年的布鲁塞尔世博会（Brussels World's Fair）和1937年的巴黎博览会（Paris Exposition）都有飞利浦公司的华丽展馆。
+  claim_scope: basic_fact
+  accessed_date: null

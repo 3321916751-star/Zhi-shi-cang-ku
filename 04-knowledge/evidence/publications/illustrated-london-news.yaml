@@ -1,0 +1,46 @@
+# 证据表 · illustrated-london-news
+# 生成：scripts/build_evidence.py（evidence_id / source_id / source_span / original_quote 不要手改）
+# 手填：field =「<字段组>/<项目>」，claim_scope = 五级之一
+# 空 field 或空 claim_scope 视为未登记，check_evidence.py 报 E。
+schema_version: 1
+kind: evidence-table
+ku_id: publications/illustrated-london-news.md
+ku_type: publication
+doc_id: ch09-exhibitions-britain
+independence_group: book_ch09-exhibitions-britain
+evidence:
+- evidence_id: evd-illustrated-london-news-001
+  field: 基本信息/创刊年
+  source_id: ch09-exhibitions-britain
+  source_span: L191
+  original_quote: 《伦敦新闻画报》（The Illustrated London News）采用了一种更为激进的大规模发行方法，自1842年开始实现每周发行（图9.07）。
+  claim_scope: basic_fact
+  accessed_date: null
+- evidence_id: evd-illustrated-london-news-002
+  field: 基本信息/地位
+  source_id: ch09-exhibitions-britain
+  source_span: L191
+  original_quote: 虽然伦敦的第一份周刊出版物是发行于1832年至1846年的《便士杂志》（Penny Magazine），《伦敦新闻画报》却无疑是这座城市的第一份带插图周刊，并且还成为大西洋两岸和其他地区逐渐兴起的图片新闻业的标杆。
+  claim_scope: source_claim
+  accessed_date: null
+- evidence_id: evd-illustrated-london-news-003
+  field: 创作过程/技术
+  source_id: ch09-exhibitions-britain
+  source_span: L191
+  original_quote: 这是人们第一次深入运用木刻印版和木刻活字技术来印制多幅图片和文字信息。
+  claim_scope: basic_fact
+  accessed_date: null
+- evidence_id: evd-illustrated-london-news-004
+  field: 创作过程/内容演变
+  source_id: ch09-exhibitions-britain
+  source_span: L191
+  original_quote: 发行初期，《画报》的主要内容是英国社会生活，但是最终演变成出版社把艺术家们送往世界各地采集的当地新闻。
+  claim_scope: basic_fact
+  accessed_date: null
+- evidence_id: evd-illustrated-london-news-005
+  field: 评价与研究/意义
+  source_id: ch09-exhibitions-britain
+  source_span: L191
+  original_quote: 如此一来，《伦敦新闻画报》就成了研究19世纪伦敦人审视自己、观察世界的一份重要视觉档案。
+  claim_scope: interpretive_claim
+  accessed_date: null

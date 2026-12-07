@@ -1,0 +1,39 @@
+# 证据表 · tripoli-fair-roman-pavilion
+# 生成：scripts/build_evidence.py（evidence_id / source_id / source_span / original_quote 不要手改）
+# 手填：field =「<字段组>/<项目>」，claim_scope = 五级之一
+# 空 field 或空 claim_scope 视为未登记，check_evidence.py 报 E。
+schema_version: 1
+kind: evidence-table
+ku_id: events/tripoli-fair-roman-pavilion.md
+ku_type: event
+doc_id: ch33-africa
+independence_group: book_ch33-africa
+evidence:
+- evidence_id: evd-tripoli-fair-roman-pavilion-001
+  field: 创作过程/布局
+  source_id: ch33-africa
+  source_span: L210
+  original_quote: 第1届展会的布局遵循米兰年度展会的先例。
+  claim_scope: basic_fact
+  accessed_date: null
+- evidence_id: evd-tripoli-fair-roman-pavilion-002
+  field: 创作过程/罗马馆
+  source_id: ch33-africa
+  source_span: L210
+  original_quote: 意大利产品的展示按行业和地区组织，其中最杰出的展馆展现了罗马城市（图33.02），由建筑师菲利斯·诺里（Felice Nori，生卒不详）设计，是整个展览的象征性入口。
+  claim_scope: basic_fact
+  accessed_date: null
+- evidence_id: evd-tripoli-fair-roman-pavilion-003
+  field: 创作过程/雕像
+  source_id: ch33-africa
+  source_span: L210
+  original_quote: 位于入口处两侧的巨大斜倚雕像代表了罗马或者罗马人的人世 界。
+  claim_scope: basic_fact
+  accessed_date: null
+- evidence_id: evd-tripoli-fair-roman-pavilion-004
+  field: 创作过程/宣传
+  source_id: ch33-africa
+  source_span: L210
+  original_quote: 回归昔日罗马的荣光是墨索里尼法西斯主义宣传的中心，并延伸至殖民地，特别强调罗马早期对北非的占领（图33.03）。
+  claim_scope: basic_fact
+  accessed_date: null

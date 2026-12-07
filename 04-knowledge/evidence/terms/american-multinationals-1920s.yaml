@@ -1,0 +1,46 @@
+# 证据表 · american-multinationals-1920s
+# 生成：scripts/build_evidence.py（evidence_id / source_id / source_span / original_quote 不要手改）
+# 手填：field =「<字段组>/<项目>」，claim_scope = 五级之一
+# 空 field 或空 claim_scope 视为未登记，check_evidence.py 报 E。
+schema_version: 1
+kind: evidence-table
+ku_id: terms/american-multinationals-1920s.md
+ku_type: term
+doc_id: ch28-united-states
+independence_group: book_ch28-united-states
+evidence:
+- evidence_id: evd-american-multinationals-1920s-001
+  field: 创作过程/零售
+  source_id: ch28-united-states
+  source_span: L20
+  original_quote: 大型美国零售商，如伍尔沃斯、蒙哥马利·沃德和A&P在国外开设商店，将包括邮寄订购目录、诱人的包装、退款保障以及高压的销售策略等美国零售技术带到新环境中去。
+  claim_scope: basic_fact
+  accessed_date: null
+- evidence_id: evd-american-multinationals-1920s-002
+  field: 创作过程/制造
+  source_id: ch28-united-states
+  source_span: L22
+  original_quote: 例如，到1930年，通用电气控制或影响了全球大多数主要的电器公司。
+  claim_scope: basic_fact
+  accessed_date: null
+- evidence_id: evd-american-multinationals-1920s-003
+  field: 创作过程/制造
+  source_id: ch28-united-states
+  source_span: L22
+  original_quote: 美国汽车制造商通过在欧洲、拉丁美洲，以及日本、土耳其、澳大利亚和苏联等其他一些更远的国家开设组装厂，逐渐控制全球市场。
+  claim_scope: basic_fact
+  accessed_date: null
+- evidence_id: evd-american-multinationals-1920s-004
+  field: 创作过程/资源
+  source_id: ch28-united-states
+  source_span: L24
+  original_quote: 这些实业家成功地获得了政府的帮助，在中东和拉丁美洲获取石油，从利比里亚提取橡胶，从古巴购买破产的糖厂，在中美洲购买香蕉种植园。
+  claim_scope: basic_fact
+  accessed_date: null
+- evidence_id: evd-american-multinationals-1920s-005
+  field: 创作过程/资源
+  source_id: ch28-united-states
+  source_span: L26
+  original_quote: 第二，通用电气、福特和标准石油这样的大公司的管理效率使之实现起来非常便利。
+  claim_scope: basic_fact
+  accessed_date: null

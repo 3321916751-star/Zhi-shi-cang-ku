@@ -1,0 +1,53 @@
+# 证据表 · franklin-pennsylvania-gazette
+# 生成：scripts/build_evidence.py（evidence_id / source_id / source_span / original_quote 不要手改）
+# 手填：field =「<字段组>/<项目>」，claim_scope = 五级之一
+# 空 field 或空 claim_scope 视为未登记，check_evidence.py 报 E。
+schema_version: 1
+kind: evidence-table
+ku_id: persons/franklin-pennsylvania-gazette.md
+ku_type: person
+doc_id: ch07-cultural-encounters
+independence_group: book_ch07-cultural-encounters
+evidence:
+- evidence_id: evd-franklin-pennsylvania-gazette-001
+  field: 创作过程/印刷厂
+  source_id: ch07-cultural-encounters
+  source_span: L371
+  original_quote: 本杰明·富兰克林（Benjamin Franklin, 1706—1790年）除了发明家、科学家、外交家的身份之外，还是一位印刷商，他在1729年的费城成立了一家印刷厂。
+  claim_scope: basic_fact
+  accessed_date: null
+- evidence_id: evd-franklin-pennsylvania-gazette-002
+  field: 评价与研究/影响
+  source_id: ch07-cultural-encounters
+  source_span: L371
+  original_quote: 尽管他对约翰·巴斯克维尔（John Baskerville）使用的英国字体赞赏有加，但他绝大多数的印刷品还是选择了卡斯隆体，从而巩固了这种字体在美国印刷业中的主导地位。
+  claim_scope: source_claim
+  accessed_date: null
+- evidence_id: evd-franklin-pennsylvania-gazette-003
+  field: 创作过程/报纸
+  source_id: ch07-cultural-encounters
+  source_span: L371
+  original_quote: 就在富兰克林成立印刷厂的同年，他收购了一家费城报纸，将其改名为《宾夕法尼亚公报》（Pennsylvania Gazette）。
+  claim_scope: basic_fact
+  accessed_date: null
+- evidence_id: evd-franklin-pennsylvania-gazette-004
+  field: 创作过程/报纸
+  source_id: ch07-cultural-encounters
+  source_span: L371
+  original_quote: 富兰克林为报纸的版式设计带来了重要革新：加大字号，更加注重油墨质量的改进，采用新行距，留出更多空间。
+  claim_scope: basic_fact
+  accessed_date: null
+- evidence_id: evd-franklin-pennsylvania-gazette-005
+  field: 评价与研究/地位
+  source_id: ch07-cultural-encounters
+  source_span: L371
+  original_quote: 这可能是美国的首份政治漫画，这张木刻图像中被切成碎块的蛇象征着各殖民地，作者意在告诫读者：殖民地的团结是反抗英国的关键（图7.13）。
+  claim_scope: interpretive_claim
+  accessed_date: null
+- evidence_id: evd-franklin-pennsylvania-gazette-006
+  field: 创作过程/广告
+  source_id: ch07-cultural-encounters
+  source_span: L373
+  original_quote: 此外，他比英国和美国同行都更欢迎图片式广告，他把报纸上的小块空间整合成更适合广告商的半幅或全幅版面，比如本杰明·杰克逊（Benjamin Jackson）的芥末粉标志——制造商的盾形纹章围上一圈系列产品样式。
+  claim_scope: basic_fact
+  accessed_date: null

@@ -1,0 +1,32 @@
+# 证据表 · georges-lemmen
+# 生成：scripts/build_evidence.py（evidence_id / source_id / source_span / original_quote 不要手改）
+# 手填：field =「<字段组>/<项目>」，claim_scope = 五级之一
+# 空 field 或空 claim_scope 视为未登记，check_evidence.py 报 E。
+schema_version: 1
+kind: evidence-table
+ku_id: persons/georges-lemmen.md
+ku_type: person
+doc_id: ch12-art-nouveau
+independence_group: book_ch12-art-nouveau
+evidence:
+- evidence_id: evd-georges-lemmen-001
+  field: 题名/中文名
+  source_id: ch12-art-nouveau
+  source_span: L102
+  original_quote: 1865—1916年）以印象主义风格绘画，但他的平面作品，包括字母和字体设计，则更加具有表现力。
+  claim_scope: basic_fact
+  accessed_date: null
+- evidence_id: evd-georges-lemmen-002
+  field: 创作过程/封面
+  source_id: ch12-art-nouveau
+  source_span: L102
+  original_quote: 在他为1891年的“二十人集团”展览设计的目录封面上的波浪线，是以在抽象形式描绘海面上的波光粼粼，还有太阳和从它后面所升起的波浪形光束。
+  claim_scope: basic_fact
+  accessed_date: null
+- evidence_id: evd-georges-lemmen-003
+  field: 创作过程/融合
+  source_id: ch12-art-nouveau
+  source_span: L102
+  original_quote: 在太阳黑色球形里面的字体使太阳成为“二十人集团”的象征，这很尴尬，但莱曼将形式元素和字体融为一体意味着与在字体和插图之间所存在的习惯性划分传统的决裂。
+  claim_scope: source_claim
+  accessed_date: null

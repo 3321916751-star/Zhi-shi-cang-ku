@@ -1,0 +1,32 @@
+# 证据表 · dudley-phelps-six-types
+# 生成：scripts/build_evidence.py（evidence_id / source_id / source_span / original_quote 不要手改）
+# 手填：field =「<字段组>/<项目>」，claim_scope = 五级之一
+# 空 field 或空 claim_scope 视为未登记，check_evidence.py 报 E。
+schema_version: 1
+kind: evidence-table
+ku_id: persons/dudley-phelps-six-types.md
+ku_type: person
+doc_id: ch29-latin-america-caribbean
+independence_group: book_ch29-latin-america-caribbean
+evidence:
+- evidence_id: evd-dudley-phelps-six-types-001
+  field: 创作过程/六类型
+  source_id: ch29-latin-america-caribbean
+  source_span: L22
+  original_quote: 1936年，商业历史学家达德利·费尔普斯（Dudley Phelps）曾提及美国公司在拉丁美洲所运用的美国产品制造和营销的六种类型，涉及从本土工厂的全部生产流程到为进口产品所进行的包装设计等各个方面。
+  claim_scope: basic_fact
+  accessed_date: null
+- evidence_id: evd-dudley-phelps-six-types-002
+  field: 创作过程/组装
+  source_id: ch29-latin-america-caribbean
+  source_span: L22
+  original_quote: 其中，费尔普斯把本土组装，但零件依据美国标准设计的产品也算作一类。
+  claim_scope: basic_fact
+  accessed_date: null
+- evidence_id: evd-dudley-phelps-six-types-003
+  field: 创作过程/例证
+  source_id: ch29-latin-america-caribbean
+  source_span: L24
+  original_quote: 他引用了奥的斯（Otis）电梯的例子，它主要在阿根廷制造和组装，但核心设备是进口的，只有其他零部件在本地制造。
+  claim_scope: basic_fact
+  accessed_date: null

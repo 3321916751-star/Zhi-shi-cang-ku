@@ -1,0 +1,32 @@
+# 证据表 · annada-prasad-bagchi
+# 生成：scripts/build_evidence.py（evidence_id / source_id / source_span / original_quote 不要手改）
+# 手填：field =「<字段组>/<项目>」，claim_scope = 五级之一
+# 空 field 或空 claim_scope 视为未登记，check_evidence.py 报 E。
+schema_version: 1
+kind: evidence-table
+ku_id: persons/annada-prasad-bagchi.md
+ku_type: person
+doc_id: ch16-asia-africa-preindustrial
+independence_group: book_ch16-asia-africa-preindustrial
+evidence:
+- evidence_id: evd-annada-prasad-bagchi-001
+  field: 题名/中文名
+  source_id: ch16-asia-africa-preindustrial
+  source_span: L144
+  original_quote: 艺术家安纳达·普拉萨·巴各吉（Annada Prasad Bagchi, 1849—1905年）是加尔各答艺术学院的毕业生，现为学校教授。
+  claim_scope: basic_fact
+  accessed_date: null
+- evidence_id: evd-annada-prasad-bagchi-002
+  field: 创作过程/主题
+  source_id: ch16-asia-africa-preindustrial
+  source_span: L162
+  original_quote: 专注于廉价的广泛受欢迎的神话主题绘画作品，工作室的主题表达的是印度教的神和女神。
+  claim_scope: basic_fact
+  accessed_date: null
+- evidence_id: evd-annada-prasad-bagchi-003
+  field: 创作过程/媒介
+  source_id: ch16-asia-africa-preindustrial
+  source_span: L162
+  original_quote: 平版印刷因其画面色彩丰富，已替代了木版和金属雕刻，成为流行图像主要的印刷媒介。
+  claim_scope: basic_fact
+  accessed_date: null

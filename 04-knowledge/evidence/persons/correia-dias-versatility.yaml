@@ -1,0 +1,25 @@
+# 证据表 · correia-dias-versatility
+# 生成：scripts/build_evidence.py（evidence_id / source_id / source_span / original_quote 不要手改）
+# 手填：field =「<字段组>/<项目>」，claim_scope = 五级之一
+# 空 field 或空 claim_scope 视为未登记，check_evidence.py 报 E。
+schema_version: 1
+kind: evidence-table
+ku_id: persons/correia-dias-versatility.md
+ku_type: person
+doc_id: ch29-latin-america-caribbean
+independence_group: book_ch29-latin-america-caribbean
+evidence:
+- evidence_id: evd-correia-dias-versatility-001
+  field: 创作过程/延续
+  source_id: ch29-latin-america-caribbean
+  source_span: L557
+  original_quote: 科里亚·迪亚士为该书进行的封面和插画设计与其随后为其他书籍和杂志设计的风格相似。
+  claim_scope: basic_fact
+  accessed_date: null
+- evidence_id: evd-correia-dias-versatility-002
+  field: 创作过程/灵活
+  source_id: ch29-latin-america-caribbean
+  source_span: L557
+  original_quote: 他十分灵活，正如很多典型的巴西艺术家和插画家那样，能在纯艺术、书籍出版以及杂志设计的世界中切换自如，游刃有余。
+  claim_scope: basic_fact
+  accessed_date: null

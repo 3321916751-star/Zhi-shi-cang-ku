@@ -1,0 +1,18 @@
+# 证据表 · alfred-barr-moma
+# 生成：scripts/build_evidence.py（evidence_id / source_id / source_span / original_quote 不要手改）
+# 手填：field =「<字段组>/<项目>」，claim_scope = 五级之一
+# 空 field 或空 claim_scope 视为未登记，check_evidence.py 报 E。
+schema_version: 1
+kind: evidence-table
+ku_id: persons/alfred-barr-moma.md
+ku_type: person
+doc_id: ch28-united-states
+independence_group: book_ch28-united-states
+evidence:
+- evidence_id: evd-alfred-barr-moma-001
+  field: 创作过程/扩展
+  source_id: ch28-united-states
+  source_span: L153
+  original_quote: 现代艺术博物馆创建于1929年，用来展示现代艺术和雕塑，但它的经理小阿尔弗雷德·H.巴瑞（Alfred H. Barr Jr.）是一位前艺术史教授，很快将博物馆的展示功能扩展到建筑和设计。
+  claim_scope: basic_fact
+  accessed_date: null

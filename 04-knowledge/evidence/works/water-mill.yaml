@@ -1,0 +1,32 @@
+# 证据表 · water-mill
+# 生成：scripts/build_evidence.py（evidence_id / source_id / source_span / original_quote 不要手改）
+# 手填：field =「<字段组>/<项目>」，claim_scope = 五级之一
+# 空 field 或空 claim_scope 视为未登记，check_evidence.py 报 E。
+schema_version: 1
+kind: evidence-table
+ku_id: works/water-mill.md
+ku_type: work
+doc_id: ch03-classical-byzantine
+independence_group: book_ch03-classical-byzantine
+evidence:
+- evidence_id: evd-water-mill-001
+  field: 评价与研究/与希腊对比
+  source_id: ch03-classical-byzantine
+  source_span: L93
+  original_quote: 相比希腊人，罗马人更有意识地开发利用水力。
+  claim_scope: source_claim
+  accessed_date: null
+- evidence_id: evd-water-mill-002
+  field: 基本信息/应用年代
+  source_id: ch03-classical-byzantine
+  source_span: L93
+  original_quote: 正如亚当·卢卡斯（Adam Lucas）提到的，2世纪前半叶，直轮水磨开始在罗马帝国被广泛应用；在工业方面，它还被用于在锯木厂和切割大理石及锻造厂制铁。
+  claim_scope: basic_fact
+  accessed_date: null
+- evidence_id: evd-water-mill-003
+  field: 版本与存世/文献最早提及
+  source_id: ch03-classical-byzantine
+  source_span: L172
+  original_quote: 他随后又将目光转向了其他领域的物品上，如首次出现在他所著的《气体力学》（Pneumatics）一书中的水磨
+  claim_scope: basic_fact
+  accessed_date: null

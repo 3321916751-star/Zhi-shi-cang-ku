@@ -1,0 +1,39 @@
+# 证据表 · caras-y-caretas-visual-production
+# 生成：scripts/build_evidence.py（evidence_id / source_id / source_span / original_quote 不要手改）
+# 手填：field =「<字段组>/<项目>」，claim_scope = 五级之一
+# 空 field 或空 claim_scope 视为未登记，check_evidence.py 报 E。
+schema_version: 1
+kind: evidence-table
+ku_id: procedures/caras-y-caretas-visual-production.md
+ku_type: procedure
+doc_id: ch30-latin-america-south
+independence_group: book_ch30-latin-america-south
+evidence:
+- evidence_id: evd-caras-y-caretas-visual-production-001
+  field: 创作过程/总监
+  source_id: ch30-latin-america-south
+  source_span: L250
+  original_quote: 《面孔与面具》和其他插图杂志的艺术总监选择艺术家来为封面、文章和故事绘制插图，并督导版面排版和字体设计。
+  claim_scope: basic_fact
+  accessed_date: null
+- evidence_id: evd-caras-y-caretas-visual-production-002
+  field: 创作过程/艺术家
+  source_id: ch30-latin-america-south
+  source_span: L250
+  original_quote: 爱德华多·阿尔瓦雷斯（Eduardo Alvarez, 1892—1967）是其中的艺术家之一，他是一名画家、漫画家和插画家，也为杂志做过修图师、排版艺术家和文字设计师。
+  claim_scope: basic_fact
+  accessed_date: null
+- evidence_id: evd-caras-y-caretas-visual-production-003
+  field: 创作过程/漫画
+  source_id: ch30-latin-america-south
+  source_span: L250
+  original_quote: 每周出版的漫画插图中都包含着阿根廷“漫画”（historietas）或者连环画的雏形。
+  claim_scope: basic_fact
+  accessed_date: null
+- evidence_id: evd-caras-y-caretas-visual-production-004
+  field: 创作过程/首篇
+  source_id: ch30-latin-america-south
+  source_span: L250
+  original_quote: 《面孔与面具》上发表的第一篇漫画是最早出现在1912年的《Viruta y Chicharrón》。
+  claim_scope: basic_fact
+  accessed_date: null

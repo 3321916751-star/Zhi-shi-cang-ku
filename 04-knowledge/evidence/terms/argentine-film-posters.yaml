@@ -1,0 +1,53 @@
+# 证据表 · argentine-film-posters
+# 生成：scripts/build_evidence.py（evidence_id / source_id / source_span / original_quote 不要手改）
+# 手填：field =「<字段组>/<项目>」，claim_scope = 五级之一
+# 空 field 或空 claim_scope 视为未登记，check_evidence.py 报 E。
+schema_version: 1
+kind: evidence-table
+ku_id: terms/argentine-film-posters.md
+ku_type: term
+doc_id: ch30-latin-america-south
+independence_group: book_ch30-latin-america-south
+evidence:
+- evidence_id: evd-argentine-film-posters-001
+  field: 创作过程/比较
+  source_id: ch30-latin-america-south
+  source_span: L285
+  original_quote: 用于宣传阿根廷电影的海报和电影卡片，都没有表现出马泽西产品广告的视觉复杂性和品质。
+  claim_scope: basic_fact
+  accessed_date: null
+- evidence_id: evd-argentine-film-posters-002
+  field: 创作过程/放映
+  source_id: ch30-latin-america-south
+  source_span: L285
+  original_quote: 1896年，在巴黎预演后不久，卢米埃兄弟制作的第一批电影在布宜诺斯艾利斯上映。
+  claim_scope: basic_fact
+  accessed_date: null
+- evidence_id: evd-argentine-film-posters-003
+  field: 创作过程/制片
+  source_id: ch30-latin-america-south
+  source_span: L285
+  original_quote: 1899年，阿根廷也制作了本国的第一部无声电影，一 部简短的纪录片。
+  claim_scope: basic_fact
+  accessed_date: null
+- evidence_id: evd-argentine-film-posters-004
+  field: 创作过程/推广
+  source_id: ch30-latin-america-south
+  source_span: L285
+  original_quote: 早期电影制片人之一马克斯·格吕克斯曼（Max Glücksmann）主要通过海报和报纸广告大力推广自己的电影。
+  claim_scope: basic_fact
+  accessed_date: null
+- evidence_id: evd-argentine-film-posters-005
+  field: 创作过程/早期
+  source_id: ch30-latin-america-south
+  source_span: L285
+  original_quote: 在大多数情况下，早期的海报是没什么特色的。
+  claim_scope: basic_fact
+  accessed_date: null
+- evidence_id: evd-argentine-film-posters-006
+  field: 创作过程/后来
+  source_id: ch30-latin-america-south
+  source_span: L285
+  original_quote: 后来，才出现了各种各样的海报，其表现手法也从卡通画到蒙太奇不一而足。
+  claim_scope: basic_fact
+  accessed_date: null

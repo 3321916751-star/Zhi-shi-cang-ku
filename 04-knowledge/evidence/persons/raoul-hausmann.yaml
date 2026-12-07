@@ -1,0 +1,32 @@
+# 证据表 · raoul-hausmann
+# 生成：scripts/build_evidence.py（evidence_id / source_id / source_span / original_quote 不要手改）
+# 手填：field =「<字段组>/<项目>」，claim_scope = 五级之一
+# 空 field 或空 claim_scope 视为未登记，check_evidence.py 报 E。
+schema_version: 1
+kind: evidence-table
+ku_id: persons/raoul-hausmann.md
+ku_type: person
+doc_id: ch21-weimar-germany
+independence_group: book_ch21-weimar-germany
+evidence:
+- evidence_id: evd-raoul-hausmann-001
+  field: 创作过程/设计
+  source_id: ch21-weimar-germany
+  source_span: L37
+  original_quote: 在豪斯曼为一本新期刊所作的计划书中，为了展现出达达派推崇的表现主义具有粗粝的艺术特征，他用散乱排列的锯齿状文字设计了俱乐部的标志（图21.01）。
+  claim_scope: basic_fact
+  accessed_date: null
+- evidence_id: evd-raoul-hausmann-002
+  field: 创作过程/手法
+  source_id: ch21-weimar-germany
+  source_span: L50
+  original_quote: 豪斯曼还像雨果·鲍尔（Hugo Ball）那样使用没有具体含义的音节来撰写和表演诗歌，在排版设计中，他通过混合不同字体和磅数的单词与字母来赋予文本以旋律。
+  claim_scope: basic_fact
+  accessed_date: null
+- evidence_id: evd-raoul-hausmann-003
+  field: 创作过程/作品
+  source_id: ch21-weimar-germany
+  source_span: L68
+  original_quote: 1920年，他创作的《塔特林在家中》（Tatlin at Home）描绘了一个有着机械大脑的男子，这幅作品的名称指向那位设计了第三国际纪念塔的苏俄艺术家塔特林，不过他并未在其中暗示任何的革命意识。
+  claim_scope: basic_fact
+  accessed_date: null

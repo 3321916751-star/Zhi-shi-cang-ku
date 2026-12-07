@@ -1,0 +1,32 @@
+# 证据表 · josef-binder
+# 生成：scripts/build_evidence.py（evidence_id / source_id / source_span / original_quote 不要手改）
+# 手填：field =「<字段组>/<项目>」，claim_scope = 五级之一
+# 空 field 或空 claim_scope 视为未登记，check_evidence.py 报 E。
+schema_version: 1
+kind: evidence-table
+ku_id: persons/josef-binder.md
+ku_type: person
+doc_id: ch25-central-eastern-europe
+independence_group: book_ch25-central-eastern-europe
+evidence:
+- evidence_id: evd-josef-binder-001
+  field: 基本信息/身份
+  source_id: ch25-central-eastern-europe
+  source_span: L590
+  original_quote: 在奥地利，克林格尔的下一代人中，最重要的商业艺术家是约瑟夫·宾德尔（Josef Binder, 1898—1972），战后他曾在维也纳应用艺术学院进行了短暂的学习，他主要学习了印刷和出版。
+  claim_scope: basic_fact
+  accessed_date: null
+- evidence_id: evd-josef-binder-002
+  field: 创作过程/喷枪
+  source_id: ch25-central-eastern-europe
+  source_span: L590
+  original_quote: 宾德尔是第一个利用喷枪生产图纸的商业艺术家，直到20世纪20年代，这种技术主要用于修饰照片。
+  claim_scope: basic_fact
+  accessed_date: null
+- evidence_id: evd-josef-binder-003
+  field: 创作过程/Meinl
+  source_id: ch25-central-eastern-europe
+  source_span: L592
+  original_quote: 他令人难忘的作品之一是1924年的麦尔咖 啡海报，描绘了一个棕色皮肤的小男孩喝着咖啡。
+  claim_scope: basic_fact
+  accessed_date: null

@@ -1,0 +1,39 @@
+# 证据表 · kaiser-wilhelm-der-grosse
+# 生成：scripts/build_evidence.py（evidence_id / source_id / source_span / original_quote 不要手改）
+# 手填：field =「<字段组>/<项目>」，claim_scope = 五级之一
+# 空 field 或空 claim_scope 视为未登记，check_evidence.py 报 E。
+schema_version: 1
+kind: evidence-table
+ku_id: works/kaiser-wilhelm-der-grosse.md
+ku_type: work
+doc_id: ch11-exhibitions-europe
+independence_group: book_ch11-exhibitions-europe
+evidence:
+- evidence_id: evd-kaiser-wilhelm-der-grosse-001
+  field: 基本信息/下水年
+  source_id: ch11-exhibitions-europe
+  source_span: L151
+  original_quote: 当该船在1897年下水时，被命名为威廉大王号（Kaiser Wilhelm der Grosse），是当时世界上最大最长的船舶，虽然不如布鲁塞尔的大东方号（Great Eastern）大，但大东方号在德国的船舶建成时已退役。
+  claim_scope: basic_fact
+  accessed_date: null
+- evidence_id: evd-kaiser-wilhelm-der-grosse-002
+  field: 创作过程/外观
+  source_id: ch11-exhibitions-europe
+  source_span: L153
+  original_quote: 威廉大王号引人注目的设计特色之一是四 个大烟囱，比之前任何船舶都多，但同样吸引乘客的是由著名建筑师约翰·波佩（Johann Poppe, 1837—1915年）所做的室内设计，波佩在柏林为公共建筑所做的设计，比如不莱梅自来水厂和城市图书馆，让他拥有了杰出的职业生涯。
+  claim_scope: basic_fact
+  accessed_date: null
+- evidence_id: evd-kaiser-wilhelm-der-grosse-003
+  field: 创作过程/室内
+  source_id: ch11-exhibitions-europe
+  source_span: L153
+  original_quote: 波佩是北部德国劳埃德远洋公司1881年至1907年间远洋客轮的首席室内设计师，作为公司第一位非海军的卓越建筑师负责整艘船的内部设计。
+  claim_scope: basic_fact
+  accessed_date: null
+- evidence_id: evd-kaiser-wilhelm-der-grosse-004
+  field: 创作过程/室内
+  source_id: ch11-exhibitions-europe
+  source_span: L155
+  original_quote: 波佩的一个创新是将一等餐厅放置在客船的中心，它的高度大约有两到三层甲板高，借助巨大的天窗采光。
+  claim_scope: source_claim
+  accessed_date: null

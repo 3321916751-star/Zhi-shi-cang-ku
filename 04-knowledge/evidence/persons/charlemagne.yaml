@@ -1,0 +1,32 @@
+# 证据表 · charlemagne
+# 生成：scripts/build_evidence.py（evidence_id / source_id / source_span / original_quote 不要手改）
+# 手填：field =「<字段组>/<项目>」，claim_scope = 五级之一
+# 空 field 或空 claim_scope 视为未登记，check_evidence.py 报 E。
+schema_version: 1
+kind: evidence-table
+ku_id: persons/charlemagne.md
+ku_type: person
+doc_id: ch04-medieval-islamic
+independence_group: book_ch04-medieval-islamic
+evidence:
+- evidence_id: evd-charlemagne-001
+  field: 职业与生平履历/与卡洛林小草书体
+  source_id: ch04-medieval-islamic
+  source_span: L133
+  original_quote: 现今小写字母的鼻祖便是卡洛林王朝（Carolingian）的小草书体（miniscule），这一字体是在法兰克国王查理曼大帝（Charlemagne）的支持下创造的。
+  claim_scope: basic_fact
+  accessed_date: null
+- evidence_id: evd-charlemagne-002
+  field: 基本信息/在位期（本章表述）
+  source_id: ch04-medieval-islamic
+  source_span: L133
+  original_quote: 查理曼大帝从750到900年这一时期内将中欧国家统一在一个政治联邦下，并试图重塑罗马帝国的辉煌与团结（图4.06）。
+  claim_scope: basic_fact
+  accessed_date: null
+- evidence_id: evd-charlemagne-003
+  field: 职业与生平履历/文字事业
+  source_id: ch04-medieval-islamic
+  source_span: L133
+  original_quote: 查理曼大帝推动了一种易读新型字体的发展，旨在取代从罗马时代开始使用的、容易混淆且不易书写的字体。
+  claim_scope: source_claim
+  accessed_date: null

@@ -1,0 +1,49 @@
+[通过] 卡结构
+        [WARN] red-wedge-poster.md  E0 W1 I1
+           ! META.SUBTYPE_UNKNOWN: sub_type=`poster` 不在 work 登记的子类词表内（furniture、graphic、typeface、product、interior、textile、ceramics、metalwork、glass、vehicle、exhibition_design、tool、weapon、vessel）
+        合计 3792 张：ERROR 0 / WARN 551 / INFO 3881
+[通过] 类型边界
+          BND.INVERSE_MISSING    I  25
+          BND.INDUSTRY_QUESTION  I  16
+        无卡类型：archive
+[通过] 问题裁决
+        开放问题 21 条：decided 12、merged 2、parked 7
+        全部已裁决，且 decided 有依据、parked 有解冻条件
+[通过] 引文对原件
+        [PASS] zis-101-limousine.md  引文 6  E0 W0
+        [PASS] zlin-town.md  引文 3  E0 W0
+        合计 3792 张：ERROR 0 / WARN 17
+[通过] 证据表
+          [PASS] works/times-new-roman.md                     E0 W0 I0
+          [PASS] works/wedgwood-murray-ceramics.md            E0 W0 I0
+        合计 162 张：ERROR 0 / WARN 0 / INFO 0
+[通过] 状态派生
+          有证据 33229 · 无证据但已声明（编纂判断／未载） 1179 · 无证据且未声明 0　合计 34408
+        超声明（声明高于派生）：0 张；有无证据字段的卡：0 张
+        未改动任何卡片；确认无误会后可加 --fix 写回
+[通过] 引文门禁自检
+          拒绝  省略式含伪片段    ['QUOTE.NOT_IN_SOURCE']
+          拒绝  行号挪位       ['QUOTE.SPAN_MISMATCH']
+        自检：4/4 种篡改被拒
+[通过] 实例门禁自检
+          PASS  塞入 topic_memberships 改血统     → LINEAGE.OTHER
+          PASS  引文只有两个字符                     → SRC.QUOTE_EMPTY
+        反向自检：11/11 通过；基准卡 17-event-guercino-iconography-query-1665.md / 18-event-cardinal-antonio-medieval-joust-piazza-navona-1634.md 均无 ERROR
+[通过] 边界审计自检
+          PASS  「本章未记」不是单件证据   → 不应报 BND.KIND_ITEM_MIX
+        反例 3/3 通过
+        自检结果：全部通过
+[通过] 证据门禁自检
+          [PASS] 编纂登记指向不存在的卡 → 期望 EVID.EDITORIAL_ORPHAN，实得 ['EVID.EDITORIAL_ORPHAN']
+          [PASS] 登记编纂判断后卡回升 → 期望 unverified→source_backed 且字段移出缺口，实得 unverified→source_backed
+        自检 17/17 通过
+[通过] 裁决门禁自检
+          [PASS] decided 却没写结论 → 期望 Q.NO_DECISION，实得 ['E Q.NO_DECISION  instance-adaptation#Q5 标了 decided 却没写 decision']
+          [PASS] 跨文件 id 重复 → 期望 Q.DUP_ID，实得 ['E Q.DUP_ID  Q1 在 domain-adaptation 与 evidence-adaptation 重复']
+        反向自检：8/8 通过
+[通过] 覆盖
+        卡片 162：person66、institution37、work33、term15、event7、publication4
+        候选 495：exclude365、build130
+        未覆盖段落 87 → 03-processing/ch23-britain/coverage.md
+
+结论：全部通过，本章可以结账

@@ -1,0 +1,39 @@
+# 证据表 · wrens-city-churches-titlepage
+# 生成：scripts/build_evidence.py（evidence_id / source_id / source_span / original_quote 不要手改）
+# 手填：field =「<字段组>/<项目>」，claim_scope = 五级之一
+# 空 field 或空 claim_scope 视为未登记，check_evidence.py 报 E。
+schema_version: 1
+kind: evidence-table
+ku_id: works/wrens-city-churches-titlepage.md
+ku_type: work
+doc_id: ch10-arts-crafts
+independence_group: book_ch10-arts-crafts
+evidence:
+- evidence_id: evd-wrens-city-churches-titlepage-001
+  field: 基本信息/年份
+  source_id: ch10-arts-crafts
+  source_span: L138
+  original_quote: 马克穆多卓越的绘图技巧在他1883年设计的《雷恩市教堂》（Wren's City Churches）（图10.05）一书的扉页上彰显无遗。
+  claim_scope: basic_fact
+  accessed_date: null
+- evidence_id: evd-wrens-city-churches-titlepage-002
+  field: 创作过程/背景
+  source_id: ch10-arts-crafts
+  source_span: L138
+  original_quote: 像莫里斯一样，他是一位积极的文物保护主义者，该书的设计是以一系列支持保护雷恩市教堂的演讲为基础。
+  claim_scope: basic_fact
+  accessed_date: null
+- evidence_id: evd-wrens-city-churches-titlepage-003
+  field: 评价与研究/争议
+  source_id: ch10-arts-crafts
+  source_span: L138
+  original_quote: 很多学者赞成历史学家尼古拉斯·佩夫斯纳（Nikolaus Pevsner）的论断：马克穆多扉页上弯曲的线是新艺术的早期例子，但是这个看法仅仅只是建立在形式类比之上的，并不受历史环境所支持。
+  claim_scope: source_claim
+  accessed_date: null
+- evidence_id: evd-wrens-city-churches-titlepage-004
+  field: 评价与研究/争议
+  source_id: ch10-arts-crafts
+  source_span: L138
+  original_quote: 因此，将该扉页与马克穆多可能已经知道的日本印刷品中飘逸的线条相联系更有意义。
+  claim_scope: interpretive_claim
+  accessed_date: null

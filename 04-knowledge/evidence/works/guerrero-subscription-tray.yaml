@@ -1,0 +1,25 @@
+# 证据表 · guerrero-subscription-tray
+# 生成：scripts/build_evidence.py（evidence_id / source_id / source_span / original_quote 不要手改）
+# 手填：field =「<字段组>/<项目>」，claim_scope = 五级之一
+# 空 field 或空 claim_scope 视为未登记，check_evidence.py 报 E。
+schema_version: 1
+kind: evidence-table
+ku_id: works/guerrero-subscription-tray.md
+ku_type: work
+doc_id: ch29-latin-america-caribbean
+independence_group: book_ch29-latin-america-caribbean
+evidence:
+- evidence_id: evd-guerrero-subscription-tray-001
+  field: 创作过程/用途
+  source_id: ch29-latin-america-caribbean
+  source_span: L441
+  original_quote: 在最初的一些项目中，除了版画之外，茶盘是用来推广TGP并推动征订工作的主要手段。
+  claim_scope: basic_fact
+  accessed_date: null
+- evidence_id: evd-guerrero-subscription-tray-002
+  field: 创作过程/标志
+  source_id: ch29-latin-america-caribbean
+  source_span: L441
+  original_quote: 其中由泽维尔·格雷罗为了提高每月发行的简报的订阅量而制作的一张早期茶盘中还包括了一个亚麻油毡雕版印制的该工作室标志，很有可能是格雷罗亲自设计的。
+  claim_scope: basic_fact
+  accessed_date: null

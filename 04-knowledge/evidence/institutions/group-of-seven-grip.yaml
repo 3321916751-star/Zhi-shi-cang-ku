@@ -1,0 +1,53 @@
+# 证据表 · group-of-seven-grip
+# 生成：scripts/build_evidence.py（evidence_id / source_id / source_span / original_quote 不要手改）
+# 手填：field =「<字段组>/<项目>」，claim_scope = 五级之一
+# 空 field 或空 claim_scope 视为未登记，check_evidence.py 报 E。
+schema_version: 1
+kind: evidence-table
+ku_id: institutions/group-of-seven-grip.md
+ku_type: institution
+doc_id: ch31-commonwealth
+independence_group: book_ch31-commonwealth
+evidence:
+- evidence_id: evd-group-of-seven-grip-001
+  field: 创作过程/界限
+  source_id: ch31-commonwealth
+  source_span: L193
+  original_quote: 在19世纪的加拿大，美术和商业艺术之间的区别非常模糊，并在之后的岁月中逐渐加深。
+  claim_scope: basic_fact
+  accessed_date: null
+- evidence_id: evd-group-of-seven-grip-002
+  field: 创作过程/七人画派
+  source_id: ch31-commonwealth
+  source_span: L193
+  original_quote: 在多伦多，加拿大的一些著名画家都是七人画派（Group of Seven）的成员。
+  claim_scope: basic_fact
+  accessed_date: null
+- evidence_id: evd-group-of-seven-grip-003
+  field: 创作过程/风格
+  source_id: ch31-commonwealth
+  source_span: L193
+  original_quote: 该画派在1920年至1933年间十分活跃，其成员试图以更具表现力的现代风格取代该国传统的学院派风景画风格。
+  claim_scope: basic_fact
+  accessed_date: null
+- evidence_id: evd-group-of-seven-grip-004
+  field: 创作过程/格瑞普
+  source_id: ch31-commonwealth
+  source_span: L193
+  original_quote: 一开始，这些艺术家都是为格瑞普有限公司（Grip Ltd）工作的商业艺术家，这是一家位于多伦多的公司，也是一个商业艺术工作室（见第14章）。
+  claim_scope: basic_fact
+  accessed_date: null
+- evidence_id: evd-group-of-seven-grip-005
+  field: 创作过程/罗伯森
+  source_id: ch31-commonwealth
+  source_span: L193
+  original_quote: 公司里的工作人员许多都是画家，这是由于艺术总监A.H.罗伯森（A.H.Robson，生卒不详）认为艺术家能胜任商业工作。
+  claim_scope: basic_fact
+  accessed_date: null
+- evidence_id: evd-group-of-seven-grip-006
+  field: 创作过程/工作
+  source_id: ch31-commonwealth
+  source_span: L193
+  original_quote: 这种想法无疑是明智的，因为当时大部分的工作都涉及绘画，无论是插画、字体设计还是雕刻工艺。
+  claim_scope: basic_fact
+  accessed_date: null

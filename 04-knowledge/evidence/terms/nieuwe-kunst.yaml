@@ -1,0 +1,39 @@
+# 证据表 · nieuwe-kunst
+# 生成：scripts/build_evidence.py（evidence_id / source_id / source_span / original_quote 不要手改）
+# 手填：field =「<字段组>/<项目>」，claim_scope = 五级之一
+# 空 field 或空 claim_scope 视为未登记，check_evidence.py 报 E。
+schema_version: 1
+kind: evidence-table
+ku_id: terms/nieuwe-kunst.md
+ku_type: term
+doc_id: ch12-art-nouveau
+independence_group: book_ch12-art-nouveau
+evidence:
+- evidence_id: evd-nieuwe-kunst-001
+  field: 题名/中文名
+  source_id: ch12-art-nouveau
+  source_span: L264
+  original_quote: 尼德兰殖民地国家的艺术在一种尼德兰新装饰风格的发展中起着重要作用，这一情形远远超过了欧洲的其他地方。
+  claim_scope: basic_fact
+  accessed_date: null
+- evidence_id: evd-nieuwe-kunst-002
+  field: 基本信息/影响的来源
+  source_id: ch12-art-nouveau
+  source_span: L264
+  original_quote: 国家还有一部分收入来自于殖民地所担负的一套严厉税收体系，荷属东印度（the Dutch East Indies），一个以文化形式影响了被称作“新艺术”（Nieuwe Kunst）的荷兰新艺术风格面貌的地区。
+  claim_scope: basic_fact
+  accessed_date: null
+- evidence_id: evd-nieuwe-kunst-003
+  field: 创作过程/图案来源
+  source_id: ch12-art-nouveau
+  source_span: L264
+  original_quote: 鉴于比利时国王利奥波德已经把刚果的资源看作是能够塑造为欧洲产 品的原材料，尼德兰的装饰艺术家取而代之地借用了荷属东印度的视觉图案和形式，尤其是复杂的蜡染布图案——爪哇的手工染纺织品和爪哇人的瓦扬（wayang），这是一种木偶影子戏。
+  claim_scope: basic_fact
+  accessed_date: null
+- evidence_id: evd-nieuwe-kunst-004
+  field: 创作过程/流行契机
+  source_id: ch12-art-nouveau
+  source_span: L264
+  original_quote: 蜡染图案在1883年的阿姆斯特丹殖民地博览会（Colonial Exhibition in Amsterdam）后非常流行。
+  claim_scope: basic_fact
+  accessed_date: null

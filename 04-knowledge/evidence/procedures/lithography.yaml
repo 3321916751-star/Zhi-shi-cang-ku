@@ -1,0 +1,32 @@
+# 证据表 · lithography
+# 生成：scripts/build_evidence.py（evidence_id / source_id / source_span / original_quote 不要手改）
+# 手填：field =「<字段组>/<项目>」，claim_scope = 五级之一
+# 空 field 或空 claim_scope 视为未登记，check_evidence.py 报 E。
+schema_version: 1
+kind: evidence-table
+ku_id: procedures/lithography.md
+ku_type: procedure
+doc_id: ch08-industrial-revolution
+independence_group: book_ch08-industrial-revolution
+evidence:
+- evidence_id: evd-lithography-001
+  field: 基本信息/原理
+  source_id: ch08-industrial-revolution
+  source_span: L548
+  original_quote: 在水平表面进行印刷的技术，即后世所称的平版印刷，可以与使用金属活字或木刻雕版的凸版印刷进行对比。
+  claim_scope: basic_fact
+  accessed_date: null
+- evidence_id: evd-lithography-002
+  field: 创作过程/对比
+  source_id: ch08-industrial-revolution
+  source_span: L548
+  original_quote: 我们也可以将其与凹版印刷进行对比，后者通过蚀刻或雕刻工序完成凹版内部 的凹槽，在纸张与金属凹版接触压印的过程中，凹槽内的墨水在纸张上形成印刷痕迹。
+  claim_scope: basic_fact
+  accessed_date: null
+- evidence_id: evd-lithography-003
+  field: 评价与研究/传入
+  source_id: ch08-industrial-revolution
+  source_span: L550
+  original_quote: 在塞尼菲尔德的发明出现后不久，平版印刷传入了英国，当时有不少人对其抱有偏见，认为它是凹版腐蚀制版法或雕版印刷的廉价替代品。
+  claim_scope: source_claim
+  accessed_date: null

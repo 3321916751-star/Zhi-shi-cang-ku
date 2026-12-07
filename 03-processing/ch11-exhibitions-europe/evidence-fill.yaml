@@ -1,0 +1,366 @@
+schema_version: 1
+kind: evidence-fill
+note: 键：ku_id → evidence_id → [field, claim_scope]；由 scripts/make_cards.py 生成，可人工修订。
+fill:
+  events/paris-1855-exhibition.md:
+    evd-paris-1855-exhibition-001:
+    - 基本信息/年份
+    - basic_fact
+    evd-paris-1855-exhibition-002:
+    - 基本信息/性质
+    - basic_fact
+  publications/laborde-union-arts-industrie.md:
+    evd-laborde-union-arts-industrie-001:
+    - 创作过程/诊断
+    - basic_fact
+    evd-laborde-union-arts-industrie-002:
+    - 创作过程/建议
+    - source_claim
+  institutions/paris-department-stores.md:
+    evd-paris-department-stores-001:
+    - 基本信息/代表
+    - basic_fact
+    evd-paris-department-stores-002:
+    - 创作过程/商业创新
+    - source_claim
+    evd-paris-department-stores-003:
+    - 创作过程/商业创新
+    - basic_fact
+    evd-paris-department-stores-004:
+    - 创作过程/建筑
+    - basic_fact
+  events/1867-paris-exhibition-cheap-design.md:
+    evd-1867-paris-exhibition-cheap-design-001:
+    - 创作过程/内容
+    - source_claim
+    evd-1867-paris-exhibition-cheap-design-002:
+    - 评价与研究/转向
+    - source_claim
+    evd-1867-paris-exhibition-cheap-design-003:
+    - 创作过程/规模
+    - basic_fact
+  places/eiffel-tower-1889.md:
+    evd-eiffel-tower-1889-001:
+    - 创作过程/构想
+    - basic_fact
+    evd-eiffel-tower-1889-002:
+    - 基本信息/材料
+    - basic_fact
+    evd-eiffel-tower-1889-003:
+    - 评价与研究/意义
+    - basic_fact
+    evd-eiffel-tower-1889-004:
+    - 评价与研究/意义
+    - interpretive_claim
+  institutions/schneider-et-cie.md:
+    evd-schneider-et-cie-001:
+    - 基本信息/成立年
+    - basic_fact
+    evd-schneider-et-cie-002:
+    - 基本信息/地点
+    - basic_fact
+    evd-schneider-et-cie-003:
+    - 创作过程/实验室
+    - basic_fact
+    evd-schneider-et-cie-004:
+    - 创作过程/扩张
+    - basic_fact
+    evd-schneider-et-cie-005:
+    - 评价与研究/管理
+    - source_claim
+  publications/magasin-pittoresque.md:
+    evd-magasin-pittoresque-001:
+    - 基本信息/创办年
+    - basic_fact
+    evd-magasin-pittoresque-002:
+    - 创作过程/插图
+    - basic_fact
+    evd-magasin-pittoresque-003:
+    - 创作过程/主题
+    - basic_fact
+  persons/jules-cheret.md:
+    evd-jules-cheret-001:
+    - 评价与研究/定位
+    - basic_fact
+    evd-jules-cheret-002:
+    - 创作过程/方法
+    - source_claim
+    evd-jules-cheret-003:
+    - 创作过程/经历
+    - basic_fact
+    evd-jules-cheret-004:
+    - 评价与研究/定位
+    - basic_fact
+    evd-jules-cheret-005:
+    - 评价与研究/定位
+    - basic_fact
+    evd-jules-cheret-006:
+    - 创作过程/产量
+    - basic_fact
+  works/toulouse-lautrec-moulin-rouge.md:
+    evd-toulouse-lautrec-moulin-rouge-001:
+    - 创作过程/主体
+    - basic_fact
+    evd-toulouse-lautrec-moulin-rouge-002:
+    - 创作过程/技法
+    - basic_fact
+    evd-toulouse-lautrec-moulin-rouge-003:
+    - 创作过程/风格来源
+    - source_claim
+  persons/theophile-steinlen.md:
+    evd-theophile-steinlen-001:
+    - 基本信息/身份
+    - basic_fact
+    evd-theophile-steinlen-002:
+    - 创作过程/主题选择
+    - source_claim
+    evd-theophile-steinlen-003:
+    - 创作过程/风格来源
+    - source_claim
+  institutions/zollverein.md:
+    evd-zollverein-001:
+    - 基本信息/成立年
+    - basic_fact
+    evd-zollverein-002:
+    - 创作过程/水晶宫
+    - basic_fact
+    evd-zollverein-003:
+    - 创作过程/发展
+    - basic_fact
+    evd-zollverein-004:
+    - 评价与研究/影响
+    - source_claim
+  terms/gruenderzeit.md:
+    evd-gruenderzeit-001:
+    - 基本信息/时期
+    - basic_fact
+    evd-gruenderzeit-002:
+    - 创作过程/对应事件
+    - basic_fact
+    evd-gruenderzeit-003:
+    - 评价与研究/应用艺术
+    - source_claim
+  institutions/german-applied-art-museums.md:
+    evd-german-applied-art-museums-001:
+    - 基本信息/先例
+    - basic_fact
+    evd-german-applied-art-museums-002:
+    - 基本信息/城市
+    - basic_fact
+    evd-german-applied-art-museums-003:
+    - 创作过程/收藏
+    - basic_fact
+    evd-german-applied-art-museums-004:
+    - 创作过程/负责人
+    - basic_fact
+    evd-german-applied-art-museums-005:
+    - 评价与研究/争论
+    - source_claim
+  institutions/siemens-halske.md:
+    evd-siemens-halske-001:
+    - 基本信息/领域
+    - basic_fact
+    evd-siemens-halske-002:
+    - 基本信息/成立年
+    - basic_fact
+    evd-siemens-halske-003:
+    - 创作过程/发电机
+    - basic_fact
+    evd-siemens-halske-004:
+    - 创作过程/电话机
+    - basic_fact
+    evd-siemens-halske-005:
+    - 创作过程/电力交通
+    - basic_fact
+  institutions/krupp.md:
+    evd-krupp-001:
+    - 基本信息/成立年
+    - basic_fact
+    evd-krupp-002:
+    - 创作过程/转向武器
+    - basic_fact
+    evd-krupp-003:
+    - 创作过程/加农炮
+    - basic_fact
+    evd-krupp-004:
+    - 创作过程/加农炮
+    - basic_fact
+    evd-krupp-005:
+    - 创作过程/车轮
+    - basic_fact
+  works/kaiser-wilhelm-der-grosse.md:
+    evd-kaiser-wilhelm-der-grosse-001:
+    - 基本信息/下水年
+    - basic_fact
+    evd-kaiser-wilhelm-der-grosse-002:
+    - 创作过程/外观
+    - basic_fact
+    evd-kaiser-wilhelm-der-grosse-003:
+    - 创作过程/室内
+    - basic_fact
+    evd-kaiser-wilhelm-der-grosse-004:
+    - 创作过程/室内
+    - source_claim
+  institutions/gebrueder-thonet.md:
+    evd-gebrueder-thonet-001:
+    - 基本信息/成立年
+    - basic_fact
+    evd-gebrueder-thonet-002:
+    - 创作过程/工厂
+    - basic_fact
+    evd-gebrueder-thonet-003:
+    - 创作过程/战略
+    - basic_fact
+    evd-gebrueder-thonet-004:
+    - 评价与研究/代表产品
+    - basic_fact
+    evd-gebrueder-thonet-005:
+    - 评价与研究/代表产品
+    - basic_fact
+    evd-gebrueder-thonet-006:
+    - 评价与研究/代表产品
+    - basic_fact
+  events/vienna-1873-exhibition.md:
+    evd-vienna-1873-exhibition-001:
+    - 创作过程/目的
+    - basic_fact
+    evd-vienna-1873-exhibition-002:
+    - 创作过程/政策背景
+    - basic_fact
+    evd-vienna-1873-exhibition-003:
+    - 创作过程/场馆
+    - basic_fact
+    evd-vienna-1873-exhibition-004:
+    - 评价与研究/特点
+    - basic_fact
+  works/ganz-company-transformer.md:
+    evd-ganz-company-transformer-001:
+    - 基本信息/发明年
+    - basic_fact
+    evd-ganz-company-transformer-002:
+    - 创作过程/应用
+    - basic_fact
+    evd-ganz-company-transformer-003:
+    - 创作过程/发电厂
+    - basic_fact
+    evd-ganz-company-transformer-004:
+    - 评价与研究/延伸
+    - basic_fact
+  works/prasident-automobile.md:
+    evd-prasident-automobile-001:
+    - 基本信息/年份
+    - basic_fact
+    evd-prasident-automobile-002:
+    - 评价与研究/定位
+    - source_claim
+    evd-prasident-automobile-003:
+    - 创作过程/车体
+    - basic_fact
+  institutions/milano-arti-mestieri-society.md:
+    evd-milano-arti-mestieri-society-001:
+    - 基本信息/成立年
+    - basic_fact
+    evd-milano-arti-mestieri-society-002:
+    - 创作过程/培训
+    - basic_fact
+  publications/lillustrazione-italiana.md:
+    evd-lillustrazione-italiana-001:
+    - 基本信息/创刊年
+    - basic_fact
+    evd-lillustrazione-italiana-002:
+    - 基本信息/创办者
+    - basic_fact
+    evd-lillustrazione-italiana-003:
+    - 创作过程/读者
+    - source_claim
+  works/skrivekugle.md:
+    evd-skrivekugle-001:
+    - 基本信息/性质
+    - basic_fact
+    evd-skrivekugle-002:
+    - 基本信息/年份
+    - basic_fact
+    evd-skrivekugle-003:
+    - 创作过程/初衷
+    - source_claim
+    evd-skrivekugle-004:
+    - 基本信息/材质
+    - basic_fact
+    evd-skrivekugle-005:
+    - 评价与研究/传播
+    - basic_fact
+  institutions/nassjo-chair-factory.md:
+    evd-nassjo-chair-factory-001:
+    - 创作过程/原型
+    - basic_fact
+    evd-nassjo-chair-factory-002:
+    - 创作过程/出口
+    - basic_fact
+    evd-nassjo-chair-factory-003:
+    - 评价与研究/意义
+    - source_claim
+  institutions/kosta-glassworks.md:
+    evd-kosta-glassworks-001:
+    - 创作过程/产品
+    - basic_fact
+    evd-kosta-glassworks-002:
+    - 创作过程/规模
+    - basic_fact
+    evd-kosta-glassworks-003:
+    - 创作过程/行业
+    - basic_fact
+    evd-kosta-glassworks-004:
+    - 评价与研究/意义
+    - source_claim
+  persons/lars-magnus-ericsson.md:
+    evd-lars-magnus-ericsson-001:
+    - 基本信息/身份
+    - basic_fact
+    evd-lars-magnus-ericsson-002:
+    - 创作过程/改进
+    - basic_fact
+    evd-lars-magnus-ericsson-003:
+    - 创作过程/设计
+    - source_claim
+    evd-lars-magnus-ericsson-004:
+    - 评价与研究/规模
+    - basic_fact
+    evd-lars-magnus-ericsson-005:
+    - 评价与研究/规模
+    - basic_fact
+  events/greek-pavilion-crystal-palace.md:
+    evd-greek-pavilion-crystal-palace-001:
+    - 基本信息/年份
+    - basic_fact
+    evd-greek-pavilion-crystal-palace-002:
+    - 创作过程/展品
+    - source_claim
+    evd-greek-pavilion-crystal-palace-003:
+    - 创作过程/展品
+    - basic_fact
+    evd-greek-pavilion-crystal-palace-004:
+    - 评价与研究/批评
+    - source_claim
+    evd-greek-pavilion-crystal-palace-005:
+    - 评价与研究/批评
+    - interpretive_claim
+  events/olympia-national-exhibition.md:
+    evd-olympia-national-exhibition-001:
+    - 创作过程/目的
+    - basic_fact
+    evd-olympia-national-exhibition-002:
+    - 创作过程/届次
+    - basic_fact
+    evd-olympia-national-exhibition-003:
+    - 评价与研究/意义
+    - source_claim
+  works/didot-greek-type.md:
+    evd-didot-greek-type-001:
+    - 基本信息/完成年
+    - basic_fact
+    evd-didot-greek-type-002:
+    - 创作过程/对希腊贡献
+    - basic_fact
+    evd-didot-greek-type-003:
+    - 评价与研究/风格
+    - source_claim

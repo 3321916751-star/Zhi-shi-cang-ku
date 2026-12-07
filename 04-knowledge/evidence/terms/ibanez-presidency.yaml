@@ -1,0 +1,46 @@
+# 证据表 · ibanez-presidency
+# 生成：scripts/build_evidence.py（evidence_id / source_id / source_span / original_quote 不要手改）
+# 手填：field =「<字段组>/<项目>」，claim_scope = 五级之一
+# 空 field 或空 claim_scope 视为未登记，check_evidence.py 报 E。
+schema_version: 1
+kind: evidence-table
+ku_id: terms/ibanez-presidency.md
+ku_type: term
+doc_id: ch30-latin-america-south
+independence_group: book_ch30-latin-america-south
+evidence:
+- evidence_id: evd-ibanez-presidency-001
+  field: 创作过程/宪法
+  source_id: ch30-latin-america-south
+  source_span: L13
+  original_quote: 1925年，议会通过了一部新宪法，其中包含许多重大改变，如政教分离和对工人组织权的承认等。
+  claim_scope: basic_fact
+  accessed_date: null
+- evidence_id: evd-ibanez-presidency-002
+  field: 创作过程/上台
+  source_id: ch30-latin-america-south
+  source_span: L13
+  original_quote: 但到了1927年，逐渐衰退的经济环境使一位军界人物卡洛斯·伊瓦涅斯（Carlos Ibáñez），通过操纵选举成为了总统。
+  claim_scope: basic_fact
+  accessed_date: null
+- evidence_id: evd-ibanez-presidency-003
+  field: 创作过程/镇压
+  source_id: ch30-latin-america-south
+  source_span: L13
+  original_quote: 伊瓦涅斯往往被称为智利的墨索里尼，他坚称独裁权力可以对工会成员、记者及左派政党采取镇压措施。
+  claim_scope: basic_fact
+  accessed_date: null
+- evidence_id: evd-ibanez-presidency-004
+  field: 创作过程/工业
+  source_id: ch30-latin-america-south
+  source_span: L13
+  original_quote: 他将推动工业及公共项目视为一种经济政策，对智利经济产生了积极影响，一直持续到大萧条之前。
+  claim_scope: basic_fact
+  accessed_date: null
+- evidence_id: evd-ibanez-presidency-005
+  field: 创作过程/下台
+  source_id: ch30-latin-america-south
+  source_span: L13
+  original_quote: 1931年年中，由于人们对伊瓦涅斯的各种高压政治措施及其在解决国家严重经济问题时所表现的无能为力普遍感到不满，伊瓦涅斯不得不逃往阿根廷。
+  claim_scope: basic_fact
+  accessed_date: null

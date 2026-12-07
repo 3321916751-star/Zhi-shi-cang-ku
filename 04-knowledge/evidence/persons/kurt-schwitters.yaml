@@ -1,0 +1,39 @@
+# 证据表 · kurt-schwitters
+# 生成：scripts/build_evidence.py（evidence_id / source_id / source_span / original_quote 不要手改）
+# 手填：field =「<字段组>/<项目>」，claim_scope = 五级之一
+# 空 field 或空 claim_scope 视为未登记，check_evidence.py 报 E。
+schema_version: 1
+kind: evidence-table
+ku_id: persons/kurt-schwitters.md
+ku_type: person
+doc_id: ch21-weimar-germany
+independence_group: book_ch21-weimar-germany
+evidence:
+- evidence_id: evd-kurt-schwitters-001
+  field: 基本信息/生卒
+  source_id: ch21-weimar-germany
+  source_span: L99
+  original_quote: 库尔特·施维特斯（Kurt Schwitters, 1887—1949）是一位在出版《机械》时与凡·杜斯伯格通力合作的艺术家，他最为人所知的也许就是那些用废纸制成的结构细密的拼贴画、包裹标签、街头汽车票，以及其他的短时性设计。
+  claim_scope: basic_fact
+  accessed_date: null
+- evidence_id: evd-kurt-schwitters-002
+  field: 创作过程/运动
+  source_id: ch21-weimar-germany
+  source_span: L99
+  original_quote: 在汉诺威，施维特斯开始了一项名为“墨茨”（Merz）的单人运动，这个单词实际上就是德语“商业”中的最后四个字母。
+  claim_scope: basic_fact
+  accessed_date: null
+- evidence_id: evd-kurt-schwitters-003
+  field: 创作过程/设计
+  source_id: ch21-weimar-germany
+  source_span: L101
+  original_quote: 在与杜斯伯格、李西茨基和莫霍利·纳吉的交往中，施维特斯逐渐对印刷产生了兴趣，在完成“墨茨”运动后，他于1923年开始不定期出版一本同名的在小范围内流传的杂志，与同时代的其他小型杂志一样，它在排版及内容上都极富新意，同时，身为诗人的施维特斯还将他和 朋友们的先锋派诗作刊于其上。
+  claim_scope: basic_fact
+  accessed_date: null
+- evidence_id: evd-kurt-schwitters-004
+  field: 评价与研究/定位
+  source_id: ch21-weimar-germany
+  source_span: L120
+  original_quote: 正如施维特斯在第二期杂志上为百利金产品所做的一系列新设计那样，墨茨的目标就是在广告设计界引入全新的思想（图21.05）。
+  claim_scope: basic_fact
+  accessed_date: null

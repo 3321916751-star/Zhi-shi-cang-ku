@@ -1,0 +1,39 @@
+# 证据表 · native-training-schools
+# 生成：scripts/build_evidence.py（evidence_id / source_id / source_span / original_quote 不要手改）
+# 手填：field =「<字段组>/<项目>」，claim_scope = 五级之一
+# 空 field 或空 claim_scope 视为未登记，check_evidence.py 报 E。
+schema_version: 1
+kind: evidence-table
+ku_id: institutions/native-training-schools.md
+ku_type: institution
+doc_id: ch33-africa
+independence_group: book_ch33-africa
+evidence:
+- evidence_id: evd-native-training-schools-001
+  field: 创作过程/图案
+  source_id: ch33-africa
+  source_span: L252
+  original_quote: 与非洲其他地区类似，南非教育专家鼓励非洲手工艺学生采用西方图案。
+  claim_scope: basic_fact
+  accessed_date: null
+- evidence_id: evd-native-training-schools-002
+  field: 创作过程/争议
+  source_id: ch33-africa
+  source_span: L252
+  original_quote: 所谓的现代部落艺术家来自本土培训学校（Native Training Schools），这引起了越来越多的争议，自由主义的教育工作者争论并反对这种传统手工业培训的价值所在，因为这种培训是在现代工业文化背景下并且许多学术性科目被削减甚至被拒绝的情况下完成的。
+  claim_scope: basic_fact
+  accessed_date: null
+- evidence_id: evd-native-training-schools-003
+  field: 创作过程/产品
+  source_id: ch33-africa
+  source_span: L252
+  original_quote: 培训学校出产的混合型产品很少出现在国际展览中，然而，对传统工艺品的偏爱，使它们成为新的旅游纪念品。
+  claim_scope: basic_fact
+  accessed_date: null
+- evidence_id: evd-native-training-schools-004
+  field: 创作过程/神话
+  source_id: ch33-africa
+  source_span: L252
+  original_quote: 这有助于延续这样的神话，即南非原始的历史文化依然富有生命力，而事实上它已经在引进西方手法的过程中被完全 超越了。
+  claim_scope: basic_fact
+  accessed_date: null

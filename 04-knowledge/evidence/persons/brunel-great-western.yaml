@@ -1,0 +1,46 @@
+# 证据表 · brunel-great-western
+# 生成：scripts/build_evidence.py（evidence_id / source_id / source_span / original_quote 不要手改）
+# 手填：field =「<字段组>/<项目>」，claim_scope = 五级之一
+# 空 field 或空 claim_scope 视为未登记，check_evidence.py 报 E。
+schema_version: 1
+kind: evidence-table
+ku_id: persons/brunel-great-western.md
+ku_type: person
+doc_id: ch08-industrial-revolution
+independence_group: book_ch08-industrial-revolution
+evidence:
+- evidence_id: evd-brunel-great-western-001
+  field: 评价与研究/地位
+  source_id: ch08-industrial-revolution
+  source_span: L50
+  original_quote: 除了发明家和机械师，训练有素的工程师也做出了贡献，例如伊桑巴德·金德姆·布鲁内尔（Isambard Kingdom Brunel, 1806—1859年）在英国铁路发展史中就是一位可以比肩史蒂芬孙的领军人物。
+  claim_scope: source_claim
+  accessed_date: null
+- evidence_id: evd-brunel-great-western-002
+  field: 创作过程/铁路
+  source_id: ch08-industrial-revolution
+  source_span: L50
+  original_quote: 1833年，他作为英国大西部铁路线（the Great Britain Western Railway）项目首席工程师引入了宽轨铁道，与史蒂芬孙的窄轨铁道直接展开竞争。
+  claim_scope: basic_fact
+  accessed_date: null
+- evidence_id: evd-brunel-great-western-003
+  field: 创作过程/蒸汽船
+  source_id: ch08-industrial-revolution
+  source_span: L54
+  original_quote: 这家公司的第一艘船是1837年布鲁内尔设计建成的“大西方号”（the Great Western，图8.03）。
+  claim_scope: basic_fact
+  accessed_date: null
+- evidence_id: evd-brunel-great-western-004
+  field: 评价与研究/成就
+  source_id: ch08-industrial-revolution
+  source_span: L54
+  original_quote: 该艘木质桨座船由橡木制成，其处女航消耗了四分之三的燃料，并在接下来的8年间横跨大西洋达67次之多。
+  claim_scope: basic_fact
+  accessed_date: null
+- evidence_id: evd-brunel-great-western-005
+  field: 评价与研究/成就
+  source_id: ch08-industrial-revolution
+  source_span: L54
+  original_quote: 尽管布鲁内尔不是设计蒸汽动力船舶的第一人，但他工作的广度比其他工程师和造船师宽泛许多，他还设计出第一艘能够横渡大西洋的船只。
+  claim_scope: source_claim
+  accessed_date: null

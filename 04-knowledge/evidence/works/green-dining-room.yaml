@@ -1,0 +1,46 @@
+# 证据表 · green-dining-room
+# 生成：scripts/build_evidence.py（evidence_id / source_id / source_span / original_quote 不要手改）
+# 手填：field =「<字段组>/<项目>」，claim_scope = 五级之一
+# 空 field 或空 claim_scope 视为未登记，check_evidence.py 报 E。
+schema_version: 1
+kind: evidence-table
+ku_id: works/green-dining-room.md
+ku_type: work
+doc_id: ch10-arts-crafts
+independence_group: book_ch10-arts-crafts
+evidence:
+- evidence_id: evd-green-dining-room-001
+  field: 基本信息/委托年
+  source_id: ch10-arts-crafts
+  source_span: L63
+  original_quote: 1867年，商会获得了它最重要委托中的一项：为南肯辛顿博物馆“绿色餐厅”（Green Dining Room）进行装饰。
+  claim_scope: basic_fact
+  accessed_date: null
+- evidence_id: evd-green-dining-room-002
+  field: 评价与研究/意义
+  source_id: ch10-arts-crafts
+  source_span: L63
+  original_quote: 尚不清楚亨利·科尔是不是那个批准该委托的人，但无论如何，商会参与到博物馆中标志着公众对于商会成员创造天分的广泛认可。
+  claim_scope: source_claim
+  accessed_date: null
+- evidence_id: evd-green-dining-room-003
+  field: 创作过程/色彩
+  source_id: ch10-arts-crafts
+  source_span: L84
+  original_quote: 莫里斯和韦伯为房间里的木制品和灰泥选择了蓝色和绿色。
+  claim_scope: basic_fact
+  accessed_date: null
+- evidence_id: evd-green-dining-room-004
+  field: 创作过程/墙面
+  source_id: ch10-arts-crafts
+  source_span: L84
+  original_quote: 韦伯为墙面设置了一种重复性设计，明亮的檐口饰带上是猎犬追逐野兔的画面。
+  claim_scope: basic_fact
+  accessed_date: null
+- evidence_id: evd-green-dining-room-005
+  field: 创作过程/墙面
+  source_id: ch10-arts-crafts
+  source_span: L84
+  original_quote: 在视平线高度环绕房间的是一系列绘有树和挂果枝条的嵌板，伯恩-琼斯绘制的包含着黄道十二宫的标志以表现不同月份的其他嵌板点缀其间。
+  claim_scope: basic_fact
+  accessed_date: null

@@ -1,0 +1,18 @@
+# 证据表 · national-academy-of-art-hangzhou
+# 生成：scripts/build_evidence.py（evidence_id / source_id / source_span / original_quote 不要手改）
+# 手填：field =「<字段组>/<项目>」，claim_scope = 五级之一
+# 空 field 或空 claim_scope 视为未登记，check_evidence.py 报 E。
+schema_version: 1
+kind: evidence-table
+ku_id: institutions/national-academy-of-art-hangzhou.md
+ku_type: institution
+doc_id: ch35-asia-china-siam
+independence_group: book_ch35-asia-china-siam
+evidence:
+- evidence_id: evd-national-academy-of-art-hangzhou-001
+  field: 创作过程/创办
+  source_id: ch35-asia-china-siam
+  source_span: L79
+  original_quote: 1928年回到中国之后，蔡元培重新成为了国民党内负责教育的重要领导人，同年，他与有西方教育背景的中国画家林风眠（Lin Fengmian, 1900—1991）一起创办了中国第一所国立美术学院（National Academy of Art），学院位于杭州，远离北京使得它的文化与政治自由的表达变得非常危险，这里开设的课程包括设计、油画、国画与雕塑。
+  claim_scope: basic_fact
+  accessed_date: null

@@ -1,0 +1,39 @@
+# 证据表 · chapter34-articles-and-thesis
+# 生成：scripts/build_evidence.py（evidence_id / source_id / source_span / original_quote 不要手改）
+# 手填：field =「<字段组>/<项目>」，claim_scope = 五级之一
+# 空 field 或空 claim_scope 视为未登记，check_evidence.py 报 E。
+schema_version: 1
+kind: evidence-table
+ku_id: publications/chapter34-articles-and-thesis.md
+ku_type: publication
+doc_id: ch34-asia-india-burma
+independence_group: book_ch34-asia-india-burma
+evidence:
+- evidence_id: evd-chapter34-articles-and-thesis-001
+  field: 创作过程/玻璃
+  source_id: ch34-asia-india-burma
+  source_span: L659
+  original_quote: 'Ahlawat, Deepika, Empire of Glass: F. & C. Osler in India, 1840—1930, Journal of Design History 21, no. 2 (2008).'
+  claim_scope: basic_fact
+  accessed_date: null
+- evidence_id: evd-chapter34-articles-and-thesis-002
+  field: 创作过程/甘地
+  source_id: ch34-asia-india-burma
+  source_span: L665
+  original_quote: Balaram, S., Product Symbolism of Gandhi and Its Connection with Indian Mythology, Design Issues 5, no. 2 (Spring 1989).
+  claim_scope: basic_fact
+  accessed_date: null
+- evidence_id: evd-chapter34-articles-and-thesis-003
+  field: 创作过程/展览
+  source_id: ch34-asia-india-burma
+  source_span: L684
+  original_quote: 'Lai, Edwin K., The Hong Kong Arts and Crafts Exhibition of 1910, Besides: A Journal of Art History and Criticism (1997).'
+  claim_scope: basic_fact
+  accessed_date: null
+- evidence_id: evd-chapter34-articles-and-thesis-004
+  field: 创作过程/学位论文
+  source_id: ch34-asia-india-burma
+  source_span: L706
+  original_quote: 'Huppatz, D. J. Hong Kong Design: Culture Meets Commerce. PhD Thesis, Monash University 2003.'
+  claim_scope: basic_fact
+  accessed_date: null

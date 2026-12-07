@@ -1,0 +1,32 @@
+# 证据表 · dreyfuss-mercury-exterior
+# 生成：scripts/build_evidence.py（evidence_id / source_id / source_span / original_quote 不要手改）
+# 手填：field =「<字段组>/<项目>」，claim_scope = 五级之一
+# 空 field 或空 claim_scope 视为未登记，check_evidence.py 报 E。
+schema_version: 1
+kind: evidence-table
+ku_id: works/dreyfuss-mercury-exterior.md
+ku_type: work
+doc_id: ch28-united-states
+independence_group: book_ch28-united-states
+evidence:
+- evidence_id: evd-dreyfuss-mercury-exterior-001
+  field: 创作过程/护套
+  source_id: ch28-united-states
+  source_span: L606
+  original_quote: 德雷夫斯用后掠的护套覆盖发动机，这与两年前诺曼·扎普夫（Norman Zapf）重新设计的同一铁路的“康门多尔·范德比尔特”（Commodore Vanderbilt）机车非常不同。
+  claim_scope: basic_fact
+  accessed_date: null
+- evidence_id: evd-dreyfuss-mercury-exterior-002
+  field: 创作过程/轮子
+  source_id: ch28-united-states
+  source_span: L606
+  original_quote: 他砍掉了一部分金属裙板，暴露出实体圆盘的轮子，这些轮子在晚上闪闪发光，创造出精彩的效果。
+  claim_scope: basic_fact
+  accessed_date: null
+- evidence_id: evd-dreyfuss-mercury-exterior-003
+  field: 创作过程/色彩
+  source_id: ch28-united-states
+  source_span: L606
+  original_quote: 然而，和奥托·库勒不同，德雷夫斯没有为“墨丘利”火车精心设计色彩方案，而使用了灰色，只装了一些细的对比色条。
+  claim_scope: basic_fact
+  accessed_date: null

@@ -1,0 +1,39 @@
+# 证据表 · commonwealth-westminster-statute
+# 生成：scripts/build_evidence.py（evidence_id / source_id / source_span / original_quote 不要手改）
+# 手填：field =「<字段组>/<项目>」，claim_scope = 五级之一
+# 空 field 或空 claim_scope 视为未登记，check_evidence.py 报 E。
+schema_version: 1
+kind: evidence-table
+ku_id: terms/commonwealth-westminster-statute.md
+ku_type: term
+doc_id: ch31-commonwealth
+independence_group: book_ch31-commonwealth
+evidence:
+- evidence_id: evd-commonwealth-westminster-statute-001
+  field: 创作过程/成立
+  source_id: ch31-commonwealth
+  source_span: L5
+  original_quote: 1917年，英联邦成立，承认联盟的部分成员为自治领而非殖民地。
+  claim_scope: basic_fact
+  accessed_date: null
+- evidence_id: evd-commonwealth-westminster-statute-002
+  field: 创作过程/法令
+  source_id: ch31-commonwealth
+  source_span: L5
+  original_quote: 1931年的威斯敏斯特法令结束了英国国会对联邦议会成员内部事务的干涉，并使之成为了独立国家。
+  claim_scope: basic_fact
+  accessed_date: null
+- evidence_id: evd-commonwealth-westminster-statute-003
+  field: 创作过程/效忠
+  source_id: ch31-commonwealth
+  source_span: L5
+  original_quote: 尽管如此，这些国家仍需效忠于英国皇室。
+  claim_scope: basic_fact
+  accessed_date: null
+- evidence_id: evd-commonwealth-westminster-statute-004
+  field: 创作过程/时差
+  source_id: ch31-commonwealth
+  source_span: L5
+  original_quote: 加拿大和新西兰很快通过了该法案，而澳大利亚直到1942年才拥有自己国家的法令。
+  claim_scope: basic_fact
+  accessed_date: null

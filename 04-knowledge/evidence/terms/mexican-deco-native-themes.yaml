@@ -1,0 +1,32 @@
+# 证据表 · mexican-deco-native-themes
+# 生成：scripts/build_evidence.py（evidence_id / source_id / source_span / original_quote 不要手改）
+# 手填：field =「<字段组>/<项目>」，claim_scope = 五级之一
+# 空 field 或空 claim_scope 视为未登记，check_evidence.py 报 E。
+schema_version: 1
+kind: evidence-table
+ku_id: terms/mexican-deco-native-themes.md
+ku_type: term
+doc_id: ch29-latin-america-caribbean
+independence_group: book_ch29-latin-america-caribbean
+evidence:
+- evidence_id: evd-mexican-deco-native-themes-001
+  field: 创作过程/关注
+  source_id: ch29-latin-america-caribbean
+  source_span: L208
+  original_quote: 部分墨西哥工匠和装饰艺术家已经开始关注装饰艺术风格，但当时它并没有广泛应用于家具或其他消费产品的设计中。
+  claim_scope: basic_fact
+  accessed_date: null
+- evidence_id: evd-mexican-deco-native-themes-002
+  field: 创作过程/母题
+  source_id: ch29-latin-america-caribbean
+  source_span: L208
+  original_quote: 墨西哥的装饰艺术风格的设计师倾向于采用当地的民俗或前西班牙风格的主题，试图像其他拉丁美洲国家一样将现代主义和民族主义结合起来。
+  claim_scope: basic_fact
+  accessed_date: null
+- evidence_id: evd-mexican-deco-native-themes-003
+  field: 创作过程/成败
+  source_id: ch29-latin-america-caribbean
+  source_span: L208
+  original_quote: 陶艺家将来自玛雅或阿兹特克陶器的图案恰到好处地与现代陶瓷结合起来，因为这些图案可以从属于简单容器的造型，但是饰有该类图案的定制家具设计却没那么成功。
+  claim_scope: basic_fact
+  accessed_date: null

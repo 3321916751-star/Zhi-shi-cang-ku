@@ -1,0 +1,39 @@
+# 证据表 · saz-style
+# 生成：scripts/build_evidence.py（evidence_id / source_id / source_span / original_quote 不要手改）
+# 手填：field =「<字段组>/<项目>」，claim_scope = 五级之一
+# 空 field 或空 claim_scope 视为未登记，check_evidence.py 报 E。
+schema_version: 1
+kind: evidence-table
+ku_id: terms/saz-style.md
+ku_type: term
+doc_id: ch06-renaissance-ottoman
+independence_group: book_ch06-renaissance-ottoman
+evidence:
+- evidence_id: evd-saz-style-001
+  field: 创作过程/移植
+  source_id: ch06-renaissance-ottoman
+  source_span: L647
+  original_quote: 各种风格的图案从皇家画室或画坊不断涌现，艺术家为手稿设计装饰主题，之后移植到其他物品上，如陶瓷水瓶、挂毯和纺织品等。
+  claim_scope: source_claim
+  accessed_date: null
+- evidence_id: evd-saz-style-002
+  field: 基本信息/描述者
+  source_id: ch06-renaissance-ottoman
+  source_span: L647
+  original_quote: 埃辛·阿提（Esin Atil）描述了一种被称为“saz”的16世纪早期精美的装饰风格。
+  claim_scope: basic_fact
+  accessed_date: null
+- evidence_id: evd-saz-style-003
+  field: 创作过程/创造者
+  source_id: ch06-renaissance-ottoman
+  source_span: L647
+  original_quote: 这种风格由巴格达一位名叫沙阿·库鲁（Sah Kulu，生卒年不详）的 画家创造。
+  claim_scope: basic_fact
+  accessed_date: null
+- evidence_id: evd-saz-style-004
+  field: 创作过程/生平
+  source_id: ch06-renaissance-ottoman
+  source_span: L647
+  original_quote: 1520年左右，他进入了画室，1545年成为首席画师，并在那里工作到了1555年左右。
+  claim_scope: basic_fact
+  accessed_date: null

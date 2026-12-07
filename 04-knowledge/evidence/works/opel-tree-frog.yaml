@@ -1,0 +1,25 @@
+# 证据表 · opel-tree-frog
+# 生成：scripts/build_evidence.py（evidence_id / source_id / source_span / original_quote 不要手改）
+# 手填：field =「<字段组>/<项目>」，claim_scope = 五级之一
+# 空 field 或空 claim_scope 视为未登记，check_evidence.py 报 E。
+schema_version: 1
+kind: evidence-table
+ku_id: works/opel-tree-frog.md
+ku_type: work
+doc_id: ch21-weimar-germany
+independence_group: book_ch21-weimar-germany
+evidence:
+- evidence_id: evd-opel-tree-frog-001
+  field: 基本信息/生产
+  source_id: ch21-weimar-germany
+  source_span: L258
+  original_quote: 1924 年，公司开始生产一款广为流行的绿色双人座汽车 “树蛙”（Tree Frog）（图 21.14）。
+  claim_scope: basic_fact
+  accessed_date: null
+- evidence_id: evd-opel-tree-frog-002
+  field: 创作过程/定位
+  source_id: ch21-weimar-germany
+  source_span: L260
+  original_quote: 作为法国雪铁龙公司的参考模型，“树蛙”是德国第一款如同福特那样使用流水线生产的汽车，它也是德国的第一款面对普通大众的汽车，在生产了十万辆之后，其售价仅为6年前的一半不到。
+  claim_scope: basic_fact
+  accessed_date: null

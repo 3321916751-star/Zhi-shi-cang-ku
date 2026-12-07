@@ -1,0 +1,18 @@
+# 证据表 · pre-eppens-stamp-convention
+# 生成：scripts/build_evidence.py（evidence_id / source_id / source_span / original_quote 不要手改）
+# 手填：field =「<字段组>/<项目>」，claim_scope = 五级之一
+# 空 field 或空 claim_scope 视为未登记，check_evidence.py 报 E。
+schema_version: 1
+kind: evidence-table
+ku_id: terms/pre-eppens-stamp-convention.md
+ku_type: term
+doc_id: ch29-latin-america-caribbean
+independence_group: book_ch29-latin-america-caribbean
+evidence:
+- evidence_id: evd-pre-eppens-stamp-convention-001
+  field: 创作过程/惯例
+  source_id: ch29-latin-america-caribbean
+  source_span: L411
+  original_quote: 在彭斯之前，墨西哥和大部分国家一样，采用将名人肖像印制在邮票上的保守方式进行设计。
+  claim_scope: basic_fact
+  accessed_date: null

@@ -1,0 +1,32 @@
+# 证据表 · van-doren-rideout-toledo
+# 生成：scripts/build_evidence.py（evidence_id / source_id / source_span / original_quote 不要手改）
+# 手填：field =「<字段组>/<项目>」，claim_scope = 五级之一
+# 空 field 或空 claim_scope 视为未登记，check_evidence.py 报 E。
+schema_version: 1
+kind: evidence-table
+ku_id: institutions/van-doren-rideout-toledo.md
+ku_type: institution
+doc_id: ch28-united-states
+independence_group: book_ch28-united-states
+evidence:
+- evidence_id: evd-van-doren-rideout-toledo-001
+  field: 基本信息/时间
+  source_id: ch28-united-states
+  source_span: L391
+  original_quote: 20世纪30年代初在纽约之外的地方成立设计事务所的设计师还有哈罗德·凡·杜伦（Harold Van Doren, 1895—1957）和约翰·戈登·里德奥特（John Gordon Rideout, 1898—1951），他们1933年在俄亥俄州的托莱多开设事务所。
+  claim_scope: basic_fact
+  accessed_date: null
+- evidence_id: evd-van-doren-rideout-toledo-002
+  field: 创作过程/创办
+  source_id: ch28-united-states
+  source_span: L391
+  original_quote: 这也许是中西部地区的第一家顾问设计事务所，凡·杜伦和里德奥特吸引了大批本地和附近区域的客户，其中包括托莱多量器公司，它过去曾拒绝了诺曼·贝尔·盖迪斯大胆的产品和工厂设计。
+  claim_scope: basic_fact
+  accessed_date: null
+- evidence_id: evd-van-doren-rideout-toledo-003
+  field: 创作过程/产品
+  source_id: ch28-united-states
+  source_span: L391
+  original_quote: 另一家托莱多的公司是美国国家公司（American National Company），他们设计了一系列流线型的儿童滑板车、小手推车和三轮车，20世纪30年代初投放市场时，正是流线型开始被用于各种形式的交通工具的时候。
+  claim_scope: basic_fact
+  accessed_date: null

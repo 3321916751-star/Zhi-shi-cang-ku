@@ -1,0 +1,39 @@
+# 证据表 · central-eastern-europe-national-identity
+# 生成：scripts/build_evidence.py（evidence_id / source_id / source_span / original_quote 不要手改）
+# 手填：field =「<字段组>/<项目>」，claim_scope = 五级之一
+# 空 field 或空 claim_scope 视为未登记，check_evidence.py 报 E。
+schema_version: 1
+kind: evidence-table
+ku_id: terms/central-eastern-europe-national-identity.md
+ku_type: term
+doc_id: ch25-central-eastern-europe
+independence_group: book_ch25-central-eastern-europe
+evidence:
+- evidence_id: evd-central-eastern-europe-national-identity-001
+  field: 基本信息/性质
+  source_id: ch25-central-eastern-europe
+  source_span: L11
+  original_quote: 夹在西边更强大的国家和东边新兴的苏联间，陷于民族、宗教与阶级的矛盾中，中东欧没有任何一个国家可以在整个两次世界大战间期保持民主政体，即使是捷克斯洛伐克的民主政体也仅运行到1938年。
+  claim_scope: basic_fact
+  accessed_date: null
+- evidence_id: evd-central-eastern-europe-national-identity-002
+  field: 创作过程/民族主义
+  source_id: ch25-central-eastern-europe
+  source_span: L13
+  original_quote: 民族主义比多元主义更为重要，而那些不容易被归入民族主义范畴的群体一般被边缘化或被压迫。
+  claim_scope: basic_fact
+  accessed_date: null
+- evidence_id: evd-central-eastern-europe-national-identity-003
+  field: 创作过程/认同
+  source_id: ch25-central-eastern-europe
+  source_span: L13
+  original_quote: 创建国家认同通常意味着基于传统的文化形式——不管是通过建筑、装饰艺术、音乐、纯艺术或是文学进行表达——而不是拥抱具有现代性的信文化形式。
+  claim_scope: basic_fact
+  accessed_date: null
+- evidence_id: evd-central-eastern-europe-national-identity-004
+  field: 创作过程/现代主义
+  source_id: ch25-central-eastern-europe
+  source_span: L13
+  original_quote: 然而，现代主义仍出现在一些新国家中前卫艺术家和理论家的狭小飞地内，以及那些从同时代的德、法潮流和部分苏联先锋文化中汲取灵感的功能主义设计师那里。
+  claim_scope: basic_fact
+  accessed_date: null

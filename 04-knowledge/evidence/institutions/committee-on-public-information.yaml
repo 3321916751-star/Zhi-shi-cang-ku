@@ -1,0 +1,32 @@
+# 证据表 · committee-on-public-information
+# 生成：scripts/build_evidence.py（evidence_id / source_id / source_span / original_quote 不要手改）
+# 手填：field =「<字段组>/<项目>」，claim_scope = 五级之一
+# 空 field 或空 claim_scope 视为未登记，check_evidence.py 报 E。
+schema_version: 1
+kind: evidence-table
+ku_id: institutions/committee-on-public-information.md
+ku_type: institution
+doc_id: ch19-first-world-war
+independence_group: book_ch19-first-world-war
+evidence:
+- evidence_id: evd-committee-on-public-information-001
+  field: 基本信息/成立
+  source_id: ch19-first-world-war
+  source_span: L78
+  original_quote: 1917年宣战后，美国政府立即成立了一个综合性的宣传机构——公共信息委员会（Committee on Public Information），以促进战争宣传。
+  claim_scope: basic_fact
+  accessed_date: null
+- evidence_id: evd-committee-on-public-information-002
+  field: 创作过程/领导
+  source_id: ch19-first-world-war
+  source_span: L78
+  original_quote: 机构由记者乔治·克瑞尔（George Creel, 1876—1953年）率领，该委员会由大约20个部门组成，覆盖所有媒体报纸和杂志上的广告、公共演讲、漫画和电影。
+  claim_scope: basic_fact
+  accessed_date: null
+- evidence_id: evd-committee-on-public-information-003
+  field: 评价与研究/产出
+  source_id: ch19-first-world-war
+  source_span: L78
+  original_quote: 尽管美国是最后一个加入战争的大国，但其制作的海报比其他任何国家都多，估计高达2,500幅。
+  claim_scope: basic_fact
+  accessed_date: null

@@ -1,0 +1,32 @@
+# 证据表 · mauzan-studio-buenos-aires
+# 生成：scripts/build_evidence.py（evidence_id / source_id / source_span / original_quote 不要手改）
+# 手填：field =「<字段组>/<项目>」，claim_scope = 五级之一
+# 空 field 或空 claim_scope 视为未登记，check_evidence.py 报 E。
+schema_version: 1
+kind: evidence-table
+ku_id: institutions/mauzan-studio-buenos-aires.md
+ku_type: institution
+doc_id: ch30-latin-america-south
+independence_group: book_ch30-latin-america-south
+evidence:
+- evidence_id: evd-mauzan-studio-buenos-aires-001
+  field: 创作过程/驻留
+  source_id: ch30-latin-america-south
+  source_span: L279
+  original_quote: 马泽西在1927年抵达布宜诺斯艾利斯，并在此一直待到1932年。
+  claim_scope: basic_fact
+  accessed_date: null
+- evidence_id: evd-mauzan-studio-buenos-aires-002
+  field: 创作过程/工作室
+  source_id: ch30-latin-america-south
+  source_span: L279
+  original_quote: 他建立了一个名为“马泽西海报出版社”（Editorial Affiches Mauzan）的工作室，正是在这里，他与曾在其米兰工作室 一起共事过的前学生，意大利海报艺术家吉诺·波卡西莱（Gino Boccasile, 1901—1952）进行了一小段时期的合作。
+  claim_scope: basic_fact
+  accessed_date: null
+- evidence_id: evd-mauzan-studio-buenos-aires-003
+  field: 创作过程/波卡西莱
+  source_id: ch30-latin-america-south
+  source_span: L279
+  original_quote: 波卡西莱是墨索里尼的支持者，并且因为他海报中所描绘的享受各种当代产品的俊男靓女，而在意大利十分出名。
+  claim_scope: basic_fact
+  accessed_date: null

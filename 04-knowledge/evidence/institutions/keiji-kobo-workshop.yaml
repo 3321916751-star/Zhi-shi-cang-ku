@@ -1,0 +1,39 @@
+# 证据表 · keiji-kobo-workshop
+# 生成：scripts/build_evidence.py（evidence_id / source_id / source_span / original_quote 不要手改）
+# 手填：field =「<字段组>/<项目>」，claim_scope = 五级之一
+# 空 field 或空 claim_scope 视为未登记，check_evidence.py 报 E。
+schema_version: 1
+kind: evidence-table
+ku_id: institutions/keiji-kobo-workshop.md
+ku_type: institution
+doc_id: ch36-asia-japan
+independence_group: book_ch36-asia-japan
+evidence:
+- evidence_id: evd-keiji-kobo-workshop-001
+  field: 创作过程/成立
+  source_id: ch36-asia-japan
+  source_span: L69
+  original_quote: 1928年10月，工业艺术研究所成立短短几个月后，东京艺术与技术高校室内设计教授藏田周忠（Kurata Chitata，1895—1966）便成立了一个新的设计工作室，名为形而工坊（Keiji Kobo）。
+  claim_scope: basic_fact
+  accessed_date: null
+- evidence_id: evd-keiji-kobo-workshop-002
+  field: 创作过程/邮购
+  source_id: ch36-asia-japan
+  source_span: L71
+  original_quote: 通过在《主妇手册》等畅销女性杂志上推广邮购标准化家具，他们希望扩大业内行家以外的受众群。
+  claim_scope: basic_fact
+  accessed_date: null
+- evidence_id: evd-keiji-kobo-workshop-003
+  field: 创作过程/椅子
+  source_id: ch36-asia-japan
+  source_span: L71
+  original_quote: 那时候的椅子设计趋向于采用简单的线条构造和木质框架，并结合座椅的特点，有时候采用藤条的靠背，有时候则是编织的亚麻靠背。
+  claim_scope: basic_fact
+  accessed_date: null
+- evidence_id: evd-keiji-kobo-workshop-004
+  field: 创作过程/影响
+  source_id: ch36-asia-japan
+  source_span: L71
+  original_quote: 然而，很大程度上因为没有分销系统、市场和使用地，形而工坊的设计作品并未大批量生产，但它们却被保存下来，成为了日本现代主义艺术家敏锐性的象征，它的生产技术也对二战后的日本设计师产生了深远的影响。
+  claim_scope: basic_fact
+  accessed_date: null

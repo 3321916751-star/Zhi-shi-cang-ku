@@ -1,0 +1,18 @@
+# 证据表 · madeleine-vionnet
+# 生成：scripts/build_evidence.py（evidence_id / source_id / source_span / original_quote 不要手改）
+# 手填：field =「<字段组>/<项目>」，claim_scope = 五级之一
+# 空 field 或空 claim_scope 视为未登记，check_evidence.py 报 E。
+schema_version: 1
+kind: evidence-table
+ku_id: persons/madeleine-vionnet.md
+ku_type: person
+doc_id: ch22-france
+independence_group: book_ch22-france
+evidence:
+- evidence_id: evd-madeleine-vionnet-001
+  field: 基本信息/身份
+  source_id: ch22-france
+  source_span: L70
+  original_quote: 一位设计有造型感的服装的先锋设计师女裁缝马德琳·维奥（Madeleine Vionnet, 1876—1975）和女帽商人艾格尼丝夫人（生卒不详）委托让·杜南设计了许多家具。
+  claim_scope: basic_fact
+  accessed_date: null

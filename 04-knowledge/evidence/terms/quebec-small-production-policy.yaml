@@ -1,0 +1,32 @@
+# 证据表 · quebec-small-production-policy
+# 生成：scripts/build_evidence.py（evidence_id / source_id / source_span / original_quote 不要手改）
+# 手填：field =「<字段组>/<项目>」，claim_scope = 五级之一
+# 空 field 或空 claim_scope 视为未登记，check_evidence.py 报 E。
+schema_version: 1
+kind: evidence-table
+ku_id: terms/quebec-small-production-policy.md
+ku_type: term
+doc_id: ch31-commonwealth
+independence_group: book_ch31-commonwealth
+evidence:
+- evidence_id: evd-quebec-small-production-policy-001
+  field: 创作过程/政策
+  source_id: ch31-commonwealth
+  source_span: L19
+  original_quote: 在两次世界大战期间，魁北克信奉一种独立的经济发展政策：大力倡导手工业和小规模生产，而非批量生产。
+  claim_scope: basic_fact
+  accessed_date: null
+- evidence_id: evd-quebec-small-production-policy-002
+  field: 创作过程/合作
+  source_id: ch31-commonwealth
+  source_span: L19
+  original_quote: 结果是，相比于安大略省和以英语为母语的加拿大其他地区的企业家，魁北克省的企业家与寻求建立子公司或出售专利的美国公司展开的合作就要少得多了。
+  claim_scope: basic_fact
+  accessed_date: null
+- evidence_id: evd-quebec-small-production-policy-003
+  field: 创作过程/萧条
+  source_id: ch31-commonwealth
+  source_span: L19
+  original_quote: 不过，在大萧条期间，整个国家的工业和原材料生产都遭受了打击，直到1939年经济才略有复苏。
+  claim_scope: basic_fact
+  accessed_date: null

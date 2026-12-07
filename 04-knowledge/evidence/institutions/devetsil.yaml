@@ -1,0 +1,32 @@
+# 证据表 · devetsil
+# 生成：scripts/build_evidence.py（evidence_id / source_id / source_span / original_quote 不要手改）
+# 手填：field =「<字段组>/<项目>」，claim_scope = 五级之一
+# 空 field 或空 claim_scope 视为未登记，check_evidence.py 报 E。
+schema_version: 1
+kind: evidence-table
+ku_id: institutions/devetsil.md
+ku_type: institution
+doc_id: ch25-central-eastern-europe
+independence_group: book_ch25-central-eastern-europe
+evidence:
+- evidence_id: evd-devetsil-001
+  field: 基本信息/性质
+  source_id: ch25-central-eastern-europe
+  source_span: L57
+  original_quote: 战争期间捷克最有影响的先锋运动由德夫采勒（Devětsil）协会引领，其由布拉格的先锋艺术家组成，其创始人是艺术家、排版家和理论家卡雷尔·泰格（Karel Teige, 1900—1951）。
+  claim_scope: basic_fact
+  accessed_date: null
+- evidence_id: evd-devetsil-002
+  field: 创作过程/理论
+  source_id: ch25-central-eastern-europe
+  source_span: L57
+  original_quote: 多年以来德夫采勒没有一个统一的理论基础，但在泰格的促进下，成员们开始发展美学理论并以宣言形式进行传播。
+  claim_scope: basic_fact
+  accessed_date: null
+- evidence_id: evd-devetsil-003
+  field: 创作过程/首宣言
+  source_id: ch25-central-eastern-europe
+  source_span: L57
+  original_quote: 第一个宣言鼓励艺术家更深入地观察普通物件中的诗性。
+  claim_scope: basic_fact
+  accessed_date: null

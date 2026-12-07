@@ -1,0 +1,39 @@
+# 证据表 · c37-seg-024
+# 生成：scripts/build_evidence.py（evidence_id / source_id / source_span / original_quote 不要手改）
+# 手填：field =「<字段组>/<项目>」，claim_scope = 五级之一
+# 空 field 或空 claim_scope 视为未登记，check_evidence.py 报 E。
+schema_version: 1
+kind: evidence-table
+ku_id: events/c37-seg-024.md
+ku_type: event
+doc_id: ch37-second-world-war
+independence_group: book_ch37-second-world-war
+evidence:
+- evidence_id: evd-c37-seg-024-001
+  field: 创作过程/要点1
+  source_id: ch37-second-world-war
+  source_span: L61
+  original_quote: 楚泽建议德国航空研究中心制造一个更大的计算机，并得到了支持，新机型Z3就此问世。
+  claim_scope: basic_fact
+  accessed_date: null
+- evidence_id: evd-c37-seg-024-002
+  field: 创作过程/要点2
+  source_id: ch37-second-world-war
+  source_span: L61
+  original_quote: 但是由于存储能力的不足，Z3在常规运行时失败了。
+  claim_scope: basic_fact
+  accessed_date: null
+- evidence_id: evd-c37-seg-024-003
+  field: 创作过程/要点3
+  source_id: ch37-second-world-war
+  source_span: L61
+  original_quote: 于是楚泽开始了新计算机Z4的制造，但是新机体毁于1944年的盟军轰炸。
+  claim_scope: basic_fact
+  accessed_date: null
+- evidence_id: evd-c37-seg-024-004
+  field: 创作过程/要点4
+  source_id: ch37-second-world-war
+  source_span: L61
+  original_quote: 他还建了一个中继机S1，在赫舍尔父子公司使用了35个女性控制员，这一发明犹如一枚飞行炸弹横空问世。
+  claim_scope: basic_fact
+  accessed_date: null

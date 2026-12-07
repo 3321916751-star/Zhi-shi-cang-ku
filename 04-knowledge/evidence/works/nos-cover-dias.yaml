@@ -1,0 +1,53 @@
+# 证据表 · nos-cover-dias
+# 生成：scripts/build_evidence.py（evidence_id / source_id / source_span / original_quote 不要手改）
+# 手填：field =「<字段组>/<项目>」，claim_scope = 五级之一
+# 空 field 或空 claim_scope 视为未登记，check_evidence.py 报 E。
+schema_version: 1
+kind: evidence-table
+ku_id: works/nos-cover-dias.md
+ku_type: work
+doc_id: ch29-latin-america-caribbean
+independence_group: book_ch29-latin-america-caribbean
+evidence:
+- evidence_id: evd-nos-cover-dias-001
+  field: 创作过程/影响
+  source_id: ch29-latin-america-caribbean
+  source_span: L557
+  original_quote: 新艺术运动及偶尔来自威廉·莫里斯工艺美术运动的美学极大地影响了书籍封面和某些版面布局的设计。
+  claim_scope: basic_fact
+  accessed_date: null
+- evidence_id: evd-nos-cover-dias-002
+  field: 创作过程/体现
+  source_id: ch29-latin-america-caribbean
+  source_span: L557
+  original_quote: 这一点在费尔南多·科里亚·迪亚士为吉列尔梅·达尔梅达（Guilherme d'Almeida）出版于1917年的诗集《我们》（Nos）所设计的封面和排版上得到了很明显的体现。
+  claim_scope: basic_fact
+  accessed_date: null
+- evidence_id: evd-nos-cover-dias-003
+  field: 创作过程/参照
+  source_id: ch29-latin-america-caribbean
+  source_span: L557
+  original_quote: 这个封面能让人想起美国工艺美术运动风格的设计师威尔·布拉德利（Will Bradley）的设计作品以及奥博利·比亚兹莱的绘画风格。
+  claim_scope: basic_fact
+  accessed_date: null
+- evidence_id: evd-nos-cover-dias-004
+  field: 创作过程/图形
+  source_id: ch29-latin-america-caribbean
+  source_span: L557
+  original_quote: 封面的标题使用了红色装饰性字体，通过黑白的强烈对比，勾勒出一位以悲剧姿态呈现的女人。
+  claim_scope: basic_fact
+  accessed_date: null
+- evidence_id: evd-nos-cover-dias-005
+  field: 创作过程/字体
+  source_id: ch29-latin-america-caribbean
+  source_span: L557
+  original_quote: 同时，作者的名字也是用风格化的中世纪字体绘制的。
+  claim_scope: basic_fact
+  accessed_date: null
+- evidence_id: evd-nos-cover-dias-006
+  field: 创作过程/版面
+  source_id: ch29-latin-america-caribbean
+  source_span: L557
+  original_quote: 文字布局的间隔很宽，也有着大量的留白布局，装饰性的首字母或许也能在威廉·莫里斯的凯尔姆斯科特出版社的图书中找到。
+  claim_scope: basic_fact
+  accessed_date: null

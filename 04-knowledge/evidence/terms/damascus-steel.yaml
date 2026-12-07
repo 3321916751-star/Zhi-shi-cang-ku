@@ -1,0 +1,25 @@
+# 证据表 · damascus-steel
+# 生成：scripts/build_evidence.py（evidence_id / source_id / source_span / original_quote 不要手改）
+# 手填：field =「<字段组>/<项目>」，claim_scope = 五级之一
+# 空 field 或空 claim_scope 视为未登记，check_evidence.py 报 E。
+schema_version: 1
+kind: evidence-table
+ku_id: terms/damascus-steel.md
+ku_type: term
+doc_id: ch05-asia-africa-americas
+independence_group: book_ch05-asia-africa-americas
+evidence:
+- evidence_id: evd-damascus-steel-001
+  field: 基本信息/年代
+  source_id: ch05-asia-africa-americas
+  source_span: L149
+  original_quote: 然而，早在公元200年，这个国家已经发展出了生产优质钢的技术，并与古老的欧洲、中国和阿拉伯世界广泛进行贸易，这种钢被称作大马士革钢（Damascus steel）。
+  claim_scope: basic_fact
+  accessed_date: null
+- evidence_id: evd-damascus-steel-002
+  field: 历史用法/产品
+  source_id: ch05-asia-africa-americas
+  source_span: L149
+  original_quote: 印度工匠成为生产匕首和不同种类钢刃剑的专家，印度大马士革作坊生产的剑远销国外。
+  claim_scope: basic_fact
+  accessed_date: null

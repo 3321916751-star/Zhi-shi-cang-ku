@@ -1,0 +1,25 @@
+# 证据表 · paul-emile-borduas
+# 生成：scripts/build_evidence.py（evidence_id / source_id / source_span / original_quote 不要手改）
+# 手填：field =「<字段组>/<项目>」，claim_scope = 五级之一
+# 空 field 或空 claim_scope 视为未登记，check_evidence.py 报 E。
+schema_version: 1
+kind: evidence-table
+ku_id: persons/paul-emile-borduas.md
+ku_type: person
+doc_id: ch31-commonwealth
+independence_group: book_ch31-commonwealth
+evidence:
+- evidence_id: evd-paul-emile-borduas-001
+  field: 创作过程/教学
+  source_id: ch31-commonwealth
+  source_span: L53
+  original_quote: 保罗-埃米尔·博尔多斯（Paul-Émile Borduas, 1905—1960）于1935年至1937年间从事绘画教学，他强调家具视觉呈现和装饰品设计所需的技能。
+  claim_scope: basic_fact
+  accessed_date: null
+- evidence_id: evd-paul-emile-borduas-002
+  field: 创作过程/强调
+  source_id: ch31-commonwealth
+  source_span: L53
+  original_quote: 保罗是一名画家，在第二次世界大战之后，成为了魁北克抽象艺术学院的有力领导人。
+  claim_scope: basic_fact
+  accessed_date: null

@@ -1,0 +1,53 @@
+# 证据表 · new-york-world-fair-1939
+# 生成：scripts/build_evidence.py（evidence_id / source_id / source_span / original_quote 不要手改）
+# 手填：field =「<字段组>/<项目>」，claim_scope = 五级之一
+# 空 field 或空 claim_scope 视为未登记，check_evidence.py 报 E。
+schema_version: 1
+kind: evidence-table
+ku_id: events/new-york-world-fair-1939.md
+ku_type: event
+doc_id: ch31-commonwealth
+independence_group: book_ch31-commonwealth
+evidence:
+- evidence_id: evd-new-york-world-fair-1939-001
+  field: 创作过程/展馆
+  source_id: ch31-commonwealth
+  source_span: L175
+  original_quote: 而在1939年的纽约世界博览会上，加拿大馆看起来体面多了，它是独立式的，其内部设计更具有企图性，充分展示了加拿大人的日常生活和丰富的资源。
+  claim_scope: basic_fact
+  accessed_date: null
+- evidence_id: evd-new-york-world-fair-1939-002
+  field: 创作过程/威廉姆斯
+  source_id: ch31-commonwealth
+  source_span: L175
+  original_quote: 威廉姆斯（W.F.Williams，生卒不详）设计了一个暂可称为现代主义风格的展馆，这种风格体现在入口处的四根柱子和整个建筑所呈现的直线的厚重体量上。
+  claim_scope: basic_fact
+  accessed_date: null
+- evidence_id: evd-new-york-world-fair-1939-003
+  field: 创作过程/克罗卡特
+  source_id: ch31-commonwealth
+  source_span: L175
+  original_quote: 内部展品是由詹姆斯·克罗卡特（James Crockart, 1885—1974）指导的，他是一名蒙特利尔的商业艺术家、画家和蚀刻师。
+  claim_scope: basic_fact
+  accessed_date: null
+- evidence_id: evd-new-york-world-fair-1939-004
+  field: 创作过程/展示
+  source_id: ch31-commonwealth
+  source_span: L175
+  original_quote: 展览将重点放在对全景图、动画地图、立体景观和蒙太奇照片的展示上，以期吸引更多美国游客和商人造访加拿大。
+  claim_scope: basic_fact
+  accessed_date: null
+- evidence_id: evd-new-york-world-fair-1939-005
+  field: 创作过程/地图
+  source_id: ch31-commonwealth
+  source_span: L175
+  original_quote: 其中有一幅大型彩色地图，或许反映了克罗卡特的蚀刻师背景，他用锃亮的铜金属描绘出航空路线、皇家骑警前哨所、田野和矿区。
+  claim_scope: basic_fact
+  accessed_date: null
+- evidence_id: evd-new-york-world-fair-1939-006
+  field: 创作过程/缺席
+  source_id: ch31-commonwealth
+  source_span: L175
+  original_quote: 但在展览上几乎没有展示工业产品。
+  claim_scope: basic_fact
+  accessed_date: null

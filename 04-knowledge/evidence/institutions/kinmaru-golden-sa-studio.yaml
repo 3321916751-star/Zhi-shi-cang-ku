@@ -1,0 +1,39 @@
+# 证据表 · kinmaru-golden-sa-studio
+# 生成：scripts/build_evidence.py（evidence_id / source_id / source_span / original_quote 不要手改）
+# 手填：field =「<字段组>/<项目>」，claim_scope = 五级之一
+# 空 field 或空 claim_scope 视为未登记，check_evidence.py 报 E。
+schema_version: 1
+kind: evidence-table
+ku_id: institutions/kinmaru-golden-sa-studio.md
+ku_type: institution
+doc_id: ch36-asia-japan
+independence_group: book_ch36-asia-japan
+evidence:
+- evidence_id: evd-kinmaru-golden-sa-studio-001
+  field: 创作过程/撼动
+  source_id: ch36-asia-japan
+  source_span: L399
+  original_quote: 到20世纪20年代中期，摄影开始撼动插画与图标在广告中的地位。
+  claim_scope: basic_fact
+  accessed_date: null
+- evidence_id: evd-kinmaru-golden-sa-studio-002
+  field: 创作过程/成立
+  source_id: ch36-asia-japan
+  source_span: L399
+  original_quote: 1926年，摄影家金丸（1900—1977）与杉浦康平一起成立了日本第一家商业摄影工作室“金瑞沙”。
+  claim_scope: basic_fact
+  accessed_date: null
+- evidence_id: evd-kinmaru-golden-sa-studio-003
+  field: 创作过程/蒙太奇
+  source_id: ch36-asia-japan
+  source_span: L399
+  original_quote: 接手经营工作室后，金丸采用许多当时德国风靡一时的 广告手法，开始采用蒙太奇照片手法，利用不同的角度、灯光效果和焦距来创造不同的意境。
+  claim_scope: basic_fact
+  accessed_date: null
+- evidence_id: evd-kinmaru-golden-sa-studio-004
+  field: 创作过程/客户
+  source_id: ch36-asia-japan
+  source_span: L399
+  original_quote: 当时他的客户包括森永制果、山佐酱油以及花王肥皂公司。
+  claim_scope: basic_fact
+  accessed_date: null

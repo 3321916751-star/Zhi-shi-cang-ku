@@ -1,0 +1,32 @@
+# 证据表 · loewy-broadway-consultancy
+# 生成：scripts/build_evidence.py（evidence_id / source_id / source_span / original_quote 不要手改）
+# 手填：field =「<字段组>/<项目>」，claim_scope = 五级之一
+# 空 field 或空 claim_scope 视为未登记，check_evidence.py 报 E。
+schema_version: 1
+kind: evidence-table
+ku_id: persons/loewy-broadway-consultancy.md
+ku_type: person
+doc_id: ch28-united-states
+independence_group: book_ch28-united-states
+evidence:
+- evidence_id: evd-loewy-broadway-consultancy-001
+  field: 创作过程/咨询
+  source_id: ch28-united-states
+  source_span: L625
+  original_quote: GG-I项目后，罗维与铁路续签了合同，为从观景车厢、火车站到菜单封面和茶包标签的各种项目提供视觉设计咨询。
+  claim_scope: basic_fact
+  accessed_date: null
+- evidence_id: evd-loewy-broadway-consultancy-002
+  field: 创作过程/S-I
+  source_id: ch28-united-states
+  source_span: L625
+  original_quote: 1935年，罗维为子弹头蒸汽火车S-I绘制了一些表达他的设计基础的效果图。
+  claim_scope: basic_fact
+  accessed_date: null
+- evidence_id: evd-loewy-broadway-consultancy-003
+  field: 创作过程/S-I
+  source_id: ch28-united-states
+  source_span: L625
+  original_quote: 它1938年投入使用，1939年至1940年纽约世博会上成为了宾夕法尼亚铁路公司展览的一部分。
+  claim_scope: basic_fact
+  accessed_date: null

@@ -1,0 +1,32 @@
+# 证据表 · warsaw-school-of-fine-arts
+# 生成：scripts/build_evidence.py（evidence_id / source_id / source_span / original_quote 不要手改）
+# 手填：field =「<字段组>/<项目>」，claim_scope = 五级之一
+# 空 field 或空 claim_scope 视为未登记，check_evidence.py 报 E。
+schema_version: 1
+kind: evidence-table
+ku_id: institutions/warsaw-school-of-fine-arts.md
+ku_type: institution
+doc_id: ch25-central-eastern-europe
+independence_group: book_ch25-central-eastern-europe
+evidence:
+- evidence_id: evd-warsaw-school-of-fine-arts-001
+  field: 基本信息/成立
+  source_id: ch25-central-eastern-europe
+  source_span: L310
+  original_quote: 一所私立学校于1904年正式成立，包括一个由许多杰出艺术家组成的小学院，卡罗尔·蒂奇便是其中一位。
+  claim_scope: basic_fact
+  accessed_date: null
+- evidence_id: evd-warsaw-school-of-fine-arts-002
+  field: 创作过程/作坊
+  source_id: ch25-central-eastern-europe
+  source_span: L310
+  original_quote: 建立之初是对应用艺术和美术的承诺，到1970年，两家应用艺术作坊开始设计灯具、地毯、陶瓷和平面广告。
+  claim_scope: basic_fact
+  accessed_date: null
+- evidence_id: evd-warsaw-school-of-fine-arts-003
+  field: 创作过程/独立后
+  source_id: ch25-central-eastern-europe
+  source_span: L314
+  original_quote: 有些人在华沙美术学校就职，该校于1922年被政府接管，并在十年后获得学院地位。
+  claim_scope: basic_fact
+  accessed_date: null

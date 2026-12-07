@@ -1,0 +1,25 @@
+# 证据表 · medina-angarita-reforms
+# 生成：scripts/build_evidence.py（evidence_id / source_id / source_span / original_quote 不要手改）
+# 手填：field =「<字段组>/<项目>」，claim_scope = 五级之一
+# 空 field 或空 claim_scope 视为未登记，check_evidence.py 报 E。
+schema_version: 1
+kind: evidence-table
+ku_id: events/medina-angarita-reforms.md
+ku_type: event
+doc_id: ch30-latin-america-south
+independence_group: book_ch30-latin-america-south
+evidence:
+- evidence_id: evd-medina-angarita-reforms-001
+  field: 创作过程/接任
+  source_id: ch30-latin-america-south
+  source_span: L402
+  original_quote: 1941年，另一位塔奇拉州的将军伊萨亚斯·梅迪亚纳·安加里塔（Isaias Mediana Angarita）接任了洛佩斯·孔特雷拉斯的职位，其掌权直至第二次世界大战结束。
+  claim_scope: basic_fact
+  accessed_date: null
+- evidence_id: evd-medina-angarita-reforms-002
+  field: 创作过程/政党
+  source_id: ch30-latin-america-south
+  source_span: L402
+  original_quote: 相比于各位前任总统，梅迪亚纳·安加里塔允许政党的自由活动，并推动了部分宪法改革，其中包括赋予妇女投票权。
+  claim_scope: basic_fact
+  accessed_date: null

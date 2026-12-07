@@ -1,0 +1,32 @@
+# 证据表 · biedermeier-furniture
+# 生成：scripts/build_evidence.py（evidence_id / source_id / source_span / original_quote 不要手改）
+# 手填：field =「<字段组>/<项目>」，claim_scope = 五级之一
+# 空 field 或空 claim_scope 视为未登记，check_evidence.py 报 E。
+schema_version: 1
+kind: evidence-table
+ku_id: works/biedermeier-furniture.md
+ku_type: work
+doc_id: ch08-industrial-revolution
+independence_group: book_ch08-industrial-revolution
+evidence:
+- evidence_id: evd-biedermeier-furniture-001
+  field: 创作过程/受众
+  source_id: ch08-industrial-revolution
+  source_span: L638
+  original_quote: 与英国情况类似，中产阶级为新型制造型企业的出现提供了机遇，如为中产阶级设计和制造产品的家具工厂。
+  claim_scope: basic_fact
+  accessed_date: null
+- evidence_id: evd-biedermeier-furniture-002
+  field: 创作过程/源流
+  source_id: ch08-industrial-revolution
+  source_span: L638
+  original_quote: 值得一提的是，在面向中产阶级的家具中有一种比德迈厄风格，其发展一定程度上受到了法国大革命后帝国风格的影响，这与1804年至1815年间拿破仑一世的皇权统治不无关系。
+  claim_scope: source_claim
+  accessed_date: null
+- evidence_id: evd-biedermeier-furniture-003
+  field: 评价与研究/名称
+  source_id: ch08-industrial-revolution
+  source_span: L638
+  original_quote: “比德迈厄”（Biedermeier）这个名称的含义是“朴实、谦逊的迈厄”（Meier，一个通用的德语名字），这种风格多见于1815年至1848年间生产的本土家具。
+  claim_scope: basic_fact
+  accessed_date: null

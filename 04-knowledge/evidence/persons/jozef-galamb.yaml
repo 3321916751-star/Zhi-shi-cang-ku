@@ -1,0 +1,32 @@
+# 证据表 · jozef-galamb
+# 生成：scripts/build_evidence.py（evidence_id / source_id / source_span / original_quote 不要手改）
+# 手填：field =「<字段组>/<项目>」，claim_scope = 五级之一
+# 空 field 或空 claim_scope 视为未登记，check_evidence.py 报 E。
+schema_version: 1
+kind: evidence-table
+ku_id: persons/jozef-galamb.md
+ku_type: person
+doc_id: ch28-united-states
+independence_group: book_ch28-united-states
+evidence:
+- evidence_id: evd-jozef-galamb-001
+  field: 创作过程/加入
+  source_id: ch28-united-states
+  source_span: L479
+  original_quote: 埃德塞尔在设计 A 型车时得到了 1905 年从匈牙利移民到美国的工程师约瑟夫·加兰（Józef Galamb, 1881—1955）的帮助。
+  claim_scope: basic_fact
+  accessed_date: null
+- evidence_id: evd-jozef-galamb-002
+  field: 创作过程/贡献
+  source_id: ch28-united-states
+  source_span: L479
+  original_quote: 1913 年他负责规划公司产品线，设计了 T 型车的许多部分。
+  claim_scope: basic_fact
+  accessed_date: null
+- evidence_id: evd-jozef-galamb-003
+  field: 创作过程/参与
+  source_id: ch28-united-states
+  source_span: L479
+  original_quote: 随后，他参与了福特 V-8 型车的设计，这是 A 型车的改进车型，1932 年开始生产。
+  claim_scope: basic_fact
+  accessed_date: null

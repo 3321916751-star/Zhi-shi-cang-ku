@@ -1,0 +1,32 @@
+# 证据表 · c37-seg-169
+# 生成：scripts/build_evidence.py（evidence_id / source_id / source_span / original_quote 不要手改）
+# 手填：field =「<字段组>/<项目>」，claim_scope = 五级之一
+# 空 field 或空 claim_scope 视为未登记，check_evidence.py 报 E。
+schema_version: 1
+kind: evidence-table
+ku_id: works/c37-seg-169.md
+ku_type: work
+doc_id: ch37-second-world-war
+independence_group: book_ch37-second-world-war
+evidence:
+- evidence_id: evd-c37-seg-169-001
+  field: 创作过程/要点1
+  source_id: ch37-second-world-war
+  source_span: L459
+  original_quote: 到了 1939 年，凭借发达的航空工业，美国的民用航空在世界上已经处于领先地位，但是在军用飞机的设计和生产方面依然落后于德国、英国和日本。
+  claim_scope: basic_fact
+  accessed_date: null
+- evidence_id: evd-c37-seg-169-002
+  field: 创作过程/要点2
+  source_id: ch37-second-world-war
+  source_span: L459
+  original_quote: 然而美国在进入战争以后，即将发展的差距缩小了。
+  claim_scope: basic_fact
+  accessed_date: null
+- evidence_id: evd-c37-seg-169-003
+  field: 创作过程/要点3
+  source_id: ch37-second-world-war
+  source_span: L459
+  original_quote: 在第二次世界大战的早期，格鲁曼飞机工程公司（Grumman Aircraft）生产的 “F4F 野猫”（F4F Wildcat）成为了太平洋战场的主要战斗机，但是它在速度上明显不如更加灵活的三菱零式战斗机，这促使格鲁曼公司开发了改进版本“F6F地狱猫战斗机”（F6F Hellcat），这款更大的飞机可以携带更多的燃料和弹药且速度还比零式要快，因此在对敌战斗中取得了相当大的成功。
+  claim_scope: basic_fact
+  accessed_date: null

@@ -1,0 +1,18 @@
+# 证据表 · monotype-classical-revival
+# 生成：scripts/build_evidence.py（evidence_id / source_id / source_span / original_quote 不要手改）
+# 手填：field =「<字段组>/<项目>」，claim_scope = 五级之一
+# 空 field 或空 claim_scope 视为未登记，check_evidence.py 报 E。
+schema_version: 1
+kind: evidence-table
+ku_id: works/monotype-classical-revival.md
+ku_type: work
+doc_id: ch23-britain
+independence_group: book_ch23-britain
+evidence:
+- evidence_id: evd-monotype-classical-revival-001
+  field: 创作过程/做法
+  source_id: ch23-britain
+  source_span: L345
+  original_quote: 为了达到这个目的，他在机器设置中重新使用许多古典字体，这些字体有巴斯克维尔（Baskerville）、福尼尔（Fournier）、本博体（Bembo）和瓦尔鲍姆（Walbaum）四种字体。
+  claim_scope: basic_fact
+  accessed_date: null

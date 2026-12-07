@@ -1,0 +1,25 @@
+# 证据表 · uruguay-circulo-1923-curriculum
+# 生成：scripts/build_evidence.py（evidence_id / source_id / source_span / original_quote 不要手改）
+# 手填：field =「<字段组>/<项目>」，claim_scope = 五级之一
+# 空 field 或空 claim_scope 视为未登记，check_evidence.py 报 E。
+schema_version: 1
+kind: evidence-table
+ku_id: events/uruguay-circulo-1923-curriculum.md
+ku_type: event
+doc_id: ch30-latin-america-south
+independence_group: book_ch30-latin-america-south
+evidence:
+- evidence_id: evd-uruguay-circulo-1923-curriculum-001
+  field: 创作过程/停课
+  source_id: ch30-latin-america-south
+  source_span: L454
+  original_quote: 直到1923年，“美术圈”为了专注于纯艺术，不再开设由没有工业经验的艺术家所教授的 装饰艺术课程。
+  claim_scope: basic_fact
+  accessed_date: null
+- evidence_id: evd-uruguay-circulo-1923-curriculum-002
+  field: 创作过程/教学
+  source_id: ch30-latin-america-south
+  source_span: L454
+  original_quote: 艺术家们授课以绘画技能为主，正如英国设计学院的教员早期所做的那样，学生们从中学会了描绘自然形态，如叶子和花朵以及鸟类、哺乳动物和昆虫。
+  claim_scope: basic_fact
+  accessed_date: null

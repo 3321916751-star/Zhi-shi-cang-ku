@@ -1,0 +1,32 @@
+# 证据表 · mexican-revolution-1910
+# 生成：scripts/build_evidence.py（evidence_id / source_id / source_span / original_quote 不要手改）
+# 手填：field =「<字段组>/<项目>」，claim_scope = 五级之一
+# 空 field 或空 claim_scope 视为未登记，check_evidence.py 报 E。
+schema_version: 1
+kind: evidence-table
+ku_id: events/mexican-revolution-1910.md
+ku_type: event
+doc_id: ch29-latin-america-caribbean
+independence_group: book_ch29-latin-america-caribbean
+evidence:
+- evidence_id: evd-mexican-revolution-1910-001
+  field: 创作过程/诱因
+  source_id: ch29-latin-america-caribbean
+  source_span: L182
+  original_quote: 墨西哥革命的一个主要诱因是失地大众的贫困状况。
+  claim_scope: basic_fact
+  accessed_date: null
+- evidence_id: evd-mexican-revolution-1910-002
+  field: 创作过程/领袖
+  source_id: ch29-latin-america-caribbean
+  source_span: L182
+  original_quote: 批评迪亚斯政权的人包括反再选举运动的领袖弗朗西斯科·马德罗（Francisco Madero）和几个叛军领导人，如埃米利亚诺·萨帕塔（Emiliano Zapata）和潘科·维拉（Pancho Villa），他们都指挥着几支游击队伍。
+  claim_scope: basic_fact
+  accessed_date: null
+- evidence_id: evd-mexican-revolution-1910-003
+  field: 创作过程/宪政
+  source_id: ch29-latin-america-caribbean
+  source_span: L186
+  original_quote: 该宪法于 1917 年通过，其中包括赋予政府各种权力，包括重新分配土地，限制天主教会的势力，并为工人提出新的权利。
+  claim_scope: basic_fact
+  accessed_date: null

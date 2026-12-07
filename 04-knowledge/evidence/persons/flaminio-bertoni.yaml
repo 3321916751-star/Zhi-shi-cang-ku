@@ -1,0 +1,32 @@
+# 证据表 · flaminio-bertoni
+# 生成：scripts/build_evidence.py（evidence_id / source_id / source_span / original_quote 不要手改）
+# 手填：field =「<字段组>/<项目>」，claim_scope = 五级之一
+# 空 field 或空 claim_scope 视为未登记，check_evidence.py 报 E。
+schema_version: 1
+kind: evidence-table
+ku_id: persons/flaminio-bertoni.md
+ku_type: person
+doc_id: ch22-france
+independence_group: book_ch22-france
+evidence:
+- evidence_id: evd-flaminio-bertoni-001
+  field: 基本信息/身份
+  source_id: ch22-france
+  source_span: L217
+  original_quote: 这款车的设计师是意大利人弗拉米尼奥·贝托尼（Flaminio Bertoni, 1903—1964），他1931年来到法国加入雪铁龙公司。
+  claim_scope: basic_fact
+  accessed_date: null
+- evidence_id: evd-flaminio-bertoni-002
+  field: 创作过程/方法
+  source_id: ch22-france
+  source_span: L217
+  original_quote: 虽然贝托尼为这款汽车绘制了大量草图，据说他最终根据一个晚上制作的油泥模型完成了最终的车身造型。
+  claim_scope: basic_fact
+  accessed_date: null
+- evidence_id: evd-flaminio-bertoni-003
+  field: 创作过程/作品
+  source_id: ch22-france
+  source_span: L219
+  original_quote: 雪铁龙这款车被称为2CV或“两匹马力”，贝托尼设计的倾斜的线条风格与他的“开路先锋”车（Traction Avant）更丰富的曲线截然不同。
+  claim_scope: basic_fact
+  accessed_date: null

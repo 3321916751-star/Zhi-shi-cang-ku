@@ -1,0 +1,46 @@
+# 证据表 · louis-comfort-tiffany
+# 生成：scripts/build_evidence.py（evidence_id / source_id / source_span / original_quote 不要手改）
+# 手填：field =「<字段组>/<项目>」，claim_scope = 五级之一
+# 空 field 或空 claim_scope 视为未登记，check_evidence.py 报 E。
+schema_version: 1
+kind: evidence-table
+ku_id: persons/louis-comfort-tiffany.md
+ku_type: person
+doc_id: ch12-art-nouveau
+independence_group: book_ch12-art-nouveau
+evidence:
+- evidence_id: evd-louis-comfort-tiffany-001
+  field: 题名/中文名
+  source_id: ch12-art-nouveau
+  source_span: L663
+  original_quote: 他认可美国人如画家、彩绘玻璃艺术家约翰·拉·法奇（John La Farge, 1835—1910年）和装饰艺术企业家路易斯·康福特·蒂芙尼（Louis Comfort Tiffany, 1843—1933年），并宣布了他的信念：“美国，比世界上任何其他国家都明显，是未来艺术最闪耀花朵的注定土壤，它将富有活力而多产。
+  claim_scope: basic_fact
+  accessed_date: null
+- evidence_id: evd-louis-comfort-tiffany-002
+  field: 创作过程/彩绘玻璃
+  source_id: ch12-art-nouveau
+  source_span: L665
+  original_quote: 在19世纪70年代，他开始生产彩绘玻璃方面的设计，1881年，他获得了一项被称作是发光玻璃的专门技术专利。
+  claim_scope: basic_fact
+  accessed_date: null
+- evidence_id: evd-louis-comfort-tiffany-003
+  field: 创作过程/法夫赖尔玻璃
+  source_id: ch12-art-nouveau
+  source_span: L665
+  original_quote: 受1893年哥伦比亚世纪博览会上他自己玻璃设计的成功的鼓励，蒂芙尼开始生产他命名为“法夫赖尔玻璃”（favrile glass）的吹制玻璃产品。
+  claim_scope: basic_fact
+  accessed_date: null
+- evidence_id: evd-louis-comfort-tiffany-004
+  field: 创作过程/产品扩展
+  source_id: ch12-art-nouveau
+  source_span: L665
+  original_quote: 到1900年，在欧洲大获成功之后，蒂芙尼的工作室生产灯和铜件、铁制品、搪瓷、陶瓷和珠宝。
+  claim_scope: basic_fact
+  accessed_date: null
+- evidence_id: evd-louis-comfort-tiffany-005
+  field: 创作过程/自然图案
+  source_id: ch12-art-nouveau
+  source_span: L665
+  original_quote: 如历史学者马丁·埃德尔伯格（Martin Eidelberg）所展示的，在1893到1904年间的蒂 芙尼扩张时期，自然开始支配他对装饰图案的选择。
+  claim_scope: source_claim
+  accessed_date: null

@@ -1,0 +1,32 @@
+# 证据表 · hispano-suiza
+# 生成：scripts/build_evidence.py（evidence_id / source_id / source_span / original_quote 不要手改）
+# 手填：field =「<字段组>/<项目>」，claim_scope = 五级之一
+# 空 field 或空 claim_scope 视为未登记，check_evidence.py 报 E。
+schema_version: 1
+kind: evidence-table
+ku_id: institutions/hispano-suiza.md
+ku_type: institution
+doc_id: ch24-western-southern-europe
+independence_group: book_ch24-western-southern-europe
+evidence:
+- evidence_id: evd-hispano-suiza-001
+  field: 基本信息/成立
+  source_id: ch24-western-southern-europe
+  source_span: L728
+  original_quote: 1902年，生产过La Cuadra汽车的公司发生了所有权变更，并更名为希斯巴诺-苏莎（Hispano-Suiza），但马克依然是公司的首席工程师。
+  claim_scope: basic_fact
+  accessed_date: null
+- evidence_id: evd-hispano-suiza-002
+  field: 创作过程/扩张
+  source_id: ch24-western-southern-europe
+  source_span: L728
+  original_quote: 到1911年，法国的高端汽车市场被证明是大于西班牙的，这一年，希斯巴诺-苏莎在法国建立了新工厂。
+  claim_scope: basic_fact
+  accessed_date: null
+- evidence_id: evd-hispano-suiza-003
+  field: 创作过程/设计
+  source_id: ch24-western-southern-europe
+  source_span: L728
+  original_quote: 希斯巴诺-苏莎公司的全盛时期是20世纪30年代，在那段时期，装备有强大发动机、圆形挡泥板和拱形车背的J-12汽车成为世界最知名和昂贵的汽车之一（图24.29）。
+  claim_scope: basic_fact
+  accessed_date: null

@@ -1,0 +1,25 @@
+# 证据表 · the-true-record
+# 生成：scripts/build_evidence.py（evidence_id / source_id / source_span / original_quote 不要手改）
+# 手填：field =「<字段组>/<项目>」，claim_scope = 五级之一
+# 空 field 或空 claim_scope 视为未登记，check_evidence.py 报 E。
+schema_version: 1
+kind: evidence-table
+ku_id: publications/the-true-record.md
+ku_type: publication
+doc_id: ch35-asia-china-siam
+independence_group: book_ch35-asia-china-siam
+evidence:
+- evidence_id: evd-the-true-record-001
+  field: 创作过程/先河
+  source_id: ch35-asia-china-siam
+  source_span: L221
+  original_quote: 1912年，每十日出一册的《真相画报》（The True Record）在上海出版发行，它极为强调视觉元素的表达，事实上，在20世纪二三十年代间，它首开画报之先河（图35.09）。
+  claim_scope: basic_fact
+  accessed_date: null
+- evidence_id: evd-the-true-record-002
+  field: 创作过程/批判
+  source_id: ch35-asia-china-siam
+  source_span: L223
+  original_quote: 编辑高奇峰（Gao Qifeng, 1889—1933）与其兄高剑父共同创办了《真相画报》，与《东方杂志》一样，该刊也以政治和文化类文章为主，不过，也许是为了声援被流放的孙中山总统，这里也曾针对袁世凯政府发表过尖锐的批判性文章。
+  claim_scope: basic_fact
+  accessed_date: null

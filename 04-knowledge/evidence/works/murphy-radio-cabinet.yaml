@@ -1,0 +1,32 @@
+# 证据表 · murphy-radio-cabinet
+# 生成：scripts/build_evidence.py（evidence_id / source_id / source_span / original_quote 不要手改）
+# 手填：field =「<字段组>/<项目>」，claim_scope = 五级之一
+# 空 field 或空 claim_scope 视为未登记，check_evidence.py 报 E。
+schema_version: 1
+kind: evidence-table
+ku_id: works/murphy-radio-cabinet.md
+ku_type: work
+doc_id: ch23-britain
+independence_group: book_ch23-britain
+evidence:
+- evidence_id: evd-murphy-radio-cabinet-001
+  field: 基本信息/设计者
+  source_id: ch23-britain
+  source_span: L37
+  original_quote: 戈登拉塞尔公司中最有名的设计是木质收音机盒，这是1930年戈登的哥哥R.D.拉塞尔（1903—1981）为墨菲收音机公司（Murphy Radio Ltd）所做的设计。
+  claim_scope: basic_fact
+  accessed_date: null
+- evidence_id: evd-murphy-radio-cabinet-002
+  field: 创作过程/形式
+  source_id: ch23-britain
+  source_span: L37
+  original_quote: 和公司一直所设计的简单朴素的家具一样，收音机盒的表面基本上是朴素的外表和几何形状。
+  claim_scope: basic_fact
+  accessed_date: null
+- evidence_id: evd-murphy-radio-cabinet-003
+  field: 创作过程/来源
+  source_id: ch23-britain
+  source_span: L37
+  original_quote: 它们源于一系列桌子模型到支柱的形式设计（图23.02）。
+  claim_scope: basic_fact
+  accessed_date: null

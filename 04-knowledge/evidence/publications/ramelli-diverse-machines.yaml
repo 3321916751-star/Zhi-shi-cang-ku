@@ -1,0 +1,25 @@
+# 证据表 · ramelli-diverse-machines
+# 生成：scripts/build_evidence.py（evidence_id / source_id / source_span / original_quote 不要手改）
+# 手填：field =「<字段组>/<项目>」，claim_scope = 五级之一
+# 空 field 或空 claim_scope 视为未登记，check_evidence.py 报 E。
+schema_version: 1
+kind: evidence-table
+ku_id: publications/ramelli-diverse-machines.md
+ku_type: publication
+doc_id: ch06-renaissance-ottoman
+independence_group: book_ch06-renaissance-ottoman
+evidence:
+- evidence_id: evd-ramelli-diverse-machines-001
+  field: 基本信息/年代
+  source_id: ch06-renaissance-ottoman
+  source_span: L28
+  original_quote: 针对1588年阿戈斯蒂诺·拉梅利（Agostino Ramelli）的《阿戈斯蒂诺·拉梅利上校的多样人工机械》（The Diverse and Artifactitious Machines of Captain Agostino Ramelli）和1607年维托里奥·荣卡（Vittorio Zonca）的《机械博览》（Theater of Machines）两本著作，伽利略挑战了其中的机械设计设想。
+  claim_scope: basic_fact
+  accessed_date: null
+- evidence_id: evd-ramelli-diverse-machines-002
+  field: 内容/性质
+  source_id: ch06-renaissance-ottoman
+  source_span: L28
+  original_quote: 这些著作基本上是对现存设备的描述，但也包含了对仅存于想象中的设备描述，如不少作者预言过的永动机。
+  claim_scope: source_claim
+  accessed_date: null

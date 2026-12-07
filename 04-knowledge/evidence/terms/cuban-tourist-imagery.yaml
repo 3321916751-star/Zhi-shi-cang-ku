@@ -1,0 +1,32 @@
+# 证据表 · cuban-tourist-imagery
+# 生成：scripts/build_evidence.py（evidence_id / source_id / source_span / original_quote 不要手改）
+# 手填：field =「<字段组>/<项目>」，claim_scope = 五级之一
+# 空 field 或空 claim_scope 视为未登记，check_evidence.py 报 E。
+schema_version: 1
+kind: evidence-table
+ku_id: terms/cuban-tourist-imagery.md
+ku_type: term
+doc_id: ch29-latin-america-caribbean
+independence_group: book_ch29-latin-america-caribbean
+evidence:
+- evidence_id: evd-cuban-tourist-imagery-001
+  field: 创作过程/时刻表
+  source_id: ch29-latin-america-caribbean
+  source_span: L164
+  original_quote: 早在1912年年初，英文版的古巴铁路时刻表上就绘制着复制浪漫画派中乡村风景和如画小镇的插画。
+  claim_scope: basic_fact
+  accessed_date: null
+- evidence_id: evd-cuban-tourist-imagery-002
+  field: 创作过程/图像
+  source_id: ch29-latin-america-caribbean
+  source_span: L164
+  original_quote: 其中一类插图中画着一对对温文尔雅的旅行夫妻，他们坐在夜总会里或在某个酒店的露台用餐，同时本地表演者为他们服务。
+  claim_scope: basic_fact
+  accessed_date: null
+- evidence_id: evd-cuban-tourist-imagery-003
+  field: 创作过程/肤色
+  source_id: ch29-latin-america-caribbean
+  source_span: L164
+  original_quote: 在此类宣传物中，几乎所有的古巴人都是白人或至少肤色较浅。
+  claim_scope: basic_fact
+  accessed_date: null

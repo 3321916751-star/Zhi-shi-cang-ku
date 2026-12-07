@@ -1,0 +1,39 @@
+# 证据表 · gorham-datsun-son
+# 生成：scripts/build_evidence.py（evidence_id / source_id / source_span / original_quote 不要手改）
+# 手填：field =「<字段组>/<项目>」，claim_scope = 五级之一
+# 空 field 或空 claim_scope 视为未登记，check_evidence.py 报 E。
+schema_version: 1
+kind: evidence-table
+ku_id: persons/gorham-datsun-son.md
+ku_type: person
+doc_id: ch36-asia-japan
+independence_group: book_ch36-asia-japan
+evidence:
+- evidence_id: evd-gorham-datsun-son-001
+  field: 创作过程/赴日
+  source_id: ch36-asia-japan
+  source_span: L168
+  original_quote: 他是美国的一名机械工程师，1918年来到日本，改良其设计的飞机引擎。
+  claim_scope: basic_fact
+  accessed_date: null
+- evidence_id: evd-gorham-datsun-son-002
+  field: 创作过程/改装
+  source_id: ch36-asia-japan
+  source_span: L168
+  original_quote: 由于难以找到引擎支持，他便用哈雷戴维森引擎改装了一辆三轮两座的汽车。
+  claim_scope: basic_fact
+  accessed_date: null
+- evidence_id: evd-gorham-datsun-son-003
+  field: 创作过程/达特之子
+  source_id: ch36-asia-japan
+  source_span: L168
+  original_quote: 该公司合并了桥本增治郎的公司，主要生产其随后推出的一种小型车子，名为“达特之子”。
+  claim_scope: basic_fact
+  accessed_date: null
+- evidence_id: evd-gorham-datsun-son-004
+  field: 创作过程/面世
+  source_id: ch36-asia-japan
+  source_span: L168
+  original_quote: 1931年，“达特之子”在日本面世，尽管其影响力相对来说微不足道。
+  claim_scope: basic_fact
+  accessed_date: null

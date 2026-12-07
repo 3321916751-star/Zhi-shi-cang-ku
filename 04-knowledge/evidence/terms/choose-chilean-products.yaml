@@ -1,0 +1,25 @@
+# 证据表 · choose-chilean-products
+# 生成：scripts/build_evidence.py（evidence_id / source_id / source_span / original_quote 不要手改）
+# 手填：field =「<字段组>/<项目>」，claim_scope = 五级之一
+# 空 field 或空 claim_scope 视为未登记，check_evidence.py 报 E。
+schema_version: 1
+kind: evidence-table
+ku_id: terms/choose-chilean-products.md
+ku_type: term
+doc_id: ch30-latin-america-south
+independence_group: book_ch30-latin-america-south
+evidence:
+- evidence_id: evd-choose-chilean-products-001
+  field: 创作过程/发起
+  source_id: ch30-latin-america-south
+  source_span: L55
+  original_quote: 为了消解大萧条对智利经济的影响，伊瓦涅斯发起了一场名为“选择智利产品”（Choose Chilean Products）的运动，贴上了“智利产品”和“智利制造”等识别标签。
+  claim_scope: basic_fact
+  accessed_date: null
+- evidence_id: evd-choose-chilean-products-002
+  field: 创作过程/失败
+  source_id: ch30-latin-america-south
+  source_span: L55
+  original_quote: 不幸的是，这场运动不足以规避大萧条所造成的经济破坏，也间接促成了1931年伊巴涅斯的辞职。
+  claim_scope: basic_fact
+  accessed_date: null

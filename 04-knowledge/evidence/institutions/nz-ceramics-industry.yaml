@@ -1,0 +1,32 @@
+# 证据表 · nz-ceramics-industry
+# 生成：scripts/build_evidence.py（evidence_id / source_id / source_span / original_quote 不要手改）
+# 手填：field =「<字段组>/<项目>」，claim_scope = 五级之一
+# 空 field 或空 claim_scope 视为未登记，check_evidence.py 报 E。
+schema_version: 1
+kind: evidence-table
+ku_id: institutions/nz-ceramics-industry.md
+ku_type: institution
+doc_id: ch31-commonwealth
+independence_group: book_ch31-commonwealth
+evidence:
+- evidence_id: evd-nz-ceramics-industry-001
+  field: 创作过程/传统
+  source_id: ch31-commonwealth
+  source_span: L624
+  original_quote: 陶瓷工业情况也类似，但与拥有大众市场的家具公司不同，他们并不会采用欧洲的现代化风格，而是宁愿继续生产传统的设计。
+  claim_scope: basic_fact
+  accessed_date: null
+- evidence_id: evd-nz-ceramics-industry-002
+  field: 创作过程/差别
+  source_id: ch31-commonwealth
+  source_span: L624
+  original_quote: 根据克里斯托弗·汤普森的说法，20世纪30年代新西兰的陶瓷设计与19世纪的设计差别甚微。
+  claim_scope: basic_fact
+  accessed_date: null
+- evidence_id: evd-nz-ceramics-industry-003
+  field: 创作过程/公司
+  source_id: ch31-commonwealth
+  source_span: L624
+  original_quote: 代表性的公司包括位于本哈（Benhar）的麦克斯金父子公司（McSkimming and Son）、惠灵顿的新西兰陶器公司（New Zealand Potteries）、特穆卡（Temuka）的新西兰绝缘子（New Zealand Insulators）和奥克兰的阿波利克公司（Ambrico）等。
+  claim_scope: basic_fact
+  accessed_date: null

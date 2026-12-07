@@ -1,0 +1,32 @@
+# 证据表 · canadian-industrial-arts-exhibition
+# 生成：scripts/build_evidence.py（evidence_id / source_id / source_span / original_quote 不要手改）
+# 手填：field =「<字段组>/<项目>」，claim_scope = 五级之一
+# 空 field 或空 claim_scope 视为未登记，check_evidence.py 报 E。
+schema_version: 1
+kind: evidence-table
+ku_id: events/canadian-industrial-arts-exhibition.md
+ku_type: event
+doc_id: ch31-commonwealth
+independence_group: book_ch31-commonwealth
+evidence:
+- evidence_id: evd-canadian-industrial-arts-exhibition-001
+  field: 创作过程/举办
+  source_id: ch31-commonwealth
+  source_span: L37
+  original_quote: 1938年，加拿大皇家艺术学院（The Royal Canadian Academy of Arts）在安大略省的美术馆举办了加拿大工业艺术展（Canadian Industrial Arts），他们想通过此次展览来推广工业设计。
+  claim_scope: basic_fact
+  accessed_date: null
+- evidence_id: evd-canadian-industrial-arts-exhibition-002
+  field: 创作过程/目的
+  source_id: ch31-commonwealth
+  source_span: L37
+  original_quote: 举办展览的目的之一是吸引加拿大艺术家根据其自身对美的敏感度来进行设计制造，而另一个目的则是唤起公众对加拿大产品更高设计质量的需求。
+  claim_scope: basic_fact
+  accessed_date: null
+- evidence_id: evd-canadian-industrial-arts-exhibition-003
+  field: 创作过程/局限
+  source_id: ch31-commonwealth
+  source_span: L37
+  original_quote: 然而，由于展览是由家具、餐具、包装和一些没有提供任何原创设计依据的家电组成，所以此次展览并非激动人心。
+  claim_scope: basic_fact
+  accessed_date: null

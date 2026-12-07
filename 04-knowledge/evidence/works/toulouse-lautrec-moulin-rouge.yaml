@@ -1,0 +1,32 @@
+# 证据表 · toulouse-lautrec-moulin-rouge
+# 生成：scripts/build_evidence.py（evidence_id / source_id / source_span / original_quote 不要手改）
+# 手填：field =「<字段组>/<项目>」，claim_scope = 五级之一
+# 空 field 或空 claim_scope 视为未登记，check_evidence.py 报 E。
+schema_version: 1
+kind: evidence-table
+ku_id: works/toulouse-lautrec-moulin-rouge.md
+ku_type: work
+doc_id: ch11-exhibitions-europe
+independence_group: book_ch11-exhibitions-europe
+evidence:
+- evidence_id: evd-toulouse-lautrec-moulin-rouge-001
+  field: 创作过程/主体
+  source_id: ch11-exhibitions-europe
+  source_span: L94
+  original_quote: 劳特累克的第 一张海报是1891年为《红磨坊》所画的，这是蒙马特尔的一个夜总会，以被称作拉·古留（La Goulue，译者注：意即“老饕”）的舞者露易丝·韦伯（Louise Weber）和她身体柔软的舞伴“无骨人瓦伦汀”（Valentin the Boneless）为招牌（图11.04）。
+  claim_scope: basic_fact
+  accessed_date: null
+- evidence_id: evd-toulouse-lautrec-moulin-rouge-002
+  field: 创作过程/技法
+  source_id: ch11-exhibitions-europe
+  source_span: L94
+  original_quote: 劳特累克使用了一些谢雷特探索出来的技术效果，如点画法，但在《红磨坊》海报中他让点彩部分与其他顾客的纯黑剪影形成对比。
+  claim_scope: basic_fact
+  accessed_date: null
+- evidence_id: evd-toulouse-lautrec-moulin-rouge-003
+  field: 创作过程/风格来源
+  source_id: ch11-exhibitions-europe
+  source_span: L94
+  original_quote: 他的构图和强烈的色彩特征令人想起自19世纪70年代起影响了他和其他欧洲艺术家的浮世绘版画。
+  claim_scope: source_claim
+  accessed_date: null

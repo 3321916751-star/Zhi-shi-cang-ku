@@ -1,0 +1,32 @@
+# 证据表 · ellen-kay
+# 生成：scripts/build_evidence.py（evidence_id / source_id / source_span / original_quote 不要手改）
+# 手填：field =「<字段组>/<项目>」，claim_scope = 五级之一
+# 空 field 或空 claim_scope 视为未登记，check_evidence.py 报 E。
+schema_version: 1
+kind: evidence-table
+ku_id: persons/ellen-kay.md
+ku_type: person
+doc_id: ch26-scandinavia
+independence_group: book_ch26-scandinavia
+evidence:
+- evidence_id: evd-ellen-kay-001
+  field: 基本信息/身份
+  source_id: ch26-scandinavia
+  source_span: L13
+  original_quote: 波尔森在德国吸收了德意志制造联盟的观念，特别是该联盟重要推动者赫蒙·穆特修斯（Hermann Muthesius）的思想，但他也深受到早期瑞典设计改革者艾伦·凯（Ellen Kay, 1849—1926）著作的影响。
+  claim_scope: basic_fact
+  accessed_date: null
+- evidence_id: evd-ellen-kay-002
+  field: 创作过程/著作
+  source_id: ch26-scandinavia
+  source_span: L13
+  original_quote: 艾伦在她1899年出版的小册子《每个人的美丽》（Skönhet at alla）中论证了道德和美学是密切相关的。
+  claim_scope: basic_fact
+  accessed_date: null
+- evidence_id: evd-ellen-kay-003
+  field: 创作过程/观点
+  source_id: ch26-scandinavia
+  source_span: L13
+  original_quote: 凯认为提高大众的品位及提高大众设计的标准有助于带来社会变革。
+  claim_scope: basic_fact
+  accessed_date: null

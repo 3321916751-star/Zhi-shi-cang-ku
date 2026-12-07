@@ -1,0 +1,32 @@
+# 证据表 · svijet-journal
+# 生成：scripts/build_evidence.py（evidence_id / source_id / source_span / original_quote 不要手改）
+# 手填：field =「<字段组>/<项目>」，claim_scope = 五级之一
+# 空 field 或空 claim_scope 视为未登记，check_evidence.py 报 E。
+schema_version: 1
+kind: evidence-table
+ku_id: publications/svijet-journal.md
+ku_type: publication
+doc_id: ch25-central-eastern-europe
+independence_group: book_ch25-central-eastern-europe
+evidence:
+- evidence_id: evd-svijet-journal-001
+  field: 基本信息/性质
+  source_id: ch25-central-eastern-europe
+  source_span: L719
+  original_quote: 奥托·安东尼尼（Otto Antonini, 1892—1959）是萨格勒布的商业艺术家，是最著名的《世界》（Svijet）的编辑和封面设计师，《世界》是一本充满活力的杂志，他于1926年就职，记录该市富裕阶层的生活方式。
+  claim_scope: source_claim
+  accessed_date: null
+- evidence_id: evd-svijet-journal-002
+  field: 创作过程/风格
+  source_id: ch25-central-eastern-europe
+  source_span: L721
+  original_quote: 安东尼尼每周都为杂志封面绘画，画了7年，在这些封面上他描绘的是现代化形象，这体现在他所画的从事休闲活动的高级男女的优雅图画中。
+  claim_scope: basic_fact
+  accessed_date: null
+- evidence_id: evd-svijet-journal-003
+  field: 创作过程/排版
+  source_id: ch25-central-eastern-europe
+  source_span: L721
+  original_quote: 除了封面，安东尼尼还会为每一份刊物排版，选择印刷格式，并确定文字与图片的关系。
+  claim_scope: basic_fact
+  accessed_date: null

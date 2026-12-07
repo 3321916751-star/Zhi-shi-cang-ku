@@ -1,0 +1,46 @@
+# 证据表 · mognier-nazi-poster
+# 生成：scripts/build_evidence.py（evidence_id / source_id / source_span / original_quote 不要手改）
+# 手填：field =「<字段组>/<项目>」，claim_scope = 五级之一
+# 空 field 或空 claim_scope 视为未登记，check_evidence.py 报 E。
+schema_version: 1
+kind: evidence-table
+ku_id: persons/mognier-nazi-poster.md
+ku_type: person
+doc_id: ch27-italy-germany-ussr-portugal
+independence_group: book_ch27-italy-germany-ussr-portugal
+evidence:
+- evidence_id: evd-mognier-nazi-poster-001
+  field: 基本信息/身份
+  source_id: ch27-italy-germany-ussr-portugal
+  source_span: L501
+  original_quote: 擅长绘制这类招贴的艺术家有汉斯·史怀哲(Hans Schweitzer, 1901—1980)，他的笔名为“摩吉尼尔”，这是一个北欧词汇，意思是“打碎它”。
+  claim_scope: basic_fact
+  accessed_date: null
+- evidence_id: evd-mognier-nazi-poster-002
+  field: 创作过程/插图
+  source_id: ch27-italy-germany-ussr-portugal
+  source_span: L501
+  original_quote: 从20世纪20年代起，摩吉尼尔为纳粹报纸画了许多插图。
+  claim_scope: basic_fact
+  accessed_date: null
+- evidence_id: evd-mognier-nazi-poster-003
+  field: 创作过程/风格
+  source_id: ch27-italy-germany-ussr-portugal
+  source_span: L501
+  original_quote: 他的画无论是绘画还是木版画，风格都是原生态和高姿态的。
+  claim_scope: basic_fact
+  accessed_date: null
+- evidence_id: evd-mognier-nazi-poster-004
+  field: 创作过程/代表作
+  source_id: ch27-italy-germany-ussr-portugal
+  source_span: L501
+  original_quote: 20世纪20年代末，他的一张木版画描绘了一队坚定的纳粹党徒，第一名头部因街战绑上了绷带。
+  claim_scope: basic_fact
+  accessed_date: null
+- evidence_id: evd-mognier-nazi-poster-005
+  field: 创作过程/代表作
+  source_id: ch27-italy-germany-ussr-portugal
+  source_span: L501
+  original_quote: 他们后面是纳粹的旗帜，下面刻着粗糙的字母，写着“一个国家有组织的意志”（图27.24）。
+  claim_scope: basic_fact
+  accessed_date: null

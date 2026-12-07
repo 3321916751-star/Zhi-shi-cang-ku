@@ -1,0 +1,34 @@
+# 证据表 · china-industrial-design-bibliography
+# 生成：scripts/build_evidence.py（evidence_id / source_id / source_span / original_quote 不要手改）
+# 手填：field =「<字段组>/<项目>」，claim_scope = 五级之一
+# 空 field 或空 claim_scope 视为未登记，check_evidence.py 报 E。
+schema_version: 1
+kind: evidence-table
+ku_id: publications/china-industrial-design-bibliography.md
+ku_type: publication
+doc_id: ch35-asia-china-siam
+independence_group: book_ch35-asia-china-siam
+evidence:
+- evidence_id: evd-china-industrial-design-bibliography-001
+  field: 创作过程/稀少
+  source_id: ch35-asia-china-siam
+  source_span: L374
+  original_quote: '有关民国时期中国工业设计的专著及论文十分少见，王受之（Shou Zhi Wang）发表于《设计问题》第6期[Design Issues 6, no. 1（Fall 1989）]的论文《中国现代设计：一次回顾》（Chinese Modern Design: A Retrospective）提供了一些内战时期的相关材料，虽然其中大部分还是二战之后的。'
+  claim_scope: basic_fact
+  accessed_date: null
+- evidence_id: evd-china-industrial-design-bibliography-002
+  field: 创作过程/经济史
+  source_id: ch35-asia-china-siam
+  source_span: L374
+  original_quote: '有关中国工业化的大量文献包括有以下大量研究成果：阿尔伯特·费惟恺所做的研究、维克托·D.利皮特（Victor D. Lippit）的《中国的经济发展》（The Economic Development of China）、德怀特·H.珀金斯（Dwight H. Perkins）等人的《历史视野下的中国当代经济》（China''s Modern Economy in
+    Historical Perspective）以及托马斯·罗斯基的《战前中国的经济增长》（Economic Growth in Prewar China）和《中国的工业化转型：20世纪的商品生产和经济发展》（China''s Transition to Industrialism: Producer Goods and Economic Development in the Twentieth
+    Century）。'
+  claim_scope: basic_fact
+  accessed_date: null
+- evidence_id: evd-china-industrial-design-bibliography-003
+  field: 创作过程/国货
+  source_id: ch35-asia-china-siam
+  source_span: L374
+  original_quote: '卡尔·格特的《中国制造：消费文化和国家创造》（China Made: Consumer Culture and the Creation of the Nation）是有关于国货运动的主要资料来源。'
+  claim_scope: basic_fact
+  accessed_date: null

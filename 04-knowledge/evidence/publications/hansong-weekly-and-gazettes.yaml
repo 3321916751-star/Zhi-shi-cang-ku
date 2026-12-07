@@ -1,0 +1,46 @@
+# 证据表 · hansong-weekly-and-gazettes
+# 生成：scripts/build_evidence.py（evidence_id / source_id / source_span / original_quote 不要手改）
+# 手填：field =「<字段组>/<项目>」，claim_scope = 五级之一
+# 空 field 或空 claim_scope 视为未登记，check_evidence.py 报 E。
+schema_version: 1
+kind: evidence-table
+ku_id: publications/hansong-weekly-and-gazettes.md
+ku_type: publication
+doc_id: ch36-asia-japan
+independence_group: book_ch36-asia-japan
+evidence:
+- evidence_id: evd-hansong-weekly-and-gazettes-001
+  field: 创作过程/周刊
+  source_id: ch36-asia-japan
+  source_span: L541
+  original_quote: 在1886年，《汉城报》更名为《汉城周刊》得以再次发行，该周刊以汉字及韩语字符混合体的形式发布。
+  claim_scope: basic_fact
+  accessed_date: null
+- evidence_id: evd-hansong-weekly-and-gazettes-002
+  field: 创作过程/内容
+  source_id: ch36-asia-japan
+  source_span: L541
+  original_quote: 《汉城周刊》的主要内容包括社论、新闻、评论以及一些广告。
+  claim_scope: basic_fact
+  accessed_date: null
+- evidence_id: evd-hansong-weekly-and-gazettes-003
+  field: 创作过程/独立
+  source_id: ch36-asia-japan
+  source_span: L541
+  original_quote: 而1896年出版的《独立公报》以韩文及英文的形式出版，主要讲述了一些公正的新闻故事，同时作为提倡保护公民权益的出版物发行。
+  claim_scope: basic_fact
+  accessed_date: null
+- evidence_id: evd-hansong-weekly-and-gazettes-004
+  field: 创作过程/国会
+  source_id: ch36-asia-japan
+  source_span: L541
+  original_quote: 《国会公报》走在反抗日本政府活动的前沿，呼吁韩国公民团结起来强烈反抗日本政府的压迫。
+  claim_scope: basic_fact
+  accessed_date: null
+- evidence_id: evd-hansong-weekly-and-gazettes-005
+  field: 创作过程/皇家
+  source_id: ch36-asia-japan
+  source_span: L541
+  original_quote: 同年以公报形式出现的报纸还有《皇家公报》，此报纸适合于韩国中低阶层，报纸中与政治有关的内容出现得较少。
+  claim_scope: basic_fact
+  accessed_date: null

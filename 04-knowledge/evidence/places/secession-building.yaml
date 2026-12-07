@@ -1,0 +1,32 @@
+# 证据表 · secession-building
+# 生成：scripts/build_evidence.py（evidence_id / source_id / source_span / original_quote 不要手改）
+# 手填：field =「<字段组>/<项目>」，claim_scope = 五级之一
+# 空 field 或空 claim_scope 视为未登记，check_evidence.py 报 E。
+schema_version: 1
+kind: evidence-table
+ku_id: places/secession-building.md
+ku_type: place
+doc_id: ch12-art-nouveau
+independence_group: book_ch12-art-nouveau
+evidence:
+- evidence_id: evd-secession-building-001
+  field: 题名/中文名
+  source_id: ch12-art-nouveau
+  source_span: L457
+  original_quote: 奥布里奇设计了一座专门用于“分离派”展览的建筑。
+  claim_scope: basic_fact
+  accessed_date: null
+- evidence_id: evd-secession-building-002
+  field: 创作过程/结构
+  source_id: ch12-art-nouveau
+  source_span: L457
+  original_quote: 这座建筑开放于1898年，其结构遵循瓦格纳所拥护的朴素形式，但在建筑顶部是一个巨大的想要把它塑造成献给艺术而不
+  claim_scope: basic_fact
+  accessed_date: null
+- evidence_id: evd-secession-building-003
+  field: 创作过程/绰号
+  source_id: ch12-art-nouveau
+  source_span: L459
+  original_quote: 维也纳人开玩笑地把它称作卷心菜。
+  claim_scope: basic_fact
+  accessed_date: null

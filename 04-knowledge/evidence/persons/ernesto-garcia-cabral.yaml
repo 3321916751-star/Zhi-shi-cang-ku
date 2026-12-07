@@ -1,0 +1,32 @@
+# 证据表 · ernesto-garcia-cabral
+# 生成：scripts/build_evidence.py（evidence_id / source_id / source_span / original_quote 不要手改）
+# 手填：field =「<字段组>/<项目>」，claim_scope = 五级之一
+# 空 field 或空 claim_scope 视为未登记，check_evidence.py 报 E。
+schema_version: 1
+kind: evidence-table
+ku_id: persons/ernesto-garcia-cabral.md
+ku_type: person
+doc_id: ch29-latin-america-caribbean
+independence_group: book_ch29-latin-america-caribbean
+evidence:
+- evidence_id: evd-ernesto-garcia-cabral-001
+  field: 创作过程/留学
+  source_id: ch29-latin-america-caribbean
+  source_span: L274
+  original_quote: 加西亚·卡布拉尔曾留学巴黎，他于1912年获得执政短暂的马德罗政府的奖学金前往巴黎，并在当地与一些法国幽默杂志展开了合作，如《笑声》（Le Rire）和《生活在巴黎》（La Vie Parisien）。
+  claim_scope: basic_fact
+  accessed_date: null
+- evidence_id: evd-ernesto-garcia-cabral-002
+  field: 创作过程/归国
+  source_id: ch29-latin-america-caribbean
+  source_span: L274
+  original_quote: 1919年，卡布拉尔回国后，开始为《精品杂志》工作，同时也为其他墨西哥杂志进行插图设计，其中包括《无聊》（Frivolidades）、《蜿蜒》（Zig-Zag）以及《福夫鲁夫》（Fufurifu）。
+  claim_scope: basic_fact
+  accessed_date: null
+- evidence_id: evd-ernesto-garcia-cabral-003
+  field: 创作过程/周刊
+  source_id: ch29-latin-america-caribbean
+  source_span: L276
+  original_quote: （Fantoche），一份明确定位于幽默而非政治的漫画周刊。
+  claim_scope: basic_fact
+  accessed_date: null

@@ -1,0 +1,39 @@
+# 证据表 · wyspianski
+# 生成：scripts/build_evidence.py（evidence_id / source_id / source_span / original_quote 不要手改）
+# 手填：field =「<字段组>/<项目>」，claim_scope = 五级之一
+# 空 field 或空 claim_scope 视为未登记，check_evidence.py 报 E。
+schema_version: 1
+kind: evidence-table
+ku_id: persons/wyspianski.md
+ku_type: person
+doc_id: ch12-art-nouveau
+independence_group: book_ch12-art-nouveau
+evidence:
+- evidence_id: evd-wyspianski-001
+  field: 题名/中文名
+  source_id: ch12-art-nouveau
+  source_span: L569
+  original_quote: 由于斯坦尼斯拉夫·普利兹贝斯沃斯基（Stanislaw Przybyszowski, 1868—1927年）和斯坦尼斯拉夫·沃斯皮安斯基（Stanislaw Wyspianski, 1869—1907年）在那儿的出现，克拉卡夫（Cracow）成为新艺术的中心。
+  claim_scope: basic_fact
+  accessed_date: null
+- evidence_id: evd-wyspianski-002
+  field: 创作过程/理念
+  source_id: ch12-art-nouveau
+  source_span: L569
+  original_quote: 在参观了西欧和北欧的大教堂之后，沃斯皮安斯基拥护中世纪手工艺协会的理想和对于艺术的综合性的信念。
+  claim_scope: basic_fact
+  accessed_date: null
+- evidence_id: evd-wyspianski-003
+  field: 创作过程/实践
+  source_id: ch12-art-nouveau
+  source_span: L569
+  original_quote: 在他返回到克拉卡夫后，他绘制壁画，为一些教堂设计彩绘玻璃窗，同时还鼓励批量化生产的产品能够被良好设计的观点。
+  claim_scope: basic_fact
+  accessed_date: null
+- evidence_id: evd-wyspianski-004
+  field: 创作过程/书籍与戏剧
+  source_id: ch12-art-nouveau
+  source_span: L569
+  original_quote: 他对书籍艺术的兴趣表现在他为文化杂志《生活》（Zycie）设计的花卉图案以及他的《荷马史诗》（Homer's Iliad）插图中。
+  claim_scope: basic_fact
+  accessed_date: null

@@ -1,0 +1,39 @@
+# 证据表 · esprit-nouveau-magazine
+# 生成：scripts/build_evidence.py（evidence_id / source_id / source_span / original_quote 不要手改）
+# 手填：field =「<字段组>/<项目>」，claim_scope = 五级之一
+# 空 field 或空 claim_scope 视为未登记，check_evidence.py 报 E。
+schema_version: 1
+kind: evidence-table
+ku_id: publications/esprit-nouveau-magazine.md
+ku_type: publication
+doc_id: ch22-france
+independence_group: book_ch22-france
+evidence:
+- evidence_id: evd-esprit-nouveau-magazine-001
+  field: 基本信息/创办
+  source_id: ch22-france
+  source_span: L86
+  original_quote: 三年后，建筑师查尔斯-爱德华·杰尼尔，他后来被称为勒·柯布西耶（Le Corbusier, 1887—1965），画家阿米蒂·奥泽方（Amédée Ozenfant, 1886—1966）和一位诗人保罗·德尔梅（Paul Dermée, 1886—1951）创办了一本《新精神》杂志。
+  claim_scope: basic_fact
+  accessed_date: null
+- evidence_id: evd-esprit-nouveau-magazine-002
+  field: 创作过程/主张
+  source_id: ch22-france
+  source_span: L86
+  original_quote: 在这本杂志的第一期，他们响应了阿波利奈尔对嘈杂的憎恶，赞颂立方体、圆锥体、球体、圆柱体和棱锥体等纯粹形式的美。
+  claim_scope: basic_fact
+  accessed_date: null
+- evidence_id: evd-esprit-nouveau-magazine-003
+  field: 创作过程/专栏
+  source_id: ch22-france
+  source_span: L86
+  original_quote: 在第四期杂志上，勒·柯布西耶和奥泽方刊出了一篇名为《纯粹主义》的文章，他们宣传一种艺术，能“代表感觉和思想的普遍属性”。
+  claim_scope: basic_fact
+  accessed_date: null
+- evidence_id: evd-esprit-nouveau-magazine-004
+  field: 评价与研究/定位
+  source_id: ch22-france
+  source_span: L88
+  original_quote: 《新精神》对嘈杂的不满，与战后法国装饰艺术广泛渴求的秩序感是一致的，但是这些编者以支持简陋的几何体作为补救方式，这使他们与艺术家-装饰家协会背道而驰，他们所宣称的“机器美学”也是如此。
+  claim_scope: basic_fact
+  accessed_date: null

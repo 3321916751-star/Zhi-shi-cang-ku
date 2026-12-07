@@ -1,0 +1,18 @@
+# 证据表 · bauhaus-emblem
+# 生成：scripts/build_evidence.py（evidence_id / source_id / source_span / original_quote 不要手改）
+# 手填：field =「<字段组>/<项目>」，claim_scope = 五级之一
+# 空 field 或空 claim_scope 视为未登记，check_evidence.py 报 E。
+schema_version: 1
+kind: evidence-table
+ku_id: works/bauhaus-emblem.md
+ku_type: work
+doc_id: ch21-weimar-germany
+independence_group: book_ch21-weimar-germany
+evidence:
+- evidence_id: evd-bauhaus-emblem-001
+  field: 基本信息/设计者
+  source_id: ch21-weimar-germany
+  source_span: L134
+  original_quote: 1922年，由奥斯卡·施莱默（Oskar Schlemmer）创作的环绕着学校名称的人物侧面 头像成为包豪斯的校徽，并沿用至最终闭校（图21.08）。
+  claim_scope: basic_fact
+  accessed_date: null

@@ -1,0 +1,41 @@
+# 证据表 · glasgow-four
+# 生成：scripts/build_evidence.py（evidence_id / source_id / source_span / original_quote 不要手改）
+# 手填：field =「<字段组>/<项目>」，claim_scope = 五级之一
+# 空 field 或空 claim_scope 视为未登记，check_evidence.py 报 E。
+schema_version: 1
+kind: evidence-table
+ku_id: institutions/glasgow-four.md
+ku_type: institution
+doc_id: ch12-art-nouveau
+independence_group: book_ch12-art-nouveau
+evidence:
+- evidence_id: evd-glasgow-four-001
+  field: 题名/中文名
+  source_id: ch12-art-nouveau
+  source_span: L292
+  original_quote: 除了所有这些本土活动外，格拉斯哥学院在海外最为人知的代表是一个小组，包括玛格丽特 （Margaret, 1865—1933年）和弗朗西斯·麦克唐纳（Frances Macdonald, 1873—1921年），她们嫁给了同窗查尔斯·雷尼·麦金托什（Charles Rennie Mackintosh, 1868—1928年）和赫伯特·麦克奈尔（Herbert MacNair,
+    1870—1945年）。
+  claim_scope: basic_fact
+  accessed_date: null
+- evidence_id: evd-glasgow-four-002
+  field: 基本信息/命名者
+  source_id: ch12-art-nouveau
+  source_span: L292
+  original_quote: 格里森·怀特（Gleeson White）在《工作室》中写过几篇赞许他们的文章，给他们起了个“格拉斯哥四人”（Glasgow Four）的绰号。
+  claim_scope: basic_fact
+  accessed_date: null
+- evidence_id: evd-glasgow-four-003
+  field: 创作过程/海外展出
+  source_id: ch12-art-nouveau
+  source_span: L292
+  original_quote: 由于弗朗西斯·纽伯瑞对于推动格拉斯哥学院发展的愿望，“四人”的作品在欧洲大陆上的1895年列日（Liège）的“应用艺术展”（L'Oeuvre Artistique）、1900年“第八届维也纳分离派展”（the 8th Vienna Secession Exhibition）、1902年意大利都灵展（Turin exhibition）和1904年德国德累斯顿工作室（Dresden
+    Workshops in Germany）展
+  claim_scope: basic_fact
+  accessed_date: null
+- evidence_id: evd-glasgow-four-004
+  field: 创作过程/风格
+  source_id: ch12-art-nouveau
+  source_span: L322
+  original_quote: 使格拉斯哥风格如此有特色的原因是对已经被传统地分别看作是男性化和女性化元素的统一。
+  claim_scope: source_claim
+  accessed_date: null

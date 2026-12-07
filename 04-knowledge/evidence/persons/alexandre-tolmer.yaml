@@ -1,0 +1,32 @@
+# 证据表 · alexandre-tolmer
+# 生成：scripts/build_evidence.py（evidence_id / source_id / source_span / original_quote 不要手改）
+# 手填：field =「<字段组>/<项目>」，claim_scope = 五级之一
+# 空 field 或空 claim_scope 视为未登记，check_evidence.py 报 E。
+schema_version: 1
+kind: evidence-table
+ku_id: persons/alexandre-tolmer.md
+ku_type: person
+doc_id: ch22-france
+independence_group: book_ch22-france
+evidence:
+- evidence_id: evd-alexandre-tolmer-001
+  field: 基本信息/身份
+  source_id: ch22-france
+  source_span: L380
+  original_quote: 1931年，法国印刷商和设计批评家亚历山大·托尔梅出版了一本重要的著作《布局的理论与实践》。
+  claim_scope: basic_fact
+  accessed_date: null
+- evidence_id: evd-alexandre-tolmer-002
+  field: 创作过程/方法
+  source_id: ch22-france
+  source_span: L380
+  original_quote: 这本书的设计很丰富，将摄影和艺术与昂贵的纸张和印刷技艺结合起来，展示了托尔梅关于现代排版的理念，他相信从古至今的艺术知识可以丰富排版艺术。
+  claim_scope: basic_fact
+  accessed_date: null
+- evidence_id: evd-alexandre-tolmer-003
+  field: 创作过程/对立
+  source_id: ch22-france
+  source_span: L380
+  original_quote: 虽然托尔梅坚定地支持现代风格，但他的方法完全与扬·奇肖尔德和他的“新排版”的德国支持者不同，后者支持完全与历史决裂，创造一种全新的平面交流方式。
+  claim_scope: basic_fact
+  accessed_date: null

@@ -1,0 +1,39 @@
+# 证据表 · mexico-first-press
+# 生成：scripts/build_evidence.py（evidence_id / source_id / source_span / original_quote 不要手改）
+# 手填：field =「<字段组>/<项目>」，claim_scope = 五级之一
+# 空 field 或空 claim_scope 视为未登记，check_evidence.py 报 E。
+schema_version: 1
+kind: evidence-table
+ku_id: institutions/mexico-first-press.md
+ku_type: institution
+doc_id: ch07-cultural-encounters
+independence_group: book_ch07-cultural-encounters
+evidence:
+- evidence_id: evd-mexico-first-press-001
+  field: 基本信息/年代
+  source_id: ch07-cultural-encounters
+  source_span: L166
+  original_quote: 1538年，塞维利亚的印刷商胡安·克伦伯格（Juan Cromberger）成立了墨西哥地区也是新大陆的第一家印刷企业。
+  claim_scope: basic_fact
+  accessed_date: null
+- evidence_id: evd-mexico-first-press-002
+  field: 创作过程/经营
+  source_id: ch07-cultural-encounters
+  source_span: L166
+  original_quote: 他和之后改名为胡安·帕布洛（Juan Pablos）的乔瓦尼·佩奥利（Giovanni Paoli）签订了合约一起经营公司。
+  claim_scope: basic_fact
+  accessed_date: null
+- evidence_id: evd-mexico-first-press-003
+  field: 创作过程/首书
+  source_id: ch07-cultural-encounters
+  source_span: L166
+  original_quote: 帕布洛于1539年末抵墨，建立了名为卡萨·德·胡安·克伦伯格（Casa de Juan Cromberger，详见第六章）的出版公司，并在次年发行了第一部书《成人手艺指南》（Manual de Adultos，图7.06）。
+  claim_scope: basic_fact
+  accessed_date: null
+- evidence_id: evd-mexico-first-press-004
+  field: 评价与研究/动机
+  source_id: ch07-cultural-encounters
+  source_span: L166
+  original_quote: 围绕这个目的，他们通过印刷出版物传教，这就是新大陆早期出版物中格外强调宗教读本的原因。
+  claim_scope: source_claim
+  accessed_date: null

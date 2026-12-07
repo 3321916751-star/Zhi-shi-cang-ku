@@ -1,0 +1,32 @@
+# 证据表 · wang-zhen-type-case
+# 生成：scripts/build_evidence.py（evidence_id / source_id / source_span / original_quote 不要手改）
+# 手填：field =「<字段组>/<项目>」，claim_scope = 五级之一
+# 空 field 或空 claim_scope 视为未登记，check_evidence.py 报 E。
+schema_version: 1
+kind: evidence-table
+ku_id: works/wang-zhen-type-case.md
+ku_type: work
+doc_id: ch05-asia-africa-americas
+independence_group: book_ch05-asia-africa-americas
+evidence:
+- evidence_id: evd-wang-zhen-type-case-001
+  field: 基本信息/材质
+  source_id: ch05-asia-africa-americas
+  source_span: L97
+  original_quote: 元代的一位官员王祯（1290—1333年）在1298年左右开发了一个替代毕昇使用胶泥制字的方法，他把文字刻在木块上，并设计了一种用以固定排列文字的框架。
+  claim_scope: basic_fact
+  accessed_date: null
+- evidence_id: evd-wang-zhen-type-case-002
+  field: 评价与研究/地位
+  source_id: ch05-asia-africa-americas
+  source_span: L97
+  original_quote: 他对中国印刷术最重要的贡献也许是旋转台上的字盘，这可以更有效地储存字符（图5.05）。
+  claim_scope: source_claim
+  accessed_date: null
+- evidence_id: evd-wang-zhen-type-case-003
+  field: 创作过程/排字法
+  source_id: ch05-asia-africa-americas
+  source_span: L97
+  original_quote: 他的系统涉及两张表，一张是从书中得来的押韵类型表，另一张是最常用的字符表。
+  claim_scope: basic_fact
+  accessed_date: null

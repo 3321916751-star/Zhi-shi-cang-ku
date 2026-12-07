@@ -1,0 +1,39 @@
+# 证据表 · greyhound-super-coach
+# 生成：scripts/build_evidence.py（evidence_id / source_id / source_span / original_quote 不要手改）
+# 手填：field =「<字段组>/<项目>」，claim_scope = 五级之一
+# 空 field 或空 claim_scope 视为未登记，check_evidence.py 报 E。
+schema_version: 1
+kind: evidence-table
+ku_id: works/greyhound-super-coach.md
+ku_type: work
+doc_id: ch28-united-states
+independence_group: book_ch28-united-states
+evidence:
+- evidence_id: evd-greyhound-super-coach-001
+  field: 创作过程/委托
+  source_id: ch28-united-states
+  source_span: L677
+  original_quote: 1933年左右，新成立的“灰狗公司”雇佣了雷蒙德·罗维为他们的公交车设计现代的外观。
+  claim_scope: basic_fact
+  accessed_date: null
+- evidence_id: evd-greyhound-super-coach-002
+  field: 创作过程/设计
+  source_id: ch28-united-states
+  source_span: L677
+  original_quote: 传统公交车的引擎格栅被降低，前端设计为平的。
+  claim_scope: basic_fact
+  accessed_date: null
+- evidence_id: evd-greyhound-super-coach-003
+  field: 创作过程/形象
+  source_id: ch28-united-states
+  source_span: L677
+  original_quote: 他使“灰狗”的标志变得现代，并设计了一套蓝和白的色彩组合，同时用流线型挡泥板的二维手法营造了一种速度感。
+  claim_scope: basic_fact
+  accessed_date: null
+- evidence_id: evd-greyhound-super-coach-004
+  field: 创作过程/形象
+  source_id: ch28-united-states
+  source_span: L677
+  original_quote: “超级长途客车”的最新版本将罗维的“假”挡泥板换成了“伯灵顿和风”火车那样的金属侧勒条。
+  claim_scope: basic_fact
+  accessed_date: null

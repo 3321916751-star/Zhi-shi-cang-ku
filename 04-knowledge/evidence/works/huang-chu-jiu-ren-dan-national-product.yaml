@@ -1,0 +1,19 @@
+# 证据表 · huang-chu-jiu-ren-dan-national-product
+# 生成：scripts/build_evidence.py（evidence_id / source_id / source_span / original_quote 不要手改）
+# 手填：field =「<字段组>/<项目>」，claim_scope = 五级之一
+# 空 field 或空 claim_scope 视为未登记，check_evidence.py 报 E。
+schema_version: 1
+kind: evidence-table
+ku_id: works/huang-chu-jiu-ren-dan-national-product.md
+ku_type: work
+doc_id: ch35-asia-china-siam
+independence_group: book_ch35-asia-china-siam
+evidence:
+- evidence_id: evd-huang-chu-jiu-ren-dan-national-product-001
+  field: 创作过程/商标
+  source_id: ch35-asia-china-siam
+  source_span: L193
+  original_quote: 在日本颁布“二十一条”之后，中国掀起了一场声势浩大的抵制日货运动，黄楚九抓住这一时机大力发展自己的“金丹”，他将原有的“仁丹”改名为“人丹”（Human Elixir），以此作为用以抵制日货的民族产品，他还将公司改名为“龙虎”（Dragon and Tiger Company），这一充满爱国主义情怀的名字取自中国古代的传说与民间美术，相应地，他的商标也改为了龙与虎的形象，其上还标注着“中华国货”（Chinese
+    National Goods）几个大字。
+  claim_scope: basic_fact
+  accessed_date: null

@@ -1,0 +1,39 @@
+# 证据表 · de-tre
+# 生成：scripts/build_evidence.py（evidence_id / source_id / source_span / original_quote 不要手改）
+# 手填：field =「<字段组>/<项目>」，claim_scope = 五级之一
+# 空 field 或空 claim_scope 视为未登记，check_evidence.py 报 E。
+schema_version: 1
+kind: evidence-table
+ku_id: institutions/de-tre.md
+ku_type: institution
+doc_id: ch26-scandinavia
+independence_group: book_ch26-scandinavia
+evidence:
+- evidence_id: evd-de-tre-001
+  field: 基本信息/性质
+  source_id: ch26-scandinavia
+  source_span: L374
+  original_quote: 一个早期芬兰本地的广告和广告海报设计公司“三”（De Tre）成立于1913年左右，创始人有托伊沃·维克斯特（Toivo Vikstedt, 1891—1930）、布鲁诺·塔克坎内（Bruno Tuukkanen, 1891—1979）和哈瑞·诺纳霍姆（Harry Röneholm, 1892—1951）。
+  claim_scope: basic_fact
+  accessed_date: null
+- evidence_id: evd-de-tre-002
+  field: 创作过程/维克斯特
+  source_id: ch26-scandinavia
+  source_span: L374
+  original_quote: 作为一个独立的艺术家，维克斯特专为奥塔瓦（Otava）出版社设计了很多图书封面，并于1923年加盟奥塔瓦出版社，成为常驻图书设计师（图26.20）。
+  claim_scope: basic_fact
+  accessed_date: null
+- evidence_id: evd-de-tre-003
+  field: 创作过程/维克斯特
+  source_id: ch26-scandinavia
+  source_span: L374
+  original_quote: 虽然他从未完全放弃古典风格，但他也开始为奥塔瓦设计更现代化的封面，特别是在立体派风格方面。
+  claim_scope: basic_fact
+  accessed_date: null
+- evidence_id: evd-de-tre-004
+  field: 创作过程/教育
+  source_id: ch26-scandinavia
+  source_span: L374
+  original_quote: 1926年，维克斯特成为艺术与工艺中心学校之平面设计学院的创始人，从而正式开始从事芬兰平面设计的教育工作。
+  claim_scope: basic_fact
+  accessed_date: null

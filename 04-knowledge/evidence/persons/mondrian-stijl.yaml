@@ -1,0 +1,32 @@
+# 证据表 · mondrian-stijl
+# 生成：scripts/build_evidence.py（evidence_id / source_id / source_span / original_quote 不要手改）
+# 手填：field =「<字段组>/<项目>」，claim_scope = 五级之一
+# 空 field 或空 claim_scope 视为未登记，check_evidence.py 报 E。
+schema_version: 1
+kind: evidence-table
+ku_id: persons/mondrian-stijl.md
+ku_type: person
+doc_id: ch24-western-southern-europe
+independence_group: book_ch24-western-southern-europe
+evidence:
+- evidence_id: evd-mondrian-stijl-001
+  field: 基本信息/身份
+  source_id: ch24-western-southern-europe
+  source_span: L91
+  original_quote: 蒙德里安为风格派提供了许多视觉和哲学上的灵感。
+  claim_scope: basic_fact
+  accessed_date: null
+- evidence_id: evd-mondrian-stijl-002
+  field: 创作过程/影响
+  source_id: ch24-western-southern-europe
+  source_span: L91
+  original_quote: 其实他是受荷兰哲学家M.H.J.舍恩马克尔斯（M.H.J.Schoenmaekers）作品的影响，舍恩马克尔斯宣扬水平线、垂直线和三原色的精神意义。
+  claim_scope: basic_fact
+  accessed_date: null
+- evidence_id: evd-mondrian-stijl-003
+  field: 创作过程/主张
+  source_id: ch24-western-southern-europe
+  source_span: L91
+  original_quote: 他的哲学理念鼓励蒙德里安与自然世界完全决裂，创造基于形状和色彩的形式体系绘画，来表现他所追寻的纯粹状态。
+  claim_scope: basic_fact
+  accessed_date: null

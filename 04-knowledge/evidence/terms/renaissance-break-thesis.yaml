@@ -1,0 +1,32 @@
+# 证据表 · renaissance-break-thesis
+# 生成：scripts/build_evidence.py（evidence_id / source_id / source_span / original_quote 不要手改）
+# 手填：field =「<字段组>/<项目>」，claim_scope = 五级之一
+# 空 field 或空 claim_scope 视为未登记，check_evidence.py 报 E。
+schema_version: 1
+kind: evidence-table
+ku_id: terms/renaissance-break-thesis.md
+ku_type: term
+doc_id: ch06-renaissance-ottoman
+independence_group: book_ch06-renaissance-ottoman
+evidence:
+- evidence_id: evd-renaissance-break-thesis-001
+  field: 评价与研究/质疑对象
+  source_id: ch06-renaissance-ottoman
+  source_span: L8
+  original_quote: 欧洲的文艺复兴带来了与前中世纪时期的急剧决裂，这一说法近年来受到了许多学者的质疑。
+  claim_scope: source_claim
+  accessed_date: null
+- evidence_id: evd-renaissance-break-thesis-002
+  field: 评价与研究/主张
+  source_id: ch06-renaissance-ottoman
+  source_span: L8
+  original_quote: 他们认为，中世纪时期与文艺复兴所代表的现代性观念之间的关系并非如人们之前想象的那么遥远。
+  claim_scope: source_claim
+  accessed_date: null
+- evidence_id: evd-renaissance-break-thesis-003
+  field: 评价与研究/对读方法
+  source_id: ch06-renaissance-ottoman
+  source_span: L8
+  original_quote: 因此，鉴于两者诸多的异同点，将其联系起来进行考量是一种有益的研究方法。
+  claim_scope: source_claim
+  accessed_date: null

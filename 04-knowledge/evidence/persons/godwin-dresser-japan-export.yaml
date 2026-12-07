@@ -1,0 +1,39 @@
+# 证据表 · godwin-dresser-japan-export
+# 生成：scripts/build_evidence.py（evidence_id / source_id / source_span / original_quote 不要手改）
+# 手填：field =「<字段组>/<项目>」，claim_scope = 五级之一
+# 空 field 或空 claim_scope 视为未登记，check_evidence.py 报 E。
+schema_version: 1
+kind: evidence-table
+ku_id: persons/godwin-dresser-japan-export.md
+ku_type: person
+doc_id: ch36-asia-japan
+independence_group: book_ch36-asia-japan
+evidence:
+- evidence_id: evd-godwin-dresser-japan-export-001
+  field: 创作过程/机会
+  source_id: ch36-asia-japan
+  source_span: L21
+  original_quote: 而这一商业目标的确定，也为英国设计师E.W.戈德温(E.W.Godwin)和克里斯多佛·德雷瑟（Christopher Dresser）带来了机会。
+  claim_scope: basic_fact
+  accessed_date: null
+- evidence_id: evd-godwin-dresser-japan-export-002
+  field: 创作过程/发现
+  source_id: ch36-asia-japan
+  source_span: L21
+  original_quote: 他们在日本的出口商品中发现一种很受欢迎的欧洲复兴时期的复古装饰。
+  claim_scope: basic_fact
+  accessed_date: null
+- evidence_id: evd-godwin-dresser-japan-export-003
+  field: 创作过程/世博会
+  source_id: ch36-asia-japan
+  source_span: L21
+  original_quote: 受之影响，1893年芝加哥世界博览会和1900年的巴黎世界博览会上的日本馆都是以这种形式作为设计风格来显示日本的东方形象的。
+  claim_scope: basic_fact
+  accessed_date: null
+- evidence_id: evd-godwin-dresser-japan-export-004
+  field: 创作过程/衰退
+  source_id: ch36-asia-japan
+  source_span: L21
+  original_quote: 当时日本正在积极地进行工业化，此后不久，诸如漆器和陶瓷这类的日本传统工艺品市场开始走下坡路。
+  claim_scope: basic_fact
+  accessed_date: null

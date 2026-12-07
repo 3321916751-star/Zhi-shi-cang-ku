@@ -1,0 +1,60 @@
+# 证据表 · wedgwood-queensware
+# 生成：scripts/build_evidence.py（evidence_id / source_id / source_span / original_quote 不要手改）
+# 手填：field =「<字段组>/<项目>」，claim_scope = 五级之一
+# 空 field 或空 claim_scope 视为未登记，check_evidence.py 报 E。
+schema_version: 1
+kind: evidence-table
+ku_id: persons/wedgwood-queensware.md
+ku_type: person
+doc_id: ch08-industrial-revolution
+independence_group: book_ch08-industrial-revolution
+evidence:
+- evidence_id: evd-wedgwood-queensware-001
+  field: 基本信息/身份
+  source_id: ch08-industrial-revolution
+  source_span: L114
+  original_quote: 18 世纪中的另一位英国重要企业家是约书亚·威治伍德（1730—1795 年）。
+  claim_scope: basic_fact
+  accessed_date: null
+- evidence_id: evd-wedgwood-queensware-002
+  field: 创作过程/产品
+  source_id: ch08-industrial-revolution
+  source_span: L118
+  original_quote: 后来，威治伍德开始经营自己的生意，并改进了他最成功的产品之一——纯米色陶器。
+  claim_scope: basic_fact
+  accessed_date: null
+- evidence_id: evd-wedgwood-queensware-003
+  field: 创作过程/分工
+  source_id: ch08-industrial-revolution
+  source_span: L118
+  original_quote: 但是，威治伍德更进一步分析了生产过程，并将它细化，全力实现其理想中的“制造不会犯错的机器工人”（to make such Machines of the Men as cannot Err）。
+  claim_scope: source_claim
+  accessed_date: null
+- evidence_id: evd-wedgwood-queensware-004
+  field: 创作过程/产品
+  source_id: ch08-industrial-revolution
+  source_span: L118
+  original_quote: 加之杰出的公关天分，其米色陶器受到了乔治三世（King George III）的妻子夏洛特王后（Queen Charlotte）的资助，并因此称之为“王后御用陶器”（Queen's Ware）。
+  claim_scope: basic_fact
+  accessed_date: null
+- evidence_id: evd-wedgwood-queensware-005
+  field: 创作过程/工厂
+  source_id: ch08-industrial-revolution
+  source_span: L122
+  original_quote: 威治伍德在斯塔福德郡建立伊特鲁里亚工厂（Etruria），生产装饰器具并最终扩展到了全部产品。
+  claim_scope: basic_fact
+  accessed_date: null
+- evidence_id: evd-wedgwood-queensware-006
+  field: 创作过程/营销
+  source_id: ch08-industrial-revolution
+  source_span: L137
+  original_quote: 但是，相比于生产过量的库存产品的方法，他令其销售人员在陈列室（彩图21）或者直接通过产品目录接受订单。
+  claim_scope: basic_fact
+  accessed_date: null
+- evidence_id: evd-wedgwood-queensware-007
+  field: 创作过程/营销
+  source_id: ch08-industrial-revolution
+  source_span: L137
+  original_quote: 这些订单在伊特鲁里亚工厂中进行装配并寄送给顾客。
+  claim_scope: basic_fact
+  accessed_date: null

@@ -1,0 +1,32 @@
+# 证据表 · nonia
+# 生成：scripts/build_evidence.py（evidence_id / source_id / source_span / original_quote 不要手改）
+# 手填：field =「<字段组>/<项目>」，claim_scope = 五级之一
+# 空 field 或空 claim_scope 视为未登记，check_evidence.py 报 E。
+schema_version: 1
+kind: evidence-table
+ku_id: institutions/nonia.md
+ku_type: institution
+doc_id: ch31-commonwealth
+independence_group: book_ch31-commonwealth
+evidence:
+- evidence_id: evd-nonia-001
+  field: 创作过程/组织
+  source_id: ch31-commonwealth
+  source_span: L91
+  original_quote: 另一个促进该地区工艺生产的组织是由纽芬兰州州长夫人所支持的纽芬兰出境护理和工业协会（the Newfoundland Outport Nursing and Industrial Association，简称NONIA）。
+  claim_scope: basic_fact
+  accessed_date: null
+- evidence_id: evd-nonia-002
+  field: 创作过程/计划
+  source_id: ch31-commonwealth
+  source_span: L91
+  original_quote: 在其项目中有一个计划，是使渔业社区的妇女能够在家中针织和编织，随后在圣约翰（St. John）的零售店销售她们的劳作成果。
+  claim_scope: basic_fact
+  accessed_date: null
+- evidence_id: evd-nonia-003
+  field: 创作过程/服饰
+  source_id: ch31-commonwealth
+  source_span: L91
+  original_quote: 久而久之，妇女们制作了各式各样的手工缝制的服饰，其中有许多都是在渔民自制的织机上编织而成的。
+  claim_scope: basic_fact
+  accessed_date: null

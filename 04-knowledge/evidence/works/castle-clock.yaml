@@ -1,0 +1,39 @@
+# 证据表 · castle-clock
+# 生成：scripts/build_evidence.py（evidence_id / source_id / source_span / original_quote 不要手改）
+# 手填：field =「<字段组>/<项目>」，claim_scope = 五级之一
+# 空 field 或空 claim_scope 视为未登记，check_evidence.py 报 E。
+schema_version: 1
+kind: evidence-table
+ku_id: works/castle-clock.md
+ku_type: work
+doc_id: ch04-medieval-islamic
+independence_group: book_ch04-medieval-islamic
+evidence:
+- evidence_id: evd-castle-clock-001
+  field: 基本信息/类别
+  source_id: ch04-medieval-islamic
+  source_span: L223
+  original_quote: 水钟是最实用的装置之一，尤其是城堡时钟，除了计时外还有其他功能。
+  claim_scope: source_claim
+  accessed_date: null
+- evidence_id: evd-castle-clock-002
+  field: 基本信息/显示
+  source_id: ch04-medieval-islamic
+  source_span: L223
+  original_quote: 它显示了十二宫、太阳及月亮的运行轨道，并且还有一个新月状尖头指针，它可以穿过顶部的闸门，使得包含人像的暗门每个小时自动开关一次。
+  claim_scope: basic_fact
+  accessed_date: null
+- evidence_id: evd-castle-clock-003
+  field: 创作过程/音乐机构
+  source_id: ch04-medieval-islamic
+  source_span: L223
+  original_quote: 白天和夜晚的时长可以人工设定，当凸轮轴移动杠杆时，五个乐师自动会演奏音乐（图4.08）。
+  claim_scope: basic_fact
+  accessed_date: null
+- evidence_id: evd-castle-clock-004
+  field: 基本信息/出处
+  source_id: ch04-medieval-islamic
+  source_span: L213
+  original_quote: 图 4.08：艾尔·加扎利，水钟，《精巧机械装置知识》，1206 年。
+  claim_scope: bibliographic_fact
+  accessed_date: null

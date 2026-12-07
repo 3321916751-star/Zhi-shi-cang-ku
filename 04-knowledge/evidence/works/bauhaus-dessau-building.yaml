@@ -1,0 +1,18 @@
+# 证据表 · bauhaus-dessau-building
+# 生成：scripts/build_evidence.py（evidence_id / source_id / source_span / original_quote 不要手改）
+# 手填：field =「<字段组>/<项目>」，claim_scope = 五级之一
+# 空 field 或空 claim_scope 视为未登记，check_evidence.py 报 E。
+schema_version: 1
+kind: evidence-table
+ku_id: works/bauhaus-dessau-building.md
+ku_type: work
+doc_id: ch21-weimar-germany
+independence_group: book_ch21-weimar-germany
+evidence:
+- evidence_id: evd-bauhaus-dessau-building-001
+  field: 基本信息/设计者
+  source_id: ch21-weimar-germany
+  source_span: L296
+  original_quote: 通过萨默菲尔德别墅和霍恩街住宅的设计经验，格罗皮乌斯将所有的工作室都整合在了由德 绍市政府出资兴建的包豪斯校舍中，这座完工于1926年的建筑物充分地展示了新生的现代主义运动所倡导的理性主义概念，各个功能区域被走廊和通道划分为独立的空间，在对校舍的最初设想中，格罗皮乌斯希望能够展现他的融合理念，因此，这所校舍的所有功能空间都被包含在一座独立的建筑物中，其中有学生宿舍、食堂、礼堂、体育馆以及翼面覆盖着玻璃幕墙的工作室。
+  claim_scope: basic_fact
+  accessed_date: null

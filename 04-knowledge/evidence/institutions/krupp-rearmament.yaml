@@ -1,0 +1,39 @@
+# 证据表 · krupp-rearmament
+# 生成：scripts/build_evidence.py（evidence_id / source_id / source_span / original_quote 不要手改）
+# 手填：field =「<字段组>/<项目>」，claim_scope = 五级之一
+# 空 field 或空 claim_scope 视为未登记，check_evidence.py 报 E。
+schema_version: 1
+kind: evidence-table
+ku_id: institutions/krupp-rearmament.md
+ku_type: institution
+doc_id: ch27-italy-germany-ussr-portugal
+independence_group: book_ch27-italy-germany-ussr-portugal
+evidence:
+- evidence_id: evd-krupp-rearmament-001
+  field: 创作过程/政策
+  source_id: ch27-italy-germany-ussr-portugal
+  source_span: L548
+  original_quote: 20世纪20年代，在希特勒逐步掌握权力的过程中，一直讨好德国的小手工艺阶级，许诺他们将在纳粹的经济计划中发挥更大作用。
+  claim_scope: basic_fact
+  accessed_date: null
+- evidence_id: evd-krupp-rearmament-002
+  field: 创作过程/政策
+  source_id: ch27-italy-germany-ussr-portugal
+  source_span: L548
+  original_quote: 然而当选之后，他宣布国家最高工业优先权在于重整军备。
+  claim_scope: basic_fact
+  accessed_date: null
+- evidence_id: evd-krupp-rearmament-003
+  field: 创作过程/绕限
+  source_id: ch27-italy-germany-ussr-portugal
+  source_span: L548
+  original_quote: 德国在第一次世界大战中战败后，胜利的协约国禁止德国改善武器装备，但德国最大的武器公司克虏伯（Krupp）公司，非法地绕过限制，首先借口制造机械工具，开始在德国工厂设计大炮，接着开发了一些坦克原型和其他武器。
+  claim_scope: basic_fact
+  accessed_date: null
+- evidence_id: evd-krupp-rearmament-004
+  field: 创作过程/角色
+  source_id: ch27-italy-germany-ussr-portugal
+  source_span: L548
+  original_quote: 古斯塔夫·克虏伯（Gustav Krupp）是纳粹早期的资助者，并且他的公司成为了纳粹的主要武器制造商。
+  claim_scope: basic_fact
+  accessed_date: null

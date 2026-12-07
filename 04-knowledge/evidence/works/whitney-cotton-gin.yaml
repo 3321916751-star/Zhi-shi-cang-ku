@@ -1,0 +1,32 @@
+# 证据表 · whitney-cotton-gin
+# 生成：scripts/build_evidence.py（evidence_id / source_id / source_span / original_quote 不要手改）
+# 手填：field =「<字段组>/<项目>」，claim_scope = 五级之一
+# 空 field 或空 claim_scope 视为未登记，check_evidence.py 报 E。
+schema_version: 1
+kind: evidence-table
+ku_id: works/whitney-cotton-gin.md
+ku_type: work
+doc_id: ch08-industrial-revolution
+independence_group: book_ch08-industrial-revolution
+evidence:
+- evidence_id: evd-whitney-cotton-gin-001
+  field: 创作过程/结构
+  source_id: ch08-industrial-revolution
+  source_span: L710
+  original_quote: 惠特尼轧棉机发明于1793年，外形如同盒子，内含一个带有数百个金属丝弯钩的旋转圆筒用以分离棉纤维和棉花籽，同时还有一个带有窄槽的金属板用以在棉纤维通过机器时剥离出棉花籽（图8.20）。
+  claim_scope: basic_fact
+  accessed_date: null
+- evidence_id: evd-whitney-cotton-gin-002
+  field: 评价与研究/外观
+  source_id: ch08-industrial-revolution
+  source_span: L710
+  original_quote: 这种轧棉机可以依靠人力、水力或蒸汽驱动，它属于那种内部精巧而外形毫无吸引力的发明之一。
+  claim_scope: source_claim
+  accessed_date: null
+- evidence_id: evd-whitney-cotton-gin-003
+  field: 评价与研究/影响
+  source_id: ch08-industrial-revolution
+  source_span: L710
+  original_quote: 尽管如此，轧棉机还是极大地提升了棉花的生产效率，最终满足了美国本土的棉花需求，并为英国供应了四分之三的棉花用量。
+  claim_scope: source_claim
+  accessed_date: null

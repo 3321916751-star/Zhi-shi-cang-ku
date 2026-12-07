@@ -1,0 +1,32 @@
+# 证据表 · ladislav-zak
+# 生成：scripts/build_evidence.py（evidence_id / source_id / source_span / original_quote 不要手改）
+# 手填：field =「<字段组>/<项目>」，claim_scope = 五级之一
+# 空 field 或空 claim_scope 视为未登记，check_evidence.py 报 E。
+schema_version: 1
+kind: evidence-table
+ku_id: persons/ladislav-zak.md
+ku_type: person
+doc_id: ch25-central-eastern-europe
+independence_group: book_ch25-central-eastern-europe
+evidence:
+- evidence_id: evd-ladislav-zak-001
+  field: 基本信息/身份
+  source_id: ch25-central-eastern-europe
+  source_span: L93
+  original_quote: 拉迪斯拉夫·扎克是一位经常使用钢管材料的多产的设计师。
+  claim_scope: basic_fact
+  accessed_date: null
+- evidence_id: evd-ladislav-zak-002
+  field: 创作过程/设计
+  source_id: ch25-central-eastern-europe
+  source_span: L93
+  original_quote: 作为一个建筑师，他采用柯布西耶风格为一些私人别墅及家具制造商海因特·戈特沃尔德（Hynek Gottwald）进行设计。
+  claim_scope: basic_fact
+  accessed_date: null
+- evidence_id: evd-ladislav-zak-003
+  field: 创作过程/公共
+  source_id: ch25-central-eastern-europe
+  source_span: L93
+  original_quote: 除此之外，他还参与到了最小住宅的竞争中，并为捷克斯洛伐克教育部设计办公家具。
+  claim_scope: basic_fact
+  accessed_date: null

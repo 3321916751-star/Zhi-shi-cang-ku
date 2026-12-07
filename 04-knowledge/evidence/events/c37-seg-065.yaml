@@ -1,0 +1,25 @@
+# 证据表 · c37-seg-065
+# 生成：scripts/build_evidence.py（evidence_id / source_id / source_span / original_quote 不要手改）
+# 手填：field =「<字段组>/<项目>」，claim_scope = 五级之一
+# 空 field 或空 claim_scope 视为未登记，check_evidence.py 报 E。
+schema_version: 1
+kind: evidence-table
+ku_id: events/c37-seg-065.md
+ku_type: event
+doc_id: ch37-second-world-war
+independence_group: book_ch37-second-world-war
+evidence:
+- evidence_id: evd-c37-seg-065-001
+  field: 创作过程/要点1
+  source_id: ch37-second-world-war
+  source_span: L182
+  original_quote: 第一次世界大战后，英国皇家空军开始广泛地启动重建计划。
+  claim_scope: basic_fact
+  accessed_date: null
+- evidence_id: evd-c37-seg-065-002
+  field: 创作过程/要点2
+  source_id: ch37-second-world-war
+  source_span: L182
+  original_quote: 空军元帅休·蒙塔古·特伦查德（Hugh Montague Trenchard）提出了一个全面而深远的计划——建立一个强大的、独立于其他机构的空中力量。
+  claim_scope: basic_fact
+  accessed_date: null

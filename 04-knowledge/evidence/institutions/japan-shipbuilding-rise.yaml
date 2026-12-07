@@ -1,0 +1,32 @@
+# 证据表 · japan-shipbuilding-rise
+# 生成：scripts/build_evidence.py（evidence_id / source_id / source_span / original_quote 不要手改）
+# 手填：field =「<字段组>/<项目>」，claim_scope = 五级之一
+# 空 field 或空 claim_scope 视为未登记，check_evidence.py 报 E。
+schema_version: 1
+kind: evidence-table
+ku_id: institutions/japan-shipbuilding-rise.md
+ku_type: institution
+doc_id: ch36-asia-japan
+independence_group: book_ch36-asia-japan
+evidence:
+- evidence_id: evd-japan-shipbuilding-rise-001
+  field: 创作过程/造船业
+  source_id: ch36-asia-japan
+  source_span: L148
+  original_quote: 到1907年，日本已经拥有自己的造船业了，尤其是位于吴市和长崎的海军造船业，隶属于日本四大财阀之一的三菱集团。
+  claim_scope: basic_fact
+  accessed_date: null
+- evidence_id: evd-japan-shipbuilding-rise-002
+  field: 创作过程/一战
+  source_id: ch36-asia-japan
+  source_span: L148
+  original_quote: 一战开始时，为了响应造船公司的需求，日本大量生产船只，以切断西方船只的往来。
+  claim_scope: basic_fact
+  accessed_date: null
+- evidence_id: evd-japan-shipbuilding-rise-003
+  field: 创作过程/地位
+  source_id: ch36-asia-japan
+  source_span: L148
+  original_quote: 到1914年，日本已经成为仅次于英国和美国的第三大造船国家。
+  claim_scope: basic_fact
+  accessed_date: null

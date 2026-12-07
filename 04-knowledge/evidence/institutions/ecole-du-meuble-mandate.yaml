@@ -1,0 +1,32 @@
+# 证据表 · ecole-du-meuble-mandate
+# 生成：scripts/build_evidence.py（evidence_id / source_id / source_span / original_quote 不要手改）
+# 手填：field =「<字段组>/<项目>」，claim_scope = 五级之一
+# 空 field 或空 claim_scope 视为未登记，check_evidence.py 报 E。
+schema_version: 1
+kind: evidence-table
+ku_id: institutions/ecole-du-meuble-mandate.md
+ku_type: institution
+doc_id: ch31-commonwealth
+independence_group: book_ch31-commonwealth
+evidence:
+- evidence_id: evd-ecole-du-meuble-mandate-001
+  field: 创作过程/目标
+  source_id: ch31-commonwealth
+  source_span: L49
+  original_quote: 由于该校的宗旨是满足一系列的与发展工业相关的目标——为国内产品创造市场，纠正之前被省级忽视的商业，为工匠提供新的工作，并复 兴魁北克濒临消失的传统手工艺，因而获得了政府的支持。
+  claim_scope: basic_fact
+  accessed_date: null
+- evidence_id: evd-ecole-du-meuble-mandate-002
+  field: 创作过程/前身
+  source_id: ch31-commonwealth
+  source_span: L49
+  original_quote: 家具学院的一个重要前身是加拿大艺术和制造理事会学院（École du Conseil des Arts et Manufactures），它创立于19世纪80年代，是艺术与制造理事会（Council of Arts and Manufactures）提交了一份对魁北克应用艺术教育状况的评估报告后的产物。
+  claim_scope: basic_fact
+  accessed_date: null
+- evidence_id: evd-ecole-du-meuble-mandate-003
+  field: 创作过程/课程
+  source_id: ch31-commonwealth
+  source_span: L49
+  original_quote: 这所学院在不同城市为工匠和学徒设置了分校，并为之提供绘画、建筑装饰、油画、印刷术、制鞋和裁缝课程。
+  claim_scope: basic_fact
+  accessed_date: null

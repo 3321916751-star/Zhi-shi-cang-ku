@@ -1,0 +1,39 @@
+# 证据表 · cuba-us-consumer-goods
+# 生成：scripts/build_evidence.py（evidence_id / source_id / source_span / original_quote 不要手改）
+# 手填：field =「<字段组>/<项目>」，claim_scope = 五级之一
+# 空 field 或空 claim_scope 视为未登记，check_evidence.py 报 E。
+schema_version: 1
+kind: evidence-table
+ku_id: terms/cuba-us-consumer-goods.md
+ku_type: term
+doc_id: ch29-latin-america-caribbean
+independence_group: book_ch29-latin-america-caribbean
+evidence:
+- evidence_id: evd-cuba-us-consumer-goods-001
+  field: 创作过程/自由
+  source_id: ch29-latin-america-caribbean
+  source_span: L50
+  original_quote: 作为市场的古巴，对美国公司的诱惑很大，因为它们可以在当地自由经营，而不存在政治抵抗或贸易壁垒。
+  claim_scope: basic_fact
+  accessed_date: null
+- evidence_id: evd-cuba-us-consumer-goods-002
+  field: 创作过程/销售
+  source_id: ch29-latin-america-caribbean
+  source_span: L50
+  original_quote: 差不多有数百家美国公司在古巴开设销售点，销售从锯木厂设备、现代浴室和厕所的固定装置到燃气灶具和苏打水机的一切商品。
+  claim_scope: basic_fact
+  accessed_date: null
+- evidence_id: evd-cuba-us-consumer-goods-003
+  field: 创作过程/品牌
+  source_id: ch29-latin-america-caribbean
+  source_span: L50
+  original_quote: 美国有声电影公司（The American Talking Picture Company）便在古巴销售了一整系列的留声机，胜利留声机（Victor Talking Machines）公司也在古巴拥有经销商，此外还有一家拥有安德伍德牌打字机（Underwood Typewriters）特许经营权的办公用品供应商店。
+  claim_scope: basic_fact
+  accessed_date: null
+- evidence_id: evd-cuba-us-consumer-goods-004
+  field: 创作过程/百货
+  source_id: ch29-latin-america-caribbean
+  source_span: L50
+  original_quote: 美国产品也在古巴百货的行业老大，由两位古巴合伙人于1888年成立的埃尔恩坎托（El Encanto）公司销售。
+  claim_scope: basic_fact
+  accessed_date: null

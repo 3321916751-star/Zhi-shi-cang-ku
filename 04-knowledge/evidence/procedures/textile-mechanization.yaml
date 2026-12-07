@@ -1,0 +1,67 @@
+# 证据表 · textile-mechanization
+# 生成：scripts/build_evidence.py（evidence_id / source_id / source_span / original_quote 不要手改）
+# 手填：field =「<字段组>/<项目>」，claim_scope = 五级之一
+# 空 field 或空 claim_scope 视为未登记，check_evidence.py 报 E。
+schema_version: 1
+kind: evidence-table
+ku_id: procedures/textile-mechanization.md
+ku_type: procedure
+doc_id: ch04-medieval-islamic
+independence_group: book_ch04-medieval-islamic
+evidence:
+- evidence_id: evd-textile-mechanization-001
+  field: 评价与研究/本章定位
+  source_id: ch04-medieval-islamic
+  source_span: L53
+  original_quote: 虽然中世纪经济主要以农业为主，传统手工生产阻碍创新的出现，但是消费文化继续发展，制造业活动也依然进行。
+  claim_scope: source_claim
+  accessed_date: null
+- evidence_id: evd-textile-mechanization-002
+  field: 历史变化/文化比较
+  source_id: ch04-medieval-islamic
+  source_span: L53
+  original_quote: 这些活动表明，相比于希腊和罗马文化，中世纪文化对省力设备的兴趣更浓。
+  claim_scope: source_claim
+  accessed_date: null
+- evidence_id: evd-textile-mechanization-003
+  field: 基本信息/地域
+  source_id: ch04-medieval-islamic
+  source_span: L53
+  original_quote: 这在弗兰德斯及英格兰地区的纺织业表现得尤为明显。
+  claim_scope: basic_fact
+  accessed_date: null
+- evidence_id: evd-textile-mechanization-004
+  field: 步骤/织造
+  source_id: ch04-medieval-islamic
+  source_span: L53
+  original_quote: 这些地区用踏板梭织机取代简单的纺织机，并且用纺轮取代了圈线杆或纺纱杆，这些杆在末端分开，夹着待纺成线的亚麻或羊毛。
+  claim_scope: basic_fact
+  accessed_date: null
+- evidence_id: evd-textile-mechanization-005
+  field: 步骤/后整理
+  source_id: ch04-medieval-islamic
+  source_span: L53
+  original_quote: 制造商还应用水力磨坊来收紧和增厚布料。
+  claim_scope: source_claim
+  accessed_date: null
+- evidence_id: evd-textile-mechanization-006
+  field: 历史变化/传播
+  source_id: ch04-medieval-islamic
+  source_span: L53
+  original_quote: 这些新工艺在12世纪的整个欧洲迅速传播。
+  claim_scope: basic_fact
+  accessed_date: null
+- evidence_id: evd-textile-mechanization-007
+  field: 规则与例外/行会约束
+  source_id: ch04-medieval-islamic
+  source_span: L53
+  original_quote: 机械化初期要求纺织工人更为自由，由此造成与行会间的冲突。
+  claim_scope: source_claim
+  accessed_date: null
+- evidence_id: evd-textile-mechanization-008
+  field: 规则与例外/空间后果
+  source_id: ch04-medieval-islamic
+  source_span: L53
+  original_quote: 因此，纺织工作坊和纺织工人开始搬离行会控制的市区。
+  claim_scope: source_claim
+  accessed_date: null

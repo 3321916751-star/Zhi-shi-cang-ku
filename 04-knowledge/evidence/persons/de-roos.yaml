@@ -1,0 +1,39 @@
+# 证据表 · de-roos
+# 生成：scripts/build_evidence.py（evidence_id / source_id / source_span / original_quote 不要手改）
+# 手填：field =「<字段组>/<项目>」，claim_scope = 五级之一
+# 空 field 或空 claim_scope 视为未登记，check_evidence.py 报 E。
+schema_version: 1
+kind: evidence-table
+ku_id: persons/de-roos.md
+ku_type: person
+doc_id: ch12-art-nouveau
+independence_group: book_ch12-art-nouveau
+evidence:
+- evidence_id: evd-de-roos-001
+  field: 题名/中文名
+  source_id: ch12-art-nouveau
+  source_span: L280
+  original_quote: 一种较少对书进行装饰的方法以德·罗斯（Sjoerd H. De Roos, 1877—1962年）的作品为例，对他而言，字体排印和书页设计要比封面重要。
+  claim_scope: basic_fact
+  accessed_date: null
+- evidence_id: evd-de-roos-002
+  field: 创作过程/转折
+  source_id: ch12-art-nouveau
+  source_span: L280
+  original_quote: 他的第一本重要书籍是1903年威廉·莫里斯的《艺术与社会》（Kunst en Maatschappij）的荷兰语转译版。
+  claim_scope: basic_fact
+  accessed_date: null
+- evidence_id: evd-de-roos-003
+  field: 创作过程/现代方式
+  source_id: ch12-art-nouveau
+  source_span: L280
+  original_quote: 尽管受到了莫里斯的高标准的强烈影响， 德·罗斯舍弃他的中世纪主义，取而代之以一种对于书籍设计而言更为现代的方式。
+  claim_scope: source_claim
+  accessed_date: null
+- evidence_id: evd-de-roos-004
+  field: 评价与研究/定位
+  source_id: ch12-art-nouveau
+  source_span: L280
+  original_quote: 由于这些影响，一些学者把德·罗斯看作是为荷兰现代风格建立基础的书籍设计师。
+  claim_scope: source_claim
+  accessed_date: null

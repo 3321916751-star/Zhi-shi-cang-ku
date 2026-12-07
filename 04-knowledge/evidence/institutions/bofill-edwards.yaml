@@ -1,0 +1,32 @@
+# 证据表 · bofill-edwards
+# 生成：scripts/build_evidence.py（evidence_id / source_id / source_span / original_quote 不要手改）
+# 手填：field =「<字段组>/<项目>」，claim_scope = 五级之一
+# 空 field 或空 claim_scope 视为未登记，check_evidence.py 报 E。
+schema_version: 1
+kind: evidence-table
+ku_id: institutions/bofill-edwards.md
+ku_type: institution
+doc_id: ch30-latin-america-south
+independence_group: book_ch30-latin-america-south
+evidence:
+- evidence_id: evd-bofill-edwards-001
+  field: 创作过程/合并
+  source_id: ch30-latin-america-south
+  source_span: L144
+  original_quote: 1935年，博菲尔将自己的工作室与阿图罗·爱德华兹（Arturo Edwards）的工作室合并，成立了博菲尔-爱德华兹公司（Bofill, Edwards y Cía）。
+  claim_scope: basic_fact
+  accessed_date: null
+- evidence_id: evd-bofill-edwards-002
+  field: 创作过程/合作
+  source_id: ch30-latin-america-south
+  source_span: L144
+  original_quote: 合并之前，爱德华兹曾与阿根廷商业艺术家广泛合作，掀起了将绘画作为提升产品关注度的核心的系列活动。
+  claim_scope: basic_fact
+  accessed_date: null
+- evidence_id: evd-bofill-edwards-003
+  field: 创作过程/竞争
+  source_id: ch30-latin-america-south
+  source_span: L144
+  original_quote: 博菲尔-爱德华兹公司的竞争对手包括由德国移民奥斯卡·芬克（Oscar Fonck）创办于1931年的芬克宣传公司（Propaganda Fonck），以及另两家成立于1936年的公司，与阿根廷专业人士也有合作的帕布罗·彼得罗维奇（Pablo Petrowitsch）广告公司，以及鲁克·阿隆广告公司（Lucho Arón Publicidad）。
+  claim_scope: basic_fact
+  accessed_date: null

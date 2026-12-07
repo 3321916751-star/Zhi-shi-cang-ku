@@ -1,0 +1,32 @@
+# 证据表 · vitebsk-art-institute
+# 生成：scripts/build_evidence.py（evidence_id / source_id / source_span / original_quote 不要手改）
+# 手填：field =「<字段组>/<项目>」，claim_scope = 五级之一
+# 空 field 或空 claim_scope 视为未登记，check_evidence.py 报 E。
+schema_version: 1
+kind: evidence-table
+ku_id: institutions/vitebsk-art-institute.md
+ku_type: institution
+doc_id: ch20-soviet-union
+independence_group: book_ch20-soviet-union
+evidence:
+- evidence_id: evd-vitebsk-art-institute-001
+  field: 基本信息/性质
+  source_id: ch20-soviet-union
+  source_span: L105
+  original_quote: 内战期间，践行先锋派画风的两大重要中心一个是位于大规模犹太人居住地——栅栏区（Pale of Settlement）的维特伯斯克艺术学院（The Vitebsk Art Institute），另一个是人民教育委员会的艺术部（IZO）。
+  claim_scope: basic_fact
+  accessed_date: null
+- evidence_id: evd-vitebsk-art-institute-002
+  field: 创作过程/代表人物
+  source_id: ch20-soviet-union
+  source_span: L107
+  original_quote: 维特伯斯克艺术学院的主要人物是画家卡希米尔·马列维奇（Kazimir Malevich, 1878—1935），他曾在1915年发起了至上主义运动。
+  claim_scope: basic_fact
+  accessed_date: null
+- evidence_id: evd-vitebsk-art-institute-003
+  field: 创作过程/代表人物
+  source_id: ch20-soviet-union
+  source_span: L109
+  original_quote: 画家马克·夏加尔（Marc Chagall）把利西茨基带到了维特伯斯克艺术学院，让他领导一个建筑与视觉艺术工作室，在那里他创造了一种新形式的抽象画，称之为“Proun”，它是“Project for a New Art”的首字母缩略词，意为“新艺术项目”。
+  claim_scope: basic_fact
+  accessed_date: null

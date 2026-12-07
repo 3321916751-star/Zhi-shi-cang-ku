@@ -1,0 +1,39 @@
+# 证据表 · la-tene-culture
+# 生成：scripts/build_evidence.py（evidence_id / source_id / source_span / original_quote 不要手改）
+# 手填：field =「<字段组>/<项目>」，claim_scope = 五级之一
+# 空 field 或空 claim_scope 视为未登记，check_evidence.py 报 E。
+schema_version: 1
+kind: evidence-table
+ku_id: terms/la-tene-culture.md
+ku_type: term
+doc_id: ch03-classical-byzantine
+independence_group: book_ch03-classical-byzantine
+evidence:
+- evidence_id: evd-la-tene-culture-001
+  field: 基本信息/年代
+  source_id: ch03-classical-byzantine
+  source_span: L156
+  original_quote: 哈尔斯塔特文化之外的一个发现是拉坦诺（La Tène）文化，它在公元前450年到公元1世纪间得到了蓬勃发展，之后被罗马帝国征服。
+  claim_scope: basic_fact
+  accessed_date: null
+- evidence_id: evd-la-tene-culture-002
+  field: 基本信息/分布
+  source_id: ch03-classical-byzantine
+  source_span: L156
+  original_quote: 该文化下的手工器物在多个区域内都出现过，包括爱尔兰部分地区、英国及法国、西班牙和奥 地利的部分地区。
+  claim_scope: basic_fact
+  accessed_date: null
+- evidence_id: evd-la-tene-culture-003
+  field: 基本信息/族群
+  source_id: ch03-classical-byzantine
+  source_span: L156
+  original_quote: 凯尔特人（Celts）和高卢人（Gauls）均属于已知的拉坦诺文化族群。
+  claim_scope: basic_fact
+  accessed_date: null
+- evidence_id: evd-la-tene-culture-004
+  field: 释义/对外贸易
+  source_id: ch03-classical-byzantine
+  source_span: L156
+  original_quote: 其手工艺品也出口至地中海区域，其中最为鲜明的例子便是拉坦诺文化后期的金属制品古讷斯楚普大锅（Gundestrip Cauldron），这件银制器皿出土于丹麦希默兰半岛（Himmerland），不过它的发源地仍极具争议。
+  claim_scope: basic_fact
+  accessed_date: null

@@ -1,0 +1,32 @@
+# 证据表 · catalonia-autonomy
+# 生成：scripts/build_evidence.py（evidence_id / source_id / source_span / original_quote 不要手改）
+# 手填：field =「<字段组>/<项目>」，claim_scope = 五级之一
+# 空 field 或空 claim_scope 视为未登记，check_evidence.py 报 E。
+schema_version: 1
+kind: evidence-table
+ku_id: terms/catalonia-autonomy.md
+ku_type: term
+doc_id: ch24-western-southern-europe
+independence_group: book_ch24-western-southern-europe
+evidence:
+- evidence_id: evd-catalonia-autonomy-001
+  field: 基本信息/区域
+  source_id: ch24-western-southern-europe
+  source_span: L677
+  original_quote: 加泰罗尼亚一直都是西班牙最强大的工业区域，即使1901年“地方主义者联盟”（Lliga Regionalista）的建立以及1914年半自治领导机构“联邦组织”（Mancomunitat）的建立激起了加泰罗尼亚人民争取自主权的抗争，也并没有影响加泰罗尼亚的工业发展地位。
+  claim_scope: basic_fact
+  accessed_date: null
+- evidence_id: evd-catalonia-autonomy-002
+  field: 创作过程/独裁
+  source_id: ch24-western-southern-europe
+  source_span: L677
+  original_quote: 从1923年至1930年，他成为西班牙的独裁者。
+  claim_scope: basic_fact
+  accessed_date: null
+- evidence_id: evd-catalonia-autonomy-003
+  field: 创作过程/政局
+  source_id: ch24-western-southern-europe
+  source_span: L677
+  original_quote: 1936年，西班牙内战开始，第二共和国结束，随之而来的是1939年弗朗西斯科·弗兰科（Francisco Franco）将军的独裁统治。
+  claim_scope: basic_fact
+  accessed_date: null

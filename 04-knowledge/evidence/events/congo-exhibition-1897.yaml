@@ -1,0 +1,39 @@
+# 证据表 · congo-exhibition-1897
+# 生成：scripts/build_evidence.py（evidence_id / source_id / source_span / original_quote 不要手改）
+# 手填：field =「<字段组>/<项目>」，claim_scope = 五级之一
+# 空 field 或空 claim_scope 视为未登记，check_evidence.py 报 E。
+schema_version: 1
+kind: evidence-table
+ku_id: events/congo-exhibition-1897.md
+ku_type: event
+doc_id: ch12-art-nouveau
+independence_group: book_ch12-art-nouveau
+evidence:
+- evidence_id: evd-congo-exhibition-1897-001
+  field: 题名/中文名
+  source_id: ch12-art-nouveau
+  source_span: L73
+  original_quote: 1897年，一个专属于刚果的特殊展览在大型的布鲁塞尔国际博览会上开幕。
+  claim_scope: basic_fact
+  accessed_date: null
+- evidence_id: evd-congo-exhibition-1897-002
+  field: 创作过程/展厅设计
+  source_id: ch12-art-nouveau
+  source_span: L73
+  original_quote: 凡·德·维尔德和瑟瑞－博威一同在展览上设计和建造展厅，以展出使比利时殖民地企业显得荣耀的物品和原料（图12.03）。
+  claim_scope: basic_fact
+  accessed_date: null
+- evidence_id: evd-congo-exhibition-1897-003
+  field: 创作过程/展品
+  source_id: ch12-art-nouveau
+  source_span: L75
+  original_quote: 镶嵌板、家具以及在展厅中的展示单元都展现了最新的木材质新艺术风格弧线形物品，这些木材进口自刚果，同时，如艾米·欧哥塔（Amy Ogata）所注意到的，该展览赞扬了展览中所展
+  claim_scope: basic_fact
+  accessed_date: null
+- evidence_id: evd-congo-exhibition-1897-004
+  field: 评价与研究/争议
+  source_id: ch12-art-nouveau
+  source_span: L86
+  original_quote: 凡·德·维尔德和瑟瑞－博威在刚果博览会的参与似乎与他们自由的艺术与手工艺理想不一致。
+  claim_scope: source_claim
+  accessed_date: null

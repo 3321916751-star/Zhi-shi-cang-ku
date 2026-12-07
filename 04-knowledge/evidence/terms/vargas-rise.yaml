@@ -1,0 +1,32 @@
+# 证据表 · vargas-rise
+# 生成：scripts/build_evidence.py（evidence_id / source_id / source_span / original_quote 不要手改）
+# 手填：field =「<字段组>/<项目>」，claim_scope = 五级之一
+# 空 field 或空 claim_scope 视为未登记，check_evidence.py 报 E。
+schema_version: 1
+kind: evidence-table
+ku_id: terms/vargas-rise.md
+ku_type: term
+doc_id: ch29-latin-america-caribbean
+independence_group: book_ch29-latin-america-caribbean
+evidence:
+- evidence_id: evd-vargas-rise-001
+  field: 创作过程/挑战
+  source_id: ch29-latin-america-caribbean
+  source_span: L449
+  original_quote: 整个20世纪20年代，包括某些军官在内的各类团体纷纷对占优势的政治家们发起挑战，他们要求一个更强大的中央政府、土地改革、更好的工作条件和面向工业化的更伟大的承诺。
+  claim_scope: basic_fact
+  accessed_date: null
+- evidence_id: evd-vargas-rise-002
+  field: 创作过程/上台
+  source_id: ch29-latin-america-caribbean
+  source_span: L449
+  original_quote: 1930年，统治精英被推翻，热图利奥·瓦加斯（Getúlio Vargas），巴西最南部州南里奥格兰德州（Rio Grande do Sul）的前任州长，成为新任总统。
+  claim_scope: basic_fact
+  accessed_date: null
+- evidence_id: evd-vargas-rise-003
+  field: 创作过程/体制
+  source_id: ch29-latin-america-caribbean
+  source_span: L449
+  original_quote: 1937年，瓦加斯独揽大权，并建立了新的国家体制（Estado Novo），直到1945年军事政变使他被迫下野。
+  claim_scope: basic_fact
+  accessed_date: null

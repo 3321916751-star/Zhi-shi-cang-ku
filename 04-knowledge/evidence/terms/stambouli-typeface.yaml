@@ -1,0 +1,32 @@
+# 证据表 · stambouli-typeface
+# 生成：scripts/build_evidence.py（evidence_id / source_id / source_span / original_quote 不要手改）
+# 手填：field =「<字段组>/<项目>」，claim_scope = 五级之一
+# 空 field 或空 claim_scope 视为未登记，check_evidence.py 报 E。
+schema_version: 1
+kind: evidence-table
+ku_id: terms/stambouli-typeface.md
+ku_type: term
+doc_id: ch32-middle-east
+independence_group: book_ch32-middle-east
+evidence:
+- evidence_id: evd-stambouli-typeface-001
+  field: 创作过程/铸字厂
+  source_id: ch32-middle-east
+  source_span: L864
+  original_quote: 天主教出版社（L'Imprimerie Catholique）在1874年成立了自己的铸字厂，创造了一套排版字母表，被人们称为stambouli，它的字母拥有对应的发音。
+  claim_scope: basic_fact
+  accessed_date: null
+- evidence_id: evd-stambouli-typeface-002
+  field: 创作过程/刻字
+  source_id: ch32-middle-east
+  source_span: L864
+  original_quote: 这家铸字厂用两种字体刻字，一种是用于整行排版印刷的几何形古阿拉伯字母表。
+  claim_scope: basic_fact
+  accessed_date: null
+- evidence_id: evd-stambouli-typeface-003
+  field: 创作过程/多语
+  source_id: ch32-middle-east
+  source_span: L864
+  original_quote: 1902年，铸字厂铸造了亚美尼亚语、叙利亚语和古埃及语等字体。
+  claim_scope: basic_fact
+  accessed_date: null

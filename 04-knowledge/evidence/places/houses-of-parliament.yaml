@@ -1,0 +1,32 @@
+# 证据表 · houses-of-parliament
+# 生成：scripts/build_evidence.py（evidence_id / source_id / source_span / original_quote 不要手改）
+# 手填：field =「<字段组>/<项目>」，claim_scope = 五级之一
+# 空 field 或空 claim_scope 视为未登记，check_evidence.py 报 E。
+schema_version: 1
+kind: evidence-table
+ku_id: places/houses-of-parliament.md
+ku_type: place
+doc_id: ch09-exhibitions-britain
+independence_group: book_ch09-exhibitions-britain
+evidence:
+- evidence_id: evd-houses-of-parliament-001
+  field: 创作过程/设计
+  source_id: ch09-exhibitions-britain
+  source_span: L65
+  original_quote: 查尔斯·巴里爵士（Sir Charles Barry）与普金合作设计了哥特复兴风格的议会大厦（Houses of Parliament），这座建筑充分展示了普金如何将设计理念应用在建筑的内外装饰上。
+  claim_scope: basic_fact
+  accessed_date: null
+- evidence_id: evd-houses-of-parliament-002
+  field: 基本信息/始建
+  source_id: ch09-exhibitions-britain
+  source_span: L65
+  original_quote: 议会大厦始建于1837年，但直到1860年才完工，即普金辞世之后。
+  claim_scope: basic_fact
+  accessed_date: null
+- evidence_id: evd-houses-of-parliament-003
+  field: 创作过程/普金负责
+  source_id: ch09-exhibitions-britain
+  source_span: L65
+  original_quote: 当年普金所负责的部分很可能是建筑正面的哥特式装潢，以及上议院的室内装修部分——从华丽的宝座到彩色玻璃窗户都蕴含着丰富绝伦的细节刻画。
+  claim_scope: source_claim
+  accessed_date: null

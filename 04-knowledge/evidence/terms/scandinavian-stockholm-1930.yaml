@@ -1,0 +1,32 @@
+# 证据表 · scandinavian-stockholm-1930
+# 生成：scripts/build_evidence.py（evidence_id / source_id / source_span / original_quote 不要手改）
+# 手填：field =「<字段组>/<项目>」，claim_scope = 五级之一
+# 空 field 或空 claim_scope 视为未登记，check_evidence.py 报 E。
+schema_version: 1
+kind: evidence-table
+ku_id: terms/scandinavian-stockholm-1930.md
+ku_type: term
+doc_id: ch23-britain
+independence_group: book_ch23-britain
+evidence:
+- evidence_id: evd-scandinavian-stockholm-1930-001
+  field: 基本信息/性质
+  source_id: ch23-britain
+  source_span: L90
+  original_quote: 在英国，现代家具取得非常重要的进展，有两点原因：有一些斯堪的纳维亚家具设计师的美学趣味的影响。
+  claim_scope: basic_fact
+  accessed_date: null
+- evidence_id: evd-scandinavian-stockholm-1930-002
+  field: 创作过程/斯堪的纳维亚
+  source_id: ch23-britain
+  source_span: L90
+  original_quote: 在1930年，尤其当其斯德哥尔摩现代展览之后在英国知名。
+  claim_scope: basic_fact
+  accessed_date: null
+- evidence_id: evd-scandinavian-stockholm-1930-003
+  field: 创作过程/德国
+  source_id: ch23-britain
+  source_span: L90
+  original_quote: 另外一个原因是，不锈钢家具在1927年于斯图加特举行的德国麦森瓷展（Weissenh of Exhibition）之后被引荐给德国公众，希玛耶夫是英国的第一位设计不锈钢家具给室内使用的设计师，他一年之后离开华林&吉洛公司，随后他重新开了一家建筑公司。
+  claim_scope: basic_fact
+  accessed_date: null

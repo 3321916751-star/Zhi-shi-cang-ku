@@ -1,0 +1,25 @@
+# 证据表 · brazil-immigrant-printing
+# 生成：scripts/build_evidence.py（evidence_id / source_id / source_span / original_quote 不要手改）
+# 手填：field =「<字段组>/<项目>」，claim_scope = 五级之一
+# 空 field 或空 claim_scope 视为未登记，check_evidence.py 报 E。
+schema_version: 1
+kind: evidence-table
+ku_id: terms/brazil-immigrant-printing.md
+ku_type: term
+doc_id: ch29-latin-america-caribbean
+independence_group: book_ch29-latin-america-caribbean
+evidence:
+- evidence_id: evd-brazil-immigrant-printing-001
+  field: 创作过程/来源
+  source_id: ch29-latin-america-caribbean
+  source_span: L445
+  original_quote: 大批涌入巴西的移民，主要来自意大利、葡萄牙、西班牙和德国，而且就像在阿根廷和乌拉圭那样，许多移民都建立了自己的企业。
+  claim_scope: basic_fact
+  accessed_date: null
+- evidence_id: evd-brazil-immigrant-printing-002
+  field: 创作过程/印刷
+  source_id: ch29-latin-america-caribbean
+  source_span: L445
+  original_quote: 例如，里约热内卢和圣保罗的印刷业便主要由移民，特别是意大利人创立的。
+  claim_scope: basic_fact
+  accessed_date: null

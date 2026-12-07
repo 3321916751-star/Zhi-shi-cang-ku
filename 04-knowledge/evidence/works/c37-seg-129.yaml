@@ -1,0 +1,32 @@
+# 证据表 · c37-seg-129
+# 生成：scripts/build_evidence.py（evidence_id / source_id / source_span / original_quote 不要手改）
+# 手填：field =「<字段组>/<项目>」，claim_scope = 五级之一
+# 空 field 或空 claim_scope 视为未登记，check_evidence.py 报 E。
+schema_version: 1
+kind: evidence-table
+ku_id: works/c37-seg-129.md
+ku_type: work
+doc_id: ch37-second-world-war
+independence_group: book_ch37-second-world-war
+evidence:
+- evidence_id: evd-c37-seg-129-001
+  field: 创作过程/要点1
+  source_id: ch37-second-world-war
+  source_span: L345
+  original_quote: 日本在坦克研发方面起步比较晚，这是因为日本没有骑兵传统，而坦克就是用来取代骑兵的。
+  claim_scope: basic_fact
+  accessed_date: null
+- evidence_id: evd-c37-seg-129-002
+  field: 创作过程/要点2
+  source_id: ch37-second-world-war
+  source_span: L345
+  original_quote: 根据对地方军力、交通运输，以及通常要经过的地形这些因素的考虑，陆军将开发的重点放在发展轻型坦克上。
+  claim_scope: basic_fact
+  accessed_date: null
+- evidence_id: evd-c37-seg-129-003
+  field: 创作过程/要点3
+  source_id: ch37-second-world-war
+  source_span: L345
+  original_quote: 重量的限制导致了日军的坦克与西方军队的坦克相比更容易被摧毁。
+  claim_scope: basic_fact
+  accessed_date: null

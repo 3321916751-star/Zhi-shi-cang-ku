@@ -1,0 +1,32 @@
+# 证据表 · c37-seg-033
+# 生成：scripts/build_evidence.py（evidence_id / source_id / source_span / original_quote 不要手改）
+# 手填：field =「<字段组>/<项目>」，claim_scope = 五级之一
+# 空 field 或空 claim_scope 视为未登记，check_evidence.py 报 E。
+schema_version: 1
+kind: evidence-table
+ku_id: events/c37-seg-033.md
+ku_type: event
+doc_id: ch37-second-world-war
+independence_group: book_ch37-second-world-war
+evidence:
+- evidence_id: evd-c37-seg-033-001
+  field: 创作过程/要点1
+  source_id: ch37-second-world-war
+  source_span: L86
+  original_quote: 德国最雄心勃勃的武器发展计划是V1和V2型火箭的设计，该计划由一组位于佩纳明德的科学家开发，佩纳明德是一个位于波罗的海附近的偏远岛屿。
+  claim_scope: basic_fact
+  accessed_date: null
+- evidence_id: evd-c37-seg-033-002
+  field: 创作过程/要点2
+  source_id: ch37-second-world-war
+  source_span: L86
+  original_quote: 戈培尔（Goebbels）称这些火箭为复仇武器，并对它们的威力寄予厚望，认为它们可以帮助德国击败英国。
+  claim_scope: basic_fact
+  accessed_date: null
+- evidence_id: evd-c37-seg-033-003
+  field: 创作过程/要点3
+  source_id: ch37-second-world-war
+  source_span: L86
+  original_quote: 然而这些并没有实现，更加讽刺的是，美国还在战后招募了许多优秀的纳粹科学家投入到导弹防御系统的研究和美国航空航天局（NASA）的太空计划。
+  claim_scope: basic_fact
+  accessed_date: null

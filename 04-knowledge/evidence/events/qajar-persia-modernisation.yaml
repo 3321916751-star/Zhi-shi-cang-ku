@@ -1,0 +1,46 @@
+# 证据表 · qajar-persia-modernisation
+# 生成：scripts/build_evidence.py（evidence_id / source_id / source_span / original_quote 不要手改）
+# 手填：field =「<字段组>/<项目>」，claim_scope = 五级之一
+# 空 field 或空 claim_scope 视为未登记，check_evidence.py 报 E。
+schema_version: 1
+kind: evidence-table
+ku_id: events/qajar-persia-modernisation.md
+ku_type: event
+doc_id: ch15-other-industrialization
+independence_group: book_ch15-other-industrialization
+evidence:
+- evidence_id: evd-qajar-persia-modernisation-001
+  field: 题名/中文名
+  source_id: ch15-other-industrialization
+  source_span: L538
+  original_quote: 波斯的现代化始于19世纪中叶恺加王朝的纳歇尔-丁国王统治时期。
+  claim_scope: basic_fact
+  accessed_date: null
+- evidence_id: evd-qajar-persia-modernisation-002
+  field: 基本信息/王朝
+  source_id: ch15-other-industrialization
+  source_span: L538
+  original_quote: 恺加王朝自1794年开始统治波斯，直至1924年结束。
+  claim_scope: source_claim
+  accessed_date: null
+- evidence_id: evd-qajar-persia-modernisation-003
+  field: 创作过程/学校
+  source_id: ch15-other-industrialization
+  source_span: L538
+  original_quote: 纳歇尔-丁国王认同西方的科学、技术以及教育方法，而他的首相阿米尔·卡比尔（Amir Kabir）建立了Dar-al Fonoun,即波斯第一所现代化大学。
+  claim_scope: basic_fact
+  accessed_date: null
+- evidence_id: evd-qajar-persia-modernisation-004
+  field: 创作过程/教学
+  source_id: ch15-other-industrialization
+  source_span: L538
+  original_quote: 卡比尔接着又开设了第二所学校——工艺技术学校（Majma’-e Dar-al-Sanayeh）。
+  claim_scope: basic_fact
+  accessed_date: null
+- evidence_id: evd-qajar-persia-modernisation-005
+  field: 创作过程/改革
+  source_id: ch15-other-industrialization
+  source_span: L538
+  original_quote: 卡比尔还实施了一些改革措施和公共事业，鼓励国外贸易和建立德黑兰商贸市场。
+  claim_scope: basic_fact
+  accessed_date: null

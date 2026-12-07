@@ -1,0 +1,25 @@
+# 证据表 · london-passenger-transport-board
+# 生成：scripts/build_evidence.py（evidence_id / source_id / source_span / original_quote 不要手改）
+# 手填：field =「<字段组>/<项目>」，claim_scope = 五级之一
+# 空 field 或空 claim_scope 视为未登记，check_evidence.py 报 E。
+schema_version: 1
+kind: evidence-table
+ku_id: institutions/london-passenger-transport-board.md
+ku_type: institution
+doc_id: ch23-britain
+independence_group: book_ch23-britain
+evidence:
+- evidence_id: evd-london-passenger-transport-board-001
+  field: 基本信息/成立
+  source_id: ch23-britain
+  source_span: L39
+  original_quote: 伦敦旅客委员会成立于1933年，负责联接所有交通系统的企业——铁路、电轨和公交集团。
+  claim_scope: basic_fact
+  accessed_date: null
+- evidence_id: evd-london-passenger-transport-board-002
+  field: 评价与研究/定位
+  source_id: ch23-britain
+  source_span: L72
+  original_quote: 也正因为他的努力，英国建立了前所未有的在细节方面注重设计的公共交通系统。
+  claim_scope: basic_fact
+  accessed_date: null

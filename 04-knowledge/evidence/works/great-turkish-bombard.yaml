@@ -1,0 +1,46 @@
+# 证据表 · great-turkish-bombard
+# 生成：scripts/build_evidence.py（evidence_id / source_id / source_span / original_quote 不要手改）
+# 手填：field =「<字段组>/<项目>」，claim_scope = 五级之一
+# 空 field 或空 claim_scope 视为未登记，check_evidence.py 报 E。
+schema_version: 1
+kind: evidence-table
+ku_id: works/great-turkish-bombard.md
+ku_type: work
+doc_id: ch06-renaissance-ottoman
+independence_group: book_ch06-renaissance-ottoman
+evidence:
+- evidence_id: evd-great-turkish-bombard-001
+  field: 基本信息/尺度
+  source_id: ch06-renaissance-ottoman
+  source_span: L681
+  original_quote: 其中最大的是“大土耳其射石炮”（Great Turkish Bombard），这是一门长达27英尺（长约8.23米）的加农炮，可以发射1,000磅重（约454公斤）的石质炮弹。
+  claim_scope: basic_fact
+  accessed_date: null
+- evidence_id: evd-great-turkish-bombard-002
+  field: 评价与研究/火器进步
+  source_id: ch06-renaissance-ottoman
+  source_span: L681
+  original_quote: 火器上的重要进步出现于巴耶济德二世统治时期，野战炮兵的装备设计和其他火器包括毛瑟枪和一种叫作“图菲克”（tufek）的枪械都得以改进。
+  claim_scope: basic_fact
+  accessed_date: null
+- evidence_id: evd-great-turkish-bombard-003
+  field: 创作过程/铸造者
+  source_id: ch06-renaissance-ottoman
+  source_span: L683
+  original_quote: 1453年）铸造了这门大炮，他效忠于穆罕默德二世。
+  claim_scope: basic_fact
+  accessed_date: null
+- evidence_id: evd-great-turkish-bombard-004
+  field: 评价与研究/作用
+  source_id: ch06-renaissance-ottoman
+  source_span: L683
+  original_quote: 奥班制造的这门炮和其他较小的大炮帮助穆罕默德攻破了君士但丁堡的城墙，并最终埋葬了拜占庭帝国。
+  claim_scope: source_claim
+  accessed_date: null
+- evidence_id: evd-great-turkish-bombard-005
+  field: 创作过程/铸造厂
+  source_id: ch06-renaissance-ottoman
+  source_span: L683
+  original_quote: 为了制造铜质大炮和石质炮弹，穆罕默德建造了很多加农炮铸造厂，其中最著名的是伊斯坦布尔的托普哈内（Tophane）铸造厂。
+  claim_scope: basic_fact
+  accessed_date: null

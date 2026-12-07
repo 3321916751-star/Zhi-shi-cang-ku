@@ -1,0 +1,18 @@
+# 证据表 · richard-huelsenbeck
+# 生成：scripts/build_evidence.py（evidence_id / source_id / source_span / original_quote 不要手改）
+# 手填：field =「<字段组>/<项目>」，claim_scope = 五级之一
+# 空 field 或空 claim_scope 视为未登记，check_evidence.py 报 E。
+schema_version: 1
+kind: evidence-table
+ku_id: persons/richard-huelsenbeck.md
+ku_type: person
+doc_id: ch21-weimar-germany
+independence_group: book_ch21-weimar-germany
+evidence:
+- evidence_id: evd-richard-huelsenbeck-001
+  field: 基本信息/事件
+  source_id: ch21-weimar-germany
+  source_span: L35
+  original_quote: 1917年年初，当理查德·胡尔森贝克（Richard Huelsenbeck）从苏黎世回到柏林后便带回了“达达”这个名字。
+  claim_scope: basic_fact
+  accessed_date: null

@@ -1,0 +1,25 @@
+# 证据表 · murota-kuraza-advertising-world
+# 生成：scripts/build_evidence.py（evidence_id / source_id / source_span / original_quote 不要手改）
+# 手填：field =「<字段组>/<项目>」，claim_scope = 五级之一
+# 空 field 或空 claim_scope 视为未登记，check_evidence.py 报 E。
+schema_version: 1
+kind: evidence-table
+ku_id: persons/murota-kuraza-advertising-world.md
+ku_type: person
+doc_id: ch36-asia-japan
+independence_group: book_ch36-asia-japan
+evidence:
+- evidence_id: evd-murota-kuraza-advertising-world-001
+  field: 创作过程/编辑
+  source_id: ch36-asia-japan
+  source_span: L306
+  original_quote: 作为1924年到1941年发行的杂志《广告世界》的编辑，他先后为其设计了很多现代化的封面。
+  claim_scope: basic_fact
+  accessed_date: null
+- evidence_id: evd-murota-kuraza-advertising-world-002
+  field: 创作过程/作品集
+  source_id: ch36-asia-japan
+  source_span: L306
+  original_quote: 像滨田一样，室田也出版了一系列的作品集《商店设计选择》，书中介绍了一些可用于商业的现代美术设计作品典范。
+  claim_scope: basic_fact
+  accessed_date: null

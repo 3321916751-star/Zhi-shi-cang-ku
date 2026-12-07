@@ -1,0 +1,25 @@
+# 证据表 · les-peintres-cubistes
+# 生成：scripts/build_evidence.py（evidence_id / source_id / source_span / original_quote 不要手改）
+# 手填：field =「<字段组>/<项目>」，claim_scope = 五级之一
+# 空 field 或空 claim_scope 视为未登记，check_evidence.py 报 E。
+schema_version: 1
+kind: evidence-table
+ku_id: publications/les-peintres-cubistes.md
+ku_type: publication
+doc_id: ch18-avant-garde
+independence_group: book_ch18-avant-garde
+evidence:
+- evidence_id: evd-les-peintres-cubistes-001
+  field: 创作过程/核心论断
+  source_id: ch18-avant-garde
+  source_span: L64
+  original_quote: 正如诗人纪尧姆·阿波利奈尔（Guillaume Apollinaire），一个立体主义的领军支持者，在他1913年出版的论文集《立体主义画家》（Les Peintres cubistes）（The Cubist Painters）写道，“立体主义与旧学派的画不一样，因为立体主义针对的不是艺术模仿，而是艺术创新”。
+  claim_scope: basic_fact
+  accessed_date: null
+- evidence_id: evd-les-peintres-cubistes-002
+  field: 创作过程/分类
+  source_id: ch18-avant-garde
+  source_span: L101
+  original_quote: 在《立体主义画家》中，阿波利奈尔勾画了四种立体主义，其中一种他称之为俄耳甫斯立体主义（Orphic Cubism）或俄耳甫斯主义（Orphism）。
+  claim_scope: basic_fact
+  accessed_date: null

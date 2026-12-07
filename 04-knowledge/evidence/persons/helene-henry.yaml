@@ -1,0 +1,25 @@
+# 证据表 · helene-henry
+# 生成：scripts/build_evidence.py（evidence_id / source_id / source_span / original_quote 不要手改）
+# 手填：field =「<字段组>/<项目>」，claim_scope = 五级之一
+# 空 field 或空 claim_scope 视为未登记，check_evidence.py 报 E。
+schema_version: 1
+kind: evidence-table
+ku_id: persons/helene-henry.md
+ku_type: person
+doc_id: ch22-france
+independence_group: book_ch22-france
+evidence:
+- evidence_id: evd-helene-henry-001
+  field: 创作过程/作品
+  source_id: ch22-france
+  source_span: L120
+  original_quote: 当他的家具被放置在室内时，被他的妻子埃莉斯·波切-布尔乔亚（不详—1986）设计的彩色窗帘和地毯以及现代主义风格的纺织品和设计师海伦·亨利（Hélène Henry, 1891—1965）设计的色彩强烈、带有抽象图案的纺织品点缀得活泼起来。
+  claim_scope: basic_fact
+  accessed_date: null
+- evidence_id: evd-helene-henry-002
+  field: 创作过程/创新
+  source_id: ch22-france
+  source_span: L120
+  original_quote: 亨利也是最早将人造纤维和羊毛、棉布组合使用的设计师之一。
+  claim_scope: basic_fact
+  accessed_date: null

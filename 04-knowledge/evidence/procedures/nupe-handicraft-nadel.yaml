@@ -1,0 +1,46 @@
+# 证据表 · nupe-handicraft-nadel
+# 生成：scripts/build_evidence.py（evidence_id / source_id / source_span / original_quote 不要手改）
+# 手填：field =「<字段组>/<项目>」，claim_scope = 五级之一
+# 空 field 或空 claim_scope 视为未登记，check_evidence.py 报 E。
+schema_version: 1
+kind: evidence-table
+ku_id: procedures/nupe-handicraft-nadel.md
+ku_type: procedure
+doc_id: ch33-africa
+independence_group: book_ch33-africa
+evidence:
+- evidence_id: evd-nupe-handicraft-nadel-001
+  field: 创作过程/记录
+  source_id: ch33-africa
+  source_span: L44
+  original_quote: 在人类学家 S. F. 纳德尔（S. F. Nadel）的《黑色拜占庭》一书中，作者描述了至迟在 20 世纪 40 年代，尼日利亚的努佩人（Nupe）如何在当地进行手工生产的场景。
+  claim_scope: basic_fact
+  accessed_date: null
+- evidence_id: evd-nupe-handicraft-nadel-002
+  field: 创作过程/分类
+  source_id: ch33-africa
+  source_span: L44
+  original_quote: 手工制品区别为行会组织生产和个体手工艺人制作两种。
+  claim_scope: basic_fact
+  accessed_date: null
+- evidence_id: evd-nupe-handicraft-nadel-003
+  field: 创作过程/行会
+  source_id: ch33-africa
+  source_span: L44
+  original_quote: 行会协调多种工艺，如锻造、银器制作、编织、玻璃制作、珠饰、木制品以及木匠活。
+  claim_scope: basic_fact
+  accessed_date: null
+- evidence_id: evd-nupe-handicraft-nadel-004
+  field: 创作过程/个体
+  source_id: ch33-africa
+  source_span: L44
+  original_quote: 个体手工业包括裁缝、刺绣、皮革制品、草帽、染色、编席和编织篮子。
+  claim_scope: basic_fact
+  accessed_date: null
+- evidence_id: evd-nupe-handicraft-nadel-005
+  field: 创作过程/分布
+  source_id: ch33-africa
+  source_span: L44
+  original_quote: 大多数工匠都居住在努佩人最主要的市镇——比达（Bida），但也有部分手艺人散布在周围的村庄。
+  claim_scope: basic_fact
+  accessed_date: null

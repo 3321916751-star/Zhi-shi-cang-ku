@@ -1,0 +1,32 @@
+# 证据表 · mahadev-govind-ranade
+# 生成：scripts/build_evidence.py（evidence_id / source_id / source_span / original_quote 不要手改）
+# 手填：field =「<字段组>/<项目>」，claim_scope = 五级之一
+# 空 field 或空 claim_scope 视为未登记，check_evidence.py 报 E。
+schema_version: 1
+kind: evidence-table
+ku_id: persons/mahadev-govind-ranade.md
+ku_type: person
+doc_id: ch16-asia-africa-preindustrial
+independence_group: book_ch16-asia-africa-preindustrial
+evidence:
+- evidence_id: evd-mahadev-govind-ranade-001
+  field: 题名/中文名
+  source_id: ch16-asia-africa-preindustrial
+  source_span: L115
+  original_quote: 1872年，印度改革者、后来印度国会的创立者加斯提斯·买哈德·歌韦德·拉内德（Justice Mahadev Govind Ranade, 1842—1901年），在浦那城做了一系列有关经济的演说，在演说过程中他提出了“斯瓦黛西”（swadeshi）的观念，即要坚持购买本土产品，哪怕它们与外国商品相比更贵或者质量更差。
+  claim_scope: basic_fact
+  accessed_date: null
+- evidence_id: evd-mahadev-govind-ranade-002
+  field: 创作过程/主张
+  source_id: ch16-asia-africa-preindustrial
+  source_span: L115
+  original_quote: 拉内德成为印度第一批工业化的支持者，他呼吁国人利用外国的技术和机械，直到他们不再需要来自国外的帮助。
+  claim_scope: basic_fact
+  accessed_date: null
+- evidence_id: evd-mahadev-govind-ranade-003
+  field: 基本信息/身份
+  source_id: ch16-asia-africa-preindustrial
+  source_span: L119
+  original_quote: 民族主义运动已反对了英国自19世纪50年代一直存在的观念，1885年成立的印度国民大会党（INC）促成了一个组织的形成，可以通过改革创新为抵抗政策提供支持。
+  claim_scope: basic_fact
+  accessed_date: null

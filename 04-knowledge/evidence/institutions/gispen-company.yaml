@@ -1,0 +1,32 @@
+# 证据表 · gispen-company
+# 生成：scripts/build_evidence.py（evidence_id / source_id / source_span / original_quote 不要手改）
+# 手填：field =「<字段组>/<项目>」，claim_scope = 五级之一
+# 空 field 或空 claim_scope 视为未登记，check_evidence.py 报 E。
+schema_version: 1
+kind: evidence-table
+ku_id: institutions/gispen-company.md
+ku_type: institution
+doc_id: ch24-western-southern-europe
+independence_group: book_ch24-western-southern-europe
+evidence:
+- evidence_id: evd-gispen-company-001
+  field: 基本信息/成立
+  source_id: ch24-western-southern-europe
+  source_span: L122
+  original_quote: 1916年，吉斯本创立了由铁匠制作、定制金属制品的工坊——W. H. 吉斯本公司（W. H. Gispen & Co.）。
+  claim_scope: source_claim
+  accessed_date: null
+- evidence_id: evd-gispen-company-002
+  field: 创作过程/Giso灯
+  source_id: ch24-western-southern-europe
+  source_span: L124
+  original_quote: 受“基建”的功能主义思想以及风格派的影响，1926年，吉斯本开始生产一系列现代化的吊灯，这种吊灯覆有一层平面玻璃外壳，并由金属盘将其与接线分开（图24.05）。
+  claim_scope: basic_fact
+  accessed_date: null
+- evidence_id: evd-gispen-company-003
+  field: 创作过程/家具
+  source_id: ch24-western-southern-europe
+  source_span: L124
+  original_quote: 到1929年，其制造的钢管家具数量已经可与Giso灯相提并论。
+  claim_scope: basic_fact
+  accessed_date: null

@@ -1,0 +1,25 @@
+# 证据表 · goudy-failed-displays
+# 生成：scripts/build_evidence.py（evidence_id / source_id / source_span / original_quote 不要手改）
+# 手填：field =「<字段组>/<项目>」，claim_scope = 五级之一
+# 空 field 或空 claim_scope 视为未登记，check_evidence.py 报 E。
+schema_version: 1
+kind: evidence-table
+ku_id: persons/goudy-failed-displays.md
+ku_type: person
+doc_id: ch28-united-states
+independence_group: book_ch28-united-states
+evidence:
+- evidence_id: evd-goudy-failed-displays-001
+  field: 创作过程/展示
+  source_id: ch28-united-states
+  source_span: L1043
+  original_quote: 他设计的展示字体，如“高迪”粗体（Goudy Heavyface，1925）、“高迪”装饰体（Goudy Ornate，1931）效果不佳或复制了别人的成功字体。
+  claim_scope: basic_fact
+  accessed_date: null
+- evidence_id: evd-goudy-failed-displays-002
+  field: 创作过程/无衬线
+  source_id: ch28-united-states
+  source_span: L1043
+  original_quote: “高迪”粗体来自“库珀”黑体，而“高迪”无衬线体（Goudy San Serif，1930）是保罗·伦纳的“未来体”（Futura）蹩脚的竞争对手。
+  claim_scope: basic_fact
+  accessed_date: null

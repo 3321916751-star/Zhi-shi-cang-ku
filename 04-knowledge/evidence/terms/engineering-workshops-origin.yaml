@@ -1,0 +1,32 @@
+# 证据表 · engineering-workshops-origin
+# 生成：scripts/build_evidence.py（evidence_id / source_id / source_span / original_quote 不要手改）
+# 手填：field =「<字段组>/<项目>」，claim_scope = 五级之一
+# 空 field 或空 claim_scope 视为未登记，check_evidence.py 报 E。
+schema_version: 1
+kind: evidence-table
+ku_id: terms/engineering-workshops-origin.md
+ku_type: term
+doc_id: ch35-asia-china-siam
+independence_group: book_ch35-asia-china-siam
+evidence:
+- evidence_id: evd-engineering-workshops-origin-001
+  field: 创作过程/转型
+  source_id: ch35-asia-china-siam
+  source_span: L39
+  original_quote: 最初，许多小工坊都是为了进行机械维修而成立的，但随后也有一些较好地转型成为工业产品的制造商。
+  claim_scope: basic_fact
+  accessed_date: null
+- evidence_id: evd-engineering-workshops-origin-002
+  field: 创作过程/经验
+  source_id: ch35-asia-china-siam
+  source_span: L39
+  original_quote: 这些工厂主们常常在为海外公司工作时积累经验，或是出国学习研修。
+  claim_scope: basic_fact
+  accessed_date: null
+- evidence_id: evd-engineering-workshops-origin-003
+  field: 创作过程/技术
+  source_id: ch35-asia-china-siam
+  source_span: L39
+  original_quote: 即便在清朝，许多技术人员都曾通过政府的资助与管理在铁路工厂和军火库完成了学习。
+  claim_scope: basic_fact
+  accessed_date: null

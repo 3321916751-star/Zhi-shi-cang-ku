@@ -1,0 +1,46 @@
+# 证据表 · rene-clarke-wesson-oil
+# 生成：scripts/build_evidence.py（evidence_id / source_id / source_span / original_quote 不要手改）
+# 手填：field =「<字段组>/<项目>」，claim_scope = 五级之一
+# 空 field 或空 claim_scope 视为未登记，check_evidence.py 报 E。
+schema_version: 1
+kind: evidence-table
+ku_id: persons/rene-clarke-wesson-oil.md
+ku_type: person
+doc_id: ch28-united-states
+independence_group: book_ch28-united-states
+evidence:
+- evidence_id: evd-rene-clarke-wesson-oil-001
+  field: 创作过程/广告
+  source_id: ch28-united-states
+  source_span: L821
+  original_quote: 任·克拉克（René Clarke, 1886—1969）开始在金斯和霍尔顿广告公司担任插画师，最终成为了设计总监。
+  claim_scope: basic_fact
+  accessed_date: null
+- evidence_id: evd-rene-clarke-wesson-oil-002
+  field: 创作过程/广告
+  source_id: ch28-united-states
+  source_span: L821
+  original_quote: 他为韦森烹饪油制作的广告，通过描绘烹饪油从一个韦森金属罐倾倒到煎锅上，说服家庭主妇应尽快将酥油替换为液态烹饪油。
+  claim_scope: basic_fact
+  accessed_date: null
+- evidence_id: evd-rene-clarke-wesson-oil-003
+  field: 创作过程/技巧
+  source_id: ch28-united-states
+  source_span: L821
+  original_quote: 1927年的一篇文章中，卡尔金斯赞扬克拉克是一位“在商业的实际需求和艺术无限的、梦想不到的可能性之间发现了交汇点的艺术家，并且如今这门艺术甚至已经创造出自己的技术”。
+  claim_scope: basic_fact
+  accessed_date: null
+- evidence_id: evd-rene-clarke-wesson-oil-004
+  field: 创作过程/技巧
+  source_id: ch28-united-states
+  source_span: L821
+  original_quote: 虽然卡拉卡描绘的韦森烹饪油易拉罐算不上前卫艺术，但对卡尔金斯而言，它们代表现代主义艺术被商业所采纳，通过促销商品，成为了一种将现代艺术的乐趣带给广大公众的方式。
+  claim_scope: basic_fact
+  accessed_date: null
+- evidence_id: evd-rene-clarke-wesson-oil-005
+  field: 创作过程/局限
+  source_id: ch28-united-states
+  source_span: L821
+  original_quote: 尽管卡尔金斯支持现代主义，但它只限于偶尔的广告中，大部分的广告还依赖于传统现实主义的插图。
+  claim_scope: basic_fact
+  accessed_date: null

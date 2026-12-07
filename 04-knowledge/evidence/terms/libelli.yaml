@@ -1,0 +1,53 @@
+# 证据表 · libelli
+# 生成：scripts/build_evidence.py（evidence_id / source_id / source_span / original_quote 不要手改）
+# 手填：field =「<字段组>/<项目>」，claim_scope = 五级之一
+# 空 field 或空 claim_scope 视为未登记，check_evidence.py 报 E。
+schema_version: 1
+kind: evidence-table
+ku_id: terms/libelli.md
+ku_type: term
+doc_id: ch03-classical-byzantine
+independence_group: book_ch03-classical-byzantine
+evidence:
+- evidence_id: evd-libelli-001
+  field: 基本信息/性质
+  source_id: ch03-classical-byzantine
+  source_span: L120
+  original_quote: 罗马人还设计了早期的海报用于公示信息及宣传贩售商品。
+  claim_scope: source_claim
+  accessed_date: null
+- evidence_id: evd-libelli-002
+  field: 基本信息/类比
+  source_id: ch03-classical-byzantine
+  source_span: L120
+  original_quote: 这些海报充当着希伯来人和希腊人熟知的城邦叫卖者的职能。
+  claim_scope: source_claim
+  accessed_date: null
+- evidence_id: evd-libelli-003
+  field: 释义/内容类型
+  source_id: ch03-classical-byzantine
+  source_span: L120
+  original_quote: 被称为 libelli 的罗马海报用于宣传在售地产、公布潜逃债务人及招领失物。
+  claim_scope: basic_fact
+  accessed_date: null
+- evidence_id: evd-libelli-004
+  field: 历史用法/书写
+  source_id: ch03-classical-byzantine
+  source_span: L120
+  original_quote: 它们通常由专业文字书写员书写在某种材料的便笺上，并被张贴于柱子上。
+  claim_scope: basic_fact
+  accessed_date: null
+- evidence_id: evd-libelli-005
+  field: 历史用法/庞贝实例
+  source_id: ch03-classical-byzantine
+  source_span: L120
+  original_quote: 公元 79 年维苏威火山（Mt. Vesuvius）爆发，庞贝一片狼藉，在庞贝废墟中的房屋和商店墙壁上也发现了类似公告，例如公共浴室正式开业、选举、商品广告及斗剑表演等。
+  claim_scope: basic_fact
+  accessed_date: null
+- evidence_id: evd-libelli-006
+  field: 评价与研究/传播局限
+  source_id: ch03-classical-byzantine
+  source_span: L120
+  original_quote: 罗马公告或早期广告书写在便笺上，传播效果也因此受到了限制。
+  claim_scope: interpretive_claim
+  accessed_date: null

@@ -1,0 +1,46 @@
+# 证据表 · iran-newspapers-reza-shah
+# 生成：scripts/build_evidence.py（evidence_id / source_id / source_span / original_quote 不要手改）
+# 手填：field =「<字段组>/<项目>」，claim_scope = 五级之一
+# 空 field 或空 claim_scope 视为未登记，check_evidence.py 报 E。
+schema_version: 1
+kind: evidence-table
+ku_id: publications/iran-newspapers-reza-shah.md
+ku_type: publication
+doc_id: ch32-middle-east
+independence_group: book_ch32-middle-east
+evidence:
+- evidence_id: evd-iran-newspapers-reza-shah-001
+  field: 创作过程/周刊
+  source_id: ch32-middle-east
+  source_span: L1035
+  original_quote: 周刊的发行在礼萨国王的控制下逐渐扩大，更易受到审查机构的影响。
+  claim_scope: basic_fact
+  accessed_date: null
+- evidence_id: evd-iran-newspapers-reza-shah-002
+  field: 创作过程/信息
+  source_id: ch32-middle-east
+  source_span: L1035
+  original_quote: 领先的日报是《信息》（Ettela'at），该报纸创刊于1926年，设法与Reza国王政权保持良好的关系。
+  claim_scope: basic_fact
+  accessed_date: null
+- evidence_id: evd-iran-newspapers-reza-shah-003
+  field: 创作过程/发行
+  source_id: ch32-middle-east
+  source_span: L1035
+  original_quote: 一开始《信息》（Ettela'at）是4页的报纸，发行量很少；到了 第二次世界大战结束，它在尺寸上扩大了一倍，赢得了6万名读者。
+  claim_scope: basic_fact
+  accessed_date: null
+- evidence_id: evd-iran-newspapers-reza-shah-004
+  field: 创作过程/人民报
+  source_id: ch32-middle-east
+  source_span: L1035
+  original_quote: 该报纸在1921年开始使用不同的名字发行，在1933年停止发行以前更换了好几个名字。
+  claim_scope: basic_fact
+  accessed_date: null
+- evidence_id: evd-iran-newspapers-reza-shah-005
+  field: 创作过程/漫画
+  source_id: ch32-middle-east
+  source_span: L1035
+  original_quote: 在《人民报》（Khalq）印刷的黑白漫画中，有一些把波斯落后的情况与欧洲的现代生活进行对比。
+  claim_scope: basic_fact
+  accessed_date: null

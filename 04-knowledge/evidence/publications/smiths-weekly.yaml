@@ -1,0 +1,60 @@
+# 证据表 · smiths-weekly
+# 生成：scripts/build_evidence.py（evidence_id / source_id / source_span / original_quote 不要手改）
+# 手填：field =「<字段组>/<项目>」，claim_scope = 五级之一
+# 空 field 或空 claim_scope 视为未登记，check_evidence.py 报 E。
+schema_version: 1
+kind: evidence-table
+ku_id: publications/smiths-weekly.md
+ku_type: publication
+doc_id: ch31-commonwealth
+independence_group: book_ch31-commonwealth
+evidence:
+- evidence_id: evd-smiths-weekly-001
+  field: 创作过程/立场
+  source_id: ch31-commonwealth
+  source_span: L522
+  original_quote: 与后者不同，它不希望成为一本文学杂志，而是做一本符合大众兴趣的出版物，主要倚重那些能够绘制黑白漫画的艺术家们，通过漫画来讽刺不同类型的澳大利亚人。
+  claim_scope: basic_fact
+  accessed_date: null
+- evidence_id: evd-smiths-weekly-002
+  field: 创作过程/采矿工
+  source_id: ch31-commonwealth
+  source_span: L522
+  original_quote: 它塑造了采矿工——一个尖刻的人物，作为国民形象，来代表澳大利亚的普通人。
+  claim_scope: basic_fact
+  accessed_date: null
+- evidence_id: evd-smiths-weekly-003
+  field: 创作过程/幽默
+  source_id: ch31-commonwealth
+  source_span: L522
+  original_quote: 《史密斯周报》的幽默之处在于以一种喧闹的方式来讽刺日常生活，对社会规范的描写也毫无保留。
+  claim_scope: basic_fact
+  accessed_date: null
+- evidence_id: evd-smiths-weekly-004
+  field: 创作过程/哈特
+  source_id: ch31-commonwealth
+  source_span: L522
+  original_quote: 艺术家塞西尔·“塞西”·哈特（Cecil “Cec” Hartt, 1884—1930）是首位加入《史密斯周报》的员工，专门负责采矿工的卡通形象的绘制。
+  claim_scope: basic_fact
+  accessed_date: null
+- evidence_id: evd-smiths-weekly-005
+  field: 创作过程/萨斯
+  source_id: ch31-commonwealth
+  source_span: L522
+  original_quote: 阿列克·萨斯（Alek Sass）是一位画家、版画家、海报艺术家、插画师和漫画家，他曾经是史密斯与朱利叶斯艺术工作室的一员，后于1920年成为了该杂志的美术编辑。
+  claim_scope: basic_fact
+  accessed_date: null
+- evidence_id: evd-smiths-weekly-006
+  field: 创作过程/克罗斯
+  source_id: ch31-commonwealth
+  source_span: L522
+  original_quote: 澳大利亚的漫画艺术家文恩·林赛（Vane Lindesay）认为克罗斯是该杂志社最棒的绘图师。
+  claim_scope: basic_fact
+  accessed_date: null
+- evidence_id: evd-smiths-weekly-007
+  field: 创作过程/连环
+  source_id: ch31-commonwealth
+  source_span: L522
+  original_quote: 虽然更早些时候已经出现了系列漫画这种形式，但是克罗斯还是引入了澳大利亚第一套定期出版的连环画《你和我》（You and Me），后来还有一些其他的连环画作品，包括很受欢迎的《威利和上校》（Wally and the Major）。
+  claim_scope: basic_fact
+  accessed_date: null

@@ -1,0 +1,1134 @@
+doc_id: ch01-prehistory
+generated_by: scripts/scan_candidates.py
+rule: 词形信号只用于召回；type_hint 不构成类型判断，见 decisions.yaml
+counts:
+  candidates: 72
+candidates:
+- name: 奥杜韦文化
+  name_en: Oldowan
+  names_in_text:
+  - 奥杜韦文化
+  - Oldowan
+  type_hint: procedure
+  hint_by:
+  - 中文名+括号英文名
+  - 词尾「文化」
+  - 拉丁字母专名（无中文对照）
+  segments:
+  - c01.s04.p02
+  - c01.s04.p03
+  lines:
+  - 38
+  - 40
+  sample_sentence: 与“能人”以及亚种东非直立人、直立猿人相关的石器工具制造被考古学家称为奥杜韦文化（Oldowan），该文化得名于坦桑尼亚的奥杜韦峡谷，在那里，考古学家路易斯·利
+  mentions: 6
+  status: candidate
+  figures: []
+- name: Mode 2
+  name_en: ''
+  names_in_text:
+  - Mode 2
+  type_hint: procedure
+  hint_by:
+  - Mode 编号
+  - 引号内术语
+  segments:
+  - c01.s04.p03
+  - c01.s04.p04
+  lines:
+  - 40
+  - 42
+  sample_sentence: 奥杜韦文化在东非繁盛起来之后传播到了南非。
+  mentions: 4
+  status: candidate
+  figures: []
+- name: 能人
+  name_en: ''
+  names_in_text:
+  - 能人
+  type_hint: term
+  hint_by:
+  - 引号内术语
+  segments:
+  - c01.s01.p01
+  - c01.s01.p05
+  - c01.s04.p02
+  lines:
+  - 8
+  - 16
+  - 38
+  sample_sentence: 我们现今已知的悠久的设计历程源于第一个工具制造者，他是我们人类的祖先，被称为“能人”（Homo habilis），这一物种生存在260万年到170万年前的旧石器
+  mentions: 3
+  status: candidate
+  figures: []
+- name: Mode 1
+  name_en: ''
+  names_in_text:
+  - Mode 1
+  type_hint: procedure
+  hint_by:
+  - Mode 编号
+  - 引号内术语
+  segments:
+  - c01.s04.p03
+  lines:
+  - 40
+  sample_sentence: 奥杜韦文化在东非繁盛起来之后传播到了南非。
+  mentions: 2
+  status: candidate
+  figures: []
+- name: Mode 3
+  name_en: ''
+  names_in_text:
+  - Mode 3
+  type_hint: procedure
+  hint_by:
+  - Mode 编号
+  - 引号内术语
+  segments:
+  - c01.s04.p07
+  lines:
+  - 75
+  sample_sentence: 奥杜韦和阿舍利工具都是在石器时代制造的，而石器时代还有另外三种工具制造的技术。
+  mentions: 2
+  status: candidate
+  figures: []
+- name: Mode 4
+  name_en: ''
+  names_in_text:
+  - Mode 4
+  type_hint: procedure
+  hint_by:
+  - Mode 编号
+  - 引号内术语
+  segments:
+  - c01.s04.p08
+  lines:
+  - 77
+  sample_sentence: “Mode 4”工具与47,000到41,000年前欧洲和西南亚的奥瑞纳（Aurignacian）文化有关，其代表是用精制岩心而非粗糙鳞片石打造而成的长火石刀，
+  mentions: 2
+  status: candidate
+  figures: []
+- name: Mode 5
+  name_en: ''
+  names_in_text:
+  - Mode 5
+  type_hint: procedure
+  hint_by:
+  - Mode 编号
+  - 引号内术语
+  segments:
+  - c01.s04.p09
+  lines:
+  - 79
+  sample_sentence: 智人还发明了“Mode 5”工具，即一种细石器，它由小块石头制成，用于矛等狩猎武器的尖端，之后也被用作箭头。
+  mentions: 2
+  status: candidate
+  figures: []
+- name: 勒瓦卢瓦技术
+  name_en: Levallois technique
+  names_in_text:
+  - 勒瓦卢瓦技术
+  - Levallois technique
+  type_hint: procedure
+  hint_by:
+  - 中文名+括号英文名
+  - 词尾「技术」
+  segments:
+  - c01.s04.p07
+  lines:
+  - 75
+  sample_sentence: 奥杜韦和阿舍利工具都是在石器时代制造的，而石器时代还有另外三种工具制造的技术。
+  mentions: 2
+  status: candidate
+  figures: []
+- name: 哥姆洞穴
+  name_en: Font-de-Gaume
+  names_in_text:
+  - 哥姆洞穴
+  - Font-de-Gaume
+  type_hint: place
+  hint_by:
+  - 中文名+括号英文名
+  - 地名后缀「洞穴」
+  segments:
+  - c01.s05.p02
+  lines:
+  - 116
+  sample_sentence: 直到近期发现的在印度、澳大利亚和南非的岩画和雕刻，其中获得最多关注的是发现于法国西南部的瓦隆蓬达尔克（Vallon-Pont-d'Arc）的岩画，这是佩什摩尔（
+  mentions: 2
+  status: candidate
+  figures: []
+- name: 奥瑞纳
+  name_en: Aurignacian
+  names_in_text:
+  - 奥瑞纳
+  - Aurignacian
+  type_hint: term
+  hint_by:
+  - 中文名+括号英文名
+  - 拉丁字母专名（无中文对照）
+  segments:
+  - c01.s04.p08
+  lines:
+  - 77
+  sample_sentence: “Mode 4”工具与47,000到41,000年前欧洲和西南亚的奥瑞纳（Aurignacian）文化有关，其代表是用精制岩心而非粗糙鳞片石打造而成的长火石刀，
+  mentions: 2
+  status: candidate
+  figures: []
+- name: 日本绳文
+  name_en: Jomon
+  names_in_text:
+  - 日本绳文
+  - Jomon
+  type_hint: term
+  hint_by:
+  - 中文名+括号英文名
+  - 拉丁字母专名（无中文对照）
+  segments:
+  - c01.s04.p15
+  lines:
+  - 110
+  sample_sentence: 在这个时期陶器也几乎是很普遍的，而各个文化的技艺、材料和装饰都各有不同。
+  mentions: 2
+  status: candidate
+  figures: []
+- name: 莫斯特
+  name_en: Mousterian
+  names_in_text:
+  - 莫斯特
+  - Mousterian
+  type_hint: term
+  hint_by:
+  - 中文名+括号英文名
+  - 拉丁字母专名（无中文对照）
+  segments:
+  - c01.s04.p07
+  lines:
+  - 75
+  sample_sentence: 奥杜韦和阿舍利工具都是在石器时代制造的，而石器时代还有另外三种工具制造的技术。
+  mentions: 2
+  status: candidate
+  figures: []
+- name: 走出非洲
+  name_en: ''
+  names_in_text:
+  - 走出非洲
+  type_hint: term
+  hint_by:
+  - 引号内术语
+  segments:
+  - c01.s03.p01
+  lines:
+  - 30
+  sample_sentence: 直到最近，两种理论竞相解释在世界不同地区早期人类的出现。
+  mentions: 2
+  status: candidate
+  figures: []
+- name: 阿舍利
+  name_en: Acheulean
+  names_in_text:
+  - 阿舍利
+  - Acheulean
+  type_hint: term
+  hint_by:
+  - 中文名+括号英文名
+  - 拉丁字母专名（无中文对照）
+  segments:
+  - c01.s04.p03
+  lines:
+  - 40
+  sample_sentence: 奥杜韦文化在东非繁盛起来之后传播到了南非。
+  mentions: 2
+  status: candidate
+  figures: []
+- name: Holmgaard
+  name_en: Holmgaard
+  names_in_text:
+  - Holmgaard
+  type_hint: term
+  hint_by:
+  - 拉丁字母专名（无中文对照）
+  segments:
+  - c01.s04.p09
+  lines:
+  - 79
+  sample_sentence: 智人还发明了“Mode 5”工具，即一种细石器，它由小块石头制成，用于矛等狩猎武器的尖端，之后也被用作箭头。
+  mentions: 1
+  status: candidate
+  figures: []
+- name: Homo habilis
+  name_en: Homo habilis
+  names_in_text:
+  - Homo habilis
+  type_hint: term
+  hint_by:
+  - 拉丁字母专名（无中文对照）
+  segments:
+  - c01.s01.p01
+  lines:
+  - 8
+  sample_sentence: 我们现今已知的悠久的设计历程源于第一个工具制造者，他是我们人类的祖先，被称为“能人”（Homo habilis），这一物种生存在260万年到170万年前的旧石器
+  mentions: 1
+  status: candidate
+  figures: []
+- name: Levallois
+  name_en: Levallois
+  names_in_text:
+  - Levallois
+  type_hint: term
+  hint_by:
+  - 拉丁字母专名（无中文对照）
+  segments:
+  - c01.s04.p07
+  lines:
+  - 75
+  sample_sentence: 奥杜韦和阿舍利工具都是在石器时代制造的，而石器时代还有另外三种工具制造的技术。
+  mentions: 1
+  status: candidate
+  figures: []
+- name: 《世界历史》
+  name_en: ''
+  names_in_text:
+  - 《世界历史》
+  type_hint: publication
+  hint_by:
+  - 书名号
+  segments:
+  - c01.s07.p03
+  lines:
+  - 130
+  sample_sentence: 三时代体系，石器时代内部划分为史前人类、人种以及石器时代工具制造的五阶段体系。
+  mentions: 1
+  status: candidate
+  figures: []
+- name: 《世界历史：新观点》
+  name_en: ''
+  names_in_text:
+  - 《世界历史：新观点》
+  type_hint: publication
+  hint_by:
+  - 书名号
+  segments:
+  - c01.s07.p03
+  lines:
+  - 130
+  sample_sentence: 三时代体系，石器时代内部划分为史前人类、人种以及石器时代工具制造的五阶段体系。
+  mentions: 1
+  status: candidate
+  figures: []
+- name: 《人类进化过程》
+  name_en: ''
+  names_in_text:
+  - 《人类进化过程》
+  type_hint: publication
+  hint_by:
+  - 书名号
+  segments:
+  - c01.s01.p05
+  lines:
+  - 16
+  sample_sentence: 史前史划分的争论中心是一个将“能人”和人类工具制造分离成三个时期的系统，这个系统以石头、青铜、铁三种原材料的使用进行划分。
+  mentions: 1
+  status: candidate
+  figures: []
+- name: 《艺术史》
+  name_en: ''
+  names_in_text:
+  - 《艺术史》
+  type_hint: publication
+  hint_by:
+  - 书名号
+  segments:
+  - c01.s07.p03
+  lines:
+  - 130
+  sample_sentence: 三时代体系，石器时代内部划分为史前人类、人种以及石器时代工具制造的五阶段体系。
+  mentions: 1
+  status: candidate
+  figures: []
+- name: 《视觉艺术：历史（第四版）》
+  name_en: ''
+  names_in_text:
+  - 《视觉艺术：历史（第四版）》
+  type_hint: publication
+  hint_by:
+  - 书名号
+  segments:
+  - c01.s07.p03
+  lines:
+  - 130
+  sample_sentence: 三时代体系，石器时代内部划分为史前人类、人种以及石器时代工具制造的五阶段体系。
+  mentions: 1
+  status: candidate
+  figures: []
+- name: 三时代
+  name_en: ''
+  names_in_text:
+  - 三时代
+  type_hint: term
+  hint_by:
+  - 词尾「时代」
+  segments:
+  - c01.s04.p10
+  lines:
+  - 81
+  sample_sentence: 石器时代是丹麦考古学家、克里斯蒂安斯泰恩森·托姆森（Jurgensen Thomsen, 1788—1865年）于19世纪初系统总结的三个时代之一，另 两个时代
+  mentions: 1
+  status: candidate
+  figures: []
+- name: 三时代体系
+  name_en: ''
+  names_in_text:
+  - 三时代体系
+  type_hint: term
+  hint_by:
+  - 词尾「体系」
+  segments:
+  - c01.s07.p03
+  lines:
+  - 130
+  sample_sentence: 三时代体系，石器时代内部划分为史前人类、人种以及石器时代工具制造的五阶段体系。
+  mentions: 1
+  status: candidate
+  figures: []
+- name: 中央邦
+  name_en: ''
+  names_in_text:
+  - 中央邦
+  type_hint: place
+  hint_by:
+  - 地名后缀「邦」
+  segments:
+  - c01.s05.p01
+  lines:
+  - 114
+  sample_sentence: 在洞穴和岩石上描绘的日常生活尤其是狩猎的叙事性描述，被认为是人类制作的首批图像。
+  mentions: 1
+  status: candidate
+  figures: []
+- name: 中央邦礼堂洞穴
+  name_en: Auditorium Cave state of Madhya Pradesh
+  names_in_text:
+  - 中央邦礼堂洞穴
+  - Auditorium Cave state of Madhya Pradesh
+  type_hint: person
+  hint_by:
+  - 中文名+括号英文名
+  segments:
+  - c01.s05.p01
+  lines:
+  - 114
+  sample_sentence: 在洞穴和岩石上描绘的日常生活尤其是狩猎的叙事性描述，被认为是人类制作的首批图像。
+  mentions: 1
+  status: candidate
+  figures: []
+- name: 丹尼尔·威尔逊
+  name_en: Daniel Wilson
+  names_in_text:
+  - 丹尼尔·威尔逊
+  - Daniel Wilson
+  type_hint: person
+  hint_by:
+  - 中文名+括号英文名+生卒年1816—1892
+  segments:
+  - c01.s04.p10
+  lines:
+  - 81
+  sample_sentence: 石器时代是丹麦考古学家、克里斯蒂安斯泰恩森·托姆森（Jurgensen Thomsen, 1788—1865年）于19世纪初系统总结的三个时代之一，另 两个时代
+  mentions: 1
+  status: candidate
+  figures: []
+- name: 五阶段体系
+  name_en: ''
+  names_in_text:
+  - 五阶段体系
+  type_hint: term
+  hint_by:
+  - 词尾「体系」
+  segments:
+  - c01.s07.p03
+  lines:
+  - 130
+  sample_sentence: 三时代体系，石器时代内部划分为史前人类、人种以及石器时代工具制造的五阶段体系。
+  mentions: 1
+  status: candidate
+  figures: []
+- name: 佩什摩尔
+  name_en: Pech Merle
+  names_in_text:
+  - 佩什摩尔
+  - Pech Merle
+  type_hint: person
+  hint_by:
+  - 中文名+括号英文名
+  segments:
+  - c01.s05.p02
+  lines:
+  - 116
+  sample_sentence: 直到近期发现的在印度、澳大利亚和南非的岩画和雕刻，其中获得最多关注的是发现于法国西南部的瓦隆蓬达尔克（Vallon-Pont-d'Arc）的岩画，这是佩什摩尔（
+  mentions: 1
+  status: candidate
+  figures: []
+- name: 候姆皋弓
+  name_en: Holmgaard bow
+  names_in_text:
+  - 候姆皋弓
+  - Holmgaard bow
+  type_hint: term
+  hint_by:
+  - 中文名+括号英文名
+  segments:
+  - c01.s04.p09
+  lines:
+  - 79
+  sample_sentence: 智人还发明了“Mode 5”工具，即一种细石器，它由小块石头制成，用于矛等狩猎武器的尖端，之后也被用作箭头。
+  mentions: 1
+  status: candidate
+  figures: []
+- name: 克莱夫·庞廷
+  name_en: Clive Ponting
+  names_in_text:
+  - 克莱夫·庞廷
+  - Clive Ponting
+  type_hint: person
+  hint_by:
+  - 中文名+括号英文名
+  segments:
+  - c01.s07.p03
+  lines:
+  - 130
+  sample_sentence: 三时代体系，石器时代内部划分为史前人类、人种以及石器时代工具制造的五阶段体系。
+  mentions: 1
+  status: candidate
+  figures: []
+- name: 克里斯托弗·斯特林格
+  name_en: Christopher Stringer
+  names_in_text:
+  - 克里斯托弗·斯特林格
+  - Christopher Stringer
+  type_hint: person
+  hint_by:
+  - 中文名+括号英文名
+  segments:
+  - c01.s03.p01
+  lines:
+  - 30
+  sample_sentence: 直到最近，两种理论竞相解释在世界不同地区早期人类的出现。
+  mentions: 1
+  status: candidate
+  figures: []
+- name: 克里斯蒂安斯泰恩森·托姆森
+  name_en: Jurgensen Thomsen
+  names_in_text:
+  - 克里斯蒂安斯泰恩森·托姆森
+  - Jurgensen Thomsen
+  type_hint: person
+  hint_by:
+  - 中文名+括号英文名+生卒年1788—1865
+  segments:
+  - c01.s04.p10
+  lines:
+  - 81
+  sample_sentence: 石器时代是丹麦考古学家、克里斯蒂安斯泰恩森·托姆森（Jurgensen Thomsen, 1788—1865年）于19世纪初系统总结的三个时代之一，另 两个时代
+  mentions: 1
+  status: candidate
+  figures: []
+- name: 卡斯蒂约
+  name_en: El Castillo
+  names_in_text:
+  - 卡斯蒂约
+  - El Castillo
+  type_hint: person
+  hint_by:
+  - 中文名+括号英文名
+  segments:
+  - c01.s05.p02
+  lines:
+  - 116
+  sample_sentence: 直到近期发现的在印度、澳大利亚和南非的岩画和雕刻，其中获得最多关注的是发现于法国西南部的瓦隆蓬达尔克（Vallon-Pont-d'Arc）的岩画，这是佩什摩尔（
+  mentions: 1
+  status: candidate
+  figures: []
+- name: 史前时代
+  name_en: ''
+  names_in_text:
+  - 史前时代
+  type_hint: term
+  hint_by:
+  - 词尾「时代」
+  segments:
+  - c01.s07.p01
+  lines:
+  - 126
+  sample_sentence: 现有各种不同的体系记录了史前时代的变化，此中需要大量的研究来创建一种有序的叙述，以便证实石器时代、青铜时代和铁器时代的 据富有想象力的形式组合而来，也就是我们今
+  mentions: 1
+  status: candidate
+  figures: []
+- name: 史蒂芬·米森
+  name_en: Steven Mithen
+  names_in_text:
+  - 史蒂芬·米森
+  - Steven Mithen
+  type_hint: person
+  hint_by:
+  - 中文名+括号英文名
+  segments:
+  - c01.s04.p06
+  lines:
+  - 46
+  sample_sentence: 阿舍利工具的用途只是一种推测，但目前的观点认为它们是有多种用途，不仅能用于从树上伐取木材或者切肉，也能用于刮切兽皮。
+  mentions: 1
+  status: candidate
+  figures: []
+- name: 奥杜韦峡谷
+  name_en: ''
+  names_in_text:
+  - 奥杜韦峡谷
+  type_hint: place
+  hint_by:
+  - 地名后缀「峡谷」
+  segments:
+  - c01.s04.p02
+  lines:
+  - 38
+  sample_sentence: 与“能人”以及亚种东非直立人、直立猿人相关的石器工具制造被考古学家称为奥杜韦文化（Oldowan），该文化得名于坦桑尼亚的奥杜韦峡谷，在那里，考古学家路易斯·利
+  mentions: 1
+  status: candidate
+  figures: []
+- name: 奥杜韦文化砍斫器
+  name_en: ''
+  names_in_text:
+  - 奥杜韦文化砍斫器
+  type_hint: work
+  hint_by:
+  - 图版图1.01
+  segments: []
+  lines:
+  - 56
+  sample_sentence: 玛卡龚杜雷（Melka Kunrure）出土的奥杜韦文化砍斫器，埃塞俄比亚。
+  mentions: 1
+  status: candidate
+  figures:
+  - 图1.01
+- name: 奥杜韦时期
+  name_en: ''
+  names_in_text:
+  - 奥杜韦时期
+  type_hint: term
+  hint_by:
+  - 词尾「时期」
+  segments:
+  - c01.s04.p05
+  lines:
+  - 44
+  sample_sentence: 尽管可能许多手斧都是像奥杜韦工具一样由鹅卵石或圆石制成，但也有其他手斧是由天然的岩石如火石、石英等打制而成，所制成的形状也比奥杜韦时期的工具更具目的性。
+  mentions: 1
+  status: candidate
+  figures: []
+- name: 奥瑞纳Mode4工具
+  name_en: ''
+  names_in_text:
+  - 奥瑞纳Mode4工具
+  type_hint: work
+  hint_by:
+  - 图版图1.03
+  segments: []
+  lines:
+  - 71
+  sample_sentence: 奥瑞纳Mode4工具，公元前37,000至公元前28,000年间。
+  mentions: 1
+  status: candidate
+  figures:
+  - 图1.03
+- name: 奥瑞纳时期
+  name_en: ''
+  names_in_text:
+  - 奥瑞纳时期
+  type_hint: term
+  hint_by:
+  - 词尾「时期」
+  segments:
+  - c01.s04.p08
+  lines:
+  - 77
+  sample_sentence: “Mode 4”工具与47,000到41,000年前欧洲和西南亚的奥瑞纳（Aurignacian）文化有关，其代表是用精制岩心而非粗糙鳞片石打造而成的长火石刀，
+  mentions: 1
+  status: candidate
+  figures: []
+- name: 定居文化
+  name_en: ''
+  names_in_text:
+  - 定居文化
+  type_hint: procedure
+  hint_by:
+  - 词尾「文化」
+  segments:
+  - c01.s05.p02
+  lines:
+  - 116
+  sample_sentence: 直到近期发现的在印度、澳大利亚和南非的岩画和雕刻，其中获得最多关注的是发现于法国西南部的瓦隆蓬达尔克（Vallon-Pont-d'Arc）的岩画，这是佩什摩尔（
+  mentions: 1
+  status: candidate
+  figures: []
+- name: 岩石文化
+  name_en: ''
+  names_in_text:
+  - 岩石文化
+  type_hint: procedure
+  hint_by:
+  - 词尾「文化」
+  segments:
+  - c01.s05.p01
+  lines:
+  - 114
+  sample_sentence: 在洞穴和岩石上描绘的日常生活尤其是狩猎的叙事性描述，被认为是人类制作的首批图像。
+  mentions: 1
+  status: candidate
+  figures: []
+- name: 拉斯科
+  name_en: Lascaux
+  names_in_text:
+  - 拉斯科
+  - Lascaux
+  type_hint: term
+  hint_by:
+  - 中文名+括号英文名
+  segments:
+  - c01.s05.p02
+  lines:
+  - 116
+  sample_sentence: 直到近期发现的在印度、澳大利亚和南非的岩画和雕刻，其中获得最多关注的是发现于法国西南部的瓦隆蓬达尔克（Vallon-Pont-d'Arc）的岩画，这是佩什摩尔（
+  mentions: 1
+  status: candidate
+  figures: []
+- name: 撒哈拉沙漠
+  name_en: ''
+  names_in_text:
+  - 撒哈拉沙漠
+  type_hint: place
+  hint_by:
+  - 地名后缀「沙漠」
+  segments:
+  - c01.s07.p01
+  lines:
+  - 126
+  sample_sentence: 现有各种不同的体系记录了史前时代的变化，此中需要大量的研究来创建一种有序的叙述，以便证实石器时代、青铜时代和铁器时代的 据富有想象力的形式组合而来，也就是我们今
+  mentions: 1
+  status: candidate
+  figures: []
+- name: 撒哈拉沙漠地区
+  name_en: ''
+  names_in_text:
+  - 撒哈拉沙漠地区
+  type_hint: place
+  hint_by:
+  - 地名后缀「地区」
+  segments:
+  - c01.s07.p02
+  lines:
+  - 128
+  sample_sentence: 没有什么理论能够确定性地将洞穴壁画或岩石艺术与第一个文字系统联系起来，但是早期岩石雕刻与构成第一个类文字的标记两者间有着很明显的联系。
+  mentions: 1
+  status: candidate
+  figures: []
+- name: 新时期时代
+  name_en: ''
+  names_in_text:
+  - 新时期时代
+  type_hint: term
+  hint_by:
+  - 词尾「时代」
+  segments:
+  - c01.s04.p13
+  lines:
+  - 98
+  sample_sentence: 新石器时代，工具制造者开始对玄武岩和绿岩等不适合做片刀的石头进行打磨和抛光。
+  mentions: 1
+  status: candidate
+  figures: []
+- name: 新石器时期
+  name_en: ''
+  names_in_text:
+  - 新石器时期
+  type_hint: term
+  hint_by:
+  - 词尾「时期」
+  segments:
+  - c01.s01.p04
+  lines:
+  - 14
+  sample_sentence: 术语 “史前”（prehistoric）曾经是与原始的概念相关，但是过去的几十年里，学者们发现早期人类和其祖先的创造力与适应能力要比人们先前认为的强大许多。
+  mentions: 1
+  status: candidate
+  figures: []
+- name: 早期东南亚文化
+  name_en: ''
+  names_in_text:
+  - 早期东南亚文化
+  type_hint: procedure
+  hint_by:
+  - 词尾「文化」
+  segments:
+  - c01.s04.p13
+  lines:
+  - 98
+  sample_sentence: 新石器时代，工具制造者开始对玄武岩和绿岩等不适合做片刀的石头进行打磨和抛光。
+  mentions: 1
+  status: candidate
+  figures: []
+- name: 欧洲旧石器时代
+  name_en: ''
+  names_in_text:
+  - 欧洲旧石器时代
+  type_hint: term
+  hint_by:
+  - 词尾「时代」
+  segments:
+  - c01.s07.p01
+  lines:
+  - 126
+  sample_sentence: 现有各种不同的体系记录了史前时代的变化，此中需要大量的研究来创建一种有序的叙述，以便证实石器时代、青铜时代和铁器时代的 据富有想象力的形式组合而来，也就是我们今
+  mentions: 1
+  status: candidate
+  figures: []
+- name: 河流
+  name_en: ''
+  names_in_text:
+  - 河流
+  type_hint: place
+  hint_by:
+  - 地名后缀「河流」
+  segments:
+  - c01.s04.p03
+  lines:
+  - 40
+  sample_sentence: 奥杜韦文化在东非繁盛起来之后传播到了南非。
+  mentions: 1
+  status: candidate
+  figures: []
+- name: 澳大利亚北部阿纳姆地
+  name_en: Arnhem Land
+  names_in_text:
+  - 澳大利亚北部阿纳姆地
+  - Arnhem Land
+  type_hint: person
+  hint_by:
+  - 中文名+括号英文名
+  segments:
+  - c01.s05.p01
+  lines:
+  - 114
+  sample_sentence: 在洞穴和岩石上描绘的日常生活尤其是狩猎的叙事性描述，被认为是人类制作的首批图像。
+  mentions: 1
+  status: candidate
+  figures: []
+- name: 澳大利亚南部欧莱里
+  name_en: Olary
+  names_in_text:
+  - 澳大利亚南部欧莱里
+  - Olary
+  type_hint: term
+  hint_by:
+  - 中文名+括号英文名
+  segments:
+  - c01.s05.p01
+  lines:
+  - 114
+  sample_sentence: 在洞穴和岩石上描绘的日常生活尤其是狩猎的叙事性描述，被认为是人类制作的首批图像。
+  mentions: 1
+  status: candidate
+  figures: []
+- name: 玛丽琳·斯托克斯塔德
+  name_en: Marilyn Stokstad
+  names_in_text:
+  - 玛丽琳·斯托克斯塔德
+  - Marilyn Stokstad
+  type_hint: person
+  hint_by:
+  - 中文名+括号英文名
+  segments:
+  - c01.s07.p03
+  lines:
+  - 130
+  sample_sentence: 三时代体系，石器时代内部划分为史前人类、人种以及石器时代工具制造的五阶段体系。
+  mentions: 1
+  status: candidate
+  figures: []
+- name: 瓦隆蓬达尔克
+  name_en: Vallon-Pont-d'Arc
+  names_in_text:
+  - 瓦隆蓬达尔克
+  - Vallon-Pont-d'Arc
+  type_hint: person
+  hint_by:
+  - 中文名+括号英文名
+  segments:
+  - c01.s05.p02
+  lines:
+  - 116
+  sample_sentence: 直到近期发现的在印度、澳大利亚和南非的岩画和雕刻，其中获得最多关注的是发现于法国西南部的瓦隆蓬达尔克（Vallon-Pont-d'Arc）的岩画，这是佩什摩尔（
+  mentions: 1
+  status: candidate
+  figures: []
+- name: 碳年代测定技术
+  name_en: ''
+  names_in_text:
+  - 碳年代测定技术
+  type_hint: procedure
+  hint_by:
+  - 词尾「技术」
+  segments:
+  - c01.s05.p01
+  lines:
+  - 114
+  sample_sentence: 在洞穴和岩石上描绘的日常生活尤其是狩猎的叙事性描述，被认为是人类制作的首批图像。
+  mentions: 1
+  status: candidate
+  figures: []
+- name: 礼堂洞穴
+  name_en: ''
+  names_in_text:
+  - 礼堂洞穴
+  type_hint: place
+  hint_by:
+  - 地名后缀「洞穴」
+  segments:
+  - c01.s05.p01
+  lines:
+  - 114
+  sample_sentence: 在洞穴和岩石上描绘的日常生活尤其是狩猎的叙事性描述，被认为是人类制作的首批图像。
+  mentions: 1
+  status: candidate
+  figures: []
+- name: 米尔福德·沃尔波夫
+  name_en: Milford Wolpoff
+  names_in_text:
+  - 米尔福德·沃尔波夫
+  - Milford Wolpoff
+  type_hint: person
+  hint_by:
+  - 中文名+括号英文名
+  segments:
+  - c01.s03.p01
+  lines:
+  - 30
+  sample_sentence: 直到最近，两种理论竞相解释在世界不同地区早期人类的出现。
+  mentions: 1
+  status: candidate
+  figures: []
+- name: 约翰·弗莱明
+  name_en: John Fleming
+  names_in_text:
+  - 约翰·弗莱明
+  - John Fleming
+  type_hint: person
+  hint_by:
+  - 中文名+括号英文名
+  segments:
+  - c01.s07.p03
+  lines:
+  - 130
+  sample_sentence: 三时代体系，石器时代内部划分为史前人类、人种以及石器时代工具制造的五阶段体系。
+  mentions: 1
+  status: candidate
+  figures: []
+- name: 绿岩斧
+  name_en: ''
+  names_in_text:
+  - 绿岩斧
+  type_hint: work
+  hint_by:
+  - 图版图1.04
+  segments: []
+  lines:
+  - 89
+  sample_sentence: 绿岩斧，兰代尔派克（Langdale Pike）斧头工场产品。新石器时代，公元前 3500—公元前 2100 年。
+  mentions: 1
+  status: candidate
+  figures:
+  - 图1.04
+- name: 罗伯茨
+  name_en: J. M. Roberts
+  names_in_text:
+  - 罗伯茨
+  - J. M. Roberts
+  type_hint: term
+  hint_by:
+  - 中文名+括号英文名
+  segments:
+  - c01.s07.p03
+  lines:
+  - 130
+  sample_sentence: 三时代体系，石器时代内部划分为史前人类、人种以及石器时代工具制造的五阶段体系。
+  mentions: 1
+  status: candidate
+  figures: []
+- name: 而旧石器时代
+  name_en: ''
+  names_in_text:
+  - 而旧石器时代
+  type_hint: term
+  hint_by:
+  - 词尾「时代」
+  segments:
+  - c01.s04.p11
+  lines:
+  - 83
+  sample_sentence: 考虑到石器时代比其后两个时代持续的时间长很多，学者们将石器时代进一步划分为三个部分，即旧石器时代、中石器时代和新石器时代，而旧石器时代又分为早期、中期和晚期。
+  mentions: 1
+  status: candidate
+  figures: []
+- name: 而石器时代
+  name_en: ''
+  names_in_text:
+  - 而石器时代
+  type_hint: term
+  hint_by:
+  - 词尾「时代」
+  segments:
+  - c01.s04.p07
+  lines:
+  - 75
+  sample_sentence: 奥杜韦和阿舍利工具都是在石器时代制造的，而石器时代还有另外三种工具制造的技术。
+  mentions: 1
+  status: candidate
+  figures: []
+- name: 西南亚地区
+  name_en: ''
+  names_in_text:
+  - 西南亚地区
+  type_hint: place
+  hint_by:
+  - 地名后缀「地区」
+  segments:
+  - c01.s04.p03
+  lines:
+  - 40
+  sample_sentence: 奥杜韦文化在东非繁盛起来之后传播到了南非。
+  mentions: 1
+  status: candidate
+  figures: []
+- name: 诸多地区
+  name_en: ''
+  names_in_text:
+  - 诸多地区
+  type_hint: place
+  hint_by:
+  - 地名后缀「地区」
+  segments:
+  - c01.s04.p13
+  lines:
+  - 98
+  sample_sentence: 新石器时代，工具制造者开始对玄武岩和绿岩等不适合做片刀的石头进行打磨和抛光。
+  mentions: 1
+  status: candidate
+  figures: []
+- name: 路易斯·利基
+  name_en: Louis Leakey
+  names_in_text:
+  - 路易斯·利基
+  - Louis Leakey
+  type_hint: person
+  hint_by:
+  - 中文名+括号英文名
+  segments:
+  - c01.s04.p02
+  lines:
+  - 38
+  sample_sentence: 与“能人”以及亚种东非直立人、直立猿人相关的石器工具制造被考古学家称为奥杜韦文化（Oldowan），该文化得名于坦桑尼亚的奥杜韦峡谷，在那里，考古学家路易斯·利
+  mentions: 1
+  status: candidate
+  figures: []
+- name: 转换时期
+  name_en: ''
+  names_in_text:
+  - 转换时期
+  type_hint: term
+  hint_by:
+  - 词尾「时期」
+  segments:
+  - c01.s04.p12
+  lines:
+  - 96
+  sample_sentence: 新石器时代非常重要，因为它是从狩猎和采集者的游牧群体到以耕作粮食、驯养动物和建造固定居所的定居社群的转换时期。
+  mentions: 1
+  status: candidate
+  figures: []
+- name: 阿尔塔米拉
+  name_en: Altamira
+  names_in_text:
+  - 阿尔塔米拉
+  - Altamira
+  type_hint: term
+  hint_by:
+  - 中文名+括号英文名
+  segments:
+  - c01.s05.p02
+  lines:
+  - 116
+  sample_sentence: 直到近期发现的在印度、澳大利亚和南非的岩画和雕刻，其中获得最多关注的是发现于法国西南部的瓦隆蓬达尔克（Vallon-Pont-d'Arc）的岩画，这是佩什摩尔（
+  mentions: 1
+  status: candidate
+  figures: []
+- name: 阿杰尔高原
+  name_en: ''
+  names_in_text:
+  - 阿杰尔高原
+  type_hint: place
+  hint_by:
+  - 地名后缀「高原」
+  segments:
+  - c01.s07.p01
+  lines:
+  - 126
+  sample_sentence: 现有各种不同的体系记录了史前时代的变化，此中需要大量的研究来创建一种有序的叙述，以便证实石器时代、青铜时代和铁器时代的 据富有想象力的形式组合而来，也就是我们今
+  mentions: 1
+  status: candidate
+  figures: []
+- name: 阿舍利手斧
+  name_en: ''
+  names_in_text:
+  - 阿舍利手斧
+  type_hint: work
+  hint_by:
+  - 图版图1.02
+  segments: []
+  lines:
+  - 64
+  sample_sentence: 阿舍利手斧，公元前500,000至公元前300,000年间。
+  mentions: 1
+  status: candidate
+  figures:
+  - 图1.02
+- name: 陶制炊具
+  name_en: ''
+  names_in_text:
+  - 陶制炊具
+  type_hint: work
+  hint_by:
+  - 图版图1.05
+  segments: []
+  lines:
+  - 106
+  sample_sentence: 陶制炊具，早期绳文文化时期，约公元前5000年。
+  mentions: 1
+  status: candidate
+  figures:
+  - 图1.05
+- name: 马雷克·科恩
+  name_en: Marek Kohn
+  names_in_text:
+  - 马雷克·科恩
+  - Marek Kohn
+  type_hint: person
+  hint_by:
+  - 中文名+括号英文名
+  segments:
+  - c01.s04.p06
+  lines:
+  - 46
+  sample_sentence: 阿舍利工具的用途只是一种推测，但目前的观点认为它们是有多种用途，不仅能用于从树上伐取木材或者切肉，也能用于刮切兽皮。
+  mentions: 1
+  status: candidate
+  figures: []

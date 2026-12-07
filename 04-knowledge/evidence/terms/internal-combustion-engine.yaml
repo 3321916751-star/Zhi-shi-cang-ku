@@ -1,0 +1,39 @@
+# 证据表 · internal-combustion-engine
+# 生成：scripts/build_evidence.py（evidence_id / source_id / source_span / original_quote 不要手改）
+# 手填：field =「<字段组>/<项目>」，claim_scope = 五级之一
+# 空 field 或空 claim_scope 视为未登记，check_evidence.py 报 E。
+schema_version: 1
+kind: evidence-table
+ku_id: terms/internal-combustion-engine.md
+ku_type: term
+doc_id: ch17-modern-design
+independence_group: book_ch17-modern-design
+evidence:
+- evidence_id: evd-internal-combustion-engine-001
+  field: 题名/中文名
+  source_id: ch17-modern-design
+  source_span: L23
+  original_quote: 汽车的批量生产以及飞机最初的研发都得益于一项技术的革新：内燃机。
+  claim_scope: basic_fact
+  accessed_date: null
+- evidence_id: evd-internal-combustion-engine-002
+  field: 基本信息/原理
+  source_id: ch17-modern-design
+  source_span: L34
+  original_quote: 内燃机的能量来源于燃料燃烧时大量气体的膨胀，这种膨胀驱动活塞以给车辆供能。
+  claim_scope: basic_fact
+  accessed_date: null
+- evidence_id: evd-internal-combustion-engine-003
+  field: 基本信息/完善
+  source_id: ch17-modern-design
+  source_span: L34
+  original_quote: 1834—1900年）、威廉·迈巴赫（Wilhelm Maybach, 1846—1929年）以及卡尔·本茨（Karl Benz, 1844—1929年）在19世纪80年代中期完善了内燃机并制造出第一批机动车。
+  claim_scope: basic_fact
+  accessed_date: null
+- evidence_id: evd-internal-combustion-engine-004
+  field: 创作过程/专利
+  source_id: ch17-modern-design
+  source_span: L34
+  original_quote: 戴姆勒和迈巴赫在1885年携手获得了四冲程内燃机的专利。
+  claim_scope: basic_fact
+  accessed_date: null

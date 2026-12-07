@@ -1,0 +1,32 @@
+# 证据表 · colonial-trade-policy
+# 生成：scripts/build_evidence.py（evidence_id / source_id / source_span / original_quote 不要手改）
+# 手填：field =「<字段组>/<项目>」，claim_scope = 五级之一
+# 空 field 或空 claim_scope 视为未登记，check_evidence.py 报 E。
+schema_version: 1
+kind: evidence-table
+ku_id: terms/colonial-trade-policy.md
+ku_type: term
+doc_id: ch33-africa
+independence_group: book_ch33-africa
+evidence:
+- evidence_id: evd-colonial-trade-policy-001
+  field: 创作过程/原料
+  source_id: ch33-africa
+  source_span: L16
+  original_quote: 欧洲的主要殖民手段是从非洲进口原材料，再出口欧洲产品到非洲。
+  claim_scope: basic_fact
+  accessed_date: null
+- evidence_id: evd-colonial-trade-policy-002
+  field: 创作过程/市场
+  source_id: ch33-africa
+  source_span: L16
+  original_quote: 其结果是，越来越多的原有的本土经济被纳入到了殖民经济的利益框架内。
+  claim_scope: basic_fact
+  accessed_date: null
+- evidence_id: evd-colonial-trade-policy-003
+  field: 创作过程/抑制
+  source_id: ch33-africa
+  source_span: L16
+  original_quote: 鉴于殖民地已经成为欧洲产品和原材料来源的市场，殖民政府并不倾向于促进非洲的制造业；因此，在殖民地时期建立的工厂相对较少。
+  claim_scope: basic_fact
+  accessed_date: null

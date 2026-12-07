@@ -1,0 +1,26 @@
+# 证据表 · trade-publishers-knopf
+# 生成：scripts/build_evidence.py（evidence_id / source_id / source_span / original_quote 不要手改）
+# 手填：field =「<字段组>/<项目>」，claim_scope = 五级之一
+# 空 field 或空 claim_scope 视为未登记，check_evidence.py 报 E。
+schema_version: 1
+kind: evidence-table
+ku_id: institutions/trade-publishers-knopf.md
+ku_type: institution
+doc_id: ch28-united-states
+independence_group: book_ch28-united-states
+evidence:
+- evidence_id: evd-trade-publishers-knopf-001
+  field: 基本信息/成立
+  source_id: ch28-united-states
+  source_span: L949
+  original_quote: 这家公司成立于 1917 年，但直到第一次世界大战之后才声名远播。
+  claim_scope: basic_fact
+  accessed_date: null
+- evidence_id: evd-trade-publishers-knopf-002
+  field: 创作过程/作家
+  source_id: ch28-united-states
+  source_span: L949
+  original_quote: 这些出版商与其他人一起，负责为一些重要的新作家出书，无论白人还是黑人，其中包括辛克莱·刘易斯（Sinclair Lewis）、吉恩·图默（Jean Toomer）、F. 斯科特·菲茨杰拉德（F. Scott Fitzgerald）、华勒斯·瑟曼（Wallace Thurman）、厄内斯特·海明威（Ernest Hemingway）、尤金·奥尼尔（Eugene O'Neill）、兰斯顿·休斯（Langston
+    Hughes）和约翰·多斯·帕索斯（John Dos Passos）。
+  claim_scope: basic_fact
+  accessed_date: null

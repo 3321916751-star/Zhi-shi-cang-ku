@@ -1,0 +1,25 @@
+# 证据表 · gordon-russell
+# 生成：scripts/build_evidence.py（evidence_id / source_id / source_span / original_quote 不要手改）
+# 手填：field =「<字段组>/<项目>」，claim_scope = 五级之一
+# 空 field 或空 claim_scope 视为未登记，check_evidence.py 报 E。
+schema_version: 1
+kind: evidence-table
+ku_id: persons/gordon-russell.md
+ku_type: person
+doc_id: ch23-britain
+independence_group: book_ch23-britain
+evidence:
+- evidence_id: evd-gordon-russell-001
+  field: 基本信息/身份
+  source_id: ch23-britain
+  source_span: L22
+  original_quote: 其中，最成功的是戈登·拉塞尔（1892—1980），1923年左右，他开始设计家具，并在1929年成立了戈登拉塞尔有限责任公司（Gordon Russell Ltd.）。
+  claim_scope: basic_fact
+  accessed_date: null
+- evidence_id: evd-gordon-russell-002
+  field: 创作过程/合作
+  source_id: ch23-britain
+  source_span: L24
+  original_quote: 莫里斯和他的合伙人常常为客户设计房屋，这些房屋的装 饰风格倾向于传统时代风格，而戈登·拉塞尔却是更加倾向于与那些有着更加现代面貌的设计师合作，比如建筑师和室内设计师。
+  claim_scope: basic_fact
+  accessed_date: null

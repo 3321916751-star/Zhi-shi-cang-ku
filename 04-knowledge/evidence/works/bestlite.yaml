@@ -1,0 +1,25 @@
+# 证据表 · bestlite
+# 生成：scripts/build_evidence.py（evidence_id / source_id / source_span / original_quote 不要手改）
+# 手填：field =「<字段组>/<项目>」，claim_scope = 五级之一
+# 空 field 或空 claim_scope 视为未登记，check_evidence.py 报 E。
+schema_version: 1
+kind: evidence-table
+ku_id: works/bestlite.md
+ku_type: work
+doc_id: ch23-britain
+independence_group: book_ch23-britain
+evidence:
+- evidence_id: evd-bestlite-001
+  field: 基本信息/设计者
+  source_id: ch23-britain
+  source_span: L183
+  original_quote: 在现代灯具系列中，也有罗伯特·杜德利·贝斯特(Robert Dudley Best, 1892—1984)所设计的，贝斯特是灯具设计师和制造商。
+  claim_scope: basic_fact
+  accessed_date: null
+- evidence_id: evd-bestlite-002
+  field: 创作过程/来源
+  source_id: ch23-britain
+  source_span: L183
+  original_quote: 1930年，他所设计的贝斯特莱特（Bestlite）桌灯是德国Typ K灯具的一种改良形式，Typ K则是由包豪斯的前教学老师克里斯汀·戴尔（Christian Dell）早他一年所设计的款式。
+  claim_scope: basic_fact
+  accessed_date: null

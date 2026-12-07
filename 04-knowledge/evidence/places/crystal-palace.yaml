@@ -1,0 +1,39 @@
+# 证据表 · crystal-palace
+# 生成：scripts/build_evidence.py（evidence_id / source_id / source_span / original_quote 不要手改）
+# 手填：field =「<字段组>/<项目>」，claim_scope = 五级之一
+# 空 field 或空 claim_scope 视为未登记，check_evidence.py 报 E。
+schema_version: 1
+kind: evidence-table
+ku_id: places/crystal-palace.md
+ku_type: place
+doc_id: ch09-exhibitions-britain
+independence_group: book_ch09-exhibitions-britain
+evidence:
+- evidence_id: evd-crystal-palace-001
+  field: 评价与研究/命名
+  source_id: ch09-exhibitions-britain
+  source_span: L11
+  original_quote: “水晶宫”是第一届世界博览会的主场馆，它的名字源于英国幽默杂志《Punch》的一位编辑对于约瑟夫·帕克斯顿（Joseph Paxton）所设计的这座怪异工业建筑的讽刺评论。
+  claim_scope: source_claim
+  accessed_date: null
+- evidence_id: evd-crystal-palace-002
+  field: 创作过程/设计
+  source_id: ch09-exhibitions-britain
+  source_span: L83
+  original_quote: 博览会在一幢铁与玻璃制造的建筑中举行（图9.03），这幢建筑是此次展会的指定举办场所，由曾经设计过温室的造园师约瑟夫·帕克斯顿（1801—1865年）设计。
+  claim_scope: basic_fact
+  accessed_date: null
+- evidence_id: evd-crystal-palace-003
+  field: 创作过程/设计
+  source_id: ch09-exhibitions-britain
+  source_span: L83
+  original_quote: 由于委员会之前设计的方案遭到了广泛的质疑，帕克斯顿基于早年的温室设计经验提出由铁与玻璃材质构成的建筑方案得以实施。
+  claim_scope: interpretive_claim
+  accessed_date: null
+- evidence_id: evd-crystal-palace-004
+  field: 创作过程/建造
+  source_id: ch09-exhibitions-britain
+  source_span: L83
+  original_quote: 水晶宫的建造历时九个月，所需的预制铁质零件与大幅玻璃被运往伦敦海德公园（Hyde Park）内的建筑工地。
+  claim_scope: basic_fact
+  accessed_date: null

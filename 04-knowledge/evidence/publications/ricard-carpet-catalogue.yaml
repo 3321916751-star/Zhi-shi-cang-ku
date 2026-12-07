@@ -1,0 +1,32 @@
+# 证据表 · ricard-carpet-catalogue
+# 生成：scripts/build_evidence.py（evidence_id / source_id / source_span / original_quote 不要手改）
+# 手填：field =「<字段组>/<项目>」，claim_scope = 五级之一
+# 空 field 或空 claim_scope 视为未登记，check_evidence.py 报 E。
+schema_version: 1
+kind: evidence-table
+ku_id: publications/ricard-carpet-catalogue.md
+ku_type: publication
+doc_id: ch33-africa
+independence_group: book_ch33-africa
+evidence:
+- evidence_id: evd-ricard-carpet-catalogue-001
+  field: 创作过程/编撰
+  source_id: ch33-africa
+  source_span: L177
+  original_quote: 普洛斯珀·里卡德（Prosper Ricard）指导摩洛哥地毯的大型产品目录的编撰，并在1923年和1934年之间以一套四卷本的形式出版。
+  claim_scope: basic_fact
+  accessed_date: null
+- evidence_id: evd-ricard-carpet-catalogue-002
+  field: 创作过程/目的
+  source_id: ch33-africa
+  source_span: L177
+  original_quote: 罗杰·本杰明（Roger Benjamin）指出，这些图书 旨在在法国殖民地工业政策限制范围内，促进高品质地毯的生产。
+  claim_scope: basic_fact
+  accessed_date: null
+- evidence_id: evd-ricard-carpet-catalogue-003
+  field: 创作过程/销售
+  source_id: ch33-africa
+  source_span: L177
+  original_quote: 本杰明进一步陈述道，地毯行业的重组促进了销售，但边缘化了大量非常规的古怪的设计，此类产品因无法获得官方许可而失去出口资格。
+  claim_scope: basic_fact
+  accessed_date: null

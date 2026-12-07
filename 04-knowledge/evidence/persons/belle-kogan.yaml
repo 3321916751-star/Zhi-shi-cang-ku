@@ -1,0 +1,25 @@
+# 证据表 · belle-kogan
+# 生成：scripts/build_evidence.py（evidence_id / source_id / source_span / original_quote 不要手改）
+# 手填：field =「<字段组>/<项目>」，claim_scope = 五级之一
+# 空 field 或空 claim_scope 视为未登记，check_evidence.py 报 E。
+schema_version: 1
+kind: evidence-table
+ku_id: persons/belle-kogan.md
+ku_type: person
+doc_id: ch28-united-states
+independence_group: book_ch28-united-states
+evidence:
+- evidence_id: evd-belle-kogan-001
+  field: 创作过程/开业
+  source_id: ch28-united-states
+  source_span: L432
+  original_quote: 1932年开设了纽约事务所的贝尔·科根（Belle Kogan, 1902—2000）也很成功，她曾经描述作为一名女设计师所面对的困难，她会遇到一些抵触的制造商和怀疑的工程师，他们不相信女性能有设计一款成功产品的机械方面的能力。
+  claim_scope: basic_fact
+  accessed_date: null
+- evidence_id: evd-belle-kogan-002
+  field: 创作过程/突破
+  source_id: ch28-united-states
+  source_span: L432
+  original_quote: 科根聘用其他女性进入她的工作室工作，还被认为是第一位雇佣非洲裔美国设计师的人。
+  claim_scope: basic_fact
+  accessed_date: null

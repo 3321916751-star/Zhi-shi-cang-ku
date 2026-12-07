@@ -1,0 +1,32 @@
+# 证据表 · andries-dirk-copier
+# 生成：scripts/build_evidence.py（evidence_id / source_id / source_span / original_quote 不要手改）
+# 手填：field =「<字段组>/<项目>」，claim_scope = 五级之一
+# 空 field 或空 claim_scope 视为未登记，check_evidence.py 报 E。
+schema_version: 1
+kind: evidence-table
+ku_id: persons/andries-dirk-copier.md
+ku_type: person
+doc_id: ch24-western-southern-europe
+independence_group: book_ch24-western-southern-europe
+evidence:
+- evidence_id: evd-andries-dirk-copier-001
+  field: 基本信息/身份
+  source_id: ch24-western-southern-europe
+  source_span: L140
+  original_quote: 尽管一开始科皮尔是作为一个印刷工人被培训的，但1914年他作为一名设计师加入了莱尔丹公司，负责监督莱尔丹在20世纪二三十年代生产的大部分产品。
+  claim_scope: basic_fact
+  accessed_date: null
+- evidence_id: evd-andries-dirk-copier-002
+  field: 创作过程/Glide
+  source_id: ch24-western-southern-europe
+  source_span: L140
+  original_quote: 他与荷兰葡萄酒商会协同设计的Glide玻璃器皿以简单的几何形式为基础，以实用为主要目的。
+  claim_scope: basic_fact
+  accessed_date: null
+- evidence_id: evd-andries-dirk-copier-003
+  field: 创作过程/仙人掌盆
+  source_id: ch24-western-southern-europe
+  source_span: L140
+  original_quote: 科皮尔在1929年设计的三原色不透明玻璃仙人掌盆显示其受到风格派的影响。
+  claim_scope: basic_fact
+  accessed_date: null

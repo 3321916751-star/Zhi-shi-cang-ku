@@ -1,0 +1,46 @@
+# 证据表 · war-of-pacific-industry
+# 生成：scripts/build_evidence.py（evidence_id / source_id / source_span / original_quote 不要手改）
+# 手填：field =「<字段组>/<项目>」，claim_scope = 五级之一
+# 空 field 或空 claim_scope 视为未登记，check_evidence.py 报 E。
+schema_version: 1
+kind: evidence-table
+ku_id: terms/war-of-pacific-industry.md
+ku_type: term
+doc_id: ch30-latin-america-south
+independence_group: book_ch30-latin-america-south
+evidence:
+- evidence_id: evd-war-of-pacific-industry-001
+  field: 创作过程/战争
+  source_id: ch30-latin-america-south
+  source_span: L25
+  original_quote: 19世纪末工业化的主要推动力是南美太平洋战争（War of the Pacific），这是1879年至1883年期间，智利、秘鲁和玻利维亚为了争夺一块矿藏丰富的领土而展开的一场战争。
+  claim_scope: basic_fact
+  accessed_date: null
+- evidence_id: evd-war-of-pacific-industry-002
+  field: 创作过程/代价
+  source_id: ch30-latin-america-south
+  source_span: L25
+  original_quote: 尽管最终智利获胜，但也付出了巨大的代价，政府需要向军队补给武装、装备等军需。
+  claim_scope: basic_fact
+  accessed_date: null
+- evidence_id: evd-war-of-pacific-industry-003
+  field: 创作过程/物资
+  source_id: ch30-latin-america-south
+  source_span: L25
+  original_quote: 这需要服装、鞋类、皮革、药品、枪支、大炮、船舶发动机的锅 炉和其他物资。
+  claim_scope: basic_fact
+  accessed_date: null
+- evidence_id: evd-war-of-pacific-industry-004
+  field: 创作过程/压力
+  source_id: ch30-latin-america-south
+  source_span: L25
+  original_quote: 为了满足政府的订单，铸造厂和钢铁厂面临巨大的压力，这就要求它们寻求更为有效的生产方式。
+  claim_scope: basic_fact
+  accessed_date: null
+- evidence_id: evd-war-of-pacific-industry-005
+  field: 创作过程/军工厂
+  source_id: ch30-latin-america-south
+  source_span: L25
+  original_quote: 主要武器制造商是一家巨型军工厂，成立于1811年的智利军工厂和军械库（Fábricas y Maestranzas del Ejército de Chile，简称FAMAE）。
+  claim_scope: basic_fact
+  accessed_date: null

@@ -1,0 +1,39 @@
+# 证据表 · swadeshi
+# 生成：scripts/build_evidence.py（evidence_id / source_id / source_span / original_quote 不要手改）
+# 手填：field =「<字段组>/<项目>」，claim_scope = 五级之一
+# 空 field 或空 claim_scope 视为未登记，check_evidence.py 报 E。
+schema_version: 1
+kind: evidence-table
+ku_id: terms/swadeshi.md
+ku_type: term
+doc_id: ch16-asia-africa-preindustrial
+independence_group: book_ch16-asia-africa-preindustrial
+evidence:
+- evidence_id: evd-swadeshi-001
+  field: 题名/中文名
+  source_id: ch16-asia-africa-preindustrial
+  source_span: L115
+  original_quote: 1872年，印度改革者、后来印度国会的创立者加斯提斯·买哈德·歌韦德·拉内德（Justice Mahadev Govind Ranade, 1842—1901年），在浦那城做了一系列有关经济的演说，在演说过程中他提出了“斯瓦黛西”（swadeshi）的观念，即要坚持购买本土产品，哪怕它们与外国商品相比更贵或者质量更差。
+  claim_scope: basic_fact
+  accessed_date: null
+- evidence_id: evd-swadeshi-002
+  field: 创作过程/回应
+  source_id: ch16-asia-africa-preindustrial
+  source_span: L115
+  original_quote: 他的演说激起了很多正面的回应，其中的领军人物是英国经济剥削的主要批评家G.V.乔什（G.V.Joshi, 1851—1911年）也开始为自己本土服饰纺纱织线，正像穆罕默德·甘地（Mohandas Gandhi）在20世纪20年代早期的所作所为一样。
+  claim_scope: basic_fact
+  accessed_date: null
+- evidence_id: evd-swadeshi-003
+  field: 创作过程/主张
+  source_id: ch16-asia-africa-preindustrial
+  source_span: L115
+  original_quote: 拉内德成为印度第一批工业化的支持者，他呼吁国人利用外国的技术和机械，直到他们不再需要来自国外的帮助。
+  claim_scope: basic_fact
+  accessed_date: null
+- evidence_id: evd-swadeshi-004
+  field: 创作过程/传播
+  source_id: ch16-asia-africa-preindustrial
+  source_span: L115
+  original_quote: 到了19世纪90年代，全国各地的报纸都在鼓吹快速的工业化，正如他们呼吁人们抵制外国货，呼吁对本土产品的销售，呼吁成立协会以帮助实现这些目标，如创建于1881年的德希提拉（Deshi Tirjat）。
+  claim_scope: basic_fact
+  accessed_date: null

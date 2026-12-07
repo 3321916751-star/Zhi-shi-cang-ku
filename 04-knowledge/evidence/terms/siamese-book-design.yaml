@@ -1,0 +1,53 @@
+# 证据表 · siamese-book-design
+# 生成：scripts/build_evidence.py（evidence_id / source_id / source_span / original_quote 不要手改）
+# 手填：field =「<字段组>/<项目>」，claim_scope = 五级之一
+# 空 field 或空 claim_scope 视为未登记，check_evidence.py 报 E。
+schema_version: 1
+kind: evidence-table
+ku_id: terms/siamese-book-design.md
+ku_type: term
+doc_id: ch16-asia-africa-preindustrial
+independence_group: book_ch16-asia-africa-preindustrial
+evidence:
+- evidence_id: evd-siamese-book-design-001
+  field: 题名/中文名
+  source_id: ch16-asia-africa-preindustrial
+  source_span: L272
+  original_quote: 各类书籍扉页上各异的文字设计表现出布莱德利已掌握了大量的罗马印刷体，由最简单的到最具装饰性的，同 时，把它们与更直接易懂的暹罗字母相结合。
+  claim_scope: basic_fact
+  accessed_date: null
+- evidence_id: evd-siamese-book-design-002
+  field: 创作过程/排版
+  source_id: ch16-asia-africa-preindustrial
+  source_span: L272
+  original_quote: 扉页通常很简单，文本以中心纵轴对齐，左右均衡排列。
+  claim_scope: basic_fact
+  accessed_date: null
+- evidence_id: evd-siamese-book-design-003
+  field: 创作过程/装饰
+  source_id: ch16-asia-africa-preindustrial
+  source_span: L272
+  original_quote: 数量庞大的官方文件，通常盖有国玺或带有纹章的徽章，它们通常是由木雕或者金属雕刻印刷而成。
+  claim_scope: basic_fact
+  accessed_date: null
+- evidence_id: evd-siamese-book-design-004
+  field: 创作过程/教材
+  source_id: ch16-asia-africa-preindustrial
+  source_span: L272
+  original_quote: 至19世纪末期，暹罗教育系统的扩张推动教材的大量印刷。
+  claim_scope: basic_fact
+  accessed_date: null
+- evidence_id: evd-siamese-book-design-005
+  field: 创作过程/插画
+  source_id: ch16-asia-africa-preindustrial
+  source_span: L272
+  original_quote: 在朱拉隆功国王（Chulalongkom）统治期间，封面通常设计得朴实无华，而插画通常是黑白的，采用木版印刷。
+  claim_scope: basic_fact
+  accessed_date: null
+- evidence_id: evd-siamese-book-design-006
+  field: 创作过程/插画
+  source_id: ch16-asia-africa-preindustrial
+  source_span: L272
+  original_quote: 一种出现于1907年的早期漫画，也是采用木版印刷术印制。
+  claim_scope: basic_fact
+  accessed_date: null

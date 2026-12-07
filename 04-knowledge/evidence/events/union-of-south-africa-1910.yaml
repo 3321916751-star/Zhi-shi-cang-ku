@@ -1,0 +1,18 @@
+# 证据表 · union-of-south-africa-1910
+# 生成：scripts/build_evidence.py（evidence_id / source_id / source_span / original_quote 不要手改）
+# 手填：field =「<字段组>/<项目>」，claim_scope = 五级之一
+# 空 field 或空 claim_scope 视为未登记，check_evidence.py 报 E。
+schema_version: 1
+kind: evidence-table
+ku_id: events/union-of-south-africa-1910.md
+ku_type: event
+doc_id: ch33-africa
+independence_group: book_ch33-africa
+evidence:
+- evidence_id: evd-union-of-south-africa-1910-001
+  field: 创作过程/合并
+  source_id: ch33-africa
+  source_span: L12
+  original_quote: 1910年，随着四个独立地区——两个英国殖民地和两个前波尔省（Boer provinces）的合并，南非（South Africa）于1910年加入了英联邦。
+  claim_scope: basic_fact
+  accessed_date: null

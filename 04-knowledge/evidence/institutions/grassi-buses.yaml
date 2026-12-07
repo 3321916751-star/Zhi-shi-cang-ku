@@ -1,0 +1,53 @@
+# 证据表 · grassi-buses
+# 生成：scripts/build_evidence.py（evidence_id / source_id / source_span / original_quote 不要手改）
+# 手填：field =「<字段组>/<项目>」，claim_scope = 五级之一
+# 空 field 或空 claim_scope 视为未登记，check_evidence.py 报 E。
+schema_version: 1
+kind: evidence-table
+ku_id: institutions/grassi-buses.md
+ku_type: institution
+doc_id: ch29-latin-america-caribbean
+independence_group: book_ch29-latin-america-caribbean
+evidence:
+- evidence_id: evd-grassi-buses-001
+  field: 创作过程/制造
+  source_id: ch29-latin-america-caribbean
+  source_span: L491
+  original_quote: 位于圣保罗的格拉西公司（Companhia Grassi），一家本地的客车制造公司，在进口底盘的基础上设计并生产了许多城际巴士和其他类型的车辆。
+  claim_scope: basic_fact
+  accessed_date: null
+- evidence_id: evd-grassi-buses-002
+  field: 创作过程/金刚
+  source_id: ch29-latin-america-caribbean
+  source_span: L491
+  original_quote: 1933年，格拉西为圣保罗铁路公司（Sao Paulo Railway Company）的子公司通用运输公司（General Transport Company）设计了一辆公共汽车。
+  claim_scope: basic_fact
+  accessed_date: null
+- evidence_id: evd-grassi-buses-003
+  field: 创作过程/线路
+  source_id: ch29-latin-america-caribbean
+  source_span: L491
+  original_quote: 因为该车气宇轩昂的外观，得到了“金刚”（King Kong）的美誉，这是为在圣保罗和桑托斯之间运输乘客而设计的。
+  claim_scope: basic_fact
+  accessed_date: null
+- evidence_id: evd-grassi-buses-004
+  field: 创作过程/流线
+  source_id: ch29-latin-america-caribbean
+  source_span: L491
+  original_quote: 格拉西的设计师还引入了流线型的公共汽车，采用了美国汽车造型的技术。
+  claim_scope: basic_fact
+  accessed_date: null
+- evidence_id: evd-grassi-buses-005
+  field: 创作过程/前脸
+  source_id: ch29-latin-america-caribbean
+  source_span: L491
+  original_quote: 与同类竞争对手的设计不同，格拉西的车辆不再具有加长的发动机架，取而代之的是一个颇具特色的汽车前脸：微圆前脸和让人联想到美式豪车 的风格化前格栅。
+  claim_scope: basic_fact
+  accessed_date: null
+- evidence_id: evd-grassi-buses-006
+  field: 创作过程/地位
+  source_id: ch29-latin-america-caribbean
+  source_span: L491
+  original_quote: 与巴西在此期间生产公共汽车的其他公司相比，格拉西是最尖端的一家公司，也许也是唯一一个采用先进的美式风格的公司。
+  claim_scope: basic_fact
+  accessed_date: null

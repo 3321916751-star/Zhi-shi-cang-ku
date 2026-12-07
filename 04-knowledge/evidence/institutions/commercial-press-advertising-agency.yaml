@@ -1,0 +1,32 @@
+# 证据表 · commercial-press-advertising-agency
+# 生成：scripts/build_evidence.py（evidence_id / source_id / source_span / original_quote 不要手改）
+# 手填：field =「<字段组>/<项目>」，claim_scope = 五级之一
+# 空 field 或空 claim_scope 视为未登记，check_evidence.py 报 E。
+schema_version: 1
+kind: evidence-table
+ku_id: institutions/commercial-press-advertising-agency.md
+ku_type: institution
+doc_id: ch35-asia-china-siam
+independence_group: book_ch35-asia-china-siam
+evidence:
+- evidence_id: evd-commercial-press-advertising-agency-001
+  field: 创作过程/月份牌
+  source_id: ch35-asia-china-siam
+  source_span: L169
+  original_quote: 1911年左右，它们开始提供一种通用的彩色月份牌，任何公司都可以将自己的名字印在上面。
+  claim_scope: basic_fact
+  accessed_date: null
+- evidence_id: evd-commercial-press-advertising-agency-002
+  field: 创作过程/代理
+  source_id: ch35-asia-china-siam
+  source_span: L169
+  original_quote: 1918年，商务印书馆成立了一家名为中国宣传公司的广告代理机构，向市场提供艺术及版权服务。
+  claim_scope: basic_fact
+  accessed_date: null
+- evidence_id: evd-commercial-press-advertising-agency-003
+  field: 创作过程/艺术部
+  source_id: ch35-asia-china-siam
+  source_span: L169
+  original_quote: 商务印书馆还成立了自己的艺术部，为出版活动及广告代理提供服务，这个部门成为了上海商业艺术家最为重要的实训基地，他们中的许多人都曾在印书馆的艺术学校学习，直到1915年离开商务印书馆以前，徐咏青都在这所学校担任校长。
+  claim_scope: basic_fact
+  accessed_date: null

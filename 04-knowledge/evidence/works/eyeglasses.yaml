@@ -1,0 +1,53 @@
+# 证据表 · eyeglasses
+# 生成：scripts/build_evidence.py（evidence_id / source_id / source_span / original_quote 不要手改）
+# 手填：field =「<字段组>/<项目>」，claim_scope = 五级之一
+# 空 field 或空 claim_scope 视为未登记，check_evidence.py 报 E。
+schema_version: 1
+kind: evidence-table
+ku_id: works/eyeglasses.md
+ku_type: work
+doc_id: ch04-medieval-islamic
+independence_group: book_ch04-medieval-islamic
+evidence:
+- evidence_id: evd-eyeglasses-001
+  field: 题名/本章称谓
+  source_id: ch04-medieval-islamic
+  source_span: L91
+  original_quote: 中世纪最重要的一项发明是眼镜，它的设计基础是光学。
+  claim_scope: source_claim
+  accessed_date: null
+- evidence_id: evd-eyeglasses-002
+  field: 基本信息/出现
+  source_id: ch04-medieval-islamic
+  source_span: L91
+  original_quote: 1286年左右，眼镜在意大利比萨已十分常见，但它的发明者无从知晓。
+  claim_scope: basic_fact
+  accessed_date: null
+- evidence_id: evd-eyeglasses-003
+  field: 基本信息/核心部件
+  source_id: ch04-medieval-islamic
+  source_span: L91
+  original_quote: 然而，这项发明的核心是镜架而非镜片。
+  claim_scope: source_claim
+  accessed_date: null
+- evidence_id: evd-eyeglasses-004
+  field: 基本信息/结构
+  source_id: ch04-medieval-islamic
+  source_span: L91
+  original_quote: 两片凸透镜或水晶石都由金属框架包绕，并由一个薄薄的金属拱连接起来放置于鼻梁上。
+  claim_scope: basic_fact
+  accessed_date: null
+- evidence_id: evd-eyeglasses-005
+  field: 评价与研究/图像证据
+  source_id: ch04-medieval-islamic
+  source_span: L91
+  original_quote: 第一张人们佩戴眼镜的图像出现于1352年，图像表现的是普罗旺斯红衣主教休（Hugh）。
+  claim_scope: bibliographic_fact
+  accessed_date: null
+- evidence_id: evd-eyeglasses-006
+  field: 基本信息/类别
+  source_id: ch04-medieval-islamic
+  source_span: L93
+  original_quote: 眼镜是新型消费品的一种，商人通过制造这一商品推动新式发明的市场化。
+  claim_scope: source_claim
+  accessed_date: null

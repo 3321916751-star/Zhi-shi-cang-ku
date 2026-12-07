@@ -1,0 +1,39 @@
+# 证据表 · saturday-evening-post
+# 生成：scripts/build_evidence.py（evidence_id / source_id / source_span / original_quote 不要手改）
+# 手填：field =「<字段组>/<项目>」，claim_scope = 五级之一
+# 空 field 或空 claim_scope 视为未登记，check_evidence.py 报 E。
+schema_version: 1
+kind: evidence-table
+ku_id: publications/saturday-evening-post.md
+ku_type: publication
+doc_id: ch28-united-states
+independence_group: book_ch28-united-states
+evidence:
+- evidence_id: evd-saturday-evening-post-001
+  field: 基本信息/发行
+  source_id: ch28-united-states
+  source_span: L894
+  original_quote: 虽然，杂志主要面向特定的读者出版，但也有少数如《星期六晚邮报》这样的杂志面向广泛的中产阶级读者，1937年它赢得了300万的发行量。
+  claim_scope: basic_fact
+  accessed_date: null
+- evidence_id: evd-saturday-evening-post-002
+  field: 创作过程/莱恩德克
+  source_id: ch28-united-states
+  source_span: L894
+  original_quote: J.C.莱恩德克是第一位他们长期聘用的封面艺术家，1906年前后开始与杂志的合作，一直持续到1943年。
+  claim_scope: basic_fact
+  accessed_date: null
+- evidence_id: evd-saturday-evening-post-003
+  field: 创作过程/洛克威尔
+  source_id: ch28-united-states
+  source_span: L894
+  original_quote: 诺曼·洛克威尔（Norman Rockwell, 1894—1978）从莱恩德克那里学到了很多东西，1916年为《星期六晚邮报》设计了他的第一张封面，50年中他又设计了300多张封面。
+  claim_scope: basic_fact
+  accessed_date: null
+- evidence_id: evd-saturday-evening-post-004
+  field: 创作过程/洛克威尔
+  source_id: ch28-united-states
+  source_span: L894
+  original_quote: 洛克威尔的封面描绘了普通小镇白人的日常生活，向许多美国人传递了社会稳定的感觉，抵制了大萧条中经济的不确定性和美国广泛蔓延的种族歧视。
+  claim_scope: basic_fact
+  accessed_date: null

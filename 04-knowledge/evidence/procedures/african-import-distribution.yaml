@@ -1,0 +1,46 @@
+# 证据表 · african-import-distribution
+# 生成：scripts/build_evidence.py（evidence_id / source_id / source_span / original_quote 不要手改）
+# 手填：field =「<字段组>/<项目>」，claim_scope = 五级之一
+# 空 field 或空 claim_scope 视为未登记，check_evidence.py 报 E。
+schema_version: 1
+kind: evidence-table
+ku_id: procedures/african-import-distribution.md
+ku_type: procedure
+doc_id: ch33-africa
+independence_group: book_ch33-africa
+evidence:
+- evidence_id: evd-african-import-distribution-001
+  field: 创作过程/流动
+  source_id: ch33-africa
+  source_span: L66
+  original_quote: 进口商品从中间商到本地分销商以及小商贩之间的流动，是一个非常复杂的系统。
+  claim_scope: basic_fact
+  accessed_date: null
+- evidence_id: evd-african-import-distribution-002
+  field: 创作过程/网点
+  source_id: ch33-africa
+  source_span: L66
+  original_quote: 分销网点十分多样化，既有位于内罗毕（Nairobi）的欧洲人经营的小型百货商店，也有中东或印度移民所开设的商铺。
+  claim_scope: basic_fact
+  accessed_date: null
+- evidence_id: evd-african-import-distribution-003
+  field: 创作过程/公司网络
+  source_id: ch33-africa
+  source_span: L66
+  original_quote: 作为三个贸易公司之一的法属西非公司（Compagnie Française de l'Afrique Occidentale），拥有自己的分销商或者贸易点网络系统，由此销售进口货物。
+  claim_scope: basic_fact
+  accessed_date: null
+- evidence_id: evd-african-import-distribution-004
+  field: 创作过程/客户
+  source_id: ch33-africa
+  source_span: L66
+  original_quote: 这些地方储存着类型多样的商品，为同样类型丰富的当地客户提供服务。
+  claim_scope: basic_fact
+  accessed_date: null
+- evidence_id: evd-african-import-distribution-005
+  field: 创作过程/摊位
+  source_id: ch33-africa
+  source_span: L66
+  original_quote: 极少的非洲人能够通过获得信贷来经营自己的店铺，更多是通过路边的摊位进行销售，这在法属非洲殖民地被称为“围裙”（tabliers）。
+  claim_scope: basic_fact
+  accessed_date: null

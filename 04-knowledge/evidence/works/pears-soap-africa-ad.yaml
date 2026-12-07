@@ -1,0 +1,39 @@
+# 证据表 · pears-soap-africa-ad
+# 生成：scripts/build_evidence.py（evidence_id / source_id / source_span / original_quote 不要手改）
+# 手填：field =「<字段组>/<项目>」，claim_scope = 五级之一
+# 空 field 或空 claim_scope 视为未登记，check_evidence.py 报 E。
+schema_version: 1
+kind: evidence-table
+ku_id: works/pears-soap-africa-ad.md
+ku_type: work
+doc_id: ch16-asia-africa-preindustrial
+independence_group: book_ch16-asia-africa-preindustrial
+evidence:
+- evidence_id: evd-pears-soap-africa-ad-001
+  field: 题名/中文名
+  source_id: ch16-asia-africa-preindustrial
+  source_span: L222
+  original_quote: 对欧洲制造商们来说，非洲被当作推销消费品增添异域风格的背景。
+  claim_scope: basic_fact
+  accessed_date: null
+- evidence_id: evd-pears-soap-africa-ad-002
+  field: 创作过程/观念
+  source_id: ch16-asia-africa-preindustrial
+  source_span: L222
+  original_quote: 广告商们有一个共同的观念，那就是“非洲”及当地居民缺乏文明的素质，于是广告商通过将他们的产品植入帝国扩张的描述中，以加强对帝国统治正当性的辩护。
+  claim_scope: basic_fact
+  accessed_date: null
+- evidence_id: evd-pears-soap-africa-ad-003
+  field: 创作过程/场景
+  source_id: ch16-asia-africa-preindustrial
+  source_span: L222
+  original_quote: 1887年，皮尔斯肥皂在《伦敦新闻画报》上刊登了一则广告，广告内容展现了一群苏丹居民拜倒在岩石前，岩石上漆着一句流行语：“皮尔斯肥皂是最好的。
+  claim_scope: basic_fact
+  accessed_date: null
+- evidence_id: evd-pears-soap-africa-ad-004
+  field: 创作过程/场景
+  source_id: ch16-asia-africa-preindustrial
+  source_span: L235
+  original_quote: 英国广告经常将殖民地人民善意地描述为对英国文明馈赠的无比感激的接收者。
+  claim_scope: basic_fact
+  accessed_date: null

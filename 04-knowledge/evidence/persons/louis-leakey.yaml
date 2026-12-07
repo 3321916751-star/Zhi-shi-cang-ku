@@ -1,0 +1,25 @@
+# 证据表 · louis-leakey
+# 生成：scripts/build_evidence.py（evidence_id / source_id / source_span / original_quote 不要手改）
+# 手填：field =「<字段组>/<项目>」，claim_scope = 五级之一
+# 空 field 或空 claim_scope 视为未登记，check_evidence.py 报 E。
+schema_version: 1
+kind: evidence-table
+ku_id: persons/louis-leakey.md
+ku_type: person
+doc_id: ch01-prehistory
+independence_group: book_ch01-prehistory
+evidence:
+- evidence_id: evd-louis-leakey-001
+  field: 职业与生平履历/1930 年代
+  source_id: ch01-prehistory
+  source_span: L38
+  original_quote: 该文化得名于坦桑尼亚的奥杜韦峡谷，在那里，考古学家路易斯·利基（Louis Leakey）于20世纪30年代发现第一批这种类型的工具
+  claim_scope: basic_fact
+  accessed_date: null
+- evidence_id: evd-louis-leakey-002
+  field: 身份/与设计史的关系
+  source_id: ch01-prehistory
+  source_span: L40
+  original_quote: 考古学家认为在奥杜韦文化前很可能已经开始应用工具了，但是奥杜韦的样品是现存最早可辨识的工具
+  claim_scope: basic_fact
+  accessed_date: null

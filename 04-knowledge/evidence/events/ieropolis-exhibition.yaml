@@ -1,0 +1,32 @@
+# 证据表 · ieropolis-exhibition
+# 生成：scripts/build_evidence.py（evidence_id / source_id / source_span / original_quote 不要手改）
+# 手填：field =「<字段组>/<项目>」，claim_scope = 五级之一
+# 空 field 或空 claim_scope 视为未登记，check_evidence.py 报 E。
+schema_version: 1
+kind: evidence-table
+ku_id: events/ieropolis-exhibition.md
+ku_type: event
+doc_id: ch20-soviet-union
+independence_group: book_ch20-soviet-union
+evidence:
+- evidence_id: evd-ieropolis-exhibition-001
+  field: 基本信息/时间
+  source_id: ch20-soviet-union
+  source_span: L274
+  original_quote: 最为成功的是埃尔·利西茨基（El Lissitzky）于1927年在莫斯科举办的全联盟印刷展览（All-Union Polygraphic Exhibition）中的设计。
+  claim_scope: basic_fact
+  accessed_date: null
+- evidence_id: evd-ieropolis-exhibition-002
+  field: 创作过程/特点
+  source_id: ch20-soviet-union
+  source_span: L274
+  original_quote: 他能够合理有效地将字体、印刷文本和三维结构结合在一起。
+  claim_scope: basic_fact
+  accessed_date: null
+- evidence_id: evd-ieropolis-exhibition-003
+  field: 评价与研究/定位
+  source_id: ch20-soviet-union
+  source_span: L274
+  original_quote: 此后的几年内，在利西茨基成功完成三个在海外举办的国家展览的设计指导工作后，他被业界公认为苏联最优秀的展览设计师。
+  claim_scope: basic_fact
+  accessed_date: null

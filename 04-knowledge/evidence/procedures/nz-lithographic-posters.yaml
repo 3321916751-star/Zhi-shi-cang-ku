@@ -1,0 +1,32 @@
+# 证据表 · nz-lithographic-posters
+# 生成：scripts/build_evidence.py（evidence_id / source_id / source_span / original_quote 不要手改）
+# 手填：field =「<字段组>/<项目>」，claim_scope = 五级之一
+# 空 field 或空 claim_scope 视为未登记，check_evidence.py 报 E。
+schema_version: 1
+kind: evidence-table
+ku_id: procedures/nz-lithographic-posters.md
+ku_type: procedure
+doc_id: ch31-commonwealth
+independence_group: book_ch31-commonwealth
+evidence:
+- evidence_id: evd-nz-lithographic-posters-001
+  field: 创作过程/滞后
+  source_id: ch31-commonwealth
+  source_span: L676
+  original_quote: 相比于美国或者欧洲，平版印刷海报在新西兰出现的时间要晚多了。
+  claim_scope: basic_fact
+  accessed_date: null
+- evidence_id: evd-nz-lithographic-posters-002
+  field: 创作过程/活字
+  source_id: ch31-commonwealth
+  source_span: L676
+  original_quote: 刚开始，海报主要是活字印刷，到1905年左右才开始偶尔出现平版印刷的海报。
+  claim_scope: basic_fact
+  accessed_date: null
+- evidence_id: evd-nz-lithographic-posters-003
+  field: 创作过程/印刷厂
+  source_id: ch31-commonwealth
+  source_span: L676
+  original_quote: 在主要的城市中心，诸如但尼丁的卡克斯顿印刷公司（Caxton Printing Company）、奥克兰的克拉克和马修森（Clarke and Matheson）、克赖斯特彻奇的惠特康姆和汤姆斯（Whitcombe and Tombs）和惠灵顿的政府印刷厂（Government Printer）一类的印刷厂也开始引进平版印刷机，拥有了生产海报的能力。
+  claim_scope: basic_fact
+  accessed_date: null

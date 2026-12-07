@@ -1,0 +1,18 @@
+# 证据表 · blue-and-white-porcelain
+# 生成：scripts/build_evidence.py（evidence_id / source_id / source_span / original_quote 不要手改）
+# 手填：field =「<字段组>/<项目>」，claim_scope = 五级之一
+# 空 field 或空 claim_scope 视为未登记，check_evidence.py 报 E。
+schema_version: 1
+kind: evidence-table
+ku_id: works/blue-and-white-porcelain.md
+ku_type: work
+doc_id: ch05-asia-africa-americas
+independence_group: book_ch05-asia-africa-americas
+evidence:
+- evidence_id: evd-blue-and-white-porcelain-001
+  field: 基本信息/年代
+  source_id: ch05-asia-africa-americas
+  source_span: L33
+  original_quote: 到了10世纪，他们能把陶瓷器制作得如同现今的餐具一样薄；而在14世纪，一种在瓷器上用蓝色氧化钴料绘制纹饰图像，然后上釉和烧窑的技术首先出现在景德镇，这就是欧洲人梦寐以求的著名“青花”（blue-and-white）制品，它一度成为中国出口到欧洲最大规模的
+  claim_scope: basic_fact
+  accessed_date: null

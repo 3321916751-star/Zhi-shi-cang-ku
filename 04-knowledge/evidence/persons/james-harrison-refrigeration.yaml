@@ -1,0 +1,39 @@
+# 证据表 · james-harrison-refrigeration
+# 生成：scripts/build_evidence.py（evidence_id / source_id / source_span / original_quote 不要手改）
+# 手填：field =「<字段组>/<项目>」，claim_scope = 五级之一
+# 空 field 或空 claim_scope 视为未登记，check_evidence.py 报 E。
+schema_version: 1
+kind: evidence-table
+ku_id: persons/james-harrison-refrigeration.md
+ku_type: person
+doc_id: ch14-canada-australia-nz
+independence_group: book_ch14-canada-australia-nz
+evidence:
+- evidence_id: evd-james-harrison-refrigeration-001
+  field: 题名/中文名
+  source_id: ch14-canada-australia-nz
+  source_span: L187
+  original_quote: 詹姆斯·哈里森（James Harrison, 1816—1893年）率先发展了冷冻技术，使肉类、奶制品及其他产品可以深度冻结，以至可以远销欧洲，这大大激发了澳大利亚的农产品出口。
+  claim_scope: basic_fact
+  accessed_date: null
+- evidence_id: evd-james-harrison-refrigeration-002
+  field: 创作过程/制冰机
+  source_id: ch14-canada-australia-nz
+  source_span: L187
+  original_quote: 哈里森早期的冷冻设备实验产生了一种制冰机。
+  claim_scope: basic_fact
+  accessed_date: null
+- evidence_id: evd-james-harrison-refrigeration-003
+  field: 创作过程/专利转移
+  source_id: ch14-canada-australia-nz
+  source_span: L187
+  original_quote: 具有讽刺意味的是，这位澳大利亚发明家是在英国获得产品专利的，而后他又将其卖给西比兄弟公司。
+  claim_scope: basic_fact
+  accessed_date: null
+- evidence_id: evd-james-harrison-refrigeration-004
+  field: 创作过程/商业化
+  source_id: ch14-canada-australia-nz
+  source_span: L187
+  original_quote: 这家公司在全世界销售一种蒸汽驱动的制冰机，它被认为是第一台成功制冷的机械冰箱。
+  claim_scope: basic_fact
+  accessed_date: null

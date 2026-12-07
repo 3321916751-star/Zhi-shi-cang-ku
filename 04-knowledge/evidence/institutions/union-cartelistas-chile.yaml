@@ -1,0 +1,39 @@
+# 证据表 · union-cartelistas-chile
+# 生成：scripts/build_evidence.py（evidence_id / source_id / source_span / original_quote 不要手改）
+# 手填：field =「<字段组>/<项目>」，claim_scope = 五级之一
+# 空 field 或空 claim_scope 视为未登记，check_evidence.py 报 E。
+schema_version: 1
+kind: evidence-table
+ku_id: institutions/union-cartelistas-chile.md
+ku_type: institution
+doc_id: ch30-latin-america-south
+independence_group: book_ch30-latin-america-south
+evidence:
+- evidence_id: evd-union-cartelistas-chile-001
+  field: 创作过程/成立
+  source_id: ch30-latin-america-south
+  source_span: L178
+  original_quote: 或许是得到印刷行业里强大的劳工组织的推动，1942年，一群海报设计师决定成立智利海报设计师联盟（Unión Cartelistas de Chile）。
+  claim_scope: basic_fact
+  accessed_date: null
+- evidence_id: evd-union-cartelistas-chile-002
+  field: 创作过程/成员
+  source_id: ch30-latin-america-south
+  source_span: L178
+  original_quote: 联盟主席是左翼政治活动家卡米洛·莫里，而联盟成员包括绝大部分智利著名海报设计师和几位移民艺术家。
+  claim_scope: basic_fact
+  accessed_date: null
+- evidence_id: evd-union-cartelistas-chile-003
+  field: 创作过程/计划
+  source_id: ch30-latin-america-south
+  source_span: L178
+  original_quote: 联盟计划举办年度沙龙、发表技术简报，并举办一个大型的智利海报回顾展。
+  claim_scope: basic_fact
+  accessed_date: null
+- evidence_id: evd-union-cartelistas-chile-004
+  field: 创作过程/展览
+  source_id: ch30-latin-america-south
+  source_span: L178
+  original_quote: 虽然上述事宜都没有得以实现，但该联盟还是在1944年成功组织了一个当代海报的展览。
+  claim_scope: basic_fact
+  accessed_date: null

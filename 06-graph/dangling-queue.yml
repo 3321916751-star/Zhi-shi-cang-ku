@@ -1,0 +1,40 @@
+generated_by: scripts/export_relations.py
+do_not_edit: 脚本生成。改卡后重跑导出即可；本文件只用来说明「边有、卡未建」。
+doc_id:
+- ch03-classical-byzantine
+- ch05-asia-africa-americas
+dangling:
+- id: ../persons/cai-lun
+  label: cai-lun
+  doc_id: ch05-asia-africa-americas
+  in_degree: 1
+  predicates:
+  - formulated_by
+  from:
+  - procedures/cai-lun-paper
+  spans: []
+  scaffold: 03-processing/ch05-asia-africa-americas/pending/persons/cai-lun.md
+  command: python scripts/scaffold_pending.py --promote ../persons/cai-lun
+- id: ../publications/mengxi-bitan
+  label: mengxi-bitan
+  doc_id: ch05-asia-africa-americas
+  in_degree: 1
+  predicates:
+  - documented_in
+  from:
+  - procedures/bi-sheng-movable-type
+  spans: []
+  scaffold: 03-processing/ch05-asia-africa-americas/pending/publications/mengxi-bitan.md
+  command: python scripts/scaffold_pending.py --promote ../publications/mengxi-bitan
+- id: persons/byzas
+  label: 拜占斯
+  doc_id: ch03-classical-byzantine
+  in_degree: 1
+  predicates:
+  - named_after
+  from:
+  - places/byzantium
+  spans:
+  - L166
+  scaffold: 03-processing/ch03-classical-byzantine/pending/persons/byzas.md
+  command: python scripts/scaffold_pending.py --promote persons/byzas

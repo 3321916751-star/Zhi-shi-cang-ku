@@ -1,0 +1,46 @@
+# 证据表 · portland-vase
+# 生成：scripts/build_evidence.py（evidence_id / source_id / source_span / original_quote 不要手改）
+# 手填：field =「<字段组>/<项目>」，claim_scope = 五级之一
+# 空 field 或空 claim_scope 视为未登记，check_evidence.py 报 E。
+schema_version: 1
+kind: evidence-table
+ku_id: works/portland-vase.md
+ku_type: work
+doc_id: ch03-classical-byzantine
+independence_group: book_ch03-classical-byzantine
+evidence:
+- evidence_id: evd-portland-vase-001
+  field: 评价与研究/与希腊陶器对比
+  source_id: ch03-classical-byzantine
+  source_span: L101
+  original_quote: 相比希腊陶瓷上复杂的叙事性画作，罗马陶器在这方面并没取得实质性发展。
+  claim_scope: source_claim
+  accessed_date: null
+- evidence_id: evd-portland-vase-002
+  field: 基本信息/材质
+  source_id: ch03-classical-byzantine
+  source_span: L103
+  original_quote: 公元前1世纪的波特兰花瓶（Portland Vase）就是很好的例子，紫罗兰双耳瓶外层覆盖着一层坚硬的白色玻璃，玻璃上雕刻着一名身体略微倾斜的女性与侧面的几名裸体男性的画面（图3.05）。
+  claim_scope: basic_fact
+  accessed_date: null
+- evidence_id: evd-portland-vase-003
+  field: 基本信息/年代（题注）
+  source_id: ch03-classical-byzantine
+  source_span: L108
+  original_quote: 图 3.05：波特兰花瓶，5-25 年。
+  claim_scope: bibliographic_fact
+  accessed_date: null
+- evidence_id: evd-portland-vase-004
+  field: 评价与研究/题材判断
+  source_id: ch03-classical-byzantine
+  source_span: L110
+  original_quote: 虽然这个画面带有神话色彩，但画上人物并不具有特定性，也没有像希腊陶器那样去表现某些特定的神话故事。
+  claim_scope: interpretive_claim
+  accessed_date: null
+- evidence_id: evd-portland-vase-005
+  field: 评价与研究/与罗马趣味
+  source_id: ch03-classical-byzantine
+  source_span: L110
+  original_quote: 罗马人倾向于用令人愉悦的图案来代替这些神话故事，就像波特兰花瓶上的画面或者其他赞美各朝帝王的政治故事那样。
+  claim_scope: interpretive_claim
+  accessed_date: null

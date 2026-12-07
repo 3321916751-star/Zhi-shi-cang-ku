@@ -1,0 +1,32 @@
+# 证据表 · french-colonial-assimilation
+# 生成：scripts/build_evidence.py（evidence_id / source_id / source_span / original_quote 不要手改）
+# 手填：field =「<字段组>/<项目>」，claim_scope = 五级之一
+# 空 field 或空 claim_scope 视为未登记，check_evidence.py 报 E。
+schema_version: 1
+kind: evidence-table
+ku_id: terms/french-colonial-assimilation.md
+ku_type: term
+doc_id: ch33-africa
+independence_group: book_ch33-africa
+evidence:
+- evidence_id: evd-french-colonial-assimilation-001
+  field: 创作过程/占领
+  source_id: ch33-africa
+  source_span: L157
+  original_quote: 1830年，法国占领阿尔及利亚，随后占领突尼斯。
+  claim_scope: basic_fact
+  accessed_date: null
+- evidence_id: evd-french-colonial-assimilation-002
+  field: 创作过程/保护国
+  source_id: ch33-africa
+  source_span: L157
+  original_quote: 突尼斯于1881年成为法国保护国，摩洛哥1912年成为法国保护国。
+  claim_scope: basic_fact
+  accessed_date: null
+- evidence_id: evd-french-colonial-assimilation-003
+  field: 创作过程/同化
+  source_id: ch33-africa
+  source_span: L157
+  original_quote: 与英国不同，英国促成了其殖民地相当自主的政策，法国试图使其殖民地与法国的价值观相一致，在殖民帝国的 社会等级结构中设定它们的地位。
+  claim_scope: basic_fact
+  accessed_date: null

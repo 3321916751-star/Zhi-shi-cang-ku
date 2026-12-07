@@ -1,0 +1,53 @@
+# 证据表 · bodoni-type
+# 生成：scripts/build_evidence.py（evidence_id / source_id / source_span / original_quote 不要手改）
+# 手填：field =「<字段组>/<项目>」，claim_scope = 五级之一
+# 空 field 或空 claim_scope 视为未登记，check_evidence.py 报 E。
+schema_version: 1
+kind: evidence-table
+ku_id: persons/bodoni-type.md
+ku_type: person
+doc_id: ch08-industrial-revolution
+independence_group: book_ch08-industrial-revolution
+evidence:
+- evidence_id: evd-bodoni-type-001
+  field: 基本信息/身份
+  source_id: ch08-industrial-revolution
+  source_span: L650
+  original_quote: 18世纪意大利最著名的印刷匠贾巴蒂斯塔·博多尼（Giambattista Bodoni, 1740—1813年）同时为这两家机构工作。
+  claim_scope: basic_fact
+  accessed_date: null
+- evidence_id: evd-bodoni-type-002
+  field: 创作过程/机构
+  source_id: ch08-industrial-revolution
+  source_span: L650
+  original_quote: 尽管缺乏类似法国皇室对排字革新的诸多赞助，但是意大利印刷排字工业获得了其他形式的支持，如传道议会发行了一系列宗教书籍并意图在世界范围内传播天主教信条，或是意大利贵族帕尔玛（Parma）公爵成立的私人印刷厂。
+  claim_scope: basic_fact
+  accessed_date: null
+- evidence_id: evd-bodoni-type-003
+  field: 创作过程/字体
+  source_id: ch08-industrial-revolution
+  source_span: L652
+  original_quote: 博多尼设计了约300种字体，其中最出名的是1790年左右以其名字命名的罗马字体。
+  claim_scope: basic_fact
+  accessed_date: null
+- evidence_id: evd-bodoni-type-004
+  field: 创作过程/风格
+  source_id: ch08-industrial-revolution
+  source_span: L652
+  original_quote: 跟随 巴斯克维尔的脚步，他也在字体中采用了极为明显的粗细笔画反差设计，较细的笔画形如字体的衬线细如发丝。
+  claim_scope: source_claim
+  accessed_date: null
+- evidence_id: evd-bodoni-type-005
+  field: 创作过程/风格
+  source_id: ch08-industrial-revolution
+  source_span: L652
+  original_quote: 他还压缩字体以呈现出一种立体感，并且拉伸了字母的上下行部分，即字母中线上线下延伸的竖直笔画。
+  claim_scope: basic_fact
+  accessed_date: null
+- evidence_id: evd-bodoni-type-006
+  field: 评价与研究/传统
+  source_id: ch08-industrial-revolution
+  source_span: L650
+  original_quote: 意大利的工业化进程比德国还要缓慢，意大利在16世纪阿尔都斯·马努蒂乌斯、艾哈德·拉特多特和其他人的引领下形成了浇铸字模、印刷和出版的典型传统。
+  claim_scope: source_claim
+  accessed_date: null

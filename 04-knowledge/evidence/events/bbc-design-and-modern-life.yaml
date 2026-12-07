@@ -1,0 +1,32 @@
+# 证据表 · bbc-design-and-modern-life
+# 生成：scripts/build_evidence.py（evidence_id / source_id / source_span / original_quote 不要手改）
+# 手填：field =「<字段组>/<项目>」，claim_scope = 五级之一
+# 空 field 或空 claim_scope 视为未登记，check_evidence.py 报 E。
+schema_version: 1
+kind: evidence-table
+ku_id: events/bbc-design-and-modern-life.md
+ku_type: event
+doc_id: ch23-britain
+independence_group: book_ch23-britain
+evidence:
+- evidence_id: evd-bbc-design-and-modern-life-001
+  field: 基本信息/时间
+  source_id: ch23-britain
+  source_span: L104
+  original_quote: 1933年，除了伦敦及其分布世界的工作室和办公室的现代家具任务之外，BBC还在其广播节目中开办了“设计与现代生活”的系列收音机谈话节目，这一谈话节目的主题很广泛，从家具、时尚到厨房设计、建筑和城市规划等方面都有。
+  claim_scope: basic_fact
+  accessed_date: null
+- evidence_id: evd-bbc-design-and-modern-life-002
+  field: 创作过程/主张
+  source_id: ch23-britain
+  source_span: L104
+  original_quote: 工业设计协会主张提升设计品质而不仅仅在于某种特别的形式，因而在这个系列节目中占有绝对的传播优势。
+  claim_scope: basic_fact
+  accessed_date: null
+- evidence_id: evd-bbc-design-and-modern-life-003
+  field: 创作过程/主题词
+  source_id: ch23-britain
+  source_span: L104
+  original_quote: 弗兰克·皮克是工业设计协会的主席，他在谈话的总结中反复地提到工业设计协会的“功能适用性”这一主题，这一主题随后成为英国政府努力推广优秀设计的基础和依据。
+  claim_scope: basic_fact
+  accessed_date: null

@@ -1,0 +1,46 @@
+# 证据表 · societe-des-artistes-decorateurs
+# 生成：scripts/build_evidence.py（evidence_id / source_id / source_span / original_quote 不要手改）
+# 手填：field =「<字段组>/<项目>」，claim_scope = 五级之一
+# 空 field 或空 claim_scope 视为未登记，check_evidence.py 报 E。
+schema_version: 1
+kind: evidence-table
+ku_id: institutions/societe-des-artistes-decorateurs.md
+ku_type: institution
+doc_id: ch17-modern-design
+independence_group: book_ch17-modern-design
+evidence:
+- evidence_id: evd-societe-des-artistes-decorateurs-001
+  field: 题名/中文名
+  source_id: ch17-modern-design
+  source_span: L349
+  original_quote: 与德国不同，19世纪的法国实用艺术家不得不为严格的艺术等级制度争取合法性而斗争， 这种制度视家具或时装等实用型设计的位置远低于绘画或雕塑中。
+  claim_scope: basic_fact
+  accessed_date: null
+- evidence_id: evd-societe-des-artistes-decorateurs-002
+  field: 基本信息/倡导
+  source_id: ch17-modern-design
+  source_span: L351
+  original_quote: 开放每年包括装饰艺术在内的艺术沙龙这一主张得到改革家罗杰·马克思（Roger Marx, 1859—1913年）的支持。
+  claim_scope: basic_fact
+  accessed_date: null
+- evidence_id: evd-societe-des-artistes-decorateurs-003
+  field: 创作过程/沙龙
+  source_id: ch17-modern-design
+  source_span: L351
+  original_quote: 通过他的不懈努力，1891年法国国家美术协会（National Society of Beaux-Arts）举办的第一届艺术沙龙上承认了实用艺术产品的价值，之后每年举办的艺术沙龙均如此。
+  claim_scope: basic_fact
+  accessed_date: null
+- evidence_id: evd-societe-des-artistes-decorateurs-004
+  field: 基本信息/成立
+  source_id: ch17-modern-design
+  source_span: L351
+  original_quote: 1894年，由马克思倡导在巴黎举办的装饰艺术大会上，参会者决定成立一个艺术家装饰协会（Société des Artistes Décorateurs），尽管协会的成立一直拖延至1901年。
+  claim_scope: basic_fact
+  accessed_date: null
+- evidence_id: evd-societe-des-artistes-decorateurs-005
+  field: 创作过程/展览
+  source_id: ch17-modern-design
+  source_span: L351
+  original_quote: 该协会在1904年举办了自己的实用艺术展览，随后进行了一系列的展览，这也促成了1925年国际装饰艺术与现代工业展览会（Exposition Internationale des Arts Décoratifs et Industriels Modernes）的举办。
+  claim_scope: basic_fact
+  accessed_date: null

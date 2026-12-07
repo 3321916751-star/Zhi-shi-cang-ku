@@ -1,0 +1,25 @@
+# 证据表 · gauvreau-design-education-legacy
+# 生成：scripts/build_evidence.py（evidence_id / source_id / source_span / original_quote 不要手改）
+# 手填：field =「<字段组>/<项目>」，claim_scope = 五级之一
+# 空 field 或空 claim_scope 视为未登记，check_evidence.py 报 E。
+schema_version: 1
+kind: evidence-table
+ku_id: terms/gauvreau-design-education-legacy.md
+ku_type: term
+doc_id: ch31-commonwealth
+independence_group: book_ch31-commonwealth
+evidence:
+- evidence_id: evd-gauvreau-design-education-legacy-001
+  field: 创作过程/培训
+  source_id: ch31-commonwealth
+  source_span: L69
+  original_quote: 家具学校是培训魁北克家具设计师和未来工业设计师的重要培训地，而作为手工艺设计的推动者以及将小型产业作为魁北克经济战略的重要组成部分理念的倡导者的高夫雷也是同样重要 的。
+  claim_scope: basic_fact
+  accessed_date: null
+- evidence_id: evd-gauvreau-design-education-legacy-002
+  field: 创作过程/资源
+  source_id: ch31-commonwealth
+  source_span: L69
+  original_quote: 在20世纪20年代到30年代期间，魁北克严重依赖于法国装饰艺术和建筑学资源的开发，而对美国的大规模消费生产模式毫无兴趣。
+  claim_scope: basic_fact
+  accessed_date: null

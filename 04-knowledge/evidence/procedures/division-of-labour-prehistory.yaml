@@ -1,0 +1,39 @@
+# 证据表 · division-of-labour-prehistory
+# 生成：scripts/build_evidence.py（evidence_id / source_id / source_span / original_quote 不要手改）
+# 手填：field =「<字段组>/<项目>」，claim_scope = 五级之一
+# 空 field 或空 claim_scope 视为未登记，check_evidence.py 报 E。
+schema_version: 1
+kind: evidence-table
+ku_id: procedures/division-of-labour-prehistory.md
+ku_type: procedure
+doc_id: ch06-renaissance-ottoman
+independence_group: book_ch06-renaissance-ottoman
+evidence:
+- evidence_id: evd-division-of-labour-prehistory-001
+  field: 基本信息/时间
+  source_id: ch06-renaissance-ottoman
+  source_span: L32
+  original_quote: 对发展于工业革命时期的工厂系统来说，劳动分工至关重要，而劳动分工早在其广泛应用于英国工厂系统的一百多年前就已经存在了。
+  claim_scope: source_claim
+  accessed_date: null
+- evidence_id: evd-division-of-labour-prehistory-002
+  field: 步骤/一 先驱
+  source_id: ch06-renaissance-ottoman
+  source_span: L32
+  original_quote: 威廉·佩蒂（William Petty, 1623—1687年）作为爱尔兰奥利弗·克伦威尔军队中的随军医生，是这种劳动分工实践的先驱。
+  claim_scope: basic_fact
+  accessed_date: null
+- evidence_id: evd-division-of-labour-prehistory-003
+  field: 步骤/二 调查
+  source_id: ch06-renaissance-ottoman
+  source_span: L32
+  original_quote: 作为政府数据搜集的支持者，佩蒂组织了一项对爱尔兰的详细调查，他根据人们的技术和专业分配了相应的工作。
+  claim_scope: basic_fact
+  accessed_date: null
+- evidence_id: evd-division-of-labour-prehistory-004
+  field: 步骤/四 拆分
+  source_id: ch06-renaissance-ottoman
+  source_span: L32
+  original_quote: 这不仅包括调查员，也包括调查工具的生产、体现在工坊中的生产工序被拆分为多个分别行动，每部分由不同的工匠专门负责。
+  claim_scope: basic_fact
+  accessed_date: null

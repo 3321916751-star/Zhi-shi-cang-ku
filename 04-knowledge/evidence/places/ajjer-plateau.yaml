@@ -1,0 +1,25 @@
+# 证据表 · ajjer-plateau
+# 生成：scripts/build_evidence.py（evidence_id / source_id / source_span / original_quote 不要手改）
+# 手填：field =「<字段组>/<项目>」，claim_scope = 五级之一
+# 空 field 或空 claim_scope 视为未登记，check_evidence.py 报 E。
+schema_version: 1
+kind: evidence-table
+ku_id: places/ajjer-plateau.md
+ku_type: place
+doc_id: ch01-prehistory
+independence_group: book_ch01-prehistory
+evidence:
+- evidence_id: evd-ajjer-plateau-001
+  field: 分期归属/绝对年代
+  source_id: ch01-prehistory
+  source_span: L126
+  original_quote: 欧洲旧石器时代的洞穴壁画之后，在撒哈拉沙漠特别是阿杰尔高原可以找到这些绘画的最好的例子，它们可以追溯到公元前2500年至公元前1500年。
+  claim_scope: basic_fact
+  accessed_date: null
+- evidence_id: evd-ajjer-plateau-002
+  field: 基本信息/图像内容
+  source_id: ch01-prehistory
+  source_span: L126
+  original_quote: 与拉斯科洞窟壁画和阿尔塔米拉壁画一样，这些图画描绘了人类和动物，但是它们表现的是人类畜牧的情景而不是狩猎的情景，因为到这时，畜牧是北非该地区的重要活动。
+  claim_scope: basic_fact
+  accessed_date: null

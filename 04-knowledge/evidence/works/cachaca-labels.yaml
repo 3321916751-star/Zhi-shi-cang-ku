@@ -1,0 +1,32 @@
+# 证据表 · cachaca-labels
+# 生成：scripts/build_evidence.py（evidence_id / source_id / source_span / original_quote 不要手改）
+# 手填：field =「<字段组>/<项目>」，claim_scope = 五级之一
+# 空 field 或空 claim_scope 视为未登记，check_evidence.py 报 E。
+schema_version: 1
+kind: evidence-table
+ku_id: works/cachaca-labels.md
+ku_type: work
+doc_id: ch29-latin-america-caribbean
+independence_group: book_ch29-latin-america-caribbean
+evidence:
+- evidence_id: evd-cachaca-labels-001
+  field: 创作过程/石版
+  source_id: ch29-latin-america-caribbean
+  source_span: L623
+  original_quote: 补充早期报纸广告的是各种类型的彩色石版印刷物，广告既有海报也有装饰性标签，主要都是为啤酒、香烟和典型的巴西饮料——一种由发酵的甘蔗汁和糖制成的甘蔗酒（cachaça）而设计的。
+  claim_scope: basic_fact
+  accessed_date: null
+- evidence_id: evd-cachaca-labels-002
+  field: 创作过程/数量
+  source_id: ch29-latin-america-caribbean
+  source_span: L623
+  original_quote: 为甘蔗酒所做的标签设计数以百计。
+  claim_scope: basic_fact
+  accessed_date: null
+- evidence_id: evd-cachaca-labels-003
+  field: 创作过程/标志
+  source_id: ch29-latin-america-caribbean
+  source_span: L623
+  original_quote: 其中最著名的是一个犰狳标志，这是为成立于1909年的塔图兹诺（Tatuzinho）酿酒厂设计的（图29.18）。
+  claim_scope: basic_fact
+  accessed_date: null

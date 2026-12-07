@@ -1,0 +1,39 @@
+# 证据表 · taito-oy
+# 生成：scripts/build_evidence.py（evidence_id / source_id / source_span / original_quote 不要手改）
+# 手填：field =「<字段组>/<项目>」，claim_scope = 五级之一
+# 空 field 或空 claim_scope 视为未登记，check_evidence.py 报 E。
+schema_version: 1
+kind: evidence-table
+ku_id: institutions/taito-oy.md
+ku_type: institution
+doc_id: ch26-scandinavia
+independence_group: book_ch26-scandinavia
+evidence:
+- evidence_id: evd-taito-oy-001
+  field: 基本信息/性质
+  source_id: ch26-scandinavia
+  source_span: L254
+  original_quote: 金属产品的领导品牌塔伊托·奥伊是一家由许多工匠、艺术家、工厂主成立于1918年的制造商。
+  claim_scope: basic_fact
+  accessed_date: null
+- evidence_id: evd-taito-oy-002
+  field: 创作过程/人物
+  source_id: ch26-scandinavia
+  source_span: L254
+  original_quote: 它的总设计师和灵魂人物，艺术家和金属匠帕沃·泰内尔（Paavo Tynell, 1890—1973）曾在工业艺术中心学校教授金属艺术，在那里他为塔伊托·奥伊招募了设计师。
+  claim_scope: basic_fact
+  accessed_date: null
+- evidence_id: evd-taito-oy-003
+  field: 创作过程/产品
+  source_id: ch26-scandinavia
+  source_span: L254
+  original_quote: 公司涉猎生产的金属制品范围广泛，从圣保罗教堂的教会用银器到国会大厦的大铜门。
+  claim_scope: basic_fact
+  accessed_date: null
+- evidence_id: evd-taito-oy-004
+  field: 创作过程/产品
+  source_id: ch26-scandinavia
+  source_span: L254
+  original_quote: 20世纪30年代初期Taito主要经营照明灯具，二战后这些灯具成为其独家产品，并且泰内尔参与了很多设计工作。
+  claim_scope: basic_fact
+  accessed_date: null

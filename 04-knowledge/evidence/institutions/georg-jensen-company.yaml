@@ -1,0 +1,39 @@
+# 证据表 · georg-jensen-company
+# 生成：scripts/build_evidence.py（evidence_id / source_id / source_span / original_quote 不要手改）
+# 手填：field =「<字段组>/<项目>」，claim_scope = 五级之一
+# 空 field 或空 claim_scope 视为未登记，check_evidence.py 报 E。
+schema_version: 1
+kind: evidence-table
+ku_id: institutions/georg-jensen-company.md
+ku_type: institution
+doc_id: ch26-scandinavia
+independence_group: book_ch26-scandinavia
+evidence:
+- evidence_id: evd-georg-jensen-company-001
+  field: 基本信息/性质
+  source_id: ch26-scandinavia
+  source_span: L152
+  original_quote: 乔治·詹森凭借其设计的产品在一战前取得的成功（见第17章）加之约翰·罗德和其他设计师的不懈努力确保了詹森公司在整个战争期间的成功。
+  claim_scope: basic_fact
+  accessed_date: null
+- evidence_id: evd-georg-jensen-company-002
+  field: 创作过程/设计师
+  source_id: ch26-scandinavia
+  source_span: L152
+  original_quote: 哈拉尔德·尼尔森（Harald Nielsen, 1892—1977）是在那期间詹森公司一位主要设计师，他设计了简单未加装饰的银茶壶、一些空心 器皿和餐具样式。
+  claim_scope: basic_fact
+  accessed_date: null
+- evidence_id: evd-georg-jensen-company-003
+  field: 创作过程/哈拉尔德作品
+  source_id: ch26-scandinavia
+  source_span: L152
+  original_quote: 他在1927年设计的金字塔餐具成为该公司最畅销的产品之一，这些餐具的显著特点是在每个餐具基座处使用台阶状设计，以此来唤起人们对装饰艺术的回忆。
+  claim_scope: basic_fact
+  accessed_date: null
+- evidence_id: evd-georg-jensen-company-004
+  field: 基本信息/领导人
+  source_id: ch26-scandinavia
+  source_span: L152
+  original_quote: 乔治·詹森于1935年逝世，此后公司由他的儿子耶尔（Jørgen）掌管并继续获得了成功。
+  claim_scope: basic_fact
+  accessed_date: null

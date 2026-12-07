@@ -1,0 +1,32 @@
+# 证据表 · lin-fengmian
+# 生成：scripts/build_evidence.py（evidence_id / source_id / source_span / original_quote 不要手改）
+# 手填：field =「<字段组>/<项目>」，claim_scope = 五级之一
+# 空 field 或空 claim_scope 视为未登记，check_evidence.py 报 E。
+schema_version: 1
+kind: evidence-table
+ku_id: persons/lin-fengmian.md
+ku_type: person
+doc_id: ch35-asia-china-siam
+independence_group: book_ch35-asia-china-siam
+evidence:
+- evidence_id: evd-lin-fengmian-001
+  field: 创作过程/校长
+  source_id: ch35-asia-china-siam
+  source_span: L81
+  original_quote: 林风眠是学校的第一任校长，他与蔡元培一样，认为审美经验是现代生活的重心。
+  claim_scope: basic_fact
+  accessed_date: null
+- evidence_id: evd-lin-fengmian-002
+  field: 创作过程/经历
+  source_id: ch35-asia-china-siam
+  source_span: L81
+  original_quote: 法国与德国的生活令他接触到了最新的现代艺术潮流。
+  claim_scope: basic_fact
+  accessed_date: null
+- evidence_id: evd-lin-fengmian-003
+  field: 创作过程/传播
+  source_id: ch35-asia-china-siam
+  source_span: L81
+  original_quote: 在法国，他曾担任1925年巴黎世博会中国展的组织者，到了杭州之后，他在对学生进行中国传统艺术的训练时继续推动现代的表达形式，设计系的一些教授都曾在法国学习，他们通过课程向学生介绍了装饰艺术风格，这一风格也明显地表现在学生们的漆器装饰和发表于上海流行杂志上的字体设计与广告插画中。
+  claim_scope: basic_fact
+  accessed_date: null

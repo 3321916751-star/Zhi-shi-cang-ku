@@ -1,0 +1,39 @@
+# 证据表 · german-wartime-posters
+# 生成：scripts/build_evidence.py（evidence_id / source_id / source_span / original_quote 不要手改）
+# 手填：field =「<字段组>/<项目>」，claim_scope = 五级之一
+# 空 field 或空 claim_scope 视为未登记，check_evidence.py 报 E。
+schema_version: 1
+kind: evidence-table
+ku_id: terms/german-wartime-posters.md
+ku_type: term
+doc_id: ch19-first-world-war
+independence_group: book_ch19-first-world-war
+evidence:
+- evidence_id: evd-german-wartime-posters-001
+  field: 评价与研究/定位
+  source_id: ch19-first-world-war
+  source_span: L90
+  original_quote: 尽管其整体宣传力度不如协约国的有效，但是德国为战时海报树立了国家最高标准。
+  claim_scope: basic_fact
+  accessed_date: null
+- evidence_id: evd-german-wartime-posters-002
+  field: 基本信息/委托
+  source_id: ch19-first-world-war
+  source_span: L90
+  original_quote: 这些人中很多是由海报之友协会委托的，该协会在战前推广了“适当的海报派”运动。
+  claim_scope: basic_fact
+  accessed_date: null
+- evidence_id: evd-german-wartime-posters-003
+  field: 创作过程/设计师
+  source_id: ch19-first-world-war
+  source_span: L90
+  original_quote: 宣传海报的主要设计师包括卢西恩·伯恩哈德、汉斯·鲁迪·尔特、朱利叶斯·给普开斯、路易斯·奥本海姆和路德维希·霍尔维恩，他们在广告领域的成就都很突出。
+  claim_scope: basic_fact
+  accessed_date: null
+- evidence_id: evd-german-wartime-posters-004
+  field: 创作过程/主题
+  source_id: ch19-first-world-war
+  source_span: L92
+  original_quote: 德国海报宣传了各种针对囚徒和战争伤残人士的债券、U型潜艇与基金。
+  claim_scope: basic_fact
+  accessed_date: null

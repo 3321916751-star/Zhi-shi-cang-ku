@@ -1,0 +1,67 @@
+# 证据表 · mckay-harvester-company
+# 生成：scripts/build_evidence.py（evidence_id / source_id / source_span / original_quote 不要手改）
+# 手填：field =「<字段组>/<项目>」，claim_scope = 五级之一
+# 空 field 或空 claim_scope 视为未登记，check_evidence.py 报 E。
+schema_version: 1
+kind: evidence-table
+ku_id: institutions/mckay-harvester-company.md
+ku_type: institution
+doc_id: ch31-commonwealth
+independence_group: book_ch31-commonwealth
+evidence:
+- evidence_id: evd-mckay-harvester-company-001
+  field: 创作过程/市场
+  source_id: ch31-commonwealth
+  source_span: L289
+  original_quote: 澳大利亚公司不断发展农用设备，以服务广大的农村市场。
+  claim_scope: basic_fact
+  accessed_date: null
+- evidence_id: evd-mckay-harvester-company-002
+  field: 创作过程/麦克凯
+  source_id: ch31-commonwealth
+  source_span: L289
+  original_quote: 19世纪成功制造“阳光收割机”（Sunshine Harvester）的H.V.麦克凯公司（H.V. McKay），也在持续扩大其公司规模。
+  claim_scope: basic_fact
+  accessed_date: null
+- evidence_id: evd-mckay-harvester-company-003
+  field: 创作过程/收购
+  source_id: ch31-commonwealth
+  source_span: L289
+  original_quote: 1904年，麦克凯收购了生产谷物条播机和脱皮机的布雷布设备公司（Braybrook Implement Company）。
+  claim_scope: basic_fact
+  accessed_date: null
+- evidence_id: evd-mckay-harvester-company-004
+  field: 创作过程/专利
+  source_id: ch31-commonwealth
+  source_span: L298
+  original_quote: 1916年左右，它又买下了自学农场设备（self-taught farm equipment）的设计师海德利·史派勒·泰勒（Headlie Shipard Taylor, 1863—1957）发明的某个机器的专利权。
+  claim_scope: basic_fact
+  accessed_date: null
+- evidence_id: evd-mckay-harvester-company-005
+  field: 创作过程/泰勒
+  source_id: ch31-commonwealth
+  source_span: L298
+  original_quote: 1910年，泰勒获得了自己的第一个专利——一个改良版的脱皮机，随后他又设计了一个后续版本，能够比其他机器更好地收割被风暴损坏的作物。
+  claim_scope: basic_fact
+  accessed_date: null
+- evidence_id: evd-mckay-harvester-company-006
+  field: 创作过程/设计
+  source_id: ch31-commonwealth
+  source_span: L298
+  original_quote: 这个机器有着一个极富特点的梳齿耙禾器，其长长的梳齿与一把往复运动式切割刀具和两个螺旋组合在一起，可以将收割的谷物从耙禾器传送到升降机里。
+  claim_scope: basic_fact
+  accessed_date: null
+- evidence_id: evd-mckay-harvester-company-007
+  field: 创作过程/生产
+  source_id: ch31-commonwealth
+  source_span: L298
+  original_quote: 麦克凯公司让泰勒负责这台机器的生产，很快机器的产量便从1916年的6台增长到两年后的325台。
+  claim_scope: basic_fact
+  accessed_date: null
+- evidence_id: evd-mckay-harvester-company-008
+  field: 创作过程/灾害
+  source_id: ch31-commonwealth
+  source_span: L298
+  original_quote: 1920年，农作物遭受暴风雨灾害使得机器的产量再次攀升。
+  claim_scope: basic_fact
+  accessed_date: null

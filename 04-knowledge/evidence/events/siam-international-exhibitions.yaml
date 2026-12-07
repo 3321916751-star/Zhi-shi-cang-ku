@@ -1,0 +1,26 @@
+# 证据表 · siam-international-exhibitions
+# 生成：scripts/build_evidence.py（evidence_id / source_id / source_span / original_quote 不要手改）
+# 手填：field =「<字段组>/<项目>」，claim_scope = 五级之一
+# 空 field 或空 claim_scope 视为未登记，check_evidence.py 报 E。
+schema_version: 1
+kind: evidence-table
+ku_id: events/siam-international-exhibitions.md
+ku_type: event
+doc_id: ch35-asia-china-siam
+independence_group: book_ch35-asia-china-siam
+evidence:
+- evidence_id: evd-siam-international-exhibitions-001
+  field: 创作过程/参展
+  source_id: ch35-asia-china-siam
+  source_span: L350
+  original_quote: 在国王的推动下，暹罗还参加了国外的展览会，这些展览推广了暹罗的艺术与手工艺，其中包括1911年的图灵博览会（Turin Exhibition）、1914年的莱比锡国际博览会（Leipzig International Exhibition），以及1915年旧金山的巴拿马国际博览会（San Francisco's Panama Pacific International
+    Exhibition），所有的暹罗展馆都以传统风格建造。
+  claim_scope: basic_fact
+  accessed_date: null
+- evidence_id: evd-siam-international-exhibitions-002
+  field: 创作过程/意义
+  source_id: ch35-asia-china-siam
+  source_span: L350
+  original_quote: 这个国家在展览中存在的意义是极为显著的，因为当时暹罗的邻国不仅是殖民地，还几乎都被欧洲掌握着，在展览中没有其他亚洲国家能够与日本并肩。
+  claim_scope: basic_fact
+  accessed_date: null

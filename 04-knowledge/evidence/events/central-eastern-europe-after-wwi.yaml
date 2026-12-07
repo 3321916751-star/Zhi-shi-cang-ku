@@ -1,0 +1,32 @@
+# 证据表 · central-eastern-europe-after-wwi
+# 生成：scripts/build_evidence.py（evidence_id / source_id / source_span / original_quote 不要手改）
+# 手填：field =「<字段组>/<项目>」，claim_scope = 五级之一
+# 空 field 或空 claim_scope 视为未登记，check_evidence.py 报 E。
+schema_version: 1
+kind: evidence-table
+ku_id: events/central-eastern-europe-after-wwi.md
+ku_type: event
+doc_id: ch25-central-eastern-europe
+independence_group: book_ch25-central-eastern-europe
+evidence:
+- evidence_id: evd-central-eastern-europe-after-wwi-001
+  field: 基本信息/性质
+  source_id: ch25-central-eastern-europe
+  source_span: L7
+  original_quote: 随着奥匈帝国、德意志帝国和俄罗斯帝国的破裂，波希米亚、摩拉维亚、斯洛伐克、罗塞尼亚和西里西亚的一小部分合并成为捷克斯洛伐克；匈牙利于1920年恢复了以前的君主制，在经历了一场短暂的共产主义政变后由摄政王统治，而奥地利成为一个独立的共和国。
+  claim_scope: basic_fact
+  accessed_date: null
+- evidence_id: evd-central-eastern-europe-after-wwi-002
+  field: 创作过程/工业
+  source_id: ch25-central-eastern-europe
+  source_span: L9
+  original_quote: 除去战前就具有雄厚工业基础的捷克斯洛伐克，这些新国家均以农业为主导产业，并艰难地向工业化目标迈进。
+  claim_scope: basic_fact
+  accessed_date: null
+- evidence_id: evd-central-eastern-europe-after-wwi-003
+  field: 创作过程/占比
+  source_id: ch25-central-eastern-europe
+  source_span: L9
+  original_quote: 即使到了1938年，中东欧工业总产量也仅占欧洲的 $8\%$ ，且其中至少有三分之一来自捷克斯洛伐克。
+  claim_scope: basic_fact
+  accessed_date: null

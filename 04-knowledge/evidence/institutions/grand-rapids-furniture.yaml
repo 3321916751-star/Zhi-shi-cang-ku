@@ -1,0 +1,46 @@
+# 证据表 · grand-rapids-furniture
+# 生成：scripts/build_evidence.py（evidence_id / source_id / source_span / original_quote 不要手改）
+# 手填：field =「<字段组>/<项目>」，claim_scope = 五级之一
+# 空 field 或空 claim_scope 视为未登记，check_evidence.py 报 E。
+schema_version: 1
+kind: evidence-table
+ku_id: institutions/grand-rapids-furniture.md
+ku_type: institution
+doc_id: ch13-united-states
+independence_group: book_ch13-united-states
+evidence:
+- evidence_id: evd-grand-rapids-furniture-001
+  field: 题名/中文名
+  source_id: ch13-united-states
+  source_span: L204
+  original_quote: 其生产中心是密歇根州的大急流城。
+  claim_scope: basic_fact
+  accessed_date: null
+- evidence_id: evd-grand-rapids-furniture-002
+  field: 基本信息/优势
+  source_id: ch13-united-states
+  source_span: L204
+  original_quote: 这里有富饶的材用林地，附近还有河流，可以用来发电。
+  claim_scope: basic_fact
+  accessed_date: null
+- evidence_id: evd-grand-rapids-furniture-003
+  field: 创作过程/企业
+  source_id: ch13-united-states
+  source_span: L204
+  original_quote: 大急流城在内战之后建立的第一个大型的家具企业就是凤凰制造公司（Phoenix Manufacturing Company），它由威廉·伯基（WilliamBerke，生卒年不详）创建于1868年。
+  claim_scope: basic_fact
+  accessed_date: null
+- evidence_id: evd-grand-rapids-furniture-004
+  field: 创作过程/生产
+  source_id: ch13-united-states
+  source_span: L204
+  original_quote: 大急流城的这些公司生产了所有的历史和当代样式的家具，并且充当了全国商业利润的领头羊。
+  claim_scope: basic_fact
+  accessed_date: null
+- evidence_id: evd-grand-rapids-furniture-005
+  field: 创作过程/交易会
+  source_id: ch13-united-states
+  source_span: L204
+  original_quote: 在70年代，买家们开始光顾大急流城的工厂，这推动了该城每半年举办一次家具交易会，从而大大促进了贸易的发展。
+  claim_scope: basic_fact
+  accessed_date: null

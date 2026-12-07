@@ -1,0 +1,39 @@
+# 证据表 · les-demoiselles-d-avignon
+# 生成：scripts/build_evidence.py（evidence_id / source_id / source_span / original_quote 不要手改）
+# 手填：field =「<字段组>/<项目>」，claim_scope = 五级之一
+# 空 field 或空 claim_scope 视为未登记，check_evidence.py 报 E。
+schema_version: 1
+kind: evidence-table
+ku_id: works/les-demoiselles-d-avignon.md
+ku_type: work
+doc_id: ch18-avant-garde
+independence_group: book_ch18-avant-garde
+evidence:
+- evidence_id: evd-les-demoiselles-d-avignon-001
+  field: 基本信息/年份
+  source_id: ch18-avant-garde
+  source_span: L68
+  original_quote: 对很多学者而言，毕加索1906年创作的绘画作品《亚维农的少女》（Les Demoiselles d'Avignon）首次为深层次的立体主义技巧提供一个基础。
+  claim_scope: basic_fact
+  accessed_date: null
+- evidence_id: evd-les-demoiselles-d-avignon-002
+  field: 创作过程/技法
+  source_id: ch18-avant-garde
+  source_span: L68
+  original_quote: 他所呈现的是五个来自巴塞罗那红灯区的妓女，毕加索用多切面的方法描绘女性的身体，并把她们置于棱角分明的背景中。
+  claim_scope: basic_fact
+  accessed_date: null
+- evidence_id: evd-les-demoiselles-d-avignon-003
+  field: 创作过程/技法
+  source_id: ch18-avant-garde
+  source_span: L68
+  original_quote: 这幅画用了不止一种透视画法，毕加索把对一个女性直接的视图和一张小桌子的部分俯视图结合起来。
+  claim_scope: basic_fact
+  accessed_date: null
+- evidence_id: evd-les-demoiselles-d-avignon-004
+  field: 创作过程/图像元素
+  source_id: ch18-avant-garde
+  source_span: L68
+  original_quote: 他同时在画中混合了几张抽象的非洲面具，其中一张是正面图，然而面具下的身体部分则是人的背部图。
+  claim_scope: basic_fact
+  accessed_date: null

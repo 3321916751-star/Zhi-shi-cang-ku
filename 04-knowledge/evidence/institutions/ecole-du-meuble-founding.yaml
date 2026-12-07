@@ -1,0 +1,32 @@
+# 证据表 · ecole-du-meuble-founding
+# 生成：scripts/build_evidence.py（evidence_id / source_id / source_span / original_quote 不要手改）
+# 手填：field =「<字段组>/<项目>」，claim_scope = 五级之一
+# 空 field 或空 claim_scope 视为未登记，check_evidence.py 报 E。
+schema_version: 1
+kind: evidence-table
+ku_id: institutions/ecole-du-meuble-founding.md
+ku_type: institution
+doc_id: ch31-commonwealth
+independence_group: book_ch31-commonwealth
+evidence:
+- evidence_id: evd-ecole-du-meuble-founding-001
+  field: 创作过程/回归
+  source_id: ch31-commonwealth
+  source_span: L49
+  original_quote: 1929年，高夫雷回到蒙特利尔，并于1930年成为技术学校（École Technique）细木家具专业的教授。
+  claim_scope: basic_fact
+  accessed_date: null
+- evidence_id: evd-ecole-du-meuble-founding-002
+  field: 创作过程/创办
+  source_id: ch31-commonwealth
+  source_span: L49
+  original_quote: 同年，他和省书记（Provincial Secretary）路易斯·基歇尔·大卫（Louis Athanase-Davi, 1882—1953）一同创办了家具学院（École du Meuble），刚开始时作为技术学校的一个系，仅有三名学生。
+  claim_scope: basic_fact
+  accessed_date: null
+- evidence_id: evd-ecole-du-meuble-founding-003
+  field: 创作过程/规划
+  source_id: ch31-commonwealth
+  source_span: L49
+  original_quote: 高夫雷和基歇尔·大卫在一个开发魁北克工业的更大项目中通盘考虑了这所学校的前景。
+  claim_scope: basic_fact
+  accessed_date: null

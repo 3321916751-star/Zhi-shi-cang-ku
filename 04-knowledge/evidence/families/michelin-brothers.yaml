@@ -1,0 +1,32 @@
+# 证据表 · michelin-brothers
+# 生成：scripts/build_evidence.py（evidence_id / source_id / source_span / original_quote 不要手改）
+# 手填：field =「<字段组>/<项目>」，claim_scope = 五级之一
+# 空 field 或空 claim_scope 视为未登记，check_evidence.py 报 E。
+schema_version: 1
+kind: evidence-table
+ku_id: families/michelin-brothers.md
+ku_type: family
+doc_id: ch17-modern-design
+independence_group: book_ch17-modern-design
+evidence:
+- evidence_id: evd-michelin-brothers-001
+  field: 题名/中文名
+  source_id: ch17-modern-design
+  source_span: L42
+  original_quote: 在随后一年的另一场竞赛中，最终夺冠的是1888年接手家族橡胶公司的爱德华·米其林（Édouard Michelin, 1859—1940年）和安德烈·米其林（André Michelin, 1853—1931年）。
+  claim_scope: basic_fact
+  accessed_date: null
+- evidence_id: evd-michelin-brothers-002
+  field: 创作过程/轮胎
+  source_id: ch17-modern-design
+  source_span: L42
+  original_quote: 米其林兄弟是首批在汽车上使用充气轮胎的人，在1895年这场比赛之后，勒瓦所公司以及法国其他的汽车公司都开始用充气轮胎取代之前的实心橡胶轮胎。
+  claim_scope: basic_fact
+  accessed_date: null
+- evidence_id: evd-michelin-brothers-003
+  field: 创作过程/推广
+  source_id: ch17-modern-design
+  source_span: L42
+  original_quote: 数年之后，充气轮胎成为法国汽车的标准配置。
+  claim_scope: basic_fact
+  accessed_date: null

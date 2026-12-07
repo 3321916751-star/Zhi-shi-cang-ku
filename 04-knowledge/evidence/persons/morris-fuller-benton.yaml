@@ -1,0 +1,46 @@
+# 证据表 · morris-fuller-benton
+# 生成：scripts/build_evidence.py（evidence_id / source_id / source_span / original_quote 不要手改）
+# 手填：field =「<字段组>/<项目>」，claim_scope = 五级之一
+# 空 field 或空 claim_scope 视为未登记，check_evidence.py 报 E。
+schema_version: 1
+kind: evidence-table
+ku_id: persons/morris-fuller-benton.md
+ku_type: person
+doc_id: ch17-modern-design
+independence_group: book_ch17-modern-design
+evidence:
+- evidence_id: evd-morris-fuller-benton-001
+  field: 题名/中文名
+  source_id: ch17-modern-design
+  source_span: L674
+  original_quote: 为了帮助他工作，本顿雇用了自己的儿子莫里斯·福勒·本顿（Morris Fuller Benton, 1872—1948年），小本顿在1898年当上部门的主管。
+  claim_scope: basic_fact
+  accessed_date: null
+- evidence_id: evd-morris-fuller-benton-002
+  field: 创作过程/数量
+  source_id: ch17-modern-design
+  source_span: L674
+  original_quote: 小本顿把毕生事业都献给了美国文字创建公司，他设计了超过260种字体。
+  claim_scope: basic_fact
+  accessed_date: null
+- evidence_id: evd-morris-fuller-benton-003
+  field: 创作过程/标准化
+  source_id: ch17-modern-design
+  source_span: L674
+  original_quote: 开始他的任务是标准化来自各个铸造厂不同大小和样式的字体。
+  claim_scope: basic_fact
+  accessed_date: null
+- evidence_id: evd-morris-fuller-benton-004
+  field: 创作过程/字体
+  source_id: ch17-modern-design
+  source_span: L737
+  original_quote: 在本顿设计的字体中，其中一个用得最久的是富兰克林哥特风字体，它对19世纪传统英格兰没有衬线的字体进行现代化改良（图17.29）。
+  claim_scope: basic_fact
+  accessed_date: null
+- evidence_id: evd-morris-fuller-benton-005
+  field: 创作过程/字体
+  source_id: ch17-modern-design
+  source_span: L739
+  original_quote: 除几个新的书写系统和罗马字体（如1908年的商业字体和1914年的纪念版字体）外，在1911年，本顿还创作了一种新颖的字体，叫奥沃字体（Hobo）。
+  claim_scope: basic_fact
+  accessed_date: null

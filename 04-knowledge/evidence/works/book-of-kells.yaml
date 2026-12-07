@@ -1,0 +1,53 @@
+# 证据表 · book-of-kells
+# 生成：scripts/build_evidence.py（evidence_id / source_id / source_span / original_quote 不要手改）
+# 手填：field =「<字段组>/<项目>」，claim_scope = 五级之一
+# 空 field 或空 claim_scope 视为未登记，check_evidence.py 报 E。
+schema_version: 1
+kind: evidence-table
+ku_id: works/book-of-kells.md
+ku_type: work
+doc_id: ch04-medieval-islamic
+independence_group: book_ch04-medieval-islamic
+evidence:
+- evidence_id: evd-book-of-kells-001
+  field: 基本信息/类别
+  source_id: ch04-medieval-islamic
+  source_span: L118
+  original_quote: 装饰精美的圣经，尤其是福音书，是中世纪早期最突出的艺术表达案例。
+  claim_scope: source_claim
+  accessed_date: null
+- evidence_id: evd-book-of-kells-002
+  field: 题名/本章称谓
+  source_id: ch04-medieval-islamic
+  source_span: L118
+  original_quote: 其中，令人印象最为深刻的一本图书是《凯尔经》。
+  claim_scope: entity_identity_only
+  accessed_date: null
+- evidence_id: evd-book-of-kells-003
+  field: 基本信息/编撰时间
+  source_id: ch04-medieval-islamic
+  source_span: L118
+  original_quote: 这本书可能于8世纪在苏格兰爱奥那（Iona）岛上的修道院编撰完成，并于一个世纪后传入凯尔斯的爱尔兰修道院。
+  claim_scope: basic_fact
+  accessed_date: null
+- evidence_id: evd-book-of-kells-004
+  field: 创作过程/代表页
+  source_id: ch04-medieval-islamic
+  source_span: L118
+  original_quote: 这本福音书介绍马太福音的Chi Rho Iota那页，以复杂且精巧的大写字母为特色，其复杂程度堪比伊斯兰教的地毯（彩图7）。
+  claim_scope: basic_fact
+  accessed_date: null
+- evidence_id: evd-book-of-kells-005
+  field: 创作过程/图文关系
+  source_id: ch04-medieval-islamic
+  source_span: L118
+  original_quote: 这些大写字母与插图结合，书页上的文字用小写字母书写并辅以装饰。
+  claim_scope: basic_fact
+  accessed_date: null
+- evidence_id: evd-book-of-kells-006
+  field: 版本与存世/同类写本
+  source_id: ch04-medieval-islamic
+  source_span: L118
+  original_quote: 在《凯尔经》《杜若经》（Book of Durrow）和《林迪斯法恩福音书》（Lindisfarne Gospels）等其他凯尔特福音书中，饰稿员达到了他们艺术水平的顶峰。
+  claim_scope: basic_fact
+  accessed_date: null

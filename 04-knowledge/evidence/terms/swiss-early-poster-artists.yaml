@@ -1,0 +1,32 @@
+# 证据表 · swiss-early-poster-artists
+# 生成：scripts/build_evidence.py（evidence_id / source_id / source_span / original_quote 不要手改）
+# 手填：field =「<字段组>/<项目>」，claim_scope = 五级之一
+# 空 field 或空 claim_scope 视为未登记，check_evidence.py 报 E。
+schema_version: 1
+kind: evidence-table
+ku_id: terms/swiss-early-poster-artists.md
+ku_type: term
+doc_id: ch24-western-southern-europe
+independence_group: book_ch24-western-southern-europe
+evidence:
+- evidence_id: evd-swiss-early-poster-artists-001
+  field: 创作过程/先驱
+  source_id: ch24-western-southern-europe
+  source_span: L488
+  original_quote: 瑞士艺术家费迪南德·霍德勒（Ferdinand Hodler, 1853—1918）1904年为其在维也纳分离派展览馆大厅举办的画展创作了一幅醒目的海报，这幅海报引起了本国第一批海报设计师的兴趣。
+  claim_scope: basic_fact
+  accessed_date: null
+- evidence_id: evd-swiss-early-poster-artists-002
+  field: 创作过程/艺术家
+  source_id: ch24-western-southern-europe
+  source_span: L488
+  original_quote: 这其中有库诺·艾米特（Cuno Amiet, 1868—1961）、奥古斯托·贾科梅蒂（Augusto Giacometti, 1877—1947）以及埃米尔·卡蒂诺克斯（Émile Cardinaux, 1877—1936）。
+  claim_scope: basic_fact
+  accessed_date: null
+- evidence_id: evd-swiss-early-poster-artists-003
+  field: 评价与研究/定位
+  source_id: ch24-western-southern-europe
+  source_span: L488
+  original_quote: 这些艺术家的海报主要是添加文案的绘画，它们的主题主要是文化而非商业。
+  claim_scope: basic_fact
+  accessed_date: null

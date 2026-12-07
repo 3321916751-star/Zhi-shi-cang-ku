@@ -1,0 +1,32 @@
+# 证据表 · beatrice-warde
+# 生成：scripts/build_evidence.py（evidence_id / source_id / source_span / original_quote 不要手改）
+# 手填：field =「<字段组>/<项目>」，claim_scope = 五级之一
+# 空 field 或空 claim_scope 视为未登记，check_evidence.py 报 E。
+schema_version: 1
+kind: evidence-table
+ku_id: persons/beatrice-warde.md
+ku_type: person
+doc_id: ch23-britain
+independence_group: book_ch23-britain
+evidence:
+- evidence_id: evd-beatrice-warde-001
+  field: 基本信息/身份
+  source_id: ch23-britain
+  source_span: L376
+  original_quote: 通过杂志《蒙纳纪事》（Monotype Recorder）的影响提升了自身的声誉，蒙纳公司 的活动传递到大众之中，《蒙纳纪事》这本杂志是由美国印刷学者比阿特莉斯·沃德（Beatrice Warde, 1900—1969）从1927年开始编辑的。
+  claim_scope: basic_fact
+  accessed_date: null
+- evidence_id: evd-beatrice-warde-002
+  field: 创作过程/任职
+  source_id: ch23-britain
+  source_span: L376
+  original_quote: 两年之后，沃德成为蒙纳公司的外宣经理，他继续写了不少关于印刷方面的文章。
+  claim_scope: basic_fact
+  accessed_date: null
+- evidence_id: evd-beatrice-warde-003
+  field: 创作过程/文章
+  source_id: ch23-britain
+  source_span: L376
+  original_quote: 1932年，他在《印刷是无形的》这篇文章中把好的印刷比作水晶玻璃的透明性。
+  claim_scope: basic_fact
+  accessed_date: null

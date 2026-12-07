@@ -1,0 +1,32 @@
+# 证据表 · privat-livemont
+# 生成：scripts/build_evidence.py（evidence_id / source_id / source_span / original_quote 不要手改）
+# 手填：field =「<字段组>/<项目>」，claim_scope = 五级之一
+# 空 field 或空 claim_scope 视为未登记，check_evidence.py 报 E。
+schema_version: 1
+kind: evidence-table
+ku_id: persons/privat-livemont.md
+ku_type: person
+doc_id: ch12-art-nouveau
+independence_group: book_ch12-art-nouveau
+evidence:
+- evidence_id: evd-privat-livemont-001
+  field: 题名/中文名
+  source_id: ch12-art-nouveau
+  source_span: L115
+  original_quote: 虽然学者们经常把曾在巴黎学习艺术的普瑞沃特·利弗曼特看作是穆夏的追随者，事实上他形成了自己的丰富构图，这种构图几乎总是以一个有魅力的女子为特征，这一特色又因为他对平板石印技术的深刻认识而提升。
+  claim_scope: basic_fact
+  accessed_date: null
+- evidence_id: evd-privat-livemont-002
+  field: 创作过程/题材
+  source_id: ch12-art-nouveau
+  source_span: L115
+  original_quote: 他海报的广告对象包括香烟、酒、可可，以及用于紧身胸衣上的香水和煤气灯等所有东西。
+  claim_scope: basic_fact
+  accessed_date: null
+- evidence_id: evd-privat-livemont-003
+  field: 创作过程/题材
+  source_id: ch12-art-nouveau
+  source_span: L125
+  original_quote: 他为Rajah咖啡所设计的海报上展示了一个身着戏剧服装的女人手拿一杯咖啡，咖啡的热气形成了产品名字（图12.06）。
+  claim_scope: basic_fact
+  accessed_date: null

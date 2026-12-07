@@ -1,0 +1,32 @@
+# 证据表 · cuba-platt-amendment
+# 生成：scripts/build_evidence.py（evidence_id / source_id / source_span / original_quote 不要手改）
+# 手填：field =「<字段组>/<项目>」，claim_scope = 五级之一
+# 空 field 或空 claim_scope 视为未登记，check_evidence.py 报 E。
+schema_version: 1
+kind: evidence-table
+ku_id: events/cuba-platt-amendment.md
+ku_type: event
+doc_id: ch29-latin-america-caribbean
+independence_group: book_ch29-latin-america-caribbean
+evidence:
+- evidence_id: evd-cuba-platt-amendment-001
+  field: 创作过程/独立
+  source_id: ch29-latin-america-caribbean
+  source_span: L44
+  original_quote: 西班牙和美国于1898年12月签署的《巴黎条约》（The Treaty of Paris），承认了古巴的自主地位，但随后古巴被美国占领，直到1902年，古巴人同意将普拉特修正案（The Platt Amendment）附加到其宪法，美国才离开。
+  claim_scope: basic_fact
+  accessed_date: null
+- evidence_id: evd-cuba-platt-amendment-002
+  field: 创作过程/修正案
+  source_id: ch29-latin-america-caribbean
+  source_span: L44
+  original_quote: 1934年之前，该修正案一直享有法律效应。
+  claim_scope: basic_fact
+  accessed_date: null
+- evidence_id: evd-cuba-platt-amendment-003
+  field: 创作过程/干预
+  source_id: ch29-latin-america-caribbean
+  source_span: L44
+  original_quote: 只要觉得美国公民的财产和权利受到了威胁，该修正案便允许美国随时军事干预古巴。
+  claim_scope: basic_fact
+  accessed_date: null

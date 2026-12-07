@@ -1,0 +1,2161 @@
+doc_id: ch04-medieval-islamic
+generated_by: scripts/scan_candidates.py
+rule: 词形信号只用于召回；type_hint 不构成类型判断，见 decisions.yaml
+counts:
+  candidates: 139
+candidates:
+- name: 《古兰经》
+  name_en: ''
+  names_in_text:
+  - 《古兰经》
+  type_hint: publication
+  hint_by:
+  - 书名号
+  segments:
+  - c04.s08.p01
+  - c04.s08.p03
+  - c04.s08.p05
+  - c04.s08.p06
+  - c04.s08.p07
+  lines:
+  - 153
+  - 157
+  - 161
+  - 163
+  - 165
+  sample_sentence: 7世纪初期，随着罗马帝国的衰落，基督教兴起并不断扩张。
+  mentions: 6
+  status: candidate
+  figures: []
+- name: 《凯尔经》
+  name_en: ''
+  names_in_text:
+  - 《凯尔经》
+  type_hint: publication
+  hint_by:
+  - 书名号
+  segments:
+  - c04.s05.p02
+  lines:
+  - 118
+  sample_sentence: 装饰精美的圣经，尤其是福音书，是中世纪早期最突出的艺术表达案例。
+  mentions: 2
+  status: candidate
+  figures: []
+- name: 《战争防御工事》
+  name_en: ''
+  names_in_text:
+  - 《战争防御工事》
+  type_hint: publication
+  hint_by:
+  - 书名号
+  segments:
+  - c04.s03.p10
+  lines:
+  - 32
+  sample_sentence: 15世纪出版了一些早期关于枪支结构的手册，值得一提的是康拉德·凯泽（Konrad Keyser）的《战争防御工事》（Bellifortis），它涵盖了广阔的军事
+  mentions: 2
+  status: candidate
+  figures: []
+- name: 《精巧装置之书》
+  name_en: ''
+  names_in_text:
+  - 《精巧装置之书》
+  type_hint: publication
+  hint_by:
+  - 书名号
+  segments:
+  - c04.s10.p02
+  - c04.s10.p04
+  lines:
+  - 199
+  - 203
+  sample_sentence: Shakir, 810—873年）活跃在几何学和数学领域。
+  mentions: 2
+  status: candidate
+  figures: []
+- name: 《贝里公爵的豪华时祷书》
+  name_en: ''
+  names_in_text:
+  - 《贝里公爵的豪华时祷书》
+  type_hint: publication
+  hint_by:
+  - 书名号
+  segments:
+  - c04.s05.p05
+  lines:
+  - 131
+  sample_sentence: 15 世纪早期法国贝里公爵（Duc du Berry）开办的书写室便是一个很好的例子。
+  mentions: 2
+  status: candidate
+  figures: []
+- name: 中世纪时期
+  name_en: ''
+  names_in_text:
+  - 中世纪时期
+  type_hint: term
+  hint_by:
+  - 词尾「时期」
+  segments:
+  - c04.s03.p11
+  - c04.s06.p01
+  lines:
+  - 34
+  - 145
+  sample_sentence: 中世纪时期，铁的可用性提高在很大程度上也推动了新型农用工具的出现。
+  mentions: 2
+  status: candidate
+  figures: []
+- name: 亨利·皮雷纳
+  name_en: Henri Pirenne
+  names_in_text:
+  - 亨利·皮雷纳
+  - Henri Pirenne
+  type_hint: person
+  hint_by:
+  - 中文名+括号英文名
+  segments:
+  - c04.s03.p06
+  - c04.s12.p01
+  lines:
+  - 24
+  - 229
+  sample_sentence: 然而，资本主义经济的雏形出现得更早些。
+  mentions: 2
+  status: candidate
+  figures: []
+- name: 科学技术
+  name_en: ''
+  names_in_text:
+  - 科学技术
+  type_hint: procedure
+  hint_by:
+  - 词尾「技术」
+  segments:
+  - c04.s01.p01
+  - c04.s03.p04
+  lines:
+  - 8
+  - 20
+  sample_sentence: 近些年，新的史学研究认为，欧洲与同期发展的世界其他地方存在较为密切的关系。
+  mentions: 2
+  status: candidate
+  figures: []
+- name: 罗马时代
+  name_en: ''
+  names_in_text:
+  - 罗马时代
+  type_hint: term
+  hint_by:
+  - 词尾「时代」
+  segments:
+  - c04.s05.p06
+  - c04.s06.p01
+  lines:
+  - 133
+  - 145
+  sample_sentence: 泥金手抄本的抄写员需要统一字母样式， 以便于快速构建文本和提高书写流畅度。
+  mentions: 2
+  status: candidate
+  figures: []
+- name: 黄金时代
+  name_en: ''
+  names_in_text:
+  - 黄金时代
+  type_hint: term
+  hint_by:
+  - 词尾「时代」
+  segments:
+  - c04.s09.p01
+  - c04.s10.p01
+  lines:
+  - 183
+  - 197
+  sample_sentence: 金属器物，主要材质是青铜或黄铜，在伊斯兰社会得到广泛使用。
+  mentions: 2
+  status: candidate
+  figures: []
+- name: 《中世纪城市》
+  name_en: ''
+  names_in_text:
+  - 《中世纪城市》
+  type_hint: publication
+  hint_by:
+  - 书名号
+  segments:
+  - c04.s12.p01
+  lines:
+  - 229
+  sample_sentence: 对于研究中世纪欧洲，小林恩·怀特（Lynn White Jr.）的《中世纪科技和社会变革》（Medieval Technology and Social Cha
+  mentions: 1
+  status: candidate
+  figures: []
+- name: 《中世纪机器：中世纪工业革命》
+  name_en: ''
+  names_in_text:
+  - 《中世纪机器：中世纪工业革命》
+  type_hint: publication
+  hint_by:
+  - 书名号
+  segments:
+  - c04.s12.p01
+  lines:
+  - 229
+  sample_sentence: 对于研究中世纪欧洲，小林恩·怀特（Lynn White Jr.）的《中世纪科技和社会变革》（Medieval Technology and Social Cha
+  mentions: 1
+  status: candidate
+  figures: []
+- name: 《中世纪欧洲经济社会史》
+  name_en: ''
+  names_in_text:
+  - 《中世纪欧洲经济社会史》
+  type_hint: publication
+  hint_by:
+  - 书名号
+  segments:
+  - c04.s12.p01
+  lines:
+  - 229
+  sample_sentence: 对于研究中世纪欧洲，小林恩·怀特（Lynn White Jr.）的《中世纪科技和社会变革》（Medieval Technology and Social Cha
+  mentions: 1
+  status: candidate
+  figures: []
+- name: 《中世纪科技和社会变革》
+  name_en: ''
+  names_in_text:
+  - 《中世纪科技和社会变革》
+  type_hint: publication
+  hint_by:
+  - 书名号
+  segments:
+  - c04.s12.p01
+  lines:
+  - 229
+  sample_sentence: 对于研究中世纪欧洲，小林恩·怀特（Lynn White Jr.）的《中世纪科技和社会变革》（Medieval Technology and Social Cha
+  mentions: 1
+  status: candidate
+  figures: []
+- name: 《伊斯兰 金工》
+  name_en: ''
+  names_in_text:
+  - 《伊斯兰 金工》
+  type_hint: publication
+  hint_by:
+  - 书名号
+  segments:
+  - c04.s12.p01
+  lines:
+  - 229
+  sample_sentence: 对于研究中世纪欧洲，小林恩·怀特（Lynn White Jr.）的《中世纪科技和社会变革》（Medieval Technology and Social Cha
+  mentions: 1
+  status: candidate
+  figures: []
+- name: 《古代和中世纪世界的工业轧机：中世纪欧洲工业革命调查》
+  name_en: ''
+  names_in_text:
+  - 《古代和中世纪世界的工业轧机：中世纪欧洲工业革命调查》
+  type_hint: publication
+  hint_by:
+  - 书名号
+  segments:
+  - c04.s12.p01
+  lines:
+  - 229
+  sample_sentence: 对于研究中世纪欧洲，小林恩·怀特（Lynn White Jr.）的《中世纪科技和社会变革》（Medieval Technology and Social Cha
+  mentions: 1
+  status: candidate
+  figures: []
+- name: 《圣经》
+  name_en: ''
+  names_in_text:
+  - 《圣经》
+  type_hint: publication
+  hint_by:
+  - 书名号
+  segments:
+  - c04.s05.p05
+  lines:
+  - 131
+  sample_sentence: 15 世纪早期法国贝里公爵（Duc du Berry）开办的书写室便是一个很好的例子。
+  mentions: 1
+  status: candidate
+  figures: []
+- name: 《大教堂建设者》
+  name_en: ''
+  names_in_text:
+  - 《大教堂建设者》
+  type_hint: publication
+  hint_by:
+  - 书名号
+  segments:
+  - c04.s12.p01
+  lines:
+  - 229
+  sample_sentence: 对于研究中世纪欧洲，小林恩·怀特（Lynn White Jr.）的《中世纪科技和社会变革》（Medieval Technology and Social Cha
+  mentions: 1
+  status: candidate
+  figures: []
+- name: 《家具简史》
+  name_en: ''
+  names_in_text:
+  - 《家具简史》
+  type_hint: publication
+  hint_by:
+  - 书名号
+  segments:
+  - c04.s12.p01
+  lines:
+  - 229
+  sample_sentence: 对于研究中世纪欧洲，小林恩·怀特（Lynn White Jr.）的《中世纪科技和社会变革》（Medieval Technology and Social Cha
+  mentions: 1
+  status: candidate
+  figures: []
+- name: 《工程社会史》
+  name_en: ''
+  names_in_text:
+  - 《工程社会史》
+  type_hint: publication
+  hint_by:
+  - 书名号
+  segments:
+  - c04.s12.p01
+  lines:
+  - 229
+  sample_sentence: 对于研究中世纪欧洲，小林恩·怀特（Lynn White Jr.）的《中世纪科技和社会变革》（Medieval Technology and Social Cha
+  mentions: 1
+  status: candidate
+  figures: []
+- name: 《平面设计史》
+  name_en: ''
+  names_in_text:
+  - 《平面设计史》
+  type_hint: publication
+  hint_by:
+  - 书名号
+  segments:
+  - c04.s12.p01
+  lines:
+  - 229
+  sample_sentence: 对于研究中世纪欧洲，小林恩·怀特（Lynn White Jr.）的《中世纪科技和社会变革》（Medieval Technology and Social Cha
+  mentions: 1
+  status: candidate
+  figures: []
+- name: 《技术与文明》
+  name_en: ''
+  names_in_text:
+  - 《技术与文明》
+  type_hint: publication
+  hint_by:
+  - 书名号
+  segments:
+  - c04.s03.p05
+  lines:
+  - 22
+  sample_sentence: 刘易斯·芒福德认为时钟是中世纪后期的重大发明。
+  mentions: 1
+  status: candidate
+  figures: []
+- name: 《杜若经》
+  name_en: ''
+  names_in_text:
+  - 《杜若经》
+  type_hint: publication
+  hint_by:
+  - 书名号
+  segments:
+  - c04.s05.p02
+  lines:
+  - 118
+  sample_sentence: 装饰精美的圣经，尤其是福音书，是中世纪早期最突出的艺术表达案例。
+  mentions: 1
+  status: candidate
+  figures: []
+- name: 《林迪斯法恩福音书》
+  name_en: ''
+  names_in_text:
+  - 《林迪斯法恩福音书》
+  type_hint: publication
+  hint_by:
+  - 书名号
+  segments:
+  - c04.s05.p02
+  lines:
+  - 118
+  sample_sentence: 装饰精美的圣经，尤其是福音书，是中世纪早期最突出的艺术表达案例。
+  mentions: 1
+  status: candidate
+  figures: []
+- name: 《祈祷书》
+  name_en: ''
+  names_in_text:
+  - 《祈祷书》
+  type_hint: publication
+  hint_by:
+  - 书名号
+  segments:
+  - c04.s05.p04
+  lines:
+  - 122
+  sample_sentence: 13世纪晚期开始，随着个人读写能力的提升和财富的增加，被称为《祈祷书》（Books of Hours）的私人祷告书变得越来越受欢迎。
+  mentions: 1
+  status: candidate
+  figures: []
+- name: 《科技和文化》
+  name_en: ''
+  names_in_text:
+  - 《科技和文化》
+  type_hint: publication
+  hint_by:
+  - 书名号
+  segments:
+  - c04.s12.p01
+  lines:
+  - 229
+  sample_sentence: 对于研究中世纪欧洲，小林恩·怀特（Lynn White Jr.）的《中世纪科技和社会变革》（Medieval Technology and Social Cha
+  mentions: 1
+  status: candidate
+  figures: []
+- name: 《穆斯林世界的书法艺术》
+  name_en: ''
+  names_in_text:
+  - 《穆斯林世界的书法艺术》
+  type_hint: publication
+  hint_by:
+  - 书名号
+  segments:
+  - c04.s12.p01
+  lines:
+  - 229
+  sample_sentence: 对于研究中世纪欧洲，小林恩·怀特（Lynn White Jr.）的《中世纪科技和社会变革》（Medieval Technology and Social Cha
+  mentions: 1
+  status: candidate
+  figures: []
+- name: 《精巧机械装置知识》
+  name_en: ''
+  names_in_text:
+  - 《精巧机械装置知识》
+  type_hint: publication
+  hint_by:
+  - 书名号
+  segments:
+  - c04.s10.p08
+  lines:
+  - 219
+  sample_sentence: 相较同类型的另一本较晚出的书《精巧机械装置知识》（Book of Knowledge of Ingenious Mechanical Devices）于1206
+  mentions: 1
+  status: candidate
+  figures: []
+- name: 《艺术史》
+  name_en: ''
+  names_in_text:
+  - 《艺术史》
+  type_hint: publication
+  hint_by:
+  - 书名号
+  segments:
+  - c04.s12.p01
+  lines:
+  - 229
+  sample_sentence: 对于研究中世纪欧洲，小林恩·怀特（Lynn White Jr.）的《中世纪科技和社会变革》（Medieval Technology and Social Cha
+  mentions: 1
+  status: candidate
+  figures: []
+- name: 《论艺术和自然界的秘密以及论魔法荒诞的信》
+  name_en: ''
+  names_in_text:
+  - 《论艺术和自然界的秘密以及论魔法荒诞的信》
+  type_hint: publication
+  hint_by:
+  - 书名号
+  segments:
+  - c04.s03.p31
+  lines:
+  - 89
+  sample_sentence: 除了早期技术在新型工业过程中的应用，中世纪的另一特点便是科技创新的出现，即能够在尚不存在的科技基础上预见新发明。
+  mentions: 1
+  status: candidate
+  figures: []
+- name: 一系列工业
+  name_en: ''
+  names_in_text:
+  - 一系列工业
+  type_hint: procedure
+  hint_by:
+  - 词尾「工业」
+  segments:
+  - c04.s03.p28
+  lines:
+  - 83
+  sample_sentence: 卢卡斯指出，英国、法国及意大利是这一时期科技最为发达的地区。
+  mentions: 1
+  status: candidate
+  figures: []
+- name: 一过渡时期
+  name_en: ''
+  names_in_text:
+  - 一过渡时期
+  type_hint: term
+  hint_by:
+  - 词尾「时期」
+  segments:
+  - c04.s03.p01
+  lines:
+  - 14
+  sample_sentence: 欧洲中世纪或中古时期处于5世纪罗马帝国衰落至13世纪文艺复兴开始的这段时间内，这一过渡时期的特征是丧失了对先辈伟大成就的传承，但它在建筑、艺术、科技以及贸易方面
+  mentions: 1
+  status: candidate
+  figures: []
+- name: 世纪传入地中海地区
+  name_en: ''
+  names_in_text:
+  - 世纪传入地中海地区
+  type_hint: place
+  hint_by:
+  - 地名后缀「地区」
+  segments:
+  - c04.s10.p01
+  lines:
+  - 197
+  sample_sentence: 大约在750—1250年，期间被称作伊斯兰的黄金时代，这一时期阿拉伯数学家、科学家及发明家设想并制作了一些特别的机械设备，远早于欧洲类似设备设计或出现的时间。
+  mentions: 1
+  status: candidate
+  figures: []
+- name: 世纪作家罗伯特·格罗斯泰斯特
+  name_en: Robert Grosseteste
+  names_in_text:
+  - 世纪作家罗伯特·格罗斯泰斯特
+  - Robert Grosseteste
+  type_hint: person
+  hint_by:
+  - 中文名+括号英文名+生卒年1168—1253
+  segments:
+  - c04.s03.p32
+  lines:
+  - 91
+  sample_sentence: 培根还是第一个系统性讨论光学法则的中世纪作家罗伯特·格罗斯泰斯特（Robert Grosseteste, 1168—1253年）的学生。
+  mentions: 1
+  status: candidate
+  figures: []
+- name: 世纪早期受到来自伊本·巴瓦卜
+  name_en: Ibn al-Bawwab
+  names_in_text:
+  - 世纪早期受到来自伊本·巴瓦卜
+  - Ibn al-Bawwab
+  type_hint: person
+  hint_by:
+  - 中文名+括号英文名
+  segments:
+  - c04.s08.p07
+  lines:
+  - 165
+  sample_sentence: 伊本·穆格莱的主要成就在于创建了书写的规则化和装饰性的字体（图4.07），其书写规则的影响力持续了几个朝代，但这一书法规则在10世纪至11世纪早期受到来自伊本·
+  mentions: 1
+  status: candidate
+  figures: []
+- name: 世纪早期法国贝里公爵
+  name_en: Duc du Berry
+  names_in_text:
+  - 世纪早期法国贝里公爵
+  - Duc du Berry
+  type_hint: term
+  hint_by:
+  - 中文名+括号英文名
+  segments:
+  - c04.s05.p05
+  lines:
+  - 131
+  sample_sentence: 15 世纪早期法国贝里公爵（Duc du Berry）开办的书写室便是一个很好的例子。
+  mentions: 1
+  status: candidate
+  figures: []
+- name: 业文化
+  name_en: ''
+  names_in_text:
+  - 业文化
+  type_hint: procedure
+  hint_by:
+  - 词尾「文化」
+  segments:
+  - c04.s03.p20
+  lines:
+  - 55
+  sample_sentence: 虽然中世纪的手工艺人并未关注新产品制作方法，但他们极为关注工作质量，而且行会对原材料及传统手艺的把控极为严格，这些都对制造业文化的兴起做出了重要贡献。
+  mentions: 1
+  status: candidate
+  figures: []
+- name: 中世纪工业
+  name_en: ''
+  names_in_text:
+  - 中世纪工业
+  type_hint: procedure
+  hint_by:
+  - 词尾「工业」
+  segments:
+  - c04.s12.p01
+  lines:
+  - 229
+  sample_sentence: 对于研究中世纪欧洲，小林恩·怀特（Lynn White Jr.）的《中世纪科技和社会变革》（Medieval Technology and Social Cha
+  mentions: 1
+  status: candidate
+  figures: []
+- name: 中世纪文化
+  name_en: ''
+  names_in_text:
+  - 中世纪文化
+  type_hint: procedure
+  hint_by:
+  - 词尾「文化」
+  segments:
+  - c04.s03.p19
+  lines:
+  - 53
+  sample_sentence: 虽然中世纪经济主要以农业为主，传统手工生产阻碍创新的出现，但是消费文化继续发展，制造业活动也依然进行。
+  mentions: 1
+  status: candidate
+  figures: []
+- name: 中世纪欧洲工业
+  name_en: ''
+  names_in_text:
+  - 中世纪欧洲工业
+  type_hint: procedure
+  hint_by:
+  - 词尾「工业」
+  segments:
+  - c04.s12.p01
+  lines:
+  - 229
+  sample_sentence: 对于研究中世纪欧洲，小林恩·怀特（Lynn White Jr.）的《中世纪科技和社会变革》（Medieval Technology and Social Cha
+  mentions: 1
+  status: candidate
+  figures: []
+- name: 中东地区
+  name_en: ''
+  names_in_text:
+  - 中东地区
+  type_hint: place
+  hint_by:
+  - 地名后缀「地区」
+  segments:
+  - c04.s01.p01
+  lines:
+  - 8
+  sample_sentence: 近些年，新的史学研究认为，欧洲与同期发展的世界其他地方存在较为密切的关系。
+  mentions: 1
+  status: candidate
+  figures: []
+- name: 中古时期
+  name_en: ''
+  names_in_text:
+  - 中古时期
+  type_hint: term
+  hint_by:
+  - 词尾「时期」
+  segments:
+  - c04.s03.p01
+  lines:
+  - 14
+  sample_sentence: 欧洲中世纪或中古时期处于5世纪罗马帝国衰落至13世纪文艺复兴开始的这段时间内，这一过渡时期的特征是丧失了对先辈伟大成就的传承，但它在建筑、艺术、科技以及贸易方面
+  mentions: 1
+  status: candidate
+  figures: []
+- name: 中国周朝时期
+  name_en: ''
+  names_in_text:
+  - 中国周朝时期
+  type_hint: term
+  hint_by:
+  - 词尾「时期」
+  segments:
+  - c04.s03.p26
+  lines:
+  - 76
+  sample_sentence: 抛石机可能是最为出名的了，它类似于弹射弹弓，通过投掷重石来摧毁城堡或城墙(图4.03)。
+  mentions: 1
+  status: candidate
+  figures: []
+- name: 书写体系
+  name_en: ''
+  names_in_text:
+  - 书写体系
+  type_hint: term
+  hint_by:
+  - 词尾「体系」
+  segments:
+  - c04.s08.p01
+  lines:
+  - 153
+  sample_sentence: 7世纪初期，随着罗马帝国的衰落，基督教兴起并不断扩张。
+  mentions: 1
+  status: candidate
+  figures: []
+- name: 亚当·卢卡斯
+  name_en: Adam Lucas
+  names_in_text:
+  - 亚当·卢卡斯
+  - Adam Lucas
+  type_hint: person
+  hint_by:
+  - 中文名+括号英文名
+  segments:
+  - c04.s03.p27
+  lines:
+  - 78
+  sample_sentence: 中世纪工程师还建造了水磨作为动力来源。
+  mentions: 1
+  status: candidate
+  figures: []
+- name: 亚当·罗伯特·卢卡斯
+  name_en: Adam Robert Lucas
+  names_in_text:
+  - 亚当·罗伯特·卢卡斯
+  - Adam Robert Lucas
+  type_hint: person
+  hint_by:
+  - 中文名+括号英文名
+  segments:
+  - c04.s12.p01
+  lines:
+  - 229
+  sample_sentence: 对于研究中世纪欧洲，小林恩·怀特（Lynn White Jr.）的《中世纪科技和社会变革》（Medieval Technology and Social Cha
+  mentions: 1
+  status: candidate
+  figures: []
+- name: 伊拉克北部地区
+  name_en: ''
+  names_in_text:
+  - 伊拉克北部地区
+  type_hint: place
+  hint_by:
+  - 地名后缀「地区」
+  segments:
+  - c04.s10.p08
+  lines:
+  - 219
+  sample_sentence: 相较同类型的另一本较晚出的书《精巧机械装置知识》（Book of Knowledge of Ingenious Mechanical Devices）于1206
+  mentions: 1
+  status: candidate
+  figures: []
+- name: 佛罗伦萨
+  name_en: Florence
+  names_in_text:
+  - 佛罗伦萨
+  - Florence
+  type_hint: term
+  hint_by:
+  - 中文名+括号英文名
+  segments:
+  - c04.s09.p06
+  lines:
+  - 193
+  sample_sentence: 塞尔柱王朝之后的一段时间，摩尔陶器在摩尔人统治下的西班牙（Moorish Spain）出现。
+  mentions: 1
+  status: candidate
+  figures: []
+- name: 例如拜占庭时期
+  name_en: ''
+  names_in_text:
+  - 例如拜占庭时期
+  type_hint: term
+  hint_by:
+  - 词尾「时期」
+  segments:
+  - c04.s03.p31
+  lines:
+  - 89
+  sample_sentence: 除了早期技术在新型工业过程中的应用，中世纪的另一特点便是科技创新的出现，即能够在尚不存在的科技基础上预见新发明。
+  mentions: 1
+  status: candidate
+  figures: []
+- name: 先知穆罕默德
+  name_en: Muhammad
+  names_in_text:
+  - 先知穆罕默德
+  - Muhammad
+  type_hint: term
+  hint_by:
+  - 中文名+括号英文名
+  segments:
+  - c04.s08.p01
+  lines:
+  - 153
+  sample_sentence: 7世纪初期，随着罗马帝国的衰落，基督教兴起并不断扩张。
+  mentions: 1
+  status: candidate
+  figures: []
+- name: 光瓷
+  name_en: ''
+  names_in_text:
+  - 光瓷
+  type_hint: term
+  hint_by:
+  - 引号内术语
+  segments:
+  - c04.s09.p04
+  lines:
+  - 189
+  sample_sentence: 由于现存器物极少，伊斯兰陶器发源地仍在探索中。
+  mentions: 1
+  status: candidate
+  figures: []
+- name: 公元初年
+  name_en: Christian era
+  names_in_text:
+  - 公元初年
+  - Christian era
+  type_hint: term
+  hint_by:
+  - 中文名+括号英文名
+  segments:
+  - c04.s05.p01
+  lines:
+  - 116
+  sample_sentence: 中世纪美学还体现于精装插图本中复杂的书法和插图。
+  mentions: 1
+  status: candidate
+  figures: []
+- name: 军事技术
+  name_en: ''
+  names_in_text:
+  - 军事技术
+  type_hint: procedure
+  hint_by:
+  - 词尾「技术」
+  segments:
+  - c04.s03.p10
+  lines:
+  - 32
+  sample_sentence: 15世纪出版了一些早期关于枪支结构的手册，值得一提的是康拉德·凯泽（Konrad Keyser）的《战争防御工事》（Bellifortis），它涵盖了广阔的军事
+  mentions: 1
+  status: candidate
+  figures: []
+- name: 凯姆斯科特
+  name_en: Kelmscott
+  names_in_text:
+  - 凯姆斯科特
+  - Kelmscott
+  type_hint: term
+  hint_by:
+  - 中文名+括号英文名
+  segments:
+  - c04.s05.p05
+  lines:
+  - 131
+  sample_sentence: 15 世纪早期法国贝里公爵（Duc du Berry）开办的书写室便是一个很好的例子。
+  mentions: 1
+  status: candidate
+  figures: []
+- name: 包括手工业
+  name_en: ''
+  names_in_text:
+  - 包括手工业
+  type_hint: procedure
+  hint_by:
+  - 词尾「工业」
+  segments:
+  - c04.s03.p13
+  lines:
+  - 38
+  sample_sentence: 手工活动除了在庄园和修道院进行，也开始缓慢地发展到城镇地区。
+  mentions: 1
+  status: candidate
+  figures: []
+- name: 十字军东征
+  name_en: ''
+  names_in_text:
+  - 十字军东征
+  type_hint: term
+  hint_by:
+  - 引号内术语
+  segments:
+  - c04.s04.p01
+  lines:
+  - 97
+  sample_sentence: 哥特式（Gothic）教堂高耸入云的尖塔，雕刻着精美圣徒肖像的外墙，以及令人惊叹的内部空间，无一不展现了真正的中世纪美学。
+  mentions: 1
+  status: candidate
+  figures: []
+- name: 卡洛林王朝
+  name_en: Carolingian
+  names_in_text:
+  - 卡洛林王朝
+  - Carolingian
+  type_hint: term
+  hint_by:
+  - 中文名+括号英文名
+  segments:
+  - c04.s05.p06
+  lines:
+  - 133
+  sample_sentence: 泥金手抄本的抄写员需要统一字母样式， 以便于快速构建文本和提高书写流畅度。
+  mentions: 1
+  status: candidate
+  figures: []
+- name: 卡洛林王朝手抄本细节
+  name_en: ''
+  names_in_text:
+  - 卡洛林王朝手抄本细节
+  type_hint: work
+  hint_by:
+  - 图版图4.06
+  segments: []
+  lines:
+  - 139
+  sample_sentence: 卡洛林王朝手抄本细节，11 世纪。
+  mentions: 1
+  status: candidate
+  figures:
+  - 图4.06
+  - 图4.07
+- name: 印度部分地区
+  name_en: ''
+  names_in_text:
+  - 印度部分地区
+  type_hint: place
+  hint_by:
+  - 地名后缀「地区」
+  segments:
+  - c04.s08.p01
+  lines:
+  - 153
+  sample_sentence: 7世纪初期，随着罗马帝国的衰落，基督教兴起并不断扩张。
+  mentions: 1
+  status: candidate
+  figures: []
+- name: 历史学家小林恩·怀特
+  name_en: Lynn White Jr.
+  names_in_text:
+  - 历史学家小林恩·怀特
+  - Lynn White Jr.
+  type_hint: person
+  hint_by:
+  - 中文名+括号英文名
+  segments:
+  - c04.s03.p08
+  lines:
+  - 28
+  sample_sentence: 另一项改善马匹作为役畜效率的发明便是马蹄铁，这一发明在中世纪之前并未获得重视，但在10世纪左右得到广泛应用。
+  mentions: 1
+  status: candidate
+  figures: []
+- name: 叙利亚地区
+  name_en: ''
+  names_in_text:
+  - 叙利亚地区
+  type_hint: place
+  hint_by:
+  - 地名后缀「地区」
+  segments:
+  - c04.s08.p01
+  lines:
+  - 153
+  sample_sentence: 7世纪初期，随着罗马帝国的衰落，基督教兴起并不断扩张。
+  mentions: 1
+  status: candidate
+  figures: []
+- name: 古典时期
+  name_en: ''
+  names_in_text:
+  - 古典时期
+  type_hint: term
+  hint_by:
+  - 词尾「时期」
+  segments:
+  - c04.s03.p27
+  lines:
+  - 78
+  sample_sentence: 中世纪工程师还建造了水磨作为动力来源。
+  mentions: 1
+  status: candidate
+  figures: []
+- name: 史学家唐纳德·劳特利奇·希尔
+  name_en: Donald Routledge Hill
+  names_in_text:
+  - 史学家唐纳德·劳特利奇·希尔
+  - Donald Routledge Hill
+  type_hint: person
+  hint_by:
+  - 中文名+括号英文名
+  segments:
+  - c04.s10.p03
+  lines:
+  - 201
+  sample_sentence: 不同于希腊前辈，他们对自动控制尤其感兴趣、其设计和发明的设备是后世控制工程领域的先驱。
+  mentions: 1
+  status: candidate
+  figures: []
+- name: 吉姆·佩尔
+  name_en: Jean Gimpel
+  names_in_text:
+  - 吉姆·佩尔
+  - Jean Gimpel
+  type_hint: person
+  hint_by:
+  - 中文名+括号英文名
+  segments:
+  - c04.s03.p29
+  lines:
+  - 85
+  sample_sentence: 吉姆·佩尔（Jean Gimpel）曾明确指出，工业化的出现对西欧自然环境造成了破坏性的影响。
+  mentions: 1
+  status: candidate
+  figures: []
+- name: 同一时期
+  name_en: ''
+  names_in_text:
+  - 同一时期
+  type_hint: term
+  hint_by:
+  - 词尾「时期」
+  segments:
+  - c04.s08.p01
+  lines:
+  - 153
+  sample_sentence: 7世纪初期，随着罗马帝国的衰落，基督教兴起并不断扩张。
+  mentions: 1
+  status: candidate
+  figures: []
+- name: 同工业
+  name_en: ''
+  names_in_text:
+  - 同工业
+  type_hint: procedure
+  hint_by:
+  - 词尾「工业」
+  segments:
+  - c04.s12.p01
+  lines:
+  - 229
+  sample_sentence: 对于研究中世纪欧洲，小林恩·怀特（Lynn White Jr.）的《中世纪科技和社会变革》（Medieval Technology and Social Cha
+  mentions: 1
+  status: candidate
+  figures: []
+- name: 同手工业
+  name_en: ''
+  names_in_text:
+  - 同手工业
+  type_hint: procedure
+  hint_by:
+  - 词尾「工业」
+  segments:
+  - c04.s03.p12
+  lines:
+  - 36
+  sample_sentence: 谁设计了这些新型农用工具？
+  mentions: 1
+  status: candidate
+  figures: []
+- name: 哥特式
+  name_en: Gothic
+  names_in_text:
+  - 哥特式
+  - Gothic
+  type_hint: term
+  hint_by:
+  - 中文名+括号英文名
+  segments:
+  - c04.s04.p01
+  lines:
+  - 97
+  sample_sentence: 哥特式（Gothic）教堂高耸入云的尖塔，雕刻着精美圣徒肖像的外墙，以及令人惊叹的内部空间，无一不展现了真正的中世纪美学。
+  mentions: 1
+  status: candidate
+  figures: []
+- name: 国王达戈贝特
+  name_en: Dagobert
+  names_in_text:
+  - 国王达戈贝特
+  - Dagobert
+  type_hint: term
+  hint_by:
+  - 中文名+括号英文名
+  segments:
+  - c04.s03.p21
+  lines:
+  - 57
+  sample_sentence: 中世纪的手工艺人继续制造早期文化中创造的陶器、玻璃器、家具和金属器等物件。
+  mentions: 1
+  status: candidate
+  figures: []
+- name: 城镇内手工业
+  name_en: ''
+  names_in_text:
+  - 城镇内手工业
+  type_hint: procedure
+  hint_by:
+  - 词尾「工业」
+  segments:
+  - c04.s03.p13
+  lines:
+  - 38
+  sample_sentence: 手工活动除了在庄园和修道院进行，也开始缓慢地发展到城镇地区。
+  mentions: 1
+  status: candidate
+  figures: []
+- name: 塞尔柱
+  name_en: Seljuk
+  names_in_text:
+  - 塞尔柱
+  - Seljuk
+  type_hint: term
+  hint_by:
+  - 中文名+括号英文名
+  segments:
+  - c04.s09.p01
+  lines:
+  - 183
+  sample_sentence: 金属器物，主要材质是青铜或黄铜，在伊斯兰社会得到广泛使用。
+  mentions: 1
+  status: candidate
+  figures: []
+- name: 处时代
+  name_en: ''
+  names_in_text:
+  - 处时代
+  type_hint: term
+  hint_by:
+  - 词尾「时代」
+  segments:
+  - c04.s04.p06
+  lines:
+  - 107
+  sample_sentence: 维拉尔的绘画集让我们认识到他是一位从建筑、机械装置到艺术，对万物都充满好奇心的艺术家。
+  mentions: 1
+  status: candidate
+  figures: []
+- name: 大教堂包括巴黎圣母院
+  name_en: Notre-Dame de Paris
+  names_in_text:
+  - 大教堂包括巴黎圣母院
+  - Notre-Dame de Paris
+  type_hint: person
+  hint_by:
+  - 中文名+括号英文名
+  segments:
+  - c04.s04.p01
+  lines:
+  - 97
+  sample_sentence: 哥特式（Gothic）教堂高耸入云的尖塔，雕刻着精美圣徒肖像的外墙，以及令人惊叹的内部空间，无一不展现了真正的中世纪美学。
+  mentions: 1
+  status: candidate
+  figures: []
+- name: 如布鲁斯·罗杰
+  name_en: Bruce Rogers
+  names_in_text:
+  - 如布鲁斯·罗杰
+  - Bruce Rogers
+  type_hint: person
+  hint_by:
+  - 中文名+括号英文名
+  segments:
+  - c04.s05.p05
+  lines:
+  - 131
+  sample_sentence: 15 世纪早期法国贝里公爵（Duc du Berry）开办的书写室便是一个很好的例子。
+  mentions: 1
+  status: candidate
+  figures: []
+- name: 安德鲁·韦尔奇
+  name_en: Andrew Welch
+  names_in_text:
+  - 安德鲁·韦尔奇
+  - Andrew Welch
+  type_hint: person
+  hint_by:
+  - 中文名+括号英文名
+  segments:
+  - c04.s12.p01
+  lines:
+  - 229
+  sample_sentence: 对于研究中世纪欧洲，小林恩·怀特（Lynn White Jr.）的《中世纪科技和社会变革》（Medieval Technology and Social Cha
+  mentions: 1
+  status: candidate
+  figures: []
+- name: 小亚细亚穆斯林地区
+  name_en: ''
+  names_in_text:
+  - 小亚细亚穆斯林地区
+  type_hint: place
+  hint_by:
+  - 地名后缀「地区」
+  segments:
+  - c04.s09.p05
+  lines:
+  - 191
+  sample_sentence: 由于塞尔柱王朝的统治区域包含波斯、伊拉克、叙利亚、巴勒斯坦、安纳托利亚以及小亚细亚穆斯林地区，王朝吸引了这些地区的匠人和陶工，他们为陶瓷业带来了新的灵感。
+  mentions: 1
+  status: candidate
+  figures: []
+- name: 小林恩·怀特
+  name_en: Lynn White Jr.
+  names_in_text:
+  - 小林恩·怀特
+  - Lynn White Jr.
+  type_hint: person
+  hint_by:
+  - 中文名+括号英文名
+  segments:
+  - c04.s12.p01
+  lines:
+  - 229
+  sample_sentence: 对于研究中世纪欧洲，小林恩·怀特（Lynn White Jr.）的《中世纪科技和社会变革》（Medieval Technology and Social Cha
+  mentions: 1
+  status: candidate
+  figures: []
+- name: 康拉德·凯泽
+  name_en: Konrad Keyser
+  names_in_text:
+  - 康拉德·凯泽
+  - Konrad Keyser
+  type_hint: person
+  hint_by:
+  - 中文名+括号英文名
+  segments:
+  - c04.s03.p10
+  lines:
+  - 32
+  sample_sentence: 15世纪出版了一些早期关于枪支结构的手册，值得一提的是康拉德·凯泽（Konrad Keyser）的《战争防御工事》（Bellifortis），它涵盖了广阔的军事
+  mentions: 1
+  status: candidate
+  figures: []
+- name: 彩釉
+  name_en: ''
+  names_in_text:
+  - 彩釉
+  type_hint: term
+  hint_by:
+  - 引号内术语
+  segments:
+  - c04.s09.p05
+  lines:
+  - 191
+  sample_sentence: 由于塞尔柱王朝的统治区域包含波斯、伊拉克、叙利亚、巴勒斯坦、安纳托利亚以及小亚细亚穆斯林地区，王朝吸引了这些地区的匠人和陶工，他们为陶瓷业带来了新的灵感。
+  mentions: 1
+  status: candidate
+  figures: []
+- name: 思想引出新技术
+  name_en: ''
+  names_in_text:
+  - 思想引出新技术
+  type_hint: procedure
+  hint_by:
+  - 词尾「技术」
+  segments:
+  - c04.s03.p25
+  lines:
+  - 74
+  sample_sentence: 同重型轮式耕犁和其他农用工具一样，我们也无从知晓新型省力农具的制造者。
+  mentions: 1
+  status: candidate
+  figures: []
+- name: 慕黎斯王子
+  name_en: Prince Maurice
+  names_in_text:
+  - 慕黎斯王子
+  - Prince Maurice
+  type_hint: person
+  hint_by:
+  - 中文名+括号英文名
+  segments:
+  - c04.s03.p10
+  lines:
+  - 32
+  sample_sentence: 15世纪出版了一些早期关于枪支结构的手册，值得一提的是康拉德·凯泽（Konrad Keyser）的《战争防御工事》（Bellifortis），它涵盖了广阔的军事
+  mentions: 1
+  status: candidate
+  figures: []
+- name: 手工艺技术
+  name_en: ''
+  names_in_text:
+  - 手工艺技术
+  type_hint: procedure
+  hint_by:
+  - 词尾「技术」
+  segments:
+  - c04.s03.p17
+  lines:
+  - 46
+  sample_sentence: 比起封建庄园给农奴提供的乏味条件，行会为其成员提供更多的机会，而行会也和庄园一样，首要目的是保持一种有序的生活方式，而不是为了帮助经济更有活力地发展。
+  mentions: 1
+  status: candidate
+  figures: []
+- name: 摘自《贝里公爵的豪华时祷书》的福利奥（十月）
+  name_en: ''
+  names_in_text:
+  - 摘自《贝里公爵的豪华时祷书》的福利奥（十月）
+  type_hint: work
+  hint_by:
+  - 图版图4.05
+  segments: []
+  lines:
+  - 128
+  sample_sentence: 摘自《贝里公爵的豪华时祷书》的福利奥（十月），泥金手抄本，1485—1489 年。
+  mentions: 1
+  status: candidate
+  figures:
+  - 图4.05
+- name: 政治联邦
+  name_en: ''
+  names_in_text:
+  - 政治联邦
+  type_hint: place
+  hint_by:
+  - 地名后缀「邦」
+  segments:
+  - c04.s05.p06
+  lines:
+  - 133
+  sample_sentence: 泥金手抄本的抄写员需要统一字母样式， 以便于快速构建文本和提高书写流畅度。
+  mentions: 1
+  status: candidate
+  figures: []
+- name: 教堂建筑黄金时代
+  name_en: ''
+  names_in_text:
+  - 教堂建筑黄金时代
+  type_hint: term
+  hint_by:
+  - 词尾「时代」
+  segments:
+  - c04.s04.p01
+  lines:
+  - 97
+  sample_sentence: 哥特式（Gothic）教堂高耸入云的尖塔，雕刻着精美圣徒肖像的外墙，以及令人惊叹的内部空间，无一不展现了真正的中世纪美学。
+  mentions: 1
+  status: candidate
+  figures: []
+- name: 新型工业
+  name_en: ''
+  names_in_text:
+  - 新型工业
+  type_hint: procedure
+  hint_by:
+  - 词尾「工业」
+  segments:
+  - c04.s03.p31
+  lines:
+  - 89
+  sample_sentence: 除了早期技术在新型工业过程中的应用，中世纪的另一特点便是科技创新的出现，即能够在尚不存在的科技基础上预见新发明。
+  mentions: 1
+  status: candidate
+  figures: []
+- name: 新旧技术
+  name_en: ''
+  names_in_text:
+  - 新旧技术
+  type_hint: procedure
+  hint_by:
+  - 词尾「技术」
+  segments:
+  - c04.s03.p10
+  lines:
+  - 32
+  sample_sentence: 15世纪出版了一些早期关于枪支结构的手册，值得一提的是康拉德·凯泽（Konrad Keyser）的《战争防御工事》（Bellifortis），它涵盖了广阔的军事
+  mentions: 1
+  status: candidate
+  figures: []
+- name: 早期技术
+  name_en: ''
+  names_in_text:
+  - 早期技术
+  type_hint: procedure
+  hint_by:
+  - 词尾「技术」
+  segments:
+  - c04.s03.p31
+  lines:
+  - 89
+  sample_sentence: 除了早期技术在新型工业过程中的应用，中世纪的另一特点便是科技创新的出现，即能够在尚不存在的科技基础上预见新发明。
+  mentions: 1
+  status: candidate
+  figures: []
+- name: 早期文化
+  name_en: ''
+  names_in_text:
+  - 早期文化
+  type_hint: procedure
+  hint_by:
+  - 词尾「文化」
+  segments:
+  - c04.s03.p21
+  lines:
+  - 57
+  sample_sentence: 中世纪的手工艺人继续制造早期文化中创造的陶器、玻璃器、家具和金属器等物件。
+  mentions: 1
+  status: candidate
+  figures: []
+- name: 普罗旺斯红衣主教休
+  name_en: Hugh
+  names_in_text:
+  - 普罗旺斯红衣主教休
+  - Hugh
+  type_hint: term
+  hint_by:
+  - 中文名+括号英文名
+  segments:
+  - c04.s03.p32
+  lines:
+  - 91
+  sample_sentence: 培根还是第一个系统性讨论光学法则的中世纪作家罗伯特·格罗斯泰斯特（Robert Grosseteste, 1168—1253年）的学生。
+  mentions: 1
+  status: candidate
+  figures: []
+- name: 普金
+  name_en: A. W. N. Pugin
+  names_in_text:
+  - 普金
+  - A. W. N. Pugin
+  type_hint: term
+  hint_by:
+  - 中文名+括号英文名
+  segments:
+  - c04.s04.p03
+  lines:
+  - 101
+  sample_sentence: 大教堂的建造为后世建筑师及设计师, 如 A. W. N. 普金(A. W. N. Pugin)、威廉·莫里斯(William
+  mentions: 1
+  status: candidate
+  figures: []
+- name: 木刻雕版技术
+  name_en: ''
+  names_in_text:
+  - 木刻雕版技术
+  type_hint: procedure
+  hint_by:
+  - 词尾「技术」
+  segments:
+  - c04.s05.p05
+  lines:
+  - 131
+  sample_sentence: 15 世纪早期法国贝里公爵（Duc du Berry）开办的书写室便是一个很好的例子。
+  mentions: 1
+  status: candidate
+  figures: []
+- name: 李奥纳多·达·芬奇
+  name_en: Leonardo da Vinci
+  names_in_text:
+  - 李奥纳多·达·芬奇
+  - Leonardo da Vinci
+  type_hint: person
+  hint_by:
+  - 中文名+括号英文名
+  segments:
+  - c04.s04.p05
+  lines:
+  - 105
+  sample_sentence: 由于特殊的绘制过程，建筑草稿无法流传下来，但其中一些以其他形式得以保存。
+  mentions: 1
+  status: candidate
+  figures: []
+- name: 来自荷兰林堡家
+  name_en: Limbourgs
+  names_in_text:
+  - 来自荷兰林堡家
+  - Limbourgs
+  type_hint: term
+  hint_by:
+  - 中文名+括号英文名
+  segments:
+  - c04.s05.p05
+  lines:
+  - 131
+  sample_sentence: 15 世纪早期法国贝里公爵（Duc du Berry）开办的书写室便是一个很好的例子。
+  mentions: 1
+  status: candidate
+  figures: []
+- name: 橡木床头柜
+  name_en: ''
+  names_in_text:
+  - 橡木床头柜
+  type_hint: work
+  hint_by:
+  - 图版图4.02
+  segments: []
+  lines:
+  - 63
+  sample_sentence: 橡木床头柜，英国，1200—1300 年。
+  mentions: 1
+  status: candidate
+  figures:
+  - 图4.02
+- name: 欧洲基督教文化
+  name_en: ''
+  names_in_text:
+  - 欧洲基督教文化
+  type_hint: procedure
+  hint_by:
+  - 词尾「文化」
+  segments:
+  - c04.s08.p02
+  lines:
+  - 155
+  sample_sentence: 不同于欧洲基督教文化将宗教人物和事件的图像作为教会教义强有力的传播媒介，伊斯兰教义并不鼓励通过肖像图片来具象化宗教主题。
+  mentions: 1
+  status: candidate
+  figures: []
+- name: 欧洲技术
+  name_en: ''
+  names_in_text:
+  - 欧洲技术
+  type_hint: procedure
+  hint_by:
+  - 词尾「技术」
+  segments:
+  - c04.s03.p33
+  lines:
+  - 93
+  sample_sentence: 眼镜是新型消费品的一种，商人通过制造这一商品推动新式发明的市场化。
+  mentions: 1
+  status: candidate
+  figures: []
+- name: 欧洲沿海地区
+  name_en: ''
+  names_in_text:
+  - 欧洲沿海地区
+  type_hint: place
+  hint_by:
+  - 地名后缀「地区」
+  segments:
+  - c04.s03.p02
+  lines:
+  - 16
+  sample_sentence: 中世纪社会主要以农业社会为主，而这段时期也见证了城镇的早期发展。
+  mentions: 1
+  status: candidate
+  figures: []
+- name: 正如诺曼·鲁宾
+  name_en: Norman A. Rubin
+  names_in_text:
+  - 正如诺曼·鲁宾
+  - Norman A. Rubin
+  type_hint: person
+  hint_by:
+  - 中文名+括号英文名
+  segments:
+  - c04.s09.p02
+  lines:
+  - 185
+  sample_sentence: 正如诺曼·鲁宾（Norman A. Rubin）提到的，金属器制造通常有一种家族传统。
+  mentions: 1
+  status: candidate
+  figures: []
+- name: 沙特尔大教堂
+  name_en: Chartres
+  names_in_text:
+  - 沙特尔大教堂
+  - Chartres
+  type_hint: term
+  hint_by:
+  - 中文名+括号英文名
+  segments:
+  - c04.s04.p01
+  lines:
+  - 97
+  sample_sentence: 哥特式（Gothic）教堂高耸入云的尖塔，雕刻着精美圣徒肖像的外墙，以及令人惊叹的内部空间，无一不展现了真正的中世纪美学。
+  mentions: 1
+  status: candidate
+  figures: []
+- name: 法兰克国王查理曼大帝
+  name_en: Charlemagne
+  names_in_text:
+  - 法兰克国王查理曼大帝
+  - Charlemagne
+  type_hint: term
+  hint_by:
+  - 中文名+括号英文名
+  segments:
+  - c04.s05.p06
+  lines:
+  - 133
+  sample_sentence: 泥金手抄本的抄写员需要统一字母样式， 以便于快速构建文本和提高书写流畅度。
+  mentions: 1
+  status: candidate
+  figures: []
+- name: 法国墨洛温王朝
+  name_en: Merovingian
+  names_in_text:
+  - 法国墨洛温王朝
+  - Merovingian
+  type_hint: term
+  hint_by:
+  - 中文名+括号英文名
+  segments:
+  - c04.s03.p21
+  lines:
+  - 57
+  sample_sentence: 中世纪的手工艺人继续制造早期文化中创造的陶器、玻璃器、家具和金属器等物件。
+  mentions: 1
+  status: candidate
+  figures: []
+- name: 法恩扎
+  name_en: Faenza
+  names_in_text:
+  - 法恩扎
+  - Faenza
+  type_hint: term
+  hint_by:
+  - 中文名+括号英文名
+  segments:
+  - c04.s09.p06
+  lines:
+  - 193
+  sample_sentence: 塞尔柱王朝之后的一段时间，摩尔陶器在摩尔人统治下的西班牙（Moorish Spain）出现。
+  mentions: 1
+  status: candidate
+  figures: []
+- name: 波特伦·格罗夫纳·古德休
+  name_en: Bertram Grosvenor Goodhue
+  names_in_text:
+  - 波特伦·格罗夫纳·古德休
+  - Bertram Grosvenor Goodhue
+  type_hint: person
+  hint_by:
+  - 中文名+括号英文名
+  segments:
+  - c04.s05.p05
+  lines:
+  - 131
+  sample_sentence: 15 世纪早期法国贝里公爵（Duc du Berry）开办的书写室便是一个很好的例子。
+  mentions: 1
+  status: candidate
+  figures: []
+- name: 消费文化
+  name_en: ''
+  names_in_text:
+  - 消费文化
+  type_hint: procedure
+  hint_by:
+  - 词尾「文化」
+  segments:
+  - c04.s03.p19
+  lines:
+  - 53
+  sample_sentence: 虽然中世纪经济主要以农业为主，传统手工生产阻碍创新的出现，但是消费文化继续发展，制造业活动也依然进行。
+  mentions: 1
+  status: candidate
+  figures: []
+- name: 现今伊拉克地区
+  name_en: ''
+  names_in_text:
+  - 现今伊拉克地区
+  type_hint: place
+  hint_by:
+  - 地名后缀「地区」
+  segments:
+  - c04.s08.p06
+  lines:
+  - 163
+  sample_sentence: 阿拉伯书法拥有悠久的历史，成百上千的字体因其名称或范例而被熟知。
+  mentions: 1
+  status: candidate
+  figures: []
+- name: 珍·吉姆佩尔
+  name_en: Jean Gimpel
+  names_in_text:
+  - 珍·吉姆佩尔
+  - Jean Gimpel
+  type_hint: person
+  hint_by:
+  - 中文名+括号英文名
+  segments:
+  - c04.s12.p01
+  lines:
+  - 229
+  sample_sentence: 对于研究中世纪欧洲，小林恩·怀特（Lynn White Jr.）的《中世纪科技和社会变革》（Medieval Technology and Social Cha
+  mentions: 1
+  status: candidate
+  figures: []
+- name: 生产技术
+  name_en: ''
+  names_in_text:
+  - 生产技术
+  type_hint: procedure
+  hint_by:
+  - 词尾「技术」
+  segments:
+  - c04.s03.p17
+  lines:
+  - 46
+  sample_sentence: 比起封建庄园给农奴提供的乏味条件，行会为其成员提供更多的机会，而行会也和庄园一样，首要目的是保持一种有序的生活方式，而不是为了帮助经济更有活力地发展。
+  mentions: 1
+  status: candidate
+  figures: []
+- name: 科学方法
+  name_en: ''
+  names_in_text:
+  - 科学方法
+  type_hint: term
+  hint_by:
+  - 引号内术语
+  segments:
+  - c04.s03.p31
+  lines:
+  - 89
+  sample_sentence: 除了早期技术在新型工业过程中的应用，中世纪的另一特点便是科技创新的出现，即能够在尚不存在的科技基础上预见新发明。
+  mentions: 1
+  status: candidate
+  figures: []
+- name: 笔法
+  name_en: ''
+  names_in_text:
+  - 笔法
+  type_hint: term
+  hint_by:
+  - 引号内术语
+  segments:
+  - c04.s08.p06
+  lines:
+  - 163
+  sample_sentence: 阿拉伯书法拥有悠久的历史，成百上千的字体因其名称或范例而被熟知。
+  mentions: 1
+  status: candidate
+  figures: []
+- name: 类似林堡
+  name_en: Limbourg
+  names_in_text:
+  - 类似林堡
+  - Limbourg
+  type_hint: term
+  hint_by:
+  - 中文名+括号英文名
+  segments:
+  - c04.s08.p08
+  lines:
+  - 167
+  sample_sentence: 穆斯林书法家的主要任务是创作宗教文本，但他们也需要负责创作许多世俗读物：历史传记、列传、诗歌、书信及科学专著。
+  mentions: 1
+  status: candidate
+  figures: []
+- name: 纪十字军东征时期
+  name_en: ''
+  names_in_text:
+  - 纪十字军东征时期
+  type_hint: term
+  hint_by:
+  - 词尾「时期」
+  segments:
+  - c04.s10.p01
+  lines:
+  - 197
+  sample_sentence: 大约在750—1250年，期间被称作伊斯兰的黄金时代，这一时期阿拉伯数学家、科学家及发明家设想并制作了一些特别的机械设备，远早于欧洲类似设备设计或出现的时间。
+  mentions: 1
+  status: candidate
+  figures: []
+- name: 纪艺术家维拉尔·德·奥内库尔
+  name_en: Villard de Honnecourt
+  names_in_text:
+  - 纪艺术家维拉尔·德·奥内库尔
+  - Villard de Honnecourt
+  type_hint: person
+  hint_by:
+  - 中文名+括号英文名
+  segments:
+  - c04.s04.p05
+  lines:
+  - 105
+  sample_sentence: 由于特殊的绘制过程，建筑草稿无法流传下来，但其中一些以其他形式得以保存。
+  mentions: 1
+  status: candidate
+  figures: []
+- name: 统治时期
+  name_en: ''
+  names_in_text:
+  - 统治时期
+  type_hint: term
+  hint_by:
+  - 词尾「时期」
+  segments:
+  - c04.s09.p01
+  lines:
+  - 183
+  sample_sentence: 金属器物，主要材质是青铜或黄铜，在伊斯兰社会得到广泛使用。
+  mentions: 1
+  status: candidate
+  figures: []
+- name: 维京人
+  name_en: Vikings
+  names_in_text:
+  - 维京人
+  - Vikings
+  type_hint: term
+  hint_by:
+  - 中文名+括号英文名
+  segments:
+  - c04.s03.p02
+  lines:
+  - 16
+  sample_sentence: 中世纪社会主要以农业社会为主，而这段时期也见证了城镇的早期发展。
+  mentions: 1
+  status: candidate
+  figures: []
+- name: 缓慢地发展到城镇地区
+  name_en: ''
+  names_in_text:
+  - 缓慢地发展到城镇地区
+  type_hint: place
+  hint_by:
+  - 地名后缀「地区」
+  segments:
+  - c04.s03.p13
+  lines:
+  - 38
+  sample_sentence: 手工活动除了在庄园和修道院进行，也开始缓慢地发展到城镇地区。
+  mentions: 1
+  status: candidate
+  figures: []
+- name: 罗森海姆
+  name_en: Mark E.Rosheim
+  names_in_text:
+  - 罗森海姆
+  - Mark E.Rosheim
+  type_hint: person
+  hint_by:
+  - 中文名+括号英文名
+  segments:
+  - c04.s10.p10
+  lines:
+  - 223
+  sample_sentence: 这本书详细介绍了各式装置，主要分为六大类水钟和蜡烛钟、饮水器和类似物品、采血和受洗所用的水罐和水盆、可喷射不同形状水柱的喷泉和永久性出屑槽设备、提水机器以及其他
+  mentions: 1
+  status: candidate
+  figures: []
+- name: 罗马文化
+  name_en: ''
+  names_in_text:
+  - 罗马文化
+  type_hint: procedure
+  hint_by:
+  - 词尾「文化」
+  segments:
+  - c04.s03.p19
+  lines:
+  - 53
+  sample_sentence: 虽然中世纪经济主要以农业为主，传统手工生产阻碍创新的出现，但是消费文化继续发展，制造业活动也依然进行。
+  mentions: 1
+  status: candidate
+  figures: []
+- name: 艾尔·加扎利
+  name_en: ''
+  names_in_text:
+  - 艾尔·加扎利
+  type_hint: work
+  hint_by:
+  - 图版图4.08
+  segments: []
+  lines:
+  - 213
+  sample_sentence: 艾尔·加扎利，水钟，《精巧机械装置知识》，1206 年。
+  mentions: 1
+  status: candidate
+  figures:
+  - 图4.08
+- name: 苏丹
+  name_en: ''
+  names_in_text:
+  - 苏丹
+  type_hint: term
+  hint_by:
+  - 引号内术语
+  segments:
+  - c04.s08.p07
+  lines:
+  - 165
+  sample_sentence: 伊本·穆格莱的主要成就在于创建了书写的规则化和装饰性的字体（图4.07），其书写规则的影响力持续了几个朝代，但这一书法规则在10世纪至11世纪早期受到来自伊本·
+  mentions: 1
+  status: candidate
+  figures: []
+- name: 苏格兰爱奥
+  name_en: Iona
+  names_in_text:
+  - 苏格兰爱奥
+  - Iona
+  type_hint: term
+  hint_by:
+  - 中文名+括号英文名
+  segments:
+  - c04.s05.p02
+  lines:
+  - 118
+  sample_sentence: 装饰精美的圣经，尤其是福音书，是中世纪早期最突出的艺术表达案例。
+  mentions: 1
+  status: candidate
+  figures: []
+- name: 英格兰地区
+  name_en: ''
+  names_in_text:
+  - 英格兰地区
+  type_hint: place
+  hint_by:
+  - 地名后缀「地区」
+  segments:
+  - c04.s03.p19
+  lines:
+  - 53
+  sample_sentence: 虽然中世纪经济主要以农业为主，传统手工生产阻碍创新的出现，但是消费文化继续发展，制造业活动也依然进行。
+  mentions: 1
+  status: candidate
+  figures: []
+- name: 菲利普·梅格斯
+  name_en: Philip Meggs
+  names_in_text:
+  - 菲利普·梅格斯
+  - Philip Meggs
+  type_hint: person
+  hint_by:
+  - 中文名+括号英文名
+  segments:
+  - c04.s12.p01
+  lines:
+  - 229
+  sample_sentence: 对于研究中世纪欧洲，小林恩·怀特（Lynn White Jr.）的《中世纪科技和社会变革》（Medieval Technology and Social Cha
+  mentions: 1
+  status: candidate
+  figures: []
+- name: 萨迪克
+  name_en: ''
+  names_in_text:
+  - 萨迪克
+  type_hint: term
+  hint_by:
+  - 引号内术语
+  segments:
+  - c04.s08.p08
+  lines:
+  - 167
+  sample_sentence: 穆斯林书法家的主要任务是创作宗教文本，但他们也需要负责创作许多世俗读物：历史传记、列传、诗歌、书信及科学专著。
+  mentions: 1
+  status: candidate
+  figures: []
+- name: 虽然新石器时代
+  name_en: ''
+  names_in_text:
+  - 虽然新石器时代
+  type_hint: term
+  hint_by:
+  - 词尾「时代」
+  segments:
+  - c04.s03.p11
+  lines:
+  - 34
+  sample_sentence: 中世纪时期，铁的可用性提高在很大程度上也推动了新型农用工具的出现。
+  mentions: 1
+  status: candidate
+  figures: []
+- name: 虽然本笃会
+  name_en: Benedictine order
+  names_in_text:
+  - 虽然本笃会
+  - Benedictine order
+  type_hint: term
+  hint_by:
+  - 中文名+括号英文名
+  segments:
+  - c04.s03.p04
+  lines:
+  - 20
+  sample_sentence: 中世纪经济的雏形是自给自足和物物交换。
+  mentions: 1
+  status: candidate
+  figures: []
+- name: 行会体系
+  name_en: ''
+  names_in_text:
+  - 行会体系
+  type_hint: term
+  hint_by:
+  - 词尾「体系」
+  segments:
+  - c04.s03.p16
+  lines:
+  - 44
+  sample_sentence: 行会条例甚至会精确到一英寸布条上纺织线的数量，而其中大部分强调的是工资及工作环境，但也关注行会成员的个人行为包括向什么慈善机构捐赠、怎样着装及如何履行公民职责等
+  mentions: 1
+  status: candidate
+  figures: []
+- name: 西多会
+  name_en: Cistercian order
+  names_in_text:
+  - 西多会
+  - Cistercian order
+  type_hint: term
+  hint_by:
+  - 中文名+括号英文名
+  segments:
+  - c04.s03.p04
+  lines:
+  - 20
+  sample_sentence: 中世纪经济的雏形是自给自足和物物交换。
+  mentions: 1
+  status: candidate
+  figures: []
+- name: 西班牙
+  name_en: Moorish Spain
+  names_in_text:
+  - 西班牙
+  - Moorish Spain
+  type_hint: person
+  hint_by:
+  - 中文名+括号英文名
+  segments:
+  - c04.s09.p06
+  lines:
+  - 193
+  sample_sentence: 塞尔柱王朝之后的一段时间，摩尔陶器在摩尔人统治下的西班牙（Moorish Spain）出现。
+  mentions: 1
+  status: candidate
+  figures: []
+- name: 西西里岛
+  name_en: ''
+  names_in_text:
+  - 西西里岛
+  type_hint: place
+  hint_by:
+  - 地名后缀「岛」
+  segments:
+  - c04.s09.p06
+  lines:
+  - 193
+  sample_sentence: 塞尔柱王朝之后的一段时间，摩尔陶器在摩尔人统治下的西班牙（Moorish Spain）出现。
+  mentions: 1
+  status: candidate
+  figures: []
+- name: 西西里岛首府巴勒莫
+  name_en: Palermo
+  names_in_text:
+  - 西西里岛首府巴勒莫
+  - Palermo
+  type_hint: term
+  hint_by:
+  - 中文名+括号英文名
+  segments:
+  - c04.s09.p06
+  lines:
+  - 193
+  sample_sentence: 塞尔柱王朝之后的一段时间，摩尔陶器在摩尔人统治下的西班牙（Moorish Spain）出现。
+  mentions: 1
+  status: candidate
+  figures: []
+- name: 诺曼·鲁宾
+  name_en: Norman Rubin
+  names_in_text:
+  - 诺曼·鲁宾
+  - Norman Rubin
+  type_hint: person
+  hint_by:
+  - 中文名+括号英文名
+  segments:
+  - c04.s12.p01
+  lines:
+  - 229
+  sample_sentence: 对于研究中世纪欧洲，小林恩·怀特（Lynn White Jr.）的《中世纪科技和社会变革》（Medieval Technology and Social Cha
+  mentions: 1
+  status: candidate
+  figures: []
+- name: 辖地区
+  name_en: ''
+  names_in_text:
+  - 辖地区
+  type_hint: place
+  hint_by:
+  - 地名后缀「地区」
+  segments:
+  - c04.s03.p03
+  lines:
+  - 18
+  sample_sentence: 相比之下，西欧农业经济主要在封建领主所有的大型庄园周围得以发展。
+  mentions: 1
+  status: candidate
+  figures: []
+- name: 迈德·伊本·穆萨伊本·夏奇拉
+  name_en: Ahmad ibn Musa ibn Shakir
+  names_in_text:
+  - 迈德·伊本·穆萨伊本·夏奇拉
+  - Ahmad ibn Musa ibn Shakir
+  type_hint: person
+  hint_by:
+  - 中文名+括号英文名+生卒年803—873
+  segments:
+  - c04.s10.p01
+  lines:
+  - 197
+  sample_sentence: 大约在750—1250年，期间被称作伊斯兰的黄金时代，这一时期阿拉伯数学家、科学家及发明家设想并制作了一些特别的机械设备，远早于欧洲类似设备设计或出现的时间。
+  mentions: 1
+  status: candidate
+  figures: []
+- name: 铭文器
+  name_en: ''
+  names_in_text:
+  - 铭文器
+  type_hint: term
+  hint_by:
+  - 引号内术语
+  segments:
+  - c04.s09.p04
+  lines:
+  - 189
+  sample_sentence: 由于现存器物极少，伊斯兰陶器发源地仍在探索中。
+  mentions: 1
+  status: candidate
+  figures: []
+- name: 阿卜杜勒·麦利克
+  name_en: Abd-al-Malik
+  names_in_text:
+  - 阿卜杜勒·麦利克
+  - Abd-al-Malik
+  type_hint: person
+  hint_by:
+  - 中文名+括号英文名
+  segments:
+  - c04.s08.p02
+  lines:
+  - 155
+  sample_sentence: 不同于欧洲基督教文化将宗教人物和事件的图像作为教会教义强有力的传播媒介，伊斯兰教义并不鼓励通过肖像图片来具象化宗教主题。
+  mentions: 1
+  status: candidate
+  figures: []
+- name: 阿米蒂奇
+  name_en: W. H. G. Armytage
+  names_in_text:
+  - 阿米蒂奇
+  - W. H. G. Armytage
+  type_hint: term
+  hint_by:
+  - 中文名+括号英文名
+  segments:
+  - c04.s03.p25
+  lines:
+  - 74
+  sample_sentence: 同重型轮式耕犁和其他农用工具一样，我们也无从知晓新型省力农具的制造者。
+  mentions: 1
+  status: candidate
+  figures: []
+- name: 需求培育市场文化
+  name_en: ''
+  names_in_text:
+  - 需求培育市场文化
+  type_hint: procedure
+  hint_by:
+  - 词尾「文化」
+  segments:
+  - c04.s03.p18
+  lines:
+  - 51
+  sample_sentence: 行会严格的规章制度表明，中世纪的经济生活同社会和宗教活动密不可分。
+  mentions: 1
+  status: candidate
+  figures: []
+- name: 鲁昂大教堂
+  name_en: Rouen
+  names_in_text:
+  - 鲁昂大教堂
+  - Rouen
+  type_hint: term
+  hint_by:
+  - 中文名+括号英文名
+  segments:
+  - c04.s04.p01
+  lines:
+  - 97
+  sample_sentence: 哥特式（Gothic）教堂高耸入云的尖塔，雕刻着精美圣徒肖像的外墙，以及令人惊叹的内部空间，无一不展现了真正的中世纪美学。
+  mentions: 1
+  status: candidate
+  figures: []

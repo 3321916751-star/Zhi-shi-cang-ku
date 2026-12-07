@@ -1,0 +1,25 @@
+# 证据表 · daily-herald-bird-poster
+# 生成：scripts/build_evidence.py（evidence_id / source_id / source_span / original_quote 不要手改）
+# 手填：field =「<字段组>/<项目>」，claim_scope = 五级之一
+# 空 field 或空 claim_scope 视为未登记，check_evidence.py 报 E。
+schema_version: 1
+kind: evidence-table
+ku_id: works/daily-herald-bird-poster.md
+ku_type: work
+doc_id: ch23-britain
+independence_group: book_ch23-britain
+evidence:
+- evidence_id: evd-daily-herald-bird-poster-001
+  field: 创作过程/形式
+  source_id: ch23-britain
+  source_span: L397
+  original_quote: 他在为伦敦的《每日信使报》（Daily Herald）进行的招贴设计中获得过大众的关注，在这一设计中，他以抽象的形式描述一群飞鸟，这种设计形式受到漩涡派绘画与C.R.W.内文森及温德姆·刘易斯（Wyndham Lewis）绘画的影响（彩图18）。
+  claim_scope: basic_fact
+  accessed_date: null
+- evidence_id: evd-daily-herald-bird-poster-002
+  field: 评价与研究/定位
+  source_id: ch23-britain
+  source_span: L399
+  original_quote: 这幅招贴设计让考福尔成为一名有着现代主义兴趣的商业艺术家。
+  claim_scope: basic_fact
+  accessed_date: null

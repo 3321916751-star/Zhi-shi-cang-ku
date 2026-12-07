@@ -1,0 +1,46 @@
+# 证据表 · piggly-wiggly
+# 生成：scripts/build_evidence.py（evidence_id / source_id / source_span / original_quote 不要手改）
+# 手填：field =「<字段组>/<项目>」，claim_scope = 五级之一
+# 空 field 或空 claim_scope 视为未登记，check_evidence.py 报 E。
+schema_version: 1
+kind: evidence-table
+ku_id: works/piggly-wiggly.md
+ku_type: work
+doc_id: ch17-modern-design
+independence_group: book_ch17-modern-design
+evidence:
+- evidence_id: evd-piggly-wiggly-001
+  field: 题名/中文名
+  source_id: ch17-modern-design
+  source_span: L611
+  original_quote: 在早期的例子中，也就是我们现在所说的零售设计，桑德斯在1917年为第一家自助杂货店申请专利。
+  claim_scope: basic_fact
+  accessed_date: null
+- evidence_id: evd-piggly-wiggly-002
+  field: 创作过程/自助
+  source_id: ch17-modern-design
+  source_span: L611
+  original_quote: 在田纳西州的孟菲斯，他把这家店命名为猪仔超市的行为令人十分费解，让顾客可以在一行行的货架上选择他们需要的商品，然后去柜台结账（图17.27）。
+  claim_scope: basic_fact
+  accessed_date: null
+- evidence_id: evd-piggly-wiggly-003
+  field: 创作过程/设计
+  source_id: ch17-modern-design
+  source_span: L611
+  original_quote: 这个项目的方方面面都反映了我们对商场布局和产品设计的仔细反思，像购物篮、货架和其他固定设施。
+  claim_scope: basic_fact
+  accessed_date: null
+- evidence_id: evd-piggly-wiggly-004
+  field: 创作过程/影响
+  source_id: ch17-modern-design
+  source_span: L611
+  original_quote: 桑德斯的自助理念很大程度上改变了职员的职责，从为顾客下单到摆放货架和结账。
+  claim_scope: basic_fact
+  accessed_date: null
+- evidence_id: evd-piggly-wiggly-005
+  field: 创作过程/品牌
+  source_id: ch17-modern-design
+  source_span: L611
+  original_quote: 商场转型到自助服务的必备条件是商品都应该是包装好的，这就意味着顾客需要从报纸、广告牌，以及其他形式的广告中了解品牌。
+  claim_scope: basic_fact
+  accessed_date: null

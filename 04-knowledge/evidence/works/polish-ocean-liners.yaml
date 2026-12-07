@@ -1,0 +1,32 @@
+# 证据表 · polish-ocean-liners
+# 生成：scripts/build_evidence.py（evidence_id / source_id / source_span / original_quote 不要手改）
+# 手填：field =「<字段组>/<项目>」，claim_scope = 五级之一
+# 空 field 或空 claim_scope 视为未登记，check_evidence.py 报 E。
+schema_version: 1
+kind: evidence-table
+ku_id: works/polish-ocean-liners.md
+ku_type: work
+doc_id: ch25-central-eastern-europe
+independence_group: book_ch25-central-eastern-europe
+evidence:
+- evidence_id: evd-polish-ocean-liners-001
+  field: 基本信息/性质
+  source_id: ch25-central-eastern-europe
+  source_span: L371
+  original_quote: 20世纪30年代波兰一个雄心勃勃的项目是制造两艘远洋舰，M/S毕苏斯基和M/S巴托（Batory），两者均为格丁尼亚美洲航线设计。
+  claim_scope: basic_fact
+  accessed_date: null
+- evidence_id: evd-polish-ocean-liners-002
+  field: 创作过程/建造
+  source_id: ch25-central-eastern-europe
+  source_span: L371
+  original_quote: 它们在意大利造船厂建造，但由波兰建筑师和设计师进行室内设计和家具添置，强调了船舶的国家风格。
+  claim_scope: basic_fact
+  accessed_date: null
+- evidence_id: evd-polish-ocean-liners-003
+  field: 创作过程/合作
+  source_id: ch25-central-eastern-europe
+  source_span: L371
+  original_quote: 他们与现代主义艺术家和建筑师共同为两艘船进行室内设计，这是一个合作，代表了波兰不同的建筑和设计学派思想间的新归宿。
+  claim_scope: basic_fact
+  accessed_date: null

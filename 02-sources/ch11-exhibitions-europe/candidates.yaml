@@ -1,0 +1,5392 @@
+doc_id: ch11-exhibitions-europe
+generated_by: scripts/scan_candidates.py
+rule: 词形信号只用于召回；type_hint 不构成类型判断，见 decisions.yaml
+counts:
+  candidates: 344
+candidates:
+- name: 总裁
+  name_en: ''
+  names_in_text:
+  - 总裁
+  type_hint: term
+  hint_by:
+  - 引号内术语
+  segments:
+  - c11.s07.p02
+  - c11.s07.p03
+  lines:
+  - 236
+  - 238
+  sample_sentence: 1898年，该地区生产出了它的第一台汽车，“总裁”（Präsident），该车是受到了卡尔·本茨在德国创造的辉腾汽车（Phaeton）的启发。
+  mentions: 6
+  status: candidate
+  figures: []
+- name: 《堂·吉诃德》
+  name_en: ''
+  names_in_text:
+  - 《堂·吉诃德》
+  type_hint: publication
+  hint_by:
+  - 书名号
+  segments:
+  - c11.s02.p03
+  - c11.s02.p04
+  lines:
+  - 68
+  - 70
+  sample_sentence: 这些期刊的出版以及需要无数木刻板的普及版小说，为大量插图师提供了工作机会，他们的画作主要是通过木版或石版进行再生产。
+  mentions: 3
+  status: candidate
+  figures: []
+- name: 德意志联邦
+  name_en: German Confederation
+  names_in_text:
+  - 德意志联邦
+  - German Confederation
+  type_hint: place
+  hint_by:
+  - 地名后缀「邦」
+  - 中文名+括号英文名
+  segments:
+  - c11.s03.p01
+  - c11.s04.p01
+  lines:
+  - 117
+  - 159
+  sample_sentence: 德国直到1871年才成为一个国家，但1834年，德意志联邦成员的大部分州除奥地利和其他几个州之外，没有政治统一的要求而只是因为经济合作的原因组成了德意志关税同盟
+  mentions: 3
+  status: candidate
+  figures: []
+- name: 现代工业
+  name_en: ''
+  names_in_text:
+  - 现代工业
+  type_hint: procedure
+  hint_by:
+  - 词尾「工业」
+  segments:
+  - c11.s03.p05
+  - c11.s05.p10
+  - c11.s07.p01
+  lines:
+  - 125
+  - 197
+  - 226
+  sample_sentence: 遵循着伦敦南肯辛顿博物馆的先例，应用艺术博物馆的建立也在逐步进行。
+  mentions: 3
+  status: candidate
+  figures: []
+- name: 美好年代
+  name_en: ''
+  names_in_text:
+  - 美好年代
+  type_hint: term
+  hint_by:
+  - 引号内术语
+  segments:
+  - c11.s02.p09
+  - c11.s02.p14
+  - c11.s16.p02
+  lines:
+  - 88
+  - 113
+  - 424
+  sample_sentence: 谢雷特笔下那活生生的女人，通常被称作“可人儿”（chérettes），成为“美好年代”（Belle Epoque）热情的代表。
+  mentions: 3
+  status: candidate
+  figures: []
+- name: 艺术协会
+  name_en: Bayerischer Kunstgewerbeverein
+  names_in_text:
+  - 艺术协会
+  - Bayerischer Kunstgewerbeverein
+  - Hungarian Applied Arts Society
+  type_hint: term
+  hint_by:
+  - 中文名+括号英文名
+  - 引号内术语
+  segments:
+  - c11.s03.p03
+  - c11.s03.p04
+  - c11.s06.p02
+  lines:
+  - 121
+  - 123
+  - 216
+  sample_sentence: 德国在1870至1871年“普法战争”（Franco-Prussian War）中的对法胜利，以及德意志民族在后面几年里表现出的创造力，带领德国进入了一个被称作
+  mentions: 3
+  status: candidate
+  figures: []
+- name: 《吉尔·布拉斯》
+  name_en: ''
+  names_in_text:
+  - 《吉尔·布拉斯》
+  type_hint: publication
+  hint_by:
+  - 书名号
+  segments:
+  - c11.s02.p03
+  lines:
+  - 68
+  sample_sentence: 这些期刊的出版以及需要无数木刻板的普及版小说，为大量插图师提供了工作机会，他们的画作主要是通过木版或石版进行再生产。
+  mentions: 2
+  status: candidate
+  figures: []
+- name: 《意大利图画》
+  name_en: ''
+  names_in_text:
+  - 《意大利图画》
+  type_hint: publication
+  hint_by:
+  - 书名号
+  segments:
+  - c11.s10.p02
+  - c11.s10.p03
+  lines:
+  - 276
+  - 278
+  sample_sentence: 这些杂志中的第一份是《意大利图画》（L'Illustrazione Italiana），由艾米利·特乌斯（Emilio Treves, 1834—1916年）1
+  mentions: 2
+  status: candidate
+  figures: []
+- name: 《红磨坊》
+  name_en: ''
+  names_in_text:
+  - 《红磨坊》
+  type_hint: publication
+  hint_by:
+  - 书名号
+  segments:
+  - c11.s02.p12
+  lines:
+  - 94
+  sample_sentence: 到19世纪80年代晚期，谢雷特被称为海报之王，他的个人作品为美术家绘制海报创造了条件，如皮埃尔·伯纳德·亨利·德·图拉索·劳特累克（Pierre Bonnard
+  mentions: 2
+  status: candidate
+  figures: []
+- name: 《论坛画报》
+  name_en: ''
+  names_in_text:
+  - 《论坛画报》
+  type_hint: publication
+  hint_by:
+  - 书名号
+  segments:
+  - c11.s10.p04
+  lines:
+  - 280
+  sample_sentence: 《论坛画报》（La Tribuna Illustrata），是一份于1890年作为《论坛》报的副刊在罗马出版的周刊。
+  mentions: 2
+  status: candidate
+  figures: []
+- name: 《设计论丛》
+  name_en: ''
+  names_in_text:
+  - 《设计论丛》
+  type_hint: publication
+  hint_by:
+  - 书名号
+  segments:
+  - c11.s16.p02
+  lines:
+  - 424
+  sample_sentence: Armed the Nazis）。
+  mentions: 2
+  status: candidate
+  figures: []
+- name: 一战
+  name_en: ''
+  names_in_text:
+  - 一战
+  type_hint: term
+  hint_by:
+  - 引号内术语
+  segments:
+  - c11.s07.p01
+  - c11.s07.p03
+  lines:
+  - 226
+  - 238
+  sample_sentence: 在19世纪的初期，一场被称作“民族复兴”（National Revival）的运动在这块领土上开始了，在奥匈帝国倒台之后成为捷克斯洛伐克（Czechoslova
+  mentions: 2
+  status: candidate
+  figures: []
+- name: 中东地区
+  name_en: ''
+  names_in_text:
+  - 中东地区
+  type_hint: place
+  hint_by:
+  - 地名后缀「地区」
+  segments:
+  - c11.s05.p08
+  - c11.s12.p03
+  lines:
+  - 193
+  - 368
+  sample_sentence: 1867年建立二元制的一个后果是奥地利选择改变其对外政策，从一个欧洲中心国家转向包含亚洲。
+  mentions: 2
+  status: candidate
+  figures: []
+- name: 乐魁索
+  name_en: Le Creusot
+  names_in_text:
+  - 乐魁索
+  - Le Creusot
+  type_hint: person
+  hint_by:
+  - 中文名+括号英文名
+  segments:
+  - c11.s01.p14
+  - c11.s01.p19
+  lines:
+  - 48
+  - 58
+  sample_sentence: 施耐德兄弟购买了乐魁索（Le Creusot）的一家铸造厂，开始生产蒸汽机车和铁轨方面的产品。
+  mentions: 2
+  status: candidate
+  figures: []
+- name: 创建期
+  name_en: ''
+  names_in_text:
+  - 创建期
+  type_hint: term
+  hint_by:
+  - 引号内术语
+  segments:
+  - c11.s03.p03
+  - c11.s03.p06
+  lines:
+  - 121
+  - 127
+  sample_sentence: 德国在1870至1871年“普法战争”（Franco-Prussian War）中的对法胜利，以及德意志民族在后面几年里表现出的创造力，带领德国进入了一个被称作
+  mentions: 2
+  status: candidate
+  figures: []
+- name: 办公室图画记录
+  name_en: ''
+  names_in_text:
+  - 办公室图画记录
+  type_hint: term
+  hint_by:
+  - 引号内术语
+  segments:
+  - c11.s10.p04
+  - c11.s10.p05
+  lines:
+  - 280
+  - 282
+  sample_sentence: 《论坛画报》（La Tribuna Illustrata），是一份于1890年作为《论坛》报的副刊在罗马出版的周刊。
+  mentions: 2
+  status: candidate
+  figures: []
+- name: 可人儿
+  name_en: ''
+  names_in_text:
+  - 可人儿
+  type_hint: term
+  hint_by:
+  - 引号内术语
+  segments:
+  - c11.s02.p09
+  - c11.s02.p14
+  lines:
+  - 88
+  - 113
+  sample_sentence: 谢雷特笔下那活生生的女人，通常被称作“可人儿”（chérettes），成为“美好年代”（Belle Epoque）热情的代表。
+  mentions: 2
+  status: candidate
+  figures: []
+- name: 工业博览会
+  name_en: ''
+  names_in_text:
+  - 工业博览会
+  type_hint: term
+  hint_by:
+  - 引号内术语
+  segments:
+  - c11.s03.p03
+  - c11.s03.p04
+  lines:
+  - 121
+  - 123
+  sample_sentence: 德国在1870至1871年“普法战争”（Franco-Prussian War）中的对法胜利，以及德意志民族在后面几年里表现出的创造力，带领德国进入了一个被称作
+  mentions: 2
+  status: candidate
+  figures: []
+- name: 德国工业
+  name_en: ''
+  names_in_text:
+  - 德国工业
+  type_hint: procedure
+  hint_by:
+  - 词尾「工业」
+  segments:
+  - c11.s03.p07
+  - c11.s03.p08
+  lines:
+  - 129
+  - 131
+  sample_sentence: 尽管在关于应用艺术的讨论中占据优势，并 试图确保其形成高水平的文化，但工业仍然有其自身需要和思路。
+  mentions: 2
+  status: candidate
+  figures: []
+- name: 意大利工业
+  name_en: ''
+  names_in_text:
+  - 意大利工业
+  type_hint: procedure
+  hint_by:
+  - 词尾「工业」
+  segments:
+  - c11.s09.p01
+  - c11.s09.p03
+  lines:
+  - 244
+  - 248
+  sample_sentence: 在意大利1871年统一时，罗马被指定为意大利首都，该国在南北方存在巨大差距，在经济更发达、教育水平更高的北部有如米兰和都灵这样将成为意大利工业化中心的城市，贫穷
+  mentions: 2
+  status: candidate
+  figures: []
+- name: 普兰当
+  name_en: Printemps
+  names_in_text:
+  - 普兰当
+  - Printemps
+  type_hint: term
+  hint_by:
+  - 中文名+括号英文名
+  segments:
+  - c11.s01.p08
+  - c11.s01.p10
+  lines:
+  - 28
+  - 32
+  sample_sentence: 作为现代化进程的一部分，巴黎经历了零售业的革命，百货商店或大型百货商场如蓬马歇（Bon Marché）、罗浮宫（Louvre）、普兰当（Printemps）等纷
+  mentions: 2
+  status: candidate
+  figures: []
+- name: 约翰·海斯科特
+  name_en: John Heskett
+  names_in_text:
+  - 约翰·海斯科特
+  - John Heskett
+  type_hint: person
+  hint_by:
+  - 中文名+括号英文名
+  segments:
+  - c11.s03.p07
+  - c11.s16.p02
+  lines:
+  - 129
+  - 424
+  sample_sentence: 尽管在关于应用艺术的讨论中占据优势，并 试图确保其形成高水平的文化，但工业仍然有其自身需要和思路。
+  mentions: 2
+  status: candidate
+  figures: []
+- name: ·亨利·德·图拉索·劳特累克
+  name_en: Pierre Bonnard Henri de Toulouse-Lautrec
+  names_in_text:
+  - ·亨利·德·图拉索·劳特累克
+  - Pierre Bonnard Henri de Toulouse-Lautrec
+  type_hint: person
+  hint_by:
+  - 中文名+括号英文名+生卒年1864—1901
+  segments:
+  - c11.s02.p12
+  lines:
+  - 94
+  sample_sentence: 到19世纪80年代晚期，谢雷特被称为海报之王，他的个人作品为美术家绘制海报创造了条件，如皮埃尔·伯纳德·亨利·德·图拉索·劳特累克（Pierre Bonnard
+  mentions: 1
+  status: candidate
+  figures: []
+- name: ·博西格
+  name_en: August Borsig
+  names_in_text:
+  - ·博西格
+  - August Borsig
+  type_hint: person
+  hint_by:
+  - 中文名+括号英文名
+  segments:
+  - c11.s03.p01
+  lines:
+  - 117
+  sample_sentence: 德国直到1871年才成为一个国家，但1834年，德意志联邦成员的大部分州除奥地利和其他几个州之外，没有政治统一的要求而只是因为经济合作的原因组成了德意志关税同盟
+  mentions: 1
+  status: candidate
+  figures: []
+- name: ·萨马拉奇
+  name_en: Ofcina Salmoiraghi
+  names_in_text:
+  - ·萨马拉奇
+  - Ofcina Salmoiraghi
+  type_hint: person
+  hint_by:
+  - 中文名+括号英文名
+  segments:
+  - c11.s09.p08
+  lines:
+  - 266
+  sample_sentence: 在19世纪70年代和80年代的成功企业中有倍特力公司（Pirelli Company），成立于1872年，它与美国的固特异公司（Goodyear）相似，生产橡胶
+  mentions: 1
+  status: candidate
+  figures: []
+- name: 《20世纪希腊广告史》
+  name_en: ''
+  names_in_text:
+  - 《20世纪希腊广告史》
+  type_hint: publication
+  hint_by:
+  - 书名号
+  segments:
+  - c11.s16.p02
+  lines:
+  - 424
+  sample_sentence: Armed the Nazis）。
+  mentions: 1
+  status: candidate
+  figures: []
+- name: 《世界旅行》
+  name_en: ''
+  names_in_text:
+  - 《世界旅行》
+  type_hint: publication
+  hint_by:
+  - 书名号
+  segments:
+  - c11.s02.p02
+  lines:
+  - 66
+  sample_sentence: '在 1833 至 1893 年间，一种画报的后续形式出现了：《插图》（L''Illustration）始于 1843 年，被众多刊物中的《画报》（Journal '
+  mentions: 1
+  status: candidate
+  figures: []
+- name: 《世界画报》
+  name_en: ''
+  names_in_text:
+  - 《世界画报》
+  type_hint: publication
+  hint_by:
+  - 书名号
+  segments:
+  - c11.s02.p02
+  lines:
+  - 66
+  sample_sentence: '在 1833 至 1893 年间，一种画报的后续形式出现了：《插图》（L''Illustration）始于 1843 年，被众多刊物中的《画报》（Journal '
+  mentions: 1
+  status: candidate
+  figures: []
+- name: 《伦敦画报》
+  name_en: ''
+  names_in_text:
+  - 《伦敦画报》
+  type_hint: publication
+  hint_by:
+  - 书名号
+  segments:
+  - c11.s13.p04
+  lines:
+  - 380
+  sample_sentence: 对于希腊手工艺文化发展有贡献的第二件事是为1851年伦敦水晶宫展览中的希腊场馆（Greek Pavilion）所做的准备。
+  mentions: 1
+  status: candidate
+  figures: []
+- name: 《作为艺术的海报：朱尔斯·谢雷特以及19世纪后期法国为艺术平等的斗争》
+  name_en: ''
+  names_in_text:
+  - 《作为艺术的海报：朱尔斯·谢雷特以及19世纪后期法国为艺术平等的斗争》
+  type_hint: publication
+  hint_by:
+  - 书名号
+  segments:
+  - c11.s16.p02
+  lines:
+  - 424
+  sample_sentence: Armed the Nazis）。
+  mentions: 1
+  status: candidate
+  figures: []
+- name: 《便士杂志》
+  name_en: ''
+  names_in_text:
+  - 《便士杂志》
+  type_hint: publication
+  hint_by:
+  - 书名号
+  segments:
+  - c11.s02.p01
+  lines:
+  - 64
+  sample_sentence: 对于画报逐渐增长的兴趣，如英国的《便士杂志》（Penny Magazine）。
+  mentions: 1
+  status: candidate
+  figures: []
+- name: 《克虏伯之屋：武装纳粹的钢铁王朝》
+  name_en: ''
+  names_in_text:
+  - 《克虏伯之屋：武装纳粹的钢铁王朝》
+  type_hint: publication
+  hint_by:
+  - 书名号
+  segments:
+  - c11.s16.p01
+  lines:
+  - 422
+  sample_sentence: 《工业设计史，1851—1918》（The History of Industrial Design, 1851—1918）第二卷，伊莱克塔（Electa）的三
+  mentions: 1
+  status: candidate
+  figures: []
+- name: 《关于艺术与产业的联合》
+  name_en: ''
+  names_in_text:
+  - 《关于艺术与产业的联合》
+  type_hint: publication
+  hint_by:
+  - 书名号
+  segments:
+  - c11.s01.p05
+  lines:
+  - 16
+  sample_sentence: 在拿破仑三世的指导下，法国1855年组织了该国的第一次世界博览会，它与水晶宫展览不同，皇帝支持展览具有艺术特色，并且展览宣示着法国作为一种文明力量的强烈意识。
+  mentions: 1
+  status: candidate
+  figures: []
+- name: 《匈牙利应用艺术》
+  name_en: ''
+  names_in_text:
+  - 《匈牙利应用艺术》
+  type_hint: publication
+  hint_by:
+  - 书名号
+  segments:
+  - c11.s06.p02
+  lines:
+  - 216
+  sample_sentence: '在布达佩斯应用艺术博物馆的成立过程中，很有影响力的人物是著名作家和政治家约塞夫·巴郎·爱奥特沃斯·瓦萨罗斯纳莫尼（József Baron Eötvös de '
+  mentions: 1
+  status: candidate
+  figures: []
+- name: 《历史上的海报》
+  name_en: ''
+  names_in_text:
+  - 《历史上的海报》
+  type_hint: publication
+  hint_by:
+  - 书名号
+  segments:
+  - c11.s16.p02
+  lines:
+  - 424
+  sample_sentence: Armed the Nazis）。
+  mentions: 1
+  status: candidate
+  figures: []
+- name: 《夜晚邮报》
+  name_en: ''
+  names_in_text:
+  - 《夜晚邮报》
+  type_hint: publication
+  hint_by:
+  - 书名号
+  segments:
+  - c11.s10.p05
+  lines:
+  - 282
+  sample_sentence: 始于19世纪后期的第三份主要画报杂志是《星期天邮报》（La Domenica del Corriere）， 米兰的《夜晚邮报》（Corriere della S
+  mentions: 1
+  status: candidate
+  figures: []
+- name: 《如画杂志》
+  name_en: ''
+  names_in_text:
+  - 《如画杂志》
+  type_hint: publication
+  hint_by:
+  - 书名号
+  segments:
+  - c11.s02.p01
+  lines:
+  - 64
+  sample_sentence: 对于画报逐渐增长的兴趣，如英国的《便士杂志》（Penny Magazine）。
+  mentions: 1
+  status: candidate
+  figures: []
+- name: 《学者赫尔墨斯》
+  name_en: ''
+  names_in_text:
+  - 《学者赫尔墨斯》
+  type_hint: publication
+  hint_by:
+  - 书名号
+  segments:
+  - c11.s14.p03
+  lines:
+  - 394
+  sample_sentence: 系统化印刷直到独立战争时才在希腊开始采用。
+  mentions: 1
+  status: candidate
+  figures: []
+- name: 《家庭博物馆》
+  name_en: ''
+  names_in_text:
+  - 《家庭博物馆》
+  type_hint: publication
+  hint_by:
+  - 书名号
+  segments:
+  - c11.s02.p01
+  lines:
+  - 64
+  sample_sentence: 对于画报逐渐增长的兴趣，如英国的《便士杂志》（Penny Magazine）。
+  mentions: 1
+  status: candidate
+  figures: []
+- name: 《工业中的艺术》
+  name_en: ''
+  names_in_text:
+  - 《工业中的艺术》
+  type_hint: publication
+  hint_by:
+  - 书名号
+  segments:
+  - c11.s06.p02
+  lines:
+  - 216
+  sample_sentence: '在布达佩斯应用艺术博物馆的成立过程中，很有影响力的人物是著名作家和政治家约塞夫·巴郎·爱奥特沃斯·瓦萨罗斯纳莫尼（József Baron Eötvös de '
+  mentions: 1
+  status: candidate
+  figures: []
+- name: 《工业产品设计：意大利，1870—1918》
+  name_en: ''
+  names_in_text:
+  - 《工业产品设计：意大利，1870—1918》
+  type_hint: publication
+  hint_by:
+  - 书名号
+  segments:
+  - c11.s16.p02
+  lines:
+  - 424
+  sample_sentence: Armed the Nazis）。
+  mentions: 1
+  status: candidate
+  figures: []
+- name: 《工业协会的涌现：第二部分》
+  name_en: ''
+  names_in_text:
+  - 《工业协会的涌现：第二部分》
+  type_hint: publication
+  hint_by:
+  - 书名号
+  segments:
+  - c11.s16.p01
+  lines:
+  - 422
+  sample_sentence: 《工业设计史，1851—1918》（The History of Industrial Design, 1851—1918）第二卷，伊莱克塔（Electa）的三
+  mentions: 1
+  status: candidate
+  figures: []
+- name: 《工业设计史，1851—1918》
+  name_en: ''
+  names_in_text:
+  - 《工业设计史，1851—1918》
+  type_hint: publication
+  hint_by:
+  - 书名号
+  segments:
+  - c11.s16.p01
+  lines:
+  - 422
+  sample_sentence: 《工业设计史，1851—1918》（The History of Industrial Design, 1851—1918）第二卷，伊莱克塔（Electa）的三
+  mentions: 1
+  status: candidate
+  figures: []
+- name: 《工作室》
+  name_en: ''
+  names_in_text:
+  - 《工作室》
+  type_hint: publication
+  hint_by:
+  - 书名号
+  segments:
+  - c11.s10.p03
+  lines:
+  - 278
+  sample_sentence: Illustrazione Universale），但特乌斯在发行两年后改了名字。
+  mentions: 1
+  status: candidate
+  figures: []
+- name: 《巴黎画 报》
+  name_en: ''
+  names_in_text:
+  - 《巴黎画 报》
+  type_hint: publication
+  hint_by:
+  - 书名号
+  segments:
+  - c11.s02.p02
+  lines:
+  - 66
+  sample_sentence: '在 1833 至 1893 年间，一种画报的后续形式出现了：《插图》（L''Illustration）始于 1843 年，被众多刊物中的《画报》（Journal '
+  mentions: 1
+  status: candidate
+  figures: []
+- name: 《希腊号角》
+  name_en: ''
+  names_in_text:
+  - 《希腊号角》
+  type_hint: publication
+  hint_by:
+  - 书名号
+  segments:
+  - c11.s14.p04
+  lines:
+  - 396
+  sample_sentence: 他们的努力促使了大量报纸在独立战争后开始出现在这个新国家中。
+  mentions: 1
+  status: candidate
+  figures: []
+- name: 《希腊字体设计入门》
+  name_en: ''
+  names_in_text:
+  - 《希腊字体设计入门》
+  type_hint: publication
+  hint_by:
+  - 书名号
+  segments:
+  - c11.s16.p02
+  lines:
+  - 424
+  sample_sentence: Armed the Nazis）。
+  mentions: 1
+  status: candidate
+  figures: []
+- name: 《希腊邮报》
+  name_en: ''
+  names_in_text:
+  - 《希腊邮报》
+  type_hint: publication
+  hint_by:
+  - 书名号
+  segments:
+  - c11.s14.p11
+  lines:
+  - 414
+  sample_sentence: （Salpinx Hellenike），首次发行于1821年。
+  mentions: 1
+  status: candidate
+  figures: []
+- name: 《平面设计史》
+  name_en: ''
+  names_in_text:
+  - 《平面设计史》
+  type_hint: publication
+  hint_by:
+  - 书名号
+  segments:
+  - c11.s16.p02
+  lines:
+  - 424
+  sample_sentence: Armed the Nazis）。
+  mentions: 1
+  status: candidate
+  figures: []
+- name: 《应用艺术文丛》
+  name_en: ''
+  names_in_text:
+  - 《应用艺术文丛》
+  type_hint: publication
+  hint_by:
+  - 书名号
+  segments:
+  - c11.s03.p05
+  lines:
+  - 125
+  sample_sentence: 遵循着伦敦南肯辛顿博物馆的先例，应用艺术博物馆的建立也在逐步进行。
+  mentions: 1
+  status: candidate
+  figures: []
+- name: 《德国公众反现代主义的兴起：城市里的工匠大师，1873—1896》
+  name_en: ''
+  names_in_text:
+  - 《德国公众反现代主义的兴起：城市里的工匠大师，1873—1896》
+  type_hint: publication
+  hint_by:
+  - 书名号
+  segments:
+  - c11.s16.p02
+  lines:
+  - 424
+  sample_sentence: Armed the Nazis）。
+  mentions: 1
+  status: candidate
+  figures: []
+- name: 《德国设计，1870—1918》
+  name_en: ''
+  names_in_text:
+  - 《德国设计，1870—1918》
+  type_hint: publication
+  hint_by:
+  - 书名号
+  segments:
+  - c11.s16.p02
+  lines:
+  - 424
+  sample_sentence: Armed the Nazis）。
+  mentions: 1
+  status: candidate
+  figures: []
+- name: 《意大利画报》
+  name_en: ''
+  names_in_text:
+  - 《意大利画报》
+  type_hint: publication
+  hint_by:
+  - 书名号
+  segments:
+  - c11.s10.p04
+  lines:
+  - 280
+  sample_sentence: 《论坛画报》（La Tribuna Illustrata），是一份于1890年作为《论坛》报的副刊在罗马出版的周刊。
+  mentions: 1
+  status: candidate
+  figures: []
+- name: 《意大利设计：1870年到当下》
+  name_en: ''
+  names_in_text:
+  - 《意大利设计：1870年到当下》
+  type_hint: publication
+  hint_by:
+  - 书名号
+  segments:
+  - c11.s16.p02
+  lines:
+  - 424
+  sample_sentence: Armed the Nazis）。
+  mentions: 1
+  status: candidate
+  figures: []
+- name: 《拉封丹寓言》
+  name_en: ''
+  names_in_text:
+  - 《拉封丹寓言》
+  type_hint: publication
+  hint_by:
+  - 书名号
+  segments:
+  - c11.s02.p03
+  lines:
+  - 68
+  sample_sentence: 这些期刊的出版以及需要无数木刻板的普及版小说，为大量插图师提供了工作机会，他们的画作主要是通过木版或石版进行再生产。
+  mentions: 1
+  status: candidate
+  figures: []
+- name: 《插图》
+  name_en: ''
+  names_in_text:
+  - 《插图》
+  type_hint: publication
+  hint_by:
+  - 书名号
+  segments:
+  - c11.s02.p02
+  lines:
+  - 66
+  sample_sentence: '在 1833 至 1893 年间，一种画报的后续形式出现了：《插图》（L''Illustration）始于 1843 年，被众多刊物中的《画报》（Journal '
+  mentions: 1
+  status: candidate
+  figures: []
+- name: 《插图年代》
+  name_en: ''
+  names_in_text:
+  - 《插图年代》
+  type_hint: publication
+  hint_by:
+  - 书名号
+  segments:
+  - c11.s02.p02
+  lines:
+  - 66
+  sample_sentence: '在 1833 至 1893 年间，一种画报的后续形式出现了：《插图》（L''Illustration）始于 1843 年，被众多刊物中的《画报》（Journal '
+  mentions: 1
+  status: candidate
+  figures: []
+- name: 《插图海报》
+  name_en: ''
+  names_in_text:
+  - 《插图海报》
+  type_hint: publication
+  hint_by:
+  - 书名号
+  segments:
+  - c11.s02.p08
+  lines:
+  - 86
+  sample_sentence: 1880年，谢雷特的海报被小说家和批评家于思曼（J.K.Huysmans）注意到了，他发现这些海报要比他在沙龙上看到的学院派绘画好。
+  mentions: 1
+  status: candidate
+  figures: []
+- name: 《新世界图画》
+  name_en: ''
+  names_in_text:
+  - 《新世界图画》
+  type_hint: publication
+  hint_by:
+  - 书名号
+  segments:
+  - c11.s10.p02
+  lines:
+  - 276
+  sample_sentence: 这些杂志中的第一份是《意大利图画》（L'Illustrazione Italiana），由艾米利·特乌斯（Emilio Treves, 1834—1916年）1
+  mentions: 1
+  status: candidate
+  figures: []
+- name: 《新闻》
+  name_en: ''
+  names_in_text:
+  - 《新闻》
+  type_hint: publication
+  hint_by:
+  - 书名号
+  segments:
+  - c11.s14.p03
+  lines:
+  - 394
+  sample_sentence: 系统化印刷直到独立战争时才在希腊开始采用。
+  mentions: 1
+  status: candidate
+  figures: []
+- name: 《施耐德公司及其工程：国际国内的实践探索，1836—1949》
+  name_en: ''
+  names_in_text:
+  - 《施耐德公司及其工程：国际国内的实践探索，1836—1949》
+  type_hint: publication
+  hint_by:
+  - 书名号
+  segments:
+  - c11.s16.p01
+  lines:
+  - 422
+  sample_sentence: 《工业设计史，1851—1918》（The History of Industrial Design, 1851—1918）第二卷，伊莱克塔（Electa）的三
+  mentions: 1
+  status: candidate
+  figures: []
+- name: 《星期天邮报》
+  name_en: ''
+  names_in_text:
+  - 《星期天邮报》
+  type_hint: publication
+  hint_by:
+  - 书名号
+  segments:
+  - c11.s10.p05
+  lines:
+  - 282
+  sample_sentence: 始于19世纪后期的第三份主要画报杂志是《星期天邮报》（La Domenica del Corriere）， 米兰的《夜晚邮报》（Corriere della S
+  mentions: 1
+  status: candidate
+  figures: []
+- name: 《格列佛游记》
+  name_en: ''
+  names_in_text:
+  - 《格列佛游记》
+  type_hint: publication
+  hint_by:
+  - 书名号
+  segments:
+  - c11.s02.p03
+  lines:
+  - 68
+  sample_sentence: 这些期刊的出版以及需要无数木刻板的普及版小说，为大量插图师提供了工作机会，他们的画作主要是通过木版或石版进行再生产。
+  mentions: 1
+  status: candidate
+  figures: []
+- name: 《欧洲的创新与技术：从十八世纪到当下》
+  name_en: ''
+  names_in_text:
+  - 《欧洲的创新与技术：从十八世纪到当下》
+  type_hint: publication
+  hint_by:
+  - 书名号
+  segments:
+  - c11.s16.p01
+  lines:
+  - 422
+  sample_sentence: 《工业设计史，1851—1918》（The History of Industrial Design, 1851—1918）第二卷，伊莱克塔（Electa）的三
+  mentions: 1
+  status: candidate
+  figures: []
+- name: 《海报》
+  name_en: ''
+  names_in_text:
+  - 《海报》
+  type_hint: publication
+  hint_by:
+  - 书名号
+  segments:
+  - c11.s16.p02
+  lines:
+  - 424
+  sample_sentence: Armed the Nazis）。
+  mentions: 1
+  status: candidate
+  figures: []
+- name: 《环球杂志》
+  name_en: ''
+  names_in_text:
+  - 《环球杂志》
+  type_hint: publication
+  hint_by:
+  - 书名号
+  segments:
+  - c11.s02.p01
+  lines:
+  - 64
+  sample_sentence: 对于画报逐渐增长的兴趣，如英国的《便士杂志》（Penny Magazine）。
+  mentions: 1
+  status: candidate
+  figures: []
+- name: 《画报》
+  name_en: ''
+  names_in_text:
+  - 《画报》
+  type_hint: publication
+  hint_by:
+  - 书名号
+  segments:
+  - c11.s02.p02
+  lines:
+  - 66
+  sample_sentence: '在 1833 至 1893 年间，一种画报的后续形式出现了：《插图》（L''Illustration）始于 1843 年，被众多刊物中的《画报》（Journal '
+  mentions: 1
+  status: candidate
+  figures: []
+- name: 《短暂的回顾：世博会、伟大展览和世界市场，1851—1939》
+  name_en: ''
+  names_in_text:
+  - 《短暂的回顾：世博会、伟大展览和世界市场，1851—1939》
+  type_hint: publication
+  hint_by:
+  - 书名号
+  segments:
+  - c11.s16.p01
+  lines:
+  - 422
+  sample_sentence: 《工业设计史，1851—1918》（The History of Industrial Design, 1851—1918）第二卷，伊莱克塔（Electa）的三
+  mentions: 1
+  status: candidate
+  figures: []
+- name: 《索耐特：家具150年》
+  name_en: ''
+  names_in_text:
+  - 《索耐特：家具150年》
+  type_hint: publication
+  hint_by:
+  - 书名号
+  segments:
+  - c11.s16.p02
+  lines:
+  - 424
+  sample_sentence: Armed the Nazis）。
+  mentions: 1
+  status: candidate
+  figures: []
+- name: 《美术报》
+  name_en: ''
+  names_in_text:
+  - 《美术报》
+  type_hint: publication
+  hint_by:
+  - 书名号
+  segments:
+  - c11.s02.p08
+  lines:
+  - 86
+  sample_sentence: 1880年，谢雷特的海报被小说家和批评家于思曼（J.K.Huysmans）注意到了，他发现这些海报要比他在沙龙上看到的学院派绘画好。
+  mentions: 1
+  status: candidate
+  figures: []
+- name: 《艺术与工业》
+  name_en: ''
+  names_in_text:
+  - 《艺术与工业》
+  type_hint: publication
+  hint_by:
+  - 书名号
+  segments:
+  - c11.s03.p05
+  lines:
+  - 125
+  sample_sentence: 遵循着伦敦南肯辛顿博物馆的先例，应用艺术博物馆的建立也在逐步进行。
+  mentions: 1
+  status: candidate
+  figures: []
+- name: 《虚弱的创新：希腊设计史中的片段》
+  name_en: ''
+  names_in_text:
+  - 《虚弱的创新：希腊设计史中的片段》
+  type_hint: publication
+  hint_by:
+  - 书名号
+  segments:
+  - c11.s16.p02
+  lines:
+  - 424
+  sample_sentence: Armed the Nazis）。
+  mentions: 1
+  status: candidate
+  figures: []
+- name: 《西欧的铁路与经济发展，1830—1914》
+  name_en: ''
+  names_in_text:
+  - 《西欧的铁路与经济发展，1830—1914》
+  type_hint: publication
+  hint_by:
+  - 书名号
+  segments:
+  - c11.s16.p01
+  lines:
+  - 422
+  sample_sentence: 《工业设计史，1851—1918》（The History of Industrial Design, 1851—1918）第二卷，伊莱克塔（Electa）的三
+  mentions: 1
+  status: candidate
+  figures: []
+- name: 《论坛》
+  name_en: ''
+  names_in_text:
+  - 《论坛》
+  type_hint: publication
+  hint_by:
+  - 书名号
+  segments:
+  - c11.s10.p04
+  lines:
+  - 280
+  sample_sentence: 《论坛画报》（La Tribuna Illustrata），是一份于1890年作为《论坛》报的副刊在罗马出版的周刊。
+  mentions: 1
+  status: candidate
+  figures: []
+- name: 《语言文化字体：统一码时代的国际字体设计》
+  name_en: ''
+  names_in_text:
+  - 《语言文化字体：统一码时代的国际字体设计》
+  type_hint: publication
+  hint_by:
+  - 书名号
+  segments:
+  - c11.s16.p02
+  lines:
+  - 424
+  sample_sentence: Armed the Nazis）。
+  mentions: 1
+  status: candidate
+  figures: []
+- name: 《青年》
+  name_en: ''
+  names_in_text:
+  - 《青年》
+  type_hint: publication
+  hint_by:
+  - 书名号
+  segments:
+  - c11.s10.p03
+  lines:
+  - 278
+  sample_sentence: Illustrazione Universale），但特乌斯在发行两年后改了名字。
+  mentions: 1
+  status: candidate
+  figures: []
+- name: 《黎明》
+  name_en: ''
+  names_in_text:
+  - 《黎明》
+  type_hint: publication
+  hint_by:
+  - 书名号
+  segments:
+  - c11.s14.p12
+  lines:
+  - 416
+  sample_sentence: 希腊第一份印刷插图广告的报纸是1864年的《黎明》（Auge），它推动了支持方块文字稿件的插图运用的迅速增长。
+  mentions: 1
+  status: candidate
+  figures: []
+- name: 一位维克多·雨果
+  name_en: Victor Hugo
+  names_in_text:
+  - 一位维克多·雨果
+  - Victor Hugo
+  type_hint: person
+  hint_by:
+  - 中文名+括号英文名
+  segments:
+  - c11.s02.p03
+  lines:
+  - 68
+  sample_sentence: 这些期刊的出版以及需要无数木刻板的普及版小说，为大量插图师提供了工作机会，他们的画作主要是通过木版或石版进行再生产。
+  mentions: 1
+  status: candidate
+  figures: []
+- name: 一位遵循埃特尔伯格形式思想
+  name_en: Kunstgewerbereform
+  names_in_text:
+  - 一位遵循埃特尔伯格形式思想
+  - Kunstgewerbereform
+  type_hint: term
+  hint_by:
+  - 中文名+括号英文名
+  segments:
+  - c11.s05.p12
+  lines:
+  - 201
+  sample_sentence: 公司遵循埃特尔伯格关于依赖于历史风格的建议，生产了大量玻璃套件和独立产品。
+  mentions: 1
+  status: candidate
+  figures: []
+- name: 一家工业
+  name_en: ''
+  names_in_text:
+  - 一家工业
+  type_hint: procedure
+  hint_by:
+  - 词尾「工业」
+  segments:
+  - c11.s05.p11
+  lines:
+  - 199
+  sample_sentence: 取了埃特尔伯格哲学的一家工业公司是J. & L. 罗伯麦（J. & L. Lobmeyr）公司，一家由天才玻璃设计师约瑟夫·罗伯麦（Josef Lobmeyr,
+  mentions: 1
+  status: candidate
+  figures: []
+- name: 一群祖鲁人
+  name_en: Zulus
+  names_in_text:
+  - 一群祖鲁人
+  - Zulus
+  type_hint: term
+  hint_by:
+  - 中文名+括号英文名
+  segments:
+  - c11.s02.p14
+  lines:
+  - 113
+  sample_sentence: 除了以音乐厅、舞会甚至是为照明用油或者香烟纸做广告的丰满而细腰的“可人儿”形象象征“美好年代”的海报外，大量法国海报画家还表现了种族主义主题，尤其是被夸张描画的
+  mentions: 1
+  status: candidate
+  figures: []
+- name: 世纪之前伊莱·惠特尼
+  name_en: Eli Whitney
+  names_in_text:
+  - 世纪之前伊莱·惠特尼
+  - Eli Whitney
+  type_hint: person
+  hint_by:
+  - 中文名+括号英文名
+  segments:
+  - c11.s05.p05
+  lines:
+  - 184
+  sample_sentence: 用许多拧在一起的小构件组装成椅子的思路是家居产品工业化的早期尝试，与半个世纪之前伊莱·惠特尼（Eli Whitney）给美国陆军造的毛瑟枪相似。
+  mentions: 1
+  status: candidate
+  figures: []
+- name: 丹尼尔·笛福
+  name_en: Daniel Defoe
+  names_in_text:
+  - 丹尼尔·笛福
+  - Daniel Defoe
+  type_hint: person
+  hint_by:
+  - 中文名+括号英文名
+  segments:
+  - c11.s02.p03
+  lines:
+  - 68
+  sample_sentence: 这些期刊的出版以及需要无数木刻板的普及版小说，为大量插图师提供了工作机会，他们的画作主要是通过木版或石版进行再生产。
+  mentions: 1
+  status: candidate
+  figures: []
+- name: 丹尼斯·拉菲特
+  name_en: Denis Rafet
+  names_in_text:
+  - 丹尼斯·拉菲特
+  - Denis Rafet
+  type_hint: person
+  hint_by:
+  - 中文名+括号英文名+生卒年1804—1860
+  segments:
+  - c11.s02.p03
+  lines:
+  - 68
+  sample_sentence: 这些期刊的出版以及需要无数木刻板的普及版小说，为大量插图师提供了工作机会，他们的画作主要是通过木版或石版进行再生产。
+  mentions: 1
+  status: candidate
+  figures: []
+- name: 丹麦建筑师西奥菲勒斯·汉森
+  name_en: Teophilus Hansen
+  names_in_text:
+  - 丹麦建筑师西奥菲勒斯·汉森
+  - Teophilus Hansen
+  type_hint: person
+  hint_by:
+  - 中文名+括号英文名+生卒年1813—1891
+  segments:
+  - c11.s05.p12
+  lines:
+  - 201
+  sample_sentence: 公司遵循埃特尔伯格关于依赖于历史风格的建议，生产了大量玻璃套件和独立产品。
+  mentions: 1
+  status: candidate
+  figures: []
+- name: 丹麦设计师马丁·厄若普
+  name_en: Martin Nyrop
+  names_in_text:
+  - 丹麦设计师马丁·厄若普
+  - Martin Nyrop
+  type_hint: person
+  hint_by:
+  - 中文名+括号英文名+生卒年1849—1921
+  segments:
+  - c11.s11.p03
+  lines:
+  - 298
+  sample_sentence: 在19世纪前半段时间里，尽管斯堪的纳维亚国家在国际出口市场上并不是强有力的竞争者，但追随着法国的前例，他们仍然举办了许多工业博览会。
+  mentions: 1
+  status: candidate
+  figures: []
+- name: 乌托邦
+  name_en: ''
+  names_in_text:
+  - 乌托邦
+  type_hint: place
+  hint_by:
+  - 地名后缀「邦」
+  segments:
+  - c11.s01.p05
+  lines:
+  - 16
+  sample_sentence: 在拿破仑三世的指导下，法国1855年组织了该国的第一次世界博览会，它与水晶宫展览不同，皇帝支持展览具有艺术特色，并且展览宣示着法国作为一种文明力量的强烈意识。
+  mentions: 1
+  status: candidate
+  figures: []
+- name: 二战
+  name_en: ''
+  names_in_text:
+  - 二战
+  type_hint: term
+  hint_by:
+  - 引号内术语
+  segments:
+  - c11.s07.p01
+  lines:
+  - 226
+  sample_sentence: 在19世纪的初期，一场被称作“民族复兴”（National Revival）的运动在这块领土上开始了，在奥匈帝国倒台之后成为捷克斯洛伐克（Czechoslova
+  mentions: 1
+  status: candidate
+  figures: []
+- name: 亚历山大·格拉汉姆·贝尔
+  name_en: Alexander Graham Bell
+  names_in_text:
+  - 亚历山大·格拉汉姆·贝尔
+  - Alexander Graham Bell
+  type_hint: person
+  hint_by:
+  - 中文名+括号英文名
+  segments:
+  - c11.s11.p12
+  lines:
+  - 332
+  sample_sentence: 斯堪的纳维亚在19世纪最为人所知的是它的手工艺工厂，瑞典人拉斯·马格纳斯·爱立信（Lars Magnus Ericsson, 1846—1926年）还是创造了一
+  mentions: 1
+  status: candidate
+  figures: []
+- name: 亚历山大·格雷厄姆·贝尔
+  name_en: Alexander Graham Bell
+  names_in_text:
+  - 亚历山大·格雷厄姆·贝尔
+  - Alexander Graham Bell
+  type_hint: person
+  hint_by:
+  - 中文名+括号英文名
+  segments:
+  - c11.s03.p08
+  lines:
+  - 131
+  sample_sentence: 德国工业生产率激增的一个原因是几个大型企业的建立，到19时期后期，西门子-哈尔斯 克（Siemens & Halske）公司和克虏伯公司在新兴的电力设备和武器装
+  mentions: 1
+  status: candidate
+  figures: []
+- name: 交换机技术
+  name_en: ''
+  names_in_text:
+  - 交换机技术
+  type_hint: procedure
+  hint_by:
+  - 词尾「技术」
+  segments:
+  - c11.s11.p14
+  lines:
+  - 336
+  sample_sentence: 爱立信不像其他一些人那样，在一种全身心致力于机器动力制造的发展文化中工作，他能扩充他的公司是因为他们生产的电话拥有市场。
+  mentions: 1
+  status: candidate
+  figures: []
+- name: 亨利·德·图拉索·劳特累克
+  name_en: ''
+  names_in_text:
+  - 亨利·德·图拉索·劳特累克
+  type_hint: work
+  hint_by:
+  - 图版图11.04
+  segments: []
+  lines:
+  - 100
+  sample_sentence: 亨利·德·图拉索·劳特累克，《红磨坊》，海报，1891 年。
+  mentions: 1
+  status: candidate
+  figures:
+  - 图11.04
+- name: 亨利·鲍朗格
+  name_en: Henri Boulanger
+  names_in_text:
+  - 亨利·鲍朗格
+  - Henri Boulanger
+  type_hint: person
+  hint_by:
+  - 中文名+括号英文名
+  segments:
+  - c11.s02.p07
+  lines:
+  - 84
+  sample_sentence: 直到1888年时，谢雷特都是用三种颜色绘画，但在此之后他再也没用过少于四种或五种颜色。
+  mentions: 1
+  status: candidate
+  figures: []
+- name: 人包括毕沙罗·卡斯切拉
+  name_en: Basilio Cascella
+  names_in_text:
+  - 人包括毕沙罗·卡斯切拉
+  - Basilio Cascella
+  type_hint: person
+  hint_by:
+  - 中文名+括号英文名+生卒年1860—1950
+  segments:
+  - c11.s10.p04
+  lines:
+  - 280
+  sample_sentence: 《论坛画报》（La Tribuna Illustrata），是一份于1890年作为《论坛》报的副刊在罗马出版的周刊。
+  mentions: 1
+  status: candidate
+  figures: []
+- name: 什切青
+  name_en: Stettin
+  names_in_text:
+  - 什切青
+  - Stettin
+  type_hint: term
+  hint_by:
+  - 中文名+括号英文名
+  segments:
+  - c11.s03.p14
+  lines:
+  - 151
+  sample_sentence: 在威廉二世的强力支持下，德国还在远洋客轮上与英国争夺霸权。
+  mentions: 1
+  status: candidate
+  figures: []
+- name: 伊莱克塔
+  name_en: Electa
+  names_in_text:
+  - 伊莱克塔
+  - Electa
+  type_hint: term
+  hint_by:
+  - 中文名+括号英文名
+  segments:
+  - c11.s16.p01
+  lines:
+  - 422
+  sample_sentence: 《工业设计史，1851—1918》（The History of Industrial Design, 1851—1918）第二卷，伊莱克塔（Electa）的三
+  mentions: 1
+  status: candidate
+  figures: []
+- name: 伏尔甘船厂
+  name_en: Vulcan Shipyards
+  names_in_text:
+  - 伏尔甘船厂
+  - Vulcan Shipyards
+  type_hint: person
+  hint_by:
+  - 中文名+括号英文名
+  segments:
+  - c11.s03.p14
+  lines:
+  - 151
+  sample_sentence: 在威廉二世的强力支持下，德国还在远洋客轮上与英国争夺霸权。
+  mentions: 1
+  status: candidate
+  figures: []
+- name: 传统能够指引工业
+  name_en: ''
+  names_in_text:
+  - 传统能够指引工业
+  type_hint: procedure
+  hint_by:
+  - 词尾「工业」
+  segments:
+  - c11.s05.p10
+  lines:
+  - 197
+  sample_sentence: 埃特尔伯格对于应用艺术应当如何发展有着明确的意见。
+  mentions: 1
+  status: candidate
+  figures: []
+- name: 伦基·伯庞德
+  name_en: Luigi Bompard
+  names_in_text:
+  - 伦基·伯庞德
+  - Luigi Bompard
+  type_hint: person
+  hint_by:
+  - 中文名+括号英文名+生卒年1879—1953
+  segments:
+  - c11.s10.p03
+  lines:
+  - 278
+  sample_sentence: Illustrazione Universale），但特乌斯在发行两年后改了名字。
+  mentions: 1
+  status: candidate
+  figures: []
+- name: 作亨利·盖瑞
+  name_en: Henri Gray
+  names_in_text:
+  - 作亨利·盖瑞
+  - Henri Gray
+  type_hint: person
+  hint_by:
+  - 中文名+括号英文名+生卒年1858—1924
+  segments:
+  - c11.s02.p07
+  lines:
+  - 84
+  sample_sentence: 直到1888年时，谢雷特都是用三种颜色绘画，但在此之后他再也没用过少于四种或五种颜色。
+  mentions: 1
+  status: candidate
+  figures: []
+- name: 作卡雷利亚风格
+  name_en: Karelia
+  names_in_text:
+  - 作卡雷利亚风格
+  - Karelia
+  type_hint: term
+  hint_by:
+  - 中文名+括号英文名
+  segments:
+  - c11.s11.p02
+  lines:
+  - 288
+  sample_sentence: 与欧洲其他地区涌现出来的中产阶级相似，斯堪的纳维亚中产阶级被装饰艺术中的复兴风格所吸引。
+  mentions: 1
+  status: candidate
+  figures: []
+- name: 作双元帝国
+  name_en: Dual Monarchy
+  names_in_text:
+  - 作双元帝国
+  - Dual Monarchy
+  type_hint: person
+  hint_by:
+  - 中文名+括号英文名
+  segments:
+  - c11.s04.p01
+  lines:
+  - 159
+  sample_sentence: 从 1804 年起，奥地利帝国成为受哈布斯堡（Hapsburg）家族统治的领土。
+  mentions: 1
+  status: candidate
+  figures: []
+- name: 作奥森国王
+  name_en: King Othon
+  names_in_text:
+  - 作奥森国王
+  - King Othon
+  type_hint: person
+  hint_by:
+  - 中文名+括号英文名
+  segments:
+  - c11.s12.p02
+  lines:
+  - 366
+  sample_sentence: 1832年，希腊正式成为主权国家，是由一份欧洲列强所签署的条约而不是希腊自己所授权认定的。
+  mentions: 1
+  status: candidate
+  figures: []
+- name: 佩妮·斯帕克
+  name_en: Penny Sparke
+  names_in_text:
+  - 佩妮·斯帕克
+  - Penny Sparke
+  type_hint: person
+  hint_by:
+  - 中文名+括号英文名
+  segments:
+  - c11.s16.p02
+  lines:
+  - 424
+  sample_sentence: Armed the Nazis）。
+  mentions: 1
+  status: candidate
+  figures: []
+- name: 依薇·吉尔伯特
+  name_en: Yvette Guilbert
+  names_in_text:
+  - 依薇·吉尔伯特
+  - Yvette Guilbert
+  type_hint: person
+  hint_by:
+  - 中文名+括号英文名
+  segments:
+  - c11.s02.p12
+  lines:
+  - 94
+  sample_sentence: 到19世纪80年代晚期，谢雷特被称为海报之王，他的个人作品为美术家绘制海报创造了条件，如皮埃尔·伯纳德·亨利·德·图拉索·劳特累克（Pierre Bonnard
+  mentions: 1
+  status: candidate
+  figures: []
+- name: 保罗·加瓦尔尼
+  name_en: Paul Gavarni
+  names_in_text:
+  - 保罗·加瓦尔尼
+  - Paul Gavarni
+  type_hint: person
+  hint_by:
+  - 中文名+括号英文名+生卒年1804—1866
+  segments:
+  - c11.s02.p03
+  lines:
+  - 68
+  sample_sentence: 这些期刊的出版以及需要无数木刻板的普及版小说，为大量插图师提供了工作机会，他们的画作主要是通过木版或石版进行再生产。
+  mentions: 1
+  status: candidate
+  figures: []
+- name: 保罗·格林哈尔什
+  name_en: Paul Greenhalgh
+  names_in_text:
+  - 保罗·格林哈尔什
+  - Paul Greenhalgh
+  type_hint: person
+  hint_by:
+  - 中文名+括号英文名
+  segments:
+  - c11.s16.p01
+  lines:
+  - 422
+  sample_sentence: 《工业设计史，1851—1918》（The History of Industrial Design, 1851—1918）第二卷，伊莱克塔（Electa）的三
+  mentions: 1
+  status: candidate
+  figures: []
+- name: 倍特力公司
+  name_en: Pirelli Company
+  names_in_text:
+  - 倍特力公司
+  - Pirelli Company
+  type_hint: person
+  hint_by:
+  - 中文名+括号英文名
+  segments:
+  - c11.s09.p08
+  lines:
+  - 266
+  sample_sentence: 在19世纪70年代和80年代的成功企业中有倍特力公司（Pirelli Company），成立于1872年，它与美国的固特异公司（Goodyear）相似，生产橡胶
+  mentions: 1
+  status: candidate
+  figures: []
+- name: 儿子弗里茨
+  name_en: Fritz
+  names_in_text:
+  - 儿子弗里茨
+  - Fritz
+  type_hint: term
+  hint_by:
+  - 中文名+括号英文名
+  segments:
+  - c11.s03.p13
+  lines:
+  - 149
+  sample_sentence: 在与威廉一世（Kaiser Wilhelm I）和德国政府的辩论中，克虏伯认为他需要保持一个大型的研究和开发部门，以此保持普鲁士在武器设计上的霸权。
+  mentions: 1
+  status: candidate
+  figures: []
+- name: 儿子路德维格
+  name_en: Ludwig
+  names_in_text:
+  - 儿子路德维格
+  - Ludwig
+  type_hint: person
+  hint_by:
+  - 中文名+括号英文名+生卒年1829—1917
+  segments:
+  - c11.s05.p11
+  lines:
+  - 199
+  sample_sentence: 取了埃特尔伯格哲学的一家工业公司是J. & L. 罗伯麦（J. & L. Lobmeyr）公司，一家由天才玻璃设计师约瑟夫·罗伯麦（Josef Lobmeyr,
+  mentions: 1
+  status: candidate
+  figures: []
+- name: 克洛德·加拉蒙
+  name_en: Claude Garamond
+  names_in_text:
+  - 克洛德·加拉蒙
+  - Claude Garamond
+  type_hint: person
+  hint_by:
+  - 中文名+括号英文名
+  segments:
+  - c11.s14.p01
+  lines:
+  - 390
+  sample_sentence: 大量希腊字体是在15世纪到20世纪之间所设计的，但希腊自己几乎没有生产出什么字体。
+  mentions: 1
+  status: candidate
+  figures: []
+- name: 克里斯托弗·威尔克
+  name_en: Christopher Wilk
+  names_in_text:
+  - 克里斯托弗·威尔克
+  - Christopher Wilk
+  type_hint: person
+  hint_by:
+  - 中文名+括号英文名
+  segments:
+  - c11.s16.p02
+  lines:
+  - 424
+  sample_sentence: Armed the Nazis）。
+  mentions: 1
+  status: candidate
+  figures: []
+- name: 公社
+  name_en: ''
+  names_in_text:
+  - 公社
+  type_hint: term
+  hint_by:
+  - 引号内术语
+  segments:
+  - c11.s01.p11
+  lines:
+  - 34
+  sample_sentence: 到东方风格家具出现在普兰当百货商店的目录上时，拿破仑三世已经被政变推翻了。
+  mentions: 1
+  status: candidate
+  figures: []
+- name: 关税同盟州
+  name_en: ''
+  names_in_text:
+  - 关税同盟州
+  type_hint: place
+  hint_by:
+  - 地名后缀「州」
+  segments:
+  - c11.s03.p01
+  lines:
+  - 117
+  sample_sentence: 德国直到1871年才成为一个国家，但1834年，德意志联邦成员的大部分州除奥地利和其他几个州之外，没有政治统一的要求而只是因为经济合作的原因组成了德意志关税同盟
+  mentions: 1
+  status: candidate
+  figures: []
+- name: 写作球
+  name_en: ''
+  names_in_text:
+  - 写作球
+  type_hint: term
+  hint_by:
+  - 引号内术语
+  segments:
+  - c11.s11.p04
+  lines:
+  - 300
+  sample_sentence: 在哥本哈根及海外广受注意的丹麦产品是“写作球”（Skrivekugle），由一位名为马林·汉森的牧师（H. J. R. Malling-Hansen, 1835
+  mentions: 1
+  status: candidate
+  figures: []
+- name: 决议
+  name_en: ''
+  names_in_text:
+  - 决议
+  type_hint: term
+  hint_by:
+  - 引号内术语
+  segments:
+  - c11.s03.p12
+  lines:
+  - 147
+  sample_sentence: 到19世纪60年代早期，就像一位普鲁士政治家所说的，工业国家开始相信“血与铁”是一种比“演讲和决议”更加具有力量的手段。
+  mentions: 1
+  status: candidate
+  figures: []
+- name: 创办时期
+  name_en: ''
+  names_in_text:
+  - 创办时期
+  type_hint: term
+  hint_by:
+  - 词尾「时期」
+  segments:
+  - c11.s11.p10
+  lines:
+  - 320
+  sample_sentence: 斯堪的纳维亚的早期瓷器厂罗斯兰厂（Rörstrand）1726年在斯德哥尔摩附近成立，皇家瓷器厂（Den Kongelige Porcelaensfabrik）
+  mentions: 1
+  status: candidate
+  figures: []
+- name: 前军官伊格纳西奥·保罗
+  name_en: Ignacio Porro
+  names_in_text:
+  - 前军官伊格纳西奥·保罗
+  - Ignacio Porro
+  type_hint: person
+  hint_by:
+  - 中文名+括号英文名+生卒年1801—1875
+  segments:
+  - c11.s09.p08
+  lines:
+  - 266
+  sample_sentence: 在19世纪70年代和80年代的成功企业中有倍特力公司（Pirelli Company），成立于1872年，它与美国的固特异公司（Goodyear）相似，生产橡胶
+  mentions: 1
+  status: candidate
+  figures: []
+- name: 包括乔治·穆涅
+  name_en: Georges Meunier
+  names_in_text:
+  - 包括乔治·穆涅
+  - Georges Meunier
+  type_hint: person
+  hint_by:
+  - 中文名+括号英文名+生卒年1869—1942
+  segments:
+  - c11.s02.p07
+  lines:
+  - 84
+  sample_sentence: 直到1888年时，谢雷特都是用三种颜色绘画，但在此之后他再也没用过少于四种或五种颜色。
+  mentions: 1
+  status: candidate
+  figures: []
+- name: 包括接受技术
+  name_en: ''
+  names_in_text:
+  - 包括接受技术
+  type_hint: procedure
+  hint_by:
+  - 词尾「技术」
+  segments:
+  - c11.s01.p02
+  lines:
+  - 10
+  sample_sentence: 水晶宫是一系列事件的纽带，这包括接受技术发明、制造、市场野心、美学思想以及学校与博物馆建立。
+  mentions: 1
+  status: candidate
+  figures: []
+- name: 包括森宝
+  name_en: Semper
+  names_in_text:
+  - 包括森宝
+  - Semper
+  type_hint: term
+  hint_by:
+  - 中文名+括号英文名
+  segments:
+  - c11.s03.p05
+  lines:
+  - 125
+  sample_sentence: 遵循着伦敦南肯辛顿博物馆的先例，应用艺术博物馆的建立也在逐步进行。
+  mentions: 1
+  status: candidate
+  figures: []
+- name: 包括马克斯·加雷
+  name_en: Max Gallo
+  names_in_text:
+  - 包括马克斯·加雷
+  - Max Gallo
+  type_hint: person
+  hint_by:
+  - 中文名+括号英文名
+  segments:
+  - c11.s16.p02
+  lines:
+  - 424
+  sample_sentence: Armed the Nazis）。
+  mentions: 1
+  status: candidate
+  figures: []
+- name: 北欧工业
+  name_en: ''
+  names_in_text:
+  - 北欧工业
+  type_hint: procedure
+  hint_by:
+  - 词尾「工业」
+  segments:
+  - c11.s11.p03
+  lines:
+  - 298
+  sample_sentence: 在19世纪前半段时间里，尽管斯堪的纳维亚国家在国际出口市场上并不是强有力的竞争者，但追随着法国的前例，他们仍然举办了许多工业博览会。
+  mentions: 1
+  status: candidate
+  figures: []
+- name: 北部德国劳埃德公司
+  name_en: North German Lloyd
+  names_in_text:
+  - 北部德国劳埃德公司
+  - North German Lloyd
+  type_hint: person
+  hint_by:
+  - 中文名+括号英文名
+  segments:
+  - c11.s03.p14
+  lines:
+  - 151
+  sample_sentence: 在威廉二世的强力支持下，德国还在远洋客轮上与英国争夺霸权。
+  mentions: 1
+  status: candidate
+  figures: []
+- name: 半工业
+  name_en: ''
+  names_in_text:
+  - 半工业
+  type_hint: procedure
+  hint_by:
+  - 词尾「工业」
+  segments:
+  - c11.s09.p08
+  lines:
+  - 266
+  sample_sentence: 在19世纪70年代和80年代的成功企业中有倍特力公司（Pirelli Company），成立于1872年，它与美国的固特异公司（Goodyear）相似，生产橡胶
+  mentions: 1
+  status: candidate
+  figures: []
+- name: 南意大利图画
+  name_en: ''
+  names_in_text:
+  - 南意大利图画
+  type_hint: term
+  hint_by:
+  - 引号内术语
+  segments:
+  - c11.s10.p04
+  lines:
+  - 280
+  sample_sentence: 《论坛画报》（La Tribuna Illustrata），是一份于1890年作为《论坛》报的副刊在罗马出版的周刊。
+  mentions: 1
+  status: candidate
+  figures: []
+- name: 卡罗尔·西普拉
+  name_en: Carlo Cipolla
+  names_in_text:
+  - 卡罗尔·西普拉
+  - Carlo Cipolla
+  type_hint: person
+  hint_by:
+  - 中文名+括号英文名
+  segments:
+  - c11.s16.p01
+  lines:
+  - 422
+  sample_sentence: 《工业设计史，1851—1918》（The History of Industrial Design, 1851—1918）第二卷，伊莱克塔（Electa）的三
+  mentions: 1
+  status: candidate
+  figures: []
+- name: 印象派画家彼得罗·科佩特
+  name_en: Pietro Scoppetta
+  names_in_text:
+  - 印象派画家彼得罗·科佩特
+  - Pietro Scoppetta
+  type_hint: person
+  hint_by:
+  - 中文名+括号英文名+生卒年1863—1920
+  segments:
+  - c11.s10.p03
+  lines:
+  - 278
+  sample_sentence: Illustrazione Universale），但特乌斯在发行两年后改了名字。
+  mentions: 1
+  status: candidate
+  figures: []
+- name: 友谊社
+  name_en: ''
+  names_in_text:
+  - 友谊社
+  type_hint: term
+  hint_by:
+  - 引号内术语
+  segments:
+  - c11.s12.p01
+  lines:
+  - 364
+  sample_sentence: 一直到1821年，希腊人都服从于奥斯曼帝国的统治，但在这一年，一场独立战争开始了，它是由“友谊社”（Philiki Etaireía）所策动的。
+  mentions: 1
+  status: candidate
+  figures: []
+- name: 发展文化
+  name_en: ''
+  names_in_text:
+  - 发展文化
+  type_hint: procedure
+  hint_by:
+  - 词尾「文化」
+  segments:
+  - c11.s11.p14
+  lines:
+  - 336
+  sample_sentence: 爱立信不像其他一些人那样，在一种全身心致力于机器动力制造的发展文化中工作，他能扩充他的公司是因为他们生产的电话拥有市场。
+  mentions: 1
+  status: candidate
+  figures: []
+- name: 受哈布斯堡
+  name_en: Hapsburg
+  names_in_text:
+  - 受哈布斯堡
+  - Hapsburg
+  type_hint: term
+  hint_by:
+  - 中文名+括号英文名
+  segments:
+  - c11.s04.p01
+  lines:
+  - 159
+  sample_sentence: 从 1804 年起，奥地利帝国成为受哈布斯堡（Hapsburg）家族统治的领土。
+  mentions: 1
+  status: candidate
+  figures: []
+- name: 受法国作家埃米尔·左拉
+  name_en: Emile Zola
+  names_in_text:
+  - 受法国作家埃米尔·左拉
+  - Emile Zola
+  type_hint: person
+  hint_by:
+  - 中文名+括号英文名
+  segments:
+  - c11.s02.p13
+  lines:
+  - 104
+  sample_sentence: 除了与新艺术运动关系紧密的阿方斯·穆查之外，那个时期的第三位重要海报艺术家是泰奥菲勒-亚历山大·斯泰因勒（Théophile-Alexandre Steinle
+  mentions: 1
+  status: candidate
+  figures: []
+- name: 古斯塔夫·埃菲尔
+  name_en: Alexandre-Gustave Eifel
+  names_in_text:
+  - 古斯塔夫·埃菲尔
+  - Alexandre-Gustave Eifel
+  type_hint: person
+  hint_by:
+  - 中文名+括号英文名
+  segments:
+  - c11.s01.p12
+  lines:
+  - 36
+  sample_sentence: 在为庆祝法国大革命一百周年而举办的1889年博览会上，法国在技术上日益增长的实力比1878年时更为提升，尤其是两个象征性建筑物：一是由工程师亚历山大-古斯塔夫·
+  mentions: 1
+  status: candidate
+  figures:
+  - 图11.02
+- name: 古斯塔夫斯贝尔瓷器厂
+  name_en: Gustavsberg Porcelain Factory
+  names_in_text:
+  - 古斯塔夫斯贝尔瓷器厂
+  - Gustavsberg Porcelain Factory
+  type_hint: person
+  hint_by:
+  - 中文名+括号英文名
+  segments:
+  - c11.s11.p10
+  lines:
+  - 320
+  sample_sentence: 斯堪的纳维亚的早期瓷器厂罗斯兰厂（Rörstrand）1726年在斯德哥尔摩附近成立，皇家瓷器厂（Den Kongelige Porcelaensfabrik）
+  mentions: 1
+  status: candidate
+  figures: []
+- name: 叫约瑟夫
+  name_en: Josef
+  names_in_text:
+  - 叫约瑟夫
+  - Josef
+  type_hint: person
+  hint_by:
+  - 中文名+括号英文名+生卒年1828—1864
+  segments:
+  - c11.s05.p11
+  lines:
+  - 199
+  sample_sentence: 取了埃特尔伯格哲学的一家工业公司是J. & L. 罗伯麦（J. & L. Lobmeyr）公司，一家由天才玻璃设计师约瑟夫·罗伯麦（Josef Lobmeyr,
+  mentions: 1
+  status: candidate
+  figures: []
+- name: 吉姆巴提斯塔·波多尼
+  name_en: Giambattista Bodoni
+  names_in_text:
+  - 吉姆巴提斯塔·波多尼
+  - Giambattista Bodoni
+  type_hint: person
+  hint_by:
+  - 中文名+括号英文名
+  segments:
+  - c11.s14.p02
+  lines:
+  - 392
+  sample_sentence: 许多杰出的印刷工人，尤其是约翰·巴斯克维尔（John Baskerville）、吉姆巴提斯塔·波多尼（Giambattista Bodoni）和阿姆布罗伊斯·费
+  mentions: 1
+  status: candidate
+  figures: []
+- name: 同时期
+  name_en: ''
+  names_in_text:
+  - 同时期
+  type_hint: term
+  hint_by:
+  - 词尾「时期」
+  segments:
+  - c11.s02.p01
+  lines:
+  - 64
+  sample_sentence: 对于画报逐渐增长的兴趣，如英国的《便士杂志》（Penny Magazine）。
+  mentions: 1
+  status: candidate
+  figures: []
+- name: 命巴伐利亚国王路德维希
+  name_en: King Ludwig of Bavaria
+  names_in_text:
+  - 命巴伐利亚国王路德维希
+  - King Ludwig of Bavaria
+  type_hint: person
+  hint_by:
+  - 中文名+括号英文名
+  segments:
+  - c11.s12.p02
+  lines:
+  - 366
+  sample_sentence: 1832年，希腊正式成为主权国家，是由一份欧洲列强所签署的条约而不是希腊自己所授权认定的。
+  mentions: 1
+  status: candidate
+  figures: []
+- name: 哈德兰玻璃厂
+  name_en: Hadeland Glassworks
+  names_in_text:
+  - 哈德兰玻璃厂
+  - Hadeland Glassworks
+  type_hint: person
+  hint_by:
+  - 中文名+括号英文名
+  segments:
+  - c11.s11.p09
+  lines:
+  - 318
+  sample_sentence: 19世纪的后一半是一个玻璃器具工厂和陶瓷工厂在斯堪的纳维亚扩张的时期。
+  mentions: 1
+  status: candidate
+  figures: []
+- name: 哈格夫斯制椅厂
+  name_en: Hagafors Chair Factory
+  names_in_text:
+  - 哈格夫斯制椅厂
+  - Hagafors Chair Factory
+  type_hint: person
+  hint_by:
+  - 中文名+括号英文名
+  segments:
+  - c11.s11.p07
+  lines:
+  - 314
+  sample_sentence: 1863 年开始首次在瑞典生产出来。
+  mentions: 1
+  status: candidate
+  figures: []
+- name: 商威克士公司
+  name_en: Vickers
+  names_in_text:
+  - 商威克士公司
+  - Vickers
+  type_hint: term
+  hint_by:
+  - 中文名+括号英文名
+  segments:
+  - c11.s03.p10
+  lines:
+  - 143
+  sample_sentence: 克虏伯公司在19世纪的扩张期间，企业的设计集中于新机械产品，如步枪、加农炮以及后来的海船。
+  mentions: 1
+  status: candidate
+  figures: []
+- name: 固特异公司
+  name_en: Goodyear
+  names_in_text:
+  - 固特异公司
+  - Goodyear
+  type_hint: term
+  hint_by:
+  - 中文名+括号英文名
+  segments:
+  - c11.s09.p08
+  lines:
+  - 266
+  sample_sentence: 在19世纪70年代和80年代的成功企业中有倍特力公司（Pirelli Company），成立于1872年，它与美国的固特异公司（Goodyear）相似，生产橡胶
+  mentions: 1
+  status: candidate
+  figures: []
+- name: 国产品而开设工业
+  name_en: ''
+  names_in_text:
+  - 国产品而开设工业
+  type_hint: procedure
+  hint_by:
+  - 词尾「工业」
+  segments:
+  - c11.s01.p01
+  lines:
+  - 8
+  sample_sentence: 英国的批评家以及其他人在水晶宫展览期间产生了很多质疑，但对于即将进入产业化时代的其他国家而言，它仍然是一座重要的里程碑。
+  mentions: 1
+  status: candidate
+  figures: []
+- name: 国家工业
+  name_en: ''
+  names_in_text:
+  - 国家工业
+  type_hint: procedure
+  hint_by:
+  - 词尾「工业」
+  segments:
+  - c11.s09.p07
+  lines:
+  - 264
+  sample_sentence: 就像在其他欧洲国家一样，水晶宫展览及与其相关的活动，如设计学院的成立和南肯辛顿博物馆的建立，对意大利在应用艺术方面的行动有着强大的影响。
+  mentions: 1
+  status: candidate
+  figures: []
+- name: 国返回到韦罗基奥
+  name_en: Verrocchio
+  names_in_text:
+  - 国返回到韦罗基奥
+  - Verrocchio
+  type_hint: term
+  hint_by:
+  - 中文名+括号英文名
+  segments:
+  - c11.s09.p02
+  lines:
+  - 246
+  sample_sentence: 自从该国返回到韦罗基奥（Verrocchio）、波拉尤洛（Pollaiolo）和达·芬奇的文艺复兴作坊之后，意大利的艺术与手工艺传统或许是欧洲最为强大的。
+  mentions: 1
+  status: candidate
+  figures: []
+- name: 图画新闻
+  name_en: ''
+  names_in_text:
+  - 图画新闻
+  type_hint: term
+  hint_by:
+  - 引号内术语
+  segments:
+  - c11.s10.p01
+  lines:
+  - 274
+  sample_sentence: 与中产阶级在意大利相伴随而一起出现的是几份发展迅速的主要画报周刊，它们在“图画新闻”之后很快便在欧洲和美国变得非常流行。
+  mentions: 1
+  status: candidate
+  figures: []
+- name: 埃托雷·希梅内斯
+  name_en: Ettore Ximenes
+  names_in_text:
+  - 埃托雷·希梅内斯
+  - Ettore Ximenes
+  type_hint: person
+  hint_by:
+  - 中文名+括号英文名+生卒年1855—1926
+  segments:
+  - c11.s10.p03
+  lines:
+  - 278
+  sample_sentence: Illustrazione Universale），但特乌斯在发行两年后改了名字。
+  mentions: 1
+  status: candidate
+  figures: []
+- name: 塞万提斯
+  name_en: Miguel Cervantes
+  names_in_text:
+  - 塞万提斯
+  - Miguel Cervantes
+  type_hint: person
+  hint_by:
+  - 中文名+括号英文名
+  segments:
+  - c11.s02.p03
+  lines:
+  - 68
+  sample_sentence: 这些期刊的出版以及需要无数木刻板的普及版小说，为大量插图师提供了工作机会，他们的画作主要是通过木版或石版进行再生产。
+  mentions: 1
+  status: candidate
+  figures: []
+- name: 复兴运动
+  name_en: ''
+  names_in_text:
+  - 复兴运动
+  type_hint: term
+  hint_by:
+  - 引号内术语
+  segments:
+  - c11.s09.p02
+  lines:
+  - 246
+  sample_sentence: 自从该国返回到韦罗基奥（Verrocchio）、波拉尤洛（Pollaiolo）和达·芬奇的文艺复兴作坊之后，意大利的艺术与手工艺传统或许是欧洲最为强大的。
+  mentions: 1
+  status: candidate
+  figures: []
+- name: 多民族
+  name_en: ''
+  names_in_text:
+  - 多民族
+  type_hint: term
+  hint_by:
+  - 引号内术语
+  segments:
+  - c11.s04.p01
+  lines:
+  - 159
+  sample_sentence: 从 1804 年起，奥地利帝国成为受哈布斯堡（Hapsburg）家族统治的领土。
+  mentions: 1
+  status: candidate
+  figures: []
+- name: 大东方号
+  name_en: Great Eastern
+  names_in_text:
+  - 大东方号
+  - Great Eastern
+  type_hint: person
+  hint_by:
+  - 中文名+括号英文名
+  segments:
+  - c11.s03.p14
+  lines:
+  - 151
+  sample_sentence: 在威廉二世的强力支持下，德国还在远洋客轮上与英国争夺霸权。
+  mentions: 1
+  status: candidate
+  figures: []
+- name: 大部分州
+  name_en: ''
+  names_in_text:
+  - 大部分州
+  type_hint: place
+  hint_by:
+  - 地名后缀「州」
+  segments:
+  - c11.s03.p01
+  lines:
+  - 117
+  sample_sentence: 德国直到1871年才成为一个国家，但1834年，德意志联邦成员的大部分州除奥地利和其他几个州之外，没有政治统一的要求而只是因为经济合作的原因组成了德意志关税同盟
+  mentions: 1
+  status: candidate
+  figures: []
+- name: 天才玻璃设计师约瑟夫·罗伯麦
+  name_en: Josef Lobmeyr
+  names_in_text:
+  - 天才玻璃设计师约瑟夫·罗伯麦
+  - Josef Lobmeyr
+  type_hint: person
+  hint_by:
+  - 中文名+括号英文名+生卒年1792—1855
+  segments:
+  - c11.s05.p11
+  lines:
+  - 199
+  sample_sentence: 取了埃特尔伯格哲学的一家工业公司是J. & L. 罗伯麦（J. & L. Lobmeyr）公司，一家由天才玻璃设计师约瑟夫·罗伯麦（Josef Lobmeyr,
+  mentions: 1
+  status: candidate
+  figures: []
+- name: 奥匈帝国
+  name_en: Austro-Hungarian Empire
+  names_in_text:
+  - 奥匈帝国
+  - Austro-Hungarian Empire
+  type_hint: person
+  hint_by:
+  - 中文名+括号英文名
+  segments:
+  - c11.s04.p01
+  lines:
+  - 159
+  sample_sentence: 从 1804 年起，奥地利帝国成为受哈布斯堡（Hapsburg）家族统治的领土。
+  mentions: 1
+  status: candidate
+  figures: []
+- name: 奥地利总理美特涅亲王
+  name_en: Prince Metternich
+  names_in_text:
+  - 奥地利总理美特涅亲王
+  - Prince Metternich
+  type_hint: person
+  hint_by:
+  - 中文名+括号英文名
+  segments:
+  - c11.s05.p02
+  lines:
+  - 172
+  sample_sentence: 当索耐特将他的家具在1841年的科布伦茨（Koblenz）的展览上展出时，吸引了奥地利总理美特涅亲王（Prince Metternich）的注意，他鼓励索耐特在
+  mentions: 1
+  status: candidate
+  figures: []
+- name: 奥－普战争
+  name_en: ''
+  names_in_text:
+  - 奥－普战争
+  type_hint: term
+  hint_by:
+  - 引号内术语
+  segments:
+  - c11.s04.p01
+  lines:
+  - 159
+  sample_sentence: 从 1804 年起，奥地利帝国成为受哈布斯堡（Hapsburg）家族统治的领土。
+  mentions: 1
+  status: candidate
+  figures: []
+- name: 如克里米斯·马斯特里迪斯
+  name_en: Klimis Mastoridis
+  names_in_text:
+  - 如克里米斯·马斯特里迪斯
+  - Klimis Mastoridis
+  type_hint: person
+  hint_by:
+  - 中文名+括号英文名
+  segments:
+  - c11.s14.p12
+  lines:
+  - 416
+  sample_sentence: 希腊第一份印刷插图广告的报纸是1864年的《黎明》（Auge），它推动了支持方块文字稿件的插图运用的迅速增长。
+  mentions: 1
+  status: candidate
+  figures: []
+- name: 如历史学家保罗·格林哈尔希
+  name_en: Paul Greenhalgh
+  names_in_text:
+  - 如历史学家保罗·格林哈尔希
+  - Paul Greenhalgh
+  type_hint: person
+  hint_by:
+  - 中文名+括号英文名
+  segments:
+  - c11.s01.p09
+  lines:
+  - 30
+  sample_sentence: 伴随着 1855 年的世界博览会，直到 19 世纪末，法国又组织了一系列其他展览。
+  mentions: 1
+  status: candidate
+  figures: []
+- name: 如同玛利亚·尼古拉斯
+  name_en: Maria Nicholas
+  names_in_text:
+  - 如同玛利亚·尼古拉斯
+  - Maria Nicholas
+  type_hint: person
+  hint_by:
+  - 中文名+括号英文名
+  segments:
+  - c11.s14.p11
+  lines:
+  - 414
+  sample_sentence: （Salpinx Hellenike），首次发行于1821年。
+  mentions: 1
+  status: candidate
+  figures: []
+- name: 如技术
+  name_en: ''
+  names_in_text:
+  - 如技术
+  type_hint: procedure
+  hint_by:
+  - 词尾「技术」
+  segments:
+  - c11.s09.p10
+  lines:
+  - 270
+  sample_sentence: 像法国和其他欧洲国家一样，一个在工业，如采煤、炼钢和纺织中获取了财富，并在公民官僚机构和行业中涌现出来的逐步成长的中产阶级，引导着统一之前以及之后的意大利消费市
+  mentions: 1
+  status: candidate
+  figures: []
+- name: 如杰瑞·列奥尼达
+  name_en: Gerry Leonidas
+  names_in_text:
+  - 如杰瑞·列奥尼达
+  - Gerry Leonidas
+  type_hint: person
+  hint_by:
+  - 中文名+括号英文名
+  segments:
+  - c11.s14.p02
+  lines:
+  - 392
+  sample_sentence: 许多杰出的印刷工人，尤其是约翰·巴斯克维尔（John Baskerville）、吉姆巴提斯塔·波多尼（Giambattista Bodoni）和阿姆布罗伊斯·费
+  mentions: 1
+  status: candidate
+  figures: []
+- name: 如西莱斯廷·南途锐
+  name_en: Celestin Nanteuil
+  names_in_text:
+  - 如西莱斯廷·南途锐
+  - Celestin Nanteuil
+  type_hint: person
+  hint_by:
+  - 中文名+括号英文名+生卒年1813—1873
+  segments:
+  - c11.s02.p03
+  lines:
+  - 68
+  sample_sentence: 这些期刊的出版以及需要无数木刻板的普及版小说，为大量插图师提供了工作机会，他们的画作主要是通过木版或石版进行再生产。
+  mentions: 1
+  status: candidate
+  figures: []
+- name: 威廉一世
+  name_en: Kaiser Wilhelm I
+  names_in_text:
+  - 威廉一世
+  - Kaiser Wilhelm I
+  type_hint: person
+  hint_by:
+  - 中文名+括号英文名
+  segments:
+  - c11.s03.p13
+  lines:
+  - 149
+  sample_sentence: 在与威廉一世（Kaiser Wilhelm I）和德国政府的辩论中，克虏伯认为他需要保持一个大型的研究和开发部门，以此保持普鲁士在武器设计上的霸权。
+  mentions: 1
+  status: candidate
+  figures: []
+- name: 威廉大王号
+  name_en: Kaiser Wilhelm der Grosse
+  names_in_text:
+  - 威廉大王号
+  - Kaiser Wilhelm der Grosse
+  type_hint: person
+  hint_by:
+  - 中文名+括号英文名
+  segments:
+  - c11.s03.p14
+  lines:
+  - 151
+  sample_sentence: 在威廉二世的强力支持下，德国还在远洋客轮上与英国争夺霸权。
+  mentions: 1
+  status: candidate
+  figures: []
+- name: 学生安吉拉·萨马拉奇
+  name_en: Angelo Salmoiraghi
+  names_in_text:
+  - 学生安吉拉·萨马拉奇
+  - Angelo Salmoiraghi
+  type_hint: person
+  hint_by:
+  - 中文名+括号英文名+生卒年1848—1939
+  segments:
+  - c11.s09.p08
+  lines:
+  - 266
+  sample_sentence: 在19世纪70年代和80年代的成功企业中有倍特力公司（Pirelli Company），成立于1872年，它与美国的固特异公司（Goodyear）相似，生产橡胶
+  mentions: 1
+  status: candidate
+  figures: []
+- name: 安萨尔多
+  name_en: Ansaldo
+  names_in_text:
+  - 安萨尔多
+  - Ansaldo
+  type_hint: term
+  hint_by:
+  - 中文名+括号英文名
+  segments:
+  - c11.s09.p04
+  lines:
+  - 250
+  sample_sentence: 在 1861 至 1884 年间，意大利铁路公司购 买了1,296节机车，其中只有231节是在意大利制造的，还主要是在这段时间的后期。
+  mentions: 1
+  status: candidate
+  figures: []
+- name: 安萨尔多火车头
+  name_en: ''
+  names_in_text:
+  - 安萨尔多火车头
+  type_hint: work
+  hint_by:
+  - 图版图11.11
+  segments: []
+  lines:
+  - 256
+  sample_sentence: 安萨尔多火车头，1880 年。
+  mentions: 1
+  status: candidate
+  figures:
+  - 图11.11
+- name: 家居产品工业
+  name_en: ''
+  names_in_text:
+  - 家居产品工业
+  type_hint: procedure
+  hint_by:
+  - 词尾「工业」
+  segments:
+  - c11.s05.p05
+  lines:
+  - 184
+  sample_sentence: 用许多拧在一起的小构件组装成椅子的思路是家居产品工业化的早期尝试，与半个世纪之前伊莱·惠特尼（Eli Whitney）给美国陆军造的毛瑟枪相似。
+  mentions: 1
+  status: candidate
+  figures: []
+- name: 尔斯巴赫
+  name_en: Otto von Wittelsbach
+  names_in_text:
+  - 尔斯巴赫
+  - Otto von Wittelsbach
+  type_hint: term
+  hint_by:
+  - 中文名+括号英文名
+  segments:
+  - c11.s12.p02
+  lines:
+  - 366
+  sample_sentence: 1832年，希腊正式成为主权国家，是由一份欧洲列强所签署的条约而不是希腊自己所授权认定的。
+  mentions: 1
+  status: candidate
+  figures: []
+- name: 尔森
+  name_en: Pilsen
+  names_in_text:
+  - 尔森
+  - Pilsen
+  type_hint: term
+  hint_by:
+  - 中文名+括号英文名
+  segments:
+  - c11.s04.p02
+  lines:
+  - 161
+  sample_sentence: 帝国有着相当大的统治区和多样性的民族，但与英国、法国和德意志各州相比几乎没有工业活动。
+  mentions: 1
+  status: candidate
+  figures: []
+- name: 尔铁塔工程师古斯塔夫·埃菲尔
+  name_en: Gustave Eifel
+  names_in_text:
+  - 尔铁塔工程师古斯塔夫·埃菲尔
+  - Gustave Eifel
+  type_hint: person
+  hint_by:
+  - 中文名+括号英文名+生卒年1832—1923
+  segments:
+  - c11.s01.p08
+  lines:
+  - 28
+  sample_sentence: 作为现代化进程的一部分，巴黎经历了零售业的革命，百货商店或大型百货商场如蓬马歇（Bon Marché）、罗浮宫（Louvre）、普兰当（Printemps）等纷
+  mentions: 1
+  status: candidate
+  figures: []
+- name: 尝试工业
+  name_en: ''
+  names_in_text:
+  - 尝试工业
+  type_hint: procedure
+  hint_by:
+  - 词尾「工业」
+  segments:
+  - c11.s13.p07
+  lines:
+  - 386
+  sample_sentence: 对于尝试工业化的希腊来说，水晶宫的一个显著影响是被称作奥林匹亚的国家展览的组织，该展览是为了推销希腊本国的工业、农业以及畜牧业产品。
+  mentions: 1
+  status: candidate
+  figures: []
+- name: 工业文化
+  name_en: ''
+  names_in_text:
+  - 工业文化
+  type_hint: procedure
+  hint_by:
+  - 词尾「文化」
+  segments:
+  - c11.s09.p02
+  lines:
+  - 246
+  sample_sentence: 自从该国返回到韦罗基奥（Verrocchio）、波拉尤洛（Pollaiolo）和达·芬奇的文艺复兴作坊之后，意大利的艺术与手工艺传统或许是欧洲最为强大的。
+  mentions: 1
+  status: candidate
+  figures: []
+- name: 工程师维克多·康泰明
+  name_en: Victor Contamin
+  names_in_text:
+  - 工程师维克多·康泰明
+  - Victor Contamin
+  type_hint: person
+  hint_by:
+  - 中文名+括号英文名+生卒年1840—1895
+  segments:
+  - c11.s01.p12
+  lines:
+  - 36
+  sample_sentence: 在为庆祝法国大革命一百周年而举办的1889年博览会上，法国在技术上日益增长的实力比1878年时更为提升，尤其是两个象征性建筑物：一是由工程师亚历山大-古斯塔夫·
+  mentions: 1
+  status: candidate
+  figures: []
+- name: 巴伐利亚统治
+  name_en: ''
+  names_in_text:
+  - 巴伐利亚统治
+  type_hint: term
+  hint_by:
+  - 引号内术语
+  segments:
+  - c11.s12.p02
+  lines:
+  - 366
+  sample_sentence: 1832年，希腊正式成为主权国家，是由一份欧洲列强所签署的条约而不是希腊自己所授权认定的。
+  mentions: 1
+  status: candidate
+  figures: []
+- name: 巴洛克
+  name_en: ''
+  names_in_text:
+  - 巴洛克
+  type_hint: term
+  hint_by:
+  - 引号内术语
+  segments:
+  - c11.s03.p16
+  lines:
+  - 155
+  sample_sentence: 波佩的一个创新是将一等餐厅放置在客船的中心，它的高度大约有两到三层甲板高，借助巨大的天窗采光。
+  mentions: 1
+  status: candidate
+  figures: []
+- name: 布尔诺
+  name_en: Bmo
+  names_in_text:
+  - 布尔诺
+  - Bmo
+  type_hint: term
+  hint_by:
+  - 中文名+括号英文名
+  segments:
+  - c11.s06.p03
+  lines:
+  - 218
+  sample_sentence: 19世纪后期的匈牙利还是以手工艺为中心，一家重要的电气公司岗茨公司（Ganz & Company）生产了各式各样的电气产品，从电熨斗和咖啡店、饭店和住宅中的通风
+  mentions: 1
+  status: candidate
+  figures: []
+- name: 布雷拉宫
+  name_en: Brera Palace
+  names_in_text:
+  - 布雷拉宫
+  - Brera Palace
+  type_hint: person
+  hint_by:
+  - 中文名+括号英文名
+  segments:
+  - c11.s09.p06
+  lines:
+  - 262
+  sample_sentence: 对于高产的工业文化的发展来说，一个障碍是缺乏对于能够与工业家合作的工程师或设计师的培养。
+  mentions: 1
+  status: candidate
+  figures: []
+- name: 师包括奥地利人汉斯·路德维卡
+  name_en: Austrian Hans Ledwinka
+  names_in_text:
+  - 师包括奥地利人汉斯·路德维卡
+  - Austrian Hans Ledwinka
+  type_hint: person
+  hint_by:
+  - 中文名+括号英文名+生卒年1878—1967
+  segments:
+  - c11.s07.p03
+  lines:
+  - 238
+  sample_sentence: 曾为“总裁”工作的几位设计师包括奥地利人汉斯·路德维卡（Austrian Hans Ledwinka, 1878—1967年），他后来成为泰脱拉77（Tatra
+  mentions: 1
+  status: candidate
+  figures: []
+- name: 希腊启蒙运动
+  name_en: Greek Enlightenment
+  names_in_text:
+  - 希腊启蒙运动
+  - Greek Enlightenment
+  type_hint: person
+  hint_by:
+  - 中文名+括号英文名
+  segments:
+  - c11.s14.p03
+  lines:
+  - 394
+  sample_sentence: 系统化印刷直到独立战争时才在希腊开始采用。
+  mentions: 1
+  status: candidate
+  figures: []
+- name: 希腊场馆
+  name_en: Greek Pavilion
+  names_in_text:
+  - 希腊场馆
+  - Greek Pavilion
+  type_hint: person
+  hint_by:
+  - 中文名+括号英文名
+  segments:
+  - c11.s13.p04
+  lines:
+  - 380
+  sample_sentence: 对于希腊手工艺文化发展有贡献的第二件事是为1851年伦敦水晶宫展览中的希腊场馆（Greek Pavilion）所做的准备。
+  mentions: 1
+  status: candidate
+  figures: []
+- name: 希腊工业
+  name_en: ''
+  names_in_text:
+  - 希腊工业
+  type_hint: procedure
+  hint_by:
+  - 词尾「工业」
+  segments:
+  - c11.s13.p01
+  lines:
+  - 374
+  sample_sentence: 阿特密斯·雅格（Artemis Yagou）认为，希腊工业直到19世纪60年代后期才开始起飞，在此之前，并没有工业化或者即使是原始的工业化。
+  mentions: 1
+  status: candidate
+  figures: []
+- name: 希腊手工艺文化
+  name_en: ''
+  names_in_text:
+  - 希腊手工艺文化
+  type_hint: procedure
+  hint_by:
+  - 词尾「文化」
+  segments:
+  - c11.s13.p04
+  lines:
+  - 380
+  sample_sentence: 对于希腊手工艺文化发展有贡献的第二件事是为1851年伦敦水晶宫展览中的希腊场馆（Greek Pavilion）所做的准备。
+  mentions: 1
+  status: candidate
+  figures: []
+- name: 年代时蒙马特尔地区
+  name_en: ''
+  names_in_text:
+  - 年代时蒙马特尔地区
+  type_hint: place
+  hint_by:
+  - 地名后缀「地区」
+  segments:
+  - c11.s02.p06
+  lines:
+  - 82
+  sample_sentence: 作为一名印刷工的儿子，在1856年去英格兰之前，还是个孩子的时候，谢雷特就在一个石版工那里做学徒。
+  mentions: 1
+  status: candidate
+  figures: []
+- name: 年购买基尔造船厂
+  name_en: Kiel shipyard
+  names_in_text:
+  - 年购买基尔造船厂
+  - Kiel shipyard
+  type_hint: term
+  hint_by:
+  - 中文名+括号英文名
+  segments:
+  - c11.s03.p13
+  lines:
+  - 149
+  sample_sentence: 在与威廉一世（Kaiser Wilhelm I）和德国政府的辩论中，克虏伯认为他需要保持一个大型的研究和开发部门，以此保持普鲁士在武器设计上的霸权。
+  mentions: 1
+  status: candidate
+  figures: []
+- name: 建筑师弗里德里克·凡·施密特
+  name_en: Friedrich von Schmidt
+  names_in_text:
+  - 建筑师弗里德里克·凡·施密特
+  - Friedrich von Schmidt
+  type_hint: person
+  hint_by:
+  - 中文名+括号英文名+生卒年1825—1891
+  segments:
+  - c11.s05.p12
+  lines:
+  - 201
+  sample_sentence: 公司遵循埃特尔伯格关于依赖于历史风格的建议，生产了大量玻璃套件和独立产品。
+  mentions: 1
+  status: candidate
+  figures: []
+- name: 建筑师费尔南德·杜特
+  name_en: Ferdinand Dutert
+  names_in_text:
+  - 建筑师费尔南德·杜特
+  - Ferdinand Dutert
+  type_hint: person
+  hint_by:
+  - 中文名+括号英文名+生卒年1845—1906
+  segments:
+  - c11.s01.p12
+  lines:
+  - 36
+  sample_sentence: 在为庆祝法国大革命一百周年而举办的1889年博览会上，法国在技术上日益增长的实力比1878年时更为提升，尤其是两个象征性建筑物：一是由工程师亚历山大-古斯塔夫·
+  mentions: 1
+  status: candidate
+  figures: []
+- name: 弗兰茨·约瑟夫皇帝
+  name_en: Emperor Franz Josef
+  names_in_text:
+  - 弗兰茨·约瑟夫皇帝
+  - Emperor Franz Josef
+  type_hint: person
+  hint_by:
+  - 中文名+括号英文名
+  segments:
+  - c11.s04.p01
+  lines:
+  - 159
+  sample_sentence: 从 1804 年起，奥地利帝国成为受哈布斯堡（Hapsburg）家族统治的领土。
+  mentions: 1
+  status: candidate
+  figures: []
+- name: 弗里德里克·克虏伯
+  name_en: Friedrich Krupp
+  names_in_text:
+  - 弗里德里克·克虏伯
+  - Friedrich Krupp
+  type_hint: person
+  hint_by:
+  - 中文名+括号英文名
+  segments:
+  - c11.s03.p10
+  lines:
+  - 143
+  sample_sentence: 克虏伯公司在19世纪的扩张期间，企业的设计集中于新机械产品，如步枪、加农炮以及后来的海船。
+  mentions: 1
+  status: candidate
+  figures: []
+- name: 彼得·拜迪
+  name_en: Peter Batty
+  names_in_text:
+  - 彼得·拜迪
+  - Peter Batty
+  type_hint: person
+  hint_by:
+  - 中文名+括号英文名
+  segments:
+  - c11.s16.p01
+  lines:
+  - 422
+  sample_sentence: 《工业设计史，1851—1918》（The History of Industrial Design, 1851—1918）第二卷，伊莱克塔（Electa）的三
+  mentions: 1
+  status: candidate
+  figures: []
+- name: 彼得·马西亚斯
+  name_en: Peter Mathias
+  names_in_text:
+  - 彼得·马西亚斯
+  - Peter Mathias
+  type_hint: person
+  hint_by:
+  - 中文名+括号英文名
+  segments:
+  - c11.s16.p01
+  lines:
+  - 422
+  sample_sentence: 《工业设计史，1851—1918》（The History of Industrial Design, 1851—1918）第二卷，伊莱克塔（Electa）的三
+  mentions: 1
+  status: candidate
+  figures: []
+- name: 德国各州
+  name_en: ''
+  names_in_text:
+  - 德国各州
+  type_hint: place
+  hint_by:
+  - 地名后缀「州」
+  segments:
+  - c11.s04.p01
+  lines:
+  - 159
+  sample_sentence: 从 1804 年起，奥地利帝国成为受哈布斯堡（Hapsburg）家族统治的领土。
+  mentions: 1
+  status: candidate
+  figures: []
+- name: 德意志关税同盟
+  name_en: Deutscher Zollverein or Customs Union
+  names_in_text:
+  - 德意志关税同盟
+  - Deutscher Zollverein or Customs Union
+  type_hint: person
+  hint_by:
+  - 中文名+括号英文名
+  segments:
+  - c11.s03.p01
+  lines:
+  - 117
+  sample_sentence: 德国直到1871年才成为一个国家，但1834年，德意志联邦成员的大部分州除奥地利和其他几个州之外，没有政治统一的要求而只是因为经济合作的原因组成了德意志关税同盟
+  mentions: 1
+  status: candidate
+  figures: []
+- name: 德意志各州
+  name_en: ''
+  names_in_text:
+  - 德意志各州
+  type_hint: place
+  hint_by:
+  - 地名后缀「州」
+  segments:
+  - c11.s04.p02
+  lines:
+  - 161
+  sample_sentence: 帝国有着相当大的统治区和多样性的民族，但与英国、法国和德意志各州相比几乎没有工业活动。
+  mentions: 1
+  status: candidate
+  figures: []
+- name: 德累斯顿
+  name_en: Dresden
+  names_in_text:
+  - 德累斯顿
+  - Dresden
+  type_hint: term
+  hint_by:
+  - 中文名+括号英文名
+  segments:
+  - c11.s03.p04
+  lines:
+  - 123
+  sample_sentence: 到1876年，应用艺术学校已经在慕尼黑（Munich）和德累斯顿（Dresden）成立，一次与“德国艺术与工业博览会”（German Art and Indus
+  mentions: 1
+  status: candidate
+  figures: []
+- name: 德迈
+  name_en: Biedermeier
+  names_in_text:
+  - 德迈
+  - Biedermeier
+  type_hint: term
+  hint_by:
+  - 中文名+括号英文名
+  segments:
+  - c11.s05.p01
+  lines:
+  - 165
+  sample_sentence: 奥地利没有加入德意志关税同盟，但这并没有阻碍该国经济发展，事实上它发展得比关税同盟成员更迅速，尤其是在铁、煤和纺织品方面。
+  mentions: 1
+  status: candidate
+  figures: []
+- name: 思曼
+  name_en: J.K.Huysmans
+  names_in_text:
+  - 思曼
+  - J.K.Huysmans
+  type_hint: term
+  hint_by:
+  - 中文名+括号英文名
+  segments:
+  - c11.s02.p08
+  lines:
+  - 86
+  sample_sentence: 1880年，谢雷特的海报被小说家和批评家于思曼（J.K.Huysmans）注意到了，他发现这些海报要比他在沙龙上看到的学院派绘画好。
+  mentions: 1
+  status: candidate
+  figures: []
+- name: 慕尼黑
+  name_en: Munich
+  names_in_text:
+  - 慕尼黑
+  - Munich
+  type_hint: term
+  hint_by:
+  - 中文名+括号英文名
+  segments:
+  - c11.s03.p04
+  lines:
+  - 123
+  sample_sentence: 到1876年，应用艺术学校已经在慕尼黑（Munich）和德累斯顿（Dresden）成立，一次与“德国艺术与工业博览会”（German Art and Indus
+  mentions: 1
+  status: candidate
+  figures: []
+- name: 戈特弗里德·森佩尔
+  name_en: Gottfried Semper
+  names_in_text:
+  - 戈特弗里德·森佩尔
+  - Gottfried Semper
+  type_hint: person
+  hint_by:
+  - 中文名+括号英文名
+  segments:
+  - c11.s03.p03
+  lines:
+  - 121
+  sample_sentence: 德国在1870至1871年“普法战争”（Franco-Prussian War）中的对法胜利，以及德意志民族在后面几年里表现出的创造力，带领德国进入了一个被称作
+  mentions: 1
+  status: candidate
+  figures: []
+- name: 我严重依赖阿特密斯·雅格
+  name_en: Artemis Yagou
+  names_in_text:
+  - 我严重依赖阿特密斯·雅格
+  - Artemis Yagou
+  type_hint: person
+  hint_by:
+  - 中文名+括号英文名
+  segments:
+  - c11.s16.p02
+  lines:
+  - 424
+  sample_sentence: Armed the Nazis）。
+  mentions: 1
+  status: candidate
+  figures: []
+- name: 手工艺学院
+  name_en: National School of Arts and Crafts
+  names_in_text:
+  - 手工艺学院
+  - National School of Arts and Crafts
+  type_hint: person
+  hint_by:
+  - 中文名+括号英文名
+  segments:
+  - c11.s06.p01
+  lines:
+  - 214
+  sample_sentence: 1872年，在伦敦肯辛顿博物馆、德国的许多应用艺术博物馆、米兰皇家工业博物馆、维也纳的奥地利应用艺术博物馆之后，布达佩斯应用艺术博物馆（Budapest Mus
+  mentions: 1
+  status: candidate
+  figures: []
+- name: 手工艺激励协会
+  name_en: ''
+  names_in_text:
+  - 手工艺激励协会
+  type_hint: term
+  hint_by:
+  - 引号内术语
+  segments:
+  - c11.s09.p06
+  lines:
+  - 262
+  sample_sentence: 对于高产的工业文化的发展来说，一个障碍是缺乏对于能够与工业家合作的工程师或设计师的培养。
+  mentions: 1
+  status: candidate
+  figures: []
+- name: 托尼·约翰诺
+  name_en: Tony Johannot
+  names_in_text:
+  - 托尼·约翰诺
+  - Tony Johannot
+  type_hint: person
+  hint_by:
+  - 中文名+括号英文名+生卒年1803—1852
+  segments:
+  - c11.s02.p03
+  lines:
+  - 68
+  sample_sentence: 这些期刊的出版以及需要无数木刻板的普及版小说，为大量插图师提供了工作机会，他们的画作主要是通过木版或石版进行再生产。
+  mentions: 1
+  status: candidate
+  figures:
+  - 图11.03
+- name: 批评家欧内斯特·马德隆
+  name_en: Ernest Maindron
+  names_in_text:
+  - 批评家欧内斯特·马德隆
+  - Ernest Maindron
+  type_hint: person
+  hint_by:
+  - 中文名+括号英文名
+  segments:
+  - c11.s02.p08
+  lines:
+  - 86
+  sample_sentence: 1880年，谢雷特的海报被小说家和批评家于思曼（J.K.Huysmans）注意到了，他发现这些海报要比他在沙龙上看到的学院派绘画好。
+  mentions: 1
+  status: candidate
+  figures: []
+- name: 技术-逻辑
+  name_en: ''
+  names_in_text:
+  - 技术-逻辑
+  type_hint: term
+  hint_by:
+  - 引号内术语
+  segments:
+  - c11.s11.p12
+  lines:
+  - 332
+  sample_sentence: 斯堪的纳维亚在19世纪最为人所知的是它的手工艺工厂，瑞典人拉斯·马格纳斯·爱立信（Lars Magnus Ericsson, 1846—1926年）还是创造了一
+  mentions: 1
+  status: candidate
+  figures: []
+- name: 拉德·柯林斯
+  name_en: Brad Collins
+  names_in_text:
+  - 拉德·柯林斯
+  - Brad Collins
+  type_hint: person
+  hint_by:
+  - 中文名+括号英文名
+  segments:
+  - c11.s16.p02
+  lines:
+  - 424
+  sample_sentence: Armed the Nazis）。
+  mentions: 1
+  status: candidate
+  figures: []
+- name: 拉斯·肯萨维可
+  name_en: ''
+  names_in_text:
+  - 拉斯·肯萨维可
+  type_hint: work
+  hint_by:
+  - 图版图11.12
+  segments: []
+  lines:
+  - 294
+  sample_sentence: 拉斯·肯萨维可，维京或龙风格雕绘松木椅，挪威，1900 年。
+  mentions: 1
+  status: candidate
+  figures:
+  - 图11.12
+- name: 拉运输公司
+  name_en: Valtinella line
+  names_in_text:
+  - 拉运输公司
+  - Valtinella line
+  type_hint: term
+  hint_by:
+  - 中文名+括号英文名
+  segments:
+  - c11.s06.p05
+  lines:
+  - 222
+  sample_sentence: 在发明出用于无数电力器械的技术后，齐博洛夫斯基的好奇心转向了创造飞驰于维也纳和布达佩斯之间的高速电力火车。
+  mentions: 1
+  status: candidate
+  figures: []
+- name: 捷克文化
+  name_en: ''
+  names_in_text:
+  - 捷克文化
+  type_hint: procedure
+  hint_by:
+  - 词尾「文化」
+  segments:
+  - c11.s07.p01
+  lines:
+  - 226
+  sample_sentence: 在19世纪的初期，一场被称作“民族复兴”（National Revival）的运动在这块领土上开始了，在奥匈帝国倒台之后成为捷克斯洛伐克（Czechoslova
+  mentions: 1
+  status: candidate
+  figures: []
+- name: 捷克斯洛伐克
+  name_en: Czechoslovakia
+  names_in_text:
+  - 捷克斯洛伐克
+  - Czechoslovakia
+  type_hint: term
+  hint_by:
+  - 中文名+括号英文名
+  segments:
+  - c11.s07.p01
+  lines:
+  - 226
+  sample_sentence: 在19世纪的初期，一场被称作“民族复兴”（National Revival）的运动在这块领土上开始了，在奥匈帝国倒台之后成为捷克斯洛伐克（Czechoslova
+  mentions: 1
+  status: candidate
+  figures: []
+- name: 插图技术
+  name_en: ''
+  names_in_text:
+  - 插图技术
+  type_hint: procedure
+  hint_by:
+  - 词尾「技术」
+  segments:
+  - c11.s02.p03
+  lines:
+  - 68
+  sample_sentence: 这些期刊的出版以及需要无数木刻板的普及版小说，为大量插图师提供了工作机会，他们的画作主要是通过木版或石版进行再生产。
+  mentions: 1
+  status: candidate
+  figures: []
+- name: 斯·马努迪尔乌斯
+  name_en: Aldus Manutius
+  names_in_text:
+  - 斯·马努迪尔乌斯
+  - Aldus Manutius
+  type_hint: person
+  hint_by:
+  - 中文名+括号英文名
+  segments:
+  - c11.s14.p01
+  lines:
+  - 390
+  sample_sentence: 大量希腊字体是在15世纪到20世纪之间所设计的，但希腊自己几乎没有生产出什么字体。
+  mentions: 1
+  status: candidate
+  figures: []
+- name: 斯柯达机枪
+  name_en: ''
+  names_in_text:
+  - 斯柯达机枪
+  type_hint: work
+  hint_by:
+  - 图版图11.10
+  segments: []
+  lines:
+  - 232
+  sample_sentence: 斯柯达机枪，1893 年。
+  mentions: 1
+  status: candidate
+  figures:
+  - 图11.10
+- name: 斯莫兰省
+  name_en: Smaland
+  names_in_text:
+  - 斯莫兰省
+  - Smaland
+  type_hint: term
+  hint_by:
+  - 中文名+括号英文名
+  segments:
+  - c11.s11.p09
+  lines:
+  - 318
+  sample_sentence: 19世纪的后一半是一个玻璃器具工厂和陶瓷工厂在斯堪的纳维亚扩张的时期。
+  mentions: 1
+  status: candidate
+  figures: []
+- name: 新技术
+  name_en: ''
+  names_in_text:
+  - 新技术
+  type_hint: procedure
+  hint_by:
+  - 词尾「技术」
+  segments:
+  - c11.s09.p04
+  lines:
+  - 250
+  sample_sentence: 在 1861 至 1884 年间，意大利铁路公司购 买了1,296节机车，其中只有231节是在意大利制造的，还主要是在这段时间的后期。
+  mentions: 1
+  status: candidate
+  figures: []
+- name: 方式进行工业
+  name_en: ''
+  names_in_text:
+  - 方式进行工业
+  type_hint: procedure
+  hint_by:
+  - 词尾「工业」
+  segments:
+  - c11.s11.p09
+  lines:
+  - 318
+  sample_sentence: 19世纪的后一半是一个玻璃器具工厂和陶瓷工厂在斯堪的纳维亚扩张的时期。
+  mentions: 1
+  status: candidate
+  figures: []
+- name: 施耐德公司
+  name_en: Schneider et Cie
+  names_in_text:
+  - 施耐德公司
+  - Schneider et Cie
+  type_hint: term
+  hint_by:
+  - 中文名+括号英文名
+  segments:
+  - c11.s01.p13
+  lines:
+  - 46
+  sample_sentence: 就像法国在1889年博览会上所展示出的高超工程设计一样，这个国家龙头企业之一的施耐德公司（Schneider et Cie）同样引人注意，该公司由阿道夫（Ado
+  mentions: 1
+  status: candidate
+  figures: []
+- name: 无骨人瓦伦汀
+  name_en: ''
+  names_in_text:
+  - 无骨人瓦伦汀
+  type_hint: term
+  hint_by:
+  - 引号内术语
+  segments:
+  - c11.s02.p12
+  lines:
+  - 94
+  sample_sentence: 到19世纪80年代晚期，谢雷特被称为海报之王，他的个人作品为美术家绘制海报创造了条件，如皮埃尔·伯纳德·亨利·德·图拉索·劳特累克（Pierre Bonnard
+  mentions: 1
+  status: candidate
+  figures: []
+- name: 早期维京时期
+  name_en: ''
+  names_in_text:
+  - 早期维京时期
+  type_hint: term
+  hint_by:
+  - 词尾「时期」
+  segments:
+  - c11.s11.p02
+  lines:
+  - 288
+  sample_sentence: 与欧洲其他地区涌现出来的中产阶级相似，斯堪的纳维亚中产阶级被装饰艺术中的复兴风格所吸引。
+  mentions: 1
+  status: candidate
+  figures: []
+- name: 时候工业
+  name_en: ''
+  names_in_text:
+  - 时候工业
+  type_hint: procedure
+  hint_by:
+  - 词尾「工业」
+  segments:
+  - c11.s06.p02
+  lines:
+  - 216
+  sample_sentence: '在布达佩斯应用艺术博物馆的成立过程中，很有影响力的人物是著名作家和政治家约塞夫·巴郎·爱奥特沃斯·瓦萨罗斯纳莫尼（József Baron Eötvös de '
+  mentions: 1
+  status: candidate
+  figures: []
+- name: 普法战争
+  name_en: ''
+  names_in_text:
+  - 普法战争
+  type_hint: term
+  hint_by:
+  - 引号内术语
+  segments:
+  - c11.s03.p03
+  lines:
+  - 121
+  sample_sentence: 德国在1870至1871年“普法战争”（Franco-Prussian War）中的对法胜利，以及德意志民族在后面几年里表现出的创造力，带领德国进入了一个被称作
+  mentions: 1
+  status: candidate
+  figures: []
+- name: 曲木家具
+  name_en: ''
+  names_in_text:
+  - 曲木家具
+  type_hint: work
+  hint_by:
+  - 图版图11.07
+  segments: []
+  lines:
+  - 168
+  sample_sentence: 曲木家具，索纳特产品目录，19世纪。
+  mentions: 1
+  status: candidate
+  figures:
+  - 图11.07
+- name: 木刻技术
+  name_en: ''
+  names_in_text:
+  - 木刻技术
+  type_hint: procedure
+  hint_by:
+  - 词尾「技术」
+  segments:
+  - c11.s14.p12
+  lines:
+  - 416
+  sample_sentence: 希腊第一份印刷插图广告的报纸是1864年的《黎明》（Auge），它推动了支持方块文字稿件的插图运用的迅速增长。
+  mentions: 1
+  status: candidate
+  figures: []
+- name: 未来技术
+  name_en: ''
+  names_in_text:
+  - 未来技术
+  type_hint: procedure
+  hint_by:
+  - 词尾「技术」
+  segments:
+  - c11.s01.p12
+  lines:
+  - 36
+  sample_sentence: 在为庆祝法国大革命一百周年而举办的1889年博览会上，法国在技术上日益增长的实力比1878年时更为提升，尤其是两个象征性建筑物：一是由工程师亚历山大-古斯塔夫·
+  mentions: 1
+  status: candidate
+  figures: []
+- name: 术博物馆负责人尤利乌斯·莱辛
+  name_en: Julius Lessing
+  names_in_text:
+  - 术博物馆负责人尤利乌斯·莱辛
+  - Julius Lessing
+  type_hint: person
+  hint_by:
+  - 中文名+括号英文名
+  segments:
+  - c11.s05.p10
+  lines:
+  - 197
+  sample_sentence: 埃特尔伯格对于应用艺术应当如何发展有着明确的意见。
+  mentions: 1
+  status: candidate
+  figures: []
+- name: 机器画廊
+  name_en: ''
+  names_in_text:
+  - 机器画廊
+  type_hint: term
+  hint_by:
+  - 引号内术语
+  segments:
+  - c11.s01.p11
+  lines:
+  - 34
+  sample_sentence: 到东方风格家具出现在普兰当百货商店的目录上时，拿破仑三世已经被政变推翻了。
+  mentions: 1
+  status: candidate
+  figures: []
+- name: 机械馆
+  name_en: Galerie des Machines
+  names_in_text:
+  - 机械馆
+  - Galerie des Machines
+  type_hint: term
+  hint_by:
+  - 中文名+括号英文名
+  segments:
+  - c11.s01.p12
+  lines:
+  - 36
+  sample_sentence: 在为庆祝法国大革命一百周年而举办的1889年博览会上，法国在技术上日益增长的实力比1878年时更为提升，尤其是两个象征性建筑物：一是由工程师亚历山大-古斯塔夫·
+  mentions: 1
+  status: candidate
+  figures: []
+- name: 杰出艺人如珍妮·阿芙莉
+  name_en: Jane Avril
+  names_in_text:
+  - 杰出艺人如珍妮·阿芙莉
+  - Jane Avril
+  type_hint: person
+  hint_by:
+  - 中文名+括号英文名
+  segments:
+  - c11.s02.p12
+  lines:
+  - 94
+  sample_sentence: 到19世纪80年代晚期，谢雷特被称为海报之王，他的个人作品为美术家绘制海报创造了条件，如皮埃尔·伯纳德·亨利·德·图拉索·劳特累克（Pierre Bonnard
+  mentions: 1
+  status: candidate
+  figures: []
+- name: 查尔斯·加尼叶歌剧院
+  name_en: Charles Garnier's Opera
+  names_in_text:
+  - 查尔斯·加尼叶歌剧院
+  - Charles Garnier's Opera
+  type_hint: person
+  hint_by:
+  - 中文名+括号英文名
+  segments:
+  - c11.s01.p07
+  lines:
+  - 26
+  sample_sentence: 柯尔贝尔（Colbert）在路易十四时代的法国已经试图落实的雄心勃勃的工业计划包括很多拉贝德所提出的部分，但他没有像柯尔贝尔那样接近权力，因此只被看作是这项国家
+  mentions: 1
+  status: candidate
+  figures: []
+- name: 查尔斯·布洛瓦
+  name_en: Louis-Charles Boileau
+  names_in_text:
+  - 查尔斯·布洛瓦
+  - Louis-Charles Boileau
+  type_hint: person
+  hint_by:
+  - 中文名+括号英文名+生卒年1837—1914
+  segments:
+  - c11.s01.p08
+  lines:
+  - 28
+  sample_sentence: 作为现代化进程的一部分，巴黎经历了零售业的革命，百货商店或大型百货商场如蓬马歇（Bon Marché）、罗浮宫（Louvre）、普兰当（Printemps）等纷
+  mentions: 1
+  status: candidate
+  figures: []
+- name: 柯尔贝尔
+  name_en: Colbert
+  names_in_text:
+  - 柯尔贝尔
+  - Colbert
+  type_hint: term
+  hint_by:
+  - 中文名+括号英文名
+  segments:
+  - c11.s01.p07
+  lines:
+  - 26
+  sample_sentence: 柯尔贝尔（Colbert）在路易十四时代的法国已经试图落实的雄心勃勃的工业计划包括很多拉贝德所提出的部分，但他没有像柯尔贝尔那样接近权力，因此只被看作是这项国家
+  mentions: 1
+  status: candidate
+  figures: []
+- name: 柴思公司
+  name_en: Imprimerie Chaix
+  names_in_text:
+  - 柴思公司
+  - Imprimerie Chaix
+  type_hint: person
+  hint_by:
+  - 中文名+括号英文名
+  segments:
+  - c11.s02.p07
+  lines:
+  - 84
+  sample_sentence: 直到1888年时，谢雷特都是用三种颜色绘画，但在此之后他再也没用过少于四种或五种颜色。
+  mentions: 1
+  status: candidate
+  figures: []
+- name: 格兰维尔
+  name_en: J.J.Grandville
+  names_in_text:
+  - 格兰维尔
+  - J.J.Grandville
+  type_hint: person
+  hint_by:
+  - 中文名+括号英文名+生卒年1803—1847
+  segments:
+  - c11.s02.p03
+  lines:
+  - 68
+  sample_sentence: 这些期刊的出版以及需要无数木刻板的普及版小说，为大量插图师提供了工作机会，他们的画作主要是通过木版或石版进行再生产。
+  mentions: 1
+  status: candidate
+  figures: []
+- name: 格布鲁德·索耐特
+  name_en: ''
+  names_in_text:
+  - 格布鲁德·索耐特
+  type_hint: term
+  hint_by:
+  - 引号内术语
+  segments:
+  - c11.s05.p02
+  lines:
+  - 172
+  sample_sentence: 当索耐特将他的家具在1841年的科布伦茨（Koblenz）的展览上展出时，吸引了奥地利总理美特涅亲王（Prince Metternich）的注意，他鼓励索耐特在
+  mentions: 1
+  status: candidate
+  figures: []
+- name: 桑佩多纳
+  name_en: Sampierdarena
+  names_in_text:
+  - 桑佩多纳
+  - Sampierdarena
+  type_hint: term
+  hint_by:
+  - 中文名+括号英文名
+  segments:
+  - c11.s09.p04
+  lines:
+  - 250
+  sample_sentence: 在 1861 至 1884 年间，意大利铁路公司购 买了1,296节机车，其中只有231节是在意大利制造的，还主要是在这段时间的后期。
+  mentions: 1
+  status: candidate
+  figures: []
+- name: 梅森
+  name_en: Meissen
+  names_in_text:
+  - 梅森
+  - Meissen
+  type_hint: term
+  hint_by:
+  - 中文名+括号英文名
+  segments:
+  - c11.s11.p10
+  lines:
+  - 320
+  sample_sentence: 斯堪的纳维亚的早期瓷器厂罗斯兰厂（Rörstrand）1726年在斯德哥尔摩附近成立，皇家瓷器厂（Den Kongelige Porcelaensfabrik）
+  mentions: 1
+  status: candidate
+  figures: []
+- name: 椅子
+  name_en: ''
+  names_in_text:
+  - 椅子
+  type_hint: term
+  hint_by:
+  - 引号内术语
+  segments:
+  - c11.s05.p06
+  lines:
+  - 186
+  sample_sentence: 公司1859年的第一批商品目录展示了其市场战略的另外一面——利用可互换构件以最少的构件类别生产最多样式的家具。
+  mentions: 1
+  status: candidate
+  figures: []
+- name: 欧洲工业
+  name_en: ''
+  names_in_text:
+  - 欧洲工业
+  type_hint: procedure
+  hint_by:
+  - 词尾「工业」
+  segments:
+  - c11.s03.p11
+  lines:
+  - 145
+  sample_sentence: 阿尔弗雷德的加农炮在武器装备销售中获得了突破，但是他得到的为一家德国铁路公司生产钢弹簧和车轴的合同将他引入了新铁路设备制造的领域中。
+  mentions: 1
+  status: candidate
+  figures: []
+- name: 民族复兴
+  name_en: ''
+  names_in_text:
+  - 民族复兴
+  type_hint: term
+  hint_by:
+  - 引号内术语
+  segments:
+  - c11.s07.p01
+  lines:
+  - 226
+  sample_sentence: 在19世纪的初期，一场被称作“民族复兴”（National Revival）的运动在这块领土上开始了，在奥匈帝国倒台之后成为捷克斯洛伐克（Czechoslova
+  mentions: 1
+  status: candidate
+  figures: []
+- name: 法兰茨·约瑟夫
+  name_en: Emperor Franz Joseph
+  names_in_text:
+  - 法兰茨·约瑟夫
+  - Emperor Franz Joseph
+  type_hint: person
+  hint_by:
+  - 中文名+括号英文名
+  segments:
+  - c11.s05.p11
+  lines:
+  - 199
+  sample_sentence: 取了埃特尔伯格哲学的一家工业公司是J. & L. 罗伯麦（J. & L. Lobmeyr）公司，一家由天才玻璃设计师约瑟夫·罗伯麦（Josef Lobmeyr,
+  mentions: 1
+  status: candidate
+  figures: []
+- name: 法国工程技术
+  name_en: ''
+  names_in_text:
+  - 法国工程技术
+  type_hint: procedure
+  hint_by:
+  - 词尾「技术」
+  segments:
+  - c11.s01.p11
+  lines:
+  - 34
+  sample_sentence: 到东方风格家具出现在普兰当百货商店的目录上时，拿破仑三世已经被政变推翻了。
+  mentions: 1
+  status: candidate
+  figures: []
+- name: 波拉尤洛
+  name_en: Pollaiolo
+  names_in_text:
+  - 波拉尤洛
+  - Pollaiolo
+  type_hint: term
+  hint_by:
+  - 中文名+括号英文名
+  segments:
+  - c11.s09.p02
+  lines:
+  - 246
+  sample_sentence: 自从该国返回到韦罗基奥（Verrocchio）、波拉尤洛（Pollaiolo）和达·芬奇的文艺复兴作坊之后，意大利的艺术与手工艺传统或许是欧洲最为强大的。
+  mentions: 1
+  status: candidate
+  figures: []
+- name: 波旁风格
+  name_en: Bourbons
+  names_in_text:
+  - 波旁风格
+  - Bourbons
+  type_hint: term
+  hint_by:
+  - 中文名+括号英文名
+  segments:
+  - c11.s05.p03
+  lines:
+  - 174
+  sample_sentence: 格布鲁德·索耐特公司将他们的椅子推向了广大的公众，建立起活跃的出口生意。
+  mentions: 1
+  status: candidate
+  figures: []
+- name: 泰奥菲勒－亚历山大·斯泰因勒
+  name_en: ''
+  names_in_text:
+  - 泰奥菲勒－亚历山大·斯泰因勒
+  type_hint: work
+  hint_by:
+  - 图版图11.05
+  segments: []
+  lines:
+  - 110
+  sample_sentence: 泰奥菲勒－亚历山大·斯泰因勒，海报，1895 年。版权信息：Library of Congress, LC-USZC4-11932
+  mentions: 1
+  status: candidate
+  figures:
+  - 图11.05
+- name: 派特里克·欧布林
+  name_en: Patrick O'Brien
+  names_in_text:
+  - 派特里克·欧布林
+  - Patrick O'Brien
+  type_hint: person
+  hint_by:
+  - 中文名+括号英文名
+  segments:
+  - c11.s16.p01
+  lines:
+  - 422
+  sample_sentence: 《工业设计史，1851—1918》（The History of Industrial Design, 1851—1918）第二卷，伊莱克塔（Electa）的三
+  mentions: 1
+  status: candidate
+  figures: []
+- name: 消费者文化
+  name_en: ''
+  names_in_text:
+  - 消费者文化
+  type_hint: procedure
+  hint_by:
+  - 词尾「文化」
+  segments:
+  - c11.s01.p02
+  lines:
+  - 10
+  sample_sentence: 水晶宫是一系列事件的纽带，这包括接受技术发明、制造、市场野心、美学思想以及学校与博物馆建立。
+  mentions: 1
+  status: candidate
+  figures: []
+- name: 爱立信电话机
+  name_en: ''
+  names_in_text:
+  - 爱立信电话机
+  type_hint: work
+  hint_by:
+  - 图版图11.15
+  segments: []
+  lines:
+  - 357
+  sample_sentence: 爱立信电话机，广告传单，1893年。
+  mentions: 1
+  status: candidate
+  figures:
+  - 图11.15
+- name: 爱贝克斯椅
+  name_en: Ibex Chair
+  names_in_text:
+  - 爱贝克斯椅
+  - Ibex Chair
+  type_hint: person
+  hint_by:
+  - 中文名+括号英文名
+  segments:
+  - c11.s11.p07
+  lines:
+  - 314
+  sample_sentence: 1863 年开始首次在瑞典生产出来。
+  mentions: 1
+  status: candidate
+  figures: []
+- name: 牧师
+  name_en: H. J. R. Malling-Hansen
+  names_in_text:
+  - 牧师
+  - H. J. R. Malling-Hansen
+  type_hint: person
+  hint_by:
+  - 中文名+括号英文名+生卒年1835—1890
+  segments:
+  - c11.s11.p04
+  lines:
+  - 300
+  sample_sentence: 在哥本哈根及海外广受注意的丹麦产品是“写作球”（Skrivekugle），由一位名为马林·汉森的牧师（H. J. R. Malling-Hansen, 1835
+  mentions: 1
+  status: candidate
+  figures: []
+- name: 玛利亚·托马斯
+  name_en: Maria Tomas
+  names_in_text:
+  - 玛利亚·托马斯
+  - Maria Tomas
+  type_hint: person
+  hint_by:
+  - 中文名+括号英文名
+  segments:
+  - c11.s16.p02
+  lines:
+  - 424
+  sample_sentence: Armed the Nazis）。
+  mentions: 1
+  status: candidate
+  figures: []
+- name: 瑞典人拉斯·马格纳斯·爱立信
+  name_en: Lars Magnus Ericsson
+  names_in_text:
+  - 瑞典人拉斯·马格纳斯·爱立信
+  - Lars Magnus Ericsson
+  type_hint: person
+  hint_by:
+  - 中文名+括号英文名+生卒年1846—1926
+  segments:
+  - c11.s11.p12
+  lines:
+  - 332
+  sample_sentence: 斯堪的纳维亚在19世纪最为人所知的是它的手工艺工厂，瑞典人拉斯·马格纳斯·爱立信（Lars Magnus Ericsson, 1846—1926年）还是创造了一
+  mentions: 1
+  status: candidate
+  figures: []
+- name: 瑞典公司欧瑞诗
+  name_en: Orrefors
+  names_in_text:
+  - 瑞典公司欧瑞诗
+  - Orrefors
+  type_hint: term
+  hint_by:
+  - 中文名+括号英文名
+  segments:
+  - c11.s11.p09
+  lines:
+  - 318
+  sample_sentence: 19世纪的后一半是一个玻璃器具工厂和陶瓷工厂在斯堪的纳维亚扩张的时期。
+  mentions: 1
+  status: candidate
+  figures: []
+- name: 瑞典玻璃公司科斯塔
+  name_en: Kosta
+  names_in_text:
+  - 瑞典玻璃公司科斯塔
+  - Kosta
+  type_hint: term
+  hint_by:
+  - 中文名+括号英文名
+  segments:
+  - c11.s11.p09
+  lines:
+  - 318
+  sample_sentence: 19世纪的后一半是一个玻璃器具工厂和陶瓷工厂在斯堪的纳维亚扩张的时期。
+  mentions: 1
+  status: candidate
+  figures: []
+- name: 瑞米瑞玻璃厂
+  name_en: Reijmyre Glassworks
+  names_in_text:
+  - 瑞米瑞玻璃厂
+  - Reijmyre Glassworks
+  type_hint: person
+  hint_by:
+  - 中文名+括号英文名
+  segments:
+  - c11.s11.p09
+  lines:
+  - 318
+  sample_sentence: 19世纪的后一半是一个玻璃器具工厂和陶瓷工厂在斯堪的纳维亚扩张的时期。
+  mentions: 1
+  status: candidate
+  figures: []
+- name: 瓷器厂
+  name_en: Arabia
+  names_in_text:
+  - 瓷器厂
+  - Arabia
+  type_hint: term
+  hint_by:
+  - 中文名+括号英文名
+  segments:
+  - c11.s11.p10
+  lines:
+  - 320
+  sample_sentence: 斯堪的纳维亚的早期瓷器厂罗斯兰厂（Rörstrand）1726年在斯德哥尔摩附近成立，皇家瓷器厂（Den Kongelige Porcelaensfabrik）
+  mentions: 1
+  status: candidate
+  figures: []
+- name: 画家阿奇·贝尔特拉姆
+  name_en: Achille Beltrame
+  names_in_text:
+  - 画家阿奇·贝尔特拉姆
+  - Achille Beltrame
+  type_hint: person
+  hint_by:
+  - 中文名+括号英文名+生卒年1871—1945
+  segments:
+  - c11.s10.p05
+  lines:
+  - 282
+  sample_sentence: 始于19世纪后期的第三份主要画报杂志是《星期天邮报》（La Domenica del Corriere）， 米兰的《夜晚邮报》（Corriere della S
+  mentions: 1
+  status: candidate
+  figures: []
+- name: 皇家工业
+  name_en: ''
+  names_in_text:
+  - 皇家工业
+  type_hint: procedure
+  hint_by:
+  - 词尾「工业」
+  segments:
+  - c11.s09.p07
+  lines:
+  - 264
+  sample_sentence: 就像在其他欧洲国家一样，水晶宫展览及与其相关的活动，如设计学院的成立和南肯辛顿博物馆的建立，对意大利在应用艺术方面的行动有着强大的影响。
+  mentions: 1
+  status: candidate
+  figures: []
+- name: 皇家工业博物馆
+  name_en: Royal Industrial Museum
+  names_in_text:
+  - 皇家工业博物馆
+  - Royal Industrial Museum
+  type_hint: person
+  hint_by:
+  - 中文名+括号英文名
+  segments:
+  - c11.s09.p07
+  lines:
+  - 264
+  sample_sentence: 就像在其他欧洲国家一样，水晶宫展览及与其相关的活动，如设计学院的成立和南肯辛顿博物馆的建立，对意大利在应用艺术方面的行动有着强大的影响。
+  mentions: 1
+  status: candidate
+  figures: []
+- name: 皇家瓷器厂
+  name_en: Den Kongelige Porcelaensfabrik
+  names_in_text:
+  - 皇家瓷器厂
+  - Den Kongelige Porcelaensfabrik
+  type_hint: person
+  hint_by:
+  - 中文名+括号英文名
+  segments:
+  - c11.s11.p10
+  lines:
+  - 320
+  sample_sentence: 斯堪的纳维亚的早期瓷器厂罗斯兰厂（Rörstrand）1726年在斯德哥尔摩附近成立，皇家瓷器厂（Den Kongelige Porcelaensfabrik）
+  mentions: 1
+  status: candidate
+  figures: []
+- name: 皮塔萨
+  name_en: Pietarsa
+  names_in_text:
+  - 皮塔萨
+  - Pietarsa
+  type_hint: term
+  hint_by:
+  - 中文名+括号英文名
+  segments:
+  - c11.s09.p04
+  lines:
+  - 250
+  sample_sentence: 在 1861 至 1884 年间，意大利铁路公司购 买了1,296节机车，其中只有231节是在意大利制造的，还主要是在这段时间的后期。
+  mentions: 1
+  status: candidate
+  figures: []
+- name: 盖里·列奥尼达斯
+  name_en: Gerry Leonidas
+  names_in_text:
+  - 盖里·列奥尼达斯
+  - Gerry Leonidas
+  type_hint: person
+  hint_by:
+  - 中文名+括号英文名
+  segments:
+  - c11.s16.p02
+  lines:
+  - 424
+  sample_sentence: Armed the Nazis）。
+  mentions: 1
+  status: candidate
+  figures: []
+- name: 目录中工业
+  name_en: ''
+  names_in_text:
+  - 目录中工业
+  type_hint: procedure
+  hint_by:
+  - 词尾「工业」
+  segments:
+  - c11.s13.p06
+  lines:
+  - 384
+  sample_sentence: 在水晶宫博览会之后，英国政府送给艺术学院一份多卷本展品目录，这使教师和学生都能熟悉世界上正在生产的各种工业产品。
+  mentions: 1
+  status: candidate
+  figures: []
+- name: 石版画印刷商查尔斯·沃尼
+  name_en: Charles Verneau
+  names_in_text:
+  - 石版画印刷商查尔斯·沃尼
+  - Charles Verneau
+  type_hint: person
+  hint_by:
+  - 中文名+括号英文名
+  segments:
+  - c11.s02.p13
+  lines:
+  - 104
+  sample_sentence: 除了与新艺术运动关系紧密的阿方斯·穆查之外，那个时期的第三位重要海报艺术家是泰奥菲勒-亚历山大·斯泰因勒（Théophile-Alexandre Steinle
+  mentions: 1
+  status: candidate
+  figures: []
+- name: 科布伦茨
+  name_en: Koblenz
+  names_in_text:
+  - 科布伦茨
+  - Koblenz
+  type_hint: term
+  hint_by:
+  - 中文名+括号英文名
+  segments:
+  - c11.s05.p02
+  lines:
+  - 172
+  sample_sentence: 当索耐特将他的家具在1841年的科布伦茨（Koblenz）的展览上展出时，吸引了奥地利总理美特涅亲王（Prince Metternich）的注意，他鼓励索耐特在
+  mentions: 1
+  status: candidate
+  figures: []
+- name: 稀奇
+  name_en: ''
+  names_in_text:
+  - 稀奇
+  type_hint: term
+  hint_by:
+  - 引号内术语
+  segments:
+  - c11.s05.p02
+  lines:
+  - 172
+  sample_sentence: 当索耐特将他的家具在1841年的科布伦茨（Koblenz）的展览上展出时，吸引了奥地利总理美特涅亲王（Prince Metternich）的注意，他鼓励索耐特在
+  mentions: 1
+  status: candidate
+  figures: []
+- name: 符合传统技术
+  name_en: ''
+  names_in_text:
+  - 符合传统技术
+  type_hint: procedure
+  hint_by:
+  - 词尾「技术」
+  segments:
+  - c11.s05.p12
+  lines:
+  - 201
+  sample_sentence: 公司遵循埃特尔伯格关于依赖于历史风格的建议，生产了大量玻璃套件和独立产品。
+  mentions: 1
+  status: candidate
+  figures: []
+- name: 第一统治时期
+  name_en: ''
+  names_in_text:
+  - 第一统治时期
+  type_hint: term
+  hint_by:
+  - 词尾「时期」
+  segments:
+  - c11.s13.p03
+  lines:
+  - 378
+  sample_sentence: 早在1837年，在奥森的第一统治时期，一个艺术学院在雅典建立起来。
+  mentions: 1
+  status: candidate
+  figures: []
+- name: 米兰理工大学
+  name_en: Politecnico di Milano
+  names_in_text:
+  - 米兰理工大学
+  - Politecnico di Milano
+  type_hint: term
+  hint_by:
+  - 中文名+括号英文名
+  segments:
+  - c11.s09.p06
+  lines:
+  - 262
+  sample_sentence: 对于高产的工业文化的发展来说，一个障碍是缺乏对于能够与工业家合作的工程师或设计师的培养。
+  mentions: 1
+  status: candidate
+  figures: []
+- name: 米兰皇家工业
+  name_en: ''
+  names_in_text:
+  - 米兰皇家工业
+  type_hint: procedure
+  hint_by:
+  - 词尾「工业」
+  segments:
+  - c11.s06.p01
+  lines:
+  - 214
+  sample_sentence: 1872年，在伦敦肯辛顿博物馆、德国的许多应用艺术博物馆、米兰皇家工业博物馆、维也纳的奥地利应用艺术博物馆之后，布达佩斯应用艺术博物馆（Budapest Mus
+  mentions: 1
+  status: candidate
+  figures: []
+- name: 米切尔·施瓦茨
+  name_en: Mitchell Schwarzer
+  names_in_text:
+  - 米切尔·施瓦茨
+  - Mitchell Schwarzer
+  type_hint: person
+  hint_by:
+  - 中文名+括号英文名
+  segments:
+  - c11.s05.p10
+  lines:
+  - 197
+  sample_sentence: 埃特尔伯格对于应用艺术应当如何发展有着明确的意见。
+  mentions: 1
+  status: candidate
+  figures: []
+- name: 米歇尔·施瓦茨
+  name_en: Mitchell Schwarzer
+  names_in_text:
+  - 米歇尔·施瓦茨
+  - Mitchell Schwarzer
+  type_hint: person
+  hint_by:
+  - 中文名+括号英文名
+  segments:
+  - c11.s03.p05
+  lines:
+  - 125
+  sample_sentence: 遵循着伦敦南肯辛顿博物馆的先例，应用艺术博物馆的建立也在逐步进行。
+  mentions: 1
+  status: candidate
+  figures: []
+- name: 约瑟夫·凡·施多尔克
+  name_en: Josef von Storck
+  names_in_text:
+  - 约瑟夫·凡·施多尔克
+  - Josef von Storck
+  type_hint: person
+  hint_by:
+  - 中文名+括号英文名+生卒年1830—1902
+  segments:
+  - c11.s05.p12
+  lines:
+  - 201
+  sample_sentence: 公司遵循埃特尔伯格关于依赖于历史风格的建议，生产了大量玻璃套件和独立产品。
+  mentions: 1
+  status: candidate
+  figures: []
+- name: 约瑟夫·科恩
+  name_en: Joseph Kohn
+  names_in_text:
+  - 约瑟夫·科恩
+  - Joseph Kohn
+  type_hint: person
+  hint_by:
+  - 中文名+括号英文名
+  segments:
+  - c11.s05.p07
+  lines:
+  - 188
+  sample_sentence: 在1852至1869年间，索耐特的专利赋予 他的公司以生产曲木家具的独家权利，不过一旦专利过期，其他维也纳公司如贾科布公司（Jacob）和约瑟夫·科恩（Jose
+  mentions: 1
+  status: candidate
+  figures: []
+- name: 约翰·巴斯克维尔
+  name_en: John Baskerville
+  names_in_text:
+  - 约翰·巴斯克维尔
+  - John Baskerville
+  type_hint: person
+  hint_by:
+  - 中文名+括号英文名
+  segments:
+  - c11.s14.p02
+  lines:
+  - 392
+  sample_sentence: 许多杰出的印刷工人，尤其是约翰·巴斯克维尔（John Baskerville）、吉姆巴提斯塔·波多尼（Giambattista Bodoni）和阿姆布罗伊斯·费
+  mentions: 1
+  status: candidate
+  figures: []
+- name: 约翰·戴维斯
+  name_en: John A. Davis
+  names_in_text:
+  - 约翰·戴维斯
+  - John A. Davis
+  type_hint: person
+  hint_by:
+  - 中文名+括号英文名
+  segments:
+  - c11.s16.p01
+  lines:
+  - 422
+  sample_sentence: 《工业设计史，1851—1918》（The History of Industrial Design, 1851—1918）第二卷，伊莱克塔（Electa）的三
+  mentions: 1
+  status: candidate
+  figures: []
+- name: 约翰·拜里
+  name_en: John D. Berry
+  names_in_text:
+  - 约翰·拜里
+  - John D. Berry
+  type_hint: person
+  hint_by:
+  - 中文名+括号英文名
+  segments:
+  - c11.s16.p02
+  lines:
+  - 424
+  sample_sentence: Armed the Nazis）。
+  mentions: 1
+  status: candidate
+  figures: []
+- name: 经济繁荣时期
+  name_en: ''
+  names_in_text:
+  - 经济繁荣时期
+  type_hint: term
+  hint_by:
+  - 词尾「时期」
+  segments:
+  - c11.s03.p03
+  lines:
+  - 121
+  sample_sentence: 德国在1870至1871年“普法战争”（Franco-Prussian War）中的对法胜利，以及德意志民族在后面几年里表现出的创造力，带领德国进入了一个被称作
+  mentions: 1
+  status: candidate
+  figures: []
+- name: 给马格森·皮特里斯克
+  name_en: Magasin Pittoresque
+  names_in_text:
+  - 给马格森·皮特里斯克
+  - Magasin Pittoresque
+  type_hint: person
+  hint_by:
+  - 中文名+括号英文名
+  segments:
+  - c11.s02.p03
+  lines:
+  - 68
+  sample_sentence: 这些期刊的出版以及需要无数木刻板的普及版小说，为大量插图师提供了工作机会，他们的画作主要是通过木版或石版进行再生产。
+  mentions: 1
+  status: candidate
+  figures: []
+- name: 统一码时代
+  name_en: ''
+  names_in_text:
+  - 统一码时代
+  type_hint: term
+  hint_by:
+  - 词尾「时代」
+  segments:
+  - c11.s16.p02
+  lines:
+  - 424
+  sample_sentence: Armed the Nazis）。
+  mentions: 1
+  status: candidate
+  figures: []
+- name: 统治时期
+  name_en: ''
+  names_in_text:
+  - 统治时期
+  type_hint: term
+  hint_by:
+  - 词尾「时期」
+  segments:
+  - c11.s01.p04
+  lines:
+  - 14
+  sample_sentence: 1852年，拿破仑三世被正式宣布为第二共和国皇帝，在他到1870年的统治时期里，他成功地将独裁政权与私营企业的有利局势联合起来。
+  mentions: 1
+  status: candidate
+  figures: []
+- name: 维也纳公司如贾科布公司
+  name_en: Jacob
+  names_in_text:
+  - 维也纳公司如贾科布公司
+  - Jacob
+  type_hint: term
+  hint_by:
+  - 中文名+括号英文名
+  segments:
+  - c11.s05.p07
+  lines:
+  - 188
+  sample_sentence: 在1852至1869年间，索耐特的专利赋予 他的公司以生产曲木家具的独家权利，不过一旦专利过期，其他维也纳公司如贾科布公司（Jacob）和约瑟夫·科恩（Jose
+  mentions: 1
+  status: candidate
+  figures: []
+- name: 维纳·西门子
+  name_en: Werner Siemens
+  names_in_text:
+  - 维纳·西门子
+  - Werner Siemens
+  type_hint: person
+  hint_by:
+  - 中文名+括号英文名+生卒年1816—1892
+  segments:
+  - c11.s03.p08
+  lines:
+  - 131
+  sample_sentence: 德国工业生产率激增的一个原因是几个大型企业的建立，到19时期后期，西门子-哈尔斯 克（Siemens & Halske）公司和克虏伯公司在新兴的电力设备和武器装
+  mentions: 1
+  status: candidate
+  figures: []
+- name: 罗伯麦
+  name_en: ''
+  names_in_text:
+  - 罗伯麦
+  type_hint: work
+  hint_by:
+  - 图版图11.09
+  segments: []
+  lines:
+  - 207
+  sample_sentence: 罗伯麦，维也纳，切割和雕刻装饰瓶塞的玻璃水瓶，1867 年。
+  mentions: 1
+  status: candidate
+  figures:
+  - 图11.09
+- name: 罗浮宫
+  name_en: Louvre
+  names_in_text:
+  - 罗浮宫
+  - Louvre
+  type_hint: term
+  hint_by:
+  - 中文名+括号英文名
+  segments:
+  - c11.s01.p08
+  lines:
+  - 28
+  sample_sentence: 作为现代化进程的一部分，巴黎经历了零售业的革命，百货商店或大型百货商场如蓬马歇（Bon Marché）、罗浮宫（Louvre）、普兰当（Printemps）等纷
+  mentions: 1
+  status: candidate
+  figures: []
+- name: 美国公司
+  name_en: Hamburg-Amerika Line
+  names_in_text:
+  - 美国公司
+  - Hamburg-Amerika Line
+  type_hint: person
+  hint_by:
+  - 中文名+括号英文名
+  segments:
+  - c11.s03.p14
+  lines:
+  - 151
+  sample_sentence: 在威廉二世的强力支持下，德国还在远洋客轮上与英国争夺霸权。
+  mentions: 1
+  status: candidate
+  figures: []
+- name: 老饕
+  name_en: ''
+  names_in_text:
+  - 老饕
+  type_hint: term
+  hint_by:
+  - 引号内术语
+  segments:
+  - c11.s02.p12
+  lines:
+  - 94
+  sample_sentence: 到19世纪80年代晚期，谢雷特被称为海报之王，他的个人作品为美术家绘制海报创造了条件，如皮埃尔·伯纳德·亨利·德·图拉索·劳特累克（Pierre Bonnard
+  mentions: 1
+  status: candidate
+  figures: []
+- name: 联盟
+  name_en: Deutscher Werkbund
+  names_in_text:
+  - 联盟
+  - Deutscher Werkbund
+  type_hint: person
+  hint_by:
+  - 中文名+括号英文名
+  segments:
+  - c11.s01.p20
+  lines:
+  - 60
+  sample_sentence: 工程学和装饰艺术两者在法国如此明显的区别使其对于制造商而言难以将二者融合起来。
+  mentions: 1
+  status: candidate
+  figures: []
+- name: 腊抄书吏伊曼纽尔·罗斯塔特斯
+  name_en: Immanuel Rheostats
+  names_in_text:
+  - 腊抄书吏伊曼纽尔·罗斯塔特斯
+  - Immanuel Rheostats
+  type_hint: person
+  hint_by:
+  - 中文名+括号英文名
+  segments:
+  - c11.s14.p01
+  lines:
+  - 390
+  sample_sentence: 大量希腊字体是在15世纪到20世纪之间所设计的，但希腊自己几乎没有生产出什么字体。
+  mentions: 1
+  status: candidate
+  figures: []
+- name: 舒拉米·沃尔科夫
+  name_en: Shulamit Volkov
+  names_in_text:
+  - 舒拉米·沃尔科夫
+  - Shulamit Volkov
+  type_hint: person
+  hint_by:
+  - 中文名+括号英文名
+  segments:
+  - c11.s16.p02
+  lines:
+  - 424
+  sample_sentence: Armed the Nazis）。
+  mentions: 1
+  status: candidate
+  figures: []
+- name: 舞者露易丝·韦伯
+  name_en: Louise Weber
+  names_in_text:
+  - 舞者露易丝·韦伯
+  - Louise Weber
+  type_hint: person
+  hint_by:
+  - 中文名+括号英文名
+  segments:
+  - c11.s02.p12
+  lines:
+  - 94
+  sample_sentence: 到19世纪80年代晚期，谢雷特被称为海报之王，他的个人作品为美术家绘制海报创造了条件，如皮埃尔·伯纳德·亨利·德·图拉索·劳特累克（Pierre Bonnard
+  mentions: 1
+  status: candidate
+  figures: []
+- name: 艺术
+  name_en: ''
+  names_in_text:
+  - 艺术
+  type_hint: term
+  hint_by:
+  - 引号内术语
+  segments:
+  - c11.s03.p02
+  lines:
+  - 119
+  sample_sentence: 在19世纪60年代，“实用艺术”（Kunstgewerbe）这个术语在德国关于如何在世界市场进行有效竞争的讨论中被广泛使用。
+  mentions: 1
+  status: candidate
+  figures: []
+- name: 艺术博物馆
+  name_en: Budapest Museum of Applied Art
+  names_in_text:
+  - 艺术博物馆
+  - Budapest Museum of Applied Art
+  type_hint: person
+  hint_by:
+  - 中文名+括号英文名
+  segments:
+  - c11.s06.p01
+  lines:
+  - 214
+  sample_sentence: 1872年，在伦敦肯辛顿博物馆、德国的许多应用艺术博物馆、米兰皇家工业博物馆、维也纳的奥地利应用艺术博物馆之后，布达佩斯应用艺术博物馆（Budapest Mus
+  mentions: 1
+  status: candidate
+  figures: []
+- name: 艺术史学家尤利乌斯·莱辛
+  name_en: Julius Lessing
+  names_in_text:
+  - 艺术史学家尤利乌斯·莱辛
+  - Julius Lessing
+  type_hint: person
+  hint_by:
+  - 中文名+括号英文名+生卒年1843—1908
+  segments:
+  - c11.s03.p05
+  lines:
+  - 125
+  sample_sentence: 遵循着伦敦南肯辛顿博物馆的先例，应用艺术博物馆的建立也在逐步进行。
+  mentions: 1
+  status: candidate
+  figures: []
+- name: 艺术学校
+  name_en: Kunstgewerbeschule
+  names_in_text:
+  - 艺术学校
+  - Kunstgewerbeschule
+  type_hint: term
+  hint_by:
+  - 中文名+括号英文名
+  segments:
+  - c11.s05.p09
+  lines:
+  - 195
+  sample_sentence: 博览会举办时恰逢维也纳引人注目的环城大道或环形林荫大道正处于建设之中。
+  mentions: 1
+  status: candidate
+  figures: []
+- name: 艾伦·威尔
+  name_en: Alain Weill
+  names_in_text:
+  - 艾伦·威尔
+  - Alain Weill
+  type_hint: person
+  hint_by:
+  - 中文名+括号英文名
+  segments:
+  - c11.s16.p02
+  lines:
+  - 424
+  sample_sentence: Armed the Nazis）。
+  mentions: 1
+  status: candidate
+  figures: []
+- name: 艾德蒙·路普乐
+  name_en: Edmund Rumpler
+  names_in_text:
+  - 艾德蒙·路普乐
+  - Edmund Rumpler
+  type_hint: person
+  hint_by:
+  - 中文名+括号英文名+生卒年1872—1940
+  segments:
+  - c11.s07.p03
+  lines:
+  - 238
+  sample_sentence: 曾为“总裁”工作的几位设计师包括奥地利人汉斯·路德维卡（Austrian Hans Ledwinka, 1878—1967年），他后来成为泰脱拉77（Tatra
+  mentions: 1
+  status: candidate
+  figures: []
+- name: 艾米利·特乌斯
+  name_en: Emilio Treves
+  names_in_text:
+  - 艾米利·特乌斯
+  - Emilio Treves
+  type_hint: person
+  hint_by:
+  - 中文名+括号英文名+生卒年1834—1916
+  segments:
+  - c11.s10.p02
+  lines:
+  - 276
+  sample_sentence: 这些杂志中的第一份是《意大利图画》（L'Illustrazione Italiana），由艾米利·特乌斯（Emilio Treves, 1834—1916年）1
+  mentions: 1
+  status: candidate
+  figures: []
+- name: 芬兰公司李塔拉
+  name_en: Iittala
+  names_in_text:
+  - 芬兰公司李塔拉
+  - Iittala
+  type_hint: term
+  hint_by:
+  - 中文名+括号英文名
+  segments:
+  - c11.s11.p09
+  lines:
+  - 318
+  sample_sentence: 19世纪的后一半是一个玻璃器具工厂和陶瓷工厂在斯堪的纳维亚扩张的时期。
+  mentions: 1
+  status: candidate
+  figures: []
+- name: 英国技工协会
+  name_en: ''
+  names_in_text:
+  - 英国技工协会
+  type_hint: term
+  hint_by:
+  - 引号内术语
+  segments:
+  - c11.s03.p04
+  lines:
+  - 123
+  sample_sentence: 到1876年，应用艺术学校已经在慕尼黑（Munich）和德累斯顿（Dresden）成立，一次与“德国艺术与工业博览会”（German Art and Indus
+  mentions: 1
+  status: candidate
+  figures: []
+- name: 英国改革家埃德温·查德威克
+  name_en: Edwin Chadwick
+  names_in_text:
+  - 英国改革家埃德温·查德威克
+  - Edwin Chadwick
+  type_hint: person
+  hint_by:
+  - 中文名+括号英文名
+  segments:
+  - c11.s01.p09
+  lines:
+  - 30
+  sample_sentence: 伴随着 1855 年的世界博览会，直到 19 世纪末，法国又组织了一系列其他展览。
+  mentions: 1
+  status: candidate
+  figures: []
+- name: 药滴车
+  name_en: ''
+  names_in_text:
+  - 药滴车
+  type_hint: term
+  hint_by:
+  - 引号内术语
+  segments:
+  - c11.s07.p03
+  lines:
+  - 238
+  sample_sentence: 曾为“总裁”工作的几位设计师包括奥地利人汉斯·路德维卡（Austrian Hans Ledwinka, 1878—1967年），他后来成为泰脱拉77（Tatra
+  mentions: 1
+  status: candidate
+  figures: []
+- name: 莱茵之舞
+  name_en: ''
+  names_in_text:
+  - 莱茵之舞
+  type_hint: term
+  hint_by:
+  - 引号内术语
+  segments:
+  - c11.s05.p01
+  lines:
+  - 165
+  sample_sentence: 奥地利没有加入德意志关税同盟，但这并没有阻碍该国经济发展，事实上它发展得比关税同盟成员更迅速，尤其是在铁、煤和纺织品方面。
+  mentions: 1
+  status: candidate
+  figures: []
+- name: 菲克斯啤酒
+  name_en: Fix Beer
+  names_in_text:
+  - 菲克斯啤酒
+  - Fix Beer
+  type_hint: person
+  hint_by:
+  - 中文名+括号英文名
+  segments:
+  - c11.s14.p11
+  lines:
+  - 414
+  sample_sentence: （Salpinx Hellenike），首次发行于1821年。
+  mentions: 1
+  status: candidate
+  figures: []
+- name: 菲利普·麦格斯
+  name_en: Philip Meggs
+  names_in_text:
+  - 菲利普·麦格斯
+  - Philip Meggs
+  type_hint: person
+  hint_by:
+  - 中文名+括号英文名
+  segments:
+  - c11.s16.p02
+  lines:
+  - 424
+  sample_sentence: Armed the Nazis）。
+  mentions: 1
+  status: candidate
+  figures: []
+- name: 菲斯卡厂
+  name_en: Fiskars
+  names_in_text:
+  - 菲斯卡厂
+  - Fiskars
+  type_hint: term
+  hint_by:
+  - 中文名+括号英文名
+  segments:
+  - c11.s11.p11
+  lines:
+  - 322
+  sample_sentence: 虽然不是一种典型手工艺产业，但铁器在芬兰有着强劲的发展。
+  mentions: 1
+  status: candidate
+  figures: []
+- name: 著名建筑师约翰·波佩
+  name_en: Johann Poppe
+  names_in_text:
+  - 著名建筑师约翰·波佩
+  - Johann Poppe
+  type_hint: person
+  hint_by:
+  - 中文名+括号英文名+生卒年1837—1915
+  segments:
+  - c11.s03.p15
+  lines:
+  - 153
+  sample_sentence: 威廉大王号引人注目的设计特色之一是四 个大烟囱，比之前任何船舶都多，但同样吸引乘客的是由著名建筑师约翰·波佩（Johann Poppe, 1837—1915年）
+  mentions: 1
+  status: candidate
+  figures: []
+- name: 蓬巴歇
+  name_en: ''
+  names_in_text:
+  - 蓬巴歇
+  type_hint: work
+  hint_by:
+  - 图版图11.01
+  segments: []
+  lines:
+  - 23
+  sample_sentence: 蓬巴歇，楼梯，巴黎，1875 年。
+  mentions: 1
+  status: candidate
+  figures:
+  - 图11.01
+- name: 西班牙人拉泽里·德·托马斯
+  name_en: Lazarillo de Tormes
+  names_in_text:
+  - 西班牙人拉泽里·德·托马斯
+  - Lazarillo de Tormes
+  type_hint: person
+  hint_by:
+  - 中文名+括号英文名
+  segments:
+  - c11.s02.p03
+  lines:
+  - 68
+  sample_sentence: 这些期刊的出版以及需要无数木刻板的普及版小说，为大量插图师提供了工作机会，他们的画作主要是通过木版或石版进行再生产。
+  mentions: 1
+  status: candidate
+  figures: []
+- name: 西门子－哈尔斯克公司
+  name_en: ''
+  names_in_text:
+  - 西门子－哈尔斯克公司
+  type_hint: work
+  hint_by:
+  - 图版图11.06
+  segments: []
+  lines:
+  - 137
+  sample_sentence: 西门子－哈尔斯克公司，有轨电车，1882 年。
+  mentions: 1
+  status: candidate
+  figures:
+  - 图11.06
+- name: 让·吉吉斯
+  name_en: Jean Gigoux
+  names_in_text:
+  - 让·吉吉斯
+  - Jean Gigoux
+  type_hint: person
+  hint_by:
+  - 中文名+括号英文名+生卒年1806—1894
+  segments:
+  - c11.s02.p03
+  lines:
+  - 68
+  sample_sentence: 这些期刊的出版以及需要无数木刻板的普及版小说，为大量插图师提供了工作机会，他们的画作主要是通过木版或石版进行再生产。
+  mentions: 1
+  status: candidate
+  figures: []
+- name: 许多工业
+  name_en: ''
+  names_in_text:
+  - 许多工业
+  type_hint: procedure
+  hint_by:
+  - 词尾「工业」
+  segments:
+  - c11.s11.p03
+  lines:
+  - 298
+  sample_sentence: 在19世纪前半段时间里，尽管斯堪的纳维亚国家在国际出口市场上并不是强有力的竞争者，但追随着法国的前例，他们仍然举办了许多工业博览会。
+  mentions: 1
+  status: candidate
+  figures: []
+- name: 许多欧洲国家工业
+  name_en: ''
+  names_in_text:
+  - 许多欧洲国家工业
+  type_hint: procedure
+  hint_by:
+  - 词尾「工业」
+  segments:
+  - c11.s16.p01
+  lines:
+  - 422
+  sample_sentence: 《工业设计史，1851—1918》（The History of Industrial Design, 1851—1918）第二卷，伊莱克塔（Electa）的三
+  mentions: 1
+  status: candidate
+  figures: []
+- name: 许多相关新技术
+  name_en: ''
+  names_in_text:
+  - 许多相关新技术
+  type_hint: procedure
+  hint_by:
+  - 词尾「技术」
+  segments:
+  - c11.s02.p06
+  lines:
+  - 82
+  sample_sentence: 作为一名印刷工的儿子，在1856年去英格兰之前，还是个孩子的时候，谢雷特就在一个石版工那里做学徒。
+  mentions: 1
+  status: candidate
+  figures: []
+- name: 设计文化
+  name_en: ''
+  names_in_text:
+  - 设计文化
+  type_hint: procedure
+  hint_by:
+  - 词尾「文化」
+  segments:
+  - c11.s01.p01
+  lines:
+  - 8
+  sample_sentence: 英国的批评家以及其他人在水晶宫展览期间产生了很多质疑，但对于即将进入产业化时代的其他国家而言，它仍然是一座重要的里程碑。
+  mentions: 1
+  status: candidate
+  figures: []
+- name: 语言文化
+  name_en: ''
+  names_in_text:
+  - 语言文化
+  type_hint: procedure
+  hint_by:
+  - 词尾「文化」
+  segments:
+  - c11.s16.p02
+  lines:
+  - 424
+  sample_sentence: Armed the Nazis）。
+  mentions: 1
+  status: candidate
+  figures: []
+- name: 费迪南皇帝
+  name_en: Emperor Ferdinand
+  names_in_text:
+  - 费迪南皇帝
+  - Emperor Ferdinand
+  type_hint: person
+  hint_by:
+  - 中文名+括号英文名
+  segments:
+  - c11.s05.p11
+  lines:
+  - 199
+  sample_sentence: 取了埃特尔伯格哲学的一家工业公司是J. & L. 罗伯麦（J. & L. Lobmeyr）公司，一家由天才玻璃设计师约瑟夫·罗伯麦（Josef Lobmeyr,
+  mentions: 1
+  status: candidate
+  figures: []
+- name: 贾斯特斯·布里克曼
+  name_en: Justus Brinckmann
+  names_in_text:
+  - 贾斯特斯·布里克曼
+  - Justus Brinckmann
+  type_hint: person
+  hint_by:
+  - 中文名+括号英文名+生卒年1843—1915
+  segments:
+  - c11.s03.p05
+  lines:
+  - 125
+  sample_sentence: 遵循着伦敦南肯辛顿博物馆的先例，应用艺术博物馆的建立也在逐步进行。
+  mentions: 1
+  status: candidate
+  figures: []
+- name: 路易十六时期
+  name_en: ''
+  names_in_text:
+  - 路易十六时期
+  type_hint: term
+  hint_by:
+  - 词尾「时期」
+  segments:
+  - c11.s01.p10
+  lines:
+  - 32
+  sample_sentence: 拿破仑三世支持巴黎的现代化，但他对家具的品位无疑是怀旧的。
+  mentions: 1
+  status: candidate
+  figures: []
+- name: 路易十四时代
+  name_en: ''
+  names_in_text:
+  - 路易十四时代
+  type_hint: term
+  hint_by:
+  - 词尾「时代」
+  segments:
+  - c11.s01.p07
+  lines:
+  - 26
+  sample_sentence: 柯尔贝尔（Colbert）在路易十四时代的法国已经试图落实的雄心勃勃的工业计划包括很多拉贝德所提出的部分，但他没有像柯尔贝尔那样接近权力，因此只被看作是这项国家
+  mentions: 1
+  status: candidate
+  figures: []
+- name: 辉腾汽车
+  name_en: Phaeton
+  names_in_text:
+  - 辉腾汽车
+  - Phaeton
+  type_hint: person
+  hint_by:
+  - 中文名+括号英文名
+  segments:
+  - c11.s07.p02
+  lines:
+  - 236
+  sample_sentence: 1898年，该地区生产出了它的第一台汽车，“总裁”（Präsident），该车是受到了卡尔·本茨在德国创造的辉腾汽车（Phaeton）的启发。
+  mentions: 1
+  status: candidate
+  figures: []
+- name: 边远地区
+  name_en: ''
+  names_in_text:
+  - 边远地区
+  type_hint: place
+  hint_by:
+  - 地名后缀「地区」
+  segments:
+  - c11.s03.p02
+  lines:
+  - 119
+  sample_sentence: 在19世纪60年代，“实用艺术”（Kunstgewerbe）这个术语在德国关于如何在世界市场进行有效竞争的讨论中被广泛使用。
+  mentions: 1
+  status: candidate
+  figures: []
+- name: 迈克尔·索耐特
+  name_en: Michael Thonet
+  names_in_text:
+  - 迈克尔·索耐特
+  - Michael Thonet
+  type_hint: person
+  hint_by:
+  - 中文名+括号英文名+生卒年1796—1871
+  segments:
+  - c11.s05.p01
+  lines:
+  - 165
+  sample_sentence: 奥地利没有加入德意志关税同盟，但这并没有阻碍该国经济发展，事实上它发展得比关税同盟成员更迅速，尤其是在铁、煤和纺织品方面。
+  mentions: 1
+  status: candidate
+  figures:
+  - 图11.08
+- name: 进入产业化时代
+  name_en: ''
+  names_in_text:
+  - 进入产业化时代
+  type_hint: term
+  hint_by:
+  - 词尾「时代」
+  segments:
+  - c11.s01.p01
+  lines:
+  - 8
+  sample_sentence: 英国的批评家以及其他人在水晶宫展览期间产生了很多质疑，但对于即将进入产业化时代的其他国家而言，它仍然是一座重要的里程碑。
+  mentions: 1
+  status: candidate
+  figures: []
+- name: 追溯到上古时期
+  name_en: ''
+  names_in_text:
+  - 追溯到上古时期
+  type_hint: term
+  hint_by:
+  - 词尾「时期」
+  segments:
+  - c11.s13.p02
+  lines:
+  - 376
+  sample_sentence: 一个例外是希腊高超的造船技艺，这是一项追溯到上古时期的技艺。
+  mentions: 1
+  status: candidate
+  figures: []
+- name: 里学习工业
+  name_en: ''
+  names_in_text:
+  - 里学习工业
+  type_hint: procedure
+  hint_by:
+  - 词尾「工业」
+  segments:
+  - c11.s03.p07
+  lines:
+  - 129
+  sample_sentence: 尽管在关于应用艺术的讨论中占据优势，并 试图确保其形成高水平的文化，但工业仍然有其自身需要和思路。
+  mentions: 1
+  status: candidate
+  figures: []
+- name: 重工业
+  name_en: ''
+  names_in_text:
+  - 重工业
+  type_hint: procedure
+  hint_by:
+  - 词尾「工业」
+  segments:
+  - c11.s11.p03
+  lines:
+  - 298
+  sample_sentence: 在19世纪前半段时间里，尽管斯堪的纳维亚国家在国际出口市场上并不是强有力的竞争者，但追随着法国的前例，他们仍然举办了许多工业博览会。
+  mentions: 1
+  status: candidate
+  figures: []
+- name: 阿姆布罗伊斯·费曼·迪多特
+  name_en: Ambroise Firmin Didot
+  names_in_text:
+  - 阿姆布罗伊斯·费曼·迪多特
+  - Ambroise Firmin Didot
+  type_hint: person
+  hint_by:
+  - 中文名+括号英文名
+  segments:
+  - c11.s14.p02
+  lines:
+  - 392
+  sample_sentence: 许多杰出的印刷工人，尤其是约翰·巴斯克维尔（John Baskerville）、吉姆巴提斯塔·波多尼（Giambattista Bodoni）和阿姆布罗伊斯·费
+  mentions: 1
+  status: candidate
+  figures:
+  - 图11.16
+- name: 阿姆斯特朗公司
+  name_en: Armstrong
+  names_in_text:
+  - 阿姆斯特朗公司
+  - Armstrong
+  type_hint: term
+  hint_by:
+  - 中文名+括号英文名
+  segments:
+  - c11.s03.p10
+  lines:
+  - 143
+  sample_sentence: 克虏伯公司在19世纪的扩张期间，企业的设计集中于新机械产品，如步枪、加农炮以及后来的海船。
+  mentions: 1
+  status: candidate
+  figures: []
+- name: 阿尔丁
+  name_en: Aldine
+  names_in_text:
+  - 阿尔丁
+  - Aldine
+  type_hint: term
+  hint_by:
+  - 中文名+括号英文名
+  segments:
+  - c11.s14.p01
+  lines:
+  - 390
+  sample_sentence: 大量希腊字体是在15世纪到20世纪之间所设计的，但希腊自己几乎没有生产出什么字体。
+  mentions: 1
+  status: candidate
+  figures: []
+- name: 阿布鲁奇图画
+  name_en: ''
+  names_in_text:
+  - 阿布鲁奇图画
+  type_hint: term
+  hint_by:
+  - 引号内术语
+  segments:
+  - c11.s10.p04
+  lines:
+  - 280
+  sample_sentence: 《论坛画报》（La Tribuna Illustrata），是一份于1890年作为《论坛》报的副刊在罗马出版的周刊。
+  mentions: 1
+  status: candidate
+  figures: []
+- name: 阿德勒公司
+  name_en: Adler
+  names_in_text:
+  - 阿德勒公司
+  - Adler
+  type_hint: term
+  hint_by:
+  - 中文名+括号英文名
+  segments:
+  - c11.s07.p03
+  lines:
+  - 238
+  sample_sentence: 曾为“总裁”工作的几位设计师包括奥地利人汉斯·路德维卡（Austrian Hans Ledwinka, 1878—1967年），他后来成为泰脱拉77（Tatra
+  mentions: 1
+  status: candidate
+  figures: []
+- name: 阿拉比陶瓷
+  name_en: ''
+  names_in_text:
+  - 阿拉比陶瓷
+  type_hint: work
+  hint_by:
+  - 图版图11.14
+  segments: []
+  lines:
+  - 328
+  sample_sentence: 阿拉比陶瓷，陶花瓶，赫尔辛基，1902 年。
+  mentions: 1
+  status: candidate
+  figures:
+  - 图11.14
+- name: 阿方斯·穆查
+  name_en: Alfonse Mucha
+  names_in_text:
+  - 阿方斯·穆查
+  - Alfonse Mucha
+  type_hint: person
+  hint_by:
+  - 中文名+括号英文名
+  segments:
+  - c11.s02.p12
+  lines:
+  - 94
+  sample_sentence: 到19世纪80年代晚期，谢雷特被称为海报之王，他的个人作品为美术家绘制海报创造了条件，如皮埃尔·伯纳德·亨利·德·图拉索·劳特累克（Pierre Bonnard
+  mentions: 1
+  status: candidate
+  figures: []
+- name: 阿特密斯·雅格
+  name_en: Artemis Yagou
+  names_in_text:
+  - 阿特密斯·雅格
+  - Artemis Yagou
+  type_hint: person
+  hint_by:
+  - 中文名+括号英文名
+  segments:
+  - c11.s13.p01
+  lines:
+  - 374
+  sample_sentence: 阿特密斯·雅格（Artemis Yagou）认为，希腊工业直到19世纪60年代后期才开始起飞，在此之前，并没有工业化或者即使是原始的工业化。
+  mentions: 1
+  status: candidate
+  figures: []
+- name: 阿道夫
+  name_en: Adolphe
+  names_in_text:
+  - 阿道夫
+  - Adolphe
+  type_hint: term
+  hint_by:
+  - 中文名+括号英文名
+  segments:
+  - c11.s01.p13
+  lines:
+  - 46
+  sample_sentence: 就像法国在1889年博览会上所展示出的高超工程设计一样，这个国家龙头企业之一的施耐德公司（Schneider et Cie）同样引人注意，该公司由阿道夫（Ado
+  mentions: 1
+  status: candidate
+  figures: []
+- name: 阿里斯蒂德·布里昂
+  name_en: Aristide Bruant
+  names_in_text:
+  - 阿里斯蒂德·布里昂
+  - Aristide Bruant
+  type_hint: person
+  hint_by:
+  - 中文名+括号英文名
+  segments:
+  - c11.s02.p12
+  lines:
+  - 94
+  sample_sentence: 到19世纪80年代晚期，谢雷特被称为海报之王，他的个人作品为美术家绘制海报创造了条件，如皮埃尔·伯纳德·亨利·德·图拉索·劳特累克（Pierre Bonnard
+  mentions: 1
+  status: candidate
+  figures: []
+- name: 阿雷多·特兹
+  name_en: Alerdo Terzi
+  names_in_text:
+  - 阿雷多·特兹
+  - Alerdo Terzi
+  type_hint: person
+  hint_by:
+  - 中文名+括号英文名+生卒年1870—1943
+  segments:
+  - c11.s10.p04
+  lines:
+  - 280
+  sample_sentence: 《论坛画报》（La Tribuna Illustrata），是一份于1890年作为《论坛》报的副刊在罗马出版的周刊。
+  mentions: 1
+  status: candidate
+  figures: []
+- name: 青年风格
+  name_en: ''
+  names_in_text:
+  - 青年风格
+  type_hint: term
+  hint_by:
+  - 引号内术语
+  segments:
+  - c11.s03.p16
+  lines:
+  - 155
+  sample_sentence: 波佩的一个创新是将一等餐厅放置在客船的中心，它的高度大约有两到三层甲板高，借助巨大的天窗采光。
+  mentions: 1
+  status: candidate
+  figures: []
+- name: 马林-汉森
+  name_en: ''
+  names_in_text:
+  - 马林-汉森
+  type_hint: work
+  hint_by:
+  - 图版图11.13
+  segments: []
+  lines:
+  - 311
+  sample_sentence: 马林-汉森，写作球，1878年。
+  mentions: 1
+  status: candidate
+  figures:
+  - 图11.13
+- name: 高度工业
+  name_en: ''
+  names_in_text:
+  - 高度工业
+  type_hint: procedure
+  hint_by:
+  - 词尾「工业」
+  segments:
+  - c11.s13.p04
+  lines:
+  - 380
+  sample_sentence: 对于希腊手工艺文化发展有贡献的第二件事是为1851年伦敦水晶宫展览中的希腊场馆（Greek Pavilion）所做的准备。
+  mentions: 1
+  status: candidate
+  figures: []
+- name: 高等技术
+  name_en: ''
+  names_in_text:
+  - 高等技术
+  type_hint: procedure
+  hint_by:
+  - 词尾「技术」
+  segments:
+  - c11.s09.p06
+  lines:
+  - 262
+  sample_sentence: 对于高产的工业文化的发展来说，一个障碍是缺乏对于能够与工业家合作的工程师或设计师的培养。
+  mentions: 1
+  status: candidate
+  figures: []
+- name: 高等技术研究院
+  name_en: ''
+  names_in_text:
+  - 高等技术研究院
+  type_hint: term
+  hint_by:
+  - 引号内术语
+  segments:
+  - c11.s09.p06
+  lines:
+  - 262
+  sample_sentence: 对于高产的工业文化的发展来说，一个障碍是缺乏对于能够与工业家合作的工程师或设计师的培养。
+  mentions: 1
+  status: candidate
+  figures: []
+- name: 高级技术
+  name_en: ''
+  names_in_text:
+  - 高级技术
+  type_hint: procedure
+  hint_by:
+  - 词尾「技术」
+  segments:
+  - c11.s09.p06
+  lines:
+  - 262
+  sample_sentence: 对于高产的工业文化的发展来说，一个障碍是缺乏对于能够与工业家合作的工程师或设计师的培养。
+  mentions: 1
+  status: candidate
+  figures: []
+- name: 鲁道夫·埃特尔伯格
+  name_en: Rudolf Eitelberger
+  names_in_text:
+  - 鲁道夫·埃特尔伯格
+  - Rudolf Eitelberger
+  type_hint: person
+  hint_by:
+  - 中文名+括号英文名
+  segments:
+  - c11.s05.p09
+  lines:
+  - 195
+  sample_sentence: 博览会举办时恰逢维也纳引人注目的环城大道或环形林荫大道正处于建设之中。
+  mentions: 1
+  status: candidate
+  figures: []

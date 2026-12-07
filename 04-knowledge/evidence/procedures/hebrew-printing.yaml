@@ -1,0 +1,32 @@
+# 证据表 · hebrew-printing
+# 生成：scripts/build_evidence.py（evidence_id / source_id / source_span / original_quote 不要手改）
+# 手填：field =「<字段组>/<项目>」，claim_scope = 五级之一
+# 空 field 或空 claim_scope 视为未登记，check_evidence.py 报 E。
+schema_version: 1
+kind: evidence-table
+ku_id: procedures/hebrew-printing.md
+ku_type: procedure
+doc_id: ch06-renaissance-ottoman
+independence_group: book_ch06-renaissance-ottoman
+evidence:
+- evidence_id: evd-hebrew-printing-001
+  field: 基本信息/人群
+  source_id: ch06-renaissance-ottoman
+  source_span: L609
+  original_quote: 犹太人在中世纪时期散布在欧洲大陆。
+  claim_scope: basic_fact
+  accessed_date: null
+- evidence_id: evd-hebrew-printing-002
+  field: 创作过程/意大利
+  source_id: ch06-renaissance-ottoman
+  source_span: L611
+  original_quote: 紧跟着嘉顿的业务起步，意大利其他城市开始印刷希伯来语书籍，成为继西班牙驱逐令之后希伯来文的主要印刷点。
+  claim_scope: source_claim
+  accessed_date: null
+- evidence_id: evd-hebrew-printing-003
+  field: 创作过程/布拉格
+  source_id: ch06-renaissance-ottoman
+  source_span: L613
+  original_quote: 自1512年起，布拉格也出现了以希伯来语印刷的图书，其中部分字体使用了德系犹太人精致的哥特体。
+  claim_scope: basic_fact
+  accessed_date: null

@@ -1,0 +1,39 @@
+# 证据表 · carlo-bugatti
+# 生成：scripts/build_evidence.py（evidence_id / source_id / source_span / original_quote 不要手改）
+# 手填：field =「<字段组>/<项目>」，claim_scope = 五级之一
+# 空 field 或空 claim_scope 视为未登记，check_evidence.py 报 E。
+schema_version: 1
+kind: evidence-table
+ku_id: persons/carlo-bugatti.md
+ku_type: person
+doc_id: ch12-art-nouveau
+independence_group: book_ch12-art-nouveau
+evidence:
+- evidence_id: evd-carlo-bugatti-001
+  field: 题名/中文名
+  source_id: ch12-art-nouveau
+  source_span: L619
+  original_quote: 在都灵博览会之前就已经在国外获得认可的几个设计师中的一个是卡罗·布加迪（Carlo Bugatti, 1855—1940年），他精心制作和装饰的华丽家具拥有借鉴了许多来源的原始品质，从日本装饰传统到伊斯兰装饰、罗马建筑的重曲线元素和非洲雕花家具。
+  claim_scope: basic_fact
+  accessed_date: null
+- evidence_id: evd-carlo-bugatti-002
+  field: 创作过程/特征
+  source_id: ch12-art-nouveau
+  source_span: L619
+  original_quote: 羊皮画、雕绘木材、磨光金属以及将布加迪的家具区别于其他家具的更为严格地遵循历史风格的悬挂流苏。
+  claim_scope: basic_fact
+  accessed_date: null
+- evidence_id: evd-carlo-bugatti-003
+  field: 创作过程/蜗牛屋
+  source_id: ch12-art-nouveau
+  source_span: L621
+  original_quote: 在都灵博览会上，布加迪因为他的被称作蜗牛屋（Snail Room）的室内设计赢得了一块金牌。
+  claim_scope: basic_fact
+  accessed_date: null
+- evidence_id: evd-carlo-bugatti-004
+  field: 创作过程/蜗牛屋
+  source_id: ch12-art-nouveau
+  source_span: L621
+  original_quote: 它结合了弧形椅子、循环形状和散发着苏丹后宫特色的悬挂流苏（图12.30）。
+  claim_scope: basic_fact
+  accessed_date: null

@@ -1,0 +1,46 @@
+# 证据表 · artisans-du-quebec
+# 生成：scripts/build_evidence.py（evidence_id / source_id / source_span / original_quote 不要手改）
+# 手填：field =「<字段组>/<项目>」，claim_scope = 五级之一
+# 空 field 或空 claim_scope 视为未登记，check_evidence.py 报 E。
+schema_version: 1
+kind: evidence-table
+ku_id: publications/artisans-du-quebec.md
+ku_type: publication
+doc_id: ch31-commonwealth
+independence_group: book_ch31-commonwealth
+evidence:
+- evidence_id: evd-artisans-du-quebec-001
+  field: 创作过程/调研
+  source_id: ch31-commonwealth
+  source_span: L67
+  original_quote: 第二年，高夫雷出版了另一本书——《魁北克工匠》（Artisans du Quebec），书中展示了一项关于魁北克手工艺的调研，涉及从农村妇女创作的钩针挂毯到独木舟的设计。
+  claim_scope: basic_fact
+  accessed_date: null
+- evidence_id: evd-artisans-du-quebec-002
+  field: 创作过程/企业
+  source_id: ch31-commonwealth
+  source_span: L67
+  original_quote: 他倡导以小型工艺企业为魁北克省的发展基础，这一理念将所有这些项目联合在了一起。
+  claim_scope: basic_fact
+  accessed_date: null
+- evidence_id: evd-artisans-du-quebec-003
+  field: 创作过程/区域
+  source_id: ch31-commonwealth
+  source_span: L67
+  original_quote: 他预想将区域专业化作为加拿大国民经济的一个可行性战略，并简要介绍了魁北克工艺的新兴产业，如旅游业。
+  claim_scope: basic_fact
+  accessed_date: null
+- evidence_id: evd-artisans-du-quebec-004
+  field: 创作过程/陶瓷
+  source_id: ch31-commonwealth
+  source_span: L67
+  original_quote: 高夫雷倡导创立陶瓷产业，并质疑为什么魁北克手工艺人没有他们自己的陶器，去与来自意大利、墨西哥或是日本的进口陶器做竞争。
+  claim_scope: basic_fact
+  accessed_date: null
+- evidence_id: evd-artisans-du-quebec-005
+  field: 创作过程/实现
+  source_id: ch31-commonwealth
+  source_span: L67
+  original_quote: 1943年，在他负责的由省贸易部（Ministry of Trade and Commerce）组织的省工商行政管理局（Office Provincial de l'Artisanat et de la Petite Industries）中，他看见他的一部分愿景得到了实现。
+  claim_scope: basic_fact
+  accessed_date: null

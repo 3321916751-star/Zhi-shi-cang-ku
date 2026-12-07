@@ -1,0 +1,60 @@
+# 证据表 · hong-kong-industry
+# 生成：scripts/build_evidence.py（evidence_id / source_id / source_span / original_quote 不要手改）
+# 手填：field =「<字段组>/<项目>」，claim_scope = 五级之一
+# 空 field 或空 claim_scope 视为未登记，check_evidence.py 报 E。
+schema_version: 1
+kind: evidence-table
+ku_id: places/hong-kong-industry.md
+ku_type: place
+doc_id: ch15-other-industrialization
+independence_group: book_ch15-other-industrialization
+evidence:
+- evidence_id: evd-hong-kong-industry-001
+  field: 题名/中文名
+  source_id: ch15-other-industrialization
+  source_span: L432
+  original_quote: 在1842年第一次鸦片战争之后，香港依照《南京条约》成为英国殖民地。
+  claim_scope: basic_fact
+  accessed_date: null
+- evidence_id: evd-hong-kong-industry-002
+  field: 创作过程/陶瓷
+  source_id: ch15-other-industrialization
+  source_span: L432
+  original_quote: 在香港移交英国时，珠江三角洲是外销陶瓷设计中心。
+  claim_scope: basic_fact
+  accessed_date: null
+- evidence_id: evd-hong-kong-industry-003
+  field: 创作过程/工厂
+  source_id: ch15-other-industrialization
+  source_span: L432
+  original_quote: 1846年，香港三分之一的中国产业注册为工厂，它们主要是船具厂、造船厂以及制绳厂。
+  claim_scope: basic_fact
+  accessed_date: null
+- evidence_id: evd-hong-kong-industry-004
+  field: 创作过程/消费品
+  source_id: ch15-other-industrialization
+  source_span: L434
+  original_quote: 许多香港的工程都生产消费品，包括火柴、肥皂、家具和纺织品。
+  claim_scope: basic_fact
+  accessed_date: null
+- evidence_id: evd-hong-kong-industry-005
+  field: 创作过程/展览
+  source_id: ch15-other-industrialization
+  source_span: L434
+  original_quote: 1906年，英国殖民总督马修·弥敦（Matthew Nathan）爵士组织了香港第一届工业艺术展，以展示殖民地生产的各种产品，这成为中华厂商联合会在1934年成立后组织的工业产品年展的前身。
+  claim_scope: basic_fact
+  accessed_date: null
+- evidence_id: evd-hong-kong-industry-006
+  field: 创作过程/关伟农
+  source_id: ch15-other-industrialization
+  source_span: L436
+  original_quote: 被称为“月份牌之王”的关伟农（1880-卒年不详）或许是这一领域最重要的香港画家了。
+  claim_scope: basic_fact
+  accessed_date: null
+- evidence_id: evd-hong-kong-industry-007
+  field: 创作过程/关伟农
+  source_id: ch15-other-industrialization
+  source_span: L436
+  original_quote: 他以版画为业，制作出香港第一幅五色石版画，在1911年又成为香港英文报纸《南华早报》的美术指导，直至1915年卸任。
+  claim_scope: source_claim
+  accessed_date: null

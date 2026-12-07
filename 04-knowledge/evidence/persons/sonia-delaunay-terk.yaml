@@ -1,0 +1,32 @@
+# 证据表 · sonia-delaunay-terk
+# 生成：scripts/build_evidence.py（evidence_id / source_id / source_span / original_quote 不要手改）
+# 手填：field =「<字段组>/<项目>」，claim_scope = 五级之一
+# 空 field 或空 claim_scope 视为未登记，check_evidence.py 报 E。
+schema_version: 1
+kind: evidence-table
+ku_id: persons/sonia-delaunay-terk.md
+ku_type: person
+doc_id: ch18-avant-garde
+independence_group: book_ch18-avant-garde
+evidence:
+- evidence_id: evd-sonia-delaunay-terk-001
+  field: 基本信息/身份
+  source_id: ch18-avant-garde
+  source_span: L101
+  original_quote: 这种画的好处在于它们可以表达和谐的用色，而且它们大大地影响 了更具装饰性意义的用色技巧，这个实用意义的颜色是德劳内的妻子索尼娅·德拉奈-特克（Sonia Delaunay-Terk, 1885—1979年）带到装饰艺术和设计领域来的。
+  claim_scope: basic_fact
+  accessed_date: null
+- evidence_id: evd-sonia-delaunay-terk-002
+  field: 创作过程/领域
+  source_id: ch18-avant-garde
+  source_span: L101
+  original_quote: 她是第一个将俄甫耳斯主义的一些颜色理论运用到衣服和纺织品设计的。
+  claim_scope: basic_fact
+  accessed_date: null
+- evidence_id: evd-sonia-delaunay-terk-003
+  field: 创作过程/书籍
+  source_id: ch18-avant-garde
+  source_span: L101
+  original_quote: 她还为诗集设计抽象的装订，这些诗集来自兰波、阿波利奈尔、桑德拉尔以及与桑德拉尔合作编写的不同寻常的先锋派书籍，《跨西伯利亚和法国小珍妮的散文》（La prose du Transsibérien et de la petite Jehanne de France）（图18.06），诗集于
+  claim_scope: basic_fact
+  accessed_date: null

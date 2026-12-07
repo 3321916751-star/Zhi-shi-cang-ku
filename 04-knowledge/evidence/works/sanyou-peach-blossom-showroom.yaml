@@ -1,0 +1,25 @@
+# 证据表 · sanyou-peach-blossom-showroom
+# 生成：scripts/build_evidence.py（evidence_id / source_id / source_span / original_quote 不要手改）
+# 手填：field =「<字段组>/<项目>」，claim_scope = 五级之一
+# 空 field 或空 claim_scope 视为未登记，check_evidence.py 报 E。
+schema_version: 1
+kind: evidence-table
+ku_id: works/sanyou-peach-blossom-showroom.md
+ku_type: work
+doc_id: ch35-asia-china-siam
+independence_group: book_ch35-asia-china-siam
+evidence:
+- evidence_id: evd-sanyou-peach-blossom-showroom-001
+  field: 创作过程/命名
+  source_id: ch35-asia-china-siam
+  source_span: L111
+  original_quote: 小商场也有洋货，其中三友实业社（Sanyou company）的陈列室被称作“桃花源”（Peach Blossom Stream），这一名称来源于古代一则有关于世外桃源的故事，其中的家居陈设模仿城市家庭，它包含多个房间，其中的家具陈列摆脱了传统的中国规范。
+  claim_scope: basic_fact
+  accessed_date: null
+- evidence_id: evd-sanyou-peach-blossom-showroom-002
+  field: 创作过程/家具
+  source_id: ch35-asia-china-siam
+  source_span: L111
+  original_quote: 其中的家居陈设模仿城市家庭，它包含多个房间，其中的家具陈列摆脱了传统的中国规范。
+  claim_scope: basic_fact
+  accessed_date: null

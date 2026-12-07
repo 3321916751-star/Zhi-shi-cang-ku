@@ -1,0 +1,32 @@
+# 证据表 · mexican-advertising-media
+# 生成：scripts/build_evidence.py（evidence_id / source_id / source_span / original_quote 不要手改）
+# 手填：field =「<字段组>/<项目>」，claim_scope = 五级之一
+# 空 field 或空 claim_scope 视为未登记，check_evidence.py 报 E。
+schema_version: 1
+kind: evidence-table
+ku_id: terms/mexican-advertising-media.md
+ku_type: term
+doc_id: ch29-latin-america-caribbean
+independence_group: book_ch29-latin-america-caribbean
+evidence:
+- evidence_id: evd-mexican-advertising-media-001
+  field: 基本信息/受众
+  source_id: ch29-latin-america-caribbean
+  source_span: L294
+  original_quote: 在迪亚斯执政期间，广告的受众绝大多数是城里的中产阶级，相比于人口众多的农村居民，规模相对较小。
+  claim_scope: basic_fact
+  accessed_date: null
+- evidence_id: evd-mexican-advertising-media-002
+  field: 创作过程/媒介
+  source_id: ch29-latin-america-caribbean
+  source_span: L294
+  original_quote: 然而，不同于巴黎和其他大都市，宣传新产品的海报通常会展示在售货亭和广告牌上，墨西哥的广告主要出现在周刊杂志和日报上。
+  claim_scope: basic_fact
+  accessed_date: null
+- evidence_id: evd-mexican-advertising-media-003
+  field: 创作过程/进口
+  source_id: ch29-latin-america-caribbean
+  source_span: L294
+  original_quote: 在波费里奥时代，大多数的商品依赖于进口，因而许多广告也是在国外设计制作，主要是法国和美国，然后会将之变成西班牙语版本在墨西哥出版。
+  claim_scope: basic_fact
+  accessed_date: null

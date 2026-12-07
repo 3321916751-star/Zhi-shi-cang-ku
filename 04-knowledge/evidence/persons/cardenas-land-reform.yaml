@@ -1,0 +1,32 @@
+# 证据表 · cardenas-land-reform
+# 生成：scripts/build_evidence.py（evidence_id / source_id / source_span / original_quote 不要手改）
+# 手填：field =「<字段组>/<项目>」，claim_scope = 五级之一
+# 空 field 或空 claim_scope 视为未登记，check_evidence.py 报 E。
+schema_version: 1
+kind: evidence-table
+ku_id: persons/cardenas-land-reform.md
+ku_type: person
+doc_id: ch29-latin-america-caribbean
+independence_group: book_ch29-latin-america-caribbean
+evidence:
+- evidence_id: evd-cardenas-land-reform-001
+  field: 基本信息/时期
+  source_id: ch29-latin-america-caribbean
+  source_span: L194
+  original_quote: 土地改革一直等到拉扎罗·卡德纳斯（Lázaro Cárdenas）于1934年至1940年执政时才得以实现。
+  claim_scope: basic_fact
+  accessed_date: null
+- evidence_id: evd-cardenas-land-reform-002
+  field: 创作过程/划拨
+  source_id: ch29-latin-america-caribbean
+  source_span: L194
+  original_quote: 他将4400万英亩的庄园土地划拨出来分给农民们，并主要通过一些被称为“村社”（ejidos）的集体组织实现。
+  claim_scope: basic_fact
+  accessed_date: null
+- evidence_id: evd-cardenas-land-reform-003
+  field: 创作过程/村社
+  source_id: ch29-latin-america-caribbean
+  source_span: L194
+  original_quote: 在“村社”中，被划给各个村庄村民的土地是集体所有的，而且也是最经常一起耕种的。
+  claim_scope: basic_fact
+  accessed_date: null

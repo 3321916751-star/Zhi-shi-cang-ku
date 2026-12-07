@@ -1,0 +1,39 @@
+# 证据表 · arabic-typefaces
+# 生成：scripts/build_evidence.py（evidence_id / source_id / source_span / original_quote 不要手改）
+# 手填：field =「<字段组>/<项目>」，claim_scope = 五级之一
+# 空 field 或空 claim_scope 视为未登记，check_evidence.py 报 E。
+schema_version: 1
+kind: evidence-table
+ku_id: terms/arabic-typefaces.md
+ku_type: term
+doc_id: ch32-middle-east
+independence_group: book_ch32-middle-east
+evidence:
+- evidence_id: evd-arabic-typefaces-001
+  field: 创作过程/铅字
+  source_id: ch32-middle-east
+  source_span: L230
+  original_quote: 大部分阿拉伯打字机字体（铅字样）是在手写体“誊抄体”（Naqsh）的基础上发展而来，这种手写体被用 作打印字体设计的标准。
+  claim_scope: basic_fact
+  accessed_date: null
+- evidence_id: evd-arabic-typefaces-002
+  field: 创作过程/印刷体
+  source_id: ch32-middle-east
+  source_span: L230
+  original_quote: 1911年，首个阿拉伯语印刷体出现并应用于整行式排字机，但数量巨大的字符延长了生产时间。
+  claim_scope: basic_fact
+  accessed_date: null
+- evidence_id: evd-arabic-typefaces-003
+  field: 创作过程/键数
+  source_id: ch32-middle-east
+  source_span: L230
+  original_quote: 书法史家希拉·布莱尔（Sheila Blair）指出，最初的阿拉伯印刷铸条设备有180个键，后来减少至90个，但这损失了字体的美感。
+  claim_scope: basic_fact
+  accessed_date: null
+- evidence_id: evd-arabic-typefaces-004
+  field: 创作过程/设计
+  source_id: ch32-middle-east
+  source_span: L230
+  original_quote: 这些字型是由著名书法家纳比·迦罗迪（Nabih Jaroudi，生卒不详）设计的。
+  claim_scope: basic_fact
+  accessed_date: null

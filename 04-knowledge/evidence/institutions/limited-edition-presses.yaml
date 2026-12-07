@@ -1,0 +1,25 @@
+# 证据表 · limited-edition-presses
+# 生成：scripts/build_evidence.py（evidence_id / source_id / source_span / original_quote 不要手改）
+# 手填：field =「<字段组>/<项目>」，claim_scope = 五级之一
+# 空 field 或空 claim_scope 视为未登记，check_evidence.py 报 E。
+schema_version: 1
+kind: evidence-table
+ku_id: institutions/limited-edition-presses.md
+ku_type: institution
+doc_id: ch28-united-states
+independence_group: book_ch28-united-states
+evidence:
+- evidence_id: evd-limited-edition-presses-001
+  field: 创作过程/限量
+  source_id: ch28-united-states
+  source_span: L949
+  original_quote: 商业出版商努力占据大众市场，而其他一些类型的出版商对其形成了补充，如出版商乔治·梅西（George Macy）的限量版俱乐部和古籍俱乐部制作文学经典的精装本，供给选订的用户。
+  claim_scope: basic_fact
+  accessed_date: null
+- evidence_id: evd-limited-edition-presses-002
+  field: 创作过程/精印
+  source_id: ch28-united-states
+  source_span: L949
+  original_quote: 还有一些小出版商，他们专注于质量精良的凸版印刷，如旧金山的约瑟夫·布卢门撒尔（Joseph Blumenthal）的螺旋出版社（Spiral Press）、格拉布霍恩出版社（Grabhorn Press）和洛杉矶的沃德里奇（Ward Ritchie）出版社。
+  claim_scope: basic_fact
+  accessed_date: null

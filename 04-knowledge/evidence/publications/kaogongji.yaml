@@ -1,0 +1,53 @@
+# 证据表 · kaogongji
+# 生成：scripts/build_evidence.py（evidence_id / source_id / source_span / original_quote 不要手改）
+# 手填：field =「<字段组>/<项目>」，claim_scope = 五级之一
+# 空 field 或空 claim_scope 视为未登记，check_evidence.py 报 E。
+schema_version: 1
+kind: evidence-table
+ku_id: publications/kaogongji.md
+ku_type: publication
+doc_id: ch02-early-civilizations
+independence_group: book_ch02-early-civilizations
+evidence:
+- evidence_id: evd-kaogongji-001
+  field: 基本信息/地位
+  source_id: ch02-early-civilizations
+  source_span: L248
+  original_quote: 周代的《考工记》（工匠检测记录）是中国手工业史上最早的书籍。
+  claim_scope: source_claim
+  accessed_date: null
+- evidence_id: evd-kaogongji-002
+  field: 内容/社会分工
+  source_id: ch02-early-civilizations
+  source_span: L248
+  original_quote: 手工艺是社会劳动分类的一种。其他社会劳动类型还包括官员、文人、农民和商人。
+  claim_scope: source_claim
+  accessed_date: null
+- evidence_id: evd-kaogongji-003
+  field: 基本信息/文献性质
+  source_id: ch02-early-civilizations
+  source_span: L248
+  original_quote: 《考工记》是检验和评估工匠的指南。
+  claim_scope: source_claim
+  accessed_date: null
+- evidence_id: evd-kaogongji-004
+  field: 基本信息/内容规模
+  source_id: ch02-early-civilizations
+  source_span: L248
+  original_quote: 它描述了6大类的30种工作，包括木匠、金属工、 皮革工、瓷器工、画师和雕刻师。
+  claim_scope: basic_fact
+  accessed_date: null
+- evidence_id: evd-kaogongji-005
+  field: 内容/生产组织
+  source_id: ch02-early-civilizations
+  source_span: L248
+  original_quote: 虽然劳动分工的明确划分是基于专业化，但地方政府提供了原材料和工坊空间，对生产管理进行了统一调度。
+  claim_scope: basic_fact
+  accessed_date: null
+- evidence_id: evd-kaogongji-006
+  field: 内容/协作案例
+  source_id: ch02-early-civilizations
+  source_span: L248
+  original_quote: 对于战车之类的项目需要多种不同的工匠，如木匠、金属工和漆匠的共同努力。
+  claim_scope: basic_fact
+  accessed_date: null

@@ -1,0 +1,39 @@
+# 证据表 · bruno-taut-japan-advisor
+# 生成：scripts/build_evidence.py（evidence_id / source_id / source_span / original_quote 不要手改）
+# 手填：field =「<字段组>/<项目>」，claim_scope = 五级之一
+# 空 field 或空 claim_scope 视为未登记，check_evidence.py 报 E。
+schema_version: 1
+kind: evidence-table
+ku_id: persons/bruno-taut-japan-advisor.md
+ku_type: person
+doc_id: ch36-asia-japan
+independence_group: book_ch36-asia-japan
+evidence:
+- evidence_id: evd-bruno-taut-japan-advisor-001
+  field: 创作过程/顾问
+  source_id: ch36-asia-japan
+  source_span: L57
+  original_quote: 1933年，工业艺术研究所聘请闻名遐迩的德国建筑师布鲁诺·陶特担任了数月的设计顾问。
+  claim_scope: basic_fact
+  accessed_date: null
+- evidence_id: evd-bruno-taut-japan-advisor-002
+  field: 创作过程/赴日
+  source_id: ch36-asia-japan
+  source_span: L57
+  original_quote: 在苏联短暂停留几日后，为躲避纳粹的迫害，布鲁诺·陶特便来到日本，直到1936年成为伊斯坦布尔的建筑教授。
+  claim_scope: basic_fact
+  accessed_date: null
+- evidence_id: evd-bruno-taut-japan-advisor-003
+  field: 创作过程/空想主义
+  source_id: ch36-asia-japan
+  source_span: L57
+  original_quote: 正如1919年他在《高山建筑》中所描述的一样，陶特主张在高山中建立紧密结合的农村社区。
+  claim_scope: basic_fact
+  accessed_date: null
+- evidence_id: evd-bruno-taut-japan-advisor-004
+  field: 创作过程/桂离宫
+  source_id: ch36-asia-japan
+  source_span: L57
+  original_quote: 1937年，他在日本建筑学上发表《日本的居所与人》，更加表达了其对城市的厌恶之感，称赞17世纪的桂离宫是日本设计敏锐视觉的象征。
+  claim_scope: basic_fact
+  accessed_date: null

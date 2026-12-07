@@ -1,0 +1,32 @@
+# 证据表 · proletarian-art-movement
+# 生成：scripts/build_evidence.py（evidence_id / source_id / source_span / original_quote 不要手改）
+# 手填：field =「<字段组>/<项目>」，claim_scope = 五级之一
+# 空 field 或空 claim_scope 视为未登记，check_evidence.py 报 E。
+schema_version: 1
+kind: evidence-table
+ku_id: events/proletarian-art-movement.md
+ku_type: event
+doc_id: ch36-asia-japan
+independence_group: book_ch36-asia-japan
+evidence:
+- evidence_id: evd-proletarian-art-movement-001
+  field: 创作过程/运动
+  source_id: ch36-asia-japan
+  source_span: L374
+  original_quote: 大正时代，马沃欣欣向荣，与此同时一场相 对自由的无产主义艺术运动也开始了。
+  claim_scope: basic_fact
+  accessed_date: null
+- evidence_id: evd-proletarian-art-movement-002
+  field: 创作过程/政党
+  source_id: ch36-asia-japan
+  source_span: L374
+  original_quote: 日本社会民主党建立于1901年，在早年间饱受各种挫折，但在1917年苏联革命中，日本社会民主党重新恢复生机。
+  claim_scope: basic_fact
+  accessed_date: null
+- evidence_id: evd-proletarian-art-movement-003
+  field: 创作过程/地下
+  source_id: ch36-asia-japan
+  source_span: L374
+  original_quote: 于是，这个党转而成为一个地下的组织，它的成员也转为地下秘密活动。
+  claim_scope: basic_fact
+  accessed_date: null

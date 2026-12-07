@@ -1,0 +1,32 @@
+# 证据表 · paris-1925-yugoslav-pavilion
+# 生成：scripts/build_evidence.py（evidence_id / source_id / source_span / original_quote 不要手改）
+# 手填：field =「<字段组>/<项目>」，claim_scope = 五级之一
+# 空 field 或空 claim_scope 视为未登记，check_evidence.py 报 E。
+schema_version: 1
+kind: evidence-table
+ku_id: works/paris-1925-yugoslav-pavilion.md
+ku_type: work
+doc_id: ch25-central-eastern-europe
+independence_group: book_ch25-central-eastern-europe
+evidence:
+- evidence_id: evd-paris-1925-yugoslav-pavilion-001
+  field: 基本信息/性质
+  source_id: ch25-central-eastern-europe
+  source_span: L709
+  original_quote: 展览组的主任是萨格勒布艺术家托米斯拉夫·克里茨曼（Tomislav Krizman），他与维也纳分离派密切相关。
+  claim_scope: basic_fact
+  accessed_date: null
+- evidence_id: evd-paris-1925-yugoslav-pavilion-002
+  field: 创作过程/展馆
+  source_id: ch25-central-eastern-europe
+  source_span: L709
+  original_quote: 由萨列布勒工艺学院教授斯勒克·萨布杰克（Srečko Sabljak, 1892—1938）设计的家具，运用了精致的分离主义模式，而不是更多的乡村民俗或农民设计。
+  claim_scope: basic_fact
+  accessed_date: null
+- evidence_id: evd-paris-1925-yugoslav-pavilion-003
+  field: 创作过程/参展
+  source_id: ch25-central-eastern-europe
+  source_span: L709
+  original_quote: 大多数参展商都是克罗地亚人，这主要是由于在萨格勒布工艺学院长期以来的应用艺术传统。
+  claim_scope: basic_fact
+  accessed_date: null

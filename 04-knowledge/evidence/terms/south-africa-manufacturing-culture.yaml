@@ -1,0 +1,39 @@
+# 证据表 · south-africa-manufacturing-culture
+# 生成：scripts/build_evidence.py（evidence_id / source_id / source_span / original_quote 不要手改）
+# 手填：field =「<字段组>/<项目>」，claim_scope = 五级之一
+# 空 field 或空 claim_scope 视为未登记，check_evidence.py 报 E。
+schema_version: 1
+kind: evidence-table
+ku_id: terms/south-africa-manufacturing-culture.md
+ku_type: term
+doc_id: ch33-africa
+independence_group: book_ch33-africa
+evidence:
+- evidence_id: evd-south-africa-manufacturing-culture-001
+  field: 创作过程/文化
+  source_id: ch33-africa
+  source_span: L244
+  original_quote: 1900年到第二次世界大战期间，南非（South Africa）和南罗得西亚（Southern Rhodesia）都曾创造过成熟的制造业文化。
+  claim_scope: basic_fact
+  accessed_date: null
+- evidence_id: evd-south-africa-manufacturing-culture-002
+  field: 创作过程/自治
+  source_id: ch33-africa
+  source_span: L244
+  original_quote: 南非在1910年争取到国家独立，与此同时，南罗德西亚在1923年也成为英国的自治殖民地。
+  claim_scope: basic_fact
+  accessed_date: null
+- evidence_id: evd-south-africa-manufacturing-culture-003
+  field: 创作过程/因素
+  source_id: ch33-africa
+  source_span: L244
+  original_quote: 二者选择的自主发展以及拥有大量熟练技能的欧洲移民，是其得到发展的主要因素。
+  claim_scope: basic_fact
+  accessed_date: null
+- evidence_id: evd-south-africa-manufacturing-culture-004
+  field: 创作过程/隔离
+  source_id: ch33-africa
+  source_span: L244
+  original_quote: 南部非洲被严格隔离，黑人受到创业活动的严重限制。
+  claim_scope: basic_fact
+  accessed_date: null

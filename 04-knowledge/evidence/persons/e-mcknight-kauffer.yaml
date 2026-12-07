@@ -1,0 +1,39 @@
+# 证据表 · e-mcknight-kauffer
+# 生成：scripts/build_evidence.py（evidence_id / source_id / source_span / original_quote 不要手改）
+# 手填：field =「<字段组>/<项目>」，claim_scope = 五级之一
+# 空 field 或空 claim_scope 视为未登记，check_evidence.py 报 E。
+schema_version: 1
+kind: evidence-table
+ku_id: persons/e-mcknight-kauffer.md
+ku_type: person
+doc_id: ch17-modern-design
+independence_group: book_ch17-modern-design
+evidence:
+- evidence_id: evd-e-mcknight-kauffer-001
+  field: 题名/中文名
+  source_id: ch17-modern-design
+  source_span: L440
+  original_quote: 在1915年，皮克发现年轻的美国艺术家E.麦克奈特·考夫（E.McKnight Kauffer,1890—1954年）刚从巴黎抵达伦敦。
+  claim_scope: basic_fact
+  accessed_date: null
+- evidence_id: evd-e-mcknight-kauffer-002
+  field: 创作过程/风格
+  source_id: ch17-modern-design
+  source_span: L440
+  original_quote: 考夫为地 铁制作了四幅海报，使公司的广告更具程式化外观。
+  claim_scope: basic_fact
+  accessed_date: null
+- evidence_id: evd-e-mcknight-kauffer-003
+  field: 创作过程/沃特福德
+  source_id: ch17-modern-design
+  source_span: L440
+  original_quote: 在所有说明公司的火车或公交的目的地的海报插画中，考夫为沃特福德（Watford）设计的海报建议了日本印刷方式，采用对一列高度轮廓化、抽象化的树和穿过河流的拱桥的非对称性的描述。
+  claim_scope: basic_fact
+  accessed_date: null
+- evidence_id: evd-e-mcknight-kauffer-004
+  field: 创作过程/赞助
+  source_id: ch17-modern-design
+  source_span: L440
+  original_quote: 当考夫定居在英国，并且设计了地铁大部分风格独特的海报的那些年，皮克成为他的主要赞助者。
+  claim_scope: basic_fact
+  accessed_date: null

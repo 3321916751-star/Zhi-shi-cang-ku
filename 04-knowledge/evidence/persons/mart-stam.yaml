@@ -1,0 +1,39 @@
+# 证据表 · mart-stam
+# 生成：scripts/build_evidence.py（evidence_id / source_id / source_span / original_quote 不要手改）
+# 手填：field =「<字段组>/<项目>」，claim_scope = 五级之一
+# 空 field 或空 claim_scope 视为未登记，check_evidence.py 报 E。
+schema_version: 1
+kind: evidence-table
+ku_id: persons/mart-stam.md
+ku_type: person
+doc_id: ch24-western-southern-europe
+independence_group: book_ch24-western-southern-europe
+evidence:
+- evidence_id: evd-mart-stam-001
+  field: 基本信息/身份
+  source_id: ch24-western-southern-europe
+  source_span: L134
+  original_quote: 同时他也是荷兰形式主义派和功能主义派在20世纪20年代辩论的一个主要人物，他大力推动了功能主义派的观点，强调实用性和可行性而非美感。
+  claim_scope: basic_fact
+  accessed_date: null
+- evidence_id: evd-mart-stam-002
+  field: 创作过程/活动
+  source_id: ch24-western-southern-europe
+  source_span: L134
+  original_quote: 受到左翼思想的影响，斯坦也是瑞士功能主义派建筑杂志ABC的联合创始人之一。
+  claim_scope: basic_fact
+  accessed_date: null
+- evidence_id: evd-mart-stam-003
+  field: 创作过程/家具
+  source_id: ch24-western-southern-europe
+  source_span: L136
+  original_quote: 斯坦也是创造金属悬臂椅的第一人。
+  claim_scope: basic_fact
+  accessed_date: null
+- evidence_id: evd-mart-stam-004
+  field: 创作过程/家具
+  source_id: ch24-western-southern-europe
+  source_span: L136
+  original_quote: 1926年，与范德罗合作进行威森霍夫展览计划时，他设计了一个带燃气管和肘关节的椅子，之后用铬合金钢管制做出升级版，并成为其他人制造类似椅子的原型（见第21章）。
+  claim_scope: basic_fact
+  accessed_date: null

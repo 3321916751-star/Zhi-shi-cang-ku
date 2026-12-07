@@ -1,0 +1,32 @@
+# 证据表 · cuban-film-poster-production
+# 生成：scripts/build_evidence.py（evidence_id / source_id / source_span / original_quote 不要手改）
+# 手填：field =「<字段组>/<项目>」，claim_scope = 五级之一
+# 空 field 或空 claim_scope 视为未登记，check_evidence.py 报 E。
+schema_version: 1
+kind: evidence-table
+ku_id: terms/cuban-film-poster-production.md
+ku_type: term
+doc_id: ch29-latin-america-caribbean
+independence_group: book_ch29-latin-america-caribbean
+evidence:
+- evidence_id: evd-cuban-film-poster-production-001
+  field: 创作过程/进口
+  source_id: ch29-latin-america-caribbean
+  source_span: L150
+  original_quote: 第一张电影海报是在国外设计的，随着电影的进口抵达古巴。
+  claim_scope: basic_fact
+  accessed_date: null
+- evidence_id: evd-cuban-film-poster-production-002
+  field: 创作过程/印制
+  source_id: ch29-latin-america-caribbean
+  source_span: L150
+  original_quote: 1940年之前，只有个别海报在古巴设计，随后在纽约平版胶印或由哈瓦那平版印刷公司印制。
+  claim_scope: basic_fact
+  accessed_date: null
+- evidence_id: evd-cuban-film-poster-production-003
+  field: 创作过程/脱节
+  source_id: ch29-latin-america-caribbean
+  source_span: L150
+  original_quote: 尽管一些古巴公司，如科洛姆斯工作室（Studio Chromos）、瑞戈拉（Reguera）、巴里奥斯（Barrios）、里瓦达拉-阿隆索（Rivadulla-Alonso）、瓦加斯（Vargas）被委托绘制表现大型电影场景的画作，然而，与墨西哥不同，古巴电影海报设计师与电影产业并没有紧密关联。
+  claim_scope: basic_fact
+  accessed_date: null

@@ -1,0 +1,5077 @@
+doc_id: ch08-industrial-revolution
+generated_by: scripts/scan_candidates.py
+rule: 词形信号只用于召回；type_hint 不构成类型判断，见 decisions.yaml
+counts:
+  candidates: 325
+candidates:
+- name: 《泰晤士报》
+  name_en: ''
+  names_in_text:
+  - 《泰晤士报》
+  type_hint: publication
+  hint_by:
+  - 书名号
+  segments:
+  - c08.s45.p11
+  - c08.s50.p03
+  - c08.s50.p04
+  - c08.s50.p05
+  lines:
+  - 412
+  - 542
+  - 544
+  - 546
+  sample_sentence: 自17世纪40年代起，英国已经发行早期形式的报纸。
+  mentions: 4
+  status: candidate
+  figures: []
+- name: 古体字
+  name_en: ''
+  names_in_text:
+  - 古体字
+  type_hint: term
+  hint_by:
+  - 引号内术语
+  segments:
+  - c08.s02.p02
+  - c08.s02.p03
+  lines:
+  - 143
+  - 145
+  sample_sentence: 卡斯隆的精力主要放在了字体设计上，而巴斯克维尔的兴趣则在于整个印刷的过程；后者因其对纸张、墨水、设计和排版质量的关注而名声斐然。
+  mentions: 3
+  status: candidate
+  figures: []
+- name: 合伙人公司
+  name_en: ''
+  names_in_text:
+  - 合伙人公司
+  type_hint: term
+  hint_by:
+  - 引号内术语
+  segments:
+  - c08.s01.p10
+  - c08.s01.p11
+  - c08.s61.p16
+  lines:
+  - 42
+  - 44
+  - 746
+  sample_sentence: 和特里维西克一样，乔治·史蒂芬孙缺乏机械和工程学的正式训练。
+  mentions: 3
+  status: candidate
+  figures: []
+- name: 《农事诗集》
+  name_en: ''
+  names_in_text:
+  - 《农事诗集》
+  type_hint: publication
+  hint_by:
+  - 书名号
+  segments:
+  - c08.s02.p04
+  - c08.s53.p08
+  lines:
+  - 147
+  - 628
+  sample_sentence: 巴斯克维尔在伯明翰度过了青年时期，他通过生产日式风格的涂漆和装饰物件获得了利润，并借此开设了自己的出版社。
+  mentions: 2
+  status: candidate
+  figures: []
+- name: 《国富论》
+  name_en: ''
+  names_in_text:
+  - 《国富论》
+  type_hint: publication
+  hint_by:
+  - 书名号
+  segments:
+  - c08.s01.p06
+  - c08.s01.p18
+  lines:
+  - 26
+  - 66
+  sample_sentence: 1776年，亚当·斯密（Adam Smith）在其开创性的政治经济学著作《国富论》（The Wealth of Nations）中称赞自由市场是资本主义这一新经
+  mentions: 2
+  status: candidate
+  figures: []
+- name: 《圣经》
+  name_en: ''
+  names_in_text:
+  - 《圣经》
+  type_hint: publication
+  hint_by:
+  - 书名号
+  segments:
+  - c08.s02.p05
+  - c08.s60.p01
+  lines:
+  - 149
+  - 684
+  sample_sentence: 总体而言，巴斯克维尔在1763年为剑桥大学刊印的大约50册对开本《圣经》被认为是其代表作。
+  mentions: 2
+  status: candidate
+  figures: []
+- name: 《埃涅阿斯纪》
+  name_en: ''
+  names_in_text:
+  - 《埃涅阿斯纪》
+  type_hint: publication
+  hint_by:
+  - 书名号
+  segments:
+  - c08.s02.p04
+  - c08.s53.p08
+  lines:
+  - 147
+  - 628
+  sample_sentence: 巴斯克维尔在伯明翰度过了青年时期，他通过生产日式风格的涂漆和装饰物件获得了利润，并借此开设了自己的出版社。
+  mentions: 2
+  status: candidate
+  figures: []
+- name: 《排版指南》
+  name_en: ''
+  names_in_text:
+  - 《排版指南》
+  type_hint: publication
+  hint_by:
+  - 书名号
+  segments:
+  - c08.s53.p05
+  - c08.s58.p02
+  lines:
+  - 603
+  - 652
+  sample_sentence: 皮埃尔·西蒙·富尼尔·勒·热纳（Pierre Simon Fournier le Jeune, 1712—1768 年）生于一个排版设计师家庭，他对于洛可可美学
+  mentions: 2
+  status: candidate
+  figures: []
+- name: 《牧歌》
+  name_en: ''
+  names_in_text:
+  - 《牧歌》
+  type_hint: publication
+  hint_by:
+  - 书名号
+  segments:
+  - c08.s02.p04
+  - c08.s53.p08
+  lines:
+  - 147
+  - 628
+  sample_sentence: 巴斯克维尔在伯明翰度过了青年时期，他通过生产日式风格的涂漆和装饰物件获得了利润，并借此开设了自己的出版社。
+  mentions: 2
+  status: candidate
+  figures: []
+- name: 中国风
+  name_en: ''
+  names_in_text:
+  - 中国风
+  type_hint: term
+  hint_by:
+  - 引号内术语
+  segments:
+  - c08.s01.p24
+  lines:
+  - 78
+  sample_sentence: 除了参考欧洲的历史素材，家具设计师还采 用了别致的中国设计元素，也就是为人们所熟知的“中国风”（Chinoiserie）。
+  mentions: 2
+  status: candidate
+  figures: []
+- name: 佛罗里达州
+  name_en: Florida
+  names_in_text:
+  - 佛罗里达州
+  - Florida
+  type_hint: place
+  hint_by:
+  - 中文名+括号英文名
+  - 地名后缀「州」
+  segments:
+  - c08.s61.p11
+  lines:
+  - 728
+  sample_sentence: 稍晚于特里，武器制造商萨缪尔·柯尔特（Samuel Colt, 1814—1862年）继续对通用零部件生产系统进行改良。
+  mentions: 2
+  status: candidate
+  figures: []
+- name: 俄亥俄州
+  name_en: Ohio
+  names_in_text:
+  - 俄亥俄州
+  - Ohio
+  type_hint: place
+  hint_by:
+  - 中文名+括号英文名
+  - 地名后缀「州」
+  segments:
+  - c08.s61.p13
+  lines:
+  - 732
+  sample_sentence: 1774—1834年）为一种使用标准化通用部件制造的铸铁犁申请了专利，而谷物收割机是一种更为节省劳动力的机器。
+  mentions: 2
+  status: candidate
+  figures: []
+- name: 大西方号
+  name_en: ''
+  names_in_text:
+  - 大西方号
+  type_hint: term
+  hint_by:
+  - 引号内术语
+  segments:
+  - c08.s01.p16
+  - c08.s61.p18
+  lines:
+  - 54
+  - 750
+  sample_sentence: 在大西部铁路线建成之后，布鲁内尔还说服了公司董事会建造了一艘不用补充燃料就能横渡大西洋的蒸汽船。
+  mentions: 2
+  status: candidate
+  figures: []
+- name: 德克萨斯州
+  name_en: Texas
+  names_in_text:
+  - 德克萨斯州
+  - Texas
+  type_hint: place
+  hint_by:
+  - 中文名+括号英文名
+  - 地名后缀「州」
+  segments:
+  - c08.s61.p11
+  lines:
+  - 728
+  sample_sentence: 稍晚于特里，武器制造商萨缪尔·柯尔特（Samuel Colt, 1814—1862年）继续对通用零部件生产系统进行改良。
+  mentions: 2
+  status: candidate
+  figures: []
+- name: 新罕布什尔州
+  name_en: New Hampshire
+  names_in_text:
+  - 新罕布什尔州
+  - New Hampshire
+  type_hint: place
+  hint_by:
+  - 中文名+括号英文名
+  - 地名后缀「州」
+  segments:
+  - c08.s61.p16
+  lines:
+  - 746
+  sample_sentence: 美国首辆全尺寸蒸汽机车进口自英国，包括“史蒂芬孙与合伙人公司”于1831年引进的著名“约翰公牛号”（John Bull）。
+  mentions: 2
+  status: candidate
+  figures: []
+- name: 火箭号
+  name_en: ''
+  names_in_text:
+  - 火箭号
+  type_hint: term
+  hint_by:
+  - 引号内术语
+  segments:
+  - c08.s01.p10
+  - c08.s52.p08
+  lines:
+  - 42
+  - 583
+  sample_sentence: 和特里维西克一样，乔治·史蒂芬孙缺乏机械和工程学的正式训练。
+  mentions: 2
+  status: candidate
+  figures: []
+- name: 生产体系
+  name_en: ''
+  names_in_text:
+  - 生产体系
+  type_hint: term
+  hint_by:
+  - 词尾「体系」
+  segments:
+  - c08.s01.p01
+  - c08.s61.p09
+  lines:
+  - 5
+  - 724
+  sample_sentence: “工业革命”一词的广泛应用源自历史学家阿诺尔德·汤因比（Arnold Toynbee）。
+  mentions: 2
+  status: candidate
+  figures: []
+- name: 罗宾
+  name_en: Dorothy L. Robyn
+  names_in_text:
+  - 罗宾
+  - Dorothy L. Robyn
+  type_hint: person
+  hint_by:
+  - 中文名+括号英文名
+  segments:
+  - c08.s49.p02
+  - c08.s64.p03
+  lines:
+  - 525
+  - 807
+  sample_sentence: 如历史学家詹姆斯·R.贝尼格（James R Beniger）和多罗西·L.罗宾（Dorothy L. Robyn）所指出的那样，时间线方法深刻地影响了威廉·普
+  mentions: 2
+  status: candidate
+  figures: []
+- name: 英国工业
+  name_en: ''
+  names_in_text:
+  - 英国工业
+  type_hint: procedure
+  hint_by:
+  - 词尾「工业」
+  segments:
+  - c08.s01.p03
+  - c08.s02.p03
+  lines:
+  - 20
+  - 145
+  sample_sentence: 作为一名铁匠和五金商，托马斯·纽克曼（Thomas Newcomen, 1663—1729年）发明了一种原始的抽水机，之后经詹姆斯·瓦特（1736—1819年）
+  mentions: 2
+  status: candidate
+  figures: []
+- name: 1821年宣传在伦敦米诺尔剧院（Minor Theatre）举行的天文学演讲传单
+  name_en: ''
+  names_in_text:
+  - 1821年宣传在伦敦米诺尔剧院（Minor Theatre）举行的天文学演讲传单
+  type_hint: work
+  hint_by:
+  - 图版图8.12
+  segments: []
+  lines:
+  - 509
+  sample_sentence: 1821年宣传在伦敦米诺尔剧院（Minor Theatre）举行的天文学演讲传单。
+  mentions: 1
+  status: candidate
+  figures:
+  - 图8.12
+- name: 《1828—1900年美国木刻活字：花体字与大号字体装饰研究札记》
+  name_en: ''
+  names_in_text:
+  - 《1828—1900年美国木刻活字：花体字与大号字体装饰研究札记》
+  type_hint: publication
+  hint_by:
+  - 书名号
+  segments:
+  - c08.s64.p03
+  lines:
+  - 807
+  sample_sentence: '(A History of Graphic Design)，弗兰克·普雷斯布雷(Frank Prebsbrey)的《广告的发展和历史》(The History '
+  mentions: 1
+  status: candidate
+  figures: []
+- name: 《使徒行传》
+  name_en: ''
+  names_in_text:
+  - 《使徒行传》
+  type_hint: publication
+  hint_by:
+  - 书名号
+  segments:
+  - c08.s60.p01
+  lines:
+  - 684
+  sample_sentence: 直到1725年去世时彼得大帝也没能建成瓷器厂，但他确实对绘画和出版很感兴趣，并在这 一领域有相当建树。
+  mentions: 1
+  status: candidate
+  figures: []
+- name: 《俄罗斯设计与艺术：1750—1917年》
+  name_en: ''
+  names_in_text:
+  - 《俄罗斯设计与艺术：1750—1917年》
+  type_hint: publication
+  hint_by:
+  - 书名号
+  segments:
+  - c08.s64.p02
+  lines:
+  - 805
+  sample_sentence: Design & Society from Wedgwood to IBM）。
+  mentions: 1
+  status: candidate
+  figures: []
+- name: 《十九世纪花体字》
+  name_en: ''
+  names_in_text:
+  - 《十九世纪花体字》
+  type_hint: publication
+  hint_by:
+  - 书名号
+  segments:
+  - c08.s64.p03
+  lines:
+  - 807
+  sample_sentence: '(A History of Graphic Design)，弗兰克·普雷斯布雷(Frank Prebsbrey)的《广告的发展和历史》(The History '
+  mentions: 1
+  status: candidate
+  figures: []
+- name: 《十八世纪家具》
+  name_en: ''
+  names_in_text:
+  - 《十八世纪家具》
+  type_hint: publication
+  hint_by:
+  - 书名号
+  segments:
+  - c08.s64.p02
+  lines:
+  - 805
+  sample_sentence: Design & Society from Wedgwood to IBM）。
+  mentions: 1
+  status: candidate
+  figures: []
+- name: 《印刷业五百年》
+  name_en: ''
+  names_in_text:
+  - 《印刷业五百年》
+  type_hint: publication
+  hint_by:
+  - 书名号
+  segments:
+  - c08.s64.p03
+  lines:
+  - 807
+  sample_sentence: '(A History of Graphic Design)，弗兰克·普雷斯布雷(Frank Prebsbrey)的《广告的发展和历史》(The History '
+  mentions: 1
+  status: candidate
+  figures: []
+- name: 《商业与政治图解》
+  name_en: ''
+  names_in_text:
+  - 《商业与政治图解》
+  type_hint: publication
+  hint_by:
+  - 书名号
+  segments:
+  - c08.s49.p02
+  lines:
+  - 525
+  sample_sentence: 如历史学家詹姆斯·R.贝尼格（James R Beniger）和多罗西·L.罗宾（Dorothy L. Robyn）所指出的那样，时间线方法深刻地影响了威廉·普
+  mentions: 1
+  status: candidate
+  figures: []
+- name: 《威弗利》
+  name_en: ''
+  names_in_text:
+  - 《威弗利》
+  type_hint: publication
+  hint_by:
+  - 书名号
+  segments:
+  - c08.s01.p23
+  lines:
+  - 76
+  sample_sentence: 除了新古典主义风格，18世纪其他欧洲家具设计和装饰风格主要是洛可可式和哥特式。
+  mentions: 1
+  status: candidate
+  figures: []
+- name: 《宇宙意象：科学史中的关键图像》
+  name_en: ''
+  names_in_text:
+  - 《宇宙意象：科学史中的关键图像》
+  type_hint: publication
+  hint_by:
+  - 书名号
+  segments:
+  - c08.s64.p03
+  lines:
+  - 807
+  sample_sentence: '(A History of Graphic Design)，弗兰克·普雷斯布雷(Frank Prebsbrey)的《广告的发展和历史》(The History '
+  mentions: 1
+  status: candidate
+  figures: []
+- name: 《家具简史》
+  name_en: ''
+  names_in_text:
+  - 《家具简史》
+  type_hint: publication
+  hint_by:
+  - 书名号
+  segments:
+  - c08.s64.p02
+  lines:
+  - 805
+  sample_sentence: Design & Society from Wedgwood to IBM）。
+  mentions: 1
+  status: candidate
+  figures: []
+- name: 《工业设计史·卷一：1750—1850年，工业革命时期》
+  name_en: ''
+  names_in_text:
+  - 《工业设计史·卷一：1750—1850年，工业革命时期》
+  type_hint: publication
+  hint_by:
+  - 书名号
+  segments:
+  - c08.s64.p01
+  lines:
+  - 803
+  sample_sentence: 对工业革命的详尽描述借鉴了来自于不同作者的多篇文章，其中主要参考了伊莱克塔（Electa）设计史三部曲的第一卷《工业设计史·卷一：1750—1850年，工业革命
+  mentions: 1
+  status: candidate
+  figures: []
+- name: 《工程史》
+  name_en: ''
+  names_in_text:
+  - 《工程史》
+  type_hint: publication
+  hint_by:
+  - 书名号
+  segments:
+  - c08.s64.p01
+  lines:
+  - 803
+  sample_sentence: 对工业革命的详尽描述借鉴了来自于不同作者的多篇文章，其中主要参考了伊莱克塔（Electa）设计史三部曲的第一卷《工业设计史·卷一：1750—1850年，工业革命
+  mentions: 1
+  status: candidate
+  figures: []
+- name: 《工程学纪事》
+  name_en: ''
+  names_in_text:
+  - 《工程学纪事》
+  type_hint: publication
+  hint_by:
+  - 书名号
+  segments:
+  - c08.s64.p01
+  lines:
+  - 803
+  sample_sentence: 对工业革命的详尽描述借鉴了来自于不同作者的多篇文章，其中主要参考了伊莱克塔（Electa）设计史三部曲的第一卷《工业设计史·卷一：1750—1850年，工业革命
+  mentions: 1
+  status: candidate
+  figures: []
+- name: 《工程社会史》
+  name_en: ''
+  names_in_text:
+  - 《工程社会史》
+  type_hint: publication
+  hint_by:
+  - 书名号
+  segments:
+  - c08.s64.p01
+  lines:
+  - 803
+  sample_sentence: 对工业革命的详尽描述借鉴了来自于不同作者的多篇文章，其中主要参考了伊莱克塔（Electa）设计史三部曲的第一卷《工业设计史·卷一：1750—1850年，工业革命
+  mentions: 1
+  status: candidate
+  figures: []
+- name: 《布鲁诺：工程巨人》
+  name_en: ''
+  names_in_text:
+  - 《布鲁诺：工程巨人》
+  type_hint: publication
+  hint_by:
+  - 书名号
+  segments:
+  - c08.s64.p01
+  lines:
+  - 803
+  sample_sentence: 对工业革命的详尽描述借鉴了来自于不同作者的多篇文章，其中主要参考了伊莱克塔（Electa）设计史三部曲的第一卷《工业设计史·卷一：1750—1850年，工业革命
+  mentions: 1
+  status: candidate
+  figures: []
+- name: 《平面设计史》
+  name_en: ''
+  names_in_text:
+  - 《平面设计史》
+  type_hint: publication
+  hint_by:
+  - 书名号
+  segments:
+  - c08.s64.p02
+  lines:
+  - 805
+  sample_sentence: Design & Society from Wedgwood to IBM）。
+  mentions: 1
+  status: candidate
+  figures: []
+- name: 《广告的发展和历史》
+  name_en: ''
+  names_in_text:
+  - 《广告的发展和历史》
+  type_hint: publication
+  hint_by:
+  - 书名号
+  segments:
+  - c08.s64.p03
+  lines:
+  - 807
+  sample_sentence: '(A History of Graphic Design)，弗兰克·普雷斯布雷(Frank Prebsbrey)的《广告的发展和历史》(The History '
+  mentions: 1
+  status: candidate
+  figures: []
+- name: 《指导》
+  name_en: ''
+  names_in_text:
+  - 《指导》
+  type_hint: publication
+  hint_by:
+  - 书名号
+  segments:
+  - c08.s01.p25
+  lines:
+  - 91
+  sample_sentence: 齐本德尔、谢拉顿和赫波怀特等大型家具制造商会发行不少产品目录册来宣传这些风格的家具。
+  mentions: 1
+  status: candidate
+  figures: []
+- name: 《文字印刷简史》
+  name_en: ''
+  names_in_text:
+  - 《文字印刷简史》
+  type_hint: publication
+  hint_by:
+  - 书名号
+  segments:
+  - c08.s64.p02
+  lines:
+  - 805
+  sample_sentence: Design & Society from Wedgwood to IBM）。
+  mentions: 1
+  status: candidate
+  figures: []
+- name: 《新约全书》
+  name_en: ''
+  names_in_text:
+  - 《新约全书》
+  type_hint: publication
+  hint_by:
+  - 书名号
+  segments:
+  - c08.s02.p03
+  lines:
+  - 145
+  sample_sentence: 卡斯隆先于巴斯克维尔为英国工业时代创造了第一种字体。
+  mentions: 1
+  status: candidate
+  figures: []
+- name: 《新耶路撒冷》
+  name_en: ''
+  names_in_text:
+  - 《新耶路撒冷》
+  type_hint: publication
+  hint_by:
+  - 书名号
+  segments:
+  - c08.s01.p04
+  lines:
+  - 22
+  sample_sentence: 1760年左右，数个新发明引发了生产力的一次巨大飞跃。
+  mentions: 1
+  status: candidate
+  figures: []
+- name: 《新闻》
+  name_en: ''
+  names_in_text:
+  - 《新闻》
+  type_hint: publication
+  hint_by:
+  - 书名号
+  segments:
+  - c08.s60.p02
+  lines:
+  - 686
+  sample_sentence: 彼得大帝的这一做法促进了文学作品的广泛传播，而相比宗教书籍，这些作品更关注大众世俗生活。
+  mentions: 1
+  status: candidate
+  figures: []
+- name: 《木匠与家具商指南》
+  name_en: ''
+  names_in_text:
+  - 《木匠与家具商指南》
+  type_hint: publication
+  hint_by:
+  - 书名号
+  segments:
+  - c08.s01.p25
+  lines:
+  - 91
+  sample_sentence: 齐本德尔、谢拉顿和赫波怀特等大型家具制造商会发行不少产品目录册来宣传这些风格的家具。
+  mentions: 1
+  status: candidate
+  figures: []
+- name: 《木匠与家具商绘图册》
+  name_en: ''
+  names_in_text:
+  - 《木匠与家具商绘图册》
+  type_hint: publication
+  hint_by:
+  - 书名号
+  segments:
+  - c08.s01.p25
+  lines:
+  - 91
+  sample_sentence: 齐本德尔、谢拉顿和赫波怀特等大型家具制造商会发行不少产品目录册来宣传这些风格的家具。
+  mentions: 1
+  status: candidate
+  figures: []
+- name: 《欲望之物：从威治伍德到IBM的设计与社会》
+  name_en: ''
+  names_in_text:
+  - 《欲望之物：从威治伍德到IBM的设计与社会》
+  type_hint: publication
+  hint_by:
+  - 书名号
+  segments:
+  - c08.s64.p01
+  lines:
+  - 803
+  sample_sentence: 对工业革命的详尽描述借鉴了来自于不同作者的多篇文章，其中主要参考了伊莱克塔（Electa）设计史三部曲的第一卷《工业设计史·卷一：1750—1850年，工业革命
+  mentions: 1
+  status: candidate
+  figures: []
+- name: 《殖民地手工艺人》
+  name_en: ''
+  names_in_text:
+  - 《殖民地手工艺人》
+  type_hint: publication
+  hint_by:
+  - 书名号
+  segments:
+  - c08.s64.p02
+  lines:
+  - 805
+  sample_sentence: Design & Society from Wedgwood to IBM）。
+  mentions: 1
+  status: candidate
+  figures: []
+- name: 《每日新闻》
+  name_en: ''
+  names_in_text:
+  - 《每日新闻》
+  type_hint: publication
+  hint_by:
+  - 书名号
+  segments:
+  - c08.s45.p11
+  lines:
+  - 412
+  sample_sentence: 自17世纪40年代起，英国已经发行早期形式的报纸。
+  mentions: 1
+  status: candidate
+  figures: []
+- name: 《比德迈厄》
+  name_en: ''
+  names_in_text:
+  - 《比德迈厄》
+  type_hint: publication
+  hint_by:
+  - 书名号
+  segments:
+  - c08.s64.p02
+  lines:
+  - 805
+  sample_sentence: Design & Society from Wedgwood to IBM）。
+  mentions: 1
+  status: candidate
+  figures: []
+- name: 《浪子回头》
+  name_en: ''
+  names_in_text:
+  - 《浪子回头》
+  type_hint: publication
+  hint_by:
+  - 书名号
+  segments:
+  - c08.s45.p18
+  lines:
+  - 435
+  sample_sentence: 英国版画家威廉·荷加斯（William Hogarth, 1697—1764年）是当时商店传单印刷雕刻工中的佼佼者之一，他的代表作是系列组画和讽刺版画《浪子回头
+  mentions: 1
+  status: candidate
+  figures: []
+- name: 《海威科姆制椅史》
+  name_en: ''
+  names_in_text:
+  - 《海威科姆制椅史》
+  type_hint: publication
+  hint_by:
+  - 书名号
+  segments:
+  - c08.s64.p02
+  lines:
+  - 805
+  sample_sentence: Design & Society from Wedgwood to IBM）。
+  mentions: 1
+  status: candidate
+  figures: []
+- name: 《消费者市场的诞生：十八世纪英国的商业化》
+  name_en: ''
+  names_in_text:
+  - 《消费者市场的诞生：十八世纪英国的商业化》
+  type_hint: publication
+  hint_by:
+  - 书名号
+  segments:
+  - c08.s64.p02
+  lines:
+  - 805
+  sample_sentence: Design & Society from Wedgwood to IBM）。
+  mentions: 1
+  status: candidate
+  figures: []
+- name: 《独立宣言》
+  name_en: ''
+  names_in_text:
+  - 《独立宣言》
+  type_hint: publication
+  hint_by:
+  - 书名号
+  segments:
+  - c08.s61.p04
+  lines:
+  - 706
+  sample_sentence: 1776年7月，第二届大陆会议发表了《独立宣言》，北美殖民地宣布从英国独立。
+  mentions: 1
+  status: candidate
+  figures: []
+- name: 《短期印刷品》
+  name_en: ''
+  names_in_text:
+  - 《短期印刷品》
+  type_hint: publication
+  hint_by:
+  - 书名号
+  segments:
+  - c08.s64.p02
+  lines:
+  - 805
+  sample_sentence: Design & Society from Wedgwood to IBM）。
+  mentions: 1
+  status: candidate
+  figures: []
+- name: 《约翰·弗拉克斯曼1755—1826：画家、雕塑家和设计师》
+  name_en: ''
+  names_in_text:
+  - 《约翰·弗拉克斯曼1755—1826：画家、雕塑家和设计师》
+  type_hint: publication
+  hint_by:
+  - 书名号
+  segments:
+  - c08.s64.p01
+  lines:
+  - 803
+  sample_sentence: 对工业革命的详尽描述借鉴了来自于不同作者的多篇文章，其中主要参考了伊莱克塔（Electa）设计史三部曲的第一卷《工业设计史·卷一：1750—1850年，工业革命
+  mentions: 1
+  status: candidate
+  figures: []
+- name: 《绅士与木匠指导》
+  name_en: ''
+  names_in_text:
+  - 《绅士与木匠指导》
+  type_hint: publication
+  hint_by:
+  - 书名号
+  segments:
+  - c08.s01.p25
+  lines:
+  - 91
+  sample_sentence: 齐本德尔、谢拉顿和赫波怀特等大型家具制造商会发行不少产品目录册来宣传这些风格的家具。
+  mentions: 1
+  status: candidate
+  figures: []
+- name: 《统计学摘要》
+  name_en: ''
+  names_in_text:
+  - 《统计学摘要》
+  type_hint: publication
+  hint_by:
+  - 书名号
+  segments:
+  - c08.s49.p03
+  lines:
+  - 534
+  sample_sentence: 作为苏格兰启蒙运动的产物，普莱费尔是一位广博的思想家，他将自己作为绘图员的技能与求知愿望结合起来理解世俗现象。
+  mentions: 1
+  status: candidate
+  figures: []
+- name: 《统计学量化图形简史》
+  name_en: ''
+  names_in_text:
+  - 《统计学量化图形简史》
+  type_hint: publication
+  hint_by:
+  - 书名号
+  segments:
+  - c08.s64.p03
+  lines:
+  - 807
+  sample_sentence: '(A History of Graphic Design)，弗兰克·普雷斯布雷(Frank Prebsbrey)的《广告的发展和历史》(The History '
+  mentions: 1
+  status: candidate
+  figures: []
+- name: 《美国印刷业》
+  name_en: ''
+  names_in_text:
+  - 《美国印刷业》
+  type_hint: publication
+  hint_by:
+  - 书名号
+  segments:
+  - c08.s64.p03
+  lines:
+  - 807
+  sample_sentence: '(A History of Graphic Design)，弗兰克·普雷斯布雷(Frank Prebsbrey)的《广告的发展和历史》(The History '
+  mentions: 1
+  status: candidate
+  figures: []
+- name: 《美国统计学家》
+  name_en: ''
+  names_in_text:
+  - 《美国统计学家》
+  type_hint: publication
+  hint_by:
+  - 书名号
+  segments:
+  - c08.s64.p03
+  lines:
+  - 807
+  sample_sentence: '(A History of Graphic Design)，弗兰克·普雷斯布雷(Frank Prebsbrey)的《广告的发展和历史》(The History '
+  mentions: 1
+  status: candidate
+  figures: []
+- name: 《美国设计伦理：工业设计史》
+  name_en: ''
+  names_in_text:
+  - 《美国设计伦理：工业设计史》
+  type_hint: publication
+  hint_by:
+  - 书名号
+  segments:
+  - c08.s64.p02
+  lines:
+  - 805
+  sample_sentence: Design & Society from Wedgwood to IBM）。
+  mentions: 1
+  status: candidate
+  figures: []
+- name: 《美国设计艺术的起源与发展史》
+  name_en: ''
+  names_in_text:
+  - 《美国设计艺术的起源与发展史》
+  type_hint: publication
+  hint_by:
+  - 书名号
+  segments:
+  - c08.s61.p21
+  lines:
+  - 764
+  sample_sentence: 这些国民自发性组织表明，当时的人们普遍意识到发明和创业是一条通往财富的有效途径。
+  mentions: 1
+  status: candidate
+  figures: []
+- name: 《美英巴黎条约》
+  name_en: ''
+  names_in_text:
+  - 《美英巴黎条约》
+  type_hint: publication
+  hint_by:
+  - 书名号
+  segments:
+  - c08.s61.p04
+  lines:
+  - 706
+  sample_sentence: 1776年7月，第二届大陆会议发表了《独立宣言》，北美殖民地宣布从英国独立。
+  mentions: 1
+  status: candidate
+  figures: []
+- name: 《舞蹈时刻》
+  name_en: ''
+  names_in_text:
+  - 《舞蹈时刻》
+  type_hint: publication
+  hint_by:
+  - 书名号
+  segments:
+  - c08.s01.p36
+  lines:
+  - 124
+  sample_sentence: 据一名学者称，威治伍德的合伙人班特雷对于新古典主义有严重的偏见。
+  mentions: 1
+  status: candidate
+  figures: []
+- name: 《节目单：排版风格的发展》
+  name_en: ''
+  names_in_text:
+  - 《节目单：排版风格的发展》
+  type_hint: publication
+  hint_by:
+  - 书名号
+  segments:
+  - c08.s64.p03
+  lines:
+  - 807
+  sample_sentence: '(A History of Graphic Design)，弗兰克·普雷斯布雷(Frank Prebsbrey)的《广告的发展和历史》(The History '
+  mentions: 1
+  status: candidate
+  figures: []
+- name: 《英国广告史》
+  name_en: ''
+  names_in_text:
+  - 《英国广告史》
+  type_hint: publication
+  hint_by:
+  - 书名号
+  segments:
+  - c08.s64.p03
+  lines:
+  - 807
+  sample_sentence: '(A History of Graphic Design)，弗兰克·普雷斯布雷(Frank Prebsbrey)的《广告的发展和历史》(The History '
+  mentions: 1
+  status: candidate
+  figures: []
+- name: 《西方科技史》
+  name_en: ''
+  names_in_text:
+  - 《西方科技史》
+  type_hint: publication
+  hint_by:
+  - 书名号
+  segments:
+  - c08.s64.p01
+  lines:
+  - 803
+  sample_sentence: 对工业革命的详尽描述借鉴了来自于不同作者的多篇文章，其中主要参考了伊莱克塔（Electa）设计史三部曲的第一卷《工业设计史·卷一：1750—1850年，工业革命
+  mentions: 1
+  status: candidate
+  figures: []
+- name: 《论新式排版》
+  name_en: ''
+  names_in_text:
+  - 《论新式排版》
+  type_hint: publication
+  hint_by:
+  - 书名号
+  segments:
+  - c08.s53.p02
+  lines:
+  - 597
+  sample_sentence: 三名研究菲利普·格朗让的皇家罗马体铅字的皇家凸模雕刻工中，路易斯·勒内·吕斯（Louis René Luce, 1695—1774年）是其中之一，他帮助皇室印刷
+  mentions: 1
+  status: candidate
+  figures: []
+- name: 《马修·博尔顿的镀金工艺》
+  name_en: ''
+  names_in_text:
+  - 《马修·博尔顿的镀金工艺》
+  type_hint: publication
+  hint_by:
+  - 书名号
+  segments:
+  - c08.s64.p01
+  lines:
+  - 803
+  sample_sentence: 对工业革命的详尽描述借鉴了来自于不同作者的多篇文章，其中主要参考了伊莱克塔（Electa）设计史三部曲的第一卷《工业设计史·卷一：1750—1850年，工业革命
+  mentions: 1
+  status: candidate
+  figures: []
+- name: 一位美国新英格兰人伊莱·特里
+  name_en: Eli Terry
+  names_in_text:
+  - 一位美国新英格兰人伊莱·特里
+  - Eli Terry
+  type_hint: person
+  hint_by:
+  - 中文名+括号英文名+生卒年1772—1852
+  segments:
+  - c08.s61.p10
+  lines:
+  - 726
+  sample_sentence: 当惠特尼为步枪的大规模生产而改良系统之时，其他制造商也向着同样的方向努力来生产其他种类产品。
+  mentions: 1
+  status: candidate
+  figures: []
+- name: 一新经济体系
+  name_en: ''
+  names_in_text:
+  - 一新经济体系
+  type_hint: term
+  hint_by:
+  - 词尾「体系」
+  segments:
+  - c08.s01.p06
+  lines:
+  - 26
+  sample_sentence: 1776年，亚当·斯密（Adam Smith）在其开创性的政治经济学著作《国富论》（The Wealth of Nations）中称赞自由市场是资本主义这一新经
+  mentions: 1
+  status: candidate
+  figures: []
+- name: 世界工厂
+  name_en: ''
+  names_in_text:
+  - 世界工厂
+  type_hint: term
+  hint_by:
+  - 引号内术语
+  segments:
+  - c08.s02.p01
+  lines:
+  - 141
+  sample_sentence: 尽管英国借势工业革命获得了“世界工厂”（Workshop of the World）的名誉，但与欧洲大陆上的法国相比，英国人在印刷艺术上投入的
+  mentions: 1
+  status: candidate
+  figures: []
+- name: 主要工业
+  name_en: ''
+  names_in_text:
+  - 主要工业
+  type_hint: procedure
+  hint_by:
+  - 词尾「工业」
+  segments:
+  - c08.s01.p03
+  lines:
+  - 20
+  sample_sentence: 作为一名铁匠和五金商，托马斯·纽克曼（Thomas Newcomen, 1663—1729年）发明了一种原始的抽水机，之后经詹姆斯·瓦特（1736—1819年）
+  mentions: 1
+  status: candidate
+  figures: []
+- name: 乔治·史蒂芬孙
+  name_en: George Stephenson
+  names_in_text:
+  - 乔治·史蒂芬孙
+  - George Stephenson
+  type_hint: person
+  hint_by:
+  - 中文名+括号英文名+生卒年1781—1848
+  segments:
+  - c08.s01.p08
+  lines:
+  - 30
+  sample_sentence: 直到1860年，随着工业革命发展势头的壮大，科学技术才开始系统地应用于解决经济生产问题。
+  mentions: 1
+  status: candidate
+  figures: []
+- name: 乔治·赫波怀特
+  name_en: George Hepplewhite
+  names_in_text:
+  - 乔治·赫波怀特
+  - George Hepplewhite
+  type_hint: person
+  hint_by:
+  - 中文名+括号英文名
+  segments:
+  - c08.s01.p25
+  lines:
+  - 91
+  sample_sentence: 齐本德尔、谢拉顿和赫波怀特等大型家具制造商会发行不少产品目录册来宣传这些风格的家具。
+  mentions: 1
+  status: candidate
+  figures: []
+- name: 乔治三世
+  name_en: King George III
+  names_in_text:
+  - 乔治三世
+  - King George III
+  type_hint: person
+  hint_by:
+  - 中文名+括号英文名
+  segments:
+  - c08.s01.p33
+  lines:
+  - 118
+  sample_sentence: 后来，威治伍德开始经营自己的生意，并改进了他最成功的产品之一——纯米色陶器。
+  mentions: 1
+  status: candidate
+  figures: []
+- name: 亚布拉罕·达
+  name_en: Abraham Darby
+  names_in_text:
+  - 亚布拉罕·达
+  - Abraham Darby
+  type_hint: person
+  hint_by:
+  - 中文名+括号英文名
+  segments:
+  - c08.s01.p01
+  lines:
+  - 5
+  sample_sentence: “工业革命”一词的广泛应用源自历史学家阿诺尔德·汤因比（Arnold Toynbee）。
+  mentions: 1
+  status: candidate
+  figures: []
+- name: 亚当·斯密
+  name_en: Adam Smith
+  names_in_text:
+  - 亚当·斯密
+  - Adam Smith
+  type_hint: person
+  hint_by:
+  - 中文名+括号英文名
+  segments:
+  - c08.s01.p06
+  lines:
+  - 26
+  sample_sentence: 1776年，亚当·斯密（Adam Smith）在其开创性的政治经济学著作《国富论》（The Wealth of Nations）中称赞自由市场是资本主义这一新经
+  mentions: 1
+  status: candidate
+  figures: []
+- name: 亚当·维斯维勒
+  name_en: Adam Weisweiler
+  names_in_text:
+  - 亚当·维斯维勒
+  - Adam Weisweiler
+  type_hint: person
+  hint_by:
+  - 中文名+括号英文名+生卒年1744—1820
+  segments:
+  - c08.s52.p05
+  lines:
+  - 577
+  sample_sentence: 法国奢华家具的生产需要许多不同工种的工匠相互配合。
+  mentions: 1
+  status: candidate
+  figures: []
+- name: 亚瑟·普罗斯
+  name_en: Authur Pulos
+  names_in_text:
+  - 亚瑟·普罗斯
+  - Authur Pulos
+  type_hint: person
+  hint_by:
+  - 中文名+括号英文名
+  segments:
+  - c08.s64.p02
+  lines:
+  - 805
+  sample_sentence: Design & Society from Wedgwood to IBM）。
+  mentions: 1
+  status: candidate
+  figures: []
+- name: 什罗普郡煤溪谷
+  name_en: Coalbrookdale
+  names_in_text:
+  - 什罗普郡煤溪谷
+  - Coalbrookdale
+  type_hint: term
+  hint_by:
+  - 中文名+括号英文名
+  segments:
+  - c08.s01.p02
+  lines:
+  - 7
+  sample_sentence: 1709年，什罗普郡煤溪谷（Coalbrookdale）的英国铁匠达比（1678—1717年）成功地从烧
+  mentions: 1
+  status: candidate
+  figures: []
+- name: 企业家马修·博尔顿
+  name_en: Mathew Boulton
+  names_in_text:
+  - 企业家马修·博尔顿
+  - Mathew Boulton
+  type_hint: person
+  hint_by:
+  - 中文名+括号英文名+生卒年1728—1809
+  segments:
+  - c08.s01.p03
+  lines:
+  - 20
+  sample_sentence: 作为一名铁匠和五金商，托马斯·纽克曼（Thomas Newcomen, 1663—1729年）发明了一种原始的抽水机，之后经詹姆斯·瓦特（1736—1819年）
+  mentions: 1
+  status: candidate
+  figures: []
+- name: 伊桑巴德·金德姆·布鲁内尔
+  name_en: ''
+  names_in_text:
+  - 伊桑巴德·金德姆·布鲁内尔
+  type_hint: work
+  hint_by:
+  - 图版图8.03
+  segments: []
+  lines:
+  - 62
+  sample_sentence: 伊桑巴德·金德姆·布鲁内尔，“大西方号”，1838 年。
+  mentions: 1
+  status: candidate
+  figures:
+  - 图8.03
+- name: 伊特拉斯坎人
+  name_en: Etruscans
+  names_in_text:
+  - 伊特拉斯坎人
+  - Etruscans
+  type_hint: term
+  hint_by:
+  - 中文名+括号英文名
+  segments:
+  - c08.s01.p35
+  lines:
+  - 122
+  sample_sentence: 威治伍德在斯塔福德郡建立伊特鲁里亚工厂（Etruria），生产装饰器具并最终扩展到了全部产品。
+  mentions: 1
+  status: candidate
+  figures: []
+- name: 伊特鲁里亚
+  name_en: ''
+  names_in_text:
+  - 伊特鲁里亚
+  type_hint: term
+  hint_by:
+  - 引号内术语
+  segments:
+  - c08.s01.p35
+  lines:
+  - 122
+  sample_sentence: 威治伍德在斯塔福德郡建立伊特鲁里亚工厂（Etruria），生产装饰器具并最终扩展到了全部产品。
+  mentions: 1
+  status: candidate
+  figures: []
+- name: 伊芙吉尼娅·基里琴科
+  name_en: Evgenia Kirichenko
+  names_in_text:
+  - 伊芙吉尼娅·基里琴科
+  - Evgenia Kirichenko
+  type_hint: person
+  hint_by:
+  - 中文名+括号英文名
+  segments:
+  - c08.s64.p02
+  lines:
+  - 805
+  sample_sentence: Design & Society from Wedgwood to IBM）。
+  mentions: 1
+  status: candidate
+  figures: []
+- name: 伊莱·惠特尼
+  name_en: Eli Whitney
+  names_in_text:
+  - 伊莱·惠特尼
+  - Eli Whitney
+  type_hint: person
+  hint_by:
+  - 中文名+括号英文名+生卒年1765—1825
+  segments:
+  - c08.s61.p05
+  lines:
+  - 708
+  sample_sentence: 发明创造作为一种企业行为，其价值受到新政府的重视。
+  mentions: 1
+  status: candidate
+  figures:
+  - 图8.20
+- name: 伊莱克塔
+  name_en: Electa
+  names_in_text:
+  - 伊莱克塔
+  - Electa
+  type_hint: term
+  hint_by:
+  - 中文名+括号英文名
+  segments:
+  - c08.s64.p01
+  lines:
+  - 803
+  sample_sentence: 对工业革命的详尽描述借鉴了来自于不同作者的多篇文章，其中主要参考了伊莱克塔（Electa）设计史三部曲的第一卷《工业设计史·卷一：1750—1850年，工业革命
+  mentions: 1
+  status: candidate
+  figures: []
+- name: 传统木刻技术
+  name_en: ''
+  names_in_text:
+  - 传统木刻技术
+  type_hint: procedure
+  hint_by:
+  - 词尾「技术」
+  segments:
+  - c08.s02.p06
+  lines:
+  - 151
+  sample_sentence: 卡斯隆和巴斯克维尔的字体设计为英国图书和期刊的大规模出版打下了坚实的基础，而且也正如出版商和印刷商约翰·贝尔（John Bell, 1745—1831年）于17
+  mentions: 1
+  status: candidate
+  figures: []
+- name: 伦敦机械学院
+  name_en: London Mechanics Institute
+  names_in_text:
+  - 伦敦机械学院
+  - London Mechanics Institute
+  type_hint: person
+  hint_by:
+  - 中文名+括号英文名
+  segments:
+  - c08.s01.p13
+  lines:
+  - 48
+  sample_sentence: 希普利还成立了一个绘画学校，他认为学校对于生意和艺术都大有裨益。
+  mentions: 1
+  status: candidate
+  figures: []
+- name: 伯明翰
+  name_en: Birmingham
+  names_in_text:
+  - 伯明翰
+  - Birmingham
+  type_hint: person
+  hint_by:
+  - 中文名+括号英文名+生卒年1728—1809
+  segments:
+  - c08.s01.p26
+  lines:
+  - 93
+  sample_sentence: 为了满足新中产阶级对于家具日益增长的需求，装饰花瓶、银质餐盘和瓷质餐具等其他家居用具的制造商也发现了现成的市场。
+  mentions: 1
+  status: candidate
+  figures: []
+- name: 伯灵顿伯爵
+  name_en: Earl of Burlington
+  names_in_text:
+  - 伯灵顿伯爵
+  - Earl of Burlington
+  type_hint: term
+  hint_by:
+  - 中文名+括号英文名
+  segments:
+  - c08.s01.p20
+  lines:
+  - 70
+  sample_sentence: 18 至 19 世纪早期，家具风格形式多样且不拘一格。
+  mentions: 1
+  status: candidate
+  figures: []
+- name: 俄罗斯发展工业
+  name_en: ''
+  names_in_text:
+  - 俄罗斯发展工业
+  type_hint: procedure
+  hint_by:
+  - 词尾「工业」
+  segments:
+  - c08.s59.p03
+  lines:
+  - 667
+  sample_sentence: 俄罗斯发展工业及设计行业的目的并不再是为了满足新消费社会的需求。
+  mentions: 1
+  status: candidate
+  figures: []
+- name: 俄罗斯建成工业
+  name_en: ''
+  names_in_text:
+  - 俄罗斯建成工业
+  type_hint: procedure
+  hint_by:
+  - 词尾「工业」
+  segments:
+  - c08.s59.p01
+  lines:
+  - 663
+  sample_sentence: 1689年彼得大帝（Peter the Great, 1672—1725年）开始了对俄罗斯的统治，他意识到了建立强大陆军和海军以巩固俄罗斯在西方地位的必要性。
+  mentions: 1
+  status: candidate
+  figures: []
+- name: 儿子罗伯特
+  name_en: Robert
+  names_in_text:
+  - 儿子罗伯特
+  - Robert
+  type_hint: term
+  hint_by:
+  - 中文名+括号英文名
+  segments:
+  - c08.s01.p10
+  lines:
+  - 42
+  sample_sentence: 和特里维西克一样，乔治·史蒂芬孙缺乏机械和工程学的正式训练。
+  mentions: 1
+  status: candidate
+  figures: []
+- name: 兄弟卡米尔
+  name_en: Camille
+  names_in_text:
+  - 兄弟卡米尔
+  - Camille
+  type_hint: term
+  hint_by:
+  - 中文名+括号英文名
+  segments:
+  - c08.s52.p08
+  lines:
+  - 583
+  sample_sentence: 1804年，拿破仑·波拿巴加冕为拿破仑一世，帝国统治时期从1804年延续至1815年。
+  mentions: 1
+  status: candidate
+  figures: []
+- name: 兄弟詹姆斯
+  name_en: James
+  names_in_text:
+  - 兄弟詹姆斯
+  - James
+  type_hint: person
+  hint_by:
+  - 中文名+括号英文名+生卒年1732—1794
+  segments:
+  - c08.s01.p20
+  lines:
+  - 70
+  sample_sentence: 18 至 19 世纪早期，家具风格形式多样且不拘一格。
+  mentions: 1
+  status: candidate
+  figures: []
+- name: 克拉科夫
+  name_en: Cracow
+  names_in_text:
+  - 克拉科夫
+  - Cracow
+  type_hint: term
+  hint_by:
+  - 中文名+括号英文名
+  segments:
+  - c08.s60.p01
+  lines:
+  - 684
+  sample_sentence: 直到1725年去世时彼得大帝也没能建成瓷器厂，但他确实对绘画和出版很感兴趣，并在这 一领域有相当建树。
+  mentions: 1
+  status: candidate
+  figures: []
+- name: 克莱蒙特号
+  name_en: ''
+  names_in_text:
+  - 克莱蒙特号
+  type_hint: term
+  hint_by:
+  - 引号内术语
+  segments:
+  - c08.s61.p18
+  lines:
+  - 750
+  sample_sentence: '1807年，即伊桑巴德·金德姆·布鲁内尔在英国以“大西方号”蒸汽船开启海洋航行新时代的30年前，美国艺术家和发明家罗伯特·富尔顿（Robert Fulton, '
+  mentions: 1
+  status: candidate
+  figures: []
+- name: 克里夫顿吊桥
+  name_en: Clifton Suspension Bridge
+  names_in_text:
+  - 克里夫顿吊桥
+  - Clifton Suspension Bridge
+  type_hint: person
+  hint_by:
+  - 中文名+括号英文名
+  segments:
+  - c08.s01.p17
+  lines:
+  - 56
+  sample_sentence: 发明家和工程师很少在技术产品上体现出流行设计元素，而布鲁内尔设计的克里夫顿吊桥（Clifton Suspension Bridge）是一个特例，其塔楼的灵感来源
+  mentions: 1
+  status: candidate
+  figures: []
+- name: 公室学习印刷技术
+  name_en: ''
+  names_in_text:
+  - 公室学习印刷技术
+  type_hint: procedure
+  hint_by:
+  - 词尾「技术」
+  segments:
+  - c08.s50.p05
+  lines:
+  - 546
+  sample_sentence: 在《泰晤士报》资助下高速印刷领域发明实际上还是应用于文本印刷，而非图片印刷。
+  mentions: 1
+  status: candidate
+  figures: []
+- name: 初生产德累斯顿细瓷器
+  name_en: Dresden china
+  names_in_text:
+  - 初生产德累斯顿细瓷器
+  - Dresden china
+  type_hint: term
+  hint_by:
+  - 中文名+括号英文名
+  segments:
+  - c08.s52.p01
+  lines:
+  - 558
+  sample_sentence: 鉴于英国君主政体对于工业发展采取的不干涉政策，工程师、发明家、制造商和艺术家向设计师的转型都有着相当开放的空间；而法国君主和其朝廷对国家的持续统治，使得为企业发
+  mentions: 1
+  status: candidate
+  figures: []
+- name: 利物浦－曼彻斯特
+  name_en: ''
+  names_in_text:
+  - 利物浦－曼彻斯特
+  type_hint: term
+  hint_by:
+  - 引号内术语
+  segments:
+  - c08.s52.p08
+  lines:
+  - 583
+  sample_sentence: 1804年，拿破仑·波拿巴加冕为拿破仑一世，帝国统治时期从1804年延续至1815年。
+  mentions: 1
+  status: candidate
+  figures: []
+- name: 到里昂
+  name_en: Lyon
+  names_in_text:
+  - 到里昂
+  - Lyon
+  type_hint: term
+  hint_by:
+  - 中文名+括号英文名
+  segments:
+  - c08.s52.p08
+  lines:
+  - 583
+  sample_sentence: 1804年，拿破仑·波拿巴加冕为拿破仑一世，帝国统治时期从1804年延续至1815年。
+  mentions: 1
+  status: candidate
+  figures: []
+- name: 剧作家阿罗斯·塞尼菲尔德
+  name_en: Alois Senefelder
+  names_in_text:
+  - 剧作家阿罗斯·塞尼菲尔德
+  - Alois Senefelder
+  type_hint: person
+  hint_by:
+  - 中文名+括号英文名+生卒年1771—1834
+  segments:
+  - c08.s50.p05
+  lines:
+  - 546
+  sample_sentence: 在《泰晤士报》资助下高速印刷领域发明实际上还是应用于文本印刷，而非图片印刷。
+  mentions: 1
+  status: candidate
+  figures: []
+- name: 力量发展冶金工业
+  name_en: ''
+  names_in_text:
+  - 力量发展冶金工业
+  type_hint: procedure
+  hint_by:
+  - 词尾「工业」
+  segments:
+  - c08.s59.p02
+  lines:
+  - 665
+  sample_sentence: 为了供应军备，他集中力量发展冶金工业。
+  mentions: 1
+  status: candidate
+  figures: []
+- name: 卡尔·布里登博
+  name_en: Carl Bridenbaugh
+  names_in_text:
+  - 卡尔·布里登博
+  - Carl Bridenbaugh
+  type_hint: person
+  hint_by:
+  - 中文名+括号英文名
+  segments:
+  - c08.s64.p02
+  lines:
+  - 805
+  sample_sentence: Design & Society from Wedgwood to IBM）。
+  mentions: 1
+  status: candidate
+  figures: []
+- name: 印刷匠贾巴蒂斯塔·博多尼
+  name_en: Giambattista Bodoni
+  names_in_text:
+  - 印刷匠贾巴蒂斯塔·博多尼
+  - Giambattista Bodoni
+  type_hint: person
+  hint_by:
+  - 中文名+括号英文名+生卒年1740—1813
+  segments:
+  - c08.s58.p01
+  lines:
+  - 650
+  sample_sentence: 意大利的工业化进程比德国还要缓慢，意大利在16世纪阿尔都斯·马努蒂乌斯、艾哈德·拉特多特和其他人的引领下形成了浇铸字模、印刷和出版的典型传统。
+  mentions: 1
+  status: candidate
+  figures: []
+- name: 印刷商约翰·贝尔
+  name_en: John Bell
+  names_in_text:
+  - 印刷商约翰·贝尔
+  - John Bell
+  type_hint: person
+  hint_by:
+  - 中文名+括号英文名+生卒年1745—1831
+  segments:
+  - c08.s02.p06
+  lines:
+  - 151
+  sample_sentence: 卡斯隆和巴斯克维尔的字体设计为英国图书和期刊的大规模出版打下了坚实的基础，而且也正如出版商和印刷商约翰·贝尔（John Bell, 1745—1831年）于17
+  mentions: 1
+  status: candidate
+  figures: []
+- name: 印刷技术
+  name_en: ''
+  names_in_text:
+  - 印刷技术
+  type_hint: procedure
+  hint_by:
+  - 词尾「技术」
+  segments:
+  - c08.s50.p01
+  lines:
+  - 538
+  sample_sentence: 在新式展示字体和印制海报出现并作为公共传播手段得以应用的同时，印刷技术的重大变革，特别是平版印刷术和高速印刷机的发明，使得大批量海报生产和彩色书籍印制成为可能，
+  mentions: 1
+  status: candidate
+  figures: []
+- name: 印度东孟加拉邦
+  name_en: ''
+  names_in_text:
+  - 印度东孟加拉邦
+  type_hint: place
+  hint_by:
+  - 地名后缀「邦」
+  segments:
+  - c08.s01.p14
+  lines:
+  - 50
+  sample_sentence: 除了发明家和机械师，训练有素的工程师也做出了贡献，例如伊桑巴德·金德姆·布鲁内尔（Isambard Kingdom Brunel, 1806—1859年）在英国
+  mentions: 1
+  status: candidate
+  figures: []
+- name: 历史时期
+  name_en: ''
+  names_in_text:
+  - 历史时期
+  type_hint: term
+  hint_by:
+  - 词尾「时期」
+  segments:
+  - c08.s55.p01
+  lines:
+  - 638
+  sample_sentence: 与英国情况类似，中产阶级为新型制造型企业的出现提供了机遇，如为中产阶级设计和制造产品的家具工厂。
+  mentions: 1
+  status: candidate
+  figures: []
+- name: 原版
+  name_en: ''
+  names_in_text:
+  - 原版
+  type_hint: term
+  hint_by:
+  - 引号内术语
+  segments:
+  - c08.s52.p01
+  lines:
+  - 558
+  sample_sentence: 鉴于英国君主政体对于工业发展采取的不干涉政策，工程师、发明家、制造商和艺术家向设计师的转型都有着相当开放的空间；而法国君主和其朝廷对国家的持续统治，使得为企业发
+  mentions: 1
+  status: candidate
+  figures: []
+- name: 发明家罗伯特·富尔顿
+  name_en: Robert Fulton
+  names_in_text:
+  - 发明家罗伯特·富尔顿
+  - Robert Fulton
+  type_hint: person
+  hint_by:
+  - 中文名+括号英文名+生卒年1765—1815
+  segments:
+  - c08.s61.p18
+  lines:
+  - 750
+  sample_sentence: '1807年，即伊桑巴德·金德姆·布鲁内尔在英国以“大西方号”蒸汽船开启海洋航行新时代的30年前，美国艺术家和发明家罗伯特·富尔顿（Robert Fulton, '
+  mentions: 1
+  status: candidate
+  figures: []
+- name: 发明现代生产技术
+  name_en: ''
+  names_in_text:
+  - 发明现代生产技术
+  type_hint: procedure
+  hint_by:
+  - 词尾「技术」
+  segments:
+  - c08.s01.p31
+  lines:
+  - 114
+  sample_sentence: 18 世纪中的另一位英国重要企业家是约书亚·威治伍德（1730—1795 年）。
+  mentions: 1
+  status: candidate
+  figures: []
+- name: 受赫库兰尼姆
+  name_en: Herculaneum
+  names_in_text:
+  - 受赫库兰尼姆
+  - Herculaneum
+  type_hint: term
+  hint_by:
+  - 中文名+括号英文名
+  segments:
+  - c08.s52.p04
+  lines:
+  - 564
+  sample_sentence: 图案设计体现了各种奇思妙想，古怪的动物和外域植物占据了装饰表面。
+  mentions: 1
+  status: candidate
+  figures: []
+- name: 古里耶夫西餐
+  name_en: Guriev service
+  names_in_text:
+  - 古里耶夫西餐
+  - Guriev service
+  type_hint: term
+  hint_by:
+  - 中文名+括号英文名
+  segments:
+  - c08.s59.p04
+  lines:
+  - 669
+  sample_sentence: 农民浪漫主义情怀在尼古拉·皮姆诺夫（Nikolai Pimenov, 1784—1833年）设计生产的瓷器餐具中有所体现，他于1809年至1831年间在皇家瓷器
+  mentions: 1
+  status: candidate
+  figures: []
+- name: 古风品位
+  name_en: ''
+  names_in_text:
+  - 古风品位
+  type_hint: term
+  hint_by:
+  - 引号内术语
+  segments:
+  - c08.s01.p29
+  lines:
+  - 99
+  sample_sentence: 博尔顿的设计理念不拘一格，目前没有记载显示他与其他设计师一起合作过。
+  mentions: 1
+  status: candidate
+  figures: []
+- name: 启海洋航行新时代
+  name_en: ''
+  names_in_text:
+  - 启海洋航行新时代
+  type_hint: term
+  hint_by:
+  - 词尾「时代」
+  segments:
+  - c08.s61.p18
+  lines:
+  - 750
+  sample_sentence: '1807年，即伊桑巴德·金德姆·布鲁内尔在英国以“大西方号”蒸汽船开启海洋航行新时代的30年前，美国艺术家和发明家罗伯特·富尔顿（Robert Fulton, '
+  mentions: 1
+  status: candidate
+  figures: []
+- name: 哥特体
+  name_en: ''
+  names_in_text:
+  - 哥特体
+  type_hint: term
+  hint_by:
+  - 引号内术语
+  segments:
+  - c08.s48.p03
+  lines:
+  - 513
+  sample_sentence: 印刷字体的第三种创新是19世纪早期的无衬线字体，即仅由无衬线的字母构成。
+  mentions: 1
+  status: candidate
+  figures: []
+- name: 商人托马斯·班特雷
+  name_en: Thomas Bentley
+  names_in_text:
+  - 商人托马斯·班特雷
+  - Thomas Bentley
+  type_hint: person
+  hint_by:
+  - 中文名+括号英文名+生卒年1730—1780
+  segments:
+  - c08.s01.p34
+  lines:
+  - 120
+  sample_sentence: 1767年，威治伍德遇到了马修·博尔顿，意识到他是一名强劲的竞争对手，并称其为“英国第一制造商”。
+  mentions: 1
+  status: candidate
+  figures: []
+- name: 商协会
+  name_en: American Society of Domestic Manufacture
+  names_in_text:
+  - 商协会
+  - American Society of Domestic Manufacture
+  type_hint: person
+  hint_by:
+  - 中文名+括号英文名
+  segments:
+  - c08.s61.p20
+  lines:
+  - 762
+  sample_sentence: 18世纪晚期至19世纪早期，惠特尼、特里、柯尔特、麦克尔米克、富尔顿和美国其他以发明成功起家的企业家们都借鉴了英国瓦特、博尔顿和威治伍德建立起来的创业范本。
+  mentions: 1
+  status: candidate
+  figures: []
+- name: 商萨缪尔·柯尔特
+  name_en: Samuel Colt
+  names_in_text:
+  - 商萨缪尔·柯尔特
+  - Samuel Colt
+  type_hint: person
+  hint_by:
+  - 中文名+括号英文名+生卒年1814—1862
+  segments:
+  - c08.s61.p11
+  lines:
+  - 728
+  sample_sentence: 稍晚于特里，武器制造商萨缪尔·柯尔特（Samuel Colt, 1814—1862年）继续对通用零部件生产系统进行改良。
+  mentions: 1
+  status: candidate
+  figures: []
+- name: 器皿
+  name_en: ''
+  names_in_text:
+  - 器皿
+  type_hint: term
+  hint_by:
+  - 引号内术语
+  segments:
+  - c08.s01.p33
+  lines:
+  - 118
+  sample_sentence: 后来，威治伍德开始经营自己的生意，并改进了他最成功的产品之一——纯米色陶器。
+  mentions: 1
+  status: candidate
+  figures: []
+- name: 国土
+  name_en: ''
+  names_in_text:
+  - 国土
+  type_hint: term
+  hint_by:
+  - 引号内术语
+  segments:
+  - c08.s01.p04
+  lines:
+  - 22
+  sample_sentence: 1760年左右，数个新发明引发了生产力的一次巨大飞跃。
+  mentions: 1
+  status: candidate
+  figures: []
+- name: 国民字母表
+  name_en: ''
+  names_in_text:
+  - 国民字母表
+  type_hint: term
+  hint_by:
+  - 引号内术语
+  segments:
+  - c08.s60.p01
+  lines:
+  - 684
+  sample_sentence: 直到1725年去世时彼得大帝也没能建成瓷器厂，但他确实对绘画和出版很感兴趣，并在这 一领域有相当建树。
+  mentions: 1
+  status: candidate
+  figures: []
+- name: 国立莫斯科印刷厂
+  name_en: Moscow Print Yard
+  names_in_text:
+  - 国立莫斯科印刷厂
+  - Moscow Print Yard
+  type_hint: person
+  hint_by:
+  - 中文名+括号英文名
+  segments:
+  - c08.s60.p02
+  lines:
+  - 686
+  sample_sentence: 彼得大帝的这一做法促进了文学作品的广泛传播，而相比宗教书籍，这些作品更关注大众世俗生活。
+  mentions: 1
+  status: candidate
+  figures: []
+- name: 坚实基础之上
+  name_en: ''
+  names_in_text:
+  - 坚实基础之上
+  type_hint: term
+  hint_by:
+  - 引号内术语
+  segments:
+  - c08.s01.p21
+  lines:
+  - 72
+  sample_sentence: 亚当同时也设计家具和陶器，他将人文知识带入自己的工艺，这点新制造师并不具备。
+  mentions: 1
+  status: candidate
+  figures: []
+- name: 埃尔·西蒙·富尼尔·勒·热纳
+  name_en: Pierre Simon Fournier le Jeune
+  names_in_text:
+  - 埃尔·西蒙·富尼尔·勒·热纳
+  - Pierre Simon Fournier le Jeune
+  type_hint: person
+  hint_by:
+  - 中文名+括号英文名+生卒年1712—1768
+  segments:
+  - c08.s53.p05
+  lines:
+  - 603
+  sample_sentence: 皮埃尔·西蒙·富尼尔·勒·热纳（Pierre Simon Fournier le Jeune, 1712—1768 年）生于一个排版设计师家庭，他对于洛可可美学
+  mentions: 1
+  status: candidate
+  figures: []
+- name: 埃德里安·佛蒂
+  name_en: Adrian Forty
+  names_in_text:
+  - 埃德里安·佛蒂
+  - Adrian Forty
+  type_hint: person
+  hint_by:
+  - 中文名+括号英文名
+  segments:
+  - c08.s64.p01
+  lines:
+  - 803
+  sample_sentence: 对工业革命的详尽描述借鉴了来自于不同作者的多篇文章，其中主要参考了伊莱克塔（Electa）设计史三部曲的第一卷《工业设计史·卷一：1750—1850年，工业革命
+  mentions: 1
+  status: candidate
+  figures: []
+- name: 基林沃思
+  name_en: Killingworth
+  names_in_text:
+  - 基林沃思
+  - Killingworth
+  type_hint: term
+  hint_by:
+  - 中文名+括号英文名
+  segments:
+  - c08.s01.p10
+  lines:
+  - 42
+  sample_sentence: 和特里维西克一样，乔治·史蒂芬孙缺乏机械和工程学的正式训练。
+  mentions: 1
+  status: candidate
+  figures: []
+- name: 塞登
+  name_en: Seddon
+  names_in_text:
+  - 塞登
+  - Seddon
+  type_hint: term
+  hint_by:
+  - 中文名+括号英文名
+  segments:
+  - c08.s01.p18
+  lines:
+  - 66
+  sample_sentence: 家具生产的组织形态不尽相同。
+  mentions: 1
+  status: candidate
+  figures: []
+- name: 大、小
+  name_en: ''
+  names_in_text:
+  - 大、小
+  type_hint: term
+  hint_by:
+  - 引号内术语
+  segments:
+  - c08.s53.p06
+  lines:
+  - 616
+  sample_sentence: 迪多家族的字体和书籍设计与富尼尔·勒·热纳的洛可可风格倾向相反。
+  mentions: 1
+  status: candidate
+  figures: []
+- name: 大不列颠号
+  name_en: ''
+  names_in_text:
+  - 大不列颠号
+  type_hint: term
+  hint_by:
+  - 引号内术语
+  segments:
+  - c08.s01.p16
+  lines:
+  - 54
+  sample_sentence: 在大西部铁路线建成之后，布鲁内尔还说服了公司董事会建造了一艘不用补充燃料就能横渡大西洋的蒸汽船。
+  mentions: 1
+  status: candidate
+  figures: []
+- name: 大东方号
+  name_en: ''
+  names_in_text:
+  - 大东方号
+  type_hint: term
+  hint_by:
+  - 引号内术语
+  segments:
+  - c08.s01.p16
+  lines:
+  - 54
+  sample_sentence: 在大西部铁路线建成之后，布鲁内尔还说服了公司董事会建造了一艘不用补充燃料就能横渡大西洋的蒸汽船。
+  mentions: 1
+  status: candidate
+  figures: []
+- name: 大众传媒技术
+  name_en: ''
+  names_in_text:
+  - 大众传媒技术
+  type_hint: procedure
+  hint_by:
+  - 词尾「技术」
+  segments:
+  - c08.s50.p08
+  lines:
+  - 552
+  sample_sentence: 19世纪上半叶，大众传媒技术和形式的发展是工业革命带来的城市与商业公共生活扩展的表现。
+  mentions: 1
+  status: candidate
+  figures: []
+- name: 大众传播体系
+  name_en: ''
+  names_in_text:
+  - 大众传播体系
+  type_hint: term
+  hint_by:
+  - 词尾「体系」
+  segments:
+  - c08.s45.p10
+  lines:
+  - 410
+  sample_sentence: 伴随着工业革命商品大规模生产的提速，诸如卡斯隆和巴斯克维尔方便实用印刷字体的产生以及木刻雕版的广泛应用，这些都促进了19世纪中期广泛的大众传播体系的发展。
+  mentions: 1
+  status: candidate
+  figures: []
+- name: 大利印刷排字工业
+  name_en: ''
+  names_in_text:
+  - 大利印刷排字工业
+  type_hint: procedure
+  hint_by:
+  - 词尾「工业」
+  segments:
+  - c08.s58.p01
+  lines:
+  - 650
+  sample_sentence: 意大利的工业化进程比德国还要缓慢，意大利在16世纪阿尔都斯·马努蒂乌斯、艾哈德·拉特多特和其他人的引领下形成了浇铸字模、印刷和出版的典型传统。
+  mentions: 1
+  status: candidate
+  figures: []
+- name: 大卫·欧文
+  name_en: David Irwin
+  names_in_text:
+  - 大卫·欧文
+  - David Irwin
+  type_hint: person
+  hint_by:
+  - 中文名+括号英文名
+  segments:
+  - c08.s64.p01
+  lines:
+  - 803
+  sample_sentence: 对工业革命的详尽描述借鉴了来自于不同作者的多篇文章，其中主要参考了伊莱克塔（Electa）设计史三部曲的第一卷《工业设计史·卷一：1750—1850年，工业革命
+  mentions: 1
+  status: candidate
+  figures: []
+- name: 大臣来推进工业
+  name_en: ''
+  names_in_text:
+  - 大臣来推进工业
+  type_hint: procedure
+  hint_by:
+  - 词尾「工业」
+  segments:
+  - c08.s52.p06
+  lines:
+  - 579
+  sample_sentence: 无论是路易十五还是其继任者路易十六，他 们都没有路易十四统治时期科博特那样坚决果断的大臣来推进工业化进程。
+  mentions: 1
+  status: candidate
+  figures: []
+- name: 大规模生产体系
+  name_en: ''
+  names_in_text:
+  - 大规模生产体系
+  type_hint: term
+  hint_by:
+  - 词尾「体系」
+  segments:
+  - c08.s01.p01
+  lines:
+  - 5
+  sample_sentence: “工业革命”一词的广泛应用源自历史学家阿诺尔德·汤因比（Arnold Toynbee）。
+  mentions: 1
+  status: candidate
+  figures: []
+- name: 大革命时期
+  name_en: ''
+  names_in_text:
+  - 大革命时期
+  type_hint: term
+  hint_by:
+  - 词尾「时期」
+  segments:
+  - c08.s52.p06
+  lines:
+  - 579
+  sample_sentence: 无论是路易十五还是其继任者路易十六，他 们都没有路易十四统治时期科博特那样坚决果断的大臣来推进工业化进程。
+  mentions: 1
+  status: candidate
+  figures: []
+- name: 套体系
+  name_en: ''
+  names_in_text:
+  - 套体系
+  type_hint: term
+  hint_by:
+  - 词尾「体系」
+  segments:
+  - c08.s53.p09
+  lines:
+  - 630
+  sample_sentence: 除了法国排版和书籍设计的优良传统，布莱叶发明的一套被普遍采用的盲人文字系统也是法国对于读写方面所做出的重要贡献。
+  mentions: 1
+  status: candidate
+  figures: []
+- name: 奥斯特利庄园
+  name_en: Osterley Park
+  names_in_text:
+  - 奥斯特利庄园
+  - Osterley Park
+  type_hint: person
+  hint_by:
+  - 中文名+括号英文名
+  segments:
+  - c08.s01.p22
+  lines:
+  - 74
+  sample_sentence: 作为新晋富人阶层室内装饰设计师，亚当操刀了如塞昂宫（Syon House）和奥斯特利庄园（Osterley Park）的项目。
+  mentions: 1
+  status: candidate
+  figures: []
+- name: 奥贝德·赫西
+  name_en: Obed Hussey
+  names_in_text:
+  - 奥贝德·赫西
+  - Obed Hussey
+  type_hint: person
+  hint_by:
+  - 中文名+括号英文名+生卒年1792—1860
+  segments:
+  - c08.s61.p13
+  lines:
+  - 732
+  sample_sentence: 1774—1834年）为一种使用标准化通用部件制造的铸铁犁申请了专利，而谷物收割机是一种更为节省劳动力的机器。
+  mentions: 1
+  status: candidate
+  figures: []
+- name: 如伊桑巴德·金德姆·布鲁内尔
+  name_en: Isambard Kingdom Brunel
+  names_in_text:
+  - 如伊桑巴德·金德姆·布鲁内尔
+  - Isambard Kingdom Brunel
+  type_hint: person
+  hint_by:
+  - 中文名+括号英文名+生卒年1806—1859
+  segments:
+  - c08.s01.p14
+  lines:
+  - 50
+  sample_sentence: 除了发明家和机械师，训练有素的工程师也做出了贡献，例如伊桑巴德·金德姆·布鲁内尔（Isambard Kingdom Brunel, 1806—1859年）在英国
+  mentions: 1
+  status: candidate
+  figures: []
+- name: 如塞昂宫
+  name_en: Syon House
+  names_in_text:
+  - 如塞昂宫
+  - Syon House
+  type_hint: person
+  hint_by:
+  - 中文名+括号英文名
+  segments:
+  - c08.s01.p22
+  lines:
+  - 74
+  sample_sentence: 作为新晋富人阶层室内装饰设计师，亚当操刀了如塞昂宫（Syon House）和奥斯特利庄园（Osterley Park）的项目。
+  mentions: 1
+  status: candidate
+  figures: []
+- name: 如理查德·特里维西克
+  name_en: Richard Trevithick
+  names_in_text:
+  - 如理查德·特里维西克
+  - Richard Trevithick
+  type_hint: person
+  hint_by:
+  - 中文名+括号英文名+生卒年1771—1833
+  segments:
+  - c08.s01.p08
+  lines:
+  - 30
+  sample_sentence: 直到1860年，随着工业革命发展势头的壮大，科学技术才开始系统地应用于解决经济生产问题。
+  mentions: 1
+  status: candidate
+  figures: []
+- name: 妻子夏洛特王后
+  name_en: Queen Charlotte
+  names_in_text:
+  - 妻子夏洛特王后
+  - Queen Charlotte
+  type_hint: person
+  hint_by:
+  - 中文名+括号英文名
+  segments:
+  - c08.s01.p33
+  lines:
+  - 118
+  sample_sentence: 后来，威治伍德开始经营自己的生意，并改进了他最成功的产品之一——纯米色陶器。
+  mentions: 1
+  status: candidate
+  figures: []
+- name: 威克
+  name_en: Thomas Bewick
+  names_in_text:
+  - 威克
+  - Thomas Bewick
+  type_hint: person
+  hint_by:
+  - 中文名+括号英文名+生卒年1753—1828
+  segments:
+  - c08.s02.p06
+  lines:
+  - 151
+  sample_sentence: 卡斯隆和巴斯克维尔的字体设计为英国图书和期刊的大规模出版打下了坚实的基础，而且也正如出版商和印刷商约翰·贝尔（John Bell, 1745—1831年）于17
+  mentions: 1
+  status: candidate
+  figures: []
+- name: 威廉·佩吉
+  name_en: William Page
+  names_in_text:
+  - 威廉·佩吉
+  - William Page
+  type_hint: person
+  hint_by:
+  - 中文名+括号英文名+生卒年1829—1906
+  segments:
+  - c08.s62.p10
+  lines:
+  - 797
+  sample_sentence: 木刻活字设计师们在创造字体时拥有极大的自由，究其原因是其生产技术非常简单。
+  mentions: 1
+  status: candidate
+  figures: []
+- name: 威廉·希普利
+  name_en: William Shipley
+  names_in_text:
+  - 威廉·希普利
+  - William Shipley
+  type_hint: person
+  hint_by:
+  - 中文名+括号英文名+生卒年1715—1803
+  segments:
+  - c08.s01.p12
+  lines:
+  - 46
+  sample_sentence: 在为工业革命做出突出贡献的独立发明家中，特里维西克和史蒂芬孙是其中的典型代表。
+  mentions: 1
+  status: candidate
+  figures: []
+- name: 威廉·普莱费尔
+  name_en: William Playfair
+  names_in_text:
+  - 威廉·普莱费尔
+  - William Playfair
+  type_hint: person
+  hint_by:
+  - 中文名+括号英文名+生卒年1759—1823
+  segments:
+  - c08.s49.p02
+  lines:
+  - 525
+  sample_sentence: 如历史学家詹姆斯·R.贝尼格（James R Beniger）和多罗西·L.罗宾（Dorothy L. Robyn）所指出的那样，时间线方法深刻地影响了威廉·普
+  mentions: 1
+  status: candidate
+  figures:
+  - 图8.13
+- name: 威廉·莱文沃斯
+  name_en: William Leavenworth
+  names_in_text:
+  - 威廉·莱文沃斯
+  - William Leavenworth
+  type_hint: person
+  hint_by:
+  - 中文名+括号英文名+生卒年1799—1860
+  segments:
+  - c08.s62.p08
+  lines:
+  - 793
+  sample_sentence: Wells, 1800—1875 年）将自己视为活字雕刻师，于 1828 年出版了历史上已知的第一份木刻活字目录。
+  mentions: 1
+  status: candidate
+  figures: []
+- name: 学院雕塑教授雅科夫·拉斯赫特
+  name_en: Yakov Rashett
+  names_in_text:
+  - 学院雕塑教授雅科夫·拉斯赫特
+  - Yakov Rashett
+  type_hint: person
+  hint_by:
+  - 中文名+括号英文名+生卒年1744—1809
+  segments:
+  - c08.s59.p03
+  lines:
+  - 667
+  sample_sentence: 俄罗斯发展工业及设计行业的目的并不再是为了满足新消费社会的需求。
+  mentions: 1
+  status: candidate
+  figures: []
+- name: 安格斯·威尔基
+  name_en: Angus Wilkie
+  names_in_text:
+  - 安格斯·威尔基
+  - Angus Wilkie
+  type_hint: person
+  hint_by:
+  - 中文名+括号英文名
+  segments:
+  - c08.s64.p02
+  lines:
+  - 805
+  sample_sentence: Design & Society from Wedgwood to IBM）。
+  mentions: 1
+  status: candidate
+  figures: []
+- name: 小时抵达奥尔巴尼
+  name_en: Albany
+  names_in_text:
+  - 小时抵达奥尔巴尼
+  - Albany
+  type_hint: term
+  hint_by:
+  - 中文名+括号英文名
+  segments:
+  - c08.s61.p18
+  lines:
+  - 750
+  sample_sentence: '1807年，即伊桑巴德·金德姆·布鲁内尔在英国以“大西方号”蒸汽船开启海洋航行新时代的30年前，美国艺术家和发明家罗伯特·富尔顿（Robert Fulton, '
+  mentions: 1
+  status: candidate
+  figures: []
+- name: 小玩意儿
+  name_en: ''
+  names_in_text:
+  - 小玩意儿
+  type_hint: term
+  hint_by:
+  - 引号内术语
+  segments:
+  - c08.s01.p27
+  lines:
+  - 95
+  sample_sentence: 到了1750年，伯明翰成为纽扣、带扣、扣钩等金属“小玩意儿”的生产中心。
+  mentions: 1
+  status: candidate
+  figures: []
+- name: 尼古拉·皮姆诺夫
+  name_en: Nikolai Pimenov
+  names_in_text:
+  - 尼古拉·皮姆诺夫
+  - Nikolai Pimenov
+  type_hint: person
+  hint_by:
+  - 中文名+括号英文名+生卒年1784—1833
+  segments:
+  - c08.s59.p04
+  lines:
+  - 669
+  sample_sentence: 农民浪漫主义情怀在尼古拉·皮姆诺夫（Nikolai Pimenov, 1784—1833年）设计生产的瓷器餐具中有所体现，他于1809年至1831年间在皇家瓷器
+  mentions: 1
+  status: candidate
+  figures: []
+- name: 尼古拉斯·约瑟夫·古诺
+  name_en: Nicolas-Joseph Cugnot
+  names_in_text:
+  - 尼古拉斯·约瑟夫·古诺
+  - Nicolas-Joseph Cugnot
+  type_hint: person
+  hint_by:
+  - 中文名+括号英文名+生卒年1725—1804
+  segments:
+  - c08.s52.p07
+  lines:
+  - 581
+  sample_sentence: 与英国一样，法国在大革命前也有一批热衷于发明创造的工程师，然而他们缺乏资本支持、创业者的野心和中产阶级消费市场来推动发明向实际应用转化。
+  mentions: 1
+  status: candidate
+  figures: []
+- name: 尼可拉斯·约瑟夫·古诺
+  name_en: ''
+  names_in_text:
+  - 尼可拉斯·约瑟夫·古诺
+  type_hint: work
+  hint_by:
+  - 图版图8.15
+  segments: []
+  lines:
+  - 589
+  sample_sentence: 尼可拉斯·约瑟夫·古诺，第一辆蒸汽机车，1770 年。
+  mentions: 1
+  status: candidate
+  figures:
+  - 图8.15
+- name: 尼尔·麦肯德里克
+  name_en: Neil McKendrick
+  names_in_text:
+  - 尼尔·麦肯德里克
+  - Neil McKendrick
+  type_hint: person
+  hint_by:
+  - 中文名+括号英文名
+  segments:
+  - c08.s64.p02
+  lines:
+  - 805
+  sample_sentence: Design & Society from Wedgwood to IBM）。
+  mentions: 1
+  status: candidate
+  figures: []
+- name: 尼科尔斯·古迪逊
+  name_en: Nicholes Goodison
+  names_in_text:
+  - 尼科尔斯·古迪逊
+  - Nicholes Goodison
+  type_hint: person
+  hint_by:
+  - 中文名+括号英文名
+  segments:
+  - c08.s64.p01
+  lines:
+  - 803
+  sample_sentence: 对工业革命的详尽描述借鉴了来自于不同作者的多篇文章，其中主要参考了伊莱克塔（Electa）设计史三部曲的第一卷《工业设计史·卷一：1750—1850年，工业革命
+  mentions: 1
+  status: candidate
+  figures: []
+- name: 尼科莱特·格雷
+  name_en: Nicolette Gray
+  names_in_text:
+  - 尼科莱特·格雷
+  - Nicolette Gray
+  type_hint: person
+  hint_by:
+  - 中文名+括号英文名
+  segments:
+  - c08.s64.p03
+  lines:
+  - 807
+  sample_sentence: '(A History of Graphic Design)，弗兰克·普雷斯布雷(Frank Prebsbrey)的《广告的发展和历史》(The History '
+  mentions: 1
+  status: candidate
+  figures: []
+- name: 尽管法国工业
+  name_en: ''
+  names_in_text:
+  - 尽管法国工业
+  type_hint: procedure
+  hint_by:
+  - 词尾「工业」
+  segments:
+  - c08.s52.p06
+  lines:
+  - 579
+  sample_sentence: 无论是路易十五还是其继任者路易十六，他 们都没有路易十四统治时期科博特那样坚决果断的大臣来推进工业化进程。
+  mentions: 1
+  status: candidate
+  figures: []
+- name: 尽管英国借势工业
+  name_en: ''
+  names_in_text:
+  - 尽管英国借势工业
+  type_hint: procedure
+  hint_by:
+  - 词尾「工业」
+  segments:
+  - c08.s02.p01
+  lines:
+  - 141
+  sample_sentence: 尽管英国借势工业革命获得了“世界工厂”（Workshop of the World）的名誉，但与欧洲大陆上的法国相比，英国人在印刷艺术上投入的
+  mentions: 1
+  status: candidate
+  figures: []
+- name: 工业圣殿
+  name_en: ''
+  names_in_text:
+  - 工业圣殿
+  type_hint: term
+  hint_by:
+  - 引号内术语
+  segments:
+  - c08.s52.p06
+  lines:
+  - 579
+  sample_sentence: 无论是路易十五还是其继任者路易十六，他 们都没有路易十四统治时期科博特那样坚决果断的大臣来推进工业化进程。
+  mentions: 1
+  status: candidate
+  figures: []
+- name: 工业革命
+  name_en: ''
+  names_in_text:
+  - 工业革命
+  type_hint: term
+  hint_by:
+  - 引号内术语
+  segments:
+  - c08.s01.p01
+  lines:
+  - 5
+  sample_sentence: “工业革命”一词的广泛应用源自历史学家阿诺尔德·汤因比（Arnold Toynbee）。
+  mentions: 1
+  status: candidate
+  figures: []
+- name: 工业革命时期
+  name_en: ''
+  names_in_text:
+  - 工业革命时期
+  type_hint: term
+  hint_by:
+  - 词尾「时期」
+  segments:
+  - c08.s64.p01
+  lines:
+  - 803
+  sample_sentence: 对工业革命的详尽描述借鉴了来自于不同作者的多篇文章，其中主要参考了伊莱克塔（Electa）设计史三部曲的第一卷《工业设计史·卷一：1750—1850年，工业革命
+  mentions: 1
+  status: candidate
+  figures: []
+- name: 工厂体系
+  name_en: ''
+  names_in_text:
+  - 工厂体系
+  type_hint: term
+  hint_by:
+  - 词尾「体系」
+  segments:
+  - c08.s01.p05
+  lines:
+  - 24
+  sample_sentence: 工厂体系并不完全是工业革命的首创，但是 与工业革命前不同的是工厂扩张的规模，其不断地将工人的工作范围进一步细化，并促进了人力和机械动力的结合。
+  mentions: 1
+  status: candidate
+  figures: []
+- name: 工厂制度体系
+  name_en: ''
+  names_in_text:
+  - 工厂制度体系
+  type_hint: term
+  hint_by:
+  - 词尾「体系」
+  segments:
+  - c08.s54.p01
+  lines:
+  - 634
+  sample_sentence: 英国的工业化进程，特别是矿业和纺织生产业的进步以及工厂制度体系的建立，对于欧洲大陆上的几乎所有国家都有或多或少的影响。
+  mentions: 1
+  status: candidate
+  figures: []
+- name: 工程师马克·赛甘
+  name_en: Marc Seguin Sr.
+  names_in_text:
+  - 工程师马克·赛甘
+  - Marc Seguin Sr.
+  type_hint: person
+  hint_by:
+  - 中文名+括号英文名+生卒年1786—1875
+  segments:
+  - c08.s52.p08
+  lines:
+  - 583
+  sample_sentence: 1804年，拿破仑·波拿巴加冕为拿破仑一世，帝国统治时期从1804年延续至1815年。
+  mentions: 1
+  status: candidate
+  figures: []
+- name: 工贾斯特斯·埃里希·瓦尔鲍姆
+  name_en: Justus Erich Walbaum
+  names_in_text:
+  - 工贾斯特斯·埃里希·瓦尔鲍姆
+  - Justus Erich Walbaum
+  type_hint: person
+  hint_by:
+  - 中文名+括号英文名+生卒年1768—1837
+  segments:
+  - c08.s56.p01
+  lines:
+  - 644
+  sample_sentence: 略早的瓦尔鲍姆（Walbaum）字体设计跟比德迈厄风格一样都借鉴了古典主义，该字体可能是19世纪德国的主流字体。
+  mentions: 1
+  status: candidate
+  figures: []
+- name: 巴洛
+  name_en: John D. Barrow
+  names_in_text:
+  - 巴洛
+  - John D. Barrow
+  type_hint: person
+  hint_by:
+  - 中文名+括号英文名
+  segments:
+  - c08.s49.p03
+  lines:
+  - 534
+  sample_sentence: 作为苏格兰启蒙运动的产物，普莱费尔是一位广博的思想家，他将自己作为绘图员的技能与求知愿望结合起来理解世俗现象。
+  mentions: 1
+  status: candidate
+  figures: []
+- name: 巴纳姆
+  name_en: P.T.Barnum
+  names_in_text:
+  - 巴纳姆
+  - P.T.Barnum
+  type_hint: term
+  hint_by:
+  - 中文名+括号英文名
+  segments:
+  - c08.s62.p05
+  lines:
+  - 779
+  sample_sentence: 世纪早期木刻活字的发展则是排版领域的一项重大进步。
+  mentions: 1
+  status: candidate
+  figures: []
+- name: 巴罗
+  name_en: John D. Barrow
+  names_in_text:
+  - 巴罗
+  - John D. Barrow
+  type_hint: person
+  hint_by:
+  - 中文名+括号英文名
+  segments:
+  - c08.s64.p03
+  lines:
+  - 807
+  sample_sentence: '(A History of Graphic Design)，弗兰克·普雷斯布雷(Frank Prebsbrey)的《广告的发展和历史》(The History '
+  mentions: 1
+  status: candidate
+  figures: []
+- name: 布拉格
+  name_en: Prague
+  names_in_text:
+  - 布拉格
+  - Prague
+  type_hint: term
+  hint_by:
+  - 中文名+括号英文名
+  segments:
+  - c08.s60.p01
+  lines:
+  - 684
+  sample_sentence: 直到1725年去世时彼得大帝也没能建成瓷器厂，但他确实对绘画和出版很感兴趣，并在这 一领域有相当建树。
+  mentions: 1
+  status: candidate
+  figures: []
+- name: 布罗克赫斯特
+  name_en: H. J. Brocklehurst
+  names_in_text:
+  - 布罗克赫斯特
+  - H. J. Brocklehurst
+  type_hint: term
+  hint_by:
+  - 中文名+括号英文名
+  segments:
+  - c08.s64.p01
+  lines:
+  - 803
+  sample_sentence: 对工业革命的详尽描述借鉴了来自于不同作者的多篇文章，其中主要参考了伊莱克塔（Electa）设计史三部曲的第一卷《工业设计史·卷一：1750—1850年，工业革命
+  mentions: 1
+  status: candidate
+  figures: []
+- name: 师傅—熟练工人—学徒
+  name_en: ''
+  names_in_text:
+  - 师傅—熟练工人—学徒
+  type_hint: term
+  hint_by:
+  - 引号内术语
+  segments:
+  - c08.s01.p17
+  lines:
+  - 56
+  sample_sentence: 发明家和工程师很少在技术产品上体现出流行设计元素，而布鲁内尔设计的克里夫顿吊桥（Clifton Suspension Bridge）是一个特例，其塔楼的灵感来源
+  mentions: 1
+  status: candidate
+  figures: []
+- name: 帝国统治时期
+  name_en: ''
+  names_in_text:
+  - 帝国统治时期
+  type_hint: term
+  hint_by:
+  - 词尾「时期」
+  segments:
+  - c08.s52.p08
+  lines:
+  - 583
+  sample_sentence: 1804年，拿破仑·波拿巴加冕为拿破仑一世，帝国统治时期从1804年延续至1815年。
+  mentions: 1
+  status: candidate
+  figures: []
+- name: 年大革命时期
+  name_en: ''
+  names_in_text:
+  - 年大革命时期
+  type_hint: term
+  hint_by:
+  - 词尾「时期」
+  segments:
+  - c08.s53.p01
+  lines:
+  - 595
+  sample_sentence: 在英国，以威廉·卡斯隆和约翰·巴斯克维尔为代表的独立印刷匠和字体设计师引领了印刷改革，但18世纪直至1789年大革命时期法国排版的发展则迥然不同，它是君主政体资
+  mentions: 1
+  status: candidate
+  figures: []
+- name: 年彼得大帝
+  name_en: Peter the Great
+  names_in_text:
+  - 年彼得大帝
+  - Peter the Great
+  type_hint: person
+  hint_by:
+  - 中文名+括号英文名+生卒年1672—1725
+  segments:
+  - c08.s59.p01
+  lines:
+  - 663
+  sample_sentence: 1689年彼得大帝（Peter the Great, 1672—1725年）开始了对俄罗斯的统治，他意识到了建立强大陆军和海军以巩固俄罗斯在西方地位的必要性。
+  mentions: 1
+  status: candidate
+  figures: []
+- name: 年查尔斯·斯坦霍普勋爵
+  name_en: Lord Charles Stanhope
+  names_in_text:
+  - 年查尔斯·斯坦霍普勋爵
+  - Lord Charles Stanhope
+  type_hint: person
+  hint_by:
+  - 中文名+括号英文名+生卒年1753—1816
+  segments:
+  - c08.s50.p02
+  lines:
+  - 540
+  sample_sentence: 1800年使用的印刷设备与早期印刷匠使用的木质手动印刷机差别不大。
+  mentions: 1
+  status: candidate
+  figures: []
+- name: 年法国大革命时期
+  name_en: ''
+  names_in_text:
+  - 年法国大革命时期
+  type_hint: term
+  hint_by:
+  - 词尾「时期」
+  segments:
+  - c08.s52.p06
+  lines:
+  - 579
+  sample_sentence: 无论是路易十五还是其继任者路易十六，他 们都没有路易十四统治时期科博特那样坚决果断的大臣来推进工业化进程。
+  mentions: 1
+  status: candidate
+  figures: []
+- name: 广告史学家弗兰克·普利斯布瑞
+  name_en: Frank Presbrey
+  names_in_text:
+  - 广告史学家弗兰克·普利斯布瑞
+  - Frank Presbrey
+  type_hint: person
+  hint_by:
+  - 中文名+括号英文名
+  segments:
+  - c08.s45.p15
+  lines:
+  - 420
+  sample_sentence: 生产鞋油的沃伦（Warren）公司发起的广告攻势是这些局限的一个例外。
+  mentions: 1
+  status: candidate
+  figures: []
+- name: 庞贝
+  name_en: Pompeii
+  names_in_text:
+  - 庞贝
+  - Pompeii
+  type_hint: term
+  hint_by:
+  - 中文名+括号英文名
+  segments:
+  - c08.s52.p04
+  lines:
+  - 564
+  sample_sentence: 图案设计体现了各种奇思妙想，古怪的动物和外域植物占据了装饰表面。
+  mentions: 1
+  status: candidate
+  figures: []
+- name: 建筑师威廉·肯特
+  name_en: William Kent
+  names_in_text:
+  - 建筑师威廉·肯特
+  - William Kent
+  type_hint: person
+  hint_by:
+  - 中文名+括号英文名+生卒年1685—1748
+  segments:
+  - c08.s01.p20
+  lines:
+  - 70
+  sample_sentence: 18 至 19 世纪早期，家具风格形式多样且不拘一格。
+  mentions: 1
+  status: candidate
+  figures: []
+- name: 建筑师罗伯特·亚当
+  name_en: Robert Adam
+  names_in_text:
+  - 建筑师罗伯特·亚当
+  - Robert Adam
+  type_hint: person
+  hint_by:
+  - 中文名+括号英文名+生卒年1728—1792
+  segments:
+  - c08.s01.p20
+  lines:
+  - 70
+  sample_sentence: 18 至 19 世纪早期，家具风格形式多样且不拘一格。
+  mentions: 1
+  status: candidate
+  figures: []
+- name: 弗兰克·普雷斯布雷
+  name_en: Frank Prebsbrey
+  names_in_text:
+  - 弗兰克·普雷斯布雷
+  - Frank Prebsbrey
+  type_hint: person
+  hint_by:
+  - 中文名+括号英文名
+  segments:
+  - c08.s64.p03
+  lines:
+  - 807
+  sample_sentence: '(A History of Graphic Design)，弗兰克·普雷斯布雷(Frank Prebsbrey)的《广告的发展和历史》(The History '
+  mentions: 1
+  status: candidate
+  figures: []
+- name: 弗莱明
+  name_en: A. P. M. Fleming
+  names_in_text:
+  - 弗莱明
+  - A. P. M. Fleming
+  type_hint: term
+  hint_by:
+  - 中文名+括号英文名
+  segments:
+  - c08.s64.p01
+  lines:
+  - 803
+  sample_sentence: 对工业革命的详尽描述借鉴了来自于不同作者的多篇文章，其中主要参考了伊莱克塔（Electa）设计史三部曲的第一卷《工业设计史·卷一：1750—1850年，工业革命
+  mentions: 1
+  status: candidate
+  figures: []
+- name: 弗里德里希·克莱姆
+  name_en: Friedrich Klemm
+  names_in_text:
+  - 弗里德里希·克莱姆
+  - Friedrich Klemm
+  type_hint: person
+  hint_by:
+  - 中文名+括号英文名
+  segments:
+  - c08.s64.p01
+  lines:
+  - 803
+  sample_sentence: 对工业革命的详尽描述借鉴了来自于不同作者的多篇文章，其中主要参考了伊莱克塔（Electa）设计史三部曲的第一卷《工业设计史·卷一：1750—1850年，工业革命
+  mentions: 1
+  status: candidate
+  figures: []
+- name: 强力蒸汽
+  name_en: ''
+  names_in_text:
+  - 强力蒸汽
+  type_hint: term
+  hint_by:
+  - 引号内术语
+  segments:
+  - c08.s01.p08
+  lines:
+  - 30
+  sample_sentence: 直到1860年，随着工业革命发展势头的壮大，科学技术才开始系统地应用于解决经济生产问题。
+  mentions: 1
+  status: candidate
+  figures: []
+- name: 当时开展工业
+  name_en: ''
+  names_in_text:
+  - 当时开展工业
+  type_hint: procedure
+  hint_by:
+  - 词尾「工业」
+  segments:
+  - c08.s54.p01
+  lines:
+  - 634
+  sample_sentence: 英国的工业化进程，特别是矿业和纺织生产业的进步以及工厂制度体系的建立，对于欧洲大陆上的几乎所有国家都有或多或少的影响。
+  mentions: 1
+  status: candidate
+  figures: []
+- name: 当时英国中部地区
+  name_en: ''
+  names_in_text:
+  - 当时英国中部地区
+  type_hint: place
+  hint_by:
+  - 地名后缀「地区」
+  segments:
+  - c08.s01.p31
+  lines:
+  - 114
+  sample_sentence: 18 世纪中的另一位英国重要企业家是约书亚·威治伍德（1730—1795 年）。
+  mentions: 1
+  status: candidate
+  figures: []
+- name: 彼得·海
+  name_en: Petter Hay
+  names_in_text:
+  - 彼得·海
+  - Petter Hay
+  type_hint: person
+  hint_by:
+  - 中文名+括号英文名
+  segments:
+  - c08.s64.p01
+  lines:
+  - 803
+  sample_sentence: 对工业革命的详尽描述借鉴了来自于不同作者的多篇文章，其中主要参考了伊莱克塔（Electa）设计史三部曲的第一卷《工业设计史·卷一：1750—1850年，工业革命
+  mentions: 1
+  status: candidate
+  figures: []
+- name: 德国印刷匠弗雷德里希·康尼格
+  name_en: Friedrich Koenig
+  names_in_text:
+  - 德国印刷匠弗雷德里希·康尼格
+  - Friedrich Koenig
+  type_hint: person
+  hint_by:
+  - 中文名+括号英文名+生卒年1774—1833
+  segments:
+  - c08.s50.p03
+  lines:
+  - 542
+  sample_sentence: 德国印刷匠弗雷德里希·康尼格（Friedrich Koenig, 1774—1833年）发明的蒸汽滚筒印刷机在印刷速度上取得了重大突破。
+  mentions: 1
+  status: candidate
+  figures: []
+- name: 德国麦森
+  name_en: Meissen
+  names_in_text:
+  - 德国麦森
+  - Meissen
+  type_hint: term
+  hint_by:
+  - 中文名+括号英文名
+  segments:
+  - c08.s52.p01
+  lines:
+  - 558
+  sample_sentence: 鉴于英国君主政体对于工业发展采取的不干涉政策，工程师、发明家、制造商和艺术家向设计师的转型都有着相当开放的空间；而法国君主和其朝廷对国家的持续统治，使得为企业发
+  mentions: 1
+  status: candidate
+  figures: []
+- name: 德尼·狄德罗
+  name_en: Denis Diderot
+  names_in_text:
+  - 德尼·狄德罗
+  - Denis Diderot
+  type_hint: person
+  hint_by:
+  - 中文名+括号英文名
+  segments:
+  - c08.s52.p04
+  lines:
+  - 564
+  sample_sentence: 图案设计体现了各种奇思妙想，古怪的动物和外域植物占据了装饰表面。
+  mentions: 1
+  status: candidate
+  figures: []
+- name: 德迈厄
+  name_en: ''
+  names_in_text:
+  - 德迈厄
+  type_hint: term
+  hint_by:
+  - 引号内术语
+  segments:
+  - c08.s55.p01
+  lines:
+  - 638
+  sample_sentence: 与英国情况类似，中产阶级为新型制造型企业的出现提供了机遇，如为中产阶级设计和制造产品的家具工厂。
+  mentions: 1
+  status: candidate
+  figures: []
+- name: 情人蓬巴杜侯爵夫人
+  name_en: Mme. de Pompadour
+  names_in_text:
+  - 情人蓬巴杜侯爵夫人
+  - Mme. de Pompadour
+  type_hint: term
+  hint_by:
+  - 中文名+括号英文名
+  segments:
+  - c08.s52.p02
+  lines:
+  - 560
+  sample_sentence: 塞佛尔作为欧洲龙头瓷器厂的领先地位很大程度上要归功于路易十五的情人蓬巴杜侯爵夫人（Mme. de Pompadour），她是这家工厂的赞助人。
+  mentions: 1
+  status: candidate
+  figures: []
+- name: 意大利贵族帕尔玛
+  name_en: Parma
+  names_in_text:
+  - 意大利贵族帕尔玛
+  - Parma
+  type_hint: term
+  hint_by:
+  - 中文名+括号英文名
+  segments:
+  - c08.s58.p01
+  lines:
+  - 650
+  sample_sentence: 意大利的工业化进程比德国还要缓慢，意大利在16世纪阿尔都斯·马努蒂乌斯、艾哈德·拉特多特和其他人的引领下形成了浇铸字模、印刷和出版的典型传统。
+  mentions: 1
+  status: candidate
+  figures: []
+- name: 戈登·马丁
+  name_en: Gordon Martin
+  names_in_text:
+  - 戈登·马丁
+  - Gordon Martin
+  type_hint: person
+  hint_by:
+  - 中文名+括号英文名
+  segments:
+  - c08.s64.p03
+  lines:
+  - 807
+  sample_sentence: '(A History of Graphic Design)，弗兰克·普雷斯布雷(Frank Prebsbrey)的《广告的发展和历史》(The History '
+  mentions: 1
+  status: candidate
+  figures: []
+- name: 手文森特·费金斯
+  name_en: Vincent Figgins
+  names_in_text:
+  - 手文森特·费金斯
+  - Vincent Figgins
+  type_hint: person
+  hint_by:
+  - 中文名+括号英文名+生卒年1766—1844
+  segments:
+  - c08.s45.p24
+  lines:
+  - 457
+  sample_sentence: 第二类印刷字体是粗体拉丁体或埃及体，这在索恩的竞争对手文森特·费金斯（Vincent Figgins, 1766—1844年）1815年的样本书中首次出现。
+  mentions: 1
+  status: candidate
+  figures: []
+- name: 托斯卡纳体
+  name_en: Tuscan
+  names_in_text:
+  - 托斯卡纳体
+  - Tuscan
+  type_hint: term
+  hint_by:
+  - 中文名+括号英文名
+  segments:
+  - c08.s48.p04
+  lines:
+  - 515
+  sample_sentence: 除了基本的字体外，19世纪早期的字型铸造厂创造了许多新奇的字体，其数量随着时间的推移急剧增长。
+  mentions: 1
+  status: candidate
+  figures: []
+- name: 托马斯·比威克
+  name_en: ''
+  names_in_text:
+  - 托马斯·比威克
+  type_hint: work
+  hint_by:
+  - 图版图8.09
+  segments: []
+  lines:
+  - 429
+  sample_sentence: 托马斯·比威克，“麻鹬”（The Curlew），摘自《英国鸟类史》，1794—1804 年。
+  mentions: 1
+  status: candidate
+  figures:
+  - 图8.09
+- name: 托马斯·纽克曼
+  name_en: Thomas Newcomen
+  names_in_text:
+  - 托马斯·纽克曼
+  - Thomas Newcomen
+  type_hint: person
+  hint_by:
+  - 中文名+括号英文名+生卒年1663—1729
+  segments:
+  - c08.s01.p03
+  lines:
+  - 20
+  sample_sentence: 作为一名铁匠和五金商，托马斯·纽克曼（Thomas Newcomen, 1663—1729年）发明了一种原始的抽水机，之后经詹姆斯·瓦特（1736—1819年）
+  mentions: 1
+  status: candidate
+  figures: []
+- name: 托马斯·齐本德尔（Thomas Chippendale）
+  name_en: ''
+  names_in_text:
+  - 托马斯·齐本德尔（Thomas Chippendale）
+  type_hint: work
+  hint_by:
+  - 图版图8.04
+  segments: []
+  lines:
+  - 84
+  sample_sentence: 托马斯·齐本德尔（Thomas Chippendale），中国风橱柜，1768—1778 年。
+  mentions: 1
+  status: candidate
+  figures:
+  - 图8.04
+- name: 拿破仑·波拿巴
+  name_en: Napoleon Bonaparte
+  names_in_text:
+  - 拿破仑·波拿巴
+  - Napoleon Bonaparte
+  type_hint: person
+  hint_by:
+  - 中文名+括号英文名
+  segments:
+  - c08.s45.p24
+  lines:
+  - 457
+  sample_sentence: 第二类印刷字体是粗体拉丁体或埃及体，这在索恩的竞争对手文森特·费金斯（Vincent Figgins, 1766—1844年）1815年的样本书中首次出现。
+  mentions: 1
+  status: candidate
+  figures: []
+- name: 政治家亨利·克莱
+  name_en: Henry Clay
+  names_in_text:
+  - 政治家亨利·克莱
+  - Henry Clay
+  type_hint: person
+  hint_by:
+  - 中文名+括号英文名
+  segments:
+  - c08.s61.p09
+  lines:
+  - 724
+  sample_sentence: 与博尔顿和威治伍德相同，惠特尼的设计理念贯穿了整个生产流程，并反映到产品的最终形态上。
+  mentions: 1
+  status: candidate
+  figures: []
+- name: 教授约翰·戈特利布·格奥尔基
+  name_en: Johann Gottlieb Georgi
+  names_in_text:
+  - 教授约翰·戈特利布·格奥尔基
+  - Johann Gottlieb Georgi
+  type_hint: person
+  hint_by:
+  - 中文名+括号英文名+生卒年1729—1802
+  segments:
+  - c08.s59.p03
+  lines:
+  - 667
+  sample_sentence: 俄罗斯发展工业及设计行业的目的并不再是为了满足新消费社会的需求。
+  mentions: 1
+  status: candidate
+  figures: []
+- name: 文森特·费金斯
+  name_en: ''
+  names_in_text:
+  - 文森特·费金斯
+  type_hint: work
+  hint_by:
+  - 图版图8.11
+  segments: []
+  lines:
+  - 452
+  sample_sentence: 文森特·费金斯，四行十二点字体古埃及语。
+  mentions: 1
+  status: candidate
+  figures:
+  - 图8.11
+- name: 斯坦伯格
+  name_en: S.H. Steinberg
+  names_in_text:
+  - 斯坦伯格
+  - S.H. Steinberg
+  type_hint: term
+  hint_by:
+  - 中文名+括号英文名
+  segments:
+  - c08.s64.p03
+  lines:
+  - 807
+  sample_sentence: '(A History of Graphic Design)，弗兰克·普雷斯布雷(Frank Prebsbrey)的《广告的发展和历史》(The History '
+  mentions: 1
+  status: candidate
+  figures: []
+- name: 斯坦霍普
+  name_en: Stanhope
+  names_in_text:
+  - 斯坦霍普
+  - Stanhope
+  type_hint: term
+  hint_by:
+  - 中文名+括号英文名
+  segments:
+  - c08.s50.p02
+  lines:
+  - 540
+  sample_sentence: 1800年使用的印刷设备与早期印刷匠使用的木质手动印刷机差别不大。
+  mentions: 1
+  status: candidate
+  figures: []
+- name: 斯塔福德郡
+  name_en: Staffordshire
+  names_in_text:
+  - 斯塔福德郡
+  - Staffordshire
+  type_hint: term
+  hint_by:
+  - 中文名+括号英文名
+  segments:
+  - c08.s01.p26
+  lines:
+  - 93
+  sample_sentence: 为了满足新中产阶级对于家具日益增长的需求，装饰花瓶、银质餐盘和瓷质餐具等其他家居用具的制造商也发现了现成的市场。
+  mentions: 1
+  status: candidate
+  figures: []
+- name: 斯塔福德郡建立伊特鲁里亚工厂
+  name_en: Etruria
+  names_in_text:
+  - 斯塔福德郡建立伊特鲁里亚工厂
+  - Etruria
+  type_hint: term
+  hint_by:
+  - 中文名+括号英文名
+  segments:
+  - c08.s01.p35
+  lines:
+  - 122
+  sample_sentence: 威治伍德在斯塔福德郡建立伊特鲁里亚工厂（Etruria），生产装饰器具并最终扩展到了全部产品。
+  mentions: 1
+  status: candidate
+  figures: []
+- name: 斯托克顿
+  name_en: Stockton
+  names_in_text:
+  - 斯托克顿
+  - Stockton
+  type_hint: term
+  hint_by:
+  - 中文名+括号英文名
+  segments:
+  - c08.s01.p10
+  lines:
+  - 42
+  sample_sentence: 和特里维西克一样，乔治·史蒂芬孙缺乏机械和工程学的正式训练。
+  mentions: 1
+  status: candidate
+  figures: []
+- name: 新古典主义风格
+  name_en: Neo-Classicism
+  names_in_text:
+  - 新古典主义风格
+  - Neo-Classicism
+  type_hint: person
+  hint_by:
+  - 中文名+括号英文名
+  segments:
+  - c08.s01.p20
+  lines:
+  - 70
+  sample_sentence: 18 至 19 世纪早期，家具风格形式多样且不拘一格。
+  mentions: 1
+  status: candidate
+  figures: []
+- name: 新技术
+  name_en: ''
+  names_in_text:
+  - 新技术
+  type_hint: procedure
+  hint_by:
+  - 词尾「技术」
+  segments:
+  - c08.s61.p16
+  lines:
+  - 746
+  sample_sentence: 美国首辆全尺寸蒸汽机车进口自英国，包括“史蒂芬孙与合伙人公司”于1831年引进的著名“约翰公牛号”（John Bull）。
+  mentions: 1
+  status: candidate
+  figures: []
+- name: 普拉姆
+  name_en: J.H. Plumb
+  names_in_text:
+  - 普拉姆
+  - J.H. Plumb
+  type_hint: term
+  hint_by:
+  - 中文名+括号英文名
+  segments:
+  - c08.s64.p02
+  lines:
+  - 805
+  sample_sentence: Design & Society from Wedgwood to IBM）。
+  mentions: 1
+  status: candidate
+  figures: []
+- name: 曼彻斯特
+  name_en: Manchester
+  names_in_text:
+  - 曼彻斯特
+  - Manchester
+  type_hint: term
+  hint_by:
+  - 中文名+括号英文名
+  segments:
+  - c08.s61.p16
+  lines:
+  - 746
+  sample_sentence: 美国首辆全尺寸蒸汽机车进口自英国，包括“史蒂芬孙与合伙人公司”于1831年引进的著名“约翰公牛号”（John Bull）。
+  mentions: 1
+  status: candidate
+  figures: []
+- name: 木刻字体样本
+  name_en: ''
+  names_in_text:
+  - 木刻字体样本
+  type_hint: work
+  hint_by:
+  - 图版图8.25
+  segments: []
+  lines:
+  - 789
+  sample_sentence: 木刻字体样本，汉密尔顿制造公司，1899—1900 年。
+  mentions: 1
+  status: candidate
+  figures:
+  - 图8.25
+- name: 本杰明·辛格尔顿（Benjamin Singleton）
+  name_en: ''
+  names_in_text:
+  - 本杰明·辛格尔顿（Benjamin Singleton）
+  type_hint: work
+  hint_by:
+  - 图版图8.24
+  segments: []
+  lines:
+  - 776
+  sample_sentence: 本杰明·辛格尔顿（Benjamin Singleton），《冲向堪萨斯》（Ho for Kansas），单面广告传单，1878年。
+  mentions: 1
+  status: candidate
+  figures:
+  - 图8.24
+- name: 机器工人
+  name_en: ''
+  names_in_text:
+  - 机器工人
+  type_hint: term
+  hint_by:
+  - 引号内术语
+  segments:
+  - c08.s01.p33
+  lines:
+  - 118
+  sample_sentence: 后来，威治伍德开始经营自己的生意，并改进了他最成功的产品之一——纯米色陶器。
+  mentions: 1
+  status: candidate
+  figures: []
+- name: 机械化技术
+  name_en: ''
+  names_in_text:
+  - 机械化技术
+  type_hint: procedure
+  hint_by:
+  - 词尾「技术」
+  segments:
+  - c08.s61.p10
+  lines:
+  - 726
+  sample_sentence: 当惠特尼为步枪的大规模生产而改良系统之时，其他制造商也向着同样的方向努力来生产其他种类产品。
+  mentions: 1
+  status: candidate
+  figures: []
+- name: 机械艺术
+  name_en: ''
+  names_in_text:
+  - 机械艺术
+  type_hint: term
+  hint_by:
+  - 引号内术语
+  segments:
+  - c08.s61.p21
+  lines:
+  - 764
+  sample_sentence: 这些国民自发性组织表明，当时的人们普遍意识到发明和创业是一条通往财富的有效途径。
+  mentions: 1
+  status: candidate
+  figures: []
+- name: 查尔斯·克里桑（Charles Cressent）
+  name_en: ''
+  names_in_text:
+  - 查尔斯·克里桑（Charles Cressent）
+  type_hint: work
+  hint_by:
+  - 图版图8.14
+  segments: []
+  lines:
+  - 570
+  sample_sentence: 查尔斯·克里桑（Charles Cressent），松木和橡木饰面的洗脸台，约 1745—1749 年。
+  mentions: 1
+  status: candidate
+  figures:
+  - 图8.14
+- name: 查尔斯·威尔逊·皮尔
+  name_en: Charles Wilson Peale
+  names_in_text:
+  - 查尔斯·威尔逊·皮尔
+  - Charles Wilson Peale
+  type_hint: person
+  hint_by:
+  - 中文名+括号英文名
+  segments:
+  - c08.s61.p16
+  lines:
+  - 746
+  sample_sentence: 美国首辆全尺寸蒸汽机车进口自英国，包括“史蒂芬孙与合伙人公司”于1831年引进的著名“约翰公牛号”（John Bull）。
+  mentions: 1
+  status: candidate
+  figures: []
+- name: 棉花生产技术
+  name_en: ''
+  names_in_text:
+  - 棉花生产技术
+  type_hint: procedure
+  hint_by:
+  - 词尾「技术」
+  segments:
+  - c08.s61.p05
+  lines:
+  - 708
+  sample_sentence: 发明创造作为一种企业行为，其价值受到新政府的重视。
+  mentions: 1
+  status: candidate
+  figures: []
+- name: 概念型广告
+  name_en: ''
+  names_in_text:
+  - 概念型广告
+  type_hint: term
+  hint_by:
+  - 引号内术语
+  segments:
+  - c08.s45.p15
+  lines:
+  - 420
+  sample_sentence: 生产鞋油的沃伦（Warren）公司发起的广告攻势是这些局限的一个例外。
+  mentions: 1
+  status: candidate
+  figures: []
+- name: 正如威廉·邓拉普
+  name_en: Willian Dunlap
+  names_in_text:
+  - 正如威廉·邓拉普
+  - Willian Dunlap
+  type_hint: person
+  hint_by:
+  - 中文名+括号英文名
+  segments:
+  - c08.s61.p21
+  lines:
+  - 764
+  sample_sentence: 这些国民自发性组织表明，当时的人们普遍意识到发明和创业是一条通往财富的有效途径。
+  mentions: 1
+  status: candidate
+  figures: []
+- name: 殖民地时期
+  name_en: ''
+  names_in_text:
+  - 殖民地时期
+  type_hint: term
+  hint_by:
+  - 词尾「时期」
+  segments:
+  - c08.s61.p15
+  lines:
+  - 736
+  sample_sentence: 在美国国土面积广大，而且城市间商品运输和人员流动的需求日益增长的情况下，美国发明家和企业家在交通运输领域也纷纷抢占先机。
+  mentions: 1
+  status: candidate
+  figures: []
+- name: 水晶宫
+  name_en: Crystal Palace
+  names_in_text:
+  - 水晶宫
+  - Crystal Palace
+  type_hint: person
+  hint_by:
+  - 中文名+括号英文名
+  segments:
+  - c08.s52.p06
+  lines:
+  - 579
+  sample_sentence: 无论是路易十五还是其继任者路易十六，他 们都没有路易十四统治时期科博特那样坚决果断的大臣来推进工业化进程。
+  mentions: 1
+  status: candidate
+  figures: []
+- name: 沃伦
+  name_en: Warren
+  names_in_text:
+  - 沃伦
+  - Warren
+  type_hint: term
+  hint_by:
+  - 中文名+括号英文名
+  segments:
+  - c08.s45.p15
+  lines:
+  - 420
+  sample_sentence: 生产鞋油的沃伦（Warren）公司发起的广告攻势是这些局限的一个例外。
+  mentions: 1
+  status: candidate
+  figures: []
+- name: 沃伦·查普尔
+  name_en: Warren Chappell
+  names_in_text:
+  - 沃伦·查普尔
+  - Warren Chappell
+  type_hint: person
+  hint_by:
+  - 中文名+括号英文名
+  segments:
+  - c08.s64.p02
+  lines:
+  - 805
+  sample_sentence: Design & Society from Wedgwood to IBM）。
+  mentions: 1
+  status: candidate
+  figures: []
+- name: 法国启蒙运动中伏尔泰
+  name_en: Voltaire
+  names_in_text:
+  - 法国启蒙运动中伏尔泰
+  - Voltaire
+  type_hint: term
+  hint_by:
+  - 中文名+括号英文名
+  segments:
+  - c08.s52.p04
+  lines:
+  - 564
+  sample_sentence: 图案设计体现了各种奇思妙想，古怪的动物和外域植物占据了装饰表面。
+  mentions: 1
+  status: candidate
+  figures: []
+- name: 法国路易十六时期
+  name_en: ''
+  names_in_text:
+  - 法国路易十六时期
+  type_hint: term
+  hint_by:
+  - 词尾「时期」
+  segments:
+  - c08.s52.p05
+  lines:
+  - 577
+  sample_sentence: 法国奢华家具的生产需要许多不同工种的工匠相互配合。
+  mentions: 1
+  status: candidate
+  figures: []
+- name: 源自历史学家阿诺尔德·汤因
+  name_en: Arnold Toynbee
+  names_in_text:
+  - 源自历史学家阿诺尔德·汤因
+  - Arnold Toynbee
+  type_hint: person
+  hint_by:
+  - 中文名+括号英文名
+  segments:
+  - c08.s01.p01
+  lines:
+  - 5
+  sample_sentence: “工业革命”一词的广泛应用源自历史学家阿诺尔德·汤因比（Arnold Toynbee）。
+  mentions: 1
+  status: candidate
+  figures: []
+- name: 潘尼达伦铁矿场
+  name_en: Penydaren Ironworks
+  names_in_text:
+  - 潘尼达伦铁矿场
+  - Penydaren Ironworks
+  type_hint: person
+  hint_by:
+  - 中文名+括号英文名
+  segments:
+  - c08.s01.p08
+  lines:
+  - 30
+  sample_sentence: 直到1860年，随着工业革命发展势头的壮大，科学技术才开始系统地应用于解决经济生产问题。
+  mentions: 1
+  status: candidate
+  figures: []
+- name: 澳大利亚维多利亚州
+  name_en: ''
+  names_in_text:
+  - 澳大利亚维多利亚州
+  type_hint: place
+  hint_by:
+  - 地名后缀「州」
+  segments:
+  - c08.s01.p14
+  lines:
+  - 50
+  sample_sentence: 除了发明家和机械师，训练有素的工程师也做出了贡献，例如伊桑巴德·金德姆·布鲁内尔（Isambard Kingdom Brunel, 1806—1859年）在英国
+  mentions: 1
+  status: candidate
+  figures: []
+- name: 爱德华·卢西·史密斯
+  name_en: Edward Lucie-Smith
+  names_in_text:
+  - 爱德华·卢西·史密斯
+  - Edward Lucie-Smith
+  type_hint: person
+  hint_by:
+  - 中文名+括号英文名
+  segments:
+  - c08.s64.p02
+  lines:
+  - 805
+  sample_sentence: Design & Society from Wedgwood to IBM）。
+  mentions: 1
+  status: candidate
+  figures: []
+- name: 爱德华兹
+  name_en: Clive D. Edwards
+  names_in_text:
+  - 爱德华兹
+  - Clive D. Edwards
+  type_hint: person
+  hint_by:
+  - 中文名+括号英文名
+  segments:
+  - c08.s64.p02
+  lines:
+  - 805
+  sample_sentence: Design & Society from Wedgwood to IBM）。
+  mentions: 1
+  status: candidate
+  figures: []
+- name: 爱德华多·汉密尔顿
+  name_en: J. Edward Hamilton
+  names_in_text:
+  - 爱德华多·汉密尔顿
+  - J. Edward Hamilton
+  type_hint: person
+  hint_by:
+  - 中文名+括号英文名
+  segments:
+  - c08.s62.p09
+  lines:
+  - 795
+  sample_sentence: 在威尔斯、J. 爱德华多·汉密尔顿（J. Edward Hamilton）和其他制造商推出的早期活字目录中，他们的字体设计特征深受英国展示型字体的影响，但随着美
+  mentions: 1
+  status: candidate
+  figures: []
+- name: 爱德华多·皮斯
+  name_en: Edward Pease
+  names_in_text:
+  - 爱德华多·皮斯
+  - Edward Pease
+  type_hint: person
+  hint_by:
+  - 中文名+括号英文名+生卒年1767—1858
+  segments:
+  - c08.s01.p10
+  lines:
+  - 42
+  sample_sentence: 和特里维西克一样，乔治·史蒂芬孙缺乏机械和工程学的正式训练。
+  mentions: 1
+  status: candidate
+  figures: []
+- name: 珍妮纺纱机
+  name_en: ''
+  names_in_text:
+  - 珍妮纺纱机
+  type_hint: work
+  hint_by:
+  - 图版图8.01
+  segments: []
+  lines:
+  - 13
+  sample_sentence: 珍妮纺纱机，1764 年。
+  mentions: 1
+  status: candidate
+  figures:
+  - 图8.01
+- name: 理查德·特里维西克
+  name_en: ''
+  names_in_text:
+  - 理查德·特里维西克
+  type_hint: work
+  hint_by:
+  - 图版图8.02
+  segments: []
+  lines:
+  - 38
+  sample_sentence: 理查德·特里维西克，煤溪谷蒸汽火车头，1803 年。
+  mentions: 1
+  status: candidate
+  figures:
+  - 图8.02
+- name: 理查德·阿克莱特
+  name_en: Richard Arkwright
+  names_in_text:
+  - 理查德·阿克莱特
+  - Richard Arkwright
+  type_hint: person
+  hint_by:
+  - 中文名+括号英文名+生卒年1732—1792
+  segments:
+  - c08.s01.p04
+  lines:
+  - 22
+  sample_sentence: 1760年左右，数个新发明引发了生产力的一次巨大飞跃。
+  mentions: 1
+  status: candidate
+  figures: []
+- name: 瓦尔鲍姆
+  name_en: Walbaum
+  names_in_text:
+  - 瓦尔鲍姆
+  - Walbaum
+  type_hint: term
+  hint_by:
+  - 中文名+括号英文名
+  segments:
+  - c08.s56.p01
+  lines:
+  - 644
+  sample_sentence: 略早的瓦尔鲍姆（Walbaum）字体设计跟比德迈厄风格一样都借鉴了古典主义，该字体可能是19世纪德国的主流字体。
+  mentions: 1
+  status: candidate
+  figures: []
+- name: 生产技术
+  name_en: ''
+  names_in_text:
+  - 生产技术
+  type_hint: procedure
+  hint_by:
+  - 词尾「技术」
+  segments:
+  - c08.s62.p10
+  lines:
+  - 797
+  sample_sentence: 木刻活字设计师们在创造字体时拥有极大的自由，究其原因是其生产技术非常简单。
+  mentions: 1
+  status: candidate
+  figures: []
+- name: 畸形字体
+  name_en: ''
+  names_in_text:
+  - 畸形字体
+  type_hint: term
+  hint_by:
+  - 引号内术语
+  segments:
+  - c08.s48.p03
+  lines:
+  - 513
+  sample_sentence: 印刷字体的第三种创新是19世纪早期的无衬线字体，即仅由无衬线的字母构成。
+  mentions: 1
+  status: candidate
+  figures: []
+- name: 白线
+  name_en: ''
+  names_in_text:
+  - 白线
+  type_hint: term
+  hint_by:
+  - 引号内术语
+  segments:
+  - c08.s45.p02
+  lines:
+  - 388
+  sample_sentence: 在跟从铜版雕工做学徒期间，比威克发明了一种技艺，即用称为“錾刀”的锋利雕刻工具来处理木头粗糙的根部纹路。
+  mentions: 1
+  status: candidate
+  figures: []
+- name: 皇室成员伊丽莎白·邓普顿夫人
+  name_en: Lady Elizabeth Templeton
+  names_in_text:
+  - 皇室成员伊丽莎白·邓普顿夫人
+  - Lady Elizabeth Templeton
+  type_hint: person
+  hint_by:
+  - 中文名+括号英文名+生卒年1747—1823
+  segments:
+  - c08.s01.p36
+  lines:
+  - 124
+  sample_sentence: 据一名学者称，威治伍德的合伙人班特雷对于新古典主义有严重的偏见。
+  mentions: 1
+  status: candidate
+  figures: []
+- name: 皮埃尔·西蒙·富尼尔·勒·热纳
+  name_en: ''
+  names_in_text:
+  - 皮埃尔·西蒙·富尼尔·勒·热纳
+  type_hint: work
+  hint_by:
+  - 图版图8.16
+  segments: []
+  lines:
+  - 609
+  sample_sentence: 皮埃尔·西蒙·富尼尔·勒·热纳，《排版指南》，1764 年。
+  mentions: 1
+  status: candidate
+  figures:
+  - 图8.16
+- name: 益美国工业
+  name_en: ''
+  names_in_text:
+  - 益美国工业
+  type_hint: procedure
+  hint_by:
+  - 词尾「工业」
+  segments:
+  - c08.s61.p20
+  lines:
+  - 762
+  sample_sentence: 18世纪晚期至19世纪早期，惠特尼、特里、柯尔特、麦克尔米克、富尔顿和美国其他以发明成功起家的企业家们都借鉴了英国瓦特、博尔顿和威治伍德建立起来的创业范本。
+  mentions: 1
+  status: candidate
+  figures: []
+- name: 盲文字板
+  name_en: ''
+  names_in_text:
+  - 盲文字板
+  type_hint: work
+  hint_by:
+  - 图版图8.17
+  segments: []
+  lines:
+  - 624
+  sample_sentence: 盲文字板，年代不详。
+  mentions: 1
+  status: candidate
+  figures:
+  - 图8.17
+- name: 磨坊
+  name_en: ''
+  names_in_text:
+  - 磨坊
+  type_hint: term
+  hint_by:
+  - 引号内术语
+  segments:
+  - c08.s01.p04
+  lines:
+  - 22
+  sample_sentence: 1760年左右，数个新发明引发了生产力的一次巨大飞跃。
+  mentions: 1
+  status: candidate
+  figures: []
+- name: 神学家约瑟夫·普利斯特里
+  name_en: Joseph Priestley
+  names_in_text:
+  - 神学家约瑟夫·普利斯特里
+  - Joseph Priestley
+  type_hint: person
+  hint_by:
+  - 中文名+括号英文名+生卒年1733—1804
+  segments:
+  - c08.s49.p01
+  lines:
+  - 523
+  sample_sentence: 借势科技进步、贸易扩张和政治参与的拓展，人们需要一种展示科学、经济和社会数据的新方法。
+  mentions: 1
+  status: candidate
+  figures: []
+- name: 科学家德米特里·维诺格拉多夫
+  name_en: Dmitri Vinogradov
+  names_in_text:
+  - 科学家德米特里·维诺格拉多夫
+  - Dmitri Vinogradov
+  type_hint: person
+  hint_by:
+  - 中文名+括号英文名+生卒年1720—1758
+  segments:
+  - c08.s59.p03
+  lines:
+  - 667
+  sample_sentence: 俄罗斯发展工业及设计行业的目的并不再是为了满足新消费社会的需求。
+  mentions: 1
+  status: candidate
+  figures: []
+- name: 科学技术
+  name_en: ''
+  names_in_text:
+  - 科学技术
+  type_hint: procedure
+  hint_by:
+  - 词尾「技术」
+  segments:
+  - c08.s01.p08
+  lines:
+  - 30
+  sample_sentence: 直到1860年，随着工业革命发展势头的壮大，科学技术才开始系统地应用于解决经济生产问题。
+  mentions: 1
+  status: candidate
+  figures: []
+- name: 程师马克·伊桑巴德·布鲁内尔
+  name_en: Marc Isambard Brunel
+  names_in_text:
+  - 程师马克·伊桑巴德·布鲁内尔
+  - Marc Isambard Brunel
+  type_hint: person
+  hint_by:
+  - 中文名+括号英文名+生卒年1769—1849
+  segments:
+  - c08.s01.p14
+  lines:
+  - 50
+  sample_sentence: 除了发明家和机械师，训练有素的工程师也做出了贡献，例如伊桑巴德·金德姆·布鲁内尔（Isambard Kingdom Brunel, 1806—1859年）在英国
+  mentions: 1
+  status: candidate
+  figures: []
+- name: 第一届世界工业
+  name_en: ''
+  names_in_text:
+  - 第一届世界工业
+  type_hint: procedure
+  hint_by:
+  - 词尾「工业」
+  segments:
+  - c08.s52.p06
+  lines:
+  - 579
+  sample_sentence: 无论是路易十五还是其继任者路易十六，他 们都没有路易十四统治时期科博特那样坚决果断的大臣来推进工业化进程。
+  mentions: 1
+  status: candidate
+  figures: []
+- name: 第一届官方工业
+  name_en: ''
+  names_in_text:
+  - 第一届官方工业
+  type_hint: procedure
+  hint_by:
+  - 词尾「工业」
+  segments:
+  - c08.s52.p06
+  lines:
+  - 579
+  sample_sentence: 无论是路易十五还是其继任者路易十六，他 们都没有路易十四统治时期科博特那样坚决果断的大臣来推进工业化进程。
+  mentions: 1
+  status: candidate
+  figures: []
+- name: 系统
+  name_en: ''
+  names_in_text:
+  - 系统
+  type_hint: term
+  hint_by:
+  - 引号内术语
+  segments:
+  - c08.s61.p09
+  lines:
+  - 724
+  sample_sentence: 与博尔顿和威治伍德相同，惠特尼的设计理念贯穿了整个生产流程，并反映到产品的最终形态上。
+  mentions: 1
+  status: candidate
+  figures: []
+- name: 约书亚·威治伍德
+  name_en: Josiah Wedgwood
+  names_in_text:
+  - 约书亚·威治伍德
+  - Josiah Wedgwood
+  type_hint: person
+  hint_by:
+  - 中文名+括号英文名
+  segments:
+  - c08.s01.p26
+  lines:
+  - 93
+  sample_sentence: 为了满足新中产阶级对于家具日益增长的需求，装饰花瓶、银质餐盘和瓷质餐具等其他家居用具的制造商也发现了现成的市场。
+  mentions: 1
+  status: candidate
+  figures: []
+- name: 约瑟夫·丹豪瑟
+  name_en: Joseph Danhauser
+  names_in_text:
+  - 约瑟夫·丹豪瑟
+  - Joseph Danhauser
+  type_hint: person
+  hint_by:
+  - 中文名+括号英文名+生卒年1780—1829
+  segments:
+  - c08.s55.p02
+  lines:
+  - 640
+  sample_sentence: 这片区域的家具制造中心是奥地利的首都维也纳，而比德迈厄家具在德国北部和南部也有制造厂。
+  mentions: 1
+  status: candidate
+  figures: []
+- name: 约瑟夫·杰克逊
+  name_en: Joseph Jackson
+  names_in_text:
+  - 约瑟夫·杰克逊
+  - Joseph Jackson
+  type_hint: person
+  hint_by:
+  - 中文名+括号英文名+生卒年1733—1792
+  segments:
+  - c08.s45.p19
+  lines:
+  - 437
+  sample_sentence: 广告形式从商店传单转变成海报，这要求印刷字体更适合鼓噪宣传，即字母应比传统书籍的印刷字体更大且更富创意。
+  mentions: 1
+  status: candidate
+  figures: []
+- name: 约翰·克莱德·奥斯瓦尔德
+  name_en: John Clyde Oswald
+  names_in_text:
+  - 约翰·克莱德·奥斯瓦尔德
+  - John Clyde Oswald
+  type_hint: person
+  hint_by:
+  - 中文名+括号英文名
+  segments:
+  - c08.s64.p03
+  lines:
+  - 807
+  sample_sentence: '(A History of Graphic Design)，弗兰克·普雷斯布雷(Frank Prebsbrey)的《广告的发展和历史》(The History '
+  mentions: 1
+  status: candidate
+  figures: []
+- name: 约翰·巴斯克维尔
+  name_en: ''
+  names_in_text:
+  - 约翰·巴斯克维尔
+  type_hint: work
+  hint_by:
+  - 图版图8.08
+  segments: []
+  lines:
+  - 406
+  sample_sentence: 约翰·巴斯克维尔，维吉尔田园诗集（《牧歌》《农事诗集》和《埃涅阿斯纪》），维吉尔，扉页，1757 年。
+  mentions: 1
+  status: candidate
+  figures:
+  - 图8.08
+- name: 约翰·布鲁尔
+  name_en: John Brewer
+  names_in_text:
+  - 约翰·布鲁尔
+  - John Brewer
+  type_hint: person
+  hint_by:
+  - 中文名+括号英文名
+  segments:
+  - c08.s64.p02
+  lines:
+  - 805
+  sample_sentence: Design & Society from Wedgwood to IBM）。
+  mentions: 1
+  status: candidate
+  figures: []
+- name: 约翰·弗拉克斯曼
+  name_en: ''
+  names_in_text:
+  - 约翰·弗拉克斯曼
+  type_hint: work
+  hint_by:
+  - 图版图8.06
+  segments: []
+  lines:
+  - 130
+  sample_sentence: 约翰·弗拉克斯曼，《舞蹈时刻》，粗陶器，约书亚·威治伍德与其子，英国，约 1776—1778 年。
+  mentions: 1
+  status: candidate
+  figures:
+  - 图8.06
+- name: 约翰·福瑟吉尔
+  name_en: John Fothergill
+  names_in_text:
+  - 约翰·福瑟吉尔
+  - John Fothergill
+  type_hint: person
+  hint_by:
+  - 中文名+括号英文名+生卒年1730—1782
+  segments:
+  - c08.s01.p27
+  lines:
+  - 95
+  sample_sentence: 到了1750年，伯明翰成为纽扣、带扣、扣钩等金属“小玩意儿”的生产中心。
+  mentions: 1
+  status: candidate
+  figures: []
+- name: 约翰·路易斯
+  name_en: John Louis
+  names_in_text:
+  - 约翰·路易斯
+  - John Louis
+  type_hint: person
+  hint_by:
+  - 中文名+括号英文名
+  segments:
+  - c08.s64.p02
+  lines:
+  - 805
+  sample_sentence: Design & Society from Wedgwood to IBM）。
+  mentions: 1
+  status: candidate
+  figures: []
+- name: 约翰公牛号
+  name_en: ''
+  names_in_text:
+  - 约翰公牛号
+  type_hint: term
+  hint_by:
+  - 引号内术语
+  segments:
+  - c08.s61.p16
+  lines:
+  - 746
+  sample_sentence: 美国首辆全尺寸蒸汽机车进口自英国，包括“史蒂芬孙与合伙人公司”于1831年引进的著名“约翰公牛号”（John Bull）。
+  mentions: 1
+  status: candidate
+  figures: []
+- name: 纽卡斯尔
+  name_en: Newcastle
+  names_in_text:
+  - 纽卡斯尔
+  - Newcastle
+  type_hint: term
+  hint_by:
+  - 中文名+括号英文名
+  segments:
+  - c08.s01.p10
+  lines:
+  - 42
+  sample_sentence: 和特里维西克一样，乔治·史蒂芬孙缺乏机械和工程学的正式训练。
+  mentions: 1
+  status: candidate
+  figures: []
+- name: 线性算法
+  name_en: ''
+  names_in_text:
+  - 线性算法
+  type_hint: term
+  hint_by:
+  - 引号内术语
+  segments:
+  - c08.s49.p02
+  lines:
+  - 525
+  sample_sentence: 如历史学家詹姆斯·R.贝尼格（James R Beniger）和多罗西·L.罗宾（Dorothy L. Robyn）所指出的那样，时间线方法深刻地影响了威廉·普
+  mentions: 1
+  status: candidate
+  figures: []
+- name: 细木工
+  name_en: Menuisiers
+  names_in_text:
+  - 细木工
+  - Menuisiers
+  type_hint: term
+  hint_by:
+  - 中文名+括号英文名
+  segments:
+  - c08.s52.p05
+  lines:
+  - 577
+  sample_sentence: 法国奢华家具的生产需要许多不同工种的工匠相互配合。
+  mentions: 1
+  status: candidate
+  figures: []
+- name: 统治时期
+  name_en: ''
+  names_in_text:
+  - 统治时期
+  type_hint: term
+  hint_by:
+  - 词尾「时期」
+  segments:
+  - c08.s52.p01
+  lines:
+  - 558
+  sample_sentence: 鉴于英国君主政体对于工业发展采取的不干涉政策，工程师、发明家、制造商和艺术家向设计师的转型都有着相当开放的空间；而法国君主和其朝廷对国家的持续统治，使得为企业发
+  mentions: 1
+  status: candidate
+  figures: []
+- name: 罗伯·罗伊·凯利
+  name_en: Rob Roy Kelly
+  names_in_text:
+  - 罗伯·罗伊·凯利
+  - Rob Roy Kelly
+  type_hint: person
+  hint_by:
+  - 中文名+括号英文名
+  segments:
+  - c08.s64.p03
+  lines:
+  - 807
+  sample_sentence: '(A History of Graphic Design)，弗兰克·普雷斯布雷(Frank Prebsbrey)的《广告的发展和历史》(The History '
+  mentions: 1
+  status: candidate
+  figures: []
+- name: 罗伯特·富尔顿
+  name_en: ''
+  names_in_text:
+  - 罗伯特·富尔顿
+  type_hint: work
+  hint_by:
+  - 图版图8.23
+  segments: []
+  lines:
+  - 756
+  sample_sentence: 罗伯特·富尔顿，“克莱蒙特号”，蒸汽轮船，约 1807 年。
+  mentions: 1
+  status: candidate
+  figures:
+  - 图8.23
+- name: 罗伯特·索恩
+  name_en: ''
+  names_in_text:
+  - 罗伯特·索恩
+  type_hint: work
+  hint_by:
+  - 图版图8.10
+  segments: []
+  lines:
+  - 444
+  sample_sentence: 罗伯特·索恩，粗黑体。
+  mentions: 1
+  status: candidate
+  figures:
+  - 图8.10
+- name: 罗马字母到圆润粗黑体
+  name_en: Fat Face
+  names_in_text:
+  - 罗马字母到圆润粗黑体
+  - Fat Face
+  type_hint: person
+  hint_by:
+  - 中文名+括号英文名
+  segments:
+  - c08.s45.p20
+  lines:
+  - 439
+  sample_sentence: 在户外广告海报广泛应用之前，科特罗找到了一种沙模铸造两英寸高金属字母的方法，这比卡斯隆和巴斯克维尔的字体大十倍以上。
+  mentions: 1
+  status: candidate
+  figures: []
+- name: 罗马田园诗诗人维吉尔
+  name_en: Virgil
+  names_in_text:
+  - 罗马田园诗诗人维吉尔
+  - Virgil
+  type_hint: term
+  hint_by:
+  - 中文名+括号英文名
+  segments:
+  - c08.s02.p04
+  lines:
+  - 147
+  sample_sentence: 巴斯克维尔在伯明翰度过了青年时期，他通过生产日式风格的涂漆和装饰物件获得了利润，并借此开设了自己的出版社。
+  mentions: 1
+  status: candidate
+  figures: []
+- name: 美国人约翰·菲奇
+  name_en: John Fitch
+  names_in_text:
+  - 美国人约翰·菲奇
+  - John Fitch
+  type_hint: person
+  hint_by:
+  - 中文名+括号英文名+生卒年1743—1798
+  segments:
+  - c08.s61.p18
+  lines:
+  - 750
+  sample_sentence: '1807年，即伊桑巴德·金德姆·布鲁内尔在英国以“大西方号”蒸汽船开启海洋航行新时代的30年前，美国艺术家和发明家罗伯特·富尔顿（Robert Fulton, '
+  mentions: 1
+  status: candidate
+  figures: []
+- name: 英国发明家威廉·赛明顿
+  name_en: William Symington
+  names_in_text:
+  - 英国发明家威廉·赛明顿
+  - William Symington
+  type_hint: person
+  hint_by:
+  - 中文名+括号英文名+生卒年1763—1831
+  segments:
+  - c08.s61.p18
+  lines:
+  - 750
+  sample_sentence: '1807年，即伊桑巴德·金德姆·布鲁内尔在英国以“大西方号”蒸汽船开启海洋航行新时代的30年前，美国艺术家和发明家罗伯特·富尔顿（Robert Fulton, '
+  mentions: 1
+  status: candidate
+  figures: []
+- name: 英国消费文化
+  name_en: ''
+  names_in_text:
+  - 英国消费文化
+  type_hint: procedure
+  hint_by:
+  - 词尾「文化」
+  segments:
+  - c08.s64.p02
+  lines:
+  - 805
+  sample_sentence: Design & Society from Wedgwood to IBM）。
+  mentions: 1
+  status: candidate
+  figures: []
+- name: 英国版画家威廉·荷加斯
+  name_en: William Hogarth
+  names_in_text:
+  - 英国版画家威廉·荷加斯
+  - William Hogarth
+  type_hint: person
+  hint_by:
+  - 中文名+括号英文名+生卒年1697—1764
+  segments:
+  - c08.s45.p18
+  lines:
+  - 435
+  sample_sentence: 英国版画家威廉·荷加斯（William Hogarth, 1697—1764年）是当时商店传单印刷雕刻工中的佼佼者之一，他的代表作是系列组画和讽刺版画《浪子回头
+  mentions: 1
+  status: candidate
+  figures: []
+- name: 英阿字体
+  name_en: ''
+  names_in_text:
+  - 英阿字体
+  type_hint: term
+  hint_by:
+  - 引号内术语
+  segments:
+  - c08.s02.p03
+  lines:
+  - 145
+  sample_sentence: 卡斯隆先于巴斯克维尔为英国工业时代创造了第一种字体。
+  mentions: 1
+  status: candidate
+  figures: []
+- name: 莱维特
+  name_en: T.R. Leavitt
+  names_in_text:
+  - 莱维特
+  - T.R. Leavitt
+  type_hint: term
+  hint_by:
+  - 中文名+括号英文名
+  segments:
+  - c08.s64.p03
+  lines:
+  - 807
+  sample_sentence: '(A History of Graphic Design)，弗兰克·普雷斯布雷(Frank Prebsbrey)的《广告的发展和历史》(The History '
+  mentions: 1
+  status: candidate
+  figures: []
+- name: 萨缪尔·柯尔特
+  name_en: ''
+  names_in_text:
+  - 萨缪尔·柯尔特
+  type_hint: work
+  hint_by:
+  - 图版图8.21
+  segments: []
+  lines:
+  - 718
+  sample_sentence: 萨缪尔·柯尔特，左轮手枪，1840 年。
+  mentions: 1
+  status: candidate
+  figures:
+  - 图8.21
+- name: 装饰
+  name_en: ''
+  names_in_text:
+  - 装饰
+  type_hint: term
+  hint_by:
+  - 引号内术语
+  segments:
+  - c08.s01.p34
+  lines:
+  - 120
+  sample_sentence: 1767年，威治伍德遇到了马修·博尔顿，意识到他是一名强劲的竞争对手，并称其为“英国第一制造商”。
+  mentions: 1
+  status: candidate
+  figures: []
+- name: 观点呈现型
+  name_en: ''
+  names_in_text:
+  - 观点呈现型
+  type_hint: term
+  hint_by:
+  - 引号内术语
+  segments:
+  - c08.s45.p15
+  lines:
+  - 420
+  sample_sentence: 生产鞋油的沃伦（Warren）公司发起的广告攻势是这些局限的一个例外。
+  mentions: 1
+  status: candidate
+  figures: []
+- name: 詹姆斯·哈格里夫斯
+  name_en: James Hargreave
+  names_in_text:
+  - 詹姆斯·哈格里夫斯
+  - James Hargreave
+  type_hint: person
+  hint_by:
+  - 中文名+括号英文名+生卒年1720—1778
+  segments:
+  - c08.s01.p04
+  lines:
+  - 22
+  sample_sentence: 1760年左右，数个新发明引发了生产力的一次巨大飞跃。
+  mentions: 1
+  status: candidate
+  figures: []
+- name: 詹姆斯·基普·芬奇
+  name_en: James Kip Finch
+  names_in_text:
+  - 詹姆斯·基普·芬奇
+  - James Kip Finch
+  type_hint: person
+  hint_by:
+  - 中文名+括号英文名
+  segments:
+  - c08.s64.p01
+  lines:
+  - 803
+  sample_sentence: 对工业革命的详尽描述借鉴了来自于不同作者的多篇文章，其中主要参考了伊莱克塔（Electa）设计史三部曲的第一卷《工业设计史·卷一：1750—1850年，工业革命
+  mentions: 1
+  status: candidate
+  figures: []
+- name: 詹姆斯·瓦特
+  name_en: James Watt
+  names_in_text:
+  - 詹姆斯·瓦特
+  - James Watt
+  type_hint: person
+  hint_by:
+  - 中文名+括号英文名
+  segments:
+  - c08.s01.p01
+  lines:
+  - 5
+  sample_sentence: “工业革命”一词的广泛应用源自历史学家阿诺尔德·汤因比（Arnold Toynbee）。
+  mentions: 1
+  status: candidate
+  figures: []
+- name: 设计师
+  name_en: ''
+  names_in_text:
+  - 设计师
+  type_hint: term
+  hint_by:
+  - 引号内术语
+  segments:
+  - c08.s61.p21
+  lines:
+  - 764
+  sample_sentence: 这些国民自发性组织表明，当时的人们普遍意识到发明和创业是一条通往财富的有效途径。
+  mentions: 1
+  status: candidate
+  figures: []
+- name: 诗人威廉·布莱克
+  name_en: William Blake
+  names_in_text:
+  - 诗人威廉·布莱克
+  - William Blake
+  type_hint: person
+  hint_by:
+  - 中文名+括号英文名
+  segments:
+  - c08.s01.p04
+  lines:
+  - 22
+  sample_sentence: 1760年左右，数个新发明引发了生产力的一次巨大飞跃。
+  mentions: 1
+  status: candidate
+  figures: []
+- name: 诗歌体
+  name_en: ''
+  names_in_text:
+  - 诗歌体
+  type_hint: term
+  hint_by:
+  - 引号内术语
+  segments:
+  - c08.s53.p02
+  lines:
+  - 597
+  sample_sentence: 三名研究菲利普·格朗让的皇家罗马体铅字的皇家凸模雕刻工中，路易斯·勒内·吕斯（Louis René Luce, 1695—1774年）是其中之一，他帮助皇室印刷
+  mentions: 1
+  status: candidate
+  figures: []
+- name: 谁能抓住我号
+  name_en: ''
+  names_in_text:
+  - 谁能抓住我号
+  type_hint: term
+  hint_by:
+  - 引号内术语
+  segments:
+  - c08.s01.p09
+  lines:
+  - 32
+  sample_sentence: 1808 年，特里维西克设计了一种改进型引擎，即曾在伦敦展示的“谁能抓住我号”（the Catch-Me-Who-Can），但他之后放弃了蒸汽引擎的研究，原因是
+  mentions: 1
+  status: candidate
+  figures: []
+- name: 贝尼格
+  name_en: James R Beniger
+  names_in_text:
+  - 贝尼格
+  - James R Beniger
+  type_hint: person
+  hint_by:
+  - 中文名+括号英文名
+  segments:
+  - c08.s49.p02
+  lines:
+  - 525
+  sample_sentence: 如历史学家詹姆斯·R.贝尼格（James R Beniger）和多罗西·L.罗宾（Dorothy L. Robyn）所指出的那样，时间线方法深刻地影响了威廉·普
+  mentions: 1
+  status: candidate
+  figures: []
+- name: 贝林格
+  name_en: James R. Beringer
+  names_in_text:
+  - 贝林格
+  - James R. Beringer
+  type_hint: person
+  hint_by:
+  - 中文名+括号英文名
+  segments:
+  - c08.s64.p03
+  lines:
+  - 807
+  sample_sentence: '(A History of Graphic Design)，弗兰克·普雷斯布雷(Frank Prebsbrey)的《广告的发展和历史》(The History '
+  mentions: 1
+  status: candidate
+  figures: []
+- name: 贾巴蒂斯塔·博多尼
+  name_en: ''
+  names_in_text:
+  - 贾巴蒂斯塔·博多尼
+  type_hint: work
+  hint_by:
+  - 图版图8.18
+  segments: []
+  lines:
+  - 658
+  sample_sentence: 贾巴蒂斯塔·博多尼，《排版指南》，1818 年。版权信息：Octavo Corp and the Bridwell Library, Southern Meth
+  mentions: 1
+  status: candidate
+  figures:
+  - 图8.18
+- name: 赛勒斯·麦克尔米克
+  name_en: Cyrus McCormicj
+  names_in_text:
+  - 赛勒斯·麦克尔米克
+  - Cyrus McCormicj
+  type_hint: person
+  hint_by:
+  - 中文名+括号英文名+生卒年1809—1884
+  segments:
+  - c08.s61.p13
+  lines:
+  - 732
+  sample_sentence: 1774—1834年）为一种使用标准化通用部件制造的铸铁犁申请了专利，而谷物收割机是一种更为节省劳动力的机器。
+  mentions: 1
+  status: candidate
+  figures:
+  - 图8.22
+- name: 路易十五时期
+  name_en: ''
+  names_in_text:
+  - 路易十五时期
+  type_hint: term
+  hint_by:
+  - 词尾「时期」
+  segments:
+  - c08.s52.p03
+  lines:
+  - 562
+  sample_sentence: 除了塞佛尔工厂制作的人物雕塑，路易十五和路易十六时期的洛可可风格还体现在卓越的家具制造工艺中。
+  mentions: 1
+  status: candidate
+  figures: []
+- name: 路易十六
+  name_en: Louis XV and Louis XVI
+  names_in_text:
+  - 路易十六
+  - Louis XV and Louis XVI
+  type_hint: person
+  hint_by:
+  - 中文名+括号英文名
+  segments:
+  - c08.s52.p01
+  lines:
+  - 558
+  sample_sentence: 鉴于英国君主政体对于工业发展采取的不干涉政策，工程师、发明家、制造商和艺术家向设计师的转型都有着相当开放的空间；而法国君主和其朝廷对国家的持续统治，使得为企业发
+  mentions: 1
+  status: candidate
+  figures: []
+- name: 路易十六时期
+  name_en: ''
+  names_in_text:
+  - 路易十六时期
+  type_hint: term
+  hint_by:
+  - 词尾「时期」
+  segments:
+  - c08.s52.p03
+  lines:
+  - 562
+  sample_sentence: 除了塞佛尔工厂制作的人物雕塑，路易十五和路易十六时期的洛可可风格还体现在卓越的家具制造工艺中。
+  mentions: 1
+  status: candidate
+  figures: []
+- name: 路易十六统治时期
+  name_en: ''
+  names_in_text:
+  - 路易十六统治时期
+  type_hint: term
+  hint_by:
+  - 词尾「时期」
+  segments:
+  - c08.s52.p03
+  lines:
+  - 562
+  sample_sentence: 除了塞佛尔工厂制作的人物雕塑，路易十五和路易十六时期的洛可可风格还体现在卓越的家具制造工艺中。
+  mentions: 1
+  status: candidate
+  figures: []
+- name: 路易十四统治时期
+  name_en: ''
+  names_in_text:
+  - 路易十四统治时期
+  type_hint: term
+  hint_by:
+  - 词尾「时期」
+  segments:
+  - c08.s52.p06
+  lines:
+  - 579
+  sample_sentence: 无论是路易十五还是其继任者路易十六，他 们都没有路易十四统治时期科博特那样坚决果断的大臣来推进工业化进程。
+  mentions: 1
+  status: candidate
+  figures: []
+- name: 路易斯·布莱叶
+  name_en: Louis Braille
+  names_in_text:
+  - 路易斯·布莱叶
+  - Louis Braille
+  type_hint: person
+  hint_by:
+  - 中文名+括号英文名+生卒年1809—1852
+  segments:
+  - c08.s53.p09
+  lines:
+  - 630
+  sample_sentence: 除了法国排版和书籍设计的优良传统，布莱叶发明的一套被普遍采用的盲人文字系统也是法国对于读写方面所做出的重要贡献。
+  mentions: 1
+  status: candidate
+  figures: []
+- name: 达灵顿
+  name_en: Darlington
+  names_in_text:
+  - 达灵顿
+  - Darlington
+  type_hint: term
+  hint_by:
+  - 中文名+括号英文名
+  segments:
+  - c08.s01.p10
+  lines:
+  - 42
+  sample_sentence: 和特里维西克一样，乔治·史蒂芬孙缺乏机械和工程学的正式训练。
+  mentions: 1
+  status: candidate
+  figures: []
+- name: 迈厄
+  name_en: ''
+  names_in_text:
+  - 迈厄
+  type_hint: term
+  hint_by:
+  - 引号内术语
+  segments:
+  - c08.s55.p01
+  lines:
+  - 638
+  sample_sentence: 与英国情况类似，中产阶级为新型制造型企业的出现提供了机遇，如为中产阶级设计和制造产品的家具工厂。
+  mentions: 1
+  status: candidate
+  figures: []
+- name: 迈耶斯
+  name_en: L.J. Mayers
+  names_in_text:
+  - 迈耶斯
+  - L.J. Mayers
+  type_hint: term
+  hint_by:
+  - 中文名+括号英文名
+  segments:
+  - c08.s64.p02
+  lines:
+  - 805
+  sample_sentence: Design & Society from Wedgwood to IBM）。
+  mentions: 1
+  status: candidate
+  figures: []
+- name: 还包括动物画师乔治·斯坦布斯
+  name_en: George Stubbs
+  names_in_text:
+  - 还包括动物画师乔治·斯坦布斯
+  - George Stubbs
+  type_hint: person
+  hint_by:
+  - 中文名+括号英文名+生卒年1724—1806
+  segments:
+  - c08.s01.p36
+  lines:
+  - 124
+  sample_sentence: 据一名学者称，威治伍德的合伙人班特雷对于新古典主义有严重的偏见。
+  mentions: 1
+  status: candidate
+  figures: []
+- name: 錾刀
+  name_en: ''
+  names_in_text:
+  - 錾刀
+  type_hint: term
+  hint_by:
+  - 引号内术语
+  segments:
+  - c08.s45.p02
+  lines:
+  - 388
+  sample_sentence: 在跟从铜版雕工做学徒期间，比威克发明了一种技艺，即用称为“錾刀”的锋利雕刻工具来处理木头粗糙的根部纹路。
+  mentions: 1
+  status: candidate
+  figures: []
+- name: 镌刻家约翰·弗拉克斯曼
+  name_en: John Flaxman
+  names_in_text:
+  - 镌刻家约翰·弗拉克斯曼
+  - John Flaxman
+  type_hint: person
+  hint_by:
+  - 中文名+括号英文名+生卒年1755—1826
+  segments:
+  - c08.s01.p36
+  lines:
+  - 124
+  sample_sentence: 据一名学者称，威治伍德的合伙人班特雷对于新古典主义有严重的偏见。
+  mentions: 1
+  status: candidate
+  figures: []
+- name: 阿米蒂奇
+  name_en: W. H. G. Armytage
+  names_in_text:
+  - 阿米蒂奇
+  - W. H. G. Armytage
+  type_hint: term
+  hint_by:
+  - 中文名+括号英文名
+  segments:
+  - c08.s64.p01
+  lines:
+  - 803
+  sample_sentence: 对工业革命的详尽描述借鉴了来自于不同作者的多篇文章，其中主要参考了伊莱克塔（Electa）设计史三部曲的第一卷《工业设计史·卷一：1750—1850年，工业革命
+  mentions: 1
+  status: candidate
+  figures: []
+- name: 阿莫斯克亚格
+  name_en: Amoskeag
+  names_in_text:
+  - 阿莫斯克亚格
+  - Amoskeag
+  type_hint: term
+  hint_by:
+  - 中文名+括号英文名
+  segments:
+  - c08.s61.p16
+  lines:
+  - 746
+  sample_sentence: 美国首辆全尺寸蒸汽机车进口自英国，包括“史蒂芬孙与合伙人公司”于1831年引进的著名“约翰公牛号”（John Bull）。
+  mentions: 1
+  status: candidate
+  figures: []
+- name: 陶器
+  name_en: ''
+  names_in_text:
+  - 陶器
+  type_hint: term
+  hint_by:
+  - 引号内术语
+  segments:
+  - c08.s01.p33
+  lines:
+  - 118
+  sample_sentence: 后来，威治伍德开始经营自己的生意，并改进了他最成功的产品之一——纯米色陶器。
+  mentions: 1
+  status: candidate
+  figures: []
+- name: 陶工托马斯·威尔登
+  name_en: Thomas Whieldon
+  names_in_text:
+  - 陶工托马斯·威尔登
+  - Thomas Whieldon
+  type_hint: person
+  hint_by:
+  - 中文名+括号英文名+生卒年1719—1795
+  segments:
+  - c08.s01.p32
+  lines:
+  - 116
+  sample_sentence: 威治伍德家族自从17世纪就开始从事陶器行业，他在很小的时候便接触了这个行业。
+  mentions: 1
+  status: candidate
+  figures: []
+- name: 雕刻品较木刻技术
+  name_en: ''
+  names_in_text:
+  - 雕刻品较木刻技术
+  type_hint: procedure
+  hint_by:
+  - 词尾「技术」
+  segments:
+  - c08.s45.p02
+  lines:
+  - 388
+  sample_sentence: 在跟从铜版雕工做学徒期间，比威克发明了一种技艺，即用称为“錾刀”的锋利雕刻工具来处理木头粗糙的根部纹路。
+  mentions: 1
+  status: candidate
+  figures: []
+- name: 青年时期
+  name_en: ''
+  names_in_text:
+  - 青年时期
+  type_hint: term
+  hint_by:
+  - 词尾「时期」
+  segments:
+  - c08.s02.p04
+  lines:
+  - 147
+  sample_sentence: 巴斯克维尔在伯明翰度过了青年时期，他通过生产日式风格的涂漆和装饰物件获得了利润，并借此开设了自己的出版社。
+  mentions: 1
+  status: candidate
+  figures: []
+- name: 革命时期
+  name_en: ''
+  names_in_text:
+  - 革命时期
+  type_hint: term
+  hint_by:
+  - 词尾「时期」
+  segments:
+  - c08.s64.p01
+  lines:
+  - 803
+  sample_sentence: 对工业革命的详尽描述借鉴了来自于不同作者的多篇文章，其中主要参考了伊莱克塔（Electa）设计史三部曲的第一卷《工业设计史·卷一：1750—1850年，工业革命
+  mentions: 1
+  status: candidate
+  figures: []
+- name: 领军人物罗斯·怀南思
+  name_en: Ross Winans
+  names_in_text:
+  - 领军人物罗斯·怀南思
+  - Ross Winans
+  type_hint: person
+  hint_by:
+  - 中文名+括号英文名+生卒年1796—1877
+  segments:
+  - c08.s61.p17
+  lines:
+  - 748
+  sample_sentence: 发动机的种型在18世纪中期以前较为固定，只是依据不同的发动机型号和动力在史蒂芬孙锅 炉和烟囱上做了些改变。
+  mentions: 1
+  status: candidate
+  figures: []
+- name: 马修·博尔顿与约翰·福瑟吉尔
+  name_en: ''
+  names_in_text:
+  - 马修·博尔顿与约翰·福瑟吉尔
+  type_hint: work
+  hint_by:
+  - 图版图8.05
+  segments: []
+  lines:
+  - 105
+  sample_sentence: 马修·博尔顿与约翰·福瑟吉尔, 萤石镀金广口水壶, 约 1772 年。
+  mentions: 1
+  status: candidate
+  figures:
+  - 图8.05
+- name: 马蒂亚斯·威廉·鲍德温
+  name_en: Matthias William Baldwin
+  names_in_text:
+  - 马蒂亚斯·威廉·鲍德温
+  - Matthias William Baldwin
+  type_hint: person
+  hint_by:
+  - 中文名+括号英文名+生卒年1795—1866
+  segments:
+  - c08.s61.p16
+  lines:
+  - 746
+  sample_sentence: 美国首辆全尺寸蒸汽机车进口自英国，包括“史蒂芬孙与合伙人公司”于1831年引进的著名“约翰公牛号”（John Bull）。
+  mentions: 1
+  status: candidate
+  figures: []
+- name: 高尔基
+  name_en: Georgi
+  names_in_text:
+  - 高尔基
+  - Georgi
+  type_hint: term
+  hint_by:
+  - 中文名+括号英文名
+  segments:
+  - c08.s59.p04
+  lines:
+  - 669
+  sample_sentence: 农民浪漫主义情怀在尼古拉·皮姆诺夫（Nikolai Pimenov, 1784—1833年）设计生产的瓷器餐具中有所体现，他于1809年至1831年间在皇家瓷器
+  mentions: 1
+  status: candidate
+  figures: []
+- name: 高教务委员会
+  name_en: Most Holy Synod
+  names_in_text:
+  - 高教务委员会
+  - Most Holy Synod
+  type_hint: person
+  hint_by:
+  - 中文名+括号英文名
+  segments:
+  - c08.s60.p02
+  lines:
+  - 686
+  sample_sentence: 彼得大帝的这一做法促进了文学作品的广泛传播，而相比宗教书籍，这些作品更关注大众世俗生活。
+  mentions: 1
+  status: candidate
+  figures: []
+- name: 黄铜俄式水壶
+  name_en: ''
+  names_in_text:
+  - 黄铜俄式水壶
+  type_hint: work
+  hint_by:
+  - 图版图8.19
+  segments: []
+  lines:
+  - 677
+  sample_sentence: 黄铜俄式水壶，图拉（Tula）泛京（Vankin）工厂，19世纪下半叶。
+  mentions: 1
+  status: candidate
+  figures:
+  - 图8.19

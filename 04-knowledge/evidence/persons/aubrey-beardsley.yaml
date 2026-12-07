@@ -1,0 +1,39 @@
+# 证据表 · aubrey-beardsley
+# 生成：scripts/build_evidence.py（evidence_id / source_id / source_span / original_quote 不要手改）
+# 手填：field =「<字段组>/<项目>」，claim_scope = 五级之一
+# 空 field 或空 claim_scope 视为未登记，check_evidence.py 报 E。
+schema_version: 1
+kind: evidence-table
+ku_id: persons/aubrey-beardsley.md
+ku_type: person
+doc_id: ch10-arts-crafts
+independence_group: book_ch10-arts-crafts
+evidence:
+- evidence_id: evd-aubrey-beardsley-001
+  field: 基本信息/身份
+  source_id: ch10-arts-crafts
+  source_span: L190
+  original_quote: 日本印刷品中修长的女性形象同样刺激了另一位英国插图家奥博利·比亚兹莱（Aubrey Beardsley, 1872—1898年），这位年轻艺术家给书籍、文学期刊以及明信片上所画的插图是19世纪70年代新色情的典型，这个时期有时被称作“紫色的十年”（the purple decade）。
+  claim_scope: basic_fact
+  accessed_date: null
+- evidence_id: evd-aubrey-beardsley-002
+  field: 创作过程/重要委托
+  source_id: ch10-arts-crafts
+  source_span: L192
+  original_quote: 比亚兹莱的第一个重要委托是在1893年，来自于出版商丹特（J.M.Dent），他热切希望将威廉·莫里斯的凯尔姆斯哥特印刷厂（Kelmscott Press）的书籍装饰风格用于大众读者的书籍中。
+  claim_scope: basic_fact
+  accessed_date: null
+- evidence_id: evd-aubrey-beardsley-003
+  field: 评价与研究/定位
+  source_id: ch10-arts-crafts
+  source_span: L192
+  original_quote: 尽管比亚兹莱在为托马斯·马洛礼爵士（Sir Tomas Malory）的中世纪传说《亚瑟王之死》（Le Morte d'Arthur）所绘制的插图中，以结实的黑色块与姿态优雅的细长线所形成的均衡开创了新形式的基础，但该书的整体设计却不过是莫里斯雕版印刷方法的模仿。
+  claim_scope: interpretive_claim
+  accessed_date: null
+- evidence_id: evd-aubrey-beardsley-004
+  field: 创作过程/其他作品
+  source_id: ch10-arts-crafts
+  source_span: L194
+  original_quote: 第二年，比亚兹莱在一个更为成功的项目奥斯卡·王尔德（Oscar Wilde）的剧作《莎乐美》（Salome）中与人合作，他负责绘制插图。
+  claim_scope: basic_fact
+  accessed_date: null

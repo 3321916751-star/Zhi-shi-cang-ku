@@ -1,0 +1,39 @@
+# 证据表 · aiga-50-books
+# 生成：scripts/build_evidence.py（evidence_id / source_id / source_span / original_quote 不要手改）
+# 手填：field =「<字段组>/<项目>」，claim_scope = 五级之一
+# 空 field 或空 claim_scope 视为未登记，check_evidence.py 报 E。
+schema_version: 1
+kind: evidence-table
+ku_id: institutions/aiga-50-books.md
+ku_type: institution
+doc_id: ch28-united-states
+independence_group: book_ch28-united-states
+evidence:
+- evidence_id: evd-aiga-50-books-001
+  field: 基本信息/性质
+  source_id: ch28-united-states
+  source_span: L1074
+  original_quote: 在纽约，美国平面艺术协会（AIGA）（见第17章）与“排版艺术协会”（STA）承担了同样的职责。
+  claim_scope: basic_fact
+  accessed_date: null
+- evidence_id: evd-aiga-50-books-002
+  field: 创作过程/展览
+  source_id: ch28-united-states
+  source_span: L1074
+  original_quote: 1922年这个组织举办了第一届“50本书年展”，此外还在1936年前后的“全国商业印刷展”上组织了展览。
+  claim_scope: basic_fact
+  accessed_date: null
+- evidence_id: evd-aiga-50-books-003
+  field: 创作过程/论争
+  source_id: ch28-united-states
+  source_span: L1074
+  original_quote: 1940年的“50本书展”上，T.M.克莱兰（T.M.Cleland）发表演讲，严厉地批评现代主义风格，无论表现在建筑、家具还是排版设计中，都是“刺耳的语言”。
+  claim_scope: basic_fact
+  accessed_date: null
+- evidence_id: evd-aiga-50-books-004
+  field: 创作过程/论争
+  source_id: ch28-united-states
+  source_span: L1074
+  original_quote: 虽然，美国平面艺术协会和其他地方有一些平面设计师支持克莱兰，但许多其他人对源自欧洲，并且正来到美国的新理念持开放态度。
+  claim_scope: basic_fact
+  accessed_date: null

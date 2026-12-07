@@ -1,0 +1,39 @@
+# 证据表 · black-press-south-africa
+# 生成：scripts/build_evidence.py（evidence_id / source_id / source_span / original_quote 不要手改）
+# 手填：field =「<字段组>/<项目>」，claim_scope = 五级之一
+# 空 field 或空 claim_scope 视为未登记，check_evidence.py 报 E。
+schema_version: 1
+kind: evidence-table
+ku_id: publications/black-press-south-africa.md
+ku_type: publication
+doc_id: ch33-africa
+independence_group: book_ch33-africa
+evidence:
+- evidence_id: evd-black-press-south-africa-001
+  field: 创作过程/先驱
+  source_id: ch33-africa
+  source_span: L345
+  original_quote: 在南非，传教士团体首先使用非洲语言出版报纸，因而成为非洲本土出版业的先驱。
+  claim_scope: basic_fact
+  accessed_date: null
+- evidence_id: evd-black-press-south-africa-002
+  field: 创作过程/首份
+  source_id: ch33-africa
+  source_span: L345
+  original_quote: 在1837年至1841年间，“Umshumayeli Wendaba”（传教士）负责卫理公会传教士协会的报纸印刷业务，它是第一份为黑人读者出版的报纸，并催生了许多独立于传教士团体的报纸。
+  claim_scope: basic_fact
+  accessed_date: null
+- evidence_id: evd-black-press-south-africa-003
+  field: 创作过程/伽巴乌
+  source_id: ch33-africa
+  source_span: L345
+  original_quote: 1884年，作为一位杰出的政治家、教育家，约翰·坦恩格·伽巴乌（John Tengo Jabavu, 1869—1921）创立了用科萨语出版的《非洲的观点》（Imvo Zabantsundu），它是第一个由黑人掌管与撰写 的报纸。
+  claim_scope: basic_fact
+  accessed_date: null
+- evidence_id: evd-black-press-south-africa-004
+  field: 创作过程/立场
+  source_id: ch33-africa
+  source_span: L345
+  original_quote: 虽然伽巴乌主张黑人应该拥有平等权利，并成为妇女权利和公共教育的倡导者，然而该报纸是在白人的支持下建立的，因此他对白人统治的批评态度相对温和。
+  claim_scope: basic_fact
+  accessed_date: null

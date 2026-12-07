@@ -1,0 +1,39 @@
+# 证据表 · colectivo-bus
+# 生成：scripts/build_evidence.py（evidence_id / source_id / source_span / original_quote 不要手改）
+# 手填：field =「<字段组>/<项目>」，claim_scope = 五级之一
+# 空 field 或空 claim_scope 视为未登记，check_evidence.py 报 E。
+schema_version: 1
+kind: evidence-table
+ku_id: works/colectivo-bus.md
+ku_type: work
+doc_id: ch30-latin-america-south
+independence_group: book_ch30-latin-america-south
+evidence:
+- evidence_id: evd-colectivo-bus-001
+  field: 创作过程/底盘
+  source_id: ch30-latin-america-south
+  source_span: L213
+  original_quote: 1928年，雪佛兰双辉腾的底盘被用于阿根廷本土设计的被称为“集体”（colectivo）的新公共交通工具，其造型在二战前经过了数次重新设计。
+  claim_scope: basic_fact
+  accessed_date: null
+- evidence_id: evd-colectivo-bus-002
+  field: 创作过程/定位
+  source_id: ch30-latin-america-south
+  source_span: L213
+  original_quote: 其目标消费群是私家车用户，因此成千上 万辆该车型得以生产。
+  claim_scope: basic_fact
+  accessed_date: null
+- evidence_id: evd-colectivo-bus-003
+  field: 创作过程/竞争
+  source_id: ch30-latin-america-south
+  source_span: L213
+  original_quote: 它们被用于城市交通，并与布宜诺斯艾利斯过时的英式有轨电车系统产生了激烈竞争。
+  claim_scope: basic_fact
+  accessed_date: null
+- evidence_id: evd-colectivo-bus-004
+  field: 创作过程/抵制
+  source_id: ch30-latin-america-south
+  source_span: L213
+  original_quote: 布宜诺斯艾利斯市市民为了抵制英国电车，经常乘坐这些交通工具。
+  claim_scope: basic_fact
+  accessed_date: null

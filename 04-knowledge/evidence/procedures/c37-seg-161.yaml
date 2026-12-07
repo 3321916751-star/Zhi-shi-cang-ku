@@ -1,0 +1,32 @@
+# 证据表 · c37-seg-161
+# 生成：scripts/build_evidence.py（evidence_id / source_id / source_span / original_quote 不要手改）
+# 手填：field =「<字段组>/<项目>」，claim_scope = 五级之一
+# 空 field 或空 claim_scope 视为未登记，check_evidence.py 报 E。
+schema_version: 1
+kind: evidence-table
+ku_id: procedures/c37-seg-161.md
+ku_type: procedure
+doc_id: ch37-second-world-war
+independence_group: book_ch37-second-world-war
+evidence:
+- evidence_id: evd-c37-seg-161-001
+  field: 创作过程/要点1
+  source_id: ch37-second-world-war
+  source_span: L431
+  original_quote: 凯泽引入的批量大规模生产工艺将建造一艘船的平均时间由230天大幅削减到了42天，从而制造了创纪录的自由舰。
+  claim_scope: basic_fact
+  accessed_date: null
+- evidence_id: evd-c37-seg-161-002
+  field: 创作过程/要点2
+  source_id: ch37-second-world-war
+  source_span: L431
+  original_quote: 当时的焊接技术是存在一些问题的，特别是船体和甲板裂缝，例如因为使用了廉价的钢材而导致无法承受极冷水温。
+  claim_scope: basic_fact
+  accessed_date: null
+- evidence_id: evd-c37-seg-161-003
+  field: 创作过程/要点3
+  source_id: ch37-second-world-war
+  source_span: L431
+  original_quote: 这些问题随后得到了解决，并促成了自由舰的问世。
+  claim_scope: basic_fact
+  accessed_date: null

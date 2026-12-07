@@ -1,0 +1,46 @@
+# 证据表 · mukei-group
+# 生成：scripts/build_evidence.py（evidence_id / source_id / source_span / original_quote 不要手改）
+# 手填：field =「<字段组>/<项目>」，claim_scope = 五级之一
+# 空 field 或空 claim_scope 视为未登记，check_evidence.py 报 E。
+schema_version: 1
+kind: evidence-table
+ku_id: institutions/mukei-group.md
+ku_type: institution
+doc_id: ch36-asia-japan
+independence_group: book_ch36-asia-japan
+evidence:
+- evidence_id: evd-mukei-group-001
+  field: 创作过程/日本馆
+  source_id: ch36-asia-japan
+  source_span: L35
+  original_quote: 1925年艺术博览会上的日本馆展馆设计处处诠释着巴黎新现代风格的设计。
+  claim_scope: basic_fact
+  accessed_date: null
+- evidence_id: evd-mukei-group-002
+  field: 创作过程/批判
+  source_id: ch36-asia-japan
+  source_span: L35
+  original_quote: 居住在巴黎的日本艺术家，试图成为国际现代主义协 会的一部分而批判了日本馆的民间特点。
+  claim_scope: basic_fact
+  accessed_date: null
+- evidence_id: evd-mukei-group-003
+  field: 创作过程/成立
+  source_id: ch36-asia-japan
+  source_span: L35
+  original_quote: 当津田信夫返回日本后，他开始推广现代主义风格，由一些年轻的工艺师共同参与，在1926年成立了一个团体称之为无相（Mukei）。
+  claim_scope: basic_fact
+  accessed_date: null
+- evidence_id: evd-mukei-group-004
+  field: 创作过程/主张
+  source_id: ch36-asia-japan
+  source_span: L35
+  original_quote: 团体的成员对欧洲的装饰很感兴趣，它不仅仅是一种庄重的装饰风格，而且也是个人创造力的见证，因为其反对复制传统形式。
+  claim_scope: basic_fact
+  accessed_date: null
+- evidence_id: evd-mukei-group-005
+  field: 创作过程/主张
+  source_id: ch36-asia-japan
+  source_span: L35
+  original_quote: 在他们的宣言中，着重渲染了“新鲜感、生动性、生命力”，拒绝“怀旧、静默、保守主义”。
+  claim_scope: basic_fact
+  accessed_date: null

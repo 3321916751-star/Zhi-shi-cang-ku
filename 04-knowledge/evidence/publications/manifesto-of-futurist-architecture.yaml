@@ -1,0 +1,32 @@
+# 证据表 · manifesto-of-futurist-architecture
+# 生成：scripts/build_evidence.py（evidence_id / source_id / source_span / original_quote 不要手改）
+# 手填：field =「<字段组>/<项目>」，claim_scope = 五级之一
+# 空 field 或空 claim_scope 视为未登记，check_evidence.py 报 E。
+schema_version: 1
+kind: evidence-table
+ku_id: publications/manifesto-of-futurist-architecture.md
+ku_type: publication
+doc_id: ch18-avant-garde
+independence_group: book_ch18-avant-garde
+evidence:
+- evidence_id: evd-manifesto-of-futurist-architecture-001
+  field: 创作过程/原则
+  source_id: ch18-avant-garde
+  source_span: L407
+  original_quote: 在由马里内蒂大量剪辑的安东尼奥的“未来派建筑的宣言”中，安东尼奥·圣埃利亚呼吁建筑是源自最先进的技术和科学的，他设想了每一代人都会颠覆其城市的建筑。
+  claim_scope: basic_fact
+  accessed_date: null
+- evidence_id: evd-manifesto-of-futurist-architecture-002
+  field: 创作过程/城市
+  source_id: ch18-avant-garde
+  source_span: L407
+  original_quote: 他设想的城市景象具有特色突出的工业结构，例如发电站和强调在外面运行的办公楼电梯。
+  claim_scope: basic_fact
+  accessed_date: null
+- evidence_id: evd-manifesto-of-futurist-architecture-003
+  field: 创作过程/城市
+  source_id: ch18-avant-garde
+  source_span: L407
+  original_quote: 此外，还应该适应最先进的交通工具——汽车和飞机（图18.11）。
+  claim_scope: basic_fact
+  accessed_date: null

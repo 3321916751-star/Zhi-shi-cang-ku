@@ -1,0 +1,32 @@
+# 证据表 · paris-1925-polish-pavilion
+# 生成：scripts/build_evidence.py（evidence_id / source_id / source_span / original_quote 不要手改）
+# 手填：field =「<字段组>/<项目>」，claim_scope = 五级之一
+# 空 field 或空 claim_scope 视为未登记，check_evidence.py 报 E。
+schema_version: 1
+kind: evidence-table
+ku_id: works/paris-1925-polish-pavilion.md
+ku_type: work
+doc_id: ch25-central-eastern-europe
+independence_group: book_ch25-central-eastern-europe
+evidence:
+- evidence_id: evd-paris-1925-polish-pavilion-001
+  field: 基本信息/设计者
+  source_id: ch25-central-eastern-europe
+  source_span: L316
+  original_quote: 承建波兰展馆的任务落到了工作坊创始人约瑟夫·柴可夫斯基的身上,他采用现代化的传统外观,并在其顶部结合了数排带有角度的雕塑。
+  claim_scope: basic_fact
+  accessed_date: null
+- evidence_id: evd-paris-1925-polish-pavilion-002
+  field: 创作过程/内部
+  source_id: ch25-central-eastern-europe
+  source_span: L318
+  original_quote: 展馆的另外一大特色由他的妻子，左菲亚·斯特列斯嘉（Zofia Stryjeńska, 1891—1976）设计，那是6幅超大描绘斯拉夫神话和农民节日的壁画。
+  claim_scope: basic_fact
+  accessed_date: null
+- evidence_id: evd-paris-1925-polish-pavilion-003
+  field: 创作过程/奖项
+  source_id: ch25-central-eastern-europe
+  source_span: L320
+  original_quote: 波兰人在那次博览会上获得了172个奖项，比其他任何一个国家都多，而且从这个层面上讲，克拉科夫学院派已经光荣地开创了手工艺品的一种新文化。
+  claim_scope: basic_fact
+  accessed_date: null

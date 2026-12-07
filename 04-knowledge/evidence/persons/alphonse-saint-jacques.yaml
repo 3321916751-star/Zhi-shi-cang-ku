@@ -1,0 +1,25 @@
+# 证据表 · alphonse-saint-jacques
+# 生成：scripts/build_evidence.py（evidence_id / source_id / source_span / original_quote 不要手改）
+# 手填：field =「<字段组>/<项目>」，claim_scope = 五级之一
+# 空 field 或空 claim_scope 视为未登记，check_evidence.py 报 E。
+schema_version: 1
+kind: evidence-table
+ku_id: persons/alphonse-saint-jacques.md
+ku_type: person
+doc_id: ch31-commonwealth
+independence_group: book_ch31-commonwealth
+evidence:
+- evidence_id: evd-alphonse-saint-jacques-001
+  field: 创作过程/教师
+  source_id: ch31-commonwealth
+  source_span: L53
+  original_quote: 二战期间，除了帕利苏和高夫雷自己之外，学校另一位教师是阿方斯·圣雅克（Alphonse Saint-Jacques，生卒不详）。
+  claim_scope: basic_fact
+  accessed_date: null
+- evidence_id: evd-alphonse-saint-jacques-002
+  field: 创作过程/教学
+  source_id: ch31-commonwealth
+  source_span: L53
+  original_quote: 他也是该课程项目的中流砥柱，在两位经验丰富的细木工匠的协作下，使用与布勒学校相同的工作室规程来进行家具设计课程教学。
+  claim_scope: basic_fact
+  accessed_date: null

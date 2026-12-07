@@ -1,0 +1,32 @@
+# 证据表 · fad
+# 生成：scripts/build_evidence.py（evidence_id / source_id / source_span / original_quote 不要手改）
+# 手填：field =「<字段组>/<项目>」，claim_scope = 五级之一
+# 空 field 或空 claim_scope 视为未登记，check_evidence.py 报 E。
+schema_version: 1
+kind: evidence-table
+ku_id: institutions/fad.md
+ku_type: institution
+doc_id: ch24-western-southern-europe
+independence_group: book_ch24-western-southern-europe
+evidence:
+- evidence_id: evd-fad-001
+  field: 基本信息/成立
+  source_id: ch24-western-southern-europe
+  source_span: L679
+  original_quote: 1903年，受到英国、德国和其他国家装饰艺术领域改革的鼓舞，一群加泰罗尼亚的艺术家、工匠、建筑师和实业家成立了“装饰艺术推广协会”（Fomento de las Arts Decorativas）。
+  claim_scope: basic_fact
+  accessed_date: null
+- evidence_id: evd-fad-002
+  field: 创作过程/活动
+  source_id: ch24-western-southern-europe
+  source_span: L679
+  original_quote: FAD的活动包括组织课程、展览和比赛，以提高制成品的质量。
+  claim_scope: basic_fact
+  accessed_date: null
+- evidence_id: evd-fad-003
+  field: 创作过程/巴黎
+  source_id: ch24-western-southern-europe
+  source_span: L679
+  original_quote: FAD实质上组织促成了西班牙参加1925年的巴黎装饰艺术博览会（Exposition des Arts Décoratifs），在这个展会上，西班牙展商获奖颇丰。
+  claim_scope: basic_fact
+  accessed_date: null

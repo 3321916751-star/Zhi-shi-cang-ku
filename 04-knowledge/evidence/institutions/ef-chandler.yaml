@@ -1,0 +1,39 @@
+# 证据表 · ef-chandler
+# 生成：scripts/build_evidence.py（evidence_id / source_id / source_span / original_quote 不要手改）
+# 手填：field =「<字段组>/<项目>」，claim_scope = 五级之一
+# 空 field 或空 claim_scope 视为未登记，check_evidence.py 报 E。
+schema_version: 1
+kind: evidence-table
+ku_id: institutions/ef-chandler.md
+ku_type: institution
+doc_id: ch31-commonwealth
+independence_group: book_ch31-commonwealth
+evidence:
+- evidence_id: evd-ef-chandler-001
+  field: 创作过程/著名
+  source_id: ch31-commonwealth
+  source_span: L694
+  original_quote: 早期商业艺术公司中，最著名的是奥克兰的E.F.钱德勒公司（E.F.Chandler & Co.）。
+  claim_scope: basic_fact
+  accessed_date: null
+- evidence_id: evd-ef-chandler-002
+  field: 创作过程/佩恩
+  source_id: ch31-commonwealth
+  source_span: L694
+  original_quote: 多年以来，艺术总监都由戴维·佩恩（David Payne）担任，他是一个英国人，曾在英国伯明翰学习艺术，在1906年来到了新西兰。
+  claim_scope: basic_fact
+  accessed_date: null
+- evidence_id: evd-ef-chandler-003
+  field: 创作过程/风格
+  source_id: ch31-commonwealth
+  source_span: L694
+  original_quote: 佩恩也是一位画家和版画家，但他为钱德勒公司做的海报却是广告公司风格的，这是一种运用复制线、醒目的图标或商标以及粗体字相结合的设计形式。
+  claim_scope: basic_fact
+  accessed_date: null
+- evidence_id: evd-ef-chandler-004
+  field: 创作过程/毛利
+  source_id: ch31-commonwealth
+  source_span: L694
+  original_quote: 钱德勒公司常常采用毛利语（TeReo）作为产品的名称， 例如起亚奥卡姆（Kia Ora Jams），他还曾将一座媚俗的波利尼西亚木雕造型作为“提基”（Tiki）培根的商标（图31.14）。
+  claim_scope: basic_fact
+  accessed_date: null

@@ -1,0 +1,39 @@
+# 证据表 · jan-tschichold
+# 生成：scripts/build_evidence.py（evidence_id / source_id / source_span / original_quote 不要手改）
+# 手填：field =「<字段组>/<项目>」，claim_scope = 五级之一
+# 空 field 或空 claim_scope 视为未登记，check_evidence.py 报 E。
+schema_version: 1
+kind: evidence-table
+ku_id: persons/jan-tschichold.md
+ku_type: person
+doc_id: ch21-weimar-germany
+independence_group: book_ch21-weimar-germany
+evidence:
+- evidence_id: evd-jan-tschichold-001
+  field: 基本信息/身份
+  source_id: ch21-weimar-germany
+  source_span: L505
+  original_quote: 扬·奇肖尔德是“新版式”的主要倡导者，这是现代图像设计的准则所在。
+  claim_scope: basic_fact
+  accessed_date: null
+- evidence_id: evd-jan-tschichold-002
+  field: 创作过程/准则
+  source_id: ch21-weimar-germany
+  source_span: L505
+  original_quote: 奇肖尔德在他的基本排版法则中同时引入了李西茨基和莫霍利·纳吉的思想，这个结论第一次公开于1925年10月出版的德国印刷期刊《版式传播》（Typographic Communication）特刊上，奇肖尔德的十项准则是对莫霍利·纳吉有关于“新版式当有目的”之说发出的回声，在此之外，他还添加了几条特别的规则：禁止使用装饰；所有字体都应无衬线；按照非对称的方式排列。
+  claim_scope: basic_fact
+  accessed_date: null
+- evidence_id: evd-jan-tschichold-003
+  field: 创作过程/著作
+  source_id: ch21-weimar-germany
+  source_span: L511
+  original_quote: 1928年，奇肖尔德出版了他最为重要的著作《新版式》（Die Neue Typographie），他在这本书里解释了他的准则应当如何被应用于包括信笺抬头、海报、信封、支票、商务卡以及标志在内的所有图形设计门类的细节问题。
+  claim_scope: basic_fact
+  accessed_date: null
+- evidence_id: evd-jan-tschichold-004
+  field: 评价与研究/结局
+  source_id: ch21-weimar-germany
+  source_span: L528
+  original_quote: 当纳粹党人执掌政权以后，他们将新版式与广告设计视为左翼国际主义，奇肖尔德被打上了文化布尔什维克的烙印并不得不想方设法移居瑞士，在那里，他继续以自由职业设计师的身份教学和工作。
+  claim_scope: basic_fact
+  accessed_date: null

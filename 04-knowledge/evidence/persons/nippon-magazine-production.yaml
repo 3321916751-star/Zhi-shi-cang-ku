@@ -1,0 +1,39 @@
+# 证据表 · nippon-magazine-production
+# 生成：scripts/build_evidence.py（evidence_id / source_id / source_span / original_quote 不要手改）
+# 手填：field =「<字段组>/<项目>」，claim_scope = 五级之一
+# 空 field 或空 claim_scope 视为未登记，check_evidence.py 报 E。
+schema_version: 1
+kind: evidence-table
+ku_id: persons/nippon-magazine-production.md
+ku_type: person
+doc_id: ch36-asia-japan
+independence_group: book_ch36-asia-japan
+evidence:
+- evidence_id: evd-nippon-magazine-production-001
+  field: 创作过程/发行
+  source_id: ch36-asia-japan
+  source_span: L437
+  original_quote: 《日本》以多语言版本出版，与苏联《建筑使用主义》一样，它在世界多个国家得以发行。
+  claim_scope: basic_fact
+  accessed_date: null
+- evidence_id: evd-nippon-magazine-production-002
+  field: 创作过程/编辑
+  source_id: ch36-asia-japan
+  source_span: L437
+  original_quote: 名取担任杂志的编辑，而为参与《日本》杂志的编辑而离开资生堂的中村，则在重回化妆品行业之前，在此杂志社当了许多年的艺术总监。
+  claim_scope: basic_fact
+  accessed_date: null
+- evidence_id: evd-nippon-magazine-production-003
+  field: 创作过程/摄影师
+  source_id: ch36-asia-japan
+  source_span: L437
+  original_quote: 另外，名取之助聘请了土门拳（1909—1990）、掘野正夫、木村伊兵卫、渡边欣雄（1907—2000）以及古川丞年为摄影师。
+  claim_scope: basic_fact
+  accessed_date: null
+- evidence_id: evd-nippon-magazine-production-004
+  field: 创作过程/蒙太奇
+  source_id: ch36-asia-japan
+  source_span: L437
+  original_quote: 1938年，龟仓雄策为芝浦汽车公司设计的蒙太奇摄影海报 便采用了土门拳拍摄的照片。
+  claim_scope: basic_fact
+  accessed_date: null

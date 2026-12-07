@@ -1,0 +1,53 @@
+# 证据表 · carolingian-minuscule
+# 生成：scripts/build_evidence.py（evidence_id / source_id / source_span / original_quote 不要手改）
+# 手填：field =「<字段组>/<项目>」，claim_scope = 五级之一
+# 空 field 或空 claim_scope 视为未登记，check_evidence.py 报 E。
+schema_version: 1
+kind: evidence-table
+ku_id: terms/carolingian-minuscule.md
+ku_type: term
+doc_id: ch04-medieval-islamic
+independence_group: book_ch04-medieval-islamic
+evidence:
+- evidence_id: evd-carolingian-minuscule-001
+  field: 释义/前身样式
+  source_id: ch04-medieval-islamic
+  source_span: L133
+  original_quote: 约3世纪左右出现了两种新样式：一是希腊人发明的安色尔字体开始复兴：它是一种随性绘制的大写字母，比罗马方正字体（roman square）和粗糙的大写体更适合书写；二是半安色尔字体（half-uncial），这种字体在基准线上下有上升和下降的笔触。
+  claim_scope: source_claim
+  accessed_date: null
+- evidence_id: evd-carolingian-minuscule-002
+  field: 基本信息/地位
+  source_id: ch04-medieval-islamic
+  source_span: L133
+  original_quote: 现今小写字母的鼻祖便是卡洛林王朝（Carolingian）的小草书体（miniscule），这一字体是在法兰克国王查理曼大帝（Charlemagne）的支持下创造的。
+  claim_scope: source_claim
+  accessed_date: null
+- evidence_id: evd-carolingian-minuscule-003
+  field: 历史用法/政治背景
+  source_id: ch04-medieval-islamic
+  source_span: L133
+  original_quote: 查理曼大帝从750到900年这一时期内将中欧国家统一在一个政治联邦下，并试图重塑罗马帝国的辉煌与团结（图4.06）。
+  claim_scope: basic_fact
+  accessed_date: null
+- evidence_id: evd-carolingian-minuscule-004
+  field: 历史用法/改革目的
+  source_id: ch04-medieval-islamic
+  source_span: L133
+  original_quote: 查理曼大帝推动了一种易读新型字体的发展，旨在取代从罗马时代开始使用的、容易混淆且不易书写的字体。
+  claim_scope: source_claim
+  accessed_date: null
+- evidence_id: evd-carolingian-minuscule-005
+  field: 释义/字形特征
+  source_id: ch04-medieval-islamic
+  source_span: L133
+  original_quote: 字母分离开来而不是合在一起，连写字母的数 量也有所减少，同时罗马大写体被用于重要的文本章节的开头。
+  claim_scope: basic_fact
+  accessed_date: null
+- evidence_id: evd-carolingian-minuscule-006
+  field: 历史用法/传播结果
+  source_id: ch04-medieval-islamic
+  source_span: L133
+  original_quote: 卡洛林王朝的小草书体一度成为欧洲的书写规范，但和查理曼大帝改革之前的情况一样，最终书写还是受到了区域特点的影响。
+  claim_scope: source_claim
+  accessed_date: null

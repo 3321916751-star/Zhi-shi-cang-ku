@@ -1,0 +1,46 @@
+# 证据表 · roman-law
+# 生成：scripts/build_evidence.py（evidence_id / source_id / source_span / original_quote 不要手改）
+# 手填：field =「<字段组>/<项目>」，claim_scope = 五级之一
+# 空 field 或空 claim_scope 视为未登记，check_evidence.py 报 E。
+schema_version: 1
+kind: evidence-table
+ku_id: terms/roman-law.md
+ku_type: term
+doc_id: ch03-classical-byzantine
+independence_group: book_ch03-classical-byzantine
+evidence:
+- evidence_id: evd-roman-law-001
+  field: 基本信息/性质
+  source_id: ch03-classical-byzantine
+  source_span: L16
+  original_quote: 建立一支雄心勃勃的征战军队并维护帝国发 展需要的卓越管理才能在高度发达的罗马法律体系和罗马帝国精细的政府机构、行政结构中得到彰显。
+  claim_scope: source_claim
+  accessed_date: null
+- evidence_id: evd-roman-law-002
+  field: 基本信息/经济角色
+  source_id: ch03-classical-byzantine
+  source_span: L16
+  original_quote: 罗马法律体系是市场经济发展的主要组成部分，因为它为罗马帝国国内经济活动提供了统一且清晰的框架。
+  claim_scope: interpretive_claim
+  accessed_date: null
+- evidence_id: evd-roman-law-003
+  field: 释义/对商贩
+  source_id: ch03-classical-byzantine
+  source_span: L16
+  original_quote: 它给予个体商贩合理的自由，严格保护契约与财产，并可裁决纠纷。
+  claim_scope: source_claim
+  accessed_date: null
+- evidence_id: evd-roman-law-004
+  field: 历史用法/与贸易区
+  source_id: ch03-classical-byzantine
+  source_span: L16
+  original_quote: 与此同时，通过促进遥远生产中心之间的贸易交换，罗马帝国发展成为广阔的贸易区。
+  claim_scope: source_claim
+  accessed_date: null
+- evidence_id: evd-roman-law-005
+  field: 历史用法/贸易的社会地位
+  source_id: ch03-classical-byzantine
+  source_span: L16
+  original_quote: 然而，罗马人并未把贸易作为一种社交活动形式给予高度重视，大部分人认为这属于低等社会阶层、外国人甚至是奴隶的一项活动。
+  claim_scope: source_claim
+  accessed_date: null

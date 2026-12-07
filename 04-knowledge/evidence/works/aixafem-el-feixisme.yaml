@@ -1,0 +1,25 @@
+# 证据表 · aixafem-el-feixisme
+# 生成：scripts/build_evidence.py（evidence_id / source_id / source_span / original_quote 不要手改）
+# 手填：field =「<字段组>/<项目>」，claim_scope = 五级之一
+# 空 field 或空 claim_scope 视为未登记，check_evidence.py 报 E。
+schema_version: 1
+kind: evidence-table
+ku_id: works/aixafem-el-feixisme.md
+ku_type: work
+doc_id: ch24-western-southern-europe
+independence_group: book_ch24-western-southern-europe
+evidence:
+- evidence_id: evd-aixafem-el-feixisme-001
+  field: 创作过程/图像
+  source_id: ch24-western-southern-europe
+  source_span: L788
+  original_quote: 照片上一个农民脚踩在象征法西斯主义的有裂痕的纳粹十字标志上。
+  claim_scope: basic_fact
+  accessed_date: null
+- evidence_id: evd-aixafem-el-feixisme-002
+  field: 创作过程/委托
+  source_id: ch24-western-southern-europe
+  source_span: L788
+  original_quote: 这是为加泰罗尼亚宣传委员会而制作的，题为《粉碎法西斯主义》（Aixafem el Feixisme）。
+  claim_scope: basic_fact
+  accessed_date: null

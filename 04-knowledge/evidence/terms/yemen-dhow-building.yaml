@@ -1,0 +1,39 @@
+# 证据表 · yemen-dhow-building
+# 生成：scripts/build_evidence.py（evidence_id / source_id / source_span / original_quote 不要手改）
+# 手填：field =「<字段组>/<项目>」，claim_scope = 五级之一
+# 空 field 或空 claim_scope 视为未登记，check_evidence.py 报 E。
+schema_version: 1
+kind: evidence-table
+ku_id: terms/yemen-dhow-building.md
+ku_type: term
+doc_id: ch32-middle-east
+independence_group: book_ch32-middle-east
+evidence:
+- evidence_id: evd-yemen-dhow-building-001
+  field: 创作过程/历史
+  source_id: ch32-middle-east
+  source_span: L933
+  original_quote: 也门主要以工业为主，但是它有着悠久的造船历史。
+  claim_scope: basic_fact
+  accessed_date: null
+- evidence_id: evd-yemen-dhow-building-002
+  field: 创作过程/帆船
+  source_id: ch32-middle-east
+  source_span: L933
+  original_quote: 造船者专门制作单桅三角帆船——带有一个或几个桅杆的小型帆船。
+  claim_scope: basic_fact
+  accessed_date: null
+- evidence_id: evd-yemen-dhow-building-003
+  field: 创作过程/命名
+  source_id: ch32-middle-east
+  source_span: L933
+  original_quote: 对船的命名——如繁荣（boum）、百合（sanbuq）、扎鲁克（zaruq）、战舰（baghlah）等，也与拥有独特船首和船尾的单桅三角帆船有关（图32.43）。
+  claim_scope: basic_fact
+  accessed_date: null
+- evidence_id: evd-yemen-dhow-building-004
+  field: 创作过程/报告
+  source_id: ch32-middle-east
+  source_span: L933
+  original_quote: 1916年的一份英国报告指出有两种单桅三角帆船：一种是将货物运往更大船只的小型船只，另一种是体型较大的航海船只。
+  claim_scope: basic_fact
+  accessed_date: null

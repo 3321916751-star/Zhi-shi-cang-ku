@@ -1,0 +1,39 @@
+# 证据表 · c37-seg-113
+# 生成：scripts/build_evidence.py（evidence_id / source_id / source_span / original_quote 不要手改）
+# 手填：field =「<字段组>/<项目>」，claim_scope = 五级之一
+# 空 field 或空 claim_scope 视为未登记，check_evidence.py 报 E。
+schema_version: 1
+kind: evidence-table
+ku_id: events/c37-seg-113.md
+ku_type: event
+doc_id: ch37-second-world-war
+independence_group: book_ch37-second-world-war
+evidence:
+- evidence_id: evd-c37-seg-113-001
+  field: 创作过程/要点1
+  source_id: ch37-second-world-war
+  source_span: L301
+  original_quote: 当战争开始的时候，只有屈指可数的T-34 中型坦克，但是通过军队的全力以赴，它们的数量迅速增长。
+  claim_scope: basic_fact
+  accessed_date: null
+- evidence_id: evd-c37-seg-113-002
+  field: 创作过程/要点2
+  source_id: ch37-second-world-war
+  source_span: L301
+  original_quote: 这些坦克是由几个不同的工厂所生产的，其中就包括斯大林格勒拖拉机厂。
+  claim_scope: basic_fact
+  accessed_date: null
+- evidence_id: evd-c37-seg-113-003
+  field: 创作过程/要点3
+  source_id: ch37-second-world-war
+  source_span: L301
+  original_quote: 莫洛佐夫（Morozov）也领导开发了更加全副武装的T-44型坦克，它是T-34型坦克的增强版，T-44从1944年晚期开始生产，但是直到战争结束才投入使用。
+  claim_scope: basic_fact
+  accessed_date: null
+- evidence_id: evd-c37-seg-113-004
+  field: 创作过程/要点4
+  source_id: ch37-second-world-war
+  source_span: L301
+  original_quote: 战争结束之后，莫洛佐夫还指导了T-54型坦克和T-64型坦克的开发，这几款坦克成为战时苏联坦克部队的主要力量。
+  claim_scope: basic_fact
+  accessed_date: null

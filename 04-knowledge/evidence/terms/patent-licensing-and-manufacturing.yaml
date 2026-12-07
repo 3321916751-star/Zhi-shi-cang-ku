@@ -1,0 +1,32 @@
+# 证据表 · patent-licensing-and-manufacturing
+# 生成：scripts/build_evidence.py（evidence_id / source_id / source_span / original_quote 不要手改）
+# 手填：field =「<字段组>/<项目>」，claim_scope = 五级之一
+# 空 field 或空 claim_scope 视为未登记，check_evidence.py 报 E。
+schema_version: 1
+kind: evidence-table
+ku_id: terms/patent-licensing-and-manufacturing.md
+ku_type: term
+doc_id: ch31-commonwealth
+independence_group: book_ch31-commonwealth
+evidence:
+- evidence_id: evd-patent-licensing-and-manufacturing-001
+  field: 创作过程/许可
+  source_id: ch31-commonwealth
+  source_span: L17
+  original_quote: 除了少数特例之外，加拿大的企业家更倾向于获得美国专利的授权，而非发展自身的产品开发文化。
+  claim_scope: basic_fact
+  accessed_date: null
+- evidence_id: evd-patent-licensing-and-manufacturing-002
+  field: 创作过程/结构
+  source_id: ch31-commonwealth
+  source_span: L17
+  original_quote: 加拿大最大的企业主要集中在纺织品、运输和农业设备领域，而诸如家用电器之类的其他商品的生产则规模有限。
+  claim_scope: basic_fact
+  accessed_date: null
+- evidence_id: evd-patent-licensing-and-manufacturing-003
+  field: 创作过程/家具
+  source_id: ch31-commonwealth
+  source_span: L17
+  original_quote: 加拿大的确也有着自己的家具产业， 但家具制造商们更愿意追随国外的风格而非创造自己的风格样式。
+  claim_scope: basic_fact
+  accessed_date: null

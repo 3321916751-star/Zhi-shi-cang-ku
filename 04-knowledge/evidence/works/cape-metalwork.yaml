@@ -1,0 +1,39 @@
+# 证据表 · cape-metalwork
+# 生成：scripts/build_evidence.py（evidence_id / source_id / source_span / original_quote 不要手改）
+# 手填：field =「<字段组>/<项目>」，claim_scope = 五级之一
+# 空 field 或空 claim_scope 视为未登记，check_evidence.py 报 E。
+schema_version: 1
+kind: evidence-table
+ku_id: works/cape-metalwork.md
+ku_type: work
+doc_id: ch33-africa
+independence_group: book_ch33-africa
+evidence:
+- evidence_id: evd-cape-metalwork-001
+  field: 创作过程/材料
+  source_id: ch33-africa
+  source_span: L266
+  original_quote: 19世纪开普敦金属匠用黄铜、铁和铜制作了很多功能性的产品，包括咖啡罐、咖啡壶、茶壶、水壶、耐热锅、马克杯、电熨斗。
+  claim_scope: basic_fact
+  accessed_date: null
+- evidence_id: evd-cape-metalwork-002
+  field: 创作过程/咖啡壶
+  source_id: ch33-africa
+  source_span: L266
+  original_quote: 咖啡壶的造型十分独特，其形状和装饰各不相同。
+  claim_scope: basic_fact
+  accessed_date: null
+- evidence_id: evd-cape-metalwork-003
+  field: 创作过程/华丽手柄
+  source_id: ch33-africa
+  source_span: L266
+  original_quote: 手柄是华丽的，如托马斯·克里斯托弗·法尔克（Thomas Christopher Falck）的咖啡壶（日期不详）（图33.05）。
+  claim_scope: basic_fact
+  accessed_date: null
+- evidence_id: evd-cape-metalwork-004
+  field: 创作过程/装饰
+  source_id: ch33-africa
+  source_span: L266
+  original_quote: 通过从金属底座切割出来小的图形形状也可以创造装饰。
+  claim_scope: basic_fact
+  accessed_date: null

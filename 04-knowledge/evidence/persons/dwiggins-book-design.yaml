@@ -1,0 +1,46 @@
+# 证据表 · dwiggins-book-design
+# 生成：scripts/build_evidence.py（evidence_id / source_id / source_span / original_quote 不要手改）
+# 手填：field =「<字段组>/<项目>」，claim_scope = 五级之一
+# 空 field 或空 claim_scope 视为未登记，check_evidence.py 报 E。
+schema_version: 1
+kind: evidence-table
+ku_id: persons/dwiggins-book-design.md
+ku_type: person
+doc_id: ch28-united-states
+independence_group: book_ch28-united-states
+evidence:
+- evidence_id: evd-dwiggins-book-design-001
+  field: 创作过程/美学
+  source_id: ch28-united-states
+  source_span: L962
+  original_quote: 虽然德威金斯就像罗林斯那样，赞赏艺术和工艺美术运动风格的书籍，但他试图为大众市场设计的普通书籍赋予个人的印刷美学（图28.29）。
+  claim_scope: basic_fact
+  accessed_date: null
+- evidence_id: evd-dwiggins-book-design-002
+  field: 创作过程/美学
+  source_id: ch28-united-states
+  source_span: L962
+  original_quote: 正如威廉·莫里斯在凯尔姆斯科特出版社（Kelmscott Press）所做的那样，作为一名设计师，德威金斯试图统一书中的所有元素。
+  claim_scope: basic_fact
+  accessed_date: null
+- evidence_id: evd-dwiggins-book-design-003
+  field: 创作过程/要素
+  source_id: ch28-united-states
+  source_span: L962
+  original_quote: 他强调排版的重要性，并且要求使用高质量的纸张。
+  claim_scope: basic_fact
+  accessed_date: null
+- evidence_id: evd-dwiggins-book-design-004
+  field: 创作过程/语言
+  source_id: ch28-united-states
+  source_span: L962
+  original_quote: 他形成了自己的装饰语言，既不像艺术与工艺美 术运动的设计师那样过度装饰，也不像一些欧洲的现代主义者所倡导的那样过分几何化。
+  claim_scope: basic_fact
+  accessed_date: null
+- evidence_id: evd-dwiggins-book-design-005
+  field: 创作过程/语言
+  source_id: ch28-united-states
+  source_span: L962
+  original_quote: 虽然德威金斯也为其他出版社工作，但在与诺普出版社的长期合作中为他们设计了280本书。
+  claim_scope: basic_fact
+  accessed_date: null

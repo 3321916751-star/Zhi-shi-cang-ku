@@ -1,0 +1,39 @@
+# 证据表 · austin-seven
+# 生成：scripts/build_evidence.py（evidence_id / source_id / source_span / original_quote 不要手改）
+# 手填：field =「<字段组>/<项目>」，claim_scope = 五级之一
+# 空 field 或空 claim_scope 视为未登记，check_evidence.py 报 E。
+schema_version: 1
+kind: evidence-table
+ku_id: works/austin-seven.md
+ku_type: work
+doc_id: ch23-britain
+independence_group: book_ch23-britain
+evidence:
+- evidence_id: evd-austin-seven-001
+  field: 基本信息/设计者
+  source_id: ch23-britain
+  source_span: L216
+  original_quote: 1922年，该公司引进了“奥斯丁7”，这款汽车是由赫伯特·奥斯丁和一位年轻的设计师斯坦利·埃奇（Stanley Edge, 1903—1990）设计的（图23.09）。
+  claim_scope: basic_fact
+  accessed_date: null
+- evidence_id: evd-austin-seven-002
+  field: 评价与研究/定位
+  source_id: ch23-britain
+  source_span: L216
+  original_quote: 这款汽车相当小，超过了福特T型，在欧洲大众市场一举战胜了福特。
+  claim_scope: basic_fact
+  accessed_date: null
+- evidence_id: evd-austin-seven-003
+  field: 创作过程/设计
+  source_id: ch23-britain
+  source_span: L216
+  original_quote: “奥斯丁7”是第一辆迎合了较低收入家庭的小汽车，被设计成有着引擎盖和挡风玻璃的四座游览车。
+  claim_scope: basic_fact
+  accessed_date: null
+- evidence_id: evd-austin-seven-004
+  field: 创作过程/生产
+  source_id: ch23-britain
+  source_span: L216
+  original_quote: 座位原本设计成较为紧致和有趣的版本，汽车内部有着更加宽敞的空间，这种座位发行于1925年，一直到1939年“奥斯丁7”都一直在投入生产。
+  claim_scope: basic_fact
+  accessed_date: null

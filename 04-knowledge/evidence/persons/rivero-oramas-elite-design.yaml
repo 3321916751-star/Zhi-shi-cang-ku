@@ -1,0 +1,18 @@
+# 证据表 · rivero-oramas-elite-design
+# 生成：scripts/build_evidence.py（evidence_id / source_id / source_span / original_quote 不要手改）
+# 手填：field =「<字段组>/<项目>」，claim_scope = 五级之一
+# 空 field 或空 claim_scope 视为未登记，check_evidence.py 报 E。
+schema_version: 1
+kind: evidence-table
+ku_id: persons/rivero-oramas-elite-design.md
+ku_type: person
+doc_id: ch30-latin-america-south
+independence_group: book_ch30-latin-america-south
+evidence:
+- evidence_id: evd-rivero-oramas-elite-design-001
+  field: 创作过程/封面
+  source_id: ch30-latin-america-south
+  source_span: L424
+  original_quote: 里奥罗·奥拉马斯还为《精英》做过平面设计，包括设计封面，提供插图，设计迭代的多种标题字母，绘制首字母和排列文章。
+  claim_scope: basic_fact
+  accessed_date: null

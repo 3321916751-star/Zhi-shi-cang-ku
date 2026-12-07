@@ -1,0 +1,26 @@
+# 证据表 · levant-fair-design-team
+# 生成：scripts/build_evidence.py（evidence_id / source_id / source_span / original_quote 不要手改）
+# 手填：field =「<字段组>/<项目>」，claim_scope = 五级之一
+# 空 field 或空 claim_scope 视为未登记，check_evidence.py 报 E。
+schema_version: 1
+kind: evidence-table
+ku_id: persons/levant-fair-design-team.md
+ku_type: person
+doc_id: ch32-middle-east
+independence_group: book_ch32-middle-east
+evidence:
+- evidence_id: evd-levant-fair-design-team-001
+  field: 创作过程/办公室
+  source_id: ch32-middle-east
+  source_span: L532
+  original_quote: 由艺术家、建筑师阿里耶·埃尔-哈纳尼（Arieh El-Hanani, 1898—1985）和工程师威利·威尔斯克（Willie Weltsch, 1887—1978）担任主管的一个科技办公室，指导了这场展会各方面的设计工作。
+  claim_scope: basic_fact
+  accessed_date: null
+- evidence_id: evd-levant-fair-design-team-002
+  field: 创作过程/建筑师
+  source_id: ch32-middle-east
+  source_span: L532
+  original_quote: 参与该项目策划的建筑师包括：理查德·考夫曼（Richard Kaufmann, 1887—1958），他从德国移民巴勒斯坦，并在此工作了10年；亚利耶·沙隆（Arieh Sharon, 1900—1984），出生于加利西亚，之前是包豪斯的学生，曾为特拉维夫市设计了多座现代风格建筑；吉尼亚·埃弗巴克（Genia Averbuch, 1909—1977），一位年轻的设计师，是这次展会圆形Café
+    Galina的设计者之一。
+  claim_scope: basic_fact
+  accessed_date: null

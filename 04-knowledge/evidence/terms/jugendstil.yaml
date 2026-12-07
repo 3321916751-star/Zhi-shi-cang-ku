@@ -1,0 +1,32 @@
+# 证据表 · jugendstil
+# 生成：scripts/build_evidence.py（evidence_id / source_id / source_span / original_quote 不要手改）
+# 手填：field =「<字段组>/<项目>」，claim_scope = 五级之一
+# 空 field 或空 claim_scope 视为未登记，check_evidence.py 报 E。
+schema_version: 1
+kind: evidence-table
+ku_id: terms/jugendstil.md
+ku_type: term
+doc_id: ch12-art-nouveau
+independence_group: book_ch12-art-nouveau
+evidence:
+- evidence_id: evd-jugendstil-001
+  field: 题名/中文名
+  source_id: ch12-art-nouveau
+  source_span: L328
+  original_quote: 随着象征主义运动在法国和比利时的发展，启蒙理性主义（Enlightenment rationalism）受到了弗里德里希·尼采（Friedrich Nietzsche）的哲学的挑战，他对个体的狂热和对中产阶级文化的批评在某种意义上为“青年风格”（Jugendstil），相当于德国人的新艺术风格（Art Nouveau），做好了准备。
+  claim_scope: basic_fact
+  accessed_date: null
+- evidence_id: evd-jugendstil-002
+  field: 基本信息/名称来源
+  source_id: ch12-art-nouveau
+  source_span: L332
+  original_quote: 该运动的名字取自首次出版于1896年的慕尼黑的文学杂志《青年》（Jugend）。
+  claim_scope: basic_fact
+  accessed_date: null
+- evidence_id: evd-jugendstil-003
+  field: 创作过程/产业背景
+  source_id: ch12-art-nouveau
+  source_span: L328
+  original_quote: 在 1873 至 1913 年间，德国迅速成长为一支产业力量，在除法国外的欧洲大陆各国的所有主要市场上占据主导地位。
+  claim_scope: basic_fact
+  accessed_date: null

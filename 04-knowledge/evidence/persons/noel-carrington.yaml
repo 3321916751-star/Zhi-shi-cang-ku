@@ -1,0 +1,25 @@
+# 证据表 · noel-carrington
+# 生成：scripts/build_evidence.py（evidence_id / source_id / source_span / original_quote 不要手改）
+# 手填：field =「<字段组>/<项目>」，claim_scope = 五级之一
+# 空 field 或空 claim_scope 视为未登记，check_evidence.py 报 E。
+schema_version: 1
+kind: evidence-table
+ku_id: persons/noel-carrington.md
+ku_type: person
+doc_id: ch23-britain
+independence_group: book_ch23-britain
+evidence:
+- evidence_id: evd-noel-carrington-001
+  field: 基本信息/身份
+  source_id: ch23-britain
+  source_span: L192
+  original_quote: 另外一个评论家诺埃尔·卡林顿（Noel Carrington, 1895—1989），他也是装帧设计师和出版商，他曾经尝试着将手工艺传统与现代设计需求联合起来。
+  claim_scope: basic_fact
+  accessed_date: null
+- evidence_id: evd-noel-carrington-002
+  field: 创作过程/著作
+  source_id: ch23-britain
+  source_span: L192
+  original_quote: 在他1934年出版的《文明中的设计》中，卡林顿站在艺术家的角度，试图从现代机器文明的尺度中来保护大众利益。
+  claim_scope: basic_fact
+  accessed_date: null

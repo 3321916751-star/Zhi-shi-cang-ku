@@ -1,0 +1,25 @@
+# 证据表 · ecko-radio-company
+# 生成：scripts/build_evidence.py（evidence_id / source_id / source_span / original_quote 不要手改）
+# 手填：field =「<字段组>/<项目>」，claim_scope = 五级之一
+# 空 field 或空 claim_scope 视为未登记，check_evidence.py 报 E。
+schema_version: 1
+kind: evidence-table
+ku_id: institutions/ecko-radio-company.md
+ku_type: institution
+doc_id: ch23-britain
+independence_group: book_ch23-britain
+evidence:
+- evidence_id: evd-ecko-radio-company-001
+  field: 创作过程/生产
+  source_id: ch23-britain
+  source_span: L179
+  original_quote: 科尔在英国建立了一个塑料模型工厂，也曾委托希玛耶夫和威尔斯·科茨以及其他的现代设计师来设计收音机外盒，这些外盒都可以利用人造树胶投入生产，人造树胶是一种新的塑造材料，因为这些用途而逐渐为人们所重视。
+  claim_scope: basic_fact
+  accessed_date: null
+- evidence_id: evd-ecko-radio-company-002
+  field: 创作过程/委托
+  source_id: ch23-britain
+  source_span: L179
+  original_quote: 20世纪30年代，有着“红犀牛”商标的收音机模型，来自威尔斯·科茨所设计的圆形外壳。
+  claim_scope: basic_fact
+  accessed_date: null

@@ -1,0 +1,32 @@
+# 证据表 · cleanlining-visual-language
+# 生成：scripts/build_evidence.py（evidence_id / source_id / source_span / original_quote 不要手改）
+# 手填：field =「<字段组>/<项目>」，claim_scope = 五级之一
+# 空 field 或空 claim_scope 视为未登记，check_evidence.py 报 E。
+schema_version: 1
+kind: evidence-table
+ku_id: terms/cleanlining-visual-language.md
+ku_type: term
+doc_id: ch28-united-states
+independence_group: book_ch28-united-states
+evidence:
+- evidence_id: evd-cleanlining-visual-language-001
+  field: 创作过程/定义
+  source_id: ch28-united-states
+  source_span: L316
+  original_quote: 贝尔·盖迪斯设计的标准电炉和德雷夫斯的GE冰箱都为家用电器和其他工业产品使用了简化的现代视觉语言，德雷夫斯后来将它定义为“清爽风”（“cleanlining”）。
+  claim_scope: basic_fact
+  accessed_date: null
+- evidence_id: evd-cleanlining-visual-language-002
+  field: 创作过程/对比
+  source_id: ch28-united-states
+  source_span: L316
+  original_quote: 虽然，欧洲人几年 前就突破了历史风格的桎梏，但现代主义主要用在家具和灯具上，而不是像电炉、冰箱这样的家用电器上。
+  claim_scope: basic_fact
+  accessed_date: null
+- evidence_id: evd-cleanlining-visual-language-003
+  field: 创作过程/扩散
+  source_id: ch28-united-states
+  source_span: L316
+  original_quote: 在贝尔·盖迪斯和德雷夫斯的领导下，收音机、相机、吸尘器和厨房家电的其他美国制造商也逐渐接纳了这种风格。
+  claim_scope: basic_fact
+  accessed_date: null

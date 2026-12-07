@@ -1,0 +1,39 @@
+# 证据表 · ayers-clients-ceca
+# 生成：scripts/build_evidence.py（evidence_id / source_id / source_span / original_quote 不要手改）
+# 手填：field =「<字段组>/<项目>」，claim_scope = 五级之一
+# 空 field 或空 claim_scope 视为未登记，check_evidence.py 报 E。
+schema_version: 1
+kind: evidence-table
+ku_id: institutions/ayers-clients-ceca.md
+ku_type: institution
+doc_id: ch28-united-states
+independence_group: book_ch28-united-states
+evidence:
+- evidence_id: evd-ayers-clients-ceca-001
+  field: 创作过程/客户
+  source_id: ch28-united-states
+  source_span: L833
+  original_quote: 如德·比尔斯联合矿业公司、克莱马克斯钼矿以及法国步兵等客户，为它们制造奢侈品或提供昂贵的服务，现代艺术可以成为它们的质量和独家经销的标志。
+  claim_scope: basic_fact
+  accessed_date: null
+- evidence_id: evd-ayers-clients-ceca-002
+  field: 创作过程/佩普基
+  source_id: ch28-united-states
+  source_span: L833
+  original_quote: 相对而言，艾耶父子广告公司的另一位客户美国集装箱公司（CCA）制造纸板箱，这家公司的创始人和主要负责人沃尔特·佩普基（Walter Paepcke）懂得现代艺术能如何为平凡的商品增加光彩。
+  claim_scope: basic_fact
+  accessed_date: null
+- evidence_id: evd-ayers-clients-ceca-003
+  field: 创作过程/雅各布森
+  source_id: ch28-united-states
+  source_span: L833
+  original_quote: 1936年，佩普基聘用埃格博特·雅各布森担任CCA的设计总监，也许这是第一次设计 师在一家美国公司得到这样的职位。
+  claim_scope: basic_fact
+  accessed_date: null
+- evidence_id: evd-ayers-clients-ceca-004
+  field: 创作过程/雅各布森
+  source_id: ch28-united-states
+  source_span: L833
+  original_quote: 雅各布森与艾耶父子广告公司密切配合设计公司广告，同时也制定了公司识别项目，还设计了CCA公司的工厂和车间。
+  claim_scope: basic_fact
+  accessed_date: null

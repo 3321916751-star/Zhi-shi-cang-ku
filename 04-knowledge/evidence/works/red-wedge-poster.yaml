@@ -1,0 +1,25 @@
+# 证据表 · red-wedge-poster
+# 生成：scripts/build_evidence.py（evidence_id / source_id / source_span / original_quote 不要手改）
+# 手填：field =「<字段组>/<项目>」，claim_scope = 五级之一
+# 空 field 或空 claim_scope 视为未登记，check_evidence.py 报 E。
+schema_version: 1
+kind: evidence-table
+ku_id: works/red-wedge-poster.md
+ku_type: work
+doc_id: ch20-soviet-union
+independence_group: book_ch20-soviet-union
+evidence:
+- evidence_id: evd-red-wedge-poster-001
+  field: 基本信息/作者
+  source_id: ch20-soviet-union
+  source_span: L111
+  original_quote: 利西茨基在1920年的海报《红色 的楔子打击白色》（Beat the Whites with the Red Wedge）（图20.06）中采用了一种更具体的至上主义语言变体。
+  claim_scope: basic_fact
+  accessed_date: null
+- evidence_id: evd-red-wedge-poster-002
+  field: 创作过程/图像
+  source_id: ch20-soviet-union
+  source_span: L111
+  original_quote: 尽管可把海报看作代表红军的楔子穿透象征红军对手白军的白色圆形区域，但这还是不能有效地将含意传达给广大群众，他们往往更习惯基于现实主义的想象。
+  claim_scope: basic_fact
+  accessed_date: null

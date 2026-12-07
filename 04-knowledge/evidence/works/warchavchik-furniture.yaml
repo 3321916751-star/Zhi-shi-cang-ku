@@ -1,0 +1,46 @@
+# 证据表 · warchavchik-furniture
+# 生成：scripts/build_evidence.py（evidence_id / source_id / source_span / original_quote 不要手改）
+# 手填：field =「<字段组>/<项目>」，claim_scope = 五级之一
+# 空 field 或空 claim_scope 视为未登记，check_evidence.py 报 E。
+schema_version: 1
+kind: evidence-table
+ku_id: works/warchavchik-furniture.md
+ku_type: work
+doc_id: ch29-latin-america-caribbean
+independence_group: book_ch29-latin-america-caribbean
+evidence:
+- evidence_id: evd-warchavchik-furniture-001
+  field: 创作过程/系列
+  source_id: ch29-latin-america-caribbean
+  source_span: L473
+  original_quote: 正如玛丽亚·塞西莉亚·洛希沃·多斯·桑托斯（Maria Cecilia Loschiavo dos Santos）所指出的，1928年至1933年间，沃彻维奇克开发了 完整的一系列家具，所有的部件都遵从现代主义原则进行了设计。
+  claim_scope: basic_fact
+  accessed_date: null
+- evidence_id: evd-warchavchik-furniture-002
+  field: 创作过程/木材
+  source_id: ch29-latin-america-caribbean
+  source_span: L473
+  original_quote: 他以木材进行制作，运用不同的几何平面和体量来设计餐桌、椅子、书桌和书架。
+  claim_scope: basic_fact
+  accessed_date: null
+- evidence_id: evd-warchavchik-furniture-003
+  field: 创作过程/钢管
+  source_id: ch29-latin-america-caribbean
+  source_span: L473
+  original_quote: 他用弯曲的镀铬钢管和软垫设计过椅子。
+  claim_scope: basic_fact
+  accessed_date: null
+- evidence_id: evd-warchavchik-furniture-004
+  field: 创作过程/委托
+  source_id: ch29-latin-america-caribbean
+  source_span: L473
+  original_quote: 沃彻维奇克还为保利斯塔医学协会（Paulista Association of Medicine）的阅览室设计过一张主要由不同形状的木制平面构成的长条桌、椅。
+  claim_scope: basic_fact
+  accessed_date: null
+- evidence_id: evd-warchavchik-furniture-005
+  field: 创作过程/尺度
+  source_id: ch29-latin-america-caribbean
+  source_span: L473
+  original_quote: 不过，这些椅子的平面壁板超过了实际需要的尺度，这使之看起来非常笨重，尽管设计师是本着理性主义的立场进行设计的。
+  claim_scope: basic_fact
+  accessed_date: null

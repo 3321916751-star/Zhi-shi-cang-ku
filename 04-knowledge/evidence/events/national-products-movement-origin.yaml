@@ -1,0 +1,18 @@
+# 证据表 · national-products-movement-origin
+# 生成：scripts/build_evidence.py（evidence_id / source_id / source_span / original_quote 不要手改）
+# 手填：field =「<字段组>/<项目>」，claim_scope = 五级之一
+# 空 field 或空 claim_scope 视为未登记，check_evidence.py 报 E。
+schema_version: 1
+kind: evidence-table
+ku_id: events/national-products-movement-origin.md
+ku_type: event
+doc_id: ch35-asia-china-siam
+independence_group: book_ch35-asia-china-siam
+evidence:
+- evidence_id: evd-national-products-movement-origin-001
+  field: 创作过程/范例
+  source_id: ch35-asia-china-siam
+  source_span: L115
+  original_quote: 历史学家卡尔·格特（Karl Gerth）曾贴切地描述，那些穿着旗袍努力令自己变得摩登的中国女性正是大规模国货运动中的一个范例，这个运动起源于一战时期对美日商品的抵制，伴随着中华民国的成立，中华国货维持会也于1911年创办起来，在它传播的观点中认为，新共和国的生存依赖于中国对自身产业的保护。
+  claim_scope: basic_fact
+  accessed_date: null

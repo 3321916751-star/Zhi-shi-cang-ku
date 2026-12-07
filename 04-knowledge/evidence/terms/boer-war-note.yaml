@@ -1,0 +1,25 @@
+# 证据表 · boer-war-note
+# 生成：scripts/build_evidence.py（evidence_id / source_id / source_span / original_quote 不要手改）
+# 手填：field =「<字段组>/<项目>」，claim_scope = 五级之一
+# 空 field 或空 claim_scope 视为未登记，check_evidence.py 报 E。
+schema_version: 1
+kind: evidence-table
+ku_id: terms/boer-war-note.md
+ku_type: term
+doc_id: ch31-commonwealth
+independence_group: book_ch31-commonwealth
+evidence:
+- evidence_id: evd-boer-war-note-001
+  field: 创作过程/战争
+  source_id: ch31-commonwealth
+  source_span: L1233
+  original_quote: ①布尔战争：指1899年10月11日—1902年5月31日英国同荷兰移民后裔布尔人建立的德兰士瓦共和国和奥兰治自由邦为争夺南非领土和资源而进行的一场战争，又称南非战争。
+  claim_scope: basic_fact
+  accessed_date: null
+- evidence_id: evd-boer-war-note-002
+  field: 创作过程/支援
+  source_id: ch31-commonwealth
+  source_span: L1233
+  original_quote: 当时，英军得到加拿大、澳大利亚和新西兰等海外殖民地志愿军的支援，这一举动使这些殖民地从英帝国内部争取到了军事自主权。
+  claim_scope: basic_fact
+  accessed_date: null

@@ -1,0 +1,46 @@
+# 证据表 · aniconism
+# 生成：scripts/build_evidence.py（evidence_id / source_id / source_span / original_quote 不要手改）
+# 手填：field =「<字段组>/<项目>」，claim_scope = 五级之一
+# 空 field 或空 claim_scope 视为未登记，check_evidence.py 报 E。
+schema_version: 1
+kind: evidence-table
+ku_id: terms/aniconism.md
+ku_type: term
+doc_id: ch04-medieval-islamic
+independence_group: book_ch04-medieval-islamic
+evidence:
+- evidence_id: evd-aniconism-001
+  field: 基本信息/本章表述
+  source_id: ch04-medieval-islamic
+  source_span: L155
+  original_quote: 不同于欧洲基督教文化将宗教人物和事件的图像作为教会教义强有力的传播媒介，伊斯兰教义并不鼓励通过肖像图片来具象化宗教主题。
+  claim_scope: source_claim
+  accessed_date: null
+- evidence_id: evd-aniconism-002
+  field: 基本信息/替代方式
+  source_id: ch04-medieval-islamic
+  source_span: L155
+  original_quote: 相反，伊斯兰艺术家开发了一套丰富的象征性的语汇系统，或以非具象形象装饰书稿、建筑、瓷砖、金属器皿及玻璃制品。
+  claim_scope: source_claim
+  accessed_date: null
+- evidence_id: evd-aniconism-003
+  field: 释义/书法的双重功能
+  source_id: ch04-medieval-islamic
+  source_span: L155
+  original_quote: 而书法则兼有装饰和文字记录的功能。
+  claim_scope: source_claim
+  accessed_date: null
+- evidence_id: evd-aniconism-004
+  field: 历史用法/钱币改革
+  source_id: ch04-medieval-islamic
+  source_span: L155
+  original_quote: 7世纪末期，哈里发（caliph，译者注：伊斯兰领袖的称号）阿卜杜勒·麦利克（Abd-al-Malik）宣布阿拉伯语为伊斯兰教的官方语言，同时颁布法令用阿拉伯语书写统治者的名字替换硬币上统治者的肖像。
+  claim_scope: basic_fact
+  accessed_date: null
+- evidence_id: evd-aniconism-005
+  field: 历史用法/对比
+  source_id: ch04-medieval-islamic
+  source_span: L155
+  original_quote: 这个法令同罗马帝国对君主的膜拜形成强烈对比，后者的硬币上都印有君主的肖像。
+  claim_scope: source_claim
+  accessed_date: null

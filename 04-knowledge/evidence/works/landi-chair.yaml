@@ -1,0 +1,25 @@
+# 证据表 · landi-chair
+# 生成：scripts/build_evidence.py（evidence_id / source_id / source_span / original_quote 不要手改）
+# 手填：field =「<字段组>/<项目>」，claim_scope = 五级之一
+# 空 field 或空 claim_scope 视为未登记，check_evidence.py 报 E。
+schema_version: 1
+kind: evidence-table
+ku_id: works/landi-chair.md
+ku_type: work
+doc_id: ch24-western-southern-europe
+independence_group: book_ch24-western-southern-europe
+evidence:
+- evidence_id: evd-landi-chair-001
+  field: 创作过程/场合
+  source_id: ch24-western-southern-europe
+  source_span: L482
+  original_quote: 而为了展现现代性，组织者委托设计了大量的建筑物和一款户外家具——由汉斯·科雷（Hans Coray, 1906—1991）设计的“兰迪”（Landi）椅，这款椅子成为此次展览会标志性的印记。
+  claim_scope: basic_fact
+  accessed_date: null
+- evidence_id: evd-landi-chair-002
+  field: 创作过程/结构
+  source_id: ch24-western-southern-europe
+  source_span: L482
+  original_quote: 这款椅子可以折叠堆放，具有弯曲的铝制框架，椅背和椅面上的小孔可以起到装饰作用（图24.18）。
+  claim_scope: basic_fact
+  accessed_date: null

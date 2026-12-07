@@ -1,0 +1,18 @@
+# 证据表 · stevens-williams-glass
+# 生成：scripts/build_evidence.py（evidence_id / source_id / source_span / original_quote 不要手改）
+# 手填：field =「<字段组>/<项目>」，claim_scope = 五级之一
+# 空 field 或空 claim_scope 视为未登记，check_evidence.py 报 E。
+schema_version: 1
+kind: evidence-table
+ku_id: institutions/stevens-williams-glass.md
+ku_type: institution
+doc_id: ch23-britain
+independence_group: book_ch23-britain
+evidence:
+- evidence_id: evd-stevens-williams-glass-001
+  field: 创作过程/设计
+  source_id: ch23-britain
+  source_span: L158
+  original_quote: 莫里还为史蒂文森 & 威廉姆斯（Stevens & Williams）工厂设计过玻璃水瓶和葡萄酒杯，所采用的是简单干净的形状，史蒂文森 & 威廉姆斯工厂设计了“爵士时代鸡尾酒系列”，还有为威治伍德陶器（商标名称）设计咖啡器具和陶瓷啤酒杯以及水壶等产品，威治伍德陶器是英国最老的陶瓷制造商（图 23.06）。
+  claim_scope: basic_fact
+  accessed_date: null

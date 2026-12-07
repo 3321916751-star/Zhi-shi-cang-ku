@@ -1,0 +1,39 @@
+# 证据表 · svenska-slojdforeningen
+# 生成：scripts/build_evidence.py（evidence_id / source_id / source_span / original_quote 不要手改）
+# 手填：field =「<字段组>/<项目>」，claim_scope = 五级之一
+# 空 field 或空 claim_scope 视为未登记，check_evidence.py 报 E。
+schema_version: 1
+kind: evidence-table
+ku_id: institutions/svenska-slojdforeningen.md
+ku_type: institution
+doc_id: ch26-scandinavia
+independence_group: book_ch26-scandinavia
+evidence:
+- evidence_id: evd-svenska-slojdforeningen-001
+  field: 基本信息/性质
+  source_id: ch26-scandinavia
+  source_span: L13
+  original_quote: 在瑞典，德意志制造联盟（the Deutscher Werkbund）对瑞典手工艺与设计协会（Svenska Slojdföreningen）的重新定位产生了显著的影响。
+  claim_scope: basic_fact
+  accessed_date: null
+- evidence_id: evd-svenska-slojdforeningen-002
+  field: 创作过程/人物
+  source_id: ch26-scandinavia
+  source_span: L13
+  original_quote: 波尔森在一战前住在德国，从1916年加入瑞典手工艺与设计协会起至30年代均是该协会的核心成员。
+  claim_scope: basic_fact
+  accessed_date: null
+- evidence_id: evd-svenska-slojdforeningen-003
+  field: 创作过程/影响
+  source_id: ch26-scandinavia
+  source_span: L13
+  original_quote: 波尔森在德国吸收了德意志制造联盟的观念，特别是该联盟重要推动者赫蒙·穆特修斯（Hermann Muthesius）的思想，但他也深受到早期瑞典设计改革者艾伦·凯（Ellen Kay, 1849—1926）著作的影响。
+  claim_scope: basic_fact
+  accessed_date: null
+- evidence_id: evd-svenska-slojdforeningen-004
+  field: 创作过程/驻厂设计师
+  source_id: ch26-scandinavia
+  source_span: L17
+  original_quote: 两年前，手工艺和设计协会建立了一个机构，为在瑞典工业界的艺术家找工作，特别是玻璃制造商奥列佛（Orrefors）和古斯塔夫斯贝里（Gustavsberg）陶瓷厂，雇用了艺术家作为驻厂设计师。
+  claim_scope: basic_fact
+  accessed_date: null

@@ -1,0 +1,32 @@
+# 证据表 · aldine-press
+# 生成：scripts/build_evidence.py（evidence_id / source_id / source_span / original_quote 不要手改）
+# 手填：field =「<字段组>/<项目>」，claim_scope = 五级之一
+# 空 field 或空 claim_scope 视为未登记，check_evidence.py 报 E。
+schema_version: 1
+kind: evidence-table
+ku_id: institutions/aldine-press.md
+ku_type: institution
+doc_id: ch06-renaissance-ottoman
+independence_group: book_ch06-renaissance-ottoman
+evidence:
+- evidence_id: evd-aldine-press-001
+  field: 评价与研究/贡献
+  source_id: ch06-renaissance-ottoman
+  source_span: L387
+  original_quote: 成功应用印刷手段推广经典文学读物的威尼斯印刷大亨阿尔都斯·马努蒂乌斯（Aldus Manutius, 1450—1515年）在将罗马字体作为出 版业规范推广到德国之外地区的工作中投入了很大努力。
+  claim_scope: source_claim
+  accessed_date: null
+- evidence_id: evd-aldine-press-002
+  field: 创作过程/出版
+  source_id: ch06-renaissance-ottoman
+  source_span: L387
+  original_quote: 他在1494年成立了阿尔丁（Aldine）出版社，在1502年出版了一系列希腊和罗马著名作者的作品，如亚里士多德（Aristotle）、忒俄克里托斯（Theocritus）、阿里斯多芬（Aristophanes）、维吉尔（Virgil）、茹韦纳尔（Juvenal）、修昔底德斯（Thucydides）和索福克勒斯（Sophocles）。
+  claim_scope: basic_fact
+  accessed_date: null
+- evidence_id: evd-aldine-press-003
+  field: 创作过程/排版
+  source_id: ch06-renaissance-ottoman
+  source_span: L394
+  original_quote: 阿尔都斯在书籍出版上的成功离不开排版，其设计师是博洛尼亚的弗兰西斯科·格里夫（Francesco Griffo, 1450—1518年）。
+  claim_scope: basic_fact
+  accessed_date: null

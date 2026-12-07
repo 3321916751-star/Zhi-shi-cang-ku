@@ -1,0 +1,32 @@
+# 证据表 · madras-industry-department-closure
+# 生成：scripts/build_evidence.py（evidence_id / source_id / source_span / original_quote 不要手改）
+# 手填：field =「<字段组>/<项目>」，claim_scope = 五级之一
+# 空 field 或空 claim_scope 视为未登记，check_evidence.py 报 E。
+schema_version: 1
+kind: evidence-table
+ku_id: events/madras-industry-department-closure.md
+ku_type: event
+doc_id: ch34-asia-india-burma
+independence_group: book_ch34-asia-india-burma
+evidence:
+- evidence_id: evd-madras-industry-department-closure-001
+  field: 创作过程/警觉
+  source_id: ch34-asia-india-burma
+  source_span: L133
+  original_quote: 部分印度人对马德拉斯工业部十分欢迎，这也令英国商人们警觉到新兴企业将使他们不得不面对本可避免的竞争。
+  claim_scope: basic_fact
+  accessed_date: null
+- evidence_id: evd-madras-industry-department-closure-002
+  field: 创作过程/关闭
+  source_id: ch34-asia-india-burma
+  source_span: L133
+  original_quote: 抗议的结果是，印度的国务大臣莫利爵士（Lord Morley）在1910年关闭了这个部门，并阻止成立任何由马德拉斯政府支持的先驱型工业企业。
+  claim_scope: basic_fact
+  accessed_date: null
+- evidence_id: evd-madras-industry-department-closure-003
+  field: 创作过程/去职
+  source_id: ch34-asia-india-burma
+  source_span: L133
+  original_quote: 此后，查特顿离开马德拉斯并担任迈索尔（Mysore）政府的顾问。
+  claim_scope: basic_fact
+  accessed_date: null

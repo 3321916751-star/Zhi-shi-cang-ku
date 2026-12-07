@@ -1,0 +1,32 @@
+# 证据表 · sears-design-department
+# 生成：scripts/build_evidence.py（evidence_id / source_id / source_span / original_quote 不要手改）
+# 手填：field =「<字段组>/<项目>」，claim_scope = 五级之一
+# 空 field 或空 claim_scope 视为未登记，check_evidence.py 报 E。
+schema_version: 1
+kind: evidence-table
+ku_id: institutions/sears-design-department.md
+ku_type: institution
+doc_id: ch28-united-states
+independence_group: book_ch28-united-states
+evidence:
+- evidence_id: evd-sears-design-department-001
+  field: 基本信息/时间
+  source_id: ch28-united-states
+  source_span: L377
+  original_quote: 1932年，西尔斯组建了自己的商店规划和展示部，多年由公司的一名员工莱斯·琼斯（Les Janes，生卒不详）领导。
+  claim_scope: basic_fact
+  accessed_date: null
+- evidence_id: evd-sears-design-department-002
+  field: 创作过程/设计部
+  source_id: ch28-united-states
+  source_span: L377
+  original_quote: 西尔斯还组建了设计部，更可能是受到对手蒙哥马利·沃德公司1931年 创办设计部的提示。
+  claim_scope: basic_fact
+  accessed_date: null
+- evidence_id: evd-sears-design-department-003
+  field: 创作过程/设计师
+  source_id: ch28-united-states
+  source_span: L377
+  original_quote: 1934年西尔斯聘请杰克·摩根（Jack Morgan, 1903—1986）担任首席产品设计师。
+  claim_scope: basic_fact
+  accessed_date: null

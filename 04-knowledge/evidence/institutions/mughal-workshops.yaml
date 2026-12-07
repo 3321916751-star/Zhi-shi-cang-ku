@@ -1,0 +1,39 @@
+# 证据表 · mughal-workshops
+# 生成：scripts/build_evidence.py（evidence_id / source_id / source_span / original_quote 不要手改）
+# 手填：field =「<字段组>/<项目>」，claim_scope = 五级之一
+# 空 field 或空 claim_scope 视为未登记，check_evidence.py 报 E。
+schema_version: 1
+kind: evidence-table
+ku_id: institutions/mughal-workshops.md
+ku_type: institution
+doc_id: ch07-cultural-encounters
+independence_group: book_ch07-cultural-encounters
+evidence:
+- evidence_id: evd-mughal-workshops-001
+  field: 基本信息/时代
+  source_id: ch07-cultural-encounters
+  source_span: L392
+  original_quote: 莫卧儿王朝（1556—1707年）时期，手工艺呈现出百花齐放的局面。
+  claim_scope: basic_fact
+  accessed_date: null
+- evidence_id: evd-mughal-workshops-002
+  field: 创作过程/画室
+  source_id: ch07-cultural-encounters
+  source_span: L392
+  original_quote: 他为画师们修建了画室，由两位来自波斯宫廷的艺术家负责管理。
+  claim_scope: basic_fact
+  accessed_date: null
+- evidence_id: evd-mughal-workshops-003
+  field: 创作过程/工坊
+  source_id: ch07-cultural-encounters
+  source_span: L394
+  original_quote: 除了为艺术家设置宫廷工坊之外，阿克巴及其继承者贾汉吉（Jahangir）、沙贾汗（Shah Jahan）也为纺织品、木器、珠宝、装饰性武器、金属器和玉器的制作设立了专门的工坊。
+  claim_scope: basic_fact
+  accessed_date: null
+- evidence_id: evd-mughal-workshops-004
+  field: 评价与研究/限度
+  source_id: ch07-cultural-encounters
+  source_span: L406
+  original_quote: 莫卧儿宫廷以皇家财富建立专业工坊推动工艺发展的模式不利于新设计的发明，也不利于发展流水线生产。
+  claim_scope: interpretive_claim
+  accessed_date: null

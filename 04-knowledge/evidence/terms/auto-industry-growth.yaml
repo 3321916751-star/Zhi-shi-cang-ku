@@ -1,0 +1,25 @@
+# 证据表 · auto-industry-growth
+# 生成：scripts/build_evidence.py（evidence_id / source_id / source_span / original_quote 不要手改）
+# 手填：field =「<字段组>/<项目>」，claim_scope = 五级之一
+# 空 field 或空 claim_scope 视为未登记，check_evidence.py 报 E。
+schema_version: 1
+kind: evidence-table
+ku_id: terms/auto-industry-growth.md
+ku_type: term
+doc_id: ch28-united-states
+independence_group: book_ch28-united-states
+evidence:
+- evidence_id: evd-auto-industry-growth-001
+  field: 创作过程/普及
+  source_id: ch28-united-states
+  source_span: L464
+  original_quote: 美国社会大多数人拥有了汽车，并且事实上他们不断增长的汽车使用对经济产生的巨大影响，从道路建设到快速增加的加油站以及郊区住宅的建设。
+  claim_scope: basic_fact
+  accessed_date: null
+- evidence_id: evd-auto-industry-growth-002
+  field: 创作过程/产量
+  source_id: ch28-united-states
+  source_span: L464
+  original_quote: 到了1929年，美国制造商控制了世界85%的汽车制造，而三家大型公司——福特、通用汽车和克莱斯勒控制了国内市场。
+  claim_scope: basic_fact
+  accessed_date: null

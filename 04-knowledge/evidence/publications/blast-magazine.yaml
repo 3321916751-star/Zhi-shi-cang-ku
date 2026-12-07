@@ -1,0 +1,46 @@
+# 证据表 · blast-magazine
+# 生成：scripts/build_evidence.py（evidence_id / source_id / source_span / original_quote 不要手改）
+# 手填：field =「<字段组>/<项目>」，claim_scope = 五级之一
+# 空 field 或空 claim_scope 视为未登记，check_evidence.py 报 E。
+schema_version: 1
+kind: evidence-table
+ku_id: publications/blast-magazine.md
+ku_type: publication
+doc_id: ch18-avant-garde
+independence_group: book_ch18-avant-garde
+evidence:
+- evidence_id: evd-blast-magazine-001
+  field: 基本信息/命名
+  source_id: ch18-avant-garde
+  source_span: L531
+  original_quote: 马里内蒂的弟子内文森建议了这个名字“爆炸”（Blast）。
+  claim_scope: basic_fact
+  accessed_date: null
+- evidence_id: evd-blast-magazine-002
+  field: 基本信息/期数
+  source_id: ch18-avant-garde
+  source_span: L531
+  original_quote: 杂志只出版了两期，第一期在1914年，第二期在随后一年。
+  claim_scope: basic_fact
+  accessed_date: null
+- evidence_id: evd-blast-magazine-003
+  field: 创作过程/封面
+  source_id: ch18-avant-garde
+  source_span: L531
+  original_quote: 为了对英国公众产生视觉冲击，刘易斯选择明亮的深褐色和紫红色作为第一期的封面，以大胆的对角线分布标题的字母。
+  claim_scope: basic_fact
+  accessed_date: null
+- evidence_id: evd-blast-magazine-004
+  field: 创作过程/排版
+  source_id: ch18-avant-garde
+  source_span: L542
+  original_quote: 刘易斯他选择了一个单一的字体，但为了修辞强调，设置了各种大小的字体，并用单词的大小写将字母交替呈现（图18.18）。
+  claim_scope: basic_fact
+  accessed_date: null
+- evidence_id: evd-blast-magazine-005
+  field: 创作过程/封面
+  source_id: ch18-avant-garde
+  source_span: L544
+  original_quote: 刘易斯的《爆炸》的第二期封面，以士兵和尖步枪的有角度的绘图为特征，暗指该杂志对英 国参与第一次世界大战的支持（图18.19）。
+  claim_scope: basic_fact
+  accessed_date: null

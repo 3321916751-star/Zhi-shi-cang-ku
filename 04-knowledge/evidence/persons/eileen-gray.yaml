@@ -1,0 +1,39 @@
+# 证据表 · eileen-gray
+# 生成：scripts/build_evidence.py（evidence_id / source_id / source_span / original_quote 不要手改）
+# 手填：field =「<字段组>/<项目>」，claim_scope = 五级之一
+# 空 field 或空 claim_scope 视为未登记，check_evidence.py 报 E。
+schema_version: 1
+kind: evidence-table
+ku_id: persons/eileen-gray.md
+ku_type: person
+doc_id: ch22-france
+independence_group: book_ch22-france
+evidence:
+- evidence_id: evd-eileen-gray-001
+  field: 创作过程/委托
+  source_id: ch22-france
+  source_span: L59
+  original_quote: 他聘请了年轻的爱尔兰设计师艾琳·格雷（Eileen Gray, 1879—1976）为他设计一些家具，格雷1914年 完成了她的第一项设计委托，一座漆艺屏风。
+  claim_scope: basic_fact
+  accessed_date: null
+- evidence_id: evd-eileen-gray-002
+  field: 创作过程/师承
+  source_id: ch22-france
+  source_span: L68
+  original_quote: 为杜塞工作之前，也在杜南向菅原精选学习漆艺前，艾琳·格雷就曾追随他深入研究漆艺。
+  claim_scope: basic_fact
+  accessed_date: null
+- evidence_id: evd-eileen-gray-003
+  field: 创作过程/委托
+  source_id: ch22-france
+  source_span: L68
+  original_quote: 不像为杜塞那样设计单件家具，格雷设计了整个塔尔博特公寓的室内，这个项目大约耗费了四年时间。
+  claim_scope: basic_fact
+  accessed_date: null
+- evidence_id: evd-eileen-gray-004
+  field: 创作过程/作品
+  source_id: ch22-france
+  source_span: L68
+  original_quote: 她用漆艺面板覆盖了整个门厅，还在沙龙里面，创作了一张漆艺和 镶嵌龟壳的独木舟沙发，这款沙发也被称为“床船”，人可以斜倚在沙发里面。
+  claim_scope: basic_fact
+  accessed_date: null

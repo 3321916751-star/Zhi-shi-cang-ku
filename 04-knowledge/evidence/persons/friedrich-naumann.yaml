@@ -1,0 +1,46 @@
+# 证据表 · friedrich-naumann
+# 生成：scripts/build_evidence.py（evidence_id / source_id / source_span / original_quote 不要手改）
+# 手填：field =「<字段组>/<项目>」，claim_scope = 五级之一
+# 空 field 或空 claim_scope 视为未登记，check_evidence.py 报 E。
+schema_version: 1
+kind: evidence-table
+ku_id: persons/friedrich-naumann.md
+ku_type: person
+doc_id: ch17-modern-design
+independence_group: book_ch17-modern-design
+evidence:
+- evidence_id: evd-friedrich-naumann-001
+  field: 题名/中文名
+  source_id: ch17-modern-design
+  source_span: L171
+  original_quote: 弗里德里希·瑙曼成为德意志制造联盟的一员是因为他认为审美问题对于社会和政治十分重要，同时他也期望德国文化能够适应机械时代的脚步。
+  claim_scope: basic_fact
+  accessed_date: null
+- evidence_id: evd-friedrich-naumann-002
+  field: 创作过程/成立
+  source_id: ch17-modern-design
+  source_span: L171
+  original_quote: 1907年10月制造联盟成立之时，瑙曼参加了在慕尼黑举行的成立大会，同时帮助订立了联盟章程。
+  claim_scope: basic_fact
+  accessed_date: null
+- evidence_id: evd-friedrich-naumann-003
+  field: 创作过程/手册
+  source_id: ch17-modern-design
+  source_span: L171
+  original_quote: 他还制作了联盟最初的宣传手册《德国实用艺术》（Deutsche Gewerbekunst）。
+  claim_scope: basic_fact
+  accessed_date: null
+- evidence_id: evd-friedrich-naumann-004
+  field: 创作过程/主张
+  source_id: ch17-modern-design
+  source_span: L171
+  original_quote: 他认为制造联盟应该提升劳动力价值，维护工人利益，并扭转资本主义观念中才存在的观点，即手工技艺无用。
+  claim_scope: basic_fact
+  accessed_date: null
+- evidence_id: evd-friedrich-naumann-005
+  field: 创作过程/主张
+  source_id: ch17-modern-design
+  source_span: L171
+  original_quote: 作为一个饱含激情的支持者，瑙曼认为制造联盟在提升德国经济力量上正如海军联盟在促进德国在世界政治中扮演更强大的军事角色方面所起的作用。
+  claim_scope: basic_fact
+  accessed_date: null

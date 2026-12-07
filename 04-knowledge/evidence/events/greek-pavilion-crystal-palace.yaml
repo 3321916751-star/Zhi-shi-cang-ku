@@ -1,0 +1,46 @@
+# 证据表 · greek-pavilion-crystal-palace
+# 生成：scripts/build_evidence.py（evidence_id / source_id / source_span / original_quote 不要手改）
+# 手填：field =「<字段组>/<项目>」，claim_scope = 五级之一
+# 空 field 或空 claim_scope 视为未登记，check_evidence.py 报 E。
+schema_version: 1
+kind: evidence-table
+ku_id: events/greek-pavilion-crystal-palace.md
+ku_type: event
+doc_id: ch11-exhibitions-europe
+independence_group: book_ch11-exhibitions-europe
+evidence:
+- evidence_id: evd-greek-pavilion-crystal-palace-001
+  field: 基本信息/年份
+  source_id: ch11-exhibitions-europe
+  source_span: L380
+  original_quote: 对于希腊手工艺文化发展有贡献的第二件事是为1851年伦敦水晶宫展览中的希腊场馆（Greek Pavilion）所做的准备。
+  claim_scope: basic_fact
+  accessed_date: null
+- evidence_id: evd-greek-pavilion-crystal-palace-002
+  field: 创作过程/展品
+  source_id: ch11-exhibitions-europe
+  source_span: L380
+  original_quote: 在希腊馆里，如阿特密斯·雅格所指出的，突出的是原材料和手工艺产品。
+  claim_scope: source_claim
+  accessed_date: null
+- evidence_id: evd-greek-pavilion-crystal-palace-003
+  field: 创作过程/展品
+  source_id: ch11-exhibitions-europe
+  source_span: L380
+  original_quote: 在展览的工艺品目录中令人瞩目的是艺术学院教授莱沃伦德·阿加森格罗斯（Reverend Agathangelos，生卒年不详）所做的教会木雕和另一位宗教人士的十字架雕刻，该教会木雕获得一枚金牌。
+  claim_scope: basic_fact
+  accessed_date: null
+- evidence_id: evd-greek-pavilion-crystal-palace-004
+  field: 评价与研究/批评
+  source_id: ch11-exhibitions-europe
+  source_span: L382
+  original_quote: 批评家们忍不住对希腊光荣的古典历史与希腊馆中所展出的贫乏农业产品和民间手工艺进行比较。
+  claim_scope: source_claim
+  accessed_date: null
+- evidence_id: evd-greek-pavilion-crystal-palace-005
+  field: 评价与研究/批评
+  source_id: ch11-exhibitions-europe
+  source_span: L382
+  original_quote: 他们看起来也注意不到希腊在海运和造船方面的高超技艺，这些显然是没有在展览中予以展示。
+  claim_scope: interpretive_claim
+  accessed_date: null

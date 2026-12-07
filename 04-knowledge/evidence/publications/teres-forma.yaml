@@ -1,0 +1,32 @@
+# 证据表 · teres-forma
+# 生成：scripts/build_evidence.py（evidence_id / source_id / source_span / original_quote 不要手改）
+# 手填：field =「<字段组>/<项目>」，claim_scope = 五级之一
+# 空 field 或空 claim_scope 视为未登记，check_evidence.py 报 E。
+schema_version: 1
+kind: evidence-table
+ku_id: publications/teres-forma.md
+ku_type: publication
+doc_id: ch25-central-eastern-europe
+independence_group: book_ch25-central-eastern-europe
+evidence:
+- evidence_id: evd-teres-forma-001
+  field: 基本信息/性质
+  source_id: ch25-central-eastern-europe
+  source_span: L628
+  original_quote: 进步性的建筑和设计杂志《空间与形式》（Térés Forma）诞生，也促进了向更多功能性家具的转变，杂志1928年创刊，一直持续出版到1945年。
+  claim_scope: basic_fact
+  accessed_date: null
+- evidence_id: evd-teres-forma-002
+  field: 创作过程/辩论
+  source_id: ch25-central-eastern-europe
+  source_span: L628
+  original_quote: 围绕最低限度生活空间的辩论发生在国际建筑师协会，其中包含有匈牙利参与者。
+  claim_scope: basic_fact
+  accessed_date: null
+- evidence_id: evd-teres-forma-003
+  field: 创作过程/展览
+  source_id: ch25-central-eastern-europe
+  source_span: L628
+  original_quote: 匈牙利国际建筑师协会集团还组织了两次展览， 探讨了关于集体生活和公共廉租住房方面的问题。
+  claim_scope: basic_fact
+  accessed_date: null

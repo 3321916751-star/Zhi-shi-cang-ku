@@ -1,0 +1,32 @@
+# 证据表 · colonial-labor-and-tax
+# 生成：scripts/build_evidence.py（evidence_id / source_id / source_span / original_quote 不要手改）
+# 手填：field =「<字段组>/<项目>」，claim_scope = 五级之一
+# 空 field 或空 claim_scope 视为未登记，check_evidence.py 报 E。
+schema_version: 1
+kind: evidence-table
+ku_id: terms/colonial-labor-and-tax.md
+ku_type: term
+doc_id: ch33-africa
+independence_group: book_ch33-africa
+evidence:
+- evidence_id: evd-colonial-labor-and-tax-001
+  field: 创作过程/废奴
+  source_id: ch33-africa
+  source_span: L22
+  original_quote: 殖民主义的一个较为积极的影响体现在劳动力领域，即殖民国对殖民地奴隶制度的抵制。
+  claim_scope: basic_fact
+  accessed_date: null
+- evidence_id: evd-colonial-labor-and-tax-002
+  field: 创作过程/减少
+  source_id: ch33-africa
+  source_span: L22
+  original_quote: 随着殖民统治的开始，向国内外贩卖非洲奴隶的交易历史虽然没有立刻停止，但随着时间推移，数量逐步减少。
+  claim_scope: basic_fact
+  accessed_date: null
+- evidence_id: evd-colonial-labor-and-tax-003
+  field: 创作过程/高压
+  source_id: ch33-africa
+  source_span: L22
+  original_quote: 然而，殖民者采用高压的劳工制度，以满足大规模的采矿、农业生产与铁路建设的需要，还对殖民地的项目征收沉重的赋税。
+  claim_scope: basic_fact
+  accessed_date: null

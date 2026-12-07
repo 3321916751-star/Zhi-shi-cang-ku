@@ -1,0 +1,39 @@
+# 证据表 · aeg-electric-kettle
+# 生成：scripts/build_evidence.py（evidence_id / source_id / source_span / original_quote 不要手改）
+# 手填：field =「<字段组>/<项目>」，claim_scope = 五级之一
+# 空 field 或空 claim_scope 视为未登记，check_evidence.py 报 E。
+schema_version: 1
+kind: evidence-table
+ku_id: works/aeg-electric-kettle.md
+ku_type: work
+doc_id: ch17-modern-design
+independence_group: book_ch17-modern-design
+evidence:
+- evidence_id: evd-aeg-electric-kettle-001
+  field: 题名/中文名
+  source_id: ch17-modern-design
+  source_span: L197
+  original_quote: 同时，贝伦斯还统一了公司的电水壶设计。
+  claim_scope: basic_fact
+  accessed_date: null
+- evidence_id: evd-aeg-electric-kettle-002
+  field: 创作过程/形状
+  source_id: ch17-modern-design
+  source_span: L197
+  original_quote: 不像以往那样有各种各样不同的风格，昂贵的成本，贝伦斯构思了三种基本形状：圆形、八边形以及椭圆形，并用以不同的材质（黄铜、铜以及镍）和不同的肌理（光滑、锻痕、以及条纹）。
+  claim_scope: basic_fact
+  accessed_date: null
+- evidence_id: evd-aeg-electric-kettle-003
+  field: 评价与研究/定位
+  source_id: ch17-modern-design
+  source_span: L197
+  original_quote: 因此在大规模工业生产中保留下了一些手工工艺的痕迹。
+  claim_scope: basic_fact
+  accessed_date: null
+- evidence_id: evd-aeg-electric-kettle-004
+  field: 创作过程/目录
+  source_id: ch17-modern-design
+  source_span: L197
+  original_quote: 为了推广新水壶，贝伦斯设计了一份产品目录来展示不同的产品外观和肌理，同时也对不同系列的产品信息和价格做了一个二维的展示。
+  claim_scope: basic_fact
+  accessed_date: null

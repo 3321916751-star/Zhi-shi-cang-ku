@@ -1,0 +1,32 @@
+# 证据表 · korean-small-household-enterprises
+# 生成：scripts/build_evidence.py（evidence_id / source_id / source_span / original_quote 不要手改）
+# 手填：field =「<字段组>/<项目>」，claim_scope = 五级之一
+# 空 field 或空 claim_scope 视为未登记，check_evidence.py 报 E。
+schema_version: 1
+kind: evidence-table
+ku_id: terms/korean-small-household-enterprises.md
+ku_type: term
+doc_id: ch36-asia-japan
+independence_group: book_ch36-asia-japan
+evidence:
+- evidence_id: evd-korean-small-household-enterprises-001
+  field: 创作过程/限制
+  source_id: ch36-asia-japan
+  source_span: L518
+  original_quote: 在日本殖民政府的压迫下，许多的韩国企业家们都只经营着小到中等规模的家庭企业，这是日本殖民政府的忍耐极限。
+  claim_scope: basic_fact
+  accessed_date: null
+- evidence_id: evd-korean-small-household-enterprises-002
+  field: 创作过程/需求
+  source_id: ch36-asia-japan
+  source_span: L518
+  original_quote: 韩国居民收入的增长使得韩国居民的消费需求日渐增加，而日本殖民政府渐渐不能满足韩国居民的所有生活需求。
+  claim_scope: basic_fact
+  accessed_date: null
+- evidence_id: evd-korean-small-household-enterprises-003
+  field: 创作过程/增长
+  source_id: ch36-asia-japan
+  source_span: L518
+  original_quote: 为了适应消费者们日益增长的生活需要，这些韩国小企业的数量在不断地增加。
+  claim_scope: basic_fact
+  accessed_date: null

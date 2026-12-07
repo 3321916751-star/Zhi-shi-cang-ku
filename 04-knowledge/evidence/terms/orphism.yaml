@@ -1,0 +1,39 @@
+# 证据表 · orphism
+# 生成：scripts/build_evidence.py（evidence_id / source_id / source_span / original_quote 不要手改）
+# 手填：field =「<字段组>/<项目>」，claim_scope = 五级之一
+# 空 field 或空 claim_scope 视为未登记，check_evidence.py 报 E。
+schema_version: 1
+kind: evidence-table
+ku_id: terms/orphism.md
+ku_type: term
+doc_id: ch18-avant-garde
+independence_group: book_ch18-avant-garde
+evidence:
+- evidence_id: evd-orphism-001
+  field: 基本信息/提出者
+  source_id: ch18-avant-garde
+  source_span: L101
+  original_quote: 在《立体主义画家》中，阿波利奈尔勾画了四种立体主义，其中一种他称之为俄耳甫斯立体主义（Orphic Cubism）或俄耳甫斯主义（Orphism）。
+  claim_scope: basic_fact
+  accessed_date: null
+- evidence_id: evd-orphism-002
+  field: 创作过程/形式
+  source_id: ch18-avant-garde
+  source_span: L101
+  original_quote: 他说俄耳甫斯立体主义画家是从他们自己创作的元素中作画的。
+  claim_scope: basic_fact
+  accessed_date: null
+- evidence_id: evd-orphism-003
+  field: 创作过程/形式
+  source_id: ch18-avant-garde
+  source_span: L101
+  original_quote: 到1913年，德劳内为了使用彩色的圆圈和其他旋转形状组成的“盘型”素材，放弃了其他所有题材。
+  claim_scope: basic_fact
+  accessed_date: null
+- evidence_id: evd-orphism-004
+  field: 评价与研究/影响
+  source_id: ch18-avant-garde
+  source_span: L101
+  original_quote: 这种画的好处在于它们可以表达和谐的用色，而且它们大大地影响 了更具装饰性意义的用色技巧，这个实用意义的颜色是德劳内的妻子索尼娅·德拉奈-特克（Sonia Delaunay-Terk, 1885—1979年）带到装饰艺术和设计领域来的。
+  claim_scope: basic_fact
+  accessed_date: null

@@ -1,0 +1,32 @@
+# 证据表 · ye-qianyu-zhang-guangyu-cartoonists
+# 生成：scripts/build_evidence.py（evidence_id / source_id / source_span / original_quote 不要手改）
+# 手填：field =「<字段组>/<项目>」，claim_scope = 五级之一
+# 空 field 或空 claim_scope 视为未登记，check_evidence.py 报 E。
+schema_version: 1
+kind: evidence-table
+ku_id: persons/ye-qianyu-zhang-guangyu-cartoonists.md
+ku_type: person
+doc_id: ch35-asia-china-siam
+independence_group: book_ch35-asia-china-siam
+evidence:
+- evidence_id: evd-ye-qianyu-zhang-guangyu-cartoonists-001
+  field: 创作过程/叶浅予
+  source_id: ch35-asia-china-siam
+  source_span: L301
+  original_quote: 虽然学习的是绘画艺术，但叶浅予仍然是十分重要的漫画家和插画家，与此同时，张光宇也成为了一名成功的商业艺术家，他不仅为浪漫的 言情小说杂志绘制封面，还为南洋兄弟烟草公司绘制月份牌。
+  claim_scope: basic_fact
+  accessed_date: null
+- evidence_id: evd-ye-qianyu-zhang-guangyu-cartoonists-002
+  field: 创作过程/张光宇
+  source_id: ch35-asia-china-siam
+  source_span: L301
+  original_quote: 从南阳兄弟公司离开后，张光宇任职于英美烟草公司艺术部，同时担任《上海漫画》的编辑，公司减员后，他还继续留这里工作了一段时间。
+  claim_scope: basic_fact
+  accessed_date: null
+- evidence_id: evd-ye-qianyu-zhang-guangyu-cartoonists-003
+  field: 创作过程/叶灵凤
+  source_id: ch35-asia-china-siam
+  source_span: L301
+  original_quote: 《上海漫画》的另一位编辑是作家和艺术家叶灵凤（Ye Lingfeng, 1904—1975，译者注：前文标注生年为1905年当为正确，此处可能是作者笔误），他的绘画所受西方影响一方面来自立体主义，而在另一方面，虽然他在画作中减少了情色的内容，但其源头依然是奥伯利·比亚兹莱（图35.11）。
+  claim_scope: basic_fact
+  accessed_date: null

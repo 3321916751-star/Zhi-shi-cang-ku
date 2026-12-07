@@ -1,0 +1,25 @@
+# 证据表 · el-terry-clocks
+# 生成：scripts/build_evidence.py（evidence_id / source_id / source_span / original_quote 不要手改）
+# 手填：field =「<字段组>/<项目>」，claim_scope = 五级之一
+# 空 field 或空 claim_scope 视为未登记，check_evidence.py 报 E。
+schema_version: 1
+kind: evidence-table
+ku_id: persons/el-terry-clocks.md
+ku_type: person
+doc_id: ch08-industrial-revolution
+independence_group: book_ch08-industrial-revolution
+evidence:
+- evidence_id: evd-el-terry-clocks-001
+  field: 创作过程/订单
+  source_id: ch08-industrial-revolution
+  source_span: L726
+  original_quote: 另一位美国新英格兰人伊莱·特里（Eli Terry, 1772—1852年）在1807年成立了合伙企业来完成一份4,000件黄铜钟表的大订单，并于1810年完成。
+  claim_scope: basic_fact
+  accessed_date: null
+- evidence_id: evd-el-terry-clocks-002
+  field: 创作过程/座钟
+  source_id: ch08-industrial-revolution
+  source_span: L726
+  original_quote: 特里随后开始独自经营生意，到了1814年，他通过利用可更换部件和机械化技术完善了木质座钟的生产。
+  claim_scope: basic_fact
+  accessed_date: null

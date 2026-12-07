@@ -1,0 +1,5675 @@
+doc_id: ch06-renaissance-ottoman
+generated_by: scripts/scan_candidates.py
+rule: 词形信号只用于召回；type_hint 不构成类型判断，见 decisions.yaml
+counts:
+  candidates: 361
+candidates:
+- name: 文艺复兴时期
+  name_en: ''
+  names_in_text:
+  - 文艺复兴时期
+  type_hint: term
+  hint_by:
+  - 词尾「时期」
+  segments:
+  - c06.s01.p03
+  - c06.s01.p07
+  - c06.s01.p08
+  - c06.s02.p01
+  - c06.s02.p04
+  - c06.s02.p05
+  - c06.s02.p07
+  - c06.s02.p16
+  - c06.s05.p03
+  - c06.s09.p06
+  - c06.s14.p02
+  - c06.s19.p12
+  - c06.s21.p02
+  lines:
+  - 12
+  - 20
+  - 22
+  - 42
+  - 48
+  - 50
+  - 54
+  - 76
+  - 124
+  - 387
+  - 619
+  - 734
+  - 766
+  sample_sentence: 虽然火药的发明起源于中国，但火药和随之发明的武器亦是文艺复兴时期的重要科技进步。
+  mentions: 14
+  status: candidate
+  figures: []
+- name: 《圣经》
+  name_en: ''
+  names_in_text:
+  - 《圣经》
+  type_hint: publication
+  hint_by:
+  - 书名号
+  segments:
+  - c06.s08.p09
+  - c06.s08.p10
+  - c06.s08.p11
+  - c06.s08.p12
+  - c06.s08.p13
+  - c06.s12.p01
+  lines:
+  - 189
+  - 191
+  - 193
+  - 195
+  - 197
+  - 599
+  sample_sentence: 1450 到 1455 年间，古腾堡为了完成第一本《圣经》的印刷做出了一系列努力，但这是一个令人悲伤的故事。
+  mentions: 8
+  status: candidate
+  figures: []
+- name: saz
+  name_en: ''
+  names_in_text:
+  - saz
+  type_hint: term
+  hint_by:
+  - 引号内术语
+  segments:
+  - c06.s15.p09
+  - c06.s16.p01
+  - c06.s18.p01
+  - c06.s19.p04
+  lines:
+  - 647
+  - 651
+  - 671
+  - 718
+  sample_sentence: 各种风格的图案从皇家画室或画坊不断涌现，艺术家为手稿设计装饰主题，之后移植到其他物品上，如陶瓷水瓶、挂毯和纺织品等。
+  mentions: 5
+  status: candidate
+  figures: []
+- name: 中世纪时期
+  name_en: ''
+  names_in_text:
+  - 中世纪时期
+  type_hint: term
+  hint_by:
+  - 词尾「时期」
+  segments:
+  - c06.s01.p01
+  - c06.s03.p03
+  - c06.s06.p04
+  - c06.s13.p01
+  lines:
+  - 8
+  - 98
+  - 151
+  - 609
+  sample_sentence: 欧洲的文艺复兴带来了与前中世纪时期的急剧决裂，这一说法近年来受到了许多学者的质疑。
+  mentions: 4
+  status: candidate
+  figures: []
+- name: 《古兰经》
+  name_en: ''
+  names_in_text:
+  - 《古兰经》
+  type_hint: publication
+  hint_by:
+  - 书名号
+  segments:
+  - c06.s08.p44
+  - c06.s19.p01
+  - c06.s19.p07
+  lines:
+  - 331
+  - 701
+  - 724
+  sample_sentence: 汉斯·霍尔拜因是丢勒和克拉纳赫的后辈。
+  mentions: 3
+  status: candidate
+  figures: []
+- name: 《寻爱绮梦》
+  name_en: ''
+  names_in_text:
+  - 《寻爱绮梦》
+  type_hint: publication
+  hint_by:
+  - 书名号
+  segments:
+  - c06.s09.p09
+  - c06.s09.p17
+  lines:
+  - 396
+  - 451
+  sample_sentence: 除了斜体字，格里夫为阿尔都斯设计了另两 款罗马字体，其中一种用于阿尔丁出版社的重要图书，如文艺复兴时期作家弗兰西斯科·克罗纳（Francesco Colonna
+  mentions: 3
+  status: candidate
+  figures: []
+- name: 《纽伦堡纪事》
+  name_en: ''
+  names_in_text:
+  - 《纽伦堡纪事》
+  type_hint: publication
+  hint_by:
+  - 书名号
+  segments:
+  - c06.s08.p18
+  - c06.s09.p17
+  lines:
+  - 207
+  - 451
+  sample_sentence: 15世纪晚期，最出名的一本插图书是1493年出版的《纽伦堡纪事》（Liber Chronicarium）。
+  mentions: 3
+  status: candidate
+  figures: []
+- name: 《拉丁诗集》
+  name_en: ''
+  names_in_text:
+  - 《拉丁诗集》
+  type_hint: publication
+  hint_by:
+  - 书名号
+  segments:
+  - c06.s08.p13
+  - c06.s08.p17
+  lines:
+  - 197
+  - 205
+  sample_sentence: 学者们认为，古腾堡曾一度获得支持去开设另一家印刷厂，但是他的眼光、能力和冒险并未给他带来多少回报。
+  mentions: 2
+  status: candidate
+  figures: []
+- name: 《旧约全书》
+  name_en: ''
+  names_in_text:
+  - 《旧约全书》
+  type_hint: publication
+  hint_by:
+  - 书名号
+  segments:
+  - c06.s08.p45
+  - c06.s13.p01
+  lines:
+  - 333
+  - 609
+  sample_sentence: 在巴塞尔期间，霍尔拜因曾使用木刻雕版创造了一种全新的书籍装饰设计，可以用在标题页、章节开头和结尾、字母缩写和印刷商商标上。
+  mentions: 2
+  status: candidate
+  figures: []
+- name: 《鲜花遍野》
+  name_en: ''
+  names_in_text:
+  - 《鲜花遍野》
+  type_hint: publication
+  hint_by:
+  - 书名号
+  segments:
+  - c06.s10.p03
+  lines:
+  - 461
+  sample_sentence: 1529年，托里完成了一件重要的字体创作——《鲜花遍野》（Champ Fleury），这很可能是促使弗朗西斯一世在1530年任命他为“国王印刷匠”的原因。
+  mentions: 2
+  status: candidate
+  figures: []
+- name: 伊斯兰地区
+  name_en: ''
+  names_in_text:
+  - 伊斯兰地区
+  type_hint: place
+  hint_by:
+  - 地名后缀「地区」
+  segments:
+  - c06.s15.p08
+  - c06.s21.p02
+  lines:
+  - 645
+  - 766
+  sample_sentence: 艺人和工匠来自于帝国的各个地区，不仅是伊斯兰地区，还有新征服的欧洲地区。
+  mentions: 2
+  status: candidate
+  figures: []
+- name: 土地
+  name_en: ''
+  names_in_text:
+  - 土地
+  type_hint: term
+  hint_by:
+  - 引号内术语
+  segments:
+  - c06.s05.p02
+  lines:
+  - 122
+  sample_sentence: 弗朗西斯还赞助了意大利金匠本韦努托·塞里尼（Benvenuto Cellini, 1500—1571年）的一间大型工坊。
+  mentions: 2
+  status: candidate
+  figures: []
+- name: 城邦
+  name_en: ''
+  names_in_text:
+  - 城邦
+  type_hint: place
+  hint_by:
+  - 地名后缀「邦」
+  segments:
+  - c06.s01.p05
+  - c06.s01.p14
+  lines:
+  - 16
+  - 34
+  sample_sentence: 另一对欧洲文艺复兴认识的重要转变是“文艺复兴”这一术语可以用于欧洲西部和中部地区，而不仅限于意大利。
+  mentions: 2
+  status: candidate
+  figures: []
+- name: 大利文艺复兴时期
+  name_en: ''
+  names_in_text:
+  - 大利文艺复兴时期
+  type_hint: term
+  hint_by:
+  - 词尾「时期」
+  segments:
+  - c06.s10.p01
+  - c06.s21.p02
+  lines:
+  - 457
+  - 766
+  sample_sentence: 威尼斯或者更具体来说是阿尔都斯·马努蒂乌斯影响了印刷业从意大利传向法国。
+  mentions: 2
+  status: candidate
+  figures: []
+- name: 工程师
+  name_en: ''
+  names_in_text:
+  - 工程师
+  type_hint: term
+  hint_by:
+  - 引号内术语
+  segments:
+  - c06.s02.p12
+  - c06.s02.p14
+  lines:
+  - 68
+  - 72
+  sample_sentence: 在寄给公爵的申请信中，达·芬奇评价自己是一位有经验的建筑师、军事工程师和液压工程师。
+  mentions: 2
+  status: candidate
+  figures: []
+- name: 布勒风格
+  name_en: ''
+  names_in_text:
+  - 布勒风格
+  type_hint: term
+  hint_by:
+  - 引号内术语
+  segments:
+  - c06.s05.p09
+  lines:
+  - 139
+  sample_sentence: 在路易十四充足的资金支持下，勒·布朗的工匠们能够制造出装饰豪华、洋溢着法国巴洛克风格的作品。
+  mentions: 2
+  status: candidate
+  figures: []
+- name: 欧洲地区
+  name_en: ''
+  names_in_text:
+  - 欧洲地区
+  type_hint: place
+  hint_by:
+  - 地名后缀「地区」
+  segments:
+  - c06.s01.p05
+  - c06.s15.p08
+  lines:
+  - 16
+  - 645
+  sample_sentence: 另一对欧洲文艺复兴认识的重要转变是“文艺复兴”这一术语可以用于欧洲西部和中部地区，而不仅限于意大利。
+  mentions: 2
+  status: candidate
+  figures: []
+- name: 现代工业
+  name_en: ''
+  names_in_text:
+  - 现代工业
+  type_hint: procedure
+  hint_by:
+  - 词尾「工业」
+  segments:
+  - c06.s06.p03
+  - c06.s21.p02
+  lines:
+  - 149
+  - 766
+  sample_sentence: 在现代工业崛起之前，英国的主要出口货物是羊毛衣物，但是到了16世纪就被半成品织物所取代。
+  mentions: 2
+  status: candidate
+  figures: []
+- name: 科学技术
+  name_en: ''
+  names_in_text:
+  - 科学技术
+  type_hint: procedure
+  hint_by:
+  - 词尾「技术」
+  segments:
+  - c06.s01.p01
+  - c06.s01.p07
+  lines:
+  - 8
+  - 20
+  sample_sentence: 欧洲的文艺复兴带来了与前中世纪时期的急剧决裂，这一说法近年来受到了许多学者的质疑。
+  mentions: 2
+  status: candidate
+  figures: []
+- name: 科莱奥尼战争
+  name_en: ''
+  names_in_text:
+  - 科莱奥尼战争
+  type_hint: term
+  hint_by:
+  - 引号内术语
+  segments:
+  - c06.s02.p07
+  - c06.s02.p09
+  lines:
+  - 54
+  - 58
+  sample_sentence: 在文艺复兴时期的佛罗伦萨，安德烈亚·韦罗基奥（Andrea del Verrocchio, 1435—1488年）开设的工坊是最为全能的工坊之一。
+  mentions: 2
+  status: candidate
+  figures: []
+- name: 纳什基字体
+  name_en: ''
+  names_in_text:
+  - 纳什基字体
+  type_hint: term
+  hint_by:
+  - 引号内术语
+  segments:
+  - c06.s19.p10
+  - c06.s21.p01
+  lines:
+  - 730
+  - 764
+  sample_sentence: 奥斯曼的文件显示，穆特菲卡花费了很长时 间学习印刷技术，之后设计制作了自己的阿拉伯文字字体。
+  mentions: 2
+  status: candidate
+  figures: []
+- name: 职萨克森州
+  name_en: Saxony
+  names_in_text:
+  - 职萨克森州
+  - Saxony
+  type_hint: place
+  hint_by:
+  - 中文名+括号英文名
+  - 地名后缀「州」
+  segments:
+  - c06.s08.p21
+  lines:
+  - 213
+  sample_sentence: 老卢卡斯·克拉纳赫（Lucas Cranach the Elder, 1472—1553年）曾在维滕堡任职萨克森州（Saxony）公爵的宫廷画师，他为路德和其家
+  mentions: 2
+  status: candidate
+  figures: []
+- name: 西塞罗
+  name_en: Cicero
+  names_in_text:
+  - 西塞罗
+  - Cicero
+  type_hint: term
+  hint_by:
+  - 中文名+括号英文名
+  segments:
+  - c06.s08.p13
+  - c06.s09.p01
+  lines:
+  - 197
+  - 337
+  sample_sentence: 学者们认为，古腾堡曾一度获得支持去开设另一家印刷厂，但是他的眼光、能力和冒险并未给他带来多少回报。
+  mentions: 2
+  status: candidate
+  figures: []
+- name: 迪瓦尼
+  name_en: ''
+  names_in_text:
+  - 迪瓦尼
+  type_hint: term
+  hint_by:
+  - 引号内术语
+  segments:
+  - c06.s19.p01
+  lines:
+  - 701
+  sample_sentence: 在奥斯曼帝国，书法是一种地位的象征。
+  mentions: 2
+  status: candidate
+  figures: []
+- name: Jeli Diwani
+  name_en: ''
+  names_in_text:
+  - Jeli Diwani
+  type_hint: term
+  hint_by:
+  - 引号内术语
+  segments:
+  - c06.s19.p01
+  lines:
+  - 701
+  sample_sentence: 在奥斯曼帝国，书法是一种地位的象征。
+  mentions: 1
+  status: candidate
+  figures: []
+- name: Master E. S.
+  name_en: ''
+  names_in_text:
+  - Master E. S.
+  type_hint: term
+  hint_by:
+  - 引号内术语
+  segments:
+  - c06.s08.p14
+  lines:
+  - 199
+  sample_sentence: 就在古腾堡用活字创造自己的印刷体系时，另一项多重文字图画印刷方法，即雕刻铜版印刷术在德国莱茵兰和意大利北部两地独立出现。
+  mentions: 1
+  status: candidate
+  figures: []
+- name: Riq'a Diwani
+  name_en: ''
+  names_in_text:
+  - Riq'a Diwani
+  type_hint: term
+  hint_by:
+  - 引号内术语
+  segments:
+  - c06.s19.p01
+  lines:
+  - 701
+  sample_sentence: 在奥斯曼帝国，书法是一种地位的象征。
+  mentions: 1
+  status: candidate
+  figures: []
+- name: bàtarde
+  name_en: ''
+  names_in_text:
+  - bàtarde
+  type_hint: term
+  hint_by:
+  - 引号内术语
+  segments:
+  - c06.s11.p03
+  lines:
+  - 593
+  sample_sentence: Monge all the curet conditions and figures that may be a man the first and p gre
+  mentions: 1
+  status: candidate
+  figures: []
+- name: gokeler
+  name_en: ''
+  names_in_text:
+  - gokeler
+  type_hint: term
+  hint_by:
+  - 引号内术语
+  segments:
+  - c06.s18.p05
+  lines:
+  - 695
+  sample_sentence: 除了为公众和私人提供交通船只，还有多达25种不同类型的海军船只。
+  mentions: 1
+  status: candidate
+  figures: []
+- name: murassa
+  name_en: ''
+  names_in_text:
+  - murassa
+  type_hint: term
+  hint_by:
+  - 引号内术语
+  segments:
+  - c06.s17.p01
+  lines:
+  - 665
+  sample_sentence: 奥斯曼帝国在巴尔干半岛上的武力征服为其带来了丰富的珍稀金属资源和精通金属加工的工匠。
+  mentions: 1
+  status: candidate
+  figures: []
+- name: rumi
+  name_en: ''
+  names_in_text:
+  - rumi
+  type_hint: term
+  hint_by:
+  - 引号内术语
+  segments:
+  - c06.s19.p04
+  lines:
+  - 718
+  sample_sentence: 经过装饰绘有插画的书籍由之前提到的皇家画室或穆罕默德二世期间成立的皇家画坊生产。
+  mentions: 1
+  status: candidate
+  figures: []
+- name: tughrakesh
+  name_en: ''
+  names_in_text:
+  - tughrakesh
+  type_hint: term
+  hint_by:
+  - 引号内术语
+  segments:
+  - c06.s19.p02
+  lines:
+  - 703
+  sample_sentence: 另外，官员使用的书法是社会传播的重要形式，图格拉（Tughra）等同于玉玺图章或皇家印章。
+  mentions: 1
+  status: candidate
+  figures: []
+- name: 《1250年到1550年的意大利艺术：文艺复兴时期艺术与生活和社会的关系》
+  name_en: ''
+  names_in_text:
+  - 《1250年到1550年的意大利艺术：文艺复兴时期艺术与生活和社会的关系》
+  type_hint: publication
+  hint_by:
+  - 书名号
+  segments:
+  - c06.s21.p02
+  lines:
+  - 766
+  sample_sentence: 关于意大利文艺复兴时期艺术的文献有很多。
+  mentions: 1
+  status: candidate
+  figures: []
+- name: 《上帝之城》
+  name_en: ''
+  names_in_text:
+  - 《上帝之城》
+  type_hint: publication
+  hint_by:
+  - 书名号
+  segments:
+  - c06.s09.p01
+  lines:
+  - 337
+  sample_sentence: 继德国之后，意大利成为第二个设立印刷出版社的国家。
+  mentions: 1
+  status: candidate
+  figures: []
+- name: 《世界之镜》
+  name_en: ''
+  names_in_text:
+  - 《世界之镜》
+  type_hint: publication
+  hint_by:
+  - 书名号
+  segments:
+  - c06.s19.p09
+  lines:
+  - 728
+  sample_sentence: 穆特菲卡的出版社是奥斯曼政界巨大变革的一部分，显而易见的是，原先被认为是蛮夷之地的欧洲，现在科技领域的水平已经远远高于奥斯曼帝国。
+  mentions: 1
+  status: candidate
+  figures: []
+- name: 《世界文明中的科技》
+  name_en: ''
+  names_in_text:
+  - 《世界文明中的科技》
+  type_hint: publication
+  hint_by:
+  - 书名号
+  segments:
+  - c06.s21.p02
+  lines:
+  - 766
+  sample_sentence: 关于意大利文艺复兴时期艺术的文献有很多。
+  mentions: 1
+  status: candidate
+  figures: []
+- name: 《世界科技史》
+  name_en: ''
+  names_in_text:
+  - 《世界科技史》
+  type_hint: publication
+  hint_by:
+  - 书名号
+  segments:
+  - c06.s21.p02
+  lines:
+  - 766
+  sample_sentence: 关于意大利文艺复兴时期艺术的文献有很多。
+  mentions: 1
+  status: candidate
+  figures: []
+- name: 《亚瑟之死》
+  name_en: ''
+  names_in_text:
+  - 《亚瑟之死》
+  type_hint: publication
+  hint_by:
+  - 书名号
+  segments:
+  - c06.s11.p04
+  lines:
+  - 595
+  sample_sentence: 在布鲁日出版了一些图书后，卡克斯顿返回英国，在威斯敏斯特设立了另一家出版社。
+  mentions: 1
+  status: candidate
+  figures: []
+- name: 《伊斯兰金属工艺》
+  name_en: ''
+  names_in_text:
+  - 《伊斯兰金属工艺》
+  type_hint: publication
+  hint_by:
+  - 书名号
+  segments:
+  - c06.s21.p02
+  lines:
+  - 766
+  sample_sentence: 关于意大利文艺复兴时期艺术的文献有很多。
+  mentions: 1
+  status: candidate
+  figures: []
+- name: 《伟大的复兴》
+  name_en: ''
+  names_in_text:
+  - 《伟大的复兴》
+  type_hint: publication
+  hint_by:
+  - 书名号
+  segments:
+  - c06.s01.p09
+  lines:
+  - 24
+  sample_sentence: 培根1620年著有短篇文章《伟大的复兴》（The Great Instauration），意为恢复人间乐园的愿景。
+  mentions: 1
+  status: candidate
+  figures: []
+- name: 《伦敦宪报》
+  name_en: ''
+  names_in_text:
+  - 《伦敦宪报》
+  type_hint: publication
+  hint_by:
+  - 书名号
+  segments:
+  - c06.s14.p05
+  lines:
+  - 625
+  sample_sentence: 17世纪见证了信息传播新形式的出现，例如报纸这一文字传播媒介。
+  mentions: 1
+  status: candidate
+  figures: []
+- name: 《几何原理》
+  name_en: ''
+  names_in_text:
+  - 《几何原理》
+  type_hint: publication
+  hint_by:
+  - 书名号
+  segments:
+  - c06.s09.p18
+  lines:
+  - 453
+  sample_sentence: 艾哈德·拉特多特是前往威尼斯的德国人之一，他对页边的装饰受到了汉斯·霍尔贝因的影响。
+  mentions: 1
+  status: candidate
+  figures: []
+- name: 《十六世纪意大利的艺术、理论和文化：从技艺到元技艺》
+  name_en: ''
+  names_in_text:
+  - 《十六世纪意大利的艺术、理论和文化：从技艺到元技艺》
+  type_hint: publication
+  hint_by:
+  - 书名号
+  segments:
+  - c06.s21.p02
+  lines:
+  - 766
+  sample_sentence: 关于意大利文艺复兴时期艺术的文献有很多。
+  mentions: 1
+  status: candidate
+  figures: []
+- name: 《十日谈》
+  name_en: ''
+  names_in_text:
+  - 《十日谈》
+  type_hint: publication
+  hint_by:
+  - 书名号
+  segments:
+  - c06.s02.p16
+  lines:
+  - 76
+  sample_sentence: 还有其他长于家具制造方面的工坊。
+  mentions: 1
+  status: candidate
+  figures: []
+- name: 《印刷业五百年》
+  name_en: ''
+  names_in_text:
+  - 《印刷业五百年》
+  type_hint: publication
+  hint_by:
+  - 书名号
+  segments:
+  - c06.s21.p02
+  lines:
+  - 766
+  sample_sentence: 关于意大利文艺复兴时期艺术的文献有很多。
+  mentions: 1
+  status: candidate
+  figures: []
+- name: 《印刷字体历史、样式和运用的研究》
+  name_en: ''
+  names_in_text:
+  - 《印刷字体历史、样式和运用的研究》
+  type_hint: publication
+  hint_by:
+  - 书名号
+  segments:
+  - c06.s21.p02
+  lines:
+  - 766
+  sample_sentence: 关于意大利文艺复兴时期艺术的文献有很多。
+  mentions: 1
+  status: candidate
+  figures: []
+- name: 《印刷的效用》
+  name_en: ''
+  names_in_text:
+  - 《印刷的效用》
+  type_hint: publication
+  hint_by:
+  - 书名号
+  segments:
+  - c06.s19.p08
+  lines:
+  - 726
+  sample_sentence: 在穆特菲卡呈给苏丹的请愿书中，一篇标题为《印刷的效用》（The Utility of Printing）的论文强调了保存政府文档的必要性，以及艺术和科学类的知识
+  mentions: 1
+  status: candidate
+  figures: []
+- name: 《国家的秩序》
+  name_en: ''
+  names_in_text:
+  - 《国家的秩序》
+  type_hint: publication
+  hint_by:
+  - 书名号
+  segments:
+  - c06.s19.p09
+  lines:
+  - 728
+  sample_sentence: 穆特菲卡的出版社是奥斯曼政界巨大变革的一部分，显而易见的是，原先被认为是蛮夷之地的欧洲，现在科技领域的水平已经远远高于奥斯曼帝国。
+  mentions: 1
+  status: candidate
+  figures: []
+- name: 《坎特伯雷故事集》
+  name_en: ''
+  names_in_text:
+  - 《坎特伯雷故事集》
+  type_hint: publication
+  hint_by:
+  - 书名号
+  segments:
+  - c06.s11.p04
+  lines:
+  - 595
+  sample_sentence: 在布鲁日出版了一些图书后，卡克斯顿返回英国，在威斯敏斯特设立了另一家出版社。
+  mentions: 1
+  status: candidate
+  figures: []
+- name: 《天文法》
+  name_en: ''
+  names_in_text:
+  - 《天文法》
+  type_hint: publication
+  hint_by:
+  - 书名号
+  segments:
+  - c06.s09.p18
+  lines:
+  - 453
+  sample_sentence: 艾哈德·拉特多特是前往威尼斯的德国人之一，他对页边的装饰受到了汉斯·霍尔贝因的影响。
+  mentions: 1
+  status: candidate
+  figures: []
+- name: 《家具和物品的铜质与镶嵌细工新设计》
+  name_en: ''
+  names_in_text:
+  - 《家具和物品的铜质与镶嵌细工新设计》
+  type_hint: publication
+  hint_by:
+  - 书名号
+  segments:
+  - c06.s05.p10
+  lines:
+  - 141
+  sample_sentence: 尽管布勒因家居设计闻名，但他还设计过许多其他的物件。
+  mentions: 1
+  status: candidate
+  figures: []
+- name: 《家具简史》
+  name_en: ''
+  names_in_text:
+  - 《家具简史》
+  type_hint: publication
+  hint_by:
+  - 书名号
+  segments:
+  - c06.s21.p02
+  lines:
+  - 766
+  sample_sentence: 关于意大利文艺复兴时期艺术的文献有很多。
+  mentions: 1
+  status: candidate
+  figures: []
+- name: 《希伯来手稿——历史、古文学、手抄风格、书法和设计》
+  name_en: ''
+  names_in_text:
+  - 《希伯来手稿——历史、古文学、手抄风格、书法和设计》
+  type_hint: publication
+  hint_by:
+  - 书名号
+  segments:
+  - c06.s21.p02
+  lines:
+  - 766
+  sample_sentence: 关于意大利文艺复兴时期艺术的文献有很多。
+  mentions: 1
+  status: candidate
+  figures: []
+- name: 《平面设计史》
+  name_en: ''
+  names_in_text:
+  - 《平面设计史》
+  type_hint: publication
+  hint_by:
+  - 书名号
+  segments:
+  - c06.s21.p02
+  lines:
+  - 766
+  sample_sentence: 关于意大利文艺复兴时期艺术的文献有很多。
+  mentions: 1
+  status: candidate
+  figures: []
+- name: 《度量的艺术，圆规和尺子》
+  name_en: ''
+  names_in_text:
+  - 《度量的艺术，圆规和尺子》
+  type_hint: publication
+  hint_by:
+  - 书名号
+  segments:
+  - c06.s08.p43
+  lines:
+  - 318
+  sample_sentence: 除了书籍插图师的工作，丢勒还尝试过为 富贵家族设计盾形纹章的商业工作。
+  mentions: 1
+  status: candidate
+  figures: []
+- name: 《彼得拉克诗集》
+  name_en: ''
+  names_in_text:
+  - 《彼得拉克诗集》
+  type_hint: publication
+  hint_by:
+  - 书名号
+  segments:
+  - c06.s13.p02
+  lines:
+  - 611
+  sample_sentence: 紧跟着嘉顿的业务起步，意大利其他城市开始印刷希伯来语书籍，成为继西班牙驱逐令之后希伯来文的主要印刷点。
+  mentions: 1
+  status: candidate
+  figures: []
+- name: 《文化、知识和社会基础，1600—1750年》
+  name_en: ''
+  names_in_text:
+  - 《文化、知识和社会基础，1600—1750年》
+  type_hint: publication
+  hint_by:
+  - 书名号
+  segments:
+  - c06.s21.p02
+  lines:
+  - 766
+  sample_sentence: 关于意大利文艺复兴时期艺术的文献有很多。
+  mentions: 1
+  status: candidate
+  figures: []
+- name: 《文字印刷简史》
+  name_en: ''
+  names_in_text:
+  - 《文字印刷简史》
+  type_hint: publication
+  hint_by:
+  - 书名号
+  segments:
+  - c06.s21.p02
+  lines:
+  - 766
+  sample_sentence: 关于意大利文艺复兴时期艺术的文献有很多。
+  mentions: 1
+  status: candidate
+  figures: []
+- name: 《新研究》
+  name_en: ''
+  names_in_text:
+  - 《新研究》
+  type_hint: publication
+  hint_by:
+  - 书名号
+  segments:
+  - c06.s05.p08
+  lines:
+  - 134
+  sample_sentence: 勒·布朗是工匠群体的管理者，织工、细木工、金匠、银匠等为凡尔赛宫等皇家宫殿和公共建筑制造出了全系列的奢华家具和其他室内物件（彩图13）。
+  mentions: 1
+  status: candidate
+  figures: []
+- name: 《新约全书》
+  name_en: ''
+  names_in_text:
+  - 《新约全书》
+  type_hint: publication
+  hint_by:
+  - 书名号
+  segments:
+  - c06.s08.p22
+  lines:
+  - 215
+  sample_sentence: 与佛罗伦萨的韦罗基奥一样，克拉纳赫在维滕堡成立了一家工坊，两个儿子和十多个助手一起帮助他完成各式各样的委托任务——从祭坛装饰品的上色到木刻插图的肖像画、彩色玻璃
+  mentions: 1
+  status: candidate
+  figures: []
+- name: 《日课室仪式》
+  name_en: ''
+  names_in_text:
+  - 《日课室仪式》
+  type_hint: publication
+  hint_by:
+  - 书名号
+  segments:
+  - c06.s08.p13
+  lines:
+  - 197
+  sample_sentence: 学者们认为，古腾堡曾一度获得支持去开设另一家印刷厂，但是他的眼光、能力和冒险并未给他带来多少回报。
+  mentions: 1
+  status: candidate
+  figures: []
+- name: 《早期现代科技，至1600年》
+  name_en: ''
+  names_in_text:
+  - 《早期现代科技，至1600年》
+  type_hint: publication
+  hint_by:
+  - 书名号
+  segments:
+  - c06.s21.p02
+  lines:
+  - 766
+  sample_sentence: 关于意大利文艺复兴时期艺术的文献有很多。
+  mentions: 1
+  status: candidate
+  figures: []
+- name: 《本韦努托·塞里尼自传》
+  name_en: ''
+  names_in_text:
+  - 《本韦努托·塞里尼自传》
+  type_hint: publication
+  hint_by:
+  - 书名号
+  segments:
+  - c06.s21.p02
+  lines:
+  - 766
+  sample_sentence: 关于意大利文艺复兴时期艺术的文献有很多。
+  mentions: 1
+  status: candidate
+  figures: []
+- name: 《机械博览》
+  name_en: ''
+  names_in_text:
+  - 《机械博览》
+  type_hint: publication
+  hint_by:
+  - 书名号
+  segments:
+  - c06.s01.p11
+  lines:
+  - 28
+  sample_sentence: 针对1588年阿戈斯蒂诺·拉梅利（Agostino Ramelli）的《阿戈斯蒂诺·拉梅利上校的多样人工机械》（The Diverse and Artifact
+  mentions: 1
+  status: candidate
+  figures: []
+- name: 《李奥纳多·达·芬奇：工程师和建筑师》
+  name_en: ''
+  names_in_text:
+  - 《李奥纳多·达·芬奇：工程师和建筑师》
+  type_hint: publication
+  hint_by:
+  - 书名号
+  segments:
+  - c06.s21.p02
+  lines:
+  - 766
+  sample_sentence: 关于意大利文艺复兴时期艺术的文献有很多。
+  mentions: 1
+  status: candidate
+  figures: []
+- name: 《死亡之舞》
+  name_en: ''
+  names_in_text:
+  - 《死亡之舞》
+  type_hint: publication
+  hint_by:
+  - 书名号
+  segments:
+  - c06.s08.p45
+  lines:
+  - 333
+  sample_sentence: 在巴塞尔期间，霍尔拜因曾使用木刻雕版创造了一种全新的书籍装饰设计，可以用在标题页、章节开头和结尾、字母缩写和印刷商商标上。
+  mentions: 1
+  status: candidate
+  figures: []
+- name: 《特洛伊历史回溯》
+  name_en: ''
+  names_in_text:
+  - 《特洛伊历史回溯》
+  type_hint: publication
+  hint_by:
+  - 书名号
+  segments:
+  - c06.s11.p01
+  lines:
+  - 575
+  sample_sentence: 1474年左右，英国人威廉·卡克斯顿（William Caxton，约1422—1491年）在比利时布鲁日（Bruges）印刷了第一本英文书籍——鲁尔·勒费佛尔
+  mentions: 1
+  status: candidate
+  figures: []
+- name: 《特洛伊罗斯与克丽西达》
+  name_en: ''
+  names_in_text:
+  - 《特洛伊罗斯与克丽西达》
+  type_hint: publication
+  hint_by:
+  - 书名号
+  segments:
+  - c06.s11.p04
+  lines:
+  - 595
+  sample_sentence: 在布鲁日出版了一些图书后，卡克斯顿返回英国，在威斯敏斯特设立了另一家出版社。
+  mentions: 1
+  status: candidate
+  figures: []
+- name: 《犹太法典》
+  name_en: ''
+  names_in_text:
+  - 《犹太法典》
+  type_hint: publication
+  hint_by:
+  - 书名号
+  segments:
+  - c06.s13.p02
+  lines:
+  - 611
+  sample_sentence: 紧跟着嘉顿的业务起步，意大利其他城市开始印刷希伯来语书籍，成为继西班牙驱逐令之后希伯来文的主要印刷点。
+  mentions: 1
+  status: candidate
+  figures: []
+- name: 《用药标准》
+  name_en: ''
+  names_in_text:
+  - 《用药标准》
+  type_hint: publication
+  hint_by:
+  - 书名号
+  segments:
+  - c06.s19.p12
+  lines:
+  - 734
+  sample_sentence: 受罗马教廷资助，梅蒂奇出版社在罗马也进行了阿拉伯文字体的设计和出版。
+  mentions: 1
+  status: candidate
+  figures: []
+- name: 《福音护教论》
+  name_en: ''
+  names_in_text:
+  - 《福音护教论》
+  type_hint: publication
+  hint_by:
+  - 书名号
+  segments:
+  - c06.s09.p05
+  lines:
+  - 385
+  sample_sentence: 乌斯（Eusebius，译者注：基督教史学的奠基人）的罗马语文章《福音护教论》（De Evangelica Praeparatione）制作了被一些学者认为是有
+  mentions: 1
+  status: candidate
+  figures: []
+- name: 《穆斯林世界的书法艺术》
+  name_en: ''
+  names_in_text:
+  - 《穆斯林世界的书法艺术》
+  type_hint: publication
+  hint_by:
+  - 书名号
+  segments:
+  - c06.s21.p02
+  lines:
+  - 766
+  sample_sentence: 关于意大利文艺复兴时期艺术的文献有很多。
+  mentions: 1
+  status: candidate
+  figures: []
+- name: 《艺术史》
+  name_en: ''
+  names_in_text:
+  - 《艺术史》
+  type_hint: publication
+  hint_by:
+  - 书名号
+  segments:
+  - c06.s21.p02
+  lines:
+  - 766
+  sample_sentence: 关于意大利文艺复兴时期艺术的文献有很多。
+  mentions: 1
+  status: candidate
+  figures: []
+- name: 《西方文明中的科技，第一卷：现代工业社会的崛起，从萌芽到1900年》
+  name_en: ''
+  names_in_text:
+  - 《西方文明中的科技，第一卷：现代工业社会的崛起，从萌芽到1900年》
+  type_hint: publication
+  hint_by:
+  - 书名号
+  segments:
+  - c06.s21.p02
+  lines:
+  - 766
+  sample_sentence: 关于意大利文艺复兴时期艺术的文献有很多。
+  mentions: 1
+  status: candidate
+  figures: []
+- name: 《论建筑艺术》
+  name_en: ''
+  names_in_text:
+  - 《论建筑艺术》
+  type_hint: publication
+  hint_by:
+  - 书名号
+  segments:
+  - c06.s02.p01
+  lines:
+  - 42
+  sample_sentence: 工坊是意大利艺术生产的基础。
+  mentions: 1
+  status: candidate
+  figures: []
+- name: 《论责任》
+  name_en: ''
+  names_in_text:
+  - 《论责任》
+  type_hint: publication
+  hint_by:
+  - 书名号
+  segments:
+  - c06.s08.p13
+  lines:
+  - 197
+  sample_sentence: 学者们认为，古腾堡曾一度获得支持去开设另一家印刷厂，但是他的眼光、能力和冒险并未给他带来多少回报。
+  mentions: 1
+  status: candidate
+  figures: []
+- name: 《论雄辩家》
+  name_en: ''
+  names_in_text:
+  - 《论雄辩家》
+  type_hint: publication
+  hint_by:
+  - 书名号
+  segments:
+  - c06.s09.p01
+  lines:
+  - 337
+  sample_sentence: 继德国之后，意大利成为第二个设立印刷出版社的国家。
+  mentions: 1
+  status: candidate
+  figures: []
+- name: 《通告——报道或新闻报》
+  name_en: ''
+  names_in_text:
+  - 《通告——报道或新闻报》
+  type_hint: publication
+  hint_by:
+  - 书名号
+  segments:
+  - c06.s14.p05
+  lines:
+  - 625
+  sample_sentence: 17世纪见证了信息传播新形式的出现，例如报纸这一文字传播媒介。
+  mentions: 1
+  status: candidate
+  figures: []
+- name: 《阿戈斯蒂诺·拉梅利上校的多样人工机械》
+  name_en: ''
+  names_in_text:
+  - 《阿戈斯蒂诺·拉梅利上校的多样人工机械》
+  type_hint: publication
+  hint_by:
+  - 书名号
+  segments:
+  - c06.s01.p11
+  lines:
+  - 28
+  sample_sentence: 针对1588年阿戈斯蒂诺·拉梅利（Agostino Ramelli）的《阿戈斯蒂诺·拉梅利上校的多样人工机械》（The Diverse and Artifact
+  mentions: 1
+  status: candidate
+  figures: []
+- name: 《阿拉伯语字母表》
+  name_en: ''
+  names_in_text:
+  - 《阿拉伯语字母表》
+  type_hint: publication
+  hint_by:
+  - 书名号
+  segments:
+  - c06.s19.p14
+  lines:
+  - 756
+  sample_sentence: 份阿拉伯字模的使用说明《阿拉伯语字母表》（Alphabetum Arabicum，图6.19）。
+  mentions: 1
+  status: candidate
+  figures:
+  - 图6.19
+- name: 《韵文圣诗》
+  name_en: ''
+  names_in_text:
+  - 《韵文圣诗》
+  type_hint: publication
+  hint_by:
+  - 书名号
+  segments:
+  - c06.s09.p03
+  lines:
+  - 341
+  sample_sentence: 苏比亚克之后，威尼斯成为意大利印刷业的中心。
+  mentions: 1
+  status: candidate
+  figures: []
+- name: 一位来自奥格斯堡
+  name_en: Augsburg
+  names_in_text:
+  - 一位来自奥格斯堡
+  - Augsburg
+  type_hint: term
+  hint_by:
+  - 中文名+括号英文名
+  segments:
+  - c06.s09.p18
+  lines:
+  - 453
+  sample_sentence: 艾哈德·拉特多特是前往威尼斯的德国人之一，他对页边的装饰受到了汉斯·霍尔贝因的影响。
+  mentions: 1
+  status: candidate
+  figures: []
+- name: 一座小岛
+  name_en: ''
+  names_in_text:
+  - 一座小岛
+  type_hint: place
+  hint_by:
+  - 地名后缀「岛」
+  segments:
+  - c06.s02.p17
+  lines:
+  - 78
+  sample_sentence: 除了家具设计以外，意大利在玻璃物品的设计和生产上也相当出众。
+  mentions: 1
+  status: candidate
+  figures: []
+- name: 中古高地德语
+  name_en: Middle High German
+  names_in_text:
+  - 中古高地德语
+  - Middle High German
+  type_hint: person
+  hint_by:
+  - 中文名+括号英文名
+  segments:
+  - c06.s13.p03
+  lines:
+  - 613
+  sample_sentence: 自1512年起，布拉格也出现了以希伯来语印刷的图书，其中部分字体使用了德系犹太人精致的哥特体。
+  mentions: 1
+  status: candidate
+  figures: []
+- name: 中部地区
+  name_en: ''
+  names_in_text:
+  - 中部地区
+  type_hint: place
+  hint_by:
+  - 地名后缀「地区」
+  segments:
+  - c06.s01.p05
+  lines:
+  - 16
+  sample_sentence: 另一对欧洲文艺复兴认识的重要转变是“文艺复兴”这一术语可以用于欧洲西部和中部地区，而不仅限于意大利。
+  mentions: 1
+  status: candidate
+  figures: []
+- name: 丹尼尔·伯克利·厄普代克
+  name_en: Daniel Berkeley Updike
+  names_in_text:
+  - 丹尼尔·伯克利·厄普代克
+  - Daniel Berkeley Updike
+  type_hint: person
+  hint_by:
+  - 中文名+括号英文名
+  segments:
+  - c06.s21.p02
+  lines:
+  - 766
+  sample_sentence: 关于意大利文艺复兴时期艺术的文献有很多。
+  mentions: 1
+  status: candidate
+  figures: []
+- name: 丹尼尔·黑德里克
+  name_en: Daniel Headrick
+  names_in_text:
+  - 丹尼尔·黑德里克
+  - Daniel Headrick
+  type_hint: person
+  hint_by:
+  - 中文名+括号英文名
+  segments:
+  - c06.s21.p02
+  lines:
+  - 766
+  sample_sentence: 关于意大利文艺复兴时期艺术的文献有很多。
+  mentions: 1
+  status: candidate
+  figures: []
+- name: 乌银技术
+  name_en: ''
+  names_in_text:
+  - 乌银技术
+  type_hint: procedure
+  hint_by:
+  - 词尾「技术」
+  segments:
+  - c06.s08.p15
+  lines:
+  - 201
+  sample_sentence: 在意大利，雕版术脱胎于金匠技艺和一种镶嵌乌银的技术，它将铜、银和硫化铅共同加热后倒入金属板的凹刻槽中。
+  mentions: 1
+  status: candidate
+  figures: []
+- name: 乔瓦尼·托纳波尼
+  name_en: Giovanni Tornabuoni
+  names_in_text:
+  - 乔瓦尼·托纳波尼
+  - Giovanni Tornabuoni
+  type_hint: person
+  hint_by:
+  - 中文名+括号英文名
+  segments:
+  - c06.s02.p07
+  lines:
+  - 54
+  sample_sentence: 在文艺复兴时期的佛罗伦萨，安德烈亚·韦罗基奥（Andrea del Verrocchio, 1435—1488年）开设的工坊是最为全能的工坊之一。
+  mentions: 1
+  status: candidate
+  figures: []
+- name: 九十五条论纲
+  name_en: ''
+  names_in_text:
+  - 九十五条论纲
+  type_hint: term
+  hint_by:
+  - 引号内术语
+  segments:
+  - c06.s08.p20
+  lines:
+  - 211
+  sample_sentence: 一些学者认为，印刷业在德国的传播很大程度上助推了宗教改革，即16世纪发源于欧洲北 部，挑战天主教堂权威的一次运动。
+  mentions: 1
+  status: candidate
+  figures: []
+- name: 也领先第一批工业
+  name_en: ''
+  names_in_text:
+  - 也领先第一批工业
+  type_hint: procedure
+  hint_by:
+  - 词尾「工业」
+  segments:
+  - c06.s02.p14
+  lines:
+  - 72
+  sample_sentence: 他对工程的兴趣在绘画和工程设计中得到了极好的体现。
+  mentions: 1
+  status: candidate
+  figures: []
+- name: 亚克
+  name_en: Subiaco
+  names_in_text:
+  - 亚克
+  - Subiaco
+  type_hint: term
+  hint_by:
+  - 中文名+括号英文名
+  segments:
+  - c06.s09.p01
+  lines:
+  - 337
+  sample_sentence: 继德国之后，意大利成为第二个设立印刷出版社的国家。
+  mentions: 1
+  status: candidate
+  figures: []
+- name: 亚塔安湾刀（Yatagan）
+  name_en: ''
+  names_in_text:
+  - 亚塔安湾刀（Yatagan）
+  type_hint: work
+  hint_by:
+  - 图版图6.15
+  segments: []
+  lines:
+  - 677
+  sample_sentence: 亚塔安湾刀（Yatagan），出自苏莱曼大帝宫廷。
+  mentions: 1
+  status: candidate
+  figures:
+  - 图6.15
+- name: 亚洲地区
+  name_en: ''
+  names_in_text:
+  - 亚洲地区
+  type_hint: place
+  hint_by:
+  - 地名后缀「地区」
+  segments:
+  - c06.s04.p01
+  lines:
+  - 114
+  sample_sentence: 1602年，荷兰东印度公司（East India Company）成立，由荷兰政府授权其垄断了亚洲地区的殖民经营活动。
+  mentions: 1
+  status: candidate
+  figures: []
+- name: 亨利·福特
+  name_en: Henry Ford
+  names_in_text:
+  - 亨利·福特
+  - Henry Ford
+  type_hint: person
+  hint_by:
+  - 中文名+括号英文名
+  segments:
+  - c06.s02.p20
+  lines:
+  - 84
+  sample_sentence: 16世纪早期，这家军械厂达到了顶峰，雇用了16,000名工人在生产线上工作。
+  mentions: 1
+  status: candidate
+  figures: []
+- name: 人们穿越金角湾
+  name_en: Golden Horn
+  names_in_text:
+  - 人们穿越金角湾
+  - Golden Horn
+  type_hint: person
+  hint_by:
+  - 中文名+括号英文名
+  segments:
+  - c06.s18.p04
+  lines:
+  - 685
+  sample_sentence: 奥斯曼人是伟大的造船工，在1828年得到第一艘蒸汽船之前，他们得依靠划桨船或帆船。
+  mentions: 1
+  status: candidate
+  figures: []
+- name: 们主要来自农村地区
+  name_en: ''
+  names_in_text:
+  - 们主要来自农村地区
+  type_hint: place
+  hint_by:
+  - 地名后缀「地区」
+  segments:
+  - c06.s06.p04
+  lines:
+  - 151
+  sample_sentence: 这个行业中的主体是为国内个体纺织成品生产商供应生羊毛的商人。
+  mentions: 1
+  status: candidate
+  figures: []
+- name: 伊兹尼克瓷碗
+  name_en: ''
+  names_in_text:
+  - 伊兹尼克瓷碗
+  type_hint: work
+  hint_by:
+  - 图版图6.14
+  segments: []
+  lines:
+  - 657
+  sample_sentence: 伊兹尼克瓷碗，土耳其，16 世纪。
+  mentions: 1
+  status: candidate
+  figures:
+  - 图6.14
+- name: 伊拉兹马斯
+  name_en: Erasmus
+  names_in_text:
+  - 伊拉兹马斯
+  - Erasmus
+  type_hint: term
+  hint_by:
+  - 中文名+括号英文名
+  segments:
+  - c06.s08.p44
+  lines:
+  - 331
+  sample_sentence: 汉斯·霍尔拜因是丢勒和克拉纳赫的后辈。
+  mentions: 1
+  status: candidate
+  figures: []
+- name: 伊斯坦布尔苏丹艾哈迈德
+  name_en: Ahmed
+  names_in_text:
+  - 伊斯坦布尔苏丹艾哈迈德
+  - Ahmed
+  type_hint: term
+  hint_by:
+  - 中文名+括号英文名
+  segments:
+  - c06.s16.p01
+  lines:
+  - 651
+  sample_sentence: 到了16世纪，一座位于安纳托利亚的小镇伊兹尼克（Iznik）因其陶瓷和搪瓷产品而闻名于世。
+  mentions: 1
+  status: candidate
+  figures: []
+- name: 伊莎贝拉
+  name_en: Isabella
+  names_in_text:
+  - 伊莎贝拉
+  - Isabella
+  type_hint: term
+  hint_by:
+  - 中文名+括号英文名
+  segments:
+  - c06.s03.p05
+  lines:
+  - 102
+  sample_sentence: 西班牙费迪南德（Ferdinand）国王和伊莎贝拉（Isabella）王后从中受到了启发，资助克里斯托弗·哥伦布（Christopher Columbus）在西
+  mentions: 1
+  status: candidate
+  figures: []
+- name: 传信善会
+  name_en: Propaganda Fide
+  names_in_text:
+  - 传信善会
+  - Propaganda Fide
+  type_hint: person
+  hint_by:
+  - 中文名+括号英文名
+  segments:
+  - c06.s19.p14
+  lines:
+  - 756
+  sample_sentence: 份阿拉伯字模的使用说明《阿拉伯语字母表》（Alphabetum Arabicum，图6.19）。
+  mentions: 1
+  status: candidate
+  figures: []
+- name: 伦巴第
+  name_en: Lombardy
+  names_in_text:
+  - 伦巴第
+  - Lombardy
+  type_hint: term
+  hint_by:
+  - 中文名+括号英文名
+  segments:
+  - c06.s02.p14
+  lines:
+  - 72
+  sample_sentence: 他对工程的兴趣在绘画和工程设计中得到了极好的体现。
+  mentions: 1
+  status: candidate
+  figures: []
+- name: 伽利略·伽利莱
+  name_en: Galileo Galilei
+  names_in_text:
+  - 伽利略·伽利莱
+  - Galileo Galilei
+  type_hint: person
+  hint_by:
+  - 中文名+括号英文名+生卒年1564—1642
+  segments:
+  - c06.s01.p10
+  lines:
+  - 26
+  sample_sentence: 另一位机械艺术领域的重要思想家是伽利略·伽利莱（Galileo Galilei, 1564—1642年），他因提出地球围绕太阳公转的观点，以及其在机械工程和实践
+  mentions: 1
+  status: candidate
+  figures: []
+- name: 位书法家兼插画师克拉德·曼森
+  name_en: Colard Mansion
+  names_in_text:
+  - 位书法家兼插画师克拉德·曼森
+  - Colard Mansion
+  type_hint: person
+  hint_by:
+  - 中文名+括号英文名+生卒年1440—1484
+  segments:
+  - c06.s11.p03
+  lines:
+  - 593
+  sample_sentence: Monge all the curet conditions and figures that may be a man the first and p gre
+  mentions: 1
+  status: candidate
+  figures: []
+- name: 体设计师克里斯托弗·万·迪克
+  name_en: Christopher van Dyck
+  names_in_text:
+  - 体设计师克里斯托弗·万·迪克
+  - Christopher van Dyck
+  type_hint: person
+  hint_by:
+  - 中文名+括号英文名+生卒年1601—1672
+  segments:
+  - c06.s12.p03
+  lines:
+  - 603
+  sample_sentence: 艾尔塞维尔家族（House of Elzevir）是普拉丁在荷兰的竞争对手，其公司由路易斯·艾尔塞维尔（Louis Elzevir, 1540—1617年）成立
+  mentions: 1
+  status: candidate
+  figures: []
+- name: 例如弗兰西斯科·格里夫
+  name_en: Francesco Griffo
+  names_in_text:
+  - 例如弗兰西斯科·格里夫
+  - Francesco Griffo
+  type_hint: person
+  hint_by:
+  - 中文名+括号英文名
+  segments:
+  - c06.s13.p02
+  lines:
+  - 611
+  sample_sentence: 紧跟着嘉顿的业务起步，意大利其他城市开始印刷希伯来语书籍，成为继西班牙驱逐令之后希伯来文的主要印刷点。
+  mentions: 1
+  status: candidate
+  figures: []
+- name: 例如薄伽丘
+  name_en: Boccaccio
+  names_in_text:
+  - 例如薄伽丘
+  - Boccaccio
+  type_hint: term
+  hint_by:
+  - 中文名+括号英文名
+  segments:
+  - c06.s02.p16
+  lines:
+  - 76
+  sample_sentence: 还有其他长于家具制造方面的工坊。
+  mentions: 1
+  status: candidate
+  figures: []
+- name: 保罗·瑞纳
+  name_en: Paul Renner
+  names_in_text:
+  - 保罗·瑞纳
+  - Paul Renner
+  type_hint: person
+  hint_by:
+  - 中文名+括号英文名
+  segments:
+  - c06.s09.p02
+  lines:
+  - 339
+  sample_sentence: 德国印刷匠和排版师继承了德国抄写员的书法传统，而非依托罗马或卡洛林风格的设计。
+  mentions: 1
+  status: candidate
+  figures: []
+- name: 修昔底德斯
+  name_en: Thucydides
+  names_in_text:
+  - 修昔底德斯
+  - Thucydides
+  type_hint: term
+  hint_by:
+  - 中文名+括号英文名
+  segments:
+  - c06.s09.p06
+  lines:
+  - 387
+  sample_sentence: 成功应用印刷手段推广经典文学读物的威尼斯印刷大亨阿尔都斯·马努蒂乌斯（Aldus Manutius, 1450—1515年）在将罗马字体作为出 版业规范推广到德
+  mentions: 1
+  status: candidate
+  figures: []
+- name: 儿子迁到克雷蒙纳
+  name_en: Cremona
+  names_in_text:
+  - 儿子迁到克雷蒙纳
+  - Cremona
+  type_hint: term
+  hint_by:
+  - 中文名+括号英文名
+  segments:
+  - c06.s13.p02
+  lines:
+  - 611
+  sample_sentence: 紧跟着嘉顿的业务起步，意大利其他城市开始印刷希伯来语书籍，成为继西班牙驱逐令之后希伯来文的主要印刷点。
+  mentions: 1
+  status: candidate
+  figures: []
+- name: 克兰中东部大部分地区
+  name_en: ''
+  names_in_text:
+  - 克兰中东部大部分地区
+  type_hint: place
+  hint_by:
+  - 地名后缀「地区」
+  segments:
+  - c06.s15.p01
+  lines:
+  - 631
+  sample_sentence: 在15世纪和16世纪，奥斯曼帝国是世界上最强大的国家之一，部分原因是因统治者在战争 和武力征服中投入了大量资源。
+  mentions: 1
+  status: candidate
+  figures: []
+- name: 克斯塔德
+  name_en: Marilyn Stokstad
+  names_in_text:
+  - 克斯塔德
+  - Marilyn Stokstad
+  type_hint: person
+  hint_by:
+  - 中文名+括号英文名
+  segments:
+  - c06.s21.p02
+  lines:
+  - 766
+  sample_sentence: 关于意大利文艺复兴时期艺术的文献有很多。
+  mentions: 1
+  status: candidate
+  figures: []
+- name: 兴时期作家弗兰西斯科·克罗纳
+  name_en: Francesco Colonna
+  names_in_text:
+  - 兴时期作家弗兰西斯科·克罗纳
+  - Francesco Colonna
+  type_hint: person
+  hint_by:
+  - 中文名+括号英文名
+  segments:
+  - c06.s09.p09
+  lines:
+  - 396
+  sample_sentence: 除了斜体字，格里夫为阿尔都斯设计了另两 款罗马字体，其中一种用于阿尔丁出版社的重要图书，如文艺复兴时期作家弗兰西斯科·克罗纳（Francesco Colonna
+  mentions: 1
+  status: candidate
+  figures: []
+- name: 军械厂
+  name_en: Arsenal
+  names_in_text:
+  - 军械厂
+  - Arsenal
+  type_hint: term
+  hint_by:
+  - 中文名+括号英文名
+  segments:
+  - c06.s02.p19
+  lines:
+  - 82
+  sample_sentence: 威尼斯还是造船业的重要中心城市。
+  mentions: 1
+  status: candidate
+  figures: []
+- name: 农村地区
+  name_en: ''
+  names_in_text:
+  - 农村地区
+  type_hint: place
+  hint_by:
+  - 地名后缀「地区」
+  segments:
+  - c06.s06.p04
+  lines:
+  - 151
+  sample_sentence: 这个行业中的主体是为国内个体纺织成品生产商供应生羊毛的商人。
+  mentions: 1
+  status: candidate
+  figures: []
+- name: 凹雕技术
+  name_en: ''
+  names_in_text:
+  - 凹雕技术
+  type_hint: procedure
+  hint_by:
+  - 词尾「技术」
+  segments:
+  - c06.s17.p01
+  lines:
+  - 665
+  sample_sentence: 奥斯曼帝国在巴尔干半岛上的武力征服为其带来了丰富的珍稀金属资源和精通金属加工的工匠。
+  mentions: 1
+  status: candidate
+  figures: []
+- name: 凹雕术
+  name_en: ''
+  names_in_text:
+  - 凹雕术
+  type_hint: term
+  hint_by:
+  - 引号内术语
+  segments:
+  - c06.s08.p14
+  lines:
+  - 199
+  sample_sentence: 就在古腾堡用活字创造自己的印刷体系时，另一项多重文字图画印刷方法，即雕刻铜版印刷术在德国莱茵兰和意大利北部两地独立出现。
+  mentions: 1
+  status: candidate
+  figures: []
+- name: 出版人
+  name_en: ''
+  names_in_text:
+  - 出版人
+  type_hint: term
+  hint_by:
+  - 引号内术语
+  segments:
+  - c06.s11.p04
+  lines:
+  - 595
+  sample_sentence: 在布鲁日出版了一些图书后，卡克斯顿返回英国，在威斯敏斯特设立了另一家出版社。
+  mentions: 1
+  status: candidate
+  figures: []
+- name: 利时布鲁日
+  name_en: Bruges
+  names_in_text:
+  - 利时布鲁日
+  - Bruges
+  type_hint: term
+  hint_by:
+  - 中文名+括号英文名
+  segments:
+  - c06.s11.p01
+  lines:
+  - 575
+  sample_sentence: 1474年左右，英国人威廉·卡克斯顿（William Caxton，约1422—1491年）在比利时布鲁日（Bruges）印刷了第一本英文书籍——鲁尔·勒费佛尔
+  mentions: 1
+  status: candidate
+  figures: []
+- name: 刷匠格雷戈里奥·德·格里高利
+  name_en: Gregorio de Gregori
+  names_in_text:
+  - 刷匠格雷戈里奥·德·格里高利
+  - Gregorio de Gregori
+  type_hint: person
+  hint_by:
+  - 中文名+括号英文名+生卒年1480—1528
+  segments:
+  - c06.s19.p11
+  lines:
+  - 732
+  sample_sentence: 第一本使用活字印刷的阿拉伯语书籍 Kitab salat al-sawa'i 是关于基督教祈祷的内容，它出现在 1514 年意大利的法诺。
+  mentions: 1
+  status: candidate
+  figures: []
+- name: 前中世纪时期
+  name_en: ''
+  names_in_text:
+  - 前中世纪时期
+  type_hint: term
+  hint_by:
+  - 词尾「时期」
+  segments:
+  - c06.s01.p01
+  lines:
+  - 8
+  sample_sentence: 欧洲的文艺复兴带来了与前中世纪时期的急剧决裂，这一说法近年来受到了许多学者的质疑。
+  mentions: 1
+  status: candidate
+  figures: []
+- name: 加勒
+  name_en: Caribbean
+  names_in_text:
+  - 加勒
+  - Caribbean
+  type_hint: term
+  hint_by:
+  - 中文名+括号英文名
+  segments:
+  - c06.s03.p05
+  lines:
+  - 102
+  sample_sentence: 西班牙费迪南德（Ferdinand）国王和伊莎贝拉（Isabella）王后从中受到了启发，资助克里斯托弗·哥伦布（Christopher Columbus）在西
+  mentions: 1
+  status: candidate
+  figures: []
+- name: 加瑞特·简森
+  name_en: Gerrit Jensen
+  names_in_text:
+  - 加瑞特·简森
+  - Gerrit Jensen
+  type_hint: person
+  hint_by:
+  - 中文名+括号英文名
+  segments:
+  - c06.s06.p12
+  lines:
+  - 167
+  sample_sentence: 英国王室还要求获取模仿安德烈·查尔斯·布勒以及法国哥白林厂其他设计师设计的刻工精细 的镀金家具。
+  mentions: 1
+  status: candidate
+  figures: []
+- name: 劳伦·简思龙·科斯特
+  name_en: Laurens Jansroon Coster
+  names_in_text:
+  - 劳伦·简思龙·科斯特
+  - Laurens Jansroon Coster
+  type_hint: person
+  hint_by:
+  - 中文名+括号英文名+生卒年1370—1440
+  segments:
+  - c06.s08.p04
+  lines:
+  - 179
+  sample_sentence: 古腾堡和其他佛罗伦萨的画师一样，从金匠学徒起步，但是将学到的技能应用到了另一个行业。
+  mentions: 1
+  status: candidate
+  figures: []
+- name: 北非凯鲁万大清真寺
+  name_en: Mosque of Uqba
+  names_in_text:
+  - 北非凯鲁万大清真寺
+  - Mosque of Uqba
+  type_hint: term
+  hint_by:
+  - 中文名+括号英文名
+  segments:
+  - c06.s15.p04
+  lines:
+  - 637
+  sample_sentence: 穆罕默德最初的目标是通过对商人和工匠减税来促进伊斯坦布尔的工业和贸易复苏。
+  mentions: 1
+  status: candidate
+  figures: []
+- name: 北非穆斯林文化
+  name_en: ''
+  names_in_text:
+  - 北非穆斯林文化
+  type_hint: procedure
+  hint_by:
+  - 词尾「文化」
+  segments:
+  - c06.s03.p06
+  lines:
+  - 104
+  sample_sentence: 西班牙王室奢华的生活方式是鼓动他们参与对外贸易的原因之一，这在西班牙的家具设计上也有体现。
+  mentions: 1
+  status: candidate
+  figures: []
+- name: 卡拉布里亚雷吉
+  name_en: Reggio di Calabria
+  names_in_text:
+  - 卡拉布里亚雷吉
+  - Reggio di Calabria
+  type_hint: term
+  hint_by:
+  - 中文名+括号英文名
+  segments:
+  - c06.s13.p01
+  lines:
+  - 609
+  sample_sentence: 犹太人在中世纪时期散布在欧洲大陆。
+  mentions: 1
+  status: candidate
+  figures: []
+- name: 卡拉维尔
+  name_en: ''
+  names_in_text:
+  - 卡拉维尔
+  type_hint: term
+  hint_by:
+  - 引号内术语
+  segments:
+  - c06.s03.p03
+  lines:
+  - 98
+  sample_sentence: 15 到 17 世纪期间，葡萄牙崛起成为世界上航海大国的主要原因之一是他们设计出了一种轻型帆船“卡拉维尔”（caravel），这是葡萄牙王子以及航海家亨利（He
+  mentions: 1
+  status: candidate
+  figures: []
+- name: 卡洛林
+  name_en: Carolingian
+  names_in_text:
+  - 卡洛林
+  - Carolingian
+  type_hint: term
+  hint_by:
+  - 中文名+括号英文名
+  segments:
+  - c06.s09.p01
+  lines:
+  - 337
+  sample_sentence: 继德国之后，意大利成为第二个设立印刷出版社的国家。
+  mentions: 1
+  status: candidate
+  figures: []
+- name: 卡雷拉
+  name_en: Carrera
+  names_in_text:
+  - 卡雷拉
+  - Carrera
+  type_hint: term
+  hint_by:
+  - 中文名+括号英文名
+  segments:
+  - c06.s02.p07
+  lines:
+  - 54
+  sample_sentence: 在文艺复兴时期的佛罗伦萨，安德烈亚·韦罗基奥（Andrea del Verrocchio, 1435—1488年）开设的工坊是最为全能的工坊之一。
+  mentions: 1
+  status: candidate
+  figures: []
+- name: 卢瑟
+  name_en: Luther
+  names_in_text:
+  - 卢瑟
+  - Luther
+  type_hint: term
+  hint_by:
+  - 中文名+括号英文名
+  segments:
+  - c06.s12.p03
+  lines:
+  - 603
+  sample_sentence: 艾尔塞维尔家族（House of Elzevir）是普拉丁在荷兰的竞争对手，其公司由路易斯·艾尔塞维尔（Louis Elzevir, 1540—1617年）成立
+  mentions: 1
+  status: candidate
+  figures: []
+- name: 印刷体系
+  name_en: ''
+  names_in_text:
+  - 印刷体系
+  type_hint: term
+  hint_by:
+  - 词尾「体系」
+  segments:
+  - c06.s08.p14
+  lines:
+  - 199
+  sample_sentence: 就在古腾堡用活字创造自己的印刷体系时，另一项多重文字图画印刷方法，即雕刻铜版印刷术在德国莱茵兰和意大利北部两地独立出现。
+  mentions: 1
+  status: candidate
+  figures: []
+- name: 印刷商罗伯特·艾斯提艾尼
+  name_en: Robert Estienne
+  names_in_text:
+  - 印刷商罗伯特·艾斯提艾尼
+  - Robert Estienne
+  type_hint: person
+  hint_by:
+  - 中文名+括号英文名+生卒年1503—1559
+  segments:
+  - c06.s10.p16
+  lines:
+  - 531
+  sample_sentence: Garamond，约1490—1561年）是一位师从杰弗里·托里的独立印刷匠。
+  mentions: 1
+  status: candidate
+  figures: []
+- name: 印度沙贾汗
+  name_en: Shah Jahan
+  names_in_text:
+  - 印度沙贾汗
+  - Shah Jahan
+  type_hint: person
+  hint_by:
+  - 中文名+括号英文名
+  segments:
+  - c06.s15.p04
+  lines:
+  - 637
+  sample_sentence: 穆罕默德最初的目标是通过对商人和工匠减税来促进伊斯坦布尔的工业和贸易复苏。
+  mentions: 1
+  status: candidate
+  figures: []
+- name: 另一位印刷商约翰·欧普瑞纳斯
+  name_en: Johann Oporinus
+  names_in_text:
+  - 另一位印刷商约翰·欧普瑞纳斯
+  - Johann Oporinus
+  type_hint: person
+  hint_by:
+  - 中文名+括号英文名+生卒年1507—1568
+  segments:
+  - c06.s08.p44
+  lines:
+  - 331
+  sample_sentence: 汉斯·霍尔拜因是丢勒和克拉纳赫的后辈。
+  mentions: 1
+  status: candidate
+  figures: []
+- name: 君主政体复辟时期
+  name_en: ''
+  names_in_text:
+  - 君主政体复辟时期
+  type_hint: term
+  hint_by:
+  - 词尾「时期」
+  segments:
+  - c06.s06.p11
+  lines:
+  - 165
+  sample_sentence: '从 1660 年开始，在漫长战争之后的英国君主政体复辟时期(译者注: 即斯图亚特王朝复辟)，家具的设计风格变得更为轻便；同时，或许是因为大量外国工匠涌入英国的原'
+  mentions: 1
+  status: candidate
+  figures: []
+- name: 品印刷匠麦克·乌戈穆特
+  name_en: Micheal Wohlgemut
+  names_in_text:
+  - 品印刷匠麦克·乌戈穆特
+  - Micheal Wohlgemut
+  type_hint: person
+  hint_by:
+  - 中文名+括号英文名+生卒年1434—1519
+  segments:
+  - c06.s08.p18
+  lines:
+  - 207
+  sample_sentence: 15世纪晚期，最出名的一本插图书是1493年出版的《纽伦堡纪事》（Liber Chronicarium）。
+  mentions: 1
+  status: candidate
+  figures: []
+- name: 哈特曼·斯科德
+  name_en: Hartmann Schedel
+  names_in_text:
+  - 哈特曼·斯科德
+  - Hartmann Schedel
+  type_hint: person
+  hint_by:
+  - 中文名+括号英文名
+  segments:
+  - c06.s08.p18
+  lines:
+  - 207
+  sample_sentence: 15世纪晚期，最出名的一本插图书是1493年出版的《纽伦堡纪事》（Liber Chronicarium）。
+  mentions: 1
+  status: candidate
+  figures: []
+- name: 哥白尼
+  name_en: Copernicus
+  names_in_text:
+  - 哥白尼
+  - Copernicus
+  type_hint: term
+  hint_by:
+  - 中文名+括号英文名
+  segments:
+  - c06.s19.p09
+  lines:
+  - 728
+  sample_sentence: 穆特菲卡的出版社是奥斯曼政界巨大变革的一部分，显而易见的是，原先被认为是蛮夷之地的欧洲，现在科技领域的水平已经远远高于奥斯曼帝国。
+  mentions: 1
+  status: candidate
+  figures: []
+- name: 哥白林
+  name_en: Gobelins
+  names_in_text:
+  - 哥白林
+  - Gobelins
+  type_hint: term
+  hint_by:
+  - 中文名+括号英文名
+  segments:
+  - c06.s05.p07
+  lines:
+  - 132
+  sample_sentence: 在科博特费尽心力孕育法国的工业体系之时，路易十四在满足自身奢侈品品位方面却挥霍无度。
+  mentions: 1
+  status: candidate
+  figures: []
+- name: 国家企业体系
+  name_en: ''
+  names_in_text:
+  - 国家企业体系
+  type_hint: term
+  hint_by:
+  - 词尾「体系」
+  segments:
+  - c06.s15.p04
+  lines:
+  - 637
+  sample_sentence: 穆罕默德最初的目标是通过对商人和工匠减税来促进伊斯坦布尔的工业和贸易复苏。
+  mentions: 1
+  status: candidate
+  figures: []
+- name: 国王印刷匠
+  name_en: ''
+  names_in_text:
+  - 国王印刷匠
+  type_hint: term
+  hint_by:
+  - 引号内术语
+  segments:
+  - c06.s10.p03
+  lines:
+  - 461
+  sample_sentence: 1529年，托里完成了一件重要的字体创作——《鲜花遍野》（Champ Fleury），这很可能是促使弗朗西斯一世在1530年任命他为“国王印刷匠”的原因。
+  mentions: 1
+  status: candidate
+  figures: []
+- name: 国王铁匠
+  name_en: ''
+  names_in_text:
+  - 国王铁匠
+  type_hint: term
+  hint_by:
+  - 引号内术语
+  segments:
+  - c06.s05.p08
+  lines:
+  - 134
+  sample_sentence: 勒·布朗是工匠群体的管理者，织工、细木工、金匠、银匠等为凡尔赛宫等皇家宫殿和公共建筑制造出了全系列的奢华家具和其他室内物件（彩图13）。
+  mentions: 1
+  status: candidate
+  figures: []
+- name: 图书销售商克里斯托弗·普拉丁
+  name_en: Christophe Plutin
+  names_in_text:
+  - 图书销售商克里斯托弗·普拉丁
+  - Christophe Plutin
+  type_hint: person
+  hint_by:
+  - 中文名+括号英文名+生卒年1520—1589
+  segments:
+  - c06.s12.p01
+  lines:
+  - 599
+  sample_sentence: 法国印刷排版上的成就远高于阿姆斯特丹和安特卫普。
+  mentions: 1
+  status: candidate
+  figures: []
+- name: 图格拉
+  name_en: Tughra
+  names_in_text:
+  - 图格拉
+  - Tughra
+  type_hint: term
+  hint_by:
+  - 中文名+括号英文名
+  segments:
+  - c06.s19.p02
+  lines:
+  - 703
+  sample_sentence: 另外，官员使用的书法是社会传播的重要形式，图格拉（Tughra）等同于玉玺图章或皇家印章。
+  mentions: 1
+  status: candidate
+  figures: []
+- name: 图菲克
+  name_en: ''
+  names_in_text:
+  - 图菲克
+  type_hint: term
+  hint_by:
+  - 引号内术语
+  segments:
+  - c06.s18.p02
+  lines:
+  - 681
+  sample_sentence: 火器上的重要进步出现于巴耶济德二世统治时期，野战炮兵的装备设计和其他火器包括毛瑟枪和一种叫作“图菲克”（tufek）的枪械都得以改进。
+  mentions: 1
+  status: candidate
+  figures: []
+- name: 圣安东尼
+  name_en: Saint-Antoine
+  names_in_text:
+  - 圣安东尼
+  - Saint-Antoine
+  type_hint: person
+  hint_by:
+  - 中文名+括号英文名
+  segments:
+  - c06.s05.p07
+  lines:
+  - 132
+  sample_sentence: 在科博特费尽心力孕育法国的工业体系之时，路易十四在满足自身奢侈品品位方面却挥霍无度。
+  mentions: 1
+  status: candidate
+  figures: []
+- name: 地中海轻帆船
+  name_en: ''
+  names_in_text:
+  - 地中海轻帆船
+  type_hint: work
+  hint_by:
+  - 图版图6.16
+  segments: []
+  lines:
+  - 691
+  sample_sentence: 地中海轻帆船，君士坦丁堡，1877。
+  mentions: 1
+  status: candidate
+  figures:
+  - 图6.16
+- name: 埃辛·阿提
+  name_en: Esin Atil
+  names_in_text:
+  - 埃辛·阿提
+  - Esin Atil
+  type_hint: person
+  hint_by:
+  - 中文名+括号英文名
+  segments:
+  - c06.s15.p09
+  lines:
+  - 647
+  sample_sentence: 各种风格的图案从皇家画室或画坊不断涌现，艺术家为手稿设计装饰主题，之后移植到其他物品上，如陶瓷水瓶、挂毯和纺织品等。
+  mentions: 1
+  status: candidate
+  figures: []
+- name: 塞利姆一世
+  name_en: Selim I
+  names_in_text:
+  - 塞利姆一世
+  - Selim I
+  type_hint: person
+  hint_by:
+  - 中文名+括号英文名
+  segments:
+  - c06.s15.p05
+  lines:
+  - 639
+  sample_sentence: 穆罕默德二世（1453—1481年）统治之后的一个世纪中，奥斯曼帝国达到了权力和财富的巅峰。
+  mentions: 1
+  status: candidate
+  figures: []
+- name: 塞尔柱王朝
+  name_en: Seljuk
+  names_in_text:
+  - 塞尔柱王朝
+  - Seljuk
+  type_hint: term
+  hint_by:
+  - 中文名+括号英文名
+  segments:
+  - c06.s19.p04
+  lines:
+  - 718
+  sample_sentence: 经过装饰绘有插画的书籍由之前提到的皇家画室或穆罕默德二世期间成立的皇家画坊生产。
+  mentions: 1
+  status: candidate
+  figures: []
+- name: 塞维利亚
+  name_en: Seville
+  names_in_text:
+  - 塞维利亚
+  - Seville
+  type_hint: term
+  hint_by:
+  - 中文名+括号英文名
+  segments:
+  - c06.s12.p04
+  lines:
+  - 605
+  sample_sentence: 雅各布·克罗姆博格（Jacob Cromberger，出生年不详—1528年）是一位活跃于西班牙的德国印刷匠，1502年他在塞维利亚（Seville）成立了一家
+  mentions: 1
+  status: candidate
+  figures: []
+- name: 大部分地区
+  name_en: ''
+  names_in_text:
+  - 大部分地区
+  type_hint: place
+  hint_by:
+  - 地名后缀「地区」
+  segments:
+  - c06.s15.p01
+  lines:
+  - 631
+  sample_sentence: 在15世纪和16世纪，奥斯曼帝国是世界上最强大的国家之一，部分原因是因统治者在战争 和武力征服中投入了大量资源。
+  mentions: 1
+  status: candidate
+  figures: []
+- name: 大部分技术
+  name_en: ''
+  names_in_text:
+  - 大部分技术
+  type_hint: procedure
+  hint_by:
+  - 词尾「技术」
+  segments:
+  - c06.s02.p14
+  lines:
+  - 72
+  sample_sentence: 他对工程的兴趣在绘画和工程设计中得到了极好的体现。
+  mentions: 1
+  status: candidate
+  figures: []
+- name: 太印刷匠还包括萨科河畔皮奥韦
+  name_en: Pieve
+  names_in_text:
+  - 太印刷匠还包括萨科河畔皮奥韦
+  - Pieve
+  type_hint: term
+  hint_by:
+  - 中文名+括号英文名
+  segments:
+  - c06.s13.p02
+  lines:
+  - 611
+  sample_sentence: 紧跟着嘉顿的业务起步，意大利其他城市开始印刷希伯来语书籍，成为继西班牙驱逐令之后希伯来文的主要印刷点。
+  mentions: 1
+  status: candidate
+  figures: []
+- name: 奥斯曼
+  name_en: ''
+  names_in_text:
+  - 奥斯曼
+  type_hint: term
+  hint_by:
+  - 引号内术语
+  segments:
+  - c06.s15.p01
+  lines:
+  - 631
+  sample_sentence: 在15世纪和16世纪，奥斯曼帝国是世界上最强大的国家之一，部分原因是因统治者在战争 和武力征服中投入了大量资源。
+  mentions: 1
+  status: candidate
+  figures: []
+- name: 奥斯曼帝国时期
+  name_en: ''
+  names_in_text:
+  - 奥斯曼帝国时期
+  type_hint: term
+  hint_by:
+  - 词尾「时期」
+  segments:
+  - c06.s17.p02
+  lines:
+  - 667
+  sample_sentence: 火盆是普通百姓和贵族都要使用的一件金属制品，它是由铜、黄铜或其他金属材质制成的小型火炉。
+  mentions: 1
+  status: candidate
+  figures: []
+- name: 奥斯曼式
+  name_en: ''
+  names_in_text:
+  - 奥斯曼式
+  type_hint: term
+  hint_by:
+  - 引号内术语
+  segments:
+  - c06.s15.p06
+  lines:
+  - 641
+  sample_sentence: 在塞利姆一世之子苏莱曼（Suleiman, 1520—1566年，又称苏莱曼大帝）漫长的统治 时期内，帝国达到了规模的顶峰。
+  mentions: 1
+  status: candidate
+  figures: []
+- name: 女婿简·莫雷特斯
+  name_en: Jan Moretus
+  names_in_text:
+  - 女婿简·莫雷特斯
+  - Jan Moretus
+  type_hint: person
+  hint_by:
+  - 中文名+括号英文名+生卒年1543—1610
+  segments:
+  - c06.s12.p02
+  lines:
+  - 601
+  sample_sentence: 普拉丁购买了很多法国字模，并雇用了本国的排版师和字模雕刻师雅各布·塞邦（Jacob Sabon, 1520—1580年）、纪尧姆·乐贝（Guillaume Le
+  mentions: 1
+  status: candidate
+  figures: []
+- name: 如乔尔乔·瓦萨里
+  name_en: Giorgio Vasari
+  names_in_text:
+  - 如乔尔乔·瓦萨里
+  - Giorgio Vasari
+  type_hint: person
+  hint_by:
+  - 中文名+括号英文名+生卒年1511—1574
+  segments:
+  - c06.s02.p01
+  lines:
+  - 42
+  sample_sentence: 工坊是意大利艺术生产的基础。
+  mentions: 1
+  status: candidate
+  figures: []
+- name: 如亚里士多德
+  name_en: Aristotle
+  names_in_text:
+  - 如亚里士多德
+  - Aristotle
+  type_hint: term
+  hint_by:
+  - 中文名+括号英文名
+  segments:
+  - c06.s09.p06
+  lines:
+  - 387
+  sample_sentence: 成功应用印刷手段推广经典文学读物的威尼斯印刷大亨阿尔都斯·马努蒂乌斯（Aldus Manutius, 1450—1515年）在将罗马字体作为出 版业规范推广到德
+  mentions: 1
+  status: candidate
+  figures: []
+- name: 如文艺复兴时期
+  name_en: ''
+  names_in_text:
+  - 如文艺复兴时期
+  type_hint: term
+  hint_by:
+  - 词尾「时期」
+  segments:
+  - c06.s09.p09
+  lines:
+  - 396
+  sample_sentence: 除了斜体字，格里夫为阿尔都斯设计了另两 款罗马字体，其中一种用于阿尔丁出版社的重要图书，如文艺复兴时期作家弗兰西斯科·克罗纳（Francesco Colonna
+  mentions: 1
+  status: candidate
+  figures: []
+- name: 如皮斯托亚
+  name_en: Pistoia
+  names_in_text:
+  - 如皮斯托亚
+  - Pistoia
+  type_hint: term
+  hint_by:
+  - 中文名+括号英文名
+  segments:
+  - c06.s02.p09
+  lines:
+  - 58
+  sample_sentence: 通过设计鸣钟等物件，韦罗基奥对于铜铸工艺有了相当纯熟的把握。
+  mentions: 1
+  status: candidate
+  figures: []
+- name: 威廉·佩蒂
+  name_en: William Petty
+  names_in_text:
+  - 威廉·佩蒂
+  - William Petty
+  type_hint: person
+  hint_by:
+  - 中文名+括号英文名+生卒年1623—1687
+  segments:
+  - c06.s01.p13
+  lines:
+  - 32
+  sample_sentence: 对发展于工业革命时期的工厂系统来说，劳动分工至关重要，而劳动分工早在其广泛应用于英国工厂系统的一百多年前就已经存在了。
+  mentions: 1
+  status: candidate
+  figures: []
+- name: 威廉·卡克斯顿
+  name_en: ''
+  names_in_text:
+  - 威廉·卡克斯顿
+  type_hint: work
+  hint_by:
+  - 图版图6.13
+  segments: []
+  lines:
+  - 585
+  sample_sentence: 威廉·卡克斯顿，《国际象棋游戏》（The game and play of the chesse），1474 年。
+  mentions: 1
+  status: candidate
+  figures:
+  - 图6.13
+- name: 威廉·卡斯隆
+  name_en: William Caslon
+  names_in_text:
+  - 威廉·卡斯隆
+  - William Caslon
+  type_hint: person
+  hint_by:
+  - 中文名+括号英文名
+  segments:
+  - c06.s11.p04
+  lines:
+  - 595
+  sample_sentence: 在布鲁日出版了一些图书后，卡克斯顿返回英国，在威斯敏斯特设立了另一家出版社。
+  mentions: 1
+  status: candidate
+  figures: []
+- name: 字型雕刻师菲利普·格朗让
+  name_en: Philippe Grandjean
+  names_in_text:
+  - 字型雕刻师菲利普·格朗让
+  - Philippe Grandjean
+  type_hint: person
+  hint_by:
+  - 中文名+括号英文名+生卒年1666—1714
+  segments:
+  - c06.s10.p22
+  lines:
+  - 571
+  sample_sentence: 即便路易十四在艺术领域的主要工程在于规划自己的宫殿、家具和周围的场地，但他对绘画也有浓厚的兴趣。
+  mentions: 1
+  status: candidate
+  figures: []
+- name: 字模雕刻师雅各布·塞邦
+  name_en: Jacob Sabon
+  names_in_text:
+  - 字模雕刻师雅各布·塞邦
+  - Jacob Sabon
+  type_hint: person
+  hint_by:
+  - 中文名+括号英文名+生卒年1520—1580
+  segments:
+  - c06.s12.p02
+  lines:
+  - 601
+  sample_sentence: 普拉丁购买了很多法国字模，并雇用了本国的排版师和字模雕刻师雅各布·塞邦（Jacob Sabon, 1520—1580年）、纪尧姆·乐贝（Guillaume Le
+  mentions: 1
+  status: candidate
+  figures: []
+- name: 学家里昂·巴蒂斯塔·阿尔贝蒂
+  name_en: Leon Battista Alberti
+  names_in_text:
+  - 学家里昂·巴蒂斯塔·阿尔贝蒂
+  - Leon Battista Alberti
+  type_hint: person
+  hint_by:
+  - 中文名+括号英文名+生卒年1404—1472
+  segments:
+  - c06.s02.p01
+  lines:
+  - 42
+  sample_sentence: 工坊是意大利艺术生产的基础。
+  mentions: 1
+  status: candidate
+  figures: []
+- name: 安德烈亚·韦罗基奥
+  name_en: Andrea del Verrocchio
+  names_in_text:
+  - 安德烈亚·韦罗基奥
+  - Andrea del Verrocchio
+  type_hint: person
+  hint_by:
+  - 中文名+括号英文名+生卒年1435—1488
+  segments:
+  - c06.s02.p07
+  lines:
+  - 54
+  sample_sentence: 在文艺复兴时期的佛罗伦萨，安德烈亚·韦罗基奥（Andrea del Verrocchio, 1435—1488年）开设的工坊是最为全能的工坊之一。
+  mentions: 1
+  status: candidate
+  figures: []
+- name: 安德鲁·韦尔奇
+  name_en: Andrew Welch
+  names_in_text:
+  - 安德鲁·韦尔奇
+  - Andrew Welch
+  type_hint: person
+  hint_by:
+  - 中文名+括号英文名
+  segments:
+  - c06.s21.p02
+  lines:
+  - 766
+  sample_sentence: 关于意大利文艺复兴时期艺术的文献有很多。
+  mentions: 1
+  status: candidate
+  figures: []
+- name: 家吉拉多·迪·吉尔瓦尼·弗拉
+  name_en: Gherardo di Giovanni del Fora
+  names_in_text:
+  - 家吉拉多·迪·吉尔瓦尼·弗拉
+  - Gherardo di Giovanni del Fora
+  type_hint: person
+  hint_by:
+  - 中文名+括号英文名+生卒年1446—1497
+  segments:
+  - c06.s09.p03
+  lines:
+  - 341
+  sample_sentence: 苏比亚克之后，威尼斯成为意大利印刷业的中心。
+  mentions: 1
+  status: candidate
+  figures: []
+- name: 家庭手工业
+  name_en: ''
+  names_in_text:
+  - 家庭手工业
+  type_hint: procedure
+  hint_by:
+  - 词尾「工业」
+  segments:
+  - c06.s06.p04
+  lines:
+  - 151
+  sample_sentence: 这个行业中的主体是为国内个体纺织成品生产商供应生羊毛的商人。
+  mentions: 1
+  status: candidate
+  figures: []
+- name: 射石炮
+  name_en: ''
+  names_in_text:
+  - 射石炮
+  type_hint: term
+  hint_by:
+  - 引号内术语
+  segments:
+  - c06.s18.p02
+  lines:
+  - 681
+  sample_sentence: 火器上的重要进步出现于巴耶济德二世统治时期，野战炮兵的装备设计和其他火器包括毛瑟枪和一种叫作“图菲克”（tufek）的枪械都得以改进。
+  mentions: 1
+  status: candidate
+  figures: []
+- name: 小镇伊兹尼克
+  name_en: Iznik
+  names_in_text:
+  - 小镇伊兹尼克
+  - Iznik
+  type_hint: term
+  hint_by:
+  - 中文名+括号英文名
+  segments:
+  - c06.s16.p01
+  lines:
+  - 651
+  sample_sentence: 到了16世纪，一座位于安纳托利亚的小镇伊兹尼克（Iznik）因其陶瓷和搪瓷产品而闻名于世。
+  mentions: 1
+  status: candidate
+  figures: []
+- name: 尔洛·德·梅蒂奇
+  name_en: Piero de Medici
+  names_in_text:
+  - 尔洛·德·梅蒂奇
+  - Piero de Medici
+  type_hint: person
+  hint_by:
+  - 中文名+括号英文名
+  segments:
+  - c06.s02.p10
+  lines:
+  - 64
+  sample_sentence: 尔洛·德·梅蒂奇（Piero de Medici）所击败的雇佣军。
+  mentions: 1
+  status: candidate
+  figures: []
+- name: 尼古拉斯·简森
+  name_en: ''
+  names_in_text:
+  - 尼古拉斯·简森
+  type_hint: work
+  hint_by:
+  - 图版图6.07
+  segments: []
+  lines:
+  - 383
+  sample_sentence: 尼古拉斯·简森，为尤西比乌斯创作的字型，《福音护教论》，1470 年。版权信息：The Art Archive/Alamy
+  mentions: 1
+  status: candidate
+  figures:
+  - 图6.07
+- name: 巅峰时期
+  name_en: ''
+  names_in_text:
+  - 巅峰时期
+  type_hint: term
+  hint_by:
+  - 词尾「时期」
+  segments:
+  - c06.s15.p01
+  lines:
+  - 631
+  sample_sentence: 在15世纪和16世纪，奥斯曼帝国是世界上最强大的国家之一，部分原因是因统治者在战争 和武力征服中投入了大量资源。
+  mentions: 1
+  status: candidate
+  figures: []
+- name: 工匠团体
+  name_en: Ehl-i-Hiref
+  names_in_text:
+  - 工匠团体
+  - Ehl-i-Hiref
+  type_hint: term
+  hint_by:
+  - 中文名+括号英文名
+  segments:
+  - c06.s15.p07
+  lines:
+  - 643
+  sample_sentence: 苏莱曼是一位艺术赞助者，还是一名诗人和金匠。
+  mentions: 1
+  status: candidate
+  figures: []
+- name: 工厂之冠
+  name_en: ''
+  names_in_text:
+  - 工厂之冠
+  type_hint: term
+  hint_by:
+  - 引号内术语
+  segments:
+  - c06.s05.p07
+  lines:
+  - 132
+  sample_sentence: 在科博特费尽心力孕育法国的工业体系之时，路易十四在满足自身奢侈品品位方面却挥霍无度。
+  mentions: 1
+  status: candidate
+  figures: []
+- name: 巴尔干半岛
+  name_en: ''
+  names_in_text:
+  - 巴尔干半岛
+  type_hint: place
+  hint_by:
+  - 地名后缀「岛」
+  segments:
+  - c06.s17.p01
+  lines:
+  - 665
+  sample_sentence: 奥斯曼帝国在巴尔干半岛上的武力征服为其带来了丰富的珍稀金属资源和精通金属加工的工匠。
+  mentions: 1
+  status: candidate
+  figures: []
+- name: 巴托罗梅奥·克里昂
+  name_en: Bartolomeo Colleoni
+  names_in_text:
+  - 巴托罗梅奥·克里昂
+  - Bartolomeo Colleoni
+  type_hint: person
+  hint_by:
+  - 中文名+括号英文名
+  segments:
+  - c06.s02.p09
+  lines:
+  - 58
+  sample_sentence: 通过设计鸣钟等物件，韦罗基奥对于铜铸工艺有了相当纯熟的把握。
+  mentions: 1
+  status: candidate
+  figures: []
+- name: 巴耶济德二世
+  name_en: Bayezid II
+  names_in_text:
+  - 巴耶济德二世
+  - Bayezid II
+  type_hint: person
+  hint_by:
+  - 中文名+括号英文名
+  segments:
+  - c06.s15.p05
+  lines:
+  - 639
+  sample_sentence: 穆罕默德二世（1453—1481年）统治之后的一个世纪中，奥斯曼帝国达到了权力和财富的巅峰。
+  mentions: 1
+  status: candidate
+  figures: []
+- name: 布勒
+  name_en: ''
+  names_in_text:
+  - 布勒
+  type_hint: term
+  hint_by:
+  - 引号内术语
+  segments:
+  - c06.s06.p12
+  lines:
+  - 167
+  sample_sentence: 英国王室还要求获取模仿安德烈·查尔斯·布勒以及法国哥白林厂其他设计师设计的刻工精细 的镀金家具。
+  mentions: 1
+  status: candidate
+  figures: []
+- name: 布鲁斯·科尔
+  name_en: Bruse Cole
+  names_in_text:
+  - 布鲁斯·科尔
+  - Bruse Cole
+  type_hint: person
+  hint_by:
+  - 中文名+括号英文名
+  segments:
+  - c06.s21.p02
+  lines:
+  - 766
+  sample_sentence: 关于意大利文艺复兴时期艺术的文献有很多。
+  mentions: 1
+  status: candidate
+  figures: []
+- name: 希腊皇家字体
+  name_en: ''
+  names_in_text:
+  - 希腊皇家字体
+  type_hint: term
+  hint_by:
+  - 引号内术语
+  segments:
+  - c06.s10.p16
+  lines:
+  - 531
+  sample_sentence: Garamond，约1490—1561年）是一位师从杰弗里·托里的独立印刷匠。
+  mentions: 1
+  status: candidate
+  figures: []
+- name: 年约翰内斯·雷格蒙塔努斯
+  name_en: Johanne Regionmontanus
+  names_in_text:
+  - 年约翰内斯·雷格蒙塔努斯
+  - Johanne Regionmontanus
+  type_hint: person
+  hint_by:
+  - 中文名+括号英文名
+  segments:
+  - c06.s09.p18
+  lines:
+  - 453
+  sample_sentence: 艾哈德·拉特多特是前往威尼斯的德国人之一，他对页边的装饰受到了汉斯·霍尔贝因的影响。
+  mentions: 1
+  status: candidate
+  figures: []
+- name: 年维托里奥·荣卡
+  name_en: Vittorio Zonca
+  names_in_text:
+  - 年维托里奥·荣卡
+  - Vittorio Zonca
+  type_hint: person
+  hint_by:
+  - 中文名+括号英文名
+  segments:
+  - c06.s01.p11
+  lines:
+  - 28
+  sample_sentence: 针对1588年阿戈斯蒂诺·拉梅利（Agostino Ramelli）的《阿戈斯蒂诺·拉梅利上校的多样人工机械》（The Diverse and Artifact
+  mentions: 1
+  status: candidate
+  figures: []
+- name: 年阿戈斯蒂诺·拉梅利
+  name_en: Agostino Ramelli
+  names_in_text:
+  - 年阿戈斯蒂诺·拉梅利
+  - Agostino Ramelli
+  type_hint: person
+  hint_by:
+  - 中文名+括号英文名
+  segments:
+  - c06.s01.p11
+  lines:
+  - 28
+  sample_sentence: 针对1588年阿戈斯蒂诺·拉梅利（Agostino Ramelli）的《阿戈斯蒂诺·拉梅利上校的多样人工机械》（The Diverse and Artifact
+  mentions: 1
+  status: candidate
+  figures: []
+- name: 库朗特
+  name_en: ''
+  names_in_text:
+  - 库朗特
+  type_hint: term
+  hint_by:
+  - 引号内术语
+  segments:
+  - c06.s14.p05
+  lines:
+  - 625
+  sample_sentence: 17世纪见证了信息传播新形式的出现，例如报纸这一文字传播媒介。
+  mentions: 1
+  status: candidate
+  figures: []
+- name: 库鲁时代
+  name_en: ''
+  names_in_text:
+  - 库鲁时代
+  type_hint: term
+  hint_by:
+  - 词尾「时代」
+  segments:
+  - c06.s16.p01
+  lines:
+  - 651
+  sample_sentence: 到了16世纪，一座位于安纳托利亚的小镇伊兹尼克（Iznik）因其陶瓷和搪瓷产品而闻名于世。
+  mentions: 1
+  status: candidate
+  figures: []
+- name: 康斯坦丁
+  name_en: Constantine
+  names_in_text:
+  - 康斯坦丁
+  - Constantine
+  type_hint: term
+  hint_by:
+  - 中文名+括号英文名
+  segments:
+  - c06.s18.p03
+  lines:
+  - 683
+  sample_sentence: 1453年）铸造了这门大炮，他效忠于穆罕默德二世。
+  mentions: 1
+  status: candidate
+  figures: []
+- name: 弗兰西斯科·格里夫
+  name_en: Francesco Griffo
+  names_in_text:
+  - 弗兰西斯科·格里夫
+  - Francesco Griffo
+  type_hint: person
+  hint_by:
+  - 中文名+括号英文名+生卒年1450—1518
+  segments:
+  - c06.s09.p08
+  lines:
+  - 394
+  sample_sentence: 阿尔都斯在书籍出版上的成功离不开排版，其设计师是博洛尼亚的弗兰西斯科·格里夫（Francesco Griffo, 1450—1518年）。
+  mentions: 1
+  status: candidate
+  figures: []
+- name: 彻底检修到阿诺河
+  name_en: Arno
+  names_in_text:
+  - 彻底检修到阿诺河
+  - Arno
+  type_hint: term
+  hint_by:
+  - 中文名+括号英文名
+  segments:
+  - c06.s02.p14
+  lines:
+  - 72
+  sample_sentence: 他对工程的兴趣在绘画和工程设计中得到了极好的体现。
+  mentions: 1
+  status: candidate
+  figures: []
+- name: 徒弟卡拉·梅米
+  name_en: Kara Memi
+  names_in_text:
+  - 徒弟卡拉·梅米
+  - Kara Memi
+  type_hint: person
+  hint_by:
+  - 中文名+括号英文名+生卒年1520—1566
+  segments:
+  - c06.s15.p09
+  lines:
+  - 647
+  sample_sentence: 各种风格的图案从皇家画室或画坊不断涌现，艺术家为手稿设计装饰主题，之后移植到其他物品上，如陶瓷水瓶、挂毯和纺织品等。
+  mentions: 1
+  status: candidate
+  figures: []
+- name: 德国学习印刷技术
+  name_en: ''
+  names_in_text:
+  - 德国学习印刷技术
+  type_hint: procedure
+  hint_by:
+  - 词尾「技术」
+  segments:
+  - c06.s11.p03
+  lines:
+  - 593
+  sample_sentence: Monge all the curet conditions and figures that may be a man the first and p gre
+  mentions: 1
+  status: candidate
+  figures: []
+- name: 忒俄克里托斯
+  name_en: Theocritus
+  names_in_text:
+  - 忒俄克里托斯
+  - Theocritus
+  type_hint: term
+  hint_by:
+  - 中文名+括号英文名
+  segments:
+  - c06.s09.p06
+  lines:
+  - 387
+  sample_sentence: 成功应用印刷手段推广经典文学读物的威尼斯印刷大亨阿尔都斯·马努蒂乌斯（Aldus Manutius, 1450—1515年）在将罗马字体作为出 版业规范推广到德
+  mentions: 1
+  status: candidate
+  figures: []
+- name: 愈急愈缓
+  name_en: ''
+  names_in_text:
+  - 愈急愈缓
+  type_hint: term
+  hint_by:
+  - 引号内术语
+  segments:
+  - c06.s09.p09
+  lines:
+  - 396
+  sample_sentence: 除了斜体字，格里夫为阿尔都斯设计了另两 款罗马字体，其中一种用于阿尔丁出版社的重要图书，如文艺复兴时期作家弗兰西斯科·克罗纳（Francesco Colonna
+  mentions: 1
+  status: candidate
+  figures: []
+- name: 意大利佛罗伦萨等地区
+  name_en: ''
+  names_in_text:
+  - 意大利佛罗伦萨等地区
+  type_hint: place
+  hint_by:
+  - 地名后缀「地区」
+  segments:
+  - c06.s01.p06
+  lines:
+  - 18
+  sample_sentence: 相较于欧洲其他国家，应用与装饰艺术的实践在意大利佛罗伦萨等地区已经高度发达，这些成就迅速传播开来，其中大部分是归功于在法国、低地国家、波兰和其他地区工作的意大利
+  mentions: 1
+  status: candidate
+  figures: []
+- name: 意大利半岛
+  name_en: ''
+  names_in_text:
+  - 意大利半岛
+  type_hint: place
+  hint_by:
+  - 地名后缀「岛」
+  segments:
+  - c06.s02.p07
+  lines:
+  - 54
+  sample_sentence: 在文艺复兴时期的佛罗伦萨，安德烈亚·韦罗基奥（Andrea del Verrocchio, 1435—1488年）开设的工坊是最为全能的工坊之一。
+  mentions: 1
+  status: candidate
+  figures: []
+- name: 意大利文化
+  name_en: ''
+  names_in_text:
+  - 意大利文化
+  type_hint: procedure
+  hint_by:
+  - 词尾「文化」
+  segments:
+  - c06.s05.p01
+  lines:
+  - 120
+  sample_sentence: 西、葡两国积极扩张海外贸易，发动征服战争，而1515年到1547年的法国统治者弗朗西斯一世（Francis I）更关心的则是如何吸引意大利优秀工匠来法国王室制造
+  mentions: 1
+  status: candidate
+  figures: []
+- name: 意大利金匠本韦努托·塞里尼
+  name_en: Benvenuto Cellini
+  names_in_text:
+  - 意大利金匠本韦努托·塞里尼
+  - Benvenuto Cellini
+  type_hint: person
+  hint_by:
+  - 中文名+括号英文名+生卒年1500—1571
+  segments:
+  - c06.s05.p02
+  lines:
+  - 122
+  sample_sentence: 弗朗西斯还赞助了意大利金匠本韦努托·塞里尼（Benvenuto Cellini, 1500—1571年）的一间大型工坊。
+  mentions: 1
+  status: candidate
+  figures: []
+- name: 意第绪语
+  name_en: Yiddish
+  names_in_text:
+  - 意第绪语
+  - Yiddish
+  type_hint: term
+  hint_by:
+  - 中文名+括号英文名
+  segments:
+  - c06.s13.p03
+  lines:
+  - 613
+  sample_sentence: 自1512年起，布拉格也出现了以希伯来语印刷的图书，其中部分字体使用了德系犹太人精致的哥特体。
+  mentions: 1
+  status: candidate
+  figures: []
+- name: 慕拉诺
+  name_en: Murano
+  names_in_text:
+  - 慕拉诺
+  - Murano
+  type_hint: term
+  hint_by:
+  - 中文名+括号英文名
+  segments:
+  - c06.s02.p17
+  lines:
+  - 78
+  sample_sentence: 除了家具设计以外，意大利在玻璃物品的设计和生产上也相当出众。
+  mentions: 1
+  status: candidate
+  figures: []
+- name: 手艺
+  name_en: ''
+  names_in_text:
+  - 手艺
+  type_hint: term
+  hint_by:
+  - 引号内术语
+  segments:
+  - c06.s02.p01
+  lines:
+  - 42
+  sample_sentence: 工坊是意大利艺术生产的基础。
+  mentions: 1
+  status: candidate
+  figures: []
+- name: 才艺人协会
+  name_en: ''
+  names_in_text:
+  - 才艺人协会
+  type_hint: term
+  hint_by:
+  - 引号内术语
+  segments:
+  - c06.s15.p07
+  lines:
+  - 643
+  sample_sentence: 苏莱曼是一位艺术赞助者，还是一名诗人和金匠。
+  mentions: 1
+  status: candidate
+  figures: []
+- name: 打点版画技术
+  name_en: ''
+  names_in_text:
+  - 打点版画技术
+  type_hint: procedure
+  hint_by:
+  - 词尾「技术」
+  segments:
+  - c06.s10.p14
+  lines:
+  - 527
+  sample_sentence: 撇号、变音符号以及简单的标点符号来促进法语更加精确地表示语言的细微差别；第二，他重新审视了罗马字体的发展历史，对比研究了字体与人体的比例；第三，他建议对彼时罗马
+  mentions: 1
+  status: candidate
+  figures: []
+- name: 托普卡皮宫殿
+  name_en: Topkapi Palace
+  names_in_text:
+  - 托普卡皮宫殿
+  - Topkapi Palace
+  type_hint: person
+  hint_by:
+  - 中文名+括号英文名
+  segments:
+  - c06.s15.p04
+  lines:
+  - 637
+  sample_sentence: 穆罕默德最初的目标是通过对商人和工匠减税来促进伊斯坦布尔的工业和贸易复苏。
+  mentions: 1
+  status: candidate
+  figures: []
+- name: 托普哈内
+  name_en: Tophane
+  names_in_text:
+  - 托普哈内
+  - Tophane
+  type_hint: term
+  hint_by:
+  - 中文名+括号英文名
+  segments:
+  - c06.s18.p03
+  lines:
+  - 683
+  sample_sentence: 1453年）铸造了这门大炮，他效忠于穆罕默德二世。
+  mentions: 1
+  status: candidate
+  figures: []
+- name: 托马斯·马洛里爵士
+  name_en: Sir Thomas Malory
+  names_in_text:
+  - 托马斯·马洛里爵士
+  - Sir Thomas Malory
+  type_hint: person
+  hint_by:
+  - 中文名+括号英文名
+  segments:
+  - c06.s11.p04
+  lines:
+  - 595
+  sample_sentence: 在布鲁日出版了一些图书后，卡克斯顿返回英国，在威斯敏斯特设立了另一家出版社。
+  mentions: 1
+  status: candidate
+  figures: []
+- name: 技术史
+  name_en: ''
+  names_in_text:
+  - 技术史
+  type_hint: term
+  hint_by:
+  - 引号内术语
+  segments:
+  - c06.s21.p02
+  lines:
+  - 766
+  sample_sentence: 关于意大利文艺复兴时期艺术的文献有很多。
+  mentions: 1
+  status: candidate
+  figures: []
+- name: 抄写员安东尼奥·辛尼巴蒂
+  name_en: Antonio Sinibaldi
+  names_in_text:
+  - 抄写员安东尼奥·辛尼巴蒂
+  - Antonio Sinibaldi
+  type_hint: person
+  hint_by:
+  - 中文名+括号英文名+生卒年1443—1528
+  segments:
+  - c06.s09.p03
+  lines:
+  - 341
+  sample_sentence: 苏比亚克之后，威尼斯成为意大利印刷业的中心。
+  mentions: 1
+  status: candidate
+  figures: []
+- name: 拉什
+  name_en: Rashi
+  names_in_text:
+  - 拉什
+  - Rashi
+  type_hint: term
+  hint_by:
+  - 中文名+括号英文名
+  segments:
+  - c06.s13.p01
+  lines:
+  - 609
+  sample_sentence: 犹太人在中世纪时期散布在欧洲大陆。
+  mentions: 1
+  status: candidate
+  figures: []
+- name: 教皇克勉七世
+  name_en: Clement VII
+  names_in_text:
+  - 教皇克勉七世
+  - Clement VII
+  type_hint: person
+  hint_by:
+  - 中文名+括号英文名
+  segments:
+  - c06.s05.p02
+  lines:
+  - 122
+  sample_sentence: 弗朗西斯还赞助了意大利金匠本韦努托·塞里尼（Benvenuto Cellini, 1500—1571年）的一间大型工坊。
+  mentions: 1
+  status: candidate
+  figures: []
+- name: 教育文化
+  name_en: ''
+  names_in_text:
+  - 教育文化
+  type_hint: procedure
+  hint_by:
+  - 词尾「文化」
+  segments:
+  - c06.s14.p06
+  lines:
+  - 627
+  sample_sentence: 作为大众媒体的第一个标志，报纸的传播与中产阶级的崛起和教育文化程度的提升相伴相生。
+  mentions: 1
+  status: candidate
+  figures: []
+- name: 文艺复兴
+  name_en: ''
+  names_in_text:
+  - 文艺复兴
+  type_hint: term
+  hint_by:
+  - 引号内术语
+  segments:
+  - c06.s01.p05
+  lines:
+  - 16
+  sample_sentence: 另一对欧洲文艺复兴认识的重要转变是“文艺复兴”这一术语可以用于欧洲西部和中部地区，而不仅限于意大利。
+  mentions: 1
+  status: candidate
+  figures: []
+- name: 斯·马努蒂乌斯
+  name_en: Aldus Manutius
+  names_in_text:
+  - 斯·马努蒂乌斯
+  - Aldus Manutius
+  type_hint: person
+  hint_by:
+  - 中文名+括号英文名+生卒年1450—1515
+  segments:
+  - c06.s09.p06
+  lines:
+  - 387
+  sample_sentence: 成功应用印刷手段推广经典文学读物的威尼斯印刷大亨阿尔都斯·马努蒂乌斯（Aldus Manutius, 1450—1515年）在将罗马字体作为出 版业规范推广到德
+  mentions: 1
+  status: candidate
+  figures: []
+- name: 斯坦伯格
+  name_en: S. H. Steinberg
+  names_in_text:
+  - 斯坦伯格
+  - S. H. Steinberg
+  type_hint: term
+  hint_by:
+  - 中文名+括号英文名
+  segments:
+  - c06.s21.p02
+  lines:
+  - 766
+  sample_sentence: 关于意大利文艺复兴时期艺术的文献有很多。
+  mentions: 1
+  status: candidate
+  figures: []
+- name: 新军械厂
+  name_en: New Arsenal
+  names_in_text:
+  - 新军械厂
+  - New Arsenal
+  type_hint: person
+  hint_by:
+  - 中文名+括号英文名
+  segments:
+  - c06.s02.p19
+  lines:
+  - 82
+  sample_sentence: 威尼斯还是造船业的重要中心城市。
+  mentions: 1
+  status: candidate
+  figures: []
+- name: 新技术
+  name_en: ''
+  names_in_text:
+  - 新技术
+  type_hint: procedure
+  hint_by:
+  - 词尾「技术」
+  segments:
+  - c06.s08.p14
+  lines:
+  - 199
+  sample_sentence: 就在古腾堡用活字创造自己的印刷体系时，另一项多重文字图画印刷方法，即雕刻铜版印刷术在德国莱茵兰和意大利北部两地独立出现。
+  mentions: 1
+  status: candidate
+  figures: []
+- name: 新闻周报
+  name_en: ''
+  names_in_text:
+  - 新闻周报
+  type_hint: term
+  hint_by:
+  - 引号内术语
+  segments:
+  - c06.s14.p05
+  lines:
+  - 625
+  sample_sentence: 17世纪见证了信息传播新形式的出现，例如报纸这一文字传播媒介。
+  mentions: 1
+  status: candidate
+  figures: []
+- name: 无双宫
+  name_en: ''
+  names_in_text:
+  - 无双宫
+  type_hint: term
+  hint_by:
+  - 引号内术语
+  segments:
+  - c06.s06.p08
+  lines:
+  - 159
+  sample_sentence: 企业家阶层的崛起意味着对国内商品更广泛的需求，例如家具。
+  mentions: 1
+  status: candidate
+  figures: []
+- name: 无双柜
+  name_en: ''
+  names_in_text:
+  - 无双柜
+  type_hint: term
+  hint_by:
+  - 引号内术语
+  segments:
+  - c06.s06.p08
+  lines:
+  - 159
+  sample_sentence: 企业家阶层的崛起意味着对国内商品更广泛的需求，例如家具。
+  mentions: 1
+  status: candidate
+  figures: []
+- name: 早先艾哈德·拉特多特
+  name_en: Erhard Ratdolt
+  names_in_text:
+  - 早先艾哈德·拉特多特
+  - Erhard Ratdolt
+  type_hint: person
+  hint_by:
+  - 中文名+括号英文名+生卒年1442—1528
+  segments:
+  - c06.s08.p45
+  lines:
+  - 333
+  sample_sentence: 在巴塞尔期间，霍尔拜因曾使用木刻雕版创造了一种全新的书籍装饰设计，可以用在标题页、章节开头和结尾、字母缩写和印刷商商标上。
+  mentions: 1
+  status: candidate
+  figures: []
+- name: 时期著名诗人但丁·阿利吉耶里
+  name_en: Dante Alghieri
+  names_in_text:
+  - 时期著名诗人但丁·阿利吉耶里
+  - Dante Alghieri
+  type_hint: person
+  hint_by:
+  - 中文名+括号英文名
+  segments:
+  - c06.s09.p06
+  lines:
+  - 387
+  sample_sentence: 成功应用印刷手段推广经典文学读物的威尼斯印刷大亨阿尔都斯·马努蒂乌斯（Aldus Manutius, 1450—1515年）在将罗马字体作为出 版业规范推广到德
+  mentions: 1
+  status: candidate
+  figures: []
+- name: 易卜拉欣·穆特菲卡
+  name_en: Ibrahim Muteferrika
+  names_in_text:
+  - 易卜拉欣·穆特菲卡
+  - Ibrahim Muteferrika
+  type_hint: person
+  hint_by:
+  - 中文名+括号英文名+生卒年1674—1745
+  segments:
+  - c06.s19.p07
+  lines:
+  - 724
+  sample_sentence: 在伊斯兰政府的资助下，第一份印刷品于1729年由易卜拉欣·穆特菲卡（Ibrahim Muteferrika, 1674—1745年）设立于伊斯坦布尔的出版社出版
+  mentions: 1
+  status: candidate
+  figures:
+  - 图6.18
+- name: 普力菲罗
+  name_en: Poliphilus
+  names_in_text:
+  - 普力菲罗
+  - Poliphilus
+  type_hint: term
+  hint_by:
+  - 中文名+括号英文名
+  segments:
+  - c06.s09.p09
+  lines:
+  - 396
+  sample_sentence: 除了斜体字，格里夫为阿尔都斯设计了另两 款罗马字体，其中一种用于阿尔丁出版社的重要图书，如文艺复兴时期作家弗兰西斯科·克罗纳（Francesco Colonna
+  mentions: 1
+  status: candidate
+  figures: []
+- name: 曼一世统治时期
+  name_en: ''
+  names_in_text:
+  - 曼一世统治时期
+  type_hint: term
+  hint_by:
+  - 词尾「时期」
+  segments:
+  - c06.s18.p01
+  lines:
+  - 671
+  sample_sentence: 和日本人一样，奥斯曼人在武器制造上也很出众。
+  mentions: 1
+  status: candidate
+  figures: []
+- name: 本尼迪克特
+  name_en: Benedictine
+  names_in_text:
+  - 本尼迪克特
+  - Benedictine
+  type_hint: term
+  hint_by:
+  - 中文名+括号英文名
+  segments:
+  - c06.s09.p01
+  lines:
+  - 337
+  sample_sentence: 继德国之后，意大利成为第二个设立印刷出版社的国家。
+  mentions: 1
+  status: candidate
+  figures: []
+- name: 李奥纳多·达·芬奇
+  name_en: ''
+  names_in_text:
+  - 李奥纳多·达·芬奇
+  type_hint: work
+  hint_by:
+  - 图版图6.02
+  segments: []
+  lines:
+  - 89
+  sample_sentence: 李奥纳多·达·芬奇，飞机螺旋桨手绘草图，1489 年。
+  mentions: 1
+  status: candidate
+  figures:
+  - 图6.02
+- name: 杰弗里·托里
+  name_en: Geoffroy Tory
+  names_in_text:
+  - 杰弗里·托里
+  - Geoffroy Tory
+  type_hint: person
+  hint_by:
+  - 中文名+括号英文名+生卒年1480—1533
+  segments:
+  - c06.s10.p02
+  lines:
+  - 459
+  sample_sentence: 比亨利·艾斯提艾尼对法国印刷业影响更大的是杰弗里·托里（Geoffroy Tory, 1480—1533年），一位曾留学意大利，并为艾斯提艾尼做过校读的学者、印
+  mentions: 1
+  status: candidate
+  figures:
+  - 图6.10
+- name: 松奇诺
+  name_en: Soncinos
+  names_in_text:
+  - 松奇诺
+  - Soncinos
+  type_hint: term
+  hint_by:
+  - 中文名+括号英文名
+  segments:
+  - c06.s13.p02
+  lines:
+  - 611
+  sample_sentence: 紧跟着嘉顿的业务起步，意大利其他城市开始印刷希伯来语书籍，成为继西班牙驱逐令之后希伯来文的主要印刷点。
+  mentions: 1
+  status: candidate
+  figures: []
+- name: 果阿
+  name_en: Goa
+  names_in_text:
+  - 果阿
+  - Goa
+  type_hint: term
+  hint_by:
+  - 中文名+括号英文名
+  segments:
+  - c06.s03.p02
+  lines:
+  - 96
+  sample_sentence: 到了15世纪后期，葡萄牙导航员开辟了一条通往印度的海上航线，不久之后他们便强势控制了在印度洋上的所有航路。
+  mentions: 1
+  status: candidate
+  figures: []
+- name: 查尔斯·勒·布朗
+  name_en: Charles Le Brun
+  names_in_text:
+  - 查尔斯·勒·布朗
+  - Charles Le Brun
+  type_hint: person
+  hint_by:
+  - 中文名+括号英文名+生卒年1619—1690
+  segments:
+  - c06.s05.p07
+  lines:
+  - 132
+  sample_sentence: 在科博特费尽心力孕育法国的工业体系之时，路易十四在满足自身奢侈品品位方面却挥霍无度。
+  mentions: 1
+  status: candidate
+  figures: []
+- name: 格达雅谷特·阿尔·穆斯塔西米
+  name_en: Yaqut-al-Mustasimi
+  names_in_text:
+  - 格达雅谷特·阿尔·穆斯塔西米
+  - Yaqut-al-Mustasimi
+  type_hint: person
+  hint_by:
+  - 中文名+括号英文名
+  segments:
+  - c06.s19.p01
+  lines:
+  - 701
+  sample_sentence: 在奥斯曼帝国，书法是一种地位的象征。
+  mentions: 1
+  status: candidate
+  figures: []
+- name: 梅尔吉奥·鲁特
+  name_en: Melchior Lotter
+  names_in_text:
+  - 梅尔吉奥·鲁特
+  - Melchior Lotter
+  type_hint: person
+  hint_by:
+  - 中文名+括号英文名
+  segments:
+  - c06.s08.p41
+  lines:
+  - 314
+  sample_sentence: 后由梅尔吉奥·鲁特（Melchior Lotter）出版。
+  mentions: 1
+  status: candidate
+  figures: []
+- name: 梅尔文·克兰兹伯格
+  name_en: Melvin Kranzberg
+  names_in_text:
+  - 梅尔文·克兰兹伯格
+  - Melvin Kranzberg
+  type_hint: person
+  hint_by:
+  - 中文名+括号英文名
+  segments:
+  - c06.s21.p02
+  lines:
+  - 766
+  sample_sentence: 关于意大利文艺复兴时期艺术的文献有很多。
+  mentions: 1
+  status: candidate
+  figures: []
+- name: 梅蒂奇家族
+  name_en: Medicis
+  names_in_text:
+  - 梅蒂奇家族
+  - Medicis
+  type_hint: term
+  hint_by:
+  - 中文名+括号英文名
+  segments:
+  - c06.s01.p15
+  lines:
+  - 36
+  sample_sentence: 文艺复兴之后，银行业、簿记学、信用体系和其他贸易手段在欧洲得以更广泛地传播发展。
+  mentions: 1
+  status: candidate
+  figures: []
+- name: 模型体系
+  name_en: ''
+  names_in_text:
+  - 模型体系
+  type_hint: term
+  hint_by:
+  - 词尾「体系」
+  segments:
+  - c06.s08.p43
+  lines:
+  - 318
+  sample_sentence: 除了书籍插图师的工作，丢勒还尝试过为 富贵家族设计盾形纹章的商业工作。
+  mentions: 1
+  status: candidate
+  figures: []
+- name: 欧洲国家文化
+  name_en: ''
+  names_in_text:
+  - 欧洲国家文化
+  type_hint: procedure
+  hint_by:
+  - 词尾「文化」
+  segments:
+  - c06.s01.p01
+  lines:
+  - 8
+  sample_sentence: 欧洲的文艺复兴带来了与前中世纪时期的急剧决裂，这一说法近年来受到了许多学者的质疑。
+  mentions: 1
+  status: candidate
+  figures: []
+- name: 欧洲工业
+  name_en: ''
+  names_in_text:
+  - 欧洲工业
+  type_hint: procedure
+  hint_by:
+  - 词尾「工业」
+  segments:
+  - c06.s02.p20
+  lines:
+  - 84
+  sample_sentence: 16世纪早期，这家军械厂达到了顶峰，雇用了16,000名工人在生产线上工作。
+  mentions: 1
+  status: candidate
+  figures: []
+- name: 欧洲西北沿海地区
+  name_en: ''
+  names_in_text:
+  - 欧洲西北沿海地区
+  type_hint: place
+  hint_by:
+  - 地名后缀「地区」
+  segments:
+  - c06.s01.p05
+  lines:
+  - 16
+  sample_sentence: 另一对欧洲文艺复兴认识的重要转变是“文艺复兴”这一术语可以用于欧洲西部和中部地区，而不仅限于意大利。
+  mentions: 1
+  status: candidate
+  figures: []
+- name: 沃伦·查普尔
+  name_en: Warren Chappell
+  names_in_text:
+  - 沃伦·查普尔
+  - Warren Chappell
+  type_hint: person
+  hint_by:
+  - 中文名+括号英文名
+  segments:
+  - c06.s21.p02
+  lines:
+  - 766
+  sample_sentence: 关于意大利文艺复兴时期艺术的文献有很多。
+  mentions: 1
+  status: candidate
+  figures: []
+- name: 沃姆斯
+  name_en: Worms
+  names_in_text:
+  - 沃姆斯
+  - Worms
+  type_hint: term
+  hint_by:
+  - 中文名+括号英文名
+  segments:
+  - c06.s08.p21
+  lines:
+  - 213
+  sample_sentence: 老卢卡斯·克拉纳赫（Lucas Cranach the Elder, 1472—1553年）曾在维滕堡任职萨克森州（Saxony）公爵的宫廷画师，他为路德和其家
+  mentions: 1
+  status: candidate
+  figures: []
+- name: 沃森
+  name_en: William J Watson
+  names_in_text:
+  - 沃森
+  - William J Watson
+  type_hint: person
+  hint_by:
+  - 中文名+括号英文名
+  segments:
+  - c06.s19.p09
+  lines:
+  - 728
+  sample_sentence: 穆特菲卡的出版社是奥斯曼政界巨大变革的一部分，显而易见的是，原先被认为是蛮夷之地的欧洲，现在科技领域的水平已经远远高于奥斯曼帝国。
+  mentions: 1
+  status: candidate
+  figures: []
+- name: 法国人尼古拉斯·简森
+  name_en: Nicolas Jenson
+  names_in_text:
+  - 法国人尼古拉斯·简森
+  - Nicolas Jenson
+  type_hint: person
+  hint_by:
+  - 中文名+括号英文名+生卒年1420—1480
+  segments:
+  - c06.s09.p04
+  lines:
+  - 343
+  sample_sentence: 在威尼斯，法国人尼古拉斯·简森（Nicolas Jenson, 1420—1480年）用自己的凸模制作出了一种影响深远的罗马字模。
+  mentions: 1
+  status: candidate
+  figures: []
+- name: 法国体系
+  name_en: ''
+  names_in_text:
+  - 法国体系
+  type_hint: term
+  hint_by:
+  - 词尾「体系」
+  segments:
+  - c06.s05.p06
+  lines:
+  - 130
+  sample_sentence: 科博特鼓励外籍工匠赴法工作，希望他们帮助法国建立一个国家制造体系，而非像塞里尼一样制作奢侈享受的产品。
+  mentions: 1
+  status: candidate
+  figures: []
+- name: 法国图尔市
+  name_en: Tours
+  names_in_text:
+  - 法国图尔市
+  - Tours
+  type_hint: term
+  hint_by:
+  - 中文名+括号英文名
+  segments:
+  - c06.s09.p04
+  lines:
+  - 343
+  sample_sentence: 在威尼斯，法国人尼古拉斯·简森（Nicolas Jenson, 1420—1480年）用自己的凸模制作出了一种影响深远的罗马字模。
+  mentions: 1
+  status: candidate
+  figures: []
+- name: 法国工业
+  name_en: ''
+  names_in_text:
+  - 法国工业
+  type_hint: procedure
+  hint_by:
+  - 词尾「工业」
+  segments:
+  - c06.s05.p04
+  lines:
+  - 126
+  sample_sentence: 到了17世纪，特别是在路易十四（Louis XIV）自1661年开始的漫长统治期间，法国对于感性的发掘日趋深入。
+  mentions: 1
+  status: candidate
+  figures: []
+- name: 法国统治者弗朗西斯一世
+  name_en: Francis I
+  names_in_text:
+  - 法国统治者弗朗西斯一世
+  - Francis I
+  type_hint: person
+  hint_by:
+  - 中文名+括号英文名
+  segments:
+  - c06.s05.p01
+  lines:
+  - 120
+  sample_sentence: 西、葡两国积极扩张海外贸易，发动征服战争，而1515年到1547年的法国统治者弗朗西斯一世（Francis I）更关心的则是如何吸引意大利优秀工匠来法国王室制造
+  mentions: 1
+  status: candidate
+  figures: []
+- name: 波斯文化
+  name_en: ''
+  names_in_text:
+  - 波斯文化
+  type_hint: procedure
+  hint_by:
+  - 词尾「文化」
+  segments:
+  - c06.s15.p08
+  lines:
+  - 645
+  sample_sentence: 艺人和工匠来自于帝国的各个地区，不仅是伊斯兰地区，还有新征服的欧洲地区。
+  mentions: 1
+  status: candidate
+  figures: []
+- name: 泰姬陵
+  name_en: Taj Mahal
+  names_in_text:
+  - 泰姬陵
+  - Taj Mahal
+  type_hint: person
+  hint_by:
+  - 中文名+括号英文名
+  segments:
+  - c06.s15.p04
+  lines:
+  - 637
+  sample_sentence: 穆罕默德最初的目标是通过对商人和工匠减税来促进伊斯坦布尔的工业和贸易复苏。
+  mentions: 1
+  status: candidate
+  figures: []
+- name: 洛伦佐·德·梅蒂奇
+  name_en: Lorenzo di Medici
+  names_in_text:
+  - 洛伦佐·德·梅蒂奇
+  - Lorenzo di Medici
+  type_hint: person
+  hint_by:
+  - 中文名+括号英文名
+  segments:
+  - c06.s02.p07
+  lines:
+  - 54
+  sample_sentence: 在文艺复兴时期的佛罗伦萨，安德烈亚·韦罗基奥（Andrea del Verrocchio, 1435—1488年）开设的工坊是最为全能的工坊之一。
+  mentions: 1
+  status: candidate
+  figures: []
+- name: 洛可可
+  name_en: Baroque and Rococo
+  names_in_text:
+  - 洛可可
+  - Baroque and Rococo
+  type_hint: term
+  hint_by:
+  - 中文名+括号英文名
+  segments:
+  - c06.s16.p02
+  lines:
+  - 661
+  sample_sentence: 最终，欧洲的巴洛克和洛可可（Baroque and Rococo）风格取代了16和17世纪中经典的奥斯曼风格，此时对于西方产品的仿制之风也变得更为普遍。
+  mentions: 1
+  status: candidate
+  figures: []
+- name: 济德二世统治时期
+  name_en: ''
+  names_in_text:
+  - 济德二世统治时期
+  type_hint: term
+  hint_by:
+  - 词尾「时期」
+  segments:
+  - c06.s18.p02
+  lines:
+  - 681
+  sample_sentence: 火器上的重要进步出现于巴耶济德二世统治时期，野战炮兵的装备设计和其他火器包括毛瑟枪和一种叫作“图菲克”（tufek）的枪械都得以改进。
+  mentions: 1
+  status: candidate
+  figures: []
+- name: 清真寺周围地区
+  name_en: ''
+  names_in_text:
+  - 清真寺周围地区
+  type_hint: place
+  hint_by:
+  - 地名后缀「地区」
+  segments:
+  - c06.s17.p02
+  lines:
+  - 667
+  sample_sentence: 火盆是普通百姓和贵族都要使用的一件金属制品，它是由铜、黄铜或其他金属材质制成的小型火炉。
+  mentions: 1
+  status: candidate
+  figures: []
+- name: 爱德华·卢西·史密斯
+  name_en: Edward Lucie-Smith
+  names_in_text:
+  - 爱德华·卢西·史密斯
+  - Edward Lucie-Smith
+  type_hint: person
+  hint_by:
+  - 中文名+括号英文名
+  segments:
+  - c06.s21.p02
+  lines:
+  - 766
+  sample_sentence: 关于意大利文艺复兴时期艺术的文献有很多。
+  mentions: 1
+  status: candidate
+  figures: []
+- name: 牛津主教约翰·菲尔
+  name_en: John Fell
+  names_in_text:
+  - 牛津主教约翰·菲尔
+  - John Fell
+  type_hint: person
+  hint_by:
+  - 中文名+括号英文名+生卒年1625—1686
+  segments:
+  - c06.s14.p04
+  lines:
+  - 623
+  sample_sentence: 在英国，牛津基督教堂主持牧师、牛津大学副校长、牛津主教约翰·菲尔（John Fell, 1625—1686年）从荷兰购买了荷兰和法国的铸模，并用于牛津大学出版社
+  mentions: 1
+  status: candidate
+  figures: []
+- name: 特兰西瓦尼亚
+  name_en: Transylvania
+  names_in_text:
+  - 特兰西瓦尼亚
+  - Transylvania
+  type_hint: term
+  hint_by:
+  - 中文名+括号英文名
+  segments:
+  - c06.s19.p07
+  lines:
+  - 724
+  sample_sentence: 在伊斯兰政府的资助下，第一份印刷品于1729年由易卜拉欣·穆特菲卡（Ibrahim Muteferrika, 1674—1745年）设立于伊斯坦布尔的出版社出版
+  mentions: 1
+  status: candidate
+  figures: []
+- name: 特兰西瓦尼亚人尼古拉斯·凯斯
+  name_en: Nicolas Kis
+  names_in_text:
+  - 特兰西瓦尼亚人尼古拉斯·凯斯
+  - Nicolas Kis
+  type_hint: person
+  hint_by:
+  - 中文名+括号英文名+生卒年1650—1702
+  segments:
+  - c06.s12.p03
+  lines:
+  - 603
+  sample_sentence: 艾尔塞维尔家族（House of Elzevir）是普拉丁在荷兰的竞争对手，其公司由路易斯·艾尔塞维尔（Louis Elzevir, 1540—1617年）成立
+  mentions: 1
+  status: candidate
+  figures: []
+- name: 玛利亚·特丽莎
+  name_en: Maria Theresa
+  names_in_text:
+  - 玛利亚·特丽莎
+  - Maria Theresa
+  type_hint: person
+  hint_by:
+  - 中文名+括号英文名
+  segments:
+  - c06.s05.p07
+  lines:
+  - 132
+  sample_sentence: 在科博特费尽心力孕育法国的工业体系之时，路易十四在满足自身奢侈品品位方面却挥霍无度。
+  mentions: 1
+  status: candidate
+  figures: []
+- name: 珀塞尔
+  name_en: Carroll W. Pursell Jr.
+  names_in_text:
+  - 珀塞尔
+  - Carroll W. Pursell Jr.
+  type_hint: person
+  hint_by:
+  - 中文名+括号英文名
+  segments:
+  - c06.s21.p02
+  lines:
+  - 766
+  sample_sentence: 关于意大利文艺复兴时期艺术的文献有很多。
+  mentions: 1
+  status: candidate
+  figures: []
+- name: 瓦朗布罗萨
+  name_en: Vallombrosan
+  names_in_text:
+  - 瓦朗布罗萨
+  - Vallombrosan
+  type_hint: term
+  hint_by:
+  - 中文名+括号英文名
+  segments:
+  - c06.s02.p07
+  lines:
+  - 54
+  sample_sentence: 在文艺复兴时期的佛罗伦萨，安德烈亚·韦罗基奥（Andrea del Verrocchio, 1435—1488年）开设的工坊是最为全能的工坊之一。
+  mentions: 1
+  status: candidate
+  figures: []
+- name: 生产体系
+  name_en: ''
+  names_in_text:
+  - 生产体系
+  type_hint: term
+  hint_by:
+  - 词尾「体系」
+  segments:
+  - c06.s05.p04
+  lines:
+  - 126
+  sample_sentence: 到了17世纪，特别是在路易十四（Louis XIV）自1661年开始的漫长统治期间，法国对于感性的发掘日趋深入。
+  mentions: 1
+  status: candidate
+  figures: []
+- name: 生产时期
+  name_en: ''
+  names_in_text:
+  - 生产时期
+  type_hint: term
+  hint_by:
+  - 词尾「时期」
+  segments:
+  - c06.s02.p20
+  lines:
+  - 84
+  sample_sentence: 16世纪早期，这家军械厂达到了顶峰，雇用了16,000名工人在生产线上工作。
+  mentions: 1
+  status: candidate
+  figures: []
+- name: 皇家海军工程学校
+  name_en: Naval Engineers School
+  names_in_text:
+  - 皇家海军工程学校
+  - Naval Engineers School
+  type_hint: person
+  hint_by:
+  - 中文名+括号英文名
+  segments:
+  - c06.s18.p06
+  lines:
+  - 697
+  sample_sentence: 当时的船舶主要分为两种类型，包括划桨船和大型的划桨帆船，介于两者之间又延伸出了多种类型。
+  mentions: 1
+  status: candidate
+  figures: []
+- name: 皇家罗马字体
+  name_en: ''
+  names_in_text:
+  - 皇家罗马字体
+  type_hint: term
+  hint_by:
+  - 引号内术语
+  segments:
+  - c06.s10.p22
+  lines:
+  - 571
+  sample_sentence: 即便路易十四在艺术领域的主要工程在于规划自己的宫殿、家具和周围的场地，但他对绘画也有浓厚的兴趣。
+  mentions: 1
+  status: candidate
+  figures: []
+- name: 皇帝
+  name_en: Emperor Augustus
+  names_in_text:
+  - 皇帝
+  - Emperor Augustus
+  type_hint: person
+  hint_by:
+  - 中文名+括号英文名
+  segments:
+  - c06.s09.p09
+  lines:
+  - 396
+  sample_sentence: 除了斜体字，格里夫为阿尔都斯设计了另两 款罗马字体，其中一种用于阿尔丁出版社的重要图书，如文艺复兴时期作家弗兰西斯科·克罗纳（Francesco Colonna
+  mentions: 1
+  status: candidate
+  figures: []
+- name: 皮斯托亚
+  name_en: Pistoia
+  names_in_text:
+  - 皮斯托亚
+  - Pistoia
+  type_hint: term
+  hint_by:
+  - 中文名+括号英文名
+  segments:
+  - c06.s02.p07
+  lines:
+  - 54
+  sample_sentence: 在文艺复兴时期的佛罗伦萨，安德烈亚·韦罗基奥（Andrea del Verrocchio, 1435—1488年）开设的工坊是最为全能的工坊之一。
+  mentions: 1
+  status: candidate
+  figures: []
+- name: 直到工业革命时期
+  name_en: ''
+  names_in_text:
+  - 直到工业革命时期
+  type_hint: term
+  hint_by:
+  - 词尾「时期」
+  segments:
+  - c06.s04.p02
+  lines:
+  - 116
+  sample_sentence: 尽管荷兰人在设计、生产和货船运用上处于领先，他们却没有足够的资源来维持自己在国际贸易中的霸权地位。
+  mentions: 1
+  status: candidate
+  figures: []
+- name: 相当长一段时期
+  name_en: ''
+  names_in_text:
+  - 相当长一段时期
+  type_hint: term
+  hint_by:
+  - 词尾「时期」
+  segments:
+  - c06.s19.p09
+  lines:
+  - 728
+  sample_sentence: 穆特菲卡的出版社是奥斯曼政界巨大变革的一部分，显而易见的是，原先被认为是蛮夷之地的欧洲，现在科技领域的水平已经远远高于奥斯曼帝国。
+  mentions: 1
+  status: candidate
+  figures: []
+- name: 短时期
+  name_en: ''
+  names_in_text:
+  - 短时期
+  type_hint: term
+  hint_by:
+  - 词尾「时期」
+  segments:
+  - c06.s15.p05
+  lines:
+  - 639
+  sample_sentence: 穆罕默德二世（1453—1481年）统治之后的一个世纪中，奥斯曼帝国达到了权力和财富的巅峰。
+  mentions: 1
+  status: candidate
+  figures: []
+- name: 科技落后地区
+  name_en: ''
+  names_in_text:
+  - 科技落后地区
+  type_hint: place
+  hint_by:
+  - 地名后缀「地区」
+  segments:
+  - c06.s01.p04
+  lines:
+  - 14
+  sample_sentence: 尽管新出现的军事科技深刻地影响了欧洲国家之间的权力关系，但是其中蕴含着巨大的贸易机遇，特别是传说中藏匿着黄金、香料和其他宝藏的陌生大陆捕获了很多创造性的头脑。
+  mentions: 1
+  status: candidate
+  figures: []
+- name: 穆罕默德二世
+  name_en: Mehmed II
+  names_in_text:
+  - 穆罕默德二世
+  - Mehmed II
+  type_hint: person
+  hint_by:
+  - 中文名+括号英文名
+  segments:
+  - c06.s15.p02
+  lines:
+  - 633
+  sample_sentence: 在扩张初期，奥斯曼和其臣子采用了伊斯兰帝国的经济和社会机构设置，并融合了拜占庭帝国和中亚土耳其帝国中的相应机构。
+  mentions: 1
+  status: candidate
+  figures: []
+- name: 第一本讨论伽利略
+  name_en: Galileo
+  names_in_text:
+  - 第一本讨论伽利略
+  - Galileo
+  type_hint: term
+  hint_by:
+  - 中文名+括号英文名
+  segments:
+  - c06.s19.p09
+  lines:
+  - 728
+  sample_sentence: 穆特菲卡的出版社是奥斯曼政界巨大变革的一部分，显而易见的是，原先被认为是蛮夷之地的欧洲，现在科技领域的水平已经远远高于奥斯曼帝国。
+  mentions: 1
+  status: candidate
+  figures: []
+- name: 第谷·布拉赫
+  name_en: Tycho Brahe
+  names_in_text:
+  - 第谷·布拉赫
+  - Tycho Brahe
+  type_hint: person
+  hint_by:
+  - 中文名+括号英文名
+  segments:
+  - c06.s19.p09
+  lines:
+  - 728
+  sample_sentence: 穆特菲卡的出版社是奥斯曼政界巨大变革的一部分，显而易见的是，原先被认为是蛮夷之地的欧洲，现在科技领域的水平已经远远高于奥斯曼帝国。
+  mentions: 1
+  status: candidate
+  figures: []
+- name: 简·塔希萧尔特
+  name_en: Jan Tschichold
+  names_in_text:
+  - 简·塔希萧尔特
+  - Jan Tschichold
+  type_hint: person
+  hint_by:
+  - 中文名+括号英文名
+  segments:
+  - c06.s09.p02
+  lines:
+  - 339
+  sample_sentence: 德国印刷匠和排版师继承了德国抄写员的书法传统，而非依托罗马或卡洛林风格的设计。
+  mentions: 1
+  status: candidate
+  figures: []
+- name: 简·巴普蒂斯特·科博特
+  name_en: Jean-Baptiste Colbert
+  names_in_text:
+  - 简·巴普蒂斯特·科博特
+  - Jean-Baptiste Colbert
+  type_hint: person
+  hint_by:
+  - 中文名+括号英文名+生卒年1619—1683
+  segments:
+  - c06.s05.p04
+  lines:
+  - 126
+  sample_sentence: 到了17世纪，特别是在路易十四（Louis XIV）自1661年开始的漫长统治期间，法国对于感性的发掘日趋深入。
+  mentions: 1
+  status: candidate
+  figures: []
+- name: 米兰公爵卢多维克·斯福尔扎
+  name_en: Ludovico Sforza
+  names_in_text:
+  - 米兰公爵卢多维克·斯福尔扎
+  - Ludovico Sforza
+  type_hint: person
+  hint_by:
+  - 中文名+括号英文名
+  segments:
+  - c06.s02.p11
+  lines:
+  - 66
+  sample_sentence: 李奥纳多·达·芬奇（1452—1519年）是韦罗基奥众多年轻学徒中的一个，他在15岁左右进入了工坊。
+  mentions: 1
+  status: candidate
+  figures: []
+- name: 索福克勒斯
+  name_en: Sophocles
+  names_in_text:
+  - 索福克勒斯
+  - Sophocles
+  type_hint: term
+  hint_by:
+  - 中文名+括号英文名
+  segments:
+  - c06.s09.p06
+  lines:
+  - 387
+  sample_sentence: 成功应用印刷手段推广经典文学读物的威尼斯印刷大亨阿尔都斯·马努蒂乌斯（Aldus Manutius, 1450—1515年）在将罗马字体作为出 版业规范推广到德
+  mentions: 1
+  status: candidate
+  figures: []
+- name: 红字印刷
+  name_en: ''
+  names_in_text:
+  - 红字印刷
+  type_hint: term
+  hint_by:
+  - 引号内术语
+  segments:
+  - c06.s08.p12
+  lines:
+  - 195
+  sample_sentence: 舍弗也设计了大号字体《圣经》中相当多的内容（彩图14）。
+  mentions: 1
+  status: candidate
+  figures: []
+- name: 红衣主教伊波利托·艾斯特
+  name_en: Ippolito d'Este
+  names_in_text:
+  - 红衣主教伊波利托·艾斯特
+  - Ippolito d'Este
+  type_hint: person
+  hint_by:
+  - 中文名+括号英文名
+  segments:
+  - c06.s05.p02
+  lines:
+  - 122
+  sample_sentence: 弗朗西斯还赞助了意大利金匠本韦努托·塞里尼（Benvenuto Cellini, 1500—1571年）的一间大型工坊。
+  mentions: 1
+  status: candidate
+  figures: []
+- name: 红衣主教尼可拉斯·卡萨努斯
+  name_en: Cardinal Nicolas Cusanus
+  names_in_text:
+  - 红衣主教尼可拉斯·卡萨努斯
+  - Cardinal Nicolas Cusanus
+  type_hint: person
+  hint_by:
+  - 中文名+括号英文名
+  segments:
+  - c06.s08.p08
+  lines:
+  - 187
+  sample_sentence: 古腾堡有可能在1452年为红衣主教尼可拉斯·卡萨努斯（Cardinal Nicolas Cusanus）印刷其发布的赎罪券。
+  mentions: 1
+  status: candidate
+  figures: []
+- name: 红衣主教托尔克马达
+  name_en: Torquemada
+  names_in_text:
+  - 红衣主教托尔克马达
+  - Torquemada
+  type_hint: term
+  hint_by:
+  - 中文名+括号英文名
+  segments:
+  - c06.s09.p01
+  lines:
+  - 337
+  sample_sentence: 继德国之后，意大利成为第二个设立印刷出版社的国家。
+  mentions: 1
+  status: candidate
+  figures: []
+- name: 约翰·古腾堡
+  name_en: Johann Gutenberg
+  names_in_text:
+  - 约翰·古腾堡
+  - Johann Gutenberg
+  type_hint: person
+  hint_by:
+  - 中文名+括号英文名+生卒年1398—1468
+  segments:
+  - c06.s08.p01
+  lines:
+  - 173
+  sample_sentence: 虽然活字印刷术起源于大约1045年的中国，而德国美因茨（Mainz）的约翰·古腾堡（Johann Gutenberg, 1398—1468年）在15世纪中期设计
+  mentions: 1
+  status: candidate
+  figures: []
+- name: 约翰·弗罗本
+  name_en: Johann Froben
+  names_in_text:
+  - 约翰·弗罗本
+  - Johann Froben
+  type_hint: person
+  hint_by:
+  - 中文名+括号英文名+生卒年1460—1527
+  segments:
+  - c06.s08.p44
+  lines:
+  - 331
+  sample_sentence: 汉斯·霍尔拜因是丢勒和克拉纳赫的后辈。
+  mentions: 1
+  status: candidate
+  figures: []
+- name: 纪念托斯卡纳
+  name_en: Tuscan
+  names_in_text:
+  - 纪念托斯卡纳
+  - Tuscan
+  type_hint: term
+  hint_by:
+  - 中文名+括号英文名
+  segments:
+  - c06.s02.p09
+  lines:
+  - 58
+  sample_sentence: 通过设计鸣钟等物件，韦罗基奥对于铜铸工艺有了相当纯熟的把握。
+  mentions: 1
+  status: candidate
+  figures: []
+- name: 绘画技术
+  name_en: ''
+  names_in_text:
+  - 绘画技术
+  type_hint: procedure
+  hint_by:
+  - 词尾「技术」
+  segments:
+  - c06.s08.p42
+  lines:
+  - 316
+  sample_sentence: 阿尔布雷特·丢勒（Albrecht Dürer, 1471—1528年）和汉斯·霍尔拜因（Hans Holbein the Younger，约1497—1543
+  mentions: 1
+  status: candidate
+  figures: []
+- name: 维吉尔
+  name_en: Virgil
+  names_in_text:
+  - 维吉尔
+  - Virgil
+  type_hint: term
+  hint_by:
+  - 中文名+括号英文名
+  segments:
+  - c06.s09.p06
+  lines:
+  - 387
+  sample_sentence: 成功应用印刷手段推广经典文学读物的威尼斯印刷大亨阿尔都斯·马努蒂乌斯（Aldus Manutius, 1450—1515年）在将罗马字体作为出 版业规范推广到德
+  mentions: 1
+  status: candidate
+  figures: []
+- name: 维滕堡城堡教堂
+  name_en: Castle Church in Wittenberg
+  names_in_text:
+  - 维滕堡城堡教堂
+  - Castle Church in Wittenberg
+  type_hint: person
+  hint_by:
+  - 中文名+括号英文名
+  segments:
+  - c06.s08.p20
+  lines:
+  - 211
+  sample_sentence: 一些学者认为，印刷业在德国的传播很大程度上助推了宗教改革，即16世纪发源于欧洲北 部，挑战天主教堂权威的一次运动。
+  mentions: 1
+  status: candidate
+  figures: []
+- name: 维米尔
+  name_en: Vermeer
+  names_in_text:
+  - 维米尔
+  - Vermeer
+  type_hint: term
+  hint_by:
+  - 中文名+括号英文名
+  segments:
+  - c06.s04.p01
+  lines:
+  - 114
+  sample_sentence: 1602年，荷兰东印度公司（East India Company）成立，由荷兰政府授权其垄断了亚洲地区的殖民经营活动。
+  mentions: 1
+  status: candidate
+  figures: []
+- name: 罗伯特·威廉姆斯
+  name_en: Robert Williams
+  names_in_text:
+  - 罗伯特·威廉姆斯
+  - Robert Williams
+  type_hint: person
+  hint_by:
+  - 中文名+括号英文名
+  segments:
+  - c06.s21.p02
+  lines:
+  - 766
+  sample_sentence: 关于意大利文艺复兴时期艺术的文献有很多。
+  mentions: 1
+  status: candidate
+  figures: []
+- name: 罗伯特·格兰荣
+  name_en: Robert Grandjon
+  names_in_text:
+  - 罗伯特·格兰荣
+  - Robert Grandjon
+  type_hint: person
+  hint_by:
+  - 中文名+括号英文名+生卒年1513—1590
+  segments:
+  - c06.s12.p02
+  lines:
+  - 601
+  sample_sentence: 普拉丁购买了很多法国字模，并雇用了本国的排版师和字模雕刻师雅各布·塞邦（Jacob Sabon, 1520—1580年）、纪尧姆·乐贝（Guillaume Le
+  mentions: 1
+  status: candidate
+  figures: []
+- name: 罗莫兰天
+  name_en: Romorantin
+  names_in_text:
+  - 罗莫兰天
+  - Romorantin
+  type_hint: term
+  hint_by:
+  - 中文名+括号英文名
+  segments:
+  - c06.s05.p01
+  lines:
+  - 120
+  sample_sentence: 西、葡两国积极扩张海外贸易，发动征服战争，而1515年到1547年的法国统治者弗朗西斯一世（Francis I）更关心的则是如何吸引意大利优秀工匠来法国王室制造
+  mentions: 1
+  status: candidate
+  figures: []
+- name: 罗马地区
+  name_en: ''
+  names_in_text:
+  - 罗马地区
+  type_hint: place
+  hint_by:
+  - 地名后缀「地区」
+  segments:
+  - c06.s13.p01
+  lines:
+  - 609
+  sample_sentence: 犹太人在中世纪时期散布在欧洲大陆。
+  mentions: 1
+  status: candidate
+  figures: []
+- name: 罗马韦帕芗
+  name_en: Vespasian
+  names_in_text:
+  - 罗马韦帕芗
+  - Vespasian
+  type_hint: term
+  hint_by:
+  - 中文名+括号英文名
+  segments:
+  - c06.s09.p09
+  lines:
+  - 396
+  sample_sentence: 除了斜体字，格里夫为阿尔都斯设计了另两 款罗马字体，其中一种用于阿尔丁出版社的重要图书，如文艺复兴时期作家弗兰西斯科·克罗纳（Francesco Colonna
+  mentions: 1
+  status: candidate
+  figures: []
+- name: 美因茨商人约翰·福斯特
+  name_en: Johann Fust
+  names_in_text:
+  - 美因茨商人约翰·福斯特
+  - Johann Fust
+  type_hint: person
+  hint_by:
+  - 中文名+括号英文名
+  segments:
+  - c06.s08.p09
+  lines:
+  - 189
+  sample_sentence: 1450 到 1455 年间，古腾堡为了完成第一本《圣经》的印刷做出了一系列努力，但这是一个令人悲伤的故事。
+  mentions: 1
+  status: candidate
+  figures: []
+- name: 老卢卡斯·克拉纳赫
+  name_en: Lucas Cranach the Elder
+  names_in_text:
+  - 老卢卡斯·克拉纳赫
+  - Lucas Cranach the Elder
+  type_hint: person
+  hint_by:
+  - 中文名+括号英文名+生卒年1472—1553
+  segments:
+  - c06.s08.p21
+  lines:
+  - 213
+  sample_sentence: 老卢卡斯·克拉纳赫（Lucas Cranach the Elder, 1472—1553年）曾在维滕堡任职萨克森州（Saxony）公爵的宫廷画师，他为路德和其家
+  mentions: 1
+  status: candidate
+  figures: []
+- name: 而德国美因茨
+  name_en: Mainz
+  names_in_text:
+  - 而德国美因茨
+  - Mainz
+  type_hint: term
+  hint_by:
+  - 中文名+括号英文名
+  segments:
+  - c06.s08.p01
+  lines:
+  - 173
+  sample_sentence: 虽然活字印刷术起源于大约1045年的中国，而德国美因茨（Mainz）的约翰·古腾堡（Johann Gutenberg, 1398—1468年）在15世纪中期设计
+  mentions: 1
+  status: candidate
+  figures: []
+- name: 而诺曼·鲁宾
+  name_en: Norman Rubin
+  names_in_text:
+  - 而诺曼·鲁宾
+  - Norman Rubin
+  type_hint: person
+  hint_by:
+  - 中文名+括号英文名
+  segments:
+  - c06.s21.p02
+  lines:
+  - 766
+  sample_sentence: 关于意大利文艺复兴时期艺术的文献有很多。
+  mentions: 1
+  status: candidate
+  figures: []
+- name: 胜利者
+  name_en: ''
+  names_in_text:
+  - 胜利者
+  type_hint: term
+  hint_by:
+  - 引号内术语
+  segments:
+  - c06.s19.p02
+  lines:
+  - 703
+  sample_sentence: 另外，官员使用的书法是社会传播的重要形式，图格拉（Tughra）等同于玉玺图章或皇家印章。
+  mentions: 1
+  status: candidate
+  figures: []
+- name: 航海家亨利
+  name_en: Henry
+  names_in_text:
+  - 航海家亨利
+  - Henry
+  type_hint: term
+  hint_by:
+  - 中文名+括号英文名
+  segments:
+  - c06.s03.p03
+  lines:
+  - 98
+  sample_sentence: 15 到 17 世纪期间，葡萄牙崛起成为世界上航海大国的主要原因之一是他们设计出了一种轻型帆船“卡拉维尔”（caravel），这是葡萄牙王子以及航海家亨利（He
+  mentions: 1
+  status: candidate
+  figures: []
+- name: 艾尔塞维尔家族
+  name_en: House of Elzevir
+  names_in_text:
+  - 艾尔塞维尔家族
+  - House of Elzevir
+  type_hint: term
+  hint_by:
+  - 中文名+括号英文名
+  segments:
+  - c06.s12.p03
+  lines:
+  - 603
+  sample_sentence: 艾尔塞维尔家族（House of Elzevir）是普拉丁在荷兰的竞争对手，其公司由路易斯·艾尔塞维尔（Louis Elzevir, 1540—1617年）成立
+  mentions: 1
+  status: candidate
+  figures: []
+- name: 艾达·亚德尼
+  name_en: Ada Yardeni
+  names_in_text:
+  - 艾达·亚德尼
+  - Ada Yardeni
+  type_hint: person
+  hint_by:
+  - 中文名+括号英文名
+  segments:
+  - c06.s21.p02
+  lines:
+  - 766
+  sample_sentence: 关于意大利文艺复兴时期艺术的文献有很多。
+  mentions: 1
+  status: candidate
+  figures: []
+- name: 花园
+  name_en: ''
+  names_in_text:
+  - 花园
+  type_hint: term
+  hint_by:
+  - 引号内术语
+  segments:
+  - c06.s19.p02
+  lines:
+  - 703
+  sample_sentence: 另外，官员使用的书法是社会传播的重要形式，图格拉（Tughra）等同于玉玺图章或皇家印章。
+  mentions: 1
+  status: candidate
+  figures: []
+- name: 苏丹·穆斯塔法三世
+  name_en: Sultan Mustafa III
+  names_in_text:
+  - 苏丹·穆斯塔法三世
+  - Sultan Mustafa III
+  type_hint: person
+  hint_by:
+  - 中文名+括号英文名
+  segments:
+  - c06.s18.p06
+  lines:
+  - 697
+  sample_sentence: 当时的船舶主要分为两种类型，包括划桨船和大型的划桨帆船，介于两者之间又延伸出了多种类型。
+  mentions: 1
+  status: candidate
+  figures: []
+- name: 苏莱曼大帝
+  name_en: ''
+  names_in_text:
+  - 苏莱曼大帝
+  type_hint: term
+  hint_by:
+  - 引号内术语
+  segments:
+  - c06.s19.p06
+  lines:
+  - 722
+  sample_sentence: 在苏莱曼大帝统治期间，皇家画室主要作品的主题是奥斯曼帝国的征服战争。
+  mentions: 1
+  status: candidate
+  figures: []
+- name: 苏莱曼大帝的图格拉
+  name_en: ''
+  names_in_text:
+  - 苏莱曼大帝的图格拉
+  type_hint: work
+  hint_by:
+  - 图版图6.17
+  segments: []
+  lines:
+  - 709
+  sample_sentence: 苏莱曼大帝的图格拉。
+  mentions: 1
+  status: candidate
+  figures:
+  - 图6.17
+- name: 苏莱曼统治时期
+  name_en: ''
+  names_in_text:
+  - 苏莱曼统治时期
+  type_hint: term
+  hint_by:
+  - 词尾「时期」
+  segments:
+  - c06.s19.p02
+  lines:
+  - 703
+  sample_sentence: 另外，官员使用的书法是社会传播的重要形式，图格拉（Tughra）等同于玉玺图章或皇家印章。
+  mentions: 1
+  status: candidate
+  figures: []
+- name: 苏雷曼尼亚
+  name_en: Suleymaniye
+  names_in_text:
+  - 苏雷曼尼亚
+  - Suleymaniye
+  type_hint: term
+  hint_by:
+  - 中文名+括号英文名
+  segments:
+  - c06.s17.p02
+  lines:
+  - 667
+  sample_sentence: 火盆是普通百姓和贵族都要使用的一件金属制品，它是由铜、黄铜或其他金属材质制成的小型火炉。
+  mentions: 1
+  status: candidate
+  figures: []
+- name: 苏雷曼尼亚火盆
+  name_en: ''
+  names_in_text:
+  - 苏雷曼尼亚火盆
+  type_hint: term
+  hint_by:
+  - 引号内术语
+  segments:
+  - c06.s17.p02
+  lines:
+  - 667
+  sample_sentence: 火盆是普通百姓和贵族都要使用的一件金属制品，它是由铜、黄铜或其他金属材质制成的小型火炉。
+  mentions: 1
+  status: candidate
+  figures: []
+- name: 英国哲学家弗朗西斯·培根
+  name_en: Francis Bacon
+  names_in_text:
+  - 英国哲学家弗朗西斯·培根
+  - Francis Bacon
+  type_hint: person
+  hint_by:
+  - 中文名+括号英文名+生卒年1561—1626
+  segments:
+  - c06.s01.p08
+  lines:
+  - 22
+  sample_sentence: 文艺复兴时期，思想方面产生了显著的变化，这对未来的发明创新和劳动力组织方面也有深远影响。
+  mentions: 1
+  status: candidate
+  figures: []
+- name: 范推广到德国之外地区
+  name_en: ''
+  names_in_text:
+  - 范推广到德国之外地区
+  type_hint: place
+  hint_by:
+  - 地名后缀「地区」
+  segments:
+  - c06.s09.p06
+  lines:
+  - 387
+  sample_sentence: 成功应用印刷手段推广经典文学读物的威尼斯印刷大亨阿尔都斯·马努蒂乌斯（Aldus Manutius, 1450—1515年）在将罗马字体作为出 版业规范推广到德
+  mentions: 1
+  status: candidate
+  figures: []
+- name: 茹韦纳尔
+  name_en: Juvenal
+  names_in_text:
+  - 茹韦纳尔
+  - Juvenal
+  type_hint: term
+  hint_by:
+  - 中文名+括号英文名
+  segments:
+  - c06.s09.p06
+  lines:
+  - 387
+  sample_sentence: 成功应用印刷手段推广经典文学读物的威尼斯印刷大亨阿尔都斯·马努蒂乌斯（Aldus Manutius, 1450—1515年）在将罗马字体作为出 版业规范推广到德
+  mentions: 1
+  status: candidate
+  figures: []
+- name: 荷兰东印度公司
+  name_en: East India Company
+  names_in_text:
+  - 荷兰东印度公司
+  - East India Company
+  type_hint: person
+  hint_by:
+  - 中文名+括号英文名
+  segments:
+  - c06.s04.p01
+  lines:
+  - 114
+  sample_sentence: 1602年，荷兰东印度公司（East India Company）成立，由荷兰政府授权其垄断了亚洲地区的殖民经营活动。
+  mentions: 1
+  status: candidate
+  figures: []
+- name: 荷兰印刷商安东·简森
+  name_en: Anton Janson
+  names_in_text:
+  - 荷兰印刷商安东·简森
+  - Anton Janson
+  type_hint: person
+  hint_by:
+  - 中文名+括号英文名
+  segments:
+  - c06.s12.p03
+  lines:
+  - 603
+  sample_sentence: 艾尔塞维尔家族（House of Elzevir）是普拉丁在荷兰的竞争对手，其公司由路易斯·艾尔塞维尔（Louis Elzevir, 1540—1617年）成立
+  mentions: 1
+  status: candidate
+  figures: []
+- name: 莎白一世统治时期
+  name_en: ''
+  names_in_text:
+  - 莎白一世统治时期
+  type_hint: term
+  hint_by:
+  - 词尾「时期」
+  segments:
+  - c06.s06.p08
+  lines:
+  - 159
+  sample_sentence: 企业家阶层的崛起意味着对国内商品更广泛的需求，例如家具。
+  mentions: 1
+  status: candidate
+  figures: []
+- name: 莱曼大帝统治时期
+  name_en: ''
+  names_in_text:
+  - 莱曼大帝统治时期
+  type_hint: term
+  hint_by:
+  - 词尾「时期」
+  segments:
+  - c06.s19.p01
+  lines:
+  - 701
+  sample_sentence: 在奥斯曼帝国，书法是一种地位的象征。
+  mentions: 1
+  status: candidate
+  figures: []
+- name: 菲利普·梅格斯
+  name_en: Philip Meggs
+  names_in_text:
+  - 菲利普·梅格斯
+  - Philip Meggs
+  type_hint: person
+  hint_by:
+  - 中文名+括号英文名
+  segments:
+  - c06.s21.p02
+  lines:
+  - 766
+  sample_sentence: 关于意大利文艺复兴时期艺术的文献有很多。
+  mentions: 1
+  status: candidate
+  figures: []
+- name: 菲尔字体
+  name_en: ''
+  names_in_text:
+  - 菲尔字体
+  type_hint: term
+  hint_by:
+  - 引号内术语
+  segments:
+  - c06.s14.p04
+  lines:
+  - 623
+  sample_sentence: 在英国，牛津基督教堂主持牧师、牛津大学副校长、牛津主教约翰·菲尔（John Fell, 1625—1686年）从荷兰购买了荷兰和法国的铸模，并用于牛津大学出版社
+  mentions: 1
+  status: candidate
+  figures: []
+- name: 菲斯特
+  name_en: Albert Pfister
+  names_in_text:
+  - 菲斯特
+  - Albert Pfister
+  type_hint: person
+  hint_by:
+  - 中文名+括号英文名+生卒年1416—1465
+  segments:
+  - c06.s08.p17
+  lines:
+  - 205
+  sample_sentence: 尽管如此，印刷厂与早期修道院书写室的劳动分工类似。
+  mentions: 1
+  status: candidate
+  figures: []
+- name: 蒙特斯卡拉里
+  name_en: Monte Scalari
+  names_in_text:
+  - 蒙特斯卡拉里
+  - Monte Scalari
+  type_hint: person
+  hint_by:
+  - 中文名+括号英文名
+  segments:
+  - c06.s02.p07
+  lines:
+  - 54
+  sample_sentence: 在文艺复兴时期的佛罗伦萨，安德烈亚·韦罗基奥（Andrea del Verrocchio, 1435—1488年）开设的工坊是最为全能的工坊之一。
+  mentions: 1
+  status: candidate
+  figures: []
+- name: 行会体系
+  name_en: ''
+  names_in_text:
+  - 行会体系
+  type_hint: term
+  hint_by:
+  - 词尾「体系」
+  segments:
+  - c06.s05.p06
+  lines:
+  - 130
+  sample_sentence: 科博特鼓励外籍工匠赴法工作，希望他们帮助法国建立一个国家制造体系，而非像塞里尼一样制作奢侈享受的产品。
+  mentions: 1
+  status: candidate
+  figures: []
+- name: 西亚黎凡特
+  name_en: Levant
+  names_in_text:
+  - 西亚黎凡特
+  - Levant
+  type_hint: term
+  hint_by:
+  - 中文名+括号英文名
+  segments:
+  - c06.s15.p02
+  lines:
+  - 633
+  sample_sentence: 在扩张初期，奥斯曼和其臣子采用了伊斯兰帝国的经济和社会机构设置，并融合了拜占庭帝国和中亚土耳其帝国中的相应机构。
+  mentions: 1
+  status: candidate
+  figures: []
+- name: 西印度群岛
+  name_en: ''
+  names_in_text:
+  - 西印度群岛
+  type_hint: place
+  hint_by:
+  - 地名后缀「岛」
+  segments:
+  - c06.s03.p05
+  lines:
+  - 102
+  sample_sentence: 西班牙费迪南德（Ferdinand）国王和伊莎贝拉（Isabella）王后从中受到了启发，资助克里斯托弗·哥伦布（Christopher Columbus）在西
+  mentions: 1
+  status: candidate
+  figures: []
+- name: 西班牙费迪南德
+  name_en: Ferdinand
+  names_in_text:
+  - 西班牙费迪南德
+  - Ferdinand
+  type_hint: term
+  hint_by:
+  - 中文名+括号英文名
+  segments:
+  - c06.s03.p05
+  lines:
+  - 102
+  sample_sentence: 西班牙费迪南德（Ferdinand）国王和伊莎贝拉（Isabella）王后从中受到了启发，资助克里斯托弗·哥伦布（Christopher Columbus）在西
+  mentions: 1
+  status: candidate
+  figures: []
+- name: 要求文艺复兴时期
+  name_en: ''
+  names_in_text:
+  - 要求文艺复兴时期
+  type_hint: term
+  hint_by:
+  - 词尾「时期」
+  segments:
+  - c06.s05.p03
+  lines:
+  - 124
+  sample_sentence: 这种实用物件所体现出来的复杂肖像造型要求文艺复兴时期的工匠们掌握丰富的文化知识。
+  mentions: 1
+  status: candidate
+  figures: []
+- name: 许多文艺复兴时期
+  name_en: ''
+  names_in_text:
+  - 许多文艺复兴时期
+  type_hint: term
+  hint_by:
+  - 词尾「时期」
+  segments:
+  - c06.s02.p13
+  lines:
+  - 70
+  sample_sentence: 达·芬奇在米兰度过了十七年光阴，在此期间，他管理着一间大型工坊，里面不仅有画师，还有制造灯台、弹簧和拴锁的工匠。
+  mentions: 1
+  status: candidate
+  figures: []
+- name: 财政部长尼古拉斯·福格
+  name_en: Nicolas Fouquet
+  names_in_text:
+  - 财政部长尼古拉斯·福格
+  - Nicolas Fouquet
+  type_hint: person
+  hint_by:
+  - 中文名+括号英文名+生卒年1615—1680
+  segments:
+  - c06.s05.p07
+  lines:
+  - 132
+  sample_sentence: 在科博特费尽心力孕育法国的工业体系之时，路易十四在满足自身奢侈品品位方面却挥霍无度。
+  mentions: 1
+  status: candidate
+  figures: []
+- name: 资助克里斯托弗·哥伦布
+  name_en: Christopher Columbus
+  names_in_text:
+  - 资助克里斯托弗·哥伦布
+  - Christopher Columbus
+  type_hint: person
+  hint_by:
+  - 中文名+括号英文名
+  segments:
+  - c06.s03.p05
+  lines:
+  - 102
+  sample_sentence: 西班牙费迪南德（Ferdinand）国王和伊莎贝拉（Isabella）王后从中受到了启发，资助克里斯托弗·哥伦布（Christopher Columbus）在西
+  mentions: 1
+  status: candidate
+  figures: []
+- name: 路易十四
+  name_en: Louis XIV
+  names_in_text:
+  - 路易十四
+  - Louis XIV
+  type_hint: person
+  hint_by:
+  - 中文名+括号英文名
+  segments:
+  - c06.s05.p04
+  lines:
+  - 126
+  sample_sentence: 到了17世纪，特别是在路易十四（Louis XIV）自1661年开始的漫长统治期间，法国对于感性的发掘日趋深入。
+  mentions: 1
+  status: candidate
+  figures: []
+- name: 路易斯·艾尔塞维尔
+  name_en: Louis Elzevir
+  names_in_text:
+  - 路易斯·艾尔塞维尔
+  - Louis Elzevir
+  type_hint: person
+  hint_by:
+  - 中文名+括号英文名+生卒年1540—1617
+  segments:
+  - c06.s12.p03
+  lines:
+  - 603
+  sample_sentence: 艾尔塞维尔家族（House of Elzevir）是普拉丁在荷兰的竞争对手，其公司由路易斯·艾尔塞维尔（Louis Elzevir, 1540—1617年）成立
+  mentions: 1
+  status: candidate
+  figures: []
+- name: 路易斯·西蒙纽（Louis Simonneau）
+  name_en: ''
+  names_in_text:
+  - 路易斯·西蒙纽（Louis Simonneau）
+  type_hint: work
+  hint_by:
+  - 图版图6.12
+  segments: []
+  lines:
+  - 581
+  sample_sentence: 路易斯·西蒙纽（Louis Simonneau），皇家罗马字体字母，1695 年。
+  mentions: 1
+  status: candidate
+  figures:
+  - 图6.12
+- name: 造字体系
+  name_en: ''
+  names_in_text:
+  - 造字体系
+  type_hint: term
+  hint_by:
+  - 词尾「体系」
+  segments:
+  - c06.s08.p43
+  lines:
+  - 318
+  sample_sentence: 除了书籍插图师的工作，丢勒还尝试过为 富贵家族设计盾形纹章的商业工作。
+  mentions: 1
+  status: candidate
+  figures: []
+- name: 遥远而资源丰富地区
+  name_en: ''
+  names_in_text:
+  - 遥远而资源丰富地区
+  type_hint: place
+  hint_by:
+  - 地名后缀「地区」
+  segments:
+  - c06.s03.p02
+  lines:
+  - 96
+  sample_sentence: 到了15世纪后期，葡萄牙导航员开辟了一条通往印度的海上航线，不久之后他们便强势控制了在印度洋上的所有航路。
+  mentions: 1
+  status: candidate
+  figures: []
+- name: 部分北非地区
+  name_en: ''
+  names_in_text:
+  - 部分北非地区
+  type_hint: place
+  hint_by:
+  - 地名后缀「地区」
+  segments:
+  - c06.s15.p01
+  lines:
+  - 631
+  sample_sentence: 在15世纪和16世纪，奥斯曼帝国是世界上最强大的国家之一，部分原因是因统治者在战争 和武力征服中投入了大量资源。
+  mentions: 1
+  status: candidate
+  figures: []
+- name: 金属材质字母表
+  name_en: ''
+  names_in_text:
+  - 金属材质字母表
+  type_hint: term
+  hint_by:
+  - 引号内术语
+  segments:
+  - c06.s08.p04
+  lines:
+  - 179
+  sample_sentence: 古腾堡和其他佛罗伦萨的画师一样，从金匠学徒起步，但是将学到的技能应用到了另一个行业。
+  mentions: 1
+  status: candidate
+  figures: []
+- name: 金属雕版技术
+  name_en: ''
+  names_in_text:
+  - 金属雕版技术
+  type_hint: procedure
+  hint_by:
+  - 词尾「技术」
+  segments:
+  - c06.s08.p14
+  lines:
+  - 199
+  sample_sentence: 就在古腾堡用活字创造自己的印刷体系时，另一项多重文字图画印刷方法，即雕刻铜版印刷术在德国莱茵兰和意大利北部两地独立出现。
+  mentions: 1
+  status: candidate
+  figures: []
+- name: 铜版雕刻技术
+  name_en: ''
+  names_in_text:
+  - 铜版雕刻技术
+  type_hint: procedure
+  hint_by:
+  - 词尾「技术」
+  segments:
+  - c06.s08.p42
+  lines:
+  - 316
+  sample_sentence: 阿尔布雷特·丢勒（Albrecht Dürer, 1471—1528年）和汉斯·霍尔拜因（Hans Holbein the Younger，约1497—1543
+  mentions: 1
+  status: candidate
+  figures: []
+- name: 锚缠绕
+  name_en: ''
+  names_in_text:
+  - 锚缠绕
+  type_hint: term
+  hint_by:
+  - 引号内术语
+  segments:
+  - c06.s09.p16
+  lines:
+  - 449
+  sample_sentence: festina lente），并用一个圆形来表示永恒，用海豚来表示速度，用锚来表示熟思。
+  mentions: 1
+  status: candidate
+  figures: []
+- name: 镜厅
+  name_en: Galerie des Glaces
+  names_in_text:
+  - 镜厅
+  - Galerie des Glaces
+  type_hint: term
+  hint_by:
+  - 中文名+括号英文名
+  segments:
+  - c06.s05.p07
+  lines:
+  - 132
+  sample_sentence: 在科博特费尽心力孕育法国的工业体系之时，路易十四在满足自身奢侈品品位方面却挥霍无度。
+  mentions: 1
+  status: candidate
+  figures: []
+- name: 镶嵌技术
+  name_en: ''
+  names_in_text:
+  - 镶嵌技术
+  type_hint: procedure
+  hint_by:
+  - 词尾「技术」
+  segments:
+  - c06.s17.p01
+  lines:
+  - 665
+  sample_sentence: 奥斯曼帝国在巴尔干半岛上的武力征服为其带来了丰富的珍稀金属资源和精通金属加工的工匠。
+  mentions: 1
+  status: candidate
+  figures: []
+- name: 间学习印刷技术
+  name_en: ''
+  names_in_text:
+  - 间学习印刷技术
+  type_hint: procedure
+  hint_by:
+  - 词尾「技术」
+  segments:
+  - c06.s19.p10
+  lines:
+  - 730
+  sample_sentence: 奥斯曼的文件显示，穆特菲卡花费了很长时 间学习印刷技术，之后设计制作了自己的阿拉伯文字字体。
+  mentions: 1
+  status: candidate
+  figures: []
+- name: 阿尔丁
+  name_en: Aldine
+  names_in_text:
+  - 阿尔丁
+  - Aldine
+  type_hint: term
+  hint_by:
+  - 中文名+括号英文名
+  segments:
+  - c06.s09.p06
+  lines:
+  - 387
+  sample_sentence: 成功应用印刷手段推广经典文学读物的威尼斯印刷大亨阿尔都斯·马努蒂乌斯（Aldus Manutius, 1450—1515年）在将罗马字体作为出 版业规范推广到德
+  mentions: 1
+  status: candidate
+  figures: []
+- name: 阿尔布雷特·丢勒
+  name_en: ''
+  names_in_text:
+  - 阿尔布雷特·丢勒
+  type_hint: work
+  hint_by:
+  - 图版图6.06
+  segments: []
+  lines:
+  - 324
+  sample_sentence: 阿尔布雷特·丢勒，纽伦堡市盾形纹章，1521 年。
+  mentions: 1
+  status: candidate
+  figures:
+  - 图6.06
+- name: 阿尔都斯·马努蒂乌斯
+  name_en: ''
+  names_in_text:
+  - 阿尔都斯·马努蒂乌斯
+  type_hint: work
+  hint_by:
+  - 图版图6.08
+  segments: []
+  lines:
+  - 420
+  sample_sentence: 阿尔都斯·马努蒂乌斯，《寻爱绮梦》，1499年。
+  mentions: 1
+  status: candidate
+  figures:
+  - 图6.08
+- name: 阿诺德·佩斯
+  name_en: Anold Pacey
+  names_in_text:
+  - 阿诺德·佩斯
+  - Anold Pacey
+  type_hint: person
+  hint_by:
+  - 中文名+括号英文名
+  segments:
+  - c06.s01.p08
+  lines:
+  - 22
+  sample_sentence: 文艺复兴时期，思想方面产生了显著的变化，这对未来的发明创新和劳动力组织方面也有深远影响。
+  mentions: 1
+  status: candidate
+  figures: []
+- name: 阿诺德·佩西
+  name_en: Arnold Pacey
+  names_in_text:
+  - 阿诺德·佩西
+  - Arnold Pacey
+  type_hint: person
+  hint_by:
+  - 中文名+括号英文名
+  segments:
+  - c06.s21.p02
+  lines:
+  - 766
+  sample_sentence: 关于意大利文艺复兴时期艺术的文献有很多。
+  mentions: 1
+  status: candidate
+  figures: []
+- name: 阿里斯多芬
+  name_en: Aristophanes
+  names_in_text:
+  - 阿里斯多芬
+  - Aristophanes
+  type_hint: term
+  hint_by:
+  - 中文名+括号英文名
+  segments:
+  - c06.s09.p06
+  lines:
+  - 387
+  sample_sentence: 成功应用印刷手段推广经典文学读物的威尼斯印刷大亨阿尔都斯·马努蒂乌斯（Aldus Manutius, 1450—1515年）在将罗马字体作为出 版业规范推广到德
+  mentions: 1
+  status: candidate
+  figures: []
+- name: 雕花立橱
+  name_en: ''
+  names_in_text:
+  - 雕花立橱
+  type_hint: term
+  hint_by:
+  - 引号内术语
+  segments:
+  - c06.s03.p06
+  lines:
+  - 104
+  sample_sentence: 西班牙王室奢华的生活方式是鼓动他们参与对外贸易的原因之一，这在西班牙的家具设计上也有体现。
+  mentions: 1
+  status: candidate
+  figures: []
+- name: 革命时期
+  name_en: ''
+  names_in_text:
+  - 革命时期
+  type_hint: term
+  hint_by:
+  - 词尾「时期」
+  segments:
+  - c06.s01.p13
+  lines:
+  - 32
+  sample_sentence: 对发展于工业革命时期的工厂系统来说，劳动分工至关重要，而劳动分工早在其广泛应用于英国工厂系统的一百多年前就已经存在了。
+  mentions: 1
+  status: candidate
+  figures: []
+- name: 首席国王画师
+  name_en: ''
+  names_in_text:
+  - 首席国王画师
+  type_hint: term
+  hint_by:
+  - 引号内术语
+  segments:
+  - c06.s05.p07
+  lines:
+  - 132
+  sample_sentence: 在科博特费尽心力孕育法国的工业体系之时，路易十四在满足自身奢侈品品位方面却挥霍无度。
+  mentions: 1
+  status: candidate
+  figures: []
+- name: 马丁·路德
+  name_en: Martin Luther
+  names_in_text:
+  - 马丁·路德
+  - Martin Luther
+  type_hint: person
+  hint_by:
+  - 中文名+括号英文名
+  segments:
+  - c06.s08.p20
+  lines:
+  - 211
+  sample_sentence: 一些学者认为，印刷业在德国的传播很大程度上助推了宗教改革，即16世纪发源于欧洲北 部，挑战天主教堂权威的一次运动。
+  mentions: 1
+  status: candidate
+  figures: []
+- name: 马木路克苏丹
+  name_en: Mamluk Sultanate
+  names_in_text:
+  - 马木路克苏丹
+  - Mamluk Sultanate
+  type_hint: person
+  hint_by:
+  - 中文名+括号英文名
+  segments:
+  - c06.s15.p02
+  lines:
+  - 633
+  sample_sentence: 在扩张初期，奥斯曼和其臣子采用了伊斯兰帝国的经济和社会机构设置，并融合了拜占庭帝国和中亚土耳其帝国中的相应机构。
+  mentions: 1
+  status: candidate
+  figures: []
+- name: 高标准印刷技术
+  name_en: ''
+  names_in_text:
+  - 高标准印刷技术
+  type_hint: procedure
+  hint_by:
+  - 词尾「技术」
+  segments:
+  - c06.s12.p01
+  lines:
+  - 599
+  sample_sentence: 法国印刷排版上的成就远高于阿姆斯特丹和安特卫普。
+  mentions: 1
+  status: candidate
+  figures: []
+- name: 高脚抽屉柜
+  name_en: ''
+  names_in_text:
+  - 高脚抽屉柜
+  type_hint: term
+  hint_by:
+  - 引号内术语
+  segments:
+  - c06.s06.p10
+  lines:
+  - 163
+  sample_sentence: 1620年的另一项重要创新是简洁的抽屉柜。
+  mentions: 1
+  status: candidate
+  figures: []
+- name: 高脚橱柜
+  name_en: ''
+  names_in_text:
+  - 高脚橱柜
+  type_hint: term
+  hint_by:
+  - 引号内术语
+  segments:
+  - c06.s06.p10
+  lines:
+  - 163
+  sample_sentence: 1620年的另一项重要创新是简洁的抽屉柜。
+  mentions: 1
+  status: candidate
+  figures: []
+- name: 鲁珀特·霍尔
+  name_en: Rupert Hall
+  names_in_text:
+  - 鲁珀特·霍尔
+  - Rupert Hall
+  type_hint: person
+  hint_by:
+  - 中文名+括号英文名
+  segments:
+  - c06.s21.p02
+  lines:
+  - 766
+  sample_sentence: 关于意大利文艺复兴时期艺术的文献有很多。
+  mentions: 1
+  status: candidate
+  figures: []
+- name: 鲁道夫·科赫
+  name_en: Rudolph Koch
+  names_in_text:
+  - 鲁道夫·科赫
+  - Rudolph Koch
+  type_hint: person
+  hint_by:
+  - 中文名+括号英文名
+  segments:
+  - c06.s09.p02
+  lines:
+  - 339
+  sample_sentence: 德国印刷匠和排版师继承了德国抄写员的书法传统，而非依托罗马或卡洛林风格的设计。
+  mentions: 1
+  status: candidate
+  figures: []
+- name: 鼎盛时期
+  name_en: ''
+  names_in_text:
+  - 鼎盛时期
+  type_hint: term
+  hint_by:
+  - 词尾「时期」
+  segments:
+  - c06.s15.p04
+  lines:
+  - 637
+  sample_sentence: 穆罕默德最初的目标是通过对商人和工匠减税来促进伊斯坦布尔的工业和贸易复苏。
+  mentions: 1
+  status: candidate
+  figures: []

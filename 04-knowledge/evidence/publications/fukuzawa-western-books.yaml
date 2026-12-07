@@ -1,0 +1,46 @@
+# 证据表 · fukuzawa-western-books
+# 生成：scripts/build_evidence.py（evidence_id / source_id / source_span / original_quote 不要手改）
+# 手填：field =「<字段组>/<项目>」，claim_scope = 五级之一
+# 空 field 或空 claim_scope 视为未登记，check_evidence.py 报 E。
+schema_version: 1
+kind: evidence-table
+ku_id: publications/fukuzawa-western-books.md
+ku_type: publication
+doc_id: ch15-other-industrialization
+independence_group: book_ch15-other-industrialization
+evidence:
+- evidence_id: evd-fukuzawa-western-books-001
+  field: 题名/中文名
+  source_id: ch15-other-industrialization
+  source_span: L330
+  original_quote: 前面提到过福泽谕吉，此人是明治时代日本西化派人物之一，他的好几本书都有木版画插图，它们描绘了西方服饰的各个方面，还有诸如桌布、盘子、叉子、刀子和勺子，如此等等。
+  claim_scope: basic_fact
+  accessed_date: null
+- evidence_id: evd-fukuzawa-western-books-002
+  field: 创作过程/西洋事情
+  source_id: ch15-other-industrialization
+  source_span: L330
+  original_quote: 福泽的第一本书《西洋事情》（Seiyojijo）在1866年销售量巨大，并使他成为西方文化的权威。
+  claim_scope: basic_fact
+  accessed_date: null
+- evidence_id: evd-fukuzawa-western-books-003
+  field: 创作过程/西洋衣食住
+  source_id: ch15-other-industrialization
+  source_span: L330
+  original_quote: 他的第二本书《西洋衣食住》（Seiyoshokuju）于次年出版，恰逢明治复辟的开始。
+  claim_scope: basic_fact
+  accessed_date: null
+- evidence_id: evd-fukuzawa-western-books-004
+  field: 创作过程/家具
+  source_id: ch15-other-industrialization
+  source_span: L330
+  original_quote: 它还展示了家具的木版图样，包括梳妆台、椅子（此前日本人在家里一直用不惯椅子）和床。
+  claim_scope: basic_fact
+  accessed_date: null
+- evidence_id: evd-fukuzawa-western-books-005
+  field: 创作过程/影响
+  source_id: ch15-other-industrialization
+  source_span: L330
+  original_quote: 这些人形成了有限的，然而又是热情的西式家具及其他产品的进口市场。
+  claim_scope: basic_fact
+  accessed_date: null

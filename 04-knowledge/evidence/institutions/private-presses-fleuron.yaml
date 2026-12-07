@@ -1,0 +1,18 @@
+# 证据表 · private-presses-fleuron
+# 生成：scripts/build_evidence.py（evidence_id / source_id / source_span / original_quote 不要手改）
+# 手填：field =「<字段组>/<项目>」，claim_scope = 五级之一
+# 空 field 或空 claim_scope 视为未登记，check_evidence.py 报 E。
+schema_version: 1
+kind: evidence-table
+ku_id: institutions/private-presses-fleuron.md
+ku_type: institution
+doc_id: ch23-britain
+independence_group: book_ch23-britain
+evidence:
+- evidence_id: evd-private-presses-fleuron-001
+  field: 创作过程/柯温
+  source_id: ch23-britain
+  source_span: L343
+  original_quote: 西蒙与柯温出版社（Curwen Press）有较长时间的来往，梅内尔成立了农萨奇出版社（Nonesuch Press），而纽迪吉特为出版商巴兹尔·布莱克维尔（Basil Blackwell）管理过其下属的莎士比亚头像出版社（Shakespeare Head Press）。
+  claim_scope: basic_fact
+  accessed_date: null

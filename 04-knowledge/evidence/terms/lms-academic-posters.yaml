@@ -1,0 +1,25 @@
+# 证据表 · lms-academic-posters
+# 生成：scripts/build_evidence.py（evidence_id / source_id / source_span / original_quote 不要手改）
+# 手填：field =「<字段组>/<项目>」，claim_scope = 五级之一
+# 空 field 或空 claim_scope 视为未登记，check_evidence.py 报 E。
+schema_version: 1
+kind: evidence-table
+ku_id: terms/lms-academic-posters.md
+ku_type: term
+doc_id: ch23-britain
+independence_group: book_ch23-britain
+evidence:
+- evidence_id: evd-lms-academic-posters-001
+  field: 创作过程/设计师来源
+  source_id: ch23-britain
+  source_span: L281
+  original_quote: 虽然没有聘用商业艺术家，但伦敦、英格兰中部和苏格兰铁路公司从与皇家艺术院相关联的艺术家中聘用了其自身的招贴设计师。
+  claim_scope: basic_fact
+  accessed_date: null
+- evidence_id: evd-lms-academic-posters-002
+  field: 评价与研究/定位
+  source_id: ch23-britain
+  source_span: L281
+  original_quote: 伦敦、英格兰中部和苏格兰铁路部门并没有通过平面设计来提升企业形象的设计，却力图寻求通过它与英国最专业最学院派的画家之间的联系来建立自身与众不同的形象。
+  claim_scope: basic_fact
+  accessed_date: null

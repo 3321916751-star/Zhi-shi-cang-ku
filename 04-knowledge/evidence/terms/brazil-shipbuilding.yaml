@@ -1,0 +1,25 @@
+# 证据表 · brazil-shipbuilding
+# 生成：scripts/build_evidence.py（evidence_id / source_id / source_span / original_quote 不要手改）
+# 手填：field =「<字段组>/<项目>」，claim_scope = 五级之一
+# 空 field 或空 claim_scope 视为未登记，check_evidence.py 报 E。
+schema_version: 1
+kind: evidence-table
+ku_id: terms/brazil-shipbuilding.md
+ku_type: term
+doc_id: ch29-latin-america-caribbean
+independence_group: book_ch29-latin-america-caribbean
+evidence:
+- evidence_id: evd-brazil-shipbuilding-001
+  field: 创作过程/政府
+  source_id: ch29-latin-america-caribbean
+  source_span: L500
+  original_quote: 普通船只主要由巴西政府在里约热内卢的海军造船厂生产，该厂拥有500多名员工，此类政府造船厂在巴西的其他地区也有不少。
+  claim_scope: basic_fact
+  accessed_date: null
+- evidence_id: evd-brazil-shipbuilding-002
+  field: 创作过程/私人
+  source_id: ch29-latin-america-caribbean
+  source_span: L500
+  original_quote: 此外，大型船舶则由诸如M.巴布克公司（M. Buarque and Company）之类的私人造船厂制造。
+  claim_scope: basic_fact
+  accessed_date: null

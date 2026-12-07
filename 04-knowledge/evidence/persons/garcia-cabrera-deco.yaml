@@ -1,0 +1,32 @@
+# 证据表 · garcia-cabrera-deco
+# 生成：scripts/build_evidence.py（evidence_id / source_id / source_span / original_quote 不要手改）
+# 手填：field =「<字段组>/<项目>」，claim_scope = 五级之一
+# 空 field 或空 claim_scope 视为未登记，check_evidence.py 报 E。
+schema_version: 1
+kind: evidence-table
+ku_id: persons/garcia-cabrera-deco.md
+ku_type: person
+doc_id: ch29-latin-america-caribbean
+independence_group: book_ch29-latin-america-caribbean
+evidence:
+- evidence_id: evd-garcia-cabrera-deco-001
+  field: 创作过程/任教
+  source_id: ch29-latin-america-caribbean
+  source_span: L66
+  original_quote: 到1921年，商业和装饰艺术家恩里克·加西亚·卡布雷拉被聘为装饰画方向的教授，表明学校已经开始逐渐重视装饰艺术。
+  claim_scope: basic_fact
+  accessed_date: null
+- evidence_id: evd-garcia-cabrera-deco-002
+  field: 创作过程/金属
+  source_id: ch29-latin-america-caribbean
+  source_span: L74
+  original_quote: 恩里克·加西亚·卡布雷拉则以他擅长的镍银及其他金属制作的具象形态面板图案设计而闻名。
+  claim_scope: basic_fact
+  accessed_date: null
+- evidence_id: evd-garcia-cabrera-deco-003
+  field: 创作过程/作品
+  source_id: ch29-latin-america-caribbean
+  source_span: L74
+  original_quote: 他为洛佩兹塞拉诺大厦门厅设计的金属装饰板便是受装饰艺术风格启发创作的，其上绘制了 一个运动中的裸体人物，作为外框的几何线性元素中还包括着三架飞机的装饰图案。
+  claim_scope: basic_fact
+  accessed_date: null

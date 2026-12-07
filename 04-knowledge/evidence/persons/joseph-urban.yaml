@@ -1,0 +1,53 @@
+# 证据表 · joseph-urban
+# 生成：scripts/build_evidence.py（evidence_id / source_id / source_span / original_quote 不要手改）
+# 手填：field =「<字段组>/<项目>」，claim_scope = 五级之一
+# 空 field 或空 claim_scope 视为未登记，check_evidence.py 报 E。
+schema_version: 1
+kind: evidence-table
+ku_id: persons/joseph-urban.md
+ku_type: person
+doc_id: ch28-united-states
+independence_group: book_ch28-united-states
+evidence:
+- evidence_id: evd-joseph-urban-001
+  field: 基本信息/身份
+  source_id: ch28-united-states
+  source_span: L95
+  original_quote: 除弗兰克尔以外，建筑师约瑟夫·厄本（Joseph Urban, 1872—1933）也来自维也纳。
+  claim_scope: basic_fact
+  accessed_date: null
+- evidence_id: evd-joseph-urban-002
+  field: 创作过程/纽约
+  source_id: ch28-united-states
+  source_span: L95
+  original_quote: 自1912年他来到纽约后，作为一名产品设计师，为大都会剧院和齐格菲歌舞团（Ziegfeld Follies）工作过几年，他也曾管理过一家短命的画廊，销售“维也纳工作室”制作的装饰品。
+  claim_scope: basic_fact
+  accessed_date: null
+- evidence_id: evd-joseph-urban-003
+  field: 创作过程/世博
+  source_id: ch28-united-states
+  source_span: L95
+  original_quote: 除了作为产品设计师享有声誉和被当作建筑师之外，厄本还为1933年芝加哥举办的“世纪进程展”规划了色彩方案。
+  claim_scope: basic_fact
+  accessed_date: null
+- evidence_id: evd-joseph-urban-004
+  field: 创作过程/霍夫曼
+  source_id: ch28-united-states
+  source_span: L95
+  original_quote: 在那里他得到了另一位维也纳人沃尔夫冈·霍夫曼（Wolfgang Hoffmann, 1900—1969）的帮助，霍夫曼和妻子宝拉1925年移民来到纽约。
+  claim_scope: basic_fact
+  accessed_date: null
+- evidence_id: evd-joseph-urban-005
+  field: 创作过程/霍夫曼
+  source_id: ch28-united-states
+  source_span: L95
+  original_quote: 沃尔夫冈是“维也纳工作室”的创始人约瑟夫·霍夫曼的儿子，他与约瑟夫·厄本一起工作，直到他和同为设计师的宝拉（Pola, 1902—？
+  claim_scope: basic_fact
+  accessed_date: null
+- evidence_id: evd-joseph-urban-006
+  field: 创作过程/霍夫曼
+  source_id: ch28-united-states
+  source_span: L95
+  original_quote: 芝加哥展会后，霍夫曼成为了芝加哥大批量生产的钢管家具制造商豪威尔有限公司（Howell Co.）的驻厂设计师。
+  claim_scope: basic_fact
+  accessed_date: null

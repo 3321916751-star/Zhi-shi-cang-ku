@@ -1,0 +1,32 @@
+# 证据表 · lacerba
+# 生成：scripts/build_evidence.py（evidence_id / source_id / source_span / original_quote 不要手改）
+# 手填：field =「<字段组>/<项目>」，claim_scope = 五级之一
+# 空 field 或空 claim_scope 视为未登记，check_evidence.py 报 E。
+schema_version: 1
+kind: evidence-table
+ku_id: publications/lacerba.md
+ku_type: publication
+doc_id: ch18-avant-garde
+independence_group: book_ch18-avant-garde
+evidence:
+- evidence_id: evd-lacerba-001
+  field: 基本信息/创办
+  source_id: ch18-avant-garde
+  source_span: L456
+  original_quote: Soffici, 1879—1964年）开创了一份文化和政治报纸《拉谢巴》（Lacerba），此报纸的出版一直持续到1915年（图18.14）。
+  claim_scope: basic_fact
+  accessed_date: null
+- evidence_id: evd-lacerba-002
+  field: 创作过程/内容
+  source_id: ch18-avant-garde
+  source_span: L456
+  original_quote: 开创一段时间后，《拉谢巴》开始刊发马里内蒂的未来主义宣言并在卷首提供一个来自未来主义者的自由诗，如弗朗切斯科·坎吉洛（FrancescoCangiullo, 1884—1976年），保罗·布吉（Paolo Buzzi, 1874—1956年）以及索菲奇个人的作品。
+  claim_scope: basic_fact
+  accessed_date: null
+- evidence_id: evd-lacerba-003
+  field: 创作过程/影响
+  source_id: ch18-avant-garde
+  source_span: L531
+  original_quote: 杂志的出版很大程度上要归功于《拉谢巴》，这份佛罗伦萨的报纸表示欢迎马里内蒂和其他未来主义者的宣言和无文字照片。
+  claim_scope: basic_fact
+  accessed_date: null

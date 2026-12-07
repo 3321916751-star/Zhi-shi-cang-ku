@@ -1,0 +1,46 @@
+# 证据表 · indian-craftsman-book
+# 生成：scripts/build_evidence.py（evidence_id / source_id / source_span / original_quote 不要手改）
+# 手填：field =「<字段组>/<项目>」，claim_scope = 五级之一
+# 空 field 或空 claim_scope 视为未登记，check_evidence.py 报 E。
+schema_version: 1
+kind: evidence-table
+ku_id: publications/indian-craftsman-book.md
+ku_type: publication
+doc_id: ch34-asia-india-burma
+independence_group: book_ch34-asia-india-burma
+evidence:
+- evidence_id: evd-indian-craftsman-book-001
+  field: 创作过程/作序
+  source_id: ch34-asia-india-burma
+  source_span: L67
+  original_quote: 这段友谊的另一个结果便表现在库马拉斯瓦米出版于1909年的著作《印度工匠》（The Indian Craftsman）中，阿什比为此书撰写了前言，文中投射于印度的所有理想都是他认为欧洲已经失去了的，阿什比不仅预见了被他称为“伟大的 “机械工业城”最终的崩塌，同时也宣称印度所拥有的基本原则及持久的秩序更令人敬佩。
+  claim_scope: basic_fact
+  accessed_date: null
+- evidence_id: evd-indian-craftsman-book-002
+  field: 创作过程/想象
+  source_id: ch34-asia-india-burma
+  source_span: L67
+  original_quote: 如同其他人一样，阿什比也希望能够创建一个想象中的国家，在和平的乡村中，手工艺人们尽心尽力地完成他们的工作，但他忽视了印度人所处的殖民地环境，这一点就像库马拉斯瓦米一样，作为贵族的他宽恕了种姓制度，而正是这种制度在保证不同工艺传统的连续性时也保持了无法逾越的特权差距。
+  claim_scope: basic_fact
+  accessed_date: null
+- evidence_id: evd-indian-craftsman-book-003
+  field: 创作过程/神圣
+  source_id: ch34-asia-india-burma
+  source_span: L67
+  original_quote: 为了进一步浪漫化印度的手工艺，库马拉斯瓦米宣称手工技艺源自印度之神维斯瓦卡玛（Visvakarma）的神圣技能。
+  claim_scope: basic_fact
+  accessed_date: null
+- evidence_id: evd-indian-craftsman-book-004
+  field: 创作过程/自由
+  source_id: ch34-asia-india-burma
+  source_span: L67
+  original_quote: 他认为，较之于深受压迫的英国工人，印度的手工艺人在为幸福自由的生存而奋斗。
+  claim_scope: basic_fact
+  accessed_date: null
+- evidence_id: evd-indian-craftsman-book-005
+  field: 创作过程/忽视
+  source_id: ch34-asia-india-burma
+  source_span: L67
+  original_quote: 库马拉斯瓦米忽视了印度工艺经济中的动态结构，这导致了一个明显的迁移结果，即在乡村工匠移至城镇的同时，也不得不为了他们的生存问题而建立小型的创业工场。
+  claim_scope: basic_fact
+  accessed_date: null

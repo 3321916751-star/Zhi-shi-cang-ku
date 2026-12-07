@@ -1,0 +1,39 @@
+# 证据表 · us-companies-latin-america
+# 生成：scripts/build_evidence.py（evidence_id / source_id / source_span / original_quote 不要手改）
+# 手填：field =「<字段组>/<项目>」，claim_scope = 五级之一
+# 空 field 或空 claim_scope 视为未登记，check_evidence.py 报 E。
+schema_version: 1
+kind: evidence-table
+ku_id: terms/us-companies-latin-america.md
+ku_type: term
+doc_id: ch29-latin-america-caribbean
+independence_group: book_ch29-latin-america-caribbean
+evidence:
+- evidence_id: evd-us-companies-latin-america-001
+  field: 创作过程/汽车
+  source_id: ch29-latin-america-caribbean
+  source_span: L26
+  original_quote: 20世纪20年代中期，当福特和通用汽车在开始在拉丁美洲销售汽车时，它们设立的装配厂只需要少量本地生产的零件。
+  claim_scope: basic_fact
+  accessed_date: null
+- evidence_id: evd-us-companies-latin-america-002
+  field: 创作过程/营销
+  source_id: ch29-latin-america-caribbean
+  source_span: L26
+  original_quote: 诸如国家收银机（National Cash Register）、胜家缝纫机（Singer Sewing Machines）、国际收割机（International Harvester）和联合鞋业制造公司（United Shoe Manufacturing Corporation）这样的企业，当时聘用了大量本地人员，尽管也涉及一些装配工作，但雇员的主要目的还是营销活动。
+  claim_scope: basic_fact
+  accessed_date: null
+- evidence_id: evd-us-companies-latin-america-003
+  field: 创作过程/优势
+  source_id: ch29-latin-america-caribbean
+  source_span: L26
+  original_quote: 由于分销渠道和广告网络覆盖面广，制造方式先进，美国公司遍布拉美，本地企业也难与之抗衡。
+  claim_scope: basic_fact
+  accessed_date: null
+- evidence_id: evd-us-companies-latin-america-004
+  field: 创作过程/结构
+  source_id: ch29-latin-america-caribbean
+  source_span: L26
+  original_quote: 此外，本地企业也生产服装和鞋，并从织物制造中获利，相比于拉美的机器、电器或交通工具制造，这类产品的加工要先进得多。
+  claim_scope: basic_fact
+  accessed_date: null

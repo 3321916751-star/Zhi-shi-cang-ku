@@ -1,0 +1,46 @@
+# 证据表 · ecole-provinciale-arts-domestiques
+# 生成：scripts/build_evidence.py（evidence_id / source_id / source_span / original_quote 不要手改）
+# 手填：field =「<字段组>/<项目>」，claim_scope = 五级之一
+# 空 field 或空 claim_scope 视为未登记，check_evidence.py 报 E。
+schema_version: 1
+kind: evidence-table
+ku_id: institutions/ecole-provinciale-arts-domestiques.md
+ku_type: institution
+doc_id: ch31-commonwealth
+independence_group: book_ch31-commonwealth
+evidence:
+- evidence_id: evd-ecole-provinciale-arts-domestiques-001
+  field: 创作过程/师资
+  source_id: ch31-commonwealth
+  source_span: L61
+  original_quote: 许多学员都是来自不同地区家庭科学学校（Écoles Ménagères Régionales）的老师，大部分教职工都是从欧洲和美国雇佣来的工艺品专家。
+  claim_scope: basic_fact
+  accessed_date: null
+- evidence_id: evd-ecole-provinciale-arts-domestiques-002
+  field: 创作过程/课程
+  source_id: ch31-commonwealth
+  source_span: L61
+  original_quote: 虽然增加了皮革制造的课程，但课程的重点还是在纺织这一块。
+  claim_scope: basic_fact
+  accessed_date: null
+- evidence_id: evd-ecole-provinciale-arts-domestiques-003
+  field: 创作过程/标准化
+  source_id: ch31-commonwealth
+  source_span: L61
+  original_quote: 艾伦·麦克劳德（Ellen McLeod）指出，尽管所有的艺术家都被要求使用魁北克的模式和设计，但学校寻求的是用标准化的方式代替个人技术。
+  claim_scope: basic_fact
+  accessed_date: null
+- evidence_id: evd-ecole-provinciale-arts-domestiques-004
+  field: 创作过程/规模
+  source_id: ch31-commonwealth
+  source_span: L61
+  original_quote: 到1933年，超过2000名女性在该校或是在受过培训的教师所开设的课堂里注册了课程。
+  claim_scope: basic_fact
+  accessed_date: null
+- evidence_id: evd-ecole-provinciale-arts-domestiques-005
+  field: 创作过程/舆论
+  source_id: ch31-commonwealth
+  source_span: L61
+  original_quote: 伴随着这一运动，记者弗朗索瓦·德特-迪斯（Françoise Gaudet-Smet, 1902—1986）在她1938年所创办的杂志《风景》（Paysana）中便倡导了农村妇女作为手工艺人的角色。
+  claim_scope: basic_fact
+  accessed_date: null

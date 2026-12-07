@@ -1,0 +1,18 @@
+# 证据表 · william-dyce
+# 生成：scripts/build_evidence.py（evidence_id / source_id / source_span / original_quote 不要手改）
+# 手填：field =「<字段组>/<项目>」，claim_scope = 五级之一
+# 空 field 或空 claim_scope 视为未登记，check_evidence.py 报 E。
+schema_version: 1
+kind: evidence-table
+ku_id: persons/william-dyce.md
+ku_type: person
+doc_id: ch09-exhibitions-britain
+independence_group: book_ch09-exhibitions-britain
+evidence:
+- evidence_id: evd-william-dyce-001
+  field: 创作过程/教学主张
+  source_id: ch09-exhibitions-britain
+  source_span: L19
+  original_quote: 威廉·戴斯（William Dyce, 1806—1864年）是一位著名教师和艺术家，他明确强调其位于伦敦的学校把重点放在装饰设计上，而非其他。
+  claim_scope: basic_fact
+  accessed_date: null

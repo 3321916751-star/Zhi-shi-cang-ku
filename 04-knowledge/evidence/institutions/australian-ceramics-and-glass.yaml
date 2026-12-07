@@ -1,0 +1,53 @@
+# 证据表 · australian-ceramics-and-glass
+# 生成：scripts/build_evidence.py（evidence_id / source_id / source_span / original_quote 不要手改）
+# 手填：field =「<字段组>/<项目>」，claim_scope = 五级之一
+# 空 field 或空 claim_scope 视为未登记，check_evidence.py 报 E。
+schema_version: 1
+kind: evidence-table
+ku_id: institutions/australian-ceramics-and-glass.md
+ku_type: institution
+doc_id: ch14-canada-australia-nz
+independence_group: book_ch14-canada-australia-nz
+evidence:
+- evidence_id: evd-australian-ceramics-and-glass-001
+  field: 题名/中文名
+  source_id: ch14-canada-australia-nz
+  source_span: L224
+  original_quote: 人们在 19 世纪建立起一些生产陶瓷和玻璃的工厂。
+  claim_scope: basic_fact
+  accessed_date: null
+- evidence_id: evd-australian-ceramics-and-glass-002
+  field: 基本信息/技师来源
+  source_id: ch14-canada-australia-nz
+  source_span: L224
+  original_quote: 那些陶瓷厂的最初雇员来自英格兰斯塔福德郡或苏格兰，陶瓷业在那里已经存在很长时 间了。
+  claim_scope: basic_fact
+  accessed_date: null
+- evidence_id: evd-australian-ceramics-and-glass-003
+  field: 创作过程/陶瓷领袖
+  source_id: ch14-canada-australia-nz
+  source_span: L224
+  original_quote: 悉尼附近的马什曼兄弟公司是澳大利亚陶瓷界的领袖，这家公司的主人曾经在英格兰皇家道尔顿学徒。
+  claim_scope: basic_fact
+  accessed_date: null
+- evidence_id: evd-australian-ceramics-and-glass-004
+  field: 创作过程/玻璃开端
+  source_id: ch14-canada-australia-nz
+  source_span: L226
+  original_quote: 澳大利亚首批玻璃制品是由约瑟夫·罗斯（Joseph Ross，约1836—1909年）于1865年生产的，他在悉尼的恒心玻璃制品厂制造玻璃瓶。
+  claim_scope: basic_fact
+  accessed_date: null
+- evidence_id: evd-australian-ceramics-and-glass-005
+  field: 创作过程/玻璃公司
+  source_id: ch14-canada-australia-nz
+  source_span: L226
+  original_quote: 附近的一个竞争对手是澳大利亚玻璃制品公司（Australian Glass Company），该公司建于1878年，生产玻璃杯、玻璃水瓶、玻璃灯罩以及玻璃糖罐。
+  claim_scope: basic_fact
+  accessed_date: null
+- evidence_id: evd-australian-ceramics-and-glass-006
+  field: 创作过程/工业设计
+  source_id: ch14-canada-australia-nz
+  source_span: L226
+  original_quote: 在澳洲，这家公司是第一个雇佣工业设计师的企业。
+  claim_scope: basic_fact
+  accessed_date: null

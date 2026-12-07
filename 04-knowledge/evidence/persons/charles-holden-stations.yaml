@@ -1,0 +1,39 @@
+# 证据表 · charles-holden-stations
+# 生成：scripts/build_evidence.py（evidence_id / source_id / source_span / original_quote 不要手改）
+# 手填：field =「<字段组>/<项目>」，claim_scope = 五级之一
+# 空 field 或空 claim_scope 视为未登记，check_evidence.py 报 E。
+schema_version: 1
+kind: evidence-table
+ku_id: persons/charles-holden-stations.md
+ku_type: person
+doc_id: ch23-britain
+independence_group: book_ch23-britain
+evidence:
+- evidence_id: evd-charles-holden-stations-001
+  field: 基本信息/身份
+  source_id: ch23-britain
+  source_span: L72
+  original_quote: 为了提升这些站台的层次，皮克雇用了建筑设计师查尔斯·霍顿（Charles Holden, 1875—1960），这位设计师做过一些大胆的设计，这些设计与18世纪建筑形式的当代复兴风 格是针锋相对的。
+  claim_scope: basic_fact
+  accessed_date: null
+- evidence_id: evd-charles-holden-stations-002
+  field: 创作过程/借鉴
+  source_id: ch23-britain
+  source_span: L72
+  original_quote: 皮克和霍顿都去参观过北欧的现代建筑，对北欧建筑风格是比较欣赏的，因为北欧建筑有着漂亮的几何形式，也是他们在欧洲大陆上所能看到的将砖瓦结构暴露在外的建筑形式。
+  claim_scope: basic_fact
+  accessed_date: null
+- evidence_id: evd-charles-holden-stations-003
+  field: 创作过程/实例
+  source_id: ch23-britain
+  source_span: L72
+  original_quote: 在1931年，地铁站中的萨德伯里镇（Sudbury Town）这一站对公众开放，这一站的设计形式就是学习北欧风格这一新形式的例证，明洁的砖瓦界面和不时点缀的玻璃片。
+  claim_scope: basic_fact
+  accessed_date: null
+- evidence_id: evd-charles-holden-stations-004
+  field: 评价与研究/定位
+  source_id: ch23-britain
+  source_span: L72
+  original_quote: 也正因为他的努力，英国建立了前所未有的在细节方面注重设计的公共交通系统。
+  claim_scope: basic_fact
+  accessed_date: null

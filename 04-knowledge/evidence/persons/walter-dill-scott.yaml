@@ -1,0 +1,32 @@
+# 证据表 · walter-dill-scott
+# 生成：scripts/build_evidence.py（evidence_id / source_id / source_span / original_quote 不要手改）
+# 手填：field =「<字段组>/<项目>」，claim_scope = 五级之一
+# 空 field 或空 claim_scope 视为未登记，check_evidence.py 报 E。
+schema_version: 1
+kind: evidence-table
+ku_id: persons/walter-dill-scott.md
+ku_type: person
+doc_id: ch17-modern-design
+independence_group: book_ch17-modern-design
+evidence:
+- evidence_id: evd-walter-dill-scott-001
+  field: 题名/中文名
+  source_id: ch17-modern-design
+  source_span: L17
+  original_quote: 无独有偶，在广告领域，不同于以往单纯的审美至上，理论学者沃尔特·迪尔·斯科特（Walter Dill Scott）等人奠定了广告说服力的心理学基础。
+  claim_scope: basic_fact
+  accessed_date: null
+- evidence_id: evd-walter-dill-scott-002
+  field: 创作过程/《广告理论》
+  source_id: ch17-modern-design
+  source_span: L643
+  original_quote: 1903年出版的《广告理论》（The Theory of Advertising）和它1910年的扩展版本《广告心理学》（The Psychology of Advertising），由西北大学心理学教授斯科特（Scott, 1869—1955年）编写，涉及广告的方方面面，书中说人们更喜欢对带有以下特征的语言做回应：简短、简单、带有强烈语言色彩的话语，以及能让他们产生情感共鸣的陈述。
+  claim_scope: basic_fact
+  accessed_date: null
+- evidence_id: evd-walter-dill-scott-003
+  field: 创作过程/影响
+  source_id: ch17-modern-design
+  source_span: L645
+  original_quote: 他的理论成为做广告更科学的方法，这些理论包括提高市场调研人员在广告设计时发挥的作用。
+  claim_scope: basic_fact
+  accessed_date: null

@@ -1,0 +1,32 @@
+# 证据表 · us-postwar-industrial-power
+# 生成：scripts/build_evidence.py（evidence_id / source_id / source_span / original_quote 不要手改）
+# 手填：field =「<字段组>/<项目>」，claim_scope = 五级之一
+# 空 field 或空 claim_scope 视为未登记，check_evidence.py 报 E。
+schema_version: 1
+kind: evidence-table
+ku_id: terms/us-postwar-industrial-power.md
+ku_type: term
+doc_id: ch28-united-states
+independence_group: book_ch28-united-states
+evidence:
+- evidence_id: evd-us-postwar-industrial-power-001
+  field: 创作过程/参战
+  source_id: ch28-united-states
+  source_span: L8
+  original_quote: 因此美国政府在战争中比其他参战国——它的经济对手们，受到的损失都远远少得多。
+  claim_scope: basic_fact
+  accessed_date: null
+- evidence_id: evd-us-postwar-industrial-power-002
+  field: 创作过程/扩张
+  source_id: ch28-united-states
+  source_span: L10
+  original_quote: 因此，一战后美国成为工业强国，由于技术先进、管理创新、市场扩张的共同作用，美国经济在20世纪20年代迅速扩张。
+  claim_scope: basic_fact
+  accessed_date: null
+- evidence_id: evd-us-postwar-industrial-power-003
+  field: 创作过程/外贸
+  source_id: ch28-united-states
+  source_span: L10
+  original_quote: 对美国20世纪20年代经济增长做出贡献的还有它不断进入国外市场，销售成品并取得原料。
+  claim_scope: basic_fact
+  accessed_date: null

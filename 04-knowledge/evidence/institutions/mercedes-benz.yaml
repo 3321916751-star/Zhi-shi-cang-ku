@@ -1,0 +1,25 @@
+# 证据表 · mercedes-benz
+# 生成：scripts/build_evidence.py（evidence_id / source_id / source_span / original_quote 不要手改）
+# 手填：field =「<字段组>/<项目>」，claim_scope = 五级之一
+# 空 field 或空 claim_scope 视为未登记，check_evidence.py 报 E。
+schema_version: 1
+kind: evidence-table
+ku_id: institutions/mercedes-benz.md
+ku_type: institution
+doc_id: ch21-weimar-germany
+independence_group: book_ch21-weimar-germany
+evidence:
+- evidence_id: evd-mercedes-benz-001
+  field: 基本信息/成立
+  source_id: ch21-weimar-germany
+  source_span: L262
+  original_quote: 一战后，德国的汽车生产工业因受通货膨胀的影响和战争的破坏而陷入低迷，戴姆勒和它的强劲对手奔驰公司最终决定合并以改变这种困境，自1926年起，合并后的公司被称作“梅赛德斯-奔驰”，其品牌标志也改为三棱星，它象征着戴姆勒公司所产的引擎遍及海陆空三大领域。
+  claim_scope: basic_fact
+  accessed_date: null
+- evidence_id: evd-mercedes-benz-002
+  field: 创作过程/产品
+  source_id: ch21-weimar-germany
+  source_span: L262
+  original_quote: 与欧宝公司注重生产廉价的大众汽车不同，梅赛德斯-奔驰公司专注于生产如斯图加特和曼海姆这样的昂贵产品，20世纪30年代，公司所产的“格鲁斯”（Grosser）型轿车更是将这一点发挥到了极致，宽敞的车身、巨大的弧线型挡泥板和圆润的车身线条凸显了它的昂贵身价（图21.15）。
+  claim_scope: basic_fact
+  accessed_date: null

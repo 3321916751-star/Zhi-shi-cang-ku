@@ -1,0 +1,32 @@
+# 证据表 · fokker
+# 生成：scripts/build_evidence.py（evidence_id / source_id / source_span / original_quote 不要手改）
+# 手填：field =「<字段组>/<项目>」，claim_scope = 五级之一
+# 空 field 或空 claim_scope 视为未登记，check_evidence.py 报 E。
+schema_version: 1
+kind: evidence-table
+ku_id: institutions/fokker.md
+ku_type: institution
+doc_id: ch24-western-southern-europe
+independence_group: book_ch24-western-southern-europe
+evidence:
+- evidence_id: evd-fokker-001
+  field: 基本信息/创办
+  source_id: ch24-western-southern-europe
+  source_span: L176
+  original_quote: 1919年，福克回到荷兰，并创办了荷兰第一家飞机制造厂。
+  claim_scope: basic_fact
+  accessed_date: null
+- evidence_id: evd-fokker-002
+  field: 创作过程/市场
+  source_id: ch24-western-southern-europe
+  source_span: L176
+  original_quote: 由亨利·福特（Henry Ford）的儿子埃德塞尔（Edsel）资助的“铁皮鹅”几乎是福克F-7的翻版，除了铁皮鹅外覆金属板而不是胶合板，而这一特点让许多乘客感觉更安心。
+  claim_scope: basic_fact
+  accessed_date: null
+- evidence_id: evd-fokker-003
+  field: 创作过程/航线
+  source_id: ch24-western-southern-europe
+  source_span: L180
+  original_quote: 7B，这是第一架从荷兰飞到荷属东印度首府巴达维亚（Batavia）的洲际航线飞机。
+  claim_scope: basic_fact
+  accessed_date: null

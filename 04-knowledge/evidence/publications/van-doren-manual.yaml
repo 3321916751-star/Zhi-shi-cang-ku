@@ -1,0 +1,25 @@
+# 证据表 · van-doren-manual
+# 生成：scripts/build_evidence.py（evidence_id / source_id / source_span / original_quote 不要手改）
+# 手填：field =「<字段组>/<项目>」，claim_scope = 五级之一
+# 空 field 或空 claim_scope 视为未登记，check_evidence.py 报 E。
+schema_version: 1
+kind: evidence-table
+ku_id: publications/van-doren-manual.md
+ku_type: publication
+doc_id: ch28-united-states
+independence_group: book_ch28-united-states
+evidence:
+- evidence_id: evd-van-doren-manual-001
+  field: 创作过程/转向
+  source_id: ch28-united-states
+  source_span: L456
+  original_quote: 8年后，当哈罗德·凡·杜伦出版《工业设计：实用手册》时，这种职业已经从浪漫阶段变得与制造过程结合更加紧密。
+  claim_scope: basic_fact
+  accessed_date: null
+- evidence_id: evd-van-doren-manual-002
+  field: 创作过程/背景
+  source_id: ch28-united-states
+  source_span: L456
+  original_quote: 凡·杜伦在成为设计师之前，曾经担任博物馆助理总监和美术总监，他对纯艺术并不陌生，但是他通过将大批量制造和销售竞争定义为雇佣设计师的两个最重要的理由，小心翼翼地适应商业化的格调。
+  claim_scope: basic_fact
+  accessed_date: null

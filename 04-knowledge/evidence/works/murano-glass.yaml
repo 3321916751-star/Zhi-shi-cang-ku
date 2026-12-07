@@ -1,0 +1,32 @@
+# 证据表 · murano-glass
+# 生成：scripts/build_evidence.py（evidence_id / source_id / source_span / original_quote 不要手改）
+# 手填：field =「<字段组>/<项目>」，claim_scope = 五级之一
+# 空 field 或空 claim_scope 视为未登记，check_evidence.py 报 E。
+schema_version: 1
+kind: evidence-table
+ku_id: works/murano-glass.md
+ku_type: work
+doc_id: ch06-renaissance-ottoman
+independence_group: book_ch06-renaissance-ottoman
+evidence:
+- evidence_id: evd-murano-glass-001
+  field: 基本信息/地位
+  source_id: ch06-renaissance-ottoman
+  source_span: L78
+  original_quote: 除了家具设计以外，意大利在玻璃物品的设计和生产上也相当出众。
+  claim_scope: source_claim
+  accessed_date: null
+- evidence_id: evd-murano-glass-002
+  field: 评价与研究/产业规模
+  source_id: ch06-renaissance-ottoman
+  source_span: L80
+  original_quote: 到16世纪末，在慕拉诺的七千多人口中，几乎有半数人都参与到了玻璃品制作中。
+  claim_scope: basic_fact
+  accessed_date: null
+- evidence_id: evd-murano-glass-003
+  field: 创作过程/风格演变
+  source_id: ch06-renaissance-ottoman
+  source_span: L80
+  original_quote: 最初，阿拉伯玻璃器皿影响力很大，但是慕拉诺的玻璃匠在16世纪研发出了自己的特色式样；形体轻盈、色彩应用生动、装饰内容相当丰富，如花、海马、龙等。
+  claim_scope: source_claim
+  accessed_date: null

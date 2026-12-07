@@ -1,0 +1,39 @@
+# 证据表 · dreyfuss-ge-refrigerator
+# 生成：scripts/build_evidence.py（evidence_id / source_id / source_span / original_quote 不要手改）
+# 手填：field =「<字段组>/<项目>」，claim_scope = 五级之一
+# 空 field 或空 claim_scope 视为未登记，check_evidence.py 报 E。
+schema_version: 1
+kind: evidence-table
+ku_id: works/dreyfuss-ge-refrigerator.md
+ku_type: work
+doc_id: ch28-united-states
+independence_group: book_ch28-united-states
+evidence:
+- evidence_id: evd-dreyfuss-ge-refrigerator-001
+  field: 创作过程/方法
+  source_id: ch28-united-states
+  source_span: L314
+  original_quote: 亨利·德雷夫斯在贝尔·盖迪斯开设事务所一年后的1928年也创办了自己的事务所，20世纪30年代末他设计的火车机车上也采用了流线型，但他只在早期的产品设计中用到它，后来取而代之的是通过分析产品的整体改进需求来开展设计。
+  claim_scope: basic_fact
+  accessed_date: null
+- evidence_id: evd-dreyfuss-ge-refrigerator-002
+  field: 创作过程/方法
+  source_id: ch28-united-states
+  source_span: L314
+  original_quote: 值得注意的是，这些著名的顾问设计师最初主要因为重新设计现有的产品而出名，并不是创造新产品。
+  claim_scope: basic_fact
+  accessed_date: null
+- evidence_id: evd-dreyfuss-ge-refrigerator-003
+  field: 创作过程/旧设计
+  source_id: ch28-united-states
+  source_span: L314
+  original_quote: 冰箱以前的设计师将冷凝器放在顶部，作为一个不可替代的标记，即使1930年GE公司聘用贝尔·盖迪斯改进设计，也不能说服公司改变这一点。
+  claim_scope: basic_fact
+  accessed_date: null
+- evidence_id: evd-dreyfuss-ge-refrigerator-004
+  field: 创作过程/新设计
+  source_id: ch28-united-states
+  source_span: L314
+  original_quote: 1933年德雷夫斯成为GE公司的顾问设计师时，这家公司准备有所改变，德雷夫斯事务所创造了一种清洁的“白盒子”，冷凝器被隐藏起来，来自传统座椅设计的腿被取消。
+  claim_scope: basic_fact
+  accessed_date: null

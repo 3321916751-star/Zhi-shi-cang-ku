@@ -1,0 +1,3184 @@
+doc_id: ch16-asia-africa-preindustrial
+generated_by: scripts/scan_candidates.py
+rule: 词形信号只用于召回；type_hint 不构成类型判断，见 decisions.yaml
+counts:
+  candidates: 205
+candidates:
+- name: 手工业
+  name_en: ''
+  names_in_text:
+  - 手工业
+  type_hint: procedure
+  hint_by:
+  - 词尾「工业」
+  segments:
+  - c16.s02.p09
+  - c16.s03.p06
+  - c16.s03.p08
+  lines:
+  - 43
+  - 75
+  - 86
+  sample_sentence: 通过把印度广大以村落为基础的农业生产者与港口城市相连接，铁路加速了从印度榨取原料的步伐。
+  mentions: 5
+  status: candidate
+  figures: []
+- name: 爪哇岛
+  name_en: ''
+  names_in_text:
+  - 爪哇岛
+  type_hint: place
+  hint_by:
+  - 地名后缀「岛」
+  segments:
+  - c16.s12.p02
+  - c16.s12.p03
+  - c16.s12.p04
+  lines:
+  - 251
+  - 253
+  - 255
+  sample_sentence: 荷兰在印度群岛开采资源的方式，尤其在爪哇岛，是一种被称作“耕作制度”（Cultivation System）的机制。
+  mentions: 4
+  status: candidate
+  figures: []
+- name: 印度手工业
+  name_en: ''
+  names_in_text:
+  - 印度手工业
+  type_hint: procedure
+  hint_by:
+  - 词尾「工业」
+  segments:
+  - c16.s03.p06
+  - c16.s03.p08
+  - c16.s05.p01
+  lines:
+  - 75
+  - 86
+  - 111
+  sample_sentence: 吉卜林是《印度艺术与工业周刊》（Journal of Indian Art and Industry）的创刊人和编辑，这一杂志于1886年在伦敦出版发行，是印度
+  mentions: 3
+  status: candidate
+  figures: []
+- name: 东印度群岛
+  name_en: ''
+  names_in_text:
+  - 东印度群岛
+  type_hint: place
+  hint_by:
+  - 地名后缀「岛」
+  segments:
+  - c16.s01.p02
+  - c16.s12.p03
+  lines:
+  - 10
+  - 253
+  sample_sentence: 本着对原材料的渴望，越来越多的西方国家把目光转向世界其他欠发达地区，希望能持续刺激国内工业并满足本土市场的需求。
+  mentions: 2
+  status: candidate
+  figures: []
+- name: 印度工业
+  name_en: ''
+  names_in_text:
+  - 印度工业
+  type_hint: procedure
+  hint_by:
+  - 词尾「工业」
+  segments:
+  - c16.s03.p07
+  - c16.s05.p04
+  lines:
+  - 84
+  - 117
+  sample_sentence: 印度手工技术教育的帝国主义政策通过乔治·伯德伍德（George Birdwood, 1832—1917年）爵士的思想理念得到强化，伯德伍德是亨利·科尔交际圈中的
+  mentions: 2
+  status: candidate
+  figures: []
+- name: 印度群岛
+  name_en: ''
+  names_in_text:
+  - 印度群岛
+  type_hint: place
+  hint_by:
+  - 地名后缀「岛」
+  segments:
+  - c16.s12.p02
+  - c16.s12.p04
+  lines:
+  - 251
+  - 255
+  sample_sentence: 荷兰在印度群岛开采资源的方式，尤其在爪哇岛，是一种被称作“耕作制度”（Cultivation System）的机制。
+  mentions: 2
+  status: candidate
+  figures: []
+- name: 殖民文化
+  name_en: ''
+  names_in_text:
+  - 殖民文化
+  type_hint: procedure
+  hint_by:
+  - 词尾「文化」
+  segments:
+  - c16.s04.p02
+  - c16.s15.p03
+  lines:
+  - 96
+  - 295
+  sample_sentence: 对印度本土匠人装饰技巧的推崇是基于保护印度传统文化完整性的一种发自本心的愿望，但是相同的态度也比较容易适用于殖民文化与印度文明展会的宣传，这一展会于1886年在
+  mentions: 2
+  status: candidate
+  figures: []
+- name: 科学工业
+  name_en: ''
+  names_in_text:
+  - 科学工业
+  type_hint: procedure
+  hint_by:
+  - 词尾「工业」
+  - 引号内术语
+  segments:
+  - c16.s05.p04
+  lines:
+  - 117
+  sample_sentence: 比如在1886年，孟加拉地质学家帕拉马森纳·博斯（Pramathanath Bose, 1855—1935年）出版了一本小册子，其内容包括呼吁孟加拉提供更好的技
+  mentions: 2
+  status: candidate
+  figures: []
+- name: 群岛
+  name_en: ''
+  names_in_text:
+  - 群岛
+  type_hint: place
+  hint_by:
+  - 地名后缀「岛」
+  segments:
+  - c16.s12.p01
+  - c16.s12.p02
+  lines:
+  - 249
+  - 251
+  sample_sentence: 1815年，荷兰在拿破仑战争后重获荷属东印度群岛的控制权，荷兰政府恢复了与该地区的长期交往，这段历史可追溯至17世纪早期，当时荷兰东印度公司获得了该地区的特许执
+  mentions: 2
+  status: candidate
+  figures: []
+- name: 联邦
+  name_en: ''
+  names_in_text:
+  - 联邦
+  type_hint: place
+  hint_by:
+  - 地名后缀「邦」
+  segments:
+  - c16.s11.p01
+  - c16.s11.p03
+  lines:
+  - 241
+  - 245
+  sample_sentence: 法国传教士自18世纪起开始在越南传教。
+  mentions: 2
+  status: candidate
+  figures: []
+- name: 苏门答腊岛
+  name_en: ''
+  names_in_text:
+  - 苏门答腊岛
+  type_hint: place
+  hint_by:
+  - 地名后缀「岛」
+  segments:
+  - c16.s12.p02
+  - c16.s12.p03
+  lines:
+  - 251
+  - 253
+  sample_sentence: 荷兰在印度群岛开采资源的方式，尤其在爪哇岛，是一种被称作“耕作制度”（Cultivation System）的机制。
+  mentions: 2
+  status: candidate
+  figures: []
+- name: 英国工业
+  name_en: ''
+  names_in_text:
+  - 英国工业
+  type_hint: procedure
+  hint_by:
+  - 词尾「工业」
+  segments:
+  - c16.s02.p01
+  - c16.s02.p09
+  lines:
+  - 20
+  - 43
+  sample_sentence: 在 1851 年英国伦敦水晶宫博览会上，亨 利·科尔（Henry Cole）计划把英属殖民地展示成英国自然资源的巨型贮藏库。
+  mentions: 2
+  status: candidate
+  figures: []
+- name: Basantak
+  name_en: ''
+  names_in_text:
+  - Basantak
+  type_hint: work
+  hint_by:
+  - 图版图16.06
+  segments: []
+  lines:
+  - 157
+  sample_sentence: Basantak, 插图, 1874 年。
+  mentions: 1
+  status: candidate
+  figures:
+  - 图16.06
+- name: Indian
+  name_en: ''
+  names_in_text:
+  - Indian
+  type_hint: term
+  hint_by:
+  - 引号内术语
+  segments:
+  - c16.s15.p01
+  lines:
+  - 291
+  sample_sentence: 近几年世界博览会上的文献倾向于关注主要工业国家以外的参与者的作用，包括殖民地和其他领土的帝国。
+  mentions: 1
+  status: candidate
+  figures: []
+- name: ·怀特
+  name_en: Matthew Digby Wyatt
+  names_in_text:
+  - ·怀特
+  - Matthew Digby Wyatt
+  type_hint: person
+  hint_by:
+  - 中文名+括号英文名
+  segments:
+  - c16.s02.p14
+  lines:
+  - 61
+  sample_sentence: '度装饰美学向国际化促进的职责由几个印度狂热分子接替，包括亨利·科尔和他的社交圈子，还有欧文·琼斯（Owen Jones）、马修·迪格 比·怀特（Matthew '
+  mentions: 1
+  status: candidate
+  figures: []
+- name: 《1851年世博会：新的跨学科论文》
+  name_en: ''
+  names_in_text:
+  - 《1851年世博会：新的跨学科论文》
+  type_hint: publication
+  hint_by:
+  - 书名号
+  segments:
+  - c16.s15.p01
+  lines:
+  - 291
+  sample_sentence: 近几年世界博览会上的文献倾向于关注主要工业国家以外的参与者的作用，包括殖民地和其他领土的帝国。
+  mentions: 1
+  status: candidate
+  figures: []
+- name: 《1851年展览会：展览国家》
+  name_en: ''
+  names_in_text:
+  - 《1851年展览会：展览国家》
+  type_hint: publication
+  hint_by:
+  - 书名号
+  segments:
+  - c16.s15.p01
+  lines:
+  - 291
+  sample_sentence: 近几年世界博览会上的文献倾向于关注主要工业国家以外的参与者的作用，包括殖民地和其他领土的帝国。
+  mentions: 1
+  status: candidate
+  figures: []
+- name: 《1883斋浦尔展》
+  name_en: ''
+  names_in_text:
+  - 《1883斋浦尔展》
+  type_hint: publication
+  hint_by:
+  - 书名号
+  segments:
+  - c16.s15.p02
+  lines:
+  - 293
+  sample_sentence: 'Mathur）的《印度的设计：殖民历史和文化展示》（India by Design: Colonial History and Cultural Display'
+  mentions: 1
+  status: candidate
+  figures: []
+- name: 《NégriPub:广告中的黑人形象》
+  name_en: ''
+  names_in_text:
+  - 《NégriPub:广告中的黑人形象》
+  type_hint: publication
+  hint_by:
+  - 书名号
+  segments:
+  - c16.s15.p03
+  lines:
+  - 295
+  sample_sentence: Policy and Development of India, 1848—1939）。
+  mentions: 1
+  status: candidate
+  figures: []
+- name: 《“众神的照片”：印度的印刷形象与政治斗争》
+  name_en: ''
+  names_in_text:
+  - 《“众神的照片”：印度的印刷形象与政治斗争》
+  type_hint: publication
+  hint_by:
+  - 书名号
+  segments:
+  - c16.s15.p02
+  lines:
+  - 293
+  sample_sentence: 'Mathur）的《印度的设计：殖民历史和文化展示》（India by Design: Colonial History and Cultural Display'
+  mentions: 1
+  status: candidate
+  figures: []
+- name: 《一个世纪的泰国平面设计》
+  name_en: ''
+  names_in_text:
+  - 《一个世纪的泰国平面设计》
+  type_hint: publication
+  hint_by:
+  - 书名号
+  segments:
+  - c16.s15.p03
+  lines:
+  - 295
+  sample_sentence: Policy and Development of India, 1848—1939）。
+  mentions: 1
+  status: candidate
+  figures: []
+- name: 《从瓜廖尔不知去往何处的南肯辛顿网关》
+  name_en: ''
+  names_in_text:
+  - 《从瓜廖尔不知去往何处的南肯辛顿网关》
+  type_hint: publication
+  hint_by:
+  - 书名号
+  segments:
+  - c16.s15.p02
+  lines:
+  - 293
+  sample_sentence: 'Mathur）的《印度的设计：殖民历史和文化展示》（India by Design: Colonial History and Cultural Display'
+  mentions: 1
+  status: candidate
+  figures: []
+- name: 《伦敦新闻画报》
+  name_en: ''
+  names_in_text:
+  - 《伦敦新闻画报》
+  type_hint: publication
+  hint_by:
+  - 书名号
+  segments:
+  - c16.s09.p01
+  lines:
+  - 222
+  sample_sentence: 对欧洲制造商们来说，非洲被当作推销消费品增添异域风格的背景。
+  mentions: 1
+  status: candidate
+  figures: []
+- name: 《伦敦时报》
+  name_en: ''
+  names_in_text:
+  - 《伦敦时报》
+  type_hint: publication
+  hint_by:
+  - 书名号
+  segments:
+  - c16.s04.p03
+  lines:
+  - 107
+  sample_sentence: 会展中的印度展区使用木雕屏风和取材于印度不同地方的建筑材料作为装饰，约翰·洛克伍德·吉卜林召集了一个团队来完成这部分的工作。
+  mentions: 1
+  status: candidate
+  figures: []
+- name: 《加尔各答公报》
+  name_en: ''
+  names_in_text:
+  - 《加尔各答公报》
+  type_hint: publication
+  hint_by:
+  - 书名号
+  segments:
+  - c16.s06.p01
+  lines:
+  - 125
+  sample_sentence: 由于印度语音和文字的多样性，各地区用于不同语言的金属印刷就产生了。
+  mentions: 1
+  status: candidate
+  figures: []
+- name: 《印刷的影响力：殖民地社会的通俗出版与语言文化》
+  name_en: ''
+  names_in_text:
+  - 《印刷的影响力：殖民地社会的通俗出版与语言文化》
+  type_hint: publication
+  hint_by:
+  - 书名号
+  segments:
+  - c16.s15.p01
+  lines:
+  - 291
+  sample_sentence: 近几年世界博览会上的文献倾向于关注主要工业国家以外的参与者的作用，包括殖民地和其他领土的帝国。
+  mentions: 1
+  status: candidate
+  figures: []
+- name: 《印度喧闹》
+  name_en: ''
+  names_in_text:
+  - 《印度喧闹》
+  type_hint: publication
+  hint_by:
+  - 书名号
+  segments:
+  - c16.s06.p08
+  lines:
+  - 139
+  sample_sentence: 面向印度读者的出版物是由为英国殖民统 治者出版作品的群体来完成的。
+  mentions: 1
+  status: candidate
+  figures: []
+- name: 《印度国家主导的经济政策，1880—1905年》
+  name_en: ''
+  names_in_text:
+  - 《印度国家主导的经济政策，1880—1905年》
+  type_hint: publication
+  hint_by:
+  - 书名号
+  segments:
+  - c16.s15.p02
+  lines:
+  - 293
+  sample_sentence: 'Mathur）的《印度的设计：殖民历史和文化展示》（India by Design: Colonial History and Cultural Display'
+  mentions: 1
+  status: candidate
+  figures: []
+- name: 《印度殖民地的艺术与民族主义，1850—1922年：西方取向》
+  name_en: ''
+  names_in_text:
+  - 《印度殖民地的艺术与民族主义，1850—1922年：西方取向》
+  type_hint: publication
+  hint_by:
+  - 书名号
+  segments:
+  - c16.s15.p02
+  lines:
+  - 293
+  sample_sentence: 'Mathur）的《印度的设计：殖民历史和文化展示》（India by Design: Colonial History and Cultural Display'
+  mentions: 1
+  status: candidate
+  figures: []
+- name: 《印度潘趣》
+  name_en: ''
+  names_in_text:
+  - 《印度潘趣》
+  type_hint: publication
+  hint_by:
+  - 书名号
+  segments:
+  - c16.s06.p08
+  lines:
+  - 139
+  sample_sentence: 面向印度读者的出版物是由为英国殖民统 治者出版作品的群体来完成的。
+  mentions: 1
+  status: candidate
+  figures: []
+- name: 《印度的工业艺术》
+  name_en: ''
+  names_in_text:
+  - 《印度的工业艺术》
+  type_hint: publication
+  hint_by:
+  - 书名号
+  segments:
+  - c16.s03.p07
+  lines:
+  - 84
+  sample_sentence: 印度手工技术教育的帝国主义政策通过乔治·伯德伍德（George Birdwood, 1832—1917年）爵士的思想理念得到强化，伯德伍德是亨利·科尔交际圈中的
+  mentions: 1
+  status: candidate
+  figures: []
+- name: 《印度的经济政策与发展，1848—1939年》
+  name_en: ''
+  names_in_text:
+  - 《印度的经济政策与发展，1848—1939年》
+  type_hint: publication
+  hint_by:
+  - 书名号
+  segments:
+  - c16.s15.p02
+  lines:
+  - 293
+  sample_sentence: 'Mathur）的《印度的设计：殖民历史和文化展示》（India by Design: Colonial History and Cultural Display'
+  mentions: 1
+  status: candidate
+  figures: []
+- name: 《印度的设计：殖民历史和文化展示》
+  name_en: ''
+  names_in_text:
+  - 《印度的设计：殖民历史和文化展示》
+  type_hint: publication
+  hint_by:
+  - 书名号
+  segments:
+  - c16.s15.p02
+  lines:
+  - 293
+  sample_sentence: 'Mathur）的《印度的设计：殖民历史和文化展示》（India by Design: Colonial History and Cultural Display'
+  mentions: 1
+  status: candidate
+  figures: []
+- name: 《印度经济民族主义的兴起与发展》
+  name_en: ''
+  names_in_text:
+  - 《印度经济民族主义的兴起与发展》
+  type_hint: publication
+  hint_by:
+  - 书名号
+  segments:
+  - c16.s15.p02
+  lines:
+  - 293
+  sample_sentence: 'Mathur）的《印度的设计：殖民历史和文化展示》（India by Design: Colonial History and Cultural Display'
+  mentions: 1
+  status: candidate
+  figures: []
+- name: 《印度艺术与工业周刊》
+  name_en: ''
+  names_in_text:
+  - 《印度艺术与工业周刊》
+  type_hint: publication
+  hint_by:
+  - 书名号
+  segments:
+  - c16.s03.p06
+  lines:
+  - 75
+  sample_sentence: 吉卜林是《印度艺术与工业周刊》（Journal of Indian Art and Industry）的创刊人和编辑，这一杂志于1886年在伦敦出版发行，是印度
+  mentions: 1
+  status: candidate
+  figures: []
+- name: 《孟买报道》
+  name_en: ''
+  names_in_text:
+  - 《孟买报道》
+  type_hint: publication
+  hint_by:
+  - 书名号
+  segments:
+  - c16.s06.p01
+  lines:
+  - 125
+  sample_sentence: 由于印度语音和文字的多样性，各地区用于不同语言的金属印刷就产生了。
+  mentions: 1
+  status: candidate
+  figures: []
+- name: 《孟加拉公报》
+  name_en: ''
+  names_in_text:
+  - 《孟加拉公报》
+  type_hint: publication
+  hint_by:
+  - 书名号
+  segments:
+  - c16.s06.p01
+  lines:
+  - 125
+  sample_sentence: 由于印度语音和文字的多样性，各地区用于不同语言的金属印刷就产生了。
+  mentions: 1
+  status: candidate
+  figures: []
+- name: 《孟加拉的抵制英货运动，1903—1908年》
+  name_en: ''
+  names_in_text:
+  - 《孟加拉的抵制英货运动，1903—1908年》
+  type_hint: publication
+  hint_by:
+  - 书名号
+  segments:
+  - c16.s15.p03
+  lines:
+  - 295
+  sample_sentence: Policy and Development of India, 1848—1939）。
+  mentions: 1
+  status: candidate
+  figures: []
+- name: 《孟加拉的民族主义，约1850至1920年》
+  name_en: ''
+  names_in_text:
+  - 《孟加拉的民族主义，约1850至1920年》
+  type_hint: publication
+  hint_by:
+  - 书名号
+  segments:
+  - c16.s15.p01
+  lines:
+  - 291
+  sample_sentence: 近几年世界博览会上的文献倾向于关注主要工业国家以外的参与者的作用，包括殖民地和其他领土的帝国。
+  mentions: 1
+  status: candidate
+  figures: []
+- name: 《孟加拉语语法》
+  name_en: ''
+  names_in_text:
+  - 《孟加拉语语法》
+  type_hint: publication
+  hint_by:
+  - 书名号
+  segments:
+  - c16.s06.p02
+  lines:
+  - 127
+  sample_sentence: 早期铸入金属模版的印度字母表是孟加拉语。
+  mentions: 1
+  status: candidate
+  figures: []
+- name: 《展会中的帝国：从水晶宫到世界大战中的英国、印度和澳大利亚世博会》
+  name_en: ''
+  names_in_text:
+  - 《展会中的帝国：从水晶宫到世界大战中的英国、印度和澳大利亚世博会》
+  type_hint: publication
+  hint_by:
+  - 书名号
+  segments:
+  - c16.s15.p01
+  lines:
+  - 291
+  sample_sentence: 近几年世界博览会上的文献倾向于关注主要工业国家以外的参与者的作用，包括殖民地和其他领土的帝国。
+  mentions: 1
+  status: candidate
+  figures: []
+- name: 《德里速写集》
+  name_en: ''
+  names_in_text:
+  - 《德里速写集》
+  type_hint: publication
+  hint_by:
+  - 书名号
+  segments:
+  - c16.s06.p08
+  lines:
+  - 139
+  sample_sentence: 面向印度读者的出版物是由为英国殖民统 治者出版作品的群体来完成的。
+  mentions: 1
+  status: candidate
+  figures: []
+- name: 《摩诃婆罗多》
+  name_en: ''
+  names_in_text:
+  - 《摩诃婆罗多》
+  type_hint: publication
+  hint_by:
+  - 书名号
+  segments:
+  - c16.s06.p11
+  lines:
+  - 164
+  sample_sentence: 神话绘画最著名的艺术家是拉亚·拉维·瓦尔玛（Raja Ravi Varma, 1848—1906年）。
+  mentions: 1
+  status: candidate
+  figures: []
+- name: 《新“印度”艺术的创作：艺术家、美学》
+  name_en: ''
+  names_in_text:
+  - 《新“印度”艺术的创作：艺术家、美学》
+  type_hint: publication
+  hint_by:
+  - 书名号
+  segments:
+  - c16.s15.p01
+  lines:
+  - 291
+  sample_sentence: 近几年世界博览会上的文献倾向于关注主要工业国家以外的参与者的作用，包括殖民地和其他领土的帝国。
+  mentions: 1
+  status: candidate
+  figures: []
+- name: 《曼谷记录者》
+  name_en: ''
+  names_in_text:
+  - 《曼谷记录者》
+  type_hint: publication
+  hint_by:
+  - 书名号
+  segments:
+  - c16.s13.p03
+  lines:
+  - 270
+  sample_sentence: 如同很多非工业化西方国家一样，宗教传教士建立了暹罗的第一个出版社。
+  mentions: 1
+  status: candidate
+  figures: []
+- name: 《梵文语法》
+  name_en: ''
+  names_in_text:
+  - 《梵文语法》
+  type_hint: publication
+  hint_by:
+  - 书名号
+  segments:
+  - c16.s06.p03
+  lines:
+  - 129
+  sample_sentence: 同年，东印度公司成立了自己的出版社。
+  mentions: 1
+  status: candidate
+  figures: []
+- name: 《梵语语法》
+  name_en: ''
+  names_in_text:
+  - 《梵语语法》
+  type_hint: publication
+  hint_by:
+  - 书名号
+  segments:
+  - c16.s06.p03
+  lines:
+  - 129
+  sample_sentence: 同年，东印度公司成立了自己的出版社。
+  mentions: 1
+  status: candidate
+  figures: []
+- name: 《沙坤塔拉的诞生》
+  name_en: ''
+  names_in_text:
+  - 《沙坤塔拉的诞生》
+  type_hint: publication
+  hint_by:
+  - 书名号
+  segments:
+  - c16.s06.p11
+  lines:
+  - 164
+  sample_sentence: 神话绘画最著名的艺术家是拉亚·拉维·瓦尔玛（Raja Ravi Varma, 1848—1906年）。
+  mentions: 1
+  status: candidate
+  figures: []
+- name: 《泰式语法》
+  name_en: ''
+  names_in_text:
+  - 《泰式语法》
+  type_hint: publication
+  hint_by:
+  - 书名号
+  segments:
+  - c16.s13.p03
+  lines:
+  - 270
+  sample_sentence: 如同很多非工业化西方国家一样，宗教传教士建立了暹罗的第一个出版社。
+  mentions: 1
+  status: candidate
+  figures: []
+- name: 《皇家亚洲学会》
+  name_en: ''
+  names_in_text:
+  - 《皇家亚洲学会》
+  type_hint: publication
+  hint_by:
+  - 书名号
+  segments:
+  - c16.s15.p02
+  lines:
+  - 293
+  sample_sentence: 'Mathur）的《印度的设计：殖民历史和文化展示》（India by Design: Colonial History and Cultural Display'
+  mentions: 1
+  status: candidate
+  figures: []
+- name: 《皇家公报》
+  name_en: ''
+  names_in_text:
+  - 《皇家公报》
+  type_hint: publication
+  hint_by:
+  - 书名号
+  segments:
+  - c16.s13.p04
+  lines:
+  - 272
+  sample_sentence: 国王拉玛四世，也被称为蒙固王（King Mongkut），自1851年至1868年间统治暹罗，对西方的观念和现代化表现出特有的兴趣，在统治期间，他鼓励很多书籍和
+  mentions: 1
+  status: candidate
+  figures: []
+- name: 《短暂的回顾：通用博览会，伟大的展览和世博会，1851—1939年》
+  name_en: ''
+  names_in_text:
+  - 《短暂的回顾：通用博览会，伟大的展览和世博会，1851—1939年》
+  type_hint: publication
+  hint_by:
+  - 书名号
+  segments:
+  - c16.s15.p01
+  lines:
+  - 291
+  sample_sentence: 近几年世界博览会上的文献倾向于关注主要工业国家以外的参与者的作用，包括殖民地和其他领土的帝国。
+  mentions: 1
+  status: candidate
+  figures: []
+- name: 《维多利亚时期英国的商品文化：广告与眼镜，1851—1914年》
+  name_en: ''
+  names_in_text:
+  - 《维多利亚时期英国的商品文化：广告与眼镜，1851—1914年》
+  type_hint: publication
+  hint_by:
+  - 书名号
+  segments:
+  - c16.s15.p03
+  lines:
+  - 295
+  sample_sentence: Policy and Development of India, 1848—1939）。
+  mentions: 1
+  status: candidate
+  figures: []
+- name: 《英国1500—1900时期的文学研究》
+  name_en: ''
+  names_in_text:
+  - 《英国1500—1900时期的文学研究》
+  type_hint: publication
+  hint_by:
+  - 书名号
+  segments:
+  - c16.s15.p02
+  lines:
+  - 293
+  sample_sentence: 'Mathur）的《印度的设计：殖民历史和文化展示》（India by Design: Colonial History and Cultural Display'
+  mentions: 1
+  status: candidate
+  figures: []
+- name: 《适合英国制造业需要的印度原材料》
+  name_en: ''
+  names_in_text:
+  - 《适合英国制造业需要的印度原材料》
+  type_hint: publication
+  hint_by:
+  - 书名号
+  segments:
+  - c16.s03.p02
+  lines:
+  - 67
+  sample_sentence: 1839年，佛德瑞克·柯本（Frederick Corbyn，生卒年不详）成立了加尔各答力学研究所和艺术学校（Calcutta Mechanics' Insti
+  mentions: 1
+  status: candidate
+  figures: []
+- name: 《非洲与国际经济，1800—1960年：撒哈拉南部非洲近代经济史导论》
+  name_en: ''
+  names_in_text:
+  - 《非洲与国际经济，1800—1960年：撒哈拉南部非洲近代经济史导论》
+  type_hint: publication
+  hint_by:
+  - 书名号
+  segments:
+  - c16.s15.p03
+  lines:
+  - 295
+  sample_sentence: Policy and Development of India, 1848—1939）。
+  mentions: 1
+  status: candidate
+  figures: []
+- name: 《非洲家具和家居物品》
+  name_en: ''
+  names_in_text:
+  - 《非洲家具和家居物品》
+  type_hint: publication
+  hint_by:
+  - 书名号
+  segments:
+  - c16.s15.p03
+  lines:
+  - 295
+  sample_sentence: Policy and Development of India, 1848—1939）。
+  mentions: 1
+  status: candidate
+  figures: []
+- name: 《非洲经济史：内部发展与外部依赖》
+  name_en: ''
+  names_in_text:
+  - 《非洲经济史：内部发展与外部依赖》
+  type_hint: publication
+  hint_by:
+  - 书名号
+  segments:
+  - c16.s15.p03
+  lines:
+  - 295
+  sample_sentence: Policy and Development of India, 1848—1939）。
+  mentions: 1
+  status: candidate
+  figures: []
+- name: 《饱受诟病的怪物：欧洲历史对印度艺术的反应》
+  name_en: ''
+  names_in_text:
+  - 《饱受诟病的怪物：欧洲历史对印度艺术的反应》
+  type_hint: publication
+  hint_by:
+  - 书名号
+  segments:
+  - c16.s15.p02
+  lines:
+  - 293
+  sample_sentence: 'Mathur）的《印度的设计：殖民历史和文化展示》（India by Design: Colonial History and Cultural Display'
+  mentions: 1
+  status: candidate
+  figures: []
+- name: 《马太福音》
+  name_en: ''
+  names_in_text:
+  - 《马太福音》
+  type_hint: publication
+  hint_by:
+  - 书名号
+  segments:
+  - c16.s06.p03
+  lines:
+  - 129
+  sample_sentence: 同年，东印度公司成立了自己的出版社。
+  mentions: 1
+  status: candidate
+  figures: []
+- name: 《马德拉斯快递》
+  name_en: ''
+  names_in_text:
+  - 《马德拉斯快递》
+  type_hint: publication
+  hint_by:
+  - 书名号
+  segments:
+  - c16.s06.p01
+  lines:
+  - 125
+  sample_sentence: 由于印度语音和文字的多样性，各地区用于不同语言的金属印刷就产生了。
+  mentions: 1
+  status: candidate
+  figures: []
+- name: 一地区
+  name_en: ''
+  names_in_text:
+  - 一地区
+  type_hint: place
+  hint_by:
+  - 地名后缀「地区」
+  segments:
+  - c16.s11.p02
+  lines:
+  - 243
+  sample_sentence: 法国在它的亚洲殖民地上施加了非常严酷的统治。
+  mentions: 1
+  status: candidate
+  figures: []
+- name: 一理念通过约瑟夫·帕克斯顿
+  name_en: Joseph Paxton
+  names_in_text:
+  - 一理念通过约瑟夫·帕克斯顿
+  - Joseph Paxton
+  type_hint: person
+  hint_by:
+  - 中文名+括号英文名
+  segments:
+  - c16.s02.p01
+  lines:
+  - 20
+  sample_sentence: 在 1851 年英国伦敦水晶宫博览会上，亨 利·科尔（Henry Cole）计划把英属殖民地展示成英国自然资源的巨型贮藏库。
+  mentions: 1
+  status: candidate
+  figures: []
+- name: 世纪非洲物质文化
+  name_en: ''
+  names_in_text:
+  - 世纪非洲物质文化
+  type_hint: procedure
+  hint_by:
+  - 词尾「文化」
+  segments:
+  - c16.s15.p03
+  lines:
+  - 295
+  sample_sentence: Policy and Development of India, 1848—1939）。
+  mentions: 1
+  status: candidate
+  figures: []
+- name: 乔什
+  name_en: G.V.Joshi
+  names_in_text:
+  - 乔什
+  - G.V.Joshi
+  type_hint: person
+  hint_by:
+  - 中文名+括号英文名+生卒年1851—1911
+  segments:
+  - c16.s05.p03
+  lines:
+  - 115
+  sample_sentence: 1872年，印度改革者、后来印度国会的创立者加斯提斯·买哈德·歌韦德·拉内德（Justice Mahadev Govind Ranade, 1842—1901年
+  mentions: 1
+  status: candidate
+  figures: []
+- name: 亨利·戴斯
+  name_en: Henry Dyce
+  names_in_text:
+  - 亨利·戴斯
+  - Henry Dyce
+  type_hint: person
+  hint_by:
+  - 中文名+括号英文名
+  segments:
+  - c16.s02.p14
+  lines:
+  - 61
+  sample_sentence: '度装饰美学向国际化促进的职责由几个印度狂热分子接替，包括亨利·科尔和他的社交圈子，还有欧文·琼斯（Owen Jones）、马修·迪格 比·怀特（Matthew '
+  mentions: 1
+  status: candidate
+  figures: []
+- name: 亨利·莫顿·斯坦利与马克沁机枪
+  name_en: ''
+  names_in_text:
+  - 亨利·莫顿·斯坦利与马克沁机枪
+  type_hint: work
+  hint_by:
+  - 图版图16.09
+  segments: []
+  lines:
+  - 199
+  sample_sentence: 亨利·莫顿·斯坦利与马克沁机枪，非洲，1887 年。版权信息：Imagestate Media Partners Limited-Impact Photos/A
+  mentions: 1
+  status: candidate
+  figures:
+  - 图16.09
+- name: 以朱拉隆功国王为主题的巧克力广告
+  name_en: ''
+  names_in_text:
+  - 以朱拉隆功国王为主题的巧克力广告
+  type_hint: work
+  hint_by:
+  - 图版图16.12
+  segments: []
+  lines:
+  - 284
+  sample_sentence: 以朱拉隆功国王为主题的巧克力广告，约 1868 年。
+  mentions: 1
+  status: candidate
+  figures:
+  - 图16.12
+- name: 保护印度传统文化
+  name_en: ''
+  names_in_text:
+  - 保护印度传统文化
+  type_hint: procedure
+  hint_by:
+  - 词尾「文化」
+  segments:
+  - c16.s04.p02
+  lines:
+  - 96
+  sample_sentence: 对印度本土匠人装饰技巧的推崇是基于保护印度传统文化完整性的一种发自本心的愿望，但是相同的态度也比较容易适用于殖民文化与印度文明展会的宣传，这一展会于1886年在
+  mentions: 1
+  status: candidate
+  figures: []
+- name: 保持本土文化
+  name_en: ''
+  names_in_text:
+  - 保持本土文化
+  type_hint: procedure
+  hint_by:
+  - 词尾「文化」
+  segments:
+  - c16.s15.p03
+  lines:
+  - 295
+  sample_sentence: Policy and Development of India, 1848—1939）。
+  mentions: 1
+  status: candidate
+  figures: []
+- name: 保罗·杜梅
+  name_en: Paul Doumer
+  names_in_text:
+  - 保罗·杜梅
+  - Paul Doumer
+  type_hint: person
+  hint_by:
+  - 中文名+括号英文名+生卒年1837—1932
+  segments:
+  - c16.s11.p02
+  lines:
+  - 243
+  sample_sentence: 法国在它的亚洲殖民地上施加了非常严酷的统治。
+  mentions: 1
+  status: candidate
+  figures: []
+- name: 保罗·格林哈尔希
+  name_en: Paul Greenhalgh
+  names_in_text:
+  - 保罗·格林哈尔希
+  - Paul Greenhalgh
+  type_hint: person
+  hint_by:
+  - 中文名+括号英文名
+  segments:
+  - c16.s15.p01
+  lines:
+  - 291
+  sample_sentence: 近几年世界博览会上的文献倾向于关注主要工业国家以外的参与者的作用，包括殖民地和其他领土的帝国。
+  mentions: 1
+  status: candidate
+  figures: []
+- name: 克洛德列里尔
+  name_en: Anne-Claude Lelieur
+  names_in_text:
+  - 克洛德列里尔
+  - Anne-Claude Lelieur
+  type_hint: person
+  hint_by:
+  - 中文名+括号英文名
+  segments:
+  - c16.s15.p03
+  lines:
+  - 295
+  sample_sentence: Policy and Development of India, 1848—1939）。
+  mentions: 1
+  status: candidate
+  figures: []
+- name: 克里斯托弗·平尼
+  name_en: Christopher Pinney
+  names_in_text:
+  - 克里斯托弗·平尼
+  - Christopher Pinney
+  type_hint: person
+  hint_by:
+  - 中文名+括号英文名
+  segments:
+  - c16.s15.p02
+  lines:
+  - 293
+  sample_sentence: 'Mathur）的《印度的设计：殖民历史和文化展示》（India by Design: Colonial History and Cultural Display'
+  mentions: 1
+  status: candidate
+  figures: []
+- name: 关注主要工业
+  name_en: ''
+  names_in_text:
+  - 关注主要工业
+  type_hint: procedure
+  hint_by:
+  - 词尾「工业」
+  segments:
+  - c16.s15.p01
+  lines:
+  - 291
+  sample_sentence: 近几年世界博览会上的文献倾向于关注主要工业国家以外的参与者的作用，包括殖民地和其他领土的帝国。
+  mentions: 1
+  status: candidate
+  figures: []
+- name: 内森尼尔·布拉西·哈尔海德
+  name_en: Nathaniel Brassey Halhed
+  names_in_text:
+  - 内森尼尔·布拉西·哈尔海德
+  - Nathaniel Brassey Halhed
+  type_hint: person
+  hint_by:
+  - 中文名+括号英文名
+  segments:
+  - c16.s06.p02
+  lines:
+  - 127
+  sample_sentence: 早期铸入金属模版的印度字母表是孟加拉语。
+  mentions: 1
+  status: candidate
+  figures: []
+- name: 农耕技术
+  name_en: ''
+  names_in_text:
+  - 农耕技术
+  type_hint: procedure
+  hint_by:
+  - 词尾「技术」
+  segments:
+  - c16.s07.p06
+  lines:
+  - 206
+  sample_sentence: 非洲人对家庭用品的设计并未因为殖民而出现显著变化，在这段时期，传统形式、材料和技术仍被使用。
+  mentions: 1
+  status: candidate
+  figures: []
+- name: 凯里
+  name_en: Carey
+  names_in_text:
+  - 凯里
+  - Carey
+  type_hint: term
+  hint_by:
+  - 中文名+括号英文名
+  segments:
+  - c16.s06.p03
+  lines:
+  - 129
+  sample_sentence: 同年，东印度公司成立了自己的出版社。
+  mentions: 1
+  status: candidate
+  figures: []
+- name: 利·科尔
+  name_en: Henry Cole
+  names_in_text:
+  - 利·科尔
+  - Henry Cole
+  type_hint: person
+  hint_by:
+  - 中文名+括号英文名
+  segments:
+  - c16.s02.p01
+  lines:
+  - 20
+  sample_sentence: 在 1851 年英国伦敦水晶宫博览会上，亨 利·科尔（Henry Cole）计划把英属殖民地展示成英国自然资源的巨型贮藏库。
+  mentions: 1
+  status: candidate
+  figures: []
+- name: 加拉地质学家帕拉马森纳·博斯
+  name_en: Pramathanath Bose
+  names_in_text:
+  - 加拉地质学家帕拉马森纳·博斯
+  - Pramathanath Bose
+  type_hint: person
+  hint_by:
+  - 中文名+括号英文名+生卒年1855—1935
+  segments:
+  - c16.s05.p04
+  lines:
+  - 117
+  sample_sentence: 比如在1886年，孟加拉地质学家帕拉马森纳·博斯（Pramathanath Bose, 1855—1935年）出版了一本小册子，其内容包括呼吁孟加拉提供更好的技
+  mentions: 1
+  status: candidate
+  figures: []
+- name: 包括安迪塔·戈肖
+  name_en: Anindita Ghosh
+  names_in_text:
+  - 包括安迪塔·戈肖
+  - Anindita Ghosh
+  type_hint: person
+  hint_by:
+  - 中文名+括号英文名
+  segments:
+  - c16.s15.p01
+  lines:
+  - 291
+  sample_sentence: 近几年世界博览会上的文献倾向于关注主要工业国家以外的参与者的作用，包括殖民地和其他领土的帝国。
+  mentions: 1
+  status: candidate
+  figures: []
+- name: 卖给美国公理会差会
+  name_en: ABCFM
+  names_in_text:
+  - 卖给美国公理会差会
+  - ABCFM
+  type_hint: term
+  hint_by:
+  - 中文名+括号英文名
+  segments:
+  - c16.s13.p03
+  lines:
+  - 270
+  sample_sentence: 如同很多非工业化西方国家一样，宗教传教士建立了暹罗的第一个出版社。
+  mentions: 1
+  status: candidate
+  figures: []
+- name: 南非联邦
+  name_en: ''
+  names_in_text:
+  - 南非联邦
+  type_hint: place
+  hint_by:
+  - 地名后缀「邦」
+  segments:
+  - c16.s08.p02
+  lines:
+  - 216
+  sample_sentence: 至1850年，开普敦地区发展出一个富有的商户、资本家和农民阶层。
+  mentions: 1
+  status: candidate
+  figures: []
+- name: 印度
+  name_en: ''
+  names_in_text:
+  - 印度
+  type_hint: term
+  hint_by:
+  - 引号内术语
+  segments:
+  - c16.s15.p01
+  lines:
+  - 291
+  sample_sentence: 近几年世界博览会上的文献倾向于关注主要工业国家以外的参与者的作用，包括殖民地和其他领土的帝国。
+  mentions: 1
+  status: candidate
+  figures: []
+- name: 印度国民大会党
+  name_en: INC
+  names_in_text:
+  - 印度国民大会党
+  - INC
+  type_hint: term
+  hint_by:
+  - 中文名+括号英文名
+  segments:
+  - c16.s05.p05
+  lines:
+  - 119
+  sample_sentence: 民族主义运动已反对了英国自19世纪50年代一直存在的观念，1885年成立的印度国民大会党（INC）促成了一个组织的形成，可以通过改革创新为抵抗政策提供支持。
+  mentions: 1
+  status: candidate
+  figures: []
+- name: 印度实业家贾舍吉·吉吉拜
+  name_en: Jamshedji Jijibhai
+  names_in_text:
+  - 印度实业家贾舍吉·吉吉拜
+  - Jamshedji Jijibhai
+  type_hint: person
+  hint_by:
+  - 中文名+括号英文名+生卒年1798—1859
+  segments:
+  - c16.s03.p03
+  lines:
+  - 69
+  sample_sentence: 孟买的吉吉先生艺术与工业学校（Sir J. J. School of Art and Industry）是殖民统治时期最为 公众熟知的艺术院校之一，它由印度实业
+  mentions: 1
+  status: candidate
+  figures: []
+- name: 印度当地工业
+  name_en: ''
+  names_in_text:
+  - 印度当地工业
+  type_hint: procedure
+  hint_by:
+  - 词尾「工业」
+  segments:
+  - c16.s02.p07
+  lines:
+  - 39
+  sample_sentence: 铁路投入运营后不久，乘火车旅行受到了人们的广泛欢迎。
+  mentions: 1
+  status: candidate
+  figures: []
+- name: 印度手工技术
+  name_en: ''
+  names_in_text:
+  - 印度手工技术
+  type_hint: procedure
+  hint_by:
+  - 词尾「技术」
+  segments:
+  - c16.s03.p07
+  lines:
+  - 84
+  sample_sentence: 印度手工技术教育的帝国主义政策通过乔治·伯德伍德（George Birdwood, 1832—1917年）爵士的思想理念得到强化，伯德伍德是亨利·科尔交际圈中的
+  mentions: 1
+  status: candidate
+  figures: []
+- name: 印度提高工业
+  name_en: ''
+  names_in_text:
+  - 印度提高工业
+  type_hint: procedure
+  hint_by:
+  - 词尾「工业」
+  segments:
+  - c16.s03.p09
+  lines:
+  - 88
+  sample_sentence: 伯德伍德对印度原始工艺的拥护和对工厂流水线产品的抵触远远超出工艺美术运动发展进程的影响，即使他曾经与亨利·科尔的南肯辛顿社交圈密切相连，但实际已经与他们的主张相
+  mentions: 1
+  status: candidate
+  figures: []
+- name: 印度第一批工业
+  name_en: ''
+  names_in_text:
+  - 印度第一批工业
+  type_hint: procedure
+  hint_by:
+  - 词尾「工业」
+  segments:
+  - c16.s05.p03
+  lines:
+  - 115
+  sample_sentence: 1872年，印度改革者、后来印度国会的创立者加斯提斯·买哈德·歌韦德·拉内德（Justice Mahadev Govind Ranade, 1842—1901年
+  mentions: 1
+  status: candidate
+  figures: []
+- name: 印度许多地区
+  name_en: ''
+  names_in_text:
+  - 印度许多地区
+  type_hint: place
+  hint_by:
+  - 地名后缀「地区」
+  segments:
+  - c16.s04.p01
+  lines:
+  - 94
+  sample_sentence: 为了促进本土工艺的发展，斋浦尔的王公出资筹划了斋浦尔展览，展览于1883年举办，持续了两个月的时间。
+  mentions: 1
+  status: candidate
+  figures: []
+- name: 印度陶瓷工业
+  name_en: ''
+  names_in_text:
+  - 印度陶瓷工业
+  type_hint: procedure
+  hint_by:
+  - 词尾「工业」
+  segments:
+  - c16.s03.p10
+  lines:
+  - 90
+  sample_sentence: 斋浦尔是一个没有直接由英国统治的相对独立国家，一个截然不同的工艺发展方式在这里悄然开展。
+  mentions: 1
+  status: candidate
+  figures: []
+- name: 去工业化
+  name_en: ''
+  names_in_text:
+  - 去工业化
+  type_hint: term
+  hint_by:
+  - 引号内术语
+  segments:
+  - c16.s02.p09
+  lines:
+  - 43
+  sample_sentence: 通过把印度广大以村落为基础的农业生产者与港口城市相连接，铁路加速了从印度榨取原料的步伐。
+  mentions: 1
+  status: candidate
+  figures: []
+- name: 发展地方工业
+  name_en: ''
+  names_in_text:
+  - 发展地方工业
+  type_hint: procedure
+  hint_by:
+  - 词尾「工业」
+  segments:
+  - c16.s03.p10
+  lines:
+  - 90
+  sample_sentence: 斋浦尔是一个没有直接由英国统治的相对独立国家，一个截然不同的工艺发展方式在这里悄然开展。
+  mentions: 1
+  status: candidate
+  figures: []
+- name: 发展工业
+  name_en: ''
+  names_in_text:
+  - 发展工业
+  type_hint: procedure
+  hint_by:
+  - 词尾「工业」
+  segments:
+  - c16.s08.p02
+  lines:
+  - 216
+  sample_sentence: 至1850年，开普敦地区发展出一个富有的商户、资本家和农民阶层。
+  mentions: 1
+  status: candidate
+  figures: []
+- name: 吉而斯·提洛森
+  name_en: Giles Tillotson
+  names_in_text:
+  - 吉而斯·提洛森
+  - Giles Tillotson
+  type_hint: person
+  hint_by:
+  - 中文名+括号英文名
+  segments:
+  - c16.s15.p02
+  lines:
+  - 293
+  sample_sentence: 'Mathur）的《印度的设计：殖民历史和文化展示》（India by Design: Colonial History and Cultural Display'
+  mentions: 1
+  status: candidate
+  figures: []
+- name: 商品文化
+  name_en: ''
+  names_in_text:
+  - 商品文化
+  type_hint: procedure
+  hint_by:
+  - 词尾「文化」
+  segments:
+  - c16.s15.p03
+  lines:
+  - 295
+  sample_sentence: Policy and Development of India, 1848—1939）。
+  mentions: 1
+  status: candidate
+  figures: []
+- name: 国主义政策通过乔治·伯德伍德
+  name_en: George Birdwood
+  names_in_text:
+  - 国主义政策通过乔治·伯德伍德
+  - George Birdwood
+  type_hint: person
+  hint_by:
+  - 中文名+括号英文名+生卒年1832—1917
+  segments:
+  - c16.s03.p07
+  lines:
+  - 84
+  sample_sentence: 印度手工技术教育的帝国主义政策通过乔治·伯德伍德（George Birdwood, 1832—1917年）爵士的思想理念得到强化，伯德伍德是亨利·科尔交际圈中的
+  mentions: 1
+  status: candidate
+  figures: []
+- name: 在地毯织机工作的印度织工
+  name_en: ''
+  names_in_text:
+  - 在地毯织机工作的印度织工
+  type_hint: work
+  hint_by:
+  - 图版图16.04
+  segments: []
+  lines:
+  - 102
+  sample_sentence: 在地毯织机工作的印度织工，殖民文化与印度文明展会，伦敦，1886 年 7 月。
+  mentions: 1
+  status: candidate
+  figures:
+  - 图16.04
+- name: 塔塔
+  name_en: Jamshedji N. Tata
+  names_in_text:
+  - 塔塔
+  - Jamshedji N. Tata
+  type_hint: person
+  hint_by:
+  - 中文名+括号英文名+生卒年1839—1904
+  segments:
+  - c16.s03.p08
+  lines:
+  - 86
+  sample_sentence: 伯德伍德把村镇手工匠人视为满足于简单生活的特定群体。
+  mentions: 1
+  status: candidate
+  figures: []
+- name: 塔帕蒂·古哈塔克塔
+  name_en: Tapati Guha-Thakurta
+  names_in_text:
+  - 塔帕蒂·古哈塔克塔
+  - Tapati Guha-Thakurta
+  type_hint: person
+  hint_by:
+  - 中文名+括号英文名
+  segments:
+  - c16.s15.p01
+  lines:
+  - 291
+  sample_sentence: 近几年世界博览会上的文献倾向于关注主要工业国家以外的参与者的作用，包括殖民地和其他领土的帝国。
+  mentions: 1
+  status: candidate
+  figures: []
+- name: 外部群岛
+  name_en: ''
+  names_in_text:
+  - 外部群岛
+  type_hint: place
+  hint_by:
+  - 地名后缀「岛」
+  segments:
+  - c16.s12.p02
+  lines:
+  - 251
+  sample_sentence: 荷兰在印度群岛开采资源的方式，尤其在爪哇岛，是一种被称作“耕作制度”（Cultivation System）的机制。
+  mentions: 1
+  status: candidate
+  figures: []
+- name: 多非工业
+  name_en: ''
+  names_in_text:
+  - 多非工业
+  type_hint: procedure
+  hint_by:
+  - 词尾「工业」
+  segments:
+  - c16.s13.p03
+  lines:
+  - 270
+  sample_sentence: 如同很多非工业化西方国家一样，宗教传教士建立了暹罗的第一个出版社。
+  mentions: 1
+  status: candidate
+  figures: []
+- name: 大部分殖民地区
+  name_en: ''
+  names_in_text:
+  - 大部分殖民地区
+  type_hint: place
+  hint_by:
+  - 地名后缀「地区」
+  segments:
+  - c16.s01.p03
+  lines:
+  - 12
+  sample_sentence: 到了 1900 年，奴隶制被大部分殖民地区所废止，但殖民地人民仍然被迫以极低的报酬向他们的欧洲管理者提供服务。
+  mentions: 1
+  status: candidate
+  figures: []
+- name: 奇·布莱德利
+  name_en: Dr. Dan Beach Bradley
+  names_in_text:
+  - 奇·布莱德利
+  - Dr. Dan Beach Bradley
+  type_hint: person
+  hint_by:
+  - 中文名+括号英文名+生卒年1804—1873
+  segments:
+  - c16.s13.p03
+  lines:
+  - 270
+  sample_sentence: 如同很多非工业化西方国家一样，宗教传教士建立了暹罗的第一个出版社。
+  mentions: 1
+  status: candidate
+  figures: []
+- name: 奥耐克·乃艾格蒙
+  name_en: Anake Nawigamune
+  names_in_text:
+  - 奥耐克·乃艾格蒙
+  - Anake Nawigamune
+  type_hint: person
+  hint_by:
+  - 中文名+括号英文名
+  segments:
+  - c16.s15.p03
+  lines:
+  - 295
+  sample_sentence: Policy and Development of India, 1848—1939）。
+  mentions: 1
+  status: candidate
+  figures: []
+- name: 女婿马纳哈
+  name_en: Manahar
+  names_in_text:
+  - 女婿马纳哈
+  - Manahar
+  type_hint: term
+  hint_by:
+  - 中文名+括号英文名
+  segments:
+  - c16.s06.p04
+  lines:
+  - 131
+  sample_sentence: 几年之内，赛兰普·米申出版社可以用各种语音出版书籍，并建立了可以设计并铸刻所需的各种铅字的铸刻厂。
+  mentions: 1
+  status: candidate
+  figures: []
+- name: 如杰夫瑞·奥尔巴赫
+  name_en: Jeffrey Auerbach
+  names_in_text:
+  - 如杰夫瑞·奥尔巴赫
+  - Jeffrey Auerbach
+  type_hint: person
+  hint_by:
+  - 中文名+括号英文名
+  segments:
+  - c16.s15.p01
+  lines:
+  - 291
+  sample_sentence: 近几年世界博览会上的文献倾向于关注主要工业国家以外的参与者的作用，包括殖民地和其他领土的帝国。
+  mentions: 1
+  status: candidate
+  figures: []
+- name: 如毕班·钱德拉
+  name_en: Bipan Chandra
+  names_in_text:
+  - 如毕班·钱德拉
+  - Bipan Chandra
+  type_hint: person
+  hint_by:
+  - 中文名+括号英文名
+  segments:
+  - c16.s15.p02
+  lines:
+  - 293
+  sample_sentence: 'Mathur）的《印度的设计：殖民历史和文化展示》（India by Design: Colonial History and Cultural Display'
+  mentions: 1
+  status: candidate
+  figures: []
+- name: 如英国人塞西尔·罗兹
+  name_en: Cecil Rhodes
+  names_in_text:
+  - 如英国人塞西尔·罗兹
+  - Cecil Rhodes
+  type_hint: person
+  hint_by:
+  - 中文名+括号英文名+生卒年1853—1902
+  segments:
+  - c16.s08.p03
+  lines:
+  - 218
+  sample_sentence: 钻石和黄金带来的财富愿景吸引了潜在的企业家，如英国人塞西尔·罗兹（Cecil Rhodes, 1853—1902年），他是戴比尔斯联合矿业有限公司（De Bee
+  mentions: 1
+  status: candidate
+  figures: []
+- name: 孟买、巴罗达、印度中央铁路公司
+  name_en: ''
+  names_in_text:
+  - 孟买、巴罗达、印度中央铁路公司
+  type_hint: work
+  hint_by:
+  - 图版图16.02
+  segments: []
+  lines:
+  - 57
+  sample_sentence: 孟买、巴罗达、印度中央铁路公司，双层三等车厢，插图，约 1860 年。
+  mentions: 1
+  status: candidate
+  figures:
+  - 图16.02
+- name: 它们同欧洲工业
+  name_en: ''
+  names_in_text:
+  - 它们同欧洲工业
+  type_hint: procedure
+  hint_by:
+  - 词尾「工业」
+  segments:
+  - c16.s03.p07
+  lines:
+  - 84
+  sample_sentence: 印度手工技术教育的帝国主义政策通过乔治·伯德伍德（George Birdwood, 1832—1917年）爵士的思想理念得到强化，伯德伍德是亨利·科尔交际圈中的
+  mentions: 1
+  status: candidate
+  figures: []
+- name: 导人呼吁印度工业
+  name_en: ''
+  names_in_text:
+  - 导人呼吁印度工业
+  type_hint: procedure
+  hint_by:
+  - 词尾「工业」
+  segments:
+  - c16.s05.p06
+  lines:
+  - 121
+  sample_sentence: 截至世纪末，虽然人们拒绝外国商品的意愿比印度本土产品取而代之的能力更加强烈，但是趋势是无可避免的，这一趋势最终将鼓励更多国家领导人呼吁印度工业化进程，尽管英国一
+  mentions: 1
+  status: candidate
+  figures: []
+- name: 尊重暹罗文化
+  name_en: ''
+  names_in_text:
+  - 尊重暹罗文化
+  type_hint: procedure
+  hint_by:
+  - 词尾「文化」
+  segments:
+  - c16.s13.p05
+  lines:
+  - 274
+  sample_sentence: 佛教是暹罗的官方宗教，描绘佛像的彩色平版印刷画在19世纪90年代广泛流通。
+  mentions: 1
+  status: candidate
+  figures: []
+- name: 尽管东印度群岛
+  name_en: ''
+  names_in_text:
+  - 尽管东印度群岛
+  type_hint: place
+  hint_by:
+  - 地名后缀「岛」
+  segments:
+  - c16.s12.p04
+  lines:
+  - 255
+  sample_sentence: 尽管东印度群岛的殖民地人民并没有被纳入现代化项目之中，荷兰当局仍认为教授他们美好的品德是非常有价值的事情，这是1914年于爪哇岛三宝垄市举办的殖民地博览会的重要
+  mentions: 1
+  status: candidate
+  figures: []
+- name: 工业学校
+  name_en: Sir J. J. School of Art and Industry
+  names_in_text:
+  - 工业学校
+  - Sir J. J. School of Art and Industry
+  type_hint: person
+  hint_by:
+  - 中文名+括号英文名
+  segments:
+  - c16.s03.p03
+  lines:
+  - 69
+  sample_sentence: 孟买的吉吉先生艺术与工业学校（Sir J. J. School of Art and Industry）是殖民统治时期最为 公众熟知的艺术院校之一，它由印度实业
+  mentions: 1
+  status: candidate
+  figures: []
+- name: 工业艺术
+  name_en: ''
+  names_in_text:
+  - 工业艺术
+  type_hint: term
+  hint_by:
+  - 引号内术语
+  segments:
+  - c16.s03.p07
+  lines:
+  - 84
+  sample_sentence: 印度手工技术教育的帝国主义政策通过乔治·伯德伍德（George Birdwood, 1832—1917年）爵士的思想理念得到强化，伯德伍德是亨利·科尔交际圈中的
+  mentions: 1
+  status: candidate
+  figures: []
+- name: 工艺技术
+  name_en: ''
+  names_in_text:
+  - 工艺技术
+  type_hint: procedure
+  hint_by:
+  - 词尾「技术」
+  segments:
+  - c16.s08.p01
+  lines:
+  - 214
+  sample_sentence: 荷兰殖民者早在1657年就居住在南非，之后很长时间，欧洲其他国家才对移民至非洲大陆展现出兴趣。
+  mentions: 1
+  status: candidate
+  figures: []
+- name: 帕尔塔·米特
+  name_en: Partha Mitter
+  names_in_text:
+  - 帕尔塔·米特
+  - Partha Mitter
+  type_hint: person
+  hint_by:
+  - 中文名+括号英文名
+  segments:
+  - c16.s15.p02
+  lines:
+  - 293
+  sample_sentence: 'Mathur）的《印度的设计：殖民历史和文化展示》（India by Design: Colonial History and Cultural Display'
+  mentions: 1
+  status: candidate
+  figures: []
+- name: 帝国主义
+  name_en: ''
+  names_in_text:
+  - 帝国主义
+  type_hint: term
+  hint_by:
+  - 引号内术语
+  segments:
+  - c16.s01.p02
+  lines:
+  - 10
+  sample_sentence: 本着对原材料的渴望，越来越多的西方国家把目光转向世界其他欠发达地区，希望能持续刺激国内工业并满足本土市场的需求。
+  mentions: 1
+  status: candidate
+  figures: []
+- name: 年加入拉合尔梅奥艺术学院
+  name_en: Mayo School of Arts in Lahore
+  names_in_text:
+  - 年加入拉合尔梅奥艺术学院
+  - Mayo School of Arts in Lahore
+  type_hint: person
+  hint_by:
+  - 中文名+括号英文名
+  segments:
+  - c16.s03.p04
+  lines:
+  - 71
+  sample_sentence: '英国著名作家卢亚德·吉卜林（Rudyard Kipling）认为英国参与殖民地的建设是“白人的负担”，而在1865年，他的父亲约翰·洛克伍德·吉卜林（John '
+  mentions: 1
+  status: candidate
+  figures: []
+- name: 年美国发明家海勒姆·马克沁
+  name_en: Hiram Maxim
+  names_in_text:
+  - 年美国发明家海勒姆·马克沁
+  - Hiram Maxim
+  type_hint: person
+  hint_by:
+  - 中文名+括号英文名+生卒年1840—1916
+  segments:
+  - c16.s07.p02
+  lines:
+  - 191
+  sample_sentence: 先进的武器推动了欧洲人对大量非洲人口的 控制。
+  mentions: 1
+  status: candidate
+  figures: []
+- name: 开普敦地区
+  name_en: ''
+  names_in_text:
+  - 开普敦地区
+  type_hint: place
+  hint_by:
+  - 地名后缀「地区」
+  segments:
+  - c16.s08.p02
+  lines:
+  - 216
+  sample_sentence: 至1850年，开普敦地区发展出一个富有的商户、资本家和农民阶层。
+  mentions: 1
+  status: candidate
+  figures: []
+- name: 德希提拉
+  name_en: Deshi Tirjat
+  names_in_text:
+  - 德希提拉
+  - Deshi Tirjat
+  type_hint: person
+  hint_by:
+  - 中文名+括号英文名
+  segments:
+  - c16.s05.p03
+  lines:
+  - 115
+  sample_sentence: 1872年，印度改革者、后来印度国会的创立者加斯提斯·买哈德·歌韦德·拉内德（Justice Mahadev Govind Ranade, 1842—1901年
+  mentions: 1
+  status: candidate
+  figures: []
+- name: 德里速写集
+  name_en: ''
+  names_in_text:
+  - 德里速写集
+  type_hint: work
+  hint_by:
+  - 图版图16.05
+  segments: []
+  lines:
+  - 149
+  sample_sentence: 德里速写集, 1850—1854 年。
+  mentions: 1
+  status: candidate
+  figures:
+  - 图16.05
+- name: 怀特岛
+  name_en: ''
+  names_in_text:
+  - 怀特岛
+  type_hint: place
+  hint_by:
+  - 地名后缀「岛」
+  segments:
+  - c16.s03.p05
+  lines:
+  - 73
+  sample_sentence: 吉卜林建立了金工、木工、珠宝、地毯设计、木刻及其他工艺等多个工作室。
+  mentions: 1
+  status: candidate
+  figures: []
+- name: 总督达尔豪西勋爵
+  name_en: Lord Dalhousie
+  names_in_text:
+  - 总督达尔豪西勋爵
+  - Lord Dalhousie
+  type_hint: person
+  hint_by:
+  - 中文名+括号英文名
+  segments:
+  - c16.s02.p05
+  lines:
+  - 35
+  sample_sentence: 为了从印度获得原材料并把英国的商品派送到印度的各个地区，铁路是必不可少的运输工具。
+  mentions: 1
+  status: candidate
+  figures: []
+- name: 战孟买丝织品工业
+  name_en: ''
+  names_in_text:
+  - 战孟买丝织品工业
+  type_hint: procedure
+  hint_by:
+  - 词尾「工业」
+  segments:
+  - c16.s03.p08
+  lines:
+  - 86
+  sample_sentence: 伯德伍德把村镇手工匠人视为满足于简单生活的特定群体。
+  mentions: 1
+  status: candidate
+  figures: []
+- name: 托马斯·理查兹
+  name_en: Thomas Richards
+  names_in_text:
+  - 托马斯·理查兹
+  - Thomas Richards
+  type_hint: person
+  hint_by:
+  - 中文名+括号英文名
+  segments:
+  - c16.s15.p03
+  lines:
+  - 295
+  sample_sentence: Policy and Development of India, 1848—1939）。
+  mentions: 1
+  status: candidate
+  figures: []
+- name: 拉亚·拉维·瓦尔玛
+  name_en: Raja Ravi Varma
+  names_in_text:
+  - 拉亚·拉维·瓦尔玛
+  - Raja Ravi Varma
+  type_hint: person
+  hint_by:
+  - 中文名+括号英文名+生卒年1848—1906
+  segments:
+  - c16.s06.p11
+  lines:
+  - 164
+  sample_sentence: 神话绘画最著名的艺术家是拉亚·拉维·瓦尔玛（Raja Ravi Varma, 1848—1906年）。
+  mentions: 1
+  status: candidate
+  figures:
+  - 图16.07
+  - 图16.08
+- name: 拉尔夫·奥斯丁
+  name_en: Ralph Austen
+  names_in_text:
+  - 拉尔夫·奥斯丁
+  - Ralph Austen
+  type_hint: person
+  hint_by:
+  - 中文名+括号英文名
+  segments:
+  - c16.s15.p03
+  lines:
+  - 295
+  sample_sentence: Policy and Development of India, 1848—1939）。
+  mentions: 1
+  status: candidate
+  figures: []
+- name: 拜·朗姆·孙
+  name_en: Bhai Ram Singh
+  names_in_text:
+  - 拜·朗姆·孙
+  - Bhai Ram Singh
+  type_hint: person
+  hint_by:
+  - 中文名+括号英文名+生卒年1858—1916
+  segments:
+  - c16.s03.p05
+  lines:
+  - 73
+  sample_sentence: 吉卜林建立了金工、木工、珠宝、地毯设计、木刻及其他工艺等多个工作室。
+  mentions: 1
+  status: candidate
+  figures:
+  - 图16.03
+- name: 持续刺激国内工业
+  name_en: ''
+  names_in_text:
+  - 持续刺激国内工业
+  type_hint: procedure
+  hint_by:
+  - 词尾「工业」
+  segments:
+  - c16.s01.p02
+  lines:
+  - 10
+  sample_sentence: 本着对原材料的渴望，越来越多的西方国家把目光转向世界其他欠发达地区，希望能持续刺激国内工业并满足本土市场的需求。
+  mentions: 1
+  status: candidate
+  figures: []
+- name: 持续掠夺让工业
+  name_en: ''
+  names_in_text:
+  - 持续掠夺让工业
+  type_hint: procedure
+  hint_by:
+  - 词尾「工业」
+  segments:
+  - c16.s08.p02
+  lines:
+  - 216
+  sample_sentence: 至1850年，开普敦地区发展出一个富有的商户、资本家和农民阶层。
+  mentions: 1
+  status: candidate
+  figures: []
+- name: 提斯·买哈德·歌韦德·拉内德
+  name_en: Justice Mahadev Govind Ranade
+  names_in_text:
+  - 提斯·买哈德·歌韦德·拉内德
+  - Justice Mahadev Govind Ranade
+  type_hint: person
+  hint_by:
+  - 中文名+括号英文名+生卒年1842—1901
+  segments:
+  - c16.s05.p03
+  lines:
+  - 115
+  sample_sentence: 1872年，印度改革者、后来印度国会的创立者加斯提斯·买哈德·歌韦德·拉内德（Justice Mahadev Govind Ranade, 1842—1901年
+  mentions: 1
+  status: candidate
+  figures: []
+- name: 斯瓦黛西
+  name_en: ''
+  names_in_text:
+  - 斯瓦黛西
+  type_hint: term
+  hint_by:
+  - 引号内术语
+  segments:
+  - c16.s05.p03
+  lines:
+  - 115
+  sample_sentence: 1872年，印度改革者、后来印度国会的创立者加斯提斯·买哈德·歌韦德·拉内德（Justice Mahadev Govind Ranade, 1842—1901年
+  mentions: 1
+  status: candidate
+  figures: []
+- name: 斯皮尔
+  name_en: Jeffrey L. Spear
+  names_in_text:
+  - 斯皮尔
+  - Jeffrey L. Spear
+  type_hint: person
+  hint_by:
+  - 中文名+括号英文名
+  segments:
+  - c16.s15.p02
+  lines:
+  - 293
+  sample_sentence: 'Mathur）的《印度的设计：殖民历史和文化展示》（India by Design: Colonial History and Cultural Display'
+  mentions: 1
+  status: candidate
+  figures: []
+- name: 普兰巧克力公司
+  name_en: Chocolat Poulain
+  names_in_text:
+  - 普兰巧克力公司
+  - Chocolat Poulain
+  type_hint: person
+  hint_by:
+  - 中文名+括号英文名
+  segments:
+  - c16.s13.p05
+  lines:
+  - 274
+  sample_sentence: 佛教是暹罗的官方宗教，描绘佛像的彩色平版印刷画在19世纪90年代广泛流通。
+  mentions: 1
+  status: candidate
+  figures: []
+- name: 本土品位
+  name_en: ''
+  names_in_text:
+  - 本土品位
+  type_hint: term
+  hint_by:
+  - 引号内术语
+  segments:
+  - c16.s03.p03
+  lines:
+  - 69
+  sample_sentence: 孟买的吉吉先生艺术与工业学校（Sir J. J. School of Art and Industry）是殖民统治时期最为 公众熟知的艺术院校之一，它由印度实业
+  mentions: 1
+  status: candidate
+  figures: []
+- name: 朱拉隆功国王
+  name_en: Chulalongkom
+  names_in_text:
+  - 朱拉隆功国王
+  - Chulalongkom
+  type_hint: term
+  hint_by:
+  - 中文名+括号英文名
+  segments:
+  - c16.s13.p04
+  lines:
+  - 272
+  sample_sentence: 国王拉玛四世，也被称为蒙固王（King Mongkut），自1851年至1868年间统治暹罗，对西方的观念和现代化表现出特有的兴趣，在统治期间，他鼓励很多书籍和
+  mentions: 1
+  status: candidate
+  figures: []
+- name: 欠发达地区
+  name_en: ''
+  names_in_text:
+  - 欠发达地区
+  type_hint: place
+  hint_by:
+  - 地名后缀「地区」
+  segments:
+  - c16.s01.p02
+  lines:
+  - 10
+  sample_sentence: 本着对原材料的渴望，越来越多的西方国家把目光转向世界其他欠发达地区，希望能持续刺激国内工业并满足本土市场的需求。
+  mentions: 1
+  status: candidate
+  figures: []
+- name: 欧文·琼斯
+  name_en: Owen Jones
+  names_in_text:
+  - 欧文·琼斯
+  - Owen Jones
+  type_hint: person
+  hint_by:
+  - 中文名+括号英文名
+  segments:
+  - c16.s02.p14
+  lines:
+  - 61
+  sample_sentence: '度装饰美学向国际化促进的职责由几个印度狂热分子接替，包括亨利·科尔和他的社交圈子，还有欧文·琼斯（Owen Jones）、马修·迪格 比·怀特（Matthew '
+  mentions: 1
+  status: candidate
+  figures: []
+- name: 正像穆罕默德·甘地
+  name_en: Mohandas Gandhi
+  names_in_text:
+  - 正像穆罕默德·甘地
+  - Mohandas Gandhi
+  type_hint: person
+  hint_by:
+  - 中文名+括号英文名
+  segments:
+  - c16.s05.p03
+  lines:
+  - 115
+  sample_sentence: 1872年，印度改革者、后来印度国会的创立者加斯提斯·买哈德·歌韦德·拉内德（Justice Mahadev Govind Ranade, 1842—1901年
+  mentions: 1
+  status: candidate
+  figures: []
+- name: 正如世俗画家柯里尔
+  name_en: Currier
+  names_in_text:
+  - 正如世俗画家柯里尔
+  - Currier
+  type_hint: term
+  hint_by:
+  - 中文名+括号英文名
+  segments:
+  - c16.s06.p10
+  lines:
+  - 162
+  sample_sentence: 吉同他的几名学生一起成立了加尔各答艺术工作室。
+  mentions: 1
+  status: candidate
+  figures: []
+- name: 正如历史学家吉而斯·提洛森
+  name_en: Giles Tillotson
+  names_in_text:
+  - 正如历史学家吉而斯·提洛森
+  - Giles Tillotson
+  type_hint: person
+  hint_by:
+  - 中文名+括号英文名
+  segments:
+  - c16.s04.p01
+  lines:
+  - 94
+  sample_sentence: 为了促进本土工艺的发展，斋浦尔的王公出资筹划了斋浦尔展览，展览于1883年举办，持续了两个月的时间。
+  mentions: 1
+  status: candidate
+  figures: []
+- name: 正如历史学家艾瑞克·霍布斯本
+  name_en: Eric Hobsbawm
+  names_in_text:
+  - 正如历史学家艾瑞克·霍布斯本
+  - Eric Hobsbawm
+  type_hint: person
+  hint_by:
+  - 中文名+括号英文名
+  segments:
+  - c16.s01.p02
+  lines:
+  - 10
+  sample_sentence: 本着对原材料的渴望，越来越多的西方国家把目光转向世界其他欠发达地区，希望能持续刺激国内工业并满足本土市场的需求。
+  mentions: 1
+  status: candidate
+  figures: []
+- name: 殖民地主题公园
+  name_en: ''
+  names_in_text:
+  - 殖民地主题公园
+  type_hint: term
+  hint_by:
+  - 引号内术语
+  segments:
+  - c16.s12.p04
+  lines:
+  - 255
+  sample_sentence: 尽管东印度群岛的殖民地人民并没有被纳入现代化项目之中，荷兰当局仍认为教授他们美好的品德是非常有价值的事情，这是1914年于爪哇岛三宝垄市举办的殖民地博览会的重要
+  mentions: 1
+  status: candidate
+  figures: []
+- name: 殖民地区
+  name_en: ''
+  names_in_text:
+  - 殖民地区
+  type_hint: place
+  hint_by:
+  - 地名后缀「地区」
+  segments:
+  - c16.s01.p03
+  lines:
+  - 12
+  sample_sentence: 到了 1900 年，奴隶制被大部分殖民地区所废止，但殖民地人民仍然被迫以极低的报酬向他们的欧洲管理者提供服务。
+  mentions: 1
+  status: candidate
+  figures: []
+- name: 殖民地地区
+  name_en: ''
+  names_in_text:
+  - 殖民地地区
+  type_hint: place
+  hint_by:
+  - 地名后缀「地区」
+  segments:
+  - c16.s11.p03
+  lines:
+  - 245
+  sample_sentence: 1902年11月，法国人举办了一场世界博览 会，这可能是首次在非工业化国家举办的博览会。
+  mentions: 1
+  status: candidate
+  figures: []
+- name: 殖民时期
+  name_en: ''
+  names_in_text:
+  - 殖民时期
+  type_hint: term
+  hint_by:
+  - 词尾「时期」
+  segments:
+  - c16.s15.p03
+  lines:
+  - 295
+  sample_sentence: Policy and Development of India, 1848—1939）。
+  mentions: 1
+  status: candidate
+  figures: []
+- name: 殖民统治时期
+  name_en: ''
+  names_in_text:
+  - 殖民统治时期
+  type_hint: term
+  hint_by:
+  - 词尾「时期」
+  segments:
+  - c16.s03.p03
+  lines:
+  - 69
+  sample_sentence: 孟买的吉吉先生艺术与工业学校（Sir J. J. School of Art and Industry）是殖民统治时期最为 公众熟知的艺术院校之一，它由印度实业
+  mentions: 1
+  status: candidate
+  figures: []
+- name: 法国工业
+  name_en: ''
+  names_in_text:
+  - 法国工业
+  type_hint: procedure
+  hint_by:
+  - 词尾「工业」
+  segments:
+  - c16.s11.p03
+  lines:
+  - 245
+  sample_sentence: 1902年11月，法国人举办了一场世界博览 会，这可能是首次在非工业化国家举办的博览会。
+  mentions: 1
+  status: candidate
+  figures: []
+- name: 波尔人
+  name_en: ''
+  names_in_text:
+  - 波尔人
+  type_hint: term
+  hint_by:
+  - 引号内术语
+  segments:
+  - c16.s08.p01
+  lines:
+  - 214
+  sample_sentence: 荷兰殖民者早在1657年就居住在南非，之后很长时间，欧洲其他国家才对移民至非洲大陆展现出兴趣。
+  mentions: 1
+  status: candidate
+  figures: []
+- name: 浸礼会传教士威廉·克里
+  name_en: William Carey
+  names_in_text:
+  - 浸礼会传教士威廉·克里
+  - William Carey
+  type_hint: person
+  hint_by:
+  - 中文名+括号英文名+生卒年1761—1834
+  segments:
+  - c16.s06.p03
+  lines:
+  - 129
+  sample_sentence: 同年，东印度公司成立了自己的出版社。
+  mentions: 1
+  status: candidate
+  figures: []
+- name: 混合形式
+  name_en: ''
+  names_in_text:
+  - 混合形式
+  type_hint: term
+  hint_by:
+  - 引号内术语
+  segments:
+  - c16.s03.p07
+  lines:
+  - 84
+  sample_sentence: 印度手工技术教育的帝国主义政策通过乔治·伯德伍德（George Birdwood, 1832—1917年）爵士的思想理念得到强化，伯德伍德是亨利·科尔交际圈中的
+  mentions: 1
+  status: candidate
+  figures: []
+- name: 照片
+  name_en: ''
+  names_in_text:
+  - 照片
+  type_hint: term
+  hint_by:
+  - 引号内术语
+  segments:
+  - c16.s15.p02
+  lines:
+  - 293
+  sample_sentence: 'Mathur）的《印度的设计：殖民历史和文化展示》（India by Design: Colonial History and Cultural Display'
+  mentions: 1
+  status: candidate
+  figures: []
+- name: 父亲约翰·洛克伍德·吉卜林
+  name_en: John Lockwood Kipling
+  names_in_text:
+  - 父亲约翰·洛克伍德·吉卜林
+  - John Lockwood Kipling
+  type_hint: person
+  hint_by:
+  - 中文名+括号英文名+生卒年1837—1911
+  segments:
+  - c16.s03.p04
+  lines:
+  - 71
+  sample_sentence: '英国著名作家卢亚德·吉卜林（Rudyard Kipling）认为英国参与殖民地的建设是“白人的负担”，而在1865年，他的父亲约翰·洛克伍德·吉卜林（John '
+  mentions: 1
+  status: candidate
+  figures: []
+- name: 独立州
+  name_en: ''
+  names_in_text:
+  - 独立州
+  type_hint: place
+  hint_by:
+  - 地名后缀「州」
+  segments:
+  - c16.s08.p02
+  lines:
+  - 216
+  sample_sentence: 至1850年，开普敦地区发展出一个富有的商户、资本家和农民阶层。
+  mentions: 1
+  status: candidate
+  figures: []
+- name: 理查德·德雷夫斯
+  name_en: Richard Redgrave
+  names_in_text:
+  - 理查德·德雷夫斯
+  - Richard Redgrave
+  type_hint: person
+  hint_by:
+  - 中文名+括号英文名
+  segments:
+  - c16.s02.p14
+  lines:
+  - 61
+  sample_sentence: '度装饰美学向国际化促进的职责由几个印度狂热分子接替，包括亨利·科尔和他的社交圈子，还有欧文·琼斯（Owen Jones）、马修·迪格 比·怀特（Matthew '
+  mentions: 1
+  status: candidate
+  figures: []
+- name: 理查德·瑞德戈瑞
+  name_en: Richard Redgrave
+  names_in_text:
+  - 理查德·瑞德戈瑞
+  - Richard Redgrave
+  type_hint: person
+  hint_by:
+  - 中文名+括号英文名
+  segments:
+  - c16.s03.p03
+  lines:
+  - 69
+  sample_sentence: 孟买的吉吉先生艺术与工业学校（Sir J. J. School of Art and Industry）是殖民统治时期最为 公众熟知的艺术院校之一，它由印度实业
+  mentions: 1
+  status: candidate
+  figures: []
+- name: 皮尔斯肥皂广告
+  name_en: ''
+  names_in_text:
+  - 皮尔斯肥皂广告
+  type_hint: work
+  hint_by:
+  - 图版图16.10
+  segments: []
+  lines:
+  - 231
+  sample_sentence: 皮尔斯肥皂广告，1887 年。
+  mentions: 1
+  status: candidate
+  figures:
+  - 图16.10
+- name: 福布斯·蒙罗
+  name_en: J. Forbes Munro
+  names_in_text:
+  - 福布斯·蒙罗
+  - J. Forbes Munro
+  type_hint: person
+  hint_by:
+  - 中文名+括号英文名
+  segments:
+  - c16.s15.p03
+  lines:
+  - 295
+  sample_sentence: Policy and Development of India, 1848—1939）。
+  mentions: 1
+  status: candidate
+  figures: []
+- name: 约瑟夫·纳什
+  name_en: ''
+  names_in_text:
+  - 约瑟夫·纳什
+  type_hint: work
+  hint_by:
+  - 图版图16.01
+  segments: []
+  lines:
+  - 31
+  sample_sentence: 约瑟夫·纳什，博览会印度会场，1854 年。
+  mentions: 1
+  status: candidate
+  figures:
+  - 图16.01
+- name: 约翰·埃弗里特·米莱斯
+  name_en: John Everett Millais
+  names_in_text:
+  - 约翰·埃弗里特·米莱斯
+  - John Everett Millais
+  type_hint: person
+  hint_by:
+  - 中文名+括号英文名
+  segments:
+  - c16.s06.p11
+  lines:
+  - 164
+  sample_sentence: 神话绘画最著名的艺术家是拉亚·拉维·瓦尔玛（Raja Ravi Varma, 1848—1906年）。
+  mentions: 1
+  status: candidate
+  figures: []
+- name: 约翰·福布斯·罗耶尔
+  name_en: John Forbes Royale
+  names_in_text:
+  - 约翰·福布斯·罗耶尔
+  - John Forbes Royale
+  type_hint: person
+  hint_by:
+  - 中文名+括号英文名+生卒年1799—1858
+  segments:
+  - c16.s02.p03
+  lines:
+  - 24
+  sample_sentence: 皇宫展区的中心是印度会场，在那里陈列着大量珍奇的印度产品，打算以此使得印度商品风靡英国消费市场。
+  mentions: 1
+  status: candidate
+  figures: []
+- name: 纳入正规工业
+  name_en: ''
+  names_in_text:
+  - 纳入正规工业
+  type_hint: procedure
+  hint_by:
+  - 词尾「工业」
+  segments:
+  - c16.s03.p08
+  lines:
+  - 86
+  sample_sentence: 伯德伍德把村镇手工匠人视为满足于简单生活的特定群体。
+  mentions: 1
+  status: candidate
+  figures: []
+- name: 维多利亚时期
+  name_en: ''
+  names_in_text:
+  - 维多利亚时期
+  type_hint: term
+  hint_by:
+  - 词尾「时期」
+  segments:
+  - c16.s15.p03
+  lines:
+  - 295
+  sample_sentence: Policy and Development of India, 1848—1939）。
+  mentions: 1
+  status: candidate
+  figures: []
+- name: 罗伊·西贝尔
+  name_en: Roy Sieber
+  names_in_text:
+  - 罗伊·西贝尔
+  - Roy Sieber
+  type_hint: person
+  hint_by:
+  - 中文名+括号英文名
+  segments:
+  - c16.s15.p03
+  lines:
+  - 295
+  sample_sentence: Policy and Development of India, 1848—1939）。
+  mentions: 1
+  status: candidate
+  figures: []
+- name: 罗伯特·斯蒂芬孙
+  name_en: Robert Stephenson
+  names_in_text:
+  - 罗伯特·斯蒂芬孙
+  - Robert Stephenson
+  type_hint: person
+  hint_by:
+  - 中文名+括号英文名
+  segments:
+  - c16.s02.p05
+  lines:
+  - 35
+  sample_sentence: 为了从印度获得原材料并把英国的商品派送到印度的各个地区，铁路是必不可少的运输工具。
+  mentions: 1
+  status: candidate
+  figures: []
+- name: 美国人理查德·乔丹·加特林
+  name_en: Richard Jordan Gatling
+  names_in_text:
+  - 美国人理查德·乔丹·加特林
+  - Richard Jordan Gatling
+  type_hint: person
+  hint_by:
+  - 中文名+括号英文名+生卒年1818—1903
+  segments:
+  - c16.s07.p02
+  lines:
+  - 191
+  sample_sentence: 先进的武器推动了欧洲人对大量非洲人口的 控制。
+  mentions: 1
+  status: candidate
+  figures: []
+- name: 群岛引入技术
+  name_en: ''
+  names_in_text:
+  - 群岛引入技术
+  type_hint: procedure
+  hint_by:
+  - 词尾「技术」
+  segments:
+  - c16.s12.p02
+  lines:
+  - 251
+  sample_sentence: 荷兰在印度群岛开采资源的方式，尤其在爪哇岛，是一种被称作“耕作制度”（Cultivation System）的机制。
+  mentions: 1
+  status: candidate
+  figures: []
+- name: 耕作制度
+  name_en: ''
+  names_in_text:
+  - 耕作制度
+  type_hint: term
+  hint_by:
+  - 引号内术语
+  segments:
+  - c16.s12.p02
+  lines:
+  - 251
+  sample_sentence: 荷兰在印度群岛开采资源的方式，尤其在爪哇岛，是一种被称作“耕作制度”（Cultivation System）的机制。
+  mentions: 1
+  status: candidate
+  figures: []
+- name: 艺术家安纳达·普拉萨·巴各吉
+  name_en: Annada Prasad Bagchi
+  names_in_text:
+  - 艺术家安纳达·普拉萨·巴各吉
+  - Annada Prasad Bagchi
+  type_hint: person
+  hint_by:
+  - 中文名+括号英文名+生卒年1849—1905
+  segments:
+  - c16.s06.p09
+  lines:
+  - 144
+  sample_sentence: 艺术家安纳达·普拉萨·巴各吉（Annada Prasad Bagchi, 1849—1905年）是加尔各答艺术学院的毕业生，现为学校教授。
+  mentions: 1
+  status: candidate
+  figures: []
+- name: 艾伯特·彼特·哈恩
+  name_en: ''
+  names_in_text:
+  - 艾伯特·彼特·哈恩
+  type_hint: work
+  hint_by:
+  - 图版图16.11
+  segments: []
+  lines:
+  - 261
+  sample_sentence: '艾伯特·彼特·哈恩, 殖民地博览会, 三宝基市, 1914 年。版权信息: The Wolfsonian - Florida International Uni'
+  mentions: 1
+  status: candidate
+  figures:
+  - 图16.11
+- name: 艾夫斯
+  name_en: Ives
+  names_in_text:
+  - 艾夫斯
+  - Ives
+  type_hint: term
+  hint_by:
+  - 中文名+括号英文名
+  segments:
+  - c16.s06.p10
+  lines:
+  - 162
+  sample_sentence: 吉同他的几名学生一起成立了加尔各答艺术工作室。
+  mentions: 1
+  status: candidate
+  figures: []
+- name: 艾萨姆博·垦丁·布鲁诺
+  name_en: Isambard Kingdom Brunel
+  names_in_text:
+  - 艾萨姆博·垦丁·布鲁诺
+  - Isambard Kingdom Brunel
+  type_hint: person
+  hint_by:
+  - 中文名+括号英文名
+  segments:
+  - c16.s02.p05
+  lines:
+  - 35
+  sample_sentence: 为了从印度获得原材料并把英国的商品派送到印度的各个地区，铁路是必不可少的运输工具。
+  mentions: 1
+  status: candidate
+  figures: []
+- name: 苏尼尔·库马尔森
+  name_en: Sunil Kumar Sen
+  names_in_text:
+  - 苏尼尔·库马尔森
+  - Sunil Kumar Sen
+  type_hint: person
+  hint_by:
+  - 中文名+括号英文名
+  segments:
+  - c16.s15.p02
+  lines:
+  - 293
+  sample_sentence: 'Mathur）的《印度的设计：殖民历史和文化展示》（India by Design: Colonial History and Cultural Display'
+  mentions: 1
+  status: candidate
+  figures: []
+- name: 英国人做技术
+  name_en: ''
+  names_in_text:
+  - 英国人做技术
+  type_hint: procedure
+  hint_by:
+  - 词尾「技术」
+  segments:
+  - c16.s02.p06
+  lines:
+  - 37
+  sample_sentence: 印度铁路业的发展非常快速。
+  mentions: 1
+  status: candidate
+  figures: []
+- name: 英国人托马斯·霍尔本·亨得利
+  name_en: Thomas Holbein Hendley
+  names_in_text:
+  - 英国人托马斯·霍尔本·亨得利
+  - Thomas Holbein Hendley
+  type_hint: person
+  hint_by:
+  - 中文名+括号英文名+生卒年1847—1917
+  segments:
+  - c16.s04.p01
+  lines:
+  - 94
+  sample_sentence: 为了促进本土工艺的发展，斋浦尔的王公出资筹划了斋浦尔展览，展览于1883年举办，持续了两个月的时间。
+  mentions: 1
+  status: candidate
+  figures: []
+- name: 英国人詹姆士·娄
+  name_en: James Low
+  names_in_text:
+  - 英国人詹姆士·娄
+  - James Low
+  type_hint: person
+  hint_by:
+  - 中文名+括号英文名
+  segments:
+  - c16.s13.p03
+  lines:
+  - 270
+  sample_sentence: 如同很多非工业化西方国家一样，宗教传教士建立了暹罗的第一个出版社。
+  mentions: 1
+  status: candidate
+  figures: []
+- name: 英国政府建立联邦
+  name_en: ''
+  names_in_text:
+  - 英国政府建立联邦
+  type_hint: place
+  hint_by:
+  - 地名后缀「邦」
+  segments:
+  - c16.s08.p02
+  lines:
+  - 216
+  sample_sentence: 至1850年，开普敦地区发展出一个富有的商户、资本家和农民阶层。
+  mentions: 1
+  status: candidate
+  figures: []
+- name: 英国著名作家卢亚德·吉卜林
+  name_en: Rudyard Kipling
+  names_in_text:
+  - 英国著名作家卢亚德·吉卜林
+  - Rudyard Kipling
+  type_hint: person
+  hint_by:
+  - 中文名+括号英文名
+  segments:
+  - c16.s03.p04
+  lines:
+  - 71
+  sample_sentence: '英国著名作家卢亚德·吉卜林（Rudyard Kipling）认为英国参与殖民地的建设是“白人的负担”，而在1865年，他的父亲约翰·洛克伍德·吉卜林（John '
+  mentions: 1
+  status: candidate
+  figures: []
+- name: 荷属东印度群岛
+  name_en: ''
+  names_in_text:
+  - 荷属东印度群岛
+  type_hint: place
+  hint_by:
+  - 地名后缀「岛」
+  segments:
+  - c16.s12.p04
+  lines:
+  - 255
+  sample_sentence: 尽管东印度群岛的殖民地人民并没有被纳入现代化项目之中，荷兰当局仍认为教授他们美好的品德是非常有价值的事情，这是1914年于爪哇岛三宝垄市举办的殖民地博览会的重要
+  mentions: 1
+  status: candidate
+  figures: []
+- name: 萨米特·萨卡尔
+  name_en: Sumit Sarkar
+  names_in_text:
+  - 萨米特·萨卡尔
+  - Sumit Sarkar
+  type_hint: person
+  hint_by:
+  - 中文名+括号英文名
+  segments:
+  - c16.s15.p03
+  lines:
+  - 295
+  sample_sentence: Policy and Development of India, 1848—1939）。
+  mentions: 1
+  status: candidate
+  figures: []
+- name: 落后文化
+  name_en: ''
+  names_in_text:
+  - 落后文化
+  type_hint: procedure
+  hint_by:
+  - 词尾「文化」
+  segments:
+  - c16.s11.p03
+  lines:
+  - 245
+  sample_sentence: 1902年11月，法国人举办了一场世界博览 会，这可能是首次在非工业化国家举办的博览会。
+  mentions: 1
+  status: candidate
+  figures: []
+- name: 蒙固王
+  name_en: King Mongkut
+  names_in_text:
+  - 蒙固王
+  - King Mongkut
+  type_hint: person
+  hint_by:
+  - 中文名+括号英文名
+  segments:
+  - c16.s13.p04
+  lines:
+  - 272
+  sample_sentence: 国王拉玛四世，也被称为蒙固王（King Mongkut），自1851年至1868年间统治暹罗，对西方的观念和现代化表现出特有的兴趣，在统治期间，他鼓励很多书籍和
+  mentions: 1
+  status: candidate
+  figures: []
+- name: 西方先进工业
+  name_en: ''
+  names_in_text:
+  - 西方先进工业
+  type_hint: procedure
+  hint_by:
+  - 词尾「工业」
+  segments:
+  - c16.s01.p05
+  lines:
+  - 16
+  sample_sentence: 之前已有观点认为应把大规模生产与交流的实践归属于文明社会的筹划，而原始社会本土风俗与西方先进工业文明确实相去甚远，因此这种观点得以深化便不足为奇了。
+  mentions: 1
+  status: candidate
+  figures: []
+- name: 要保留印度手工业
+  name_en: ''
+  names_in_text:
+  - 要保留印度手工业
+  type_hint: procedure
+  hint_by:
+  - 词尾「工业」
+  segments:
+  - c16.s04.p01
+  lines:
+  - 94
+  sample_sentence: 为了促进本土工艺的发展，斋浦尔的王公出资筹划了斋浦尔展览，展览于1883年举办，持续了两个月的时间。
+  mentions: 1
+  status: candidate
+  figures: []
+- name: 视觉文化
+  name_en: ''
+  names_in_text:
+  - 视觉文化
+  type_hint: procedure
+  hint_by:
+  - 词尾「文化」
+  segments:
+  - c16.s15.p01
+  lines:
+  - 291
+  sample_sentence: 近几年世界博览会上的文献倾向于关注主要工业国家以外的参与者的作用，包括殖民地和其他领土的帝国。
+  mentions: 1
+  status: candidate
+  figures: []
+- name: 诋毁印度文化
+  name_en: ''
+  names_in_text:
+  - 诋毁印度文化
+  type_hint: procedure
+  hint_by:
+  - 词尾「文化」
+  segments:
+  - c16.s06.p08
+  lines:
+  - 139
+  sample_sentence: 面向印度读者的出版物是由为英国殖民统 治者出版作品的群体来完成的。
+  mentions: 1
+  status: candidate
+  figures: []
+- name: 语言文化
+  name_en: ''
+  names_in_text:
+  - 语言文化
+  type_hint: procedure
+  hint_by:
+  - 词尾「文化」
+  segments:
+  - c16.s15.p01
+  lines:
+  - 291
+  sample_sentence: 近几年世界博览会上的文献倾向于关注主要工业国家以外的参与者的作用，包括殖民地和其他领土的帝国。
+  mentions: 1
+  status: candidate
+  figures: []
+- name: 负担
+  name_en: ''
+  names_in_text:
+  - 负担
+  type_hint: term
+  hint_by:
+  - 引号内术语
+  segments:
+  - c16.s03.p04
+  lines:
+  - 71
+  sample_sentence: '英国著名作家卢亚德·吉卜林（Rudyard Kipling）认为英国参与殖民地的建设是“白人的负担”，而在1865年，他的父亲约翰·洛克伍德·吉卜林（John '
+  mentions: 1
+  status: candidate
+  figures: []
+- name: 赛兰普·米申出版社
+  name_en: Serampore MissionPress
+  names_in_text:
+  - 赛兰普·米申出版社
+  - Serampore MissionPress
+  type_hint: person
+  hint_by:
+  - 中文名+括号英文名
+  segments:
+  - c16.s06.p03
+  lines:
+  - 129
+  sample_sentence: 同年，东印度公司成立了自己的出版社。
+  mentions: 1
+  status: candidate
+  figures: []
+- name: 路易斯·帕布里克
+  name_en: Louise Purbrick
+  names_in_text:
+  - 路易斯·帕布里克
+  - Louise Purbrick
+  type_hint: person
+  hint_by:
+  - 中文名+括号英文名
+  segments:
+  - c16.s15.p01
+  lines:
+  - 291
+  sample_sentence: 近几年世界博览会上的文献倾向于关注主要工业国家以外的参与者的作用，包括殖民地和其他领土的帝国。
+  mentions: 1
+  status: candidate
+  figures: []
+- name: 通过会展促进工业
+  name_en: ''
+  names_in_text:
+  - 通过会展促进工业
+  type_hint: procedure
+  hint_by:
+  - 词尾「工业」
+  segments:
+  - c16.s05.p04
+  lines:
+  - 117
+  sample_sentence: 比如在1886年，孟加拉地质学家帕拉马森纳·博斯（Pramathanath Bose, 1855—1935年）出版了一本小册子，其内容包括呼吁孟加拉提供更好的技
+  mentions: 1
+  status: candidate
+  figures: []
+- name: 重获荷属东印度群岛
+  name_en: ''
+  names_in_text:
+  - 重获荷属东印度群岛
+  type_hint: place
+  hint_by:
+  - 地名后缀「岛」
+  segments:
+  - c16.s12.p01
+  lines:
+  - 249
+  sample_sentence: 1815年，荷兰在拿破仑战争后重获荷属东印度群岛的控制权，荷兰政府恢复了与该地区的长期交往，这段历史可追溯至17世纪早期，当时荷兰东印度公司获得了该地区的特许执
+  mentions: 1
+  status: candidate
+  figures: []
+- name: 限公司
+  name_en: De Beers Consolidated Mines Ltd.
+  names_in_text:
+  - 限公司
+  - De Beers Consolidated Mines Ltd.
+  type_hint: person
+  hint_by:
+  - 中文名+括号英文名
+  segments:
+  - c16.s08.p03
+  lines:
+  - 218
+  sample_sentence: 钻石和黄金带来的财富愿景吸引了潜在的企业家，如英国人塞西尔·罗兹（Cecil Rhodes, 1853—1902年），他是戴比尔斯联合矿业有限公司（De Bee
+  mentions: 1
+  status: candidate
+  figures: []
+- name: 陶器工业
+  name_en: ''
+  names_in_text:
+  - 陶器工业
+  type_hint: procedure
+  hint_by:
+  - 词尾「工业」
+  segments:
+  - c16.s03.p04
+  lines:
+  - 71
+  sample_sentence: '英国著名作家卢亚德·吉卜林（Rudyard Kipling）认为英国参与殖民地的建设是“白人的负担”，而在1865年，他的父亲约翰·洛克伍德·吉卜林（John '
+  mentions: 1
+  status: candidate
+  figures: []
+- name: 雇员查理斯·威尔肯
+  name_en: Charles Wilkins
+  names_in_text:
+  - 雇员查理斯·威尔肯
+  - Charles Wilkins
+  type_hint: person
+  hint_by:
+  - 中文名+括号英文名+生卒年1749—1836
+  segments:
+  - c16.s06.p02
+  lines:
+  - 127
+  sample_sentence: 早期铸入金属模版的印度字母表是孟加拉语。
+  mentions: 1
+  status: candidate
+  figures: []
+- name: 雷蒙德·巴肖莱
+  name_en: Raymond Bachollet
+  names_in_text:
+  - 雷蒙德·巴肖莱
+  - Raymond Bachollet
+  type_hint: person
+  hint_by:
+  - 中文名+括号英文名
+  segments:
+  - c16.s15.p03
+  lines:
+  - 295
+  sample_sentence: Policy and Development of India, 1848—1939）。
+  mentions: 1
+  status: candidate
+  figures: []
+- name: 霍芬伯格
+  name_en: Peter H. Hoffenberg
+  names_in_text:
+  - 霍芬伯格
+  - Peter H. Hoffenberg
+  type_hint: person
+  hint_by:
+  - 中文名+括号英文名
+  segments:
+  - c16.s15.p01
+  lines:
+  - 291
+  sample_sentence: 近几年世界博览会上的文献倾向于关注主要工业国家以外的参与者的作用，包括殖民地和其他领土的帝国。
+  mentions: 1
+  status: candidate
+  figures: []
+- name: 非工业
+  name_en: ''
+  names_in_text:
+  - 非工业
+  type_hint: procedure
+  hint_by:
+  - 词尾「工业」
+  segments:
+  - c16.s11.p03
+  lines:
+  - 245
+  sample_sentence: 1902年11月，法国人举办了一场世界博览 会，这可能是首次在非工业化国家举办的博览会。
+  mentions: 1
+  status: candidate
+  figures: []
+- name: 非洲
+  name_en: ''
+  names_in_text:
+  - 非洲
+  type_hint: term
+  hint_by:
+  - 引号内术语
+  segments:
+  - c16.s09.p01
+  lines:
+  - 222
+  sample_sentence: 对欧洲制造商们来说，非洲被当作推销消费品增添异域风格的背景。
+  mentions: 1
+  status: candidate
+  figures: []
+- name: 马德拉斯本土工业
+  name_en: ''
+  names_in_text:
+  - 马德拉斯本土工业
+  type_hint: procedure
+  hint_by:
+  - 词尾「工业」
+  segments:
+  - c16.s03.p02
+  lines:
+  - 67
+  sample_sentence: 1839年，佛德瑞克·柯本（Frederick Corbyn，生卒年不详）成立了加尔各答力学研究所和艺术学校（Calcutta Mechanics' Insti
+  mentions: 1
+  status: candidate
+  figures: []
+- name: 鲁吉
+  name_en: Dadabhai Naroji
+  names_in_text:
+  - 鲁吉
+  - Dadabhai Naroji
+  type_hint: person
+  hint_by:
+  - 中文名+括号英文名+生卒年1825—1917
+  segments:
+  - c16.s05.p05
+  lines:
+  - 119
+  sample_sentence: 民族主义运动已反对了英国自19世纪50年代一直存在的观念，1885年成立的印度国民大会党（INC）促成了一个组织的形成，可以通过改革创新为抵抗政策提供支持。
+  mentions: 1
+  status: candidate
+  figures: []

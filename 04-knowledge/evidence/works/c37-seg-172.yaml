@@ -1,0 +1,39 @@
+# 证据表 · c37-seg-172
+# 生成：scripts/build_evidence.py（evidence_id / source_id / source_span / original_quote 不要手改）
+# 手填：field =「<字段组>/<项目>」，claim_scope = 五级之一
+# 空 field 或空 claim_scope 视为未登记，check_evidence.py 报 E。
+schema_version: 1
+kind: evidence-table
+ku_id: works/c37-seg-172.md
+ku_type: work
+doc_id: ch37-second-world-war
+independence_group: book_ch37-second-world-war
+evidence:
+- evidence_id: evd-c37-seg-172-001
+  field: 创作过程/要点1
+  source_id: ch37-second-world-war
+  source_span: L472
+  original_quote: 在20世纪30年代中期，陆军航空队开始开发一系列的重型轰炸机，这些轰炸机在空战中 发挥了关键的战略作用。
+  claim_scope: basic_fact
+  accessed_date: null
+- evidence_id: evd-c37-seg-172-002
+  field: 创作过程/要点2
+  source_id: ch37-second-world-war
+  source_span: L472
+  original_quote: 第一架重型轰炸机是B-17，设计完成于1935年，几年之后投入使用。
+  claim_scope: basic_fact
+  accessed_date: null
+- evidence_id: evd-c37-seg-172-003
+  field: 创作过程/要点3
+  source_id: ch37-second-world-war
+  source_span: L472
+  original_quote: 多枪装置以及长距离运输重型炸弹的能力为其赢得了“飞行堡垒”的赞誉。
+  claim_scope: basic_fact
+  accessed_date: null
+- evidence_id: evd-c37-seg-172-004
+  field: 创作过程/要点4
+  source_id: ch37-second-world-war
+  source_span: L472
+  original_quote: B-17在战争之前和战争之后经历了一些更新换代，其显著的改进之一就是采用了有机玻璃制造的鼻锥，有机玻璃是一种耐久性丙烯酸材料，1933年由美国公司罗门哈斯（Rohm and Haas）第一次引入了市场。
+  claim_scope: basic_fact
+  accessed_date: null

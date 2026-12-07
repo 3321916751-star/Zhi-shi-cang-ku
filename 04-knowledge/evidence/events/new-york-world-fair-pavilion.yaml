@@ -1,0 +1,46 @@
+# 证据表 · new-york-world-fair-pavilion
+# 生成：scripts/build_evidence.py（evidence_id / source_id / source_span / original_quote 不要手改）
+# 手填：field =「<字段组>/<项目>」，claim_scope = 五级之一
+# 空 field 或空 claim_scope 视为未登记，check_evidence.py 报 E。
+schema_version: 1
+kind: evidence-table
+ku_id: events/new-york-world-fair-pavilion.md
+ku_type: event
+doc_id: ch32-middle-east
+independence_group: book_ch32-middle-east
+evidence:
+- evidence_id: evd-new-york-world-fair-pavilion-001
+  field: 创作过程/巴黎
+  source_id: ch32-middle-east
+  source_span: L538
+  original_quote: 黎凡特（Levant）展会参加了巴黎的两个巴勒斯坦展——1931年的殖民地展览会和1937年的世界展览会，由亚历山大·泽尔（Alexander Ezer）的“城市与工业”（Town & Industry）组织。
+  claim_scope: basic_fact
+  accessed_date: null
+- evidence_id: evd-new-york-world-fair-pavilion-002
+  field: 创作过程/威斯格尔
+  source_id: ch32-middle-east
+  source_span: L538
+  original_quote: 世界展览会是由美国犹太复国主义者发起，美国的剧院经理人、犹太复国主义活跃分子迈耶·威斯格尔（Meyer Weisgal）组织的一项活动。
+  claim_scope: basic_fact
+  accessed_date: null
+- evidence_id: evd-new-york-world-fair-pavilion-003
+  field: 创作过程/设计
+  source_id: ch32-middle-east
+  source_span: L538
+  original_quote: 威斯格尔（Weisgal）的一位同事建议由诺曼·贝尔·盖茨（Norman Bel Geddes）设计巴勒斯坦展馆，被威斯格尔拒绝，而最终选择担任黎凡特（Levant）展会技术部门主管的设计师阿里耶·埃尔-哈纳尼（Arieh El-Hanani）设计。
+  claim_scope: basic_fact
+  accessed_date: null
+- evidence_id: evd-new-york-world-fair-pavilion-004
+  field: 创作过程/政治
+  source_id: ch32-middle-east
+  source_span: L540
+  original_quote: 纽约的展会比黎凡特展会获得的政治效益更高，黎凡特展会的目的是展示犹太人的工业成就，推广犹太居民的业绩。
+  claim_scope: basic_fact
+  accessed_date: null
+- evidence_id: evd-new-york-world-fair-pavilion-005
+  field: 创作过程/排除
+  source_id: ch32-middle-east
+  source_span: L540
+  original_quote: 因此，该展馆集中描述了犹太人的事迹，将阿拉伯人排除在外。
+  claim_scope: basic_fact
+  accessed_date: null

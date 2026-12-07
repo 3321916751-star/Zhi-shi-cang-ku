@@ -1,0 +1,32 @@
+# 证据表 · lov-furniture
+# 生成：scripts/build_evidence.py（evidence_id / source_id / source_span / original_quote 不要手改）
+# 手填：field =「<字段组>/<项目>」，claim_scope = 五级之一
+# 空 field 或空 claim_scope 视为未登记，check_evidence.py 报 E。
+schema_version: 1
+kind: evidence-table
+ku_id: institutions/lov-furniture.md
+ku_type: institution
+doc_id: ch24-western-southern-europe
+independence_group: book_ch24-western-southern-europe
+evidence:
+- evidence_id: evd-lov-furniture-001
+  field: 基本信息/成立
+  source_id: ch24-western-southern-europe
+  source_span: L81
+  original_quote: 这个家具厂是1910年由杰瑞特·佩尔特（Gerrit Pelt, 1864—1956）创立的，他的目标是不用诉诸革命的方式来改革社会。
+  claim_scope: basic_fact
+  accessed_date: null
+- evidence_id: evd-lov-furniture-002
+  field: 创作过程/结局
+  source_id: ch24-western-southern-europe
+  source_span: L81
+  original_quote: 虽然LOV没有成功创造出低成本家具生产线，但佩尔特的确在工作条件方面进行了重大创新：允许工人在公司管理方面拥有发言权，并分享公司利润。
+  claim_scope: basic_fact
+  accessed_date: null
+- evidence_id: evd-lov-furniture-003
+  field: 创作过程/创新
+  source_id: ch24-western-southern-europe
+  source_span: L81
+  original_quote: 除了支付工人高额的工资，LOV是荷兰第一家引入八小时工作制的家具厂，也是第一家为工人提供带薪休假的家具厂。
+  claim_scope: basic_fact
+  accessed_date: null

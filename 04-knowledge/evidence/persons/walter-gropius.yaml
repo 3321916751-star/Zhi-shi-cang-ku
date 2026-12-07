@@ -1,0 +1,32 @@
+# 证据表 · walter-gropius
+# 生成：scripts/build_evidence.py（evidence_id / source_id / source_span / original_quote 不要手改）
+# 手填：field =「<字段组>/<项目>」，claim_scope = 五级之一
+# 空 field 或空 claim_scope 视为未登记，check_evidence.py 报 E。
+schema_version: 1
+kind: evidence-table
+ku_id: persons/walter-gropius.md
+ku_type: person
+doc_id: ch21-weimar-germany
+independence_group: book_ch21-weimar-germany
+evidence:
+- evidence_id: evd-walter-gropius-001
+  field: 基本信息/生卒
+  source_id: ch21-weimar-germany
+  source_span: L23
+  original_quote: 沃尔特·格罗皮乌斯（Walter Gropius, 1883—1969）是工作者协会主旨的忠实拥护者，他在1919年4月成为包豪斯的校长，同时也是德意志制造联盟的成员，有关于他的设计思想研究是一项十分有趣的课题。
+  claim_scope: basic_fact
+  accessed_date: null
+- evidence_id: evd-walter-gropius-002
+  field: 创作过程/经历
+  source_id: ch21-weimar-germany
+  source_span: L23
+  original_quote: 战前，格罗皮乌斯曾短暂地任职于彼得·贝伦斯（Peter Behrens）工作室，在这里，他为通用电气公司（AEG）进行设计指导，并为柯尼斯堡（Konigsberg）铁路工厂设计过机车车身与卧铺车厢的内饰。
+  claim_scope: basic_fact
+  accessed_date: null
+- evidence_id: evd-walter-gropius-003
+  field: 创作过程/理念
+  source_id: ch21-weimar-germany
+  source_span: L23
+  original_quote: 作为工作者协会的成员，格罗皮乌斯或许是深感于战争所造成的巨大破坏力，从而希望能够通过复兴手工业的方式来摆脱工业社会带来的窒息感，以此重现具有高尚道德情操的手工业社会环境。
+  claim_scope: basic_fact
+  accessed_date: null

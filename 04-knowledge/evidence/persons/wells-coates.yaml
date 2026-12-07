@@ -1,0 +1,46 @@
+# 证据表 · wells-coates
+# 生成：scripts/build_evidence.py（evidence_id / source_id / source_span / original_quote 不要手改）
+# 手填：field =「<字段组>/<项目>」，claim_scope = 五级之一
+# 空 field 或空 claim_scope 视为未登记，check_evidence.py 报 E。
+schema_version: 1
+kind: evidence-table
+ku_id: persons/wells-coates.md
+ku_type: person
+doc_id: ch23-britain
+independence_group: book_ch23-britain
+evidence:
+- evidence_id: evd-wells-coates-001
+  field: 基本信息/背景
+  source_id: ch23-britain
+  source_span: L100
+  original_quote: 科茨原本有工程学的背景，他可以为十个以内的不同工作室的协作设计控制系统。
+  claim_scope: basic_fact
+  accessed_date: null
+- evidence_id: evd-wells-coates-002
+  field: 创作过程/BBC
+  source_id: ch23-britain
+  source_span: L100
+  original_quote: 他所设计的麦克风，后来成为BBC使用的标准麦克风，这种麦克风悬置在一个平衡仪上，可以在工作室 中的任何部分自由移动。
+  claim_scope: basic_fact
+  accessed_date: null
+- evidence_id: evd-wells-coates-003
+  field: 创作过程/家具
+  source_id: ch23-britain
+  source_span: L122
+  original_quote: 作为一名家具设计师，科茨为P.E.L.有限责任公司设计了钢制椅和沙发床，为“Isokon”设计夹板书柜。
+  claim_scope: basic_fact
+  accessed_date: null
+- evidence_id: evd-wells-coates-004
+  field: 创作过程/建筑
+  source_id: ch23-britain
+  source_span: L118
+  original_quote: 1933年，普里查德和威尔斯·科茨成立了一个建筑公司，很快这个公司改名为“Isokon股份有限公司”，公司的目标是设计标准化房间的原型，这一雄心壮志很快被纳入公司的第一个大项目朗街公寓（Lawn Road Flats）中，这个项目是由钢筋混凝土建成的四层标准化公寓。
+  claim_scope: basic_fact
+  accessed_date: null
+- evidence_id: evd-wells-coates-005
+  field: 创作过程/组织
+  source_id: ch23-britain
+  source_span: L120
+  original_quote: 当在朗街公寓项目工作的时候，科茨活跃 在两个组织之间，即“火星”（MARS）与“第一单元”（Unit One），这两个组织分别在现代建筑与设计方面有自身的特色。
+  claim_scope: basic_fact
+  accessed_date: null

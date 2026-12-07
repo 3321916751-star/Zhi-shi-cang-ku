@@ -1,0 +1,39 @@
+# 证据表 · chicago-foundation-course
+# 生成：scripts/build_evidence.py（evidence_id / source_id / source_span / original_quote 不要手改）
+# 手填：field =「<字段组>/<项目>」，claim_scope = 五级之一
+# 空 field 或空 claim_scope 视为未登记，check_evidence.py 报 E。
+schema_version: 1
+kind: evidence-table
+ku_id: institutions/chicago-foundation-course.md
+ku_type: institution
+doc_id: ch28-united-states
+independence_group: book_ch28-united-states
+evidence:
+- evidence_id: evd-chicago-foundation-course-001
+  field: 基本信息/性质
+  source_id: ch28-united-states
+  source_span: L715
+  original_quote: 芝加哥设计学校课程的核心是基础课。
+  claim_scope: basic_fact
+  accessed_date: null
+- evidence_id: evd-chicago-foundation-course-002
+  field: 创作过程/源自
+  source_id: ch28-united-states
+  source_span: L715
+  original_quote: 这些基础课某种程度上源自包豪斯的基础课，1923年莫霍利曾代替约翰内斯·伊顿在包豪斯教授基础课。
+  claim_scope: basic_fact
+  accessed_date: null
+- evidence_id: evd-chicago-foundation-course-003
+  field: 创作过程/独特
+  source_id: ch28-united-states
+  source_span: L715
+  original_quote: 20世纪30年代，美国没有其他设计学校有类似课程，它的目的是打开学生的思维，尝试以各种材料创作。
+  claim_scope: basic_fact
+  accessed_date: null
+- evidence_id: evd-chicago-foundation-course-004
+  field: 创作过程/人文
+  source_id: ch28-united-states
+  source_span: L715
+  original_quote: 莫霍利也相信艺术家和设计师需要深厚的人文教育，因此他聘请了哲学家查尔斯·莫里斯和芝加哥大学的其他两位教授在学校上课，但他们只教授了很短一段时期。
+  claim_scope: basic_fact
+  accessed_date: null

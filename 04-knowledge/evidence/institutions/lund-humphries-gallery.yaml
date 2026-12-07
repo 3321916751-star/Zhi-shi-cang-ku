@@ -1,0 +1,32 @@
+# 证据表 · lund-humphries-gallery
+# 生成：scripts/build_evidence.py（evidence_id / source_id / source_span / original_quote 不要手改）
+# 手填：field =「<字段组>/<项目>」，claim_scope = 五级之一
+# 空 field 或空 claim_scope 视为未登记，check_evidence.py 报 E。
+schema_version: 1
+kind: evidence-table
+ku_id: institutions/lund-humphries-gallery.md
+ku_type: institution
+doc_id: ch23-britain
+independence_group: book_ch23-britain
+evidence:
+- evidence_id: evd-lund-humphries-gallery-001
+  field: 创作过程/展示
+  source_id: ch23-britain
+  source_span: L412
+  original_quote: 那时他所在的公司有一家画廊，从1935年起他就开始在画廊里展示一些设计师设计的作品。
+  claim_scope: basic_fact
+  accessed_date: null
+- evidence_id: evd-lund-humphries-gallery-002
+  field: 创作过程/奇肖尔德
+  source_id: ch23-britain
+  source_span: L412
+  original_quote: 1935年扬·奇肖尔德在这家画廊进行了首次展览，或许也正因为这次展览，让他随后接到伦德·汉弗莱斯与企 鹅图书出版社出版商艾伦·莱恩（Allen Lane）的设计任务。
+  claim_scope: basic_fact
+  accessed_date: null
+- evidence_id: evd-lund-humphries-gallery-003
+  field: 创作过程/艺术家
+  source_id: ch23-britain
+  source_span: L412
+  original_quote: 在伦德·汉弗莱斯（Lund Humphries）画廊中展出的其他艺术家中，有名的还有德国设计师汉斯·施莱格（Hans Schleger），他在展览之后不久就移民到英国，以及简·乐·维特（Jan Le Witt, 1907—1991）和乔治·黑姆（George Him, 1900—1982），这是波兰的一个艺术家团队，他们也因为自身国家被纳粹占领而到了英国（图23.19）。
+  claim_scope: basic_fact
+  accessed_date: null

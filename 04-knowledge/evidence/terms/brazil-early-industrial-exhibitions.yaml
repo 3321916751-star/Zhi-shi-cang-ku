@@ -1,0 +1,39 @@
+# 证据表 · brazil-early-industrial-exhibitions
+# 生成：scripts/build_evidence.py（evidence_id / source_id / source_span / original_quote 不要手改）
+# 手填：field =「<字段组>/<项目>」，claim_scope = 五级之一
+# 空 field 或空 claim_scope 视为未登记，check_evidence.py 报 E。
+schema_version: 1
+kind: evidence-table
+ku_id: terms/brazil-early-industrial-exhibitions.md
+ku_type: term
+doc_id: ch29-latin-america-caribbean
+independence_group: book_ch29-latin-america-caribbean
+evidence:
+- evidence_id: evd-brazil-early-industrial-exhibitions-001
+  field: 创作过程/国际展
+  source_id: ch29-latin-america-caribbean
+  source_span: L483
+  original_quote: 自19世纪60年代以来，巴西一直参加国外各类重要的国际展览会，尽管其展馆几乎没有提 供足够令人信服的材料来证明一个现代国家的兴起。
+  claim_scope: basic_fact
+  accessed_date: null
+- evidence_id: evd-brazil-early-industrial-exhibitions-002
+  field: 创作过程/参展
+  source_id: ch29-latin-america-caribbean
+  source_span: L483
+  original_quote: 据当时的官方估计约有3000个工业企业参展，虽然大多数都是小企业。
+  claim_scope: basic_fact
+  accessed_date: null
+- evidence_id: evd-brazil-early-industrial-exhibitions-003
+  field: 创作过程/产品
+  source_id: ch29-latin-america-caribbean
+  source_span: L483
+  original_quote: 其中最重要的产品是纺织品，里约热内卢、圣保罗和南里奥格兰德（Rio Grande do Sul）则是当时主要的工业中心。
+  claim_scope: basic_fact
+  accessed_date: null
+- evidence_id: evd-brazil-early-industrial-exhibitions-004
+  field: 创作过程/展厅
+  source_id: ch29-latin-america-caribbean
+  source_span: L483
+  original_quote: 尽管在这些中心里都有工业企业，但这些展厅是仿照欧洲历史的艺术风格设计的，例如圣保罗州的展厅，便由无数圆顶和丰富的巴洛克装饰构成。
+  claim_scope: basic_fact
+  accessed_date: null

@@ -1,0 +1,46 @@
+# 证据表 · obraje
+# 生成：scripts/build_evidence.py（evidence_id / source_id / source_span / original_quote 不要手改）
+# 手填：field =「<字段组>/<项目>」，claim_scope = 五级之一
+# 空 field 或空 claim_scope 视为未登记，check_evidence.py 报 E。
+schema_version: 1
+kind: evidence-table
+ku_id: institutions/obraje.md
+ku_type: institution
+doc_id: ch15-other-industrialization
+independence_group: book_ch15-other-industrialization
+evidence:
+- evidence_id: evd-obraje-001
+  field: 题名/中文名
+  source_id: ch15-other-industrialization
+  source_span: L21
+  original_quote: 最典型的殖民地工业企业是奥夫拉赫（obraje），这种工厂可以雇佣几百名工人。
+  claim_scope: basic_fact
+  accessed_date: null
+- evidence_id: evd-obraje-002
+  field: 基本信息/起源
+  source_id: ch15-other-industrialization
+  source_span: L21
+  original_quote: 奥夫拉赫原本是一种可上溯至17世纪的殖民机构，一种血汗工厂，最早时使用奴隶和在偏远地区购买的劳工。
+  claim_scope: basic_fact
+  accessed_date: null
+- evidence_id: evd-obraje-003
+  field: 创作过程/劳工
+  source_id: ch15-other-industrialization
+  source_span: L21
+  original_quote: 在殖民时代之后，这些工厂开始雇佣付薪工人，其中许多都是新移民。
+  claim_scope: basic_fact
+  accessed_date: null
+- evidence_id: evd-obraje-004
+  field: 创作过程/纺织
+  source_id: ch15-other-industrialization
+  source_span: L21
+  original_quote: 它们的核心产品是纺织，主要是毛织品，但棉织品也有一定比重。
+  claim_scope: basic_fact
+  accessed_date: null
+- evidence_id: evd-obraje-005
+  field: 创作过程/皮革
+  source_id: ch15-other-industrialization
+  source_span: L21
+  original_quote: 此外，皮革也被加工和制成 各种产品，以满足家用或产业需求，包括鞋子、围裙和长裤，以及养马用的缰绳、皮带、包和桶。
+  claim_scope: basic_fact
+  accessed_date: null

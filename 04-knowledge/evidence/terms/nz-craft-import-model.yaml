@@ -1,0 +1,32 @@
+# 证据表 · nz-craft-import-model
+# 生成：scripts/build_evidence.py（evidence_id / source_id / source_span / original_quote 不要手改）
+# 手填：field =「<字段组>/<项目>」，claim_scope = 五级之一
+# 空 field 或空 claim_scope 视为未登记，check_evidence.py 报 E。
+schema_version: 1
+kind: evidence-table
+ku_id: terms/nz-craft-import-model.md
+ku_type: term
+doc_id: ch31-commonwealth
+independence_group: book_ch31-commonwealth
+evidence:
+- evidence_id: evd-nz-craft-import-model-001
+  field: 创作过程/进口
+  source_id: ch31-commonwealth
+  source_span: L597
+  original_quote: 在 20 世纪初，大多数的新西兰家庭用品都是从英国进口的。
+  claim_scope: basic_fact
+  accessed_date: null
+- evidence_id: evd-nz-craft-import-model-002
+  field: 创作过程/设计
+  source_id: ch31-commonwealth
+  source_span: L597
+  original_quote: 英国制造商设计墙纸、窗帘、室内装饰织物和地毯等，所以中产阶级的房主们依赖于英国人的品位，几乎没有可以选择的本土制品，来定义一种明确的新西兰家庭风格。
+  claim_scope: basic_fact
+  accessed_date: null
+- evidence_id: evd-nz-craft-import-model-003
+  field: 创作过程/学校
+  source_id: ch31-commonwealth
+  source_span: L597
+  original_quote: 当地的艺术学校是按照英国的模式建立的，然而与之不同的是：在英国，装饰理论和手工艺技能可以应用于工业，但在新西兰则很少有这样的制造业，可以让艺术院校毕业生的技能得以发挥。
+  claim_scope: basic_fact
+  accessed_date: null

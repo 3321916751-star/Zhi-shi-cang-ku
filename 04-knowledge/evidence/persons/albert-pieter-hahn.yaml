@@ -1,0 +1,25 @@
+# 证据表 · albert-pieter-hahn
+# 生成：scripts/build_evidence.py（evidence_id / source_id / source_span / original_quote 不要手改）
+# 手填：field =「<字段组>/<项目>」，claim_scope = 五级之一
+# 空 field 或空 claim_scope 视为未登记，check_evidence.py 报 E。
+schema_version: 1
+kind: evidence-table
+ku_id: persons/albert-pieter-hahn.md
+ku_type: person
+doc_id: ch16-asia-africa-preindustrial
+independence_group: book_ch16-asia-africa-preindustrial
+evidence:
+- evidence_id: evd-albert-pieter-hahn-001
+  field: 题名/中文名
+  source_id: ch16-asia-africa-preindustrial
+  source_span: L255
+  original_quote: 展览会的海报由艾伯特·彼特·哈恩（Albert Pieter HahnSr.，1877—1918年）公爵设计。
+  claim_scope: basic_fact
+  accessed_date: null
+- evidence_id: evd-albert-pieter-hahn-002
+  field: 创作过程/象征
+  source_id: ch16-asia-africa-preindustrial
+  source_span: L255
+  original_quote: 对她的描绘既非采用漫画手法，亦非采用浪漫主义手法，而是把她描绘成一个永生的孩童，象征着荷属东印度群岛永恒的生命之灵气。
+  claim_scope: basic_fact
+  accessed_date: null

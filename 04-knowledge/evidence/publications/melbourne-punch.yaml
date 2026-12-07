@@ -1,0 +1,40 @@
+# 证据表 · melbourne-punch
+# 生成：scripts/build_evidence.py（evidence_id / source_id / source_span / original_quote 不要手改）
+# 手填：field =「<字段组>/<项目>」，claim_scope = 五级之一
+# 空 field 或空 claim_scope 视为未登记，check_evidence.py 报 E。
+schema_version: 1
+kind: evidence-table
+ku_id: publications/melbourne-punch.md
+ku_type: publication
+doc_id: ch14-canada-australia-nz
+independence_group: book_ch14-canada-australia-nz
+evidence:
+- evidence_id: evd-melbourne-punch-001
+  field: 题名/中文名
+  source_id: ch14-canada-australia-nz
+  source_span: L262
+  original_quote: 首批期刊包括始发于1855年的《墨尔本潘趣》（Melbourne Punch），它几乎是《伦敦先驱报》（London Forerunner）的翻版（图14.11）。
+  claim_scope: basic_fact
+  accessed_date: null
+- evidence_id: evd-melbourne-punch-002
+  field: 创作过程/各地版本
+  source_id: ch14-canada-australia-nz
+  source_span: L262
+  original_quote: 不同版本的《潘趣》出现在澳大利亚其他城市，包括《悉
+  claim_scope: basic_fact
+  accessed_date: null
+- evidence_id: evd-melbourne-punch-003
+  field: 创作过程/催生
+  source_id: ch14-canada-australia-nz
+  source_span: L270
+  original_quote: 这些杂志包括短命的《花招》（Humbug, 1869—1870年）；《席间闲谈》（Table Talk, 1885—1939年）；《牛蚁》（The Bull-Ant）， 后更名为《蚂蚁》(The Ant, 1890—1892年);《评论的评论》(Review of Reviews), 后更名为《斯特德评论》(Stead's Review, 1892—1934年);《克拉里恩》(The
+    Clarion, 1897—1909年)以及《漫步者》(The Rambler, 1899年)。
+  claim_scope: basic_fact
+  accessed_date: null
+- evidence_id: evd-melbourne-punch-004
+  field: 创作过程/策略
+  source_id: ch14-canada-australia-nz
+  source_span: L270
+  original_quote: 这些杂志不但建立了一种书面讽刺的模式, 而且形成了一种含有漫画和漫画插图的编辑策略。
+  claim_scope: basic_fact
+  accessed_date: null

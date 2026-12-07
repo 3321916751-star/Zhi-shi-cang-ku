@@ -1,0 +1,32 @@
+# 证据表 · gupta-script
+# 生成：scripts/build_evidence.py（evidence_id / source_id / source_span / original_quote 不要手改）
+# 手填：field =「<字段组>/<项目>」，claim_scope = 五级之一
+# 空 field 或空 claim_scope 视为未登记，check_evidence.py 报 E。
+schema_version: 1
+kind: evidence-table
+ku_id: terms/gupta-script.md
+ku_type: term
+doc_id: ch05-asia-africa-americas
+independence_group: book_ch05-asia-africa-americas
+evidence:
+- evidence_id: evd-gupta-script-001
+  field: 基本信息/年代
+  source_id: ch05-asia-africa-americas
+  source_span: L157
+  original_quote: 另外，笈多文也很重要，这是一种产生于4世纪到6世纪印度北部的字母文字系统，根据4世纪笈多帝国的统治者而命名。
+  claim_scope: basic_fact
+  accessed_date: null
+- evidence_id: evd-gupta-script-002
+  field: 释义/来源
+  source_id: ch05-asia-africa-americas
+  source_span: L157
+  original_quote: 它发源于婆罗米文并且影响了其他的印度文字，包括用来书写梵文（Devanagari）字母、印地语和其他各种语言。
+  claim_scope: basic_fact
+  accessed_date: null
+- evidence_id: evd-gupta-script-003
+  field: 评价与研究/梵文特征
+  source_id: ch05-asia-africa-americas
+  source_span: L157
+  original_quote: 梵文字母在7世纪开始使用，并在那段时期逐渐成熟。
+  claim_scope: basic_fact
+  accessed_date: null

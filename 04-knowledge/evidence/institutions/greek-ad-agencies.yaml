@@ -1,0 +1,40 @@
+# 证据表 · greek-ad-agencies
+# 生成：scripts/build_evidence.py（evidence_id / source_id / source_span / original_quote 不要手改）
+# 手填：field =「<字段组>/<项目>」，claim_scope = 五级之一
+# 空 field 或空 claim_scope 视为未登记，check_evidence.py 报 E。
+schema_version: 1
+kind: evidence-table
+ku_id: institutions/greek-ad-agencies.md
+ku_type: institution
+doc_id: ch24-western-southern-europe
+independence_group: book_ch24-western-southern-europe
+evidence:
+- evidence_id: evd-greek-ad-agencies-001
+  field: 创作过程/GEO
+  source_id: ch24-western-southern-europe
+  source_span: L869
+  original_quote: 另一个早期的广告公司是 GEO，由毕业于美术学院的画家兼雕刻家艾格拉斯·西奥多洛保罗斯（Aggelos Theodoropoulos, 1883—1965）创办于 1919 年。
+  claim_scope: basic_fact
+  accessed_date: null
+- evidence_id: evd-greek-ad-agencies-002
+  field: 创作过程/四色印刷
+  source_id: ch24-western-southern-europe
+  source_span: L869
+  original_quote: 他是最早用四色印刷技术打印海报的艺术家之一，这种技术在第二次世界大战后才在希腊流行起来。
+  claim_scope: basic_fact
+  accessed_date: null
+- evidence_id: evd-greek-ad-agencies-003
+  field: 创作过程/规模
+  source_id: ch24-western-southern-europe
+  source_span: L873
+  original_quote: 广告公司继续在20世纪二三十年代发展起来，到1940年雅典已经有19家之多。
+  claim_scope: basic_fact
+  accessed_date: null
+- evidence_id: evd-greek-ad-agencies-004
+  field: 创作过程/先驱
+  source_id: ch24-western-southern-europe
+  source_span: L873
+  original_quote: 在这段时期内出现的公司包括由科斯塔斯·科加斯（Kostas Kotzias，生卒不详）创办于1927年的“格瑞克”（Greka）；同年由塞奥佐罗·塔桑蒂利斯（Theodoros Tsantilis）创办的“DITS”；由塔索斯·巴瑞利斯（Tassos Bryonis）创办的“阿尔玛”（Alma）；由塔基斯·西奥多洛保罗斯（Takis Theofilopoulos）和艾格拉斯·特洛安诺斯（Aggelos
+    Troianos）创办的“梅涅特”（Menetor）；以及由米诺斯·西米尼迪斯（Minos Symeonidis）创立的“米诺斯”（Minos），这家公司成为希腊最大的广告公司之一，在产品营销、市场调研和其他相关领域扮演了先驱者角色。
+  claim_scope: basic_fact
+  accessed_date: null

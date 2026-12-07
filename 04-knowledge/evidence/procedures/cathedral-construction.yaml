@@ -1,0 +1,60 @@
+# 证据表 · cathedral-construction
+# 生成：scripts/build_evidence.py（evidence_id / source_id / source_span / original_quote 不要手改）
+# 手填：field =「<字段组>/<项目>」，claim_scope = 五级之一
+# 空 field 或空 claim_scope 视为未登记，check_evidence.py 报 E。
+schema_version: 1
+kind: evidence-table
+ku_id: procedures/cathedral-construction.md
+ku_type: procedure
+doc_id: ch04-medieval-islamic
+independence_group: book_ch04-medieval-islamic
+evidence:
+- evidence_id: evd-cathedral-construction-001
+  field: 基本信息/组织原则
+  source_id: ch04-medieval-islamic
+  source_span: L99
+  original_quote: 教堂的设计团队按等级高低进行组织，建筑师位于最高等级，接下来是雕刻家、泥瓦匠和石匠、设计师和彩色玻璃匠、木匠和制作室内家具的木工、建筑工及凿石匠、粉刷匠及在建筑工地搬运材料的普通工人。
+  claim_scope: source_claim
+  accessed_date: null
+- evidence_id: evd-cathedral-construction-002
+  field: 基本信息/场地
+  source_id: ch04-medieval-islamic
+  source_span: L99
+  original_quote: 建筑师在绘图室绘制建筑方案，屋内地板由石灰覆盖，建筑师可在此之上绘制拱顶的某一部分或其他的建筑部件。
+  claim_scope: basic_fact
+  accessed_date: null
+- evidence_id: evd-cathedral-construction-003
+  field: 步骤/二
+  source_id: ch04-medieval-islamic
+  source_span: L99
+  original_quote: 随后木匠按照原绘画尺寸制作木质模板，用于石刻部件。
+  claim_scope: basic_fact
+  accessed_date: null
+- evidence_id: evd-cathedral-construction-004
+  field: 历史变化/现代评价
+  source_id: ch04-medieval-islamic
+  source_span: L103
+  original_quote: 作为德国包豪斯的第一位代表人物，格罗皮乌斯在学院宣言中把教堂视作匠人间为了崇高的目标合作的典范。
+  claim_scope: interpretive_claim
+  accessed_date: null
+- evidence_id: evd-cathedral-construction-005
+  field: 历史变化/后续影响
+  source_id: ch04-medieval-islamic
+  source_span: L103
+  original_quote: 事实上，教堂建筑团队的管理包括各种技艺在建筑过程中的运用，同时该管理技巧对未来大型项目设计团队的管理具有重要贡献。
+  claim_scope: source_claim
+  accessed_date: null
+- evidence_id: evd-cathedral-construction-006
+  field: 评价与研究/本章判断
+  source_id: ch04-medieval-islamic
+  source_span: L103
+  original_quote: 在教堂的建筑过程中，匠人会感到强烈的使命感，这一点在为民间客户雕刻、制作家具或其他装饰物件的过程中无法感受到。
+  claim_scope: source_claim
+  accessed_date: null
+- evidence_id: evd-cathedral-construction-007
+  field: 基本信息/时段
+  source_id: ch04-medieval-islamic
+  source_span: L97
+  original_quote: 教堂建筑黄金时代，有时亦称为“教堂的十字军东征”（cathedral crusade），最早始于12世纪，持续时间超过150年。
+  claim_scope: basic_fact
+  accessed_date: null

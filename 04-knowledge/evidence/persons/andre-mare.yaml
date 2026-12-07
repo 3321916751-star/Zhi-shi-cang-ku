@@ -1,0 +1,25 @@
+# 证据表 · andre-mare
+# 生成：scripts/build_evidence.py（evidence_id / source_id / source_span / original_quote 不要手改）
+# 手填：field =「<字段组>/<项目>」，claim_scope = 五级之一
+# 空 field 或空 claim_scope 视为未登记，check_evidence.py 报 E。
+schema_version: 1
+kind: evidence-table
+ku_id: persons/andre-mare.md
+ku_type: person
+doc_id: ch22-france
+independence_group: book_ch22-france
+evidence:
+- evidence_id: evd-andre-mare-001
+  field: 创作过程/合作
+  source_id: ch22-france
+  source_span: L16
+  original_quote: 其中就有路易斯·苏（Louis Süe, 1875—1968）的团队和安德烈·米尔（André Mare, 1885—1932）的团队，他们设计了喷漆灰杨木制作的廉价的家具系列。
+  claim_scope: basic_fact
+  accessed_date: null
+- evidence_id: evd-andre-mare-002
+  field: 创作过程/转向
+  source_id: ch22-france
+  source_span: L18
+  original_quote: 建筑师苏和画家米尔在创作了他们的低成本家具系列后，转向昂贵家具设计，这件明显源自野兽派绘画的屏风就是一个例子（彩图10）。
+  claim_scope: basic_fact
+  accessed_date: null

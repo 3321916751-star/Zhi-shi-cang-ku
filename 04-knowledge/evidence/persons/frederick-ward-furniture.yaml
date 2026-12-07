@@ -1,0 +1,46 @@
+# 证据表 · frederick-ward-furniture
+# 生成：scripts/build_evidence.py（evidence_id / source_id / source_span / original_quote 不要手改）
+# 手填：field =「<字段组>/<项目>」，claim_scope = 五级之一
+# 空 field 或空 claim_scope 视为未登记，check_evidence.py 报 E。
+schema_version: 1
+kind: evidence-table
+ku_id: persons/frederick-ward-furniture.md
+ku_type: person
+doc_id: ch31-commonwealth
+independence_group: book_ch31-commonwealth
+evidence:
+- evidence_id: evd-frederick-ward-furniture-001
+  field: 创作过程/领军
+  source_id: ch31-commonwealth
+  source_span: L379
+  original_quote: 澳大利亚现代家具设计的领军人物是弗雷德里克·沃德（Frederick Ward,1900—1990），根据罗宾·博伊德（Robin Boyd）的研究，沃德从20世纪20年代末才开始制造普通木制家具。
+  claim_scope: basic_fact
+  accessed_date: null
+- evidence_id: evd-frederick-ward-furniture-002
+  field: 创作过程/木材
+  source_id: ch31-commonwealth
+  source_span: L379
+  original_quote: 沃德非常欣赏木材的各种天然纹理和色彩，他不会对其着色，并且会尽可能地使用各种其他家具制造商从未使用过的澳大利亚木材。
+  claim_scope: basic_fact
+  accessed_date: null
+- evidence_id: evd-frederick-ward-furniture-003
+  field: 创作过程/迈尔
+  source_id: ch31-commonwealth
+  source_span: L381
+  original_quote: 的设计部门就聘请沃德来开发现代化木制家具的产业线。
+  claim_scope: basic_fact
+  accessed_date: null
+- evidence_id: evd-frederick-ward-furniture-004
+  field: 创作过程/细节
+  source_id: ch31-commonwealth
+  source_span: L381
+  original_quote: 在那里，沃德设计了许多零件的原型和各种细节，比如没有把手的倾斜抽屉。
+  claim_scope: basic_fact
+  accessed_date: null
+- evidence_id: evd-frederick-ward-furniture-005
+  field: 创作过程/工作室
+  source_id: ch31-commonwealth
+  source_span: L381
+  original_quote: 沃德也为其他公司做设计，并于1932年成立了自己的工作室。
+  claim_scope: basic_fact
+  accessed_date: null

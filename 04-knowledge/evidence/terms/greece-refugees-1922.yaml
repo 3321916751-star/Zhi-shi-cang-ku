@@ -1,0 +1,32 @@
+# 证据表 · greece-refugees-1922
+# 生成：scripts/build_evidence.py（evidence_id / source_id / source_span / original_quote 不要手改）
+# 手填：field =「<字段组>/<项目>」，claim_scope = 五级之一
+# 空 field 或空 claim_scope 视为未登记，check_evidence.py 报 E。
+schema_version: 1
+kind: evidence-table
+ku_id: terms/greece-refugees-1922.md
+ku_type: term
+doc_id: ch24-western-southern-europe
+independence_group: book_ch24-western-southern-europe
+evidence:
+- evidence_id: evd-greece-refugees-1922-001
+  field: 基本信息/时间
+  source_id: ch24-western-southern-europe
+  source_span: L810
+  original_quote: 1922年希腊发生了一个重大事件，当时由于土耳其的士麦那（Smyrna，旧称Izmir）发生大火，大批难民涌入希腊。
+  claim_scope: basic_fact
+  accessed_date: null
+- evidence_id: evd-greece-refugees-1922-002
+  field: 创作过程/规模
+  source_id: ch24-western-southern-europe
+  source_span: L820
+  original_quote: 按照阿耳特弥斯·亚戈（Artemis Yagou）的说法，士麦那灾害把150万难民带到了希腊，她认为这推动了工业化并加快了资本主义扩张的步 伐。
+  claim_scope: basic_fact
+  accessed_date: null
+- evidence_id: evd-greece-refugees-1922-003
+  field: 创作过程/影响
+  source_id: ch24-western-southern-europe
+  source_span: L820
+  original_quote: 她指出，难民的涌入创造了纺织、挂毯制造、陶瓷、木雕、金属制品和装饰画等领域具有各种专业知识的多元文化劳动力结构，因而给希腊引入了新的工业部门，如地毯制造。
+  claim_scope: basic_fact
+  accessed_date: null

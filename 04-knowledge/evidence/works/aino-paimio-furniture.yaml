@@ -1,0 +1,32 @@
+# 证据表 · aino-paimio-furniture
+# 生成：scripts/build_evidence.py（evidence_id / source_id / source_span / original_quote 不要手改）
+# 手填：field =「<字段组>/<项目>」，claim_scope = 五级之一
+# 空 field 或空 claim_scope 视为未登记，check_evidence.py 报 E。
+schema_version: 1
+kind: evidence-table
+ku_id: works/aino-paimio-furniture.md
+ku_type: work
+doc_id: ch26-scandinavia
+independence_group: book_ch26-scandinavia
+evidence:
+- evidence_id: evd-aino-paimio-furniture-001
+  field: 基本信息/性质
+  source_id: ch26-scandinavia
+  source_span: L292
+  original_quote: 艾诺的拜米欧家具在形式上没有她丈夫的作品特色鲜明，但是非常实用，与现在医院用类型密切相符。
+  claim_scope: basic_fact
+  accessed_date: null
+- evidence_id: evd-aino-paimio-furniture-002
+  field: 创作过程/作品
+  source_id: ch26-scandinavia
+  source_span: L292
+  original_quote: 她设计的油漆钢管病床和带平板胶合座的三角凳均廉价且耐用。
+  claim_scope: basic_fact
+  accessed_date: null
+- evidence_id: evd-aino-paimio-furniture-003
+  field: 创作过程/作品
+  source_id: ch26-scandinavia
+  source_span: L292
+  original_quote: 她设计的模压木床头柜简易且容易移动，而她设计的带有钢管框架和 木质桌板的床头桌很方便地为食物托盘提供临时支撑。
+  claim_scope: basic_fact
+  accessed_date: null

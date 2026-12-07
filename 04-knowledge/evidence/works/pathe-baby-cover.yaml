@@ -1,0 +1,39 @@
+# 证据表 · pathe-baby-cover
+# 生成：scripts/build_evidence.py（evidence_id / source_id / source_span / original_quote 不要手改）
+# 手填：field =「<字段组>/<项目>」，claim_scope = 五级之一
+# 空 field 或空 claim_scope 视为未登记，check_evidence.py 报 E。
+schema_version: 1
+kind: evidence-table
+ku_id: works/pathe-baby-cover.md
+ku_type: work
+doc_id: ch29-latin-america-caribbean
+independence_group: book_ch29-latin-america-caribbean
+evidence:
+- evidence_id: evd-pathe-baby-cover-001
+  field: 创作过程/原创
+  source_id: ch29-latin-america-caribbean
+  source_span: L569
+  original_quote: 不过，在这些更具实验性的书籍中，最有意思的一个设计是由安东尼奥·佩姆·维埃拉（Antonio Paim Viera）1926年为安东尼奥·德·阿尔坎塔拉·马查多的小说《百代婴儿》（Pathé-Baby）所创作的封面和排版，这可能也是20世纪20年代最富原创性的版式设计了。
+  claim_scope: basic_fact
+  accessed_date: null
+- evidence_id: evd-pathe-baby-cover-002
+  field: 创作过程/标题
+  source_id: ch29-latin-america-caribbean
+  source_span: L569
+  original_quote: 标题取自百代兄弟（Pathé Frères）1922年首次投放市场的一架小型家用投影仪的名字。
+  claim_scope: basic_fact
+  accessed_date: null
+- evidence_id: evd-pathe-baby-cover-003
+  field: 创作过程/结构
+  source_id: ch29-latin-america-caribbean
+  source_span: L569
+  original_quote: 标题设计影响了书的结构，使其整体设计让人联想起某种电影院的氛围。
+  claim_scope: basic_fact
+  accessed_date: null
+- evidence_id: evd-pathe-baby-cover-004
+  field: 创作过程/绘画
+  source_id: ch29-latin-america-caribbean
+  source_span: L569
+  original_quote: 佩姆·维埃拉创作了一系列折叠式的，类似于影片连续帧的绘画，幽默地刻画了一个音乐四重奏，就像看无声电影一样，其上的人物形象逐帧消失了。
+  claim_scope: basic_fact
+  accessed_date: null

@@ -1,0 +1,32 @@
+# 证据表 · shiseido-design-dissemination
+# 生成：scripts/build_evidence.py（evidence_id / source_id / source_span / original_quote 不要手改）
+# 手填：field =「<字段组>/<项目>」，claim_scope = 五级之一
+# 空 field 或空 claim_scope 视为未登记，check_evidence.py 报 E。
+schema_version: 1
+kind: evidence-table
+ku_id: terms/shiseido-design-dissemination.md
+ku_type: term
+doc_id: ch36-asia-japan
+independence_group: book_ch36-asia-japan
+evidence:
+- evidence_id: evd-shiseido-design-dissemination-001
+  field: 创作过程/传播
+  source_id: ch36-asia-japan
+  source_span: L323
+  original_quote: 资生堂的广告宣传遍布日本，它创办了《广告世界》和《商业艺术》等新杂志，从而开创了现代设计之风。
+  claim_scope: basic_fact
+  accessed_date: null
+- evidence_id: evd-shiseido-design-dissemination-002
+  field: 创作过程/广告业
+  source_id: ch36-asia-japan
+  source_span: L323
+  original_quote: 除了设计工作室，资生堂还开创了大公司和百货超市以及日本电通和博报堂等大型广告公司，它的美术设计师还成立了自己的工作室并为不同的顾客服务。
+  claim_scope: basic_fact
+  accessed_date: null
+- evidence_id: evd-shiseido-design-dissemination-003
+  field: 创作过程/多元
+  source_id: ch36-asia-japan
+  source_span: L323
+  original_quote: 这些设计师并没有走单调的设计风格，而是运用多种多样的风格设计作品。
+  claim_scope: basic_fact
+  accessed_date: null

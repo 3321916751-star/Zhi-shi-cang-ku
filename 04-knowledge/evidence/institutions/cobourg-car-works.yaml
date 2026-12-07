@@ -1,0 +1,39 @@
+# 证据表 · cobourg-car-works
+# 生成：scripts/build_evidence.py（evidence_id / source_id / source_span / original_quote 不要手改）
+# 手填：field =「<字段组>/<项目>」，claim_scope = 五级之一
+# 空 field 或空 claim_scope 视为未登记，check_evidence.py 报 E。
+schema_version: 1
+kind: evidence-table
+ku_id: institutions/cobourg-car-works.md
+ku_type: institution
+doc_id: ch14-canada-australia-nz
+independence_group: book_ch14-canada-australia-nz
+evidence:
+- evidence_id: evd-cobourg-car-works-001
+  field: 题名/中文名
+  source_id: ch14-canada-australia-nz
+  source_span: L33
+  original_quote: 在60年代中期，杰姆斯·克罗森（James Crossen, 1826—1890年）开始建造货运车厢，运送铁矿石，他利用自己的铸铁工厂的资源，结合附近的木材资源，制造出车轮和其他金属部件。
+  claim_scope: basic_fact
+  accessed_date: null
+- evidence_id: evd-cobourg-car-works-002
+  field: 创作过程/壮大
+  source_id: ch14-canada-australia-nz
+  source_span: L33
+  original_quote: 到了1873年，克罗森的新企业——科堡车辆厂（Cobourg Car Works），已日渐成为加拿大最大型的木质客运 和货运车厢的生产商了。
+  claim_scope: basic_fact
+  accessed_date: null
+- evidence_id: evd-cobourg-car-works-003
+  field: 创作过程/头等车
+  source_id: ch14-canada-australia-nz
+  source_span: L33
+  original_quote: 到了1878年，克罗森已在建造头等客运车厢，它的竞争对手是那些头号美国公司——普尔曼豪华车辆公司（Pullman Palace Car Company）与巴尼史密斯车辆公司（Barney and Smith Car Company）。
+  claim_scope: basic_fact
+  accessed_date: null
+- evidence_id: evd-cobourg-car-works-004
+  field: 创作过程/关税受益
+  source_id: ch14-canada-australia-nz
+  source_span: L33
+  original_quote: 1879年，在加拿大政府通过蒂利关税法案并由此限制进口之后，科堡车辆厂兴旺起来，因为它提供的产品可与美国竞争者的产品媲美，而价格却比他们的低。
+  claim_scope: basic_fact
+  accessed_date: null

@@ -1,0 +1,32 @@
+# 证据表 · hans-schleger
+# 生成：scripts/build_evidence.py（evidence_id / source_id / source_span / original_quote 不要手改）
+# 手填：field =「<字段组>/<项目>」，claim_scope = 五级之一
+# 空 field 或空 claim_scope 视为未登记，check_evidence.py 报 E。
+schema_version: 1
+kind: evidence-table
+ku_id: persons/hans-schleger.md
+ku_type: person
+doc_id: ch23-britain
+independence_group: book_ch23-britain
+evidence:
+- evidence_id: evd-hans-schleger-001
+  field: 创作过程/伦敦地铁
+  source_id: ch23-britain
+  source_span: L59
+  original_quote: 皮克同样也雇佣其他海外艺术家，其中包括法国现代画家珍·杜巴斯（Jean Dupas）、匈牙利艺术家拉兹洛·莫霍利-纳吉（László Moholy-Nagy, 1895—1946）、德国设计师汉斯·施莱格（Hans Schleger, 1898—1976）和美国摄影师曼·雷（Man Ray）。
+  claim_scope: basic_fact
+  accessed_date: null
+- evidence_id: evd-hans-schleger-002
+  field: 创作过程/展览
+  source_id: ch23-britain
+  source_span: L412
+  original_quote: 在伦德·汉弗莱斯（Lund Humphries）画廊中展出的其他艺术家中，有名的还有德国设计师汉斯·施莱格（Hans Schleger），他在展览之后不久就移民到英国，以及简·乐·维特（Jan Le Witt, 1907—1991）和乔治·黑姆（George Him, 1900—1982），这是波兰的一个艺术家团队，他们也因为自身国家被纳粹占领而到了英国（图23.19）。
+  claim_scope: basic_fact
+  accessed_date: null
+- evidence_id: evd-hans-schleger-003
+  field: 创作过程/经历
+  source_id: ch23-britain
+  source_span: L416
+  original_quote: 在到英国之前，施莱格在纽约、芝加哥以及W.S.克莱福德的德国办公部工作过，而这期间正好亨利翁与保罗·科林（Paul Colin）在巴黎学习。
+  claim_scope: basic_fact
+  accessed_date: null

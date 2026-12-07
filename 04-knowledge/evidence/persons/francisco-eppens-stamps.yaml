@@ -1,0 +1,39 @@
+# 证据表 · francisco-eppens-stamps
+# 生成：scripts/build_evidence.py（evidence_id / source_id / source_span / original_quote 不要手改）
+# 手填：field =「<字段组>/<项目>」，claim_scope = 五级之一
+# 空 field 或空 claim_scope 视为未登记，check_evidence.py 报 E。
+schema_version: 1
+kind: evidence-table
+ku_id: persons/francisco-eppens-stamps.md
+ku_type: person
+doc_id: ch29-latin-america-caribbean
+independence_group: book_ch29-latin-america-caribbean
+evidence:
+- evidence_id: evd-francisco-eppens-stamps-001
+  field: 创作过程/创新
+  source_id: ch29-latin-america-caribbean
+  source_span: L411
+  original_quote: 卡德纳斯行政部门中另一个现代设计的来源是墨西哥邮票及证券印刷厂（Talleres de Impresión de Estampillas y Valores de México，缩写 TIEV），其中艺术家弗朗西斯科·彭斯（Francisco Eppens, 1913—1990）在 1935 年到 1953 年间，运用艺术装饰风格的绘画和字体根据不同主题创作了几百枚邮票的创新设计。
+  claim_scope: basic_fact
+  accessed_date: null
+- evidence_id: evd-francisco-eppens-stamps-002
+  field: 创作过程/技法
+  source_id: ch29-latin-america-caribbean
+  source_span: L411
+  original_quote: 彭斯的设计不仅用凹版印刷替代了木刻版画，而且还运用了复杂的喷枪绘画。
+  claim_scope: basic_fact
+  accessed_date: null
+- evidence_id: evd-francisco-eppens-stamps-003
+  field: 创作过程/题材
+  source_id: ch29-latin-america-caribbean
+  source_span: L411
+  original_quote: 卡德纳斯执政期间，邮票史诗般 地描绘了农村和工厂工人，同时也表现了政府的抗疟疾、文化建设和再造林等运动（图29.12）。
+  claim_scope: basic_fact
+  accessed_date: null
+- evidence_id: evd-francisco-eppens-stamps-004
+  field: 创作过程/航空
+  source_id: ch29-latin-america-caribbean
+  source_span: L411
+  original_quote: 航空邮票则刻画了一些象征着战斗荣耀，满身肌肉的人物形象。
+  claim_scope: basic_fact
+  accessed_date: null

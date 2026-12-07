@@ -1,0 +1,39 @@
+# 证据表 · pauli-blomstedt-tubular
+# 生成：scripts/build_evidence.py（evidence_id / source_id / source_span / original_quote 不要手改）
+# 手填：field =「<字段组>/<项目>」，claim_scope = 五级之一
+# 空 field 或空 claim_scope 视为未登记，check_evidence.py 报 E。
+schema_version: 1
+kind: evidence-table
+ku_id: persons/pauli-blomstedt-tubular.md
+ku_type: person
+doc_id: ch26-scandinavia
+independence_group: book_ch26-scandinavia
+evidence:
+- evidence_id: evd-pauli-blomstedt-tubular-001
+  field: 基本信息/身份
+  source_id: ch26-scandinavia
+  source_span: L264
+  original_quote: 功能主义建筑师保利·布罗姆斯特德（Pauli Blomstedt, 1900—1935）在设计此类家具中颇有名望。
+  claim_scope: basic_fact
+  accessed_date: null
+- evidence_id: evd-pauli-blomstedt-tubular-002
+  field: 创作过程/产品
+  source_id: ch26-scandinavia
+  source_span: L264
+  original_quote: 在与领头医院家具生产商迈瑞维尔（Merivaara）合作过程中，他设计出多种产品，如带轮子的钢管床、简易桌椅、小嵌套桌以及垫有长毛绒靠背的安乐椅，既可在医院使用也可在酒店使用。
+  claim_scope: basic_fact
+  accessed_date: null
+- evidence_id: evd-pauli-blomstedt-tubular-003
+  field: 创作过程/意义
+  source_id: ch26-scandinavia
+  source_span: L264
+  original_quote: 一个建筑师设计了这种家具表明建筑师和应用主义艺术家对功能主义持不同的接受程度。
+  claim_scope: basic_fact
+  accessed_date: null
+- evidence_id: evd-pauli-blomstedt-tubular-004
+  field: 创作过程/立场
+  source_id: ch26-scandinavia
+  source_span: L264
+  original_quote: 芬兰建筑师对新兴的功能主义艺术态度及其对国际风格的影响比应用主义艺术家群体更开放，后者更容易受到奥托·布鲁诺所寻求的民族主义形式的影响。
+  claim_scope: basic_fact
+  accessed_date: null

@@ -1,0 +1,25 @@
+# 证据表 · havell-anti-industrial-vision
+# 生成：scripts/build_evidence.py（evidence_id / source_id / source_span / original_quote 不要手改）
+# 手填：field =「<字段组>/<项目>」，claim_scope = 五级之一
+# 空 field 或空 claim_scope 视为未登记，check_evidence.py 报 E。
+schema_version: 1
+kind: evidence-table
+ku_id: terms/havell-anti-industrial-vision.md
+ku_type: term
+doc_id: ch34-asia-india-burma
+independence_group: book_ch34-asia-india-burma
+evidence:
+- evidence_id: evd-havell-anti-industrial-vision-001
+  field: 创作过程/无科技
+  source_id: ch34-asia-india-burma
+  source_span: L63
+  original_quote: 在哈弗尔的愿景中，为了脱离工业化的可怕影响，印度人便应当生活在没有科技的环境中，无论是电话、汽车，还是“斯瓦德希老式留声机”（swadeshigramophones）这些工厂中的产物，都是印度文明的面临厄运的信号。
+  claim_scope: basic_fact
+  accessed_date: null
+- evidence_id: evd-havell-anti-industrial-vision-002
+  field: 创作过程/保留
+  source_id: ch34-asia-india-burma
+  source_span: L63
+  original_quote: 公平地说，哈弗尔并未支持那些阻止印度发展经济的观点，但他拒绝为印度规划未来，因为这也许需要放弃在他看来同属于民族遗产的一部分精神思想，例如为了工业的发展就不得不破坏他极为钦佩的本土工艺遗产。
+  claim_scope: basic_fact
+  accessed_date: null

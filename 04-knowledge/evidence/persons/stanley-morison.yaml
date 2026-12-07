@@ -1,0 +1,60 @@
+# 证据表 · stanley-morison
+# 生成：scripts/build_evidence.py（evidence_id / source_id / source_span / original_quote 不要手改）
+# 手填：field =「<字段组>/<项目>」，claim_scope = 五级之一
+# 空 field 或空 claim_scope 视为未登记，check_evidence.py 报 E。
+schema_version: 1
+kind: evidence-table
+ku_id: persons/stanley-morison.md
+ku_type: person
+doc_id: ch23-britain
+independence_group: book_ch23-britain
+evidence:
+- evidence_id: evd-stanley-morison-001
+  field: 基本信息/身份
+  source_id: ch23-britain
+  source_span: L341
+  original_quote: 1922年，斯坦利·莫里森（Stanley Morison, 1889—1967）被任命为蒙纳公司的版式设计顾问，他在接下来的40年里对英国排版印刷业发展方面产生了极大影响。
+  claim_scope: basic_fact
+  accessed_date: null
+- evidence_id: evd-stanley-morison-002
+  field: 创作过程/任职
+  source_id: ch23-britain
+  source_span: L341
+  original_quote: 在这一时期，莫里森帮助蒙纳公司成为英国机器活字印刷的主要供应商。
+  claim_scope: basic_fact
+  accessed_date: null
+- evidence_id: evd-stanley-morison-003
+  field: 创作过程/背景
+  source_id: ch23-britain
+  source_span: L343
+  original_quote: 在加入蒙纳公司之前，他是曼彻斯特“Cloister”出版社的设计主任，“Cloister”出版社是由广告巨头查尔斯·W.霍尔森（Charles W. Hobson，生卒不详）建立的。
+  claim_scope: basic_fact
+  accessed_date: null
+- evidence_id: evd-stanley-morison-004
+  field: 创作过程/组织
+  source_id: ch23-britain
+  source_span: L343
+  original_quote: 1922年，莫里森成为装饰协会（Fleuron Society）的创立者成员之一，该协会旨在发行印本，并使其手印本具有同样的品 质。
+  claim_scope: basic_fact
+  accessed_date: null
+- evidence_id: evd-stanley-morison-005
+  field: 创作过程/刊物
+  source_id: ch23-britain
+  source_span: L345
+  original_quote: 1923年，他和奥利弗·西蒙开始了一项在印刷方面的奢侈工作，即发行杂志《装饰》（The Fleuron）。
+  claim_scope: basic_fact
+  accessed_date: null
+- evidence_id: evd-stanley-morison-006
+  field: 创作过程/字体
+  source_id: ch23-britain
+  source_span: L345
+  original_quote: 为了达到这个目的，他在机器设置中重新使用许多古典字体，这些字体有巴斯克维尔（Baskerville）、福尼尔（Fournier）、本博体（Bembo）和瓦尔鲍姆（Walbaum）四种字体。
+  claim_scope: basic_fact
+  accessed_date: null
+- evidence_id: evd-stanley-morison-007
+  field: 评价与研究/著作
+  source_id: ch23-britain
+  source_span: L364
+  original_quote: 在其整个生涯过程中，莫里森出版了大量的关于历史出版物的书籍，其中就包括《艺术印刷四百年》（Four Centuries of Fine Printing）（1924）、《印刷术基本原理》（First Principles of Typography）（1929）和《打字的类型》（A Tally of Types）（1953）。
+  claim_scope: basic_fact
+  accessed_date: null

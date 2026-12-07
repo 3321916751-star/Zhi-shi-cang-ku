@@ -1,0 +1,33 @@
+# 证据表 · thai-background-bibliography
+# 生成：scripts/build_evidence.py（evidence_id / source_id / source_span / original_quote 不要手改）
+# 手填：field =「<字段组>/<项目>」，claim_scope = 五级之一
+# 空 field 或空 claim_scope 视为未登记，check_evidence.py 报 E。
+schema_version: 1
+kind: evidence-table
+ku_id: publications/thai-background-bibliography.md
+ku_type: publication
+doc_id: ch35-asia-china-siam
+independence_group: book_ch35-asia-china-siam
+evidence:
+- evidence_id: evd-thai-background-bibliography-001
+  field: 创作过程/通史
+  source_id: ch35-asia-china-siam
+  source_span: L384
+  original_quote: '有关泰国的背景资料可见于《剑桥东南亚史卷2，pt.I：从1800到1930s》（The Cambridge History of Southeast Asia Volume 2, pt. 1: From c. 1800 to the 1930s），这里包含该区域的相关优秀资料。'
+  claim_scope: basic_fact
+  accessed_date: null
+- evidence_id: evd-thai-background-bibliography-002
+  field: 创作过程/国王
+  source_id: ch35-asia-china-siam
+  source_span: L384
+  original_quote: ' KingVajiravudh and the Development of Thai Nationalism）介绍了国王所参与的王国的艺术与手工艺，此外还有海伦·迈克尔森（Helen Michaelsen）发表于姜苦乐（John Clark）等人编撰的《亚洲艺术的现代性》（Modernity in Asian Art）一书中的论文《20世纪30—40年代的国家建筑与泰国绘画和雕塑艺术》（State
+    Building and Thai Painting and Sculpture in the 1930s and 1940s）讨论了泰国的艺术教育。'
+  claim_scope: basic_fact
+  accessed_date: null
+- evidence_id: evd-thai-background-bibliography-003
+  field: 创作过程/设计
+  source_id: ch35-asia-china-siam
+  source_span: L384
+  original_quote: 阿纳克·纳维加穆（Anake Nawigamune）的《泰国平面设计 百年》（A Century of Thai Graphic Design）是此类内容的主要资料来源。
+  claim_scope: basic_fact
+  accessed_date: null

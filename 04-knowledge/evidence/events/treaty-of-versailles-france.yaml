@@ -1,0 +1,32 @@
+# 证据表 · treaty-of-versailles-france
+# 生成：scripts/build_evidence.py（evidence_id / source_id / source_span / original_quote 不要手改）
+# 手填：field =「<字段组>/<项目>」，claim_scope = 五级之一
+# 空 field 或空 claim_scope 视为未登记，check_evidence.py 报 E。
+schema_version: 1
+kind: evidence-table
+ku_id: events/treaty-of-versailles-france.md
+ku_type: event
+doc_id: ch22-france
+independence_group: book_ch22-france
+evidence:
+- evidence_id: evd-treaty-of-versailles-france-001
+  field: 基本信息/性质
+  source_id: ch22-france
+  source_span: L8
+  original_quote: 第一次世界大战结束，法国作为大国之一，试图从德国索取巨额赔款补偿损失，并使德国未来无力再次侵略。
+  claim_scope: basic_fact
+  accessed_date: null
+- evidence_id: evd-treaty-of-versailles-france-002
+  field: 创作过程/提起
+  source_id: ch22-france
+  source_span: L8
+  original_quote: 英国不打算支持法国提出的反德国的严苛条例，而是放眼欧洲之外的殖民地，他们将这些地方的资源和制造能力当作他们经济持续增长的基础。
+  claim_scope: basic_fact
+  accessed_date: null
+- evidence_id: evd-treaty-of-versailles-france-003
+  field: 评价与研究/影响
+  source_id: ch22-france
+  source_span: L8
+  original_quote: 这使得法国强行提出《凡尔赛条约》，它不仅沉重地打击了德国，而且抗议德国在履行对法国经济赔偿时的延迟。
+  claim_scope: basic_fact
+  accessed_date: null

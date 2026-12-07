@@ -1,0 +1,46 @@
+# 证据表 · douglas-dc3
+# 生成：scripts/build_evidence.py（evidence_id / source_id / source_span / original_quote 不要手改）
+# 手填：field =「<字段组>/<项目>」，claim_scope = 五级之一
+# 空 field 或空 claim_scope 视为未登记，check_evidence.py 报 E。
+schema_version: 1
+kind: evidence-table
+ku_id: works/douglas-dc3.md
+ku_type: work
+doc_id: ch28-united-states
+independence_group: book_ch28-united-states
+evidence:
+- evidence_id: evd-douglas-dc3-001
+  field: 创作过程/缘起
+  source_id: ch28-united-states
+  source_span: L665
+  original_quote: 这家公司请求道格拉斯公司设计一架更大的飞机，最终得到了DC-3（图28.21）。
+  claim_scope: basic_fact
+  accessed_date: null
+- evidence_id: evd-douglas-dc3-002
+  field: 创作过程/团队
+  source_id: ch28-united-states
+  source_span: L665
+  original_quote: 为了设计这架彻底改变了航空业的新飞机，道格拉斯公司组织了400多名工程师和绘图师，由航空工程师亚瑟·雷蒙德（Arthur Raymond, 1899—1999）领导。
+  claim_scope: basic_fact
+  accessed_date: null
+- evidence_id: evd-douglas-dc3-003
+  field: 创作过程/团队
+  source_id: ch28-united-states
+  source_span: L665
+  original_quote: 根据一位行业高管的说法，这是第一架仅靠载客能使航空公司盈利的飞机。
+  claim_scope: basic_fact
+  accessed_date: null
+- evidence_id: evd-douglas-dc3-004
+  field: 创作过程/性能
+  source_id: ch28-united-states
+  source_span: L667
+  original_quote: 它的硬铝外壳和整体的空气动力学造型使它与众不同，它比波音247棱角分明的机身更圆润。
+  claim_scope: basic_fact
+  accessed_date: null
+- evidence_id: evd-douglas-dc3-005
+  field: 创作过程/型号
+  source_id: ch28-united-states
+  source_span: L667
+  original_quote: DC-3最初生产了三个型号：21座的日间飞机、14座的更舒适的“空中卧车”（Skysleeper）和搭乘同样数量乘客的豪华“空中客车”（Skylounge）。
+  claim_scope: basic_fact
+  accessed_date: null

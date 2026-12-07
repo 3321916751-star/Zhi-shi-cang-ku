@@ -1,0 +1,25 @@
+# 证据表 · tatra-11
+# 生成：scripts/build_evidence.py（evidence_id / source_id / source_span / original_quote 不要手改）
+# 手填：field =「<字段组>/<项目>」，claim_scope = 五级之一
+# 空 field 或空 claim_scope 视为未登记，check_evidence.py 报 E。
+schema_version: 1
+kind: evidence-table
+ku_id: works/tatra-11.md
+ku_type: work
+doc_id: ch25-central-eastern-europe
+independence_group: book_ch25-central-eastern-europe
+evidence:
+- evidence_id: evd-tatra-11-001
+  field: 基本信息/设计者
+  source_id: ch25-central-eastern-europe
+  source_span: L143
+  original_quote: 奥地利设计师汉斯·莱德温卡（Hans Ledwinka, 1878—1967）在为另一家汽车制造商工作后重返塔特拉，并设计了塔特拉11（Tarta 11）。
+  claim_scope: basic_fact
+  accessed_date: null
+- evidence_id: evd-tatra-11-002
+  field: 创作过程/特征
+  source_id: ch25-central-eastern-europe
+  source_span: L143
+  original_quote: 这款小型车是塔特拉公司第一款具有标志性特征的车型，其中突出的特征便是其后部具有 独立悬架的管状骨架。
+  claim_scope: basic_fact
+  accessed_date: null

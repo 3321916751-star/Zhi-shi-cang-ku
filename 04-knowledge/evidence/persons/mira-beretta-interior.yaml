@@ -1,0 +1,53 @@
+# 证据表 · mira-beretta-interior
+# 生成：scripts/build_evidence.py（evidence_id / source_id / source_span / original_quote 不要手改）
+# 手填：field =「<字段组>/<项目>」，claim_scope = 五级之一
+# 空 field 或空 claim_scope 视为未登记，check_evidence.py 报 E。
+schema_version: 1
+kind: evidence-table
+ku_id: persons/mira-beretta-interior.md
+ku_type: person
+doc_id: ch30-latin-america-south
+independence_group: book_ch30-latin-america-south
+evidence:
+- evidence_id: evd-mira-beretta-interior-001
+  field: 创作过程/范例
+  source_id: ch30-latin-america-south
+  source_span: L464
+  original_quote: 画家米洛·贝雷塔（Mira Beretta, 1875—1935）的室内设计是罗曼·贝罗所呼吁的土著主题如何适应建筑的一个范例。
+  claim_scope: basic_fact
+  accessed_date: null
+- evidence_id: evd-mira-beretta-interior-002
+  field: 创作过程/住宅
+  source_id: ch30-latin-america-south
+  source_span: L464
+  original_quote: 米洛·贝雷塔是菲加里的合作者，他在1920年左右设计了哲学家卡洛斯·瓦斯·费雷拉（Carlos Vaz Ferreira）的住宅。
+  claim_scope: basic_fact
+  accessed_date: null
+- evidence_id: evd-mira-beretta-interior-003
+  field: 创作过程/参照
+  source_id: ch30-latin-america-south
+  source_span: L464
+  original_quote: 贝雷塔的综合设计回顾了赫克多·吉马德、维克托·霍塔和约瑟夫·霍夫曼的新艺术风格别墅。
+  claim_scope: basic_fact
+  accessed_date: null
+- evidence_id: evd-mira-beretta-interior-004
+  field: 创作过程/图案
+  source_id: ch30-latin-america-south
+  source_span: L464
+  original_quote: 他为瓦兹·费雷拉的书房设计了一个天花板，将色彩丰富的土著图案融入到设计中。
+  claim_scope: basic_fact
+  accessed_date: null
+- evidence_id: evd-mira-beretta-interior-005
+  field: 创作过程/灯具
+  source_id: ch30-latin-america-south
+  source_span: L464
+  original_quote: 他还为房子设计了一些现代风格的灯具。
+  claim_scope: basic_fact
+  accessed_date: null
+- evidence_id: evd-mira-beretta-interior-006
+  field: 创作过程/证明
+  source_id: ch30-latin-america-south
+  source_span: L464
+  original_quote: 卡萨·瓦斯·费雷拉的住宅设计很好地证明了之前各类装饰艺术的支持者一直呼吁的与建筑师的合作是正确的，并且表明土著图案可以成功应用于现代住宅的装饰。
+  claim_scope: basic_fact
+  accessed_date: null

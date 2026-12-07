@@ -1,0 +1,46 @@
+# 证据表 · pavilion-dioramas
+# 生成：scripts/build_evidence.py（evidence_id / source_id / source_span / original_quote 不要手改）
+# 手填：field =「<字段组>/<项目>」，claim_scope = 五级之一
+# 空 field 或空 claim_scope 视为未登记，check_evidence.py 报 E。
+schema_version: 1
+kind: evidence-table
+ku_id: works/pavilion-dioramas.md
+ku_type: work
+doc_id: ch32-middle-east
+independence_group: book_ch32-middle-east
+evidence:
+- evidence_id: evd-pavilion-dioramas-001
+  field: 创作过程/模型
+  source_id: ch32-middle-east
+  source_span: L554
+  original_quote: 在一座附加建筑物中展示着一些动态实景模型。
+  claim_scope: basic_fact
+  accessed_date: null
+- evidence_id: evd-pavilion-dioramas-002
+  field: 创作过程/耶路撒冷
+  source_id: ch32-middle-east
+  source_span: L554
+  original_quote: 其中之一是耶路撒冷新城，通过模仿太阳运动发出的光线来不停地变换场景。
+  claim_scope: basic_fact
+  accessed_date: null
+- evidence_id: evd-pavilion-dioramas-003
+  field: 创作过程/城市
+  source_id: ch32-middle-east
+  source_span: L554
+  original_quote: 其他实景模型描绘了海法、特拉维夫和埃斯德赖隆（Esdraelon，以色列-巴勒斯坦伊茨雷埃勒平原的西部）如何 演变成现代化城市和富饶的山谷。
+  claim_scope: basic_fact
+  accessed_date: null
+- evidence_id: evd-pavilion-dioramas-004
+  field: 创作过程/呼应
+  source_id: ch32-middle-east
+  source_span: L554
+  original_quote: 结合艺术照明和舞台艺术，这些实景模型与这次展会GM未来世界展厅里盖茨设计的实景模型以及亨利·德雷弗斯（Henry Dreyfuss）的实景模型相呼应，盖茨建造的是一座高速公路贯通的现代化大都市，德雷弗斯建造的则是民主城。
+  claim_scope: basic_fact
+  accessed_date: null
+- evidence_id: evd-pavilion-dioramas-005
+  field: 创作过程/共同
+  source_id: ch32-middle-east
+  source_span: L554
+  original_quote: 这三个展品的共同点在于都是由美国舞台布景设计师们创造，而他们均因其戏剧性的灯光和技术创新而闻名。
+  claim_scope: basic_fact
+  accessed_date: null

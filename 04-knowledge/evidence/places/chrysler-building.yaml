@@ -1,0 +1,39 @@
+# 证据表 · chrysler-building
+# 生成：scripts/build_evidence.py（evidence_id / source_id / source_span / original_quote 不要手改）
+# 手填：field =「<字段组>/<项目>」，claim_scope = 五级之一
+# 空 field 或空 claim_scope 视为未登记，check_evidence.py 报 E。
+schema_version: 1
+kind: evidence-table
+ku_id: places/chrysler-building.md
+ku_type: place
+doc_id: ch28-united-states
+independence_group: book_ch28-united-states
+evidence:
+- evidence_id: evd-chrysler-building-001
+  field: 基本信息/委托方
+  source_id: ch28-united-states
+  source_span: L538
+  original_quote: 为了补充公司在汽车市场不断增长的影响力，沃尔特·克莱斯勒在纽约修建了一栋公司大楼。
+  claim_scope: basic_fact
+  accessed_date: null
+- evidence_id: evd-chrysler-building-002
+  field: 创作过程/元素
+  source_id: ch28-united-states
+  source_span: L538
+  original_quote: 克莱斯勒大楼的建筑师是最初学习传统美术威廉姆·凡·艾伦（William Van Alen, 1883—1954），但在克莱斯勒大厦他采用了现代主义的语言。
+  claim_scope: basic_fact
+  accessed_date: null
+- evidence_id: evd-chrysler-building-003
+  field: 创作过程/元素
+  source_id: ch28-united-states
+  source_span: L538
+  original_quote: 这种装饰艺术风格加入了克莱斯勒汽车上的一些特征，例如角上的镀铬的鹰复制了1929年克莱斯勒车的引擎盖上的装饰，高楼层上的角饰基于同一款汽车的轮毂罩的设计。
+  claim_scope: basic_fact
+  accessed_date: null
+- evidence_id: evd-chrysler-building-004
+  field: 创作过程/皇冠
+  source_id: ch28-united-states
+  source_span: L538
+  original_quote: 它包括由钢覆层做成的七层同心圆，上面覆盖着三角造型。
+  claim_scope: basic_fact
+  accessed_date: null

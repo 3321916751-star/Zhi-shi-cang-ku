@@ -1,0 +1,39 @@
+# 证据表 · carriage-design-school
+# 生成：scripts/build_evidence.py（evidence_id / source_id / source_span / original_quote 不要手改）
+# 手填：field =「<字段组>/<项目>」，claim_scope = 五级之一
+# 空 field 或空 claim_scope 视为未登记，check_evidence.py 报 E。
+schema_version: 1
+kind: evidence-table
+ku_id: institutions/carriage-design-school.md
+ku_type: institution
+doc_id: ch17-modern-design
+independence_group: book_ch17-modern-design
+evidence:
+- evidence_id: evd-carriage-design-school-001
+  field: 题名/中文名
+  source_id: ch17-modern-design
+  source_span: L127
+  original_quote: 为了缓解设计师的紧缺问题，国家车厢制造协会于1880年在大都会艺术博物馆创办了一所车厢制造学院。
+  claim_scope: basic_fact
+  accessed_date: null
+- evidence_id: evd-carriage-design-school-002
+  field: 创作过程/课程
+  source_id: ch17-modern-design
+  source_span: L127
+  original_quote: 1900年之后，当马车的需求减少，学院转而教授汽车的外形设计，更名为“纽约车辆设计工艺技术学院”。
+  claim_scope: basic_fact
+  accessed_date: null
+- evidence_id: evd-carriage-design-school-003
+  field: 基本信息/校长
+  source_id: ch17-modern-design
+  source_span: L127
+  original_quote: 它的校长安德鲁·E.约翰逊（Andrew E Johnson, 1854—1943年）主持了这一变革。
+  claim_scope: basic_fact
+  accessed_date: null
+- evidence_id: evd-carriage-design-school-004
+  field: 创作过程/学生
+  source_id: ch17-modern-design
+  source_span: L127
+  original_quote: 在担任校长的几十年内，约翰逊监管并培训了2,000名以上的学生，其中不乏行业中的佼佼者，如通用汽车的创始人威廉·C.杜兰特（William C. Durant, 1861—1974年）；车身制造的领导者布鲁斯特公司（Brewster and Co.）的设计师雷·迪特里希（Ray Dietrich, 1894—1980年）；还有一些就职于费希兄弟公司（Fisher brothers）的，后来都成了汽车制造中的优异设计师和制造商。
+  claim_scope: basic_fact
+  accessed_date: null

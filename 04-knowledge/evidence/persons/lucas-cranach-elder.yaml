@@ -1,0 +1,39 @@
+# 证据表 · lucas-cranach-elder
+# 生成：scripts/build_evidence.py（evidence_id / source_id / source_span / original_quote 不要手改）
+# 手填：field =「<字段组>/<项目>」，claim_scope = 五级之一
+# 空 field 或空 claim_scope 视为未登记，check_evidence.py 报 E。
+schema_version: 1
+kind: evidence-table
+ku_id: persons/lucas-cranach-elder.md
+ku_type: person
+doc_id: ch06-renaissance-ottoman
+independence_group: book_ch06-renaissance-ottoman
+evidence:
+- evidence_id: evd-lucas-cranach-elder-001
+  field: 创作过程/肖像
+  source_id: ch06-renaissance-ottoman
+  source_span: L213
+  original_quote: 老卢卡斯·克拉纳赫（Lucas Cranach the Elder, 1472—1553年）曾在维滕堡任职萨克森州（Saxony）公爵的宫廷画师，他为路德和其家人绘制了肖像画，帮助其提高了公众知名度。
+  claim_scope: basic_fact
+  accessed_date: null
+- evidence_id: evd-lucas-cranach-elder-002
+  field: 创作过程/印刷品
+  source_id: ch06-renaissance-ottoman
+  source_span: L213
+  original_quote: 到了多年之后的1521年，路德被召至沃姆斯（Worms）回应对自己信仰的指控时，克拉纳赫创作的包含路德肖像的印刷品被作为其信仰的物证。
+  claim_scope: basic_fact
+  accessed_date: null
+- evidence_id: evd-lucas-cranach-elder-003
+  field: 创作过程/木刻
+  source_id: ch06-renaissance-ottoman
+  source_span: L213
+  original_quote: 到了1551年，克拉纳赫制作了路德画像的木刻雕版，其中一边的大幅留白用以纪念路德的信仰长存。
+  claim_scope: basic_fact
+  accessed_date: null
+- evidence_id: evd-lucas-cranach-elder-004
+  field: 评价与研究/工坊
+  source_id: ch06-renaissance-ottoman
+  source_span: L215
+  original_quote: 与佛罗伦萨的韦罗基奥一样，克拉纳赫在维滕堡成立了一家工坊，两个儿子和十多个助手一起帮助他完成各式各样的委托任务——从祭坛装饰品的上色到木刻插图的肖像画、彩色玻璃、武器和墙上挂饰。
+  claim_scope: source_claim
+  accessed_date: null

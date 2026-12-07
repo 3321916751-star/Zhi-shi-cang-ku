@@ -1,0 +1,25 @@
+# 证据表 · herman-miller-showroom
+# 生成：scripts/build_evidence.py（evidence_id / source_id / source_span / original_quote 不要手改）
+# 手填：field =「<字段组>/<项目>」，claim_scope = 五级之一
+# 空 field 或空 claim_scope 视为未登记，check_evidence.py 报 E。
+schema_version: 1
+kind: evidence-table
+ku_id: works/herman-miller-showroom.md
+ku_type: work
+doc_id: ch28-united-states
+independence_group: book_ch28-united-states
+evidence:
+- evidence_id: evd-herman-miller-showroom-001
+  field: 创作过程/空间
+  source_id: ch28-united-states
+  source_span: L224
+  original_quote: 在芝加哥，他设计了一种仿生形态的下沉的天花板、弧形Flexwood（品牌名）木墙壁、无直射的灯光、组合沙发以及有机玻璃咖啡桌。
+  claim_scope: basic_fact
+  accessed_date: null
+- evidence_id: evd-herman-miller-showroom-002
+  field: 创作过程/影响
+  source_id: ch28-united-states
+  source_span: L224
+  original_quote: 然而，赫尔曼·米勒家具公司制造的模块化家具在二战后非常流行，那时乔治·尼尔森、查尔斯·伊姆斯和罗伯特·普罗布斯特对其进行了进一步开发设计。
+  claim_scope: basic_fact
+  accessed_date: null

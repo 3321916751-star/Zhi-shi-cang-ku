@@ -1,0 +1,32 @@
+# 证据表 · uncle-sam-i-want-you
+# 生成：scripts/build_evidence.py（evidence_id / source_id / source_span / original_quote 不要手改）
+# 手填：field =「<字段组>/<项目>」，claim_scope = 五级之一
+# 空 field 或空 claim_scope 视为未登记，check_evidence.py 报 E。
+schema_version: 1
+kind: evidence-table
+ku_id: works/uncle-sam-i-want-you.md
+ku_type: work
+doc_id: ch19-first-world-war
+independence_group: book_ch19-first-world-war
+evidence:
+- evidence_id: evd-uncle-sam-i-want-you-001
+  field: 基本信息/设计者
+  source_id: ch19-first-world-war
+  source_span: L80
+  original_quote: 詹姆斯·蒙哥马利·弗拉格尝试恢复山姆大叔的真实形象，他对海报的概念无疑来自于艾尔弗雷德·利特（Alfred Leete, 1882—1933年）早期的英国海报。
+  claim_scope: basic_fact
+  accessed_date: null
+- evidence_id: evd-uncle-sam-i-want-you-002
+  field: 创作过程/图像
+  source_id: ch19-first-world-war
+  source_span: L80
+  original_quote: 弗拉格的海报显示了这个厉害的人物将手指指向观者，召唤他去参军。
+  claim_scope: basic_fact
+  accessed_date: null
+- evidence_id: evd-uncle-sam-i-want-you-003
+  field: 创作过程/文字
+  source_id: ch19-first-world-war
+  source_span: L80
+  original_quote: 明确地说出“我需要你加入美军”（图19.05）。
+  claim_scope: basic_fact
+  accessed_date: null

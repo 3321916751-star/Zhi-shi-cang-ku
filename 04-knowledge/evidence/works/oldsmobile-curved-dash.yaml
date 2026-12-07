@@ -1,0 +1,32 @@
+# 证据表 · oldsmobile-curved-dash
+# 生成：scripts/build_evidence.py（evidence_id / source_id / source_span / original_quote 不要手改）
+# 手填：field =「<字段组>/<项目>」，claim_scope = 五级之一
+# 空 field 或空 claim_scope 视为未登记，check_evidence.py 报 E。
+schema_version: 1
+kind: evidence-table
+ku_id: works/oldsmobile-curved-dash.md
+ku_type: work
+doc_id: ch17-modern-design
+independence_group: book_ch17-modern-design
+evidence:
+- evidence_id: evd-oldsmobile-curved-dash-001
+  field: 题名/中文名
+  source_id: ch17-modern-design
+  source_span: L98
+  original_quote: 美国第一批汽车制作最大的设计亮点在于奥斯莫比的曲面仪表盘，它是兰塞姆·奥茨（Ransom Olds）借鉴雪橇和马车的原理而设计的。
+  claim_scope: basic_fact
+  accessed_date: null
+- evidence_id: evd-oldsmobile-curved-dash-002
+  field: 基本信息/使用
+  source_id: ch17-modern-design
+  source_span: L98
+  original_quote: 这项设计自1901年至1905年一直应用在汽车设计中。
+  claim_scope: basic_fact
+  accessed_date: null
+- evidence_id: evd-oldsmobile-curved-dash-003
+  field: 创作过程/外观建议
+  source_id: ch17-modern-design
+  source_span: L98
+  original_quote: 在缺少训练有素的汽车设计师的情况下，艺术家们为改善汽车的外观设计提供了大量建议，包括受新艺术运动影响的形状像睡莲叶子的挡泥板，然而这种设计并不被大众所接受。
+  claim_scope: basic_fact
+  accessed_date: null

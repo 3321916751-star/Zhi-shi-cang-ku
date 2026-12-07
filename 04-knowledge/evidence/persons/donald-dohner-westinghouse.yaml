@@ -1,0 +1,32 @@
+# 证据表 · donald-dohner-westinghouse
+# 生成：scripts/build_evidence.py（evidence_id / source_id / source_span / original_quote 不要手改）
+# 手填：field =「<字段组>/<项目>」，claim_scope = 五级之一
+# 空 field 或空 claim_scope 视为未登记，check_evidence.py 报 E。
+schema_version: 1
+kind: evidence-table
+ku_id: persons/donald-dohner-westinghouse.md
+ku_type: person
+doc_id: ch28-united-states
+independence_group: book_ch28-united-states
+evidence:
+- evidence_id: evd-donald-dohner-westinghouse-001
+  field: 创作过程/任职
+  source_id: ch28-united-states
+  source_span: L389
+  original_quote: 唐纳德·多纳（Donald Dohner, 1897—1943），开始曾担任匹兹堡的西屋电器公司的顾问，同时在卡耐基理工学院任教，1930年前后成为西屋工程部的设计总监。
+  claim_scope: basic_fact
+  accessed_date: null
+- evidence_id: evd-donald-dohner-westinghouse-002
+  field: 创作过程/融入
+  source_id: ch28-united-states
+  source_span: L389
+  original_quote: 和蒙哥马利·沃德百货公司的安·斯文森不同，多纳直接加入公司的工程团队，帮助他们开发了许多家电产品的工程方案。
+  claim_scope: basic_fact
+  accessed_date: null
+- evidence_id: evd-donald-dohner-westinghouse-003
+  field: 创作过程/融入
+  source_id: ch28-united-states
+  source_span: L389
+  original_quote: 这与许多其他公司的工程师将工业设计师当作“造型和色彩男孩”排除在外的方式形成了鲜明对比。
+  claim_scope: basic_fact
+  accessed_date: null

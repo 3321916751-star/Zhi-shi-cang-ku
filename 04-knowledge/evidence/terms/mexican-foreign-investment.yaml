@@ -1,0 +1,32 @@
+# 证据表 · mexican-foreign-investment
+# 生成：scripts/build_evidence.py（evidence_id / source_id / source_span / original_quote 不要手改）
+# 手填：field =「<字段组>/<项目>」，claim_scope = 五级之一
+# 空 field 或空 claim_scope 视为未登记，check_evidence.py 报 E。
+schema_version: 1
+kind: evidence-table
+ku_id: terms/mexican-foreign-investment.md
+ku_type: term
+doc_id: ch29-latin-america-caribbean
+independence_group: book_ch29-latin-america-caribbean
+evidence:
+- evidence_id: evd-mexican-foreign-investment-001
+  field: 创作过程/引进
+  source_id: ch29-latin-america-caribbean
+  source_span: L174
+  original_quote: 迪亚斯大规模引进外国投资者，他们很快主导了墨西哥经济。
+  claim_scope: basic_fact
+  accessed_date: null
+- evidence_id: evd-mexican-foreign-investment-002
+  field: 创作过程/转型
+  source_id: ch29-latin-america-caribbean
+  source_span: L174
+  original_quote: 在迪亚斯执政期间，墨西哥经济实现转型，外资企业的垂直一体化的大型企业取代了小型工匠作坊的加工系统。
+  claim_scope: basic_fact
+  accessed_date: null
+- evidence_id: evd-mexican-foreign-investment-003
+  field: 创作过程/技术
+  source_id: ch29-latin-america-caribbean
+  source_span: L174
+  original_quote: 各类工厂，无论它们生产的是钢铁、水泥还是啤酒，只要它们用最新的外国设备，就会由外国技术人员操作和维护。
+  claim_scope: basic_fact
+  accessed_date: null

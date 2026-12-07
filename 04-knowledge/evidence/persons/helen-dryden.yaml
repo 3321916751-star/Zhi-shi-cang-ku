@@ -1,0 +1,32 @@
+# 证据表 · helen-dryden
+# 生成：scripts/build_evidence.py（evidence_id / source_id / source_span / original_quote 不要手改）
+# 手填：field =「<字段组>/<项目>」，claim_scope = 五级之一
+# 空 field 或空 claim_scope 视为未登记，check_evidence.py 报 E。
+schema_version: 1
+kind: evidence-table
+ku_id: persons/helen-dryden.md
+ku_type: person
+doc_id: ch28-united-states
+independence_group: book_ch28-united-states
+evidence:
+- evidence_id: evd-helen-dryden-001
+  field: 创作过程/出身
+  source_id: ch28-united-states
+  source_span: L552
+  original_quote: 纳什公司也是20世纪30年代少数几家雇佣女设计师的汽车公司之一，聘请了海伦·屈莱登(Helen Dryden, 1887—1981)设计内饰。
+  claim_scope: basic_fact
+  accessed_date: null
+- evidence_id: evd-helen-dryden-002
+  field: 创作过程/客户
+  source_id: ch28-united-states
+  source_span: L552
+  original_quote: 斯图特贝克公司聘用她为1936年的产品线设计内饰，接着30年代末，雷蒙德·罗维雇用她再次为这家公司工作。
+  claim_scope: basic_fact
+  accessed_date: null
+- evidence_id: evd-helen-dryden-003
+  field: 创作过程/同侪
+  source_id: ch28-united-states
+  source_span: L552
+  original_quote: 屈莱登主要是作为一名顾问设计师，而哈德森公司可能是第一家全职雇佣女设计师的汽车公司。
+  claim_scope: basic_fact
+  accessed_date: null

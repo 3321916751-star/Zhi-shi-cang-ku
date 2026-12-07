@@ -1,0 +1,39 @@
+# 证据表 · bombardier-snowmobile
+# 生成：scripts/build_evidence.py（evidence_id / source_id / source_span / original_quote 不要手改）
+# 手填：field =「<字段组>/<项目>」，claim_scope = 五级之一
+# 空 field 或空 claim_scope 视为未登记，check_evidence.py 报 E。
+schema_version: 1
+kind: evidence-table
+ku_id: works/bombardier-snowmobile.md
+ku_type: work
+doc_id: ch31-commonwealth
+independence_group: book_ch31-commonwealth
+evidence:
+- evidence_id: evd-bombardier-snowmobile-001
+  field: 创作过程/背景
+  source_id: ch31-commonwealth
+  source_span: L71
+  original_quote: 虽然魁北克省有着十分强大的工业——纸浆造纸厂和化工厂，但它们给市场提供的是自然资源而非成品。
+  claim_scope: basic_fact
+  accessed_date: null
+- evidence_id: evd-bombardier-snowmobile-002
+  field: 创作过程/特例
+  source_id: ch31-commonwealth
+  source_span: L71
+  original_quote: 而约瑟夫-阿曼德庞巴迪（Joseph-Armand Bombardier）所设计和生产的雪地车是一个特例。
+  claim_scope: basic_fact
+  accessed_date: null
+- evidence_id: evd-bombardier-snowmobile-003
+  field: 创作过程/扩张
+  source_id: ch31-commonwealth
+  source_span: L71
+  original_quote: 在二战期间，它发展成相当大规模的企业，并在此之后迅速扩张。
+  claim_scope: basic_fact
+  accessed_date: null
+- evidence_id: evd-bombardier-snowmobile-004
+  field: 创作过程/政策
+  source_id: ch31-commonwealth
+  source_span: L71
+  original_quote: 尽管如此，政府对小企业的发展的青睐，以及对将工艺做为本省经济发展重点的推崇，使得大量的工业化企业，譬如铁路、汽车和飞机制造等行业在加拿大其他强烈推崇工业经济的地方不断涌现。
+  claim_scope: basic_fact
+  accessed_date: null

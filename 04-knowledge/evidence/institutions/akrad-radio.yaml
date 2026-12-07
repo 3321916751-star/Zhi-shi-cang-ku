@@ -1,0 +1,39 @@
+# 证据表 · akrad-radio
+# 生成：scripts/build_evidence.py（evidence_id / source_id / source_span / original_quote 不要手改）
+# 手填：field =「<字段组>/<项目>」，claim_scope = 五级之一
+# 空 field 或空 claim_scope 视为未登记，check_evidence.py 报 E。
+schema_version: 1
+kind: evidence-table
+ku_id: institutions/akrad-radio.md
+ku_type: institution
+doc_id: ch31-commonwealth
+independence_group: book_ch31-commonwealth
+evidence:
+- evidence_id: evd-akrad-radio-001
+  field: 创作过程/创办
+  source_id: ch31-commonwealth
+  source_span: L650
+  original_quote: 阿克拉德无线电公司（Akrad Radio Corporation）是另一家为军队生产无线电设备的公司，是基思·马斯登（Keith Marsden, 1913—1946）于1932年创办的。
+  claim_scope: basic_fact
+  accessed_date: null
+- evidence_id: evd-akrad-radio-002
+  field: 创作过程/起步
+  source_id: ch31-commonwealth
+  source_span: L650
+  original_quote: 刚开始时，只不过是位于怀希（Waihi）金矿镇的一家销售和维修收音机的小店。
+  claim_scope: basic_fact
+  accessed_date: null
+- evidence_id: evd-akrad-radio-003
+  field: 创作过程/产品
+  source_id: ch31-commonwealth
+  source_span: L650
+  original_quote: 这家公司制造通信无线电、蜂鸣器、信号灯以及地方防御警笛。
+  claim_scope: basic_fact
+  accessed_date: null
+- evidence_id: evd-akrad-radio-004
+  field: 创作过程/战后
+  source_id: ch31-commonwealth
+  source_span: L650
+  original_quote: 与科利尔和比尔公司一样，阿克拉德公司在战时的制造工作为其在战后新西兰电子工业中发挥积极的作用打下了坚实的基础。
+  claim_scope: basic_fact
+  accessed_date: null

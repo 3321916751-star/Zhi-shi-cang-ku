@@ -1,0 +1,32 @@
+# 证据表 · loewy-self-promotion
+# 生成：scripts/build_evidence.py（evidence_id / source_id / source_span / original_quote 不要手改）
+# 手填：field =「<字段组>/<项目>」，claim_scope = 五级之一
+# 空 field 或空 claim_scope 视为未登记，check_evidence.py 报 E。
+schema_version: 1
+kind: evidence-table
+ku_id: persons/loewy-self-promotion.md
+ku_type: person
+doc_id: ch28-united-states
+independence_group: book_ch28-united-states
+evidence:
+- evidence_id: evd-loewy-self-promotion-001
+  field: 创作过程/形象
+  source_id: ch28-united-states
+  source_span: L340
+  original_quote: 和贝尔·盖迪斯、德雷夫斯和提革一样，罗维善于自我宣传，在他和舞台设计师李·西蒙森（Lee Simonson）一起为1934年大都会博物馆 的“当代美国工业艺术展”设计的设计事务所模型中展示了一个精心雕琢的设计师形象。
+  claim_scope: basic_fact
+  accessed_date: null
+- evidence_id: evd-loewy-self-promotion-002
+  field: 创作过程/形象
+  source_id: ch28-united-states
+  source_span: L340
+  original_quote: 这个事务所的照片将罗维描绘成身着深色礼服、衣冠楚楚的商人。
+  claim_scope: basic_fact
+  accessed_date: null
+- evidence_id: evd-loewy-self-promotion-003
+  field: 创作过程/模式
+  source_id: ch28-united-states
+  source_span: L340
+  original_quote: 这对那些不太关注新设计如何产生，却更需要确保设计能赢得某种价值的客户而言是一种有效的展示，事实上这揭示了顾问设计师最大的成就之一，他们组织起包括工程师、建筑师、绘图员和模型师在内的多学科的事务所，为产品制作效果图和模型，用罗维的话说领域涵盖“从唇膏到轮船”。
+  claim_scope: basic_fact
+  accessed_date: null

@@ -1,0 +1,25 @@
+# 证据表 · le-corbusier-swiss-report
+# 生成：scripts/build_evidence.py（evidence_id / source_id / source_span / original_quote 不要手改）
+# 手填：field =「<字段组>/<项目>」，claim_scope = 五级之一
+# 空 field 或空 claim_scope 视为未登记，check_evidence.py 报 E。
+schema_version: 1
+kind: evidence-table
+ku_id: publications/le-corbusier-swiss-report.md
+ku_type: publication
+doc_id: ch24-western-southern-europe
+independence_group: book_ch24-western-southern-europe
+evidence:
+- evidence_id: evd-le-corbusier-swiss-report-001
+  field: 基本信息/完成
+  source_id: ch24-western-southern-europe
+  source_span: L450
+  original_quote: 1910年，学校委派勒·柯布西耶负责这个项目，两年后柯布西耶完成了他的报告《德国装饰艺术运动研究》（Étude sur le movement d'art decorative en Allemagne）。
+  claim_scope: basic_fact
+  accessed_date: null
+- evidence_id: evd-le-corbusier-swiss-report-002
+  field: 创作过程/内容
+  source_id: ch24-western-southern-europe
+  source_span: L450
+  original_quote: 在德国，他与所有应用艺术改革运动的重要人物进行了会面，随后满怀热情地论述这个项目在提升工业产品设计上的潜力。
+  claim_scope: basic_fact
+  accessed_date: null

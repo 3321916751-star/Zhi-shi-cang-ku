@@ -1,0 +1,32 @@
+# 证据表 · polish-futurist-books
+# 生成：scripts/build_evidence.py（evidence_id / source_id / source_span / original_quote 不要手改）
+# 手填：field =「<字段组>/<项目>」，claim_scope = 五级之一
+# 空 field 或空 claim_scope 视为未登记，check_evidence.py 报 E。
+schema_version: 1
+kind: evidence-table
+ku_id: terms/polish-futurist-books.md
+ku_type: term
+doc_id: ch25-central-eastern-europe
+independence_group: book_ch25-central-eastern-europe
+evidence:
+- evidence_id: evd-polish-futurist-books-001
+  field: 基本信息/性质
+  source_id: ch25-central-eastern-europe
+  source_span: L413
+  original_quote: 这其中包括了在1920年出版书籍《未来主义诗歌的第一个波兰年鉴》的阿列克桑德·沃特（Aleksander Wat, 1900—1967）和阿纳托尔·斯特恩（Anatol Stern, 1899—1968）。
+  claim_scope: basic_fact
+  accessed_date: null
+- evidence_id: evd-polish-futurist-books-002
+  field: 创作过程/版式
+  source_id: ch25-central-eastern-europe
+  source_span: L413
+  original_quote: 未来主义诗人在1919年至1922年之间的出版物主要影响的不是马里内蒂的意大利未来主义，它对语言语法的破坏和现代技术的使用，主要影响了俄罗斯未来主义和达达主义，两者都依赖于具语言意义的颠覆性戏剧。
+  claim_scope: basic_fact
+  accessed_date: null
+- evidence_id: evd-polish-futurist-books-003
+  field: 创作过程/宣言
+  source_id: ch25-central-eastern-europe
+  source_span: L425
+  original_quote: 最后一个重要的未来主义出版物是《胃里的刀》，采用宽边的报纸格式，出现在1921年，在杰西斯基的宣言之后。
+  claim_scope: basic_fact
+  accessed_date: null

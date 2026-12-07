@@ -1,0 +1,46 @@
+# 证据表 · kamares-ware
+# 生成：scripts/build_evidence.py（evidence_id / source_id / source_span / original_quote 不要手改）
+# 手填：field =「<字段组>/<项目>」，claim_scope = 五级之一
+# 空 field 或空 claim_scope 视为未登记，check_evidence.py 报 E。
+schema_version: 1
+kind: evidence-table
+ku_id: works/kamares-ware.md
+ku_type: work
+doc_id: ch02-early-civilizations
+independence_group: book_ch02-early-civilizations
+evidence:
+- evidence_id: evd-kamares-ware-001
+  field: 题名/中文名
+  source_id: ch02-early-civilizations
+  source_span: L171
+  original_quote: 克里特人还因一种被称为卡马瑞斯陶罐（Kamares Ware）的新型陶瓷闻名。
+  claim_scope: basic_fact
+  accessed_date: null
+- evidence_id: evd-kamares-ware-002
+  field: 题名/得名
+  source_id: ch02-early-civilizations
+  source_span: L171
+  original_quote: 它被发现于同名的卡马瑞斯神圣洞穴中，洞口可以俯瞰斐斯托斯（Phaistos）宫殿群。
+  claim_scope: basic_fact
+  accessed_date: null
+- evidence_id: evd-kamares-ware-003
+  field: 基本信息/分布
+  source_id: ch02-early-civilizations
+  source_span: L171
+  original_quote: 类似的碎片在克里特岛其他地区也有发现。
+  claim_scope: basic_fact
+  accessed_date: null
+- evidence_id: evd-kamares-ware-004
+  field: 基本信息/年代
+  source_id: ch02-early-civilizations
+  source_span: L171
+  original_quote: 早在公元前2000年，这种陶器形制样例就展现出了用色丰富、抽象大胆的设计形式。
+  claim_scope: basic_fact
+  accessed_date: null
+- evidence_id: evd-kamares-ware-005
+  field: 创作过程/形式来源
+  source_id: ch02-early-civilizations
+  source_span: L171
+  original_quote: 这种陶瓶的特定形式最有可能来源于植物和动物。
+  claim_scope: basic_fact
+  accessed_date: null

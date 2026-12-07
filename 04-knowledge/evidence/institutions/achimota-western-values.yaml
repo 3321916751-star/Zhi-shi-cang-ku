@@ -1,0 +1,39 @@
+# 证据表 · achimota-western-values
+# 生成：scripts/build_evidence.py（evidence_id / source_id / source_span / original_quote 不要手改）
+# 手填：field =「<字段组>/<项目>」，claim_scope = 五级之一
+# 空 field 或空 claim_scope 视为未登记，check_evidence.py 报 E。
+schema_version: 1
+kind: evidence-table
+ku_id: institutions/achimota-western-values.md
+ku_type: institution
+doc_id: ch33-africa
+independence_group: book_ch33-africa
+evidence:
+- evidence_id: evd-achimota-western-values-001
+  field: 创作过程/教学
+  source_id: ch33-africa
+  source_span: L109
+  original_quote: 1927 年，阿奇莫塔学院（Achimota College）开始教学活动，成立 3 年后，这所学院成为黄金海岸的非洲人精英学校。
+  claim_scope: basic_fact
+  accessed_date: null
+- evidence_id: evd-achimota-western-values-002
+  field: 创作过程/目的
+  source_id: ch33-africa
+  source_span: L109
+  original_quote: 它的目的是向学生灌输西方价值观，同时也敦促他们保护自己的传统。
+  claim_scope: basic_fact
+  accessed_date: null
+- evidence_id: evd-achimota-western-values-003
+  field: 创作过程/资金
+  source_id: ch33-africa
+  source_span: L109
+  original_quote: 该学校由殖民地政府提供发展资金，任职人员以英国的教师为主。
+  claim_scope: basic_fact
+  accessed_date: null
+- evidence_id: evd-achimota-western-values-004
+  field: 创作过程/文化
+  source_id: ch33-africa
+  source_span: L109
+  original_quote: 阿奇莫塔学院结合了传统教会学校的特点，不仅在课程中教授非洲文化，还通过课外活动进行介绍，但仅仅因为它在殖民地的日常事务中具有一定的意义。
+  claim_scope: basic_fact
+  accessed_date: null

@@ -1,0 +1,32 @@
+# 证据表 · stefan-brukalski
+# 生成：scripts/build_evidence.py（evidence_id / source_id / source_span / original_quote 不要手改）
+# 手填：field =「<字段组>/<项目>」，claim_scope = 五级之一
+# 空 field 或空 claim_scope 视为未登记，check_evidence.py 报 E。
+schema_version: 1
+kind: evidence-table
+ku_id: persons/stefan-brukalski.md
+ku_type: person
+doc_id: ch25-central-eastern-europe
+independence_group: book_ch25-central-eastern-europe
+evidence:
+- evidence_id: evd-stefan-brukalski-001
+  field: 基本信息/身份
+  source_id: ch25-central-eastern-europe
+  source_span: L456
+  original_quote: 在波兰，布鲁斯基在由新闻集团每日快讯（Illustrowany Kurier Codzienny）出版的商业周刊的照片插图中，引进 $Vu$ 的想法。
+  claim_scope: basic_fact
+  accessed_date: null
+- evidence_id: evd-stefan-brukalski-002
+  field: 创作过程/私人观点
+  source_id: ch25-central-eastern-europe
+  source_span: L456
+  original_quote: 从1931年到1934年，布鲁斯基是集团具有轰动性的犯罪杂志《私人观点》（Tajny Detektyw）的平面设计师，他将蒙太奇照片同实际犯罪现场镜头结合使用，以及和其他暗示罪行原因和周围环境的照片（图25.16）。
+  claim_scope: basic_fact
+  accessed_date: null
+- evidence_id: evd-stefan-brukalski-003
+  field: 创作过程/电影
+  source_id: ch25-central-eastern-europe
+  source_span: L458
+  original_quote: 珀斯德奇主要为每日快讯的每周杂志《跨越世界》（Na Szerokim Swiecie）和《世界观察者》（Worldseer）工作。
+  claim_scope: basic_fact
+  accessed_date: null

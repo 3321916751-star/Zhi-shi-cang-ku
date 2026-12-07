@@ -1,0 +1,32 @@
+# 证据表 · tank-journal
+# 生成：scripts/build_evidence.py（evidence_id / source_id / source_span / original_quote 不要手改）
+# 手填：field =「<字段组>/<项目>」，claim_scope = 五级之一
+# 空 field 或空 claim_scope 视为未登记，check_evidence.py 报 E。
+schema_version: 1
+kind: evidence-table
+ku_id: publications/tank-journal.md
+ku_type: publication
+doc_id: ch25-central-eastern-europe
+independence_group: book_ch25-central-eastern-europe
+evidence:
+- evidence_id: evd-tank-journal-001
+  field: 基本信息/创办
+  source_id: ch25-central-eastern-europe
+  source_span: L741
+  original_quote: 《坦克》始创于1927年，由一批生活在与斯洛文尼亚接壤的意大利城市里雅斯特的斯洛文尼亚建构主义艺术家创建。
+  claim_scope: basic_fact
+  accessed_date: null
+- evidence_id: evd-tank-journal-002
+  field: 创作过程/设计
+  source_id: ch25-central-eastern-europe
+  source_span: L741
+  original_quote: 第一期“坦克宣言”中以不同大小的字体，重要的单词用黑体字，以及分离关键词的排版方式，以强调其在文本中的重要性。
+  claim_scope: basic_fact
+  accessed_date: null
+- evidence_id: evd-tank-journal-003
+  field: 评价与研究/定位
+  source_id: ch25-central-eastern-europe
+  source_span: L741
+  original_quote: 相反，它以火热的言辞和强烈的图形格式挑战了斯洛文尼亚当前保守的艺术文化。
+  claim_scope: basic_fact
+  accessed_date: null

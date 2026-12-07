@@ -1,0 +1,39 @@
+# 证据表 · furphy-water-cart
+# 生成：scripts/build_evidence.py（evidence_id / source_id / source_span / original_quote 不要手改）
+# 手填：field =「<字段组>/<项目>」，claim_scope = 五级之一
+# 空 field 或空 claim_scope 视为未登记，check_evidence.py 报 E。
+schema_version: 1
+kind: evidence-table
+ku_id: works/furphy-water-cart.md
+ku_type: work
+doc_id: ch14-canada-australia-nz
+independence_group: book_ch14-canada-australia-nz
+evidence:
+- evidence_id: evd-furphy-water-cart-001
+  field: 题名/中文名
+  source_id: ch14-canada-australia-nz
+  source_span: L202
+  original_quote: 弗菲水车是联邦建立之前的那段时期里生产的最为有用的东西之一，它由经验丰富的车匠约翰·弗菲（John Furphy, 1842—1920 年）发明于 19 世纪 80 年代。
+  claim_scope: basic_fact
+  accessed_date: null
+- evidence_id: evd-furphy-water-cart-002
+  field: 创作过程/构造
+  source_id: ch14-canada-australia-nz
+  source_span: L202
+  original_quote: 它是由一个安装在一个木质马车上的钢水箱形成的。
+  claim_scope: basic_fact
+  accessed_date: null
+- evidence_id: evd-furphy-water-cart-003
+  field: 创作过程/容量
+  source_id: ch14-canada-australia-nz
+  source_span: L202
+  original_quote: 水箱的蓄水量可以是 180 加仑或 250 加仑，可以农用，也可以家用。
+  claim_scope: basic_fact
+  accessed_date: null
+- evidence_id: evd-furphy-water-cart-004
+  field: 创作过程/战时用途
+  source_id: ch14-canada-australia-nz
+  source_span: L202
+  original_quote: 在一战期间，它在澳大利亚、欧洲和中东都得以广泛使用，人们用它来为战斗部队送水（图 14.10）。
+  claim_scope: basic_fact
+  accessed_date: null

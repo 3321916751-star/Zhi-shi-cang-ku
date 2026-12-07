@@ -1,0 +1,39 @@
+# 证据表 · colbert-industrial-policy
+# 生成：scripts/build_evidence.py（evidence_id / source_id / source_span / original_quote 不要手改）
+# 手填：field =「<字段组>/<项目>」，claim_scope = 五级之一
+# 空 field 或空 claim_scope 视为未登记，check_evidence.py 报 E。
+schema_version: 1
+kind: evidence-table
+ku_id: persons/colbert-industrial-policy.md
+ku_type: person
+doc_id: ch06-renaissance-ottoman
+independence_group: book_ch06-renaissance-ottoman
+evidence:
+- evidence_id: evd-colbert-industrial-policy-001
+  field: 基本信息/职务
+  source_id: ch06-renaissance-ottoman
+  source_span: L126
+  original_quote: 在继位之时，他指派了颇具才能的简·巴普蒂斯特·科博特(Jean-Baptiste Colbert, 1619—1683年)就任财政部长，负责管理一些实际事务。
+  claim_scope: basic_fact
+  accessed_date: null
+- evidence_id: evd-colbert-industrial-policy-002
+  field: 基本信息/主张
+  source_id: ch06-renaissance-ottoman
+  source_span: L126
+  original_quote: 不同于路易的奢淫无度，科博特的管理方法是国家经济主义的一个经典案例，他在17世纪实施的政策加强了对本土经济的控制。
+  claim_scope: source_claim
+  accessed_date: null
+- evidence_id: evd-colbert-industrial-policy-003
+  field: 创作过程/做法
+  source_id: ch06-renaissance-ottoman
+  source_span: L126
+  original_quote: 科博特遵从了弗朗西斯一世设立皇家赞助工厂的做法，但是他把生产体系当作一种扩大国际贸易的方式，其目的并不是满足王室的私欲。
+  claim_scope: source_claim
+  accessed_date: null
+- evidence_id: evd-colbert-industrial-policy-004
+  field: 评价与研究/成效
+  source_id: ch06-renaissance-ottoman
+  source_span: L126
+  original_quote: 科博特的政策极大地促进了法国工业的效率和竞争力，但也将不依靠国家政策的企业扼杀在了摇篮中，而且这对于中产阶级市场的培养并无裨益。
+  claim_scope: interpretive_claim
+  accessed_date: null

@@ -1,0 +1,39 @@
+# 证据表 · gustavsberg-social-turn
+# 生成：scripts/build_evidence.py（evidence_id / source_id / source_span / original_quote 不要手改）
+# 手填：field =「<字段组>/<项目>」，claim_scope = 五级之一
+# 空 field 或空 claim_scope 视为未登记，check_evidence.py 报 E。
+schema_version: 1
+kind: evidence-table
+ku_id: institutions/gustavsberg-social-turn.md
+ku_type: institution
+doc_id: ch26-scandinavia
+independence_group: book_ch26-scandinavia
+evidence:
+- evidence_id: evd-gustavsberg-social-turn-001
+  field: 基本信息/性质
+  source_id: ch26-scandinavia
+  source_span: L112
+  original_quote: 1937年被瑞典合作联盟(瑞典合作批发协会)收购后，古斯塔夫斯贝里瓷器工厂开始显著关注社会需求。
+  claim_scope: basic_fact
+  accessed_date: null
+- evidence_id: evd-gustavsberg-social-turn-002
+  field: 创作过程/转向
+  source_id: ch26-scandinavia
+  source_span: L112
+  original_quote: 以提供高品质餐具而广为人知的古斯塔夫斯贝里工厂于1939年开始生产卫浴陶瓷，如浴盆、水槽和浴缸。
+  claim_scope: basic_fact
+  accessed_date: null
+- evidence_id: evd-gustavsberg-social-turn-003
+  field: 创作过程/领导者
+  source_id: ch26-scandinavia
+  source_span: L112
+  original_quote: 在亚尔莫·奥尔森（Hjalmar Olson, 1902—1990）的领导下，该公司作为设计管理领域的先驱带着强烈的社会责任感。
+  claim_scope: basic_fact
+  accessed_date: null
+- evidence_id: evd-gustavsberg-social-turn-004
+  field: 评价与研究/定位
+  source_id: ch26-scandinavia
+  source_span: L112
+  original_quote: 20世纪20年代德国现代运动的设计师和建造师们面临与之平行的挑战，但是因为瑞典政府当时由社 会民主党主持，而不是像德国一样由纳粹政权镇压，所以在30年代，瑞典便凭借其社会进步设计体系向前推进了一大步。
+  claim_scope: basic_fact
+  accessed_date: null

@@ -1,0 +1,46 @@
+# 证据表 · manorialism
+# 生成：scripts/build_evidence.py（evidence_id / source_id / source_span / original_quote 不要手改）
+# 手填：field =「<字段组>/<项目>」，claim_scope = 五级之一
+# 空 field 或空 claim_scope 视为未登记，check_evidence.py 报 E。
+schema_version: 1
+kind: evidence-table
+ku_id: terms/manorialism.md
+ku_type: term
+doc_id: ch04-medieval-islamic
+independence_group: book_ch04-medieval-islamic
+evidence:
+- evidence_id: evd-manorialism-001
+  field: 基本信息/所属
+  source_id: ch04-medieval-islamic
+  source_span: L18
+  original_quote: 相比之下，西欧农业经济主要在封建领主所有的大型庄园周围得以发展。
+  claim_scope: basic_fact
+  accessed_date: null
+- evidence_id: evd-manorialism-002
+  field: 基本信息/依附者
+  source_id: ch04-medieval-islamic
+  source_span: L18
+  original_quote: 封建领主及神职人员受最低阶层农民的供养。
+  claim_scope: source_claim
+  accessed_date: null
+- evidence_id: evd-manorialism-003
+  field: 释义/交换关系
+  source_id: ch04-medieval-islamic
+  source_span: L18
+  original_quote: 农民为封建领主耕种土地，同时将一部分收获无偿缴纳给领主以换取庇护。
+  claim_scope: source_claim
+  accessed_date: null
+- evidence_id: evd-manorialism-004
+  field: 基本信息/富裕阶层构成
+  source_id: ch04-medieval-islamic
+  source_span: L20
+  original_quote: 富裕阶层由地主而非贸易商或制造商组成。
+  claim_scope: source_claim
+  accessed_date: null
+- evidence_id: evd-manorialism-005
+  field: 评价与研究/本章判断
+  source_id: ch04-medieval-islamic
+  source_span: L20
+  original_quote: 为封建领主工作的农民生产他们自己及其庇护者生存所需的物品，他们既没有动力也没有资源来改变现状。
+  claim_scope: source_claim
+  accessed_date: null

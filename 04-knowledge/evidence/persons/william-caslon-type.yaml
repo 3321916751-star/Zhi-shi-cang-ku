@@ -1,0 +1,53 @@
+# 证据表 · william-caslon-type
+# 生成：scripts/build_evidence.py（evidence_id / source_id / source_span / original_quote 不要手改）
+# 手填：field =「<字段组>/<项目>」，claim_scope = 五级之一
+# 空 field 或空 claim_scope 视为未登记，check_evidence.py 报 E。
+schema_version: 1
+kind: evidence-table
+ku_id: persons/william-caslon-type.md
+ku_type: person
+doc_id: ch08-industrial-revolution
+independence_group: book_ch08-industrial-revolution
+evidence:
+- evidence_id: evd-william-caslon-type-001
+  field: 基本信息/身份
+  source_id: ch08-industrial-revolution
+  source_span: L143
+  original_quote: 卡斯隆的精力主要放在了字体设计上，而巴斯克维尔的兴趣则在于整个印刷的过程；后者因其对纸张、墨水、设计和排版质量的关注而名声斐然。
+  claim_scope: basic_fact
+  accessed_date: null
+- evidence_id: evd-william-caslon-type-002
+  field: 基本信息/风格
+  source_id: ch08-industrial-revolution
+  source_span: L143
+  original_quote: 卡斯隆的字体应归类于“古体字”（Old Style），即字母字体与书写员早期的书法字体以及早期正体字母类似。
+  claim_scope: source_claim
+  accessed_date: null
+- evidence_id: evd-william-caslon-type-003
+  field: 评价与研究/地位
+  source_id: ch08-industrial-revolution
+  source_span: L145
+  original_quote: 卡斯隆先于巴斯克维尔为英国工业时代创造了第一种字体。
+  claim_scope: source_claim
+  accessed_date: null
+- evidence_id: evd-william-caslon-type-004
+  field: 创作过程/英阿字体
+  source_id: ch08-industrial-revolution
+  source_span: L145
+  original_quote: 他在1720年接受了第一份字体设计任务，创造出了“英阿字体”（English Arabic font），在各国发行宗教读物的基督教知识宣传协会将其用在了赞美诗集和《新约全书》中。
+  claim_scope: basic_fact
+  accessed_date: null
+- evidence_id: evd-william-caslon-type-005
+  field: 创作过程/古体字
+  source_id: ch08-industrial-revolution
+  source_span: L145
+  original_quote: 卡斯隆1722年左右设计的具有类似罗马正体字外形的“古体字”将英国图书印刷业从早期手工印书的影响中解放出来，这是先驱威廉·卡克斯顿所没有完成的功绩。
+  claim_scope: source_claim
+  accessed_date: null
+- evidence_id: evd-william-caslon-type-006
+  field: 创作过程/样张
+  source_id: ch08-industrial-revolution
+  source_span: L145
+  original_quote: 1734年，卡斯隆的第一份样张用十四种字号展示了他的罗马正体和斜体字，并以此奠定了自己的声誉。
+  claim_scope: basic_fact
+  accessed_date: null

@@ -1,0 +1,32 @@
+# 证据表 · antonin-heythum
+# 生成：scripts/build_evidence.py（evidence_id / source_id / source_span / original_quote 不要手改）
+# 手填：field =「<字段组>/<项目>」，claim_scope = 五级之一
+# 空 field 或空 claim_scope 视为未登记，check_evidence.py 报 E。
+schema_version: 1
+kind: evidence-table
+ku_id: persons/antonin-heythum.md
+ku_type: person
+doc_id: ch25-central-eastern-europe
+independence_group: book_ch25-central-eastern-europe
+evidence:
+- evidence_id: evd-antonin-heythum-001
+  field: 基本信息/身份
+  source_id: ch25-central-eastern-europe
+  source_span: L93
+  original_quote: 奈忍作为德夫采勒的成员，同时设计室内装饰、展览以及家具，他设计除家具之外的室内用品以及展品，事实上，他作为一名剧场道具设计师发展了关于室内设计的空间理念。
+  claim_scope: basic_fact
+  accessed_date: null
+- evidence_id: evd-antonin-heythum-002
+  field: 创作过程/家具
+  source_id: ch25-central-eastern-europe
+  source_span: L93
+  original_quote: 除了设计规模化生产的家具，奈忍在20世纪20年代晚期还设计了一把带伸缩脚凳的可折叠的扶手椅和一个可变成两张床的折叠沙发。
+  claim_scope: basic_fact
+  accessed_date: null
+- evidence_id: evd-antonin-heythum-003
+  field: 创作过程/世博
+  source_id: ch25-central-eastern-europe
+  source_span: L93
+  original_quote: 奈忍还为1935年布鲁塞尔世博会设计了捷克馆，并在1939年纽约世博会上负责捷克馆的展馆设施，后因德国入侵捷克斯洛伐克而滞留在纽约。
+  claim_scope: basic_fact
+  accessed_date: null

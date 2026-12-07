@@ -1,0 +1,25 @@
+# 证据表 · french-american-advertising
+# 生成：scripts/build_evidence.py（evidence_id / source_id / source_span / original_quote 不要手改）
+# 手填：field =「<字段组>/<项目>」，claim_scope = 五级之一
+# 空 field 或空 claim_scope 视为未登记，check_evidence.py 报 E。
+schema_version: 1
+kind: evidence-table
+ku_id: terms/french-american-advertising.md
+ku_type: term
+doc_id: ch29-latin-america-caribbean
+independence_group: book_ch29-latin-america-caribbean
+evidence:
+- evidence_id: evd-french-american-advertising-001
+  field: 创作过程/法国
+  source_id: ch29-latin-america-caribbean
+  source_span: L619
+  original_quote: 法国和美国的广告最初都影响了巴西的广告发展——法国的影响是新艺术风格的富于表现力的线条和梦幻般的女人，而美国的影响则是对于产品本身的真实描绘。
+  claim_scope: basic_fact
+  accessed_date: null
+- evidence_id: evd-french-american-advertising-002
+  field: 创作过程/阵地
+  source_id: ch29-latin-america-caribbean
+  source_span: L619
+  original_quote: 这些广告的主要宣传阵地是各种画报杂志的页面，通常以带插画的黑白广告形式出版，偶尔会加上商家特聘的艺术家绘制的字体。
+  claim_scope: basic_fact
+  accessed_date: null

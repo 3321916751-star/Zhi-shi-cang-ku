@@ -1,0 +1,25 @@
+# 证据表 · bangkok-recorder
+# 生成：scripts/build_evidence.py（evidence_id / source_id / source_span / original_quote 不要手改）
+# 手填：field =「<字段组>/<项目>」，claim_scope = 五级之一
+# 空 field 或空 claim_scope 视为未登记，check_evidence.py 报 E。
+schema_version: 1
+kind: evidence-table
+ku_id: publications/bangkok-recorder.md
+ku_type: publication
+doc_id: ch16-asia-africa-preindustrial
+independence_group: book_ch16-asia-africa-preindustrial
+evidence:
+- evidence_id: evd-bangkok-recorder-001
+  field: 题名/中文名
+  source_id: ch16-asia-africa-preindustrial
+  source_span: L270
+  original_quote: 周报持续发行一年，后来被双周刊《曼谷记录者》（Bangkok Recorder）替代，该刊物创办于1844年，1845年开始刊登广告。
+  claim_scope: basic_fact
+  accessed_date: null
+- evidence_id: evd-bangkok-recorder-002
+  field: 创作过程/出版者
+  source_id: ch16-asia-africa-preindustrial
+  source_span: L270
+  original_quote: 作为将使用暹罗字母表印刷出版的技术引入暹罗的第一人，布莱德利建立了一个充满活力的出版企业，其出版物涉及很多领域，由日历至王室公告再至暹罗的第一份周报。
+  claim_scope: basic_fact
+  accessed_date: null

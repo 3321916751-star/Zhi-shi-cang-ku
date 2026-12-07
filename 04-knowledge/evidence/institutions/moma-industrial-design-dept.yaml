@@ -1,0 +1,25 @@
+# 证据表 · moma-industrial-design-dept
+# 生成：scripts/build_evidence.py（evidence_id / source_id / source_span / original_quote 不要手改）
+# 手填：field =「<字段组>/<项目>」，claim_scope = 五级之一
+# 空 field 或空 claim_scope 视为未登记，check_evidence.py 报 E。
+schema_version: 1
+kind: evidence-table
+ku_id: institutions/moma-industrial-design-dept.md
+ku_type: institution
+doc_id: ch28-united-states
+independence_group: book_ch28-united-states
+evidence:
+- evidence_id: evd-moma-industrial-design-dept-001
+  field: 创作过程/成立
+  source_id: ch28-united-states
+  source_span: L170
+  original_quote: 与这场盛大的大都会展览同年，现代艺术博物馆成立了工业设计部。
+  claim_scope: basic_fact
+  accessed_date: null
+- evidence_id: evd-moma-industrial-design-dept-002
+  field: 创作过程/领导
+  source_id: ch28-united-states
+  source_span: L170
+  original_quote: 它的领导者是建筑师艾略特·诺伊斯（Eliot Noyes, 1910—1977），作为沃尔特·格罗皮乌斯在哈佛的学生，被他推荐就职于现代艺术博物馆。
+  claim_scope: basic_fact
+  accessed_date: null

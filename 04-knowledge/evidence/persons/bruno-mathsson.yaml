@@ -1,0 +1,39 @@
+# 证据表 · bruno-mathsson
+# 生成：scripts/build_evidence.py（evidence_id / source_id / source_span / original_quote 不要手改）
+# 手填：field =「<字段组>/<项目>」，claim_scope = 五级之一
+# 空 field 或空 claim_scope 视为未登记，check_evidence.py 报 E。
+schema_version: 1
+kind: evidence-table
+ku_id: persons/bruno-mathsson.md
+ku_type: person
+doc_id: ch26-scandinavia
+independence_group: book_ch26-scandinavia
+evidence:
+- evidence_id: evd-bruno-mathsson-001
+  field: 基本信息/身份
+  source_id: ch26-scandinavia
+  source_span: L103
+  original_quote: 及木匠布鲁诺·马森（Bruno Mathsson, 1907—1988）创作的 Eva 椅，其中 Eva 椅由弯曲的压层木和网状的织物制作而成。
+  claim_scope: basic_fact
+  accessed_date: null
+- evidence_id: evd-bruno-mathsson-002
+  field: 创作过程/突破
+  source_id: ch26-scandinavia
+  source_span: L103
+  original_quote: 马森通过研究发现，这种弯木的曲线形式和网状织物带来的弹性可以为人们提供最舒适的坐姿，然而这两样成果均打破了瑞典家具制造产业当时的技术与传统。
+  claim_scope: basic_fact
+  accessed_date: null
+- evidence_id: evd-bruno-mathsson-003
+  field: 创作过程/突破
+  source_id: ch26-scandinavia
+  source_span: L103
+  original_quote: 由于找不到现有的制造商来生产这种椅子，马森只能在他自己的工作车间进行加工（图 26.07）。
+  claim_scope: basic_fact
+  accessed_date: null
+- evidence_id: evd-bruno-mathsson-004
+  field: 创作过程/材料
+  source_id: ch26-scandinavia
+  source_span: L103
+  original_quote: 马森对木材与织物的选择是北欧偏爱自然材料风格的典范，这样的选材体现了 瑞典现代特征。
+  claim_scope: basic_fact
+  accessed_date: null

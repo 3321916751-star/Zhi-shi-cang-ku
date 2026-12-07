@@ -1,0 +1,32 @@
+# 证据表 · anzac-digger
+# 生成：scripts/build_evidence.py（evidence_id / source_id / source_span / original_quote 不要手改）
+# 手填：field =「<字段组>/<项目>」，claim_scope = 五级之一
+# 空 field 或空 claim_scope 视为未登记，check_evidence.py 报 E。
+schema_version: 1
+kind: evidence-table
+ku_id: terms/anzac-digger.md
+ku_type: term
+doc_id: ch31-commonwealth
+independence_group: book_ch31-commonwealth
+evidence:
+- evidence_id: evd-anzac-digger-001
+  field: 创作过程/军团
+  source_id: ch31-commonwealth
+  source_span: L257
+  original_quote: 在第一次世界大战初期，澳大利亚军队加入了来自新西兰的士兵，建造了安扎克级护卫舰（the Australia and New Zealand Army Corps，简称 ANZAC），并加入英军。
+  claim_scope: basic_fact
+  accessed_date: null
+- evidence_id: evd-anzac-digger-002
+  field: 创作过程/安扎克
+  source_id: ch31-commonwealth
+  source_span: L257
+  original_quote: 不过，“安扎克”（Anzac）一词暗含着澳大利亚民族主义精神，它代表着有智慧和开荒拓土精神的士兵。
+  claim_scope: basic_fact
+  accessed_date: null
+- evidence_id: evd-anzac-digger-003
+  field: 创作过程/挖掘者
+  source_id: ch31-commonwealth
+  source_span: L257
+  original_quote: 后来，“挖掘者”（digger）这个词被用来形容那些拥有同样品质的平民。
+  claim_scope: basic_fact
+  accessed_date: null

@@ -1,0 +1,457 @@
+schema_version: 1
+kind: evidence-fill
+note: 键：ku_id → evidence_id → [field, claim_scope]；由 scripts/make_cards.py 生成，可人工修订。
+fill:
+  institutions/benin-bronze-casting.md:
+    evd-benin-bronze-casting-001:
+    - 创作过程/服务对象
+    - basic_fact
+    evd-benin-bronze-casting-002:
+    - 评价与研究/技艺门类
+    - basic_fact
+    evd-benin-bronze-casting-003:
+    - 创作过程/组织
+    - basic_fact
+    evd-benin-bronze-casting-004:
+    - 创作过程/服务对象
+    - basic_fact
+  works/asante-brass-weights.md:
+    evd-asante-brass-weights-001:
+    - 评价与研究/产业背景
+    - source_claim
+    evd-asante-brass-weights-002:
+    - 创作过程/源流
+    - basic_fact
+    evd-asante-brass-weights-003:
+    - 创作过程/形制
+    - basic_fact
+    evd-asante-brass-weights-004:
+    - 评价与研究/文化意涵
+    - basic_fact
+  works/african-headrest.md:
+    evd-african-headrest-001:
+    - 创作过程/形制
+    - basic_fact
+    evd-african-headrest-002:
+    - 评价与研究/宗教政治功能
+    - source_claim
+  works/aztec-sun-stone.md:
+    evd-aztec-sun-stone-001:
+    - 基本信息/材质
+    - basic_fact
+    evd-aztec-sun-stone-002:
+    - 基本信息/年代
+    - basic_fact
+    evd-aztec-sun-stone-003:
+    - 基本信息/尺度
+    - basic_fact
+    evd-aztec-sun-stone-004:
+    - 评价与研究/用途
+    - interpretive_claim
+    evd-aztec-sun-stone-005:
+    - 创作过程/图案
+    - basic_fact
+  works/quipu.md:
+    evd-quipu-001:
+    - 基本信息/类别
+    - source_claim
+    evd-quipu-002:
+    - 创作过程/记数
+    - source_claim
+    evd-quipu-003:
+    - 创作过程/表意
+    - interpretive_claim
+    evd-quipu-004:
+    - 评价与研究/专业人员
+    - basic_fact
+  publications/maya-codices.md:
+    evd-maya-codices-001:
+    - 基本信息/类别
+    - source_claim
+    evd-maya-codices-002:
+    - 创作过程/书写
+    - basic_fact
+    evd-maya-codices-003:
+    - 评价与研究/纸张比较
+    - interpretive_claim
+    evd-maya-codices-004:
+    - 评价与研究/传播
+    - basic_fact
+  publications/guaman-poma-nueva-coronica.md:
+    evd-guaman-poma-nueva-coronica-001:
+    - 评价与研究/背景
+    - source_claim
+    evd-guaman-poma-nueva-coronica-002:
+    - 基本信息/作者
+    - basic_fact
+  institutions/mexico-first-press.md:
+    evd-mexico-first-press-001:
+    - 基本信息/年代
+    - basic_fact
+    evd-mexico-first-press-002:
+    - 创作过程/经营
+    - basic_fact
+    evd-mexico-first-press-003:
+    - 创作过程/首书
+    - basic_fact
+    evd-mexico-first-press-004:
+    - 评价与研究/动机
+    - source_claim
+  persons/antonio-de-espinosa.md:
+    evd-antonio-de-espinosa-001:
+    - 评价与研究/地位
+    - source_claim
+    evd-antonio-de-espinosa-002:
+    - 创作过程/任职
+    - basic_fact
+    evd-antonio-de-espinosa-003:
+    - 创作过程/自立
+    - basic_fact
+    evd-antonio-de-espinosa-004:
+    - 创作过程/字体
+    - basic_fact
+  institutions/cambridge-press-bay-psalm-book.md:
+    evd-cambridge-press-bay-psalm-book-001:
+    - 创作过程/首书
+    - basic_fact
+    evd-cambridge-press-bay-psalm-book-002:
+    - 创作过程/字体
+    - basic_fact
+    evd-cambridge-press-bay-psalm-book-003:
+    - 创作过程/业务
+    - basic_fact
+    evd-cambridge-press-bay-psalm-book-004:
+    - 评价与研究/影响
+    - source_claim
+  publications/benjamin-harris-first-newspaper.md:
+    evd-benjamin-harris-first-newspaper-001:
+    - 基本信息/发行
+    - basic_fact
+    evd-benjamin-harris-first-newspaper-002:
+    - 创作过程/版式
+    - basic_fact
+    evd-benjamin-harris-first-newspaper-003:
+    - 评价与研究/结局
+    - basic_fact
+    evd-benjamin-harris-first-newspaper-004:
+    - 评价与研究/背景
+    - source_claim
+  publications/boston-news-letter.md:
+    evd-boston-news-letter-001:
+    - 基本信息/发行
+    - basic_fact
+    evd-boston-news-letter-002:
+    - 创作过程/版式
+    - basic_fact
+  persons/franklin-pennsylvania-gazette.md:
+    evd-franklin-pennsylvania-gazette-001:
+    - 创作过程/印刷厂
+    - basic_fact
+    evd-franklin-pennsylvania-gazette-002:
+    - 评价与研究/影响
+    - source_claim
+    evd-franklin-pennsylvania-gazette-003:
+    - 创作过程/报纸
+    - basic_fact
+    evd-franklin-pennsylvania-gazette-004:
+    - 创作过程/报纸
+    - basic_fact
+    evd-franklin-pennsylvania-gazette-005:
+    - 评价与研究/地位
+    - interpretive_claim
+    evd-franklin-pennsylvania-gazette-006:
+    - 创作过程/广告
+    - basic_fact
+  works/plain-indians-teepee-canoe.md:
+    evd-plain-indians-teepee-canoe-001:
+    - 评价与研究/历史地位
+    - source_claim
+    evd-plain-indians-teepee-canoe-002:
+    - 创作过程/圆锥帐篷
+    - basic_fact
+    evd-plain-indians-teepee-canoe-003:
+    - 创作过程/材料知识
+    - source_claim
+  procedures/colonial-tool-improvements.md:
+    evd-colonial-tool-improvements-001:
+    - 创作过程/镰刀
+    - basic_fact
+    evd-colonial-tool-improvements-002:
+    - 评价与研究/意义
+    - source_claim
+    evd-colonial-tool-improvements-003:
+    - 评价与研究/创新主体
+    - source_claim
+  works/queen-anne-furniture.md:
+    evd-queen-anne-furniture-001:
+    - 创作过程/背景
+    - basic_fact
+    evd-queen-anne-furniture-002:
+    - 评价与研究/地位
+    - basic_fact
+  institutions/mughal-workshops.md:
+    evd-mughal-workshops-001:
+    - 基本信息/时代
+    - basic_fact
+    evd-mughal-workshops-002:
+    - 创作过程/画室
+    - basic_fact
+    evd-mughal-workshops-003:
+    - 创作过程/工坊
+    - basic_fact
+    evd-mughal-workshops-004:
+    - 评价与研究/限度
+    - interpretive_claim
+  works/taj-mahal.md:
+    evd-taj-mahal-001:
+    - 创作过程/布局
+    - source_claim
+    evd-taj-mahal-002:
+    - 基本信息/材质
+    - basic_fact
+    evd-taj-mahal-003:
+    - 创作过程/劳力
+    - basic_fact
+  terms/calico-cotton-trade.md:
+    evd-calico-cotton-trade-001:
+    - 创作过程/运输
+    - basic_fact
+    evd-calico-cotton-trade-002:
+    - 创作过程/供应
+    - basic_fact
+    evd-calico-cotton-trade-003:
+    - 创作过程/供应
+    - basic_fact
+    evd-calico-cotton-trade-004:
+    - 评价与研究/影响
+    - source_claim
+    evd-calico-cotton-trade-005:
+    - 评价与研究/收入
+    - source_claim
+  institutions/goa-press.md:
+    evd-goa-press-001:
+    - 基本信息/地位
+    - basic_fact
+    evd-goa-press-002:
+    - 创作过程/目的
+    - basic_fact
+    evd-goa-press-003:
+    - 创作过程/首书
+    - basic_fact
+  works/ming-ceramics-persian-blue.md:
+    evd-ming-ceramics-persian-blue-001:
+    - 基本信息/时代
+    - basic_fact
+    evd-ming-ceramics-persian-blue-002:
+    - 创作过程/风格
+    - basic_fact
+    evd-ming-ceramics-persian-blue-003:
+    - 评价与研究/外来影响
+    - source_claim
+    evd-ming-ceramics-persian-blue-004:
+    - 评价与研究/传播
+    - basic_fact
+    evd-ming-ceramics-persian-blue-005:
+    - 创作过程/生产
+    - basic_fact
+  places/jingdezhen-qing-export.md:
+    evd-jingdezhen-qing-export-001:
+    - 基本信息/地位
+    - basic_fact
+    evd-jingdezhen-qing-export-002:
+    - 评价与研究/市场地位
+    - source_claim
+    evd-jingdezhen-qing-export-003:
+    - 创作过程/生产工艺
+    - source_claim
+  procedures/jingdezhen-decorating-workshops.md:
+    evd-jingdezhen-decorating-workshops-001:
+    - 创作过程/分工
+    - basic_fact
+    evd-jingdezhen-decorating-workshops-002:
+    - 评价与研究/题材
+    - basic_fact
+    evd-jingdezhen-decorating-workshops-003:
+    - 创作过程/模块
+    - source_claim
+  works/ming-literati-furniture.md:
+    evd-ming-literati-furniture-001:
+    - 评价与研究/市场
+    - basic_fact
+    evd-ming-literati-furniture-002:
+    - 创作过程/装饰
+    - basic_fact
+    evd-ming-literati-furniture-003:
+    - 评价与研究/文人美学
+    - source_claim
+    evd-ming-literati-furniture-004:
+    - 创作过程/代表作
+    - basic_fact
+  persons/li-yu-warm-chair.md:
+    evd-li-yu-warm-chair-001:
+    - 评价与研究/地位
+    - source_claim
+    evd-li-yu-warm-chair-002:
+    - 创作过程/著作
+    - basic_fact
+    evd-li-yu-warm-chair-003:
+    - 创作过程/著作
+    - basic_fact
+    evd-li-yu-warm-chair-004:
+    - 创作过程/暖椅
+    - basic_fact
+  works/sengoku-atakebune.md:
+    evd-sengoku-atakebune-001:
+    - 创作过程/海军
+    - basic_fact
+    evd-sengoku-atakebune-002:
+    - 创作过程/建造
+    - source_claim
+    evd-sengoku-atakebune-003:
+    - 基本信息/背景
+    - basic_fact
+  works/red-seal-ships.md:
+    evd-red-seal-ships-001:
+    - 基本信息/授权
+    - basic_fact
+    evd-red-seal-ships-002:
+    - 创作过程/设计
+    - basic_fact
+    evd-red-seal-ships-003:
+    - 创作过程/订购
+    - basic_fact
+  works/japanese-sword-steel.md:
+    evd-japanese-sword-steel-001:
+    - 创作过程/样式
+    - basic_fact
+    evd-japanese-sword-steel-002:
+    - 评价与研究/背景
+    - source_claim
+  events/matchlock-in-japan.md:
+    evd-matchlock-in-japan-001:
+    - 创作过程/传入
+    - basic_fact
+    evd-matchlock-in-japan-002:
+    - 创作过程/生产
+    - basic_fact
+    evd-matchlock-in-japan-003:
+    - 评价与研究/影响
+    - source_claim
+  works/tea-ceramic-kato-shirozaemon.md:
+    evd-tea-ceramic-kato-shirozaemon-001:
+    - 基本信息/时代
+    - basic_fact
+    evd-tea-ceramic-kato-shirozaemon-002:
+    - 创作过程/学习
+    - basic_fact
+    evd-tea-ceramic-kato-shirozaemon-003:
+    - 创作过程/建厂
+    - basic_fact
+    evd-tea-ceramic-kato-shirozaemon-004:
+    - 创作过程/茶道影响
+    - source_claim
+    evd-tea-ceramic-kato-shirozaemon-005:
+    - 评价与研究/茶源流
+    - basic_fact
+  persons/sen-no-rikyu-tea-room.md:
+    evd-sen-no-rikyu-tea-room-001:
+    - 创作过程/茶室
+    - basic_fact
+    evd-sen-no-rikyu-tea-room-002:
+    - 创作过程/入口
+    - basic_fact
+    evd-sen-no-rikyu-tea-room-003:
+    - 创作过程/礼仪
+    - basic_fact
+  terms/japanese-mon.md:
+    evd-japanese-mon-001:
+    - 基本信息/类别
+    - basic_fact
+    evd-japanese-mon-002:
+    - 创作过程/形式
+    - basic_fact
+    evd-japanese-mon-003:
+    - 评价与研究/用途
+    - basic_fact
+  procedures/japanese-buddhist-woodblock.md:
+    evd-japanese-buddhist-woodblock-001:
+    - 创作过程/主体
+    - basic_fact
+    evd-japanese-buddhist-woodblock-002:
+    - 创作过程/局限
+    - basic_fact
+    evd-japanese-buddhist-woodblock-003:
+    - 评价与研究/状况
+    - source_claim
+  institutions/jesuit-press-nagasaki.md:
+    evd-jesuit-press-nagasaki-001:
+    - 创作过程/设备
+    - basic_fact
+    evd-jesuit-press-nagasaki-002:
+    - 评价与研究/读者
+    - basic_fact
+    evd-jesuit-press-nagasaki-003:
+    - 创作过程/出版物
+    - basic_fact
+  events/korean-movable-type-looted.md:
+    evd-korean-movable-type-looted-001:
+    - 创作过程/夺取
+    - basic_fact
+    evd-korean-movable-type-looted-002:
+    - 创作过程/应用
+    - basic_fact
+    evd-korean-movable-type-looted-003:
+    - 创作过程/字型
+    - basic_fact
+  procedures/japanese-wood-type-division.md:
+    evd-japanese-wood-type-division-001:
+    - 创作过程/家康
+    - basic_fact
+    evd-japanese-wood-type-division-002:
+    - 评价与研究/学者
+    - source_claim
+    evd-japanese-wood-type-division-003:
+    - 创作过程/木活字
+    - source_claim
+    evd-japanese-wood-type-division-004:
+    - 创作过程/分工
+    - basic_fact
+  events/tokugawa-sakoku.md:
+    evd-tokugawa-sakoku-001:
+    - 创作过程/背景
+    - basic_fact
+    evd-tokugawa-sakoku-002:
+    - 创作过程/政策
+    - basic_fact
+    evd-tokugawa-sakoku-003:
+    - 创作过程/政策
+    - basic_fact
+    evd-tokugawa-sakoku-004:
+    - 创作过程/措施
+    - basic_fact
+  procedures/korean-metal-movable-type.md:
+    evd-korean-metal-movable-type-001:
+    - 基本信息/年代
+    - basic_fact
+    evd-korean-metal-movable-type-002:
+    - 创作过程/材料
+    - source_claim
+    evd-korean-metal-movable-type-003:
+    - 创作过程/存世
+    - basic_fact
+    evd-korean-metal-movable-type-004:
+    - 创作过程/机构
+    - basic_fact
+    evd-korean-metal-movable-type-005:
+    - 评价与研究/地位
+    - source_claim
+  terms/hangul.md:
+    evd-hangul-001:
+    - 创作过程/目的
+    - basic_fact
+    evd-hangul-002:
+    - 基本信息/推广
+    - basic_fact
+    evd-hangul-003:
+    - 评价与研究/特点
+    - source_claim

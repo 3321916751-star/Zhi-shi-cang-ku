@@ -1,0 +1,25 @@
+# 证据表 · military-backed-transport-industries
+# 生成：scripts/build_evidence.py（evidence_id / source_id / source_span / original_quote 不要手改）
+# 手填：field =「<字段组>/<项目>」，claim_scope = 五级之一
+# 空 field 或空 claim_scope 视为未登记，check_evidence.py 报 E。
+schema_version: 1
+kind: evidence-table
+ku_id: terms/military-backed-transport-industries.md
+ku_type: term
+doc_id: ch36-asia-japan
+independence_group: book_ch36-asia-japan
+evidence:
+- evidence_id: evd-military-backed-transport-industries-001
+  field: 创作过程/支持
+  source_id: ch36-asia-japan
+  source_span: L142
+  original_quote: 在政府尤其是海陆军队的大力支持下，日本的造船业、铁路用车、机动车和飞机业取得了卓越的进展。
+  claim_scope: basic_fact
+  accessed_date: null
+- evidence_id: evd-military-backed-transport-industries-002
+  field: 创作过程/战争
+  source_id: ch36-asia-japan
+  source_span: L142
+  original_quote: 在1894年至1895年的中日战争期间，日本海军仅耗费一天的时间便摧毁了数量上比较庞大的中国船舰，而在1904年至1905年的中俄矛盾中，日本再一次展示了其在海事技术上的优越性，尤其是其设计的大型高速船舰是那个时代戒备最森严的军舰。
+  claim_scope: basic_fact
+  accessed_date: null

@@ -1,0 +1,32 @@
+# 证据表 · plantin-press
+# 生成：scripts/build_evidence.py（evidence_id / source_id / source_span / original_quote 不要手改）
+# 手填：field =「<字段组>/<项目>」，claim_scope = 五级之一
+# 空 field 或空 claim_scope 视为未登记，check_evidence.py 报 E。
+schema_version: 1
+kind: evidence-table
+ku_id: institutions/plantin-press.md
+ku_type: institution
+doc_id: ch06-renaissance-ottoman
+independence_group: book_ch06-renaissance-ottoman
+evidence:
+- evidence_id: evd-plantin-press-001
+  field: 创作过程/字模
+  source_id: ch06-renaissance-ottoman
+  source_span: L601
+  original_quote: 普拉丁购买了很多法国字模，并雇用了本国的排版师和字模雕刻师雅各布·塞邦（Jacob Sabon, 1520—1580年）、纪尧姆·乐贝（Guillaume Le Bé, 1525—1598年）和他的儿子，以及罗伯特·格兰荣（Robert Grandjon, 1513—1590年）。
+  claim_scope: basic_fact
+  accessed_date: null
+- evidence_id: evd-plantin-press-002
+  field: 创作过程/装饰
+  source_id: ch06-renaissance-ottoman
+  source_span: L601
+  original_quote: 他特别喜欢格兰荣的百合花饰，即一种运用花形或叶形的排版装饰，他曾大量使用这种装饰。
+  claim_scope: basic_fact
+  accessed_date: null
+- evidence_id: evd-plantin-press-003
+  field: 评价与研究/传承
+  source_id: ch06-renaissance-ottoman
+  source_span: L601
+  original_quote: 普拉丁逝世后，他的女婿简·莫雷特斯（Jan Moretus, 1543—1610年）接管了公司。
+  claim_scope: basic_fact
+  accessed_date: null

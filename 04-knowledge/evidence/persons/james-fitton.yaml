@@ -1,0 +1,18 @@
+# 证据表 · james-fitton
+# 生成：scripts/build_evidence.py（evidence_id / source_id / source_span / original_quote 不要手改）
+# 手填：field =「<字段组>/<项目>」，claim_scope = 五级之一
+# 空 field 或空 claim_scope 视为未登记，check_evidence.py 报 E。
+schema_version: 1
+kind: evidence-table
+ku_id: persons/james-fitton.md
+ku_type: person
+doc_id: ch23-britain
+independence_group: book_ch23-britain
+evidence:
+- evidence_id: evd-james-fitton-001
+  field: 创作过程/经历
+  source_id: ch23-britain
+  source_span: L426
+  original_quote: 其他的现代主义者们，有詹姆斯·费顿（James Fitton, 1899—1982），他在一个名叫弗弄（Vernon's）的小广告公司里待了好多年。
+  claim_scope: basic_fact
+  accessed_date: null

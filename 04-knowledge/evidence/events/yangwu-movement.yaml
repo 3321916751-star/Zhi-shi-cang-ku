@@ -1,0 +1,46 @@
+# 证据表 · yangwu-movement
+# 生成：scripts/build_evidence.py（evidence_id / source_id / source_span / original_quote 不要手改）
+# 手填：field =「<字段组>/<项目>」，claim_scope = 五级之一
+# 空 field 或空 claim_scope 视为未登记，check_evidence.py 报 E。
+schema_version: 1
+kind: evidence-table
+ku_id: events/yangwu-movement.md
+ku_type: event
+doc_id: ch15-other-industrialization
+independence_group: book_ch15-other-industrialization
+evidence:
+- evidence_id: evd-yangwu-movement-001
+  field: 题名/中文名
+  source_id: ch15-other-industrialization
+  source_span: L380
+  original_quote: 对于清廷态度的反对来自于洋务运动（1861—1895年），其领袖盛赞西方技术，并试图转变中国的财政、教育和军事政策。
+  claim_scope: basic_fact
+  accessed_date: null
+- evidence_id: evd-yangwu-movement-002
+  field: 创作过程/冯桂芬
+  source_id: ch15-other-industrialization
+  source_span: L380
+  original_quote: 洋务运动的首位领袖是冯桂芬（1809—1874年），这位官僚极力主张师夷长技以制夷。
+  claim_scope: basic_fact
+  accessed_date: null
+- evidence_id: evd-yangwu-movement-003
+  field: 创作过程/制造局
+  source_id: ch15-other-industrialization
+  source_span: L382
+  original_quote: 在1864年至1865年之间，在另一位大员李鸿章（1823—1901年）的协助下，曾国藩建立起一所印刷儒家经典的政府机构，同时还在上海建立起江南制造局。
+  claim_scope: basic_fact
+  accessed_date: null
+- evidence_id: evd-yangwu-movement-004
+  field: 创作过程/翻译
+  source_id: ch15-other-industrialization
+  source_span: L382
+  original_quote: 制造局最为重要的功能之一是为中国学子翻译和编纂西方科技和工程文本。
+  claim_scope: basic_fact
+  accessed_date: null
+- evidence_id: evd-yangwu-movement-005
+  field: 创作过程/翻译
+  source_id: ch15-other-industrialization
+  source_span: L382
+  original_quote: 1868年，制造局完成了第一艘现代国产蒸汽船的建造，尽管这个组织一直深陷清帝国的重重矛盾，惨淡经营。
+  claim_scope: source_claim
+  accessed_date: null

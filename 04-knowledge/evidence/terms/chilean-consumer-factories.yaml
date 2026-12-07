@@ -1,0 +1,39 @@
+# 证据表 · chilean-consumer-factories
+# 生成：scripts/build_evidence.py（evidence_id / source_id / source_span / original_quote 不要手改）
+# 手填：field =「<字段组>/<项目>」，claim_scope = 五级之一
+# 空 field 或空 claim_scope 视为未登记，check_evidence.py 报 E。
+schema_version: 1
+kind: evidence-table
+ku_id: terms/chilean-consumer-factories.md
+ku_type: term
+doc_id: ch30-latin-america-south
+independence_group: book_ch30-latin-america-south
+evidence:
+- evidence_id: evd-chilean-consumer-factories-001
+  field: 创作过程/考察
+  source_id: ch30-latin-america-south
+  source_span: L31
+  original_quote: 从 19 世纪末开始，智利制造商经常前往欧洲和美国，寻找可能吸引国内中产阶级市场的新产品，调查新机械，并在可能的情况下将熟练技工带回智利。
+  claim_scope: basic_fact
+  accessed_date: null
+- evidence_id: evd-chilean-consumer-factories-002
+  field: 创作过程/工厂
+  source_id: ch30-latin-america-south
+  source_span: L31
+  original_quote: 早期制造消费产品的工厂包括瓦尔帕莱索（Valparaiso）金属加工公司，以及成立 于1894年，专门经营家用铁制品的V.墨默斯·布雷纳公司（V, Momus, Breynat & Cía）。
+  claim_scope: basic_fact
+  accessed_date: null
+- evidence_id: evd-chilean-consumer-factories-003
+  field: 创作过程/改名
+  source_id: ch30-latin-america-south
+  source_span: L31
+  original_quote: 1905年，公司更名为国立容器及搪瓷器皿厂（Fábrica Nacional de Envases y Enlozados）。
+  claim_scope: basic_fact
+  accessed_date: null
+- evidence_id: evd-chilean-consumer-factories-004
+  field: 创作过程/扩张
+  source_id: ch30-latin-america-south
+  source_span: L31
+  original_quote: 四年后，管理层收购了一家玻璃制品厂，使得公司的产品线扩展至工业和家庭领域。
+  claim_scope: basic_fact
+  accessed_date: null

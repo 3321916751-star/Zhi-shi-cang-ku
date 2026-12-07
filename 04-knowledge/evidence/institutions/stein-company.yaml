@@ -1,0 +1,60 @@
+# 证据表 · stein-company
+# 生成：scripts/build_evidence.py（evidence_id / source_id / source_span / original_quote 不要手改）
+# 手填：field =「<字段组>/<项目>」，claim_scope = 五级之一
+# 空 field 或空 claim_scope 视为未登记，check_evidence.py 报 E。
+schema_version: 1
+kind: evidence-table
+ku_id: institutions/stein-company.md
+ku_type: institution
+doc_id: ch32-middle-east
+independence_group: book_ch32-middle-east
+evidence:
+- evidence_id: evd-stein-company-001
+  field: 创作过程/起初
+  source_id: ch32-middle-east
+  source_span: L479
+  original_quote: 起初，斯泰因（Stein）的作坊制造金属工具、维修器材，并为手推车和货车制造轴承和轮缘。
+  claim_scope: basic_fact
+  accessed_date: null
+- evidence_id: evd-stein-company-002
+  field: 创作过程/木桶
+  source_id: ch32-middle-east
+  source_span: L479
+  original_quote: 制造金属木桶需要在作坊增设锻造车间，木质螺旋压榨机被机械化铁制压榨机取代用来压榨橄榄油，同样创造了新的商机。
+  claim_scope: basic_fact
+  accessed_date: null
+- evidence_id: evd-stein-company-003
+  field: 创作过程/转型
+  source_id: ch32-middle-east
+  source_span: L479
+  original_quote: 最后，他的公司可以制造除了发动机以外的完整的磨粉机。
+  claim_scope: basic_fact
+  accessed_date: null
+- evidence_id: evd-stein-company-004
+  field: 创作过程/扩大
+  source_id: ch32-middle-east
+  source_span: L479
+  original_quote: 这种发展模式反映了在类似中国等其他国家，大工厂的机械化生产是从建立最初的专门维修器材的小作坊发展而来的。
+  claim_scope: basic_fact
+  accessed_date: null
+- evidence_id: evd-stein-company-005
+  field: 创作过程/规模
+  source_id: ch32-middle-east
+  source_span: L481
+  original_quote: 到1908年，斯泰因的工厂拥有150名员工。
+  claim_scope: basic_fact
+  accessed_date: null
+- evidence_id: evd-stein-company-006
+  field: 创作过程/战争
+  source_id: ch32-middle-east
+  source_span: L481
+  original_quote: 英国于1917年占领巴勒斯坦南部时征用斯泰因工厂供军队使用。
+  claim_scope: basic_fact
+  accessed_date: null
+- evidence_id: evd-stein-company-007
+  field: 创作过程/关闭
+  source_id: ch32-middle-east
+  source_span: L481
+  original_quote: 斯泰因于1926年去世，接管其公司的银行没能继续经营下去，而于1935年关闭。
+  claim_scope: basic_fact
+  accessed_date: null

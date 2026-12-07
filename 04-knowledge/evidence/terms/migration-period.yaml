@@ -1,0 +1,74 @@
+# 证据表 · migration-period
+# 生成：scripts/build_evidence.py（evidence_id / source_id / source_span / original_quote 不要手改）
+# 手填：field =「<字段组>/<项目>」，claim_scope = 五级之一
+# 空 field 或空 claim_scope 视为未登记，check_evidence.py 报 E。
+schema_version: 1
+kind: evidence-table
+ku_id: terms/migration-period.md
+ku_type: term
+doc_id: ch03-classical-byzantine
+independence_group: book_ch03-classical-byzantine
+evidence:
+- evidence_id: evd-migration-period-001
+  field: 名称/别名
+  source_id: ch03-classical-byzantine
+  source_span: L160
+  original_quote: 罗马铁器时代之后是日耳曼铁器时代，亦被称为欧洲民族大迁徙时期。
+  claim_scope: entity_identity_only
+  accessed_date: null
+- evidence_id: evd-migration-period-002
+  field: 来源实例/斯堪的纳维亚
+  source_id: ch03-classical-byzantine
+  source_span: L160
+  original_quote: 在斯堪的纳维亚发现的物品中还包括日耳曼铁器时代后期的丹麦划艇和木质货车。
+  claim_scope: basic_fact
+  accessed_date: null
+- evidence_id: evd-migration-period-003
+  field: 释义/参与者
+  source_id: ch03-classical-byzantine
+  source_span: L160
+  original_quote: 在民族大迁徙时期，来自东部的游牧民族，如凯尔特人（Celts）、西哥特人（Visigoths）、东哥特人（Ostrogoths）、汪达尔人（Vandals）、法兰克人（Franks）、盎格鲁-撒克逊人（Anglo-Saxons）及匈奴人（Huns），将大部分精力用于战争。
+  claim_scope: basic_fact
+  accessed_date: null
+- evidence_id: evd-migration-period-004
+  field: 基本信息/时间
+  source_id: ch03-classical-byzantine
+  source_span: L160
+  original_quote: 这一时期持久的战事从罗马衰落起绵延到大约公元800年。
+  claim_scope: basic_fact
+  accessed_date: null
+- evidence_id: evd-migration-period-005
+  field: 释义/结果
+  source_id: ch03-classical-byzantine
+  source_span: L160
+  original_quote: 从某种程度上说，部分族群最终定居并逐步形成基本政治体系，这引领了欧洲中世纪时期的到来。
+  claim_scope: source_claim
+  accessed_date: null
+- evidence_id: evd-migration-period-006
+  field: 基本信息/分期关系
+  source_id: ch03-classical-byzantine
+  source_span: L160
+  original_quote: 欧洲民族 大迁徙时期一直持续到公元800年左右，这一时期与被某些历史学家称为“中世纪早期”的这段时间有所重合，而中世纪时期对历史学家来说是从罗马衰落开始持续至公元1000年左右。其后经历了中世纪中期（1000—1300年）及中世纪后期（1300—1453年），后者与欧洲文艺复兴时期重叠。
+  claim_scope: basic_fact
+  accessed_date: null
+- evidence_id: evd-migration-period-007
+  field: 来源实例/铁器
+  source_id: ch03-classical-byzantine
+  source_span: L162
+  original_quote: 好战的游牧民族除了打磨铁制器物，尤其是宝剑、匕首、头盔及盾牌等武器之外，工具制造未能获得大的发展。
+  claim_scope: basic_fact
+  accessed_date: null
+- evidence_id: evd-migration-period-008
+  field: 来源实例/玻璃
+  source_id: ch03-classical-byzantine
+  source_span: L162
+  original_quote: 某些族群也开始运用玻璃材料，并将它们制成各种各样的玻璃容器。
+  claim_scope: basic_fact
+  accessed_date: null
+- evidence_id: evd-migration-period-009
+  field: 评价与研究/发展局限
+  source_id: ch03-classical-byzantine
+  source_span: L162
+  original_quote: 不同于希腊人和某种程度上的罗马人，这些族群并不关注哲学、科学或艺术，因此他们的发展被局限于某一阶段。
+  claim_scope: interpretive_claim
+  accessed_date: null

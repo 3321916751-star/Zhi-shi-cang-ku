@@ -1,0 +1,53 @@
+# 证据表 · gio-ponti
+# 生成：scripts/build_evidence.py（evidence_id / source_id / source_span / original_quote 不要手改）
+# 手填：field =「<字段组>/<项目>」，claim_scope = 五级之一
+# 空 field 或空 claim_scope 视为未登记，check_evidence.py 报 E。
+schema_version: 1
+kind: evidence-table
+ku_id: persons/gio-ponti.md
+ku_type: person
+doc_id: ch27-italy-germany-ussr-portugal
+independence_group: book_ch27-italy-germany-ussr-portugal
+evidence:
+- evidence_id: evd-gio-ponti-001
+  field: 基本信息/身份
+  source_id: ch27-italy-germany-ussr-portugal
+  source_span: L147
+  original_quote: 庞蒂最初在米兰理工攻读建筑专业，吸收了新古典主义的精华，1923年进入托斯卡纳陶瓷制造商理查德-吉诺里（Richard-Ginori）公司担任艺术总监。
+  claim_scope: basic_fact
+  accessed_date: null
+- evidence_id: evd-gio-ponti-002
+  field: 创作过程/陶瓷
+  source_id: ch27-italy-germany-ussr-portugal
+  source_span: L147
+  original_quote: 在庞蒂为这家公司工作的1923年至1930年间，他创作了近1000款作品，包括手绘花瓶、盘子、瓮、烟灰缸、糖果盘以及其他一些陶瓷器皿。
+  claim_scope: basic_fact
+  accessed_date: null
+- evidence_id: evd-gio-ponti-003
+  field: 创作过程/陶瓷
+  source_id: ch27-italy-germany-ussr-portugal
+  source_span: L147
+  original_quote: 他适应模具生产的设计参考了约书亚·魏德伍德18世纪的经典形式，但是他的装饰图案由工匠的手工绘制在器皿形体上，不仅优雅而且常常以更当代的、令人想到法国时装画的风格诙谐地描绘古典形象（图27.07）。
+  claim_scope: basic_fact
+  accessed_date: null
+- evidence_id: evd-gio-ponti-004
+  field: 创作过程/风格
+  source_id: ch27-italy-germany-ussr-portugal
+  source_span: L147
+  original_quote: 虽然，庞蒂和其 他“20世纪艺术运动”的设计师重视设计中的意大利元素，但他也深受维也纳工业联盟（Wiener Werkstätte）的影响，作品一定程度上受约瑟夫·霍夫曼的影响，霍夫曼和他一样都是从事应用艺术创作的建筑师。
+  claim_scope: basic_fact
+  accessed_date: null
+- evidence_id: evd-gio-ponti-005
+  field: 评价与研究/定位
+  source_id: ch27-italy-germany-ussr-portugal
+  source_span: L149
+  original_quote: 在意大利的语境下，他为理查德-吉诺里陶瓷公司所做的设计可以被称为在意大利国内设计师和大工厂之间的第一次密切合作，而这种合作在第二次世界大战前一直非常少见。
+  claim_scope: basic_fact
+  accessed_date: null
+- evidence_id: evd-gio-ponti-006
+  field: 创作过程/出版
+  source_id: ch27-italy-germany-ussr-portugal
+  source_span: L169
+  original_quote: 1927年蒙扎双年展成功举办后，他创办了一本杂志《多姆斯》，将“20世纪艺术运动”风格作为意大利中产阶级的现代主义精髓发扬光大。
+  claim_scope: basic_fact
+  accessed_date: null

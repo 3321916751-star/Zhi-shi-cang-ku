@@ -1,0 +1,39 @@
+# 证据表 · c37-seg-030
+# 生成：scripts/build_evidence.py（evidence_id / source_id / source_span / original_quote 不要手改）
+# 手填：field =「<字段组>/<项目>」，claim_scope = 五级之一
+# 空 field 或空 claim_scope 视为未登记，check_evidence.py 报 E。
+schema_version: 1
+kind: evidence-table
+ku_id: events/c37-seg-030.md
+ku_type: event
+doc_id: ch37-second-world-war
+independence_group: book_ch37-second-world-war
+evidence:
+- evidence_id: evd-c37-seg-030-001
+  field: 创作过程/要点1
+  source_id: ch37-second-world-war
+  source_span: L73
+  original_quote: 除欧宝之外，其他汽车制造商也加入战争。
+  claim_scope: basic_fact
+  accessed_date: null
+- evidence_id: evd-c37-seg-030-002
+  field: 创作过程/要点2
+  source_id: ch37-second-world-war
+  source_span: L73
+  original_quote: 戴姆勒-奔驰（Daimler-Benz）收到三个来自军方的委托并且开始生产卡车、飞机发动机以及零部件。
+  claim_scope: basic_fact
+  accessed_date: null
+- evidence_id: evd-c37-seg-030-003
+  field: 创作过程/要点3
+  source_id: ch37-second-world-war
+  source_span: L73
+  original_quote: 像其他德国公司一样，戴姆勒-奔驰也涉及了强迫奴工劳动的行为。
+  claim_scope: basic_fact
+  accessed_date: null
+- evidence_id: evd-c37-seg-030-004
+  field: 创作过程/要点4
+  source_id: ch37-second-world-war
+  source_span: L73
+  original_quote: 大众（Volkswagen）使用大众汽车底盘建造军用车辆。
+  claim_scope: basic_fact
+  accessed_date: null

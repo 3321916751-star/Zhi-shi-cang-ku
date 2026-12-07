@@ -1,0 +1,39 @@
+# 证据表 · linotype
+# 生成：scripts/build_evidence.py（evidence_id / source_id / source_span / original_quote 不要手改）
+# 手填：field =「<字段组>/<项目>」，claim_scope = 五级之一
+# 空 field 或空 claim_scope 视为未登记，check_evidence.py 报 E。
+schema_version: 1
+kind: evidence-table
+ku_id: works/linotype.md
+ku_type: work
+doc_id: ch13-united-states
+independence_group: book_ch13-united-states
+evidence:
+- evidence_id: evd-linotype-001
+  field: 题名/中文名
+  source_id: ch13-united-states
+  source_span: L521
+  original_quote: 沃特玛·马金撒勒（Ottmar Mergenthaler, 1854—1899年）在1866年发明了整行铸排机，以机器排字取代了手工排字，从而使得印刷工序大幅提速。
+  claim_scope: basic_fact
+  accessed_date: null
+- evidence_id: evd-linotype-002
+  field: 创作过程/原理
+  source_id: ch13-united-states
+  source_span: L521
+  original_quote: 马金撒勒将铜制铸模与熔化了的快干金属合金贴合在一起，由此找到了生产金属字符的方法。
+  claim_scope: basic_fact
+  accessed_date: null
+- evidence_id: evd-linotype-003
+  field: 创作过程/键盘
+  source_id: ch13-united-states
+  source_span: L521
+  original_quote: 他采用了打字机键盘的方法，这使得操作员可以通过从键盘上激活铸模来进行排字，并将字符分布于文章的各行之中。
+  claim_scope: basic_fact
+  accessed_date: null
+- evidence_id: evd-linotype-004
+  field: 创作过程/对照
+  source_id: ch13-united-states
+  source_span: L523
+  original_quote: 整行铸排机的操作员一次排一行字，而效率更高的自动铸字机可以像打字机一样做出单个字符的版面，英国人托尔伯·蓝斯顿（Tolbert Lanston, 1844—1913年）于1885获得此项发明的专利。
+  claim_scope: basic_fact
+  accessed_date: null

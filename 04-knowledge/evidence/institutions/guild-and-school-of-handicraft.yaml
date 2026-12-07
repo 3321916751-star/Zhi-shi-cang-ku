@@ -1,0 +1,39 @@
+# 证据表 · guild-and-school-of-handicraft
+# 生成：scripts/build_evidence.py（evidence_id / source_id / source_span / original_quote 不要手改）
+# 手填：field =「<字段组>/<项目>」，claim_scope = 五级之一
+# 空 field 或空 claim_scope 视为未登记，check_evidence.py 报 E。
+schema_version: 1
+kind: evidence-table
+ku_id: institutions/guild-and-school-of-handicraft.md
+ku_type: institution
+doc_id: ch10-arts-crafts
+independence_group: book_ch10-arts-crafts
+evidence:
+- evidence_id: evd-guild-and-school-of-handicraft-001
+  field: 基本信息/创办年
+  source_id: ch10-arts-crafts
+  source_span: L221
+  original_quote: 这些年轻人成为他1888年创办的“手工艺行会与学校”（Guild and School of Handicraft）的核心成员。
+  claim_scope: basic_fact
+  accessed_date: null
+- evidence_id: evd-guild-and-school-of-handicraft-002
+  field: 创作过程/产品
+  source_id: ch10-arts-crafts
+  source_span: L223
+  original_quote: 行会指导并组织生产家庭及教会使用的物品。
+  claim_scope: basic_fact
+  accessed_date: null
+- evidence_id: evd-guild-and-school-of-handicraft-003
+  field: 创作过程/迁徙
+  source_id: ch10-arts-crafts
+  source_span: L229
+  original_quote: 他不是在伦敦其他区找，而是决定将50名行会成员和他们的家庭搬迁到英格兰西部中心区域，被称作科茨沃尔德（Cotswolds）的奇平·坎普登（Chipping Campden）。
+  claim_scope: basic_fact
+  accessed_date: null
+- evidence_id: evd-guild-and-school-of-handicraft-004
+  field: 评价与研究/结局
+  source_id: ch10-arts-crafts
+  source_span: L238
+  original_quote: 阿什比创造了艺术与生活的融合，这是拉斯金和莫里斯都曾经倡导的，但只维持了六年，因为这在经济上是不可行的。
+  claim_scope: interpretive_claim
+  accessed_date: null

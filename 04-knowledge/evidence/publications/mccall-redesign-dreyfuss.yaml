@@ -1,0 +1,39 @@
+# 证据表 · mccall-redesign-dreyfuss
+# 生成：scripts/build_evidence.py（evidence_id / source_id / source_span / original_quote 不要手改）
+# 手填：field =「<字段组>/<项目>」，claim_scope = 五级之一
+# 空 field 或空 claim_scope 视为未登记，check_evidence.py 报 E。
+schema_version: 1
+kind: evidence-table
+ku_id: publications/mccall-redesign-dreyfuss.md
+ku_type: publication
+doc_id: ch28-united-states
+independence_group: book_ch28-united-states
+evidence:
+- evidence_id: evd-mccall-redesign-dreyfuss-001
+  field: 创作过程/例外
+  source_id: ch28-united-states
+  source_span: L896
+  original_quote: 有一个例外是 女性杂志《麦考尔》，1932年被编辑奥蒂斯·威斯（Otis Wiese，生卒不详）重新设计过。
+  claim_scope: basic_fact
+  accessed_date: null
+- evidence_id: evd-mccall-redesign-dreyfuss-002
+  field: 创作过程/德雷夫斯
+  source_id: ch28-united-states
+  source_span: L896
+  original_quote: 威斯聘用了亨利·德雷夫斯完成视觉上的重新设计，并且直到1944年《麦考尔》杂志一直是德雷夫斯的客户。
+  claim_scope: basic_fact
+  accessed_date: null
+- evidence_id: evd-mccall-redesign-dreyfuss-003
+  field: 创作过程/时代
+  source_id: ch28-united-states
+  source_span: L896
+  original_quote: 德雷夫斯在这本杂志上获得的经验，可能鼓励他后来向亨利·卢斯提出改版《时代》周刊的设计。
+  claim_scope: basic_fact
+  accessed_date: null
+- evidence_id: evd-mccall-redesign-dreyfuss-004
+  field: 创作过程/时代
+  source_id: ch28-united-states
+  source_span: L896
+  original_quote: 1943年，德雷夫斯建议更新杂志封面的设计，建议卢斯每周描绘人物时，用背景向读者解释一些关于他们的职业、嗜好的内容，卢斯接受了这个建议。
+  claim_scope: basic_fact
+  accessed_date: null

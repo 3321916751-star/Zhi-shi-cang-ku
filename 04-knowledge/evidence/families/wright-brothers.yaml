@@ -1,0 +1,39 @@
+# 证据表 · wright-brothers
+# 生成：scripts/build_evidence.py（evidence_id / source_id / source_span / original_quote 不要手改）
+# 手填：field =「<字段组>/<项目>」，claim_scope = 五级之一
+# 空 field 或空 claim_scope 视为未登记，check_evidence.py 报 E。
+schema_version: 1
+kind: evidence-table
+ku_id: families/wright-brothers.md
+ku_type: family
+doc_id: ch17-modern-design
+independence_group: book_ch17-modern-design
+evidence:
+- evidence_id: evd-wright-brothers-001
+  field: 题名/中文名
+  source_id: ch17-modern-design
+  source_span: L133
+  original_quote: 威尔伯（Wilbur, 1867—1912年）和奥维尔·莱特（Orville Wright, 1871—1948年）这两位自行车机械师被认为是第一架动力飞机的设计者。
+  claim_scope: basic_fact
+  accessed_date: null
+- evidence_id: evd-wright-brothers-002
+  field: 创作过程/军方
+  source_id: ch17-modern-design
+  source_span: L133
+  original_quote: 无论如何，莱特兄弟二人以他们的发明在1909年赢得了美国军方的购机合同，从此开启了军用航空的先河，并 促使20世纪30年代民用航空时代的到来。
+  claim_scope: basic_fact
+  accessed_date: null
+- evidence_id: evd-wright-brothers-003
+  field: 创作过程/试验
+  source_id: ch17-modern-design
+  source_span: L145
+  original_quote: 他们最初设计的飞机有两个扩张出去的翅膀用以捕捉气流（图17.07）。
+  claim_scope: basic_fact
+  accessed_date: null
+- evidence_id: evd-wright-brothers-004
+  field: 创作过程/试验
+  source_id: ch17-modern-design
+  source_span: L145
+  original_quote: 在确定滑翔机的最终构造之前，他们在风道中试验过200个以上的模型。
+  claim_scope: basic_fact
+  accessed_date: null

@@ -1,0 +1,25 @@
+# 证据表 · leerdam-glass
+# 生成：scripts/build_evidence.py（evidence_id / source_id / source_span / original_quote 不要手改）
+# 手填：field =「<字段组>/<项目>」，claim_scope = 五级之一
+# 空 field 或空 claim_scope 视为未登记，check_evidence.py 报 E。
+schema_version: 1
+kind: evidence-table
+ku_id: institutions/leerdam-glass.md
+ku_type: institution
+doc_id: ch24-western-southern-europe
+independence_group: book_ch24-western-southern-europe
+evidence:
+- evidence_id: evd-leerdam-glass-001
+  field: 创作过程/理念
+  source_id: ch24-western-southern-europe
+  source_span: L138
+  original_quote: 莱尔丹成立于1875年，1919年，受到总经理P.M.库赤斯(P.M.Cochius)思想的启发—— 他相信精心设计的产品有助于促进人类精神进步，公司聘请了一些卓有成就的艺术家，如建筑师K.P.C.德·巴泽尔（K.P.C.deBazel,1869—1923）和图形艺术家雅克·琼戈特（Jac Jongert,1883—1942）为他们进行设计。
+  claim_scope: basic_fact
+  accessed_date: null
+- evidence_id: evd-leerdam-glass-002
+  field: 创作过程/产品
+  source_id: ch24-western-southern-europe
+  source_span: L138
+  original_quote: 从同样也是理论家的巴泽尔开始，莱尔丹公司开始源源不断生产玻璃器皿，这些器皿朴实无华却优雅大方；之后陆陆续续推出科内利斯·德·罗姆（Cornelis deLorm,1875—1942）在1923年至1926年间完成的标准水晶制品、建筑师贝尔拉格的透明紫色水晶材质的Ovata器皿、安德里斯·德克·科皮尔（AndriesDirkCopier,1901—1991）于1927年制作的Peer器皿和他在1930年左右推出的Glide水晶玻璃器皿。
+  claim_scope: basic_fact
+  accessed_date: null

@@ -1,0 +1,18 @@
+# 证据表 · feng-zikai-cartoon-founder
+# 生成：scripts/build_evidence.py（evidence_id / source_id / source_span / original_quote 不要手改）
+# 手填：field =「<字段组>/<项目>」，claim_scope = 五级之一
+# 空 field 或空 claim_scope 视为未登记，check_evidence.py 报 E。
+schema_version: 1
+kind: evidence-table
+ku_id: persons/feng-zikai-cartoon-founder.md
+ku_type: person
+doc_id: ch35-asia-china-siam
+independence_group: book_ch35-asia-china-siam
+evidence:
+- evidence_id: evd-feng-zikai-cartoon-founder-001
+  field: 创作过程/创始
+  source_id: ch35-asia-china-siam
+  source_span: L299
+  original_quote: 虽然丰子恺可被视作中国漫画的创始人，但在他之前便已有人自1912年始成为《真相画报》的政治漫画家了，不过，对于在1927年创办了上海漫画会的年轻漫画家团体而言，丰子恺产生了更为直接的影响。
+  claim_scope: basic_fact
+  accessed_date: null

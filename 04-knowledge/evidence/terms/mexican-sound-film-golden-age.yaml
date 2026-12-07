@@ -1,0 +1,32 @@
+# 证据表 · mexican-sound-film-golden-age
+# 生成：scripts/build_evidence.py（evidence_id / source_id / source_span / original_quote 不要手改）
+# 手填：field =「<字段组>/<项目>」，claim_scope = 五级之一
+# 空 field 或空 claim_scope 视为未登记，check_evidence.py 报 E。
+schema_version: 1
+kind: evidence-table
+ku_id: terms/mexican-sound-film-golden-age.md
+ku_type: term
+doc_id: ch29-latin-america-caribbean
+independence_group: book_ch29-latin-america-caribbean
+evidence:
+- evidence_id: evd-mexican-sound-film-golden-age-001
+  field: 创作过程/流行
+  source_id: ch29-latin-america-caribbean
+  source_span: L322
+  original_quote: 从20世纪初起，电影便在墨西哥开始流行，最早的电影放映用的是爱迪生发明的活动电影放映机和卢米埃尔兄弟发明的电影机。
+  claim_scope: basic_fact
+  accessed_date: null
+- evidence_id: evd-mexican-sound-film-golden-age-002
+  field: 创作过程/转变
+  source_id: ch29-latin-america-caribbean
+  source_span: L322
+  original_quote: 不过，1931年引入有声电影之后，这些美国工作室的优势丧失了，因为它们很难找到具有令人信服的西班牙语口音的演员。
+  claim_scope: basic_fact
+  accessed_date: null
+- evidence_id: evd-mexican-sound-film-golden-age-003
+  field: 创作过程/黄金
+  source_id: ch29-latin-america-caribbean
+  source_span: L322
+  original_quote: 经历了20世纪20年代十余年的原地踏步状态，墨西哥电影产业得以复兴并进入了一个“黄金时代”。
+  claim_scope: basic_fact
+  accessed_date: null

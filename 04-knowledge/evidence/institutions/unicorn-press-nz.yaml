@@ -1,0 +1,60 @@
+# 证据表 · unicorn-press-nz
+# 生成：scripts/build_evidence.py（evidence_id / source_id / source_span / original_quote 不要手改）
+# 手填：field =「<字段组>/<项目>」，claim_scope = 五级之一
+# 空 field 或空 claim_scope 视为未登记，check_evidence.py 报 E。
+schema_version: 1
+kind: evidence-table
+ku_id: institutions/unicorn-press-nz.md
+ku_type: institution
+doc_id: ch31-commonwealth
+independence_group: book_ch31-commonwealth
+evidence:
+- evidence_id: evd-unicorn-press-nz-001
+  field: 创作过程/垄断
+  source_id: ch31-commonwealth
+  source_span: L664
+  original_quote: 在商业书籍出版商中，惠特康姆和汤姆斯（Whitcombe and Tombs）一直一家独大，直到1932年A.H.里德（A.H.Reed）和A.W.里德（A.W.Reed）成立了一家用自己名字命名的公司才改变了这一局面。
+  claim_scope: basic_fact
+  accessed_date: null
+- evidence_id: evd-unicorn-press-nz-002
+  field: 创作过程/精细
+  source_id: ch31-commonwealth
+  source_span: L664
+  original_quote: 不过，在精细印刷取得的进步并非来自商业出版商，而是来自一些小型的私人出版社，其书籍展示了印刷厂极高的印刷水平。
+  claim_scope: basic_fact
+  accessed_date: null
+- evidence_id: evd-unicorn-press-nz-003
+  field: 创作过程/罗瑞
+  source_id: ch31-commonwealth
+  source_span: L664
+  original_quote: 这些印刷业的核心人物是罗伯特·罗瑞（Robert Lowry, 1912—1963）。
+  claim_scope: basic_fact
+  accessed_date: null
+- evidence_id: evd-unicorn-press-nz-004
+  field: 创作过程/霍洛维
+  source_id: ch31-commonwealth
+  source_span: L664
+  original_quote: 在罗恩·霍洛维（Ron Holloway, 1909—2003）的推荐下，罗瑞加入了这所大学，并在其帮助下提高了学校的印刷标准。
+  claim_scope: basic_fact
+  accessed_date: null
+- evidence_id: evd-unicorn-press-nz-005
+  field: 创作过程/合作
+  source_id: ch31-commonwealth
+  source_span: L668
+  original_quote: 随后，他俩离开了这所大学，成为了独角兽出版社（Unicorn Press）的合伙人。
+  claim_scope: basic_fact
+  accessed_date: null
+- evidence_id: evd-unicorn-press-nz-006
+  field: 创作过程/作家
+  source_id: ch31-commonwealth
+  source_span: L668
+  original_quote: 这家出版社开始出版由新西兰著名作家，如 R.A.K. 梅森（R.A.K.Mason）、弗兰克·萨格森（Frank Sargeson）和罗德里克·芬利森（Roderick Finlayson）等创作的诗歌、小说以及散文。
+  claim_scope: basic_fact
+  accessed_date: null
+- evidence_id: evd-unicorn-press-nz-007
+  field: 创作过程/实验
+  source_id: ch31-commonwealth
+  source_span: L668
+  original_quote: 而罗瑞则开始出版一系列的实验印刷书籍，其中最著名的是 A.R.D. 费尔本（A.R.D. Fairburn）写的《天空是一个帽贝》（The sky is a limpet）。
+  claim_scope: basic_fact
+  accessed_date: null

@@ -1,0 +1,25 @@
+# 证据表 · richards-museum-application-art
+# 生成：scripts/build_evidence.py（evidence_id / source_id / source_span / original_quote 不要手改）
+# 手填：field =「<字段组>/<项目>」，claim_scope = 五级之一
+# 空 field 或空 claim_scope 视为未登记，check_evidence.py 报 E。
+schema_version: 1
+kind: evidence-table
+ku_id: persons/richards-museum-application-art.md
+ku_type: person
+doc_id: ch28-united-states
+independence_group: book_ch28-united-states
+evidence:
+- evidence_id: evd-richards-museum-application-art-001
+  field: 基本信息/身份
+  source_id: ch28-united-states
+  source_span: L58
+  original_quote: 然而，理查兹仍是应用艺术的主要倡导者。
+  claim_scope: basic_fact
+  accessed_date: null
+- evidence_id: evd-richards-museum-application-art-002
+  field: 创作过程/巡展
+  source_id: ch28-united-states
+  source_span: L58
+  original_quote: 巴黎展会结束后，他成为了美国博物馆协会理事，从这次博览会选取了400件产品，在从美国东海岸到中西部的多个博物馆举办了展览，从而将一些欧洲现代设计的例子展示给以往只是稍有了解的公众。
+  claim_scope: basic_fact
+  accessed_date: null

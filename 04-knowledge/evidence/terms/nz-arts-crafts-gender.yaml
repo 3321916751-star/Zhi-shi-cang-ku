@@ -1,0 +1,46 @@
+# 证据表 · nz-arts-crafts-gender
+# 生成：scripts/build_evidence.py（evidence_id / source_id / source_span / original_quote 不要手改）
+# 手填：field =「<字段组>/<项目>」，claim_scope = 五级之一
+# 空 field 或空 claim_scope 视为未登记，check_evidence.py 报 E。
+schema_version: 1
+kind: evidence-table
+ku_id: terms/nz-arts-crafts-gender.md
+ku_type: term
+doc_id: ch31-commonwealth
+independence_group: book_ch31-commonwealth
+evidence:
+- evidence_id: evd-nz-arts-crafts-gender-001
+  field: 创作过程/影响
+  source_id: ch31-commonwealth
+  source_span: L599
+  original_quote: 英国的工艺美术运动在艺术院校中颇具影响力，并且形成了一批具有特定品位的消费者群体。
+  claim_scope: basic_fact
+  accessed_date: null
+- evidence_id: evd-nz-arts-crafts-gender-002
+  field: 创作过程/转化
+  source_id: ch31-commonwealth
+  source_span: L599
+  original_quote: 但是能将工艺美术运动对设计的影响转化到生产中的机会微乎其微，即使是像威廉·莫里斯（William Morris）和查尔斯·罗伯特·阿什比（Charles Robert Ashbee）在英国进行的小范围尝试，也很难在新西兰实现。
+  claim_scope: basic_fact
+  accessed_date: null
+- evidence_id: evd-nz-arts-crafts-gender-003
+  field: 创作过程/女性
+  source_id: ch31-commonwealth
+  source_span: L599
+  original_quote: 因为这些艺术学校的毕业生，绝大部分都是中产阶级妇女，她们只能依靠展览、一次性的设计委托和偶尔在小商店的销售来向公众展示自己的作品。
+  claim_scope: basic_fact
+  accessed_date: null
+- evidence_id: evd-nz-arts-crafts-gender-004
+  field: 创作过程/偏见
+  source_id: ch31-commonwealth
+  source_span: L599
+  original_quote: 这些女性还不得不面对严重的重男轻女和反对她们参与工业生产的偏见。
+  claim_scope: basic_fact
+  accessed_date: null
+- evidence_id: evd-nz-arts-crafts-gender-005
+  field: 创作过程/角色
+  source_id: ch31-commonwealth
+  source_span: L599
+  original_quote: 这还伴随着一种类似假设，那就是妇女在社会中的角色只是家庭主妇和母亲。
+  claim_scope: basic_fact
+  accessed_date: null

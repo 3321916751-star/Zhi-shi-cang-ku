@@ -1,0 +1,25 @@
+# 证据表 · brian-ororke
+# 生成：scripts/build_evidence.py（evidence_id / source_id / source_span / original_quote 不要手改）
+# 手填：field =「<字段组>/<项目>」，claim_scope = 五级之一
+# 空 field 或空 claim_scope 视为未登记，check_evidence.py 报 E。
+schema_version: 1
+kind: evidence-table
+ku_id: persons/brian-ororke.md
+ku_type: person
+doc_id: ch23-britain
+independence_group: book_ch23-britain
+evidence:
+- evidence_id: evd-brian-ororke-001
+  field: 基本信息/身份
+  source_id: ch23-britain
+  source_span: L299
+  original_quote: 这两艘船的室内设计者是新西兰现代主义建筑师布莱恩·罗克（Brian O'Rorke, 1901—1974），他在伦敦建筑协会接受过相关方面的训练。
+  claim_scope: basic_fact
+  accessed_date: null
+- evidence_id: evd-brian-ororke-002
+  field: 创作过程/家具
+  source_id: ch23-britain
+  source_span: L299
+  original_quote: 罗克亲自为轮船设计家具，他在设计中系统地使用了铬合金和人造树胶。
+  claim_scope: basic_fact
+  accessed_date: null

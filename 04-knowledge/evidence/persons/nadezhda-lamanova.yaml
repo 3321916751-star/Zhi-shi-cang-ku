@@ -1,0 +1,25 @@
+# 证据表 · nadezhda-lamanova
+# 生成：scripts/build_evidence.py（evidence_id / source_id / source_span / original_quote 不要手改）
+# 手填：field =「<字段组>/<项目>」，claim_scope = 五级之一
+# 空 field 或空 claim_scope 视为未登记，check_evidence.py 报 E。
+schema_version: 1
+kind: evidence-table
+ku_id: persons/nadezhda-lamanova.md
+ku_type: person
+doc_id: ch20-soviet-union
+independence_group: book_ch20-soviet-union
+evidence:
+- evidence_id: evd-nadezhda-lamanova-001
+  field: 基本信息/生卒
+  source_id: ch20-soviet-union
+  source_span: L220
+  original_quote: （Nedezda Lamanova, 1861—1941）在革命前就已经是拥有自己服装店的著名设计师了，她在1918年成立了“当代服装作坊”（Workshop on Contemporary Dress）。
+  claim_scope: basic_fact
+  accessed_date: null
+- evidence_id: evd-nadezhda-lamanova-002
+  field: 创作过程/设计
+  source_id: ch20-soviet-union
+  source_span: L220
+  original_quote: 当时要为工人阶级制造实用美观的服装，拉玛诺娃接受了这项挑战，尽管她用的是染色粗糙、颜色暗沉的单薄面料，她还是设计出了裁剪精良、线条简洁的服装，并且简单易造、成本低廉。
+  claim_scope: basic_fact
+  accessed_date: null

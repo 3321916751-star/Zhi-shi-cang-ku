@@ -1,0 +1,54 @@
+# 证据表 · deutscher-werkbund
+# 生成：scripts/build_evidence.py（evidence_id / source_id / source_span / original_quote 不要手改）
+# 手填：field =「<字段组>/<项目>」，claim_scope = 五级之一
+# 空 field 或空 claim_scope 视为未登记，check_evidence.py 报 E。
+schema_version: 1
+kind: evidence-table
+ku_id: institutions/deutscher-werkbund.md
+ku_type: institution
+doc_id: ch17-modern-design
+independence_group: book_ch17-modern-design
+evidence:
+- evidence_id: evd-deutscher-werkbund-001
+  field: 题名/中文名
+  source_id: ch17-modern-design
+  source_span: L155
+  original_quote: 德意志制造联盟成立于1907年，致力于联合艺术家和工业人士共同打造更优秀品质的德国产品。
+  claim_scope: basic_fact
+  accessed_date: null
+- evidence_id: evd-deutscher-werkbund-002
+  field: 基本信息/成立
+  source_id: ch17-modern-design
+  source_span: L169
+  original_quote: 穆特修斯和凡·德·维尔德，以及政治家弗里德里希·瑙曼（Friedrich Naumann, 1860—1919年），在德意志制造联盟的创建中都扮演了十分重要的角色。
+  claim_scope: basic_fact
+  accessed_date: null
+- evidence_id: evd-deutscher-werkbund-003
+  field: 创作过程/成员
+  source_id: ch17-modern-design
+  source_span: L173
+  original_quote: 联盟的创始人包括制造商、政治家、教育学者以及设计师。
+  claim_scope: basic_fact
+  accessed_date: null
+- evidence_id: evd-deutscher-werkbund-004
+  field: 创作过程/规模
+  source_id: ch17-modern-design
+  source_span: L173
+  original_quote: 1909年，会员增长到了700人，其中包括建筑师沃尔特·格罗皮乌斯和密斯·凡·德·罗（Mies van der Rohe）。
+  claim_scope: basic_fact
+  accessed_date: null
+- evidence_id: evd-deutscher-werkbund-005
+  field: 创作过程/活动
+  source_id: ch17-modern-design
+  source_span: L175
+  original_quote: 主要途径是通过举办展会，鼓励制造者之间的沟通，出版年刊发布有榜样性质的产品案例。
+  claim_scope: basic_fact
+  accessed_date: null
+- evidence_id: evd-deutscher-werkbund-006
+  field: 创作过程/争论
+  source_id: ch17-modern-design
+  source_span: L233
+  original_quote: 1914年，制造联盟已经壮大到足以独立组织展会，从展位的设计中可以看出它范围之广，涵盖了沃尔特·格罗皮乌斯（Walter Gropius, 1883—1969年）和阿道夫·迈耶（Adolph Meyer, 1881—1929年）设计的理性风格的工厂模型和亨利·凡·德·维尔德做的更传统的写实风格的剧院设计；还有建筑师布鲁诺·陶特（Bruno Taut, 1880—1938）为德国玻璃工业设计的展现作家保罗·谢尔巴特（Paul
+    Scheerbart, 1863—1915年）所创作的神秘主义哲学的小型玻璃展台（图17.10）。
+  claim_scope: basic_fact
+  accessed_date: null

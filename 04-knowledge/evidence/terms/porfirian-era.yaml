@@ -1,0 +1,32 @@
+# 证据表 · porfirian-era
+# 生成：scripts/build_evidence.py（evidence_id / source_id / source_span / original_quote 不要手改）
+# 手填：field =「<字段组>/<项目>」，claim_scope = 五级之一
+# 空 field 或空 claim_scope 视为未登记，check_evidence.py 报 E。
+schema_version: 1
+kind: evidence-table
+ku_id: terms/porfirian-era.md
+ku_type: term
+doc_id: ch29-latin-america-caribbean
+independence_group: book_ch29-latin-america-caribbean
+evidence:
+- evidence_id: evd-porfirian-era-001
+  field: 创作过程/上台
+  source_id: ch29-latin-america-caribbean
+  source_span: L168
+  original_quote: 曾任将军的波费里奥·迪亚斯（Porfirio Díaz），1876年推翻了对手施巴斯坦·莱尔多（Sebastian Lerdo）的统治成为了墨西哥的总统。
+  claim_scope: basic_fact
+  accessed_date: null
+- evidence_id: evd-porfirian-era-002
+  field: 创作过程/增长
+  source_id: ch29-latin-america-caribbean
+  source_span: L170
+  original_quote: 在他的统治下，墨西哥经历了一段强劲的经济增长期。
+  claim_scope: basic_fact
+  accessed_date: null
+- evidence_id: evd-porfirian-era-003
+  field: 创作过程/差距
+  source_id: ch29-latin-america-caribbean
+  source_span: L170
+  original_quote: 然而，尽管存在一个温和的中产阶级阶层，但小部分富有精英和大量贫困未受教育的农民之间的贫富差距依然十分悬殊。
+  claim_scope: basic_fact
+  accessed_date: null

@@ -1,0 +1,19 @@
+# 证据表 · gandhi-khadi-bibliography
+# 生成：scripts/build_evidence.py（evidence_id / source_id / source_span / original_quote 不要手改）
+# 手填：field =「<字段组>/<项目>」，claim_scope = 五级之一
+# 空 field 或空 claim_scope 视为未登记，check_evidence.py 报 E。
+schema_version: 1
+kind: evidence-table
+ku_id: publications/gandhi-khadi-bibliography.md
+ku_type: publication
+doc_id: ch34-asia-india-burma
+independence_group: book_ch34-asia-india-burma
+evidence:
+- evidence_id: evd-gandhi-khadi-bibliography-001
+  field: 创作过程/巴拉拉姆
+  source_id: ch34-asia-india-burma
+  source_span: L302
+  original_quote: S.巴拉拉姆（S.Balaram）发表于1989年春季第2期《设计问题》[Design Issues 5, no. 2 (Spring 1989)]上的论文《甘地的生产象征意义及其与印度神话的联系》（Gandhi and Khadi, the Fabric of Indian Independence）解释了甘地如何通过操纵符号象征意义来寻求政治结局，以及 在发表于安妮特·B.韦纳（Annette
+    B. Weiner）和简·施奈德（Jane Schneider）等人编撰的《服装与人类经验》（Cloth and Human Experience）一书中，由苏珊·S.比恩（Susan S. Bean）撰写的《甘地与印度土布，印度独立的织物》（Gandhi and Khadi, the Fabric of Indian Independence）解释了甘地与这种材料之间的联系。
+  claim_scope: basic_fact
+  accessed_date: null

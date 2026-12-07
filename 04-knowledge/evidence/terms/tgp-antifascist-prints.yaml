@@ -1,0 +1,25 @@
+# 证据表 · tgp-antifascist-prints
+# 生成：scripts/build_evidence.py（evidence_id / source_id / source_span / original_quote 不要手改）
+# 手填：field =「<字段组>/<项目>」，claim_scope = 五级之一
+# 空 field 或空 claim_scope 视为未登记，check_evidence.py 报 E。
+schema_version: 1
+kind: evidence-table
+ku_id: terms/tgp-antifascist-prints.md
+ku_type: term
+doc_id: ch29-latin-america-caribbean
+independence_group: book_ch29-latin-america-caribbean
+evidence:
+- evidence_id: evd-tgp-antifascist-prints-001
+  field: 创作过程/继承
+  source_id: ch29-latin-america-caribbean
+  source_span: L441
+  original_quote: TGP继承了LEAR强烈的反法西斯理念，这在许多早期的版画中能够得到体现。
+  claim_scope: basic_fact
+  accessed_date: null
+- evidence_id: evd-tgp-antifascist-prints-002
+  field: 创作过程/实例
+  source_id: ch29-latin-america-caribbean
+  source_span: L441
+  original_quote: 例如，曾在《多彩》及其他大众杂志上发表过讽刺漫画的阿尔弗雷多·萨斯，就曾创作了一幅含有卡通漫画的简报，名为《反对战争犹豫不决的卡拉维拉斯》（Calaveras Vaciladoras de la Guerra）。
+  claim_scope: basic_fact
+  accessed_date: null

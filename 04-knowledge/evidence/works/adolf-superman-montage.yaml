@@ -1,0 +1,25 @@
+# 证据表 · adolf-superman-montage
+# 生成：scripts/build_evidence.py（evidence_id / source_id / source_span / original_quote 不要手改）
+# 手填：field =「<字段组>/<项目>」，claim_scope = 五级之一
+# 空 field 或空 claim_scope 视为未登记，check_evidence.py 报 E。
+schema_version: 1
+kind: evidence-table
+ku_id: works/adolf-superman-montage.md
+ku_type: work
+doc_id: ch21-weimar-germany
+independence_group: book_ch21-weimar-germany
+evidence:
+- evidence_id: evd-adolf-superman-montage-001
+  field: 基本信息/作者
+  source_id: ch21-weimar-germany
+  source_span: L577
+  original_quote: 在一幅名为《超人阿道夫，吞下金子并喷出锡》（Adolf the Superman. Swallows Gold and Spouts Tin）的蒙太奇照片中，哈特菲尔德描绘了希特勒那由金币组成的细弱脊梁的病态形象（图21.27）。
+  claim_scope: basic_fact
+  accessed_date: null
+- evidence_id: evd-adolf-superman-montage-002
+  field: 创作过程/手法
+  source_id: ch21-weimar-germany
+  source_span: L579
+  original_quote: 他的文本借用中世纪炼金士的思想对现实进行反讽，术士们宣称可以将廉价的金属，如锡之类转化为黄金，然而，希特勒却将资助者们提供的高额资助变成了几乎毫无价值的项目。
+  claim_scope: basic_fact
+  accessed_date: null

@@ -1,0 +1,25 @@
+# 证据表 · polish-art-poster-origin
+# 生成：scripts/build_evidence.py（evidence_id / source_id / source_span / original_quote 不要手改）
+# 手填：field =「<字段组>/<项目>」，claim_scope = 五级之一
+# 空 field 或空 claim_scope 视为未登记，check_evidence.py 报 E。
+schema_version: 1
+kind: evidence-table
+ku_id: terms/polish-art-poster-origin.md
+ku_type: term
+doc_id: ch25-central-eastern-europe
+independence_group: book_ch25-central-eastern-europe
+evidence:
+- evidence_id: evd-polish-art-poster-origin-001
+  field: 基本信息/性质
+  source_id: ch25-central-eastern-europe
+  source_span: L377
+  original_quote: 在19世纪末，在克拉科夫培养了应用艺术运动的这种文化氛围同时也催生了波兰第一幅艺术海报。
+  claim_scope: basic_fact
+  accessed_date: null
+- evidence_id: evd-polish-art-poster-origin-002
+  field: 创作过程/风格
+  source_id: ch25-central-eastern-europe
+  source_span: L377
+  original_quote: 海报中身着波兰民族服饰的漂亮女人使人回想起巴黎的艾尔冯斯·慕恰（Alphonse Mucha）海报。
+  claim_scope: basic_fact
+  accessed_date: null

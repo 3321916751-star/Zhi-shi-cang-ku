@@ -1,0 +1,32 @@
+# 证据表 · elektrit-radio
+# 生成：scripts/build_evidence.py（evidence_id / source_id / source_span / original_quote 不要手改）
+# 手填：field =「<字段组>/<项目>」，claim_scope = 五级之一
+# 空 field 或空 claim_scope 视为未登记，check_evidence.py 报 E。
+schema_version: 1
+kind: evidence-table
+ku_id: institutions/elektrit-radio.md
+ku_type: institution
+doc_id: ch25-central-eastern-europe
+independence_group: book_ch25-central-eastern-europe
+evidence:
+- evidence_id: evd-elektrit-radio-001
+  field: 基本信息/性质
+  source_id: ch25-central-eastern-europe
+  source_span: L367
+  original_quote: 无线电制造商电力（Elektrit）公司，在1927年生产了第一台收音机，并在十年后，其接收机销量占全国的 $90\%$ 左右。
+  claim_scope: basic_fact
+  accessed_date: null
+- evidence_id: evd-elektrit-radio-002
+  field: 创作过程/制作
+  source_id: ch25-central-eastern-europe
+  source_span: L367
+  original_quote: 该公司雇用工程师和技术人员以保持技术领先，收音机的木制外壳盒子和磨圆的棱边大多由手工艺者制作。
+  claim_scope: basic_fact
+  accessed_date: null
+- evidence_id: evd-elektrit-radio-003
+  field: 创作过程/产品
+  source_id: ch25-central-eastern-europe
+  source_span: L367
+  original_quote: 1938—1939年出产的电力（Elektrit）自动Z型有12个按钮，其上有广播电台的名称，并补充有一个旋钮，以防所有者想手动找到电台。
+  claim_scope: basic_fact
+  accessed_date: null

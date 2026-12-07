@@ -1,0 +1,60 @@
+# 证据表 · book-of-knowledge-of-ingenious-mechanical-devices
+# 生成：scripts/build_evidence.py（evidence_id / source_id / source_span / original_quote 不要手改）
+# 手填：field =「<字段组>/<项目>」，claim_scope = 五级之一
+# 空 field 或空 claim_scope 视为未登记，check_evidence.py 报 E。
+schema_version: 1
+kind: evidence-table
+ku_id: publications/book-of-knowledge-of-ingenious-mechanical-devices.md
+ku_type: publication
+doc_id: ch04-medieval-islamic
+independence_group: book_ch04-medieval-islamic
+evidence:
+- evidence_id: evd-book-of-knowledge-of-ingenious-mechanical-devices-001
+  field: 书目信息/题名
+  source_id: ch04-medieval-islamic
+  source_span: L213
+  original_quote: 图 4.08：艾尔·加扎利，水钟，《精巧机械装置知识》，1206 年。
+  claim_scope: bibliographic_fact
+  accessed_date: null
+- evidence_id: evd-book-of-knowledge-of-ingenious-mechanical-devices-002
+  field: 书目信息/出版年
+  source_id: ch04-medieval-islamic
+  source_span: L219
+  original_quote: 相较同类型的另一本较晚出的书《精巧机械装置知识》（Book of Knowledge of Ingenious Mechanical Devices）于1206年出版，作者艾尔·加扎利（al-Jazari, 1136—1206年）是一位多才多艺的工程师和发明家，服务于阿尔图格王朝的三名统治者，这些统治者在11世纪—12世纪间统治了安纳托利亚东部、叙利亚北部和伊拉克北部地区。
+  claim_scope: bibliographic_fact
+  accessed_date: null
+- evidence_id: evd-book-of-knowledge-of-ingenious-mechanical-devices-003
+  field: 书目信息/起始年
+  source_id: ch04-medieval-islamic
+  source_span: L221
+  original_quote: 艾尔·加扎利于1198年开始撰写此书，历时28年。
+  claim_scope: basic_fact
+  accessed_date: null
+- evidence_id: evd-book-of-knowledge-of-ingenious-mechanical-devices-004
+  field: 评价与研究/影响判断
+  source_id: ch04-medieval-islamic
+  source_span: L221
+  original_quote: 其对后世的影响堪比阿基米德和巴努·穆萨兄弟。
+  claim_scope: source_claim
+  accessed_date: null
+- evidence_id: evd-book-of-knowledge-of-ingenious-mechanical-devices-005
+  field: 内容与结构/分类数
+  source_id: ch04-medieval-islamic
+  source_span: L223
+  original_quote: 这本书详细介绍了各式装置，主要分为六大类水钟和蜡烛钟、饮水器和类似物品、采血和受洗所用的水罐和水盆、可喷射不同形状水柱的喷泉和永久性出屑槽设备、提水机器以及其他各种设备。
+  claim_scope: basic_fact
+  accessed_date: null
+- evidence_id: evd-book-of-knowledge-of-ingenious-mechanical-devices-006
+  field: 内容与结构/体例
+  source_id: ch04-medieval-islamic
+  source_span: L223
+  original_quote: 每个装置旁都有相关说明和插图。
+  claim_scope: source_claim
+  accessed_date: null
+- evidence_id: evd-book-of-knowledge-of-ingenious-mechanical-devices-007
+  field: 评价与研究/学者评价
+  source_id: ch04-medieval-islamic
+  source_span: L223
+  original_quote: 学者们认为这本书的价值在于它是唯一一本对装置结构进行详细介绍的书籍，技艺精湛的匠人能够通过书的说明制造出这些装置。
+  claim_scope: interpretive_claim
+  accessed_date: null

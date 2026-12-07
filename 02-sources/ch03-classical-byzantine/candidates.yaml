@@ -1,0 +1,1952 @@
+doc_id: ch03-classical-byzantine
+generated_by: scripts/scan_candidates.py
+rule: 词形信号只用于召回；type_hint 不构成类型判断，见 decisions.yaml
+counts:
+  candidates: 125
+candidates:
+- name: 希腊文化
+  name_en: ''
+  names_in_text:
+  - 希腊文化
+  type_hint: procedure
+  hint_by:
+  - 词尾「文化」
+  segments:
+  - c03.s01.p03
+  - c03.s02.p02
+  - c03.s02.p05
+  - c03.s03.p01
+  lines:
+  - 10
+  - 26
+  - 43
+  - 79
+  sample_sentence: 这种对各种形式手工艺术的直接蔑视掩盖了希腊人对创造美好艺术及建筑物的骄傲之情，例如波留克列特斯（Polykleitos）所设计的比例匀称的执矛人（Spear B
+  mentions: 4
+  status: candidate
+  figures: []
+- name: 城邦
+  name_en: ''
+  names_in_text:
+  - 城邦
+  type_hint: place
+  hint_by:
+  - 地名后缀「邦」
+  segments:
+  - c03.s03.p01
+  - c03.s05.p01
+  - c03.s05.p04
+  lines:
+  - 79
+  - 114
+  - 120
+  sample_sentence: 尽管直到希腊社会后期才具备比较高的读写水平，但受教育阶层仍然存在，并在文本创作领域极其活跃。
+  mentions: 3
+  status: candidate
+  figures: []
+- name: 《力学》
+  name_en: ''
+  names_in_text:
+  - 《力学》
+  type_hint: publication
+  hint_by:
+  - 书名号
+  segments:
+  - c03.s02.p09
+  lines:
+  - 59
+  sample_sentence: 尽管希腊的发明家寥寥可数，但这些发明家不仅引入力学基本原理，还尝试使用水、空气和风能等新能源。
+  mentions: 2
+  status: candidate
+  figures: []
+- name: 《气体力学》
+  name_en: ''
+  names_in_text:
+  - 《气体力学》
+  type_hint: publication
+  hint_by:
+  - 书名号
+  segments:
+  - c03.s02.p09
+  - c03.s07.p04
+  lines:
+  - 59
+  - 172
+  sample_sentence: 尽管希腊的发明家寥寥可数，但这些发明家不仅引入力学基本原理，还尝试使用水、空气和风能等新能源。
+  mentions: 2
+  status: candidate
+  figures: []
+- name: 丹麦希默兰半岛
+  name_en: Himmerland
+  names_in_text:
+  - 丹麦希默兰半岛
+  - Himmerland
+  type_hint: place
+  hint_by:
+  - 中文名+括号英文名
+  - 地名后缀「岛」
+  segments:
+  - c03.s06.p02
+  lines:
+  - 156
+  sample_sentence: 哈尔斯塔特文化之外的一个发现是拉坦诺（La Tène）文化，它在公元前450年到公元1世纪间得到了蓬勃发展，之后被罗马帝国征服。
+  mentions: 2
+  status: candidate
+  figures: []
+- name: 哈尔斯塔特文化
+  name_en: ''
+  names_in_text:
+  - 哈尔斯塔特文化
+  type_hint: procedure
+  hint_by:
+  - 词尾「文化」
+  segments:
+  - c03.s06.p01
+  - c03.s06.p02
+  lines:
+  - 154
+  - 156
+  sample_sentence: 考古学家发现某些出土工艺品材质同罗马后期工艺品的材质有所区别，因此他们把欧洲铁器时代划分为前罗马时期和罗马时期。
+  mentions: 2
+  status: candidate
+  figures: []
+- name: 希腊古典时期
+  name_en: ''
+  names_in_text:
+  - 希腊古典时期
+  type_hint: term
+  hint_by:
+  - 词尾「时期」
+  segments:
+  - c03.s02.p11
+  - c03.s09.p01
+  lines:
+  - 71
+  - 178
+  sample_sentence: 希腊古典时期的学者曾对大量奴工是否阻碍 了省力机器发明的问题展开过讨论。
+  mentions: 2
+  status: candidate
+  figures: []
+- name: 拉坦诺文化
+  name_en: ''
+  names_in_text:
+  - 拉坦诺文化
+  type_hint: procedure
+  hint_by:
+  - 词尾「文化」
+  segments:
+  - c03.s06.p02
+  lines:
+  - 156
+  sample_sentence: 哈尔斯塔特文化之外的一个发现是拉坦诺（La Tène）文化，它在公元前450年到公元1世纪间得到了蓬勃发展，之后被罗马帝国征服。
+  mentions: 2
+  status: candidate
+  figures: []
+- name: 纳维亚半岛
+  name_en: ''
+  names_in_text:
+  - 纳维亚半岛
+  type_hint: place
+  hint_by:
+  - 地名后缀「岛」
+  segments:
+  - c03.s06.p03
+  lines:
+  - 158
+  sample_sentence: 5世纪罗马衰落之时，铁制品使用范围已经扩展至欧洲大部分地区，西至现今的法国、西班牙和葡萄牙地区，东至匈牙利、斯洛文尼亚及克罗地亚，北至斯堪的纳维亚半岛和英国。
+  mentions: 2
+  status: candidate
+  figures: []
+- name: 罗马法律体系
+  name_en: ''
+  names_in_text:
+  - 罗马法律体系
+  type_hint: term
+  hint_by:
+  - 词尾「体系」
+  segments:
+  - c03.s01.p06
+  lines:
+  - 16
+  sample_sentence: 建立一支雄心勃勃的征战军队并维护帝国发 展需要的卓越管理才能在高度发达的罗马法律体系和罗马帝国精细的政府机构、行政结构中得到彰显。
+  mentions: 2
+  status: candidate
+  figures: []
+- name: 罗马铁器时代
+  name_en: ''
+  names_in_text:
+  - 罗马铁器时代
+  type_hint: term
+  hint_by:
+  - 词尾「时代」
+  segments:
+  - c03.s06.p03
+  - c03.s06.p04
+  lines:
+  - 158
+  - 160
+  sample_sentence: 5世纪罗马衰落之时，铁制品使用范围已经扩展至欧洲大部分地区，西至现今的法国、西班牙和葡萄牙地区，东至匈牙利、斯洛文尼亚及克罗地亚，北至斯堪的纳维亚半岛和英国。
+  mentions: 2
+  status: candidate
+  figures: []
+- name: banausoi
+  name_en: ''
+  names_in_text:
+  - banausoi
+  type_hint: term
+  hint_by:
+  - 引号内术语
+  segments:
+  - c03.s01.p01
+  lines:
+  - 6
+  sample_sentence: 大约在公元前8世纪到公元5世纪这段时间内，希腊和罗马经历了兴盛和衰亡。
+  mentions: 1
+  status: candidate
+  figures: []
+- name: ·加勒特头盔
+  name_en: Crosby Garret Helmet
+  names_in_text:
+  - ·加勒特头盔
+  - Crosby Garret Helmet
+  type_hint: person
+  hint_by:
+  - 中文名+括号英文名
+  segments:
+  - c03.s04.p02
+  lines:
+  - 95
+  sample_sentence: 罗马人倾向于创制战争用品以保证军队的数量和规模。
+  mentions: 1
+  status: candidate
+  figures: []
+- name: 《世界文明中的科技和精巧的迷宫：科技发展过程中的观念和理想主义》
+  name_en: ''
+  names_in_text:
+  - 《世界文明中的科技和精巧的迷宫：科技发展过程中的观念和理想主义》
+  type_hint: publication
+  hint_by:
+  - 书名号
+  segments:
+  - c03.s09.p01
+  lines:
+  - 178
+  sample_sentence: '为了解希腊及罗马文化中有关匠人的专业信息，我参考了R.J.霍伯（R.J.Hopper）的《希腊古典时期贸易和工业》（Trade and Industry in '
+  mentions: 1
+  status: candidate
+  figures: []
+- name: 《人类及制造者：科技及工程史》
+  name_en: ''
+  names_in_text:
+  - 《人类及制造者：科技及工程史》
+  type_hint: publication
+  hint_by:
+  - 书名号
+  segments:
+  - c03.s09.p01
+  lines:
+  - 178
+  sample_sentence: '为了解希腊及罗马文化中有关匠人的专业信息，我参考了R.J.霍伯（R.J.Hopper）的《希腊古典时期贸易和工业》（Trade and Industry in '
+  mentions: 1
+  status: candidate
+  figures: []
+- name: 《力学纲要》
+  name_en: ''
+  names_in_text:
+  - 《力学纲要》
+  type_hint: publication
+  hint_by:
+  - 书名号
+  segments:
+  - c03.s07.p03
+  lines:
+  - 170
+  sample_sentence: 基督教建筑与教会艺术在拜占庭同样盛行。
+  mentions: 1
+  status: candidate
+  figures: []
+- name: 《古代世界的科技》
+  name_en: ''
+  names_in_text:
+  - 《古代世界的科技》
+  type_hint: publication
+  hint_by:
+  - 书名号
+  segments:
+  - c03.s09.p01
+  lines:
+  - 178
+  sample_sentence: '为了解希腊及罗马文化中有关匠人的专业信息，我参考了R.J.霍伯（R.J.Hopper）的《希腊古典时期贸易和工业》（Trade and Industry in '
+  mentions: 1
+  status: candidate
+  figures: []
+- name: 《工程社会史》
+  name_en: ''
+  names_in_text:
+  - 《工程社会史》
+  type_hint: publication
+  hint_by:
+  - 书名号
+  segments:
+  - c03.s09.p01
+  lines:
+  - 178
+  sample_sentence: '为了解希腊及罗马文化中有关匠人的专业信息，我参考了R.J.霍伯（R.J.Hopper）的《希腊古典时期贸易和工业》（Trade and Industry in '
+  mentions: 1
+  status: candidate
+  figures: []
+- name: 《希腊古典时期贸易和工业》
+  name_en: ''
+  names_in_text:
+  - 《希腊古典时期贸易和工业》
+  type_hint: publication
+  hint_by:
+  - 书名号
+  segments:
+  - c03.s09.p01
+  lines:
+  - 178
+  sample_sentence: '为了解希腊及罗马文化中有关匠人的专业信息，我参考了R.J.霍伯（R.J.Hopper）的《希腊古典时期贸易和工业》（Trade and Industry in '
+  mentions: 1
+  status: candidate
+  figures: []
+- name: 《希腊和罗马社会中的手工艺人》
+  name_en: ''
+  names_in_text:
+  - 《希腊和罗马社会中的手工艺人》
+  type_hint: publication
+  hint_by:
+  - 书名号
+  segments:
+  - c03.s09.p01
+  lines:
+  - 178
+  sample_sentence: '为了解希腊及罗马文化中有关匠人的专业信息，我参考了R.J.霍伯（R.J.Hopper）的《希腊古典时期贸易和工业》（Trade and Industry in '
+  mentions: 1
+  status: candidate
+  figures: []
+- name: 《广告通史》
+  name_en: ''
+  names_in_text:
+  - 《广告通史》
+  type_hint: publication
+  hint_by:
+  - 书名号
+  segments:
+  - c03.s09.p01
+  lines:
+  - 178
+  sample_sentence: '为了解希腊及罗马文化中有关匠人的专业信息，我参考了R.J.霍伯（R.J.Hopper）的《希腊古典时期贸易和工业》（Trade and Industry in '
+  mentions: 1
+  status: candidate
+  figures: []
+- name: 《弹弩》
+  name_en: ''
+  names_in_text:
+  - 《弹弩》
+  type_hint: publication
+  hint_by:
+  - 书名号
+  segments:
+  - c03.s02.p09
+  lines:
+  - 59
+  sample_sentence: 尽管希腊的发明家寥寥可数，但这些发明家不仅引入力学基本原理，还尝试使用水、空气和风能等新能源。
+  mentions: 1
+  status: candidate
+  figures: []
+- name: 《折光仪》
+  name_en: ''
+  names_in_text:
+  - 《折光仪》
+  type_hint: publication
+  hint_by:
+  - 书名号
+  segments:
+  - c03.s02.p09
+  lines:
+  - 59
+  sample_sentence: 尽管希腊的发明家寥寥可数，但这些发明家不仅引入力学基本原理，还尝试使用水、空气和风能等新能源。
+  mentions: 1
+  status: candidate
+  figures: []
+- name: 《理想国》
+  name_en: ''
+  names_in_text:
+  - 《理想国》
+  type_hint: publication
+  hint_by:
+  - 书名号
+  segments:
+  - c03.s01.p02
+  lines:
+  - 8
+  sample_sentence: 然而，希腊人和罗马人均未特别重视这些手艺人，因为他们从事体力而非脑力工作。
+  mentions: 1
+  status: candidate
+  figures: []
+- name: 《科技与西方文明》
+  name_en: ''
+  names_in_text:
+  - 《科技与西方文明》
+  type_hint: publication
+  hint_by:
+  - 书名号
+  segments:
+  - c03.s09.p01
+  lines:
+  - 178
+  sample_sentence: '为了解希腊及罗马文化中有关匠人的专业信息，我参考了R.J.霍伯（R.J.Hopper）的《希腊古典时期贸易和工业》（Trade and Industry in '
+  mentions: 1
+  status: candidate
+  figures: []
+- name: 《科技：世界史》
+  name_en: ''
+  names_in_text:
+  - 《科技：世界史》
+  type_hint: publication
+  hint_by:
+  - 书名号
+  segments:
+  - c03.s09.p01
+  lines:
+  - 178
+  sample_sentence: '为了解希腊及罗马文化中有关匠人的专业信息，我参考了R.J.霍伯（R.J.Hopper）的《希腊古典时期贸易和工业》（Trade and Industry in '
+  mentions: 1
+  status: candidate
+  figures: []
+- name: 《罗马研究期刊92(2002)》
+  name_en: ''
+  names_in_text:
+  - 《罗马研究期刊92(2002)》
+  type_hint: publication
+  hint_by:
+  - 书名号
+  segments:
+  - c03.s09.p01
+  lines:
+  - 178
+  sample_sentence: '为了解希腊及罗马文化中有关匠人的专业信息，我参考了R.J.霍伯（R.J.Hopper）的《希腊古典时期贸易和工业》（Trade and Industry in '
+  mentions: 1
+  status: candidate
+  figures: []
+- name: 上奥地利州
+  name_en: ''
+  names_in_text:
+  - 上奥地利州
+  type_hint: place
+  hint_by:
+  - 地名后缀「州」
+  segments:
+  - c03.s06.p01
+  lines:
+  - 154
+  sample_sentence: 考古学家发现某些出土工艺品材质同罗马后期工艺品的材质有所区别，因此他们把欧洲铁器时代划分为前罗马时期和罗马时期。
+  mentions: 1
+  status: candidate
+  figures: []
+- name: 上奥地利州哈尔斯塔特
+  name_en: Hallstatt
+  names_in_text:
+  - 上奥地利州哈尔斯塔特
+  - Hallstatt
+  type_hint: term
+  hint_by:
+  - 中文名+括号英文名
+  segments:
+  - c03.s06.p01
+  lines:
+  - 154
+  sample_sentence: 考古学家发现某些出土工艺品材质同罗马后期工艺品的材质有所区别，因此他们把欧洲铁器时代划分为前罗马时期和罗马时期。
+  mentions: 1
+  status: candidate
+  figures: []
+- name: 世纪时期
+  name_en: ''
+  names_in_text:
+  - 世纪时期
+  type_hint: term
+  hint_by:
+  - 词尾「时期」
+  segments:
+  - c03.s06.p02
+  lines:
+  - 156
+  sample_sentence: 哈尔斯塔特文化之外的一个发现是拉坦诺（La Tène）文化，它在公元前450年到公元1世纪间得到了蓬勃发展，之后被罗马帝国征服。
+  mentions: 1
+  status: candidate
+  figures: []
+- name: 东哥特人
+  name_en: Ostrogoths
+  names_in_text:
+  - 东哥特人
+  - Ostrogoths
+  type_hint: term
+  hint_by:
+  - 中文名+括号英文名
+  segments:
+  - c03.s06.p04
+  lines:
+  - 160
+  sample_sentence: 罗马铁器时代之后是日耳曼铁器时代，亦被称为欧洲民族大迁徙时期。
+  mentions: 1
+  status: candidate
+  figures: []
+- name: 中世纪早期
+  name_en: ''
+  names_in_text:
+  - 中世纪早期
+  type_hint: term
+  hint_by:
+  - 引号内术语
+  segments:
+  - c03.s06.p04
+  lines:
+  - 160
+  sample_sentence: 罗马铁器时代之后是日耳曼铁器时代，亦被称为欧洲民族大迁徙时期。
+  mentions: 1
+  status: candidate
+  figures: []
+- name: 丹尼尔·黑德里克
+  name_en: Daniel Headrick
+  names_in_text:
+  - 丹尼尔·黑德里克
+  - Daniel Headrick
+  type_hint: person
+  hint_by:
+  - 中文名+括号英文名
+  segments:
+  - c03.s09.p01
+  lines:
+  - 178
+  sample_sentence: '为了解希腊及罗马文化中有关匠人的专业信息，我参考了R.J.霍伯（R.J.Hopper）的《希腊古典时期贸易和工业》（Trade and Industry in '
+  mentions: 1
+  status: candidate
+  figures: []
+- name: 亨利·桑普森
+  name_en: Henry Sampson
+  names_in_text:
+  - 亨利·桑普森
+  - Henry Sampson
+  type_hint: person
+  hint_by:
+  - 中文名+括号英文名
+  segments:
+  - c03.s09.p01
+  lines:
+  - 178
+  sample_sentence: '为了解希腊及罗马文化中有关匠人的专业信息，我参考了R.J.霍伯（R.J.Hopper）的《希腊古典时期贸易和工业》（Trade and Industry in '
+  mentions: 1
+  status: candidate
+  figures: []
+- name: 亨利·霍奇思
+  name_en: Henry Hodges
+  names_in_text:
+  - 亨利·霍奇思
+  - Henry Hodges
+  type_hint: person
+  hint_by:
+  - 中文名+括号英文名
+  segments:
+  - c03.s09.p01
+  lines:
+  - 178
+  sample_sentence: '为了解希腊及罗马文化中有关匠人的专业信息，我参考了R.J.霍伯（R.J.Hopper）的《希腊古典时期贸易和工业》（Trade and Industry in '
+  mentions: 1
+  status: candidate
+  figures: []
+- name: 人如欧弗洛尼奥斯
+  name_en: Euphronios
+  names_in_text:
+  - 人如欧弗洛尼奥斯
+  - Euphronios
+  type_hint: term
+  hint_by:
+  - 中文名+括号英文名
+  segments:
+  - c03.s02.p02
+  lines:
+  - 26
+  sample_sentence: 除了雕刻家，希腊文化中另一重要的视觉形象创造者是陶艺画家。
+  mentions: 1
+  status: candidate
+  figures: []
+- name: 们看过雕塑家菲狄亚斯
+  name_en: Phidias
+  names_in_text:
+  - 们看过雕塑家菲狄亚斯
+  - Phidias
+  type_hint: term
+  hint_by:
+  - 中文名+括号英文名
+  segments:
+  - c03.s01.p07
+  lines:
+  - 18
+  sample_sentence: 尽管原因有所不同，但罗马人与希腊人相似，也不重视艺术及手工艺品。
+  mentions: 1
+  status: candidate
+  figures: []
+- name: 传播某一文化
+  name_en: ''
+  names_in_text:
+  - 传播某一文化
+  type_hint: procedure
+  hint_by:
+  - 词尾「文化」
+  segments:
+  - c03.s02.p04
+  lines:
+  - 41
+  sample_sentence: 49 器技师，还是一位艺术家。
+  mentions: 1
+  status: candidate
+  figures: []
+- name: 似弗吉尼亚无边便帽
+  name_en: Phrygian cap
+  names_in_text:
+  - 似弗吉尼亚无边便帽
+  - Phrygian cap
+  type_hint: term
+  hint_by:
+  - 中文名+括号英文名
+  segments:
+  - c03.s04.p02
+  lines:
+  - 95
+  sample_sentence: 罗马人倾向于创制战争用品以保证军队的数量和规模。
+  mentions: 1
+  status: candidate
+  figures: []
+- name: 例如埃克塞基亚斯
+  name_en: Exekias
+  names_in_text:
+  - 例如埃克塞基亚斯
+  - Exekias
+  type_hint: term
+  hint_by:
+  - 中文名+括号英文名
+  segments:
+  - c03.s02.p02
+  lines:
+  - 26
+  sample_sentence: 除了雕刻家，希腊文化中另一重要的视觉形象创造者是陶艺画家。
+  mentions: 1
+  status: candidate
+  figures: []
+- name: 例如波留克列特斯
+  name_en: Polykleitos
+  names_in_text:
+  - 例如波留克列特斯
+  - Polykleitos
+  type_hint: term
+  hint_by:
+  - 中文名+括号英文名
+  segments:
+  - c03.s01.p03
+  lines:
+  - 10
+  sample_sentence: 这种对各种形式手工艺术的直接蔑视掩盖了希腊人对创造美好艺术及建筑物的骄傲之情，例如波留克列特斯（Polykleitos）所设计的比例匀称的执矛人（Spear B
+  mentions: 1
+  status: candidate
+  figures: []
+- name: 例如阿亚克斯
+  name_en: Ajax
+  names_in_text:
+  - 例如阿亚克斯
+  - Ajax
+  type_hint: term
+  hint_by:
+  - 中文名+括号英文名
+  segments:
+  - c03.s02.p04
+  lines:
+  - 41
+  sample_sentence: 49 器技师，还是一位艺术家。
+  mentions: 1
+  status: candidate
+  figures: []
+- name: 侵略者废黜罗慕路斯·奥古斯
+  name_en: Romulus Augustus
+  names_in_text:
+  - 侵略者废黜罗慕路斯·奥古斯
+  - Romulus Augustus
+  type_hint: person
+  hint_by:
+  - 中文名+括号英文名
+  segments:
+  - c03.s01.p08
+  lines:
+  - 20
+  sample_sentence: 大约从公元前900年起，直至公元476年罗马陷落，德国侵略者废黜罗慕路斯·奥古斯都（Romulus Augustus）大帝，希腊和罗马文明一直是地中海地区以及欧
+  mentions: 1
+  status: candidate
+  figures: []
+- name: 公众文化
+  name_en: ''
+  names_in_text:
+  - 公众文化
+  type_hint: procedure
+  hint_by:
+  - 词尾「文化」
+  segments:
+  - c03.s02.p04
+  lines:
+  - 41
+  sample_sentence: 49 器技师，还是一位艺术家。
+  mentions: 1
+  status: candidate
+  figures: []
+- name: 凯尔特人
+  name_en: Celts
+  names_in_text:
+  - 凯尔特人
+  - Celts
+  type_hint: term
+  hint_by:
+  - 中文名+括号英文名
+  segments:
+  - c03.s06.p02
+  lines:
+  - 156
+  sample_sentence: 哈尔斯塔特文化之外的一个发现是拉坦诺（La Tène）文化，它在公元前450年到公元1世纪间得到了蓬勃发展，之后被罗马帝国征服。
+  mentions: 1
+  status: candidate
+  figures: []
+- name: 前罗马时期
+  name_en: ''
+  names_in_text:
+  - 前罗马时期
+  type_hint: term
+  hint_by:
+  - 词尾「时期」
+  segments:
+  - c03.s06.p01
+  lines:
+  - 154
+  sample_sentence: 考古学家发现某些出土工艺品材质同罗马后期工艺品的材质有所区别，因此他们把欧洲铁器时代划分为前罗马时期和罗马时期。
+  mentions: 1
+  status: candidate
+  figures: []
+- name: 包括爱尔兰部分地区
+  name_en: ''
+  names_in_text:
+  - 包括爱尔兰部分地区
+  type_hint: place
+  hint_by:
+  - 地名后缀「地区」
+  segments:
+  - c03.s06.p02
+  lines:
+  - 156
+  sample_sentence: 哈尔斯塔特文化之外的一个发现是拉坦诺（La Tène）文化，它在公元前450年到公元1世纪间得到了蓬勃发展，之后被罗马帝国征服。
+  mentions: 1
+  status: candidate
+  figures: []
+- name: 匈奴人
+  name_en: Huns
+  names_in_text:
+  - 匈奴人
+  - Huns
+  type_hint: term
+  hint_by:
+  - 中文名+括号英文名
+  segments:
+  - c03.s06.p04
+  lines:
+  - 160
+  sample_sentence: 罗马铁器时代之后是日耳曼铁器时代，亦被称为欧洲民族大迁徙时期。
+  mentions: 1
+  status: candidate
+  figures: []
+- name: 历史时期
+  name_en: ''
+  names_in_text:
+  - 历史时期
+  type_hint: term
+  hint_by:
+  - 词尾「时期」
+  segments:
+  - c03.s09.p01
+  lines:
+  - 178
+  sample_sentence: '为了解希腊及罗马文化中有关匠人的专业信息，我参考了R.J.霍伯（R.J.Hopper）的《希腊古典时期贸易和工业》（Trade and Industry in '
+  mentions: 1
+  status: candidate
+  figures: []
+- name: 古代经济
+  name_en: ''
+  names_in_text:
+  - 古代经济
+  type_hint: term
+  hint_by:
+  - 引号内术语
+  segments:
+  - c03.s09.p01
+  lines:
+  - 178
+  sample_sentence: '为了解希腊及罗马文化中有关匠人的专业信息，我参考了R.J.霍伯（R.J.Hopper）的《希腊古典时期贸易和工业》（Trade and Industry in '
+  mentions: 1
+  status: candidate
+  figures: []
+- name: 古典时期
+  name_en: ''
+  names_in_text:
+  - 古典时期
+  type_hint: term
+  hint_by:
+  - 词尾「时期」
+  segments:
+  - c03.s02.p01
+  lines:
+  - 24
+  sample_sentence: 尽管希腊哲学家擅长在道德、社会关切的问题及美好生活本质方面进行抽象思考，但在希腊社会中图像比文本扮演着更为重要的角色。
+  mentions: 1
+  status: candidate
+  figures: []
+- name: 古风时期
+  name_en: ''
+  names_in_text:
+  - 古风时期
+  type_hint: term
+  hint_by:
+  - 词尾「时期」
+  segments:
+  - c03.s02.p01
+  lines:
+  - 24
+  sample_sentence: 尽管希腊哲学家擅长在道德、社会关切的问题及美好生活本质方面进行抽象思考，但在希腊社会中图像比文本扮演着更为重要的角色。
+  mentions: 1
+  status: candidate
+  figures: []
+- name: 周边地区
+  name_en: ''
+  names_in_text:
+  - 周边地区
+  type_hint: place
+  hint_by:
+  - 地名后缀「地区」
+  segments:
+  - c03.s01.p05
+  lines:
+  - 14
+  sample_sentence: 字母表作为希腊建筑和艺术中的重要元素，是希腊人通过伊特鲁亚人（Etruscans）留给罗马人极其重要的遗产。
+  mentions: 1
+  status: candidate
+  figures: []
+- name: 土一批前罗马时期
+  name_en: ''
+  names_in_text:
+  - 土一批前罗马时期
+  type_hint: term
+  hint_by:
+  - 词尾「时期」
+  segments:
+  - c03.s06.p01
+  lines:
+  - 154
+  sample_sentence: 考古学家发现某些出土工艺品材质同罗马后期工艺品的材质有所区别，因此他们把欧洲铁器时代划分为前罗马时期和罗马时期。
+  mentions: 1
+  status: candidate
+  figures: []
+- name: 地中海地区
+  name_en: ''
+  names_in_text:
+  - 地中海地区
+  type_hint: place
+  hint_by:
+  - 地名后缀「地区」
+  segments:
+  - c03.s01.p08
+  lines:
+  - 20
+  sample_sentence: 大约从公元前900年起，直至公元476年罗马陷落，德国侵略者废黜罗慕路斯·奥古斯都（Romulus Augustus）大帝，希腊和罗马文明一直是地中海地区以及欧
+  mentions: 1
+  status: candidate
+  figures: []
+- name: 埃立森·伯福德
+  name_en: Alison Burford
+  names_in_text:
+  - 埃立森·伯福德
+  - Alison Burford
+  type_hint: person
+  hint_by:
+  - 中文名+括号英文名
+  segments:
+  - c03.s09.p01
+  lines:
+  - 178
+  sample_sentence: '为了解希腊及罗马文化中有关匠人的专业信息，我参考了R.J.霍伯（R.J.Hopper）的《希腊古典时期贸易和工业》（Trade and Industry in '
+  mentions: 1
+  status: candidate
+  figures: []
+- name: 大型技术
+  name_en: ''
+  names_in_text:
+  - 大型技术
+  type_hint: procedure
+  hint_by:
+  - 词尾「技术」
+  segments:
+  - c03.s01.p04
+  lines:
+  - 12
+  sample_sentence: 或许是希腊人最早认识到在理解社会运转的过程中有必要对艺术和科技进行阐释。
+  mentions: 1
+  status: candidate
+  figures: []
+- name: 大迁徙时期
+  name_en: ''
+  names_in_text:
+  - 大迁徙时期
+  type_hint: term
+  hint_by:
+  - 词尾「时期」
+  segments:
+  - c03.s06.p04
+  lines:
+  - 160
+  sample_sentence: 罗马铁器时代之后是日耳曼铁器时代，亦被称为欧洲民族大迁徙时期。
+  mentions: 1
+  status: candidate
+  figures: []
+- name: 如凯尔特人
+  name_en: Celts
+  names_in_text:
+  - 如凯尔特人
+  - Celts
+  type_hint: term
+  hint_by:
+  - 中文名+括号英文名
+  segments:
+  - c03.s06.p04
+  lines:
+  - 160
+  sample_sentence: 罗马铁器时代之后是日耳曼铁器时代，亦被称为欧洲民族大迁徙时期。
+  mentions: 1
+  status: candidate
+  figures: []
+- name: 安德鲁·威尔森
+  name_en: Andrew Wilson
+  names_in_text:
+  - 安德鲁·威尔森
+  - Andrew Wilson
+  type_hint: person
+  hint_by:
+  - 中文名+括号英文名
+  segments:
+  - c03.s09.p01
+  lines:
+  - 178
+  sample_sentence: '为了解希腊及罗马文化中有关匠人的专业信息，我参考了R.J.霍伯（R.J.Hopper）的《希腊古典时期贸易和工业》（Trade and Industry in '
+  mentions: 1
+  status: candidate
+  figures: []
+- name: 希腊人通过伊特鲁亚人
+  name_en: Etruscans
+  names_in_text:
+  - 希腊人通过伊特鲁亚人
+  - Etruscans
+  type_hint: term
+  hint_by:
+  - 中文名+括号英文名
+  segments:
+  - c03.s01.p05
+  lines:
+  - 14
+  sample_sentence: 字母表作为希腊建筑和艺术中的重要元素，是希腊人通过伊特鲁亚人（Etruscans）留给罗马人极其重要的遗产。
+  mentions: 1
+  status: candidate
+  figures: []
+- name: 希腊雅典赤陶基里克斯（水杯）
+  name_en: ''
+  names_in_text:
+  - 希腊雅典赤陶基里克斯（水杯）
+  type_hint: work
+  hint_by:
+  - 图版图3.01
+  segments: []
+  lines:
+  - 34
+  sample_sentence: 希腊雅典赤陶基里克斯（水杯），杯面显示一个马厩的场景，马厩内有四匹马及两名骑手，约公元前 540 年。作者为画家阿玛西斯（Amasis）。
+  mentions: 1
+  status: candidate
+  figures:
+  - 图3.01
+- name: 年维苏威火山
+  name_en: Mt. Vesuvius
+  names_in_text:
+  - 年维苏威火山
+  - Mt. Vesuvius
+  type_hint: term
+  hint_by:
+  - 中文名+括号英文名
+  segments:
+  - c03.s05.p04
+  lines:
+  - 120
+  sample_sentence: 罗马人还设计了早期的海报用于公示信息及宣传贩售商品。
+  mentions: 1
+  status: candidate
+  figures: []
+- name: 库迈字母
+  name_en: Cumaean
+  names_in_text:
+  - 库迈字母
+  - Cumaean
+  type_hint: term
+  hint_by:
+  - 中文名+括号英文名
+  segments:
+  - c03.s05.p06
+  lines:
+  - 124
+  sample_sentence: 罗马字母曾被称为库迈字母（Cumaean），这是从一种西方样式——希腊文字系统发展而来。
+  mentions: 1
+  status: candidate
+  figures: []
+- name: 庞贝
+  name_en: Pompeii
+  names_in_text:
+  - 庞贝
+  - Pompeii
+  type_hint: term
+  hint_by:
+  - 中文名+括号英文名
+  segments:
+  - c03.s05.p02
+  lines:
+  - 116
+  sample_sentence: 赫库兰尼姆（Herculaneum）古城和庞贝（Pompeii）古城的废墟中发现了一些标识。
+  mentions: 1
+  status: candidate
+  figures: []
+- name: 当希腊文化
+  name_en: ''
+  names_in_text:
+  - 当希腊文化
+  type_hint: procedure
+  hint_by:
+  - 词尾「文化」
+  segments:
+  - c03.s01.p05
+  lines:
+  - 14
+  sample_sentence: 字母表作为希腊建筑和艺术中的重要元素，是希腊人通过伊特鲁亚人（Etruscans）留给罗马人极其重要的遗产。
+  mentions: 1
+  status: candidate
+  figures: []
+- name: 形成基本政治体系
+  name_en: ''
+  names_in_text:
+  - 形成基本政治体系
+  type_hint: term
+  hint_by:
+  - 词尾「体系」
+  segments:
+  - c03.s06.p04
+  lines:
+  - 160
+  sample_sentence: 罗马铁器时代之后是日耳曼铁器时代，亦被称为欧洲民族大迁徙时期。
+  mentions: 1
+  status: candidate
+  figures: []
+- name: 戴帽熊大街
+  name_en: ''
+  names_in_text:
+  - 戴帽熊大街
+  type_hint: term
+  hint_by:
+  - 引号内术语
+  segments:
+  - c03.s05.p01
+  lines:
+  - 114
+  sample_sentence: 希腊人把城邦或城市发展成公共空间，罗马人则在城市生活实践上做出了重要贡献。
+  mentions: 1
+  status: candidate
+  figures: []
+- name: 执矛人
+  name_en: Spear Bearer
+  names_in_text:
+  - 执矛人
+  - Spear Bearer
+  type_hint: person
+  hint_by:
+  - 中文名+括号英文名
+  segments:
+  - c03.s01.p03
+  lines:
+  - 10
+  sample_sentence: 这种对各种形式手工艺术的直接蔑视掩盖了希腊人对创造美好艺术及建筑物的骄傲之情，例如波留克列特斯（Polykleitos）所设计的比例匀称的执矛人（Spear B
+  mentions: 1
+  status: candidate
+  figures: []
+- name: 拜占斯
+  name_en: ''
+  names_in_text:
+  - 拜占斯
+  type_hint: term
+  hint_by:
+  - 引号内术语
+  segments:
+  - c03.s07.p01
+  lines:
+  - 166
+  sample_sentence: 作为罗马帝国的延伸，只有拜占庭达到了能同希腊和罗马相匹敌的发展水平。
+  mentions: 1
+  status: candidate
+  figures: []
+- name: 括日耳曼铁器时代
+  name_en: ''
+  names_in_text:
+  - 括日耳曼铁器时代
+  type_hint: term
+  hint_by:
+  - 词尾「时代」
+  segments:
+  - c03.s06.p04
+  lines:
+  - 160
+  sample_sentence: 罗马铁器时代之后是日耳曼铁器时代，亦被称为欧洲民族大迁徙时期。
+  mentions: 1
+  status: candidate
+  figures: []
+- name: 撒克逊人
+  name_en: Anglo-Saxons
+  names_in_text:
+  - 撒克逊人
+  - Anglo-Saxons
+  type_hint: person
+  hint_by:
+  - 中文名+括号英文名
+  segments:
+  - c03.s06.p04
+  lines:
+  - 160
+  sample_sentence: 罗马铁器时代之后是日耳曼铁器时代，亦被称为欧洲民族大迁徙时期。
+  mentions: 1
+  status: candidate
+  figures: []
+- name: 日耳曼铁器时代
+  name_en: ''
+  names_in_text:
+  - 日耳曼铁器时代
+  type_hint: term
+  hint_by:
+  - 词尾「时代」
+  segments:
+  - c03.s06.p04
+  lines:
+  - 160
+  sample_sentence: 罗马铁器时代之后是日耳曼铁器时代，亦被称为欧洲民族大迁徙时期。
+  mentions: 1
+  status: candidate
+  figures: []
+- name: 早期罗马统治者伊楚利亚人
+  name_en: Etruscans
+  names_in_text:
+  - 早期罗马统治者伊楚利亚人
+  - Etruscans
+  type_hint: term
+  hint_by:
+  - 中文名+括号英文名
+  segments:
+  - c03.s05.p06
+  lines:
+  - 124
+  sample_sentence: 罗马字母曾被称为库迈字母（Cumaean），这是从一种西方样式——希腊文字系统发展而来。
+  mentions: 1
+  status: candidate
+  figures: []
+- name: 查士丁尼大帝门楣上雕刻的铭文
+  name_en: ''
+  names_in_text:
+  - 查士丁尼大帝门楣上雕刻的铭文
+  type_hint: work
+  hint_by:
+  - 图版图3.04
+  segments: []
+  lines:
+  - 87
+  sample_sentence: 查士丁尼大帝门楣上雕刻的铭文，大理石，公元前 538 年。
+  mentions: 1
+  status: candidate
+  figures:
+  - 图3.04
+- name: 梅尔文·克兰兹伯格
+  name_en: Melvin Kranzberg
+  names_in_text:
+  - 梅尔文·克兰兹伯格
+  - Melvin Kranzberg
+  type_hint: person
+  hint_by:
+  - 中文名+括号英文名
+  segments:
+  - c03.s09.p01
+  lines:
+  - 178
+  sample_sentence: '为了解希腊及罗马文化中有关匠人的专业信息，我参考了R.J.霍伯（R.J.Hopper）的《希腊古典时期贸易和工业》（Trade and Industry in '
+  mentions: 1
+  status: candidate
+  figures: []
+- name: 欧洲中世纪时期
+  name_en: ''
+  names_in_text:
+  - 欧洲中世纪时期
+  type_hint: term
+  hint_by:
+  - 词尾「时期」
+  segments:
+  - c03.s06.p04
+  lines:
+  - 160
+  sample_sentence: 罗马铁器时代之后是日耳曼铁器时代，亦被称为欧洲民族大迁徙时期。
+  mentions: 1
+  status: candidate
+  figures: []
+- name: 欧洲大部分地区
+  name_en: ''
+  names_in_text:
+  - 欧洲大部分地区
+  type_hint: place
+  hint_by:
+  - 地名后缀「地区」
+  segments:
+  - c03.s06.p03
+  lines:
+  - 158
+  sample_sentence: 5世纪罗马衰落之时，铁制品使用范围已经扩展至欧洲大部分地区，西至现今的法国、西班牙和葡萄牙地区，东至匈牙利、斯洛文尼亚及克罗地亚，北至斯堪的纳维亚半岛和英国。
+  mentions: 1
+  status: candidate
+  figures: []
+- name: 欧洲文艺复兴时期
+  name_en: ''
+  names_in_text:
+  - 欧洲文艺复兴时期
+  type_hint: term
+  hint_by:
+  - 词尾「时期」
+  segments:
+  - c03.s06.p04
+  lines:
+  - 160
+  sample_sentence: 罗马铁器时代之后是日耳曼铁器时代，亦被称为欧洲民族大迁徙时期。
+  mentions: 1
+  status: candidate
+  figures: []
+- name: 欧洲铁器时代
+  name_en: ''
+  names_in_text:
+  - 欧洲铁器时代
+  type_hint: term
+  hint_by:
+  - 词尾「时代」
+  segments:
+  - c03.s06.p01
+  lines:
+  - 154
+  sample_sentence: 考古学家发现某些出土工艺品材质同罗马后期工艺品的材质有所区别，因此他们把欧洲铁器时代划分为前罗马时期和罗马时期。
+  mentions: 1
+  status: candidate
+  figures: []
+- name: 正如亚当·卢卡斯
+  name_en: Adam Lucas
+  names_in_text:
+  - 正如亚当·卢卡斯
+  - Adam Lucas
+  type_hint: person
+  hint_by:
+  - 中文名+括号英文名
+  segments:
+  - c03.s04.p01
+  lines:
+  - 93
+  sample_sentence: 在罗马人的日常生活中可以发现一系列早期生产技术的痕迹，例如他们用于铸造家用锡制器具的黏土模具或铸造开放式船只的石头模具。
+  mentions: 1
+  status: candidate
+  figures: []
+- name: 民族大迁徙时期
+  name_en: ''
+  names_in_text:
+  - 民族大迁徙时期
+  type_hint: term
+  hint_by:
+  - 词尾「时期」
+  segments:
+  - c03.s06.p04
+  lines:
+  - 160
+  sample_sentence: 罗马铁器时代之后是日耳曼铁器时代，亦被称为欧洲民族大迁徙时期。
+  mentions: 1
+  status: candidate
+  figures: []
+- name: 汪达尔人
+  name_en: Vandals
+  names_in_text:
+  - 汪达尔人
+  - Vandals
+  type_hint: term
+  hint_by:
+  - 中文名+括号英文名
+  segments:
+  - c03.s06.p04
+  lines:
+  - 160
+  sample_sentence: 罗马铁器时代之后是日耳曼铁器时代，亦被称为欧洲民族大迁徙时期。
+  mentions: 1
+  status: candidate
+  figures: []
+- name: 汽转球
+  name_en: ''
+  names_in_text:
+  - 汽转球
+  type_hint: work
+  hint_by:
+  - 图版图3.03
+  segments: []
+  lines:
+  - 67
+  sample_sentence: 汽转球，最初由希罗（亚历山大）设计，1 世纪。
+  mentions: 1
+  status: candidate
+  figures:
+  - 图3.03
+- name: 法兰克人
+  name_en: Franks
+  names_in_text:
+  - 法兰克人
+  - Franks
+  type_hint: term
+  hint_by:
+  - 中文名+括号英文名
+  segments:
+  - c03.s06.p04
+  lines:
+  - 160
+  sample_sentence: 罗马铁器时代之后是日耳曼铁器时代，亦被称为欧洲民族大迁徙时期。
+  mentions: 1
+  status: candidate
+  figures: []
+- name: 法律体系
+  name_en: ''
+  names_in_text:
+  - 法律体系
+  type_hint: term
+  hint_by:
+  - 词尾「体系」
+  segments:
+  - c03.s01.p07
+  lines:
+  - 18
+  sample_sentence: 尽管原因有所不同，但罗马人与希腊人相似，也不重视艺术及手工艺品。
+  mentions: 1
+  status: candidate
+  figures: []
+- name: 波斯萨珊王朝
+  name_en: Sassanid Empire
+  names_in_text:
+  - 波斯萨珊王朝
+  - Sassanid Empire
+  type_hint: person
+  hint_by:
+  - 中文名+括号英文名
+  segments:
+  - c03.s07.p02
+  lines:
+  - 168
+  sample_sentence: 拥有专属市徽的城市并不常见，但拜占庭选择将星星和新月作为标志。
+  mentions: 1
+  status: candidate
+  figures: []
+- name: 波特兰花瓶
+  name_en: Portland Vase
+  names_in_text:
+  - 波特兰花瓶
+  - Portland Vase
+  type_hint: person
+  hint_by:
+  - 中文名+括号英文名
+  segments:
+  - c03.s04.p06
+  lines:
+  - 103
+  sample_sentence: 然而，在罗马手工艺改革的过程中，玻璃制品再次兴起。
+  mentions: 1
+  status: candidate
+  figures:
+  - 图3.05
+- name: 波留克列特斯
+  name_en: Polykleitos
+  names_in_text:
+  - 波留克列特斯
+  - Polykleitos
+  type_hint: term
+  hint_by:
+  - 中文名+括号英文名
+  segments:
+  - c03.s01.p07
+  lines:
+  - 18
+  sample_sentence: 尽管原因有所不同，但罗马人与希腊人相似，也不重视艺术及手工艺品。
+  mentions: 1
+  status: candidate
+  figures: []
+- name: 洲民族大迁徙时期
+  name_en: ''
+  names_in_text:
+  - 洲民族大迁徙时期
+  type_hint: term
+  hint_by:
+  - 词尾「时期」
+  segments:
+  - c03.s06.p04
+  lines:
+  - 160
+  sample_sentence: 罗马铁器时代之后是日耳曼铁器时代，亦被称为欧洲民族大迁徙时期。
+  mentions: 1
+  status: candidate
+  figures: []
+- name: 玻璃吹制技术
+  name_en: ''
+  names_in_text:
+  - 玻璃吹制技术
+  type_hint: procedure
+  hint_by:
+  - 词尾「技术」
+  segments:
+  - c03.s04.p06
+  lines:
+  - 103
+  sample_sentence: 然而，在罗马手工艺改革的过程中，玻璃制品再次兴起。
+  mentions: 1
+  status: candidate
+  figures: []
+- name: 珀塞尔
+  name_en: Carroll W. Pursell Jr.
+  names_in_text:
+  - 珀塞尔
+  - Carroll W. Pursell Jr.
+  type_hint: person
+  hint_by:
+  - 中文名+括号英文名
+  segments:
+  - c03.s09.p01
+  lines:
+  - 178
+  sample_sentence: '为了解希腊及罗马文化中有关匠人的专业信息，我参考了R.J.霍伯（R.J.Hopper）的《希腊古典时期贸易和工业》（Trade and Industry in '
+  mentions: 1
+  status: candidate
+  figures: []
+- name: 直观改进到产品成型
+  name_en: ''
+  names_in_text:
+  - 直观改进到产品成型
+  type_hint: term
+  hint_by:
+  - 引号内术语
+  segments:
+  - c03.s02.p10
+  lines:
+  - 61
+  sample_sentence: 在希腊知识分子阶层中，相比能够应用于实际事物的科学，哲学则享有更高的地位，但希腊人依然在发明的理论基础上，把这些理论用于实 际发明方面发挥了重要作用。
+  mentions: 1
+  status: candidate
+  figures: []
+- name: 福布斯
+  name_en: R.J. Forbes
+  names_in_text:
+  - 福布斯
+  - R.J. Forbes
+  type_hint: term
+  hint_by:
+  - 中文名+括号英文名
+  segments:
+  - c03.s09.p01
+  lines:
+  - 178
+  sample_sentence: '为了解希腊及罗马文化中有关匠人的专业信息，我参考了R.J.霍伯（R.J.Hopper）的《希腊古典时期贸易和工业》（Trade and Industry in '
+  mentions: 1
+  status: candidate
+  figures: []
+- name: 系列早期生产技术
+  name_en: ''
+  names_in_text:
+  - 系列早期生产技术
+  type_hint: procedure
+  hint_by:
+  - 词尾「技术」
+  segments:
+  - c03.s04.p01
+  lines:
+  - 93
+  sample_sentence: 在罗马人的日常生活中可以发现一系列早期生产技术的痕迹，例如他们用于铸造家用锡制器具的黏土模具或铸造开放式船只的石头模具。
+  mentions: 1
+  status: candidate
+  figures: []
+- name: 维吉尔梵蒂冈抄本上的简写大写字体
+  name_en: ''
+  names_in_text:
+  - 维吉尔梵蒂冈抄本上的简写大写字体
+  type_hint: work
+  hint_by:
+  - 图版图3.07
+  segments: []
+  lines:
+  - 141
+  sample_sentence: 维吉尔梵蒂冈抄本上的简写大写字体，约 400 年。
+  mentions: 1
+  status: candidate
+  figures:
+  - 图3.07
+- name: 罗马人统治时期
+  name_en: ''
+  names_in_text:
+  - 罗马人统治时期
+  type_hint: term
+  hint_by:
+  - 词尾「时期」
+  segments:
+  - c03.s05.p01
+  lines:
+  - 114
+  sample_sentence: 希腊人把城邦或城市发展成公共空间，罗马人则在城市生活实践上做出了重要贡献。
+  mentions: 1
+  status: candidate
+  figures: []
+- name: 罗马年代史编撰者普鲁塔克
+  name_en: Plutarch
+  names_in_text:
+  - 罗马年代史编撰者普鲁塔克
+  - Plutarch
+  type_hint: term
+  hint_by:
+  - 中文名+括号英文名
+  segments:
+  - c03.s01.p07
+  lines:
+  - 18
+  sample_sentence: 尽管原因有所不同，但罗马人与希腊人相似，也不重视艺术及手工艺品。
+  mentions: 1
+  status: candidate
+  figures: []
+- name: 罗马康斯坦丁
+  name_en: Constantine
+  names_in_text:
+  - 罗马康斯坦丁
+  - Constantine
+  type_hint: term
+  hint_by:
+  - 中文名+括号英文名
+  segments:
+  - c03.s07.p01
+  lines:
+  - 166
+  sample_sentence: 作为罗马帝国的延伸，只有拜占庭达到了能同希腊和罗马相匹敌的发展水平。
+  mentions: 1
+  status: candidate
+  figures: []
+- name: 罗马文化
+  name_en: ''
+  names_in_text:
+  - 罗马文化
+  type_hint: procedure
+  hint_by:
+  - 词尾「文化」
+  segments:
+  - c03.s09.p01
+  lines:
+  - 178
+  sample_sentence: '为了解希腊及罗马文化中有关匠人的专业信息，我参考了R.J.霍伯（R.J.Hopper）的《希腊古典时期贸易和工业》（Trade and Industry in '
+  mentions: 1
+  status: candidate
+  figures: []
+- name: 罗马时期
+  name_en: ''
+  names_in_text:
+  - 罗马时期
+  type_hint: term
+  hint_by:
+  - 词尾「时期」
+  segments:
+  - c03.s06.p01
+  lines:
+  - 154
+  sample_sentence: 考古学家发现某些出土工艺品材质同罗马后期工艺品的材质有所区别，因此他们把欧洲铁器时代划分为前罗马时期和罗马时期。
+  mentions: 1
+  status: candidate
+  figures: []
+- name: 罗马石刻铭文
+  name_en: ''
+  names_in_text:
+  - 罗马石刻铭文
+  type_hint: work
+  hint_by:
+  - 图版图3.06
+  segments: []
+  lines:
+  - 130
+  sample_sentence: 罗马石刻铭文，圣十字博物馆，法国普瓦图省。
+  mentions: 1
+  status: candidate
+  figures:
+  - 图3.06
+- name: 考古遗址
+  name_en: ''
+  names_in_text:
+  - 考古遗址
+  type_hint: place
+  hint_by:
+  - 地名后缀「遗址」
+  segments:
+  - c03.s06.p01
+  lines:
+  - 154
+  sample_sentence: 考古学家发现某些出土工艺品材质同罗马后期工艺品的材质有所区别，因此他们把欧洲铁器时代划分为前罗马时期和罗马时期。
+  mentions: 1
+  status: candidate
+  figures: []
+- name: 者帕特农神庙
+  name_en: Parthenon
+  names_in_text:
+  - 者帕特农神庙
+  - Parthenon
+  type_hint: term
+  hint_by:
+  - 中文名+括号英文名
+  segments:
+  - c03.s01.p03
+  lines:
+  - 10
+  sample_sentence: 这种对各种形式手工艺术的直接蔑视掩盖了希腊人对创造美好艺术及建筑物的骄傲之情，例如波留克列特斯（Polykleitos）所设计的比例匀称的执矛人（Spear B
+  mentions: 1
+  status: candidate
+  figures: []
+- name: 而中世纪时期
+  name_en: ''
+  names_in_text:
+  - 而中世纪时期
+  type_hint: term
+  hint_by:
+  - 词尾「时期」
+  segments:
+  - c03.s06.p04
+  lines:
+  - 160
+  sample_sentence: 罗马铁器时代之后是日耳曼铁器时代，亦被称为欧洲民族大迁徙时期。
+  mentions: 1
+  status: candidate
+  figures: []
+- name: 而直到希腊时代
+  name_en: ''
+  names_in_text:
+  - 而直到希腊时代
+  type_hint: term
+  hint_by:
+  - 词尾「时代」
+  segments:
+  - c03.s02.p04
+  lines:
+  - 41
+  sample_sentence: 49 器技师，还是一位艺术家。
+  mentions: 1
+  status: candidate
+  figures: []
+- name: 苏美尔时期
+  name_en: ''
+  names_in_text:
+  - 苏美尔时期
+  type_hint: term
+  hint_by:
+  - 词尾「时期」
+  segments:
+  - c03.s07.p02
+  lines:
+  - 168
+  sample_sentence: 拥有专属市徽的城市并不常见，但拜占庭选择将星星和新月作为标志。
+  mentions: 1
+  status: candidate
+  figures: []
+- name: 葡萄牙地区
+  name_en: ''
+  names_in_text:
+  - 葡萄牙地区
+  type_hint: place
+  hint_by:
+  - 地名后缀「地区」
+  segments:
+  - c03.s06.p03
+  lines:
+  - 158
+  sample_sentence: 5世纪罗马衰落之时，铁制品使用范围已经扩展至欧洲大部分地区，西至现今的法国、西班牙和葡萄牙地区，东至匈牙利、斯洛文尼亚及克罗地亚，北至斯堪的纳维亚半岛和英国。
+  mentions: 1
+  status: candidate
+  figures: []
+- name: 西哥特人
+  name_en: Visigoths
+  names_in_text:
+  - 西哥特人
+  - Visigoths
+  type_hint: term
+  hint_by:
+  - 中文名+括号英文名
+  segments:
+  - c03.s06.p04
+  lines:
+  - 160
+  sample_sentence: 罗马铁器时代之后是日耳曼铁器时代，亦被称为欧洲民族大迁徙时期。
+  mentions: 1
+  status: candidate
+  figures: []
+- name: 赫库兰尼姆
+  name_en: Herculaneum
+  names_in_text:
+  - 赫库兰尼姆
+  - Herculaneum
+  type_hint: term
+  hint_by:
+  - 中文名+括号英文名
+  segments:
+  - c03.s05.p02
+  lines:
+  - 116
+  sample_sentence: 赫库兰尼姆（Herculaneum）古城和庞贝（Pompeii）古城的废墟中发现了一些标识。
+  mentions: 1
+  status: candidate
+  figures: []
+- name: 赫拉克勒斯
+  name_en: Hercules
+  names_in_text:
+  - 赫拉克勒斯
+  - Hercules
+  type_hint: term
+  hint_by:
+  - 中文名+括号英文名
+  segments:
+  - c03.s02.p04
+  lines:
+  - 41
+  sample_sentence: 49 器技师，还是一位艺术家。
+  mentions: 1
+  status: candidate
+  figures: []
+- name: 赫格索（Hegeso）石碑上的克里斯莫斯椅浮雕
+  name_en: ''
+  names_in_text:
+  - 赫格索（Hegeso）石碑上的克里斯莫斯椅浮雕
+  type_hint: work
+  hint_by:
+  - 图版图3.02
+  segments: []
+  lines:
+  - 53
+  sample_sentence: 赫格索（Hegeso）石碑上的克里斯莫斯椅浮雕，约公元前420年。
+  mentions: 1
+  status: candidate
+  figures:
+  - 图3.02
+- name: 较之罗马时代
+  name_en: ''
+  names_in_text:
+  - 较之罗马时代
+  type_hint: term
+  hint_by:
+  - 词尾「时代」
+  segments:
+  - c03.s03.p02
+  lines:
+  - 81
+  sample_sentence: 较之罗马时代后期，虽然希腊墓穴或遗迹上的铭文较少，与陶艺画家、家具制造者及建筑师同属手工艺人阶层的希腊石刻家开发了结构对称 的字母，以此与使用粗糙记号的腓尼基人
+  mentions: 1
+  status: candidate
+  figures: []
+- name: 造字师
+  name_en: ''
+  names_in_text:
+  - 造字师
+  type_hint: term
+  hint_by:
+  - 引号内术语
+  segments:
+  - c03.s05.p05
+  lines:
+  - 122
+  sample_sentence: 除了符号和宣传单，罗马人还发明了公共区域的其他传播方式，尤其通过公共纪念碑上的皇家碑文来记录庆祝军事胜利。
+  mentions: 1
+  status: candidate
+  figures: []
+- name: 部分地区
+  name_en: ''
+  names_in_text:
+  - 部分地区
+  type_hint: place
+  hint_by:
+  - 地名后缀「地区」
+  segments:
+  - c03.s06.p02
+  lines:
+  - 156
+  sample_sentence: 哈尔斯塔特文化之外的一个发现是拉坦诺（La Tène）文化，它在公元前450年到公元1世纪间得到了蓬勃发展，之后被罗马帝国征服。
+  mentions: 1
+  status: candidate
+  figures: []
+- name: 酒神巴克斯
+  name_en: Bacchus
+  names_in_text:
+  - 酒神巴克斯
+  - Bacchus
+  type_hint: term
+  hint_by:
+  - 中文名+括号英文名
+  segments:
+  - c03.s05.p02
+  lines:
+  - 116
+  sample_sentence: 赫库兰尼姆（Herculaneum）古城和庞贝（Pompeii）古城的废墟中发现了一些标识。
+  mentions: 1
+  status: candidate
+  figures: []
+- name: 金属制品古讷斯楚普大锅
+  name_en: Gundestrip Cauldron
+  names_in_text:
+  - 金属制品古讷斯楚普大锅
+  - Gundestrip Cauldron
+  type_hint: person
+  hint_by:
+  - 中文名+括号英文名
+  segments:
+  - c03.s06.p02
+  lines:
+  - 156
+  sample_sentence: 哈尔斯塔特文化之外的一个发现是拉坦诺（La Tène）文化，它在公元前450年到公元1世纪间得到了蓬勃发展，之后被罗马帝国征服。
+  mentions: 1
+  status: candidate
+  figures: []
+- name: 锡拉库扎
+  name_en: Syracuse
+  names_in_text:
+  - 锡拉库扎
+  - Syracuse
+  type_hint: term
+  hint_by:
+  - 中文名+括号英文名
+  segments:
+  - c03.s04.p02
+  lines:
+  - 95
+  sample_sentence: 罗马人倾向于创制战争用品以保证军队的数量和规模。
+  mentions: 1
+  status: candidate
+  figures: []
+- name: 阿格斯
+  name_en: Argos
+  names_in_text:
+  - 阿格斯
+  - Argos
+  type_hint: term
+  hint_by:
+  - 中文名+括号英文名
+  segments:
+  - c03.s01.p07
+  lines:
+  - 18
+  sample_sentence: 尽管原因有所不同，但罗马人与希腊人相似，也不重视艺术及手工艺品。
+  mentions: 1
+  status: candidate
+  figures: []
+- name: 阿米蒂奇
+  name_en: W.H.G. Armytage
+  names_in_text:
+  - 阿米蒂奇
+  - W.H.G. Armytage
+  type_hint: term
+  hint_by:
+  - 中文名+括号英文名
+  segments:
+  - c03.s09.p01
+  lines:
+  - 178
+  sample_sentence: '为了解希腊及罗马文化中有关匠人的专业信息，我参考了R.J.霍伯（R.J.Hopper）的《希腊古典时期贸易和工业》（Trade and Industry in '
+  mentions: 1
+  status: candidate
+  figures: []
+- name: 阿诺德·佩西
+  name_en: Arnold Pacey
+  names_in_text:
+  - 阿诺德·佩西
+  - Arnold Pacey
+  type_hint: person
+  hint_by:
+  - 中文名+括号英文名
+  segments:
+  - c03.s09.p01
+  lines:
+  - 178
+  sample_sentence: '为了解希腊及罗马文化中有关匠人的专业信息，我参考了R.J.霍伯（R.J.Hopper）的《希腊古典时期贸易和工业》（Trade and Industry in '
+  mentions: 1
+  status: candidate
+  figures: []
+- name: 雅典伯里克利
+  name_en: Pericles
+  names_in_text:
+  - 雅典伯里克利
+  - Pericles
+  type_hint: term
+  hint_by:
+  - 中文名+括号英文名
+  segments:
+  - c03.s01.p05
+  lines:
+  - 14
+  sample_sentence: 字母表作为希腊建筑和艺术中的重要元素，是希腊人通过伊特鲁亚人（Etruscans）留给罗马人极其重要的遗产。
+  mentions: 1
+  status: candidate
+  figures: []
+- name: 雷焦
+  name_en: Reggio
+  names_in_text:
+  - 雷焦
+  - Reggio
+  type_hint: term
+  hint_by:
+  - 中文名+括号英文名
+  segments:
+  - c03.s04.p02
+  lines:
+  - 95
+  sample_sentence: 罗马人倾向于创制战争用品以保证军队的数量和规模。
+  mentions: 1
+  status: candidate
+  figures: []
+- name: 霍伯
+  name_en: R.J.Hopper
+  names_in_text:
+  - 霍伯
+  - R.J.Hopper
+  type_hint: term
+  hint_by:
+  - 中文名+括号英文名
+  segments:
+  - c03.s09.p01
+  lines:
+  - 178
+  sample_sentence: '为了解希腊及罗马文化中有关匠人的专业信息，我参考了R.J.霍伯（R.J.Hopper）的《希腊古典时期贸易和工业》（Trade and Industry in '
+  mentions: 1
+  status: candidate
+  figures: []
+- name: 高卢人
+  name_en: Gauls
+  names_in_text:
+  - 高卢人
+  - Gauls
+  type_hint: term
+  hint_by:
+  - 中文名+括号英文名
+  segments:
+  - c03.s06.p02
+  lines:
+  - 156
+  sample_sentence: 哈尔斯塔特文化之外的一个发现是拉坦诺（La Tène）文化，它在公元前450年到公元1世纪间得到了蓬勃发展，之后被罗马帝国征服。
+  mentions: 1
+  status: candidate
+  figures: []

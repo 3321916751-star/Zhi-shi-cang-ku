@@ -1,0 +1,46 @@
+# 证据表 · doulton-maori-ware
+# 生成：scripts/build_evidence.py（evidence_id / source_id / source_span / original_quote 不要手改）
+# 手填：field =「<字段组>/<项目>」，claim_scope = 五级之一
+# 空 field 或空 claim_scope 视为未登记，check_evidence.py 报 E。
+schema_version: 1
+kind: evidence-table
+ku_id: works/doulton-maori-ware.md
+ku_type: work
+doc_id: ch31-commonwealth
+independence_group: book_ch31-commonwealth
+evidence:
+- evidence_id: evd-doulton-maori-ware-001
+  field: 创作过程/营销
+  source_id: ch31-commonwealth
+  source_span: L605
+  original_quote: 偶尔向新西兰出口物品的英国制造商也会使用毛利图案作为营销手段。
+  claim_scope: basic_fact
+  accessed_date: null
+- evidence_id: evd-doulton-maori-ware-002
+  field: 创作过程/展览
+  source_id: ch31-commonwealth
+  source_span: L605
+  original_quote: 这样的物品在1906年至1907年新西兰国际展览期间在克赖斯特彻奇市进行了展示，举办展览的原因部分来源于1904年塞登首相访问圣路易斯世界博览会（World's Fair in St. Louis）所获的的启发。
+  claim_scope: basic_fact
+  accessed_date: null
+- evidence_id: evd-doulton-maori-ware-003
+  field: 创作过程/道尔顿
+  source_id: ch31-commonwealth
+  source_span: L605
+  original_quote: 英国陶瓷制造商道尔顿展示了一些餐具，并将毛利人绘制的橡子图案（rafter patterns）再现在一系列物品上，包括杯子、碟子、盘子和茶壶。
+  claim_scope: basic_fact
+  accessed_date: null
+- evidence_id: evd-doulton-maori-ware-004
+  field: 创作过程/首次
+  source_id: ch31-commonwealth
+  source_span: L605
+  original_quote: 据历史学家克里斯托弗·汤普森（Christopher Thompson）的研究，这些被命名为“毛利器皿”和“毛利艺术”的道尔顿瓷器，很可能代表着毛利图案在工业制品中的首次运用。
+  claim_scope: basic_fact
+  accessed_date: null
+- evidence_id: evd-doulton-maori-ware-005
+  field: 创作过程/拙劣
+  source_id: ch31-commonwealth
+  source_span: L605
+  original_quote: 虽然道尔顿对毛利形象的运用相对较为准确，但在其他厂商那里，此类应用就显得有些拙劣了。
+  claim_scope: basic_fact
+  accessed_date: null

@@ -1,0 +1,39 @@
+# 证据表 · venizelos
+# 生成：scripts/build_evidence.py（evidence_id / source_id / source_span / original_quote 不要手改）
+# 手填：field =「<字段组>/<项目>」，claim_scope = 五级之一
+# 空 field 或空 claim_scope 视为未登记，check_evidence.py 报 E。
+schema_version: 1
+kind: evidence-table
+ku_id: persons/venizelos.md
+ku_type: person
+doc_id: ch24-western-southern-europe
+independence_group: book_ch24-western-southern-europe
+evidence:
+- evidence_id: evd-venizelos-001
+  field: 基本信息/身份
+  source_id: ch24-western-southern-europe
+  source_span: L808
+  original_quote: 希腊人希望由来自克里特岛的政治家埃莱夫塞里奥斯·韦尼泽洛斯（Eleuthérios Venizélos）来完成这个重任。
+  claim_scope: basic_fact
+  accessed_date: null
+- evidence_id: evd-venizelos-002
+  field: 评价与研究/定位
+  source_id: ch24-western-southern-europe
+  source_span: L808
+  original_quote: 一些人认为他是创造现代希腊的人，他引入了更为广泛的宪法改革和经济发展计划，同时也试图恢复19世纪统一全希腊的宏图壮志。
+  claim_scope: basic_fact
+  accessed_date: null
+- evidence_id: evd-venizelos-003
+  field: 创作过程/改革
+  source_id: ch24-western-southern-europe
+  source_span: L808
+  original_quote: 他主持1911年国家经济部的成立以及后续的禁止童工劳动立法的进行，并调整了每周工作时间。
+  claim_scope: basic_fact
+  accessed_date: null
+- evidence_id: evd-venizelos-004
+  field: 创作过程/外交
+  source_id: ch24-western-southern-europe
+  source_span: L808
+  original_quote: 凭借着他的外交技巧，希腊在1912—1913年第一次和第二次巴尔干战争中取得胜利，领土面积和人口翻了一番。
+  claim_scope: basic_fact
+  accessed_date: null

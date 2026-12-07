@@ -1,0 +1,32 @@
+# 证据表 · prague-cubism
+# 生成：scripts/build_evidence.py（evidence_id / source_id / source_span / original_quote 不要手改）
+# 手填：field =「<字段组>/<项目>」，claim_scope = 五级之一
+# 空 field 或空 claim_scope 视为未登记，check_evidence.py 报 E。
+schema_version: 1
+kind: evidence-table
+ku_id: terms/prague-cubism.md
+ku_type: term
+doc_id: ch18-avant-garde
+independence_group: book_ch18-avant-garde
+evidence:
+- evidence_id: evd-prague-cubism-001
+  field: 基本信息/代表
+  source_id: ch18-avant-garde
+  source_span: L204
+  original_quote: 在布拉格，有一小部分捷克建筑设计师，如约瑟夫·古卡尔（Josef Gočár, 1880—1945年）、约瑟夫·乔乔升（Josef Chochol, 1880—1956年）、瓦拉是提拉夫·霍夫曼（Vlastislav Hofman, 1884—1964年）、帕维尔·贾尼亚克（Pavel Janák, 1882—1956年），从立体主义中找到了新的艺术语言，这些艺术语言可以帮助他们脱离附近维也纳工坊的影响，另一方面让他们有可能创造出不受功能主义支配的建筑和家具。
+  claim_scope: basic_fact
+  accessed_date: null
+- evidence_id: evd-prague-cubism-002
+  field: 创作过程/原则
+  source_id: ch18-avant-garde
+  source_span: L206
+  original_quote: 像对待建筑一样，他们把切面的重要性变成装饰性设备的基本原则，包括椅子、桌子、钟表、衣柜、床铺、枝形吊灯甚至是像砚台一样的小物品。
+  claim_scope: basic_fact
+  accessed_date: null
+- evidence_id: evd-prague-cubism-003
+  field: 创作过程/领域
+  source_id: ch18-avant-garde
+  source_span: L206
+  original_quote: 正如贾尼亚克反对建筑学中功能主义占主导地位那样，布拉格的艺术家把这一论断引入装饰艺术。
+  claim_scope: basic_fact
+  accessed_date: null

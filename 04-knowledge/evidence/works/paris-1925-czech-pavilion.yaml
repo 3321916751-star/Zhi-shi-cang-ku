@@ -1,0 +1,32 @@
+# 证据表 · paris-1925-czech-pavilion
+# 生成：scripts/build_evidence.py（evidence_id / source_id / source_span / original_quote 不要手改）
+# 手填：field =「<字段组>/<项目>」，claim_scope = 五级之一
+# 空 field 或空 claim_scope 视为未登记，check_evidence.py 报 E。
+schema_version: 1
+kind: evidence-table
+ku_id: works/paris-1925-czech-pavilion.md
+ku_type: work
+doc_id: ch25-central-eastern-europe
+independence_group: book_ch25-central-eastern-europe
+evidence:
+- evidence_id: evd-paris-1925-czech-pavilion-001
+  field: 基本信息/性质
+  source_id: ch25-central-eastern-europe
+  source_span: L47
+  original_quote: 由约瑟夫·卡恰尔设计的展馆采用抽象的船型，而由帕维·亚那科设计位于一层的豪华客厅则类似于中世纪的会议厅。
+  claim_scope: basic_fact
+  accessed_date: null
+- evidence_id: evd-paris-1925-czech-pavilion-002
+  field: 创作过程/陈设
+  source_id: ch25-central-eastern-europe
+  source_span: L47
+  original_quote: 客厅的天花板被施以彩绘，墙上悬挂着由艺术家弗兰迪谢克·格塞拉设计的精致挂毯，弗兰迪谢克·格塞拉曾作为壁纸、织物和地毯设计师加入布拉格艺术工作坊。
+  claim_scope: basic_fact
+  accessed_date: null
+- evidence_id: evd-paris-1925-czech-pavilion-003
+  field: 创作过程/家具
+  source_id: ch25-central-eastern-europe
+  source_span: L47
+  original_quote: 由帕维·亚那科设计的重型橡木家具具有历史的映射，其拒绝了之前带有棱角的立体主义风格，而代之以带有衬垫座椅的锯齿形结构。
+  claim_scope: basic_fact
+  accessed_date: null

@@ -1,0 +1,25 @@
+# 证据表 · select-committee-arts-manufactures
+# 生成：scripts/build_evidence.py（evidence_id / source_id / source_span / original_quote 不要手改）
+# 手填：field =「<字段组>/<项目>」，claim_scope = 五级之一
+# 空 field 或空 claim_scope 视为未登记，check_evidence.py 报 E。
+schema_version: 1
+kind: evidence-table
+ku_id: institutions/select-committee-arts-manufactures.md
+ku_type: institution
+doc_id: ch09-exhibitions-britain
+independence_group: book_ch09-exhibitions-britain
+evidence:
+- evidence_id: evd-select-committee-arts-manufactures-001
+  field: 创作过程/起因
+  source_id: ch09-exhibitions-britain
+  source_span: L15
+  original_quote: 1849年提请召开世界博览会的决议实际要追溯到1835年，当时的英国政府感受到法国出口产品对于本国经济的威胁，于是成立了艺术与制造特选委员会（Select Committee on Arts and Manufactures）来解决英国设计中存在的问题。
+  claim_scope: basic_fact
+  accessed_date: null
+- evidence_id: evd-select-committee-arts-manufactures-002
+  field: 评价与研究/术语史
+  source_id: ch09-exhibitions-britain
+  source_span: L15
+  original_quote: 虽然“设计”（design）一词在英国何时开始使用并不明确，但特选委员会在描述其创立宗旨时还是用到了这个词，希望“在本国的民众（特别是制造业群体）中征询传播艺术知识和设计原则的最佳方法”。
+  claim_scope: source_claim
+  accessed_date: null

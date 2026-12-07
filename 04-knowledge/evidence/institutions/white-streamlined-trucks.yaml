@@ -1,0 +1,32 @@
+# 证据表 · white-streamlined-trucks
+# 生成：scripts/build_evidence.py（evidence_id / source_id / source_span / original_quote 不要手改）
+# 手填：field =「<字段组>/<项目>」，claim_scope = 五级之一
+# 空 field 或空 claim_scope 视为未登记，check_evidence.py 报 E。
+schema_version: 1
+kind: evidence-table
+ku_id: institutions/white-streamlined-trucks.md
+ku_type: institution
+doc_id: ch28-united-states
+independence_group: book_ch28-united-states
+evidence:
+- evidence_id: evd-white-streamlined-trucks-001
+  field: 基本信息/设计师
+  source_id: ch28-united-states
+  source_span: L681
+  original_quote: 1937年左右，公司雇佣了一位经验丰富的定制车设计师康特·亚历克西斯·德·斯堪诺夫斯基（Count Alexisde Sakhnoffsky, 1901—1964）为流线型卡车设计概念效果图。
+  claim_scope: basic_fact
+  accessed_date: null
+- evidence_id: evd-white-streamlined-trucks-002
+  field: 创作过程/车型
+  source_id: ch28-united-states
+  source_span: L681
+  original_quote: 其中一款卡车的车厢具有弧形的前端，上面造型过的格栅模仿了一些更先进的汽车；另一款是为加拿大啤酒拉巴特（Labatt）设计的牵引式拖车，它的驾驶室采用了弧形的格栅， 拖着带有圆润的前面板的车厢，前面板能紧密地贴合驾驶室前倾的后面板。
+  claim_scope: basic_fact
+  accessed_date: null
+- evidence_id: evd-white-streamlined-trucks-003
+  field: 创作过程/装饰
+  source_id: ch28-united-states
+  source_span: L681
+  original_quote: 驾驶室和车厢的两侧就像许多火车和汽车那样，有暗示速度的金属装饰条。
+  claim_scope: basic_fact
+  accessed_date: null

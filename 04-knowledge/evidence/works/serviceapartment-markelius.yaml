@@ -1,0 +1,25 @@
+# 证据表 · serviceapartment-markelius
+# 生成：scripts/build_evidence.py（evidence_id / source_id / source_span / original_quote 不要手改）
+# 手填：field =「<字段组>/<项目>」，claim_scope = 五级之一
+# 空 field 或空 claim_scope 视为未登记，check_evidence.py 报 E。
+schema_version: 1
+kind: evidence-table
+ku_id: works/serviceapartment-markelius.md
+ku_type: work
+doc_id: ch26-scandinavia
+independence_group: book_ch26-scandinavia
+evidence:
+- evidence_id: evd-serviceapartment-markelius-001
+  field: 基本信息/性质
+  source_id: ch26-scandinavia
+  source_span: L110
+  original_quote: 由此产生了新的建筑类型，例如建筑师兼策划人斯文·马克利乌斯与社会学家阿尔瓦·麦达尔（Alva Myrdal, 1902—1986）合作设计的服务舱住宅区。
+  claim_scope: basic_fact
+  accessed_date: null
+- evidence_id: evd-serviceapartment-markelius-002
+  field: 创作过程/目标
+  source_id: ch26-scandinavia
+  source_span: L110
+  original_quote: 与一些20世纪30年代莫西·金斯伯格（Moisei Ginzburg）在俄国开展的构建主义实验相似，马克利乌斯设计这种住宅区的目的是缓解已经生育的职业女性面对照顾小孩、洗衣做饭的压力，并通过为其日托功能提供基础设施来实现家庭性功能。
+  claim_scope: basic_fact
+  accessed_date: null

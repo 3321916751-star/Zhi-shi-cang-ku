@@ -1,0 +1,32 @@
+# 证据表 · alfred-stieglitz
+# 生成：scripts/build_evidence.py（evidence_id / source_id / source_span / original_quote 不要手改）
+# 手填：field =「<字段组>/<项目>」，claim_scope = 五级之一
+# 空 field 或空 claim_scope 视为未登记，check_evidence.py 报 E。
+schema_version: 1
+kind: evidence-table
+ku_id: persons/alfred-stieglitz.md
+ku_type: person
+doc_id: ch18-avant-garde
+independence_group: book_ch18-avant-garde
+evidence:
+- evidence_id: evd-alfred-stieglitz-001
+  field: 基本信息/身份
+  source_id: ch18-avant-garde
+  source_span: L613
+  original_quote: 他抵达纽约的那一年，美国摄影师阿尔弗雷德·斯蒂格利茨（Alfred Stieglitz, 1864—1946年）开始出版一本名为《291》的艺术杂志，命名源自1905年以来一直运营的现代艺术画廊的地址。
+  claim_scope: basic_fact
+  accessed_date: null
+- evidence_id: evd-alfred-stieglitz-002
+  field: 创作过程/合作
+  source_id: ch18-avant-garde
+  source_span: L613
+  original_quote: 与斯蒂格利茨合作的是墨西哥艺术家马里乌斯·代·萨亚斯（Marius de Zayas, 1880—1961年），及出生在巴黎的法国和西班牙混血弗朗西斯·皮比亚（Francis Picabia, 1879—1953年）。
+  claim_scope: basic_fact
+  accessed_date: null
+- evidence_id: evd-alfred-stieglitz-003
+  field: 创作过程/合作
+  source_id: ch18-avant-garde
+  source_span: L613
+  original_quote: 皮比亚自己代表斯蒂格利茨作为一个破碎的波纹管相机，在工作状态下由汽车制动器在空挡中变速。
+  claim_scope: basic_fact
+  accessed_date: null

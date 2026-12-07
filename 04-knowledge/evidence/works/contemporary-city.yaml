@@ -1,0 +1,25 @@
+# 证据表 · contemporary-city
+# 生成：scripts/build_evidence.py（evidence_id / source_id / source_span / original_quote 不要手改）
+# 手填：field =「<字段组>/<项目>」，claim_scope = 五级之一
+# 空 field 或空 claim_scope 视为未登记，check_evidence.py 报 E。
+schema_version: 1
+kind: evidence-table
+ku_id: works/contemporary-city.md
+ku_type: work
+doc_id: ch22-france
+independence_group: book_ch22-france
+evidence:
+- evidence_id: evd-contemporary-city-001
+  field: 基本信息/性质
+  source_id: ch22-france
+  source_span: L86
+  original_quote: 在建筑上，勒·柯布西耶开始开发一种标准的住宅单元，他在1922年秋季沙龙上展出了雪铁龙住宅，以及他的“当代城市”，那是以绿地和汽车行驶的高速公路分隔的成排住宅区，能容纳300万居民的一座城市的规划方案。
+  claim_scope: basic_fact
+  accessed_date: null
+- evidence_id: evd-contemporary-city-002
+  field: 创作过程/发展
+  source_id: ch22-france
+  source_span: L90
+  original_quote: 因此，勒·柯布西耶的别墅，这种以标准元素制造的单元住宅代表了伏瓦辛的兴趣，1922年柯布西埃的“当代城市”规划的发展版“巴黎伏瓦辛规划”同样如此，它也展出在这个展厅中。
+  claim_scope: basic_fact
+  accessed_date: null

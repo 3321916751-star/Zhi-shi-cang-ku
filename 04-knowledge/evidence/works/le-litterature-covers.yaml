@@ -1,0 +1,25 @@
+# 证据表 · le-litterature-covers
+# 生成：scripts/build_evidence.py（evidence_id / source_id / source_span / original_quote 不要手改）
+# 手填：field =「<字段组>/<项目>」，claim_scope = 五级之一
+# 空 field 或空 claim_scope 视为未登记，check_evidence.py 报 E。
+schema_version: 1
+kind: evidence-table
+ku_id: works/le-litterature-covers.md
+ku_type: work
+doc_id: ch22-france
+independence_group: book_ch22-france
+evidence:
+- evidence_id: evd-le-litterature-covers-001
+  field: 基本信息/设计者
+  source_id: ch22-france
+  source_span: L105
+  original_quote: 毕卡比亚为阿拉贡、布莱顿和苏波特编辑的杂志《文学》设计了一些有趣的封面。
+  claim_scope: basic_fact
+  accessed_date: null
+- evidence_id: evd-le-litterature-covers-002
+  field: 创作过程/手法
+  source_id: ch22-france
+  source_span: L105
+  original_quote: 在《文学》第七期的封面上，他为标题做了一个双关语，将“Littérature”（“文学”）拆分为“Lit”和“Ratures”（即“床”和“失败”）
+  claim_scope: basic_fact
+  accessed_date: null

@@ -1,0 +1,32 @@
+# 证据表 · vera-anstey-economic-development
+# 生成：scripts/build_evidence.py（evidence_id / source_id / source_span / original_quote 不要手改）
+# 手填：field =「<字段组>/<项目>」，claim_scope = 五级之一
+# 空 field 或空 claim_scope 视为未登记，check_evidence.py 报 E。
+schema_version: 1
+kind: evidence-table
+ku_id: publications/vera-anstey-economic-development.md
+ku_type: publication
+doc_id: ch34-asia-india-burma
+independence_group: book_ch34-asia-india-burma
+evidence:
+- evidence_id: evd-vera-anstey-economic-development-001
+  field: 创作过程/判断
+  source_id: ch34-asia-india-burma
+  source_span: L143
+  original_quote: 在一本1929年出版的著作《印度经济发展状态》（The Economic Development of India）中，英国经济学家维拉·安斯蒂（Vera Anstey）争论道，尽管有一些企业获得了成功，但印度并未完成任何可被称为工业化改革的事项，即便其中确实包含着发展新工业的潜力。
+  claim_scope: basic_fact
+  accessed_date: null
+- evidence_id: evd-vera-anstey-economic-development-002
+  field: 创作过程/主张
+  source_id: ch34-asia-india-burma
+  source_span: L143
+  original_quote: 在关于印度仍然面对经济、技术以及劳动力短缺的问题时，她号召采用英国的工业政策，其中包括经济援助、技术训练以及有关改良生产方式的推广，但是这些政策并没有得以实施。
+  claim_scope: basic_fact
+  accessed_date: null
+- evidence_id: evd-vera-anstey-economic-development-003
+  field: 创作过程/未实施
+  source_id: ch34-asia-india-burma
+  source_span: L143
+  original_quote: 此后，仅有极少数的印度创业者在内战中凭借自己的勇气与毅力，反抗着英国政府为己独尊的政策保护。
+  claim_scope: basic_fact
+  accessed_date: null

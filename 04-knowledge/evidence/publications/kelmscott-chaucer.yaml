@@ -1,0 +1,46 @@
+# 证据表 · kelmscott-chaucer
+# 生成：scripts/build_evidence.py（evidence_id / source_id / source_span / original_quote 不要手改）
+# 手填：field =「<字段组>/<项目>」，claim_scope = 五级之一
+# 空 field 或空 claim_scope 视为未登记，check_evidence.py 报 E。
+schema_version: 1
+kind: evidence-table
+ku_id: publications/kelmscott-chaucer.md
+ku_type: publication
+doc_id: ch10-arts-crafts
+independence_group: book_ch10-arts-crafts
+evidence:
+- evidence_id: evd-kelmscott-chaucer-001
+  field: 评价与研究/定位
+  source_id: ch10-arts-crafts
+  source_span: L324
+  original_quote: 凯尔姆斯哥特印刷厂的至高无上荣耀是莫里斯版的《杰弗雷·乔叟作品集》（The Works of Geoffrey Chaucer）。
+  claim_scope: interpretive_claim
+  accessed_date: null
+- evidence_id: evd-kelmscott-chaucer-002
+  field: 基本信息/页数
+  source_id: ch10-arts-crafts
+  source_span: L324
+  original_quote: 这本556页的书花了四年时间才完成，有87套由伯恩-琼斯绘画的木刻插图。
+  claim_scope: basic_fact
+  accessed_date: null
+- evidence_id: evd-kelmscott-chaucer-003
+  field: 创作过程/装饰
+  source_id: ch10-arts-crafts
+  source_span: L324
+  original_quote: 莫里斯为插图设计了14个大的和18个较小的框边，并为正文开始部分设计了200个首字母和单词。
+  claim_scope: basic_fact
+  accessed_date: null
+- evidence_id: evd-kelmscott-chaucer-004
+  field: 创作过程/印刷
+  source_id: ch10-arts-crafts
+  source_span: L324
+  original_quote: 在对开尺寸的页面上，他使用了黑色和红色墨水。
+  claim_scope: basic_fact
+  accessed_date: null
+- evidence_id: evd-kelmscott-chaucer-005
+  field: 评价与研究/定位
+  source_id: ch10-arts-crafts
+  source_span: L324
+  original_quote: 在他去世前四个月才完工，这是他给同胞们的呼唤：美不应在拥抱工业化中被忘却。
+  claim_scope: interpretive_claim
+  accessed_date: null

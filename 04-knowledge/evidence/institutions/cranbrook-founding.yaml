@@ -1,0 +1,32 @@
+# 证据表 · cranbrook-founding
+# 生成：scripts/build_evidence.py（evidence_id / source_id / source_span / original_quote 不要手改）
+# 手填：field =「<字段组>/<项目>」，claim_scope = 五级之一
+# 空 field 或空 claim_scope 视为未登记，check_evidence.py 报 E。
+schema_version: 1
+kind: evidence-table
+ku_id: institutions/cranbrook-founding.md
+ku_type: institution
+doc_id: ch28-united-states
+independence_group: book_ch28-united-states
+evidence:
+- evidence_id: evd-cranbrook-founding-001
+  field: 基本信息/时间
+  source_id: ch28-united-states
+  source_span: L701
+  original_quote: Hills）创办的克兰布鲁克学院，植根于艺术和工艺美术运动和斯堪的纳维亚民族浪漫主义的理念。
+  claim_scope: basic_fact
+  accessed_date: null
+- evidence_id: evd-cranbrook-founding-002
+  field: 创作过程/沙里宁
+  source_id: ch28-united-states
+  source_span: L701
+  original_quote: 克兰布鲁克学院的第一任院长是芬兰建筑师埃利尔·沙里宁（Eliel Saarinen, 1873—1950），他1923年来到美国，在密歇根大学教授建筑，他长期想建立一所建筑教育学院，同时也将相关的绘画艺术、雕塑和手工艺结合起来。
+  claim_scope: basic_fact
+  accessed_date: null
+- evidence_id: evd-cranbrook-founding-003
+  field: 创作过程/布斯
+  source_id: ch28-united-states
+  source_span: L701
+  original_quote: 沙里宁找到了搭档乔治·布斯，他是一名底特律的报纸出版商，也是艺术与手工艺的迷恋者，他为克兰布鲁克学院提供了土地和资金。
+  claim_scope: basic_fact
+  accessed_date: null

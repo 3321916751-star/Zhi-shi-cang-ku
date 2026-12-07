@@ -1,0 +1,32 @@
+# 证据表 · poesia-magazine
+# 生成：scripts/build_evidence.py（evidence_id / source_id / source_span / original_quote 不要手改）
+# 手填：field =「<字段组>/<项目>」，claim_scope = 五级之一
+# 空 field 或空 claim_scope 视为未登记，check_evidence.py 报 E。
+schema_version: 1
+kind: evidence-table
+ku_id: publications/poesia-magazine.md
+ku_type: publication
+doc_id: ch18-avant-garde
+independence_group: book_ch18-avant-garde
+evidence:
+- evidence_id: evd-poesia-magazine-001
+  field: 基本信息/创办
+  source_id: ch18-avant-garde
+  source_span: L212
+  original_quote: 为了促进一种新的自由诗或称为“自由诗体”，在1905年他创立了一个文学杂志《诗歌号》（Poesia），并且一直在米兰出版至1909年。
+  claim_scope: basic_fact
+  accessed_date: null
+- evidence_id: evd-poesia-magazine-002
+  field: 创作过程/封面
+  source_id: ch18-avant-garde
+  source_span: L212
+  original_quote: 封面插图是由意大利艺术家和插画家阿尔贝托·马提尼（Alberto Martin, 1876—1954年）所作，他展示了马里内蒂对一种新文化强劲的推广（图18.10）。
+  claim_scope: basic_fact
+  accessed_date: null
+- evidence_id: evd-poesia-magazine-003
+  field: 创作过程/封面
+  source_id: ch18-avant-garde
+  source_span: L212
+  original_quote: 她刚刚用弓和箭杀死了一个有很多乳房的雌雄同体的怪物，展示了新的诗歌会战胜旧文化。
+  claim_scope: basic_fact
+  accessed_date: null

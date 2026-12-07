@@ -1,0 +1,46 @@
+# 证据表 · australian-exhibition-womens-work
+# 生成：scripts/build_evidence.py（evidence_id / source_id / source_span / original_quote 不要手改）
+# 手填：field =「<字段组>/<项目>」，claim_scope = 五级之一
+# 空 field 或空 claim_scope 视为未登记，check_evidence.py 报 E。
+schema_version: 1
+kind: evidence-table
+ku_id: events/australian-exhibition-womens-work.md
+ku_type: event
+doc_id: ch31-commonwealth
+independence_group: book_ch31-commonwealth
+evidence:
+- evidence_id: evd-australian-exhibition-womens-work-001
+  field: 创作过程/范围
+  source_id: ch31-commonwealth
+  source_span: L354
+  original_quote: 1907年在澳大利亚墨尔本举办的澳大利亚妇女作品展览会（Australian Exhibition of Women's Work），其主题没有局限于工艺美术，而是致力于展示妇女更广泛的创造性作品，其中包括绘画、雕塑、摄影以及手工制品，如陶器、针线、皮革和编织（图31.06）。
+  claim_scope: basic_fact
+  accessed_date: null
+- evidence_id: evd-australian-exhibition-womens-work-002
+  field: 创作过程/联邦
+  source_id: ch31-commonwealth
+  source_span: L354
+  original_quote: 该展会是在澳大利亚联邦刚刚成立后几年举办的，吸引了来自31个国家的作品。
+  claim_scope: basic_fact
+  accessed_date: null
+- evidence_id: evd-australian-exhibition-womens-work-003
+  field: 创作过程/目的
+  source_id: ch31-commonwealth
+  source_span: L354
+  original_quote: 展览组织者的目的是在新国家和新兴文化中开辟妇女生产手工艺品的场所。
+  claim_scope: basic_fact
+  accessed_date: null
+- evidence_id: evd-australian-exhibition-womens-work-004
+  field: 创作过程/规模
+  source_id: ch31-commonwealth
+  source_span: L354
+  original_quote: 展会拥有16000件展品，其中包括美术与应用艺术展厅的5000件作品。
+  claim_scope: basic_fact
+  accessed_date: null
+- evidence_id: evd-australian-exhibition-womens-work-005
+  field: 创作过程/行业
+  source_id: ch31-commonwealth
+  source_span: L354
+  original_quote: 许多展品展示了一些常见的妇女和女孩受雇的行业，另外一些则展示了实际的手工制造过程。
+  claim_scope: basic_fact
+  accessed_date: null

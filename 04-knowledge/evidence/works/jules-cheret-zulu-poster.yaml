@@ -1,0 +1,32 @@
+# 证据表 · jules-cheret-zulu-poster
+# 生成：scripts/build_evidence.py（evidence_id / source_id / source_span / original_quote 不要手改）
+# 手填：field =「<字段组>/<项目>」，claim_scope = 五级之一
+# 空 field 或空 claim_scope 视为未登记，check_evidence.py 报 E。
+schema_version: 1
+kind: evidence-table
+ku_id: works/jules-cheret-zulu-poster.md
+ku_type: work
+doc_id: ch16-asia-africa-preindustrial
+independence_group: book_ch16-asia-africa-preindustrial
+evidence:
+- evidence_id: evd-jules-cheret-zulu-poster-001
+  field: 题名/中文名
+  source_id: ch16-asia-africa-preindustrial
+  source_span: L235
+  original_quote: 当地人还被窥视似的在一些具挑逗性或异域风格的表演中被展现，正如朱尔斯·谢雷特（Jules Chéret）在1878年为女神游乐厅设计的海报上所呈现的那样。
+  claim_scope: basic_fact
+  accessed_date: null
+- evidence_id: evd-jules-cheret-zulu-poster-002
+  field: 创作过程/视觉
+  source_id: ch16-asia-africa-preindustrial
+  source_span: L235
+  original_quote: 它描绘了祖鲁战士剧团的演出，他们身着缠腰布和羽毛装饰的头巾，向观众威胁着挥舞长矛和盾牌（彩图56）。
+  claim_scope: basic_fact
+  accessed_date: null
+- evidence_id: evd-jules-cheret-zulu-poster-003
+  field: 创作过程/语境
+  source_id: ch16-asia-africa-preindustrial
+  source_span: L235
+  original_quote: 他们出现在歌舞厅的事实强调了他们行为表演性的一面，并向观众担保他们不会受到伤害。
+  claim_scope: basic_fact
+  accessed_date: null

@@ -1,0 +1,32 @@
+# 证据表 · salvador-bartolozzi
+# 生成：scripts/build_evidence.py（evidence_id / source_id / source_span / original_quote 不要手改）
+# 手填：field =「<字段组>/<项目>」，claim_scope = 五级之一
+# 空 field 或空 claim_scope 视为未登记，check_evidence.py 报 E。
+schema_version: 1
+kind: evidence-table
+ku_id: persons/salvador-bartolozzi.md
+ku_type: person
+doc_id: ch24-western-southern-europe
+independence_group: book_ch24-western-southern-europe
+evidence:
+- evidence_id: evd-salvador-bartolozzi-001
+  field: 基本信息/生卒
+  source_id: ch24-western-southern-europe
+  source_span: L746
+  original_quote: 1906年返回马德里之前，巴尔托洛齐一直给巴黎的各种图片杂志绘制插画。
+  claim_scope: basic_fact
+  accessed_date: null
+- evidence_id: evd-salvador-bartolozzi-002
+  field: 创作过程/任职
+  source_id: ch24-western-southern-europe
+  source_span: L746
+  original_quote: 1917年，他成为加耶哈（Calleja）出版社的艺术总监。
+  claim_scope: basic_fact
+  accessed_date: null
+- evidence_id: evd-salvador-bartolozzi-003
+  field: 创作过程/风格
+  source_id: ch24-western-southern-europe
+  source_span: L746
+  original_quote: 他设计的海报大量获奖，他的作品不仅具有设计感，还颇具说明性。
+  claim_scope: basic_fact
+  accessed_date: null

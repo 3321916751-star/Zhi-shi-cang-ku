@@ -1,0 +1,25 @@
+# 证据表 · cardenas-pemex
+# 生成：scripts/build_evidence.py（evidence_id / source_id / source_span / original_quote 不要手改）
+# 手填：field =「<字段组>/<项目>」，claim_scope = 五级之一
+# 空 field 或空 claim_scope 视为未登记，check_evidence.py 报 E。
+schema_version: 1
+kind: evidence-table
+ku_id: events/cardenas-pemex.md
+ku_type: event
+doc_id: ch29-latin-america-caribbean
+independence_group: book_ch29-latin-america-caribbean
+evidence:
+- evidence_id: evd-cardenas-pemex-001
+  field: 创作过程/没收
+  source_id: ch29-latin-america-caribbean
+  source_span: L200
+  original_quote: 1938 年 3 月，卡德纳斯没收了全墨西哥的石油资源并将美国和英荷石油公司国有化。
+  claim_scope: basic_fact
+  accessed_date: null
+- evidence_id: evd-cardenas-pemex-002
+  field: 创作过程/公司
+  source_id: ch29-latin-america-caribbean
+  source_span: L200
+  original_quote: 几个月后他创立了墨西哥石油公司（Petróleos Mexicanos, PEMEX），一个独家享有提取、精炼、销售墨西哥石油权利的政府公司。
+  claim_scope: basic_fact
+  accessed_date: null

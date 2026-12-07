@@ -1,0 +1,25 @@
+# 证据表 · indus-script
+# 生成：scripts/build_evidence.py（evidence_id / source_id / source_span / original_quote 不要手改）
+# 手填：field =「<字段组>/<项目>」，claim_scope = 五级之一
+# 空 field 或空 claim_scope 视为未登记，check_evidence.py 报 E。
+schema_version: 1
+kind: evidence-table
+ku_id: terms/indus-script.md
+ku_type: term
+doc_id: ch02-early-civilizations
+independence_group: book_ch02-early-civilizations
+evidence:
+- evidence_id: evd-indus-script-001
+  field: 名称/中文名
+  source_id: ch02-early-civilizations
+  source_span: L198
+  original_quote: 许多印章上的标记似乎是尚未破译的文字，迄今为止，仅确定了400到600个字符。
+  claim_scope: basic_fact
+  accessed_date: null
+- evidence_id: evd-indus-script-002
+  field: 基本信息/字符类型
+  source_id: ch02-early-civilizations
+  source_span: L198
+  original_quote: 标记主要是象形文字，但也有一些抽象字符。
+  claim_scope: basic_fact
+  accessed_date: null

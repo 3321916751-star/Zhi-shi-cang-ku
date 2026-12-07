@@ -1,0 +1,32 @@
+# 证据表 · mexican-calendar-art
+# 生成：scripts/build_evidence.py（evidence_id / source_id / source_span / original_quote 不要手改）
+# 手填：field =「<字段组>/<项目>」，claim_scope = 五级之一
+# 空 field 或空 claim_scope 视为未登记，check_evidence.py 报 E。
+schema_version: 1
+kind: evidence-table
+ku_id: terms/mexican-calendar-art.md
+ku_type: term
+doc_id: ch29-latin-america-caribbean
+independence_group: book_ch29-latin-america-caribbean
+evidence:
+- evidence_id: evd-mexican-calendar-art-001
+  field: 创作过程/先例
+  source_id: ch29-latin-america-caribbean
+  source_span: L310
+  original_quote: 它的先例是19世纪末的年历，其中包含关于天气、宗教节日、种植的首选时间以及除广告之外的其他建议的信息。
+  claim_scope: basic_fact
+  accessed_date: null
+- evidence_id: evd-mexican-calendar-art-002
+  field: 创作过程/克罗姆
+  source_id: ch29-latin-america-caribbean
+  source_span: L310
+  original_quote: 年历之后发展起来的是插图日历或在20世纪30年代开始流行的所谓“克罗姆”（chromo，即彩色式版印画）。
+  claim_scope: basic_fact
+  accessed_date: null
+- evidence_id: evd-mexican-calendar-art-003
+  field: 创作过程/抵制
+  source_id: ch29-latin-america-caribbean
+  source_span: L310
+  original_quote: 作为日益增长的身份认同感或“墨西哥精神”（Mexicanidad）的一部分，“克罗姆”所具有的吸引力直接导致了人们开始抵制对曾经处于市场主导地位，以循环图像为特点的美国日历。
+  claim_scope: basic_fact
+  accessed_date: null

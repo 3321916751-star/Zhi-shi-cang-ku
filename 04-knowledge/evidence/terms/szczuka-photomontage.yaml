@@ -1,0 +1,25 @@
+# 证据表 · szczuka-photomontage
+# 生成：scripts/build_evidence.py（evidence_id / source_id / source_span / original_quote 不要手改）
+# 手填：field =「<字段组>/<项目>」，claim_scope = 五级之一
+# 空 field 或空 claim_scope 视为未登记，check_evidence.py 报 E。
+schema_version: 1
+kind: evidence-table
+ku_id: terms/szczuka-photomontage.md
+ku_type: term
+doc_id: ch25-central-eastern-europe
+independence_group: book_ch25-central-eastern-europe
+evidence:
+- evidence_id: evd-szczuka-photomontage-001
+  field: 基本信息/性质
+  source_id: ch25-central-eastern-europe
+  source_span: L443
+  original_quote: 斯杜卡是波兰第一个照片蒙太奇的理论家，作为一名书籍和报刊的设计师，他在工作中大量使用这种技术。
+  claim_scope: basic_fact
+  accessed_date: null
+- evidence_id: evd-szczuka-photomontage-002
+  field: 创作过程/实践
+  source_id: ch25-central-eastern-europe
+  source_span: L441
+  original_quote: 斯特恩和杰西斯基转向更具社会责任的诗歌方向发展，1924年，他们联合出版诗集《地球左边》，采用米谢斯拉夫·斯杜卡的摄影封面，他是《方块》及其杂志的核心组织者兼联合编辑（图25.15）。
+  claim_scope: basic_fact
+  accessed_date: null

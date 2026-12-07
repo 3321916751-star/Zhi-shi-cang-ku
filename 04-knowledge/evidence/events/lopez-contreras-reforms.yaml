@@ -1,0 +1,32 @@
+# 证据表 · lopez-contreras-reforms
+# 生成：scripts/build_evidence.py（evidence_id / source_id / source_span / original_quote 不要手改）
+# 手填：field =「<字段组>/<项目>」，claim_scope = 五级之一
+# 空 field 或空 claim_scope 视为未登记，check_evidence.py 报 E。
+schema_version: 1
+kind: evidence-table
+ku_id: events/lopez-contreras-reforms.md
+ku_type: event
+doc_id: ch30-latin-america-south
+independence_group: book_ch30-latin-america-south
+evidence:
+- evidence_id: evd-lopez-contreras-reforms-001
+  field: 创作过程/继任
+  source_id: ch30-latin-america-south
+  source_span: L398
+  original_quote: 戈麦斯去世后，来自塔奇拉州的另外一位军阀埃拉泽尔·洛佩斯·孔特雷拉斯（Eleazar López Contreras）成为总统。
+  claim_scope: basic_fact
+  accessed_date: null
+- evidence_id: evd-lopez-contreras-reforms-002
+  field: 创作过程/自由化
+  source_id: ch30-latin-america-south
+  source_span: L398
+  original_quote: 在其更为独裁的统治之前，他允许进行一年自由主义改革，尽管新闻自由和公开辩论仍然只是相对开放。
+  claim_scope: basic_fact
+  accessed_date: null
+- evidence_id: evd-lopez-contreras-reforms-003
+  field: 创作过程/机构
+  source_id: ch30-latin-america-south
+  source_span: L398
+  original_quote: 洛佩斯·孔特雷拉斯创立了一批新的经济和社会机构，其中包括对传统艺术学院的改革。
+  claim_scope: basic_fact
+  accessed_date: null

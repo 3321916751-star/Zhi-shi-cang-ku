@@ -1,0 +1,4036 @@
+doc_id: ch15-other-industrialization
+generated_by: scripts/scan_candidates.py
+rule: 词形信号只用于召回；type_hint 不构成类型判断，见 decisions.yaml
+counts:
+  candidates: 259
+candidates:
+- name: 江户时代
+  name_en: ''
+  names_in_text:
+  - 江户时代
+  type_hint: term
+  hint_by:
+  - 词尾「时代」
+  segments:
+  - c15.s07.p01
+  - c15.s07.p02
+  - c15.s07.p06
+  - c15.s08.p01
+  - c15.s08.p02
+  - c15.s08.p08
+  - c15.s09.p01
+  - c15.s09.p04
+  - c15.s09.p05
+  - c15.s09.p06
+  lines:
+  - 279
+  - 281
+  - 289
+  - 318
+  - 320
+  - 332
+  - 336
+  - 342
+  - 344
+  - 346
+  sample_sentence: 在19世纪，除了法国、德国、英国和美国之外，日本是唯一一个实现快速工业化的国家。
+  mentions: 10
+  status: candidate
+  figures: []
+- name: 明治时代
+  name_en: ''
+  names_in_text:
+  - 明治时代
+  type_hint: term
+  hint_by:
+  - 词尾「时代」
+  segments:
+  - c15.s07.p06
+  - c15.s07.p07
+  - c15.s07.p11
+  - c15.s07.p14
+  - c15.s08.p02
+  - c15.s08.p07
+  - c15.s08.p08
+  - c15.s09.p01
+  lines:
+  - 289
+  - 291
+  - 306
+  - 312
+  - 320
+  - 330
+  - 332
+  - 336
+  sample_sentence: 其次，日本没有因为争权夺利而与邻国疏远，直至19世纪末，情况才有所改变。
+  mentions: 9
+  status: candidate
+  figures: []
+- name: 《南京条约》
+  name_en: ''
+  names_in_text:
+  - 《南京条约》
+  type_hint: publication
+  hint_by:
+  - 书名号
+  segments:
+  - c15.s11.p03
+  - c15.s11.p06
+  - c15.s13.p01
+  - c15.s14.p01
+  lines:
+  - 374
+  - 380
+  - 416
+  - 432
+  sample_sentence: 19世纪初期，英国商人的活动范围仅限于广州，20年代和30年代，他们在那里进口鸦片，并销往中国各地。
+  mentions: 4
+  status: candidate
+  figures: []
+- name: 《点石斋画报》
+  name_en: ''
+  names_in_text:
+  - 《点石斋画报》
+  type_hint: publication
+  hint_by:
+  - 书名号
+  segments:
+  - c15.s12.p03
+  - c15.s12.p04
+  - c15.s12.p06
+  lines:
+  - 402
+  - 408
+  - 412
+  sample_sentence: 后来，梅杰兄弟收购了几家中国书籍公司， 图 15.07:《点石斋画报》，封面。
+  mentions: 4
+  status: candidate
+  figures: []
+- name: 《申报》
+  name_en: ''
+  names_in_text:
+  - 《申报》
+  type_hint: publication
+  hint_by:
+  - 书名号
+  segments:
+  - c15.s12.p02
+  - c15.s13.p02
+  - c15.s13.p03
+  lines:
+  - 400
+  - 418
+  - 420
+  sample_sentence: 1872年，来自英国的弗雷德里克·梅杰(Frederick,生卒年不详)和欧内斯特·梅杰(Ernest Major,1841—1908年）兄弟与中国员工一同创立
+  mentions: 4
+  status: candidate
+  figures: []
+- name: 《图画周刊》
+  name_en: ''
+  names_in_text:
+  - 《图画周刊》
+  type_hint: publication
+  hint_by:
+  - 书名号
+  segments:
+  - c15.s04.p04
+  - c15.s04.p05
+  lines:
+  - 242
+  - 244
+  sample_sentence: 出生于德国的艺术家恩里克·弗洛伊斯（Henrique Fleuiss, 1824—1882年）是19世纪后期另一位重要的出版商、平面艺术家和美术指导。
+  mentions: 3
+  status: candidate
+  figures:
+  - 图15.03
+- name: 《设计问题》
+  name_en: ''
+  names_in_text:
+  - 《设计问题》
+  type_hint: publication
+  hint_by:
+  - 书名号
+  segments:
+  - c15.s19.p02
+  - c15.s19.p03
+  - c15.s19.p04
+  lines:
+  - 548
+  - 550
+  - 552
+  sample_sentence: Material Culture）中解决了与商品生产和消费有关的具体问题。
+  mentions: 3
+  status: candidate
+  figures: []
+- name: 前工业
+  name_en: ''
+  names_in_text:
+  - 前工业
+  type_hint: procedure
+  hint_by:
+  - 词尾「工业」
+  segments:
+  - c15.s01.p01
+  - c15.s08.p02
+  - c15.s08.p08
+  lines:
+  - 9
+  - 320
+  - 332
+  sample_sentence: 19世纪后期，在欧洲和美国出现的工业文明制造出一种“世界中心”和世界其他地区之间的分野；“中心”是由快速工业化的国家组成的，这些国家出现了中产阶级消费文化。
+  mentions: 3
+  status: candidate
+  figures: []
+- name: 日本工业
+  name_en: ''
+  names_in_text:
+  - 日本工业
+  type_hint: procedure
+  hint_by:
+  - 词尾「工业」
+  segments:
+  - c15.s07.p06
+  - c15.s19.p02
+  lines:
+  - 289
+  - 548
+  sample_sentence: 其次，日本没有因为争权夺利而与邻国疏远，直至19世纪末，情况才有所改变。
+  mentions: 3
+  status: candidate
+  figures: []
+- name: 《伦敦新闻画报》
+  name_en: ''
+  names_in_text:
+  - 《伦敦新闻画报》
+  type_hint: publication
+  hint_by:
+  - 书名号
+  segments:
+  - c15.s04.p04
+  - c15.s12.p02
+  lines:
+  - 242
+  - 400
+  sample_sentence: 出生于德国的艺术家恩里克·弗洛伊斯（Henrique Fleuiss, 1824—1882年）是19世纪后期另一位重要的出版商、平面艺术家和美术指导。
+  mentions: 2
+  status: candidate
+  figures: []
+- name: 《图画评论》
+  name_en: ''
+  names_in_text:
+  - 《图画评论》
+  type_hint: publication
+  hint_by:
+  - 书名号
+  segments:
+  - c15.s04.p05
+  lines:
+  - 244
+  sample_sentence: 继《图画周刊》之后，弗洛伊斯又启动了 其他几种画报，包括1876年至1878年之间发行的《巴西画刊》（Ilustracao Brasileira），以及他在18
+  mentions: 2
+  status: candidate
+  figures: []
+- name: 《描述埃及》
+  name_en: ''
+  names_in_text:
+  - 《描述埃及》
+  type_hint: publication
+  hint_by:
+  - 书名号
+  segments:
+  - c15.s16.p01
+  lines:
+  - 477
+  sample_sentence: 1798年，拿破仑入侵埃及，他从刚刚征服的意大利的Congregatio de Propaganda Fide随军带去了几台印刷机，连同阿拉伯文、希腊文和法文字
+  mentions: 2
+  status: candidate
+  figures: []
+- name: 《现代评论》
+  name_en: ''
+  names_in_text:
+  - 《现代评论》
+  type_hint: publication
+  hint_by:
+  - 书名号
+  segments:
+  - c15.s03.p07
+  lines:
+  - 51
+  sample_sentence: 胡里奥·鲁拉斯(Julio Ruelas, 1870—1907年)采取了另一种画插图的方式。
+  mentions: 2
+  status: candidate
+  figures: []
+- name: 中国工业
+  name_en: ''
+  names_in_text:
+  - 中国工业
+  type_hint: procedure
+  hint_by:
+  - 词尾「工业」
+  segments:
+  - c15.s11.p08
+  - c15.s11.p09
+  lines:
+  - 384
+  - 386
+  sample_sentence: 在中国工业化进程的第一阶段（1861—1872年），重点是在军备和造船上，而非建立面向广义消费市场的工厂，而广义消费市场在中国尚未存在。
+  mentions: 2
+  status: candidate
+  figures: []
+- name: 工艺技术
+  name_en: ''
+  names_in_text:
+  - 工艺技术
+  type_hint: procedure
+  hint_by:
+  - 词尾「技术」
+  segments:
+  - c15.s17.p01
+  lines:
+  - 538
+  sample_sentence: 波斯的现代化始于19世纪中叶恺加王朝的纳歇尔-丁国王统治时期。
+  mentions: 2
+  status: candidate
+  figures: []
+- name: 广州
+  name_en: ''
+  names_in_text:
+  - 广州
+  type_hint: place
+  hint_by:
+  - 地名后缀「州」
+  segments:
+  - c15.s11.p03
+  lines:
+  - 374
+  sample_sentence: 19世纪初期，英国商人的活动范围仅限于广州，20年代和30年代，他们在那里进口鸦片，并销往中国各地。
+  mentions: 2
+  status: candidate
+  figures: []
+- name: 托利亚地区
+  name_en: ''
+  names_in_text:
+  - 托利亚地区
+  type_hint: place
+  hint_by:
+  - 地名后缀「地区」
+  segments:
+  - c15.s15.p10
+  lines:
+  - 467
+  sample_sentence: 有一个产业在奥斯曼帝国非常兴旺发达，而且在与欧洲的竞争中占据上风，这就是织毯业，主要兴盛于土耳其安那托利亚地区。
+  mentions: 2
+  status: candidate
+  figures: []
+- name: 术史家朱莉娅·米奇·佩卡里克
+  name_en: JuliaMeech-Pekarik
+  names_in_text:
+  - 术史家朱莉娅·米奇·佩卡里克
+  - JuliaMeech-Pekarik
+  - Julia Meech-Pekarik
+  type_hint: person
+  hint_by:
+  - 中文名+括号英文名
+  segments:
+  - c15.s08.p05
+  - c15.s08.p08
+  lines:
+  - 326
+  - 332
+  sample_sentence: 版画还充当了向日本人介绍西方风俗习惯的手段。
+  mentions: 2
+  status: candidate
+  figures: []
+- name: 殖民时代
+  name_en: ''
+  names_in_text:
+  - 殖民时代
+  type_hint: term
+  hint_by:
+  - 词尾「时代」
+  segments:
+  - c15.s01.p07
+  - c15.s02.p01
+  lines:
+  - 21
+  - 27
+  sample_sentence: 最典型的殖民地工业企业是奥夫拉赫（obraje），这种工厂可以雇佣几百名工人。
+  mentions: 2
+  status: candidate
+  figures: []
+- name: 消费文化
+  name_en: ''
+  names_in_text:
+  - 消费文化
+  type_hint: procedure
+  hint_by:
+  - 词尾「文化」
+  segments:
+  - c15.s13.p02
+  - c15.s19.p03
+  lines:
+  - 418
+  - 550
+  sample_sentence: 图像广告的发展得到新的大众传媒的支持，如《申报》和它那些画报，同时它们也促生了一种消费文化。
+  mentions: 2
+  status: candidate
+  figures: []
+- name: 穆罕默德·阿里帕夏
+  name_en: Muhammad Ali Pasha
+  names_in_text:
+  - 穆罕默德·阿里帕夏
+  - Muhammad Ali Pasha
+  type_hint: person
+  hint_by:
+  - 中文名+括号英文名+生卒年1769—1849
+  - 中文名+括号英文名
+  segments:
+  - c15.s15.p02
+  - c15.s15.p09
+  lines:
+  - 444
+  - 458
+  sample_sentence: 奥斯曼帝国从穆罕默德二世时代开始了急剧的现代化过程，穆罕默德自1808年至1839年统治该国，他试图建立强有力的中央集权，尽管许多产业的成功创建都是个人创建的结
+  mentions: 2
+  status: candidate
+  figures: []
+- name: 西方文化
+  name_en: ''
+  names_in_text:
+  - 西方文化
+  type_hint: procedure
+  hint_by:
+  - 词尾「文化」
+  segments:
+  - c15.s07.p03
+  - c15.s08.p07
+  lines:
+  - 283
+  - 330
+  sample_sentence: 一旦和美国建立了贸易，日本人也就开始与其他国家有生意往来了。
+  mentions: 2
+  status: candidate
+  figures: []
+- name: 《1910年的中国世博会：来自被遗忘的过去的教训》
+  name_en: ''
+  names_in_text:
+  - 《1910年的中国世博会：来自被遗忘的过去的教训》
+  type_hint: publication
+  hint_by:
+  - 书名号
+  segments:
+  - c15.s19.p03
+  lines:
+  - 550
+  sample_sentence: First Design Educator of Modern Japan）专注于研究日本重要的设计教育家。
+  mentions: 1
+  status: candidate
+  figures: []
+- name: 《20世纪的中国平面设计》
+  name_en: ''
+  names_in_text:
+  - 《20世纪的中国平面设计》
+  type_hint: publication
+  hint_by:
+  - 书名号
+  segments:
+  - c15.s19.p04
+  lines:
+  - 552
+  sample_sentence: Mexico; Luisa Martínez Leal, “La Tipografia Mexicana de la Era Industrial,” in M
+  mentions: 1
+  status: candidate
+  figures: []
+- name: 《Notomi Keijiro：日本工业设计的先驱及现代日本第一个设计教育家》
+  name_en: ''
+  names_in_text:
+  - 《Notomi Keijiro：日本工业设计的先驱及现代日本第一个设计教育家》
+  type_hint: publication
+  hint_by:
+  - 书名号
+  segments:
+  - c15.s19.p02
+  lines:
+  - 548
+  sample_sentence: Material Culture）中解决了与商品生产和消费有关的具体问题。
+  mentions: 1
+  status: candidate
+  figures: []
+- name: 《上海新闻》
+  name_en: ''
+  names_in_text:
+  - 《上海新闻》
+  type_hint: publication
+  hint_by:
+  - 书名号
+  segments:
+  - c15.s12.p02
+  lines:
+  - 400
+  sample_sentence: 1872年，来自英国的弗雷德里克·梅杰(Frederick,生卒年不详)和欧内斯特·梅杰(Ernest Major,1841—1908年）兄弟与中国员工一同创立
+  mentions: 1
+  status: candidate
+  figures: []
+- name: 《丑角》
+  name_en: ''
+  names_in_text:
+  - 《丑角》
+  type_hint: publication
+  hint_by:
+  - 书名号
+  segments:
+  - c15.s04.p05
+  lines:
+  - 244
+  sample_sentence: 继《图画周刊》之后，弗洛伊斯又启动了 其他几种画报，包括1876年至1878年之间发行的《巴西画刊》（Ilustracao Brasileira），以及他在18
+  mentions: 1
+  status: candidate
+  figures: []
+- name: 《世界史中的中国（第三版）》
+  name_en: ''
+  names_in_text:
+  - 《世界史中的中国（第三版）》
+  type_hint: publication
+  hint_by:
+  - 书名号
+  segments:
+  - c15.s19.p03
+  lines:
+  - 550
+  sample_sentence: First Design Educator of Modern Japan）专注于研究日本重要的设计教育家。
+  mentions: 1
+  status: candidate
+  figures: []
+- name: 《丢失的分币》
+  name_en: ''
+  names_in_text:
+  - 《丢失的分币》
+  type_hint: publication
+  hint_by:
+  - 书名号
+  segments:
+  - c15.s03.p06
+  lines:
+  - 49
+  sample_sentence: 波萨达的创作生涯主要是在安东尼奥·贝内加斯·阿罗约（Antonio Vanegas Arroyo, 1850—1917年）的印刷企业中度过的，这家企业为大众发行
+  mentions: 1
+  status: candidate
+  figures: []
+- name: 《中国制造：消费文化与民族创造》
+  name_en: ''
+  names_in_text:
+  - 《中国制造：消费文化与民族创造》
+  type_hint: publication
+  hint_by:
+  - 书名号
+  segments:
+  - c15.s19.p03
+  lines:
+  - 550
+  sample_sentence: First Design Educator of Modern Japan）专注于研究日本重要的设计教育家。
+  mentions: 1
+  status: candidate
+  figures: []
+- name: 《中国经济发展》
+  name_en: ''
+  names_in_text:
+  - 《中国经济发展》
+  type_hint: publication
+  hint_by:
+  - 书名号
+  segments:
+  - c15.s19.p03
+  lines:
+  - 550
+  sample_sentence: First Design Educator of Modern Japan）专注于研究日本重要的设计教育家。
+  mentions: 1
+  status: candidate
+  figures: []
+- name: 《中国经济，约1870—1911》
+  name_en: ''
+  names_in_text:
+  - 《中国经济，约1870—1911》
+  type_hint: publication
+  hint_by:
+  - 书名号
+  segments:
+  - c15.s19.p03
+  lines:
+  - 550
+  sample_sentence: First Design Educator of Modern Japan）专注于研究日本重要的设计教育家。
+  mentions: 1
+  status: candidate
+  figures: []
+- name: 《伊斯坦布尔的重建：十九世纪的奥斯曼城市肖像》
+  name_en: ''
+  names_in_text:
+  - 《伊斯坦布尔的重建：十九世纪的奥斯曼城市肖像》
+  type_hint: publication
+  hint_by:
+  - 书名号
+  segments:
+  - c15.s19.p03
+  lines:
+  - 550
+  sample_sentence: First Design Educator of Modern Japan）专注于研究日本重要的设计教育家。
+  mentions: 1
+  status: candidate
+  figures: []
+- name: 《伊朗伟大运动》
+  name_en: ''
+  names_in_text:
+  - 《伊朗伟大运动》
+  type_hint: publication
+  hint_by:
+  - 书名号
+  segments:
+  - c15.s19.p01
+  lines:
+  - 546
+  sample_sentence: 目前对“原工业化”的确切含义没有一致意见，因此没有关于这种现象的正史。
+  mentions: 1
+  status: candidate
+  figures: []
+- name: 《共和监督者》
+  name_en: ''
+  names_in_text:
+  - 《共和监督者》
+  type_hint: publication
+  hint_by:
+  - 书名号
+  segments:
+  - c15.s03.p04
+  lines:
+  - 45
+  sample_sentence: 在这本书里，甘布里多向客户展示了各种可用的字体和装饰。
+  mentions: 1
+  status: candidate
+  figures: []
+- name: 《十九世纪墨西哥平面设计：以伊格纳西奥·昆普利多为例》
+  name_en: ''
+  names_in_text:
+  - 《十九世纪墨西哥平面设计：以伊格纳西奥·昆普利多为例》
+  type_hint: publication
+  hint_by:
+  - 书名号
+  segments:
+  - c15.s19.p04
+  lines:
+  - 552
+  sample_sentence: Mexico; Luisa Martínez Leal, “La Tipografia Mexicana de la Era Industrial,” in M
+  mentions: 1
+  status: candidate
+  figures: []
+- name: 《南华早报》
+  name_en: ''
+  names_in_text:
+  - 《南华早报》
+  type_hint: publication
+  hint_by:
+  - 书名号
+  segments:
+  - c15.s14.p03
+  lines:
+  - 436
+  sample_sentence: 港岛的制造业如火如荼，这鼓励了商业文化的繁荣。
+  mentions: 1
+  status: candidate
+  figures: []
+- name: 《商务电讯报》
+  name_en: ''
+  names_in_text:
+  - 《商务电讯报》
+  type_hint: publication
+  hint_by:
+  - 书名号
+  segments:
+  - c15.s05.p04
+  lines:
+  - 265
+  sample_sentence: 19 世纪，从 1801 年的《商务电讯报》（El Telégrafo Mercantil）算起，阿根廷见证了稳定的报纸和期刊发行量，其他拉美国家也是如此。
+  mentions: 1
+  status: candidate
+  figures: []
+- name: 《商品、权力、历史：拉丁美洲的物质文化》
+  name_en: ''
+  names_in_text:
+  - 《商品、权力、历史：拉丁美洲的物质文化》
+  type_hint: publication
+  hint_by:
+  - 书名号
+  segments:
+  - c15.s19.p01
+  lines:
+  - 546
+  sample_sentence: 目前对“原工业化”的确切含义没有一致意见，因此没有关于这种现象的正史。
+  mentions: 1
+  status: candidate
+  figures: []
+- name: 《国家》
+  name_en: ''
+  names_in_text:
+  - 《国家》
+  type_hint: publication
+  hint_by:
+  - 书名号
+  segments:
+  - c15.s05.p06
+  lines:
+  - 269
+  sample_sentence: Caretas）的发行要晚得多，初刊于1898年。
+  mentions: 1
+  status: candidate
+  figures: []
+- name: 《图像化：现实主义，现代性和十九世纪末中国的印刷文化》
+  name_en: ''
+  names_in_text:
+  - 《图像化：现实主义，现代性和十九世纪末中国的印刷文化》
+  type_hint: publication
+  hint_by:
+  - 书名号
+  segments:
+  - c15.s19.p04
+  lines:
+  - 552
+  sample_sentence: Mexico; Luisa Martínez Leal, “La Tipografia Mexicana de la Era Industrial,” in M
+  mentions: 1
+  status: candidate
+  figures: []
+- name: 《土耳其和奥斯曼帝国的制造业，1500—1950》
+  name_en: ''
+  names_in_text:
+  - 《土耳其和奥斯曼帝国的制造业，1500—1950》
+  type_hint: publication
+  hint_by:
+  - 书名号
+  segments:
+  - c15.s19.p03
+  lines:
+  - 550
+  sample_sentence: First Design Educator of Modern Japan）专注于研究日本重要的设计教育家。
+  mentions: 1
+  status: candidate
+  figures: []
+- name: 《埃及十年》
+  name_en: ''
+  names_in_text:
+  - 《埃及十年》
+  type_hint: publication
+  hint_by:
+  - 书名号
+  segments:
+  - c15.s16.p03
+  lines:
+  - 482
+  sample_sentence: 出版了两种法文刊物：《埃及十年》(La Decade Égyptienne)和《埃及邮报》(Courrier de l'Égypte)。
+  mentions: 1
+  status: candidate
+  figures: []
+- name: 《埃及邮报》
+  name_en: ''
+  names_in_text:
+  - 《埃及邮报》
+  type_hint: publication
+  hint_by:
+  - 书名号
+  segments:
+  - c15.s16.p03
+  lines:
+  - 482
+  sample_sentence: 出版了两种法文刊物：《埃及十年》(La Decade Égyptienne)和《埃及邮报》(Courrier de l'Égypte)。
+  mentions: 1
+  status: candidate
+  figures: []
+- name: 《墨西哥专辑》
+  name_en: ''
+  names_in_text:
+  - 《墨西哥专辑》
+  type_hint: publication
+  hint_by:
+  - 书名号
+  segments:
+  - c15.s03.p03
+  lines:
+  - 43
+  sample_sentence: 在甘氏编辑出版的1849年《墨西哥专辑》(El Album Mexicano，图15.01)中，他将多种装饰字体呈现在页面上，两边饰以站在基座上的纪念碑式人像，
+  mentions: 1
+  status: candidate
+  figures: []
+- name: 《太阳》
+  name_en: ''
+  names_in_text:
+  - 《太阳》
+  type_hint: publication
+  hint_by:
+  - 书名号
+  segments:
+  - c15.s09.p08
+  lines:
+  - 364
+  sample_sentence: 始于1895年的《太阳》（Taiyo）是杂志中的典范，其插图完全采用横断面木版印刷，但最终被照相平版印刷所取代。
+  mentions: 1
+  status: candidate
+  figures: []
+- name: 《奥斯曼帝国和现代土耳其历史（卷2）》
+  name_en: ''
+  names_in_text:
+  - 《奥斯曼帝国和现代土耳其历史（卷2）》
+  type_hint: publication
+  hint_by:
+  - 书名号
+  segments:
+  - c15.s19.p03
+  lines:
+  - 550
+  sample_sentence: First Design Educator of Modern Japan）专注于研究日本重要的设计教育家。
+  mentions: 1
+  status: candidate
+  figures: []
+- name: 《奥斯曼帝国的经济和社会史，1300—1914》
+  name_en: ''
+  names_in_text:
+  - 《奥斯曼帝国的经济和社会史，1300—1914》
+  type_hint: publication
+  hint_by:
+  - 书名号
+  segments:
+  - c15.s19.p03
+  lines:
+  - 550
+  sample_sentence: First Design Educator of Modern Japan）专注于研究日本重要的设计教育家。
+  mentions: 1
+  status: candidate
+  figures: []
+- name: 《女子公报》
+  name_en: ''
+  names_in_text:
+  - 《女子公报》
+  type_hint: publication
+  hint_by:
+  - 书名号
+  segments:
+  - c15.s16.p12
+  lines:
+  - 532
+  sample_sentence: 在所有批量刊发的出版物中，廉价的妇女画报非常流行，例如《女子公报》（Hanimlara Mahsus Gazette）。
+  mentions: 1
+  status: candidate
+  figures: []
+- name: 《寰瀛画报》
+  name_en: ''
+  names_in_text:
+  - 《寰瀛画报》
+  type_hint: publication
+  hint_by:
+  - 书名号
+  segments:
+  - c15.s12.p02
+  lines:
+  - 400
+  sample_sentence: 1872年，来自英国的弗雷德里克·梅杰(Frederick,生卒年不详)和欧内斯特·梅杰(Ernest Major,1841—1908年）兄弟与中国员工一同创立
+  mentions: 1
+  status: candidate
+  figures: []
+- name: 《展示东方：十九世纪世界博览会上的伊斯兰建筑》
+  name_en: ''
+  names_in_text:
+  - 《展示东方：十九世纪世界博览会上的伊斯兰建筑》
+  type_hint: publication
+  hint_by:
+  - 书名号
+  segments:
+  - c15.s19.p03
+  lines:
+  - 550
+  sample_sentence: First Design Educator of Modern Japan）专注于研究日本重要的设计教育家。
+  mentions: 1
+  status: candidate
+  figures: []
+- name: 《工业革命时代的奥斯曼制造业》
+  name_en: ''
+  names_in_text:
+  - 《工业革命时代的奥斯曼制造业》
+  type_hint: publication
+  hint_by:
+  - 书名号
+  segments:
+  - c15.s19.p03
+  lines:
+  - 550
+  sample_sentence: First Design Educator of Modern Japan）专注于研究日本重要的设计教育家。
+  mentions: 1
+  status: candidate
+  figures: []
+- name: 《巴西画刊》
+  name_en: ''
+  names_in_text:
+  - 《巴西画刊》
+  type_hint: publication
+  hint_by:
+  - 书名号
+  segments:
+  - c15.s04.p05
+  lines:
+  - 244
+  sample_sentence: 继《图画周刊》之后，弗洛伊斯又启动了 其他几种画报，包括1876年至1878年之间发行的《巴西画刊》（Ilustracao Brasileira），以及他在18
+  mentions: 1
+  status: candidate
+  figures: []
+- name: 《弗兰克·莱斯利新闻画报》
+  name_en: ''
+  names_in_text:
+  - 《弗兰克·莱斯利新闻画报》
+  type_hint: publication
+  hint_by:
+  - 书名号
+  segments:
+  - c15.s08.p05
+  lines:
+  - 326
+  sample_sentence: 版画还充当了向日本人介绍西方风俗习惯的手段。
+  mentions: 1
+  status: candidate
+  figures: []
+- name: 《拉丁美洲剑桥史3-5卷》
+  name_en: ''
+  names_in_text:
+  - 《拉丁美洲剑桥史3-5卷》
+  type_hint: publication
+  hint_by:
+  - 书名号
+  segments:
+  - c15.s19.p01
+  lines:
+  - 546
+  sample_sentence: 目前对“原工业化”的确切含义没有一致意见，因此没有关于这种现象的正史。
+  mentions: 1
+  status: candidate
+  figures: []
+- name: 《改革、革命和共和国：现代土耳其的崛起，1808—1975》
+  name_en: ''
+  names_in_text:
+  - 《改革、革命和共和国：现代土耳其的崛起，1808—1975》
+  type_hint: publication
+  hint_by:
+  - 书名号
+  segments:
+  - c15.s19.p03
+  lines:
+  - 550
+  sample_sentence: First Design Educator of Modern Japan）专注于研究日本重要的设计教育家。
+  mentions: 1
+  status: candidate
+  figures: []
+- name: 《政府公报》
+  name_en: ''
+  names_in_text:
+  - 《政府公报》
+  type_hint: publication
+  hint_by:
+  - 书名号
+  segments:
+  - c15.s16.p05
+  lines:
+  - 486
+  sample_sentence: 第一份阿拉伯语报纸名为《政府公报》（al'Waqai al-Misriyyah），1828年在埃及开始发行。
+  mentions: 1
+  status: candidate
+  figures: []
+- name: 《文艺复兴》
+  name_en: ''
+  names_in_text:
+  - 《文艺复兴》
+  type_hint: publication
+  hint_by:
+  - 书名号
+  segments:
+  - c15.s03.p03
+  lines:
+  - 43
+  sample_sentence: 在甘氏编辑出版的1849年《墨西哥专辑》(El Album Mexicano，图15.01)中，他将多种装饰字体呈现在页面上，两边饰以站在基座上的纪念碑式人像，
+  mentions: 1
+  status: candidate
+  figures: []
+- name: 《新图画周刊》
+  name_en: ''
+  names_in_text:
+  - 《新图画周刊》
+  type_hint: publication
+  hint_by:
+  - 书名号
+  segments:
+  - c15.s04.p05
+  lines:
+  - 244
+  sample_sentence: 继《图画周刊》之后，弗洛伊斯又启动了 其他几种画报，包括1876年至1878年之间发行的《巴西画刊》（Ilustracao Brasileira），以及他在18
+  mentions: 1
+  status: candidate
+  figures: []
+- name: 《新闻快报》
+  name_en: ''
+  names_in_text:
+  - 《新闻快报》
+  type_hint: publication
+  hint_by:
+  - 书名号
+  segments:
+  - c15.s03.p06
+  lines:
+  - 49
+  sample_sentence: 波萨达的创作生涯主要是在安东尼奥·贝内加斯·阿罗约（Antonio Vanegas Arroyo, 1850—1917年）的印刷企业中度过的，这家企业为大众发行
+  mentions: 1
+  status: candidate
+  figures: []
+- name: 《新闻报》
+  name_en: ''
+  names_in_text:
+  - 《新闻报》
+  type_hint: publication
+  hint_by:
+  - 书名号
+  segments:
+  - c15.s05.p04
+  lines:
+  - 265
+  sample_sentence: 19 世纪，从 1801 年的《商务电讯报》（El Telégrafo Mercantil）算起，阿根廷见证了稳定的报纸和期刊发行量，其他拉美国家也是如此。
+  mentions: 1
+  status: candidate
+  figures: []
+- name: 《日本工业化的本土源泉，1750—1920》
+  name_en: ''
+  names_in_text:
+  - 《日本工业化的本土源泉，1750—1920》
+  type_hint: publication
+  hint_by:
+  - 书名号
+  segments:
+  - c15.s19.p02
+  lines:
+  - 548
+  sample_sentence: Material Culture）中解决了与商品生产和消费有关的具体问题。
+  mentions: 1
+  status: candidate
+  figures: []
+- name: 《日本的平面设计精神》
+  name_en: ''
+  names_in_text:
+  - 《日本的平面设计精神》
+  type_hint: publication
+  hint_by:
+  - 书名号
+  segments:
+  - c15.s19.p04
+  lines:
+  - 552
+  sample_sentence: Mexico; Luisa Martínez Leal, “La Tipografia Mexicana de la Era Industrial,” in M
+  mentions: 1
+  status: candidate
+  figures: []
+- name: 《日本的技术转型：从十七世纪到二十一世纪》
+  name_en: ''
+  names_in_text:
+  - 《日本的技术转型：从十七世纪到二十一世纪》
+  type_hint: publication
+  hint_by:
+  - 书名号
+  segments:
+  - c15.s19.p02
+  lines:
+  - 548
+  sample_sentence: Material Culture）中解决了与商品生产和消费有关的具体问题。
+  mentions: 1
+  status: candidate
+  figures: []
+- name: 《时尚》
+  name_en: ''
+  names_in_text:
+  - 《时尚》
+  type_hint: publication
+  hint_by:
+  - 书名号
+  segments:
+  - c15.s05.p04
+  lines:
+  - 265
+  sample_sentence: 19 世纪，从 1801 年的《商务电讯报》（El Telégrafo Mercantil）算起，阿根廷见证了稳定的报纸和期刊发行量，其他拉美国家也是如此。
+  mentions: 1
+  status: candidate
+  figures: []
+- name: 《明治印刷的世界：新文明的印象》
+  name_en: ''
+  names_in_text:
+  - 《明治印刷的世界：新文明的印象》
+  type_hint: publication
+  hint_by:
+  - 书名号
+  segments:
+  - c15.s19.p04
+  lines:
+  - 552
+  sample_sentence: Mexico; Luisa Martínez Leal, “La Tipografia Mexicana de la Era Industrial,” in M
+  mentions: 1
+  status: candidate
+  figures: []
+- name: 《每周公告》
+  name_en: ''
+  names_in_text:
+  - 《每周公告》
+  type_hint: publication
+  hint_by:
+  - 书名号
+  segments:
+  - c15.s05.p04
+  lines:
+  - 265
+  sample_sentence: 19 世纪，从 1801 年的《商务电讯报》（El Telégrafo Mercantil）算起，阿根廷见证了稳定的报纸和期刊发行量，其他拉美国家也是如此。
+  mentions: 1
+  status: candidate
+  figures: []
+- name: 《民族报》
+  name_en: ''
+  names_in_text:
+  - 《民族报》
+  type_hint: publication
+  hint_by:
+  - 书名号
+  segments:
+  - c15.s05.p04
+  lines:
+  - 265
+  sample_sentence: 19 世纪，从 1801 年的《商务电讯报》（El Telégrafo Mercantil）算起，阿根廷见证了稳定的报纸和期刊发行量，其他拉美国家也是如此。
+  mentions: 1
+  status: candidate
+  figures: []
+- name: 《波萨达的墨西哥通俗版画》
+  name_en: ''
+  names_in_text:
+  - 《波萨达的墨西哥通俗版画》
+  type_hint: publication
+  hint_by:
+  - 书名号
+  segments:
+  - c15.s19.p03
+  lines:
+  - 550
+  sample_sentence: First Design Educator of Modern Japan）专注于研究日本重要的设计教育家。
+  mentions: 1
+  status: candidate
+  figures: []
+- name: 《消费研究与奥斯曼帝国的历史，1550—1922》
+  name_en: ''
+  names_in_text:
+  - 《消费研究与奥斯曼帝国的历史，1550—1922》
+  type_hint: publication
+  hint_by:
+  - 书名号
+  segments:
+  - c15.s19.p03
+  lines:
+  - 550
+  sample_sentence: First Design Educator of Modern Japan）专注于研究日本重要的设计教育家。
+  mentions: 1
+  status: candidate
+  figures: []
+- name: 《炸弹》
+  name_en: ''
+  names_in_text:
+  - 《炸弹》
+  type_hint: publication
+  hint_by:
+  - 书名号
+  segments:
+  - c15.s05.p06
+  lines:
+  - 269
+  sample_sentence: Caretas）的发行要晚得多，初刊于1898年。
+  mentions: 1
+  status: candidate
+  figures: []
+- name: 《现代亚洲研究》
+  name_en: ''
+  names_in_text:
+  - 《现代亚洲研究》
+  type_hint: publication
+  hint_by:
+  - 书名号
+  segments:
+  - c15.s19.p03
+  lines:
+  - 550
+  sample_sentence: First Design Educator of Modern Japan）专注于研究日本重要的设计教育家。
+  mentions: 1
+  status: candidate
+  figures: []
+- name: 《看板：日本的招贴艺术》
+  name_en: ''
+  names_in_text:
+  - 《看板：日本的招贴艺术》
+  type_hint: publication
+  hint_by:
+  - 书名号
+  segments:
+  - c15.s19.p04
+  lines:
+  - 552
+  sample_sentence: Mexico; Luisa Martínez Leal, “La Tipografia Mexicana de la Era Industrial,” in M
+  mentions: 1
+  status: candidate
+  figures: []
+- name: 《艺术日本》
+  name_en: ''
+  names_in_text:
+  - 《艺术日本》
+  type_hint: publication
+  hint_by:
+  - 书名号
+  segments:
+  - c15.s07.p14
+  lines:
+  - 312
+  sample_sentence: 国外很少有人需求日本的工业产品，尽管也有例外，那就是丝织品，它成为日本在明治时代主要出口物之一。
+  mentions: 1
+  status: candidate
+  figures: []
+- name: 《街公报》
+  name_en: ''
+  names_in_text:
+  - 《街公报》
+  type_hint: publication
+  hint_by:
+  - 书名号
+  segments:
+  - c15.s03.p06
+  lines:
+  - 49
+  sample_sentence: 波萨达的创作生涯主要是在安东尼奥·贝内加斯·阿罗约（Antonio Vanegas Arroyo, 1850—1917年）的印刷企业中度过的，这家企业为大众发行
+  mentions: 1
+  status: candidate
+  figures: []
+- name: 《西人制衣图》
+  name_en: ''
+  names_in_text:
+  - 《西人制衣图》
+  type_hint: publication
+  hint_by:
+  - 书名号
+  segments:
+  - c15.s08.p05
+  lines:
+  - 326
+  sample_sentence: 版画还充当了向日本人介绍西方风俗习惯的手段。
+  mentions: 1
+  status: candidate
+  figures: []
+- name: 《西洋事情》
+  name_en: ''
+  names_in_text:
+  - 《西洋事情》
+  type_hint: publication
+  hint_by:
+  - 书名号
+  segments:
+  - c15.s08.p07
+  lines:
+  - 330
+  sample_sentence: 木版插画也被用于那些向日本介绍西方习俗的书籍之中。
+  mentions: 1
+  status: candidate
+  figures: []
+- name: 《西洋衣食住》
+  name_en: ''
+  names_in_text:
+  - 《西洋衣食住》
+  type_hint: publication
+  hint_by:
+  - 书名号
+  segments:
+  - c15.s08.p07
+  lines:
+  - 330
+  sample_sentence: 木版插画也被用于那些向日本介绍西方习俗的书籍之中。
+  mentions: 1
+  status: candidate
+  figures: []
+- name: 《视觉研究》
+  name_en: ''
+  names_in_text:
+  - 《视觉研究》
+  type_hint: publication
+  hint_by:
+  - 书名号
+  segments:
+  - c15.s19.p04
+  lines:
+  - 552
+  sample_sentence: Mexico; Luisa Martínez Leal, “La Tipografia Mexicana de la Era Industrial,” in M
+  mentions: 1
+  status: candidate
+  figures: []
+- name: 《走马灯》
+  name_en: ''
+  names_in_text:
+  - 《走马灯》
+  type_hint: publication
+  hint_by:
+  - 书名号
+  segments:
+  - c15.s04.p04
+  lines:
+  - 242
+  sample_sentence: 出生于德国的艺术家恩里克·弗洛伊斯（Henrique Fleuiss, 1824—1882年）是19世纪后期另一位重要的出版商、平面艺术家和美术指导。
+  mentions: 1
+  status: candidate
+  figures: []
+- name: 《郁金香、花纹和头巾：来自奥斯曼帝国的装饰艺术》
+  name_en: ''
+  names_in_text:
+  - 《郁金香、花纹和头巾：来自奥斯曼帝国的装饰艺术》
+  type_hint: publication
+  hint_by:
+  - 书名号
+  segments:
+  - c15.s19.p03
+  lines:
+  - 550
+  sample_sentence: First Design Educator of Modern Japan）专注于研究日本重要的设计教育家。
+  mentions: 1
+  status: candidate
+  figures: []
+- name: 《里约热内卢公报》
+  name_en: ''
+  names_in_text:
+  - 《里约热内卢公报》
+  type_hint: publication
+  hint_by:
+  - 书名号
+  segments:
+  - c15.s04.p01
+  lines:
+  - 224
+  sample_sentence: 1807年，为躲避拿破仑·波拿巴对葡萄牙的侵略，国王若昂六世逃到里约热内卢。
+  mentions: 1
+  status: candidate
+  figures: []
+- name: 《里约生活》
+  name_en: ''
+  names_in_text:
+  - 《里约生活》
+  type_hint: publication
+  hint_by:
+  - 书名号
+  segments:
+  - c15.s04.p05
+  lines:
+  - 244
+  sample_sentence: 继《图画周刊》之后，弗洛伊斯又启动了 其他几种画报，包括1876年至1878年之间发行的《巴西画刊》（Ilustracao Brasileira），以及他在18
+  mentions: 1
+  status: candidate
+  figures: []
+- name: 《面孔和面具》
+  name_en: ''
+  names_in_text:
+  - 《面孔和面具》
+  type_hint: publication
+  hint_by:
+  - 书名号
+  segments:
+  - c15.s05.p05
+  lines:
+  - 267
+  sample_sentence: 带插图的周刊《面孔和面具》(Carasy
+  mentions: 1
+  status: candidate
+  figures:
+  - 图15.04
+- name: 《飞影阁画报》
+  name_en: ''
+  names_in_text:
+  - 《飞影阁画报》
+  type_hint: publication
+  hint_by:
+  - 书名号
+  segments:
+  - c15.s12.p06
+  lines:
+  - 412
+  sample_sentence: 1890年，吴友如离开《点石斋画报》，创立《飞影阁画报》，与前者形成竞争。
+  mentions: 1
+  status: candidate
+  figures: []
+- name: 《香港早期设计》
+  name_en: ''
+  names_in_text:
+  - 《香港早期设计》
+  type_hint: publication
+  hint_by:
+  - 书名号
+  segments:
+  - c15.s19.p03
+  lines:
+  - 550
+  sample_sentence: First Design Educator of Modern Japan）专注于研究日本重要的设计教育家。
+  mentions: 1
+  status: candidate
+  figures: []
+- name: 《马关条约》
+  name_en: ''
+  names_in_text:
+  - 《马关条约》
+  type_hint: publication
+  hint_by:
+  - 书名号
+  segments:
+  - c15.s11.p12
+  lines:
+  - 392
+  sample_sentence: 中日战争的后果之一是签订于1895年的《马关条约》。
+  mentions: 1
+  status: candidate
+  figures: []
+- name: 一位名叫希波吕忒·戈蒂埃
+  name_en: Hippolyte Gautier
+  names_in_text:
+  - 一位名叫希波吕忒·戈蒂埃
+  - Hippolyte Gautier
+  type_hint: person
+  hint_by:
+  - 中文名+括号英文名
+  segments:
+  - c15.s15.p11
+  lines:
+  - 469
+  sample_sentence: 土耳其有工业化的各种发端，有翻译、印刷和出版外国作家作品的活跃的文化氛围，土耳其人还是不得不去适应西方人眼中那种模式化形象，西方人怀着东方主义心态，认为他们是非
+  mentions: 1
+  status: candidate
+  figures: []
+- name: 一位名叫曼努埃尔·马格瑞特
+  name_en: Manuel Malagrida
+  names_in_text:
+  - 一位名叫曼努埃尔·马格瑞特
+  - Manuel Malagrida
+  type_hint: person
+  hint_by:
+  - 中文名+括号英文名+生卒年1864—1946
+  segments:
+  - c15.s05.p02
+  lines:
+  - 254
+  sample_sentence: 1900年，一场为宣传品牌为“巴黎”的阿根廷香烟的全国海报设计大赛成功举办之后，一位名叫曼努埃尔·马格瑞特（Manuel Malagrida, 1864—194
+  mentions: 1
+  status: candidate
+  figures: []
+- name: 一地区
+  name_en: ''
+  names_in_text:
+  - 一地区
+  type_hint: place
+  hint_by:
+  - 地名后缀「地区」
+  segments:
+  - c15.s01.p04
+  lines:
+  - 15
+  sample_sentence: 外国政府和公司对于拉美的现代化进程举足轻重，尽管它们直到1870年左右才开始在这一地区投资。
+  mentions: 1
+  status: candidate
+  figures: []
+- name: 丁国王统治时期
+  name_en: ''
+  names_in_text:
+  - 丁国王统治时期
+  type_hint: term
+  hint_by:
+  - 词尾「时期」
+  segments:
+  - c15.s17.p01
+  lines:
+  - 538
+  sample_sentence: 波斯的现代化始于19世纪中叶恺加王朝的纳歇尔-丁国王统治时期。
+  mentions: 1
+  status: candidate
+  figures: []
+- name: 且不承认西方技术
+  name_en: ''
+  names_in_text:
+  - 且不承认西方技术
+  type_hint: procedure
+  hint_by:
+  - 词尾「技术」
+  segments:
+  - c15.s11.p06
+  lines:
+  - 380
+  sample_sentence: 对于清廷态度的反对来自于洋务运动（1861—1895年），其领袖盛赞西方技术，并试图转变中国的财政、教育和军事政策。
+  mentions: 1
+  status: candidate
+  figures: []
+- name: 世界中心
+  name_en: ''
+  names_in_text:
+  - 世界中心
+  type_hint: term
+  hint_by:
+  - 引号内术语
+  segments:
+  - c15.s01.p01
+  lines:
+  - 9
+  sample_sentence: 19世纪后期，在欧洲和美国出现的工业文明制造出一种“世界中心”和世界其他地区之间的分野；“中心”是由快速工业化的国家组成的，这些国家出现了中产阶级消费文化。
+  mentions: 1
+  status: candidate
+  figures: []
+- name: 世界经济体系
+  name_en: ''
+  names_in_text:
+  - 世界经济体系
+  type_hint: term
+  hint_by:
+  - 词尾「体系」
+  segments:
+  - c15.s01.p03
+  lines:
+  - 13
+  sample_sentence: 这些前殖民地的独立运动与其脆弱的经济状况形成鲜明的对照，尤其是在19世纪上半叶。
+  mentions: 1
+  status: candidate
+  figures: []
+- name: 世纪工业
+  name_en: ''
+  names_in_text:
+  - 世纪工业
+  type_hint: procedure
+  hint_by:
+  - 词尾「工业」
+  segments:
+  - c15.s19.p01
+  lines:
+  - 546
+  sample_sentence: 目前对“原工业化”的确切含义没有一致意见，因此没有关于这种现象的正史。
+  mentions: 1
+  status: candidate
+  figures: []
+- name: 中产阶级消费文化
+  name_en: ''
+  names_in_text:
+  - 中产阶级消费文化
+  type_hint: procedure
+  hint_by:
+  - 词尾「文化」
+  segments:
+  - c15.s01.p01
+  lines:
+  - 9
+  sample_sentence: 19世纪后期，在欧洲和美国出现的工业文明制造出一种“世界中心”和世界其他地区之间的分野；“中心”是由快速工业化的国家组成的，这些国家出现了中产阶级消费文化。
+  mentions: 1
+  status: candidate
+  figures: []
+- name: 中华民国
+  name_en: ''
+  names_in_text:
+  - 中华民国
+  type_hint: term
+  hint_by:
+  - 引号内术语
+  segments:
+  - c15.s11.p13
+  lines:
+  - 394
+  sample_sentence: 外国工厂让中国人了解了西方的生产方式，并促使少数中国企业家建立起自己的企业，它们的出现也促使清政府更加重视工业化。
+  mentions: 1
+  status: candidate
+  figures: []
+- name: 中国外销
+  name_en: ''
+  names_in_text:
+  - 中国外销
+  type_hint: term
+  hint_by:
+  - 引号内术语
+  segments:
+  - c15.s14.p03
+  lines:
+  - 436
+  sample_sentence: 港岛的制造业如火如荼，这鼓励了商业文化的繁荣。
+  mentions: 1
+  status: candidate
+  figures: []
+- name: 中国效法明治时代
+  name_en: ''
+  names_in_text:
+  - 中国效法明治时代
+  type_hint: term
+  hint_by:
+  - 词尾「时代」
+  segments:
+  - c15.s11.p11
+  lines:
+  - 390
+  sample_sentence: 日本在1894年至1895年之间的甲午战争中击败中国，这激发了要求清朝转变对于工业化的态度的呼声。
+  mentions: 1
+  status: candidate
+  figures: []
+- name: 中心
+  name_en: ''
+  names_in_text:
+  - 中心
+  type_hint: term
+  hint_by:
+  - 引号内术语
+  segments:
+  - c15.s01.p01
+  lines:
+  - 9
+  sample_sentence: 19世纪后期，在欧洲和美国出现的工业文明制造出一种“世界中心”和世界其他地区之间的分野；“中心”是由快速工业化的国家组成的，这些国家出现了中产阶级消费文化。
+  mentions: 1
+  status: candidate
+  figures: []
+- name: 主要河流
+  name_en: ''
+  names_in_text:
+  - 主要河流
+  type_hint: place
+  hint_by:
+  - 地名后缀「河流」
+  segments:
+  - c15.s11.p04
+  lines:
+  - 376
+  sample_sentence: 国外产品和西洋技术也经由通商口岸进入中国，这些口岸沿中国海岸连成一线，并将中国的主要河流连接起来。
+  mentions: 1
+  status: candidate
+  figures: []
+- name: 乡村地区
+  name_en: ''
+  names_in_text:
+  - 乡村地区
+  type_hint: place
+  hint_by:
+  - 地名后缀「地区」
+  segments:
+  - c15.s12.p01
+  lines:
+  - 398
+  sample_sentence: 19世纪，识字人口的增加和大规模印刷的扩展使得城市文化能够向乡村地区蔓延。
+  mentions: 1
+  status: candidate
+  figures: []
+- name: 亚地区织工去技术
+  name_en: ''
+  names_in_text:
+  - 亚地区织工去技术
+  type_hint: procedure
+  hint_by:
+  - 词尾「技术」
+  segments:
+  - c15.s15.p10
+  lines:
+  - 467
+  sample_sentence: 有一个产业在奥斯曼帝国非常兴旺发达，而且在与欧洲的竞争中占据上风，这就是织毯业，主要兴盛于土耳其安那托利亚地区。
+  mentions: 1
+  status: candidate
+  figures: []
+- name: 人力车
+  name_en: ''
+  names_in_text:
+  - 人力车
+  type_hint: work
+  hint_by:
+  - 图版图15.05
+  segments: []
+  lines:
+  - 296
+  sample_sentence: 人力车，日本，1890 年左右。
+  mentions: 1
+  status: candidate
+  figures:
+  - 图15.05
+- name: 人弗里德里希·海因里希·卡尔
+  name_en: Friedrich Heinrich Carls
+  names_in_text:
+  - 人弗里德里希·海因里希·卡尔
+  - Friedrich Heinrich Carls
+  type_hint: person
+  hint_by:
+  - 中文名+括号英文名+生卒年1808—1894
+  segments:
+  - c15.s04.p06
+  lines:
+  - 246
+  sample_sentence: 除了里约热内卢之外，还有一个印刷和商业艺术中心，这就是巴西北部的累西腓。
+  mentions: 1
+  status: candidate
+  figures: []
+- name: 伊兹密尔地区
+  name_en: ''
+  names_in_text:
+  - 伊兹密尔地区
+  type_hint: place
+  hint_by:
+  - 地名后缀「地区」
+  segments:
+  - c15.s15.p10
+  lines:
+  - 467
+  sample_sentence: 有一个产业在奥斯曼帝国非常兴旺发达，而且在与欧洲的竞争中占据上风，这就是织毯业，主要兴盛于土耳其安那托利亚地区。
+  mentions: 1
+  status: candidate
+  figures: []
+- name: 伊格纳西奥·甘布里多
+  name_en: ''
+  names_in_text:
+  - 伊格纳西奥·甘布里多
+  type_hint: work
+  hint_by:
+  - 图版图15.01
+  segments: []
+  lines:
+  - 33
+  sample_sentence: 伊格纳西奥·甘布里多，《墨西哥专辑》，扉页，1849 年。
+  mentions: 1
+  status: candidate
+  figures:
+  - 图15.01
+- name: 何塞·瓜达卢普·波萨达
+  name_en: ''
+  names_in_text:
+  - 何塞·瓜达卢普·波萨达
+  type_hint: work
+  hint_by:
+  - 图版图15.02
+  segments: []
+  lines:
+  - 216
+  sample_sentence: 何塞·瓜达卢普·波萨达，1 号，封面，1910 年左右。
+  mentions: 1
+  status: candidate
+  figures:
+  - 图15.02
+- name: 例如福泽谕吉
+  name_en: Fukuzawa Yukichi
+  names_in_text:
+  - 例如福泽谕吉
+  - Fukuzawa Yukichi
+  type_hint: person
+  hint_by:
+  - 中文名+括号英文名+生卒年1835—1901
+  segments:
+  - c15.s07.p03
+  lines:
+  - 283
+  sample_sentence: 一旦和美国建立了贸易，日本人也就开始与其他国家有生意往来了。
+  mentions: 1
+  status: candidate
+  figures: []
+- name: 例如纳富介次郎
+  name_en: Notomi Kaijiro
+  names_in_text:
+  - 例如纳富介次郎
+  - Notomi Kaijiro
+  type_hint: person
+  hint_by:
+  - 中文名+括号英文名+生卒年1844—1918
+  segments:
+  - c15.s07.p12
+  lines:
+  - 308
+  sample_sentence: 教授设计的学校也纷纷建立起来，例如纳富介次郎（Notomi Kaijiro, 1844—1918年）建立的金沢工业学校，而纳富介次郎则被认为是日本第一代设计教育
+  mentions: 1
+  status: candidate
+  figures: []
+- name: 促进工业
+  name_en: ''
+  names_in_text:
+  - 促进工业
+  type_hint: procedure
+  hint_by:
+  - 词尾「工业」
+  segments:
+  - c15.s07.p10
+  lines:
+  - 304
+  sample_sentence: 循着对西方的最初体验，日本人试图培植一 种艺术教育体制，可以让学生设计出他们在其他国家看到的那种复杂的产品。
+  mentions: 1
+  status: candidate
+  figures: []
+- name: 信贷体系
+  name_en: ''
+  names_in_text:
+  - 信贷体系
+  type_hint: term
+  hint_by:
+  - 词尾「体系」
+  segments:
+  - c15.s07.p02
+  lines:
+  - 281
+  sample_sentence: 江户时代的科技远逊于欧洲，但日本经济却有着活跃的市场和能够促进国内贸易的信贷体系。
+  mentions: 1
+  status: candidate
+  figures: []
+- name: 偏远地区
+  name_en: ''
+  names_in_text:
+  - 偏远地区
+  type_hint: place
+  hint_by:
+  - 地名后缀「地区」
+  segments:
+  - c15.s01.p07
+  lines:
+  - 21
+  sample_sentence: 最典型的殖民地工业企业是奥夫拉赫（obraje），这种工厂可以雇佣几百名工人。
+  mentions: 1
+  status: candidate
+  figures: []
+- name: 农工商部
+  name_en: ''
+  names_in_text:
+  - 农工商部
+  type_hint: term
+  hint_by:
+  - 引号内术语
+  segments:
+  - c15.s11.p13
+  lines:
+  - 394
+  sample_sentence: 外国工厂让中国人了解了西方的生产方式，并促使少数中国企业家建立起自己的企业，它们的出现也促使清政府更加重视工业化。
+  mentions: 1
+  status: candidate
+  figures: []
+- name: 力地吸取欧洲技术
+  name_en: ''
+  names_in_text:
+  - 力地吸取欧洲技术
+  type_hint: procedure
+  hint_by:
+  - 词尾「技术」
+  segments:
+  - c15.s15.p03
+  lines:
+  - 446
+  sample_sentence: 奥斯曼帝国的一个行业在不遗余力地吸取欧洲技术和生产实践经验，这个行业就是军事。
+  mentions: 1
+  status: candidate
+  figures: []
+- name: 加重视工业
+  name_en: ''
+  names_in_text:
+  - 加重视工业
+  type_hint: procedure
+  hint_by:
+  - 词尾「工业」
+  segments:
+  - c15.s11.p13
+  lines:
+  - 394
+  sample_sentence: 外国工厂让中国人了解了西方的生产方式，并促使少数中国企业家建立起自己的企业，它们的出现也促使清政府更加重视工业化。
+  mentions: 1
+  status: candidate
+  figures: []
+- name: 包括著名画家曼努埃尔·马约尔
+  name_en: Manuel Mayol
+  names_in_text:
+  - 包括著名画家曼努埃尔·马约尔
+  - Manuel Mayol
+  type_hint: person
+  hint_by:
+  - 中文名+括号英文名+生卒年1865—1929
+  segments:
+  - c15.s05.p06
+  lines:
+  - 269
+  sample_sentence: Caretas）的发行要晚得多，初刊于1898年。
+  mentions: 1
+  status: candidate
+  figures: []
+- name: 华托
+  name_en: Watteau
+  names_in_text:
+  - 华托
+  - Watteau
+  type_hint: term
+  hint_by:
+  - 中文名+括号英文名
+  segments:
+  - c15.s06.p02
+  lines:
+  - 275
+  sample_sentence: 画家们搜尽西方美术史，只为获得一些图像，用以创作可转化为平版印刷商标的图画。
+  mentions: 1
+  status: candidate
+  figures: []
+- name: 南京南洋劝业会
+  name_en: ''
+  names_in_text:
+  - 南京南洋劝业会
+  type_hint: term
+  hint_by:
+  - 引号内术语
+  segments:
+  - c15.s11.p13
+  lines:
+  - 394
+  sample_sentence: 外国工厂让中国人了解了西方的生产方式，并促使少数中国企业家建立起自己的企业，它们的出现也促使清政府更加重视工业化。
+  mentions: 1
+  status: candidate
+  figures: []
+- name: 卡尔·格特
+  name_en: Karl Gerth
+  names_in_text:
+  - 卡尔·格特
+  - Karl Gerth
+  type_hint: person
+  hint_by:
+  - 中文名+括号英文名
+  segments:
+  - c15.s19.p03
+  lines:
+  - 550
+  sample_sentence: First Design Educator of Modern Japan）专注于研究日本重要的设计教育家。
+  mentions: 1
+  status: candidate
+  figures: []
+- name: 印刷技术
+  name_en: ''
+  names_in_text:
+  - 印刷技术
+  type_hint: procedure
+  hint_by:
+  - 词尾「技术」
+  segments:
+  - c15.s09.p07
+  lines:
+  - 362
+  sample_sentence: 1877年，意大利印刷商基奥索内(Chiossone)用蚀刻铜版印出一张1日元钞票，这成为铜版书籍插图的先声。
+  mentions: 1
+  status: candidate
+  figures: []
+- name: 印刷文化
+  name_en: ''
+  names_in_text:
+  - 印刷文化
+  type_hint: procedure
+  hint_by:
+  - 词尾「文化」
+  segments:
+  - c15.s19.p04
+  lines:
+  - 552
+  sample_sentence: Mexico; Luisa Martínez Leal, “La Tipografia Mexicana de la Era Industrial,” in M
+  mentions: 1
+  status: candidate
+  figures: []
+- name: 历史学家丹尼尔·布尔斯廷
+  name_en: Daniel Boorstin
+  names_in_text:
+  - 历史学家丹尼尔·布尔斯廷
+  - Daniel Boorstin
+  type_hint: person
+  hint_by:
+  - 中文名+括号英文名
+  segments:
+  - c15.s01.p01
+  lines:
+  - 9
+  sample_sentence: 19世纪后期，在欧洲和美国出现的工业文明制造出一种“世界中心”和世界其他地区之间的分野；“中心”是由快速工业化的国家组成的，这些国家出现了中产阶级消费文化。
+  mentions: 1
+  status: candidate
+  figures: []
+- name: 历史学家伊丽莎白·弗赖尔森
+  name_en: Elizabeth Frierson
+  names_in_text:
+  - 历史学家伊丽莎白·弗赖尔森
+  - Elizabeth Frierson
+  type_hint: person
+  hint_by:
+  - 中文名+括号英文名
+  segments:
+  - c15.s16.p12
+  lines:
+  - 532
+  sample_sentence: 在所有批量刊发的出版物中，廉价的妇女画报非常流行，例如《女子公报》（Hanimlara Mahsus Gazette）。
+  mentions: 1
+  status: candidate
+  figures: []
+- name: 历史学家卡尔·格特
+  name_en: Carl Gerth
+  names_in_text:
+  - 历史学家卡尔·格特
+  - Carl Gerth
+  type_hint: person
+  hint_by:
+  - 中文名+括号英文名
+  segments:
+  - c15.s11.p04
+  lines:
+  - 376
+  sample_sentence: 国外产品和西洋技术也经由通商口岸进入中国，这些口岸沿中国海岸连成一线，并将中国的主要河流连接起来。
+  mentions: 1
+  status: candidate
+  figures: []
+- name: 历史学家约翰·克拉克
+  name_en: John Clark
+  names_in_text:
+  - 历史学家约翰·克拉克
+  - John Clark
+  type_hint: person
+  hint_by:
+  - 中文名+括号英文名
+  segments:
+  - c15.s09.p08
+  lines:
+  - 364
+  sample_sentence: 始于1895年的《太阳》（Taiyo）是杂志中的典范，其插图完全采用横断面木版印刷，但最终被照相平版印刷所取代。
+  mentions: 1
+  status: candidate
+  figures: []
+- name: 原工业化
+  name_en: ''
+  names_in_text:
+  - 原工业化
+  type_hint: term
+  hint_by:
+  - 引号内术语
+  segments:
+  - c15.s19.p01
+  lines:
+  - 546
+  sample_sentence: 目前对“原工业化”的确切含义没有一致意见，因此没有关于这种现象的正史。
+  mentions: 1
+  status: candidate
+  figures: []
+- name: 去发展现代技术
+  name_en: ''
+  names_in_text:
+  - 去发展现代技术
+  type_hint: procedure
+  hint_by:
+  - 词尾「技术」
+  segments:
+  - c15.s07.p02
+  lines:
+  - 281
+  sample_sentence: 江户时代的科技远逊于欧洲，但日本经济却有着活跃的市场和能够促进国内贸易的信贷体系。
+  mentions: 1
+  status: candidate
+  figures: []
+- name: 史密斯
+  name_en: Thomas C. Smith
+  names_in_text:
+  - 史密斯
+  - Thomas C. Smith
+  type_hint: person
+  hint_by:
+  - 中文名+括号英文名
+  segments:
+  - c15.s19.p02
+  lines:
+  - 548
+  sample_sentence: Material Culture）中解决了与商品生产和消费有关的具体问题。
+  mentions: 1
+  status: candidate
+  figures: []
+- name: 各主要工业
+  name_en: ''
+  names_in_text:
+  - 各主要工业
+  type_hint: procedure
+  hint_by:
+  - 词尾「工业」
+  segments:
+  - c15.s01.p04
+  lines:
+  - 15
+  sample_sentence: 外国政府和公司对于拉美的现代化进程举足轻重，尽管它们直到1870年左右才开始在这一地区投资。
+  mentions: 1
+  status: candidate
+  figures: []
+- name: 后宫女眷
+  name_en: ''
+  names_in_text:
+  - 后宫女眷
+  type_hint: term
+  hint_by:
+  - 引号内术语
+  segments:
+  - c15.s15.p11
+  lines:
+  - 469
+  sample_sentence: 土耳其有工业化的各种发端，有翻译、印刷和出版外国作家作品的活跃的文化氛围，土耳其人还是不得不去适应西方人眼中那种模式化形象，西方人怀着东方主义心态，认为他们是非
+  mentions: 1
+  status: candidate
+  figures: []
+- name: 吸纳尔吉尔（水烟管）的男子
+  name_en: ''
+  names_in_text:
+  - 吸纳尔吉尔（水烟管）的男子
+  type_hint: work
+  hint_by:
+  - 图版图15.09
+  segments: []
+  lines:
+  - 464
+  sample_sentence: 吸纳尔吉尔（水烟管）的男子，1900 年左右。版权信息：Library of Congress, LC-M32-1310
+  mentions: 1
+  status: candidate
+  figures:
+  - 图15.09
+- name: 员们一致追求工业
+  name_en: ''
+  names_in_text:
+  - 员们一致追求工业
+  type_hint: procedure
+  hint_by:
+  - 词尾「工业」
+  segments:
+  - c15.s07.p05
+  lines:
+  - 287
+  sample_sentence: 日本之所以能够实现快速工业化是由于这样几个原因：首先，各部官员们一致追求工业化目标。
+  mentions: 1
+  status: candidate
+  figures: []
+- name: 唐纳德·奎塔特
+  name_en: Donald Quataert
+  names_in_text:
+  - 唐纳德·奎塔特
+  - Donald Quataert
+  type_hint: person
+  hint_by:
+  - 中文名+括号英文名
+  segments:
+  - c15.s19.p03
+  lines:
+  - 550
+  sample_sentence: First Design Educator of Modern Japan）专注于研究日本重要的设计教育家。
+  mentions: 1
+  status: candidate
+  figures: []
+- name: 商业文化
+  name_en: ''
+  names_in_text:
+  - 商业文化
+  type_hint: procedure
+  hint_by:
+  - 词尾「文化」
+  segments:
+  - c15.s14.p03
+  lines:
+  - 436
+  sample_sentence: 港岛的制造业如火如荼，这鼓励了商业文化的繁荣。
+  mentions: 1
+  status: candidate
+  figures: []
+- name: 国外技术
+  name_en: ''
+  names_in_text:
+  - 国外技术
+  type_hint: procedure
+  hint_by:
+  - 词尾「技术」
+  segments:
+  - c15.s11.p05
+  lines:
+  - 378
+  sample_sentence: 中国对国外技术择而用之，以图成为工业发达的国家，但洋货的泛滥还是使一些小的产业消亡了。
+  mentions: 1
+  status: candidate
+  figures: []
+- name: 国民工业
+  name_en: ''
+  names_in_text:
+  - 国民工业
+  type_hint: procedure
+  hint_by:
+  - 词尾「工业」
+  segments:
+  - c15.s11.p10
+  lines:
+  - 388
+  sample_sentence: 这种局面在80年代末开始改变。
+  mentions: 1
+  status: candidate
+  figures: []
+- name: 城乡文化
+  name_en: ''
+  names_in_text:
+  - 城乡文化
+  type_hint: procedure
+  hint_by:
+  - 词尾「文化」
+  segments:
+  - c15.s04.p05
+  lines:
+  - 244
+  sample_sentence: 继《图画周刊》之后，弗洛伊斯又启动了 其他几种画报，包括1876年至1878年之间发行的《巴西画刊》（Ilustracao Brasileira），以及他在18
+  mentions: 1
+  status: candidate
+  figures: []
+- name: 塞缪尔·莫尔斯
+  name_en: Samuel Morse
+  names_in_text:
+  - 塞缪尔·莫尔斯
+  - Samuel Morse
+  type_hint: person
+  hint_by:
+  - 中文名+括号英文名
+  segments:
+  - c15.s15.p05
+  lines:
+  - 450
+  sample_sentence: 在克里米亚战争中，英国人和法国人将塞缪尔·莫尔斯（Samuel Morse）发明的电报带入奥斯曼帝国，以尽快将战时新闻传至欧洲。
+  mentions: 1
+  status: candidate
+  figures: []
+- name: 墨西哥人伊格纳西奥·甘布里多
+  name_en: Ignacio Cumplido
+  names_in_text:
+  - 墨西哥人伊格纳西奥·甘布里多
+  - Ignacio Cumplido
+  type_hint: person
+  hint_by:
+  - 中文名+括号英文名+生卒年1811—1887
+  segments:
+  - c15.s03.p02
+  lines:
+  - 41
+  sample_sentence: 墨西哥人伊格纳西奥·甘布里多（Ignacio Cumplido, 1811—1887年）见证了这些服务于城市客户的印刷商的方法和品位。
+  mentions: 1
+  status: candidate
+  figures: []
+- name: 外国工业
+  name_en: ''
+  names_in_text:
+  - 外国工业
+  type_hint: procedure
+  hint_by:
+  - 词尾「工业」
+  segments:
+  - c15.s11.p12
+  lines:
+  - 392
+  sample_sentence: 中日战争的后果之一是签订于1895年的《马关条约》。
+  mentions: 1
+  status: candidate
+  figures: []
+- name: 多次工业
+  name_en: ''
+  names_in_text:
+  - 多次工业
+  type_hint: procedure
+  hint_by:
+  - 词尾「工业」
+  segments:
+  - c15.s07.p09
+  lines:
+  - 302
+  sample_sentence: 日本人学习西方的主要渠道之一是通过参加国际博览会。
+  mentions: 1
+  status: candidate
+  figures: []
+- name: 大中型工业
+  name_en: ''
+  names_in_text:
+  - 大中型工业
+  type_hint: procedure
+  hint_by:
+  - 词尾「工业」
+  segments:
+  - c15.s01.p08
+  lines:
+  - 23
+  sample_sentence: 有些工厂生产供小规模农业使用的马车，而其他工厂则生产陶器、瓷器和玻璃，其主要购买者是下层民众以及19世纪后期出现的中产阶级。
+  mentions: 1
+  status: candidate
+  figures: []
+- name: 大正时期
+  name_en: ''
+  names_in_text:
+  - 大正时期
+  type_hint: term
+  hint_by:
+  - 词尾「时期」
+  segments:
+  - c15.s14.p03
+  lines:
+  - 436
+  sample_sentence: 港岛的制造业如火如荼，这鼓励了商业文化的繁荣。
+  mentions: 1
+  status: candidate
+  figures: []
+- name: 头骨
+  name_en: ''
+  names_in_text:
+  - 头骨
+  type_hint: term
+  hint_by:
+  - 引号内术语
+  segments:
+  - c15.s03.p06
+  lines:
+  - 49
+  sample_sentence: 波萨达的创作生涯主要是在安东尼奥·贝内加斯·阿罗约（Antonio Vanegas Arroyo, 1850—1917年）的印刷企业中度过的，这家企业为大众发行
+  mentions: 1
+  status: candidate
+  figures: []
+- name: 奥斯曼工业
+  name_en: ''
+  names_in_text:
+  - 奥斯曼工业
+  type_hint: procedure
+  hint_by:
+  - 词尾「工业」
+  segments:
+  - c15.s15.p01
+  lines:
+  - 442
+  sample_sentence: 到了18世纪后期，奥斯曼工业已举步维艰，并失去了许多国际市场。
+  mentions: 1
+  status: candidate
+  figures: []
+- name: 如宾虚
+  name_en: Ben Hur
+  names_in_text:
+  - 如宾虚
+  - Ben Hur
+  type_hint: person
+  hint_by:
+  - 中文名+括号英文名
+  segments:
+  - c15.s06.p02
+  lines:
+  - 275
+  sample_sentence: 画家们搜尽西方美术史，只为获得一些图像，用以创作可转化为平版印刷商标的图画。
+  mentions: 1
+  status: candidate
+  figures: []
+- name: 威廉·卡斯隆
+  name_en: William Caslon
+  names_in_text:
+  - 威廉·卡斯隆
+  - William Caslon
+  type_hint: person
+  hint_by:
+  - 中文名+括号英文名
+  segments:
+  - c15.s03.p01
+  lines:
+  - 39
+  sample_sentence: 在19世纪，印刷商们拥有印刷厂，并从国外进口字体和装饰图案，但却在拉丁美洲设计出版物。
+  mentions: 1
+  status: candidate
+  figures: []
+- name: 安东尼奥·贝内加斯·阿罗约
+  name_en: Antonio Vanegas Arroyo
+  names_in_text:
+  - 安东尼奥·贝内加斯·阿罗约
+  - Antonio Vanegas Arroyo
+  type_hint: person
+  hint_by:
+  - 中文名+括号英文名+生卒年1850—1917
+  segments:
+  - c15.s03.p06
+  lines:
+  - 49
+  sample_sentence: 波萨达的创作生涯主要是在安东尼奥·贝内加斯·阿罗约（Antonio Vanegas Arroyo, 1850—1917年）的印刷企业中度过的，这家企业为大众发行
+  mentions: 1
+  status: candidate
+  figures: []
+- name: 安藤广重
+  name_en: Utagawa Hiroshige
+  names_in_text:
+  - 安藤广重
+  - Utagawa Hiroshige
+  type_hint: person
+  hint_by:
+  - 中文名+括号英文名+生卒年1797—1858
+  segments:
+  - c15.s08.p01
+  lines:
+  - 318
+  sample_sentence: 在江户时代，木版画是记录日常生活的主要视觉手段。
+  mentions: 1
+  status: candidate
+  figures: []
+- name: 实现快速工业
+  name_en: ''
+  names_in_text:
+  - 实现快速工业
+  type_hint: procedure
+  hint_by:
+  - 词尾「工业」
+  segments:
+  - c15.s07.p01
+  lines:
+  - 279
+  sample_sentence: 在19世纪，除了法国、德国、英国和美国之外，日本是唯一一个实现快速工业化的国家。
+  mentions: 1
+  status: candidate
+  figures: []
+- name: 家到国外研习工业
+  name_en: ''
+  names_in_text:
+  - 家到国外研习工业
+  type_hint: procedure
+  hint_by:
+  - 词尾「工业」
+  segments:
+  - c15.s07.p03
+  lines:
+  - 283
+  sample_sentence: 一旦和美国建立了贸易，日本人也就开始与其他国家有生意往来了。
+  mentions: 1
+  status: candidate
+  figures: []
+- name: 密集工业
+  name_en: ''
+  names_in_text:
+  - 密集工业
+  type_hint: procedure
+  hint_by:
+  - 词尾「工业」
+  segments:
+  - c15.s07.p15
+  lines:
+  - 314
+  sample_sentence: 同时，日本在造船业和武器制造方面也在阔步前进。
+  mentions: 1
+  status: candidate
+  figures: []
+- name: 少重视工业
+  name_en: ''
+  names_in_text:
+  - 少重视工业
+  type_hint: procedure
+  hint_by:
+  - 词尾「工业」
+  segments:
+  - c15.s07.p01
+  lines:
+  - 279
+  sample_sentence: 在19世纪，除了法国、德国、英国和美国之外，日本是唯一一个实现快速工业化的国家。
+  mentions: 1
+  status: candidate
+  figures: []
+- name: 尽管金沢工业
+  name_en: ''
+  names_in_text:
+  - 尽管金沢工业
+  type_hint: procedure
+  hint_by:
+  - 词尾「工业」
+  segments:
+  - c15.s07.p13
+  lines:
+  - 310
+  sample_sentence: 按照设计史家藤田晴彦(Haruhiko Fujita)的观点，该校绘画部专事各类绘画在产品表面上的运用，如植物画和风景画；美术工艺部包括各个分部，如蜡雕、陶绘，
+  mentions: 1
+  status: candidate
+  figures: []
+- name: 工业革命时代
+  name_en: ''
+  names_in_text:
+  - 工业革命时代
+  type_hint: term
+  hint_by:
+  - 词尾「时代」
+  segments:
+  - c15.s19.p03
+  lines:
+  - 550
+  sample_sentence: First Design Educator of Modern Japan）专注于研究日本重要的设计教育家。
+  mentions: 1
+  status: candidate
+  figures: []
+- name: 工艺技术学校
+  name_en: Majma’-e Dar-al-Sanayeh
+  names_in_text:
+  - 工艺技术学校
+  - Majma’-e Dar-al-Sanayeh
+  type_hint: term
+  hint_by:
+  - 中文名+括号英文名
+  segments:
+  - c15.s17.p01
+  lines:
+  - 538
+  sample_sentence: 波斯的现代化始于19世纪中叶恺加王朝的纳歇尔-丁国王统治时期。
+  mentions: 1
+  status: candidate
+  figures: []
+- name: 巴黎
+  name_en: ''
+  names_in_text:
+  - 巴黎
+  type_hint: term
+  hint_by:
+  - 引号内术语
+  segments:
+  - c15.s05.p02
+  lines:
+  - 254
+  sample_sentence: 1900年，一场为宣传品牌为“巴黎”的阿根廷香烟的全国海报设计大赛成功举办之后，一位名叫曼努埃尔·马格瑞特（Manuel Malagrida, 1864—194
+  mentions: 1
+  status: candidate
+  figures: []
+- name: 年明治时代
+  name_en: ''
+  names_in_text:
+  - 年明治时代
+  type_hint: term
+  hint_by:
+  - 词尾「时代」
+  segments:
+  - c15.s09.p07
+  lines:
+  - 362
+  sample_sentence: 1877年，意大利印刷商基奥索内(Chiossone)用蚀刻铜版印出一张1日元钞票，这成为铜版书籍插图的先声。
+  mentions: 1
+  status: candidate
+  figures: []
+- name: 廉价工业
+  name_en: ''
+  names_in_text:
+  - 廉价工业
+  type_hint: procedure
+  hint_by:
+  - 词尾「工业」
+  segments:
+  - c15.s17.p01
+  lines:
+  - 538
+  sample_sentence: 波斯的现代化始于19世纪中叶恺加王朝的纳歇尔-丁国王统治时期。
+  mentions: 1
+  status: candidate
+  figures: []
+- name: 建立科技化工业
+  name_en: ''
+  names_in_text:
+  - 建立科技化工业
+  type_hint: procedure
+  hint_by:
+  - 词尾「工业」
+  segments:
+  - c15.s01.p01
+  lines:
+  - 9
+  sample_sentence: 19世纪后期，在欧洲和美国出现的工业文明制造出一种“世界中心”和世界其他地区之间的分野；“中心”是由快速工业化的国家组成的，这些国家出现了中产阶级消费文化。
+  mentions: 1
+  status: candidate
+  figures: []
+- name: 引进技术
+  name_en: ''
+  names_in_text:
+  - 引进技术
+  type_hint: procedure
+  hint_by:
+  - 词尾「技术」
+  segments:
+  - c15.s07.p15
+  lines:
+  - 314
+  sample_sentence: 同时，日本在造船业和武器制造方面也在阔步前进。
+  mentions: 1
+  status: candidate
+  figures: []
+- name: 弗兰斯·哈尔斯
+  name_en: Franz Hals
+  names_in_text:
+  - 弗兰斯·哈尔斯
+  - Franz Hals
+  type_hint: person
+  hint_by:
+  - 中文名+括号英文名
+  segments:
+  - c15.s06.p02
+  lines:
+  - 275
+  sample_sentence: 画家们搜尽西方美术史，只为获得一些图像，用以创作可转化为平版印刷商标的图画。
+  mentions: 1
+  status: candidate
+  figures: []
+- name: 弗朗西斯科·德·保拉·布里托
+  name_en: Francisco de Paula Brito
+  names_in_text:
+  - 弗朗西斯科·德·保拉·布里托
+  - Francisco de Paula Brito
+  type_hint: person
+  hint_by:
+  - 中文名+括号英文名+生卒年1809—1861
+  segments:
+  - c15.s04.p03
+  lines:
+  - 240
+  sample_sentence: '弗朗西斯科·德·保拉·布里托（Francisco de Paula Brito, 1809—1861 年）原先是 Impressão 或 Tipografia '
+  mentions: 1
+  status: candidate
+  figures: []
+- name: 快速工业
+  name_en: ''
+  names_in_text:
+  - 快速工业
+  type_hint: procedure
+  hint_by:
+  - 词尾「工业」
+  segments:
+  - c15.s01.p01
+  lines:
+  - 9
+  sample_sentence: 19世纪后期，在欧洲和美国出现的工业文明制造出一种“世界中心”和世界其他地区之间的分野；“中心”是由快速工业化的国家组成的，这些国家出现了中产阶级消费文化。
+  mentions: 1
+  status: candidate
+  figures: []
+- name: 总统
+  name_en: ''
+  names_in_text:
+  - 总统
+  type_hint: term
+  hint_by:
+  - 引号内术语
+  segments:
+  - c15.s11.p13
+  lines:
+  - 394
+  sample_sentence: 外国工厂让中国人了解了西方的生产方式，并促使少数中国企业家建立起自己的企业，它们的出现也促使清政府更加重视工业化。
+  mentions: 1
+  status: candidate
+  figures: []
+- name: 意大利印刷商基奥索内
+  name_en: Chiossone
+  names_in_text:
+  - 意大利印刷商基奥索内
+  - Chiossone
+  type_hint: term
+  hint_by:
+  - 中文名+括号英文名
+  segments:
+  - c15.s09.p07
+  lines:
+  - 362
+  sample_sentence: 1877年，意大利印刷商基奥索内(Chiossone)用蚀刻铜版印出一张1日元钞票，这成为铜版书籍插图的先声。
+  mentions: 1
+  status: candidate
+  figures: []
+- name: 戈德利
+  name_en: Michael R. Godley
+  names_in_text:
+  - 戈德利
+  - Michael R. Godley
+  type_hint: person
+  hint_by:
+  - 中文名+括号英文名
+  segments:
+  - c15.s19.p03
+  lines:
+  - 550
+  sample_sentence: First Design Educator of Modern Japan）专注于研究日本重要的设计教育家。
+  mentions: 1
+  status: candidate
+  figures: []
+- name: 扩展使得城市文化
+  name_en: ''
+  names_in_text:
+  - 扩展使得城市文化
+  type_hint: procedure
+  hint_by:
+  - 词尾「文化」
+  segments:
+  - c15.s12.p01
+  lines:
+  - 398
+  sample_sentence: 19世纪，识字人口的增加和大规模印刷的扩展使得城市文化能够向乡村地区蔓延。
+  mentions: 1
+  status: candidate
+  figures: []
+- name: 拉斐尔·曼德斯·德·卡瓦略
+  name_en: Rafael Mendes de Carvalho
+  names_in_text:
+  - 拉斐尔·曼德斯·德·卡瓦略
+  - Rafael Mendes de Carvalho
+  type_hint: person
+  hint_by:
+  - 中文名+括号英文名+生卒年1817—1870
+  segments:
+  - c15.s04.p04
+  lines:
+  - 242
+  sample_sentence: 出生于德国的艺术家恩里克·弗洛伊斯（Henrique Fleuiss, 1824—1882年）是19世纪后期另一位重要的出版商、平面艺术家和美术指导。
+  mentions: 1
+  status: candidate
+  figures: []
+- name: 拉美地区
+  name_en: ''
+  names_in_text:
+  - 拉美地区
+  type_hint: place
+  hint_by:
+  - 地名后缀「地区」
+  segments:
+  - c15.s01.p04
+  lines:
+  - 15
+  sample_sentence: 外国政府和公司对于拉美的现代化进程举足轻重，尽管它们直到1870年左右才开始在这一地区投资。
+  mentions: 1
+  status: candidate
+  figures: []
+- name: 按照设计史家藤田晴彦
+  name_en: Haruhiko Fujita
+  names_in_text:
+  - 按照设计史家藤田晴彦
+  - Haruhiko Fujita
+  type_hint: person
+  hint_by:
+  - 中文名+括号英文名
+  segments:
+  - c15.s07.p13
+  lines:
+  - 310
+  sample_sentence: 按照设计史家藤田晴彦(Haruhiko Fujita)的观点，该校绘画部专事各类绘画在产品表面上的运用，如植物画和风景画；美术工艺部包括各个分部，如蜡雕、陶绘，
+  mentions: 1
+  status: candidate
+  figures: []
+- name: 掌握平版印刷技术
+  name_en: ''
+  names_in_text:
+  - 掌握平版印刷技术
+  type_hint: procedure
+  hint_by:
+  - 词尾「技术」
+  segments:
+  - c15.s19.p01
+  lines:
+  - 546
+  sample_sentence: 目前对“原工业化”的确切含义没有一致意见，因此没有关于这种现象的正史。
+  mentions: 1
+  status: candidate
+  figures: []
+- name: 提倡重工业
+  name_en: ''
+  names_in_text:
+  - 提倡重工业
+  type_hint: procedure
+  hint_by:
+  - 词尾「工业」
+  segments:
+  - c15.s07.p05
+  lines:
+  - 287
+  sample_sentence: 日本之所以能够实现快速工业化是由于这样几个原因：首先，各部官员们一致追求工业化目标。
+  mentions: 1
+  status: candidate
+  figures: []
+- name: 提埃坡罗
+  name_en: Tiepolo
+  names_in_text:
+  - 提埃坡罗
+  - Tiepolo
+  type_hint: term
+  hint_by:
+  - 中文名+括号英文名
+  segments:
+  - c15.s06.p02
+  lines:
+  - 275
+  sample_sentence: 画家们搜尽西方美术史，只为获得一些图像，用以创作可转化为平版印刷商标的图画。
+  mentions: 1
+  status: candidate
+  figures: []
+- name: 政府仍旧抵制技术
+  name_en: ''
+  names_in_text:
+  - 政府仍旧抵制技术
+  type_hint: procedure
+  hint_by:
+  - 词尾「技术」
+  segments:
+  - c15.s11.p05
+  lines:
+  - 378
+  sample_sentence: 中国对国外技术择而用之，以图成为工业发达的国家，但洋货的泛滥还是使一些小的产业消亡了。
+  mentions: 1
+  status: candidate
+  figures: []
+- name: 政府工业
+  name_en: ''
+  names_in_text:
+  - 政府工业
+  type_hint: procedure
+  hint_by:
+  - 词尾「工业」
+  segments:
+  - c15.s07.p09
+  lines:
+  - 302
+  sample_sentence: 日本人学习西方的主要渠道之一是通过参加国际博览会。
+  mentions: 1
+  status: candidate
+  figures: []
+- name: 斯科特·米尼克
+  name_en: Scott Minick
+  names_in_text:
+  - 斯科特·米尼克
+  - Scott Minick
+  type_hint: person
+  hint_by:
+  - 中文名+括号英文名
+  segments:
+  - c15.s19.p04
+  lines:
+  - 552
+  sample_sentence: Mexico; Luisa Martínez Leal, “La Tipografia Mexicana de la Era Industrial,” in M
+  mentions: 1
+  status: candidate
+  figures: []
+- name: 新技术
+  name_en: ''
+  names_in_text:
+  - 新技术
+  type_hint: procedure
+  hint_by:
+  - 词尾「技术」
+  segments:
+  - c15.s08.p06
+  lines:
+  - 328
+  sample_sentence: 作为一种教育类图像，这幅版画向日本人展现了西方社会的许多东西。
+  mentions: 1
+  status: candidate
+  figures: []
+- name: 日本人也想要工业
+  name_en: ''
+  names_in_text:
+  - 日本人也想要工业
+  type_hint: procedure
+  hint_by:
+  - 词尾「工业」
+  segments:
+  - c15.s01.p01
+  lines:
+  - 9
+  sample_sentence: 19世纪后期，在欧洲和美国出现的工业文明制造出一种“世界中心”和世界其他地区之间的分野；“中心”是由快速工业化的国家组成的，这些国家出现了中产阶级消费文化。
+  mentions: 1
+  status: candidate
+  figures: []
+- name: 日本印刷文化
+  name_en: ''
+  names_in_text:
+  - 日本印刷文化
+  type_hint: procedure
+  hint_by:
+  - 词尾「文化」
+  segments:
+  - c15.s19.p04
+  lines:
+  - 552
+  sample_sentence: Mexico; Luisa Martínez Leal, “La Tipografia Mexicana de la Era Industrial,” in M
+  mentions: 1
+  status: candidate
+  figures: []
+- name: 早期日本工业
+  name_en: ''
+  names_in_text:
+  - 早期日本工业
+  type_hint: procedure
+  hint_by:
+  - 词尾「工业」
+  segments:
+  - c15.s19.p02
+  lines:
+  - 548
+  sample_sentence: Material Culture）中解决了与商品生产和消费有关的具体问题。
+  mentions: 1
+  status: candidate
+  figures: []
+- name: 春彦藤田
+  name_en: Haruhiko Fujita
+  names_in_text:
+  - 春彦藤田
+  - Haruhiko Fujita
+  type_hint: person
+  hint_by:
+  - 中文名+括号英文名
+  segments:
+  - c15.s19.p02
+  lines:
+  - 548
+  sample_sentence: Material Culture）中解决了与商品生产和消费有关的具体问题。
+  mentions: 1
+  status: candidate
+  figures: []
+- name: 月份牌之王
+  name_en: ''
+  names_in_text:
+  - 月份牌之王
+  type_hint: term
+  hint_by:
+  - 引号内术语
+  segments:
+  - c15.s14.p03
+  lines:
+  - 436
+  sample_sentence: 港岛的制造业如火如荼，这鼓励了商业文化的繁荣。
+  mentions: 1
+  status: candidate
+  figures: []
+- name: 桑顿
+  name_en: Richard S. Thornton
+  names_in_text:
+  - 桑顿
+  - Richard S. Thornton
+  type_hint: person
+  hint_by:
+  - 中文名+括号英文名
+  segments:
+  - c15.s19.p04
+  lines:
+  - 552
+  sample_sentence: Mexico; Luisa Martínez Leal, “La Tipografia Mexicana de la Era Industrial,” in M
+  mentions: 1
+  status: candidate
+  figures: []
+- name: 横滨地区
+  name_en: ''
+  names_in_text:
+  - 横滨地区
+  type_hint: place
+  hint_by:
+  - 地名后缀「地区」
+  segments:
+  - c15.s08.p05
+  lines:
+  - 326
+  sample_sentence: 版画还充当了向日本人介绍西方风俗习惯的手段。
+  mentions: 1
+  status: candidate
+  figures: []
+- name: 欧内斯特·梅杰
+  name_en: Ernest Major
+  names_in_text:
+  - 欧内斯特·梅杰
+  - Ernest Major
+  type_hint: person
+  hint_by:
+  - 中文名+括号英文名+生卒年1841—1908
+  segments:
+  - c15.s12.p02
+  lines:
+  - 400
+  sample_sentence: 1872年，来自英国的弗雷德里克·梅杰(Frederick,生卒年不详)和欧内斯特·梅杰(Ernest Major,1841—1908年）兄弟与中国员工一同创立
+  mentions: 1
+  status: candidate
+  figures: []
+- name: 殖民地工业
+  name_en: ''
+  names_in_text:
+  - 殖民地工业
+  type_hint: procedure
+  hint_by:
+  - 词尾「工业」
+  segments:
+  - c15.s01.p07
+  lines:
+  - 21
+  sample_sentence: 最典型的殖民地工业企业是奥夫拉赫（obraje），这种工厂可以雇佣几百名工人。
+  mentions: 1
+  status: candidate
+  figures: []
+- name: 沿海地区
+  name_en: ''
+  names_in_text:
+  - 沿海地区
+  type_hint: place
+  hint_by:
+  - 地名后缀「地区」
+  segments:
+  - c15.s01.p03
+  lines:
+  - 13
+  sample_sentence: 这些前殖民地的独立运动与其脆弱的经济状况形成鲜明的对照，尤其是在19世纪上半叶。
+  mentions: 1
+  status: candidate
+  figures: []
+- name: 法兰兹·冯·斯托克
+  name_en: Franz von Stuck
+  names_in_text:
+  - 法兰兹·冯·斯托克
+  - Franz von Stuck
+  type_hint: person
+  hint_by:
+  - 中文名+括号英文名
+  segments:
+  - c15.s03.p07
+  lines:
+  - 51
+  sample_sentence: 胡里奥·鲁拉斯(Julio Ruelas, 1870—1907年)采取了另一种画插图的方式。
+  mentions: 1
+  status: candidate
+  figures: []
+- name: 派卡里克
+  name_en: Julia Meech-Pekarik
+  names_in_text:
+  - 派卡里克
+  - Julia Meech-Pekarik
+  type_hint: person
+  hint_by:
+  - 中文名+括号英文名
+  segments:
+  - c15.s19.p04
+  lines:
+  - 552
+  sample_sentence: Mexico; Luisa Martínez Leal, “La Tipografia Mexicana de la Era Industrial,” in M
+  mentions: 1
+  status: candidate
+  figures: []
+- name: 浮世绘
+  name_en: ''
+  names_in_text:
+  - 浮世绘
+  type_hint: term
+  hint_by:
+  - 引号内术语
+  segments:
+  - c15.s08.p01
+  lines:
+  - 318
+  sample_sentence: 在江户时代，木版画是记录日常生活的主要视觉手段。
+  mentions: 1
+  status: candidate
+  figures: []
+- name: 消费群落
+  name_en: ''
+  names_in_text:
+  - 消费群落
+  type_hint: term
+  hint_by:
+  - 引号内术语
+  segments:
+  - c15.s01.p01
+  lines:
+  - 9
+  sample_sentence: 19世纪后期，在欧洲和美国出现的工业文明制造出一种“世界中心”和世界其他地区之间的分野；“中心”是由快速工业化的国家组成的，这些国家出现了中产阶级消费文化。
+  mentions: 1
+  status: candidate
+  figures: []
+- name: 清亡后消费文化
+  name_en: ''
+  names_in_text:
+  - 清亡后消费文化
+  type_hint: procedure
+  hint_by:
+  - 词尾「文化」
+  segments:
+  - c15.s11.p12
+  lines:
+  - 392
+  sample_sentence: 中日战争的后果之一是签订于1895年的《马关条约》。
+  mentions: 1
+  status: candidate
+  figures: []
+- name: 港岛
+  name_en: ''
+  names_in_text:
+  - 港岛
+  type_hint: place
+  hint_by:
+  - 地名后缀「岛」
+  segments:
+  - c15.s14.p03
+  lines:
+  - 436
+  sample_sentence: 港岛的制造业如火如荼，这鼓励了商业文化的繁荣。
+  mentions: 1
+  status: candidate
+  figures: []
+- name: 灶君
+  name_en: ''
+  names_in_text:
+  - 灶君
+  type_hint: work
+  hint_by:
+  - 图版图15.08
+  segments: []
+  lines:
+  - 426
+  sample_sentence: 灶君，招贴，1920 年左右。
+  mentions: 1
+  status: candidate
+  figures:
+  - 图15.08
+- name: 焦平
+  name_en: Jiao Ping
+  names_in_text:
+  - 焦平
+  - Jiao Ping
+  type_hint: person
+  hint_by:
+  - 中文名+括号英文名
+  segments:
+  - c15.s19.p04
+  lines:
+  - 552
+  sample_sentence: Mexico; Luisa Martínez Leal, “La Tipografia Mexicana de la Era Industrial,” in M
+  mentions: 1
+  status: candidate
+  figures: []
+- name: 照相平版技术
+  name_en: ''
+  names_in_text:
+  - 照相平版技术
+  type_hint: procedure
+  hint_by:
+  - 词尾「技术」
+  segments:
+  - c15.s12.p04
+  lines:
+  - 408
+  sample_sentence: 并开始以照相平版技术印刷中文书籍。
+  mentions: 1
+  status: candidate
+  figures: []
+- name: 物质文化
+  name_en: ''
+  names_in_text:
+  - 物质文化
+  type_hint: procedure
+  hint_by:
+  - 词尾「文化」
+  segments:
+  - c15.s19.p01
+  lines:
+  - 546
+  sample_sentence: 目前对“原工业化”的确切含义没有一致意见，因此没有关于这种现象的正史。
+  mentions: 1
+  status: candidate
+  figures: []
+- name: 玛丽娜·加洛尼
+  name_en: Marina Garone
+  names_in_text:
+  - 玛丽娜·加洛尼
+  - Marina Garone
+  type_hint: person
+  hint_by:
+  - 中文名+括号英文名
+  segments:
+  - c15.s19.p04
+  lines:
+  - 552
+  sample_sentence: Mexico; Luisa Martínez Leal, “La Tipografia Mexicana de la Era Industrial,” in M
+  mentions: 1
+  status: candidate
+  figures: []
+- name: 现代工业
+  name_en: ''
+  names_in_text:
+  - 现代工业
+  type_hint: procedure
+  hint_by:
+  - 词尾「工业」
+  segments:
+  - c15.s11.p05
+  lines:
+  - 378
+  sample_sentence: 中国对国外技术择而用之，以图成为工业发达的国家，但洋货的泛滥还是使一些小的产业消亡了。
+  mentions: 1
+  status: candidate
+  figures: []
+- name: 理查德·弗朗西斯·特里维西克
+  name_en: Richard Francis Trevithick
+  names_in_text:
+  - 理查德·弗朗西斯·特里维西克
+  - Richard Francis Trevithick
+  type_hint: person
+  hint_by:
+  - 中文名+括号英文名+生卒年1845—1913
+  segments:
+  - c15.s07.p04
+  lines:
+  - 285
+  sample_sentence: 第一条铁路线在1872年开通，它往来于东京与横滨之间。
+  mentions: 1
+  status: candidate
+  figures: []
+- name: 理解奥斯曼工业
+  name_en: ''
+  names_in_text:
+  - 理解奥斯曼工业
+  type_hint: procedure
+  hint_by:
+  - 词尾「工业」
+  segments:
+  - c15.s19.p03
+  lines:
+  - 550
+  sample_sentence: First Design Educator of Modern Japan）专注于研究日本重要的设计教育家。
+  mentions: 1
+  status: candidate
+  figures: []
+- name: 生产体系
+  name_en: ''
+  names_in_text:
+  - 生产体系
+  type_hint: term
+  hint_by:
+  - 词尾「体系」
+  segments:
+  - c15.s07.p10
+  lines:
+  - 304
+  sample_sentence: 循着对西方的最初体验，日本人试图培植一 种艺术教育体制，可以让学生设计出他们在其他国家看到的那种复杂的产品。
+  mentions: 1
+  status: candidate
+  figures: []
+- name: 画家桥本桢彦
+  name_en: Hashimoto Sadahide
+  names_in_text:
+  - 画家桥本桢彦
+  - Hashimoto Sadahide
+  type_hint: person
+  hint_by:
+  - 中文名+括号英文名+生卒年1807—1878
+  segments:
+  - c15.s08.p04
+  lines:
+  - 324
+  sample_sentence: 在许多外国人都要光顾的重要港口城市横滨，1860年和1861年期间大约发行了800幅描绘西方人的版画。
+  mentions: 1
+  status: candidate
+  figures: []
+- name: 番付（剧院海报）
+  name_en: ''
+  names_in_text:
+  - 番付（剧院海报）
+  type_hint: work
+  hint_by:
+  - 图版图15.06
+  segments: []
+  lines:
+  - 355
+  sample_sentence: 番付（剧院海报），1815 年。
+  mentions: 1
+  status: candidate
+  figures:
+  - 图15.06
+- name: 盛赞工业
+  name_en: ''
+  names_in_text:
+  - 盛赞工业
+  type_hint: procedure
+  hint_by:
+  - 词尾「工业」
+  segments:
+  - c15.s15.p11
+  lines:
+  - 469
+  sample_sentence: 土耳其有工业化的各种发端，有翻译、印刷和出版外国作家作品的活跃的文化氛围，土耳其人还是不得不去适应西方人眼中那种模式化形象，西方人怀着东方主义心态，认为他们是非
+  mentions: 1
+  status: candidate
+  figures: []
+- name: 直持续到明治时代
+  name_en: ''
+  names_in_text:
+  - 直持续到明治时代
+  type_hint: term
+  hint_by:
+  - 词尾「时代」
+  segments:
+  - c15.s07.p08
+  lines:
+  - 300
+  sample_sentence: 人力车有着三面围闭的座位，安装在车轮之上。
+  mentions: 1
+  status: candidate
+  figures: []
+- name: 研究西方技术
+  name_en: ''
+  names_in_text:
+  - 研究西方技术
+  type_hint: procedure
+  hint_by:
+  - 词尾「技术」
+  segments:
+  - c15.s11.p07
+  lines:
+  - 382
+  sample_sentence: 步冯氏后尘，曾国藩（1811—1872年）试图调和儒家价值观与中国现代化的需求，这实际上是60年代清政府的主要矛盾。
+  mentions: 1
+  status: candidate
+  figures: []
+- name: 福州
+  name_en: ''
+  names_in_text:
+  - 福州
+  type_hint: place
+  hint_by:
+  - 地名后缀「州」
+  segments:
+  - c15.s11.p08
+  lines:
+  - 384
+  sample_sentence: 在中国工业化进程的第一阶段（1861—1872年），重点是在军备和造船上，而非建立面向广义消费市场的工厂，而广义消费市场在中国尚未存在。
+  mentions: 1
+  status: candidate
+  figures: []
+- name: 穆罕默德二世时代
+  name_en: ''
+  names_in_text:
+  - 穆罕默德二世时代
+  type_hint: term
+  hint_by:
+  - 词尾「时代」
+  segments:
+  - c15.s15.p02
+  lines:
+  - 444
+  sample_sentence: 奥斯曼帝国从穆罕默德二世时代开始了急剧的现代化过程，穆罕默德自1808年至1839年统治该国，他试图建立强有力的中央集权，尽管许多产业的成功创建都是个人创建的结
+  mentions: 1
+  status: candidate
+  figures: []
+- name: 立普特
+  name_en: Victor D. Lippit
+  names_in_text:
+  - 立普特
+  - Victor D. Lippit
+  type_hint: person
+  hint_by:
+  - 中文名+括号英文名
+  segments:
+  - c15.s19.p03
+  lines:
+  - 550
+  sample_sentence: First Design Educator of Modern Japan）专注于研究日本重要的设计教育家。
+  mentions: 1
+  status: candidate
+  figures: []
+- name: 索罗古德
+  name_en: Thorowgood
+  names_in_text:
+  - 索罗古德
+  - Thorowgood
+  type_hint: term
+  hint_by:
+  - 中文名+括号英文名
+  segments:
+  - c15.s03.p01
+  lines:
+  - 39
+  sample_sentence: 在19世纪，印刷商们拥有印刷厂，并从国外进口字体和装饰图案，但却在拉丁美洲设计出版物。
+  mentions: 1
+  status: candidate
+  figures: []
+- name: 终决定偏重重工业
+  name_en: ''
+  names_in_text:
+  - 终决定偏重重工业
+  type_hint: procedure
+  hint_by:
+  - 词尾「工业」
+  segments:
+  - c15.s07.p05
+  lines:
+  - 287
+  sample_sentence: 日本之所以能够实现快速工业化是由于这样几个原因：首先，各部官员们一致追求工业化目标。
+  mentions: 1
+  status: candidate
+  figures: []
+- name: 经济体系
+  name_en: ''
+  names_in_text:
+  - 经济体系
+  type_hint: term
+  hint_by:
+  - 词尾「体系」
+  segments:
+  - c15.s01.p04
+  lines:
+  - 15
+  sample_sentence: 外国政府和公司对于拉美的现代化进程举足轻重，尽管它们直到1870年左右才开始在这一地区投资。
+  mentions: 1
+  status: candidate
+  figures: []
+- name: 而迪渡字体
+  name_en: Didot
+  names_in_text:
+  - 而迪渡字体
+  - Didot
+  type_hint: term
+  hint_by:
+  - 中文名+括号英文名
+  segments:
+  - c15.s03.p01
+  lines:
+  - 39
+  sample_sentence: 在19世纪，印刷商们拥有印刷厂，并从国外进口字体和装饰图案，但却在拉丁美洲设计出版物。
+  mentions: 1
+  status: candidate
+  figures: []
+- name: 胡里奥·鲁拉斯
+  name_en: Julio Ruelas
+  names_in_text:
+  - 胡里奥·鲁拉斯
+  - Julio Ruelas
+  type_hint: person
+  hint_by:
+  - 中文名+括号英文名+生卒年1870—1907
+  segments:
+  - c15.s03.p07
+  lines:
+  - 51
+  sample_sentence: 胡里奥·鲁拉斯(Julio Ruelas, 1870—1907年)采取了另一种画插图的方式。
+  mentions: 1
+  status: candidate
+  figures: []
+- name: 能够实现快速工业
+  name_en: ''
+  names_in_text:
+  - 能够实现快速工业
+  type_hint: procedure
+  hint_by:
+  - 词尾「工业」
+  segments:
+  - c15.s07.p05
+  lines:
+  - 287
+  sample_sentence: 日本之所以能够实现快速工业化是由于这样几个原因：首先，各部官员们一致追求工业化目标。
+  mentions: 1
+  status: candidate
+  figures: []
+- name: 航空周
+  name_en: ''
+  names_in_text:
+  - 航空周
+  type_hint: term
+  hint_by:
+  - 引号内术语
+  segments:
+  - c15.s11.p13
+  lines:
+  - 394
+  sample_sentence: 外国工厂让中国人了解了西方的生产方式，并促使少数中国企业家建立起自己的企业，它们的出现也促使清政府更加重视工业化。
+  mentions: 1
+  status: candidate
+  figures: []
+- name: 艺术家卡洛斯·林德
+  name_en: Carlos Linde
+  names_in_text:
+  - 艺术家卡洛斯·林德
+  - Carlos Linde
+  type_hint: person
+  hint_by:
+  - 中文名+括号英文名
+  segments:
+  - c15.s04.p04
+  lines:
+  - 242
+  sample_sentence: 出生于德国的艺术家恩里克·弗洛伊斯（Henrique Fleuiss, 1824—1882年）是19世纪后期另一位重要的出版商、平面艺术家和美术指导。
+  mentions: 1
+  status: candidate
+  figures: []
+- name: 艺术家恩里克·弗洛伊斯
+  name_en: Henrique Fleuiss
+  names_in_text:
+  - 艺术家恩里克·弗洛伊斯
+  - Henrique Fleuiss
+  type_hint: person
+  hint_by:
+  - 中文名+括号英文名+生卒年1824—1882
+  segments:
+  - c15.s04.p04
+  lines:
+  - 242
+  sample_sentence: 出生于德国的艺术家恩里克·弗洛伊斯（Henrique Fleuiss, 1824—1882年）是19世纪后期另一位重要的出版商、平面艺术家和美术指导。
+  mentions: 1
+  status: candidate
+  figures: []
+- name: 艾伯特·福伊尔沃克
+  name_en: Albert Feuerwerker
+  names_in_text:
+  - 艾伯特·福伊尔沃克
+  - Albert Feuerwerker
+  type_hint: person
+  hint_by:
+  - 中文名+括号英文名
+  segments:
+  - c15.s19.p03
+  lines:
+  - 550
+  sample_sentence: First Design Educator of Modern Japan）专注于研究日本重要的设计教育家。
+  mentions: 1
+  status: candidate
+  figures: []
+- name: 艾哈迈德·扎基
+  name_en: Ahmad Zaki
+  names_in_text:
+  - 艾哈迈德·扎基
+  - Ahmad Zaki
+  type_hint: person
+  hint_by:
+  - 中文名+括号英文名
+  segments:
+  - c15.s15.p12
+  lines:
+  - 471
+  sample_sentence: 在整个19世纪，别致的景观，富于东方韵味的建筑和古迹的复制一直都是阿拉伯国家在其他欧洲展会中的特征。
+  mentions: 1
+  status: candidate
+  figures: []
+- name: 英国殖民地时期
+  name_en: ''
+  names_in_text:
+  - 英国殖民地时期
+  type_hint: term
+  hint_by:
+  - 词尾「时期」
+  segments:
+  - c15.s19.p03
+  lines:
+  - 550
+  sample_sentence: First Design Educator of Modern Japan）专注于研究日本重要的设计教育家。
+  mentions: 1
+  status: candidate
+  figures: []
+- name: 英国殖民总督马修·弥敦
+  name_en: Matthew Nathan
+  names_in_text:
+  - 英国殖民总督马修·弥敦
+  - Matthew Nathan
+  type_hint: person
+  hint_by:
+  - 中文名+括号英文名
+  segments:
+  - c15.s14.p02
+  lines:
+  - 434
+  sample_sentence: 小工厂逐渐发展为大企业，这一过程假如没有清廷政策的阻碍，本可以在中国大陆开花结果。
+  mentions: 1
+  status: candidate
+  figures: []
+- name: 英国设计师克里斯托弗·德莱赛
+  name_en: Christopher Dresser
+  names_in_text:
+  - 英国设计师克里斯托弗·德莱赛
+  - Christopher Dresser
+  type_hint: person
+  hint_by:
+  - 中文名+括号英文名
+  segments:
+  - c15.s07.p14
+  lines:
+  - 312
+  sample_sentence: 国外很少有人需求日本的工业产品，尽管也有例外，那就是丝织品，它成为日本在明治时代主要出口物之一。
+  mentions: 1
+  status: candidate
+  figures: []
+- name: 莱奥波尔多·麦提尔科维奇
+  name_en: Leopoldo Metlicovitz
+  names_in_text:
+  - 莱奥波尔多·麦提尔科维奇
+  - Leopoldo Metlicovitz
+  type_hint: person
+  hint_by:
+  - 中文名+括号英文名
+  segments:
+  - c15.s05.p02
+  lines:
+  - 254
+  sample_sentence: 1900年，一场为宣传品牌为“巴黎”的阿根廷香烟的全国海报设计大赛成功举办之后，一位名叫曼努埃尔·马格瑞特（Manuel Malagrida, 1864—194
+  mentions: 1
+  status: candidate
+  figures: []
+- name: 莱斯利·贝瑟尔
+  name_en: Leslie Bethell
+  names_in_text:
+  - 莱斯利·贝瑟尔
+  - Leslie Bethell
+  type_hint: person
+  hint_by:
+  - 中文名+括号英文名
+  segments:
+  - c15.s19.p01
+  lines:
+  - 546
+  sample_sentence: 目前对“原工业化”的确切含义没有一致意见，因此没有关于这种现象的正史。
+  mentions: 1
+  status: candidate
+  figures: []
+- name: 菲金斯
+  name_en: Figgins
+  names_in_text:
+  - 菲金斯
+  - Figgins
+  type_hint: term
+  hint_by:
+  - 中文名+括号英文名
+  segments:
+  - c15.s03.p01
+  lines:
+  - 39
+  sample_sentence: 在19世纪，印刷商们拥有印刷厂，并从国外进口字体和装饰图案，但却在拉丁美洲设计出版物。
+  mentions: 1
+  status: candidate
+  figures: []
+- name: 落后行业
+  name_en: ''
+  names_in_text:
+  - 落后行业
+  type_hint: term
+  hint_by:
+  - 引号内术语
+  segments:
+  - c15.s15.p11
+  lines:
+  - 469
+  sample_sentence: 土耳其有工业化的各种发端，有翻译、印刷和出版外国作家作品的活跃的文化氛围，土耳其人还是不得不去适应西方人眼中那种模式化形象，西方人怀着东方主义心态，认为他们是非
+  mentions: 1
+  status: candidate
+  figures: []
+- name: 葛饰北斋
+  name_en: Katsushika Hokusai
+  names_in_text:
+  - 葛饰北斋
+  - Katsushika Hokusai
+  type_hint: person
+  hint_by:
+  - 中文名+括号英文名+生卒年1760—1849
+  segments:
+  - c15.s08.p01
+  lines:
+  - 318
+  sample_sentence: 在江户时代，木版画是记录日常生活的主要视觉手段。
+  mentions: 1
+  status: candidate
+  figures: []
+- name: 血腥漫画
+  name_en: ''
+  names_in_text:
+  - 血腥漫画
+  type_hint: term
+  hint_by:
+  - 引号内术语
+  segments:
+  - c15.s05.p06
+  lines:
+  - 269
+  sample_sentence: Caretas）的发行要晚得多，初刊于1898年。
+  mentions: 1
+  status: candidate
+  figures: []
+- name: 西哥革命者艾米里亚诺·萨帕塔
+  name_en: Emiliano Zapata
+  names_in_text:
+  - 西哥革命者艾米里亚诺·萨帕塔
+  - Emiliano Zapata
+  type_hint: person
+  hint_by:
+  - 中文名+括号英文名
+  segments:
+  - c15.s03.p06
+  lines:
+  - 49
+  sample_sentence: 波萨达的创作生涯主要是在安东尼奥·贝内加斯·阿罗约（Antonio Vanegas Arroyo, 1850—1917年）的印刷企业中度过的，这家企业为大众发行
+  mentions: 1
+  status: candidate
+  figures: []
+- name: 西方技术
+  name_en: ''
+  names_in_text:
+  - 西方技术
+  type_hint: procedure
+  hint_by:
+  - 词尾「技术」
+  segments:
+  - c15.s11.p06
+  lines:
+  - 380
+  sample_sentence: 对于清廷态度的反对来自于洋务运动（1861—1895年），其领袖盛赞西方技术，并试图转变中国的财政、教育和军事政策。
+  mentions: 1
+  status: candidate
+  figures: []
+- name: 西方现代化专家福泽谕吉
+  name_en: Fukuzawa Yukichi
+  names_in_text:
+  - 西方现代化专家福泽谕吉
+  - Fukuzawa Yukichi
+  type_hint: person
+  hint_by:
+  - 中文名+括号英文名
+  segments:
+  - c15.s09.p05
+  lines:
+  - 344
+  sample_sentence: 在日本，由于商人阶层的出现晚于西方，广告的传统所跨越的时间要短得多。
+  mentions: 1
+  status: candidate
+  figures: []
+- name: 西洋技术
+  name_en: ''
+  names_in_text:
+  - 西洋技术
+  type_hint: procedure
+  hint_by:
+  - 词尾「技术」
+  segments:
+  - c15.s11.p04
+  lines:
+  - 376
+  sample_sentence: 国外产品和西洋技术也经由通商口岸进入中国，这些口岸沿中国海岸连成一线，并将中国的主要河流连接起来。
+  mentions: 1
+  status: candidate
+  figures: []
+- name: 西班牙占领时期
+  name_en: ''
+  names_in_text:
+  - 西班牙占领时期
+  type_hint: term
+  hint_by:
+  - 词尾「时期」
+  segments:
+  - c15.s06.p01
+  lines:
+  - 273
+  sample_sentence: 古巴直到1902年才获得主权，它经历了漫长的西班牙统治和短暂的美国统治。
+  mentions: 1
+  status: candidate
+  figures: []
+- name: 象征主义画家马克斯·克林格尔
+  name_en: Max Klinger
+  names_in_text:
+  - 象征主义画家马克斯·克林格尔
+  - Max Klinger
+  type_hint: person
+  hint_by:
+  - 中文名+括号英文名
+  segments:
+  - c15.s03.p07
+  lines:
+  - 51
+  sample_sentence: 胡里奥·鲁拉斯(Julio Ruelas, 1870—1907年)采取了另一种画插图的方式。
+  mentions: 1
+  status: candidate
+  figures: []
+- name: 资助国内工业
+  name_en: ''
+  names_in_text:
+  - 资助国内工业
+  type_hint: procedure
+  hint_by:
+  - 词尾「工业」
+  segments:
+  - c15.s07.p14
+  lines:
+  - 312
+  sample_sentence: 国外很少有人需求日本的工业产品，尽管也有例外，那就是丝织品，它成为日本在明治时代主要出口物之一。
+  mentions: 1
+  status: candidate
+  figures: []
+- name: 赫克多·吉玛德
+  name_en: Hector Guimard
+  names_in_text:
+  - 赫克多·吉玛德
+  - Hector Guimard
+  type_hint: person
+  hint_by:
+  - 中文名+括号英文名
+  segments:
+  - c15.s05.p02
+  lines:
+  - 254
+  sample_sentence: 1900年，一场为宣传品牌为“巴黎”的阿根廷香烟的全国海报设计大赛成功举办之后，一位名叫曼努埃尔·马格瑞特（Manuel Malagrida, 1864—194
+  mentions: 1
+  status: candidate
+  figures: []
+- name: 还销往地区
+  name_en: ''
+  names_in_text:
+  - 还销往地区
+  type_hint: place
+  hint_by:
+  - 地名后缀「地区」
+  segments:
+  - c15.s01.p07
+  lines:
+  - 21
+  sample_sentence: 最典型的殖民地工业企业是奥夫拉赫（obraje），这种工厂可以雇佣几百名工人。
+  mentions: 1
+  status: candidate
+  figures: []
+- name: 述墨西哥总统波费里奥·迪亚斯
+  name_en: Porfirio Diaz
+  names_in_text:
+  - 述墨西哥总统波费里奥·迪亚斯
+  - Porfirio Diaz
+  type_hint: person
+  hint_by:
+  - 中文名+括号英文名
+  segments:
+  - c15.s03.p06
+  lines:
+  - 49
+  sample_sentence: 波萨达的创作生涯主要是在安东尼奥·贝内加斯·阿罗约（Antonio Vanegas Arroyo, 1850—1917年）的印刷企业中度过的，这家企业为大众发行
+  mentions: 1
+  status: candidate
+  figures: []
+- name: 通商口岸
+  name_en: ''
+  names_in_text:
+  - 通商口岸
+  type_hint: term
+  hint_by:
+  - 引号内术语
+  segments:
+  - c15.s11.p03
+  lines:
+  - 374
+  sample_sentence: 19世纪初期，英国商人的活动范围仅限于广州，20年代和30年代，他们在那里进口鸦片，并销往中国各地。
+  mentions: 1
+  status: candidate
+  figures: []
+- name: 通过重工业
+  name_en: ''
+  names_in_text:
+  - 通过重工业
+  type_hint: procedure
+  hint_by:
+  - 词尾「工业」
+  segments:
+  - c15.s07.p05
+  lines:
+  - 287
+  sample_sentence: 日本之所以能够实现快速工业化是由于这样几个原因：首先，各部官员们一致追求工业化目标。
+  mentions: 1
+  status: candidate
+  figures: []
+- name: 金沢工业
+  name_en: ''
+  names_in_text:
+  - 金沢工业
+  type_hint: procedure
+  hint_by:
+  - 词尾「工业」
+  segments:
+  - c15.s07.p12
+  lines:
+  - 308
+  sample_sentence: 教授设计的学校也纷纷建立起来，例如纳富介次郎（Notomi Kaijiro, 1844—1918年）建立的金沢工业学校，而纳富介次郎则被认为是日本第一代设计教育
+  mentions: 1
+  status: candidate
+  figures: []
+- name: 铃木
+  name_en: Tessa Morris-Suzuki
+  names_in_text:
+  - 铃木
+  - Tessa Morris-Suzuki
+  type_hint: person
+  hint_by:
+  - 中文名+括号英文名
+  segments:
+  - c15.s19.p02
+  lines:
+  - 548
+  sample_sentence: Material Culture）中解决了与商品生产和消费有关的具体问题。
+  mentions: 1
+  status: candidate
+  figures: []
+- name: 锌版雕刻技术
+  name_en: ''
+  names_in_text:
+  - 锌版雕刻技术
+  type_hint: procedure
+  hint_by:
+  - 词尾「技术」
+  segments:
+  - c15.s03.p06
+  lines:
+  - 49
+  sample_sentence: 波萨达的创作生涯主要是在安东尼奥·贝内加斯·阿罗约（Antonio Vanegas Arroyo, 1850—1917年）的印刷企业中度过的，这家企业为大众发行
+  mentions: 1
+  status: candidate
+  figures: []
+- name: 阿兹黑德
+  name_en: S.A.M. Adshead
+  names_in_text:
+  - 阿兹黑德
+  - S.A.M. Adshead
+  type_hint: term
+  hint_by:
+  - 中文名+括号英文名
+  segments:
+  - c15.s19.p03
+  lines:
+  - 550
+  sample_sentence: First Design Educator of Modern Japan）专注于研究日本重要的设计教育家。
+  mentions: 1
+  status: candidate
+  figures: []
+- name: 阿卜杜拉哈米德二世
+  name_en: Abdulhamid II
+  names_in_text:
+  - 阿卜杜拉哈米德二世
+  - Abdulhamid II
+  type_hint: person
+  hint_by:
+  - 中文名+括号英文名
+  segments:
+  - c15.s15.p05
+  lines:
+  - 450
+  sample_sentence: 在克里米亚战争中，英国人和法国人将塞缪尔·莫尔斯（Samuel Morse）发明的电报带入奥斯曼帝国，以尽快将战时新闻传至欧洲。
+  mentions: 1
+  status: candidate
+  figures: []
+- name: 阿根廷人佩奥·科利瓦迪诺
+  name_en: Pio Collivadino
+  names_in_text:
+  - 阿根廷人佩奥·科利瓦迪诺
+  - Pio Collivadino
+  type_hint: person
+  hint_by:
+  - 中文名+括号英文名+生卒年1869—1945
+  segments:
+  - c15.s05.p02
+  lines:
+  - 254
+  sample_sentence: 1900年，一场为宣传品牌为“巴黎”的阿根廷香烟的全国海报设计大赛成功举办之后，一位名叫曼努埃尔·马格瑞特（Manuel Malagrida, 1864—194
+  mentions: 1
+  status: candidate
+  figures: []
+- name: 阿诺德·鲍尔
+  name_en: Arnold Bauer
+  names_in_text:
+  - 阿诺德·鲍尔
+  - Arnold Bauer
+  type_hint: person
+  hint_by:
+  - 中文名+括号英文名
+  segments:
+  - c15.s19.p01
+  lines:
+  - 546
+  sample_sentence: 目前对“原工业化”的确切含义没有一致意见，因此没有关于这种现象的正史。
+  mentions: 1
+  status: candidate
+  figures: []
+- name: 集中搞轻工业
+  name_en: ''
+  names_in_text:
+  - 集中搞轻工业
+  type_hint: procedure
+  hint_by:
+  - 词尾「工业」
+  segments:
+  - c15.s07.p05
+  lines:
+  - 287
+  sample_sentence: 日本之所以能够实现快速工业化是由于这样几个原因：首先，各部官员们一致追求工业化目标。
+  mentions: 1
+  status: candidate
+  figures: []
+- name: 雷蒙德·卡萨斯
+  name_en: Raymond Casas
+  names_in_text:
+  - 雷蒙德·卡萨斯
+  - Raymond Casas
+  type_hint: person
+  hint_by:
+  - 中文名+括号英文名
+  segments:
+  - c15.s05.p02
+  lines:
+  - 254
+  sample_sentence: 1900年，一场为宣传品牌为“巴黎”的阿根廷香烟的全国海报设计大赛成功举办之后，一位名叫曼努埃尔·马格瑞特（Manuel Malagrida, 1864—194
+  mentions: 1
+  status: candidate
+  figures: []
+- name: 领袖盛赞西方技术
+  name_en: ''
+  names_in_text:
+  - 领袖盛赞西方技术
+  type_hint: procedure
+  hint_by:
+  - 词尾「技术」
+  segments:
+  - c15.s11.p06
+  lines:
+  - 380
+  sample_sentence: 对于清廷态度的反对来自于洋务运动（1861—1895年），其领袖盛赞西方技术，并试图转变中国的财政、教育和军事政策。
+  mentions: 1
+  status: candidate
+  figures: []
+- name: 香港第一届工业
+  name_en: ''
+  names_in_text:
+  - 香港第一届工业
+  type_hint: procedure
+  hint_by:
+  - 词尾「工业」
+  segments:
+  - c15.s14.p02
+  lines:
+  - 434
+  sample_sentence: 小工厂逐渐发展为大企业，这一过程假如没有清廷政策的阻碍，本可以在中国大陆开花结果。
+  mentions: 1
+  status: candidate
+  figures: []
+- name: 马修·佩里
+  name_en: Matthew Perry
+  names_in_text:
+  - 马修·佩里
+  - Matthew Perry
+  type_hint: person
+  hint_by:
+  - 中文名+括号英文名
+  segments:
+  - c15.s07.p01
+  lines:
+  - 279
+  sample_sentence: 在19世纪，除了法国、德国、英国和美国之外，日本是唯一一个实现快速工业化的国家。
+  mentions: 1
+  status: candidate
+  figures: []
+- name: 马修·透纳
+  name_en: Matthew Turner
+  names_in_text:
+  - 马修·透纳
+  - Matthew Turner
+  type_hint: person
+  hint_by:
+  - 中文名+括号英文名
+  segments:
+  - c15.s19.p03
+  lines:
+  - 550
+  sample_sentence: First Design Educator of Modern Japan）专注于研究日本重要的设计教育家。
+  mentions: 1
+  status: candidate
+  figures: []
+- name: 马尼拉
+  name_en: Manilla
+  names_in_text:
+  - 马尼拉
+  - Manilla
+  type_hint: term
+  hint_by:
+  - 中文名+括号英文名
+  segments:
+  - c15.s03.p06
+  lines:
+  - 49
+  sample_sentence: 波萨达的创作生涯主要是在安东尼奥·贝内加斯·阿罗约（Antonio Vanegas Arroyo, 1850—1917年）的印刷企业中度过的，这家企业为大众发行
+  mentions: 1
+  status: candidate
+  figures: []
+- name: 齐格弗里德·平
+  name_en: Siegfried Bing
+  names_in_text:
+  - 齐格弗里德·平
+  - Siegfried Bing
+  type_hint: person
+  hint_by:
+  - 中文名+括号英文名
+  segments:
+  - c15.s07.p14
+  lines:
+  - 312
+  sample_sentence: 国外很少有人需求日本的工业产品，尽管也有例外，那就是丝织品，它成为日本在明治时代主要出口物之一。
+  mentions: 1
+  status: candidate
+  figures: []

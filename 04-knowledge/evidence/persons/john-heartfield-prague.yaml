@@ -1,0 +1,25 @@
+# 证据表 · john-heartfield-prague
+# 生成：scripts/build_evidence.py（evidence_id / source_id / source_span / original_quote 不要手改）
+# 手填：field =「<字段组>/<项目>」，claim_scope = 五级之一
+# 空 field 或空 claim_scope 视为未登记，check_evidence.py 报 E。
+schema_version: 1
+kind: evidence-table
+ku_id: persons/john-heartfield-prague.md
+ku_type: person
+doc_id: ch25-central-eastern-europe
+independence_group: book_ch25-central-eastern-europe
+evidence:
+- evidence_id: evd-john-heartfield-prague-001
+  field: 基本信息/身份
+  source_id: ch25-central-eastern-europe
+  source_span: L282
+  original_quote: 一些捷克摄影记者可能受到德国摄影师约翰·赫特菲尔德工作的影响，他在希特勒掌权后便逃离了德国，在布拉格度过了1933到1938年的大部分光阴。
+  claim_scope: basic_fact
+  accessed_date: null
+- evidence_id: evd-john-heartfield-prague-002
+  field: 创作过程/AIZ
+  source_id: ch25-central-eastern-europe
+  source_span: L282
+  original_quote: 他继续为德国工人杂志AIZ创作剪接照片，在布拉格生产并私下里销往德国。
+  claim_scope: basic_fact
+  accessed_date: null

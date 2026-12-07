@@ -1,0 +1,39 @@
+# 证据表 · english-chest-of-drawers
+# 生成：scripts/build_evidence.py（evidence_id / source_id / source_span / original_quote 不要手改）
+# 手填：field =「<字段组>/<项目>」，claim_scope = 五级之一
+# 空 field 或空 claim_scope 视为未登记，check_evidence.py 报 E。
+schema_version: 1
+kind: evidence-table
+ku_id: works/english-chest-of-drawers.md
+ku_type: work
+doc_id: ch06-renaissance-ottoman
+independence_group: book_ch06-renaissance-ottoman
+evidence:
+- evidence_id: evd-english-chest-of-drawers-001
+  field: 基本信息/年代
+  source_id: ch06-renaissance-ottoman
+  source_span: L163
+  original_quote: 1620年的另一项重要创新是简洁的抽屉柜。
+  claim_scope: basic_fact
+  accessed_date: null
+- evidence_id: evd-english-chest-of-drawers-002
+  field: 创作过程/抽屉柜
+  source_id: ch06-renaissance-ottoman
+  source_span: L163
+  original_quote: 这也是一种新式家具，框架加高后插入带把手的长方形抽屉，扩大了传统橱柜的储藏空间。
+  claim_scope: basic_fact
+  accessed_date: null
+- evidence_id: evd-english-chest-of-drawers-003
+  field: 创作过程/演变
+  source_id: ch06-renaissance-ottoman
+  source_span: L163
+  original_quote: 到了本世纪80年代，整个橱柜空间全部换成了抽屉。
+  claim_scope: basic_fact
+  accessed_date: null
+- evidence_id: evd-english-chest-of-drawers-004
+  field: 创作过程/高脚橱柜
+  source_id: ch06-renaissance-ottoman
+  source_span: L163
+  original_quote: 另外，人们还将橱柜的高度翻倍以增加空间，这种双层衣柜在英国被称之为“高脚橱柜”（tallboys），在美国被称之为“高脚抽屉柜”（highbys）。
+  claim_scope: basic_fact
+  accessed_date: null

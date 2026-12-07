@@ -1,0 +1,18 @@
+# 证据表 · theyre-lee-elliott-bird
+# 生成：scripts/build_evidence.py（evidence_id / source_id / source_span / original_quote 不要手改）
+# 手填：field =「<字段组>/<项目>」，claim_scope = 五级之一
+# 空 field 或空 claim_scope 视为未登记，check_evidence.py 报 E。
+schema_version: 1
+kind: evidence-table
+ku_id: works/theyre-lee-elliott-bird.md
+ku_type: work
+doc_id: ch23-britain
+independence_group: book_ch23-britain
+evidence:
+- evidence_id: evd-theyre-lee-elliott-bird-001
+  field: 基本信息/设计者
+  source_id: ch23-britain
+  source_span: L325
+  original_quote: 它接受了符号设计，用一只快速飞行的鸟作为象征，这是由李-艾略特（Theyre Lee-Elliott, 1903—1988）进行设计的，并且用在各种场合中（图23.15）。
+  claim_scope: basic_fact
+  accessed_date: null

@@ -1,0 +1,32 @@
+# 证据表 · horizons-streamlined-models
+# 生成：scripts/build_evidence.py（evidence_id / source_id / source_span / original_quote 不要手改）
+# 手填：field =「<字段组>/<项目>」，claim_scope = 五级之一
+# 空 field 或空 claim_scope 视为未登记，check_evidence.py 报 E。
+schema_version: 1
+kind: evidence-table
+ku_id: publications/horizons-streamlined-models.md
+ku_type: publication
+doc_id: ch28-united-states
+independence_group: book_ch28-united-states
+evidence:
+- evidence_id: evd-horizons-streamlined-models-001
+  field: 创作过程/模型
+  source_id: ch28-united-states
+  source_span: L306
+  original_quote: 在《地平线》中，贝尔·盖迪斯加入了一些照片，是他和他的员工制作的流线型的火车、飞机、汽车、游艇以及建筑物模型。
+  claim_scope: basic_fact
+  accessed_date: null
+- evidence_id: evd-horizons-streamlined-models-002
+  field: 创作过程/影响
+  source_id: ch28-united-states
+  source_span: L306
+  original_quote: 其中，他的火车模型起到影响，说服铁路将以往使用的传统蒸汽机车和方形的客车改为流线型设计（图28.09）。
+  claim_scope: basic_fact
+  accessed_date: null
+- evidence_id: evd-horizons-streamlined-models-003
+  field: 创作过程/取向
+  source_id: ch28-united-states
+  source_span: L306
+  original_quote: 《地平线》中的流线型模型都指向先进技术的未来，它们所呈现的形式在以往历史上并无参考。
+  claim_scope: basic_fact
+  accessed_date: null

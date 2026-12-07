@@ -1,0 +1,32 @@
+# 证据表 · sutnar-dp-books
+# 生成：scripts/build_evidence.py（evidence_id / source_id / source_span / original_quote 不要手改）
+# 手填：field =「<字段组>/<项目>」，claim_scope = 五级之一
+# 空 field 或空 claim_scope 视为未登记，check_evidence.py 报 E。
+schema_version: 1
+kind: evidence-table
+ku_id: terms/sutnar-dp-books.md
+ku_type: term
+doc_id: ch25-central-eastern-europe
+independence_group: book_ch25-central-eastern-europe
+evidence:
+- evidence_id: evd-sutnar-dp-books-001
+  field: 基本信息/性质
+  source_id: ch25-central-eastern-europe
+  source_span: L253
+  original_quote: 如前所述，他也指导其书籍的代销和美丽的吉兹巴（Krásná jizba）画廊，并负责出版部门的管理，形成平稳的书籍产销链，对其他两个图形杂志《为了生活》（Žijeme）和《全景DP》（Panoráma DP）也是如此。
+  claim_scope: basic_fact
+  accessed_date: null
+- evidence_id: evd-sutnar-dp-books-002
+  field: 创作过程/标准
+  source_id: ch25-central-eastern-europe
+  source_span: L257
+  original_quote: 与卡雷尔·泰格的个性图书封面不同，苏特纳尔致力于创建一套不同格式的标准，可依赖于重复使用的设备，如全页或半页的照片、可 置于顶部亦可置于直线框外侧的无限式字体标题。
+  claim_scope: basic_fact
+  accessed_date: null
+- evidence_id: evd-sutnar-dp-books-003
+  field: 创作过程/摄影
+  source_id: ch25-central-eastern-europe
+  source_span: L257
+  original_quote: 比起诗意的图片，他更注重摄影封面的质量，特别是那些政治主题的书，与约翰·赫特菲尔德（John Heartfield）在德国为马利克出版社（Malik Verlag）设计的封面类似。
+  claim_scope: basic_fact
+  accessed_date: null

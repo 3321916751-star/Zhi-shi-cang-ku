@@ -1,0 +1,32 @@
+# 证据表 · sandor-bortnyik
+# 生成：scripts/build_evidence.py（evidence_id / source_id / source_span / original_quote 不要手改）
+# 手填：field =「<字段组>/<项目>」，claim_scope = 五级之一
+# 空 field 或空 claim_scope 视为未登记，check_evidence.py 报 E。
+schema_version: 1
+kind: evidence-table
+ku_id: persons/sandor-bortnyik.md
+ku_type: person
+doc_id: ch25-central-eastern-europe
+independence_group: book_ch25-central-eastern-europe
+evidence:
+- evidence_id: evd-sandor-bortnyik-001
+  field: 基本信息/身份
+  source_id: ch25-central-eastern-europe
+  source_span: L622
+  original_quote: 在魏玛待过而没有加入包豪斯的匈牙利人之一是桑德·波特尼克（Sándor Bortnyik，1893—1976）。
+  claim_scope: basic_fact
+  accessed_date: null
+- evidence_id: evd-sandor-bortnyik-002
+  field: 创作过程/慕黑
+  source_id: ch25-central-eastern-europe
+  source_span: L622
+  original_quote: 他开始作为一名独立的平面设计师生涯，制作海报、书籍封面和其他印刷材料，并在1928年创立了一所小学校“慕黑”（Mühely），他与一名兼职教师职工继续工作了十年。
+  claim_scope: basic_fact
+  accessed_date: null
+- evidence_id: evd-sandor-bortnyik-003
+  field: 创作过程/学生
+  source_id: ch25-central-eastern-europe
+  source_span: L622
+  original_quote: 在慕黑的学生是乔治·卡佩斯（Gyorgy Kepes，1906—2001），后来在柏林工作，作为莫霍利·纳吉的助理，然后作为一名视觉艺术教育家在美国有着杰出的职业生涯。
+  claim_scope: basic_fact
+  accessed_date: null

@@ -1,0 +1,25 @@
+# 证据表 · canadian-lithographic-posters
+# 生成：scripts/build_evidence.py（evidence_id / source_id / source_span / original_quote 不要手改）
+# 手填：field =「<字段组>/<项目>」，claim_scope = 五级之一
+# 空 field 或空 claim_scope 视为未登记，check_evidence.py 报 E。
+schema_version: 1
+kind: evidence-table
+ku_id: terms/canadian-lithographic-posters.md
+ku_type: term
+doc_id: ch31-commonwealth
+independence_group: book_ch31-commonwealth
+evidence:
+- evidence_id: evd-canadian-lithographic-posters-001
+  field: 创作过程/稀缺
+  source_id: ch31-commonwealth
+  source_span: L237
+  original_quote: 与20世纪20年代CPR在伦敦创作的海报相比，在这十年里仅有一小部分平版印刷海报是在加拿大创作的。
+  claim_scope: basic_fact
+  accessed_date: null
+- evidence_id: evd-canadian-lithographic-posters-002
+  field: 创作过程/艺术家
+  source_id: ch31-commonwealth
+  source_span: L239
+  original_quote: 1891—1960）、查理斯·J.格林伍德（Charles J. Greenwood, 1893—1965）以及美国画家兼平面艺术家莱茵霍尔德帕兰斯基（Reinhold H. Palenske, 1884—1954），但大多数的艺术家都不为人知。
+  claim_scope: basic_fact
+  accessed_date: null

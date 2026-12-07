@@ -1,0 +1,18 @@
+# 证据表 · weiszflog-company
+# 生成：scripts/build_evidence.py（evidence_id / source_id / source_span / original_quote 不要手改）
+# 手填：field =「<字段组>/<项目>」，claim_scope = 五级之一
+# 空 field 或空 claim_scope 视为未登记，check_evidence.py 报 E。
+schema_version: 1
+kind: evidence-table
+ku_id: institutions/weiszflog-company.md
+ku_type: institution
+doc_id: ch29-latin-america-caribbean
+independence_group: book_ch29-latin-america-caribbean
+evidence:
+- evidence_id: evd-weiszflog-company-001
+  field: 创作过程/创办
+  source_id: ch29-latin-america-caribbean
+  source_span: L551
+  original_quote: 成立于1908年的卫兹弗罗格公司（Weiszflog and Company），出版了一本名为《移民》（O Imigrante）的月刊，并以多种语言发行，同时还邀请设计师毛里西奥·布哈兹（Mauricio Bünhaeds，生卒不详）进行了商业包装的设计与印制。
+  claim_scope: basic_fact
+  accessed_date: null

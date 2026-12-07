@@ -1,0 +1,46 @@
+# 证据表 · die-brucke
+# 生成：scripts/build_evidence.py（evidence_id / source_id / source_span / original_quote 不要手改）
+# 手填：field =「<字段组>/<项目>」，claim_scope = 五级之一
+# 空 field 或空 claim_scope 视为未登记，check_evidence.py 报 E。
+schema_version: 1
+kind: evidence-table
+ku_id: institutions/die-brucke.md
+ku_type: institution
+doc_id: ch18-avant-garde
+independence_group: book_ch18-avant-garde
+evidence:
+- evidence_id: evd-die-brucke-001
+  field: 基本信息/成员
+  source_id: ch18-avant-garde
+  source_span: L44
+  original_quote: 但他对原始生活和原始艺术形式的痴迷，使他成为一群来自德累斯顿（Dresden）的年轻艺术家心中的前辈，这些年轻艺术家包括厄恩斯特·路德维希·柯克纳（Ernst Ludwig Kirchner, 1880—1938年）、埃里希·黑克尔（Erich Heckel, 1883—1970年）和卡尔·施密特-劳特劳夫（Karl Schmidt-Rotluff, 1884—1976年）。
+  claim_scope: basic_fact
+  accessed_date: null
+- evidence_id: evd-die-brucke-002
+  field: 基本信息/成员
+  source_id: ch18-avant-garde
+  source_span: L44
+  original_quote: 1995年，他们组成了一个叫“桥”（Die Brücke）（The Bridge）的小组。
+  claim_scope: basic_fact
+  accessed_date: null
+- evidence_id: evd-die-brucke-003
+  field: 创作过程/形式来源
+  source_id: ch18-avant-garde
+  source_span: L52
+  original_quote: 与丢勒画风不同，“桥”派艺术家，受德累斯顿民族志博物馆（Dresden's Ethnographic Museum）的启发，他们的非洲和海洋雕刻品依赖于又粗又直的线条。
+  claim_scope: basic_fact
+  accessed_date: null
+- evidence_id: evd-die-brucke-004
+  field: 创作过程/载体
+  source_id: ch18-avant-garde
+  source_span: L52
+  original_quote: 在展览中这些艺术家创作的木版画作品都成为了书本的插图、广告画和目录封面。
+  claim_scope: basic_fact
+  accessed_date: null
+- evidence_id: evd-die-brucke-005
+  field: 创作过程/载体
+  source_id: ch18-avant-garde
+  source_span: L54
+  original_quote: “桥”派艺术家们也为一些柏林文化期刊的封面创作木版插画，这些期刊与表现主义运动有关，如：《黎明》（Der Anbruch）（Dawn），由黑克尔雕刻的标题；《行动》（Die Aktion）（Action），由弗兰茨·菲弗特（Franz Pfemfert）编辑；《风暴》（Der Sturm）（The Storm），由赫瓦尔·瓦尔登（Herwarth Walden）编辑。
+  claim_scope: basic_fact
+  accessed_date: null

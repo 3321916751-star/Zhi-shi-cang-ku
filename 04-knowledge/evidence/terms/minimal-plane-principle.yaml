@@ -1,0 +1,18 @@
+# 证据表 · minimal-plane-principle
+# 生成：scripts/build_evidence.py（evidence_id / source_id / source_span / original_quote 不要手改）
+# 手填：field =「<字段组>/<项目>」，claim_scope = 五级之一
+# 空 field 或空 claim_scope 视为未登记，check_evidence.py 报 E。
+schema_version: 1
+kind: evidence-table
+ku_id: terms/minimal-plane-principle.md
+ku_type: term
+doc_id: ch23-britain
+independence_group: book_ch23-britain
+evidence:
+- evidence_id: evd-minimal-plane-principle-001
+  field: 创作过程/来源
+  source_id: ch23-britain
+  source_span: L108
+  original_quote: 科茨的“最低限度平面”设计原则是为了迎合高层次消费者的一个版本——20世纪20年代他在新法兰克福（Neue Frankfurt）和德国其他房屋项目中所提倡的简单平面形式。
+  claim_scope: basic_fact
+  accessed_date: null

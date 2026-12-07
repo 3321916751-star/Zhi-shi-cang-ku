@@ -1,0 +1,32 @@
+# 证据表 · alfredo-flores-damas
+# 生成：scripts/build_evidence.py（evidence_id / source_id / source_span / original_quote 不要手改）
+# 手填：field =「<字段组>/<项目>」，claim_scope = 五级之一
+# 空 field 或空 claim_scope 视为未登记，check_evidence.py 报 E。
+schema_version: 1
+kind: evidence-table
+ku_id: persons/alfredo-flores-damas.md
+ku_type: person
+doc_id: ch29-latin-america-caribbean
+independence_group: book_ch29-latin-america-caribbean
+evidence:
+- evidence_id: evd-alfredo-flores-damas-001
+  field: 创作过程/创作
+  source_id: ch29-latin-america-caribbean
+  source_span: L253
+  original_quote: 《世界画报》的一个专题副刊是《女士之友》（De las Damas），刊物中大量运用了各类插图，特别是由阿尔弗雷多·弗洛雷斯（Alfredo Flores，生卒不详）创作的时尚装饰画、装饰图案和新艺术运动风格的标题设计。
+  claim_scope: basic_fact
+  accessed_date: null
+- evidence_id: evd-alfredo-flores-damas-002
+  field: 创作过程/风格
+  source_id: ch29-latin-america-caribbean
+  source_span: L253
+  original_quote: 弗洛雷斯深受19世纪90年代的欧洲新艺术海报影响，发展出一种独特的插画风格，并将之适用于其他类型的平面创作中。
+  claim_scope: basic_fact
+  accessed_date: null
+- evidence_id: evd-alfredo-flores-damas-003
+  field: 创作过程/专攻
+  source_id: ch29-latin-america-caribbean
+  source_span: L253
+  original_quote: 虽然很多出版商对他的设计趋之若鹜，但弗洛雷斯主要还是与《世界画报》展开了广泛合作。
+  claim_scope: basic_fact
+  accessed_date: null

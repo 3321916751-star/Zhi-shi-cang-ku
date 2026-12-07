@@ -1,0 +1,32 @@
+# 证据表 · jesuit-press-nagasaki
+# 生成：scripts/build_evidence.py（evidence_id / source_id / source_span / original_quote 不要手改）
+# 手填：field =「<字段组>/<项目>」，claim_scope = 五级之一
+# 空 field 或空 claim_scope 视为未登记，check_evidence.py 报 E。
+schema_version: 1
+kind: evidence-table
+ku_id: institutions/jesuit-press-nagasaki.md
+ku_type: institution
+doc_id: ch07-cultural-encounters
+independence_group: book_ch07-cultural-encounters
+evidence:
+- evidence_id: evd-jesuit-press-nagasaki-001
+  field: 创作过程/设备
+  source_id: ch07-cultural-encounters
+  source_span: L503
+  original_quote: 1590年，耶稣会在长崎（Nagasaki）获得了一块封地，他们从欧洲带过来一台印刷机，并迅速刻出了一版日语铅字。
+  claim_scope: basic_fact
+  accessed_date: null
+- evidence_id: evd-jesuit-press-nagasaki-002
+  field: 评价与研究/读者
+  source_id: ch07-cultural-encounters
+  source_span: L503
+  original_quote: 第一版图书的读者是传教士及其学生，其传教内容是用日语和罗马字的日语表音书写而成。
+  claim_scope: basic_fact
+  accessed_date: null
+- evidence_id: evd-jesuit-press-nagasaki-003
+  field: 创作过程/出版物
+  source_id: ch07-cultural-encounters
+  source_span: L503
+  original_quote: 耶稣会出版社还出版了第一份日本文学作品《平家物语》（Heike monogatari）的部分章节、一部汉日双语字典，以及葡萄牙耶稣会教父诺昂·罗德格斯（João Rodrigues）的日语词典和语法著作。
+  claim_scope: basic_fact
+  accessed_date: null

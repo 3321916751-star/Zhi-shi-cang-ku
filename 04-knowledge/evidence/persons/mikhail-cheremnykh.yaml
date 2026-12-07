@@ -1,0 +1,18 @@
+# 证据表 · mikhail-cheremnykh
+# 生成：scripts/build_evidence.py（evidence_id / source_id / source_span / original_quote 不要手改）
+# 手填：field =「<字段组>/<项目>」，claim_scope = 五级之一
+# 空 field 或空 claim_scope 视为未登记，check_evidence.py 报 E。
+schema_version: 1
+kind: evidence-table
+ku_id: persons/mikhail-cheremnykh.md
+ku_type: person
+doc_id: ch20-soviet-union
+independence_group: book_ch20-soviet-union
+evidence:
+- evidence_id: evd-mikhail-cheremnykh-001
+  field: 创作过程/贡献
+  source_id: ch20-soviet-union
+  source_span: L80
+  original_quote: “罗斯塔之窗”的创意出自画家米克黑尔·切列姆内赫（Mikhail Cheremnykh, 1893—1930），他把这些窗户设想成一系列的版面，就像连环漫画一样用定式的人物描绘政治寓言和时事。
+  claim_scope: basic_fact
+  accessed_date: null

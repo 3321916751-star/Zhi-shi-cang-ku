@@ -1,0 +1,32 @@
+# 证据表 · sep-design-program
+# 生成：scripts/build_evidence.py（evidence_id / source_id / source_span / original_quote 不要手改）
+# 手填：field =「<字段组>/<项目>」，claim_scope = 五级之一
+# 空 field 或空 claim_scope 视为未登记，check_evidence.py 报 E。
+schema_version: 1
+kind: evidence-table
+ku_id: terms/sep-design-program.md
+ku_type: term
+doc_id: ch29-latin-america-caribbean
+independence_group: book_ch29-latin-america-caribbean
+evidence:
+- evidence_id: evd-sep-design-program-001
+  field: 创作过程/计划
+  source_id: ch29-latin-america-caribbean
+  source_span: L366
+  original_quote: 1920年，乔斯·瓦斯康塞洛斯成为墨西哥的第一任公共教育部部长，他启动了一个教育和文化计划，涉及大量书籍、小册子、传单和其他宣传材料的出版。
+  claim_scope: basic_fact
+  accessed_date: null
+- evidence_id: evd-sep-design-program-002
+  field: 创作过程/聘用
+  source_id: ch29-latin-america-caribbean
+  source_span: L366
+  original_quote: 当时他聘请了艺术家和设计师协助出版和发售活动，开此先河之后，其继任者以及其他政府部门的行政人员都开始效仿这种做法。
+  claim_scope: basic_fact
+  accessed_date: null
+- evidence_id: evd-sep-design-program-003
+  field: 创作过程/提升
+  source_id: ch29-latin-america-caribbean
+  source_span: L366
+  original_quote: 由于瓦斯康塞洛斯主管的印刷材料都要求必须着重关注设计，所以直到1924年瓦斯康塞洛 斯任职期间，政府出版物的水平得到很大提高。
+  claim_scope: basic_fact
+  accessed_date: null

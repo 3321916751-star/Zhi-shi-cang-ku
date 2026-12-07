@@ -1,0 +1,39 @@
+# 证据表 · luxo-lamp
+# 生成：scripts/build_evidence.py（evidence_id / source_id / source_span / original_quote 不要手改）
+# 手填：field =「<字段组>/<项目>」，claim_scope = 五级之一
+# 空 field 或空 claim_scope 视为未登记，check_evidence.py 报 E。
+schema_version: 1
+kind: evidence-table
+ku_id: works/luxo-lamp.md
+ku_type: work
+doc_id: ch26-scandinavia
+independence_group: book_ch26-scandinavia
+evidence:
+- evidence_id: evd-luxo-lamp-001
+  field: 基本信息/设计者
+  source_id: ch26-scandinavia
+  source_span: L203
+  original_quote: Luxo灯是当时的工业出口产品，由工程师兼照明设计师雅各布·雅各布森（Jacob Jacobsen, 1901—1996）根据1934年乔治·卡沃丁（George Carwardine）设计的Anglepoise灯改造而成。
+  claim_scope: basic_fact
+  accessed_date: null
+- evidence_id: evd-luxo-lamp-002
+  field: 创作过程/原型
+  source_id: ch26-scandinavia
+  source_span: L203
+  original_quote: 同一年他设计了Anglepoise灯的变化类型，被他称为Luxo L-1（图26.11）。
+  claim_scope: basic_fact
+  accessed_date: null
+- evidence_id: evd-luxo-lamp-003
+  field: 创作过程/改良
+  source_id: ch26-scandinavia
+  source_span: L203
+  original_quote: 虽然采用相似的平衡系统，雅各布森设计的灯具使用了更加精致的灯罩和基座，并更加吸引人。
+  claim_scope: basic_fact
+  accessed_date: null
+- evidence_id: evd-luxo-lamp-004
+  field: 创作过程/市场
+  source_id: ch26-scandinavia
+  source_span: L203
+  original_quote: 由于使用了卡沃迪恩（Carwardine）的弹性张力原理，雅各布森最终获得了其作品的美国生产权，并在20世纪40年代垄断了可调节工作灯在美国和欧洲的销售。
+  claim_scope: basic_fact
+  accessed_date: null

@@ -1,0 +1,39 @@
+# 证据表 · queen-mary
+# 生成：scripts/build_evidence.py（evidence_id / source_id / source_span / original_quote 不要手改）
+# 手填：field =「<字段组>/<项目>」，claim_scope = 五级之一
+# 空 field 或空 claim_scope 视为未登记，check_evidence.py 报 E。
+schema_version: 1
+kind: evidence-table
+ku_id: works/queen-mary.md
+ku_type: work
+doc_id: ch23-britain
+independence_group: book_ch23-britain
+evidence:
+- evidence_id: evd-queen-mary-001
+  field: 基本信息/首航
+  source_id: ch23-britain
+  source_span: L287
+  original_quote: 1936年，“玛丽女王”开始了第一次航行，“玛丽女王”有着一种精致的艺术装饰运动时期的设计风格，这种风格反映了保罗·格林哈尔希所说的“英国式的折中主义”，而在这种风格上，设计师将现代风格的某些元素与更多的传统英国风格联合起来进行设计，这艘游轮的设计非常奢侈。
+  claim_scope: basic_fact
+  accessed_date: null
+- evidence_id: evd-queen-mary-002
+  field: 创作过程/材料
+  source_id: ch23-britain
+  source_span: L287
+  original_quote: 室内用了不止30种不同品种的木头，这些木头有的还来自殖民地，散发着传统的气息，也带着某种现代的意味。
+  claim_scope: basic_fact
+  accessed_date: null
+- evidence_id: evd-queen-mary-003
+  field: 创作过程/空间
+  source_id: ch23-britain
+  source_span: L297
+  original_quote: 很显然的是，一望而去的宽敞休息室和鸡尾酒吧（图23.13）。
+  claim_scope: basic_fact
+  accessed_date: null
+- evidence_id: evd-queen-mary-004
+  field: 评价与研究/定位
+  source_id: ch23-britain
+  source_span: L297
+  original_quote: 后者设计了可以容纳800人的座位，这是一艘轮船上的最大的公共空间。
+  claim_scope: basic_fact
+  accessed_date: null

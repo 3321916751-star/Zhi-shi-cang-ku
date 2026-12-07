@@ -1,0 +1,39 @@
+# 证据表 · c37-seg-199
+# 生成：scripts/build_evidence.py（evidence_id / source_id / source_span / original_quote 不要手改）
+# 手填：field =「<字段组>/<项目>」，claim_scope = 五级之一
+# 空 field 或空 claim_scope 视为未登记，check_evidence.py 报 E。
+schema_version: 1
+kind: evidence-table
+ku_id: works/c37-seg-199.md
+ku_type: work
+doc_id: ch37-second-world-war
+independence_group: book_ch37-second-world-war
+evidence:
+- evidence_id: evd-c37-seg-199-001
+  field: 创作过程/要点1
+  source_id: ch37-second-world-war
+  source_span: L573
+  original_quote: 以计算机来处理大量计算的关注在第二次世界大战之前就有了，但战时对于复杂计算的需要才真正加快了其发展。
+  claim_scope: basic_fact
+  accessed_date: null
+- evidence_id: evd-c37-seg-199-002
+  field: 创作过程/要点2
+  source_id: ch37-second-world-war
+  source_span: L573
+  original_quote: 计算机发展的主要动力是对射击精度的提高，计算机可以让一名炮手瞄准几公里之外的目标并达到合理的精准度。
+  claim_scope: basic_fact
+  accessed_date: null
+- evidence_id: evd-c37-seg-199-003
+  field: 创作过程/要点3
+  source_id: ch37-second-world-war
+  source_span: L573
+  original_quote: 射程表为炮手提供了合适的角度，并且表明某种大炮的瞄准范围。
+  claim_scope: basic_fact
+  accessed_date: null
+- evidence_id: evd-c37-seg-199-004
+  field: 创作过程/要点4
+  source_id: ch37-second-world-war
+  source_span: L573
+  original_quote: 根据特定类型的枪炮和子弹定制的量表也可以确定子弹击中目标时的速度。
+  claim_scope: basic_fact
+  accessed_date: null

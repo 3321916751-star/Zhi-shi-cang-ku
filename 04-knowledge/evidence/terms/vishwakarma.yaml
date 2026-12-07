@@ -1,0 +1,32 @@
+# 证据表 · vishwakarma
+# 生成：scripts/build_evidence.py（evidence_id / source_id / source_span / original_quote 不要手改）
+# 手填：field =「<字段组>/<项目>」，claim_scope = 五级之一
+# 空 field 或空 claim_scope 视为未登记，check_evidence.py 报 E。
+schema_version: 1
+kind: evidence-table
+ku_id: terms/vishwakarma.md
+ku_type: term
+doc_id: ch05-asia-africa-americas
+independence_group: book_ch05-asia-africa-americas
+evidence:
+- evidence_id: evd-vishwakarma-001
+  field: 释义/工艺群体
+  source_id: ch05-asia-africa-americas
+  source_span: L151
+  original_quote: 建筑师和工匠们自称维什瓦卡玛（Vishwakarma），受印度教的神统摄，并且形成了五个工艺群体——金匠、铜匠、铁匠、木匠和石匠。
+  claim_scope: basic_fact
+  accessed_date: null
+- evidence_id: evd-vishwakarma-002
+  field: 历史用法/工作场所
+  source_id: ch05-asia-africa-americas
+  source_span: L151
+  original_quote: 这些工匠在两个地方工作即大型寺庙建筑周围形成的村庄和城镇。
+  claim_scope: basic_fact
+  accessed_date: null
+- evidence_id: evd-vishwakarma-003
+  field: 历史用法/起源
+  source_id: ch05-asia-africa-americas
+  source_span: L151
+  original_quote: 维什瓦卡玛是一个在12世纪开始出现在铭文上的术语，起源于建设寺庙过程中的密切合作关系，工匠们的理念统一在维什瓦卡玛的理念下，但他们也服务于凭借自身力量成为商业中心的城镇民众。
+  claim_scope: basic_fact
+  accessed_date: null

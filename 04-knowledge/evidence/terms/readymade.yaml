@@ -1,0 +1,39 @@
+# 证据表 · readymade
+# 生成：scripts/build_evidence.py（evidence_id / source_id / source_span / original_quote 不要手改）
+# 手填：field =「<字段组>/<项目>」，claim_scope = 五级之一
+# 空 field 或空 claim_scope 视为未登记，check_evidence.py 报 E。
+schema_version: 1
+kind: evidence-table
+ku_id: terms/readymade.md
+ku_type: term
+doc_id: ch18-avant-garde
+independence_group: book_ch18-avant-garde
+evidence:
+- evidence_id: evd-readymade-001
+  field: 基本信息/提出
+  source_id: ch18-avant-garde
+  source_span: L590
+  original_quote: 1913年，杜尚建造了他的第一个“现成品”（readymades），日常生活的对象，如瓶架和安装在凳子上的自行车轮，他宣称是艺术，因为他把他们放在了展览上。
+  claim_scope: basic_fact
+  accessed_date: null
+- evidence_id: evd-readymade-002
+  field: 创作过程/方法
+  source_id: ch18-avant-garde
+  source_span: L592
+  original_quote: 杜尚的语言表达的主要主张是艺术可以是一个想法，也可以是一个对象。
+  claim_scope: basic_fact
+  accessed_date: null
+- evidence_id: evd-readymade-003
+  field: 创作过程/方法
+  source_id: ch18-avant-garde
+  source_span: L592
+  original_quote: 艺术家实际上不需要做任何事，但可以简单地宣布一件事，甚至是一种姿态，他认为“现成品”即是艺术。
+  claim_scope: basic_fact
+  accessed_date: null
+- evidence_id: evd-readymade-004
+  field: 评价与研究/定位
+  source_id: ch18-avant-garde
+  source_span: L594
+  original_quote: 杜尚设计手段的重要性在于他的观点，即一个对象或图像的意义可以简单地通过将它放在一个新的上下文中来进行改变，例如艺术画廊或者稍微改变它以使其成为别的东西。
+  claim_scope: basic_fact
+  accessed_date: null

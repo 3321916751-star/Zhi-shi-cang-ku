@@ -1,0 +1,32 @@
+# 证据表 · briggs-dream-car
+# 生成：scripts/build_evidence.py（evidence_id / source_id / source_span / original_quote 不要手改）
+# 手填：field =「<字段组>/<项目>」，claim_scope = 五级之一
+# 空 field 或空 claim_scope 视为未登记，check_evidence.py 报 E。
+schema_version: 1
+kind: evidence-table
+ku_id: works/briggs-dream-car.md
+ku_type: work
+doc_id: ch28-united-states
+independence_group: book_ch28-united-states
+evidence:
+- evidence_id: evd-briggs-dream-car-001
+  field: 基本信息/设计者
+  source_id: ch28-united-states
+  source_span: L494
+  original_quote: 布里格斯公司的“梦之车”与大众的原型车，费迪南·保时捷设计的“克莱恩奥拓”（Kleinauto）或“32型”车有些相似之处。
+  claim_scope: basic_fact
+  accessed_date: null
+- evidence_id: evd-briggs-dream-car-002
+  field: 创作过程/造型
+  source_id: ch28-united-states
+  source_span: L494
+  original_quote: 它的发动机在后面，有着略带弧线的车身以及低矮的车窗，圆形挡泥板遮盖了后轮。
+  claim_scope: basic_fact
+  accessed_date: null
+- evidence_id: evd-briggs-dream-car-003
+  field: 创作过程/对比
+  source_id: ch28-united-states
+  source_span: L494
+  original_quote: 虽然加尔达在航空设计方面的背景可能有助于设计这款车的曲线造型，但“梦之车”并不是贝尔·盖迪斯出版《地平线》时在汽车模型上投射出的严格的空气动力学的感觉。
+  claim_scope: basic_fact
+  accessed_date: null

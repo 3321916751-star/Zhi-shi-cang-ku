@@ -1,0 +1,25 @@
+# 证据表 · japanese-sword-steel
+# 生成：scripts/build_evidence.py（evidence_id / source_id / source_span / original_quote 不要手改）
+# 手填：field =「<字段组>/<项目>」，claim_scope = 五级之一
+# 空 field 或空 claim_scope 视为未登记，check_evidence.py 报 E。
+schema_version: 1
+kind: evidence-table
+ku_id: works/japanese-sword-steel.md
+ku_type: work
+doc_id: ch07-cultural-encounters
+independence_group: book_ch07-cultural-encounters
+evidence:
+- evidence_id: evd-japanese-sword-steel-001
+  field: 创作过程/样式
+  source_id: ch07-cultural-encounters
+  source_span: L480
+  original_quote: 日本铸剑师沿用平安（Heian）时代的炼钢技艺，并设计出了弯刀的新样式。
+  claim_scope: basic_fact
+  accessed_date: null
+- evidence_id: evd-japanese-sword-steel-002
+  field: 评价与研究/背景
+  source_id: ch07-cultural-encounters
+  source_span: L480
+  original_quote: 日本在13世纪成功抵御蒙古人侵略的同时，也提升了刀剑制
+  claim_scope: source_claim
+  accessed_date: null

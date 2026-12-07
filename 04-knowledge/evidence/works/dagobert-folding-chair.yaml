@@ -1,0 +1,39 @@
+# 证据表 · dagobert-folding-chair
+# 生成：scripts/build_evidence.py（evidence_id / source_id / source_span / original_quote 不要手改）
+# 手填：field =「<字段组>/<项目>」，claim_scope = 五级之一
+# 空 field 或空 claim_scope 视为未登记，check_evidence.py 报 E。
+schema_version: 1
+kind: evidence-table
+ku_id: works/dagobert-folding-chair.md
+ku_type: work
+doc_id: ch04-medieval-islamic
+independence_group: book_ch04-medieval-islamic
+evidence:
+- evidence_id: evd-dagobert-folding-chair-001
+  field: 创作过程/形制来源
+  source_id: ch04-medieval-islamic
+  source_span: L57
+  original_quote: 中世纪的手工艺人继续制造早期文化中创造的陶器、玻璃器、家具和金属器等物件。
+  claim_scope: source_claim
+  accessed_date: null
+- evidence_id: evd-dagobert-folding-chair-002
+  field: 创作者/所有者
+  source_id: ch04-medieval-islamic
+  source_span: L57
+  original_quote: 一些早 期家具样式被保存了下来，其中包括X形凳子，它还启发了法国墨洛温王朝（Merovingian）国王达戈贝特（Dagobert）的铁质折叠椅（图4.01）的产生。
+  claim_scope: basic_fact
+  accessed_date: null
+- evidence_id: evd-dagobert-folding-chair-003
+  field: 评价与研究/本章定性
+  source_id: ch04-medieval-islamic
+  source_span: L57
+  original_quote: 从外形和用途来看，这是一种过渡性物品，容易让人回想起罗马的克尔利斯椅，以及用动物形象装饰象征权利的埃及王座。
+  claim_scope: source_claim
+  accessed_date: null
+- evidence_id: evd-dagobert-folding-chair-004
+  field: 基本信息/年代
+  source_id: ch04-medieval-islamic
+  source_span: L57
+  original_quote: 这种物件可追溯至7世纪，椅背和扶手上设计了复杂的纹饰，由动物造型作为椅腿，这表现了中世纪早期金属匠人高超的技艺。
+  claim_scope: basic_fact
+  accessed_date: null

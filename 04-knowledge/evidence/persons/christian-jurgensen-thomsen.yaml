@@ -1,0 +1,39 @@
+# 证据表 · christian-jurgensen-thomsen
+# 生成：scripts/build_evidence.py（evidence_id / source_id / source_span / original_quote 不要手改）
+# 手填：field =「<字段组>/<项目>」，claim_scope = 五级之一
+# 空 field 或空 claim_scope 视为未登记，check_evidence.py 报 E。
+schema_version: 1
+kind: evidence-table
+ku_id: persons/christian-jurgensen-thomsen.md
+ku_type: person
+doc_id: ch01-prehistory
+independence_group: book_ch01-prehistory
+evidence:
+- evidence_id: evd-christian-jurgensen-thomsen-001
+  field: 职业与生平履历/系统总结三时代
+  source_id: ch01-prehistory
+  source_span: L81
+  original_quote: 石器时代是丹麦考古学家、克里斯蒂安斯泰恩森·托姆森（Jurgensen Thomsen, 1788—1865年）于19世纪初系统总结的三个时代之一，另两个时代是青铜时代和铁器时代
+  claim_scope: basic_fact
+  accessed_date: null
+- evidence_id: evd-christian-jurgensen-thomsen-002
+  field: 职业与生平履历/分类目的
+  source_id: ch01-prehistory
+  source_span: L81
+  original_quote: 托姆森的目的是找到一个为不同地区、不同时代制造的史前古器物进行分类的体系。这种体系让他能够基于外观、材料和其他因素将相似的史前古器物联系起来
+  claim_scope: source_claim
+  accessed_date: null
+- evidence_id: evd-christian-jurgensen-thomsen-003
+  field: 职业与生平履历/方法
+  source_id: ch01-prehistory
+  source_span: L81
+  original_quote: 按年代顺序排列群组的方法不仅实现了按照工具制造的时代特征归类，也让人们能更好地理解制造石器的人类及其祖先
+  claim_scope: source_claim
+  accessed_date: null
+- evidence_id: evd-christian-jurgensen-thomsen-004
+  field: 评价与研究/影响
+  source_id: ch01-prehistory
+  source_span: L81
+  original_quote: 在苏格兰，考古学家丹尼尔·威尔逊(Daniel Wilson, 1816—1892年)以三时代系统为依据，在丹麦国家博物馆模仿了托姆森的古器排列方式，并于1851年发表了一本专著，在其中向以母语为英语的大众介绍了“史前”一词
+  claim_scope: basic_fact
+  accessed_date: null

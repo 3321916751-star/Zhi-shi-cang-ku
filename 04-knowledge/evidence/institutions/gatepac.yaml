@@ -1,0 +1,33 @@
+# 证据表 · gatepac
+# 生成：scripts/build_evidence.py（evidence_id / source_id / source_span / original_quote 不要手改）
+# 手填：field =「<字段组>/<项目>」，claim_scope = 五级之一
+# 空 field 或空 claim_scope 视为未登记，check_evidence.py 报 E。
+schema_version: 1
+kind: evidence-table
+ku_id: institutions/gatepac.md
+ku_type: institution
+doc_id: ch24-western-southern-europe
+independence_group: book_ch24-western-southern-europe
+evidence:
+- evidence_id: evd-gatepac-001
+  field: 基本信息/成立
+  source_id: ch24-western-southern-europe
+  source_span: L705
+  original_quote: 1930年，一个自称“西班牙当代建筑进步建筑师和技工团”（Grupo de Artistas y Tecnicos Españoles para el Progreso de la Arquitectura Contemporanea/Group of Spanish Architects and Technicians for the Progress of Contemporary
+    Architecture，简称GATEPAC）的新组织建立。
+  claim_scope: basic_fact
+  accessed_date: null
+- evidence_id: evd-gatepac-002
+  field: 创作过程/构成
+  source_id: ch24-western-southern-europe
+  source_span: L705
+  original_quote: 这个组织吸纳了包括“巴塞罗那核心”（Barcelona nucleus）在内的其他所有组织，并沿用了这一名称。
+  claim_scope: basic_fact
+  accessed_date: null
+- evidence_id: evd-gatepac-003
+  field: 创作过程/出版
+  source_id: ch24-western-southern-europe
+  source_span: L707
+  original_quote: '1931 年至 1937 年，GATEPAC 出版了一本重要杂志：《A.C.: 当代活动文献》（A.C.: Documentos de Actividad Contemporánea）。'
+  claim_scope: basic_fact
+  accessed_date: null

@@ -1,0 +1,39 @@
+# 证据表 · vargas-large-enterprise
+# 生成：scripts/build_evidence.py（evidence_id / source_id / source_span / original_quote 不要手改）
+# 手填：field =「<字段组>/<项目>」，claim_scope = 五级之一
+# 空 field 或空 claim_scope 视为未登记，check_evidence.py 报 E。
+schema_version: 1
+kind: evidence-table
+ku_id: terms/vargas-large-enterprise.md
+ku_type: term
+doc_id: ch29-latin-america-caribbean
+independence_group: book_ch29-latin-america-caribbean
+evidence:
+- evidence_id: evd-vargas-large-enterprise-001
+  field: 创作过程/大企业
+  source_id: ch29-latin-america-caribbean
+  source_span: L506
+  original_quote: 瓦加斯政府对大型企业尤其感兴趣。
+  claim_scope: basic_fact
+  accessed_date: null
+- evidence_id: evd-vargas-large-enterprise-002
+  field: 创作过程/需求
+  source_id: ch29-latin-america-caribbean
+  source_span: L506
+  original_quote: 在其开展的诸多项目中包括巴西第一家在沃尔塔雷东达（Volta Redonda）建立的综合性钢铁厂和成立于1943年的国家汽车厂（National Motor Factory）。
+  claim_scope: basic_fact
+  accessed_date: null
+- evidence_id: evd-vargas-large-enterprise-003
+  field: 创作过程/学校
+  source_id: ch29-latin-america-caribbean
+  source_span: L506
+  original_quote: 1930年，军队成立了军事技术学校（Escola Técnicado Exército），并成为了为工厂和工业实验室培训工作人员的地方。
+  claim_scope: basic_fact
+  accessed_date: null
+- evidence_id: evd-vargas-large-enterprise-004
+  field: 创作过程/航空
+  source_id: ch29-latin-america-caribbean
+  source_span: L506
+  original_quote: 遵照安东尼奥·盖德斯·穆尼斯（Antonio Guedez Muniz, 1900—1985）设计的首架巴西飞机，这所技术学校制定了一个航空工程计划。
+  claim_scope: basic_fact
+  accessed_date: null

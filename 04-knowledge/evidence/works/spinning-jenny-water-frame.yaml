@@ -1,0 +1,39 @@
+# 证据表 · spinning-jenny-water-frame
+# 生成：scripts/build_evidence.py（evidence_id / source_id / source_span / original_quote 不要手改）
+# 手填：field =「<字段组>/<项目>」，claim_scope = 五级之一
+# 空 field 或空 claim_scope 视为未登记，check_evidence.py 报 E。
+schema_version: 1
+kind: evidence-table
+ku_id: works/spinning-jenny-water-frame.md
+ku_type: work
+doc_id: ch08-industrial-revolution
+independence_group: book_ch08-industrial-revolution
+evidence:
+- evidence_id: evd-spinning-jenny-water-frame-001
+  field: 评价与研究/意义
+  source_id: ch08-industrial-revolution
+  source_span: L22
+  original_quote: 1760年左右，数个新发明引发了生产力的一次巨大飞跃。
+  claim_scope: source_claim
+  accessed_date: null
+- evidence_id: evd-spinning-jenny-water-frame-002
+  field: 创作过程/珍妮纺纱机
+  source_id: ch08-industrial-revolution
+  source_span: L22
+  original_quote: 首先是詹姆斯·哈格里夫斯（James Hargreave, 1720—1778年）1764年发明的珍妮纺纱机，其意义不仅在于在转轮上添加几根纺锤，更在于它不需要机械动力就能够让一个工人完成之前数个工人的工作（图8.01）。
+  claim_scope: basic_fact
+  accessed_date: null
+- evidence_id: evd-spinning-jenny-water-frame-003
+  field: 创作过程/水力纺纱机
+  source_id: ch08-industrial-revolution
+  source_span: L22
+  original_quote: 理查德·阿克莱特（Richard Arkwright, 1732—1792年）发明的依靠水力驱动的水力纺纱机更为高效。
+  claim_scope: basic_fact
+  accessed_date: null
+- evidence_id: evd-spinning-jenny-water-frame-004
+  field: 评价与研究/阿克莱特角色
+  source_id: ch08-industrial-revolution
+  source_span: L22
+  original_quote: 据推测，阿克莱特很可能不是纺织机械的发明人，但从应用推广上来说他是最成功的。
+  claim_scope: interpretive_claim
+  accessed_date: null

@@ -1,0 +1,39 @@
+# 证据表 · life-magazine-photojournalism
+# 生成：scripts/build_evidence.py（evidence_id / source_id / source_span / original_quote 不要手改）
+# 手填：field =「<字段组>/<项目>」，claim_scope = 五级之一
+# 空 field 或空 claim_scope 视为未登记，check_evidence.py 报 E。
+schema_version: 1
+kind: evidence-table
+ku_id: publications/life-magazine-photojournalism.md
+ku_type: publication
+doc_id: ch28-united-states
+independence_group: book_ch28-united-states
+evidence:
+- evidence_id: evd-life-magazine-photojournalism-001
+  field: 创作过程/创刊
+  source_id: ch28-united-states
+  source_span: L906
+  original_quote: 当卢斯1936年出版《生活》杂志时，伯克-怀特加入员工团队，她拍摄的佩克堡大坝建设的照片被专门安排在第一期杂志封面上（图28.28）。
+  claim_scope: basic_fact
+  accessed_date: null
+- evidence_id: evd-life-magazine-photojournalism-002
+  field: 创作过程/革新
+  source_id: ch28-united-states
+  source_span: L906
+  original_quote: 正如《时代》的编辑通过缩短文本，使用当代词汇改变了文案的写作方式，《生活》围绕照片构建专题故事，并且利用照片传达突发新闻，通过这样重新定义了照片的功能。
+  claim_scope: basic_fact
+  accessed_date: null
+- evidence_id: evd-life-magazine-photojournalism-003
+  field: 创作过程/先例
+  source_id: ch28-united-states
+  source_span: L906
+  original_quote: 这是第一本美国照片杂志，学习了德国的《慕尼黑画报》和法国的Vu等欧洲的杂志的先例。
+  claim_scope: basic_fact
+  accessed_date: null
+- evidence_id: evd-life-magazine-photojournalism-004
+  field: 创作过程/先例
+  source_id: ch28-united-states
+  source_span: L906
+  original_quote: 卢斯预见到了《生活》杂志额外的教导功能，杂志的编辑利用照片、图表解释一些科学和医疗概念，以及世界事件的不同角度，从而实现这一功能。
+  claim_scope: basic_fact
+  accessed_date: null

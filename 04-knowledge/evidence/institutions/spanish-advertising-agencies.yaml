@@ -1,0 +1,32 @@
+# 证据表 · spanish-advertising-agencies
+# 生成：scripts/build_evidence.py（evidence_id / source_id / source_span / original_quote 不要手改）
+# 手填：field =「<字段组>/<项目>」，claim_scope = 五级之一
+# 空 field 或空 claim_scope 视为未登记，check_evidence.py 报 E。
+schema_version: 1
+kind: evidence-table
+ku_id: institutions/spanish-advertising-agencies.md
+ku_type: institution
+doc_id: ch24-western-southern-europe
+independence_group: book_ch24-western-southern-europe
+evidence:
+- evidence_id: evd-spanish-advertising-agencies-001
+  field: 基本信息/时期
+  source_id: ch24-western-southern-europe
+  source_span: L756
+  original_quote: 在20世纪20年代，广告公司在西班牙蓬勃发展，宣传国产商品，如化妆品、食品和香烟，以及来自国外的电影和汽车。
+  claim_scope: basic_fact
+  accessed_date: null
+- evidence_id: evd-spanish-advertising-agencies-002
+  field: 创作过程/本土
+  source_id: ch24-western-southern-europe
+  source_span: L756
+  original_quote: “赫利奥斯-百讯达”（Helios-Publicitas）和“洛斯·蒂罗勒斯”（Los Tiroleses）是位于马德里的西班牙公司，而“公共盛会”（Publicidad Gala）则是一家位于巴塞罗那的公司。
+  claim_scope: basic_fact
+  accessed_date: null
+- evidence_id: evd-spanish-advertising-agencies-003
+  field: 创作过程/外国
+  source_id: ch24-western-southern-europe
+  source_span: L760
+  original_quote: 米兰的一家广告公司“玛嘉”（Maga）在马德里开设了一个办事处，并向西班牙客户出售由意大利主要广告艺术家所设计海报的使用权。
+  claim_scope: basic_fact
+  accessed_date: null

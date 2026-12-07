@@ -1,0 +1,25 @@
+# 证据表 · hans-arp
+# 生成：scripts/build_evidence.py（evidence_id / source_id / source_span / original_quote 不要手改）
+# 手填：field =「<字段组>/<项目>」，claim_scope = 五级之一
+# 空 field 或空 claim_scope 视为未登记，check_evidence.py 报 E。
+schema_version: 1
+kind: evidence-table
+ku_id: persons/hans-arp.md
+ku_type: person
+doc_id: ch22-france
+independence_group: book_ch22-france
+evidence:
+- evidence_id: evd-hans-arp-001
+  field: 创作过程/职责
+  source_id: ch22-france
+  source_span: L78
+  original_quote: 这个项目交给了达达派艺术家汉斯·阿尔普设计，阿尔普还邀请凡·杜斯伯格与自己的妻子索菲·陶伯-阿尔普共同合作。
+  claim_scope: basic_fact
+  accessed_date: null
+- evidence_id: evd-hans-arp-002
+  field: 创作过程/风格
+  source_id: ch22-france
+  source_span: L80
+  original_quote: 索菲·陶伯-阿尔普设计了点心店和茶室，以及私密的“黎明宫酒吧”，而汉斯·阿尔普用自由有机形风格装饰了地下室的美式酒吧和地下舞厅。
+  claim_scope: basic_fact
+  accessed_date: null

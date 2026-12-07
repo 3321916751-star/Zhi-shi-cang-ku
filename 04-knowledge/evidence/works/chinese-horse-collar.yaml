@@ -1,0 +1,25 @@
+# 证据表 · chinese-horse-collar
+# 生成：scripts/build_evidence.py（evidence_id / source_id / source_span / original_quote 不要手改）
+# 手填：field =「<字段组>/<项目>」，claim_scope = 五级之一
+# 空 field 或空 claim_scope 视为未登记，check_evidence.py 报 E。
+schema_version: 1
+kind: evidence-table
+ku_id: works/chinese-horse-collar.md
+ku_type: work
+doc_id: ch05-asia-africa-americas
+independence_group: book_ch05-asia-africa-americas
+evidence:
+- evidence_id: evd-chinese-horse-collar-001
+  field: 基本信息/功能
+  source_id: ch05-asia-africa-americas
+  source_span: L39
+  original_quote: 在其他发明方面，中国还发明了防止马匹窒息的胸带马具。
+  claim_scope: basic_fact
+  accessed_date: null
+- evidence_id: evd-chinese-horse-collar-002
+  field: 基本信息/年代
+  source_id: ch05-asia-africa-americas
+  source_span: L39
+  original_quote: 这些发明在汉代得以广泛应用（公元前206—公元220年），而这在8世纪才在欧洲出现。
+  claim_scope: basic_fact
+  accessed_date: null

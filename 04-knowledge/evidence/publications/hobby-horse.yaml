@@ -1,0 +1,46 @@
+# 证据表 · hobby-horse
+# 生成：scripts/build_evidence.py（evidence_id / source_id / source_span / original_quote 不要手改）
+# 手填：field =「<字段组>/<项目>」，claim_scope = 五级之一
+# 空 field 或空 claim_scope 视为未登记，check_evidence.py 报 E。
+schema_version: 1
+kind: evidence-table
+ku_id: publications/hobby-horse.md
+ku_type: publication
+doc_id: ch10-arts-crafts
+independence_group: book_ch10-arts-crafts
+evidence:
+- evidence_id: evd-hobby-horse-001
+  field: 基本信息/创办年
+  source_id: ch10-arts-crafts
+  source_span: L289
+  original_quote: 世纪行会于1884年开始发行文学与艺术季刊《木马》（Hobby Horse）。
+  claim_scope: basic_fact
+  accessed_date: null
+- evidence_id: evd-hobby-horse-002
+  field: 基本信息/编辑
+  source_id: ch10-arts-crafts
+  source_span: L289
+  original_quote: 该杂志的编辑是马克穆多和赫伯特·霍恩（Herbert Horne, 1864—1916年），目的是提升人们对世纪行会的兴趣，并出版优秀年轻作 家和艺术家的作品。
+  claim_scope: basic_fact
+  accessed_date: null
+- evidence_id: evd-hobby-horse-003
+  field: 评价与研究/定位
+  source_id: ch10-arts-crafts
+  source_span: L295
+  original_quote: 《木马》是英国19世纪后期自觉设计的第一本小杂志，马克穆多就像对行会生产的其他物品一样，对这份杂志投入了同样多的关注。
+  claim_scope: interpretive_claim
+  accessed_date: null
+- evidence_id: evd-hobby-horse-004
+  field: 创作过程/设计
+  source_id: ch10-arts-crafts
+  source_span: L297
+  original_quote: 印刷在手工纸上的《木马》有着以宽页边距和雅致字体排印所形成的得体版面设计。
+  claim_scope: basic_fact
+  accessed_date: null
+- evidence_id: evd-hobby-horse-005
+  field: 评价与研究/定位
+  source_id: ch10-arts-crafts
+  source_span: L297
+  original_quote: 它同样成为欧洲大陆其他小杂志的样板，如比利时的《当下及以后》（Van Nu en Straks），可能还有维也纳的《圣春》（Ver Sacrum）和德国的《潘》（Pan）和《青年》（Jugend）。
+  claim_scope: source_claim
+  accessed_date: null

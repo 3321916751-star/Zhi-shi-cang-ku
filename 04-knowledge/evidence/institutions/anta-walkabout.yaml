@@ -1,0 +1,60 @@
+# 证据表 · anta-walkabout
+# 生成：scripts/build_evidence.py（evidence_id / source_id / source_span / original_quote 不要手改）
+# 手填：field =「<字段组>/<项目>」，claim_scope = 五级之一
+# 空 field 或空 claim_scope 视为未登记，check_evidence.py 报 E。
+schema_version: 1
+kind: evidence-table
+ku_id: institutions/anta-walkabout.md
+ku_type: institution
+doc_id: ch31-commonwealth
+independence_group: book_ch31-commonwealth
+evidence:
+- evidence_id: evd-anta-walkabout-001
+  field: 创作过程/ANTA
+  source_id: ch31-commonwealth
+  source_span: L474
+  original_quote: 1929年，澳大利亚国家旅游协会（ANTA）成立，刚开始由哈罗德·克拉普（Harold Clapp）担任主席，随后澳大利亚政府发起了一项重要倡议——促进为国家经济做出重要贡献的旅游业。
+  claim_scope: basic_fact
+  accessed_date: null
+- evidence_id: evd-anta-walkabout-002
+  field: 创作过程/资金
+  source_id: ch31-commonwealth
+  source_span: L474
+  original_quote: 这项倡议的资金包括设计和制作海报的费用、海外期刊的广告费、向旅游代理商提供的手册费用以及制作各种出版物和电影的费用等，这些资金都来自政府和其他能够从增加的旅客数量中获益的组织机构，如联邦铁路、酒店和航运公司等。
+  claim_scope: basic_fact
+  accessed_date: null
+- evidence_id: evd-anta-walkabout-003
+  field: 创作过程/杂志
+  source_id: ch31-commonwealth
+  source_span: L484
+  original_quote: ANTA 还出版了一本画报杂志——《徒步旅行》（Walkabout），于 1934 年发行创刊号。
+  claim_scope: basic_fact
+  accessed_date: null
+- evidence_id: evd-anta-walkabout-004
+  field: 创作过程/摄影
+  source_id: ch31-commonwealth
+  source_span: L484
+  original_quote: 这本旅游杂志希望通过文化、地理和科学等方面的文章促进澳大利亚的旅游业，它的文章用了许多照片作为插图，这也使之成为了澳大利亚摄影新闻工作发展的重要媒介。
+  claim_scope: basic_fact
+  accessed_date: null
+- evidence_id: evd-anta-walkabout-005
+  field: 创作过程/福尔摩斯
+  source_id: ch31-commonwealth
+  source_span: L486
+  original_quote: 查尔斯·福尔摩斯（Charles Holmes）对该杂志的内容有着重要的影响，他是30年来ANTA的核心人物。
+  claim_scope: basic_fact
+  accessed_date: null
+- evidence_id: evd-anta-walkabout-006
+  field: 创作过程/三视角
+  source_id: ch31-commonwealth
+  source_span: L501
+  original_quote: 吉利安·巴恩斯（Jillian Barnes）曾定义了在福尔摩斯的指导下《徒步旅行》为游客展示澳大利亚风景的三种方式。
+  claim_scope: basic_fact
+  accessed_date: null
+- evidence_id: evd-anta-walkabout-007
+  field: 创作过程/帝国
+  source_id: ch31-commonwealth
+  source_span: L501
+  original_quote: 第一种是通过“帝国”的视角，赞颂英国对澳洲大陆的发现，及其对恶劣地形的征服；第二种是从“先驱”旅行者的角度，将拥有现代文明的澳大利亚中心和无法适应现代文明的土著人民结合起来；第三是从“人类学”的角度，涉及将前现代人民与西方进步形象并置。
+  claim_scope: basic_fact
+  accessed_date: null

@@ -1,0 +1,46 @@
+# 证据表 · lebanon-womens-magazines
+# 生成：scripts/build_evidence.py（evidence_id / source_id / source_span / original_quote 不要手改）
+# 手填：field =「<字段组>/<项目>」，claim_scope = 五级之一
+# 空 field 或空 claim_scope 视为未登记，check_evidence.py 报 E。
+schema_version: 1
+kind: evidence-table
+ku_id: publications/lebanon-womens-magazines.md
+ku_type: publication
+doc_id: ch32-middle-east
+independence_group: book_ch32-middle-east
+evidence:
+- evidence_id: evd-lebanon-womens-magazines-001
+  field: 创作过程/定位
+  source_id: ch32-middle-east
+  source_span: L915
+  original_quote: 与讽刺类周报针对大部分男性读者的定位不同，少数在20世纪20年代创办的杂志将目标群 体定在女性，虽然它们对黎巴嫩的社会和政治进行了广泛的批判。
+  claim_scope: basic_fact
+  accessed_date: null
+- evidence_id: evd-lebanon-womens-magazines-002
+  field: 创作过程/创办
+  source_id: ch32-middle-east
+  source_span: L915
+  original_quote: 第一个创办的该类杂志是《新女性》（Julia Dimashqiya's al-Mar'a al'jadida，创办于1921年），之后依次创办了《黎明》（Najla Abu al-Lam's al-Fajr）、《大马士革之光》（Nazik 'Abid's Nur al-Fayha'）和《闺房》（al-Khidr，创办人Afifa Fandi）。
+  claim_scope: basic_fact
+  accessed_date: null
+- evidence_id: evd-lebanon-womens-magazines-003
+  field: 创作过程/封面
+  source_id: ch32-middle-east
+  source_span: L915
+  original_quote: 《新女性》以新闻的格式发行，其封面包含两个文本框和一个报头，以及手写标题和一个女性怀抱熟睡的婴儿的形象。
+  claim_scope: basic_fact
+  accessed_date: null
+- evidence_id: evd-lebanon-womens-magazines-004
+  field: 创作过程/专业
+  source_id: ch32-middle-east
+  source_span: L917
+  original_quote: 1945 年，300 多个专业杂志在叙利亚和黎巴嫩开始发行，涉及文学、政治讽刺、女性话题和电影等各个主题。
+  claim_scope: basic_fact
+  accessed_date: null
+- evidence_id: evd-lebanon-womens-magazines-005
+  field: 创作过程/广告
+  source_id: ch32-middle-east
+  source_span: L917
+  original_quote: 和埃及与伊朗一样，其中一些出版物也会刊登广告，为香水、电器和护发产品等进口产品做宣传。
+  claim_scope: basic_fact
+  accessed_date: null

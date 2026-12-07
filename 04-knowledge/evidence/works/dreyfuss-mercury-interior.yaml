@@ -1,0 +1,32 @@
+# 证据表 · dreyfuss-mercury-interior
+# 生成：scripts/build_evidence.py（evidence_id / source_id / source_span / original_quote 不要手改）
+# 手填：field =「<字段组>/<项目>」，claim_scope = 五级之一
+# 空 field 或空 claim_scope 视为未登记，check_evidence.py 报 E。
+schema_version: 1
+kind: evidence-table
+ku_id: works/dreyfuss-mercury-interior.md
+ku_type: work
+doc_id: ch28-united-states
+independence_group: book_ch28-united-states
+evidence:
+- evidence_id: evd-dreyfuss-mercury-interior-001
+  field: 创作过程/素净
+  source_id: ch28-united-states
+  source_span: L608
+  original_quote: 德雷夫斯为观景车厢、起居车厢以及卧铺车厢设计了素净的内饰，很好地补充了外观设计。
+  claim_scope: basic_fact
+  accessed_date: null
+- evidence_id: evd-dreyfuss-mercury-interior-002
+  field: 创作过程/通勤
+  source_id: ch28-united-states
+  source_span: L608
+  original_quote: 他重新设计的通勤车厢具有宽大的窗户，里面安装舒适的安乐椅，椅子的角度转向窗户以便于乘客欣赏外面的景色。
+  claim_scope: basic_fact
+  accessed_date: null
+- evidence_id: evd-dreyfuss-mercury-interior-003
+  field: 创作过程/起居
+  source_id: ch28-united-states
+  source_span: L608
+  original_quote: 起居车厢配有可移动的座椅、餐桌和阅读灯，整个室内设计采用暖色，为火车内饰设定了高品位而舒适的新标准。
+  claim_scope: basic_fact
+  accessed_date: null

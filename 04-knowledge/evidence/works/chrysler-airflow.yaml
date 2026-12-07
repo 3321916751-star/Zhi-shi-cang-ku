@@ -1,0 +1,46 @@
+# 证据表 · chrysler-airflow
+# 生成：scripts/build_evidence.py（evidence_id / source_id / source_span / original_quote 不要手改）
+# 手填：field =「<字段组>/<项目>」，claim_scope = 五级之一
+# 空 field 或空 claim_scope 视为未登记，check_evidence.py 报 E。
+schema_version: 1
+kind: evidence-table
+ku_id: works/chrysler-airflow.md
+ku_type: work
+doc_id: ch28-united-states
+independence_group: book_ch28-united-states
+evidence:
+- evidence_id: evd-chrysler-airflow-001
+  field: 创作过程/试验
+  source_id: ch28-united-states
+  source_span: L546
+  original_quote: “气流”车被宣传为一款流线型汽车，并且它的设计实际上是基于一系列风洞试验。
+  claim_scope: basic_fact
+  accessed_date: null
+- evidence_id: evd-chrysler-airflow-002
+  field: 创作过程/试验
+  source_id: ch28-united-states
+  source_span: L546
+  original_quote: 沃尔特·克莱斯勒购买的ZSB工程公司的“三个火枪手”之一的卡尔·布里尔，最初提出了它的概念。
+  claim_scope: basic_fact
+  accessed_date: null
+- evidence_id: evd-chrysler-airflow-003
+  field: 创作过程/造型
+  source_id: ch28-united-states
+  source_span: L546
+  original_quote: 测试很快证明传统的盒子形车身在空气动力学方面效率不高，克莱斯勒工程师取而代之为空气动力学车身，带有曲线的前端，圆形的格栅以及凹陷的车大灯（彩图45）。
+  claim_scope: basic_fact
+  accessed_date: null
+- evidence_id: evd-chrysler-airflow-004
+  field: 创作过程/技术
+  source_id: ch28-united-states
+  source_span: L546
+  original_quote: 除了低矮的车身造型，布里尔和他团队的工程师推出了很多技术革新，包括用钢质车架彻底替换了当时普遍采用的在金属底盘上用螺钉铆钉的木质车身结构。
+  claim_scope: basic_fact
+  accessed_date: null
+- evidence_id: evd-chrysler-airflow-005
+  field: 创作过程/技术
+  source_id: ch28-united-states
+  source_span: L546
+  original_quote: 因此，“气流”车比竞争对手更加坚固而轻巧，并且因为使用了创新的悬架系统，将后座椅移到后桥前面的位置上，使乘坐更加平顺。
+  claim_scope: basic_fact
+  accessed_date: null

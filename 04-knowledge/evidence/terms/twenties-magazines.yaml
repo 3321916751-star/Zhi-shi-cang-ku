@@ -1,0 +1,39 @@
+# 证据表 · twenties-magazines
+# 生成：scripts/build_evidence.py（evidence_id / source_id / source_span / original_quote 不要手改）
+# 手填：field =「<字段组>/<项目>」，claim_scope = 五级之一
+# 空 field 或空 claim_scope 视为未登记，check_evidence.py 报 E。
+schema_version: 1
+kind: evidence-table
+ku_id: terms/twenties-magazines.md
+ku_type: term
+doc_id: ch29-latin-america-caribbean
+independence_group: book_ch29-latin-america-caribbean
+evidence:
+- evidence_id: evd-twenties-magazines-001
+  field: 创作过程/分化
+  source_id: ch29-latin-america-caribbean
+  source_span: L591
+  original_quote: 20世纪20年代出版了不少新一代的杂志。
+  claim_scope: basic_fact
+  accessed_date: null
+- evidence_id: evd-twenties-magazines-002
+  field: 创作过程/创办
+  source_id: ch29-latin-america-caribbean
+  source_span: L591
+  original_quote: 一些杂志继续上一时期的风格，而其他杂志采用了在巴黎和纽约流行的装饰艺术风格。
+  claim_scope: basic_fact
+  accessed_date: null
+- evidence_id: evd-twenties-magazines-003
+  field: 创作过程/经历
+  source_id: ch29-latin-america-caribbean
+  source_span: L591
+  original_quote: 前文提及的《百代婴儿》的设计师安东尼奥·佩姆·维埃拉于1921年创办了《毛毛雨》（A Garoa）。
+  claim_scope: basic_fact
+  accessed_date: null
+- evidence_id: evd-twenties-magazines-004
+  field: 创作过程/编辑
+  source_id: ch29-latin-america-caribbean
+  source_span: L591
+  original_quote: 当时，佩姆已经为各种杂志撰稿，同时也进行书籍封面和图书的设计。
+  claim_scope: basic_fact
+  accessed_date: null

@@ -1,0 +1,60 @@
+# 证据表 · jaipur-school
+# 生成：scripts/build_evidence.py（evidence_id / source_id / source_span / original_quote 不要手改）
+# 手填：field =「<字段组>/<项目>」，claim_scope = 五级之一
+# 空 field 或空 claim_scope 视为未登记，check_evidence.py 报 E。
+schema_version: 1
+kind: evidence-table
+ku_id: institutions/jaipur-school.md
+ku_type: institution
+doc_id: ch16-asia-africa-preindustrial
+independence_group: book_ch16-asia-africa-preindustrial
+evidence:
+- evidence_id: evd-jaipur-school-001
+  field: 题名/中文名
+  source_id: ch16-asia-africa-preindustrial
+  source_span: L90
+  original_quote: 斋浦尔是一个没有直接由英国统治的相对独立国家，一个截然不同的工艺发展方式在这里悄然开展。
+  claim_scope: basic_fact
+  accessed_date: null
+- evidence_id: evd-jaipur-school-002
+  field: 基本信息/创办
+  source_id: ch16-asia-africa-preindustrial
+  source_span: L90
+  original_quote: 1860年，孙成立了公共事业部，并且在六年后创办了斋浦尔艺术学校。
+  claim_scope: basic_fact
+  accessed_date: null
+- evidence_id: evd-jaipur-school-003
+  field: 基本信息/目的
+  source_id: ch16-asia-africa-preindustrial
+  source_span: L90
+  original_quote: 目的是发展地方工业，为学生提供更多的就业机会，而这些学生最初来自当地的工匠种姓。
+  claim_scope: basic_fact
+  accessed_date: null
+- evidence_id: evd-jaipur-school-004
+  field: 创作过程/课程
+  source_id: ch16-asia-africa-preindustrial
+  source_span: L90
+  original_quote: 学校教授的课程包括木工、装饰木雕以及从锻造工艺到精致手工在内多种形式的金工，其中较为特别的是柯夫塔加莉（koft gari）工艺，这是一种在钢铁上镶金的技术，主要用于装饰刀剑、盾牌和匕首。
+  claim_scope: basic_fact
+  accessed_date: null
+- evidence_id: evd-jaipur-school-005
+  field: 创作过程/转向
+  source_id: ch16-asia-africa-preindustrial
+  source_span: L90
+  original_quote: 但是这些武器不能用于战争，而仅仅能用来做展示，因此最后它们成了旅游工艺品这一新兴市场中的主要商品。
+  claim_scope: basic_fact
+  accessed_date: null
+- evidence_id: evd-jaipur-school-006
+  field: 创作过程/扩展
+  source_id: ch16-asia-africa-preindustrial
+  source_span: L90
+  original_quote: 在斋浦尔学校教授的陶瓷课程中引入了库尔加的蓝陶装饰风格，库尔加是德里附近的一个镇，一直以来被认为是印度陶瓷工业的中心。
+  claim_scope: basic_fact
+  accessed_date: null
+- evidence_id: evd-jaipur-school-007
+  field: 评价与研究/定位
+  source_id: ch16-asia-africa-preindustrial
+  source_span: L90
+  original_quote: 此外，学校的课程还包括刺绣和钟表制造等，学校传授给学生的都是最为新潮和现代的工艺。
+  claim_scope: source_claim
+  accessed_date: null

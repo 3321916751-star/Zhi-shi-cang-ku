@@ -1,0 +1,32 @@
+# 证据表 · hans-polzig
+# 生成：scripts/build_evidence.py（evidence_id / source_id / source_span / original_quote 不要手改）
+# 手填：field =「<字段组>/<项目>」，claim_scope = 五级之一
+# 空 field 或空 claim_scope 视为未登记，check_evidence.py 报 E。
+schema_version: 1
+kind: evidence-table
+ku_id: persons/hans-polzig.md
+ku_type: person
+doc_id: ch21-weimar-germany
+independence_group: book_ch21-weimar-germany
+evidence:
+- evidence_id: evd-hans-polzig-001
+  field: 基本信息/身份
+  source_id: ch21-weimar-germany
+  source_span: L19
+  original_quote: 1919年9月的联盟会议之后，时任联盟主席的建筑师汉斯·波尔兹格（Hans Polzig, 1869—1936）在一次主题演讲中明确指出了工业生产与手工艺术之间的区别。
+  claim_scope: basic_fact
+  accessed_date: null
+- evidence_id: evd-hans-polzig-002
+  field: 创作过程/观点
+  source_id: ch21-weimar-germany
+  source_span: L19
+  original_quote: 波尔兹格将工业生产视作无情的逐利者，而艺术与手工则被视为自身价值的坚守者。
+  claim_scope: basic_fact
+  accessed_date: null
+- evidence_id: evd-hans-polzig-003
+  field: 创作过程/争议
+  source_id: ch21-weimar-germany
+  source_span: L19
+  original_quote: 在这些反对者中，主张优质设计的机械制造生产商罗伯特·博世（Robert Bosch, 1861—1942）对于波尔兹格认为机械生产不具有艺术性，且其较之于艺术和建筑呈现出明显劣势的言论极为愤慨。
+  claim_scope: basic_fact
+  accessed_date: null

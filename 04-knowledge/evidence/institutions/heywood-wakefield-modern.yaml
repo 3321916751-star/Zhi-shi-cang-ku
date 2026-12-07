@@ -1,0 +1,32 @@
+# 证据表 · heywood-wakefield-modern
+# 生成：scripts/build_evidence.py（evidence_id / source_id / source_span / original_quote 不要手改）
+# 手填：field =「<字段组>/<项目>」，claim_scope = 五级之一
+# 空 field 或空 claim_scope 视为未登记，check_evidence.py 报 E。
+schema_version: 1
+kind: evidence-table
+ku_id: institutions/heywood-wakefield-modern.md
+ku_type: institution
+doc_id: ch28-united-states
+independence_group: book_ch28-united-states
+evidence:
+- evidence_id: evd-heywood-wakefield-modern-001
+  field: 创作过程/系列
+  source_id: ch28-united-states
+  source_span: L200
+  original_quote: 有着100年历史的家具制造商海伍德-韦克菲尔德（Heywood-Wakefield），20世纪30年代推出了带有其他现代风格的“海伍德-韦克菲尔德现代家具系列”。
+  claim_scope: basic_fact
+  accessed_date: null
+- evidence_id: evd-heywood-wakefield-modern-002
+  field: 创作过程/设计师
+  source_id: ch28-united-states
+  source_span: L200
+  original_quote: 这家公司聘请了吉尔伯特·罗德、拉塞尔·赖特和其他一些设计师，开发了一系列外观一致的家具，它们都采用浅色的桦木作为材质，并使用柔和的圆角。
+  claim_scope: basic_fact
+  accessed_date: null
+- evidence_id: evd-heywood-wakefield-modern-003
+  field: 创作过程/并存
+  source_id: ch28-united-states
+  source_span: L200
+  original_quote: 这些现代家具补充了海伍德-韦克菲尔德的传统家具系列，那其中许多是由一位多产的设计师员工W.约瑟夫·卡尔设计的（W.Joseph Carr，生卒不详）。
+  claim_scope: basic_fact
+  accessed_date: null

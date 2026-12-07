@@ -1,0 +1,25 @@
+# 证据表 · venezuela-oil-companies
+# 生成：scripts/build_evidence.py（evidence_id / source_id / source_span / original_quote 不要手改）
+# 手填：field =「<字段组>/<项目>」，claim_scope = 五级之一
+# 空 field 或空 claim_scope 视为未登记，check_evidence.py 报 E。
+schema_version: 1
+kind: evidence-table
+ku_id: institutions/venezuela-oil-companies.md
+ku_type: institution
+doc_id: ch30-latin-america-south
+independence_group: book_ch30-latin-america-south
+evidence:
+- evidence_id: evd-venezuela-oil-companies-001
+  field: 创作过程/公司
+  source_id: ch30-latin-america-south
+  source_span: L394
+  original_quote: 油田的投资者主要包括三大美国石油公司，标准石油（Standard Oil）、壳牌（Shell）和海湾石油（Gulf），戈麦斯几乎将本国资源都卖给了它们。
+  claim_scope: basic_fact
+  accessed_date: null
+- evidence_id: evd-venezuela-oil-companies-002
+  field: 创作过程/后果
+  source_id: ch30-latin-america-south
+  source_span: L394
+  original_quote: 因此，能够吸引其他企业注资的资源也所剩无几。
+  claim_scope: basic_fact
+  accessed_date: null

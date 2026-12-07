@@ -1,0 +1,18 @@
+# 证据表 · dongfang-zazhi
+# 生成：scripts/build_evidence.py（evidence_id / source_id / source_span / original_quote 不要手改）
+# 手填：field =「<字段组>/<项目>」，claim_scope = 五级之一
+# 空 field 或空 claim_scope 视为未登记，check_evidence.py 报 E。
+schema_version: 1
+kind: evidence-table
+ku_id: publications/dongfang-zazhi.md
+ku_type: publication
+doc_id: ch35-asia-china-siam
+independence_group: book_ch35-asia-china-siam
+evidence:
+- evidence_id: evd-dongfang-zazhi-001
+  field: 创作过程/推出
+  source_id: ch35-asia-china-siam
+  source_span: L221
+  original_quote: 1904年，面对城市中产阶级的早期杂志之一——《东方杂志》（Dongfang zazhi），由商务印书馆推出，它的内容包括政治文章、文化评论、译文以及学术论文，最初它的出版者并未对外观设计加以注重。
+  claim_scope: basic_fact
+  accessed_date: null

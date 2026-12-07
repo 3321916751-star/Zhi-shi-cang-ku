@@ -1,0 +1,32 @@
+# 证据表 · c37-seg-058
+# 生成：scripts/build_evidence.py（evidence_id / source_id / source_span / original_quote 不要手改）
+# 手填：field =「<字段组>/<项目>」，claim_scope = 五级之一
+# 空 field 或空 claim_scope 视为未登记，check_evidence.py 报 E。
+schema_version: 1
+kind: evidence-table
+ku_id: events/c37-seg-058.md
+ku_type: event
+doc_id: ch37-second-world-war
+independence_group: book_ch37-second-world-war
+evidence:
+- evidence_id: evd-c37-seg-058-001
+  field: 创作过程/要点1
+  source_id: ch37-second-world-war
+  source_span: L168
+  original_quote: 威尔士飞船的外观看起来像一个传统的摩托艇，拥有一个额外插入的空桅杆和帆彼此连接起来将其掩饰成为一艘渔船。
+  claim_scope: basic_fact
+  accessed_date: null
+- evidence_id: evd-c37-seg-058-002
+  field: 创作过程/要点2
+  source_id: ch37-second-world-war
+  source_span: L168
+  original_quote: 然而因为生产时间不合适，在先期生产完成的同时，欧洲的秘密战争也结束了。
+  claim_scope: basic_fact
+  accessed_date: null
+- evidence_id: evd-c37-seg-058-003
+  field: 创作过程/要点3
+  source_id: ch37-second-world-war
+  source_span: L168
+  original_quote: 于是这些船只有一些被运到亚洲，但是同样没有发挥作用，因此威尔士飞船在二战中并没有投入使用。
+  claim_scope: basic_fact
+  accessed_date: null

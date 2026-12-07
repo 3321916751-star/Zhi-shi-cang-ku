@@ -1,0 +1,39 @@
+# 证据表 · jan-tschichold-basel
+# 生成：scripts/build_evidence.py（evidence_id / source_id / source_span / original_quote 不要手改）
+# 手填：field =「<字段组>/<项目>」，claim_scope = 五级之一
+# 空 field 或空 claim_scope 视为未登记，check_evidence.py 报 E。
+schema_version: 1
+kind: evidence-table
+ku_id: persons/jan-tschichold-basel.md
+ku_type: person
+doc_id: ch24-western-southern-europe
+independence_group: book_ch24-western-southern-europe
+evidence:
+- evidence_id: evd-jan-tschichold-basel-001
+  field: 基本信息/时间
+  source_id: ch24-western-southern-europe
+  source_span: L611
+  original_quote: 奇肖尔德是“新版面”设计的发起者，于1933年为逃离纳粹迫害来到巴塞尔。
+  claim_scope: basic_fact
+  accessed_date: null
+- evidence_id: evd-jan-tschichold-basel-002
+  field: 创作过程/著作
+  source_id: ch24-western-southern-europe
+  source_span: L615
+  original_quote: 这本书清楚地表明他对“新版面”设计不再像八年前出版自己的第一本书时那样苛刻。
+  claim_scope: basic_fact
+  accessed_date: null
+- evidence_id: evd-jan-tschichold-basel-003
+  field: 创作过程/转变
+  source_id: ch24-western-southern-europe
+  source_span: L615
+  original_quote: 在他对铅字的讨论中，奇肖尔德承认，无衬线字体不再是最佳选择。
+  claim_scope: basic_fact
+  accessed_date: null
+- evidence_id: evd-jan-tschichold-basel-004
+  field: 评价与研究/定位
+  source_id: ch24-western-southern-europe
+  source_span: L617
+  original_quote: 第二次世界大战后，他坚决反对“新版面”设计的僵化，瑞士众多设计师领袖，尤其是马克斯·比尔等人并不完全认同这种立场，因为他们正准备将工业广告和先锋设计的探索转变为一种成熟的国际风格。
+  claim_scope: basic_fact
+  accessed_date: null

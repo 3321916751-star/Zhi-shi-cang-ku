@@ -1,0 +1,39 @@
+# 证据表 · werkbund-1930-paris
+# 生成：scripts/build_evidence.py（evidence_id / source_id / source_span / original_quote 不要手改）
+# 手填：field =「<字段组>/<项目>」，claim_scope = 五级之一
+# 空 field 或空 claim_scope 视为未登记，check_evidence.py 报 E。
+schema_version: 1
+kind: evidence-table
+ku_id: events/werkbund-1930-paris.md
+ku_type: event
+doc_id: ch22-france
+independence_group: book_ch22-france
+evidence:
+- evidence_id: evd-werkbund-1930-paris-001
+  field: 基本信息/总监
+  source_id: ch22-france
+  source_span: L155
+  original_quote: 包豪斯的第一位校长沃尔特·格罗皮乌斯，也是德意志制造联盟创办以来的活跃分子，被选为德意志制造联盟展览的总监，他从前包豪斯教员中挑选了一支包括马塞尔·布劳耶、赫伯特·拜耶、拉兹洛·莫霍利-纳吉在内的团队一起工作。
+  claim_scope: basic_fact
+  accessed_date: null
+- evidence_id: evd-werkbund-1930-paris-002
+  field: 创作过程/主题
+  source_id: ch22-france
+  source_span: L155
+  original_quote: 这次展览的主题是十层酒店公寓的设计和装修，要求探讨同一屋檐下包含公共和私人空间的集体生活的可能性。
+  claim_scope: basic_fact
+  accessed_date: null
+- evidence_id: evd-werkbund-1930-paris-003
+  field: 评价与研究/评价
+  source_id: ch22-france
+  source_span: L155
+  original_quote: 这个展厅几乎专门展示钢管家具，不仅有放置为一定角度便于观看的照片，还对人们可能如何分享共同空间进行了大胆精彩的诠释，整个展厅与五年前SAD的“法国大使馆”展厅截然不同。
+  claim_scope: basic_fact
+  accessed_date: null
+- evidence_id: evd-werkbund-1930-paris-004
+  field: 评价与研究/评价
+  source_id: ch22-france
+  source_span: L155
+  original_quote: 1930年德意志制造联盟展厅开放前，格罗皮乌斯告诉法国记者，要关注“美的造型的标准化制造方式”，而且也将最新技术成果运用到家居建筑中，展现了在共享空间内建立社区的可能性。
+  claim_scope: basic_fact
+  accessed_date: null

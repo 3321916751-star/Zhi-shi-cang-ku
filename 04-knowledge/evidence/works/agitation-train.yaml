@@ -1,0 +1,32 @@
+# 证据表 · agitation-train
+# 生成：scripts/build_evidence.py（evidence_id / source_id / source_span / original_quote 不要手改）
+# 手填：field =「<字段组>/<项目>」，claim_scope = 五级之一
+# 空 field 或空 claim_scope 视为未登记，check_evidence.py 报 E。
+schema_version: 1
+kind: evidence-table
+ku_id: works/agitation-train.md
+ku_type: work
+doc_id: ch20-soviet-union
+independence_group: book_ch20-soviet-union
+evidence:
+- evidence_id: evd-agitation-train-001
+  field: 基本信息/代表
+  source_id: ch20-soviet-union
+  source_span: L86
+  original_quote: 第一列鼓动列车或“宣传列车”是列宁号（V. I. Lenin），它去过很多偏远地区的小镇。
+  claim_scope: basic_fact
+  accessed_date: null
+- evidence_id: evd-agitation-train-002
+  field: 创作过程/装备
+  source_id: ch20-soviet-union
+  source_span: L86
+  original_quote: 车上也装载了电影放映机和印刷机，这样他们能播放新闻短片，尤其是可以经常为从未看过电影的农民们放映，也可以印刷自己的报纸和传单。
+  claim_scope: basic_fact
+  accessed_date: null
+- evidence_id: evd-agitation-train-003
+  field: 评价与研究/效果
+  source_id: ch20-soviet-union
+  source_span: L86
+  original_quote: 事实证明有字幕的电影比起现场的鼓动者们来说，是更为有效的宣传方式，红星号牵引着一个漂浮的水上电影院，该影院在一个可容纳600到800人的游船上。
+  claim_scope: basic_fact
+  accessed_date: null

@@ -1,0 +1,32 @@
+# 证据表 · charles-wilkins
+# 生成：scripts/build_evidence.py（evidence_id / source_id / source_span / original_quote 不要手改）
+# 手填：field =「<字段组>/<项目>」，claim_scope = 五级之一
+# 空 field 或空 claim_scope 视为未登记，check_evidence.py 报 E。
+schema_version: 1
+kind: evidence-table
+ku_id: persons/charles-wilkins.md
+ku_type: person
+doc_id: ch16-asia-africa-preindustrial
+independence_group: book_ch16-asia-africa-preindustrial
+evidence:
+- evidence_id: evd-charles-wilkins-001
+  field: 题名/中文名
+  source_id: ch16-asia-africa-preindustrial
+  source_span: L127
+  original_quote: 孟加拉的州长任命英国的印刷商兼作家，东印度公司的雇员查理斯·威尔肯（Charles Wilkins, 1749—1836年）去监督，被认作是第一个孟加拉语的铅字模版的排版和铸刻。
+  claim_scope: basic_fact
+  accessed_date: null
+- evidence_id: evd-charles-wilkins-002
+  field: 创作过程/出版社
+  source_id: ch16-asia-africa-preindustrial
+  source_span: L129
+  original_quote: 1781年，威尔肯被委任为出版社负责人。
+  claim_scope: basic_fact
+  accessed_date: null
+- evidence_id: evd-charles-wilkins-003
+  field: 创作过程/梵语语法
+  source_id: ch16-asia-africa-preindustrial
+  source_span: L129
+  original_quote: 1786年，威尔肯回到英国，在这里他完成了《梵语语法》（A Grammar of the Sanskrit Language）。
+  claim_scope: basic_fact
+  accessed_date: null

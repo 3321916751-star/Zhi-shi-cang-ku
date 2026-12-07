@@ -1,0 +1,32 @@
+# 证据表 · olmec-culture
+# 生成：scripts/build_evidence.py（evidence_id / source_id / source_span / original_quote 不要手改）
+# 手填：field =「<字段组>/<项目>」，claim_scope = 五级之一
+# 空 field 或空 claim_scope 视为未登记，check_evidence.py 报 E。
+schema_version: 1
+kind: evidence-table
+ku_id: terms/olmec-culture.md
+ku_type: term
+doc_id: ch02-early-civilizations
+independence_group: book_ch02-early-civilizations
+evidence:
+- evidence_id: evd-olmec-culture-001
+  field: 名称/中文名
+  source_id: ch02-early-civilizations
+  source_span: L272
+  original_quote: 在中美洲，起源于约公元前1400年的奥尔梅克（Olmec）文化因生产玉、黑曜石和磁铁矿制成的奢侈手工艺品而闻名。
+  claim_scope: basic_fact
+  accessed_date: null
+- evidence_id: evd-olmec-culture-002
+  field: 基本信息/文字
+  source_id: ch02-early-civilizations
+  source_span: L272
+  original_quote: 奥尔梅克人可能是西半球首个发明文字系统的人种，比公元前500年的萨巴特克（Zapotec）文字要早。
+  claim_scope: basic_fact
+  accessed_date: null
+- evidence_id: evd-olmec-culture-003
+  field: 基本信息/历法
+  source_id: ch02-early-civilizations
+  source_span: L272
+  original_quote: 他们也可能是长历法的创造者，这是拉丁美洲早期文化采用的几个历法系统之一。
+  claim_scope: basic_fact
+  accessed_date: null

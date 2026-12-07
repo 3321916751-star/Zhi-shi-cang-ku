@@ -1,0 +1,46 @@
+# 证据表 · french-road-system
+# 生成：scripts/build_evidence.py（evidence_id / source_id / source_span / original_quote 不要手改）
+# 手填：field =「<字段组>/<项目>」，claim_scope = 五级之一
+# 空 field 或空 claim_scope 视为未登记，check_evidence.py 报 E。
+schema_version: 1
+kind: evidence-table
+ku_id: terms/french-road-system.md
+ku_type: term
+doc_id: ch17-modern-design
+independence_group: book_ch17-modern-design
+evidence:
+- evidence_id: evd-french-road-system-001
+  field: 题名/中文名
+  source_id: ch17-modern-design
+  source_span: L58
+  original_quote: 法国最伟大的力量之一就是优秀的道路系统，正是这种道路系统在最初时期促进了自行车制造业和旅游业的发展。
+  claim_scope: basic_fact
+  accessed_date: null
+- evidence_id: evd-french-road-system-002
+  field: 基本信息/起源
+  source_id: ch17-modern-design
+  source_span: L58
+  original_quote: 早期的道路标识系统得益于1890年左右的自行车运动。
+  claim_scope: basic_fact
+  accessed_date: null
+- evidence_id: evd-french-road-system-003
+  field: 创作过程/标识
+  source_id: ch17-modern-design
+  source_span: L58
+  original_quote: 数年后，法国旅游俱乐部发起了浩大的道路标识项目，这些标识不仅包括对路面状况的提醒，同时也标注着酒店、邮局、 景点以及危险情况的提示。
+  claim_scope: basic_fact
+  accessed_date: null
+- evidence_id: evd-french-road-system-004
+  field: 创作过程/警示
+  source_id: ch17-modern-design
+  source_span: L58
+  original_quote: 法国通用汽车协会（L'Association Generale Automoblie Francaises）出台了由15项简化标识组成的首个警示系统以提醒驾驶者路面状况。
+  claim_scope: basic_fact
+  accessed_date: null
+- evidence_id: evd-french-road-system-005
+  field: 创作过程/指南
+  source_id: ch17-modern-design
+  source_span: L58
+  original_quote: 为了刺激自驾游，米其林公司还在1900年发行了一系列关于城市和住宿的指南。
+  claim_scope: basic_fact
+  accessed_date: null

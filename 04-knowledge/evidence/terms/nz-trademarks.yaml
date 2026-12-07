@@ -1,0 +1,46 @@
+# 证据表 · nz-trademarks
+# 生成：scripts/build_evidence.py（evidence_id / source_id / source_span / original_quote 不要手改）
+# 手填：field =「<字段组>/<项目>」，claim_scope = 五级之一
+# 空 field 或空 claim_scope 视为未登记，check_evidence.py 报 E。
+schema_version: 1
+kind: evidence-table
+ku_id: terms/nz-trademarks.md
+ku_type: term
+doc_id: ch14-canada-australia-nz
+independence_group: book_ch14-canada-australia-nz
+evidence:
+- evidence_id: evd-nz-trademarks-001
+  field: 题名/中文名
+  source_id: ch14-canada-australia-nz
+  source_span: L398
+  original_quote: 许多产品都以商标识别，而这些商标的文化来源各不相同，有些涉及英国和殖民地主题，有些又衍生于不断增强的地方身份意识。
+  claim_scope: basic_fact
+  accessed_date: null
+- evidence_id: evd-nz-trademarks-002
+  field: 创作过程/鸟兽植物
+  source_id: ch14-canada-australia-nz
+  source_span: L398
+  original_quote: 后者有鸟兽与植物的形象，包括鹬鸵、恐鸟、蜜雀、提基、大蜥蜴、短尾蝙蝠、贝壳杉以及羊齿植物。
+  claim_scope: basic_fact
+  accessed_date: null
+- evidence_id: evd-nz-trademarks-003
+  field: 创作过程/毛利形象
+  source_id: ch14-canada-australia-nz
+  source_span: L398
+  original_quote: 另外一个重要的文化来源是毛利人的形象以及衍生于毛利语的产品名称和广告语。
+  claim_scope: basic_fact
+  accessed_date: null
+- evidence_id: evd-nz-trademarks-004
+  field: 创作过程/卡派
+  source_id: ch14-canada-australia-nz
+  source_span: L398
+  original_quote: 例如，卡派制靴厂的名称取自于毛利语词汇“kapai”，意为“好”，而旺阿努伊的火山牌肥皂公司在商标上使用了羊齿植物和一个文身的毛利人形象。
+  claim_scope: basic_fact
+  accessed_date: null
+- evidence_id: evd-nz-trademarks-005
+  field: 创作过程/写实
+  source_id: ch14-canada-australia-nz
+  source_span: L398
+  original_quote: 在澳大利亚，原住民往往被描绘得十分夸张，而在新西兰，毛利人通常被描绘得比较写实，面孔往往还带有浓重的文身。
+  claim_scope: basic_fact
+  accessed_date: null

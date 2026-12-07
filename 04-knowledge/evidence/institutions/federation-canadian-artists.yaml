@@ -1,0 +1,18 @@
+# 证据表 · federation-canadian-artists
+# 生成：scripts/build_evidence.py（evidence_id / source_id / source_span / original_quote 不要手改）
+# 手填：field =「<字段组>/<项目>」，claim_scope = 五级之一
+# 空 field 或空 claim_scope 视为未登记，check_evidence.py 报 E。
+schema_version: 1
+kind: evidence-table
+ku_id: institutions/federation-canadian-artists.md
+ku_type: institution
+doc_id: ch31-commonwealth
+independence_group: book_ch31-commonwealth
+evidence:
+- evidence_id: evd-federation-canadian-artists-001
+  field: 创作过程/成立
+  source_id: ch31-commonwealth
+  source_span: L37
+  original_quote: 1942年，新加拿大艺术家联合会(Federation of Canadian Artists)成立，并将工业工艺品纳入其中，使得工业设计又向前迈进了一步。
+  claim_scope: basic_fact
+  accessed_date: null

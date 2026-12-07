@@ -1,0 +1,18 @@
+# 证据表 · edward-johnston
+# 生成：scripts/build_evidence.py（evidence_id / source_id / source_span / original_quote 不要手改）
+# 手填：field =「<字段组>/<项目>」，claim_scope = 五级之一
+# 空 field 或空 claim_scope 视为未登记，check_evidence.py 报 E。
+schema_version: 1
+kind: evidence-table
+ku_id: persons/edward-johnston.md
+ku_type: person
+doc_id: ch23-britain
+independence_group: book_ch23-britain
+evidence:
+- evidence_id: evd-edward-johnston-001
+  field: 创作过程/作品
+  source_id: ch23-britain
+  source_span: L347
+  original_quote: 吉尔曾在中央工艺美术学院学习过字体设计，爱德华·约翰斯顿（Edward Johnston）当时也曾在这个学校和他一起学习，后来约翰斯顿为伦敦地铁系统设计过无衬线字体。
+  claim_scope: basic_fact
+  accessed_date: null

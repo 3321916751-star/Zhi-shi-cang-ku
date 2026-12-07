@@ -1,0 +1,32 @@
+# 证据表 · los-panidas
+# 生成：scripts/build_evidence.py（evidence_id / source_id / source_span / original_quote 不要手改）
+# 手填：field =「<字段组>/<项目>」，claim_scope = 五级之一
+# 空 field 或空 claim_scope 视为未登记，check_evidence.py 报 E。
+schema_version: 1
+kind: evidence-table
+ku_id: institutions/los-panidas.md
+ku_type: institution
+doc_id: ch30-latin-america-south
+independence_group: book_ch30-latin-america-south
+evidence:
+- evidence_id: evd-los-panidas-001
+  field: 创作过程/创始人
+  source_id: ch30-latin-america-south
+  source_span: L360
+  original_quote: 伦多和墨西亚都是“洛斯·潘尼达斯”（Los Panidas）的创始人。
+  claim_scope: basic_fact
+  accessed_date: null
+- evidence_id: evd-los-panidas-002
+  field: 创作过程/命名
+  source_id: ch30-latin-america-south
+  source_span: L360
+  original_quote: “洛斯·潘尼达斯”是一个以牧神潘（god Pan）之名来命名的组织，它拥护各种艺术、文学和哲学的最新观点，1915年《潘尼达斯评论》（Revista las Panidas）出版时，该组织达到了顶峰。
+  claim_scope: basic_fact
+  accessed_date: null
+- evidence_id: evd-los-panidas-003
+  field: 创作过程/影响
+  source_id: ch30-latin-america-south
+  source_span: L360
+  original_quote: 虽然存在时间短，但它对哥伦比亚艺术和文学新趋势的发展产生了强烈影响。
+  claim_scope: basic_fact
+  accessed_date: null

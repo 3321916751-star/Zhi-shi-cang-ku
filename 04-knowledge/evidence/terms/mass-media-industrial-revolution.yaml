@@ -1,0 +1,25 @@
+# 证据表 · mass-media-industrial-revolution
+# 生成：scripts/build_evidence.py（evidence_id / source_id / source_span / original_quote 不要手改）
+# 手填：field =「<字段组>/<项目>」，claim_scope = 五级之一
+# 空 field 或空 claim_scope 视为未登记，check_evidence.py 报 E。
+schema_version: 1
+kind: evidence-table
+ku_id: terms/mass-media-industrial-revolution.md
+ku_type: term
+doc_id: ch08-industrial-revolution
+independence_group: book_ch08-industrial-revolution
+evidence:
+- evidence_id: evd-mass-media-industrial-revolution-001
+  field: 评价与研究/成因
+  source_id: ch08-industrial-revolution
+  source_span: L552
+  original_quote: 19世纪上半叶，大众传媒技术和形式的发展是工业革命带来的城市与商业公共生活扩展的表现。
+  claim_scope: source_claim
+  accessed_date: null
+- evidence_id: evd-mass-media-industrial-revolution-002
+  field: 评价与研究/背景
+  source_id: ch08-industrial-revolution
+  source_span: L552
+  original_quote: 因此，在美国和德国等其他国家崛起之前，英国一直保持着世界经济强国的地位。
+  claim_scope: source_claim
+  accessed_date: null

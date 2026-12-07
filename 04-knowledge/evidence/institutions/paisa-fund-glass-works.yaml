@@ -1,0 +1,32 @@
+# 证据表 · paisa-fund-glass-works
+# 生成：scripts/build_evidence.py（evidence_id / source_id / source_span / original_quote 不要手改）
+# 手填：field =「<字段组>/<项目>」，claim_scope = 五级之一
+# 空 field 或空 claim_scope 视为未登记，check_evidence.py 报 E。
+schema_version: 1
+kind: evidence-table
+ku_id: institutions/paisa-fund-glass-works.md
+ku_type: institution
+doc_id: ch34-asia-india-burma
+independence_group: book_ch34-asia-india-burma
+evidence:
+- evidence_id: evd-paisa-fund-glass-works-001
+  field: 创作过程/首创
+  source_id: ch34-asia-india-burma
+  source_span: L153
+  original_quote: 例如，印度钢铁和金属制品有限公司生产圆铁钉、铁丝网及其他相关商品，1908年成立的派萨基金玻璃工坊（the Paisa Fund Glass Works）位于马哈拉施特拉邦的德来冈市，是第一家以玻璃容 器生产为主的工厂。
+  claim_scope: basic_fact
+  accessed_date: null
+- evidence_id: evd-paisa-fund-glass-works-002
+  field: 创作过程/策略
+  source_id: ch34-asia-india-burma
+  source_span: L153
+  original_quote: 这显示出在工业生产中募集本地农民小型投资的同时，招聘曾在美国麻省理工学院学习过的印度人担任化学工程师，无疑是一条完美的策略。
+  claim_scope: basic_fact
+  accessed_date: null
+- evidence_id: evd-paisa-fund-glass-works-003
+  field: 创作过程/扩展
+  source_id: ch34-asia-india-burma
+  source_span: L153
+  original_quote: 由于重视出资训练自己的工人，派萨基金玻璃工坊逐渐扩展出多家由原雇员创建的工厂，其中包括1936年创办的印度境内最大的联合省玻璃厂，以及位于孟买地区的奥格尔和孟买玻璃工坊，此外，玻璃工业也在北方邦的菲罗扎巴德市逐渐成型，自1925年至1931年间，这里陆续成立了15家生产玻璃念珠及手镯的工厂，在灯具的生产方面也同样有了一定的进展。
+  claim_scope: basic_fact
+  accessed_date: null

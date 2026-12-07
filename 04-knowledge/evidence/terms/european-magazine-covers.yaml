@@ -1,0 +1,25 @@
+# 证据表 · european-magazine-covers
+# 生成：scripts/build_evidence.py（evidence_id / source_id / source_span / original_quote 不要手改）
+# 手填：field =「<字段组>/<项目>」，claim_scope = 五级之一
+# 空 field 或空 claim_scope 视为未登记，check_evidence.py 报 E。
+schema_version: 1
+kind: evidence-table
+ku_id: terms/european-magazine-covers.md
+ku_type: term
+doc_id: ch30-latin-america-south
+independence_group: book_ch30-latin-america-south
+evidence:
+- evidence_id: evd-european-magazine-covers-001
+  field: 创作过程/至所有
+  source_id: ch30-latin-america-south
+  source_span: L132
+  original_quote: 20世纪20年代，胡里奥·阿埃瓦莱（Julio Arévale，生卒不详）为一本与巴西杂志同名的杂志《至所有》（Para Todos）设计的部分封面，让人不由得联想到美国出版物的爵士乐时代（Jazz Age）风格漫画和法国《杜邦公报》（Gazette du Bon Ton）上的时尚插图。
+  claim_scope: basic_fact
+  accessed_date: null
+- evidence_id: evd-european-magazine-covers-002
+  field: 创作过程/装饰
+  source_id: ch30-latin-america-south
+  source_span: L132
+  original_quote: 后来，在20世纪30年代，杂志封面上装饰艺术风格的主题变得逐渐明显，在诸如电影杂志《屏幕》（Ecran）的封面上便可看到。
+  claim_scope: basic_fact
+  accessed_date: null

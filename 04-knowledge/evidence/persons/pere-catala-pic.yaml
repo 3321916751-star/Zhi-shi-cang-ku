@@ -1,0 +1,25 @@
+# 证据表 · pere-catala-pic
+# 生成：scripts/build_evidence.py（evidence_id / source_id / source_span / original_quote 不要手改）
+# 手填：field =「<字段组>/<项目>」，claim_scope = 五级之一
+# 空 field 或空 claim_scope 视为未登记，check_evidence.py 报 E。
+schema_version: 1
+kind: evidence-table
+ku_id: persons/pere-catala-pic.md
+ku_type: person
+doc_id: ch24-western-southern-europe
+independence_group: book_ch24-western-southern-europe
+evidence:
+- evidence_id: evd-pere-catala-pic-001
+  field: 创作过程/摄影
+  source_id: ch24-western-southern-europe
+  source_span: L762
+  original_quote: 普雷·卡塔拉·匹克（Pere Català Pic, 1899—1971）是德国“新摄影”（New Photography）的支持者，犀利的产品特写是其 设计的特色，他还经常将此融入表现性构图中，如他为“希托尼特里纳”（Citronitrina）药片设计的广告。
+  claim_scope: basic_fact
+  accessed_date: null
+- evidence_id: evd-pere-catala-pic-002
+  field: 创作过程/内战
+  source_id: ch24-western-southern-europe
+  source_span: L788
+  original_quote: 以普雷·卡塔拉·匹克（Pere Català Pic）的一张照片为主体的海报是内战时期最有影响力的海报之一。
+  claim_scope: basic_fact
+  accessed_date: null

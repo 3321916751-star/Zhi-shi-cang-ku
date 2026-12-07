@@ -1,0 +1,25 @@
+# 证据表 · crosby-garrett-helmet
+# 生成：scripts/build_evidence.py（evidence_id / source_id / source_span / original_quote 不要手改）
+# 手填：field =「<字段组>/<项目>」，claim_scope = 五级之一
+# 空 field 或空 claim_scope 视为未登记，check_evidence.py 报 E。
+schema_version: 1
+kind: evidence-table
+ku_id: works/crosby-garrett-helmet.md
+ku_type: work
+doc_id: ch03-classical-byzantine
+independence_group: book_ch03-classical-byzantine
+evidence:
+- evidence_id: evd-crosby-garrett-helmet-001
+  field: 评价与研究/本章评价
+  source_id: ch03-classical-byzantine
+  source_span: L95
+  original_quote: 其中，克罗斯比·加勒特头盔（Crosby Garret Helmet）是这些装备中的最佳典范，它是一件带有自然主义特色面具的青铜阅兵头盔，最早可追溯至1世纪或2世纪。
+  claim_scope: source_claim
+  accessed_date: null
+- evidence_id: evd-crosby-garrett-helmet-002
+  field: 创作过程/面甲
+  source_id: ch03-classical-byzantine
+  source_span: L95
+  original_quote: 面甲形似年轻男性的面庞，头盔类 似弗吉尼亚无边便帽（Phrygian cap），象征着从专制中获得自由。
+  claim_scope: basic_fact
+  accessed_date: null

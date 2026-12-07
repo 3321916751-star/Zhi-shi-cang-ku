@@ -1,0 +1,25 @@
+# 证据表 · ornamo
+# 生成：scripts/build_evidence.py（evidence_id / source_id / source_span / original_quote 不要手改）
+# 手填：field =「<字段组>/<项目>」，claim_scope = 五级之一
+# 空 field 或空 claim_scope 视为未登记，check_evidence.py 报 E。
+schema_version: 1
+kind: evidence-table
+ku_id: institutions/ornamo.md
+ku_type: institution
+doc_id: ch26-scandinavia
+independence_group: book_ch26-scandinavia
+evidence:
+- evidence_id: evd-ornamo-001
+  field: 基本信息/性质
+  source_id: ch26-scandinavia
+  source_span: L213
+  original_quote: 1911年，一群在林格伦接受过训练的学生创建了设计师协会阿多诺（Ornamo），这个协会旨在提高在应用艺术领域建筑师和艺术家的社会地位。
+  claim_scope: basic_fact
+  accessed_date: null
+- evidence_id: evd-ornamo-002
+  field: 创作过程/目标
+  source_id: ch26-scandinavia
+  source_span: L213
+  original_quote: 阿多诺还制定了竞争规则并从政府获得资金支持，以筹办1925年在巴黎举行的国际艺术博览会（Exposition Internationale des Arts Décoratifs）的芬兰馆。
+  claim_scope: basic_fact
+  accessed_date: null

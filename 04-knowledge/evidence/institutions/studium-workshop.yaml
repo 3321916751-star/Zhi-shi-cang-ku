@@ -1,0 +1,25 @@
+# 证据表 · studium-workshop
+# 生成：scripts/build_evidence.py（evidence_id / source_id / source_span / original_quote 不要手改）
+# 手填：field =「<字段组>/<项目>」，claim_scope = 五级之一
+# 空 field 或空 claim_scope 视为未登记，check_evidence.py 报 E。
+schema_version: 1
+kind: evidence-table
+ku_id: institutions/studium-workshop.md
+ku_type: institution
+doc_id: ch22-france
+independence_group: book_ch22-france
+evidence:
+- evidence_id: evd-studium-workshop-001
+  field: 基本信息/领导者
+  source_id: ch22-france
+  source_span: L20
+  original_quote: 其他一些百货公司的工作室还有“斯塔迪”工作室（Studium），它附属于卢浮尔大型百货商场，由两位年轻的设计师领导，他们是艾蒂尔·科尔曼（Étienne Kohlmann, 1903—1988）和毛里斯·玛泰特（Maurice Matet, 1903—1989）。
+  claim_scope: basic_fact
+  accessed_date: null
+- evidence_id: evd-studium-workshop-002
+  field: 创作过程/展览
+  source_id: ch22-france
+  source_span: L20
+  original_quote: 因此他们也有这种需求，在1925年国家艺术装饰与现代工业博览会设计和建造自己的展厅。
+  claim_scope: basic_fact
+  accessed_date: null

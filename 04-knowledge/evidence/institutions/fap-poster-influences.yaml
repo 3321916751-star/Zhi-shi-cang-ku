@@ -1,0 +1,32 @@
+# 证据表 · fap-poster-influences
+# 生成：scripts/build_evidence.py（evidence_id / source_id / source_span / original_quote 不要手改）
+# 手填：field =「<字段组>/<项目>」，claim_scope = 五级之一
+# 空 field 或空 claim_scope 视为未登记，check_evidence.py 报 E。
+schema_version: 1
+kind: evidence-table
+ku_id: institutions/fap-poster-influences.md
+ku_type: institution
+doc_id: ch28-united-states
+independence_group: book_ch28-united-states
+evidence:
+- evidence_id: evd-fap-poster-influences-001
+  field: 基本信息/影响
+  source_id: ch28-united-states
+  source_span: L1090
+  original_quote: 欧洲现代主义者是许多“联邦艺术项目”（FAP）的设计师的主要榜样，远远超过那些为商业客户服务的设计师。
+  claim_scope: basic_fact
+  accessed_date: null
+- evidence_id: evd-fap-poster-influences-002
+  field: 创作过程/影响者
+  source_id: ch28-united-states
+  source_span: L1090
+  original_quote: 在这些海报艺术家中，对FAP海报影响较大的有E.麦克奈特·考弗、A.M.卡桑德拉和约瑟夫·宾德尔。
+  claim_scope: basic_fact
+  accessed_date: null
+- evidence_id: evd-fap-poster-influences-003
+  field: 创作过程/包容
+  source_id: ch28-united-states
+  source_span: L1090
+  original_quote: 就像“联邦艺术计划”所做的那样，海报部打破了种族歧视的藩篱，雇佣了许多非洲裔艺术家。
+  claim_scope: basic_fact
+  accessed_date: null

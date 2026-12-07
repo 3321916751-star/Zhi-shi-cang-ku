@@ -1,0 +1,46 @@
+# 证据表 · design-laboratory-ny
+# 生成：scripts/build_evidence.py（evidence_id / source_id / source_span / original_quote 不要手改）
+# 手填：field =「<字段组>/<项目>」，claim_scope = 五级之一
+# 空 field 或空 claim_scope 视为未登记，check_evidence.py 报 E。
+schema_version: 1
+kind: evidence-table
+ku_id: institutions/design-laboratory-ny.md
+ku_type: institution
+doc_id: ch28-united-states
+independence_group: book_ch28-united-states
+evidence:
+- evidence_id: evd-design-laboratory-ny-001
+  field: 创作过程/资助
+  source_id: ch28-united-states
+  source_span: L725
+  original_quote: 最初，作为富兰克林·德拉诺·罗斯福新政的一部分，工作项目总署（WPA）建立了“联邦艺术项目”，它资助了这所学校，并对学生免学费。
+  claim_scope: basic_fact
+  accessed_date: null
+- evidence_id: evd-design-laboratory-ny-002
+  field: 创作过程/罗德
+  source_id: ch28-united-states
+  source_span: L725
+  original_quote: 这所学校的校长吉尔伯特·罗德已经是一位知名的工业设计师。
+  claim_scope: basic_fact
+  accessed_date: null
+- evidence_id: evd-design-laboratory-ny-003
+  field: 创作过程/罗德
+  source_id: ch28-united-states
+  source_span: L725
+  original_quote: 他说，学校的使命是综合教授美学、产品设计、机器制造和销售的知识。
+  claim_scope: basic_fact
+  accessed_date: null
+- evidence_id: evd-design-laboratory-ny-004
+  field: 创作过程/教师
+  source_id: ch28-united-states
+  source_span: L725
+  original_quote: 其中几位教师，如希尔达·赖斯（Hilda Reiss）和莱拉·乌尔里希（LeilaUlrich，生卒不详），曾在德绍和柏林包豪斯，师从米斯·凡·德罗学习过几年。
+  claim_scope: basic_fact
+  accessed_date: null
+- evidence_id: evd-design-laboratory-ny-005
+  field: 创作过程/教师
+  source_id: ch28-united-states
+  source_span: L725
+  original_quote: 1937年6月由于WPA经费削减，设计实验室失去政府支持，主要教师和学生将它作为一家私人公司继续运营直到1940年。
+  claim_scope: basic_fact
+  accessed_date: null

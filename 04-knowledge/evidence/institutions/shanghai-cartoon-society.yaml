@@ -1,0 +1,18 @@
+# 证据表 · shanghai-cartoon-society
+# 生成：scripts/build_evidence.py（evidence_id / source_id / source_span / original_quote 不要手改）
+# 手填：field =「<字段组>/<项目>」，claim_scope = 五级之一
+# 空 field 或空 claim_scope 视为未登记，check_evidence.py 报 E。
+schema_version: 1
+kind: evidence-table
+ku_id: institutions/shanghai-cartoon-society.md
+ku_type: institution
+doc_id: ch35-asia-china-siam
+independence_group: book_ch35-asia-china-siam
+evidence:
+- evidence_id: evd-shanghai-cartoon-society-001
+  field: 创作过程/创办者
+  source_id: ch35-asia-china-siam
+  source_span: L299
+  original_quote: 漫画会的创办者包括叶浅予（Ye Qianyu, 1907—1995）、张光宇（Zhang Guangyu, 1900—1964，译者注：卒年应为1965年，此处可能是作者的笔误）和鲁少飞（Lu Shaofei, 1903—1995），前二人曾编辑了协会的讽刺周刊《上海漫画》，这本创办于1928年的杂志最终于1930年停刊。
+  claim_scope: basic_fact
+  accessed_date: null

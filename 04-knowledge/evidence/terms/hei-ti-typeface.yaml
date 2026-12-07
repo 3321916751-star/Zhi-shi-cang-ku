@@ -1,0 +1,18 @@
+# 证据表 · hei-ti-typeface
+# 生成：scripts/build_evidence.py（evidence_id / source_id / source_span / original_quote 不要手改）
+# 手填：field =「<字段组>/<项目>」，claim_scope = 五级之一
+# 空 field 或空 claim_scope 视为未登记，check_evidence.py 报 E。
+schema_version: 1
+kind: evidence-table
+ku_id: terms/hei-ti-typeface.md
+ku_type: term
+doc_id: ch35-asia-china-siam
+independence_group: book_ch35-asia-china-siam
+evidence:
+- evidence_id: evd-hei-ti-typeface-001
+  field: 创作过程/线条
+  source_id: ch35-asia-china-siam
+  source_span: L293
+  original_quote: 例如“黑体”就由粗细两种线条分列或组合而成，这种字体也保留了传统“楷书”的特征，以及源于构成派或先锋派的几何结构。
+  claim_scope: basic_fact
+  accessed_date: null

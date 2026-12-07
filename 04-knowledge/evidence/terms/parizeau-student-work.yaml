@@ -1,0 +1,18 @@
+# 证据表 · parizeau-student-work
+# 生成：scripts/build_evidence.py（evidence_id / source_id / source_span / original_quote 不要手改）
+# 手填：field =「<字段组>/<项目>」，claim_scope = 五级之一
+# 空 field 或空 claim_scope 视为未登记，check_evidence.py 报 E。
+schema_version: 1
+kind: evidence-table
+ku_id: terms/parizeau-student-work.md
+ku_type: term
+doc_id: ch31-commonwealth
+independence_group: book_ch31-commonwealth
+evidence:
+- evidence_id: evd-parizeau-student-work-001
+  field: 创作过程/取向
+  source_id: ch31-commonwealth
+  source_span: L51
+  original_quote: 不过，帕利苏那些在其学生的帮助下完成的作品，尽管比典型的家具学校作品更为大胆、更具表现力，但总体更倾向于更为简化的勒·柯布西耶和马特·史蒂文生（Mallet Stevens）作品。
+  claim_scope: basic_fact
+  accessed_date: null

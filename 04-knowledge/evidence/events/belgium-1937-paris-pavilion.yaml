@@ -1,0 +1,39 @@
+# 证据表 · belgium-1937-paris-pavilion
+# 生成：scripts/build_evidence.py（evidence_id / source_id / source_span / original_quote 不要手改）
+# 手填：field =「<字段组>/<项目>」，claim_scope = 五级之一
+# 空 field 或空 claim_scope 视为未登记，check_evidence.py 报 E。
+schema_version: 1
+kind: evidence-table
+ku_id: events/belgium-1937-paris-pavilion.md
+ku_type: event
+doc_id: ch24-western-southern-europe
+independence_group: book_ch24-western-southern-europe
+evidence:
+- evidence_id: evd-belgium-1937-paris-pavilion-001
+  field: 基本信息/设计者
+  source_id: ch24-western-southern-europe
+  source_span: L399
+  original_quote: 凡·德·威尔德被任命为该项目的主要设计师，并将德国工业同盟的一些标准纳入该计划中。
+  claim_scope: basic_fact
+  accessed_date: null
+- evidence_id: evd-belgium-1937-paris-pavilion-002
+  field: 创作过程/形式
+  source_id: ch24-western-southern-europe
+  source_span: L399
+  original_quote: 凡·德·威尔德和几位助手共同设计的展馆将弯曲和直线容量与大面积的玻璃墙相结合，这与1925年回归新古典主义理念设计的霍塔馆大相径庭。
+  claim_scope: basic_fact
+  accessed_date: null
+- evidence_id: evd-belgium-1937-paris-pavilion-003
+  field: 创作过程/陈列
+  source_id: ch24-western-southern-europe
+  source_span: L401
+  original_quote: 1937年的展馆不是为了强调奢侈之物，而是根据不同的社会阶级装饰不同的房间。
+  claim_scope: basic_fact
+  accessed_date: null
+- evidence_id: evd-belgium-1937-paris-pavilion-004
+  field: 评价与研究/定位
+  source_id: ch24-western-southern-europe
+  source_span: L401
+  original_quote: 总体而言，展馆呈现了有说服力的现代艺术视觉，呈现了不同社会阶层的不同情形，而非单一的情形。
+  claim_scope: basic_fact
+  accessed_date: null

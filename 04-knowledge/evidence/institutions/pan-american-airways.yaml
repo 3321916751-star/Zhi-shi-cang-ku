@@ -1,0 +1,32 @@
+# 证据表 · pan-american-airways
+# 生成：scripts/build_evidence.py（evidence_id / source_id / source_span / original_quote 不要手改）
+# 手填：field =「<字段组>/<项目>」，claim_scope = 五级之一
+# 空 field 或空 claim_scope 视为未登记，check_evidence.py 报 E。
+schema_version: 1
+kind: evidence-table
+ku_id: institutions/pan-american-airways.md
+ku_type: institution
+doc_id: ch28-united-states
+independence_group: book_ch28-united-states
+evidence:
+- evidence_id: evd-pan-american-airways-001
+  field: 创作过程/柯蒂斯
+  source_id: ch28-united-states
+  source_span: L642
+  original_quote: 航空先驱和飞机设计师格伦·柯蒂斯（Glenn Curtiss, 1878—1930）领导的柯蒂斯飞机和汽车公司擅长制造水上飞机，这是柯蒂斯采用的一种策略，用来规避全世界都缺乏跑道的问题。
+  claim_scope: basic_fact
+  accessed_date: null
+- evidence_id: evd-pan-american-airways-002
+  field: 创作过程/泛美
+  source_id: ch28-united-states
+  source_span: L642
+  original_quote: 这种飞机的主要客户是成立于1927年的泛美航空，它成为了美国第一家国际飞机运营公司。
+  claim_scope: basic_fact
+  accessed_date: null
+- evidence_id: evd-pan-american-airways-003
+  field: 创作过程/泛美
+  source_id: ch28-united-states
+  source_span: L642
+  original_quote: 泛美还开发了到欧洲的跨大西洋航线，后来还有太平洋线路。
+  claim_scope: basic_fact
+  accessed_date: null

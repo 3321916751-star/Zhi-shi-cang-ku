@@ -1,0 +1,18 @@
+# 证据表 · jindrich-halabala
+# 生成：scripts/build_evidence.py（evidence_id / source_id / source_span / original_quote 不要手改）
+# 手填：field =「<字段组>/<项目>」，claim_scope = 五级之一
+# 空 field 或空 claim_scope 视为未登记，check_evidence.py 报 E。
+schema_version: 1
+kind: evidence-table
+ku_id: persons/jindrich-halabala.md
+ku_type: person
+doc_id: ch25-central-eastern-europe
+independence_group: book_ch25-central-eastern-europe
+evidence:
+- evidence_id: evd-jindrich-halabala-001
+  field: 基本信息/身份
+  source_id: ch25-central-eastern-europe
+  source_span: L84
+  original_quote: 其他采用功能主义理念的家具设计师包括亨利·哈拉巴拉（Jindřich Halabala, 1903—1978），其采用木材与钢管设计的悬臂椅或多或少地借鉴了布劳耶（Breuer）和其他人之前的例子
+  claim_scope: source_claim
+  accessed_date: null

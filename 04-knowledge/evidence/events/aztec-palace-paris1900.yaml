@@ -1,0 +1,25 @@
+# 证据表 · aztec-palace-paris1900
+# 生成：scripts/build_evidence.py（evidence_id / source_id / source_span / original_quote 不要手改）
+# 手填：field =「<字段组>/<项目>」，claim_scope = 五级之一
+# 空 field 或空 claim_scope 视为未登记，check_evidence.py 报 E。
+schema_version: 1
+kind: evidence-table
+ku_id: events/aztec-palace-paris1900.md
+ku_type: event
+doc_id: ch29-latin-america-caribbean
+independence_group: book_ch29-latin-america-caribbean
+evidence:
+- evidence_id: evd-aztec-palace-paris1900-001
+  field: 创作过程/参展
+  source_id: ch29-latin-america-caribbean
+  source_span: L178
+  original_quote: 为此，墨西哥自1867年的伦敦和1873年的维也纳开始，定期参加各类世界博览会。
+  claim_scope: basic_fact
+  accessed_date: null
+- evidence_id: evd-aztec-palace-paris1900-002
+  field: 创作过程/展馆
+  source_id: ch29-latin-america-caribbean
+  source_span: L178
+  original_quote: 在1889年的巴黎世界博览会上，作为世博场馆的机械馆（Galerie des Machines）充分地体现了技术现代化的力量，墨西哥展馆设计成了阿兹特克宫（Aztec Palace）的样子，旨在通过展示墨西哥辉煌的历史来表现该国对未来的期许。
+  claim_scope: basic_fact
+  accessed_date: null

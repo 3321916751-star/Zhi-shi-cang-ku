@@ -1,0 +1,32 @@
+# 证据表 · tokyo-puck-magazine
+# 生成：scripts/build_evidence.py（evidence_id / source_id / source_span / original_quote 不要手改）
+# 手填：field =「<字段组>/<项目>」，claim_scope = 五级之一
+# 空 field 或空 claim_scope 视为未登记，check_evidence.py 报 E。
+schema_version: 1
+kind: evidence-table
+ku_id: publications/tokyo-puck-magazine.md
+ku_type: publication
+doc_id: ch36-asia-japan
+independence_group: book_ch36-asia-japan
+evidence:
+- evidence_id: evd-tokyo-puck-magazine-001
+  field: 创作过程/创刊
+  source_id: ch36-asia-japan
+  source_span: L198
+  original_quote: 1905年，插画幽默杂志《东京小精灵》开始发行。
+  claim_scope: basic_fact
+  accessed_date: null
+- evidence_id: evd-tokyo-puck-magazine-002
+  field: 创作过程/特色
+  source_id: ch36-asia-japan
+  source_span: L198
+  original_quote: 该杂志名字源自美国早期的杂志，以政治卡通和连环画为特色，成为了众多日本插画家的精神之源。
+  claim_scope: basic_fact
+  accessed_date: null
+- evidence_id: evd-tokyo-puck-magazine-003
+  field: 创作过程/印刷
+  source_id: ch36-asia-japan
+  source_span: L198
+  original_quote: 同时，它充分利用了日本在彩色印刷领域的优越技术，成为日本首批发行广泛的出版物。
+  claim_scope: basic_fact
+  accessed_date: null

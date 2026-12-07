@@ -1,0 +1,32 @@
+# 证据表 · vsenkha
+# 生成：scripts/build_evidence.py（evidence_id / source_id / source_span / original_quote 不要手改）
+# 手填：field =「<字段组>/<项目>」，claim_scope = 五级之一
+# 空 field 或空 claim_scope 视为未登记，check_evidence.py 报 E。
+schema_version: 1
+kind: evidence-table
+ku_id: institutions/vsenkha.md
+ku_type: institution
+doc_id: ch20-soviet-union
+independence_group: book_ch20-soviet-union
+evidence:
+- evidence_id: evd-vsenkha-001
+  field: 基本信息/性质
+  source_id: ch20-soviet-union
+  source_span: L33
+  original_quote: 到1918年年初，布尔什维克开始设立大 量政府部门，包括人民教育委员会（People's Commissariat of Enlightenment，即教育部）和国民经济最高委员会（VSNKh 或 Vesenkha）。
+  claim_scope: basic_fact
+  accessed_date: null
+- evidence_id: evd-vsenkha-002
+  field: 创作过程/下属机构
+  source_id: ch20-soviet-union
+  source_span: L171
+  original_quote: 在新经济政策实行期间，国民经济最高委员会（Vesenkha）建立了一系列名为“格拉奇”（Glavki）或者说是“托拉斯”（Trusts）的行政机构来管理整个工业行业。
+  claim_scope: basic_fact
+  accessed_date: null
+- evidence_id: evd-vsenkha-003
+  field: 创作过程/规模
+  source_id: ch20-soviet-union
+  source_span: L171
+  original_quote: 到了1922年，共有430个这样的行政机构成立。
+  claim_scope: basic_fact
+  accessed_date: null

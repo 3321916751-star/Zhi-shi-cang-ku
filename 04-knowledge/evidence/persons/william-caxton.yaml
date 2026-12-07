@@ -1,0 +1,46 @@
+# 证据表 · william-caxton
+# 生成：scripts/build_evidence.py（evidence_id / source_id / source_span / original_quote 不要手改）
+# 手填：field =「<字段组>/<项目>」，claim_scope = 五级之一
+# 空 field 或空 claim_scope 视为未登记，check_evidence.py 报 E。
+schema_version: 1
+kind: evidence-table
+ku_id: persons/william-caxton.md
+ku_type: person
+doc_id: ch06-renaissance-ottoman
+independence_group: book_ch06-renaissance-ottoman
+evidence:
+- evidence_id: evd-william-caxton-001
+  field: 创作过程/首印
+  source_id: ch06-renaissance-ottoman
+  source_span: L575
+  original_quote: 1474年左右，英国人威廉·卡克斯顿（William Caxton，约1422—1491年）在比利时布鲁日（Bruges）印刷了第一本英文书籍——鲁尔·勒费佛尔（Raoul Le Fèvre）的法国骑士文学《特洛伊历史回溯》（Recueil des Histoires de Troye）的英译本，并设计了标题。
+  claim_scope: basic_fact
+  accessed_date: null
+- evidence_id: evd-william-caxton-002
+  field: 创作过程/出版社
+  source_id: ch06-renaissance-ottoman
+  source_span: L595
+  original_quote: 在布鲁日出版了一些图书后，卡克斯顿返回英国，在威斯敏斯特设立了另一家出版社。
+  claim_scope: basic_fact
+  accessed_date: null
+- evidence_id: evd-william-caxton-003
+  field: 评价与研究/语言影响
+  source_id: ch06-renaissance-ottoman
+  source_span: L595
+  original_quote: 他在英国出版了自己的大部分图书，这个决定对于协调英国地方方言，并统一使用规范具有指导意义。
+  claim_scope: source_claim
+  accessed_date: null
+- evidence_id: evd-william-caxton-004
+  field: 评价与研究/模式
+  source_id: ch06-renaissance-ottoman
+  source_span: L595
+  original_quote: 卡克斯顿的重要性首先体现在，他创造了一种在“印刷匠与出版人”双重身份下，综合学识、工艺和商业成功进行企业运作的模式。
+  claim_scope: interpretive_claim
+  accessed_date: null
+- evidence_id: evd-william-caxton-005
+  field: 创作过程/书目
+  source_id: ch06-renaissance-ottoman
+  source_span: L595
+  original_quote: 他出版的近一百本图书包括英国中世纪文学中最优秀的作品——乔叟的《坎特伯雷故事集》（Canterbury Tales）和《特洛伊罗斯与克丽西达》（Troilus and Criseyde），以及托马斯·马洛里爵士（Sir Thomas Malory）的《亚瑟之死》（Le Mort d'Arthur）。
+  claim_scope: basic_fact
+  accessed_date: null

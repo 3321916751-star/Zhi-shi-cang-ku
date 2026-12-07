@@ -1,0 +1,39 @@
+# 证据表 · raul-de-caldevilla-etp
+# 生成：scripts/build_evidence.py（evidence_id / source_id / source_span / original_quote 不要手改）
+# 手填：field =「<字段组>/<项目>」，claim_scope = 五级之一
+# 空 field 或空 claim_scope 视为未登记，check_evidence.py 报 E。
+schema_version: 1
+kind: evidence-table
+ku_id: persons/raul-de-caldevilla-etp.md
+ku_type: person
+doc_id: ch27-italy-germany-ussr-portugal
+independence_group: book_ch27-italy-germany-ussr-portugal
+evidence:
+- evidence_id: evd-raul-de-caldevilla-etp-001
+  field: 创作过程/创业
+  source_id: ch27-italy-germany-ussr-portugal
+  source_span: L735
+  original_quote: 曾在巴黎高级商业研究学院学习广告设计的劳尔·德·卡德维拉（Raul de Caldevilla, 1877—1951）在西班牙获得领事职位，并且在阿根廷担任商务代理，1914年创办了葡萄牙第一家广告公司。
+  claim_scope: basic_fact
+  accessed_date: null
+- evidence_id: evd-raul-de-caldevilla-etp-002
+  field: 创作过程/理念
+  source_id: ch27-italy-germany-ussr-portugal
+  source_span: L735
+  original_quote: 他非常了解市场，相信海报是任何成功的商业活动的中心，尽管他也是葡萄牙第一名制作广告电影的人。
+  claim_scope: basic_fact
+  accessed_date: null
+- evidence_id: evd-raul-de-caldevilla-etp-003
+  field: 创作过程/ETP
+  source_id: ch27-italy-germany-ussr-portugal
+  source_span: L735
+  original_quote: 他领导的广告公司ETP（技术广告代理公司）位于波尔图，这里是葡萄牙的红酒产业中心，因此卡德维拉的大多数客户都是红酒和利口酒厂商。
+  claim_scope: basic_fact
+  accessed_date: null
+- evidence_id: evd-raul-de-caldevilla-etp-004
+  field: 创作过程/ETP
+  source_id: ch27-italy-germany-ussr-portugal
+  source_span: L735
+  original_quote: 1916 年广告公司更名为ETP-劳尔·德·卡德维拉有限公司（ETP-Raul de Caldevilla and Company Ltd），1919年变为ETP-技术广告公司平面电影-卡德维拉公司。
+  claim_scope: basic_fact
+  accessed_date: null

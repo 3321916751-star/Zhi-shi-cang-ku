@@ -1,0 +1,26 @@
+# 证据表 · werbebau
+# 生成：scripts/build_evidence.py（evidence_id / source_id / source_span / original_quote 不要手改）
+# 手填：field =「<字段组>/<项目>」，claim_scope = 五级之一
+# 空 field 或空 claim_scope 视为未登记，check_evidence.py 报 E。
+schema_version: 1
+kind: evidence-table
+ku_id: institutions/werbebau.md
+ku_type: institution
+doc_id: ch21-weimar-germany
+independence_group: book_ch21-weimar-germany
+evidence:
+- evidence_id: evd-werbebau-001
+  field: 基本信息/性质
+  source_id: ch21-weimar-germany
+  source_span: L517
+  original_quote: 1900—1992）、库尔特·施维特斯以及安东·斯坦科夫斯基（Anton Stankowski, 1906—1998），1924年，深受构成主义与风格派影响的画家布肖茨与肯尼斯一起，创办了德国第一个现代图像设计工作室“广告构造”（WERBEBAU），它坐落于德国鲁尔地区的一座工业小镇波鸿境内，其服务对象遍及重工业的各个类别，尤以生产各类金属零部件的波鸿矿业和铸铁制造协会（Bochum
+    Association for Mining and Cast Iron Manufacture）为最。
+  claim_scope: basic_fact
+  accessed_date: null
+- evidence_id: evd-werbebau-002
+  field: 创作过程/手法
+  source_id: ch21-weimar-germany
+  source_span: L517
+  original_quote: 布肖茨和肯尼斯专门为这位委托人设计了一本目录，在这里，他们运用摄影来表现产品细节并使用蒙太奇技术来展示公司的生产过程。
+  claim_scope: basic_fact
+  accessed_date: null

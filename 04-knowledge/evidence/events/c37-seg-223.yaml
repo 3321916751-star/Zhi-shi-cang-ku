@@ -1,0 +1,32 @@
+# 证据表 · c37-seg-223
+# 生成：scripts/build_evidence.py（evidence_id / source_id / source_span / original_quote 不要手改）
+# 手填：field =「<字段组>/<项目>」，claim_scope = 五级之一
+# 空 field 或空 claim_scope 视为未登记，check_evidence.py 报 E。
+schema_version: 1
+kind: evidence-table
+ku_id: events/c37-seg-223.md
+ku_type: event
+doc_id: ch37-second-world-war
+independence_group: book_ch37-second-world-war
+evidence:
+- evidence_id: evd-c37-seg-223-001
+  field: 创作过程/要点1
+  source_id: ch37-second-world-war
+  source_span: L633
+  original_quote: 西奥·马泰科是制作杂志插图、电影海报和书籍插图的奥地利艺术家，1933年前后他开始为纳粹党工作，为其制作了无数的海报。
+  claim_scope: basic_fact
+  accessed_date: null
+- evidence_id: evd-c37-seg-223-002
+  field: 创作过程/要点2
+  source_id: ch37-second-world-war
+  source_span: L633
+  original_quote: 其中有一部分海报刻画了战争暴行，比如将德国入侵、欧洲毁灭、波兰人死亡的罪因归结为英国轰炸和卡廷事件，揭发了苏联秘密警察在卡廷事件中杀害了20 000多名波兰囚犯。
+  claim_scope: basic_fact
+  accessed_date: null
+- evidence_id: evd-c37-seg-223-003
+  field: 创作过程/要点3
+  source_id: ch37-second-world-war
+  source_span: L633
+  original_quote: 除了设计一些德国国内展示的标语牌外，西奥·马泰科的暴行海报主要针对外国观众。
+  claim_scope: basic_fact
+  accessed_date: null

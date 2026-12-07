@@ -1,0 +1,46 @@
+# 证据表 · tom-purvis
+# 生成：scripts/build_evidence.py（evidence_id / source_id / source_span / original_quote 不要手改）
+# 手填：field =「<字段组>/<项目>」，claim_scope = 五级之一
+# 空 field 或空 claim_scope 视为未登记，check_evidence.py 报 E。
+schema_version: 1
+kind: evidence-table
+ku_id: persons/tom-purvis.md
+ku_type: person
+doc_id: ch23-britain
+independence_group: book_ch23-britain
+evidence:
+- evidence_id: evd-tom-purvis-001
+  field: 基本信息/身份
+  source_id: ch23-britain
+  source_span: L269
+  original_quote: 这家公司最有名的图像是汤姆·珀维斯（Tom Purvis, 1888—1959）所设计的，他所设计的海报色彩单调，且缺乏具有表现力的线条，但这是伦敦与东北地区铁路公司在20世纪20年代早期所显现的情境。
+  claim_scope: basic_fact
+  accessed_date: null
+- evidence_id: evd-tom-purvis-002
+  field: 创作过程/风格
+  source_id: ch23-britain
+  source_span: L269
+  original_quote: 珀维斯继承了30年前巴格斯大夫·布拉泽斯所创造的一些设计技法。
+  claim_scope: basic_fact
+  accessed_date: null
+- evidence_id: evd-tom-purvis-003
+  field: 创作过程/影响
+  source_id: ch23-britain
+  source_span: L271
+  original_quote: 珀维斯设计的人物与德国路德维希·霍尔维恩（Ludwig Hohlwein）的海报有密切关系，但霍尔维恩早已经不再使用单调的色彩，而是在其人物上增加了更多表现形式的细节。
+  claim_scope: basic_fact
+  accessed_date: null
+- evidence_id: evd-tom-purvis-004
+  field: 创作过程/系列
+  source_id: ch23-britain
+  source_span: L271
+  original_quote: 对于这些“东海愉悦”系列，珀维斯设计了三张系列——就是三张一个系列去展示同一个场景或不同的场景，而这是19世纪日本“浮世绘”（u-kiyoeprints）中的表现手法。
+  claim_scope: basic_fact
+  accessed_date: null
+- evidence_id: evd-tom-purvis-005
+  field: 创作过程/文字
+  source_id: ch23-britain
+  source_span: L271
+  original_quote: 图上文本“东岸愉悦”被设置为 吉尔·桑斯（Gill Sans）文字形式，埃里克·吉尔（Eric Gill）的文字形式是蒙纳公司（Monotype Corporation）1928年所发布的新形式。
+  claim_scope: basic_fact
+  accessed_date: null

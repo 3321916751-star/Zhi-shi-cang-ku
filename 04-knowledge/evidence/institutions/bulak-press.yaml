@@ -1,0 +1,53 @@
+# 证据表 · bulak-press
+# 生成：scripts/build_evidence.py（evidence_id / source_id / source_span / original_quote 不要手改）
+# 手填：field =「<字段组>/<项目>」，claim_scope = 五级之一
+# 空 field 或空 claim_scope 视为未登记，check_evidence.py 报 E。
+schema_version: 1
+kind: evidence-table
+ku_id: institutions/bulak-press.md
+ku_type: institution
+doc_id: ch15-other-industrialization
+independence_group: book_ch15-other-industrialization
+evidence:
+- evidence_id: evd-bulak-press-001
+  field: 题名/中文名
+  source_id: ch15-other-industrialization
+  source_span: L484
+  original_quote: 穆罕默德·阿里帕夏于1820年创立了布拉奇印刷所，这是他现代化计划的一部分。
+  claim_scope: basic_fact
+  accessed_date: null
+- evidence_id: evd-bulak-press-002
+  field: 创作过程/学习
+  source_id: ch15-other-industrialization
+  source_span: L484
+  original_quote: 此前，他派了一个代表团到意大利学习印刷，由尼古拉斯·穆萨卡比（Nicolas Musabiki，生卒年不详）率领。
+  claim_scope: basic_fact
+  accessed_date: null
+- evidence_id: evd-bulak-press-003
+  field: 基本信息/出版
+  source_id: ch15-other-industrialization
+  source_span: L484
+  original_quote: 自1822年至1842年，布拉奇印刷所共以阿拉伯语出版了243种图书，其中许多都是有关军事的，但也有一些是关于诗歌、语法、科学以及医学的。
+  claim_scope: basic_fact
+  accessed_date: null
+- evidence_id: evd-bulak-press-004
+  field: 创作过程/报纸
+  source_id: ch15-other-industrialization
+  source_span: L486
+  original_quote: 第一份阿拉伯语报纸名为《政府公报》（al'Waqai al-Misriyyah），1828年在埃及开始发行。
+  claim_scope: basic_fact
+  accessed_date: null
+- evidence_id: evd-bulak-press-005
+  field: 创作过程/杂志
+  source_id: ch15-other-industrialization
+  source_span: L486
+  original_quote: '第一本带有漫画的阿拉伯语杂志Abou Naddara: Organe de la Jeunesse d''Egypte 于1877年在埃及出版。'
+  claim_scope: basic_fact
+  accessed_date: null
+- evidence_id: evd-bulak-press-006
+  field: 创作过程/流亡
+  source_id: ch15-other-industrialization
+  source_span: L486
+  original_quote: 在国外，他不断以同名和其他名称刊发他的杂志（图15.11）。
+  claim_scope: basic_fact
+  accessed_date: null

@@ -1,0 +1,32 @@
+# 证据表 · kazimir-malevich
+# 生成：scripts/build_evidence.py（evidence_id / source_id / source_span / original_quote 不要手改）
+# 手填：field =「<字段组>/<项目>」，claim_scope = 五级之一
+# 空 field 或空 claim_scope 视为未登记，check_evidence.py 报 E。
+schema_version: 1
+kind: evidence-table
+ku_id: persons/kazimir-malevich.md
+ku_type: person
+doc_id: ch20-soviet-union
+independence_group: book_ch20-soviet-union
+evidence:
+- evidence_id: evd-kazimir-malevich-001
+  field: 基本信息/生卒
+  source_id: ch20-soviet-union
+  source_span: L107
+  original_quote: 维特伯斯克艺术学院的主要人物是画家卡希米尔·马列维奇（Kazimir Malevich, 1878—1935），他曾在1915年发起了至上主义运动。
+  claim_scope: basic_fact
+  accessed_date: null
+- evidence_id: evd-kazimir-malevich-002
+  field: 创作过程/作品
+  source_id: ch20-soviet-union
+  source_span: L107
+  original_quote: 典型的至上主义画作就是他1913年创作的《黑方块》（Black Square），一个以白色为底色的直线构成的图形。
+  claim_scope: basic_fact
+  accessed_date: null
+- evidence_id: evd-kazimir-malevich-003
+  field: 评价与研究/艺术观
+  source_id: ch20-soviet-union
+  source_span: L107
+  original_quote: 对他来说，至上主义是一种用紧凑的形式将抽象的彩色图形组合成图案的艺术语言。
+  claim_scope: basic_fact
+  accessed_date: null

@@ -1,0 +1,25 @@
+# 证据表 · rohde-wooden-furniture-canada
+# 生成：scripts/build_evidence.py（evidence_id / source_id / source_span / original_quote 不要手改）
+# 手填：field =「<字段组>/<项目>」，claim_scope = 五级之一
+# 空 field 或空 claim_scope 视为未登记，check_evidence.py 报 E。
+schema_version: 1
+kind: evidence-table
+ku_id: works/rohde-wooden-furniture-canada.md
+ku_type: work
+doc_id: ch31-commonwealth
+independence_group: book_ch31-commonwealth
+evidence:
+- evidence_id: evd-rohde-wooden-furniture-canada-001
+  field: 创作过程/生产
+  source_id: ch31-commonwealth
+  source_span: L27
+  original_quote: 安德鲁·马尔科姆家具公司（Andrew Malcolm Furniture Company）和麦克拉贡家具公司（McLagan Furniture）都推出了木制家具系列，这些家具均来自密歇根州的赫尔曼米勒公司（Herman Miller Company）的设计总监——吉尔伯特·罗德(Gilbert Rohde)的作品。
+  claim_scope: basic_fact
+  accessed_date: null
+- evidence_id: evd-rohde-wooden-furniture-canada-002
+  field: 创作过程/来源
+  source_id: ch31-commonwealth
+  source_span: L27
+  original_quote: 斯奈德（Snyder），安大略省滑铁卢市的一家家具制造商，则委托美国设计师罗素·赖特（Russel Wright）设计了一系列客厅、餐厅和餐桌家具，名为“现代枫木”（Modern Maple）。
+  claim_scope: basic_fact
+  accessed_date: null

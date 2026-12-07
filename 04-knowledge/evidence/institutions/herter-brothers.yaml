@@ -1,0 +1,46 @@
+# 证据表 · herter-brothers
+# 生成：scripts/build_evidence.py（evidence_id / source_id / source_span / original_quote 不要手改）
+# 手填：field =「<字段组>/<项目>」，claim_scope = 五级之一
+# 空 field 或空 claim_scope 视为未登记，check_evidence.py 报 E。
+schema_version: 1
+kind: evidence-table
+ku_id: institutions/herter-brothers.md
+ku_type: institution
+doc_id: ch13-united-states
+independence_group: book_ch13-united-states
+evidence:
+- evidence_id: evd-herter-brothers-001
+  field: 题名/中文名
+  source_id: ch13-united-states
+  source_span: L202
+  original_quote: 一家高级家具公司受到伊斯特莱克的书籍的启示，这就是纽约赫特兄弟装饰公司（New Yorkdecorating firm of Herter Brothers）。
+  claim_scope: basic_fact
+  accessed_date: null
+- evidence_id: evd-herter-brothers-002
+  field: 基本信息/创办者
+  source_id: ch13-united-states
+  source_span: L202
+  original_quote: 古斯塔夫·赫特（Gustave Herter, 1830—1898年）与他的同父异母兄弟克里斯蒂安·赫特（Christian Herter, 1840—1883年）都是从德国移民至美国的，并且一直像贝尔特那样雇佣德裔工匠。
+  claim_scope: basic_fact
+  accessed_date: null
+- evidence_id: evd-herter-brothers-003
+  field: 创作过程/客户
+  source_id: ch13-united-states
+  source_span: L202
+  original_quote: 该公司的客户包括一些美国大亨：杰伊·古尔德（Jay Gould）、马克·霍普金斯（Mark Hopkins）、J.皮尔庞特·摩根（J. Pierpont Morgan）和康内留斯·范德比尔特（Cornelius Vanderbilt）。
+  claim_scope: basic_fact
+  accessed_date: null
+- evidence_id: evd-herter-brothers-004
+  field: 创作过程/设计
+  source_id: ch13-united-states
+  source_span: L202
+  original_quote: 公司的首席设计师之一亚历山大·散蒂耶（Alexander Sandier, 1843—1916年）采用了E.W.葛德文（E.W. Godwin）的英日风格设计以及其他不列颠艺术运动的设计师的范例，如布鲁斯·塔尔伯特（Bruce Talbert）。
+  claim_scope: basic_fact
+  accessed_date: null
+- evidence_id: evd-herter-brothers-005
+  field: 创作过程/业务
+  source_id: ch13-united-states
+  source_span: L202
+  original_quote: 赫特兄弟装饰公司为住家和银行设计了整间的家具、组装和装修。
+  claim_scope: basic_fact
+  accessed_date: null

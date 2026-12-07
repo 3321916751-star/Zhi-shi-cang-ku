@@ -1,0 +1,39 @@
+# 证据表 · ny-fair-national-pavilions
+# 生成：scripts/build_evidence.py（evidence_id / source_id / source_span / original_quote 不要手改）
+# 手填：field =「<字段组>/<项目>」，claim_scope = 五级之一
+# 空 field 或空 claim_scope 视为未登记，check_evidence.py 报 E。
+schema_version: 1
+kind: evidence-table
+ku_id: events/ny-fair-national-pavilions.md
+ku_type: event
+doc_id: ch28-united-states
+independence_group: book_ch28-united-states
+evidence:
+- evidence_id: evd-ny-fair-national-pavilions-001
+  field: 创作过程/巴西
+  source_id: ch28-united-states
+  source_span: L798
+  original_quote: 泛美联合航空公司的展厅中有来自拉丁美洲国家的展览，此外，巴西建造了由卢希奥·考斯塔（Lucio Costa）和奥斯卡·尼迈耶（Oscar Niemeyer）设计的现代建筑，他们两位在20世纪50年代曾设计了巴西的新首都“巴西利亚”。
+  claim_scope: basic_fact
+  accessed_date: null
+- evidence_id: evd-ny-fair-national-pavilions-002
+  field: 创作过程/芬兰
+  source_id: ch28-united-states
+  source_span: L798
+  original_quote: 阿尔瓦和艾诺·阿尔托在他们为政府设计的展厅中，展示了芬兰的自然资源和它们作为设计资源 的潜力（见第26章）。
+  claim_scope: basic_fact
+  accessed_date: null
+- evidence_id: evd-ny-fair-national-pavilions-003
+  field: 创作过程/政治
+  source_id: ch28-united-states
+  source_span: L798
+  original_quote: 意大利的法西斯政权展出了一栋纪念式建筑，配有巨大的墨索里尼雕像；日本那时正在侵略中国，成立了伪满傀儡政府，为了隐藏任何帝国野心，日本展厅的设计基于古代神社。
+  claim_scope: basic_fact
+  accessed_date: null
+- evidence_id: evd-ny-fair-national-pavilions-004
+  field: 创作过程/政治
+  source_id: ch28-united-states
+  source_span: L798
+  original_quote: 俄国的展厅非常接近他们在1937年巴黎世博会上修建的展厅，但世博会第二年，斯大林和希特勒签订了德国-苏联互不侵犯协议后展厅被拆除。
+  claim_scope: basic_fact
+  accessed_date: null

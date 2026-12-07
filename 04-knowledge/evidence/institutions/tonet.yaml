@@ -1,0 +1,25 @@
+# 证据表 · tonet
+# 生成：scripts/build_evidence.py（evidence_id / source_id / source_span / original_quote 不要手改）
+# 手填：field =「<字段组>/<项目>」，claim_scope = 五级之一
+# 空 field 或空 claim_scope 视为未登记，check_evidence.py 报 E。
+schema_version: 1
+kind: evidence-table
+ku_id: institutions/tonet.md
+ku_type: institution
+doc_id: ch21-weimar-germany
+independence_group: book_ch21-weimar-germany
+evidence:
+- evidence_id: evd-tonet-001
+  field: 基本信息/性质
+  source_id: ch21-weimar-germany
+  source_span: L426
+  original_quote: 钢管椅在魏森霍夫国际展上的广泛展示，令奥地利托尼特（Tonet）公司这样的少数家具生产商发现了一个有关于新设计的潜在市场。
+  claim_scope: basic_fact
+  accessed_date: null
+- evidence_id: evd-tonet-002
+  field: 评价与研究/结局
+  source_id: ch21-weimar-germany
+  source_span: L430
+  original_quote: 托尼特是第一家向大众市场介绍钢管家具的商家，在20世纪30年代晚期，公司委托并生产了数百个设计，在对新材料的发掘上也有了极大的突破，例如使用弯木制作座椅。
+  claim_scope: basic_fact
+  accessed_date: null

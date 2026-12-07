@@ -1,0 +1,39 @@
+# 证据表 · zaum
+# 生成：scripts/build_evidence.py（evidence_id / source_id / source_span / original_quote 不要手改）
+# 手填：field =「<字段组>/<项目>」，claim_scope = 五级之一
+# 空 field 或空 claim_scope 视为未登记，check_evidence.py 报 E。
+schema_version: 1
+kind: evidence-table
+ku_id: terms/zaum.md
+ku_type: term
+doc_id: ch18-avant-garde
+independence_group: book_ch18-avant-garde
+evidence:
+- evidence_id: evd-zaum-001
+  field: 基本信息/发明者
+  source_id: ch18-avant-garde
+  source_span: L498
+  original_quote: 他们相信使用语言的新方法对于理解当代世界和想象未来是必不可少的，并且发明了一种跨国性的语言，“zaum”，这一语言没有任何意义。
+  claim_scope: basic_fact
+  accessed_date: null
+- evidence_id: evd-zaum-002
+  field: 创作过程/目的
+  source_id: ch18-avant-garde
+  source_span: L498
+  original_quote: 未来主义诗人，尤其赫列勃尼科夫和克鲁乔内赫对俄语的语言结构非常感兴趣。
+  claim_scope: basic_fact
+  accessed_date: null
+- evidence_id: evd-zaum-003
+  field: 创作过程/手段
+  source_id: ch18-avant-garde
+  source_span: L498
+  original_quote: 1913年的一份宣言称，“单词的新方法”（New Ways of the Word）克鲁乔内赫引用元素，如“不寻常的计、押韵、字体、颜色、文字顺序等等”（unusual meter, rhyme, typography, color, word order, etc）这可能削弱日常使用的约定。
+  claim_scope: basic_fact
+  accessed_date: null
+- evidence_id: evd-zaum-004
+  field: 创作过程/手段
+  source_id: ch18-avant-garde
+  source_span: L498
+  original_quote: 他敦促诗人产生“尖锐的元素，不和谐的声音（不和谐）和纯粹的原始粗糙”（strident elements, discordant sounds (dissonances) and purely primitive roughness.）
+  claim_scope: basic_fact
+  accessed_date: null

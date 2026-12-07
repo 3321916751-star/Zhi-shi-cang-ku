@@ -1,0 +1,25 @@
+# 证据表 · brazil-republic-modernization
+# 生成：scripts/build_evidence.py（evidence_id / source_id / source_span / original_quote 不要手改）
+# 手填：field =「<字段组>/<项目>」，claim_scope = 五级之一
+# 空 field 或空 claim_scope 视为未登记，check_evidence.py 报 E。
+schema_version: 1
+kind: evidence-table
+ku_id: terms/brazil-republic-modernization.md
+ku_type: term
+doc_id: ch29-latin-america-caribbean
+independence_group: book_ch29-latin-america-caribbean
+evidence:
+- evidence_id: evd-brazil-republic-modernization-001
+  field: 创作过程/共和国
+  source_id: ch29-latin-america-caribbean
+  source_span: L445
+  original_quote: 在 1889 年政变推翻巴西君主制后，巴西成为共和国，现代化进程得到加速。
+  claim_scope: basic_fact
+  accessed_date: null
+- evidence_id: evd-brazil-republic-modernization-002
+  field: 创作过程/咖啡
+  source_id: ch29-latin-america-caribbean
+  source_span: L445
+  original_quote: 在 20 世纪初，咖啡是巴西主要的出口项目，咖啡工业的成功推动了首都里约热内卢的城市化扩张进程，而作为第一大城市的圣保罗，也正是地处咖啡产区。
+  claim_scope: basic_fact
+  accessed_date: null

@@ -1,0 +1,46 @@
+# 证据表 · telephone-and-bulb-manufacture
+# 生成：scripts/build_evidence.py（evidence_id / source_id / source_span / original_quote 不要手改）
+# 手填：field =「<字段组>/<项目>」，claim_scope = 五级之一
+# 空 field 或空 claim_scope 视为未登记，check_evidence.py 报 E。
+schema_version: 1
+kind: evidence-table
+ku_id: terms/telephone-and-bulb-manufacture.md
+ku_type: term
+doc_id: ch31-commonwealth
+independence_group: book_ch31-commonwealth
+evidence:
+- evidence_id: evd-telephone-and-bulb-manufacture-001
+  field: 创作过程/电话
+  source_id: ch31-commonwealth
+  source_span: L281
+  original_quote: 虽然在19世纪30年代电器已经普及，但电话却没有。
+  claim_scope: basic_fact
+  accessed_date: null
+- evidence_id: evd-telephone-and-bulb-manufacture-002
+  field: 创作过程/进口
+  source_id: ch31-commonwealth
+  source_span: L281
+  original_quote: 直到1937年，每1000人中只有89部电话。
+  claim_scope: basic_fact
+  accessed_date: null
+- evidence_id: evd-telephone-and-bulb-manufacture-003
+  field: 创作过程/宾公司
+  source_id: ch31-commonwealth
+  source_span: L281
+  original_quote: 大部分的电话和相关设备都是进口的。
+  claim_scope: basic_fact
+  accessed_date: null
+- evidence_id: evd-telephone-and-bulb-manufacture-004
+  field: 创作过程/灯泡
+  source_id: ch31-commonwealth
+  source_span: L281
+  original_quote: 当地的主要制造商是悉尼的宾公司（L.P.R. Bean），早在1926年该公司便已生产了一系列的设备，如电话接口和电缆箱。
+  claim_scope: basic_fact
+  accessed_date: null
+- evidence_id: evd-telephone-and-bulb-manufacture-005
+  field: 创作过程/联合
+  source_id: ch31-commonwealth
+  source_span: L281
+  original_quote: 但电灯泡的制造一直被外国公司把持。
+  claim_scope: basic_fact
+  accessed_date: null

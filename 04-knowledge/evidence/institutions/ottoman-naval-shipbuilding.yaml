@@ -1,0 +1,46 @@
+# 证据表 · ottoman-naval-shipbuilding
+# 生成：scripts/build_evidence.py（evidence_id / source_id / source_span / original_quote 不要手改）
+# 手填：field =「<字段组>/<项目>」，claim_scope = 五级之一
+# 空 field 或空 claim_scope 视为未登记，check_evidence.py 报 E。
+schema_version: 1
+kind: evidence-table
+ku_id: institutions/ottoman-naval-shipbuilding.md
+ku_type: institution
+doc_id: ch06-renaissance-ottoman
+independence_group: book_ch06-renaissance-ottoman
+evidence:
+- evidence_id: evd-ottoman-naval-shipbuilding-001
+  field: 基本信息/动力
+  source_id: ch06-renaissance-ottoman
+  source_span: L685
+  original_quote: 奥斯曼人是伟大的造船工，在1828年得到第一艘蒸汽船之前，他们得依靠划桨船或帆船。
+  claim_scope: basic_fact
+  accessed_date: null
+- evidence_id: evd-ottoman-naval-shipbuilding-002
+  field: 创作过程/轻帆船
+  source_id: ch06-renaissance-ottoman
+  source_span: L685
+  original_quote: 小型的地中海轻帆船配备了一双桨，只能载几名乘客。
+  claim_scope: basic_fact
+  accessed_date: null
+- evidence_id: evd-ottoman-naval-shipbuilding-003
+  field: 评价与研究/船型
+  source_id: ch06-renaissance-ottoman
+  source_span: L695
+  original_quote: 除了为公众和私人提供交通船只，还有多达25种不同类型的海军船只。
+  claim_scope: basic_fact
+  accessed_date: null
+- evidence_id: evd-ottoman-naval-shipbuilding-004
+  field: 创作过程/军械厂
+  source_id: ch06-renaissance-ottoman
+  source_span: L695
+  original_quote: 苏莱曼一世将穆罕默德的海军军备从数座船坞扩展到了二百座。
+  claim_scope: basic_fact
+  accessed_date: null
+- evidence_id: evd-ottoman-naval-shipbuilding-005
+  field: 创作过程/海军学校
+  source_id: ch06-renaissance-ottoman
+  source_span: L697
+  original_quote: 苏丹·穆斯塔法三世（Sultan Mustafa III）于1773年成立了皇家海军工程学校（Naval Engineers School），致力于培养造船师和制图师，促进了奥斯曼船舶设计的改良。
+  claim_scope: basic_fact
+  accessed_date: null

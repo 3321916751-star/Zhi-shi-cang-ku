@@ -1,0 +1,32 @@
+# 证据表 · citroen
+# 生成：scripts/build_evidence.py（evidence_id / source_id / source_span / original_quote 不要手改）
+# 手填：field =「<字段组>/<项目>」，claim_scope = 五级之一
+# 空 field 或空 claim_scope 视为未登记，check_evidence.py 报 E。
+schema_version: 1
+kind: evidence-table
+ku_id: persons/citroen.md
+ku_type: person
+doc_id: ch22-france
+independence_group: book_ch22-france
+evidence:
+- evidence_id: evd-citroen-001
+  field: 基本信息/身份
+  source_id: ch22-france
+  source_span: L205
+  original_quote: 机械工程师安德烈·雪铁龙（André Citroën, 1878—1935）1912年参观了福特的美国工厂，1919年他推出了自己的A型车，这个名字模仿了福特A型车。
+  claim_scope: basic_fact
+  accessed_date: null
+- evidence_id: evd-citroen-002
+  field: 创作过程/创新
+  source_id: ch22-france
+  source_span: L205
+  original_quote: 雪铁龙A型车可能是欧洲第一辆流水线制造的汽车，追随了亨利·福特开创的生产方式。
+  claim_scope: basic_fact
+  accessed_date: null
+- evidence_id: evd-citroen-003
+  field: 创作过程/结局
+  source_id: ch22-france
+  source_span: L219
+  original_quote: 虽然7型车是一款革命性的汽车，生产了许多辆，但它的开发使安德烈·雪铁龙破产，在这款车推出后几个月，雪铁龙公司被轮胎制造商米其林公司收购。
+  claim_scope: basic_fact
+  accessed_date: null

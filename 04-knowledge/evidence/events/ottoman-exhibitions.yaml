@@ -1,0 +1,53 @@
+# 证据表 · ottoman-exhibitions
+# 生成：scripts/build_evidence.py（evidence_id / source_id / source_span / original_quote 不要手改）
+# 手填：field =「<字段组>/<项目>」，claim_scope = 五级之一
+# 空 field 或空 claim_scope 视为未登记，check_evidence.py 报 E。
+schema_version: 1
+kind: evidence-table
+ku_id: events/ottoman-exhibitions.md
+ku_type: event
+doc_id: ch15-other-industrialization
+independence_group: book_ch15-other-industrialization
+evidence:
+- evidence_id: evd-ottoman-exhibitions-001
+  field: 题名/中文名
+  source_id: ch15-other-industrialization
+  source_span: L469
+  original_quote: 土耳其有工业化的各种发端，有翻译、印刷和出版外国作家作品的活跃的文化氛围，土耳其人还是不得不去适应西方人眼中那种模式化形象，西方人怀着东方主义心态，认为他们是非欧洲的，是带有异国情调的和科技欠发达的。
+  claim_scope: basic_fact
+  accessed_date: null
+- evidence_id: evd-ottoman-exhibitions-002
+  field: 创作过程/巴黎展
+  source_id: ch15-other-industrialization
+  source_span: L469
+  original_quote: 为参加1867年巴黎世界博览会，奥斯曼政府出版了三种学术性刊物，呈现出堂堂现代化国家之风，全然没有所谓“后宫女眷”和“落后行业”。
+  claim_scope: basic_fact
+  accessed_date: null
+- evidence_id: evd-ottoman-exhibitions-003
+  field: 创作过程/戈蒂埃
+  source_id: ch15-other-industrialization
+  source_span: L469
+  original_quote: 一位名叫希波吕忒·戈蒂埃（Hippolyte Gautier）的法国评论家参观了博览会东方区的奥斯曼展品和其他国家展品，他盛赞工业展品的缺位：“不要在这儿寻找机器，也不要寻找人类思维的实践性发明；你身处冥思静虑的境界；禅悦优先于实用，诗性融于存在之微。
+  claim_scope: basic_fact
+  accessed_date: null
+- evidence_id: evd-ottoman-exhibitions-004
+  field: 基本信息/1863伊斯坦布尔
+  source_id: ch15-other-industrialization
+  source_span: L473
+  original_quote: 1863年，奥斯曼博览会在伊斯坦布尔举办，意在展现土耳其的经济实力，并探索发展战略。
+  claim_scope: basic_fact
+  accessed_date: null
+- evidence_id: evd-ottoman-exhibitions-005
+  field: 基本信息/1893
+  source_id: ch15-other-industrialization
+  source_span: L473
+  original_quote: 1893年，人们更加雄心勃勃地开始筹划第二次展览，即伊斯坦布尔农工展。
+  claim_scope: basic_fact
+  accessed_date: null
+- evidence_id: evd-ottoman-exhibitions-006
+  field: 创作过程/东方主义
+  source_id: ch15-other-industrialization
+  source_span: L471
+  original_quote: 1889年，一条照原物尺寸的开罗街道在巴黎建起，这是一种套路，意在呈现一个机械文明未曾染指的阿拉伯专区。
+  claim_scope: source_claim
+  accessed_date: null

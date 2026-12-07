@@ -1,0 +1,39 @@
+# 证据表 · duryea-brothers
+# 生成：scripts/build_evidence.py（evidence_id / source_id / source_span / original_quote 不要手改）
+# 手填：field =「<字段组>/<项目>」，claim_scope = 五级之一
+# 空 field 或空 claim_scope 视为未登记，check_evidence.py 报 E。
+schema_version: 1
+kind: evidence-table
+ku_id: families/duryea-brothers.md
+ku_type: family
+doc_id: ch17-modern-design
+independence_group: book_ch17-modern-design
+evidence:
+- evidence_id: evd-duryea-brothers-001
+  field: 题名/中文名
+  source_id: ch17-modern-design
+  source_span: L88
+  original_quote: 很多潜在的汽车制造商尝试生产蒸汽驱动车辆，自行车机械师查尔斯（Charles, 1861—1938年）和弗兰克·杜里埃（Frank Duryea, 1869—1967年）最终于1893年研制出了美国第一台燃油驱动机动车。
+  claim_scope: basic_fact
+  accessed_date: null
+- evidence_id: evd-duryea-brothers-002
+  field: 创作过程/成果
+  source_id: ch17-modern-design
+  source_span: L88
+  original_quote: 兄弟二人虽受德国本茨三轮车的启发，然而并没有应用戴姆勒和迈巴赫的新技术，几乎没有创新。
+  claim_scope: basic_fact
+  accessed_date: null
+- evidence_id: evd-duryea-brothers-003
+  field: 创作过程/结构
+  source_id: ch17-modern-design
+  source_span: L88
+  original_quote: 杜里埃汽车原型来自马车，这种汽车只是简单的在折叠式车上安装一台内燃机以及一个折叠顶棚，同样也具有自行车的齿轮和锯条结构。
+  claim_scope: basic_fact
+  accessed_date: null
+- evidence_id: evd-duryea-brothers-004
+  field: 创作过程/操控
+  source_id: ch17-modern-design
+  source_span: L88
+  original_quote: 杜里埃兄弟选择采用一个大舵柄来控制方向和速度（图17.05）。
+  claim_scope: basic_fact
+  accessed_date: null

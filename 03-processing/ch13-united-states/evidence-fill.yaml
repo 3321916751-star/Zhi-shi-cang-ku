@@ -1,0 +1,615 @@
+schema_version: 1
+kind: evidence-fill
+note: 键：ku_id → evidence_id → [field, claim_scope]；由 scripts/make_cards.py 生成，可人工修订。
+fill:
+  persons/horatio-greenough.md:
+    evd-horatio-greenough-001:
+    - 题名/中文名
+    - basic_fact
+    evd-horatio-greenough-002:
+    - 创作过程/批判
+    - basic_fact
+    evd-horatio-greenough-003:
+    - 创作过程/隐喻
+    - basic_fact
+    evd-horatio-greenough-004:
+    - 创作过程/著作
+    - basic_fact
+  institutions/shakers.md:
+    evd-shakers-001:
+    - 题名/中文名
+    - basic_fact
+    evd-shakers-002:
+    - 创作过程/定居点
+    - basic_fact
+    evd-shakers-003:
+    - 创作过程/发明
+    - basic_fact
+    evd-shakers-004:
+    - 创作过程/理念
+    - basic_fact
+    evd-shakers-005:
+    - 创作过程/理念
+    - source_claim
+    evd-shakers-006:
+    - 基本信息/高峰期
+    - basic_fact
+  works/shaker-ladder-back-chair.md:
+    evd-shaker-ladder-back-chair-001:
+    - 题名/中文名
+    - basic_fact
+    evd-shaker-ladder-back-chair-002:
+    - 创作过程/变体
+    - basic_fact
+    evd-shaker-ladder-back-chair-003:
+    - 基本信息/制作中心
+    - basic_fact
+  places/new-york-crystal-palace.md:
+    evd-new-york-crystal-palace-001:
+    - 题名/中文名
+    - basic_fact
+    evd-new-york-crystal-palace-002:
+    - 创作过程/英国观察员
+    - basic_fact
+    evd-new-york-crystal-palace-003:
+    - 创作过程/惠特沃斯评价
+    - source_claim
+    evd-new-york-crystal-palace-004:
+    - 创作过程/瓦利斯评价
+    - basic_fact
+    evd-new-york-crystal-palace-005:
+    - 创作过程/瓦利斯评价
+    - source_claim
+  events/centennial-exhibition-1876.md:
+    evd-centennial-exhibition-1876-001:
+    - 题名/中文名
+    - basic_fact
+    evd-centennial-exhibition-1876-002:
+    - 评价与研究/定位
+    - source_claim
+    evd-centennial-exhibition-1876-003:
+    - 创作过程/象征物
+    - basic_fact
+    evd-centennial-exhibition-1876-004:
+    - 创作过程/妇女馆
+    - basic_fact
+    evd-centennial-exhibition-1876-005:
+    - 创作过程/机器
+    - basic_fact
+    evd-centennial-exhibition-1876-006:
+    - 评价与研究/定位
+    - source_claim
+  persons/george-pullman.md:
+    evd-george-pullman-001:
+    - 题名/中文名
+    - basic_fact
+    evd-george-pullman-002:
+    - 创作过程/卧铺车厢
+    - basic_fact
+    evd-george-pullman-003:
+    - 创作过程/卧铺车厢
+    - basic_fact
+    evd-george-pullman-004:
+    - 创作过程/餐车
+    - basic_fact
+    evd-george-pullman-005:
+    - 创作过程/产品线
+    - basic_fact
+  institutions/philadelphia-school-of-design-for-women.md:
+    evd-philadelphia-school-of-design-for-women-001:
+    - 题名/中文名
+    - basic_fact
+    evd-philadelphia-school-of-design-for-women-002:
+    - 基本信息/校长
+    - basic_fact
+    evd-philadelphia-school-of-design-for-women-003:
+    - 创作过程/实习
+    - basic_fact
+  persons/walter-smith.md:
+    evd-walter-smith-001:
+    - 题名/中文名
+    - basic_fact
+    evd-walter-smith-002:
+    - 基本信息/职务
+    - basic_fact
+    evd-walter-smith-003:
+    - 创作过程/绘画必修
+    - basic_fact
+    evd-walter-smith-004:
+    - 创作过程/师范学校
+    - basic_fact
+    evd-walter-smith-005:
+    - 创作过程/著作
+    - basic_fact
+  persons/booker-t-washington.md:
+    evd-booker-t-washington-001:
+    - 题名/中文名
+    - basic_fact
+    evd-booker-t-washington-002:
+    - 创作过程/塔斯基吉学院
+    - basic_fact
+    evd-booker-t-washington-003:
+    - 创作过程/理念
+    - basic_fact
+    evd-booker-t-washington-004:
+    - 创作过程/分歧
+    - basic_fact
+  persons/john-henry-belter.md:
+    evd-john-henry-belter-001:
+    - 题名/中文名
+    - basic_fact
+    evd-john-henry-belter-002:
+    - 创作过程/风格
+    - basic_fact
+    evd-john-henry-belter-003:
+    - 创作过程/工艺
+    - basic_fact
+    evd-john-henry-belter-004:
+    - 创作过程/装饰
+    - basic_fact
+  persons/thomas-day.md:
+    evd-thomas-day-001:
+    - 题名/中文名
+    - basic_fact
+    evd-thomas-day-002:
+    - 基本信息/地点
+    - basic_fact
+    evd-thomas-day-003:
+    - 创作过程/产品
+    - basic_fact
+    evd-thomas-day-004:
+    - 创作过程/风格
+    - basic_fact
+  publications/eastlake-household-taste.md:
+    evd-eastlake-household-taste-001:
+    - 题名/中文名
+    - basic_fact
+    evd-eastlake-household-taste-002:
+    - 创作过程/主张
+    - basic_fact
+    evd-eastlake-household-taste-003:
+    - 创作过程/传播
+    - basic_fact
+    evd-eastlake-household-taste-004:
+    - 创作过程/市场
+    - source_claim
+  institutions/herter-brothers.md:
+    evd-herter-brothers-001:
+    - 题名/中文名
+    - basic_fact
+    evd-herter-brothers-002:
+    - 基本信息/创办者
+    - basic_fact
+    evd-herter-brothers-003:
+    - 创作过程/客户
+    - basic_fact
+    evd-herter-brothers-004:
+    - 创作过程/设计
+    - basic_fact
+    evd-herter-brothers-005:
+    - 创作过程/业务
+    - basic_fact
+  institutions/grand-rapids-furniture.md:
+    evd-grand-rapids-furniture-001:
+    - 题名/中文名
+    - basic_fact
+    evd-grand-rapids-furniture-002:
+    - 基本信息/优势
+    - basic_fact
+    evd-grand-rapids-furniture-003:
+    - 创作过程/企业
+    - basic_fact
+    evd-grand-rapids-furniture-004:
+    - 创作过程/生产
+    - basic_fact
+    evd-grand-rapids-furniture-005:
+    - 创作过程/交易会
+    - basic_fact
+  persons/oscar-lovell-triggs.md:
+    evd-oscar-lovell-triggs-001:
+    - 题名/中文名
+    - basic_fact
+    evd-oscar-lovell-triggs-002:
+    - 创作过程/新工业制度
+    - source_claim
+    evd-oscar-lovell-triggs-003:
+    - 创作过程/工业艺术联盟
+    - basic_fact
+    evd-oscar-lovell-triggs-004:
+    - 创作过程/著作
+    - basic_fact
+    evd-oscar-lovell-triggs-005:
+    - 创作过程/人民工业学院
+    - basic_fact
+  persons/gustave-stickley.md:
+    evd-gustave-stickley-001:
+    - 题名/中文名
+    - basic_fact
+    evd-gustave-stickley-002:
+    - 基本信息/公司
+    - basic_fact
+    evd-gustave-stickley-003:
+    - 创作过程/布道家具
+    - basic_fact
+    evd-gustave-stickley-004:
+    - 创作过程/杂志
+    - basic_fact
+    evd-gustave-stickley-005:
+    - 创作过程/杂志
+    - source_claim
+  publications/the-craftsman.md:
+    evd-the-craftsman-001:
+    - 题名/中文名
+    - basic_fact
+    evd-the-craftsman-002:
+    - 创作过程/民主艺术
+    - source_claim
+    evd-the-craftsman-003:
+    - 创作过程/图纸
+    - basic_fact
+    evd-the-craftsman-004:
+    - 创作过程/普及
+    - basic_fact
+    evd-the-craftsman-005:
+    - 评价与研究/定位
+    - basic_fact
+  persons/elbert-hubbard.md:
+    evd-elbert-hubbard-001:
+    - 题名/中文名
+    - basic_fact
+    evd-elbert-hubbard-002:
+    - 创作过程/转向
+    - basic_fact
+    evd-elbert-hubbard-003:
+    - 创作过程/刊物
+    - basic_fact
+    evd-elbert-hubbard-004:
+    - 创作过程/社群
+    - basic_fact
+    evd-elbert-hubbard-005:
+    - 评价与研究/定位
+    - source_claim
+  persons/candace-wheeler.md:
+    evd-candace-wheeler-001:
+    - 题名/中文名
+    - basic_fact
+    evd-candace-wheeler-002:
+    - 创作过程/协会
+    - basic_fact
+    evd-candace-wheeler-003:
+    - 创作过程/蒂芙尼合作
+    - basic_fact
+    evd-candace-wheeler-004:
+    - 创作过程/艺术家联盟
+    - basic_fact
+    evd-candace-wheeler-005:
+    - 创作过程/世博会
+    - basic_fact
+  institutions/rookwood-pottery.md:
+    evd-rookwood-pottery-001:
+    - 题名/中文名
+    - basic_fact
+    evd-rookwood-pottery-002:
+    - 创作过程/缘起
+    - basic_fact
+    evd-rookwood-pottery-003:
+    - 创作过程/风格
+    - basic_fact
+    evd-rookwood-pottery-004:
+    - 创作过程/风格
+    - basic_fact
+    evd-rookwood-pottery-005:
+    - 创作过程/经营
+    - basic_fact
+    evd-rookwood-pottery-006:
+    - 创作过程/经营
+    - basic_fact
+  publications/frank-lloyd-wright-machine-arts.md:
+    evd-frank-lloyd-wright-machine-arts-001:
+    - 题名/中文名
+    - basic_fact
+    evd-frank-lloyd-wright-machine-arts-002:
+    - 创作过程/观点
+    - source_claim
+    evd-frank-lloyd-wright-machine-arts-003:
+    - 创作过程/批判
+    - source_claim
+    evd-frank-lloyd-wright-machine-arts-004:
+    - 创作过程/美学
+    - source_claim
+  works/robie-house-furniture.md:
+    evd-robie-house-furniture-001:
+    - 题名/中文名
+    - basic_fact
+    evd-robie-house-furniture-002:
+    - 创作过程/统一空间
+    - basic_fact
+    evd-robie-house-furniture-003:
+    - 创作过程/平正家具
+    - basic_fact
+    evd-robie-house-furniture-004:
+    - 基本信息/住宅
+    - basic_fact
+    evd-robie-house-furniture-005:
+    - 创作过程/合作
+    - basic_fact
+  persons/h-r-towne.md:
+    evd-h-r-towne-001:
+    - 题名/中文名
+    - basic_fact
+    evd-h-r-towne-002:
+    - 创作过程/生产工程
+    - basic_fact
+    evd-h-r-towne-003:
+    - 创作过程/工厂转型
+    - basic_fact
+  works/samuel-morse-telegraph.md:
+    evd-samuel-morse-telegraph-001:
+    - 题名/中文名
+    - basic_fact
+    evd-samuel-morse-telegraph-002:
+    - 创作过程/电码
+    - basic_fact
+    evd-samuel-morse-telegraph-003:
+    - 创作过程/线路
+    - basic_fact
+    evd-samuel-morse-telegraph-004:
+    - 创作过程/国际电码
+    - basic_fact
+    evd-samuel-morse-telegraph-005:
+    - 评价与研究/定位
+    - source_claim
+  persons/alexander-graham-bell.md:
+    evd-alexander-graham-bell-001:
+    - 题名/中文名
+    - basic_fact
+    evd-alexander-graham-bell-002:
+    - 创作过程/电话
+    - basic_fact
+    evd-alexander-graham-bell-003:
+    - 基本信息/公司
+    - basic_fact
+    evd-alexander-graham-bell-004:
+    - 创作过程/服务设计
+    - source_claim
+    evd-alexander-graham-bell-005:
+    - 创作过程/其他发明
+    - basic_fact
+  persons/thomas-edison.md:
+    evd-thomas-edison-001:
+    - 题名/中文名
+    - basic_fact
+    evd-thomas-edison-002:
+    - 创作过程/实验室
+    - basic_fact
+    evd-thomas-edison-003:
+    - 基本信息/专利
+    - basic_fact
+    evd-thomas-edison-004:
+    - 创作过程/发明
+    - basic_fact
+    evd-thomas-edison-005:
+    - 创作过程/照明系统
+    - basic_fact
+    evd-thomas-edison-006:
+    - 创作过程/设计观
+    - source_claim
+  persons/george-eastman-kodak.md:
+    evd-george-eastman-kodak-001:
+    - 题名/中文名
+    - basic_fact
+    evd-george-eastman-kodak-002:
+    - 创作过程/胶卷
+    - basic_fact
+    evd-george-eastman-kodak-003:
+    - 创作过程/柯达
+    - basic_fact
+    evd-george-eastman-kodak-004:
+    - 创作过程/商业模式
+    - basic_fact
+    evd-george-eastman-kodak-005:
+    - 基本信息/公司
+    - basic_fact
+  works/cast-iron-cookstove.md:
+    evd-cast-iron-cookstove-001:
+    - 题名/中文名
+    - basic_fact
+    evd-cast-iron-cookstove-002:
+    - 创作过程/装饰
+    - basic_fact
+    evd-cast-iron-cookstove-003:
+    - 创作过程/取代
+    - basic_fact
+    evd-cast-iron-cookstove-004:
+    - 创作过程/功能
+    - basic_fact
+    evd-cast-iron-cookstove-005:
+    - 评价与研究/定位
+    - source_claim
+  persons/catharine-beecher.md:
+    evd-catharine-beecher-001:
+    - 题名/中文名
+    - basic_fact
+    evd-catharine-beecher-002:
+    - 创作过程/著作
+    - basic_fact
+    evd-catharine-beecher-003:
+    - 创作过程/设计
+    - basic_fact
+    evd-catharine-beecher-004:
+    - 创作过程/设计
+    - basic_fact
+  works/sholes-typewriter.md:
+    evd-sholes-typewriter-001:
+    - 题名/中文名
+    - basic_fact
+    evd-sholes-typewriter-002:
+    - 创作过程/原理
+    - basic_fact
+    evd-sholes-typewriter-003:
+    - 创作过程/qwerty
+    - basic_fact
+    evd-sholes-typewriter-004:
+    - 创作过程/生产
+    - basic_fact
+    evd-sholes-typewriter-005:
+    - 评价与研究/定位
+    - source_claim
+  events/worlds-columbian-exposition-1893.md:
+    evd-worlds-columbian-exposition-1893-001:
+    - 题名/中文名
+    - basic_fact
+    evd-worlds-columbian-exposition-1893-002:
+    - 创作过程/电气时代
+    - basic_fact
+    evd-worlds-columbian-exposition-1893-003:
+    - 基本信息/别称
+    - basic_fact
+    evd-worlds-columbian-exposition-1893-004:
+    - 创作过程/电器大楼
+    - basic_fact
+    evd-worlds-columbian-exposition-1893-005:
+    - 创作过程/妇女馆
+    - basic_fact
+    evd-worlds-columbian-exposition-1893-006:
+    - 创作过程/殖民展示
+    - source_claim
+  works/linotype.md:
+    evd-linotype-001:
+    - 题名/中文名
+    - basic_fact
+    evd-linotype-002:
+    - 创作过程/原理
+    - basic_fact
+    evd-linotype-003:
+    - 创作过程/键盘
+    - basic_fact
+    evd-linotype-004:
+    - 创作过程/对照
+    - basic_fact
+  persons/alexander-anderson-wood-engraving.md:
+    evd-alexander-anderson-wood-engraving-001:
+    - 题名/中文名
+    - basic_fact
+    evd-alexander-anderson-wood-engraving-002:
+    - 创作过程/比尤伊克版
+    - basic_fact
+    evd-alexander-anderson-wood-engraving-003:
+    - 创作过程/印刷范围
+    - basic_fact
+    evd-alexander-anderson-wood-engraving-004:
+    - 创作过程/传播
+    - basic_fact
+  publications/sears-roebuck-catalogue.md:
+    evd-sears-roebuck-catalogue-001:
+    - 题名/中文名
+    - basic_fact
+    evd-sears-roebuck-catalogue-002:
+    - 创作过程/沃德先行
+    - basic_fact
+    evd-sears-roebuck-catalogue-003:
+    - 创作过程/主导
+    - basic_fact
+  institutions/currier-and-ives.md:
+    evd-currier-and-ives-001:
+    - 题名/中文名
+    - basic_fact
+    evd-currier-and-ives-002:
+    - 创作过程/生产
+    - basic_fact
+    evd-currier-and-ives-003:
+    - 创作过程/规模
+    - basic_fact
+    evd-currier-and-ives-004:
+    - 创作过程/题材
+    - basic_fact
+  persons/louis-prang.md:
+    evd-louis-prang-001:
+    - 题名/中文名
+    - basic_fact
+    evd-louis-prang-002:
+    - 创作过程/平版套色
+    - basic_fact
+    evd-louis-prang-003:
+    - 创作过程/小纸片
+    - basic_fact
+    evd-louis-prang-004:
+    - 创作过程/节日卡
+    - basic_fact
+  institutions/harper-and-brothers.md:
+    evd-harper-and-brothers-001:
+    - 题名/中文名
+    - basic_fact
+    evd-harper-and-brothers-002:
+    - 基本信息/代表刊物
+    - basic_fact
+    evd-harper-and-brothers-003:
+    - 创作过程/新月刊
+    - basic_fact
+    evd-harper-and-brothers-004:
+    - 创作过程/周刊
+    - basic_fact
+  persons/edward-penfield.md:
+    evd-edward-penfield-001:
+    - 题名/中文名
+    - basic_fact
+    evd-edward-penfield-002:
+    - 创作过程/风格
+    - basic_fact
+    evd-edward-penfield-003:
+    - 创作过程/影响
+    - basic_fact
+    evd-edward-penfield-004:
+    - 评价与研究/定位
+    - source_claim
+  persons/frederic-goudy.md:
+    evd-frederic-goudy-001:
+    - 题名/中文名
+    - basic_fact
+    evd-frederic-goudy-002:
+    - 基本信息/成就
+    - basic_fact
+    evd-frederic-goudy-003:
+    - 创作过程/卡美洛
+    - basic_fact
+    evd-frederic-goudy-004:
+    - 创作过程/魏乐志
+    - basic_fact
+    evd-frederic-goudy-005:
+    - 创作过程/教学
+    - basic_fact
+  persons/will-bradley.md:
+    evd-will-bradley-001:
+    - 题名/中文名
+    - basic_fact
+    evd-will-bradley-002:
+    - 创作过程/封面
+    - basic_fact
+    evd-will-bradley-003:
+    - 创作过程/招贴
+    - basic_fact
+    evd-will-bradley-004:
+    - 创作过程/招贴
+    - source_claim
+    evd-will-bradley-005:
+    - 创作过程/印刷所
+    - basic_fact
+  terms/trademarks-1900.md:
+    evd-trademarks-1900-001:
+    - 题名/中文名
+    - basic_fact
+    evd-trademarks-1900-002:
+    - 创作过程/文字商标
+    - basic_fact
+    evd-trademarks-1900-003:
+    - 创作过程/图像商标
+    - basic_fact
+    evd-trademarks-1900-004:
+    - 创作过程/人物商标
+    - basic_fact
+    evd-trademarks-1900-005:
+    - 创作过程/种族表征
+    - source_claim
+    evd-trademarks-1900-006:
+    - 评价与研究/定位
+    - source_claim

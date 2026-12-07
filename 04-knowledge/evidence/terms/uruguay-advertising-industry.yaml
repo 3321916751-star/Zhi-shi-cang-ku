@@ -1,0 +1,32 @@
+# 证据表 · uruguay-advertising-industry
+# 生成：scripts/build_evidence.py（evidence_id / source_id / source_span / original_quote 不要手改）
+# 手填：field =「<字段组>/<项目>」，claim_scope = 五级之一
+# 空 field 或空 claim_scope 视为未登记，check_evidence.py 报 E。
+schema_version: 1
+kind: evidence-table
+ku_id: terms/uruguay-advertising-industry.md
+ku_type: term
+doc_id: ch30-latin-america-south
+independence_group: book_ch30-latin-america-south
+evidence:
+- evidence_id: evd-uruguay-advertising-industry-001
+  field: 创作过程/教育
+  source_id: ch30-latin-america-south
+  source_span: L488
+  original_quote: 两次世界大战期间，部分由于“美术圈”和工业学校学习商业艺术课程的学生的支持，蒙得维的亚的广告产业得到了蓬勃发展。
+  claim_scope: basic_fact
+  accessed_date: null
+- evidence_id: evd-uruguay-advertising-industry-002
+  field: 创作过程/进口
+  source_id: ch30-latin-america-south
+  source_span: L488
+  original_quote: 尽管乌拉圭在国内耐用品方面几乎没有发展，但乌拉圭是国外汽车和其他产品的重要进口国。
+  claim_scope: basic_fact
+  accessed_date: null
+- evidence_id: evd-uruguay-advertising-industry-003
+  field: 创作过程/企业
+  source_id: ch30-latin-america-south
+  source_span: L488
+  original_quote: 国内企业包括香烟、啤酒、化妆品和食品。
+  claim_scope: basic_fact
+  accessed_date: null

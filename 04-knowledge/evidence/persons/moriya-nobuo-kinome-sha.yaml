@@ -1,0 +1,39 @@
+# 证据表 · moriya-nobuo-kinome-sha
+# 生成：scripts/build_evidence.py（evidence_id / source_id / source_span / original_quote 不要手改）
+# 手填：field =「<字段组>/<项目>」，claim_scope = 五级之一
+# 空 field 或空 claim_scope 视为未登记，check_evidence.py 报 E。
+schema_version: 1
+kind: evidence-table
+ku_id: persons/moriya-nobuo-kinome-sha.md
+ku_type: person
+doc_id: ch36-asia-japan
+independence_group: book_ch36-asia-japan
+evidence:
+- evidence_id: evd-moriya-nobuo-kinome-sha-001
+  field: 创作过程/游历
+  source_id: ch36-asia-japan
+  source_span: L65
+  original_quote: 在国 外期间，他学习了家具制作的制图方法，并且学习了其生产、设计、教育流程，参观了解了工艺博物馆。
+  claim_scope: basic_fact
+  accessed_date: null
+- evidence_id: evd-moriya-nobuo-kinome-sha-002
+  field: 创作过程/表现主义
+  source_id: ch36-asia-japan
+  source_span: L67
+  original_quote: 相反，相比于包豪斯或柯布西功能主义，他更倾向于德国的表现主义。
+  claim_scope: basic_fact
+  accessed_date: null
+- evidence_id: evd-moriya-nobuo-kinome-sha-003
+  field: 创作过程/阶级
+  source_id: ch36-asia-japan
+  source_span: L67
+  original_quote: 尽管森谷的房间装饰表达了中产阶级追求舒适感的本质，但他认为精心设计的家具对工人阶级来说一样必不可少。
+  claim_scope: basic_fact
+  accessed_date: null
+- evidence_id: evd-moriya-nobuo-kinome-sha-004
+  field: 创作过程/工作室
+  source_id: ch36-asia-japan
+  source_span: L67
+  original_quote: 1927年，他和三个搭档共同成立了基诺美莎（Kinome-sha）工作室，旨在设计可供大规模生产的中等价位家具。
+  claim_scope: basic_fact
+  accessed_date: null

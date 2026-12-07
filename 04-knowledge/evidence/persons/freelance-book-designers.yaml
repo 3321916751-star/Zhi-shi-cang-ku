@@ -1,0 +1,39 @@
+# 证据表 · freelance-book-designers
+# 生成：scripts/build_evidence.py（evidence_id / source_id / source_span / original_quote 不要手改）
+# 手填：field =「<字段组>/<项目>」，claim_scope = 五级之一
+# 空 field 或空 claim_scope 视为未登记，check_evidence.py 报 E。
+schema_version: 1
+kind: evidence-table
+ku_id: persons/freelance-book-designers.md
+ku_type: person
+doc_id: ch28-united-states
+independence_group: book_ch28-united-states
+evidence:
+- evidence_id: evd-freelance-book-designers-001
+  field: 创作过程/新职能
+  source_id: ch28-united-states
+  source_span: L966
+  original_quote: 德威金斯在为亚飞诺普出版社工作期间，将贸易书籍设计师的新职能定义为规划一本书设计的各个方面，并且他帮助创造了一个新的职业——自由书籍设计师。
+  claim_scope: basic_fact
+  accessed_date: null
+- evidence_id: evd-freelance-book-designers-002
+  field: 创作过程/约瑟夫
+  source_id: ch28-united-states
+  source_span: L966
+  original_quote: 20世纪二三十年代，他为许多出版商工作过，每年设计近200本书。
+  claim_scope: basic_fact
+  accessed_date: null
+- evidence_id: evd-freelance-book-designers-003
+  field: 创作过程/赖克尔雅可布
+  source_id: ch28-united-states
+  source_span: L966
+  original_quote: 和德威金斯一样，赖克尔相信书籍设计应该服从文本， 他将“简约”作为他的风格标签。
+  claim_scope: basic_fact
+  accessed_date: null
+- evidence_id: evd-freelance-book-designers-004
+  field: 创作过程/赖克尔雅可布
+  source_id: ch28-united-states
+  source_span: L966
+  original_quote: 雅可布设计卡尔·海因里希（Carl Heinrich）的《永恒的孤儿》时，采用了无衬线字体，将它们水平和垂直排列，并且为E.E.肯明思（E.E.Cummings）的诗歌的一些章节创作了有趣的排版。
+  claim_scope: basic_fact
+  accessed_date: null

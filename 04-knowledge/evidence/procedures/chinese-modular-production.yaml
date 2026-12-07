@@ -1,0 +1,32 @@
+# 证据表 · chinese-modular-production
+# 生成：scripts/build_evidence.py（evidence_id / source_id / source_span / original_quote 不要手改）
+# 手填：field =「<字段组>/<项目>」，claim_scope = 五级之一
+# 空 field 或空 claim_scope 视为未登记，check_evidence.py 报 E。
+schema_version: 1
+kind: evidence-table
+ku_id: procedures/chinese-modular-production.md
+ku_type: procedure
+doc_id: ch05-asia-africa-americas
+independence_group: book_ch05-asia-africa-americas
+evidence:
+- evidence_id: evd-chinese-modular-production-001
+  field: 基本信息/性质
+  source_id: ch05-asia-africa-americas
+  source_span: L29
+  original_quote: 陶瓷模块的使用和陶俑组装工人的团队组织标志着中国对批量生产技术的思考和探索。
+  claim_scope: source_claim
+  accessed_date: null
+- evidence_id: evd-chinese-modular-production-002
+  field: 基本信息/最早证据
+  source_id: ch05-asia-africa-americas
+  source_span: L29
+  original_quote: 事实上，有证据表明，早在公元前3000年就有模块化生产的陶罐。
+  claim_scope: basic_fact
+  accessed_date: null
+- evidence_id: evd-chinese-modular-production-003
+  field: 实施案例/秦朝
+  source_id: ch05-asia-africa-americas
+  source_span: L29
+  original_quote: 在秦朝，组织大量的生产工人在较短的时期内制造皇帝的“军队”，这种管理技术更像是出自一家工厂，而非出自古代地中海世界或中国之前的朝代占据主导地位的小作坊。
+  claim_scope: source_claim
+  accessed_date: null

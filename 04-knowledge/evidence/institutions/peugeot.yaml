@@ -1,0 +1,39 @@
+# 证据表 · peugeot
+# 生成：scripts/build_evidence.py（evidence_id / source_id / source_span / original_quote 不要手改）
+# 手填：field =「<字段组>/<项目>」，claim_scope = 五级之一
+# 空 field 或空 claim_scope 视为未登记，check_evidence.py 报 E。
+schema_version: 1
+kind: evidence-table
+ku_id: institutions/peugeot.md
+ku_type: institution
+doc_id: ch22-france
+independence_group: book_ch22-france
+evidence:
+- evidence_id: evd-peugeot-001
+  field: 基本信息/起源
+  source_id: ch22-france
+  source_span: L182
+  original_quote: 早在标致公司在1889年世博会上推出了与早期法国汽车设计师里昂·塞波莱（Léon Serpollet, 1858—1907）相关的蒸汽三轮交通工具之前，这家公司就已经在五金产品生意上获得成功，主要制造咖啡研磨机、伞架和自行车。
+  claim_scope: basic_fact
+  accessed_date: null
+- evidence_id: evd-peugeot-002
+  field: 创作过程/发展
+  source_id: ch22-france
+  source_span: L182
+  original_quote: 1889年博览会之后，阿尔芒·标致积极转向戴姆勒内燃机的制造，1900年标致公司已经成为法国领先的汽车制造商。
+  claim_scope: basic_fact
+  accessed_date: null
+- evidence_id: evd-peugeot-003
+  field: 创作过程/策略
+  source_id: ch22-france
+  source_span: L182
+  original_quote: 这家公司的成功部分源于他们积极聘请外部设计师工作，其中意大利的埃托雷·布加蒂（Ettore Bugatti, 1881—1947）是最早的设计师之一。
+  claim_scope: basic_fact
+  accessed_date: null
+- evidence_id: evd-peugeot-004
+  field: 创作过程/产品
+  source_id: ch22-france
+  source_span: L193
+  original_quote: 1935年，标致公司在“标致402”上推出了它的第一款空气动力学车身设计，设计师之一是亨利·托马斯（生卒不详），他在加入标致公司新成立的设计部之前，曾为许多定制车身制造厂工作；另一位设计师是精通空气动力学造型，20世纪30年代曾和许多汽车公司合作过的法国工程师让·安捷尔（Jean Andreau, 1890—1953）。
+  claim_scope: basic_fact
+  accessed_date: null

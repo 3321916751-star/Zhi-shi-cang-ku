@@ -1,0 +1,39 @@
+# 证据表 · sjoerd-de-roos
+# 生成：scripts/build_evidence.py（evidence_id / source_id / source_span / original_quote 不要手改）
+# 手填：field =「<字段组>/<项目>」，claim_scope = 五级之一
+# 空 field 或空 claim_scope 视为未登记，check_evidence.py 报 E。
+schema_version: 1
+kind: evidence-table
+ku_id: persons/sjoerd-de-roos.md
+ku_type: person
+doc_id: ch24-western-southern-europe
+independence_group: book_ch24-western-southern-europe
+evidence:
+- evidence_id: evd-sjoerd-de-roos-001
+  field: 基本信息/身份
+  source_id: ch24-western-southern-europe
+  source_span: L184
+  original_quote: 例如德·鲁斯，他被认为是荷兰20世纪最重要的书籍和印刷设计师，他反对T.H.韦德维尔德装饰性的Wendingen风格，他也反对来源于德国“新印刷派”（New Typography）的皮特·兹瓦特“建筑式”布局。
+  claim_scope: basic_fact
+  accessed_date: null
+- evidence_id: evd-sjoerd-de-roos-002
+  field: 创作过程/任职
+  source_id: ch24-western-southern-europe
+  source_span: L204
+  original_quote: 1907年，德·鲁斯作为第一批设计师加入了阿姆斯特丹字体铸造公司（Type Foundry Amsterdam，简称TFA），并一直工作到1942年。
+  claim_scope: basic_fact
+  accessed_date: null
+- evidence_id: evd-sjoerd-de-roos-003
+  field: 创作过程/字体
+  source_id: ch24-western-southern-europe
+  source_span: L204
+  original_quote: 直线和书法曲线的优雅结合令中世纪荷兰体被公认为经典的荷兰字体，并且改变了印刷机依赖外国进口的情形。
+  claim_scope: basic_fact
+  accessed_date: null
+- evidence_id: evd-sjoerd-de-roos-004
+  field: 评价与研究/定位
+  source_id: ch24-western-southern-europe
+  source_span: L204
+  original_quote: 这种字体被书籍和出版物设计者广泛使用，为荷兰印刷业积极进行字体和装饰设计带来了巨大的推动作用。
+  claim_scope: basic_fact
+  accessed_date: null

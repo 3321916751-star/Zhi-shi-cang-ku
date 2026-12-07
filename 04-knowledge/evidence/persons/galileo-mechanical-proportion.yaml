@@ -1,0 +1,46 @@
+# 证据表 · galileo-mechanical-proportion
+# 生成：scripts/build_evidence.py（evidence_id / source_id / source_span / original_quote 不要手改）
+# 手填：field =「<字段组>/<项目>」，claim_scope = 五级之一
+# 空 field 或空 claim_scope 视为未登记，check_evidence.py 报 E。
+schema_version: 1
+kind: evidence-table
+ku_id: persons/galileo-mechanical-proportion.md
+ku_type: person
+doc_id: ch06-renaissance-ottoman
+independence_group: book_ch06-renaissance-ottoman
+evidence:
+- evidence_id: evd-galileo-mechanical-proportion-001
+  field: 基本信息/生卒
+  source_id: ch06-renaissance-ottoman
+  source_span: L26
+  original_quote: 另一位机械艺术领域的重要思想家是伽利略·伽利莱（Galileo Galilei, 1564—1642年），他因提出地球围绕太阳公转的观点，以及其在机械工程和实践艺术上的著作而闻名于世。
+  claim_scope: basic_fact
+  accessed_date: null
+- evidence_id: evd-galileo-mechanical-proportion-002
+  field: 创作过程/贡献
+  source_id: ch06-renaissance-ottoman
+  source_span: L30
+  original_quote: 伽利略解决了一个切中要害且困扰机械制造和设计人员的难题——比例问题。
+  claim_scope: source_claim
+  accessed_date: null
+- evidence_id: evd-galileo-mechanical-proportion-003
+  field: 创作过程/方法
+  source_id: ch06-renaissance-ottoman
+  source_span: L30
+  original_quote: 通过对木梁的数学分析，伽利略证明了随着木梁规格的增大，其自身重量相对于其承重力的增长更快，最终不能承载任何负荷。
+  claim_scope: basic_fact
+  accessed_date: null
+- evidence_id: evd-galileo-mechanical-proportion-004
+  field: 评价与研究/平衡理论
+  source_id: ch06-renaissance-ottoman
+  source_span: L30
+  original_quote: 之后，他将此发现总结为适用于任何机械和结构形式的平衡理论。
+  claim_scope: source_claim
+  accessed_date: null
+- evidence_id: evd-galileo-mechanical-proportion-005
+  field: 评价与研究/意义
+  source_id: ch06-renaissance-ottoman
+  source_span: L30
+  original_quote: 伽利略理论的特殊重要性体现在，它为机械设计提供了坚实的理论基础，解决了迄今为止仅存于设计图纸或模型阶段的机械可行性评估问题。
+  claim_scope: interpretive_claim
+  accessed_date: null

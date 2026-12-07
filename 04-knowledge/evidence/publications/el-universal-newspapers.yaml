@@ -1,0 +1,32 @@
+# 证据表 · el-universal-newspapers
+# 生成：scripts/build_evidence.py（evidence_id / source_id / source_span / original_quote 不要手改）
+# 手填：field =「<字段组>/<项目>」，claim_scope = 五级之一
+# 空 field 或空 claim_scope 视为未登记，check_evidence.py 报 E。
+schema_version: 1
+kind: evidence-table
+ku_id: publications/el-universal-newspapers.md
+ku_type: publication
+doc_id: ch29-latin-america-caribbean
+independence_group: book_ch29-latin-america-caribbean
+evidence:
+- evidence_id: evd-el-universal-newspapers-001
+  field: 创作过程/代表
+  source_id: ch29-latin-america-caribbean
+  source_span: L284
+  original_quote: 迪亚斯政权终结之后的一段时期，出现的具有代表性的日报有1916年创刊的《环球报》以及次年创刊的《怡东》（Excelsior）。
+  claim_scope: basic_fact
+  accessed_date: null
+- evidence_id: evd-el-universal-newspapers-002
+  field: 创作过程/分工
+  source_id: ch29-latin-america-caribbean
+  source_span: L284
+  original_quote: 这些报纸成为现代墨西哥出版界的楷模，它们开创了编辑、记者、专栏作家和美工之间的分工。
+  claim_scope: basic_fact
+  accessed_date: null
+- evidence_id: evd-el-universal-newspapers-003
+  field: 创作过程/连环画
+  source_id: ch29-latin-america-caribbean
+  source_span: L284
+  original_quote: 他们都成为了墨西哥连环画的先驱。
+  claim_scope: basic_fact
+  accessed_date: null

@@ -1,0 +1,39 @@
+# 证据表 · bbs-display-typefaces
+# 生成：scripts/build_evidence.py（evidence_id / source_id / source_span / original_quote 不要手改）
+# 手填：field =「<字段组>/<项目>」，claim_scope = 五级之一
+# 空 field 或空 claim_scope 视为未登记，check_evidence.py 报 E。
+schema_version: 1
+kind: evidence-table
+ku_id: institutions/bbs-display-typefaces.md
+ku_type: institution
+doc_id: ch28-united-states
+independence_group: book_ch28-united-states
+evidence:
+- evidence_id: evd-bbs-display-typefaces-001
+  field: 创作过程/竞争
+  source_id: ch28-united-states
+  source_span: L1039
+  original_quote: 在芝加哥，巴恩哈特兄弟和斯平德勒公司（Barnhart Brothers and Spindler，缩写BB&S）试图在用于广告的新展示字体设计上与ATF展开竞争。
+  claim_scope: basic_fact
+  accessed_date: null
+- evidence_id: evd-bbs-display-typefaces-002
+  field: 创作过程/圣米歇尔
+  source_id: ch28-united-states
+  source_span: L1039
+  original_quote: 他们的目录中最重要的字体之一是“圣米歇尔”体（Boul Mich，1927），这种字体可能在第二年激发了本顿创作“百老汇”体的灵感。
+  claim_scope: basic_fact
+  accessed_date: null
+- evidence_id: evd-bbs-display-typefaces-003
+  field: 创作过程/立体主义
+  source_id: ch28-united-states
+  source_span: L1039
+  original_quote: 约翰·齐默曼（John Zimmerman，生卒不详）设计了“立体主义”粗体（Cubist Bold，1929），试图创造一种现代广告字体，但不那么成功。
+  claim_scope: basic_fact
+  accessed_date: null
+- evidence_id: evd-bbs-display-typefaces-004
+  field: 创作过程/立体主义
+  source_id: ch28-united-states
+  source_span: L1039
+  original_quote: 这是一种粗体字，从一些字母上伸出了别扭的三角形造型，并且与它得名的艺术运动没有什么关系。
+  claim_scope: basic_fact
+  accessed_date: null

@@ -1,0 +1,39 @@
+# 证据表 · asia-express-appearance
+# 生成：scripts/build_evidence.py（evidence_id / source_id / source_span / original_quote 不要手改）
+# 手填：field =「<字段组>/<项目>」，claim_scope = 五级之一
+# 空 field 或空 claim_scope 视为未登记，check_evidence.py 报 E。
+schema_version: 1
+kind: evidence-table
+ku_id: works/asia-express-appearance.md
+ku_type: work
+doc_id: ch36-asia-japan
+independence_group: book_ch36-asia-japan
+evidence:
+- evidence_id: evd-asia-express-appearance-001
+  field: 创作过程/外观
+  source_id: ch36-asia-japan
+  source_span: L459
+  original_quote: 日本之前的铁路发动机机身为全黑的，而流线型亚洲列车的发动机则被喷上了天空蓝油漆，与红色的连接杆形成对比。
+  claim_scope: basic_fact
+  accessed_date: null
+- evidence_id: evd-asia-express-appearance-002
+  field: 创作过程/室内
+  source_id: ch36-asia-japan
+  source_span: L459
+  original_quote: 为了吸引西方游客扩大市场，采用装饰性艺术风格作为其火车内部设计的主要风格。
+  claim_scope: basic_fact
+  accessed_date: null
+- evidence_id: evd-asia-express-appearance-003
+  field: 创作过程/摩登
+  source_id: ch36-asia-japan
+  source_span: L459
+  original_quote: 流线型的发动机和现代化的室内设计使得亚洲列车成为了日本史上最摩登的火车，向世界展示了它强大的力量。
+  claim_scope: basic_fact
+  accessed_date: null
+- evidence_id: evd-asia-express-appearance-004
+  field: 创作过程/明信片
+  source_id: ch36-asia-japan
+  source_span: L459
+  original_quote: 同时，日本人也通过图画等形式加深了中国东北在游客心目中的印象，如画有摩登女郎的明信片，这是对传统女性美表现的改版宣传（彩图82）。
+  claim_scope: basic_fact
+  accessed_date: null

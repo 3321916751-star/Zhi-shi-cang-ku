@@ -1,0 +1,25 @@
+# 证据表 · gundestrup-cauldron
+# 生成：scripts/build_evidence.py（evidence_id / source_id / source_span / original_quote 不要手改）
+# 手填：field =「<字段组>/<项目>」，claim_scope = 五级之一
+# 空 field 或空 claim_scope 视为未登记，check_evidence.py 报 E。
+schema_version: 1
+kind: evidence-table
+ku_id: works/gundestrup-cauldron.md
+ku_type: work
+doc_id: ch03-classical-byzantine
+independence_group: book_ch03-classical-byzantine
+evidence:
+- evidence_id: evd-gundestrup-cauldron-001
+  field: 评价与研究/本章定位
+  source_id: ch03-classical-byzantine
+  source_span: L156
+  original_quote: 其手工艺品也出口至地中海区域，其中最为鲜明的例子便是拉坦诺文化后期的金属制品古讷斯楚普大锅（Gundestrip Cauldron），这件银制器皿出土于丹麦希默兰半岛（Himmerland），不过它的发源地仍极具争议。
+  claim_scope: source_claim
+  accessed_date: null
+- evidence_id: evd-gundestrup-cauldron-002
+  field: 创作过程/结构
+  source_id: ch03-classical-byzantine
+  source_span: L156
+  original_quote: 它的历史要追溯到公元前1世纪时期，以一系列带有浮雕图形的面板为特点，每张面板上都有一个希腊神灵的头像，还包括现实生活和神话中出现的动物形象，例如野猪、狗和飞马。
+  claim_scope: basic_fact
+  accessed_date: null

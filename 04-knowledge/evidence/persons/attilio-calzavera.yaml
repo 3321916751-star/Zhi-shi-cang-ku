@@ -1,0 +1,46 @@
+# 证据表 · attilio-calzavera
+# 生成：scripts/build_evidence.py（evidence_id / source_id / source_span / original_quote 不要手改）
+# 手填：field =「<字段组>/<项目>」，claim_scope = 五级之一
+# 空 field 或空 claim_scope 视为未登记，check_evidence.py 报 E。
+schema_version: 1
+kind: evidence-table
+ku_id: persons/attilio-calzavera.md
+ku_type: person
+doc_id: ch27-italy-germany-ussr-portugal
+independence_group: book_ch27-italy-germany-ussr-portugal
+evidence:
+- evidence_id: evd-attilio-calzavera-001
+  field: 基本信息/身份
+  source_id: ch27-italy-germany-ussr-portugal
+  source_span: L52
+  original_quote: 这些作品中许多是由安提里奥·卡泽瓦若（Attilio Calzavera, 1901—1952）设计制作的，他从1932年开始与公共工程部合作。
+  claim_scope: basic_fact
+  accessed_date: null
+- evidence_id: evd-attilio-calzavera-002
+  field: 创作过程/手法
+  source_id: ch27-italy-germany-ussr-portugal
+  source_span: L52
+  original_quote: 在10年多的时间内，他设计的出版物和展览，将先锋派元素与强制性的法西斯语言结合在一起。
+  claim_scope: basic_fact
+  accessed_date: null
+- evidence_id: evd-attilio-calzavera-003
+  field: 创作过程/代表作
+  source_id: ch27-italy-germany-ussr-portugal
+  source_span: L52
+  original_quote: 他在出版物设计中最重要的成就是一篇长篇报告《公共工程1922—1932》，其中记录了10年中法西斯政府完成的 工程项目（图27.02）。
+  claim_scope: basic_fact
+  accessed_date: null
+- evidence_id: evd-attilio-calzavera-004
+  field: 创作过程/代表作
+  source_id: ch27-italy-germany-ussr-portugal
+  source_span: L52
+  original_quote: 在封面上，卡泽瓦若用罗马数字10（X）作为建筑物，支撑起这10年间包含的年代数字。
+  claim_scope: basic_fact
+  accessed_date: null
+- evidence_id: evd-attilio-calzavera-005
+  field: 评价与研究/定位
+  source_id: ch27-italy-germany-ussr-portugal
+  source_span: L52
+  original_quote: 卡泽瓦若还为公共工程部以及其他一些政府部门设计了一系列令人印象深刻的展览，为这个领域建立了高标准。
+  claim_scope: basic_fact
+  accessed_date: null

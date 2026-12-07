@@ -1,0 +1,39 @@
+# 证据表 · cpr-steamship-advertising
+# 生成：scripts/build_evidence.py（evidence_id / source_id / source_span / original_quote 不要手改）
+# 手填：field =「<字段组>/<项目>」，claim_scope = 五级之一
+# 空 field 或空 claim_scope 视为未登记，check_evidence.py 报 E。
+schema_version: 1
+kind: evidence-table
+ku_id: institutions/cpr-steamship-advertising.md
+ku_type: institution
+doc_id: ch31-commonwealth
+independence_group: book_ch31-commonwealth
+evidence:
+- evidence_id: evd-cpr-steamship-advertising-001
+  field: 创作过程/邮轮
+  source_id: ch31-commonwealth
+  source_span: L229
+  original_quote: 19世纪90年代，CPR开始提供环游世界和横渡太平洋的邮轮旅游。
+  claim_scope: basic_fact
+  accessed_date: null
+- evidence_id: evd-cpr-steamship-advertising-002
+  field: 创作过程/战略
+  source_id: ch31-commonwealth
+  source_span: L229
+  original_quote: 从那时起，它就已经为自己的海上客运和船只服务制定了一个独立的广告战略。
+  claim_scope: basic_fact
+  accessed_date: null
+- evidence_id: evd-cpr-steamship-advertising-003
+  field: 创作过程/移民
+  source_id: ch31-commonwealth
+  source_span: L229
+  original_quote: 除了邮轮，公司还促进了移民们到加拿大的船只旅行，帮助他们以低价收购农场。
+  claim_scope: basic_fact
+  accessed_date: null
+- evidence_id: evd-cpr-steamship-advertising-004
+  field: 创作过程/合并
+  source_id: ch31-commonwealth
+  source_span: L229
+  original_quote: 在一战期间，CPR合并旗下的两家船运公司，命名为加拿大太平洋服务公司（Canadian Pacific Ocean Services），后来又于1921年改名为加拿大太平洋轮船公司（Canadian Pacific Steamships）。
+  claim_scope: basic_fact
+  accessed_date: null

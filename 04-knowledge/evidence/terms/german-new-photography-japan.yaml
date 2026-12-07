@@ -1,0 +1,25 @@
+# 证据表 · german-new-photography-japan
+# 生成：scripts/build_evidence.py（evidence_id / source_id / source_span / original_quote 不要手改）
+# 手填：field =「<字段组>/<项目>」，claim_scope = 五级之一
+# 空 field 或空 claim_scope 视为未登记，check_evidence.py 报 E。
+schema_version: 1
+kind: evidence-table
+ku_id: terms/german-new-photography-japan.md
+ku_type: term
+doc_id: ch36-asia-japan
+independence_group: book_ch36-asia-japan
+evidence:
+- evidence_id: evd-german-new-photography-japan-001
+  field: 创作过程/新摄影
+  source_id: ch36-asia-japan
+  source_span: L384
+  original_quote: 与传统的画意摄影模式不同，德国新摄影术将重心放在画面、新颖的拍摄角度以及城市印象 方面，因此受到日本人的追捧。
+  claim_scope: basic_fact
+  accessed_date: null
+- evidence_id: evd-german-new-photography-japan-002
+  field: 创作过程/刊物
+  source_id: ch36-asia-japan
+  source_span: L384
+  original_quote: 画刊中的报道摄影如《柏林画报》以及慕尼黑图片发布会中的作品，以及一些生活杂志中的摄影作品如《新线》和《新女性》同样也深受日本人的欢迎。
+  claim_scope: basic_fact
+  accessed_date: null

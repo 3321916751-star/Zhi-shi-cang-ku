@@ -1,0 +1,46 @@
+# 证据表 · anglepoise-lamp
+# 生成：scripts/build_evidence.py（evidence_id / source_id / source_span / original_quote 不要手改）
+# 手填：field =「<字段组>/<项目>」，claim_scope = 五级之一
+# 空 field 或空 claim_scope 视为未登记，check_evidence.py 报 E。
+schema_version: 1
+kind: evidence-table
+ku_id: works/anglepoise-lamp.md
+ku_type: work
+doc_id: ch23-britain
+independence_group: book_ch23-britain
+evidence:
+- evidence_id: evd-anglepoise-lamp-001
+  field: 基本信息/设计者
+  source_id: ch23-britain
+  source_span: L183
+  original_quote: 或许，在20世纪30年代，英国电器设计中最有影响力、其影响力也最持久的是乔治·卡沃丹（George Carwardine）所设计的安格泡灯（图23.08）。
+  claim_scope: basic_fact
+  accessed_date: null
+- evidence_id: evd-anglepoise-lamp-002
+  field: 创作过程/背景
+  source_id: ch23-britain
+  source_span: L183
+  original_quote: 卡沃丹（1887—1947）本是一位汽车工程师，他的公司主要设计汽车的悬挂设备。
+  claim_scope: basic_fact
+  accessed_date: null
+- evidence_id: evd-anglepoise-lamp-003
+  field: 创作过程/生产
+  source_id: ch23-britain
+  source_span: L183
+  original_quote: 最初，这件产品是 由弹簧制造商来生产的，而不是大家熟悉的灯厂，它的主要特征是弹簧设计，这可以让部件能够自由移动。
+  claim_scope: basic_fact
+  accessed_date: null
+- evidence_id: evd-anglepoise-lamp-004
+  field: 创作过程/应用
+  source_id: ch23-britain
+  source_span: L183
+  original_quote: 由于这件产品也可以被固定位置，所以在办公室、工厂、医院使用得很广泛，当然在家庭室内使用上也很流行。
+  claim_scope: basic_fact
+  accessed_date: null
+- evidence_id: evd-anglepoise-lamp-005
+  field: 评价与研究/影响
+  source_id: ch23-britain
+  source_span: L183
+  original_quote: 因其结构形式新颖，它对于后几代工作灯的设计也产生了很重要的影响。
+  claim_scope: basic_fact
+  accessed_date: null

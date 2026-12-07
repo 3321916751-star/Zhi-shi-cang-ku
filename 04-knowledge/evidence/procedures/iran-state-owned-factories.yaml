@@ -1,0 +1,32 @@
+# 证据表 · iran-state-owned-factories
+# 生成：scripts/build_evidence.py（evidence_id / source_id / source_span / original_quote 不要手改）
+# 手填：field =「<字段组>/<项目>」，claim_scope = 五级之一
+# 空 field 或空 claim_scope 视为未登记，check_evidence.py 报 E。
+schema_version: 1
+kind: evidence-table
+ku_id: procedures/iran-state-owned-factories.md
+ku_type: procedure
+doc_id: ch32-middle-east
+independence_group: book_ch32-middle-east
+evidence:
+- evidence_id: evd-iran-state-owned-factories-001
+  field: 创作过程/建立
+  source_id: ch32-middle-east
+  source_span: L985
+  original_quote: 当大批工厂建立（包括一部分由德国公司建立的工厂），20世纪30年代期间伊朗工业得到了强化发展。
+  claim_scope: basic_fact
+  accessed_date: null
+- evidence_id: evd-iran-state-owned-factories-002
+  field: 创作过程/产品
+  source_id: ch32-middle-east
+  source_span: L985
+  original_quote: 这些工厂大部分为国家所有，它们生产各种产品，如加工食物、香皂、香烟、雪茄盒和烟斗丝、砖块、水泥以及各种钢铁产品。
+  claim_scope: basic_fact
+  accessed_date: null
+- evidence_id: evd-iran-state-owned-factories-003
+  field: 创作过程/纺织
+  source_id: ch32-middle-east
+  source_span: L985
+  original_quote: 纺纱与编织的传统工艺也在几年前经历了工业化改造过程。
+  claim_scope: basic_fact
+  accessed_date: null

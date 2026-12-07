@@ -1,0 +1,39 @@
+# 证据表 · c37-seg-018
+# 生成：scripts/build_evidence.py（evidence_id / source_id / source_span / original_quote 不要手改）
+# 手填：field =「<字段组>/<项目>」，claim_scope = 五级之一
+# 空 field 或空 claim_scope 视为未登记，check_evidence.py 报 E。
+schema_version: 1
+kind: evidence-table
+ku_id: events/c37-seg-018.md
+ku_type: event
+doc_id: ch37-second-world-war
+independence_group: book_ch37-second-world-war
+evidence:
+- evidence_id: evd-c37-seg-018-001
+  field: 创作过程/要点1
+  source_id: ch37-second-world-war
+  source_span: L49
+  original_quote: 德国空军最成功的一款飞机是容克88轰炸机（Junkers Ju 88）。
+  claim_scope: basic_fact
+  accessed_date: null
+- evidence_id: evd-c37-seg-018-002
+  field: 创作过程/要点2
+  source_id: ch37-second-world-war
+  source_span: L49
+  original_quote: 这是一款多功能的飞机，除了具有俯冲轰炸机的威力外，还兼具夜战、投掷鱼雷以及侦察等许多其他的功能。
+  claim_scope: basic_fact
+  accessed_date: null
+- evidence_id: evd-c37-seg-018-003
+  field: 创作过程/要点3
+  source_id: ch37-second-world-war
+  source_span: L49
+  original_quote: 虽然它的重量比德国舰队中的其他轰炸机更重，但是它却拥有更快的速度。
+  claim_scope: basic_fact
+  accessed_date: null
+- evidence_id: evd-c37-seg-018-004
+  field: 创作过程/要点4
+  source_id: ch37-second-world-war
+  source_span: L49
+  original_quote: 容克88轰炸机凭借着它高速俯冲潜水的功能，在与英国战斗机短兵相接时，极少出现失误。
+  claim_scope: basic_fact
+  accessed_date: null

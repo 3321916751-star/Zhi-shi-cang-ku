@@ -1,0 +1,25 @@
+# 证据表 · archimedes
+# 生成：scripts/build_evidence.py（evidence_id / source_id / source_span / original_quote 不要手改）
+# 手填：field =「<字段组>/<项目>」，claim_scope = 五级之一
+# 空 field 或空 claim_scope 视为未登记，check_evidence.py 报 E。
+schema_version: 1
+kind: evidence-table
+ku_id: persons/archimedes.md
+ku_type: person
+doc_id: ch03-classical-byzantine
+independence_group: book_ch03-classical-byzantine
+evidence:
+- evidence_id: evd-archimedes-001
+  field: 职业与生平履历/理论贡献
+  source_id: ch03-classical-byzantine
+  source_span: L59
+  original_quote: 阿基米德（Archimedes，公元前287—公元前212年），最初作为数学家被人熟知，他发现并提出了机械原理，并依此创造出如杠杆秤、滑轮组以及可以使齿轮通过螺纹和轮齿之间作用移动的蜗杆等模型。
+  claim_scope: basic_fact
+  accessed_date: null
+- evidence_id: evd-archimedes-002
+  field: 职业与生平履历/后世推断
+  source_id: ch03-classical-byzantine
+  source_span: L71
+  original_quote: 据一些历史记载推断，若大量使用阿基米德和希罗发明的采用新型机械原理及新能源（如蒸汽、风能和水能）设备，能在很大程度上节约劳动力。
+  claim_scope: interpretive_claim
+  accessed_date: null

@@ -1,0 +1,32 @@
+# 证据表 · taisho-era-mobo-moga
+# 生成：scripts/build_evidence.py（evidence_id / source_id / source_span / original_quote 不要手改）
+# 手填：field =「<字段组>/<项目>」，claim_scope = 五级之一
+# 空 field 或空 claim_scope 视为未登记，check_evidence.py 报 E。
+schema_version: 1
+kind: evidence-table
+ku_id: terms/taisho-era-mobo-moga.md
+ku_type: term
+doc_id: ch36-asia-japan
+independence_group: book_ch36-asia-japan
+evidence:
+- evidence_id: evd-taisho-era-mobo-moga-001
+  field: 创作过程/大正
+  source_id: ch36-asia-japan
+  source_span: L9
+  original_quote: 日本的大正时代（The Taisho era）从1912年开始到1926年结束。
+  claim_scope: basic_fact
+  accessed_date: null
+- evidence_id: evd-taisho-era-mobo-moga-002
+  field: 创作过程/开放
+  source_id: ch36-asia-japan
+  source_span: L9
+  original_quote: 这是一个政治相对开放的时期，也是这个国家试图去建立其现代化格局的时期。
+  claim_scope: basic_fact
+  accessed_date: null
+- evidence_id: evd-taisho-era-mobo-moga-003
+  field: 创作过程/现代男女
+  source_id: ch36-asia-japan
+  source_span: L9
+  original_quote: 接受现代化精神的年轻人被称为现代男孩（mobo），他们的女朋友被称为现代女孩（moga）。
+  claim_scope: basic_fact
+  accessed_date: null

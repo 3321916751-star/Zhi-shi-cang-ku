@@ -1,0 +1,53 @@
+# 证据表 · indian-art-schools
+# 生成：scripts/build_evidence.py（evidence_id / source_id / source_span / original_quote 不要手改）
+# 手填：field =「<字段组>/<项目>」，claim_scope = 五级之一
+# 空 field 或空 claim_scope 视为未登记，check_evidence.py 报 E。
+schema_version: 1
+kind: evidence-table
+ku_id: institutions/indian-art-schools.md
+ku_type: institution
+doc_id: ch16-asia-africa-preindustrial
+independence_group: book_ch16-asia-africa-preindustrial
+evidence:
+- evidence_id: evd-indian-art-schools-001
+  field: 题名/中文名
+  source_id: ch16-asia-africa-preindustrial
+  source_span: L65
+  original_quote: 东印度公司于1858年解散，在此之前，英国人曾经做出承诺，把西方实践性知识带给印度，其中的一条途径是建立美术学校来引进西方的培训方法。
+  claim_scope: basic_fact
+  accessed_date: null
+- evidence_id: evd-indian-art-schools-002
+  field: 创作过程/加尔各答
+  source_id: ch16-asia-africa-preindustrial
+  source_span: L67
+  original_quote: 1839年，佛德瑞克·柯本（Frederick Corbyn，生卒年不详）成立了加尔各答力学研究所和艺术学校（Calcutta Mechanics' Institution and School of Arts）。
+  claim_scope: basic_fact
+  accessed_date: null
+- evidence_id: evd-indian-art-schools-003
+  field: 创作过程/马德拉斯
+  source_id: ch16-asia-africa-preindustrial
+  source_span: L67
+  original_quote: 在马德拉斯，亚历山大·亨特博士（Alexander Hunter, 1816-卒年不详）于1850年创办了一所艺术学校，次年，他新创立了一所工业学校，并希望以此带动本土产品的生产。
+  claim_scope: basic_fact
+  accessed_date: null
+- evidence_id: evd-indian-art-schools-004
+  field: 创作过程/马德拉斯
+  source_id: ch16-asia-africa-preindustrial
+  source_span: L67
+  original_quote: 亨特博士的学校以手工艺教学为核心，并逐渐成为马德拉斯本土工业和当地政府所需瓦片、砖块和赤陶土装饰物的主要供应商。
+  claim_scope: source_claim
+  accessed_date: null
+- evidence_id: evd-indian-art-schools-005
+  field: 创作过程/孟买
+  source_id: ch16-asia-africa-preindustrial
+  source_span: L69
+  original_quote: 孟买的吉吉先生艺术与工业学校（Sir J. J. School of Art and Industry）是殖民统治时期最为 公众熟知的艺术院校之一，它由印度实业家贾舍吉·吉吉拜（Jamshedji Jijibhai, 1798—1859年）资助创办于1857年。
+  claim_scope: basic_fact
+  accessed_date: null
+- evidence_id: evd-indian-art-schools-006
+  field: 创作过程/转向
+  source_id: ch16-asia-africa-preindustrial
+  source_span: L69
+  original_quote: 到了19世纪70年代初期，学校已转变为一所培养纯艺术家的教育机构，1873年学校的名称中也去掉了“工业”一词。
+  claim_scope: basic_fact
+  accessed_date: null

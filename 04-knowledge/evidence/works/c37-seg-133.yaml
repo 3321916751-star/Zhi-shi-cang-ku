@@ -1,0 +1,39 @@
+# 证据表 · c37-seg-133
+# 生成：scripts/build_evidence.py（evidence_id / source_id / source_span / original_quote 不要手改）
+# 手填：field =「<字段组>/<项目>」，claim_scope = 五级之一
+# 空 field 或空 claim_scope 视为未登记，check_evidence.py 报 E。
+schema_version: 1
+kind: evidence-table
+ku_id: works/c37-seg-133.md
+ku_type: work
+doc_id: ch37-second-world-war
+independence_group: book_ch37-second-world-war
+evidence:
+- evidence_id: evd-c37-seg-133-001
+  field: 创作过程/要点1
+  source_id: ch37-second-world-war
+  source_span: L353
+  original_quote: 日本的飞机制造也面临相同的局面。
+  claim_scope: basic_fact
+  accessed_date: null
+- evidence_id: evd-c37-seg-133-002
+  field: 创作过程/要点2
+  source_id: ch37-second-world-war
+  source_span: L353
+  original_quote: 日本人设计的民用航空飞机远不如西方国家，这也使得军用飞机的制造处于不利地位。
+  claim_scope: basic_fact
+  accessed_date: null
+- evidence_id: evd-c37-seg-133-003
+  field: 创作过程/要点3
+  source_id: ch37-second-world-war
+  source_span: L353
+  original_quote: 海军和陆军各自研发自己的飞机，但是有时候他们会与同一家制造商合作。
+  claim_scope: basic_fact
+  accessed_date: null
+- evidence_id: evd-c37-seg-133-004
+  field: 创作过程/要点4
+  source_id: ch37-second-world-war
+  source_span: L353
+  original_quote: 日本的许多商业工厂的前身也来源于此。
+  claim_scope: basic_fact
+  accessed_date: null

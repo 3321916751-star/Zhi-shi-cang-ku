@@ -1,0 +1,46 @@
+# 证据表 · korean-metal-movable-type
+# 生成：scripts/build_evidence.py（evidence_id / source_id / source_span / original_quote 不要手改）
+# 手填：field =「<字段组>/<项目>」，claim_scope = 五级之一
+# 空 field 或空 claim_scope 视为未登记，check_evidence.py 报 E。
+schema_version: 1
+kind: evidence-table
+ku_id: procedures/korean-metal-movable-type.md
+ku_type: procedure
+doc_id: ch07-cultural-encounters
+independence_group: book_ch07-cultural-encounters
+evidence:
+- evidence_id: evd-korean-metal-movable-type-001
+  field: 基本信息/年代
+  source_id: ch07-cultural-encounters
+  source_span: L541
+  original_quote: 朝鲜的活字印刷始于13世纪早期。
+  claim_scope: basic_fact
+  accessed_date: null
+- evidence_id: evd-korean-metal-movable-type-002
+  field: 创作过程/材料
+  source_id: ch07-cultural-encounters
+  source_span: L541
+  original_quote: 中国的活字使用硬木制作而成，在缺少这类资源的情况下，朝鲜采用了金属材料制作活字进行弥补。
+  claim_scope: source_claim
+  accessed_date: null
+- evidence_id: evd-korean-metal-movable-type-003
+  field: 创作过程/存世
+  source_id: ch07-cultural-encounters
+  source_span: L543
+  original_quote: 当地许多印刷物已遭毁灭，现存最早的图书是1377年金属活字印刷的《佛教先贤与庄园大师选讲》（Selected Teaching of Buddhist Sages and Soen Masters）。
+  claim_scope: basic_fact
+  accessed_date: null
+- evidence_id: evd-korean-metal-movable-type-004
+  field: 创作过程/机构
+  source_id: ch07-cultural-encounters
+  source_span: L543
+  original_quote: 1392年，朝鲜国王设立印刷处(Printing Office)，专门制作活字和印刷图书。
+  claim_scope: basic_fact
+  accessed_date: null
+- evidence_id: evd-korean-metal-movable-type-005
+  field: 评价与研究/地位
+  source_id: ch07-cultural-encounters
+  source_span: L543
+  original_quote: 朝鲜的活字印刷早于德国，这标志着排版印刷术源于东亚。
+  claim_scope: source_claim
+  accessed_date: null

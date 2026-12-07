@@ -1,0 +1,18 @@
+# 证据表 · lepine-design-industriel
+# 生成：scripts/build_evidence.py（evidence_id / source_id / source_span / original_quote 不要手改）
+# 手填：field =「<字段组>/<项目>」，claim_scope = 五级之一
+# 空 field 或空 claim_scope 视为未登记，check_evidence.py 报 E。
+schema_version: 1
+kind: evidence-table
+ku_id: publications/lepine-design-industriel.md
+ku_type: publication
+doc_id: ch31-commonwealth
+independence_group: book_ch31-commonwealth
+evidence:
+- evidence_id: evd-lepine-design-industriel-001
+  field: 创作过程/主题
+  source_id: ch31-commonwealth
+  source_span: L1229
+  original_quote: Lépine, Johanne. Historique et Étude du Design Industriel au Québec. MA Thesis, Département d'histoire de l'art, Faculté des Arts et des Sciences, Université de Montréal, 1986.
+  claim_scope: basic_fact
+  accessed_date: null

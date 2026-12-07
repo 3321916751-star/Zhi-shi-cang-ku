@@ -1,0 +1,32 @@
+# 证据表 · dixon-electroplated-tea-set
+# 生成：scripts/build_evidence.py（evidence_id / source_id / source_span / original_quote 不要手改）
+# 手填：field =「<字段组>/<项目>」，claim_scope = 五级之一
+# 空 field 或空 claim_scope 视为未登记，check_evidence.py 报 E。
+schema_version: 1
+kind: evidence-table
+ku_id: works/dixon-electroplated-tea-set.md
+ku_type: work
+doc_id: ch09-exhibitions-britain
+independence_group: book_ch09-exhibitions-britain
+evidence:
+- evidence_id: evd-dixon-electroplated-tea-set-001
+  field: 创作过程/生产
+  source_id: ch09-exhibitions-britain
+  source_span: L139
+  original_quote: 德雷瑟还为谢菲尔德的詹姆斯·迪克森公司（James Dixon & Sons）工作过，这些公司都设有实验室，用来进行镀银工艺和合金材料生产的试验，这种工艺相比银质材料降低了产品价格。
+  claim_scope: basic_fact
+  accessed_date: null
+- evidence_id: evd-dixon-electroplated-tea-set-002
+  field: 创作过程/组成
+  source_id: ch09-exhibitions-britain
+  source_span: L139
+  original_quote: 1880年，他们生产出一套电镀茶具（图9.04），由造型圆润的茶壶、奶壶和糖碗组成，型号大小不一，且提供不同样式的壶嘴、壶盖和把手以供选择。
+  claim_scope: basic_fact
+  accessed_date: null
+- evidence_id: evd-dixon-electroplated-tea-set-003
+  field: 创作过程/功能
+  source_id: ch09-exhibitions-britain
+  source_span: L139
+  original_quote: 对于这种由玻璃和金属相结合的器具来说，值得一提的不仅仅是二者结合的简洁外形，更重要的是德雷瑟从使用功能出发对把手角度做出周全考虑的精神。
+  claim_scope: source_claim
+  accessed_date: null

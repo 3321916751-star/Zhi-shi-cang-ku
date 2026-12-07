@@ -1,0 +1,39 @@
+# 证据表 · giovanni-boccasile
+# 生成：scripts/build_evidence.py（evidence_id / source_id / source_span / original_quote 不要手改）
+# 手填：field =「<字段组>/<项目>」，claim_scope = 五级之一
+# 空 field 或空 claim_scope 视为未登记，check_evidence.py 报 E。
+schema_version: 1
+kind: evidence-table
+ku_id: persons/giovanni-boccasile.md
+ku_type: person
+doc_id: ch27-italy-germany-ussr-portugal
+independence_group: book_ch27-italy-germany-ussr-portugal
+evidence:
+- evidence_id: evd-giovanni-boccasile-001
+  field: 基本信息/身份
+  source_id: ch27-italy-germany-ussr-portugal
+  source_span: L405
+  original_quote: 两次世界大战之间，另一位对其他设计师产生深远影响的重要的海报艺术家是吉诺·布卡赛尔（Gino Boccasile, 1901—1952），最初他是一位漫画家，给讽刺杂志绘制漫画，为时尚杂志绘制插图。
+  claim_scope: basic_fact
+  accessed_date: null
+- evidence_id: evd-giovanni-boccasile-002
+  field: 创作过程/风格
+  source_id: ch27-italy-germany-ussr-portugal
+  source_span: L405
+  original_quote: 虽然他的许多广告海报既描绘男人也描绘女人，但逐渐精于绘制裸女画，这些身材匀称、胸部丰满的女性，有时他将她们的眼睛描绘为闭上的以表现她们处于狂喜的状态。
+  claim_scope: basic_fact
+  accessed_date: null
+- evidence_id: evd-giovanni-boccasile-003
+  field: 创作过程/法西斯
+  source_id: ch27-italy-germany-ussr-portugal
+  source_span: L405
+  original_quote: 布卡赛尔在二战期间也是法西斯的首席海报宣传画家，他将法西斯男性描绘为肌肉发达的英雄，正如墨索里尼 希望看到的那样，并且经常创作贬低犹太人和黑人的种族主义图像，后者令人联想到意大利在殖民时期对非洲人贬低性的描绘。
+  claim_scope: basic_fact
+  accessed_date: null
+- evidence_id: evd-giovanni-boccasile-004
+  field: 创作过程/战后
+  source_id: ch27-italy-germany-ussr-portugal
+  source_span: L405
+  original_quote: 战后，布卡赛尔转向创作广告海报，同样描绘丰满的妇女，她们诱人的身材与各种产品联系在一起。
+  claim_scope: basic_fact
+  accessed_date: null

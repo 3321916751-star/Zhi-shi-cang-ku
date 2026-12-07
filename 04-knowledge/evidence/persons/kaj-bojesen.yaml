@@ -1,0 +1,46 @@
+# 证据表 · kaj-bojesen
+# 生成：scripts/build_evidence.py（evidence_id / source_id / source_span / original_quote 不要手改）
+# 手填：field =「<字段组>/<项目>」，claim_scope = 五级之一
+# 空 field 或空 claim_scope 视为未登记，check_evidence.py 报 E。
+schema_version: 1
+kind: evidence-table
+ku_id: persons/kaj-bojesen.md
+ku_type: person
+doc_id: ch26-scandinavia
+independence_group: book_ch26-scandinavia
+evidence:
+- evidence_id: evd-kaj-bojesen-001
+  field: 基本信息/身份
+  source_id: ch26-scandinavia
+  source_span: L140
+  original_quote: 不那么激进但也具有社会意识的银匠卡耶·博乔森（Kaj Bojesen, 1886—1958）曾在乔治·詹森（Georg Jensen）工作坊接受培训。
+  claim_scope: basic_fact
+  accessed_date: null
+- evidence_id: evd-kaj-bojesen-002
+  field: 创作过程/经历
+  source_id: ch26-scandinavia
+  source_span: L140
+  original_quote: 到1931年时，他开办了自己的工作坊并开始设计适于大批量生产的平板式餐具。
+  claim_scope: basic_fact
+  accessed_date: null
+- evidence_id: evd-kaj-bojesen-003
+  field: 创作过程/产品
+  source_id: ch26-scandinavia
+  source_span: L140
+  original_quote: 最终他设计生产的不锈钢产品赢得了更加广阔的市场。
+  claim_scope: basic_fact
+  accessed_date: null
+- evidence_id: evd-kaj-bojesen-004
+  field: 创作过程/协会
+  source_id: ch26-scandinavia
+  source_span: L178
+  original_quote: 除了设计餐具外，卡耶·博乔森也致力于建立合作协会登·普尔莫特（Den Permanente），该协会位于哥本哈根，拥有大规模的展览厅，在那里设计师可以展示并售卖他们的作品。
+  claim_scope: basic_fact
+  accessed_date: null
+- evidence_id: evd-kaj-bojesen-005
+  field: 创作过程/协会
+  source_id: ch26-scandinavia
+  source_span: L178
+  original_quote: 登·普尔莫特作为一种分销工具使每个设计师能够直接进入市场，因此绕开了丹麦制造商的喜好和品位。
+  claim_scope: basic_fact
+  accessed_date: null

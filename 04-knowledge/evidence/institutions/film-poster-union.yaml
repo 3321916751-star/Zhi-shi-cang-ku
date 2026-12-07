@@ -1,0 +1,39 @@
+# 证据表 · film-poster-union
+# 生成：scripts/build_evidence.py（evidence_id / source_id / source_span / original_quote 不要手改）
+# 手填：field =「<字段组>/<项目>」，claim_scope = 五级之一
+# 空 field 或空 claim_scope 视为未登记，check_evidence.py 报 E。
+schema_version: 1
+kind: evidence-table
+ku_id: institutions/film-poster-union.md
+ku_type: institution
+doc_id: ch29-latin-america-caribbean
+independence_group: book_ch29-latin-america-caribbean
+evidence:
+- evidence_id: evd-film-poster-union-001
+  field: 创作过程/成立
+  source_id: ch29-latin-america-caribbean
+  source_span: L333
+  original_quote: 作为工会的一部分，瓦加斯·奥坎波和两位合伙人于1940年成立了电影制作者联盟的宣传分会。
+  claim_scope: basic_fact
+  accessed_date: null
+- evidence_id: evd-film-poster-union-002
+  field: 创作过程/分部
+  source_id: ch29-latin-america-caribbean
+  source_span: L333
+  original_quote: 它包括为记者、宣传代理人和艺术家设置的各个独立分部。
+  claim_scope: basic_fact
+  accessed_date: null
+- evidence_id: evd-film-poster-union-003
+  field: 创作过程/会员
+  source_id: ch29-latin-america-caribbean
+  source_span: L333
+  original_quote: 到1944年，联盟获得了足够能力来要求设计电影海报的所有艺术家，除了极个别例外，都要成为会员。
+  claim_scope: basic_fact
+  accessed_date: null
+- evidence_id: evd-film-poster-union-004
+  field: 创作过程/设计
+  source_id: ch29-latin-america-caribbean
+  source_span: L333
+  original_quote: 此后，绝大多数海报都是由一家公司——阿斯·乌纳（Ars-Una）设计的。
+  claim_scope: basic_fact
+  accessed_date: null

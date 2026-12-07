@@ -1,0 +1,32 @@
+# 证据表 · lawn-road-flats
+# 生成：scripts/build_evidence.py（evidence_id / source_id / source_span / original_quote 不要手改）
+# 手填：field =「<字段组>/<项目>」，claim_scope = 五级之一
+# 空 field 或空 claim_scope 视为未登记，check_evidence.py 报 E。
+schema_version: 1
+kind: evidence-table
+ku_id: works/lawn-road-flats.md
+ku_type: work
+doc_id: ch23-britain
+independence_group: book_ch23-britain
+evidence:
+- evidence_id: evd-lawn-road-flats-001
+  field: 基本信息/材料
+  source_id: ch23-britain
+  source_span: L118
+  original_quote: 1933年，普里查德和威尔斯·科茨成立了一个建筑公司，很快这个公司改名为“Isokon股份有限公司”，公司的目标是设计标准化房间的原型，这一雄心壮志很快被纳入公司的第一个大项目朗街公寓（Lawn Road Flats）中，这个项目是由钢筋混凝土建成的四层标准化公寓。
+  claim_scope: basic_fact
+  accessed_date: null
+- evidence_id: evd-lawn-road-flats-002
+  field: 创作过程/室内
+  source_id: ch23-britain
+  source_span: L118
+  original_quote: 建筑单元中布置了内嵌式家具，储存空间就像现代样式一样，是独立式不需要依赖支撑物的，这些室内设计中有好多是科茨自己设计的，这些建筑单元也采用了厨房和浴室等现代设备与用具。
+  claim_scope: basic_fact
+  accessed_date: null
+- evidence_id: evd-lawn-road-flats-003
+  field: 创作过程/关系
+  source_id: ch23-britain
+  source_span: L118
+  original_quote: 这个项目完成于1934年，在科茨为多兰（Dorland Hall）展所设计的几个房间之后的那一年，这个项目中单元设计也进行了一些提升。
+  claim_scope: basic_fact
+  accessed_date: null

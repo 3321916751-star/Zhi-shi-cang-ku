@@ -1,0 +1,25 @@
+# 证据表 · sotpe
+# 生成：scripts/build_evidence.py（evidence_id / source_id / source_span / original_quote 不要手改）
+# 手填：field =「<字段组>/<项目>」，claim_scope = 五级之一
+# 空 field 或空 claim_scope 视为未登记，check_evidence.py 报 E。
+schema_version: 1
+kind: evidence-table
+ku_id: institutions/sotpe.md
+ku_type: institution
+doc_id: ch29-latin-america-caribbean
+independence_group: book_ch29-latin-america-caribbean
+evidence:
+- evidence_id: evd-sotpe-001
+  field: 创作过程/领袖
+  source_id: ch29-latin-america-caribbean
+  source_span: L422
+  original_quote: 在SOTPE，第一个由艺术家组织的社团的领袖中，包括泽维尔·格雷罗（Xavier Guerrero，1896—1974）、迭戈·里弗拉、戴维·锡奎罗斯（David Siqueiros，1896—1974）和乔斯·克莱芒特·奥罗兹科（José Clemente Orozco，1883—1949），他们都是墨西哥壁画运动中的活跃分子。
+  claim_scope: basic_fact
+  accessed_date: null
+- evidence_id: evd-sotpe-002
+  field: 创作过程/木刻
+  source_id: ch29-latin-america-caribbean
+  source_span: L422
+  original_quote: 1924年，STOPE的成员采用木刻作为表现形式，向那些他们认为没有看到他们所创作的壁画的都市工人群体宣扬革命理念。
+  claim_scope: basic_fact
+  accessed_date: null

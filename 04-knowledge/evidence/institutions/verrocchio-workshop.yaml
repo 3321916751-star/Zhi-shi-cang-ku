@@ -1,0 +1,46 @@
+# 证据表 · verrocchio-workshop
+# 生成：scripts/build_evidence.py（evidence_id / source_id / source_span / original_quote 不要手改）
+# 手填：field =「<字段组>/<项目>」，claim_scope = 五级之一
+# 空 field 或空 claim_scope 视为未登记，check_evidence.py 报 E。
+schema_version: 1
+kind: evidence-table
+ku_id: institutions/verrocchio-workshop.md
+ku_type: institution
+doc_id: ch06-renaissance-ottoman
+independence_group: book_ch06-renaissance-ottoman
+evidence:
+- evidence_id: evd-verrocchio-workshop-001
+  field: 评价与研究/地位
+  source_id: ch06-renaissance-ottoman
+  source_span: L54
+  original_quote: 在文艺复兴时期的佛罗伦萨，安德烈亚·韦罗基奥（Andrea del Verrocchio, 1435—1488年）开设的工坊是最为全能的工坊之一。
+  claim_scope: source_claim
+  accessed_date: null
+- evidence_id: evd-verrocchio-workshop-002
+  field: 创作过程/出身
+  source_id: ch06-renaissance-ottoman
+  source_span: L54
+  original_quote: 和其他艺术家一样，韦罗基奥最早在一家金匠铺做学徒，之 后才开始学习绘画，并兼做雕塑师。
+  claim_scope: basic_fact
+  accessed_date: null
+- evidence_id: evd-verrocchio-workshop-003
+  field: 创作过程/组织
+  source_id: ch06-renaissance-ottoman
+  source_span: L54
+  original_quote: 他身边有许多助手协助工作，他会在雕塑和绘画过程中给他们一些创作自由。
+  claim_scope: basic_fact
+  accessed_date: null
+- evidence_id: evd-verrocchio-workshop-004
+  field: 创作过程/技能积累
+  source_id: ch06-renaissance-ottoman
+  source_span: L58
+  original_quote: 通过设计鸣钟等物件，韦罗基奥对于铜铸工艺有了相当纯熟的把握。
+  claim_scope: source_claim
+  accessed_date: null
+- evidence_id: evd-verrocchio-workshop-005
+  field: 评价与研究/代表委托
+  source_id: ch06-renaissance-ottoman
+  source_span: L54
+  original_quote: 梅蒂奇家族是佛罗伦萨的主要艺术赞助人，他们还有一件更为重要的委托任务，即1468年为领主宫的一个小教堂制造铜质灯台（图6.01）。
+  claim_scope: basic_fact
+  accessed_date: null

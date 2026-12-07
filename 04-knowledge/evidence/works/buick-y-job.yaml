@@ -1,0 +1,39 @@
+# 证据表 · buick-y-job
+# 生成：scripts/build_evidence.py（evidence_id / source_id / source_span / original_quote 不要手改）
+# 手填：field =「<字段组>/<项目>」，claim_scope = 五级之一
+# 空 field 或空 claim_scope 视为未登记，check_evidence.py 报 E。
+schema_version: 1
+kind: evidence-table
+ku_id: works/buick-y-job.md
+ku_type: work
+doc_id: ch28-united-states
+independence_group: book_ch28-united-states
+evidence:
+- evidence_id: evd-buick-y-job-001
+  field: 创作过程/概念车
+  source_id: ch28-united-states
+  source_span: L522
+  original_quote: 厄尔主要的革新之一是设计概念车向公众呈现新的设计观念，观察哪些概念可能加入到大批量生产的车型中。
+  claim_scope: basic_fact
+  accessed_date: null
+- evidence_id: evd-buick-y-job-002
+  field: 创作过程/特征
+  source_id: ch28-united-states
+  source_span: L522
+  original_quote: 1938年，厄尔设计了“别克Y-Job”车，被认为是世界第一款概念车，它建造在别克底盘上，但拥有许多新鲜的特征：两个座位，细长的引擎盖具有修改后的子弹头造型，配有鱼雷形挡泥板，上面安装着隐藏的头灯，挡泥板后曲线延伸到门。
+  claim_scope: basic_fact
+  accessed_date: null
+- evidence_id: evd-buick-y-job-003
+  field: 创作过程/特征
+  source_id: ch28-united-states
+  source_span: L522
+  original_quote: 小的长方形格栅位于挡泥板的鼻子下面，多个镀铬条排在四个挡泥板上。
+  claim_scope: basic_fact
+  accessed_date: null
+- evidence_id: evd-buick-y-job-004
+  field: 创作过程/影响
+  source_id: ch28-united-states
+  source_span: L522
+  original_quote: 虽然别克Y-Job没有量产，但无疑有助于为通用公司赢得主要汽车制造商中最具远见的名声。
+  claim_scope: basic_fact
+  accessed_date: null

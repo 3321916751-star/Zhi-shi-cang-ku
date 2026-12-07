@@ -1,0 +1,53 @@
+# 证据表 · zis-101-limousine
+# 生成：scripts/build_evidence.py（evidence_id / source_id / source_span / original_quote 不要手改）
+# 手填：field =「<字段组>/<项目>」，claim_scope = 五级之一
+# 空 field 或空 claim_scope 视为未登记，check_evidence.py 报 E。
+schema_version: 1
+kind: evidence-table
+ku_id: works/zis-101-limousine.md
+ku_type: work
+doc_id: ch27-italy-germany-ussr-portugal
+independence_group: book_ch27-italy-germany-ussr-portugal
+evidence:
+- evidence_id: evd-zis-101-limousine-001
+  field: 创作过程/工厂
+  source_id: ch27-italy-germany-ussr-portugal
+  source_span: L701
+  original_quote: 这些汽车来自几家工厂，其中最著名的是斯大林工厂，它的汽车以“斯大林工程”的俄文首 字母缩写命名为 ZIS，还有生产 GAZ 系列汽车和轻型卡车的高尔基汽车厂。
+  claim_scope: basic_fact
+  accessed_date: null
+- evidence_id: evd-zis-101-limousine-002
+  field: 创作过程/工厂
+  source_id: ch27-italy-germany-ussr-portugal
+  source_span: L701
+  original_quote: 布尔什维克接管了这家工厂，但开始并没有生产多少汽车，直到第一个五年计划开始，一家美国公司 A. J. 布兰特重建了这家工厂。
+  claim_scope: basic_fact
+  accessed_date: null
+- evidence_id: evd-zis-101-limousine-003
+  field: 创作过程/ZIS101
+  source_id: ch27-italy-germany-ussr-portugal
+  source_span: L703
+  original_quote: 1933年这家工厂用别克直列8缸发动机制造了一系列小型汽车，但是它最著名的设计是ZIS101，一款灵感来自当时帕卡德（Packard）设计的豪华轿车，1936年正式下线。
+  claim_scope: basic_fact
+  accessed_date: null
+- evidence_id: evd-zis-101-limousine-004
+  field: 创作过程/ZIS101
+  source_id: ch27-italy-germany-ussr-portugal
+  source_span: L703
+  original_quote: 这款汽车车身按照空气动力学设计，追随了美国的流线型风格（图27.36），一直生产到1940年，一款修改了前面的新款取代了它。
+  claim_scope: basic_fact
+  accessed_date: null
+- evidence_id: evd-zis-101-limousine-005
+  field: 创作过程/后续
+  source_id: ch27-italy-germany-ussr-portugal
+  source_span: L703
+  original_quote: 1939年，后来成为成功的汽车设计师的瓦伦丁·罗斯特考弗（ValentinRostkov，生卒不详）创造了一款两座运动轿车，它是多款原型车中唯一生产出来的一款。
+  claim_scope: basic_fact
+  accessed_date: null
+- evidence_id: evd-zis-101-limousine-006
+  field: 创作过程/后续
+  source_id: ch27-italy-germany-ussr-portugal
+  source_span: L703
+  original_quote: 这家公司后来以一位工厂管理者伊娃·阿列克谢·利卡查瓦的名字更名为利卡查瓦工厂（ZIL）。
+  claim_scope: basic_fact
+  accessed_date: null

@@ -1,0 +1,25 @@
+# 证据表 · brooks-stevens-milwaukee
+# 生成：scripts/build_evidence.py（evidence_id / source_id / source_span / original_quote 不要手改）
+# 手填：field =「<字段组>/<项目>」，claim_scope = 五级之一
+# 空 field 或空 claim_scope 视为未登记，check_evidence.py 报 E。
+schema_version: 1
+kind: evidence-table
+ku_id: persons/brooks-stevens-milwaukee.md
+ku_type: person
+doc_id: ch28-united-states
+independence_group: book_ch28-united-states
+evidence:
+- evidence_id: evd-brooks-stevens-milwaukee-001
+  field: 创作过程/创办
+  source_id: ch28-united-states
+  source_span: L397
+  original_quote: 威斯康辛州的密尔沃基，布鲁克斯·史蒂文斯（Brooks Stevens, 1911—1995）1933年创办了一家工业设计事务所，轻而易举地将重点放在产品造型上，他相信产品造型能够取悦“顾客夫人”（“Mrs. Consumer”），他用这个词说明家庭主妇在购买中的权威性。
+  claim_scope: basic_fact
+  accessed_date: null
+- evidence_id: evd-brooks-stevens-milwaukee-002
+  field: 创作过程/制度
+  source_id: ch28-united-states
+  source_span: L397
+  original_quote: 史蒂文斯并没有采用按照延续的路径开发新产品的策略，但是他称颂“有计划废止制度”，他将这种制度定义为灌输给客户一种渴望，比真实需要早一点购买新商品。
+  claim_scope: basic_fact
+  accessed_date: null

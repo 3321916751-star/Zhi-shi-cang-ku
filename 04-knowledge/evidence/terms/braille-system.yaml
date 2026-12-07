@@ -1,0 +1,32 @@
+# 证据表 · braille-system
+# 生成：scripts/build_evidence.py（evidence_id / source_id / source_span / original_quote 不要手改）
+# 手填：field =「<字段组>/<项目>」，claim_scope = 五级之一
+# 空 field 或空 claim_scope 视为未登记，check_evidence.py 报 E。
+schema_version: 1
+kind: evidence-table
+ku_id: terms/braille-system.md
+ku_type: term
+doc_id: ch08-industrial-revolution
+independence_group: book_ch08-industrial-revolution
+evidence:
+- evidence_id: evd-braille-system-001
+  field: 评价与研究/贡献
+  source_id: ch08-industrial-revolution
+  source_span: L630
+  original_quote: 除了法国排版和书籍设计的优良传统，布莱叶发明的一套被普遍采用的盲人文字系统也是法国对于读写方面所做出的重要贡献。
+  claim_scope: source_claim
+  accessed_date: null
+- evidence_id: evd-braille-system-002
+  field: 基本信息/字符
+  source_id: ch08-industrial-revolution
+  source_span: L630
+  original_quote: 这一文字系统包含了63个字符，每一字符由一到六个点来构成。
+  claim_scope: basic_fact
+  accessed_date: null
+- evidence_id: evd-braille-system-003
+  field: 创作过程/阅读
+  source_id: ch08-industrial-revolution
+  source_span: L630
+  original_quote: 这些凸起点印制在纸张横线上，并依靠手指在布莱叶文本上的滑动触摸来阅读文字（图8.17）。
+  claim_scope: basic_fact
+  accessed_date: null

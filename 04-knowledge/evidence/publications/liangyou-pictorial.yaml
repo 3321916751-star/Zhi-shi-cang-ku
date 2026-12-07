@@ -1,0 +1,25 @@
+# 证据表 · liangyou-pictorial
+# 生成：scripts/build_evidence.py（evidence_id / source_id / source_span / original_quote 不要手改）
+# 手填：field =「<字段组>/<项目>」，claim_scope = 五级之一
+# 空 field 或空 claim_scope 视为未登记，check_evidence.py 报 E。
+schema_version: 1
+kind: evidence-table
+ku_id: publications/liangyou-pictorial.md
+ku_type: publication
+doc_id: ch35-asia-china-siam
+independence_group: book_ch35-asia-china-siam
+evidence:
+- evidence_id: evd-liangyou-pictorial-001
+  field: 创作过程/创办
+  source_id: ch35-asia-china-siam
+  source_span: L234
+  original_quote: 不同于《真相画报》这种政治期刊，1925年，曾经任职于商务印书馆的伍联德创办的《良友画报》（Liangyou huabao）则是一本生活杂志，它运用大量的照片展现了上海的当代生活景象，每一期杂志封面都是一幅美女照片，其中多数为电影明星或学生，虽然这类自1927年开始出现的照片被李欧梵（Leo Ou-fan Lee）称为“梦幻”女郎，但无论是真实的还是幻想中的女性都懂得运用姿态、发型和时装来表现自己的现代性。
+  claim_scope: basic_fact
+  accessed_date: null
+- evidence_id: evd-liangyou-pictorial-002
+  field: 创作过程/技术
+  source_id: ch35-asia-china-siam
+  source_span: L234
+  original_quote: 一开始，黑白照片的上色过程都是由手工完成，但 当印刷技术发展之后，杂志上便开始使用彩色照片了。
+  claim_scope: basic_fact
+  accessed_date: null

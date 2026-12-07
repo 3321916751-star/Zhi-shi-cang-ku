@@ -1,0 +1,39 @@
+# 证据表 · art-deco-1925-exhibition
+# 生成：scripts/build_evidence.py（evidence_id / source_id / source_span / original_quote 不要手改）
+# 手填：field =「<字段组>/<项目>」，claim_scope = 五级之一
+# 空 field 或空 claim_scope 视为未登记，check_evidence.py 报 E。
+schema_version: 1
+kind: evidence-table
+ku_id: events/art-deco-1925-exhibition.md
+ku_type: event
+doc_id: ch22-france
+independence_group: book_ch22-france
+evidence:
+- evidence_id: evd-art-deco-1925-exhibition-001
+  field: 创作过程/展品
+  source_id: ch22-france
+  source_span: L26
+  original_quote: 正如前面提到的，1925年博览会的组委会并没有严格限定所有展品必须是现代风格的，因此传统风格的室内和家具广泛展出。
+  claim_scope: basic_fact
+  accessed_date: null
+- evidence_id: evd-art-deco-1925-exhibition-002
+  field: 创作过程/缺席
+  source_id: ch22-france
+  source_span: L26
+  original_quote: 美国出于自身选择，没有参加这次展会，并且法国由于战争对德国抱有挥之不去的怨恨，也没允许德国建造展厅。
+  claim_scope: basic_fact
+  accessed_date: null
+- evidence_id: evd-art-deco-1925-exhibition-003
+  field: 创作过程/挑战
+  source_id: ch22-france
+  source_span: L26
+  original_quote: 对这种景象主要的挑战来自康斯坦丁·梅尔尼科夫设计的苏联展厅，这里有亚历山大·罗德钦科设计的工人俱乐部（见第20章）。
+  claim_scope: basic_fact
+  accessed_date: null
+- evidence_id: evd-art-deco-1925-exhibition-004
+  field: 评价与研究/定位
+  source_id: ch22-france
+  source_span: L26
+  original_quote: 相反，巴黎百货公司的设计工作室都有自己的展位，因而展会上占主导地位的是奢侈品阵营。
+  claim_scope: basic_fact
+  accessed_date: null

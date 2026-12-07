@@ -1,0 +1,32 @@
+# 证据表 · sakakura-japan-pavilion-1937
+# 生成：scripts/build_evidence.py（evidence_id / source_id / source_span / original_quote 不要手改）
+# 手填：field =「<字段组>/<项目>」，claim_scope = 五级之一
+# 空 field 或空 claim_scope 视为未登记，check_evidence.py 报 E。
+schema_version: 1
+kind: evidence-table
+ku_id: works/sakakura-japan-pavilion-1937.md
+ku_type: work
+doc_id: ch36-asia-japan
+independence_group: book_ch36-asia-japan
+evidence:
+- evidence_id: evd-sakakura-japan-pavilion-1937-001
+  field: 创作过程/委托
+  source_id: ch36-asia-japan
+  source_span: L90
+  original_quote: 1937年，日本政府明白了向国际社会展现日本现代化形象的重要性，同年便委派建筑师坂仓准三（Sakakura Junzo，1901—1969）为在法国现代生活馆举行的艺术与科技展设计日本展馆。
+  claim_scope: basic_fact
+  accessed_date: null
+- evidence_id: evd-sakakura-japan-pavilion-1937-002
+  field: 创作过程/背景
+  source_id: ch36-asia-japan
+  source_span: L90
+  original_quote: 坂仓曾于1931—1936年在勒·柯布西耶工作室担任助手、掌握了大量的现代建筑设计技巧，是此次委托人的不二之选。
+  claim_scope: basic_fact
+  accessed_date: null
+- evidence_id: evd-sakakura-japan-pavilion-1937-003
+  field: 创作过程/融合
+  source_id: ch36-asia-japan
+  source_span: L90
+  original_quote: 此次的日本馆，他大量取材勒·柯布西耶的设计元素——尤其是直线构造、玻璃外观、走廊和用以支撑柱子的底层架空柱，并将其与日本传统建筑与设计的美学元素结合，特别是开放的直线构造和形似屏风的网格窗户设计。
+  claim_scope: basic_fact
+  accessed_date: null

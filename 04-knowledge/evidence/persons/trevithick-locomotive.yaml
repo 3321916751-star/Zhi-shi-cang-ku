@@ -1,0 +1,46 @@
+# 证据表 · trevithick-locomotive
+# 生成：scripts/build_evidence.py（evidence_id / source_id / source_span / original_quote 不要手改）
+# 手填：field =「<字段组>/<项目>」，claim_scope = 五级之一
+# 空 field 或空 claim_scope 视为未登记，check_evidence.py 报 E。
+schema_version: 1
+kind: evidence-table
+ku_id: persons/trevithick-locomotive.md
+ku_type: person
+doc_id: ch08-industrial-revolution
+independence_group: book_ch08-industrial-revolution
+evidence:
+- evidence_id: evd-trevithick-locomotive-001
+  field: 基本信息/身份
+  source_id: ch08-industrial-revolution
+  source_span: L30
+  original_quote: 在这之前，独立的发明家是生产创新的关键人物，如理查德·特里维西克（Richard Trevithick, 1771—1833年）和乔治·史蒂芬孙（George Stephenson, 1781—1848年），他们发明了第一台铁路机车。
+  claim_scope: basic_fact
+  accessed_date: null
+- evidence_id: evd-trevithick-locomotive-002
+  field: 评价与研究/能力
+  source_id: ch08-industrial-revolution
+  source_span: L30
+  original_quote: 特里维西克几乎不识字，却可以解决训练有素的工程师都束手无策的难题。
+  claim_scope: source_claim
+  accessed_date: null
+- evidence_id: evd-trevithick-locomotive-003
+  field: 创作过程/引擎
+  source_id: ch08-industrial-revolution
+  source_span: L32
+  original_quote: 1808 年，特里维西克设计了一种改进型引擎，即曾在伦敦展示的“谁能抓住我号”（the Catch-Me-Who-Can），但他之后放弃了蒸汽引擎的研究，原因是当时原始的铸铁轨道需要改进才能支撑其重量。
+  claim_scope: basic_fact
+  accessed_date: null
+- evidence_id: evd-trevithick-locomotive-004
+  field: 创作过程/贡献
+  source_id: ch08-industrial-revolution
+  source_span: L32
+  original_quote: 特里维西克最重要的贡献也许是他对蒸汽机车锅炉的轻小化设计，这也就是其移动式引擎与瓦特设计的固定式引擎最大的不同。
+  claim_scope: source_claim
+  accessed_date: null
+- evidence_id: evd-trevithick-locomotive-005
+  field: 评价与研究/取向
+  source_id: ch08-industrial-revolution
+  source_span: L32
+  original_quote: 虽然平置的庞大蒸汽锅炉外接竖直的烟囱来释放蒸汽是后世机车美学设计改进的对象，但是 和其他设计者和发明者相比，他更注重机车的技术性能而非其外观。
+  claim_scope: interpretive_claim
+  accessed_date: null

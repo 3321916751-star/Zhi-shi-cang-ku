@@ -1,0 +1,25 @@
+# 证据表 · foreign-ads-in-chile
+# 生成：scripts/build_evidence.py（evidence_id / source_id / source_span / original_quote 不要手改）
+# 手填：field =「<字段组>/<项目>」，claim_scope = 五级之一
+# 空 field 或空 claim_scope 视为未登记，check_evidence.py 报 E。
+schema_version: 1
+kind: evidence-table
+ku_id: terms/foreign-ads-in-chile.md
+ku_type: term
+doc_id: ch30-latin-america-south
+independence_group: book_ch30-latin-america-south
+evidence:
+- evidence_id: evd-foreign-ads-in-chile-001
+  field: 创作过程/传播
+  source_id: ch30-latin-america-south
+  source_span: L152
+  original_quote: 从 20 世纪 30 年代开始，为美国产品制作的国外广告广泛传播，并与本地制作的广告产生竞争。
+  claim_scope: basic_fact
+  accessed_date: null
+- evidence_id: evd-foreign-ads-in-chile-002
+  field: 创作过程/本地化
+  source_id: ch30-latin-america-south
+  source_span: L152
+  original_quote: 就像在由美国产品主导经济的古巴一样，美国产品的广告大多由纽约的广告公司创作，并在拉丁美洲配以西班牙文字推广。
+  claim_scope: basic_fact
+  accessed_date: null

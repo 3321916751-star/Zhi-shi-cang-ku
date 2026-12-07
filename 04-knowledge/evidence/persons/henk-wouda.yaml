@@ -1,0 +1,39 @@
+# 证据表 · henk-wouda
+# 生成：scripts/build_evidence.py（evidence_id / source_id / source_span / original_quote 不要手改）
+# 手填：field =「<字段组>/<项目>」，claim_scope = 五级之一
+# 空 field 或空 claim_scope 视为未登记，check_evidence.py 报 E。
+schema_version: 1
+kind: evidence-table
+ku_id: persons/henk-wouda.md
+ku_type: person
+doc_id: ch24-western-southern-europe
+independence_group: book_ch24-western-southern-europe
+evidence:
+- evidence_id: evd-henk-wouda-001
+  field: 创作过程/训练
+  source_id: ch24-western-southern-europe
+  source_span: L75
+  original_quote: 回到海牙后，沃达于1917 年加入潘德尔（Pander）公司，它是荷兰最大的室内设计公司之一。
+  claim_scope: basic_fact
+  accessed_date: null
+- evidence_id: evd-henk-wouda-002
+  field: 创作过程/任职
+  source_id: ch24-western-southern-europe
+  source_span: L77
+  original_quote: 沃达是以现代主义风格的设计师身份加入该公司的，并且在加入公司不久后就成为现代室内设计部的负责人。
+  claim_scope: basic_fact
+  accessed_date: null
+- evidence_id: evd-henk-wouda-003
+  field: 创作过程/风格
+  source_id: ch24-western-southern-europe
+  source_span: L77
+  original_quote: 譬如，他于1921年为森文斯坦（Sevensteijn）别墅设计的椅子，就让人不禁想起赖特几年前为罗比住宅（Robie House）设计的直背座椅。
+  claim_scope: basic_fact
+  accessed_date: null
+- evidence_id: evd-henk-wouda-004
+  field: 创作过程/后续
+  source_id: ch24-western-southern-europe
+  source_span: L85
+  original_quote: 1930年，沃达辞去了潘德尔公司的职位，成为一名自由室内设计师，主要致力于建筑和室内委托设计。
+  claim_scope: basic_fact
+  accessed_date: null

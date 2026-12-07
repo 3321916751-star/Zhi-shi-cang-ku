@@ -1,0 +1,60 @@
+# 证据表 · dip
+# 生成：scripts/build_evidence.py（evidence_id / source_id / source_span / original_quote 不要手改）
+# 手填：field =「<字段组>/<项目>」，claim_scope = 五级之一
+# 空 field 或空 claim_scope 视为未登记，check_evidence.py 报 E。
+schema_version: 1
+kind: evidence-table
+ku_id: institutions/dip.md
+ku_type: institution
+doc_id: ch29-latin-america-caribbean
+independence_group: book_ch29-latin-america-caribbean
+evidence:
+- evidence_id: evd-dip-001
+  field: 创作过程/控制
+  source_id: ch29-latin-america-caribbean
+  source_span: L644
+  original_quote: 在洛里瓦尔·方兹（Lourival Fontes, 1899—1967）的领导下，DIP具有很大的审查和媒体控制权，主要是为了加强在瓦加斯领导下一个具有凝聚力的强大国家的形象。
+  claim_scope: basic_fact
+  accessed_date: null
+- evidence_id: evd-dip-002
+  field: 创作过程/海报
+  source_id: ch29-latin-america-caribbean
+  source_span: L644
+  original_quote: 为此，当权者运用了各种图形宣传手段，包括起用阿雷·法贡德斯和其他艺术家的海报设计。
+  claim_scope: basic_fact
+  accessed_date: null
+- evidence_id: evd-dip-003
+  field: 创作过程/影响
+  source_id: ch29-latin-america-caribbean
+  source_span: L644
+  original_quote: 法贡德斯的作品通常会让人联想到现代欧洲和美国的海报设计师，如卡桑德尔（A. M. Cassandre）、约瑟夫·宾德（Joseph Binder）以及爱德华·麦克奈特·考弗（E. McKnight Kauffer）。
+  claim_scope: basic_fact
+  accessed_date: null
+- evidence_id: evd-dip-004
+  field: 创作过程/事件
+  source_id: ch29-latin-america-caribbean
+  source_span: L644
+  original_quote: 法贡德 斯为许多大事件设计了不少海报，如巴西城市规划大会（Brazilian Congress of Urbanism）、支持巴西参与第二次世界大战行动、呼吁劳工加入国家工业化等。
+  claim_scope: basic_fact
+  accessed_date: null
+- evidence_id: evd-dip-005
+  field: 创作过程/私人
+  source_id: ch29-latin-america-caribbean
+  source_span: L644
+  original_quote: 有时他也接受一些私人机构的海报设计委托，如卡罗奥卡中心（Centro Carioca），它是每年举办的巴西国会（Congresso de Brasilidade）的赞助者。
+  claim_scope: basic_fact
+  accessed_date: null
+- evidence_id: evd-dip-006
+  field: 创作过程/爱国
+  source_id: ch29-latin-america-caribbean
+  source_span: L644
+  original_quote: 法贡德斯常常会用爱国主义的宣传形象来通告这一盛会的举办。
+  claim_scope: basic_fact
+  accessed_date: null
+- evidence_id: evd-dip-007
+  field: 创作过程/延续
+  source_id: ch29-latin-america-caribbean
+  source_span: L644
+  original_quote: 服务于政府的宣传十分普遍，一直持续到1945年瓦加斯政权被军事政权推翻。
+  claim_scope: basic_fact
+  accessed_date: null

@@ -1,0 +1,53 @@
+# 证据表 · iraq-boat-building
+# 生成：scripts/build_evidence.py（evidence_id / source_id / source_span / original_quote 不要手改）
+# 手填：field =「<字段组>/<项目>」，claim_scope = 五级之一
+# 空 field 或空 claim_scope 视为未登记，check_evidence.py 报 E。
+schema_version: 1
+kind: evidence-table
+ku_id: terms/iraq-boat-building.md
+ku_type: term
+doc_id: ch32-middle-east
+independence_group: book_ch32-middle-east
+evidence:
+- evidence_id: evd-iraq-boat-building-001
+  field: 创作过程/特长
+  source_id: ch32-middle-east
+  source_span: L341
+  original_quote: 造船业是伊拉克的特长，手工作坊沿河散布。
+  claim_scope: basic_fact
+  accessed_date: null
+- evidence_id: evd-iraq-boat-building-002
+  field: 创作过程/库筏
+  source_id: ch32-middle-east
+  source_span: L341
+  original_quote: 库筏（Guffa）是一种使用柳条编织的古老圆形船只（图32.18）。
+  claim_scope: basic_fact
+  accessed_date: null
+- evidence_id: evd-iraq-boat-building-003
+  field: 创作过程/帆船
+  source_id: ch32-middle-east
+  source_span: L341
+  original_quote: 兰佐尼（Adriano Lanzoni）记录了在巴士拉对帆船制造的重视，这种帆船用于海洋或者河流航行。
+  claim_scope: basic_fact
+  accessed_date: null
+- evidence_id: evd-iraq-boat-building-004
+  field: 创作过程/沼泽
+  source_id: ch32-middle-east
+  source_span: L341
+  original_quote: 造船者也设计和制造 了用于该地区沼泽航行的特殊船舶。
+  claim_scope: basic_fact
+  accessed_date: null
+- evidence_id: evd-iraq-boat-building-005
+  field: 创作过程/卡拉克
+  source_id: ch32-middle-east
+  source_span: L341
+  original_quote: 在提克里特（Tikrit）专门制造卡拉克（kalaks），一种由充气羊皮支撑的木筏。
+  claim_scope: basic_fact
+  accessed_date: null
+- evidence_id: evd-iraq-boat-building-006
+  field: 创作过程/衰落
+  source_id: ch32-middle-east
+  source_span: L341
+  original_quote: 20世纪30年代，卡拉克（kalak）产业衰落，被现代船只取而代之。
+  claim_scope: basic_fact
+  accessed_date: null

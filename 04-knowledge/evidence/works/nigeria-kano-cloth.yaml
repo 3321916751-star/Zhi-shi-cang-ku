@@ -1,0 +1,32 @@
+# 证据表 · nigeria-kano-cloth
+# 生成：scripts/build_evidence.py（evidence_id / source_id / source_span / original_quote 不要手改）
+# 手填：field =「<字段组>/<项目>」，claim_scope = 五级之一
+# 空 field 或空 claim_scope 视为未登记，check_evidence.py 报 E。
+schema_version: 1
+kind: evidence-table
+ku_id: works/nigeria-kano-cloth.md
+ku_type: work
+doc_id: ch33-africa
+independence_group: book_ch33-africa
+evidence:
+- evidence_id: evd-nigeria-kano-cloth-001
+  field: 创作过程/生产
+  source_id: ch33-africa
+  source_span: L127
+  original_quote: 尼日利亚纺织业也获得了蓬勃发展，它们生产耐用的手工棉卡诺布（Kano cloth），这是用白色或彩色纺线纺织的布料。
+  claim_scope: basic_fact
+  accessed_date: null
+- evidence_id: evd-nigeria-kano-cloth-002
+  field: 创作过程/穿着
+  source_id: ch33-africa
+  source_span: L127
+  original_quote: 由于产品质量精良，许多欧洲侨民喜欢用来制作热带服、马裤和女装。
+  claim_scope: basic_fact
+  accessed_date: null
+- evidence_id: evd-nigeria-kano-cloth-003
+  field: 创作过程/出口
+  source_id: ch33-africa
+  source_span: L127
+  original_quote: 作为出口产品，尼日利亚布料在英国的受欢迎程度超过了英国本土产品，这也是殖民地政府不支持其发展的原因之一
+  claim_scope: basic_fact
+  accessed_date: null

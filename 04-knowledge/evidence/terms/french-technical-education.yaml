@@ -1,0 +1,25 @@
+# 证据表 · french-technical-education
+# 生成：scripts/build_evidence.py（evidence_id / source_id / source_span / original_quote 不要手改）
+# 手填：field =「<字段组>/<项目>」，claim_scope = 五级之一
+# 空 field 或空 claim_scope 视为未登记，check_evidence.py 报 E。
+schema_version: 1
+kind: evidence-table
+ku_id: terms/french-technical-education.md
+ku_type: term
+doc_id: ch33-africa
+independence_group: book_ch33-africa
+evidence:
+- evidence_id: evd-french-technical-education-001
+  field: 创作过程/委托
+  source_id: ch33-africa
+  source_span: L99
+  original_quote: 在很大程度上，法国将技术教育的发展留给特定的殖民地管理者。
+  claim_scope: basic_fact
+  accessed_date: null
+- evidence_id: evd-french-technical-education-002
+  field: 创作过程/中心
+  source_id: ch33-africa
+  source_span: L99
+  original_quote: 在20世纪30年代初期，法属苏丹的巴马科政府开办了培训当地手工艺人的梅森手工艺培训中心。
+  claim_scope: basic_fact
+  accessed_date: null

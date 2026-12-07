@@ -1,0 +1,25 @@
+# 证据表 · horseshoe
+# 生成：scripts/build_evidence.py（evidence_id / source_id / source_span / original_quote 不要手改）
+# 手填：field =「<字段组>/<项目>」，claim_scope = 五级之一
+# 空 field 或空 claim_scope 视为未登记，check_evidence.py 报 E。
+schema_version: 1
+kind: evidence-table
+ku_id: works/horseshoe.md
+ku_type: work
+doc_id: ch04-medieval-islamic
+independence_group: book_ch04-medieval-islamic
+evidence:
+- evidence_id: evd-horseshoe-001
+  field: 基本信息/广泛应用
+  source_id: ch04-medieval-islamic
+  source_span: L28
+  original_quote: 另一项改善马匹作为役畜效率的发明便是马蹄铁，这一发明在中世纪之前并未获得重视，但在10世纪左右得到广泛应用。
+  claim_scope: basic_fact
+  accessed_date: null
+- evidence_id: evd-horseshoe-002
+  field: 创作过程/用法
+  source_id: ch04-medieval-islamic
+  source_span: L28
+  original_quote: 马蹄铁是指钉于马蹄上的承重铁片，用于防止因马蹄受伤而无法正常工作。
+  claim_scope: basic_fact
+  accessed_date: null

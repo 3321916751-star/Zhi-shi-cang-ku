@@ -1,0 +1,25 @@
+# 证据表 · graphis
+# 生成：scripts/build_evidence.py（evidence_id / source_id / source_span / original_quote 不要手改）
+# 手填：field =「<字段组>/<项目>」，claim_scope = 五级之一
+# 空 field 或空 claim_scope 视为未登记，check_evidence.py 报 E。
+schema_version: 1
+kind: evidence-table
+ku_id: publications/graphis.md
+ku_type: publication
+doc_id: ch24-western-southern-europe
+independence_group: book_ch24-western-southern-europe
+evidence:
+- evidence_id: evd-graphis-001
+  field: 基本信息/创办
+  source_id: ch24-western-southern-europe
+  source_span: L636
+  original_quote: 卡奇、威廉姆和斯坦纳回到了苏黎世应用艺术学校当老师，而哈代格成为瑞士平面设计联合会的官方杂志 Graphis 的创办者。
+  claim_scope: basic_fact
+  accessed_date: null
+- evidence_id: evd-graphis-002
+  field: 评价与研究/定位
+  source_id: ch24-western-southern-europe
+  source_span: L636
+  original_quote: Graphis 通过出版各国关于平面设计新趋势的插图文章在第二次世界大战后成为世界闻名的杂志，仅次于德国的 Das Plakat 和 Gebrauchsgrafik。
+  claim_scope: basic_fact
+  accessed_date: null

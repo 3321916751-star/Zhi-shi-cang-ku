@@ -1,0 +1,32 @@
+# 证据表 · aeg-turbine-factory
+# 生成：scripts/build_evidence.py（evidence_id / source_id / source_span / original_quote 不要手改）
+# 手填：field =「<字段组>/<项目>」，claim_scope = 五级之一
+# 空 field 或空 claim_scope 视为未登记，check_evidence.py 报 E。
+schema_version: 1
+kind: evidence-table
+ku_id: works/aeg-turbine-factory.md
+ku_type: work
+doc_id: ch17-modern-design
+independence_group: book_ch17-modern-design
+evidence:
+- evidence_id: evd-aeg-turbine-factory-001
+  field: 题名/中文名
+  source_id: ch17-modern-design
+  source_span: L185
+  original_quote: 然而，奠定贝伦斯工业建筑师声望的设计是其在1909年所设计的涡轮机工厂。
+  claim_scope: basic_fact
+  accessed_date: null
+- evidence_id: evd-aeg-turbine-factory-002
+  field: 创作过程/结构
+  source_id: ch17-modern-design
+  source_span: L185
+  original_quote: 在与工程师卡尔·伯恩哈德（Karl Bernhard, 1856—1930年）的合作之下，这个建筑由大块石料堆砌在钢结构框架中。
+  claim_scope: basic_fact
+  accessed_date: null
+- evidence_id: evd-aeg-turbine-factory-003
+  field: 创作过程/采光
+  source_id: ch17-modern-design
+  source_span: L185
+  original_quote: 这种堆砌是不连贯的，中间夹杂着大的钢框架玻璃窗来构成小的独立车间，这种做法贯彻着劳依里克斯的网格设计理念。
+  claim_scope: basic_fact
+  accessed_date: null

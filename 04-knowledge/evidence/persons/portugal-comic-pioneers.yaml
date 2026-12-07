@@ -1,0 +1,25 @@
+# 证据表 · portugal-comic-pioneers
+# 生成：scripts/build_evidence.py（evidence_id / source_id / source_span / original_quote 不要手改）
+# 手填：field =「<字段组>/<项目>」，claim_scope = 五级之一
+# 空 field 或空 claim_scope 视为未登记，check_evidence.py 报 E。
+schema_version: 1
+kind: evidence-table
+ku_id: persons/portugal-comic-pioneers.md
+ku_type: person
+doc_id: ch27-italy-germany-ussr-portugal
+independence_group: book_ch27-italy-germany-ussr-portugal
+evidence:
+- evidence_id: evd-portugal-comic-pioneers-001
+  field: 创作过程/贡献
+  source_id: ch27-italy-germany-ussr-portugal
+  source_span: L750
+  original_quote: 斯图尔特·卡瓦海斯是全页漫画的葡萄牙创始人，全页漫画也就是今天的漫画小说的前身，艾莫瑞考·努内斯也对这种媒介做出了贡献。
+  claim_scope: basic_fact
+  accessed_date: null
+- evidence_id: evd-portugal-comic-pioneers-002
+  field: 创作过程/插画
+  source_id: ch27-italy-germany-ussr-portugal
+  source_span: L750
+  original_quote: 斯图尔特·卡瓦海斯还是著名的杂志、书籍和音乐唱片封面插画家。
+  claim_scope: basic_fact
+  accessed_date: null

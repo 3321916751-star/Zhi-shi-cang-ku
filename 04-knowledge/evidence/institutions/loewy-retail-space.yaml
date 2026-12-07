@@ -1,0 +1,32 @@
+# 证据表 · loewy-retail-space
+# 生成：scripts/build_evidence.py（evidence_id / source_id / source_span / original_quote 不要手改）
+# 手填：field =「<字段组>/<项目>」，claim_scope = 五级之一
+# 空 field 或空 claim_scope 视为未登记，check_evidence.py 报 E。
+schema_version: 1
+kind: evidence-table
+ku_id: institutions/loewy-retail-space.md
+ku_type: institution
+doc_id: ch28-united-states
+independence_group: book_ch28-united-states
+evidence:
+- evidence_id: evd-loewy-retail-space-001
+  field: 基本信息/成立
+  source_id: ch28-united-states
+  source_span: L353
+  original_quote: 罗维最初将零售空间设计作为另一块业务是在1936年，当时他在事务所中成立了一个新部门负责商店规划和设计。
+  claim_scope: basic_fact
+  accessed_date: null
+- evidence_id: evd-loewy-retail-space-002
+  field: 创作过程/负责
+  source_id: ch28-united-states
+  source_span: L353
+  original_quote: 这个部门由建筑师、舞台和室内设计师威廉姆·T.斯内斯（William T. Snaith, 1907—1978）负责，雇佣了许多绘图员，如戈登·邦斯恰夫特（Gordon Bunschaft, 1909—1990）和山崎实（Minoru Yamasaki, 1912—1986），他们后来成为了知名的建筑师。
+  claim_scope: basic_fact
+  accessed_date: null
+- evidence_id: evd-loewy-retail-space-003
+  field: 创作过程/成果
+  source_id: ch28-united-states
+  source_span: L353
+  original_quote: 这个部门早期的一项成果是为洛德&泰勒百货公司（Lord & Taylor）设计的位于长岛的一家郊区百货商场，它被认为是美国的第一家。
+  claim_scope: basic_fact
+  accessed_date: null

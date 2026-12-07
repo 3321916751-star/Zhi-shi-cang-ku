@@ -1,0 +1,32 @@
+# 证据表 · c37-seg-292
+# 生成：scripts/build_evidence.py（evidence_id / source_id / source_span / original_quote 不要手改）
+# 手填：field =「<字段组>/<项目>」，claim_scope = 五级之一
+# 空 field 或空 claim_scope 视为未登记，check_evidence.py 报 E。
+schema_version: 1
+kind: evidence-table
+ku_id: events/c37-seg-292.md
+ku_type: event
+doc_id: ch37-second-world-war
+independence_group: book_ch37-second-world-war
+evidence:
+- evidence_id: evd-c37-seg-292-001
+  field: 创作过程/要点1
+  source_id: ch37-second-world-war
+  source_span: L832
+  original_quote: 日本的宣传在20世纪30年代后期开始妖魔化美国和英国，在1941年12月日本轰炸珍珠港之后依然如此采取这一宣传手段。
+  claim_scope: basic_fact
+  accessed_date: null
+- evidence_id: evd-c37-seg-292-002
+  field: 创作过程/要点2
+  source_id: ch37-second-world-war
+  source_span: L832
+  original_quote: 日本还将这种妖魔化宣传手段应用于它在太平洋战场对抗的澳大利亚和新西兰的军队上。
+  claim_scope: basic_fact
+  accessed_date: null
+- evidence_id: evd-c37-seg-292-003
+  field: 创作过程/要点3
+  source_id: ch37-second-world-war
+  source_span: L832
+  original_quote: 日本在1937年发动了对中国的战争并发动了对中国的宣传战，但是日本也遭到了中国宣传机器强大的抵抗运动，他们主要依靠漫画获得支持反对侵略。
+  claim_scope: basic_fact
+  accessed_date: null

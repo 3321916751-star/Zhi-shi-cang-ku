@@ -1,0 +1,39 @@
+# 证据表 · american-type-founders
+# 生成：scripts/build_evidence.py（evidence_id / source_id / source_span / original_quote 不要手改）
+# 手填：field =「<字段组>/<项目>」，claim_scope = 五级之一
+# 空 field 或空 claim_scope 视为未登记，check_evidence.py 报 E。
+schema_version: 1
+kind: evidence-table
+ku_id: institutions/american-type-founders.md
+ku_type: institution
+doc_id: ch17-modern-design
+independence_group: book_ch17-modern-design
+evidence:
+- evidence_id: evd-american-type-founders-001
+  field: 题名/中文名
+  source_id: ch17-modern-design
+  source_span: L659
+  original_quote: 1892年，23家文字铸造厂联合建立美国文字创建公司（ATF），它在1933年破产倒闭之前，一直是世界最大的文字铸造厂。
+  claim_scope: basic_fact
+  accessed_date: null
+- evidence_id: evd-american-type-founders-002
+  field: 创作过程/竞争
+  source_id: ch17-modern-design
+  source_span: L659
+  original_quote: 为了避开与新型莱诺整行铸排机公司的竞争，美国文字创建公司召集它的合伙公司，本顿、瓦尔多公司，以及合作伙伴林恩·博伊德·本顿（Linn Boyd Benton, 1844—1932年），在1885年对一个自动文字切割器申请专利。
+  claim_scope: basic_fact
+  accessed_date: null
+- evidence_id: evd-american-type-founders-003
+  field: 创作过程/专利
+  source_id: ch17-modern-design
+  source_span: L674
+  original_quote: 美国文字创建公司兼并后，本顿被要求设立一个文字设计部。
+  claim_scope: basic_fact
+  accessed_date: null
+- evidence_id: evd-american-type-founders-004
+  field: 创作过程/设计部
+  source_id: ch17-modern-design
+  source_span: L674
+  original_quote: 为了帮助他工作，本顿雇用了自己的儿子莫里斯·福勒·本顿（Morris Fuller Benton, 1872—1948年），小本顿在1898年当上部门的主管。
+  claim_scope: basic_fact
+  accessed_date: null

@@ -1,0 +1,32 @@
+# 证据表 · polish-applied-art-society
+# 生成：scripts/build_evidence.py（evidence_id / source_id / source_span / original_quote 不要手改）
+# 手填：field =「<字段组>/<项目>」，claim_scope = 五级之一
+# 空 field 或空 claim_scope 视为未登记，check_evidence.py 报 E。
+schema_version: 1
+kind: evidence-table
+ku_id: institutions/polish-applied-art-society.md
+ku_type: institution
+doc_id: ch25-central-eastern-europe
+independence_group: book_ch25-central-eastern-europe
+evidence:
+- evidence_id: evd-polish-applied-art-society-001
+  field: 基本信息/成立
+  source_id: ch25-central-eastern-europe
+  source_span: L302
+  original_quote: 克拉科夫的其他艺术家、建筑师、评论家和设计师支持扎科帕内风格，这是他们在1901年成立波兰应用艺术学会（Towarzystwo Polska Sztuka Stosowana）的一个原因。
+  claim_scope: basic_fact
+  accessed_date: null
+- evidence_id: evd-polish-applied-art-society-002
+  field: 创作过程/宗旨
+  source_id: ch25-central-eastern-europe
+  source_span: L302
+  original_quote: 该协会的目的是保护传统的波兰文化，它通过数个 恢复项目，致力于保护本土对象，将传统形式加入到当代设计中。
+  claim_scope: basic_fact
+  accessed_date: null
+- evidence_id: evd-polish-applied-art-society-003
+  field: 创作过程/影响
+  source_id: ch25-central-eastern-europe
+  source_span: L304
+  original_quote: 随着商业或住宅内部设计个人订单的增加，设计语言变得更现代和国际化。
+  claim_scope: basic_fact
+  accessed_date: null

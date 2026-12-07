@@ -1,0 +1,39 @@
+# 证据表 · walter-baermann-asi
+# 生成：scripts/build_evidence.py（evidence_id / source_id / source_span / original_quote 不要手改）
+# 手填：field =「<字段组>/<项目>」，claim_scope = 五级之一
+# 空 field 或空 claim_scope 视为未登记，check_evidence.py 报 E。
+schema_version: 1
+kind: evidence-table
+ku_id: institutions/walter-baermann-asi.md
+ku_type: institution
+doc_id: ch28-united-states
+independence_group: book_ch28-united-states
+evidence:
+- evidence_id: evd-walter-baermann-asi-001
+  field: 基本信息/时间
+  source_id: ch28-united-states
+  source_span: L695
+  original_quote: 在西海岸，曾在德国获得建筑和工程学位并在慕尼黑大学获得博士学位的沃尔特·贝尔曼（Walter Baermann, 1903—1972）1929年受约瑟夫·厄本的邀请来到美国，1937年帮助他在帕萨迪纳创立了私立的设计研究学院，后来还成为了它的院长。
+  claim_scope: basic_fact
+  accessed_date: null
+- evidence_id: evd-walter-baermann-asi-002
+  field: 创作过程/课程
+  source_id: ch28-united-states
+  source_span: L695
+  original_quote: 第一年期间，学生参加涉及工业材料和制造过程的设计项目和工作室，同时也选修经济、社会和技术方面的课程和讲座。
+  claim_scope: basic_fact
+  accessed_date: null
+- evidence_id: evd-walter-baermann-asi-003
+  field: 创作过程/方法
+  source_id: ch28-united-states
+  source_span: L695
+  original_quote: 贝尔曼将社会科学课程列入学院课程，将更严谨的智力方法用于设计训练，而不是其他课程的传统方式。
+  claim_scope: basic_fact
+  accessed_date: null
+- evidence_id: evd-walter-baermann-asi-004
+  field: 创作过程/方法
+  source_id: ch28-united-states
+  source_span: L695
+  original_quote: 也许由于这些课程的严谨性，学院1941年成为了加利福尼亚理工学院的一部分。
+  claim_scope: basic_fact
+  accessed_date: null

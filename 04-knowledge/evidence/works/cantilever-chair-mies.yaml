@@ -1,0 +1,25 @@
+# 证据表 · cantilever-chair-mies
+# 生成：scripts/build_evidence.py（evidence_id / source_id / source_span / original_quote 不要手改）
+# 手填：field =「<字段组>/<项目>」，claim_scope = 五级之一
+# 空 field 或空 claim_scope 视为未登记，check_evidence.py 报 E。
+schema_version: 1
+kind: evidence-table
+ku_id: works/cantilever-chair-mies.md
+ku_type: work
+doc_id: ch21-weimar-germany
+independence_group: book_ch21-weimar-germany
+evidence:
+- evidence_id: evd-cantilever-chair-mies-001
+  field: 基本信息/设计者
+  source_id: ch21-weimar-germany
+  source_span: L420
+  original_quote: 斯坦的设计以带有弯头的煤气管构成，虽然这把仅以钢管制成的座椅具有优雅的潜力，但斯坦的初始迭代却是尴尬的，随后他对最后的设计模板进行了改良，不过这个模板却是米斯·凡·德·罗在魏森霍夫国际展的策划会议上由斯坦那里得到的灵感，他提出了悬臂的构想并生产出了极为精美的镀铬钢管椅版本，这就是线条简单，且在椅面和靠背部分使用了黑色皮革或柳条的MR10型悬臂椅（图21.21）。
+  claim_scope: basic_fact
+  accessed_date: null
+- evidence_id: evd-cantilever-chair-mies-002
+  field: 评价与研究/定位
+  source_id: ch21-weimar-germany
+  source_span: L426
+  original_quote: 无论是斯坦、布劳耶，还是其他的钢管家具设计师都共享了米斯对“正式的优雅”的关注，他们相信钢管椅将成为现代生活的范本，拉近大众与设计之间的关系。
+  claim_scope: basic_fact
+  accessed_date: null

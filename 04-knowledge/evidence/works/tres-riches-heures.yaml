@@ -1,0 +1,67 @@
+# 证据表 · tres-riches-heures
+# 生成：scripts/build_evidence.py（evidence_id / source_id / source_span / original_quote 不要手改）
+# 手填：field =「<字段组>/<项目>」，claim_scope = 五级之一
+# 空 field 或空 claim_scope 视为未登记，check_evidence.py 报 E。
+schema_version: 1
+kind: evidence-table
+ku_id: works/tres-riches-heures.md
+ku_type: work
+doc_id: ch04-medieval-islamic
+independence_group: book_ch04-medieval-islamic
+evidence:
+- evidence_id: evd-tres-riches-heures-001
+  field: 基本信息/年代（图注）
+  source_id: ch04-medieval-islamic
+  source_span: L128
+  original_quote: '图 4.05: 摘自《贝里公爵的豪华时祷书》的福利奥（十月），泥金手抄本，1485—1489 年。'
+  claim_scope: bibliographic_fact
+  accessed_date: null
+- evidence_id: evd-tres-riches-heures-002
+  field: 基本信息/制作地
+  source_id: ch04-medieval-islamic
+  source_span: L131
+  original_quote: 15 世纪早期法国贝里公爵（Duc du Berry）开办的书写室便是一个很好的例子。
+  claim_scope: basic_fact
+  accessed_date: null
+- evidence_id: evd-tres-riches-heures-003
+  field: 委托与赞助/委托方式
+  source_id: ch04-medieval-islamic
+  source_span: L131
+  original_quote: 贝里公爵招募了来自荷兰林堡家（Limbourgs）的三兄弟在其书写室工作。
+  claim_scope: basic_fact
+  accessed_date: null
+- evidence_id: evd-tres-riches-heures-004
+  field: 基本信息/制作年代（正文）
+  source_id: ch04-medieval-islamic
+  source_span: L131
+  original_quote: 1412 至 1416 年间他们创作了《贝里公爵的豪华时祷书》（Les Très Riches Heures du Duc de Berry）这一杰作，但不幸的是，他们没能在去世前完成该著作（图 4.05）。
+  claim_scope: basic_fact
+  accessed_date: null
+- evidence_id: evd-tres-riches-heures-005
+  field: 创作过程/图文关系
+  source_id: ch04-medieval-islamic
+  source_span: L131
+  original_quote: 从体量及重要性方面讲，这本书中插画的比重远超文本。
+  claim_scope: source_claim
+  accessed_date: null
+- evidence_id: evd-tres-riches-heures-006
+  field: 创作过程/月份插画
+  source_id: ch04-medieval-islamic
+  source_span: L131
+  original_quote: 每个月份的插画中都有一个天文图表，描述星座和月相。
+  claim_scope: basic_fact
+  accessed_date: null
+- evidence_id: evd-tres-riches-heures-007
+  field: 创作过程/版式
+  source_id: ch04-medieval-islamic
+  source_span: L131
+  original_quote: 文本字体经过精心修饰，书中有的植物画面占据了大量版面，这些文字与插图相互穿插交错。
+  claim_scope: basic_fact
+  accessed_date: null
+- evidence_id: evd-tres-riches-heures-008
+  field: 版本与存世/后世角色
+  source_id: ch04-medieval-islamic
+  source_span: L131
+  original_quote: 一些泥金手绘本，如《贝里公爵的豪华时祷书》，也像古腾堡版本的《圣经》一样成为首批印制书的模板
+  claim_scope: source_claim
+  accessed_date: null

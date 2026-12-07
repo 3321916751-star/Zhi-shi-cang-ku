@@ -1,0 +1,53 @@
+# 证据表 · william-morris
+# 生成：scripts/build_evidence.py（evidence_id / source_id / source_span / original_quote 不要手改）
+# 手填：field =「<字段组>/<项目>」，claim_scope = 五级之一
+# 空 field 或空 claim_scope 视为未登记，check_evidence.py 报 E。
+schema_version: 1
+kind: evidence-table
+ku_id: persons/william-morris.md
+ku_type: person
+doc_id: ch10-arts-crafts
+independence_group: book_ch10-arts-crafts
+evidence:
+- evidence_id: evd-william-morris-001
+  field: 评价与研究/定位
+  source_id: ch10-arts-crafts
+  source_span: L41
+  original_quote: 在他还是一个孩子的时候，威廉·莫里斯（William Morris, 1834—1896年），这个将成为艺术与手工艺运动中最杰出和最富有天赋的设计师就陶醉于中世纪的生活。
+  claim_scope: interpretive_claim
+  accessed_date: null
+- evidence_id: evd-william-morris-002
+  field: 创作过程/早年
+  source_id: ch10-arts-crafts
+  source_span: L41
+  original_quote: 1853年，莫里斯进入牛津大学，在那儿他认识了爱德华·伯恩-琼斯（Edward Burne-Jones, 1833—1898年），两人成为终生的亲密朋友。
+  claim_scope: basic_fact
+  accessed_date: null
+- evidence_id: evd-william-morris-003
+  field: 创作过程/早年
+  source_id: ch10-arts-crafts
+  source_span: L41
+  original_quote: 1856年，他离开牛津大学，开始在乔治·埃德蒙·斯特里特（G. E. Street, 1824—1881年）的伦敦建筑设计事务所工作，但他很快为了艺术而放弃了建筑。
+  claim_scope: basic_fact
+  accessed_date: null
+- evidence_id: evd-william-morris-004
+  field: 创作过程/图案
+  source_id: ch10-arts-crafts
+  source_span: L88
+  original_quote: 莫里斯作为一名设计师的特殊技能是设计图案，他创作了超过70件作品，包括壁纸、棉织品［又被称作印花棉布（chintzes）］以及纺织布料。
+  claim_scope: basic_fact
+  accessed_date: null
+- evidence_id: evd-william-morris-005
+  field: 创作过程/政治
+  source_id: ch10-arts-crafts
+  source_span: L122
+  original_quote: 从19世纪70年代起，莫里斯在许多演讲中表达了他对令人满意的工作、高品质产品、创造之美的观点，但他同时也更为直接地参与到政治活动中，并成为英国代表性社会主义者之一。
+  claim_scope: basic_fact
+  accessed_date: null
+- evidence_id: evd-william-morris-006
+  field: 评价与研究/定位
+  source_id: ch10-arts-crafts
+  source_span: L104
+  original_quote: 莫里斯是一个理想主义者，但他同时也是一个有名的商人，终其一生都成功地让公司运营良好。
+  claim_scope: interpretive_claim
+  accessed_date: null

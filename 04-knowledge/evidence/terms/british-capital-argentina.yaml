@@ -1,0 +1,46 @@
+# 证据表 · british-capital-argentina
+# 生成：scripts/build_evidence.py（evidence_id / source_id / source_span / original_quote 不要手改）
+# 手填：field =「<字段组>/<项目>」，claim_scope = 五级之一
+# 空 field 或空 claim_scope 视为未登记，check_evidence.py 报 E。
+schema_version: 1
+kind: evidence-table
+ku_id: terms/british-capital-argentina.md
+ku_type: term
+doc_id: ch30-latin-america-south
+independence_group: book_ch30-latin-america-south
+evidence:
+- evidence_id: evd-british-capital-argentina-001
+  field: 创作过程/影响
+  source_id: ch30-latin-america-south
+  source_span: L201
+  original_quote: 英国对阿根廷经济的强势介入可能削弱了阿根廷国内工业建设的动力。
+  claim_scope: basic_fact
+  accessed_date: null
+- evidence_id: evd-british-capital-argentina-002
+  field: 创作过程/建设
+  source_id: ch30-latin-america-south
+  source_span: L201
+  original_quote: 英国公司建设了铁路、城市轨道交通等市政项目，同时也在肉类包装行业占据一席之地。
+  claim_scope: basic_fact
+  accessed_date: null
+- evidence_id: evd-british-capital-argentina-003
+  field: 创作过程/零售
+  source_id: ch30-latin-america-south
+  source_span: L201
+  original_quote: 英国公司甚至早在1912年就在阿根廷开展业务，设立了伦敦哈罗兹（Harrods）商场的分公司，这也是布宜诺斯艾利斯首批百货公司之一。
+  claim_scope: basic_fact
+  accessed_date: null
+- evidence_id: evd-british-capital-argentina-004
+  field: 创作过程/消费
+  source_id: ch30-latin-america-south
+  source_span: L201
+  original_quote: 与其他百货市场，如于1905年开业的加斯&查韦斯（Gath & Chávez）、月亮集市（Bazar La Luna）和巴黎集市（Bazar Paris）等一样，哈罗兹为能负担起舒适生活的城市消费者 提供一切最新的进口商品。
+  claim_scope: basic_fact
+  accessed_date: null
+- evidence_id: evd-british-capital-argentina-005
+  field: 创作过程/生活
+  source_id: ch30-latin-america-south
+  source_span: L201
+  original_quote: 到20世纪20年代，阿根廷城市中中产阶级的生活水平可与美国和欧洲的相媲美。
+  claim_scope: basic_fact
+  accessed_date: null

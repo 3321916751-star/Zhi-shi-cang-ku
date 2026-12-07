@@ -1,0 +1,32 @@
+# 证据表 · figari-rationalist-critique
+# 生成：scripts/build_evidence.py（evidence_id / source_id / source_span / original_quote 不要手改）
+# 手填：field =「<字段组>/<项目>」，claim_scope = 五级之一
+# 空 field 或空 claim_scope 视为未登记，check_evidence.py 报 E。
+schema_version: 1
+kind: evidence-table
+ku_id: events/figari-rationalist-critique.md
+ku_type: event
+doc_id: ch30-latin-america-south
+independence_group: book_ch30-latin-america-south
+evidence:
+- evidence_id: evd-figari-rationalist-critique-001
+  field: 创作过程/批评
+  source_id: ch30-latin-america-south
+  source_span: L460
+  original_quote: 建筑学院的评论家崇尚源自法国古典主义的 理性主义，指责菲加里和他的学生为了模仿洞穴居民的风俗习惯，采用原始的生产方式从而忽视了科学和进步的原则。
+  claim_scope: basic_fact
+  accessed_date: null
+- evidence_id: evd-figari-rationalist-critique-002
+  field: 创作过程/终止
+  source_id: ch30-latin-america-south
+  source_span: L460
+  original_quote: 由于菲加里本人和其课程的争议，他的教学生涯终止于1917年。
+  claim_scope: basic_fact
+  accessed_date: null
+- evidence_id: evd-figari-rationalist-critique-003
+  field: 创作过程/转向
+  source_id: ch30-latin-america-south
+  source_span: L460
+  original_quote: 随后，他在绘画上投入了大量精力，以其地域和土著主题绘画而众所周知。
+  claim_scope: basic_fact
+  accessed_date: null

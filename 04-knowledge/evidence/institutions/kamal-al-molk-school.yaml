@@ -1,0 +1,32 @@
+# 证据表 · kamal-al-molk-school
+# 生成：scripts/build_evidence.py（evidence_id / source_id / source_span / original_quote 不要手改）
+# 手填：field =「<字段组>/<项目>」，claim_scope = 五级之一
+# 空 field 或空 claim_scope 视为未登记，check_evidence.py 报 E。
+schema_version: 1
+kind: evidence-table
+ku_id: institutions/kamal-al-molk-school.md
+ku_type: institution
+doc_id: ch32-middle-east
+independence_group: book_ch32-middle-east
+evidence:
+- evidence_id: evd-kamal-al-molk-school-001
+  field: 创作过程/传承
+  source_id: ch32-middle-east
+  source_span: L961
+  original_quote: 这些手工艺一般通过学徒拜师学艺来传承，有些人还是觉得只有创办正规的手工艺学校才能确保这些技术不会失传。
+  claim_scope: basic_fact
+  accessed_date: null
+- evidence_id: evd-kamal-al-molk-school-002
+  field: 创作过程/学校
+  source_id: ch32-middle-east
+  source_span: L961
+  original_quote: 1905年至1906年的宪法改革之后的一段时间里，画家穆罕默德·哈法瑞（Mohammad Ghaffari, 1848—1940，也被人称为Kamal-al-Molk）成立了Kamal-al-Molk艺 术学校，并在那里招收学生学习传统手工艺，如地毯编织、镶嵌设计和木工活，同时也教授绘画和雕刻。
+  claim_scope: basic_fact
+  accessed_date: null
+- evidence_id: evd-kamal-al-molk-school-003
+  field: 创作过程/合并
+  source_id: ch32-middle-east
+  source_span: L961
+  original_quote: 穆罕默德·哈法瑞去世后，他的学校改名为工艺美术学校（the School of Arts and Crafts），并于1940年与建筑学校合并，称为德黑兰大学的美术系（the Faculty of Fine Arts）。
+  claim_scope: basic_fact
+  accessed_date: null

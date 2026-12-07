@@ -1,0 +1,46 @@
+# 证据表 · propaganda-term
+# 生成：scripts/build_evidence.py（evidence_id / source_id / source_span / original_quote 不要手改）
+# 手填：field =「<字段组>/<项目>」，claim_scope = 五级之一
+# 空 field 或空 claim_scope 视为未登记，check_evidence.py 报 E。
+schema_version: 1
+kind: evidence-table
+ku_id: terms/propaganda-term.md
+ku_type: term
+doc_id: ch19-first-world-war
+independence_group: book_ch19-first-world-war
+evidence:
+- evidence_id: evd-propaganda-term-001
+  field: 基本信息/词源
+  source_id: ch19-first-world-war
+  source_span: L70
+  original_quote: “宣传”（Propaganda）一词是拉丁语，其参考了宣传圣会中提到的信仰。
+  claim_scope: basic_fact
+  accessed_date: null
+- evidence_id: evd-propaganda-term-002
+  field: 基本信息/国内称谓
+  source_id: ch19-first-world-war
+  source_span: L70
+  original_quote: 第一次世界大战期间，宣传，在国内被称为“公共信息”，所有协约国和同盟国对“公共信息”的传播都发挥了重要作用。
+  claim_scope: basic_fact
+  accessed_date: null
+- evidence_id: evd-propaganda-term-003
+  field: 评价与研究/目的
+  source_id: ch19-first-world-war
+  source_span: L70
+  original_quote: 其目的是获得战争的支持和恐吓敌人。
+  claim_scope: basic_fact
+  accessed_date: null
+- evidence_id: evd-propaganda-term-004
+  field: 创作过程/媒介
+  source_id: ch19-first-world-war
+  source_span: L70
+  original_quote: 宣传者利用新技术，例如高速印刷、飞机、气球等生产和发布海报、报纸、杂志、明信片，甚至是邮票和信件。
+  claim_scope: basic_fact
+  accessed_date: null
+- evidence_id: evd-propaganda-term-005
+  field: 创作过程/形式
+  source_id: ch19-first-world-war
+  source_span: L70
+  original_quote: 双方都采用了一种新形式进行宣传，就是在空中散发小册子，不论是有图片的或是纯文字的，都会从一架飞机上散落在敌人的领土上空。
+  claim_scope: basic_fact
+  accessed_date: null

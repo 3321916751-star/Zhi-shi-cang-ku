@@ -1,0 +1,39 @@
+# 证据表 · douglas-dc2-at2-airliner
+# 生成：scripts/build_evidence.py（evidence_id / source_id / source_span / original_quote 不要手改）
+# 手填：field =「<字段组>/<项目>」，claim_scope = 五级之一
+# 空 field 或空 claim_scope 视为未登记，check_evidence.py 报 E。
+schema_version: 1
+kind: evidence-table
+ku_id: works/douglas-dc2-at2-airliner.md
+ku_type: work
+doc_id: ch36-asia-japan
+independence_group: book_ch36-asia-japan
+evidence:
+- evidence_id: evd-douglas-dc2-at2-airliner-001
+  field: 创作过程/进口
+  source_id: ch36-asia-japan
+  source_span: L190
+  original_quote: 1934年晚期，日本航空运输公司开始从美国进口道格拉斯DC2用以服务于商业飞机旅行。
+  claim_scope: basic_fact
+  accessed_date: null
+- evidence_id: evd-douglas-dc2-at2-airliner-002
+  field: 创作过程/启用
+  source_id: ch36-asia-japan
+  source_span: L190
+  original_quote: DC2也被称为AT-2，起初专门设计为民用航空飞机，在1937年期间，则大量使用于对中战争。
+  claim_scope: basic_fact
+  accessed_date: null
+- evidence_id: evd-douglas-dc2-at2-airliner-003
+  field: 创作过程/军用
+  source_id: ch36-asia-japan
+  source_span: L190
+  original_quote: 为了实现军用目的，日本军队在AT-2上装配了更加强大的引擎，其中用于民用的30架飞机不仅用于日本的国家航空，还用于1932年在中国东北九省建立的伪满洲政府航空运输公司。
+  claim_scope: basic_fact
+  accessed_date: null
+- evidence_id: evd-douglas-dc2-at2-airliner-004
+  field: 创作过程/用途
+  source_id: ch36-asia-japan
+  source_span: L190
+  original_quote: 相比之下，用于军事的AT-2飞机则达到300多架。
+  claim_scope: basic_fact
+  accessed_date: null

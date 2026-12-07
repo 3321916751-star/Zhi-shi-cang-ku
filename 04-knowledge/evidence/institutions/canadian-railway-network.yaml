@@ -1,0 +1,46 @@
+# 证据表 · canadian-railway-network
+# 生成：scripts/build_evidence.py（evidence_id / source_id / source_span / original_quote 不要手改）
+# 手填：field =「<字段组>/<项目>」，claim_scope = 五级之一
+# 空 field 或空 claim_scope 视为未登记，check_evidence.py 报 E。
+schema_version: 1
+kind: evidence-table
+ku_id: institutions/canadian-railway-network.md
+ku_type: institution
+doc_id: ch31-commonwealth
+independence_group: book_ch31-commonwealth
+evidence:
+- evidence_id: evd-canadian-railway-network-001
+  field: 创作过程/发展
+  source_id: ch31-commonwealth
+  source_span: L123
+  original_quote: 火车发动机和轨道机车车辆制造产业在19世纪发展良好。
+  claim_scope: basic_fact
+  accessed_date: null
+- evidence_id: evd-canadian-railway-network-002
+  field: 创作过程/创新
+  source_id: ch31-commonwealth
+  source_span: L123
+  original_quote: 加拿大公司和发明家引进了众多火车机车和车厢的创新设计。
+  claim_scope: basic_fact
+  accessed_date: null
+- evidence_id: evd-canadian-railway-network-003
+  field: 创作过程/网络
+  source_id: ch31-commonwealth
+  source_span: L123
+  original_quote: 密集的铁路建设逐 渐延伸形成了联系东西海岸的的铁路网。
+  claim_scope: basic_fact
+  accessed_date: null
+- evidence_id: evd-canadian-railway-network-004
+  field: 创作过程/线路
+  source_id: ch31-commonwealth
+  source_span: L123
+  original_quote: 该铁路网以加拿大太平洋（Canadian Pacific）——一条私人出资建设的铁路线起头，并得到了加拿大国家铁路公司（Canadian National Railroad，简称CNR）联合线路的补充。
+  claim_scope: basic_fact
+  accessed_date: null
+- evidence_id: evd-canadian-railway-network-005
+  field: 创作过程/运输
+  source_id: ch31-commonwealth
+  source_span: L123
+  original_quote: 该铁路网使各类原材料和商品得以在全国各地运输，并且可以运抵至与欧洲或美国相连的港口和铁路。
+  claim_scope: basic_fact
+  accessed_date: null

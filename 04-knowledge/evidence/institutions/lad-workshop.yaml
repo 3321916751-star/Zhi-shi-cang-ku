@@ -1,0 +1,39 @@
+# 证据表 · lad-workshop
+# 生成：scripts/build_evidence.py（evidence_id / source_id / source_span / original_quote 不要手改）
+# 手填：field =「<字段组>/<项目>」，claim_scope = 五级之一
+# 空 field 或空 claim_scope 视为未登记，check_evidence.py 报 E。
+schema_version: 1
+kind: evidence-table
+ku_id: institutions/lad-workshop.md
+ku_type: institution
+doc_id: ch25-central-eastern-europe
+independence_group: book_ch25-central-eastern-europe
+evidence:
+- evidence_id: evd-lad-workshop-001
+  field: 基本信息/成立
+  source_id: ch25-central-eastern-europe
+  source_span: L322
+  original_quote: 巴黎博览会后一年，这些教授连同其他人成立新的合作工作坊，命名为“和谐”（Lad），但是新工坊如同它的前身克拉科夫协会一样，最终都没有逃脱破产的命运。
+  claim_scope: basic_fact
+  accessed_date: null
+- evidence_id: evd-lad-workshop-002
+  field: 创作过程/产品
+  source_id: ch25-central-eastern-europe
+  source_span: L322
+  original_quote: “和谐”因其成员具有多年的经验而致力于家具、陶瓷、银器、内饰和纺织品的设计。
+  claim_scope: basic_fact
+  accessed_date: null
+- evidence_id: evd-lad-workshop-003
+  field: 创作过程/风格
+  source_id: ch25-central-eastern-europe
+  source_span: L332
+  original_quote: 他们对评论家口中的“现代民俗艺术”的表达在波兹南房间的设计中尤为显著。
+  claim_scope: basic_fact
+  accessed_date: null
+- evidence_id: evd-lad-workshop-004
+  field: 创作过程/支持
+  source_id: ch25-central-eastern-europe
+  source_span: L334
+  original_quote: 事实上，20世纪30年代，工作坊已经收到许多著名的来自国家的委托，包括位于伦敦、巴黎和其他城市的波兰大使馆的室内设计工作。
+  claim_scope: basic_fact
+  accessed_date: null

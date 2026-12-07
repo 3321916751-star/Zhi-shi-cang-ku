@@ -1,0 +1,46 @@
+# 证据表 · egypt-automotive-adoption
+# 生成：scripts/build_evidence.py（evidence_id / source_id / source_span / original_quote 不要手改）
+# 手填：field =「<字段组>/<项目>」，claim_scope = 五级之一
+# 空 field 或空 claim_scope 视为未登记，check_evidence.py 报 E。
+schema_version: 1
+kind: evidence-table
+ku_id: terms/egypt-automotive-adoption.md
+ku_type: term
+doc_id: ch32-middle-east
+independence_group: book_ch32-middle-east
+evidence:
+- evidence_id: evd-egypt-automotive-adoption-001
+  field: 创作过程/公共
+  source_id: ch32-middle-east
+  source_span: L190
+  original_quote: 现代生活不仅局限在家庭生活，还存在于公共空间，随着汽车的购买和使用，这一现象更加明显。
+  claim_scope: basic_fact
+  accessed_date: null
+- evidence_id: evd-egypt-automotive-adoption-002
+  field: 创作过程/进口
+  source_id: ch32-middle-east
+  source_span: L190
+  original_quote: 埃及自1904年起进口汽车，最初主要来自法国，制造商主要有迪昂-博通（Dion-Bouton）、标致（Peugeot）、雷诺（Renault）、庞瓦尔-勒瓦索尔（Panhard-Levassor）、克拉蒙特-巴亚德（Clement-Bayard）和德亚（Darraq）。
+  claim_scope: basic_fact
+  accessed_date: null
+- evidence_id: evd-egypt-automotive-adoption-003
+  field: 创作过程/福特
+  source_id: ch32-middle-east
+  source_span: L192
+  original_quote: 福特公司于1932年在埃及组建公司，进行汽车销售并提供售后服务，并以亚历山大港为中心向中东以及北非扩张自己的业务。
+  claim_scope: basic_fact
+  accessed_date: null
+- evidence_id: evd-egypt-automotive-adoption-004
+  field: 创作过程/道路
+  source_id: ch32-middle-east
+  source_span: L192
+  original_quote: 20世纪20年代，埃及和亚历山大港都开始着手规划新的主干道，政府开始在大城市之间的修筑公路。
+  claim_scope: basic_fact
+  accessed_date: null
+- evidence_id: evd-egypt-automotive-adoption-005
+  field: 创作过程/旅游
+  source_id: ch32-middle-east
+  source_span: L192
+  original_quote: 修筑这些道路的动力之一是方便乘坐大巴前来旅游的人们去往旅游景点。
+  claim_scope: basic_fact
+  accessed_date: null

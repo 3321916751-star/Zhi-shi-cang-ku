@@ -1,0 +1,18 @@
+# 证据表 · lionel-feininger
+# 生成：scripts/build_evidence.py（evidence_id / source_id / source_span / original_quote 不要手改）
+# 手填：field =「<字段组>/<项目>」，claim_scope = 五级之一
+# 空 field 或空 claim_scope 视为未登记，check_evidence.py 报 E。
+schema_version: 1
+kind: evidence-table
+ku_id: persons/lionel-feininger.md
+ku_type: person
+doc_id: ch21-weimar-germany
+independence_group: book_ch21-weimar-germany
+evidence:
+- evidence_id: evd-lionel-feininger-001
+  field: 创作过程/作品
+  source_id: ch21-weimar-germany
+  source_span: L132
+  original_quote: 绘有社会主义大教堂的宣言封面是由包豪斯教员里奥奈尔·法宁格（Lyonel Feininger, 1871—1956）创作的木刻版画（图21.07）。
+  claim_scope: basic_fact
+  accessed_date: null

@@ -1,0 +1,25 @@
+# 证据表 · riemann-school
+# 生成：scripts/build_evidence.py（evidence_id / source_id / source_span / original_quote 不要手改）
+# 手填：field =「<字段组>/<项目>」，claim_scope = 五级之一
+# 空 field 或空 claim_scope 视为未登记，check_evidence.py 报 E。
+schema_version: 1
+kind: evidence-table
+ku_id: institutions/riemann-school.md
+ku_type: institution
+doc_id: ch21-weimar-germany
+independence_group: book_ch21-weimar-germany
+evidence:
+- evidence_id: evd-riemann-school-001
+  field: 基本信息/性质
+  source_id: ch21-weimar-germany
+  source_span: L371
+  original_quote: Schule），它由黎曼夫妇（Albert and Klara Riemann）创办于1902年，主要开设实用美术方面的课程，包括时尚、海报设计、金属制造、舞台设计、纺织品设计、电影动画以及肖像摄影，其中最有特色的是橱窗展示，这与魏玛时期的包豪斯有显著的区别。
+  claim_scope: basic_fact
+  accessed_date: null
+- evidence_id: evd-riemann-school-002
+  field: 评价与研究/定位
+  source_id: ch21-weimar-germany
+  source_span: L371
+  original_quote: 黎曼学校并没有包豪斯和其他工艺美术学校那样的手工艺传统，所以，它不得不在非传统工艺美术的领域内发展了大量的项目，也因此，学校与制造联盟保持了紧密的联系，学生们的许多设计成果也常常被联盟收录于年鉴中。
+  claim_scope: basic_fact
+  accessed_date: null

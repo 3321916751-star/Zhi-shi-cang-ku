@@ -1,0 +1,25 @@
+# 证据表 · kioutacheia-ceramics
+# 生成：scripts/build_evidence.py（evidence_id / source_id / source_span / original_quote 不要手改）
+# 手填：field =「<字段组>/<项目>」，claim_scope = 五级之一
+# 空 field 或空 claim_scope 视为未登记，check_evidence.py 报 E。
+schema_version: 1
+kind: evidence-table
+ku_id: works/kioutacheia-ceramics.md
+ku_type: work
+doc_id: ch24-western-southern-europe
+independence_group: book_ch24-western-southern-europe
+evidence:
+- evidence_id: evd-kioutacheia-ceramics-001
+  field: 基本信息/性质
+  source_id: ch24-western-southern-europe
+  source_span: L836
+  original_quote: 这便是“屈塔希亚”（Kioutacheia）陶器的情况，他们声称他们的陶瓷制品保持着传统的希腊艺术形式。
+  claim_scope: basic_fact
+  accessed_date: null
+- evidence_id: evd-kioutacheia-ceramics-002
+  field: 创作过程/诉求
+  source_id: ch24-western-southern-europe
+  source_span: L836
+  original_quote: 那些在本土产品通过强调它们的“希腊特色”（Greekness），来制造出 于民族主义的购买冲动，从而体现了一种无形的民族精神力量。
+  claim_scope: basic_fact
+  accessed_date: null

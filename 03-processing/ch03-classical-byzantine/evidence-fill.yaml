@@ -1,0 +1,284 @@
+# 第三章证据判读表
+# 键：ku_id → evidence_id → [field, claim_scope]
+# field 必须与卡上「组/项目」逐字一致；claim_scope 取五级之一。
+# 判读顺序按 00-config/evidence-adaptation.yaml 的 claim_scope_decision_order：
+#   只给名与身份 → entity_identity_only；可核硬事实 → basic_fact；
+#   书目/图版/收藏信息 → bibliographic_fact；具名者的判断 → interpretive_claim；
+#   其余来源陈述 → source_claim。
+fill:
+  persons/archimedes.md:
+    evd-archimedes-001: [职业与生平履历/理论贡献, basic_fact]
+    evd-archimedes-002: [职业与生平履历/后世推断, interpretive_claim]
+
+  persons/ctesibius.md:
+    evd-ctesibius-001: [职业与生平履历/著作, basic_fact]
+    evd-ctesibius-002: [身份/主要角色, source_claim]
+
+  persons/hero-of-alexandria.md:
+    evd-hero-of-alexandria-001: [基本信息/生卒, basic_fact]
+    evd-hero-of-alexandria-002: [职业与生平履历/著作, basic_fact]
+    evd-hero-of-alexandria-003: [职业与生平履历/《力学》内容, basic_fact]
+    evd-hero-of-alexandria-004: [职业与生平履历/装置设想, basic_fact]
+    evd-hero-of-alexandria-005: [职业与生平履历/汽转球原理, basic_fact]
+    evd-hero-of-alexandria-006: [评价与研究/汽转球定位, interpretive_claim]
+    evd-hero-of-alexandria-007: [职业与生平履历/后世推断, interpretive_claim]
+
+  persons/philon-of-byzantium.md:
+    evd-philon-of-byzantium-001: [基本信息/身份, interpretive_claim]
+    evd-philon-of-byzantium-002: [身份/主要角色, source_claim]
+    evd-philon-of-byzantium-003: [职业与生平履历/著作, basic_fact]
+    evd-philon-of-byzantium-004: [职业与生平履历/工程范围, basic_fact]
+    evd-philon-of-byzantium-005: [身份/主要角色, source_claim]
+    evd-philon-of-byzantium-006: [职业与生平履历/水力装置, basic_fact]
+    evd-philon-of-byzantium-007: [职业与生平履历/自动装置, basic_fact]
+    evd-philon-of-byzantium-008: [职业与生平履历/方法特征, source_claim]
+    evd-philon-of-byzantium-009: [评价与研究/流传判断, source_claim]
+
+  places/byzantium.md:
+    evd-byzantium-001: [历史角色/文明地位, source_claim]
+    evd-byzantium-002: [分期归属/公元前667年, basic_fact]
+    evd-byzantium-003: [历史角色/贸易, basic_fact]
+    evd-byzantium-004: [分期归属/330年, basic_fact]
+    evd-byzantium-005: [分期归属/337年, basic_fact]
+    evd-byzantium-006: [分期归属/1453年, basic_fact]
+
+  places/rome.md:
+    evd-rome-001: [分期归属/公元2世纪, basic_fact]
+    evd-rome-002: [分期归属/公元前6世纪, basic_fact]
+    evd-rome-003: [分期归属/公元前5世纪, basic_fact]
+    evd-rome-004: [历史角色/贸易与运输, source_claim]
+    evd-rome-005: [分期归属/476年, basic_fact]
+
+  procedures/glassblowing.md:
+    evd-glassblowing-001: [基本信息/前期背景, source_claim]
+    evd-glassblowing-002: [基本信息/出现时间, basic_fact]
+    evd-glassblowing-003: [步骤/吹胀成型, basic_fact]
+    evd-glassblowing-004: [步骤/模具成型, basic_fact]
+    evd-glassblowing-005: [步骤/表面加工, basic_fact]
+    evd-glassblowing-006: [实施案例/波特兰花瓶, basic_fact]
+
+  procedures/greek-shipbuilding.md:
+    evd-greek-shipbuilding-001: [基本信息/技术水准, source_claim]
+    evd-greek-shipbuilding-002: [规则与例外/借鉴, source_claim]
+
+  procedures/greek-vase-painting.md:
+    evd-greek-vase-painting-001: [参与角色/陶艺家与画家, basic_fact]
+    evd-greek-vase-painting-002: [步骤/绘制, basic_fact]
+    evd-greek-vase-painting-003: [步骤/显色, basic_fact]
+    evd-greek-vase-painting-004: [规则与例外/黑绘与红绘, basic_fact]
+    evd-greek-vase-painting-005: [规则与例外/题材范围, basic_fact]
+    evd-greek-vase-painting-006: [基本信息/性质, source_claim]
+    evd-greek-vase-painting-007: [历史变化/功能替代, source_claim]
+    evd-greek-vase-painting-008: [历史变化/题材消退, source_claim]
+
+  procedures/roman-metalworking.md:
+    evd-roman-metalworking-001: [历史变化/军工优先, source_claim]
+    evd-roman-metalworking-002: [参与角色/生产组织, basic_fact]
+    evd-roman-metalworking-003: [实施案例/军备, basic_fact]
+    evd-roman-metalworking-004: [基本信息/产品范围, basic_fact]
+    evd-roman-metalworking-005: [基本信息/主要材料, basic_fact]
+    evd-roman-metalworking-006: [基本信息/材料分工, basic_fact]
+    evd-roman-metalworking-007: [步骤/塑模与制模, source_claim]
+    evd-roman-metalworking-008: [步骤/铸后加工, basic_fact]
+    evd-roman-metalworking-009: [规则与例外/批量生产, source_claim]
+
+  terms/banausoi.md:
+    evd-banausoi-001: [基本信息/所指范围, basic_fact]
+    evd-banausoi-002: [名称/原文名, entity_identity_only]
+    evd-banausoi-003: [释义/内部分工, source_claim]
+    evd-banausoi-004: [历史用法/社会评价, source_claim]
+    evd-banausoi-005: [历史用法/闲暇限制, source_claim]
+    evd-banausoi-006: [历史用法/柏拉图评价, interpretive_claim]
+    evd-banausoi-007: [基本信息/身份构成, basic_fact]
+    evd-banausoi-008: [释义/阶层性质, source_claim]
+    evd-banausoi-009: [历史用法/罗马态度, source_claim]
+    evd-banausoi-010: [历史用法/罗马态度, source_claim]
+    evd-banausoi-011: [概念辨析/与「艺术家」, interpretive_claim]
+    evd-banausoi-012: [来源实例/具体人物, source_claim]
+
+  terms/european-iron-age.md:
+    evd-european-iron-age-001: [基本信息/铁器进入, basic_fact]
+    evd-european-iron-age-002: [基本信息/分期依据, basic_fact]
+    evd-european-iron-age-003: [释义/5世纪时的范围, basic_fact]
+    evd-european-iron-age-004: [释义/罗马时期（地域义）, basic_fact]
+    evd-european-iron-age-005: [来源实例/北欧物质文化, basic_fact]
+
+  terms/greek-alphabet.md:
+    evd-greek-alphabet-001: [历史用法/读写水平, source_claim]
+    evd-greek-alphabet-002: [基本信息/系统性质, source_claim]
+    evd-greek-alphabet-003: [基本信息/来源, basic_fact]
+    evd-greek-alphabet-004: [释义/关键改造, basic_fact]
+    evd-greek-alphabet-005: [历史用法/石刻形态, source_claim]
+    evd-greek-alphabet-006: [概念辨析/「率先使用拉丁字母」, source_claim]
+    evd-greek-alphabet-007: [历史用法/书写载体, basic_fact]
+    evd-greek-alphabet-008: [来源实例/图版, bibliographic_fact]
+
+  terms/greek-public-statuary.md:
+    evd-greek-public-statuary-001: [历史用法/图像与文本, source_claim]
+    evd-greek-public-statuary-002: [基本信息/时期, basic_fact]
+    evd-greek-public-statuary-003: [历史用法/作家使用, basic_fact]
+    evd-greek-public-statuary-004: [历史用法/制作方式不明, source_claim]
+    evd-greek-public-statuary-005: [基本信息/载体, basic_fact]
+    evd-greek-public-statuary-006: [释义/形象特征, source_claim]
+    evd-greek-public-statuary-007: [概念辨析/与商店标示牌, source_claim]
+    evd-greek-public-statuary-008: [释义/功能, interpretive_claim]
+
+  terms/hallstatt-culture.md:
+    evd-hallstatt-culture-001: [基本信息/地点, basic_fact]
+    evd-hallstatt-culture-002: [释义/材料, basic_fact]
+
+  terms/invention.md:
+    evd-invention-001: [基本信息/提出者, source_claim]
+    evd-invention-002: [基本信息/出现条件, source_claim]
+    evd-invention-003: [基本信息/定义, source_claim]
+    evd-invention-004: [释义/与工程设计, source_claim]
+    evd-invention-005: [历史用法/罗马的投入方向, source_claim]
+    evd-invention-006: [历史用法/理论分离, interpretive_claim]
+    evd-invention-007: [历史用法/设计研究的前身, interpretive_claim]
+    evd-invention-008: [评价与研究/本章的反讽判断, interpretive_claim]
+
+  terms/la-tene-culture.md:
+    evd-la-tene-culture-001: [基本信息/年代, basic_fact]
+    evd-la-tene-culture-002: [基本信息/分布, basic_fact]
+    evd-la-tene-culture-003: [基本信息/族群, basic_fact]
+    evd-la-tene-culture-004: [释义/对外贸易, basic_fact]
+
+  terms/libelli.md:
+    evd-libelli-001: [基本信息/性质, source_claim]
+    evd-libelli-002: [基本信息/类比, source_claim]
+    evd-libelli-003: [释义/内容类型, basic_fact]
+    evd-libelli-004: [历史用法/书写, basic_fact]
+    evd-libelli-005: [历史用法/庞贝实例, basic_fact]
+    evd-libelli-006: [评价与研究/传播局限, interpretive_claim]
+
+  terms/migration-period.md:
+    evd-migration-period-001: [名称/别名, entity_identity_only]
+    evd-migration-period-002: [来源实例/斯堪的纳维亚, basic_fact]
+    evd-migration-period-003: [释义/参与者, basic_fact]
+    evd-migration-period-004: [基本信息/时间, basic_fact]
+    evd-migration-period-005: [释义/结果, source_claim]
+    evd-migration-period-006: [基本信息/分期关系, basic_fact]
+    evd-migration-period-007: [来源实例/铁器, basic_fact]
+    evd-migration-period-008: [来源实例/玻璃, basic_fact]
+    evd-migration-period-009: [评价与研究/发展局限, interpretive_claim]
+
+  terms/ordinator.md:
+    evd-ordinator-001: [历史用法/字形来源, basic_fact]
+    evd-ordinator-002: [名称/原文名, entity_identity_only]
+
+  terms/roman-alphabet.md:
+    evd-roman-alphabet-001: [历史用法/希腊遗产, source_claim]
+    evd-roman-alphabet-002: [基本信息/来源, basic_fact]
+    evd-roman-alphabet-003: [基本信息/传播中介, basic_fact]
+    evd-roman-alphabet-004: [基本信息/用途, basic_fact]
+    evd-roman-alphabet-005: [基本信息/字母数（古罗马）, basic_fact]
+    evd-roman-alphabet-006: [基本信息/字母数（中世纪）, basic_fact]
+
+  terms/roman-capitals.md:
+    evd-roman-capitals-001: [历史用法/碑文功能, source_claim]
+    evd-roman-capitals-002: [释义/碑铭字体, basic_fact]
+    evd-roman-capitals-003: [历史用法/制作分工, basic_fact]
+    evd-roman-capitals-004: [历史用法/形式评价, interpretive_claim]
+    evd-roman-capitals-005: [来源实例/图3.06, bibliographic_fact]
+    evd-roman-capitals-006: [来源实例/图3.07, bibliographic_fact]
+    evd-roman-capitals-007: [基本信息/时代, basic_fact]
+    evd-roman-capitals-008: [历史用法/碑文特征, source_claim]
+    evd-roman-capitals-009: [名称/分类, entity_identity_only]
+    evd-roman-capitals-010: [基本信息/出现场合, basic_fact]
+
+  terms/roman-furniture.md:
+    evd-roman-furniture-001: [基本信息/总体判断, interpretive_claim]
+    evd-roman-furniture-002: [释义/原因, interpretive_claim]
+    evd-roman-furniture-003: [来源实例/富人长沙发, basic_fact]
+    evd-roman-furniture-004: [来源实例/克尔利斯椅（sella curulis）, basic_fact]
+
+  terms/roman-law.md:
+    evd-roman-law-001: [基本信息/性质, source_claim]
+    evd-roman-law-002: [基本信息/经济角色, interpretive_claim]
+    evd-roman-law-003: [释义/对商贩, source_claim]
+    evd-roman-law-004: [历史用法/与贸易区, source_claim]
+    evd-roman-law-005: [历史用法/贸易的社会地位, source_claim]
+
+  terms/roman-shop-signs.md:
+    evd-roman-shop-signs-001: [评价与研究/本章定位, source_claim]
+    evd-roman-shop-signs-002: [基本信息/性质, source_claim]
+    evd-roman-shop-signs-003: [历史用法/街道命名, basic_fact]
+    evd-roman-shop-signs-004: [释义/象征功能, source_claim]
+    evd-roman-shop-signs-005: [释义/符号约定, basic_fact]
+    evd-roman-shop-signs-006: [释义/制作分工, source_claim]
+    evd-roman-shop-signs-007: [基本信息/分布, basic_fact]
+    evd-roman-shop-signs-008: [基本信息/载体, basic_fact]
+    evd-roman-shop-signs-009: [来源实例/酒馆标识, basic_fact]
+    evd-roman-shop-signs-010: [来源实例/赫库兰尼姆鞋匠标识, basic_fact]
+    evd-roman-shop-signs-011: [基本信息/载体, basic_fact]
+    evd-roman-shop-signs-012: [历史用法/直观读法, source_claim]
+    evd-roman-shop-signs-013: [历史用法/叙事策略, source_claim]
+    evd-roman-shop-signs-014: [历史用法/叙事例证, interpretive_claim]
+
+  terms/siege-machinery.md:
+    evd-siege-machinery-001: [基本信息/使用者, source_claim]
+    evd-siege-machinery-002: [来源实例/龟盾攻城车（tortoise）, basic_fact]
+    evd-siege-machinery-003: [历史用法/攻城槌的来源, basic_fact]
+    evd-siege-machinery-004: [来源实例/床弩炮（ballista）, basic_fact]
+    evd-siege-machinery-005: [评价与研究/本章判断, interpretive_claim]
+
+  terms/star-and-crescent.md:
+    evd-star-and-crescent-001: [基本信息/图形, basic_fact]
+    evd-star-and-crescent-002: [历史用法/历史追溯, source_claim]
+    evd-star-and-crescent-003: [历史用法/前例, basic_fact]
+
+  terms/uncials.md:
+    evd-uncials-001: [基本信息/出现年代, basic_fact]
+    evd-uncials-002: [历史用法/主要载体, basic_fact]
+
+  works/aeolipile.md:
+    evd-aeolipile-001: [基本信息/类别, basic_fact]
+    evd-aeolipile-002: [创作过程/工作原理, basic_fact]
+    evd-aeolipile-003: [评价与研究/技术史定位, interpretive_claim]
+    evd-aeolipile-004: [创作者/设计者, basic_fact]
+
+  works/crosby-garrett-helmet.md:
+    evd-crosby-garrett-helmet-001: [评价与研究/本章评价, source_claim]
+    evd-crosby-garrett-helmet-002: [创作过程/面甲, basic_fact]
+
+  works/gundestrup-cauldron.md:
+    evd-gundestrup-cauldron-001: [评价与研究/本章定位, source_claim]
+    evd-gundestrup-cauldron-002: [创作过程/结构, basic_fact]
+
+  works/klismos.md:
+    evd-klismos-001: [评价与研究/与埃及家具, source_claim]
+    evd-klismos-002: [基本信息/文化归属, basic_fact]
+    evd-klismos-003: [题名/原文拼写, entity_identity_only]
+    evd-klismos-004: [基本信息/型式年代, basic_fact]
+    evd-klismos-005: [基本信息/使用场合, source_claim]
+    evd-klismos-006: [创作过程/结构, basic_fact]
+    evd-klismos-007: [创作过程/设计原则, source_claim]
+    evd-klismos-008: [创作过程/与叙事的关系, interpretive_claim]
+    evd-klismos-009: [基本信息/类别, source_claim]
+    evd-klismos-010: [评价与研究/与埃及家具, source_claim]
+    evd-klismos-011: [评价与研究/设计史地位, interpretive_claim]
+    evd-klismos-012: [题名/图版, bibliographic_fact]
+
+  works/kylix.md:
+    evd-kylix-001: [评价与研究/图版用途, source_claim]
+    evd-kylix-002: [创作过程/绘制方式, source_claim]
+    evd-kylix-003: [基本信息/器形, basic_fact]
+    evd-kylix-004: [创作者/署名惯例, source_claim]
+    evd-kylix-005: [基本信息/年代, basic_fact]
+    evd-kylix-006: [版本与存世/收藏, bibliographic_fact]
+
+  works/parthenon.md:
+    evd-parthenon-001: [评价与研究/艺术地位, source_claim]
+    evd-parthenon-002: [创作过程/设计原则, source_claim]
+
+  works/portland-vase.md:
+    evd-portland-vase-001: [评价与研究/与希腊陶器对比, source_claim]
+    evd-portland-vase-002: [基本信息/材质, basic_fact]
+    evd-portland-vase-003: [基本信息/年代（题注）, bibliographic_fact]
+    evd-portland-vase-004: [评价与研究/题材判断, interpretive_claim]
+    evd-portland-vase-005: [评价与研究/与罗马趣味, interpretive_claim]
+
+  works/water-mill.md:
+    evd-water-mill-001: [评价与研究/与希腊对比, source_claim]
+    evd-water-mill-002: [基本信息/应用年代, basic_fact]
+    evd-water-mill-003: [版本与存世/文献最早提及, basic_fact]

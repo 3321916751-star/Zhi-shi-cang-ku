@@ -1,0 +1,25 @@
+# 证据表 · cretan-seal
+# 生成：scripts/build_evidence.py（evidence_id / source_id / source_span / original_quote 不要手改）
+# 手填：field =「<字段组>/<项目>」，claim_scope = 五级之一
+# 空 field 或空 claim_scope 视为未登记，check_evidence.py 报 E。
+schema_version: 1
+kind: evidence-table
+ku_id: works/cretan-seal.md
+ku_type: work
+doc_id: ch02-early-civilizations
+independence_group: book_ch02-early-civilizations
+evidence:
+- evidence_id: evd-cretan-seal-001
+  field: 题名/中文名
+  source_id: ch02-early-civilizations
+  source_span: L171
+  original_quote: 印章雕刻也是克里特工匠们的一个主要技能。
+  claim_scope: basic_fact
+  accessed_date: null
+- evidence_id: evd-cretan-seal-002
+  field: 基本信息/材质
+  source_id: ch02-early-civilizations
+  source_span: L171
+  original_quote: 他们采用碧玉和水晶等硬石来制作印章，上面刻有抽象图案以及关于人类、动物和以埃及人或黎凡特人（Levantine）为原型创造 的精细神兽图像。
+  claim_scope: basic_fact
+  accessed_date: null

@@ -1,0 +1,46 @@
+# 证据表 · turkey-five-year-plans
+# 生成：scripts/build_evidence.py（evidence_id / source_id / source_span / original_quote 不要手改）
+# 手填：field =「<字段组>/<项目>」，claim_scope = 五级之一
+# 空 field 或空 claim_scope 视为未登记，check_evidence.py 报 E。
+schema_version: 1
+kind: evidence-table
+ku_id: events/turkey-five-year-plans.md
+ku_type: event
+doc_id: ch32-middle-east
+independence_group: book_ch32-middle-east
+evidence:
+- evidence_id: evd-turkey-five-year-plans-001
+  field: 创作过程/参照
+  source_id: ch32-middle-east
+  source_span: L61
+  original_quote: 尽管20世纪30年代期间，土耳其成为德国的主要贸易伙伴，阿塔图尔克仍参照苏联的经验实施了经济发展五年计划。
+  claim_scope: basic_fact
+  accessed_date: null
+- evidence_id: evd-turkey-five-year-plans-002
+  field: 创作过程/倾向
+  source_id: ch32-middle-east
+  source_span: L61
+  original_quote: 30年代由土耳其政府实施的这两项经济计划都更倾向于工业，而非农业。
+  claim_scope: basic_fact
+  accessed_date: null
+- evidence_id: evd-turkey-five-year-plans-003
+  field: 创作过程/首期
+  source_id: ch32-middle-east
+  source_span: L61
+  original_quote: 与苏联将重工业放在首位不同的是，土耳其的第一个五年计划的重点落在日用品生产领域，当然重工业领域也备受关注。
+  claim_scope: basic_fact
+  accessed_date: null
+- evidence_id: evd-turkey-five-year-plans-004
+  field: 创作过程/赫梯
+  source_id: ch32-middle-east
+  source_span: L61
+  original_quote: 这些计划大多由赫梯银行（Etibank）实行，该银行活跃于矿产和石油勘探、电力设施、煤矿开采等领域。
+  claim_scope: basic_fact
+  accessed_date: null
+- evidence_id: evd-turkey-five-year-plans-005
+  field: 创作过程/二期
+  source_id: ch32-middle-east
+  source_span: L61
+  original_quote: 土耳其的第二个五年计划则更多关注重资本行业，如采矿、电力、港口及重型机械等。
+  claim_scope: basic_fact
+  accessed_date: null

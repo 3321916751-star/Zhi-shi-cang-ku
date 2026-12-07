@@ -1,0 +1,32 @@
+# 证据表 · ac-journal
+# 生成：scripts/build_evidence.py（evidence_id / source_id / source_span / original_quote 不要手改）
+# 手填：field =「<字段组>/<项目>」，claim_scope = 五级之一
+# 空 field 或空 claim_scope 视为未登记，check_evidence.py 报 E。
+schema_version: 1
+kind: evidence-table
+ku_id: publications/ac-journal.md
+ku_type: publication
+doc_id: ch24-western-southern-europe
+independence_group: book_ch24-western-southern-europe
+evidence:
+- evidence_id: evd-ac-journal-001
+  field: 基本信息/出版
+  source_id: ch24-western-southern-europe
+  source_span: L707
+  original_quote: '1931 年至 1937 年，GATEPAC 出版了一本重要杂志：《A.C.: 当代活动文献》（A.C.: Documentos de Actividad Contemporánea）。'
+  claim_scope: basic_fact
+  accessed_date: null
+- evidence_id: evd-ac-journal-002
+  field: 创作过程/立场
+  source_id: ch24-western-southern-europe
+  source_span: L707
+  original_quote: 这本杂志通过提倡建筑和设计领域最新的理性主义趋势来表现第二共和国焕然一新的开放性。
+  claim_scope: basic_fact
+  accessed_date: null
+- evidence_id: evd-ac-journal-003
+  field: 创作过程/形式
+  source_id: ch24-western-southern-europe
+  source_span: L707
+  original_quote: 这本杂志具有当代的形式，以大量精彩的照片和照片组合为特色，其原型是德国的《新法兰克福》（Das Neue Frankfurt），《新法兰克福》也提倡在建筑、设计和城市规划领域广泛地使用现代方法。
+  claim_scope: basic_fact
+  accessed_date: null

@@ -1,0 +1,46 @@
+# 证据表 · vienna-secession
+# 生成：scripts/build_evidence.py（evidence_id / source_id / source_span / original_quote 不要手改）
+# 手填：field =「<字段组>/<项目>」，claim_scope = 五级之一
+# 空 field 或空 claim_scope 视为未登记，check_evidence.py 报 E。
+schema_version: 1
+kind: evidence-table
+ku_id: institutions/vienna-secession.md
+ku_type: institution
+doc_id: ch12-art-nouveau
+independence_group: book_ch12-art-nouveau
+evidence:
+- evidence_id: evd-vienna-secession-001
+  field: 题名/中文名
+  source_id: ch12-art-nouveau
+  source_span: L451
+  original_quote: 在这两个城市中，维也纳通过“分离派”的成立获得了最多的声名，一群艺术家、建筑师和设计师“维也纳美术家协会”（Genossenschaft bildener Künstler Wiens）成员在1897年进行了一次起义，占领维也纳唯一的现代艺术展览场所——“艺术家博物馆”（Künstlerhaus）。
+  claim_scope: basic_fact
+  accessed_date: null
+- evidence_id: evd-vienna-secession-002
+  field: 基本信息/领导者
+  source_id: ch12-art-nouveau
+  source_span: L451
+  original_quote: 起义是由画家古斯塔夫·克里姆特（Gustav Klimt, 1862—1918年）领导的，该组织的关键成员是建筑师约瑟夫·玛利亚·奥布里兹（Joseph Maria Olbrich），约瑟夫·霍夫曼（Joseph Hofmann, 1870—1956年）以及艺术家卡拉曼·穆萨（Koloman Moser, 1868—1918年）。
+  claim_scope: basic_fact
+  accessed_date: null
+- evidence_id: evd-vienna-secession-003
+  field: 基本信息/关键成员
+  source_id: ch12-art-nouveau
+  source_span: L451
+  original_quote: 约瑟夫·玛利亚·奥布里兹随后受恩斯特·路德维希大公召唤去了达姆施塔特，他们一起组成了一个为举行 展览的新组织，并称之为“分离派”（Secession）。
+  claim_scope: basic_fact
+  accessed_date: null
+- evidence_id: evd-vienna-secession-004
+  field: 创作过程/格言
+  source_id: ch12-art-nouveau
+  source_span: L451
+  original_quote: 它的格言是“每个时代有它自己的艺术，艺术有它的自由”（Der Zeit ihre Kunst-der Kunst ihre Freiheit）。
+  claim_scope: source_claim
+  accessed_date: null
+- evidence_id: evd-vienna-secession-005
+  field: 创作过程/展览
+  source_id: ch12-art-nouveau
+  source_span: L459
+  original_quote: 在1898至1905年间，“分离派”组织了超过20场展览，这将范围广泛的国内和国外艺术、建筑和设计带入维也纳公众的关注之中。
+  claim_scope: basic_fact
+  accessed_date: null

@@ -1,0 +1,32 @@
+# 证据表 · pander
+# 生成：scripts/build_evidence.py（evidence_id / source_id / source_span / original_quote 不要手改）
+# 手填：field =「<字段组>/<项目>」，claim_scope = 五级之一
+# 空 field 或空 claim_scope 视为未登记，check_evidence.py 报 E。
+schema_version: 1
+kind: evidence-table
+ku_id: institutions/pander.md
+ku_type: institution
+doc_id: ch24-western-southern-europe
+independence_group: book_ch24-western-southern-europe
+evidence:
+- evidence_id: evd-pander-001
+  field: 创作过程/业务
+  source_id: ch24-western-southern-europe
+  source_span: L75
+  original_quote: 潘德尔专注于造价昂贵的工程，并提供全套服务。
+  claim_scope: basic_fact
+  accessed_date: null
+- evidence_id: evd-pander-002
+  field: 创作过程/现代设计
+  source_id: ch24-western-southern-europe
+  source_span: L77
+  original_quote: 1911年开始，潘德尔就成为荷兰第一家聘请现代风格设计师的家具公司，此前这些设计师主要从事大型项目如远洋客轮的家具设计。
+  claim_scope: basic_fact
+  accessed_date: null
+- evidence_id: evd-pander-003
+  field: 创作过程/推广
+  source_id: ch24-western-southern-europe
+  source_span: L77
+  original_quote: 潘德尔公司对沃达的室内设计作品进行了广泛宣传，并在他们的展厅和企业杂志《居家》（Thuis）上进行展示。
+  claim_scope: basic_fact
+  accessed_date: null

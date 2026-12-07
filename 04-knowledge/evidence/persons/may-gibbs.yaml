@@ -1,0 +1,32 @@
+# 证据表 · may-gibbs
+# 生成：scripts/build_evidence.py（evidence_id / source_id / source_span / original_quote 不要手改）
+# 手填：field =「<字段组>/<项目>」，claim_scope = 五级之一
+# 空 field 或空 claim_scope 视为未登记，check_evidence.py 报 E。
+schema_version: 1
+kind: evidence-table
+ku_id: persons/may-gibbs.md
+ku_type: person
+doc_id: ch31-commonwealth
+independence_group: book_ch31-commonwealth
+evidence:
+- evidence_id: evd-may-gibbs-001
+  field: 创作过程/塑造
+  source_id: ch31-commonwealth
+  source_span: L511
+  original_quote: 另一位女性封面艺术家是梅·吉布斯（May Gibbs, 1877—1969），她是一名插画师、漫画家、儿童书作者和连环画艺术家，她塑造了著名的桉树坚果宝宝，也叫作“丛林宝宝”（bush babies）或“丛林仙子”（bush babies），还有连环漫画《围兜和泡泡》（Bib and Bub）。
+  claim_scope: basic_fact
+  accessed_date: null
+- evidence_id: evd-may-gibbs-002
+  field: 创作过程/形象
+  source_id: ch31-commonwealth
+  source_span: L511
+  original_quote: 桉树坚果宝宝是一个穿着花朵服装，戴着坚果帽子，披着树叶的小胖娃娃，是吉布斯的几本儿童书以及其他杂志封面的主角。
+  claim_scope: basic_fact
+  accessed_date: null
+- evidence_id: evd-may-gibbs-003
+  field: 创作过程/封面
+  source_id: ch31-commonwealth
+  source_span: L513
+  original_quote: 以往的杂志封面总在人们的意料之中，通常是对乡村生活、运动和一些男性化活动的描绘，如今被梅·吉布斯独特的桉树坚果宝宝封面设计打破了；还有同时也为《公报》绘制漫画的多萝西·弗莱伊（Dorothy Fry, 1891—约1953）笔下的儿童；以及悉尼·乌尔·史密斯创作的各种优雅柔美的女性画像封面，尤其表现在1914年的“理想家园号”（Ideal Homes Number）这一期中。
+  claim_scope: basic_fact
+  accessed_date: null

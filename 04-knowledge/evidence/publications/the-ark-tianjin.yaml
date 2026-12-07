@@ -1,0 +1,18 @@
+# 证据表 · the-ark-tianjin
+# 生成：scripts/build_evidence.py（evidence_id / source_id / source_span / original_quote 不要手改）
+# 手填：field =「<字段组>/<项目>」，claim_scope = 五级之一
+# 空 field 或空 claim_scope 视为未登记，check_evidence.py 报 E。
+schema_version: 1
+kind: evidence-table
+ku_id: publications/the-ark-tianjin.md
+ku_type: publication
+doc_id: ch35-asia-china-siam
+independence_group: book_ch35-asia-china-siam
+evidence:
+- evidence_id: evd-the-ark-tianjin-001
+  field: 创作过程/报头
+  source_id: ch35-asia-china-siam
+  source_span: L246
+  original_quote: 《方舟》（The Ark）也许是其中最生动有趣的民族出版物，这本杂志自1934年出现，至1937年日本侵华后停刊，其出版地天津是一个长期受国外影响的条约港。杂志的报头采用了以细黑体为特征的德国新字体，而非传统的手写书体、装饰艺术或构成主义风格的字体。
+  claim_scope: basic_fact
+  accessed_date: null

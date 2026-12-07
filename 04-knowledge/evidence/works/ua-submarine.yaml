@@ -1,0 +1,18 @@
+# 证据表 · ua-submarine
+# 生成：scripts/build_evidence.py（evidence_id / source_id / source_span / original_quote 不要手改）
+# 手填：field =「<字段组>/<项目>」，claim_scope = 五级之一
+# 空 field 或空 claim_scope 视为未登记，check_evidence.py 报 E。
+schema_version: 1
+kind: evidence-table
+ku_id: works/ua-submarine.md
+ku_type: work
+doc_id: ch19-first-world-war
+independence_group: book_ch19-first-world-war
+evidence:
+- evidence_id: evd-ua-submarine-001
+  field: 基本信息/年份
+  source_id: ch19-first-world-war
+  source_span: L25
+  original_quote: 1916年，德国设计师生产了更大、行驶距离更远的UA潜艇，这艘潜艇配有甲板枪，可以装载19枚鱼雷，不过这些潜艇在战争结束之前很少投入使用。
+  claim_scope: basic_fact
+  accessed_date: null

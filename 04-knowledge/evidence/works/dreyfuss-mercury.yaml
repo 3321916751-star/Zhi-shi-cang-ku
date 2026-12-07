@@ -1,0 +1,32 @@
+# 证据表 · dreyfuss-mercury
+# 生成：scripts/build_evidence.py（evidence_id / source_id / source_span / original_quote 不要手改）
+# 手填：field =「<字段组>/<项目>」，claim_scope = 五级之一
+# 空 field 或空 claim_scope 视为未登记，check_evidence.py 报 E。
+schema_version: 1
+kind: evidence-table
+ku_id: works/dreyfuss-mercury.md
+ku_type: work
+doc_id: ch28-united-states
+independence_group: book_ch28-united-states
+evidence:
+- evidence_id: evd-dreyfuss-mercury-001
+  field: 创作过程/缘起
+  source_id: ch28-united-states
+  source_span: L604
+  original_quote: 亨利·德雷夫斯的第一个火车设计项目来自纽约中心铁路，他们1936年雇佣德雷夫斯事务所设计“墨丘利”号火车，这是一辆往返克利夫兰和底特律之间的25年的火车。
+  claim_scope: basic_fact
+  accessed_date: null
+- evidence_id: evd-dreyfuss-mercury-002
+  field: 创作过程/缘起
+  source_id: ch28-united-states
+  source_span: L604
+  original_quote: 最初考虑要设计一辆新火车几乎导致这个项目被取消，但德雷夫斯提出了一个方案，通过重新设计现有车身可以大大削减开支，挽救了这个项目。
+  claim_scope: basic_fact
+  accessed_date: null
+- evidence_id: evd-dreyfuss-mercury-003
+  field: 创作过程/首创
+  source_id: ch28-united-states
+  source_span: L604
+  original_quote: M-10000的设计和“伯灵顿和风”列车的设计都包括分开的 外观和内饰，而德雷夫斯为“墨丘利”火车所做的设计中，首次由同一设计师对外观和内饰进行统一设计。
+  claim_scope: basic_fact
+  accessed_date: null

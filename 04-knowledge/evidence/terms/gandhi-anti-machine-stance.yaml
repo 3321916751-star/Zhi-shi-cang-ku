@@ -1,0 +1,18 @@
+# 证据表 · gandhi-anti-machine-stance
+# 生成：scripts/build_evidence.py（evidence_id / source_id / source_span / original_quote 不要手改）
+# 手填：field =「<字段组>/<项目>」，claim_scope = 五级之一
+# 空 field 或空 claim_scope 视为未登记，check_evidence.py 报 E。
+schema_version: 1
+kind: evidence-table
+ku_id: terms/gandhi-anti-machine-stance.md
+ku_type: term
+doc_id: ch34-asia-india-burma
+independence_group: book_ch34-asia-india-burma
+evidence:
+- evidence_id: evd-gandhi-anti-machine-stance-001
+  field: 创作过程/悲观
+  source_id: ch34-asia-india-burma
+  source_span: L99
+  original_quote: 追随着拉斯金的脚步， 他对现代生活中对物质及技术的依赖性持有悲观的看法，在对待机器的态度上，他有着激烈的反抗态度，这一态度令他对机制产品及生产工厂都极为厌恶，但他也曾表态，可能的话，铁路会是他出行时的优选方案。
+  claim_scope: basic_fact
+  accessed_date: null

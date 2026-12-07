@@ -1,0 +1,25 @@
+# 证据表 · fleuron-society
+# 生成：scripts/build_evidence.py（evidence_id / source_id / source_span / original_quote 不要手改）
+# 手填：field =「<字段组>/<项目>」，claim_scope = 五级之一
+# 空 field 或空 claim_scope 视为未登记，check_evidence.py 报 E。
+schema_version: 1
+kind: evidence-table
+ku_id: institutions/fleuron-society.md
+ku_type: institution
+doc_id: ch23-britain
+independence_group: book_ch23-britain
+evidence:
+- evidence_id: evd-fleuron-society-001
+  field: 基本信息/成立
+  source_id: ch23-britain
+  source_span: L343
+  original_quote: 1922年，莫里森成为装饰协会（Fleuron Society）的创立者成员之一，该协会旨在发行印本，并使其手印本具有同样的品 质。
+  claim_scope: basic_fact
+  accessed_date: null
+- evidence_id: evd-fleuron-society-002
+  field: 评价与研究/定位
+  source_id: ch23-britain
+  source_span: L343
+  original_quote: 当时的加盟创始人有奥利弗·西蒙（Oliver Simon, 1895—1956）、弗朗西斯·梅内尔（Francis Meynell, 1891—1975）和伯纳德·纽迪吉特（Bernard Newdigate, 1869—1944），这些成员都在接受新的设计和印刷标准方面非常积极，早期都一直致力于推动19世纪私人出版社活动向现代商业印刷发展。
+  claim_scope: basic_fact
+  accessed_date: null

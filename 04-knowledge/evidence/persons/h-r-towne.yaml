@@ -1,0 +1,32 @@
+# 证据表 · h-r-towne
+# 生成：scripts/build_evidence.py（evidence_id / source_id / source_span / original_quote 不要手改）
+# 手填：field =「<字段组>/<项目>」，claim_scope = 五级之一
+# 空 field 或空 claim_scope 视为未登记，check_evidence.py 报 E。
+schema_version: 1
+kind: evidence-table
+ku_id: persons/h-r-towne.md
+ku_type: person
+doc_id: ch13-united-states
+independence_group: book_ch13-united-states
+evidence:
+- evidence_id: evd-h-r-towne-001
+  field: 题名/中文名
+  source_id: ch13-united-states
+  source_span: L390
+  original_quote: H.R.唐恩（H.R.Towne,1844—1924年）在生产工程的发展上起了很大作用。
+  claim_scope: basic_fact
+  accessed_date: null
+- evidence_id: evd-h-r-towne-002
+  field: 创作过程/生产工程
+  source_id: ch13-united-states
+  source_span: L390
+  original_quote: 生产工程结合工程与管理的知识，其目的之一是将许多产品同时进行高效生产。
+  claim_scope: basic_fact
+  accessed_date: null
+- evidence_id: evd-h-r-towne-003
+  field: 创作过程/工厂转型
+  source_id: ch13-united-states
+  source_span: L390
+  original_quote: 唐恩在1868年左右将为生产莱纳斯·耶鲁（LinusYale）的杠杆锁而建立的工厂转型，专门生产电动升降机、测试机以及唐恩制造公司后来专门生产的起重机。
+  claim_scope: basic_fact
+  accessed_date: null

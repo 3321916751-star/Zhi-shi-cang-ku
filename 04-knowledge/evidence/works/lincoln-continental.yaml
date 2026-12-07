@@ -1,0 +1,39 @@
+# 证据表 · lincoln-continental
+# 生成：scripts/build_evidence.py（evidence_id / source_id / source_span / original_quote 不要手改）
+# 手填：field =「<字段组>/<项目>」，claim_scope = 五级之一
+# 空 field 或空 claim_scope 视为未登记，check_evidence.py 报 E。
+schema_version: 1
+kind: evidence-table
+ku_id: works/lincoln-continental.md
+ku_type: work
+doc_id: ch28-united-states
+independence_group: book_ch28-united-states
+evidence:
+- evidence_id: evd-lincoln-continental-001
+  field: 创作过程/缘起
+  source_id: ch28-united-states
+  source_span: L498
+  original_quote: 最初按照埃德塞尔·福特的要求，“和风”汽车要按照他自用的需求定制，后来吸引到足够的注意，1939年作为限量版投产。
+  claim_scope: basic_fact
+  accessed_date: null
+- evidence_id: evd-lincoln-continental-002
+  field: 创作过程/命名
+  source_id: ch28-united-states
+  source_span: L498
+  original_quote: 埃德塞尔非常赞赏欧洲的豪华汽车，因此起名为“大陆”，并且他从一趟欧洲旅行中绘制了草图，根据这张草图造型部制作了这款汽车的初始油泥模型。
+  claim_scope: basic_fact
+  accessed_date: null
+- evidence_id: evd-lincoln-continental-003
+  field: 创作过程/造型
+  source_id: ch28-united-states
+  source_span: L498
+  original_quote: “大陆”车比它的竞争车型长而矮，并且它伸出的引擎罩、曲线形富有雕塑感的车身以及后面的轮胎基座，也别具一格，这款车成为了其他制造商竞相模仿的时尚标志。
+  claim_scope: basic_fact
+  accessed_date: null
+- evidence_id: evd-lincoln-continental-004
+  field: 创作过程/制造
+  source_id: ch28-united-states
+  source_span: L498
+  original_quote: “大陆”车不像其他大批量制造的福特汽车，它是一款定制车，几乎完全由手工打造，尽管它的车身安装在 调整后的“和风”底盘上。
+  claim_scope: basic_fact
+  accessed_date: null

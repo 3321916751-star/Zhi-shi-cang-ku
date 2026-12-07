@@ -1,0 +1,25 @@
+# 证据表 · japan-only-industrialized-asia
+# 生成：scripts/build_evidence.py（evidence_id / source_id / source_span / original_quote 不要手改）
+# 手填：field =「<字段组>/<项目>」，claim_scope = 五级之一
+# 空 field 或空 claim_scope 视为未登记，check_evidence.py 报 E。
+schema_version: 1
+kind: evidence-table
+ku_id: terms/japan-only-industrialized-asia.md
+ku_type: term
+doc_id: ch36-asia-japan
+independence_group: book_ch36-asia-japan
+evidence:
+- evidence_id: evd-japan-only-industrialized-asia-001
+  field: 创作过程/日本
+  source_id: ch36-asia-japan
+  source_span: L9
+  original_quote: 直到二战结束甚至更长的时期内，日本都是唯一拥有工业化政策的亚洲国家。
+  claim_scope: basic_fact
+  accessed_date: null
+- evidence_id: evd-japan-only-industrialized-asia-002
+  field: 创作过程/中国
+  source_id: ch36-asia-japan
+  source_span: L9
+  original_quote: 被英国、法国和荷兰殖民了大片领土的中国实际上没有任何竞争力，它由于政治局势和薄弱的经济基础，工业化发展缓慢。
+  claim_scope: basic_fact
+  accessed_date: null

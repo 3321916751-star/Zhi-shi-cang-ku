@@ -1,0 +1,32 @@
+# 证据表 · teresa-zarnower
+# 生成：scripts/build_evidence.py（evidence_id / source_id / source_span / original_quote 不要手改）
+# 手填：field =「<字段组>/<项目>」，claim_scope = 五级之一
+# 空 field 或空 claim_scope 视为未登记，check_evidence.py 报 E。
+schema_version: 1
+kind: evidence-table
+ku_id: persons/teresa-zarnower.md
+ku_type: person
+doc_id: ch25-central-eastern-europe
+independence_group: book_ch25-central-eastern-europe
+evidence:
+- evidence_id: evd-teresa-zarnower-001
+  field: 基本信息/身份
+  source_id: ch25-central-eastern-europe
+  source_span: L447
+  original_quote: 阿诺尔是摄影师、艺术家、设计师和蒙太奇照片的创造者。
+  claim_scope: basic_fact
+  accessed_date: null
+- evidence_id: evd-teresa-zarnower-002
+  field: 创作过程/蒙太奇
+  source_id: ch25-central-eastern-europe
+  source_span: L447
+  original_quote: 在1928年波兰共产党竞选的宣传海报上，她着重使用摄影及蒙太奇照片，将蒙太奇图片和功能主义排版结合起来。
+  claim_scope: basic_fact
+  accessed_date: null
+- evidence_id: evd-teresa-zarnower-003
+  field: 创作过程/刊物
+  source_id: ch25-central-eastern-europe
+  source_span: L447
+  original_quote: 20世纪30年代早期，她继续为左翼政治刊物设计图形工作，包括《每月文学》和《红旗》等，在一 定程度上受政党控制。
+  claim_scope: basic_fact
+  accessed_date: null

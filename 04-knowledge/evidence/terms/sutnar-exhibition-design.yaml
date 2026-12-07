@@ -1,0 +1,32 @@
+# 证据表 · sutnar-exhibition-design
+# 生成：scripts/build_evidence.py（evidence_id / source_id / source_span / original_quote 不要手改）
+# 手填：field =「<字段组>/<项目>」，claim_scope = 五级之一
+# 空 field 或空 claim_scope 视为未登记，check_evidence.py 报 E。
+schema_version: 1
+kind: evidence-table
+ku_id: terms/sutnar-exhibition-design.md
+ku_type: term
+doc_id: ch25-central-eastern-europe
+independence_group: book_ch25-central-eastern-europe
+evidence:
+- evidence_id: evd-sutnar-exhibition-design-001
+  field: 基本信息/性质
+  source_id: ch25-central-eastern-europe
+  source_span: L245
+  original_quote: 为了参加1929年举行的布尔诺的现代商业展览，他创建了一个现代广告展，使用照片和新兴的信息图形技术做了具戏剧性的展示。
+  claim_scope: basic_fact
+  accessed_date: null
+- evidence_id: evd-sutnar-exhibition-design-002
+  field: 创作过程/理念
+  source_id: ch25-central-eastern-europe
+  source_span: L245
+  original_quote: 他深知展览不仅仅是展示物品，更是包含所有感官体验的总和，因此在展览中他大胆地将文本面板与抽象表面设计和三维形式框架结合起来以表示物品。
+  claim_scope: basic_fact
+  accessed_date: null
+- evidence_id: evd-sutnar-exhibition-design-003
+  field: 创作过程/应用
+  source_id: ch25-central-eastern-europe
+  source_span: L245
+  original_quote: 除了布尔诺展览，这种技术也在他的其他展览设计中使用，如1927年在莱比锡的书展的国际部分、1929年的现代捷克斯洛伐克纺织展览、1933年波兰国际卫生展览的捷克部分，1937年巴黎世博会的捷克展厅。
+  claim_scope: basic_fact
+  accessed_date: null

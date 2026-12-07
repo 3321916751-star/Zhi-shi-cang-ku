@@ -1,0 +1,46 @@
+# 证据表 · early-aviation-pioneers
+# 生成：scripts/build_evidence.py（evidence_id / source_id / source_span / original_quote 不要手改）
+# 手填：field =「<字段组>/<项目>」，claim_scope = 五级之一
+# 空 field 或空 claim_scope 视为未登记，check_evidence.py 报 E。
+schema_version: 1
+kind: evidence-table
+ku_id: terms/early-aviation-pioneers.md
+ku_type: term
+doc_id: ch17-modern-design
+independence_group: book_ch17-modern-design
+evidence:
+- evidence_id: evd-early-aviation-pioneers-001
+  field: 题名/中文名
+  source_id: ch17-modern-design
+  source_span: L143
+  original_quote: 1891年，德国人奥托·李林塔尔（Otto Lilienthal, 1848—1896年）在柏林附近试飞了由柳木骨和棉纤维制作的滑翔机，但他还没来得及为他的滑翔机加装机械动力就遇难了。
+  claim_scope: basic_fact
+  accessed_date: null
+- evidence_id: evd-early-aviation-pioneers-002
+  field: 基本信息/桑托斯－杜蒙特
+  source_id: ch17-modern-design
+  source_span: L143
+  original_quote: 桑托斯－杜蒙特（Santos-Dumont）在效仿莱特兄弟的发明之前独自研制了一系列诸如飞船之类的飞行器，在1906年他成功制作了欧洲第一架飞机。
+  claim_scope: basic_fact
+  accessed_date: null
+- evidence_id: evd-early-aviation-pioneers-003
+  field: 创作过程/布莱里奥
+  source_id: ch17-modern-design
+  source_span: L145
+  original_quote: 法国人路易斯·布莱里奥（Louis Blériot）在1909年飞跃英国海峡，这推动了航天器在欧洲的发展。
+  claim_scope: basic_fact
+  accessed_date: null
+- evidence_id: evd-early-aviation-pioneers-004
+  field: 创作过程/容克斯
+  source_id: ch17-modern-design
+  source_span: L145
+  original_quote: 1910年，德国人雨果·容克斯（Hugo Junkers, 1859—1935年）拿到了双翼飞机的专利权并且在德国德绍建造了一家成功的航天制造企业。
+  claim_scope: basic_fact
+  accessed_date: null
+- evidence_id: evd-early-aviation-pioneers-005
+  field: 创作过程/军事
+  source_id: ch17-modern-design
+  source_span: L145
+  original_quote: 一战期间，对峙的双方都在各自的军事配置上配备了航空力量。
+  claim_scope: basic_fact
+  accessed_date: null

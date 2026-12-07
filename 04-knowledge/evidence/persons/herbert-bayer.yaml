@@ -1,0 +1,32 @@
+# 证据表 · herbert-bayer
+# 生成：scripts/build_evidence.py（evidence_id / source_id / source_span / original_quote 不要手改）
+# 手填：field =「<字段组>/<项目>」，claim_scope = 五级之一
+# 空 field 或空 claim_scope 视为未登记，check_evidence.py 报 E。
+schema_version: 1
+kind: evidence-table
+ku_id: persons/herbert-bayer.md
+ku_type: person
+doc_id: ch21-weimar-germany
+independence_group: book_ch21-weimar-germany
+evidence:
+- evidence_id: evd-herbert-bayer-001
+  field: 基本信息/身份
+  source_id: ch21-weimar-germany
+  source_span: L208
+  original_quote: 另一项可表现格罗皮乌斯在办学第一年时所倡导的手工业幻想有所变化的事例当为学生赫伯特·拜耳（Herbert Bayer, 1900—1985）设计的展览图册封面。
+  claim_scope: basic_fact
+  accessed_date: null
+- evidence_id: evd-herbert-bayer-002
+  field: 创作过程/设计
+  source_id: ch21-weimar-germany
+  source_span: L333
+  original_quote: 拜耳对效率的兴趣奠定了他以纯粹的小写字母设计“通用”（universal）字母表的基础。
+  claim_scope: basic_fact
+  accessed_date: null
+- evidence_id: evd-herbert-bayer-003
+  field: 创作过程/职务
+  source_id: ch21-weimar-germany
+  source_span: L326
+  original_quote: 赫伯特·拜耳将绘画作坊改变为以海报、广告和宣传资料为对象的现代设计工作室，他负责整个包豪斯所有的图像设计工作，其中包括文具、手册和日程表。
+  claim_scope: basic_fact
+  accessed_date: null

@@ -1,0 +1,40 @@
+# 证据表 · alexei-kruchenykh
+# 生成：scripts/build_evidence.py（evidence_id / source_id / source_span / original_quote 不要手改）
+# 手填：field =「<字段组>/<项目>」，claim_scope = 五级之一
+# 空 field 或空 claim_scope 视为未登记，check_evidence.py 报 E。
+schema_version: 1
+kind: evidence-table
+ku_id: persons/alexei-kruchenykh.md
+ku_type: person
+doc_id: ch18-avant-garde
+independence_group: book_ch18-avant-garde
+evidence:
+- evidence_id: evd-alexei-kruchenykh-001
+  field: 基本信息/身份
+  source_id: ch18-avant-garde
+  source_span: L496
+  original_quote: 团体成员包括画家、评论家大卫·波里克（David Burliuk, 1882—1967年）及他的兄弟，艺术家弗拉基米尔（Vladimir, 1886—1917年），诗人弗拉基米尔·马雅可夫斯基（Vladimir Mayakovsky, 1893—1930年）、韦利米尔·赫列勃尼科夫（Velimir Khlebnikov, 1885—1922年），以及阿列克谢·克鲁乔内赫（Alexei
+    Kruchenykh, 1886—1970年）。
+  claim_scope: basic_fact
+  accessed_date: null
+- evidence_id: evd-alexei-kruchenykh-002
+  field: 创作过程/宣言
+  source_id: ch18-avant-garde
+  source_span: L498
+  original_quote: 1913年的一份宣言称，“单词的新方法”（New Ways of the Word）克鲁乔内赫引用元素，如“不寻常的计、押韵、字体、颜色、文字顺序等等”（unusual meter, rhyme, typography, color, word order, etc）这可能削弱日常使用的约定。
+  claim_scope: basic_fact
+  accessed_date: null
+- evidence_id: evd-alexei-kruchenykh-003
+  field: 创作过程/书籍
+  source_id: ch18-avant-garde
+  source_span: L500
+  original_quote: 在他早期的著作中，克鲁乔内赫首选是用手写诗，希望艺术家在他们的插图中保持文本中同样的能见度。
+  claim_scope: basic_fact
+  accessed_date: null
+- evidence_id: evd-alexei-kruchenykh-004
+  field: 评价与研究/定位
+  source_id: ch18-avant-garde
+  source_span: L517
+  original_quote: 都配有神秘的拼贴插图，克鲁乔内赫称其为跨国绘画。
+  claim_scope: basic_fact
+  accessed_date: null

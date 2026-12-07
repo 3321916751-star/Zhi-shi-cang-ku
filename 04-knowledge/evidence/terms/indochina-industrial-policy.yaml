@@ -1,0 +1,39 @@
+# 证据表 · indochina-industrial-policy
+# 生成：scripts/build_evidence.py（evidence_id / source_id / source_span / original_quote 不要手改）
+# 手填：field =「<字段组>/<项目>」，claim_scope = 五级之一
+# 空 field 或空 claim_scope 视为未登记，check_evidence.py 报 E。
+schema_version: 1
+kind: evidence-table
+ku_id: terms/indochina-industrial-policy.md
+ku_type: term
+doc_id: ch16-asia-africa-preindustrial
+independence_group: book_ch16-asia-africa-preindustrial
+evidence:
+- evidence_id: evd-indochina-industrial-policy-001
+  field: 题名/中文名
+  source_id: ch16-asia-africa-preindustrial
+  source_span: L243
+  original_quote: 法国人建造工厂来处理加工如砂糖和橡胶等原材料。
+  claim_scope: basic_fact
+  accessed_date: null
+- evidence_id: evd-indochina-industrial-policy-002
+  field: 创作过程/工厂
+  source_id: ch16-asia-africa-preindustrial
+  source_span: L243
+  original_quote: 他们也建造酿造厂、造纸厂和生产玻璃、水泥和其他满足建筑工程需要的材料的工厂。
+  claim_scope: basic_fact
+  accessed_date: null
+- evidence_id: evd-indochina-industrial-policy-003
+  field: 创作过程/纺织
+  source_id: ch16-asia-africa-preindustrial
+  source_span: L243
+  original_quote: 最大的法国工厂是生产纺织品的，它建在南定市并雇用了5,000个越南工人。
+  claim_scope: basic_fact
+  accessed_date: null
+- evidence_id: evd-indochina-industrial-policy-004
+  field: 创作过程/限度
+  source_id: ch16-asia-africa-preindustrial
+  source_span: L243
+  original_quote: 他们没有兴趣发展当地的制造业，因此越南当地的需求要么通过进口法国商品满足，要么通过当地的小规模日常用品生产满足，在其他大部分的殖民地也是如此。
+  claim_scope: basic_fact
+  accessed_date: null

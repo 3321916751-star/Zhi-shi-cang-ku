@@ -1,0 +1,39 @@
+# 证据表 · london-underground-roundel
+# 生成：scripts/build_evidence.py（evidence_id / source_id / source_span / original_quote 不要手改）
+# 手填：field =「<字段组>/<项目>」，claim_scope = 五级之一
+# 空 field 或空 claim_scope 视为未登记，check_evidence.py 报 E。
+schema_version: 1
+kind: evidence-table
+ku_id: works/london-underground-roundel.md
+ku_type: work
+doc_id: ch17-modern-design
+independence_group: book_ch17-modern-design
+evidence:
+- evidence_id: evd-london-underground-roundel-001
+  field: 题名/中文名
+  source_id: ch17-modern-design
+  source_span: L442
+  original_quote: 他选择了书法家爱德华·詹姆斯（Edward Johnston）来完成这个任务，爱德华·詹姆斯在中央工艺美术学校是威廉·莱斯比的得意门生，后来他在皇家艺术学院教学。
+  claim_scope: basic_fact
+  accessed_date: null
+- evidence_id: evd-london-underground-roundel-002
+  field: 创作过程/字体
+  source_id: ch17-modern-design
+  source_span: L442
+  original_quote: 皮克要求他寻找一种十分现代化的字体，詹姆斯在1916年研究出了一种清晰、饱满、带有微妙的书法笔触又带有非凡的分寸感的字体（图17.20）。
+  claim_scope: basic_fact
+  accessed_date: null
+- evidence_id: evd-london-underground-roundel-003
+  field: 创作过程/圆标
+  source_id: ch17-modern-design
+  source_span: L451
+  original_quote: 计地铁标志，一个红色圆形与一条蓝色的线，白色的站名被印在其上。
+  claim_scope: basic_fact
+  accessed_date: null
+- evidence_id: evd-london-underground-roundel-004
+  field: 创作过程/持久
+  source_id: ch17-modern-design
+  source_span: L451
+  original_quote: 即使在随后的几年里这个标志经过了一些微调，它仍是地铁系统最持久的标志。
+  claim_scope: basic_fact
+  accessed_date: null

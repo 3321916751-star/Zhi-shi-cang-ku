@@ -1,0 +1,32 @@
+# 证据表 · ravi-varma-commercial-art
+# 生成：scripts/build_evidence.py（evidence_id / source_id / source_span / original_quote 不要手改）
+# 手填：field =「<字段组>/<项目>」，claim_scope = 五级之一
+# 空 field 或空 claim_scope 视为未登记，check_evidence.py 报 E。
+schema_version: 1
+kind: evidence-table
+ku_id: persons/ravi-varma-commercial-art.md
+ku_type: person
+doc_id: ch34-asia-india-burma
+independence_group: book_ch34-asia-india-burma
+evidence:
+- evidence_id: evd-ravi-varma-commercial-art-001
+  field: 创作过程/盈利
+  source_id: ch34-asia-india-burma
+  source_span: L220
+  original_quote: 拉维·瓦尔马也许是印度第一位通过商业美术盈利的画家，直至1906年去世之后，他的画作依然还盛行于广告业界。
+  claim_scope: basic_fact
+  accessed_date: null
+- evidence_id: evd-ravi-varma-commercial-art-002
+  field: 创作过程/王公
+  source_id: ch34-asia-india-burma
+  source_span: L220
+  original_quote: 尽管作品中常常出现神话题材，但他对肖像画等其他艺术流派也同样有着浓厚的兴趣，他在为班加罗尔市烟草公司（the City Tobacco Company of Bangalore）生产的王公香烟（Maharaja Cigarettes）创作广告月份牌时便绘制了迈索尔王公形象（图34.06）。
+  claim_scope: basic_fact
+  accessed_date: null
+- evidence_id: evd-ravi-varma-commercial-art-003
+  field: 创作过程/受众
+  source_id: ch34-asia-india-burma
+  source_span: L222
+  original_quote: 在这个案例中,受众多为受过教育的印度人,因此,对人民的社会需求给予了承诺的贵族王公形象可能更具有温和的民族主义吸引力。
+  claim_scope: basic_fact
+  accessed_date: null

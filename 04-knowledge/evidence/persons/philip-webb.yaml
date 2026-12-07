@@ -1,0 +1,39 @@
+# 证据表 · philip-webb
+# 生成：scripts/build_evidence.py（evidence_id / source_id / source_span / original_quote 不要手改）
+# 手填：field =「<字段组>/<项目>」，claim_scope = 五级之一
+# 空 field 或空 claim_scope 视为未登记，check_evidence.py 报 E。
+schema_version: 1
+kind: evidence-table
+ku_id: persons/philip-webb.md
+ku_type: person
+doc_id: ch10-arts-crafts
+independence_group: book_ch10-arts-crafts
+evidence:
+- evidence_id: evd-philip-webb-001
+  field: 基本信息/身份
+  source_id: ch10-arts-crafts
+  source_span: L43
+  original_quote: 在斯特里特的事务所里，他认识了菲利普·韦伯（Philip Webb, 1831—1915年）。
+  claim_scope: basic_fact
+  accessed_date: null
+- evidence_id: evd-philip-webb-002
+  field: 创作过程/彩绘玻璃
+  source_id: ch10-arts-crafts
+  source_span: L57
+  original_quote: 韦伯先对窗户进行规划，并绘画动物、字母以及纹章的细部。
+  claim_scope: basic_fact
+  accessed_date: null
+- evidence_id: evd-philip-webb-003
+  field: 创作过程/家具
+  source_id: ch10-arts-crafts
+  source_span: L100
+  original_quote: 商行的大部分家具设计是由菲利普·韦伯，和后来的乔治·杰克设计（George Jack, 1855—1932年）完成。
+  claim_scope: basic_fact
+  accessed_date: null
+- evidence_id: evd-philip-webb-004
+  field: 创作过程/家具
+  source_id: ch10-arts-crafts
+  source_span: L102
+  original_quote: 尽管商行生产的软垫家具诸如后背可调节的扶手椅，有时被称作“莫里斯椅”，由菲利普·韦伯约1866年设计，它最有经济价值的产品是有着多种形式的简易乡村风格家具。
+  claim_scope: basic_fact
+  accessed_date: null

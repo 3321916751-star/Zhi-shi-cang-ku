@@ -1,0 +1,32 @@
+# 证据表 · grupo-minorista
+# 生成：scripts/build_evidence.py（evidence_id / source_id / source_span / original_quote 不要手改）
+# 手填：field =「<字段组>/<项目>」，claim_scope = 五级之一
+# 空 field 或空 claim_scope 视为未登记，check_evidence.py 报 E。
+schema_version: 1
+kind: evidence-table
+ku_id: institutions/grupo-minorista.md
+ku_type: institution
+doc_id: ch29-latin-america-caribbean
+independence_group: book_ch29-latin-america-caribbean
+evidence:
+- evidence_id: evd-grupo-minorista-001
+  field: 创作过程/背景
+  source_id: ch29-latin-america-caribbean
+  source_span: L60
+  original_quote: 1925年，格拉多·马查多（Gerardo Machado）当选总统。
+  claim_scope: basic_fact
+  accessed_date: null
+- evidence_id: evd-grupo-minorista-002
+  field: 创作过程/集团
+  source_id: ch29-latin-america-caribbean
+  source_span: L60
+  original_quote: 反对马查多的众多力量之一是“少数民族集团”（Grupo Minorista），这是一个由作家和艺术家组成的松散组织。
+  claim_scope: basic_fact
+  accessed_date: null
+- evidence_id: evd-grupo-minorista-003
+  field: 创作过程/宗旨
+  source_id: ch29-latin-america-caribbean
+  source_span: L60
+  original_quote: 大家聚集起来为的是推动新文学和艺术文化，同时是呼应自1923年开始的抵抗运动，继续抵制政治腐败。
+  claim_scope: basic_fact
+  accessed_date: null

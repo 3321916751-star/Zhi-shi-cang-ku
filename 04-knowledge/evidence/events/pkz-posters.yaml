@@ -1,0 +1,32 @@
+# 证据表 · pkz-posters
+# 生成：scripts/build_evidence.py（evidence_id / source_id / source_span / original_quote 不要手改）
+# 手填：field =「<字段组>/<项目>」，claim_scope = 五级之一
+# 空 field 或空 claim_scope 视为未登记，check_evidence.py 报 E。
+schema_version: 1
+kind: evidence-table
+ku_id: events/pkz-posters.md
+ku_type: event
+doc_id: ch24-western-southern-europe
+independence_group: book_ch24-western-southern-europe
+evidence:
+- evidence_id: evd-pkz-posters-001
+  field: 创作过程/早期
+  source_id: ch24-western-southern-europe
+  source_span: L519
+  original_quote: 早在1908年，“汉堡-凯尔”就委托慕尼黑的路德维希·霍尔维恩（Ludwig Hohlwein）公司创作海报以新德国式平面广告风格推销其时尚男装，但是不久之后，公司改请瑞士艺术家设计海报。
+  claim_scope: basic_fact
+  accessed_date: null
+- evidence_id: evd-pkz-posters-002
+  field: 创作过程/代表
+  source_id: ch24-western-southern-europe
+  source_span: L519
+  original_quote: 鲍姆贝格尔极具意义的1923年的海报描绘了外套的一部分，而外套上缝制有明显的“PKZ”商标标签（图24.20），这一海报获得了国际认可，作为唯一一个瑞士案例刊登在了德国扬·奇肖尔德 Typographische Mitteilungen 1925 年 “基本排版” 特刊上。
+  claim_scope: source_claim
+  accessed_date: null
+- evidence_id: evd-pkz-posters-003
+  field: 创作过程/其他
+  source_id: ch24-western-southern-europe
+  source_span: L523
+  original_quote: 除了鲍姆贝格尔的男士大衣海报，公司其他三幅与众不同的海报是尼克劳斯·施特克林创作的海报，描绘的是一位头戴圆顶礼帽，身穿大衣的男士背对着观众；亚历克斯·狄格曼（Alex Diggelman, 1902—1987）的海报描绘的是一个“PKZ”的盒子，盒子只露出了衬衫的一小部分；还有彼得·波克哈瑟（Peter Birkhauser, 1911—1976）创作的海报，描绘了一个大大的纽扣，底部配以“PKZ”商标字样。
+  claim_scope: basic_fact
+  accessed_date: null

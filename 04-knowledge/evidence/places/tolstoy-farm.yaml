@@ -1,0 +1,32 @@
+# 证据表 · tolstoy-farm
+# 生成：scripts/build_evidence.py（evidence_id / source_id / source_span / original_quote 不要手改）
+# 手填：field =「<字段组>/<项目>」，claim_scope = 五级之一
+# 空 field 或空 claim_scope 视为未登记，check_evidence.py 报 E。
+schema_version: 1
+kind: evidence-table
+ku_id: places/tolstoy-farm.md
+ku_type: place
+doc_id: ch34-asia-india-burma
+independence_group: book_ch34-asia-india-burma
+evidence:
+- evidence_id: evd-tolstoy-farm-001
+  field: 创作过程/创建
+  source_id: ch34-asia-india-burma
+  source_span: L109
+  original_quote: 1910年，当甘地与家人及朋友在距离约翰内斯堡不远的地方创建了托尔斯泰农场之后，他的理想得以付诸实施。
+  claim_scope: basic_fact
+  accessed_date: null
+- evidence_id: evd-tolstoy-farm-002
+  field: 创作过程/命名
+  source_id: ch34-asia-india-burma
+  source_span: L109
+  original_quote: 甘地之所以用俄罗斯作家列夫·托尔斯泰之名命名这个农场，是为了展示他对这位作家的精神及道德信仰的认同，而他自己在这方面也与之较为近似。
+  claim_scope: basic_fact
+  accessed_date: null
+- evidence_id: evd-tolstoy-farm-003
+  field: 创作过程/实践
+  source_id: ch34-asia-india-burma
+  source_span: L109
+  original_quote: 农场的住户们自己建造房屋，自己烘焙面包，甚至开始自己制作凉鞋，这正是对甘地带回印度的“简单生活”的实践，他也以此作为自己政治计划的特色。
+  claim_scope: basic_fact
+  accessed_date: null

@@ -1,0 +1,46 @@
+# 证据表 · cast-iron-cookstove
+# 生成：scripts/build_evidence.py（evidence_id / source_id / source_span / original_quote 不要手改）
+# 手填：field =「<字段组>/<项目>」，claim_scope = 五级之一
+# 空 field 或空 claim_scope 视为未登记，check_evidence.py 报 E。
+schema_version: 1
+kind: evidence-table
+ku_id: works/cast-iron-cookstove.md
+ku_type: work
+doc_id: ch13-united-states
+independence_group: book_ch13-united-states
+evidence:
+- evidence_id: evd-cast-iron-cookstove-001
+  field: 题名/中文名
+  source_id: ch13-united-states
+  source_span: L440
+  original_quote: 居家度日在技术上的转变是围绕着一种铸铁厨灶展开的，这种炉灶的最初形态形成于19世纪早期。
+  claim_scope: basic_fact
+  accessed_date: null
+- evidence_id: evd-cast-iron-cookstove-002
+  field: 创作过程/装饰
+  source_id: ch13-united-states
+  source_span: L440
+  original_quote: 尽管它是一种器具，却常常饰有繁密的洛可可装饰物或是同样具有装饰性的东西。
+  claim_scope: basic_fact
+  accessed_date: null
+- evidence_id: evd-cast-iron-cookstove-003
+  field: 创作过程/取代
+  source_id: ch13-united-states
+  source_span: L440
+  original_quote: 这种 炉灶取代了壁炉，后者更为多用，不仅仅用来烹制食物，它也是一个家人团聚的地方。
+  claim_scope: basic_fact
+  accessed_date: null
+- evidence_id: evd-cast-iron-cookstove-004
+  field: 创作过程/功能
+  source_id: ch13-united-states
+  source_span: L440
+  original_quote: 可以把锅直接放在火上，这是因为灶顶上开了火眼。
+  claim_scope: basic_fact
+  accessed_date: null
+- evidence_id: evd-cast-iron-cookstove-005
+  field: 评价与研究/定位
+  source_id: ch13-united-states
+  source_span: L440
+  original_quote: 历史学家露丝·施瓦茨·柯旺（Ruth Schwarz Cowan）认为，铸铁厨灶是第一种规模化生产的民用产品。
+  claim_scope: source_claim
+  accessed_date: null

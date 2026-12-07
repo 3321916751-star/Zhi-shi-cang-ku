@@ -1,0 +1,32 @@
+# 证据表 · kay-fisker
+# 生成：scripts/build_evidence.py（evidence_id / source_id / source_span / original_quote 不要手改）
+# 手填：field =「<字段组>/<项目>」，claim_scope = 五级之一
+# 空 field 或空 claim_scope 视为未登记，check_evidence.py 报 E。
+schema_version: 1
+kind: evidence-table
+ku_id: persons/kay-fisker.md
+ku_type: person
+doc_id: ch26-scandinavia
+independence_group: book_ch26-scandinavia
+evidence:
+- evidence_id: evd-kay-fisker-001
+  field: 基本信息/身份
+  source_id: ch26-scandinavia
+  source_span: L150
+  original_quote: 1965），他作为1919到1927年出版的建筑类杂志《建筑》（Arkitekten）的作家，通过论战推动了现代设计的发展。
+  claim_scope: basic_fact
+  accessed_date: null
+- evidence_id: evd-kay-fisker-002
+  field: 创作过程/银器
+  source_id: ch26-scandinavia
+  source_span: L150
+  original_quote: 同时作为制造商A.米克尔森（A.Michelsen）的设计师，费舍尔还生产银质茶具、鸡尾酒瓶和带有微妙历史联系的纯雕刻式瓶樽。
+  claim_scope: basic_fact
+  accessed_date: null
+- evidence_id: evd-kay-fisker-003
+  field: 创作过程/家具
+  source_id: ch26-scandinavia
+  source_span: L150
+  original_quote: 作为一个家具设计师，费舍尔显得不那么成功，他试图用弯曲的木质扶手来替换早期的装饰性扶手，使用木质椅腿来替换早期模型的华丽椅腿，以使18世纪到19世纪的模型现代化。
+  claim_scope: basic_fact
+  accessed_date: null

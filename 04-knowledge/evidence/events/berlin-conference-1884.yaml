@@ -1,0 +1,25 @@
+# 证据表 · berlin-conference-1884
+# 生成：scripts/build_evidence.py（evidence_id / source_id / source_span / original_quote 不要手改）
+# 手填：field =「<字段组>/<项目>」，claim_scope = 五级之一
+# 空 field 或空 claim_scope 视为未登记，check_evidence.py 报 E。
+schema_version: 1
+kind: evidence-table
+ku_id: events/berlin-conference-1884.md
+ku_type: event
+doc_id: ch33-africa
+independence_group: book_ch33-africa
+evidence:
+- evidence_id: evd-berlin-conference-1884-001
+  field: 创作过程/规则
+  source_id: ch33-africa
+  source_span: L10
+  original_quote: 1884年，由德国总理奥托·冯·俾斯麦（Otto Von Bismarck）主持召开的柏林会议（Berlin Conference），确定了欧洲强国瓜分非洲大陆的基本规则。
+  claim_scope: basic_fact
+  accessed_date: null
+- evidence_id: evd-berlin-conference-1884-002
+  field: 创作过程/英国
+  source_id: ch33-africa
+  source_span: L10
+  original_quote: 会议之后，英国获得了非洲南部部分地区、东部大部分地区以及西部部分地区的控制权；同时，法国控制了撒哈拉附属地区的西非以及马格里布地区（Maghreb），这包括阿尔及利亚（Algeria）、突尼斯（Tunisia）、摩洛哥（Morocco）；19世纪80年代初，英国占领了埃及与苏丹。
+  claim_scope: basic_fact
+  accessed_date: null

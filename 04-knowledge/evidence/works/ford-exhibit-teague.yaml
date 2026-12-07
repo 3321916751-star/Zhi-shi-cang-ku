@@ -1,0 +1,46 @@
+# 证据表 · ford-exhibit-teague
+# 生成：scripts/build_evidence.py（evidence_id / source_id / source_span / original_quote 不要手改）
+# 手填：field =「<字段组>/<项目>」，claim_scope = 五级之一
+# 空 field 或空 claim_scope 视为未登记，check_evidence.py 报 E。
+schema_version: 1
+kind: evidence-table
+ku_id: works/ford-exhibit-teague.md
+ku_type: work
+doc_id: ch28-united-states
+independence_group: book_ch28-united-states
+evidence:
+- evidence_id: evd-ford-exhibit-teague-001
+  field: 创作过程/理念
+  source_id: ch28-united-states
+  source_span: L748
+  original_quote: 它由沃尔特·道文·提革设计，作为一名工业设计领域的专家，提革在创造精彩的展示方面非常前卫，他认为展示本身和建筑一样，都应该被当作艺术作品。
+  claim_scope: basic_fact
+  accessed_date: null
+- evidence_id: evd-ford-exhibit-teague-002
+  field: 创作过程/构成
+  source_id: ch28-united-states
+  source_span: L750
+  original_quote: 在他的展览构成中，有一个巨大的红河工厂的环形照片墙，环绕着汽车的展示。
+  claim_scope: basic_fact
+  accessed_date: null
+- evidence_id: evd-ford-exhibit-teague-003
+  field: 创作过程/构成
+  source_id: ch28-united-states
+  source_span: L750
+  original_quote: 这只是展厅的五大特色之一，其 他特色还包括制造流程的展示、大豆生产线展示以及参观者可以沿着100英尺长的著名的19号高速公路的复制道路体验驾驶。
+  claim_scope: basic_fact
+  accessed_date: null
+- evidence_id: evd-ford-exhibit-teague-004
+  field: 创作过程/情感
+  source_id: ch28-united-states
+  source_span: L750
+  original_quote: 提革展示工业的概念，与当时其他展览相比，最与众不同之处在于他重视整体的情感体验，既注重娱乐也注重提供信息。
+  claim_scope: basic_fact
+  accessed_date: null
+- evidence_id: evd-ford-exhibit-teague-005
+  field: 创作过程/情感
+  source_id: ch28-united-states
+  source_span: L750
+  original_quote: 他在芝加哥获得的成功，让福特展厅为公司展厅设立了新标准，并且成为了参观者在1939年纽约世博会上看到的大量精彩展示的前身。
+  claim_scope: basic_fact
+  accessed_date: null

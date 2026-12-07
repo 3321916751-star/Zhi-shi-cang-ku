@@ -1,0 +1,53 @@
+# 证据表 · byblos
+# 生成：scripts/build_evidence.py（evidence_id / source_id / source_span / original_quote 不要手改）
+# 手填：field =「<字段组>/<项目>」，claim_scope = 五级之一
+# 空 field 或空 claim_scope 视为未登记，check_evidence.py 报 E。
+schema_version: 1
+kind: evidence-table
+ku_id: places/byblos.md
+ku_type: place
+doc_id: ch02-early-civilizations
+independence_group: book_ch02-early-civilizations
+evidence:
+- evidence_id: evd-byblos-001
+  field: 基本信息/位置
+  source_id: ch02-early-civilizations
+  source_span: L95
+  original_quote: 定居于包括美索不达米亚的新月沃地（Fertile Crescent）的其他民族中包括腓尼基人（Phoenicians）。
+  claim_scope: basic_fact
+  accessed_date: null
+- evidence_id: evd-byblos-002
+  field: 基本信息/位置
+  source_id: ch02-early-civilizations
+  source_span: L95
+  original_quote: 他们占领了西部地区，即如今的黎巴嫩以及叙利亚和以色列部分地区。
+  claim_scope: basic_fact
+  accessed_date: null
+- evidence_id: evd-byblos-003
+  field: 历史角色/腓尼基主要城市
+  source_id: ch02-early-civilizations
+  source_span: L95
+  original_quote: 主要的腓尼基城市有比布鲁斯（Byblos）、西顿（Sidon）、泰尔（Tyre）以及北非部分的殖民地等，其中迦太基人（Carthage）成为主要的商业力量。
+  claim_scope: basic_fact
+  accessed_date: null
+- evidence_id: evd-byblos-004
+  field: 历史角色/字母铭刻出土地
+  source_id: ch02-early-civilizations
+  source_span: L124
+  original_quote: 现存最早的腓尼基字母雕刻在比布鲁斯（Byblos）国王阿希雷姆（Ahiram）的石棺上，它可以追溯到公元前11世纪（图2.06）。
+  claim_scope: basic_fact
+  accessed_date: null
+- evidence_id: evd-byblos-005
+  field: 分期归属/相关年代
+  source_id: ch02-early-civilizations
+  source_span: L119
+  original_quote: 图 2.06：比布鲁斯国王阿希雷姆石棺，石灰岩制，刻有腓尼基铭文，公元前 10 世纪。
+  claim_scope: basic_fact
+  accessed_date: null
+- evidence_id: evd-byblos-006
+  field: 分期归属/活跃期
+  source_id: ch02-early-civilizations
+  source_span: L95
+  original_quote: 他们从公元前1550年左右开始活跃，直到波斯人占领巴比伦同期的波斯人统治时代。腓尼基文化的高峰出现于公元前1200年到公元前800年间。
+  claim_scope: basic_fact
+  accessed_date: null

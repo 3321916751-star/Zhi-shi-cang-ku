@@ -1,0 +1,39 @@
+# 证据表 · bibendum
+# 生成：scripts/build_evidence.py（evidence_id / source_id / source_span / original_quote 不要手改）
+# 手填：field =「<字段组>/<项目>」，claim_scope = 五级之一
+# 空 field 或空 claim_scope 视为未登记，check_evidence.py 报 E。
+schema_version: 1
+kind: evidence-table
+ku_id: works/bibendum.md
+ku_type: work
+doc_id: ch17-modern-design
+independence_group: book_ch17-modern-design
+evidence:
+- evidence_id: evd-bibendum-001
+  field: 题名/中文名
+  source_id: ch17-modern-design
+  source_span: L42
+  original_quote: 在1898年，安德烈·米其林制作了米其林的经典标识：米其林橡胶人。
+  claim_scope: basic_fact
+  accessed_date: null
+- evidence_id: evd-bibendum-002
+  field: 创作过程/来源
+  source_id: ch17-modern-design
+  source_span: L42
+  original_quote: 此创意源自他兄弟所做的堆积成人形的轮胎展示。
+  claim_scope: basic_fact
+  accessed_date: null
+- evidence_id: evd-bibendum-003
+  field: 基本信息/设计
+  source_id: ch17-modern-design
+  source_span: L44
+  original_quote: 马吕斯·罗西永的笔名为欧家洛普（O'Galup），他同时也被称作“Bibendum”，是拉丁语饮料的意思。
+  claim_scope: basic_fact
+  accessed_date: null
+- evidence_id: evd-bibendum-004
+  field: 创作过程/名称
+  source_id: ch17-modern-design
+  source_span: L44
+  original_quote: 这个名字来源于早期他所做的米其林的一张海报，在海报中一个管状图形喝着一杯混着尖刺、钉子和玻璃的饮料，寓意着它的强韧（彩图58）。
+  claim_scope: basic_fact
+  accessed_date: null

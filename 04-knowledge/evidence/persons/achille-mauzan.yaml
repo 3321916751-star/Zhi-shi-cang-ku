@@ -1,0 +1,39 @@
+# 证据表 · achille-mauzan
+# 生成：scripts/build_evidence.py（evidence_id / source_id / source_span / original_quote 不要手改）
+# 手填：field =「<字段组>/<项目>」，claim_scope = 五级之一
+# 空 field 或空 claim_scope 视为未登记，check_evidence.py 报 E。
+schema_version: 1
+kind: evidence-table
+ku_id: persons/achille-mauzan.md
+ku_type: person
+doc_id: ch30-latin-america-south
+independence_group: book_ch30-latin-america-south
+evidence:
+- evidence_id: evd-achille-mauzan-001
+  field: 创作过程/例外
+  source_id: ch30-latin-america-south
+  source_span: L277
+  original_quote: 不过也有不按照史蒂伯格和特拉维萨所提出的过渡风格进行创作的人，那就是海报艺术家阿喀琉斯·马泽西(Achille Mauzan)。
+  claim_scope: basic_fact
+  accessed_date: null
+- evidence_id: evd-achille-mauzan-002
+  field: 创作过程/背景
+  source_id: ch30-latin-america-south
+  source_span: L277
+  original_quote: 虽然是法国人，但马泽西曾在意大利居住，并且与阿道夫·霍恩斯坦（Adolfo Hohenstein）和利奥波尔多·梅替科维茨（Leopoldo Metlicovitz）一起被认为是20世纪初期意大利最著名的海报艺术家（见第17章）。
+  claim_scope: basic_fact
+  accessed_date: null
+- evidence_id: evd-achille-mauzan-003
+  field: 创作过程/移植
+  source_id: ch30-latin-america-south
+  source_span: L277
+  original_quote: 他沉浸在欧洲海报广告的文化中，并将这些知识带到了布宜诺斯艾利斯。
+  claim_scope: basic_fact
+  accessed_date: null
+- evidence_id: evd-achille-mauzan-004
+  field: 创作过程/水平
+  source_id: ch30-latin-america-south
+  source_span: L277
+  original_quote: 马泽西的海报的精细复杂程度远远超过了当时在阿根廷生产的任何设计。
+  claim_scope: basic_fact
+  accessed_date: null

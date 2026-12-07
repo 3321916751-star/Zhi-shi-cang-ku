@@ -1,0 +1,46 @@
+# 证据表 · the-craftsman
+# 生成：scripts/build_evidence.py（evidence_id / source_id / source_span / original_quote 不要手改）
+# 手填：field =「<字段组>/<项目>」，claim_scope = 五级之一
+# 空 field 或空 claim_scope 视为未登记，check_evidence.py 报 E。
+schema_version: 1
+kind: evidence-table
+ku_id: publications/the-craftsman.md
+ku_type: publication
+doc_id: ch13-united-states
+independence_group: book_ch13-united-states
+evidence:
+- evidence_id: evd-the-craftsman-001
+  field: 题名/中文名
+  source_id: ch13-united-states
+  source_span: L260
+  original_quote: 斯蒂克利在1901年创办了自己的杂志《手 《工艺者》（The Craftsman），以刊登他的家具并发表对于生活方式的观点。
+  claim_scope: basic_fact
+  accessed_date: null
+- evidence_id: evd-the-craftsman-002
+  field: 创作过程/民主艺术
+  source_id: ch13-united-states
+  source_span: L260
+  original_quote: 该杂志提供了他思想和实践的最重要的解读，他在杂志中大谈其作为“民主艺术”（democratic art）的家具，认为它是俭朴生活的关键。
+  claim_scope: source_claim
+  accessed_date: null
+- evidence_id: evd-the-craftsman-003
+  field: 创作过程/图纸
+  source_id: ch13-united-states
+  source_span: L260
+  original_quote: 他在杂志上提供了他所有主要的商业生产家具的设计图和木料清单，以便人们可以自己制作这些家具。
+  claim_scope: basic_fact
+  accessed_date: null
+- evidence_id: evd-the-craftsman-004
+  field: 创作过程/普及
+  source_id: ch13-united-states
+  source_span: L260
+  original_quote: 他还创制和刊登了一系列自建家居的图纸，专为中产阶级消费者设计，采用并普及了开放式格局和起居室。
+  claim_scope: basic_fact
+  accessed_date: null
+- evidence_id: evd-the-craftsman-005
+  field: 评价与研究/定位
+  source_id: ch13-united-states
+  source_span: L262
+  original_quote: 《手工艺者》的发行遍及美国各地，它极大地推广了工艺美术运动的理念。
+  claim_scope: basic_fact
+  accessed_date: null

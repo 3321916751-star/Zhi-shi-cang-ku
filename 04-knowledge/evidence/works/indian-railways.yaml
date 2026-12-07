@@ -1,0 +1,60 @@
+# 证据表 · indian-railways
+# 生成：scripts/build_evidence.py（evidence_id / source_id / source_span / original_quote 不要手改）
+# 手填：field =「<字段组>/<项目>」，claim_scope = 五级之一
+# 空 field 或空 claim_scope 视为未登记，check_evidence.py 报 E。
+schema_version: 1
+kind: evidence-table
+ku_id: works/indian-railways.md
+ku_type: work
+doc_id: ch16-asia-africa-preindustrial
+independence_group: book_ch16-asia-africa-preindustrial
+evidence:
+- evidence_id: evd-indian-railways-001
+  field: 题名/中文名
+  source_id: ch16-asia-africa-preindustrial
+  source_span: L35
+  original_quote: 为了从印度获得原材料并把英国的商品派送到印度的各个地区，铁路是必不可少的运输工具。
+  claim_scope: basic_fact
+  accessed_date: null
+- evidence_id: evd-indian-railways-002
+  field: 基本信息/建设
+  source_id: ch16-asia-africa-preindustrial
+  source_span: L35
+  original_quote: 英国参与印度次大陆铁路的建设工作几乎持续了总督达尔豪西勋爵（Lord Dalhousie）的整个任期，即从1848年到1856年共八年。
+  claim_scope: basic_fact
+  accessed_date: null
+- evidence_id: evd-indian-railways-003
+  field: 基本信息/里程
+  source_id: ch16-asia-africa-preindustrial
+  source_span: L37
+  original_quote: 1859年左右，地区内铁轨几乎不足200英里；到了1869年，铁轨长度增至5,000英里；到19世纪末，这一数据已经超过了25,000英里。
+  claim_scope: basic_fact
+  accessed_date: null
+- evidence_id: evd-indian-railways-004
+  field: 创作过程/本土制造
+  source_id: ch16-asia-africa-preindustrial
+  source_span: L37
+  original_quote: 在1865年到1941年间，印度当地工厂独立生产了700个火车头，可能已经在一定程度上超过了由英国人做技术支持时的产量。
+  claim_scope: basic_fact
+  accessed_date: null
+- evidence_id: evd-indian-railways-005
+  field: 创作过程/双层车厢
+  source_id: ch16-asia-africa-preindustrial
+  source_span: L39
+  original_quote: 这一问题促成了印度本土双层火车的设计研发，并最终由孟买、巴罗达、印度中央铁路公司在1863年生产建成（图16.02）。
+  claim_scope: basic_fact
+  accessed_date: null
+- evidence_id: evd-indian-railways-006
+  field: 创作过程/等级涂装
+  source_id: ch16-asia-africa-preindustrial
+  source_span: L41
+  original_quote: 其中，白色是一等公民乘坐的车厢，绿色是二等公民车厢，红棕色是三等公民车厢。
+  claim_scope: basic_fact
+  accessed_date: null
+- evidence_id: evd-indian-railways-007
+  field: 创作过程/去工业化
+  source_id: ch16-asia-africa-preindustrial
+  source_span: L43
+  original_quote: 火车载着廉价的英国工业制品进入内陆城镇并将商品分送至各个村落，这一现象带来了印度的“去工业化”（de-industrialization），曾经辉煌一时的手工业进入了严重的衰落期。
+  claim_scope: basic_fact
+  accessed_date: null

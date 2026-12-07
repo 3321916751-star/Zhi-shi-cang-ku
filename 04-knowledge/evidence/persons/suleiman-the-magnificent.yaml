@@ -1,0 +1,46 @@
+# 证据表 · suleiman-the-magnificent
+# 生成：scripts/build_evidence.py（evidence_id / source_id / source_span / original_quote 不要手改）
+# 手填：field =「<字段组>/<项目>」，claim_scope = 五级之一
+# 空 field 或空 claim_scope 视为未登记，check_evidence.py 报 E。
+schema_version: 1
+kind: evidence-table
+ku_id: persons/suleiman-the-magnificent.md
+ku_type: person
+doc_id: ch06-renaissance-ottoman
+independence_group: book_ch06-renaissance-ottoman
+evidence:
+- evidence_id: evd-suleiman-the-magnificent-001
+  field: 基本信息/生卒/在位
+  source_id: ch06-renaissance-ottoman
+  source_span: L641
+  original_quote: 在塞利姆一世之子苏莱曼（Suleiman, 1520—1566年，又称苏莱曼大帝）漫长的统治 时期内，帝国达到了规模的顶峰。
+  claim_scope: basic_fact
+  accessed_date: null
+- evidence_id: evd-suleiman-the-magnificent-002
+  field: 创作过程/帝国建设
+  source_id: ch06-renaissance-ottoman
+  source_span: L641
+  original_quote: 在此期间，奥斯曼人建成了强大的陆军和海军，形成了被称为“奥斯曼式”的复杂宫廷礼仪。
+  claim_scope: basic_fact
+  accessed_date: null
+- evidence_id: evd-suleiman-the-magnificent-003
+  field: 创作过程/行会
+  source_id: ch06-renaissance-ottoman
+  source_span: L641
+  original_quote: 贸易商和工匠自发组成行会，设立了质量和价格标准来规范成员的行为。
+  claim_scope: basic_fact
+  accessed_date: null
+- evidence_id: evd-suleiman-the-magnificent-004
+  field: 基本信息/身份
+  source_id: ch06-renaissance-ottoman
+  source_span: L643
+  original_quote: 苏莱曼是一位艺术赞助者，还是一名诗人和金匠。
+  claim_scope: basic_fact
+  accessed_date: null
+- evidence_id: evd-suleiman-the-magnificent-005
+  field: 创作过程/赞助
+  source_id: ch06-renaissance-ottoman
+  source_span: L643
+  original_quote: 在他的资助下，“才艺人协会”的许多皇家艺人和工匠团体（Ehl-i-Hiref）在宫廷中繁盛起来。
+  claim_scope: basic_fact
+  accessed_date: null

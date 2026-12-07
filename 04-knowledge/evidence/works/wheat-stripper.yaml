@@ -1,0 +1,39 @@
+# 证据表 · wheat-stripper
+# 生成：scripts/build_evidence.py（evidence_id / source_id / source_span / original_quote 不要手改）
+# 手填：field =「<字段组>/<项目>」，claim_scope = 五级之一
+# 空 field 或空 claim_scope 视为未登记，check_evidence.py 报 E。
+schema_version: 1
+kind: evidence-table
+ku_id: works/wheat-stripper.md
+ku_type: work
+doc_id: ch14-canada-australia-nz
+independence_group: book_ch14-canada-australia-nz
+evidence:
+- evidence_id: evd-wheat-stripper-001
+  field: 题名/中文名
+  source_id: ch14-canada-australia-nz
+  source_span: L173
+  original_quote: 早先的一个例子是小麦剥离机，它是几个人独立构想出来的，包括约翰·拉索尔·布尔（John Wrathall Bull, 1804—
+  claim_scope: basic_fact
+  accessed_date: null
+- evidence_id: evd-wheat-stripper-002
+  field: 基本信息/首展
+  source_id: ch14-canada-australia-nz
+  source_span: L175
+  original_quote: 里德利的模型获得了官方的认可。
+  claim_scope: basic_fact
+  accessed_date: null
+- evidence_id: evd-wheat-stripper-003
+  field: 创作过程/原理
+  source_id: ch14-canada-australia-nz
+  source_span: L175
+  original_quote: 这种马拉的机器首度展示于1843年，它没有去切断小麦，而是把麦穗从麦秆上剥离下来，而后盛在一个巨大的水平梳理器上，这大大减少了收割的时间，并由此改变了小麦生产的经济体制。
+  claim_scope: basic_fact
+  accessed_date: null
+- evidence_id: evd-wheat-stripper-004
+  field: 创作过程/生产
+  source_id: ch14-canada-australia-nz
+  source_span: L175
+  original_quote: 小麦剥离机是一种相对简单的机器，可以用进口的英国铁在小作坊里就地进行生产。
+  claim_scope: basic_fact
+  accessed_date: null

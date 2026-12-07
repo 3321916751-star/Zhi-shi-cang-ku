@@ -1,0 +1,39 @@
+# 证据表 · anson-mckim
+# 生成：scripts/build_evidence.py（evidence_id / source_id / source_span / original_quote 不要手改）
+# 手填：field =「<字段组>/<项目>」，claim_scope = 五级之一
+# 空 field 或空 claim_scope 视为未登记，check_evidence.py 报 E。
+schema_version: 1
+kind: evidence-table
+ku_id: persons/anson-mckim.md
+ku_type: person
+doc_id: ch14-canada-australia-nz
+independence_group: book_ch14-canada-australia-nz
+evidence:
+- evidence_id: evd-anson-mckim-001
+  field: 题名/中文名
+  source_id: ch14-canada-australia-nz
+  source_span: L102
+  original_quote: 到了1889年，报纸刊载的广告增多，这促使安森·麦基姆（Anson McKim, 1855—1917年）创建了加拿大第一个广告代理公司。
+  claim_scope: basic_fact
+  accessed_date: null
+- evidence_id: evd-anson-mckim-002
+  field: 创作过程/背景
+  source_id: ch14-canada-australia-nz
+  source_span: L102
+  original_quote: 诸如布里格登公司、加拿大照相凸版印刷公司和汤姆森刻版公司之类的企业激励了报纸和杂志的出版商和广告商，促使他们去尝试小型的插图、漫画、装饰性报头和装饰图案。
+  claim_scope: basic_fact
+  accessed_date: null
+- evidence_id: evd-anson-mckim-003
+  field: 创作过程/公司名
+  source_id: ch14-canada-australia-nz
+  source_span: L102
+  original_quote: 它位于蒙特利尔，最早叫作A.麦基姆公司（A. McKim and Company）。
+  claim_scope: basic_fact
+  accessed_date: null
+- evidence_id: evd-anson-mckim-004
+  field: 创作过程/成功之道
+  source_id: ch14-canada-australia-nz
+  source_span: L102
+  original_quote: 当然，麦基姆获得了最初的成功，他靠的不是激动人心的稿件和插图，而是在报纸上安插广告。
+  claim_scope: basic_fact
+  accessed_date: null

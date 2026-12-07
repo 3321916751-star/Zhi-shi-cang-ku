@@ -1,0 +1,35 @@
+# 证据表 · turkey-egypt-persia-sources
+# 生成：scripts/build_evidence.py（evidence_id / source_id / source_span / original_quote 不要手改）
+# 手填：field =「<字段组>/<项目>」，claim_scope = 五级之一
+# 空 field 或空 claim_scope 视为未登记，check_evidence.py 报 E。
+schema_version: 1
+kind: evidence-table
+ku_id: publications/turkey-egypt-persia-sources.md
+ku_type: publication
+doc_id: ch32-middle-east
+independence_group: book_ch32-middle-east
+evidence:
+- evidence_id: evd-turkey-egypt-persia-sources-001
+  field: 创作过程/土耳其
+  source_id: ch32-middle-east
+  source_span: L1130
+  original_quote: '关于土耳其，西贝尔·伯兹德戈恩（Sibel Bozdogan）的《现代主义和民族建筑：共和国早期的土耳其建筑文化》（Modernism and Nation Building: Turkish Architectural Culture in the Early Republic）对于理解土耳其中产阶级消费文化以及各类展览的信息，提供了很大帮助。'
+  claim_scope: basic_fact
+  accessed_date: null
+- evidence_id: evd-turkey-egypt-persia-sources-002
+  field: 创作过程/埃及
+  source_id: ch32-middle-east
+  source_span: L1132
+  original_quote: '对于埃及，克莉丝汀·库珀提彻（Kristin Koptiuch）的《埃及政治经济的诗学》（A Poetics of Political Economy in Egypt）为理解埃及的工业政策以及工业化提供了多种有效的途径；贝斯·拜伦（Beth Baron）在文章《民族主义图像学：埃及作为一个女人》（Nationalist Iconography: Egypt as
+    a Woman）中记述了埃及民族主义形象，该文收录在詹姆斯·杨科夫斯基和伊斯雷尔·哥斯奥尼编辑的《反思中东阿拉伯的民族主义》（Rethinking Nationalism in the Arab Middle East）。'
+  claim_scope: basic_fact
+  accessed_date: null
+- evidence_id: evd-turkey-egypt-persia-sources-003
+  field: 创作过程/波斯
+  source_id: ch32-middle-east
+  source_span: L1134
+  original_quote: '汉斯·沃尔夫（Hans Wulff）的《波斯传 统手工艺：他们的发展、技术和东西方文明的影响》（The Traditional Crafts of Persia: Their Development, Technology, and Influence on Eastern and Western Civilizations）中有很多波斯手工艺的详细资料；同样卡姆隆·迈克尔·亚明（Camron
+    Michael Amin）的文章《1920—1930年代向伊朗引进“美丽文化”：反帝时期大众市场个人主义的牺牲》（Importing ''Beauty Culture'' into Iran in the 1920s and 1930s: Mass Marketing Individualism in an Age of Anti-Imperialist Sacrifice），收录在《南亚、非洲和中东比较研究》24·第1卷，2004中（Comparative
+    Studies of South Asia, Africa and the Middle East 24），提供了许多关于波斯和伊朗的有帮助的资料。'
+  claim_scope: basic_fact
+  accessed_date: null

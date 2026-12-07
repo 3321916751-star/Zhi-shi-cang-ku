@@ -1,0 +1,32 @@
+# 证据表 · long-max
+# 生成：scripts/build_evidence.py（evidence_id / source_id / source_span / original_quote 不要手改）
+# 手填：field =「<字段组>/<项目>」，claim_scope = 五级之一
+# 空 field 或空 claim_scope 视为未登记，check_evidence.py 报 E。
+schema_version: 1
+kind: evidence-table
+ku_id: works/long-max.md
+ku_type: work
+doc_id: ch19-first-world-war
+independence_group: book_ch19-first-world-war
+evidence:
+- evidence_id: evd-long-max-001
+  field: 基本信息/尺寸
+  source_id: ch19-first-world-war
+  source_span: L17
+  original_quote: 克虏伯还生产了名为“长马克斯”（Long Max）的大炮，这个大炮的炮管 非常奇特，有112英尺长。
+  claim_scope: basic_fact
+  accessed_date: null
+- evidence_id: evd-long-max-002
+  field: 创作过程/操作
+  source_id: ch19-first-world-war
+  source_span: L17
+  original_quote: 它重达180吨，需要60位人员一起装载和发射（图19.01）。
+  claim_scope: basic_fact
+  accessed_date: null
+- evidence_id: evd-long-max-003
+  field: 创作过程/射程
+  source_id: ch19-first-world-war
+  source_span: L17
+  original_quote: 在战争的最后几个月，“长马克斯”使德国人能够从75英里之外的距离多次向巴黎进行炮击，致使超过1,000人死亡。
+  claim_scope: basic_fact
+  accessed_date: null

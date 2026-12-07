@@ -1,0 +1,39 @@
+# 证据表 · max-bill
+# 生成：scripts/build_evidence.py（evidence_id / source_id / source_span / original_quote 不要手改）
+# 手填：field =「<字段组>/<项目>」，claim_scope = 五级之一
+# 空 field 或空 claim_scope 视为未登记，check_evidence.py 报 E。
+schema_version: 1
+kind: evidence-table
+ku_id: persons/max-bill.md
+ku_type: person
+doc_id: ch24-western-southern-europe
+independence_group: book_ch24-western-southern-europe
+evidence:
+- evidence_id: evd-max-bill-001
+  field: 基本信息/身份
+  source_id: ch24-western-southern-europe
+  source_span: L585
+  original_quote: 1927年和1928年在包豪斯时，比尔曾追随拉兹洛·莫霍伊·纳吉、保罗·克利以及瓦西里·康定斯基研究学习。
+  claim_scope: basic_fact
+  accessed_date: null
+- evidence_id: evd-max-bill-002
+  field: 创作过程/宣言
+  source_id: ch24-western-southern-europe
+  source_span: L601
+  original_quote: 相反，艺术是通过形式和颜色的系统组织而产生的。
+  claim_scope: basic_fact
+  accessed_date: null
+- evidence_id: evd-max-bill-003
+  field: 创作过程/作品
+  source_id: ch24-western-southern-europe
+  source_span: L603
+  original_quote: 他早期的一 个委托是为苏黎世应用艺术博物馆内的南非史前岩石艺术展设计海报和目录册。
+  claim_scope: basic_fact
+  accessed_date: null
+- evidence_id: evd-max-bill-004
+  field: 评价与研究/定位
+  source_id: ch24-western-southern-europe
+  source_span: L609
+  original_quote: 瑞士馆获得了此次三年展的金奖，使瑞士获得国际设计界的认可，并被视作成功实践现代主义的国家。
+  claim_scope: basic_fact
+  accessed_date: null

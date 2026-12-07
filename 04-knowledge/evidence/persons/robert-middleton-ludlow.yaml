@@ -1,0 +1,39 @@
+# 证据表 · robert-middleton-ludlow
+# 生成：scripts/build_evidence.py（evidence_id / source_id / source_span / original_quote 不要手改）
+# 手填：field =「<字段组>/<项目>」，claim_scope = 五级之一
+# 空 field 或空 claim_scope 视为未登记，check_evidence.py 报 E。
+schema_version: 1
+kind: evidence-table
+ku_id: persons/robert-middleton-ludlow.md
+ku_type: person
+doc_id: ch28-united-states
+independence_group: book_ch28-united-states
+evidence:
+- evidence_id: evd-robert-middleton-ludlow-001
+  field: 基本信息/身份
+  source_id: ch28-united-states
+  source_span: L1056
+  original_quote: 在芝加哥，罗伯特·亨特·米德尔顿（Robert Hunter Middleton, 1898—1985）1924年加入勒德洛整行铸排机公司担任字体设计师。
+  claim_scope: basic_fact
+  accessed_date: null
+- evidence_id: evd-robert-middleton-ludlow-002
+  field: 创作过程/风格
+  source_id: ch28-united-states
+  source_span: L1056
+  original_quote: 迪特若将米德尔顿带进排版印刷的世界，他在勒德洛公司的时候，他的商业作品来自他对印刷史的深入研究以及他对新趋势的开放态度。
+  claim_scope: basic_fact
+  accessed_date: null
+- evidence_id: evd-robert-middleton-ludlow-003
+  field: 创作过程/字体
+  source_id: ch28-united-states
+  source_span: L1058
+  original_quote: 无可避免地，公司希望自己的字体能与“未来”体（Futura）形成竞争，这样得到了“坦波”体（Tempo，1930），米德尔顿为它设计了不同粗细的版本。
+  claim_scope: basic_fact
+  accessed_date: null
+- evidence_id: evd-robert-middleton-ludlow-004
+  field: 创作过程/字体
+  source_id: ch28-united-states
+  source_span: L1058
+  original_quote: 在为勒德洛公司长期工作期间，米德尔顿设计了近100种字体， 这使他在数量上与弗里德里克·高迪和莫里斯·富勒·本顿并驾齐驱。
+  claim_scope: basic_fact
+  accessed_date: null

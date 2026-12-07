@@ -1,0 +1,39 @@
+# 证据表 · handicrafts-guild-shop-exhibitions
+# 生成：scripts/build_evidence.py（evidence_id / source_id / source_span / original_quote 不要手改）
+# 手填：field =「<字段组>/<项目>」，claim_scope = 五级之一
+# 空 field 或空 claim_scope 视为未登记，check_evidence.py 报 E。
+schema_version: 1
+kind: evidence-table
+ku_id: institutions/handicrafts-guild-shop-exhibitions.md
+ku_type: institution
+doc_id: ch31-commonwealth
+independence_group: book_ch31-commonwealth
+evidence:
+- evidence_id: evd-handicrafts-guild-shop-exhibitions-001
+  field: 创作过程/接管
+  source_id: ch31-commonwealth
+  source_span: L85
+  original_quote: 门店成立后，加拿大手工艺品行会开始以妇女组织的身份接管了这家商铺，并经营了许多年。
+  claim_scope: basic_fact
+  accessed_date: null
+- evidence_id: evd-handicrafts-guild-shop-exhibitions-002
+  field: 创作过程/展览
+  source_id: ch31-commonwealth
+  source_span: L85
+  original_quote: 该协会还定期在蒙特利尔举办年度展览会。
+  claim_scope: basic_fact
+  accessed_date: null
+- evidence_id: evd-handicrafts-guild-shop-exhibitions-003
+  field: 创作过程/核心
+  source_id: ch31-commonwealth
+  source_span: L85
+  original_quote: 通过佩克和菲利普斯的不懈努力，加拿大手工艺品行会在加拿大手工艺的培育、展览和营销方面发挥了核心的作用。
+  claim_scope: basic_fact
+  accessed_date: null
+- evidence_id: evd-handicrafts-guild-shop-exhibitions-004
+  field: 创作过程/搜罗
+  source_id: ch31-commonwealth
+  source_span: L85
+  original_quote: 协会的妇女从全国各地的手工艺 人那里搜罗作品，并通过展览和销售活动的形式来推广它们。
+  claim_scope: basic_fact
+  accessed_date: null

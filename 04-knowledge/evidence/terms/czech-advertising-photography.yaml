@@ -1,0 +1,39 @@
+# 证据表 · czech-advertising-photography
+# 生成：scripts/build_evidence.py（evidence_id / source_id / source_span / original_quote 不要手改）
+# 手填：field =「<字段组>/<项目>」，claim_scope = 五级之一
+# 空 field 或空 claim_scope 视为未登记，check_evidence.py 报 E。
+schema_version: 1
+kind: evidence-table
+ku_id: terms/czech-advertising-photography.md
+ku_type: term
+doc_id: ch25-central-eastern-europe
+independence_group: book_ch25-central-eastern-europe
+evidence:
+- evidence_id: evd-czech-advertising-photography-001
+  field: 基本信息/性质
+  source_id: ch25-central-eastern-europe
+  source_span: L270
+  original_quote: 20世纪30年代，摄影照片在广告业广泛使用。
+  claim_scope: basic_fact
+  accessed_date: null
+- evidence_id: evd-czech-advertising-photography-002
+  field: 创作过程/先驱
+  source_id: ch25-central-eastern-europe
+  source_span: L270
+  original_quote: 萨德克为美丽的吉兹巴画廊进行的实验性工作是艾伯特·伦杰·帕茨西（Albert Renger-Patzsch）和沃尔特·比特汉斯（Walter Peterhans）德语广告摄影的先驱，后者曾在包豪斯教授摄影。
+  claim_scope: basic_fact
+  accessed_date: null
+- evidence_id: evd-czech-advertising-photography-003
+  field: 创作过程/教育
+  source_id: ch25-central-eastern-europe
+  source_span: L270
+  original_quote: 伊曼纽尔·赫尔贝克（Emanuel Hrbek, 1897—1975）是一位功能主义设计师，他在布尔诺的应用艺术与工艺品学院期间促进了现 代广告摄影的发展，在校期间，他鼓励学生参加平面设计与广告课程，以取代现有传播媒介。
+  claim_scope: basic_fact
+  accessed_date: null
+- evidence_id: evd-czech-advertising-photography-004
+  field: 创作过程/代表
+  source_id: ch25-central-eastern-europe
+  source_span: L280
+  original_quote: 雅罗斯拉夫·罗斯勒（Jaroslav Rössler, 1902—1990）是捷克最具实力的广告摄影师之一，也是德夫采勒唯一一位专攻摄影的成员。
+  claim_scope: basic_fact
+  accessed_date: null

@@ -1,0 +1,39 @@
+# 证据表 · korean-bible-and-book-design
+# 生成：scripts/build_evidence.py（evidence_id / source_id / source_span / original_quote 不要手改）
+# 手填：field =「<字段组>/<项目>」，claim_scope = 五级之一
+# 空 field 或空 claim_scope 视为未登记，check_evidence.py 报 E。
+schema_version: 1
+kind: evidence-table
+ku_id: publications/korean-bible-and-book-design.md
+ku_type: publication
+doc_id: ch36-asia-japan
+independence_group: book_ch36-asia-japan
+evidence:
+- evidence_id: evd-korean-bible-and-book-design-001
+  field: 创作过程/圣经
+  source_id: ch36-asia-japan
+  source_span: L549
+  original_quote: 韩国现代书籍的出版深受基督传教士的影响。1885年，韩文及英文版《圣经》出版，三年之后，一位法国牧师将其在日本的圣经出版办公室搬到了日本，通过研究三种不同的韩语字母，引进了一些新型印刷技术，1910年，第一本完整版的韩语版《圣经》得以出版。
+  claim_scope: basic_fact
+  accessed_date: null
+- evidence_id: evd-korean-bible-and-book-design-002
+  field: 创作过程/原型
+  source_id: ch36-asia-japan
+  source_span: L551
+  original_quote: 而除《圣经》之外，韩国书籍的设计都是以中国的书卷为原型 的。
+  claim_scope: basic_fact
+  accessed_date: null
+- evidence_id: evd-korean-bible-and-book-design-003
+  field: 创作过程/相似
+  source_id: ch36-asia-japan
+  source_span: L551
+  original_quote: 有时候，韩文版与中文版的书籍在形式、语言、写作风格方面都惊人地相似，以至于读者都很难分清它们的区别。
+  claim_scope: basic_fact
+  accessed_date: null
+- evidence_id: evd-korean-bible-and-book-design-004
+  field: 创作过程/小说
+  source_id: ch36-asia-japan
+  source_span: L551
+  original_quote: 五一运动之后的10年，韩国涌现了一大批的韩语小说，直至1940年日本停止韩文杂志的出版并且禁止任何韩语形式的书籍出现在市场上。
+  claim_scope: basic_fact
+  accessed_date: null

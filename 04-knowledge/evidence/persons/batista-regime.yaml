@@ -1,0 +1,39 @@
+# 证据表 · batista-regime
+# 生成：scripts/build_evidence.py（evidence_id / source_id / source_span / original_quote 不要手改）
+# 手填：field =「<字段组>/<项目>」，claim_scope = 五级之一
+# 空 field 或空 claim_scope 视为未登记，check_evidence.py 报 E。
+schema_version: 1
+kind: evidence-table
+ku_id: persons/batista-regime.md
+ku_type: person
+doc_id: ch29-latin-america-caribbean
+independence_group: book_ch29-latin-america-caribbean
+evidence:
+- evidence_id: evd-batista-regime-001
+  field: 创作过程/上台
+  source_id: ch29-latin-america-caribbean
+  source_span: L60
+  original_quote: 随后，一位军队中士，富尔亨西奥·巴蒂斯塔(Fulgencio Batista)接掌政权。
+  claim_scope: basic_fact
+  accessed_date: null
+- evidence_id: evd-batista-regime-002
+  field: 创作过程/统治
+  source_id: ch29-latin-america-caribbean
+  source_span: L60
+  original_quote: 在美国的支持下，作为操控着历任傀儡总统的非选举出身的幕后政治强人，巴蒂斯塔实际控制了古巴直到1944年。
+  claim_scope: basic_fact
+  accessed_date: null
+- evidence_id: evd-batista-regime-003
+  field: 创作过程/重掌
+  source_id: ch29-latin-america-caribbean
+  source_span: L60
+  original_quote: 1952年赢得选举后，巴蒂斯塔重掌政府，直到1959年被菲德尔·卡斯特罗（Fidel Castro）领导的军队赶下台。
+  claim_scope: basic_fact
+  accessed_date: null
+- evidence_id: evd-batista-regime-004
+  field: 创作过程/黑帮
+  source_id: ch29-latin-america-caribbean
+  source_span: L60
+  original_quote: 巴蒂斯塔与美国黑帮头子梅耶·兰斯基（Meyer Lansky）的交情人尽皆知，他也让后者巩固了黑手党对遍布古巴的赌博业经营的控制。
+  claim_scope: basic_fact
+  accessed_date: null

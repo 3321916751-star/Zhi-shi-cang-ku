@@ -1,0 +1,32 @@
+# 证据表 · sta-chicago
+# 生成：scripts/build_evidence.py（evidence_id / source_id / source_span / original_quote 不要手改）
+# 手填：field =「<字段组>/<项目>」，claim_scope = 五级之一
+# 空 field 或空 claim_scope 视为未登记，check_evidence.py 报 E。
+schema_version: 1
+kind: evidence-table
+ku_id: institutions/sta-chicago.md
+ku_type: institution
+doc_id: ch28-united-states
+independence_group: book_ch28-united-states
+evidence:
+- evidence_id: evd-sta-chicago-001
+  field: 创作过程/成立
+  source_id: ch28-united-states
+  source_span: L1068
+  original_quote: 在芝加哥，独立平面设计师这一职业的发展得到了1927年成立的“排版艺术协会”（STA）的推动。
+  claim_scope: basic_fact
+  accessed_date: null
+- evidence_id: evd-sta-chicago-002
+  field: 创作过程/代表
+  source_id: ch28-united-states
+  source_span: L1068
+  original_quote: 尽管它的名字是“排版艺术”，但这个组织的创始人想代表“设计师和插画师以及字体和版面设计师”的兴趣。
+  claim_scope: basic_fact
+  accessed_date: null
+- evidence_id: evd-sta-chicago-003
+  field: 创作过程/组织
+  source_id: ch28-united-states
+  source_span: L1068
+  original_quote: 1934年前后，芝加哥的平面设计又受到创立“27名芝加哥设计师”组织的推动，这个组织通过广泛在芝加哥和其他地方发售年鉴，宣传成员的作品。
+  claim_scope: basic_fact
+  accessed_date: null

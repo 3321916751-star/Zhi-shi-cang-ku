@@ -1,0 +1,32 @@
+# 证据表 · viktor-deni
+# 生成：scripts/build_evidence.py（evidence_id / source_id / source_span / original_quote 不要手改）
+# 手填：field =「<字段组>/<项目>」，claim_scope = 五级之一
+# 空 field 或空 claim_scope 视为未登记，check_evidence.py 报 E。
+schema_version: 1
+kind: evidence-table
+ku_id: persons/viktor-deni.md
+ku_type: person
+doc_id: ch20-soviet-union
+independence_group: book_ch20-soviet-union
+evidence:
+- evidence_id: evd-viktor-deni-001
+  field: 基本信息/身份
+  source_id: ch20-soviet-union
+  source_span: L64
+  original_quote: 画家维克多·戴尼（Viktor Deni）是讽刺海报的重要画家，他主要讽刺沙皇的拥护者和资本家一类人。
+  claim_scope: basic_fact
+  accessed_date: null
+- evidence_id: evd-viktor-deni-002
+  field: 创作过程/风格
+  source_id: ch20-soviet-union
+  source_span: L64
+  original_quote: 他的画更类似于报纸上的漫画而不像是海报上的图画，但是这些画在海报格式中的再创作使得海报得以广泛地传播。
+  claim_scope: basic_fact
+  accessed_date: null
+- evidence_id: evd-viktor-deni-003
+  field: 创作过程/合作
+  source_id: ch20-soviet-union
+  source_span: L64
+  original_quote: 在戴尼的另一个海报中，诗人杰米扬·拜德尼（Demyan Bedni）创作了海报上的文字，该海报把资本家刻画成了一个大腹便便的人，头戴皇冠和礼帽，沉溺于金币的海洋中。
+  claim_scope: basic_fact
+  accessed_date: null

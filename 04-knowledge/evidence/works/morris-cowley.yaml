@@ -1,0 +1,25 @@
+# 证据表 · morris-cowley
+# 生成：scripts/build_evidence.py（evidence_id / source_id / source_span / original_quote 不要手改）
+# 手填：field =「<字段组>/<项目>」，claim_scope = 五级之一
+# 空 field 或空 claim_scope 视为未登记，check_evidence.py 报 E。
+schema_version: 1
+kind: evidence-table
+ku_id: works/morris-cowley.md
+ku_type: work
+doc_id: ch23-britain
+independence_group: book_ch23-britain
+evidence:
+- evidence_id: evd-morris-cowley-001
+  field: 基本信息/时间
+  source_id: ch23-britain
+  source_span: L214
+  original_quote: 1915年起，莫里斯开始设计更大版本的车型考利（Cowley），考利有两座与四座两个版本。
+  claim_scope: basic_fact
+  accessed_date: null
+- evidence_id: evd-morris-cowley-002
+  field: 创作过程/生产
+  source_id: ch23-britain
+  source_span: L214
+  original_quote: 与福特不一样的是，莫里斯从其供应商那里购买部件，在底特律（Detroit）配备部件以生产考利。
+  claim_scope: basic_fact
+  accessed_date: null

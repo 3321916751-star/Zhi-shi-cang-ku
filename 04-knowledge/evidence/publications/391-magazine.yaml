@@ -1,0 +1,39 @@
+# 证据表 · 391-magazine
+# 生成：scripts/build_evidence.py（evidence_id / source_id / source_span / original_quote 不要手改）
+# 手填：field =「<字段组>/<项目>」，claim_scope = 五级之一
+# 空 field 或空 claim_scope 视为未登记，check_evidence.py 报 E。
+schema_version: 1
+kind: evidence-table
+ku_id: publications/391-magazine.md
+ku_type: publication
+doc_id: ch18-avant-garde
+independence_group: book_ch18-avant-garde
+evidence:
+- evidence_id: evd-391-magazine-001
+  field: 基本信息/创办
+  source_id: ch18-avant-garde
+  source_span: L617
+  original_quote: 1917年，皮比亚在巴塞罗那开始创办一份尖刻的文学报。
+  claim_scope: basic_fact
+  accessed_date: null
+- evidence_id: evd-391-magazine-002
+  field: 基本信息/命名
+  source_id: ch18-avant-garde
+  source_span: L617
+  original_quote: 他将之称为《391》，以此向斯蒂格利茨致敬。
+  claim_scope: basic_fact
+  accessed_date: null
+- evidence_id: evd-391-magazine-003
+  field: 创作过程/合作者
+  source_id: ch18-avant-garde
+  source_span: L617
+  original_quote: 他的合作者包括马塞尔·杜尚和曼·雷（Man Ray, 1890—1976年），曼·雷是一位美国摄影师，在一战后成为巴黎达达主义和超现实主义的一分子。
+  claim_scope: basic_fact
+  accessed_date: null
+- evidence_id: evd-391-magazine-004
+  field: 创作过程/版面
+  source_id: ch18-avant-garde
+  source_span: L617
+  original_quote: 皮比亚于1918年抵达苏黎世，与达达主义者保持联系，并出版了另一期《391》报纸，也为扎拉做编辑的《达达》第4-5期创作了机器图纸。
+  claim_scope: basic_fact
+  accessed_date: null

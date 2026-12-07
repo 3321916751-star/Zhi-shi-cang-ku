@@ -1,0 +1,32 @@
+# 证据表 · mccormick-reaper
+# 生成：scripts/build_evidence.py（evidence_id / source_id / source_span / original_quote 不要手改）
+# 手填：field =「<字段组>/<项目>」，claim_scope = 五级之一
+# 空 field 或空 claim_scope 视为未登记，check_evidence.py 报 E。
+schema_version: 1
+kind: evidence-table
+ku_id: persons/mccormick-reaper.md
+ku_type: person
+doc_id: ch08-industrial-revolution
+independence_group: book_ch08-industrial-revolution
+evidence:
+- evidence_id: evd-mccormick-reaper-001
+  field: 评价与研究/背景
+  source_id: ch08-industrial-revolution
+  source_span: L730
+  original_quote: 为了解决南方奴隶区以外农业劳动力短缺问题，美国发明家们在农业机械的设计上做出了诸多改良。
+  claim_scope: basic_fact
+  accessed_date: null
+- evidence_id: evd-mccormick-reaper-002
+  field: 创作过程/收割机
+  source_id: ch08-industrial-revolution
+  source_span: L732
+  original_quote: 奥贝德·赫西（Obed Hussey, 1792—1860年）和赛勒斯·麦克尔米克（Cyrus McCormicj, 1809—1884年）都分别于1833年和1834年独立生产了相互竞争的收割机产品。
+  claim_scope: basic_fact
+  accessed_date: null
+- evidence_id: evd-mccormick-reaper-003
+  field: 评价与研究/特点
+  source_id: ch08-industrial-revolution
+  source_span: L734
+  original_quote: 麦克尔米克同其他早期企业家一样，他在市场销售和生产方面都是创新者。
+  claim_scope: source_claim
+  accessed_date: null

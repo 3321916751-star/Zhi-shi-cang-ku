@@ -1,0 +1,25 @@
+# 证据表 · susie-cooper
+# 生成：scripts/build_evidence.py（evidence_id / source_id / source_span / original_quote 不要手改）
+# 手填：field =「<字段组>/<项目>」，claim_scope = 五级之一
+# 空 field 或空 claim_scope 视为未登记，check_evidence.py 报 E。
+schema_version: 1
+kind: evidence-table
+ku_id: persons/susie-cooper.md
+ku_type: person
+doc_id: ch23-britain
+independence_group: book_ch23-britain
+evidence:
+- evidence_id: evd-susie-cooper-001
+  field: 创作过程/创业
+  source_id: ch23-britain
+  source_span: L160
+  original_quote: 1929年，库珀成立了她自己的陶瓷厂，创建了自己的陶瓷设计形式，设计了有着平版印刷过度纹饰的彩色表面。
+  claim_scope: basic_fact
+  accessed_date: null
+- evidence_id: evd-susie-cooper-002
+  field: 创作过程/委托
+  source_id: ch23-britain
+  source_span: L311
+  original_quote: 座位方面增加了设计元素，航空公司委托苏西·库珀（Susie Cooper, 1902—1995）设计了一套独特的碗碟，库珀是英国有名的陶瓷艺术家。
+  claim_scope: basic_fact
+  accessed_date: null

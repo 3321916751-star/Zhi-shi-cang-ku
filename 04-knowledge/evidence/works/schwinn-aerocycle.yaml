@@ -1,0 +1,39 @@
+# 证据表 · schwinn-aerocycle
+# 生成：scripts/build_evidence.py（evidence_id / source_id / source_span / original_quote 不要手改）
+# 手填：field =「<字段组>/<项目>」，claim_scope = 五级之一
+# 空 field 或空 claim_scope 视为未登记，check_evidence.py 报 E。
+schema_version: 1
+kind: evidence-table
+ku_id: works/schwinn-aerocycle.md
+ku_type: work
+doc_id: ch28-united-states
+independence_group: book_ch28-united-states
+evidence:
+- evidence_id: evd-schwinn-aerocycle-001
+  field: 创作过程/造型
+  source_id: ch28-united-states
+  source_span: L679
+  original_quote: 20世纪二三十年代，印第安摩托车制造公司也为“印第安首席”款（Indian Chief）摩托车设计了流线型的造型，而1934年施温（Schwinn）推出了一款流线型自行车“飞行自行车”（Aerocycle）。
+  claim_scope: basic_fact
+  accessed_date: null
+- evidence_id: evd-schwinn-aerocycle-002
+  field: 创作过程/造型
+  source_id: ch28-united-states
+  source_span: L679
+  original_quote: “飞行自行车”具有外倾的挡泥板和一个泪滴形的箱体，里面安装着像“克莱斯勒气流”汽车那样的嵌入式的大灯。
+  claim_scope: basic_fact
+  accessed_date: null
+- evidence_id: evd-schwinn-aerocycle-003
+  field: 创作过程/轮胎
+  source_id: ch28-united-states
+  source_span: L679
+  original_quote: 这也是第一辆有充气轮胎的自行车，这种宽的充气轮胎能在相对较低的压力下充气。
+  claim_scope: basic_fact
+  accessed_date: null
+- evidence_id: evd-schwinn-aerocycle-004
+  field: 创作过程/结局
+  source_id: ch28-united-states
+  source_span: L679
+  original_quote: 但是它没有持续太久，因为流线型元素使自行车更重，并且更难蹬动。
+  claim_scope: basic_fact
+  accessed_date: null

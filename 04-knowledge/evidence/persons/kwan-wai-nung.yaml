@@ -1,0 +1,32 @@
+# 证据表 · kwan-wai-nung
+# 生成：scripts/build_evidence.py（evidence_id / source_id / source_span / original_quote 不要手改）
+# 手填：field =「<字段组>/<项目>」，claim_scope = 五级之一
+# 空 field 或空 claim_scope 视为未登记，check_evidence.py 报 E。
+schema_version: 1
+kind: evidence-table
+ku_id: persons/kwan-wai-nung.md
+ku_type: person
+doc_id: ch34-asia-india-burma
+independence_group: book_ch34-asia-india-burma
+evidence:
+- evidence_id: evd-kwan-wai-nung-001
+  field: 创作过程/称誉
+  source_id: ch34-asia-india-burma
+  source_span: L290
+  original_quote: 香港制造能力的进步还表现在了平面设计的发展中，它不仅被用于制作新工业产品的广告与包装，还广泛地应用在中国香港生产的众多药品上。
+  claim_scope: basic_fact
+  accessed_date: null
+- evidence_id: evd-kwan-wai-nung-002
+  field: 创作过程/上海
+  source_id: ch34-asia-india-burma
+  source_span: L290
+  original_quote: 有着中西结合艺术世家背景的关蕙农于1912年离开香港前往上海，他在那里与高氏兄弟一起为《真相画报》（True Record）工作直至次年停刊。
+  claim_scope: basic_fact
+  accessed_date: null
+- evidence_id: evd-kwan-wai-nung-003
+  field: 创作过程/回港
+  source_id: ch34-asia-india-burma
+  source_span: L290
+  original_quote: 回到香港之后，他重新回到了《南华早报》（South China Morning Post）英文日报版美术编辑的职位上，后于1915年离开并创办了自己的公司——亚洲石印局（Asiatic Litho Printing Press）。
+  claim_scope: basic_fact
+  accessed_date: null

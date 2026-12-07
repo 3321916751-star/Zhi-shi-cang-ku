@@ -1,0 +1,32 @@
+# 证据表 · french-luxury-policy
+# 生成：scripts/build_evidence.py（evidence_id / source_id / source_span / original_quote 不要手改）
+# 手填：field =「<字段组>/<项目>」，claim_scope = 五级之一
+# 空 field 或空 claim_scope 视为未登记，check_evidence.py 报 E。
+schema_version: 1
+kind: evidence-table
+ku_id: terms/french-luxury-policy.md
+ku_type: term
+doc_id: ch22-france
+independence_group: book_ch22-france
+evidence:
+- evidence_id: evd-french-luxury-policy-001
+  field: 创作过程/立场
+  source_id: ch22-france
+  source_span: L10
+  original_quote: 法国政府一直在奢侈品制造方面支持国家至上，不鼓励为国内和海外市场大批量制造不那么昂贵的产品。
+  claim_scope: basic_fact
+  accessed_date: null
+- evidence_id: evd-french-luxury-policy-002
+  field: 评价与研究/结果
+  source_id: ch22-france
+  source_span: L10
+  original_quote: 事实上，大批量制造的缓慢发展，使法国在工业强国争取成为世界经济霸主的竞赛中处于不利地位。
+  claim_scope: basic_fact
+  accessed_date: null
+- evidence_id: evd-french-luxury-policy-003
+  field: 创作过程/背景
+  source_id: ch22-france
+  source_span: L10
+  original_quote: 由于一战，法国对德国的效率抱有小心谨慎的态度，但他们也警觉地看到了美国发展迅猛的大众社会。
+  claim_scope: basic_fact
+  accessed_date: null

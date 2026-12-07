@@ -1,0 +1,39 @@
+# 证据表 · indian-vernacular-press
+# 生成：scripts/build_evidence.py（evidence_id / source_id / source_span / original_quote 不要手改）
+# 手填：field =「<字段组>/<项目>」，claim_scope = 五级之一
+# 空 field 或空 claim_scope 视为未登记，check_evidence.py 报 E。
+schema_version: 1
+kind: evidence-table
+ku_id: terms/indian-vernacular-press.md
+ku_type: term
+doc_id: ch16-asia-africa-preindustrial
+independence_group: book_ch16-asia-africa-preindustrial
+evidence:
+- evidence_id: evd-indian-vernacular-press-001
+  field: 题名/中文名
+  source_id: ch16-asia-africa-preindustrial
+  source_span: L125
+  original_quote: 由于印度语音和文字的多样性，各地区用于不同语言的金属印刷就产生了。
+  claim_scope: basic_fact
+  accessed_date: null
+- evidence_id: evd-indian-vernacular-press-002
+  field: 基本信息/早期业主
+  source_id: ch16-asia-africa-preindustrial
+  source_span: L125
+  original_quote: 19世纪初期，除个别外，印度印刷业的业主都是英国人。
+  claim_scope: basic_fact
+  accessed_date: null
+- evidence_id: evd-indian-vernacular-press-003
+  field: 创作过程/报刊
+  source_id: ch16-asia-africa-preindustrial
+  source_span: L125
+  original_quote: 譬如《孟加拉公报》（Bengal Gazette），就被一些人认为是印度的第一份报刊。
+  claim_scope: basic_fact
+  accessed_date: null
+- evidence_id: evd-indian-vernacular-press-004
+  field: 创作过程/白话
+  source_id: ch16-asia-africa-preindustrial
+  source_span: L125
+  original_quote: 这些报刊是用英文出版的，但是19世纪初期，印度出版的白话文报刊开始出现，与英国人经营的出版物形成了相对应的土著出版物。
+  claim_scope: basic_fact
+  accessed_date: null

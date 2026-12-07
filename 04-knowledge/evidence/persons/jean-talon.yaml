@@ -1,0 +1,46 @@
+# 证据表 · jean-talon
+# 生成：scripts/build_evidence.py（evidence_id / source_id / source_span / original_quote 不要手改）
+# 手填：field =「<字段组>/<项目>」，claim_scope = 五级之一
+# 空 field 或空 claim_scope 视为未登记，check_evidence.py 报 E。
+schema_version: 1
+kind: evidence-table
+ku_id: persons/jean-talon.md
+ku_type: person
+doc_id: ch14-canada-australia-nz
+independence_group: book_ch14-canada-australia-nz
+evidence:
+- evidence_id: evd-jean-talon-001
+  field: 题名/中文名
+  source_id: ch14-canada-australia-nz
+  source_span: L9
+  original_quote: 就在他们在这片土地上站稳脚跟之前，一位名叫让·泰龙（Jean Talon, 1625—1694年）的法国军官已于1665到了那里，并开始发展制造业经济。
+  claim_scope: basic_fact
+  accessed_date: null
+- evidence_id: evd-jean-talon-002
+  field: 创作过程/工厂
+  source_id: ch14-canada-australia-nz
+  source_span: L9
+  original_quote: 他兴建工厂，生产可以满足定居者需求的产品以及出 口产品。
+  claim_scope: basic_fact
+  accessed_date: null
+- evidence_id: evd-jean-talon-003
+  field: 创作过程/手工业
+  source_id: ch14-canada-australia-nz
+  source_span: L9
+  original_quote: 此外，泰龙还鼓励家庭手工业并开展造船工业。
+  claim_scope: basic_fact
+  accessed_date: null
+- evidence_id: evd-jean-talon-004
+  field: 创作过程/结局
+  source_id: ch14-canada-australia-nz
+  source_span: L9
+  original_quote: 在1672年回到法国后，他开办的企业都衰落了，而法国人也回到了资源开发的老路上。
+  claim_scope: basic_fact
+  accessed_date: null
+- evidence_id: evd-jean-talon-005
+  field: 创作过程/钢铁厂
+  source_id: ch14-canada-australia-nz
+  source_span: L9
+  original_quote: 至18世纪40年代，它已经在为法国定居者和军队生产铸铁的炉子、锅碗瓢盆和枪支弹药了。
+  claim_scope: basic_fact
+  accessed_date: null

@@ -1,0 +1,25 @@
+# 证据表 · chrysler-art-color-section
+# 生成：scripts/build_evidence.py（evidence_id / source_id / source_span / original_quote 不要手改）
+# 手填：field =「<字段组>/<项目>」，claim_scope = 五级之一
+# 空 field 或空 claim_scope 视为未登记，check_evidence.py 报 E。
+schema_version: 1
+kind: evidence-table
+ku_id: institutions/chrysler-art-color-section.md
+ku_type: institution
+doc_id: ch28-united-states
+independence_group: book_ch28-united-states
+evidence:
+- evidence_id: evd-chrysler-art-color-section-001
+  field: 基本信息/性质
+  source_id: ch28-united-states
+  source_span: L544
+  original_quote: 最初迪特里希作为独立设计师为“艺术与色彩部”工作，为一些克莱斯勒和迪索托的车型设计外观。
+  claim_scope: basic_fact
+  accessed_date: null
+- evidence_id: evd-chrysler-art-color-section-002
+  field: 创作过程/接管
+  source_id: ch28-united-states
+  source_span: L544
+  original_quote: 1935年亨德森离职后，他接管了“艺术与色彩部”，但是，尽管他具有丰富的车身制造经验，他也没能克服利弗·克拉克和车身工程师的强烈影响，因此1940年他离开了克莱斯勒公司。
+  claim_scope: basic_fact
+  accessed_date: null

@@ -1,0 +1,25 @@
+# 证据表 · vladimir-yourkevitch
+# 生成：scripts/build_evidence.py（evidence_id / source_id / source_span / original_quote 不要手改）
+# 手填：field =「<字段组>/<项目>」，claim_scope = 五级之一
+# 空 field 或空 claim_scope 视为未登记，check_evidence.py 报 E。
+schema_version: 1
+kind: evidence-table
+ku_id: persons/vladimir-yourkevitch.md
+ku_type: person
+doc_id: ch22-france
+independence_group: book_ch22-france
+evidence:
+- evidence_id: evd-vladimir-yourkevitch-001
+  field: 基本信息/身份
+  source_id: ch22-france
+  source_span: L255
+  original_quote: 诺曼底号在结构上有很多创新，特别是俄国移民船舶建筑师弗拉迪米尔·亚克维奇（Vladimir Yourkevitch, 1885—1964）设计的两端狭窄的船体和水下的球首，亚克维奇曾经设计俄国战舰，以开发现代船体而闻名。
+  claim_scope: basic_fact
+  accessed_date: null
+- evidence_id: evd-vladimir-yourkevitch-002
+  field: 创作过程/作品
+  source_id: ch22-france
+  source_span: L255
+  original_quote: 亚克维奇还将所有甲板机械遮蔽起来，实现沿甲板无遮挡的远景，轮船的风格追随一种美的感觉。
+  claim_scope: basic_fact
+  accessed_date: null

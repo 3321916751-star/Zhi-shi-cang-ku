@@ -1,0 +1,32 @@
+# 证据表 · medina-modern-style
+# 生成：scripts/build_evidence.py（evidence_id / source_id / source_span / original_quote 不要手改）
+# 手填：field =「<字段组>/<项目>」，claim_scope = 五级之一
+# 空 field 或空 claim_scope 视为未登记，check_evidence.py 报 E。
+schema_version: 1
+kind: evidence-table
+ku_id: persons/medina-modern-style.md
+ku_type: person
+doc_id: ch30-latin-america-south
+independence_group: book_ch30-latin-america-south
+evidence:
+- evidence_id: evd-medina-modern-style-001
+  field: 创作过程/比较
+  source_id: ch30-latin-america-south
+  source_span: L370
+  original_quote: 据艺术史学家阿尔瓦罗·梅迪纳（Álvaro Medina）的研究，墨西亚的作品呈现出一种新的现代风格，而里卡多·伦多延续了的则是传统的插画技法。
+  claim_scope: basic_fact
+  accessed_date: null
+- evidence_id: evd-medina-modern-style-002
+  field: 创作过程/里程碑
+  source_id: ch30-latin-america-south
+  source_span: L370
+  original_quote: 因此，墨西亚的弗里斯克拉广告是哥伦比亚早期广告的里程碑，甚至20世纪30年代的广告，包括采用装饰艺术字体和偶尔抽象装饰的广告，也不能与之相比。
+  claim_scope: basic_fact
+  accessed_date: null
+- evidence_id: evd-medina-modern-style-003
+  field: 创作过程/刊物
+  source_id: ch30-latin-america-south
+  source_span: L370
+  original_quote: 上述许多此类广告主要刊登在一本于1935年开始出版的文化杂志《潘》上。
+  claim_scope: basic_fact
+  accessed_date: null

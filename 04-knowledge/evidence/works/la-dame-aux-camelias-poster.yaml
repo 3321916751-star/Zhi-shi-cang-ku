@@ -1,0 +1,32 @@
+# 证据表 · la-dame-aux-camelias-poster
+# 生成：scripts/build_evidence.py（evidence_id / source_id / source_span / original_quote 不要手改）
+# 手填：field =「<字段组>/<项目>」，claim_scope = 五级之一
+# 空 field 或空 claim_scope 视为未登记，check_evidence.py 报 E。
+schema_version: 1
+kind: evidence-table
+ku_id: works/la-dame-aux-camelias-poster.md
+ku_type: work
+doc_id: ch12-art-nouveau
+independence_group: book_ch12-art-nouveau
+evidence:
+- evidence_id: evd-la-dame-aux-camelias-poster-001
+  field: 题名/中文名
+  source_id: ch12-art-nouveau
+  source_span: L233
+  original_quote: 在《茶花女》（La Dame aux Camélias）的海报中，这是亚历山大·大仲马关于一个在劫难逃的妓女的歌剧，其特征是扮演妓女角色的贝恩哈特身着白色服装站在繁星点点的蓝色背景前面（图12.12）。
+  claim_scope: basic_fact
+  accessed_date: null
+- evidence_id: evd-la-dame-aux-camelias-poster-002
+  field: 创作过程/字体
+  source_id: ch12-art-nouveau
+  source_span: L233
+  original_quote: 其字体从无衬线体标准罗马体的变体变化到展现法国新艺术风格的更风格化的曲线形字体。
+  claim_scope: basic_fact
+  accessed_date: null
+- evidence_id: evd-la-dame-aux-camelias-poster-003
+  field: 创作过程/边框
+  source_id: ch12-art-nouveau
+  source_span: L233
+  original_quote: 穆夏借用了鞭形线，这或许来自于吉玛德，将它作为文本和贝恩哈特自己的边框。
+  claim_scope: basic_fact
+  accessed_date: null

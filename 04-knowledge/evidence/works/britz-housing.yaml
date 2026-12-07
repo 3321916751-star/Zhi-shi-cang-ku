@@ -1,0 +1,18 @@
+# 证据表 · britz-housing
+# 生成：scripts/build_evidence.py（evidence_id / source_id / source_span / original_quote 不要手改）
+# 手填：field =「<字段组>/<项目>」，claim_scope = 五级之一
+# 空 field 或空 claim_scope 视为未登记，check_evidence.py 报 E。
+schema_version: 1
+kind: evidence-table
+ku_id: works/britz-housing.md
+ku_type: work
+doc_id: ch21-weimar-germany
+independence_group: book_ch21-weimar-germany
+evidence:
+- evidence_id: evd-britz-housing-001
+  field: 基本信息/设计者
+  source_id: ch21-weimar-germany
+  source_span: L377
+  original_quote: 在柏林，布朗诺·陶特将自己对大众表现主义的期望展现在了“布里茨住宅”这个大型项目中，这座马蹄形环状建筑物被开放式的公共绿地所围绕，社会主义建筑组织（GEHAG）在投资布里茨住宅时就希望能够为工薪阶层提供廉价的都市住宅。
+  claim_scope: basic_fact
+  accessed_date: null

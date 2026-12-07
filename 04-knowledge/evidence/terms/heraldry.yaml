@@ -1,0 +1,67 @@
+# 证据表 · heraldry
+# 生成：scripts/build_evidence.py（evidence_id / source_id / source_span / original_quote 不要手改）
+# 手填：field =「<字段组>/<项目>」，claim_scope = 五级之一
+# 空 field 或空 claim_scope 视为未登记，check_evidence.py 报 E。
+schema_version: 1
+kind: evidence-table
+ku_id: terms/heraldry.md
+ku_type: term
+doc_id: ch04-medieval-islamic
+independence_group: book_ch04-medieval-islamic
+evidence:
+- evidence_id: evd-heraldry-001
+  field: 基本信息/初始持有者
+  source_id: ch04-medieval-islamic
+  source_span: L145
+  original_quote: 中世纪时期，人们用纹章和徽章来代表封建等级制度中地位较高的家族。
+  claim_scope: source_claim
+  accessed_date: null
+- evidence_id: evd-heraldry-002
+  field: 基本信息/佩戴者身份
+  source_id: ch04-medieval-islamic
+  source_span: L145
+  original_quote: 从一开始，徽章就同上流社会联系在一起，佩戴徽章是绅士或淑女的标志。
+  claim_scope: source_claim
+  accessed_date: null
+- evidence_id: evd-heraldry-003
+  field: 基本信息/承载物
+  source_id: ch04-medieval-islamic
+  source_span: L145
+  original_quote: 徽章就像早期的印章一样被印在盔甲或其他所有物上。
+  claim_scope: source_claim
+  accessed_date: null
+- evidence_id: evd-heraldry-004
+  field: 历史用法/范围扩大
+  source_id: ch04-medieval-islamic
+  source_span: L145
+  original_quote: 其使用范围也从私人或家族扩大到了机构和协会，例如行会、辖区、教堂及学院。
+  claim_scope: source_claim
+  accessed_date: null
+- evidence_id: evd-heraldry-005
+  field: 历史用法/制度后果
+  source_id: ch04-medieval-islamic
+  source_span: L145
+  original_quote: 对徽章的新应用促进了公司公章和其他认证方式的发展。
+  claim_scope: source_claim
+  accessed_date: null
+- evidence_id: evd-heraldry-006
+  field: 历史用法/商业借用
+  source_id: ch04-medieval-islamic
+  source_span: L147
+  original_quote: 客栈老板参考了名门贵族开设的客栈带有家徽标志的做法。
+  claim_scope: source_claim
+  accessed_date: null
+- evidence_id: evd-heraldry-007
+  field: 来源实例/店名
+  source_id: ch04-medieval-islamic
+  source_span: L147
+  original_quote: 因此，有些客栈取名为红色狮子（the Red Lion）、绿色的龙（the Green Dragon）或国王的力量（the King's Arms）。
+  claim_scope: basic_fact
+  accessed_date: null
+- evidence_id: evd-heraldry-008
+  field: 来源实例/制作方式
+  source_id: ch04-medieval-islamic
+  source_span: L147
+  original_quote: 这些标志往往是被绘制或雕刻出来的，并被用铁条附着在某一建筑上。
+  claim_scope: source_claim
+  accessed_date: null

@@ -1,0 +1,39 @@
+# 证据表 · mark-v-tank
+# 生成：scripts/build_evidence.py（evidence_id / source_id / source_span / original_quote 不要手改）
+# 手填：field =「<字段组>/<项目>」，claim_scope = 五级之一
+# 空 field 或空 claim_scope 视为未登记，check_evidence.py 报 E。
+schema_version: 1
+kind: evidence-table
+ku_id: works/mark-v-tank.md
+ku_type: work
+doc_id: ch19-first-world-war
+independence_group: book_ch19-first-world-war
+evidence:
+- evidence_id: evd-mark-v-tank-001
+  field: 创作过程/问题
+  source_id: ch19-first-world-war
+  source_span: L21
+  original_quote: 操作人员不得不面对低能见度、有害气体、高温，甚至车辆经常会在软泥浆中停下来的问题。
+  claim_scope: basic_fact
+  accessed_date: null
+- evidence_id: evd-mark-v-tank-002
+  field: 基本信息/改进
+  source_id: ch19-first-world-war
+  source_span: L21
+  original_quote: 1918年中期，英国通过一个圆形支撑框架成功地解决了“马克V”型坦克的这一问题。
+  claim_scope: basic_fact
+  accessed_date: null
+- evidence_id: evd-mark-v-tank-003
+  field: 基本信息/改进
+  source_id: ch19-first-world-war
+  source_span: L21
+  original_quote: 这个圆形支撑框架可以被丢弃在一个战壕里，它的作用就像一个踏脚石，使坦克可以顺利通过。
+  claim_scope: basic_fact
+  accessed_date: null
+- evidence_id: evd-mark-v-tank-004
+  field: 创作过程/采用
+  source_id: ch19-first-world-war
+  source_span: L21
+  original_quote: 当它在1917年被引进时表现得并不好，因此法国军队放弃了“焦施耐德”型坦克，而选择了英国的“马克V”型坦克。
+  claim_scope: basic_fact
+  accessed_date: null

@@ -1,0 +1,18 @@
+# 证据表 · c37-seg-210
+# 生成：scripts/build_evidence.py（evidence_id / source_id / source_span / original_quote 不要手改）
+# 手填：field =「<字段组>/<项目>」，claim_scope = 五级之一
+# 空 field 或空 claim_scope 视为未登记，check_evidence.py 报 E。
+schema_version: 1
+kind: evidence-table
+ku_id: terms/c37-seg-210.md
+ku_type: term
+doc_id: ch37-second-world-war
+independence_group: book_ch37-second-world-war
+evidence:
+- evidence_id: evd-c37-seg-210-001
+  field: 创作过程/要点1
+  source_id: ch37-second-world-war
+  source_span: L599
+  original_quote: 当这两个国家的独裁领导人本尼托·墨索里尼和阿道夫·希特勒分别于1922和1933年上台之后即刻成立了宣传部，在他们对英国、俄罗斯和美国开战的时候，他们已经有了精良而运行平稳的宣传机构，直到他们开始慢慢走向失败。
+  claim_scope: basic_fact
+  accessed_date: null

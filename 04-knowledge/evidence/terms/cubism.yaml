@@ -1,0 +1,32 @@
+# 证据表 · cubism
+# 生成：scripts/build_evidence.py（evidence_id / source_id / source_span / original_quote 不要手改）
+# 手填：field =「<字段组>/<项目>」，claim_scope = 五级之一
+# 空 field 或空 claim_scope 视为未登记，check_evidence.py 报 E。
+schema_version: 1
+kind: evidence-table
+ku_id: terms/cubism.md
+ku_type: term
+doc_id: ch18-avant-garde
+independence_group: book_ch18-avant-garde
+evidence:
+- evidence_id: evd-cubism-001
+  field: 评价与研究/定位
+  source_id: ch18-avant-garde
+  source_span: L64
+  original_quote: 在所有的先锋派运动中，立体主义对商业艺术和图形设计的影响最大。
+  claim_scope: basic_fact
+  accessed_date: null
+- evidence_id: evd-cubism-002
+  field: 基本信息/理论表述
+  source_id: ch18-avant-garde
+  source_span: L64
+  original_quote: 正如诗人纪尧姆·阿波利奈尔（Guillaume Apollinaire），一个立体主义的领军支持者，在他1913年出版的论文集《立体主义画家》（Les Peintres cubistes）（The Cubist Painters）写道，“立体主义与旧学派的画不一样，因为立体主义针对的不是艺术模仿，而是艺术创新”。
+  claim_scope: basic_fact
+  accessed_date: null
+- evidence_id: evd-cubism-003
+  field: 创作过程/对象处理
+  source_id: ch18-avant-garde
+  source_span: L64
+  original_quote: 阿波利奈尔指出，立体主义者不会用自然主义风格描绘他们作品的主体对象，而是构造一个新的词汇去描述一个人像或静止的生命，他的构图有自己的布局合理性所在。
+  claim_scope: basic_fact
+  accessed_date: null

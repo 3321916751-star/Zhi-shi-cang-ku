@@ -1,0 +1,39 @@
+# 证据表 · italian-craft-exhibitions
+# 生成：scripts/build_evidence.py（evidence_id / source_id / source_span / original_quote 不要手改）
+# 手填：field =「<字段组>/<项目>」，claim_scope = 五级之一
+# 空 field 或空 claim_scope 视为未登记，check_evidence.py 报 E。
+schema_version: 1
+kind: evidence-table
+ku_id: events/italian-craft-exhibitions.md
+ku_type: event
+doc_id: ch33-africa
+independence_group: book_ch33-africa
+evidence:
+- evidence_id: evd-italian-craft-exhibitions-001
+  field: 创作过程/组织
+  source_id: ch33-africa
+  source_span: L224
+  original_quote: “本土应用艺术政府办公室”组织博览会和展览，特别是一年一度的黎波里贸易博览会。
+  claim_scope: basic_fact
+  accessed_date: null
+- evidence_id: evd-italian-craft-exhibitions-002
+  field: 创作过程/利比亚馆
+  source_id: ch33-africa
+  source_span: L224
+  original_quote: 1936年的展览会上展出了利比亚艺术馆（Tripolitania和Cyrenaica于1935年联合起来组成了利比亚殖民地）。
+  claim_scope: basic_fact
+  accessed_date: null
+- evidence_id: evd-italian-craft-exhibitions-003
+  field: 创作过程/城市
+  source_id: ch33-africa
+  source_span: L224
+  original_quote: 米兰和那不勒斯等城市举办的意大利贸易展览会上，也设有手工艺展馆。
+  claim_scope: basic_fact
+  accessed_date: null
+- evidence_id: evd-italian-craft-exhibitions-004
+  field: 创作过程/都灵
+  source_id: ch33-africa
+  source_span: L224
+  original_quote: 1928年的都灵国际展览会上，政府组织了的一个的黎波里村，以土著市场为特色，供应商像在家中那样销售他们的手工艺品。
+  claim_scope: basic_fact
+  accessed_date: null

@@ -1,0 +1,32 @@
+# 证据表 · magasin-pittoresque
+# 生成：scripts/build_evidence.py（evidence_id / source_id / source_span / original_quote 不要手改）
+# 手填：field =「<字段组>/<项目>」，claim_scope = 五级之一
+# 空 field 或空 claim_scope 视为未登记，check_evidence.py 报 E。
+schema_version: 1
+kind: evidence-table
+ku_id: publications/magasin-pittoresque.md
+ku_type: publication
+doc_id: ch11-exhibitions-europe
+independence_group: book_ch11-exhibitions-europe
+evidence:
+- evidence_id: evd-magasin-pittoresque-001
+  field: 基本信息/创办年
+  source_id: ch11-exhibitions-europe
+  source_span: L64
+  original_quote: 最重要的一份是法国最早的月刊《如画杂志》（Magasin Pittoresque），由艾多德·查顿（Édouard Charton, 1807—1890年）创办。
+  claim_scope: basic_fact
+  accessed_date: null
+- evidence_id: evd-magasin-pittoresque-002
+  field: 创作过程/插图
+  source_id: ch11-exhibitions-europe
+  source_span: L64
+  original_quote: 最初，它的插图是来自伦敦杂志的英文版，但第二年后，编辑们为了改善法文版的质量，开始与法国艺术家合作。
+  claim_scope: basic_fact
+  accessed_date: null
+- evidence_id: evd-magasin-pittoresque-003
+  field: 创作过程/主题
+  source_id: ch11-exhibitions-europe
+  source_span: L64
+  original_quote: 所有这些出版物都有着宽泛的教育目标，其特色文章主题是关于科学发现、旅行和其他开启大众对于世界想象的主题。
+  claim_scope: basic_fact
+  accessed_date: null

@@ -1,0 +1,18 @@
+# 证据表 · congress-1910-industrial-resolution
+# 生成：scripts/build_evidence.py（evidence_id / source_id / source_span / original_quote 不要手改）
+# 手填：field =「<字段组>/<项目>」，claim_scope = 五级之一
+# 空 field 或空 claim_scope 视为未登记，check_evidence.py 报 E。
+schema_version: 1
+kind: evidence-table
+ku_id: events/congress-1910-industrial-resolution.md
+ku_type: event
+doc_id: ch34-asia-india-burma
+independence_group: book_ch34-asia-india-burma
+evidence:
+- evidence_id: evd-congress-1910-industrial-resolution-001
+  field: 创作过程/归因
+  source_id: ch34-asia-india-burma
+  source_span: L147
+  original_quote: 在 1910 年的年会中，印度国民大会党将本土手工业的衰弱归因于英国工业的入侵，这也是印度穷困景象的根源所在。
+  claim_scope: basic_fact
+  accessed_date: null

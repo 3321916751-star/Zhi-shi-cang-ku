@@ -1,0 +1,32 @@
+# 证据表 · ninomiya-chuhei-aircraft
+# 生成：scripts/build_evidence.py（evidence_id / source_id / source_span / original_quote 不要手改）
+# 手填：field =「<字段组>/<项目>」，claim_scope = 五级之一
+# 空 field 或空 claim_scope 视为未登记，check_evidence.py 报 E。
+schema_version: 1
+kind: evidence-table
+ku_id: persons/ninomiya-chuhei-aircraft.md
+ku_type: person
+doc_id: ch36-asia-japan
+independence_group: book_ch36-asia-japan
+evidence:
+- evidence_id: evd-ninomiya-chuhei-aircraft-001
+  field: 创作过程/军事
+  source_id: ch36-asia-japan
+  source_span: L180
+  original_quote: 除此之外，军事支持对于发展日本航空业产生了重大的影响。
+  claim_scope: basic_fact
+  accessed_date: null
+- evidence_id: evd-ninomiya-chuhei-aircraft-002
+  field: 创作过程/制作
+  source_id: ch36-asia-japan
+  source_span: L180
+  original_quote: 1893年，日本公民二宫忠八（1866—1936）设计了一架飞行器的草图和模型，装配了一个螺旋桨和起落架，从而完成飞机的首次制作。
+  claim_scope: basic_fact
+  accessed_date: null
+- evidence_id: evd-ninomiya-chuhei-aircraft-003
+  field: 创作过程/工厂
+  source_id: ch36-asia-japan
+  source_span: L180
+  original_quote: 然而，在他将要完成自己的飞机设计时，莱特兄弟已经完成了飞机设计。
+  claim_scope: basic_fact
+  accessed_date: null

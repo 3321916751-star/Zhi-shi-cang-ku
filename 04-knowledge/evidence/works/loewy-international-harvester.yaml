@@ -1,0 +1,39 @@
+# 证据表 · loewy-international-harvester
+# 生成：scripts/build_evidence.py（evidence_id / source_id / source_span / original_quote 不要手改）
+# 手填：field =「<字段组>/<项目>」，claim_scope = 五级之一
+# 空 field 或空 claim_scope 视为未登记，check_evidence.py 报 E。
+schema_version: 1
+kind: evidence-table
+ku_id: works/loewy-international-harvester.md
+ku_type: work
+doc_id: ch28-united-states
+independence_group: book_ch28-united-states
+evidence:
+- evidence_id: evd-loewy-international-harvester-001
+  field: 基本信息/委托方
+  source_id: ch28-united-states
+  source_span: L351
+  original_quote: 1937年，知名农业机械制造商万国收割机公司成为他的新客户。
+  claim_scope: basic_fact
+  accessed_date: null
+- evidence_id: evd-loewy-international-harvester-002
+  field: 创作过程/产品
+  source_id: ch28-united-states
+  source_span: L351
+  original_quote: 罗维重新设计的万国收割机公司的奶油分离器，最初包含很多暴露部件，既危险又不卫生，他在机架上设计了一个漂亮的外壳。
+  claim_scope: basic_fact
+  accessed_date: null
+- evidence_id: evd-loewy-international-harvester-003
+  field: 创作过程/产品
+  source_id: ch28-united-states
+  source_span: L351
+  original_quote: 罗维重新设计了万国收割机公司的法尔默拖拉机，将油箱、发动机和散热器包裹在一个流线型的外壳中，这款设计也与德雷 夫斯为约翰迪尔设计的拖拉机展开了竞争。
+  claim_scope: basic_fact
+  accessed_date: null
+- evidence_id: evd-loewy-international-harvester-004
+  field: 创作过程/综合
+  source_id: ch28-united-states
+  source_span: L351
+  original_quote: 罗维事务所除了重新设计万国收割机公司的装备产品，还更新了公司的标识，重新设计了它销售的大量更换用零件的包装，并且设计了销售新产品的标准的万国收割机服务中心，使其干净现代。
+  claim_scope: basic_fact
+  accessed_date: null

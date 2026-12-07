@@ -1,0 +1,32 @@
+# 证据表 · printing-and-reformation
+# 生成：scripts/build_evidence.py（evidence_id / source_id / source_span / original_quote 不要手改）
+# 手填：field =「<字段组>/<项目>」，claim_scope = 五级之一
+# 空 field 或空 claim_scope 视为未登记，check_evidence.py 报 E。
+schema_version: 1
+kind: evidence-table
+ku_id: events/printing-and-reformation.md
+ku_type: event
+doc_id: ch06-renaissance-ottoman
+independence_group: book_ch06-renaissance-ottoman
+evidence:
+- evidence_id: evd-printing-and-reformation-001
+  field: 创作过程/动因
+  source_id: ch06-renaissance-ottoman
+  source_span: L211
+  original_quote: 一些学者认为，印刷业在德国的传播很大程度上助推了宗教改革，即16世纪发源于欧洲北 部，挑战天主教堂权威的一次运动。
+  claim_scope: interpretive_claim
+  accessed_date: null
+- evidence_id: evd-printing-and-reformation-002
+  field: 创作过程/触发
+  source_id: ch06-renaissance-ottoman
+  source_span: L211
+  original_quote: 1517年，路德在维滕堡城堡教堂（Castle Church in Wittenberg）门上钉上了具有鼓动性的“九十五条论纲”（Ninety-five Theses）。
+  claim_scope: basic_fact
+  accessed_date: null
+- evidence_id: evd-printing-and-reformation-003
+  field: 评价与研究/印刷作用
+  source_id: ch06-renaissance-ottoman
+  source_span: L211
+  original_quote: 之后，复印件被大量印刷并传播开来，将本可能只是一次地方的事件扩大成了影响深远的大争议。
+  claim_scope: source_claim
+  accessed_date: null

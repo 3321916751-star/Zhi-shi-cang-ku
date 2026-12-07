@@ -1,0 +1,32 @@
+# 证据表 · c37-seg-021
+# 生成：scripts/build_evidence.py（evidence_id / source_id / source_span / original_quote 不要手改）
+# 手填：field =「<字段组>/<项目>」，claim_scope = 五级之一
+# 空 field 或空 claim_scope 视为未登记，check_evidence.py 报 E。
+schema_version: 1
+kind: evidence-table
+ku_id: events/c37-seg-021.md
+ku_type: event
+doc_id: ch37-second-world-war
+independence_group: book_ch37-second-world-war
+evidence:
+- evidence_id: evd-c37-seg-021-001
+  field: 创作过程/要点1
+  source_id: ch37-second-world-war
+  source_span: L55
+  original_quote: 1944年，样机模型才被制造出来。
+  claim_scope: basic_fact
+  accessed_date: null
+- evidence_id: evd-c37-seg-021-002
+  field: 创作过程/要点2
+  source_id: ch37-second-world-war
+  source_span: L55
+  original_quote: 早在1940年，这一机型的机身设计已完成，但是迟迟未能解决的发动机问题造成了生产的延迟。
+  claim_scope: basic_fact
+  accessed_date: null
+- evidence_id: evd-c37-seg-021-003
+  field: 创作过程/要点3
+  source_id: ch37-second-world-war
+  source_span: L55
+  original_quote: 正是空军部的不作为和优柔寡断，使得这个本该在德国的空防中发挥强大作用的战斗机未能发挥作用。
+  claim_scope: basic_fact
+  accessed_date: null

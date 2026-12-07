@@ -1,0 +1,32 @@
+# 证据表 · mincho-gothic-typefaces
+# 生成：scripts/build_evidence.py（evidence_id / source_id / source_span / original_quote 不要手改）
+# 手填：field =「<字段组>/<项目>」，claim_scope = 五级之一
+# 空 field 或空 claim_scope 视为未登记，check_evidence.py 报 E。
+schema_version: 1
+kind: evidence-table
+ku_id: terms/mincho-gothic-typefaces.md
+ku_type: term
+doc_id: ch36-asia-japan
+independence_group: book_ch36-asia-japan
+evidence:
+- evidence_id: evd-mincho-gothic-typefaces-001
+  field: 创作过程/体系
+  source_id: ch36-asia-japan
+  source_span: L204
+  original_quote: 在字体设计方面，日本也颇有建树并运用了三大日本书写体系——日本汉字、平假名和片假名（见第5章）。
+  claim_scope: basic_fact
+  accessed_date: null
+- evidence_id: evd-mincho-gothic-typefaces-002
+  field: 创作过程/明朝体
+  source_id: ch36-asia-japan
+  source_span: L204
+  original_quote: 在印刷字体中这三大书写体系一般表现为起源于14世纪的明朝书法的明朝体。
+  claim_scope: basic_fact
+  accessed_date: null
+- evidence_id: evd-mincho-gothic-typefaces-003
+  field: 创作过程/哥特体
+  source_id: ch36-asia-japan
+  source_span: L204
+  original_quote: 1916年，日本出现了明朝体的替代字体即哥特体，该字体来源于英语单词“哥特式”，19世纪用以表示无衬线体，是一种无横笔画和衬线的字体和刻字风格。
+  claim_scope: basic_fact
+  accessed_date: null

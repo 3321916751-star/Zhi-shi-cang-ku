@@ -1,0 +1,135 @@
+{
+ "cards": [
+  {
+   "slug": "christian-jurgensen-thomsen",
+   "type": "person",
+   "path": "04-knowledge/units/persons/christian-jurgensen-thomsen.md",
+   "findings": []
+  },
+  {
+   "slug": "daniel-wilson",
+   "type": "person",
+   "path": "04-knowledge/units/persons/daniel-wilson.md",
+   "findings": []
+  },
+  {
+   "slug": "louis-leakey",
+   "type": "person",
+   "path": "04-knowledge/units/persons/louis-leakey.md",
+   "findings": []
+  },
+  {
+   "slug": "olduvai-gorge",
+   "type": "place",
+   "path": "04-knowledge/units/places/olduvai-gorge.md",
+   "findings": []
+  },
+  {
+   "slug": "aurignacian-industry",
+   "type": "procedure",
+   "path": "04-knowledge/units/procedures/aurignacian-industry.md",
+   "findings": [
+    {
+     "code": "BND.INDUSTRY_QUESTION",
+     "level": "I",
+     "message": "名称含「文化／工业／时期」，须按 level_pairs.PROCEDURE_AS_INDUSTRY 确认：来源是否把它定义为「某类制造」。是则 procedure 成立，只作器物流行标签则不成立",
+     "line": 0
+    }
+   ]
+  },
+  {
+   "slug": "levallois-technique",
+   "type": "procedure",
+   "path": "04-knowledge/units/procedures/levallois-technique.md",
+   "findings": []
+  },
+  {
+   "slug": "oldowan-industry",
+   "type": "procedure",
+   "path": "04-knowledge/units/procedures/oldowan-industry.md",
+   "findings": [
+    {
+     "code": "BND.INDUSTRY_QUESTION",
+     "level": "I",
+     "message": "名称含「文化／工业／时期」，须按 level_pairs.PROCEDURE_AS_INDUSTRY 确认：来源是否把它定义为「某类制造」。是则 procedure 成立，只作器物流行标签则不成立",
+     "line": 0
+    }
+   ]
+  },
+  {
+   "slug": "composite-tool",
+   "type": "term",
+   "path": "04-knowledge/units/terms/composite-tool.md",
+   "findings": []
+  },
+  {
+   "slug": "three-age-system",
+   "type": "term",
+   "path": "04-knowledge/units/terms/three-age-system.md",
+   "findings": []
+  },
+  {
+   "slug": "acheulean-handaxe",
+   "type": "work",
+   "path": "04-knowledge/units/works/acheulean-handaxe.md",
+   "findings": [
+    {
+     "code": "BND.REL_LEVEL_WARN",
+     "level": "W",
+     "message": "`follows` 两端不同层（work → procedure）：编年可以跨层，但须说明是在给哪一端断代；若两端同层可用（器物对器物、工业对工业），不得跨层",
+     "line": 0
+    }
+   ]
+  },
+  {
+   "slug": "holmgaard-bow",
+   "type": "work",
+   "path": "04-knowledge/units/works/holmgaard-bow.md",
+   "findings": []
+  },
+  {
+   "slug": "jomon-pottery",
+   "type": "work",
+   "path": "04-knowledge/units/works/jomon-pottery.md",
+   "findings": []
+  },
+  {
+   "slug": "langdale-polished-axe",
+   "type": "work",
+   "path": "04-knowledge/units/works/langdale-polished-axe.md",
+   "findings": [
+    {
+     "code": "BND.KIND_ONLY",
+     "level": "I",
+     "message": "名称含器型词（工场产品），正文无单件证据，实为器型卡；实例须另建卡并用 instance_of 指回",
+     "line": 0
+    }
+   ]
+  }
+ ],
+ "totals": {
+  "cards": 13,
+  "E": 0,
+  "W": 1,
+  "I": 3
+ },
+ "by_code": {
+  "BND.INDUSTRY_QUESTION": 2,
+  "BND.KIND_ONLY": 1,
+  "BND.REL_LEVEL_WARN": 1
+ },
+ "empty_types": [
+  "archive",
+  "event",
+  "family",
+  "institution",
+  "publication"
+ ],
+ "types_used": [
+  "person",
+  "place",
+  "procedure",
+  "term",
+  "work"
+ ]
+}

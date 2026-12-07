@@ -1,0 +1,39 @@
+# 证据表 · langdale-polished-axe
+# 生成：scripts/build_evidence.py（evidence_id / source_id / source_span / original_quote 不要手改）
+# 手填：field =「<字段组>/<项目>」，claim_scope = 五级之一
+# 空 field 或空 claim_scope 视为未登记，check_evidence.py 报 E。
+schema_version: 1
+kind: evidence-table
+ku_id: works/langdale-polished-axe.md
+ku_type: work
+doc_id: ch01-prehistory
+independence_group: book_ch01-prehistory
+evidence:
+- evidence_id: evd-langdale-polished-axe-001
+  field: 基本信息/工艺
+  source_id: ch01-prehistory
+  source_span: L98
+  original_quote: 新石器时代，工具制造者开始对玄武岩和绿岩等不适合做片刀的石头进行打磨和抛光
+  claim_scope: basic_fact
+  accessed_date: null
+- evidence_id: evd-langdale-polished-axe-002
+  field: 基本信息/原料来源
+  source_id: ch01-prehistory
+  source_span: L98
+  original_quote: 在英国湖区，绿岩为兰代尔斧子制造提供原材料，因为湖区是提取硬石来生产抛光斧头和扁斧的诸多地区之一
+  claim_scope: basic_fact
+  accessed_date: null
+- evidence_id: evd-langdale-polished-axe-003
+  field: 基本信息/并出器类
+  source_id: ch01-prehistory
+  source_span: L98
+  original_quote: 扁斧是带有横向石片的斧子，用来磨平或雕刻纹路粗糙的木头
+  claim_scope: basic_fact
+  accessed_date: null
+- evidence_id: evd-langdale-polished-axe-004
+  field: 题名/产地
+  source_id: ch01-prehistory
+  source_span: L89
+  original_quote: 绿岩斧，兰代尔派克（Langdale Pike）斧头工场产品。新石器时代，公元前 3500—公元前 2100 年
+  claim_scope: basic_fact
+  accessed_date: null

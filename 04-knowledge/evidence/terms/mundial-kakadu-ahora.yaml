@@ -1,0 +1,39 @@
+# 证据表 · mundial-kakadu-ahora
+# 生成：scripts/build_evidence.py（evidence_id / source_id / source_span / original_quote 不要手改）
+# 手填：field =「<字段组>/<项目>」，claim_scope = 五级之一
+# 空 field 或空 claim_scope 视为未登记，check_evidence.py 报 E。
+schema_version: 1
+kind: evidence-table
+ku_id: terms/mundial-kakadu-ahora.md
+ku_type: term
+doc_id: ch30-latin-america-south
+independence_group: book_ch30-latin-america-south
+evidence:
+- evidence_id: evd-mundial-kakadu-ahora-001
+  field: 创作过程/日报
+  source_id: ch30-latin-america-south
+  source_span: L416
+  original_quote: 两年后，德·古鲁萨加发行了日报《世界》（Mundial），1930年则刊发了仅存在两年的儿童杂志《鹦鹉》（Kakadu）。
+  claim_scope: basic_fact
+  accessed_date: null
+- evidence_id: evd-mundial-kakadu-ahora-002
+  field: 创作过程/儿童
+  source_id: ch30-latin-america-south
+  source_span: L416
+  original_quote: 1940年，另一本儿童杂志《胡安·比姆巴特》（Juan Bimbita）紧随《鹦鹉》出现了。
+  claim_scope: basic_fact
+  accessed_date: null
+- evidence_id: evd-mundial-kakadu-ahora-003
+  field: 创作过程/现在
+  source_id: ch30-latin-america-south
+  source_span: L416
+  original_quote: 1935年，瓦加斯活版印刷开始出版第二份日报《现在》（Ahora）。
+  claim_scope: basic_fact
+  accessed_date: null
+- evidence_id: evd-mundial-kakadu-ahora-004
+  field: 创作过程/氛围
+  source_id: ch30-latin-america-south
+  source_span: L416
+  original_quote: 得益于胡安·维森特·戈麦斯（Juan Vicente Gómez）逝世后更加开放的出版氛围，《现在》通过对新民主文化的推广从而成为哥伦比亚的喉舌。
+  claim_scope: basic_fact
+  accessed_date: null

@@ -1,0 +1,32 @@
+# 证据表 · c37-seg-042
+# 生成：scripts/build_evidence.py（evidence_id / source_id / source_span / original_quote 不要手改）
+# 手填：field =「<字段组>/<项目>」，claim_scope = 五级之一
+# 空 field 或空 claim_scope 视为未登记，check_evidence.py 报 E。
+schema_version: 1
+kind: evidence-table
+ku_id: events/c37-seg-042.md
+ku_type: event
+doc_id: ch37-second-world-war
+independence_group: book_ch37-second-world-war
+evidence:
+- evidence_id: evd-c37-seg-042-001
+  field: 创作过程/要点1
+  source_id: ch37-second-world-war
+  source_span: L115
+  original_quote: 英国备战工作的几个重点，一是设计生产常规武器和优化电讯系统；二是进行更富实验性的设计；三是支持一系列针对欧洲的秘密行动——特务活动、地下牢房、抵抗运动。
+  claim_scope: basic_fact
+  accessed_date: null
+- evidence_id: evd-c37-seg-042-002
+  field: 创作过程/要点2
+  source_id: ch37-second-world-war
+  source_span: L115
+  original_quote: 大部分的武器设计开发来自军事部门自身。
+  claim_scope: basic_fact
+  accessed_date: null
+- evidence_id: evd-c37-seg-042-003
+  field: 创作过程/要点3
+  source_id: ch37-second-world-war
+  source_span: L115
+  original_quote: 例如：皇家海军部、陆军所效力的战争指挥部以及皇家空军。
+  claim_scope: basic_fact
+  accessed_date: null

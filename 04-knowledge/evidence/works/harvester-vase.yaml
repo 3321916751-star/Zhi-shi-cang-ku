@@ -1,0 +1,32 @@
+# 证据表 · harvester-vase
+# 生成：scripts/build_evidence.py（evidence_id / source_id / source_span / original_quote 不要手改）
+# 手填：field =「<字段组>/<项目>」，claim_scope = 五级之一
+# 空 field 或空 claim_scope 视为未登记，check_evidence.py 报 E。
+schema_version: 1
+kind: evidence-table
+ku_id: works/harvester-vase.md
+ku_type: work
+doc_id: ch02-early-civilizations
+independence_group: book_ch02-early-civilizations
+evidence:
+- evidence_id: evd-harvester-vase-001
+  field: 题名/中文名
+  source_id: ch02-early-civilizations
+  source_span: L171
+  original_quote: 除了黏土陶器，米诺斯文明的雕刻家还用装饰性石材制作礼器，其中约公元前1500年由滑石制成的“丰收者陶罐”（the Harvester Vase）就是例证。
+  claim_scope: basic_fact
+  accessed_date: null
+- evidence_id: evd-harvester-vase-002
+  field: 基本信息/形制
+  source_id: ch02-early-civilizations
+  source_span: L171
+  original_quote: 这是一个类似于“古希腊角状杯”的蛋状容器。
+  claim_scope: basic_fact
+  accessed_date: null
+- evidence_id: evd-harvester-vase-003
+  field: 创作过程/装饰手法
+  source_id: ch02-early-civilizations
+  source_span: L171
+  original_quote: 该罐表现出了雕刻师精湛的技艺，上面描绘着人们庆祝季节性大事件，比如丰收时喧闹的游行场景。
+  claim_scope: basic_fact
+  accessed_date: null

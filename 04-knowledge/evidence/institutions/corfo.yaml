@@ -1,0 +1,53 @@
+# 证据表 · corfo
+# 生成：scripts/build_evidence.py（evidence_id / source_id / source_span / original_quote 不要手改）
+# 手填：field =「<字段组>/<项目>」，claim_scope = 五级之一
+# 空 field 或空 claim_scope 视为未登记，check_evidence.py 报 E。
+schema_version: 1
+kind: evidence-table
+ku_id: institutions/corfo.md
+ku_type: institution
+doc_id: ch30-latin-america-south
+independence_group: book_ch30-latin-america-south
+evidence:
+- evidence_id: evd-corfo-001
+  field: 创作过程/实验
+  source_id: ch30-latin-america-south
+  source_span: L57
+  original_quote: 政府支持工业最大胆的举措是佩德罗·阿吉雷尔·塞尔达总统在国家资本主义方面的实验，就是上文提到的智利经济发展局（CORFO）。
+  claim_scope: basic_fact
+  accessed_date: null
+- evidence_id: evd-corfo-002
+  field: 创作过程/救济
+  source_id: ch30-latin-america-south
+  source_span: L57
+  original_quote: 该机构成立的初衷是为1939年大地震灾民提供救济，但很快就开始向所有经济部门的公司提供贷款。
+  claim_scope: basic_fact
+  accessed_date: null
+- evidence_id: evd-corfo-003
+  field: 创作过程/资金
+  source_id: ch30-latin-america-south
+  source_span: L57
+  original_quote: 大量资金来自美国政府设立的进出口银行。
+  claim_scope: basic_fact
+  accessed_date: null
+- evidence_id: evd-corfo-004
+  field: 创作过程/重点
+  source_id: ch30-latin-america-south
+  source_span: L57
+  original_quote: 虽然CORFO关注的重点在于重工业，但它也贷款给生产国内消费品的公司。
+  claim_scope: basic_fact
+  accessed_date: null
+- evidence_id: evd-corfo-005
+  field: 创作过程/受益
+  source_id: ch30-latin-america-south
+  source_span: L57
+  original_quote: 其中最突出的是金属制造商公司（Manufacturas de Metales，简称MADESMA），该公司制造家用电器以及许多用本地金属制成的其他产品。
+  claim_scope: basic_fact
+  accessed_date: null
+- evidence_id: evd-corfo-006
+  field: 创作过程/推进
+  source_id: ch30-latin-america-south
+  source_span: L57
+  original_quote: 如果说1914年之前，智利已经在国内消费品生产上实现自给自足这一点上取得了重大进展，那么正是CORFO进一步推进了进口替代的进程，既包括对消费品的推动，也不乏重工业发展中的各种创造。
+  claim_scope: basic_fact
+  accessed_date: null

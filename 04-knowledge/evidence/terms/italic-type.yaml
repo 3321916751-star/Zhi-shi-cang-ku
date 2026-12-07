@@ -1,0 +1,32 @@
+# 证据表 · italic-type
+# 生成：scripts/build_evidence.py（evidence_id / source_id / source_span / original_quote 不要手改）
+# 手填：field =「<字段组>/<项目>」，claim_scope = 五级之一
+# 空 field 或空 claim_scope 视为未登记，check_evidence.py 报 E。
+schema_version: 1
+kind: evidence-table
+ku_id: terms/italic-type.md
+ku_type: term
+doc_id: ch06-renaissance-ottoman
+independence_group: book_ch06-renaissance-ottoman
+evidence:
+- evidence_id: evd-italic-type-001
+  field: 基本信息/设计者
+  source_id: ch06-renaissance-ottoman
+  source_span: L394
+  original_quote: 格里夫是斜体字字体设计与制作的第一人，这种字体由教皇官邸或档案馆手写的尚书院草体（cancelleresca corsiva）或宫廷草体（chancery cursive）发展而来。
+  claim_scope: source_claim
+  accessed_date: null
+- evidence_id: evd-italic-type-002
+  field: 评价与研究/当代用法
+  source_id: ch06-renaissance-ottoman
+  source_span: L394
+  original_quote: 然而，当代斜体字只会用来作为罗马字体的辅助，不会被用作印刷品的主要字体。
+  claim_scope: source_claim
+  accessed_date: null
+- evidence_id: evd-italic-type-003
+  field: 评价与研究/口袋书
+  source_id: ch06-renaissance-ottoman
+  source_span: L394
+  original_quote: 阿尔都斯可能是口袋书的发明人，他曾印制了一系列完全用斜体字印刷的口袋书，可能是因为字母被压缩后可以在一页中承载更多内容。
+  claim_scope: interpretive_claim
+  accessed_date: null

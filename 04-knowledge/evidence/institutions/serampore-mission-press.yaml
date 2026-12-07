@@ -1,0 +1,46 @@
+# 证据表 · serampore-mission-press
+# 生成：scripts/build_evidence.py（evidence_id / source_id / source_span / original_quote 不要手改）
+# 手填：field =「<字段组>/<项目>」，claim_scope = 五级之一
+# 空 field 或空 claim_scope 视为未登记，check_evidence.py 报 E。
+schema_version: 1
+kind: evidence-table
+ku_id: institutions/serampore-mission-press.md
+ku_type: institution
+doc_id: ch16-asia-africa-preindustrial
+independence_group: book_ch16-asia-africa-preindustrial
+evidence:
+- evidence_id: evd-serampore-mission-press-001
+  field: 题名/中文名
+  source_id: ch16-asia-africa-preindustrial
+  source_span: L129
+  original_quote: 1800年，卡玛卡加入了赛兰普·米申出版社（Serampore MissionPress），这家出版社由一位来自英国的浸礼会传教士威廉·克里（William Carey, 1761—1834年）创立。
+  claim_scope: basic_fact
+  accessed_date: null
+- evidence_id: evd-serampore-mission-press-002
+  field: 创作过程/出版
+  source_id: ch16-asia-africa-preindustrial
+  source_span: L129
+  original_quote: 这个出版社不但用孟加拉文出版圣经文学作品。
+  claim_scope: basic_fact
+  accessed_date: null
+- evidence_id: evd-serampore-mission-press-003
+  field: 创作过程/铸刻
+  source_id: ch16-asia-africa-preindustrial
+  source_span: L131
+  original_quote: 几年之内，赛兰普·米申出版社可以用各种语音出版书籍，并建立了可以设计并铸刻所需的各种铅字的铸刻厂。
+  claim_scope: basic_fact
+  accessed_date: null
+- evidence_id: evd-serampore-mission-press-004
+  field: 创作过程/铸刻
+  source_id: ch16-asia-africa-preindustrial
+  source_span: L131
+  original_quote: 这其中包括中文、波斯文、阿拉伯文、泰卢固语等。
+  claim_scope: basic_fact
+  accessed_date: null
+- evidence_id: evd-serampore-mission-press-005
+  field: 创作过程/延续
+  source_id: ch16-asia-africa-preindustrial
+  source_span: L131
+  original_quote: 最初，卡玛卡负责经营铸刻厂，但是他于1804年去世了，他的女婿马纳哈（Manahar）继承了他的事业。
+  claim_scope: basic_fact
+  accessed_date: null

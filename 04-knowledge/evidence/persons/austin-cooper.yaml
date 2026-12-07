@@ -1,0 +1,18 @@
+# 证据表 · austin-cooper
+# 生成：scripts/build_evidence.py（evidence_id / source_id / source_span / original_quote 不要手改）
+# 手填：field =「<字段组>/<项目>」，claim_scope = 五级之一
+# 空 field 或空 claim_scope 视为未登记，check_evidence.py 报 E。
+schema_version: 1
+kind: evidence-table
+ku_id: persons/austin-cooper.md
+ku_type: person
+doc_id: ch23-britain
+independence_group: book_ch23-britain
+evidence:
+- evidence_id: evd-austin-cooper-001
+  field: 创作过程/作品
+  source_id: ch23-britain
+  source_span: L283
+  original_quote: 麦克莱特·考福尔为德文郡（Devon）做过一系列设计，而康沃尔（Cornwall）为大西部（Great Western）做过一些设计，奥斯丁·库珀（Austin Cooper, 1890—1964）也为南方铁路公司（Southern Railways）做过一些奇特的海报。
+  claim_scope: basic_fact
+  accessed_date: null

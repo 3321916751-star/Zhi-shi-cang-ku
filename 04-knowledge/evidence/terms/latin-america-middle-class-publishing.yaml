@@ -1,0 +1,32 @@
+# 证据表 · latin-america-middle-class-publishing
+# 生成：scripts/build_evidence.py（evidence_id / source_id / source_span / original_quote 不要手改）
+# 手填：field =「<字段组>/<项目>」，claim_scope = 五级之一
+# 空 field 或空 claim_scope 视为未登记，check_evidence.py 报 E。
+schema_version: 1
+kind: evidence-table
+ku_id: terms/latin-america-middle-class-publishing.md
+ku_type: term
+doc_id: ch29-latin-america-caribbean
+independence_group: book_ch29-latin-america-caribbean
+evidence:
+- evidence_id: evd-latin-america-middle-class-publishing-001
+  field: 创作过程/繁荣
+  source_id: ch29-latin-america-caribbean
+  source_span: L34
+  original_quote: 识字率的提高，促进了报纸、期刊、书籍的繁荣。
+  claim_scope: basic_fact
+  accessed_date: null
+- evidence_id: evd-latin-america-middle-class-publishing-002
+  field: 创作过程/话语
+  source_id: ch29-latin-america-caribbean
+  source_span: L34
+  original_quote: 出版商雇用了大量 的艺术家、艺术总监和漫画家绘制插图并进行版面设计，这也成为了各国政治和文化的公共话语的基础。
+  claim_scope: basic_fact
+  accessed_date: null
+- evidence_id: evd-latin-america-middle-class-publishing-003
+  field: 创作过程/中心
+  source_id: ch29-latin-america-caribbean
+  source_span: L34
+  original_quote: 不过，几乎每个国家都或多或少出版过一些书籍，并有一个或多个画报杂志，其下专题文章涉及电影、家具、艺术、政治、音乐和文学。
+  claim_scope: basic_fact
+  accessed_date: null

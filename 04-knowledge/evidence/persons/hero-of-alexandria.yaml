@@ -1,0 +1,60 @@
+# 证据表 · hero-of-alexandria
+# 生成：scripts/build_evidence.py（evidence_id / source_id / source_span / original_quote 不要手改）
+# 手填：field =「<字段组>/<项目>」，claim_scope = 五级之一
+# 空 field 或空 claim_scope 视为未登记，check_evidence.py 报 E。
+schema_version: 1
+kind: evidence-table
+ku_id: persons/hero-of-alexandria.md
+ku_type: person
+doc_id: ch03-classical-byzantine
+independence_group: book_ch03-classical-byzantine
+evidence:
+- evidence_id: evd-hero-of-alexandria-001
+  field: 基本信息/生卒
+  source_id: ch03-classical-byzantine
+  source_span: L59
+  original_quote: 亚历山大的希罗（Hero，约10-70年）是重要的理论家及多产的实验者。
+  claim_scope: basic_fact
+  accessed_date: null
+- evidence_id: evd-hero-of-alexandria-002
+  field: 职业与生平履历/著作
+  source_id: ch03-classical-byzantine
+  source_span: L59
+  original_quote: 他的论著包括《气体力学》（Pneumatics）、《折光仪》（Dioptra）、《弹弩》（Belopoica）、《力学》（Mechanics）。
+  claim_scope: basic_fact
+  accessed_date: null
+- evidence_id: evd-hero-of-alexandria-003
+  field: 职业与生平履历/《力学》内容
+  source_id: ch03-classical-byzantine
+  source_span: L59
+  original_quote: 在《力学》一书中，希罗描述了螺旋压榨机如何把橄榄油从橄榄中压榨出来，以及从葡萄中萃取红酒。
+  claim_scope: basic_fact
+  accessed_date: null
+- evidence_id: evd-hero-of-alexandria-004
+  field: 职业与生平履历/装置设想
+  source_id: ch03-classical-byzantine
+  source_span: L59
+  original_quote: 他设想的其他装置还包括能够带动机械部件运转的风轮（风力驱动设备的雏形）及汽转球（aeolipile，也被称为希罗引擎）；后者包括带有底部热源的蓄水池和两喷嘴旋转球上作为旋转节点的直管。
+  claim_scope: basic_fact
+  accessed_date: null
+- evidence_id: evd-hero-of-alexandria-005
+  field: 职业与生平履历/汽转球原理
+  source_id: ch03-classical-byzantine
+  source_span: L59
+  original_quote: 当热水顺着管道流入球体中，蒸汽从喷嘴中喷出，产生助推力并使得球体滚动（图3.03）。
+  claim_scope: basic_fact
+  accessed_date: null
+- evidence_id: evd-hero-of-alexandria-006
+  field: 评价与研究/汽转球定位
+  source_id: ch03-classical-byzantine
+  source_span: L59
+  original_quote: 许多学者认为希罗的汽转球就是早期蒸汽机。
+  claim_scope: interpretive_claim
+  accessed_date: null
+- evidence_id: evd-hero-of-alexandria-007
+  field: 职业与生平履历/后世推断
+  source_id: ch03-classical-byzantine
+  source_span: L71
+  original_quote: 据一些历史记载推断，若大量使用阿基米德和希罗发明的采用新型机械原理及新能源（如蒸汽、风能和水能）设备，能在很大程度上节约劳动力。
+  claim_scope: interpretive_claim
+  accessed_date: null

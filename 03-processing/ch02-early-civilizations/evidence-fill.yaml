@@ -1,0 +1,250 @@
+# 第二章证据判读表（第一批）
+# 键：ku_id → evidence_id → [field, claim_scope]
+# field 必须与卡上「组/项目」逐字一致；claim_scope 取五级之一。
+fill:
+  places/byblos.md:
+    evd-byblos-001: [基本信息/位置, source_claim]
+    evd-byblos-002: [基本信息/位置, basic_fact]
+    evd-byblos-003: [历史角色/腓尼基主要城市, basic_fact]
+    evd-byblos-004: [历史角色/字母铭刻出土地, basic_fact]
+    evd-byblos-005: [分期归属/相关年代, basic_fact]
+
+  places/erlitou.md:
+    evd-erlitou-001: [基本信息/年代, basic_fact]
+    evd-erlitou-002: [历史角色/城市结构, source_claim]
+    evd-erlitou-003: [相关活动/制漆, basic_fact]
+    evd-erlitou-004: [相关活动/铸造, basic_fact]
+
+  places/mohenjo-daro.md:
+    evd-mohenjo-daro-001: [分期归属/文化分期, source_claim]
+    evd-mohenjo-daro-002: [空间沿革/路网, basic_fact]
+    evd-mohenjo-daro-003: [历史角色/区域地位, source_claim]
+    evd-mohenjo-daro-004: [分期归属/延续与衰落, basic_fact]
+    evd-mohenjo-daro-005: [分期归属/延续与衰落, source_claim]
+
+  procedures/bronze-casting.md:
+    evd-bronze-casting-001: [规则与例外/就地铸造, basic_fact]
+    evd-bronze-casting-002: [基本信息/类别, source_claim]
+    evd-bronze-casting-003: [步骤/二 翻范, basic_fact]
+    evd-bronze-casting-004: [步骤/四 浇铸, basic_fact]
+    evd-bronze-casting-005: [步骤/五 合件, basic_fact]
+    evd-bronze-casting-006: [历史变化/二里岗, basic_fact]
+    evd-bronze-casting-007: [评价与研究/产品去向, source_claim]
+
+  procedures/glassmaking.md:
+    evd-glassmaking-001: [基本信息/最早实物, basic_fact]
+    evd-glassmaking-002: [基本信息/关键节点, basic_fact]
+    evd-glassmaking-003: [规则与例外/生产限制, basic_fact]
+    evd-glassmaking-004: [实施案例/香水小瓶, basic_fact]
+    evd-glassmaking-005: [步骤/器形制作, basic_fact]
+    evd-glassmaking-006: [步骤/吹制技术, interpretive_claim]
+
+  procedures/ironworking.md:
+    evd-ironworking-001: [参与角色/早期使用者, interpretive_claim]
+    evd-ironworking-002: [参与角色/加工者, source_claim]
+    evd-ironworking-003: [基本信息/工序性质, basic_fact]
+    evd-ironworking-004: [评价与研究/与陶工类比, source_claim]
+    evd-ironworking-005: [历史变化/中国, basic_fact]
+    evd-ironworking-006: [历史变化/中国, basic_fact]
+    evd-ironworking-007: [历史变化/非洲, source_claim]
+    evd-ironworking-008: [规则与例外/年代证据缺口, basic_fact]
+    evd-ironworking-009: [参与角色/社会地位, source_claim]
+
+  procedures/phoenician-shipbuilding.md:
+    evd-phoenician-shipbuilding-001: [基本信息/主体, source_claim]
+    evd-phoenician-shipbuilding-002: [历史变化/无甲板长艇, basic_fact]
+    evd-phoenician-shipbuilding-003: [历史变化/无甲板长艇, basic_fact]
+    evd-phoenician-shipbuilding-004: [历史变化/双排桨快艇, basic_fact]
+    evd-phoenician-shipbuilding-005: [历史变化/双排桨快艇, basic_fact]
+    evd-phoenician-shipbuilding-006: [规则与例外/推进配置, basic_fact]
+    evd-phoenician-shipbuilding-007: [参与角色/设计者, source_claim]
+    evd-phoenician-shipbuilding-008: [步骤/三 零件生产, basic_fact]
+    evd-phoenician-shipbuilding-009: [步骤/一 构想, source_claim]
+    evd-phoenician-shipbuilding-010: [规则与例外/与陶工之别, source_claim]
+    evd-phoenician-shipbuilding-011: [规则与例外/机械知识, source_claim]
+    evd-phoenician-shipbuilding-012: [评价与研究/设计史意义, source_claim]
+
+  publications/kaogongji.md:
+    evd-kaogongji-001: [基本信息/地位, source_claim]
+    evd-kaogongji-002: [内容/社会分工, source_claim]
+    evd-kaogongji-003: [基本信息/文献性质, source_claim]
+    evd-kaogongji-004: [基本信息/内容规模, basic_fact]
+    evd-kaogongji-005: [内容/生产组织, basic_fact]
+    evd-kaogongji-006: [内容/协作案例, basic_fact]
+
+  # ---------------- 第二批 ----------------
+  terms/chinese-script.md:
+    evd-chinese-script-001: [基本信息/文字类型, source_claim]
+    evd-chinese-script-002: [基本信息/字数, basic_fact]
+    evd-chinese-script-003: [历史用法/字体分化, basic_fact]
+    evd-chinese-script-004: [释义/小篆, basic_fact]
+    evd-chinese-script-005: [释义/楷书, basic_fact]
+    evd-chinese-script-006: [基本信息/使用时长, source_claim]
+    evd-chinese-script-007: [历史用法/书写工具, basic_fact]
+    evd-chinese-script-008: [历史用法/载体, basic_fact]
+    evd-chinese-script-009: [历史用法/其他载体, basic_fact]
+
+  terms/city-state.md:
+    evd-city-state-001: [历史用法/出现, basic_fact]
+    evd-city-state-002: [基本信息/数量, basic_fact]
+    evd-city-state-003: [基本信息/核心设施, basic_fact]
+    evd-city-state-004: [来源实例/工匠, source_claim]
+    evd-city-state-005: [来源实例/社会层级, source_claim]
+    evd-city-state-006: [来源实例/社会层级, source_claim]
+
+  terms/cuneiform.md:
+    evd-cuneiform-001: [评价与研究/本章评价, source_claim]
+    evd-cuneiform-002: [基本信息/年代, basic_fact]
+    evd-cuneiform-003: [名称/词源, basic_fact]
+    evd-cuneiform-004: [基本信息/源头, source_claim]
+    evd-cuneiform-005: [释义/演变机制, source_claim]
+    evd-cuneiform-006: [释义/语音化, source_claim]
+    evd-cuneiform-007: [基本信息/书写材料, basic_fact]
+    evd-cuneiform-008: [历史用法/产生动力, source_claim]
+    evd-cuneiform-009: [历史用法/主要用途, basic_fact]
+    evd-cuneiform-010: [历史用法/扩展用途, basic_fact]
+    evd-cuneiform-011: [概念辨析/与印章, source_claim]
+    evd-cuneiform-012: [概念辨析/与埃及文字, source_claim]
+
+  terms/oracle-bone-script.md:
+    evd-oracle-bone-script-001: [基本信息/年代, basic_fact]
+    evd-oracle-bone-script-002: [历史用法/占卜流程, basic_fact]
+    evd-oracle-bone-script-003: [历史用法/书写转变, source_claim]
+    evd-oracle-bone-script-004: [释义/与金文之别, source_claim]
+    evd-oracle-bone-script-005: [历史用法/史料价值, source_claim]
+    evd-oracle-bone-script-006: [历史用法/相关文字, basic_fact]
+    evd-oracle-bone-script-007: [来源实例/图版, basic_fact]
+
+  terms/papyrus.md:
+    evd-papyrus-001: [评价与研究/本章评价, source_claim]
+    evd-papyrus-002: [释义/制法, basic_fact]
+    evd-papyrus-003: [名称/得名, basic_fact]
+    evd-papyrus-004: [释义/成品形态, basic_fact]
+    evd-papyrus-005: [历史用法/后续字体, basic_fact]
+    evd-papyrus-006: [历史用法/图文组合, source_claim]
+    evd-papyrus-007: [历史用法/文本实例, basic_fact]
+    evd-papyrus-008: [历史用法/抄本制度, basic_fact]
+
+  terms/phoenician-alphabet.md:
+    evd-phoenician-alphabet-001: [基本信息/基础, source_claim]
+    evd-phoenician-alphabet-002: [基本信息/现存最早实例, basic_fact]
+    evd-phoenician-alphabet-003: [历史用法/传播, source_claim]
+    evd-phoenician-alphabet-004: [历史用法/后世演变, source_claim]
+    evd-phoenician-alphabet-005: [来源实例/年代口径, basic_fact]
+
+  works/bronze-ding.md:
+    evd-bronze-ding-001: [评价与研究/用铜背景, source_claim]
+    evd-bronze-ding-002: [基本信息/器型, basic_fact]
+    evd-bronze-ding-003: [评价与研究/功能判断, source_claim]
+    evd-bronze-ding-004: [评价与研究/名称问题, interpretive_claim]
+    evd-bronze-ding-005: [基本信息/年代, basic_fact]
+
+  works/cylinder-seal.md:
+    evd-cylinder-seal-001: [基本信息/类别, source_claim]
+    evd-cylinder-seal-002: [评价与研究/功能, source_claim]
+    evd-cylinder-seal-003: [评价与研究/功能, source_claim]
+    evd-cylinder-seal-004: [创作过程/早期制法, basic_fact]
+    evd-cylinder-seal-005: [创作过程/成像原理, basic_fact]
+    evd-cylinder-seal-006: [基本信息/早期材质, basic_fact]
+    evd-cylinder-seal-007: [评价与研究/公共性, source_claim]
+    evd-cylinder-seal-008: [所有权与流传/后世继承, interpretive_claim]
+    evd-cylinder-seal-009: [基本信息/年代, basic_fact]
+    evd-cylinder-seal-010: [所有权与流传/归属, source_claim]
+    evd-cylinder-seal-011: [版本与存世/图版, basic_fact]
+
+  # ---------------- 第三批 ----------------
+  works/folding-stool.md:
+    evd-folding-stool-001: [基本信息/型式出现年代, basic_fact]
+    evd-folding-stool-002: [创作过程/结构, basic_fact]
+    evd-folding-stool-003: [评价与研究/设计史地位, source_claim]
+    evd-folding-stool-004: [创作过程/座面, basic_fact]
+    evd-folding-stool-005: [基本信息/图版标本年代, basic_fact]
+
+  works/gui-vessel.md:
+    evd-gui-vessel-001: [基本信息/类别, source_claim]
+    evd-gui-vessel-002: [评价与研究/工艺变化, source_claim]
+    evd-gui-vessel-003: [基本信息/构造, source_claim]
+    evd-gui-vessel-004: [创作过程/器足, basic_fact]
+    evd-gui-vessel-005: [创作过程/纹饰, basic_fact]
+    evd-gui-vessel-006: [评价与研究/功能转变, interpretive_claim]
+
+  works/lydian-coin.md:
+    evd-lydian-coin-001: [基本信息/年代, basic_fact]
+    evd-lydian-coin-002: [基本信息/形制来源, source_claim]
+    evd-lydian-coin-003: [评价与研究/符号系统论点, interpretive_claim]
+    evd-lydian-coin-004: [评价与研究/经济后果, source_claim]
+    evd-lydian-coin-005: [评价与研究/经济后果, source_claim]
+    evd-lydian-coin-006: [基本信息/年代, basic_fact]
+    evd-lydian-coin-007: [评价与研究/图像含义, interpretive_claim]
+    evd-lydian-coin-008: [所有权与流传/后世形制, basic_fact]
+    evd-lydian-coin-009: [版本与存世/图版, basic_fact]
+
+  works/plough.md:
+    evd-plough-001: [基本信息/发明者, interpretive_claim]
+    evd-plough-002: [评价与研究/设计史地位, interpretive_claim]
+    evd-plough-003: [基本信息/年代, basic_fact]
+    evd-plough-004: [创作过程/构造, basic_fact]
+    evd-plough-005: [创作过程/效率改进, basic_fact]
+    evd-plough-006: [评价与研究/中国线索, basic_fact]
+    evd-plough-007: [评价与研究/中国线索, basic_fact]
+
+  works/potters-wheel.md:
+    evd-potters-wheel-001: [基本信息/使用者, basic_fact]
+    evd-potters-wheel-002: [评价与研究/机械史地位, interpretive_claim]
+    evd-potters-wheel-003: [基本信息/可能起源地, interpretive_claim]
+    evd-potters-wheel-004: [基本信息/装置性质, source_claim]
+    evd-potters-wheel-005: [创作过程/快轮用法, basic_fact]
+    evd-potters-wheel-006: [评价与研究/与工具的区别, interpretive_claim]
+    evd-potters-wheel-007: [评价与研究/对产品的影响, source_claim]
+    evd-potters-wheel-008: [评价与研究/对产品的影响, source_claim]
+    evd-potters-wheel-009: [创作过程/慢转用法, basic_fact]
+
+  works/trireme.md:
+    evd-trireme-001: [基本信息/年代, basic_fact]
+    evd-trireme-002: [评价与研究/操纵性, source_claim]
+    evd-trireme-003: [评价与研究/局限, source_claim]
+    evd-trireme-004: [评价与研究/效率评价, source_claim]
+    evd-trireme-005: [基本信息/甲板, basic_fact]
+    evd-trireme-006: [创作过程/人体工学, basic_fact]
+    evd-trireme-007: [基本信息/船员规模, basic_fact]
+    evd-trireme-008: [创作过程/增排限制, source_claim]
+    evd-trireme-009: [版本与存世/图版, basic_fact]
+
+  works/tutankhamun-throne.md:
+    evd-tutankhamun-throne-001: [基本信息/出土, basic_fact]
+    evd-tutankhamun-throne-002: [基本信息/装饰, basic_fact]
+    evd-tutankhamun-throne-003: [基本信息/装饰, basic_fact]
+    evd-tutankhamun-throne-004: [基本信息/装饰, basic_fact]
+    evd-tutankhamun-throne-005: [评价与研究/装饰性质, interpretive_claim]
+    evd-tutankhamun-throne-006: [评价与研究/来世用途, interpretive_claim]
+    evd-tutankhamun-throne-007: [创作过程/分工, basic_fact]
+    evd-tutankhamun-throne-008: [评价与研究/奢侈品动机, interpretive_claim]
+
+  # ---------------- 补引行 ----------------
+  places/byblos.md:
+    evd-byblos-006: [分期归属/活跃期, basic_fact]
+  places/erlitou.md:
+    evd-erlitou-005: [分期归属/与夏朝的关系, source_claim]
+  places/mohenjo-daro.md:
+    evd-mohenjo-daro-006: [分期归属/文明年代, basic_fact]
+  procedures/bronze-casting.md:
+    evd-bronze-casting-008: [评价与研究/工艺地位, source_claim]
+    evd-bronze-casting-009: [历史变化/周朝, basic_fact]
+  procedures/ironworking.md:
+    evd-ironworking-010: [规则与例外/硬度优势, basic_fact]
+    evd-ironworking-011: [实施案例/亚述, source_claim]
+  procedures/phoenician-shipbuilding.md:
+    evd-phoenician-shipbuilding-013: [历史变化/三排桨座战船, basic_fact]
+    evd-phoenician-shipbuilding-014: [评价与研究/设计复杂度, source_claim]
+
+  # ---------------- 补引行（二） ----------------
+  terms/cuneiform.md:
+    evd-cuneiform-013: [来源实例/图版, basic_fact]
+  terms/papyrus.md:
+    evd-papyrus-009: [来源实例/制作分工, basic_fact]
+  works/lydian-coin.md:
+    evd-lydian-coin-010: [评价与研究/社会分界, source_claim]
+  works/potters-wheel.md:
+    evd-potters-wheel-010: [基本信息/年代, basic_fact]
+  works/tutankhamun-throne.md:
+    evd-tutankhamun-throne-009: [基本信息/年代, basic_fact]

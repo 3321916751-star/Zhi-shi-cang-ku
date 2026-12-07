@@ -1,0 +1,25 @@
+# 证据表 · elzear-soucy
+# 生成：scripts/build_evidence.py（evidence_id / source_id / source_span / original_quote 不要手改）
+# 手填：field =「<字段组>/<项目>」，claim_scope = 五级之一
+# 空 field 或空 claim_scope 视为未登记，check_evidence.py 报 E。
+schema_version: 1
+kind: evidence-table
+ku_id: persons/elzear-soucy.md
+ku_type: person
+doc_id: ch31-commonwealth
+independence_group: book_ch31-commonwealth
+evidence:
+- evidence_id: evd-elzear-soucy-001
+  field: 创作过程/教学
+  source_id: ch31-commonwealth
+  source_span: L53
+  original_quote: 另一位备受市民、教会和 私人客户尊重的雕塑家，埃尔扎·苏西（Elzéar Soucy, 1876—1970）则在学校从事木雕教学工作，因为这些课程涉及细木家具的制作和室内设计。
+  claim_scope: basic_fact
+  accessed_date: null
+- evidence_id: evd-elzear-soucy-002
+  field: 创作过程/专长
+  source_id: ch31-commonwealth
+  source_span: L53
+  original_quote: 作为一名专门从事礼拜仪式雕塑——过去遍布魁北克省的一种传统雕塑的专家，苏西让这种与该省的其他手工技艺一样，频临灭绝的技艺得以存活。
+  claim_scope: basic_fact
+  accessed_date: null

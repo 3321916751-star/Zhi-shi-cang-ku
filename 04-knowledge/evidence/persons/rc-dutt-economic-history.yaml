@@ -1,0 +1,18 @@
+# 证据表 · rc-dutt-economic-history
+# 生成：scripts/build_evidence.py（evidence_id / source_id / source_span / original_quote 不要手改）
+# 手填：field =「<字段组>/<项目>」，claim_scope = 五级之一
+# 空 field 或空 claim_scope 视为未登记，check_evidence.py 报 E。
+schema_version: 1
+kind: evidence-table
+ku_id: persons/rc-dutt-economic-history.md
+ku_type: person
+doc_id: ch34-asia-india-burma
+independence_group: book_ch34-asia-india-burma
+evidence:
+- evidence_id: evd-rc-dutt-economic-history-001
+  field: 创作过程/著作
+  source_id: ch34-asia-india-burma
+  source_span: L43
+  original_quote: 甚至是R.C.达特（R.C.Dutt），这位早期的工业化支持者与接触的经济历史学家，在他那完成于1902年至1904年间，令人印象深刻的著作《印度的经济史》（Economic History of India）中也认为，印度人在自己的田地或织机上的工作所得，远甚于他们为地主劳动或是成为大工厂的雇工。
+  claim_scope: basic_fact
+  accessed_date: null

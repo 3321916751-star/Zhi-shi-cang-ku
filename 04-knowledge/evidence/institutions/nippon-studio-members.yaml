@@ -1,0 +1,32 @@
+# 证据表 · nippon-studio-members
+# 生成：scripts/build_evidence.py（evidence_id / source_id / source_span / original_quote 不要手改）
+# 手填：field =「<字段组>/<项目>」，claim_scope = 五级之一
+# 空 field 或空 claim_scope 视为未登记，check_evidence.py 报 E。
+schema_version: 1
+kind: evidence-table
+ku_id: institutions/nippon-studio-members.md
+ku_type: institution
+doc_id: ch36-asia-japan
+independence_group: book_ch36-asia-japan
+evidence:
+- evidence_id: evd-nippon-studio-members-001
+  field: 创作过程/模糊
+  source_id: ch36-asia-japan
+  source_span: L431
+  original_quote: 日本设计工作室开创了日本新摄影技术的先河，模糊了先锋派艺术、新闻摄影术、广告设计以及国家宣传之间的界限。
+  claim_scope: basic_fact
+  accessed_date: null
+- evidence_id: evd-nippon-studio-members-002
+  field: 创作过程/元老
+  source_id: ch36-asia-japan
+  source_span: L431
+  original_quote: 该工作室的元老成员包括原村弘、制片人冈田创三（1903—1983），以及《古贺》杂志的两位前创始人木村伊兵卫和伊奈信南。
+  claim_scope: basic_fact
+  accessed_date: null
+- evidence_id: evd-nippon-studio-members-003
+  field: 创作过程/重建
+  source_id: ch36-asia-japan
+  source_span: L431
+  original_quote: 在几年时间里，他把曾在松竹摄影工作室工作的两名室内设计师山名文雄、河野贵至邀请过来，同时，曾在新建筑与工业美术学院学习的龟仓雄策也被邀请加入工作室。
+  claim_scope: basic_fact
+  accessed_date: null

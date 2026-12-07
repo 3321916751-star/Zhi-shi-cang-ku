@@ -1,0 +1,25 @@
+# 证据表 · german-wartime-propaganda-office
+# 生成：scripts/build_evidence.py（evidence_id / source_id / source_span / original_quote 不要手改）
+# 手填：field =「<字段组>/<项目>」，claim_scope = 五级之一
+# 空 field 或空 claim_scope 视为未登记，check_evidence.py 报 E。
+schema_version: 1
+kind: evidence-table
+ku_id: institutions/german-wartime-propaganda-office.md
+ku_type: institution
+doc_id: ch19-first-world-war
+independence_group: book_ch19-first-world-war
+evidence:
+- evidence_id: evd-german-wartime-propaganda-office-001
+  field: 基本信息/目的
+  source_id: ch19-first-world-war
+  source_span: L74
+  original_quote: 战争开始不久，德国发起宣传攻势以保持前线和后方士气。
+  claim_scope: basic_fact
+  accessed_date: null
+- evidence_id: evd-german-wartime-propaganda-office-002
+  field: 创作过程/机构
+  source_id: ch19-first-world-war
+  source_span: L74
+  original_quote: 这个宣传是由战时办公室或战时新闻办公室发出的，同时，德国媒体也会发布新闻。
+  claim_scope: basic_fact
+  accessed_date: null

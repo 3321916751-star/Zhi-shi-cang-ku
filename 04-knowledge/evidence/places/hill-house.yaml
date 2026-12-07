@@ -1,0 +1,32 @@
+# 证据表 · hill-house
+# 生成：scripts/build_evidence.py（evidence_id / source_id / source_span / original_quote 不要手改）
+# 手填：field =「<字段组>/<项目>」，claim_scope = 五级之一
+# 空 field 或空 claim_scope 视为未登记，check_evidence.py 报 E。
+schema_version: 1
+kind: evidence-table
+ku_id: places/hill-house.md
+ku_type: place
+doc_id: ch12-art-nouveau
+independence_group: book_ch12-art-nouveau
+evidence:
+- evidence_id: evd-hill-house-001
+  field: 题名/中文名
+  source_id: ch12-art-nouveau
+  source_span: L309
+  original_quote: “艺术爱好者之家”中的许多元素被吸收到麦金托什为出版商瓦尔特·布兰奇（Walter Blackie）设计的“希尔住宅”（Hill House）中。
+  claim_scope: basic_fact
+  accessed_date: null
+- evidence_id: evd-hill-house-002
+  field: 创作过程/外观
+  source_id: ch12-art-nouveau
+  source_span: L309
+  original_quote: “希尔住宅”的外观在一定程度上在简洁性方面与查尔斯·艾奈斯立·沃塞的英国乡村别墅一致，但该建筑的不规则形式、窗户设置以及其他独特的元素标志着它的原创性。
+  claim_scope: basic_fact
+  accessed_date: null
+- evidence_id: evd-hill-house-003
+  field: 创作过程/室内
+  source_id: ch12-art-nouveau
+  source_span: L309
+  original_quote: 麦金托什与玛格丽特一起，为室内设计了家具，包括卧室的网格梯背椅（图12.15）以及装饰性墙壁嵌板、窗帘，甚至包括一个大厅钟。
+  claim_scope: basic_fact
+  accessed_date: null

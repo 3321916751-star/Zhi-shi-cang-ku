@@ -1,0 +1,25 @@
+# 证据表 · experimental-typefaces-modern-visual
+# 生成：scripts/build_evidence.py（evidence_id / source_id / source_span / original_quote 不要手改）
+# 手填：field =「<字段组>/<项目>」，claim_scope = 五级之一
+# 空 field 或空 claim_scope 视为未登记，check_evidence.py 报 E。
+schema_version: 1
+kind: evidence-table
+ku_id: terms/experimental-typefaces-modern-visual.md
+ku_type: term
+doc_id: ch35-asia-china-siam
+independence_group: book_ch35-asia-china-siam
+evidence:
+- evidence_id: evd-experimental-typefaces-modern-visual-001
+  field: 创作过程/有限
+  source_id: ch35-asia-china-siam
+  source_span: L293
+  original_quote: 较之于西方国家，其或是日本而言，汉字的字体数量极为有限，书籍期刊中的印刷字体远不如它们那些配以手绘形象的现代风格封面那般华丽，这些形象样式多变，有一些使用了复杂的装 饰，它们来自传统中国丝织图案或镂空花纹，另一些则相当于西方的无衬线字体。
+  claim_scope: basic_fact
+  accessed_date: null
+- evidence_id: evd-experimental-typefaces-modern-visual-002
+  field: 创作过程/需求
+  source_id: ch35-asia-china-siam
+  source_span: L293
+  original_quote: 虽然在民国时期实际上仅使用了少量的字体，但实验性的字体却有着广泛的需求，它们不仅被用于书籍标题和杂志题头，还出现在广告、标志以及其他现代视觉传达物上。
+  claim_scope: basic_fact
+  accessed_date: null

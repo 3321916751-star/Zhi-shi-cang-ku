@@ -1,0 +1,25 @@
+# 证据表 · towards-new-architecture
+# 生成：scripts/build_evidence.py（evidence_id / source_id / source_span / original_quote 不要手改）
+# 手填：field =「<字段组>/<项目>」，claim_scope = 五级之一
+# 空 field 或空 claim_scope 视为未登记，check_evidence.py 报 E。
+schema_version: 1
+kind: evidence-table
+ku_id: publications/towards-new-architecture.md
+ku_type: publication
+doc_id: ch22-france
+independence_group: book_ch22-france
+evidence:
+- evidence_id: evd-towards-new-architecture-001
+  field: 基本信息/出版
+  source_id: ch22-france
+  source_span: L88
+  original_quote: 他在1923年出版的著作《走向新建筑》一书中坚持自己对机器美学的 论战，尽管这本书来自他和奥泽方一起在《新精神》杂志中发表的文章。
+  claim_scope: basic_fact
+  accessed_date: null
+- evidence_id: evd-towards-new-architecture-002
+  field: 创作过程/论点
+  source_id: ch22-france
+  source_span: L88
+  original_quote: “住宅是居住的机器”他写道，“而扶手椅是坐的机器，等等”。
+  claim_scope: basic_fact
+  accessed_date: null

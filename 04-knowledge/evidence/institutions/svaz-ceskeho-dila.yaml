@@ -1,0 +1,32 @@
+# 证据表 · svaz-ceskeho-dila
+# 生成：scripts/build_evidence.py（evidence_id / source_id / source_span / original_quote 不要手改）
+# 手填：field =「<字段组>/<项目>」，claim_scope = 五级之一
+# 空 field 或空 claim_scope 视为未登记，check_evidence.py 报 E。
+schema_version: 1
+kind: evidence-table
+ku_id: institutions/svaz-ceskeho-dila.md
+ku_type: institution
+doc_id: ch25-central-eastern-europe
+independence_group: book_ch25-central-eastern-europe
+evidence:
+- evidence_id: evd-svaz-ceskeho-dila-001
+  field: 基本信息/成立
+  source_id: ch25-central-eastern-europe
+  source_span: L35
+  original_quote: 从 1914 年开始，由杨·科特拉创建的捷克工艺美术协会（Svaz Českého Díla）成为捷克现代室内装潢和设计国内或海外最有力的宣传者。
+  claim_scope: basic_fact
+  accessed_date: null
+- evidence_id: evd-svaz-ceskeho-dila-002
+  field: 创作过程/首项
+  source_id: ch25-central-eastern-europe
+  source_span: L43
+  original_quote: 其第一个重要项目是组织捷克参加1914年在科隆举行的德意志世界博览会。
+  claim_scope: basic_fact
+  accessed_date: null
+- evidence_id: evd-svaz-ceskeho-dila-003
+  field: 创作过程/活动
+  source_id: ch25-central-eastern-europe
+  source_span: L43
+  original_quote: 与德意志制造联盟（Deutscher Werkbund）非常相似，捷克斯洛伐克工艺协会通过展开大量活动努力提升捷克应用艺术的水平，其活动包括在艺术家和工厂之间创造更好的关系、组织捷克在国际展览会上展出作品、在布拉格应用艺术博物馆开办展览，以及出版自己的杂志。
+  claim_scope: basic_fact
+  accessed_date: null

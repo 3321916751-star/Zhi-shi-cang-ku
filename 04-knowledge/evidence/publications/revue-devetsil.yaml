@@ -1,0 +1,25 @@
+# 证据表 · revue-devetsil
+# 生成：scripts/build_evidence.py（evidence_id / source_id / source_span / original_quote 不要手改）
+# 手填：field =「<字段组>/<项目>」，claim_scope = 五级之一
+# 空 field 或空 claim_scope 视为未登记，check_evidence.py 报 E。
+schema_version: 1
+kind: evidence-table
+ku_id: publications/revue-devetsil.md
+ku_type: publication
+doc_id: ch25-central-eastern-europe
+independence_group: book_ch25-central-eastern-europe
+evidence:
+- evidence_id: evd-revue-devetsil-001
+  field: 基本信息/性质
+  source_id: ch25-central-eastern-europe
+  source_span: L235
+  original_quote: 例如泰格为杂志《德夫采勒评论》（Revue Devêtsil）设计的封面，同样受到了亚历山大·罗钦可（Alexander Rodchenko）为苏联艺术杂志《左翼艺术》（Lef）设计的封面中宣言性字母的启发。
+  claim_scope: basic_fact
+  accessed_date: null
+- evidence_id: evd-revue-devetsil-002
+  field: 创作过程/封面
+  source_id: ch25-central-eastern-europe
+  source_span: L235
+  original_quote: 1927年至1931年间出版的《德夫采勒评论》封 面上出现了醒目的由独立图像元素组合而成的标题，搭配有强烈的色块，周围框绕或补充着额外的字体或图像。
+  claim_scope: basic_fact
+  accessed_date: null

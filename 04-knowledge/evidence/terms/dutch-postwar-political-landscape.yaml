@@ -1,0 +1,26 @@
+# 证据表 · dutch-postwar-political-landscape
+# 生成：scripts/build_evidence.py（evidence_id / source_id / source_span / original_quote 不要手改）
+# 手填：field =「<字段组>/<项目>」，claim_scope = 五级之一
+# 空 field 或空 claim_scope 视为未登记，check_evidence.py 报 E。
+schema_version: 1
+kind: evidence-table
+ku_id: terms/dutch-postwar-political-landscape.md
+ku_type: term
+doc_id: ch24-western-southern-europe
+independence_group: book_ch24-western-southern-europe
+evidence:
+- evidence_id: evd-dutch-postwar-political-landscape-001
+  field: 创作过程/民主
+  source_id: ch24-western-southern-europe
+  source_span: L9
+  original_quote: 除了一些大国，比如英国、法国和德国——以及斯堪的纳维亚普遍的社会民主主义，第一次世界大战后的时期，西欧其他国家都经历了极其多样且混乱的政治环境：从荷兰和瑞士稳定的民主主义，到比利时的君主制，再到西班牙和葡萄牙的独裁统治。
+  claim_scope: basic_fact
+  accessed_date: null
+- evidence_id: evd-dutch-postwar-political-landscape-002
+  field: 评价与研究/定位
+  source_id: ch24-western-southern-europe
+  source_span: L9
+  original_quote: 成立于日内瓦的国际联盟（The League of Nations）虽然在建立欧洲各国家的外交关系上有一定成就，但是它完全不能阻止欧洲各地独裁统治的兴起，起初是1922年意大利的贝尼托·墨索里尼（Benito Mussolini），接着是1926年葡萄牙的安东尼奥·萨拉萨尔（Antonio Salazar），以及1933年德国的阿道夫·希特勒（Adolf Hitler），最后是1939年西班牙的弗朗西斯科·佛朗哥（Francisco
+    Franco）。
+  claim_scope: basic_fact
+  accessed_date: null

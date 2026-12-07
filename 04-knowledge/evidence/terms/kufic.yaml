@@ -1,0 +1,32 @@
+# 证据表 · kufic
+# 生成：scripts/build_evidence.py（evidence_id / source_id / source_span / original_quote 不要手改）
+# 手填：field =「<字段组>/<项目>」，claim_scope = 五级之一
+# 空 field 或空 claim_scope 视为未登记，check_evidence.py 报 E。
+schema_version: 1
+kind: evidence-table
+ku_id: terms/kufic.md
+ku_type: term
+doc_id: ch04-medieval-islamic
+independence_group: book_ch04-medieval-islamic
+evidence:
+- evidence_id: evd-kufic-001
+  field: 名称/得名
+  source_id: ch04-medieval-islamic
+  source_span: L163
+  original_quote: 最初的字体被称为库法体（Kufic，因库法城得名，位于现今伊拉克地区），其行笔刚劲有力、棱角突出，并作为建筑碑文字体被广泛使用。
+  claim_scope: basic_fact
+  accessed_date: null
+- evidence_id: evd-kufic-002
+  field: 基本信息/写本用途
+  source_id: ch04-medieval-islamic
+  source_span: L163
+  original_quote: 同时，它也是最早被用于书写《古兰经》书稿的字体。
+  claim_scope: basic_fact
+  accessed_date: null
+- evidence_id: evd-kufic-003
+  field: 历史用法/器物实例
+  source_id: ch04-medieval-islamic
+  source_span: L183
+  original_quote: 例如13世纪出自波斯或阿富汗的金属笔盒，其内部绘有用库法体书写的、装饰形式统一的赞颂所有者的短句。
+  claim_scope: basic_fact
+  accessed_date: null

@@ -1,0 +1,25 @@
+# 证据表 · shanghai-chinese-deco-furniture
+# 生成：scripts/build_evidence.py（evidence_id / source_id / source_span / original_quote 不要手改）
+# 手填：field =「<字段组>/<项目>」，claim_scope = 五级之一
+# 空 field 或空 claim_scope 视为未登记，check_evidence.py 报 E。
+schema_version: 1
+kind: evidence-table
+ku_id: works/shanghai-chinese-deco-furniture.md
+ku_type: work
+doc_id: ch35-asia-china-siam
+independence_group: book_ch35-asia-china-siam
+evidence:
+- evidence_id: evd-shanghai-chinese-deco-furniture-001
+  field: 创作过程/结合
+  source_id: ch35-asia-china-siam
+  source_span: L89
+  original_quote: 受法国风格的强势影响，本土装饰风格的家具将传统的中国元素与外来的影响相结合，参与此类现代家具设计的设计师包括商业设计师张光宇（Zhang Guangyu，生卒不详，译者注：根据国内资料显示，生卒年当为1900—1965）（图35.03）。
+  claim_scope: basic_fact
+  accessed_date: null
+- evidence_id: evd-shanghai-chinese-deco-furniture-002
+  field: 创作过程/传播
+  source_id: ch35-asia-china-siam
+  source_span: L89
+  original_quote: 1932年，他出版了一本名为《近代工艺美术》（Modern Applied Arts）的著作，在书中，他将柏林、巴黎和维也纳视作工艺美术新风格的 发源地，这种风格也在如广告一类的大众传媒中得到了充分的展示，月份牌中的时髦女性也常常被绘制于装饰艺术风格的场景内，一些电影女星的裙装上也点缀着装饰风格的几何图案。
+  claim_scope: basic_fact
+  accessed_date: null

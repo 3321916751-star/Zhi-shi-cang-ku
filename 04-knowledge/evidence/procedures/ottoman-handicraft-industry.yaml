@@ -1,0 +1,32 @@
+# 证据表 · ottoman-handicraft-industry
+# 生成：scripts/build_evidence.py（evidence_id / source_id / source_span / original_quote 不要手改）
+# 手填：field =「<字段组>/<项目>」，claim_scope = 五级之一
+# 空 field 或空 claim_scope 视为未登记，check_evidence.py 报 E。
+schema_version: 1
+kind: evidence-table
+ku_id: procedures/ottoman-handicraft-industry.md
+ku_type: procedure
+doc_id: ch32-middle-east
+independence_group: book_ch32-middle-east
+evidence:
+- evidence_id: evd-ottoman-handicraft-industry-001
+  field: 创作过程/农业
+  source_id: ch32-middle-east
+  source_span: L13
+  original_quote: 19世纪末至20世纪初，奥斯曼帝国以农业经济为主（见第15章），但是也有生产军用设备的工厂和造船厂。
+  claim_scope: basic_fact
+  accessed_date: null
+- evidence_id: evd-ottoman-handicraft-industry-002
+  field: 创作过程/空军
+  source_id: ch32-middle-east
+  source_span: L13
+  original_quote: 尽管他们的飞机均是国外制 造，但奥斯曼帝国是第一次世界大战期间为数不多的拥有自己的空军的国家。
+  claim_scope: basic_fact
+  accessed_date: null
+- evidence_id: evd-ottoman-handicraft-industry-003
+  field: 创作过程/制鞋
+  source_id: ch32-middle-east
+  source_span: L13
+  original_quote: 制鞋业是帝国手工业的支柱产业，当时的制鞋业并不是独立的大工厂经营，而是分散在数百个小作坊里进行生产加工，这些小工厂几乎承担了国内大部分的用鞋需求，满足了国内市场的需求，成为当时为数极少的不依赖进口的本土零售行业。
+  claim_scope: basic_fact
+  accessed_date: null

@@ -1,0 +1,39 @@
+# 证据表 · fritz-ehmcke
+# 生成：scripts/build_evidence.py（evidence_id / source_id / source_span / original_quote 不要手改）
+# 手填：field =「<字段组>/<项目>」，claim_scope = 五级之一
+# 空 field 或空 claim_scope 视为未登记，check_evidence.py 报 E。
+schema_version: 1
+kind: evidence-table
+ku_id: persons/fritz-ehmcke.md
+ku_type: person
+doc_id: ch21-weimar-germany
+independence_group: book_ch21-weimar-germany
+evidence:
+- evidence_id: evd-fritz-ehmcke-001
+  field: 基本信息/身份
+  source_id: ch21-weimar-germany
+  source_span: L463
+  original_quote: 20世纪20年代，弗里茨·海尔默特·埃姆克（Fritz Hellmut Ehmcke）在德国商业艺术中占有不寻常的地位，他在版式和书籍设计中有着相当于教师的背景，艾姆克曾是活跃的德意志制造联盟成员，并为1914年科隆的制造联盟展设计了海报（见第17章）。
+  claim_scope: basic_fact
+  accessed_date: null
+- evidence_id: evd-fritz-ehmcke-002
+  field: 创作过程/设计
+  source_id: ch21-weimar-germany
+  source_span: L463
+  original_quote: 他手工印刷过50余册书本，所有的字体都是他自己创造的，这也重新解释了传统的德国哥特体（Fraktur）、哥特黑体（Schwabacher）、西文粗体字（Antiqua）、花体（Rustica）以及它们的斜体形式。
+  claim_scope: basic_fact
+  accessed_date: null
+- evidence_id: evd-fritz-ehmcke-003
+  field: 评价与研究/评价
+  source_id: ch21-weimar-germany
+  source_span: L463
+  original_quote: 历史学家杰里米·安斯利认为埃姆克是“现代保守主义者”。
+  claim_scope: basic_fact
+  accessed_date: null
+- evidence_id: evd-fritz-ehmcke-004
+  field: 创作过程/立场
+  source_id: ch21-weimar-germany
+  source_span: L463
+  original_quote: 带着对包豪斯及新版式的批评，他不断地在自己的商业创作中融入传统与现代的元素，在1928年科隆举办的大型出版社展中他是图像和公众设计的监管者，当时，他在海报中将一个巨大的罗马字母P置于作为展览会标志的三个小皇冠顶端，该标志结合了黄、红、黑的配色方案，不仅确立了展览的身份，还适用于从香烟包装到邮票的每一种物件。
+  claim_scope: basic_fact
+  accessed_date: null

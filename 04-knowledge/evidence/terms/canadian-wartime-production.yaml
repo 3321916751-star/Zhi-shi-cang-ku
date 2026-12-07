@@ -1,0 +1,25 @@
+# 证据表 · canadian-wartime-production
+# 生成：scripts/build_evidence.py（evidence_id / source_id / source_span / original_quote 不要手改）
+# 手填：field =「<字段组>/<项目>」，claim_scope = 五级之一
+# 空 field 或空 claim_scope 视为未登记，check_evidence.py 报 E。
+schema_version: 1
+kind: evidence-table
+ku_id: terms/canadian-wartime-production.md
+ku_type: term
+doc_id: ch31-commonwealth
+independence_group: book_ch31-commonwealth
+evidence:
+- evidence_id: evd-canadian-wartime-production-001
+  field: 创作过程/军需
+  source_id: ch31-commonwealth
+  source_span: L17
+  original_quote: 一战期间，加拿大工厂生产了一系列从包装箱到训练飞机的战争物资，增强了加拿大批量生产的能力。
+  claim_scope: basic_fact
+  accessed_date: null
+- evidence_id: evd-canadian-wartime-production-002
+  field: 创作过程/能力
+  source_id: ch31-commonwealth
+  source_span: L17
+  original_quote: 但是，不同于美国，这些工厂绝大多数都没有合并形成一个基于持续创新，拥有高度发达基础设施的工业体系，也没有形成纵向的公司整合，发展成大型的制造企业集团。
+  claim_scope: basic_fact
+  accessed_date: null

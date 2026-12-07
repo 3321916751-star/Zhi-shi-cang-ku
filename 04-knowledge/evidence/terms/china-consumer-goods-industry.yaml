@@ -1,0 +1,46 @@
+# 证据表 · china-consumer-goods-industry
+# 生成：scripts/build_evidence.py（evidence_id / source_id / source_span / original_quote 不要手改）
+# 手填：field =「<字段组>/<项目>」，claim_scope = 五级之一
+# 空 field 或空 claim_scope 视为未登记，check_evidence.py 报 E。
+schema_version: 1
+kind: evidence-table
+ku_id: terms/china-consumer-goods-industry.md
+ku_type: term
+doc_id: ch35-asia-china-siam
+independence_group: book_ch35-asia-china-siam
+evidence:
+- evidence_id: evd-china-consumer-goods-industry-001
+  field: 创作过程/规模
+  source_id: ch35-asia-china-siam
+  source_span: L47
+  original_quote: 由于消费品的市场规模偏小，因此中国的企业家们除了生产纺织品以外，还将目光聚集在机械上。
+  claim_scope: basic_fact
+  accessed_date: null
+- evidence_id: evd-china-consumer-goods-industry-002
+  field: 创作过程/日化
+  source_id: ch35-asia-china-siam
+  source_span: L47
+  original_quote: 一大批中国工厂生产了大量消费品，如食品、香烟、手表、铅笔、肥皂、牙膏、药品以及化妆品。
+  claim_scope: basic_fact
+  accessed_date: null
+- evidence_id: evd-china-consumer-goods-industry-003
+  field: 创作过程/搪瓷
+  source_id: ch35-asia-china-siam
+  source_span: L47
+  original_quote: 在这些厂家中，耐用品的生产商较为少见，其中具有代表性的包括搪瓷生产商和田搪瓷 厂（Wada Enamel Factory），该厂最初由日本人创建，后为中国人所有。
+  claim_scope: basic_fact
+  accessed_date: null
+- evidence_id: evd-china-consumer-goods-industry-004
+  field: 创作过程/耐用品
+  source_id: ch35-asia-china-siam
+  source_span: L47
+  original_quote: 在同一时期，一家中国工厂以美国胜家（Singer）缝纫机为基础，生产出了第一台国产缝纫机。
+  claim_scope: basic_fact
+  accessed_date: null
+- evidence_id: evd-china-consumer-goods-industry-005
+  field: 创作过程/彩礼
+  source_id: ch35-asia-china-siam
+  source_span: L47
+  original_quote: 自行车、缝纫机和手表被称为“三大件”，这是一些女性婚前彩礼清单中的重要物品。
+  claim_scope: basic_fact
+  accessed_date: null

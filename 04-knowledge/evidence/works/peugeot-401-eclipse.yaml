@@ -1,0 +1,32 @@
+# 证据表 · peugeot-401-eclipse
+# 生成：scripts/build_evidence.py（evidence_id / source_id / source_span / original_quote 不要手改）
+# 手填：field =「<字段组>/<项目>」，claim_scope = 五级之一
+# 空 field 或空 claim_scope 视为未登记，check_evidence.py 报 E。
+schema_version: 1
+kind: evidence-table
+ku_id: works/peugeot-401-eclipse.md
+ku_type: work
+doc_id: ch22-france
+independence_group: book_ch22-france
+evidence:
+- evidence_id: evd-peugeot-401-eclipse-001
+  field: 基本信息/时间
+  source_id: ch22-france
+  source_span: L184
+  original_quote: 这家公司的一项突破在于1934年推出的“日食401”汽车（图22.11）。
+  claim_scope: basic_fact
+  accessed_date: null
+- evidence_id: evd-peugeot-401-eclipse-002
+  field: 基本信息/设计者
+  source_id: ch22-france
+  source_span: L184
+  original_quote: “日食401”的车身由法国定 制车厂普尔图公司的首席设计师马塞尔·普尔图（Marcel Pourtout, 1894—1979）设计，具有世界第一款可伸缩的硬质顶棚，它可以收入车厢中，从而从轿车变为跑车。
+  claim_scope: basic_fact
+  accessed_date: null
+- evidence_id: evd-peugeot-401-eclipse-003
+  field: 创作过程/顶棚发明
+  source_id: ch22-france
+  source_span: L184
+  original_quote: 这个顶棚由一位牙科技师乔治·波林（Georges Paulin, 1902—1942）发明，1932年获得专利。
+  claim_scope: basic_fact
+  accessed_date: null

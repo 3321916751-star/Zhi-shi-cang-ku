@@ -1,0 +1,25 @@
+# 证据表 · alfonse-mucha
+# 生成：scripts/build_evidence.py（evidence_id / source_id / source_span / original_quote 不要手改）
+# 手填：field =「<字段组>/<项目>」，claim_scope = 五级之一
+# 空 field 或空 claim_scope 视为未登记，check_evidence.py 报 E。
+schema_version: 1
+kind: evidence-table
+ku_id: persons/alfonse-mucha.md
+ku_type: person
+doc_id: ch25-central-eastern-europe
+independence_group: book_ch25-central-eastern-europe
+evidence:
+- evidence_id: evd-alfonse-mucha-001
+  field: 基本信息/身份
+  source_id: ch25-central-eastern-europe
+  source_span: L19
+  original_quote: 艾尔冯斯·慕恰（Alfonse Mucha）以具有感染力的海报和装饰设计在巴黎赢得了良好的声誉，同时作为一名热忱的爱国者，他的作品也曾在捷克的文化生活中心布拉格展出。
+  claim_scope: basic_fact
+  accessed_date: null
+- evidence_id: evd-alfonse-mucha-002
+  field: 创作过程/影响
+  source_id: ch25-central-eastern-europe
+  source_span: L19
+  original_quote: 应用艺术学院（the School of Applied Arts）的学生和教授们受到了穆恰设计作品和其他新艺术运动作品的影响，这些影响体现在这些学生与教授对1900年巴黎世界博览会奥地利馆的捷克展品的贡献上。
+  claim_scope: basic_fact
+  accessed_date: null

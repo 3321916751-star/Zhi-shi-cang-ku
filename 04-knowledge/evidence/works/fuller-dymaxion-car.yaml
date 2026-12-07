@@ -1,0 +1,32 @@
+# 证据表 · fuller-dymaxion-car
+# 生成：scripts/build_evidence.py（evidence_id / source_id / source_span / original_quote 不要手改）
+# 手填：field =「<字段组>/<项目>」，claim_scope = 五级之一
+# 空 field 或空 claim_scope 视为未登记，check_evidence.py 报 E。
+schema_version: 1
+kind: evidence-table
+ku_id: works/fuller-dymaxion-car.md
+ku_type: work
+doc_id: ch28-united-states
+independence_group: book_ch28-united-states
+evidence:
+- evidence_id: evd-fuller-dymaxion-car-001
+  field: 创作过程/缘起
+  source_id: ch28-united-states
+  source_span: L416
+  original_quote: 作为“节能住宅”设计的一部分，富勒也关心能够把这种结构运到理想的建筑地址去的交通方式。
+  claim_scope: basic_fact
+  accessed_date: null
+- evidence_id: evd-fuller-dymaxion-car-002
+  field: 创作过程/造型
+  source_id: ch28-united-states
+  source_span: L416
+  original_quote: 在创造这种交通工具的初期阶段，他设计了“节能”汽车（Dymaxion Car），这款汽车具有泪滴形造型和三个轮子，两个轮子在前面，一个在转向装置后面（图28.14）。
+  claim_scope: basic_fact
+  accessed_date: null
+- evidence_id: evd-fuller-dymaxion-car-003
+  field: 创作过程/性能
+  source_id: ch28-united-states
+  source_span: L416
+  original_quote: 虽然这种汽车能够达到每小时100迈 以上的速度，并且能搭载11名乘客，但它并没有超出原型的阶段。
+  claim_scope: basic_fact
+  accessed_date: null

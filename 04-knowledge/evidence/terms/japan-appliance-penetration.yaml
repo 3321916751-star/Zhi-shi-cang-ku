@@ -1,0 +1,32 @@
+# 证据表 · japan-appliance-penetration
+# 生成：scripts/build_evidence.py（evidence_id / source_id / source_span / original_quote 不要手改）
+# 手填：field =「<字段组>/<项目>」，claim_scope = 五级之一
+# 空 field 或空 claim_scope 视为未登记，check_evidence.py 报 E。
+schema_version: 1
+kind: evidence-table
+ku_id: terms/japan-appliance-penetration.md
+ku_type: term
+doc_id: ch36-asia-japan
+independence_group: book_ch36-asia-japan
+evidence:
+- evidence_id: evd-japan-appliance-penetration-001
+  field: 创作过程/身体动作
+  source_id: ch36-asia-japan
+  source_span: L114
+  original_quote: 而日本版的计划则是在具备有限的家具如时钟和煤气炉的条件下，更多地关注个人的身体姿势和动作。
+  claim_scope: basic_fact
+  accessed_date: null
+- evidence_id: evd-japan-appliance-penetration-002
+  field: 创作过程/普及率
+  source_id: ch36-asia-japan
+  source_span: L114
+  original_quote: 尽管日本已经成为家用电器的领先国家，但到 1937 年日本只有 1% 的家庭拥有冰箱，0.2% 的家庭拥有洗衣机。
+  claim_scope: basic_fact
+  accessed_date: null
+- evidence_id: evd-japan-appliance-penetration-003
+  field: 创作过程/对比
+  source_id: ch36-asia-japan
+  source_span: L114
+  original_quote: 相比之下，美国早在 20 世纪 40 年代就已经有 50% 的家庭拥有冰箱和洗衣机了。
+  claim_scope: basic_fact
+  accessed_date: null

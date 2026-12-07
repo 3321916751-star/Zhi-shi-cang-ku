@@ -1,0 +1,3547 @@
+doc_id: ch07-cultural-encounters
+generated_by: scripts/scan_candidates.py
+rule: 词形信号只用于召回；type_hint 不构成类型判断，见 decisions.yaml
+counts:
+  candidates: 228
+candidates:
+- name: $^{2}$
+  name_en: ''
+  names_in_text:
+  - $^{2}$
+  type_hint: term
+  hint_by:
+  - 引号内术语
+  segments:
+  - c07.s12.p03
+  lines:
+  - 470
+  sample_sentence: 这个时期里的卷轴画展示了许多工匠的形象。
+  mentions: 4
+  status: candidate
+  figures: []
+- name: 战国时代
+  name_en: Sengoku
+  names_in_text:
+  - 战国时代
+  - Sengoku
+  type_hint: term
+  hint_by:
+  - 中文名+括号英文名
+  - 词尾「时代」
+  segments:
+  - c07.s12.p04
+  - c07.s12.p05
+  lines:
+  - 472
+  - 474
+  sample_sentence: 从15世纪中叶到16世纪晚期的这段时期被称为战国时代（Sengoku），此时期社会动荡、战争频繁。
+  mentions: 4
+  status: candidate
+  figures: []
+- name: 古吉拉特邦
+  name_en: Gujerat
+  names_in_text:
+  - 古吉拉特邦
+  - Gujerat
+  type_hint: place
+  hint_by:
+  - 中文名+括号英文名
+  - 地名后缀「邦」
+  segments:
+  - c07.s10.p08
+  lines:
+  - 420
+  sample_sentence: 家具生产在16世纪和17世纪的印度并非经济的主要组成部分。
+  mentions: 3
+  status: candidate
+  figures: []
+- name: 幕府时代
+  name_en: ''
+  names_in_text:
+  - 幕府时代
+  type_hint: term
+  hint_by:
+  - 词尾「时代」
+  segments:
+  - c07.s01.p03
+  - c07.s12.p01
+  - c07.s12.p02
+  lines:
+  - 12
+  - 466
+  - 468
+  sample_sentence: 中国人同样热衷贸易，并将瓷器销往全世界。
+  mentions: 3
+  status: candidate
+  figures: []
+- name: 镰仓时代
+  name_en: ''
+  names_in_text:
+  - 镰仓时代
+  type_hint: term
+  hint_by:
+  - 词尾「时代」
+  segments:
+  - c07.s12.p02
+  - c07.s13.p02
+  - c07.s14.p01
+  lines:
+  - 468
+  - 482
+  - 488
+  sample_sentence: 将军在1338年开启了新的幕府时代——室町（Muromachi）时代，皇室地位最终消失，而从镰仓时代开始形成的封建制度影响愈发广泛。
+  mentions: 3
+  status: candidate
+  figures: []
+- name: 《伊势物语》
+  name_en: ''
+  names_in_text:
+  - 《伊势物语》
+  type_hint: publication
+  hint_by:
+  - 书名号
+  segments:
+  - c07.s15.p05
+  - c07.s15.p06
+  lines:
+  - 509
+  - 511
+  sample_sentence: Koetsu, 1558—1637年）和角仓素庵（Simunokura Soan, 1571—1632年）联合成立的报刊。
+  mentions: 2
+  status: candidate
+  figures: []
+- name: 《圣经》
+  name_en: ''
+  names_in_text:
+  - 《圣经》
+  type_hint: publication
+  hint_by:
+  - 书名号
+  segments:
+  - c07.s05.p02
+  - c07.s09.p08
+  lines:
+  - 168
+  - 281
+  sample_sentence: 墨西哥真正制造铅字的第一人是来自塞维利亚的铸字工安东尼奥·德·埃斯皮诺萨（Antonio de Espinosa, 生年不详—1630 年）。
+  mentions: 2
+  status: candidate
+  figures: []
+- name: 《宾夕法尼亚公报》
+  name_en: ''
+  names_in_text:
+  - 《宾夕法尼亚公报》
+  type_hint: publication
+  hint_by:
+  - 书名号
+  segments:
+  - c07.s09.p50
+  lines:
+  - 371
+  sample_sentence: 本杰明·富兰克林（Benjamin Franklin, 1706—1790年）除了发明家、科学家、外交家的身份之外，还是一位印刷商，他在1729年的费城成立了一
+  mentions: 2
+  status: candidate
+  figures: []
+- name: 《闲情偶寄》
+  name_en: ''
+  names_in_text:
+  - 《闲情偶寄》
+  type_hint: publication
+  hint_by:
+  - 书名号
+  segments:
+  - c07.s11.p08
+  - c07.s11.p09
+  lines:
+  - 460
+  - 462
+  sample_sentence: 明清时期，李渔（1611—1680年）最能代表当时文人对于室内装饰和家具的态度。
+  mentions: 2
+  status: candidate
+  figures: []
+- name: 印刷技术
+  name_en: ''
+  names_in_text:
+  - 印刷技术
+  type_hint: procedure
+  hint_by:
+  - 词尾「技术」
+  segments:
+  - c07.s15.p01
+  - c07.s15.p06
+  lines:
+  - 501
+  - 511
+  sample_sentence: 到 11 世纪，日本佛教寺院开始用木制雕版印刷宗教读物。
+  mentions: 2
+  status: candidate
+  figures: []
+- name: 同时期
+  name_en: ''
+  names_in_text:
+  - 同时期
+  type_hint: term
+  hint_by:
+  - 词尾「时期」
+  segments:
+  - c07.s09.p07
+  - c07.s11.p03
+  lines:
+  - 279
+  - 434
+  sample_sentence: 戴和其他同时期的印刷商沿用了欧洲的字体印刷，其中大部分来自英国。
+  mentions: 2
+  status: candidate
+  figures: []
+- name: 大部分地区
+  name_en: ''
+  names_in_text:
+  - 大部分地区
+  type_hint: place
+  hint_by:
+  - 地名后缀「地区」
+  segments:
+  - c07.s02.p01
+  - c07.s05.p03
+  lines:
+  - 58
+  - 170
+  sample_sentence: 追逐财富的欲望激励着葡萄牙和西班牙的探险家，而当他们发现在数百年间与外界隔绝的环境中发展壮大的土著人后，探索新世界的征程便转变成了征服。
+  mentions: 2
+  status: candidate
+  figures: []
+- name: 德川幕府时代
+  name_en: ''
+  names_in_text:
+  - 德川幕府时代
+  type_hint: term
+  hint_by:
+  - 词尾「时代」
+  segments:
+  - c07.s15.p04
+  - c07.s15.p07
+  lines:
+  - 507
+  - 513
+  sample_sentence: 德川家康在1603年开启了德川幕府时代，他对印刷也很感兴趣。
+  mentions: 2
+  status: candidate
+  figures: []
+- name: 纳瓦特尔语
+  name_en: Nahuatl
+  names_in_text:
+  - 纳瓦特尔语
+  - Nahuatl
+  - Nahautl
+  type_hint: term
+  hint_by:
+  - 中文名+括号英文名
+  segments:
+  - c07.s02.p01
+  - c07.s03.p02
+  lines:
+  - 58
+  - 94
+  sample_sentence: 追逐财富的欲望激励着葡萄牙和西班牙的探险家，而当他们发现在数百年间与外界隔绝的环境中发展壮大的土著人后，探索新世界的征程便转变成了征服。
+  mentions: 2
+  status: candidate
+  figures: []
+- name: 青花瓷
+  name_en: ''
+  names_in_text:
+  - 青花瓷
+  type_hint: term
+  hint_by:
+  - 引号内术语
+  segments:
+  - c07.s11.p02
+  lines:
+  - 432
+  sample_sentence: 用于釉的蓝色颜料多来自于波斯，中国“青花瓷”的发明一定程度上受到波斯陶瓷风格的影响。
+  mentions: 2
+  status: candidate
+  figures: []
+- name: 黄金时期
+  name_en: ''
+  names_in_text:
+  - 黄金时期
+  type_hint: term
+  hint_by:
+  - 词尾「时期」
+  segments:
+  - c07.s13.p02
+  - c07.s15.p09
+  lines:
+  - 482
+  - 522
+  sample_sentence: 165 作的水平。
+  mentions: 2
+  status: candidate
+  figures: []
+- name: Quipu
+  name_en: ''
+  names_in_text:
+  - Quipu
+  type_hint: work
+  hint_by:
+  - 图版图7.03
+  segments: []
+  lines:
+  - 76
+  sample_sentence: Quipu，摘自《新历史与好政府》（El primer nueva corónicay buen gobierno），约 1587 年。VM 插图手册，古阿曼·
+  mentions: 1
+  status: candidate
+  figures:
+  - 图7.03
+- name: Raku
+  name_en: ''
+  names_in_text:
+  - Raku
+  type_hint: term
+  hint_by:
+  - 引号内术语
+  segments:
+  - c07.s14.p03
+  lines:
+  - 492
+  sample_sentence: 千利休构想了一种独立的茶室，其中的一个房间可用来清洗茶具。
+  mentions: 1
+  status: candidate
+  figures: []
+- name: china
+  name_en: ''
+  names_in_text:
+  - china
+  type_hint: term
+  hint_by:
+  - 引号内术语
+  segments:
+  - c07.s11.p03
+  lines:
+  - 434
+  sample_sentence: 随着 16 世纪国际贸易规模的不断扩大，中国以超越欧洲的制瓷技术和设计水平在世界陶瓷 市场中成为佼佼者。
+  mentions: 1
+  status: candidate
+  figures: []
+- name: kamon
+  name_en: ''
+  names_in_text:
+  - kamon
+  type_hint: term
+  hint_by:
+  - 引号内术语
+  segments:
+  - c07.s14.p04
+  lines:
+  - 494
+  sample_sentence: 家纹（mon，亦作“kamon”“monsho”）是日本历史上一个家族或部落的纹饰，和欧洲的纹章盾类似。
+  mentions: 1
+  status: candidate
+  figures: []
+- name: monsho
+  name_en: ''
+  names_in_text:
+  - monsho
+  type_hint: term
+  hint_by:
+  - 引号内术语
+  segments:
+  - c07.s14.p04
+  lines:
+  - 494
+  sample_sentence: 家纹（mon，亦作“kamon”“monsho”）是日本历史上一个家族或部落的纹饰，和欧洲的纹章盾类似。
+  mentions: 1
+  status: candidate
+  figures: []
+- name: za
+  name_en: ''
+  names_in_text:
+  - za
+  type_hint: term
+  hint_by:
+  - 引号内术语
+  segments:
+  - c07.s12.p03
+  lines:
+  - 470
+  sample_sentence: 这个时期里的卷轴画展示了许多工匠的形象。
+  mentions: 1
+  status: candidate
+  figures: []
+- name: 《中世纪（公元650至1750年）印度的科技》
+  name_en: ''
+  names_in_text:
+  - 《中世纪（公元650至1750年）印度的科技》
+  type_hint: publication
+  hint_by:
+  - 书名号
+  segments:
+  - c07.s19.p01
+  lines:
+  - 551
+  sample_sentence: 罗伊·西贝尔（Roy Sieber）的《非洲家具与室内饰物》（African Furniture and Household Objects）中关于家具风格有出
+  mentions: 1
+  status: candidate
+  figures: []
+- name: 《中国传统工艺：历史、技艺与形式》
+  name_en: ''
+  names_in_text:
+  - 《中国传统工艺：历史、技艺与形式》
+  type_hint: publication
+  hint_by:
+  - 书名号
+  segments:
+  - c07.s19.p01
+  lines:
+  - 551
+  sample_sentence: 罗伊·西贝尔（Roy Sieber）的《非洲家具与室内饰物》（African Furniture and Household Objects）中关于家具风格有出
+  mentions: 1
+  status: candidate
+  figures: []
+- name: 《中美洲艺术——从奥尔梅克到阿兹特克》
+  name_en: ''
+  names_in_text:
+  - 《中美洲艺术——从奥尔梅克到阿兹特克》
+  type_hint: publication
+  hint_by:
+  - 书名号
+  segments:
+  - c07.s19.p01
+  lines:
+  - 551
+  sample_sentence: 罗伊·西贝尔（Roy Sieber）的《非洲家具与室内饰物》（African Furniture and Household Objects）中关于家具风格有出
+  mentions: 1
+  status: candidate
+  figures: []
+- name: 《住房的好伙伴：来自中国乡镇的家具》
+  name_en: ''
+  names_in_text:
+  - 《住房的好伙伴：来自中国乡镇的家具》
+  type_hint: publication
+  hint_by:
+  - 书名号
+  segments:
+  - c07.s19.p01
+  lines:
+  - 551
+  sample_sentence: 罗伊·西贝尔（Roy Sieber）的《非洲家具与室内饰物》（African Furniture and Household Objects）中关于家具风格有出
+  mentions: 1
+  status: candidate
+  figures: []
+- name: 《佛教先贤与庄园大师选讲》
+  name_en: ''
+  names_in_text:
+  - 《佛教先贤与庄园大师选讲》
+  type_hint: publication
+  hint_by:
+  - 书名号
+  segments:
+  - c07.s17.p02
+  lines:
+  - 543
+  sample_sentence: 当地许多印刷物已遭毁灭，现存最早的图书是1377年金属活字印刷的《佛教先贤与庄园大师选讲》（Selected Teaching of Buddhist Sage
+  mentions: 1
+  status: candidate
+  figures: []
+- name: 《利马公报》
+  name_en: ''
+  names_in_text:
+  - 《利马公报》
+  type_hint: publication
+  hint_by:
+  - 书名号
+  segments:
+  - c07.s05.p06
+  lines:
+  - 176
+  sample_sentence: '1764年，古巴发行了第一本期刊读物《哈瓦那公报》（Gazeta de la Habana），而第一份新闻报纸《哈瓦那期刊报》（Papel Periodico '
+  mentions: 1
+  status: candidate
+  figures: []
+- name: 《加入或灭亡》
+  name_en: ''
+  names_in_text:
+  - 《加入或灭亡》
+  type_hint: publication
+  hint_by:
+  - 书名号
+  segments:
+  - c07.s09.p50
+  lines:
+  - 371
+  sample_sentence: 本杰明·富兰克林（Benjamin Franklin, 1706—1790年）除了发明家、科学家、外交家的身份之外，还是一位印刷商，他在1729年的费城成立了一
+  mentions: 1
+  status: candidate
+  figures: []
+- name: 《印度出版社》
+  name_en: ''
+  names_in_text:
+  - 《印度出版社》
+  type_hint: publication
+  hint_by:
+  - 书名号
+  segments:
+  - c07.s19.p01
+  lines:
+  - 551
+  sample_sentence: 罗伊·西贝尔（Roy Sieber）的《非洲家具与室内饰物》（African Furniture and Household Objects）中关于家具风格有出
+  mentions: 1
+  status: candidate
+  figures: []
+- name: 《印度印刷与出版史：一个文化觉醒的故事》
+  name_en: ''
+  names_in_text:
+  - 《印度印刷与出版史：一个文化觉醒的故事》
+  type_hint: publication
+  hint_by:
+  - 书名号
+  segments:
+  - c07.s19.p01
+  lines:
+  - 551
+  sample_sentence: 罗伊·西贝尔（Roy Sieber）的《非洲家具与室内饰物》（African Furniture and Household Objects）中关于家具风格有出
+  mentions: 1
+  status: candidate
+  figures: []
+- name: 《哈瓦那公报》
+  name_en: ''
+  names_in_text:
+  - 《哈瓦那公报》
+  type_hint: publication
+  hint_by:
+  - 书名号
+  segments:
+  - c07.s05.p06
+  lines:
+  - 176
+  sample_sentence: '1764年，古巴发行了第一本期刊读物《哈瓦那公报》（Gazeta de la Habana），而第一份新闻报纸《哈瓦那期刊报》（Papel Periodico '
+  mentions: 1
+  status: candidate
+  figures: []
+- name: 《哈瓦那期刊报》
+  name_en: ''
+  names_in_text:
+  - 《哈瓦那期刊报》
+  type_hint: publication
+  hint_by:
+  - 书名号
+  segments:
+  - c07.s05.p06
+  lines:
+  - 176
+  sample_sentence: '1764年，古巴发行了第一本期刊读物《哈瓦那公报》（Gazeta de la Habana），而第一份新闻报纸《哈瓦那期刊报》（Papel Periodico '
+  mentions: 1
+  status: candidate
+  figures: []
+- name: 《国内外公共事件报》
+  name_en: ''
+  names_in_text:
+  - 《国内外公共事件报》
+  type_hint: publication
+  hint_by:
+  - 书名号
+  segments:
+  - c07.s09.p10
+  lines:
+  - 285
+  sample_sentence: 印刷业快速膨胀的一个重要推力是新闻出版业的兴起，它的出现增进了13块殖民地之间的交流，为政治问题的讨论提供了关键平台。
+  mentions: 1
+  status: candidate
+  figures: []
+- name: 《图形与国家风格》
+  name_en: ''
+  names_in_text:
+  - 《图形与国家风格》
+  type_hint: publication
+  hint_by:
+  - 书名号
+  segments:
+  - c07.s19.p01
+  lines:
+  - 551
+  sample_sentence: 罗伊·西贝尔（Roy Sieber）的《非洲家具与室内饰物》（African Furniture and Household Objects）中关于家具风格有出
+  mentions: 1
+  status: candidate
+  figures: []
+- name: 《圣达菲公报》
+  name_en: ''
+  names_in_text:
+  - 《圣达菲公报》
+  type_hint: publication
+  hint_by:
+  - 书名号
+  segments:
+  - c07.s05.p06
+  lines:
+  - 176
+  sample_sentence: '1764年，古巴发行了第一本期刊读物《哈瓦那公报》（Gazeta de la Habana），而第一份新闻报纸《哈瓦那期刊报》（Papel Periodico '
+  mentions: 1
+  status: candidate
+  figures: []
+- name: 《安第斯艺术——从查文到印加》
+  name_en: ''
+  names_in_text:
+  - 《安第斯艺术——从查文到印加》
+  type_hint: publication
+  hint_by:
+  - 书名号
+  segments:
+  - c07.s19.p01
+  lines:
+  - 551
+  sample_sentence: 罗伊·西贝尔（Roy Sieber）的《非洲家具与室内饰物》（African Furniture and Household Objects）中关于家具风格有出
+  mentions: 1
+  status: candidate
+  figures: []
+- name: 《平家物语》
+  name_en: ''
+  names_in_text:
+  - 《平家物语》
+  type_hint: publication
+  hint_by:
+  - 书名号
+  segments:
+  - c07.s15.p02
+  lines:
+  - 503
+  sample_sentence: 1590年，耶稣会在长崎（Nagasaki）获得了一块封地，他们从欧洲带过来一台印刷机，并迅速刻出了一版日语铅字。
+  mentions: 1
+  status: candidate
+  figures: []
+- name: 《成人手艺指南》
+  name_en: ''
+  names_in_text:
+  - 《成人手艺指南》
+  type_hint: publication
+  hint_by:
+  - 书名号
+  segments:
+  - c07.s05.p01
+  lines:
+  - 166
+  sample_sentence: 除了掠夺金银财富，西班牙殖民主义的另一动机是传播天主教教义。
+  mentions: 1
+  status: candidate
+  figures: []
+- name: 《新历史与好政府》
+  name_en: ''
+  names_in_text:
+  - 《新历史与好政府》
+  type_hint: publication
+  hint_by:
+  - 书名号
+  segments:
+  - c07.s04.p04
+  lines:
+  - 162
+  sample_sentence: Guamán Poma de Ayala，约1535—约1616年）是土生土长的秘鲁人，他的著作《新历史与好政府》持有不同观点。
+  mentions: 1
+  status: candidate
+  figures: []
+- name: 《新约全书》
+  name_en: ''
+  names_in_text:
+  - 《新约全书》
+  type_hint: publication
+  hint_by:
+  - 书名号
+  segments:
+  - c07.s10.p11
+  lines:
+  - 426
+  sample_sentence: 印度第一家出版社果阿印刷厂成立在果阿，一座临近东南海岸的葡萄牙殖民城市。
+  mentions: 1
+  status: candidate
+  figures: []
+- name: 《新西班牙风物通志》
+  name_en: ''
+  names_in_text:
+  - 《新西班牙风物通志》
+  type_hint: publication
+  hint_by:
+  - 书名号
+  segments:
+  - c07.s03.p02
+  lines:
+  - 94
+  sample_sentence: 伴随着西班牙人的征服，一些天主教教士完成了一项浩大的人种学研究项目，并出版了附有插图的书籍。
+  mentions: 1
+  status: candidate
+  figures: []
+- name: 《日本图书：从初始到十九世纪的文化史》
+  name_en: ''
+  names_in_text:
+  - 《日本图书：从初始到十九世纪的文化史》
+  type_hint: publication
+  hint_by:
+  - 书名号
+  segments:
+  - c07.s19.p01
+  lines:
+  - 551
+  sample_sentence: 罗伊·西贝尔（Roy Sieber）的《非洲家具与室内饰物》（African Furniture and Household Objects）中关于家具风格有出
+  mentions: 1
+  status: candidate
+  figures: []
+- name: 《日本纪念馆》
+  name_en: ''
+  names_in_text:
+  - 《日本纪念馆》
+  type_hint: publication
+  hint_by:
+  - 书名号
+  segments:
+  - c07.s19.p01
+  lines:
+  - 551
+  sample_sentence: 罗伊·西贝尔（Roy Sieber）的《非洲家具与室内饰物》（African Furniture and Household Objects）中关于家具风格有出
+  mentions: 1
+  status: candidate
+  figures: []
+- name: 《旧约全书》
+  name_en: ''
+  names_in_text:
+  - 《旧约全书》
+  type_hint: publication
+  hint_by:
+  - 书名号
+  segments:
+  - c07.s10.p01
+  lines:
+  - 390
+  sample_sentence: 从8世纪开始，伊斯兰教传播至印度，这为印度的手工艺发展注入了新的灵感，这在书法和穆斯林服饰坚达尼(jamdani)上体现得尤为明显。
+  mentions: 1
+  status: candidate
+  figures: []
+- name: 《每月公报》
+  name_en: ''
+  names_in_text:
+  - 《每月公报》
+  type_hint: publication
+  hint_by:
+  - 书名号
+  segments:
+  - c07.s05.p06
+  lines:
+  - 176
+  sample_sentence: '1764年，古巴发行了第一本期刊读物《哈瓦那公报》（Gazeta de la Habana），而第一份新闻报纸《哈瓦那期刊报》（Papel Periodico '
+  mentions: 1
+  status: candidate
+  figures: []
+- name: 《波士顿新闻通报》
+  name_en: ''
+  names_in_text:
+  - 《波士顿新闻通报》
+  type_hint: publication
+  hint_by:
+  - 书名号
+  segments:
+  - c07.s09.p11
+  lines:
+  - 287
+  sample_sentence: 1704年，来自波士顿的书商、邮政局长约翰·坎贝尔（John Campbell，生年不详—1732年）发行了《波士顿新闻通报》（Boston News-Lett
+  mentions: 1
+  status: candidate
+  figures: []
+- name: 《海湾圣诗》
+  name_en: ''
+  names_in_text:
+  - 《海湾圣诗》
+  type_hint: publication
+  hint_by:
+  - 书名号
+  segments:
+  - c07.s09.p01
+  lines:
+  - 250
+  sample_sentence: 在 1776 年殖民地宣布脱离英国实行独立之前的一百年里，印刷业一直非常活跃。
+  mentions: 1
+  status: candidate
+  figures: []
+- name: 《独立宣言》
+  name_en: ''
+  names_in_text:
+  - 《独立宣言》
+  type_hint: publication
+  hint_by:
+  - 书名号
+  segments:
+  - c07.s09.p07
+  lines:
+  - 279
+  sample_sentence: 戴和其他同时期的印刷商沿用了欧洲的字体印刷，其中大部分来自英国。
+  mentions: 1
+  status: candidate
+  figures:
+  - 图7.12
+- name: 《现代黑人艺术》
+  name_en: ''
+  names_in_text:
+  - 《现代黑人艺术》
+  type_hint: publication
+  hint_by:
+  - 书名号
+  segments:
+  - c07.s19.p01
+  lines:
+  - 551
+  sample_sentence: 罗伊·西贝尔（Roy Sieber）的《非洲家具与室内饰物》（African Furniture and Household Objects）中关于家具风格有出
+  mentions: 1
+  status: candidate
+  figures: []
+- name: 《神 奈川条约》
+  name_en: ''
+  names_in_text:
+  - 《神 奈川条约》
+  type_hint: publication
+  hint_by:
+  - 书名号
+  segments:
+  - c07.s16.p02
+  lines:
+  - 537
+  sample_sentence: 出于天主教和外族对本国影响的担忧，德川幕府的统治者施行了闭关锁国政策。
+  mentions: 1
+  status: candidate
+  figures: []
+- name: 《纽约公报》
+  name_en: ''
+  names_in_text:
+  - 《纽约公报》
+  type_hint: publication
+  hint_by:
+  - 书名号
+  segments:
+  - c07.s09.p49
+  lines:
+  - 369
+  sample_sentence: 双侧分栏格式，报头则使用大号字体置顶。
+  mentions: 1
+  status: candidate
+  figures: []
+- name: 《美国设计伦理》
+  name_en: ''
+  names_in_text:
+  - 《美国设计伦理》
+  type_hint: publication
+  hint_by:
+  - 书名号
+  segments:
+  - c07.s19.p01
+  lines:
+  - 551
+  sample_sentence: 罗伊·西贝尔（Roy Sieber）的《非洲家具与室内饰物》（African Furniture and Household Objects）中关于家具风格有出
+  mentions: 1
+  status: candidate
+  figures: []
+- name: 《美洲出版印刷》
+  name_en: ''
+  names_in_text:
+  - 《美洲出版印刷》
+  type_hint: publication
+  hint_by:
+  - 书名号
+  segments:
+  - c07.s19.p01
+  lines:
+  - 551
+  sample_sentence: 罗伊·西贝尔（Roy Sieber）的《非洲家具与室内饰物》（African Furniture and Household Objects）中关于家具风格有出
+  mentions: 1
+  status: candidate
+  figures: []
+- name: 《耶稣会出版社在日本》
+  name_en: ''
+  names_in_text:
+  - 《耶稣会出版社在日本》
+  type_hint: publication
+  hint_by:
+  - 书名号
+  segments:
+  - c07.s19.p01
+  lines:
+  - 551
+  sample_sentence: 罗伊·西贝尔（Roy Sieber）的《非洲家具与室内饰物》（African Furniture and Household Objects）中关于家具风格有出
+  mentions: 1
+  status: candidate
+  figures: []
+- name: 《艺术史》
+  name_en: ''
+  names_in_text:
+  - 《艺术史》
+  type_hint: publication
+  hint_by:
+  - 书名号
+  segments:
+  - c07.s19.p01
+  lines:
+  - 551
+  sample_sentence: 罗伊·西贝尔（Roy Sieber）的《非洲家具与室内饰物》（African Furniture and Household Objects）中关于家具风格有出
+  mentions: 1
+  status: candidate
+  figures: []
+- name: 《艾穆孜纳玛》
+  name_en: ''
+  names_in_text:
+  - 《艾穆孜纳玛》
+  type_hint: publication
+  hint_by:
+  - 书名号
+  segments:
+  - c07.s10.p02
+  lines:
+  - 392
+  sample_sentence: 莫卧儿王朝（1556—1707年）时期，手工艺呈现出百花齐放的局面。
+  mentions: 1
+  status: candidate
+  figures: []
+- name: 《英属北美印刷业的第一个百年：印刷商与收藏家》
+  name_en: ''
+  names_in_text:
+  - 《英属北美印刷业的第一个百年：印刷商与收藏家》
+  type_hint: publication
+  hint_by:
+  - 书名号
+  segments:
+  - c07.s19.p01
+  lines:
+  - 551
+  sample_sentence: 罗伊·西贝尔（Roy Sieber）的《非洲家具与室内饰物》（African Furniture and Household Objects）中关于家具风格有出
+  mentions: 1
+  status: candidate
+  figures: []
+- name: 《药物的海关费率》
+  name_en: ''
+  names_in_text:
+  - 《药物的海关费率》
+  type_hint: publication
+  hint_by:
+  - 书名号
+  segments:
+  - c07.s05.p05
+  lines:
+  - 174
+  sample_sentence: 巴西的第一座印刷厂设在北部的累西腓（Recife），然而印刷商的名字已无从考证，能证明其存在的唯一文献记录是一份以葡萄牙国王名义签署的出版禁令。
+  mentions: 1
+  status: candidate
+  figures: []
+- name: 《西墨双语词典》
+  name_en: ''
+  names_in_text:
+  - 《西墨双语词典》
+  type_hint: publication
+  hint_by:
+  - 书名号
+  segments:
+  - c07.s05.p02
+  lines:
+  - 168
+  sample_sentence: 墨西哥真正制造铅字的第一人是来自塞维利亚的铸字工安东尼奥·德·埃斯皮诺萨（Antonio de Espinosa, 生年不详—1630 年）。
+  mentions: 1
+  status: candidate
+  figures: []
+- name: 《闲情偶寄·器玩部》
+  name_en: ''
+  names_in_text:
+  - 《闲情偶寄·器玩部》
+  type_hint: publication
+  hint_by:
+  - 书名号
+  segments:
+  - c07.s11.p09
+  lines:
+  - 462
+  sample_sentence: 李渔也提倡实用性，他设想了一种由书桌和椅子组合成的“暖椅”，书桌下面有火盆或者可以放置炭火的金属盘，这样用几块炭火就可以保暖；桌子的侧面有小门，方便书童添加木炭
+  mentions: 1
+  status: candidate
+  figures: []
+- name: 《非洲家具与室内饰物》
+  name_en: ''
+  names_in_text:
+  - 《非洲家具与室内饰物》
+  type_hint: publication
+  hint_by:
+  - 书名号
+  segments:
+  - c07.s19.p01
+  lines:
+  - 551
+  sample_sentence: 罗伊·西贝尔（Roy Sieber）的《非洲家具与室内饰物》（African Furniture and Household Objects）中关于家具风格有出
+  mentions: 1
+  status: candidate
+  figures: []
+- name: 一地区
+  name_en: ''
+  names_in_text:
+  - 一地区
+  type_hint: place
+  hint_by:
+  - 地名后缀「地区」
+  segments:
+  - c07.s14.p01
+  lines:
+  - 488
+  sample_sentence: 在镰仓时代，陶器生产在早期的萎靡之后恢复了活力。
+  mentions: 1
+  status: candidate
+  figures: []
+- name: 世纪战国时代
+  name_en: ''
+  names_in_text:
+  - 世纪战国时代
+  type_hint: term
+  hint_by:
+  - 词尾「时代」
+  segments:
+  - c07.s13.p02
+  lines:
+  - 482
+  sample_sentence: 165 作的水平。
+  mentions: 1
+  status: candidate
+  figures: []
+- name: 东洲斋写乐
+  name_en: Sharaku
+  names_in_text:
+  - 东洲斋写乐
+  - Sharaku
+  type_hint: term
+  hint_by:
+  - 中文名+括号英文名
+  segments:
+  - c07.s15.p09
+  lines:
+  - 522
+  sample_sentence: とわお本味井にもひろそ遠近心の心常ちそおはハノめきけんた学でさや施くまたおもそうをえそらや人のつぼうきけいたやりみろやさ哉と乃えにち垂々かえのかせよめともれれれ
+  mentions: 1
+  status: candidate
+  figures: []
+- name: 中国学习陶瓷技术
+  name_en: ''
+  names_in_text:
+  - 中国学习陶瓷技术
+  type_hint: procedure
+  hint_by:
+  - 词尾「技术」
+  segments:
+  - c07.s14.p01
+  lines:
+  - 488
+  sample_sentence: 在镰仓时代，陶器生产在早期的萎靡之后恢复了活力。
+  mentions: 1
+  status: candidate
+  figures: []
+- name: 中国明清时期
+  name_en: ''
+  names_in_text:
+  - 中国明清时期
+  type_hint: term
+  hint_by:
+  - 词尾「时期」
+  segments:
+  - c07.s11.p05
+  lines:
+  - 446
+  sample_sentence: 与国际瓷器市场不同，中国明清时期的家具更多地是为满足国内的消费需求而不销往国外。
+  mentions: 1
+  status: candidate
+  figures: []
+- name: 丽贝卡·斯通·米勒
+  name_en: Rebecca Stone Miller
+  names_in_text:
+  - 丽贝卡·斯通·米勒
+  - Rebecca Stone Miller
+  type_hint: person
+  hint_by:
+  - 中文名+括号英文名
+  segments:
+  - c07.s19.p01
+  lines:
+  - 551
+  sample_sentence: 罗伊·西贝尔（Roy Sieber）的《非洲家具与室内饰物》（African Furniture and Household Objects）中关于家具风格有出
+  mentions: 1
+  status: candidate
+  figures: []
+- name: 乐烧
+  name_en: ''
+  names_in_text:
+  - 乐烧
+  type_hint: term
+  hint_by:
+  - 引号内术语
+  segments:
+  - c07.s14.p03
+  lines:
+  - 492
+  sample_sentence: 千利休构想了一种独立的茶室，其中的一个房间可用来清洗茶具。
+  mentions: 1
+  status: candidate
+  figures: []
+- name: 乔瓦尼·佩奥利
+  name_en: Giovanni Paoli
+  names_in_text:
+  - 乔瓦尼·佩奥利
+  - Giovanni Paoli
+  type_hint: person
+  hint_by:
+  - 中文名+括号英文名
+  segments:
+  - c07.s05.p01
+  lines:
+  - 166
+  sample_sentence: 除了掠夺金银财富，西班牙殖民主义的另一动机是传播天主教教义。
+  mentions: 1
+  status: candidate
+  figures: []
+- name: 今北卡罗来纳州
+  name_en: ''
+  names_in_text:
+  - 今北卡罗来纳州
+  type_hint: place
+  hint_by:
+  - 地名后缀「州」
+  segments:
+  - c07.s08.p01
+  lines:
+  - 212
+  sample_sentence: 1607年，第一批英国殖民者抵达北美洲，聚居在今天弗吉尼亚州的詹姆斯敦(Jamestown)。
+  mentions: 1
+  status: candidate
+  figures: []
+- name: 今天弗吉尼亚州
+  name_en: ''
+  names_in_text:
+  - 今天弗吉尼亚州
+  type_hint: place
+  hint_by:
+  - 地名后缀「州」
+  segments:
+  - c07.s08.p01
+  lines:
+  - 212
+  sample_sentence: 1607年，第一批英国殖民者抵达北美洲，聚居在今天弗吉尼亚州的詹姆斯敦(Jamestown)。
+  mentions: 1
+  status: candidate
+  figures: []
+- name: 伊瓦尔
+  name_en: Ewuare
+  names_in_text:
+  - 伊瓦尔
+  - Ewuare
+  type_hint: term
+  hint_by:
+  - 中文名+括号英文名
+  segments:
+  - c07.s01.p06
+  lines:
+  - 18
+  sample_sentence: 在欧洲殖民势力控制这片大陆前，数个非洲部落已经发展出了高度发达的工艺文化。
+  mentions: 1
+  status: candidate
+  figures: []
+- name: 会修士贝尔纳迪奥·德·萨哈贡
+  name_en: Bernardino de Sahagun
+  names_in_text:
+  - 会修士贝尔纳迪奥·德·萨哈贡
+  - Bernardino de Sahagun
+  type_hint: person
+  hint_by:
+  - 中文名+括号英文名+生卒年1499—1590
+  segments:
+  - c07.s03.p02
+  lines:
+  - 94
+  sample_sentence: 伴随着西班牙人的征服，一些天主教教士完成了一项浩大的人种学研究项目，并出版了附有插图的书籍。
+  mentions: 1
+  status: candidate
+  figures: []
+- name: 像特林吉特
+  name_en: Tlingit
+  names_in_text:
+  - 像特林吉特
+  - Tlingit
+  type_hint: term
+  hint_by:
+  - 中文名+括号英文名
+  segments:
+  - c07.s07.p07
+  lines:
+  - 206
+  sample_sentence: 和装备等都是她们装饰的对象。
+  mentions: 1
+  status: candidate
+  figures: []
+- name: 农耕文化
+  name_en: ''
+  names_in_text:
+  - 农耕文化
+  type_hint: procedure
+  hint_by:
+  - 词尾「文化」
+  segments:
+  - c07.s08.p01
+  lines:
+  - 212
+  sample_sentence: 1607年，第一批英国殖民者抵达北美洲，聚居在今天弗吉尼亚州的詹姆斯敦(Jamestown)。
+  mentions: 1
+  status: candidate
+  figures: []
+- name: 利时西部地区
+  name_en: ''
+  names_in_text:
+  - 利时西部地区
+  type_hint: place
+  hint_by:
+  - 地名后缀「地区」
+  segments:
+  - c07.s05.p05
+  lines:
+  - 174
+  sample_sentence: 巴西的第一座印刷厂设在北部的累西腓（Recife），然而印刷商的名字已无从考证，能证明其存在的唯一文献记录是一份以葡萄牙国王名义签署的出版禁令。
+  mentions: 1
+  status: candidate
+  figures: []
+- name: 利马
+  name_en: Lima
+  names_in_text:
+  - 利马
+  - Lima
+  type_hint: term
+  hint_by:
+  - 中文名+括号英文名
+  segments:
+  - c07.s05.p03
+  lines:
+  - 170
+  sample_sentence: 16世纪晚期，中美洲及南美洲的大部分地区都成立了印刷出版社。
+  mentions: 1
+  status: candidate
+  figures: []
+- name: 制瓷技术
+  name_en: ''
+  names_in_text:
+  - 制瓷技术
+  type_hint: procedure
+  hint_by:
+  - 词尾「技术」
+  segments:
+  - c07.s11.p03
+  lines:
+  - 434
+  sample_sentence: 随着 16 世纪国际贸易规模的不断扩大，中国以超越欧洲的制瓷技术和设计水平在世界陶瓷 市场中成为佼佼者。
+  mentions: 1
+  status: candidate
+  figures: []
+- name: 前非洲物质文化
+  name_en: ''
+  names_in_text:
+  - 前非洲物质文化
+  type_hint: procedure
+  hint_by:
+  - 词尾「文化」
+  segments:
+  - c07.s01.p09
+  lines:
+  - 35
+  sample_sentence: 每个部落的传统都别具一格。
+  mentions: 1
+  status: candidate
+  figures: []
+- name: 南希·波林纳
+  name_en: Nancy Berliner
+  names_in_text:
+  - 南希·波林纳
+  - Nancy Berliner
+  type_hint: person
+  hint_by:
+  - 中文名+括号英文名
+  segments:
+  - c07.s19.p01
+  lines:
+  - 551
+  sample_sentence: 罗伊·西贝尔（Roy Sieber）的《非洲家具与室内饰物》（African Furniture and Household Objects）中关于家具风格有出
+  mentions: 1
+  status: candidate
+  figures: []
+- name: 南方工业
+  name_en: ''
+  names_in_text:
+  - 南方工业
+  type_hint: procedure
+  hint_by:
+  - 词尾「工业」
+  segments:
+  - c07.s08.p01
+  lines:
+  - 212
+  sample_sentence: 1607年，第一批英国殖民者抵达北美洲，聚居在今天弗吉尼亚州的詹姆斯敦(Jamestown)。
+  mentions: 1
+  status: candidate
+  figures: []
+- name: 南部大部分地区
+  name_en: ''
+  names_in_text:
+  - 南部大部分地区
+  type_hint: place
+  hint_by:
+  - 地名后缀「地区」
+  segments:
+  - c07.s01.p10
+  lines:
+  - 37
+  sample_sentence: 17 世纪的阿桑特王国（the Asenta kingdom）控制着如今西非加纳的中、南部大部分地区，王国在当时是工艺品生产的一大中心。
+  mentions: 1
+  status: candidate
+  figures: []
+- name: 印刷商胡安·克伦伯格
+  name_en: Juan Cromberger
+  names_in_text:
+  - 印刷商胡安·克伦伯格
+  - Juan Cromberger
+  type_hint: person
+  hint_by:
+  - 中文名+括号英文名
+  segments:
+  - c07.s05.p01
+  lines:
+  - 166
+  sample_sentence: 除了掠夺金银财富，西班牙殖民主义的另一动机是传播天主教教义。
+  mentions: 1
+  status: candidate
+  figures: []
+- name: 印加
+  name_en: Inca
+  names_in_text:
+  - 印加
+  - Inca
+  type_hint: term
+  hint_by:
+  - 中文名+括号英文名
+  segments:
+  - c07.s02.p01
+  lines:
+  - 58
+  sample_sentence: 追逐财富的欲望激励着葡萄牙和西班牙的探险家，而当他们发现在数百年间与外界隔绝的环境中发展壮大的土著人后，探索新世界的征程便转变成了征服。
+  mentions: 1
+  status: candidate
+  figures: []
+- name: 危地马拉
+  name_en: Guatamala
+  names_in_text:
+  - 危地马拉
+  - Guatamala
+  type_hint: term
+  hint_by:
+  - 中文名+括号英文名
+  segments:
+  - c07.s05.p05
+  lines:
+  - 174
+  sample_sentence: 巴西的第一座印刷厂设在北部的累西腓（Recife），然而印刷商的名字已无从考证，能证明其存在的唯一文献记录是一份以葡萄牙国王名义签署的出版禁令。
+  mentions: 1
+  status: candidate
+  figures: []
+- name: 历史时期
+  name_en: ''
+  names_in_text:
+  - 历史时期
+  type_hint: term
+  hint_by:
+  - 词尾「时期」
+  segments:
+  - c07.s19.p01
+  lines:
+  - 551
+  sample_sentence: 罗伊·西贝尔（Roy Sieber）的《非洲家具与室内饰物》（African Furniture and Household Objects）中关于家具风格有出
+  mentions: 1
+  status: candidate
+  figures: []
+- name: 叔叔哈姆扎
+  name_en: Hamza
+  names_in_text:
+  - 叔叔哈姆扎
+  - Hamza
+  type_hint: term
+  hint_by:
+  - 中文名+括号英文名
+  segments:
+  - c07.s10.p02
+  lines:
+  - 392
+  sample_sentence: 莫卧儿王朝（1556—1707年）时期，手工艺呈现出百花齐放的局面。
+  mentions: 1
+  status: candidate
+  figures: []
+- name: 史蒂芬·戴印刷厂
+  name_en: ''
+  names_in_text:
+  - 史蒂芬·戴印刷厂
+  type_hint: work
+  hint_by:
+  - 图版图7.11
+  segments: []
+  lines:
+  - 276
+  sample_sentence: 史蒂芬·戴印刷厂，《海湾圣诗》，标题页，1640 年。
+  mentions: 1
+  status: candidate
+  figures:
+  - 图7.11
+- name: 同业组合
+  name_en: ''
+  names_in_text:
+  - 同业组合
+  type_hint: term
+  hint_by:
+  - 引号内术语
+  segments:
+  - c07.s12.p03
+  lines:
+  - 470
+  sample_sentence: 这个时期里的卷轴画展示了许多工匠的形象。
+  mentions: 1
+  status: candidate
+  figures: []
+- name: 后进入大众文化
+  name_en: ''
+  names_in_text:
+  - 后进入大众文化
+  type_hint: procedure
+  hint_by:
+  - 词尾「文化」
+  segments:
+  - c07.s17.p03
+  lines:
+  - 545
+  sample_sentence: 虽然朝鲜使用中国书法作为其书写语言的基础，但为了提高民众的识字率，1418年至1450年间的统治者世宗大王（Sejong the Great）召集了一众学者研究
+  mentions: 1
+  status: candidate
+  figures: []
+- name: 后阳成
+  name_en: Go-Yozei
+  names_in_text:
+  - 后阳成
+  - Go-Yozei
+  type_hint: person
+  hint_by:
+  - 中文名+括号英文名
+  segments:
+  - c07.s15.p03
+  lines:
+  - 505
+  sample_sentence: 耶稣会印刷厂运作了三年之后，未来的幕府将军丰臣秀吉抢夺了朝鲜印刷部门，带回了印刷设备和活字印刷术。
+  mentions: 1
+  status: candidate
+  figures: []
+- name: 国南方手工艺文化
+  name_en: ''
+  names_in_text:
+  - 国南方手工艺文化
+  type_hint: procedure
+  hint_by:
+  - 词尾「文化」
+  segments:
+  - c07.s19.p01
+  lines:
+  - 551
+  sample_sentence: 罗伊·西贝尔（Roy Sieber）的《非洲家具与室内饰物》（African Furniture and Household Objects）中关于家具风格有出
+  mentions: 1
+  status: candidate
+  figures: []
+- name: 国王时代
+  name_en: ''
+  names_in_text:
+  - 国王时代
+  type_hint: term
+  hint_by:
+  - 词尾「时代」
+  segments:
+  - c07.s10.p03
+  lines:
+  - 394
+  sample_sentence: 除了为艺术家设置宫廷工坊之外，阿克巴及其继承者贾汉吉（Jahangir）、沙贾汗（Shah Jahan）也为纺织品、木器、珠宝、装饰性武器、金属器和玉器的制作设
+  mentions: 1
+  status: candidate
+  figures: []
+- name: 图书文化
+  name_en: ''
+  names_in_text:
+  - 图书文化
+  type_hint: procedure
+  hint_by:
+  - 词尾「文化」
+  segments:
+  - c07.s19.p01
+  lines:
+  - 551
+  sample_sentence: 罗伊·西贝尔（Roy Sieber）的《非洲家具与室内饰物》（African Furniture and Household Objects）中关于家具风格有出
+  mentions: 1
+  status: candidate
+  figures: []
+- name: 坎布里奇
+  name_en: Cambridge
+  names_in_text:
+  - 坎布里奇
+  - Cambridge
+  type_hint: term
+  hint_by:
+  - 中文名+括号英文名
+  segments:
+  - c07.s09.p01
+  lines:
+  - 250
+  sample_sentence: 在 1776 年殖民地宣布脱离英国实行独立之前的一百年里，印刷业一直非常活跃。
+  mentions: 1
+  status: candidate
+  figures: []
+- name: 埃多语
+  name_en: Edo-speaking
+  names_in_text:
+  - 埃多语
+  - Edo-speaking
+  type_hint: term
+  hint_by:
+  - 中文名+括号英文名
+  segments:
+  - c07.s01.p06
+  lines:
+  - 18
+  sample_sentence: 在欧洲殖民势力控制这片大陆前，数个非洲部落已经发展出了高度发达的工艺文化。
+  mentions: 1
+  status: candidate
+  figures: []
+- name: 墨西卡
+  name_en: ''
+  names_in_text:
+  - 墨西卡
+  type_hint: term
+  hint_by:
+  - 引号内术语
+  segments:
+  - c07.s02.p01
+  lines:
+  - 58
+  sample_sentence: 追逐财富的欲望激励着葡萄牙和西班牙的探险家，而当他们发现在数百年间与外界隔绝的环境中发展壮大的土著人后，探索新世界的征程便转变成了征服。
+  mentions: 1
+  status: candidate
+  figures: []
+- name: 墨西哥
+  name_en: ''
+  names_in_text:
+  - 墨西哥
+  type_hint: term
+  hint_by:
+  - 引号内术语
+  segments:
+  - c07.s02.p01
+  lines:
+  - 58
+  sample_sentence: 追逐财富的欲望激励着葡萄牙和西班牙的探险家，而当他们发现在数百年间与外界隔绝的环境中发展壮大的土著人后，探索新世界的征程便转变成了征服。
+  mentions: 1
+  status: candidate
+  figures: []
+- name: 墨西哥地区
+  name_en: ''
+  names_in_text:
+  - 墨西哥地区
+  type_hint: place
+  hint_by:
+  - 地名后缀「地区」
+  segments:
+  - c07.s05.p01
+  lines:
+  - 166
+  sample_sentence: 除了掠夺金银财富，西班牙殖民主义的另一动机是传播天主教教义。
+  mentions: 1
+  status: candidate
+  figures: []
+- name: 处时代
+  name_en: ''
+  names_in_text:
+  - 处时代
+  type_hint: term
+  hint_by:
+  - 词尾「时代」
+  segments:
+  - c07.s15.p09
+  lines:
+  - 522
+  sample_sentence: とわお本味井にもひろそ遠近心の心常ちそおはハノめきけんた学でさや施くまたおもそうをえそらや人のつぼうきけいたやりみろやさ哉と乃えにち垂々かえのかせよめともれれれ
+  mentions: 1
+  status: candidate
+  figures: []
+- name: 大名织田信长
+  name_en: Oda Nobunaga
+  names_in_text:
+  - 大名织田信长
+  - Oda Nobunaga
+  type_hint: person
+  hint_by:
+  - 中文名+括号英文名+生卒年1534—1582
+  segments:
+  - c07.s12.p04
+  lines:
+  - 472
+  sample_sentence: 从15世纪中叶到16世纪晚期的这段时期被称为战国时代（Sengoku），此时期社会动荡、战争频繁。
+  mentions: 1
+  status: candidate
+  figures: []
+- name: 大城府
+  name_en: Ayutthaya
+  names_in_text:
+  - 大城府
+  - Ayutthaya
+  type_hint: term
+  hint_by:
+  - 中文名+括号英文名
+  segments:
+  - c07.s12.p06
+  lines:
+  - 476
+  sample_sentence: 日本人还有其他类型的船只，如带有武装的朱印（Red Seal）船经德川幕府授予朱印，可以经营海外贸易。
+  mentions: 1
+  status: candidate
+  figures: []
+- name: 太阳神托纳蒂乌
+  name_en: Tonatiuh
+  names_in_text:
+  - 太阳神托纳蒂乌
+  - Tonatiuh
+  type_hint: term
+  hint_by:
+  - 中文名+括号英文名
+  segments:
+  - c07.s02.p04
+  lines:
+  - 64
+  sample_sentence: 阿兹特克人有一套精密的历法，并将其刻到一块巨大的圆形玄武岩石料上，即现今为人所知的太阳石（the Sun Stone）。
+  mentions: 1
+  status: candidate
+  figures: []
+- name: 奥巴
+  name_en: Oba
+  names_in_text:
+  - 奥巴
+  - Oba
+  type_hint: term
+  hint_by:
+  - 中文名+括号英文名
+  segments:
+  - c07.s01.p06
+  lines:
+  - 18
+  sample_sentence: 在欧洲殖民势力控制这片大陆前，数个非洲部落已经发展出了高度发达的工艺文化。
+  mentions: 1
+  status: candidate
+  figures: []
+- name: 如本杰明·杰克逊
+  name_en: Benjamin Jackson
+  names_in_text:
+  - 如本杰明·杰克逊
+  - Benjamin Jackson
+  type_hint: person
+  hint_by:
+  - 中文名+括号英文名
+  segments:
+  - c07.s09.p51
+  lines:
+  - 373
+  sample_sentence: 富兰克林对于报纸广告的贡献也很大。
+  mentions: 1
+  status: candidate
+  figures: []
+- name: 威廉-玛丽
+  name_en: ''
+  names_in_text:
+  - 威廉-玛丽
+  type_hint: term
+  hint_by:
+  - 引号内术语
+  segments:
+  - c07.s08.p09
+  lines:
+  - 228
+  sample_sentence: 17世纪时，殖民地的家具，比如木质凳子、长椅、桌子、碗橱等等都还是最原始的造型和风格，富裕的阶级则追求更精美的物件。
+  mentions: 1
+  status: candidate
+  figures: []
+- name: 威廉－玛丽风格的雕花桌
+  name_en: ''
+  names_in_text:
+  - 威廉－玛丽风格的雕花桌
+  type_hint: work
+  hint_by:
+  - 图版图7.09
+  segments: []
+  lines:
+  - 236
+  sample_sentence: 威廉－玛丽风格的雕花桌，英国，约 1674 年。
+  mentions: 1
+  status: candidate
+  figures:
+  - 图7.09
+- name: 安妮女王
+  name_en: Queen Anne
+  names_in_text:
+  - 安妮女王
+  - Queen Anne
+  type_hint: person
+  hint_by:
+  - 中文名+括号英文名
+  segments:
+  - c07.s08.p10
+  lines:
+  - 230
+  sample_sentence: 殖民地另一种典雅的家具风格是安妮女王（Queen Anne）风格。
+  mentions: 1
+  status: candidate
+  figures: []
+- name: 安宅船
+  name_en: ''
+  names_in_text:
+  - 安宅船
+  type_hint: term
+  hint_by:
+  - 引号内术语
+  segments:
+  - c07.s12.p05
+  lines:
+  - 474
+  sample_sentence: 在各方诸侯争夺霸权的战国时代，他们意识到了海战的重要性并开始组建近海海军。
+  mentions: 1
+  status: candidate
+  figures: []
+- name: 安第斯山地区
+  name_en: ''
+  names_in_text:
+  - 安第斯山地区
+  type_hint: place
+  hint_by:
+  - 地名后缀「地区」
+  segments:
+  - c07.s04.p04
+  lines:
+  - 162
+  sample_sentence: Guamán Poma de Ayala，约1535—约1616年）是土生土长的秘鲁人，他的著作《新历史与好政府》持有不同观点。
+  mentions: 1
+  status: candidate
+  figures: []
+- name: 安第斯山脉
+  name_en: ''
+  names_in_text:
+  - 安第斯山脉
+  type_hint: place
+  hint_by:
+  - 地名后缀「山脉」
+  segments:
+  - c07.s02.p01
+  lines:
+  - 58
+  sample_sentence: 追逐财富的欲望激励着葡萄牙和西班牙的探险家，而当他们发现在数百年间与外界隔绝的环境中发展壮大的土著人后，探索新世界的征程便转变成了征服。
+  mentions: 1
+  status: candidate
+  figures: []
+- name: 安藤广重
+  name_en: Hiroshige
+  names_in_text:
+  - 安藤广重
+  - Hiroshige
+  type_hint: term
+  hint_by:
+  - 中文名+括号英文名
+  segments:
+  - c07.s15.p09
+  lines:
+  - 522
+  sample_sentence: とわお本味井にもひろそ遠近心の心常ちそおはハノめきけんた学でさや施くまたおもそうをえそらや人のつぼうきけいたやりみろやさ哉と乃えにち垂々かえのかせよめともれれれ
+  mentions: 1
+  status: candidate
+  figures: []
+- name: 官帽椅
+  name_en: ''
+  names_in_text:
+  - 官帽椅
+  type_hint: term
+  hint_by:
+  - 引号内术语
+  segments:
+  - c07.s11.p07
+  lines:
+  - 455
+  sample_sentence: 与宫廷的奢华趣味不同，受到明朝皇帝猜忌的中国文人形成了简约、内敛和典雅的美学观，这也是贵族购买古典家具时所遵循的基本原则。
+  mentions: 1
+  status: candidate
+  figures: []
+- name: 室町
+  name_en: Muromachi
+  names_in_text:
+  - 室町
+  - Muromachi
+  type_hint: term
+  hint_by:
+  - 中文名+括号英文名
+  segments:
+  - c07.s12.p02
+  lines:
+  - 468
+  sample_sentence: 将军在1338年开启了新的幕府时代——室町（Muromachi）时代，皇室地位最终消失，而从镰仓时代开始形成的封建制度影响愈发广泛。
+  mentions: 1
+  status: candidate
+  figures: []
+- name: 导航技术
+  name_en: ''
+  names_in_text:
+  - 导航技术
+  type_hint: procedure
+  hint_by:
+  - 词尾「技术」
+  segments:
+  - c07.s10.p08
+  lines:
+  - 420
+  sample_sentence: 家具生产在16世纪和17世纪的印度并非经济的主要组成部分。
+  mentions: 1
+  status: candidate
+  figures: []
+- name: 尼日利亚南部地区
+  name_en: ''
+  names_in_text:
+  - 尼日利亚南部地区
+  type_hint: place
+  hint_by:
+  - 地名后缀「地区」
+  segments:
+  - c07.s01.p06
+  lines:
+  - 18
+  sample_sentence: 在欧洲殖民势力控制这片大陆前，数个非洲部落已经发展出了高度发达的工艺文化。
+  mentions: 1
+  status: candidate
+  figures: []
+- name: 工匠格利特·杰森
+  name_en: Gerrit Jensen
+  names_in_text:
+  - 工匠格利特·杰森
+  - Gerrit Jensen
+  type_hint: person
+  hint_by:
+  - 中文名+括号英文名+生卒年1680—1715
+  segments:
+  - c07.s08.p09
+  lines:
+  - 228
+  sample_sentence: 17世纪时，殖民地的家具，比如木质凳子、长椅、桌子、碗橱等等都还是最原始的造型和风格，富裕的阶级则追求更精美的物件。
+  mentions: 1
+  status: candidate
+  figures: []
+- name: 工艺技术
+  name_en: ''
+  names_in_text:
+  - 工艺技术
+  type_hint: procedure
+  hint_by:
+  - 词尾「技术」
+  segments:
+  - c07.s02.p03
+  lines:
+  - 62
+  sample_sentence: 西班牙人在中美洲和南美洲进行的其他征服战争引起了战乱与疾病，其间夺去了大量土著人的生命，原生高度发展的文明被欧洲新形式的农业、矿业取代，美洲大陆的自然和人口资源
+  mentions: 1
+  status: candidate
+  figures: []
+- name: 工艺文化
+  name_en: ''
+  names_in_text:
+  - 工艺文化
+  type_hint: procedure
+  hint_by:
+  - 词尾「文化」
+  segments:
+  - c07.s01.p06
+  lines:
+  - 18
+  sample_sentence: 在欧洲殖民势力控制这片大陆前，数个非洲部落已经发展出了高度发达的工艺文化。
+  mentions: 1
+  status: candidate
+  figures: []
+- name: 左贺区
+  name_en: Saga
+  names_in_text:
+  - 左贺区
+  - Saga
+  type_hint: term
+  hint_by:
+  - 中文名+括号英文名
+  segments:
+  - c07.s15.p05
+  lines:
+  - 509
+  sample_sentence: Koetsu, 1558—1637年）和角仓素庵（Simunokura Soan, 1571—1632年）联合成立的报刊。
+  mentions: 1
+  status: candidate
+  figures: []
+- name: 平原
+  name_en: Plains
+  names_in_text:
+  - 平原
+  - Plains
+  type_hint: term
+  hint_by:
+  - 中文名+括号英文名
+  segments:
+  - c07.s07.p02
+  lines:
+  - 184
+  sample_sentence: 游牧的平原（Plains）印第安人发明了一种轻便可携带以供居住的圆锥形帐篷（图7.08）。
+  mentions: 1
+  status: candidate
+  figures: []
+- name: 平安
+  name_en: Heian
+  names_in_text:
+  - 平安
+  - Heian
+  type_hint: term
+  hint_by:
+  - 中文名+括号英文名
+  segments:
+  - c07.s13.p01
+  lines:
+  - 480
+  sample_sentence: 日本铸剑师沿用平安（Heian）时代的炼钢技艺，并设计出了弯刀的新样式。
+  mentions: 1
+  status: candidate
+  figures: []
+- name: 年室町时代
+  name_en: ''
+  names_in_text:
+  - 年室町时代
+  type_hint: term
+  hint_by:
+  - 词尾「时代」
+  segments:
+  - c07.s14.p01
+  lines:
+  - 488
+  sample_sentence: 在镰仓时代，陶器生产在早期的萎靡之后恢复了活力。
+  mentions: 1
+  status: candidate
+  figures: []
+- name: 库斯科
+  name_en: Cuzco
+  names_in_text:
+  - 库斯科
+  - Cuzco
+  type_hint: term
+  hint_by:
+  - 中文名+括号英文名
+  segments:
+  - c07.s02.p02
+  lines:
+  - 60
+  sample_sentence: 12世纪，印加在现今隶属秘鲁的库斯科（Cuzco）建都。
+  mentions: 1
+  status: candidate
+  figures: []
+- name: 库马西
+  name_en: Kumasi
+  names_in_text:
+  - 库马西
+  - Kumasi
+  type_hint: term
+  hint_by:
+  - 中文名+括号英文名
+  segments:
+  - c07.s01.p10
+  lines:
+  - 37
+  sample_sentence: 17 世纪的阿桑特王国（the Asenta kingdom）控制着如今西非加纳的中、南部大部分地区，王国在当时是工艺品生产的一大中心。
+  mentions: 1
+  status: candidate
+  figures: []
+- name: 当地泰米尔语
+  name_en: Tamil
+  names_in_text:
+  - 当地泰米尔语
+  - Tamil
+  type_hint: term
+  hint_by:
+  - 中文名+括号英文名
+  segments:
+  - c07.s10.p11
+  lines:
+  - 426
+  sample_sentence: 印度第一家出版社果阿印刷厂成立在果阿，一座临近东南海岸的葡萄牙殖民城市。
+  mentions: 1
+  status: candidate
+  figures: []
+- name: 彼得·弗兰西斯·科尼克基
+  name_en: Peter Francis Kornicki
+  names_in_text:
+  - 彼得·弗兰西斯·科尼克基
+  - Peter Francis Kornicki
+  type_hint: person
+  hint_by:
+  - 中文名+括号英文名
+  segments:
+  - c07.s19.p01
+  lines:
+  - 551
+  sample_sentence: 罗伊·西贝尔（Roy Sieber）的《非洲家具与室内饰物》（African Furniture and Household Objects）中关于家具风格有出
+  mentions: 1
+  status: candidate
+  figures: []
+- name: 征服者奥佐拉
+  name_en: Ozolua the Conqueror
+  names_in_text:
+  - 征服者奥佐拉
+  - Ozolua the Conqueror
+  type_hint: term
+  hint_by:
+  - 中文名+括号英文名
+  segments:
+  - c07.s01.p06
+  lines:
+  - 18
+  sample_sentence: 在欧洲殖民势力控制这片大陆前，数个非洲部落已经发展出了高度发达的工艺文化。
+  mentions: 1
+  status: candidate
+  figures: []
+- name: 德国哈雷
+  name_en: Halle
+  names_in_text:
+  - 德国哈雷
+  - Halle
+  type_hint: term
+  hint_by:
+  - 中文名+括号英文名
+  segments:
+  - c07.s10.p11
+  lines:
+  - 426
+  sample_sentence: 印度第一家出版社果阿印刷厂成立在果阿，一座临近东南海岸的葡萄牙殖民城市。
+  mentions: 1
+  status: candidate
+  figures: []
+- name: 德川家康
+  name_en: Tokugawa Ieyasu
+  names_in_text:
+  - 德川家康
+  - Tokugawa Ieyasu
+  type_hint: person
+  hint_by:
+  - 中文名+括号英文名
+  segments:
+  - c07.s12.p04
+  lines:
+  - 472
+  sample_sentence: 从15世纪中叶到16世纪晚期的这段时期被称为战国时代（Sengoku），此时期社会动荡、战争频繁。
+  mentions: 1
+  status: candidate
+  figures: []
+- name: 手工艺生产技术
+  name_en: ''
+  names_in_text:
+  - 手工艺生产技术
+  type_hint: procedure
+  hint_by:
+  - 词尾「技术」
+  segments:
+  - c07.s07.p01
+  lines:
+  - 182
+  sample_sentence: 在1607年之前，英国探险家和殖民者们尚未抵达北美洲，这里的土著人就已经掌握了精巧复杂的手工艺生产技术，过着自给自足的生活。
+  mentions: 1
+  status: candidate
+  figures: []
+- name: 打刀
+  name_en: ''
+  names_in_text:
+  - 打刀
+  type_hint: term
+  hint_by:
+  - 引号内术语
+  segments:
+  - c07.s13.p02
+  lines:
+  - 482
+  sample_sentence: 165 作的水平。
+  mentions: 1
+  status: candidate
+  figures: []
+- name: 排版印刷技术
+  name_en: ''
+  names_in_text:
+  - 排版印刷技术
+  type_hint: procedure
+  hint_by:
+  - 词尾「技术」
+  segments:
+  - c07.s17.p02
+  lines:
+  - 543
+  sample_sentence: 当地许多印刷物已遭毁灭，现存最早的图书是1377年金属活字印刷的《佛教先贤与庄园大师选讲》（Selected Teaching of Buddhist Sage
+  mentions: 1
+  status: candidate
+  figures: []
+- name: 新西班牙地区
+  name_en: ''
+  names_in_text:
+  - 新西班牙地区
+  type_hint: place
+  hint_by:
+  - 地名后缀「地区」
+  segments:
+  - c07.s02.p03
+  lines:
+  - 62
+  sample_sentence: 西班牙人在中美洲和南美洲进行的其他征服战争引起了战乱与疾病，其间夺去了大量土著人的生命，原生高度发展的文明被欧洲新形式的农业、矿业取代，美洲大陆的自然和人口资源
+  mentions: 1
+  status: candidate
+  figures: []
+- name: 日本主岛
+  name_en: ''
+  names_in_text:
+  - 日本主岛
+  type_hint: place
+  hint_by:
+  - 地名后缀「岛」
+  segments:
+  - c07.s13.p03
+  lines:
+  - 484
+  sample_sentence: 1543年，一艘葡萄牙船只偶然在日本主岛外的一个岛上登陆，步枪（又称火绳枪）被引入日本，此事为日本的战事带来了极为显著的变化。
+  mentions: 1
+  status: candidate
+  figures: []
+- name: 明代座椅
+  name_en: ''
+  names_in_text:
+  - 明代座椅
+  type_hint: work
+  hint_by:
+  - 图版图7.17
+  segments: []
+  lines:
+  - 449
+  sample_sentence: 明代座椅，中国，1550—1600 年。
+  mentions: 1
+  status: candidate
+  figures:
+  - 图7.17
+- name: 明清时代
+  name_en: ''
+  names_in_text:
+  - 明清时代
+  type_hint: term
+  hint_by:
+  - 词尾「时代」
+  segments:
+  - c07.s11.p07
+  lines:
+  - 455
+  sample_sentence: 与宫廷的奢华趣味不同，受到明朝皇帝猜忌的中国文人形成了简约、内敛和典雅的美学观，这也是贵族购买古典家具时所遵循的基本原则。
+  mentions: 1
+  status: candidate
+  figures: []
+- name: 明清时期
+  name_en: ''
+  names_in_text:
+  - 明清时期
+  type_hint: term
+  hint_by:
+  - 词尾「时期」
+  segments:
+  - c07.s11.p08
+  lines:
+  - 460
+  sample_sentence: 明清时期，李渔（1611—1680年）最能代表当时文人对于室内装饰和家具的态度。
+  mentions: 1
+  status: candidate
+  figures: []
+- name: 暖椅
+  name_en: ''
+  names_in_text:
+  - 暖椅
+  type_hint: term
+  hint_by:
+  - 引号内术语
+  segments:
+  - c07.s11.p09
+  lines:
+  - 462
+  sample_sentence: 李渔也提倡实用性，他设想了一种由书桌和椅子组合成的“暖椅”，书桌下面有火盆或者可以放置炭火的金属盘，这样用几块炭火就可以保暖；桌子的侧面有小门，方便书童添加木炭
+  mentions: 1
+  status: candidate
+  figures: []
+- name: 朝鲜国王设立印刷处
+  name_en: Printing Office
+  names_in_text:
+  - 朝鲜国王设立印刷处
+  - Printing Office
+  type_hint: person
+  hint_by:
+  - 中文名+括号英文名
+  segments:
+  - c07.s17.p02
+  lines:
+  - 543
+  sample_sentence: 当地许多印刷物已遭毁灭，现存最早的图书是1377年金属活字印刷的《佛教先贤与庄园大师选讲》（Selected Teaching of Buddhist Sage
+  mentions: 1
+  status: candidate
+  figures: []
+- name: 朝鲜语字母表书写符
+  name_en: ''
+  names_in_text:
+  - 朝鲜语字母表书写符
+  type_hint: term
+  hint_by:
+  - 引号内术语
+  segments:
+  - c07.s17.p03
+  lines:
+  - 545
+  sample_sentence: 虽然朝鲜使用中国书法作为其书写语言的基础，但为了提高民众的识字率，1418年至1450年间的统治者世宗大王（Sejong the Great）召集了一众学者研究
+  mentions: 1
+  status: candidate
+  figures: []
+- name: 木雕技术
+  name_en: ''
+  names_in_text:
+  - 木雕技术
+  type_hint: procedure
+  hint_by:
+  - 词尾「技术」
+  segments:
+  - c07.s07.p07
+  lines:
+  - 206
+  sample_sentence: 和装备等都是她们装饰的对象。
+  mentions: 1
+  status: candidate
+  figures: []
+- name: 本杰明·哈里斯
+  name_en: Benjamin Harris
+  names_in_text:
+  - 本杰明·哈里斯
+  - Benjamin Harris
+  type_hint: person
+  hint_by:
+  - 中文名+括号英文名+生卒年1673—1716
+  segments:
+  - c07.s09.p10
+  lines:
+  - 285
+  sample_sentence: 印刷业快速膨胀的一个重要推力是新闻出版业的兴起，它的出现增进了13块殖民地之间的交流，为政治问题的讨论提供了关键平台。
+  mentions: 1
+  status: candidate
+  figures: []
+- name: 本杰明·富兰克林
+  name_en: Benjamin Franklin
+  names_in_text:
+  - 本杰明·富兰克林
+  - Benjamin Franklin
+  type_hint: person
+  hint_by:
+  - 中文名+括号英文名+生卒年1706—1790
+  segments:
+  - c07.s09.p50
+  lines:
+  - 371
+  sample_sentence: 本杰明·富兰克林（Benjamin Franklin, 1706—1790年）除了发明家、科学家、外交家的身份之外，还是一位印刷商，他在1729年的费城成立了一
+  mentions: 1
+  status: candidate
+  figures:
+  - 图7.13
+- name: 本阿弥光悦、角仓素庵
+  name_en: ''
+  names_in_text:
+  - 本阿弥光悦、角仓素庵
+  type_hint: work
+  hint_by:
+  - 图版图7.19
+  segments: []
+  lines:
+  - 530
+  sample_sentence: 本阿弥光悦、角仓素庵，《伊势物语》，1608年。
+  mentions: 1
+  status: candidate
+  figures:
+  - 图7.19
+- name: 朱印
+  name_en: Red Seal
+  names_in_text:
+  - 朱印
+  - Red Seal
+  type_hint: person
+  hint_by:
+  - 中文名+括号英文名
+  segments:
+  - c07.s12.p06
+  lines:
+  - 476
+  sample_sentence: 日本人还有其他类型的船只，如带有武装的朱印（Red Seal）船经德川幕府授予朱印，可以经营海外贸易。
+  mentions: 1
+  status: candidate
+  figures: []
+- name: 果阿地区
+  name_en: ''
+  names_in_text:
+  - 果阿地区
+  type_hint: place
+  hint_by:
+  - 地名后缀「地区」
+  segments:
+  - c07.s19.p01
+  lines:
+  - 551
+  sample_sentence: 罗伊·西贝尔（Roy Sieber）的《非洲家具与室内饰物》（African Furniture and Household Objects）中关于家具风格有出
+  mentions: 1
+  status: candidate
+  figures: []
+- name: 柯沙文
+  name_en: B.S.Kesavan
+  names_in_text:
+  - 柯沙文
+  - B.S.Kesavan
+  type_hint: term
+  hint_by:
+  - 中文名+括号英文名
+  segments:
+  - c07.s19.p01
+  lines:
+  - 551
+  sample_sentence: 罗伊·西贝尔（Roy Sieber）的《非洲家具与室内饰物》（African Furniture and Household Objects）中关于家具风格有出
+  mentions: 1
+  status: candidate
+  figures: []
+- name: 欣赏、放松
+  name_en: ''
+  names_in_text:
+  - 欣赏、放松
+  type_hint: term
+  hint_by:
+  - 引号内术语
+  segments:
+  - c07.s14.p03
+  lines:
+  - 492
+  sample_sentence: 千利休构想了一种独立的茶室，其中的一个房间可用来清洗茶具。
+  mentions: 1
+  status: candidate
+  figures: []
+- name: 正如詹姆斯·波特
+  name_en: James Porter
+  names_in_text:
+  - 正如詹姆斯·波特
+  - James Porter
+  type_hint: person
+  hint_by:
+  - 中文名+括号英文名
+  segments:
+  - c07.s08.p01
+  lines:
+  - 212
+  sample_sentence: 1607年，第一批英国殖民者抵达北美洲，聚居在今天弗吉尼亚州的詹姆斯敦(Jamestown)。
+  mentions: 1
+  status: candidate
+  figures: []
+- name: 殖民地农耕文化
+  name_en: ''
+  names_in_text:
+  - 殖民地农耕文化
+  type_hint: procedure
+  hint_by:
+  - 词尾「文化」
+  segments:
+  - c07.s08.p01
+  lines:
+  - 212
+  sample_sentence: 1607年，第一批英国殖民者抵达北美洲，聚居在今天弗吉尼亚州的詹姆斯敦(Jamestown)。
+  mentions: 1
+  status: candidate
+  figures: []
+- name: 沙贾汗
+  name_en: Shah Jahan
+  names_in_text:
+  - 沙贾汗
+  - Shah Jahan
+  type_hint: person
+  hint_by:
+  - 中文名+括号英文名
+  segments:
+  - c07.s10.p03
+  lines:
+  - 394
+  sample_sentence: 除了为艺术家设置宫廷工坊之外，阿克巴及其继承者贾汉吉（Jahangir）、沙贾汗（Shah Jahan）也为纺织品、木器、珠宝、装饰性武器、金属器和玉器的制作设
+  mentions: 1
+  status: candidate
+  figures: []
+- name: 沙贾汗统治时代
+  name_en: ''
+  names_in_text:
+  - 沙贾汗统治时代
+  type_hint: term
+  hint_by:
+  - 词尾「时代」
+  segments:
+  - c07.s10.p03
+  lines:
+  - 394
+  sample_sentence: 除了为艺术家设置宫廷工坊之外，阿克巴及其继承者贾汉吉（Jahangir）、沙贾汗（Shah Jahan）也为纺织品、木器、珠宝、装饰性武器、金属器和玉器的制作设
+  mentions: 1
+  status: candidate
+  figures: []
+- name: 法国路易十四时期
+  name_en: ''
+  names_in_text:
+  - 法国路易十四时期
+  type_hint: term
+  hint_by:
+  - 词尾「时期」
+  segments:
+  - c07.s11.p06
+  lines:
+  - 453
+  sample_sentence: 供应皇室和用于出口的家具装饰或用外涂漆料，或用螺钿。
+  mentions: 1
+  status: candidate
+  figures: []
+- name: 波特
+  name_en: James A. Porter
+  names_in_text:
+  - 波特
+  - James A. Porter
+  type_hint: person
+  hint_by:
+  - 中文名+括号英文名
+  segments:
+  - c07.s19.p01
+  lines:
+  - 551
+  sample_sentence: 罗伊·西贝尔（Roy Sieber）的《非洲家具与室内饰物》（African Furniture and Household Objects）中关于家具风格有出
+  mentions: 1
+  status: candidate
+  figures: []
+- name: 泰姬陵
+  name_en: ''
+  names_in_text:
+  - 泰姬陵
+  type_hint: work
+  hint_by:
+  - 图版图7.14
+  segments: []
+  lines:
+  - 400
+  sample_sentence: 泰姬陵，印度北方邦阿格拉（Agra），1632—1653 年。
+  mentions: 1
+  status: candidate
+  figures:
+  - 图7.14
+- name: 洛亚诺克岛
+  name_en: ''
+  names_in_text:
+  - 洛亚诺克岛
+  type_hint: place
+  hint_by:
+  - 地名后缀「岛」
+  segments:
+  - c07.s08.p01
+  lines:
+  - 212
+  sample_sentence: 1607年，第一批英国殖民者抵达北美洲，聚居在今天弗吉尼亚州的詹姆斯敦(Jamestown)。
+  mentions: 1
+  status: candidate
+  figures: []
+- name: 浮世绘
+  name_en: ''
+  names_in_text:
+  - 浮世绘
+  type_hint: term
+  hint_by:
+  - 引号内术语
+  segments:
+  - c07.s15.p09
+  lines:
+  - 522
+  sample_sentence: とわお本味井にもひろそ遠近心の心常ちそおはハノめきけんた学でさや施くまたおもそうをえそらや人のつぼうきけいたやりみろやさ哉と乃えにち垂々かえのかせよめともれれれ
+  mentions: 1
+  status: candidate
+  figures: []
+- name: 海岸地区
+  name_en: ''
+  names_in_text:
+  - 海岸地区
+  type_hint: place
+  hint_by:
+  - 地名后缀「地区」
+  segments:
+  - c07.s10.p06
+  lines:
+  - 416
+  sample_sentence: 海岸地区，主要体现在以嵌骨装饰的淡色家具上。
+  mentions: 1
+  status: candidate
+  figures: []
+- name: 混血
+  name_en: ''
+  names_in_text:
+  - 混血
+  type_hint: term
+  hint_by:
+  - 引号内术语
+  segments:
+  - c07.s10.p07
+  lines:
+  - 418
+  sample_sentence: 当英国人在18世纪把势力扩张到了印度，印欧风格的家具更多受到英国风格的影响。
+  mentions: 1
+  status: candidate
+  figures: []
+- name: 温莎
+  name_en: Windsor
+  names_in_text:
+  - 温莎
+  - Windsor
+  type_hint: term
+  hint_by:
+  - 中文名+括号英文名
+  segments:
+  - c07.s08.p10
+  lines:
+  - 230
+  sample_sentence: 殖民地另一种典雅的家具风格是安妮女王（Queen Anne）风格。
+  mentions: 1
+  status: candidate
+  figures: []
+- name: 温莎椅
+  name_en: ''
+  names_in_text:
+  - 温莎椅
+  type_hint: work
+  hint_by:
+  - 图版图7.10
+  segments: []
+  lines:
+  - 244
+  sample_sentence: 温莎椅，英国，1700—1750 年。
+  mentions: 1
+  status: candidate
+  figures:
+  - 图7.10
+- name: 港口城市苏拉特
+  name_en: Surat
+  names_in_text:
+  - 港口城市苏拉特
+  - Surat
+  type_hint: term
+  hint_by:
+  - 中文名+括号英文名
+  segments:
+  - c07.s10.p08
+  lines:
+  - 420
+  sample_sentence: 家具生产在16世纪和17世纪的印度并非经济的主要组成部分。
+  mentions: 1
+  status: candidate
+  figures: []
+- name: 濑户
+  name_en: Seto
+  names_in_text:
+  - 濑户
+  - Seto
+  type_hint: term
+  hint_by:
+  - 中文名+括号英文名
+  segments:
+  - c07.s14.p01
+  lines:
+  - 488
+  sample_sentence: 在镰仓时代，陶器生产在早期的萎靡之后恢复了活力。
+  mentions: 1
+  status: candidate
+  figures: []
+- name: 然而莫卧儿王朝
+  name_en: Mughal
+  names_in_text:
+  - 然而莫卧儿王朝
+  - Mughal
+  type_hint: person
+  hint_by:
+  - 中文名+括号英文名+生卒年1526—1857
+  segments:
+  - c07.s01.p02
+  lines:
+  - 10
+  sample_sentence: 印度也成为活跃的国际贸易帝国，然而莫卧儿王朝（Mughal, 1526—1857年）的统治者让英国东印度公司掌控了国家的大部分权力，这导致印度后来沦为英国殖民地
+  mentions: 1
+  status: candidate
+  figures: []
+- name: 特殊烧制技术
+  name_en: ''
+  names_in_text:
+  - 特殊烧制技术
+  type_hint: procedure
+  hint_by:
+  - 词尾「技术」
+  segments:
+  - c07.s14.p03
+  lines:
+  - 492
+  sample_sentence: 千利休构想了一种独立的茶室，其中的一个房间可用来清洗茶具。
+  mentions: 1
+  status: candidate
+  figures: []
+- name: 玛丽·艾伦·米勒
+  name_en: Mary Ellen Miller
+  names_in_text:
+  - 玛丽·艾伦·米勒
+  - Mary Ellen Miller
+  type_hint: person
+  hint_by:
+  - 中文名+括号英文名
+  segments:
+  - c07.s19.p01
+  lines:
+  - 551
+  sample_sentence: 罗伊·西贝尔（Roy Sieber）的《非洲家具与室内饰物》（African Furniture and Household Objects）中关于家具风格有出
+  mentions: 1
+  status: candidate
+  figures: []
+- name: 玛丽琳·斯托克斯塔德
+  name_en: Marilyn Stokstad
+  names_in_text:
+  - 玛丽琳·斯托克斯塔德
+  - Marilyn Stokstad
+  type_hint: person
+  hint_by:
+  - 中文名+括号英文名
+  segments:
+  - c07.s19.p01
+  lines:
+  - 551
+  sample_sentence: 罗伊·西贝尔（Roy Sieber）的《非洲家具与室内饰物》（African Furniture and Household Objects）中关于家具风格有出
+  mentions: 1
+  status: candidate
+  figures: []
+- name: 玛雅
+  name_en: Maya
+  names_in_text:
+  - 玛雅
+  - Maya
+  type_hint: term
+  hint_by:
+  - 中文名+括号英文名
+  segments:
+  - c07.s02.p01
+  lines:
+  - 58
+  sample_sentence: 追逐财富的欲望激励着葡萄牙和西班牙的探险家，而当他们发现在数百年间与外界隔绝的环境中发展壮大的土著人后，探索新世界的征程便转变成了征服。
+  mentions: 1
+  status: candidate
+  figures: []
+- name: 班牙探险家弗朗西斯科·皮萨罗
+  name_en: Francisco Pizarro
+  names_in_text:
+  - 班牙探险家弗朗西斯科·皮萨罗
+  - Francisco Pizarro
+  type_hint: person
+  hint_by:
+  - 中文名+括号英文名
+  segments:
+  - c07.s02.p02
+  lines:
+  - 60
+  sample_sentence: 12世纪，印加在现今隶属秘鲁的库斯科（Cuzco）建都。
+  mentions: 1
+  status: candidate
+  figures: []
+- name: 理原生墨西哥文化
+  name_en: ''
+  names_in_text:
+  - 理原生墨西哥文化
+  type_hint: procedure
+  hint_by:
+  - 词尾「文化」
+  segments:
+  - c07.s03.p02
+  lines:
+  - 94
+  sample_sentence: 伴随着西班牙人的征服，一些天主教教士完成了一项浩大的人种学研究项目，并出版了附有插图的书籍。
+  mentions: 1
+  status: candidate
+  figures: []
+- name: 瑞瑟
+  name_en: William S. Reeser
+  names_in_text:
+  - 瑞瑟
+  - William S. Reeser
+  type_hint: person
+  hint_by:
+  - 中文名+括号英文名
+  segments:
+  - c07.s19.p01
+  lines:
+  - 551
+  sample_sentence: 罗伊·西贝尔（Roy Sieber）的《非洲家具与室内饰物》（African Furniture and Household Objects）中关于家具风格有出
+  mentions: 1
+  status: candidate
+  figures: []
+- name: 瑞贝卡·斯通·米勒
+  name_en: Rebbeca Stone Miller
+  names_in_text:
+  - 瑞贝卡·斯通·米勒
+  - Rebbeca Stone Miller
+  type_hint: person
+  hint_by:
+  - 中文名+括号英文名
+  segments:
+  - c07.s02.p06
+  lines:
+  - 68
+  sample_sentence: 印加也有发达的制陶传统，他们常在陶器上刻绘几何图案。
+  mentions: 1
+  status: candidate
+  figures: []
+- name: 瓜拉尼
+  name_en: Guarani
+  names_in_text:
+  - 瓜拉尼
+  - Guarani
+  type_hint: term
+  hint_by:
+  - 中文名+括号英文名
+  segments:
+  - c07.s05.p04
+  lines:
+  - 172
+  sample_sentence: 玻利维亚已知的第一份印刷品约于1613年 由一家耶稣会出版社出版。
+  mentions: 1
+  status: candidate
+  figures: []
+- name: 瓦尔特·罗里爵士
+  name_en: Sir Walter Raleigh
+  names_in_text:
+  - 瓦尔特·罗里爵士
+  - Sir Walter Raleigh
+  type_hint: person
+  hint_by:
+  - 中文名+括号英文名
+  segments:
+  - c07.s08.p01
+  lines:
+  - 212
+  sample_sentence: 1607年，第一批英国殖民者抵达北美洲，聚居在今天弗吉尼亚州的詹姆斯敦(Jamestown)。
+  mentions: 1
+  status: candidate
+  figures: []
+- name: 皇家座椅（埃斯皮孟）
+  name_en: ''
+  names_in_text:
+  - 皇家座椅（埃斯皮孟）
+  type_hint: work
+  hint_by:
+  - 图版图7.02
+  segments: []
+  lines:
+  - 45
+  sample_sentence: 皇家座椅（埃斯皮孟），阿桑特王国，加纳，19世纪晚期 /20 世纪早期。
+  mentions: 1
+  status: candidate
+  figures:
+  - 图7.02
+- name: 皇家版本
+  name_en: ''
+  names_in_text:
+  - 皇家版本
+  type_hint: term
+  hint_by:
+  - 引号内术语
+  segments:
+  - c07.s15.p03
+  lines:
+  - 505
+  sample_sentence: 耶稣会印刷厂运作了三年之后，未来的幕府将军丰臣秀吉抢夺了朝鲜印刷部门，带回了印刷设备和活字印刷术。
+  mentions: 1
+  status: candidate
+  figures: []
+- name: 盖丘亚语
+  name_en: Quechua
+  names_in_text:
+  - 盖丘亚语
+  - Quechua
+  type_hint: term
+  hint_by:
+  - 中文名+括号英文名
+  segments:
+  - c07.s04.p04
+  lines:
+  - 162
+  sample_sentence: Guamán Poma de Ayala，约1535—约1616年）是土生土长的秘鲁人，他的著作《新历史与好政府》持有不同观点。
+  mentions: 1
+  status: candidate
+  figures: []
+- name: 科学技术
+  name_en: ''
+  names_in_text:
+  - 科学技术
+  type_hint: procedure
+  hint_by:
+  - 词尾「技术」
+  segments:
+  - c07.s16.p02
+  lines:
+  - 537
+  sample_sentence: 出于天主教和外族对本国影响的担忧，德川幕府的统治者施行了闭关锁国政策。
+  mentions: 1
+  status: candidate
+  figures: []
+- name: 科尔多瓦
+  name_en: Cordoba
+  names_in_text:
+  - 科尔多瓦
+  - Cordoba
+  type_hint: term
+  hint_by:
+  - 中文名+括号英文名
+  segments:
+  - c07.s05.p04
+  lines:
+  - 172
+  sample_sentence: 玻利维亚已知的第一份印刷品约于1613年 由一家耶稣会出版社出版。
+  mentions: 1
+  status: candidate
+  figures: []
+- name: 科罗曼德
+  name_en: Coromandel
+  names_in_text:
+  - 科罗曼德
+  - Coromandel
+  type_hint: term
+  hint_by:
+  - 中文名+括号英文名
+  segments:
+  - c07.s10.p05
+  lines:
+  - 406
+  sample_sentence: 莫卧儿宫廷以皇家财富建立专业工坊推动工艺发展的模式不利于新设计的发明，也不利于发展流水线生产。
+  mentions: 1
+  status: candidate
+  figures: []
+- name: 穆罕默德·胡赛因·阿克什米尔
+  name_en: Muhammad Husain al-Kashmiri
+  names_in_text:
+  - 穆罕默德·胡赛因·阿克什米尔
+  - Muhammad Husain al-Kashmiri
+  type_hint: person
+  hint_by:
+  - 中文名+括号英文名+生卒年1560—1611
+  segments:
+  - c07.s10.p02
+  lines:
+  - 392
+  sample_sentence: 莫卧儿王朝（1556—1707年）时期，手工艺呈现出百花齐放的局面。
+  mentions: 1
+  status: candidate
+  figures: []
+- name: 第一代皇帝阿克巴
+  name_en: Akbar
+  names_in_text:
+  - 第一代皇帝阿克巴
+  - Akbar
+  type_hint: term
+  hint_by:
+  - 中文名+括号英文名
+  segments:
+  - c07.s10.p02
+  lines:
+  - 392
+  sample_sentence: 莫卧儿王朝（1556—1707年）时期，手工艺呈现出百花齐放的局面。
+  mentions: 1
+  status: candidate
+  figures: []
+- name: 累西腓
+  name_en: Recife
+  names_in_text:
+  - 累西腓
+  - Recife
+  type_hint: term
+  hint_by:
+  - 中文名+括号英文名
+  segments:
+  - c07.s05.p05
+  lines:
+  - 174
+  sample_sentence: 巴西的第一座印刷厂设在北部的累西腓（Recife），然而印刷商的名字已无从考证，能证明其存在的唯一文献记录是一份以葡萄牙国王名义签署的出版禁令。
+  mentions: 1
+  status: candidate
+  figures: []
+- name: 约翰·克莱德·奥斯瓦尔德
+  name_en: John Clyde Oswald
+  names_in_text:
+  - 约翰·克莱德·奥斯瓦尔德
+  - John Clyde Oswald
+  type_hint: person
+  hint_by:
+  - 中文名+括号英文名
+  segments:
+  - c07.s19.p01
+  lines:
+  - 551
+  sample_sentence: 罗伊·西贝尔（Roy Sieber）的《非洲家具与室内饰物》（African Furniture and Household Objects）中关于家具风格有出
+  mentions: 1
+  status: candidate
+  figures: []
+- name: 约翰·巴斯克维尔
+  name_en: John Baskerville
+  names_in_text:
+  - 约翰·巴斯克维尔
+  - John Baskerville
+  type_hint: person
+  hint_by:
+  - 中文名+括号英文名
+  segments:
+  - c07.s09.p50
+  lines:
+  - 371
+  sample_sentence: 本杰明·富兰克林（Benjamin Franklin, 1706—1790年）除了发明家、科学家、外交家的身份之外，还是一位印刷商，他在1729年的费城成立了一
+  mentions: 1
+  status: candidate
+  figures: []
+- name: 约翰内斯·罗兰
+  name_en: Johannes Laures
+  names_in_text:
+  - 约翰内斯·罗兰
+  - Johannes Laures
+  type_hint: person
+  hint_by:
+  - 中文名+括号英文名
+  segments:
+  - c07.s19.p01
+  lines:
+  - 551
+  sample_sentence: 罗伊·西贝尔（Roy Sieber）的《非洲家具与室内饰物》（African Furniture and Household Objects）中关于家具风格有出
+  mentions: 1
+  status: candidate
+  figures: []
+- name: 结绳官
+  name_en: ''
+  names_in_text:
+  - 结绳官
+  type_hint: term
+  hint_by:
+  - 引号内术语
+  segments:
+  - c07.s02.p07
+  lines:
+  - 70
+  sample_sentence: 印加文明中最独特的工具不是由黏土、金属或其他硬质材料制作的，而是一种叫作Quipu的 结绳记事的记录工具，它是由美洲驼或羊驼的毛或棉纱捻织出来的彩色结绳。
+  mentions: 1
+  status: candidate
+  figures: []
+- name: 统治者世宗大王
+  name_en: Sejong the Great
+  names_in_text:
+  - 统治者世宗大王
+  - Sejong the Great
+  type_hint: term
+  hint_by:
+  - 中文名+括号英文名
+  segments:
+  - c07.s17.p03
+  lines:
+  - 545
+  sample_sentence: 虽然朝鲜使用中国书法作为其书写语言的基础，但为了提高民众的识字率，1418年至1450年间的统治者世宗大王（Sejong the Great）召集了一众学者研究
+  mentions: 1
+  status: candidate
+  figures: []
+- name: 继承者贾汉吉
+  name_en: Jahangir
+  names_in_text:
+  - 继承者贾汉吉
+  - Jahangir
+  type_hint: term
+  hint_by:
+  - 中文名+括号英文名
+  segments:
+  - c07.s10.p03
+  lines:
+  - 394
+  sample_sentence: 除了为艺术家设置宫廷工坊之外，阿克巴及其继承者贾汉吉（Jahangir）、沙贾汗（Shah Jahan）也为纺织品、木器、珠宝、装饰性武器、金属器和玉器的制作设
+  mentions: 1
+  status: candidate
+  figures: []
+- name: 罗伊·西贝尔
+  name_en: Roy Sieber
+  names_in_text:
+  - 罗伊·西贝尔
+  - Roy Sieber
+  type_hint: person
+  hint_by:
+  - 中文名+括号英文名
+  segments:
+  - c07.s19.p01
+  lines:
+  - 551
+  sample_sentence: 罗伊·西贝尔（Roy Sieber）的《非洲家具与室内饰物》（African Furniture and Household Objects）中关于家具风格有出
+  mentions: 1
+  status: candidate
+  figures: []
+- name: 置于桌子上的橱柜
+  name_en: ''
+  names_in_text:
+  - 置于桌子上的橱柜
+  type_hint: work
+  hint_by:
+  - 图版图7.15
+  segments: []
+  lines:
+  - 412
+  sample_sentence: 置于桌子上的橱柜，黑檀木，内嵌象牙与微砌马赛克，古吉拉特邦，16 世纪晚期 /17 世纪早期。
+  mentions: 1
+  status: candidate
+  figures:
+  - 图7.15
+- name: 美国船队长官马休·佩里
+  name_en: Matthew Perry
+  names_in_text:
+  - 美国船队长官马休·佩里
+  - Matthew Perry
+  type_hint: person
+  hint_by:
+  - 中文名+括号英文名
+  segments:
+  - c07.s16.p02
+  lines:
+  - 537
+  sample_sentence: 出于天主教和外族对本国影响的担忧，德川幕府的统治者施行了闭关锁国政策。
+  mentions: 1
+  status: candidate
+  figures: []
+- name: 羽蛇神
+  name_en: ''
+  names_in_text:
+  - 羽蛇神
+  type_hint: work
+  hint_by:
+  - 图版图7.04
+  segments: []
+  lines:
+  - 90
+  sample_sentence: 羽蛇神，“长羽毛的蛇”（feathered serpent），前科尔特斯时期的玛雅古抄本，15世纪早期。
+  mentions: 1
+  status: candidate
+  figures:
+  - 图7.04
+- name: 而亚瑟·普罗斯
+  name_en: Arthur Pulos
+  names_in_text:
+  - 而亚瑟·普罗斯
+  - Arthur Pulos
+  type_hint: person
+  hint_by:
+  - 中文名+括号英文名
+  segments:
+  - c07.s19.p01
+  lines:
+  - 551
+  sample_sentence: 罗伊·西贝尔（Roy Sieber）的《非洲家具与室内饰物》（African Furniture and Household Objects）中关于家具风格有出
+  mentions: 1
+  status: candidate
+  figures: []
+- name: 肘椅
+  name_en: ''
+  names_in_text:
+  - 肘椅
+  type_hint: term
+  hint_by:
+  - 引号内术语
+  segments:
+  - c07.s01.p13
+  lines:
+  - 54
+  sample_sentence: 家具亦可用于仪式。
+  mentions: 1
+  status: candidate
+  figures: []
+- name: 胡安·帕布洛
+  name_en: Juan Pablos
+  names_in_text:
+  - 胡安·帕布洛
+  - Juan Pablos
+  type_hint: person
+  hint_by:
+  - 中文名+括号英文名
+  segments:
+  - c07.s05.p01
+  lines:
+  - 166
+  sample_sentence: 除了掠夺金银财富，西班牙殖民主义的另一动机是传播天主教教义。
+  mentions: 1
+  status: candidate
+  figures: []
+- name: 自身工业
+  name_en: ''
+  names_in_text:
+  - 自身工业
+  type_hint: procedure
+  hint_by:
+  - 词尾「工业」
+  segments:
+  - c07.s01.p05
+  lines:
+  - 16
+  sample_sentence: 探险至西非贝宁（Benin）的葡萄牙人在1472年率先来到刚果王国，但直到1553年才开始在非洲进行贸易。
+  mentions: 1
+  status: candidate
+  figures: []
+- name: 英国农村地区
+  name_en: ''
+  names_in_text:
+  - 英国农村地区
+  type_hint: place
+  hint_by:
+  - 地名后缀「地区」
+  segments:
+  - c07.s08.p03
+  lines:
+  - 216
+  sample_sentence: 与南方种植园主群体不同，一群特殊的移民在东北海岸开始了新生活。
+  mentions: 1
+  status: candidate
+  figures: []
+- name: 萨拉·汉德勒
+  name_en: Sarah Handler
+  names_in_text:
+  - 萨拉·汉德勒
+  - Sarah Handler
+  type_hint: person
+  hint_by:
+  - 中文名+括号英文名
+  segments:
+  - c07.s19.p01
+  lines:
+  - 551
+  sample_sentence: 罗伊·西贝尔（Roy Sieber）的《非洲家具与室内饰物》（African Furniture and Household Objects）中关于家具风格有出
+  mentions: 1
+  status: candidate
+  figures: []
+- name: 葛饰北斋
+  name_en: Hokusai
+  names_in_text:
+  - 葛饰北斋
+  - Hokusai
+  type_hint: term
+  hint_by:
+  - 中文名+括号英文名
+  segments:
+  - c07.s15.p09
+  lines:
+  - 522
+  sample_sentence: とわお本味井にもひろそ遠近心の心常ちそおはハノめきけんた学でさや施くまたおもそうをえそらや人のつぼうきけいたやりみろやさ哉と乃えにち垂々かえのかせよめともれれれ
+  mentions: 1
+  status: candidate
+  figures: []
+- name: 西部地区
+  name_en: ''
+  names_in_text:
+  - 西部地区
+  type_hint: place
+  hint_by:
+  - 地名后缀「地区」
+  segments:
+  - c07.s07.p01
+  lines:
+  - 182
+  sample_sentence: 在1607年之前，英国探险家和殖民者们尚未抵达北美洲，这里的土著人就已经掌握了精巧复杂的手工艺生产技术，过着自给自足的生活。
+  mentions: 1
+  status: candidate
+  figures: []
+- name: 西非贝宁
+  name_en: Benin
+  names_in_text:
+  - 西非贝宁
+  - Benin
+  type_hint: term
+  hint_by:
+  - 中文名+括号英文名
+  segments:
+  - c07.s01.p05
+  lines:
+  - 16
+  sample_sentence: 探险至西非贝宁（Benin）的葡萄牙人在1472年率先来到刚果王国，但直到1553年才开始在非洲进行贸易。
+  mentions: 1
+  status: candidate
+  figures: []
+- name: 角仓素庵
+  name_en: Simunokura Soan
+  names_in_text:
+  - 角仓素庵
+  - Simunokura Soan
+  type_hint: person
+  hint_by:
+  - 中文名+括号英文名+生卒年1571—1632
+  segments:
+  - c07.s15.p05
+  lines:
+  - 509
+  sample_sentence: Koetsu, 1558—1637年）和角仓素庵（Simunokura Soan, 1571—1632年）联合成立的报刊。
+  mentions: 1
+  status: candidate
+  figures: []
+- name: 詹姆斯敦
+  name_en: Jamestown
+  names_in_text:
+  - 詹姆斯敦
+  - Jamestown
+  type_hint: term
+  hint_by:
+  - 中文名+括号英文名
+  segments:
+  - c07.s08.p01
+  lines:
+  - 212
+  sample_sentence: 1607年，第一批英国殖民者抵达北美洲，聚居在今天弗吉尼亚州的詹姆斯敦(Jamestown)。
+  mentions: 1
+  status: candidate
+  figures: []
+- name: 诸如古典时代
+  name_en: ''
+  names_in_text:
+  - 诸如古典时代
+  type_hint: term
+  hint_by:
+  - 词尾「时代」
+  segments:
+  - c07.s10.p01
+  lines:
+  - 390
+  sample_sentence: 从8世纪开始，伊斯兰教传播至印度，这为印度的手工艺发展注入了新的灵感，这在书法和穆斯林服饰坚达尼(jamdani)上体现得尤为明显。
+  mentions: 1
+  status: candidate
+  figures: []
+- name: 谢拉顿
+  name_en: Sheraton
+  names_in_text:
+  - 谢拉顿
+  - Sheraton
+  type_hint: term
+  hint_by:
+  - 中文名+括号英文名
+  segments:
+  - c07.s10.p07
+  lines:
+  - 418
+  sample_sentence: 当英国人在18世纪把势力扩张到了印度，印欧风格的家具更多受到英国风格的影响。
+  mentions: 1
+  status: candidate
+  figures: []
+- name: 贝尔纳迪奥·德·萨哈贡修士
+  name_en: ''
+  names_in_text:
+  - 贝尔纳迪奥·德·萨哈贡修士
+  type_hint: work
+  hint_by:
+  - 图版图7.05
+  segments: []
+  lines:
+  - 132
+  sample_sentence: 贝尔纳迪奥·德·萨哈贡修士，《新西班牙风物通志》，墨西哥。16 世纪中期（临摹本）。版权信息：The Art Archive/Alamy
+  mentions: 1
+  status: candidate
+  figures:
+  - 图7.05
+- name: 足利尊氏
+  name_en: Ashikaga Takauji
+  names_in_text:
+  - 足利尊氏
+  - Ashikaga Takauji
+  type_hint: person
+  hint_by:
+  - 中文名+括号英文名
+  segments:
+  - c07.s12.p01
+  lines:
+  - 466
+  sample_sentence: 在镰仓（Kamakura）幕府时代（1185—1333年），皇室仍在京都，但已不再像之前那样掌握实权。
+  mentions: 1
+  status: candidate
+  figures: []
+- name: 近东地区
+  name_en: ''
+  names_in_text:
+  - 近东地区
+  type_hint: place
+  hint_by:
+  - 地名后缀「地区」
+  segments:
+  - c07.s11.p04
+  lines:
+  - 444
+  sample_sentence: 景德镇完成瓷器制作后，大部分的装饰交由专业工坊中的艺术家完成。
+  mentions: 1
+  status: candidate
+  figures: []
+- name: 金属活字制作技术
+  name_en: ''
+  names_in_text:
+  - 金属活字制作技术
+  type_hint: procedure
+  hint_by:
+  - 词尾「技术」
+  segments:
+  - c07.s17.p01
+  lines:
+  - 541
+  sample_sentence: 朝鲜的活字印刷始于13世纪早期。
+  mentions: 1
+  status: candidate
+  figures: []
+- name: 镰仓
+  name_en: Kamakura
+  names_in_text:
+  - 镰仓
+  - Kamakura
+  type_hint: term
+  hint_by:
+  - 中文名+括号英文名
+  segments:
+  - c07.s12.p01
+  lines:
+  - 466
+  sample_sentence: 在镰仓（Kamakura）幕府时代（1185—1333年），皇室仍在京都，但已不再像之前那样掌握实权。
+  mentions: 1
+  status: candidate
+  figures: []
+- name: 长崎
+  name_en: Nagasaki
+  names_in_text:
+  - 长崎
+  - Nagasaki
+  type_hint: term
+  hint_by:
+  - 中文名+括号英文名
+  segments:
+  - c07.s15.p02
+  lines:
+  - 503
+  sample_sentence: 1590年，耶稣会在长崎（Nagasaki）获得了一块封地，他们从欧洲带过来一台印刷机，并迅速刻出了一版日语铅字。
+  mentions: 1
+  status: candidate
+  figures: []
+- name: 阿克巴
+  name_en: Akbar
+  names_in_text:
+  - 阿克巴
+  - Akbar
+  type_hint: term
+  hint_by:
+  - 中文名+括号英文名
+  segments:
+  - c07.s10.p03
+  lines:
+  - 394
+  sample_sentence: 除了为艺术家设置宫廷工坊之外，阿克巴及其继承者贾汉吉（Jahangir）、沙贾汗（Shah Jahan）也为纺织品、木器、珠宝、装饰性武器、金属器和玉器的制作设
+  mentions: 1
+  status: candidate
+  figures: []
+- name: 阿兹特克
+  name_en: Aztecs
+  names_in_text:
+  - 阿兹特克
+  - Aztecs
+  type_hint: term
+  hint_by:
+  - 中文名+括号英文名
+  segments:
+  - c07.s02.p01
+  lines:
+  - 58
+  sample_sentence: 追逐财富的欲望激励着葡萄牙和西班牙的探险家，而当他们发现在数百年间与外界隔绝的环境中发展壮大的土著人后，探索新世界的征程便转变成了征服。
+  mentions: 1
+  status: candidate
+  figures: []
+- name: 阿南特·卡克巴·普里奥尔卡
+  name_en: Anant Kakbar Priolkar
+  names_in_text:
+  - 阿南特·卡克巴·普里奥尔卡
+  - Anant Kakbar Priolkar
+  type_hint: person
+  hint_by:
+  - 中文名+括号英文名
+  segments:
+  - c07.s19.p01
+  lines:
+  - 551
+  sample_sentence: 罗伊·西贝尔（Roy Sieber）的《非洲家具与室内饰物》（African Furniture and Household Objects）中关于家具风格有出
+  mentions: 1
+  status: candidate
+  figures: []
+- name: 阿尔冈昆
+  name_en: Algonquin
+  names_in_text:
+  - 阿尔冈昆
+  - Algonquin
+  type_hint: term
+  hint_by:
+  - 中文名+括号英文名
+  segments:
+  - c07.s07.p01
+  lines:
+  - 182
+  sample_sentence: 在1607年之前，英国探险家和殖民者们尚未抵达北美洲，这里的土著人就已经掌握了精巧复杂的手工艺生产技术，过着自给自足的生活。
+  mentions: 1
+  status: candidate
+  figures: []
+- name: 阿桑特砝码
+  name_en: ''
+  names_in_text:
+  - 阿桑特砝码
+  type_hint: work
+  hint_by:
+  - 图版图7.01
+  segments: []
+  lines:
+  - 28
+  sample_sentence: 阿桑特砝码，加纳，18 至 19 世纪晚期。
+  mentions: 1
+  status: candidate
+  figures:
+  - 图7.01
+- name: 阿西尼玻河圆锥帐篷
+  name_en: ''
+  names_in_text:
+  - 阿西尼玻河圆锥帐篷
+  type_hint: work
+  hint_by:
+  - 图版图7.08
+  segments: []
+  lines:
+  - 203
+  sample_sentence: 阿西尼玻河圆锥帐篷，1850 年。
+  mentions: 1
+  status: candidate
+  figures:
+  - 图7.08
+- name: 阿隆索·德·莫利纳
+  name_en: Alonso de Molina
+  names_in_text:
+  - 阿隆索·德·莫利纳
+  - Alonso de Molina
+  type_hint: person
+  hint_by:
+  - 中文名+括号英文名
+  segments:
+  - c07.s05.p02
+  lines:
+  - 168
+  sample_sentence: 墨西哥真正制造铅字的第一人是来自塞维利亚的铸字工安东尼奥·德·埃斯皮诺萨（Antonio de Espinosa, 生年不详—1630 年）。
+  mentions: 1
+  status: candidate
+  figures: []
+- name: 陶艺六
+  name_en: ''
+  names_in_text:
+  - 陶艺六
+  type_hint: term
+  hint_by:
+  - 引号内术语
+  segments:
+  - c07.s14.p01
+  lines:
+  - 488
+  sample_sentence: 在镰仓时代，陶器生产在早期的萎靡之后恢复了活力。
+  mentions: 1
+  status: candidate
+  figures: []
+- name: 青花
+  name_en: ''
+  names_in_text:
+  - 青花
+  type_hint: term
+  hint_by:
+  - 引号内术语
+  segments:
+  - c07.s11.p01
+  lines:
+  - 430
+  sample_sentence: 明代（1368—1644年）的装饰艺术，尤其是陶瓷，受到了君王的慷慨支持。
+  mentions: 1
+  status: candidate
+  figures: []
+- name: 青花碗
+  name_en: ''
+  names_in_text:
+  - 青花碗
+  type_hint: work
+  hint_by:
+  - 图版图7.16
+  segments: []
+  lines:
+  - 440
+  sample_sentence: 青花碗，明代早期，中国，1402—1424 年。
+  mentions: 1
+  status: candidate
+  figures:
+  - 图7.16
+- name: 马库斯·杰尼根
+  name_en: Marcus Jernigan
+  names_in_text:
+  - 马库斯·杰尼根
+  - Marcus Jernigan
+  type_hint: person
+  hint_by:
+  - 中文名+括号英文名
+  segments:
+  - c07.s08.p02
+  lines:
+  - 214
+  sample_sentence: 马库斯·杰尼根（Marcus Jernigan）将掌握工匠技艺的黑人奴隶及其白人主人的关系分成了四种类型：第一种，奴隶为主人制造物品；第二种，师傅和学徒关系，学
+  mentions: 1
+  status: candidate
+  figures: []
+- name: 马萨诸塞州
+  name_en: ''
+  names_in_text:
+  - 马萨诸塞州
+  type_hint: place
+  hint_by:
+  - 地名后缀「州」
+  segments:
+  - c07.s09.p01
+  lines:
+  - 250
+  sample_sentence: 在 1776 年殖民地宣布脱离英国实行独立之前的一百年里，印刷业一直非常活跃。
+  mentions: 1
+  status: candidate
+  figures: []
+- name: 鼎盛时期
+  name_en: ''
+  names_in_text:
+  - 鼎盛时期
+  type_hint: term
+  hint_by:
+  - 词尾「时期」
+  segments:
+  - c07.s02.p01
+  lines:
+  - 58
+  sample_sentence: 追逐财富的欲望激励着葡萄牙和西班牙的探险家，而当他们发现在数百年间与外界隔绝的环境中发展壮大的土著人后，探索新世界的征程便转变成了征服。
+  mentions: 1
+  status: candidate
+  figures: []
+- name: 齐本德尔
+  name_en: Chippendale
+  names_in_text:
+  - 齐本德尔
+  - Chippendale
+  type_hint: term
+  hint_by:
+  - 中文名+括号英文名
+  segments:
+  - c07.s10.p07
+  lines:
+  - 418
+  sample_sentence: 当英国人在18世纪把势力扩张到了印度，印欧风格的家具更多受到英国风格的影响。
+  mentions: 1
+  status: candidate
+  figures: []

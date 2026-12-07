@@ -1,0 +1,25 @@
+# 证据表 · cecil-hartt
+# 生成：scripts/build_evidence.py（evidence_id / source_id / source_span / original_quote 不要手改）
+# 手填：field =「<字段组>/<项目>」，claim_scope = 五级之一
+# 空 field 或空 claim_scope 视为未登记，check_evidence.py 报 E。
+schema_version: 1
+kind: evidence-table
+ku_id: persons/cecil-hartt.md
+ku_type: person
+doc_id: ch31-commonwealth
+independence_group: book_ch31-commonwealth
+evidence:
+- evidence_id: evd-cecil-hartt-001
+  field: 创作过程/入职
+  source_id: ch31-commonwealth
+  source_span: L522
+  original_quote: 艺术家塞西尔·“塞西”·哈特（Cecil “Cec” Hartt, 1884—1930）是首位加入《史密斯周报》的员工，专门负责采矿工的卡通形象的绘制。
+  claim_scope: basic_fact
+  accessed_date: null
+- evidence_id: evd-cecil-hartt-002
+  field: 创作过程/绘制
+  source_id: ch31-commonwealth
+  source_span: L522
+  original_quote: 在为杂志工作期间，他创作了上百个采矿工的形象。
+  claim_scope: basic_fact
+  accessed_date: null

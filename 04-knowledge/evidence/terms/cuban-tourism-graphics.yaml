@@ -1,0 +1,25 @@
+# 证据表 · cuban-tourism-graphics
+# 生成：scripts/build_evidence.py（evidence_id / source_id / source_span / original_quote 不要手改）
+# 手填：field =「<字段组>/<项目>」，claim_scope = 五级之一
+# 空 field 或空 claim_scope 视为未登记，check_evidence.py 报 E。
+schema_version: 1
+kind: evidence-table
+ku_id: terms/cuban-tourism-graphics.md
+ku_type: term
+doc_id: ch29-latin-america-caribbean
+independence_group: book_ch29-latin-america-caribbean
+evidence:
+- evidence_id: evd-cuban-tourism-graphics-001
+  field: 创作过程/需求
+  source_id: ch29-latin-america-caribbean
+  source_span: L160
+  original_quote: 20世纪二三十年代大量游客的涌入，推动了对于各类宣传材料的需求。
+  claim_scope: basic_fact
+  accessed_date: null
+- evidence_id: evd-cuban-tourism-graphics-002
+  field: 创作过程/设计
+  source_id: ch29-latin-america-caribbean
+  source_span: L160
+  original_quote: 其中一些艺术家在美国工作，那里旅游促销商为国内和古巴等分销创造材料，还有一些艺术家则更可能为在哈瓦那的广告公司工作。
+  claim_scope: basic_fact
+  accessed_date: null

@@ -1,0 +1,32 @@
+# 证据表 · pacific-c51-locomotive
+# 生成：scripts/build_evidence.py（evidence_id / source_id / source_span / original_quote 不要手改）
+# 手填：field =「<字段组>/<项目>」，claim_scope = 五级之一
+# 空 field 或空 claim_scope 视为未登记，check_evidence.py 报 E。
+schema_version: 1
+kind: evidence-table
+ku_id: works/pacific-c51-locomotive.md
+ku_type: work
+doc_id: ch36-asia-japan
+independence_group: book_ch36-asia-japan
+evidence:
+- evidence_id: evd-pacific-c51-locomotive-001
+  field: 创作过程/C51
+  source_id: ch36-asia-japan
+  source_span: L158
+  original_quote: “太平洋C51”作为当时最广泛运用的引擎，在1919年至1928年期间，生产了300多台。
+  claim_scope: basic_fact
+  accessed_date: null
+- evidence_id: evd-pacific-c51-locomotive-002
+  field: 创作过程/构造
+  source_id: ch36-asia-japan
+  source_span: L158
+  original_quote: “太平洋C51”配有一个长条锅炉，顶上是钟形的铁烟囱，放置在大嵌板两侧，该引擎是专门为发动特快旅客列 车而设计的。
+  claim_scope: basic_fact
+  accessed_date: null
+- evidence_id: evd-pacific-c51-locomotive-003
+  field: 创作过程/改进
+  source_id: ch36-asia-japan
+  source_span: L158
+  original_quote: 之后日本对该引擎不断改善，一直到20世纪30年代，日本才生产了C50系列的后续模型。
+  claim_scope: basic_fact
+  accessed_date: null

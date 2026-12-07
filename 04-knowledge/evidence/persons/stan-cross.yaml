@@ -1,0 +1,39 @@
+# 证据表 · stan-cross
+# 生成：scripts/build_evidence.py（evidence_id / source_id / source_span / original_quote 不要手改）
+# 手填：field =「<字段组>/<项目>」，claim_scope = 五级之一
+# 空 field 或空 claim_scope 视为未登记，check_evidence.py 报 E。
+schema_version: 1
+kind: evidence-table
+ku_id: persons/stan-cross.md
+ku_type: person
+doc_id: ch31-commonwealth
+independence_group: book_ch31-commonwealth
+evidence:
+- evidence_id: evd-stan-cross-001
+  field: 创作过程/移居
+  source_id: ch31-commonwealth
+  source_span: L522
+  original_quote: 另一位为《史密斯周报》工作的杰出的艺术家是斯坦·克罗斯（Stan Cross, 1888—1977），他出生于美国，在孩提时代就来到了澳大利亚。
+  claim_scope: basic_fact
+  accessed_date: null
+- evidence_id: evd-stan-cross-002
+  field: 创作过程/绘图
+  source_id: ch31-commonwealth
+  source_span: L522
+  original_quote: 澳大利亚的漫画艺术家文恩·林赛（Vane Lindesay）认为克罗斯是该杂志社最棒的绘图师。
+  claim_scope: basic_fact
+  accessed_date: null
+- evidence_id: evd-stan-cross-003
+  field: 创作过程/讽刺
+  source_id: ch31-commonwealth
+  source_span: L522
+  original_quote: 克罗斯的漫画曾对各类人物进行夸张、讽刺，如农民、牧师和原住民等。
+  claim_scope: basic_fact
+  accessed_date: null
+- evidence_id: evd-stan-cross-004
+  field: 创作过程/连环
+  source_id: ch31-commonwealth
+  source_span: L522
+  original_quote: 虽然更早些时候已经出现了系列漫画这种形式，但是克罗斯还是引入了澳大利亚第一套定期出版的连环画《你和我》（You and Me），后来还有一些其他的连环画作品，包括很受欢迎的《威利和上校》（Wally and the Major）。
+  claim_scope: basic_fact
+  accessed_date: null

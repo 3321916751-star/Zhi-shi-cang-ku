@@ -1,0 +1,25 @@
+# 证据表 · manhua-term-origin
+# 生成：scripts/build_evidence.py（evidence_id / source_id / source_span / original_quote 不要手改）
+# 手填：field =「<字段组>/<项目>」，claim_scope = 五级之一
+# 空 field 或空 claim_scope 视为未登记，check_evidence.py 报 E。
+schema_version: 1
+kind: evidence-table
+ku_id: terms/manhua-term-origin.md
+ku_type: term
+doc_id: ch35-asia-china-siam
+independence_group: book_ch35-asia-china-siam
+evidence:
+- evidence_id: evd-manhua-term-origin-001
+  field: 创作过程/借用
+  source_id: ch35-asia-china-siam
+  source_span: L297
+  original_quote: 中国的“漫画”一词借用自日语中的“漫画（manga）”，是指“卡通”的意思，学者郑振铎在1925年首次用这个词语来描绘丰子恺发表于当年《文学周刊》（Literature Weekly）上的漫画作品。
+  claim_scope: basic_fact
+  accessed_date: null
+- evidence_id: evd-manhua-term-origin-002
+  field: 创作过程/结集
+  source_id: ch35-asia-china-siam
+  source_span: L297
+  original_quote: 丰子恺以简单的水墨画对日常生活发表了幽默的评论，这些日渐流行的绘画作品随后也被整理收集于1926年出版的《子恺漫画》（Zikai manhua）中。
+  claim_scope: basic_fact
+  accessed_date: null

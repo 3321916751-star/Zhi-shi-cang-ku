@@ -1,0 +1,18 @@
+# 证据表 · rayonism
+# 生成：scripts/build_evidence.py（evidence_id / source_id / source_span / original_quote 不要手改）
+# 手填：field =「<字段组>/<项目>」，claim_scope = 五级之一
+# 空 field 或空 claim_scope 视为未登记，check_evidence.py 报 E。
+schema_version: 1
+kind: evidence-table
+ku_id: terms/rayonism.md
+ku_type: term
+doc_id: ch18-avant-garde
+independence_group: book_ch18-avant-garde
+evidence:
+- evidence_id: evd-rayonism-001
+  field: 基本信息/发起
+  source_id: ch18-avant-garde
+  source_span: L494
+  original_quote: 那一年，贡查诺娃和她的丈夫拉里奥诺夫发起了一场被称为辐射主义（Luchizm）的运动，他们用“辐射”这一术语来描述绘画对象和形式射出的光线。
+  claim_scope: basic_fact
+  accessed_date: null

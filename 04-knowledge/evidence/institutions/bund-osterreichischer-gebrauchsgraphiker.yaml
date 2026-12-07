@@ -1,0 +1,18 @@
+# 证据表 · bund-osterreichischer-gebrauchsgraphiker
+# 生成：scripts/build_evidence.py（evidence_id / source_id / source_span / original_quote 不要手改）
+# 手填：field =「<字段组>/<项目>」，claim_scope = 五级之一
+# 空 field 或空 claim_scope 视为未登记，check_evidence.py 报 E。
+schema_version: 1
+kind: evidence-table
+ku_id: institutions/bund-osterreichischer-gebrauchsgraphiker.md
+ku_type: institution
+doc_id: ch25-central-eastern-europe
+independence_group: book_ch25-central-eastern-europe
+evidence:
+- evidence_id: evd-bund-osterreichischer-gebrauchsgraphiker-001
+  field: 基本信息/成立
+  source_id: ch25-central-eastern-europe
+  source_span: L596
+  original_quote: 许多人加入了奥地利平面设计师联盟（the Bund Österreichischer Gebrauchsgraphiker），该联盟成 立于1927年，致力于将平面设计从一个商业艺术植根于绘画和更成熟的行业中去。
+  claim_scope: basic_fact
+  accessed_date: null

@@ -1,0 +1,39 @@
+# 证据表 · bijin-ga-taisho-modernization
+# 生成：scripts/build_evidence.py（evidence_id / source_id / source_span / original_quote 不要手改）
+# 手填：field =「<字段组>/<项目>」，claim_scope = 五级之一
+# 空 field 或空 claim_scope 视为未登记，check_evidence.py 报 E。
+schema_version: 1
+kind: evidence-table
+ku_id: terms/bijin-ga-taisho-modernization.md
+ku_type: term
+doc_id: ch36-asia-japan
+independence_group: book_ch36-asia-japan
+evidence:
+- evidence_id: evd-bijin-ga-taisho-modernization-001
+  field: 创作过程/宣传
+  source_id: ch36-asia-japan
+  source_span: L263
+  original_quote: 大正时代,很多艺术家开始设计美人画海报,宣传各式各样的东西,从衣服和化妆品到软饮料 和啤酒。
+  claim_scope: basic_fact
+  accessed_date: null
+- evidence_id: evd-bijin-ga-taisho-modernization-002
+  field: 创作过程/手法
+  source_id: ch36-asia-japan
+  source_span: L263
+  original_quote: 一位端坐的女子身着和服，头发精心设计，手里或拿着产品或触摸着产品抑或看着产品。
+  claim_scope: basic_fact
+  accessed_date: null
+- evidence_id: evd-bijin-ga-taisho-modernization-003
+  field: 创作过程/现代化
+  source_id: ch36-asia-japan
+  source_span: L265
+  original_quote: 1920年，一些海报中的女性头上配有西式发型，但仍然身穿和服，后来一些女性则身穿西方服装。
+  claim_scope: basic_fact
+  accessed_date: null
+- evidence_id: evd-bijin-ga-taisho-modernization-004
+  field: 创作过程/专家
+  source_id: ch36-asia-japan
+  source_span: L265
+  original_quote: 其中，几大著名的美人画专家就包括田丁田琉球（Machida Ryuyo，生卒不详），绘画和服和西式服装的女性；多田北乌（1889—1948），主要为麒麟啤酒绘画宣传海报。
+  claim_scope: basic_fact
+  accessed_date: null

@@ -1,0 +1,32 @@
+# 证据表 · steichen-advertising-photography
+# 生成：scripts/build_evidence.py（evidence_id / source_id / source_span / original_quote 不要手改）
+# 手填：field =「<字段组>/<项目>」，claim_scope = 五级之一
+# 空 field 或空 claim_scope 视为未登记，check_evidence.py 报 E。
+schema_version: 1
+kind: evidence-table
+ku_id: persons/steichen-advertising-photography.md
+ku_type: person
+doc_id: ch28-united-states
+independence_group: book_ch28-united-states
+evidence:
+- evidence_id: evd-steichen-advertising-photography-001
+  field: 创作过程/声誉
+  source_id: ch28-united-states
+  source_span: L850
+  original_quote: 奥特布里奇和布吕尔都对广告摄影要求很高，爱德华·斯坦奇（Edward Steichen, 1879—1973）也是如此，他曾作为名人的摄影师获得很高声誉。
+  claim_scope: basic_fact
+  accessed_date: null
+- evidence_id: evd-steichen-advertising-photography-002
+  field: 创作过程/合同
+  source_id: ch28-united-states
+  source_span: L850
+  original_quote: 斯坦奇在1924年到1931年间，获得了智威汤逊广告公司的年度合同，在那里，他就像克拉伦斯·怀特以前的学生那样，为商业界创作了具有强烈构成和色调价值的艺术摄影作品。
+  claim_scope: basic_fact
+  accessed_date: null
+- evidence_id: evd-steichen-advertising-photography-003
+  field: 创作过程/时尚
+  source_id: ch28-united-states
+  source_span: L850
+  original_quote: 1923年起，他也定期担任《名利场》和《时尚》杂志的时尚摄影师，为康泰纳仕出版集团工作。
+  claim_scope: basic_fact
+  accessed_date: null

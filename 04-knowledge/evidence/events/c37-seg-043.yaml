@@ -1,0 +1,32 @@
+# 证据表 · c37-seg-043
+# 生成：scripts/build_evidence.py（evidence_id / source_id / source_span / original_quote 不要手改）
+# 手填：field =「<字段组>/<项目>」，claim_scope = 五级之一
+# 空 field 或空 claim_scope 视为未登记，check_evidence.py 报 E。
+schema_version: 1
+kind: evidence-table
+ku_id: events/c37-seg-043.md
+ku_type: event
+doc_id: ch37-second-world-war
+independence_group: book_ch37-second-world-war
+evidence:
+- evidence_id: evd-c37-seg-043-001
+  field: 创作过程/要点1
+  source_id: ch37-second-world-war
+  source_span: L117
+  original_quote: 1939年的供应部（MOS）负责对这三个部门进行供应设备的统筹。
+  claim_scope: basic_fact
+  accessed_date: null
+- evidence_id: evd-c37-seg-043-002
+  field: 创作过程/要点2
+  source_id: ch37-second-world-war
+  source_span: L117
+  original_quote: 供应部管理的皇家军械工厂生产炸药、推进剂、弹药以及手枪和步枪，它也生产坦克和装甲车。
+  claim_scope: basic_fact
+  accessed_date: null
+- evidence_id: evd-c37-seg-043-003
+  field: 创作过程/要点3
+  source_id: ch37-second-world-war
+  source_span: L117
+  original_quote: 这部分生产从前主要由维克丝（Vickers）这类专门制造飞机和船舶的私人公司所把持。
+  claim_scope: basic_fact
+  accessed_date: null

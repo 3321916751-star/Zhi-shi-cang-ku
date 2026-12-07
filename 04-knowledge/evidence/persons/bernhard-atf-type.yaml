@@ -1,0 +1,32 @@
+# 证据表 · bernhard-atf-type
+# 生成：scripts/build_evidence.py（evidence_id / source_id / source_span / original_quote 不要手改）
+# 手填：field =「<字段组>/<项目>」，claim_scope = 五级之一
+# 空 field 或空 claim_scope 视为未登记，check_evidence.py 报 E。
+schema_version: 1
+kind: evidence-table
+ku_id: persons/bernhard-atf-type.md
+ku_type: person
+doc_id: ch28-united-states
+independence_group: book_ch28-united-states
+evidence:
+- evidence_id: evd-bernhard-atf-type-001
+  field: 创作过程/合作
+  source_id: ch28-united-states
+  source_span: L1035
+  original_quote: 1929年，ATF开始与德国移民设计师卢西安·伯恩哈德（Lucian Bernhard）合作，他为ATF公司创造了许多字体。
+  claim_scope: basic_fact
+  accessed_date: null
+- evidence_id: evd-bernhard-atf-type-002
+  field: 创作过程/哥特体
+  source_id: ch28-united-states
+  source_span: L1035
+  original_quote: 其中使用最久的是“伯恩哈德哥特体”（Bernhard Gothic，1929），这是最早与“未来体”（Futura）、“卡贝尔”体（Kabel）
+  claim_scope: basic_fact
+  accessed_date: null
+- evidence_id: evd-bernhard-atf-type-003
+  field: 创作过程/比较
+  source_id: ch28-united-states
+  source_span: L1037
+  original_quote: 它与“未来体”相似，只是一些字母横笔画较低，如字体历史学家马克·麦格鲁（Mac McGrew）的推测，这一点可能影响了它的流行程度。
+  claim_scope: basic_fact
+  accessed_date: null

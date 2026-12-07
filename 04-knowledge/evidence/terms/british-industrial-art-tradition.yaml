@@ -1,0 +1,25 @@
+# 证据表 · british-industrial-art-tradition
+# 生成：scripts/build_evidence.py（evidence_id / source_id / source_span / original_quote 不要手改）
+# 手填：field =「<字段组>/<项目>」，claim_scope = 五级之一
+# 空 field 或空 claim_scope 视为未登记，check_evidence.py 报 E。
+schema_version: 1
+kind: evidence-table
+ku_id: terms/british-industrial-art-tradition.md
+ku_type: term
+doc_id: ch23-britain
+independence_group: book_ch23-britain
+evidence:
+- evidence_id: evd-british-industrial-art-tradition-001
+  field: 创作过程/现代几何
+  source_id: ch23-britain
+  source_span: L148
+  original_quote: 与家具产业一样，陶瓷、玻璃、银器和纺织之类的厂家也接受了现代运动中几何形式，而还有一些拥护现代主义的厂家倾向于法国现代设计 风格。
+  claim_scope: basic_fact
+  accessed_date: null
+- evidence_id: evd-british-industrial-art-tradition-002
+  field: 创作过程/传统
+  source_id: ch23-britain
+  source_span: L148
+  original_quote: 当然，也有一些厂家继续着传统的设计形式，因为市场上仍然有很多这方面的需求。
+  claim_scope: basic_fact
+  accessed_date: null

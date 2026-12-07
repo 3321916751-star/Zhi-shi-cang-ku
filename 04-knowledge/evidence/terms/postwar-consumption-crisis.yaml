@@ -1,0 +1,39 @@
+# 证据表 · postwar-consumption-crisis
+# 生成：scripts/build_evidence.py（evidence_id / source_id / source_span / original_quote 不要手改）
+# 手填：field =「<字段组>/<项目>」，claim_scope = 五级之一
+# 空 field 或空 claim_scope 视为未登记，check_evidence.py 报 E。
+schema_version: 1
+kind: evidence-table
+ku_id: terms/postwar-consumption-crisis.md
+ku_type: term
+doc_id: ch28-united-states
+independence_group: book_ch28-united-states
+evidence:
+- evidence_id: evd-postwar-consumption-crisis-001
+  field: 创作过程/衰退
+  source_id: ch28-united-states
+  source_span: L277
+  original_quote: 许多公司投巨资扩充生产能力，却面临难以运出的大量存货。
+  claim_scope: basic_fact
+  accessed_date: null
+- evidence_id: evd-postwar-consumption-crisis-002
+  field: 创作过程/衰退
+  source_id: ch28-united-states
+  source_span: L277
+  original_quote: 除了商业的崩溃，超过45万农民失去土地，5百万人民失业。
+  claim_scope: basic_fact
+  accessed_date: null
+- evidence_id: evd-postwar-consumption-crisis-003
+  field: 创作过程/复苏
+  source_id: ch28-united-states
+  source_span: L277
+  original_quote: 尽管财富增长，收入分配却不均衡，大批人民仍旧生活在贫困线以下。
+  claim_scope: basic_fact
+  accessed_date: null
+- evidence_id: evd-postwar-consumption-crisis-004
+  field: 创作过程/问题
+  source_id: ch28-united-states
+  source_span: L277
+  original_quote: 这部分上导致广告策略倾向于说服大众，国家面临的问题不是过度生产，而是消费低迷。
+  claim_scope: basic_fact
+  accessed_date: null

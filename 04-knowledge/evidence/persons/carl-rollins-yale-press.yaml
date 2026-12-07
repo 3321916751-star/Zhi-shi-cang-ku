@@ -1,0 +1,25 @@
+# 证据表 · carl-rollins-yale-press
+# 生成：scripts/build_evidence.py（evidence_id / source_id / source_span / original_quote 不要手改）
+# 手填：field =「<字段组>/<项目>」，claim_scope = 五级之一
+# 空 field 或空 claim_scope 视为未登记，check_evidence.py 报 E。
+schema_version: 1
+kind: evidence-table
+ku_id: persons/carl-rollins-yale-press.md
+ku_type: person
+doc_id: ch28-united-states
+independence_group: book_ch28-united-states
+evidence:
+- evidence_id: evd-carl-rollins-yale-press-001
+  field: 基本信息/身份
+  source_id: ch28-united-states
+  source_span: L951
+  original_quote: 在耶鲁，卡尔·普林顿·罗林斯（Carl Purington Rollins, 1880—1960），一位艺术与工艺美术运动的追随者管理出版办公室。
+  claim_scope: basic_fact
+  accessed_date: null
+- evidence_id: evd-carl-rollins-yale-press-002
+  field: 创作过程/标准
+  source_id: ch28-united-states
+  source_span: L951
+  original_quote: 他不仅为耶鲁大学出版社维持了凸版印刷的高标准，在那里负责了2000多本书，而且也在更大范围内强制执行这些标准，包括目录、报纸、文凭和大学的其他小印刷件。
+  claim_scope: basic_fact
+  accessed_date: null

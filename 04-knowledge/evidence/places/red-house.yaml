@@ -1,0 +1,39 @@
+# 证据表 · red-house
+# 生成：scripts/build_evidence.py（evidence_id / source_id / source_span / original_quote 不要手改）
+# 手填：field =「<字段组>/<项目>」，claim_scope = 五级之一
+# 空 field 或空 claim_scope 视为未登记，check_evidence.py 报 E。
+schema_version: 1
+kind: evidence-table
+ku_id: places/red-house.md
+ku_type: place
+doc_id: ch10-arts-crafts
+independence_group: book_ch10-arts-crafts
+evidence:
+- evidence_id: evd-red-house-001
+  field: 创作过程/设计
+  source_id: ch10-arts-crafts
+  source_span: L43
+  original_quote: 韦伯后来成为莫里斯的另一个亲密朋友，并于1859年在伦敦南部为莫里斯设计了第一处私人住所“红屋”（图10.01）。
+  claim_scope: basic_fact
+  accessed_date: null
+- evidence_id: evd-red-house-002
+  field: 创作过程/材料
+  source_id: ch10-arts-crafts
+  source_span: L45
+  original_quote: 红屋是为莫里斯和他的新婚妻子珍妮而准备的，采用朴素的红砖进行建造，避免了过度装饰。
+  claim_scope: basic_fact
+  accessed_date: null
+- evidence_id: evd-red-house-003
+  field: 评价与研究/意义
+  source_id: ch10-arts-crafts
+  source_span: L45
+  original_quote: 它朴实无华的设计包括巨大的橡木楼梯、红瓷砖大厅和大砖砌烟囱，这为帮助英国家庭建筑脱离当时主流时代风格指出了新方向。
+  claim_scope: source_claim
+  accessed_date: null
+- evidence_id: evd-red-house-004
+  field: 评价与研究/意义
+  source_id: ch10-arts-crafts
+  source_span: L45
+  original_quote: 这次经历促使两年后“莫里斯－马歇尔－福克纳公司”（Morris, Marshall, Faulkner and Co.）的成立，这家公司一般也被称作“商行”。
+  claim_scope: basic_fact
+  accessed_date: null

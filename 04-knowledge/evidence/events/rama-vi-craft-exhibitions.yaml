@@ -1,0 +1,25 @@
+# 证据表 · rama-vi-craft-exhibitions
+# 生成：scripts/build_evidence.py（evidence_id / source_id / source_span / original_quote 不要手改）
+# 手填：field =「<字段组>/<项目>」，claim_scope = 五级之一
+# 空 field 或空 claim_scope 视为未登记，check_evidence.py 报 E。
+schema_version: 1
+kind: evidence-table
+ku_id: events/rama-vi-craft-exhibitions.md
+ku_type: event
+doc_id: ch35-asia-china-siam
+independence_group: book_ch35-asia-china-siam
+evidence:
+- evidence_id: evd-rama-vi-craft-exhibitions-001
+  field: 创作过程/设立
+  source_id: ch35-asia-china-siam
+  source_span: L336
+  original_quote: 尽管如此，拉玛六世国王还是参与了各种活动以提高和推动国家的生产。
+  claim_scope: basic_fact
+  accessed_date: null
+- evidence_id: evd-rama-vi-craft-exhibitions-002
+  field: 创作过程/产品
+  source_id: ch35-asia-china-siam
+  source_span: L350
+  original_quote: 由本地艺术家和工匠制作的产品，到了1920年，家具、篮子以及银器和象牙制品成为了这些展览会上最具代表性的国产艺术品。
+  claim_scope: basic_fact
+  accessed_date: null

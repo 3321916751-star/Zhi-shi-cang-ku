@@ -1,0 +1,25 @@
+# 证据表 · mexican-consumer-goods-scarcity
+# 生成：scripts/build_evidence.py（evidence_id / source_id / source_span / original_quote 不要手改）
+# 手填：field =「<字段组>/<项目>」，claim_scope = 五级之一
+# 空 field 或空 claim_scope 视为未登记，check_evidence.py 报 E。
+schema_version: 1
+kind: evidence-table
+ku_id: terms/mexican-consumer-goods-scarcity.md
+ku_type: term
+doc_id: ch29-latin-america-caribbean
+independence_group: book_ch29-latin-america-caribbean
+evidence:
+- evidence_id: evd-mexican-consumer-goods-scarcity-001
+  field: 创作过程/有限
+  source_id: ch29-latin-america-caribbean
+  source_span: L204
+  original_quote: 在第二次世界大战之前，墨西哥制造的消费品是十分有限的。
+  claim_scope: basic_fact
+  accessed_date: null
+- evidence_id: evd-mexican-consumer-goods-scarcity-002
+  field: 创作过程/乡村
+  source_id: ch29-latin-america-caribbean
+  source_span: L204
+  original_quote: 威廉·贝兹利（William Beezley）曾如是描绘了大多数乡村居民的生活情况：没有椅子、桌子或床，睡在一种名叫“佩塔斯”（petates）的垫子上，依旧用着土制陶器烹饪。
+  claim_scope: basic_fact
+  accessed_date: null

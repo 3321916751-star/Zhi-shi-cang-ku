@@ -1,0 +1,32 @@
+# 证据表 · new-york-dada
+# 生成：scripts/build_evidence.py（evidence_id / source_id / source_span / original_quote 不要手改）
+# 手填：field =「<字段组>/<项目>」，claim_scope = 五级之一
+# 空 field 或空 claim_scope 视为未登记，check_evidence.py 报 E。
+schema_version: 1
+kind: evidence-table
+ku_id: terms/new-york-dada.md
+ku_type: term
+doc_id: ch18-avant-garde
+independence_group: book_ch18-avant-garde
+evidence:
+- evidence_id: evd-new-york-dada-001
+  field: 基本信息/时期
+  source_id: ch18-avant-garde
+  source_span: L619
+  original_quote: 1918年之前，杜尚和皮比亚都未曾与达达主义有任何牵连，以“纽约达达主义”这一术语对两人同在纽约的那段时期进行命名并不恰当。
+  claim_scope: basic_fact
+  accessed_date: null
+- evidence_id: evd-new-york-dada-002
+  field: 评价与研究/定位
+  source_id: ch18-avant-garde
+  source_span: L619
+  original_quote: 然而，他们共享的图像的概念关系，对达达主义的实践产生了重要影响，并最终影响超现实主义者。
+  claim_scope: basic_fact
+  accessed_date: null
+- evidence_id: evd-new-york-dada-003
+  field: 创作过程/影响
+  source_id: ch18-avant-garde
+  source_span: L619
+  original_quote: 1919年，扎拉搬到巴黎后，他自己的出版设计方式，反而被皮比亚的《391》挑衅的排版和图像大大地塑造了。
+  claim_scope: basic_fact
+  accessed_date: null

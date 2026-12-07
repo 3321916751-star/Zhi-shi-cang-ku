@@ -1,0 +1,46 @@
+# 证据表 · georges-auriol
+# 生成：scripts/build_evidence.py（evidence_id / source_id / source_span / original_quote 不要手改）
+# 手填：field =「<字段组>/<项目>」，claim_scope = 五级之一
+# 空 field 或空 claim_scope 视为未登记，check_evidence.py 报 E。
+schema_version: 1
+kind: evidence-table
+ku_id: persons/georges-auriol.md
+ku_type: person
+doc_id: ch12-art-nouveau
+independence_group: book_ch12-art-nouveau
+evidence:
+- evidence_id: evd-georges-auriol-001
+  field: 题名/中文名
+  source_id: ch12-art-nouveau
+  source_span: L250
+  original_quote: 奥理奥勒是一位艺术家和插图师，他在黑猫（Chat Noir）卡巴莱餐馆认识了格拉谢特，这家餐馆出版了一份文学杂志，奥理奥勒给他们帮忙做编辑。
+  claim_scope: basic_fact
+  accessed_date: null
+- evidence_id: evd-georges-auriol-002
+  field: 创作过程/封面
+  source_id: ch12-art-nouveau
+  source_span: L252
+  original_quote: 奥理奥勒与出版公司拉鲁斯（Larousse）发展出了长期的关系，他为该公司的月刊亲手绘制了封面字体，后来又扩大到为其他出版公司的书籍（彩图39）和活页乐谱设计封面，这将插图和字体结合了起来，他为一家流行歌曲出版商以诺（Enoch）公司完成了超过200个封面设计。
+  claim_scope: basic_fact
+  accessed_date: null
+- evidence_id: evd-georges-auriol-003
+  field: 创作过程/组合字母
+  source_id: ch12-art-nouveau
+  source_span: L252
+  original_quote: 从1901年的《印章、标志和图案式组合字母第一书》（Le Premier Livre des Cachets, Marques et Monogrammes）开始，他出版了两本这方面内容的书。
+  claim_scope: basic_fact
+  accessed_date: null
+- evidence_id: evd-georges-auriol-004
+  field: 创作过程/奥理奥勒体
+  source_id: ch12-art-nouveau
+  source_span: L254
+  original_quote: 这位艺术家为佩格诺设计过几种字体，但最成功的还是他1901年铸造并销售的奥理奥勒体（Auriol），这一做法是在格拉谢特之后遵循了对他的字体命名的先例（图12.13）。
+  claim_scope: basic_fact
+  accessed_date: null
+- evidence_id: evd-georges-auriol-005
+  field: 评价与研究/定位
+  source_id: ch12-art-nouveau
+  source_span: L254
+  original_quote: 尽管许多批评家把乔治·奥理奥勒看作是新艺术风格艺术家，但他不承认他们的看法。
+  claim_scope: source_claim
+  accessed_date: null

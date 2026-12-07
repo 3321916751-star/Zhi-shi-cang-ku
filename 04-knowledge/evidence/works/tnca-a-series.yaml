@@ -1,0 +1,39 @@
+# 证据表 · tnca-a-series
+# 生成：scripts/build_evidence.py（evidence_id / source_id / source_span / original_quote 不要手改）
+# 手填：field =「<字段组>/<项目>」，claim_scope = 五级之一
+# 空 field 或空 claim_scope 视为未登记，check_evidence.py 报 E。
+schema_version: 1
+kind: evidence-table
+ku_id: works/tnca-a-series.md
+ku_type: work
+doc_id: ch29-latin-america-caribbean
+independence_group: book_ch29-latin-america-caribbean
+evidence:
+- evidence_id: evd-tnca-a-series-001
+  field: 创作过程/起步
+  source_id: ch29-latin-america-caribbean
+  source_span: L222
+  original_quote: 刚开始，TNCA作为一家维修店，为政府拥有的为数不多的几架外国飞机提供服务，但很快便开始制造自己设计的飞机。
+  claim_scope: basic_fact
+  accessed_date: null
+- evidence_id: evd-tnca-a-series-002
+  field: 创作过程/组织
+  source_id: ch29-latin-america-caribbean
+  source_span: L222
+  original_quote: 该工厂引人注目之处在于其对技术、机械和设计任务的合理分配，这为人事部门招聘专业技术人员提供了便利。
+  claim_scope: basic_fact
+  accessed_date: null
+- evidence_id: evd-tnca-a-series-003
+  field: 创作过程/首飞
+  source_id: ch29-latin-america-caribbean
+  source_span: L222
+  original_quote: 1916年，TNCA完成了首次出厂的两架飞机，其中一架是双翼飞机，也是第一架“A系列”的飞机。
+  claim_scope: basic_fact
+  accessed_date: null
+- evidence_id: evd-tnca-a-series-004
+  field: 创作过程/突破
+  source_id: ch29-latin-america-caribbean
+  source_span: L222
+  original_quote: 但第二年 工厂便有了突破性进展，A系列配备的所有零件都是在墨西哥设计的，特别是阿纳瓦克螺旋桨和那台旋转式引擎，后者同样有着一个爱国的名字，“阿扎塔尔”（Azatl，即纳瓦特语中的“白苍鹭”）。
+  claim_scope: basic_fact
+  accessed_date: null

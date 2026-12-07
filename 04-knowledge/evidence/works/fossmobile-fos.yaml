@@ -1,0 +1,67 @@
+# 证据表 · fossmobile-fos
+# 生成：scripts/build_evidence.py（evidence_id / source_id / source_span / original_quote 不要手改）
+# 手填：field =「<字段组>/<项目>」，claim_scope = 五级之一
+# 空 field 或空 claim_scope 视为未登记，check_evidence.py 报 E。
+schema_version: 1
+kind: evidence-table
+ku_id: works/fossmobile-fos.md
+ku_type: work
+doc_id: ch31-commonwealth
+independence_group: book_ch31-commonwealth
+evidence:
+- evidence_id: evd-fossmobile-fos-001
+  field: 创作过程/发明
+  source_id: ch31-commonwealth
+  source_span: L136
+  original_quote: 1897年发明了第一辆加拿大汽油车，即后来的福斯汽车（Fossmobile）。
+  claim_scope: basic_fact
+  accessed_date: null
+- evidence_id: evd-fossmobile-fos-002
+  field: 创作过程/引擎
+  source_id: ch31-commonwealth
+  source_span: L136
+  original_quote: 与其他设计师不同，福斯将引擎装在了车的前方而非座位下方，从而使汽车更易维护。
+  claim_scope: basic_fact
+  accessed_date: null
+- evidence_id: evd-fossmobile-fos-003
+  field: 创作过程/变速
+  source_id: ch31-commonwealth
+  source_span: L136
+  original_quote: 他还将变速器直接安装在转向柱上，这是一个超前的设计。
+  claim_scope: basic_fact
+  accessed_date: null
+- evidence_id: evd-fossmobile-fos-004
+  field: 创作过程/生产
+  source_id: ch31-commonwealth
+  source_span: L136
+  original_quote: 尽管福斯有机会在装配线上生产汽车，但是他并没有这样做。
+  claim_scope: basic_fact
+  accessed_date: null
+- evidence_id: evd-fossmobile-fos-005
+  field: 创作过程/其他
+  source_id: ch31-commonwealth
+  source_span: L136
+  original_quote: 除福斯汽车外，还有其他一些早期的加拿大车，例如由米尔顿（Milton，生卒不详）和尼尔森·古德（Nelson Good，生卒不详）设计于1899年的莱罗伊（LeRoy）汽车。
+  claim_scope: basic_fact
+  accessed_date: null
+- evidence_id: evd-fossmobile-fos-006
+  field: 创作过程/投产
+  source_id: ch31-commonwealth
+  source_span: L136
+  original_quote: 莱罗伊汽车的确也曾一度投产，但没有持续下去。
+  claim_scope: basic_fact
+  accessed_date: null
+- evidence_id: evd-fossmobile-fos-007
+  field: 创作过程/厂商
+  source_id: ch31-commonwealth
+  source_span: L136
+  original_quote: 许多其他制造商也尝试进行汽车制造，如1906年至1915年间在多伦多制造的罗素（Russel）汽车、1916年至1923年间查塔姆生产的灰色多特（Gray-Dort）、在圣凯瑟琳生产的雷奥（Reo）、1924年于斯特拉特福（Stratford）生产的布鲁克斯蒸汽机（Brooks Steamer）等。
+  claim_scope: basic_fact
+  accessed_date: null
+- evidence_id: evd-fossmobile-fos-008
+  field: 创作过程/失败
+  source_id: ch31-commonwealth
+  source_span: L136
+  original_quote: 虽然加拿大汽车公司十分积极，但它们的失败率非常高，与此同时，美国汽车逐渐开始主导加拿大汽车产业。
+  claim_scope: basic_fact
+  accessed_date: null

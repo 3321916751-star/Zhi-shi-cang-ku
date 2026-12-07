@@ -1,0 +1,39 @@
+# 证据表 · king-mongkut
+# 生成：scripts/build_evidence.py（evidence_id / source_id / source_span / original_quote 不要手改）
+# 手填：field =「<字段组>/<项目>」，claim_scope = 五级之一
+# 空 field 或空 claim_scope 视为未登记，check_evidence.py 报 E。
+schema_version: 1
+kind: evidence-table
+ku_id: persons/king-mongkut.md
+ku_type: person
+doc_id: ch16-asia-africa-preindustrial
+independence_group: book_ch16-asia-africa-preindustrial
+evidence:
+- evidence_id: evd-king-mongkut-001
+  field: 题名/中文名
+  source_id: ch16-asia-africa-preindustrial
+  source_span: L272
+  original_quote: 国王拉玛四世，也被称为蒙固王（King Mongkut），自1851年至1868年间统治暹罗，对西方的观念和现代化表现出特有的兴趣，在统治期间，他鼓励很多书籍和官方文件的出版发行。
+  claim_scope: basic_fact
+  accessed_date: null
+- evidence_id: evd-king-mongkut-002
+  field: 创作过程/出版社
+  source_id: ch16-asia-africa-preindustrial
+  source_span: L272
+  original_quote: 登上王位前，他曾是一名僧侣，为暹罗修道院组织了一个平版印刷出版社；随后，当他登基后，他在大皇宫建立了一个皇室出版社并且于1858年开始出版《皇家公报》（Royal Gazette），向大众发布官方新闻。
+  claim_scope: basic_fact
+  accessed_date: null
+- evidence_id: evd-king-mongkut-003
+  field: 创作过程/纸币
+  source_id: ch16-asia-africa-preindustrial
+  source_span: L272
+  original_quote: 他还下令印刷暹罗第一版纸币。在蒙固和他的继承者及儿子的统治期间，丹·比奇·布莱德利的印刷出版业务仍进行得如火如荼，包括文学作品、法律文件，以及一本结合英文与暹罗语字母表的语法书。
+  claim_scope: basic_fact
+  accessed_date: null
+- evidence_id: evd-king-mongkut-004
+  field: 评价与研究/定位
+  source_id: ch16-asia-africa-preindustrial
+  source_span: L272
+  original_quote: 在蒙固和他的继承者及儿子的统治期间，丹·比奇·布莱德利的印刷出版业务仍进行得如火如荼，包括文学作品、法律文件，以及一本结合英文与暹罗语字母表的语法书。
+  claim_scope: basic_fact
+  accessed_date: null

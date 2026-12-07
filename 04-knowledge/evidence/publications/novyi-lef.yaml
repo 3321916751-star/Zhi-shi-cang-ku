@@ -1,0 +1,25 @@
+# 证据表 · novyi-lef
+# 生成：scripts/build_evidence.py（evidence_id / source_id / source_span / original_quote 不要手改）
+# 手填：field =「<字段组>/<项目>」，claim_scope = 五级之一
+# 空 field 或空 claim_scope 视为未登记，check_evidence.py 报 E。
+schema_version: 1
+kind: evidence-table
+ku_id: publications/novyi-lef.md
+ku_type: publication
+doc_id: ch20-soviet-union
+independence_group: book_ch20-soviet-union
+evidence:
+- evidence_id: evd-novyi-lef-001
+  field: 基本信息/编辑
+  source_id: ch20-soviet-union
+  source_span: L366
+  original_quote: 1925年《左派艺术》停办，马雅科夫斯基任《新左派艺术》（Novyi Lef）编辑。
+  claim_scope: basic_fact
+  accessed_date: null
+- evidence_id: evd-novyi-lef-002
+  field: 创作过程/封面
+  source_id: ch20-soviet-union
+  source_span: L366
+  original_quote: 作为《新左派艺术》的艺术总监，罗德琴科在1927年至1928年间用自己的摄影作品设计了一系列封面。
+  claim_scope: basic_fact
+  accessed_date: null

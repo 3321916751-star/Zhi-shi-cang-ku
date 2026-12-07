@@ -1,0 +1,32 @@
+# 证据表 · apollinaire-new-spirit-lecture
+# 生成：scripts/build_evidence.py（evidence_id / source_id / source_span / original_quote 不要手改）
+# 手填：field =「<字段组>/<项目>」，claim_scope = 五级之一
+# 空 field 或空 claim_scope 视为未登记，check_evidence.py 报 E。
+schema_version: 1
+kind: evidence-table
+ku_id: events/apollinaire-new-spirit-lecture.md
+ku_type: event
+doc_id: ch22-france
+independence_group: book_ch22-france
+evidence:
+- evidence_id: evd-apollinaire-new-spirit-lecture-001
+  field: 基本信息/时间
+  source_id: ch22-france
+  source_span: L84
+  original_quote: 1917年11月，纪尧姆·阿波利奈尔做了一场名为“新精神和诗人”的讲座，其中他将“新精神”等同于古典主义的“好的感觉”。
+  claim_scope: basic_fact
+  accessed_date: null
+- evidence_id: evd-apollinaire-new-spirit-lecture-002
+  field: 创作过程/主张
+  source_id: ch22-france
+  source_span: L84
+  original_quote: “法国 被无序所阻碍，”阿波利奈尔声称，“新精神首先是指伟大的古典品质——秩序和责任，法国精神应该骄傲地呈现这种精神”。
+  claim_scope: basic_fact
+  accessed_date: null
+- evidence_id: evd-apollinaire-new-spirit-lecture-003
+  field: 评价与研究/影响
+  source_id: ch22-france
+  source_span: L86
+  original_quote: 三年后，建筑师查尔斯-爱德华·杰尼尔，他后来被称为勒·柯布西耶（Le Corbusier, 1887—1965），画家阿米蒂·奥泽方（Amédée Ozenfant, 1886—1966）和一位诗人保罗·德尔梅（Paul Dermée, 1886—1951）创办了一本《新精神》杂志。
+  claim_scope: basic_fact
+  accessed_date: null

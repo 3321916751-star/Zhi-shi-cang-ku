@@ -1,0 +1,53 @@
+# 证据表 · triennale-milan
+# 生成：scripts/build_evidence.py（evidence_id / source_id / source_span / original_quote 不要手改）
+# 手填：field =「<字段组>/<项目>」，claim_scope = 五级之一
+# 空 field 或空 claim_scope 视为未登记，check_evidence.py 报 E。
+schema_version: 1
+kind: evidence-table
+ku_id: events/triennale-milan.md
+ku_type: event
+doc_id: ch27-italy-germany-ussr-portugal
+independence_group: book_ch27-italy-germany-ussr-portugal
+evidence:
+- evidence_id: evd-triennale-milan-001
+  field: 基本信息/成立
+  source_id: ch27-italy-germany-ussr-portugal
+  source_span: L145
+  original_quote: 马瑞高尼发起的“国际装饰艺术展”在蒙扎的皇家别墅举办，开始是两年一届，20世纪30年代改为三年展。
+  claim_scope: basic_fact
+  accessed_date: null
+- evidence_id: evd-triennale-milan-002
+  field: 创作过程/沿革
+  source_id: ch27-italy-germany-ussr-portugal
+  source_span: L145
+  original_quote: 在两年展时期，它主要侧重本地工艺品，但逐渐转向更加综合的应用艺术和建筑展。
+  claim_scope: basic_fact
+  accessed_date: null
+- evidence_id: evd-triennale-milan-003
+  field: 创作过程/更名
+  source_id: ch27-italy-germany-ussr-portugal
+  source_span: L177
+  original_quote: 1930年，双年展改为三年展，并更名为“国际装饰和现代工业艺术三年展”。
+  claim_scope: basic_fact
+  accessed_date: null
+- evidence_id: evd-triennale-milan-004
+  field: 创作过程/更名
+  source_id: ch27-italy-germany-ussr-portugal
+  source_span: L177
+  original_quote: 新的名称加入了形容词“工业”，承认了展览对本地民间手工艺兴趣的终结和对现代工业艺术的新关注。
+  claim_scope: basic_fact
+  accessed_date: null
+- evidence_id: evd-triennale-milan-005
+  field: 创作过程/意义
+  source_id: ch27-italy-germany-ussr-portugal
+  source_span: L177
+  original_quote: “三年展”成为了现代意大利建筑和设计最重要的展示场所。
+  claim_scope: basic_fact
+  accessed_date: null
+- evidence_id: evd-triennale-milan-006
+  field: 评价与研究/定位
+  source_id: ch27-italy-germany-ussr-portugal
+  source_span: L177
+  original_quote: 从传统的地方主义到国际现代主义，部分出于外国参展者的影响，他们更先进的设计理念凸显了当时意大利应用艺术有些落后的状况。
+  claim_scope: basic_fact
+  accessed_date: null

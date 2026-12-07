@@ -1,0 +1,2032 @@
+schema_version: 5
+kind: evidence-adaptation
+domain: design-history
+layer: evidence
+decided: 2026-12-01
+columns:
+- evidence_id
+- ku_id
+- field
+- source_id
+- source_span
+- original_quote
+- claim_scope
+- independence_group
+- accessed_date
+column_rules:
+  evidence_id:
+    format: evd-<slug>-<NNN>
+    unique: global
+    derived_by: scripts/build_evidence.py
+    note: slug 取卡片文件名（不含扩展名），NNN 按卡内引文出现顺序 001 起，重跑不重编号
+  ku_id:
+    value: 相对 04-knowledge/units 的路径，如 works/acheulean-handaxe.md
+    reason: 证据是卡的附属，必须能反向指到唯一一张卡
+  field:
+    value: <字段组>/<项目>，两段都必须是卡上真实存在的字符串
+    example: 基本信息/年代
+    verified_by: scripts/check_evidence.py（逐条回卡核对，查不到即 E）
+    diff_from_manual: 手册只写「field」，未规定取值形态
+    reason: '卡片正文用的是中文分组 + 中文项目名（schema 的字段组也是中文）；
+
+      若改写成 snake_case，就要凭空造一套「中文项目 → 英文键」的映射，那是我编的。
+
+      取卡上原字符串，可机械回查，零编造。
+
+      '
+  source_id:
+    value: 精确等于该卡 sources[] 的 doc_id（本章为 ch01-prehistory）
+    verified_by: scripts/check_evidence.py
+  source_span:
+    value: L<行号> 或 L<a>–<b>，可选带段落锚点 c01.s04.p04
+    reason: 本章无印刷页码，行号是唯一可回访粒度（已有 verify_quotes.py 按行比对）
+  original_quote:
+    rule: 必须逐字等于卡内 original_quotes[].text，且必须能在原件中定位
+    verified_by: scripts/check_evidence.py（复用 verify_quotes.Doc.locate）
+    note: 外部网页可按需摘引；本章无外部来源，不适用
+  claim_scope:
+    values_from: claim_scope_levels
+    required: true
+  independence_group:
+    values_from: independence_groups
+    required: true
+  accessed_date:
+    rule: 外部来源必填，原书来源填 null
+    reason: 本章全部为原书章节，访问日期无意义；填日期等于造一个不存在的事实
+claim_scope_levels:
+  entity_identity_only:
+    can_prove: 对象存在或身份对应
+    example: 「阿舍利得名于法国亚眠圣阿舍利」
+  basic_fact:
+    can_prove: 一项基本事实（年代、地点、材质、尺寸）
+    example: 「图1.02 标注公元前 500,000–300,000 年」
+  bibliographic_fact:
+    can_prove: 书目信息
+    scope_note: 书目型字段整体不参与状态派生（手册 §6.4）
+  source_claim:
+    can_prove: 来源这样说了，不保证为真
+    example: 「本书称手斧用途有多用与象征两说」
+  interpretive_claim:
+    can_prove: 解释性主张，且必须能指到提出者
+    example: 「科恩与米森认为手斧具象征目的」
+claim_scope_decision_order:
+- step: 1
+  ask: 这句话是不是只在说「有这么个东西 / 它叫什么」
+  true: entity_identity_only
+- step: 2
+  ask: 是不是可核的硬事实（年代、地点、材质、数量）
+  true: basic_fact
+- step: 3
+  ask: 是不是书目信息（书名、期刊、出版社、版次）
+  true: bibliographic_fact
+- step: 4
+  ask: 是不是某个具名者的判断、推测、评价
+  true: interpretive_claim
+- step: 5
+  ask: 其余——来源陈述了某事但性质待定
+  true: source_claim
+claim_scope_note: 五级不是强度梯子，是性质分类；interpretive_claim 不等于弱证据，它证明的是「谁这样认为」
+independence_groups:
+  wikimedia:
+  - Wikipedia
+  - Wikidata
+  book_<doc_id>: 某本原书（同书不同章节同组）
+  authority_record:
+  - GND
+  - DBI
+  - BnF
+  scholarly_independent: 独立学术著作
+  archive_original: 档案原件
+  independent_web: 独立非学术网页
+current_batch:
+  ch01-prehistory:
+    group: book_ch01-prehistory
+    members: 本章全部 13 张卡、全部 51 条引文
+    consequence: '全章只有一个独立性组 ⇒ 任何卡的状态上限都是 source_backed。
+
+      partially_verified 需要第二个「分组不同且经 independence_reviewed」的来源，
+
+      本章不存在这样的来源，因此不追这个状态。这是账，不是缺陷。
+
+      '
+  ch02-early-civilizations:
+    group: book_ch02-early-civilizations
+    members: 本章 23 张卡、170 条引文
+    consequence: '同书第二章，与第一章同属「设计史」这一本书的不同章节。
+
+      按 independence_groups 的归一化规则，同一 citation 只算一个独立组，
+
+      因此本章同样是单组，状态上限 source_backed。本章不追 partially_verified。
+
+      '
+  ch03-classical-byzantine:
+    group: book_ch03-classical-byzantine
+    members: 本章 36 张卡、105 条引文
+    consequence: '同书第三章，与第一、二章同属「设计史」这一本书的不同章节。
+
+      按 independence_groups 的归一化规则，同一 citation 只算一个独立组，
+
+      因此本章同样是单组，状态上限 source_backed。本章不追 partially_verified。
+
+      本章另有两处跨章对接（腓尼基字母、腓尼基造船），跨章引同一部书仍归同一组，
+
+      不因「另一章的卡用过」而多算一个来源——这是独立性判据，不是覆盖面判据。
+
+      '
+  ch04-medieval-islamic:
+    group: book_ch04-medieval-islamic
+    members: 本章 60 张卡、313 条引文
+    consequence: '同书第四章，与前三章同属「设计史」这一本书的不同章节。
+
+      按 independence_groups 的归一化规则，同一 citation 只算一个独立组，
+
+      因此本章同样是单组，状态上限 source_backed。本章不追 partially_verified。
+
+      本章另有三处跨章对接（罗马水磨、维拉尔的绘画集、培根的师承链），
+
+      其中 water-powered-milling 的 based_on 指向第三章 works/water-mill：
+
+      跨章引同一部书仍归同一组，不因「另一章的卡用过」而多算一个来源。
+
+      '
+claim_granularity:
+  claim_id_format: <ku_id>#<field>
+  example: works/acheulean-handaxe.md#基本信息/年代
+  unit: 卡片字段表的一行（项目 + 内容）算一条 claim
+  no_claim_field_in_card: true
+  reason: '手册 §6.4 要求「逐陈述算状态」，但 H1 禁止给卡加顶层字段，卡里没有 claim_id 这一层。
+
+    因此 claim 不写进卡，而是从「字段组/项目」派生：字段表一行 = 一条可判读的陈述。
+
+    claim 文本取该行「内容」列的原文，不改写——改写就是把陈述换成我的转述。
+
+    '
+  multi_sentence_field:
+    rule: 一个字段行内含多个可独立判读的断言时，允许 <field>.2 <field>.3 细分
+    enforcement: 不强制；细分与否由判读时决定，脚本只校验 id 前缀合法
+source_of_truth:
+  quotes: 卡片 sources[].original_quotes
+  evidence_rows: 04-knowledge/evidence/**
+  rule: '证据表的每一行必须能在卡的 original_quotes 里找到「同 span + 同文本」的一条。
+
+    反向不要求：卡里可以有引文暂时没有登记证据行（记 warning，不判 E）。
+
+    '
+  why_not_reverse: '若让证据表当真源，就要改 13 张卡的引文；引文已被 verify_quotes.py 校验过一轮，
+
+    重写只会引入新错。先加账，不动账本。
+
+    '
+  no_fabricated_quote: '证据行不得出现卡里没有的引文。要加引文，先回原件摘句、过 verify_quotes，再加行。
+
+    '
+status_derivation:
+  chain:
+  - claim
+  - evidence
+  - field_status
+  - card_status
+  card_status: 取该卡所有字段状态的最低值
+  levels:
+    unverified: 该字段缺证据，或判读为 unsupported / unverifiable
+    source_backed: 有可回访证据且判读为 supported，无第二独立组
+    partially_verified: 同一 claim 有 ≥2 个不同 independence_group 的 evidence 支持，无未决冲突
+    externally_verified: 仅人工；脚本永不自动赋值
+  partial_counts_as: '判读 outcome = partial 时，该字段按 unverified 计——只支持一半的陈述，
+
+    不能拿半条证据说整句成立。这是手册「局部支持不冒签整句」的落地。
+
+    '
+  confidence:
+    low: 存在 unverified 字段
+    medium: 全部 source_backed 以上但仍单组
+    high: 全部 partially_verified 以上且无冲突
+  bibliographic_fields:
+    excluded: true
+    reason: 手册 §6.4 明文；书目信息靠规范档核，不参与本章状态派生
+unsupported_field_policy:
+  do_not: 为凑状态把字段内容删掉、或把内容改写成能对上引文的样子
+  do:
+  - 记入 status.py 的 unsupported_fields 清单，附「缺哪类证据」
+  - 卡状态按派生结果降级，不保留旧声明
+  - 整改只有三条路：回原件补逐字引文、标「资料未载」、标「编纂判断」（见 §7.1）
+  why: '本章 13 卡共 202 个字段行、46 条引文，字段必然多于引文。
+
+    逐字段配证据会大面积暴露「写得出、证不出」的句子——这正是这一步要暴露的东西。
+
+    为了让报告好看而补引文，等于把证据层做成装饰。
+
+    '
+editorial_fields:
+  persons/christian-jurgensen-thomsen.md#姓名/异写说明:
+    kind: editorial_judgment
+    reason: 字段内容是「原文写法与常见通译不同、差异待核」——这是录文校勘，属编纂判断。契约先例第 4 条已定：异写说明本身不单独计证据。
+  persons/christian-jurgensen-thomsen.md#评价与研究/本书评价:
+    kind: declared_absent
+    reason: 字段内容即「未作人物评价」，是否定式记载；要求它为「没有评价」提供证据，等于逼人造证据。
+  persons/christian-jurgensen-thomsen.md#身份/与设计史的关系:
+    kind: editorial_judgment
+    reason: 「其框架为器物断代提供坐标」是本书用法与设计史定位的归纳，原文只述其目的与方法，未作关系判断。
+  procedures/aurignacian-industry.md#历史变化/前接:
+    kind: editorial_judgment
+    reason: 原文分别记 Mode 3 与 Mode 4，从未说奥瑞纳前接莫斯特；「前接」是按 Mode 序号推得的编排，属编纂。
+  procedures/aurignacian-industry.md#历史变化/后接:
+    kind: editorial_judgment
+    reason: 原文说「智人还发明了 Mode 5」，未表述奥瑞纳之后接细石器；后接关系同样是按序号推得。
+  procedures/levallois-technique.md#步骤/二 取片:
+    kind: editorial_judgment
+    reason: 本章只记「石芯像龟甲一样通体磨光」（修核），未述剥片；「取片」是按勒瓦卢瓦技术序列补的工序名。若把它当有据字段，就是拿常识冒充本章记载。
+  procedures/levallois-technique.md#评价与研究/设计史意义:
+    kind: editorial_judgment
+    reason: 「形状在剥片前已由石核修整决定」是就工序推出的设计学解读，原文未作此论。
+  terms/composite-tool.md#历史用法/延续:
+    kind: declared_absent
+    reason: 字段内容即「本书未讨论其后演变」，属否定式记载。
+  terms/composite-tool.md#概念辨析/与「工具」的区别:
+    kind: editorial_judgment
+    reason: 字段给的是一个负例（单件材料者不属此类），原文未作此对照；它是定义性的辨析，不是来源陈述。
+  terms/composite-tool.md#评价与研究/设计史意义:
+    kind: editorial_judgment
+    reason: 「效能取决于连接与杆件，而不只是刃口」是就捆绑句推出的设计学分析，原文只说捆绑方式。
+  works/jomon-pottery.md#版本与存世/收藏:
+    kind: declared_absent
+    reason: 本章未记收藏机构与编号，只有图1.05 的版权署名。原卡片把版权署当收藏，是把图片版权误作藏品归属；改为「本章未记收藏」并保留版权行作为说明，才是如实记账。
+  terms/rock-art.md#评价与研究/设计史意义:
+    kind: editorial_judgment
+    reason: 「图像制作与工具制造并列为设计的两条起点」是把本章「首批图像」一句与全章工具制造叙述并置后的编排判断。原文只说岩画是「首批图像」，从未与工具制造作比较；把它写成有据字段，等于借一句来源说两句事。
+  places/arnhem-land.md#评价与研究/数量表述:
+    kind: editorial_judgment
+    reason: 「不夸张地说，包含上千幅图画」是原文自注的修辞。判定它「不是清点结果」属录文判断：原文既未给统计口径，也未给遗址清单。该判断保护的是引用者，不是来源本身。
+  places/vallon-pont-d-arc.md#评价与研究/并列名单的性质:
+    kind: editorial_judgment
+    reason: 「名录中的地名不宜据此单独立卡」是建卡口径的裁定，不是对名单的描述。原文只并列六处地名，未论名录的可分性；此条记录的是本轮为何不为佩什摩尔、拉斯科、哥姆、阿尔塔米拉、卡斯蒂约另建卡。
+  places/saint-acheul.md#评价与研究/命名地≠发展地:
+    kind: editorial_judgment
+    reason: 原文只说「发展于非洲，名字起源于法国亚眠的圣阿舍利郊区」，并未讨论引用纪律。「命名地≠发展地」是编者就这两句并置推出的告诫，属编纂判断；它的作用是防止读者把「得名地」误读成「发现地」。
+  places/saint-acheul.md#评价与研究/建卡理由:
+    kind: editorial_judgment
+    reason: 这一字段回答的是「为什么这个地名值得建卡」，属建卡判据，不是来源陈述。原文对这个地方只有一句交代，无任何自述其重要性的文字。
+  persons/archimedes.md#评价与研究/本章定位:
+    kind: editorial_judgment
+    reason: 「先数学家、后机械原理提出者，二者并置而不互相取代」是按本章叙述次序作的编排，原文只说「最初作为数学家被人熟知」，未作先后评价。
+  persons/ctesibius.md#评价与研究/本章定位:
+    kind: editorial_judgment
+    reason: 「以第一本、第一台标记其位置」是从原文两处「第一」归纳出的定位，原文未作此评。
+  places/rome.md#名称/指称范围:
+    kind: editorial_judgment
+    reason: 「本章罗马兼指城市与帝国，本条记城市」是分卡时的取义与切分，原文未作此声明。
+  places/rome.md#评价与研究/本章定位:
+    kind: editorial_judgment
+    reason: 「放在与希腊并列的文明框架中」是对本章用法的归纳；原文只在地理扩张段把两者并列陈述。
+  procedures/greek-vase-painting.md#步骤/工序口径:
+    kind: editorial_judgment
+    reason: 该字段记的是本章两句相互矛盾（烧成后绘制／烧前绘制烧后显色）这一事实本身，属跨引文的编纂说明，任何单句都不足以支撑。
+  terms/european-iron-age.md#概念辨析/与哈尔斯塔特、拉坦诺:
+    kind: editorial_judgment
+    reason: 「未说两文化是铁器时代的分支，故不作包含关系」是就不建边所作的判断，原文把两者作前罗马时期的发现并列，未作层级表述。
+  terms/european-iron-age.md#概念辨析/与「日耳曼铁器时代」:
+    kind: editorial_judgment
+    reason: 把「日耳曼铁器时代」判给相邻的时期卡而不在本卡展开，是分卡取舍，原文两处各有叙述。
+  terms/european-iron-age.md#概念辨析/同期欧洲是否同一文化单元:
+    kind: editorial_judgment
+    reason: 「暗示并非同一单元但未明言」本身就是原文的沉默处，作为辨析登记，不当有据字段用。
+  terms/hallstatt-culture.md#历史用法/不作年代标尺:
+    kind: declared_absent
+    reason: 字段内容是「本章不用它给其他材料断代」，属否定式记载，原文无句可引。
+  terms/hallstatt-culture.md#概念辨析/与拉坦诺文化:
+    kind: editorial_judgment
+    reason: 「之外的一个发现」这句在拉坦诺卡上，本卡没有对应引文；本卡只登记两卡不建先后的判断。
+  terms/la-tene-culture.md#历史用法/本章的用法:
+    kind: editorial_judgment
+    reason: 「以文化名统称跨数国器物分布并把两族群归入其中」是对本章用法的归纳，原文分三句陈述。
+  terms/la-tene-culture.md#概念辨析/与欧洲铁器时代:
+    kind: declared_absent
+    reason: 字段内容是「本章只说属前罗马时期，未定为正式阶段」，属否定式记载。
+  terms/migration-period.md#历史用法/起止的算法:
+    kind: editorial_judgment
+    reason: 「起点取罗马衰落、终点约 800 年，与中世纪后期不衔接」是把两处年代并读后的算法说明，原文未并列。
+  terms/ordinator.md#评价与研究/设计史关联:
+    kind: editorial_judgment
+    reason: 「排布与画形已独立于雕刻施工」是就工序作的设计史解读，原文只述分工，未作此论。
+  terms/roman-law.md#概念辨析/制度作用与社会评价:
+    kind: editorial_judgment
+    reason: 「法律支撑贸易而贸易不受尊重，本章并置未调和」是跨段并读的判断，原文两处各说一面。
+  terms/star-and-crescent.md#概念辨析/先后与承继:
+    kind: editorial_judgment
+    reason: 「只记先后、不建承继」是建边取舍；原文说「可追溯」与「更早」，未说承继，本字段记的是这一沉默。
+  terms/siege-machinery.md#概念辨析/与一般工具:
+    kind: declared_absent
+    reason: 字段内容是「本章只放在军事场景，未作民用延伸」，属否定式记载。
+  terms/uncials.md#概念辨析/与希腊字母:
+    kind: declared_absent
+    reason: 字段内容是「本章说抄写员创造了这种文字，未说它由哪种字体演变而来」，属否定式记载。
+  works/aeolipile.md#评价与研究/叙述分寸:
+    kind: editorial_judgment
+    reason: 正文「设想」与题注「设计」两处口径不同，本字段记的是这处不一致，需并读两条引文才能成立。
+  works/parthenon.md#题名/图版:
+    kind: declared_absent
+    reason: 字段内容是「彩图 5；本章导出件无该图题注」，属缺图声明。
+  works/portland-vase.md#基本信息/年代口径:
+    kind: editorial_judgment
+    reason: 正文作公元前 1 世纪、题注作 5-25 年，本字段记的是这处不一致本身，不属任何单句。
+  persons/abu-bakr.md#姓名/英文名:
+    kind: editorial_judgment
+    reason: 西文拼写由中文译名回推，本章未给出；属对音归纳，不作来源陈述。
+  persons/abu-bakr.md#评价与研究/本章定位:
+    kind: editorial_judgment
+    reason: 「本章定位」是按全章叙述编排作的归纳，原文没有对应单句，不冒充来源陈述。
+  persons/abu-bakr.md#评价与研究/原文对音:
+    kind: editorial_judgment
+    reason: 对音校勘是录文判断，不是来源陈述。
+  persons/adam-lucas.md#姓名/英文名:
+    kind: editorial_judgment
+    reason: 西文拼写由中文译名回推，本章未给出；属对音归纳，不作来源陈述。
+  persons/adam-lucas.md#作品/论断：用途转向:
+    kind: editorial_judgment
+    reason: 同一句已登记在 procedures/water-powered-milling 卡；人物条目只作归纳，不跨卡重复计证据。
+  persons/adam-lucas.md#评价与研究/本章用法:
+    kind: editorial_judgment
+    reason: 「本章用法」说明此条在本章论证中的位置，属编纂归纳，原文无对应句。
+  persons/behzad.md#评价与研究/参照系:
+    kind: editorial_judgment
+    reason: 参照系是本章把两处材料并置所得的编纂判断，两处原句各归其卡。
+  persons/bint-al-ibari.md#教育与师承/学生:
+    kind: editorial_judgment
+    reason: 师承关系由雅古特条登记；此处为人物条目的归纳，不跨卡重复计证据。
+  persons/bint-al-ibari.md#评价与研究/本章定位:
+    kind: editorial_judgment
+    reason: 「本章定位」是按全章叙述编排作的归纳，原文没有对应单句，不冒充来源陈述。
+  persons/charlemagne.md#姓名/英文名:
+    kind: editorial_judgment
+    reason: 西文拼写由中文译名回推，本章未给出；属对音归纳，不作来源陈述。
+  persons/charlemagne.md#评价与研究/本章定位:
+    kind: editorial_judgment
+    reason: 「本章定位」是按全章叙述编排作的归纳，原文没有对应单句，不冒充来源陈述。
+  persons/charlemagne.md#评价与研究/表述分寸:
+    kind: editorial_judgment
+    reason: 「原文未说」是对措辞的校勘判断，属编纂；不是可引的句子。
+  persons/ibn-al-bawwab.md#姓名/英文名:
+    kind: editorial_judgment
+    reason: 西文拼写由中文译名回推，本章未给出；属对音归纳，不作来源陈述。
+  persons/ibn-al-bawwab.md#评价与研究/本章定位:
+    kind: editorial_judgment
+    reason: 「本章定位」是按全章叙述编排作的归纳，原文没有对应单句，不冒充来源陈述。
+  persons/ibn-muqlah.md#评价与研究/本章定位:
+    kind: editorial_judgment
+    reason: 「本章定位」是按全章叙述编排作的归纳，原文没有对应单句，不冒充来源陈述。
+  persons/jean-gimpel.md#评价与研究/本章用法:
+    kind: editorial_judgment
+    reason: 「本章用法」说明此条在本章论证中的位置，属编纂归纳，原文无对应句。
+  persons/konrad-keyser.md#评价与研究/本章定位:
+    kind: editorial_judgment
+    reason: 「本章定位」是按全章叙述编排作的归纳，原文没有对应单句，不冒充来源陈述。
+  persons/lynn-white.md#姓名/英文名:
+    kind: editorial_judgment
+    reason: 西文拼写由中文译名回推，本章未给出；属对音归纳，不作来源陈述。
+  persons/lynn-white.md#评价与研究/本章用法:
+    kind: editorial_judgment
+    reason: 「本章用法」说明此条在本章论证中的位置，属编纂归纳，原文无对应句。
+  persons/mumford.md#姓名/英文名:
+    kind: editorial_judgment
+    reason: 西文拼写由中文译名回推，本章未给出；属对音归纳，不作来源陈述。
+  persons/mumford.md#评价与研究/本章用法:
+    kind: editorial_judgment
+    reason: 「本章用法」说明此条在本章论证中的位置，属编纂归纳，原文无对应句。
+  persons/robert-grosseteste.md#评价与研究/本章用法:
+    kind: editorial_judgment
+    reason: 「本章用法」说明此条在本章论证中的位置，属编纂归纳，原文无对应句。
+  persons/villard-de-honnecourt.md#职业与生平履历/工作方式:
+    kind: editorial_judgment
+    reason: 所依原句登记在 works/villard-sketchbook 卡；人物条目只作归纳，不跨卡重复计证据。
+  procedures/cathedral-construction.md#实施案例/建筑:
+    kind: editorial_judgment
+    reason: 三座教堂的实例句登记在 terms/gothic 卡；工序条目只作归纳，不跨卡重复计证据。
+  procedures/manuscript-production.md#实施案例/产品:
+    kind: editorial_judgment
+    reason: 该实例句登记在 works/book-of-kells 等卡；工序条目只作归纳，不跨卡重复计证据。
+  procedures/manuscript-production.md#评价与研究/本章定位:
+    kind: editorial_judgment
+    reason: 「本章定位」是按全章叙述编排作的归纳，原文没有对应单句，不冒充来源陈述。
+  publications/bellifortis.md#评价与研究/本章定位:
+    kind: editorial_judgment
+    reason: 「本章定位」是按全章叙述编排作的归纳，原文没有对应单句，不冒充来源陈述。
+  publications/book-of-ingenious-devices.md#评价与研究/本章定位:
+    kind: editorial_judgment
+    reason: 「本章定位」是按全章叙述编排作的归纳，原文没有对应单句，不冒充来源陈述。
+  terms/aniconism.md#评价与研究/本章用法:
+    kind: editorial_judgment
+    reason: 「本章用法」说明此条在本章论证中的位置，属编纂归纳，原文无对应句。
+  terms/books-of-hours.md#概念辨析/类目用法:
+    kind: editorial_judgment
+    reason: 概念边界是编纂层面的划界，原文未作此判断。
+  terms/books-of-hours.md#来源实例/代表:
+    kind: editorial_judgment
+    reason: 代表抄本的实例句登记在 works/tres-riches-heures 卡；此处只作类目指示。
+  terms/books-of-hours.md#评价与研究/本章定位:
+    kind: editorial_judgment
+    reason: 「本章定位」是按全章叙述编排作的归纳，原文没有对应单句，不冒充来源陈述。
+  terms/epigraphic-ware.md#评价与研究/本章定位:
+    kind: editorial_judgment
+    reason: 「本章定位」是按全章叙述编排作的归纳，原文没有对应单句，不冒充来源陈述。
+  terms/heraldry.md#评价与研究/本章定位:
+    kind: editorial_judgment
+    reason: 「本章定位」是按全章叙述编排作的归纳，原文没有对应单句，不冒充来源陈述。
+  terms/islamic-calligraphy.md#评价与研究/本章定位:
+    kind: editorial_judgment
+    reason: 「本章定位」是按全章叙述编排作的归纳，原文没有对应单句，不冒充来源陈述。
+  terms/kufic.md#评价与研究/本章定位:
+    kind: editorial_judgment
+    reason: 「本章定位」是按全章叙述编排作的归纳，原文没有对应单句，不冒充来源陈述。
+  terms/lusterware.md#评价与研究/本章定位:
+    kind: editorial_judgment
+    reason: 「本章定位」是按全章叙述编排作的归纳，原文没有对应单句，不冒充来源陈述。
+  terms/manorialism.md#来源实例/本章取材:
+    kind: declared_absent
+    reason: 本章只作制度／时段性描述，未举具体实例；否定式记载不能造证据。
+  terms/middle-ages.md#释义/阶段特征:
+    kind: declared_absent
+    reason: 原文在此处截断，残句不作证据；字段记录的是资料限度。
+  terms/middle-ages.md#来源实例/本章取材:
+    kind: declared_absent
+    reason: 本章只作制度／时段性描述，未举具体实例；否定式记载不能造证据。
+  terms/middle-ages.md#评价与研究/本章定位:
+    kind: editorial_judgment
+    reason: 「本章定位」是按全章叙述编排作的归纳，原文没有对应单句，不冒充来源陈述。
+  terms/scriptorium.md#概念辨析/与「行会工坊」:
+    kind: editorial_judgment
+    reason: 概念边界是编纂层面的划界，原文未作此判断。
+  terms/scriptorium.md#评价与研究/本章定位:
+    kind: editorial_judgment
+    reason: 「本章定位」是按全章叙述编排作的归纳，原文没有对应单句，不冒充来源陈述。
+  works/heavy-plough.md#创作者/设计者:
+    kind: declared_absent
+    reason: 本章明言农具的发明者或设计者「都无从知晓」，属否定式记载。
+  works/horse-collar.md#题名/英文名:
+    kind: editorial_judgment
+    reason: 该字段是本卡按本章内容所作的归纳、命名或定位，原文无对应单句；不冒充来源陈述。
+  works/blue-and-white-porcelain.md#题名/中文名:
+    kind: editorial_judgment
+    reason: 该字段是本卡按本章内容所作的归纳、命名或定位，原文无对应单句；不冒充来源陈述。
+  works/blue-and-white-porcelain.md#题名/英文名:
+    kind: editorial_judgment
+    reason: 该字段是本卡按本章内容所作的归纳、命名或定位，原文无对应单句；不冒充来源陈述。
+  works/junk-ship.md#题名/别名:
+    kind: editorial_judgment
+    reason: 该字段是本卡按本章内容所作的归纳、命名或定位，原文无对应单句；不冒充来源陈述。
+  works/chinese-horse-collar.md#题名/英文名:
+    kind: editorial_judgment
+    reason: 该字段是本卡按本章内容所作的归纳、命名或定位，原文无对应单句；不冒充来源陈述。
+  works/chinese-waterwheel.md#题名/中文名:
+    kind: editorial_judgment
+    reason: 该字段是本卡按本章内容所作的归纳、命名或定位，原文无对应单句；不冒充来源陈述。
+  works/chinese-waterwheel.md#题名/英文名:
+    kind: editorial_judgment
+    reason: 该字段是本卡按本章内容所作的归纳、命名或定位，原文无对应单句；不冒充来源陈述。
+  works/chinese-waterwheel.md#基本信息/年代:
+    kind: editorial_judgment
+    reason: 该字段是本卡按本章内容所作的归纳、命名或定位，原文无对应单句；不冒充来源陈述。
+  works/chinese-waterwheel.md#创作过程/用途:
+    kind: editorial_judgment
+    reason: 该字段是本卡按本章内容所作的归纳、命名或定位，原文无对应单句；不冒充来源陈述。
+  works/song-paper-money.md#题名/中文名:
+    kind: editorial_judgment
+    reason: 该字段是本卡按本章内容所作的归纳、命名或定位，原文无对应单句；不冒充来源陈述。
+  works/song-paper-money.md#题名/英文名:
+    kind: editorial_judgment
+    reason: 该字段是本卡按本章内容所作的归纳、命名或定位，原文无对应单句；不冒充来源陈述。
+  institutions/ding-kiln.md#名称/中文名:
+    kind: editorial_judgment
+    reason: 该字段是本卡按本章内容所作的归纳、命名或定位，原文无对应单句；不冒充来源陈述。
+  institutions/ding-kiln.md#名称/英文名:
+    kind: editorial_judgment
+    reason: 该字段是本卡按本章内容所作的归纳、命名或定位，原文无对应单句；不冒充来源陈述。
+  institutions/ding-kiln.md#基本信息/类别:
+    kind: editorial_judgment
+    reason: 该字段是本卡按本章内容所作的归纳、命名或定位，原文无对应单句；不冒充来源陈述。
+  works/gunpowder-weapons-song.md#题名/英文名:
+    kind: editorial_judgment
+    reason: 该字段是本卡按本章内容所作的归纳、命名或定位，原文无对应单句；不冒充来源陈述。
+  publications/wujing-zongyao.md#题名/中文名:
+    kind: editorial_judgment
+    reason: 该字段是本卡按本章内容所作的归纳、命名或定位，原文无对应单句；不冒充来源陈述。
+  publications/wujing-zongyao.md#题名/英文名:
+    kind: editorial_judgment
+    reason: 该字段是本卡按本章内容所作的归纳、命名或定位，原文无对应单句；不冒充来源陈述。
+  publications/wujing-zongyao.md#责任者/时代:
+    kind: editorial_judgment
+    reason: 该字段是本卡按本章内容所作的归纳、命名或定位，原文无对应单句；不冒充来源陈述。
+  procedures/bi-sheng-movable-type.md#名称/中文名:
+    kind: editorial_judgment
+    reason: 该字段是本卡按本章内容所作的归纳、命名或定位，原文无对应单句；不冒充来源陈述。
+  procedures/bi-sheng-movable-type.md#名称/英文名:
+    kind: editorial_judgment
+    reason: 该字段是本卡按本章内容所作的归纳、命名或定位，原文无对应单句；不冒充来源陈述。
+  persons/bi-sheng.md#姓名/中文名:
+    kind: editorial_judgment
+    reason: 该字段是本卡按本章内容所作的归纳、命名或定位，原文无对应单句；不冒充来源陈述。
+  persons/bi-sheng.md#姓名/英文名:
+    kind: editorial_judgment
+    reason: 该字段是本卡按本章内容所作的归纳、命名或定位，原文无对应单句；不冒充来源陈述。
+  persons/bi-sheng.md#基本信息/身份:
+    kind: editorial_judgment
+    reason: 该字段是本卡按本章内容所作的归纳、命名或定位，原文无对应单句；不冒充来源陈述。
+  works/wang-zhen-type-case.md#题名/中文名:
+    kind: editorial_judgment
+    reason: 该字段是本卡按本章内容所作的归纳、命名或定位，原文无对应单句；不冒充来源陈述。
+  works/wang-zhen-type-case.md#题名/英文名:
+    kind: editorial_judgment
+    reason: 该字段是本卡按本章内容所作的归纳、命名或定位，原文无对应单句；不冒充来源陈述。
+  works/wang-zhen-type-case.md#创作过程/例外:
+    kind: editorial_judgment
+    reason: 该字段是本卡按本章内容所作的归纳、命名或定位，原文无对应单句；不冒充来源陈述。
+  procedures/cai-lun-paper.md#名称/中文名:
+    kind: editorial_judgment
+    reason: 该字段是本卡按本章内容所作的归纳、命名或定位，原文无对应单句；不冒充来源陈述。
+  procedures/cai-lun-paper.md#名称/英文名:
+    kind: editorial_judgment
+    reason: 该字段是本卡按本章内容所作的归纳、命名或定位，原文无对应单句；不冒充来源陈述。
+  procedures/woodblock-printing-china.md#名称/英文名:
+    kind: editorial_judgment
+    reason: 该字段是本卡按本章内容所作的归纳、命名或定位，原文无对应单句；不冒充来源陈述。
+  publications/diamond-sutra.md#成文/宗教:
+    kind: editorial_judgment
+    reason: 该字段是本卡按本章内容所作的归纳、命名或定位，原文无对应单句；不冒充来源陈述。
+  publications/diamond-sutra.md#版本/印刷方式:
+    kind: editorial_judgment
+    reason: 该字段是本卡按本章内容所作的归纳、命名或定位，原文无对应单句；不冒充来源陈述。
+  persons/warrington-smyth.md#姓名/中文名:
+    kind: editorial_judgment
+    reason: 该字段是本卡按本章内容所作的归纳、命名或定位，原文无对应单句；不冒充来源陈述。
+  persons/warrington-smyth.md#姓名/英文名:
+    kind: editorial_judgment
+    reason: 该字段是本卡按本章内容所作的归纳、命名或定位，原文无对应单句；不冒充来源陈述。
+  works/japanese-sword.md#题名/英文名:
+    kind: editorial_judgment
+    reason: 该字段是本卡按本章内容所作的归纳、命名或定位，原文无对应单句；不冒充来源陈述。
+  works/japanese-sword.md#评价与研究/流行原因:
+    kind: editorial_judgment
+    reason: 该字段是本卡按本章内容所作的归纳、命名或定位，原文无对应单句；不冒充来源陈述。
+  terms/kana-syllabaries.md#名称/英文名:
+    kind: editorial_judgment
+    reason: 该字段是本卡按本章内容所作的归纳、命名或定位，原文无对应单句；不冒充来源陈述。
+  terms/kana-syllabaries.md#释义/片假名:
+    kind: editorial_judgment
+    reason: 该字段是本卡按本章内容所作的归纳、命名或定位，原文无对应单句；不冒充来源陈述。
+  persons/minamoto-yoritomo.md#姓名/中文名:
+    kind: editorial_judgment
+    reason: 该字段是本卡按本章内容所作的归纳、命名或定位，原文无对应单句；不冒充来源陈述。
+  persons/minamoto-yoritomo.md#姓名/英文名:
+    kind: editorial_judgment
+    reason: 该字段是本卡按本章内容所作的归纳、命名或定位，原文无对应单句；不冒充来源陈述。
+  terms/caste-system-india.md#名称/英文名:
+    kind: editorial_judgment
+    reason: 该字段是本卡按本章内容所作的归纳、命名或定位，原文无对应单句；不冒充来源陈述。
+  terms/caste-system-india.md#评价与研究/本章作用:
+    kind: editorial_judgment
+    reason: 该字段是本卡按本章内容所作的归纳、命名或定位，原文无对应单句；不冒充来源陈述。
+  terms/damascus-steel.md#名称/中文名:
+    kind: editorial_judgment
+    reason: 该字段是本卡按本章内容所作的归纳、命名或定位，原文无对应单句；不冒充来源陈述。
+  terms/damascus-steel.md#名称/英文名:
+    kind: editorial_judgment
+    reason: 该字段是本卡按本章内容所作的归纳、命名或定位，原文无对应单句；不冒充来源陈述。
+  terms/vishwakarma.md#名称/英文名:
+    kind: editorial_judgment
+    reason: 该字段是本卡按本章内容所作的归纳、命名或定位，原文无对应单句；不冒充来源陈述。
+  terms/vishwakarma.md#评价与研究/记述者:
+    kind: editorial_judgment
+    reason: 该字段是本卡按本章内容所作的归纳、命名或定位，原文无对应单句；不冒充来源陈述。
+  terms/vishwakarma.md#评价与研究/经济中心:
+    kind: editorial_judgment
+    reason: 该字段是本卡按本章内容所作的归纳、命名或定位，原文无对应单句；不冒充来源陈述。
+  terms/brahmi-script.md#名称/英文名:
+    kind: editorial_judgment
+    reason: 该字段是本卡按本章内容所作的归纳、命名或定位，原文无对应单句；不冒充来源陈述。
+  terms/gupta-script.md#名称/英文名:
+    kind: editorial_judgment
+    reason: 该字段是本卡按本章内容所作的归纳、命名或定位，原文无对应单句；不冒充来源陈述。
+  terms/nok-culture.md#名称/英文名:
+    kind: editorial_judgment
+    reason: 该字段是本卡按本章内容所作的归纳、命名或定位，原文无对应单句；不冒充来源陈述。
+  works/igbo-ukwu-bronzes.md#题名/英文名:
+    kind: editorial_judgment
+    reason: 该字段是本卡按本章内容所作的归纳、命名或定位，原文无对应单句；不冒充来源陈述。
+  works/igbo-ukwu-bronzes.md#创作过程/工艺:
+    kind: editorial_judgment
+    reason: 该字段是本卡按本章内容所作的归纳、命名或定位，原文无对应单句；不冒充来源陈述。
+  works/igbo-ukwu-bronzes.md#创作过程/材质:
+    kind: editorial_judgment
+    reason: 该字段是本卡按本章内容所作的归纳、命名或定位，原文无对应单句；不冒充来源陈述。
+  terms/tifinagh.md#名称/英文名:
+    kind: editorial_judgment
+    reason: 该字段是本卡按本章内容所作的归纳、命名或定位，原文无对应单句；不冒充来源陈述。
+  institutions/ghana-empire.md#名称/英文名:
+    kind: editorial_judgment
+    reason: 该字段是本卡按本章内容所作的归纳、命名或定位，原文无对应单句；不冒充来源陈述。
+  institutions/ghana-empire.md#基本信息/年代:
+    kind: editorial_judgment
+    reason: 该字段是本卡按本章内容所作的归纳、命名或定位，原文无对应单句；不冒充来源陈述。
+  institutions/ghana-empire.md#基本信息/首都:
+    kind: editorial_judgment
+    reason: 该字段是本卡按本章内容所作的归纳、命名或定位，原文无对应单句；不冒充来源陈述。
+  places/teotihuacan.md#名称/英文名:
+    kind: editorial_judgment
+    reason: 该字段是本卡按本章内容所作的归纳、命名或定位，原文无对应单句；不冒充来源陈述。
+  terms/moche-culture.md#名称/英文名:
+    kind: editorial_judgment
+    reason: 该字段是本卡按本章内容所作的归纳、命名或定位，原文无对应单句；不冒充来源陈述。
+  terms/moche-culture.md#名称/别名:
+    kind: editorial_judgment
+    reason: 该字段是本卡按本章内容所作的归纳、命名或定位，原文无对应单句；不冒充来源陈述。
+  terms/maya-culture.md#名称/英文名:
+    kind: editorial_judgment
+    reason: 该字段是本卡按本章内容所作的归纳、命名或定位，原文无对应单句；不冒充来源陈述。
+  terms/maya-culture.md#历史用法/书写载体:
+    kind: editorial_judgment
+    reason: 该字段是本卡按本章内容所作的归纳、命名或定位，原文无对应单句；不冒充来源陈述。
+  works/thule-igloo.md#题名/英文名:
+    kind: editorial_judgment
+    reason: 该字段是本卡按本章内容所作的归纳、命名或定位，原文无对应单句；不冒充来源陈述。
+  works/thule-igloo.md#题名/别名:
+    kind: editorial_judgment
+    reason: 该字段是本卡按本章内容所作的归纳、命名或定位，原文无对应单句；不冒充来源陈述。
+  works/terracotta-army.md#题名/中文名:
+    kind: editorial_judgment
+    reason: 该字段是本卡按本章内容所作的归纳、命名或定位，原文无对应单句；不冒充来源陈述。
+  works/terracotta-army.md#题名/英文名:
+    kind: editorial_judgment
+    reason: 该字段是本卡按本章内容所作的归纳、命名或定位，原文无对应单句；不冒充来源陈述。
+  works/terracotta-army.md#基本信息/出土地:
+    kind: editorial_judgment
+    reason: 该字段是本卡按本章内容所作的归纳、命名或定位，原文无对应单句；不冒充来源陈述。
+  works/terracotta-army.md#创作者/生产者:
+    kind: editorial_judgment
+    reason: 该字段是本卡按本章内容所作的归纳、命名或定位，原文无对应单句；不冒充来源陈述。
+  works/terracotta-army.md#创作过程/细节加工:
+    kind: editorial_judgment
+    reason: 该字段是本卡按本章内容所作的归纳、命名或定位，原文无对应单句；不冒充来源陈述。
+  works/terracotta-army.md#评价与研究/本章定位:
+    kind: editorial_judgment
+    reason: 该字段是本卡按本章内容所作的归纳、命名或定位，原文无对应单句；不冒充来源陈述。
+  procedures/chinese-modular-production.md#名称/中文名:
+    kind: editorial_judgment
+    reason: 该字段是本卡按本章内容所作的归纳、命名或定位，原文无对应单句；不冒充来源陈述。
+  procedures/chinese-modular-production.md#名称/英文名:
+    kind: editorial_judgment
+    reason: 该字段是本卡按本章内容所作的归纳、命名或定位，原文无对应单句；不冒充来源陈述。
+  procedures/chinese-modular-production.md#步骤/一 制模块:
+    kind: editorial_judgment
+    reason: 该字段是本卡按本章内容所作的归纳、命名或定位，原文无对应单句；不冒充来源陈述。
+  procedures/chinese-modular-production.md#步骤/二 组装:
+    kind: editorial_judgment
+    reason: 该字段是本卡按本章内容所作的归纳、命名或定位，原文无对应单句；不冒充来源陈述。
+  procedures/chinese-modular-production.md#步骤/三 修饰:
+    kind: editorial_judgment
+    reason: 该字段是本卡按本章内容所作的归纳、命名或定位，原文无对应单句；不冒充来源陈述。
+  works/han-lacquerware.md#题名/中文名:
+    kind: editorial_judgment
+    reason: 该字段是本卡按本章内容所作的归纳、命名或定位，原文无对应单句；不冒充来源陈述。
+  works/han-lacquerware.md#题名/英文名:
+    kind: editorial_judgment
+    reason: 该字段是本卡按本章内容所作的归纳、命名或定位，原文无对应单句；不冒充来源陈述。
+  works/han-lacquerware.md#基本信息/性质:
+    kind: editorial_judgment
+    reason: 该字段是本卡按本章内容所作的归纳、命名或定位，原文无对应单句；不冒充来源陈述。
+  works/han-lacquerware.md#创作者/监管:
+    kind: editorial_judgment
+    reason: 该字段是本卡按本章内容所作的归纳、命名或定位，原文无对应单句；不冒充来源陈述。
+  works/han-lacquerware.md#创作过程/旁证:
+    kind: editorial_judgment
+    reason: 该字段是本卡按本章内容所作的归纳、命名或定位，原文无对应单句；不冒充来源陈述。
+  terms/renaissance-break-thesis.md#基本信息/性质:
+    kind: editorial_judgment
+    reason: 该字段是本卡按本章内容所作的归纳、命名或定位，原文无对应单句；不冒充来源陈述。
+  works/fluitschip.md#创作过程/制造:
+    kind: editorial_judgment
+    reason: 该字段是本卡按本章内容所作的归纳、命名或定位，原文无对应单句；不冒充来源陈述。
+  persons/matthew-boulton-soho.md#基本信息/生卒:
+    kind: editorial_judgment
+    reason: 该字段是本卡按本章内容所作的归纳、命名或定位，原文无对应单句；不冒充来源陈述。
+  terms/mechanical-age.md#评价与研究/影响:
+    kind: editorial_judgment
+    reason: 该字段是本卡按本章内容所作的归纳、命名或定位，原文无对应单句；不冒充来源陈述。
+  terms/nature-of-gothic.md#基本信息/出处:
+    kind: editorial_judgment
+    reason: 该字段是本卡按本章内容所作的归纳、命名或定位，原文无对应单句；不冒充来源陈述。
+  terms/nature-of-gothic.md#评价与研究/影响:
+    kind: editorial_judgment
+    reason: 该字段是本卡按本章内容所作的归纳、命名或定位，原文无对应单句；不冒充来源陈述。
+  persons/william-morris.md#创作过程/事业:
+    kind: editorial_judgment
+    reason: 该字段是本卡按本章内容所作的归纳、命名或定位，原文无对应单句；不冒充来源陈述。
+  persons/philip-webb.md#创作过程/红屋:
+    kind: editorial_judgment
+    reason: 该字段是本卡按本章内容所作的归纳、命名或定位，原文无对应单句；不冒充来源陈述。
+  persons/philip-webb.md#评价与研究/地位:
+    kind: editorial_judgment
+    reason: 该字段是本卡按本章内容所作的归纳、命名或定位，原文无对应单句；不冒充来源陈述。
+  institutions/morris-marshall-faulkner.md#评价与研究/经营模式:
+    kind: editorial_judgment
+    reason: 该字段是本卡按本章内容所作的归纳、命名或定位，原文无对应单句；不冒充来源陈述。
+  works/green-dining-room.md#创作过程/彩绘玻璃:
+    kind: editorial_judgment
+    reason: 该字段是本卡按本章内容所作的归纳、命名或定位，原文无对应单句；不冒充来源陈述。
+  works/holy-grail-tapestries.md#评价与研究/特点:
+    kind: editorial_judgment
+    reason: 该字段是本卡按本章内容所作的归纳、命名或定位，原文无对应单句；不冒充来源陈述。
+  works/wrens-city-churches-titlepage.md#创作过程/形式:
+    kind: editorial_judgment
+    reason: 该字段是本卡按本章内容所作的归纳、命名或定位，原文无对应单句；不冒充来源陈述。
+  publications/hints-on-household-taste.md#创作过程/插图:
+    kind: editorial_judgment
+    reason: 该字段是本卡按本章内容所作的归纳、命名或定位，原文无对应单句；不冒充来源陈述。
+  institutions/doves-press.md#评价与研究/定位:
+    kind: editorial_judgment
+    reason: 该字段是本卡按本章内容所作的归纳、命名或定位，原文无对应单句；不冒充来源陈述。
+  institutions/essex-house-press.md#创作过程/字体:
+    kind: editorial_judgment
+    reason: 该字段是本卡按本章内容所作的归纳、命名或定位，原文无对应单句；不冒充来源陈述。
+  events/paris-1855-exhibition.md#创作过程/背景:
+    kind: editorial_judgment
+    reason: 该字段是本卡按本章内容所作的归纳、命名或定位，原文无对应单句；不冒充来源陈述。
+  publications/laborde-union-arts-industrie.md#评价与研究/定位:
+    kind: editorial_judgment
+    reason: 该字段是本卡按本章内容所作的归纳、命名或定位，原文无对应单句；不冒充来源陈述。
+  institutions/siemens-halske.md#创作过程/电缆船:
+    kind: editorial_judgment
+    reason: 该字段是本卡按本章内容所作的归纳、命名或定位，原文无对应单句；不冒充来源陈述。
+  persons/lars-magnus-ericsson.md#创作过程/起步:
+    kind: editorial_judgment
+    reason: 该字段是本卡按本章内容所作的归纳、命名或定位，原文无对应单句；不冒充来源陈述。
+  events/greek-pavilion-crystal-palace.md#创作过程/传统服装:
+    kind: editorial_judgment
+    reason: 该字段是本卡按本章内容所作的归纳、命名或定位，原文无对应单句；不冒充来源陈述。
+  places/hotel-tassel.md#基本信息/建成年:
+    kind: editorial_judgment
+    reason: 该字段是本卡按本章内容所作的归纳、命名或定位，原文无对应单句；不冒充来源陈述。
+  persons/alphonse-mucha.md#创作过程/突破:
+    kind: editorial_judgment
+    reason: 该字段是本卡按本章内容所作的归纳、命名或定位，原文无对应单句；不冒充来源陈述。
+  works/la-dame-aux-camelias-poster.md#基本信息/设计者:
+    kind: editorial_judgment
+    reason: 该字段是本卡按本章内容所作的归纳、命名或定位，原文无对应单句；不冒充来源陈述。
+  terms/nieuwe-kunst.md#基本信息/时期:
+    kind: editorial_judgment
+    reason: 该字段是本卡按本章内容所作的归纳、命名或定位，原文无对应单句；不冒充来源陈述。
+  persons/august-endell.md#创作过程/联合会:
+    kind: editorial_judgment
+    reason: 该字段是本卡按本章内容所作的归纳、命名或定位，原文无对应单句；不冒充来源陈述。
+  institutions/debschitz-school.md#基本信息/地点:
+    kind: editorial_judgment
+    reason: 该字段是本卡按本章内容所作的归纳、命名或定位，原文无对应单句；不冒充来源陈述。
+  institutions/zsolnay-ceramics.md#基本信息/地点:
+    kind: editorial_judgment
+    reason: 该字段是本卡按本章内容所作的归纳、命名或定位，原文无对应单句；不冒充来源陈述。
+  institutions/grand-rapids-furniture.md#基本信息/兴起:
+    kind: editorial_judgment
+    reason: 该字段是本卡按本章内容所作的归纳、命名或定位，原文无对应单句；不冒充来源陈述。
+  persons/elbert-hubbard.md#基本信息/地点:
+    kind: editorial_judgment
+    reason: 该字段是本卡按本章内容所作的归纳、命名或定位，原文无对应单句；不冒充来源陈述。
+  persons/gottlieb-daimler.md#创作过程/专利:
+    kind: editorial_judgment
+    reason: 该字段是本卡按本章内容所作的归纳、命名或定位，原文无对应单句；不冒充来源陈述。
+  terms/early-italian-car-designers.md#基本信息/代表:
+    kind: editorial_judgment
+    reason: 该字段是本卡按本章内容所作的归纳、命名或定位，原文无对应单句；不冒充来源陈述。
+  persons/hermann-muthesius.md#基本信息/生卒:
+    kind: declared_absent
+    reason: 字段内容为否定式记载（本章未载/限度声明），原文无对应句可引；要求它为「没有」提供证据等于逼造证据。
+  institutions/dryad-handicrafts.md#创作过程/理念:
+    kind: editorial_judgment
+    reason: 该字段是本卡按本章内容所作的归纳、命名或定位，原文无对应单句；不冒充来源陈述。
+  persons/guillaume-apollinaire.md#基本信息/关键年份:
+    kind: editorial_judgment
+    reason: 该字段是本卡按本章内容所作的归纳、命名或定位，原文无对应单句；不冒充来源陈述。
+  publications/poesia-magazine.md#评价与研究/定位:
+    kind: editorial_judgment
+    reason: 该字段是本卡按本章内容所作的归纳、命名或定位，原文无对应单句；不冒充来源陈述。
+  persons/luigi-russolo.md#创作过程/媒介:
+    kind: editorial_judgment
+    reason: 该字段是本卡按本章内容所作的归纳、命名或定位，原文无对应单句；不冒充来源陈述。
+  publications/old-fashioned-love.md#评价与研究/定位:
+    kind: editorial_judgment
+    reason: 该字段是本卡按本章内容所作的归纳、命名或定位，原文无对应单句；不冒充来源陈述。
+  persons/olga-rozanova.md#评价与研究/定位:
+    kind: editorial_judgment
+    reason: 该字段是本卡按本章内容所作的归纳、命名或定位，原文无对应单句；不冒充来源陈述。
+  publications/universal-war.md#评价与研究/定位:
+    kind: editorial_judgment
+    reason: 该字段是本卡按本章内容所作的归纳、命名或定位，原文无对应单句；不冒充来源陈述。
+  terms/ferroconcrete-poems.md#创作过程/字体:
+    kind: editorial_judgment
+    reason: 该字段是本卡按本章内容所作的归纳、命名或定位，原文无对应单句；不冒充来源陈述。
+  persons/ezra-pound.md#基本信息/身份关键词:
+    kind: editorial_judgment
+    reason: 该字段是本卡按本章内容所作的归纳、命名或定位，原文无对应单句；不冒充来源陈述。
+  persons/hugo-ball.md#评价与研究/定位:
+    kind: editorial_judgment
+    reason: 该字段是本卡按本章内容所作的归纳、命名或定位，原文无对应单句；不冒充来源陈述。
+  persons/emmy-hennings.md#创作过程/圈层:
+    kind: editorial_judgment
+    reason: 该字段是本卡按本章内容所作的归纳、命名或定位，原文无对应单句；不冒充来源陈述。
+  persons/alfred-stieglitz.md#评价与研究/定位:
+    kind: editorial_judgment
+    reason: 该字段是本卡按本章内容所作的归纳、命名或定位，原文无对应单句；不冒充来源陈述。
+  persons/marius-de-zayas.md#评价与研究/定位:
+    kind: editorial_judgment
+    reason: 该字段是本卡按本章内容所作的归纳、命名或定位，原文无对应单句；不冒充来源陈述。
+  terms/mechanized-portraits.md#评价与研究/定位:
+    kind: editorial_judgment
+    reason: 该字段是本卡按本章内容所作的归纳、命名或定位，原文无对应单句；不冒充来源陈述。
+  persons/francis-picabia.md#创作过程/图像:
+    kind: editorial_judgment
+    reason: 该字段是本卡按本章内容所作的归纳、命名或定位，原文无对应单句；不冒充来源陈述。
+  works/first-christmas-card.md#基本信息/年代:
+    kind: editorial_judgment
+    reason: 该字段是本卡按本章内容所作的归纳、命名或定位，原文无对应单句；不冒充来源陈述。
+  institutions/south-kensington-museum.md#创作过程/行政:
+    kind: editorial_judgment
+    reason: 该字段是本卡按本章内容所作的归纳、命名或定位，原文无对应单句；不冒充来源陈述。
+  works/cornelius-gas-chandelier.md#基本信息/展出场合:
+    kind: editorial_judgment
+    reason: 该字段是本卡按本章内容所作的归纳、命名或定位，原文无对应单句；不冒充来源陈述。
+  persons/owen-jones.md#创作过程/研究范围:
+    kind: editorial_judgment
+    reason: 该字段是本卡按本章内容所作的归纳、命名或定位，原文无对应单句；不冒充来源陈述。
+  persons/christopher-dresser.md#评价与研究/思想:
+    kind: editorial_judgment
+    reason: 该字段是本卡按本章内容所作的归纳、命名或定位，原文无对应单句；不冒充来源陈述。
+  works/dixon-electroplated-tea-set.md#评价与研究/意义:
+    kind: editorial_judgment
+    reason: 该字段是本卡按本章内容所作的归纳、命名或定位，原文无对应单句；不冒充来源陈述。
+  institutions/thames-ironworks.md#评价与研究/地位:
+    kind: editorial_judgment
+    reason: 该字段是本卡按本章内容所作的归纳、命名或定位，原文无对应单句；不冒充来源陈述。
+  procedures/printing-industrial-change.md#基本信息/时段:
+    kind: editorial_judgment
+    reason: 该字段是本卡按本章内容所作的归纳、命名或定位，原文无对应单句；不冒充来源陈述。
+  publications/industrial-art-nineteenth-century.md#创作过程/印刷:
+    kind: editorial_judgment
+    reason: 该字段是本卡按本章内容所作的归纳、命名或定位，原文无对应单句；不冒充来源陈述。
+  works/woman-in-white-poster.md#基本信息/年代:
+    kind: editorial_judgment
+    reason: 该字段是本卡按本章内容所作的归纳、命名或定位，原文无对应单句；不冒充来源陈述。
+  works/pears-soap-bubbles-poster.md#题名/中文名:
+    kind: editorial_judgment
+    reason: 该字段是本卡按本章内容所作的归纳、命名或定位，原文无对应单句；不冒充来源陈述。
+  works/pears-soap-bubbles-poster.md#题名/英文名:
+    kind: editorial_judgment
+    reason: 该字段是本卡按本章内容所作的归纳、命名或定位，原文无对应单句；不冒充来源陈述。
+  works/pears-soap-bubbles-poster.md#基本信息/年代:
+    kind: editorial_judgment
+    reason: 该字段是本卡按本章内容所作的归纳、命名或定位，原文无对应单句；不冒充来源陈述。
+  institutions/canadian-shipbuilding.md#基本信息/性质:
+    kind: editorial_judgment
+    reason: 该字段是本卡按本章内容所作的归纳、命名或定位，原文无对应单句；不冒充来源陈述。
+  institutions/canadian-pacific-railway.md#题名/英文名:
+    kind: editorial_judgment
+    reason: 该字段是本卡按本章内容所作的归纳、命名或定位，原文无对应单句；不冒充来源陈述。
+  institutions/canadian-pacific-railway.md#基本信息/简称:
+    kind: editorial_judgment
+    reason: 该字段是本卡按本章内容所作的归纳、命名或定位，原文无对应单句；不冒充来源陈述。
+  institutions/cobourg-car-works.md#题名/英文名:
+    kind: editorial_judgment
+    reason: 该字段是本卡按本章内容所作的归纳、命名或定位，原文无对应单句；不冒充来源陈述。
+  persons/james-harrison-refrigeration.md#题名/英文名:
+    kind: editorial_judgment
+    reason: 该字段是本卡按本章内容所作的归纳、命名或定位，原文无对应单句；不冒充来源陈述。
+  publications/melbourne-punch.md#创作过程/翻版:
+    kind: editorial_judgment
+    reason: 该字段是本卡按本章内容所作的归纳、命名或定位，原文无对应单句；不冒充来源陈述。
+  terms/maori-design.md#基本信息/性质:
+    kind: editorial_judgment
+    reason: 该字段是本卡按本章内容所作的归纳、命名或定位，原文无对应单句；不冒充来源陈述。
+  events/crystal-palace-colonial-display.md#基本信息/性质:
+    kind: editorial_judgment
+    reason: 该字段是本卡按本章内容所作的归纳、命名或定位，原文无对应单句；不冒充来源陈述。
+  institutions/serampore-mission-press.md#基本信息/地点:
+    kind: editorial_judgment
+    reason: 该字段是本卡按本章内容所作的归纳、命名或定位，原文无对应单句；不冒充来源陈述。
+  publications/all-quiet-on-the-western-front.md#创作过程/时段:
+    kind: editorial_judgment
+    reason: 该字段是本卡按本章内容所作的归纳、命名或定位，原文无对应单句；不冒充来源陈述。
+  works/junkers-j1.md#评价与研究/定位:
+    kind: editorial_judgment
+    reason: 该字段是本卡按本章内容所作的归纳、命名或定位，原文无对应单句；不冒充来源陈述。
+  institutions/german-wartime-propaganda-office.md#评价与研究/定位:
+    kind: editorial_judgment
+    reason: 该字段是本卡按本章内容所作的归纳、命名或定位，原文无对应单句；不冒充来源陈述。
+  institutions/british-war-propaganda-bureau.md#评价与研究/定位:
+    kind: editorial_judgment
+    reason: 该字段是本卡按本章内容所作的归纳、命名或定位，原文无对应单句；不冒充来源陈述。
+  institutions/division-of-pictorial-publicity.md#评价与研究/定位:
+    kind: editorial_judgment
+    reason: 该字段是本卡按本章内容所作的归纳、命名或定位，原文无对应单句；不冒充来源陈述。
+  persons/george-creel.md#评价与研究/定位:
+    kind: editorial_judgment
+    reason: 该字段是本卡按本章内容所作的归纳、命名或定位，原文无对应单句；不冒充来源陈述。
+  publications/wwi-weapons-bibliography.md#评价与研究/定位:
+    kind: editorial_judgment
+    reason: 该字段是本卡按本章内容所作的归纳、命名或定位，原文无对应单句；不冒充来源陈述。
+  institutions/minculpop.md#创作过程/对比:
+    kind: editorial_judgment
+    reason: 该字段是本卡按本章内容所作的归纳、命名或定位，原文无对应单句；不冒充来源陈述。
+  terms/fascist-visual-culture.md#创作过程/青年组织:
+    kind: editorial_judgment
+    reason: 该字段是本卡按本章内容所作的归纳、命名或定位，原文无对应单句；不冒充来源陈述。
+  persons/giuseppe-terragni.md#创作过程/渊源:
+    kind: editorial_judgment
+    reason: 该字段是本卡按本章内容所作的归纳、命名或定位，原文无对应单句；不冒充来源陈述。
+  institutions/munari-castagnedi-studio.md#创作过程/影响:
+    kind: editorial_judgment
+    reason: 该字段是本卡按本章内容所作的归纳、命名或定位，原文无对应单句；不冒充来源陈述。
+  persons/guido-marangoni.md#创作过程/展览:
+    kind: editorial_judgment
+    reason: 该字段是本卡按本章内容所作的归纳、命名或定位，原文无对应单句；不冒充来源陈述。
+  events/triennale-milan.md#创作过程/地点:
+    kind: editorial_judgment
+    reason: 该字段是本卡按本章内容所作的归纳、命名或定位，原文无对应单句；不冒充来源陈述。
+  works/electric-house.md#创作过程/意义:
+    kind: editorial_judgment
+    reason: 该字段是本卡按本章内容所作的归纳、命名或定位，原文无对应单句；不冒充来源陈述。
+  terms/radio-balilla-phonola.md#创作过程/意义:
+    kind: editorial_judgment
+    reason: 该字段是本卡按本章内容所作的归纳、命名或定位，原文无对应单句；不冒充来源陈述。
+  institutions/olivetti-design-team.md#创作过程/理念:
+    kind: editorial_judgment
+    reason: 该字段是本卡按本章内容所作的归纳、命名或定位，原文无对应单句；不冒充来源陈述。
+  events/latin-america-independence.md#创作过程/独立运动:
+    kind: editorial_judgment
+    reason: 该字段是本卡按本章内容所作的归纳、命名或定位，原文无对应单句；不冒充来源陈述。
+  persons/julio-ruelas.md#创作过程/业务:
+    kind: editorial_judgment
+    reason: 该字段是本卡按本章内容所作的归纳、命名或定位，原文无对应单句；不冒充来源陈述。
+  persons/francisco-de-paula-brito.md#创作过程/文化中心:
+    kind: editorial_judgment
+    reason: 该字段是本卡按本章内容所作的归纳、命名或定位，原文无对应单句；不冒充来源陈述。
+  events/meiji-industrialization.md#创作过程/重工业:
+    kind: editorial_judgment
+    reason: 该字段是本卡按本章内容所作的归纳、命名或定位，原文无对应单句；不冒充来源陈述。
+  works/japanese-railways.md#创作过程/国产:
+    kind: editorial_judgment
+    reason: 该字段是本卡按本章内容所作的归纳、命名或定位，原文无对应单句；不冒充来源陈述。
+  works/jinrikisha.md#创作过程/发明:
+    kind: editorial_judgment
+    reason: 该字段是本卡按本章内容所作的归纳、命名或定位，原文无对应单句；不冒充来源陈述。
+  publications/description-de-legypte.md#创作过程/埃及学院:
+    kind: editorial_judgment
+    reason: 该字段是本卡按本章内容所作的归纳、命名或定位，原文无对应单句；不冒充来源陈述。
+  events/qajar-persia-modernisation.md#创作过程/认同西方:
+    kind: editorial_judgment
+    reason: 该字段是本卡按本章内容所作的归纳、命名或定位，原文无对应单句；不冒充来源陈述。
+  terms/skyscraper-motif-design.md#创作过程/定位:
+    kind: editorial_judgment
+    reason: 该字段是本卡按本章内容所作的归纳、命名或定位，原文无对应单句；不冒充来源陈述。
+  events/international-style-exhibition-1932.md#创作过程/展品:
+    kind: editorial_judgment
+    reason: 该字段是本卡按本章内容所作的归纳、命名或定位，原文无对应单句；不冒充来源陈述。
+  institutions/moma-industrial-design-dept.md#评价与研究/定位:
+    kind: editorial_judgment
+    reason: 该字段是本卡按本章内容所作的归纳、命名或定位，原文无对应单句；不冒充来源陈述。
+  persons/warren-mcarthur-furniture.md#创作过程/中断:
+    kind: editorial_judgment
+    reason: 该字段是本卡按本章内容所作的归纳、命名或定位，原文无对应单句；不冒充来源陈述。
+  persons/henry-dreyfuss-function.md#创作过程/出身:
+    kind: editorial_judgment
+    reason: 该字段是本卡按本章内容所作的归纳、命名或定位，原文无对应单句；不冒充来源陈述。
+  persons/loewy-self-promotion.md#创作过程/展示:
+    kind: editorial_judgment
+    reason: 该字段是本卡按本章内容所作的归纳、命名或定位，原文无对应单句；不冒充来源陈述。
+  works/coldspot-refrigerator.md#创作过程/造型:
+    kind: editorial_judgment
+    reason: 该字段是本卡按本章内容所作的归纳、命名或定位，原文无对应单句；不冒充来源陈述。
+  works/coldspot-refrigerator.md#创作过程/批评:
+    kind: editorial_judgment
+    reason: 该字段是本卡按本章内容所作的归纳、命名或定位，原文无对应单句；不冒充来源陈述。
+  works/loewy-international-harvester.md#创作过程/竞争:
+    kind: editorial_judgment
+    reason: 该字段是本卡按本章内容所作的归纳、命名或定位，原文无对应单句；不冒充来源陈述。
+  institutions/loewy-retail-space.md#创作过程/客户:
+    kind: editorial_judgment
+    reason: 该字段是本卡按本章内容所作的归纳、命名或定位，原文无对应单句；不冒充来源陈述。
+  persons/donald-dohner-westinghouse.md#创作过程/对比:
+    kind: editorial_judgment
+    reason: 该字段是本卡按本章内容所作的归纳、命名或定位，原文无对应单句；不冒充来源陈述。
+  persons/fuller-ethos.md#基本信息/立场:
+    kind: editorial_judgment
+    reason: 该字段是本卡按本章内容所作的归纳、命名或定位，原文无对应单句；不冒充来源陈述。
+  works/lincoln-zephyr.md#创作过程/加尔达:
+    kind: editorial_judgment
+    reason: 该字段是本卡按本章内容所作的归纳、命名或定位，原文无对应单句；不冒充来源陈述。
+  persons/harley-earl-appointment.md#创作过程/看待:
+    kind: editorial_judgment
+    reason: 该字段是本卡按本章内容所作的归纳、命名或定位，原文无对应单句；不冒充来源陈述。
+  persons/gordon-buehrig-cord-810.md#创作过程/结果:
+    kind: editorial_judgment
+    reason: 该字段是本卡按本章内容所作的归纳、命名或定位，原文无对应单句；不冒充来源陈述。
+  works/airstream-clipper.md#创作过程/结果:
+    kind: editorial_judgment
+    reason: 该字段是本卡按本章内容所作的归纳、命名或定位，原文无对应单句；不冒充来源陈述。
+  works/broadway-interior-contrast.md#创作过程/观景:
+    kind: editorial_judgment
+    reason: 该字段是本卡按本章内容所作的归纳、命名或定位，原文无对应单句；不冒充来源陈述。
+  works/ford-stout-metal-planes.md#创作过程/先例:
+    kind: editorial_judgment
+    reason: 该字段是本卡按本章内容所作的归纳、命名或定位，原文无对应单句；不冒充来源陈述。
+  works/boeing-314-clipper.md#创作过程/委托:
+    kind: editorial_judgment
+    reason: 该字段是本卡按本章内容所作的归纳、命名或定位，原文无对应单句；不冒充来源陈述。
+  works/panama-line-ships.md#创作过程/背景:
+    kind: editorial_judgment
+    reason: 该字段是本卡按本章内容所作的归纳、命名或定位，原文无对应单句；不冒充来源陈述。
+  persons/moholy-nagy-idealist.md#创作过程/多领域:
+    kind: editorial_judgment
+    reason: 该字段是本卡按本章内容所作的归纳、命名或定位，原文无对应单句；不冒充来源陈述。
+  persons/teague-corporate-exhibits.md#创作过程/标志:
+    kind: editorial_judgment
+    reason: 该字段是本卡按本章内容所作的归纳、命名或定位，原文无对应单句；不冒充来源陈述。
+  works/gm-futurama.md#创作过程/意义:
+    kind: editorial_judgment
+    reason: 该字段是本卡按本章内容所作的归纳、命名或定位，原文无对应单句；不冒充来源陈述。
+  institutions/ayers-coiner-modern-art.md#创作过程/同行:
+    kind: editorial_judgment
+    reason: 该字段是本卡按本章内容所作的归纳、命名或定位，原文无对应单句；不冒充来源陈述。
+  terms/photography-overtakes-illustration.md#创作过程/后果:
+    kind: editorial_judgment
+    reason: 该字段是本卡按本章内容所作的归纳、命名或定位，原文无对应单句；不冒充来源陈述。
+  terms/trademark-character-brands.md#创作过程/创作:
+    kind: editorial_judgment
+    reason: 该字段是本卡按本章内容所作的归纳、命名或定位，原文无对应单句；不冒充来源陈述。
+  institutions/trade-publishers-knopf.md#创作过程/诺普:
+    kind: editorial_judgment
+    reason: 该字段是本卡按本章内容所作的归纳、命名或定位，原文无对应单句；不冒充来源陈述。
+  works/cooper-black-typeface.md#创作过程/地位:
+    kind: editorial_judgment
+    reason: 该字段是本卡按本章内容所作的归纳、命名或定位，原文无对应单句；不冒充来源陈述。
+  events/egypt-board-of-commerce.md#创作过程/呼吁:
+    kind: editorial_judgment
+    reason: 该字段是本卡按本章内容所作的归纳、命名或定位，原文无对应单句；不冒充来源陈述。
+  publications/al-ithnayn.md#创作过程/排版:
+    kind: editorial_judgment
+    reason: 该字段是本卡按本章内容所作的归纳、命名或定位，原文无对应单句；不冒充来源陈述。
+  publications/akhir-saa.md#创作过程/形象:
+    kind: editorial_judgment
+    reason: 该字段是本卡按本章内容所作的归纳、命名或定位，原文无对应单句；不冒充来源陈述。
+  publications/egypt-book-publishing.md#创作过程/插图:
+    kind: editorial_judgment
+    reason: 该字段是本卡按本章内容所作的归纳、命名或定位，原文无对应单句；不冒充来源陈述。
+  publications/egypt-book-publishing.md#评价与研究/定位:
+    kind: editorial_judgment
+    reason: 该字段是本卡按本章内容所作的归纳、命名或定位，原文无对应单句；不冒充来源陈述。
+  procedures/iraq-craft-workshops.md#创作过程/巴格达:
+    kind: editorial_judgment
+    reason: 该字段是本卡按本章内容所作的归纳、命名或定位，原文无对应单句；不冒充来源陈述。
+  persons/bezalel-teachers.md#创作过程/古尔阿里:
+    kind: editorial_judgment
+    reason: 该字段是本卡按本章内容所作的归纳、命名或定位，原文无对应单句；不冒充来源陈述。
+  persons/bezalel-teachers.md#创作过程/珀苏:
+    kind: editorial_judgment
+    reason: 该字段是本卡按本章内容所作的归纳、命名或定位，原文无对应单句；不冒充来源陈述。
+  institutions/bezalel-products-sales.md#创作过程/竞争:
+    kind: editorial_judgment
+    reason: 该字段是本卡按本章内容所作的归纳、命名或定位，原文无对应单句；不冒充来源陈述。
+  institutions/bezalel-independent-workshops.md#创作过程/定位:
+    kind: editorial_judgment
+    reason: 该字段是本卡按本章内容所作的归纳、命名或定位，原文无对应单句；不冒充来源陈述。
+  institutions/stein-company.md#创作过程/模式:
+    kind: editorial_judgment
+    reason: 该字段是本卡按本章内容所作的归纳、命名或定位，原文无对应单句；不冒充来源陈述。
+  institutions/new-bezalel-academy.md#创作过程/差别:
+    kind: editorial_judgment
+    reason: 该字段是本卡按本章内容所作的归纳、命名或定位，原文无对应单句；不冒充来源陈述。
+  persons/mendelsohn-new-bezalel.md#创作过程/德国:
+    kind: editorial_judgment
+    reason: 该字段是本卡按本章内容所作的归纳、命名或定位，原文无对应单句；不冒充来源陈述。
+  persons/wolpert-ardonn-new-bezalel.md#创作过程/擅长:
+    kind: editorial_judgment
+    reason: 该字段是本卡按本章内容所作的归纳、命名或定位，原文无对应单句；不冒充来源陈述。
+  persons/alexander-ezer-industrial-exhibitions.md#创作过程/泽尔:
+    kind: editorial_judgment
+    reason: 该字段是本卡按本章内容所作的归纳、命名或定位，原文无对应单句；不冒充来源陈述。
+  persons/levant-fair-design-team.md#创作过程/修建:
+    kind: editorial_judgment
+    reason: 该字段是本卡按本章内容所作的归纳、命名或定位，原文无对应单句；不冒充来源陈述。
+  works/histadrut-pavilion-montage.md#创作过程/拉维夫:
+    kind: editorial_judgment
+    reason: 该字段是本卡按本章内容所作的归纳、命名或定位，原文无对应单句；不冒充来源陈述。
+  works/flying-camel-logo.md#创作过程/起义:
+    kind: editorial_judgment
+    reason: 该字段是本卡按本章内容所作的归纳、命名或定位，原文无对应单句；不冒充来源陈述。
+  events/new-york-world-fair-pavilion.md#创作过程/纽约:
+    kind: editorial_judgment
+    reason: 该字段是本卡按本章内容所作的归纳、命名或定位，原文无对应单句；不冒充来源陈述。
+  persons/simonson-pavilion-design.md#创作过程/戏剧:
+    kind: editorial_judgment
+    reason: 该字段是本卡按本章内容所作的归纳、命名或定位，原文无对应单句；不冒充来源陈述。
+  works/pavilion-celestial-flight.md#创作过程/其他:
+    kind: editorial_judgment
+    reason: 该字段是本卡按本章内容所作的归纳、命名或定位，原文无对应单句；不冒充来源陈述。
+  procedures/syria-lebanon-industry.md#创作过程/要求:
+    kind: editorial_judgment
+    reason: 该字段是本卡按本章内容所作的归纳、命名或定位，原文无对应单句；不冒充来源陈述。
+  institutions/syria-lebanon-crafts-training.md#创作过程/竞争:
+    kind: editorial_judgment
+    reason: 该字段是本卡按本章内容所作的归纳、命名或定位，原文无对应单句；不冒充来源陈述。
+  events/lebanon-early-press.md#创作过程/修道院:
+    kind: editorial_judgment
+    reason: 该字段是本卡按本章内容所作的归纳、命名或定位，原文无对应单句；不冒充来源陈述。
+  events/syria-lebanon-revolution-press.md#创作过程/审核:
+    kind: editorial_judgment
+    reason: 该字段是本卡按本章内容所作的归纳、命名或定位，原文无对应单句；不冒充来源陈述。
+  publications/lebanon-satirical-weeklies.md#创作过程/封底:
+    kind: editorial_judgment
+    reason: 该字段是本卡按本章内容所作的归纳、命名或定位，原文无对应单句；不冒充来源陈述。
+  publications/lebanon-womens-magazines.md#创作过程/图形:
+    kind: editorial_judgment
+    reason: 该字段是本卡按本章内容所作的归纳、命名或定位，原文无对应单句；不冒充来源陈述。
+  works/plm-tourist-posters.md#创作过程/海报:
+    kind: editorial_judgment
+    reason: 该字段是本卡按本章内容所作的归纳、命名或定位，原文无对应单句；不冒充来源陈述。
+  events/arabian-peninsula-states.md#创作过程/家族:
+    kind: editorial_judgment
+    reason: 该字段是本卡按本章内容所作的归纳、命名或定位，原文无对应单句；不冒充来源陈述。
+  terms/yemen-dhow-building.md#创作过程/帆:
+    kind: editorial_judgment
+    reason: 该字段是本卡按本章内容所作的归纳、命名或定位，原文无对应单句；不冒充来源陈述。
+  persons/yemen-jewish-craftsmen.md#创作过程/声望:
+    kind: editorial_judgment
+    reason: 该字段是本卡按本章内容所作的归纳、命名或定位，原文无对应单句；不冒充来源陈述。
+  events/qajar-modernization.md#创作过程/王朝:
+    kind: editorial_judgment
+    reason: 该字段是本卡按本章内容所作的归纳、命名或定位，原文无对应单句；不冒充来源陈述。
+  events/persia-constitutional-crisis.md#创作过程/挥霍:
+    kind: editorial_judgment
+    reason: 该字段是本卡按本章内容所作的归纳、命名或定位，原文无对应单句；不冒充来源陈述。
+  events/persia-constitutional-crisis.md#创作过程/出售:
+    kind: editorial_judgment
+    reason: 该字段是本卡按本章内容所作的归纳、命名或定位，原文无对应单句；不冒充来源陈述。
+  procedures/persia-handicraft-1890.md#创作过程/出口:
+    kind: editorial_judgment
+    reason: 该字段是本卡按本章内容所作的归纳、命名或定位，原文无对应单句；不冒充来源陈述。
+  events/persia-early-industry-failure.md#创作过程/火柴:
+    kind: editorial_judgment
+    reason: 该字段是本卡按本章内容所作的归纳、命名或定位，原文无对应单句；不冒充来源陈述。
+  events/persia-early-industry-failure.md#创作过程/玻璃:
+    kind: editorial_judgment
+    reason: 该字段是本卡按本章内容所作的归纳、命名或定位，原文无对应单句；不冒充来源陈述。
+  terms/persian-craft-skills.md#创作过程/铸造:
+    kind: editorial_judgment
+    reason: 该字段是本卡按本章内容所作的归纳、命名或定位，原文无对应单句；不冒充来源陈述。
+  institutions/kamal-al-molk-school.md#创作过程/课程:
+    kind: editorial_judgment
+    reason: 该字段是本卡按本章内容所作的归纳、命名或定位，原文无对应单句；不冒充来源陈述。
+  events/persia-oil-economy.md#创作过程/预算:
+    kind: editorial_judgment
+    reason: 该字段是本卡按本章内容所作的归纳、命名或定位，原文无对应单句；不冒充来源陈述。
+  events/persia-1921-industrial-policy.md#创作过程/官员:
+    kind: editorial_judgment
+    reason: 该字段是本卡按本章内容所作的归纳、命名或定位，原文无对应单句；不冒充来源陈述。
+  events/persia-1921-industrial-policy.md#创作过程/机器展:
+    kind: editorial_judgment
+    reason: 该字段是本卡按本章内容所作的归纳、命名或定位，原文无对应单句；不冒充来源陈述。
+  events/reza-shah-modernization.md#创作过程/世俗:
+    kind: editorial_judgment
+    reason: 该字段是本卡按本章内容所作的归纳、命名或定位，原文无对应单句；不冒充来源陈述。
+  events/reza-shah-modernization.md#创作过程/独裁:
+    kind: editorial_judgment
+    reason: 该字段是本卡按本章内容所作的归纳、命名或定位，原文无对应单句；不冒充来源陈述。
+  institutions/iran-national-bank.md#创作过程/替代:
+    kind: editorial_judgment
+    reason: 该字段是本卡按本章内容所作的归纳、命名或定位，原文无对应单句；不冒充来源陈述。
+  institutions/trans-iranian-railway.md#创作过程/分包:
+    kind: editorial_judgment
+    reason: 该字段是本卡按本章内容所作的归纳、命名或定位，原文无对应单句；不冒充来源陈述。
+  institutions/iran-airlines.md#创作过程/中止:
+    kind: editorial_judgment
+    reason: 该字段是本卡按本章内容所作的归纳、命名或定位，原文无对应单句；不冒充来源陈述。
+  institutions/iran-military-industry.md#创作过程/预算:
+    kind: editorial_judgment
+    reason: 该字段是本卡按本章内容所作的归纳、命名或定位，原文无对应单句；不冒充来源陈述。
+  institutions/iran-military-industry.md#创作过程/员工:
+    kind: editorial_judgment
+    reason: 该字段是本卡按本章内容所作的归纳、命名或定位，原文无对应单句；不冒充来源陈述。
+  publications/iran-constitutional-press.md#创作过程/左翼:
+    kind: editorial_judgment
+    reason: 该字段是本卡按本章内容所作的归纳、命名或定位，原文无对应单句；不冒充来源陈述。
+  publications/iran-mehregan-magazine.md#创作过程/文章:
+    kind: editorial_judgment
+    reason: 该字段是本卡按本章内容所作的归纳、命名或定位，原文无对应单句；不冒充来源陈述。
+  publications/iran-mehregan-magazine.md#创作过程/之前:
+    kind: editorial_judgment
+    reason: 该字段是本卡按本章内容所作的归纳、命名或定位，原文无对应单句；不冒充来源陈述。
+  publications/iran-e-bastan-magazine.md#创作过程/创办:
+    kind: editorial_judgment
+    reason: 该字段是本卡按本章内容所作的归纳、命名或定位，原文无对应单句；不冒充来源陈述。
+  publications/iran-e-emruz-magazine.md#创作过程/编辑:
+    kind: editorial_judgment
+    reason: 该字段是本卡按本章内容所作的归纳、命名或定位，原文无对应单句；不冒充来源陈述。
+  publications/palestine-design-sources.md#创作过程/目录:
+    kind: editorial_judgment
+    reason: 该字段是本卡按本章内容所作的归纳、命名或定位，原文无对应单句；不冒充来源陈述。
+  procedures/blacksmith-import-substitution.md#创作过程/进口:
+    kind: editorial_judgment
+    reason: 该字段是本卡按本章内容所作的归纳、命名或定位，原文无对应单句；不冒充来源陈述。
+  terms/italian-colonial-expansion.md#创作过程/埃塞俄比亚:
+    kind: editorial_judgment
+    reason: 该字段是本卡按本章内容所作的归纳、命名或定位，原文无对应单句；不冒充来源陈述。
+  events/tripoli-trade-fair.md#创作过程/展示:
+    kind: editorial_judgment
+    reason: 该字段是本卡按本章内容所作的归纳、命名或定位，原文无对应单句；不冒充来源陈述。
+  terms/mission-publishing-africa.md#创作过程/企业:
+    kind: editorial_judgment
+    reason: 该字段是本卡按本章内容所作的归纳、命名或定位，原文无对应单句；不冒充来源陈述。
+  terms/prewar-african-publication-design.md#评价与研究/定位:
+    kind: editorial_judgment
+    reason: 该字段是本卡按本章内容所作的归纳、命名或定位，原文无对应单句；不冒充来源陈述。
+  persons/plaatje-publishing.md#创作过程/读本:
+    kind: editorial_judgment
+    reason: 该字段是本卡按本章内容所作的归纳、命名或定位，原文无对应单句；不冒充来源陈述。
+  terms/early-black-press-conditions.md#创作过程/依赖:
+    kind: editorial_judgment
+    reason: 该字段是本卡按本章内容所作的归纳、命名或定位，原文无对应单句；不冒充来源陈述。
+  publications/radical-and-white-press.md#创作过程/兰德:
+    kind: editorial_judgment
+    reason: 该字段是本卡按本章内容所作的归纳、命名或定位，原文无对应单句；不冒充来源陈述。
+  publications/radical-and-white-press.md#创作过程/早期:
+    kind: editorial_judgment
+    reason: 该字段是本卡按本章内容所作的归纳、命名或定位，原文无对应单句；不冒充来源陈述。
+  publications/west-african-black-press.md#创作过程/后期:
+    kind: editorial_judgment
+    reason: 该字段是本卡按本章内容所作的归纳、命名或定位，原文无对应单句；不冒充来源陈述。
+  terms/trade-company-trademarks.md#创作过程/符号:
+    kind: editorial_judgment
+    reason: 该字段是本卡按本章内容所作的归纳、命名或定位，原文无对应单句；不冒充来源陈述。
+  works/export-fabric-labels.md#创作过程/例子:
+    kind: editorial_judgment
+    reason: 该字段是本卡按本章内容所作的归纳、命名或定位，原文无对应单句；不冒充来源陈述。
+  persons/broders-tourism-poster.md#创作过程/工作:
+    kind: editorial_judgment
+    reason: 该字段是本卡按本章内容所作的归纳、命名或定位，原文无对应单句；不冒充来源陈述。
+  institutions/etal-tourism-propaganda.md#创作过程/宣传:
+    kind: editorial_judgment
+    reason: 该字段是本卡按本章内容所作的归纳、命名或定位，原文无对应单句；不冒充来源陈述。
+  terms/european-ads-african-images.md#创作过程/肥皂:
+    kind: editorial_judgment
+    reason: 该字段是本卡按本章内容所作的归纳、命名或定位，原文无对应单句；不冒充来源陈述。
+  publications/africa-economic-history-sources.md#创作过程/阿帕纳:
+    kind: editorial_judgment
+    reason: 该字段是本卡按本章内容所作的归纳、命名或定位，原文无对应单句；不冒充来源陈述。
+  publications/africa-economic-history-sources.md#创作过程/布雷特与霍华德:
+    kind: editorial_judgment
+    reason: 该字段是本卡按本章内容所作的归纳、命名或定位，原文无对应单句；不冒充来源陈述。
+  publications/africa-economic-history-sources.md#创作过程/佩德拉:
+    kind: editorial_judgment
+    reason: 该字段是本卡按本章内容所作的归纳、命名或定位，原文无对应单句；不冒充来源陈述。
+  publications/africa-economic-history-sources.md#创作过程/其他:
+    kind: editorial_judgment
+    reason: 该字段是本卡按本章内容所作的归纳、命名或定位，原文无对应单句；不冒充来源陈述。
+  publications/africa-economic-history-sources.md#创作过程/拉瓦尔:
+    kind: editorial_judgment
+    reason: 该字段是本卡按本章内容所作的归纳、命名或定位，原文无对应单句；不冒充来源陈述。
+  publications/africa-technology-craft-sources.md#创作过程/前工业观:
+    kind: editorial_judgment
+    reason: 该字段是本卡按本章内容所作的归纳、命名或定位，原文无对应单句；不冒充来源陈述。
+  works/woodward-gripe-water-calendar.md#评价与研究/定位:
+    kind: editorial_judgment
+    reason: 该字段是本卡按本章内容所作的归纳、命名或定位，原文无对应单句；不冒充来源陈述。
+  persons/itaya-hazan-fukuchi-art-nouveau.md#创作过程/福田展览:
+    kind: editorial_judgment
+    reason: 该字段是本卡按本章内容所作的归纳、命名或定位，原文无对应单句；不冒充来源陈述。
+  works/taut-inoue-workshop.md#创作过程/小物件:
+    kind: editorial_judgment
+    reason: 该字段是本卡按本章内容所作的归纳、命名或定位，原文无对应单句；不冒充来源陈述。
+  persons/kogure-joich-furniture-reform.md#创作过程/参与:
+    kind: editorial_judgment
+    reason: 该字段是本卡按本章内容所作的归纳、命名或定位，原文无对应单句；不冒充来源陈述。
+  publications/basic-design-education-book.md#创作过程/内容:
+    kind: editorial_judgment
+    reason: 该字段是本卡按本章内容所作的归纳、命名或定位，原文无对应单句；不冒充来源陈述。
+  terms/japan-appliance-penetration.md#创作过程/高效活动:
+    kind: editorial_judgment
+    reason: 该字段是本卡按本章内容所作的归纳、命名或定位，原文无对应单句；不冒充来源陈述。
+  terms/yanagi-mingei-japanese-identity.md#创作过程/角色:
+    kind: editorial_judgment
+    reason: 该字段是本卡按本章内容所作的归纳、命名或定位，原文无对应单句；不冒充来源陈述。
+  terms/military-backed-transport-industries.md#创作过程/中日战争:
+    kind: editorial_judgment
+    reason: 该字段是本卡按本章内容所作的归纳、命名或定位，原文无对应单句；不冒充来源陈述。
+  terms/military-backed-transport-industries.md#创作过程/日俄战争:
+    kind: editorial_judgment
+    reason: 该字段是本卡按本章内容所作的归纳、命名或定位，原文无对应单句；不冒充来源陈述。
+  works/pacific-c51-locomotive.md#创作过程/特色:
+    kind: editorial_judgment
+    reason: 该字段是本卡按本章内容所作的归纳、命名或定位，原文无对应单句；不冒充来源陈述。
+  works/streamlined-asia-express.md#创作过程/C55:
+    kind: editorial_judgment
+    reason: 该字段是本卡按本章内容所作的归纳、命名或定位，原文无对应单句；不冒充来源陈述。
+  events/japan-air-expansion-1937.md#创作过程/专线:
+    kind: editorial_judgment
+    reason: 该字段是本卡按本章内容所作的归纳、命名或定位，原文无对应单句；不冒充来源陈述。
+  publications/yajima-shuichi-type-guide.md#创作过程/现代化:
+    kind: editorial_judgment
+    reason: 该字段是本卡按本章内容所作的归纳、命名或定位，原文无对应单句；不冒充来源陈述。
+  persons/asai-wada-nakazawa-book-covers.md#创作过程/学习:
+    kind: editorial_judgment
+    reason: 该字段是本卡按本章内容所作的归纳、命名或定位，原文无对应单句；不冒充来源陈述。
+  persons/asai-wada-nakazawa-book-covers.md#评价与研究/定位:
+    kind: editorial_judgment
+    reason: 该字段是本卡按本章内容所作的归纳、命名或定位，原文无对应单句；不冒充来源陈述。
+  persons/hashiguchi-goyo-poster-style.md#创作过程/比较:
+    kind: editorial_judgment
+    reason: 该字段是本卡按本章内容所作的归纳、命名或定位，原文无对应单句；不冒充来源陈述。
+  persons/sugino-yoshida-mitsukoshi-designers.md#创作过程/杉浦:
+    kind: editorial_judgment
+    reason: 该字段是本卡按本章内容所作的归纳、命名或定位，原文无对应单句；不冒充来源陈述。
+  terms/shiseido-design-dissemination.md#创作过程/顾客:
+    kind: editorial_judgment
+    reason: 该字段是本卡按本章内容所作的归纳、命名或定位，原文无对应单句；不冒充来源陈述。
+  persons/yamada-shinkichi-shochiku-posters.md#创作过程/画像:
+    kind: editorial_judgment
+    reason: 该字段是本卡按本章内容所作的归纳、命名或定位，原文无对应单句；不冒充来源陈述。
+  works/railway-tourist-posters.md#创作过程/满洲:
+    kind: editorial_judgment
+    reason: 该字段是本卡按本章内容所作的归纳、命名或定位，原文无对应单句；不冒充来源陈述。
+  works/death-sentence-declaration-book.md#创作过程/拟声:
+    kind: editorial_judgment
+    reason: 该字段是本卡按本章内容所作的归纳、命名或定位，原文无对应单句；不冒充来源陈述。
+  persons/mavo-members-commercial-art.md#创作过程/商业:
+    kind: editorial_judgment
+    reason: 该字段是本卡按本章内容所作的归纳、命名或定位，原文无对应单句；不冒充来源陈述。
+  events/proletarian-art-movement.md#创作过程/逆流:
+    kind: editorial_judgment
+    reason: 该字段是本卡按本章内容所作的归纳、命名或定位，原文无对应单句；不冒充来源陈述。
+  publications/koga-photo-weekly.md#创作过程/创办者:
+    kind: editorial_judgment
+    reason: 该字段是本卡按本章内容所作的归纳、命名或定位，原文无对应单句；不冒充来源陈述。
+  persons/hara-hiromu-advertising-photography.md#创作过程/粉丝:
+    kind: editorial_judgment
+    reason: 该字段是本卡按本章内容所作的归纳、命名或定位，原文无对应单句；不冒充来源陈述。
+  terms/naito-propaganda-magazines.md#创作过程/刊物:
+    kind: editorial_judgment
+    reason: 该字段是本卡按本章内容所作的归纳、命名或定位，原文无对应单句；不冒充来源陈述。
+  terms/northeast-china-export-base.md#创作过程/出口市场:
+    kind: editorial_judgment
+    reason: 该字段是本卡按本章内容所作的归纳、命名或定位，原文无对应单句；不冒充来源陈述。
+  events/taiwan-assimilation-policy.md#创作过程/阶段:
+    kind: editorial_judgment
+    reason: 该字段是本卡按本章内容所作的归纳、命名或定位，原文无对应单句；不冒充来源陈述。
+  events/taiwan-indigenous-craft-exhibition-1903.md#创作过程/纺织:
+    kind: editorial_judgment
+    reason: 该字段是本卡按本章内容所作的归纳、命名或定位，原文无对应单句；不冒充来源陈述。
+  persons/tetsuomi-yanshuilong-craft.md#创作过程/设计:
+    kind: editorial_judgment
+    reason: 该字段是本卡按本章内容所作的归纳、命名或定位，原文无对应单句；不冒充来源陈述。
+  persons/yamamoto-kanae-craft-strategy.md#创作过程/建议:
+    kind: editorial_judgment
+    reason: 该字段是本卡按本章内容所作的归纳、命名或定位，原文无对应单句；不冒充来源陈述。
+  institutions/baishan-trade-hanyang-textile.md#创作过程/纺织:
+    kind: editorial_judgment
+    reason: 该字段是本卡按本章内容所作的归纳、命名或定位，原文无对应单句；不冒充来源陈述。
+  institutions/wason-department-store.md#创作过程/拥有:
+    kind: editorial_judgment
+    reason: 该字段是本卡按本章内容所作的归纳、命名或定位，原文无对应单句；不冒充来源陈述。
+  institutions/wason-department-store.md#创作过程/方法:
+    kind: editorial_judgment
+    reason: 该字段是本卡按本章内容所作的归纳、命名或定位，原文无对应单句；不冒充来源陈述。
+  publications/korean-bible-and-book-design.md#创作过程/传教:
+    kind: editorial_judgment
+    reason: 该字段是本卡按本章内容所作的归纳、命名或定位，原文无对应单句；不冒充来源陈述。
+  publications/korean-bible-and-book-design.md#创作过程/技术:
+    kind: editorial_judgment
+    reason: 该字段是本卡按本章内容所作的归纳、命名或定位，原文无对应单句；不冒充来源陈述。
+  publications/japanese-modernity-literature.md#创作过程/现代主义:
+    kind: editorial_judgment
+    reason: 该字段是本卡按本章内容所作的归纳、命名或定位，原文无对应单句；不冒充来源陈述。
+  publications/japanese-commercial-design-literature.md#创作过程/文章:
+    kind: editorial_judgment
+    reason: 该字段是本卡按本章内容所作的归纳、命名或定位，原文无对应单句；不冒充来源陈述。
+  publications/chapter36-photography-interior-books.md#创作过程/室内:
+    kind: editorial_judgment
+    reason: 该字段是本卡按本章内容所作的归纳、命名或定位，原文无对应单句；不冒充来源陈述。
+  publications/chapter36-dissertation-lacquer.md#创作过程/开放:
+    kind: editorial_judgment
+    reason: 该字段是本卡按本章内容所作的归纳、命名或定位，原文无对应单句；不冒充来源陈述。
+  institutions/vitebsk-art-institute.md#评价与研究/定位:
+    kind: editorial_judgment
+    reason: 该字段是本卡按本章内容所作的归纳、命名或定位，原文无对应单句；不冒充来源陈述。
+  institutions/constructivism-first-group.md#基本信息/性质:
+    kind: editorial_judgment
+    reason: 该字段是本卡按本章内容所作的归纳、命名或定位，原文无对应单句；不冒充来源陈述。
+  works/bykov-bookshelf.md#创作过程/背景:
+    kind: editorial_judgment
+    reason: 该字段是本卡按本章内容所作的归纳、命名或定位，原文无对应单句；不冒充来源陈述。
+  events/ieropolis-exhibition.md#创作过程/设计:
+    kind: editorial_judgment
+    reason: 该字段是本卡按本章内容所作的归纳、命名或定位，原文无对应单句；不冒充来源陈述。
+  publications/novyi-lef.md#基本信息/类型:
+    kind: editorial_judgment
+    reason: 该字段是本卡按本章内容所作的归纳、命名或定位，原文无对应单句；不冒充来源陈述。
+  publications/novyi-lef.md#创作过程/艺术总监:
+    kind: editorial_judgment
+    reason: 该字段是本卡按本章内容所作的归纳、命名或定位，原文无对应单句；不冒充来源陈述。
+  persons/louis-sue.md#评价与研究/定位:
+    kind: editorial_judgment
+    reason: 该字段是本卡按本章内容所作的归纳、命名或定位，原文无对应单句；不冒充来源陈述。
+  persons/andre-mare.md#评价与研究/定位:
+    kind: editorial_judgment
+    reason: 该字段是本卡按本章内容所作的归纳、命名或定位，原文无对应单句；不冒充来源陈述。
+  institutions/dim-workshop.md#评价与研究/定位:
+    kind: editorial_judgment
+    reason: 该字段是本卡按本章内容所作的归纳、命名或定位，原文无对应单句；不冒充来源陈述。
+  institutions/primavera-workshop.md#评价与研究/定位:
+    kind: editorial_judgment
+    reason: 该字段是本卡按本章内容所作的归纳、命名或定位，原文无对应单句；不冒充来源陈述。
+  institutions/studium-workshop.md#评价与研究/定位:
+    kind: editorial_judgment
+    reason: 该字段是本卡按本章内容所作的归纳、命名或定位，原文无对应单句；不冒充来源陈述。
+  persons/pierre-patout.md#评价与研究/定位:
+    kind: editorial_judgment
+    reason: 该字段是本卡按本章内容所作的归纳、命名或定位，原文无对应单句；不冒充来源陈述。
+  persons/pierre-legrain.md#创作过程/作品:
+    kind: editorial_judgment
+    reason: 该字段是本卡按本章内容所作的归纳、命名或定位，原文无对应单句；不冒充来源陈述。
+  persons/pierre-legrain.md#评价与研究/定位:
+    kind: editorial_judgment
+    reason: 该字段是本卡按本章内容所作的归纳、命名或定位，原文无对应单句；不冒充来源陈述。
+  persons/eileen-gray.md#评价与研究/定位:
+    kind: editorial_judgment
+    reason: 该字段是本卡按本章内容所作的归纳、命名或定位，原文无对应单句；不冒充来源陈述。
+  persons/suzanne-talbot.md#评价与研究/定位:
+    kind: editorial_judgment
+    reason: 该字段是本卡按本章内容所作的归纳、命名或定位，原文无对应单句；不冒充来源陈述。
+  persons/armand-albert-rateau.md#评价与研究/定位:
+    kind: editorial_judgment
+    reason: 该字段是本卡按本章内容所作的归纳、命名或定位，原文无对应单句；不冒充来源陈述。
+  persons/madeleine-vionnet.md#评价与研究/定位:
+    kind: editorial_judgment
+    reason: 该字段是本卡按本章内容所作的归纳、命名或定位，原文无对应单句；不冒充来源陈述。
+  persons/van-doesburg-paris.md#基本信息/生卒:
+    kind: editorial_judgment
+    reason: 该字段是本卡按本章内容所作的归纳、命名或定位，原文无对应单句；不冒充来源陈述。
+  persons/hans-arp.md#评价与研究/定位:
+    kind: editorial_judgment
+    reason: 该字段是本卡按本章内容所作的归纳、命名或定位，原文无对应单句；不冒充来源陈述。
+  persons/le-corbusier.md#创作过程/作品:
+    kind: editorial_judgment
+    reason: 该字段是本卡按本章内容所作的归纳、命名或定位，原文无对应单句；不冒充来源陈述。
+  works/contemporary-city.md#评价与研究/定位:
+    kind: editorial_judgment
+    reason: 该字段是本卡按本章内容所作的归纳、命名或定位，原文无对应单句；不冒充来源陈述。
+  publications/towards-new-architecture.md#评价与研究/定位:
+    kind: editorial_judgment
+    reason: 该字段是本卡按本章内容所作的归纳、命名或定位，原文无对应单句；不冒充来源陈述。
+  publications/dada-gazette.md#评价与研究/定位:
+    kind: editorial_judgment
+    reason: 该字段是本卡按本章内容所作的归纳、命名或定位，原文无对应单句；不冒充来源陈述。
+  works/le-litterature-covers.md#评价与研究/定位:
+    kind: editorial_judgment
+    reason: 该字段是本卡按本章内容所作的归纳、命名或定位，原文无对应单句；不冒充来源陈述。
+  publications/tzara-lance.md#评价与研究/定位:
+    kind: editorial_judgment
+    reason: 该字段是本卡按本章内容所作的归纳、命名或定位，原文无对应单句；不冒充来源陈述。
+  persons/djo-bourgeois.md#创作过程/经历:
+    kind: editorial_judgment
+    reason: 该字段是本卡按本章内容所作的归纳、命名或定位，原文无对应单句；不冒充来源陈述。
+  persons/djo-bourgeois.md#评价与研究/定位:
+    kind: editorial_judgment
+    reason: 该字段是本卡按本章内容所作的归纳、命名或定位，原文无对应单句；不冒充来源陈述。
+  persons/helene-henry.md#评价与研究/定位:
+    kind: editorial_judgment
+    reason: 该字段是本卡按本章内容所作的归纳、命名或定位，原文无对应单句；不冒充来源陈述。
+  persons/sonia-delaunay.md#评价与研究/定位:
+    kind: editorial_judgment
+    reason: 该字段是本卡按本章内容所作的归纳、命名或定位，原文无对应单句；不冒充来源陈述。
+  persons/jean-puiforcat.md#评价与研究/定位:
+    kind: editorial_judgment
+    reason: 该字段是本卡按本章内容所作的归纳、命名或定位，原文无对应单句；不冒充来源陈述。
+  publications/decorative-art-today.md#评价与研究/定位:
+    kind: editorial_judgment
+    reason: 该字段是本卡按本章内容所作的归纳、命名或定位，原文无对应单句；不冒充来源陈述。
+  persons/charlotte-perriand.md#评价与研究/定位:
+    kind: editorial_judgment
+    reason: 该字段是本卡按本章内容所作的归纳、命名或定位，原文无对应单句；不冒充来源陈述。
+  works/mechanical-mary.md#评价与研究/定位:
+    kind: editorial_judgment
+    reason: 该字段是本卡按本章内容所作的归纳、命名或定位，原文无对应单句；不冒充来源陈述。
+  persons/henri-pacon.md#评价与研究/定位:
+    kind: editorial_judgment
+    reason: 该字段是本卡按本章内容所作的归纳、命名或定位，原文无对应单句；不冒充来源陈述。
+  institutions/peugeot.md#评价与研究/定位:
+    kind: editorial_judgment
+    reason: 该字段是本卡按本章内容所作的归纳、命名或定位，原文无对应单句；不冒充来源陈述。
+  persons/bugatti.md#评价与研究/定位:
+    kind: editorial_judgment
+    reason: 该字段是本卡按本章内容所作的归纳、命名或定位，原文无对应单句；不冒充来源陈述。
+  works/peugeot-401-eclipse.md#评价与研究/定位:
+    kind: editorial_judgment
+    reason: 该字段是本卡按本章内容所作的归纳、命名或定位，原文无对应单句；不冒充来源陈述。
+  persons/georges-paulin.md#评价与研究/定位:
+    kind: editorial_judgment
+    reason: 该字段是本卡按本章内容所作的归纳、命名或定位，原文无对应单句；不冒充来源陈述。
+  works/peugeot-402.md#评价与研究/定位:
+    kind: editorial_judgment
+    reason: 该字段是本卡按本章内容所作的归纳、命名或定位，原文无对应单句；不冒充来源陈述。
+  institutions/renault.md#评价与研究/定位:
+    kind: editorial_judgment
+    reason: 该字段是本卡按本章内容所作的归纳、命名或定位，原文无对应单句；不冒充来源陈述。
+  persons/citroen.md#评价与研究/定位:
+    kind: editorial_judgment
+    reason: 该字段是本卡按本章内容所作的归纳、命名或定位，原文无对应单句；不冒充来源陈述。
+  works/citroen-c-type.md#评价与研究/定位:
+    kind: editorial_judgment
+    reason: 该字段是本卡按本章内容所作的归纳、命名或定位，原文无对应单句；不冒充来源陈述。
+  works/citroen-2cv.md#评价与研究/定位:
+    kind: editorial_judgment
+    reason: 该字段是本卡按本章内容所作的归纳、命名或定位，原文无对应单句；不冒充来源陈述。
+  persons/flaminio-bertoni.md#评价与研究/定位:
+    kind: editorial_judgment
+    reason: 该字段是本卡按本章内容所作的归纳、命名或定位，原文无对应单句；不冒充来源陈述。
+  persons/marcel-bloch.md#评价与研究/定位:
+    kind: editorial_judgment
+    reason: 该字段是本卡按本章内容所作的归纳、命名或定位，原文无对应单句；不冒充来源陈述。
+  persons/louis-breguet.md#创作过程/公司:
+    kind: editorial_judgment
+    reason: 该字段是本卡按本章内容所作的归纳、命名或定位，原文无对应单句；不冒充来源陈述。
+  events/colonial-exhibition-1931.md#评价与研究/定位:
+    kind: editorial_judgment
+    reason: 该字段是本卡按本章内容所作的归纳、命名或定位，原文无对应单句；不冒充来源陈述。
+  works/french-line.md#评价与研究/定位:
+    kind: editorial_judgment
+    reason: 该字段是本卡按本章内容所作的归纳、命名或定位，原文无对应单句；不冒充来源陈述。
+  persons/vladimir-yourkevitch.md#评价与研究/定位:
+    kind: editorial_judgment
+    reason: 该字段是本卡按本章内容所作的归纳、命名或定位，原文无对应单句；不冒充来源陈述。
+  publications/vu-magazine.md#评价与研究/定位:
+    kind: editorial_judgment
+    reason: 该字段是本卡按本章内容所作的归纳、命名或定位，原文无对应单句；不冒充来源陈述。
+  persons/pierre-boucher.md#评价与研究/定位:
+    kind: editorial_judgment
+    reason: 该字段是本卡按本章内容所作的归纳、命名或定位，原文无对应单句；不冒充来源陈述。
+  terms/cassandre-poster-language.md#评价与研究/定位:
+    kind: editorial_judgment
+    reason: 该字段是本卡按本章内容所作的归纳、命名或定位，原文无对应单句；不冒充来源陈述。
+  persons/jean-carlu.md#评价与研究/定位:
+    kind: editorial_judgment
+    reason: 该字段是本卡按本章内容所作的归纳、命名或定位，原文无对应单句；不冒充来源陈述。
+  persons/paul-colin.md#评价与研究/定位:
+    kind: editorial_judgment
+    reason: 该字段是本卡按本章内容所作的归纳、命名或定位，原文无对应单句；不冒充来源陈述。
+  works/michelin-man.md#创作过程/意义:
+    kind: editorial_judgment
+    reason: 该字段是本卡按本章内容所作的归纳、命名或定位，原文无对应单句；不冒充来源陈述。
+  persons/benjamin-rabier.md#创作过程/身份:
+    kind: editorial_judgment
+    reason: 该字段是本卡按本章内容所作的归纳、命名或定位，原文无对应单句；不冒充来源陈述。
+  persons/benjamin-rabier.md#评价与研究/定位:
+    kind: editorial_judgment
+    reason: 该字段是本卡按本章内容所作的归纳、命名或定位，原文无对应单句；不冒充来源陈述。
+  publications/arts-graphiques-magazine.md#创作过程/特刊:
+    kind: editorial_judgment
+    reason: 该字段是本卡按本章内容所作的归纳、命名或定位，原文无对应单句；不冒充来源陈述。
+  persons/alexandre-tolmer.md#评价与研究/定位:
+    kind: editorial_judgment
+    reason: 该字段是本卡按本章内容所作的归纳、命名或定位，原文无对应单句；不冒充来源陈述。
+  institutions/lov-furniture.md#创作过程/产品:
+    kind: editorial_judgment
+    reason: 该字段是本卡按本章内容所作的归纳、命名或定位，原文无对应单句；不冒充来源陈述。
+  works/red-blue-chair.md#评价与研究/定位:
+    kind: editorial_judgment
+    reason: 该字段是本卡按本章内容所作的归纳、命名或定位，原文无对应单句；不冒充来源陈述。
+  persons/mart-stam.md#创作过程/教学:
+    kind: editorial_judgment
+    reason: 该字段是本卡按本章内容所作的归纳、命名或定位，原文无对应单句；不冒充来源陈述。
+  persons/h-n-werkman.md#创作过程/druksels:
+    kind: editorial_judgment
+    reason: 该字段是本卡按本章内容所作的归纳、命名或定位，原文无对应单句；不冒充来源陈述。
+  institutions/wohnbedarf.md#创作过程/供应商:
+    kind: editorial_judgment
+    reason: 该字段是本卡按本章内容所作的归纳、命名或定位，原文无对应单句；不冒充来源陈述。
+  publications/graphis.md#创作过程/影响:
+    kind: editorial_judgment
+    reason: 该字段是本卡按本章内容所作的归纳、命名或定位，原文无对应单句；不冒充来源陈述。
+  persons/mauricio-amster.md#创作过程/移民:
+    kind: editorial_judgment
+    reason: 该字段是本卡按本章内容所作的归纳、命名或定位，原文无对应单句；不冒充来源陈述。
+  events/stockholm-1917-exhibition.md#评价与研究/定位:
+    kind: editorial_judgment
+    reason: 该字段是本卡按本章内容所作的归纳、命名或定位，原文无对应单句；不冒充来源陈述。
+  persons/wilhelm-kage.md#创作过程/转向:
+    kind: editorial_judgment
+    reason: 该字段是本卡按本章内容所作的归纳、命名或定位，原文无对应单句；不冒充来源陈述。
+  persons/wilhelm-kage.md#评价与研究/定位:
+    kind: editorial_judgment
+    reason: 该字段是本卡按本章内容所作的归纳、命名或定位，原文无对应单句；不冒充来源陈述。
+  institutions/gustavsberg-social-turn.md#创作过程/背景:
+    kind: editorial_judgment
+    reason: 该字段是本卡按本章内容所作的归纳、命名或定位，原文无对应单句；不冒充来源陈述。
+  persons/poul-henningsen.md#创作过程/其他:
+    kind: editorial_judgment
+    reason: 该字段是本卡按本章内容所作的归纳、命名或定位，原文无对应单句；不冒充来源陈述。
+  institutions/georg-jensen-company.md#创作过程/战前基础:
+    kind: editorial_judgment
+    reason: 该字段是本卡按本章内容所作的归纳、命名或定位，原文无对应单句；不冒充来源陈述。
+  works/nimbus-motorcycle.md#创作过程/型号B:
+    kind: editorial_judgment
+    reason: 该字段是本卡按本章内容所作的归纳、命名或定位，原文无对应单句；不冒充来源陈述。
+  persons/herman-munthe-kaas.md#创作过程/背景:
+    kind: editorial_judgment
+    reason: 该字段是本卡按本章内容所作的归纳、命名或定位，原文无对应单句；不冒充来源陈述。
+  persons/arttu-brummer.md#创作过程/民族观:
+    kind: editorial_judgment
+    reason: 该字段是本卡按本章内容所作的归纳、命名或定位，原文无对应单句；不冒充来源陈述。
+  persons/goran-hongell.md#创作过程/背景:
+    kind: editorial_judgment
+    reason: 该字段是本卡按本章内容所作的归纳、命名或定位，原文无对应单句；不冒充来源陈述。
+  institutions/asko-furniture.md#创作过程/背景:
+    kind: editorial_judgment
+    reason: 该字段是本卡按本章内容所作的归纳、命名或定位，原文无对应单句；不冒充来源陈述。
+  persons/valdemar-andersen-poster.md#创作过程/延伸:
+    kind: editorial_judgment
+    reason: 该字段是本卡按本章内容所作的归纳、命名或定位，原文无对应单句；不冒充来源陈述。
+  persons/sven-brasch.md#创作过程/商业:
+    kind: editorial_judgment
+    reason: 该字段是本卡按本章内容所作的归纳、命名或定位，原文无对应单句；不冒充来源陈述。
+  terms/cuban-print-adaptation.md#创作过程/技术:
+    kind: editorial_judgment
+    reason: 该字段是本卡按本章内容所作的归纳、命名或定位，原文无对应单句；不冒充来源陈述。
+  terms/afro-cuban-magazine-covers.md#创作过程/对比:
+    kind: editorial_judgment
+    reason: 该字段是本卡按本章内容所作的归纳、命名或定位，原文无对应单句；不冒充来源陈述。
+  persons/el-bobo-abela.md#创作过程/刊载:
+    kind: editorial_judgment
+    reason: 该字段是本卡按本章内容所作的归纳、命名或定位，原文无对应单句；不冒充来源陈述。
+  terms/cuban-film-poster-production.md#创作过程/本地:
+    kind: editorial_judgment
+    reason: 该字段是本卡按本章内容所作的归纳、命名或定位，原文无对应单句；不冒充来源陈述。
+  terms/mexican-consumer-goods-scarcity.md#创作过程/结构:
+    kind: editorial_judgment
+    reason: 该字段是本卡按本章内容所作的归纳、命名或定位，原文无对应单句；不冒充来源陈述。
+  terms/mexican-sound-film-golden-age.md#创作过程/主导:
+    kind: editorial_judgment
+    reason: 该字段是本卡按本章内容所作的归纳、命名或定位，原文无对应单句；不冒充来源陈述。
+  terms/sep-book-design-standard.md#创作过程/刺激:
+    kind: editorial_judgment
+    reason: 该字段是本卡按本章内容所作的归纳、命名或定位，原文无对应单句；不冒充来源陈述。
+  institutions/i30-30-group.md#创作过程/主张:
+    kind: editorial_judgment
+    reason: 该字段是本卡按本章内容所作的归纳、命名或定位，原文无对应单句；不冒充来源陈述。
+  works/fernandez-ledesma-gallery-poster.md#创作过程/排版:
+    kind: editorial_judgment
+    reason: 该字段是本卡按本章内容所作的归纳、命名或定位，原文无对应单句；不冒充来源陈述。
+  institutions/lear-foundation.md#创作过程/创始:
+    kind: editorial_judgment
+    reason: 该字段是本卡按本章内容所作的归纳、命名或定位，原文无对应单句；不冒充来源陈述。
+  publications/el-maestro-rural.md#创作过程/影响:
+    kind: editorial_judgment
+    reason: 该字段是本卡按本章内容所作的归纳、命名或定位，原文无对应单句；不冒充来源陈述。
+  works/corn-campaign-poster.md#创作过程/字体:
+    kind: editorial_judgment
+    reason: 该字段是本卡按本章内容所作的归纳、命名或定位，原文无对应单句；不冒充来源陈述。
+  works/el-machete-masthead.md#创作过程/特点:
+    kind: editorial_judgment
+    reason: 该字段是本卡按本章内容所作的归纳、命名或定位，原文无对应单句；不冒充来源陈述。
+  terms/el-machete-woodcut-images.md#创作过程/形式:
+    kind: editorial_judgment
+    reason: 该字段是本卡按本章内容所作的归纳、命名或定位，原文无对应单句；不冒充来源陈述。
+  terms/brazil-republic-modernization.md#创作过程/城市:
+    kind: editorial_judgment
+    reason: 该字段是本卡按本章内容所作的归纳、命名或定位，原文无对应单句；不冒充来源陈述。
+  institutions/tipografia-paulista.md#创作过程/出版:
+    kind: editorial_judgment
+    reason: 该字段是本卡按本章内容所作的归纳、命名或定位，原文无对应单句；不冒充来源陈述。
+  institutions/tipografia-paulista.md#创作过程/印制:
+    kind: editorial_judgment
+    reason: 该字段是本卡按本章内容所作的归纳、命名或定位，原文无对应单句；不冒充来源陈述。
+  institutions/weiszflog-company.md#创作过程/月刊:
+    kind: editorial_judgment
+    reason: 该字段是本卡按本章内容所作的归纳、命名或定位，原文无对应单句；不冒充来源陈述。
+  institutions/weiszflog-company.md#创作过程/包装:
+    kind: editorial_judgment
+    reason: 该字段是本卡按本章内容所作的归纳、命名或定位，原文无对应单句；不冒充来源陈述。
+  institutions/liceu-print-shop.md#创作过程/使用:
+    kind: editorial_judgment
+    reason: 该字段是本卡按本章内容所作的归纳、命名或定位，原文无对应单句；不冒充来源陈述。
+  persons/cavalcanti-beardsley.md#创作过程/扉页:
+    kind: editorial_judgment
+    reason: 该字段是本卡按本章内容所作的归纳、命名或定位，原文无对应单句；不冒充来源陈述。
+  persons/cavalcanti-beardsley.md#创作过程/插画:
+    kind: editorial_judgment
+    reason: 该字段是本卡按本章内容所作的归纳、命名或定位，原文无对应单句；不冒充来源陈述。
+  works/cacau-cover.md#创作过程/作者:
+    kind: editorial_judgment
+    reason: 该字段是本卡按本章内容所作的归纳、命名或定位，原文无对应单句；不冒充来源陈述。
+  terms/modernist-book-covers.md#创作过程/戏剧:
+    kind: editorial_judgment
+    reason: 该字段是本卡按本章内容所作的归纳、命名或定位，原文无对应单句；不冒充来源陈述。
+  works/fantoches-design.md#创作过程/范围:
+    kind: editorial_judgment
+    reason: 该字段是本卡按本章内容所作的归纳、命名或定位，原文无对应单句；不冒充来源陈述。
+  works/fantoches-design.md#创作过程/例证:
+    kind: editorial_judgment
+    reason: 该字段是本卡按本章内容所作的归纳、命名或定位，原文无对应单句；不冒充来源陈述。
+  publications/kosmos-art-nouveau.md#创作过程/刊物:
+    kind: editorial_judgment
+    reason: 该字段是本卡按本章内容所作的归纳、命名或定位，原文无对应单句；不冒充来源陈述。
+  terms/a-maca-covers.md#创作过程/不满:
+    kind: editorial_judgment
+    reason: 该字段是本卡按本章内容所作的归纳、命名或定位，原文无对应单句；不冒充来源陈述。
+  terms/french-american-advertising.md#创作过程/美国:
+    kind: editorial_judgment
+    reason: 该字段是本卡按本章内容所作的归纳、命名或定位，原文无对应单句；不冒充来源陈述。
+  terms/french-american-advertising.md#创作过程/形式:
+    kind: editorial_judgment
+    reason: 该字段是本卡按本章内容所作的归纳、命名或定位，原文无对应单句；不冒充来源陈述。
+  terms/outdoor-advertising-pioneers.md#创作过程/身份:
+    kind: editorial_judgment
+    reason: 该字段是本卡按本章内容所作的归纳、命名或定位，原文无对应单句；不冒充来源陈述。
+  events/modern-art-exhibition-1928.md#创作过程/规模:
+    kind: editorial_judgment
+    reason: 该字段是本卡按本章内容所作的归纳、命名或定位，原文无对应单句；不冒充来源陈述。
+  institutions/practical-equipment-ltd.md#创作过程/生产线:
+    kind: editorial_judgment
+    reason: 该字段是本卡按本章内容所作的归纳、命名或定位，原文无对应单句；不冒充来源陈述。
+  persons/william-morris-motors.md#创作过程/转行:
+    kind: editorial_judgment
+    reason: 该字段是本卡按本章内容所作的归纳、命名或定位，原文无对应单句；不冒充来源陈述。
+  persons/william-morris-motors.md#创作过程/成就:
+    kind: editorial_judgment
+    reason: 该字段是本卡按本章内容所作的归纳、命名或定位，原文无对应单句；不冒充来源陈述。
+  works/morris-cowley.md#评价与研究/定位:
+    kind: editorial_judgment
+    reason: 该字段是本卡按本章内容所作的归纳、命名或定位，原文无对应单句；不冒充来源陈述。
+  works/morris-minor.md#创作过程/失败原因:
+    kind: editorial_judgment
+    reason: 该字段是本卡按本章内容所作的归纳、命名或定位，原文无对应单句；不冒充来源陈述。
+  institutions/monotype-corporation.md#创作过程/字体:
+    kind: editorial_judgment
+    reason: 该字段是本卡按本章内容所作的归纳、命名或定位，原文无对应单句；不冒充来源陈述。
+  persons/em-mcknight-kauffer-uk.md#创作过程/地铁:
+    kind: editorial_judgment
+    reason: 该字段是本卡按本章内容所作的归纳、命名或定位，原文无对应单句；不冒充来源陈述。
+  events/central-eastern-europe-after-wwi.md#评价与研究/定位:
+    kind: editorial_judgment
+    reason: 该字段是本卡按本章内容所作的归纳、命名或定位，原文无对应单句；不冒充来源陈述。
+  terms/czech-functionalism.md#创作过程/领域:
+    kind: editorial_judgment
+    reason: 该字段是本卡按本章内容所作的归纳、命名或定位，原文无对应单句；不冒充来源陈述。
+  institutions/krasna-jizba.md#创作过程/定位:
+    kind: editorial_judgment
+    reason: 该字段是本卡按本章内容所作的归纳、命名或定位，原文无对应单句；不冒充来源陈述。
+  institutions/bata-shoe-works.md#创作过程/定价:
+    kind: editorial_judgment
+    reason: 该字段是本卡按本章内容所作的归纳、命名或定位，原文无对应单句；不冒充来源陈述。
+  institutions/bratislava-school-of-applied-arts.md#创作过程/背景:
+    kind: editorial_judgment
+    reason: 该字段是本卡按本章内容所作的归纳、命名或定位，原文无对应单句；不冒充来源陈述。
+  works/preissig-antikva.md#创作过程/意义:
+    kind: editorial_judgment
+    reason: 该字段是本卡按本章内容所作的归纳、命名或定位，原文无对应单句；不冒充来源陈述。
+  persons/josef-capek.md#创作过程/书皮:
+    kind: editorial_judgment
+    reason: 该字段是本卡按本章内容所作的归纳、命名或定位，原文无对应单句；不冒充来源陈述。
+  persons/josef-capek.md#创作过程/兄弟:
+    kind: editorial_judgment
+    reason: 该字段是本卡按本章内容所作的归纳、命名或定位，原文无对应单句；不冒充来源陈述。
+  terms/artificialism.md#创作过程/代表:
+    kind: editorial_judgment
+    reason: 该字段是本卡按本章内容所作的归纳、命名或定位，原文无对应单句；不冒充来源陈述。
+  institutions/prague-surrealist-group.md#创作过程/活动:
+    kind: editorial_judgment
+    reason: 该字段是本卡按本章内容所作的归纳、命名或定位，原文无对应单句；不冒充来源陈述。
+  publications/fotografie-vidi-povrch.md#创作过程/相关:
+    kind: editorial_judgment
+    reason: 该字段是本卡按本章内容所作的归纳、命名或定位，原文无对应单句；不冒充来源陈述。
+  events/barbican-exhibition.md#创作过程/住宅:
+    kind: editorial_judgment
+    reason: 该字段是本卡按本章内容所作的归纳、命名或定位，原文无对应单句；不冒充来源陈述。
+  works/nejmensi-dum.md#创作过程/意义:
+    kind: editorial_judgment
+    reason: 该字段是本卡按本章内容所作的归纳、命名或定位，原文无对应单句；不冒充来源陈述。
+  terms/sutnar-dp-books.md#创作过程/委托:
+    kind: editorial_judgment
+    reason: 该字段是本卡按本章内容所作的归纳、命名或定位，原文无对应单句；不冒充来源陈述。
+  persons/john-heartfield-prague.md#创作过程/影响:
+    kind: editorial_judgment
+    reason: 该字段是本卡按本章内容所作的归纳、命名或定位，原文无对应单句；不冒充来源陈述。
+  works/czajkowski-ministry-interior.md#创作过程/代表项目:
+    kind: editorial_judgment
+    reason: 该字段是本卡按本章内容所作的归纳、命名或定位，原文无对应单句；不冒充来源陈述。
+  terms/stszewski-wzmacniacz.md#创作过程/活动:
+    kind: editorial_judgment
+    reason: 该字段是本卡按本章内容所作的归纳、命名或定位，原文无对应单句；不冒充来源陈述。
+  terms/polish-art-poster-origin.md#创作过程/代表:
+    kind: editorial_judgment
+    reason: 该字段是本卡按本章内容所作的归纳、命名或定位，原文无对应单句；不冒充来源陈述。
+  persons/kaminski-bartlomiejczyk.md#创作过程/局限:
+    kind: editorial_judgment
+    reason: 该字段是本卡按本章内容所作的归纳、命名或定位，原文无对应单句；不冒充来源陈述。
+  institutions/mewa-studio.md#创作过程/背景:
+    kind: editorial_judgment
+    reason: 该字段是本卡按本章内容所作的归纳、命名或定位，原文无对应单句；不冒充来源陈述。
+  works/antykwa-poltawskiego.md#创作过程/评价:
+    kind: editorial_judgment
+    reason: 该字段是本卡按本章内容所作的归纳、命名或定位，原文无对应单句；不冒充来源陈述。
+  institutions/thonet.md#创作过程/集团:
+    kind: editorial_judgment
+    reason: 该字段是本卡按本章内容所作的归纳、命名或定位，原文无对应单句；不冒充来源陈述。
+  persons/josef-binder.md#创作过程/影响:
+    kind: editorial_judgment
+    reason: 该字段是本卡按本章内容所作的归纳、命名或定位，原文无对应单句；不冒充来源陈述。
+  terms/cs-postal-vehicles.md#创作过程/地位:
+    kind: editorial_judgment
+    reason: 该字段是本卡按本章内容所作的归纳、命名或定位，原文无对应单句；不冒充来源陈述。
+  persons/lajos-kozma.md#创作过程/制造联盟:
+    kind: editorial_judgment
+    reason: 该字段是本卡按本章内容所作的归纳、命名或定位，原文无对应单句；不冒充来源陈述。
+  institutions/hungarian-werkbund.md#创作过程/评价:
+    kind: editorial_judgment
+    reason: 该字段是本卡按本章内容所作的归纳、命名或定位，原文无对应单句；不冒充来源陈述。
+  institutions/orion-radio.md#创作过程/需求:
+    kind: editorial_judgment
+    reason: 该字段是本卡按本章内容所作的归纳、命名或定位，原文无对应单句；不冒充来源陈述。
+  terms/zenitism-manifesto.md#创作过程/主张:
+    kind: editorial_judgment
+    reason: 该字段是本卡按本章内容所作的归纳、命名或定位，原文无对应单句；不冒充来源陈述。
+  institutions/atelier-three.md#创作过程/贝尔格莱德:
+    kind: editorial_judgment
+    reason: 该字段是本卡按本章内容所作的归纳、命名或定位，原文无对应单句；不冒充来源陈述。
+  publications/tank-journal.md#创作过程/结局:
+    kind: editorial_judgment
+    reason: 该字段是本卡按本章内容所作的归纳、命名或定位，原文无对应单句；不冒充来源陈述。
+  terms/romanian-avant-garde-limits.md#创作过程/结果:
+    kind: editorial_judgment
+    reason: 该字段是本卡按本章内容所作的归纳、命名或定位，原文无对应单句；不冒充来源陈述。
+  persons/hans-polzig.md#评价与研究/定位:
+    kind: editorial_judgment
+    reason: 该字段是本卡按本章内容所作的归纳、命名或定位，原文无对应单句；不冒充来源陈述。
+  persons/hannah-hoch.md#评价与研究/定位:
+    kind: editorial_judgment
+    reason: 该字段是本卡按本章内容所作的归纳、命名或定位，原文无对应单句；不冒充来源陈述。
+  persons/paul-klee.md#创作过程/影响:
+    kind: editorial_judgment
+    reason: 该字段是本卡按本章内容所作的归纳、命名或定位，原文无对应单句；不冒充来源陈述。
+  events/bauhaus-1923-exhibition.md#评价与研究/定位:
+    kind: editorial_judgment
+    reason: 该字段是本卡按本章内容所作的归纳、命名或定位，原文无对应单句；不冒充来源陈述。
+  works/bauhaus-dessau-building.md#创作过程/理念:
+    kind: editorial_judgment
+    reason: 该字段是本卡按本章内容所作的归纳、命名或定位，原文无对应单句；不冒充来源陈述。
+  institutions/riemann-school.md#创作过程/课程:
+    kind: editorial_judgment
+    reason: 该字段是本卡按本章内容所作的归纳、命名或定位，原文无对应单句；不冒充来源陈述。
+  works/cantilever-chair-mies.md#创作过程/理念:
+    kind: editorial_judgment
+    reason: 该字段是本卡按本章内容所作的归纳、命名或定位，原文无对应单句；不冒充来源陈述。
+  works/cesca-chair.md#创作过程/理念:
+    kind: editorial_judgment
+    reason: 该字段是本卡按本章内容所作的归纳、命名或定位，原文无对应单句；不冒充来源陈述。
+  institutions/tonet.md#创作过程/地位:
+    kind: editorial_judgment
+    reason: 该字段是本卡按本章内容所作的归纳、命名或定位，原文无对应单句；不冒充来源陈述。
+  terms/din-standard.md#评价与研究/定位:
+    kind: editorial_judgment
+    reason: 该字段是本卡按本章内容所作的归纳、命名或定位，原文无对应单句；不冒充来源陈述。
+  terms/new-typography.md#创作过程/著作:
+    kind: editorial_judgment
+    reason: 该字段是本卡按本章内容所作的归纳、命名或定位，原文无对应单句；不冒充来源陈述。
+  works/leica-camera.md#创作过程/影响:
+    kind: editorial_judgment
+    reason: 该字段是本卡按本章内容所作的归纳、命名或定位，原文无对应单句；不冒充来源陈述。
+  terms/choose-chilean-products.md#创作过程/标签:
+    kind: editorial_judgment
+    reason: 该字段是本卡按本章内容所作的归纳、命名或定位，原文无对应单句；不冒充来源陈述。
+  terms/industrial-arts-reform-1927.md#创作过程/课程:
+    kind: editorial_judgment
+    reason: 该字段是本卡按本章内容所作的归纳、命名或定位，原文无对应单句；不冒充来源陈述。
+  persons/gustavo-carrasco.md#创作过程/学习:
+    kind: editorial_judgment
+    reason: 该字段是本卡按本章内容所作的归纳、命名或定位，原文无对应单句；不冒充来源陈述。
+  persons/gustavo-carrasco.md#创作过程/工作:
+    kind: editorial_judgment
+    reason: 该字段是本卡按本章内容所作的归纳、命名或定位，原文无对应单句；不冒充来源陈述。
+  terms/foreign-ads-in-chile.md#创作过程/创作:
+    kind: editorial_judgment
+    reason: 该字段是本卡按本章内容所作的归纳、命名或定位，原文无对应单句；不冒充来源陈述。
+  terms/chilean-poster-designers-1930s.md#创作过程/平面:
+    kind: editorial_judgment
+    reason: 该字段是本卡按本章内容所作的归纳、命名或定位，原文无对应单句；不冒充来源陈述。
+  terms/poster-commissions.md#创作过程/城市:
+    kind: editorial_judgment
+    reason: 该字段是本卡按本章内容所作的归纳、命名或定位，原文无对应单句；不冒充来源陈述。
+  terms/poster-commissions.md#创作过程/企业:
+    kind: editorial_judgment
+    reason: 该字段是本卡按本章内容所作的归纳、命名或定位，原文无对应单句；不冒充来源陈述。
+  terms/leftist-poster-artists.md#创作过程/气氛:
+    kind: editorial_judgment
+    reason: 该字段是本卡按本章内容所作的归纳、命名或定位，原文无对应单句；不冒充来源陈述。
+  works/colectivo-bus.md#创作过程/设计:
+    kind: editorial_judgment
+    reason: 该字段是本卡按本章内容所作的归纳、命名或定位，原文无对应单句；不冒充来源陈述。
+  institutions/hogar-obrero-cooperativa.md#创作过程/住房:
+    kind: editorial_judgment
+    reason: 该字段是本卡按本章内容所作的归纳、命名或定位，原文无对应单句；不冒充来源陈述。
+  terms/plus-ultra-fray-mocho.md#创作过程/互补:
+    kind: editorial_judgment
+    reason: 该字段是本卡按本章内容所作的归纳、命名或定位，原文无对应单句；不冒充来源陈述。
+  institutions/boedo-claridad-publishing.md#创作过程/延续:
+    kind: editorial_judgment
+    reason: 该字段是本卡按本章内容所作的归纳、命名或定位，原文无对应单句；不冒充来源陈述。
+  terms/bogota-medellin-workshops.md#创作过程/手工:
+    kind: editorial_judgment
+    reason: 该字段是本卡按本章内容所作的归纳、命名或定位，原文无对应单句；不冒充来源陈述。
+  terms/colombia-import-substitution.md#创作过程/剧烈:
+    kind: editorial_judgment
+    reason: 该字段是本卡按本章内容所作的归纳、命名或定位，原文无对应单句；不冒充来源陈述。
+  institutions/coltabaco-art-direction.md#创作过程/总监:
+    kind: editorial_judgment
+    reason: 该字段是本卡按本章内容所作的归纳、命名或定位，原文无对应单句；不冒充来源陈述。
+  works/pielroja-cigarette-packaging.md#创作过程/传播:
+    kind: editorial_judgment
+    reason: 该字段是本卡按本章内容所作的归纳、命名或定位，原文无对应单句；不冒充来源陈述。
+  persons/medina-modern-style.md#创作过程/后续:
+    kind: editorial_judgment
+    reason: 该字段是本卡按本章内容所作的归纳、命名或定位，原文无对应单句；不冒充来源陈述。
+  events/bolivarian-games-posters.md#创作过程/范围:
+    kind: editorial_judgment
+    reason: 该字段是本卡按本章内容所作的归纳、命名或定位，原文无对应单句；不冒充来源陈述。
+  persons/trujillo-editorial-design.md#创作过程/儿童:
+    kind: editorial_judgment
+    reason: 该字段是本卡按本章内容所作的归纳、命名或定位，原文无对应单句；不冒充来源陈述。
+  publications/martinez-vida-magazine.md#创作过程/线条:
+    kind: editorial_judgment
+    reason: 该字段是本卡按本章内容所作的归纳、命名或定位，原文无对应单句；不冒充来源陈述。
+  institutions/caracas-art-school-restructure.md#创作过程/命名:
+    kind: editorial_judgment
+    reason: 该字段是本卡按本章内容所作的归纳、命名或定位，原文无对应单句；不冒充来源陈述。
+  procedures/venezuela-applied-arts-workshops.md#创作过程/工作室:
+    kind: editorial_judgment
+    reason: 该字段是本卡按本章内容所作的归纳、命名或定位，原文无对应单句；不冒充来源陈述。
+  institutions/tipografia-vargas.md#创作过程/集团:
+    kind: editorial_judgment
+    reason: 该字段是本卡按本章内容所作的归纳、命名或定位，原文无对应单句；不冒充来源陈述。
+  events/figari-rationalist-critique.md#创作过程/指责:
+    kind: editorial_judgment
+    reason: 该字段是本卡按本章内容所作的归纳、命名或定位，原文无对应单句；不冒充来源陈述。
+  institutions/uruguay-three-industrial-schools.md#创作过程/女校:
+    kind: editorial_judgment
+    reason: 该字段是本卡按本章内容所作的归纳、命名或定位，原文无对应单句；不冒充来源陈述。
+  terms/uruguay-literary-magazines.md#创作过程/封面:
+    kind: editorial_judgment
+    reason: 该字段是本卡按本章内容所作的归纳、命名或定位，原文无对应单句；不冒充来源陈述。
+  persons/torres-garcia-constructive-books.md#创作过程/团体:
+    kind: editorial_judgment
+    reason: 该字段是本卡按本章内容所作的归纳、命名或定位，原文无对应单句；不冒充来源陈述。
+  persons/canadian-aviation-pioneers.md#创作过程/特恩布尔:
+    kind: editorial_judgment
+    reason: 该字段是本卡按本章内容所作的归纳、命名或定位，原文无对应单句；不冒充来源陈述。
+  persons/canadian-aviation-pioneers.md#创作过程/贝尔:
+    kind: editorial_judgment
+    reason: 该字段是本卡按本章内容所作的归纳、命名或定位，原文无对应单句；不冒充来源陈述。
+  institutions/australian-radio-manufacturers.md#创作过程/其他:
+    kind: editorial_judgment
+    reason: 该字段是本卡按本章内容所作的归纳、命名或定位，原文无对应单句；不冒充来源陈述。
+  publications/siam-womens-magazines.md#创作过程/立宪:
+    kind: editorial_judgment
+    reason: 该字段是本卡按本章内容所作的归纳、命名或定位，原文无对应单句；不冒充来源陈述。
+precedents:
+- case: 由上一条推得（如「择偶说」）
+  verdict: 来源未直陈，claim_scope=interpretive_claim，且判读 outcome=partial
+  reason: 推得的内容不能冒充来源结论；它支持「有此推论」，不支持「此说成立」
+- case: 本章未记（如「未给收藏机构、编号与尺寸」）
+  verdict: 属否定式记载，需要一个可回访的「未记载」证据（原文章节内确无）
+  handling: 暂标 unverified，不假装有证据
+- case: 图注（如「阿舍利手斧，公元前500,000至公元前300,000年间」）
+  verdict: basic_fact，来源是图注而非正文，source_span 写图号 + 行号
+- case: 原文名与通译不一致（Thomsen）
+  verdict: entity_identity_only；异写说明本身是编纂判断，不单独计证据
+open_questions:
+- id: Q17
+  question: 一个字段行内含两个互不支持的断言（如「用途属推测；多用说为伐木、切肉、刮皮」）时，是否必须拆成 .2？
+  default: 暂不强制拆，按 partial 计
+  status: decided
+  decision: 默认不拆。但当同一字段内混有「事实断言 + 推测断言」时必须拆，因为一条证据只能有一个 claim_scope，混记会让推测借事实的名义过关。
+  basis: partial 已能表达「只支持一部分」，但粒度不能替代表述性质。手斧卡「择偶说」即此类：原写「由上一条推得」，实为原文 L46 直陈的推测，已改。
+  decided_at: 2026-12-02
+  decided_by: run-2026-12-02
+- id: Q18
+  question: 「本章未记载 X」这类否定式字段，是否允许以「全章无此内容」作为证据行？
+  default: 不允许，先留 unverified，等有了全文检索式核验再定
+  status: decided
+  decision: 不允许。否定式字段登记为 declared_absent（kind=declared_absent），不给证据行。全文检索也不能改变这一点。
+  basis: 检索只能证明「我没找到」，不能证明「原文没有」。本章 22 个未载字段全部按此处理，无一造「全章无」证据行。
+  decided_at: 2026-12-02
+  decided_by: run-2026-12-02
+- id: Q19
+  question: 图注算不算独立证据（同一图的正文描述与图注是否同一证据）？
+  default: 算同一来源的不同位置，independence_group 不变，不构成第二来源
+  status: decided
+  decision: 图注不算第二来源，independence_group 不变；但图注与正文口径冲突时，两处都进 claim_ids 并列记。
+  basis: 同一本书的正文与图注出自同一编者，不构成独立性。阿舍利卡实证：正文「170 万年前开始传播」vs 图1.02 注「公元前 500,000–300,000 年」，按「规则与例外/年代口径」并列，未替原文调和。
+  decided_at: 2026-12-02
+  decided_by: run-2026-12-02

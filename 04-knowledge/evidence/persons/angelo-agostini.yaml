@@ -1,0 +1,46 @@
+# 证据表 · angelo-agostini
+# 生成：scripts/build_evidence.py（evidence_id / source_id / source_span / original_quote 不要手改）
+# 手填：field =「<字段组>/<项目>」，claim_scope = 五级之一
+# 空 field 或空 claim_scope 视为未登记，check_evidence.py 报 E。
+schema_version: 1
+kind: evidence-table
+ku_id: persons/angelo-agostini.md
+ku_type: person
+doc_id: ch15-other-industrialization
+independence_group: book_ch15-other-industrialization
+evidence:
+- evidence_id: evd-angelo-agostini-001
+  field: 题名/中文名
+  source_id: ch15-other-industrialization
+  source_span: L244
+  original_quote: 这些刊物的主要竞争者是漫画家、记者和编辑安吉洛·阿格斯蒂尼（Ángelo Agostini, 1843—1910年）创办于1876年的《图画评论》（Revista Ilustrada）。
+  claim_scope: basic_fact
+  accessed_date: null
+- evidence_id: evd-angelo-agostini-002
+  field: 基本信息/移居
+  source_id: ch15-other-industrialization
+  source_span: L244
+  original_quote: 阿格斯蒂尼生于意大利，孩提时来到巴西。
+  claim_scope: basic_fact
+  accessed_date: null
+- evidence_id: evd-angelo-agostini-003
+  field: 创作过程/系列故事
+  source_id: ch15-other-industrialization
+  source_span: L244
+  original_quote: 在最后这份刊物上，他发表了一则带有系列形象的故事——As Aventuras de Nhô Quim，这是同名连环画的早期版本。
+  claim_scope: basic_fact
+  accessed_date: null
+- evidence_id: evd-angelo-agostini-004
+  field: 创作过程/图说
+  source_id: ch15-other-industrialization
+  source_span: L244
+  original_quote: 这个故事表现了城乡文化的差别，带有政治评论，由于采取图说的形式，许多不识字的人也能看得懂。
+  claim_scope: basic_fact
+  accessed_date: null
+- evidence_id: evd-angelo-agostini-005
+  field: 创作过程/图画评论
+  source_id: ch15-other-industrialization
+  source_span: L244
+  original_quote: 《图画评论》一共发行了20年，而阿格斯蒂尼一直是它的编辑。
+  claim_scope: source_claim
+  accessed_date: null

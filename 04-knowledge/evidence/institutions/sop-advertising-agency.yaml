@@ -1,0 +1,32 @@
+# 证据表 · sop-advertising-agency
+# 生成：scripts/build_evidence.py（evidence_id / source_id / source_span / original_quote 不要手改）
+# 手填：field =「<字段组>/<项目>」，claim_scope = 五级之一
+# 空 field 或空 claim_scope 视为未登记，check_evidence.py 报 E。
+schema_version: 1
+kind: evidence-table
+ku_id: institutions/sop-advertising-agency.md
+ku_type: institution
+doc_id: ch32-middle-east
+independence_group: book_ch32-middle-east
+evidence:
+- evidence_id: evd-sop-advertising-agency-001
+  field: 创作过程/成立
+  source_id: ch32-middle-east
+  source_span: L284
+  original_quote: 开罗历史最悠久的广告代理商成立于1906年，即“东方广告社团”（the Société Orientale de Publicité, SOP）。
+  claim_scope: basic_fact
+  accessed_date: null
+- evidence_id: evd-sop-advertising-agency-002
+  field: 创作过程/业务
+  source_id: ch32-middle-east
+  source_span: L289
+  original_quote: 到1939年，SOP已涉及报纸发行（自有几份英语与法语版日报）、印刷设备、户外广告等业务。
+  claim_scope: basic_fact
+  accessed_date: null
+- evidence_id: evd-sop-advertising-agency-003
+  field: 创作过程/自有
+  source_id: ch32-middle-east
+  source_span: L289
+  original_quote: 《金字塔报》（al-Ahram）和《新月》（al-Hilal）杂志等一些主要出版物也拥有他们自己的广告公司。
+  claim_scope: basic_fact
+  accessed_date: null

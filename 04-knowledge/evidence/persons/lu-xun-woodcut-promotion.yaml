@@ -1,0 +1,32 @@
+# 证据表 · lu-xun-woodcut-promotion
+# 生成：scripts/build_evidence.py（evidence_id / source_id / source_span / original_quote 不要手改）
+# 手填：field =「<字段组>/<项目>」，claim_scope = 五级之一
+# 空 field 或空 claim_scope 视为未登记，check_evidence.py 报 E。
+schema_version: 1
+kind: evidence-table
+ku_id: persons/lu-xun-woodcut-promotion.md
+ku_type: person
+doc_id: ch35-asia-china-siam
+independence_group: book_ch35-asia-china-siam
+evidence:
+- evidence_id: evd-lu-xun-woodcut-promotion-001
+  field: 创作过程/收藏
+  source_id: ch35-asia-china-siam
+  source_span: L318
+  original_quote: 1927年，由蔡元培主管的教育部向鲁迅提供了资金支持，他开始大量收藏欧洲、美国及俄罗斯的版画，并于1928年年底出版了五册国外木刻集，其中一册为苏联专辑。
+  claim_scope: basic_fact
+  accessed_date: null
+- evidence_id: evd-lu-xun-woodcut-promotion-002
+  field: 创作过程/媒介
+  source_id: ch35-asia-china-siam
+  source_span: L318
+  original_quote: 通过数次展览和为年轻中国艺术家创办的版画工作室的成立，鲁迅所倡导的木刻版画成为了描绘社会生活和传输政治主题的理想媒介。
+  claim_scope: basic_fact
+  accessed_date: null
+- evidence_id: evd-lu-xun-woodcut-promotion-003
+  field: 创作过程/先例
+  source_id: ch35-asia-china-siam
+  source_span: L318
+  original_quote: 事实上，李叔同（Li Shutong，生卒不详，译者注：李叔同生卒年为1880—1942，作者在前文已有提及，此处可能是笔误）早在20多年前便首先将木刻版画发展为现代艺术的形式，不过他并未像鲁迅那样将版画视作政治媒介。
+  claim_scope: basic_fact
+  accessed_date: null

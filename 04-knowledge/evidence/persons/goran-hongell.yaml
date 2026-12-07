@@ -1,0 +1,39 @@
+# 证据表 · goran-hongell
+# 生成：scripts/build_evidence.py（evidence_id / source_id / source_span / original_quote 不要手改）
+# 手填：field =「<字段组>/<项目>」，claim_scope = 五级之一
+# 空 field 或空 claim_scope 视为未登记，check_evidence.py 报 E。
+schema_version: 1
+kind: evidence-table
+ku_id: persons/goran-hongell.md
+ku_type: person
+doc_id: ch26-scandinavia
+independence_group: book_ch26-scandinavia
+evidence:
+- evidence_id: evd-goran-hongell-001
+  field: 基本信息/身份
+  source_id: ch26-scandinavia
+  source_span: L225
+  original_quote: 格伦·洪格尔（Goran Hongell, 1902—1973）作为一名在工业艺术中心学校训练有素的装饰艺术家，于1932年被卡尔胡拉公司聘用为兼职艺术顾问。
+  claim_scope: basic_fact
+  accessed_date: null
+- evidence_id: evd-goran-hongell-002
+  field: 创作过程/任职
+  source_id: ch26-scandinavia
+  source_span: L225
+  original_quote: 在加入卡尔胡拉后，洪格尔仍旧为公司及伊塔拉公司执行了多年的设计任务。
+  claim_scope: basic_fact
+  accessed_date: null
+- evidence_id: evd-goran-hongell-003
+  field: 创作过程/作品
+  source_id: ch26-scandinavia
+  source_span: L229
+  original_quote: 然而卡尔胡拉-伊塔拉公司在1938年推出了格伦·洪格尔的压制 玻璃丝绸（Silko），包括一系列的玻璃杯、瓶樽、盘子和碗。
+  claim_scope: basic_fact
+  accessed_date: null
+- evidence_id: evd-goran-hongell-004
+  field: 创作过程/作品
+  source_id: ch26-scandinavia
+  source_span: L229
+  original_quote: 这一成果肯定是由4年前投入市场的艾诺·阿尔托的波纹状玻璃器皿的成功产生的。
+  claim_scope: basic_fact
+  accessed_date: null

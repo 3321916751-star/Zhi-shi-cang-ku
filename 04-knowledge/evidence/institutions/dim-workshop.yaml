@@ -1,0 +1,25 @@
+# 证据表 · dim-workshop
+# 生成：scripts/build_evidence.py（evidence_id / source_id / source_span / original_quote 不要手改）
+# 手填：field =「<字段组>/<项目>」，claim_scope = 五级之一
+# 空 field 或空 claim_scope 视为未登记，check_evidence.py 报 E。
+schema_version: 1
+kind: evidence-table
+ku_id: institutions/dim-workshop.md
+ku_type: institution
+doc_id: ch22-france
+independence_group: book_ch22-france
+evidence:
+- evidence_id: evd-dim-workshop-001
+  field: 创作过程/业务
+  source_id: ch22-france
+  source_span: L18
+  original_quote: D.I.M.承接许多类型的设计委托，从家具、灯具到纺织品和地毯。
+  claim_scope: basic_fact
+  accessed_date: null
+- evidence_id: evd-dim-workshop-002
+  field: 创作过程/飞机内饰
+  source_id: ch22-france
+  source_span: L18
+  original_quote: 这家公司是第一批设计飞机内饰的公司之一，他们还设计了安装在1931年“大西洋航线”上的金属和木质家具。
+  claim_scope: basic_fact
+  accessed_date: null

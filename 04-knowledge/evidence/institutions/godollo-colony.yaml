@@ -1,0 +1,39 @@
+# 证据表 · godollo-colony
+# 生成：scripts/build_evidence.py（evidence_id / source_id / source_span / original_quote 不要手改）
+# 手填：field =「<字段组>/<项目>」，claim_scope = 五级之一
+# 空 field 或空 claim_scope 视为未登记，check_evidence.py 报 E。
+schema_version: 1
+kind: evidence-table
+ku_id: institutions/godollo-colony.md
+ku_type: institution
+doc_id: ch12-art-nouveau
+independence_group: book_ch12-art-nouveau
+evidence:
+- evidence_id: evd-godollo-colony-001
+  field: 题名/中文名
+  source_id: ch12-art-nouveau
+  source_span: L543
+  original_quote: 拉斯金和莫里斯最强有力的追随者是艺术家阿拉达·克洛索夫-克里奇（Aladár Körösföi-Kriesch, 1863—1920年）——一个位于离布达佩斯不远的葛德乐（Gödöllő）市，大约成立于1901年的艺术家聚居地创办人和领导者。
+  claim_scope: basic_fact
+  accessed_date: null
+- evidence_id: evd-godollo-colony-002
+  field: 创作过程/理念
+  source_id: ch12-art-nouveau
+  source_span: L545
+  original_quote: 受拉斯金和莫里斯写作以及俄罗斯作家列夫·托尔斯泰(Leo Tolstoy)对农民的理想主义的启发，葛德乐的艺术家寻求雇佣手工艺人，将其作为一种创造融洽的精神社区的方式。
+  claim_scope: basic_fact
+  accessed_date: null
+- evidence_id: evd-godollo-colony-003
+  field: 创作过程/产品
+  source_id: ch12-art-nouveau
+  source_span: L545
+  original_quote: 他们所生产出来的作品有挂毯、地毯、陶瓷、玻璃、金属制品、书籍装帧和工人公寓用的标准化家具。
+  claim_scope: basic_fact
+  accessed_date: null
+- evidence_id: evd-godollo-colony-004
+  field: 创作过程/编织工作室
+  source_id: ch12-art-nouveau
+  source_span: L545
+  original_quote: 到1906年，它已经雇用了40到50名当地女孩生产墙帷和由艺术家改造过的民间风格地毯。
+  claim_scope: basic_fact
+  accessed_date: null

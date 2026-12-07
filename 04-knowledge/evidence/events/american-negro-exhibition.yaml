@@ -1,0 +1,25 @@
+# 证据表 · american-negro-exhibition
+# 生成：scripts/build_evidence.py（evidence_id / source_id / source_span / original_quote 不要手改）
+# 手填：field =「<字段组>/<项目>」，claim_scope = 五级之一
+# 空 field 或空 claim_scope 视为未登记，check_evidence.py 报 E。
+schema_version: 1
+kind: evidence-table
+ku_id: events/american-negro-exhibition.md
+ku_type: event
+doc_id: ch28-united-states
+independence_group: book_ch28-united-states
+evidence:
+- evidence_id: evd-american-negro-exhibition-001
+  field: 创作过程/同期
+  source_id: ch28-united-states
+  source_span: L760
+  original_quote: 历史学家克利斯多夫·里德详尽描述了“非洲和美国黑人展”上展示的黑人成就，这个展览于1933年5月与“世纪进程展”同时在芝加哥南部举办。
+  claim_scope: basic_fact
+  accessed_date: null
+- evidence_id: evd-american-negro-exhibition-002
+  field: 创作过程/内容
+  source_id: ch28-united-states
+  source_span: L760
+  original_quote: 在这个展览上，人们可以看到与非洲 古代艺术和建筑相关的展示,同时还有当代艺术、商品和黑人在科学、军队、职业和文化上的成就的编年史。
+  claim_scope: basic_fact
+  accessed_date: null

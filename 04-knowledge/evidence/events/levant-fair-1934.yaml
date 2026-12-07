@@ -1,0 +1,53 @@
+# 证据表 · levant-fair-1934
+# 生成：scripts/build_evidence.py（evidence_id / source_id / source_span / original_quote 不要手改）
+# 手填：field =「<字段组>/<项目>」，claim_scope = 五级之一
+# 空 field 或空 claim_scope 视为未登记，check_evidence.py 报 E。
+schema_version: 1
+kind: evidence-table
+ku_id: events/levant-fair-1934.md
+ku_type: event
+doc_id: ch32-middle-east
+independence_group: book_ch32-middle-east
+evidence:
+- evidence_id: evd-levant-fair-1934-001
+  field: 创作过程/里程碑
+  source_id: ch32-middle-east
+  source_span: L528
+  original_quote: 从设计方面看，1934年的黎凡特（Levant）展览会是一个里程碑事件。
+  claim_scope: basic_fact
+  accessed_date: null
+- evidence_id: evd-levant-fair-1934-002
+  field: 创作过程/规模
+  source_id: ch32-middle-east
+  source_span: L528
+  original_quote: 展览共包含了74个展馆，接待了超过60万观展人数——特拉维夫 市人口的6倍。
+  claim_scope: basic_fact
+  accessed_date: null
+- evidence_id: evd-levant-fair-1934-003
+  field: 创作过程/场地
+  source_id: ch32-middle-east
+  source_span: L528
+  original_quote: 展览召开的地址位于雅康河（the Yarkon River）与地中海之间的一个沙区，其中以白色调为主的长方形建筑散发着地中海的气息。
+  claim_scope: basic_fact
+  accessed_date: null
+- evidence_id: evd-levant-fair-1934-004
+  field: 创作过程/宗教
+  source_id: ch32-middle-east
+  source_span: L528
+  original_quote: 这次展览属于宗教事件，意在推广犹太人的产品。
+  claim_scope: basic_fact
+  accessed_date: null
+- evidence_id: evd-levant-fair-1934-005
+  field: 创作过程/排除
+  source_id: ch32-middle-east
+  source_span: L528
+  original_quote: 犹太族建筑师制定了该展会的计划并设计了展会的建筑，整个过程没有阿拉伯人参与其中。
+  claim_scope: basic_fact
+  accessed_date: null
+- evidence_id: evd-levant-fair-1934-006
+  field: 创作过程/抵制
+  source_id: ch32-middle-east
+  source_span: L528
+  original_quote: 最终，该区域的大部分阿拉伯人联合抵制这次展会（图32.24）。
+  claim_scope: basic_fact
+  accessed_date: null

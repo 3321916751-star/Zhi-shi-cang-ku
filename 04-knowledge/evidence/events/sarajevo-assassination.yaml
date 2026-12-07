@@ -1,0 +1,32 @@
+# 证据表 · sarajevo-assassination
+# 生成：scripts/build_evidence.py（evidence_id / source_id / source_span / original_quote 不要手改）
+# 手填：field =「<字段组>/<项目>」，claim_scope = 五级之一
+# 空 field 或空 claim_scope 视为未登记，check_evidence.py 报 E。
+schema_version: 1
+kind: evidence-table
+ku_id: events/sarajevo-assassination.md
+ku_type: event
+doc_id: ch19-first-world-war
+independence_group: book_ch19-first-world-war
+evidence:
+- evidence_id: evd-sarajevo-assassination-001
+  field: 创作过程/事件
+  source_id: ch19-first-world-war
+  source_span: L7
+  original_quote: 塞尔维亚民族主义者在萨拉热窝刺杀了奥匈帝国的王位继承人斐迪南大公。
+  claim_scope: basic_fact
+  accessed_date: null
+- evidence_id: evd-sarajevo-assassination-002
+  field: 创作过程/后果
+  source_id: ch19-first-world-war
+  source_span: L7
+  original_quote: 当时，欧洲充满了政治和经济竞争，而这些敌对行动在暗杀之后也迅速爆发。
+  claim_scope: basic_fact
+  accessed_date: null
+- evidence_id: evd-sarajevo-assassination-003
+  field: 创作过程/后果
+  source_id: ch19-first-world-war
+  source_span: L7
+  original_quote: 几个月内，欧洲的大部分国家，连同奥斯曼帝国和一些亚洲国家都在交战。
+  claim_scope: basic_fact
+  accessed_date: null

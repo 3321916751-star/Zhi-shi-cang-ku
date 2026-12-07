@@ -1,0 +1,32 @@
+# 证据表 · russian-samovar
+# 生成：scripts/build_evidence.py（evidence_id / source_id / source_span / original_quote 不要手改）
+# 手填：field =「<字段组>/<项目>」，claim_scope = 五级之一
+# 空 field 或空 claim_scope 视为未登记，check_evidence.py 报 E。
+schema_version: 1
+kind: evidence-table
+ku_id: works/russian-samovar.md
+ku_type: work
+doc_id: ch08-industrial-revolution
+independence_group: book_ch08-industrial-revolution
+evidence:
+- evidence_id: evd-russian-samovar-001
+  field: 基本信息/市场
+  source_id: ch08-industrial-revolution
+  source_span: L671
+  original_quote: 黄铜俄式茶壶是一件进入大众市场的产品。
+  claim_scope: basic_fact
+  accessed_date: null
+- evidence_id: evd-russian-samovar-002
+  field: 创作过程/形制
+  source_id: ch08-industrial-revolution
+  source_span: L671
+  original_quote: 传统茶壶是一种较大的金属瓮，常用黄铜制成， 版权信息：RIA Novosti/Alamy
+  claim_scope: basic_fact
+  accessed_date: null
+- evidence_id: evd-russian-samovar-003
+  field: 创作过程/加热
+  source_id: ch08-industrial-revolution
+  source_span: L680
+  original_quote: 底部有水龙头，并且在中间装金属管填满炭火或其他材料来加热容器内的水（图8.19）。
+  claim_scope: basic_fact
+  accessed_date: null

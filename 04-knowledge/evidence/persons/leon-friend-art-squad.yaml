@@ -1,0 +1,32 @@
+# 证据表 · leon-friend-art-squad
+# 生成：scripts/build_evidence.py（evidence_id / source_id / source_span / original_quote 不要手改）
+# 手填：field =「<字段组>/<项目>」，claim_scope = 五级之一
+# 空 field 或空 claim_scope 视为未登记，check_evidence.py 报 E。
+schema_version: 1
+kind: evidence-table
+ku_id: persons/leon-friend-art-squad.md
+ku_type: person
+doc_id: ch28-united-states
+independence_group: book_ch28-united-states
+evidence:
+- evidence_id: evd-leon-friend-art-squad-001
+  field: 创作过程/课程
+  source_id: ch28-united-states
+  source_span: L1078
+  original_quote: 在布鲁克林，阿伯拉罕·林肯高中的艺术系主任莱昂·福朗德（Leon Friend）通过一套特殊课程，向他的学生介绍现代平面设计，这套课程由一个叫作“艺术小组”（Art Squad）的设计俱乐部提供，它的成员为学校活动和出版社做平面设计项目。
+  claim_scope: basic_fact
+  accessed_date: null
+- evidence_id: evd-leon-friend-art-squad-002
+  field: 创作过程/学生
+  source_id: ch28-united-states
+  source_span: L1078
+  original_quote: 许多福朗德的学生后来都成为了著名设计师，最初包括阿历克斯·斯泰维斯（Alex Steinweiss）和吉恩·费德里克（Gene Federico），后来还有西摩·切瓦斯特（Seymour Chwast）和希拉·勒文特·德·布雷特维尔（Sheila Levrant de Bretteville）。
+  claim_scope: basic_fact
+  accessed_date: null
+- evidence_id: evd-leon-friend-art-squad-003
+  field: 创作过程/影响
+  source_id: ch28-united-states
+  source_span: L1078
+  original_quote: 斯泰维斯和费德里克都在20世纪30年代开始自己的职业生涯，属于美国青年设计师中强烈受到欧洲现代主义设计影响的一小群人。
+  claim_scope: basic_fact
+  accessed_date: null

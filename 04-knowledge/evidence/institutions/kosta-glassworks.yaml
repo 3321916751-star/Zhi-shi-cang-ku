@@ -1,0 +1,39 @@
+# 证据表 · kosta-glassworks
+# 生成：scripts/build_evidence.py（evidence_id / source_id / source_span / original_quote 不要手改）
+# 手填：field =「<字段组>/<项目>」，claim_scope = 五级之一
+# 空 field 或空 claim_scope 视为未登记，check_evidence.py 报 E。
+schema_version: 1
+kind: evidence-table
+ku_id: institutions/kosta-glassworks.md
+ku_type: institution
+doc_id: ch11-exhibitions-europe
+independence_group: book_ch11-exhibitions-europe
+evidence:
+- evidence_id: evd-kosta-glassworks-001
+  field: 创作过程/产品
+  source_id: ch11-exhibitions-europe
+  source_span: L318
+  original_quote: 早在1838年，瑞典玻璃公司科斯塔（Kosta）开始生产刻花玻璃，这种器型直到世纪末一直都占据着玻璃产品的主流。
+  claim_scope: basic_fact
+  accessed_date: null
+- evidence_id: evd-kosta-glassworks-002
+  field: 创作过程/规模
+  source_id: ch11-exhibitions-europe
+  source_span: L318
+  original_quote: 科斯塔是一家有着几百名雇员的大公司。
+  claim_scope: basic_fact
+  accessed_date: null
+- evidence_id: evd-kosta-glassworks-003
+  field: 创作过程/行业
+  source_id: ch11-exhibitions-europe
+  source_span: L318
+  original_quote: 在19世纪下半叶，70家玻璃企业在瑞典成立，超过一半的公司是在该国东南部的斯莫兰省（Smaland）。
+  claim_scope: basic_fact
+  accessed_date: null
+- evidence_id: evd-kosta-glassworks-004
+  field: 评价与研究/意义
+  source_id: ch11-exhibitions-europe
+  source_span: L318
+  original_quote: 他们以工业流程的方式生产模压 玻璃器，这满足了公众的日常需求。
+  claim_scope: source_claim
+  accessed_date: null

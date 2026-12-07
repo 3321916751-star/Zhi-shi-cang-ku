@@ -1,0 +1,32 @@
+# 证据表 · madras-aluminium-project
+# 生成：scripts/build_evidence.py（evidence_id / source_id / source_span / original_quote 不要手改）
+# 手填：field =「<字段组>/<项目>」，claim_scope = 五级之一
+# 空 field 或空 claim_scope 视为未登记，check_evidence.py 报 E。
+schema_version: 1
+kind: evidence-table
+ku_id: procedures/madras-aluminium-project.md
+ku_type: procedure
+doc_id: ch34-asia-india-burma
+independence_group: book_ch34-asia-india-burma
+evidence:
+- evidence_id: evd-madras-aluminium-project-001
+  field: 创作过程/计划
+  source_id: ch34-asia-india-burma
+  source_span: L131
+  original_quote: 1898年，查特顿受命于政府，在E.B.哈弗尔曾任校长的马德拉斯艺术学校开展了一个设计与生产铝制家用容器的项目，由此找到了一种适合于工业生产的全新材料。
+  claim_scope: basic_fact
+  accessed_date: null
+- evidence_id: evd-madras-aluminium-project-002
+  field: 创作过程/成功
+  source_id: ch34-asia-india-burma
+  source_span: L131
+  original_quote: 这个项目毫无疑问是成功的，同时也为马德拉斯的私人企业奠定了基础，在此之后，爱德利·诺顿（Eardley Norton）创立了印度铝制品公司，它是印度国民大会党的有力支持者，这也启发了其他企业在成立时便懂得以成熟的手工技巧为基础，例如，其中生产水袋、鞋子的制革厂就使用了化学制皮技术中的铬鞣法，这种技术很快就在印度得到了广泛的应用。
+  claim_scope: basic_fact
+  accessed_date: null
+- evidence_id: evd-madras-aluminium-project-003
+  field: 创作过程/纺织
+  source_id: ch34-asia-india-burma
+  source_span: L131
+  original_quote: 查特顿还帮助建立了塞伦纺织厂（Salem Weaving Factory），生产披肩、棉织品及丝绸服装。
+  claim_scope: basic_fact
+  accessed_date: null

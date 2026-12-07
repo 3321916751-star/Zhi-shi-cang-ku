@@ -1,0 +1,25 @@
+# 证据表 · cruz-diez-on-rivero-oramas
+# 生成：scripts/build_evidence.py（evidence_id / source_id / source_span / original_quote 不要手改）
+# 手填：field =「<字段组>/<项目>」，claim_scope = 五级之一
+# 空 field 或空 claim_scope 视为未登记，check_evidence.py 报 E。
+schema_version: 1
+kind: evidence-table
+ku_id: persons/cruz-diez-on-rivero-oramas.md
+ku_type: person
+doc_id: ch30-latin-america-south
+independence_group: book_ch30-latin-america-south
+evidence:
+- evidence_id: evd-cruz-diez-on-rivero-oramas-001
+  field: 创作过程/称誉
+  source_id: ch30-latin-america-south
+  source_span: L426
+  original_quote: 多年后，当艺术家和平面设计师卡洛斯·克鲁兹-迭斯（Carlos Cruz-Diez）在著作中提及里奥罗·奥拉马斯时，认为他是委内瑞拉第一位平面设计师。
+  claim_scope: basic_fact
+  accessed_date: null
+- evidence_id: evd-cruz-diez-on-rivero-oramas-002
+  field: 创作过程/排版
+  source_id: ch30-latin-america-south
+  source_span: L426
+  original_quote: 克鲁兹-迭斯这样写道，里奥罗·奥拉马斯讨论的是排版而不是设计，他也是个多面手，从字体设计到绘制插图、雕刻甚至打印，无所不能。
+  claim_scope: basic_fact
+  accessed_date: null

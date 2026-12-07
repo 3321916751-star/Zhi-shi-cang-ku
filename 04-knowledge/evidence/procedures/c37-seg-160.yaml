@@ -1,0 +1,39 @@
+# 证据表 · c37-seg-160
+# 生成：scripts/build_evidence.py（evidence_id / source_id / source_span / original_quote 不要手改）
+# 手填：field =「<字段组>/<项目>」，claim_scope = 五级之一
+# 空 field 或空 claim_scope 视为未登记，check_evidence.py 报 E。
+schema_version: 1
+kind: evidence-table
+ku_id: procedures/c37-seg-160.md
+ku_type: procedure
+doc_id: ch37-second-world-war
+independence_group: book_ch37-second-world-war
+evidence:
+- evidence_id: evd-c37-seg-160-001
+  field: 创作过程/要点1
+  source_id: ch37-second-world-war
+  source_span: L429
+  original_quote: 造船业也进行了相似的大规模生产改革，胡佛大坝(Hoover Dam)施工总承包方——亨利·凯泽（Henry Kaiser）工程公司引入了大规模生产技术来生产自由舰。
+  claim_scope: basic_fact
+  accessed_date: null
+- evidence_id: evd-c37-seg-160-002
+  field: 创作过程/要点2
+  source_id: ch37-second-world-war
+  source_span: L429
+  original_quote: 这一技术转变的重心是将一直被认为是造船工艺的铆接法替换成为将船体部位焊接起来。
+  claim_scope: basic_fact
+  accessed_date: null
+- evidence_id: evd-c37-seg-160-003
+  field: 创作过程/要点3
+  source_id: ch37-second-world-war
+  source_span: L429
+  original_quote: 这些船体部位在不同的地方生产，然后运到凯撒船厂并在那里组装起来。
+  claim_scope: basic_fact
+  accessed_date: null
+- evidence_id: evd-c37-seg-160-004
+  field: 创作过程/要点4
+  source_id: ch37-second-world-war
+  source_span: L429
+  original_quote: 组装工作可以由之前没有过焊接或造船经验的男女工人完成，他们只需要接受速成培训即可。
+  claim_scope: basic_fact
+  accessed_date: null

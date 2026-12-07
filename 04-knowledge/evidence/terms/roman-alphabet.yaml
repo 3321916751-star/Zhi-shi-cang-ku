@@ -1,0 +1,53 @@
+# 证据表 · roman-alphabet
+# 生成：scripts/build_evidence.py（evidence_id / source_id / source_span / original_quote 不要手改）
+# 手填：field =「<字段组>/<项目>」，claim_scope = 五级之一
+# 空 field 或空 claim_scope 视为未登记，check_evidence.py 报 E。
+schema_version: 1
+kind: evidence-table
+ku_id: terms/roman-alphabet.md
+ku_type: term
+doc_id: ch03-classical-byzantine
+independence_group: book_ch03-classical-byzantine
+evidence:
+- evidence_id: evd-roman-alphabet-001
+  field: 历史用法/希腊遗产
+  source_id: ch03-classical-byzantine
+  source_span: L14
+  original_quote: 字母表作为希腊建筑和艺术中的重要元素，是希腊人通过伊特鲁亚人（Etruscans）留给罗马人极其重要的遗产。
+  claim_scope: source_claim
+  accessed_date: null
+- evidence_id: evd-roman-alphabet-002
+  field: 基本信息/来源
+  source_id: ch03-classical-byzantine
+  source_span: L124
+  original_quote: 罗马字母曾被称为库迈字母（Cumaean），这是从一种西方样式——希腊文字系统发展而来。
+  claim_scope: basic_fact
+  accessed_date: null
+- evidence_id: evd-roman-alphabet-003
+  field: 基本信息/传播中介
+  source_id: ch03-classical-byzantine
+  source_span: L124
+  original_quote: 早期罗马统治者伊楚利亚人（Etruscans）采用和发展了这一文字系统。
+  claim_scope: basic_fact
+  accessed_date: null
+- evidence_id: evd-roman-alphabet-004
+  field: 基本信息/用途
+  source_id: ch03-classical-byzantine
+  source_span: L124
+  original_quote: 随后，古罗马人又进一步发展了这一字母系统，并用来书写他们交流所用的拉丁语。
+  claim_scope: basic_fact
+  accessed_date: null
+- evidence_id: evd-roman-alphabet-005
+  field: 基本信息/字母数（古罗马）
+  source_id: ch03-classical-byzantine
+  source_span: L124
+  original_quote: 除了对某些字母进行了修改，他们还将字母表中字母数量由24个缩减至23个；
+  claim_scope: basic_fact
+  accessed_date: null
+- evidence_id: evd-roman-alphabet-006
+  field: 基本信息/字母数（中世纪）
+  source_id: ch03-classical-byzantine
+  source_span: L148
+  original_quote: 在中世纪时又添加了三个字母，而这26个字母构成了现今的罗马字母表。
+  claim_scope: basic_fact
+  accessed_date: null

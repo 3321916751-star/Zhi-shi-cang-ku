@@ -1,0 +1,39 @@
+# 证据表 · female-school-of-design
+# 生成：scripts/build_evidence.py（evidence_id / source_id / source_span / original_quote 不要手改）
+# 手填：field =「<字段组>/<项目>」，claim_scope = 五级之一
+# 空 field 或空 claim_scope 视为未登记，check_evidence.py 报 E。
+schema_version: 1
+kind: evidence-table
+ku_id: institutions/female-school-of-design.md
+ku_type: institution
+doc_id: ch09-exhibitions-britain
+independence_group: book_ch09-exhibitions-britain
+evidence:
+- evidence_id: evd-female-school-of-design-001
+  field: 基本信息/成立时间
+  source_id: ch09-exhibitions-britain
+  source_span: L21
+  original_quote: 另外，一所政府下设的女子设计学校于 1843 年在伦敦开学，校长是艺术家范尼·麦克兰（Fanny Mclan, 1814—1897 年）。
+  claim_scope: basic_fact
+  accessed_date: null
+- evidence_id: evd-female-school-of-design-002
+  field: 创作过程/学生
+  source_id: ch09-exhibitions-britain
+  source_span: L21
+  original_quote: 45 位来自英国中上流社会的年轻女性在一间教室中工作和学习。
+  claim_scope: basic_fact
+  accessed_date: null
+- evidence_id: evd-female-school-of-design-003
+  field: 创作过程/诉求
+  source_id: ch09-exhibitions-britain
+  source_span: L21
+  original_quote: 考虑到当时妇女在贸易、工业、商业或其他各行各业的工作限制，女子学校的学生们十分渴望能学到一些谋生的手艺，希望于艺术领域相较于其他领域能更开放一些。
+  claim_scope: source_claim
+  accessed_date: null
+- evidence_id: evd-female-school-of-design-004
+  field: 评价与研究/结局
+  source_id: ch09-exhibitions-britain
+  source_span: L21
+  original_quote: 直到 1857 年疑似被迫离职之前，麦克兰一直担任校长职位。
+  claim_scope: basic_fact
+  accessed_date: null

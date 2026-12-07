@@ -1,0 +1,32 @@
+# 证据表 · british-recruitment-posters
+# 生成：scripts/build_evidence.py（evidence_id / source_id / source_span / original_quote 不要手改）
+# 手填：field =「<字段组>/<项目>」，claim_scope = 五级之一
+# 空 field 或空 claim_scope 视为未登记，check_evidence.py 报 E。
+schema_version: 1
+kind: evidence-table
+ku_id: terms/british-recruitment-posters.md
+ku_type: term
+doc_id: ch19-first-world-war
+independence_group: book_ch19-first-world-war
+evidence:
+- evidence_id: evd-british-recruitment-posters-001
+  field: 基本信息/国家
+  source_id: ch19-first-world-war
+  source_span: L76
+  original_quote: 直到 1917 年，信息科或信息部都没有协调好海报的制作，英国海报设计往往是拿给打印店来制作的。
+  claim_scope: basic_fact
+  accessed_date: null
+- evidence_id: evd-british-recruitment-posters-002
+  field: 创作过程/背景
+  source_id: ch19-first-world-war
+  source_span: L76
+  original_quote: 士兵招募被提到宣传议程上，因为 英国并没有像其他国家一样征召军队，不得不依靠志愿者。
+  claim_scope: basic_fact
+  accessed_date: null
+- evidence_id: evd-british-recruitment-posters-003
+  field: 基本信息/主体
+  source_id: ch19-first-world-war
+  source_span: L76
+  original_quote: 因此，招募委员会（Parliamentary Recruiting Committee）为达到此目的，通过许多征兵海报进行宣传。
+  claim_scope: basic_fact
+  accessed_date: null

@@ -1,0 +1,46 @@
+# 证据表 · hermann-muthesius
+# 生成：scripts/build_evidence.py（evidence_id / source_id / source_span / original_quote 不要手改）
+# 手填：field =「<字段组>/<项目>」，claim_scope = 五级之一
+# 空 field 或空 claim_scope 视为未登记，check_evidence.py 报 E。
+schema_version: 1
+kind: evidence-table
+ku_id: persons/hermann-muthesius.md
+ku_type: person
+doc_id: ch17-modern-design
+independence_group: book_ch17-modern-design
+evidence:
+- evidence_id: evd-hermann-muthesius-001
+  field: 题名/中文名
+  source_id: ch17-modern-design
+  source_span: L155
+  original_quote: 在理论学家之中，赫尔曼·穆特修斯（Hermann Muthesius）就在德意志制造联盟的成立中扮演了领导者的角色。
+  claim_scope: basic_fact
+  accessed_date: null
+- evidence_id: evd-hermann-muthesius-002
+  field: 创作过程/著作
+  source_id: ch17-modern-design
+  source_span: L157
+  original_quote: 回到德国之后，穆特修斯于1904年出版了极具影响力的三册书：《英国之家》（Das Englische Haus）。
+  claim_scope: basic_fact
+  accessed_date: null
+- evidence_id: evd-hermann-muthesius-003
+  field: 创作过程/改革
+  source_id: ch17-modern-design
+  source_span: L161
+  original_quote: 借鉴英国注重手工技艺而非草图设计的模式，穆特修斯任命了新艺术运动中的一些主要设计师和建筑师为一些重点院校的董事。
+  claim_scope: basic_fact
+  accessed_date: null
+- evidence_id: evd-hermann-muthesius-004
+  field: 创作过程/标准化
+  source_id: ch17-modern-design
+  source_span: L169
+  original_quote: 针对多年以来一直主导 德国产品设计中华而不实的装饰潮流，穆特修斯更注重材料本身的特性以及功能性设计标准的重要性，反对保守过时的感性设计价值观。
+  claim_scope: basic_fact
+  accessed_date: null
+- evidence_id: evd-hermann-muthesius-005
+  field: 创作过程/标准化
+  source_id: ch17-modern-design
+  source_span: L235
+  original_quote: 赫尔曼·穆特修斯传阅了参与者的十种不同主张，提出了标准化形式的意见，他称之为类型化或创作的形式。
+  claim_scope: basic_fact
+  accessed_date: null

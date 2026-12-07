@@ -1,0 +1,32 @@
+# 证据表 · modern-review-magazine
+# 生成：scripts/build_evidence.py（evidence_id / source_id / source_span / original_quote 不要手改）
+# 手填：field =「<字段组>/<项目>」，claim_scope = 五级之一
+# 空 field 或空 claim_scope 视为未登记，check_evidence.py 报 E。
+schema_version: 1
+kind: evidence-table
+ku_id: publications/modern-review-magazine.md
+ku_type: publication
+doc_id: ch34-asia-india-burma
+independence_group: book_ch34-asia-india-burma
+evidence:
+- evidence_id: evd-modern-review-magazine-001
+  field: 创作过程/背景
+  source_id: ch34-asia-india-burma
+  source_span: L177
+  original_quote: 在印刷历史学家B.S.肯萨凡（B.S.Kesavan）的计算中，20世纪初期有超过500种报纸期刊付梓，其中由孟加拉人拉玛南达·查特吉(Ramananda Chatterjee,1865—1943)出版的《现代评论》（Modern Review）画报，首刊于1907年，全文以英文发表，促进了民族主义观点的发展并迅速吸引了全国读者。
+  claim_scope: basic_fact
+  accessed_date: null
+- evidence_id: evd-modern-review-magazine-002
+  field: 创作过程/影响
+  source_id: ch34-asia-india-burma
+  source_span: L177
+  original_quote: 当技术改良后，其中的石印插画就被网版印刷所取代，这本杂志的插画影响了全国的出版商，在20世纪二三十年代又出现了一大批画报杂志。
+  claim_scope: basic_fact
+  accessed_date: null
+- evidence_id: evd-modern-review-magazine-003
+  field: 创作过程/技术
+  source_id: ch34-asia-india-burma
+  source_span: L177
+  original_quote: 正如卡贾力·杰恩（Kajri Jain）注意到的，这些杂志接近了更多不识字的民众，《卡利安》（Kalyan）是第一个在北印度出版并以全英文编辑为海外印度人传播宗教意象的刊物，杰恩认为它帮助解决了日常生活中的一些困境。
+  claim_scope: basic_fact
+  accessed_date: null

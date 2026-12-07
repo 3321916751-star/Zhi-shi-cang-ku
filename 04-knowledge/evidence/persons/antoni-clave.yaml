@@ -1,0 +1,32 @@
+# 证据表 · antoni-clave
+# 生成：scripts/build_evidence.py（evidence_id / source_id / source_span / original_quote 不要手改）
+# 手填：field =「<字段组>/<项目>」，claim_scope = 五级之一
+# 空 field 或空 claim_scope 视为未登记，check_evidence.py 报 E。
+schema_version: 1
+kind: evidence-table
+ku_id: persons/antoni-clave.md
+ku_type: person
+doc_id: ch24-western-southern-europe
+independence_group: book_ch24-western-southern-europe
+evidence:
+- evidence_id: evd-antoni-clave-001
+  field: 基本信息/生卒
+  source_id: ch24-western-southern-europe
+  source_span: L752
+  original_quote: 安东尼·克拉夫（Antoni Clavé, 1913—2005）研究绘画和雕塑，在20世纪30年代初期专门从事电影海报设计，为米高梅（Metro-Goldwyn-Mayer）以及其他的电影公司设计海报。
+  claim_scope: basic_fact
+  accessed_date: null
+- evidence_id: evd-antoni-clave-002
+  field: 创作过程/灵感
+  source_id: ch24-western-southern-europe
+  source_span: L752
+  original_quote: 克拉夫的设计灵感主要来源于立体主义的构成和纯粹主义（Purism）的干净外形。
+  claim_scope: basic_fact
+  accessed_date: null
+- evidence_id: evd-antoni-clave-003
+  field: 评价与研究/定位
+  source_id: ch24-western-southern-europe
+  source_span: L752
+  original_quote: 克拉夫为流行的电影海报带来了一种浓烈的艺术文化气息，并引入一种更具严肃性和视觉复杂性的电影表现方式。
+  claim_scope: basic_fact
+  accessed_date: null

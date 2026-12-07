@@ -1,0 +1,18 @@
+# 证据表 · crowther-yoruba-roman
+# 生成：scripts/build_evidence.py（evidence_id / source_id / source_span / original_quote 不要手改）
+# 手填：field =「<字段组>/<项目>」，claim_scope = 五级之一
+# 空 field 或空 claim_scope 视为未登记，check_evidence.py 报 E。
+schema_version: 1
+kind: evidence-table
+ku_id: persons/crowther-yoruba-roman.md
+ku_type: person
+doc_id: ch33-africa
+independence_group: book_ch33-africa
+evidence:
+- evidence_id: evd-crowther-yoruba-roman-001
+  field: 创作过程/书写
+  source_id: ch33-africa
+  source_span: L327
+  original_quote: 在这本杂志发行的几年前，一名被释放的奴隶塞缪尔·克罗塞（Samuel Crowther, 1809—1891）在翻译圣经时，使用罗马字母来书写约鲁巴语，使得约鲁巴语获得了书写的形式。
+  claim_scope: basic_fact
+  accessed_date: null

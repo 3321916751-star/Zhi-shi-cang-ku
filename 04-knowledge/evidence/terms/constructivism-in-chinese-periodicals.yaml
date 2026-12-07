@@ -1,0 +1,25 @@
+# 证据表 · constructivism-in-chinese-periodicals
+# 生成：scripts/build_evidence.py（evidence_id / source_id / source_span / original_quote 不要手改）
+# 手填：field =「<字段组>/<项目>」，claim_scope = 五级之一
+# 空 field 或空 claim_scope 视为未登记，check_evidence.py 报 E。
+schema_version: 1
+kind: evidence-table
+ku_id: terms/constructivism-in-chinese-periodicals.md
+ku_type: term
+doc_id: ch35-asia-china-siam
+independence_group: book_ch35-asia-china-siam
+evidence:
+- evidence_id: evd-constructivism-in-chinese-periodicals-001
+  field: 创作过程/兴趣
+  source_id: ch35-asia-china-siam
+  source_span: L244
+  original_quote: 在20世纪20年代，一些设计师和摄影家开始对俄罗斯构成主义平面艺术产生兴趣，尤其是亚历山大·罗德琴科（Alexander Rodchenko）以及他为《建设中的苏联》（USSR in Construction）等苏维埃画报工作的构成派艺术家的摄影作品更具吸引力。
+  claim_scope: basic_fact
+  accessed_date: null
+- evidence_id: evd-constructivism-in-chinese-periodicals-002
+  field: 创作过程/扩散
+  source_id: ch35-asia-china-siam
+  source_span: L244
+  original_quote: 中国摄影协会的《画报周刊》（Pictorial Weekly）更是向俄罗斯学习了构成主义风格的排版和拍摄时的光源分布，同样的设计和摄影技巧在《华中月报》和《女性生活》（Ladies' Life）等出版物中亦随处可见。
+  claim_scope: basic_fact
+  accessed_date: null

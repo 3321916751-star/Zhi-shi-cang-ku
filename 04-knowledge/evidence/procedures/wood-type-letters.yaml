@@ -1,0 +1,53 @@
+# 证据表 · wood-type-letters
+# 生成：scripts/build_evidence.py（evidence_id / source_id / source_span / original_quote 不要手改）
+# 手填：field =「<字段组>/<项目>」，claim_scope = 五级之一
+# 空 field 或空 claim_scope 视为未登记，check_evidence.py 报 E。
+schema_version: 1
+kind: evidence-table
+ku_id: procedures/wood-type-letters.md
+ku_type: procedure
+doc_id: ch08-industrial-revolution
+independence_group: book_ch08-industrial-revolution
+evidence:
+- evidence_id: evd-wood-type-letters-001
+  field: 评价与研究/地位
+  source_id: ch08-industrial-revolution
+  source_span: L779
+  original_quote: 世纪早期木刻活字的发展则是排版领域的一项重大进步。
+  claim_scope: source_claim
+  accessed_date: null
+- evidence_id: evd-wood-type-letters-002
+  field: 创作过程/突破
+  source_id: ch08-industrial-revolution
+  source_span: L779
+  original_quote: 木制活字的生产打破了金属浇铸活字的局限性，并且几乎可以制作出任何字号的活字。
+  claim_scope: basic_fact
+  accessed_date: null
+- evidence_id: evd-wood-type-letters-003
+  field: 创作过程/应用
+  source_id: ch08-industrial-revolution
+  source_span: L779
+  original_quote: 这还令改变户外广告形式的超大型海报印刷成为现实。
+  claim_scope: basic_fact
+  accessed_date: null
+- evidence_id: evd-wood-type-letters-004
+  field: 创作过程/威尔斯
+  source_id: ch08-industrial-revolution
+  source_span: L793
+  original_quote: Wells, 1800—1875 年）将自己视为活字雕刻师，于 1828 年出版了历史上已知的第一份木刻活字目录。
+  claim_scope: basic_fact
+  accessed_date: null
+- evidence_id: evd-wood-type-letters-005
+  field: 创作过程/机械
+  source_id: ch08-industrial-revolution
+  source_span: L793
+  original_quote: 他最初自行雕刻活字，但当他发明的侧边剉铣机与威廉·莱文沃斯（William Leavenworth, 1799—1860 年）1834 年引入的比例画图仪相结合后，人们可以制造规格统一的字母活字并以较快速度进行生产。
+  claim_scope: basic_fact
+  accessed_date: null
+- evidence_id: evd-wood-type-letters-006
+  field: 评价与研究/自由
+  source_id: ch08-industrial-revolution
+  source_span: L797
+  original_quote: 木刻活字设计师们在创造字体时拥有极大的自由，究其原因是其生产技术非常简单。
+  claim_scope: source_claim
+  accessed_date: null

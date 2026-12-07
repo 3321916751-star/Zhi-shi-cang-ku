@@ -1,0 +1,39 @@
+# 证据表 · van-doesburg-paris
+# 生成：scripts/build_evidence.py（evidence_id / source_id / source_span / original_quote 不要手改）
+# 手填：field =「<字段组>/<项目>」，claim_scope = 五级之一
+# 空 field 或空 claim_scope 视为未登记，check_evidence.py 报 E。
+schema_version: 1
+kind: evidence-table
+ku_id: persons/van-doesburg-paris.md
+ku_type: person
+doc_id: ch22-france
+independence_group: book_ch22-france
+evidence:
+- evidence_id: evd-van-doesburg-paris-001
+  field: 基本信息/身份
+  source_id: ch22-france
+  source_span: L76
+  original_quote: 提奥·凡·杜斯伯格在荷兰发起了风格派运动后，在德国度过三年时光，成为德国构成主义运动的中心人物以及魏玛包豪斯的对手，接着他在1923年移居巴黎。
+  claim_scope: basic_fact
+  accessed_date: null
+- evidence_id: evd-van-doesburg-paris-002
+  field: 创作过程/展览
+  source_id: ch22-france
+  source_span: L76
+  original_quote: 那一年，他参加了一 场在法国艺术商人莱昂斯·罗斯伯格的巴黎画廊举办的风格派建筑，特别是私人住宅的展览。
+  claim_scope: basic_fact
+  accessed_date: null
+- evidence_id: evd-van-doesburg-paris-003
+  field: 创作过程/主张
+  source_id: ch22-france
+  source_span: L76
+  original_quote: 在展览前后出版的风格派期刊上的声明中，凡·杜斯伯格和范·伊斯特伦呼吁基于固有的原则，建立建筑的客观法则。
+  claim_scope: basic_fact
+  accessed_date: null
+- evidence_id: evd-van-doesburg-paris-004
+  field: 评价与研究/影响
+  source_id: ch22-france
+  source_span: L76
+  original_quote: 瑞士建筑师勒·柯布西耶注意到了这场在罗森伯格画廊举办的展览，他很快在自己的设计中吸收了风格派的几何元素，并且开始使用凡·杜斯伯格和范·伊斯特伦的轴测视图，这种视图强调了建筑物的体量而不是立面。
+  claim_scope: basic_fact
+  accessed_date: null

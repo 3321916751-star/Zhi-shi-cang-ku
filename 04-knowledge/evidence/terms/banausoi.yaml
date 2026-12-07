@@ -1,0 +1,95 @@
+# 证据表 · banausoi
+# 生成：scripts/build_evidence.py（evidence_id / source_id / source_span / original_quote 不要手改）
+# 手填：field =「<字段组>/<项目>」，claim_scope = 五级之一
+# 空 field 或空 claim_scope 视为未登记，check_evidence.py 报 E。
+schema_version: 1
+kind: evidence-table
+ku_id: terms/banausoi.md
+ku_type: term
+doc_id: ch03-classical-byzantine
+independence_group: book_ch03-classical-byzantine
+evidence:
+- evidence_id: evd-banausoi-001
+  field: 基本信息/所指范围
+  source_id: ch03-classical-byzantine
+  source_span: L6
+  original_quote: 所有设计或制造物品的群体都被看作手艺人，不论他们是建筑师、雕刻家、工程师、陶艺画家还是修鞋匠。
+  claim_scope: basic_fact
+  accessed_date: null
+- evidence_id: evd-banausoi-002
+  field: 名称/原文名
+  source_id: ch03-classical-byzantine
+  source_span: L6
+  original_quote: 希腊人把他们称为“banausoi”（意，手工匠人），或者以一项技能为生的体力劳动者。
+  claim_scope: entity_identity_only
+  accessed_date: null
+- evidence_id: evd-banausoi-003
+  field: 释义/内部分工
+  source_id: ch03-classical-byzantine
+  source_span: L6
+  original_quote: 青铜器铸造者或者石雕艺术家同那些从事编织或制陶等商业活动的匠人之间并无区别。
+  claim_scope: source_claim
+  accessed_date: null
+- evidence_id: evd-banausoi-004
+  field: 历史用法/社会评价
+  source_id: ch03-classical-byzantine
+  source_span: L8
+  original_quote: 然而，希腊人和罗马人均未特别重视这些手艺人，因为他们从事体力而非脑力工作。
+  claim_scope: source_claim
+  accessed_date: null
+- evidence_id: evd-banausoi-005
+  field: 历史用法/闲暇限制
+  source_id: ch03-classical-byzantine
+  source_span: L8
+  original_quote: 专注于表象层面的手工制造使这些手艺人几乎没有时间进行哲学思考、社交或承担公民义务。
+  claim_scope: source_claim
+  accessed_date: null
+- evidence_id: evd-banausoi-006
+  field: 历史用法/柏拉图评价
+  source_id: ch03-classical-byzantine
+  source_span: L8
+  original_quote: 柏拉图在其哲学论著《理想国》中提及体力劳动者时说，正如手工劳作压垮了他们的身体，呆板的生活同时摧毁了他们的思想。
+  claim_scope: interpretive_claim
+  accessed_date: null
+- evidence_id: evd-banausoi-007
+  field: 基本信息/身份构成
+  source_id: ch03-classical-byzantine
+  source_span: L10
+  original_quote: 事实上，大多数工匠都是奴隶或者被解放的奴隶，他们从家族中的长辈那里学 习手艺或者从购买他们的主人那里习得技艺。
+  claim_scope: basic_fact
+  accessed_date: null
+- evidence_id: evd-banausoi-008
+  field: 释义/阶层性质
+  source_id: ch03-classical-byzantine
+  source_span: L10
+  original_quote: 尽管如此，希腊文化中手工匠人的角色与苏美尔或埃及文化中的不同，前者作为一个统一的阶层获得了身份认同，即身处这一阶层中的各种行业手艺人共享了同一个社会身份——器物制造者（makers of things）。
+  claim_scope: source_claim
+  accessed_date: null
+- evidence_id: evd-banausoi-009
+  field: 历史用法/罗马态度
+  source_id: ch03-classical-byzantine
+  source_span: L18
+  original_quote: 尽管原因有所不同，但罗马人与希腊人相似，也不重视艺术及手工艺品。
+  claim_scope: source_claim
+  accessed_date: null
+- evidence_id: evd-banausoi-010
+  field: 历史用法/罗马态度
+  source_id: ch03-classical-byzantine
+  source_span: L18
+  original_quote: 希腊人认为手工艺品不及哲学或文学那般高贵，而罗马人较之工程建造或法律体系这些更实用的活动，显然将其视作无关紧要的事物。
+  claim_scope: source_claim
+  accessed_date: null
+- evidence_id: evd-banausoi-011
+  field: 概念辨析/与「艺术家」
+  source_id: ch03-classical-byzantine
+  source_span: L18
+  original_quote: 罗马年代史编撰者普鲁塔克（Plutarch）曾写道，一个有天分的年轻人不会渴望成为一个伟大的艺术家，尤其当他们看过雕塑家菲狄亚斯（Phidias）或奥林匹亚的波留克列特斯（Polykleitos）抑或阿格斯（Argos）之后，因为他们认为艺术家不能仅通过艺术作品给人带来愉悦感就该获得尊重。
+  claim_scope: interpretive_claim
+  accessed_date: null
+- evidence_id: evd-banausoi-012
+  field: 来源实例/具体人物
+  source_id: ch03-classical-byzantine
+  source_span: L10
+  original_quote: 这种对各种形式手工艺术的直接蔑视掩盖了希腊人对创造美好艺术及建筑物的骄傲之情，例如波留克列特斯（Polykleitos）所设计的比例匀称的执矛人（Spear Bearer）或者帕特农神庙（Parthenon）。
+  claim_scope: source_claim
+  accessed_date: null

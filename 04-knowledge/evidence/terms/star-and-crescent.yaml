@@ -1,0 +1,32 @@
+# 证据表 · star-and-crescent
+# 生成：scripts/build_evidence.py（evidence_id / source_id / source_span / original_quote 不要手改）
+# 手填：field =「<字段组>/<项目>」，claim_scope = 五级之一
+# 空 field 或空 claim_scope 视为未登记，check_evidence.py 报 E。
+schema_version: 1
+kind: evidence-table
+ku_id: terms/star-and-crescent.md
+ku_type: term
+doc_id: ch03-classical-byzantine
+independence_group: book_ch03-classical-byzantine
+evidence:
+- evidence_id: evd-star-and-crescent-001
+  field: 基本信息/图形
+  source_id: ch03-classical-byzantine
+  source_span: L168
+  original_quote: 拥有专属市徽的城市并不常见，但拜占庭选择将星星和新月作为标志。
+  claim_scope: basic_fact
+  accessed_date: null
+- evidence_id: evd-star-and-crescent-002
+  field: 历史用法/历史追溯
+  source_id: ch03-classical-byzantine
+  source_span: L168
+  original_quote: 该市徽拥有很长的历史，可追溯至苏美尔时期。
+  claim_scope: source_claim
+  accessed_date: null
+- evidence_id: evd-star-and-crescent-003
+  field: 历史用法/前例
+  source_id: ch03-classical-byzantine
+  source_span: L168
+  original_quote: 在星月符号出现在拜占庭货币之前，波斯萨珊王朝（Sassanid Empire）就将它做在了硬币上。
+  claim_scope: basic_fact
+  accessed_date: null

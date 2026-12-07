@@ -1,0 +1,34 @@
+# 证据表 · photos-of-the-gods
+# 生成：scripts/build_evidence.py（evidence_id / source_id / source_span / original_quote 不要手改）
+# 手填：field =「<字段组>/<项目>」，claim_scope = 五级之一
+# 空 field 或空 claim_scope 视为未登记，check_evidence.py 报 E。
+schema_version: 1
+kind: evidence-table
+ku_id: publications/photos-of-the-gods.md
+ku_type: publication
+doc_id: ch16-asia-africa-preindustrial
+independence_group: book_ch16-asia-africa-preindustrial
+evidence:
+- evidence_id: evd-photos-of-the-gods-001
+  field: 题名/中文名
+  source_id: ch16-asia-africa-preindustrial
+  source_span: L403
+  original_quote: 'Pinney, Christopher. "Photos of the Gods": The Printed Image and Political Struggle in India. London: Reaktion Books, 2004.'
+  claim_scope: basic_fact
+  accessed_date: null
+- evidence_id: evd-photos-of-the-gods-002
+  field: 创作过程/领域
+  source_id: ch16-asia-africa-preindustrial
+  source_span: L291
+  original_quote: 有许多印度和西方学者，他们的著作对印度殖民地的工艺和视觉文化进行了批判性的研究。
+  claim_scope: basic_fact
+  accessed_date: null
+- evidence_id: evd-photos-of-the-gods-003
+  field: 创作过程/主题
+  source_id: ch16-asia-africa-preindustrial
+  source_span: L293
+  original_quote: 'Mathur）的《印度的设计：殖民历史和文化展示》（India by Design: Colonial History and Cultural Display）、帕尔塔·米特（Partha Mitter）的《印度殖民地的艺术与民族主义，1850—1922年：西方取向》（Art and Nationalism in Colonial India, 1850—1922:
+    Occidental Orientations）和《饱受诟病的怪物：欧洲历史对印度艺术的反应》（Much Maligned Monsters: History of European Reactions to Indian Art）以及克里斯托弗·平尼（Christopher Pinney）的《“众神的照片”：印度的印刷形象与政治斗争》（“Photos of the Gods”: The Printed
+    Image and Political Struggle in India）。'
+  claim_scope: basic_fact
+  accessed_date: null

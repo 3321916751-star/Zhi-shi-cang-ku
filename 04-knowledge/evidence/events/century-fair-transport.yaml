@@ -1,0 +1,32 @@
+# 证据表 · century-fair-transport
+# 生成：scripts/build_evidence.py（evidence_id / source_id / source_span / original_quote 不要手改）
+# 手填：field =「<字段组>/<项目>」，claim_scope = 五级之一
+# 空 field 或空 claim_scope 视为未登记，check_evidence.py 报 E。
+schema_version: 1
+kind: evidence-table
+ku_id: events/century-fair-transport.md
+ku_type: event
+doc_id: ch28-united-states
+independence_group: book_ch28-united-states
+evidence:
+- evidence_id: evd-century-fair-transport-001
+  field: 创作过程/车型
+  source_id: ch28-united-states
+  source_span: L754
+  original_quote: 福特公司展出了约翰·加尔达为布里格斯制造公司设计的“梦之车”，而利箭公司展示了新的流线型“银箭”轿车，这款车仅生产了5辆。
+  claim_scope: basic_fact
+  accessed_date: null
+- evidence_id: evd-century-fair-transport-002
+  field: 创作过程/节能汽车
+  source_id: ch28-united-states
+  source_span: L754
+  original_quote: 展览中最具实验性的交通工具是巴克敏斯特·富勒的空气动力学“节能汽车”
+  claim_scope: basic_fact
+  accessed_date: null
+- evidence_id: evd-century-fair-transport-003
+  field: 创作过程/节能汽车
+  source_id: ch28-united-states
+  source_span: L756
+  original_quote: （Dymaxion Car），不幸的是这款车在展厅卷入了一场致命的交通事故，事故导致任何主流的汽车公司都拒绝将它或它的修改版付诸生产。
+  claim_scope: basic_fact
+  accessed_date: null

@@ -1,0 +1,39 @@
+# 证据表 · wilhelm-kage
+# 生成：scripts/build_evidence.py（evidence_id / source_id / source_span / original_quote 不要手改）
+# 手填：field =「<字段组>/<项目>」，claim_scope = 五级之一
+# 空 field 或空 claim_scope 视为未登记，check_evidence.py 报 E。
+schema_version: 1
+kind: evidence-table
+ku_id: persons/wilhelm-kage.md
+ku_type: person
+doc_id: ch26-scandinavia
+independence_group: book_ch26-scandinavia
+evidence:
+- evidence_id: evd-wilhelm-kage-001
+  field: 基本信息/身份
+  source_id: ch26-scandinavia
+  source_span: L19
+  original_quote: 威廉·科格（Wilhelm Käge, 1889—1960），前海报设计师，1917年加入古斯塔夫斯贝里陶瓷厂，在这一年设计了平民价格的成套餐具，带三种不同类型的装饰，名为“蓝色百合”。
+  claim_scope: basic_fact
+  accessed_date: null
+- evidence_id: evd-wilhelm-kage-002
+  field: 创作过程/蓝色百合
+  source_id: ch26-scandinavia
+  source_span: L19
+  original_quote: 尽管保持生产一直到20世纪40年代，它的购买者主要是进步的知识分子而 不是最初设想的工人阶级。
+  claim_scope: basic_fact
+  accessed_date: null
+- evidence_id: evd-wilhelm-kage-003
+  field: 创作过程/布拉格提卡
+  source_id: ch26-scandinavia
+  source_span: L103
+  original_quote: 与科格早期派生于瑞典民间风格的蓝色百合制品不同，这种布拉格提卡陶器餐具的每个碗碟上都有一个简易绿色圆环，从而避免参照任何一个民族的传统。
+  claim_scope: basic_fact
+  accessed_date: null
+- evidence_id: evd-wilhelm-kage-004
+  field: 创作过程/布拉格提卡
+  source_id: ch26-scandinavia
+  source_span: L103
+  original_quote: 这些盘子还被设计成可以彼此间嵌套以便于经济存储，特别是可以放在更小的隔间里面。
+  claim_scope: basic_fact
+  accessed_date: null

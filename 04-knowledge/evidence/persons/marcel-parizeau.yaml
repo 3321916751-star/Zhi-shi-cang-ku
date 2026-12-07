@@ -1,0 +1,32 @@
+# 证据表 · marcel-parizeau
+# 生成：scripts/build_evidence.py（evidence_id / source_id / source_span / original_quote 不要手改）
+# 手填：field =「<字段组>/<项目>」，claim_scope = 五级之一
+# 空 field 或空 claim_scope 视为未登记，check_evidence.py 报 E。
+schema_version: 1
+kind: evidence-table
+ku_id: persons/marcel-parizeau.md
+ku_type: person
+doc_id: ch31-commonwealth
+independence_group: book_ch31-commonwealth
+evidence:
+- evidence_id: evd-marcel-parizeau-001
+  field: 创作过程/主持
+  source_id: ch31-commonwealth
+  source_span: L51
+  original_quote: 1936年至1945年间，由蒙特利尔建筑师马塞尔·帕利苏（Marcel Parizeau）主持该课程，和高夫雷一样，他也有在巴黎学习的经历。
+  claim_scope: basic_fact
+  accessed_date: null
+- evidence_id: evd-marcel-parizeau-002
+  field: 创作过程/风格
+  source_id: ch31-commonwealth
+  source_span: L51
+  original_quote: 作为建筑师兼室内设计师，帕利苏用现代艺术风格为自己所设计的家居打造了个性化的家具和内部装潢。
+  claim_scope: basic_fact
+  accessed_date: null
+- evidence_id: evd-marcel-parizeau-003
+  field: 创作过程/市场
+  source_id: ch31-commonwealth
+  source_span: L51
+  original_quote: 与那些巴黎的装饰设计师一样，帕利苏也为蒙特利尔的奢侈品市场工作。
+  claim_scope: basic_fact
+  accessed_date: null

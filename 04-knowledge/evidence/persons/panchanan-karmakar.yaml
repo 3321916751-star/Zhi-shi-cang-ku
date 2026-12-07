@@ -1,0 +1,39 @@
+# 证据表 · panchanan-karmakar
+# 生成：scripts/build_evidence.py（evidence_id / source_id / source_span / original_quote 不要手改）
+# 手填：field =「<字段组>/<项目>」，claim_scope = 五级之一
+# 空 field 或空 claim_scope 视为未登记，check_evidence.py 报 E。
+schema_version: 1
+kind: evidence-table
+ku_id: persons/panchanan-karmakar.md
+ku_type: person
+doc_id: ch16-asia-africa-preindustrial
+independence_group: book_ch16-asia-africa-preindustrial
+evidence:
+- evidence_id: evd-panchanan-karmakar-001
+  field: 题名/中文名
+  source_id: ch16-asia-africa-preindustrial
+  source_span: L127
+  original_quote: 他培训了一个叫潘产南·卡玛卡（Panchanan Karmakar, 约1730—1804年）的印度锻造工以协助他的工作，这个锻造工的祖先擅长在铜板、武器和其他金属物件上刻碑文和装饰。
+  claim_scope: basic_fact
+  accessed_date: null
+- evidence_id: evd-panchanan-karmakar-002
+  field: 创作过程/铸刻厂
+  source_id: ch16-asia-africa-preindustrial
+  source_span: L129
+  original_quote: 卡玛卡后来加入到他的工作，帮助他建立了模版铸造厂，在这里，除孟加拉语之外的其他语音也可以铸刻。
+  claim_scope: basic_fact
+  accessed_date: null
+- evidence_id: evd-panchanan-karmakar-003
+  field: 创作过程/赛兰普
+  source_id: ch16-asia-africa-preindustrial
+  source_span: L129
+  original_quote: 1800年，卡玛卡加入了赛兰普·米申出版社（Serampore MissionPress），这家出版社由一位来自英国的浸礼会传教士威廉·克里（William Carey, 1761—1834年）创立。
+  claim_scope: basic_fact
+  accessed_date: null
+- evidence_id: evd-panchanan-karmakar-004
+  field: 创作过程/梵文铅字
+  source_id: ch16-asia-africa-preindustrial
+  source_span: L129
+  original_quote: 1803年，卡玛卡为凯里出版的《梵文语法》设计和铸刻了他自己的梵文字母铅字。
+  claim_scope: basic_fact
+  accessed_date: null

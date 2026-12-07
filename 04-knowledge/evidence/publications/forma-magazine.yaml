@@ -1,0 +1,53 @@
+# 证据表 · forma-magazine
+# 生成：scripts/build_evidence.py（evidence_id / source_id / source_span / original_quote 不要手改）
+# 手填：field =「<字段组>/<项目>」，claim_scope = 五级之一
+# 空 field 或空 claim_scope 视为未登记，check_evidence.py 报 E。
+schema_version: 1
+kind: evidence-table
+ku_id: publications/forma-magazine.md
+ku_type: publication
+doc_id: ch29-latin-america-caribbean
+independence_group: book_ch29-latin-america-caribbean
+evidence:
+- evidence_id: evd-forma-magazine-001
+  field: 创作过程/创办
+  source_id: ch29-latin-america-caribbean
+  source_span: L388
+  original_quote: 1926年，公共教育部资助了一本名为《造型》（Forma）的杂志，由费尔南德斯·莱德斯马创办并任编辑直至1928年停刊。
+  claim_scope: basic_fact
+  accessed_date: null
+- evidence_id: evd-forma-magazine-002
+  field: 创作过程/重要性
+  source_id: ch29-latin-america-caribbean
+  source_span: L388
+  original_quote: 该杂志的重要性体现在两个方面。
+  claim_scope: basic_fact
+  accessed_date: null
+- evidence_id: evd-forma-magazine-003
+  field: 创作过程/支持
+  source_id: ch29-latin-america-caribbean
+  source_span: L388
+  original_quote: 首先，它得到了来自现代艺术的大力支持，而且是来自各个当代艺术的领域——电影、摄影、绘画，以及相对较新的木刻和金属蚀刻技术的支持，同时它还延续了罗伯托·蒙特内格罗对于大众艺术的关注。
+  claim_scope: basic_fact
+  accessed_date: null
+- evidence_id: evd-forma-magazine-004
+  field: 创作过程/试验
+  source_id: ch29-latin-america-caribbean
+  source_span: L388
+  original_quote: 其次，对于刊物的编辑和设计，让费尔南德斯·莱德斯马有机会对排印和摄 影拍版进行试验。
+  claim_scope: basic_fact
+  accessed_date: null
+- evidence_id: evd-forma-magazine-005
+  field: 创作过程/版面
+  source_id: ch29-latin-america-caribbean
+  source_span: L388
+  original_quote: 除了金属字体，他手工制作了大大的木制首字母，并在同一个版面中将照片与木刻结合在一起。
+  claim_scope: basic_fact
+  accessed_date: null
+- evidence_id: evd-forma-magazine-006
+  field: 创作过程/插图
+  source_id: ch29-latin-america-caribbean
+  source_span: L388
+  original_quote: 这本杂志的插图收纳了当时最具代表性的艺术家的木刻作品。
+  claim_scope: basic_fact
+  accessed_date: null

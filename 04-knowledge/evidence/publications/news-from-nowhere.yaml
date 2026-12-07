@@ -1,0 +1,25 @@
+# 证据表 · news-from-nowhere
+# 生成：scripts/build_evidence.py（evidence_id / source_id / source_span / original_quote 不要手改）
+# 手填：field =「<字段组>/<项目>」，claim_scope = 五级之一
+# 空 field 或空 claim_scope 视为未登记，check_evidence.py 报 E。
+schema_version: 1
+kind: evidence-table
+ku_id: publications/news-from-nowhere.md
+ku_type: publication
+doc_id: ch10-arts-crafts
+independence_group: book_ch10-arts-crafts
+evidence:
+- evidence_id: evd-news-from-nowhere-001
+  field: 创作过程/思想背景
+  source_id: ch10-arts-crafts
+  source_span: L124
+  original_quote: 在莫里斯的著作中，其中很多出现在社会主义出版物上，如《公共福利》（The Commonweal）中，他经常提出一个和平世界的乌托邦场景，在那里，每个人都生活在美好的环境里，有着令自己满意的工作。
+  claim_scope: source_claim
+  accessed_date: null
+- evidence_id: evd-news-from-nowhere-002
+  field: 基本信息/出版年
+  source_id: ch10-arts-crafts
+  source_span: L124
+  original_quote: 这些在他出版于1893年的乌托邦小说《乌有乡消息》（News from Nowhere）中最为全面地被描述了出来。
+  claim_scope: basic_fact
+  accessed_date: null

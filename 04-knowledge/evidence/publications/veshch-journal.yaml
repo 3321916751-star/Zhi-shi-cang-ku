@@ -1,0 +1,32 @@
+# 证据表 · veshch-journal
+# 生成：scripts/build_evidence.py（evidence_id / source_id / source_span / original_quote 不要手改）
+# 手填：field =「<字段组>/<项目>」，claim_scope = 五级之一
+# 空 field 或空 claim_scope 视为未登记，check_evidence.py 报 E。
+schema_version: 1
+kind: evidence-table
+ku_id: publications/veshch-journal.md
+ku_type: publication
+doc_id: ch21-weimar-germany
+independence_group: book_ch21-weimar-germany
+evidence:
+- evidence_id: evd-veshch-journal-001
+  field: 基本信息/编辑
+  source_id: ch21-weimar-germany
+  source_span: L86
+  original_quote: 李西茨基还与俄罗斯作家伊利亚·爱伦堡（Ilya Ehrenburg）合作编辑了两期文化杂志《物象》（Veshch），以期成为欧洲和苏俄艺术家交流的桥梁。
+  claim_scope: basic_fact
+  accessed_date: null
+- evidence_id: evd-veshch-journal-002
+  field: 创作过程/使命
+  source_id: ch21-weimar-germany
+  source_span: L86
+  original_quote: 在最初的编辑中，他们使用“构成艺术”一词来表述他们的使命：“归根结底，我们并非生活的修饰者，而是其组织者。
+  claim_scope: basic_fact
+  accessed_date: null
+- evidence_id: evd-veshch-journal-003
+  field: 评价与研究/定位
+  source_id: ch21-weimar-germany
+  source_span: L86
+  original_quote: ”李西茨基为《物象》所做的封面与版式设计也正是他们有关于组织意识的完美范例。
+  claim_scope: basic_fact
+  accessed_date: null

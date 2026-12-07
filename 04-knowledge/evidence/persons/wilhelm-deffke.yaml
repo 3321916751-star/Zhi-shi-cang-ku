@@ -1,0 +1,46 @@
+# 证据表 · wilhelm-deffke
+# 生成：scripts/build_evidence.py（evidence_id / source_id / source_span / original_quote 不要手改）
+# 手填：field =「<字段组>/<项目>」，claim_scope = 五级之一
+# 空 field 或空 claim_scope 视为未登记，check_evidence.py 报 E。
+schema_version: 1
+kind: evidence-table
+ku_id: persons/wilhelm-deffke.md
+ku_type: person
+doc_id: ch17-modern-design
+independence_group: book_ch17-modern-design
+evidence:
+- evidence_id: evd-wilhelm-deffke-001
+  field: 题名/中文名
+  source_id: ch17-modern-design
+  source_span: L317
+  original_quote: 就像《海报》将艾姆克的作品作为一种功能性设计的新风格出版一样，一些杂志同样推出了威廉·F.德法克（Wilhelm F. Deffke, 1887—1950年）和O.W.H.哈丹克（O.W.H. Hadank, 1889—1965年）的一些作品。
+  claim_scope: basic_fact
+  accessed_date: null
+- evidence_id: evd-wilhelm-deffke-002
+  field: 创作过程/著作
+  source_id: ch17-modern-design
+  source_span: L317
+  original_quote: 1916年，他们发布了一本提升自我的书《商标与企业标识》（Handelsmarken and Fabrizeichen）。
+  claim_scope: basic_fact
+  accessed_date: null
+- evidence_id: evd-wilhelm-deffke-003
+  field: 创作过程/定义
+  source_id: ch17-modern-design
+  source_span: L317
+  original_quote: 这本书的引言中将好商标定义为：形状简洁具体，充满力量美感，设计独特。
+  claim_scope: basic_fact
+  accessed_date: null
+- evidence_id: evd-wilhelm-deffke-004
+  field: 评价与研究/定位
+  source_id: ch17-modern-design
+  source_span: L319
+  original_quote: 打开他们的书就可以看到鲜艳的印度吉祥文字印记，作者相信这个印记有着神秘的力量，同 时提出：设计优秀的商标和企业标识能更加引起人们的情感共鸣。
+  claim_scope: basic_fact
+  accessed_date: null
+- evidence_id: evd-wilhelm-deffke-005
+  field: 创作过程/徽章
+  source_id: ch17-modern-design
+  source_span: L319
+  original_quote: 但我们确切知道的是，德法克和亨基尔斯的确为德国一些组织例如军队、海军、国家铁路设计了徽章。
+  claim_scope: basic_fact
+  accessed_date: null

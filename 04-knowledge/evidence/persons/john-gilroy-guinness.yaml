@@ -1,0 +1,32 @@
+# 证据表 · john-gilroy-guinness
+# 生成：scripts/build_evidence.py（evidence_id / source_id / source_span / original_quote 不要手改）
+# 手填：field =「<字段组>/<项目>」，claim_scope = 五级之一
+# 空 field 或空 claim_scope 视为未登记，check_evidence.py 报 E。
+schema_version: 1
+kind: evidence-table
+ku_id: persons/john-gilroy-guinness.md
+ku_type: person
+doc_id: ch23-britain
+independence_group: book_ch23-britain
+evidence:
+- evidence_id: evd-john-gilroy-guinness-001
+  field: 基本信息/身份
+  source_id: ch23-britain
+  source_span: L430
+  original_quote: 这种自由幽默式的表达方式，最有名的是约翰·罗伊（John Gilroy, 1898—1985）为吉尼斯啤酒设计的一系列招贴广告。
+  claim_scope: basic_fact
+  accessed_date: null
+- evidence_id: evd-john-gilroy-guinness-002
+  field: 创作过程/主题
+  source_id: ch23-britain
+  source_span: L441
+  original_quote: 理商 S. H. 班森所聘用的艺术家，他设计了许多幽默的形式，有名的主题包括“吉尼斯黑啤酒的美好一天”“吉尼斯黑啤酒，我的天使”和“吉尼斯黑啤带给你力量”。
+  claim_scope: basic_fact
+  accessed_date: null
+- evidence_id: evd-john-gilroy-guinness-003
+  field: 创作过程/手法
+  source_id: ch23-britain
+  source_span: L441
+  original_quote: 在招贴设计中都有一行复制的字体，罗伊利用自身朴素的智慧来表达工人在喝下一杯啤酒之后可以轻松地搬运厚重钢梁（图 23.21）。
+  claim_scope: basic_fact
+  accessed_date: null

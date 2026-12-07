@@ -1,0 +1,39 @@
+# 证据表 · orrefors-glass
+# 生成：scripts/build_evidence.py（evidence_id / source_id / source_span / original_quote 不要手改）
+# 手填：field =「<字段组>/<项目>」，claim_scope = 五级之一
+# 空 field 或空 claim_scope 视为未登记，check_evidence.py 报 E。
+schema_version: 1
+kind: evidence-table
+ku_id: institutions/orrefors-glass.md
+ku_type: institution
+doc_id: ch26-scandinavia
+independence_group: book_ch26-scandinavia
+evidence:
+- evidence_id: evd-orrefors-glass-001
+  field: 基本信息/性质
+  source_id: ch26-scandinavia
+  source_span: L23
+  original_quote: 相对于古斯塔夫斯贝里陶瓷厂把重点放在针对工人阶级而进行的陶瓷设计上，奥列佛玻璃厂在1916年聘请了西蒙·戈特（Simon Gate, 1883—1945），在1917年聘请了爱德华·哈尔德（Edward Hald, 1883—1980），进而将重点放在为流动客户而进行的玻璃器皿设计上。
+  claim_scope: basic_fact
+  accessed_date: null
+- evidence_id: evd-orrefors-glass-002
+  field: 创作过程/圣杯法
+  source_id: ch26-scandinavia
+  source_span: L23
+  original_quote: 通过奥列佛工厂的手工艺人的帮助，戈特形成了一种被称作“圣杯”（Graal）类型的方法，包括从有着一个光洁表面的彩色玻璃上切割形状，然后加热玻璃，并覆盖一层清澈透明的水晶。
+  claim_scope: basic_fact
+  accessed_date: null
+- evidence_id: evd-orrefors-glass-003
+  field: 创作过程/手法
+  source_id: ch26-scandinavia
+  source_span: L23
+  original_quote: 哈尔德也是在做同类型的工作，并且两人都创新了绘画，然后把绘画加工在热熔玻璃层里面。
+  claim_scope: basic_fact
+  accessed_date: null
+- evidence_id: evd-orrefors-glass-004
+  field: 创作过程/荣誉
+  source_id: ch26-scandinavia
+  source_span: L36
+  original_quote: 奥列佛工厂由戈特和哈尔德设计的玻璃器具大受欢迎，在1925年法国国际艺术和装饰博览会上获得一枚金牌。
+  claim_scope: basic_fact
+  accessed_date: null

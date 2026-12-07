@@ -1,0 +1,32 @@
+# 证据表 · sci-fi-future-precedents
+# 生成：scripts/build_evidence.py（evidence_id / source_id / source_span / original_quote 不要手改）
+# 手填：field =「<字段组>/<项目>」，claim_scope = 五级之一
+# 空 field 或空 claim_scope 视为未登记，check_evidence.py 报 E。
+schema_version: 1
+kind: evidence-table
+ku_id: terms/sci-fi-future-precedents.md
+ku_type: term
+doc_id: ch28-united-states
+independence_group: book_ch28-united-states
+evidence:
+- evidence_id: evd-sci-fi-future-precedents-001
+  field: 创作过程/根斯巴克
+  source_id: ch28-united-states
+  source_span: L308
+  original_quote: “科幻小说”这个词语出自作家和出版商雨果·根斯巴克（Hugo Gernsback, 1884—1967），他致力于这种题材的第一本杂志《奇妙故事》1926年开始发行。
+  claim_scope: basic_fact
+  accessed_date: null
+- evidence_id: evd-sci-fi-future-precedents-002
+  field: 创作过程/保罗
+  source_id: ch28-united-states
+  source_span: L308
+  original_quote: 这些杂志的封面和插图都由插图家法兰克·R.保罗（Frank R. Paul, 1884—1963）创作，包括未来主义的交通工具、机器甚至整个城市（彩图44）。
+  claim_scope: basic_fact
+  accessed_date: null
+- evidence_id: evd-sci-fi-future-precedents-003
+  field: 创作过程/背景
+  source_id: ch28-united-states
+  source_span: L312
+  original_quote: 还不清楚贝尔·盖迪斯是否直接参考了任何前面提及的先例，但这些先例提供了将公众注意力转向未来的背景，人们可能期待发现一个流线型设计的新世界。
+  claim_scope: basic_fact
+  accessed_date: null

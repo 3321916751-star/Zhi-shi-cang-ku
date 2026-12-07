@@ -1,0 +1,46 @@
+# 证据表 · zeisel-castleton-dinnerware
+# 生成：scripts/build_evidence.py（evidence_id / source_id / source_span / original_quote 不要手改）
+# 手填：field =「<字段组>/<项目>」，claim_scope = 五级之一
+# 空 field 或空 claim_scope 视为未登记，check_evidence.py 报 E。
+schema_version: 1
+kind: evidence-table
+ku_id: works/zeisel-castleton-dinnerware.md
+ku_type: work
+doc_id: ch28-united-states
+independence_group: book_ch28-united-states
+evidence:
+- evidence_id: evd-zeisel-castleton-dinnerware-001
+  field: 创作过程/投产
+  source_id: ch28-united-states
+  source_span: L183
+  original_quote: 尽管这套晚宴餐具1943年就已经着手准备，但直到战后才投入生产，那时现代艺术博物馆才大张旗鼓地通过举办一场特展将它介绍给公众。
+  claim_scope: basic_fact
+  accessed_date: null
+- evidence_id: evd-zeisel-castleton-dinnerware-002
+  field: 创作过程/对比
+  source_id: ch28-united-states
+  source_span: L183
+  original_quote: 卡斯尔顿的餐具采用瓷器，使人联想到玛格瑞特·弗瑞德兰德-瓦尔德海姆（Marguerite Friedländer-Wildenhain）和特鲁多·派推（Trude Petri）等欧洲设计师的晚宴餐具。
+  claim_scope: basic_fact
+  accessed_date: null
+- evidence_id: evd-zeisel-castleton-dinnerware-003
+  field: 创作过程/造型
+  source_id: ch28-united-states
+  source_span: L183
+  original_quote: 按照现代艺术博物馆的包豪斯美学，蔡塞尔设计的造型也是简朴的（图28.05）。
+  claim_scope: basic_fact
+  accessed_date: null
+- evidence_id: evd-zeisel-castleton-dinnerware-004
+  field: 创作过程/造型
+  source_id: ch28-united-states
+  source_span: L183
+  original_quote: 餐具的造型也比其他餐具薄，采用了优雅的有机曲线。
+  claim_scope: basic_fact
+  accessed_date: null
+- evidence_id: evd-zeisel-castleton-dinnerware-005
+  field: 创作过程/造型
+  source_id: ch28-united-states
+  source_span: L183
+  original_quote: 无论盘子、杯子、碗还是咖啡壶，都采用了鲜明的几何形式，传达出现代艺术博物馆的美学理念。
+  claim_scope: basic_fact
+  accessed_date: null

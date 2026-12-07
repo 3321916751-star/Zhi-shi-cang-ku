@@ -1,0 +1,32 @@
+# 证据表 · robert-dickie
+# 生成：scripts/build_evidence.py（evidence_id / source_id / source_span / original_quote 不要手改）
+# 手填：field =「<字段组>/<项目>」，claim_scope = 五级之一
+# 空 field 或空 claim_scope 视为未登记，check_evidence.py 报 E。
+schema_version: 1
+kind: evidence-table
+ku_id: persons/robert-dickie.md
+ku_type: person
+doc_id: ch31-commonwealth
+independence_group: book_ch31-commonwealth
+evidence:
+- evidence_id: evd-robert-dickie-001
+  field: 创作过程/发明
+  source_id: ch31-commonwealth
+  source_span: L628
+  original_quote: 1905年，迪奇发明了第一台邮票贩卖机，并于同年将一台贩卖机安装在了惠灵顿的邮政总局。
+  claim_scope: basic_fact
+  accessed_date: null
+- evidence_id: evd-robert-dickie-002
+  field: 创作过程/生产
+  source_id: ch31-commonwealth
+  source_span: L628
+  original_quote: 迪奇的专利样机在英国完成实验以后，1907年推出了生产系列的机器。
+  claim_scope: basic_fact
+  accessed_date: null
+- evidence_id: evd-robert-dickie-003
+  field: 创作过程/授权
+  source_id: ch31-commonwealth
+  source_span: L628
+  original_quote: 随后，迪奇授权在全国各地销售这款机器，与包括英国电机有限公司在内的同样进军海外市场的其他公司进行竞争。
+  claim_scope: basic_fact
+  accessed_date: null

@@ -1,0 +1,32 @@
+# 证据表 · estlander-craft-school
+# 生成：scripts/build_evidence.py（evidence_id / source_id / source_span / original_quote 不要手改）
+# 手填：field =「<字段组>/<项目>」，claim_scope = 五级之一
+# 空 field 或空 claim_scope 视为未登记，check_evidence.py 报 E。
+schema_version: 1
+kind: evidence-table
+ku_id: persons/estlander-craft-school.md
+ku_type: person
+doc_id: ch26-scandinavia
+independence_group: book_ch26-scandinavia
+evidence:
+- evidence_id: evd-estlander-craft-school-001
+  field: 基本信息/身份
+  source_id: ch26-scandinavia
+  source_span: L211
+  original_quote: 1871年，教育家卡尔·古斯塔夫·耶斯特兰达（Carl Gustaf Estlander, 1834—1910）建立了一所新的艺术和工艺品学校，为其工作在芬兰手工制品行业的年轻人提供更好的训练。
+  claim_scope: basic_fact
+  accessed_date: null
+- evidence_id: evd-estlander-craft-school-002
+  field: 创作过程/协会
+  source_id: ch26-scandinavia
+  source_span: L211
+  original_quote: 4年后，耶斯特兰达又帮助创立了芬兰工艺品和设计协会（Konstfitföreningen i Finland）来接手管理学校。
+  claim_scope: basic_fact
+  accessed_date: null
+- evidence_id: evd-estlander-craft-school-003
+  field: 创作过程/演变
+  source_id: ch26-scandinavia
+  source_span: L211
+  original_quote: 15年后又发展为国家工业艺术中心学校。
+  claim_scope: basic_fact
+  accessed_date: null

@@ -1,0 +1,53 @@
+# 证据表 · glassblowing
+# 生成：scripts/build_evidence.py（evidence_id / source_id / source_span / original_quote 不要手改）
+# 手填：field =「<字段组>/<项目>」，claim_scope = 五级之一
+# 空 field 或空 claim_scope 视为未登记，check_evidence.py 报 E。
+schema_version: 1
+kind: evidence-table
+ku_id: procedures/glassblowing.md
+ku_type: procedure
+doc_id: ch03-classical-byzantine
+independence_group: book_ch03-classical-byzantine
+evidence:
+- evidence_id: evd-glassblowing-001
+  field: 基本信息/前期背景
+  source_id: ch03-classical-byzantine
+  source_span: L103
+  original_quote: 然而，在罗马手工艺改革的过程中，玻璃制品再次兴起。
+  claim_scope: source_claim
+  accessed_date: null
+- evidence_id: evd-glassblowing-002
+  field: 基本信息/出现时间
+  source_id: ch03-classical-byzantine
+  source_span: L103
+  original_quote: 公元前1世纪期间，玻璃吹制技术的发明彻底改变了这一过程。
+  claim_scope: basic_fact
+  accessed_date: null
+- evidence_id: evd-glassblowing-003
+  field: 步骤/吹胀成型
+  source_id: ch03-classical-byzantine
+  source_span: L103
+  original_quote: 融化后的玻璃通过由内而外吹胀可以被塑造成容器或其他物品。
+  claim_scope: basic_fact
+  accessed_date: null
+- evidence_id: evd-glassblowing-004
+  field: 步骤/模具成型
+  source_id: ch03-classical-byzantine
+  source_span: L103
+  original_quote: 人们有时也会将容器置于模具中塑成特殊形状。
+  claim_scope: basic_fact
+  accessed_date: null
+- evidence_id: evd-glassblowing-005
+  field: 步骤/表面加工
+  source_id: ch03-classical-byzantine
+  source_span: L103
+  original_quote: 罗马人还精通玻璃切削，将玻璃表层制成浮雕图形。
+  claim_scope: basic_fact
+  accessed_date: null
+- evidence_id: evd-glassblowing-006
+  field: 实施案例/波特兰花瓶
+  source_id: ch03-classical-byzantine
+  source_span: L103
+  original_quote: 公元前1世纪的波特兰花瓶（Portland Vase）就是很好的例子，紫罗兰双耳瓶外层覆盖着一层坚硬的白色玻璃，玻璃上雕刻着一名身体略微倾斜的女性与侧面的几名裸体男性的画面（图3.05）。
+  claim_scope: basic_fact
+  accessed_date: null

@@ -1,0 +1,32 @@
+# 证据表 · complementary-economy-posters
+# 生成：scripts/build_evidence.py（evidence_id / source_id / source_span / original_quote 不要手改）
+# 手填：field =「<字段组>/<项目>」，claim_scope = 五级之一
+# 空 field 或空 claim_scope 视为未登记，check_evidence.py 报 E。
+schema_version: 1
+kind: evidence-table
+ku_id: terms/complementary-economy-posters.md
+ku_type: term
+doc_id: ch23-britain
+independence_group: book_ch23-britain
+evidence:
+- evidence_id: evd-complementary-economy-posters-001
+  field: 创作过程/意象
+  source_id: ch23-britain
+  source_span: L12
+  original_quote: 营销管理局海报营销的潜在战略是“互补经济”的表现形式，“互补经济”意味着殖民地在原材料方面的供给，于是在插图中表现的是殖民地领土将自身的原材料送到英国以换取工业产品和食物。
+  claim_scope: basic_fact
+  accessed_date: null
+- evidence_id: evd-complementary-economy-posters-002
+  field: 创作过程/先例
+  source_id: ch23-britain
+  source_span: L12
+  original_quote: 英国一直努力渴求于此，是因为他们早在19世纪就开始向印度输出纺织品。
+  claim_scope: basic_fact
+  accessed_date: null
+- evidence_id: evd-complementary-economy-posters-003
+  field: 评价与研究/负面效应
+  source_id: ch23-britain
+  source_span: L12
+  original_quote: 营销管理 局海报运动也有着负面作用，强化了老一套民族与种族的区分——大概在一定意义上形成了印度水稻女工、锡兰的采茶女工之类的概念，还包括乌干达、坦噶尼喀（Tanganyika）、罗得西亚（Rhodesia）和尼亚萨兰（Nyasaland）等地的棉花采摘黑人劳工。
+  claim_scope: basic_fact
+  accessed_date: null

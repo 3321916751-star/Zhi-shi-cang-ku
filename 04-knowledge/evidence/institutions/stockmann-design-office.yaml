@@ -1,0 +1,46 @@
+# 证据表 · stockmann-design-office
+# 生成：scripts/build_evidence.py（evidence_id / source_id / source_span / original_quote 不要手改）
+# 手填：field =「<字段组>/<项目>」，claim_scope = 五级之一
+# 空 field 或空 claim_scope 视为未登记，check_evidence.py 报 E。
+schema_version: 1
+kind: evidence-table
+ku_id: institutions/stockmann-design-office.md
+ku_type: institution
+doc_id: ch26-scandinavia
+independence_group: book_ch26-scandinavia
+evidence:
+- evidence_id: evd-stockmann-design-office-001
+  field: 基本信息/性质
+  source_id: ch26-scandinavia
+  source_span: L256
+  original_quote: 除了设计家具但不在项目中教书的奥托·布鲁诺，另一位在中心学校的重要人物是沃纳·韦斯特（Werner West, 1890—1959），他是芬兰第一批强调设计要为批量化生产服务的设计师之一。
+  claim_scope: basic_fact
+  accessed_date: null
+- evidence_id: evd-stockmann-design-office-002
+  field: 基本信息/成立
+  source_id: ch26-scandinavia
+  source_span: L256
+  original_quote: 斯多克曼百货公司 于 1919 年收购了凯拉瓦（Kerava）家具工厂，并建立了自己的设计工作室。
+  claim_scope: basic_fact
+  accessed_date: null
+- evidence_id: evd-stockmann-design-office-003
+  field: 创作过程/模型
+  source_id: ch26-scandinavia
+  source_span: L258
+  original_quote: 斯多克曼百货公司的设计室以一家以斯德哥尔摩的百货商店诺迪斯科·科帕尼特（Nordisk Kompaniet）的设计室为模型而建立。
+  claim_scope: basic_fact
+  accessed_date: null
+- evidence_id: evd-stockmann-design-office-004
+  field: 创作过程/设计项目
+  source_id: ch26-scandinavia
+  source_span: L258
+  original_quote: 除了生产商店里销售的家具，斯多克曼百货公司设计室还为赫尔辛基咖啡馆尼森（Nissen）、芬兰国家博物馆、芬兰保险公司以及赫尔辛基酒店托尼（Torni）提供室内用品。
+  claim_scope: basic_fact
+  accessed_date: null
+- evidence_id: evd-stockmann-design-office-005
+  field: 创作过程/人物
+  source_id: ch26-scandinavia
+  source_span: L258
+  original_quote: 韦斯特自己的家具都很简陋，他虽然不是一位严格的功能主义者但是一位早期的现实主义者。
+  claim_scope: basic_fact
+  accessed_date: null

@@ -1,0 +1,32 @@
+# 证据表 · teige-functionalist-typography
+# 生成：scripts/build_evidence.py（evidence_id / source_id / source_span / original_quote 不要手改）
+# 手填：field =「<字段组>/<项目>」，claim_scope = 五级之一
+# 空 field 或空 claim_scope 视为未登记，check_evidence.py 报 E。
+schema_version: 1
+kind: evidence-table
+ku_id: terms/teige-functionalist-typography.md
+ku_type: term
+doc_id: ch25-central-eastern-europe
+independence_group: book_ch25-central-eastern-europe
+evidence:
+- evidence_id: evd-teige-functionalist-typography-001
+  field: 基本信息/性质
+  source_id: ch25-central-eastern-europe
+  source_span: L233
+  original_quote: 泰格于1927年在捷克平面设计杂志《版式设计》（Typografia）上发表了文章《现代版式设计》，他指出结构主义在过去几年中已经扎根于捷克平面设计中，并试图将其本质的原则与其浅层的装饰性应用区分开来。
+  claim_scope: basic_fact
+  accessed_date: null
+- evidence_id: evd-teige-functionalist-typography-002
+  field: 创作过程/六要求
+  source_id: ch25-central-eastern-europe
+  source_span: L233
+  original_quote: 泰格提出现代印版式设计的六条要求：清晰可读的字体，平衡的空间，符合视觉原理的字体，组合式的图像，将字体转化为“字体图像”（Typophoto）。
+  claim_scope: basic_fact
+  accessed_date: null
+- evidence_id: evd-teige-functionalist-typography-003
+  field: 创作过程/拜尔
+  source_id: ch25-central-eastern-europe
+  source_span: L233
+  original_quote: 泰格也认可赫伯特·拜尔（Herbert Bayer）的通用字体，虽然他随后对单个字母做出了一些调整。
+  claim_scope: basic_fact
+  accessed_date: null

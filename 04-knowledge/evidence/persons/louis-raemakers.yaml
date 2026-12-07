@@ -1,0 +1,25 @@
+# 证据表 · louis-raemakers
+# 生成：scripts/build_evidence.py（evidence_id / source_id / source_span / original_quote 不要手改）
+# 手填：field =「<字段组>/<项目>」，claim_scope = 五级之一
+# 空 field 或空 claim_scope 视为未登记，check_evidence.py 报 E。
+schema_version: 1
+kind: evidence-table
+ku_id: persons/louis-raemakers.md
+ku_type: person
+doc_id: ch19-first-world-war
+independence_group: book_ch19-first-world-war
+evidence:
+- evidence_id: evd-louis-raemakers-001
+  field: 基本信息/身份
+  source_id: ch19-first-world-war
+  source_span: L74
+  original_quote: 战时宣传部发行的第一本小册子中展示了荷兰画家、漫画家路易斯·雷马克斯（Louis Raemakers, 1869—1956年）所作的有关德国士兵的贬义漫画插图。
+  claim_scope: basic_fact
+  accessed_date: null
+- evidence_id: evd-louis-raemakers-002
+  field: 创作过程/目的
+  source_id: ch19-first-world-war
+  source_span: L74
+  original_quote: 这些插图旨在指控那些支持德国军队对比利时公民进行恐怖活动的人。
+  claim_scope: basic_fact
+  accessed_date: null

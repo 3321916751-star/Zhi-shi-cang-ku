@@ -1,0 +1,39 @@
+# 证据表 · jan-toorop
+# 生成：scripts/build_evidence.py（evidence_id / source_id / source_span / original_quote 不要手改）
+# 手填：field =「<字段组>/<项目>」，claim_scope = 五级之一
+# 空 field 或空 claim_scope 视为未登记，check_evidence.py 报 E。
+schema_version: 1
+kind: evidence-table
+ku_id: persons/jan-toorop.md
+ku_type: person
+doc_id: ch12-art-nouveau
+independence_group: book_ch12-art-nouveau
+evidence:
+- evidence_id: evd-jan-toorop-001
+  field: 题名/中文名
+  source_id: ch12-art-nouveau
+  source_span: L274
+  original_quote: 然而，最为人知的新艺术范例或许是由艺术家扬·托岁普（Jan Toorop）为代尔夫特色拉油（Delftsche Slaolie）所设计的海报，他生于爪哇，年轻时就吸收了那里的文化。
+  claim_scope: basic_fact
+  accessed_date: null
+- evidence_id: evd-jan-toorop-002
+  field: 创作过程/代尔夫特海报
+  source_id: ch12-art-nouveau
+  source_span: L274
+  original_quote: 他的海报以弯曲的线将拉长的爪哇木偶人物组合起来，这样的方式可能源于他对象征主义的兴趣。
+  claim_scope: basic_fact
+  accessed_date: null
+- evidence_id: evd-jan-toorop-003
+  field: 创作过程/《三座桥》
+  source_id: ch12-art-nouveau
+  source_span: L274
+  original_quote: 1893年，特鲁普的神秘绘画《三座桥》（The Tree Brides）发表在英国设计杂志《工作室》（The Studio）中，这幅作品推动了艺术与手工艺运动在欧洲大陆产生了颇大的影响，特别是对格拉斯哥的查尔斯·雷尼·麦金托什和玛格丽特·麦克唐纳产生了强烈影响。
+  claim_scope: basic_fact
+  accessed_date: null
+- evidence_id: evd-jan-toorop-004
+  field: 创作过程/书籍封面
+  source_id: ch12-art-nouveau
+  source_span: L278
+  original_quote: 让·特罗普为库普勒斯的情色神话小说《心智》（Psyche）和路易斯的《想象力之书》（Ahn-de Jongh's Een Boek van Verbeelding）所做的封面显示了同样的源于爪哇蜡染和影子木偶的装饰的发展，这在他的海报代尔夫特沙拉油海报中很明显。
+  claim_scope: basic_fact
+  accessed_date: null

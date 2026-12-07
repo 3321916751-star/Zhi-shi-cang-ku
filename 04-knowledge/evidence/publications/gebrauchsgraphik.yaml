@@ -1,0 +1,25 @@
+# 证据表 · gebrauchsgraphik
+# 生成：scripts/build_evidence.py（evidence_id / source_id / source_span / original_quote 不要手改）
+# 手填：field =「<字段组>/<项目>」，claim_scope = 五级之一
+# 空 field 或空 claim_scope 视为未登记，check_evidence.py 报 E。
+schema_version: 1
+kind: evidence-table
+ku_id: publications/gebrauchsgraphik.md
+ku_type: publication
+doc_id: ch21-weimar-germany
+independence_group: book_ch21-weimar-germany
+evidence:
+- evidence_id: evd-gebrauchsgraphik-001
+  field: 基本信息/时间
+  source_id: ch21-weimar-germany
+  source_span: L442
+  original_quote: “国际广告艺术”（Gebrauchsgraphik）的名称得到了比“广告艺术”（Reklamekunst）和“公共艺术”（Werbekunst）更为广泛地应用，因为其能够适用于更广阔的范 围，同时，它还成为一本1926年出版的重要商业艺术杂志的名称，其中刊登着德国及其他国家设计团体的商业艺术活动新闻。
+  claim_scope: basic_fact
+  accessed_date: null
+- evidence_id: evd-gebrauchsgraphik-002
+  field: 评价与研究/定位
+  source_id: ch21-weimar-germany
+  source_span: L469
+  original_quote: 德国的商业艺术从《国际广告艺术》(Gebrauchsgraphik，译者注：这本杂志的英文 名为 International Advertising Art）的出版中获得了国际身份，这本自1924年出现的杂志出版了德国设计师及其海外同行为文章所附的插画，编辑H.K.弗伦策尔（H.K.Frenzel）是活跃的德国商业艺术家，他邀请德国的设计师们为杂志设计具有个人风格的封面，这样就为他们提供了更为充分的曝光机会，他曾经力推过海报设计师路德维希·霍尔韦恩并通过树立霍尔韦恩在杂志中的地位以此提升他的声望。
+  claim_scope: basic_fact
+  accessed_date: null

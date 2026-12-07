@@ -1,0 +1,32 @@
+# 证据表 · art-director
+# 生成：scripts/build_evidence.py（evidence_id / source_id / source_span / original_quote 不要手改）
+# 手填：field =「<字段组>/<项目>」，claim_scope = 五级之一
+# 空 field 或空 claim_scope 视为未登记，check_evidence.py 报 E。
+schema_version: 1
+kind: evidence-table
+ku_id: terms/art-director.md
+ku_type: term
+doc_id: ch09-exhibitions-britain
+independence_group: book_ch09-exhibitions-britain
+evidence:
+- evidence_id: evd-art-director-001
+  field: 创作过程/成因
+  source_id: ch09-exhibitions-britain
+  source_span: L195
+  original_quote: 以《伦敦新闻画报》为代表的每周画报的出版需要艺术师、木刻工、排版工、排字工和出版人等更多工种，这就引出了艺术总监这一需要 负责整个出版流程的新职位。
+  claim_scope: source_claim
+  accessed_date: null
+- evidence_id: evd-art-director-002
+  field: 基本信息/最早记录
+  source_id: ch09-exhibitions-britain
+  source_span: L195
+  original_quote: 艺术总监职位是如何演变成一门专业目前仍不清楚，只知道早在1848年，一位匿名英国出版商开始使用“艺术总监”的职位名来招聘全职员工，负责“监督指导出版社的图片准备工作，并可以为此工作投入全部精力”。
+  claim_scope: basic_fact
+  accessed_date: null
+- evidence_id: evd-art-director-003
+  field: 评价与研究/趋势
+  source_id: ch09-exhibitions-britain
+  source_span: L197
+  original_quote: 此类图书以及期刊的制作规模更大且复杂度更高，这无疑需要艺术总监掌控全程，在下一个世纪的发展中，这一角色成为出版流程中不可或缺的一部分。
+  claim_scope: interpretive_claim
+  accessed_date: null

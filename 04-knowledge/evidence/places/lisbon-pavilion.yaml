@@ -1,0 +1,46 @@
+# 证据表 · lisbon-pavilion
+# 生成：scripts/build_evidence.py（evidence_id / source_id / source_span / original_quote 不要手改）
+# 手填：field =「<字段组>/<项目>」，claim_scope = 五级之一
+# 空 field 或空 claim_scope 视为未登记，check_evidence.py 报 E。
+schema_version: 1
+kind: evidence-table
+ku_id: places/lisbon-pavilion.md
+ku_type: place
+doc_id: ch29-latin-america-caribbean
+independence_group: book_ch29-latin-america-caribbean
+evidence:
+- evidence_id: evd-lisbon-pavilion-001
+  field: 创作过程/对比
+  source_id: ch29-latin-america-caribbean
+  source_span: L524
+  original_quote: 里斯本的巴西馆没有科斯塔和尼迈耶为纽约展馆所设计的现代建筑的痕迹。
+  claim_scope: basic_fact
+  accessed_date: null
+- evidence_id: evd-lisbon-pavilion-002
+  field: 创作过程/入口
+  source_id: ch29-latin-america-caribbean
+  source_span: L524
+  original_quote: 实际上，其入口便展现了葡萄牙人入侵之前巴西的文化根源，通过提取自前哥伦比亚的马拉加拉文明的雕塑形象的描绘表现了出来。
+  claim_scope: basic_fact
+  accessed_date: null
+- evidence_id: evd-lisbon-pavilion-003
+  field: 创作过程/设计
+  source_id: ch29-latin-america-caribbean
+  source_span: L524
+  original_quote: 这都是由建筑设计师罗伯托·拉科姆（Roberto Lacombe，生卒不详）设计的。
+  claim_scope: basic_fact
+  accessed_date: null
+- evidence_id: evd-lisbon-pavilion-004
+  field: 创作过程/壁画
+  source_id: ch29-latin-america-caribbean
+  source_span: L524
+  original_quote: 不过，纽约展馆的室内设计淡化了瓦加斯的独裁统治，而里斯本展馆则运用了一幅巨大的蒙太奇壁画，来记录瓦加斯政权的成就。
+  claim_scope: basic_fact
+  accessed_date: null
+- evidence_id: evd-lisbon-pavilion-005
+  field: 创作过程/形象
+  source_id: ch29-latin-america-caribbean
+  source_span: L524
+  original_quote: 纽约馆和里斯本馆在设计上的差异，体现了瓦加斯政权在两种不同国家形象间的转换操控，一种是可以为了美国利益与其并肩作战的拉美国家形象，在二战中巴西的确是这样做的；另一种是向其前宗主国展现的一个强大而统一的国家形象，而这恰恰是在热图利 奥·瓦加斯的强权统治下实现的。
+  claim_scope: basic_fact
+  accessed_date: null

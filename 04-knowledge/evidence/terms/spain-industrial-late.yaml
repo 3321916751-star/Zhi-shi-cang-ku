@@ -1,0 +1,32 @@
+# 证据表 · spain-industrial-late
+# 生成：scripts/build_evidence.py（evidence_id / source_id / source_span / original_quote 不要手改）
+# 手填：field =「<字段组>/<项目>」，claim_scope = 五级之一
+# 空 field 或空 claim_scope 视为未登记，check_evidence.py 报 E。
+schema_version: 1
+kind: evidence-table
+ku_id: terms/spain-industrial-late.md
+ku_type: term
+doc_id: ch24-western-southern-europe
+independence_group: book_ch24-western-southern-europe
+evidence:
+- evidence_id: evd-spain-industrial-late-001
+  field: 基本信息/范围
+  source_id: ch24-western-southern-europe
+  source_span: L675
+  original_quote: 西班牙曾经是一个拥有广大疆域的世界强国，然而从18世纪开始，它在世界上的权威和影响力逐渐下降。
+  claim_scope: basic_fact
+  accessed_date: null
+- evidence_id: evd-spain-industrial-late-002
+  field: 创作过程/殖民
+  source_id: ch24-western-southern-europe
+  source_span: L675
+  original_quote: 作为一个殖民强国、西班牙更多地依赖从其殖民地进口并销售原材料，而不是依赖于国内工业的发展，因此没有积极参与工业革命。
+  claim_scope: basic_fact
+  accessed_date: null
+- evidence_id: evd-spain-industrial-late-003
+  field: 创作过程/转折
+  source_id: ch24-western-southern-europe
+  source_span: L675
+  original_quote: 然而，在1888年的巴塞罗那世界博览会（Barcelona's Universal Exhibition）上，加泰罗尼亚（Catalonia）的工业发展被广为称道，并在此之后继续发展。
+  claim_scope: basic_fact
+  accessed_date: null

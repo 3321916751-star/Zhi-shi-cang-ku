@@ -1,0 +1,39 @@
+# 证据表 · philips
+# 生成：scripts/build_evidence.py（evidence_id / source_id / source_span / original_quote 不要手改）
+# 手填：field =「<字段组>/<项目>」，claim_scope = 五级之一
+# 空 field 或空 claim_scope 视为未登记，check_evidence.py 报 E。
+schema_version: 1
+kind: evidence-table
+ku_id: institutions/philips.md
+ku_type: institution
+doc_id: ch24-western-southern-europe
+independence_group: book_ch24-western-southern-europe
+evidence:
+- evidence_id: evd-philips-001
+  field: 创作过程/转型
+  source_id: ch24-western-southern-europe
+  source_span: L166
+  original_quote: 由于在第一次世界大战中荷兰保持中立，在飞利浦公司的英国和德国竞争对手卷入战争的时候，它扩大了国际市场。
+  claim_scope: basic_fact
+  accessed_date: null
+- evidence_id: evd-philips-002
+  field: 创作过程/规模
+  source_id: ch24-western-southern-europe
+  source_span: L166
+  original_quote: 飞利浦公司的第一台收音机取得了很大的成功，到1929年，公司的员工数量翻了一番，达到20000人。
+  claim_scope: basic_fact
+  accessed_date: null
+- evidence_id: evd-philips-003
+  field: 创作过程/产品
+  source_id: ch24-western-southern-europe
+  source_span: L168
+  original_quote: 很快飞利浦开始自己生产销售这种材料，并将其命名为“Philite”。
+  claim_scope: basic_fact
+  accessed_date: null
+- evidence_id: evd-philips-004
+  field: 创作过程/组织
+  source_id: ch24-western-southern-europe
+  source_span: L172
+  original_quote: 1929年左右，飞利浦公司就有了自己的设计院，该院聘请的主要是技术绘图人员和建筑专家。
+  claim_scope: basic_fact
+  accessed_date: null

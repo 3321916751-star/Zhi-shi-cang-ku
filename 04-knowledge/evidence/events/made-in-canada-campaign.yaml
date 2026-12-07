@@ -1,0 +1,39 @@
+# 证据表 · made-in-canada-campaign
+# 生成：scripts/build_evidence.py（evidence_id / source_id / source_span / original_quote 不要手改）
+# 手填：field =「<字段组>/<项目>」，claim_scope = 五级之一
+# 空 field 或空 claim_scope 视为未登记，check_evidence.py 报 E。
+schema_version: 1
+kind: evidence-table
+ku_id: events/made-in-canada-campaign.md
+ku_type: event
+doc_id: ch31-commonwealth
+independence_group: book_ch31-commonwealth
+evidence:
+- evidence_id: evd-made-in-canada-campaign-001
+  field: 创作过程/发起
+  source_id: ch31-commonwealth
+  source_span: L89
+  original_quote: 1915年，行会发起了“加拿大制造”运动，并在第一次世界大战中发挥了重要作用。
+  claim_scope: basic_fact
+  accessed_date: null
+- evidence_id: evd-made-in-canada-campaign-002
+  field: 创作过程/比赛
+  source_id: ch31-commonwealth
+  source_span: L89
+  original_quote: 它为加拿大饰品举办了几场比赛，以弥补因战争而导致的德国饰品短缺的问题。
+  claim_scope: basic_fact
+  accessed_date: null
+- evidence_id: evd-made-in-canada-campaign-003
+  field: 创作过程/海外
+  source_id: ch31-commonwealth
+  source_span: L89
+  original_quote: 同时，它还在国外推动加拿大手工艺品，并在1924年在温布利（Wembley）举办的大英帝国展会上获得荣誉证书。
+  claim_scope: basic_fact
+  accessed_date: null
+- evidence_id: evd-made-in-canada-campaign-004
+  field: 创作过程/排除
+  source_id: ch31-commonwealth
+  source_span: L89
+  original_quote: 然而，令人惊讶的是，魁北克政府并没有将该行会列入20世纪20年代末的工艺品复兴计划中，这或许是因为男性沙文主义，又或许是他们希望保持该项目作为法语地区项目的主动性。
+  claim_scope: basic_fact
+  accessed_date: null

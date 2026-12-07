@@ -1,0 +1,32 @@
+# 证据表 · lissitzky-kunstismen-swiss
+# 生成：scripts/build_evidence.py（evidence_id / source_id / source_span / original_quote 不要手改）
+# 手填：field =「<字段组>/<项目>」，claim_scope = 五级之一
+# 空 field 或空 claim_scope 视为未登记，check_evidence.py 报 E。
+schema_version: 1
+kind: evidence-table
+ku_id: publications/lissitzky-kunstismen-swiss.md
+ku_type: publication
+doc_id: ch24-western-southern-europe
+independence_group: book_ch24-western-southern-europe
+evidence:
+- evidence_id: evd-lissitzky-kunstismen-swiss-001
+  field: 基本信息/作者
+  source_id: ch24-western-southern-europe
+  source_span: L535
+  original_quote: 比 ABC 杂志更具影响力的是利西茨基与德裔法国艺术家汉斯·阿尔普合著的书《艺术的价值》（Die Kunstismen）。
+  claim_scope: basic_fact
+  accessed_date: null
+- evidence_id: evd-lissitzky-kunstismen-swiss-002
+  field: 创作过程/封面
+  source_id: ch24-western-southern-europe
+  source_span: L535
+  original_quote: 这本书调查了 1914 年到 1924 年的所有艺术运动，封面上突出了“艺术馆”（Kunstismen）一词，并将该词分成几个部分以便框定作者所探讨的所有运动（图 24.21）。
+  claim_scope: basic_fact
+  accessed_date: null
+- evidence_id: evd-lissitzky-kunstismen-swiss-003
+  field: 创作过程/版式
+  source_id: ch24-western-southern-europe
+  source_span: L535
+  original_quote: 在它的页面布局中，利西茨基主要采用白色空间，并插入艺术家的照片、艺术品和最小号的标题来标记每一次运动。
+  claim_scope: basic_fact
+  accessed_date: null

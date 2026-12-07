@@ -1,0 +1,39 @@
+# 证据表 · chen-zhifo-book-covers
+# 生成：scripts/build_evidence.py（evidence_id / source_id / source_span / original_quote 不要手改）
+# 手填：field =「<字段组>/<项目>」，claim_scope = 五级之一
+# 空 field 或空 claim_scope 视为未登记，check_evidence.py 报 E。
+schema_version: 1
+kind: evidence-table
+ku_id: works/chen-zhifo-book-covers.md
+ku_type: work
+doc_id: ch35-asia-china-siam
+independence_group: book_ch35-asia-china-siam
+evidence:
+- evidence_id: evd-chen-zhifo-book-covers-001
+  field: 创作过程/影响
+  source_id: ch35-asia-china-siam
+  source_span: L270
+  original_quote: 此后，尤其是在1931年为《现代学生》（Modern Student）设计的封面中包含了欧洲插画的痕迹，但是这些都与复杂的装饰图案叠加在了一起。
+  claim_scope: basic_fact
+  accessed_date: null
+- evidence_id: evd-chen-zhifo-book-covers-002
+  field: 创作过程/职业
+  source_id: ch35-asia-china-siam
+  source_span: L270
+  original_quote: 作为一名职业商业艺术家，陈之佛必须创作他的客户们喜爱的图像，因此，他擅于描绘女性并精于装饰形式。
+  claim_scope: basic_fact
+  accessed_date: null
+- evidence_id: evd-chen-zhifo-book-covers-003
+  field: 创作过程/传统
+  source_id: ch35-asia-china-siam
+  source_span: L270
+  original_quote: 1933年出版的鲁迅的一本作品集中，陈之佛以传统的中国寺庙为基础， 创造了一种质朴的直线组成形式，这为鲁迅题写书名提供了空间。
+  claim_scope: basic_fact
+  accessed_date: null
+- evidence_id: evd-chen-zhifo-book-covers-004
+  field: 创作过程/教材
+  source_id: ch35-asia-china-siam
+  source_span: L270
+  original_quote: 陈之佛还在上海和广州教授商业美术，并出版了一些基础设计类的书籍，其中包括大众教科书《图案过程》（Tuan Goucheng），这本教材于1930年初版，此后多次再版。
+  claim_scope: basic_fact
+  accessed_date: null

@@ -1,0 +1,39 @@
+# 证据表 · nz-traditional-furniture
+# 生成：scripts/build_evidence.py（evidence_id / source_id / source_span / original_quote 不要手改）
+# 手填：field =「<字段组>/<项目>」，claim_scope = 五级之一
+# 空 field 或空 claim_scope 视为未登记，check_evidence.py 报 E。
+schema_version: 1
+kind: evidence-table
+ku_id: works/nz-traditional-furniture.md
+ku_type: work
+doc_id: ch31-commonwealth
+independence_group: book_ch31-commonwealth
+evidence:
+- evidence_id: evd-nz-traditional-furniture-001
+  field: 创作过程/无装饰
+  source_id: ch31-commonwealth
+  source_span: L609
+  original_quote: 大部分为新西兰家庭生产的产品，无论是家具、陶瓷还是其他商品，都没有特色装饰。
+  claim_scope: basic_fact
+  accessed_date: null
+- evidence_id: evd-nz-traditional-furniture-002
+  field: 创作过程/历史
+  source_id: ch31-commonwealth
+  source_span: L609
+  original_quote: 大型家具公司运用历史风格元素，往往会产生一些难以名状的设计，虽然像汤森·加利克（Tonson Garlick）这样的公司并不会反对加入一些更加现代化的装饰艺术趋势，诸如工艺美术风格、新艺术或古斯塔夫·斯蒂克利的使命风格（Gustav Stickley's Mission style）。
+  claim_scope: basic_fact
+  accessed_date: null
+- evidence_id: evd-nz-traditional-furniture-003
+  field: 创作过程/灯饰
+  source_id: ch31-commonwealth
+  source_span: L609
+  original_quote: 特恩布尔和琼斯（Turnbulland Jones）是一家商业照明制造商，他们批量生产了许多工艺美术风格的灯具，其中运用了由机器加工的带锤痕的钢片。
+  claim_scope: basic_fact
+  accessed_date: null
+- evidence_id: evd-nz-traditional-furniture-004
+  field: 创作过程/宣传
+  source_id: ch31-commonwealth
+  source_span: L609
+  original_quote: 他们在媒体上做了大量的宣传，称之为“艺术灯饰”（Art Light Fittings）。
+  claim_scope: basic_fact
+  accessed_date: null

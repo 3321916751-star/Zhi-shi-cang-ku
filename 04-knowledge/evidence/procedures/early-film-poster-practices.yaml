@@ -1,0 +1,32 @@
+# 证据表 · early-film-poster-practices
+# 生成：scripts/build_evidence.py（evidence_id / source_id / source_span / original_quote 不要手改）
+# 手填：field =「<字段组>/<项目>」，claim_scope = 五级之一
+# 空 field 或空 claim_scope 视为未登记，check_evidence.py 报 E。
+schema_version: 1
+kind: evidence-table
+ku_id: procedures/early-film-poster-practices.md
+ku_type: procedure
+doc_id: ch34-asia-india-burma
+independence_group: book_ch34-asia-india-burma
+evidence:
+- evidence_id: evd-early-film-poster-practices-001
+  field: 创作过程/散发
+  source_id: ch34-asia-india-burma
+  source_span: L252
+  original_quote: 早期的电影广告包括绘画横幅、剪贴画以及海报，在将要上映电影的城镇村庄中，这些印制的广告单被放置在饰有公牛的车辆上四处散发。
+  claim_scope: basic_fact
+  accessed_date: null
+- evidence_id: evd-early-film-poster-practices-002
+  field: 创作过程/字体
+  source_id: ch34-asia-india-burma
+  source_span: L252
+  original_quote: 最初，这些传单上仅有简单的字体，但随着印刷技术的提高，更具装饰性的字体和插画开始出现。
+  claim_scope: basic_fact
+  accessed_date: null
+- evidence_id: evd-early-film-poster-practices-003
+  field: 创作过程/手册
+  source_id: ch34-asia-india-burma
+  source_span: L252
+  original_quote: 自20世纪20年代开始，海报及传单成为了广告宣传中的新手法，在电影手册中，图片被用以概述电影的内容，无论是封面还是内页上的图片选取都成为特别重要的促销策略，它们代表了分销商和公众电影的内容和视觉风格。
+  claim_scope: basic_fact
+  accessed_date: null

@@ -1,0 +1,46 @@
+# 证据表 · caras-y-caretas
+# 生成：scripts/build_evidence.py（evidence_id / source_id / source_span / original_quote 不要手改）
+# 手填：field =「<字段组>/<项目>」，claim_scope = 五级之一
+# 空 field 或空 claim_scope 视为未登记，check_evidence.py 报 E。
+schema_version: 1
+kind: evidence-table
+ku_id: publications/caras-y-caretas.md
+ku_type: publication
+doc_id: ch15-other-industrialization
+independence_group: book_ch15-other-industrialization
+evidence:
+- evidence_id: evd-caras-y-caretas-001
+  field: 题名/中文名
+  source_id: ch15-other-industrialization
+  source_span: L269
+  original_quote: Caretas）的发行要晚得多，初刊于1898年。
+  claim_scope: basic_fact
+  accessed_date: null
+- evidence_id: evd-caras-y-caretas-002
+  field: 创作过程/内容
+  source_id: ch15-other-industrialization
+  source_span: L269
+  original_quote: 它刊登的东西五花八门，包括新闻、政治讽刺、文学，还有科学和文化类文章（图15.04）。
+  claim_scope: basic_fact
+  accessed_date: null
+- evidence_id: evd-caras-y-caretas-003
+  field: 创作过程/编辑
+  source_id: ch15-other-industrialization
+  source_span: L269
+  original_quote: 这本杂志的编辑是何塞·S.阿尔瓦雷茨（José S. Alvarez, 1858—1903年），别名Fray Mocho。
+  claim_scope: basic_fact
+  accessed_date: null
+- evidence_id: evd-caras-y-caretas-004
+  field: 创作过程/视觉
+  source_id: ch15-other-industrialization
+  source_span: L269
+  original_quote: 杂志的视觉成分包括绘画、照片以及漫画。
+  claim_scope: basic_fact
+  accessed_date: null
+- evidence_id: evd-caras-y-caretas-005
+  field: 创作过程/曹
+  source_id: ch15-other-industrialization
+  source_span: L269
+  original_quote: 曹早先做过《国家》日报的美术指导，后来又指导过一份名为《炸弹》（La Bomba）的观点犀利的政治讽刺杂志，它刊载了一系列“血腥漫画”，把矛头指向美国对于古巴独立战争的干涉。
+  claim_scope: basic_fact
+  accessed_date: null

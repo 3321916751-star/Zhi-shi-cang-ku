@@ -1,0 +1,46 @@
+# 证据表 · la-prose-du-transsiberien
+# 生成：scripts/build_evidence.py（evidence_id / source_id / source_span / original_quote 不要手改）
+# 手填：field =「<字段组>/<项目>」，claim_scope = 五级之一
+# 空 field 或空 claim_scope 视为未登记，check_evidence.py 报 E。
+schema_version: 1
+kind: evidence-table
+ku_id: publications/la-prose-du-transsiberien.md
+ku_type: publication
+doc_id: ch18-avant-garde
+independence_group: book_ch18-avant-garde
+evidence:
+- evidence_id: evd-la-prose-du-transsiberien-001
+  field: 基本信息/出版
+  source_id: ch18-avant-garde
+  source_span: L101
+  original_quote: 她还为诗集设计抽象的装订，这些诗集来自兰波、阿波利奈尔、桑德拉尔以及与桑德拉尔合作编写的不同寻常的先锋派书籍，《跨西伯利亚和法国小珍妮的散文》（La prose du Transsibérien et de la petite Jehanne de France）（图18.06），诗集于
+  claim_scope: basic_fact
+  accessed_date: null
+- evidence_id: evd-la-prose-du-transsiberien-002
+  field: 创作过程/形式
+  source_id: ch18-avant-garde
+  source_span: L109
+  original_quote: 这首诗在桑德拉尔的一页平行诗行和他妻子的画中展开。
+  claim_scope: basic_fact
+  accessed_date: null
+- evidence_id: evd-la-prose-du-transsiberien-003
+  field: 创作过程/形式
+  source_id: ch18-avant-garde
+  source_span: L109
+  original_quote: 这个色彩和文本的搭配是俄耳甫斯主义的一个典型例子。
+  claim_scope: basic_fact
+  accessed_date: null
+- evidence_id: evd-la-prose-du-transsiberien-004
+  field: 创作过程/字体
+  source_id: ch18-avant-garde
+  source_span: L109
+  original_quote: 为了表达旅程中变化的心境，这首诗的印刷字体、字体颜色都是多变的。
+  claim_scope: basic_fact
+  accessed_date: null
+- evidence_id: evd-la-prose-du-transsiberien-005
+  field: 评价与研究/定位
+  source_id: ch18-avant-garde
+  source_span: L109
+  original_quote: 马拉美的《骰子一掷，不会改变偶然》很显然是这本书的先例，但是桑德拉尔和他妻子是利用颜色自带的强烈情感色彩去述说他们这段火车之旅的故事。
+  claim_scope: basic_fact
+  accessed_date: null

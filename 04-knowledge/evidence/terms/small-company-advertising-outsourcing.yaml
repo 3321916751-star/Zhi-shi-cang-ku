@@ -1,0 +1,32 @@
+# 证据表 · small-company-advertising-outsourcing
+# 生成：scripts/build_evidence.py（evidence_id / source_id / source_span / original_quote 不要手改）
+# 手填：field =「<字段组>/<项目>」，claim_scope = 五级之一
+# 空 field 或空 claim_scope 视为未登记，check_evidence.py 报 E。
+schema_version: 1
+kind: evidence-table
+ku_id: terms/small-company-advertising-outsourcing.md
+ku_type: term
+doc_id: ch35-asia-china-siam
+independence_group: book_ch35-asia-china-siam
+evidence:
+- evidence_id: evd-small-company-advertising-outsourcing-001
+  field: 创作过程/外包
+  source_id: ch35-asia-china-siam
+  source_span: L201
+  original_quote: 当众多大公司纷纷设立宣传部之后，小公司只能通过外包来设计它们的广告。
+  claim_scope: basic_fact
+  accessed_date: null
+- evidence_id: evd-small-company-advertising-outsourcing-002
+  field: 创作过程/代理商
+  source_id: ch35-asia-china-siam
+  source_span: L201
+  original_quote: 虽然许多代理商都是中国人，但外国人却无所不在。
+  claim_scope: basic_fact
+  accessed_date: null
+- evidence_id: evd-small-company-advertising-outsourcing-003
+  field: 创作过程/出版
+  source_id: ch35-asia-china-siam
+  source_span: L201
+  original_quote: 商务印书馆通过出版书籍促进了广告技术的发展，其中包括译自美国出版物的《如何做广告》（How to Advertise），以及由美国心理学家和广告理论家沃尔特·迪尔·斯科特（Walter Dill Scott）撰写的开创性著作《广告心理学》（Psychology of Advertising）。
+  claim_scope: basic_fact
+  accessed_date: null

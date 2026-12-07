@@ -1,0 +1,25 @@
+# 证据表 · char-schneider
+# 生成：scripts/build_evidence.py（evidence_id / source_id / source_span / original_quote 不要手改）
+# 手填：field =「<字段组>/<项目>」，claim_scope = 五级之一
+# 空 field 或空 claim_scope 视为未登记，check_evidence.py 报 E。
+schema_version: 1
+kind: evidence-table
+ku_id: works/char-schneider.md
+ku_type: work
+doc_id: ch19-first-world-war
+independence_group: book_ch19-first-world-war
+evidence:
+- evidence_id: evd-char-schneider-001
+  field: 基本信息/制造商
+  source_id: ch19-first-world-war
+  source_span: L21
+  original_quote: 法国军火制造商施耐德公司(Schneider et Cie)也生产了他们自己的“焦施耐德”(Char Schneider)型坦克。
+  claim_scope: basic_fact
+  accessed_date: null
+- evidence_id: evd-char-schneider-002
+  field: 创作过程/结果
+  source_id: ch19-first-world-war
+  source_span: L21
+  original_quote: 当它在1917年被引进时表现得并不好，因此法国军队放弃了“焦施耐德”型坦克，而选择了英国的“马克V”型坦克。
+  claim_scope: basic_fact
+  accessed_date: null

@@ -1,0 +1,25 @@
+# 证据表 · contrasts-pugin
+# 生成：scripts/build_evidence.py（evidence_id / source_id / source_span / original_quote 不要手改）
+# 手填：field =「<字段组>/<项目>」，claim_scope = 五级之一
+# 空 field 或空 claim_scope 视为未登记，check_evidence.py 报 E。
+schema_version: 1
+kind: evidence-table
+ku_id: publications/contrasts-pugin.md
+ku_type: publication
+doc_id: ch09-exhibitions-britain
+independence_group: book_ch09-exhibitions-britain
+evidence:
+- evidence_id: evd-contrasts-pugin-001
+  field: 基本信息/出版年
+  source_id: ch09-exhibitions-britain
+  source_span: L61
+  original_quote: 1836年，普金出版了一本蚀刻版画合集《对 照》（Contrasts），对中世纪城镇与现代工业城市的优点进行了对比。
+  claim_scope: basic_fact
+  accessed_date: null
+- evidence_id: evd-contrasts-pugin-002
+  field: 创作过程/内容
+  source_id: ch09-exhibitions-britain
+  source_span: L61
+  original_quote: 在一系列的图片展示中，他将他所认为的现代教堂、门庭、圣坛、纪念碑甚至公共喷水池存在的缺陷，与中世纪作品的优势进行了对比（图9.02）。
+  claim_scope: source_claim
+  accessed_date: null

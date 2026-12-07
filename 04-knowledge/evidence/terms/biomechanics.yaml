@@ -1,0 +1,25 @@
+# 证据表 · biomechanics
+# 生成：scripts/build_evidence.py（evidence_id / source_id / source_span / original_quote 不要手改）
+# 手填：field =「<字段组>/<项目>」，claim_scope = 五级之一
+# 空 field 或空 claim_scope 视为未登记，check_evidence.py 报 E。
+schema_version: 1
+kind: evidence-table
+ku_id: terms/biomechanics.md
+ku_type: term
+doc_id: ch20-soviet-union
+independence_group: book_ch20-soviet-union
+evidence:
+- evidence_id: evd-biomechanics-001
+  field: 基本信息/发明者
+  source_id: ch20-soviet-union
+  source_span: L251
+  original_quote: 取而代之的是他发明的一种名为“生物力学”（biomechanics）的表演技巧，这是从弗雷德里克·温斯洛·泰勒（Frederick Winslow Taylor）提高工人工作效率的做法中得到的灵感。
+  claim_scope: basic_fact
+  accessed_date: null
+- evidence_id: evd-biomechanics-002
+  field: 创作过程/方法
+  source_id: ch20-soviet-union
+  source_span: L251
+  original_quote: 梅耶赫德专门设计了一套手语，演员们将不同 的手势组合在一起来表达所扮演角色的活动和情感。
+  claim_scope: basic_fact
+  accessed_date: null

@@ -1,0 +1,25 @@
+# 证据表 · bykov-bookshelf
+# 生成：scripts/build_evidence.py（evidence_id / source_id / source_span / original_quote 不要手改）
+# 手填：field =「<字段组>/<项目>」，claim_scope = 五级之一
+# 空 field 或空 claim_scope 视为未登记，check_evidence.py 报 E。
+schema_version: 1
+kind: evidence-table
+ku_id: works/bykov-bookshelf.md
+ku_type: work
+doc_id: ch20-soviet-union
+independence_group: book_ch20-soviet-union
+evidence:
+- evidence_id: evd-bykov-bookshelf-001
+  field: 基本信息/设计者
+  source_id: ch20-soviet-union
+  source_span: L187
+  original_quote: 其中最实用的一个是扎卡尔·贝科夫（Zakhar Bykov）设计的书架，它可以很容易地拆解然后装进盒子里。
+  claim_scope: basic_fact
+  accessed_date: null
+- evidence_id: evd-bykov-bookshelf-002
+  field: 评价与研究/定位
+  source_id: ch20-soviet-union
+  source_span: L187
+  original_quote: 这是构成主义设计的杰出代表，它不仅结构坚固，而且做到了有效利用材料和避免冗余元素。
+  claim_scope: basic_fact
+  accessed_date: null

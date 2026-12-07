@@ -1,0 +1,32 @@
+# 证据表 · brazil-type-foundry-gap
+# 生成：scripts/build_evidence.py（evidence_id / source_id / source_span / original_quote 不要手改）
+# 手填：field =「<字段组>/<项目>」，claim_scope = 五级之一
+# 空 field 或空 claim_scope 视为未登记，check_evidence.py 报 E。
+schema_version: 1
+kind: evidence-table
+ku_id: terms/brazil-type-foundry-gap.md
+ku_type: term
+doc_id: ch29-latin-america-caribbean
+independence_group: book_ch29-latin-america-caribbean
+evidence:
+- evidence_id: evd-brazil-type-foundry-gap-001
+  field: 创作过程/过剩
+  source_id: ch29-latin-america-caribbean
+  source_span: L553
+  original_quote: 尽管巴西的印刷 厂商过剩，但字体铸造工厂却十分短缺。
+  claim_scope: basic_fact
+  accessed_date: null
+- evidence_id: evd-brazil-type-foundry-gap-002
+  field: 创作过程/进口
+  source_id: ch29-latin-america-caribbean
+  source_span: L553
+  original_quote: 字体是从国外引进的，主要源自法国和德国。
+  claim_scope: basic_fact
+  accessed_date: null
+- evidence_id: evd-brazil-type-foundry-gap-003
+  field: 创作过程/依赖
+  source_id: ch29-latin-america-caribbean
+  source_span: L553
+  original_quote: 甚至一些像《号角》这种有着实验精神的出版物也只能依赖于可提供进口字体的某些打印公司进行印刷。
+  claim_scope: basic_fact
+  accessed_date: null

@@ -1,0 +1,32 @@
+# 证据表 · armand-peugeot
+# 生成：scripts/build_evidence.py（evidence_id / source_id / source_span / original_quote 不要手改）
+# 手填：field =「<字段组>/<项目>」，claim_scope = 五级之一
+# 空 field 或空 claim_scope 视为未登记，check_evidence.py 报 E。
+schema_version: 1
+kind: evidence-table
+ku_id: persons/armand-peugeot.md
+ku_type: person
+doc_id: ch17-modern-design
+independence_group: book_ch17-modern-design
+evidence:
+- evidence_id: evd-armand-peugeot-001
+  field: 题名/中文名
+  source_id: ch17-modern-design
+  source_span: L38
+  original_quote: 这家公司将其产品出售给经营五 金工具金属加工企业的阿尔芒·标致（Armand Peugeot, 1849—1915年）。
+  claim_scope: basic_fact
+  accessed_date: null
+- evidence_id: evd-armand-peugeot-002
+  field: 创作过程/转型
+  source_id: ch17-modern-design
+  source_span: L38
+  original_quote: 19世纪80年代，标致大规模地转型为自行车制造企业，并在1889年开始生产小型动力车。
+  claim_scope: basic_fact
+  accessed_date: null
+- evidence_id: evd-armand-peugeot-003
+  field: 评价与研究/定位
+  source_id: ch17-modern-design
+  source_span: L38
+  original_quote: 这两家公司在汽车营销上都表现出了很强的才能。
+  claim_scope: basic_fact
+  accessed_date: null

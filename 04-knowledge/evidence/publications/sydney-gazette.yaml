@@ -1,0 +1,39 @@
+# 证据表 · sydney-gazette
+# 生成：scripts/build_evidence.py（evidence_id / source_id / source_span / original_quote 不要手改）
+# 手填：field =「<字段组>/<项目>」，claim_scope = 五级之一
+# 空 field 或空 claim_scope 视为未登记，check_evidence.py 报 E。
+schema_version: 1
+kind: evidence-table
+ku_id: publications/sydney-gazette.md
+ku_type: publication
+doc_id: ch14-canada-australia-nz
+independence_group: book_ch14-canada-australia-nz
+evidence:
+- evidence_id: evd-sydney-gazette-001
+  field: 题名/中文名
+  source_id: ch14-canada-australia-nz
+  source_span: L260
+  original_quote: 各地的首批报纸都是由政府印刷所印刷的， 尤其是始发于1803年的《悉尼公报》（Sydney Gazette）和《新南威尔士广告报》（New South Wales Advertiser），但是到了19世纪20年代，独立报纸也开始发行了。
+  claim_scope: basic_fact
+  accessed_date: null
+- evidence_id: evd-sydney-gazette-002
+  field: 创作过程/设备
+  source_id: ch14-canada-australia-nz
+  source_span: L260
+  original_quote: 澳大利亚各殖民地都建起了印刷所，用英国运来的印刷机、字符、纸张和油墨印发官方文件。
+  claim_scope: basic_fact
+  accessed_date: null
+- evidence_id: evd-sydney-gazette-003
+  field: 创作过程/独立报
+  source_id: ch14-canada-australia-nz
+  source_span: L260
+  original_quote: 1824年，《澳大利亚人》（Australian）出现在新南威尔士；1831年，《悉尼先驱报》（Sydney Herald）以周报形式出现，而后在1840年又变为日报。
+  claim_scope: basic_fact
+  accessed_date: null
+- evidence_id: evd-sydney-gazette-004
+  field: 创作过程/依赖进口
+  source_id: ch14-canada-australia-nz
+  source_span: L260
+  original_quote: 这些独立报纸都要依赖从国外进口设备和用具的印刷商，殖民地政府办的报纸也得这样。
+  claim_scope: basic_fact
+  accessed_date: null

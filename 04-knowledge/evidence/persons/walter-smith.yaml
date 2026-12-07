@@ -1,0 +1,46 @@
+# 证据表 · walter-smith
+# 生成：scripts/build_evidence.py（evidence_id / source_id / source_span / original_quote 不要手改）
+# 手填：field =「<字段组>/<项目>」，claim_scope = 五级之一
+# 空 field 或空 claim_scope 视为未登记，check_evidence.py 报 E。
+schema_version: 1
+kind: evidence-table
+ku_id: persons/walter-smith.md
+ku_type: person
+doc_id: ch13-united-states
+independence_group: book_ch13-united-states
+evidence:
+- evidence_id: evd-walter-smith-001
+  field: 题名/中文名
+  source_id: ch13-united-states
+  source_span: L155
+  original_quote: 英式设计教育体制在美国由沃尔特·史密斯（Walter Smith, 1836—1886年）得以发扬光大，此人是亨利·科尔设计学校的毕业生以及利兹艺术学校的前任校长。
+  claim_scope: basic_fact
+  accessed_date: null
+- evidence_id: evd-walter-smith-002
+  field: 基本信息/职务
+  source_id: ch13-united-states
+  source_span: L155
+  original_quote: 史密斯于1871年到达波士顿，成为国家艺术教育总监与波士顿公立学校绘画总监。
+  claim_scope: basic_fact
+  accessed_date: null
+- evidence_id: evd-walter-smith-003
+  field: 创作过程/绘画必修
+  source_id: ch13-united-states
+  source_span: L155
+  original_quote: 史密斯来的那一年，绘画成为全州所有公立小学的必修课。
+  claim_scope: basic_fact
+  accessed_date: null
+- evidence_id: evd-walter-smith-004
+  field: 创作过程/师范学校
+  source_id: ch13-united-states
+  source_span: L157
+  original_quote: 该校创建于1873年，培训工业制图教师。
+  claim_scope: basic_fact
+  accessed_date: null
+- evidence_id: evd-walter-smith-005
+  field: 创作过程/著作
+  source_id: ch13-united-states
+  source_span: L157
+  original_quote: 他的绘画教学方法改弦更张，这在许多出版物中都有记载，其中一本名为《通俗工业艺术教育》（Popular Industrial Art Education），该书出版于1882年，对后世意义深远。
+  claim_scope: basic_fact
+  accessed_date: null

@@ -1,0 +1,32 @@
+# 证据表 · division-of-labour-critique
+# 生成：scripts/build_evidence.py（evidence_id / source_id / source_span / original_quote 不要手改）
+# 手填：field =「<字段组>/<项目>」，claim_scope = 五级之一
+# 空 field 或空 claim_scope 视为未登记，check_evidence.py 报 E。
+schema_version: 1
+kind: evidence-table
+ku_id: terms/division-of-labour-critique.md
+ku_type: term
+doc_id: ch10-arts-crafts
+independence_group: book_ch10-arts-crafts
+evidence:
+- evidence_id: evd-division-of-labour-critique-001
+  field: 基本信息/批评对象
+  source_id: ch10-arts-crafts
+  source_span: L15
+  original_quote: 拉斯金间接地批评了亚当·史密斯（Adam Smith），亚当在《国富论》（The Wealth of Nations, 1776年）中以一家扣针厂中的劳动分工为例揭示了工厂系统的优点。
+  claim_scope: basic_fact
+  accessed_date: null
+- evidence_id: evd-division-of-labour-critique-002
+  field: 创作过程/论点
+  source_id: ch10-arts-crafts
+  source_span: L15
+  original_quote: 与密尔（Mill）相反，拉斯金在“哥特艺术的本质”（The Nature of Gothic）中认为，劳动分工侵害了人类的自尊。
+  claim_scope: source_claim
+  accessed_date: null
+- evidence_id: evd-division-of-labour-critique-003
+  field: 创作过程/论点
+  source_id: ch10-arts-crafts
+  source_span: L15
+  original_quote: “人被划分为细小的部分——被打碎为生活的片段和碎屑；以至于一个人身上所剩余的所有才智碎片已经不足以制作一个扣针或一个钉子，而只能在制作一个扣针针尖或者一个钉子头中耗尽自身。
+  claim_scope: source_claim
+  accessed_date: null

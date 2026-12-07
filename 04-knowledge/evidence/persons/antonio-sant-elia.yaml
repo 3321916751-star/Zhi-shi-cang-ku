@@ -1,0 +1,39 @@
+# 证据表 · antonio-sant-elia
+# 生成：scripts/build_evidence.py（evidence_id / source_id / source_span / original_quote 不要手改）
+# 手填：field =「<字段组>/<项目>」，claim_scope = 五级之一
+# 空 field 或空 claim_scope 视为未登记，check_evidence.py 报 E。
+schema_version: 1
+kind: evidence-table
+ku_id: persons/antonio-sant-elia.md
+ku_type: person
+doc_id: ch18-avant-garde
+independence_group: book_ch18-avant-garde
+evidence:
+- evidence_id: evd-antonio-sant-elia-001
+  field: 基本信息/身份
+  source_id: ch18-avant-garde
+  source_span: L407
+  original_quote: 形式不断变化的想法也是安东尼奥·圣埃利亚（Antonio Sant' Elia, 1888—1916年）有远见架构的核心，他是由马里内蒂带入未来主义领域的人。
+  claim_scope: basic_fact
+  accessed_date: null
+- evidence_id: evd-antonio-sant-elia-002
+  field: 创作过程/主张
+  source_id: ch18-avant-garde
+  source_span: L407
+  original_quote: 在由马里内蒂大量剪辑的安东尼奥的“未来派建筑的宣言”中，安东尼奥·圣埃利亚呼吁建筑是源自最先进的技术和科学的，他设想了每一代人都会颠覆其城市的建筑。
+  claim_scope: basic_fact
+  accessed_date: null
+- evidence_id: evd-antonio-sant-elia-003
+  field: 创作过程/城市观
+  source_id: ch18-avant-garde
+  source_span: L407
+  original_quote: 他设想的城市景象具有特色突出的工业结构，例如发电站和强调在外面运行的办公楼电梯。
+  claim_scope: basic_fact
+  accessed_date: null
+- evidence_id: evd-antonio-sant-elia-004
+  field: 创作过程/城市观
+  source_id: ch18-avant-garde
+  source_span: L407
+  original_quote: 此外，还应该适应最先进的交通工具——汽车和飞机（图18.11）。
+  claim_scope: basic_fact
+  accessed_date: null

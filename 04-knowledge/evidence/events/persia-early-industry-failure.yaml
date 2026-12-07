@@ -1,0 +1,25 @@
+# 证据表 · persia-early-industry-failure
+# 生成：scripts/build_evidence.py（evidence_id / source_id / source_span / original_quote 不要手改）
+# 手填：field =「<字段组>/<项目>」，claim_scope = 五级之一
+# 空 field 或空 claim_scope 视为未登记，check_evidence.py 报 E。
+schema_version: 1
+kind: evidence-table
+ku_id: events/persia-early-industry-failure.md
+ku_type: event
+doc_id: ch32-middle-east
+independence_group: book_ch32-middle-east
+evidence:
+- evidence_id: evd-persia-early-industry-failure-001
+  field: 创作过程/失败
+  source_id: ch32-middle-east
+  source_span: L957
+  original_quote: 1900 年，唯一一次引进现代工业的尝试失败了。
+  claim_scope: basic_fact
+  accessed_date: null
+- evidence_id: evd-persia-early-industry-failure-002
+  field: 创作过程/竞争
+  source_id: ch32-middle-east
+  source_span: L957
+  original_quote: 由于运输系统落后，这里的工厂物料成本升高，同时劳动力缺乏生产经验，而且外国的进口商品价格低廉，国内的工厂需要面对同进口产品的激烈竞争。
+  claim_scope: basic_fact
+  accessed_date: null

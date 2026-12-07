@@ -1,0 +1,32 @@
+# 证据表 · jingdezhen-decorating-workshops
+# 生成：scripts/build_evidence.py（evidence_id / source_id / source_span / original_quote 不要手改）
+# 手填：field =「<字段组>/<项目>」，claim_scope = 五级之一
+# 空 field 或空 claim_scope 视为未登记，check_evidence.py 报 E。
+schema_version: 1
+kind: evidence-table
+ku_id: procedures/jingdezhen-decorating-workshops.md
+ku_type: procedure
+doc_id: ch07-cultural-encounters
+independence_group: book_ch07-cultural-encounters
+evidence:
+- evidence_id: evd-jingdezhen-decorating-workshops-001
+  field: 创作过程/分工
+  source_id: ch07-cultural-encounters
+  source_span: L444
+  original_quote: 景德镇完成瓷器制作后，大部分的装饰交由专业工坊中的艺术家完成。
+  claim_scope: basic_fact
+  accessed_date: null
+- evidence_id: evd-jingdezhen-decorating-workshops-002
+  field: 评价与研究/题材
+  source_id: ch07-cultural-encounters
+  source_span: L444
+  original_quote: 装饰处于瓷器的正中位置，内容的选择相对有限，如树木、花草、亭阁、钓鱼、渔船或飞鸟。
+  claim_scope: basic_fact
+  accessed_date: null
+- evidence_id: evd-jingdezhen-decorating-workshops-003
+  field: 创作过程/模块
+  source_id: ch07-cultural-encounters
+  source_span: L444
+  original_quote: 工匠把装饰模块用不同方式组合在一起，印于盘子、碗和杯子上，正如秦代陶工制作秦始皇兵马俑。
+  claim_scope: source_claim
+  accessed_date: null

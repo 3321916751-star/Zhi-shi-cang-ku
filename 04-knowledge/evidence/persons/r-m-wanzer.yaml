@@ -1,0 +1,53 @@
+# 证据表 · r-m-wanzer
+# 生成：scripts/build_evidence.py（evidence_id / source_id / source_span / original_quote 不要手改）
+# 手填：field =「<字段组>/<项目>」，claim_scope = 五级之一
+# 空 field 或空 claim_scope 视为未登记，check_evidence.py 报 E。
+schema_version: 1
+kind: evidence-table
+ku_id: persons/r-m-wanzer.md
+ku_type: person
+doc_id: ch14-canada-australia-nz
+independence_group: book_ch14-canada-australia-nz
+evidence:
+- evidence_id: evd-r-m-wanzer-001
+  field: 题名/中文名
+  source_id: ch14-canada-australia-nz
+  source_span: L55
+  original_quote: R.M.万纳(R.M.Wanzer,约1818—1900年)是一位在1860年移民到安大略省汉密尔顿的美国人。
+  claim_scope: basic_fact
+  accessed_date: null
+- evidence_id: evd-r-m-wanzer-002
+  field: 创作过程/万纳灯
+  source_id: ch14-canada-australia-nz
+  source_span: L55
+  original_quote: 他创制了一种灯具，名为万纳灯，火苗很旺，足以用于烹调和照明。
+  claim_scope: basic_fact
+  accessed_date: null
+- evidence_id: evd-r-m-wanzer-003
+  field: 创作过程/缝纫机
+  source_id: ch14-canada-australia-nz
+  source_span: L55
+  original_quote: 他在1858年开始生产缝纫机，而到了1861年，周产量就达到了1,000台。
+  claim_scope: basic_fact
+  accessed_date: null
+- evidence_id: evd-r-m-wanzer-004
+  field: 创作过程/获奖
+  source_id: ch14-canada-australia-nz
+  source_span: L55
+  original_quote: 他设计的机器在几次国际展览会上获奖。
+  claim_scope: basic_fact
+  accessed_date: null
+- evidence_id: evd-r-m-wanzer-005
+  field: 创作过程/小万纳
+  source_id: ch14-canada-australia-nz
+  source_span: L55
+  original_quote: 在1889年之前，公司已生产出一百多万台自主型号的缝纫机，名为小万纳，该型缝纫机于1862年投入生产（图14.03）。
+  claim_scope: basic_fact
+  accessed_date: null
+- evidence_id: evd-r-m-wanzer-006
+  field: 创作过程/结局
+  source_id: ch14-canada-australia-nz
+  source_span: L55
+  original_quote: 在三十年后的1892年，万纳公司破产停业。
+  claim_scope: basic_fact
+  accessed_date: null

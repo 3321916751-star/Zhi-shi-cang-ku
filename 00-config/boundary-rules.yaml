@@ -1,0 +1,524 @@
+# 类型边界规则：把原契约「对象边界」一句话，改写成可判定的结构
+#
+# 这份文件是人工判断，唯一可手改的边界规则源。
+# 生成物（05-audit/boundary-contract.md、instance-schema 的 domain/range）都由它推导，不要手改生成物。
+#
+# 边界只回答一个问题：这张卡是否越出了它所属的类型。
+# 它不判对象是否真实存在，不判事实真假，不判证据强弱——那些是 check_instance 与 verify_quotes 的事。
+
+version: 1
+kind: boundary-rules
+scope: 类型归属与关系两端类型
+do_not_edit: 这是手写文件，允许改；生成物不允许改
+
+basis:
+  contract: >-
+    D:/知识库/知识元分析/PNP-KU/按类型/00-通用规则与元数据.md 与 09 个分册中各类型的「对象边界」一句；
+    原文只有一句判据，且多为「不同于 X」的否定式，无法直接执行。
+  method: >-
+    把「不同于 X／不与 X 合并」改写成混淆对（peer + 判别句 + 词形信号）；
+    把「区分原作、复制、草图、方案及构件」改写成层级对（level_pairs）。
+    判据全部来自契约原文，未引入外部分类体系。
+  chapter_check: >-
+    用第一章 13 张卡实测：判据能覆盖已有情形，且不改动任何一张卡的类型归属（见 05-audit/boundary-audit.md）。
+
+# 判定级别
+levels:
+  E: 越界已成立，必须改（改类型 / 改关系 / 改子类）
+  W: 有越界风险，需人工裁定；裁定前不得升级证据状态
+  I: 提示，仅供复核，不影响入库
+
+types:
+  person:
+    zh: 人物
+    boundary: 具体人物；亲缘、师承、职务和称号分别表达
+    ask: 这个名词能回答「谁」吗？能被任命、被委托、被署名为行为主体吗？
+    pairs:
+      - peer: institution
+        tell: 组织可以更换全部成员而仍是它自己；人物不能
+        signal: [大学, 学院, 公司, 工房, 作坊, 协会, 博物馆, 委员会, 事务所, 事务所]
+      - peer: term
+        tell: 人名不作概念用；若这个词实指一种做法或一套分类，进 procedure / term
+      - peer: family
+        tell: 有据家族才建 family；同姓、同籍、受同一人雇佣都不构成家族
+    forbid: [机构, 学派, 民族, 物种, 家族]
+    note: >-
+      物种（能人、智人）不属本类，第一章已按此排除；但它们在本章充当行为主体，
+      后果见 discovery.proposals.P3 —— 主体无类可归时，句子里的动作就失去端点。
+
+  institution:
+    zh: 机构与政治实体
+    boundary: 组织及政治实体；不同于同名建筑和城市
+    ask: 它有成员、职务、章程或权力吗？能「设立」「解散」「改组」吗？
+    pairs:
+      - peer: place
+        tell: 能被「迁址」而主体不变的是机构；随地址改变而消失的是地点
+        signal: [博物馆, 学院, 公司, 工房, 协会, 政府, 部门]
+      - peer: family
+        tell: 机构按职务与规则组织；家族按亲缘组织，两者可重叠但不合并
+    forbid: [建筑, 城市, 展览, 一件作品]
+
+  family:
+    zh: 家族
+    boundary: 有据家族／支系；不以同姓或受雇推定成员
+    ask: 有没有来源直陈的亲缘或联姻？还是只有同姓与雇佣关系？
+    pairs:
+      - peer: person
+        tell: 家族是多人的亲缘单元，不是一个人
+      - peer: institution
+        tell: 家族企业若已法人化，机构与家族分开建
+    forbid: [同姓推定, 师徒关系, 雇佣关系]
+    note: 本类无字段字典，第一章无材料，未启用。
+
+  place:
+    zh: 地点及建筑空间
+    boundary: 地理与建筑空间；不与政治行动主体或内部作品合并
+    ask: 能回答「在哪里」吗？能被进入、被发掘、被划定边界吗？
+    pairs:
+      - peer: institution
+        tell: 地点没有成员与章程；有地址不等于有组织
+      - peer: work
+        tell: 遗址是容器，岩画与出土器物是容器内的作品；两者不合并（Q10 未决）
+        signal: [遗址, 峡谷, 洞穴, 岩厦, 湖区, 流域]
+      - peer: event
+        tell: 地点不发生于某年；「在某地发生的事」进 event
+    forbid: [政权, 组织, 可移动器物]
+
+  work:
+    zh: 艺术作品与设计对象
+    boundary: 独立艺术／设计对象；区分原作、复制、草图、方案及构件
+    ask: 它是不是「被做出来的那件东西」？能被收藏、被展出、被复制、被编号吗？
+    pairs:
+      - peer: procedure
+        tell: 器物是结果，程序是做法；「怎么做的」不进 work
+      - peer: term
+        tell: 器型名是类，具体一件是件；类不作 work 的实例
+      - peer: place
+        tell: 建筑作为空间进 place，作为设计对象进 work（Q14 未决，暂按空间优先）
+      - peer: archive
+        tell: 图纸、手稿、合同、照片进 archive；按图建成的实物进 work
+    forbid: [制作方法, 材料本身, 图像所描绘的对象]
+    note: 类与件的混用见 level_pairs.WORK_KIND_ITEM；第一章已在 3 张卡上触发。
+
+  publication:
+    zh: 出版物
+    boundary: 核心是书目身份与内容：出版责任、版本、论述／图版、方法与接收。书目越完整越好，但不以 ISBN 代替内容。
+    ask: 它有出版者、版次、书名页吗？能作为「谁在哪儿怎么说的」被引用吗？
+    pairs:
+      - peer: archive
+        tell: 已出版流通的进 publication；未刊手稿、信札、合同进 archive
+      - peer: work
+        tell: 书的装帧设计是 work，书本身是 publication，两者可并存并互相指认
+    forbid: [一次讲座, 一份未刊笔记]
+
+  archive:
+    zh: 文献与档案
+    boundary: 档案及学术文献；区分原件、抄本、版本、刊录及转引
+    ask: 它是未刊的、唯一的、被归档的吗？还是已出版流通的？
+    pairs:
+      - peer: publication
+        tell: 有出版项且可流通的进 publication；否则进 archive
+      - peer: work
+        tell: 图纸是 archive，按图纸造出来的实物是 work
+    forbid: [已出版专著, 实物]
+
+  term:
+    zh: 概念与术语
+    boundary: 概念、词义和用法；不同于具体实例或一次事件
+    ask: 它有定义、异称、误译、适用范围吗？抽掉所有实例后它还成立吗？
+    pairs:
+      - peer: work
+        tell: 概念不能被收藏；能被收藏、被编号的进 work
+      - peer: procedure
+        tell: 只能写「是什么、怎么用」的进 term；能写「怎么做」的进 procedure
+      - peer: event
+        tell: 概念没有发生时间；有明确年月与参与者的进 event
+    forbid: [具体器物, 具体某人, 单次发生]
+    note: >-
+      term 目前被借来承担「类」的功能（复合工具 has_instance 候姆皋弓）。
+      这是现体系里唯一可用的做法，代价是把「类」塞进「概念」，见 level_pairs.TERM_AS_CLASS。
+
+  procedure:
+    zh: 程序、机制与惯例
+    boundary: 一般程序、机制或惯例；不从单一个案制造通则
+    ask: 它能不能「再做一次」？做法能否复述成步骤？名称是否指向制造／加工／建造这件事本身？
+    pairs:
+      - peer: term
+        tell: 术语回答「叫什么、怎么用」；程序回答「怎么做」。有步骤、材料、工具序列的进 procedure
+        signal: [技术, 工艺, 做法, 工序, 制造, 打法]
+      - peer: event
+        tell: 程序可重复；事件只发生一次，有参与者与时间点
+      - peer: work
+        tell: 程序不是被造出来的那件东西；「某文化」若指器物组合的时空单元，须另判（见 level_pairs.PROCEDURE_AS_INDUSTRY）
+    forbid: [单件器物, 一次具体发掘]
+    textual_test: >-
+      若来源用「……制造被考古学家称为 X」定义，则 X 是程序而不是概念（第一章 L38 即此句式）。
+      这是本类唯一一条来自原文句式的判据，比词形可靠。
+
+  event:
+    zh: 事件
+    boundary: 一次具体发生及其阶段；区分计划、尝试、取消与实际发生
+    ask: 有没有时间点、参与者、结果？能不能「取消」？
+    pairs:
+      - peer: procedure
+        tell: 事件只发生一次；程序可重复
+      - peer: place
+        tell: 事件发生在某地，但不等于该地
+    forbid: [惯例, 制度, 长期过程]
+    note: 第一章的「1930 年代发现第一批工具」是事件，但现有谓词表无事件端点可用，见 discovery.proposals.P4。
+
+# 层级对：不是「A 类 vs B 类」，而是同类型内部的层级错位
+level_pairs:
+  - id: WORK_KIND_ITEM
+    question: 这张卡说的是「一种器型」还是「一件实物」？
+    kind_signals: [型, 式, 类, 传统, 工场产品, 器形]
+    item_signals: [现藏, 收藏, 馆藏, 收藏号, 编号, 尺寸, 通高, 出土地, 出土于]
+    rule: 两者不得同卡；器型卡若要有实例，实例必须另有 instance_of 指向器型卡
+    why: >-
+      第一章 4 张 work 卡里有 3 张只到图注层（无编号、无尺寸、无收藏），实为器型；
+      若器型与实例共用端点，图谱会把「某类」当成「某件」，关系推断全错。
+    status: open
+
+  - id: TERM_AS_CLASS
+    question: 这张 term 卡是不是在当「类」用？
+    trigger: term 卡出现 has_instance 关系，或 work 卡以 instance_of 指向它
+    rule: 允许，但必须在 term 卡正文写明「本卡兼作类目」，且不得再声称自己只是词义
+    why: term 的契约定义是「概念、词义和用法；不同于具体实例」，被当类用已越界，只是暂时无替代
+    status: open
+
+  - id: PROCEDURE_AS_INDUSTRY
+    question: 这张 procedure 卡是不是「特定时空内的器物组合」而非「可重复的做法」？
+    trigger: 名称含「文化／工业／时期」，且内容以分布、年代区间、器物组合为主
+    rule: >-
+      若来源把它定义成「某类制造」，判 procedure 成立（第一章 L38）；
+      若来源只把它当作一组器物的时空标签，则 procedure 不成立，须另立类型（proposals.P1）
+    why: procedure 的契约边界是「一般程序……不从单一个案制造通则」，与「某时某地的器物组合」不是一回事
+    status: open
+
+# 谓词两端类型约束。原契约只给了部分谓词的 domain/range，缺的由这里补。
+# 判据：谓词的中文语义 + 第一章实际用法中的正确/错误例子。全部标 judgment。
+predicate_bounds:
+  # 2026-12-05：第九、十六章有「亨利·科尔建立南肯辛顿博物馆」「王公建立斋浦尔学校」
+  # 这类直陈机构创立关系。原来只有作品/文献能被创作，机构也被创立时会被误挡为 H6；
+  # 把机构与场所补进被创作端，谓词语义不变。
+  created_by: {domain: [work, publication, institution, place], range: [person, institution]}
+  creator_of: {domain: [person, institution], range: [work, publication, institution, place]}
+  trained_by: {domain: [person], range: [person, institution]}
+  trained: {domain: [person, institution], range: [person]}
+  influenced_by: {domain: [person, work], range: [person, work]}
+  influences: {domain: [person, work], range: [person, work]}
+  disputed_with:
+    domain: [institution, person]
+    range: [institution, person]
+    inverse: disputed_with
+    note: >-
+      第五章「穆拉比特王朝与加纳帝国的争议」用的是 instance-adaptation.yaml base 表里的老谓词，
+      只因前三章没用到而未在本表登记。按 base 表补域与值域，定义不变；对称关系由 inverse 自指标记。
+  # 2026-12-05：第十二章有多座建筑/场所明记设计者（吉玛德、霍塔、高迪等）。
+  # place 与 work 同属「被设计出来的空间/作品」，原域只收 work/publication 会把这类直陈边挡掉；
+  # 因此把 place 补入被设计端，谓词语义不变。
+  designed_by: {domain: [work, publication, place], range: [person, institution]}
+  designer_of: {domain: [person, institution], range: [work, publication, place]}
+  manufactured_by: {domain: [work], range: [person, institution], note: 手工与工场均可，机构优先}
+  manufacturer_of: {domain: [person, institution], range: [work]}
+  distributed_by: {domain: [work, publication], range: [institution, person]}
+  distributor_of: {domain: [institution, person], range: [work, publication]}
+  published_in: {domain: [work, archive], range: [publication], note: 图版、文章被收录进某出版物}
+  publishes: {domain: [institution, person], range: [publication]}
+  exhibited_at: {domain: [work], range: [place, institution]}
+  exhibited: {domain: [place, institution], range: [work]}
+  documented_in: {domain: [work, person, place, event, procedure, term, institution], range: [publication, archive]}
+  documents: {domain: [publication, archive], range: [work, person, place, event, procedure, term, institution]}
+  based_on:
+    domain: [work, term, publication, procedure]
+    range: [work, term, publication, procedure]
+    note: >-
+      主体必须是「被做出来的东西」或「一套体系」，不能是人。
+      人对体系的改造应写成该人的著作 based_on 体系，或另立 revises（proposals.P4）。
+  source_of: {domain: [publication, archive], range: [work, person, place, event, procedure, term]}
+  part_of:
+    domain: [work, place, institution, archive]
+    range: [work, place, institution, archive]
+    same_level: strict
+    note: 部件与整体同层——作品的构件仍是作品，建筑的一部分仍是空间
+  has_part:
+    domain: [work, place, institution, archive]
+    range: [work, place, institution, archive]
+    same_level: strict
+  style_of: {domain: [work, person, institution], range: [term]}
+  styled_by: {domain: [term], range: [work, person, institution]}
+  restored_by: {domain: [work, place, archive], range: [person, institution]}
+  restored: {domain: [person, institution], range: [work, place, archive]}
+  discovered_by:
+    domain: [place, work, archive]
+    range: [person, institution]
+    note: >-
+      被发现的是「物」或「址」，不是「做法」或「分类」。
+      第一章 L38 写「发现第一批这类工具」，被发现的端点是工具，不是奥杜韦文化。
+  discoverer_of: {domain: [person, institution], range: [place, work, archive]}
+  named_after:
+    domain: [work, procedure, term, place, institution, event]
+    range: [place, person, work, term, publication]
+    note: >-
+      得名来源；方向是从「被命名者」指向「命名依据」。
+      2026-12-05 补 publication：第十二章 Jugendstil 明记得名于慕尼黑杂志《青年》，
+      期刊是命名依据，原 range 没有它就会把直陈关系误挡成 H6。
+  namesake_of: {domain: [place, person, work, term], range: [work, procedure, term, place, institution, event]}
+  # 编年关系的层级错配只降级为 W，不判 E。
+  # 理由（第四步审计后修正）：跨层编年常是「借代」——用器型代工业说「阿舍利晚于奥杜韦」。
+  # 结论可能成立，但边的两端挂了不同层的对象，查询时会被当成「某件器物晚于某套做法」。
+  # 构成本身（part_of）不允许这种借代，因此那边仍是 strict。
+  precedes:
+    domain: [procedure, work, term, event]
+    range: [procedure, work, term, event]
+    same_level: warn
+    note: 跨层编年须在卡内说明是给哪一端断代；能用同层两端时不得跨层
+  follows:
+    domain: [procedure, work, term, event]
+    range: [procedure, work, term, event]
+    same_level: warn
+  instance_of:
+    domain: [work, archive]
+    range: [work, term]
+    note: 实例指向类；range 含 term 是「term 借作类」的临时做法（见 level_pairs.TERM_AS_CLASS）
+  has_instance: {domain: [work, term], range: [work, archive]}
+  formulated_by: {domain: [term, procedure], range: [person, institution]}
+  formulates: {domain: [person, institution], range: [term, procedure]}
+  # 原聚合给的是 domain[work] / range[person,term,event,place]，
+  # 但 PNP 17 号事件卡把「一次询问所涉的祭坛画方案」写成 event has_subject work。
+  # 以语料为准放宽：事件也有「所涉对象」，且对象可以是作品。
+  # 代价：work→work 的「画 A 的题材是画 B」也会通过，只能靠正文区分题材挪用与作品衍生。
+  has_subject:
+    domain: [work, event]
+    range: [person, term, event, place, work]
+    note: 题材／所涉对象；事件用它指「本次涉及的那件东西」
+  subject_of: {domain: [person, term, event, place, work], range: [work, event]}
+  # 技术谱系专用。原契约的 derived_from 只覆盖 work/publication（原作→复制、文本→衍生文本）。
+  # 技术由技术演变而来是另一类断言：Levallois 由阿舍利石器演变（L75）。
+  # 若共用 derived_from，查询「某物的衍生」会把技术与器物混成一堆——这正是边界要防的事。
+  evolved_from:
+    domain: [procedure, term]
+    range: [procedure, term]
+    note: 技术／术语谱系；器物衍生仍用 derived_from
+  evolves_into: {domain: [procedure, term], range: [procedure, term]}
+  belongs_to:
+    domain: [work, procedure, term]
+    range: [procedure]
+    note: >-
+      器物或其器型归属某工业／技术传统。跨层是刻意的：instance_of 讲「类—实例」，
+      工业不是类；part_of 要求两端同层；follows 只说先后。三层都不覆盖「归属」。
+      勿与 contains（机构、地点含人／物）混用——contains 说的是容器，不是传统。
+  includes: {domain: [procedure], range: [work, procedure, term]}
+  # 2026-12-03：五处岩画遗址与类别之间无边，36 个谓词没有一个表达得了「此地出有此类」。
+  bears:
+    domain: [place]
+    range: [term]
+    note: >-
+      遗址出有某类作品的实例；object 只填类别术语（term 当类目用，见 level_pairs.TERM_AS_CLASS）。
+      跨层是刻意的，四个近邻都不合：instance_of 的域是 work/archive，写出来是「遗址是岩画的实例」，
+      主体说反了——实例是图像，不是遗址；has_instance 的值域同样是 work/archive，装不下 place；
+      part_of 要求两端同层，且类别不是遗址的部件；exhibited 说的是展出，语义不对。
+      只表示此处有该类的实例，不表示整处遗址被定为此类遗址。单件图像建卡后应改用 has_instance。
+  attested_at: {domain: [term], range: [place], note: "上条反向：某类作品见于某遗址。"}
+  # 2026-12-03：第二章第一次用上这三个基础谓词。它们早在
+  # instance-adaptation.yaml 的 base 表里（第一、二章之前的章都没用到，本表也就没登记）。
+  # 边界表的作用是给「用得上的谓词」定域的；缺一条就等于这条边没人管域，
+  # 所以照 base 表的定义补登，域值域一字不改。
+  site_of_manifestation:
+    domain: [place]
+    range: [work, procedure]
+    note: >-
+      址／地在何处体现某件作品或某套做法（二里头体现范铸法，L224「青铜器是在现场进行浇铸的」）。
+      不要与 bears 混：bears 说的是「此处出有此类」，不指定哪一件、也不要求有做法。
+  manifested_in: {domain: [work, procedure], range: [place]}
+  uses_procedure: {domain: [work, event, institution], range: [procedure]}
+  used_by: {domain: [procedure], range: [work, event, institution]}
+  derived_from:
+    domain: [work, publication]
+    range: [work, publication]
+    note: >-
+      器物或文本由另一件派生（吕底亚金币秉承苏美尔印章外形，L61）。
+      技术谱系一律用 evolved_from——这两个谓词分开登记，就是为了不让查询「某物的衍生」时
+      把技术与器物混成一堆。
+  source_of_derivation: {domain: [work, publication], range: [work, publication]}
+
+# 从第一章实测得来的发现。全部 pending：本步只登记，不改类型层。
+discovery:
+  proposals:
+    - id: P1
+      question: 考古学「工业／文化」需要独立类型吗？
+      evidence:
+        - {doc_id: ch01-prehistory, span: L38, text: 石器工具制造被考古学家称为奥杜韦文化, note: 定义句指向「制造」，procedure 成立}
+        - {doc_id: ch01-prehistory, span: L40, text: 奥杜韦文化在东非繁盛起来之后传播到了南非, note: 有分布与传播，超出「一般程序」}
+        - {doc_id: ch01-prehistory, span: L89, text: 绿岩斧，兰代尔派克斧头工场产品, note: 同层还有「工场」作为生产单元}
+      options:
+        - 保持 procedure，新增子类 industry，并在正文区分「做法」与「分布」
+        - 新增第 11 类 industry（器物组合的时空单元），与 procedure 分离
+        - 不收，只作为 work 的集合标签写进正文
+      current: 暂按 procedure + 子类 craft_process，Q13 未答前不动
+      status: pending
+
+    - id: P2
+      question: work 内部要不要区分「器型」与「单件」？
+      evidence:
+        - {doc_id: ch01-prehistory, span: L89, text: 绿岩斧，兰代尔派克斧头工场产品, note: 图注层级，无编号无尺寸}
+        - {doc_id: ch01-prehistory, span: L106, text: 陶制炊具，早期绳文文化时期，约公元前5000年, note: 只有文化期与年代}
+      options:
+        - work 增加 kind/item 二级轴（sub_type 之外再加一层）
+        - 拆成两个类型 work_kind / work_item
+        - 维持现状，用正文的 instance_boundary 字段说明
+      current: 维持现状，Q9 未答；审计对混卡报 W
+      status: pending
+
+    - id: P3
+      question: 生物分类单元（能人、智人）收不收？
+      evidence:
+        - {doc_id: ch01-prehistory, span: L38, text: 与「能人」以及亚种东非直立人、直立猿人相关的石器工具制造, note: 物种在此充当制造者}
+        - {doc_id: ch01-prehistory, span: L110, text: 智人还制造了项链, note: 物种作为行为主体出现}
+      options:
+        - 不收（现状）：物种主体只作为正文文字，不设端点
+        - 收为 term（物种名作为术语），代价是把生物分类混进设计术语
+        - 新增 taxon 类型（proposals 里唯一的第 11 类候选）
+      current: 已排除；但「主体无端点」会让「谁做的」无法查询
+      status: pending
+
+    - id: P4
+      question: 事件端点缺失怎么补？
+      evidence:
+        - {doc_id: ch01-prehistory, span: L38, text: 于20世纪30年代发现第一批这类工具, note: 有时间、地点、人物、结果，是典型事件}
+        - {doc_id: ch01-prehistory, span: L81, text: 于19世纪初系统总结的三个时代之一, note: 体系提出也是一次发生}
+      options:
+        - 建 event 卡（发现事件、体系提出），用 discovered_by / formulated_by 指人
+        - 不建事件卡，把时间写进人物卡与器物卡的正文
+      current: 未建；导致 procedure 被迫承担 discovered_by（已判越界）
+      status: pending
+
+# 规则自身的修订史。审计跑出来的不只是卡的问题，也有规则的问题；两边都要记账。
+revisions:
+  - at: 2026-12-01
+    trigger: 第一次审计（13 张卡）
+    changes:
+      - what: precedes/follows 的 same_level 由 strict 降为 warn
+        why: >-
+          第一章 L42 用「奥杜韦工具之后的新式工具属于阿舍利工具」比较的是两类工具，
+          但两端卡片分别是 work 与 procedure。判 E 会逼着人删掉一条有原文支持的边；
+          判 W 保留信息，同时指出两端不同层、查询时会被误读。
+      - what: part_of/has_part 保持 strict
+        why: 构成关系没有借代空间——作品的构件不可能是一套做法
+      - what: 新增 evolved_from/evolves_into
+        why: >-
+          derived_from 的定义域是 work/publication。L75 说 Mode 3 由阿舍利石器演变而来，
+          硬套 derived_from 会把技术谱系与器物衍生混成一个谓词，恰好破坏第四步要守的边界。
+  - at: 2026-12-01
+    trigger: 同上（审计器自身误报）
+    changes:
+      - what: 器型/单件检测加入否定语境过滤
+        why: >-
+          绿岩斧卡写「本章未记收藏机构与编号」，关键词命中「收藏」「编号」被判为单件证据，
+          实为否定句。机械检测必须能读「没有」，否则会把人逼着删掉诚实的空缺说明。
+  - at: 2026-12-02
+    trigger: 建第 14 张卡（阿舍利工业）
+    changes:
+      - what: 新增 belongs_to／includes
+        why: >-
+          手斧跨层 follows 奥杜韦工业，是拿「器物晚于工业」代替「工业归于工业」。
+          原计划改写为手斧 instance_of 阿舍利工业，落笔时才发现 instance_of 的 range 是 work/term：
+          工业不是类，手斧也不是阿舍利的实例。part_of 要求同层，contains 讲容器，均不合。
+          四步之内第三次遇到「规则写在纸上、用起来没有谓词」，故新增归属谓词，而不是再借一个。
+  - at: 2026-12-03
+    trigger: 关系层导出后 10 个孤立节点里有 5 个是岩画批遗址，岩画卡本身也一条边都没有
+    changes:
+      - what: 新增 bears／attested_at
+        why: >-
+          「五处遗址出有岩画」这句话，36 个谓词一个也写不出，逐条否决见 predicate_bounds.bears.note。
+          这是第四次遇到「规则在纸上、用时没有谓词」，前三次分别补了 named_after、evolved_from、belongs_to。
+      - what: 不扩 instance_of 的定义域来兼容 place
+        why: >-
+          扩域最省事，但会把「图像属于某类别」（类型学）与「遗址出有该类图像」（遗址登记）
+          压成同一个谓词。这两件事在考古报告里分属两章，混一起以后无法只查其中一种。
+  - at: 2026-12-03
+    trigger: 第二章关系导出报「3 条未登记谓词」，全部来自本章新增的 3 条边
+    changes:
+      - what: 补登 site_of_manifestation／manifested_in／uses_procedure／used_by／derived_from／source_of_derivation 的域与值域
+        why: >-
+          六个都是 instance-adaptation.yaml base 表里的老谓词，只因前两章没用过，本表一直空着。
+          空着不是「没登记」而是「没有界」——导出器照实报成未登记，正说明这个洞是真的：
+          一条边用了谁都没定域值的谓词，两端类型就没人管。故照 base 表补登，定义一字不改。
+          这不扩类型边界：place 体现于 procedure、work 采用 procedure、work 源自 work
+          三项都在 base 表原有定义之内。
+  - at: 2026-12-04
+    trigger: 第五章入库后，全库关系导出仍报「1 条未登记谓词」= disputed_with
+    changes:
+      - what: 按 instance-adaptation.yaml base 表补登 disputed_with 的域、值域与对称反向
+        why: >-
+          这条边（加纳帝国 disputed_with 穆拉比特王朝）两端都是 institution，语义与 base 表一致；
+          缺口只在边界规则表没登记，导出器因此无法判断它有没有越界。补登不改变任何卡或关系，
+          只把已经写明在契约里的谓词接上执行层；仍是「空着不等于没登记」的老问题。
+
+open_questions:
+  - id: Q13
+    question: 考古学「工业／文化」是 procedure 的子类，还是独立类型？
+    current: >-
+      阿舍利工业按 procedure 建卡（有选料、打制、对称成型三步，符合「做法可复述」）。
+      但同一张卡里既有 170 万年前的年代区间，又有非亚欧的分布——procedure 的部分内容在替时空单元记账。
+      这层代价现在由 work 卡（手斧）承担器物细节来对冲，尚未解决。
+    status: decided
+    decision: "继续用 procedure。时空单元内容按 level_pairs.PROCEDURE_AS_INDUSTRY 记代价，器物细节由 work 卡承担。"
+    trigger: "同一章出现 ≥3 个工业／文化，且各有独立的年代-分布段（即时空属性成为叙述主体）时重议。"
+    basis: "阿舍利工业满足「做法可复述」三步（选料／打制／两端对称成型）；新增 industry 类型会把「工艺」与「文化」两个概念塞进一个类型，反而更乱。代价已知并已落在 level_pairs 与卡片散文里。"
+    decided_at: 2026-12-02
+    decided_by: run-2026-12-02
+  - id: Q22
+    question: bears／attested_at 是终态，还是等图像层建卡后改回 instance_of／has_instance？
+    current: >-
+      现在用 bears 表达「遗址出有该类作品的实例」，object 是类别术语。
+      但严格说，例句里真正的实例是图像，不是遗址。若日后为单幅图像建 work 卡，
+      「某图 instance_of 岩画」才是类型学的正解，bears 就退化成一条可推导的捷径。
+    status: parked
+    decision: >-
+      暂留 bears。图像层不建卡（Q10），没有 work 端点，instance_of 无处落脚；
+      此时删掉 bears 会让五处遗址重新变成孤岛。
+    trigger: >-
+      出现任一情形即重议：① 建了第一张单幅图像的 work 卡；② 同一遗址下出现 ≥3 件可著录的作品；
+      ③ 外部数据要求以 instance_of 导出类型学关系。
+    basis: >-
+      Q10 已裁决图像层不建卡，本章对岩画没有一幅图像有题名、尺寸、编号。
+      在只有类别、没有实例的情况下，用 bears 记「此处有实例」是当下能说的最准确的一句；
+      写成 instance_of 则是把遗址说成图像。代价是：bears 的 object 只能是类别，不能落到某一件。
+    decided_at: 2026-12-03
+    decided_by: run-2026-12-03
+  - id: Q20
+    question: 同一句原文能否同时作为两张卡（如器物卡与其所属工业卡）的证据？
+    current: >-
+      阿舍利工业 11 条引文中 8 条与手斧卡同源，因为 L42–L44 既定义工业又描述器型。
+      现按「允许但记账」处理：拆半句会造出原文没有的引文，比重复更坏。
+      可选解法是两卡合并，或等第二来源（另一本书对该段的转述）来分担。
+    status: decided
+    decision: "允许，但两条同时成立：① 两卡对该句的用法不同（一句定义工业、一句描述器型）；② 在 _review.yml 的 note 与本节记账。重叠率不作为并卡依据，除非两卡同层且重叠 >70%。"
+    basis: "阿舍利工业 11 条中 8 条与手斧卡同源（73%），但两卡不同层（procedure vs work），重叠由原文句子本身跨层造成；并卡会丢掉层次，拆半句会造出原文没有的半句，都更坏。"
+    decided_at: 2026-12-02
+    decided_by: run-2026-12-02
+  - id: Q14
+    question: 建筑作为设计对象时进 work 还是 place？本章无建筑，但第二章起必有。
+    status: merged
+    decision: "按 Q2 的角色判据：作设计对象进 work，作地点进 place.building。"
+    merged_into: Q2
+    basis: "见 Q2。本章无建筑，第二章首现时按此判。"
+    decided_at: 2026-12-02
+    decided_by: run-2026-12-02
+  - id: Q15
+    question: 器型与单件是否分轴？若分，instance_of 的 range 该指向器型而非 term。
+    status: decided
+    decision: "不分轴。work 卡承载器型；单件不建卡，作为 work 卡「实施案例」组的实例记录。"
+    trigger: "出现以具体单件为叙述主体（有尺寸、出土地、馆藏号）时，再议 individual 轴或 work 子类。"
+    basis: "本章手斧讲的是类型分类（心形／锥形／卵形），无以单件为主体的段落；Q7 已承认本章普遍缺收藏信息，为单件建卡会大面积空字段。"
+    decided_at: 2026-12-02
+    decided_by: run-2026-12-02
+  - id: Q16
+    question: 物种作为行为主体，收为 term 还是新增 taxon？
+    status: decided
+    decision: "用 term 卡；不新增 taxon。"
+    trigger: "出现物种分类、演化关系或亚种辨析作为叙述主体时重议。"
+    basis: "本章物种只作为制造者出现（L38「与『能人』以及亚种东非直立人、直立猿人相关的石器工具制造」），无分类学或演化树论述。"
+    decided_at: 2026-12-02
+    decided_by: run-2026-12-02

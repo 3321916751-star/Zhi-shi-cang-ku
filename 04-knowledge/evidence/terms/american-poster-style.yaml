@@ -1,0 +1,25 @@
+# 证据表 · american-poster-style
+# 生成：scripts/build_evidence.py（evidence_id / source_id / source_span / original_quote 不要手改）
+# 手填：field =「<字段组>/<项目>」，claim_scope = 五级之一
+# 空 field 或空 claim_scope 视为未登记，check_evidence.py 报 E。
+schema_version: 1
+kind: evidence-table
+ku_id: terms/american-poster-style.md
+ku_type: term
+doc_id: ch19-first-world-war
+independence_group: book_ch19-first-world-war
+evidence:
+- evidence_id: evd-american-poster-style-001
+  field: 基本信息/作者背景
+  source_id: ch19-first-world-war
+  source_span: L80
+  original_quote: 事实上，大多数美国艺术家和插画家平时主要为杂志、图书出版商以及广告代理商工作，海报对于他们来说是一个全新的媒介。
+  claim_scope: basic_fact
+  accessed_date: null
+- evidence_id: evd-american-poster-style-002
+  field: 创作过程/风格
+  source_id: ch19-first-world-war
+  source_span: L80
+  original_quote: 因此，美国海报的绘制风格简单易懂，这些海报有着明显的特征，或是具有爱国图标，或是表现出对敌人的怪诞描述。
+  claim_scope: basic_fact
+  accessed_date: null

@@ -1,0 +1,32 @@
+# 证据表 · chapter35-china-history-books
+# 生成：scripts/build_evidence.py（evidence_id / source_id / source_span / original_quote 不要手改）
+# 手填：field =「<字段组>/<项目>」，claim_scope = 五级之一
+# 空 field 或空 claim_scope 视为未登记，check_evidence.py 报 E。
+schema_version: 1
+kind: evidence-table
+ku_id: publications/chapter35-china-history-books.md
+ku_type: publication
+doc_id: ch35-asia-china-siam
+independence_group: book_ch35-asia-china-siam
+evidence:
+- evidence_id: evd-chapter35-china-history-books-001
+  field: 创作过程/剑桥
+  source_id: ch35-asia-china-siam
+  source_span: L418
+  original_quote: 'The Cambridge History of China Vol. 12, pt. 1. John K. Fairbank, ed. Republican China, 1912—1949. Cambridge: Cambridge University Press, 1983.'
+  claim_scope: basic_fact
+  accessed_date: null
+- evidence_id: evd-chapter35-china-history-books-002
+  field: 创作过程/第二卷
+  source_id: ch35-asia-china-siam
+  source_span: L424
+  original_quote: 'The Cambridge History of China Vol. 12, pt. 2. John K. Fairbank and Albert Feuerwerker, eds. Republican China, 1912—1949. Cambridge: Cambridge University Press, 1986.'
+  claim_scope: basic_fact
+  accessed_date: null
+- evidence_id: evd-chapter35-china-history-books-003
+  field: 创作过程/费正清
+  source_id: ch35-asia-china-siam
+  source_span: L484
+  original_quote: 'Fairbank, John King. China: A New History. Cambridge, MA, and London: The Belknap Press of Harvard University Press, 1992.'
+  claim_scope: basic_fact
+  accessed_date: null

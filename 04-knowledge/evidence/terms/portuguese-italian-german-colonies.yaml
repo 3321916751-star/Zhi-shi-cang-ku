@@ -1,0 +1,32 @@
+# 证据表 · portuguese-italian-german-colonies
+# 生成：scripts/build_evidence.py（evidence_id / source_id / source_span / original_quote 不要手改）
+# 手填：field =「<字段组>/<项目>」，claim_scope = 五级之一
+# 空 field 或空 claim_scope 视为未登记，check_evidence.py 报 E。
+schema_version: 1
+kind: evidence-table
+ku_id: terms/portuguese-italian-german-colonies.md
+ku_type: term
+doc_id: ch33-africa
+independence_group: book_ch33-africa
+evidence:
+- evidence_id: evd-portuguese-italian-german-colonies-001
+  field: 创作过程/葡萄牙
+  source_id: ch33-africa
+  source_span: L12
+  original_quote: 葡萄牙的主要殖民地是安哥拉（Angola）和莫桑比克（Mozambique）。
+  claim_scope: basic_fact
+  accessed_date: null
+- evidence_id: evd-portuguese-italian-german-colonies-002
+  field: 创作过程/意大利
+  source_id: ch33-africa
+  source_span: L12
+  original_quote: 意大利在1936年以前一直占领着非洲北部和东部的部分地区——厄 立特里亚（Eritrea）、利比亚（Libya）、索马里（Somaliland）和之后的埃塞俄比亚（Ethiopia）。
+  claim_scope: basic_fact
+  accessed_date: null
+- evidence_id: evd-portuguese-italian-german-colonies-003
+  field: 创作过程/德国
+  source_id: ch33-africa
+  source_span: L12
+  original_quote: 德国人宣称在非洲南部拥有几个分散的领土，随着德国在一战的战败，这些殖民地被其他国家瓜分。
+  claim_scope: basic_fact
+  accessed_date: null

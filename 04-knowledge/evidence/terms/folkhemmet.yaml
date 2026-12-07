@@ -1,0 +1,32 @@
+# 证据表 · folkhemmet
+# 生成：scripts/build_evidence.py（evidence_id / source_id / source_span / original_quote 不要手改）
+# 手填：field =「<字段组>/<项目>」，claim_scope = 五级之一
+# 空 field 或空 claim_scope 视为未登记，check_evidence.py 报 E。
+schema_version: 1
+kind: evidence-table
+ku_id: terms/folkhemmet.md
+ku_type: term
+doc_id: ch26-scandinavia
+independence_group: book_ch26-scandinavia
+evidence:
+- evidence_id: evd-folkhemmet-001
+  field: 创作过程/改革
+  source_id: ch26-scandinavia
+  source_span: L9
+  original_quote: 大量改革被施行，包括保证女性的投票权，增加社会服务和规范化工作周时间。
+  claim_scope: basic_fact
+  accessed_date: null
+- evidence_id: evd-folkhemmet-002
+  field: 创作过程/含义
+  source_id: ch26-scandinavia
+  source_span: L9
+  original_quote: 瑞典30年代的改革项目可以用“人民之家”（Folkhemmet）这一术语进行阐述，它把瑞典社会定义为一个可以照顾民众需求的人民之家。
+  claim_scope: basic_fact
+  accessed_date: null
+- evidence_id: evd-folkhemmet-003
+  field: 基本信息/提出者
+  source_id: ch26-scandinavia
+  source_span: L9
+  original_quote: 该术语由当时的总理佩尔·阿尔宾·汉森（Per Albin Hansson）首次提出。
+  claim_scope: basic_fact
+  accessed_date: null

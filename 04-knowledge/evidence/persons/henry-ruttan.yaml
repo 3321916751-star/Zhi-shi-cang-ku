@@ -1,0 +1,25 @@
+# 证据表 · henry-ruttan
+# 生成：scripts/build_evidence.py（evidence_id / source_id / source_span / original_quote 不要手改）
+# 手填：field =「<字段组>/<项目>」，claim_scope = 五级之一
+# 空 field 或空 claim_scope 视为未登记，check_evidence.py 报 E。
+schema_version: 1
+kind: evidence-table
+ku_id: persons/henry-ruttan.md
+ku_type: person
+doc_id: ch14-canada-australia-nz
+independence_group: book_ch14-canada-australia-nz
+evidence:
+- evidence_id: evd-henry-ruttan-001
+  field: 题名/中文名
+  source_id: ch14-canada-australia-nz
+  source_span: L35
+  original_quote: 亨利·拉坦（Henry Ruttan, 1792—1871年）为火车车厢设计了早期的空调系统，他利用传统的水箱和散热器冷却空气，而在1896年，一家铁路公司引进了一种带有玻璃瞭望圆顶的双层客车车厢，该公司后来成为加拿大国家铁路公司一部分。
+  claim_scope: basic_fact
+  accessed_date: null
+- evidence_id: evd-henry-ruttan-002
+  field: 创作过程/局限
+  source_id: ch14-canada-australia-nz
+  source_span: L35
+  original_quote: 当然，这种车厢直到空调得到广泛使用之后才变得实用，然而这是以后的事了。
+  claim_scope: basic_fact
+  accessed_date: null

@@ -1,0 +1,46 @@
+# 证据表 · medellin-antioquia-industry
+# 生成：scripts/build_evidence.py（evidence_id / source_id / source_span / original_quote 不要手改）
+# 手填：field =「<字段组>/<项目>」，claim_scope = 五级之一
+# 空 field 或空 claim_scope 视为未登记，check_evidence.py 报 E。
+schema_version: 1
+kind: evidence-table
+ku_id: terms/medellin-antioquia-industry.md
+ku_type: term
+doc_id: ch30-latin-america-south
+independence_group: book_ch30-latin-america-south
+evidence:
+- evidence_id: evd-medellin-antioquia-industry-001
+  field: 创作过程/中心
+  source_id: ch30-latin-america-south
+  source_span: L350
+  original_quote: 如上所述，麦德林和安蒂奥基亚省基本上算是哥伦比亚两个主要的工业中心。
+  claim_scope: basic_fact
+  accessed_date: null
+- evidence_id: evd-medellin-antioquia-industry-002
+  field: 创作过程/企业
+  source_id: ch30-latin-america-south
+  source_span: L350
+  original_quote: 在20世纪20年代成立的企业中，主要是生产啤酒、水泥、纺织品和香烟的公司。
+  claim_scope: basic_fact
+  accessed_date: null
+- evidence_id: evd-medellin-antioquia-industry-003
+  field: 创作过程/壮大
+  source_id: ch30-latin-america-south
+  source_span: L350
+  original_quote: 20世纪30年代，这些行业不断壮大，其成功带来的后果是，手工艺人数急剧下降。
+  claim_scope: basic_fact
+  accessed_date: null
+- evidence_id: evd-medellin-antioquia-industry-004
+  field: 创作过程/成功
+  source_id: ch30-latin-america-south
+  source_span: L350
+  original_quote: 哥伦比亚纺织业发展保持了相对强劲的势头，虽然相比国外竞争者它们引进的创新发明较少。
+  claim_scope: basic_fact
+  accessed_date: null
+- evidence_id: evd-medellin-antioquia-industry-005
+  field: 创作过程/工程师
+  source_id: ch30-latin-america-south
+  source_span: L350
+  original_quote: 工业工 程师受到了主要工业的高度重视，而工程师们与提高制造效率及组织生产线的相关知识，为哥伦比亚众多企业的成功提供了帮助。
+  claim_scope: basic_fact
+  accessed_date: null

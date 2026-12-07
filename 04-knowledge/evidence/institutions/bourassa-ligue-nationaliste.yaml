@@ -1,0 +1,32 @@
+# 证据表 · bourassa-ligue-nationaliste
+# 生成：scripts/build_evidence.py（evidence_id / source_id / source_span / original_quote 不要手改）
+# 手填：field =「<字段组>/<项目>」，claim_scope = 五级之一
+# 空 field 或空 claim_scope 视为未登记，check_evidence.py 报 E。
+schema_version: 1
+kind: evidence-table
+ku_id: institutions/bourassa-ligue-nationaliste.md
+ku_type: institution
+doc_id: ch31-commonwealth
+independence_group: book_ch31-commonwealth
+evidence:
+- evidence_id: evd-bourassa-ligue-nationaliste-001
+  field: 创作过程/反对
+  source_id: ch31-commonwealth
+  source_span: L13
+  original_quote: 由亨利·布拉萨（Henri Bourassa）领导的法国民族主义运动强烈反对与英国合作，想为加拿大争取自主权。
+  claim_scope: basic_fact
+  accessed_date: null
+- evidence_id: evd-bourassa-ligue-nationaliste-002
+  field: 创作过程/联盟
+  source_id: ch31-commonwealth
+  source_span: L13
+  original_quote: 1903年，布拉萨成立了民族联盟（Ligue Nationaliste），在讲法语的人群中推动一种“泛加拿大精神”（broad Canadian spirit）。
+  claim_scope: basic_fact
+  accessed_date: null
+- evidence_id: evd-bourassa-ligue-nationaliste-003
+  field: 创作过程/报纸
+  source_id: ch31-commonwealth
+  source_span: L13
+  original_quote: 1910年，该运动的成员还创办了一份名为《责任》（Le Devoir）的报纸来拥护其观点。
+  claim_scope: basic_fact
+  accessed_date: null

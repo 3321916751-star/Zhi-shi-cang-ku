@@ -1,0 +1,25 @@
+# 证据表 · argentine-tram-networks
+# 生成：scripts/build_evidence.py（evidence_id / source_id / source_span / original_quote 不要手改）
+# 手填：field =「<字段组>/<项目>」，claim_scope = 五级之一
+# 空 field 或空 claim_scope 视为未登记，check_evidence.py 报 E。
+schema_version: 1
+kind: evidence-table
+ku_id: terms/argentine-tram-networks.md
+ku_type: term
+doc_id: ch30-latin-america-south
+independence_group: book_ch30-latin-america-south
+evidence:
+- evidence_id: evd-argentine-tram-networks-001
+  field: 创作过程/英国
+  source_id: ch30-latin-america-south
+  source_span: L213
+  original_quote: 就像在印度所做的那样，英国人在英国制造有轨电车，再将其出口到阿根廷，而不是建立可以培训和雇用当地工人的阿根廷工业。
+  claim_scope: basic_fact
+  accessed_date: null
+- evidence_id: evd-argentine-tram-networks-002
+  field: 创作过程/其他
+  source_id: ch30-latin-america-south
+  source_span: L213
+  original_quote: 然而，德国人和美国人与英国人也差不多，他们也是在各自国家制造好车辆，再供给其在阿根廷其他城市所拥有的电车线路。
+  claim_scope: basic_fact
+  accessed_date: null

@@ -1,0 +1,39 @@
+# 证据表 · el-maestro-periodical
+# 生成：scripts/build_evidence.py（evidence_id / source_id / source_span / original_quote 不要手改）
+# 手填：field =「<字段组>/<项目>」，claim_scope = 五级之一
+# 空 field 或空 claim_scope 视为未登记，check_evidence.py 报 E。
+schema_version: 1
+kind: evidence-table
+ku_id: publications/el-maestro-periodical.md
+ku_type: publication
+doc_id: ch29-latin-america-caribbean
+independence_group: book_ch29-latin-america-caribbean
+evidence:
+- evidence_id: evd-el-maestro-periodical-001
+  field: 创作过程/折衷
+  source_id: ch29-latin-america-caribbean
+  source_span: L375
+  original_quote: '折衷主义在公共教育部的期刊《教师：国家文化评论》（El Maestro: Revista de Cultura Nacional）中也表现得很明显，该书于1921年首次出版。'
+  claim_scope: basic_fact
+  accessed_date: null
+- evidence_id: evd-el-maestro-periodical-002
+  field: 创作过程/初期
+  source_id: ch29-latin-america-caribbean
+  source_span: L375
+  original_quote: 在创刊的第一年中，刊物一直延续着这种保守的设计趋势，与此同时还伴随着来自新艺术运动的各种影响。
+  claim_scope: basic_fact
+  accessed_date: null
+- evidence_id: evd-el-maestro-periodical-003
+  field: 创作过程/转向
+  source_id: ch29-latin-america-caribbean
+  source_span: L375
+  original_quote: 不过，其后两年的封面设计却不再受欧洲的影响，取而代之的是与墨西哥历史和文化相关的特色文化标志。
+  claim_scope: basic_fact
+  accessed_date: null
+- evidence_id: evd-el-maestro-periodical-004
+  field: 创作过程/封面
+  source_id: ch29-latin-america-caribbean
+  source_span: L375
+  original_quote: 值得注意的是，其中有一个由迭戈·里维拉（Diego Rivera）设计的封面，将刊物的标题文字设计成了与玛雅文字类似的形式。
+  claim_scope: basic_fact
+  accessed_date: null

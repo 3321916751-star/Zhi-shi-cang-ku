@@ -1,0 +1,39 @@
+# 证据表 · harlem-community-art-center
+# 生成：scripts/build_evidence.py（evidence_id / source_id / source_span / original_quote 不要手改）
+# 手填：field =「<字段组>/<项目>」，claim_scope = 五级之一
+# 空 field 或空 claim_scope 视为未登记，check_evidence.py 报 E。
+schema_version: 1
+kind: evidence-table
+ku_id: institutions/harlem-community-art-center.md
+ku_type: institution
+doc_id: ch28-united-states
+independence_group: book_ch28-united-states
+evidence:
+- evidence_id: evd-harlem-community-art-center-001
+  field: 创作过程/WPA
+  source_id: ch28-united-states
+  source_span: L727
+  original_quote: “联邦艺术项目”也资助社区艺术中心，试图将艺术与手工艺培训和展览带到难以接触到艺术学校、画廊或博物馆的边远地区或郊区。
+  claim_scope: basic_fact
+  accessed_date: null
+- evidence_id: evd-harlem-community-art-center-002
+  field: 创作过程/哈莱姆
+  source_id: ch28-united-states
+  source_span: L727
+  original_quote: 1937年到1942年之间，哈莱姆社区艺术中心向大量黑人学生提供了艺术、手工艺和设计课程。
+  claim_scope: basic_fact
+  accessed_date: null
+- evidence_id: evd-harlem-community-art-center-003
+  field: 创作过程/教师
+  source_id: ch28-united-states
+  source_span: L727
+  original_quote: 直到1938年之前，中心主管是女雕刻家奥古斯塔·萨维奇（Augusta Savage, 1892—1962），她也是一 名著名的艺术教育家。
+  claim_scope: basic_fact
+  accessed_date: null
+- evidence_id: evd-harlem-community-art-center-004
+  field: 创作过程/教师
+  source_id: ch28-united-states
+  source_span: L727
+  original_quote: 她们中有教授纺织品设计的商业艺术家路易丝·E.杰佛逊（Louise E. Jefferson, 1908—2002）、擅长礼服设计的奥克塔维亚·克拉克（Octavia Clark，生卒不详）、教授金属工艺的萨拉·维斯特（Sarah West，生卒不详）。
+  claim_scope: basic_fact
+  accessed_date: null

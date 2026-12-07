@@ -1,0 +1,32 @@
+# 证据表 · graal-technique
+# 生成：scripts/build_evidence.py（evidence_id / source_id / source_span / original_quote 不要手改）
+# 手填：field =「<字段组>/<项目>」，claim_scope = 五级之一
+# 空 field 或空 claim_scope 视为未登记，check_evidence.py 报 E。
+schema_version: 1
+kind: evidence-table
+ku_id: terms/graal-technique.md
+ku_type: term
+doc_id: ch26-scandinavia
+independence_group: book_ch26-scandinavia
+evidence:
+- evidence_id: evd-graal-technique-001
+  field: 基本信息/形成者
+  source_id: ch26-scandinavia
+  source_span: L23
+  original_quote: 通过奥列佛工厂的手工艺人的帮助，戈特形成了一种被称作“圣杯”（Graal）类型的方法，包括从有着一个光洁表面的彩色玻璃上切割形状，然后加热玻璃，并覆盖一层清澈透明的水晶。
+  claim_scope: basic_fact
+  accessed_date: null
+- evidence_id: evd-graal-technique-002
+  field: 创作过程/创新
+  source_id: ch26-scandinavia
+  source_span: L23
+  original_quote: 哈尔德也是在做同类型的工作，并且两人都创新了绘画，然后把绘画加工在热熔玻璃层里面。
+  claim_scope: basic_fact
+  accessed_date: null
+- evidence_id: evd-graal-technique-003
+  field: 创作过程/风格
+  source_id: ch26-scandinavia
+  source_span: L23
+  original_quote: 戈特喜欢新古典风格的物品，大部分制作成深浮雕的形式，哈尔德描绘出手持火炬的男性和女性形象（图26.01）。
+  claim_scope: basic_fact
+  accessed_date: null

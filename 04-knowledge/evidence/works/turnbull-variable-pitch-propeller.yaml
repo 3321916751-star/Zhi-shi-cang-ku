@@ -1,0 +1,32 @@
+# 证据表 · turnbull-variable-pitch-propeller
+# 生成：scripts/build_evidence.py（evidence_id / source_id / source_span / original_quote 不要手改）
+# 手填：field =「<字段组>/<项目>」，claim_scope = 五级之一
+# 空 field 或空 claim_scope 视为未登记，check_evidence.py 报 E。
+schema_version: 1
+kind: evidence-table
+ku_id: works/turnbull-variable-pitch-propeller.md
+ku_type: work
+doc_id: ch31-commonwealth
+independence_group: book_ch31-commonwealth
+evidence:
+- evidence_id: evd-turnbull-variable-pitch-propeller-001
+  field: 创作过程/发明
+  source_id: ch31-commonwealth
+  source_span: L153
+  original_quote: 特恩布尔被认为是变距螺旋桨的发明者，这种螺旋桨可以通过调整桨距使叶片适应不同的推力水平和空气速度。
+  claim_scope: basic_fact
+  accessed_date: null
+- evidence_id: evd-turnbull-variable-pitch-propeller-002
+  field: 创作过程/功能
+  source_id: ch31-commonwealth
+  source_span: L153
+  original_quote: 这使得飞机能够承受更大的有效载荷。
+  claim_scope: basic_fact
+  accessed_date: null
+- evidence_id: evd-turnbull-variable-pitch-propeller-003
+  field: 创作过程/授权
+  source_id: ch31-commonwealth
+  source_span: L153
+  original_quote: 1927年，特恩布尔测试成功，随后 授权给美国公司柯蒂斯-莱特（Curtiss-Wright），这种螺旋桨最终由这家公司运用到为美国海军和陆军空军生产的飞机上。
+  claim_scope: basic_fact
+  accessed_date: null

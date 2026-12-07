@@ -1,0 +1,18 @@
+# 证据表 · mission-craft-employment
+# 生成：scripts/build_evidence.py（evidence_id / source_id / source_span / original_quote 不要手改）
+# 手填：field =「<字段组>/<项目>」，claim_scope = 五级之一
+# 空 field 或空 claim_scope 视为未登记，check_evidence.py 报 E。
+schema_version: 1
+kind: evidence-table
+ku_id: terms/mission-craft-employment.md
+ku_type: term
+doc_id: ch33-africa
+independence_group: book_ch33-africa
+evidence:
+- evidence_id: evd-mission-craft-employment-001
+  field: 创作过程/重点
+  source_id: ch33-africa
+  source_span: L95
+  original_quote: 所有这些早期传教活动的重点并不是要培育产业的发展，而是进一步达到传教本身的目的，通过为不再参与部落生活或为生计而学习技术的年轻教徒提供工作，以维持和发展传道事业。
+  claim_scope: basic_fact
+  accessed_date: null

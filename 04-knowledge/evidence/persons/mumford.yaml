@@ -1,0 +1,32 @@
+# 证据表 · mumford
+# 生成：scripts/build_evidence.py（evidence_id / source_id / source_span / original_quote 不要手改）
+# 手填：field =「<字段组>/<项目>」，claim_scope = 五级之一
+# 空 field 或空 claim_scope 视为未登记，check_evidence.py 报 E。
+schema_version: 1
+kind: evidence-table
+ku_id: persons/mumford.md
+ku_type: person
+doc_id: ch04-medieval-islamic
+independence_group: book_ch04-medieval-islamic
+evidence:
+- evidence_id: evd-mumford-001
+  field: 作品/论断：分期
+  source_id: ch04-medieval-islamic
+  source_span: L22
+  original_quote: 刘易斯·芒福德认为时钟是中世纪后期的重大发明。
+  claim_scope: interpretive_claim
+  accessed_date: null
+- evidence_id: evd-mumford-002
+  field: 作品/论断：年代
+  source_id: ch04-medieval-islamic
+  source_span: L22
+  original_quote: 他在《技术与文明》一书中提到13世纪晚期就有了机械钟表的记录，而现代时钟则于1370年在巴黎制作完成。
+  claim_scope: basic_fact
+  accessed_date: null
+- evidence_id: evd-mumford-003
+  field: 作品/论断：经济意义
+  source_id: ch04-medieval-islamic
+  source_span: L22
+  original_quote: 芒福德写道，时间的可量化，因此有利于非连续时段内体力劳动的商品化，这一计算形式成为资本主义发展的必要条件，即通过可量化的体力劳动换取金钱和物品。
+  claim_scope: interpretive_claim
+  accessed_date: null

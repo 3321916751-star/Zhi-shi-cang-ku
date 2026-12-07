@@ -1,0 +1,39 @@
+# 证据表 · sad
+# 生成：scripts/build_evidence.py（evidence_id / source_id / source_span / original_quote 不要手改）
+# 手填：field =「<字段组>/<项目>」，claim_scope = 五级之一
+# 空 field 或空 claim_scope 视为未登记，check_evidence.py 报 E。
+schema_version: 1
+kind: evidence-table
+ku_id: institutions/sad.md
+ku_type: institution
+doc_id: ch22-france
+independence_group: book_ch22-france
+evidence:
+- evidence_id: evd-sad-001
+  field: 基本信息/成立
+  source_id: ch22-france
+  source_span: L12
+  original_quote: 1901年艺术家-装饰家协会（SAD）成立，法国装饰艺术家试图独立于这个层级关系确认自身身份。
+  claim_scope: basic_fact
+  accessed_date: null
+- evidence_id: evd-sad-002
+  field: 创作过程/沙龙
+  source_id: ch22-france
+  source_span: L12
+  original_quote: SAD的成员创建了自己的年度沙龙，在那里展出家具、瓷器和玻璃制品的最优秀的设计，而不愿意存在于纯艺术的阴影下。
+  claim_scope: basic_fact
+  accessed_date: null
+- evidence_id: evd-sad-003
+  field: 创作过程/展览计划
+  source_id: ch22-france
+  source_span: L12
+  original_quote: 早在1911年，艺术家-装饰家协会就制定了计划，要在巴黎举办国际装饰艺术展。
+  claim_scope: basic_fact
+  accessed_date: null
+- evidence_id: evd-sad-004
+  field: 评价与研究/定位
+  source_id: ch22-france
+  source_span: L12
+  original_quote: 一战后，该组织重拾展览项目，最终定在1925年举办展览。
+  claim_scope: basic_fact
+  accessed_date: null

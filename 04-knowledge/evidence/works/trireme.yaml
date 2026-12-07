@@ -1,0 +1,74 @@
+# 证据表 · trireme
+# 生成：scripts/build_evidence.py（evidence_id / source_id / source_span / original_quote 不要手改）
+# 手填：field =「<字段组>/<项目>」，claim_scope = 五级之一
+# 空 field 或空 claim_scope 视为未登记，check_evidence.py 报 E。
+schema_version: 1
+kind: evidence-table
+ku_id: works/trireme.md
+ku_type: work
+doc_id: ch02-early-civilizations
+independence_group: book_ch02-early-civilizations
+evidence:
+- evidence_id: evd-trireme-001
+  field: 基本信息/年代
+  source_id: ch02-early-civilizations
+  source_span: L104
+  original_quote: 在公元前6世纪结束前，有三层桨手位的三排桨座战船取代了双排桨快艇，然后其他民族如迦太基人和雅典人发明了更大的四排桨和五排桨座帆船。
+  claim_scope: basic_fact
+  accessed_date: null
+- evidence_id: evd-trireme-002
+  field: 评价与研究/操纵性
+  source_id: ch02-early-civilizations
+  source_span: L104
+  original_quote: 传统的腓尼基三排桨座战船非常轻，并且易于操纵。
+  claim_scope: source_claim
+  accessed_date: null
+- evidence_id: evd-trireme-003
+  field: 评价与研究/局限
+  source_id: ch02-early-civilizations
+  source_span: L104
+  original_quote: 但是由于存放补给品的空间很小，故这种船多用于在岛屿和海岬间进行短途航行。
+  claim_scope: source_claim
+  accessed_date: null
+- evidence_id: evd-trireme-004
+  field: 评价与研究/效率评价
+  source_id: ch02-early-civilizations
+  source_span: L111
+  original_quote: 三排桨座战船是腓尼基船舶中最高效的，因为它结合了船帆与桨手这两种推进方式进行整体的系统构思（图2.05）。
+  claim_scope: source_claim
+  accessed_date: null
+- evidence_id: evd-trireme-005
+  field: 基本信息/甲板
+  source_id: ch02-early-civilizations
+  source_span: L111
+  original_quote: 其单层甲板采用了错层设计，从而能承载最大数量的桨手。
+  claim_scope: basic_fact
+  accessed_date: null
+- evidence_id: evd-trireme-006
+  field: 创作过程/人体工学
+  source_id: ch02-early-civilizations
+  source_span: L111
+  original_quote: 他们坐在捆住臀部的皮垫上，身体能够在座位上来回滑动，从而充分利用腹部和大腿的肌肉力量。
+  claim_scope: basic_fact
+  accessed_date: null
+- evidence_id: evd-trireme-007
+  field: 基本信息/船员规模
+  source_id: ch02-early-civilizations
+  source_span: L111
+  original_quote: 在公元前4世纪晚期至公元前3世纪早期，地中海社会间的争斗促进造船业不断发展，导致战船上有多达18排桨手，组成达1,800人的船员队伍，而埃及人更是将桨手数量增加至30排。
+  claim_scope: basic_fact
+  accessed_date: null
+- evidence_id: evd-trireme-008
+  field: 创作过程/增排限制
+  source_id: ch02-early-civilizations
+  source_span: L111
+  original_quote: 然而，增加的桨手排数要根据逐步扩大的船体宽度而定，这使得每个桨配置更多桨手而不是叠加船体层数的做法成为可能。
+  claim_scope: source_claim
+  accessed_date: null
+- evidence_id: evd-trireme-009
+  field: 版本与存世/图版
+  source_id: ch02-early-civilizations
+  source_span: L98
+  original_quote: 图2.05：雅典三排桨座战船，浅浮雕，希腊，公元前400年。
+  claim_scope: basic_fact
+  accessed_date: null

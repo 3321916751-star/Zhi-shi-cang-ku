@@ -1,0 +1,39 @@
+# 证据表 · greek-tourism-posters
+# 生成：scripts/build_evidence.py（evidence_id / source_id / source_span / original_quote 不要手改）
+# 手填：field =「<字段组>/<项目>」，claim_scope = 五级之一
+# 空 field 或空 claim_scope 视为未登记，check_evidence.py 报 E。
+schema_version: 1
+kind: evidence-table
+ku_id: terms/greek-tourism-posters.md
+ku_type: term
+doc_id: ch24-western-southern-europe
+independence_group: book_ch24-western-southern-europe
+evidence:
+- evidence_id: evd-greek-tourism-posters-001
+  field: 基本信息/时期
+  source_id: ch24-western-southern-europe
+  source_span: L877
+  original_quote: 海报制作的一个重要刺激因素是旅游业的发展。
+  claim_scope: basic_fact
+  accessed_date: null
+- evidence_id: evd-greek-tourism-posters-002
+  field: 创作过程/机构
+  source_id: ch24-western-southern-europe
+  source_span: L877
+  original_quote: 为了鼓励旅游业成为经济发展的手段，政府于1927年在新闻和 旅游部下设希腊国家旅游局，并开始委托有关人士制作旅行海报来吸引外国旅行者。
+  claim_scope: basic_fact
+  accessed_date: null
+- evidence_id: evd-greek-tourism-posters-003
+  field: 创作过程/艺术家
+  source_id: ch24-western-southern-europe
+  source_span: L877
+  original_quote: 许多著名艺术家，包括希腊为数不多的女海报设计师之一的赛勒斯·波丽克罗尼埃迪（Celest Polychroniadi, 1904—1985）也被邀请创作海报。
+  claim_scope: basic_fact
+  accessed_date: null
+- evidence_id: evd-greek-tourism-posters-004
+  field: 创作过程/题材
+  source_id: ch24-western-southern-europe
+  source_span: L877
+  original_quote: 这些海报中的一部分重点突出希腊的历史宝藏和其他受欢迎的景点（彩图25）。
+  claim_scope: basic_fact
+  accessed_date: null

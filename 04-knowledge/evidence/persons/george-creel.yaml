@@ -1,0 +1,25 @@
+# 证据表 · george-creel
+# 生成：scripts/build_evidence.py（evidence_id / source_id / source_span / original_quote 不要手改）
+# 手填：field =「<字段组>/<项目>」，claim_scope = 五级之一
+# 空 field 或空 claim_scope 视为未登记，check_evidence.py 报 E。
+schema_version: 1
+kind: evidence-table
+ku_id: persons/george-creel.md
+ku_type: person
+doc_id: ch19-first-world-war
+independence_group: book_ch19-first-world-war
+evidence:
+- evidence_id: evd-george-creel-001
+  field: 基本信息/身份
+  source_id: ch19-first-world-war
+  source_span: L78
+  original_quote: 机构由记者乔治·克瑞尔（George Creel, 1876—1953年）率领，该委员会由大约20个部门组成，覆盖所有媒体报纸和杂志上的广告、公共演讲、漫画和电影。
+  claim_scope: basic_fact
+  accessed_date: null
+- evidence_id: evd-george-creel-002
+  field: 创作过程/举措
+  source_id: ch19-first-world-war
+  source_span: L78
+  original_quote: 克瑞尔还创建了一个绘画宣传部（Division of Pictorial Publicity），由著名艺术家查尔斯·丹吉布森领导。
+  claim_scope: basic_fact
+  accessed_date: null

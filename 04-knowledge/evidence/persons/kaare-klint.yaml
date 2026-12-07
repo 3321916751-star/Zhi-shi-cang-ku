@@ -1,0 +1,60 @@
+# 证据表 · kaare-klint
+# 生成：scripts/build_evidence.py（evidence_id / source_id / source_span / original_quote 不要手改）
+# 手填：field =「<字段组>/<项目>」，claim_scope = 五级之一
+# 空 field 或空 claim_scope 视为未登记，check_evidence.py 报 E。
+schema_version: 1
+kind: evidence-table
+ku_id: persons/kaare-klint.md
+ku_type: person
+doc_id: ch26-scandinavia
+independence_group: book_ch26-scandinavia
+evidence:
+- evidence_id: evd-kaare-klint-001
+  field: 基本信息/身份
+  source_id: ch26-scandinavia
+  source_span: L120
+  original_quote: 20 世纪 20 年代协会的主要人物是卡雷·克林特（Kaare Klint, 1888—1954），他在 1924 年皇家美术学院建立家具和室内装饰部门以前是位训练有素的建筑师。
+  claim_scope: basic_fact
+  accessed_date: null
+- evidence_id: evd-kaare-klint-002
+  field: 创作过程/方法
+  source_id: ch26-scandinavia
+  source_span: L120
+  original_quote: 像同年代大多数的丹麦建筑师一样，克林特深受新古典主义影响，但他同时研究早期的风格 和材料，以探索当代设计的原理与技术。
+  claim_scope: basic_fact
+  accessed_date: null
+- evidence_id: evd-kaare-klint-003
+  field: 创作过程/方法
+  source_id: ch26-scandinavia
+  source_span: L122
+  original_quote: 克林特和他的学生们一起在丹麦皇家美术学院收集和人体相关的数据来促进家具的发展以使其更符合人体特点。
+  claim_scope: basic_fact
+  accessed_date: null
+- evidence_id: evd-kaare-klint-004
+  field: 创作过程/方法
+  source_id: ch26-scandinavia
+  source_span: L122
+  original_quote: 这是收集人体数据以用于设计的早期案例，后来发展成为人体工程学。
+  claim_scope: basic_fact
+  accessed_date: null
+- evidence_id: evd-kaare-klint-005
+  field: 创作过程/工艺
+  source_id: ch26-scandinavia
+  source_span: L122
+  original_quote: 克林特还非常重视工艺，因此描绘了丹麦家具设计的方法，以此来代替德国现代运动的工业基础美学。
+  claim_scope: basic_fact
+  accessed_date: null
+- evidence_id: evd-kaare-klint-006
+  field: 创作过程/作品
+  source_id: ch26-scandinavia
+  source_span: L124
+  original_quote: 克林特于1933年为家具制造商Rudolph Rasmussen设计的折叠躺椅具有木制框架和藤条表面，这例证了他对工艺技能和合理比例的完美组合（图26.08）。
+  claim_scope: basic_fact
+  accessed_date: null
+- evidence_id: evd-kaare-klint-007
+  field: 创作过程/影响
+  source_id: ch26-scandinavia
+  source_span: L126
+  original_quote: 克林特为当代丹麦家具业做出巨大贡献，这不仅体现在他自己的设计上，同时也体现在他对自己的助手和学生所产生的影响上，而这些助手和学生各自都成长为杰出的设计师。
+  claim_scope: basic_fact
+  accessed_date: null

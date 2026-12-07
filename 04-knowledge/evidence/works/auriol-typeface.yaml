@@ -1,0 +1,39 @@
+# 证据表 · auriol-typeface
+# 生成：scripts/build_evidence.py（evidence_id / source_id / source_span / original_quote 不要手改）
+# 手填：field =「<字段组>/<项目>」，claim_scope = 五级之一
+# 空 field 或空 claim_scope 视为未登记，check_evidence.py 报 E。
+schema_version: 1
+kind: evidence-table
+ku_id: works/auriol-typeface.md
+ku_type: work
+doc_id: ch12-art-nouveau
+independence_group: book_ch12-art-nouveau
+evidence:
+- evidence_id: evd-auriol-typeface-001
+  field: 题名/中文名
+  source_id: ch12-art-nouveau
+  source_span: L254
+  original_quote: 这位艺术家为佩格诺设计过几种字体，但最成功的还是他1901年铸造并销售的奥理奥勒体（Auriol），这一做法是在格拉谢特之后遵循了对他的字体命名的先例（图12.13）。
+  claim_scope: basic_fact
+  accessed_date: null
+- evidence_id: evd-auriol-typeface-002
+  field: 创作过程/方法
+  source_id: ch12-art-nouveau
+  source_span: L254
+  original_quote: 首先，奥理奥勒用毛笔和墨水画出字体和相关的装饰。
+  claim_scope: basic_fact
+  accessed_date: null
+- evidence_id: evd-auriol-typeface-003
+  field: 创作过程/难点
+  source_id: ch12-art-nouveau
+  source_span: L254
+  original_quote: 由于泪滴效果和大多数字母的线条中微小差距的原因，这项工作特别困难。
+  claim_scope: basic_fact
+  accessed_date: null
+- evidence_id: evd-auriol-typeface-004
+  field: 评价与研究/定位
+  source_id: ch12-art-nouveau
+  source_span: L254
+  original_quote: 尽管如此，以他的名字命名的字体仍然被认为是新艺术风格的，这或许是因为它是在世纪之交的法国所铸造的最具表现性的字体。
+  claim_scope: source_claim
+  accessed_date: null

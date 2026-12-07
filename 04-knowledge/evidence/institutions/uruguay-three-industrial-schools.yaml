@@ -1,0 +1,25 @@
+# 证据表 · uruguay-three-industrial-schools
+# 生成：scripts/build_evidence.py（evidence_id / source_id / source_span / original_quote 不要手改）
+# 手填：field =「<字段组>/<项目>」，claim_scope = 五级之一
+# 空 field 或空 claim_scope 视为未登记，check_evidence.py 报 E。
+schema_version: 1
+kind: evidence-table
+ku_id: institutions/uruguay-three-industrial-schools.md
+ku_type: institution
+doc_id: ch30-latin-america-south
+independence_group: book_ch30-latin-america-south
+evidence:
+- evidence_id: evd-uruguay-three-industrial-schools-001
+  field: 创作过程/三校
+  source_id: ch30-latin-america-south
+  source_span: L468
+  original_quote: 维亚勒督导了首都蒙得维的亚三所工业学校的创建：一所针对建筑行业，一所针对装饰艺术，还有一所针对“女性工业”（feminine industries）的学校——妇女工业学校（Escuela Industria Feminina）。
+  claim_scope: basic_fact
+  accessed_date: null
+- evidence_id: evd-uruguay-three-industrial-schools-002
+  field: 创作过程/夜课
+  source_id: ch30-latin-america-south
+  source_span: L468
+  original_quote: 此外，为工人设置的晚间课程也在全国其他城镇的工业课程中得以引入。
+  claim_scope: basic_fact
+  accessed_date: null

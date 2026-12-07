@@ -1,0 +1,32 @@
+# 证据表 · anglo-indian-consumer-market
+# 生成：scripts/build_evidence.py（evidence_id / source_id / source_span / original_quote 不要手改）
+# 手填：field =「<字段组>/<项目>」，claim_scope = 五级之一
+# 空 field 或空 claim_scope 视为未登记，check_evidence.py 报 E。
+schema_version: 1
+kind: evidence-table
+ku_id: terms/anglo-indian-consumer-market.md
+ku_type: term
+doc_id: ch34-asia-india-burma
+independence_group: book_ch34-asia-india-burma
+evidence:
+- evidence_id: evd-anglo-indian-consumer-market-001
+  field: 创作过程/需求
+  source_id: ch34-asia-india-burma
+  source_span: L75
+  original_quote: 库马拉斯瓦米批判的那些典型“英籍印度人”，他们对廉价的欧洲设计仿品的沉迷，使得许多外国企业将之视为倾销的对象，这些企业或是通过当地代理商销售商品，或是在印度开设自己的陈列室。
+  claim_scope: basic_fact
+  accessed_date: null
+- evidence_id: evd-anglo-indian-consumer-market-002
+  field: 创作过程/渠道
+  source_id: ch34-asia-india-burma
+  source_span: L75
+  original_quote: 自18世纪开始，生产奢侈品的英国公司开始关注印度市场，他们中的许多都位于世界最大的港口加尔各答，从1776年开始，这里也是英属印度的首都。
+  claim_scope: basic_fact
+  accessed_date: null
+- evidence_id: evd-anglo-indian-consumer-market-003
+  field: 创作过程/品类
+  source_id: ch34-asia-india-burma
+  source_span: L75
+  original_quote: 其中有灯具、家具的生 产商，也有如钟表和玻璃器皿这类国产品的制造商，此外，建筑师和室内设计师也在印度发现了潜在的商机和客户。
+  claim_scope: basic_fact
+  accessed_date: null

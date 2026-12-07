@@ -1,0 +1,46 @@
+# 证据表 · zig-zag-artists
+# 生成：scripts/build_evidence.py（evidence_id / source_id / source_span / original_quote 不要手改）
+# 手填：field =「<字段组>/<项目>」，claim_scope = 五级之一
+# 空 field 或空 claim_scope 视为未登记，check_evidence.py 报 E。
+schema_version: 1
+kind: evidence-table
+ku_id: terms/zig-zag-artists.md
+ku_type: term
+doc_id: ch30-latin-america-south
+independence_group: book_ch30-latin-america-south
+evidence:
+- evidence_id: evd-zig-zag-artists-001
+  field: 创作过程/插画师
+  source_id: ch30-latin-america-south
+  source_span: L124
+  original_quote: 第一批为《蜿蜒》工作的插画师包括何塞·弗拉多利和卡洛斯·佐尔齐（Carlos Zorzi，生卒不详），他俩都是意大利移民，且都进行海报设计；法国雕刻家莱昂·巴赞（León Bazin，生卒不详）；西班牙艺术家和艺术总监胡安·马丁。
+  claim_scope: basic_fact
+  accessed_date: null
+- evidence_id: evd-zig-zag-artists-002
+  field: 创作过程/漫画家
+  source_id: ch30-latin-america-south
+  source_span: L124
+  original_quote: 除了插画，还有几位代表性的漫画家，如被称为“胡子”（Moustache）的朱利奥·博佐（Julio Bozo, 1879—1942）和笔名为“可乐”（Coke）的何塞·迪兰（José Delano，生卒不详）。
+  claim_scope: basic_fact
+  accessed_date: null
+- evidence_id: evd-zig-zag-artists-003
+  field: 创作过程/可乐
+  source_id: ch30-latin-america-south
+  source_span: L124
+  original_quote: “可乐”是智利最重要的讽刺艺术家之一，于1931年创立了自己的周刊杂志《黄玉》（Topaze），他通过杂志上自己创作的众多虚构角色很好地传达了时代感，他所塑造的农民胡安·维德约（Juan Verdejo）就是其中之一。
+  claim_scope: basic_fact
+  accessed_date: null
+- evidence_id: evd-zig-zag-artists-004
+  field: 创作过程/连环画
+  source_id: ch30-latin-america-south
+  source_span: L124
+  original_quote: 为《蜿蜒》创作的其他艺术家，包括被称为“滑稽”（Lustig）的佩德罗·苏巴洛盖索（Pedro Subercaseaux, 1880—1956）和埃德蒙多·塞尔（Edmundo Searle, 1894—1982）。
+  claim_scope: basic_fact
+  accessed_date: null
+- evidence_id: evd-zig-zag-artists-005
+  field: 创作过程/塞尔
+  source_id: ch30-latin-america-south
+  source_span: L124
+  original_quote: 塞尔专门创作表现智利贵族怪癖的漫画。
+  claim_scope: basic_fact
+  accessed_date: null

@@ -1,0 +1,39 @@
+# 证据表 · republican-poster-workshops
+# 生成：scripts/build_evidence.py（evidence_id / source_id / source_span / original_quote 不要手改）
+# 手填：field =「<字段组>/<项目>」，claim_scope = 五级之一
+# 空 field 或空 claim_scope 视为未登记，check_evidence.py 报 E。
+schema_version: 1
+kind: evidence-table
+ku_id: institutions/republican-poster-workshops.md
+ku_type: institution
+doc_id: ch24-western-southern-europe
+independence_group: book_ch24-western-southern-europe
+evidence:
+- evidence_id: evd-republican-poster-workshops-001
+  field: 基本信息/性质
+  source_id: ch24-western-southern-europe
+  source_span: L776
+  original_quote: 海报是他们宣传活动的核心，他们组织了各种工作室和平版印刷车间来制作海报。
+  claim_scope: basic_fact
+  accessed_date: null
+- evidence_id: evd-republican-poster-workshops-002
+  field: 创作过程/机构
+  source_id: ch24-western-southern-europe
+  source_span: L778
+  original_quote: 战争开始后不久，共和国政府成立了宣传部来制作大量海报。
+  claim_scope: basic_fact
+  accessed_date: null
+- evidence_id: evd-republican-poster-workshops-003
+  field: 创作过程/联盟
+  source_id: ch24-western-southern-europe
+  source_span: L780
+  original_quote: 最先加入共和党事业的人当中有巴塞罗那一群激进的艺术家和设计师，他们于1936年创立了“专业设计师联盟”（Sindicat de Dibuixants Profesionals），其中包括赫利奥斯·戈麦斯（Helios Gómez, 1905—1956）、马蒂·巴斯、卡尔斯·丰奇塞雷（Carles Fontseré, 1916—2007）和洛伦佐·戈尼伊。
+  claim_scope: basic_fact
+  accessed_date: null
+- evidence_id: evd-republican-poster-workshops-004
+  field: 创作过程/主题
+  source_id: ch24-western-southern-europe
+  source_span: L776
+  original_quote: 和任何战争中的海报一样，海报的主题从维护军事团结到生产更多食物。
+  claim_scope: basic_fact
+  accessed_date: null

@@ -1,0 +1,32 @@
+# 证据表 · british-advertising-humour
+# 生成：scripts/build_evidence.py（evidence_id / source_id / source_span / original_quote 不要手改）
+# 手填：field =「<字段组>/<项目>」，claim_scope = 五级之一
+# 空 field 或空 claim_scope 视为未登记，check_evidence.py 报 E。
+schema_version: 1
+kind: evidence-table
+ku_id: terms/british-advertising-humour.md
+ku_type: term
+doc_id: ch23-britain
+independence_group: book_ch23-britain
+evidence:
+- evidence_id: evd-british-advertising-humour-001
+  field: 基本信息/性质
+  source_id: ch23-britain
+  source_span: L443
+  original_quote: 与美国广告的巧妙处理相比，或者与德国以及其他国家的受新印刷运动影响的设计导向性之 类作品相比，幽默是英国20世纪二三十年代广告设计中所保持的一个特别方面。
+  claim_scope: basic_fact
+  accessed_date: null
+- evidence_id: evd-british-advertising-humour-002
+  field: 创作过程/例外
+  source_id: ch23-britain
+  source_span: L443
+  original_quote: 不过，这种特征在伦敦地铁、壳牌公司、帝国航空、铁路公司和邮政总局的大部分广告活动中却并不明显。
+  claim_scope: basic_fact
+  accessed_date: null
+- evidence_id: evd-british-advertising-humour-003
+  field: 创作过程/例外
+  source_id: ch23-britain
+  source_span: L443
+  original_quote: 可能是这些部门负责广告的公共宣传经理们将广告作为公共艺术的一种形式，这种形式用以期待提升他们自身的文化形象层面，因此他们并不倾向于从民间幽默中寻找表达的灵感。
+  claim_scope: basic_fact
+  accessed_date: null

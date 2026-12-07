@@ -1,0 +1,25 @@
+# 证据表 · pradhan-acharekar-film-posters
+# 生成：scripts/build_evidence.py（evidence_id / source_id / source_span / original_quote 不要手改）
+# 手填：field =「<字段组>/<项目>」，claim_scope = 五级之一
+# 空 field 或空 claim_scope 视为未登记，check_evidence.py 报 E。
+schema_version: 1
+kind: evidence-table
+ku_id: persons/pradhan-acharekar-film-posters.md
+ku_type: person
+doc_id: ch34-asia-india-burma
+independence_group: book_ch34-asia-india-burma
+evidence:
+- evidence_id: evd-pradhan-acharekar-film-posters-001
+  field: 创作过程/设计
+  source_id: ch34-asia-india-burma
+  source_span: L265
+  original_quote: 1933年，在有声电影被引进两年之后，D.G.普拉丹（D.G.Pradhan，生卒不详）就为新成立的瓦迪亚有声电影公司设计了广告。
+  claim_scope: basic_fact
+  accessed_date: null
+- evidence_id: evd-pradhan-acharekar-film-posters-002
+  field: 创作过程/求教
+  source_id: ch34-asia-india-burma
+  source_span: L265
+  original_quote: 为了弥补没有接受过正统美术教育的缺陷，他求教于原J.J.艺校的学生，后任该校副校长的M.R.阿奇卡尔（M.R.Acharekar,1907—1979）， 为了增补收入，阿奇卡尔在受雇于普拉丹之后依然为瓦迪亚公司绘制海报，20世纪30年代期间，他与自己的一位学生莫拉克（Mirajkar）频繁地合作，把摄影与绘画合成为拼贴画。
+  claim_scope: basic_fact
+  accessed_date: null

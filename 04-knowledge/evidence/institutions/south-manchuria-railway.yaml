@@ -1,0 +1,39 @@
+# 证据表 · south-manchuria-railway
+# 生成：scripts/build_evidence.py（evidence_id / source_id / source_span / original_quote 不要手改）
+# 手填：field =「<字段组>/<项目>」，claim_scope = 五级之一
+# 空 field 或空 claim_scope 视为未登记，check_evidence.py 报 E。
+schema_version: 1
+kind: evidence-table
+ku_id: institutions/south-manchuria-railway.md
+ku_type: institution
+doc_id: ch36-asia-japan
+independence_group: book_ch36-asia-japan
+evidence:
+- evidence_id: evd-south-manchuria-railway-001
+  field: 创作过程/夺取
+  source_id: ch36-asia-japan
+  source_span: L445
+  original_quote: 1904年到1905年日俄战争后，俄国战败，日本强行夺取了对中国东北地区的掌控权。
+  claim_scope: basic_fact
+  accessed_date: null
+- evidence_id: evd-south-manchuria-railway-002
+  field: 创作过程/铁路
+  source_id: ch36-asia-japan
+  source_span: L445
+  original_quote: 1906年，日本控制了东北长春至大连段铁路，并且将其建设成为众人皆知的铁路株式会社，推动日本旅游业的发展，提高当地日本人的生活质量。
+  claim_scope: basic_fact
+  accessed_date: null
+- evidence_id: evd-south-manchuria-railway-003
+  field: 创作过程/侵占
+  source_id: ch36-asia-japan
+  source_span: L445
+  original_quote: 1931年，日本侵占了中国东北三省，次年，建立了“日伪政府”。
+  claim_scope: basic_fact
+  accessed_date: null
+- evidence_id: evd-south-manchuria-railway-004
+  field: 创作过程/破灭
+  source_id: ch36-asia-japan
+  source_span: L447
+  original_quote: 随着日本的战败，日本在亚洲建立王国的计划也就此破灭。
+  claim_scope: basic_fact
+  accessed_date: null

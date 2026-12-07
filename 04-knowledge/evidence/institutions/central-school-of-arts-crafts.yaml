@@ -1,0 +1,46 @@
+# 证据表 · central-school-of-arts-crafts
+# 生成：scripts/build_evidence.py（evidence_id / source_id / source_span / original_quote 不要手改）
+# 手填：field =「<字段组>/<项目>」，claim_scope = 五级之一
+# 空 field 或空 claim_scope 视为未登记，check_evidence.py 报 E。
+schema_version: 1
+kind: evidence-table
+ku_id: institutions/central-school-of-arts-crafts.md
+ku_type: institution
+doc_id: ch10-arts-crafts
+independence_group: book_ch10-arts-crafts
+evidence:
+- evidence_id: evd-central-school-of-arts-crafts-001
+  field: 基本信息/任命年
+  source_id: ch10-arts-crafts
+  source_span: L369
+  original_quote: 在确认了他作为艺术工作者协会创办者的手工艺理想后，1896年，他被伦敦市议会选定为一个新学校——中央工艺美术学校的联合校长，该校意图发展装饰艺术的工业化应用。
+  claim_scope: basic_fact
+  accessed_date: null
+- evidence_id: evd-central-school-of-arts-crafts-002
+  field: 创作过程/教学
+  source_id: ch10-arts-crafts
+  source_span: L371
+  original_quote: 在中央工艺美术学校里，制图和绘画是工匠教育的一部分，莱斯比坚持让他的所有员工都要像教师一样是从业设计师。
+  claim_scope: basic_fact
+  accessed_date: null
+- evidence_id: evd-central-school-of-arts-crafts-003
+  field: 评价与研究/意义
+  source_id: ch10-arts-crafts
+  source_span: L371
+  original_quote: 这种聚焦于实践经验的方式是英国设计教育的重大改变，为欧洲大陆上艺术学校改革中类似的强调工艺技术的做法指 出了道路。
+  claim_scope: source_claim
+  accessed_date: null
+- evidence_id: evd-central-school-of-arts-crafts-004
+  field: 创作过程/系科
+  source_id: ch10-arts-crafts
+  source_span: L371
+  original_quote: 约翰斯顿还在该学校的书籍设计与印刷系执教，该系是应丹弗印刷厂创办人艾莫瑞·沃克和科布登-桑德森要求而在1905年设立的。
+  claim_scope: basic_fact
+  accessed_date: null
+- evidence_id: evd-central-school-of-arts-crafts-005
+  field: 创作过程/学生
+  source_id: ch10-arts-crafts
+  source_span: L371
+  original_quote: 该系最初的学生包括艾瑞克·吉尔（Eric Gill, 1882—1940年），后来成为英国最重要的字体排印商之一；还包括安娜·西蒙斯（Anna Simons, 1871—1951年），她将私人印刷运动改革派的理想带到了德国。
+  claim_scope: basic_fact
+  accessed_date: null

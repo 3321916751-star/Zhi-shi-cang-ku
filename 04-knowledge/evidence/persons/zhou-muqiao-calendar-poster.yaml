@@ -1,0 +1,25 @@
+# 证据表 · zhou-muqiao-calendar-poster
+# 生成：scripts/build_evidence.py（evidence_id / source_id / source_span / original_quote 不要手改）
+# 手填：field =「<字段组>/<项目>」，claim_scope = 五级之一
+# 空 field 或空 claim_scope 视为未登记，check_evidence.py 报 E。
+schema_version: 1
+kind: evidence-table
+ku_id: persons/zhou-muqiao-calendar-poster.md
+ku_type: person
+doc_id: ch35-asia-china-siam
+independence_group: book_ch35-asia-china-siam
+evidence:
+- evidence_id: evd-zhou-muqiao-calendar-poster-001
+  field: 创作过程/设计
+  source_id: ch35-asia-china-siam
+  source_span: L142
+  original_quote: 在设立广告部之前，英美烟草就已有了自己的月份牌，艺术家周慕桥（Zhou Muqiao, 1868—1922）至迟在1908年开始为之设计月份牌，他以黑色墨线勾边并手工填彩的作品最终由石印的方式加以呈现。
+  claim_scope: basic_fact
+  accessed_date: null
+- evidence_id: evd-zhou-muqiao-calendar-poster-002
+  field: 创作过程/技法
+  source_id: ch35-asia-china-siam
+  source_span: L142
+  original_quote: 他以黑色墨线勾边并手工填彩的作品最终由石印的方式加以呈现。
+  claim_scope: basic_fact
+  accessed_date: null

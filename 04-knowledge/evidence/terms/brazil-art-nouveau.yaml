@@ -1,0 +1,25 @@
+# 证据表 · brazil-art-nouveau
+# 生成：scripts/build_evidence.py（evidence_id / source_id / source_span / original_quote 不要手改）
+# 手填：field =「<字段组>/<项目>」，claim_scope = 五级之一
+# 空 field 或空 claim_scope 视为未登记，check_evidence.py 报 E。
+schema_version: 1
+kind: evidence-table
+ku_id: terms/brazil-art-nouveau.md
+ku_type: term
+doc_id: ch29-latin-america-caribbean
+independence_group: book_ch29-latin-america-caribbean
+evidence:
+- evidence_id: evd-brazil-art-nouveau-001
+  field: 创作过程/别墅
+  source_id: ch29-latin-america-caribbean
+  source_span: L455
+  original_quote: 在世纪之交，圣保罗咖啡庄园和其他企业家委托的一些别墅中可以看到新艺术风格的影响，这种风格在巴西其他地区也有发现。
+  claim_scope: basic_fact
+  accessed_date: null
+- evidence_id: evd-brazil-art-nouveau-002
+  field: 创作过程/影响
+  source_id: ch29-latin-america-caribbean
+  source_span: L457
+  original_quote: 与新艺术运动在建筑领域的温和影响类似，新艺术在装饰艺术领域影响也不大。
+  claim_scope: basic_fact
+  accessed_date: null

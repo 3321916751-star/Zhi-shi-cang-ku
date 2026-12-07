@@ -1,0 +1,32 @@
+# 证据表 · paper
+# 生成：scripts/build_evidence.py（evidence_id / source_id / source_span / original_quote 不要手改）
+# 手填：field =「<字段组>/<项目>」，claim_scope = 五级之一
+# 空 field 或空 claim_scope 视为未登记，check_evidence.py 报 E。
+schema_version: 1
+kind: evidence-table
+ku_id: terms/paper.md
+ku_type: term
+doc_id: ch04-medieval-islamic
+independence_group: book_ch04-medieval-islamic
+evidence:
+- evidence_id: evd-paper-001
+  field: 基本信息/前用载体
+  source_id: ch04-medieval-islamic
+  source_span: L161
+  original_quote: 抄写员最初将《古兰经》抄在用动物毛皮制成的皮纸上。
+  claim_scope: basic_fact
+  accessed_date: null
+- evidence_id: evd-paper-002
+  field: 基本信息/传入
+  source_id: ch04-medieval-islamic
+  source_span: L161
+  original_quote: 8世纪中期，阿拉伯人开始进口中国发明的纸张，但随后他们学会了如何制造纸张并建立了造纸厂。
+  claim_scope: basic_fact
+  accessed_date: null
+- evidence_id: evd-paper-003
+  field: 历史用法/书写影响
+  source_id: ch04-medieval-islamic
+  source_span: L161
+  original_quote: 纸张表面比羊皮纸更为光滑，有助于精致草写体的传播扩散。
+  claim_scope: source_claim
+  accessed_date: null

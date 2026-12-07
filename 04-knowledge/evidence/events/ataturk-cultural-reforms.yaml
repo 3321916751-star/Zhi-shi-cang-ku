@@ -1,0 +1,32 @@
+# 证据表 · ataturk-cultural-reforms
+# 生成：scripts/build_evidence.py（evidence_id / source_id / source_span / original_quote 不要手改）
+# 手填：field =「<字段组>/<项目>」，claim_scope = 五级之一
+# 空 field 或空 claim_scope 视为未登记，check_evidence.py 报 E。
+schema_version: 1
+kind: evidence-table
+ku_id: events/ataturk-cultural-reforms.md
+ku_type: event
+doc_id: ch32-middle-east
+independence_group: book_ch32-middle-east
+evidence:
+- evidence_id: evd-ataturk-cultural-reforms-001
+  field: 创作过程/世俗
+  source_id: ch32-middle-east
+  source_span: L49
+  original_quote: 阿塔图尔克对土耳其进行现代化改革的计划中，包括了一系列广泛的文化改革。
+  claim_scope: basic_fact
+  accessed_date: null
+- evidence_id: evd-ataturk-cultural-reforms-002
+  field: 创作过程/着装
+  source_id: ch32-middle-east
+  source_span: L49
+  original_quote: 同时还推行了较为激进的着装改革，取缔了男性传统的毡帽以及女性的面纱。
+  claim_scope: basic_fact
+  accessed_date: null
+- evidence_id: evd-ataturk-cultural-reforms-003
+  field: 创作过程/婚姻
+  source_id: ch32-middle-east
+  source_span: L49
+  original_quote: 一夫多妻制被取缔，女性在婚姻中的权利得到加强。
+  claim_scope: basic_fact
+  accessed_date: null

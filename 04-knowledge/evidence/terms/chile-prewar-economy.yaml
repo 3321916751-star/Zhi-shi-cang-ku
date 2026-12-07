@@ -1,0 +1,39 @@
+# 证据表 · chile-prewar-economy
+# 生成：scripts/build_evidence.py（evidence_id / source_id / source_span / original_quote 不要手改）
+# 手填：field =「<字段组>/<项目>」，claim_scope = 五级之一
+# 空 field 或空 claim_scope 视为未登记，check_evidence.py 报 E。
+schema_version: 1
+kind: evidence-table
+ku_id: terms/chile-prewar-economy.md
+ku_type: term
+doc_id: ch30-latin-america-south
+independence_group: book_ch30-latin-america-south
+evidence:
+- evidence_id: evd-chile-prewar-economy-001
+  field: 创作过程/投资
+  source_id: ch30-latin-america-south
+  source_span: L11
+  original_quote: 在第一次世界大战之前，智利经济较为发达。
+  claim_scope: basic_fact
+  accessed_date: null
+- evidence_id: evd-chile-prewar-economy-002
+  field: 创作过程/依赖
+  source_id: ch30-latin-america-south
+  source_span: L11
+  original_quote: 英德两国都是大型投资者，智利也由此发展出一系列国家交通基础设施，特别是将原材料从矿山运送到港口的交通设施。
+  claim_scope: basic_fact
+  accessed_date: null
+- evidence_id: evd-chile-prewar-economy-003
+  field: 创作过程/替代
+  source_id: ch30-latin-america-south
+  source_span: L11
+  original_quote: 战前，国家极度依赖出口，特别是硝酸盐，同时进口大量商品用于国内消费。
+  claim_scope: basic_fact
+  accessed_date: null
+- evidence_id: evd-chile-prewar-economy-004
+  field: 创作过程/美国
+  source_id: ch30-latin-america-south
+  source_span: L11
+  original_quote: 与其他拉美国家类似，战争结束时， 智利与其传统贸易伙伴英国和德国之间的关系遭到了破坏，智利开始更加重视进口替代（import substitution）。
+  claim_scope: basic_fact
+  accessed_date: null

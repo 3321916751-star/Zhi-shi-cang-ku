@@ -1,0 +1,25 @@
+# 证据表 · zakopane-style
+# 生成：scripts/build_evidence.py（evidence_id / source_id / source_span / original_quote 不要手改）
+# 手填：field =「<字段组>/<项目>」，claim_scope = 五级之一
+# 空 field 或空 claim_scope 视为未登记，check_evidence.py 报 E。
+schema_version: 1
+kind: evidence-table
+ku_id: terms/zakopane-style.md
+ku_type: term
+doc_id: ch25-central-eastern-europe
+independence_group: book_ch25-central-eastern-europe
+evidence:
+- evidence_id: evd-zakopane-style-001
+  field: 基本信息/性质
+  source_id: ch25-central-eastern-europe
+  source_span: L300
+  original_quote: 对维特凯维奇而言，乍科帕内当地工艺与居住形式的结合清晰地表达了他在到达当地后所诉求的波兰民族风格。
+  claim_scope: basic_fact
+  accessed_date: null
+- evidence_id: evd-zakopane-style-002
+  field: 创作过程/推广
+  source_id: ch25-central-eastern-europe
+  source_span: L300
+  original_quote: 为了尝试推广其风格，他在本地盛山羊奶的长柄勺的基础上为其设计陶瓷壶和陶瓷碗。
+  claim_scope: basic_fact
+  accessed_date: null

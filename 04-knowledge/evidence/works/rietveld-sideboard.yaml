@@ -1,0 +1,32 @@
+# 证据表 · rietveld-sideboard
+# 生成：scripts/build_evidence.py（evidence_id / source_id / source_span / original_quote 不要手改）
+# 手填：field =「<字段组>/<项目>」，claim_scope = 五级之一
+# 空 field 或空 claim_scope 视为未登记，check_evidence.py 报 E。
+schema_version: 1
+kind: evidence-table
+ku_id: works/rietveld-sideboard.md
+ku_type: work
+doc_id: ch24-western-southern-europe
+independence_group: book_ch24-western-southern-europe
+evidence:
+- evidence_id: evd-rietveld-sideboard-001
+  field: 创作过程/结构
+  source_id: ch24-western-southern-europe
+  source_span: L112
+  original_quote: 以里特维德1919年设计的榉木餐具柜为例，他将其分为板、线性支架和方形抽屉三部分。
+  claim_scope: basic_fact
+  accessed_date: null
+- evidence_id: evd-rietveld-sideboard-002
+  field: 创作过程/特点
+  source_id: ch24-western-southern-europe
+  source_span: L112
+  original_quote: 但里特维德的设计比哥德温更进一步，他将餐具柜构想为有显著特性的各独立组件的组合。
+  claim_scope: basic_fact
+  accessed_date: null
+- evidence_id: evd-rietveld-sideboard-003
+  field: 评价与研究/定位
+  source_id: ch24-western-southern-europe
+  source_span: L112
+  original_quote: 除了家具经济上的可负担性，线与面构成的简洁形式与线性结构也成为数代建筑师和设计师的设计理念。
+  claim_scope: basic_fact
+  accessed_date: null

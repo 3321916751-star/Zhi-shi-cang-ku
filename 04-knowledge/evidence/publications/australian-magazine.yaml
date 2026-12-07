@@ -1,0 +1,39 @@
+# 证据表 · australian-magazine
+# 生成：scripts/build_evidence.py（evidence_id / source_id / source_span / original_quote 不要手改）
+# 手填：field =「<字段组>/<项目>」，claim_scope = 五级之一
+# 空 field 或空 claim_scope 视为未登记，check_evidence.py 报 E。
+schema_version: 1
+kind: evidence-table
+ku_id: publications/australian-magazine.md
+ku_type: publication
+doc_id: ch14-canada-australia-nz
+independence_group: book_ch14-canada-australia-nz
+evidence:
+- evidence_id: evd-australian-magazine-001
+  field: 题名/中文名
+  source_id: ch14-canada-australia-nz
+  source_span: L270
+  original_quote: 《澳大利亚杂志》(Australian Journal, 1865—1962年)原本包括文学、科学以及艺术, 但后来逐渐开始强调澳大利亚作家的短篇小说。
+  claim_scope: basic_fact
+  accessed_date: null
+- evidence_id: evd-australian-magazine-002
+  field: 创作过程/封面
+  source_id: ch14-canada-australia-nz
+  source_span: L272
+  original_quote: 《澳大利亚杂志》设定了一种所谓纯艺术封面设计的高标准，但它仅在1899年持续了6期。
+  claim_scope: basic_fact
+  accessed_date: null
+- evidence_id: evd-australian-magazine-003
+  field: 创作过程/兰伯特封面
+  source_id: ch14-canada-australia-nz
+  source_span: L272
+  original_quote: 乔治·兰伯特（George Lambert, 1873—1930年）曾经画了一幅红白相间的封面，上面有一个骑马的裸体男子。
+  claim_scope: basic_fact
+  accessed_date: null
+- evidence_id: evd-australian-magazine-004
+  field: 创作过程/美国影响
+  source_id: ch14-canada-australia-nz
+  source_span: L272
+  original_quote: 这幅画使人想到美国同时代的“小杂志”的封面，它们的作者是约翰·斯隆（John Sloan）、威尔·布拉德利（Will Bradley），以及德华·潘菲尔德（Edward Penfield）。
+  claim_scope: basic_fact
+  accessed_date: null

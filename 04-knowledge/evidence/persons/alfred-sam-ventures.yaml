@@ -1,0 +1,32 @@
+# 证据表 · alfred-sam-ventures
+# 生成：scripts/build_evidence.py（evidence_id / source_id / source_span / original_quote 不要手改）
+# 手填：field =「<字段组>/<项目>」，claim_scope = 五级之一
+# 空 field 或空 claim_scope 视为未登记，check_evidence.py 报 E。
+schema_version: 1
+kind: evidence-table
+ku_id: persons/alfred-sam-ventures.md
+ku_type: person
+doc_id: ch33-africa
+independence_group: book_ch33-africa
+evidence:
+- evidence_id: evd-alfred-sam-ventures-001
+  field: 创作过程/身份
+  source_id: ch33-africa
+  source_span: L147
+  original_quote: 非洲人阿尔弗雷德·萨姆（1881—1930）是一位黄金海岸的原住民，是马库斯·加维（Marcus Garvey）的追随者。
+  claim_scope: basic_fact
+  accessed_date: null
+- evidence_id: evd-alfred-sam-ventures-002
+  field: 创作过程/股票
+  source_id: ch33-africa
+  source_span: L147
+  original_quote: 阿尔弗雷德·萨姆于1913年到俄克拉何马州，在加维的阿吉姆（Akim）贸易公司销售股票。
+  claim_scope: basic_fact
+  accessed_date: null
+- evidence_id: evd-alfred-sam-ventures-003
+  field: 创作过程/购船
+  source_id: ch33-africa
+  source_span: L147
+  original_quote: 像加维一样，萨姆购买了一条船，据称运送美国黑人到非洲，但与加维的境况类似，他的企业也受很多问题的困扰而最终失败。
+  claim_scope: basic_fact
+  accessed_date: null

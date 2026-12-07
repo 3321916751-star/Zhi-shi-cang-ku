@@ -1,0 +1,32 @@
+# 证据表 · nissan-datsun-crossover
+# 生成：scripts/build_evidence.py（evidence_id / source_id / source_span / original_quote 不要手改）
+# 手填：field =「<字段组>/<项目>」，claim_scope = 五级之一
+# 空 field 或空 claim_scope 视为未登记，check_evidence.py 报 E。
+schema_version: 1
+kind: evidence-table
+ku_id: works/nissan-datsun-crossover.md
+ku_type: work
+doc_id: ch36-asia-japan
+independence_group: book_ch36-asia-japan
+evidence:
+- evidence_id: evd-nissan-datsun-crossover-001
+  field: 创作过程/大产
+  source_id: ch36-asia-japan
+  source_span: L174
+  original_quote: 它配有一个封闭的驾驶室、锥形挡风板和踏脚板，形状类似于奥斯丁 7，它的设计据称或多或少受到奥斯丁 7 的影响。
+  claim_scope: basic_fact
+  accessed_date: null
+- evidence_id: evd-nissan-datsun-crossover-002
+  field: 创作过程/十字军
+  source_id: ch36-asia-japan
+  source_span: L174
+  original_quote: 1936 年，尼桑与美国格雷汉姆-佩奇公司签订协议，引进了一款经济型的日本车“十字军”。
+  claim_scope: basic_fact
+  accessed_date: null
+- evidence_id: evd-nissan-datsun-crossover-003
+  field: 创作过程/停产
+  source_id: ch36-asia-japan
+  source_span: L174
+  original_quote: 然而，由于1938年开始尼桑停止客车生产，专注于支持军用车辆的生产，这款车子只生产了一年便昙花一现。
+  claim_scope: basic_fact
+  accessed_date: null

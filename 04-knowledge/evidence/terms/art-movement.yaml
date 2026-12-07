@@ -1,0 +1,39 @@
+# 证据表 · art-movement
+# 生成：scripts/build_evidence.py（evidence_id / source_id / source_span / original_quote 不要手改）
+# 手填：field =「<字段组>/<项目>」，claim_scope = 五级之一
+# 空 field 或空 claim_scope 视为未登记，check_evidence.py 报 E。
+schema_version: 1
+kind: evidence-table
+ku_id: terms/art-movement.md
+ku_type: term
+doc_id: ch10-arts-crafts
+independence_group: book_ch10-arts-crafts
+evidence:
+- evidence_id: evd-art-movement-001
+  field: 基本信息/流行期
+  source_id: ch10-arts-crafts
+  source_span: L158
+  original_quote: 其他设计师对他两人很有兴趣，他们的作品轻易地就被认为属于“艺术运动”或“唯美主义”，这一风格在19世纪60至70年代很流行。
+  claim_scope: basic_fact
+  accessed_date: null
+- evidence_id: evd-art-movement-002
+  field: 创作过程/立场
+  source_id: ch10-arts-crafts
+  source_span: L162
+  original_quote: 艺术运动设计师并没有接受拉斯金和莫里斯的道德价值和社会理想。
+  claim_scope: source_claim
+  accessed_date: null
+- evidence_id: evd-art-movement-003
+  field: 创作过程/推动
+  source_id: ch10-arts-crafts
+  source_span: L172
+  original_quote: 惠斯勒引人注目的个性和为艺术而艺术的信念将人们的关注带向了艺术运动（Art Movement）。
+  claim_scope: source_claim
+  accessed_date: null
+- evidence_id: evd-art-movement-004
+  field: 评价与研究/意义
+  source_id: ch10-arts-crafts
+  source_span: L176
+  original_quote: 惠斯勒的戏剧性个性将公众的注意带到了艺术运动和它的美学理想上，这一方面对于传统的维多利亚式折中主义，另一方面对莫里斯公司的中世纪精神，都提供了受欢迎的解药。
+  claim_scope: interpretive_claim
+  accessed_date: null

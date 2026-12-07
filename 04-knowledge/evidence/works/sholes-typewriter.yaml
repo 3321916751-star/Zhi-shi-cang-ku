@@ -1,0 +1,46 @@
+# 证据表 · sholes-typewriter
+# 生成：scripts/build_evidence.py（evidence_id / source_id / source_span / original_quote 不要手改）
+# 手填：field =「<字段组>/<项目>」，claim_scope = 五级之一
+# 空 field 或空 claim_scope 视为未登记，check_evidence.py 报 E。
+schema_version: 1
+kind: evidence-table
+ku_id: works/sholes-typewriter.md
+ku_type: work
+doc_id: ch13-united-states
+independence_group: book_ch13-united-states
+evidence:
+- evidence_id: evd-sholes-typewriter-001
+  field: 题名/中文名
+  source_id: ch13-united-states
+  source_span: L479
+  original_quote: 第一架批量生产的打字机于1868年获得专利，由机械工程师克里斯托夫·拉森·肖尔斯（Christopher Latham Sholes, 1819—1890年）与另外两人合伙开发。
+  claim_scope: basic_fact
+  accessed_date: null
+- evidence_id: evd-sholes-typewriter-002
+  field: 创作过程/原理
+  source_id: ch13-united-states
+  source_span: L479
+  original_quote: 这种打字机类似一种小型印刷机，由蘸墨的雕版字符击打纸面，留下印记。
+  claim_scope: basic_fact
+  accessed_date: null
+- evidence_id: evd-sholes-typewriter-003
+  field: 创作过程/qwerty
+  source_id: ch13-united-states
+  source_span: L483
+  original_quote: 键钮以及键盘上字符的排列后来被称为“qwerty”系统，它是以键盘第一排字母的前六个字母命名的。
+  claim_scope: basic_fact
+  accessed_date: null
+- evidence_id: evd-sholes-typewriter-004
+  field: 创作过程/生产
+  source_id: ch13-united-states
+  source_span: L485
+  original_quote: 肖尔斯自己无法生产，于是将专利卖给了军火生产商 E. 雷明顿父子公司（E. Remington & Son），该公司自 1878 年后在销售上开始取得成功，这归因于打字机的第二个版本，“雷明顿 2 号”（Remington No. 2），它有了换档键（图 13.15）。
+  claim_scope: basic_fact
+  accessed_date: null
+- evidence_id: evd-sholes-typewriter-005
+  field: 评价与研究/定位
+  source_id: ch13-united-states
+  source_span: L485
+  original_quote: 它在办公室的价值在于，使书面交流标准化了，并确保了正规业务文献的清晰可读和非个人化，也许后一点更为重要。
+  claim_scope: source_claim
+  accessed_date: null

@@ -1,0 +1,39 @@
+# 证据表 · thomas-holbein-hendley
+# 生成：scripts/build_evidence.py（evidence_id / source_id / source_span / original_quote 不要手改）
+# 手填：field =「<字段组>/<项目>」，claim_scope = 五级之一
+# 空 field 或空 claim_scope 视为未登记，check_evidence.py 报 E。
+schema_version: 1
+kind: evidence-table
+ku_id: persons/thomas-holbein-hendley.md
+ku_type: person
+doc_id: ch16-asia-africa-preindustrial
+independence_group: book_ch16-asia-africa-preindustrial
+evidence:
+- evidence_id: evd-thomas-holbein-hendley-001
+  field: 题名/中文名
+  source_id: ch16-asia-africa-preindustrial
+  source_span: L94
+  original_quote: 展览负责人是英国人托马斯·霍尔本·亨得利（Thomas Holbein Hendley, 1847—1917年），他是一名兴趣爱好远不止医药培训的医生。
+  claim_scope: basic_fact
+  accessed_date: null
+- evidence_id: evd-thomas-holbein-hendley-002
+  field: 创作过程/主张
+  source_id: ch16-asia-africa-preindustrial
+  source_span: L94
+  original_quote: 与吉卜林和伯德伍德相类似，亨得利想要保留印度手工业的真实性、正宗性，并希望保护它使它免受欧洲影响。
+  claim_scope: basic_fact
+  accessed_date: null
+- evidence_id: evd-thomas-holbein-hendley-003
+  field: 创作过程/实践
+  source_id: ch16-asia-africa-preindustrial
+  source_span: L94
+  original_quote: 虽然展览包含了从印度许多地区征集而来的物品，但是它更多地体现了斋浦尔及其他一些邻国的特色，具体囊括了纺织品、军备装甲、涂料、家具、毛毯、陶器、铜器以及其他项目，参展的展品约7,000件。
+  claim_scope: basic_fact
+  accessed_date: null
+- evidence_id: evd-thomas-holbein-hendley-004
+  field: 创作过程/延续
+  source_id: ch16-asia-africa-preindustrial
+  source_span: L94
+  original_quote: 为了在展会结束后能够把这些物品继续陈列出来， 亨得利和斋浦尔王公在1887年合办了一个向公众开放的博物馆，这所博物馆持续吸引着来自社会各个阶级的相当多的民众前来参观。
+  claim_scope: basic_fact
+  accessed_date: null

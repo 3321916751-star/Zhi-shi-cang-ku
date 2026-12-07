@@ -1,0 +1,39 @@
+# 证据表 · louis-prang
+# 生成：scripts/build_evidence.py（evidence_id / source_id / source_span / original_quote 不要手改）
+# 手填：field =「<字段组>/<项目>」，claim_scope = 五级之一
+# 空 field 或空 claim_scope 视为未登记，check_evidence.py 报 E。
+schema_version: 1
+kind: evidence-table
+ku_id: persons/louis-prang.md
+ku_type: person
+doc_id: ch13-united-states
+independence_group: book_ch13-united-states
+evidence:
+- evidence_id: evd-louis-prang-001
+  field: 题名/中文名
+  source_id: ch13-united-states
+  source_span: L543
+  original_quote: 平版套色印刷术立足波士顿，路易斯·普朗（Louis Prang, 1824—1909年）于1860在那里创建了印刷旗舰公司，名为L.普朗公司（L. Prang and Company）。
+  claim_scope: basic_fact
+  accessed_date: null
+- evidence_id: evd-louis-prang-002
+  field: 创作过程/平版套色
+  source_id: ch13-united-states
+  source_span: L543
+  original_quote: 像柯里尔和艾伍兹一样，普朗出版了一些美术复制品，但他也有专项，那就是内战场景和地图。
+  claim_scope: basic_fact
+  accessed_date: null
+- evidence_id: evd-louis-prang-003
+  field: 创作过程/小纸片
+  source_id: ch13-united-states
+  source_span: L543
+  original_quote: 它们被称作“小纸片”，大家都搜集它们，以至于成为19世纪大众文化的主要工艺品之一。
+  claim_scope: basic_fact
+  accessed_date: null
+- evidence_id: evd-louis-prang-004
+  field: 创作过程/节日卡
+  source_id: ch13-united-states
+  source_span: L543
+  original_quote: 他不是第一个设计生产这些卡片的人，但他使它们在美国流行起来。
+  claim_scope: basic_fact
+  accessed_date: null

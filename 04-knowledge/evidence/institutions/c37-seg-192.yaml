@@ -1,0 +1,32 @@
+# 证据表 · c37-seg-192
+# 生成：scripts/build_evidence.py（evidence_id / source_id / source_span / original_quote 不要手改）
+# 手填：field =「<字段组>/<项目>」，claim_scope = 五级之一
+# 空 field 或空 claim_scope 视为未登记，check_evidence.py 报 E。
+schema_version: 1
+kind: evidence-table
+ku_id: institutions/c37-seg-192.md
+ku_type: institution
+doc_id: ch37-second-world-war
+independence_group: book_ch37-second-world-war
+evidence:
+- evidence_id: evd-c37-seg-192-001
+  field: 创作过程/要点1
+  source_id: ch37-second-world-war
+  source_span: L546
+  original_quote: 国家发展改革委员会与哈泽尔顿（Hazeltine）服务公司开展合作，生产了名为SCR-625的地雷探测器，这一设备后来成为了地面部队的标准设备。
+  claim_scope: basic_fact
+  accessed_date: null
+- evidence_id: evd-c37-seg-192-002
+  field: 创作过程/要点2
+  source_id: ch37-second-world-war
+  source_span: L546
+  original_quote: 步兵的另一个装置是便携式喷火器，该装置是对第一次世界大战中使用的笨重模型的改 进。
+  claim_scope: basic_fact
+  accessed_date: null
+- evidence_id: evd-c37-seg-192-003
+  field: 创作过程/要点3
+  source_id: ch37-second-world-war
+  source_span: L546
+  original_quote: 美国科学研究与发展局还与联合航空委员会和联合无线电委员会合作，共同进行了耳机和麦克风的设计改进工作并迅速投入生产。
+  claim_scope: basic_fact
+  accessed_date: null

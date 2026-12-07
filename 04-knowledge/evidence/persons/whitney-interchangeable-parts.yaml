@@ -1,0 +1,39 @@
+# 证据表 · whitney-interchangeable-parts
+# 生成：scripts/build_evidence.py（evidence_id / source_id / source_span / original_quote 不要手改）
+# 手填：field =「<字段组>/<项目>」，claim_scope = 五级之一
+# 空 field 或空 claim_scope 视为未登记，check_evidence.py 报 E。
+schema_version: 1
+kind: evidence-table
+ku_id: persons/whitney-interchangeable-parts.md
+ku_type: person
+doc_id: ch08-industrial-revolution
+independence_group: book_ch08-industrial-revolution
+evidence:
+- evidence_id: evd-whitney-interchangeable-parts-001
+  field: 创作过程/合同
+  source_id: ch08-industrial-revolution
+  source_span: L722
+  original_quote: 惠特尼回到北方，由于轧棉机大获成功，他在1798年收到了一份两年内为美国陆军提供一万支步枪的大合同。
+  claim_scope: basic_fact
+  accessed_date: null
+- evidence_id: evd-whitney-interchangeable-parts-002
+  field: 创作过程/机械工具
+  source_id: ch08-industrial-revolution
+  source_span: L722
+  original_quote: 其他制造商通常会雇用熟练工人，使用非标准部件分别独立制造整支步枪，而惠特尼不同，他设计了一种机械工具可以使非熟练工制造出精度可控的特定部件。
+  claim_scope: source_claim
+  accessed_date: null
+- evidence_id: evd-whitney-interchangeable-parts-003
+  field: 创作过程/通用部件
+  source_id: ch08-industrial-revolution
+  source_span: L722
+  original_quote: 某些部件的设计是为了通用于各式步枪，这就意味着他们可以在生产和更换过程中任意替换。
+  claim_scope: source_claim
+  accessed_date: null
+- evidence_id: evd-whitney-interchangeable-parts-004
+  field: 评价与研究/影响
+  source_id: ch08-industrial-revolution
+  source_span: L726
+  original_quote: 当惠特尼为步枪的大规模生产而改良系统之时，其他制造商也向着同样的方向努力来生产其他种类产品。
+  claim_scope: source_claim
+  accessed_date: null

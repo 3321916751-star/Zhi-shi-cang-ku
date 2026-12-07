@@ -1,0 +1,32 @@
+# 证据表 · joseph-sinel
+# 生成：scripts/build_evidence.py（evidence_id / source_id / source_span / original_quote 不要手改）
+# 手填：field =「<字段组>/<项目>」，claim_scope = 五级之一
+# 空 field 或空 claim_scope 视为未登记，check_evidence.py 报 E。
+schema_version: 1
+kind: evidence-table
+ku_id: persons/joseph-sinel.md
+ku_type: person
+doc_id: ch28-united-states
+independence_group: book_ch28-united-states
+evidence:
+- evidence_id: evd-joseph-sinel-001
+  field: 创作过程/首创
+  source_id: ch28-united-states
+  source_span: L285
+  original_quote: 1918年从新西兰移民到美国的插画家约瑟夫·西奈尔（Joseph Sinel, 1889—1975），可能是第一位将自己的服务定义为“工业设计”的设计师，那时他指的是用于广告中的工业产品绘画。
+  claim_scope: basic_fact
+  accessed_date: null
+- evidence_id: evd-joseph-sinel-002
+  field: 创作过程/贡献
+  source_id: ch28-united-states
+  source_span: L285
+  original_quote: 然而，西奈尔确实为许多制造商设计产品，从而有助于将美国工业设计植根于艺术和插画。
+  claim_scope: basic_fact
+  accessed_date: null
+- evidence_id: evd-joseph-sinel-003
+  field: 创作过程/同侪
+  source_id: ch28-united-states
+  source_span: L285
+  original_quote: 20世纪20年代末和30年代的著名工业设计师，如诺曼·贝尔·盖迪斯、亨利·德雷夫斯、雷蒙德·罗维和沃尔特·道文·提革，都和他一样，开始曾是插画家或舞台设计师。
+  claim_scope: basic_fact
+  accessed_date: null

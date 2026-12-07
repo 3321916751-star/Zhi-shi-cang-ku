@@ -1,0 +1,39 @@
+# 证据表 · indian-princes-luxury-goods
+# 生成：scripts/build_evidence.py（evidence_id / source_id / source_span / original_quote 不要手改）
+# 手填：field =「<字段组>/<项目>」，claim_scope = 五级之一
+# 空 field 或空 claim_scope 视为未登记，check_evidence.py 报 E。
+schema_version: 1
+kind: evidence-table
+ku_id: terms/indian-princes-luxury-goods.md
+ku_type: term
+doc_id: ch34-asia-india-burma
+independence_group: book_ch34-asia-india-burma
+evidence:
+- evidence_id: evd-indian-princes-luxury-goods-001
+  field: 创作过程/范围
+  source_id: ch34-asia-india-burma
+  source_span: L77
+  original_quote: 英国商品及服务的消费者上至豪奢至极的王公贵族，下至接受过大学教育的亲英派文员及其他专业人士。
+  claim_scope: basic_fact
+  accessed_date: null
+- evidence_id: evd-indian-princes-luxury-goods-002
+  field: 创作过程/步枪
+  source_id: ch34-asia-india-burma
+  source_span: L77
+  original_quote: 打猎是某些王公们最喜欢的运动，他们购买装饰精美的步枪，它们出产于霍兰德（Holland）、雷明顿（Remington），以及其他武器生产商。
+  claim_scope: basic_fact
+  accessed_date: null
+- evidence_id: evd-indian-princes-luxury-goods-003
+  field: 创作过程/旅行用品
+  source_id: ch34-asia-india-burma
+  source_span: L77
+  original_quote: 欧洲的顶级公司和商场，如路易威登（Louis Vuitton）、爱马仕（Hermès），以及哈罗兹（Harrods）创造了定制的皮箱、衣柜、野餐篮以及礼品盒，这些大部分都在欧洲生产。
+  claim_scope: basic_fact
+  accessed_date: null
+- evidence_id: evd-indian-princes-luxury-goods-004
+  field: 创作过程/汽车
+  source_id: ch34-asia-india-burma
+  source_span: L77
+  original_quote: 较大的项目包括经过特殊修改的汽车豪华内饰、以稀有金属和宝石设计的外观，以及独特的功能，如滑动车顶、防撞护栏，以及额外的存储空间。
+  claim_scope: basic_fact
+  accessed_date: null

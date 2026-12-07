@@ -1,0 +1,46 @@
+# 证据表 · caras-y-caretas-argentina
+# 生成：scripts/build_evidence.py（evidence_id / source_id / source_span / original_quote 不要手改）
+# 手填：field =「<字段组>/<项目>」，claim_scope = 五级之一
+# 空 field 或空 claim_scope 视为未登记，check_evidence.py 报 E。
+schema_version: 1
+kind: evidence-table
+ku_id: publications/caras-y-caretas-argentina.md
+ku_type: publication
+doc_id: ch30-latin-america-south
+independence_group: book_ch30-latin-america-south
+evidence:
+- evidence_id: evd-caras-y-caretas-argentina-001
+  field: 创作过程/发刊
+  source_id: ch30-latin-america-south
+  source_span: L248
+  original_quote: 堪称阿根廷插图杂志楷模的是1890年首次于乌拉圭的蒙得维的亚发刊的杂志《面孔与面具》（Caras y Caretas），它由西班牙人欧斯塔基奥·佩利塞尔（Eustaquio Pellicer, 1859—1937）创办。
+  claim_scope: basic_fact
+  accessed_date: null
+- evidence_id: evd-caras-y-caretas-argentina-002
+  field: 创作过程/复刊
+  source_id: ch30-latin-america-south
+  source_span: L248
+  original_quote: 1898年，佩利塞尔和西班牙同伴、艺术家曼努埃尔·梅奥尔（Manuel Mayol, 1865—1929）在布宜诺斯艾利斯以周刊形式重新推出了这本杂志。
+  claim_scope: basic_fact
+  accessed_date: null
+- evidence_id: evd-caras-y-caretas-argentina-003
+  field: 创作过程/艺术
+  source_id: ch30-latin-america-south
+  source_span: L248
+  original_quote: 梅奥尔早期曾以笔名“赫拉克利特”（Heraclitus）在《唐吉诃德》杂志上发表图画， 并在提升杂志的艺术性方面发挥了重要作用。
+  claim_scope: basic_fact
+  accessed_date: null
+- evidence_id: evd-caras-y-caretas-argentina-004
+  field: 创作过程/读者
+  source_id: ch30-latin-america-south
+  source_span: L250
+  original_quote: 《面孔与面具》以其对艺术、文学和时事的广泛报道而拥有大量读者。
+  claim_scope: basic_fact
+  accessed_date: null
+- evidence_id: evd-caras-y-caretas-argentina-005
+  field: 创作过程/编辑
+  source_id: ch30-latin-america-south
+  source_span: L250
+  original_quote: 它有着大量插图，并成功地将幽默与严肃的新闻相结合。
+  claim_scope: basic_fact
+  accessed_date: null

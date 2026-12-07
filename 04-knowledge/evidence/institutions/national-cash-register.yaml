@@ -1,0 +1,39 @@
+# 证据表 · national-cash-register
+# 生成：scripts/build_evidence.py（evidence_id / source_id / source_span / original_quote 不要手改）
+# 手填：field =「<字段组>/<项目>」，claim_scope = 五级之一
+# 空 field 或空 claim_scope 视为未登记，check_evidence.py 报 E。
+schema_version: 1
+kind: evidence-table
+ku_id: institutions/national-cash-register.md
+ku_type: institution
+doc_id: ch17-modern-design
+independence_group: book_ch17-modern-design
+evidence:
+- evidence_id: evd-national-cash-register-001
+  field: 题名/中文名
+  source_id: ch17-modern-design
+  source_span: L621
+  original_quote: 收银机是由名叫詹姆斯（James, 1836—1918年）和约翰·瑞迪（John Ritty，约1834—1914年）的两兄弟在1879年发明的。
+  claim_scope: basic_fact
+  accessed_date: null
+- evidence_id: evd-national-cash-register-002
+  field: 基本信息/经营者
+  source_id: ch17-modern-design
+  source_span: L621
+  original_quote: 他创建了国家收银机公司（National Cash Register Company），并引进激进的销售策略去对新产品在全国进行促销。
+  claim_scope: basic_fact
+  accessed_date: null
+- evidence_id: evd-national-cash-register-003
+  field: 创作过程/改进
+  source_id: ch17-modern-design
+  source_span: L621
+  original_quote: 帕特森通过给收银机加上纸卷去记录交易，改进了收银机。
+  claim_scope: basic_fact
+  accessed_date: null
+- evidence_id: evd-national-cash-register-004
+  field: 创作过程/电动
+  source_id: ch17-modern-design
+  source_span: L621
+  original_quote: 1906年，国家收银机公司开始推销第一部电动收银机，这个收银机由查尔斯·凯特灵（Charles Kettering）设计，之前已经提及过，他在1904年加入该公司。
+  claim_scope: basic_fact
+  accessed_date: null

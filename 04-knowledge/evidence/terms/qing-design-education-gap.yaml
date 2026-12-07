@@ -1,0 +1,25 @@
+# 证据表 · qing-design-education-gap
+# 生成：scripts/build_evidence.py（evidence_id / source_id / source_span / original_quote 不要手改）
+# 手填：field =「<字段组>/<项目>」，claim_scope = 五级之一
+# 空 field 或空 claim_scope 视为未登记，check_evidence.py 报 E。
+schema_version: 1
+kind: evidence-table
+ku_id: terms/qing-design-education-gap.md
+ku_type: term
+doc_id: ch35-asia-china-siam
+independence_group: book_ch35-asia-china-siam
+evidence:
+- evidence_id: evd-qing-design-education-gap-001
+  field: 创作过程/清代
+  source_id: ch35-asia-china-siam
+  source_span: L66
+  original_quote: 在清代,主要的生产活动都发生于军工厂内,人们也很少考虑到为消费市场培训设计师。
+  claim_scope: basic_fact
+  accessed_date: null
+- evidence_id: evd-qing-design-education-gap-002
+  field: 创作过程/起点
+  source_id: ch35-asia-china-siam
+  source_span: L66
+  original_quote: 到了民国时期,关于消费品的关注度日渐提高,但是许多中国工厂出产的产品都是复制了国外的模型,对于新共和的领导者而言,设计训练也并未 引起重视，直到1911年孙中山执政后，现代化的艺术教育才开始出现。
+  claim_scope: basic_fact
+  accessed_date: null

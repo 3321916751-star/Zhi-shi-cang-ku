@@ -1,0 +1,32 @@
+# 证据表 · chapter35-general-books
+# 生成：scripts/build_evidence.py（evidence_id / source_id / source_span / original_quote 不要手改）
+# 手填：field =「<字段组>/<项目>」，claim_scope = 五级之一
+# 空 field 或空 claim_scope 视为未登记，check_evidence.py 报 E。
+schema_version: 1
+kind: evidence-table
+ku_id: publications/chapter35-general-books.md
+ku_type: publication
+doc_id: ch35-asia-china-siam
+independence_group: book_ch35-asia-china-siam
+evidence:
+- evidence_id: evd-chapter35-general-books-001
+  field: 创作过程/艺术
+  source_id: ch35-asia-china-siam
+  source_span: L392
+  original_quote: 'Clark, John. Modern Asian Art. Honolulu: University of Hawaii Press, 1998.'
+  claim_scope: basic_fact
+  accessed_date: null
+- evidence_id: evd-chapter35-general-books-002
+  field: 创作过程/企业
+  source_id: ch35-asia-china-siam
+  source_span: L398
+  original_quote: 'Davenport-Hines, R. P. T. and Geoffrey Jones. British Business in Asia since 1860. Cambridge: Cambridge University Press, 1989.'
+  claim_scope: basic_fact
+  accessed_date: null
+- evidence_id: evd-chapter35-general-books-003
+  field: 创作过程/历史
+  source_id: ch35-asia-china-siam
+  source_span: L406
+  original_quote: 'Adshead, S. A. M. China in World History, 3rd ed. Houndmills: Macmillan, and New York: St. Martin''s, 2000.'
+  claim_scope: basic_fact
+  accessed_date: null

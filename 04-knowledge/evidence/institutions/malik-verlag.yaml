@@ -1,0 +1,25 @@
+# 证据表 · malik-verlag
+# 生成：scripts/build_evidence.py（evidence_id / source_id / source_span / original_quote 不要手改）
+# 手填：field =「<字段组>/<项目>」，claim_scope = 五级之一
+# 空 field 或空 claim_scope 视为未登记，check_evidence.py 报 E。
+schema_version: 1
+kind: evidence-table
+ku_id: institutions/malik-verlag.md
+ku_type: institution
+doc_id: ch21-weimar-germany
+independence_group: book_ch21-weimar-germany
+evidence:
+- evidence_id: evd-malik-verlag-001
+  field: 基本信息/创办者
+  source_id: ch21-weimar-germany
+  source_span: L35
+  original_quote: 与此同时，维兰特·赫兹菲尔德（Wieland Herzfelde, 1896—1988）在马利克出版社开始了一项与胡尔森贝克无甚关联的商业冒险行为——发行左翼出版物，这家出版社公开出版的第一份政治性报纸名为《新青年》（Neue Jugend）。
+  claim_scope: basic_fact
+  accessed_date: null
+- evidence_id: evd-malik-verlag-002
+  field: 创作过程/设计
+  source_id: ch21-weimar-germany
+  source_span: L548
+  original_quote: 哈特菲尔德是出版社的艺术总监，并设计了所有的书籍封面，其中只有很少的一部分版式是以绘画形式表现，更多的则是使用了蒙太奇摄影技术。
+  claim_scope: basic_fact
+  accessed_date: null

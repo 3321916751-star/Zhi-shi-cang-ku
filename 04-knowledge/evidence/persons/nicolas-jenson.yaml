@@ -1,0 +1,32 @@
+# 证据表 · nicolas-jenson
+# 生成：scripts/build_evidence.py（evidence_id / source_id / source_span / original_quote 不要手改）
+# 手填：field =「<字段组>/<项目>」，claim_scope = 五级之一
+# 空 field 或空 claim_scope 视为未登记，check_evidence.py 报 E。
+schema_version: 1
+kind: evidence-table
+ku_id: persons/nicolas-jenson.md
+ku_type: person
+doc_id: ch06-renaissance-ottoman
+independence_group: book_ch06-renaissance-ottoman
+evidence:
+- evidence_id: evd-nicolas-jenson-001
+  field: 创作过程/字模
+  source_id: ch06-renaissance-ottoman
+  source_span: L343
+  original_quote: 在威尼斯，法国人尼古拉斯·简森（Nicolas Jenson, 1420—1480年）用自己的凸模制作出了一种影响深远的罗马字模。
+  claim_scope: source_claim
+  accessed_date: null
+- evidence_id: evd-nicolas-jenson-002
+  field: 创作过程/出身
+  source_id: ch06-renaissance-ottoman
+  source_span: L343
+  original_quote: 作为法国图尔市（Tours）皇家造币厂的前任大师，简森制作硬币模具的经验丰富。
+  claim_scope: basic_fact
+  accessed_date: null
+- evidence_id: evd-nicolas-jenson-003
+  field: 创作过程/迁移
+  source_id: ch06-renaissance-ottoman
+  source_span: L343
+  original_quote: 之后，他移居到了美因茨学习印刷术，有人推测他可能在法兰克福与约翰·古腾堡有过合作。
+  claim_scope: interpretive_claim
+  accessed_date: null

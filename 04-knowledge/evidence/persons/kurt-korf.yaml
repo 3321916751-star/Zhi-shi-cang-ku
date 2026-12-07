@@ -1,0 +1,25 @@
+# 证据表 · kurt-korf
+# 生成：scripts/build_evidence.py（evidence_id / source_id / source_span / original_quote 不要手改）
+# 手填：field =「<字段组>/<项目>」，claim_scope = 五级之一
+# 空 field 或空 claim_scope 视为未登记，check_evidence.py 报 E。
+schema_version: 1
+kind: evidence-table
+ku_id: persons/kurt-korf.md
+ku_type: person
+doc_id: ch21-weimar-germany
+independence_group: book_ch21-weimar-germany
+evidence:
+- evidence_id: evd-kurt-korf-001
+  field: 基本信息/身份
+  source_id: ch21-weimar-germany
+  source_span: L536
+  original_quote: 在20世纪20年代，库尔特·科尔夫（Kurt Korf，生卒不详）曾担任《柏林画报》的编辑，他较早便已感知到图片报道的潜力并开始培养一批优秀的主力摄影记者，由他们漫游世界并搜寻那些富有人情味的故事。
+  claim_scope: basic_fact
+  accessed_date: null
+- evidence_id: evd-kurt-korf-002
+  field: 创作过程/贡献
+  source_id: ch21-weimar-germany
+  source_span: L536
+  original_quote: 科尔夫积极地按照他的想法表现照片故事，以此推动周刊在现代生活中的必要性，即“当读者只是在快速地浏览页面时，这些简洁明了的图片依然能够对他们产生影响”。
+  claim_scope: basic_fact
+  accessed_date: null

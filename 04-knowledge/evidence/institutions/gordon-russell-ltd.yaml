@@ -1,0 +1,46 @@
+# 证据表 · gordon-russell-ltd
+# 生成：scripts/build_evidence.py（evidence_id / source_id / source_span / original_quote 不要手改）
+# 手填：field =「<字段组>/<项目>」，claim_scope = 五级之一
+# 空 field 或空 claim_scope 视为未登记，check_evidence.py 报 E。
+schema_version: 1
+kind: evidence-table
+ku_id: institutions/gordon-russell-ltd.md
+ku_type: institution
+doc_id: ch23-britain
+independence_group: book_ch23-britain
+evidence:
+- evidence_id: evd-gordon-russell-ltd-001
+  field: 基本信息/成立
+  source_id: ch23-britain
+  source_span: L22
+  original_quote: 其中，最成功的是戈登·拉塞尔（1892—1980），1923年左右，他开始设计家具，并在1929年成立了戈登拉塞尔有限责任公司（Gordon Russell Ltd.）。
+  claim_scope: basic_fact
+  accessed_date: null
+- evidence_id: evd-gordon-russell-ltd-002
+  field: 创作过程/灵感
+  source_id: ch23-britain
+  source_span: L22
+  original_quote: 他最初的灵感来源于乡村工艺美术的设计形式，比如他一直崇拜科兹沃尔德（Cotswold）和设计师恩斯特·吉姆森（Ernst Gimson, 1864—1919）的作品，不过他渐渐简化产品形式以适应机器产品的有限设计形式（图23.01）。
+  claim_scope: basic_fact
+  accessed_date: null
+- evidence_id: evd-gordon-russell-ltd-003
+  field: 创作过程/转型
+  source_id: ch23-britain
+  source_span: L24
+  original_quote: 直到20世纪30年代早期，拉塞尔的公司慢慢转向设计现代书柜、书架和其他有着光洁线条和表面的室内家具。
+  claim_scope: basic_fact
+  accessed_date: null
+- evidence_id: evd-gordon-russell-ltd-004
+  field: 评价与研究/定位
+  source_id: ch23-britain
+  source_span: L24
+  original_quote: 这些家具对于那些在过渡时期充斥英国市场的旧家具来说是一种暂时的缓解。
+  claim_scope: basic_fact
+  accessed_date: null
+- evidence_id: evd-gordon-russell-ltd-005
+  field: 创作过程/定制
+  source_id: ch23-britain
+  source_span: L24
+  original_quote: 像威廉莫里斯商号一样，戈登拉塞尔有限责任公司也同那些需要定制家具的客户签订合同，然后进行一系列家具设计与生产工作。
+  claim_scope: basic_fact
+  accessed_date: null

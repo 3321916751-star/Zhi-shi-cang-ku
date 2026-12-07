@@ -1,0 +1,46 @@
+# 证据表 · izmir-international-fair
+# 生成：scripts/build_evidence.py（evidence_id / source_id / source_span / original_quote 不要手改）
+# 手填：field =「<字段组>/<项目>」，claim_scope = 五级之一
+# 空 field 或空 claim_scope 视为未登记，check_evidence.py 报 E。
+schema_version: 1
+kind: evidence-table
+ku_id: events/izmir-international-fair.md
+ku_type: event
+doc_id: ch32-middle-east
+independence_group: book_ch32-middle-east
+evidence:
+- evidence_id: evd-izmir-international-fair-001
+  field: 创作过程/起源
+  source_id: ch32-middle-east
+  source_span: L71
+  original_quote: 土耳其共和国最具雄心的展览项目是伊兹密尔国际博览会（Izmir International Fair），其脱胎于1927年以来一年一度的工业展览。
+  claim_scope: basic_fact
+  accessed_date: null
+- evidence_id: evd-izmir-international-fair-002
+  field: 创作过程/迁址
+  source_id: ch32-middle-east
+  source_span: L71
+  original_quote: 博 览会于1933年启动，1936年迁址于文化公园（Kulturpark），为了容纳众多的展馆而进行了专门设计。
+  claim_scope: basic_fact
+  accessed_date: null
+- evidence_id: evd-izmir-international-fair-003
+  field: 创作过程/土耳其馆
+  source_id: ch32-middle-east
+  source_span: L71
+  original_quote: 土耳其馆的设计是十分现代的，在博览会上展示了本土建筑师的最新设计。
+  claim_scope: basic_fact
+  accessed_date: null
+- evidence_id: evd-izmir-international-fair-004
+  field: 创作过程/外国
+  source_id: ch32-middle-east
+  source_span: L71
+  original_quote: 1937年至1939年的博览会上增设了许多外国展馆，包括意大利、德国、英国、伊朗。
+  claim_scope: basic_fact
+  accessed_date: null
+- evidence_id: evd-izmir-international-fair-005
+  field: 创作过程/黎凡特
+  source_id: ch32-middle-east
+  source_span: L71
+  original_quote: 在该地区，巴勒斯坦的黎凡特展览会（Levant Fair）与伊兹密尔国际博览会最为相似，前者展示了由犹太人建筑师设计的现代展览馆，后者展示了由土耳其建筑师设计的现代展览馆。
+  claim_scope: basic_fact
+  accessed_date: null

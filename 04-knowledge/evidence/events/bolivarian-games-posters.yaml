@@ -1,0 +1,32 @@
+# 证据表 · bolivarian-games-posters
+# 生成：scripts/build_evidence.py（evidence_id / source_id / source_span / original_quote 不要手改）
+# 手填：field =「<字段组>/<项目>」，claim_scope = 五级之一
+# 空 field 或空 claim_scope 视为未登记，check_evidence.py 报 E。
+schema_version: 1
+kind: evidence-table
+ku_id: events/bolivarian-games-posters.md
+ku_type: event
+doc_id: ch30-latin-america-south
+independence_group: book_ch30-latin-america-south
+evidence:
+- evidence_id: evd-bolivarian-games-posters-001
+  field: 创作过程/不发达
+  source_id: ch30-latin-america-south
+  source_span: L374
+  original_quote: 在千日战争和第二次世界大战期间，作为广告媒体的海报在哥伦比亚并不发达。
+  claim_scope: basic_fact
+  accessed_date: null
+- evidence_id: evd-bolivarian-games-posters-002
+  field: 创作过程/赛事
+  source_id: ch30-latin-america-south
+  source_span: L374
+  original_quote: 然而，1938年，哥伦比亚主办了第1届玻利瓦尔运动会（Juegos Deportivos Bolivarianos），这是南美洲北部国家，包括巴拿马在内的地区性体育赛事。
+  claim_scope: basic_fact
+  accessed_date: null
+- evidence_id: evd-bolivarian-games-posters-003
+  field: 创作过程/纪念
+  source_id: ch30-latin-america-south
+  source_span: L374
+  original_quote: 这场比赛也恰逢波哥大成立400周年。
+  claim_scope: basic_fact
+  accessed_date: null

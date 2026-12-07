@@ -1,0 +1,18 @@
+# 证据表 · mcneil-designing-women
+# 生成：scripts/build_evidence.py（evidence_id / source_id / source_span / original_quote 不要手改）
+# 手填：field =「<字段组>/<项目>」，claim_scope = 五级之一
+# 空 field 或空 claim_scope 视为未登记，check_evidence.py 报 E。
+schema_version: 1
+kind: evidence-table
+ku_id: publications/mcneil-designing-women.md
+ku_type: publication
+doc_id: ch31-commonwealth
+independence_group: book_ch31-commonwealth
+evidence:
+- evidence_id: evd-mcneil-designing-women-001
+  field: 创作过程/主题
+  source_id: ch31-commonwealth
+  source_span: L1221
+  original_quote: 'McNeil, Peter, "Designing Women: Gender, Sexuality and the Interior Decorator c. 1890—1940," Art History 17, no. 4 (December 1994).'
+  claim_scope: basic_fact
+  accessed_date: null

@@ -1,0 +1,25 @@
+# 证据表 · british-southeast-asia-market-policy
+# 生成：scripts/build_evidence.py（evidence_id / source_id / source_span / original_quote 不要手改）
+# 手填：field =「<字段组>/<项目>」，claim_scope = 五级之一
+# 空 field 或空 claim_scope 视为未登记，check_evidence.py 报 E。
+schema_version: 1
+kind: evidence-table
+ku_id: terms/british-southeast-asia-market-policy.md
+ku_type: term
+doc_id: ch34-asia-india-burma
+independence_group: book_ch34-asia-india-burma
+evidence:
+- evidence_id: evd-british-southeast-asia-market-policy-001
+  field: 创作过程/政策
+  source_id: ch34-asia-india-burma
+  source_span: L11
+  original_quote: 正如在印度所表现的一样，英国政府并不鼓励东南亚国家的工业化进程，而是希望能够在此获得原材料并售卖他们自己的大工业产品。
+  claim_scope: basic_fact
+  accessed_date: null
+- evidence_id: evd-british-southeast-asia-market-policy-002
+  field: 创作过程/例外
+  source_id: ch34-asia-india-burma
+  source_span: L11
+  original_quote: 香港地区是一个例外，悠久的创业历史在英国统治期间依旧被延续了下来。
+  claim_scope: basic_fact
+  accessed_date: null

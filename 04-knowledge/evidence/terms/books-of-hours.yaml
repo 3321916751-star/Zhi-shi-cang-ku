@@ -1,0 +1,32 @@
+# 证据表 · books-of-hours
+# 生成：scripts/build_evidence.py（evidence_id / source_id / source_span / original_quote 不要手改）
+# 手填：field =「<字段组>/<项目>」，claim_scope = 五级之一
+# 空 field 或空 claim_scope 视为未登记，check_evidence.py 报 E。
+schema_version: 1
+kind: evidence-table
+ku_id: terms/books-of-hours.md
+ku_type: term
+doc_id: ch04-medieval-islamic
+independence_group: book_ch04-medieval-islamic
+evidence:
+- evidence_id: evd-books-of-hours-001
+  field: 基本信息/流行时间
+  source_id: ch04-medieval-islamic
+  source_span: L122
+  original_quote: 13世纪晚期开始，随着个人读写能力的提升和财富的增加，被称为《祈祷书》（Books of Hours）的私人祷告书变得越来越受欢迎。
+  claim_scope: basic_fact
+  accessed_date: null
+- evidence_id: evd-books-of-hours-002
+  field: 基本信息/内容
+  source_id: ch04-medieval-islamic
+  source_span: L122
+  original_quote: 这些 祷告书包含每日每时诵读的宗教文章、祷告词以及圣徒日历。
+  claim_scope: source_claim
+  accessed_date: null
+- evidence_id: evd-books-of-hours-003
+  field: 历史用法/功能转向
+  source_id: ch04-medieval-islamic
+  source_span: L122
+  original_quote: 从传播天主教教义到提供私人服务，这种转变促使修道院之外的书写编辑室出现。
+  claim_scope: source_claim
+  accessed_date: null

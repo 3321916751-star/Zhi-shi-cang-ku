@@ -1,0 +1,32 @@
+# 证据表 · al-musawar
+# 生成：scripts/build_evidence.py（evidence_id / source_id / source_span / original_quote 不要手改）
+# 手填：field =「<字段组>/<项目>」，claim_scope = 五级之一
+# 空 field 或空 claim_scope 视为未登记，check_evidence.py 报 E。
+schema_version: 1
+kind: evidence-table
+ku_id: publications/al-musawar.md
+ku_type: publication
+doc_id: ch32-middle-east
+independence_group: book_ch32-middle-east
+evidence:
+- evidence_id: evd-al-musawar-001
+  field: 创作过程/创刊
+  source_id: ch32-middle-east
+  source_span: L238
+  original_quote: 《插画》（al-Musawar, The Illustrated）是新月出版公司（Dar al-Hilal）的另一本流行杂志，这本非政治性的周刊创刊于1924年。
+  claim_scope: basic_fact
+  accessed_date: null
+- evidence_id: evd-al-musawar-002
+  field: 创作过程/封面
+  source_id: ch32-middle-east
+  source_span: L238
+  original_quote: 它的封面是由粗体的书法体标题与漫画或者与当下时事相关的巨幅照片组成，如埃及国王福阿德一世与国外领导人的合影等。
+  claim_scope: basic_fact
+  accessed_date: null
+- evidence_id: evd-al-musawar-003
+  field: 创作过程/主题
+  source_id: ch32-middle-east
+  source_span: L238
+  original_quote: 其他封面主题有著名政治家的肖像，如领导民族主义政党华夫脱党（Wafd Party）的领导人巴沙扎克卢勒（Sa'ad Basha Zaghloul）（图32.12）。
+  claim_scope: basic_fact
+  accessed_date: null

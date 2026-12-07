@@ -1,0 +1,18 @@
+# 证据表 · asai-wada-nakazawa-book-covers
+# 生成：scripts/build_evidence.py（evidence_id / source_id / source_span / original_quote 不要手改）
+# 手填：field =「<字段组>/<项目>」，claim_scope = 五级之一
+# 空 field 或空 claim_scope 视为未登记，check_evidence.py 报 E。
+schema_version: 1
+kind: evidence-table
+ku_id: persons/asai-wada-nakazawa-book-covers.md
+ku_type: person
+doc_id: ch36-asia-japan
+independence_group: book_ch36-asia-japan
+evidence:
+- evidence_id: evd-asai-wada-nakazawa-book-covers-001
+  field: 创作过程/设计师
+  source_id: ch36-asia-japan
+  source_span: L227
+  original_quote: 这一时期的另一些以欧洲绘画和海报的风格设计书籍封面的艺术家是浅井忠（Asai Chu，1874—1964）、中川弘（Wada Eisaku，1874—1959）以及森田永 作（Nakazawa Hiromitsu, 1874—1964），他们都曾在东京或欧洲的美术学校学习过。
+  claim_scope: basic_fact
+  accessed_date: null

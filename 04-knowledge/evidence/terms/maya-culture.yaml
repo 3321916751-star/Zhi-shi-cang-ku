@@ -1,0 +1,39 @@
+# 证据表 · maya-culture
+# 生成：scripts/build_evidence.py（evidence_id / source_id / source_span / original_quote 不要手改）
+# 手填：field =「<字段组>/<项目>」，claim_scope = 五级之一
+# 空 field 或空 claim_scope 视为未登记，check_evidence.py 报 E。
+schema_version: 1
+kind: evidence-table
+ku_id: terms/maya-culture.md
+ku_type: term
+doc_id: ch05-asia-africa-americas
+independence_group: book_ch05-asia-africa-americas
+evidence:
+- evidence_id: evd-maya-culture-001
+  field: 基本信息/年代
+  source_id: ch05-asia-africa-americas
+  source_span: L218
+  original_quote: 玛雅中心早在公元前600年就已形成，同时在公元前250年到公元900年之间达到鼎盛时期。
+  claim_scope: basic_fact
+  accessed_date: null
+- evidence_id: evd-maya-culture-002
+  field: 释义/独特成就
+  source_id: ch05-asia-africa-americas
+  source_span: L218
+  original_quote: 玛雅人独特的成就中有复杂的日历系统和中美洲最先进的文字系统。
+  claim_scope: source_claim
+  accessed_date: null
+- evidence_id: evd-maya-culture-003
+  field: 评价与研究/图像题材
+  source_id: ch05-asia-africa-americas
+  source_span: L218
+  original_quote: 在彩绘花瓶、插图书籍或文本、大量的石碑和壁画中最常出现这些字符。
+  claim_scope: source_claim
+  accessed_date: null
+- evidence_id: evd-maya-culture-004
+  field: 历史用法/记录者
+  source_id: ch05-asia-africa-americas
+  source_span: L218
+  original_quote: 玛雅的记录员和花瓶画家往往是统治阶层的成员，其中甚至包括非嫡系的皇室成员。
+  claim_scope: basic_fact
+  accessed_date: null

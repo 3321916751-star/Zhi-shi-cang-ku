@@ -1,0 +1,25 @@
+# 证据表 · department-store-as-entertainment-center
+# 生成：scripts/build_evidence.py（evidence_id / source_id / source_span / original_quote 不要手改）
+# 手填：field =「<字段组>/<项目>」，claim_scope = 五级之一
+# 空 field 或空 claim_scope 视为未登记，check_evidence.py 报 E。
+schema_version: 1
+kind: evidence-table
+ku_id: terms/department-store-as-entertainment-center.md
+ku_type: term
+doc_id: ch35-asia-china-siam
+independence_group: book_ch35-asia-china-siam
+evidence:
+- evidence_id: evd-department-store-as-entertainment-center-001
+  field: 创作过程/设施
+  source_id: ch35-asia-china-siam
+  source_span: L107
+  original_quote: 建筑中还设有舞厅、酒吧、酒店以及游乐场，由此，商场被设定为娱乐中心的模式，新新百货商场还设有一个由知名歌手参与表演的无线电台。
+  claim_scope: basic_fact
+  accessed_date: null
+- evidence_id: evd-department-store-as-entertainment-center-002
+  field: 创作过程/电台
+  source_id: ch35-asia-china-siam
+  source_span: L107
+  original_quote: 新新百货商场还设有一个由知名歌手参与表演的无线电台。
+  claim_scope: basic_fact
+  accessed_date: null

@@ -1,0 +1,32 @@
+# 证据表 · society-of-industrial-artists
+# 生成：scripts/build_evidence.py（evidence_id / source_id / source_span / original_quote 不要手改）
+# 手填：field =「<字段组>/<项目>」，claim_scope = 五级之一
+# 空 field 或空 claim_scope 视为未登记，check_evidence.py 报 E。
+schema_version: 1
+kind: evidence-table
+ku_id: institutions/society-of-industrial-artists.md
+ku_type: institution
+doc_id: ch23-britain
+independence_group: book_ch23-britain
+evidence:
+- evidence_id: evd-society-of-industrial-artists-001
+  field: 基本信息/成立
+  source_id: ch23-britain
+  source_span: L18
+  original_quote: 1930年，八位设计师组建成立了工业艺术协会（Society of Industrial Artists简称SIA）。
+  claim_scope: basic_fact
+  accessed_date: null
+- evidence_id: evd-society-of-industrial-artists-002
+  field: 创作过程/目标
+  source_id: ch23-britain
+  source_span: L18
+  original_quote: 他们的目标是通过设计理念与设计的职业化来反对制造商对设计的漠不关心。
+  claim_scope: basic_fact
+  accessed_date: null
+- evidence_id: evd-society-of-industrial-artists-003
+  field: 评价与研究/影响
+  source_id: ch23-britain
+  source_span: L18
+  original_quote: 在其自身方面，每一点努力都对社会关于设计意识觉醒有更多的贡献，都对设计如何可以提升产品质量有帮助。
+  claim_scope: basic_fact
+  accessed_date: null

@@ -1,0 +1,53 @@
+# 证据表 · ottoman-military-industry
+# 生成：scripts/build_evidence.py（evidence_id / source_id / source_span / original_quote 不要手改）
+# 手填：field =「<字段组>/<项目>」，claim_scope = 五级之一
+# 空 field 或空 claim_scope 视为未登记，check_evidence.py 报 E。
+schema_version: 1
+kind: evidence-table
+ku_id: institutions/ottoman-military-industry.md
+ku_type: institution
+doc_id: ch15-other-industrialization
+independence_group: book_ch15-other-industrialization
+evidence:
+- evidence_id: evd-ottoman-military-industry-001
+  field: 题名/中文名
+  source_id: ch15-other-industrialization
+  source_span: L442
+  original_quote: 到了18世纪后期，奥斯曼工业已举步维艰，并失去了许多国际市场。
+  claim_scope: basic_fact
+  accessed_date: null
+- evidence_id: evd-ottoman-military-industry-002
+  field: 创作过程/集权
+  source_id: ch15-other-industrialization
+  source_span: L444
+  original_quote: 奥斯曼帝国从穆罕默德二世时代开始了急剧的现代化过程，穆罕默德自1808年至1839年统治该国，他试图建立强有力的中央集权，尽管许多产业的成功创建都是个人创建的结果，例如丝绸织造厂、制毯厂以及棉纺厂。
+  claim_scope: basic_fact
+  accessed_date: null
+- evidence_id: evd-ottoman-military-industry-003
+  field: 创作过程/教育
+  source_id: ch15-other-industrialization
+  source_span: L444
+  original_quote: 他认识到教育是现代化的关键并极力提倡教育，尤其是一些实用科目，例如造船、工程、数学以及医学。
+  claim_scope: basic_fact
+  accessed_date: null
+- evidence_id: evd-ottoman-military-industry-004
+  field: 创作过程/海军
+  source_id: ch15-other-industrialization
+  source_span: L446
+  original_quote: 在英国人的建议和技术支持之下，默德二世开启了以现代蒸汽船取代海军的老旧帆船的过程。
+  claim_scope: basic_fact
+  accessed_date: null
+- evidence_id: evd-ottoman-military-industry-005
+  field: 创作过程/工厂
+  source_id: ch15-other-industrialization
+  source_span: L446
+  original_quote: 有了从欧洲进口的机器，一家被服厂在1827年开张了，专门生产制服、鞋类、餐具盒以及其他装 置。
+  claim_scope: basic_fact
+  accessed_date: null
+- evidence_id: evd-ottoman-military-industry-006
+  field: 创作过程/外援
+  source_id: ch15-other-industrialization
+  source_span: L446
+  original_quote: 这些都是在外国顾问的帮助下进行的，而设备也是从海外购买的。
+  claim_scope: basic_fact
+  accessed_date: null

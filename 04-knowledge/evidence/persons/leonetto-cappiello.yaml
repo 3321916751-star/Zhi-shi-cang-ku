@@ -1,0 +1,32 @@
+# 证据表 · leonetto-cappiello
+# 生成：scripts/build_evidence.py（evidence_id / source_id / source_span / original_quote 不要手改）
+# 手填：field =「<字段组>/<项目>」，claim_scope = 五级之一
+# 空 field 或空 claim_scope 视为未登记，check_evidence.py 报 E。
+schema_version: 1
+kind: evidence-table
+ku_id: persons/leonetto-cappiello.md
+ku_type: person
+doc_id: ch27-italy-germany-ussr-portugal
+independence_group: book_ch27-italy-germany-ussr-portugal
+evidence:
+- evidence_id: evd-leonetto-cappiello-001
+  field: 基本信息/身份
+  source_id: ch27-italy-germany-ussr-portugal
+  source_span: L364
+  original_quote: 第一次世界大战后，顶级海报艺术家主要有雷奥纳多·卡皮耶罗（Leonetto Cappiello, 1875—1942）、马塞罗·杜多维奇（Marcello Dudovich, 1878—1962）和阿吉利·毛赞（Achille Mauzan, 1883—1952），他们所有人都曾非常著名。
+  claim_scope: basic_fact
+  accessed_date: null
+- evidence_id: evd-leonetto-cappiello-002
+  field: 创作过程/经历
+  source_id: ch27-italy-germany-ussr-portugal
+  source_span: L366
+  original_quote: 卡皮耶罗是1897年搬到巴黎的意大利人；毛赞生于法国，1905年移民到意大利；杜多维奇是战前曾为米兰大型平版印刷公司瑞考迪（Ricordi）公司工作过的著名海报设计师之一。
+  claim_scope: basic_fact
+  accessed_date: null
+- evidence_id: evd-leonetto-cappiello-003
+  field: 创作过程/手法
+  source_id: ch27-italy-germany-ussr-portugal
+  source_span: L390
+  original_quote: 事实上，追随卡皮耶罗重点展示单一形象的做法，其他海报艺术家也创造了独特的形象，与特定商品形成了紧密的联系。
+  claim_scope: basic_fact
+  accessed_date: null

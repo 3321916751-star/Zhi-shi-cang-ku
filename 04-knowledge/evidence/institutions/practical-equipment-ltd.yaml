@@ -1,0 +1,46 @@
+# 证据表 · practical-equipment-ltd
+# 生成：scripts/build_evidence.py（evidence_id / source_id / source_span / original_quote 不要手改）
+# 手填：field =「<字段组>/<项目>」，claim_scope = 五级之一
+# 空 field 或空 claim_scope 视为未登记，check_evidence.py 报 E。
+schema_version: 1
+kind: evidence-table
+ku_id: institutions/practical-equipment-ltd.md
+ku_type: institution
+doc_id: ch23-britain
+independence_group: book_ch23-britain
+evidence:
+- evidence_id: evd-practical-equipment-ltd-001
+  field: 基本信息/性质
+  source_id: ch23-britain
+  source_span: L94
+  original_quote: 大概在这同一时间，有几个英国制造商开始为国内消费者开发金属家具的生产线。
+  claim_scope: basic_fact
+  accessed_date: null
+- evidence_id: evd-practical-equipment-ltd-002
+  field: 创作过程/设计
+  source_id: ch23-britain
+  source_span: L94
+  original_quote: 最初，这个公司雇用剧场影院设计师奥利弗·柏西·伯纳德（Oliver Percy Bernard, 1881—1939）来设计椅子，1931年至1933年，在这位设计师加盟P.E.L.期间，这种椅子很多也被投入生产。
+  claim_scope: basic_fact
+  accessed_date: null
+- evidence_id: evd-practical-equipment-ltd-003
+  field: 创作过程/订单
+  source_id: ch23-britain
+  source_span: L96
+  original_quote: P.E.L. 早期最重要的订单来自英国广播公司的新总部大楼即广播大厦的设计。
+  claim_scope: basic_fact
+  accessed_date: null
+- evidence_id: evd-practical-equipment-ltd-004
+  field: 创作过程/设计
+  source_id: ch23-britain
+  source_span: L98
+  original_quote: 由于 BBC 只采购使用英国人自己的产品，P.E.L. 也没有任何其他国外产品的竞争压力，P.E.L. 雇用了麦格拉斯（McGrath）、希玛耶夫和科茨来为广播大厦设计其他需要的钢管家具。
+  claim_scope: basic_fact
+  accessed_date: null
+- evidence_id: evd-practical-equipment-ltd-005
+  field: 创作过程/竞争
+  source_id: ch23-britain
+  source_span: L98
+  original_quote: 不过，当然了，P.E.L. 也和其他的英国钢管家具制造商来一起为 BBC 服务，比如说 Cox & Co。
+  claim_scope: basic_fact
+  accessed_date: null

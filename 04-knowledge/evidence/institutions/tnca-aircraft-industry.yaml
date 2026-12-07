@@ -1,0 +1,39 @@
+# 证据表 · tnca-aircraft-industry
+# 生成：scripts/build_evidence.py（evidence_id / source_id / source_span / original_quote 不要手改）
+# 手填：field =「<字段组>/<项目>」，claim_scope = 五级之一
+# 空 field 或空 claim_scope 视为未登记，check_evidence.py 报 E。
+schema_version: 1
+kind: evidence-table
+ku_id: institutions/tnca-aircraft-industry.md
+ku_type: institution
+doc_id: ch29-latin-america-caribbean
+independence_group: book_ch29-latin-america-caribbean
+evidence:
+- evidence_id: evd-tnca-aircraft-industry-001
+  field: 创作过程/成立
+  source_id: ch29-latin-america-caribbean
+  source_span: L220
+  original_quote: 早在1915年，卡兰萨总统授权成立国家航空制造工厂（Talleres Nacionales de Construcciones Aeronáuticas，TNCA），开启了墨西哥的军用航空工业。
+  claim_scope: basic_fact
+  accessed_date: null
+- evidence_id: evd-tnca-aircraft-industry-002
+  field: 创作过程/指导
+  source_id: ch29-latin-america-caribbean
+  source_span: L220
+  original_quote: TNCA由政府里新成立的航空部的领导古斯塔沃·萨利纳斯（Gustavo Salinas）负责监督，由两位工程师负责指导：其中一位是墨西哥人，胡安·吉列尔莫·维拉萨纳（Juan Guillermo Villasana，生卒不详）；另一位是意大利人，弗朗西斯科·桑塔里尼（Francisco Santarini, 1883—1954）。
+  claim_scope: basic_fact
+  accessed_date: null
+- evidence_id: evd-tnca-aircraft-industry-003
+  field: 创作过程/先驱
+  source_id: ch29-latin-america-caribbean
+  source_span: L220
+  original_quote: 维拉萨纳是墨西哥航空的先驱，1912年因其设计的新型螺旋桨而为人熟知。
+  claim_scope: basic_fact
+  accessed_date: null
+- evidence_id: evd-tnca-aircraft-industry-004
+  field: 创作过程/螺旋桨
+  source_id: ch29-latin-america-caribbean
+  source_span: L220
+  original_quote: 该螺旋桨被称为阿纳瓦克螺旋桨（Anáhuac propeller），并在航空领域逐渐广为人知。
+  claim_scope: basic_fact
+  accessed_date: null

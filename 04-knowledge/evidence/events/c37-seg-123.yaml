@@ -1,0 +1,39 @@
+# 证据表 · c37-seg-123
+# 生成：scripts/build_evidence.py（evidence_id / source_id / source_span / original_quote 不要手改）
+# 手填：field =「<字段组>/<项目>」，claim_scope = 五级之一
+# 空 field 或空 claim_scope 视为未登记，check_evidence.py 报 E。
+schema_version: 1
+kind: evidence-table
+ku_id: events/c37-seg-123.md
+ku_type: event
+doc_id: ch37-second-world-war
+independence_group: book_ch37-second-world-war
+evidence:
+- evidence_id: evd-c37-seg-123-001
+  field: 创作过程/要点1
+  source_id: ch37-second-world-war
+  source_span: L323
+  original_quote: 日本自1931开始在亚洲大肆采取军事行动，包括攻击了中国东北的中国部队。
+  claim_scope: basic_fact
+  accessed_date: null
+- evidence_id: evd-c37-seg-123-002
+  field: 创作过程/要点2
+  source_id: ch37-second-world-war
+  source_span: L323
+  original_quote: 中国战败之后，日本人建立了傀儡政府伪满洲国以确保从日本本土就可以控制中国的局势。
+  claim_scope: basic_fact
+  accessed_date: null
+- evidence_id: evd-c37-seg-123-003
+  field: 创作过程/要点3
+  source_id: ch37-second-world-war
+  source_span: L323
+  original_quote: 6年之后的1937年7月，日军在没有获得议会支持的情况下发动了对中国的全面战争，日本议会非但没有质疑这次行 动，反而开始为即将而来的更大冲突做好准备。
+  claim_scope: basic_fact
+  accessed_date: null
+- evidence_id: evd-c37-seg-123-004
+  field: 创作过程/要点4
+  source_id: ch37-second-world-war
+  source_span: L323
+  original_quote: 在中国东北和蒙古之间边境的一次战斗中日本被俄国打败，日本也因此明确了其军事武器库现代化的发展需要。
+  claim_scope: basic_fact
+  accessed_date: null

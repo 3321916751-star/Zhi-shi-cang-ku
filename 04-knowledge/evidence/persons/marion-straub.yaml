@@ -1,0 +1,18 @@
+# 证据表 · marion-straub
+# 生成：scripts/build_evidence.py（evidence_id / source_id / source_span / original_quote 不要手改）
+# 手填：field =「<字段组>/<项目>」，claim_scope = 五级之一
+# 空 field 或空 claim_scope 视为未登记，check_evidence.py 报 E。
+schema_version: 1
+kind: evidence-table
+ku_id: persons/marion-straub.md
+ku_type: person
+doc_id: ch23-britain
+independence_group: book_ch23-britain
+evidence:
+- evidence_id: evd-marion-straub-001
+  field: 创作过程/贡献
+  source_id: ch23-britain
+  source_span: L168
+  original_quote: 斯特劳布在成为纺织制造商赫利俄斯（Helios）的首席设计师之前，一直在为戈登拉塞尔有限责任公司设计纤维制品，在赫利俄斯时期，她在动力织机方面为现代纤维设计做出了巨大的贡献。
+  claim_scope: basic_fact
+  accessed_date: null

@@ -1,0 +1,32 @@
+# 证据表 · c37-seg-166
+# 生成：scripts/build_evidence.py（evidence_id / source_id / source_span / original_quote 不要手改）
+# 手填：field =「<字段组>/<项目>」，claim_scope = 五级之一
+# 空 field 或空 claim_scope 视为未登记，check_evidence.py 报 E。
+schema_version: 1
+kind: evidence-table
+ku_id: works/c37-seg-166.md
+ku_type: work
+doc_id: ch37-second-world-war
+independence_group: book_ch37-second-world-war
+evidence:
+- evidence_id: evd-c37-seg-166-001
+  field: 创作过程/要点1
+  source_id: ch37-second-world-war
+  source_span: L450
+  original_quote: 舍曼-M4型坦克的特征是炮塔上的机枪更大，并且制造了两个版本，一个采用了焊接车体，另一个采用了单件铸造车体，后一种实际上提高了生产难度。
+  claim_scope: basic_fact
+  accessed_date: null
+- evidence_id: evd-c37-seg-166-002
+  field: 创作过程/要点2
+  source_id: ch37-second-world-war
+  source_span: L450
+  original_quote: 军队投入精力对舍曼-M4型坦克进行至少7处的改进，而并没有不断发展新版本，这就减少了更换零件的时间，将对生产技术的利用最大化。
+  claim_scope: basic_fact
+  accessed_date: null
+- evidence_id: evd-c37-seg-166-003
+  field: 创作过程/要点3
+  source_id: ch37-second-world-war
+  source_span: L450
+  original_quote: 到战争结束时，已经制造了40000多辆舍曼-M4型坦克，虽然它的质量没有超过它的对手德国，但是却在数量上大大地超过了德国坦克军团。
+  claim_scope: basic_fact
+  accessed_date: null

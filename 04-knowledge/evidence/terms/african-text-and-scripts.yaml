@@ -1,0 +1,46 @@
+# 证据表 · african-text-and-scripts
+# 生成：scripts/build_evidence.py（evidence_id / source_id / source_span / original_quote 不要手改）
+# 手填：field =「<字段组>/<项目>」，claim_scope = 五级之一
+# 空 field 或空 claim_scope 视为未登记，check_evidence.py 报 E。
+schema_version: 1
+kind: evidence-table
+ku_id: terms/african-text-and-scripts.md
+ku_type: term
+doc_id: ch33-africa
+independence_group: book_ch33-africa
+evidence:
+- evidence_id: evd-african-text-and-scripts-001
+  field: 创作过程/历史
+  source_id: ch33-africa
+  source_span: L307
+  original_quote: 尽管整个非洲大陆的部落群体使用了大量的口头语言，但文本的制作经历了漫长的历史，首先是手工制作，然后是机械手段。
+  claim_scope: basic_fact
+  accessed_date: null
+- evidence_id: evd-african-text-and-scripts-002
+  field: 创作过程/阿拉伯
+  source_id: ch33-africa
+  source_span: L307
+  original_quote: 经过数世纪的伊斯兰教传播，特别是在撒哈拉和西非，许多非洲人学会了阿拉伯语的读写。
+  claim_scope: basic_fact
+  accessed_date: null
+- evidence_id: evd-african-text-and-scripts-003
+  field: 创作过程/北非
+  source_id: ch33-africa
+  source_span: L307
+  original_quote: 当法国占领北非时，正值阿拉伯印刷文化的高度发达阶段。
+  claim_scope: basic_fact
+  accessed_date: null
+- evidence_id: evd-african-text-and-scripts-004
+  field: 创作过程/地方
+  source_id: ch33-africa
+  source_span: L307
+  original_quote: 在非洲其他地方，当地语言有时也用阿拉伯文书写。
+  claim_scope: basic_fact
+  accessed_date: null
+- evidence_id: evd-african-text-and-scripts-005
+  field: 创作过程/埃塞俄比亚
+  source_id: ch33-africa
+  source_span: L307
+  original_quote: 在埃塞俄比亚，在古埃塞俄比亚文字（the ancient Ge'ez script）被用作书写方式之前，阿姆哈拉 语（Amharic）作为口头语存在了数个世纪（图33.07）。
+  claim_scope: basic_fact
+  accessed_date: null

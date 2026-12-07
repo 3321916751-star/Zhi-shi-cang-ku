@@ -1,0 +1,32 @@
+# 证据表 · orion-radio
+# 生成：scripts/build_evidence.py（evidence_id / source_id / source_span / original_quote 不要手改）
+# 手填：field =「<字段组>/<项目>」，claim_scope = 五级之一
+# 空 field 或空 claim_scope 视为未登记，check_evidence.py 报 E。
+schema_version: 1
+kind: evidence-table
+ku_id: institutions/orion-radio.md
+ku_type: institution
+doc_id: ch25-central-eastern-europe
+independence_group: book_ch25-central-eastern-europe
+evidence:
+- evidence_id: evd-orion-radio-001
+  field: 基本信息/性质
+  source_id: ch25-central-eastern-europe
+  source_span: L638
+  original_quote: 无线电领先制造商Orion电气公司，前身是成立于1913年的Wolfram灯具厂，直到1923年更名。
+  claim_scope: basic_fact
+  accessed_date: null
+- evidence_id: evd-orion-radio-002
+  field: 创作过程/标志
+  source_id: ch25-central-eastern-europe
+  source_span: L638
+  original_quote: 随着名字的改变，约瑟夫·波特尼克（József Bottlik, 1897—1984），一个转向商业艺术的艺术家，为Orion设计了一个标志，包括公司名称，看起来像无线电波的锯齿线，以及三个人的头像。
+  claim_scope: basic_fact
+  accessed_date: null
+- evidence_id: evd-orion-radio-003
+  field: 创作过程/竞争
+  source_id: ch25-central-eastern-europe
+  source_span: L638
+  original_quote: 作为一家本土公司，Orion面临来自荷兰集团飞利浦的激烈竞 争，飞利浦制造了除无线电之外的许多其他产品。
+  claim_scope: basic_fact
+  accessed_date: null

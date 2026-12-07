@@ -1,0 +1,25 @@
+# 证据表 · bint-al-ibari
+# 生成：scripts/build_evidence.py（evidence_id / source_id / source_span / original_quote 不要手改）
+# 手填：field =「<字段组>/<项目>」，claim_scope = 五级之一
+# 空 field 或空 claim_scope 视为未登记，check_evidence.py 报 E。
+schema_version: 1
+kind: evidence-table
+ku_id: persons/bint-al-ibari.md
+ku_type: person
+doc_id: ch04-medieval-islamic
+independence_group: book_ch04-medieval-islamic
+evidence:
+- evidence_id: evd-bint-al-ibari-001
+  field: 教育与师承/老师
+  source_id: ch04-medieval-islamic
+  source_span: L165
+  original_quote: 他师从本特·艾巴瑞（Bint Al-‘Ibari，？—1178年），这是一位曾跟随伊本·巴瓦卜学习的杰出女性书法家，据说其《古兰经》抄写复本达数千卷。
+  claim_scope: basic_fact
+  accessed_date: null
+- evidence_id: evd-bint-al-ibari-002
+  field: 身份/社会地位
+  source_id: ch04-medieval-islamic
+  source_span: L157
+  original_quote: 相比其他艺术家，包括部分女性在内的书法家群体在伊斯兰社会中享有崇高的社会地位。
+  claim_scope: source_claim
+  accessed_date: null

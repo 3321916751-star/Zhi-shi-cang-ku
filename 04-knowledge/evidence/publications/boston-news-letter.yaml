@@ -1,0 +1,25 @@
+# 证据表 · boston-news-letter
+# 生成：scripts/build_evidence.py（evidence_id / source_id / source_span / original_quote 不要手改）
+# 手填：field =「<字段组>/<项目>」，claim_scope = 五级之一
+# 空 field 或空 claim_scope 视为未登记，check_evidence.py 报 E。
+schema_version: 1
+kind: evidence-table
+ku_id: publications/boston-news-letter.md
+ku_type: publication
+doc_id: ch07-cultural-encounters
+independence_group: book_ch07-cultural-encounters
+evidence:
+- evidence_id: evd-boston-news-letter-001
+  field: 基本信息/发行
+  source_id: ch07-cultural-encounters
+  source_span: L287
+  original_quote: 1704年，来自波士顿的书商、邮政局长约翰·坎贝尔（John Campbell，生年不详—1732年）发行了《波士顿新闻通报》（Boston News-Letter），这是殖民地第一份稳定发行的报纸。
+  claim_scope: basic_fact
+  accessed_date: null
+- evidence_id: evd-boston-news-letter-002
+  field: 创作过程/版式
+  source_id: ch07-cultural-encounters
+  source_span: L287
+  original_quote: 这份报纸采用单页双面印刷，在1776年前曾多次更改名字。
+  claim_scope: basic_fact
+  accessed_date: null

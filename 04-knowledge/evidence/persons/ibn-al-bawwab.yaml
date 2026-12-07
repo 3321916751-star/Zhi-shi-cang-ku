@@ -1,0 +1,32 @@
+# 证据表 · ibn-al-bawwab
+# 生成：scripts/build_evidence.py（evidence_id / source_id / source_span / original_quote 不要手改）
+# 手填：field =「<字段组>/<项目>」，claim_scope = 五级之一
+# 空 field 或空 claim_scope 视为未登记，check_evidence.py 报 E。
+schema_version: 1
+kind: evidence-table
+ku_id: persons/ibn-al-bawwab.md
+ku_type: person
+doc_id: ch04-medieval-islamic
+independence_group: book_ch04-medieval-islamic
+evidence:
+- evidence_id: evd-ibn-al-bawwab-001
+  field: 评价与研究/与前任关系
+  source_id: ch04-medieval-islamic
+  source_span: L165
+  original_quote: 其书写规则的影响力持续了几个朝代，但这一书法规则在10世纪至11世纪早期受到来自伊本·巴瓦卜（Ibn al-Bawwab）的挑战（10世纪—1022年）。
+  claim_scope: source_claim
+  accessed_date: null
+- evidence_id: evd-ibn-al-bawwab-002
+  field: 作品/创制字体
+  source_id: ch04-medieval-islamic
+  source_span: L165
+  original_quote: 伊本·巴瓦卜将高贵和典雅的笔触融入阿拉伯书法中，这要归功于学者体（muhaqqaq）和雷 哈尼体（rayhan）的发明，前者通常被用于抄写《古兰经》。
+  claim_scope: basic_fact
+  accessed_date: null
+- evidence_id: evd-ibn-al-bawwab-003
+  field: 教育与师承/学生
+  source_id: ch04-medieval-islamic
+  source_span: L165
+  original_quote: 他师从本特·艾巴瑞（Bint Al-‘Ibari，？—1178年），这是一位曾跟随伊本·巴瓦卜学习的杰出女性书法家
+  claim_scope: basic_fact
+  accessed_date: null

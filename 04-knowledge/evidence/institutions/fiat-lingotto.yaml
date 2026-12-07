@@ -1,0 +1,46 @@
+# 证据表 · fiat-lingotto
+# 生成：scripts/build_evidence.py（evidence_id / source_id / source_span / original_quote 不要手改）
+# 手填：field =「<字段组>/<项目>」，claim_scope = 五级之一
+# 空 field 或空 claim_scope 视为未登记，check_evidence.py 报 E。
+schema_version: 1
+kind: evidence-table
+ku_id: institutions/fiat-lingotto.md
+ku_type: institution
+doc_id: ch27-italy-germany-ussr-portugal
+independence_group: book_ch27-italy-germany-ussr-portugal
+evidence:
+- evidence_id: evd-fiat-lingotto-001
+  field: 基本信息/性质
+  source_id: ch27-italy-germany-ussr-portugal
+  source_span: L305
+  original_quote: 20世纪20年代初，菲亚特公司开办灵格托（Lingotto）汽车厂，这是一座巨大的钢筋混凝土建筑，屋顶有一条测试轨道。
+  claim_scope: basic_fact
+  accessed_date: null
+- evidence_id: evd-fiat-lingotto-002
+  field: 创作过程/意愿
+  source_id: ch27-italy-germany-ussr-portugal
+  source_span: L305
+  original_quote: 这座工厂是由建筑师和造船工程师吉亚卡莫·迈特-图科（Giacomo Matte-Trucco, 1869—1934）设计的，工厂展现了菲亚特的意愿，它要成为一座现代工业公司，就像亨利·福特在美国所做的那样，能够大批量生产汽车。
+  claim_scope: basic_fact
+  accessed_date: null
+- evidence_id: evd-fiat-lingotto-003
+  field: 创作过程/意愿
+  source_id: ch27-italy-germany-ussr-portugal
+  source_span: L305
+  original_quote: 早在1912年时，菲亚特公司就开始学习亨利·福特的T型车，开始开发“菲亚特零号”车（Fiat Zero）。
+  claim_scope: basic_fact
+  accessed_date: null
+- evidence_id: evd-fiat-lingotto-004
+  field: 创作过程/规模
+  source_id: ch27-italy-germany-ussr-portugal
+  source_span: L314
+  original_quote: 第一次世界大战中，菲亚特公司为意大利军队提供军备，到了20世纪20年代，已雇佣30000名工人。
+  claim_scope: basic_fact
+  accessed_date: null
+- evidence_id: evd-fiat-lingotto-005
+  field: 创作过程/规模
+  source_id: ch27-italy-germany-ussr-portugal
+  source_span: L314
+  original_quote: 菲亚特的创始人乔瓦尼·阿涅利（Giovanni Agnelli），是墨索里尼的支持者，在法西斯时期，公司从意大利政府获得了大量帮助。
+  claim_scope: basic_fact
+  accessed_date: null

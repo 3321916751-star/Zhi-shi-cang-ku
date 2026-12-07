@@ -1,0 +1,32 @@
+# 证据表 · siam-postal-service-stamps
+# 生成：scripts/build_evidence.py（evidence_id / source_id / source_span / original_quote 不要手改）
+# 手填：field =「<字段组>/<项目>」，claim_scope = 五级之一
+# 空 field 或空 claim_scope 视为未登记，check_evidence.py 报 E。
+schema_version: 1
+kind: evidence-table
+ku_id: procedures/siam-postal-service-stamps.md
+ku_type: procedure
+doc_id: ch35-asia-china-siam
+independence_group: book_ch35-asia-china-siam
+evidence:
+- evidence_id: evd-siam-postal-service-stamps-001
+  field: 创作过程/自主
+  source_id: ch35-asia-china-siam
+  source_span: L358
+  original_quote: 较之于殖民地身份而言，暹罗更是一个独立的王国，因此，所有官方文件、货币和邮票都由它自主设计。
+  claim_scope: basic_fact
+  accessed_date: null
+- evidence_id: evd-siam-postal-service-stamps-002
+  field: 创作过程/邮政
+  source_id: ch35-asia-china-siam
+  source_span: L358
+  original_quote: 1883年，这个国家不仅出现了邮政服务，还发行了第一枚邮票。
+  claim_scope: basic_fact
+  accessed_date: null
+- evidence_id: evd-siam-postal-service-stamps-003
+  field: 创作过程/邮票
+  source_id: ch35-asia-china-siam
+  source_span: L358
+  original_quote: 邮票上设计着国王及其继承者的肖像，外边则环绕着装饰框。
+  claim_scope: basic_fact
+  accessed_date: null

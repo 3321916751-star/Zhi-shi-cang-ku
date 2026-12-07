@@ -1,0 +1,39 @@
+# 证据表 · time-magazine-luce
+# 生成：scripts/build_evidence.py（evidence_id / source_id / source_span / original_quote 不要手改）
+# 手填：field =「<字段组>/<项目>」，claim_scope = 五级之一
+# 空 field 或空 claim_scope 视为未登记，check_evidence.py 报 E。
+schema_version: 1
+kind: evidence-table
+ku_id: publications/time-magazine-luce.md
+ku_type: publication
+doc_id: ch28-united-states
+independence_group: book_ch28-united-states
+evidence:
+- evidence_id: evd-time-magazine-luce-001
+  field: 创作过程/创办
+  source_id: ch28-united-states
+  source_span: L898
+  original_quote: 亨利·卢斯（Henry Luce）与布里顿·哈登（Britton Hadden）1923年创办的《时代》是一本新型杂志。
+  claim_scope: basic_fact
+  accessed_date: null
+- evidence_id: evd-time-magazine-luce-002
+  field: 创作过程/革新
+  source_id: ch28-united-states
+  source_span: L898
+  original_quote: 不像以往大众发行的期刊常常刊发长文章，《时代》刊发一些关于世界新闻的短篇匿名文章。
+  claim_scope: basic_fact
+  accessed_date: null
+- evidence_id: evd-time-magazine-luce-003
+  field: 创作过程/革新
+  source_id: ch28-united-states
+  source_span: L898
+  original_quote: 采用单个单词的标题也是一种革新。
+  claim_scope: basic_fact
+  accessed_date: null
+- evidence_id: evd-time-magazine-luce-004
+  field: 创作过程/扩展
+  source_id: ch28-united-states
+  source_span: L898
+  original_quote: 后来，卢斯分别在1930年和1936年独自创办的《财富》和《生活》杂志也同样如此。
+  claim_scope: basic_fact
+  accessed_date: null

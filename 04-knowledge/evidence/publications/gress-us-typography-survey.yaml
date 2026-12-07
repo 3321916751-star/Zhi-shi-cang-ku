@@ -1,0 +1,18 @@
+# 证据表 · gress-us-typography-survey
+# 生成：scripts/build_evidence.py（evidence_id / source_id / source_span / original_quote 不要手改）
+# 手填：field =「<字段组>/<项目>」，claim_scope = 五级之一
+# 空 field 或空 claim_scope 视为未登记，check_evidence.py 报 E。
+schema_version: 1
+kind: evidence-table
+ku_id: publications/gress-us-typography-survey.md
+ku_type: publication
+doc_id: ch28-united-states
+independence_group: book_ch28-united-states
+evidence:
+- evidence_id: evd-gress-us-typography-survey-001
+  field: 创作过程/观点
+  source_id: ch28-united-states
+  source_span: L982
+  original_quote: 麦克默特里的著作出版后的第二年，《1780年到1930年的美国排版风尚》出版，格雷斯在书中提出“简约”和“理性”是现代版面设计的标志，但是他提出抛弃排版传统和规则也可能存在“版面混乱和无序”的风险。
+  claim_scope: basic_fact
+  accessed_date: null

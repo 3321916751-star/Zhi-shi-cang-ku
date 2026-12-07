@@ -1,0 +1,32 @@
+# 证据表 · laszlo-moholy-nagy
+# 生成：scripts/build_evidence.py（evidence_id / source_id / source_span / original_quote 不要手改）
+# 手填：field =「<字段组>/<项目>」，claim_scope = 五级之一
+# 空 field 或空 claim_scope 视为未登记，check_evidence.py 报 E。
+schema_version: 1
+kind: evidence-table
+ku_id: persons/laszlo-moholy-nagy.md
+ku_type: person
+doc_id: ch21-weimar-germany
+independence_group: book_ch21-weimar-germany
+evidence:
+- evidence_id: evd-laszlo-moholy-nagy-001
+  field: 基本信息/生卒及身份
+  source_id: ch21-weimar-germany
+  source_span: L173
+  original_quote: 直到1923年拉兹洛·莫霍利·纳吉加入到教员团队之前，这些艺术家们几乎都是来自表现主义阵营的，因此，包豪斯的教学经验中并未受到如达达或结构主义之类其他先锋派艺术的过多影响。
+  claim_scope: basic_fact
+  accessed_date: null
+- evidence_id: evd-laszlo-moholy-nagy-002
+  field: 评价与研究/定位
+  source_id: ch21-weimar-germany
+  source_span: L175
+  original_quote: 莫霍利·纳吉接管了伊顿的基础课程，并成为金属工作室的形式导师，他是第一位对工业设计产生浓厚兴趣的教员，在他的努力下，包豪斯开始成为工业产品蓝本设计的引领者。
+  claim_scope: basic_fact
+  accessed_date: null
+- evidence_id: evd-laszlo-moholy-nagy-003
+  field: 创作过程/贡献
+  source_id: ch21-weimar-germany
+  source_span: L210
+  original_quote: 莫霍利·纳吉设计的内页再现了凡·杜斯伯格和李西茨基页面设计的理性范式，他还在图册中发表了一篇名为《新版式》（The New Typography）的随笔，文中写到“一切版式都应无碍于交流”，在讲到“讲述文明的新故事”时，他还宣称“摄影是新海报艺术的核心”，这是对德国商业艺术行业的直接挑战，在这之前，人们都是以手绘图像和文字的艺术能力作为其衡量标准。
+  claim_scope: basic_fact
+  accessed_date: null

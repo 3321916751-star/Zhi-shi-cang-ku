@@ -1,0 +1,39 @@
+# 证据表 · halifax-gazette
+# 生成：scripts/build_evidence.py（evidence_id / source_id / source_span / original_quote 不要手改）
+# 手填：field =「<字段组>/<项目>」，claim_scope = 五级之一
+# 空 field 或空 claim_scope 视为未登记，check_evidence.py 报 E。
+schema_version: 1
+kind: evidence-table
+ku_id: publications/halifax-gazette.md
+ku_type: publication
+doc_id: ch14-canada-australia-nz
+independence_group: book_ch14-canada-australia-nz
+evidence:
+- evidence_id: evd-halifax-gazette-001
+  field: 题名/中文名
+  source_id: ch14-canada-australia-nz
+  source_span: L86
+  original_quote: 加拿大第一台手动印刷机是在1751年从波士顿带到哈利法克斯的。
+  claim_scope: basic_fact
+  accessed_date: null
+- evidence_id: evd-halifax-gazette-002
+  field: 创作过程/首批报纸
+  source_id: ch14-canada-australia-nz
+  source_span: L86
+  original_quote: 人们用它印出了英属北美殖民地的首批报纸之一，即英文的《哈利法克斯公报》（Halifax Gazette）。
+  claim_scope: basic_fact
+  accessed_date: null
+- evidence_id: evd-halifax-gazette-003
+  field: 基本信息/创刊
+  source_id: ch14-canada-australia-nz
+  source_span: L86
+  original_quote: 这份正规的英国政府出版物于次年开始发行。
+  claim_scope: basic_fact
+  accessed_date: null
+- evidence_id: evd-halifax-gazette-004
+  field: 创作过程/首则广告
+  source_id: ch14-canada-australia-nz
+  source_span: L86
+  original_quote: 除了文字内容之外，该报还包含了第一则正式的广告，这是一份黄油出售公告。
+  claim_scope: basic_fact
+  accessed_date: null

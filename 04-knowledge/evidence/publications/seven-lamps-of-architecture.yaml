@@ -1,0 +1,18 @@
+# 证据表 · seven-lamps-of-architecture
+# 生成：scripts/build_evidence.py（evidence_id / source_id / source_span / original_quote 不要手改）
+# 手填：field =「<字段组>/<项目>」，claim_scope = 五级之一
+# 空 field 或空 claim_scope 视为未登记，check_evidence.py 报 E。
+schema_version: 1
+kind: evidence-table
+ku_id: publications/seven-lamps-of-architecture.md
+ku_type: publication
+doc_id: ch10-arts-crafts
+independence_group: book_ch10-arts-crafts
+evidence:
+- evidence_id: evd-seven-lamps-of-architecture-001
+  field: 创作过程/准则
+  source_id: ch10-arts-crafts
+  source_span: L11
+  original_quote: 在他的《建筑的七盏灯》（The Seven Lamps of Architecture, 1849年）一书中，拉斯金提出了许多后来成为指导艺术与手工艺实践的标志性准则：手工艺的道德、材料的诚实，以及置身其中的设计的简洁性。
+  claim_scope: basic_fact
+  accessed_date: null

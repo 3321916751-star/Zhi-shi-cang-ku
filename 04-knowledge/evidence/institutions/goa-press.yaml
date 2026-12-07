@@ -1,0 +1,32 @@
+# 证据表 · goa-press
+# 生成：scripts/build_evidence.py（evidence_id / source_id / source_span / original_quote 不要手改）
+# 手填：field =「<字段组>/<项目>」，claim_scope = 五级之一
+# 空 field 或空 claim_scope 视为未登记，check_evidence.py 报 E。
+schema_version: 1
+kind: evidence-table
+ku_id: institutions/goa-press.md
+ku_type: institution
+doc_id: ch07-cultural-encounters
+independence_group: book_ch07-cultural-encounters
+evidence:
+- evidence_id: evd-goa-press-001
+  field: 基本信息/地位
+  source_id: ch07-cultural-encounters
+  source_span: L426
+  original_quote: 印度第一家出版社果阿印刷厂成立在果阿，一座临近东南海岸的葡萄牙殖民城市。
+  claim_scope: basic_fact
+  accessed_date: null
+- evidence_id: evd-goa-press-002
+  field: 创作过程/目的
+  source_id: ch07-cultural-encounters
+  source_span: L426
+  original_quote: 葡萄牙人成立这家出版社的目的在于传播宗教读物。
+  claim_scope: basic_fact
+  accessed_date: null
+- evidence_id: evd-goa-press-003
+  field: 创作过程/首书
+  source_id: ch07-cultural-encounters
+  source_span: L426
+  original_quote: 最早的印刷图书是一本宗教宣传册，出现于1556年。
+  claim_scope: basic_fact
+  accessed_date: null

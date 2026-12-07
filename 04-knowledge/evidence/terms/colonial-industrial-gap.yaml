@@ -1,0 +1,32 @@
+# 证据表 · colonial-industrial-gap
+# 生成：scripts/build_evidence.py（evidence_id / source_id / source_span / original_quote 不要手改）
+# 手填：field =「<字段组>/<项目>」，claim_scope = 五级之一
+# 空 field 或空 claim_scope 视为未登记，check_evidence.py 报 E。
+schema_version: 1
+kind: evidence-table
+ku_id: terms/colonial-industrial-gap.md
+ku_type: term
+doc_id: ch33-africa
+independence_group: book_ch33-africa
+evidence:
+- evidence_id: evd-colonial-industrial-gap-001
+  field: 创作过程/销售
+  source_id: ch33-africa
+  source_span: L28
+  original_quote: 欧洲工业生产商只愿销售商品给非洲的消费者，几乎没有动力去建立一个工业生产体系。
+  claim_scope: basic_fact
+  accessed_date: null
+- evidence_id: evd-colonial-industrial-gap-002
+  field: 创作过程/特许
+  source_id: ch33-africa
+  source_span: L28
+  original_quote: 由于利奥波德国 王（King Leopold）对外国制造商的慷慨特许，广泛的工业化出现在比利时的刚果殖民地（the Belgian Congo）。
+  claim_scope: basic_fact
+  accessed_date: null
+- evidence_id: evd-colonial-industrial-gap-003
+  field: 创作过程/加工
+  source_id: ch33-africa
+  source_span: L28
+  original_quote: 这里开设了外商独资的植物加工厂，以生产棕榈油等其他产品，这提高了本地原材料转化成更有价值商品的效率。
+  claim_scope: basic_fact
+  accessed_date: null

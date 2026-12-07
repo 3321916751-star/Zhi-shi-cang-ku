@@ -1,0 +1,32 @@
+# 证据表 · yugoslavia-kingdom
+# 生成：scripts/build_evidence.py（evidence_id / source_id / source_span / original_quote 不要手改）
+# 手填：field =「<字段组>/<项目>」，claim_scope = 五级之一
+# 空 field 或空 claim_scope 视为未登记，check_evidence.py 报 E。
+schema_version: 1
+kind: evidence-table
+ku_id: events/yugoslavia-kingdom.md
+ku_type: event
+doc_id: ch25-central-eastern-europe
+independence_group: book_ch25-central-eastern-europe
+evidence:
+- evidence_id: evd-yugoslavia-kingdom-001
+  field: 基本信息/成立
+  source_id: ch25-central-eastern-europe
+  source_span: L682
+  original_quote: 第一次世界大战后，巴黎和平会议中胜利的国家在1919年将巴尔干半岛地区分割重建了一个由塞尔维亚人、克罗地亚人与斯洛文尼亚人组成的新的王国。
+  claim_scope: basic_fact
+  accessed_date: null
+- evidence_id: evd-yugoslavia-kingdom-002
+  field: 创作过程/暗杀
+  source_id: ch25-central-eastern-europe
+  source_span: L682
+  original_quote: 1934年，一群克罗地亚民族主义者暗杀了他，并由前财政部长米兰·斯托嘉迪诺维奇（Milan Stojadinović）担任新总理。
+  claim_scope: basic_fact
+  accessed_date: null
+- evidence_id: evd-yugoslavia-kingdom-003
+  field: 创作过程/经济
+  source_id: ch25-central-eastern-europe
+  source_span: L684
+  original_quote: 仅有几个纺织工厂，但国家的经济政策主要是以贸易原材料为主成品，首先是与意大利而后在1935年德国成为其主要贸易伙伴。
+  claim_scope: basic_fact
+  accessed_date: null

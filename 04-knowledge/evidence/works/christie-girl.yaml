@@ -1,0 +1,25 @@
+# 证据表 · christie-girl
+# 生成：scripts/build_evidence.py（evidence_id / source_id / source_span / original_quote 不要手改）
+# 手填：field =「<字段组>/<项目>」，claim_scope = 五级之一
+# 空 field 或空 claim_scope 视为未登记，check_evidence.py 报 E。
+schema_version: 1
+kind: evidence-table
+ku_id: works/christie-girl.md
+ku_type: work
+doc_id: ch19-first-world-war
+independence_group: book_ch19-first-world-war
+evidence:
+- evidence_id: evd-christie-girl-001
+  field: 基本信息/设计者
+  source_id: ch19-first-world-war
+  source_span: L80
+  original_quote: 不像山姆大叔一样的权威人物，霍华德·钱德勒·克里斯蒂在海军制服中描述了一个美丽的克里斯蒂女孩，引诱年轻人加入美国海军。
+  claim_scope: basic_fact
+  accessed_date: null
+- evidence_id: evd-christie-girl-002
+  field: 创作过程/策略
+  source_id: ch19-first-world-war
+  source_span: L80
+  original_quote: 在另一个同类型海报中，他描绘了一个穿着水手服的年轻女子，来告诉潜在的水手，只要她是一个男人就应加入海军。
+  claim_scope: basic_fact
+  accessed_date: null

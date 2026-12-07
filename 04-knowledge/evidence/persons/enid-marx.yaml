@@ -1,0 +1,18 @@
+# 证据表 · enid-marx
+# 生成：scripts/build_evidence.py（evidence_id / source_id / source_span / original_quote 不要手改）
+# 手填：field =「<字段组>/<项目>」，claim_scope = 五级之一
+# 空 field 或空 claim_scope 视为未登记，check_evidence.py 报 E。
+schema_version: 1
+kind: evidence-table
+ku_id: persons/enid-marx.md
+ku_type: person
+doc_id: ch23-britain
+independence_group: book_ch23-britain
+evidence:
+- evidence_id: evd-enid-marx-001
+  field: 基本信息/身份
+  source_id: ch23-britain
+  source_span: L168
+  original_quote: 伊妮德·马克思的作品很多，包括纺织设计的插图和商标等，她作为一名纺织设计师，有着广泛的影响力，上面所提到的抽象形式的家具装饰设计，是弗兰克·皮克委托她为伦敦交通全部车辆所做的设计。
+  claim_scope: basic_fact
+  accessed_date: null

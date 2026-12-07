@@ -1,0 +1,39 @@
+# 证据表 · collectors-house
+# 生成：scripts/build_evidence.py（evidence_id / source_id / source_span / original_quote 不要手改）
+# 手填：field =「<字段组>/<项目>」，claim_scope = 五级之一
+# 空 field 或空 claim_scope 视为未登记，check_evidence.py 报 E。
+schema_version: 1
+kind: evidence-table
+ku_id: works/collectors-house.md
+ku_type: work
+doc_id: ch22-france
+independence_group: book_ch22-france
+evidence:
+- evidence_id: evd-collectors-house-001
+  field: 基本信息/设计者
+  source_id: ch22-france
+  source_span: L48
+  original_quote: 博览会上最典型的奢侈展厅是皮埃尔·帕图和雅克-埃米尔·鲁尔曼设计的“收藏家之家”。
+  claim_scope: basic_fact
+  accessed_date: null
+- evidence_id: evd-collectors-house-002
+  field: 创作过程/建筑
+  source_id: ch22-france
+  source_span: L48
+  original_quote: 帕图（Patout, 1879—1965）设计的这栋建筑，弧线和直线造型的平衡是以秩序感替代新艺术运动的一个极佳的例子，尽管这些让人联想到阿兹特克神庙的阶梯状方形元素，是对这里相对朴素的结构的奇特的添加（图22.03）。
+  claim_scope: basic_fact
+  accessed_date: null
+- evidence_id: evd-collectors-house-003
+  field: 评价与研究/定位
+  source_id: ch22-france
+  source_span: L48
+  original_quote: 这个展厅是整个博览会上最受好评的展区。
+  claim_scope: basic_fact
+  accessed_date: null
+- evidence_id: evd-collectors-house-004
+  field: 创作过程/大沙龙
+  source_id: ch22-france
+  source_span: L48
+  original_quote: 这个展厅的焦点是“大沙龙”，它的主题是音乐。
+  claim_scope: basic_fact
+  accessed_date: null

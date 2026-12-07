@@ -1,0 +1,32 @@
+# 证据表 · suzanne-talbot
+# 生成：scripts/build_evidence.py（evidence_id / source_id / source_span / original_quote 不要手改）
+# 手填：field =「<字段组>/<项目>」，claim_scope = 五级之一
+# 空 field 或空 claim_scope 视为未登记，check_evidence.py 报 E。
+schema_version: 1
+kind: evidence-table
+ku_id: persons/suzanne-talbot.md
+ku_type: person
+doc_id: ch22-france
+independence_group: book_ch22-france
+evidence:
+- evidence_id: evd-suzanne-talbot-001
+  field: 基本信息/身份
+  source_id: ch22-france
+  source_span: L68
+  original_quote: 她最大的一项委托来自苏珊娜·塔尔博特夫人，她拥有一家销售昂贵女帽的沙龙。
+  claim_scope: basic_fact
+  accessed_date: null
+- evidence_id: evd-suzanne-talbot-002
+  field: 创作过程/委托
+  source_id: ch22-france
+  source_span: L68
+  original_quote: 不像为杜塞那样设计单件家具，格雷设计了整个塔尔博特公寓的室内，这个项目大约耗费了四年时间。
+  claim_scope: basic_fact
+  accessed_date: null
+- evidence_id: evd-suzanne-talbot-003
+  field: 创作过程/影响
+  source_id: ch22-france
+  source_span: L70
+  original_quote: 在雅克·杜塞的领导下，并且可能看到了塔尔博特夫人从格雷精彩的室内设计中所获得的公众效应，其他时装设计师也委托装饰艺术家设计家具和整个室内。
+  claim_scope: basic_fact
+  accessed_date: null

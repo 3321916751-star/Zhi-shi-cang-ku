@@ -1,0 +1,32 @@
+# 证据表 · calkins-art-department
+# 生成：scripts/build_evidence.py（evidence_id / source_id / source_span / original_quote 不要手改）
+# 手填：field =「<字段组>/<项目>」，claim_scope = 五级之一
+# 空 field 或空 claim_scope 视为未登记，check_evidence.py 报 E。
+schema_version: 1
+kind: evidence-table
+ku_id: institutions/calkins-art-department.md
+ku_type: institution
+doc_id: ch28-united-states
+independence_group: book_ch28-united-states
+evidence:
+- evidence_id: evd-calkins-art-department-001
+  field: 基本信息/性质
+  source_id: ch28-united-states
+  source_span: L821
+  original_quote: 除了雇佣一些业绩斐然的自由插画师，卡尔金斯&霍尔登公司还拥有自己的美术部，它成为了其他广告公司的榜样。
+  claim_scope: basic_fact
+  accessed_date: null
+- evidence_id: evd-calkins-art-department-002
+  field: 创作过程/提革
+  source_id: ch28-united-states
+  source_span: L821
+  original_quote: 沃尔特·道文·提革 成为工业设计师之前，曾在这个部门工作过几年。
+  claim_scope: basic_fact
+  accessed_date: null
+- evidence_id: evd-calkins-art-department-003
+  field: 创作过程/提革
+  source_id: ch28-united-states
+  source_span: L821
+  original_quote: 他的广告以装饰性的“提革花边”闻名于业界，这类花边源自他对洛可可装饰的兴趣。
+  claim_scope: basic_fact
+  accessed_date: null

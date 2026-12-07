@@ -1,0 +1,25 @@
+# 证据表 · gress-american-typography
+# 生成：scripts/build_evidence.py（evidence_id / source_id / source_span / original_quote 不要手改）
+# 手填：field =「<字段组>/<项目>」，claim_scope = 五级之一
+# 空 field 或空 claim_scope 视为未登记，check_evidence.py 报 E。
+schema_version: 1
+kind: evidence-table
+ku_id: persons/gress-american-typography.md
+ku_type: person
+doc_id: ch28-united-states
+independence_group: book_ch28-united-states
+evidence:
+- evidence_id: evd-gress-american-typography-001
+  field: 基本信息/身份
+  source_id: ch28-united-states
+  source_span: L982
+  original_quote: 格雷斯是《美国印刷》的作者，可能是第一位认识到现代印刷设计的潜力的人。
+  claim_scope: basic_fact
+  accessed_date: null
+- evidence_id: evd-gress-american-typography-002
+  field: 创作过程/主张
+  source_id: ch28-united-states
+  source_span: L982
+  original_quote: 在为麦克默特里1929年出版的著作《现代排版与布局》撰写的介绍中，格雷斯提出印刷设计的革新不可避免，并呼吁应该让它们沿着“理性的道路”发展。
+  claim_scope: basic_fact
+  accessed_date: null

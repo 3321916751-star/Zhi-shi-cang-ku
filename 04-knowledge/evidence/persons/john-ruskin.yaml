@@ -1,0 +1,60 @@
+# 证据表 · john-ruskin
+# 生成：scripts/build_evidence.py（evidence_id / source_id / source_span / original_quote 不要手改）
+# 手填：field =「<字段组>/<项目>」，claim_scope = 五级之一
+# 空 field 或空 claim_scope 视为未登记，check_evidence.py 报 E。
+schema_version: 1
+kind: evidence-table
+ku_id: persons/john-ruskin.md
+ku_type: person
+doc_id: ch10-arts-crafts
+independence_group: book_ch10-arts-crafts
+evidence:
+- evidence_id: evd-john-ruskin-001
+  field: 基本信息/身份
+  source_id: ch10-arts-crafts
+  source_span: L11
+  original_quote: 克莱尔关于道德缺失的担忧在他的朋友约翰·拉斯金（John Ruskin, 1819—1900年）那里获得了共鸣。
+  claim_scope: basic_fact
+  accessed_date: null
+- evidence_id: evd-john-ruskin-002
+  field: 创作过程/早期
+  source_id: ch10-arts-crafts
+  source_span: L11
+  original_quote: 拉斯金开始是一位艺术批评家，在转向建筑和设计之前，推崇特纳（J. M. W. Turner）混沌而高度情感化的绘画，但最终他又转向了政治经济学。
+  claim_scope: basic_fact
+  accessed_date: null
+- evidence_id: evd-john-ruskin-003
+  field: 创作过程/代表作
+  source_id: ch10-arts-crafts
+  source_span: L11
+  original_quote: 在他的《建筑的七盏灯》（The Seven Lamps of Architecture, 1849年）一书中，拉斯金提出了许多后来成为指导艺术与手工艺实践的标志性准则：手工艺的道德、材料的诚实，以及置身其中的设计的简洁性。
+  claim_scope: basic_fact
+  accessed_date: null
+- evidence_id: evd-john-ruskin-004
+  field: 创作过程/教学
+  source_id: ch10-arts-crafts
+  source_span: L23
+  original_quote: 1854年，拉斯金在伦敦东区的“伦敦工人学院”（Working Men's College）里开始实施他想要做一名教师的人生理想。
+  claim_scope: basic_fact
+  accessed_date: null
+- evidence_id: evd-john-ruskin-005
+  field: 创作过程/政治经济学
+  source_id: ch10-arts-crafts
+  source_span: L27
+  original_quote: 这一年，他将自己对于道德的关注压缩为发表于新的《康希尔》（Cornhill）杂志上的一系列政治经济学方面的文章。
+  claim_scope: basic_fact
+  accessed_date: null
+- evidence_id: evd-john-ruskin-006
+  field: 创作过程/政治经济学
+  source_id: ch10-arts-crafts
+  source_span: L27
+  original_quote: 他呼吁一种正义感而非雇佣者与被雇佣者之间的剥削关系，提出了一个要求为所有劳动者制定标准工资的激进建议。
+  claim_scope: source_claim
+  accessed_date: null
+- evidence_id: evd-john-ruskin-007
+  field: 评价与研究/贡献
+  source_id: ch10-arts-crafts
+  source_span: L29
+  original_quote: 他最成功的地方就是对亨利·科尔机械的艺术与设计教育体系的批评，以及他对建筑 师和设计师道德价值的支持。
+  claim_scope: interpretive_claim
+  accessed_date: null

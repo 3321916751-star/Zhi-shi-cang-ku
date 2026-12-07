@@ -1,0 +1,39 @@
+# 证据表 · unto-this-last
+# 生成：scripts/build_evidence.py（evidence_id / source_id / source_span / original_quote 不要手改）
+# 手填：field =「<字段组>/<项目>」，claim_scope = 五级之一
+# 空 field 或空 claim_scope 视为未登记，check_evidence.py 报 E。
+schema_version: 1
+kind: evidence-table
+ku_id: publications/unto-this-last.md
+ku_type: publication
+doc_id: ch10-arts-crafts
+independence_group: book_ch10-arts-crafts
+evidence:
+- evidence_id: evd-unto-this-last-001
+  field: 基本信息/文章发表
+  source_id: ch10-arts-crafts
+  source_span: L27
+  original_quote: 这一年，他将自己对于道德的关注压缩为发表于新的《康希尔》（Cornhill）杂志上的一系列政治经济学方面的文章。
+  claim_scope: basic_fact
+  accessed_date: null
+- evidence_id: evd-unto-this-last-002
+  field: 基本信息/结集出版
+  source_id: ch10-arts-crafts
+  source_span: L27
+  original_quote: 两年后，这些文章以《给未来者言》（Unto This Last）为名出版，该书后来被印度政治领袖莫罕达斯·甘地（Mohandas Gandhi）称作“我生命的转折点”。
+  claim_scope: basic_fact
+  accessed_date: null
+- evidence_id: evd-unto-this-last-003
+  field: 创作过程/主张
+  source_id: ch10-arts-crafts
+  source_span: L27
+  original_quote: 在发表于《康希尔》的文章中，拉斯金严厉斥责富人剥削那些为他们工作的人。
+  claim_scope: source_claim
+  accessed_date: null
+- evidence_id: evd-unto-this-last-004
+  field: 创作过程/反响
+  source_id: ch10-arts-crafts
+  source_span: L27
+  original_quote: 三期之后，杂志读者们被激怒了，第四篇文章被撤稿，这些文章后来在拉斯金以书的形式出版后才为人所知。
+  claim_scope: basic_fact
+  accessed_date: null

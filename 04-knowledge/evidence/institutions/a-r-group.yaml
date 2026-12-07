@@ -1,0 +1,32 @@
+# 证据表 · a-r-group
+# 生成：scripts/build_evidence.py（evidence_id / source_id / source_span / original_quote 不要手改）
+# 手填：field =「<字段组>/<项目>」，claim_scope = 五级之一
+# 空 field 或空 claim_scope 视为未登记，check_evidence.py 报 E。
+schema_version: 1
+kind: evidence-table
+ku_id: institutions/a-r-group.md
+ku_type: institution
+doc_id: ch25-central-eastern-europe
+independence_group: book_ch25-central-eastern-europe
+evidence:
+- evidence_id: evd-a-r-group-001
+  field: 基本信息/成立
+  source_id: ch25-central-eastern-europe
+  source_span: L473
+  original_quote: 该团体成立于1929年，持续到1936年，革命艺术家协会主要关注视觉艺术和诗歌。
+  claim_scope: basic_fact
+  accessed_date: null
+- evidence_id: evd-a-r-group-002
+  field: 创作过程/成就
+  source_id: ch25-central-eastern-europe
+  source_span: L475
+  original_quote: 在斯塔夫斯基的领导下，他们取得的主要成就是在罗兹建立了现代艺术博物馆，到现在仍然是波兰最好的建构主义绘画和雕塑的宝库。
+  claim_scope: basic_fact
+  accessed_date: null
+- evidence_id: evd-a-r-group-003
+  field: 创作过程/出版
+  source_id: ch25-central-eastern-europe
+  source_span: L477
+  original_quote: 歇米斯基在1932年一份革命艺术家协会的新通讯中引进新的字母表，由直线和曲线构成（图25.18）。
+  claim_scope: basic_fact
+  accessed_date: null

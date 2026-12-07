@@ -1,0 +1,46 @@
+# 证据表 · albarello
+# 生成：scripts/build_evidence.py（evidence_id / source_id / source_span / original_quote 不要手改）
+# 手填：field =「<字段组>/<项目>」，claim_scope = 五级之一
+# 空 field 或空 claim_scope 视为未登记，check_evidence.py 报 E。
+schema_version: 1
+kind: evidence-table
+ku_id: works/albarello.md
+ku_type: work
+doc_id: ch04-medieval-islamic
+independence_group: book_ch04-medieval-islamic
+evidence:
+- evidence_id: evd-albarello-001
+  field: 基本信息/产地
+  source_id: ch04-medieval-islamic
+  source_span: L193
+  original_quote: 塞尔柱王朝之后的一段时间，摩尔陶器在摩尔人统治下的西班牙（Moorish Spain）出现。
+  claim_scope: basic_fact
+  accessed_date: null
+- evidence_id: evd-albarello-002
+  field: 基本信息/原始用途
+  source_id: ch04-medieval-islamic
+  source_span: L193
+  original_quote: 其典型作品是药罐（albarello，译者注：阿尔巴雷洛罐），这最初是一种药店用来装药膏和草药的马略卡陶罐（majolica）。
+  claim_scope: basic_fact
+  accessed_date: null
+- evidence_id: evd-albarello-003
+  field: 版本与存世/传入意大利
+  source_id: ch04-medieval-islamic
+  source_span: L193
+  original_quote: 西班牙摩尔陶器商把阿尔巴雷洛罐带到了意大利。
+  claim_scope: source_claim
+  accessed_date: null
+- evidence_id: evd-albarello-004
+  field: 版本与存世/时间
+  source_id: ch04-medieval-islamic
+  source_span: L193
+  original_quote: 从15世纪上半叶开始，这种陶罐逐渐在佛罗伦萨（Florence）、法恩扎（Faenza）及其他地区生产制造，随后又传播至西西里岛首府巴勒莫（Palermo）。
+  claim_scope: basic_fact
+  accessed_date: null
+- evidence_id: evd-albarello-005
+  field: 创作过程/意大利装饰
+  source_id: ch04-medieval-islamic
+  source_span: L193
+  original_quote: 摩尔陶罐造型极其饱满，但仅采用阿拉伯书法进行装饰，而意大利样式的陶罐则装饰精致，图案色彩丰富，有时会让穆斯林教民想起这些器物的早期形态（彩图9）。
+  claim_scope: source_claim
+  accessed_date: null

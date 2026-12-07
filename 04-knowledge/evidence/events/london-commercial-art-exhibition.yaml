@@ -1,0 +1,39 @@
+# 证据表 · london-commercial-art-exhibition
+# 生成：scripts/build_evidence.py（evidence_id / source_id / source_span / original_quote 不要手改）
+# 手填：field =「<字段组>/<项目>」，claim_scope = 五级之一
+# 空 field 或空 claim_scope 视为未登记，check_evidence.py 报 E。
+schema_version: 1
+kind: evidence-table
+ku_id: events/london-commercial-art-exhibition.md
+ku_type: event
+doc_id: ch31-commonwealth
+independence_group: book_ch31-commonwealth
+evidence:
+- evidence_id: evd-london-commercial-art-exhibition-001
+  field: 创作过程/举办
+  source_id: ch31-commonwealth
+  source_span: L554
+  original_quote: 1938年中，柯林斯夫妇和阿利斯泰尔·莫里森在伦敦的伦德·汉弗莱斯画廊（Lund Humphries galleries）举办了自己的商业艺术展览。
+  claim_scope: basic_fact
+  accessed_date: null
+- evidence_id: evd-london-commercial-art-exhibition-002
+  field: 创作过程/赞扬
+  source_id: ch31-commonwealth
+  source_span: L554
+  original_quote: 该展览得到了著名的美国平面设计师、后来在伦敦工作的E.麦克奈特·考夫（E.McKnight Kauffer）的高度赞扬。
+  claim_scope: basic_fact
+  accessed_date: null
+- evidence_id: evd-london-commercial-art-exhibition-003
+  field: 创作过程/撮合
+  source_id: ch31-commonwealth
+  source_span: L554
+  original_quote: 这三位澳大利亚设计师之所以能聚在一起，是在展览举办前一年，在一位悉尼朋友戈登·安德鲁斯（Gordon Andrews, 1914—2001）的撮合下达成的。
+  claim_scope: basic_fact
+  accessed_date: null
+- evidence_id: evd-london-commercial-art-exhibition-004
+  field: 创作过程/回国
+  source_id: ch31-commonwealth
+  source_span: L554
+  original_quote: 和其他设计师一样，由于受到战争的威胁，安德鲁斯也于1939年回到了澳大利亚。
+  claim_scope: basic_fact
+  accessed_date: null

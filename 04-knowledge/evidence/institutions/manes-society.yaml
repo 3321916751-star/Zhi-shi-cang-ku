@@ -1,0 +1,32 @@
+# 证据表 · manes-society
+# 生成：scripts/build_evidence.py（evidence_id / source_id / source_span / original_quote 不要手改）
+# 手填：field =「<字段组>/<项目>」，claim_scope = 五级之一
+# 空 field 或空 claim_scope 视为未登记，check_evidence.py 报 E。
+schema_version: 1
+kind: evidence-table
+ku_id: institutions/manes-society.md
+ku_type: institution
+doc_id: ch12-art-nouveau
+independence_group: book_ch12-art-nouveau
+evidence:
+- evidence_id: evd-manes-society-001
+  field: 题名/中文名
+  source_id: ch12-art-nouveau
+  source_span: L563
+  original_quote: 同时，成立于1887年的一个组织“马内斯协会”（Manes Society），开始发行一本有着“分离派”精神的杂志，被称作《自由趋势》（Volné Směry），组织反对传统取向和等级制艺术的艺术展，取而代之以一种被称作“现代的”（Moderna）新现代捷克风格。
+  claim_scope: basic_fact
+  accessed_date: null
+- evidence_id: evd-manes-society-002
+  field: 创作过程/成果
+  source_id: ch12-art-nouveau
+  source_span: L563
+  original_quote: 这场运动的一个结果是在一个类似于“维也纳工作室”的基础上于1908年成立的“艺术合作社”（Artél Cooperative）。
+  claim_scope: basic_fact
+  accessed_date: null
+- evidence_id: evd-manes-society-003
+  field: 基本信息/地点
+  source_id: ch12-art-nouveau
+  source_span: L565
+  original_quote: “马内斯协会”的一位主要成员是建筑师扬·科特拉（Jan Kotěra, 1871—1923年），他曾在维也纳跟随奥托·瓦格纳学习建筑。
+  claim_scope: basic_fact
+  accessed_date: null

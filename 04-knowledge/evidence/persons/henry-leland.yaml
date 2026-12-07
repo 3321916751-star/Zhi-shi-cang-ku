@@ -1,0 +1,32 @@
+# 证据表 · henry-leland
+# 生成：scripts/build_evidence.py（evidence_id / source_id / source_span / original_quote 不要手改）
+# 手填：field =「<字段组>/<项目>」，claim_scope = 五级之一
+# 空 field 或空 claim_scope 视为未登记，check_evidence.py 报 E。
+schema_version: 1
+kind: evidence-table
+ku_id: persons/henry-leland.md
+ku_type: person
+doc_id: ch17-modern-design
+independence_group: book_ch17-modern-design
+evidence:
+- evidence_id: evd-henry-leland-001
+  field: 题名/中文名
+  source_id: ch17-modern-design
+  source_span: L104
+  original_quote: 工程师亨利·利兰（Henry Leland, 1843—1932年）加入并运营新的公司，新的公司重新命名为凯迪拉克汽车公司（Cadillac Automobile Company）。
+  claim_scope: basic_fact
+  accessed_date: null
+- evidence_id: evd-henry-leland-002
+  field: 创作过程/标准配件
+  source_id: ch17-modern-design
+  source_span: L104
+  original_quote: 凯迪拉克在生产过程中引用了标准配件，这一决定显著提高了生产效率。
+  claim_scope: basic_fact
+  accessed_date: null
+- evidence_id: evd-henry-leland-003
+  field: 创作过程/影响
+  source_id: ch17-modern-design
+  source_span: L104
+  original_quote: 伊莱·惠特尼（Eli Whitney）曾经首次采用这一概念为美国军队生产火枪，利兰此举使汽车制造从车间手工艺制作变为更机械化的过程。
+  claim_scope: basic_fact
+  accessed_date: null

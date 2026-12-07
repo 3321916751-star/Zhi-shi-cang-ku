@@ -1,0 +1,32 @@
+# 证据表 · nz-reform-party
+# 生成：scripts/build_evidence.py（evidence_id / source_id / source_span / original_quote 不要手改）
+# 手填：field =「<字段组>/<项目>」，claim_scope = 五级之一
+# 空 field 或空 claim_scope 视为未登记，check_evidence.py 报 E。
+schema_version: 1
+kind: evidence-table
+ku_id: institutions/nz-reform-party.md
+ku_type: institution
+doc_id: ch31-commonwealth
+independence_group: book_ch31-commonwealth
+evidence:
+- evidence_id: evd-nz-reform-party-001
+  field: 创作过程/上台
+  source_id: ch31-commonwealth
+  source_span: L589
+  original_quote: 1912 年，自由党下台以后，代表着新西兰众多农民利益的改革党（Reform Party）开始掌权。
+  claim_scope: basic_fact
+  accessed_date: null
+- evidence_id: evd-nz-reform-party-002
+  field: 创作过程/马西
+  source_id: ch31-commonwealth
+  source_span: L589
+  original_quote: 1912 年至 1925 年间，改革党创始人 W.A. 马西（W.A.Massey）担任新西兰的首相，他体恤本国农民，但不怎么关注工会的利益。
+  claim_scope: basic_fact
+  accessed_date: null
+- evidence_id: evd-nz-reform-party-003
+  field: 创作过程/氛围
+  source_id: ch31-commonwealth
+  source_span: L589
+  original_quote: 历史学家迈尔斯·费尔彭（Miles Fairburn）指出，改革党的统治之所以能持续到 20 世纪 20 年代末，是由于他们推崇传统的生活方式，并且营造了一种不利于创新的氛围。
+  claim_scope: basic_fact
+  accessed_date: null

@@ -1,0 +1,39 @@
+# 证据表 · dapp
+# 生成：scripts/build_evidence.py（evidence_id / source_id / source_span / original_quote 不要手改）
+# 手填：field =「<字段组>/<项目>」，claim_scope = 五级之一
+# 空 field 或空 claim_scope 视为未登记，check_evidence.py 报 E。
+schema_version: 1
+kind: evidence-table
+ku_id: institutions/dapp.md
+ku_type: institution
+doc_id: ch29-latin-america-caribbean
+independence_group: book_ch29-latin-america-caribbean
+evidence:
+- evidence_id: evd-dapp-001
+  field: 创作过程/发行
+  source_id: ch29-latin-america-caribbean
+  source_span: L409
+  original_quote: 《墨西哥艺术与生活》是由新闻与宣传自治部（Departamento Autónomo de Prensa y Publicidad，缩写DAPP）发行的。
+  claim_scope: basic_fact
+  accessed_date: null
+- evidence_id: evd-dapp-002
+  field: 创作过程/组织
+  source_id: ch29-latin-america-caribbean
+  source_span: L409
+  original_quote: DAPP是由卡德纳斯于1936年年末组织的，以面向国内外的读者，巩固他对政府宣传的控制。
+  claim_scope: basic_fact
+  accessed_date: null
+- evidence_id: evd-dapp-003
+  field: 创作过程/分发
+  source_id: ch29-latin-america-caribbean
+  source_span: L409
+  original_quote: 在DAPP的其他活动中也包括为各种社会运动分发海报。
+  claim_scope: basic_fact
+  accessed_date: null
+- evidence_id: evd-dapp-004
+  field: 创作过程/设计
+  source_id: ch29-latin-america-caribbean
+  source_span: L409
+  original_quote: 这些海报通常是由一些具有当代风格意识，并在字体设计方面有新想法的能干的艺术家设计的。
+  claim_scope: basic_fact
+  accessed_date: null

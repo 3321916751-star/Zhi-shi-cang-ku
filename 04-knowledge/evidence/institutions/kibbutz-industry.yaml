@@ -1,0 +1,53 @@
+# 证据表 · kibbutz-industry
+# 生成：scripts/build_evidence.py（evidence_id / source_id / source_span / original_quote 不要手改）
+# 手填：field =「<字段组>/<项目>」，claim_scope = 五级之一
+# 空 field 或空 claim_scope 视为未登记，check_evidence.py 报 E。
+schema_version: 1
+kind: evidence-table
+ku_id: institutions/kibbutz-industry.md
+ku_type: institution
+doc_id: ch32-middle-east
+independence_group: book_ch32-middle-east
+evidence:
+- evidence_id: evd-kibbutz-industry-001
+  field: 创作过程/化学
+  source_id: ch32-middle-east
+  source_span: L489
+  original_quote: 其他一些工厂生产化学物品和电器，甚至出现了基布兹工业（kibbutzim，基布兹是一种以农业为主的集体农庄）。
+  claim_scope: basic_fact
+  accessed_date: null
+- evidence_id: evd-kibbutz-industry-002
+  field: 创作过程/小工厂
+  source_id: ch32-middle-east
+  source_span: L489
+  original_quote: 农庄里设有一些小型的工厂和作坊进行生产，主要满足自己的需求：农业机械和农具、家具、玩具和食品装罐。
+  claim_scope: basic_fact
+  accessed_date: null
+- evidence_id: evd-kibbutz-industry-003
+  field: 创作过程/胶合板
+  source_id: ch32-middle-east
+  source_span: L489
+  original_quote: 基布兹有一家为农产品制作包装盒的工厂，随后发展成为巴勒斯坦最大的胶合板和壁板生产商。
+  claim_scope: basic_fact
+  accessed_date: null
+- evidence_id: evd-kibbutz-industry-004
+  field: 创作过程/国有
+  source_id: ch32-middle-east
+  source_span: L489
+  original_quote: 国有企业经济进一步发展，建立了交通运输和电力基础设施。
+  claim_scope: basic_fact
+  accessed_date: null
+- evidence_id: evd-kibbutz-industry-005
+  field: 创作过程/联盟
+  source_id: ch32-middle-east
+  source_span: L489
+  original_quote: 20世纪20年代早期，生产商联盟成立，同年犹太人公会（the Jewish labor union）——总工会（the Histadrut）成立。
+  claim_scope: basic_fact
+  accessed_date: null
+- evidence_id: evd-kibbutz-industry-006
+  field: 创作过程/银行
+  source_id: ch32-middle-east
+  source_span: L489
+  original_quote: 1935年，手工业和小规模工业联盟、以色列工业银行相继创立。
+  claim_scope: basic_fact
+  accessed_date: null

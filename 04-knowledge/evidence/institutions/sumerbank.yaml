@@ -1,0 +1,46 @@
+# 证据表 · sumerbank
+# 生成：scripts/build_evidence.py（evidence_id / source_id / source_span / original_quote 不要手改）
+# 手填：field =「<字段组>/<项目>」，claim_scope = 五级之一
+# 空 field 或空 claim_scope 视为未登记，check_evidence.py 报 E。
+schema_version: 1
+kind: evidence-table
+ku_id: institutions/sumerbank.md
+ku_type: institution
+doc_id: ch32-middle-east
+independence_group: book_ch32-middle-east
+evidence:
+- evidence_id: evd-sumerbank-001
+  field: 创作过程/监管
+  source_id: ch32-middle-east
+  source_span: L59
+  original_quote: 在国家主义成为国家经济方针后，政府建立了苏美尔银行（Sumerbank），其职责是监管现 有国营工厂和企业，建立新的国营工厂和企业，并参与与个体工商业的合营事务。
+  claim_scope: basic_fact
+  accessed_date: null
+- evidence_id: evd-sumerbank-002
+  field: 创作过程/工业
+  source_id: ch32-middle-east
+  source_span: L59
+  original_quote: 随着时间的推移，苏美尔银行（Sumerbank）逐渐参与到整个工业生产领域，包括重工业和日用品行业。
+  claim_scope: basic_fact
+  accessed_date: null
+- evidence_id: evd-sumerbank-003
+  field: 创作过程/教育
+  source_id: ch32-middle-east
+  source_span: L59
+  original_quote: 同时，开始涉入与主要工业领域相关的职业学校，并为在土耳其及国外的学生提供奖学金。
+  claim_scope: basic_fact
+  accessed_date: null
+- evidence_id: evd-sumerbank-004
+  field: 创作过程/百货
+  source_id: ch32-middle-east
+  source_span: L59
+  original_quote: 苏美尔银行（Sumerbank）还开设了连锁百货公司，出售其工厂生产的鞋类和纺织类产品。
+  claim_scope: basic_fact
+  accessed_date: null
+- evidence_id: evd-sumerbank-005
+  field: 创作过程/国产
+  source_id: ch32-middle-east
+  source_span: L59
+  original_quote: 作为国营企业，这些商店销售国产货品，并能通过控制一部分市场份额，拒绝进口商品进入，来保证相对低廉的价格。
+  claim_scope: basic_fact
+  accessed_date: null

@@ -1,0 +1,25 @@
+# 证据表 · colombia-import-substitution
+# 生成：scripts/build_evidence.py（evidence_id / source_id / source_span / original_quote 不要手改）
+# 手填：field =「<字段组>/<项目>」，claim_scope = 五级之一
+# 空 field 或空 claim_scope 视为未登记，check_evidence.py 报 E。
+schema_version: 1
+kind: evidence-table
+ku_id: terms/colombia-import-substitution.md
+ku_type: term
+doc_id: ch30-latin-america-south
+independence_group: book_ch30-latin-america-south
+evidence:
+- evidence_id: evd-colombia-import-substitution-001
+  field: 创作过程/困难
+  source_id: ch30-latin-america-south
+  source_span: L348
+  original_quote: 在 1925 年至 1930 年期间，哥伦比亚和其他拉美国家难以从国外进口货物，不得不采取进口替代方案，国内工业化进程尤其剧烈。
+  claim_scope: basic_fact
+  accessed_date: null
+- evidence_id: evd-colombia-import-substitution-002
+  field: 创作过程/企业家
+  source_id: ch30-latin-america-south
+  source_span: L348
+  original_quote: 剧烈变化的部分原因是例如安蒂奥基亚省的豪尔赫·埃夸瓦里亚（Jorge Echavarria）和佩德罗·奈尔·奥斯皮纳（Pedro Nel Ospina）这类新一代的企业家意识到，如果哥伦比亚工业要在和欧洲、美国制造的产品的竞争中成功，则需要最先进的生产技术。
+  claim_scope: basic_fact
+  accessed_date: null

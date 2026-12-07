@@ -1,0 +1,25 @@
+# 证据表 · spanish-anarchist-printing
+# 生成：scripts/build_evidence.py（evidence_id / source_id / source_span / original_quote 不要手改）
+# 手填：field =「<字段组>/<项目>」，claim_scope = 五级之一
+# 空 field 或空 claim_scope 视为未登记，check_evidence.py 报 E。
+schema_version: 1
+kind: evidence-table
+ku_id: terms/spanish-anarchist-printing.md
+ku_type: term
+doc_id: ch30-latin-america-south
+independence_group: book_ch30-latin-america-south
+evidence:
+- evidence_id: evd-spanish-anarchist-printing-001
+  field: 创作过程/理念
+  source_id: ch30-latin-america-south
+  source_span: L291
+  original_quote: 随着西班牙移民的到来，许多新理念都纷纷涌现，如关于社会主义、无政府主义，还有诸如构成主义之类的前卫运动留下的视觉遗产等。
+  claim_scope: basic_fact
+  accessed_date: null
+- evidence_id: evd-spanish-anarchist-printing-002
+  field: 创作过程/工人
+  source_id: ch30-latin-america-south
+  source_span: L291
+  original_quote: 大多数印刷店工人都是无政府主义者，其中不少还加入了不同的无政府主义联盟。
+  claim_scope: basic_fact
+  accessed_date: null

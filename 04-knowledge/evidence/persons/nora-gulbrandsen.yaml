@@ -1,0 +1,39 @@
+# 证据表 · nora-gulbrandsen
+# 生成：scripts/build_evidence.py（evidence_id / source_id / source_span / original_quote 不要手改）
+# 手填：field =「<字段组>/<项目>」，claim_scope = 五级之一
+# 空 field 或空 claim_scope 视为未登记，check_evidence.py 报 E。
+schema_version: 1
+kind: evidence-table
+ku_id: persons/nora-gulbrandsen.md
+ku_type: person
+doc_id: ch26-scandinavia
+independence_group: book_ch26-scandinavia
+evidence:
+- evidence_id: evd-nora-gulbrandsen-001
+  field: 基本信息/身份
+  source_id: ch26-scandinavia
+  source_span: L192
+  original_quote: 在陶瓷方面，诺拉·古尔布兰森（Nora Gulbrandsen, 1894—1978）被挪威应用艺术协会推荐给波斯格伦德瓷器厂（Porsgrund），在1928年至1945年间担任艺术总监。
+  claim_scope: basic_fact
+  accessed_date: null
+- evidence_id: evd-nora-gulbrandsen-002
+  field: 创作过程/研究
+  source_id: ch26-scandinavia
+  source_span: L192
+  original_quote: 与同时期的北欧陶瓷艺术家相比，古尔布兰森深入研究俄国构成主义和包豪斯的前卫设计语言。
+  claim_scope: basic_fact
+  accessed_date: null
+- evidence_id: evd-nora-gulbrandsen-003
+  field: 创作过程/作品
+  source_id: ch26-scandinavia
+  source_span: L192
+  original_quote: 她在1929年至1931年间设计了一系列使用不同种色彩绘制的咖啡壶，使人回想起德国大量生产陶瓷的时代，她重视使用浓郁的红色条纹和在壶盖上使用 红色圆把手（彩图34）。
+  claim_scope: basic_fact
+  accessed_date: null
+- evidence_id: evd-nora-gulbrandsen-004
+  field: 创作过程/作品
+  source_id: ch26-scandinavia
+  source_span: L192
+  original_quote: 她另一套型号为1848的典型咖啡壶，其浅色表面上绘制带棕色图案的蓝白相间条纹。
+  claim_scope: basic_fact
+  accessed_date: null

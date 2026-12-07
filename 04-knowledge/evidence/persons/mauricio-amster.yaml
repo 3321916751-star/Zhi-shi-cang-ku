@@ -1,0 +1,32 @@
+# 证据表 · mauricio-amster
+# 生成：scripts/build_evidence.py（evidence_id / source_id / source_span / original_quote 不要手改）
+# 手填：field =「<字段组>/<项目>」，claim_scope = 五级之一
+# 空 field 或空 claim_scope 视为未登记，check_evidence.py 报 E。
+schema_version: 1
+kind: evidence-table
+ku_id: persons/mauricio-amster.md
+ku_type: person
+doc_id: ch24-western-southern-europe
+independence_group: book_ch24-western-southern-europe
+evidence:
+- evidence_id: evd-mauricio-amster-001
+  field: 基本信息/移居
+  source_id: ch24-western-southern-europe
+  source_span: L766
+  original_quote: 波兰设计师毛利西奥·阿姆斯特（Mauricio Amster, 1907—1980）使得杂志在设计方面发生了很大的改变。他于1929年移民到马德里。
+  claim_scope: source_claim
+  accessed_date: null
+- evidence_id: evd-mauricio-amster-002
+  field: 创作过程/学习
+  source_id: ch24-western-southern-europe
+  source_span: L766
+  original_quote: 阿姆斯特曾在柏林学习，在那里他接触到了排版、摄影蒙太奇以及绘画领域的新潮流，所有这些都被应用到他后来在西班牙的工作中。
+  claim_scope: basic_fact
+  accessed_date: null
+- evidence_id: evd-mauricio-amster-003
+  field: 创作过程/内战
+  source_id: ch24-western-southern-europe
+  source_span: L788
+  original_quote: 阿姆斯特也制作了很多以壁画形式结合照片和文字的海报（图24.31）。
+  claim_scope: basic_fact
+  accessed_date: null

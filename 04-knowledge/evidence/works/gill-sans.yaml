@@ -1,0 +1,25 @@
+# 证据表 · gill-sans
+# 生成：scripts/build_evidence.py（evidence_id / source_id / source_span / original_quote 不要手改）
+# 手填：field =「<字段组>/<项目>」，claim_scope = 五级之一
+# 空 field 或空 claim_scope 视为未登记，check_evidence.py 报 E。
+schema_version: 1
+kind: evidence-table
+ku_id: works/gill-sans.md
+ku_type: work
+doc_id: ch23-britain
+independence_group: book_ch23-britain
+evidence:
+- evidence_id: evd-gill-sans-001
+  field: 创作过程/特征
+  source_id: ch23-britain
+  source_span: L358
+  original_quote: 但是 “Gill Sans” 字体更有一些动势的感觉在里面，因而具有不同的特征（图 23.16）。
+  claim_scope: basic_fact
+  accessed_date: null
+- evidence_id: evd-gill-sans-002
+  field: 创作过程/应用
+  source_id: ch23-britain
+  source_span: L358
+  original_quote: “Gill Sans” 字体在商业上获得广泛的运用，而且吉尔还创造了至少 7 种不同体量的形式，包括 “超大粗体版本”（Extra Boldversion），这种字体被他称为 “两头象（Double-Elefans）”。
+  claim_scope: basic_fact
+  accessed_date: null

@@ -1,0 +1,67 @@
+# 证据表 · villard-sketchbook
+# 生成：scripts/build_evidence.py（evidence_id / source_id / source_span / original_quote 不要手改）
+# 手填：field =「<字段组>/<项目>」，claim_scope = 五级之一
+# 空 field 或空 claim_scope 视为未登记，check_evidence.py 报 E。
+schema_version: 1
+kind: evidence-table
+ku_id: works/villard-sketchbook.md
+ku_type: work
+doc_id: ch04-medieval-islamic
+independence_group: book_ch04-medieval-islamic
+evidence:
+- evidence_id: evd-villard-sketchbook-001
+  field: 版本与存世/保存缘由
+  source_id: ch04-medieval-islamic
+  source_span: L105
+  original_quote: 由于特殊的绘制过程，建筑草稿无法流传下来，但其中一些以其他形式得以保存。
+  claim_scope: source_claim
+  accessed_date: null
+- evidence_id: evd-villard-sketchbook-002
+  field: 基本信息/年代
+  source_id: ch04-medieval-islamic
+  source_span: L105
+  original_quote: 一个例子是13世纪艺术家维拉尔·德·奥内库尔（Villard de Honnecourt）的绘画集，他和几个世纪后的李奥纳多·达·芬奇（Leonardo da Vinci）一样兴趣广泛。
+  claim_scope: basic_fact
+  accessed_date: null
+- evidence_id: evd-villard-sketchbook-003
+  field: 创作过程/内容范围
+  source_id: ch04-medieval-islamic
+  source_span: L105
+  original_quote: 他的素描描绘的内容从建筑平面图、立面图、装饰物、教会雕刻品、家具设计到机械装置。
+  claim_scope: basic_fact
+  accessed_date: null
+- evidence_id: evd-villard-sketchbook-004
+  field: 创作过程/教堂装置
+  source_id: ch04-medieval-islamic
+  source_span: L105
+  original_quote: 他对机器十分感兴趣，并为安装在教堂内的装置绘制图纸，例如诵读福音书时头部会转向执事的机械鹰。
+  claim_scope: basic_fact
+  accessed_date: null
+- evidence_id: evd-villard-sketchbook-005
+  field: 创作过程/工程设想
+  source_id: ch04-medieval-islamic
+  source_span: L105
+  original_quote: 他和达·芬奇一样对工程概念感兴趣，维拉尔设想通过运用螺丝和杠杆制成升降重物的机器。
+  claim_scope: basic_fact
+  accessed_date: null
+- evidence_id: evd-villard-sketchbook-006
+  field: 创作过程/工程设想
+  source_id: ch04-medieval-islamic
+  source_span: L105
+  original_quote: 除此之外，他还思考一些更为古怪的问题，如在水下切割木材。
+  claim_scope: basic_fact
+  accessed_date: null
+- evidence_id: evd-villard-sketchbook-007
+  field: 创作过程/工程设想
+  source_id: ch04-medieval-islamic
+  source_span: L105
+  original_quote: 他与后人一样，还设想出解放人力的永动机（图4.04）。
+  claim_scope: basic_fact
+  accessed_date: null
+- evidence_id: evd-villard-sketchbook-008
+  field: 创作过程/自然观察
+  source_id: ch04-medieval-islamic
+  source_span: L105
+  original_quote: 维拉尔密切观察大自然并绘制大量有关动物、鸟类和昆虫的图画。
+  claim_scope: basic_fact
+  accessed_date: null

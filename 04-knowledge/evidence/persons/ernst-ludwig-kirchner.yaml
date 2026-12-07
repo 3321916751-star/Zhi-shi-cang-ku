@@ -1,0 +1,39 @@
+# 证据表 · ernst-ludwig-kirchner
+# 生成：scripts/build_evidence.py（evidence_id / source_id / source_span / original_quote 不要手改）
+# 手填：field =「<字段组>/<项目>」，claim_scope = 五级之一
+# 空 field 或空 claim_scope 视为未登记，check_evidence.py 报 E。
+schema_version: 1
+kind: evidence-table
+ku_id: persons/ernst-ludwig-kirchner.md
+ku_type: person
+doc_id: ch18-avant-garde
+independence_group: book_ch18-avant-garde
+evidence:
+- evidence_id: evd-ernst-ludwig-kirchner-001
+  field: 基本信息/身份
+  source_id: ch18-avant-garde
+  source_span: L44
+  original_quote: 但他对原始生活和原始艺术形式的痴迷，使他成为一群来自德累斯顿（Dresden）的年轻艺术家心中的前辈，这些年轻艺术家包括厄恩斯特·路德维希·柯克纳（Ernst Ludwig Kirchner, 1880—1938年）、埃里希·黑克尔（Erich Heckel, 1883—1970年）和卡尔·施密特-劳特劳夫（Karl Schmidt-Rotluff, 1884—1976年）。
+  claim_scope: basic_fact
+  accessed_date: null
+- evidence_id: evd-ernst-ludwig-kirchner-002
+  field: 创作过程/字体
+  source_id: ch18-avant-garde
+  source_span: L52
+  original_quote: 柯克纳在对“桥”派发表的1906宣言中，重点介绍了他手绘的棱角分明的字体，堪称是前无古人（图18.03）。
+  claim_scope: basic_fact
+  accessed_date: null
+- evidence_id: evd-ernst-ludwig-kirchner-003
+  field: 创作过程/木版
+  source_id: ch18-avant-garde
+  source_span: L52
+  original_quote: 柯克纳并没有刻意向丢勒早期画的柔美线条靠近，而是在纸上用随意的水墨斑点来突出木板不规则的平面。
+  claim_scope: basic_fact
+  accessed_date: null
+- evidence_id: evd-ernst-ludwig-kirchner-004
+  field: 创作过程/木版
+  source_id: ch18-avant-garde
+  source_span: L54
+  original_quote: 黑克尔设计了标题页，用常规的字母去衬托他为作家奥斯卡·王尔德的《雷丁监狱之歌》（Ballad of Reading Gaol）所作的插图，而柯克纳给德国作家阿尔弗德·多布林（Alfred Döblin）的书以及表现主义诗人史蒂芬·海姆（Stephen Heym）创作了相似的标题页和内容页。
+  claim_scope: basic_fact
+  accessed_date: null

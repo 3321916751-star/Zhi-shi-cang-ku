@@ -1,0 +1,46 @@
+# 证据表 · description-de-legypte
+# 生成：scripts/build_evidence.py（evidence_id / source_id / source_span / original_quote 不要手改）
+# 手填：field =「<字段组>/<项目>」，claim_scope = 五级之一
+# 空 field 或空 claim_scope 视为未登记，check_evidence.py 报 E。
+schema_version: 1
+kind: evidence-table
+ku_id: publications/description-de-legypte.md
+ku_type: publication
+doc_id: ch15-other-industrialization
+independence_group: book_ch15-other-industrialization
+evidence:
+- evidence_id: evd-description-de-legypte-001
+  field: 题名/中文名
+  source_id: ch15-other-industrialization
+  source_span: L477
+  original_quote: 1798年，拿破仑入侵埃及，他从刚刚征服的意大利的Congregatio de Propaganda Fide随军带去了几台印刷机，连同阿拉伯文、希腊文和法文字体。
+  claim_scope: basic_fact
+  accessed_date: null
+- evidence_id: evd-description-de-legypte-002
+  field: 基本信息/出版
+  source_id: ch15-other-industrialization
+  source_span: L477
+  original_quote: 他们的研究总共出版了20卷，名为《描述埃及》（Description de l'Égypte）。
+  claim_scope: basic_fact
+  accessed_date: null
+- evidence_id: evd-description-de-legypte-003
+  field: 创作过程/规模
+  source_id: ch15-other-industrialization
+  source_span: L477
+  original_quote: 150多位杰出的学者和科学家，包括400名版画家在内的2,000位画家投身于这部鸿篇巨制。
+  claim_scope: basic_fact
+  accessed_date: null
+- evidence_id: evd-description-de-legypte-004
+  field: 基本信息/插图
+  source_id: ch15-other-industrialization
+  source_span: L477
+  original_quote: 它们分为两类：一类只有法文文本，一类包含3000多幅黑白及彩色插图（图15.10）。
+  claim_scope: basic_fact
+  accessed_date: null
+- evidence_id: evd-description-de-legypte-005
+  field: 创作过程/刊物
+  source_id: ch15-other-industrialization
+  source_span: L482
+  original_quote: 前者是文学期刊，后者是政治期刊，每十天为占领军出版一次。
+  claim_scope: basic_fact
+  accessed_date: null

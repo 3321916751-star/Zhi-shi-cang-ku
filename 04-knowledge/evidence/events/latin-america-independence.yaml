@@ -1,0 +1,53 @@
+# 证据表 · latin-america-independence
+# 生成：scripts/build_evidence.py（evidence_id / source_id / source_span / original_quote 不要手改）
+# 手填：field =「<字段组>/<项目>」，claim_scope = 五级之一
+# 空 field 或空 claim_scope 视为未登记，check_evidence.py 报 E。
+schema_version: 1
+kind: evidence-table
+ku_id: events/latin-america-independence.md
+ku_type: event
+doc_id: ch15-other-industrialization
+independence_group: book_ch15-other-industrialization
+evidence:
+- evidence_id: evd-latin-america-independence-001
+  field: 题名/中文名
+  source_id: ch15-other-industrialization
+  source_span: L11
+  original_quote: 1810年，统治拉丁美洲300年之久的西班牙和葡萄牙已日薄西山。
+  claim_scope: basic_fact
+  accessed_date: null
+- evidence_id: evd-latin-america-independence-002
+  field: 基本信息/政治
+  source_id: ch15-other-industrialization
+  source_span: L11
+  original_quote: 在欧洲启蒙运动的启发下，那些新的领导人为这些新生国家建立了宪法，但他们往往会创立高度集权的政府，其中许多都是由元首们或政治强人们所主导的。
+  claim_scope: basic_fact
+  accessed_date: null
+- evidence_id: evd-latin-america-independence-003
+  field: 创作过程/基础设施
+  source_id: ch15-other-industrialization
+  source_span: L13
+  original_quote: 随着新生国家开始走向世界经济体系，对于基础设施的需求变得非常显著，如公路、铁路、远程通讯。
+  claim_scope: basic_fact
+  accessed_date: null
+- evidence_id: evd-latin-america-independence-004
+  field: 创作过程/铁路
+  source_id: ch15-other-industrialization
+  source_span: L13
+  original_quote: 例如，法国的施耐德公司在1890年与智利政府签订合同，欲建造长约2,000英里的铁路。
+  claim_scope: basic_fact
+  accessed_date: null
+- evidence_id: evd-latin-america-independence-005
+  field: 创作过程/外资
+  source_id: ch15-other-industrialization
+  source_span: L15
+  original_quote: 外国政府和公司对于拉美的现代化进程举足轻重，尽管它们直到1870年左右才开始在这一地区投资。
+  claim_scope: basic_fact
+  accessed_date: null
+- evidence_id: evd-latin-america-independence-006
+  field: 基本信息/外部势力
+  source_id: ch15-other-industrialization
+  source_span: L15
+  original_quote: 到了1910年，美国成为该地区最主要的外部势力。
+  claim_scope: basic_fact
+  accessed_date: null

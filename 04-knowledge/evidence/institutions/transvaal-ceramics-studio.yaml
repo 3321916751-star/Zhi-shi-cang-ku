@@ -1,0 +1,46 @@
+# 证据表 · transvaal-ceramics-studio
+# 生成：scripts/build_evidence.py（evidence_id / source_id / source_span / original_quote 不要手改）
+# 手填：field =「<字段组>/<项目>」，claim_scope = 五级之一
+# 空 field 或空 claim_scope 视为未登记，check_evidence.py 报 E。
+schema_version: 1
+kind: evidence-table
+ku_id: institutions/transvaal-ceramics-studio.md
+ku_type: institution
+doc_id: ch33-africa
+independence_group: book_ch33-africa
+evidence:
+- evidence_id: evd-transvaal-ceramics-studio-001
+  field: 创作过程/成立
+  source_id: ch33-africa
+  source_span: L272
+  original_quote: 1925年由马乔里·约翰斯通（Marjorie Johnstone，生卒不详）和格拉迪斯·肖特（Gladys Short，生卒不详）成立的德兰士瓦陶瓷工作室的作品，更为明显地体现了对装饰艺术风格的原创改造。
+  claim_scope: basic_fact
+  accessed_date: null
+- evidence_id: evd-transvaal-ceramics-studio-002
+  field: 创作过程/学习
+  source_id: ch33-africa
+  source_span: L272
+  original_quote: 约翰斯通和肖特都曾在德班与约翰·亚当斯（生卒不详）一起学习，三人都毕业于伦敦皇家艺术学院。
+  claim_scope: basic_fact
+  accessed_date: null
+- evidence_id: evd-transvaal-ceramics-studio-003
+  field: 创作过程/产品
+  source_id: ch33-africa
+  source_span: L272
+  original_quote: 陶瓷工作室制作有瓷砖、建筑陶器、纪念性雕塑、花瓶和餐具。
+  claim_scope: basic_fact
+  accessed_date: null
+- evidence_id: evd-transvaal-ceramics-studio-004
+  field: 创作过程/竞争
+  source_id: ch33-africa
+  source_span: L272
+  original_quote: 正如迪波提·巴贾特（Dipti Bhagat）指出的，陶瓷工作室的开办不是件容易的事，因为陶艺家必须与大部分南非富人首选的外国奢侈品竞争。
+  claim_scope: basic_fact
+  accessed_date: null
+- evidence_id: evd-transvaal-ceramics-studio-005
+  field: 创作过程/出售
+  source_id: ch33-africa
+  source_span: L272
+  original_quote: 一直活跃至1942年，由于员工流失以及难以获取进口黏土、釉料等方面的问题，工作室被出售。
+  claim_scope: basic_fact
+  accessed_date: null

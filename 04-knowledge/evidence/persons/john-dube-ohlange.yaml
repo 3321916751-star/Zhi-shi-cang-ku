@@ -1,0 +1,39 @@
+# 证据表 · john-dube-ohlange
+# 生成：scripts/build_evidence.py（evidence_id / source_id / source_span / original_quote 不要手改）
+# 手填：field =「<字段组>/<项目>」，claim_scope = 五级之一
+# 空 field 或空 claim_scope 视为未登记，check_evidence.py 报 E。
+schema_version: 1
+kind: evidence-table
+ku_id: persons/john-dube-ohlange.md
+ku_type: person
+doc_id: ch33-africa
+independence_group: book_ch33-africa
+evidence:
+- evidence_id: evd-john-dube-ohlange-001
+  field: 创作过程/身份
+  source_id: ch33-africa
+  source_span: L246
+  original_quote: 第一届南非原住民国民大会（SANNC）主席约翰·杜比（John Langalibalele Dube, 1871—1946，祖鲁人，基督徒），也是祖鲁基督教工业学校（Zulu Christian Industrial School）的创始人，这所学校在1901年更名为欧兰芝研究所（Ohlange Institute）。
+  claim_scope: basic_fact
+  accessed_date: null
+- evidence_id: evd-john-dube-ohlange-002
+  field: 创作过程/著作
+  source_id: ch33-africa
+  source_span: L246
+  original_quote: 在此10年前，杜比出版了短篇著作《谈论我的祖国》，在书中提倡为了非洲原住民同胞进行农业和工业的改革。
+  claim_scope: basic_fact
+  accessed_date: null
+- evidence_id: evd-john-dube-ohlange-003
+  field: 创作过程/模仿
+  source_id: ch33-africa
+  source_span: L248
+  original_quote: 祖鲁基督教工业学校（Zulu Christian Industrial School）即是模仿华盛顿塔斯克基学院（Washington's Tuskegee Institute）而建的。
+  claim_scope: basic_fact
+  accessed_date: null
+- evidence_id: evd-john-dube-ohlange-004
+  field: 创作过程/课程
+  source_id: ch33-africa
+  source_span: L248
+  original_quote: 学校开设制鞋、制衣、木工、汽车机械、农业和新闻专业。
+  claim_scope: basic_fact
+  accessed_date: null

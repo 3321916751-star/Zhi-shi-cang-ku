@@ -1,0 +1,46 @@
+# 证据表 · fortune-cleland-design
+# 生成：scripts/build_evidence.py（evidence_id / source_id / source_span / original_quote 不要手改）
+# 手填：field =「<字段组>/<项目>」，claim_scope = 五级之一
+# 空 field 或空 claim_scope 视为未登记，check_evidence.py 报 E。
+schema_version: 1
+kind: evidence-table
+ku_id: publications/fortune-cleland-design.md
+ku_type: publication
+doc_id: ch28-united-states
+independence_group: book_ch28-united-states
+evidence:
+- evidence_id: evd-fortune-cleland-design-001
+  field: 创作过程/创办
+  source_id: ch28-united-states
+  source_span: L900
+  original_quote: 他发誓要把《财富》办成“美国现有最美丽的杂志”。
+  claim_scope: basic_fact
+  accessed_date: null
+- evidence_id: evd-fortune-cleland-design-002
+  field: 创作过程/克莱兰
+  source_id: ch28-united-states
+  source_span: L900
+  original_quote: 为了杂志的外观，他聘请了纽约最成功的平面艺术家之一T.M.克莱兰（T.M.Cleland,1880—1964），克莱兰曾经设计过许多字体、装饰花边、书籍、杂志和广告。
+  claim_scope: basic_fact
+  accessed_date: null
+- evidence_id: evd-fortune-cleland-design-003
+  field: 创作过程/设计
+  source_id: ch28-united-states
+  source_span: L902
+  original_quote: 他设计的《财富》杂志就像一本书，杂志刊头选择了传统字体，并且选择了一种18世纪的英文字体Baskerville作为正文字体。
+  claim_scope: basic_fact
+  accessed_date: null
+- evidence_id: evd-fortune-cleland-design-004
+  field: 创作过程/设计
+  source_id: ch28-united-states
+  source_span: L902
+  original_quote: 事实上克莱兰对《财富》的设计理念似乎脱离了卢斯的理想，在设计了三期之后他就离开了《财富》杂志。
+  claim_scope: basic_fact
+  accessed_date: null
+- evidence_id: evd-fortune-cleland-design-005
+  field: 创作过程/设计
+  source_id: ch28-united-states
+  source_span: L902
+  original_quote: 她试图使《财富》杂志的设计更现代，但克莱兰的格式一直保留到了20世纪30年代末。
+  claim_scope: basic_fact
+  accessed_date: null

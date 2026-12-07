@@ -1,0 +1,39 @@
+# 证据表 · colombian-machine-making
+# 生成：scripts/build_evidence.py（evidence_id / source_id / source_span / original_quote 不要手改）
+# 手填：field =「<字段组>/<项目>」，claim_scope = 五级之一
+# 空 field 或空 claim_scope 视为未登记，check_evidence.py 报 E。
+schema_version: 1
+kind: evidence-table
+ku_id: terms/colombian-machine-making.md
+ku_type: term
+doc_id: ch30-latin-america-south
+independence_group: book_ch30-latin-america-south
+evidence:
+- evidence_id: evd-colombian-machine-making-001
+  field: 创作过程/采用
+  source_id: ch30-latin-america-south
+  source_span: L330
+  original_quote: 到19世纪80年代后期，一些车间已经开始使用进口机器，少数车间正自己制造机器。
+  claim_scope: basic_fact
+  accessed_date: null
+- evidence_id: evd-colombian-machine-making-002
+  field: 创作过程/复制
+  source_id: ch30-latin-america-south
+  source_span: L330
+  original_quote: 自制机器中一部分是从国外进口的机器的复制品。
+  claim_scope: basic_fact
+  accessed_date: null
+- evidence_id: evd-colombian-machine-making-003
+  field: 创作过程/行业
+  source_id: ch30-latin-america-south
+  source_span: L330
+  original_quote: 机械生产被运用于最稳定的行业中，特别是咖啡种植业、采矿业和农业。
+  claim_scope: basic_fact
+  accessed_date: null
+- evidence_id: evd-colombian-machine-making-004
+  field: 创作过程/评价
+  source_id: ch30-latin-america-south
+  source_span: L330
+  original_quote: 历史学家阿尔贝托·梅厄·莫拉（Alberto Mayor Mora）将这些机器的发明者比作欧洲早期工业革命的企业家。
+  claim_scope: basic_fact
+  accessed_date: null

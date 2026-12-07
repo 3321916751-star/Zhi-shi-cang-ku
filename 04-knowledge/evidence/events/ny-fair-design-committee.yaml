@@ -1,0 +1,39 @@
+# 证据表 · ny-fair-design-committee
+# 生成：scripts/build_evidence.py（evidence_id / source_id / source_span / original_quote 不要手改）
+# 手填：field =「<字段组>/<项目>」，claim_scope = 五级之一
+# 空 field 或空 claim_scope 视为未登记，check_evidence.py 报 E。
+schema_version: 1
+kind: evidence-table
+ku_id: events/ny-fair-design-committee.md
+ku_type: event
+doc_id: ch28-united-states
+independence_group: book_ch28-united-states
+evidence:
+- evidence_id: evd-ny-fair-design-committee-001
+  field: 创作过程/主题
+  source_id: ch28-united-states
+  source_span: L764
+  original_quote: 最初，纽约世博会的组织者想要向乔治·华盛顿就任美国第一任总统150周年致敬，但设计委员会，这个代替规划“世纪进程展”的建设委员会的组织，将重点移向未来，把主题定为“建造明日世界”。
+  claim_scope: basic_fact
+  accessed_date: null
+- evidence_id: evd-ny-fair-design-committee-002
+  field: 创作过程/提革
+  source_id: ch28-united-states
+  source_span: L764
+  original_quote: 做出这项决定的核心人物是设计委员会成员之一的工业设计师沃尔特·道文·提革，他强烈影响了博览会场地的布局，并且他的事务所还设计了其中许多公司展厅。
+  claim_scope: basic_fact
+  accessed_date: null
+- evidence_id: evd-ny-fair-design-committee-003
+  field: 创作过程/主导
+  source_id: ch28-united-states
+  source_span: L764
+  original_quote: 如果说建筑师在“世纪成就展”的外观和内容上起到了决定性的作用，那么纽约世博会则由工业设计师承担了这样的职能。
+  claim_scope: basic_fact
+  accessed_date: null
+- evidence_id: evd-ny-fair-design-committee-004
+  field: 创作过程/主导
+  source_id: ch28-united-states
+  source_span: L764
+  original_quote: 这些展区包括制造、销售、运输、传播和食品。
+  claim_scope: basic_fact
+  accessed_date: null

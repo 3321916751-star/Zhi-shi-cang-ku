@@ -1,0 +1,39 @@
+# 证据表 · francis-picabia
+# 生成：scripts/build_evidence.py（evidence_id / source_id / source_span / original_quote 不要手改）
+# 手填：field =「<字段组>/<项目>」，claim_scope = 五级之一
+# 空 field 或空 claim_scope 视为未登记，check_evidence.py 报 E。
+schema_version: 1
+kind: evidence-table
+ku_id: persons/francis-picabia.md
+ku_type: person
+doc_id: ch18-avant-garde
+independence_group: book_ch18-avant-garde
+evidence:
+- evidence_id: evd-francis-picabia-001
+  field: 基本信息/身份
+  source_id: ch18-avant-garde
+  source_span: L613
+  original_quote: 与斯蒂格利茨合作的是墨西哥艺术家马里乌斯·代·萨亚斯（Marius de Zayas, 1880—1961年），及出生在巴黎的法国和西班牙混血弗朗西斯·皮比亚（Francis Picabia, 1879—1953年）。
+  claim_scope: basic_fact
+  accessed_date: null
+- evidence_id: evd-francis-picabia-002
+  field: 创作过程/刊物
+  source_id: ch18-avant-garde
+  source_span: L617
+  original_quote: 1917年，皮比亚在巴塞罗那开始创办一份尖刻的文学报。
+  claim_scope: basic_fact
+  accessed_date: null
+- evidence_id: evd-francis-picabia-003
+  field: 创作过程/刊物
+  source_id: ch18-avant-garde
+  source_span: L617
+  original_quote: 他的合作者包括马塞尔·杜尚和曼·雷（Man Ray, 1890—1976年），曼·雷是一位美国摄影师，在一战后成为巴黎达达主义和超现实主义的一分子。
+  claim_scope: basic_fact
+  accessed_date: null
+- evidence_id: evd-francis-picabia-004
+  field: 评价与研究/定位
+  source_id: ch18-avant-garde
+  source_span: L619
+  original_quote: 1919年，扎拉搬到巴黎后，他自己的出版设计方式，反而被皮比亚的《391》挑衅的排版和图像大大地塑造了。
+  claim_scope: basic_fact
+  accessed_date: null

@@ -1,0 +1,25 @@
+# 证据表 · garrard-hercules-ewer
+# 生成：scripts/build_evidence.py（evidence_id / source_id / source_span / original_quote 不要手改）
+# 手填：field =「<字段组>/<项目>」，claim_scope = 五级之一
+# 空 field 或空 claim_scope 视为未登记，check_evidence.py 报 E。
+schema_version: 1
+kind: evidence-table
+ku_id: works/garrard-hercules-ewer.md
+ku_type: work
+doc_id: ch09-exhibitions-britain
+independence_group: book_ch09-exhibitions-britain
+evidence:
+- evidence_id: evd-garrard-hercules-ewer-001
+  field: 评价与研究/风格定位
+  source_id: ch09-exhibitions-britain
+  source_span: L87
+  original_quote: 而维多利亚风格则缺乏想象力，较多使用在描述场景或故事的装饰物品上。
+  claim_scope: source_claim
+  accessed_date: null
+- evidence_id: evd-garrard-hercules-ewer-002
+  field: 创作过程/装饰
+  source_id: ch09-exhibitions-britain
+  source_span: L87
+  original_quote: 例如，加拉德公司（Garrard，译者注：英国著名的王室珠宝商）为俄国沙皇制作的敞口水壶上面刻绘着大力神赫拉克勒斯（Hercules）的第八项任务的故事，包括大量微型人物和动物形象。
+  claim_scope: basic_fact
+  accessed_date: null

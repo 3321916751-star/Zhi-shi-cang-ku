@@ -1,0 +1,32 @@
+# 证据表 · zagreb-applied-arts
+# 生成：scripts/build_evidence.py（evidence_id / source_id / source_span / original_quote 不要手改）
+# 手填：field =「<字段组>/<项目>」，claim_scope = 五级之一
+# 空 field 或空 claim_scope 视为未登记，check_evidence.py 报 E。
+schema_version: 1
+kind: evidence-table
+ku_id: institutions/zagreb-applied-arts.md
+ku_type: institution
+doc_id: ch25-central-eastern-europe
+independence_group: book_ch25-central-eastern-europe
+evidence:
+- evidence_id: evd-zagreb-applied-arts-001
+  field: 基本信息/性质
+  source_id: ch25-central-eastern-europe
+  source_span: L690
+  original_quote: 为反对工业化入侵保卫工艺品于1879年成立了一座艺术博物馆。
+  claim_scope: basic_fact
+  accessed_date: null
+- evidence_id: evd-zagreb-applied-arts-002
+  field: 创作过程/学校
+  source_id: ch25-central-eastern-europe
+  source_span: L690
+  original_quote: 它是由建筑师赫尔曼·鲍尔（Herman Boll, 1845—1926）设计的，他在1882年建立了克罗地亚的第一所应用艺术学校——皇家郡工艺学校。
+  claim_scope: basic_fact
+  accessed_date: null
+- evidence_id: evd-zagreb-applied-arts-003
+  field: 创作过程/国际
+  source_id: ch25-central-eastern-europe
+  source_span: L690
+  original_quote: 作为建筑师，他设计了在萨格勒布许多重要的教堂以及重要美乐高公墓 （Mirogoj），同时他很有信心将应用艺术与克罗地亚加入巴黎的1900届博览会中。
+  claim_scope: basic_fact
+  accessed_date: null

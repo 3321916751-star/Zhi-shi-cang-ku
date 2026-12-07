@@ -1,0 +1,39 @@
+# 证据表 · dreyfuss-demonstration-hall
+# 生成：scripts/build_evidence.py（evidence_id / source_id / source_span / original_quote 不要手改）
+# 手填：field =「<字段组>/<项目>」，claim_scope = 五级之一
+# 空 field 或空 claim_scope 视为未登记，check_evidence.py 报 E。
+schema_version: 1
+kind: evidence-table
+ku_id: works/dreyfuss-demonstration-hall.md
+ku_type: work
+doc_id: ch28-united-states
+independence_group: book_ch28-united-states
+evidence:
+- evidence_id: evd-dreyfuss-demonstration-hall-001
+  field: 创作过程/沉浸
+  source_id: ch28-united-states
+  source_span: L777
+  original_quote: 舞台设计的知识，将旋转舞台和大胆的灯光结合起来，还加入了精彩的音乐和叙事，通过整体氛围的沉浸，传达出一种情感体验。
+  claim_scope: basic_fact
+  accessed_date: null
+- evidence_id: evd-dreyfuss-demonstration-hall-002
+  field: 创作过程/理论
+  source_id: ch28-united-states
+  source_span: L777
+  original_quote: 对于这项设计，他从现在和过去的城市规划理论中吸收概念，例如19世纪后期英国城市规划设计师埃比尼泽·霍华德（Ebenezer Howard）提出的，在密集的居住区之间，设置带有环形绿地的辐射状的城市花园。
+  claim_scope: basic_fact
+  accessed_date: null
+- evidence_id: evd-dreyfuss-demonstration-hall-003
+  field: 创作过程/理论
+  source_id: ch28-united-states
+  source_span: L777
+  original_quote: 正如历史学家杰夫瑞·米克尔所指出的那样，演示厅的设计基于一种静态的设计，象征了控制秩序下的景象。
+  claim_scope: basic_fact
+  accessed_date: null
+- evidence_id: evd-dreyfuss-demonstration-hall-004
+  field: 创作过程/连续
+  source_id: ch28-united-states
+  source_span: L777
+  original_quote: 取而 代之的是，他提出了一种在现在与未来之间的连续性，因而使博览会的公司参展者更易于说服公众相信他们准备带给城市的一切即将到来。
+  claim_scope: basic_fact
+  accessed_date: null

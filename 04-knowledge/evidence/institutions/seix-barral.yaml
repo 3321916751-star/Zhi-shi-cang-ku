@@ -1,0 +1,33 @@
+# 证据表 · seix-barral
+# 生成：scripts/build_evidence.py（evidence_id / source_id / source_span / original_quote 不要手改）
+# 手填：field =「<字段组>/<项目>」，claim_scope = 五级之一
+# 空 field 或空 claim_scope 视为未登记，check_evidence.py 报 E。
+schema_version: 1
+kind: evidence-table
+ku_id: institutions/seix-barral.md
+ku_type: institution
+doc_id: ch24-western-southern-europe
+independence_group: book_ch24-western-southern-europe
+evidence:
+- evidence_id: evd-seix-barral-001
+  field: 创作过程/史朱沃
+  source_id: ch24-western-southern-europe
+  source_span: L758
+  original_quote: 塞斯聘请了来自法国阿尔萨斯的设计师弗兰茨·史朱沃（Franz Schuwer，生卒不详），他在巴黎为法国大型印刷、出版和广告公司“德尔格兄弟”（Draeger Frères）工作。
+  claim_scope: basic_fact
+  accessed_date: null
+- evidence_id: evd-seix-barral-002
+  field: 创作过程/新概念
+  source_id: ch24-western-southern-europe
+  source_span: L758
+  original_quote: 弗兰茨引入了许多法国和德国的新概念，这些概念被塞斯雇佣的年轻西班牙设计师和插画家们吸收借鉴。
+  claim_scope: basic_fact
+  accessed_date: null
+- evidence_id: evd-seix-barral-003
+  field: 创作过程/年轻设计师
+  source_id: ch24-western-southern-europe
+  source_span: L758
+  original_quote: 这其中就包括米格尔·耐罗（Miguel Narro，生卒不详）、马蒂·巴斯（Martí Bas, 1910—1966）、洛伦佐·戈尼伊（Lorenzo Goñi 1911—1992）、埃瓦里斯特·莫拉（Evarist Mora, 1904—1987）、理查德·格拉特·米拉克莱（Ricard Giralt Miracle, 1911—1994）和尼克劳·米拉莱斯（Nicolau
+    Miralles，又名 Lau.）。
+  claim_scope: basic_fact
+  accessed_date: null

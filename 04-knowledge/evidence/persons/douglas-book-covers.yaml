@@ -1,0 +1,32 @@
+# 证据表 · douglas-book-covers
+# 生成：scripts/build_evidence.py（evidence_id / source_id / source_span / original_quote 不要手改）
+# 手填：field =「<字段组>/<项目>」，claim_scope = 五级之一
+# 空 field 或空 claim_scope 视为未登记，check_evidence.py 报 E。
+schema_version: 1
+kind: evidence-table
+ku_id: persons/douglas-book-covers.md
+ku_type: person
+doc_id: ch28-united-states
+independence_group: book_ch28-united-states
+evidence:
+- evidence_id: evd-douglas-book-covers-001
+  field: 创作过程/机会
+  source_id: ch28-united-states
+  source_span: L972
+  original_quote: 在为商业出版商工作的设计师中很难找到非洲裔美国艺术家，但黑人作家的著作出版为黑人艺术家创作封面或插画提供了少量的机会。
+  claim_scope: basic_fact
+  accessed_date: null
+- evidence_id: evd-douglas-book-covers-002
+  field: 创作过程/作品
+  source_id: ch28-united-states
+  source_span: L972
+  original_quote: 1927年亚飞诺普出版社再版詹姆斯·韦尔登·约翰逊（James Weldon Johnson）的《前有色人的自传》时，亚伦·道格拉斯设计了封面，接着他按照詹姆斯的要求为其他出版社出版的《上帝的长号：七个黑人布道诗》绘制了一系列精彩的插图。
+  claim_scope: basic_fact
+  accessed_date: null
+- evidence_id: evd-douglas-book-covers-003
+  field: 创作过程/坚持
+  source_id: ch28-united-states
+  source_span: L972
+  original_quote: 虽然他接到这些委托的时候，出版业事实上还存在种族隔离，但道格拉斯还是作为一名黑人艺术家，设计那些内容明显与非洲裔美国人相关或具有非洲主题的书籍。
+  claim_scope: basic_fact
+  accessed_date: null

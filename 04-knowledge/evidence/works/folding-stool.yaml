@@ -1,0 +1,46 @@
+# 证据表 · folding-stool
+# 生成：scripts/build_evidence.py（evidence_id / source_id / source_span / original_quote 不要手改）
+# 手填：field =「<字段组>/<项目>」，claim_scope = 五级之一
+# 空 field 或空 claim_scope 视为未登记，check_evidence.py 报 E。
+schema_version: 1
+kind: evidence-table
+ku_id: works/folding-stool.md
+ku_type: work
+doc_id: ch02-early-civilizations
+independence_group: book_ch02-early-civilizations
+evidence:
+- evidence_id: evd-folding-stool-001
+  field: 基本信息/型式出现年代
+  source_id: ch02-early-civilizations
+  source_span: L150
+  original_quote: 中王朝时期，具体是在公元前2040至公元前1674年的某个时间，出现了一种有着独特用途的木质折椅（图2.07）。
+  claim_scope: basic_fact
+  accessed_date: null
+- evidence_id: evd-folding-stool-002
+  field: 创作过程/结构
+  source_id: ch02-early-civilizations
+  source_span: L150
+  original_quote: 其设计的独创性体现在由两个交叉相扣的带有弧形支撑面的木质框架组合而成。
+  claim_scope: basic_fact
+  accessed_date: null
+- evidence_id: evd-folding-stool-003
+  field: 评价与研究/设计史地位
+  source_id: ch02-early-civilizations
+  source_span: L150
+  original_quote: 折凳最有可能用作军官的便椅。从设计的角度讲，它非常重要，原因有以下几点：第一，它是首个可折叠、便于携带的家具；第二，它是发现于图坦卡蒙墓中的折叠床，很可能首次将利用零散空间作为设计的一部分，这里所指的零散空间即框架上弧形支座间的空间。
+  claim_scope: source_claim
+  accessed_date: null
+- evidence_id: evd-folding-stool-004
+  field: 创作过程/座面
+  source_id: ch02-early-civilizations
+  source_span: L152
+  original_quote: 折椅一般是由布或皮一类的材料包覆在支架上的。
+  claim_scope: basic_fact
+  accessed_date: null
+- evidence_id: evd-folding-stool-005
+  field: 基本信息/图版标本年代
+  source_id: ch02-early-civilizations
+  source_span: L162
+  original_quote: 图 2.07：图坦卡蒙墓中出土的折叠椅，公元前 1333—公元前 1323 年。
+  claim_scope: basic_fact
+  accessed_date: null

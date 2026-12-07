@@ -1,0 +1,25 @@
+# 证据表 · je-sampson
+# 生成：scripts/build_evidence.py（evidence_id / source_id / source_span / original_quote 不要手改）
+# 手填：field =「<字段组>/<项目>」，claim_scope = 五级之一
+# 空 field 或空 claim_scope 视为未登记，check_evidence.py 报 E。
+schema_version: 1
+kind: evidence-table
+ku_id: persons/je-sampson.md
+ku_type: person
+doc_id: ch31-commonwealth
+independence_group: book_ch31-commonwealth
+evidence:
+- evidence_id: evd-je-sampson-001
+  field: 创作过程/旅游
+  source_id: ch31-commonwealth
+  source_span: L251
+  original_quote: Sampson）曾在魁北克省和安大略市设计了一些海报，促进了当地旅游业的发展。
+  claim_scope: basic_fact
+  accessed_date: null
+- evidence_id: evd-je-sampson-002
+  field: 创作过程/战时
+  source_id: ch31-commonwealth
+  source_span: L251
+  original_quote: 他凭借着在一战时期为加拿大食品委员会（Canadian Food Board）和宣传购买胜利债券（Victory Bond）所设计的海报，成为了一位声名卓著的商业艺术家。
+  claim_scope: basic_fact
+  accessed_date: null

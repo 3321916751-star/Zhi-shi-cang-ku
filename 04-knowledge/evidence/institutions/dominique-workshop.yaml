@@ -1,0 +1,18 @@
+# 证据表 · dominique-workshop
+# 生成：scripts/build_evidence.py（evidence_id / source_id / source_span / original_quote 不要手改）
+# 手填：field =「<字段组>/<项目>」，claim_scope = 五级之一
+# 空 field 或空 claim_scope 视为未登记，check_evidence.py 报 E。
+schema_version: 1
+kind: evidence-table
+ku_id: institutions/dominique-workshop.md
+ku_type: institution
+doc_id: ch22-france
+independence_group: book_ch22-france
+evidence:
+- evidence_id: evd-dominique-workshop-001
+  field: 基本信息/创办
+  source_id: ch22-france
+  source_span: L18
+  original_quote: 第三家同样承接多种设计业务的工作室是1922年安德雷·多明（André Domin, 1883—1962）和马塞尔·桧林（Marcel Genévrière, 1885—1967）创办的多米尼克工作室（Dominique）。
+  claim_scope: basic_fact
+  accessed_date: null

@@ -1,0 +1,39 @@
+# 证据表 · frederick-brigden
+# 生成：scripts/build_evidence.py（evidence_id / source_id / source_span / original_quote 不要手改）
+# 手填：field =「<字段组>/<项目>」，claim_scope = 五级之一
+# 空 field 或空 claim_scope 视为未登记，check_evidence.py 报 E。
+schema_version: 1
+kind: evidence-table
+ku_id: persons/frederick-brigden.md
+ku_type: person
+doc_id: ch14-canada-australia-nz
+independence_group: book_ch14-canada-australia-nz
+evidence:
+- evidence_id: evd-frederick-brigden-001
+  field: 题名/中文名
+  source_id: ch14-canada-australia-nz
+  source_span: L90
+  original_quote: 另外一位英国木刻家是弗雷德里克·布里格登（Frederick Brigden Sr., 1841—1917年），他曾在伦敦师从比尤伊克的弟子W.J.林登（Bewick's disciple W.J. Linton），学到了白线雕技术。
+  claim_scope: basic_fact
+  accessed_date: null
+- evidence_id: evd-frederick-brigden-002
+  field: 创作过程/创业
+  source_id: ch14-canada-australia-nz
+  source_span: L90
+  original_quote: 在为《伦敦新闻画报》（Illustrated London News）做了一段雕刻师后，布里格登和家人于1872年迁往加拿大，于1877年在那里建立了多伦多刻版公司。
+  claim_scope: basic_fact
+  accessed_date: null
+- evidence_id: evd-frederick-brigden-003
+  field: 创作过程/流程
+  source_id: ch14-canada-australia-nz
+  source_span: L90
+  original_quote: 公司雇用了许多当地艺术家，由他们提供绘画，再由公司的雕刻师刻成木版或转至金属版。
+  claim_scope: basic_fact
+  accessed_date: null
+- evidence_id: evd-frederick-brigden-004
+  field: 创作过程/新技术
+  source_id: ch14-canada-australia-nz
+  source_span: L102
+  original_quote: 随着多伦多刻版公司的拓展，弗雷德里克·布里格登（Frederick Brigden）采用了最新的复制技术，包括摄影和照相凸版印刷。
+  claim_scope: basic_fact
+  accessed_date: null

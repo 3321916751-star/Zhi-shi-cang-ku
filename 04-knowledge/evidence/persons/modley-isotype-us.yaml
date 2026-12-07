@@ -1,0 +1,18 @@
+# 证据表 · modley-isotype-us
+# 生成：scripts/build_evidence.py（evidence_id / source_id / source_span / original_quote 不要手改）
+# 手填：field =「<字段组>/<项目>」，claim_scope = 五级之一
+# 空 field 或空 claim_scope 视为未登记，check_evidence.py 报 E。
+schema_version: 1
+kind: evidence-table
+ku_id: persons/modley-isotype-us.md
+ku_type: person
+doc_id: ch28-united-states
+independence_group: book_ch28-united-states
+evidence:
+- evidence_id: evd-modley-isotype-us-001
+  field: 创作过程/技术
+  source_id: ch28-united-states
+  source_span: L1094
+  original_quote: 政府也利用了“图形统计”这项技术表达社会数据，这种方式由奥托·纽拉特在维也纳发明出来（见第25章），被纽拉特的学生，许多此类主题书籍的作者鲁道夫·莫德利（Rudolph Modley，生卒不详）在美国推广开来。
+  claim_scope: basic_fact
+  accessed_date: null

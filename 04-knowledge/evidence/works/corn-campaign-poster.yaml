@@ -1,0 +1,18 @@
+# 证据表 · corn-campaign-poster
+# 生成：scripts/build_evidence.py（evidence_id / source_id / source_span / original_quote 不要手改）
+# 手填：field =「<字段组>/<项目>」，claim_scope = 五级之一
+# 空 field 或空 claim_scope 视为未登记，check_evidence.py 报 E。
+schema_version: 1
+kind: evidence-table
+ku_id: works/corn-campaign-poster.md
+ku_type: work
+doc_id: ch29-latin-america-caribbean
+independence_group: book_ch29-latin-america-caribbean
+evidence:
+- evidence_id: evd-corn-campaign-poster-001
+  field: 创作过程/形象
+  source_id: ch29-latin-america-caribbean
+  source_span: L409
+  original_quote: 例如，加布里埃尔·费尔南德斯·莱德斯马和弗朗西斯科·迪亚斯·德·利昂为种植玉米运动所设计的那张海报，便以一个符号作为主打形象——一只拿着玉米穗的手——并配上了大衬线字体（彩图52）。
+  claim_scope: basic_fact
+  accessed_date: null

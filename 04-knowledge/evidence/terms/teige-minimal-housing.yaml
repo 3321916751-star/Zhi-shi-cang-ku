@@ -1,0 +1,32 @@
+# 证据表 · teige-minimal-housing
+# 生成：scripts/build_evidence.py（evidence_id / source_id / source_span / original_quote 不要手改）
+# 手填：field =「<字段组>/<项目>」，claim_scope = 五级之一
+# 空 field 或空 claim_scope 视为未登记，check_evidence.py 报 E。
+schema_version: 1
+kind: evidence-table
+ku_id: terms/teige-minimal-housing.md
+ku_type: term
+doc_id: ch25-central-eastern-europe
+independence_group: book_ch25-central-eastern-europe
+evidence:
+- evidence_id: evd-teige-minimal-housing-001
+  field: 基本信息/性质
+  source_id: ch25-central-eastern-europe
+  source_span: L65
+  original_quote: 泰格对苏联文化的观点成为其对西方中产阶级住房模型的评价与对更具集体性且包含私人与公共混合设施的公共住宅持支持态度的基础。
+  claim_scope: basic_fact
+  accessed_date: null
+- evidence_id: evd-teige-minimal-housing-002
+  field: 创作过程/主张
+  source_id: ch25-central-eastern-europe
+  source_span: L65
+  original_quote: 作为妇女解放和婚姻废除的笃信者，泰格主张废除私有厨房和其他使妇女产生家庭劳动的事物。
+  claim_scope: basic_fact
+  accessed_date: null
+- evidence_id: evd-teige-minimal-housing-003
+  field: 创作过程/著作
+  source_id: ch25-central-eastern-europe
+  source_span: L65
+  original_quote: 他将自己的许多想法写进在1932年出版的书籍《最小住宅》（Nejmenši byt）里，这也促进了捷克斯洛伐克国内拉迪斯拉夫·扎克（Ladislav Žák）和其他设计师对钢管家具的设计。
+  claim_scope: source_claim
+  accessed_date: null

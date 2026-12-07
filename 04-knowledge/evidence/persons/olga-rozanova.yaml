@@ -1,0 +1,32 @@
+# 证据表 · olga-rozanova
+# 生成：scripts/build_evidence.py（evidence_id / source_id / source_span / original_quote 不要手改）
+# 手填：field =「<字段组>/<项目>」，claim_scope = 五级之一
+# 空 field 或空 claim_scope 视为未登记，check_evidence.py 报 E。
+schema_version: 1
+kind: evidence-table
+ku_id: persons/olga-rozanova.md
+ku_type: person
+doc_id: ch18-avant-garde
+independence_group: book_ch18-avant-garde
+evidence:
+- evidence_id: evd-olga-rozanova-001
+  field: 基本信息/身份
+  source_id: ch18-avant-garde
+  source_span: L506
+  original_quote: 1913年，他开始与艺术家奥尔加·罗赞诺伐（Olga Rozanova, 1886—1918年）合作，后来他们步入了婚姻殿堂。
+  claim_scope: basic_fact
+  accessed_date: null
+- evidence_id: evd-olga-rozanova-002
+  field: 创作过程/合作
+  source_id: ch18-avant-garde
+  source_span: L506
+  original_quote: 为了克鲁乔内赫1994年用跨国语言写成的诗《他们知道你》（Te li li），罗赞诺伐用了手写文字，并将这些文字以她无序的装饰结合在一起。
+  claim_scope: basic_fact
+  accessed_date: null
+- evidence_id: evd-olga-rozanova-003
+  field: 创作过程/作品
+  source_id: ch18-avant-garde
+  source_span: L517
+  original_quote: 这些拼贴画是在深蓝色的背景下将各种彩色纸拼贴成型，极有可能是罗赞诺伐创作的，不过也有一些评论家认为克鲁乔内赫也有参与。
+  claim_scope: basic_fact
+  accessed_date: null

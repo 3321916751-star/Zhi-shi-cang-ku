@@ -1,0 +1,32 @@
+# 证据表 · jack-beddington
+# 生成：scripts/build_evidence.py（evidence_id / source_id / source_span / original_quote 不要手改）
+# 手填：field =「<字段组>/<项目>」，claim_scope = 五级之一
+# 空 field 或空 claim_scope 视为未登记，check_evidence.py 报 E。
+schema_version: 1
+kind: evidence-table
+ku_id: persons/jack-beddington.md
+ku_type: person
+doc_id: ch23-britain
+independence_group: book_ch23-britain
+evidence:
+- evidence_id: evd-jack-beddington-001
+  field: 基本信息/身份
+  source_id: ch23-britain
+  source_span: L233
+  original_quote: 为了发起一场新的广告活动，壳牌公司聘用了杰克·贝丁顿（Jack Beddington, 1893—1959），他在1929年成为该公司的公关经理。
+  claim_scope: basic_fact
+  accessed_date: null
+- evidence_id: evd-jack-beddington-002
+  field: 创作过程/方法
+  source_id: ch23-britain
+  source_span: L233
+  original_quote: 像弗兰克·皮克一样，他请来了英国最好的艺术家、插图画家和平面设计师，建立起了一种美学广告概念，这种美学始终贯穿其中，从现实主义 形式的乡村自然景观到麦克莱特·考福尔的设计，考福尔曾为壳牌和英国石油公司设计过现代主义形式的招贴。
+  claim_scope: basic_fact
+  accessed_date: null
+- evidence_id: evd-jack-beddington-003
+  field: 创作过程/活动
+  source_id: ch23-britain
+  source_span: L233
+  original_quote: 贝丁顿还引进了试图让壳牌作为自然保护神的形象的广告活动，就像他将壳牌演绎为提升旅游责任意识的对象那样。
+  claim_scope: basic_fact
+  accessed_date: null

@@ -1,0 +1,39 @@
+# 证据表 · cretyard-zephyr-interior
+# 生成：scripts/build_evidence.py（evidence_id / source_id / source_span / original_quote 不要手改）
+# 手填：field =「<字段组>/<项目>」，claim_scope = 五级之一
+# 空 field 或空 claim_scope 视为未登记，check_evidence.py 报 E。
+schema_version: 1
+kind: evidence-table
+ku_id: persons/cretyard-zephyr-interior.md
+ku_type: person
+doc_id: ch28-united-states
+independence_group: book_ch28-united-states
+evidence:
+- evidence_id: evd-cretyard-zephyr-interior-001
+  field: 创作过程/外观
+  source_id: ch28-united-states
+  source_span: L594
+  original_quote: 迪安得到了建筑师鲍尔·菲利普·克瑞特（Paul Phillipe Cret, 1876—1945）和约翰·哈比森（John Harbeson, 1888—1986）的帮助，他们修改了沿火车两侧的横向钢槽。
+  claim_scope: basic_fact
+  accessed_date: null
+- evidence_id: evd-cretyard-zephyr-interior-002
+  field: 创作过程/内饰
+  source_id: ch28-united-states
+  source_span: L594
+  original_quote: 克瑞特生于法国，学习传统艺术建筑，将“和风”的乘客车厢设计为当代风格以配合外观的流线型风格。
+  claim_scope: basic_fact
+  accessed_date: null
+- evidence_id: evd-cretyard-zephyr-interior-003
+  field: 创作过程/内饰
+  source_id: ch28-united-states
+  source_span: L594
+  original_quote: 他在车厢内设计了舒适的带衬垫的座椅，非直射的灯光，柔和的颜色以及后车厢内清洁、现代的座椅。
+  claim_scope: basic_fact
+  accessed_date: null
+- evidence_id: evd-cretyard-zephyr-interior-004
+  field: 创作过程/合作
+  source_id: ch28-united-states
+  source_span: L594
+  original_quote: 克瑞特和哈比森的建筑公司位于费城，也是巴迪制造公司的所在地，因而与巴迪公司保持了长期的合作关系，他们为巴迪公司制造的大多数流线型火车设计了内饰，包括1937年圣塔菲铁路的“超级首席”号（Super Chief）以及芝加哥、伯灵顿和昆西铁路的大量其他“和风”号列车。
+  claim_scope: basic_fact
+  accessed_date: null

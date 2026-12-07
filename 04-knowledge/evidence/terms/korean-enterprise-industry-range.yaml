@@ -1,0 +1,18 @@
+# 证据表 · korean-enterprise-industry-range
+# 生成：scripts/build_evidence.py（evidence_id / source_id / source_span / original_quote 不要手改）
+# 手填：field =「<字段组>/<项目>」，claim_scope = 五级之一
+# 空 field 或空 claim_scope 视为未登记，check_evidence.py 报 E。
+schema_version: 1
+kind: evidence-table
+ku_id: terms/korean-enterprise-industry-range.md
+ku_type: term
+doc_id: ch36-asia-japan
+independence_group: book_ch36-asia-japan
+evidence:
+- evidence_id: evd-korean-enterprise-industry-range-001
+  field: 创作过程/产业
+  source_id: ch36-asia-japan
+  source_span: L531
+  original_quote: 韩国企业家所涉及的产业还包括金属制品、 染色、造纸、陶瓷、米酒及酱油等产品。
+  claim_scope: basic_fact
+  accessed_date: null

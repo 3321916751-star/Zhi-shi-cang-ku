@@ -1,0 +1,32 @@
+# 证据表 · ernst-keller
+# 生成：scripts/build_evidence.py（evidence_id / source_id / source_span / original_quote 不要手改）
+# 手填：field =「<字段组>/<项目>」，claim_scope = 五级之一
+# 空 field 或空 claim_scope 视为未登记，check_evidence.py 报 E。
+schema_version: 1
+kind: evidence-table
+ku_id: persons/ernst-keller.md
+ku_type: person
+doc_id: ch24-western-southern-europe
+independence_group: book_ch24-western-southern-europe
+evidence:
+- evidence_id: evd-ernst-keller-001
+  field: 基本信息/身份
+  source_id: ch24-western-southern-europe
+  source_span: L632
+  original_quote: 恩斯特·凯勒（Ernst Keller, 1891—1968）是一位有创造性的教师，在其将近50年的职业生涯中培养了许多瑞士杰出的平面设计师，他是瑞士工业同盟的一员，于1918年开始在苏黎世应用艺术学校执教。
+  claim_scope: basic_fact
+  accessed_date: null
+- evidence_id: evd-ernst-keller-002
+  field: 创作过程/教学
+  source_id: ch24-western-southern-europe
+  source_span: L634
+  original_quote: 凯勒不像其他工业广告、摄影以及具象艺术 的拥护者一样支持特定的形式或新技术。
+  claim_scope: basic_fact
+  accessed_date: null
+- evidence_id: evd-ernst-keller-003
+  field: 创作过程/专长
+  source_id: ch24-western-southern-europe
+  source_span: L634
+  original_quote: 他是纹章图案设计及官方文件设计的专家，他还将设计邮票作为他的使命。
+  claim_scope: basic_fact
+  accessed_date: null

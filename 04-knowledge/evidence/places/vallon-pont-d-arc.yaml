@@ -1,0 +1,32 @@
+# 证据表 · vallon-pont-d-arc
+# 生成：scripts/build_evidence.py（evidence_id / source_id / source_span / original_quote 不要手改）
+# 手填：field =「<字段组>/<项目>」，claim_scope = 五级之一
+# 空 field 或空 claim_scope 视为未登记，check_evidence.py 报 E。
+schema_version: 1
+kind: evidence-table
+ku_id: places/vallon-pont-d-arc.md
+ku_type: place
+doc_id: ch01-prehistory
+independence_group: book_ch01-prehistory
+evidence:
+- evidence_id: evd-vallon-pont-d-arc-001
+  field: 历史角色/关注度最高
+  source_id: ch01-prehistory
+  source_span: L116
+  original_quote: 直到近期发现的在印度、澳大利亚和南非的岩画和雕刻，其中获得最多关注的是发现于法国西南部的瓦隆蓬达尔克（Vallon-Pont-d'Arc）的岩画，这是佩什摩尔（Pech Merle）、拉斯科（Lascaux）、哥姆洞穴（Font-de-Gaume）和西班牙北部的阿尔塔米拉（Altamira）及卡斯蒂约（El Castillo）地区发现的首批岩画。
+  claim_scope: basic_fact
+  accessed_date: null
+- evidence_id: evd-vallon-pont-d-arc-002
+  field: 分期归属/年代比较
+  source_id: ch01-prehistory
+  source_span: L116
+  original_quote: 这些地方的图画要比之前提到的其他地方的图画年代近得多。
+  claim_scope: basic_fact
+  accessed_date: null
+- evidence_id: evd-vallon-pont-d-arc-003
+  field: 分期归属/绝对年代
+  source_id: ch01-prehistory
+  source_span: L116
+  original_quote: 学者们将它们的起源归于旧石器时代晚期；更准确地说要追溯到大约公元前40000年到公元前10000年，远早于新石器时代定居文化的开始。
+  claim_scope: basic_fact
+  accessed_date: null

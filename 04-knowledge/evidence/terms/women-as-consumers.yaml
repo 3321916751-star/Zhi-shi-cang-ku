@@ -1,0 +1,46 @@
+# 证据表 · women-as-consumers
+# 生成：scripts/build_evidence.py（evidence_id / source_id / source_span / original_quote 不要手改）
+# 手填：field =「<字段组>/<项目>」，claim_scope = 五级之一
+# 空 field 或空 claim_scope 视为未登记，check_evidence.py 报 E。
+schema_version: 1
+kind: evidence-table
+ku_id: terms/women-as-consumers.md
+ku_type: term
+doc_id: ch28-united-states
+independence_group: book_ch28-united-states
+evidence:
+- evidence_id: evd-women-as-consumers-001
+  field: 创作过程/性别定位
+  source_id: ch28-united-states
+  source_span: L38
+  original_quote: 就像两次世界大战之间时期的多数广告人、制造商和设计师一样，谢尔顿和阿伦斯将妇女定位为这个国家的主要消费者。
+  claim_scope: basic_fact
+  accessed_date: null
+- evidence_id: evd-women-as-consumers-002
+  field: 创作过程/电气化
+  source_id: ch28-united-states
+  source_span: L40
+  original_quote: 美国家庭的电气化从1917年的 $24\%$ 上升到1940年的 $90\%$ 。
+  claim_scope: basic_fact
+  accessed_date: null
+- evidence_id: evd-women-as-consumers-003
+  field: 创作过程/家电
+  source_id: ch28-united-states
+  source_span: L40
+  original_quote: 20世纪20年代销售最快的新产品是电话、收音机和汽车。
+  claim_scope: basic_fact
+  accessed_date: null
+- evidence_id: evd-women-as-consumers-004
+  field: 创作过程/家电
+  source_id: ch28-united-states
+  source_span: L40
+  original_quote: 电话数量从1900年的1百万跃升到1930年的2千万以上。
+  claim_scope: basic_fact
+  accessed_date: null
+- evidence_id: evd-women-as-consumers-005
+  field: 创作过程/家电
+  source_id: ch28-united-states
+  source_span: L40
+  original_quote: 收音机迅速普及，超过了人均汽车拥有量，造就了能使人民分享文化和新闻事件的现场转播的国家广播网 络，同时也使广告商有可能将听众作为主要的国内市场。
+  claim_scope: basic_fact
+  accessed_date: null

@@ -1,0 +1,39 @@
+# 证据表 · correia-dias-ceramics
+# 生成：scripts/build_evidence.py（evidence_id / source_id / source_span / original_quote 不要手改）
+# 手填：field =「<字段组>/<项目>」，claim_scope = 五级之一
+# 空 field 或空 claim_scope 视为未登记，check_evidence.py 报 E。
+schema_version: 1
+kind: evidence-table
+ku_id: persons/correia-dias-ceramics.md
+ku_type: person
+doc_id: ch29-latin-america-caribbean
+independence_group: book_ch29-latin-america-caribbean
+evidence:
+- evidence_id: evd-correia-dias-ceramics-001
+  field: 创作过程/移居
+  source_id: ch29-latin-america-caribbean
+  source_span: L461
+  original_quote: 于1914年从葡萄牙移居到里约热内卢的艺术家费尔南多·科里亚·迪亚士（Fernando Correia Dias, 1893—1935）则以绘有本土母题的陶瓷罐、盘和缸而闻名。
+  claim_scope: basic_fact
+  accessed_date: null
+- evidence_id: evd-correia-dias-ceramics-002
+  field: 创作过程/灵感
+  source_id: ch29-latin-america-caribbean
+  source_span: L461
+  original_quote: 虽然是葡萄牙人，科里亚·迪亚依然采用了与罗布拉加和帕斯塔纳一样 的灵感源泉来进行设计。
+  claim_scope: basic_fact
+  accessed_date: null
+- evidence_id: evd-correia-dias-ceramics-003
+  field: 创作过程/插图
+  source_id: ch29-latin-america-caribbean
+  source_span: L461
+  original_quote: 迪亚主业是平面设计师，因此他也绘制了许多基于马拉加拉图案或亚马逊植物或动物的小插图。
+  claim_scope: basic_fact
+  accessed_date: null
+- evidence_id: evd-correia-dias-ceramics-004
+  field: 创作过程/民族主义
+  source_id: ch29-latin-america-caribbean
+  source_span: L461
+  original_quote: 迪亚以“民族主义”来描述自己的小插画和陶瓷设计，并认为它们是对一种全新的巴西文化身份的确认。
+  claim_scope: basic_fact
+  accessed_date: null

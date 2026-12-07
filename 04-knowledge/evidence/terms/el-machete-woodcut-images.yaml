@@ -1,0 +1,25 @@
+# 证据表 · el-machete-woodcut-images
+# 生成：scripts/build_evidence.py（evidence_id / source_id / source_span / original_quote 不要手改）
+# 手填：field =「<字段组>/<项目>」，claim_scope = 五级之一
+# 空 field 或空 claim_scope 视为未登记，check_evidence.py 报 E。
+schema_version: 1
+kind: evidence-table
+ku_id: terms/el-machete-woodcut-images.md
+ku_type: term
+doc_id: ch29-latin-america-caribbean
+independence_group: book_ch29-latin-america-caribbean
+evidence:
+- evidence_id: evd-el-machete-woodcut-images-001
+  field: 创作过程/形象
+  source_id: ch29-latin-america-caribbean
+  source_span: L422
+  original_quote: 格雷罗、锡奎罗斯和奥罗兹科三人创造了许多风格犀利的木刻版画形象，其中一些是插画形式的讽刺寇里多（corrido）或歌谣。
+  claim_scope: basic_fact
+  accessed_date: null
+- evidence_id: evd-el-machete-woodcut-images-002
+  field: 创作过程/传播
+  source_id: ch29-latin-america-caribbean
+  source_span: L422
+  original_quote: 这些民谣传单可以独立于报纸，并可以粘贴在大街上，这使其上的政治信息能够获得更多的读者。
+  claim_scope: basic_fact
+  accessed_date: null

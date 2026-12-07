@@ -1,0 +1,18 @@
+# 证据表 · pat-keely
+# 生成：scripts/build_evidence.py（evidence_id / source_id / source_span / original_quote 不要手改）
+# 手填：field =「<字段组>/<项目>」，claim_scope = 五级之一
+# 空 field 或空 claim_scope 视为未登记，check_evidence.py 报 E。
+schema_version: 1
+kind: evidence-table
+ku_id: persons/pat-keely.md
+ku_type: person
+doc_id: ch23-britain
+independence_group: book_ch23-britain
+evidence:
+- evidence_id: evd-pat-keely-001
+  field: 创作过程/作品
+  source_id: ch23-britain
+  source_span: L426
+  original_quote: 还有帕·基利（Pat Keely，出生不详—1970），他曾经为伦敦交通、南方铁路公司和邮政总局设计过招贴广告，还为邮政总局设计了招贴“深夜邮件”，这是关于邮件传递的一种抽象描述，其实图面上根本就没有表现具体的火车本身，只有一系列的火车轨道信号而已（彩图19）。
+  claim_scope: basic_fact
+  accessed_date: null

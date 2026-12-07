@@ -1,0 +1,32 @@
+# 证据表 · c37-seg-036
+# 生成：scripts/build_evidence.py（evidence_id / source_id / source_span / original_quote 不要手改）
+# 手填：field =「<字段组>/<项目>」，claim_scope = 五级之一
+# 空 field 或空 claim_scope 视为未登记，check_evidence.py 报 E。
+schema_version: 1
+kind: evidence-table
+ku_id: events/c37-seg-036.md
+ku_type: event
+doc_id: ch37-second-world-war
+independence_group: book_ch37-second-world-war
+evidence:
+- evidence_id: evd-c37-seg-036-001
+  field: 创作过程/要点1
+  source_id: ch37-second-world-war
+  source_span: L94
+  original_quote: 尽管意大利的战时物资陈旧不堪，但是它的武器是可以与其他参战国比肩的，甚至还有一两项较为优越。
+  claim_scope: basic_fact
+  accessed_date: null
+- evidence_id: evd-c37-seg-036-002
+  field: 创作过程/要点2
+  source_id: ch37-second-world-war
+  source_span: L94
+  original_quote: 配备了布雷达防空炮和机枪的自转速41型装甲车（The Autoblinda 41）在北非土地上广泛开展侦察巡逻任务。
+  claim_scope: basic_fact
+  accessed_date: null
+- evidence_id: evd-c37-seg-036-003
+  field: 创作过程/要点3
+  source_id: ch37-second-world-war
+  source_span: L94
+  original_quote: 还有一种可以将汽车改装使其能够在铁轨上自由运行的装备，拥有可以改造运行于轨道的轮子以及照明和信号设备。
+  claim_scope: basic_fact
+  accessed_date: null

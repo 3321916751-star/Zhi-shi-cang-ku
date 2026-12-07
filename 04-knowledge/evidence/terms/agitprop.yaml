@@ -1,0 +1,32 @@
+# 证据表 · agitprop
+# 生成：scripts/build_evidence.py（evidence_id / source_id / source_span / original_quote 不要手改）
+# 手填：field =「<字段组>/<项目>」，claim_scope = 五级之一
+# 空 field 或空 claim_scope 视为未登记，check_evidence.py 报 E。
+schema_version: 1
+kind: evidence-table
+ku_id: terms/agitprop.md
+ku_type: term
+doc_id: ch20-soviet-union
+independence_group: book_ch20-soviet-union
+evidence:
+- evidence_id: evd-agitprop-001
+  field: 基本信息/性质
+  source_id: ch20-soviet-union
+  source_span: L99
+  original_quote: 1920年8月，共产党中央委员会（Central Committee of the Communist Party）设立了一个部门来负责宣传和鼓动，后来这两种活动被人们并称为一个词“鼓动宣传”（agitprop）。
+  claim_scope: basic_fact
+  accessed_date: null
+- evidence_id: evd-agitprop-002
+  field: 创作过程/机构
+  source_id: ch20-soviet-union
+  source_span: L99
+  original_quote: 大约同一时间，人民教育委员会也设立了一个宣传委员会，名为“公众政治教育中央委员会”（Glavpolitprosvet）。
+  claim_scope: basic_fact
+  accessed_date: null
+- evidence_id: evd-agitprop-003
+  field: 评价与研究/终止
+  source_id: ch20-soviet-union
+  source_span: L99
+  original_quote: 这两个组织是共产党宣传机构的中心组成部分，该机构一直运作，直到1928年第一个五年计划开始实施，政治气候发生大改变为止。
+  claim_scope: basic_fact
+  accessed_date: null

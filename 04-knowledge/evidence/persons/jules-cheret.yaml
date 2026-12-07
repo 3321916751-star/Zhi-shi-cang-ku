@@ -1,0 +1,53 @@
+# 证据表 · jules-cheret
+# 生成：scripts/build_evidence.py（evidence_id / source_id / source_span / original_quote 不要手改）
+# 手填：field =「<字段组>/<项目>」，claim_scope = 五级之一
+# 空 field 或空 claim_scope 视为未登记，check_evidence.py 报 E。
+schema_version: 1
+kind: evidence-table
+ku_id: persons/jules-cheret.md
+ku_type: person
+doc_id: ch11-exhibitions-europe
+independence_group: book_ch11-exhibitions-europe
+evidence:
+- evidence_id: evd-jules-cheret-001
+  field: 评价与研究/定位
+  source_id: ch11-exhibitions-europe
+  source_span: L72
+  original_quote: 法国海报画家通过朱尔斯·谢雷特（Jules Chéret, 1836—1932年）的作品获得了新生，人们普遍认为这位艺术家第一次界定了现代画报的风格特征。
+  claim_scope: basic_fact
+  accessed_date: null
+- evidence_id: evd-jules-cheret-002
+  field: 创作过程/方法
+  source_id: ch11-exhibitions-europe
+  source_span: L72
+  original_quote: 鉴于早期海报艺术家试图将绘画创作转移到能批量化生产的石板上，谢雷特直接在石板上绘画并产生了以前从没见过的效果。
+  claim_scope: source_claim
+  accessed_date: null
+- evidence_id: evd-jules-cheret-003
+  field: 创作过程/经历
+  source_id: ch11-exhibitions-europe
+  source_span: L82
+  original_quote: 在英国，他学习了石版套色印刷的许多相关新技术，并通过一系列委托任务提炼了自己的艺术技巧。
+  claim_scope: basic_fact
+  accessed_date: null
+- evidence_id: evd-jules-cheret-004
+  field: 评价与研究/定位
+  source_id: ch11-exhibitions-europe
+  source_span: L86
+  original_quote: 1880年，谢雷特的海报被小说家和批评家于思曼（J.K.Huysmans）注意到了，他发现这些海报要比他在沙龙上看到的学院派绘画好。
+  claim_scope: basic_fact
+  accessed_date: null
+- evidence_id: evd-jules-cheret-005
+  field: 评价与研究/定位
+  source_id: ch11-exhibitions-europe
+  source_span: L94
+  original_quote: 到19世纪80年代晚期，谢雷特被称为海报之王，他的个人作品为美术家绘制海报创造了条件，如皮埃尔·伯纳德·亨利·德·图拉索·劳特累克（Pierre Bonnard Henri de Toulouse-Lautrec, 1864—1901年）、阿方斯·穆查（Alfonse Mucha）和泰奥菲勒-亚历山大·斯泰因勒（Téophile-Alexandre Steinlen）。
+  claim_scope: basic_fact
+  accessed_date: null
+- evidence_id: evd-jules-cheret-006
+  field: 创作过程/产量
+  source_id: ch11-exhibitions-europe
+  source_span: L94
+  original_quote: 谢雷特在其职业生涯中大约画出了接近1,000幅海报，而劳特累克才刚刚超过30张。
+  claim_scope: basic_fact
+  accessed_date: null

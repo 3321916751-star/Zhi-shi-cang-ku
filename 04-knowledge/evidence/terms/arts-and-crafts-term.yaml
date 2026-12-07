@@ -1,0 +1,32 @@
+# 证据表 · arts-and-crafts-term
+# 生成：scripts/build_evidence.py（evidence_id / source_id / source_span / original_quote 不要手改）
+# 手填：field =「<字段组>/<项目>」，claim_scope = 五级之一
+# 空 field 或空 claim_scope 视为未登记，check_evidence.py 报 E。
+schema_version: 1
+kind: evidence-table
+ku_id: terms/arts-and-crafts-term.md
+ku_type: term
+doc_id: ch10-arts-crafts
+independence_group: book_ch10-arts-crafts
+evidence:
+- evidence_id: evd-arts-and-crafts-term-001
+  field: 基本信息/术语启用
+  source_id: ch10-arts-crafts
+  source_span: L13
+  original_quote: 在认同克莱尔对于机械批评的基础上，拉斯金批评那些看起来过于完美的建筑和室内，他认为这样的完美抑制了人类精神中的不确定性，这种不确定性如果呈现为一种较粗糙的结果可能更好。
+  claim_scope: basic_fact
+  accessed_date: null
+- evidence_id: evd-arts-and-crafts-term-002
+  field: 评价与研究/共同信念
+  source_id: ch10-arts-crafts
+  source_span: L13
+  original_quote: 他同样关注自身工作过程中快乐的衰减以及对于财富的质疑，将其等同于人类自由的不健康的缺失。
+  claim_scope: source_claim
+  accessed_date: null
+- evidence_id: evd-arts-and-crafts-term-003
+  field: 评价与研究/思想来源
+  source_id: ch10-arts-crafts
+  source_span: L35
+  original_quote: 他们的共同信念是，相对于为市场生产劣质商品的商业，设计意味着更多。
+  claim_scope: source_claim
+  accessed_date: null

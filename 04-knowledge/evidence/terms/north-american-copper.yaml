@@ -1,0 +1,25 @@
+# 证据表 · north-american-copper
+# 生成：scripts/build_evidence.py（evidence_id / source_id / source_span / original_quote 不要手改）
+# 手填：field =「<字段组>/<项目>」，claim_scope = 五级之一
+# 空 field 或空 claim_scope 视为未登记，check_evidence.py 报 E。
+schema_version: 1
+kind: evidence-table
+ku_id: terms/north-american-copper.md
+ku_type: term
+doc_id: ch02-early-civilizations
+independence_group: book_ch02-early-civilizations
+evidence:
+- evidence_id: evd-north-american-copper-001
+  field: 名称/中文名
+  source_id: ch02-early-civilizations
+  source_span: L270
+  original_quote: 青铜和铁器时代，早期的文化形式存在于世界的各个地方。
+  claim_scope: basic_fact
+  accessed_date: null
+- evidence_id: evd-north-american-copper-002
+  field: 基本信息/年代
+  source_id: ch02-early-civilizations
+  source_span: L272
+  original_quote: 在北美洲地区还曾发现铜及铜合金制成的手工艺品，可追溯至公元前 4000 到公元前 1000 年，其中包括工具、武器和其他用具。
+  claim_scope: basic_fact
+  accessed_date: null

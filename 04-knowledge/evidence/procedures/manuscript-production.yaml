@@ -1,0 +1,60 @@
+# 证据表 · manuscript-production
+# 生成：scripts/build_evidence.py（evidence_id / source_id / source_span / original_quote 不要手改）
+# 手填：field =「<字段组>/<项目>」，claim_scope = 五级之一
+# 空 field 或空 claim_scope 视为未登记，check_evidence.py 报 E。
+schema_version: 1
+kind: evidence-table
+ku_id: procedures/manuscript-production.md
+ku_type: procedure
+doc_id: ch04-medieval-islamic
+independence_group: book_ch04-medieval-islamic
+evidence:
+- evidence_id: evd-manuscript-production-001
+  field: 基本信息/场所
+  source_id: ch04-medieval-islamic
+  source_span: L116
+  original_quote: 公元初年（Christian era），大部分书籍在修道院的写作室或缮写室（scriptoria）中制作，那里有人员的基本分工。
+  claim_scope: basic_fact
+  accessed_date: null
+- evidence_id: evd-manuscript-production-002
+  field: 参与角色/抄写员
+  source_id: ch04-medieval-islamic
+  source_span: L116
+  original_quote: 除了抄写员——花费大量时间按照预定格式制作手写文本的修士和修女，饰稿员或插图师负责绘制装饰和文本配图。
+  claim_scope: source_claim
+  accessed_date: null
+- evidence_id: evd-manuscript-production-003
+  field: 参与角色/作家（scrittore）
+  source_id: ch04-medieval-islamic
+  source_span: L116
+  original_quote: 另外，第三类工种——作家（scrittore），兼有编辑和书稿制作负责人的职责。
+  claim_scope: source_claim
+  accessed_date: null
+- evidence_id: evd-manuscript-production-004
+  field: 步骤/一
+  source_id: ch04-medieval-islamic
+  source_span: L116
+  original_quote: 作家的另一项任务则是排版及指出哪些地方需要添加配图。
+  claim_scope: source_claim
+  accessed_date: null
+- evidence_id: evd-manuscript-production-005
+  field: 规则与例外/人员变化
+  source_id: ch04-medieval-islamic
+  source_span: L120
+  original_quote: 为了满足人们日益增长的图书需求，修道院的缮写室开始雇佣大批非专业工匠。
+  claim_scope: source_claim
+  accessed_date: null
+- evidence_id: evd-manuscript-production-006
+  field: 规则与例外/流动
+  source_id: ch04-medieval-islamic
+  source_span: L120
+  original_quote: 他们中某些人辗转于各修道院之间，这主要取决于在哪能找到工作。
+  claim_scope: source_claim
+  accessed_date: null
+- evidence_id: evd-manuscript-production-007
+  field: 规则与例外/性别
+  source_id: ch04-medieval-islamic
+  source_span: L120
+  original_quote: 中世纪晚期，女性以作者、抄写员、艺术家或赞助人的身份参与到图书的编撰过程中。
+  claim_scope: source_claim
+  accessed_date: null

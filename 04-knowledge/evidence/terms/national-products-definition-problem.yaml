@@ -1,0 +1,25 @@
+# 证据表 · national-products-definition-problem
+# 生成：scripts/build_evidence.py（evidence_id / source_id / source_span / original_quote 不要手改）
+# 手填：field =「<字段组>/<项目>」，claim_scope = 五级之一
+# 空 field 或空 claim_scope 视为未登记，check_evidence.py 报 E。
+schema_version: 1
+kind: evidence-table
+ku_id: terms/national-products-definition-problem.md
+ku_type: term
+doc_id: ch35-asia-china-siam
+independence_group: book_ch35-asia-china-siam
+evidence:
+- evidence_id: evd-national-products-definition-problem-001
+  field: 创作过程/浪潮
+  source_id: ch35-asia-china-siam
+  source_span: L117
+  original_quote: 针对 “二十一条” 而掀起的抵制日货浪潮也推动了中华国货维持会与其他相关组织的工作，其中主要的问题在于国货究竟是什么，这是因为当时仍有一些使用海外原料及技术生产的商品被称为国货，同时还有一些国外生产商有时模仿中国的技术将产品伪装为国货。
+  claim_scope: basic_fact
+  accessed_date: null
+- evidence_id: evd-national-products-definition-problem-002
+  field: 创作过程/混淆
+  source_id: ch35-asia-china-siam
+  source_span: L117
+  original_quote: 其中主要的问题在于国货究竟是什么，这是因为当时仍有一些使用海外原料及技术生产的商品被称为国货，同时还有一些国外生产商有时模仿中国的技术将产品伪装为国货。
+  claim_scope: basic_fact
+  accessed_date: null

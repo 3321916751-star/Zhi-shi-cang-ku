@@ -1,0 +1,39 @@
+# 证据表 · herbert-read
+# 生成：scripts/build_evidence.py（evidence_id / source_id / source_span / original_quote 不要手改）
+# 手填：field =「<字段组>/<项目>」，claim_scope = 五级之一
+# 空 field 或空 claim_scope 视为未登记，check_evidence.py 报 E。
+schema_version: 1
+kind: evidence-table
+ku_id: persons/herbert-read.md
+ku_type: person
+doc_id: ch23-britain
+independence_group: book_ch23-britain
+evidence:
+- evidence_id: evd-herbert-read-001
+  field: 评价与研究/定位
+  source_id: ch23-britain
+  source_span: L194
+  original_quote: 诗人与艺术评论家赫伯特·里德（1893—1968）是机器美学最热情的支持者。
+  claim_scope: basic_fact
+  accessed_date: null
+- evidence_id: evd-herbert-read-002
+  field: 创作过程/主张
+  source_id: ch23-britain
+  source_span: L194
+  original_quote: 1934年，他在《艺术与工业》这本书中说，抽象艺术家是机器产品最好的设计灵感之源。
+  claim_scope: basic_fact
+  accessed_date: null
+- evidence_id: evd-herbert-read-003
+  field: 创作过程/工厂
+  source_id: ch23-britain
+  source_span: L194
+  original_quote: 他坚定地认为工厂必须调适自身以与抽象艺术家保持理念上的一致，反之亦然。
+  claim_scope: basic_fact
+  accessed_date: null
+- evidence_id: evd-herbert-read-004
+  field: 创作过程/行动
+  source_id: ch23-britain
+  source_span: L194
+  original_quote: 带着对包豪斯的赞赏，他积极促进沃尔特·格罗皮乌斯与其他几个包豪斯成员移民到英国来。
+  claim_scope: basic_fact
+  accessed_date: null

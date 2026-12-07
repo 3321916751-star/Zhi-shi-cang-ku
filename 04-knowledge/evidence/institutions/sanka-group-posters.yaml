@@ -1,0 +1,39 @@
+# 证据表 · sanka-group-posters
+# 生成：scripts/build_evidence.py（evidence_id / source_id / source_span / original_quote 不要手改）
+# 手填：field =「<字段组>/<项目>」，claim_scope = 五级之一
+# 空 field 或空 claim_scope 视为未登记，check_evidence.py 报 E。
+schema_version: 1
+kind: evidence-table
+ku_id: institutions/sanka-group-posters.md
+ku_type: institution
+doc_id: ch36-asia-japan
+independence_group: book_ch36-asia-japan
+evidence:
+- evidence_id: evd-sanka-group-posters-001
+  field: 创作过程/海报
+  source_id: ch36-asia-japan
+  source_span: L368
+  original_quote: 三卡（Sanka）艺术小组为展会设计的海报和实验戏剧传达了一种实验感，具有他们所宣传的活动特点。
+  claim_scope: basic_fact
+  accessed_date: null
+- evidence_id: evd-sanka-group-posters-002
+  field: 创作过程/村山
+  source_id: ch36-asia-japan
+  source_span: L368
+  original_quote: 例如，1925年，村山为三卡展设计海报结合了象征性的元素、抽象的形式和紧凑的字体，使人想起了俄罗斯结构主义艺术家的设计。
+  claim_scope: basic_fact
+  accessed_date: null
+- evidence_id: evd-sanka-group-posters-003
+  field: 创作过程/柳濑
+  source_id: ch36-asia-japan
+  source_span: L368
+  original_quote: 1924年，柳濑正梦在为三卡戏剧小组设计的海报中结合了达达主义和结构主义元素，同时也混合了罗马字体、日文字体以及抽象字体元素，与1923年特奥·凡·杜斯伯格（Theo Van Doesburg）的达达主义表演海报和1924年埃尔·利西茨基为汉诺威市的莫兹展的海报一样充满复杂性。
+  claim_scope: basic_fact
+  accessed_date: null
+- evidence_id: evd-sanka-group-posters-004
+  field: 创作过程/原创
+  source_id: ch36-asia-japan
+  source_span: L368
+  original_quote: 事实上，日本前卫派艺术家设计的达达主义或结构主义风格海报并非来源于西方的模范作品，而是完完全全地原创日本视觉文化。
+  claim_scope: basic_fact
+  accessed_date: null

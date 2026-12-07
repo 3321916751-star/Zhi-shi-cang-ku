@@ -1,0 +1,25 @@
+# 证据表 · der-kuckuck
+# 生成：scripts/build_evidence.py（evidence_id / source_id / source_span / original_quote 不要手改）
+# 手填：field =「<字段组>/<项目>」，claim_scope = 五级之一
+# 空 field 或空 claim_scope 视为未登记，check_evidence.py 报 E。
+schema_version: 1
+kind: evidence-table
+ku_id: publications/der-kuckuck.md
+ku_type: publication
+doc_id: ch25-central-eastern-europe
+independence_group: book_ch25-central-eastern-europe
+evidence:
+- evidence_id: evd-der-kuckuck-001
+  field: 基本信息/性质
+  source_id: ch25-central-eastern-europe
+  source_span: L502
+  original_quote: 这种文化的重要组成部分包括许多出版物，如一些日报、期刊和书籍。
+  claim_scope: basic_fact
+  accessed_date: null
+- evidence_id: evd-der-kuckuck-002
+  field: 创作过程/编排
+  source_id: ch25-central-eastern-europe
+  source_span: L502
+  original_quote: 《大杜鹃》（Der Kuckuck）是画报杂志之一，它参考德国摄影周刊《工作者报纸》（Arbeiter Illustrierter Zeitung）进行编排，经常鼓励工人摄影师进行奥地利的运动。
+  claim_scope: basic_fact
+  accessed_date: null

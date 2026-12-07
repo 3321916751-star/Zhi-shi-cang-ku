@@ -1,0 +1,18 @@
+# 证据表 · achimota-art-school
+# 生成：scripts/build_evidence.py（evidence_id / source_id / source_span / original_quote 不要手改）
+# 手填：field =「<字段组>/<项目>」，claim_scope = 五级之一
+# 空 field 或空 claim_scope 视为未登记，check_evidence.py 报 E。
+schema_version: 1
+kind: evidence-table
+ku_id: institutions/achimota-art-school.md
+ku_type: institution
+doc_id: ch33-africa
+independence_group: book_ch33-africa
+evidence:
+- evidence_id: evd-achimota-art-school-001
+  field: 创作过程/扩展
+  source_id: ch33-africa
+  source_span: L103
+  original_quote: 成立后不久，阿奇莫塔学院（Achimota College）的教学内容扩展到其他领域，1939年开设了艺术学校。
+  claim_scope: basic_fact
+  accessed_date: null

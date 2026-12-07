@@ -1,0 +1,39 @@
+# 证据表 · asahi-shiroba-small-magazines
+# 生成：scripts/build_evidence.py（evidence_id / source_id / source_span / original_quote 不要手改）
+# 手填：field =「<字段组>/<项目>」，claim_scope = 五级之一
+# 空 field 或空 claim_scope 视为未登记，check_evidence.py 报 E。
+schema_version: 1
+kind: evidence-table
+ku_id: publications/asahi-shiroba-small-magazines.md
+ku_type: publication
+doc_id: ch36-asia-japan
+independence_group: book_ch36-asia-japan
+evidence:
+- evidence_id: evd-asahi-shiroba-small-magazines-001
+  field: 创作过程/模范
+  source_id: ch36-asia-japan
+  source_span: L214
+  original_quote: 20世纪初，新的平面设计风格的主要模范为《晨星》和《白桦》等小杂志。
+  claim_scope: basic_fact
+  accessed_date: null
+- evidence_id: evd-asahi-shiroba-small-magazines-002
+  field: 创作过程/封面
+  source_id: ch36-asia-japan
+  source_span: L214
+  original_quote: 虽然它们并没有独树一帜的固定版面，但是其封面多以画家和版画家的作品为特色，很大程度上利用了新艺术、表现主义和其他西方运动的视觉技术。
+  claim_scope: basic_fact
+  accessed_date: null
+- evidence_id: evd-asahi-shiroba-small-magazines-003
+  field: 创作过程/穆夏
+  source_id: ch36-asia-japan
+  source_span: L214
+  original_quote: 1900年到1908年《晨星》创立到结束期间，艺术家藤岛武二（Fujishima Takeji, 1867—1943）为其设计的封面表明了他对阿尔丰斯·穆夏以及其他西方艺术家的借鉴。
+  claim_scope: basic_fact
+  accessed_date: null
+- evidence_id: evd-asahi-shiroba-small-magazines-004
+  field: 创作过程/白桦
+  source_id: ch36-asia-japan
+  source_span: L214
+  original_quote: 为《白桦》设计封面的艺术家们开始在1910年发布出版物，包括英国的陶艺家伯纳德·里奇，他的平面设计作品彰显着一种艺术与工艺的美感，而非新艺术。
+  claim_scope: basic_fact
+  accessed_date: null

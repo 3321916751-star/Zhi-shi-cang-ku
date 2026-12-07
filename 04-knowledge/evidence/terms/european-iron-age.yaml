@@ -1,0 +1,46 @@
+# 证据表 · european-iron-age
+# 生成：scripts/build_evidence.py（evidence_id / source_id / source_span / original_quote 不要手改）
+# 手填：field =「<字段组>/<项目>」，claim_scope = 五级之一
+# 空 field 或空 claim_scope 视为未登记，check_evidence.py 报 E。
+schema_version: 1
+kind: evidence-table
+ku_id: terms/european-iron-age.md
+ku_type: term
+doc_id: ch03-classical-byzantine
+independence_group: book_ch03-classical-byzantine
+evidence:
+- evidence_id: evd-european-iron-age-001
+  field: 基本信息/铁器进入
+  source_id: ch03-classical-byzantine
+  source_span: L20
+  original_quote: 而铁器在公元前11世纪到公元8世纪之间才逐渐被引入欧洲。
+  claim_scope: basic_fact
+  accessed_date: null
+- evidence_id: evd-european-iron-age-002
+  field: 基本信息/分期依据
+  source_id: ch03-classical-byzantine
+  source_span: L154
+  original_quote: 考古学家发现某些出土工艺品材质同罗马后期工艺品的材质有所区别，因此他们把欧洲铁器时代划分为前罗马时期和罗马时期。
+  claim_scope: basic_fact
+  accessed_date: null
+- evidence_id: evd-european-iron-age-003
+  field: 释义/5世纪时的范围
+  source_id: ch03-classical-byzantine
+  source_span: L158
+  original_quote: 5世纪罗马衰落之时，铁制品使用范围已经扩展至欧洲大部分地区，西至现今的法国、西班牙和葡萄牙地区，东至匈牙利、斯洛文尼亚及克罗地亚，北至斯堪的纳维亚半岛和英国。
+  claim_scope: basic_fact
+  accessed_date: null
+- evidence_id: evd-european-iron-age-004
+  field: 释义/罗马时期（地域义）
+  source_id: ch03-classical-byzantine
+  source_span: L158
+  original_quote: 罗马铁器时代特指斯堪的纳维亚半岛、德国北部及荷兰，这反映了罗马帝国对日耳曼部族的影响。
+  claim_scope: basic_fact
+  accessed_date: null
+- evidence_id: evd-european-iron-age-005
+  field: 来源实例/北欧物质文化
+  source_id: ch03-classical-byzantine
+  source_span: L158
+  original_quote: 尽管斯堪的纳维亚人制造铁制工具，但也制造铜制品，并逐步形成了一种描绘动物四肢缠绕在一起的复杂装饰风格。
+  claim_scope: basic_fact
+  accessed_date: null

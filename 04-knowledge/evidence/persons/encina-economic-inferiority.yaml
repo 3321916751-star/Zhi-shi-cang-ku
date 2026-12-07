@@ -1,0 +1,39 @@
+# 证据表 · encina-economic-inferiority
+# 生成：scripts/build_evidence.py（evidence_id / source_id / source_span / original_quote 不要手改）
+# 手填：field =「<字段组>/<项目>」，claim_scope = 五级之一
+# 空 field 或空 claim_scope 视为未登记，check_evidence.py 报 E。
+schema_version: 1
+kind: evidence-table
+ku_id: persons/encina-economic-inferiority.md
+ku_type: person
+doc_id: ch30-latin-america-south
+independence_group: book_ch30-latin-america-south
+evidence:
+- evidence_id: evd-encina-economic-inferiority-001
+  field: 创作过程/张力
+  source_id: ch30-latin-america-south
+  source_span: L43
+  original_quote: 一战后，美国对智利的投资颇受欢迎，但仍然有一种来自经济民族主义的张力，要抵制外界支配，并呼吁智利开发自己的工业潜力。
+  claim_scope: basic_fact
+  accessed_date: null
+- evidence_id: evd-encina-economic-inferiority-002
+  field: 创作过程/著作
+  source_id: ch30-latin-america-south
+  source_span: L43
+  original_quote: 早在1912年，历史学家和政治理论家弗朗西斯科·安东尼奥·恩西纳（Francisco Antonio Encina）就在他那本开创性的著作《我们的经济劣势，其原因及其后果》（Nuestra Inferioridad Economica, Sus Causas, Sus Consequencias）中很明确地指出，如果智利想要成为一个现代化的国家，它必须发展自己的技术技能和企业精神，尽管这些当时依然主要依赖国外力量。
+  claim_scope: basic_fact
+  accessed_date: null
+- evidence_id: evd-encina-economic-inferiority-003
+  field: 创作过程/增长
+  source_id: ch30-latin-america-south
+  source_span: L43
+  original_quote: 虽然主要依靠矿业和小型企业，国家工业还是得到了稳步增长。
+  claim_scope: basic_fact
+  accessed_date: null
+- evidence_id: evd-encina-economic-inferiority-004
+  field: 创作过程/理解
+  source_id: ch30-latin-america-south
+  source_span: L43
+  original_quote: 但直到20世纪30年代末，政府开展最有野心的计划来刺激国内工业发展时，人们才真正理解上述经验。
+  claim_scope: basic_fact
+  accessed_date: null

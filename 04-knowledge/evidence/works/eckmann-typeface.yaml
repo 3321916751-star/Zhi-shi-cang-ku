@@ -1,0 +1,39 @@
+# 证据表 · eckmann-typeface
+# 生成：scripts/build_evidence.py（evidence_id / source_id / source_span / original_quote 不要手改）
+# 手填：field =「<字段组>/<项目>」，claim_scope = 五级之一
+# 空 field 或空 claim_scope 视为未登记，check_evidence.py 报 E。
+schema_version: 1
+kind: evidence-table
+ku_id: works/eckmann-typeface.md
+ku_type: work
+doc_id: ch12-art-nouveau
+independence_group: book_ch12-art-nouveau
+evidence:
+- evidence_id: evd-eckmann-typeface-001
+  field: 题名/中文名
+  source_id: ch12-art-nouveau
+  source_span: L334
+  original_quote: 1900年，鲁哈德斯铸造厂（Rudhard'sche Foundry）将一种艾克曼字母表铸造成金属字体，被称作艾克曼体（图12.16）。
+  claim_scope: basic_fact
+  accessed_date: null
+- evidence_id: evd-eckmann-typeface-002
+  field: 创作过程/书写
+  source_id: ch12-art-nouveau
+  source_span: L356
+  original_quote: 治·奥理奥勒相似，艾克曼也是用扁形笔写字母，反映出与欧洲其他地方的新艺术的艺术家同样的受到了日本美学的影响。
+  claim_scope: basic_fact
+  accessed_date: null
+- evidence_id: evd-eckmann-typeface-003
+  field: 创作过程/字形
+  source_id: ch12-art-nouveau
+  source_span: L356
+  original_quote: 与奥理奥勒体相似，艾克曼体不是直接从罗马字体中发展出来的，它有一些仍然占据德国印刷主流的德文黑体（Fraktur type）中的不规则和交角因素，也有一些传统罗马字母表中没有的优美笔触。
+  claim_scope: basic_fact
+  accessed_date: null
+- evidence_id: evd-eckmann-typeface-004
+  field: 评价与研究/定位
+  source_id: ch12-art-nouveau
+  source_span: L356
+  original_quote: 尽管艾克曼体相对于正文更适合于书籍、杂志的标题和题头，但它很可能是德国第一种反映出现代感性的字体。
+  claim_scope: source_claim
+  accessed_date: null

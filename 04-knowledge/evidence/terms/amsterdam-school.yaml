@@ -1,0 +1,25 @@
+# 证据表 · amsterdam-school
+# 生成：scripts/build_evidence.py（evidence_id / source_id / source_span / original_quote 不要手改）
+# 手填：field =「<字段组>/<项目>」，claim_scope = 五级之一
+# 空 field 或空 claim_scope 视为未登记，check_evidence.py 报 E。
+schema_version: 1
+kind: evidence-table
+ku_id: terms/amsterdam-school.md
+ku_type: term
+doc_id: ch24-western-southern-europe
+independence_group: book_ch24-western-southern-europe
+evidence:
+- evidence_id: evd-amsterdam-school-001
+  field: 创作过程/立场
+  source_id: ch24-western-southern-europe
+  source_span: L40
+  original_quote: 工艺美术传统对阿姆斯特丹学派（Amsterdam School）的建筑师和设计师们产生了强大的影响，他们反对 H. P. 贝尔拉格（H. P. Berlage）在 20 世纪初提出的理性主义，而更多地使用表现主义和更主观的装饰风格。
+  claim_scope: basic_fact
+  accessed_date: null
+- evidence_id: evd-amsterdam-school-002
+  field: 创作过程/原则
+  source_id: ch24-western-southern-europe
+  source_span: L40
+  original_quote: 建筑师扬·格拉塔（Jan Gratama, 1877—1947）在 1916 年称之为阿姆斯特丹学派的哲学——坚信两项与手工艺运动（Arts and Crafts movement）紧密相关的原则：第一，相信所有建筑和雕塑艺术都可与铁制品和彩色玻璃结合；第二，反对大批量生产。
+  claim_scope: basic_fact
+  accessed_date: null

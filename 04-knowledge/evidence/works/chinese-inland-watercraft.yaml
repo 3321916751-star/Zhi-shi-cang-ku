@@ -1,0 +1,32 @@
+# 证据表 · chinese-inland-watercraft
+# 生成：scripts/build_evidence.py（evidence_id / source_id / source_span / original_quote 不要手改）
+# 手填：field =「<字段组>/<项目>」，claim_scope = 五级之一
+# 空 field 或空 claim_scope 视为未登记，check_evidence.py 报 E。
+schema_version: 1
+kind: evidence-table
+ku_id: works/chinese-inland-watercraft.md
+ku_type: work
+doc_id: ch35-asia-china-siam
+independence_group: book_ch35-asia-china-siam
+evidence:
+- evidence_id: evd-chinese-inland-watercraft-001
+  field: 创作过程/航运
+  source_id: ch35-asia-china-siam
+  source_span: L62
+  original_quote: 大多数的内河航运是由依靠几根桅杆航行的中国产平底帆船或是舢舨来完成，平底船通常由船夫撑篙推进（图 35.02）。
+  claim_scope: basic_fact
+  accessed_date: null
+- evidence_id: evd-chinese-inland-watercraft-002
+  field: 创作过程/生产
+  source_id: ch35-asia-china-siam
+  source_span: L62
+  original_quote: 这些船只都是由中小型工坊按照传统设计形态生产的。
+  claim_scope: basic_fact
+  accessed_date: null
+- evidence_id: evd-chinese-inland-watercraft-003
+  field: 创作过程/汽船
+  source_id: ch35-asia-china-siam
+  source_span: L62
+  original_quote: 1911 年，小型汽船和蒸汽机也开始在中国的水路上运输货物了，但是它们的数量远不及承担着主要国内商贸任务的平底帆船和舢舨。
+  claim_scope: basic_fact
+  accessed_date: null

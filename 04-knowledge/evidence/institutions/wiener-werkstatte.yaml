@@ -1,0 +1,46 @@
+# 证据表 · wiener-werkstatte
+# 生成：scripts/build_evidence.py（evidence_id / source_id / source_span / original_quote 不要手改）
+# 手填：field =「<字段组>/<项目>」，claim_scope = 五级之一
+# 空 field 或空 claim_scope 视为未登记，check_evidence.py 报 E。
+schema_version: 1
+kind: evidence-table
+ku_id: institutions/wiener-werkstatte.md
+ku_type: institution
+doc_id: ch12-art-nouveau
+independence_group: book_ch12-art-nouveau
+evidence:
+- evidence_id: evd-wiener-werkstatte-001
+  field: 题名/中文名
+  source_id: ch12-art-nouveau
+  source_span: L463
+  original_quote: 维纳·昆斯特·艾姆·豪斯（Wiener Kunst im Hause）做的摆设良好的家庭样板间很有可能应该归功于“维也纳工作室”（Wiener Werkstätte）的想法，由霍夫曼和穆萨以及他们的富有顾客弗里茨·威尔恩多佛（Fritz Wärndorfer, 1868—1939年）于1903年创建。
+  claim_scope: basic_fact
+  accessed_date: null
+- evidence_id: evd-wiener-werkstatte-002
+  field: 创作过程/理念
+  source_id: ch12-art-nouveau
+  source_span: L463
+  original_quote: 霍夫曼和穆萨并不反对机器本身，但他们试图保护工匠的范畴而没有像“工作室联合会”指导者所乐于做的那样全面接受机器。
+  claim_scope: source_claim
+  accessed_date: null
+- evidence_id: evd-wiener-werkstatte-003
+  field: 创作过程/理念
+  source_id: ch12-art-nouveau
+  source_span: L463
+  original_quote: 他们也比英国先行者更少谈及为大众生产美，转而专心于为他们的富有客户——不断进取的维也纳文化精英设计优雅的家居物品。
+  claim_scope: source_claim
+  accessed_date: null
+- evidence_id: evd-wiener-werkstatte-004
+  field: 创作过程/规模
+  source_id: ch12-art-nouveau
+  source_span: L473
+  original_quote: 在早期时候，霍夫曼和穆萨是艺术指导，他们一度雇用了大约100名工人，其中包括37名大师，他们决定是否设计并生产自己的作品。
+  claim_scope: basic_fact
+  accessed_date: null
+- evidence_id: evd-wiener-werkstatte-005
+  field: 创作过程/产品
+  source_id: ch12-art-nouveau
+  source_span: L473
+  original_quote: 工 作室的产品包括书籍装帧、纺织品、皮革制品、家具、金属制品、搪瓷、珠宝和服装。
+  claim_scope: basic_fact
+  accessed_date: null

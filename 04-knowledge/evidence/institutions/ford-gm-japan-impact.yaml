@@ -1,0 +1,39 @@
+# 证据表 · ford-gm-japan-impact
+# 生成：scripts/build_evidence.py（evidence_id / source_id / source_span / original_quote 不要手改）
+# 手填：field =「<字段组>/<项目>」，claim_scope = 五级之一
+# 空 field 或空 claim_scope 视为未登记，check_evidence.py 报 E。
+schema_version: 1
+kind: evidence-table
+ku_id: institutions/ford-gm-japan-impact.md
+ku_type: institution
+doc_id: ch36-asia-japan
+independence_group: book_ch36-asia-japan
+evidence:
+- evidence_id: evd-ford-gm-japan-impact-001
+  field: 创作过程/进入
+  source_id: ch36-asia-japan
+  source_span: L170
+  original_quote: 1925年，美国的两大巨头汽车企业福特和通用汽车在日本开办了分公司——日本福特和日本通用汽车。
+  claim_scope: basic_fact
+  accessed_date: null
+- evidence_id: evd-ford-gm-japan-impact-002
+  field: 创作过程/传送带
+  source_id: ch36-asia-japan
+  source_span: L170
+  original_quote: 首先，福特的传送带和批量生产线首次引入日本。
+  claim_scope: basic_fact
+  accessed_date: null
+- evidence_id: evd-ford-gm-japan-impact-003
+  field: 创作过程/零件
+  source_id: ch36-asia-japan
+  source_span: L170
+  original_quote: 日本福特和通用汽车的出现大大地提高了这 些零件产品的质量，包括电池、车轮、玻璃、电线、轮胎和其他橡胶产品，日本也因此建立了质量控制系统并在第二次世界大战后长期居于领先地位。
+  claim_scope: basic_fact
+  accessed_date: null
+- evidence_id: evd-ford-gm-japan-impact-004
+  field: 创作过程/体系
+  source_id: ch36-asia-japan
+  source_span: L170
+  original_quote: 事实上，在美国企业的帮助下，日本建立了包括生产、金融和维修的一套完善体系。
+  claim_scope: basic_fact
+  accessed_date: null

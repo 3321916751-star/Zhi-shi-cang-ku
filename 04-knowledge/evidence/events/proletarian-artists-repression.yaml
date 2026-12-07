@@ -1,0 +1,39 @@
+# 证据表 · proletarian-artists-repression
+# 生成：scripts/build_evidence.py（evidence_id / source_id / source_span / original_quote 不要手改）
+# 手填：field =「<字段组>/<项目>」，claim_scope = 五级之一
+# 空 field 或空 claim_scope 视为未登记，check_evidence.py 报 E。
+schema_version: 1
+kind: evidence-table
+ku_id: events/proletarian-artists-repression.md
+ku_type: event
+doc_id: ch36-asia-japan
+independence_group: book_ch36-asia-japan
+evidence:
+- evidence_id: evd-proletarian-artists-repression-001
+  field: 创作过程/镇压
+  source_id: ch36-asia-japan
+  source_span: L380
+  original_quote: 1928年，日本镇压共产党成员，加强了对与主流政治背道而驰的政治言论的禁止力度并出台了相关法律法规。
+  claim_scope: basic_fact
+  accessed_date: null
+- evidence_id: evd-proletarian-artists-repression-002
+  field: 创作过程/村山
+  source_id: ch36-asia-japan
+  source_span: L380
+  original_quote: 1930年，村山仅仅因为出版了一本无产主义艺术小册子被捕。
+  claim_scope: basic_fact
+  accessed_date: null
+- evidence_id: evd-proletarian-artists-repression-003
+  field: 创作过程/柳濑
+  source_id: ch36-asia-japan
+  source_span: L380
+  original_quote: 柳濑正梦于1932年加入共产党，同年被捕并在监狱中饱受摧残，次年减刑并释放。
+  claim_scope: basic_fact
+  accessed_date: null
+- evidence_id: evd-proletarian-artists-repression-004
+  field: 创作过程/后续
+  source_id: ch36-asia-japan
+  source_span: L380
+  original_quote: 释放后，柳濑正梦表现英勇，积极地投身于倡导政治良性运动的洪流中，比如，为不同的出版物绘制日本插画和漫画、担任短期的旅游摄影家。
+  claim_scope: basic_fact
+  accessed_date: null

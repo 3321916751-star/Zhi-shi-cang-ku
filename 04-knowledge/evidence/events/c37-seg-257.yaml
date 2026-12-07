@@ -1,0 +1,25 @@
+# 证据表 · c37-seg-257
+# 生成：scripts/build_evidence.py（evidence_id / source_id / source_span / original_quote 不要手改）
+# 手填：field =「<字段组>/<项目>」，claim_scope = 五级之一
+# 空 field 或空 claim_scope 视为未登记，check_evidence.py 报 E。
+schema_version: 1
+kind: evidence-table
+ku_id: events/c37-seg-257.md
+ku_type: event
+doc_id: ch37-second-world-war
+independence_group: book_ch37-second-world-war
+evidence:
+- evidence_id: evd-c37-seg-257-001
+  field: 创作过程/要点1
+  source_id: ch37-second-world-war
+  source_span: L730
+  original_quote: 新闻部负责的是国内、盟国和中立国家的宣传活动。
+  claim_scope: basic_fact
+  accessed_date: null
+- evidence_id: evd-c37-seg-257-002
+  field: 创作过程/要点2
+  source_id: ch37-second-world-war
+  source_span: L730
+  original_quote: 不同的部门分别针对美国和德国制作不同的宣传材料，其中“国内宣传科”针对英国公众开展了三种类型的宣传活动，分别是促进本国的宣传活动，针对其他政府部门的宣传活动，以及在12个防御地区的宣传活动。
+  claim_scope: basic_fact
+  accessed_date: null

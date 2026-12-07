@@ -1,0 +1,53 @@
+# 证据表 · australian-coach-and-rail
+# 生成：scripts/build_evidence.py（evidence_id / source_id / source_span / original_quote 不要手改）
+# 手填：field =「<字段组>/<项目>」，claim_scope = 五级之一
+# 空 field 或空 claim_scope 视为未登记，check_evidence.py 报 E。
+schema_version: 1
+kind: evidence-table
+ku_id: institutions/australian-coach-and-rail.md
+ku_type: institution
+doc_id: ch14-canada-australia-nz
+independence_group: book_ch14-canada-australia-nz
+evidence:
+- evidence_id: evd-australian-coach-and-rail-001
+  field: 题名/中文名
+  source_id: ch14-canada-australia-nz
+  source_span: L230
+  original_quote: 澳大利亚远离欧洲，这种地理位置对于发展马车制造和铁路车辆行业都是一种优势，使之可以同来自国外的更为昂贵的成品车辆竞争。
+  claim_scope: basic_fact
+  accessed_date: null
+- evidence_id: evd-australian-coach-and-rail-002
+  field: 创作过程/马车
+  source_id: ch14-canada-australia-nz
+  source_span: L230
+  original_quote: 丹尼尔·怀特(Daniel White)专门生产马车，这些车辆工艺优良，装饰精美，有四轮游览轻便马车，也有更为讲究的带篷四轮小马车和维多利
+  claim_scope: basic_fact
+  accessed_date: null
+- evidence_id: evd-australian-coach-and-rail-003
+  field: 创作过程/有轨车辆
+  source_id: ch14-canada-australia-nz
+  source_span: L232
+  original_quote: 这最终成就了阿德莱德所有有轨车辆的本土化生产。
+  claim_scope: basic_fact
+  accessed_date: null
+- evidence_id: evd-australian-coach-and-rail-004
+  field: 创作过程/柯布公司
+  source_id: ch14-canada-australia-nz
+  source_span: L234
+  original_quote: 一些首要的马车公司包括由四名美国企业家在 1853 年建立的柯布有限公司（Cobb & Co.）。
+  claim_scope: basic_fact
+  accessed_date: null
+- evidence_id: evd-australian-coach-and-rail-005
+  field: 创作过程/机车
+  source_id: ch14-canada-australia-nz
+  source_span: L236
+  original_quote: 火车机车的主要生产商是凤凰铸铁厂（Phoenix Foundry），它在1871年从维多利亚铁路公司接到第一份蒸汽火车机车订单，并在两年后发送了他的第一辆机车。
+  claim_scope: basic_fact
+  accessed_date: null
+- evidence_id: evd-australian-coach-and-rail-006
+  field: 创作过程/竞争
+  source_id: ch14-canada-australia-nz
+  source_span: L236
+  original_quote: 凤凰最主要的竞争者是纽波特铁路工厂（Newport Railway Workshops），它于1882年前后在墨尔本附近开
+  claim_scope: basic_fact
+  accessed_date: null

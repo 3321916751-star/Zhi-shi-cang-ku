@@ -1,0 +1,25 @@
+# 证据表 · dutch-functionalism
+# 生成：scripts/build_evidence.py（evidence_id / source_id / source_span / original_quote 不要手改）
+# 手填：field =「<字段组>/<项目>」，claim_scope = 五级之一
+# 空 field 或空 claim_scope 视为未登记，check_evidence.py 报 E。
+schema_version: 1
+kind: evidence-table
+ku_id: terms/dutch-functionalism.md
+ku_type: term
+doc_id: ch24-western-southern-europe
+independence_group: book_ch24-western-southern-europe
+evidence:
+- evidence_id: evd-dutch-functionalism-001
+  field: 创作过程/立场
+  source_id: ch24-western-southern-europe
+  source_span: L122
+  original_quote: 作为对早期运动的回应，荷兰功能主义派反对阿姆斯特丹学派的个人表现和反机械化，同时以比风格派理论家更灵活的方式阐述大规模生产的潜力。
+  claim_scope: basic_fact
+  accessed_date: null
+- evidence_id: evd-dutch-functionalism-002
+  field: 创作过程/组织
+  source_id: ch24-western-southern-europe
+  source_span: L122
+  original_quote: 功能主义派的想法激发了1920年建筑俱乐部“基建”（De Opbouw）的建立，成员包括J. J. P. 奥德（J. J. P. Oud）、L. C. 凡·德·瓦特（L. C. van der Vlugt, 1894—1936）、W. H. 吉斯本（W. H. Gispen, 1890—1981）和马特·斯坦（Mart Stam, 1899—1986）。
+  claim_scope: basic_fact
+  accessed_date: null

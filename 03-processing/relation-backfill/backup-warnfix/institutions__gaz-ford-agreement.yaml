@@ -1,0 +1,46 @@
+# 证据表 · gaz-ford-agreement
+# 生成：scripts/build_evidence.py（evidence_id / source_id / source_span / original_quote 不要手改）
+# 手填：field =「<字段组>/<项目>」，claim_scope = 五级之一
+# 空 field 或空 claim_scope 视为未登记，check_evidence.py 报 E。
+schema_version: 1
+kind: evidence-table
+ku_id: institutions/gaz-ford-agreement.md
+ku_type: institution
+doc_id: ch27-italy-germany-ussr-portugal
+independence_group: book_ch27-italy-germany-ussr-portugal
+evidence:
+- evidence_id: evd-gaz-ford-agreement-001
+  field: 创作过程/协议
+  source_id: ch27-italy-germany-ussr-portugal
+  source_span: L705
+  original_quote: 1929年5月，福特汽车公司与苏联政府签订了一份协议，在下诺夫戈罗德市（Nizhni-Novgorod）创办一家新的汽车制造厂，并派遣一些工程师提供技术支持。
+  claim_scope: basic_fact
+  accessed_date: null
+- evidence_id: evd-gaz-ford-agreement-002
+  field: 创作过程/产品
+  source_id: ch27-italy-germany-ussr-portugal
+  source_span: L705
+  original_quote: 这家以著名苏联作家高尔基命名的工厂被设计为制造福特A型客车的苏联版和一种轻型卡车。
+  claim_scope: basic_fact
+  accessed_date: null
+- evidence_id: evd-gaz-ford-agreement-004
+  field: 创作过程/产品
+  source_id: ch27-italy-germany-ussr-portugal
+  source_span: L705
+  original_quote: 这是一辆A型车，在苏联按照工厂的名字命名为GAZ-A型车。
+  claim_scope: basic_fact
+  accessed_date: null
+- evidence_id: evd-gaz-ford-agreement-005
+  field: 创作过程/产量
+  source_id: ch27-italy-germany-ussr-portugal
+  source_span: L705
+  original_quote: 20世纪30年代末，这家工厂一年能制造8万～9万辆汽车。
+  claim_scope: basic_fact
+  accessed_date: null
+- evidence_id: evd-gaz-ford-agreement-006
+  field: 创作过程/产量
+  source_id: ch27-italy-germany-ussr-portugal
+  source_span: L705
+  original_quote: 它生产的轻型卡车称为GAZ-AA型，直到20世纪50年代一直是这一类型的苏联顶级车型。
+  claim_scope: basic_fact
+  accessed_date: null

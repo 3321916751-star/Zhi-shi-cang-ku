@@ -1,0 +1,32 @@
+# 证据表 · brazil-book-trade
+# 生成：scripts/build_evidence.py（evidence_id / source_id / source_span / original_quote 不要手改）
+# 手填：field =「<字段组>/<项目>」，claim_scope = 五级之一
+# 空 field 或空 claim_scope 视为未登记，check_evidence.py 报 E。
+schema_version: 1
+kind: evidence-table
+ku_id: terms/brazil-book-trade.md
+ku_type: term
+doc_id: ch29-latin-america-caribbean
+independence_group: book_ch29-latin-america-caribbean
+evidence:
+- evidence_id: evd-brazil-book-trade-001
+  field: 创作过程/不发达
+  source_id: ch29-latin-america-caribbean
+  source_span: L557
+  original_quote: 在第一次世界大战结束时，图书交易在巴西仍然没有得到充分的发展。
+  claim_scope: basic_fact
+  accessed_date: null
+- evidence_id: evd-brazil-book-trade-002
+  field: 创作过程/海外
+  source_id: ch29-latin-america-caribbean
+  source_span: L557
+  original_quote: 事实上，一些巴西作者的书是在欧洲出版，然后在国内分销。
+  claim_scope: basic_fact
+  accessed_date: null
+- evidence_id: evd-brazil-book-trade-003
+  field: 创作过程/分销
+  source_id: ch29-latin-america-caribbean
+  source_span: L557
+  original_quote: 因为书店和类似售卖图书的卖场很少，这导致分销成为一件很困难的事。
+  claim_scope: basic_fact
+  accessed_date: null

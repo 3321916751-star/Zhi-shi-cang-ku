@@ -1,0 +1,32 @@
+# 证据表 · auditorium-cave
+# 生成：scripts/build_evidence.py（evidence_id / source_id / source_span / original_quote 不要手改）
+# 手填：field =「<字段组>/<项目>」，claim_scope = 五级之一
+# 空 field 或空 claim_scope 视为未登记，check_evidence.py 报 E。
+schema_version: 1
+kind: evidence-table
+ku_id: places/auditorium-cave.md
+ku_type: place
+doc_id: ch01-prehistory
+independence_group: book_ch01-prehistory
+evidence:
+- evidence_id: evd-auditorium-cave-001
+  field: 历史角色/最古老石刻的候选地
+  source_id: ch01-prehistory
+  source_span: L114
+  original_quote: 许多学者称最古老的岩石文化是中央邦礼堂洞穴（Auditorium Cave state of Madhya Pradesh）的石刻。
+  claim_scope: basic_fact
+  accessed_date: null
+- evidence_id: evd-auditorium-cave-002
+  field: 分期归属/绝对年代
+  source_id: ch01-prehistory
+  source_span: L114
+  original_quote: 他们认为这些石刻至少有290,000年的历史，并推断随着碳年代测定技术的精确化，其历史可能达到700,000年。
+  claim_scope: basic_fact
+  accessed_date: null
+- evidence_id: evd-auditorium-cave-003
+  field: 分期归属/年代争议
+  source_id: ch01-prehistory
+  source_span: L114
+  original_quote: 关于第一个史前岩石艺术的时代和位置，考古学家们仍然有争议。
+  claim_scope: basic_fact
+  accessed_date: null

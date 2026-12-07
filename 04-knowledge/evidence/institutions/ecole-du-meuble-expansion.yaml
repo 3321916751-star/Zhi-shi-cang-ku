@@ -1,0 +1,39 @@
+# 证据表 · ecole-du-meuble-expansion
+# 生成：scripts/build_evidence.py（evidence_id / source_id / source_span / original_quote 不要手改）
+# 手填：field =「<字段组>/<项目>」，claim_scope = 五级之一
+# 空 field 或空 claim_scope 视为未登记，check_evidence.py 报 E。
+schema_version: 1
+kind: evidence-table
+ku_id: institutions/ecole-du-meuble-expansion.md
+ku_type: institution
+doc_id: ch31-commonwealth
+independence_group: book_ch31-commonwealth
+evidence:
+- evidence_id: evd-ecole-du-meuble-expansion-001
+  field: 创作过程/独立
+  source_id: ch31-commonwealth
+  source_span: L51
+  original_quote: 到1935年，家具学院已经逐渐独立，而1937年的省级法律则正式确认了这一点。
+  claim_scope: basic_fact
+  accessed_date: null
+- evidence_id: evd-ecole-du-meuble-expansion-002
+  field: 创作过程/扩张
+  source_id: ch31-commonwealth
+  source_span: L51
+  original_quote: 20世纪30年代该校得以迅速扩张。
+  claim_scope: basic_fact
+  accessed_date: null
+- evidence_id: evd-ecole-du-meuble-expansion-003
+  field: 创作过程/课程
+  source_id: ch31-commonwealth
+  source_span: L51
+  original_quote: 为了增补细木家具课程体系，高夫雷开创了室内装潢和应用艺术课，而这也是当时加拿大唯一的此类课程。
+  claim_scope: basic_fact
+  accessed_date: null
+- evidence_id: evd-ecole-du-meuble-expansion-004
+  field: 创作过程/模板
+  source_id: ch31-commonwealth
+  source_span: L51
+  original_quote: 以布勒学校的一个类似项目为模板，该课程于1935年正式启动。
+  claim_scope: basic_fact
+  accessed_date: null

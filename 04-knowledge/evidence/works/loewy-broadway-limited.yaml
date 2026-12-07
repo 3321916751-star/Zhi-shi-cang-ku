@@ -1,0 +1,32 @@
+# 证据表 · loewy-broadway-limited
+# 生成：scripts/build_evidence.py（evidence_id / source_id / source_span / original_quote 不要手改）
+# 手填：field =「<字段组>/<项目>」，claim_scope = 五级之一
+# 空 field 或空 claim_scope 视为未登记，check_evidence.py 报 E。
+schema_version: 1
+kind: evidence-table
+ku_id: works/loewy-broadway-limited.md
+ku_type: work
+doc_id: ch28-united-states
+independence_group: book_ch28-united-states
+evidence:
+- evidence_id: evd-loewy-broadway-limited-001
+  field: 创作过程/竞争
+  source_id: ch28-united-states
+  source_span: L623
+  original_quote: “20世纪特快列车”于1938年6月6日投入使用，和它的竞争对手，雷蒙德·罗维为宾夕法尼亚铁路设计的“百老汇特快列车”同一天。
+  claim_scope: basic_fact
+  accessed_date: null
+- evidence_id: evd-loewy-broadway-limited-002
+  field: 创作过程/GG-I
+  source_id: ch28-united-states
+  source_span: L623
+  original_quote: 罗维为宾夕法尼亚铁路所做的第一个重要项目是20世纪30年代初重新设计GG-I系列电动机车的原型，他将原来丑陋的造型改为“流线型”造型，具有圆润的轮廓，两侧有曲线的金色装饰条。
+  claim_scope: basic_fact
+  accessed_date: null
+- evidence_id: evd-loewy-broadway-limited-003
+  field: 创作过程/外壳
+  source_id: ch28-united-states
+  source_span: L623
+  original_quote: 罗维提出用降低到机械结构的整体外壳替代了焊接的金属板，这个创意被成功地实现了。
+  claim_scope: basic_fact
+  accessed_date: null

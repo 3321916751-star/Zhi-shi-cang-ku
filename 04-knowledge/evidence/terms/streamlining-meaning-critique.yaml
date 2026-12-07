@@ -1,0 +1,32 @@
+# 证据表 · streamlining-meaning-critique
+# 生成：scripts/build_evidence.py（evidence_id / source_id / source_span / original_quote 不要手改）
+# 手填：field =「<字段组>/<项目>」，claim_scope = 五级之一
+# 空 field 或空 claim_scope 视为未登记，check_evidence.py 报 E。
+schema_version: 1
+kind: evidence-table
+ku_id: terms/streamlining-meaning-critique.md
+ku_type: term
+doc_id: ch28-united-states
+independence_group: book_ch28-united-states
+evidence:
+- evidence_id: evd-streamlining-meaning-critique-001
+  field: 创作过程/脱离
+  source_id: ch28-united-states
+  source_span: L297
+  original_quote: 历史学家杰夫瑞·米克尔写道：“流线型也脱离了它最初的空气动力学的起源，并成为一种标志，象征制造、销售和消费这一整体工业系统的某种效率感。
+  claim_scope: basic_fact
+  accessed_date: null
+- evidence_id: evd-streamlining-meaning-critique-002
+  field: 创作过程/能力
+  source_id: ch28-united-states
+  source_span: L297
+  original_quote: ”流线型还代表美国工业界征服阻碍商品从工厂到消费者的顺畅流动的经济问题的能力。
+  claim_scope: basic_fact
+  accessed_date: null
+- evidence_id: evd-streamlining-meaning-critique-003
+  field: 创作过程/暗示
+  source_id: ch28-united-states
+  source_span: L297
+  original_quote: 正在其最极端的 意义上，正如米克尔所指出的那样，当用于产品风格上时，流线型可能赋予产品现代感，暗示缺乏它的竞争商品的陈旧过时。
+  claim_scope: basic_fact
+  accessed_date: null

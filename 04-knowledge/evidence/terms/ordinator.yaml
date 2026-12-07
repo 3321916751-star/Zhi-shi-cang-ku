@@ -1,0 +1,25 @@
+# 证据表 · ordinator
+# 生成：scripts/build_evidence.py（evidence_id / source_id / source_span / original_quote 不要手改）
+# 手填：field =「<字段组>/<项目>」，claim_scope = 五级之一
+# 空 field 或空 claim_scope 视为未登记，check_evidence.py 报 E。
+schema_version: 1
+kind: evidence-table
+ku_id: terms/ordinator.md
+ku_type: term
+doc_id: ch03-classical-byzantine
+independence_group: book_ch03-classical-byzantine
+evidence:
+- evidence_id: evd-ordinator-001
+  field: 历史用法/字形来源
+  source_id: ch03-classical-byzantine
+  source_span: L122
+  original_quote: 碑文用方形大写字母书写，石匠把这些字母雕刻在石头上。
+  claim_scope: basic_fact
+  accessed_date: null
+- evidence_id: evd-ordinator-002
+  field: 名称/原文名
+  source_id: ch03-classical-byzantine
+  source_span: L122
+  original_quote: 负责文字排布的人员被称为“造字师”（ordinator），他们先用画笔把字母形状画在石头上，之后的工作由石匠接手，最终雕刻成型的字母。
+  claim_scope: entity_identity_only
+  accessed_date: null

@@ -1,0 +1,32 @@
+# 证据表 · new-typography
+# 生成：scripts/build_evidence.py（evidence_id / source_id / source_span / original_quote 不要手改）
+# 手填：field =「<字段组>/<项目>」，claim_scope = 五级之一
+# 空 field 或空 claim_scope 视为未登记，check_evidence.py 报 E。
+schema_version: 1
+kind: evidence-table
+ku_id: terms/new-typography.md
+ku_type: term
+doc_id: ch21-weimar-germany
+independence_group: book_ch21-weimar-germany
+evidence:
+- evidence_id: evd-new-typography-001
+  field: 基本信息/倡导者
+  source_id: ch21-weimar-germany
+  source_span: L505
+  original_quote: 扬·奇肖尔德是“新版式”的主要倡导者，这是现代图像设计的准则所在。
+  claim_scope: basic_fact
+  accessed_date: null
+- evidence_id: evd-new-typography-002
+  field: 创作过程/准则
+  source_id: ch21-weimar-germany
+  source_span: L505
+  original_quote: 奇肖尔德在他的基本排版法则中同时引入了李西茨基和莫霍利·纳吉的思想，这个结论第一次公开于1925年10月出版的德国印刷期刊《版式传播》（Typographic Communication）特刊上，奇肖尔德的十项准则是对莫霍利·纳吉有关于“新版式当有目的”之说发出的回声，在此之外，他还添加了几条特别的规则：禁止使用装饰；所有字体都应无衬线；按照非对称的方式排列。
+  claim_scope: basic_fact
+  accessed_date: null
+- evidence_id: evd-new-typography-003
+  field: 评价与研究/传播
+  source_id: ch21-weimar-germany
+  source_span: L436
+  original_quote: 继莫霍利·纳吉之后，奇肖 尔德认为，照片应当取代绘画，而且无衬线字体应当成为主要的字体形式，在他看来，复古意味的手写字体仍然还是最具商业艺术实践性的。
+  claim_scope: basic_fact
+  accessed_date: null

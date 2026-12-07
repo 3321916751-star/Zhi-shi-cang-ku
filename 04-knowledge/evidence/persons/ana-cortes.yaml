@@ -1,0 +1,46 @@
+# 证据表 · ana-cortes
+# 生成：scripts/build_evidence.py（evidence_id / source_id / source_span / original_quote 不要手改）
+# 手填：field =「<字段组>/<项目>」，claim_scope = 五级之一
+# 空 field 或空 claim_scope 视为未登记，check_evidence.py 报 E。
+schema_version: 1
+kind: evidence-table
+ku_id: persons/ana-cortes.md
+ku_type: person
+doc_id: ch30-latin-america-south
+independence_group: book_ch30-latin-america-south
+evidence:
+- evidence_id: evd-ana-cortes-001
+  field: 创作过程/课程
+  source_id: ch30-latin-america-south
+  source_span: L168
+  original_quote: 20世纪30年代初，智利大学的应用艺术学院推出了一门海报设计的新课程，由画家阿纳·科尔特斯（Ana Cortés, 1895—1998）讲授，她是第一位在智利艺术或应用艺术学校任教的女性。
+  claim_scope: basic_fact
+  accessed_date: null
+- evidence_id: evd-ana-cortes-002
+  field: 创作过程/巴黎
+  source_id: ch30-latin-america-south
+  source_span: L168
+  original_quote: 1925年，科尔特斯曾去往巴黎，与立体主义艺术家安德烈·洛奇（André Lhote）一起学习研究。
+  claim_scope: basic_fact
+  accessed_date: null
+- evidence_id: evd-ana-cortes-003
+  field: 创作过程/拥护
+  source_id: ch30-latin-america-south
+  source_span: L168
+  original_quote: 1928年，她回到智利并成为现代艺术的坚定拥护者。
+  claim_scope: basic_fact
+  accessed_date: null
+- evidence_id: evd-ana-cortes-004
+  field: 创作过程/方法
+  source_id: ch30-latin-america-south
+  source_span: L168
+  original_quote: 在其课程中，科尔特斯引入了一种新的设计方法论，她不仅强调构图的基本要素，而且明确指出海报首先是一种设计，而不是插图。
+  claim_scope: basic_fact
+  accessed_date: null
+- evidence_id: evd-ana-cortes-005
+  field: 创作过程/莫里
+  source_id: ch30-latin-america-south
+  source_span: L168
+  original_quote: 当时，卡米洛·莫里作为大学建筑学院里的绘画教授，也对海报设计感兴趣的学生产生了很深的影响。
+  claim_scope: basic_fact
+  accessed_date: null

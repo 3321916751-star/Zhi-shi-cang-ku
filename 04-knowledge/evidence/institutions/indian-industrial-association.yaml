@@ -1,0 +1,32 @@
+# 证据表 · indian-industrial-association
+# 生成：scripts/build_evidence.py（evidence_id / source_id / source_span / original_quote 不要手改）
+# 手填：field =「<字段组>/<项目>」，claim_scope = 五级之一
+# 空 field 或空 claim_scope 视为未登记，check_evidence.py 报 E。
+schema_version: 1
+kind: evidence-table
+ku_id: institutions/indian-industrial-association.md
+ku_type: institution
+doc_id: ch16-asia-africa-preindustrial
+independence_group: book_ch16-asia-africa-preindustrial
+evidence:
+- evidence_id: evd-indian-industrial-association-001
+  field: 题名/中文名
+  source_id: ch16-asia-africa-preindustrial
+  source_span: L117
+  original_quote: 博斯的倡议引发了1891年工业会议的召开，而这次会议举行的主要的影响是印度工业协会就此成立。
+  claim_scope: basic_fact
+  accessed_date: null
+- evidence_id: evd-indian-industrial-association-002
+  field: 创作过程/讲座
+  source_id: ch16-asia-africa-preindustrial
+  source_span: L117
+  original_quote: 协会负责举办公益讲座，尝试新的工业流程，并通过会展促进工业化进程。
+  claim_scope: basic_fact
+  accessed_date: null
+- evidence_id: evd-indian-industrial-association-003
+  field: 创作过程/衰退
+  source_id: ch16-asia-africa-preindustrial
+  source_span: L117
+  original_quote: 然而到了1905年，协会的重要性减弱了，因为市面上的其他组织也开始讨论类似的问题。
+  claim_scope: basic_fact
+  accessed_date: null

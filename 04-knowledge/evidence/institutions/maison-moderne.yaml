@@ -1,0 +1,32 @@
+# 证据表 · maison-moderne
+# 生成：scripts/build_evidence.py（evidence_id / source_id / source_span / original_quote 不要手改）
+# 手填：field =「<字段组>/<项目>」，claim_scope = 五级之一
+# 空 field 或空 claim_scope 视为未登记，check_evidence.py 报 E。
+schema_version: 1
+kind: evidence-table
+ku_id: institutions/maison-moderne.md
+ku_type: institution
+doc_id: ch12-art-nouveau
+independence_group: book_ch12-art-nouveau
+evidence:
+- evidence_id: evd-maison-moderne-001
+  field: 题名/中文名
+  source_id: ch12-art-nouveau
+  source_span: L160
+  original_quote: 循着宾和慕尼黑联合工作室（United Workshops）的先例，麦耶-格拉非也成立了一个家具工作室作为他零售店的一部分——“现代之家”（La Maison Moderne），其外观是由亨利·凡·德·维尔德用他的抽象线形风格所设计的。
+  claim_scope: basic_fact
+  accessed_date: null
+- evidence_id: evd-maison-moderne-002
+  field: 创作过程/出版
+  source_id: ch12-art-nouveau
+  source_span: L227
+  original_quote: 朱尔斯·麦耶－格拉非把这种字体予以吸收后用在《现代之家》的出版物中，并在 1900 年的巴黎世界博览会上进行了广泛的展出。
+  claim_scope: basic_fact
+  accessed_date: null
+- evidence_id: evd-maison-moderne-003
+  field: 创作过程/海报
+  source_id: ch12-art-nouveau
+  source_span: L219
+  original_quote: 意大利艺术家哀默努尔·奥拉茨（Emmanuel Orazi, 1860—1934年）给麦耶·格拉非的“现代之家”(La Maison Moderne）创作了一幅海报，海报呈现的是一个在一些商店所出售的物品前面有侧面的神秘女人。
+  claim_scope: basic_fact
+  accessed_date: null

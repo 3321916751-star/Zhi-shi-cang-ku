@@ -1,0 +1,32 @@
+# 证据表 · charles-dawson-chicago
+# 生成：scripts/build_evidence.py（evidence_id / source_id / source_span / original_quote 不要手改）
+# 手填：field =「<字段组>/<项目>」，claim_scope = 五级之一
+# 空 field 或空 claim_scope 视为未登记，check_evidence.py 报 E。
+schema_version: 1
+kind: evidence-table
+ku_id: persons/charles-dawson-chicago.md
+ku_type: person
+doc_id: ch28-united-states
+independence_group: book_ch28-united-states
+evidence:
+- evidence_id: evd-charles-dawson-chicago-001
+  field: 基本信息/身份
+  source_id: ch28-united-states
+  source_span: L1072
+  original_quote: 尽管黑人艺术家查尔斯·道森（Charles Dawson, 1889—1940）专注于芝加哥的平面设计，1924年左右他在芝加哥南部建立了设计工作室，但他并不在这个组织中间。
+  claim_scope: basic_fact
+  accessed_date: null
+- evidence_id: evd-charles-dawson-chicago-002
+  field: 创作过程/客户
+  source_id: ch28-united-states
+  source_span: L1072
+  original_quote: 道森的客户是开始并不懂得聘用设计师的黑人商人，道森为许多这样的商人工作，其中包括安妮·马隆（Annie Malone）的波若美容学校，道森为这所学校设计了系列广告，描绘了历史上的各位黑美人；还有马达盖斯寇（Madagasco）护发产品，以及企业家安东尼·奥弗顿（Anthony Overton）拥有的奥弗顿卫生用品公司（Overton Hygienic Company）下的一些企业。
+  claim_scope: basic_fact
+  accessed_date: null
+- evidence_id: evd-charles-dawson-chicago-003
+  field: 创作过程/稀缺
+  source_id: ch28-united-states
+  source_span: L1072
+  original_quote: 道森开始成为一名商业美术家的时候，黑人设计师还很稀少，这种情况直到多年后才有所改变。
+  claim_scope: basic_fact
+  accessed_date: null

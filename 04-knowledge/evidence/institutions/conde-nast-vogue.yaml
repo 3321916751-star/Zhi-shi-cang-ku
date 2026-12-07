@@ -1,0 +1,39 @@
+# 证据表 · conde-nast-vogue
+# 生成：scripts/build_evidence.py（evidence_id / source_id / source_span / original_quote 不要手改）
+# 手填：field =「<字段组>/<项目>」，claim_scope = 五级之一
+# 空 field 或空 claim_scope 视为未登记，check_evidence.py 报 E。
+schema_version: 1
+kind: evidence-table
+ku_id: institutions/conde-nast-vogue.md
+ku_type: institution
+doc_id: ch28-united-states
+independence_group: book_ch28-united-states
+evidence:
+- evidence_id: evd-conde-nast-vogue-001
+  field: 创作过程/帝国
+  source_id: ch28-united-states
+  source_span: L917
+  original_quote: 1909年左右，从《时尚》 杂志起，他开始建立自己的出版帝国，并且后来又增加了《家居与庭院》(House & Garden)和《名利场》杂志。
+  claim_scope: basic_fact
+  accessed_date: null
+- evidence_id: evd-conde-nast-vogue-002
+  field: 创作过程/名利场
+  source_id: ch28-united-states
+  source_span: L917
+  original_quote: 和查尔斯·科恩在广告中所做的相似，他直接从顶级的艺术家和插画师那里订购作品，这些艺术家包括巴勃罗·毕加索、玛丽·洛朗桑、雅各布·埃伯斯坦、爱德华多·贝尼托、洛克威尔·肯特、米格尔·珂佛罗皮斯和吉斯·凡·唐恩。
+  claim_scope: basic_fact
+  accessed_date: null
+- evidence_id: evd-conde-nast-vogue-003
+  field: 创作过程/阿加
+  source_id: ch28-united-states
+  source_span: L921
+  original_quote: 1929年到1943年间，阿加完全改变了《名利场》《时尚》和《家居与庭院》的外观。
+  claim_scope: basic_fact
+  accessed_date: null
+- evidence_id: evd-conde-nast-vogue-004
+  field: 创作过程/阿加
+  source_id: ch28-united-states
+  source_span: L921
+  original_quote: 阿加受到贝尼托重新设计的《时尚》杂志的强烈引导，在《时尚》和《名利场》杂志中使用无衬线字体，大量使用留白，改变标题的形状，采用不对称的布局，增加彩色照片和两页式的摄影跨栏。
+  claim_scope: basic_fact
+  accessed_date: null

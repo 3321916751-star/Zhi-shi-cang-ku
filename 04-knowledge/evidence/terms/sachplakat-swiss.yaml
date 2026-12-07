@@ -1,0 +1,32 @@
+# 证据表 · sachplakat-swiss
+# 生成：scripts/build_evidence.py（evidence_id / source_id / source_span / original_quote 不要手改）
+# 手填：field =「<字段组>/<项目>」，claim_scope = 五级之一
+# 空 field 或空 claim_scope 视为未登记，check_evidence.py 报 E。
+schema_version: 1
+kind: evidence-table
+ku_id: terms/sachplakat-swiss.md
+ku_type: term
+doc_id: ch24-western-southern-europe
+independence_group: book_ch24-western-southern-europe
+evidence:
+- evidence_id: evd-sachplakat-swiss-001
+  field: 创作过程/背景
+  source_id: ch24-western-southern-europe
+  source_span: L492
+  original_quote: 然而，他们坚持传统的叙事形式而没有采用新广告艺术简洁有力的背景。
+  claim_scope: basic_fact
+  accessed_date: null
+- evidence_id: evd-sachplakat-swiss-002
+  field: 创作过程/鲍姆贝格尔
+  source_id: ch24-western-southern-europe
+  source_span: L494
+  original_quote: 奥托·鲍姆贝格尔的一大突破是其1919年为帽商鲍曼（Baumann）设计的海报，这幅海报构图简洁，一顶黑色高顶礼帽置于简单的背景中，下方配以文字。
+  claim_scope: basic_fact
+  accessed_date: null
+- evidence_id: evd-sachplakat-swiss-003
+  field: 创作过程/施特克林
+  source_id: ch24-western-southern-europe
+  source_span: L504
+  original_quote: 他于1927年设计的加巴（Gaba）止咳药海报是德国“sachplakat”海报风格在瑞士最好的作品之一，海报描绘一粒黑色菱形药片正掉入一个蓝色剪影人的嘴巴里（图24.19）。
+  claim_scope: basic_fact
+  accessed_date: null

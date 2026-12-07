@@ -1,0 +1,46 @@
+# 证据表 · anders-beckman
+# 生成：scripts/build_evidence.py（evidence_id / source_id / source_span / original_quote 不要手改）
+# 手填：field =「<字段组>/<项目>」，claim_scope = 五级之一
+# 空 field 或空 claim_scope 视为未登记，check_evidence.py 报 E。
+schema_version: 1
+kind: evidence-table
+ku_id: persons/anders-beckman.md
+ku_type: person
+doc_id: ch26-scandinavia
+independence_group: book_ch26-scandinavia
+evidence:
+- evidence_id: evd-anders-beckman-001
+  field: 基本信息/身份
+  source_id: ch26-scandinavia
+  source_span: L337
+  original_quote: 这也在安德斯·贝克曼（Anders Beckman, 1907—1967）的工作中显而易见，他在20世纪30年代成为现代海报风格的领军人物。
+  claim_scope: basic_fact
+  accessed_date: null
+- evidence_id: evd-anders-beckman-002
+  field: 创作过程/风格
+  source_id: ch26-scandinavia
+  source_span: L337
+  original_quote: 贝克曼选择了很多使用喷枪技术的手绘图片，将其与苍劲的san serif字体结合起来。
+  claim_scope: basic_fact
+  accessed_date: null
+- evidence_id: evd-anders-beckman-003
+  field: 创作过程/客户
+  source_id: ch26-scandinavia
+  source_span: L337
+  original_quote: 贝克曼的一个主要客户是北欧航空SAS的前身AB Aero航空，他为其设计了一系列简明风格的海报。
+  claim_scope: basic_fact
+  accessed_date: null
+- evidence_id: evd-anders-beckman-004
+  field: 创作过程/组织
+  source_id: ch26-scandinavia
+  source_span: L339
+  original_quote: 在1936年他与其他艺术家共同组成瑞典海报艺术家协会，其成员于1937年在艺术画廊现代画廊（Galerie Moderne）展示自己的作品。
+  claim_scope: basic_fact
+  accessed_date: null
+- evidence_id: evd-anders-beckman-005
+  field: 创作过程/学校
+  source_id: ch26-scandinavia
+  source_span: L339
+  original_quote: 校址在一个小公寓里面，但多年来，它为瑞典输送了许多广告和时尚产业优秀设计师。
+  claim_scope: basic_fact
+  accessed_date: null

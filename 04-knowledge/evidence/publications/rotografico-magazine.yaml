@@ -1,0 +1,39 @@
+# 证据表 · rotografico-magazine
+# 生成：scripts/build_evidence.py（evidence_id / source_id / source_span / original_quote 不要手改）
+# 手填：field =「<字段组>/<项目>」，claim_scope = 五级之一
+# 空 field 或空 claim_scope 视为未登记，check_evidence.py 报 E。
+schema_version: 1
+kind: evidence-table
+ku_id: publications/rotografico-magazine.md
+ku_type: publication
+doc_id: ch29-latin-america-caribbean
+independence_group: book_ch29-latin-america-caribbean
+evidence:
+- evidence_id: evd-rotografico-magazine-001
+  field: 创作过程/创办
+  source_id: ch29-latin-america-caribbean
+  source_span: L288
+  original_quote: 《罗托图像》由记者何塞·佩吉·李厄勾（José Pagés Llergo）于1937年创办，他也是画报杂志《今日》（Hoy）的创始人和联合编辑。
+  claim_scope: basic_fact
+  accessed_date: null
+- evidence_id: evd-rotografico-magazine-002
+  field: 创作过程/蓝本
+  source_id: ch29-latin-america-caribbean
+  source_span: L288
+  original_quote: 最有可能是《罗托图像》蓝本的杂志是《生活》杂志，它比《罗托图像》早一年创刊于纽约，但由于李厄勾赋予 了《罗托图像》强烈的革命意义，他也有可能是从苏联构成主义的照片杂志《USSR》中获取了灵感。
+  claim_scope: basic_fact
+  accessed_date: null
+- evidence_id: evd-rotografico-magazine-003
+  field: 创作过程/摄影
+  source_id: ch29-latin-america-caribbean
+  source_span: L290
+  original_quote: 《罗托图像》刊登了不计其数的墨西哥摄影师的作品，他们都是墨西哥极具代表性的杰出艺术家，大大促进了墨西哥新闻摄影文化的发展。
+  claim_scope: basic_fact
+  accessed_date: null
+- evidence_id: evd-rotografico-magazine-004
+  field: 创作过程/停刊
+  source_id: ch29-latin-america-caribbean
+  source_span: L290
+  original_quote: 由于其充满挑衅意味的政治报道，这个杂志只发行了11期，其停刊是由覆盖胡阿斯缇卡（Huasteca）地区的叛乱引起的。
+  claim_scope: basic_fact
+  accessed_date: null

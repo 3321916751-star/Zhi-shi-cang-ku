@@ -1,0 +1,39 @@
+# 证据表 · thomas-day
+# 生成：scripts/build_evidence.py（evidence_id / source_id / source_span / original_quote 不要手改）
+# 手填：field =「<字段组>/<项目>」，claim_scope = 五级之一
+# 空 field 或空 claim_scope 视为未登记，check_evidence.py 报 E。
+schema_version: 1
+kind: evidence-table
+ku_id: persons/thomas-day.md
+ku_type: person
+doc_id: ch13-united-states
+independence_group: book_ch13-united-states
+evidence:
+- evidence_id: evd-thomas-day-001
+  field: 题名/中文名
+  source_id: ch13-united-states
+  source_span: L185
+  original_quote: 这些人中最为突出的是托马斯·戴（Thomas Day，约1801—1861年）。
+  claim_scope: basic_fact
+  accessed_date: null
+- evidence_id: evd-thomas-day-002
+  field: 基本信息/地点
+  source_id: ch13-united-states
+  source_span: L185
+  original_quote: 他是一位获得自由的黑人，于19世纪20年代中叶至60年代在北卡罗来纳州南部城市密尔顿经营一家家具企业。
+  claim_scope: basic_fact
+  accessed_date: null
+- evidence_id: evd-thomas-day-003
+  field: 创作过程/产品
+  source_id: ch13-united-states
+  source_span: L185
+  original_quote: 戴设计了全套的家具，包括椅子、长靠椅、桌子、床以及富有客户用的梳妆台。
+  claim_scope: basic_fact
+  accessed_date: null
+- evidence_id: evd-thomas-day-004
+  field: 创作过程/风格
+  source_id: ch13-united-states
+  source_span: L185
+  original_quote: 尽管学者们还没有在戴的作品中看出特定的非洲美学，但它们还是具有激越的曲线和华饰，这种特征在栏杆的球形把手和窗框以及常规的家具上都有非常显著的体现（图13.08）。
+  claim_scope: basic_fact
+  accessed_date: null

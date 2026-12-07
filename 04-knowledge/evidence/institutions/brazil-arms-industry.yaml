@@ -1,0 +1,25 @@
+# 证据表 · brazil-arms-industry
+# 生成：scripts/build_evidence.py（evidence_id / source_id / source_span / original_quote 不要手改）
+# 手填：field =「<字段组>/<项目>」，claim_scope = 五级之一
+# 空 field 或空 claim_scope 视为未登记，check_evidence.py 报 E。
+schema_version: 1
+kind: evidence-table
+ku_id: institutions/brazil-arms-industry.md
+ku_type: institution
+doc_id: ch29-latin-america-caribbean
+independence_group: book_ch29-latin-america-caribbean
+evidence:
+- evidence_id: evd-brazil-arms-industry-001
+  field: 创作过程/例外
+  source_id: ch29-latin-america-caribbean
+  source_span: L16
+  original_quote: 在上述有限的地方制造业里，武器制造是个例外，它们通常是由国家军械库制造的。
+  claim_scope: basic_fact
+  accessed_date: null
+- evidence_id: evd-brazil-arms-industry-002
+  field: 创作过程/扩张
+  source_id: ch29-latin-america-caribbean
+  source_span: L16
+  original_quote: 在20世纪30年代末的瓦加斯独裁时期，巴西的武器制造得以扩张，甚至发展出了当时拉丁美洲唯一的本土飞机工业。
+  claim_scope: basic_fact
+  accessed_date: null

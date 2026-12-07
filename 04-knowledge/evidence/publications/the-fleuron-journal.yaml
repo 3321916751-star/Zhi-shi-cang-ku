@@ -1,0 +1,25 @@
+# 证据表 · the-fleuron-journal
+# 生成：scripts/build_evidence.py（evidence_id / source_id / source_span / original_quote 不要手改）
+# 手填：field =「<字段组>/<项目>」，claim_scope = 五级之一
+# 空 field 或空 claim_scope 视为未登记，check_evidence.py 报 E。
+schema_version: 1
+kind: evidence-table
+ku_id: publications/the-fleuron-journal.md
+ku_type: publication
+doc_id: ch23-britain
+independence_group: book_ch23-britain
+evidence:
+- evidence_id: evd-the-fleuron-journal-001
+  field: 基本信息/创刊
+  source_id: ch23-britain
+  source_span: L345
+  original_quote: 1923年，他和奥利弗·西蒙开始了一项在印刷方面的奢侈工作，即发行杂志《装饰》（The Fleuron）。
+  claim_scope: basic_fact
+  accessed_date: null
+- evidence_id: evd-the-fleuron-journal-002
+  field: 基本信息/停刊
+  source_id: ch23-britain
+  source_span: L345
+  original_quote: 这本杂志发表了相当多学者的文章，一直到它在1930年停止运营。
+  claim_scope: basic_fact
+  accessed_date: null

@@ -1,0 +1,25 @@
+# 证据表 · gao-qifeng-cover-design
+# 生成：scripts/build_evidence.py（evidence_id / source_id / source_span / original_quote 不要手改）
+# 手填：field =「<字段组>/<项目>」，claim_scope = 五级之一
+# 空 field 或空 claim_scope 视为未登记，check_evidence.py 报 E。
+schema_version: 1
+kind: evidence-table
+ku_id: persons/gao-qifeng-cover-design.md
+ku_type: person
+doc_id: ch35-asia-china-siam
+independence_group: book_ch35-asia-china-siam
+evidence:
+- evidence_id: evd-gao-qifeng-cover-design-001
+  field: 创作过程/封面
+  source_id: ch35-asia-china-siam
+  source_span: L223
+  original_quote: 杂志上混合了中西图案风格的彩色印封面当出自高奇峰的笔下，正如历史学家嘉里·沃拉所说，杂志的主旨在于揭示真相，设计者也通过不同的方式加强了这种身份下的视觉效果。
+  claim_scope: basic_fact
+  accessed_date: null
+- evidence_id: evd-gao-qifeng-cover-design-002
+  field: 创作过程/标题
+  source_id: ch35-asia-china-siam
+  source_span: L223
+  original_quote: 杂志的英文标题以变形的罗马字体印制，而封面上常用的“真相”二字则以手写体表现，例如，在第3期杂志的封面上描绘了一位身着礼服的男士，正在书写刊名“真相画报”四个汉字。
+  claim_scope: basic_fact
+  accessed_date: null

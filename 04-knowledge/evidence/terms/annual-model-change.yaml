@@ -1,0 +1,32 @@
+# 证据表 · annual-model-change
+# 生成：scripts/build_evidence.py（evidence_id / source_id / source_span / original_quote 不要手改）
+# 手填：field =「<字段组>/<项目>」，claim_scope = 五级之一
+# 空 field 或空 claim_scope 视为未登记，check_evidence.py 报 E。
+schema_version: 1
+kind: evidence-table
+ku_id: terms/annual-model-change.md
+ku_type: term
+doc_id: ch28-united-states
+independence_group: book_ch28-united-states
+evidence:
+- evidence_id: evd-annual-model-change-001
+  field: 创作过程/非首创
+  source_id: ch28-united-states
+  source_span: L500
+  original_quote: 通用汽车不是第一家开展年度换型的车企。
+  claim_scope: basic_fact
+  accessed_date: null
+- evidence_id: evd-annual-model-change-002
+  field: 创作过程/先例
+  source_id: ch28-united-states
+  source_span: L500
+  original_quote: 一些豪华轿车制造商早在1921年就这么做过，以证明这些汽车高价的合理性。
+  claim_scope: basic_fact
+  accessed_date: null
+- evidence_id: evd-annual-model-change-003
+  field: 创作过程/拓展
+  source_id: ch28-united-states
+  source_span: L500
+  original_quote: 斯隆只是将这种策略拓展到了大众市场。
+  claim_scope: basic_fact
+  accessed_date: null

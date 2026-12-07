@@ -1,0 +1,32 @@
+# 证据表 · vally-wieselthier
+# 生成：scripts/build_evidence.py（evidence_id / source_id / source_span / original_quote 不要手改）
+# 手填：field =「<字段组>/<项目>」，claim_scope = 五级之一
+# 空 field 或空 claim_scope 视为未登记，check_evidence.py 报 E。
+schema_version: 1
+kind: evidence-table
+ku_id: persons/vally-wieselthier.md
+ku_type: person
+doc_id: ch28-united-states
+independence_group: book_ch28-united-states
+evidence:
+- evidence_id: evd-vally-wieselthier-001
+  field: 创作过程/移居
+  source_id: ch28-united-states
+  source_span: L97
+  original_quote: 后来负责“维也纳工作室”的陶瓷车间的维莉·维丝赛尔（Vally Wieselthier, 1895—1945）1929年来到纽约。
+  claim_scope: basic_fact
+  accessed_date: null
+- evidence_id: evd-vally-wieselthier-002
+  field: 创作过程/设计
+  source_id: ch28-united-states
+  source_span: L97
+  original_quote: 她成为了一名职业设计师，设计从陶瓷到玻璃器皿、纺织品和家具等各种家居用品。
+  claim_scope: basic_fact
+  accessed_date: null
+- evidence_id: evd-vally-wieselthier-003
+  field: 创作过程/设计
+  source_id: ch28-united-states
+  source_span: L97
+  original_quote: 她也设计珠宝，还为伊利·雅克·卡恩（Ely Jacques Kahn）的施贵宝大厦（Squibb Building）设计了金属电梯门。
+  claim_scope: basic_fact
+  accessed_date: null

@@ -1,0 +1,32 @@
+# 证据表 · herman-munthe-kaas
+# 生成：scripts/build_evidence.py（evidence_id / source_id / source_span / original_quote 不要手改）
+# 手填：field =「<字段组>/<项目>」，claim_scope = 五级之一
+# 空 field 或空 claim_scope 视为未登记，check_evidence.py 报 E。
+schema_version: 1
+kind: evidence-table
+ku_id: persons/herman-munthe-kaas.md
+ku_type: person
+doc_id: ch26-scandinavia
+independence_group: book_ch26-scandinavia
+evidence:
+- evidence_id: evd-herman-munthe-kaas-001
+  field: 基本信息/身份
+  source_id: ch26-scandinavia
+  source_span: L190
+  original_quote: 与丹麦不同，这种风格在家具中生产要比陶瓷和金属制品生产的情况少得多。
+  claim_scope: basic_fact
+  accessed_date: null
+- evidence_id: evd-herman-munthe-kaas-002
+  field: 创作过程/F-17椅
+  source_id: ch26-scandinavia
+  source_span: L190
+  original_quote: 赫曼·蒙西-卡斯（Herman Munthe-Kaas, 1890—1977）是家具设计师中的一个例外，由他设计的被称为“F-17”的悬臂式管状钢扶手椅（1929）沿用马塞尔·布鲁尔（Marcel Breuer）设计的切斯卡椅（Cesca, 1928）的基本框架。
+  claim_scope: basic_fact
+  accessed_date: null
+- evidence_id: evd-herman-munthe-kaas-003
+  field: 创作过程/改良
+  source_id: ch26-scandinavia
+  source_span: L190
+  original_quote: 蒙西·卡斯为其添加了一个更柔软的座椅和由织物包裹的背部支撑，并保留了布鲁尔的木扶手部分。
+  claim_scope: basic_fact
+  accessed_date: null

@@ -1,0 +1,18 @@
+# 证据表 · maschinengewehr-08
+# 生成：scripts/build_evidence.py（evidence_id / source_id / source_span / original_quote 不要手改）
+# 手填：field =「<字段组>/<项目>」，claim_scope = 五级之一
+# 空 field 或空 claim_scope 视为未登记，check_evidence.py 报 E。
+schema_version: 1
+kind: evidence-table
+ku_id: works/maschinengewehr-08.md
+ku_type: work
+doc_id: ch19-first-world-war
+independence_group: book_ch19-first-world-war
+evidence:
+- evidence_id: evd-maschinengewehr-08-001
+  field: 基本信息/类型
+  source_id: ch19-first-world-war
+  source_span: L15
+  original_quote: 德国生产的马克沁机枪的一个型号被称为“机枪08”（Maschinengewehr 08），这几乎是对之前武器的直接复制。
+  claim_scope: basic_fact
+  accessed_date: null

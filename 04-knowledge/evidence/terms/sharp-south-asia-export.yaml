@@ -1,0 +1,25 @@
+# 证据表 · sharp-south-asia-export
+# 生成：scripts/build_evidence.py（evidence_id / source_id / source_span / original_quote 不要手改）
+# 手填：field =「<字段组>/<项目>」，claim_scope = 五级之一
+# 空 field 或空 claim_scope 视为未登记，check_evidence.py 报 E。
+schema_version: 1
+kind: evidence-table
+ku_id: terms/sharp-south-asia-export.md
+ku_type: term
+doc_id: ch36-asia-japan
+independence_group: book_ch36-asia-japan
+evidence:
+- evidence_id: evd-sharp-south-asia-export-001
+  field: 创作过程/开拓
+  source_id: ch36-asia-japan
+  source_span: L118
+  original_quote: 自 1933 年起，早川德次便开始着手开拓其南亚收音机市场，成为了日本成功批量生产出口产品的中型企业之一。
+  claim_scope: basic_fact
+  accessed_date: null
+- evidence_id: evd-sharp-south-asia-export-002
+  field: 创作过程/意义
+  source_id: ch36-asia-japan
+  source_span: L118
+  original_quote: 尽管收音机并未对日本生活方式改善的计划有直接影响，但是它是日本现代化进程的重要组成部分。
+  claim_scope: basic_fact
+  accessed_date: null

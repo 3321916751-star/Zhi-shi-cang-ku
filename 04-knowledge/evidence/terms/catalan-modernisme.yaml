@@ -1,0 +1,32 @@
+# 证据表 · catalan-modernisme
+# 生成：scripts/build_evidence.py（evidence_id / source_id / source_span / original_quote 不要手改）
+# 手填：field =「<字段组>/<项目>」，claim_scope = 五级之一
+# 空 field 或空 claim_scope 视为未登记，check_evidence.py 报 E。
+schema_version: 1
+kind: evidence-table
+ku_id: terms/catalan-modernisme.md
+ku_type: term
+doc_id: ch24-western-southern-europe
+independence_group: book_ch24-western-southern-europe
+evidence:
+- evidence_id: evd-catalan-modernisme-001
+  field: 基本信息/时期
+  source_id: ch24-western-southern-europe
+  source_span: L679
+  original_quote: 19世纪末期，加泰罗尼亚的建筑和装饰艺术领域经历了一次文艺复兴。
+  claim_scope: basic_fact
+  accessed_date: null
+- evidence_id: evd-catalan-modernisme-002
+  field: 创作过程/代表
+  source_id: ch24-western-southern-europe
+  source_span: L679
+  original_quote: 安东尼·高迪（Antoni Gaudi）、圣路易斯·多梅内克·多明尼克（Lluís Domènechy Montener）和何塞普·普格·卡特费茨（Josep Puig y Catafalch）富有表现力的建筑、家具设计以及城市规划设计都是这场现代主义运动的一部分。
+  claim_scope: basic_fact
+  accessed_date: null
+- evidence_id: evd-catalan-modernisme-003
+  field: 创作过程/赞助
+  source_id: ch24-western-southern-europe
+  source_span: L679
+  original_quote: 欧塞比·桂尔（Eusebi Güell）和其他开明的工业家以及具有优良品味的新兴中产阶级（见第12章）共同支持、赞助了这次复兴。
+  claim_scope: basic_fact
+  accessed_date: null

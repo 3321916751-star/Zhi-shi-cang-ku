@@ -1,0 +1,32 @@
+# 证据表 · favrile-glass
+# 生成：scripts/build_evidence.py（evidence_id / source_id / source_span / original_quote 不要手改）
+# 手填：field =「<字段组>/<项目>」，claim_scope = 五级之一
+# 空 field 或空 claim_scope 视为未登记，check_evidence.py 报 E。
+schema_version: 1
+kind: evidence-table
+ku_id: terms/favrile-glass.md
+ku_type: term
+doc_id: ch12-art-nouveau
+independence_group: book_ch12-art-nouveau
+evidence:
+- evidence_id: evd-favrile-glass-001
+  field: 题名/中文名
+  source_id: ch12-art-nouveau
+  source_span: L665
+  original_quote: 受1893年哥伦比亚世纪博览会上他自己玻璃设计的成功的鼓励，蒂芙尼开始生产他命名为“法夫赖尔玻璃”（favrile glass）的吹制玻璃产品。
+  claim_scope: basic_fact
+  accessed_date: null
+- evidence_id: evd-favrile-glass-002
+  field: 创作过程/展示
+  source_id: ch12-art-nouveau
+  source_span: L665
+  original_quote: 就是这件产品被他在1895年展示在宾的“新艺术之家”店里。
+  claim_scope: basic_fact
+  accessed_date: null
+- evidence_id: evd-favrile-glass-003
+  field: 创作过程/图案
+  source_id: ch12-art-nouveau
+  source_span: L665
+  original_quote: 这在他的花型法夫赖尔玻璃花瓶、有着蝴蝶设计的釉彩盒子和有着铅釉的法夫赖尔玻璃灯罩的色彩丰富的台灯上体现得很明显。
+  claim_scope: basic_fact
+  accessed_date: null

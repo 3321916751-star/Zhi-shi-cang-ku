@@ -1,0 +1,25 @@
+# 证据表 · gabriel-desire-laverdant
+# 生成：scripts/build_evidence.py（evidence_id / source_id / source_span / original_quote 不要手改）
+# 手填：field =「<字段组>/<项目>」，claim_scope = 五级之一
+# 空 field 或空 claim_scope 视为未登记，check_evidence.py 报 E。
+schema_version: 1
+kind: evidence-table
+ku_id: persons/gabriel-desire-laverdant.md
+ku_type: person
+doc_id: ch18-avant-garde
+independence_group: book_ch18-avant-garde
+evidence:
+- evidence_id: evd-gabriel-desire-laverdant-001
+  field: 创作过程/论文主题
+  source_id: ch18-avant-garde
+  source_span: L7
+  original_quote: 1845年，一个叫加布里埃尔·德西雷·拉夫丹（Gabriel Désiré Laverdant）的法国人，写了一篇关于艺术使命的论文，意在说明最前卫的社会潮流，他声称艺术家的地位应在社会的前列。
+  claim_scope: basic_fact
+  accessed_date: null
+- evidence_id: evd-gabriel-desire-laverdant-002
+  field: 评价与研究/定位
+  source_id: ch18-avant-garde
+  source_span: L7
+  original_quote: 然而，他们把更多的精力放在了语言创新、图像和形式创作，而不是像加布里埃尔·德西雷·拉夫丹预感的那样，思考人文学科未来的出路。
+  claim_scope: basic_fact
+  accessed_date: null

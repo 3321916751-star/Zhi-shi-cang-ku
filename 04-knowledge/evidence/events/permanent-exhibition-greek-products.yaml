@@ -1,0 +1,25 @@
+# 证据表 · permanent-exhibition-greek-products
+# 生成：scripts/build_evidence.py（evidence_id / source_id / source_span / original_quote 不要手改）
+# 手填：field =「<字段组>/<项目>」，claim_scope = 五级之一
+# 空 field 或空 claim_scope 视为未登记，check_evidence.py 报 E。
+schema_version: 1
+kind: evidence-table
+ku_id: events/permanent-exhibition-greek-products.md
+ku_type: event
+doc_id: ch24-western-southern-europe
+independence_group: book_ch24-western-southern-europe
+evidence:
+- evidence_id: evd-permanent-exhibition-greek-products-001
+  field: 基本信息/时间
+  source_id: ch24-western-southern-europe
+  source_span: L830
+  original_quote: 政府对国家工业发展也做出了努力，其中就有1922年至1938年间在雅典举办的希腊产品常设展（Permanent Exhibition of Greek Products，图24.32）。
+  claim_scope: basic_fact
+  accessed_date: null
+- evidence_id: evd-permanent-exhibition-greek-products-002
+  field: 创作过程/手段
+  source_id: ch24-western-southern-europe
+  source_span: L830
+  original_quote: 除了这个展览的目录，许多公司还采取了促销技术，如产品目录，从而建立起一个市场，并开始使用工业化国家成功的销售手段。
+  claim_scope: basic_fact
+  accessed_date: null

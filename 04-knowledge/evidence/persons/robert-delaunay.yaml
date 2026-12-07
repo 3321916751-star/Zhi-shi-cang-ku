@@ -1,0 +1,25 @@
+# 证据表 · robert-delaunay
+# 生成：scripts/build_evidence.py（evidence_id / source_id / source_span / original_quote 不要手改）
+# 手填：field =「<字段组>/<项目>」，claim_scope = 五级之一
+# 空 field 或空 claim_scope 视为未登记，check_evidence.py 报 E。
+schema_version: 1
+kind: evidence-table
+ku_id: persons/robert-delaunay.md
+ku_type: person
+doc_id: ch18-avant-garde
+independence_group: book_ch18-avant-garde
+evidence:
+- evidence_id: evd-robert-delaunay-001
+  field: 基本信息/身份
+  source_id: ch18-avant-garde
+  source_span: L101
+  original_quote: 根据阿波利奈尔所说，俄耳甫斯立体主义的领军艺术家是罗伯特·德劳内，他早期的作品参考了埃菲尔铁塔、圣塞维林（Saint Séverin）教堂、橄榄球运动员及法国飞行员布莱里奥。
+  claim_scope: basic_fact
+  accessed_date: null
+- evidence_id: evd-robert-delaunay-002
+  field: 创作过程/后期形式
+  source_id: ch18-avant-garde
+  source_span: L101
+  original_quote: 到1913年，德劳内为了使用彩色的圆圈和其他旋转形状组成的“盘型”素材，放弃了其他所有题材。
+  claim_scope: basic_fact
+  accessed_date: null

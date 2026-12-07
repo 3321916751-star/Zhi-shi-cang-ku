@@ -1,0 +1,39 @@
+# 证据表 · the-studio-journal
+# 生成：scripts/build_evidence.py（evidence_id / source_id / source_span / original_quote 不要手改）
+# 手填：field =「<字段组>/<项目>」，claim_scope = 五级之一
+# 空 field 或空 claim_scope 视为未登记，check_evidence.py 报 E。
+schema_version: 1
+kind: evidence-table
+ku_id: publications/the-studio-journal.md
+ku_type: publication
+doc_id: ch10-arts-crafts
+independence_group: book_ch10-arts-crafts
+evidence:
+- evidence_id: evd-the-studio-journal-001
+  field: 基本信息/性质
+  source_id: ch10-arts-crafts
+  source_span: L381
+  original_quote: 另一个是《工作室》，英国的第一份艺术期刊（图10.16）。
+  claim_scope: basic_fact
+  accessed_date: null
+- evidence_id: evd-the-studio-journal-002
+  field: 基本信息/推动者
+  source_id: ch10-arts-crafts
+  source_span: L381
+  original_quote: 该杂志成立背后的推动力量是查尔斯·霍尔姆（Charles Holme, 1848—1923年）和艺术作家格里森·怀特（Gleeson White, 1851—1898年），艺术工作者协会成员之一，他成为杂志的第一位编辑。
+  claim_scope: basic_fact
+  accessed_date: null
+- evidence_id: evd-the-studio-journal-003
+  field: 创作过程/内容
+  source_id: ch10-arts-crafts
+  source_span: L381
+  original_quote: 《工作室》的特色是，文章是有关于所有当时主要艺术与手工艺设计师和新插图师的，如奥博利·比亚兹莱，他设计了杂志第一期的封面。
+  claim_scope: basic_fact
+  accessed_date: null
+- evidence_id: evd-the-studio-journal-004
+  field: 评价与研究/影响
+  source_id: ch10-arts-crafts
+  source_span: L381
+  original_quote: 这份杂志在欧洲大陆被热切地阅读着，这无疑使他们对莫里斯、马克穆多、阿什比和其他人的作品产生了极大的兴趣。
+  claim_scope: source_claim
+  accessed_date: null

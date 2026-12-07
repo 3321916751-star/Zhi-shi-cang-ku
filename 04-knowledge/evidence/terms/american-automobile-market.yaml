@@ -1,0 +1,39 @@
+# 证据表 · american-automobile-market
+# 生成：scripts/build_evidence.py（evidence_id / source_id / source_span / original_quote 不要手改）
+# 手填：field =「<字段组>/<项目>」，claim_scope = 五级之一
+# 空 field 或空 claim_scope 视为未登记，check_evidence.py 报 E。
+schema_version: 1
+kind: evidence-table
+ku_id: terms/american-automobile-market.md
+ku_type: term
+doc_id: ch17-modern-design
+independence_group: book_ch17-modern-design
+evidence:
+- evidence_id: evd-american-automobile-market-001
+  field: 题名/中文名
+  source_id: ch17-modern-design
+  source_span: L86
+  original_quote: 起初，欧洲和美国的汽车是为有钱人而制作的，并非大众用品。
+  claim_scope: basic_fact
+  accessed_date: null
+- evidence_id: evd-american-automobile-market-002
+  field: 基本信息/生产
+  source_id: ch17-modern-design
+  source_span: L86
+  original_quote: 虽然一些杂志试图说服厂家告诉他们低端车有一定的市场，但是大部分厂家为了高额的利润还是坚持做限量的豪华车辆。
+  claim_scope: basic_fact
+  accessed_date: null
+- evidence_id: evd-american-automobile-market-003
+  field: 创作过程/低价
+  source_id: ch17-modern-design
+  source_span: L86
+  original_quote: 兰塞姆·奥茨（Ransom Olds, 1864—1950年）最先为开拓更广阔的市场而开发低价汽车，但变革整个汽车制造业的却是亨利·福特研发的“T型发动机小汽车”（Model T）。
+  claim_scope: basic_fact
+  accessed_date: null
+- evidence_id: evd-american-automobile-market-004
+  field: 创作过程/福特
+  source_id: ch17-modern-design
+  source_span: L108
+  original_quote: 同他的竞争对手兰塞姆·奥茨一样，福特认识到一个欧洲制造商未意识到的事实：在合理的价格面前，更广泛的人群会来购买汽车。
+  claim_scope: basic_fact
+  accessed_date: null

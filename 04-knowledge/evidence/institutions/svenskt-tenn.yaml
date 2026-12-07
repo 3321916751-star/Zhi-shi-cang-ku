@@ -1,0 +1,32 @@
+# 证据表 · svenskt-tenn
+# 生成：scripts/build_evidence.py（evidence_id / source_id / source_span / original_quote 不要手改）
+# 手填：field =「<字段组>/<项目>」，claim_scope = 五级之一
+# 空 field 或空 claim_scope 视为未登记，check_evidence.py 报 E。
+schema_version: 1
+kind: evidence-table
+ku_id: institutions/svenskt-tenn.md
+ku_type: institution
+doc_id: ch26-scandinavia
+independence_group: book_ch26-scandinavia
+evidence:
+- evidence_id: evd-svenskt-tenn-001
+  field: 基本信息/性质
+  source_id: ch26-scandinavia
+  source_span: L72
+  original_quote: 艾斯特里德·埃里克森（Estrid Ericson, 1894—1981）于1924成立了一家名为“瑞典锡”（Svenskt Tenn）的室内设计公司，这家公司同时还制作家具以及纺织品。
+  claim_scope: basic_fact
+  accessed_date: null
+- evidence_id: evd-svenskt-tenn-002
+  field: 创作过程/首席设计师
+  source_id: ch26-scandinavia
+  source_span: L72
+  original_quote: 在1933年，奥地利设计师和建筑师约瑟夫·弗兰克（Josef Frank, 1885—1967）从奥地利移民到了瑞典，开始制造纺织品以及进行家具设计，两年后成为Svenskt Tenn的首席设计师。
+  claim_scope: basic_fact
+  accessed_date: null
+- evidence_id: evd-svenskt-tenn-003
+  field: 创作过程/风格
+  source_id: ch26-scandinavia
+  source_span: L72
+  original_quote: 弗兰克比较喜欢许多来自植物或动物的复杂纺织图案（彩图32），而他对家具的品位又表现出了简化的新古典主义，又可以称作没有严格功能限制的现代主义。
+  claim_scope: basic_fact
+  accessed_date: null

@@ -1,0 +1,32 @@
+# 证据表 · ballets-russes-paris
+# 生成：scripts/build_evidence.py（evidence_id / source_id / source_span / original_quote 不要手改）
+# 手填：field =「<字段组>/<项目>」，claim_scope = 五级之一
+# 空 field 或空 claim_scope 视为未登记，check_evidence.py 报 E。
+schema_version: 1
+kind: evidence-table
+ku_id: events/ballets-russes-paris.md
+ku_type: event
+doc_id: ch17-modern-design
+independence_group: book_ch17-modern-design
+evidence:
+- evidence_id: evd-ballets-russes-paris-001
+  field: 题名/中文名
+  source_id: ch17-modern-design
+  source_span: L353
+  original_quote: 第二次冲击来自俄罗斯演出主办人塞尔日·代阿戈利夫（Serge Diaghilev）带来的俄罗斯芭蕾舞。
+  claim_scope: basic_fact
+  accessed_date: null
+- evidence_id: evd-ballets-russes-paris-002
+  field: 基本信息/移居
+  source_id: ch17-modern-design
+  source_span: L353
+  original_quote: 1909年，他从圣彼得堡移居巴黎。
+  claim_scope: basic_fact
+  accessed_date: null
+- evidence_id: evd-ballets-russes-paris-003
+  field: 创作过程/舞蹈
+  source_id: ch17-modern-design
+  source_span: L353
+  original_quote: 俄罗斯芭蕾舞团尼斯拉夫·尼金斯基（Vaslav Nijinsky）火热的舞步，莱昂·尼古拉斯维奇（Leon Bakst）豪华的东方主义风格的布景和服饰，以及伊戈尔·斯特拉文斯基（Igor Stravinsky）不协调的曲调，这些都给法国文化与传统带来了极大的冲击。
+  claim_scope: basic_fact
+  accessed_date: null

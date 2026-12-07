@@ -1,0 +1,39 @@
+# 证据表 · gm-national-city-lines
+# 生成：scripts/build_evidence.py（evidence_id / source_id / source_span / original_quote 不要手改）
+# 手填：field =「<字段组>/<项目>」，claim_scope = 五级之一
+# 空 field 或空 claim_scope 视为未登记，check_evidence.py 报 E。
+schema_version: 1
+kind: evidence-table
+ku_id: institutions/gm-national-city-lines.md
+ku_type: institution
+doc_id: ch28-united-states
+independence_group: book_ch28-united-states
+evidence:
+- evidence_id: evd-gm-national-city-lines-001
+  field: 创作过程/收购
+  source_id: ch28-united-states
+  source_span: L526
+  original_quote: 1925年，通用汽车取得了“黄色车身制造公司”的所有权，这是制造公交车的“黄色汽车公司”的分支机构。
+  claim_scope: basic_fact
+  accessed_date: null
+- evidence_id: evd-gm-national-city-lines-002
+  field: 创作过程/收购
+  source_id: ch28-united-states
+  source_span: L526
+  original_quote: 几年后的1936年，通用又合并了费尔斯通轮胎厂（Firestone Tire）、加利福尼亚标准石油公司和菲利普石油公司，组建了一家持股公司——“国家城市道路”公司（简称“NCL”），在全国购买当地运输系统。
+  claim_scope: basic_fact
+  accessed_date: null
+- evidence_id: evd-gm-national-city-lines-003
+  field: 创作过程/替换
+  source_id: ch28-united-states
+  source_span: L526
+  original_quote: NCL在45个城市购买了100多项有轨电车系统。
+  claim_scope: basic_fact
+  accessed_date: null
+- evidence_id: evd-gm-national-city-lines-004
+  field: 创作过程/指控
+  source_id: ch28-united-states
+  source_span: L526
+  original_quote: 虽然联邦政府1949年指控NCL密谋用汽-柴油公交车取代电力交通工具，但这项决定的反对者还质疑是否有些有轨电车公司在没有NCL的干预下也转向了公交汽车。
+  claim_scope: basic_fact
+  accessed_date: null

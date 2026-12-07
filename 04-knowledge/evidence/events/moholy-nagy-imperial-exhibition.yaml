@@ -1,0 +1,18 @@
+# 证据表 · moholy-nagy-imperial-exhibition
+# 生成：scripts/build_evidence.py（evidence_id / source_id / source_span / original_quote 不要手改）
+# 手填：field =「<字段组>/<项目>」，claim_scope = 五级之一
+# 空 field 或空 claim_scope 视为未登记，check_evidence.py 报 E。
+schema_version: 1
+kind: evidence-table
+ku_id: events/moholy-nagy-imperial-exhibition.md
+ku_type: event
+doc_id: ch23-britain
+independence_group: book_ch23-britain
+evidence:
+- evidence_id: evd-moholy-nagy-imperial-exhibition-001
+  field: 基本信息/时间
+  source_id: ch23-britain
+  source_span: L323
+  original_quote: 1935年，航空公司聘用了先锋艺术家和包豪斯前教师拉兹洛·莫霍利-纳吉，这位艺术家就在同一年来到英国，他设计了一场大型展览，名称为“帝国航空”，这场展览在各个场地几乎展示了两年，最后一场展览地点是在一辆行驶的铁轨车上。
+  claim_scope: basic_fact
+  accessed_date: null

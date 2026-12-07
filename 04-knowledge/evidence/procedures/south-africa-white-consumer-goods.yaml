@@ -1,0 +1,46 @@
+# 证据表 · south-africa-white-consumer-goods
+# 生成：scripts/build_evidence.py（evidence_id / source_id / source_span / original_quote 不要手改）
+# 手填：field =「<字段组>/<项目>」，claim_scope = 五级之一
+# 空 field 或空 claim_scope 视为未登记，check_evidence.py 报 E。
+schema_version: 1
+kind: evidence-table
+ku_id: procedures/south-africa-white-consumer-goods.md
+ku_type: procedure
+doc_id: ch33-africa
+independence_group: book_ch33-africa
+evidence:
+- evidence_id: evd-south-africa-white-consumer-goods-001
+  field: 创作过程/财富
+  source_id: ch33-africa
+  source_span: L254
+  original_quote: 在19世纪，黄金和钻石的发现有助于足够的财富的积累，并创造出一个白人消费阶层，他们有能力经营与欧洲中产阶级相当的生活方式。
+  claim_scope: basic_fact
+  accessed_date: null
+- evidence_id: evd-south-africa-white-consumer-goods-002
+  field: 创作过程/自造
+  source_id: ch33-africa
+  source_span: L254
+  original_quote: 南非特别鼓励在可能的情况下创造自己的物品。
+  claim_scope: basic_fact
+  accessed_date: null
+- evidence_id: evd-south-africa-white-consumer-goods-003
+  field: 创作过程/昂贵
+  source_id: ch33-africa
+  source_span: L254
+  original_quote: 此地远离欧洲，进口物品往往非常昂贵。
+  claim_scope: basic_fact
+  accessed_date: null
+- evidence_id: evd-south-africa-white-consumer-goods-004
+  field: 创作过程/产业
+  source_id: ch33-africa
+  source_span: L254
+  original_quote: 第一产业包括食品加工、服装、家具、造船、制革、建筑、建材、货车制造。
+  claim_scope: basic_fact
+  accessed_date: null
+- evidence_id: evd-south-africa-white-consumer-goods-005
+  field: 创作过程/货车
+  source_id: ch33-africa
+  source_span: L254
+  original_quote: 牛拉车用不同种类的木材制成，车轮边缘包裹铁圈，它与1835年年初从开普殖民地(Cape Colony)到内陆的大迁徙有关。
+  claim_scope: basic_fact
+  accessed_date: null

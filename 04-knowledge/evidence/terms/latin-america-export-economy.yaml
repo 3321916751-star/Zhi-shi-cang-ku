@@ -1,0 +1,32 @@
+# 证据表 · latin-america-export-economy
+# 生成：scripts/build_evidence.py（evidence_id / source_id / source_span / original_quote 不要手改）
+# 手填：field =「<字段组>/<项目>」，claim_scope = 五级之一
+# 空 field 或空 claim_scope 视为未登记，check_evidence.py 报 E。
+schema_version: 1
+kind: evidence-table
+ku_id: terms/latin-america-export-economy.md
+ku_type: term
+doc_id: ch29-latin-america-caribbean
+independence_group: book_ch29-latin-america-caribbean
+evidence:
+- evidence_id: evd-latin-america-export-economy-001
+  field: 创作过程/倾向
+  source_id: ch29-latin-america-caribbean
+  source_span: L8
+  original_quote: 在第一次世界大战之前，这些控制着各自国家土地和资源的统治阶级，倾向于出口自然资源和农产品，而非创造工业经济。
+  claim_scope: basic_fact
+  accessed_date: null
+- evidence_id: evd-latin-america-export-economy-002
+  field: 创作过程/物产
+  source_id: ch29-latin-america-caribbean
+  source_span: L8
+  original_quote: 在阿根廷，主要的出口农产品是牛肉和谷类作物，而在古巴则是糖，玻利维亚是锡矿，智利是铜矿，秘鲁是银矿，这些出口产品让这些国家得以各自参与到国际经济中去。
+  claim_scope: basic_fact
+  accessed_date: null
+- evidence_id: evd-latin-america-export-economy-003
+  field: 创作过程/石油
+  source_id: ch29-latin-america-caribbean
+  source_span: L8
+  original_quote: 在20世纪20年代末，墨西哥和委内瑞拉石油储存的发现为之提供了大量可观的来自国外的收入。
+  claim_scope: basic_fact
+  accessed_date: null

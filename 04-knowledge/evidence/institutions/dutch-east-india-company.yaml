@@ -1,0 +1,25 @@
+# 证据表 · dutch-east-india-company
+# 生成：scripts/build_evidence.py（evidence_id / source_id / source_span / original_quote 不要手改）
+# 手填：field =「<字段组>/<项目>」，claim_scope = 五级之一
+# 空 field 或空 claim_scope 视为未登记，check_evidence.py 报 E。
+schema_version: 1
+kind: evidence-table
+ku_id: institutions/dutch-east-india-company.md
+ku_type: institution
+doc_id: ch06-renaissance-ottoman
+independence_group: book_ch06-renaissance-ottoman
+evidence:
+- evidence_id: evd-dutch-east-india-company-001
+  field: 基本信息/成立
+  source_id: ch06-renaissance-ottoman
+  source_span: L114
+  original_quote: 1602年，荷兰东印度公司（East India Company）成立，由荷兰政府授权其垄断了亚洲地区的殖民经营活动。
+  claim_scope: basic_fact
+  accessed_date: null
+- evidence_id: evd-dutch-east-india-company-002
+  field: 评价与研究/制度创新
+  source_id: ch06-renaissance-ottoman
+  source_span: L114
+  original_quote: 它是第一家发行股票的公司。一些观点认为，这也是第一家拥有发动战争、条约谈判、铸印钱币和建立殖民地等国家权力的大型公司。
+  claim_scope: source_claim
+  accessed_date: null

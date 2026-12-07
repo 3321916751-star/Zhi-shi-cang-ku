@@ -1,0 +1,25 @@
+# 证据表 · gomez-oil-revenue-censorship
+# 生成：scripts/build_evidence.py（evidence_id / source_id / source_span / original_quote 不要手改）
+# 手填：field =「<字段组>/<项目>」，claim_scope = 五级之一
+# 空 field 或空 claim_scope 视为未登记，check_evidence.py 报 E。
+schema_version: 1
+kind: evidence-table
+ku_id: events/gomez-oil-revenue-censorship.md
+ku_type: event
+doc_id: ch30-latin-america-south
+independence_group: book_ch30-latin-america-south
+evidence:
+- evidence_id: evd-gomez-oil-revenue-censorship-001
+  field: 创作过程/模糊
+  source_id: ch30-latin-america-south
+  source_span: L396
+  original_quote: 因为公共和私人收入之间的界限模糊不清，戈麦斯为自己抽取了相当可观的石油收入提成。
+  claim_scope: basic_fact
+  accessed_date: null
+- evidence_id: evd-gomez-oil-revenue-censorship-002
+  field: 创作过程/审查
+  source_id: ch30-latin-america-south
+  source_span: L396
+  original_quote: 他不容忍异议，不断对新闻界进行审查，监禁或流放批评他的人。
+  claim_scope: basic_fact
+  accessed_date: null

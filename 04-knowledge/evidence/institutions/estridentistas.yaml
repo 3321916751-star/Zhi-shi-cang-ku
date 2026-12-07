@@ -1,0 +1,39 @@
+# 证据表 · estridentistas
+# 生成：scripts/build_evidence.py（evidence_id / source_id / source_span / original_quote 不要手改）
+# 手填：field =「<字段组>/<项目>」，claim_scope = 五级之一
+# 空 field 或空 claim_scope 视为未登记，check_evidence.py 报 E。
+schema_version: 1
+kind: evidence-table
+ku_id: institutions/estridentistas.md
+ku_type: institution
+doc_id: ch29-latin-america-caribbean
+independence_group: book_ch29-latin-america-caribbean
+evidence:
+- evidence_id: evd-estridentistas-001
+  field: 创作过程/组织
+  source_id: ch29-latin-america-caribbean
+  source_span: L345
+  original_quote: 最具实验性质的书籍是由 Estridentistas 出版的，这是一个由诗人曼努埃尔·梅普尔斯·阿瑟斯（Manuel Maples Arces, 1898—1981）于 1922 年至 1927 年间领导的先锋组织。
+  claim_scope: basic_fact
+  accessed_date: null
+- evidence_id: evd-estridentistas-002
+  field: 创作过程/宣言
+  source_id: ch29-latin-america-caribbean
+  source_span: L345
+  original_quote: 1921 年年末，梅普尔斯·阿瑟斯在《环球画报》上发表了首个 Estridentistas 宣言，类似于 1909 年的马里内蒂（Marinetti）的“未来主义宣言”。
+  claim_scope: basic_fact
+  accessed_date: null
+- evidence_id: evd-estridentistas-003
+  field: 创作过程/主张
+  source_id: ch29-latin-america-caribbean
+  source_span: L345
+  original_quote: 阿瑟斯极力赞美了现代机器，同时，他还批判了墨西哥过去的文化，并提出了一种新的前卫美学。
+  claim_scope: basic_fact
+  accessed_date: null
+- evidence_id: evd-estridentistas-004
+  field: 创作过程/影响
+  source_id: ch29-latin-america-caribbean
+  source_span: L345
+  original_quote: 立体主义、达达、未来主义、俄国构成主义，以及德国表现主义都对 Estridentistas 的诗人和艺术家产生 了影响，并在他们的出版物封面上以及充满动感的文字排版中得到了体现。
+  claim_scope: basic_fact
+  accessed_date: null

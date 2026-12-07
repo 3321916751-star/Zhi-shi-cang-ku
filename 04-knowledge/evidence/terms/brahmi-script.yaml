@@ -1,0 +1,39 @@
+# 证据表 · brahmi-script
+# 生成：scripts/build_evidence.py（evidence_id / source_id / source_span / original_quote 不要手改）
+# 手填：field =「<字段组>/<项目>」，claim_scope = 五级之一
+# 空 field 或空 claim_scope 视为未登记，check_evidence.py 报 E。
+schema_version: 1
+kind: evidence-table
+ku_id: terms/brahmi-script.md
+ku_type: term
+doc_id: ch05-asia-africa-americas
+independence_group: book_ch05-asia-africa-americas
+evidence:
+- evidence_id: evd-brahmi-script-001
+  field: 释义/来源
+  source_id: ch05-asia-africa-americas
+  source_span: L155
+  original_quote: 印度的第一个文字系统婆罗米文（Brahmi）是阿拉姆语（Aramaic）派生出来的语言。
+  claim_scope: basic_fact
+  accessed_date: null
+- evidence_id: evd-brahmi-script-002
+  field: 基本信息/年代
+  source_id: ch05-asia-africa-americas
+  source_span: L155
+  original_quote: 它可以追溯到公元前7世纪或8世纪，来自闪米特文化的商人将其传授给了印度商人。
+  claim_scope: basic_fact
+  accessed_date: null
+- evidence_id: evd-brahmi-script-003
+  field: 历史用法/使用者
+  source_id: ch05-asia-africa-americas
+  source_span: L155
+  original_quote: 这些文字都被雕刻在遍布印度北部的许多大柱子上（图5.07）。
+  claim_scope: basic_fact
+  accessed_date: null
+- evidence_id: evd-brahmi-script-004
+  field: 评价与研究/性质判断
+  source_id: ch05-asia-africa-americas
+  source_span: L155
+  original_quote: 值得注意的是，这些文字代表着统治者权力的延伸，而没有与范围更大的社会共同体的文化联系在一起。
+  claim_scope: source_claim
+  accessed_date: null

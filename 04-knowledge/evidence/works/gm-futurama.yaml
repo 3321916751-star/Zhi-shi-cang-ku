@@ -1,0 +1,39 @@
+# 证据表 · gm-futurama
+# 生成：scripts/build_evidence.py（evidence_id / source_id / source_span / original_quote 不要手改）
+# 手填：field =「<字段组>/<项目>」，claim_scope = 五级之一
+# 空 field 或空 claim_scope 视为未登记，check_evidence.py 报 E。
+schema_version: 1
+kind: evidence-table
+ku_id: works/gm-futurama.md
+ku_type: work
+doc_id: ch28-united-states
+independence_group: book_ch28-united-states
+evidence:
+- evidence_id: evd-gm-futurama-001
+  field: 基本信息/设计者
+  source_id: ch28-united-states
+  source_span: L783
+  original_quote: 德雷夫斯、罗维和提革设计的展览都很奢华，但它们无法和诺曼·贝尔·盖迪斯为通用汽车精心设计的“未来世界”相提并论（图28.24）。
+  claim_scope: basic_fact
+  accessed_date: null
+- evidence_id: evd-gm-futurama-002
+  field: 创作过程/主题
+  source_id: ch28-united-states
+  source_span: L783
+  original_quote: 通用公司与克莱斯勒和福特不同，主题选择的不是最新的汽车或高效的生产流程，而是基础设施，即“不断增加的高速公路”，在未来需要它支持一个日趋依赖汽车的社会。
+  claim_scope: basic_fact
+  accessed_date: null
+- evidence_id: evd-gm-futurama-003
+  field: 创作过程/景观
+  source_id: ch28-united-states
+  source_span: L796
+  original_quote: 移动座椅带着观众穿过一个大型的微缩美国园林，里面包含农场和山脉以及一条14道的高速公路。
+  claim_scope: basic_fact
+  accessed_date: null
+- evidence_id: evd-gm-futurama-004
+  field: 创作过程/景观
+  source_id: ch28-united-states
+  source_span: L796
+  original_quote: 对通用汽车而言，它的准确性比起作为公认的未来景观的象征而言，并不那么重要，在“未来世界”，政府投资建造的清洁、现代、高质量的高速公路，作为国家基础设施的核心要素会受到热烈欢迎。
+  claim_scope: basic_fact
+  accessed_date: null

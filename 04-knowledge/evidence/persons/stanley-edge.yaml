@@ -1,0 +1,18 @@
+# 证据表 · stanley-edge
+# 生成：scripts/build_evidence.py（evidence_id / source_id / source_span / original_quote 不要手改）
+# 手填：field =「<字段组>/<项目>」，claim_scope = 五级之一
+# 空 field 或空 claim_scope 视为未登记，check_evidence.py 报 E。
+schema_version: 1
+kind: evidence-table
+ku_id: persons/stanley-edge.md
+ku_type: person
+doc_id: ch23-britain
+independence_group: book_ch23-britain
+evidence:
+- evidence_id: evd-stanley-edge-001
+  field: 创作过程/作品
+  source_id: ch23-britain
+  source_span: L216
+  original_quote: 1922年，该公司引进了“奥斯丁7”，这款汽车是由赫伯特·奥斯丁和一位年轻的设计师斯坦利·埃奇（Stanley Edge, 1903—1990）设计的（图23.09）。
+  claim_scope: basic_fact
+  accessed_date: null

@@ -1,0 +1,32 @@
+# 证据表 · prewar-african-publication-design
+# 生成：scripts/build_evidence.py（evidence_id / source_id / source_span / original_quote 不要手改）
+# 手填：field =「<字段组>/<项目>」，claim_scope = 五级之一
+# 空 field 或空 claim_scope 视为未登记，check_evidence.py 报 E。
+schema_version: 1
+kind: evidence-table
+ku_id: terms/prewar-african-publication-design.md
+ku_type: term
+doc_id: ch33-africa
+independence_group: book_ch33-africa
+evidence:
+- evidence_id: evd-prewar-african-publication-design-001
+  field: 创作过程/设计
+  source_id: ch33-africa
+  source_span: L333
+  original_quote: 总体而言，二战前在非洲印制的书籍、小册子、报纸和其他出版物显示出很少的设计感或几乎没有设计参与。
+  claim_scope: basic_fact
+  accessed_date: null
+- evidence_id: evd-prewar-african-publication-design-002
+  field: 创作过程/插图
+  source_id: ch33-africa
+  source_span: L333
+  original_quote: 插图作品很少，排版倾向于按 照最保守的惯例处理页面布局。
+  claim_scope: basic_fact
+  accessed_date: null
+- evidence_id: evd-prewar-african-publication-design-003
+  field: 创作过程/字体
+  source_id: ch33-africa
+  source_span: L333
+  original_quote: 字体是从国外引进，可供选择的字体种类有限。
+  claim_scope: basic_fact
+  accessed_date: null

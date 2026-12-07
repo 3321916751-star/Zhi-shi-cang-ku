@@ -1,0 +1,32 @@
+# 证据表 · brazil-other-printers
+# 生成：scripts/build_evidence.py（evidence_id / source_id / source_span / original_quote 不要手改）
+# 手填：field =「<字段组>/<项目>」，claim_scope = 五级之一
+# 空 field 或空 claim_scope 视为未登记，check_evidence.py 报 E。
+schema_version: 1
+kind: evidence-table
+ku_id: terms/brazil-other-printers.md
+ku_type: term
+doc_id: ch29-latin-america-caribbean
+independence_group: book_ch29-latin-america-caribbean
+evidence:
+- evidence_id: evd-brazil-other-printers-001
+  field: 创作过程/公司
+  source_id: ch29-latin-america-caribbean
+  source_span: L551
+  original_quote: 其他公司还包括杜普拉特公司（Duprat and Company）、现代排版公司（Typografia Moderna）以及理想排版公司（Typografia Ideal）。
+  claim_scope: basic_fact
+  accessed_date: null
+- evidence_id: evd-brazil-other-printers-002
+  field: 创作过程/专项
+  source_id: ch29-latin-america-caribbean
+  source_span: L551
+  original_quote: 后者在扑克牌印制方面尤其专业。
+  claim_scope: basic_fact
+  accessed_date: null
+- evidence_id: evd-brazil-other-printers-003
+  field: 创作过程/限量
+  source_id: ch29-latin-america-caribbean
+  source_span: L551
+  original_quote: 20世纪20年代，由埃尔文·波凯（Elvino Pocai）创办的印刷公司则致力于出版高品质的限量版图书。
+  claim_scope: basic_fact
+  accessed_date: null

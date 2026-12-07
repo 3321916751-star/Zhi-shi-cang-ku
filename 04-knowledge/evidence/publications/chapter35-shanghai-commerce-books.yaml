@@ -1,0 +1,39 @@
+# 证据表 · chapter35-shanghai-commerce-books
+# 生成：scripts/build_evidence.py（evidence_id / source_id / source_span / original_quote 不要手改）
+# 手填：field =「<字段组>/<项目>」，claim_scope = 五级之一
+# 空 field 或空 claim_scope 视为未登记，check_evidence.py 报 E。
+schema_version: 1
+kind: evidence-table
+ku_id: publications/chapter35-shanghai-commerce-books.md
+ku_type: publication
+doc_id: ch35-asia-china-siam
+independence_group: book_ch35-asia-china-siam
+evidence:
+- evidence_id: evd-chapter35-shanghai-commerce-books-001
+  field: 创作过程/科克伦
+  source_id: ch35-asia-china-siam
+  source_span: L442
+  original_quote: 'Cochran, Sherman. Encountering Chinese Networks: Western, Japanese, and Chinese Corporations in China, 1880—1937. Berkeley, Los Angeles, and London: University of California Press, 2000.'
+  claim_scope: basic_fact
+  accessed_date: null
+- evidence_id: evd-chapter35-shanghai-commerce-books-002
+  field: 创作过程/克劳
+  source_id: ch35-asia-china-siam
+  source_span: L508
+  original_quote: 'French, Paul. Carl Crow—A Tough Old China Hand: The Life, Times, and Adventures of an American in Shanghai. Hong Kong: Hong Kong University Press, 2006.'
+  claim_scope: basic_fact
+  accessed_date: null
+- evidence_id: evd-chapter35-shanghai-commerce-books-003
+  field: 创作过程/视觉文化
+  source_id: ch35-asia-china-siam
+  source_span: L544
+  original_quote: 'Kuo, Jason, ed. and with an introduction. Visual Culture in Shanghai, 1850s—1930s. Washington, DC: New Academia Publishing, 2007.'
+  claim_scope: basic_fact
+  accessed_date: null
+- evidence_id: evd-chapter35-shanghai-commerce-books-004
+  field: 创作过程/上海风格
+  source_id: ch35-asia-china-siam
+  source_span: L604
+  original_quote: 'Pan, Lynn. Shanghai Style: Art and Design Between the Wars. San Francisco: Long River Press, 2008.'
+  claim_scope: basic_fact
+  accessed_date: null

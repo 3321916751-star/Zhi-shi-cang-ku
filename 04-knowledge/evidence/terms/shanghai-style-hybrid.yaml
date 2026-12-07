@@ -1,0 +1,25 @@
+# 证据表 · shanghai-style-hybrid
+# 生成：scripts/build_evidence.py（evidence_id / source_id / source_span / original_quote 不要手改）
+# 手填：field =「<字段组>/<项目>」，claim_scope = 五级之一
+# 空 field 或空 claim_scope 视为未登记，check_evidence.py 报 E。
+schema_version: 1
+kind: evidence-table
+ku_id: terms/shanghai-style-hybrid.md
+ku_type: term
+doc_id: ch35-asia-china-siam
+independence_group: book_ch35-asia-china-siam
+evidence:
+- evidence_id: evd-shanghai-style-hybrid-001
+  field: 创作过程/流行
+  source_id: ch35-asia-china-siam
+  source_span: L287
+  original_quote: 在中国的平面设计中，装饰艺术风格是最为流行的外国风格或平面语言，即便常常被融入传统图案格式或纹样这类中国元素，但它依然被广泛地使用在彩色书籍和期刊封面上，这种杂交组合的形式被称作“上海风格”，或称“海派”，它不仅显现在平面设计中，还表现在其他艺术形式里。
+  claim_scope: basic_fact
+  accessed_date: null
+- evidence_id: evd-shanghai-style-hybrid-002
+  field: 创作过程/海派
+  source_id: ch35-asia-china-siam
+  source_span: L287
+  original_quote: 这种杂交组合的形式被称作“上海风格”，或称“海派”，它不仅显现在平面设计中，还表现在其他艺术形式里。
+  claim_scope: basic_fact
+  accessed_date: null

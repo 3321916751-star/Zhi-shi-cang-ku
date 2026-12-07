@@ -1,0 +1,25 @@
+# 证据表 · kagr
+# 生成：scripts/build_evidence.py（evidence_id / source_id / source_span / original_quote 不要手改）
+# 手填：field =「<字段组>/<项目>」，claim_scope = 五级之一
+# 空 field 或空 claim_scope 视为未登记，check_evidence.py 报 E。
+schema_version: 1
+kind: evidence-table
+ku_id: institutions/kagr.md
+ku_type: institution
+doc_id: ch25-central-eastern-europe
+independence_group: book_ch25-central-eastern-europe
+evidence:
+- evidence_id: evd-kagr-001
+  field: 基本信息/成立
+  source_id: ch25-central-eastern-europe
+  source_span: L409
+  original_quote: 平面设计行业在1933年迅速繁荣，当时格诺夫斯基和另外十个设计师采用来自埃德蒙德·巴特洛米切克的倡议，组成了平面广告艺术家圈（KAGR），且这个组织迅速发展壮大。
+  claim_scope: basic_fact
+  accessed_date: null
+- evidence_id: evd-kagr-002
+  field: 创作过程/活动
+  source_id: ch25-central-eastern-europe
+  source_span: L409
+  original_quote: KAGR通过在波兰各地参加展览和竞赛，从而促进其成员的工作。
+  claim_scope: basic_fact
+  accessed_date: null

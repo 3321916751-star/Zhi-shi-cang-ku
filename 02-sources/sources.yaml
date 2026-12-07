@@ -1,0 +1,781 @@
+schema_version: 1
+kind: source-registry
+note: 本表只登记来源身份与副本位置；引文核对由 verify_quotes.py 按 raw_file 机械比对。
+documents:
+- doc_id: ch01-prehistory
+  kind: chapter
+  chapter_no: '1'
+  chapter_title: 史前时代
+  book:
+    title: null
+    status: unverified
+    note: 文件内无书名页、版权页与印刷页码；书名与版本须人工确认后才能写成书目
+  raw_file: 02-sources/ch01-prehistory/raw.md
+  origin_path: E:/WeChat Files/<redacted>/FileStorage/File/2026-12/MinerU_markdown_202612012025603_ff7bb5a4.md
+  sha256: b3044e8f5ee828bd94be95fc3a01db76b6e8c11b23de12be4dcd44c3fb7b6438
+  counts:
+    lines: 145
+    chars: 9486
+    sections: 7
+    paragraphs: 38
+    sentences: 159
+    figures: 5
+    anomalies: 6
+  received: '2026-12-01'
+  cite_template: 《{book}》第{no}章「{title}」（章节 Markdown 导出，doc_id={doc_id}）；location 用段落锚点与行号，印刷页待补
+- doc_id: ch02-early-civilizations
+  kind: chapter
+  chapter_no: '2'
+  chapter_title: 早期文明
+  book:
+    title: null
+    status: unverified
+    note: 文件内无书名页、版权页与印刷页码；书名与版本须人工确认后才能写成书目
+  raw_file: 02-sources/ch02-early-civilizations/raw.md
+  origin_path: E:/WeChat Files/<redacted>/FileStorage/File/2026-12/MinerU_markdown_202612012026660_28ba5951.md
+  sha256: 8d78af3eb76a5ed849bece34c7bb5d3f053e16b3a056f5e12a20f9275eb82d71
+  counts:
+    lines: 368
+    chars: 21291
+    sections: 14
+    paragraphs: 102
+    sentences: 431
+    figures: 11
+    anomalies: 11
+  received: '2026-12-03'
+  cite_template: 《{book}》第{no}章「{title}」（章节 Markdown 导出，doc_id={doc_id}）；location 用段落锚点与行号，印刷页待补
+- doc_id: ch03-classical-byzantine
+  kind: chapter
+  chapter_no: '3'
+  chapter_title: 古典时期和早期拜占庭
+  book:
+    title: null
+    status: unverified
+    note: 第三章「古典时期和早期拜占庭」，MinerU 导出，含 7 张图版与参考文献节
+  raw_file: 02-sources/ch03-classical-byzantine/raw.md
+  origin_path: E:/WeChat Files/<redacted>/FileStorage/File/2026-12/MinerU_markdown_202612022007944_5ece75ea.md
+  sha256: 788e4318da4e648e476ca5c67db65a327ad26303d96f425a3f2ca8a46df56f2e
+  counts:
+    lines: 252
+    chars: 14218
+    sections: 12
+    paragraphs: 64
+    sentences: 228
+    figures: 7
+    anomalies: 5
+  received: '2026-12-04'
+  cite_template: 《{book}》第{no}章「{title}」（章节 Markdown 导出，doc_id={doc_id}）；location 用段落锚点与行号，印刷页待补
+- doc_id: ch04-medieval-islamic
+  kind: chapter
+  chapter_no: '4'
+  chapter_title: 中世纪欧洲和伊斯兰世界 (800—1200)
+  book:
+    title: null
+    status: unverified
+    note: 文件内无书名页、版权页与印刷页码；书名与版本须人工确认后才能写成书目
+  raw_file: 02-sources/ch04-medieval-islamic/raw.md
+  origin_path: C:/Users/<redacted>/Desktop/c8149bbd876aca5a31d3cf674729381a_cde355ad880642d7f178908d70b7aaf5_8.md
+  sha256: dfc31c114cfc61c986407eaae935a8b845ec90d9e286af4e3831fd235b35c614
+  counts:
+    lines: 303
+    chars: 21484
+    sections: 15
+    paragraphs: 93
+    sentences: 389
+    figures: 5
+    anomalies: 18
+  received: '2026-12-04'
+  cite_template: 《{book}》第{no}章「{title}」（章节 Markdown 导出，doc_id={doc_id}）；location 用段落锚点与行号，印刷页待补
+- doc_id: ch05-asia-africa-americas
+  kind: chapter
+  chapter_no: '5'
+  chapter_title: 亚洲、非洲和美洲
+  book:
+    title: null
+    status: unverified
+    note: 文件内无书名页、版权页与印刷页码；书名与版本须人工确认后才能写成书目
+  raw_file: 02-sources/ch05-asia-africa-americas/raw.md
+  origin_path: C:/Users/<redacted>/Desktop/111/5.md
+  sha256: 2473e00b861f6d502eb7b94a37e555ee4245e1dd29c8b86c629afa4e1756292b
+  counts:
+    lines: 322
+    chars: 19543
+    sections: 20
+    paragraphs: 93
+    sentences: 364
+    figures: 8
+    anomalies: 17
+  received: '2026-12-04'
+  cite_template: 《{book}》第{no}章「{title}」（章节 Markdown 导出，doc_id={doc_id}）；location 用段落锚点与行号，印刷页待补
+- doc_id: ch06-renaissance-ottoman
+  kind: chapter
+  chapter_no: '6'
+  chapter_title: 欧洲文艺复兴与奥斯曼帝国(1200—1750)
+  book:
+    title: null
+    status: unverified
+    note: 文件内无书名页、版权页与印刷页码；书名与版本须人工确认后才能写成书目
+  raw_file: 02-sources/ch06-renaissance-ottoman/raw.md
+  origin_path: C:/Users/<redacted>/Desktop/111/6.md
+  sha256: 9e59c32c0fb71b11db1d533c104e969914f2857cf86843102d0438e11b63064b
+  counts:
+    lines: 868
+    chars: 64471
+    sections: 25
+    paragraphs: 223
+    sentences: 778
+    figures: 13
+    anomalies: 54
+  received: '2026-12-04'
+  cite_template: 《{book}》第{no}章「{title}」（章节 Markdown 导出，doc_id={doc_id}）；location 用段落锚点与行号，印刷页待补
+- doc_id: ch07-cultural-encounters
+  kind: chapter
+  chapter_no: '7'
+  chapter_title: 文化的交汇 (1200—1750)
+  book:
+    title: null
+    status: unverified
+    note: 文件内无书名页、版权页与印刷页码；书名与版本须人工确认后才能写成书目
+  raw_file: 02-sources/ch07-cultural-encounters/raw.md
+  origin_path: C:/Users/<redacted>/Desktop/111/7.md
+  sha256: 1d603a99febf7d7f14be8115d1513fd6cd9baa0111ec16a6d00a88f49408b449
+  counts:
+    lines: 640
+    chars: 41553
+    sections: 29
+    paragraphs: 184
+    sentences: 578
+    figures: 16
+    anomalies: 28
+  received: '2026-12-04'
+  cite_template: 《{book}》第{no}章「{title}」（章节 Markdown 导出，doc_id={doc_id}）；location 用段落锚点与行号，印刷页待补
+- doc_id: ch08-industrial-revolution
+  kind: chapter
+  chapter_no: '8'
+  chapter_title: 欧洲与美国的工业革命 (1750—1830)
+  book:
+    title: null
+    status: unverified
+    note: 文件内无书名页、版权页与印刷页码；书名与版本须人工确认后才能写成书目
+  raw_file: 02-sources/ch08-industrial-revolution/raw.md
+  origin_path: C:/Users/<redacted>/Desktop/111/8.md
+  sha256: cdb5b350f6081b65cd7815fa9cf424a63598a52207baeac30fe110f2175030e8
+  counts:
+    lines: 977
+    chars: 58591
+    sections: 72
+    paragraphs: 247
+    sentences: 755
+    figures: 24
+    anomalies: 74
+  received: '2026-12-04'
+  cite_template: 《{book}》第{no}章「{title}」（章节 Markdown 导出，doc_id={doc_id}）；location 用段落锚点与行号，印刷页待补
+- doc_id: ch09-exhibitions-britain
+  kind: chapter
+  chapter_no: '9'
+  chapter_title: 博览会时代：英国
+  book:
+    title: null
+    status: unverified
+    note: 文件内无书名页、版权页与印刷页码；书名与版本须人工确认后才能写成书目
+  raw_file: 02-sources/ch09-exhibitions-britain/raw.md
+  origin_path: C:/Users/<redacted>/Desktop/111/9.md
+  sha256: 68e809aed5ea8388689ca8becacc26f2428653eb1f20c465973d451e162c3909
+  counts:
+    lines: 477
+    chars: 36516
+    sections: 18
+    paragraphs: 124
+    sentences: 382
+    figures: 8
+    anomalies: 19
+  received: '2026-12-05'
+  cite_template: 《{book}》第{no}章「{title}」（章节 Markdown 导出，doc_id={doc_id}）；location 用段落锚点与行号，印刷页待补
+- doc_id: ch10-arts-crafts
+  kind: chapter
+  chapter_no: '10'
+  chapter_title: 手工艺理想与艺术运动：英国及其他地区 (1861–1915)
+  book:
+    title: null
+    status: unverified
+    note: 文件内无书名页、版权页与印刷页码；书名与版本须人工确认后才能写成书目
+  raw_file: 02-sources/ch10-arts-crafts/raw.md
+  origin_path: C:/Users/<redacted>/Desktop/111/10.md
+  sha256: 18b9dd84d385de25686c4a558229e7e2c973087f7e164c6f67e00488a03a8a1f
+  counts:
+    lines: 624
+    chars: 44685
+    sections: 16
+    paragraphs: 169
+    sentences: 537
+    figures: 14
+    anomalies: 26
+  received: '2026-12-05'
+  cite_template: 《{book}》第{no}章「{title}」（章节 Markdown 导出，doc_id={doc_id}）；location 用段落锚点与行号，印刷页待补
+- doc_id: ch11-exhibitions-europe
+  kind: chapter
+  chapter_no: '11'
+  chapter_title: 博览会时代：英国之外的欧洲 (1830—1900)
+  book:
+    title: null
+    status: unverified
+    note: 文件内无书名页、版权页与印刷页码；书名与版本须人工确认后才能写成书目
+  raw_file: 02-sources/ch11-exhibitions-europe/raw.md
+  origin_path: C:/Users/<redacted>/Desktop/111/11.md
+  sha256: 3cf2906c7b3bf94a4cf00817419adb3c9102e8fcb8b0846a881e9c56493a7463
+  counts:
+    lines: 544
+    chars: 41181
+    sections: 27
+    paragraphs: 158
+    sentences: 566
+    figures: 16
+    anomalies: 25
+  received: '2026-12-05'
+  cite_template: 《{book}》第{no}章「{title}」（章节 Markdown 导出，doc_id={doc_id}）；location 用段落锚点与行号，印刷页待补
+- doc_id: ch12-art-nouveau
+  kind: chapter
+  chapter_no: '12'
+  chapter_title: 新艺术和装饰的冲动
+  book:
+    title: null
+    status: unverified
+    note: 文件内无书名页、版权页与印刷页码；书名与版本须人工确认后才能写成书目
+  raw_file: 02-sources/ch12-art-nouveau/raw.md
+  origin_path: C:/Users/<redacted>/Desktop/111/12.md
+  sha256: 8a2fa4c602bb96f007b003d61ad55bdce2eefbd2d4ceef30d6889e6341322fb8
+  counts:
+    lines: 952
+    chars: 69567
+    sections: 42
+    paragraphs: 245
+    sentences: 868
+    figures: 27
+    anomalies: 55
+  received: '2026-12-05'
+  cite_template: 《{book}》第{no}章「{title}」（章节 Markdown 导出，doc_id={doc_id}）；location 用段落锚点与行号，印刷页待补
+- doc_id: ch13-united-states
+  kind: chapter
+  chapter_no: '13'
+  chapter_title: 美国
+  book:
+    title: null
+    status: unverified
+    note: 文件内无书名页、版权页与印刷页码；书名与版本须人工确认后才能写成书目
+  raw_file: 02-sources/ch13-united-states/raw.md
+  origin_path: C:/Users/<redacted>/Desktop/111/13.md
+  sha256: b9f3c57950276c13509f78bd47dff8c2abf53a4af594ea2df2a0f679922a9c47
+  counts:
+    lines: 1482
+    chars: 95359
+    sections: 30
+    paragraphs: 416
+    sentences: 1348
+    figures: 25
+    anomalies: 93
+  received: '2026-12-05'
+  cite_template: 《{book}》第{no}章「{title}」（章节 Markdown 导出，doc_id={doc_id}）；location 用段落锚点与行号，印刷页待补
+- doc_id: ch14-canada-australia-nz
+  kind: chapter
+  chapter_no: '14'
+  chapter_title: 加拿大、澳大利亚和新西兰 (1300--1900)
+  book:
+    title: null
+    status: unverified
+    note: 文件内无书名页、版权页与印刷页码；书名与版本须人工确认后才能写成书目
+  raw_file: 02-sources/ch14-canada-australia-nz/raw.md
+  origin_path: C:/Users/<redacted>/Desktop/111/14.md
+  sha256: 2a1224f5b8706bc301021e30136a64d1a29410a01966b94bceebdcd87427b6f5
+  counts:
+    lines: 742
+    chars: 47126
+    sections: 23
+    paragraphs: 190
+    sentences: 685
+    figures: 14
+    anomalies: 32
+  received: '2026-12-05'
+  cite_template: 《{book}》第{no}章「{title}」（章节 Markdown 导出，doc_id={doc_id}）；location 用段落锚点与行号，印刷页待补
+- doc_id: ch15-other-industrialization
+  kind: chapter
+  chapter_no: '15'
+  chapter_title: 其他各个地区的初步工业化
+  book:
+    title: null
+    status: unverified
+    note: 文件内无书名页、版权页与印刷页码；书名与版本须人工确认后才能写成书目
+  raw_file: 02-sources/ch15-other-industrialization/raw.md
+  origin_path: C:/Users/<redacted>/Desktop/111/15.md
+  sha256: 2c481a05b0b7b3e40c49235710f9ce558ec9253e8833db0aed877f3ce9246cf9
+  counts:
+    lines: 701
+    chars: 42622
+    sections: 28
+    paragraphs: 181
+    sentences: 658
+    figures: 8
+    anomalies: 35
+  received: '2026-12-05'
+  cite_template: 《{book}》第{no}章「{title}」（章节 Markdown 导出，doc_id={doc_id}）；location 用段落锚点与行号，印刷页待补
+- doc_id: ch16-asia-africa-preindustrial
+  kind: chapter
+  chapter_no: '16'
+  chapter_title: 亚非地区及前工业化国家 (1750—1900)
+  book:
+    title: null
+    status: unverified
+    note: 文件内无书名页、版权页与印刷页码；书名与版本须人工确认后才能写成书目
+  raw_file: 02-sources/ch16-asia-africa-preindustrial/raw.md
+  origin_path: C:/Users/<redacted>/Desktop/111/16.md
+  sha256: 536db350e6b6bd22865b3c2ad1b6ba456c1749da92bdaadd011f1c5e77bcda3f
+  counts:
+    lines: 451
+    chars: 29815
+    sections: 23
+    paragraphs: 110
+    sentences: 391
+    figures: 12
+    anomalies: 23
+  received: '2026-12-05'
+  cite_template: 《{book}》第{no}章「{title}」（章节 Markdown 导出，doc_id={doc_id}）；location 用段落锚点与行号，印刷页待补
+- doc_id: ch17-modern-design
+  kind: chapter
+  chapter_no: '17'
+  chapter_title: 欧美现代设计
+  book:
+    title: null
+    status: unverified
+    note: 文件内无书名页、版权页与印刷页码；书名与版本须人工确认后才能写成书目
+  raw_file: 02-sources/ch17-modern-design/raw.md
+  origin_path: C:/Users/<redacted>/Desktop/111/17.md
+  sha256: 4c4440eb8fb46b74eac0d60f05bd22dfd4e5e474ebb041c001447f9d80187e23
+  counts:
+    lines: 1212
+    chars: 78329
+    sections: 40
+    paragraphs: 296
+    sentences: 1089
+    figures: 27
+    anomalies: 59
+  received: '2026-12-05'
+  cite_template: 《{book}》第{no}章「{title}」（章节 Markdown 导出，doc_id={doc_id}）；location 用段落锚点与行号，印刷页待补
+- doc_id: ch18-avant-garde
+  kind: chapter
+  chapter_no: '18'
+  chapter_title: 先锋派的艺术与文学
+  book:
+    title: null
+    status: unverified
+    note: 文件内无书名页、版权页与印刷页码；书名与版本须人工确认后才能写成书目
+  raw_file: 02-sources/ch18-avant-garde/raw.md
+  origin_path: C:/Users/<redacted>/Desktop/111/18.md
+  sha256: 40b23ce93a76316a70698a60916da2b919b000bc3dd8e469b2befe9ef850b50c
+  counts:
+    lines: 796
+    chars: 50138
+    sections: 29
+    paragraphs: 196
+    sentences: 533
+    figures: 23
+    anomalies: 50
+  received: '2026-12-05'
+  cite_template: 《{book}》第{no}章「{title}」（章节 Markdown 导出，doc_id={doc_id}）；location 用段落锚点与行号，印刷页待补
+- doc_id: ch19-first-world-war
+  kind: chapter
+  chapter_no: '19'
+  chapter_title: 第一次世界大战
+  book:
+    title: null
+    status: unverified
+    note: 文件内无书名页、版权页与印刷页码；书名与版本须人工确认后才能写成书目
+  raw_file: 02-sources/ch19-first-world-war/raw.md
+  origin_path: C:/Users/<redacted>/Desktop/111/19.md
+  sha256: 0f60c8fd9ada26960675dc979fa5cadae2ce9794f28330d25a254573cccd27dc
+  counts:
+    lines: 169
+    chars: 11356
+    sections: 10
+    paragraphs: 37
+    sentences: 162
+    figures: 5
+    anomalies: 5
+  received: '2026-12-05'
+  cite_template: 《{book}》第{no}章「{title}」（章节 Markdown 导出，doc_id={doc_id}）；location 用段落锚点与行号，印刷页待补
+- doc_id: ch20-soviet-union
+  kind: chapter
+  chapter_no: '20'
+  chapter_title: 苏联(1905—1928)
+  book:
+    title: null
+    status: unverified
+    note: 文件内无书名页、版权页与印刷页码；书名与版本须人工确认后才能写成书目
+  raw_file: 02-sources/ch20-soviet-union/raw.md
+  origin_path: C:/Users/<redacted>/Desktop/111/20.md
+  sha256: 67d107770e1bc91a5e4eff66bb2a2c66b71796f9e31a55472250c0d2b9cb8037
+  counts:
+    lines: 666
+    chars: 41510
+    sections: 14
+    paragraphs: 164
+    sentences: 595
+    figures: 17
+    anomalies: 27
+  received: '2026-12-05'
+  cite_template: 《{book}》第{no}章「{title}」（章节 Markdown 导出，doc_id={doc_id}）；location 用段落锚点与行号，印刷页待补
+- doc_id: ch21-weimar-germany
+  kind: chapter
+  chapter_no: '21'
+  chapter_title: 魏玛德国
+  book:
+    title: null
+    status: unverified
+    note: 文件内无书名页、版权页与印刷页码；书名与版本须人工确认后才能写成书目
+  raw_file: 02-sources/ch21-weimar-germany/raw.md
+  origin_path: C:/Users/<redacted>/Desktop/111/21.md
+  sha256: a7d43ffd0f966109fb4ba3e89ac950917738ba69e0c0b4bb9343d5057b3ba86a
+  counts:
+    lines: 854
+    chars: 55361
+    sections: 21
+    paragraphs: 223
+    sentences: 565
+    figures: 23
+    anomalies: 34
+  received: '2026-12-05'
+  cite_template: 《{book}》第{no}章「{title}」（章节 Markdown 导出，doc_id={doc_id}）；location 用段落锚点与行号，印刷页待补
+- doc_id: ch22-france
+  kind: chapter
+  chapter_no: '22'
+  chapter_title: 法国(1918—1939)
+  book:
+    title: null
+    status: unverified
+    note: 文件内无书名页、版权页与印刷页码；书名与版本须人工确认后才能写成书目
+  raw_file: 02-sources/ch22-france/raw.md
+  origin_path: C:/Users/<redacted>/Desktop/111/22.md
+  sha256: d3aa26c11bb423510f30dcc2c198110abd42513bdbbfd603ea961ce06dd9ccc2
+  counts:
+    lines: 620
+    chars: 40398
+    sections: 18
+    paragraphs: 152
+    sentences: 638
+    figures: 19
+    anomalies: 16
+  received: '2026-12-05'
+  cite_template: 《{book}》第{no}章「{title}」（章节 Markdown 导出，doc_id={doc_id}）；location 用段落锚点与行号，印刷页待补
+- doc_id: ch23-britain
+  kind: chapter
+  chapter_no: '23'
+  chapter_title: 英国(1918—1939)
+  book:
+    title: null
+    status: unverified
+    note: 文件内无书名页、版权页与印刷页码；书名与版本须人工确认后才能写成书目
+  raw_file: 02-sources/ch23-britain/raw.md
+  origin_path: C:/Users/<redacted>/Desktop/111/23.md
+  sha256: dfb09ac6790c70a6a56c9db76f265ce923620686054ec1a477c7232798a33aab
+  counts:
+    lines: 784
+    chars: 51063
+    sections: 18
+    paragraphs: 199
+    sentences: 621
+    figures: 20
+    anomalies: 22
+  received: '2026-12-05'
+  cite_template: 《{book}》第{no}章「{title}」（章节 Markdown 导出，doc_id={doc_id}）；location 用段落锚点与行号，印刷页待补
+- doc_id: ch24-western-southern-europe
+  kind: chapter
+  chapter_no: '24'
+  chapter_title: 西欧与南欧
+  book:
+    title: null
+    status: unverified
+    note: 文件内无书名页、版权页与印刷页码；书名与版本须人工确认后才能写成书目
+  raw_file: 02-sources/ch24-western-southern-europe/raw.md
+  origin_path: C:/Users/<redacted>/Desktop/111/24.md
+  sha256: f11613c891bbc70feac06a8e24975fa81f5f4fee25fe0539deda764cd588eafe
+  counts:
+    lines: 1222
+    chars: 93188
+    sections: 43
+    paragraphs: 352
+    sentences: 1316
+    figures: 31
+    anomalies: 56
+  received: '2026-12-05'
+  cite_template: 《{book}》第{no}章「{title}」（章节 Markdown 导出，doc_id={doc_id}）；location 用段落锚点与行号，印刷页待补
+- doc_id: ch25-central-eastern-europe
+  kind: chapter
+  chapter_no: '25'
+  chapter_title: 中欧和东欧
+  book:
+    title: null
+    status: unverified
+    note: 文件内无书名页、版权页与印刷页码；书名与版本须人工确认后才能写成书目
+  raw_file: 02-sources/ch25-central-eastern-europe/raw.md
+  origin_path: C:/Users/<redacted>/Desktop/111/25.md
+  sha256: dd8ae6fba7d93310e8e466464388d62c12990eba2afbf4e5ddc18a532b25f333
+  counts:
+    lines: 1134
+    chars: 91550
+    sections: 50
+    paragraphs: 352
+    sentences: 1318
+    figures: 27
+    anomalies: 35
+  received: '2026-12-05'
+  cite_template: 《{book}》第{no}章「{title}」（章节 Markdown 导出，doc_id={doc_id}）；location 用段落锚点与行号，印刷页待补
+- doc_id: ch26-scandinavia
+  kind: chapter
+  chapter_no: '26'
+  chapter_title: 斯堪的纳维亚
+  book:
+    title: null
+    status: unverified
+    note: 文件内无书名页、版权页与印刷页码；书名与版本须人工确认后才能写成书目
+  raw_file: 02-sources/ch26-scandinavia/raw.md
+  origin_path: C:/Users/<redacted>/Desktop/111/26.md
+  sha256: e57d5600dc95cce85522be5624d54e73cb18490fe5668f0ba9c95e70975a3378
+  counts:
+    lines: 507
+    chars: 40146
+    sections: 22
+    paragraphs: 151
+    sentences: 571
+    figures: 17
+    anomalies: 24
+  received: '2026-12-05'
+  cite_template: 《{book}》第{no}章「{title}」（章节 Markdown 导出，doc_id={doc_id}）；location 用段落锚点与行号，印刷页待补
+- doc_id: ch27-italy-germany-ussr-portugal
+  kind: chapter
+  chapter_no: '27'
+  chapter_title: 意大利、德国、苏联和葡萄牙
+  book:
+    title: null
+    status: unverified
+    note: 文件内无书名页、版权页与印刷页码；书名与版本须人工确认后才能写成书目
+  raw_file: 02-sources/ch27-italy-germany-ussr-portugal/raw.md
+  origin_path: C:/Users/<redacted>/Desktop/111/27.md
+  sha256: dc4aff9294ea0b1e97a65fa02ab0d601c10b232bcfed6956c8983daed6173aeb
+  counts:
+    lines: 1443
+    chars: 86418
+    sections: 35
+    paragraphs: 356
+    sentences: 1176
+    figures: 42
+    anomalies: 38
+  received: '2026-12-05'
+  cite_template: 《{book}》第{no}章「{title}」（章节 Markdown 导出，doc_id={doc_id}）；location 用段落锚点与行号，印刷页待补
+- doc_id: ch28-united-states
+  kind: chapter
+  chapter_no: '28'
+  chapter_title: 美国(1917—1941)
+  book:
+    title: null
+    status: unverified
+    note: 文件内无书名页、版权页与印刷页码；书名与版本须人工确认后才能写成书目
+  raw_file: 02-sources/ch28-united-states/raw.md
+  origin_path: C:/Users/<redacted>/Desktop/111/28.md
+  sha256: 8a1dc0a73553444cd2b2f5c4c7bb116bfcf8a67efc9354982c25c81346bf5229
+  counts:
+    lines: 2090
+    chars: 134065
+    sections: 37
+    paragraphs: 586
+    sentences: 2020
+    figures: 31
+    anomalies: 54
+  received: '2026-12-05'
+  cite_template: 《{book}》第{no}章「{title}」（章节 Markdown 导出，doc_id={doc_id}）；location 用段落锚点与行号，印刷页待补
+- doc_id: ch29-latin-america-caribbean
+  kind: chapter
+  chapter_no: '29'
+  chapter_title: 拉丁美洲：古巴、墨西哥和巴西
+  book:
+    title: null
+    status: unverified
+    note: 文件内无书名页、版权页与印刷页码；书名与版本须人工确认后才能写成书目
+  raw_file: 02-sources/ch29-latin-america-caribbean/raw.md
+  origin_path: C:/Users/<redacted>/Desktop/111/29.md
+  sha256: 655fc6a575ec5f9156bb18691748daaa939bc1f9791b3fda25f81e4564e6bed3
+  counts:
+    lines: 1396
+    chars: 91147
+    sections: 40
+    paragraphs: 373
+    sentences: 1277
+    figures: 17
+    anomalies: 42
+  received: '2026-12-05'
+  cite_template: 《{book}》第{no}章「{title}」（章节 Markdown 导出，doc_id={doc_id}）；location 用段落锚点与行号，印刷页待补
+- doc_id: ch30-latin-america-south
+  kind: chapter
+  chapter_no: '30'
+  chapter_title: 拉丁美洲：智利、阿根廷、
+  book:
+    title: null
+    status: unverified
+    note: 文件内无书名页、版权页与印刷页码；书名与版本须人工确认后才能写成书目
+  raw_file: 02-sources/ch30-latin-america-south/raw.md
+  origin_path: C:/Users/<redacted>/Desktop/111/30.md
+  sha256: 32430962374ffb7d0af0b3730d0c967502cba55ab8d9e8127ba338552681ab1d
+  counts:
+    lines: 670
+    chars: 56936
+    sections: 39
+    paragraphs: 230
+    sentences: 913
+    figures: 7
+    anomalies: 28
+  received: '2026-12-05'
+  cite_template: 《{book}》第{no}章「{title}」（章节 Markdown 导出，doc_id={doc_id}）；location 用段落锚点与行号，印刷页待补
+- doc_id: ch31-commonwealth
+  kind: chapter
+  chapter_no: '31'
+  chapter_title: 英联邦国家：加拿大、澳大利亚和新西兰 (1900—1939)
+  book:
+    title: null
+    status: unverified
+    note: 文件内无书名页、版权页与印刷页码；书名与版本须人工确认后才能写成书目
+  raw_file: 02-sources/ch31-commonwealth/raw.md
+  origin_path: C:/Users/<redacted>/Desktop/111/31.md
+  sha256: 5d2877dbc12fc737813c7f7367db88523e811db3efeb547dbb3c4db89df12900
+  counts:
+    lines: 1233
+    chars: 102718
+    sections: 37
+    paragraphs: 387
+    sentences: 1415
+    figures: 13
+    anomalies: 31
+  received: '2026-12-05'
+  cite_template: 《{book}》第{no}章「{title}」（章节 Markdown 导出，doc_id={doc_id}）；location 用段落锚点与行号，印刷页待补
+- doc_id: ch32-middle-east
+  kind: chapter
+  chapter_no: '32'
+  chapter_title: 近东及中东地区
+  book:
+    title: null
+    status: unverified
+    note: 文件内无书名页、版权页与印刷页码；书名与版本须人工确认后才能写成书目
+  raw_file: 02-sources/ch32-middle-east/raw.md
+  origin_path: C:/Users/<redacted>/Desktop/111/32.md
+  sha256: ebe0fbefda8ce032ab87f9697771afb7e41598127d8b5fb7960a9e4205e93586
+  counts:
+    lines: 1656
+    chars: 110469
+    sections: 54
+    paragraphs: 412
+    sentences: 1438
+    figures: 40
+    anomalies: 54
+  received: '2026-12-05'
+  cite_template: 《{book}》第{no}章「{title}」（章节 Markdown 导出，doc_id={doc_id}）；location 用段落锚点与行号，印刷页待补
+- doc_id: ch33-africa
+  kind: chapter
+  chapter_no: '33'
+  chapter_title: 非洲(1900—1945)
+  book:
+    title: null
+    status: unverified
+    note: 文件内无书名页、版权页与印刷页码；书名与版本须人工确认后才能写成书目
+  raw_file: 02-sources/ch33-africa/raw.md
+  origin_path: C:/Users/<redacted>/Desktop/111/33.md
+  sha256: 8f50dc1f0056d838ce166b27761cd5f9f8152bc90c029d4a6ba77a7b307d6e52
+  counts:
+    lines: 1089
+    chars: 65676
+    sections: 24
+    paragraphs: 292
+    sentences: 910
+    figures: 10
+    anomalies: 25
+  received: '2026-12-05'
+  cite_template: 《{book}》第{no}章「{title}」（章节 Markdown 导出，doc_id={doc_id}）；location 用段落锚点与行号，印刷页待补
+- doc_id: ch34-asia-india-burma
+  kind: chapter
+  chapter_no: '34'
+  chapter_title: 亚洲：印度、缅甸及其他地区
+  book:
+    title: null
+    status: unverified
+    note: 文件内无书名页、版权页与印刷页码；书名与版本须人工确认后才能写成书目
+  raw_file: 02-sources/ch34-asia-india-burma/raw.md
+  origin_path: C:/Users/<redacted>/Desktop/111/34.md
+  sha256: 93f4e1ef48ec0281a3657e93fe2575a51824065400d9c6e1457a7ded7a157ec1
+  counts:
+    lines: 706
+    chars: 37268
+    sections: 20
+    paragraphs: 170
+    sentences: 375
+    figures: 9
+    anomalies: 23
+  received: '2026-12-05'
+  cite_template: 《{book}》第{no}章「{title}」（章节 Markdown 导出，doc_id={doc_id}）；location 用段落锚点与行号，印刷页待补
+- doc_id: ch35-asia-china-siam
+  kind: chapter
+  chapter_no: '35'
+  chapter_title: 亚洲：中国和暹罗
+  book:
+    title: null
+    status: unverified
+    note: 文件内无书名页、版权页与印刷页码；书名与版本须人工确认后才能写成书目
+  raw_file: 02-sources/ch35-asia-china-siam/raw.md
+  origin_path: C:/Users/<redacted>/Desktop/111/35.md
+  sha256: e39728683be5773e653ccb968f348836007626b8bf96be9c887cc875a454fe6a
+  counts:
+    lines: 672
+    chars: 39781
+    sections: 25
+    paragraphs: 190
+    sentences: 404
+    figures: 12
+    anomalies: 18
+  received: '2026-12-05'
+  cite_template: 《{book}》第{no}章「{title}」（章节 Markdown 导出，doc_id={doc_id}）；location 用段落锚点与行号，印刷页待补
+- doc_id: ch36-asia-japan
+  kind: chapter
+  chapter_no: '36'
+  chapter_title: '亚洲: 日本'
+  book:
+    title: null
+    status: unverified
+    note: 文件内无书名页、版权页与印刷页码；书名与版本须人工确认后才能写成书目
+  raw_file: 02-sources/ch36-asia-japan/raw.md
+  origin_path: C:/Users/<redacted>/Desktop/111/36.md
+  sha256: fbeed03fd1ffa55e04ab7c69029a8d19a87f0e3f3efb463578f3a336cb1b20ec
+  counts:
+    lines: 941
+    chars: 62130
+    sections: 21
+    paragraphs: 286
+    sentences: 1147
+    figures: 13
+    anomalies: 28
+  received: '2026-12-05'
+  cite_template: 《{book}》第{no}章「{title}」（章节 Markdown 导出，doc_id={doc_id}）；location 用段落锚点与行号，印刷页待补
+- doc_id: ch37-second-world-war
+  kind: chapter
+  chapter_no: '37'
+  chapter_title: 二战时期
+  book:
+    title: null
+    status: unverified
+    note: 文件内无书名页、版权页与印刷页码；书名与版本须人工确认后才能写成书目
+  raw_file: 02-sources/ch37-second-world-war/raw.md
+  origin_path: C:/Users/<redacted>/Desktop/111/37.md
+  sha256: 32e03e87d4a513d80493a0cc7ae1ecce41e0345e9d57e9dc83b35ecc038919ac
+  counts:
+    lines: 976
+    chars: 92649
+    sections: 31
+    paragraphs: 333
+    sentences: 1624
+    figures: 28
+    anomalies: 43
+  received: '2026-12-05'
+  cite_template: 《{book}》第{no}章「{title}」（章节 Markdown 导出，doc_id={doc_id}）；location 用段落锚点与行号，印刷页待补

@@ -1,0 +1,46 @@
+# 证据表 · latin-america-consumer-goods
+# 生成：scripts/build_evidence.py（evidence_id / source_id / source_span / original_quote 不要手改）
+# 手填：field =「<字段组>/<项目>」，claim_scope = 五级之一
+# 空 field 或空 claim_scope 视为未登记，check_evidence.py 报 E。
+schema_version: 1
+kind: evidence-table
+ku_id: terms/latin-america-consumer-goods.md
+ku_type: term
+doc_id: ch15-other-industrialization
+independence_group: book_ch15-other-industrialization
+evidence:
+- evidence_id: evd-latin-america-consumer-goods-001
+  field: 题名/中文名
+  source_id: ch15-other-industrialization
+  source_span: L23
+  original_quote: 有些工厂生产供小规模农业使用的马车，而其他工厂则生产陶器、瓷器和玻璃，其主要购买者是下层民众以及19世纪后期出现的中产阶级。
+  claim_scope: basic_fact
+  accessed_date: null
+- evidence_id: evd-latin-america-consumer-goods-002
+  field: 创作过程/工艺传统
+  source_id: ch15-other-industrialization
+  source_span: L23
+  original_quote: 这些物件并不是由设计师们创造的，它们遵循了工艺品的传统做法，而后又转型于大中型工业生产系统。
+  claim_scope: basic_fact
+  accessed_date: null
+- evidence_id: evd-latin-america-consumer-goods-003
+  field: 创作过程/经济变化
+  source_id: ch15-other-industrialization
+  source_span: L23
+  original_quote: 在1870年后，拉丁美洲的经济经历了深刻的变化，这主要是由于国外投资的增多以及一些工厂无法与不断增长的进口竞争。
+  claim_scope: basic_fact
+  accessed_date: null
+- evidence_id: evd-latin-america-consumer-goods-004
+  field: 创作过程/本地品牌
+  source_id: ch15-other-industrialization
+  source_span: L23
+  original_quote: 新兴城市中产阶级买不起昂贵的进口家具及其他产品，他们需要国产的能够与之媲美的产品。
+  claim_scope: basic_fact
+  accessed_date: null
+- evidence_id: evd-latin-america-consumer-goods-005
+  field: 创作过程/工业国
+  source_id: ch15-other-industrialization
+  source_span: L23
+  original_quote: 到了20世纪初，巴西、阿根廷和墨西哥已经成为拉丁美洲首屈一指的工业国，而在其他国家，如在哥伦比亚，制造业在国民经济中仅占很小的比重。
+  claim_scope: basic_fact
+  accessed_date: null

@@ -1,0 +1,25 @@
+# 证据表 · noa-noa
+# 生成：scripts/build_evidence.py（evidence_id / source_id / source_span / original_quote 不要手改）
+# 手填：field =「<字段组>/<项目>」，claim_scope = 五级之一
+# 空 field 或空 claim_scope 视为未登记，check_evidence.py 报 E。
+schema_version: 1
+kind: evidence-table
+ku_id: works/noa-noa.md
+ku_type: work
+doc_id: ch18-avant-garde
+independence_group: book_ch18-avant-garde
+evidence:
+- evidence_id: evd-noa-noa-001
+  field: 创作过程/技法
+  source_id: ch18-avant-garde
+  source_span: L31
+  original_quote: 但是对高更而言，版画正是表达强烈情感的最佳载体，他以这种方式粗略地刻了他的插画《香味》（Noa Noa）（Fragrant Scent），作品诠释了他在塔希提岛的生活，该作品于1896年首次出版（图18.02）。
+  claim_scope: basic_fact
+  accessed_date: null
+- evidence_id: evd-noa-noa-002
+  field: 评价与研究/定位
+  source_id: ch18-avant-garde
+  source_span: L31
+  original_quote: 托马斯·比维克（Thomas Bewick）发明的木版雕刻艺术，因为不能画出优美的线条而被弃用，后来又因为平版印刷术的出现，旧式木版画遭受进一步遗弃。
+  claim_scope: basic_fact
+  accessed_date: null

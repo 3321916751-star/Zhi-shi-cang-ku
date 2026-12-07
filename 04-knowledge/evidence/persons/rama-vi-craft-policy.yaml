@@ -1,0 +1,32 @@
+# 证据表 · rama-vi-craft-policy
+# 生成：scripts/build_evidence.py（evidence_id / source_id / source_span / original_quote 不要手改）
+# 手填：field =「<字段组>/<项目>」，claim_scope = 五级之一
+# 空 field 或空 claim_scope 视为未登记，check_evidence.py 报 E。
+schema_version: 1
+kind: evidence-table
+ku_id: persons/rama-vi-craft-policy.md
+ku_type: person
+doc_id: ch35-asia-china-siam
+independence_group: book_ch35-asia-china-siam
+evidence:
+- evidence_id: evd-rama-vi-craft-policy-001
+  field: 创作过程/学校
+  source_id: ch35-asia-china-siam
+  source_span: L334
+  original_quote: 为了重振艺术及手工业，拉玛六世国王在1912年创办了艺术部，次年便启动了艺术及手工艺学校计划，这一计划一方面保留了传统做法，另一方面却从海外引进了新的技术。
+  claim_scope: basic_fact
+  accessed_date: null
+- evidence_id: evd-rama-vi-craft-policy-002
+  field: 创作过程/经济
+  source_id: ch35-asia-china-siam
+  source_span: L334
+  original_quote: 在1915年一篇名为《觉醒、暹罗》（Wake Up, Siam）的文章里，他反对从国外进口物品，并呼吁回到能够自给自足的时代。
+  claim_scope: basic_fact
+  accessed_date: null
+- evidence_id: evd-rama-vi-craft-policy-003
+  field: 创作过程/范本
+  source_id: ch35-asia-china-siam
+  source_span: L334
+  original_quote: 在明治变革中，日本政府及军队扮演了极为强势的角色，拉玛六世国王并不愿以此为范本，他告诫暹罗的商人和劳动者承担更多的责任，而非期望政府作为领导者。
+  claim_scope: basic_fact
+  accessed_date: null

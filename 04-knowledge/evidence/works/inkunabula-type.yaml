@@ -1,0 +1,32 @@
+# 证据表 · inkunabula-type
+# 生成：scripts/build_evidence.py（evidence_id / source_id / source_span / original_quote 不要手改）
+# 手填：field =「<字段组>/<项目>」，claim_scope = 五级之一
+# 空 field 或空 claim_scope 视为未登记，check_evidence.py 报 E。
+schema_version: 1
+kind: evidence-table
+ku_id: works/inkunabula-type.md
+ku_type: work
+doc_id: ch17-modern-design
+independence_group: book_ch17-modern-design
+evidence:
+- evidence_id: evd-inkunabula-type-001
+  field: 题名/中文名
+  source_id: ch17-modern-design
+  source_span: L518
+  original_quote: 1911年，内比奥罗铸造厂（Nebiolo Foundry）在都灵创造出了威尼斯字体（Inkunabula），它基于1476年艾哈德·拉特多尔特（Erhard Ratdolt）在威尼斯使用的字母表。
+  claim_scope: basic_fact
+  accessed_date: null
+- evidence_id: evd-inkunabula-type-002
+  field: 创作过程/批评
+  source_id: ch17-modern-design
+  source_span: L518
+  original_quote: 虽然拉法洛·伯捷里（Rafaello Bertieri）为《复兴运动画报》选择了威尼斯字体，但是这种字体还是在形式上被批评的，因为字母间有太大空隙，并且它从概念上来讲是“一种折返，而不是创新”。
+  claim_scope: basic_fact
+  accessed_date: null
+- evidence_id: evd-inkunabula-type-003
+  field: 创作过程/系列
+  source_id: ch17-modern-design
+  source_span: L518
+  original_quote: 虽然已几乎不是原型，但内比奥罗铸造厂的字体还是表现出了对古典主义的倾向，并背离了自由风格的装饰性字体。
+  claim_scope: basic_fact
+  accessed_date: null

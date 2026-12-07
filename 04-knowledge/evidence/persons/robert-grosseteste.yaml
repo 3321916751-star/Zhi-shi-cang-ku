@@ -1,0 +1,18 @@
+# 证据表 · robert-grosseteste
+# 生成：scripts/build_evidence.py（evidence_id / source_id / source_span / original_quote 不要手改）
+# 手填：field =「<字段组>/<项目>」，claim_scope = 五级之一
+# 空 field 或空 claim_scope 视为未登记，check_evidence.py 报 E。
+schema_version: 1
+kind: evidence-table
+ku_id: persons/robert-grosseteste.md
+ku_type: person
+doc_id: ch04-medieval-islamic
+independence_group: book_ch04-medieval-islamic
+evidence:
+- evidence_id: evd-robert-grosseteste-001
+  field: 教育与师承/学生
+  source_id: ch04-medieval-islamic
+  source_span: L91
+  original_quote: 培根还是第一个系统性讨论光学法则的中世纪作家罗伯特·格罗斯泰斯特（Robert Grosseteste, 1168—1253年）的学生。
+  claim_scope: basic_fact
+  accessed_date: null

@@ -1,0 +1,25 @@
+# 证据表 · marianne-brandt
+# 生成：scripts/build_evidence.py（evidence_id / source_id / source_span / original_quote 不要手改）
+# 手填：field =「<字段组>/<项目>」，claim_scope = 五级之一
+# 空 field 或空 claim_scope 视为未登记，check_evidence.py 报 E。
+schema_version: 1
+kind: evidence-table
+ku_id: persons/marianne-brandt.md
+ku_type: person
+doc_id: ch21-weimar-germany
+independence_group: book_ch21-weimar-germany
+evidence:
+- evidence_id: evd-marianne-brandt-001
+  field: 创作过程/设计
+  source_id: ch21-weimar-germany
+  source_span: L175
+  original_quote: 很快，工作室内唯一的女性，玛瑞安·布兰德（Marianne Brandt, 1893—1983）与其他学生一起，运用莫霍利结构主义绘画与雕塑中的圆环、半球以及相关几何形体来设计茶壶、水罐和果盘。
+  claim_scope: basic_fact
+  accessed_date: null
+- evidence_id: evd-marianne-brandt-002
+  field: 评价与研究/定位
+  source_id: ch21-weimar-germany
+  source_span: L304
+  original_quote: 莱比锡城的康汀·马修（Körting & Matthiesen）公司生产了布兰德的知名设计——床头灯“康登”（Kandem），这款灯具的高度与其他同类产品相似，灯罩与底座间的可旋转支架令使用者能够自由地变换灯光的照射角度（图21.18）。
+  claim_scope: basic_fact
+  accessed_date: null

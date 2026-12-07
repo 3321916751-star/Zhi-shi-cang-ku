@@ -1,0 +1,46 @@
+# 证据表 · guillermo-laborde
+# 生成：scripts/build_evidence.py（evidence_id / source_id / source_span / original_quote 不要手改）
+# 手填：field =「<字段组>/<项目>」，claim_scope = 五级之一
+# 空 field 或空 claim_scope 视为未登记，check_evidence.py 报 E。
+schema_version: 1
+kind: evidence-table
+ku_id: persons/guillermo-laborde.md
+ku_type: person
+doc_id: ch30-latin-america-south
+independence_group: book_ch30-latin-america-south
+evidence:
+- evidence_id: evd-guillermo-laborde-001
+  field: 创作过程/任教
+  source_id: ch30-latin-america-south
+  source_span: L472
+  original_quote: 学校的课程由著名艺术家教授，他们大多来自“美术圈”。
+  claim_scope: basic_fact
+  accessed_date: null
+- evidence_id: evd-guillermo-laborde-002
+  field: 创作过程/双职
+  source_id: ch30-latin-america-south
+  source_span: L472
+  original_quote: 一些艺术家，如吉列尔莫·拉博德，同时在“美术圈”和工业艺术学院教授课程。
+  claim_scope: basic_fact
+  accessed_date: null
+- evidence_id: evd-guillermo-laborde-003
+  field: 创作过程/多才
+  source_id: ch30-latin-america-south
+  source_span: L472
+  original_quote: 尽管主要以画家身份活动，但拉博德也是一个多才多艺的人，在乌拉圭艺术装饰精神的宣扬上发挥了重要作用。
+  claim_scope: basic_fact
+  accessed_date: null
+- evidence_id: evd-guillermo-laborde-004
+  field: 创作过程/海报
+  source_id: ch30-latin-america-south
+  source_span: L472
+  original_quote: 拉博德以其壁画和画作闻名，偶尔也设计海报，并在为乌拉圭百年庆典创造体育海报的比赛中赢得过若干奖项。
+  claim_scope: basic_fact
+  accessed_date: null
+- evidence_id: evd-guillermo-laborde-005
+  field: 创作过程/其他
+  source_id: ch30-latin-america-south
+  source_span: L472
+  original_quote: 他还设计过套装和戏服，另外也为私人别墅的木门制作过浮雕。
+  claim_scope: basic_fact
+  accessed_date: null

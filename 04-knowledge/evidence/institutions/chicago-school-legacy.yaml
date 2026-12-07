@@ -1,0 +1,32 @@
+# 证据表 · chicago-school-legacy
+# 生成：scripts/build_evidence.py（evidence_id / source_id / source_span / original_quote 不要手改）
+# 手填：field =「<字段组>/<项目>」，claim_scope = 五级之一
+# 空 field 或空 claim_scope 视为未登记，check_evidence.py 报 E。
+schema_version: 1
+kind: evidence-table
+ku_id: institutions/chicago-school-legacy.md
+ku_type: institution
+doc_id: ch28-united-states
+independence_group: book_ch28-united-states
+evidence:
+- evidence_id: evd-chicago-school-legacy-001
+  field: 创作过程/对比
+  source_id: ch28-united-states
+  source_span: L719
+  original_quote: 第二次世界大战后，克兰布鲁克的学生和教师对美国家具和室内设计产生了重要影响，和他们不同，莫霍利的课程在摄影方面影响深远，他的学生和教师帮助改变了美国的摄影创作。
+  claim_scope: basic_fact
+  accessed_date: null
+- evidence_id: evd-chicago-school-legacy-002
+  field: 创作过程/摄影平面
+  source_id: ch28-united-states
+  source_span: L719
+  original_quote: 在平面设计方面，凯普斯采用了一种美国其他任何地方并不知道的教学方法，战后许多毕业生在这个领域取得了卓越的成就。
+  claim_scope: basic_fact
+  accessed_date: null
+- evidence_id: evd-chicago-school-legacy-003
+  field: 创作过程/传承
+  source_id: ch28-united-states
+  source_span: L719
+  original_quote: 许多莫霍利的学生成为了设计教师，继续将芝加哥教学体系中的实验性和怀疑精神传递给他们的学生。
+  claim_scope: basic_fact
+  accessed_date: null

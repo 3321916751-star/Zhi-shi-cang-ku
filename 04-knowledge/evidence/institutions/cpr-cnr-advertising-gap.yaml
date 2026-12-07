@@ -1,0 +1,25 @@
+# 证据表 · cpr-cnr-advertising-gap
+# 生成：scripts/build_evidence.py（evidence_id / source_id / source_span / original_quote 不要手改）
+# 手填：field =「<字段组>/<项目>」，claim_scope = 五级之一
+# 空 field 或空 claim_scope 视为未登记，check_evidence.py 报 E。
+schema_version: 1
+kind: evidence-table
+ku_id: institutions/cpr-cnr-advertising-gap.md
+ku_type: institution
+doc_id: ch31-commonwealth
+independence_group: book_ch31-commonwealth
+evidence:
+- evidence_id: evd-cpr-cnr-advertising-gap-001
+  field: 创作过程/差距
+  source_id: ch31-commonwealth
+  source_span: L249
+  original_quote: 加拿大太平洋铁路公司的广告业务远超于其竞争对手加拿大国家铁路（Canadian National Railways，简称 CNR），后者甚至直到 1922 年才完成对各类铁路干线的整合。
+  claim_scope: basic_fact
+  accessed_date: null
+- evidence_id: evd-cpr-cnr-advertising-gap-002
+  field: 创作过程/宣传项目
+  source_id: ch31-commonwealth
+  source_span: L249
+  original_quote: 在两次世界大战之间的岁月中，CNR 未能成功地制定宣传项目来与 CPR 相抗衡，而类似的活动 CPR 早在 19 世纪 80 年代就已经启动了。
+  claim_scope: basic_fact
+  accessed_date: null

@@ -1,0 +1,25 @@
+# 证据表 · sintrax-coffee-percolator
+# 生成：scripts/build_evidence.py（evidence_id / source_id / source_span / original_quote 不要手改）
+# 手填：field =「<字段组>/<项目>」，claim_scope = 五级之一
+# 空 field 或空 claim_scope 视为未登记，check_evidence.py 报 E。
+schema_version: 1
+kind: evidence-table
+ku_id: works/sintrax-coffee-percolator.md
+ku_type: work
+doc_id: ch21-weimar-germany
+independence_group: book_ch21-weimar-germany
+evidence:
+- evidence_id: evd-sintrax-coffee-percolator-001
+  field: 基本信息/设计者
+  source_id: ch21-weimar-germany
+  source_span: L224
+  original_quote: 包豪斯陶器工作室的形式导师格哈德·马克斯（Gerhard Marcks, 1889—1981）与莫霍利·纳吉金属工作室中的学生威廉·华根菲尔德（Wilhelm Wagenfeld, 1900—1990）为耶钠玻璃厂设计了一 件玻璃咖啡壶，其时尚的塑性外形令人能够回想起马克斯的一些学生们所设计的陶瓷造型（图21.12）。
+  claim_scope: basic_fact
+  accessed_date: null
+- evidence_id: evd-sintrax-coffee-percolator-002
+  field: 基本信息/时间
+  source_id: ch21-weimar-germany
+  source_span: L361
+  original_quote: 当包豪斯迁至德绍后，魏玛时期的陶器工作室主管格哈德·马克斯前往哈雷艺术和设计学院任教，1928年，他成为该校的校长，自1925年至1930年，马克思在哈雷艺校与威廉·华根菲尔德一起为耶钠玻璃制品公司（Jena Glass Company）设计了那款著名的辛特拉咖啡渗滤壶（Sintrax coffee percolator）。
+  claim_scope: basic_fact
+  accessed_date: null

@@ -1,0 +1,348 @@
+# =============================================================================
+# 设计史领域 · 知识元类型适配决策
+# =============================================================================
+# 这是本系统**唯一**由人做判断的文件。01-domain/ 下的产物全部由它与原始契约
+# 抽取结果合并生成，可以随时整体删除重建；本文件不可被生成脚本覆盖。
+#
+# 三条纪律：
+#   1. 本文件只声明「结构决策」，不写任何来源事实。设计史的具体内容等第三步章节。
+#   2. 所有未经章节验证的假设，status 一律为 proposed，不得当作已定规则使用。
+#   3. 不得新增顶层元数据字段（原契约硬约束）。领域扩展只能走 sub_type / tags / 正文分组。
+# =============================================================================
+
+version: "1.0"
+updated: "2026-12-01"
+status: 待章节校验（第三步）
+
+domain:
+  name: 设计史
+  code: design-history
+  language: zh
+  note: >-
+    当前仅完成类型与字段层适配。没有摄入任何来源，没有建任何卡片，
+    也没有对设计史的事实做任何断言。
+
+# -----------------------------------------------------------------------------
+# 1. 类型取舍
+# -----------------------------------------------------------------------------
+type_plan:
+  order:
+    - person
+    - family
+    - institution
+    - place
+    - work
+    - publication
+    - archive
+    - term
+    - procedure
+    - event
+
+  roles:
+    person:
+      role: core
+      reason: >-
+        设计师、工匠、企业家、理论家、教育家是设计史的主叙述单位；
+        原契约 person 字段组已覆盖身份、师承、履历与作品清单。
+    family:
+      role: conditional
+      reason: >-
+        仅在「设计世家」「家族企业」「代际传承」这类语境下建卡。
+        降级理由：原契约对家族卡有明确约束——同姓不证明同族、联姻不合并两家族，
+        为类型完整性而硬造家族卡正好违反该约束。
+    institution:
+      role: core
+      reason: >-
+        设计学校、公司、工厂、博物馆、行业协会、政府机构是设计史的制度层；
+        原契约把机构与政治实体合为一类，可覆盖国立机构与国营厂。
+    place:
+      role: core
+      reason: >-
+        城市、厂区、展场、建筑与室内空间；原契约已有 building 子类，
+        可容纳「建筑作为设计对象」而不必新开类型。
+    work:
+      role: core
+      reason: >-
+        设计史的主要对象类型。原契约 work 的标题即「艺术作品与设计对象」，
+        已含材料媒介、尺寸、形制、编码、实例边界等设计史必需字段。
+    publication:
+      role: core
+      reason: >-
+        设计史高度依赖印刷品：专业期刊、展览图录、厂商样本册、年鉴。
+        该类来自 INFO-KU §6.5（八类体系），PNP 九类体系中未登记，故需显式引入。
+    archive:
+      role: core
+      reason: >-
+        设计手稿、工程图纸、委托合同、通信、照片等一手材料；
+        原契约强调原件／抄本／刊录／转引须分层，正是设计史档案使用的要害。
+    term:
+      role: core
+      reason: >-
+        风格、技法、材料、职业称谓等概念层。原契约要求区分「定义」与
+        「单件实例特征」，可防止把某个个案提升为通用定义。
+    procedure:
+      role: core
+      reason: >-
+        工艺、制造流程、委托与付款惯例、教学法。原契约要求写清
+        operating_mechanism（输入如何变输出），这是工艺类知识的核心。
+    event:
+      role: core
+      reason: >-
+        展览、竞赛、建厂、教学改革、罢工等具体发生。
+        原契约区分「计划／尝试／取消／实际发生」，设计史常见这四态混写。
+
+  introduce:
+    publication:
+      from: info_only_types
+      fields: 26
+      note: >-
+        引入代价是需要把 INFO-KU §6.5 的 publication 字段并入注册表；
+        该类型没有 PNP 中文分组，正文分组回退到共用骨架（名称／基本信息／详细条目／本章相关内容）。
+
+  directory_overrides:
+    publication:
+      directory: 04-knowledge/units/publications/
+      basis: >-
+        INFO-KU/examples/publication--albums-statistique-graphique.md 第 234 行记录的
+        历史文件路径即 04-knowledge/units/publications/，沿用该约定，非自行拟定。
+
+  not_adopted:
+    - code: institution_polity_split
+      note: >-
+        原契约已把「政治实体」并入 institution，本系统不拆分。
+        若第三步出现国家／政权作为设计政策主体，仍归 institution，用 sub_type 区分。
+    - code: style_movement
+      note: >-
+        不新开「风格／流派」类型。当前归 term（作为概念，写定义、边界、辨析），
+        有组织、有宣言、有成员与活动时按 event + institution 组合表达。
+        这条是待验证的建模假设，见 open_questions Q1。
+
+# -----------------------------------------------------------------------------
+# 2. 公共字段的冲突裁决
+# -----------------------------------------------------------------------------
+# 原契约两处不一致，必须显式定夺，否则建卡时会反复摇摆。
+required_common:
+  buildable:
+    fields: [title, name_en, type, evidence_status, sources, created, updated]
+    basis: PNP-KU/按类型/00-通用规则与元数据.md §2.1「最小字段」
+    meaning: 缺任一项即不能成卡。
+  verifiable:
+    fields: [confidence, consensus, source_count, last_verified, review_due, version]
+    basis: INFO-KU §4.1「全部八类都必需」
+    meaning: 不阻塞建卡，但 consensus 一旦从 tentative 升级，就必须补齐。
+
+conflict_resolution:
+  - id: C1
+    issue: >-
+      INFO-KU §4.1 称 12 项「全部八类都必需」，PNP §2.1 的最小字段只有 7 项，
+      且 PNP §2.2 明确 last_verified「只有实际验证事件发生后才填写」、
+      review_due「无复查安排不制造日期」。
+    decision: 分两级：buildable（7 项）用于建卡，verifiable（6 项）用于升级共识状态。
+    rationale: >-
+      两者并不真冲突，是「建卡门槛」与「验证门槛」被写在了同一张表里。
+      强行统一为 12 项会导致为了填 last_verified 而编造验证日期，违反不做假的前提。
+
+  - id: C2
+    issue: 同名语义字段在两套体系中重名或近义（如 name_en 与 official_name／action_name／title_original）。
+    decision: 公共 name_en 保留为检索用规范名；类型内专有名称字段照原契约保留，不互相替代。
+    rationale: 原契约 §4.3 明确「更名必须保留字段值和证据」；删字段等于销毁已确认信息。
+
+  - id: C3
+    issue: family 与 archive 在 INFO-KU §6 中没有 snake_case 字段字典。
+    decision: 注册表把这两类的 fields 留空，只用中文分组与共用正文骨架建卡。
+    rationale: >-
+      原契约未提供字段名，若直接补一套等于我替原契约立规。
+      等第三步章节确认真实需要哪些槽位后再定名，届时补进 domain-adaptation.yaml。
+
+# -----------------------------------------------------------------------------
+# 3. 领域内必填提升（只提升既有字段，不新增）
+# -----------------------------------------------------------------------------
+field_emphasis:
+  person:
+    - field: occupation
+      when: 该人物在设计史叙述中以职业身份出现
+      reason: 设计史人物的身份（设计师／工匠／企业家）直接决定其作品与关系的解读方式。
+    - field: contribution_scope
+      when: always
+      reason: 原契约要求区分「本人贡献」与「后世应用」，防止把影响全部归给个人。
+  work:
+    - field: creator
+      when: always
+      reason: 作品卡若无法指认创作者，必须写明「未详」并说明归属状态，不能留空。
+    - field: material_medium
+      when: always
+      reason: 材料与媒介是设计史断代与工艺判断的基本依据。
+    - field: instance_boundary
+      when: 存在系列、型号、版本、复制品并存
+      reason: >-
+        设计史大量对象以「系列／型号／再版」形态存在（家具型号、字体字重、印刷版次）。
+        原契约要求区分单件／系列／版本／复制品，否则一张卡会把整个系列说成一件。
+  institution:
+    - field: institution_type
+      when: always
+      reason: 学校／公司／工厂／博物馆的职能与史料类型完全不同，不能只写「重要机构」。
+  place:
+    - field: place_type
+      when: always
+      reason: 城市、厂区、展场、建筑空间的空间性质不同，混写会导致关系端点错误。
+  publication:
+    - field: publication_type
+      when: always
+      reason: 期刊、专著、图录、样本册的著录与引用方式不同。
+    - field: bibliographic_boundary
+      when: 期刊／系列／年鉴
+      reason: 系列时段与单卷覆盖期常被混为一谈，原契约已把它列为该类必写边界。
+  term:
+    - field: definition
+      when: always
+      reason: 术语卡的核心是定义与必要特征，不能以单个例子代替概念。
+    - field: distinctions
+      when: 与近邻术语易混
+      reason: 设计史术语近义密集（如工艺／技术／技法），不辨析即无法检索。
+  procedure:
+    - field: process_steps
+      when: always
+      reason: 工艺卡必须写出有序步骤与结果。
+    - field: operating_mechanism
+      when: always
+      reason: 原契约称其为 procedure 的核心知识——输入经操作如何产生结果。
+  event:
+    - field: date_range
+      when: always
+      reason: 设计史事件常有筹备／开幕／持续／终止多段，单一日期会抹掉阶段。
+    - field: participants
+      when: always
+      reason: 展览、竞赛、建厂的主体不明会导致因果归错。
+
+# -----------------------------------------------------------------------------
+# 4. 领域子类建议（全部为假设，第三步章节验证后再定）
+# -----------------------------------------------------------------------------
+sub_types:
+  status: proposed
+  note: >-
+    下列子类是根据设计史常见对象形态提出的词汇表假设，**尚未经任何来源验证**。
+    建卡时可用，但必须在卡片正文说明判断依据；第三步拿到章节后应做增删。
+  person: [designer, craftsman, entrepreneur, educator, critic, patron, engineer, scholar]
+  work: [furniture, graphic, typeface, product, interior, textile, ceramics, metalwork, glass, vehicle, exhibition_design, tool, weapon, vessel]
+  institution: [school, company, factory, museum, association, government_body, workshop]
+  place: [city, building, factory_site, exhibition_venue, district, site]
+  publication: [periodical, monograph, catalogue, trade_catalogue, annual, manual]
+  archive: [drawing, manuscript, correspondence, contract, photograph, sample_book]
+  term: [style, technique, material, craft_terminology, professional_title, periodization]
+  procedure: [craft_process, manufacturing, commissioning, pedagogy, printing]
+  event: [exhibition, competition, founding, reform, strike, commission]
+  family: [dynasty, family_firm]
+  revision:
+    at: 2026-12-01
+    basis: 第一章「史前时代」建卡实测
+    added:
+      - {type: work, name: tool, why: "手斧、绿岩斧、扁斧、镰刀——本章有 6 处器物描述，原词表无石器类"}
+      - {type: work, name: weapon, why: "矛、箭、候姆皋弓；本章把弓箭作为复合抛射武器讨论"}
+      - {type: work, name: vessel, why: "陶罐/陶制炊具，本章明确说它不同于工具（装盛器皿）"}
+      - {type: person, name: scholar, why: "托姆森、威尔逊、利基等考古学家／艺术史学者，原词表只有 designer/critic 等职业"}
+      - {type: place, name: site, why: "奥杜韦峡谷、洞穴遗址；原词表只有 city/building/factory_site"}
+      - {type: term, name: periodization, why: "三时代体系与石器时代内部分期，是本章的框架性概念"}
+    still_proposed: 全部子类仍为 proposed；本章只证明这些槽位有人用，未证明词表划分正确
+
+# -----------------------------------------------------------------------------
+# 5. 硬约束（违反即拒建卡）
+# -----------------------------------------------------------------------------
+hard_constraints:
+  - id: H1
+    rule: 不得新增顶层元数据字段
+    basis: 原契约「任何类型不得新增元数据字段」
+    enforcement: validate_ku.py 对未知顶层字段报 ERROR
+  - id: H2
+    rule: 无证据不赋值；未查清写「未查清／资料未载／不适用」，不得留空冒充已核
+    basis: INFO-KU §3「未知、未查、资料未载、不适用与待补要求分清」
+    enforcement: validate_ku.py 检出空值占位与占位符残留
+  - id: H3
+    rule: 引文不得用句意摘要冒充
+    basis: PNP §2.1 original_quotes.text 要求「不把句意摘要反译为引文」
+    enforcement: validate_ku.py 比对 original_quotes.text 与 sentence_summary
+  - id: H4
+    rule: 证据路径必须指向本机可解析文件或真实 URL，不得沿用他人机器的绝对路径
+    basis: PNP §2.1「不得填不存在的假路径」
+    enforcement: validate_ku.py 检出 C:/Users/<他人>/ 形式路径
+  - id: H5
+    rule: 工作流水账不得写入知识字段
+    basis: INFO-KU §7「本次收窄／Batch 314 已复读／门禁通过应移到工作包」
+    enforcement: validate_ku.py 扫描过程痕迹用语
+
+# -----------------------------------------------------------------------------
+# 6. 待第三步章节回答的问题
+# -----------------------------------------------------------------------------
+open_questions:
+  - id: Q1
+    question: 「风格／流派」是否需要独立类型，还是 term + event + institution 组合足够？
+    blocked_by: 第三步章节中是否出现以风格为叙述主体的段落
+    status: parked
+    decision: "不新增类型。风格／流派用 term 卡承载，配 style_of 谓词连到 work/procedure。"
+    trigger: "出现整段或整节以风格／流派为叙述主体（如「某风格在某时期形成，其特征为…」）。"
+    basis: "本章仅 s05.p03「尽管各地的绘画风格不同」一句，blocked_by 条件未满足。"
+    decided_at: 2026-12-02
+    decided_by: run-2026-12-02
+  - id: Q2
+    question: 建筑与室内空间继续归 place.building，还是需要独立类型？
+    blocked_by: 章节中建筑是被当作「设计物」还是「发生地点」
+    status: decided
+    decision: "按叙述角色定：以「被设计的作品」出现 → 建 work 卡，所在地写 location 组；以「发生地点」出现 → 用 place.building，不另建类型。两者同章并存时建 work 卡，place 只作 location 值。"
+    basis: "设计史的叙述焦点是「谁设计、形式有何意图」，落在 work 的设计者/年代/形式/意义字段组；place.building 保留给遗址与地点义。本章无建筑（s04.p12「建造固定居所」一句），口径先定，第二章首现时复核。"
+    decided_at: 2026-12-02
+    decided_by: run-2026-12-02
+  - id: Q3
+    question: family 与 archive 的真实槽位是什么？
+    blocked_by: 章节中是否出现设计世家、手稿、图纸、合同类材料
+    status: parked
+    decision: "family 与 archive 保留在类型表中，但本章不建卡、不设槽位。"
+    trigger: "出现具名家族三代以上传承（family），或图纸／手稿／合同作为叙述对象（archive）。"
+    basis: "本章无设计世家、无档案材料；s07 的 4 条书目是参考文献，不是档案。"
+    decided_at: 2026-12-02
+    decided_by: run-2026-12-02
+  - id: Q4
+    question: 是否需要「材料／工艺」独立类型以支撑物质文化研究？
+    blocked_by: 章节对材料的论述密度
+    status: parked
+    decision: "不新增「材料／工艺」类型。材料记在 work.材质 与 procedure.原料 字段。"
+    trigger: "出现以材料为主体的整节论述（如「青铜的出现改变了…」）。"
+    basis: "本章材料只作为工序的一环出现（阿舍利选料、绳文陶土、骨角木材），论述密度不足以支撑独立类型。"
+    decided_at: 2026-12-02
+    decided_by: run-2026-12-02
+  - id: Q10
+    question: 岩画该按「遗址（place）」还是「图像（work）」建卡？一面洞壁算一件，还是整窟算一件？
+    blocked_by: 章节是否对单幅图像给出可著录的信息（题名、尺寸、作者、编号）
+    status: decided
+    decision: >-
+      遗址建 place（sub_type: site），图像不建 work 卡；图像作为作品类别的共性论述，
+      归一张 term 卡（terms/rock-art）。单幅图像一律不建卡。
+      「一面洞壁算一件还是整窟算一件」这个问题本库不回答——因为不收图像层。
+      只以名录出现的遗址（佩什摩尔、拉斯科、哥姆洞穴、阿尔塔米拉、卡斯蒂约）不建卡。
+    basis: >-
+      本章 s05 四段的描述单位是「遗址／地区的图像群」（「数百处遗迹…上千幅图画」「这些地方的图画」），
+      没有逐幅交代：无题名、无尺寸、无编号、无作者。work 的十个字段组里有五组（尺寸、委托与赞助、
+      版本与存世、所有权与流传、保管与存放）在这一节一句都落不下来；place 的名称／所在／分期归属／
+      历史角色／相关活动五组，则与本章实际给出的信息逐项对得上。这与 Q2「按叙述角色定」同一判据，
+      也与 Q15「不为缺著录的单件建卡」同一原则。
+    consequence: >-
+      代价一：遗址与类别之间没有谓词可连——instance_of 的值域是 work/term，place 不在定义域内，
+      故六张新卡全部无关系（REL.NONE 为 I，不是错误）。代价二：单址字段大面积「本章未载」，
+      全局覆盖率由 87% 降到 82%，这是如实记账的结果，不是退步。补偿路径见 Q21。
+    decided_at: 2026-12-02
+    decided_by: run-2026-12-02
+  - id: Q21
+    question: 上级地理实体（国别、大区、沙漠、山脉）是否入库？place→place 的「位于」用什么谓词？
+    blocked_by: 章节是否把某个上级地理实体当作叙述对象，而非只作方位状语
+    status: parked
+    decision: >-
+      暂不入库。place→place 只用 part_of（同层、部件—整体），不用它冒充「位于」；
+      该用而未用时留 REL.NONE，不造边。
+    trigger: >-
+      出现以下任一情形即解冻：①某国别／大区在本章有独立段落（非方位状语）；
+      ②关系层（第⑦步）需要拓扑连通，且悬空端点超过 3 个；③出现跨遗址的传播／影响叙述，
+      必须经过上级地理实体才能表达。
+    basis: >-
+      本轮 6 张卡的地理上级（印度中央邦、澳大利亚、法国西南部、撒哈拉沙漠）在本章全部只作方位状语，
+      最长的交代是「撒哈拉沙漠地区的人们仍旧维持着游牧生活」一句。为挂一条 part_of 而建四张只有名字的壳卡，
+      违反 Q7「宁可写未记，不写看起来完整的空值」。
+    decided_at: 2026-12-02
+    decided_by: run-2026-12-02

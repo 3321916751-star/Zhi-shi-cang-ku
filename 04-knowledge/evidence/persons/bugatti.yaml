@@ -1,0 +1,32 @@
+# 证据表 · bugatti
+# 生成：scripts/build_evidence.py（evidence_id / source_id / source_span / original_quote 不要手改）
+# 手填：field =「<字段组>/<项目>」，claim_scope = 五级之一
+# 空 field 或空 claim_scope 视为未登记，check_evidence.py 报 E。
+schema_version: 1
+kind: evidence-table
+ku_id: persons/bugatti.md
+ku_type: person
+doc_id: ch22-france
+independence_group: book_ch22-france
+evidence:
+- evidence_id: evd-bugatti-001
+  field: 基本信息/身份
+  source_id: ch22-france
+  source_span: L182
+  original_quote: 这家公司的成功部分源于他们积极聘请外部设计师工作，其中意大利的埃托雷·布加蒂（Ettore Bugatti, 1881—1947）是最早的设计师之一。
+  claim_scope: basic_fact
+  accessed_date: null
+- evidence_id: evd-bugatti-002
+  field: 创作过程/作品
+  source_id: ch22-france
+  source_span: L182
+  original_quote: 布加蒂的设计的“宝贝”汽车的第一版在1905年完成。
+  claim_scope: basic_fact
+  accessed_date: null
+- evidence_id: evd-bugatti-003
+  field: 创作过程/作品
+  source_id: ch22-france
+  source_span: L182
+  original_quote: 它是一款小型两座车，具有帆布顶棚和优雅的弧线型车身。
+  claim_scope: basic_fact
+  accessed_date: null

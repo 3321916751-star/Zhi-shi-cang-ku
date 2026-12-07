@@ -1,0 +1,25 @@
+# 证据表 · george-sakier-bathrooms
+# 生成：scripts/build_evidence.py（evidence_id / source_id / source_span / original_quote 不要手改）
+# 手填：field =「<字段组>/<项目>」，claim_scope = 五级之一
+# 空 field 或空 claim_scope 视为未登记，check_evidence.py 报 E。
+schema_version: 1
+kind: evidence-table
+ku_id: persons/george-sakier-bathrooms.md
+ku_type: person
+doc_id: ch28-united-states
+independence_group: book_ch28-united-states
+evidence:
+- evidence_id: evd-george-sakier-bathrooms-001
+  field: 创作过程/任职
+  source_id: ch28-united-states
+  source_span: L385
+  original_quote: 1927年起，乔治·塞奇尔（George Sakier, 1897—1988）开始为美国散热器和标准洁具公司设计浴室设备，他成为了这家公司的设计部总监。
+  claim_scope: basic_fact
+  accessed_date: null
+- evidence_id: evd-george-sakier-bathrooms-002
+  field: 创作过程/教育
+  source_id: ch28-united-states
+  source_span: L385
+  original_quote: 塞奇尔同时受过艺术与工程教育，不仅创造了现代浴室设备，而且1933年他还设计了全套预制卫浴单元，并售出上千套。
+  claim_scope: basic_fact
+  accessed_date: null

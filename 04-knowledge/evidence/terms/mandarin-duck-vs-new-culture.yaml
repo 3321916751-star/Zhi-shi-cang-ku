@@ -1,0 +1,25 @@
+# 证据表 · mandarin-duck-vs-new-culture
+# 生成：scripts/build_evidence.py（evidence_id / source_id / source_span / original_quote 不要手改）
+# 手填：field =「<字段组>/<项目>」，claim_scope = 五级之一
+# 空 field 或空 claim_scope 视为未登记，check_evidence.py 报 E。
+schema_version: 1
+kind: evidence-table
+ku_id: terms/mandarin-duck-vs-new-culture.md
+ku_type: term
+doc_id: ch35-asia-china-siam
+independence_group: book_ch35-asia-china-siam
+evidence:
+- evidence_id: evd-mandarin-duck-vs-new-culture-001
+  field: 创作过程/对比
+  source_id: ch35-asia-china-siam
+  source_span: L258
+  original_quote: 最广为人知的畅销文学流派当属“鸳鸯蝴蝶派”（Mandarin Duck and Butterfly School），与之形成对比的是态度严肃的“新文化”（New Culture）作家，他们希望在小说中将中国塑造为一个新兴的现代国家。
+  claim_scope: basic_fact
+  accessed_date: null
+- evidence_id: evd-mandarin-duck-vs-new-culture-002
+  field: 创作过程/主观
+  source_id: ch35-asia-china-siam
+  source_span: L258
+  original_quote: “新文化”作家通常在浪漫的氛围下试图将自己的故事置于现实的情景之中，不同于日本，无论是表现主义、未来主义或是源于达达主义的先锋派文学理论，都不能引起中国作家的兴趣，较之于文学形式的纯粹美学体验而言，他们更关心自己的主观经验。
+  claim_scope: basic_fact
+  accessed_date: null

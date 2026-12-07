@@ -1,0 +1,25 @@
+# 证据表 · industrial-arts-reform-1927
+# 生成：scripts/build_evidence.py（evidence_id / source_id / source_span / original_quote 不要手改）
+# 手填：field =「<字段组>/<项目>」，claim_scope = 五级之一
+# 空 field 或空 claim_scope 视为未登记，check_evidence.py 报 E。
+schema_version: 1
+kind: evidence-table
+ku_id: terms/industrial-arts-reform-1927.md
+ku_type: term
+doc_id: ch30-latin-america-south
+independence_group: book_ch30-latin-america-south
+evidence:
+- evidence_id: evd-industrial-arts-reform-1927-001
+  field: 创作过程/改革
+  source_id: ch30-latin-america-south
+  source_span: L63
+  original_quote: 1927 年，作为伊瓦涅斯政权承诺的大规模教育改革的一部分，艺术和贸易学院的课程进行了修订，同时还引入了为培养工业工程师而增设的第三级课程。
+  claim_scope: basic_fact
+  accessed_date: null
+- evidence_id: evd-industrial-arts-reform-1927-002
+  field: 创作过程/目的
+  source_id: ch30-latin-america-south
+  source_span: L63
+  original_quote: 根据教育部为应用艺术立法的变化来看，增设的课程是为了培训工人，从而进一步发展更发达的工业经济。
+  claim_scope: basic_fact
+  accessed_date: null

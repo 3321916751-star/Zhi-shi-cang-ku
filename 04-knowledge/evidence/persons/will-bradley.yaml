@@ -1,0 +1,46 @@
+# 证据表 · will-bradley
+# 生成：scripts/build_evidence.py（evidence_id / source_id / source_span / original_quote 不要手改）
+# 手填：field =「<字段组>/<项目>」，claim_scope = 五级之一
+# 空 field 或空 claim_scope 视为未登记，check_evidence.py 报 E。
+schema_version: 1
+kind: evidence-table
+ku_id: persons/will-bradley.md
+ku_type: person
+doc_id: ch13-united-states
+independence_group: book_ch13-united-states
+evidence:
+- evidence_id: evd-will-bradley-001
+  field: 题名/中文名
+  source_id: ch13-united-states
+  source_span: L955
+  original_quote: 尽管高迪在芝加哥的作为首度显现出一名自由设计师的生活状况，但威尔·布拉德利（Will Bradley）这样一位有才华的对于字体有着特殊灵感的绘图师还是可以游刃有余地从事包括插画、排字、字体、书籍设计和版式格局的行业，但又不受限于其中任何一项。
+  claim_scope: basic_fact
+  accessed_date: null
+- evidence_id: evd-will-bradley-002
+  field: 创作过程/封面
+  source_id: ch13-united-states
+  source_span: L957
+  original_quote: 布拉德利在1894年获得了第一个重要的委托，当时，芝加哥一家名为《尹兰德印刷》（Inland Printer）的印刷业期刊邀请他设计永久性封面。
+  claim_scope: basic_fact
+  accessed_date: null
+- evidence_id: evd-will-bradley-003
+  field: 创作过程/招贴
+  source_id: ch13-united-states
+  source_span: L959
+  original_quote: 布拉德利还从斯通和金博尔公司接到了很多项目，尤其是一系列宣传《小伙子》杂志的招贴。
+  claim_scope: basic_fact
+  accessed_date: null
+- evidence_id: evd-will-bradley-004
+  field: 创作过程/招贴
+  source_id: ch13-united-states
+  source_span: L959
+  original_quote: 相反，他给予两者均等的视觉重量，以优美的描线平衡了大体积的字样。
+  claim_scope: source_claim
+  accessed_date: null
+- evidence_id: evd-will-bradley-005
+  field: 创作过程/印刷所
+  source_id: ch13-united-states
+  source_span: L961
+  original_quote: 一年以后，他创立了韦赛德印刷所，这或许是受了威廉·莫里斯的凯姆斯科特印刷所的启发。
+  claim_scope: basic_fact
+  accessed_date: null

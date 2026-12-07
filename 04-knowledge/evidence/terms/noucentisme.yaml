@@ -1,0 +1,32 @@
+# 证据表 · noucentisme
+# 生成：scripts/build_evidence.py（evidence_id / source_id / source_span / original_quote 不要手改）
+# 手填：field =「<字段组>/<项目>」，claim_scope = 五级之一
+# 空 field 或空 claim_scope 视为未登记，check_evidence.py 报 E。
+schema_version: 1
+kind: evidence-table
+ku_id: terms/noucentisme.md
+ku_type: term
+doc_id: ch24-western-southern-europe
+independence_group: book_ch24-western-southern-europe
+evidence:
+- evidence_id: evd-noucentisme-001
+  field: 基本信息/提出
+  source_id: ch24-western-southern-europe
+  source_span: L687
+  original_quote: 何塞普·普格·卡特费茨的设计，甚至是展览整体的设计都是基于“新百年主义”（Noucentisme）。
+  claim_scope: basic_fact
+  accessed_date: null
+- evidence_id: evd-noucentisme-002
+  field: 创作过程/主张
+  source_id: ch24-western-southern-europe
+  source_span: L687
+  original_quote: 他认为此主义呼吁人们回归到古典的、完美的秩序和文明中。
+  claim_scope: basic_fact
+  accessed_date: null
+- evidence_id: evd-noucentisme-003
+  field: 创作过程/立场
+  source_id: ch24-western-southern-europe
+  source_span: L687
+  original_quote: 新百年主义者拒绝接受现代建筑和设计技术上的、简约的形式，尽管这些风格已经在德国和欧洲其他地区广为流行了。
+  claim_scope: basic_fact
+  accessed_date: null

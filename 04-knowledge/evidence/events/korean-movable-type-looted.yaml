@@ -1,0 +1,32 @@
+# 证据表 · korean-movable-type-looted
+# 生成：scripts/build_evidence.py（evidence_id / source_id / source_span / original_quote 不要手改）
+# 手填：field =「<字段组>/<项目>」，claim_scope = 五级之一
+# 空 field 或空 claim_scope 视为未登记，check_evidence.py 报 E。
+schema_version: 1
+kind: evidence-table
+ku_id: events/korean-movable-type-looted.md
+ku_type: event
+doc_id: ch07-cultural-encounters
+independence_group: book_ch07-cultural-encounters
+evidence:
+- evidence_id: evd-korean-movable-type-looted-001
+  field: 创作过程/夺取
+  source_id: ch07-cultural-encounters
+  source_span: L505
+  original_quote: 耶稣会印刷厂运作了三年之后，未来的幕府将军丰臣秀吉抢夺了朝鲜印刷部门，带回了印刷设备和活字印刷术。
+  claim_scope: basic_fact
+  accessed_date: null
+- evidence_id: evd-korean-movable-type-looted-002
+  field: 创作过程/应用
+  source_id: ch07-cultural-encounters
+  source_span: L505
+  original_quote: 这些战利品献给了后阳成（Go-Yozei）天皇，并立即投入了使用。
+  claim_scope: basic_fact
+  accessed_date: null
+- evidence_id: evd-korean-movable-type-looted-003
+  field: 创作过程/字型
+  source_id: ch07-cultural-encounters
+  source_span: L505
+  original_quote: 1593年，日本利用朝鲜的活字印刷印制了第一批书籍，后阳成天皇启用了一套日语字型，他和继承者用此印刷的一系列书籍被后世称为“皇家版本”。
+  claim_scope: basic_fact
+  accessed_date: null

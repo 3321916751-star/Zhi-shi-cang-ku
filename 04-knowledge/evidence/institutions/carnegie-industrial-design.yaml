@@ -1,0 +1,39 @@
+# 证据表 · carnegie-industrial-design
+# 生成：scripts/build_evidence.py（evidence_id / source_id / source_span / original_quote 不要手改）
+# 手填：field =「<字段组>/<项目>」，claim_scope = 五级之一
+# 空 field 或空 claim_scope 视为未登记，check_evidence.py 报 E。
+schema_version: 1
+kind: evidence-table
+ku_id: institutions/carnegie-industrial-design.md
+ku_type: institution
+doc_id: ch28-united-states
+independence_group: book_ch28-united-states
+evidence:
+- evidence_id: evd-carnegie-industrial-design-001
+  field: 基本信息/时间
+  source_id: ch28-united-states
+  source_span: L691
+  original_quote: 以前各类艺术学院提供了装饰艺术方面的教育，但美国第一个培养工业设计师的项目于1934年开办于匹兹堡的卡耐基理工学院。
+  claim_scope: basic_fact
+  accessed_date: null
+- evidence_id: evd-carnegie-industrial-design-002
+  field: 创作过程/教师
+  source_id: ch28-united-states
+  source_span: L691
+  original_quote: 主要教师有曾经在西屋电器公司担任设计师的唐纳德·多纳（Donald Dohner, 1897—1943）。
+  claim_scope: basic_fact
+  accessed_date: null
+- evidence_id: evd-carnegie-industrial-design-003
+  field: 创作过程/教师
+  source_id: ch28-united-states
+  source_span: L691
+  original_quote: 后来油画教授亚历山大·考斯特罗（Alexander Kostellow, 1900—1954）加入，教授先导课程，向学生展示如何将艺术和实用的品质加入到工业产品设计中。
+  claim_scope: basic_fact
+  accessed_date: null
+- evidence_id: evd-carnegie-industrial-design-004
+  field: 创作过程/课程
+  source_id: ch28-united-states
+  source_span: L691
+  original_quote: 学生也学习材料、模型制作和工业流程，并且通过参观工厂了解生产。
+  claim_scope: basic_fact
+  accessed_date: null

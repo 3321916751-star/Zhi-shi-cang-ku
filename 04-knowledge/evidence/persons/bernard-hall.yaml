@@ -1,0 +1,39 @@
+# 证据表 · bernard-hall
+# 生成：scripts/build_evidence.py（evidence_id / source_id / source_span / original_quote 不要手改）
+# 手填：field =「<字段组>/<项目>」，claim_scope = 五级之一
+# 空 field 或空 claim_scope 视为未登记，check_evidence.py 报 E。
+schema_version: 1
+kind: evidence-table
+ku_id: persons/bernard-hall.md
+ku_type: person
+doc_id: ch14-canada-australia-nz
+independence_group: book_ch14-canada-australia-nz
+evidence:
+- evidence_id: evd-bernard-hall-001
+  field: 题名/中文名
+  source_id: ch14-canada-australia-nz
+  source_span: L222
+  original_quote: 这个墨尔本组织的成员之一，维多利亚国家美术馆总监伯纳德·霍尔（Bernard Hall, 1859—1935年），基于讨论将一种实用美术课程引入国家美术馆各下属学校。
+  claim_scope: basic_fact
+  accessed_date: null
+- evidence_id: evd-bernard-hall-002
+  field: 创作过程/教学
+  source_id: ch14-canada-australia-nz
+  source_span: L222
+  original_quote: 该课程由另一成员，建筑师盖伊恩·珀切斯（Guyon Purchas, 1862—1940年）教授，他的学生们造出了各种各样的受到中世纪家具影响的靠椅、柜子和箱子。
+  claim_scope: basic_fact
+  accessed_date: null
+- evidence_id: evd-bernard-hall-003
+  field: 创作过程/内置家具
+  source_id: ch14-canada-australia-nz
+  source_span: L222
+  original_quote: 其他受到工艺美术运动观念影响的建筑师将许多内置式家具安装在他们设计的房屋里，这样就减少了对于古典风格的大件家具的需求。
+  claim_scope: basic_fact
+  accessed_date: null
+- evidence_id: evd-bernard-hall-004
+  field: 创作过程/手工艺者
+  source_id: ch14-canada-australia-nz
+  source_span: L222
+  original_quote: 同时，他们还在项目中用了许多手工艺者，尤其是那些制作家具、彩色玻璃和制作壁炉柴架一类金属器具的人。
+  claim_scope: basic_fact
+  accessed_date: null

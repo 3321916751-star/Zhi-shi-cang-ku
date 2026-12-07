@@ -1,0 +1,32 @@
+# 证据表 · colombia-centenary-committee
+# 生成：scripts/build_evidence.py（evidence_id / source_id / source_span / original_quote 不要手改）
+# 手填：field =「<字段组>/<项目>」，claim_scope = 五级之一
+# 空 field 或空 claim_scope 视为未登记，check_evidence.py 报 E。
+schema_version: 1
+kind: evidence-table
+ku_id: events/colombia-centenary-committee.md
+ku_type: event
+doc_id: ch30-latin-america-south
+independence_group: book_ch30-latin-america-south
+evidence:
+- evidence_id: evd-colombia-centenary-committee-001
+  field: 创作过程/目的
+  source_id: ch30-latin-america-south
+  source_span: L336
+  original_quote: 为纪念哥伦比亚脱离西班牙获得独立，并推动哥伦比亚作为现代工业化国家的形象，雷耶斯总统在1907年成立了一个组织百年纪念活动的委员会。
+  claim_scope: basic_fact
+  accessed_date: null
+- evidence_id: evd-colombia-centenary-committee-002
+  field: 创作过程/展览
+  source_id: ch30-latin-america-south
+  source_span: L336
+  original_quote: 这次纪念活动还包含一个专门针对工 业和农业的展览。
+  claim_scope: basic_fact
+  accessed_date: null
+- evidence_id: evd-colombia-centenary-committee-003
+  field: 创作过程/先例
+  source_id: ch30-latin-america-south
+  source_span: L336
+  original_quote: 此类展览兴起于19世纪，如1871年在海港城市巴兰基亚开幕的“农业工业展览会”（Exposición Agroindustrial）。
+  claim_scope: basic_fact
+  accessed_date: null

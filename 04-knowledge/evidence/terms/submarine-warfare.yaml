@@ -1,0 +1,39 @@
+# 证据表 · submarine-warfare
+# 生成：scripts/build_evidence.py（evidence_id / source_id / source_span / original_quote 不要手改）
+# 手填：field =「<字段组>/<项目>」，claim_scope = 五级之一
+# 空 field 或空 claim_scope 视为未登记，check_evidence.py 报 E。
+schema_version: 1
+kind: evidence-table
+ku_id: terms/submarine-warfare.md
+ku_type: term
+doc_id: ch19-first-world-war
+independence_group: book_ch19-first-world-war
+evidence:
+- evidence_id: evd-submarine-warfare-001
+  field: 基本信息/一方
+  source_id: ch19-first-world-war
+  source_span: L25
+  original_quote: 英国有许多的战舰，但德国人想依靠潜艇或U型潜水艇来挑战英国众多的战舰。
+  claim_scope: basic_fact
+  accessed_date: null
+- evidence_id: evd-submarine-warfare-002
+  field: 创作过程/手段
+  source_id: ch19-first-world-war
+  source_span: L25
+  original_quote: 虽然英国比德国有更多的战舰，但是德国人并不惧怕，而是利用他们的潜水艇进行猛烈的攻击，首先通过发射水下鱼雷，对一连串的商船进行攻击。
+  claim_scope: basic_fact
+  accessed_date: null
+- evidence_id: evd-submarine-warfare-003
+  field: 创作过程/反制
+  source_id: ch19-first-world-war
+  source_span: L25
+  original_quote: 战争末期协约国开发新的反潜技术，包括深水炸弹和地雷。
+  claim_scope: basic_fact
+  accessed_date: null
+- evidence_id: evd-submarine-warfare-004
+  field: 评价与研究/结果
+  source_id: ch19-first-world-war
+  source_span: L25
+  original_quote: 除此之外，再加上大量的巡逻队，德国潜水艇不得不花费更多的时间和路线绕过英吉利海峡才能到达大西洋，协约国最终打败了德国潜水艇。
+  claim_scope: basic_fact
+  accessed_date: null

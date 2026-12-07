@@ -1,0 +1,32 @@
+# 证据表 · savoy-vase
+# 生成：scripts/build_evidence.py（evidence_id / source_id / source_span / original_quote 不要手改）
+# 手填：field =「<字段组>/<项目>」，claim_scope = 五级之一
+# 空 field 或空 claim_scope 视为未登记，check_evidence.py 报 E。
+schema_version: 1
+kind: evidence-table
+ku_id: works/savoy-vase.md
+ku_type: work
+doc_id: ch26-scandinavia
+independence_group: book_ch26-scandinavia
+evidence:
+- evidence_id: evd-savoy-vase-001
+  field: 基本信息/设计者
+  source_id: ch26-scandinavia
+  source_span: L231
+  original_quote: 1936年阿尔瓦·阿尔托凭借一个花瓶的设计赢得了另一个卡尔胡拉-伊塔拉竞赛，花瓶波形轮廓灵感来源于芬兰的海岸线形状。
+  claim_scope: basic_fact
+  accessed_date: null
+- evidence_id: evd-savoy-vase-002
+  field: 创作过程/造型
+  source_id: ch26-scandinavia
+  source_span: L231
+  original_quote: 非对称形式并不常见，故生产起来较复杂。
+  claim_scope: basic_fact
+  accessed_date: null
+- evidence_id: evd-savoy-vase-003
+  field: 创作过程/造型
+  source_id: ch26-scandinavia
+  source_span: L231
+  original_quote: 因为这种花瓶被放在了昂贵的赫尔辛基饭店的每张餐桌上，故得名“萨沃伊”（Savoy），阿尔瓦和艾诺·阿尔托根据这一名称又设计了家具和装置物件。
+  claim_scope: basic_fact
+  accessed_date: null

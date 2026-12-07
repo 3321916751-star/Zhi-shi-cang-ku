@@ -1,0 +1,18 @@
+# 证据表 · the-ark-photo-montage
+# 生成：scripts/build_evidence.py（evidence_id / source_id / source_span / original_quote 不要手改）
+# 手填：field =「<字段组>/<项目>」，claim_scope = 五级之一
+# 空 field 或空 claim_scope 视为未登记，check_evidence.py 报 E。
+schema_version: 1
+kind: evidence-table
+ku_id: works/the-ark-photo-montage.md
+ku_type: work
+doc_id: ch35-asia-china-siam
+independence_group: book_ch35-asia-china-siam
+evidence:
+- evidence_id: evd-the-ark-photo-montage-001
+  field: 创作过程/转变
+  source_id: ch35-asia-china-siam
+  source_span: L250
+  original_quote: 在第一年出版的《方舟》封面上时常可见源自法国时尚广告的图画，这也许是上海设计师柳小沫（Liu Xiamo，生卒不详）所绘，但是，到了1935年，这种设计的影响来源已转变为苏联、荷兰以及瑞士，照片成为了《方舟》新设计策略的中心，但是它们却有更多的使用方法，有时是以面孔拼合而成的蒙太奇照片作为装饰图案，有时是将这些不同尺寸、不同色彩的照片组合叠加（彩图76）。
+  claim_scope: basic_fact
+  accessed_date: null

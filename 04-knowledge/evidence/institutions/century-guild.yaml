@@ -1,0 +1,39 @@
+# 证据表 · century-guild
+# 生成：scripts/build_evidence.py（evidence_id / source_id / source_span / original_quote 不要手改）
+# 手填：field =「<字段组>/<项目>」，claim_scope = 五级之一
+# 空 field 或空 claim_scope 视为未登记，check_evidence.py 报 E。
+schema_version: 1
+kind: evidence-table
+ku_id: institutions/century-guild.md
+ku_type: institution
+doc_id: ch10-arts-crafts
+independence_group: book_ch10-arts-crafts
+evidence:
+- evidence_id: evd-century-guild-001
+  field: 基本信息/成立年
+  source_id: ch10-arts-crafts
+  source_span: L130
+  original_quote: 马克穆多和希文·伊米奇（Selwyn Image, 1849—1930 年）怀着将普通物品的生产提升至艺术领域的目的在 1882 年成立了“世纪行会”（Century Guild）。
+  claim_scope: basic_fact
+  accessed_date: null
+- evidence_id: evd-century-guild-002
+  field: 创作过程/生产
+  source_id: ch10-arts-crafts
+  source_span: L136
+  original_quote: 由此，世纪行会相当一部分设计工作由已成立的制造商生产，比如壁纸是杰弗里公司（Jeffrey and Co.），纺织品是辛普森－古德里公司（Simpson & Godlee），家具是柯林斯－洛克公司（Collins & Lock）。
+  claim_scope: basic_fact
+  accessed_date: null
+- evidence_id: evd-century-guild-003
+  field: 创作过程/业务
+  source_id: ch10-arts-crafts
+  source_span: L152
+  original_quote: 像莫里斯公司一样，世纪行会将手工艺产品，尤其是铁和黄铜的门扣、合页、板材、烛台，以及其他金工制品，和壁纸设计、纺织品和其他商业公司生产的家具结合到个人室内设计委托中。
+  claim_scope: basic_fact
+  accessed_date: null
+- evidence_id: evd-century-guild-004
+  field: 基本信息/解散年
+  source_id: ch10-arts-crafts
+  source_span: L152
+  original_quote: 仅仅六年之后，1888年世纪行会就解散了，不是因为财务困难，而是因为其成员发展出其他兴趣，决定走他们各自的路。
+  claim_scope: basic_fact
+  accessed_date: null

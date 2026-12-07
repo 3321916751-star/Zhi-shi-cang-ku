@@ -1,0 +1,25 @@
+# 证据表 · siam-colonial-southeast-asia
+# 生成：scripts/build_evidence.py（evidence_id / source_id / source_span / original_quote 不要手改）
+# 手填：field =「<字段组>/<项目>」，claim_scope = 五级之一
+# 空 field 或空 claim_scope 视为未登记，check_evidence.py 报 E。
+schema_version: 1
+kind: evidence-table
+ku_id: terms/siam-colonial-southeast-asia.md
+ku_type: term
+doc_id: ch35-asia-china-siam
+independence_group: book_ch35-asia-china-siam
+evidence:
+- evidence_id: evd-siam-colonial-southeast-asia-001
+  field: 创作过程/例外
+  source_id: ch35-asia-china-siam
+  source_span: L25
+  original_quote: 二战前，除了在1949年永久性改名为“泰国”的暹罗以外，东南亚地区基本都处于殖民统治之下。
+  claim_scope: basic_fact
+  accessed_date: null
+- evidence_id: evd-siam-colonial-southeast-asia-002
+  field: 创作过程/其他
+  source_id: ch35-asia-china-siam
+  source_span: L25
+  original_quote: 老挝、柬埔寨和越南都是法属印度支那的一部分；现为印度尼西亚的荷兰东印度群岛则属于荷兰，此外还有英属缅甸、马来半岛和新加坡；在美国的统治下，菲律宾通过一系列努力逐步迈向独立。
+  claim_scope: basic_fact
+  accessed_date: null

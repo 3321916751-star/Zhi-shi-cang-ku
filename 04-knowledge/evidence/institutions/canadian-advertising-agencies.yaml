@@ -1,0 +1,46 @@
+# 证据表 · canadian-advertising-agencies
+# 生成：scripts/build_evidence.py（evidence_id / source_id / source_span / original_quote 不要手改）
+# 手填：field =「<字段组>/<项目>」，claim_scope = 五级之一
+# 空 field 或空 claim_scope 视为未登记，check_evidence.py 报 E。
+schema_version: 1
+kind: evidence-table
+ku_id: institutions/canadian-advertising-agencies.md
+ku_type: institution
+doc_id: ch31-commonwealth
+independence_group: book_ch31-commonwealth
+evidence:
+- evidence_id: evd-canadian-advertising-agencies-001
+  field: 创作过程/媒介
+  source_id: ch31-commonwealth
+  source_span: L181
+  original_quote: 虽然海报和广告牌在一定程度上也被广告商所使用，但报刊和杂志仍是广告传播的主要渠道。
+  claim_scope: basic_fact
+  accessed_date: null
+- evidence_id: evd-canadian-advertising-agencies-002
+  field: 创作过程/外国
+  source_id: ch31-commonwealth
+  source_span: L181
+  original_quote: 那些来自国外的产品，如口香糖和家电也得到广泛宣传，其中有些广告是美国广告公司出品的。
+  claim_scope: basic_fact
+  accessed_date: null
+- evidence_id: evd-canadian-advertising-agencies-003
+  field: 创作过程/麦肯
+  source_id: ch31-commonwealth
+  source_span: L181
+  original_quote: 1889年，安·麦基姆（Anson McKim, 1855—1917）创立了加拿大首家广告公司。
+  claim_scope: basic_fact
+  accessed_date: null
+- evidence_id: evd-canadian-advertising-agencies-004
+  field: 创作过程/名称
+  source_id: ch31-commonwealth
+  source_span: L181
+  original_quote: 起初，这家位于蒙特利尔的公司被称为麦肯公司（A. McKim and Company）。
+  claim_scope: basic_fact
+  accessed_date: null
+- evidence_id: evd-canadian-advertising-agencies-005
+  field: 创作过程/丰丹
+  source_id: ch31-commonwealth
+  source_span: L181
+  original_quote: 20多年后，在同一座城市中，弗朗索瓦-埃米尔·丰丹（François-Émile Fontaine，生卒不详）创办了加拿大广告有限公司（Canadian Advertising Agency Ltd）。
+  claim_scope: basic_fact
+  accessed_date: null

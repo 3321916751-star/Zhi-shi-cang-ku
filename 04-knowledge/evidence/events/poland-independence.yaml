@@ -1,0 +1,32 @@
+# 证据表 · poland-independence
+# 生成：scripts/build_evidence.py（evidence_id / source_id / source_span / original_quote 不要手改）
+# 手填：field =「<字段组>/<项目>」，claim_scope = 五级之一
+# 空 field 或空 claim_scope 视为未登记，check_evidence.py 报 E。
+schema_version: 1
+kind: evidence-table
+ku_id: events/poland-independence.md
+ku_type: event
+doc_id: ch25-central-eastern-europe
+independence_group: book_ch25-central-eastern-europe
+evidence:
+- evidence_id: evd-poland-independence-001
+  field: 基本信息/性质
+  source_id: ch25-central-eastern-europe
+  source_span: L286
+  original_quote: 在10世纪到18世纪晚期波兰的传统独立时期之后，波兰被苏联、奥地利和普鲁士共同分割，直到1918年才又合并为一个国家——新波兰共和国。
+  claim_scope: basic_fact
+  accessed_date: null
+- evidence_id: evd-poland-independence-002
+  field: 创作过程/独裁
+  source_id: ch25-central-eastern-europe
+  source_span: L286
+  original_quote: 他建立了独裁政权直到1935年去世。
+  claim_scope: basic_fact
+  accessed_date: null
+- evidence_id: evd-poland-independence-003
+  field: 创作过程/文化中心
+  source_id: ch25-central-eastern-europe
+  source_span: L288
+  original_quote: 19世纪晚期和20世纪早期，位于加利西亚省的克拉科夫还是奥匈帝国的一部分，成为波兰人艺术活动的主要中心城市。
+  claim_scope: basic_fact
+  accessed_date: null

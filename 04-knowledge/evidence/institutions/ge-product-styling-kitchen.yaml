@@ -1,0 +1,46 @@
+# 证据表 · ge-product-styling-kitchen
+# 生成：scripts/build_evidence.py（evidence_id / source_id / source_span / original_quote 不要手改）
+# 手填：field =「<字段组>/<项目>」，claim_scope = 五级之一
+# 空 field 或空 claim_scope 视为未登记，check_evidence.py 报 E。
+schema_version: 1
+kind: evidence-table
+ku_id: institutions/ge-product-styling-kitchen.md
+ku_type: institution
+doc_id: ch28-united-states
+independence_group: book_ch28-united-states
+evidence:
+- evidence_id: evd-ge-product-styling-kitchen-001
+  field: 基本信息/时间
+  source_id: ch28-united-states
+  source_span: L387
+  original_quote: 20世纪20年代初，通用电气公司建立了“产品造型”委员会，1928年雷·帕滕（Ray Patten, 1897—1948）加入这家公司指导家电产品的设计。
+  claim_scope: basic_fact
+  accessed_date: null
+- evidence_id: evd-ge-product-styling-kitchen-002
+  field: 创作过程/命名
+  source_id: ch28-united-states
+  source_span: L387
+  original_quote: 最初，他的员工的工作被称为“外观设计”，直到1948年这个名字才改为“工业设计”。
+  claim_scope: basic_fact
+  accessed_date: null
+- evidence_id: evd-ge-product-styling-kitchen-003
+  field: 创作过程/厨房
+  source_id: ch28-united-states
+  source_span: L387
+  original_quote: 20世纪30年代，来自通用电气公司的创新产品有1937年投放市场的“组合厨房”。
+  claim_scope: basic_fact
+  accessed_date: null
+- evidence_id: evd-ge-product-styling-kitchen-004
+  field: 创作过程/厨房
+  source_id: ch28-united-states
+  source_span: L387
+  original_quote: 虽然，这样的厨房实验室早有先例，如1923年包豪斯展览上展出的乔治·穆奇的“吹响号角的房子”（“Haus am Horn”）以及最值得关注的1926年格雷特·舒特-李霍特斯基设计的法兰克福厨房，但GE厨房以许多新家电产品翻新了这些先例，除了冰箱 之外，还有垃圾处理装置和洗碗机。
+  claim_scope: basic_fact
+  accessed_date: null
+- evidence_id: evd-ge-product-styling-kitchen-005
+  field: 创作过程/家电
+  source_id: ch28-united-states
+  source_span: L387
+  original_quote: 所有家电都采用模块化设计，以便被安置在某个空间内。
+  claim_scope: basic_fact
+  accessed_date: null

@@ -1,0 +1,32 @@
+# 证据表 · praktika-service
+# 生成：scripts/build_evidence.py（evidence_id / source_id / source_span / original_quote 不要手改）
+# 手填：field =「<字段组>/<项目>」，claim_scope = 五级之一
+# 空 field 或空 claim_scope 视为未登记，check_evidence.py 报 E。
+schema_version: 1
+kind: evidence-table
+ku_id: works/praktika-service.md
+ku_type: work
+doc_id: ch26-scandinavia
+independence_group: book_ch26-scandinavia
+evidence:
+- evidence_id: evd-praktika-service-001
+  field: 基本信息/设计者
+  source_id: ch26-scandinavia
+  source_span: L103
+  original_quote: 与科格早期派生于瑞典民间风格的蓝色百合制品不同，这种布拉格提卡陶器餐具的每个碗碟上都有一个简易绿色圆环，从而避免参照任何一个民族的传统。
+  claim_scope: basic_fact
+  accessed_date: null
+- evidence_id: evd-praktika-service-002
+  field: 创作过程/功能
+  source_id: ch26-scandinavia
+  source_span: L103
+  original_quote: 这些盘子还被设计成可以彼此间嵌套以便于经济存储，特别是可以放在更小的隔间里面。
+  claim_scope: basic_fact
+  accessed_date: null
+- evidence_id: evd-praktika-service-003
+  field: 创作过程/市场
+  source_id: ch26-scandinavia
+  source_span: L103
+  original_quote: 然而，尽管饱受好评，布拉格提卡陶器餐具并没有像马森设计于 1934 年的 Eva 椅那样吸引瑞典的大众市场。
+  claim_scope: basic_fact
+  accessed_date: null

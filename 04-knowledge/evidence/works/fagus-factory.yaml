@@ -1,0 +1,18 @@
+# 证据表 · fagus-factory
+# 生成：scripts/build_evidence.py（evidence_id / source_id / source_span / original_quote 不要手改）
+# 手填：field =「<字段组>/<项目>」，claim_scope = 五级之一
+# 空 field 或空 claim_scope 视为未登记，check_evidence.py 报 E。
+schema_version: 1
+kind: evidence-table
+ku_id: works/fagus-factory.md
+ku_type: work
+doc_id: ch21-weimar-germany
+independence_group: book_ch21-weimar-germany
+evidence:
+- evidence_id: evd-fagus-factory-001
+  field: 基本信息/设计者
+  source_id: ch21-weimar-germany
+  source_span: L23
+  original_quote: 他还与阿道夫·迈耶（Adolf Meyer）一起设计了德国最早的玻璃幕墙建筑——法格斯鞋楦厂。
+  claim_scope: basic_fact
+  accessed_date: null

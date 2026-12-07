@@ -1,0 +1,18 @@
+# 证据表 · van-doren-bauhaus-critique
+# 生成：scripts/build_evidence.py（evidence_id / source_id / source_span / original_quote 不要手改）
+# 手填：field =「<字段组>/<项目>」，claim_scope = 五级之一
+# 空 field 或空 claim_scope 视为未登记，check_evidence.py 报 E。
+schema_version: 1
+kind: evidence-table
+ku_id: persons/van-doren-bauhaus-critique.md
+ku_type: person
+doc_id: ch28-united-states
+independence_group: book_ch28-united-states
+evidence:
+- evidence_id: evd-van-doren-bauhaus-critique-001
+  field: 创作过程/批评
+  source_id: ch28-united-states
+  source_span: L166
+  original_quote: 在经验丰富的工业设计师哈罗德·凡·杜伦（Harold Van Doren）看来，他在1940年撰写的经典教科书《工业设计：实用手册》中说到“包豪斯的方式缺乏我们美国人无论对错都要求的现实品质”，并且他进一步提到：“我相信很难使包豪斯深奥的观念适应美国产业的讲求实际的氛围。
+  claim_scope: basic_fact
+  accessed_date: null

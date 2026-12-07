@@ -1,0 +1,25 @@
+# 证据表 · koga-photo-weekly
+# 生成：scripts/build_evidence.py（evidence_id / source_id / source_span / original_quote 不要手改）
+# 手填：field =「<字段组>/<项目>」，claim_scope = 五级之一
+# 空 field 或空 claim_scope 视为未登记，check_evidence.py 报 E。
+schema_version: 1
+kind: evidence-table
+ku_id: publications/koga-photo-weekly.md
+ku_type: publication
+doc_id: ch36-asia-japan
+independence_group: book_ch36-asia-japan
+evidence:
+- evidence_id: evd-koga-photo-weekly-001
+  field: 创作过程/成立
+  source_id: ch36-asia-japan
+  source_span: L411
+  original_quote: 1932年，受摄影展会的影响，一批摄影家和批判评论家成立了《古贺》摄影周刊，通过此报刊的文章及其发表的摄影图片，日本的新摄影前进了一步。
+  claim_scope: basic_fact
+  accessed_date: null
+- evidence_id: evd-koga-photo-weekly-002
+  field: 创作过程/回到摄影
+  source_id: ch36-asia-japan
+  source_span: L411
+  original_quote: 伊奈的在报纸第一刊中发表的作品《回到摄影》一文，呼吁摄影家抛掉摄影技术，回归真实的社会生活。
+  claim_scope: basic_fact
+  accessed_date: null

@@ -1,0 +1,32 @@
+# 证据表 · c37-seg-029
+# 生成：scripts/build_evidence.py（evidence_id / source_id / source_span / original_quote 不要手改）
+# 手填：field =「<字段组>/<项目>」，claim_scope = 五级之一
+# 空 field 或空 claim_scope 视为未登记，check_evidence.py 报 E。
+schema_version: 1
+kind: evidence-table
+ku_id: events/c37-seg-029.md
+ku_type: event
+doc_id: ch37-second-world-war
+independence_group: book_ch37-second-world-war
+evidence:
+- evidence_id: evd-c37-seg-029-001
+  field: 创作过程/要点1
+  source_id: ch37-second-world-war
+  source_span: L71
+  original_quote: 霍勒瑞斯机器也被用于管理被占领国家的事务。
+  claim_scope: basic_fact
+  accessed_date: null
+- evidence_id: evd-c37-seg-029-002
+  field: 创作过程/要点2
+  source_id: ch37-second-world-war
+  source_span: L71
+  original_quote: 所有的应用程序所需的打孔卡被源源不断地从美国IBM运到纳粹占领的欧洲，直到德霍玛成立自己的工厂开始制作打印卡。
+  claim_scope: basic_fact
+  accessed_date: null
+- evidence_id: evd-c37-seg-029-003
+  field: 创作过程/要点3
+  source_id: ch37-second-world-war
+  source_span: L71
+  original_quote: 虽然如同通用汽车疏远子公司欧宝一样，IBM已经开始与德霍玛保持距离，但是子公司还是继续支持德国的需要，于是和通用汽车公司一样，IBM也在战后宣告了自己的战时利润。
+  claim_scope: basic_fact
+  accessed_date: null

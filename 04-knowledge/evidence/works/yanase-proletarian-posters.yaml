@@ -1,0 +1,39 @@
+# 证据表 · yanase-proletarian-posters
+# 生成：scripts/build_evidence.py（evidence_id / source_id / source_span / original_quote 不要手改）
+# 手填：field =「<字段组>/<项目>」，claim_scope = 五级之一
+# 空 field 或空 claim_scope 视为未登记，check_evidence.py 报 E。
+schema_version: 1
+kind: evidence-table
+ku_id: works/yanase-proletarian-posters.md
+ku_type: work
+doc_id: ch36-asia-japan
+independence_group: book_ch36-asia-japan
+evidence:
+- evidence_id: evd-yanase-proletarian-posters-001
+  field: 创作过程/影响
+  source_id: ch36-asia-japan
+  source_span: L378
+  original_quote: 柳濑正梦采取一种更加进取的绘画风格，使人想起了德米翠·摩尔、维克托·德尼和波里斯·克斯托依列夫为苏联革命设计的首批海报。
+  claim_scope: basic_fact
+  accessed_date: null
+- evidence_id: evd-yanase-proletarian-posters-002
+  field: 创作过程/报纸
+  source_id: ch36-asia-japan
+  source_span: L378
+  original_quote: 柳濑正梦在报纸上绘画了一个大大的红色手掌，邀请公众阅读这份已拥有50000读者群的报纸。
+  claim_scope: basic_fact
+  accessed_date: null
+- evidence_id: evd-yanase-proletarian-posters-003
+  field: 创作过程/工人
+  source_id: ch36-asia-japan
+  source_span: L378
+  original_quote: 日本教育合作协会曾为工人和城市工人创办了新型合作学校，而它的宣传海报则是由柳濑正梦绘制的，他在显著的位置绘画了一个工人的轮廓，手持红旗。
+  claim_scope: basic_fact
+  accessed_date: null
+- evidence_id: evd-yanase-proletarian-posters-004
+  field: 创作过程/封面
+  source_id: ch36-asia-japan
+  source_span: L378
+  original_quote: 柳濑正梦还为革命期刊《战斗的旗帜》设计了封面以及很多插画，并于1928年至1931年发表。
+  claim_scope: basic_fact
+  accessed_date: null

@@ -1,0 +1,39 @@
+# 证据表 · garrett-morgan-inventions
+# 生成：scripts/build_evidence.py（evidence_id / source_id / source_span / original_quote 不要手改）
+# 手填：field =「<字段组>/<项目>」，claim_scope = 五级之一
+# 空 field 或空 claim_scope 视为未登记，check_evidence.py 报 E。
+schema_version: 1
+kind: evidence-table
+ku_id: persons/garrett-morgan-inventions.md
+ku_type: person
+doc_id: ch28-united-states
+independence_group: book_ch28-united-states
+evidence:
+- evidence_id: evd-garrett-morgan-inventions-001
+  field: 创作过程/致富
+  source_id: ch28-united-states
+  source_span: L440
+  original_quote: 非洲裔美国人中，有一位全面的发明家加勒特·摩根（Garrett Morgan, 1877—1963），最初通过创办非洲裔美国人的报纸致富。
+  claim_scope: basic_fact
+  accessed_date: null
+- evidence_id: evd-garrett-morgan-inventions-002
+  field: 创作过程/发明
+  source_id: ch28-united-states
+  source_span: L440
+  original_quote: 他最早获得专利的发明之一是一种气体面具，能保护救援者进入充满烟或有害气体的房间时不吸入它们。
+  claim_scope: basic_fact
+  accessed_date: null
+- evidence_id: evd-garrett-morgan-inventions-003
+  field: 创作过程/发明
+  source_id: ch28-united-states
+  source_span: L440
+  original_quote: 他还发明了一种交通信号，那是一种T型杆，有三个位置：停止、走和停止所有方向的交通以保障行人安全穿过马路的第三个位置。
+  claim_scope: basic_fact
+  accessed_date: null
+- evidence_id: evd-garrett-morgan-inventions-004
+  field: 创作过程/专利
+  source_id: ch28-united-states
+  source_span: L440
+  original_quote: 他最终将这个发明卖给通用电气公司，获得了4万美元，因而实现了一个熟悉的桥段——大公司从独立发明家手里以适量的钱购买专利，接着数倍获利。
+  claim_scope: basic_fact
+  accessed_date: null

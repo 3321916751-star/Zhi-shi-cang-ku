@@ -1,0 +1,32 @@
+# 证据表 · hashimoto-dat-cars
+# 生成：scripts/build_evidence.py（evidence_id / source_id / source_span / original_quote 不要手改）
+# 手填：field =「<字段组>/<项目>」，claim_scope = 五级之一
+# 空 field 或空 claim_scope 视为未登记，check_evidence.py 报 E。
+schema_version: 1
+kind: evidence-table
+ku_id: persons/hashimoto-dat-cars.md
+ku_type: person
+doc_id: ch36-asia-japan
+independence_group: book_ch36-asia-japan
+evidence:
+- evidence_id: evd-hashimoto-dat-cars-001
+  field: 创作过程/DAT
+  source_id: ch36-asia-japan
+  source_span: L166
+  original_quote: 1913年至1914年，曾在美国的工程企业工作的桥本增治郎（1875—1944），发明了双缸引擎汽车并命名为DAT，该名字源于三位初创人员的名字的首字母。
+  claim_scope: basic_fact
+  accessed_date: null
+- evidence_id: evd-hashimoto-dat-cars-002
+  field: 创作过程/四缸
+  source_id: ch36-asia-japan
+  source_span: L166
+  original_quote: 到1916年，桥本增治郎将DAT升级为四缸引擎，但生产的数量却少之又少。
+  claim_scope: basic_fact
+  accessed_date: null
+- evidence_id: evd-hashimoto-dat-cars-003
+  field: 创作过程/补助法
+  source_id: ch36-asia-japan
+  source_span: L166
+  original_quote: 桥本增治郎和其他汽车制造商便在该政策下取得了发展，也正是由于该政策，桥本增治郎等几个公司开始了批量生产军用车辆，并在之后将该技术运用于一般市场的汽车生产中。
+  claim_scope: basic_fact
+  accessed_date: null

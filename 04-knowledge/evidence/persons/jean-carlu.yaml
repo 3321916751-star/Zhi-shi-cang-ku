@@ -1,0 +1,32 @@
+# 证据表 · jean-carlu
+# 生成：scripts/build_evidence.py（evidence_id / source_id / source_span / original_quote 不要手改）
+# 手填：field =「<字段组>/<项目>」，claim_scope = 五级之一
+# 空 field 或空 claim_scope 视为未登记，check_evidence.py 报 E。
+schema_version: 1
+kind: evidence-table
+ku_id: persons/jean-carlu.md
+ku_type: person
+doc_id: ch22-france
+independence_group: book_ch22-france
+evidence:
+- evidence_id: evd-jean-carlu-001
+  field: 基本信息/身份
+  source_id: ch22-france
+  source_span: L326
+  original_quote: 让·卡吕和瑞士艺术家查尔斯·卢波也采用了立体主义的手法，但两者的海报都不像卡桑德拉的海报那么富有动感。
+  claim_scope: basic_fact
+  accessed_date: null
+- evidence_id: evd-jean-carlu-002
+  field: 创作过程/机构
+  source_id: ch22-france
+  source_span: L326
+  original_quote: 1932年，卡吕成立了“和平平面宣传事务所”设计政治海报。
+  claim_scope: basic_fact
+  accessed_date: null
+- evidence_id: evd-jean-carlu-003
+  field: 创作过程/职务
+  source_id: ch22-france
+  source_span: L349
+  original_quote: 1937年巴黎国际博览会提名让·卡吕担任公共宣传主管，他指导了这次活动的所有平面设计。
+  claim_scope: basic_fact
+  accessed_date: null

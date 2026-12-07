@@ -1,0 +1,32 @@
+# 证据表 · stanislaw-wyspianski
+# 生成：scripts/build_evidence.py（evidence_id / source_id / source_span / original_quote 不要手改）
+# 手填：field =「<字段组>/<项目>」，claim_scope = 五级之一
+# 空 field 或空 claim_scope 视为未登记，check_evidence.py 报 E。
+schema_version: 1
+kind: evidence-table
+ku_id: persons/stanislaw-wyspianski.md
+ku_type: person
+doc_id: ch25-central-eastern-europe
+independence_group: book_ch25-central-eastern-europe
+evidence:
+- evidence_id: evd-stanislaw-wyspianski-001
+  field: 基本信息/身份
+  source_id: ch25-central-eastern-europe
+  source_span: L306
+  original_quote: 维斯彼斯基可能是协会成员中最知名的一位，因为他同时也是著名画家、彩色玻璃艺术家以及波兰现代戏剧的创始人。
+  claim_scope: basic_fact
+  accessed_date: null
+- evidence_id: evd-stanislaw-wyspianski-002
+  field: 创作过程/教堂
+  source_id: ch25-central-eastern-europe
+  source_span: L306
+  original_quote: 位于克拉科夫的圣弗朗西斯教堂内部的戏剧化布置是他的一个重要项目，在这个项目中他将精致的壁画和色彩丰富的玻璃窗结合在了一起。
+  claim_scope: basic_fact
+  accessed_date: null
+- evidence_id: evd-stanislaw-wyspianski-003
+  field: 创作过程/民族风格
+  source_id: ch25-central-eastern-europe
+  source_span: L306
+  original_quote: 正如历史学家约瑟夫·莫劳扎科（Józef Mrozek）所指出的，维斯彼斯基通过他接受的一系列委托项目，创造了自己的民族风格理念，包括他为自己作品设计的一系列家具。
+  claim_scope: basic_fact
+  accessed_date: null

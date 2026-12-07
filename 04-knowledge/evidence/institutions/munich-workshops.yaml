@@ -1,0 +1,46 @@
+# 证据表 · munich-workshops
+# 生成：scripts/build_evidence.py（evidence_id / source_id / source_span / original_quote 不要手改）
+# 手填：field =「<字段组>/<项目>」，claim_scope = 五级之一
+# 空 field 或空 claim_scope 视为未登记，check_evidence.py 报 E。
+schema_version: 1
+kind: evidence-table
+ku_id: institutions/munich-workshops.md
+ku_type: institution
+doc_id: ch12-art-nouveau
+independence_group: book_ch12-art-nouveau
+evidence:
+- evidence_id: evd-munich-workshops-001
+  field: 题名/中文名
+  source_id: ch12-art-nouveau
+  source_span: L423
+  original_quote: 奥布里斯特和恩代尔都参与了慕尼黑的“手工艺术工作室联合会”（Vereinigte Werkstätten für Kunst im Handwerk）的创建，联合会于1897年在该市“玻璃宫”（Glaspalast）的应用艺术展之后成立。
+  claim_scope: basic_fact
+  accessed_date: null
+- evidence_id: evd-munich-workshops-002
+  field: 创作过程/目的
+  source_id: ch12-art-nouveau
+  source_span: L423
+  original_quote: 工作室联合会的目的既是经济的也是民族主义的。
+  claim_scope: basic_fact
+  accessed_date: null
+- evidence_id: evd-munich-workshops-003
+  field: 创作过程/生产
+  source_id: ch12-art-nouveau
+  source_span: L423
+  original_quote: 虽然他们赞赏莫里斯和阿什比的艺术与手工艺工作室的精神，但他们对工艺产品没有浪漫的想法，而是倾向于以任何无论是手工还是机器的方式生产高质量商品。
+  claim_scope: source_claim
+  accessed_date: null
+- evidence_id: evd-munich-workshops-004
+  field: 创作过程/规模
+  source_id: ch12-art-nouveau
+  source_span: L423
+  original_quote: 到1907年，联合会拥有600名雇员，因为高质量的中产阶级家具而建 立了良好的声誉。
+  claim_scope: basic_fact
+  accessed_date: null
+- evidence_id: evd-munich-workshops-005
+  field: 评价与研究/定位
+  source_id: ch12-art-nouveau
+  source_span: L423
+  original_quote: 其风格就像宾所提倡的那样，冷静而有理性。
+  claim_scope: source_claim
+  accessed_date: null

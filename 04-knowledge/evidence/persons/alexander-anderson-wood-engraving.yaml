@@ -1,0 +1,39 @@
+# 证据表 · alexander-anderson-wood-engraving
+# 生成：scripts/build_evidence.py（evidence_id / source_id / source_span / original_quote 不要手改）
+# 手填：field =「<字段组>/<项目>」，claim_scope = 五级之一
+# 空 field 或空 claim_scope 视为未登记，check_evidence.py 报 E。
+schema_version: 1
+kind: evidence-table
+ku_id: persons/alexander-anderson-wood-engraving.md
+ku_type: person
+doc_id: ch13-united-states
+independence_group: book_ch13-united-states
+evidence:
+- evidence_id: evd-alexander-anderson-wood-engraving-001
+  field: 题名/中文名
+  source_id: ch13-united-states
+  source_span: L527
+  original_quote: 如前所述，英国人托马斯·比尤伊克在18世纪发明了这项技术，其在美国的第一个推广者是亚历山大·安德森（Alexander Anderson, 1775—1870年）。
+  claim_scope: basic_fact
+  accessed_date: null
+- evidence_id: evd-alexander-anderson-wood-engraving-002
+  field: 创作过程/比尤伊克版
+  source_id: ch13-united-states
+  source_span: L527
+  original_quote: 为在1804年印制美国版的比尤伊克（Bewick）《四足动物通史》（General History of Quadrupeds），安德森复制了200多张比尤伊克木版并制作了100多种补白图案花饰。
+  claim_scope: basic_fact
+  accessed_date: null
+- evidence_id: evd-alexander-anderson-wood-engraving-003
+  field: 创作过程/印刷范围
+  source_id: ch13-united-states
+  source_span: L527
+  original_quote: 印刷史学家W.J.林登（W.J.Linton）写道，安德森印过各种东西，“歌谣、启蒙读物、商业名片、烟盒、扑克牌包装、文凭、各类报纸，乃至杂志、严肃的科学论文和大开本的《圣经》”。
+  claim_scope: basic_fact
+  accessed_date: null
+- evidence_id: evd-alexander-anderson-wood-engraving-004
+  field: 创作过程/传播
+  source_id: ch13-united-states
+  source_span: L529
+  original_quote: 安德森的几名学生将木刻技术传播到各个城市。
+  claim_scope: basic_fact
+  accessed_date: null

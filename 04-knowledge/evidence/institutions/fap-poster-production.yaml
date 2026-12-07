@@ -1,0 +1,32 @@
+# 证据表 · fap-poster-production
+# 生成：scripts/build_evidence.py（evidence_id / source_id / source_span / original_quote 不要手改）
+# 手填：field =「<字段组>/<项目>」，claim_scope = 五级之一
+# 空 field 或空 claim_scope 视为未登记，check_evidence.py 报 E。
+schema_version: 1
+kind: evidence-table
+ku_id: institutions/fap-poster-production.md
+ku_type: institution
+doc_id: ch28-united-states
+independence_group: book_ch28-united-states
+evidence:
+- evidence_id: evd-fap-poster-production-001
+  field: 创作过程/功能
+  source_id: ch28-united-states
+  source_span: L1092
+  original_quote: 海报宣告文化活动，宣传健康和安全，鼓 励旅游。
+  claim_scope: basic_fact
+  accessed_date: null
+- evidence_id: evd-fap-poster-production-002
+  field: 创作过程/工艺
+  source_id: ch28-united-states
+  source_span: L1092
+  original_quote: 许多海报用丝印的方式制作出来，它能体现更多的色彩，而比平版印刷成本较低。
+  claim_scope: basic_fact
+  accessed_date: null
+- evidence_id: evd-fap-poster-production-003
+  field: 创作过程/去向
+  source_id: ch28-united-states
+  source_span: L1092
+  original_quote: 虽然许多FAP的海报设计师是艺术家，并且当他们离开“工作项目总署”（WPA）后转向绘画或印刷制作，但其他人作为插画师或平面设计师继续职业生涯。
+  claim_scope: basic_fact
+  accessed_date: null

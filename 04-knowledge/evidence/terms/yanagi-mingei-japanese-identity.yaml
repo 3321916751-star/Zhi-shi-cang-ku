@@ -1,0 +1,39 @@
+# 证据表 · yanagi-mingei-japanese-identity
+# 生成：scripts/build_evidence.py（evidence_id / source_id / source_span / original_quote 不要手改）
+# 手填：field =「<字段组>/<项目>」，claim_scope = 五级之一
+# 空 field 或空 claim_scope 视为未登记，check_evidence.py 报 E。
+schema_version: 1
+kind: evidence-table
+ku_id: terms/yanagi-mingei-japanese-identity.md
+ku_type: term
+doc_id: ch36-asia-japan
+independence_group: book_ch36-asia-japan
+evidence:
+- evidence_id: evd-yanagi-mingei-japanese-identity-001
+  field: 创作过程/来源
+  source_id: ch36-asia-japan
+  source_span: L126
+  original_quote: 柳宗悦最初通过研究韩国传统工艺，发展自己的理论。
+  claim_scope: basic_fact
+  accessed_date: null
+- evidence_id: evd-yanagi-mingei-japanese-identity-002
+  field: 创作过程/认同
+  source_id: ch36-asia-japan
+  source_span: L126
+  original_quote: 日本现代化源于西方并在大正时期获得大力推崇，在这一进程中，对柳宗悦来说，民间艺术是一种保留日本认同感的方法。
+  claim_scope: basic_fact
+  accessed_date: null
+- evidence_id: evd-yanagi-mingei-japanese-identity-003
+  field: 创作过程/反机器
+  source_id: ch36-asia-japan
+  source_span: L126
+  original_quote: 就像威廉·莫里斯一样，柳宗悦认识到机器使用的有限性，强烈反对机器时代。
+  claim_scope: basic_fact
+  accessed_date: null
+- evidence_id: evd-yanagi-mingei-japanese-identity-004
+  field: 创作过程/美丽王国
+  source_id: ch36-asia-japan
+  source_span: L126
+  original_quote: 基姆·勃兰特写道，柳宗悦相信只有以这样的方式才可以引领“美丽王国”的来临，民众才会认识到前工业工艺品与莫里斯的乌托邦小说《乌有乡的消息》所描述的一样充满美的享受。
+  claim_scope: basic_fact
+  accessed_date: null

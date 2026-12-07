@@ -1,0 +1,18 @@
+# 证据表 · mars-group
+# 生成：scripts/build_evidence.py（evidence_id / source_id / source_span / original_quote 不要手改）
+# 手填：field =「<字段组>/<项目>」，claim_scope = 五级之一
+# 空 field 或空 claim_scope 视为未登记，check_evidence.py 报 E。
+schema_version: 1
+kind: evidence-table
+ku_id: institutions/mars-group.md
+ku_type: institution
+doc_id: ch23-britain
+independence_group: book_ch23-britain
+evidence:
+- evidence_id: evd-mars-group-001
+  field: 基本信息/性质
+  source_id: ch23-britain
+  source_span: L120
+  original_quote: “火星”立足于现代建筑研究协会，已经成为现代建筑国际会议CIAM（International Congress of Modern Architecture）的英国分部，现代建筑国际会议举行的会议，科茨与其他的设计师都会参加。
+  claim_scope: basic_fact
+  accessed_date: null

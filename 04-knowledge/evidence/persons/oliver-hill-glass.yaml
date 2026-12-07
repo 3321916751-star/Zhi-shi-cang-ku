@@ -1,0 +1,18 @@
+# 证据表 · oliver-hill-glass
+# 生成：scripts/build_evidence.py（evidence_id / source_id / source_span / original_quote 不要手改）
+# 手填：field =「<字段组>/<项目>」，claim_scope = 五级之一
+# 空 field 或空 claim_scope 视为未登记，check_evidence.py 报 E。
+schema_version: 1
+kind: evidence-table
+ku_id: persons/oliver-hill-glass.md
+ku_type: person
+doc_id: ch23-britain
+independence_group: book_ch23-britain
+evidence:
+- evidence_id: evd-oliver-hill-glass-001
+  field: 创作过程/作品
+  source_id: ch23-britain
+  source_span: L108
+  original_quote: 这些成果创作者，包括从奥利弗·希尔（Oliver Hill, 1887—1968）到诸如塞吉·希玛耶夫（Serge Chermayeff）和威尔斯·科茨（Wells Coates）之类坚定的大陆现代主义者的作品，奥利弗·希尔为玻璃制造商皮尔金顿兄弟公司（Pilkington Brothers）设计了一件法国现代风格的玻璃家具。
+  claim_scope: basic_fact
+  accessed_date: null

@@ -1,0 +1,47 @@
+# 证据表 · paul-poiret
+# 生成：scripts/build_evidence.py（evidence_id / source_id / source_span / original_quote 不要手改）
+# 手填：field =「<字段组>/<项目>」，claim_scope = 五级之一
+# 空 field 或空 claim_scope 视为未登记，check_evidence.py 报 E。
+schema_version: 1
+kind: evidence-table
+ku_id: persons/paul-poiret.md
+ku_type: person
+doc_id: ch17-modern-design
+independence_group: book_ch17-modern-design
+evidence:
+- evidence_id: evd-paul-poiret-001
+  field: 题名/中文名
+  source_id: ch17-modern-design
+  source_span: L355
+  original_quote: 建筑师们也采用了同样的方式，如使用钢筋混凝土的先驱奥古斯特·佩雷（Auguste Perret, 1874—1954年）；提出的新的工业城市城市化方案的托尼·加尼尔（Tony Garnier, 1869—1948年）；鼓励法国建筑学家和设计家投入到当代建筑和设计飞速进步浪潮中来的瑞士建筑师勒·柯布西耶（Le Corbusier, 1887—1965年）；现代艺术和设计的奠基人杰克斯·多塞特（Jacques
+    Doucet, 1853—1929年）和保罗·波烈（Paul Poiret, 1879—1944年）都对法国艺术的发展起到了不可磨灭的作用。
+  claim_scope: basic_fact
+  accessed_date: null
+- evidence_id: evd-paul-poiret-002
+  field: 创作过程/工作室
+  source_id: ch17-modern-design
+  source_span: L357
+  original_quote: 回到巴黎后，他成立了马丁工作室（Atelier Martine），这是一个装饰艺术工作室，主要由工人家庭的年轻女孩组成。
+  claim_scope: basic_fact
+  accessed_date: null
+- evidence_id: evd-paul-poiret-003
+  field: 创作过程/产品
+  source_id: ch17-modern-design
+  source_span: L357
+  original_quote: 波烈还是法国第一个创新出新系列香水的时尚设计师，这些香水的瓶子装饰都是由工作室的女孩手工绘制而成。
+  claim_scope: basic_fact
+  accessed_date: null
+- evidence_id: evd-paul-poiret-004
+  field: 创作过程/产品
+  source_id: ch17-modern-design
+  source_span: L357
+  original_quote: 而在成立马丁工作室的6个月内，波烈在艺术家盖伊－皮尔·福孔内（Guy-Pierre Fauconnet, 1882—1920年）的指导下又开了一家名为马丁之家（la Maison Martine）的商店，里面的商品各式各样，特色的印刷织物有窗帘、墙纸、玻璃、风扇、陶瓷、刺绣、地毯等，一切室内装饰应有尽有。
+  claim_scope: basic_fact
+  accessed_date: null
+- evidence_id: evd-paul-poiret-005
+  field: 创作过程/传播
+  source_id: ch17-modern-design
+  source_span: L361
+  original_quote: 波烈也是第一个懂得时尚插画意义的女装设计师，因此他通过出版为顾客描绘了服装图片的精美画册以宣传他的服装设计。
+  claim_scope: basic_fact
+  accessed_date: null

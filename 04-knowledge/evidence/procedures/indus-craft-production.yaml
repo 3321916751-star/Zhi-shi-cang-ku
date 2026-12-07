@@ -1,0 +1,60 @@
+# 证据表 · indus-craft-production
+# 生成：scripts/build_evidence.py（evidence_id / source_id / source_span / original_quote 不要手改）
+# 手填：field =「<字段组>/<项目>」，claim_scope = 五级之一
+# 空 field 或空 claim_scope 视为未登记，check_evidence.py 报 E。
+schema_version: 1
+kind: evidence-table
+ku_id: procedures/indus-craft-production.md
+ku_type: procedure
+doc_id: ch02-early-civilizations
+independence_group: book_ch02-early-civilizations
+evidence:
+- evidence_id: evd-indus-craft-production-001
+  field: 基本信息/所属文明
+  source_id: ch02-early-civilizations
+  source_span: L200
+  original_quote: 在印度河流域工作的考古学家们发掘出了手工艺工坊的遗迹，包括陶瓷窑炉、染色用的染料桶，以及金属工、首饰工劳作的遗迹。
+  claim_scope: basic_fact
+  accessed_date: null
+- evidence_id: evd-indus-craft-production-002
+  field: 基本信息/社会分层信息
+  source_id: ch02-early-civilizations
+  source_span: L200
+  original_quote: 虽然我们对印度河流域社会层级划分的了解要比美索不达米亚或埃及少很多，但这些发现证明了满足民众日常需求的工匠阶层的存在。
+  claim_scope: basic_fact
+  accessed_date: null
+- evidence_id: evd-indus-craft-production-003
+  field: 步骤/金属成形
+  source_id: ch02-early-civilizations
+  source_span: L200
+  original_quote: 金属工用铜和青铜制造板斧、凿子、刀、矛、小型锯和剃刀。
+  claim_scope: basic_fact
+  accessed_date: null
+- evidence_id: evd-indus-craft-production-004
+  field: 规则与例外/贵金属用量
+  source_id: ch02-early-civilizations
+  source_span: L200
+  original_quote: 其他 金属如金、银和铅也会偶尔用于制作小型瓶子和铅垂线所用砝码。
+  claim_scope: basic_fact
+  accessed_date: null
+- evidence_id: evd-indus-craft-production-005
+  field: 步骤/陶器制作
+  source_id: ch02-early-civilizations
+  source_span: L200
+  original_quote: 陶器大多比较朴素，由红黏土利用陶轮制成。
+  claim_scope: basic_fact
+  accessed_date: null
+- evidence_id: evd-indus-craft-production-006
+  field: 步骤/陶器装饰
+  source_id: ch02-early-civilizations
+  source_span: L200
+  original_quote: 绘有黑色的装饰，主要有蔬菜图案，还发现有一些鸟形、动物形或鱼形图案。
+  claim_scope: basic_fact
+  accessed_date: null
+- evidence_id: evd-indus-craft-production-007
+  field: 规则与例外/生产性质
+  source_id: ch02-early-civilizations
+  source_span: L200
+  original_quote: 尽管学者们认为大多数制造于印度河流域的陶器是自主活动的结果，但有证据表明这一区域和美索不达米亚文化间有贸易往来。
+  claim_scope: basic_fact
+  accessed_date: null

@@ -1,0 +1,46 @@
+# 证据表 · doves-press
+# 生成：scripts/build_evidence.py（evidence_id / source_id / source_span / original_quote 不要手改）
+# 手填：field =「<字段组>/<项目>」，claim_scope = 五级之一
+# 空 field 或空 claim_scope 视为未登记，check_evidence.py 报 E。
+schema_version: 1
+kind: evidence-table
+ku_id: institutions/doves-press.md
+ku_type: institution
+doc_id: ch10-arts-crafts
+independence_group: book_ch10-arts-crafts
+evidence:
+- evidence_id: evd-doves-press-001
+  field: 创作过程/风格
+  source_id: ch10-arts-crafts
+  source_span: L351
+  original_quote: 在所有将他们的存在归功于莫里斯榜样的私人印刷厂中，丹弗印刷厂对于莫里斯在装饰性页面爱好的追随最少。
+  claim_scope: source_claim
+  accessed_date: null
+- evidence_id: evd-doves-press-002
+  field: 基本信息/创办年
+  source_id: ch10-arts-crafts
+  source_span: L351
+  original_quote: 该印刷厂由书籍装订商库布顿·桑德森（T. J. Cobden-Sanderson, 1840—1922年）和私人印刷厂运动的“灰衣主教”（éminence grise）艾莫瑞·沃克于1900年创办。
+  claim_scope: basic_fact
+  accessed_date: null
+- evidence_id: evd-doves-press-003
+  field: 创作过程/风格
+  source_id: ch10-arts-crafts
+  source_span: L353
+  original_quote: 丹弗印刷厂所印制书的书页有一种经典的纯洁，装帧新颖而优雅。
+  claim_scope: basic_fact
+  accessed_date: null
+- evidence_id: evd-doves-press-004
+  field: 创作过程/字体
+  source_id: ch10-arts-crafts
+  source_span: L353
+  original_quote: 沃克为印刷厂设计的罗马字体源于尼古拉斯·詹森（Nicolas Jenson）16世纪的原型“普林尼”（Pliny）。
+  claim_scope: basic_fact
+  accessed_date: null
+- evidence_id: evd-doves-press-005
+  field: 基本信息/出版
+  source_id: ch10-arts-crafts
+  source_span: L353
+  original_quote: 就和凯尔姆斯哥特印刷厂一样，丹弗印刷厂出版了约50部书。
+  claim_scope: basic_fact
+  accessed_date: null

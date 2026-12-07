@@ -1,0 +1,25 @@
+# 证据表 · french-export-integration
+# 生成：scripts/build_evidence.py（evidence_id / source_id / source_span / original_quote 不要手改）
+# 手填：field =「<字段组>/<项目>」，claim_scope = 五级之一
+# 空 field 或空 claim_scope 视为未登记，check_evidence.py 报 E。
+schema_version: 1
+kind: evidence-table
+ku_id: terms/french-export-integration.md
+ku_type: term
+doc_id: ch33-africa
+independence_group: book_ch33-africa
+evidence:
+- evidence_id: evd-french-export-integration-001
+  field: 创作过程/支持
+  source_id: ch33-africa
+  source_span: L189
+  original_quote: 虽然法国政府对摩洛哥的手工业提供了大量支持，但其最终目标是通过确保工匠们按照国外消费者的购买愿意进行生产，将其整合到出口市场。
+  claim_scope: basic_fact
+  accessed_date: null
+- evidence_id: evd-french-export-integration-002
+  field: 创作过程/复制
+  source_id: ch33-africa
+  source_span: L189
+  original_quote: 为了达到这一目的，他们敦促手工艺人复制选择的样本，从而忽略了这些手艺人富有个人风格特点的原创作品的可能性，重新把他们的工作定义为技能型劳动，其劳动产品以市场成功为导向。
+  claim_scope: basic_fact
+  accessed_date: null

@@ -1,0 +1,25 @@
+# 证据表 · konrad-keyser
+# 生成：scripts/build_evidence.py（evidence_id / source_id / source_span / original_quote 不要手改）
+# 手填：field =「<字段组>/<项目>」，claim_scope = 五级之一
+# 空 field 或空 claim_scope 视为未登记，check_evidence.py 报 E。
+schema_version: 1
+kind: evidence-table
+ku_id: persons/konrad-keyser.md
+ku_type: person
+doc_id: ch04-medieval-islamic
+independence_group: book_ch04-medieval-islamic
+evidence:
+- evidence_id: evd-konrad-keyser-001
+  field: 作品/著作
+  source_id: ch04-medieval-islamic
+  source_span: L32
+  original_quote: 15世纪出版了一些早期关于枪支结构的手册，值得一提的是康拉德·凯泽（Konrad Keyser）的《战争防御工事》（Bellifortis），它涵盖了广阔的军事技术内容，其中叙述了枪支制造的问题。
+  claim_scope: bibliographic_fact
+  accessed_date: null
+- evidence_id: evd-konrad-keyser-002
+  field: 作品/内容
+  source_id: ch04-medieval-islamic
+  source_span: L32
+  original_quote: 这一论著讨论了新旧技术，并详细描述了战争武器，包括攻城锤、大炮、战车、火箭、战舰及刑具。
+  claim_scope: source_claim
+  accessed_date: null

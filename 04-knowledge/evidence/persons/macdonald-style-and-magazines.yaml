@@ -1,0 +1,39 @@
+# 证据表 · macdonald-style-and-magazines
+# 生成：scripts/build_evidence.py（evidence_id / source_id / source_span / original_quote 不要手改）
+# 手填：field =「<字段组>/<项目>」，claim_scope = 五级之一
+# 空 field 或空 claim_scope 视为未登记，check_evidence.py 报 E。
+schema_version: 1
+kind: evidence-table
+ku_id: persons/macdonald-style-and-magazines.md
+ku_type: person
+doc_id: ch31-commonwealth
+independence_group: book_ch31-commonwealth
+evidence:
+- evidence_id: evd-macdonald-style-and-magazines-001
+  field: 创作过程/风格
+  source_id: ch31-commonwealth
+  source_span: L211
+  original_quote: 麦克唐纳擅长于形象化的插画风格，他的字体设计则主要基于传统的衬线字体和手写字体。
+  claim_scope: basic_fact
+  accessed_date: null
+- evidence_id: evd-macdonald-style-and-magazines-002
+  field: 创作过程/扉页
+  source_id: ch31-commonwealth
+  source_span: L211
+  original_quote: 他为多伦多出版商麦克莱伦斯图尔（McClelland and Stewart）和瑞尔森出版社（Ryerson Press）设计扉页，主要以工艺美术运动的风格，辅以装饰边框、手工刻字和线条画。
+  claim_scope: basic_fact
+  accessed_date: null
+- evidence_id: evd-macdonald-style-and-magazines-003
+  field: 创作过程/杂志
+  source_id: ch31-commonwealth
+  source_span: L211
+  original_quote: 麦克唐纳曾经服务过的国家级杂志有《加拿大杂志》（the Canadian Magazine）、《加拿大论坛》（Canadian Forum）和《加拿大速递》（the Canadian Courier）。
+  claim_scope: basic_fact
+  accessed_date: null
+- evidence_id: evd-macdonald-style-and-magazines-004
+  field: 创作过程/装饰
+  source_id: ch31-commonwealth
+  source_span: L211
+  original_quote: 特别是为最后的这本杂志，麦克唐纳设计了很多装饰小插图、部分刊头和装饰性的边框。
+  claim_scope: basic_fact
+  accessed_date: null

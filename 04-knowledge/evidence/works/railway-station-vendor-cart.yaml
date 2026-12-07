@@ -1,0 +1,25 @@
+# 证据表 · railway-station-vendor-cart
+# 生成：scripts/build_evidence.py（evidence_id / source_id / source_span / original_quote 不要手改）
+# 手填：field =「<字段组>/<项目>」，claim_scope = 五级之一
+# 空 field 或空 claim_scope 视为未登记，check_evidence.py 报 E。
+schema_version: 1
+kind: evidence-table
+ku_id: works/railway-station-vendor-cart.md
+ku_type: work
+doc_id: ch34-asia-india-burma
+independence_group: book_ch34-asia-india-burma
+evidence:
+- evidence_id: evd-railway-station-vendor-cart-001
+  field: 创作过程/形态
+  source_id: ch34-asia-india-burma
+  source_span: L31
+  original_quote: 印度最为独特的产品当属火车站摊贩售卖糖果、雪茄及香烟使用的一种有轮小车，这种以木质框架搭配玻璃板制成的小车车厢如同一个放置在车轮上的盒子（图34.01）。
+  claim_scope: basic_fact
+  accessed_date: null
+- evidence_id: evd-railway-station-vendor-cart-002
+  field: 创作过程/工艺
+  source_id: ch34-asia-india-burma
+  source_span: L31
+  original_quote: 这件物品集合了木、金属及玻璃裁切工艺，可以在招募有不同工种手工艺人的小作坊内生产出来。
+  claim_scope: basic_fact
+  accessed_date: null

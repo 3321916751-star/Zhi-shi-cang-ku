@@ -1,0 +1,53 @@
+# 证据表 · gebrueder-thonet
+# 生成：scripts/build_evidence.py（evidence_id / source_id / source_span / original_quote 不要手改）
+# 手填：field =「<字段组>/<项目>」，claim_scope = 五级之一
+# 空 field 或空 claim_scope 视为未登记，check_evidence.py 报 E。
+schema_version: 1
+kind: evidence-table
+ku_id: institutions/gebrueder-thonet.md
+ku_type: institution
+doc_id: ch11-exhibitions-europe
+independence_group: book_ch11-exhibitions-europe
+evidence:
+- evidence_id: evd-gebrueder-thonet-001
+  field: 基本信息/成立年
+  source_id: ch11-exhibitions-europe
+  source_span: L172
+  original_quote: 1852年，他获得了关于弯曲木材方法的专利，下一年里，他创建了一家公司，以他儿子的名字命名为“格布鲁德·索耐特”（Gebrüder Thonet）。
+  claim_scope: basic_fact
+  accessed_date: null
+- evidence_id: evd-gebrueder-thonet-002
+  field: 创作过程/工厂
+  source_id: ch11-exhibitions-europe
+  source_span: L176
+  original_quote: 1857年，格布鲁德·索耐特公司开设了他们的第一个没有雇用工匠和细木工的工厂。
+  claim_scope: basic_fact
+  accessed_date: null
+- evidence_id: evd-gebrueder-thonet-003
+  field: 创作过程/战略
+  source_id: ch11-exhibitions-europe
+  source_span: L186
+  original_quote: 公司1859年的第一批商品目录展示了其市场战略的另外一面——利用可互换构件以最少的构件类别生产最多样式的家具。
+  claim_scope: basic_fact
+  accessed_date: null
+- evidence_id: evd-gebrueder-thonet-004
+  field: 评价与研究/代表产品
+  source_id: ch11-exhibitions-europe
+  source_span: L186
+  original_quote: 在1859年及以后的时间里，最能代表索耐特设计战略和哲学的是第14号椅（图11.08），其在索耐特的作品中被称为“第一把消费者的椅子”。
+  claim_scope: basic_fact
+  accessed_date: null
+- evidence_id: evd-gebrueder-thonet-005
+  field: 评价与研究/代表产品
+  source_id: ch11-exhibitions-europe
+  source_span: L186
+  original_quote: 它包含有6块弯曲木板，10个螺丝钉，以及两个垫圈，能够很容易生产并以便宜的价格销售。
+  claim_scope: basic_fact
+  accessed_date: null
+- evidence_id: evd-gebrueder-thonet-006
+  field: 评价与研究/代表产品
+  source_id: ch11-exhibitions-europe
+  source_span: L186
+  original_quote: 到1890年，大约4,000万把这样的椅子被销售了出去。
+  claim_scope: basic_fact
+  accessed_date: null

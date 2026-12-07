@@ -1,0 +1,18 @@
+# 证据表 · wagenfeld-lamp
+# 生成：scripts/build_evidence.py（evidence_id / source_id / source_span / original_quote 不要手改）
+# 手填：field =「<字段组>/<项目>」，claim_scope = 五级之一
+# 空 field 或空 claim_scope 视为未登记，check_evidence.py 报 E。
+schema_version: 1
+kind: evidence-table
+ku_id: works/wagenfeld-lamp.md
+ku_type: work
+doc_id: ch21-weimar-germany
+independence_group: book_ch21-weimar-germany
+evidence:
+- evidence_id: evd-wagenfeld-lamp-001
+  field: 基本信息/设计者
+  source_id: ch21-weimar-germany
+  source_span: L177
+  original_quote: 卡尔·雅各布·尤克尔（Karl Jacob Jucker, 1902—1997）试图设计出一种可移动式的灯具，他与威廉·华根菲尔德（Wilhelm Wagenfeld, 1889—1949，译者注：后文标记他的生卒年为1900—1990应为正确的，此处原文可能是作者的笔误）合作设计出的台灯，运用了莫霍利在茶具或其他金属手工艺品制作中使用的几何设计语言，呈现出一个由环形金属底座、管状灯柱以及半球状灯罩组合而成的经典形态（图21.10）。
+  claim_scope: basic_fact
+  accessed_date: null

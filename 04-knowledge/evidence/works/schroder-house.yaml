@@ -1,0 +1,39 @@
+# 证据表 · schroder-house
+# 生成：scripts/build_evidence.py（evidence_id / source_id / source_span / original_quote 不要手改）
+# 手填：field =「<字段组>/<项目>」，claim_scope = 五级之一
+# 空 field 或空 claim_scope 视为未登记，check_evidence.py 报 E。
+schema_version: 1
+kind: evidence-table
+ku_id: works/schroder-house.md
+ku_type: work
+doc_id: ch24-western-southern-europe
+independence_group: book_ch24-western-southern-europe
+evidence:
+- evidence_id: evd-schroder-house-001
+  field: 基本信息/设计
+  source_id: ch24-western-southern-europe
+  source_span: L114
+  original_quote: 里特维德在1924年至1925年与他的客户特鲁斯·施罗德夫人（Mrs. Truus Schröder-Schrader）共同设计的住宅中继续发展他的线条平面美学。
+  claim_scope: basic_fact
+  accessed_date: null
+- evidence_id: evd-schroder-house-002
+  field: 创作过程/色彩
+  source_id: ch24-western-southern-europe
+  source_span: L114
+  original_quote: 根据凡·杜斯伯格将色彩融于建筑的想法，里特维德在建筑外观上加入了红、黄、黑三色。
+  claim_scope: basic_fact
+  accessed_date: null
+- evidence_id: evd-schroder-house-003
+  field: 创作过程/室内
+  source_id: ch24-western-southern-europe
+  source_span: L116
+  original_quote: 至于室内设计，特鲁斯·施罗德在二楼引入了可移动板的设计，这样房间的构造就可以改变。
+  claim_scope: basic_fact
+  accessed_date: null
+- evidence_id: evd-schroder-house-004
+  field: 评价与研究/定位
+  source_id: ch24-western-southern-europe
+  source_span: L116
+  original_quote: 虽然里特维德在20世纪20年代也建造了其他住宅，但就风格派的形式和色彩原则来看，没有比施罗德住宅更具有代表性的。
+  claim_scope: basic_fact
+  accessed_date: null

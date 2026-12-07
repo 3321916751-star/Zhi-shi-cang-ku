@@ -1,0 +1,32 @@
+# 证据表 · earl-coachbuilding-to-mass
+# 生成：scripts/build_evidence.py（evidence_id / source_id / source_span / original_quote 不要手改）
+# 手填：field =「<字段组>/<项目>」，claim_scope = 五级之一
+# 空 field 或空 claim_scope 视为未登记，check_evidence.py 报 E。
+schema_version: 1
+kind: evidence-table
+ku_id: persons/earl-coachbuilding-to-mass.md
+ku_type: person
+doc_id: ch28-united-states
+independence_group: book_ch28-united-states
+evidence:
+- evidence_id: evd-earl-coachbuilding-to-mass-001
+  field: 创作过程/旧方式
+  source_id: ch28-united-states
+  source_span: L504
+  original_quote: 通用汽车创办新的造型部门之前，汽车或者主要由工程师设计，或者一些豪华车制造商将底 盘运给顾客选择的车身制造商制造。
+  claim_scope: basic_fact
+  accessed_date: null
+- evidence_id: evd-earl-coachbuilding-to-mass-002
+  field: 创作过程/引入
+  source_id: ch28-united-states
+  source_span: L504
+  original_quote: 厄尔将定制车身的方式引入面向大众市场的汽车设计。
+  claim_scope: basic_fact
+  accessed_date: null
+- evidence_id: evd-earl-coachbuilding-to-mass-003
+  field: 创作过程/个性
+  source_id: ch28-united-states
+  source_span: L504
+  original_quote: 他是一个自我意识很强、很高调的人，能在称呼艺术和色彩部为“美容院”的工程师面前，维护自己的设计师团队。
+  claim_scope: basic_fact
+  accessed_date: null

@@ -1,0 +1,32 @@
+# 证据表 · pavel-janak
+# 生成：scripts/build_evidence.py（evidence_id / source_id / source_span / original_quote 不要手改）
+# 手填：field =「<字段组>/<项目>」，claim_scope = 五级之一
+# 空 field 或空 claim_scope 视为未登记，check_evidence.py 报 E。
+schema_version: 1
+kind: evidence-table
+ku_id: persons/pavel-janak.md
+ku_type: person
+doc_id: ch25-central-eastern-europe
+independence_group: book_ch25-central-eastern-europe
+evidence:
+- evidence_id: evd-pavel-janak-001
+  field: 基本信息/身份
+  source_id: ch25-central-eastern-europe
+  source_span: L29
+  original_quote: 虽然亚那科作为这一团体中的理论家，为他的结晶理论做了大量描述，也设计过家具与建筑，但他最出名的仍是其设计的如陶瓷盒子、 茶具和花瓶之类的小物件。
+  claim_scope: basic_fact
+  accessed_date: null
+- evidence_id: evd-pavel-janak-002
+  field: 创作过程/陶瓷
+  source_id: ch25-central-eastern-europe
+  source_span: L29
+  original_quote: 他于1911年设计的黑白陶瓷盒，通过对棱角与多面黑边的复杂使用，展示了他关于形式的理论，并成为一类刻意挑战科特拉对历史主义温和反叛态度的立体主义作品典范。
+  claim_scope: basic_fact
+  accessed_date: null
+- evidence_id: evd-pavel-janak-003
+  field: 创作过程/转向
+  source_id: ch25-central-eastern-europe
+  source_span: L45
+  original_quote: 战争结束后，科特拉和其他捷克立体主义建筑师和设计师用曲线和圆代替战前的棱角设计。
+  claim_scope: basic_fact
+  accessed_date: null

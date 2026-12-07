@@ -1,0 +1,39 @@
+# 证据表 · old-fashioned-love
+# 生成：scripts/build_evidence.py（evidence_id / source_id / source_span / original_quote 不要手改）
+# 手填：field =「<字段组>/<项目>」，claim_scope = 五级之一
+# 空 field 或空 claim_scope 视为未登记，check_evidence.py 报 E。
+schema_version: 1
+kind: evidence-table
+ku_id: publications/old-fashioned-love.md
+ku_type: publication
+doc_id: ch18-avant-garde
+independence_group: book_ch18-avant-garde
+evidence:
+- evidence_id: evd-old-fashioned-love-001
+  field: 基本信息/出版
+  source_id: ch18-avant-garde
+  source_span: L500
+  original_quote: 同年，曾进行过艺术学习的克鲁乔内赫与贡查诺娃和拉里奥诺夫合著了两本小书：《老式的爱》（Old-Fashioned Love）和《地狱游戏》（A Game in Hell）。
+  claim_scope: basic_fact
+  accessed_date: null
+- evidence_id: evd-old-fashioned-love-002
+  field: 创作过程/形式
+  source_id: ch18-avant-garde
+  source_span: L500
+  original_quote: 在他早期的著作中，克鲁乔内赫首选是用手写诗，希望艺术家在他们的插图中保持文本中同样的能见度。
+  claim_scope: basic_fact
+  accessed_date: null
+- evidence_id: evd-old-fashioned-love-003
+  field: 创作过程/手法
+  source_id: ch18-avant-garde
+  source_span: L500
+  original_quote: 文本还包含故意印刷错误和遗漏的逗号和句号。
+  claim_scope: basic_fact
+  accessed_date: null
+- evidence_id: evd-old-fashioned-love-004
+  field: 创作过程/手法
+  source_id: ch18-avant-garde
+  source_span: L500
+  original_quote: 克鲁乔内赫通过将“笨蛋”和“呕吐”等不和谐词汇与浪漫的陈词滥调并列，以此模仿19世纪的爱情歌词，而贡查诺娃潦草的插图也嘲笑了传统的爱人和爱的场景。
+  claim_scope: basic_fact
+  accessed_date: null

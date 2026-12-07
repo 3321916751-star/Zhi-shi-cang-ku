@@ -1,0 +1,32 @@
+# 证据表 · nassjo-chair-factory
+# 生成：scripts/build_evidence.py（evidence_id / source_id / source_span / original_quote 不要手改）
+# 手填：field =「<字段组>/<项目>」，claim_scope = 五级之一
+# 空 field 或空 claim_scope 视为未登记，check_evidence.py 报 E。
+schema_version: 1
+kind: evidence-table
+ku_id: institutions/nassjo-chair-factory.md
+ku_type: institution
+doc_id: ch11-exhibitions-europe
+independence_group: book_ch11-exhibitions-europe
+evidence:
+- evidence_id: evd-nassjo-chair-factory-001
+  field: 创作过程/原型
+  source_id: ch11-exhibitions-europe
+  source_span: L314
+  original_quote: 被一些人认为是瑞典此类工厂中最古老的哈格夫斯制椅厂（Hagafors Chair Factory），开始以在英格兰和美国受欢迎的温莎椅为基础生产伯奇伍德纺锤背椅（birchwood spindle-back chair），但它实际上是由后来成为斯堪的纳维亚最大的纺锤背椅生产商奈舍制椅厂（Nässjö Chair Factory）生产的。
+  claim_scope: basic_fact
+  accessed_date: null
+- evidence_id: evd-nassjo-chair-factory-002
+  field: 创作过程/出口
+  source_id: ch11-exhibitions-europe
+  source_span: L314
+  original_quote: 这些椅子首先出口到挪威和丹麦，在 20 世纪中叶，奈舍的产品以爱贝克斯椅（Ibex Chair）为名出口到了英国。
+  claim_scope: basic_fact
+  accessed_date: null
+- evidence_id: evd-nassjo-chair-factory-003
+  field: 评价与研究/意义
+  source_id: ch11-exhibitions-europe
+  source_span: L316
+  original_quote: 尽管吸收了最初的英国范例，然后以一种瑞典面貌重新出口到英格兰，但有着鞍形座位的纺锤背椅因为简洁的形式成为后来斯堪的纳维亚家具的原型。
+  claim_scope: source_claim
+  accessed_date: null

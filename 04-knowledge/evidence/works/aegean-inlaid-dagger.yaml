@@ -1,0 +1,39 @@
+# 证据表 · aegean-inlaid-dagger
+# 生成：scripts/build_evidence.py（evidence_id / source_id / source_span / original_quote 不要手改）
+# 手填：field =「<字段组>/<项目>」，claim_scope = 五级之一
+# 空 field 或空 claim_scope 视为未登记，check_evidence.py 报 E。
+schema_version: 1
+kind: evidence-table
+ku_id: works/aegean-inlaid-dagger.md
+ku_type: work
+doc_id: ch02-early-civilizations
+independence_group: book_ch02-early-civilizations
+evidence:
+- evidence_id: evd-aegean-inlaid-dagger-001
+  field: 基本信息/年代
+  source_id: ch02-early-civilizations
+  source_span: L175
+  original_quote: 与此同时，公元前1500年左右，在迈锡尼竖穴墓发现的匕首上绘制有人类和动物构成的复杂图案，包括猎人追踪狮群以及猫科动物追逐野禽等。
+  claim_scope: basic_fact
+  accessed_date: null
+- evidence_id: evd-aegean-inlaid-dagger-002
+  field: 基本信息/材质
+  source_id: ch02-early-civilizations
+  source_span: L175
+  original_quote: 它由金、银、铜等片状材料镶嵌而成。
+  claim_scope: basic_fact
+  accessed_date: null
+- evidence_id: evd-aegean-inlaid-dagger-003
+  field: 评价与研究/图像史判断
+  source_id: ch02-early-civilizations
+  source_span: L175
+  original_quote: 这一图像代表着与石器时代洞穴中描绘的狩猎图像的显著分离，它很可能来自狩猎本身发展的影响。
+  claim_scope: basic_fact
+  accessed_date: null
+- evidence_id: evd-aegean-inlaid-dagger-004
+  field: 基本信息/类别
+  source_id: ch02-early-civilizations
+  source_span: L175
+  original_quote: 青铜也被广泛应用于军工产品，如盔甲、宝剑和匕首。
+  claim_scope: basic_fact
+  accessed_date: null

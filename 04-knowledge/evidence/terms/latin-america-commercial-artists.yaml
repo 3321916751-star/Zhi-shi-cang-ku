@@ -1,0 +1,32 @@
+# 证据表 · latin-america-commercial-artists
+# 生成：scripts/build_evidence.py（evidence_id / source_id / source_span / original_quote 不要手改）
+# 手填：field =「<字段组>/<项目>」，claim_scope = 五级之一
+# 空 field 或空 claim_scope 视为未登记，check_evidence.py 报 E。
+schema_version: 1
+kind: evidence-table
+ku_id: terms/latin-america-commercial-artists.md
+ku_type: term
+doc_id: ch29-latin-america-caribbean
+independence_group: book_ch29-latin-america-caribbean
+evidence:
+- evidence_id: evd-latin-america-commercial-artists-001
+  field: 创作过程/活跃
+  source_id: ch29-latin-america-caribbean
+  source_span: L32
+  original_quote: 相比于工业设计师的几近完全缺席，在整个拉丁美洲商业艺术家却都十分活跃。
+  claim_scope: basic_fact
+  accessed_date: null
+- evidence_id: evd-latin-america-commercial-artists-002
+  field: 创作过程/任务
+  source_id: ch29-latin-america-caribbean
+  source_span: L32
+  original_quote: 他们的主要任务是为报纸和杂志绘制插图广告。
+  claim_scope: basic_fact
+  accessed_date: null
+- evidence_id: evd-latin-america-commercial-artists-003
+  field: 创作过程/业务
+  source_id: ch29-latin-america-caribbean
+  source_span: L32
+  original_quote: 此外，在偶尔为国内外公司进行的标志设计以及包装和标签设计中，商业艺术家们也获得了优渥的报酬。
+  claim_scope: basic_fact
+  accessed_date: null

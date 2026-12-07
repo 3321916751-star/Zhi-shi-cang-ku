@@ -1,0 +1,46 @@
+# 证据表 · treaty-of-waitangi
+# 生成：scripts/build_evidence.py（evidence_id / source_id / source_span / original_quote 不要手改）
+# 手填：field =「<字段组>/<项目>」，claim_scope = 五级之一
+# 空 field 或空 claim_scope 视为未登记，check_evidence.py 报 E。
+schema_version: 1
+kind: evidence-table
+ku_id: events/treaty-of-waitangi.md
+ku_type: event
+doc_id: ch14-canada-australia-nz
+independence_group: book_ch14-canada-australia-nz
+evidence:
+- evidence_id: evd-treaty-of-waitangi-001
+  field: 题名/中文名
+  source_id: ch14-canada-australia-nz
+  source_span: L334
+  original_quote: 1840年，英国王室和一些毛利酋长签署了《怀唐伊条约》（Treaty of Waitangi），这被看作是新西兰的建国文献。
+  claim_scope: basic_fact
+  accessed_date: null
+- evidence_id: evd-treaty-of-waitangi-002
+  field: 创作过程/背景
+  source_id: ch14-canada-australia-nz
+  source_span: L334
+  original_quote: 在英国海军军官和探险家詹姆斯·库克（James Cook）中尉在1769年至1770年之间的那次航行之后，以英国人为主的欧洲人就开始登陆新西兰。
+  claim_scope: basic_fact
+  accessed_date: null
+- evidence_id: evd-treaty-of-waitangi-003
+  field: 创作过程/殖民
+  source_id: ch14-canada-australia-nz
+  source_span: L334
+  original_quote: 它使新西兰成为英国殖民地，并且给予英国名义上的主权。
+  claim_scope: basic_fact
+  accessed_date: null
+- evidence_id: evd-treaty-of-waitangi-004
+  field: 创作过程/权利
+  source_id: ch14-canada-australia-nz
+  source_span: L334
+  original_quote: 毛利人获得了不列颠臣民的权利，他们的土地、森林、渔场和其他宝贵财产受到保护。
+  claim_scope: basic_fact
+  accessed_date: null
+- evidence_id: evd-treaty-of-waitangi-005
+  field: 创作过程/版本
+  source_id: ch14-canada-australia-nz
+  source_span: L334
+  original_quote: 条约有英语和毛利语两种版本，而对于他们所达成的共识的解读也有所不同，这种分歧一直持续到今天。
+  claim_scope: basic_fact
+  accessed_date: null

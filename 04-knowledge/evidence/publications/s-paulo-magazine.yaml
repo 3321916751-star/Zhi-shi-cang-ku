@@ -1,0 +1,46 @@
+# 证据表 · s-paulo-magazine
+# 生成：scripts/build_evidence.py（evidence_id / source_id / source_span / original_quote 不要手改）
+# 手填：field =「<字段组>/<项目>」，claim_scope = 五级之一
+# 空 field 或空 claim_scope 视为未登记，check_evidence.py 报 E。
+schema_version: 1
+kind: evidence-table
+ku_id: publications/s-paulo-magazine.md
+ku_type: publication
+doc_id: ch29-latin-america-caribbean
+independence_group: book_ch29-latin-america-caribbean
+evidence:
+- evidence_id: evd-s-paulo-magazine-001
+  field: 创作过程/宣传
+  source_id: ch29-latin-america-caribbean
+  source_span: L615
+  original_quote: 不过，当权者也有自己的宣传杂志，就像在建筑领域那样，他们推崇最为先进的现代主义美学。
+  claim_scope: basic_fact
+  accessed_date: null
+- evidence_id: evd-s-paulo-magazine-002
+  field: 创作过程/形式
+  source_id: ch29-latin-america-caribbean
+  source_span: L615
+  original_quote: 对每月出版的大开本宣传杂志《圣保罗》（S. Paulo）而言，这便意味着要刊载一些摄影文章和照片蒙太奇。
+  claim_scope: basic_fact
+  accessed_date: null
+- evidence_id: evd-s-paulo-magazine-003
+  field: 创作过程/城市
+  source_id: ch29-latin-america-caribbean
+  source_span: L615
+  original_quote: 《圣保罗》把这座城市描述为一个充满活力的现代化大都市，正在高速发展中，外来投资的时机已经成熟。
+  claim_scope: basic_fact
+  accessed_date: null
+- evidence_id: evd-s-paulo-magazine-004
+  field: 创作过程/蒙太奇
+  source_id: ch29-latin-america-caribbean
+  source_span: L615
+  original_quote: 在一幅宣传画中，为了通过蒙太奇技术展示这些高楼大厦，从而传达一种紧锣密鼓的建设状态，编辑们将这些图像拼合在一起，并放在一张报童叫卖报纸的照片后面。
+  claim_scope: basic_fact
+  accessed_date: null
+- evidence_id: evd-s-paulo-magazine-005
+  field: 创作过程/联想
+  source_id: ch29-latin-america-caribbean
+  source_span: L615
+  original_quote: 这种炫耀性的表达方式，加上真实的蒙太奇技术以及带来丰富视觉感受的凹版印刷，都强烈地唤起了人们对另一本同类杂志的联想，由苏联同时期出版的《建设中的苏联》。
+  claim_scope: basic_fact
+  accessed_date: null

@@ -1,0 +1,32 @@
+# 证据表 · thule-igloo
+# 生成：scripts/build_evidence.py（evidence_id / source_id / source_span / original_quote 不要手改）
+# 手填：field =「<字段组>/<项目>」，claim_scope = 五级之一
+# 空 field 或空 claim_scope 视为未登记，check_evidence.py 报 E。
+schema_version: 1
+kind: evidence-table
+ku_id: works/thule-igloo.md
+ku_type: work
+doc_id: ch05-asia-africa-americas
+independence_group: book_ch05-asia-africa-americas
+evidence:
+- evidence_id: evd-thule-igloo-001
+  field: 评价与研究/先驱文化
+  source_id: ch05-asia-africa-americas
+  source_span: L246
+  original_quote: 在公元前 500 年至公元 1500 年期间，生活在加拿大北部和格陵兰岛北极苔原的人们取得了巨大的技术进步，被称为多塞特（Dorset）文化。
+  claim_scope: basic_fact
+  accessed_date: null
+- evidence_id: evd-thule-igloo-002
+  field: 基本信息/年代
+  source_id: ch05-asia-africa-americas
+  source_span: L254
+  original_quote: 公元1000年左右，原始因纽特人在阿拉斯加沿海发展起来，并在13世纪左右到达格陵兰岛。
+  claim_scope: basic_fact
+  accessed_date: null
+- evidence_id: evd-thule-igloo-003
+  field: 创作过程/材料
+  source_id: ch05-asia-africa-americas
+  source_span: L254
+  original_quote: 他们用雪块建造的圆形房子——冰屋（igloo），尽管与整个因纽特文化都有密切联系，但已被当作图勒的象征。
+  claim_scope: basic_fact
+  accessed_date: null

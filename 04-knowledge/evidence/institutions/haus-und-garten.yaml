@@ -1,0 +1,32 @@
+# 证据表 · haus-und-garten
+# 生成：scripts/build_evidence.py（evidence_id / source_id / source_span / original_quote 不要手改）
+# 手填：field =「<字段组>/<项目>」，claim_scope = 五级之一
+# 空 field 或空 claim_scope 视为未登记，check_evidence.py 报 E。
+schema_version: 1
+kind: evidence-table
+ku_id: institutions/haus-und-garten.md
+ku_type: institution
+doc_id: ch25-central-eastern-europe
+independence_group: book_ch25-central-eastern-europe
+evidence:
+- evidence_id: evd-haus-und-garten-001
+  field: 基本信息/性质
+  source_id: ch25-central-eastern-europe
+  source_span: L537
+  original_quote: 房子和花园工作室（Haus & Garten）与维也纳工作室相比，虽然不太知名，但也是一个由两位知名建筑师约瑟夫·弗兰克（Josef Frank, 1855—1967）和奥斯卡·乌拉奇（Oskar Wlach, 1881—1963）在1925年和1933年期间创造的。
+  claim_scope: basic_fact
+  accessed_date: null
+- evidence_id: evd-haus-und-garten-002
+  field: 创作过程/美学
+  source_id: ch25-central-eastern-europe
+  source_span: L539
+  original_quote: 与维也纳工作室不同，弗兰克的美学可以被描述为“温柔的现代主义”（soft modernism），这将与他在斯堪的纳维亚半岛的下一个职业阶段相兼容。
+  claim_scope: basic_fact
+  accessed_date: null
+- evidence_id: evd-haus-und-garten-003
+  field: 创作过程/工艺
+  source_id: ch25-central-eastern-europe
+  source_span: L539
+  original_quote: 尽管他并不否认大规模生产的价值，但他也不愿意完全放弃工艺，他坚信工艺给国家带来了一种舒适的品质。
+  claim_scope: basic_fact
+  accessed_date: null

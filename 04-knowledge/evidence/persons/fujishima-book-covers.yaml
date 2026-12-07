@@ -1,0 +1,32 @@
+# 证据表 · fujishima-book-covers
+# 生成：scripts/build_evidence.py（evidence_id / source_id / source_span / original_quote 不要手改）
+# 手填：field =「<字段组>/<项目>」，claim_scope = 五级之一
+# 空 field 或空 claim_scope 视为未登记，check_evidence.py 报 E。
+schema_version: 1
+kind: evidence-table
+ku_id: persons/fujishima-book-covers.md
+ku_type: person
+doc_id: ch36-asia-japan
+independence_group: book_ch36-asia-japan
+evidence:
+- evidence_id: evd-fujishima-book-covers-001
+  field: 创作过程/封面设计师
+  source_id: ch36-asia-japan
+  source_span: L227
+  original_quote: 1905年，藤岛武二（Fujishima Takeji）去欧洲继续艺术学习之路前，他是一名书本封面设计师，主要是为女性诗人谢野晶子（Yosano Akiko）设计书本封面。
+  claim_scope: basic_fact
+  accessed_date: null
+- evidence_id: evd-fujishima-book-covers-002
+  field: 创作过程/心形
+  source_id: ch36-asia-japan
+  source_span: L227
+  original_quote: 1901年，他在谢野晶子感性诗集的封面绘画了一颗箭穿过的心，心里面绘制了女人的脸庞和散落的头发（图36.03）。
+  claim_scope: basic_fact
+  accessed_date: null
+- evidence_id: evd-fujishima-book-covers-003
+  field: 创作过程/激情
+  source_id: ch36-asia-japan
+  source_span: L227
+  original_quote: 藤岛武二试图在作品中展现出谢野晶子诗歌中的激情澎湃，从而也为这本书在日本文学界产生的强烈影响起到了推波助澜的作用。
+  claim_scope: basic_fact
+  accessed_date: null

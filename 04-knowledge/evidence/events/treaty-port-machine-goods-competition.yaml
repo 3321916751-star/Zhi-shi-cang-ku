@@ -1,0 +1,18 @@
+# 证据表 · treaty-port-machine-goods-competition
+# 生成：scripts/build_evidence.py（evidence_id / source_id / source_span / original_quote 不要手改）
+# 手填：field =「<字段组>/<项目>」，claim_scope = 五级之一
+# 空 field 或空 claim_scope 视为未登记，check_evidence.py 报 E。
+schema_version: 1
+kind: evidence-table
+ku_id: events/treaty-port-machine-goods-competition.md
+ku_type: event
+doc_id: ch35-asia-china-siam
+independence_group: book_ch35-asia-china-siam
+evidence:
+- evidence_id: evd-treaty-port-machine-goods-competition-001
+  field: 创作过程/竞争
+  source_id: ch35-asia-china-siam
+  source_span: L31
+  original_quote: 西方工业给中国带来的最初影响表现在通商口岸，1842年《南京条约》（the Treaty of Nanjing）签订后，这些口岸相继确立，并于1895年起向外国投资者开放，它们不仅是繁忙的工业活动中心，如同英国货在印度的情形一样，通商口岸上的工厂机制产品也与本地手工业产品展开了激烈的竞争。
+  claim_scope: basic_fact
+  accessed_date: null

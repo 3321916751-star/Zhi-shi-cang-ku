@@ -1,0 +1,46 @@
+# 证据表 · brazil-builds-moma
+# 生成：scripts/build_evidence.py（evidence_id / source_id / source_span / original_quote 不要手改）
+# 手填：field =「<字段组>/<项目>」，claim_scope = 五级之一
+# 空 field 或空 claim_scope 视为未登记，check_evidence.py 报 E。
+schema_version: 1
+kind: evidence-table
+ku_id: events/brazil-builds-moma.md
+ku_type: event
+doc_id: ch29-latin-america-caribbean
+independence_group: book_ch29-latin-america-caribbean
+evidence:
+- evidence_id: evd-brazil-builds-moma-001
+  field: 创作过程/影响
+  source_id: ch29-latin-america-caribbean
+  source_span: L520
+  original_quote: 展馆所反映的拉丁美洲现代主义形象，对此后发展各种联系巴西与美国文化纽带影响深远。
+  claim_scope: basic_fact
+  accessed_date: null
+- evidence_id: evd-brazil-builds-moma-002
+  field: 创作过程/展览
+  source_id: ch29-latin-america-caribbean
+  source_span: L522
+  original_quote: 其中尤为重要的是现代艺术博物馆（MOMA）于1943年举办的巴西建筑展（Brazil Builds exhibition）。
+  claim_scope: basic_fact
+  accessed_date: null
+- evidence_id: evd-brazil-builds-moma-003
+  field: 创作过程/政策
+  source_id: ch29-latin-america-caribbean
+  source_span: L522
+  original_quote: 展览全面展示了瓦加斯时期建成的各类新建筑，并与大量的巴西的既往建筑形成了鲜明的对比。
+  claim_scope: basic_fact
+  accessed_date: null
+- evidence_id: evd-brazil-builds-moma-004
+  field: 创作过程/角色
+  source_id: ch29-latin-america-caribbean
+  source_span: L522
+  original_quote: 成果之一便是迪士尼的动画角色巴西鹦鹉泽·卡里奥卡（Zé Carioca）的诞生，其灵感来自巴西漫画家卡洛斯（J. Carlos）送给迪士尼的一张画。
+  claim_scope: basic_fact
+  accessed_date: null
+- evidence_id: evd-brazil-builds-moma-005
+  field: 创作过程/动画
+  source_id: ch29-latin-america-caribbean
+  source_span: L522
+  original_quote: 1942年，泽·卡里奥卡和有着“巴西辣妹”（Brazilian Bombshell）之称的歌手卡门·米兰达（Carmen Miranda）一起，首次在迪斯尼动画片《致候吾友》（Saludos Amigos）中联袂亮相。
+  claim_scope: basic_fact
+  accessed_date: null

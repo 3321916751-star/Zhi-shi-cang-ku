@@ -1,0 +1,46 @@
+# 证据表 · cpr-british-poster-artists
+# 生成：scripts/build_evidence.py（evidence_id / source_id / source_span / original_quote 不要手改）
+# 手填：field =「<字段组>/<项目>」，claim_scope = 五级之一
+# 空 field 或空 claim_scope 视为未登记，check_evidence.py 报 E。
+schema_version: 1
+kind: evidence-table
+ku_id: persons/cpr-british-poster-artists.md
+ku_type: person
+doc_id: ch31-commonwealth
+independence_group: book_ch31-commonwealth
+evidence:
+- evidence_id: evd-cpr-british-poster-artists-001
+  field: 创作过程/招募
+  source_id: ch31-commonwealth
+  source_span: L231
+  original_quote: 在20世纪20年代，伦敦广告总监斯C.W.托克斯（C.W.Stokes，生卒不详）招募了一批英国画家来为轮船部门创作海报。
+  claim_scope: basic_fact
+  accessed_date: null
+- evidence_id: evd-cpr-british-poster-artists-002
+  field: 创作过程/艺术家
+  source_id: ch31-commonwealth
+  source_span: L233
+  original_quote: 1965）、肯尼斯·休史密斯（Kenneth Shoesmith, 1890—1939）、哈里·哈德孙·罗德梅尔（Harry Hudson Rodmell, 1896—1984）和诺曼·威尔金森（Norman Wilkinson, 1878—1971）。
+  claim_scope: basic_fact
+  accessed_date: null
+- evidence_id: evd-cpr-british-poster-artists-003
+  field: 创作过程/商业
+  source_id: ch31-commonwealth
+  source_span: L233
+  original_quote: 休史密斯、罗德梅尔和威尔金森也是颇有名气的商业艺术家。
+  claim_scope: basic_fact
+  accessed_date: null
+- evidence_id: evd-cpr-british-poster-artists-004
+  field: 创作过程/客户
+  source_id: ch31-commonwealth
+  source_span: L233
+  original_quote: 罗德梅尔为各类航线设计海报，而威尔金森的客户则是一些英国地方的铁路公司。
+  claim_scope: basic_fact
+  accessed_date: null
+- evidence_id: evd-cpr-british-poster-artists-005
+  field: 创作过程/普维斯
+  source_id: ch31-commonwealth
+  source_span: L233
+  original_quote: 托克斯也委托英国的平面设计师汤姆·普维斯（Tom Purvis, 1888—1959）设计海报，这位设计师给伦敦东北铁路（London and North Eastern Railway，简称LNER）和伦敦裁缝奥斯汀·里德（Austin Reed）设计的海报，均为这些客户塑造了更为现代的形象。
+  claim_scope: basic_fact
+  accessed_date: null

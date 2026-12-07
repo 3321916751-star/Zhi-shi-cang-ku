@@ -1,0 +1,32 @@
+# 证据表 · gisbert-combaz
+# 生成：scripts/build_evidence.py（evidence_id / source_id / source_span / original_quote 不要手改）
+# 手填：field =「<字段组>/<项目>」，claim_scope = 五级之一
+# 空 field 或空 claim_scope 视为未登记，check_evidence.py 报 E。
+schema_version: 1
+kind: evidence-table
+ku_id: persons/gisbert-combaz.md
+ku_type: person
+doc_id: ch12-art-nouveau
+independence_group: book_ch12-art-nouveau
+evidence:
+- evidence_id: evd-gisbert-combaz-001
+  field: 题名/中文名
+  source_id: ch12-art-nouveau
+  source_span: L104
+  original_quote: 更有意思的是吉伯特·康巴斯（Gisbert Combaz, 1869—1941年），他也是一名艺术家以及亚洲艺术学者。
+  claim_scope: basic_fact
+  accessed_date: null
+- evidence_id: evd-gisbert-combaz-002
+  field: 创作过程/海报
+  source_id: ch12-art-nouveau
+  source_span: L104
+  original_quote: 在他1897年至1903年间为“自由美学”所设计的海报中，总是把手写文本放在插图下方的框中。
+  claim_scope: basic_fact
+  accessed_date: null
+- evidence_id: evd-gisbert-combaz-003
+  field: 创作过程/来源
+  source_id: ch12-art-nouveau
+  source_span: L104
+  original_quote: 肥硕的图案和图画上的颜色更多源于日本版画而不是其他比利时艺术家所做的海报（图12.05）。
+  claim_scope: source_claim
+  accessed_date: null

@@ -1,0 +1,39 @@
+# 证据表 · frank-lloyd-wright-machine-arts
+# 生成：scripts/build_evidence.py（evidence_id / source_id / source_span / original_quote 不要手改）
+# 手填：field =「<字段组>/<项目>」，claim_scope = 五级之一
+# 空 field 或空 claim_scope 视为未登记，check_evidence.py 报 E。
+schema_version: 1
+kind: evidence-table
+ku_id: publications/frank-lloyd-wright-machine-arts.md
+ku_type: publication
+doc_id: ch13-united-states
+independence_group: book_ch13-united-states
+evidence:
+- evidence_id: evd-frank-lloyd-wright-machine-arts-001
+  field: 题名/中文名
+  source_id: ch13-united-states
+  source_span: L369
+  original_quote: 芝加哥也是弗兰克·劳埃德·赖特（Frank Lloyd Wright, 1867—1959 年）做题为“机器的工艺美术”演讲的地方，这篇 1901 年 3 月 6 日 在霍尔馆对芝加哥工艺美术运动社团所做的演讲堪称开山之作。
+  claim_scope: basic_fact
+  accessed_date: null
+- evidence_id: evd-frank-lloyd-wright-machine-arts-002
+  field: 创作过程/观点
+  source_id: ch13-united-states
+  source_span: L369
+  original_quote: 他的论点是，机器如果用得好，也可以创造出极具审美品质的东西来。
+  claim_scope: source_claim
+  accessed_date: null
+- evidence_id: evd-frank-lloyd-wright-machine-arts-003
+  field: 创作过程/批判
+  source_id: ch13-united-states
+  source_span: L369
+  original_quote: 他强烈批判盛行于大众市场的镂刻，认为这是“伤害它的（木料的）的那种精纯，作为一种材料，它（木料）有其内在的艺术潜质”。
+  claim_scope: source_claim
+  accessed_date: null
+- evidence_id: evd-frank-lloyd-wright-machine-arts-004
+  field: 创作过程/美学
+  source_id: ch13-united-states
+  source_span: L369
+  original_quote: 赖特的演讲在今天看来依然十分重要，不是因为他将机器看作设计师强有力的工具，而是因为他试图将它嫁接到一种新的现代美学之上，这种美学以简单替代过往风格的烦琐。
+  claim_scope: source_claim
+  accessed_date: null

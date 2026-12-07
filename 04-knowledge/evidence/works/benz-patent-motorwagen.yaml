@@ -1,0 +1,25 @@
+# 证据表 · benz-patent-motorwagen
+# 生成：scripts/build_evidence.py（evidence_id / source_id / source_span / original_quote 不要手改）
+# 手填：field =「<字段组>/<项目>」，claim_scope = 五级之一
+# 空 field 或空 claim_scope 视为未登记，check_evidence.py 报 E。
+schema_version: 1
+kind: evidence-table
+ku_id: works/benz-patent-motorwagen.md
+ku_type: work
+doc_id: ch17-modern-design
+independence_group: book_ch17-modern-design
+evidence:
+- evidence_id: evd-benz-patent-motorwagen-001
+  field: 题名/中文名
+  source_id: ch17-modern-design
+  source_span: L34
+  original_quote: 次年，本茨设计制作了一辆由发动机驱动的三轮燃油汽车（图17.01），这在汽油动力汽车生产领域，本茨是功不可没的。
+  claim_scope: basic_fact
+  accessed_date: null
+- evidence_id: evd-benz-patent-motorwagen-002
+  field: 创作过程/试驾
+  source_id: ch17-modern-design
+  source_span: L34
+  original_quote: 起初众人对他的这项发明持怀疑态度，但在他妻子和两个儿子共乘完成了65英里的试驾之后，大众开始购买这款车。
+  claim_scope: basic_fact
+  accessed_date: null

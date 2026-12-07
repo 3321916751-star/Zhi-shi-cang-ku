@@ -1,0 +1,53 @@
+# 证据表 · meiji-industrialization
+# 生成：scripts/build_evidence.py（evidence_id / source_id / source_span / original_quote 不要手改）
+# 手填：field =「<字段组>/<项目>」，claim_scope = 五级之一
+# 空 field 或空 claim_scope 视为未登记，check_evidence.py 报 E。
+schema_version: 1
+kind: evidence-table
+ku_id: events/meiji-industrialization.md
+ku_type: event
+doc_id: ch15-other-industrialization
+independence_group: book_ch15-other-industrialization
+evidence:
+- evidence_id: evd-meiji-industrialization-001
+  field: 题名/中文名
+  source_id: ch15-other-industrialization
+  source_span: L279
+  original_quote: 在19世纪，除了法国、德国、英国和美国之外，日本是唯一一个实现快速工业化的国家。
+  claim_scope: basic_fact
+  accessed_date: null
+- evidence_id: evd-meiji-industrialization-002
+  field: 创作过程/开国
+  source_id: ch15-other-industrialization
+  source_span: L279
+  original_quote: 这发生在1853年，美国海军司令准将马修·佩里（Matthew Perry）率领一支美国舰队驶入江户湾，迫使德川政府与美国建立外交与商务关系。
+  claim_scope: basic_fact
+  accessed_date: null
+- evidence_id: evd-meiji-industrialization-003
+  field: 基本信息/维新
+  source_id: ch15-other-industrialization
+  source_span: L283
+  original_quote: 1867年，明治天皇复位，并成为至高无上的统治者，而现代化也以一种严正态势开始了。
+  claim_scope: basic_fact
+  accessed_date: null
+- evidence_id: evd-meiji-industrialization-004
+  field: 创作过程/西化
+  source_id: ch15-other-industrialization
+  source_span: L283
+  original_quote: 从明治复位开始，日本政府就决定通过学习欧美的一切来进行快速现代化。
+  claim_scope: basic_fact
+  accessed_date: null
+- evidence_id: evd-meiji-industrialization-005
+  field: 创作过程/产业
+  source_id: ch15-other-industrialization
+  source_span: L283
+  original_quote: 他们回来的时候，这些专家又和那些外国人一起工作，建立起整套西方式的产业，包括船厂、兵工厂、铸造厂、机械工厂和制模工厂。
+  claim_scope: basic_fact
+  accessed_date: null
+- evidence_id: evd-meiji-industrialization-006
+  field: 基本信息/战略
+  source_id: ch15-other-industrialization
+  source_span: L289
+  original_quote: 事实上，通过复制西方产品来掌握其技术成为日本工业化的基本战略。
+  claim_scope: basic_fact
+  accessed_date: null

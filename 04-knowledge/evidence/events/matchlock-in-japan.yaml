@@ -1,0 +1,32 @@
+# 证据表 · matchlock-in-japan
+# 生成：scripts/build_evidence.py（evidence_id / source_id / source_span / original_quote 不要手改）
+# 手填：field =「<字段组>/<项目>」，claim_scope = 五级之一
+# 空 field 或空 claim_scope 视为未登记，check_evidence.py 报 E。
+schema_version: 1
+kind: evidence-table
+ku_id: events/matchlock-in-japan.md
+ku_type: event
+doc_id: ch07-cultural-encounters
+independence_group: book_ch07-cultural-encounters
+evidence:
+- evidence_id: evd-matchlock-in-japan-001
+  field: 创作过程/传入
+  source_id: ch07-cultural-encounters
+  source_span: L484
+  original_quote: 1543年，一艘葡萄牙船只偶然在日本主岛外的一个岛上登陆，步枪（又称火绳枪）被引入日本，此事为日本的战事带来了极为显著的变化。
+  claim_scope: basic_fact
+  accessed_date: null
+- evidence_id: evd-matchlock-in-japan-002
+  field: 创作过程/生产
+  source_id: ch07-cultural-encounters
+  source_span: L484
+  original_quote: 到了1550年，日本工厂开始大规模生产这种枪支，织田信长率先将其应用于战争。
+  claim_scope: basic_fact
+  accessed_date: null
+- evidence_id: evd-matchlock-in-japan-003
+  field: 评价与研究/影响
+  source_id: ch07-cultural-encounters
+  source_span: L484
+  original_quote: 随后，这种枪支又在丰臣秀吉统一日本及之后1592年日本侵略朝鲜的战争中扮演了重要角色。
+  claim_scope: source_claim
+  accessed_date: null

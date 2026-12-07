@@ -1,0 +1,39 @@
+# 证据表 · eon
+# 生成：scripts/build_evidence.py（evidence_id / source_id / source_span / original_quote 不要手改）
+# 手填：field =「<字段组>/<项目>」，claim_scope = 五级之一
+# 空 field 或空 claim_scope 视为未登记，check_evidence.py 报 E。
+schema_version: 1
+kind: evidence-table
+ku_id: institutions/eon.md
+ku_type: institution
+doc_id: ch24-western-southern-europe
+independence_group: book_ch24-western-southern-europe
+evidence:
+- evidence_id: evd-eon-001
+  field: 基本信息/成立
+  source_id: ch24-western-southern-europe
+  source_span: L816
+  original_quote: 他学习墨索里尼和希特勒的做法，建立了一个“国家青年组织”（Ethniki Organosis Neolaeas），简称“EON”。
+  claim_scope: basic_fact
+  accessed_date: null
+- evidence_id: evd-eon-002
+  field: 创作过程/标志
+  source_id: ch24-western-southern-europe
+  source_span: L816
+  original_quote: 像意大利和德国的法西斯青年运动一样，EON的成员有自己的制服和旗帜，它的标志是一柄希腊双头斧，在它周围有一个桂冠花环，上方则有一顶皇冠。
+  claim_scope: basic_fact
+  accessed_date: null
+- evidence_id: evd-eon-003
+  field: 创作过程/活动
+  source_id: ch24-western-southern-europe
+  source_span: L816
+  original_quote: EON还为其成员出版了一本摄影杂志，以及宣传身体健康的海报。
+  claim_scope: basic_fact
+  accessed_date: null
+- evidence_id: evd-eon-004
+  field: 创作过程/结局
+  source_id: ch24-western-southern-europe
+  source_span: L816
+  original_quote: 但是这个组织只持续了4年，在他去世那年解散。
+  claim_scope: basic_fact
+  accessed_date: null

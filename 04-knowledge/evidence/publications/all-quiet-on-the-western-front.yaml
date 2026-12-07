@@ -1,0 +1,18 @@
+# 证据表 · all-quiet-on-the-western-front
+# 生成：scripts/build_evidence.py（evidence_id / source_id / source_span / original_quote 不要手改）
+# 手填：field =「<字段组>/<项目>」，claim_scope = 五级之一
+# 空 field 或空 claim_scope 视为未登记，check_evidence.py 报 E。
+schema_version: 1
+kind: evidence-table
+ku_id: publications/all-quiet-on-the-western-front.md
+ku_type: publication
+doc_id: ch19-first-world-war
+independence_group: book_ch19-first-world-war
+evidence:
+- evidence_id: evd-all-quiet-on-the-western-front-001
+  field: 创作过程/主题
+  source_id: ch19-first-world-war
+  source_span: L11
+  original_quote: 十年战争结束后，德国作家埃里希·玛丽亚·雷马克（Erich Maria Remarque）在小说《西线无战事》（All Quiet on the Western Front）中回忆了第一次世界大战中堑壕战的经历。
+  claim_scope: basic_fact
+  accessed_date: null

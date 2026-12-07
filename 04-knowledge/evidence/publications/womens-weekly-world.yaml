@@ -1,0 +1,32 @@
+# 证据表 · womens-weekly-world
+# 生成：scripts/build_evidence.py（evidence_id / source_id / source_span / original_quote 不要手改）
+# 手填：field =「<字段组>/<项目>」，claim_scope = 五级之一
+# 空 field 或空 claim_scope 视为未登记，check_evidence.py 报 E。
+schema_version: 1
+kind: evidence-table
+ku_id: publications/womens-weekly-world.md
+ku_type: publication
+doc_id: ch31-commonwealth
+independence_group: book_ch31-commonwealth
+evidence:
+- evidence_id: evd-womens-weekly-world-001
+  field: 创作过程/周刊
+  source_id: ch31-commonwealth
+  source_span: L532
+  original_quote: 一本相关的杂志是《澳大利亚女性周刊》（The Australian Women's Weekly），1933年才开始出版。
+  claim_scope: basic_fact
+  accessed_date: null
+- evidence_id: evd-womens-weekly-world-002
+  field: 创作过程/内容
+  source_id: ch31-commonwealth
+  source_span: L532
+  original_quote: 它的设计更像是一份小型报纸，侧重于个人和事件新闻，还出版一些配有性感插画的浪漫连载故事，以及关于时尚、烹饪等相关主题的文章。
+  claim_scope: basic_fact
+  accessed_date: null
+- evidence_id: evd-womens-weekly-world-003
+  field: 创作过程/世界
+  source_id: ch31-commonwealth
+  source_span: L532
+  original_quote: 《女性世界》（Woman's World）的设计则更加艺术化，并曾于20世纪20年代邀请艺术家玛格丽特·普雷斯顿（Margaret Preston）为其封面创作了大量的彩色木刻花卉。
+  claim_scope: basic_fact
+  accessed_date: null

@@ -1,0 +1,18 @@
+# 证据表 · f-h-k-henrion
+# 生成：scripts/build_evidence.py（evidence_id / source_id / source_span / original_quote 不要手改）
+# 手填：field =「<字段组>/<项目>」，claim_scope = 五级之一
+# 空 field 或空 claim_scope 视为未登记，check_evidence.py 报 E。
+schema_version: 1
+kind: evidence-table
+ku_id: persons/f-h-k-henrion.md
+ku_type: person
+doc_id: ch23-britain
+independence_group: book_ch23-britain
+evidence:
+- evidence_id: evd-f-h-k-henrion-001
+  field: 创作过程/移居
+  source_id: ch23-britain
+  source_span: L416
+  original_quote: 另外还有F.H.K.亨利翁（1914—1990），他是1939年从德国来到英国的。
+  claim_scope: basic_fact
+  accessed_date: null

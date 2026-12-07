@@ -1,0 +1,53 @@
+# 证据表 · art-nouveau
+# 生成：scripts/build_evidence.py（evidence_id / source_id / source_span / original_quote 不要手改）
+# 手填：field =「<字段组>/<项目>」，claim_scope = 五级之一
+# 空 field 或空 claim_scope 视为未登记，check_evidence.py 报 E。
+schema_version: 1
+kind: evidence-table
+ku_id: terms/art-nouveau.md
+ku_type: term
+doc_id: ch12-art-nouveau
+independence_group: book_ch12-art-nouveau
+evidence:
+- evidence_id: evd-art-nouveau-001
+  field: 题名/中文名
+  source_id: ch12-art-nouveau
+  source_span: L7
+  original_quote: 在19世纪晚期涌现出来的，遍及欧洲的以赋予装饰艺术新生命为目的的各种不同运动经常被放在常见的标题——“新艺术运动”（Art Nouveau）下进行认识。
+  claim_scope: basic_fact
+  accessed_date: null
+- evidence_id: evd-art-nouveau-002
+  field: 基本信息/名称推广
+  source_id: ch12-art-nouveau
+  source_span: L7
+  original_quote: 该名词首次获得广泛传播是在1895年，当时，德国艺术品商人希格弗里德·宾（Siegfried Bing）将它作为他在巴黎的一家门店的名字，他在这里出售绘画、雕塑、家具和其他装饰品。
+  claim_scope: basic_fact
+  accessed_date: null
+- evidence_id: evd-art-nouveau-003
+  field: 创作过程/早期使用
+  source_id: ch12-art-nouveau
+  source_span: L7
+  original_quote: 然而，更早的使用是在1884年，比利时艺术推动者奥克特瓦·慕斯（Octave Maus）和其他合作者将他们自己称作“Art Nouveau”的追随者，这个词汇在这里只是被理解为一种新的艺术。
+  claim_scope: basic_fact
+  accessed_date: null
+- evidence_id: evd-art-nouveau-004
+  field: 创作过程/风格范围
+  source_id: ch12-art-nouveau
+  source_span: L9
+  original_quote: 与许多学者和批评家的主张相反，在欧洲和孤立的美国，引发一种新艺术的动力从来没有形成一种统一的风格。
+  claim_scope: source_claim
+  accessed_date: null
+- evidence_id: evd-art-nouveau-005
+  field: 评价与研究/定位
+  source_id: ch12-art-nouveau
+  source_span: L11
+  original_quote: 因此，19世纪晚期的新艺术是一种文化现代性的早期表现。
+  claim_scope: source_claim
+  accessed_date: null
+- evidence_id: evd-art-nouveau-006
+  field: 评价与研究/定位
+  source_id: ch12-art-nouveau
+  source_span: L17
+  original_quote: 19世纪晚期的新装饰艺术有着上述所有文化现代性的特征，因此使其成为现代设计的第一次展现。
+  claim_scope: source_claim
+  accessed_date: null

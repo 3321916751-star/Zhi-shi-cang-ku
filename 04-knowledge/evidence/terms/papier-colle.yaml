@@ -1,0 +1,39 @@
+# 证据表 · papier-colle
+# 生成：scripts/build_evidence.py（evidence_id / source_id / source_span / original_quote 不要手改）
+# 手填：field =「<字段组>/<项目>」，claim_scope = 五级之一
+# 空 field 或空 claim_scope 视为未登记，check_evidence.py 报 E。
+schema_version: 1
+kind: evidence-table
+ku_id: terms/papier-colle.md
+ku_type: term
+doc_id: ch18-avant-garde
+independence_group: book_ch18-avant-garde
+evidence:
+- evidence_id: evd-papier-colle-001
+  field: 基本信息/出现阶段
+  source_id: ch18-avant-garde
+  source_span: L76
+  original_quote: 拼贴画和粘贴画的发明出现在分析性立体主义时期的后期，这个时期立体画是最为复杂和要求严苛的。
+  claim_scope: basic_fact
+  accessed_date: null
+- evidence_id: evd-papier-colle-002
+  field: 创作过程/方法
+  source_id: ch18-avant-garde
+  source_span: L76
+  original_quote: 布拉克和毕加索在这段时期内使图片叙事性从自然主义地描述现实世界转变到用局部代替整体的方法，这里的局部可以是玻璃、桌子或是报纸的局部。
+  claim_scope: basic_fact
+  accessed_date: null
+- evidence_id: evd-papier-colle-003
+  field: 评价与研究/定位
+  source_id: ch18-avant-garde
+  source_span: L76
+  original_quote: 这种新的描绘手法，突破了 以往只依靠直观视觉描述物体或景色的局限，解放了艺术构图的思想。
+  claim_scope: basic_fact
+  accessed_date: null
+- evidence_id: evd-papier-colle-004
+  field: 创作过程/方法
+  source_id: ch18-avant-garde
+  source_span: L76
+  original_quote: 不同于写实，艺术家可以采用图像片段作为现实物体的暗示和线索，创作新的描绘方式。
+  claim_scope: basic_fact
+  accessed_date: null

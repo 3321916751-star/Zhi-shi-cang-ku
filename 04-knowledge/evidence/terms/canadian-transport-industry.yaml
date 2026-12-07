@@ -1,0 +1,32 @@
+# 证据表 · canadian-transport-industry
+# 生成：scripts/build_evidence.py（evidence_id / source_id / source_span / original_quote 不要手改）
+# 手填：field =「<字段组>/<项目>」，claim_scope = 五级之一
+# 空 field 或空 claim_scope 视为未登记，check_evidence.py 报 E。
+schema_version: 1
+kind: evidence-table
+ku_id: terms/canadian-transport-industry.md
+ku_type: term
+doc_id: ch31-commonwealth
+independence_group: book_ch31-commonwealth
+evidence:
+- evidence_id: evd-canadian-transport-industry-001
+  field: 创作过程/19世纪
+  source_id: ch31-commonwealth
+  source_span: L121
+  original_quote: 19世纪，加拿大已经成为船舶、火车发动机、轨道机车车辆和农业设备的制造商。
+  claim_scope: basic_fact
+  accessed_date: null
+- evidence_id: evd-canadian-transport-industry-002
+  field: 创作过程/20世纪
+  source_id: ch31-commonwealth
+  source_span: L121
+  original_quote: 20世纪，造船业衰退，而汽车产业则变得繁荣起来。
+  claim_scope: basic_fact
+  accessed_date: null
+- evidence_id: evd-canadian-transport-industry-003
+  field: 创作过程/飞机
+  source_id: ch31-commonwealth
+  source_span: L121
+  original_quote: 一战以后，加拿大也涉足军用飞机制造，随后也进入了其他类型飞机的制造领域。
+  claim_scope: basic_fact
+  accessed_date: null

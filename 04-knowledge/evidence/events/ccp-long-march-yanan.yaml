@@ -1,0 +1,25 @@
+# 证据表 · ccp-long-march-yanan
+# 生成：scripts/build_evidence.py（evidence_id / source_id / source_span / original_quote 不要手改）
+# 手填：field =「<字段组>/<项目>」，claim_scope = 五级之一
+# 空 field 或空 claim_scope 视为未登记，check_evidence.py 报 E。
+schema_version: 1
+kind: evidence-table
+ku_id: events/ccp-long-march-yanan.md
+ku_type: event
+doc_id: ch35-asia-china-siam
+independence_group: book_ch35-asia-china-siam
+evidence:
+- evidence_id: evd-ccp-long-march-yanan-001
+  field: 创作过程/长征
+  source_id: ch35-asia-china-siam
+  source_span: L21
+  original_quote: 共产党在江西建立了政权，但蒋介石持续的军事行动迫使他们在1934年离开这里开始万里长征，此时，毛泽东（Mao Zedong）是共产党的主要领导人。
+  claim_scope: basic_fact
+  accessed_date: null
+- evidence_id: evd-ccp-long-march-yanan-002
+  field: 创作过程/根据地
+  source_id: ch35-asia-china-siam
+  source_span: L21
+  original_quote: 共产党人在延安建立了根据地，他们在这里继续抗击国民党。
+  claim_scope: basic_fact
+  accessed_date: null

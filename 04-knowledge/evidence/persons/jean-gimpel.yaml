@@ -1,0 +1,53 @@
+# 证据表 · jean-gimpel
+# 生成：scripts/build_evidence.py（evidence_id / source_id / source_span / original_quote 不要手改）
+# 手填：field =「<字段组>/<项目>」，claim_scope = 五级之一
+# 空 field 或空 claim_scope 视为未登记，check_evidence.py 报 E。
+schema_version: 1
+kind: evidence-table
+ku_id: persons/jean-gimpel.md
+ku_type: person
+doc_id: ch04-medieval-islamic
+independence_group: book_ch04-medieval-islamic
+evidence:
+- evidence_id: evd-jean-gimpel-001
+  field: 作品/论断：环境
+  source_id: ch04-medieval-islamic
+  source_span: L85
+  original_quote: 吉姆·佩尔（Jean Gimpel）曾明确指出，工业化的出现对西欧自然环境造成了破坏性的影响。
+  claim_scope: interpretive_claim
+  accessed_date: null
+- evidence_id: evd-jean-gimpel-002
+  field: 作品/论断：污染
+  source_id: ch04-medieval-islamic
+  source_span: L87
+  original_quote: 据佩尔所述，伦敦是世界上第一个遭受人为大气污染的城市，污染源主要是来自石灰窑中的煤炭烟尘。
+  claim_scope: interpretive_claim
+  accessed_date: null
+- evidence_id: evd-jean-gimpel-003
+  field: 作品/论断：法规
+  source_id: ch04-medieval-islamic
+  source_span: L87
+  original_quote: 1388年，英国议会通过了第一个国家性反污染法案，强调空气和水相关的污染问题，禁止人们将垃圾丢弃在河道里，或者直接将垃圾丢弃在城市公共场所任之腐烂。
+  claim_scope: basic_fact
+  accessed_date: null
+- evidence_id: evd-jean-gimpel-004
+  field: 作品/论断：分期
+  source_id: ch04-medieval-islamic
+  source_span: L93
+  original_quote: 历史学家吉姆·佩 尔称，事实上中世纪拥有自己的工业革命。
+  claim_scope: interpretive_claim
+  accessed_date: null
+- evidence_id: evd-jean-gimpel-005
+  field: 作品/论断：差异
+  source_id: ch04-medieval-islamic
+  source_span: L93
+  original_quote: 他指出，中世纪社会大多数机器由风能、水能及人力和动物提供动力，但18世纪晚期的工业革命同这一时期的工业革命之间有很大差异。
+  claim_scope: interpretive_claim
+  accessed_date: null
+- evidence_id: evd-jean-gimpel-006
+  field: 作品/著作一
+  source_id: ch04-medieval-islamic
+  source_span: L229
+  original_quote: '我还参考了珍·吉姆佩尔（Jean Gimpel）的《中世纪机器：中世纪工业革命》（The Medieval Machine: The Industrial Revolution of the Middle Ages）一书，以获取欧洲这一时期的环境状况，并从其《大教堂建设者》（The Cathedral Builders）一书中了解大教堂设计与施工是如何进行组织的。'
+  claim_scope: bibliographic_fact
+  accessed_date: null

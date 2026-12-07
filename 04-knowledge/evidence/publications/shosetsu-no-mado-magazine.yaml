@@ -1,0 +1,39 @@
+# 证据表 · shosetsu-no-mado-magazine
+# 生成：scripts/build_evidence.py（evidence_id / source_id / source_span / original_quote 不要手改）
+# 手填：field =「<字段组>/<项目>」，claim_scope = 五级之一
+# 空 field 或空 claim_scope 视为未登记，check_evidence.py 报 E。
+schema_version: 1
+kind: evidence-table
+ku_id: publications/shosetsu-no-mado-magazine.md
+ku_type: publication
+doc_id: ch36-asia-japan
+independence_group: book_ch36-asia-japan
+evidence:
+- evidence_id: evd-shosetsu-no-mado-magazine-001
+  field: 创作过程/飞行官能
+  source_id: ch36-asia-japan
+  source_span: L251
+  original_quote: 两年后，他以抽象的封面设计和哥特体的文本风格发表了自己的一本摄影书籍《飞行官能》。
+  claim_scope: basic_fact
+  accessed_date: null
+- evidence_id: evd-shosetsu-no-mado-magazine-002
+  field: 创作过程/实验
+  source_id: ch36-asia-japan
+  source_span: L251
+  original_quote: 他的书籍使人想起了莫霍利·纳吉的《绘画、摄影和电影》以及埃尔·利西茨基和亚历山大·罗钦可的实验书籍。
+  claim_scope: basic_fact
+  accessed_date: null
+- evidence_id: evd-shosetsu-no-mado-magazine-003
+  field: 创作过程/月刊
+  source_id: ch36-asia-japan
+  source_span: L251
+  original_quote: 1935年，恩地孝四郎和岛井芋 （Shimori Taro，生卒不详）创立了新的书籍设计月刊，取名为《书籍之窗》。
+  claim_scope: basic_fact
+  accessed_date: null
+- evidence_id: evd-shosetsu-no-mado-magazine-004
+  field: 创作过程/停刊
+  source_id: ch36-asia-japan
+  source_span: L251
+  original_quote: 1943年，该月刊便结束了出版停止了发行。
+  claim_scope: basic_fact
+  accessed_date: null

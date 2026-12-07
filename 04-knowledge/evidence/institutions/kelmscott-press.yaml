@@ -1,0 +1,53 @@
+# 证据表 · kelmscott-press
+# 生成：scripts/build_evidence.py（evidence_id / source_id / source_span / original_quote 不要手改）
+# 手填：field =「<字段组>/<项目>」，claim_scope = 五级之一
+# 空 field 或空 claim_scope 视为未登记，check_evidence.py 报 E。
+schema_version: 1
+kind: evidence-table
+ku_id: institutions/kelmscott-press.md
+ku_type: institution
+doc_id: ch10-arts-crafts
+independence_group: book_ch10-arts-crafts
+evidence:
+- evidence_id: evd-kelmscott-press-001
+  field: 基本信息/创办
+  source_id: ch10-arts-crafts
+  source_span: L304
+  original_quote: 这次讲座以及随后与沃克的交流使莫里斯决心成立自己的印刷企业凯尔姆斯哥特印刷厂，在这里他设计了自己的字体（图10.12）
+  claim_scope: basic_fact
+  accessed_date: null
+- evidence_id: evd-kelmscott-press-002
+  field: 基本信息/出版
+  source_id: ch10-arts-crafts
+  source_span: L322
+  original_quote: 莫里斯在世时及去世后的两年是凯尔姆斯哥特印刷厂兴旺发展的六年，完成了多种多样的项目，出版了53种不同的书刊。
+  claim_scope: basic_fact
+  accessed_date: null
+- evidence_id: evd-kelmscott-press-003
+  field: 创作过程/动机
+  source_id: ch10-arts-crafts
+  source_span: L322
+  original_quote: 莫里斯经营凯尔姆斯哥特印刷厂的主要动机是为了生产有美感的书。
+  claim_scope: source_claim
+  accessed_date: null
+- evidence_id: evd-kelmscott-press-004
+  field: 创作过程/装饰
+  source_id: ch10-arts-crafts
+  source_span: L318
+  original_quote: 除字体外，莫里斯设计了644个扉页、边栏、首字母和边缘装饰，这些都由一些为印刷厂工作的艺术家用木材进行雕刻。
+  claim_scope: basic_fact
+  accessed_date: null
+- evidence_id: evd-kelmscott-press-005
+  field: 创作过程/工艺
+  source_id: ch10-arts-crafts
+  source_span: L320
+  original_quote: 因为此类书无瑕疵的手工印刷、手工纸、手刻木版插图和装饰，凯尔姆斯哥特印刷厂试图复兴在最初几年的印刷中所流行的质量标准。
+  claim_scope: source_claim
+  accessed_date: null
+- evidence_id: evd-kelmscott-press-006
+  field: 评价与研究/定位
+  source_id: ch10-arts-crafts
+  source_span: L326
+  original_quote: 当莫里斯公司引发了大量试图达到他高水平技艺的工作室一样，尤其是前述的世纪行会和阿什比的手工艺行会与学校，凯尔姆斯哥特印刷厂也激起了其他小印刷厂的创造性，从而辅助提升了英国及国外的字体排印和书籍设计质量。
+  claim_scope: source_claim
+  accessed_date: null

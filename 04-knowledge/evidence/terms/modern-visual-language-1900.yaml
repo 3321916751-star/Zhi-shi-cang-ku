@@ -1,0 +1,53 @@
+# 证据表 · modern-visual-language-1900
+# 生成：scripts/build_evidence.py（evidence_id / source_id / source_span / original_quote 不要手改）
+# 手填：field =「<字段组>/<项目>」，claim_scope = 五级之一
+# 空 field 或空 claim_scope 视为未登记，check_evidence.py 报 E。
+schema_version: 1
+kind: evidence-table
+ku_id: terms/modern-visual-language-1900.md
+ku_type: term
+doc_id: ch17-modern-design
+independence_group: book_ch17-modern-design
+evidence:
+- evidence_id: evd-modern-visual-language-1900-001
+  field: 题名/中文名
+  source_id: ch17-modern-design
+  source_span: L7
+  original_quote: 19世纪末，很多国家出现新现代视觉语言的现象表明，工业化远比它实际的影响要更深远。
+  claim_scope: basic_fact
+  accessed_date: null
+- evidence_id: evd-modern-visual-language-1900-002
+  field: 基本信息/工业格局
+  source_id: ch17-modern-design
+  source_span: L7
+  original_quote: 事实上，20世纪初期的工业生产及国际贸易被英国、法国、美国及德国等极少数几个国家所掌控，这些国家在1900年之前的几十年间就一直主宰着全球经济。
+  claim_scope: basic_fact
+  accessed_date: null
+- evidence_id: evd-modern-visual-language-1900-003
+  field: 创作过程/电力
+  source_id: ch17-modern-design
+  source_span: L9
+  original_quote: 电力能源的广泛使用以及内燃机的发明促使人类世界迎来了新一轮的技术变革。
+  claim_scope: basic_fact
+  accessed_date: null
+- evidence_id: evd-modern-visual-language-1900-004
+  field: 创作过程/内燃机
+  source_id: ch17-modern-design
+  source_span: L9
+  original_quote: 这两项技术为汽车和飞机制造奠定了基础。
+  claim_scope: basic_fact
+  accessed_date: null
+- evidence_id: evd-modern-visual-language-1900-005
+  field: 创作过程/设计
+  source_id: ch17-modern-design
+  source_span: L13
+  original_quote: 随着1907年德意志制造联盟的成立，德国成为世界上第一个把设计师和工艺制作者联合起来的国家。
+  claim_scope: basic_fact
+  accessed_date: null
+- evidence_id: evd-modern-visual-language-1900-006
+  field: 创作过程/美国
+  source_id: ch17-modern-design
+  source_span: L17
+  original_quote: 它开创了一些理念，调整人工劳动力的输出以提高机械化生产的效能，如弗雷德里克·温斯洛·泰勒（Frederick Winslow Taylor）的“科学管理”。
+  claim_scope: basic_fact
+  accessed_date: null

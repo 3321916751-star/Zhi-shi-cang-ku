@@ -1,0 +1,39 @@
+# 证据表 · yatagan-sword
+# 生成：scripts/build_evidence.py（evidence_id / source_id / source_span / original_quote 不要手改）
+# 手填：field =「<字段组>/<项目>」，claim_scope = 五级之一
+# 空 field 或空 claim_scope 视为未登记，check_evidence.py 报 E。
+schema_version: 1
+kind: evidence-table
+ku_id: works/yatagan-sword.md
+ku_type: work
+doc_id: ch06-renaissance-ottoman
+independence_group: book_ch06-renaissance-ottoman
+evidence:
+- evidence_id: evd-yatagan-sword-001
+  field: 评价与研究/地位
+  source_id: ch06-renaissance-ottoman
+  source_span: L671
+  original_quote: 和日本人一样，奥斯曼人在武器制造上也很出众。
+  claim_scope: source_claim
+  accessed_date: null
+- evidence_id: evd-yatagan-sword-002
+  field: 创作过程/盔甲
+  source_id: ch06-renaissance-ottoman
+  source_span: L671
+  original_quote: 在15和16世纪，他们制造了一种金属环环相扣而成的盔甲，在前身、腋下和后背装有长方形的钢板。
+  claim_scope: basic_fact
+  accessed_date: null
+- evidence_id: evd-yatagan-sword-003
+  field: 创作过程/弯刀
+  source_id: ch06-renaissance-ottoman
+  source_span: L671
+  original_quote: 在刀剑类别中，亚塔安弯刀具有一种轻弧线刀刃，其刀柄由骨骼或象牙制造（图6.15）。
+  claim_scope: basic_fact
+  accessed_date: null
+- evidence_id: evd-yatagan-sword-004
+  field: 创作过程/定型
+  source_id: ch06-renaissance-ottoman
+  source_span: L671
+  original_quote: 这种刀剑的经典外形在巴耶济德和苏莱 曼一世统治时期形成，并且变得更短、更直。
+  claim_scope: basic_fact
+  accessed_date: null

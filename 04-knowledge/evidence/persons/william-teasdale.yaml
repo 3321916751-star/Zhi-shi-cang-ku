@@ -1,0 +1,32 @@
+# 证据表 · william-teasdale
+# 生成：scripts/build_evidence.py（evidence_id / source_id / source_span / original_quote 不要手改）
+# 手填：field =「<字段组>/<项目>」，claim_scope = 五级之一
+# 空 field 或空 claim_scope 视为未登记，check_evidence.py 报 E。
+schema_version: 1
+kind: evidence-table
+ku_id: persons/william-teasdale.md
+ku_type: person
+doc_id: ch23-britain
+independence_group: book_ch23-britain
+evidence:
+- evidence_id: evd-william-teasdale-001
+  field: 基本信息/身份
+  source_id: ch23-britain
+  source_span: L267
+  original_quote: 这家公司在铁路线路上比其他公司的线路更加分散化，但尽管如此仍然有一个主管广告方面的经理，这个经理名为威廉·蒂斯代尔（William Teasdale，生卒不详），他试图整合所有的广告。
+  claim_scope: basic_fact
+  accessed_date: null
+- evidence_id: evd-william-teasdale-002
+  field: 创作过程/广告牌
+  source_id: ch23-britain
+  source_span: L267
+  original_quote: 伦敦与东北地区铁路公司得到了72000块广告牌，蒂斯代尔在这些广告牌上开展了别有声色的广告活动，以鼓励人们到其线路所延伸的各个地方旅游景点去游玩。
+  claim_scope: basic_fact
+  accessed_date: null
+- evidence_id: evd-william-teasdale-003
+  field: 创作过程/楷模
+  source_id: ch23-britain
+  source_span: L267
+  original_quote: 与杰克·贝丁顿对于壳牌公司的影响一样，对于蒂斯代尔与 丹德里奇来说，弗兰克·皮克在伦敦地铁系统的旅行招贴设计的设计经验也是学习楷模。
+  claim_scope: basic_fact
+  accessed_date: null

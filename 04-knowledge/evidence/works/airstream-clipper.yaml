@@ -1,0 +1,39 @@
+# 证据表 · airstream-clipper
+# 生成：scripts/build_evidence.py（evidence_id / source_id / source_span / original_quote 不要手改）
+# 手填：field =「<字段组>/<项目>」，claim_scope = 五级之一
+# 空 field 或空 claim_scope 视为未登记，check_evidence.py 报 E。
+schema_version: 1
+kind: evidence-table
+ku_id: works/airstream-clipper.md
+ku_type: work
+doc_id: ch28-united-states
+independence_group: book_ch28-united-states
+evidence:
+- evidence_id: evd-airstream-clipper-001
+  field: 创作过程/背景
+  source_id: ch28-united-states
+  source_span: L567
+  original_quote: 拜厄姆采纳了鲍鲁斯的飞机构造方法，1936年年初，推出了“蒸汽帆船”（Airstream Clipper）拖车，这个名字来自著名的泛美飞机（Pan Am airplane）（图28.17）。
+  claim_scope: basic_fact
+  accessed_date: null
+- evidence_id: evd-airstream-clipper-002
+  field: 创作过程/设计
+  source_id: ch28-united-states
+  source_span: L567
+  original_quote: 这款拖车使用了铆接的铝板制成，车身按照空气动力学原理设计以减少风阻。
+  claim_scope: basic_fact
+  accessed_date: null
+- evidence_id: evd-airstream-clipper-003
+  field: 创作过程/舒适
+  source_id: ch28-united-states
+  source_span: L567
+  original_quote: 它能睡四个人，能自行供应水，有分隔的厨房，并且装有电灯。
+  claim_scope: basic_fact
+  accessed_date: null
+- evidence_id: evd-airstream-clipper-004
+  field: 创作过程/舒适
+  source_id: ch28-united-states
+  source_span: L567
+  original_quote: 蒸汽拖车虽然昂贵却还是非常成功，但拜厄姆在二战中停止了它的生产，战争结束后又重新恢复。
+  claim_scope: basic_fact
+  accessed_date: null

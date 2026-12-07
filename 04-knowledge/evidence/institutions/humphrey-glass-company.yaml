@@ -1,0 +1,53 @@
+# 证据表 · humphrey-glass-company
+# 生成：scripts/build_evidence.py（evidence_id / source_id / source_span / original_quote 不要手改）
+# 手填：field =「<字段组>/<项目>」，claim_scope = 五级之一
+# 空 field 或空 claim_scope 视为未登记，check_evidence.py 报 E。
+schema_version: 1
+kind: evidence-table
+ku_id: institutions/humphrey-glass-company.md
+ku_type: institution
+doc_id: ch31-commonwealth
+independence_group: book_ch31-commonwealth
+evidence:
+- evidence_id: evd-humphrey-glass-company-001
+  field: 创作过程/谋生
+  source_id: ch31-commonwealth
+  source_span: L95
+  original_quote: 在大萧条时期，手工艺品成为新斯科舍省数千家庭的谋生手段。
+  claim_scope: basic_fact
+  accessed_date: null
+- evidence_id: evd-humphrey-glass-company-002
+  field: 创作过程/品类
+  source_id: ch31-commonwealth
+  source_span: L95
+  original_quote: 其中一个在19世纪末行业基础上发展起来的品类是压制玻璃器皿——包括玻璃水杯、玻璃容器和家用玻璃餐具在内——的设计和生产。
+  claim_scope: basic_fact
+  accessed_date: null
+- evidence_id: evd-humphrey-glass-company-003
+  field: 创作过程/产品
+  source_id: ch31-commonwealth
+  source_span: L95
+  original_quote: 在成立于19世纪的众多玻璃工厂中，最成功的是主要生产威士忌酒瓶、药瓶、灯具、玻璃滚筒针和水果罐的汉弗莱玻璃公司（the Humphrey Glass Company）。
+  claim_scope: basic_fact
+  accessed_date: null
+- evidence_id: evd-humphrey-glass-company-004
+  field: 创作过程/产量
+  source_id: ch31-commonwealth
+  source_span: L95
+  original_quote: 1908年，该公司每天生产25000片玻璃。
+  claim_scope: basic_fact
+  accessed_date: null
+- evidence_id: evd-humphrey-glass-company-005
+  field: 创作过程/艺术
+  source_id: ch31-commonwealth
+  source_span: L95
+  original_quote: 随着公司的扩大，它引 进了来自欧美的玻璃鼓风机，开始生产更多的艺术品，如压制玻璃盘。
+  claim_scope: basic_fact
+  accessed_date: null
+- evidence_id: evd-humphrey-glass-company-006
+  field: 创作过程/停产
+  source_id: ch31-commonwealth
+  source_span: L95
+  original_quote: 1920年，由于天然气价格的上涨，该厂才停止运营。
+  claim_scope: basic_fact
+  accessed_date: null

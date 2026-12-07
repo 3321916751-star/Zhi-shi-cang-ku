@@ -1,0 +1,32 @@
+# 证据表 · sic-magazine
+# 生成：scripts/build_evidence.py（evidence_id / source_id / source_span / original_quote 不要手改）
+# 手填：field =「<字段组>/<项目>」，claim_scope = 五级之一
+# 空 field 或空 claim_scope 视为未登记，check_evidence.py 报 E。
+schema_version: 1
+kind: evidence-table
+ku_id: publications/sic-magazine.md
+ku_type: publication
+doc_id: ch18-avant-garde
+independence_group: book_ch18-avant-garde
+evidence:
+- evidence_id: evd-sic-magazine-001
+  field: 基本信息/出版
+  source_id: ch18-avant-garde
+  source_span: L124
+  original_quote: 诗人皮埃尔·阿尔伯特－比罗特（Pierre Albert-Birot, 1876—1967年），是1916至1919年期间先锋派杂志SIC的出版人和编辑，他不仅受阿波利奈尔启发，还大力地推广了多种形式的视觉诗。
+  claim_scope: basic_fact
+  accessed_date: null
+- evidence_id: evd-sic-magazine-002
+  field: 创作过程/形式
+  source_id: ch18-avant-garde
+  source_span: L124
+  original_quote: 阿尔伯特－比罗特发明的视觉艺术形式当中，像阿波利奈尔主张的那样，《诗歌海报》（poème-affiche）和《诗歌招贴》（poème-pancarte）的诗歌形式都采用了潦草的广告字体（图18.08）。
+  claim_scope: basic_fact
+  accessed_date: null
+- evidence_id: evd-sic-magazine-003
+  field: 创作过程/内容
+  source_id: ch18-avant-garde
+  source_span: L124
+  original_quote: 但比起其他独立的诗篇，阿尔伯特－比罗特对实验性印刷样式最重要的贡献是他的SIC杂志设计，杂志页面由不同作者写的视觉诗、先锋派艺术家的线条画和木版画，及偶尔以不寻常的排列出现的混合字体文本组成。
+  claim_scope: basic_fact
+  accessed_date: null

@@ -1,0 +1,46 @@
+# 证据表 · wwi-canadian-poster-artists
+# 生成：scripts/build_evidence.py（evidence_id / source_id / source_span / original_quote 不要手改）
+# 手填：field =「<字段组>/<项目>」，claim_scope = 五级之一
+# 空 field 或空 claim_scope 视为未登记，check_evidence.py 报 E。
+schema_version: 1
+kind: evidence-table
+ku_id: persons/wwi-canadian-poster-artists.md
+ku_type: person
+doc_id: ch31-commonwealth
+independence_group: book_ch31-commonwealth
+evidence:
+- evidence_id: evd-wwi-canadian-poster-artists-001
+  field: 创作过程/征兵
+  source_id: ch31-commonwealth
+  source_span: L187
+  original_quote: 这是一张征兵海报，描绘了一名加拿大士兵，他正准备用刺刀刺穿一只象征着德国的黑鹰。
+  claim_scope: basic_fact
+  accessed_date: null
+- evidence_id: evd-wwi-canadian-poster-artists-002
+  field: 创作过程/黑德
+  source_id: ch31-commonwealth
+  source_span: L187
+  original_quote: 另一位一战时期的海报艺术是家亚瑟·黑德（Arthur Hider, 1879—1952），他是在19世纪70年代随其父母从英格兰来到加拿大的。
+  claim_scope: basic_fact
+  accessed_date: null
+- evidence_id: evd-wwi-canadian-poster-artists-003
+  field: 创作过程/名声
+  source_id: ch31-commonwealth
+  source_span: L187
+  original_quote: 黑德被认为是加拿大最优秀的现实主义画家之一，他很早便因绘制与布尔战争相关的绘画而作为一名战争画家声名鹊起。
+  claim_scope: basic_fact
+  accessed_date: null
+- evidence_id: evd-wwi-canadian-poster-artists-004
+  field: 创作过程/技巧
+  source_id: ch31-commonwealth
+  source_span: L187
+  original_quote: 他的部分一战时期的征兵海报，尤其是有一张招募潜在法裔加拿大新兵的海报，尽管缺乏整体设计，但依然展示了他高超的绘画技巧。
+  claim_scope: basic_fact
+  accessed_date: null
+- evidence_id: evd-wwi-canadian-poster-artists-005
+  field: 创作过程/其他
+  source_id: ch31-commonwealth
+  source_span: L187
+  original_quote: 其余的一战时期的海报艺术家还包括亚瑟·基龙（Arthur Keelor，生卒不详）和马尔科姆·吉布森（Malcom Gibson，生卒不详）。
+  claim_scope: basic_fact
+  accessed_date: null

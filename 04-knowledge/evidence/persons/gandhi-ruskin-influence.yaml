@@ -1,0 +1,32 @@
+# 证据表 · gandhi-ruskin-influence
+# 生成：scripts/build_evidence.py（evidence_id / source_id / source_span / original_quote 不要手改）
+# 手填：field =「<字段组>/<项目>」，claim_scope = 五级之一
+# 空 field 或空 claim_scope 视为未登记，check_evidence.py 报 E。
+schema_version: 1
+kind: evidence-table
+ku_id: persons/gandhi-ruskin-influence.md
+ku_type: person
+doc_id: ch34-asia-india-burma
+independence_group: book_ch34-asia-india-burma
+evidence:
+- evidence_id: evd-gandhi-ruskin-influence-001
+  field: 创作过程/回国
+  source_id: ch34-asia-india-burma
+  source_span: L99
+  original_quote: 1915年，莫罕达斯·甘地（Mohandas Gandhi, 1869—1948）自南非回到印度，在这之前，由他所倡导的抵抗英国统治运动并未获得足够的势头，因此也就未能成为一个全面的反抗活动。
+  claim_scope: basic_fact
+  accessed_date: null
+- evidence_id: evd-gandhi-ruskin-influence-002
+  field: 创作过程/转折
+  source_id: ch34-asia-india-burma
+  source_span: L99
+  original_quote: 在南非时，甘地曾是一位律师及政治活动家，在阅读了《给未来者言》（Unto This Last）这本书后，约翰·拉斯金（John Ruskin）对现代文明的批判令他的生活发生了巨大的改变。
+  claim_scope: basic_fact
+  accessed_date: null
+- evidence_id: evd-gandhi-ruskin-influence-003
+  field: 创作过程/价值观
+  source_id: ch34-asia-india-burma
+  source_span: L99
+  original_quote: 甘地从拉斯金那里所获得的，是一种简单生活的价值观，这不受物质积累的束缚。
+  claim_scope: basic_fact
+  accessed_date: null

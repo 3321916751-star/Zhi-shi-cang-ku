@@ -1,0 +1,32 @@
+# 证据表 · reyes-industrial-policy
+# 生成：scripts/build_evidence.py（evidence_id / source_id / source_span / original_quote 不要手改）
+# 手填：field =「<字段组>/<项目>」，claim_scope = 五级之一
+# 空 field 或空 claim_scope 视为未登记，check_evidence.py 报 E。
+schema_version: 1
+kind: evidence-table
+ku_id: persons/reyes-industrial-policy.md
+ku_type: person
+doc_id: ch30-latin-america-south
+independence_group: book_ch30-latin-america-south
+evidence:
+- evidence_id: evd-reyes-industrial-policy-001
+  field: 创作过程/经济
+  source_id: ch30-latin-america-south
+  source_span: L311
+  original_quote: 20世纪初，咖啡主导了哥伦比亚的经济，哥伦比亚约占世界咖啡出口 $3\%$ 的份额。
+  claim_scope: basic_fact
+  accessed_date: null
+- evidence_id: evd-reyes-industrial-policy-002
+  field: 创作过程/转向
+  source_id: ch30-latin-america-south
+  source_span: L311
+  original_quote: 1904年，拉斐尔·雷耶斯·佩雷托（Rafael Reyes Prieto）担任总统，他将发展重点转移到工业上，并在自己的任期内给予了长达6年的大力支持，直至1909年下台。
+  claim_scope: basic_fact
+  accessed_date: null
+- evidence_id: evd-reyes-industrial-policy-003
+  field: 创作过程/经历
+  source_id: ch30-latin-america-south
+  source_span: L311
+  original_quote: 雷耶斯曾于19世纪90年代初在拉斐尔·努涅斯（Rafael Núñez）总统手下担任推广和商业部长，他坚信工业能力是一个国家现代性的重要体现。
+  claim_scope: basic_fact
+  accessed_date: null

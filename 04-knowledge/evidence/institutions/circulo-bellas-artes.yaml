@@ -1,0 +1,39 @@
+# 证据表 · circulo-bellas-artes
+# 生成：scripts/build_evidence.py（evidence_id / source_id / source_span / original_quote 不要手改）
+# 手填：field =「<字段组>/<项目>」，claim_scope = 五级之一
+# 空 field 或空 claim_scope 视为未登记，check_evidence.py 报 E。
+schema_version: 1
+kind: evidence-table
+ku_id: institutions/circulo-bellas-artes.md
+ku_type: institution
+doc_id: ch30-latin-america-south
+independence_group: book_ch30-latin-america-south
+evidence:
+- evidence_id: evd-circulo-bellas-artes-001
+  field: 创作过程/号召
+  source_id: ch30-latin-america-south
+  source_span: L420
+  original_quote: 1912年，马丁内斯出版了一篇敦促艺术复兴的报纸文章。
+  claim_scope: basic_fact
+  accessed_date: null
+- evidence_id: evd-circulo-bellas-artes-002
+  field: 创作过程/创立
+  source_id: ch30-latin-america-south
+  source_span: L420
+  original_quote: 以这篇文章为号角，一批艺术家和作家创立了旨在反对美术学院保守政策的“美术圈”（Circulo de Bellas Artes）。
+  claim_scope: basic_fact
+  accessed_date: null
+- evidence_id: evd-circulo-bellas-artes-003
+  field: 创作过程/艺术
+  source_id: ch30-latin-america-south
+  source_span: L420
+  original_quote: 艺术家成员们探索欧洲的艺术趋势，尽管最吸引他们的是印象派而不是之后任何前卫和先进的运动。
+  claim_scope: basic_fact
+  accessed_date: null
+- evidence_id: evd-circulo-bellas-artes-004
+  field: 创作过程/文学
+  source_id: ch30-latin-america-south
+  source_span: L420
+  original_quote: 组织内的作家涵盖散文家、小说家和诗人，其中许多人在随后几年中成为委内瑞拉最著名的文学和新闻人物。
+  claim_scope: basic_fact
+  accessed_date: null

@@ -1,0 +1,25 @@
+# 证据表 · sep-book-design-standard
+# 生成：scripts/build_evidence.py（evidence_id / source_id / source_span / original_quote 不要手改）
+# 手填：field =「<字段组>/<项目>」，claim_scope = 五级之一
+# 空 field 或空 claim_scope 视为未登记，check_evidence.py 报 E。
+schema_version: 1
+kind: evidence-table
+ku_id: terms/sep-book-design-standard.md
+ku_type: term
+doc_id: ch29-latin-america-caribbean
+independence_group: book_ch29-latin-america-caribbean
+evidence:
+- evidence_id: evd-sep-book-design-standard-001
+  field: 创作过程/提高
+  source_id: ch29-latin-america-caribbean
+  source_span: L388
+  original_quote: 在瓦斯康塞洛斯就任公共教育部长期间由SEP出版的书籍，提高了墨西哥书籍设计的标准，并刺激了诸如编辑文化出版社之类的各种独立出版商致力于提高本社出版物的设计质量。
+  claim_scope: basic_fact
+  accessed_date: null
+- evidence_id: evd-sep-book-design-standard-002
+  field: 创作过程/延续
+  source_id: ch29-latin-america-caribbean
+  source_span: L388
+  original_quote: 1924年，在瓦斯康塞洛斯离开SEP后，其继任者也保持了对于设计价值的持续关注。
+  claim_scope: basic_fact
+  accessed_date: null

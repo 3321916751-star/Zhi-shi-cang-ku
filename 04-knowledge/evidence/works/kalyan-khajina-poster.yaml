@@ -1,0 +1,25 @@
+# 证据表 · kalyan-khajina-poster
+# 生成：scripts/build_evidence.py（evidence_id / source_id / source_span / original_quote 不要手改）
+# 手填：field =「<字段组>/<项目>」，claim_scope = 五级之一
+# 空 field 或空 claim_scope 视为未登记，check_evidence.py 报 E。
+schema_version: 1
+kind: evidence-table
+ku_id: works/kalyan-khajina-poster.md
+ku_type: work
+doc_id: ch34-asia-india-burma
+independence_group: book_ch34-asia-india-burma
+evidence:
+- evidence_id: evd-kalyan-khajina-poster-001
+  field: 创作过程/审美
+  source_id: ch34-asia-india-burma
+  source_span: L254
+  original_quote: 巴伯拉·佩因特在1924年绘制的《卡利安的珍宝》（Kalyan Khajina）是最早的电影海报之一，它采用了拉维·瓦尔马的审美观念，佩因特不仅是一名电影导演，还是一位海报设计师，他的图像策略沿用了19世纪戏剧海报中最为常见的手法，即对最为关键的场景进行描绘。
+  claim_scope: basic_fact
+  accessed_date: null
+- evidence_id: evd-kalyan-khajina-poster-002
+  field: 创作过程/策略
+  source_id: ch34-asia-india-burma
+  source_span: L254
+  original_quote: 《卡利安的珍宝》中的这个重要场景就是希瓦吉国王发现了一处巨大的宝藏，然后却发现其中并非藏有预期中的钱币而是一名女性（图34.08）。
+  claim_scope: basic_fact
+  accessed_date: null

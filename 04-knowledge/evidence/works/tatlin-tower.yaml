@@ -1,0 +1,46 @@
+# 证据表 · tatlin-tower
+# 生成：scripts/build_evidence.py（evidence_id / source_id / source_span / original_quote 不要手改）
+# 手填：field =「<字段组>/<项目>」，claim_scope = 五级之一
+# 空 field 或空 claim_scope 视为未登记，check_evidence.py 报 E。
+schema_version: 1
+kind: evidence-table
+ku_id: works/tatlin-tower.md
+ku_type: work
+doc_id: ch20-soviet-union
+independence_group: book_ch20-soviet-union
+evidence:
+- evidence_id: evd-tatlin-tower-001
+  field: 基本信息/作者
+  source_id: ch20-soviet-union
+  source_span: L151
+  original_quote: 比“美术、雕塑与建筑的结合体”小组的画家和建筑师设计的作品更有雄心的是艺术部画家——弗拉基米尔·塔特林（Vladimir Tatlin, 1885—1953）创作的《第三国际纪念塔》（Monument to the Third International）。
+  claim_scope: basic_fact
+  accessed_date: null
+- evidence_id: evd-tatlin-tower-002
+  field: 基本信息/展出
+  source_id: ch20-soviet-union
+  source_span: L151
+  original_quote: 塔特林制作的纪念塔模型在1920年12月共产党第八届全国代表大会上展出时受到了广泛的关注。
+  claim_scope: basic_fact
+  accessed_date: null
+- evidence_id: evd-tatlin-tower-003
+  field: 创作过程/结构
+  source_id: ch20-soviet-union
+  source_span: L151
+  original_quote: 《第三国际纪念塔》就是在这个结构内安装了一个引擎，来让这三个构件以不同的速度旋转。
+  claim_scope: basic_fact
+  accessed_date: null
+- evidence_id: evd-tatlin-tower-004
+  field: 创作过程/旋转
+  source_id: ch20-soviet-union
+  source_span: L153
+  original_quote: 纪念塔底部的立方体可用于举办大型的立法议会，每年完成一次的旋转。
+  claim_scope: basic_fact
+  accessed_date: null
+- evidence_id: evd-tatlin-tower-005
+  field: 评价与研究/定位
+  source_id: ch20-soviet-union
+  source_span: L163
+  original_quote: 然而，不仅是在苏联，在整个西方欧洲的先锋派艺术家群体中间，《第三国际纪念塔》成为革命抱负的有力象征。
+  claim_scope: basic_fact
+  accessed_date: null

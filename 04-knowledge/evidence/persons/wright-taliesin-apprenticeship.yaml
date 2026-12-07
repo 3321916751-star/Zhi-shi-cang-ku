@@ -1,0 +1,39 @@
+# 证据表 · wright-taliesin-apprenticeship
+# 生成：scripts/build_evidence.py（evidence_id / source_id / source_span / original_quote 不要手改）
+# 手填：field =「<字段组>/<项目>」，claim_scope = 五级之一
+# 空 field 或空 claim_scope 视为未登记，check_evidence.py 报 E。
+schema_version: 1
+kind: evidence-table
+ku_id: persons/wright-taliesin-apprenticeship.md
+ku_type: person
+doc_id: ch28-united-states
+independence_group: book_ch28-united-states
+evidence:
+- evidence_id: evd-wright-taliesin-apprenticeship-001
+  field: 创作过程/态度
+  source_id: ch28-united-states
+  source_span: L723
+  original_quote: 弗兰克·劳埃德·赖特反对包豪斯的教育方式，因为它并不源自美国，但是他并不反对沃尔特·格罗皮乌斯在魏玛包豪斯加入教学设计中的学徒制度，并且这种制度被埃罗·沙里宁带到了克兰布鲁克，赖特偶尔在克兰布鲁克学院讲学。
+  claim_scope: basic_fact
+  accessed_date: null
+- evidence_id: evd-wright-taliesin-apprenticeship-002
+  field: 创作过程/讲学
+  source_id: ch28-united-states
+  source_span: L723
+  original_quote: 赖特在他1930年给普林斯顿大学开设的6门课程中，呼吁在设计和工业生产之间建立新联系。
+  claim_scope: basic_fact
+  accessed_date: null
+- evidence_id: evd-wright-taliesin-apprenticeship-003
+  field: 创作过程/构想
+  source_id: ch28-united-states
+  source_span: L723
+  original_quote: 为了实现这一点，他提出在全国的边远地区，建立公司资助的分散的“工业造型中心”。
+  claim_scope: basic_fact
+  accessed_date: null
+- evidence_id: evd-wright-taliesin-apprenticeship-004
+  field: 创作过程/构想
+  source_id: ch28-united-states
+  source_span: L723
+  original_quote: 根据赖特的理念，每个中心的熟练的工艺师指导少量学生学习玻璃工艺、陶瓷、纺织品、金属工艺、景观和艺术。
+  claim_scope: basic_fact
+  accessed_date: null

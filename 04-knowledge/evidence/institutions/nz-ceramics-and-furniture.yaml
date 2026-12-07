@@ -1,0 +1,53 @@
+# 证据表 · nz-ceramics-and-furniture
+# 生成：scripts/build_evidence.py（evidence_id / source_id / source_span / original_quote 不要手改）
+# 手填：field =「<字段组>/<项目>」，claim_scope = 五级之一
+# 空 field 或空 claim_scope 视为未登记，check_evidence.py 报 E。
+schema_version: 1
+kind: evidence-table
+ku_id: institutions/nz-ceramics-and-furniture.md
+ku_type: institution
+doc_id: ch14-canada-australia-nz
+independence_group: book_ch14-canada-australia-nz
+evidence:
+- evidence_id: evd-nz-ceramics-and-furniture-001
+  field: 题名/中文名
+  source_id: ch14-canada-australia-nz
+  source_span: L350
+  original_quote: 有一种产业的确获得了适度的成功，这就是陶瓷制造。
+  claim_scope: basic_fact
+  accessed_date: null
+- evidence_id: evd-nz-ceramics-and-furniture-002
+  field: 创作过程/陶瓷风格
+  source_id: ch14-canada-australia-nz
+  source_span: L350
+  original_quote: 他们的陶瓷生产是比较实在的，没有像英国的韦奇伍德公司或道尔顿公司那种阳春白雪的设计。
+  claim_scope: basic_fact
+  accessed_date: null
+- evidence_id: evd-nz-ceramics-and-furniture-003
+  field: 创作过程/密尔顿厂
+  source_id: ch14-canada-australia-nz
+  source_span: L352
+  original_quote: 新西兰最大的陶瓷厂是奥塔哥的密尔顿陶瓷 厂，建于1874年，时为托克马力罗蒸汽陶器工厂。
+  claim_scope: basic_fact
+  accessed_date: null
+- evidence_id: evd-nz-ceramics-and-furniture-004
+  field: 基本信息/性质
+  source_id: ch14-canada-australia-nz
+  source_span: L352
+  original_quote: 尽管其产品的范围很广，涵盖每一种可能会在家里用到的容器，而且产品质量很有竞争力，但公司的产品还是没有能够获得足够的地方市场。
+  claim_scope: source_claim
+  accessed_date: null
+- evidence_id: evd-nz-ceramics-and-furniture-005
+  field: 创作过程/产品目录
+  source_id: ch14-canada-australia-nz
+  source_span: L356
+  original_quote: 公司出版了细致的产品目录，不仅描绘了为住宅的每一个房间所设计的家具，而且还有为办公室、教堂以及公共建筑所设计的家具。
+  claim_scope: basic_fact
+  accessed_date: null
+- evidence_id: evd-nz-ceramics-and-furniture-006
+  field: 创作过程/批量生产
+  source_id: ch14-canada-australia-nz
+  source_span: L356
+  original_quote: 一家更老牌的批量生产家具的公司是斯库拉和奇瑟姆公司（Scoullar and Chisholm），1863年建于达尼丁，当时用的是 另一个名字。
+  claim_scope: basic_fact
+  accessed_date: null

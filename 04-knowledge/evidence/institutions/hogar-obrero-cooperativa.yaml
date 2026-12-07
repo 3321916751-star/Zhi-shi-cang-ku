@@ -1,0 +1,39 @@
+# 证据表 · hogar-obrero-cooperativa
+# 生成：scripts/build_evidence.py（evidence_id / source_id / source_span / original_quote 不要手改）
+# 手填：field =「<字段组>/<项目>」，claim_scope = 五级之一
+# 空 field 或空 claim_scope 视为未登记，check_evidence.py 报 E。
+schema_version: 1
+kind: evidence-table
+ku_id: institutions/hogar-obrero-cooperativa.md
+ku_type: institution
+doc_id: ch30-latin-america-south
+independence_group: book_ch30-latin-america-south
+evidence:
+- evidence_id: evd-hogar-obrero-cooperativa-001
+  field: 创作过程/核心
+  source_id: ch30-latin-america-south
+  source_span: L229
+  original_quote: 家具设计也是工人住房合作社（Hogar Obrero Cooperativa）建造低成本住宅的核心。
+  claim_scope: basic_fact
+  accessed_date: null
+- evidence_id: evd-hogar-obrero-cooperativa-002
+  field: 创作过程/创立
+  source_id: ch30-latin-america-south
+  source_span: L229
+  original_quote: 1905年，该合作社由阿根廷社会党（Argentine Socialist Party）成员包括胡安·B.·胡斯托（Juan B. Justo, 1865—1928）和萨科·雷佩托（Nicolás Repetto, 1871—1965）创立，它为工人阶级消费者建造了成千上万的廉价住房。
+  claim_scope: basic_fact
+  accessed_date: null
+- evidence_id: evd-hogar-obrero-cooperativa-003
+  field: 创作过程/展览
+  source_id: ch30-latin-america-south
+  source_span: L229
+  original_quote: 作为设计改良持 续过程的一部分，1934年，合作社在布宜诺斯艾利斯举办了一次致力创建理想家园的展览。
+  claim_scope: basic_fact
+  accessed_date: null
+- evidence_id: evd-hogar-obrero-cooperativa-004
+  field: 创作过程/主题
+  source_id: ch30-latin-america-south
+  source_span: L229
+  original_quote: 其中展览主题之一是对家具的合理使用。
+  claim_scope: basic_fact
+  accessed_date: null

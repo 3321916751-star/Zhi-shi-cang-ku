@@ -1,0 +1,18 @@
+# 证据表 · sannc-anc
+# 生成：scripts/build_evidence.py（evidence_id / source_id / source_span / original_quote 不要手改）
+# 手填：field =「<字段组>/<项目>」，claim_scope = 五级之一
+# 空 field 或空 claim_scope 视为未登记，check_evidence.py 报 E。
+schema_version: 1
+kind: evidence-table
+ku_id: institutions/sannc-anc.md
+ku_type: institution
+doc_id: ch33-africa
+independence_group: book_ch33-africa
+evidence:
+- evidence_id: evd-sannc-anc-001
+  field: 创作过程/成立
+  source_id: ch33-africa
+  source_span: L244
+  original_quote: 1912年南非原住民国民大会（SANNC）成立——1923年更名为非洲国民大会（the African National Congress）——以抵抗种族歧视以及为黑人争取权益。虽然无力扭保持白人经济主导优势的法律现状，但它仍然是抵抗白人力量的一个方面。
+  claim_scope: basic_fact
+  accessed_date: null

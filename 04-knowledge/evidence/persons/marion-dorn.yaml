@@ -1,0 +1,25 @@
+# 证据表 · marion-dorn
+# 生成：scripts/build_evidence.py（evidence_id / source_id / source_span / original_quote 不要手改）
+# 手填：field =「<字段组>/<项目>」，claim_scope = 五级之一
+# 空 field 或空 claim_scope 视为未登记，check_evidence.py 报 E。
+schema_version: 1
+kind: evidence-table
+ku_id: persons/marion-dorn.md
+ku_type: person
+doc_id: ch23-britain
+independence_group: book_ch23-britain
+evidence:
+- evidence_id: evd-marion-dorn-001
+  field: 基本信息/身份
+  source_id: ch23-britain
+  source_span: L162
+  original_quote: 马里恩·多恩（Marion Dorn）和她的平面设计师丈夫麦克莱特·考福尔都是美国人，他们曾经在巴黎待过一段时间，在巴黎期间就首次将带有抽象设计的豪华地毯介绍进来，这些设计就是法国装饰风格。
+  claim_scope: basic_fact
+  accessed_date: null
+- evidence_id: evd-marion-dorn-002
+  field: 创作过程/应用
+  source_id: ch23-britain
+  source_span: L162
+  original_quote: 这些地毯很快拥有了大众市场，例如出现在伦敦克莱瑞芝酒店（Claridge's Hotel）的大厅中。
+  claim_scope: basic_fact
+  accessed_date: null

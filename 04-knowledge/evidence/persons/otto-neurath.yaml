@@ -1,0 +1,32 @@
+# 证据表 · otto-neurath
+# 生成：scripts/build_evidence.py（evidence_id / source_id / source_span / original_quote 不要手改）
+# 手填：field =「<字段组>/<项目>」，claim_scope = 五级之一
+# 空 field 或空 claim_scope 视为未登记，check_evidence.py 报 E。
+schema_version: 1
+kind: evidence-table
+ku_id: persons/otto-neurath.md
+ku_type: person
+doc_id: ch25-central-eastern-europe
+independence_group: book_ch25-central-eastern-europe
+evidence:
+- evidence_id: evd-otto-neurath-001
+  field: 基本信息/身份
+  source_id: ch25-central-eastern-europe
+  source_span: L506
+  original_quote: 在20世纪20年代和30年代初，维也纳的奥地利人马克斯最重要的文化遗产是由奥托·纽 拉特（Otto Neurath, 1892—1945）设计的图案统计系统，他是一名哲学家、社会学家和经济学家（社会经济博物馆）。
+  claim_scope: basic_fact
+  accessed_date: null
+- evidence_id: evd-otto-neurath-002
+  field: 创作过程/理念
+  source_id: ch25-central-eastern-europe
+  source_span: L506
+  original_quote: 纽拉特批判了社会党对语言胜于视觉的偏好，这在其广泛出版的出版物中可以得到证明，他相信工人们可以通过图像信息更好地了解社会现象。
+  claim_scope: basic_fact
+  accessed_date: null
+- evidence_id: evd-otto-neurath-003
+  field: 创作过程/哲学
+  source_id: ch25-central-eastern-europe
+  source_span: L508
+  original_quote: 其次，作为一个哲学家，他参与了维也纳新实证主义运动，其认为理性是哲学的核心，他努力地通过视觉技术对世界进行清晰有序的描述。
+  claim_scope: basic_fact
+  accessed_date: null

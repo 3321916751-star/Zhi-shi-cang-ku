@@ -1,0 +1,39 @@
+# 证据表 · frente-a-frente
+# 生成：scripts/build_evidence.py（evidence_id / source_id / source_span / original_quote 不要手改）
+# 手填：field =「<字段组>/<项目>」，claim_scope = 五级之一
+# 空 field 或空 claim_scope 视为未登记，check_evidence.py 报 E。
+schema_version: 1
+kind: evidence-table
+ku_id: publications/frente-a-frente.md
+ku_type: publication
+doc_id: ch29-latin-america-caribbean
+independence_group: book_ch29-latin-america-caribbean
+evidence:
+- evidence_id: evd-frente-a-frente-001
+  field: 创作过程/创刊
+  source_id: ch29-latin-america-caribbean
+  source_span: L435
+  original_quote: 从1934年开始，LEAR出版了一本名为《前线对前线》（Frente a Frente）的杂志，这本杂志以阶级斗争的理念为出发点。
+  claim_scope: basic_fact
+  accessed_date: null
+- evidence_id: evd-frente-a-frente-002
+  field: 创作过程/初期
+  source_id: ch29-latin-america-caribbean
+  source_span: L435
+  original_quote: 这本杂志的头三期一般被视为其发展初期，编辑只用木刻版画作为插图。
+  claim_scope: basic_fact
+  accessed_date: null
+- evidence_id: evd-frente-a-frente-003
+  field: 创作过程/简报
+  source_id: ch29-latin-america-caribbean
+  source_span: L435
+  original_quote: LEAR同样开始出版一系列大型的简报，借以宣传政治议题。
+  claim_scope: basic_fact
+  accessed_date: null
+- evidence_id: evd-frente-a-frente-004
+  field: 创作过程/手法
+  source_id: ch29-latin-america-caribbean
+  source_span: L435
+  original_quote: 针对工人阶级，他们采用了将木刻版画插画和政治文章相结合的手法。
+  claim_scope: basic_fact
+  accessed_date: null

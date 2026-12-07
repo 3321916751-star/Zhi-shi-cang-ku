@@ -1,0 +1,39 @@
+# 证据表 · c37-seg-132
+# 生成：scripts/build_evidence.py（evidence_id / source_id / source_span / original_quote 不要手改）
+# 手填：field =「<字段组>/<项目>」，claim_scope = 五级之一
+# 空 field 或空 claim_scope 视为未登记，check_evidence.py 报 E。
+schema_version: 1
+kind: evidence-table
+ku_id: works/c37-seg-132.md
+ku_type: work
+doc_id: ch37-second-world-war
+independence_group: book_ch37-second-world-war
+evidence:
+- evidence_id: evd-c37-seg-132-001
+  field: 创作过程/要点1
+  source_id: ch37-second-world-war
+  source_span: L351
+  original_quote: 与美国坦克在太平洋战场上越来越多的对抗促使陆军技术局的工程师设计出一款可以对付美军坦克的自行火炮。
+  claim_scope: basic_fact
+  accessed_date: null
+- evidence_id: evd-c37-seg-132-002
+  field: 创作过程/要点2
+  source_id: ch37-second-world-war
+  source_span: L351
+  original_quote: 日军计划在一款废弃的坦克底盘上安装老式的火炮，因此他们把一战前就已经研发出来的榴弹炮安装在在97式坦克底盘上，并称之为新型武器SP霍罗（SP Ho-Ro）。
+  claim_scope: basic_fact
+  accessed_date: null
+- evidence_id: evd-c37-seg-132-003
+  field: 创作过程/要点3
+  source_id: ch37-second-world-war
+  source_span: L351
+  original_quote: 但是由于需要手工组装，因此只制造了少量的SP霍罗，而且大部分还没有投入使用就坏掉了。
+  claim_scope: basic_fact
+  accessed_date: null
+- evidence_id: evd-c37-seg-132-004
+  field: 创作过程/要点4
+  source_id: ch37-second-world-war
+  source_span: L351
+  original_quote: 这恰恰证明了日本战争工业起步晚，武器的数量和技术含量都不如敌方。
+  claim_scope: basic_fact
+  accessed_date: null

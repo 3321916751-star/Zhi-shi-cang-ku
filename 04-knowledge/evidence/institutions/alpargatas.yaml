@@ -1,0 +1,46 @@
+# 证据表 · alpargatas
+# 生成：scripts/build_evidence.py（evidence_id / source_id / source_span / original_quote 不要手改）
+# 手填：field =「<字段组>/<项目>」，claim_scope = 五级之一
+# 空 field 或空 claim_scope 视为未登记，check_evidence.py 报 E。
+schema_version: 1
+kind: evidence-table
+ku_id: institutions/alpargatas.md
+ku_type: institution
+doc_id: ch30-latin-america-south
+independence_group: book_ch30-latin-america-south
+evidence:
+- evidence_id: evd-alpargatas-001
+  field: 创作过程/创办
+  source_id: ch30-latin-america-south
+  source_span: L203
+  original_quote: 阿尔帕戈塔斯股份公司（Alpargatas S.A.）是一家由来自西班牙巴斯克的移民企业家胡埃·埃切加莱（Juan Etchegaray，生卒不详）和其苏格兰合伙人道格拉斯·弗雷泽（Douglas Fraser）于1883年创立的鞋业公司。
+  claim_scope: basic_fact
+  accessed_date: null
+- evidence_id: evd-alpargatas-002
+  field: 创作过程/产品
+  source_id: ch30-latin-america-south
+  source_span: L203
+  original_quote: 该公司最初生产以帆布为鞋面、以黄麻绳或者麻线做鞋底的廉价鞋子。
+  claim_scope: basic_fact
+  accessed_date: null
+- evidence_id: evd-alpargatas-003
+  field: 创作过程/扩展
+  source_id: ch30-latin-america-south
+  source_span: L203
+  original_quote: 1907年，阿尔帕戈塔斯股份公司的产业扩展到巴西，并在其产品线上加入油布和防水帆布。
+  claim_scope: basic_fact
+  accessed_date: null
+- evidence_id: evd-alpargatas-004
+  field: 创作过程/用途
+  source_id: ch30-latin-america-south
+  source_span: L203
+  original_quote: 咖啡种植园的业主特别喜爱这种鞋子，因为轻质的鞋底意味着工人可以踩在咖啡豆上，但不会对咖啡豆产生破坏。
+  claim_scope: basic_fact
+  accessed_date: null
+- evidence_id: evd-alpargatas-005
+  field: 创作过程/转向
+  source_id: ch30-latin-america-south
+  source_span: L203
+  original_quote: 1933年，公司停止生产大麻鞋底，转而制作硫化橡胶鞋底的鞋子。
+  claim_scope: basic_fact
+  accessed_date: null

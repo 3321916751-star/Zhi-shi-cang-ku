@@ -1,0 +1,53 @@
+# 证据表 · misr-bank
+# 生成：scripts/build_evidence.py（evidence_id / source_id / source_span / original_quote 不要手改）
+# 手填：field =「<字段组>/<项目>」，claim_scope = 五级之一
+# 空 field 或空 claim_scope 视为未登记，check_evidence.py 报 E。
+schema_version: 1
+kind: evidence-table
+ku_id: institutions/misr-bank.md
+ku_type: institution
+doc_id: ch32-middle-east
+independence_group: book_ch32-middle-east
+evidence:
+- evidence_id: evd-misr-bank-001
+  field: 创作过程/建立
+  source_id: ch32-middle-east
+  source_span: L184
+  original_quote: 随后，私有制的埃及银行（Misr Bank）于1920年由埃及政府出资建立。
+  claim_scope: basic_fact
+  accessed_date: null
+- evidence_id: evd-misr-bank-002
+  field: 创作过程/企业
+  source_id: ch32-middle-east
+  source_span: L184
+  original_quote: 1920年至1930年间，该银行成立了近20家涉及商品与服务的企业，其经营范围包括印刷出版业、运输业、渔业、织造业、矿业、旅游业，甚至还有电影业。
+  claim_scope: basic_fact
+  accessed_date: null
+- evidence_id: evd-misr-bank-003
+  field: 创作过程/领军
+  source_id: ch32-middle-east
+  source_span: L184
+  original_quote: 其领军企业是成立于1927年的埃及纺纱织造公司（the Misr Spinning and Weaving Company）。
+  claim_scope: basic_fact
+  accessed_date: null
+- evidence_id: evd-misr-bank-004
+  field: 创作过程/规模
+  source_id: ch32-middle-east
+  source_span: L184
+  original_quote: 第二次世界大战晚期，这家企业的机械车间雇佣了超过25000名雇员，成为中东规模最大的工业企业。
+  claim_scope: basic_fact
+  accessed_date: null
+- evidence_id: evd-misr-bank-005
+  field: 创作过程/关税
+  source_id: ch32-middle-east
+  source_span: L184
+  original_quote: 1930年，埃及获得关税自 主权，能够在与国外竞争时保护本国工业，这一年工业发展取得了提升。
+  claim_scope: basic_fact
+  accessed_date: null
+- evidence_id: evd-misr-bank-006
+  field: 创作过程/投资
+  source_id: ch32-middle-east
+  source_span: L184
+  original_quote: 因此吸引了一些富有的埃及人从房地产行业转而投资工业企业。
+  claim_scope: basic_fact
+  accessed_date: null

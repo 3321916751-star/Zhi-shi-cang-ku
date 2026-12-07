@@ -1,0 +1,18 @@
+# 证据表 · bauhaus-1923-exhibition
+# 生成：scripts/build_evidence.py（evidence_id / source_id / source_span / original_quote 不要手改）
+# 手填：field =「<字段组>/<项目>」，claim_scope = 五级之一
+# 空 field 或空 claim_scope 视为未登记，check_evidence.py 报 E。
+schema_version: 1
+kind: evidence-table
+ku_id: events/bauhaus-1923-exhibition.md
+ku_type: event
+doc_id: ch21-weimar-germany
+independence_group: book_ch21-weimar-germany
+evidence:
+- evidence_id: evd-bauhaus-1923-exhibition-001
+  field: 基本信息/时间
+  source_id: ch21-weimar-germany
+  source_span: L202
+  original_quote: 1923 年，在办校资金支持者图林根政府不断施加的压力下，格罗皮乌斯展示了学校开办四年以来的工作成果，他发起的这个汇集了各工作室学生作品的展览后来成为公众关系案例中的成功典范。
+  claim_scope: basic_fact
+  accessed_date: null

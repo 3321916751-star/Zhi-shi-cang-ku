@@ -1,0 +1,39 @@
+# 证据表 · hop-hopkins
+# 生成：scripts/build_evidence.py（evidence_id / source_id / source_span / original_quote 不要手改）
+# 手填：field =「<字段组>/<项目>」，claim_scope = 五级之一
+# 空 field 或空 claim_scope 视为未登记，check_evidence.py 报 E。
+schema_version: 1
+kind: evidence-table
+ku_id: persons/hop-hopkins.md
+ku_type: person
+doc_id: ch14-canada-australia-nz
+independence_group: book_ch14-canada-australia-nz
+evidence:
+- evidence_id: evd-hop-hopkins-001
+  field: 题名/中文名
+  source_id: ch14-canada-australia-nz
+  source_span: L288
+  original_quote: 开始一段时间，最为突出的是几个外国人，包括美国的利文斯顿·“跳”·霍普金斯（Livingston “Hop” Hopkins, 1846—1927年）和英国人菲尔·梅（Phil May, 1864—1903年）。
+  claim_scope: basic_fact
+  accessed_date: null
+- evidence_id: evd-hop-hopkins-002
+  field: 创作过程/内陆形象
+  source_id: ch14-canada-australia-nz
+  source_span: L288
+  original_quote: 作为《公报》的首席画家，他专事几种内陆人的漫画形象，这些都是他用无数张画塑造出来的。
+  claim_scope: basic_fact
+  accessed_date: null
+- evidence_id: evd-hop-hopkins-003
+  field: 创作过程/代表作品
+  source_id: ch14-canada-australia-nz
+  source_span: L288
+  original_quote: 《来自曼利的小男孩》（Little Boy from Manly）是他的作品之一，这张画是联邦建立后年轻的澳大利亚民族的象征（图14.13）。
+  claim_scope: basic_fact
+  accessed_date: null
+- evidence_id: evd-hop-hopkins-004
+  field: 创作过程/节制
+  source_id: ch14-canada-australia-nz
+  source_span: L288
+  original_quote: 《公报》画家的作品主要是用来为文字笑话配图，因此它们会比一般的漫画更有节制。
+  claim_scope: basic_fact
+  accessed_date: null

@@ -1,0 +1,25 @@
+# 证据表 · den-permanente
+# 生成：scripts/build_evidence.py（evidence_id / source_id / source_span / original_quote 不要手改）
+# 手填：field =「<字段组>/<项目>」，claim_scope = 五级之一
+# 空 field 或空 claim_scope 视为未登记，check_evidence.py 报 E。
+schema_version: 1
+kind: evidence-table
+ku_id: institutions/den-permanente.md
+ku_type: institution
+doc_id: ch26-scandinavia
+independence_group: book_ch26-scandinavia
+evidence:
+- evidence_id: evd-den-permanente-001
+  field: 基本信息/性质
+  source_id: ch26-scandinavia
+  source_span: L178
+  original_quote: 除了设计餐具外，卡耶·博乔森也致力于建立合作协会登·普尔莫特（Den Permanente），该协会位于哥本哈根，拥有大规模的展览厅，在那里设计师可以展示并售卖他们的作品。
+  claim_scope: basic_fact
+  accessed_date: null
+- evidence_id: evd-den-permanente-002
+  field: 创作过程/作用
+  source_id: ch26-scandinavia
+  source_span: L178
+  original_quote: 登·普尔莫特作为一种分销工具使每个设计师能够直接进入市场，因此绕开了丹麦制造商的喜好和品位。
+  claim_scope: basic_fact
+  accessed_date: null

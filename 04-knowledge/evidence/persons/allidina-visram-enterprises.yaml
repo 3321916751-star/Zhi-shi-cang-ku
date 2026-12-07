@@ -1,0 +1,39 @@
+# 证据表 · allidina-visram-enterprises
+# 生成：scripts/build_evidence.py（evidence_id / source_id / source_span / original_quote 不要手改）
+# 手填：field =「<字段组>/<项目>」，claim_scope = 五级之一
+# 空 field 或空 claim_scope 视为未登记，check_evidence.py 报 E。
+schema_version: 1
+kind: evidence-table
+ku_id: persons/allidina-visram-enterprises.md
+ku_type: person
+doc_id: ch33-africa
+independence_group: book_ch33-africa
+evidence:
+- evidence_id: evd-allidina-visram-enterprises-001
+  field: 创作过程/人物
+  source_id: ch33-africa
+  source_span: L123
+  original_quote: 一些在东非的印度商人成为非常成功的企业家，如阿里迪纳·卫斯兰（Allidina Visram, 1863—1916）。
+  claim_scope: basic_fact
+  accessed_date: null
+- evidence_id: evd-allidina-visram-enterprises-002
+  field: 创作过程/起始
+  source_id: ch33-africa
+  source_span: L123
+  original_quote: 1901年，卫斯兰创办了多家为乌干达铁路建设者提供食物和其他必需品的商店，而这条铁路将肯尼亚和乌干达联系了在一起。
+  claim_scope: basic_fact
+  accessed_date: null
+- evidence_id: evd-allidina-visram-enterprises-003
+  field: 创作过程/扩展
+  source_id: ch33-africa
+  source_span: L123
+  original_quote: 从肯尼亚开始，卫斯兰把自己的创业范围扩展到了乌干达的众多城镇，创办了许多商店和其他企业，如制革厂、锯木厂、轧棉厂、肥皂厂、家具厂。
+  claim_scope: basic_fact
+  accessed_date: null
+- evidence_id: evd-allidina-visram-enterprises-004
+  field: 创作过程/经验
+  source_id: ch33-africa
+  source_span: L123
+  original_quote: 这些企业生产的产品各不相同，它们为工人提供机会以获得机械化生产和机械维修的经验，也使得手工艺人可以为当地消费者提供产品。
+  claim_scope: basic_fact
+  accessed_date: null

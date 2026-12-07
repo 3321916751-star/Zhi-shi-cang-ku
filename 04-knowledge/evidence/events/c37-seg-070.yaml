@@ -1,0 +1,25 @@
+# 证据表 · c37-seg-070
+# 生成：scripts/build_evidence.py（evidence_id / source_id / source_span / original_quote 不要手改）
+# 手填：field =「<字段组>/<项目>」，claim_scope = 五级之一
+# 空 field 或空 claim_scope 视为未登记，check_evidence.py 报 E。
+schema_version: 1
+kind: evidence-table
+ku_id: events/c37-seg-070.md
+ku_type: event
+doc_id: ch37-second-world-war
+independence_group: book_ch37-second-world-war
+evidence:
+- evidence_id: evd-c37-seg-070-001
+  field: 创作过程/要点1
+  source_id: ch37-second-world-war
+  source_span: L200
+  original_quote: 飞机生产部发挥着重要的作用，在1940年前半年，它极大地提高了飞机的生产数量，使英国的飞机生产数量超过德国的2.5倍。
+  claim_scope: basic_fact
+  accessed_date: null
+- evidence_id: evd-c37-seg-070-002
+  field: 创作过程/要点2
+  source_id: ch37-second-world-war
+  source_span: L200
+  original_quote: 最终在不列颠之战中，英国因为比德国更充分的战前准备而最终击败了德国。
+  claim_scope: basic_fact
+  accessed_date: null

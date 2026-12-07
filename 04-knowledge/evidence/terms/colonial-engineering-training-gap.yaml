@@ -1,0 +1,25 @@
+# 证据表 · colonial-engineering-training-gap
+# 生成：scripts/build_evidence.py（evidence_id / source_id / source_span / original_quote 不要手改）
+# 手填：field =「<字段组>/<项目>」，claim_scope = 五级之一
+# 空 field 或空 claim_scope 视为未登记，check_evidence.py 报 E。
+schema_version: 1
+kind: evidence-table
+ku_id: terms/colonial-engineering-training-gap.md
+ku_type: term
+doc_id: ch34-asia-india-burma
+independence_group: book_ch34-asia-india-burma
+evidence:
+- evidence_id: evd-colonial-engineering-training-gap-001
+  field: 创作过程/需求
+  source_id: ch34-asia-india-burma
+  source_span: L125
+  original_quote: 虽然如 E. B. 哈弗尔这样的殖民地管理者在印度的艺术学校进行了一定的改革，并推动了本地手工艺的复兴，但是，统治者的代理商们仍然需要专业的设计以及英国人所喜爱的工程服务。
+  claim_scope: basic_fact
+  accessed_date: null
+- evidence_id: evd-colonial-engineering-training-gap-002
+  field: 创作过程/军工厂
+  source_id: ch34-asia-india-burma
+  source_span: L125
+  original_quote: 政府的军工厂聘请英国艺术家使用机械制造武器，这直接减少了印度人获得此类训练的机会，另一个主要的问题是，在发展本土骨干工程师处理复杂项目的能力时，大型的政府工程却很少被派发给印度人，因此，仅有少数人才会从事这一职业。
+  claim_scope: basic_fact
+  accessed_date: null

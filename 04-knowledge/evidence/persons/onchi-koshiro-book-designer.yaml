@@ -1,0 +1,39 @@
+# 证据表 · onchi-koshiro-book-designer
+# 生成：scripts/build_evidence.py（evidence_id / source_id / source_span / original_quote 不要手改）
+# 手填：field =「<字段组>/<项目>」，claim_scope = 五级之一
+# 空 field 或空 claim_scope 视为未登记，check_evidence.py 报 E。
+schema_version: 1
+kind: evidence-table
+ku_id: persons/onchi-koshiro-book-designer.md
+ku_type: person
+doc_id: ch36-asia-japan
+independence_group: book_ch36-asia-japan
+evidence:
+- evidence_id: evd-onchi-koshiro-book-designer-001
+  field: 创作过程/融合
+  source_id: ch36-asia-japan
+  source_span: L247
+  original_quote: 日本有一位设计师寻求将日本书籍中的文本与图片融合起来，他便是日本现代印刷运动的汉加佐助（Sosaku Hanga）之父恩地孝四郎（Onchi Koshiro, 1891—1955）。
+  claim_scope: basic_fact
+  accessed_date: null
+- evidence_id: evd-onchi-koshiro-book-designer-002
+  field: 创作过程/抽象
+  source_id: ch36-asia-japan
+  source_span: L247
+  original_quote: 恩地孝四郎对抽象艺术很感兴趣。
+  claim_scope: basic_fact
+  accessed_date: null
+- evidence_id: evd-onchi-koshiro-book-designer-003
+  field: 创作过程/插画
+  source_id: ch36-asia-japan
+  source_span: L247
+  original_quote: 1913年左右，他开始设计和绘画书籍插画。
+  claim_scope: basic_fact
+  accessed_date: null
+- evidence_id: evd-onchi-koshiro-book-designer-004
+  field: 创作过程/产量
+  source_id: ch36-asia-japan
+  source_span: L247
+  original_quote: 在他漫长的绘画生涯中，恩地孝四郎设计了1000多本书籍和1000多种字体风格，一本书籍对应一种字体风格。
+  claim_scope: basic_fact
+  accessed_date: null

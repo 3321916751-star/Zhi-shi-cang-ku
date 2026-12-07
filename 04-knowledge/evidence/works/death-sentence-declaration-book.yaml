@@ -1,0 +1,32 @@
+# 证据表 · death-sentence-declaration-book
+# 生成：scripts/build_evidence.py（evidence_id / source_id / source_span / original_quote 不要手改）
+# 手填：field =「<字段组>/<项目>」，claim_scope = 五级之一
+# 空 field 或空 claim_scope 视为未登记，check_evidence.py 报 E。
+schema_version: 1
+kind: evidence-table
+ku_id: works/death-sentence-declaration-book.md
+ku_type: work
+doc_id: ch36-asia-japan
+independence_group: book_ch36-asia-japan
+evidence:
+- evidence_id: evd-death-sentence-declaration-book-001
+  field: 创作过程/创作
+  source_id: ch36-asia-japan
+  source_span: L352
+  original_quote: 1925年，马沃艺术小组还曾为无政府主义者兼新达达主义诗人秋原恭次郎的书籍《死刑宣告》集体创造。
+  claim_scope: basic_fact
+  accessed_date: null
+- evidence_id: evd-death-sentence-declaration-book-002
+  field: 创作过程/字体
+  source_id: ch36-asia-japan
+  source_span: L364
+  original_quote: 字体印刻风格不同，大小不一，而诗章主要是以拟声词为特色——字符和音节传达富有感染力的声音——文字不传达意义，或者点群和三角形有时候替代单词。
+  claim_scope: basic_fact
+  accessed_date: null
+- evidence_id: evd-death-sentence-declaration-book-003
+  field: 创作过程/印刷
+  source_id: ch36-asia-japan
+  source_span: L364
+  original_quote: 马沃的成员和其他马沃作品的逼真再现运用了不同的抽象浮雕来印刷《萩原》诗集的美术版面，而他们之前还出版过该小组的期刊。
+  claim_scope: basic_fact
+  accessed_date: null

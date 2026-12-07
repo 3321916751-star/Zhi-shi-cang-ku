@@ -1,0 +1,32 @@
+# 证据表 · han-lacquerware
+# 生成：scripts/build_evidence.py（evidence_id / source_id / source_span / original_quote 不要手改）
+# 手填：field =「<字段组>/<项目>」，claim_scope = 五级之一
+# 空 field 或空 claim_scope 视为未登记，check_evidence.py 报 E。
+schema_version: 1
+kind: evidence-table
+ku_id: works/han-lacquerware.md
+ku_type: work
+doc_id: ch05-asia-africa-americas
+independence_group: book_ch05-asia-africa-americas
+evidence:
+- evidence_id: evd-han-lacquerware-001
+  field: 基本信息/年代
+  source_id: ch05-asia-africa-americas
+  source_span: L31
+  original_quote: 早期工厂式的生产制度从公元前206年秦朝时期获得成功并存续至公元220年，它在汉代漆器的生产中同样发挥着显著作用。
+  claim_scope: basic_fact
+  accessed_date: null
+- evidence_id: evd-han-lacquerware-002
+  field: 基本信息/生产主体
+  source_id: ch05-asia-africa-americas
+  source_span: L31
+  original_quote: 漆器作为奢侈品，主要由朝廷控制的工厂生产并供给皇室和各 种朝廷机构的官员使用。
+  claim_scope: basic_fact
+  accessed_date: null
+- evidence_id: evd-han-lacquerware-003
+  field: 创作者/工种
+  source_id: ch05-asia-africa-americas
+  source_span: L31
+  original_quote: 在漆器生产中，劳动分工明确，工匠工种包括漆匠、轮金工、画家和抛光工。
+  claim_scope: basic_fact
+  accessed_date: null

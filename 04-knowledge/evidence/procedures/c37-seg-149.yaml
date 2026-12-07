@@ -1,0 +1,25 @@
+# 证据表 · c37-seg-149
+# 生成：scripts/build_evidence.py（evidence_id / source_id / source_span / original_quote 不要手改）
+# 手填：field =「<字段组>/<项目>」，claim_scope = 五级之一
+# 空 field 或空 claim_scope 视为未登记，check_evidence.py 报 E。
+schema_version: 1
+kind: evidence-table
+ku_id: procedures/c37-seg-149.md
+ku_type: procedure
+doc_id: ch37-second-world-war
+independence_group: book_ch37-second-world-war
+evidence:
+- evidence_id: evd-c37-seg-149-001
+  field: 创作过程/要点1
+  source_id: ch37-second-world-war
+  source_span: L407
+  original_quote: 此外，武器生产的规划必须与军事战略相配合，因此，军事规划者、新武器的研发机构以及武器的制造工厂或船厂之间都要求协调一致。
+  claim_scope: basic_fact
+  accessed_date: null
+- evidence_id: evd-c37-seg-149-002
+  field: 创作过程/要点2
+  source_id: ch37-second-world-war
+  source_span: L407
+  original_quote: 计划之外的研发往往导致生产出来的创新性武器不符合传统的战略方针，却又不得不运用到战略规划中去。
+  claim_scope: basic_fact
+  accessed_date: null

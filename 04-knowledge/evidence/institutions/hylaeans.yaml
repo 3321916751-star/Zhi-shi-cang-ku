@@ -1,0 +1,40 @@
+# 证据表 · hylaeans
+# 生成：scripts/build_evidence.py（evidence_id / source_id / source_span / original_quote 不要手改）
+# 手填：field =「<字段组>/<项目>」，claim_scope = 五级之一
+# 空 field 或空 claim_scope 视为未登记，check_evidence.py 报 E。
+schema_version: 1
+kind: evidence-table
+ku_id: institutions/hylaeans.md
+ku_type: institution
+doc_id: ch18-avant-garde
+independence_group: book_ch18-avant-garde
+evidence:
+- evidence_id: evd-hylaeans-001
+  field: 基本信息/名称
+  source_id: ch18-avant-garde
+  source_span: L496
+  original_quote: 先锋派诗人与画家的主要团体开始自称为“海琳斯”（Hylaeans），以此来表示一种与黑海附近地区希腊人的祖先之间的特殊关系。
+  claim_scope: basic_fact
+  accessed_date: null
+- evidence_id: evd-hylaeans-002
+  field: 创作过程/文化策略
+  source_id: ch18-avant-garde
+  source_span: L496
+  original_quote: 正如苏珊·康普顿（Susan Compton）指出，“海琳斯”想联结自己的原始根源，从而绕过来自西欧的影响。
+  claim_scope: basic_fact
+  accessed_date: null
+- evidence_id: evd-hylaeans-003
+  field: 创作过程/根基
+  source_id: ch18-avant-garde
+  source_span: L496
+  original_quote: 他们与画家都渴望创建明确的俄国文化，从俄国语言的独特性以及俄国民间经验出发。
+  claim_scope: basic_fact
+  accessed_date: null
+- evidence_id: evd-hylaeans-004
+  field: 基本信息/成员
+  source_id: ch18-avant-garde
+  source_span: L496
+  original_quote: 团体成员包括画家、评论家大卫·波里克（David Burliuk, 1882—1967年）及他的兄弟，艺术家弗拉基米尔（Vladimir, 1886—1917年），诗人弗拉基米尔·马雅可夫斯基（Vladimir Mayakovsky, 1893—1930年）、韦利米尔·赫列勃尼科夫（Velimir Khlebnikov, 1885—1922年），以及阿列克谢·克鲁乔内赫（Alexei
+    Kruchenykh, 1886—1970年）。
+  claim_scope: basic_fact
+  accessed_date: null

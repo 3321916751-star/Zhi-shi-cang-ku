@@ -1,0 +1,46 @@
+# 证据表 · dwiggins-metro-typefaces
+# 生成：scripts/build_evidence.py（evidence_id / source_id / source_span / original_quote 不要手改）
+# 手填：field =「<字段组>/<项目>」，claim_scope = 五级之一
+# 空 field 或空 claim_scope 视为未登记，check_evidence.py 报 E。
+schema_version: 1
+kind: evidence-table
+ku_id: persons/dwiggins-metro-typefaces.md
+ku_type: person
+doc_id: ch28-united-states
+independence_group: book_ch28-united-states
+evidence:
+- evidence_id: evd-dwiggins-metro-typefaces-001
+  field: 基本信息/委托方
+  source_id: ch28-united-states
+  source_span: L1054
+  original_quote: 1929年，默根特勒整行铸排机公司邀请W.A.德威金斯设计一种无衬线字体，与“未来”体（Futura）和其他欧洲无衬线字体展开竞争。
+  claim_scope: basic_fact
+  accessed_date: null
+- evidence_id: evd-dwiggins-metro-typefaces-002
+  field: 创作过程/地铁
+  source_id: ch28-united-states
+  source_span: L1054
+  original_quote: 结果设计出了“地铁”体系列（Metro），最开始是“地铁”黑体（Metroblack, 1929—1930），接着以后的几年又出了一些新的变体。
+  claim_scope: basic_fact
+  accessed_date: null
+- evidence_id: evd-dwiggins-metro-typefaces-003
+  field: 创作过程/地铁
+  source_id: ch28-united-states
+  source_span: L1054
+  original_quote: 根据保罗·肖的描述，“地铁”黑体的比例接近“吉尔·桑斯”体和它的前辈爱德华·约翰逊的“地铁”体（Underground），而不是更几何的“未来”体。
+  claim_scope: basic_fact
+  accessed_date: null
+- evidence_id: evd-dwiggins-metro-typefaces-004
+  field: 创作过程/未广用
+  source_id: ch28-united-states
+  source_span: L1054
+  original_quote: 不幸的是，德国鲍尔铸字厂在美国为“未来”体建立了稳固的市场，“地铁”体系列（Metro）并没有被广泛采用。
+  claim_scope: basic_fact
+  accessed_date: null
+- evidence_id: evd-dwiggins-metro-typefaces-005
+  field: 创作过程/后续
+  source_id: ch28-united-states
+  source_span: L1054
+  original_quote: 虽然德威金斯设计“地铁”体主要是为了广告，但他更喜欢字体设计，后来又设计“伊莱克特拉”体（Electra，1935）和“苏格兰”（Caledonia，1938），这两种字体都是改进过的罗马体，适合书籍印刷。
+  claim_scope: basic_fact
+  accessed_date: null

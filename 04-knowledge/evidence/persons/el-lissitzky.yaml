@@ -1,0 +1,39 @@
+# 证据表 · el-lissitzky
+# 生成：scripts/build_evidence.py（evidence_id / source_id / source_span / original_quote 不要手改）
+# 手填：field =「<字段组>/<项目>」，claim_scope = 五级之一
+# 空 field 或空 claim_scope 视为未登记，check_evidence.py 报 E。
+schema_version: 1
+kind: evidence-table
+ku_id: persons/el-lissitzky.md
+ku_type: person
+doc_id: ch20-soviet-union
+independence_group: book_ch20-soviet-union
+evidence:
+- evidence_id: evd-el-lissitzky-001
+  field: 基本信息/生卒
+  source_id: ch20-soviet-union
+  source_span: L109
+  original_quote: 在维特伯斯克艺术学院，埃尔·利西茨基（ElLissitzky, 1890—1941）和马列维奇一样也偏爱至上主义，战前他曾在德国达姆施塔特市（Darmstadt）研究建筑。
+  claim_scope: basic_fact
+  accessed_date: null
+- evidence_id: evd-el-lissitzky-002
+  field: 创作过程/创造
+  source_id: ch20-soviet-union
+  source_span: L109
+  original_quote: 画家马克·夏加尔（Marc Chagall）把利西茨基带到了维特伯斯克艺术学院，让他领导一个建筑与视觉艺术工作室，在那里他创造了一种新形式的抽象画，称之为“Proun”，它是“Project for a New Art”的首字母缩略词，意为“新艺术项目”。
+  claim_scope: basic_fact
+  accessed_date: null
+- evidence_id: evd-el-lissitzky-003
+  field: 创作过程/作品
+  source_id: ch20-soviet-union
+  source_span: L111
+  original_quote: 利西茨基在1920年的海报《红色 的楔子打击白色》（Beat the Whites with the Red Wedge）（图20.06）中采用了一种更具体的至上主义语言变体。
+  claim_scope: basic_fact
+  accessed_date: null
+- evidence_id: evd-el-lissitzky-004
+  field: 评价与研究/定位
+  source_id: ch20-soviet-union
+  source_span: L274
+  original_quote: 此后的几年内，在利西茨基成功完成三个在海外举办的国家展览的设计指导工作后，他被业界公认为苏联最优秀的展览设计师。
+  claim_scope: basic_fact
+  accessed_date: null

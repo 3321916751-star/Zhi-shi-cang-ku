@@ -1,0 +1,39 @@
+# 证据表 · benin-bronze-casting
+# 生成：scripts/build_evidence.py（evidence_id / source_id / source_span / original_quote 不要手改）
+# 手填：field =「<字段组>/<项目>」，claim_scope = 五级之一
+# 空 field 或空 claim_scope 视为未登记，check_evidence.py 报 E。
+schema_version: 1
+kind: evidence-table
+ku_id: institutions/benin-bronze-casting.md
+ku_type: institution
+doc_id: ch07-cultural-encounters
+independence_group: book_ch07-cultural-encounters
+evidence:
+- evidence_id: evd-benin-bronze-casting-001
+  field: 创作过程/服务对象
+  source_id: ch07-cultural-encounters
+  source_span: L20
+  original_quote: 众多贝宁工匠的首要任务是为奥巴和他的扈从们制造工艺品。
+  claim_scope: basic_fact
+  accessed_date: null
+- evidence_id: evd-benin-bronze-casting-002
+  field: 评价与研究/技艺门类
+  source_id: ch07-cultural-encounters
+  source_span: L20
+  original_quote: 这些工匠被编入行会，贝宁也因为这些象牙雕工、木雕工、黄铜工、青铜铸工、织工、皮匠和绣工闻名于世。
+  claim_scope: basic_fact
+  accessed_date: null
+- evidence_id: evd-benin-bronze-casting-003
+  field: 创作过程/组织
+  source_id: ch07-cultural-encounters
+  source_span: L20
+  original_quote: 在伊瓦尔统治期间， 行会的居住和工作场所全都设在宫殿东侧的专门区域内。
+  claim_scope: basic_fact
+  accessed_date: null
+- evidence_id: evd-benin-bronze-casting-004
+  field: 创作过程/服务对象
+  source_id: ch07-cultural-encounters
+  source_span: L20
+  original_quote: 所有的工匠都为奥巴服务，制造出来的工艺品也归奥巴所有。
+  claim_scope: basic_fact
+  accessed_date: null

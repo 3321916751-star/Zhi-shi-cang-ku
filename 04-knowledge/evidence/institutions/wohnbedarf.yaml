@@ -1,0 +1,32 @@
+# 证据表 · wohnbedarf
+# 生成：scripts/build_evidence.py（evidence_id / source_id / source_span / original_quote 不要手改）
+# 手填：field =「<字段组>/<项目>」，claim_scope = 五级之一
+# 空 field 或空 claim_scope 视为未登记，check_evidence.py 报 E。
+schema_version: 1
+kind: evidence-table
+ku_id: institutions/wohnbedarf.md
+ku_type: institution
+doc_id: ch24-western-southern-europe
+independence_group: book_ch24-western-southern-europe
+evidence:
+- evidence_id: evd-wohnbedarf-001
+  field: 基本信息/成立
+  source_id: ch24-western-southern-europe
+  source_span: L458
+  original_quote: 1931年，当这家公司成立时，瑞士的家具市场仍被当时的风格所主导，鲜有公司倡导现代设计。
+  claim_scope: basic_fact
+  accessed_date: null
+- evidence_id: evd-wohnbedarf-002
+  field: 创作过程/门店
+  source_id: ch24-western-southern-europe
+  source_span: L458
+  original_quote: 公司主要的供应商是生产大量钢管家具的“十二月工厂”（Embru-Werke）和欧洲最古老的家具公司之一的“豪尔根-格拉鲁斯”（Horgen-Glarus），它主要供应木质桌椅。
+  claim_scope: basic_fact
+  accessed_date: null
+- evidence_id: evd-wohnbedarf-003
+  field: 创作过程/产品
+  source_id: ch24-western-southern-europe
+  source_span: L458
+  original_quote: 这家公司颇具特色的设计是“内置闪光灯”，一种便宜的可以发出间接灯光的落地灯。
+  claim_scope: basic_fact
+  accessed_date: null

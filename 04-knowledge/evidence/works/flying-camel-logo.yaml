@@ -1,0 +1,39 @@
+# 证据表 · flying-camel-logo
+# 生成：scripts/build_evidence.py（evidence_id / source_id / source_span / original_quote 不要手改）
+# 手填：field =「<字段组>/<项目>」，claim_scope = 五级之一
+# 空 field 或空 claim_scope 视为未登记，check_evidence.py 报 E。
+schema_version: 1
+kind: evidence-table
+ku_id: works/flying-camel-logo.md
+ku_type: work
+doc_id: ch32-middle-east
+independence_group: book_ch32-middle-east
+evidence:
+- evidence_id: evd-flying-camel-logo-001
+  field: 创作过程/标志
+  source_id: ch32-middle-east
+  source_span: L536
+  original_quote: 本次展会的标志是“飞行中的骆驼”（The Flying Camel），由阿里耶·埃尔-哈纳尼（Arieh El-Hanani）为1932年的黎凡特（Levant）展会（彩图64）而设计。
+  claim_scope: basic_fact
+  accessed_date: null
+- evidence_id: evd-flying-camel-logo-002
+  field: 创作过程/含义
+  source_id: ch32-middle-east
+  source_span: L536
+  original_quote: 该标志的含义是传统的沙漠文明翅膀飞向未来，着重强调这种精神动力。
+  claim_scope: basic_fact
+  accessed_date: null
+- evidence_id: evd-flying-camel-logo-003
+  field: 创作过程/重用
+  source_id: ch32-middle-east
+  source_span: L536
+  original_quote: “飞行中的骆驼”在1936年的黎凡特（Levant）展会上再次被使用，展会因阿拉伯人起义引起的罢工和政治抗议而前功尽弃。
+  claim_scope: basic_fact
+  accessed_date: null
+- evidence_id: evd-flying-camel-logo-004
+  field: 创作过程/原因
+  source_id: ch32-middle-east
+  source_span: L536
+  original_quote: 这次起义的原因有许多，包括1933年至1936年间犹太族移民潮的大量涌入、英国军队谋杀阿拉伯宗教领 导人事件以及普遍存在的贫困和失业现象。
+  claim_scope: basic_fact
+  accessed_date: null

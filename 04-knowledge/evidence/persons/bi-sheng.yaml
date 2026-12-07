@@ -1,0 +1,25 @@
+# 证据表 · bi-sheng
+# 生成：scripts/build_evidence.py（evidence_id / source_id / source_span / original_quote 不要手改）
+# 手填：field =「<字段组>/<项目>」，claim_scope = 五级之一
+# 空 field 或空 claim_scope 视为未登记，check_evidence.py 报 E。
+schema_version: 1
+kind: evidence-table
+ku_id: persons/bi-sheng.md
+ku_type: person
+doc_id: ch05-asia-africa-americas
+independence_group: book_ch05-asia-africa-americas
+evidence:
+- evidence_id: evd-bi-sheng-001
+  field: 作品/论断：发明活字
+  source_id: ch05-asia-africa-americas
+  source_span: L93
+  original_quote: 宋代的科学家和官员沈括（1031—1095年）在其1088年出版的《梦溪笔谈》手稿中记载了毕昇（990—1051年）在1045年左右发明的活字印刷术，这项技术早早领先于欧洲的古腾堡。
+  claim_scope: basic_fact
+  accessed_date: null
+- evidence_id: evd-bi-sheng-002
+  field: 职业与生平履历/发明
+  source_id: ch05-asia-africa-americas
+  source_span: L95
+  original_quote: 毕昇原为印刷的雕版工，他发现雕版费时费力，仅能使用一次，新书就需要雕新版，从而启发了他发明了活字版印刷的方法。
+  claim_scope: basic_fact
+  accessed_date: null

@@ -1,0 +1,32 @@
+# 证据表 · society-and-economy-atlas
+# 生成：scripts/build_evidence.py（evidence_id / source_id / source_span / original_quote 不要手改）
+# 手填：field =「<字段组>/<项目>」，claim_scope = 五级之一
+# 空 field 或空 claim_scope 视为未登记，check_evidence.py 报 E。
+schema_version: 1
+kind: evidence-table
+ku_id: publications/society-and-economy-atlas.md
+ku_type: publication
+doc_id: ch25-central-eastern-europe
+independence_group: book_ch25-central-eastern-europe
+evidence:
+- evidence_id: evd-society-and-economy-atlas-001
+  field: 基本信息/出版
+  source_id: ch25-central-eastern-europe
+  source_span: L523
+  original_quote: 1930年出版了《阿特拉斯的社会与经济》（Society and Economy Atlas），与此同时，在维也纳被称为图形统计的方法获得了广泛的认可（图25.19）。
+  claim_scope: basic_fact
+  accessed_date: null
+- evidence_id: evd-society-and-economy-atlas-002
+  field: 创作过程/内容
+  source_id: ch25-central-eastern-europe
+  source_span: L523
+  original_quote: 该图集由100张图片图表和30张文本表组成，它是一个与人口、贸易、技术、劳动和其他社会现象有关的历史和当代事实的视觉百科全书。
+  claim_scope: basic_fact
+  accessed_date: null
+- evidence_id: evd-society-and-economy-atlas-003
+  field: 创作过程/后续
+  source_id: ch25-central-eastern-europe
+  source_span: L525
+  original_quote: 在1934年，当纽拉特与苏联建立一个同形像研究所后，他和马里·瑞德麦斯特以及其他几个人包括吉尔德·安茨都移居到了荷兰，他们建立了一个协会，称为推进维也纳方法的世界馆， 最后在1935年改名为排版图或同形像教育国际体系。
+  claim_scope: basic_fact
+  accessed_date: null

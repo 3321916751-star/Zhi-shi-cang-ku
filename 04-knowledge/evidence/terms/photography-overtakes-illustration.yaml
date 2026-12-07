@@ -1,0 +1,32 @@
+# 证据表 · photography-overtakes-illustration
+# 生成：scripts/build_evidence.py（evidence_id / source_id / source_span / original_quote 不要手改）
+# 手填：field =「<字段组>/<项目>」，claim_scope = 五级之一
+# 空 field 或空 claim_scope 视为未登记，check_evidence.py 报 E。
+schema_version: 1
+kind: evidence-table
+ku_id: terms/photography-overtakes-illustration.md
+ku_type: term
+doc_id: ch28-united-states
+independence_group: book_ch28-united-states
+evidence:
+- evidence_id: evd-photography-overtakes-illustration-001
+  field: 创作过程/早期
+  source_id: ch28-united-states
+  source_span: L854
+  original_quote: 在整个20世纪20年代，摄影的翘楚也很难断言摄影优于插画。
+  claim_scope: basic_fact
+  accessed_date: null
+- evidence_id: evd-photography-overtakes-illustration-002
+  field: 创作过程/飞跃
+  source_id: ch28-united-states
+  source_span: L854
+  original_quote: 到了20世纪30年初，摄影开始超越插画。
+  claim_scope: basic_fact
+  accessed_date: null
+- evidence_id: evd-photography-overtakes-illustration-003
+  field: 创作过程/飞跃
+  source_id: ch28-united-states
+  source_span: L854
+  original_quote: 1927年7月只有5%的杂志广告使用照片，而到了1935年这个数字飞跃到了90%，因而导致了广告插图的消亡。
+  claim_scope: basic_fact
+  accessed_date: null

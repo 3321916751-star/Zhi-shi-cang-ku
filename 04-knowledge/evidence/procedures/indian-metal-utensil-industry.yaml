@@ -1,0 +1,39 @@
+# 证据表 · indian-metal-utensil-industry
+# 生成：scripts/build_evidence.py（evidence_id / source_id / source_span / original_quote 不要手改）
+# 手填：field =「<字段组>/<项目>」，claim_scope = 五级之一
+# 空 field 或空 claim_scope 视为未登记，check_evidence.py 报 E。
+schema_version: 1
+kind: evidence-table
+ku_id: procedures/indian-metal-utensil-industry.md
+ku_type: procedure
+doc_id: ch34-asia-india-burma
+independence_group: book_ch34-asia-india-burma
+evidence:
+- evidence_id: evd-indian-metal-utensil-industry-001
+  field: 创作过程/需求
+  source_id: ch34-asia-india-burma
+  source_span: L23
+  original_quote: 对厨具的需要支持了黄铜、铜器以及钟铜合金（译者注：这是一种以3份或4份铜搭配1份锡制成的专门用来生产铜钟的合金）工业，当餐具、工具及机器配件之类金属产品的需求量提高后，城市及近郊涌现了众多生产此类产品的小型厂家。
+  claim_scope: basic_fact
+  accessed_date: null
+- evidence_id: evd-indian-metal-utensil-industry-002
+  field: 创作过程/厂家
+  source_id: ch34-asia-india-burma
+  source_span: L23
+  original_quote: 城市里的家具工业也吸引了曾为乡村市场生产传统家具的木匠们。
+  claim_scope: basic_fact
+  accessed_date: null
+- evidence_id: evd-indian-metal-utensil-industry-003
+  field: 创作过程/家具
+  source_id: ch34-asia-india-burma
+  source_span: L23
+  original_quote: 他们为不断增加的城市客户创造新的设计，其中有许多受到了英国风格的影响。
+  claim_scope: basic_fact
+  accessed_date: null
+- evidence_id: evd-indian-metal-utensil-industry-004
+  field: 创作过程/机械
+  source_id: ch34-asia-india-burma
+  source_span: L23
+  original_quote: 这些小型的乡村家具作坊规模渐渐增大，其中一些开始引入有限的机械来辅助生产。
+  claim_scope: basic_fact
+  accessed_date: null

@@ -1,0 +1,39 @@
+# 证据表 · industrial-rationalization-concept
+# 生成：scripts/build_evidence.py（evidence_id / source_id / source_span / original_quote 不要手改）
+# 手填：field =「<字段组>/<项目>」，claim_scope = 五级之一
+# 空 field 或空 claim_scope 视为未登记，check_evidence.py 报 E。
+schema_version: 1
+kind: evidence-table
+ku_id: terms/industrial-rationalization-concept.md
+ku_type: term
+doc_id: ch36-asia-japan
+independence_group: book_ch36-asia-japan
+evidence:
+- evidence_id: evd-industrial-rationalization-concept-001
+  field: 创作过程/促进委员会
+  source_id: ch36-asia-japan
+  source_span: L47
+  original_quote: 1926年，商工部成立了国内产品促进委员会，意在由国外进口转向国家自产以减少贸易赤字。
+  claim_scope: basic_fact
+  accessed_date: null
+- evidence_id: evd-industrial-rationalization-concept-002
+  field: 创作过程/评议委员会
+  source_id: ch36-asia-japan
+  source_span: L47
+  original_quote: 同年，吉野信次推进了商工部评议委员会的成立，希望这一机构能长远看待日本经济问题并为商工部提出建设性意见。
+  claim_scope: basic_fact
+  accessed_date: null
+- evidence_id: evd-industrial-rationalization-concept-003
+  field: 创作过程/合理化
+  source_id: ch36-asia-japan
+  source_span: L47
+  original_quote: 该委员会建设性地为日本工业引进了工业合理化的概念。
+  claim_scope: basic_fact
+  accessed_date: null
+- evidence_id: evd-industrial-rationalization-concept-004
+  field: 创作过程/来源
+  source_id: ch36-asia-japan
+  source_span: L47
+  original_quote: 这个概念来自美国弗雷德里克·温斯洛·泰勒和亨利·福特的高效战略以及德国信托和卡耐尔公司改良工业效率的主张。
+  claim_scope: basic_fact
+  accessed_date: null

@@ -1,0 +1,53 @@
+# 证据表 · blacksmith-import-substitution
+# 生成：scripts/build_evidence.py（evidence_id / source_id / source_span / original_quote 不要手改）
+# 手填：field =「<字段组>/<项目>」，claim_scope = 五级之一
+# 空 field 或空 claim_scope 视为未登记，check_evidence.py 报 E。
+schema_version: 1
+kind: evidence-table
+ku_id: procedures/blacksmith-import-substitution.md
+ku_type: procedure
+doc_id: ch33-africa
+independence_group: book_ch33-africa
+evidence:
+- evidence_id: evd-blacksmith-import-substitution-001
+  field: 创作过程/传统
+  source_id: ch33-africa
+  source_span: L72
+  original_quote: 按照传统工艺做法，锅和工具类的铁器生产包含铁矿石的冶炼工艺，两者都是锻铁贸易的一部分。
+  claim_scope: basic_fact
+  accessed_date: null
+- evidence_id: evd-blacksmith-import-substitution-002
+  field: 创作过程/鼓风炉
+  source_id: ch33-africa
+  source_span: L72
+  original_quote: 鼓风炉的尺寸取决于矿石的熔炼量，加热炉受不 同类型的风箱控制，这些风箱用木棍或木框和山羊皮制成。
+  claim_scope: basic_fact
+  accessed_date: null
+- evidence_id: evd-blacksmith-import-substitution-003
+  field: 创作过程/进口替代
+  source_id: ch33-africa
+  source_span: L72
+  original_quote: 随着铁条和铁器械的进口量的增加，铁匠开始使用进口铁条或熔炼废弃的铁轨等其他类型的废旧金属，如旧汽车等，所以冶炼的需要明显减少了。
+  claim_scope: basic_fact
+  accessed_date: null
+- evidence_id: evd-blacksmith-import-substitution-004
+  field: 创作过程/竞争
+  source_id: ch33-africa
+  source_span: L81
+  original_quote: 铁匠也需要面对与国外进口锄头的激烈竞争。
+  claim_scope: basic_fact
+  accessed_date: null
+- evidence_id: evd-blacksmith-import-substitution-005
+  field: 创作过程/零件
+  source_id: ch33-africa
+  source_span: L81
+  original_quote: 一些人开始转向新的途径以增加收入，即为汽车和织布机加工零部件。
+  claim_scope: basic_fact
+  accessed_date: null
+- evidence_id: evd-blacksmith-import-substitution-006
+  field: 创作过程/车身
+  source_id: ch33-africa
+  source_span: L81
+  original_quote: 他引用了一个生产车间的转型案例，该车间的生产范围由锄头与犁转向了货车与卡车的车身。
+  claim_scope: basic_fact
+  accessed_date: null

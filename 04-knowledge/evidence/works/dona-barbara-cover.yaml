@@ -1,0 +1,25 @@
+# 证据表 · dona-barbara-cover
+# 生成：scripts/build_evidence.py（evidence_id / source_id / source_span / original_quote 不要手改）
+# 手填：field =「<字段组>/<项目>」，claim_scope = 五级之一
+# 空 field 或空 claim_scope 视为未登记，check_evidence.py 报 E。
+schema_version: 1
+kind: evidence-table
+ku_id: works/dona-barbara-cover.md
+ku_type: work
+doc_id: ch30-latin-america-south
+independence_group: book_ch30-latin-america-south
+evidence:
+- evidence_id: evd-dona-barbara-cover-001
+  field: 创作过程/冲突
+  source_id: ch30-latin-america-south
+  source_span: L426
+  original_quote: 里奥罗·奥拉马斯为加列戈斯经典小说《芭芭拉夫人》（Doña Bárbara, 1929）设计的封面，通过各种抽象元素的碰撞，来表现现代文明与严酷环境中委内瑞拉农村平原之间的冲突。
+  claim_scope: basic_fact
+  accessed_date: null
+- evidence_id: evd-dona-barbara-cover-002
+  field: 创作过程/规避
+  source_id: ch30-latin-america-south
+  source_span: L426
+  original_quote: 他为编辑精英出版社创作的其他书籍封面也避免了描述性的常规设计，更偏向于抽象或半抽象的设计。
+  claim_scope: basic_fact
+  accessed_date: null

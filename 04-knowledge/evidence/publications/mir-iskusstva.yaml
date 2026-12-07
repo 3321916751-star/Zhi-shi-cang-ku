@@ -1,0 +1,39 @@
+# 证据表 · mir-iskusstva
+# 生成：scripts/build_evidence.py（evidence_id / source_id / source_span / original_quote 不要手改）
+# 手填：field =「<字段组>/<项目>」，claim_scope = 五级之一
+# 空 field 或空 claim_scope 视为未登记，check_evidence.py 报 E。
+schema_version: 1
+kind: evidence-table
+ku_id: publications/mir-iskusstva.md
+ku_type: publication
+doc_id: ch12-art-nouveau
+independence_group: book_ch12-art-nouveau
+evidence:
+- evidence_id: evd-mir-iskusstva-001
+  field: 题名/中文名
+  source_id: ch12-art-nouveau
+  source_span: L592
+  original_quote: 萨瓦·马蒙托夫和台尼舍娃公主都是一份发行于1898年的新艺术杂志《世界艺术》（Mir Iskusstva）的最初赞助者，该杂志是由一个采用相同名字的艺术家团体发行的。
+  claim_scope: basic_fact
+  accessed_date: null
+- evidence_id: evd-mir-iskusstva-002
+  field: 基本信息/创办人
+  source_id: ch12-art-nouveau
+  source_span: L592
+  original_quote: 以亚历山大·贝诺斯（Alexander Benois, 1870—1960年）和谢尔盖·佳吉列夫（Sergei Diaghilev, 1872—1929年）为首的杂志创办人的抱负是消除美术和应用艺术的边界，推动一种俄罗斯式的为艺术而艺术。
+  claim_scope: basic_fact
+  accessed_date: null
+- evidence_id: evd-mir-iskusstva-003
+  field: 创作过程/内容
+  source_id: ch12-art-nouveau
+  source_span: L592
+  original_quote: 虽然杂志发表了马蒙托夫和台尼舍娃所推动的有关于斯拉夫复兴方面的文章，它也支持欧洲的新艺术，如象征主义、高更、塞尚和新艺术艺术家的作品。
+  claim_scope: basic_fact
+  accessed_date: null
+- evidence_id: evd-mir-iskusstva-004
+  field: 创作过程/视觉风格
+  source_id: ch12-art-nouveau
+  source_span: L592
+  original_quote: 它的视觉风格凭借的是18世纪的书籍艺术风格，以纤细的装饰和优雅的字体为特色。
+  claim_scope: basic_fact
+  accessed_date: null

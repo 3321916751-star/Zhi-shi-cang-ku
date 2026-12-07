@@ -1,0 +1,18 @@
+# 证据表 · huang-chu-jiu-jintan
+# 生成：scripts/build_evidence.py（evidence_id / source_id / source_span / original_quote 不要手改）
+# 手填：field =「<字段组>/<项目>」，claim_scope = 五级之一
+# 空 field 或空 claim_scope 视为未登记，check_evidence.py 报 E。
+schema_version: 1
+kind: evidence-table
+ku_id: persons/huang-chu-jiu-jintan.md
+ku_type: person
+doc_id: ch35-asia-china-siam
+independence_group: book_ch35-asia-china-siam
+evidence:
+- evidence_id: evd-huang-chu-jiu-jintan-001
+  field: 创作过程/模仿
+  source_id: ch35-asia-china-siam
+  source_span: L191
+  original_quote: 杭穉英工作室为中法大药房绘制的海报是受黄楚九（Huang Chiuju）的委托，作为中国医药界的先驱，其制药厂内最主要的药品是模仿日本“金丹”（Jintan）或称“仁丹”（Humane Elixir）所制的，在20世纪初，“金丹”是在中国宣传最为广泛的一种药品，舍曼·科克伦指出，“金丹”最初是在全国各地的广告牌上推广的，产品商标描绘的男性胸像留着八字胡、戴着海军帽，是十分典型的中国人形象，这种以简单的代表性图像设计商标的方式正符合了广告的第一准则，即创造一个简单易记的图形。
+  claim_scope: basic_fact
+  accessed_date: null

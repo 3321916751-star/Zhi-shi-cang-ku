@@ -1,0 +1,46 @@
+# 证据表 · worldbackwards
+# 生成：scripts/build_evidence.py（evidence_id / source_id / source_span / original_quote 不要手改）
+# 手填：field =「<字段组>/<项目>」，claim_scope = 五级之一
+# 空 field 或空 claim_scope 视为未登记，check_evidence.py 报 E。
+schema_version: 1
+kind: evidence-table
+ku_id: publications/worldbackwards.md
+ku_type: publication
+doc_id: ch18-avant-garde
+independence_group: book_ch18-avant-garde
+evidence:
+- evidence_id: evd-worldbackwards-001
+  field: 基本信息/出版
+  source_id: ch18-avant-garde
+  source_span: L502
+  original_quote: 未来主义者对原始主义的兴趣，克鲁乔内赫和赫列勃尼科夫在1912年出版的诗集《世界各地》（Worldbackwards）体现得尤为明显，书中插图来自不同的艺术家。
+  claim_scope: basic_fact
+  accessed_date: null
+- evidence_id: evd-worldbackwards-002
+  field: 创作过程/技法
+  source_id: ch18-avant-garde
+  source_span: L502
+  original_quote: 克鲁乔内赫希望他的设计能破坏一本精心制作的书的思想。
+  claim_scope: basic_fact
+  accessed_date: null
+- evidence_id: evd-worldbackwards-003
+  field: 创作过程/技法
+  source_id: ch18-avant-garde
+  source_span: L502
+  original_quote: 用手写的诗与那些用橡皮图章、模板复制的诗，及土豆切割相间。
+  claim_scope: basic_fact
+  accessed_date: null
+- evidence_id: evd-worldbackwards-004
+  field: 创作过程/技法
+  source_id: ch18-avant-garde
+  source_span: L502
+  original_quote: 每个封面都有纳塔莉亚·贡查诺娃设计的，黑色、绿色的叶形图案，或是在手写字母上方的表面上贴上了金纸（图18.17）。
+  claim_scope: basic_fact
+  accessed_date: null
+- evidence_id: evd-worldbackwards-005
+  field: 创作过程/材料
+  source_id: ch18-avant-garde
+  source_span: L502
+  original_quote: 除了橡皮图章和模板，克鲁乔内赫使用了两种不同类型和重量的纸张，一种是更轻更薄的橡皮图章纸张；另一种是石版画中所使用的更重更黑的纸张。
+  claim_scope: basic_fact
+  accessed_date: null

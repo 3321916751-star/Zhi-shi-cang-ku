@@ -1,0 +1,32 @@
+# 证据表 · brazil-illustrated-magazines
+# 生成：scripts/build_evidence.py（evidence_id / source_id / source_span / original_quote 不要手改）
+# 手填：field =「<字段组>/<项目>」，claim_scope = 五级之一
+# 空 field 或空 claim_scope 视为未登记，check_evidence.py 报 E。
+schema_version: 1
+kind: evidence-table
+ku_id: terms/brazil-illustrated-magazines.md
+ku_type: term
+doc_id: ch29-latin-america-caribbean
+independence_group: book_ch29-latin-america-caribbean
+evidence:
+- evidence_id: evd-brazil-illustrated-magazines-001
+  field: 创作过程/历史
+  source_id: ch29-latin-america-caribbean
+  source_span: L583
+  original_quote: 画报杂志在巴西有着很长的历史，并且随着都市化人群的增长，巴西杂志也和拉丁美洲的其他地方联系在一起。
+  claim_scope: basic_fact
+  accessed_date: null
+- evidence_id: evd-brazil-illustrated-magazines-002
+  field: 创作过程/刊物
+  source_id: ch29-latin-america-caribbean
+  source_span: L583
+  original_quote: 在19世纪后期，主要的杂志有1879年由意大利漫画家昂格洛·阿戈斯蒂尼（Ângelo Agostini）在里约创办的《画报评论》（Revista Illustrada）和亨利克·弗洛伊斯（Henrique Fleuiss）（见第15章）在圣保罗发行的《画报周刊》（Semana Illustrada）。
+  claim_scope: basic_fact
+  accessed_date: null
+- evidence_id: evd-brazil-illustrated-magazines-003
+  field: 创作过程/影响
+  source_id: ch29-latin-america-caribbean
+  source_span: L583
+  original_quote: 在这个时期的杂志均深受法国排版和漫画风格的影响。
+  claim_scope: basic_fact
+  accessed_date: null

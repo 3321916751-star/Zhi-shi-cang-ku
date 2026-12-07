@@ -1,0 +1,32 @@
+# 证据表 · aunt-jemima-stereotype
+# 生成：scripts/build_evidence.py（evidence_id / source_id / source_span / original_quote 不要手改）
+# 手填：field =「<字段组>/<项目>」，claim_scope = 五级之一
+# 空 field 或空 claim_scope 视为未登记，check_evidence.py 报 E。
+schema_version: 1
+kind: evidence-table
+ku_id: works/aunt-jemima-stereotype.md
+ku_type: work
+doc_id: ch28-united-states
+independence_group: book_ch28-united-states
+evidence:
+- evidence_id: evd-aunt-jemima-stereotype-001
+  field: 创作过程/白人
+  source_id: ch28-united-states
+  source_span: L888
+  original_quote: 当时商标的形象都是白人，除非种族形象能有助于体现产品的某种特别品质（见第17章）。
+  claim_scope: basic_fact
+  accessed_date: null
+- evidence_id: evd-aunt-jemima-stereotype-002
+  field: 创作过程/杰迈玛
+  source_id: ch28-united-states
+  source_span: L888
+  original_quote: R.T.戴维斯磨坊&制造公司（R.T.Davis）采用了他们称为“杰迈玛阿姨”的黑人厨师形象作为他们的煎饼面粉的商标。
+  claim_scope: basic_fact
+  accessed_date: null
+- evidence_id: evd-aunt-jemima-stereotype-003
+  field: 创作过程/刻板
+  source_id: ch28-united-states
+  source_span: L888
+  original_quote: 这个形象从1890年左右开始经历了多次修改，直到1917年左右被重新绘制，“杰迈玛阿姨”有着标志性的闪亮的白色牙齿，一直是一个不讨人喜欢的刻板形象。
+  claim_scope: basic_fact
+  accessed_date: null

@@ -1,0 +1,33 @@
+# 证据表 · theo-van-doesburg
+# 生成：scripts/build_evidence.py（evidence_id / source_id / source_span / original_quote 不要手改）
+# 手填：field =「<字段组>/<项目>」，claim_scope = 五级之一
+# 空 field 或空 claim_scope 视为未登记，check_evidence.py 报 E。
+schema_version: 1
+kind: evidence-table
+ku_id: persons/theo-van-doesburg.md
+ku_type: person
+doc_id: ch21-weimar-germany
+independence_group: book_ch21-weimar-germany
+evidence:
+- evidence_id: evd-theo-van-doesburg-001
+  field: 基本信息/生卒
+  source_id: ch21-weimar-germany
+  source_span: L97
+  original_quote: 凡·杜斯伯格既是风格派的创始人，也是 德国构成派的核心成员，他同时还在《机械》（Mécano）杂志中表明了自己达达主义者的身份，这本杂志在1922年至1923年间出版了四期。
+  claim_scope: basic_fact
+  accessed_date: null
+- evidence_id: evd-theo-van-doesburg-002
+  field: 评价与研究/风格
+  source_id: ch21-weimar-germany
+  source_span: L97
+  original_quote: 凡·杜斯伯格的版式设计总是明显地表现出秩序与童趣的混合性，正如在封面设计中，他总是能够利用直线型的框架分割标题中的字母，以此寻找到二者的平衡点。
+  claim_scope: basic_fact
+  accessed_date: null
+- evidence_id: evd-theo-van-doesburg-003
+  field: 创作过程/工作室
+  source_id: ch21-weimar-germany
+  source_span: L517
+  original_quote: 1900—1992）、库尔特·施维特斯以及安东·斯坦科夫斯基（Anton Stankowski, 1906—1998），1924年，深受构成主义与风格派影响的画家布肖茨与肯尼斯一起，创办了德国第一个现代图像设计工作室“广告构造”（WERBEBAU），它坐落于德国鲁尔地区的一座工业小镇波鸿境内，其服务对象遍及重工业的各个类别，尤以生产各类金属零部件的波鸿矿业和铸铁制造协会（Bochum
+    Association for Mining and Cast Iron Manufacture）为最。
+  claim_scope: basic_fact
+  accessed_date: null

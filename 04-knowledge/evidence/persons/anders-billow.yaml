@@ -1,0 +1,39 @@
+# 证据表 · anders-billow
+# 生成：scripts/build_evidence.py（evidence_id / source_id / source_span / original_quote 不要手改）
+# 手填：field =「<字段组>/<项目>」，claim_scope = 五级之一
+# 空 field 或空 claim_scope 视为未登记，check_evidence.py 报 E。
+schema_version: 1
+kind: evidence-table
+ku_id: persons/anders-billow.md
+ku_type: person
+doc_id: ch26-scandinavia
+independence_group: book_ch26-scandinavia
+evidence:
+- evidence_id: evd-anders-billow-001
+  field: 基本信息/身份
+  source_id: ch26-scandinavia
+  source_span: L335
+  original_quote: 深受这次展览的影响，在他为北欧凹版印刷厂（Nordisk Rotogravyr）设计书籍时便采用了功能主义风格。
+  claim_scope: basic_fact
+  accessed_date: null
+- evidence_id: evd-anders-billow-002
+  field: 创作过程/转向
+  source_id: ch26-scandinavia
+  source_span: L335
+  original_quote: 之后德国的莫霍利-纳吉（Moholy-Nagy）声称图片是新的故事讲述方式。
+  claim_scope: basic_fact
+  accessed_date: null
+- evidence_id: evd-anders-billow-003
+  field: 创作过程/转向
+  source_id: ch26-scandinavia
+  source_span: L335
+  original_quote: 比罗开始专注于设计书籍及图片类杂志。
+  claim_scope: basic_fact
+  accessed_date: null
+- evidence_id: evd-anders-billow-004
+  field: 创作过程/成果
+  source_id: ch26-scandinavia
+  source_span: L335
+  original_quote: 比罗为瑞典旅游俱乐部设计的出版物收到广泛欢迎，这代表了功能主义对传统主义斗争的一次胜利，然而还是有很多书籍设计师致力于传统风格。
+  claim_scope: basic_fact
+  accessed_date: null

@@ -1,0 +1,25 @@
+# 证据表 · cesca-chair
+# 生成：scripts/build_evidence.py（evidence_id / source_id / source_span / original_quote 不要手改）
+# 手填：field =「<字段组>/<项目>」，claim_scope = 五级之一
+# 空 field 或空 claim_scope 视为未登记，check_evidence.py 报 E。
+schema_version: 1
+kind: evidence-table
+ku_id: works/cesca-chair.md
+ku_type: work
+doc_id: ch21-weimar-germany
+independence_group: book_ch21-weimar-germany
+evidence:
+- evidence_id: evd-cesca-chair-001
+  field: 基本信息/设计者
+  source_id: ch21-weimar-germany
+  source_span: L422
+  original_quote: 1928年，马塞尔·布劳耶设计了具有个人视觉风格的悬臂结构，也就是“西斯卡椅”（the Cesca chair），它与斯坦或米斯的设计都不相同，仅在结构部分使用钢管制成，同时以黑色木材制成靠背及椅面，藤条则是紧绷于框架上的。
+  claim_scope: basic_fact
+  accessed_date: null
+- evidence_id: evd-cesca-chair-002
+  field: 评价与研究/定位
+  source_id: ch21-weimar-germany
+  source_span: L422
+  original_quote: 它们展示了布劳耶所坚信的“无风格”现代居室形式，以此避免“用户任何先入为主的观念”。
+  claim_scope: basic_fact
+  accessed_date: null

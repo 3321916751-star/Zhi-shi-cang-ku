@@ -1,0 +1,32 @@
+# 证据表 · lewitt-him
+# 生成：scripts/build_evidence.py（evidence_id / source_id / source_span / original_quote 不要手改）
+# 手填：field =「<字段组>/<项目>」，claim_scope = 五级之一
+# 空 field 或空 claim_scope 视为未登记，check_evidence.py 报 E。
+schema_version: 1
+kind: evidence-table
+ku_id: institutions/lewitt-him.md
+ku_type: institution
+doc_id: ch25-central-eastern-europe
+independence_group: book_ch25-central-eastern-europe
+evidence:
+- evidence_id: evd-lewitt-him-001
+  field: 基本信息/成立
+  source_id: ch25-central-eastern-europe
+  source_span: L397
+  original_quote: 1933年，扬·莱维特（Jan Lewitt）和耶瑟·赫姆（Jerzy Him，英国定居时改名为George Him）合作形成了莱维特-赫姆，以幽默的方式制作海报和广告，他们于1937年搬到伦敦，在那里他们的低调机智与英国的感性更为合拍。
+  claim_scope: basic_fact
+  accessed_date: null
+- evidence_id: evd-lewitt-him-002
+  field: 创作过程/风格
+  source_id: ch25-central-eastern-europe
+  source_span: L397
+  original_quote: 斯特凡·诺布林（Stefan Norblin, 1892—1939），是一名画家、插画家和图形艺术家，在德国和比利时学习时，他发展了一种现实主义风格，因为20世纪20年代中期，当局喜欢用一系列的海报，以促进旅游业。
+  claim_scope: basic_fact
+  accessed_date: null
+- evidence_id: evd-lewitt-him-003
+  field: 创作过程/相关
+  source_id: ch25-central-eastern-europe
+  source_span: L407
+  original_quote: 西亚的矿工、来自沃维奇身着民族服装的男人和女人，以及来自扎科帕内身着传统服装的登山者（图25.13）。
+  claim_scope: basic_fact
+  accessed_date: null

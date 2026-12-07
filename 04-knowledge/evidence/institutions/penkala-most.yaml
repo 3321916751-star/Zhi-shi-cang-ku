@@ -1,0 +1,39 @@
+# 证据表 · penkala-most
+# 生成：scripts/build_evidence.py（evidence_id / source_id / source_span / original_quote 不要手改）
+# 手填：field =「<字段组>/<项目>」，claim_scope = 五级之一
+# 空 field 或空 claim_scope 视为未登记，check_evidence.py 报 E。
+schema_version: 1
+kind: evidence-table
+ku_id: institutions/penkala-most.md
+ku_type: institution
+doc_id: ch25-central-eastern-europe
+independence_group: book_ch25-central-eastern-europe
+evidence:
+- evidence_id: evd-penkala-most-001
+  field: 基本信息/性质
+  source_id: ch25-central-eastern-europe
+  source_span: L692
+  original_quote: 克罗地亚没有强大的工业文化，但萨格勒布仍然是爱德华·潘卡拉（Eduard Penkala, 1871—1922）的家园，他在1906年发明了第一台机械铅笔，并在次年发明了第一台固体墨水笔。
+  claim_scope: basic_fact
+  accessed_date: null
+- evidence_id: evd-penkala-most-002
+  field: 创作过程/产品
+  source_id: ch25-central-eastern-europe
+  source_span: L692
+  original_quote: 他和一名助手迅速组建了盆卡拉-莫斯特公司（Penkala-Moster），并成立了一家工厂，生产“自动铅笔”，然后制作钢笔。
+  claim_scope: basic_fact
+  accessed_date: null
+- evidence_id: evd-penkala-most-003
+  field: 创作过程/商标
+  source_id: ch25-central-eastern-europe
+  source_span: L703
+  original_quote: 后面有一个机械铅笔，这个标志由发明家自己设计，由其兄长妻子嘉德维嘉·玛德福斯卡（Jadviga Matkovska）绘制（图25.23）。
+  claim_scope: basic_fact
+  accessed_date: null
+- evidence_id: evd-penkala-most-004
+  field: 评价与研究/定位
+  source_id: ch25-central-eastern-europe
+  source_span: L703
+  original_quote: 该商标后来被重新设计并广泛应用于公司的广告和促销产品中。
+  claim_scope: basic_fact
+  accessed_date: null

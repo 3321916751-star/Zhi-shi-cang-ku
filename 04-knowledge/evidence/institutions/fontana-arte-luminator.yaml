@@ -1,0 +1,39 @@
+# 证据表 · fontana-arte-luminator
+# 生成：scripts/build_evidence.py（evidence_id / source_id / source_span / original_quote 不要手改）
+# 手填：field =「<字段组>/<项目>」，claim_scope = 五级之一
+# 空 field 或空 claim_scope 视为未登记，check_evidence.py 报 E。
+schema_version: 1
+kind: evidence-table
+ku_id: institutions/fontana-arte-luminator.md
+ku_type: institution
+doc_id: ch27-italy-germany-ussr-portugal
+independence_group: book_ch27-italy-germany-ussr-portugal
+evidence:
+- evidence_id: evd-fontana-arte-luminator-001
+  field: 基本信息/性质
+  source_id: ch27-italy-germany-ussr-portugal
+  source_span: L165
+  original_quote: 20世纪30年代初期，庞蒂帮助创建了冯特纳·爱德（Fontana Arte）公司， 虽然最初它主要生产家具和玻璃器皿，但后来逐渐精于设计生产灯具。
+  claim_scope: basic_fact
+  accessed_date: null
+- evidence_id: evd-fontana-arte-luminator-002
+  field: 创作过程/艺术总监
+  source_id: ch27-italy-germany-ussr-portugal
+  source_span: L165
+  original_quote: 奇萨担任了冯特纳·爱德公司的艺术总监，负责了许多灯具的设计。
+  claim_scope: basic_fact
+  accessed_date: null
+- evidence_id: evd-fontana-arte-luminator-003
+  field: 创作过程/发光体
+  source_id: ch27-italy-germany-ussr-portugal
+  source_span: L165
+  original_quote: 1933年他设计的“发光体”（Luminator）落地灯，是意大利第一件真正大批量生产的现代产品。
+  claim_scope: basic_fact
+  accessed_date: null
+- evidence_id: evd-fontana-arte-luminator-004
+  field: 创作过程/发光体
+  source_id: ch27-italy-germany-ussr-portugal
+  source_span: L165
+  original_quote: 它直接将灯光投射到天花板上，基座上的抛光金属管优雅地扩大为漏斗形，将光源包裹在里面。
+  claim_scope: basic_fact
+  accessed_date: null

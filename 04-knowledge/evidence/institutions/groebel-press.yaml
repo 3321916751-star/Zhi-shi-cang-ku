@@ -1,0 +1,25 @@
+# 证据表 · groebel-press
+# 生成：scripts/build_evidence.py（evidence_id / source_id / source_span / original_quote 不要手改）
+# 手填：field =「<字段组>/<项目>」，claim_scope = 五级之一
+# 空 field 或空 claim_scope 视为未登记，check_evidence.py 报 E。
+schema_version: 1
+kind: evidence-table
+ku_id: institutions/groebel-press.md
+ku_type: institution
+doc_id: ch29-latin-america-caribbean
+independence_group: book_ch29-latin-america-caribbean
+evidence:
+- evidence_id: evd-groebel-press-001
+  field: 创作过程/历史
+  source_id: ch29-latin-america-caribbean
+  source_span: L551
+  original_quote: 其中历史最长的一家印刷商是由亨利克·格罗贝尔（Henrique Gröbel）于1887年创办的。
+  claim_scope: basic_fact
+  accessed_date: null
+- evidence_id: evd-groebel-press-002
+  field: 创作过程/印制
+  source_id: ch29-latin-america-caribbean
+  source_span: L551
+  original_quote: 它曾印制了20世纪20年代最有趣的画报《少女》（A Garoa）。
+  claim_scope: basic_fact
+  accessed_date: null

@@ -1,0 +1,39 @@
+# 证据表 · edward-penfield
+# 生成：scripts/build_evidence.py（evidence_id / source_id / source_span / original_quote 不要手改）
+# 手填：field =「<字段组>/<项目>」，claim_scope = 五级之一
+# 空 field 或空 claim_scope 视为未登记，check_evidence.py 报 E。
+schema_version: 1
+kind: evidence-table
+ku_id: persons/edward-penfield.md
+ku_type: person
+doc_id: ch13-united-states
+independence_group: book_ch13-united-states
+evidence:
+- evidence_id: evd-edward-penfield-001
+  field: 题名/中文名
+  source_id: ch13-united-states
+  source_span: L912
+  original_quote: 他们把这一任务交给爱德华·潘菲尔德（Edward Penfield, 1866—1925年），此人曾在艺术学生联盟学习绘画，而后在1881至1901年之间成为几种哈珀刊物的艺术总监（图13.25）。
+  claim_scope: basic_fact
+  accessed_date: null
+- evidence_id: evd-edward-penfield-002
+  field: 创作过程/风格
+  source_id: ch13-united-states
+  source_span: L914
+  original_quote: 较之于谢雷刻画的那些无忧无虑的妇女，潘菲尔德为哈珀描绘的女性是保守的。
+  claim_scope: basic_fact
+  accessed_date: null
+- evidence_id: evd-edward-penfield-003
+  field: 创作过程/影响
+  source_id: ch13-united-states
+  source_span: L914
+  original_quote: 在哈珀的引领之下，其他一些月刊也纷纷开始按规律定制招贴，如《斯克里布纳》《利平科特》（Lippincott）以及《世纪》。
+  claim_scope: basic_fact
+  accessed_date: null
+- evidence_id: evd-edward-penfield-004
+  field: 评价与研究/定位
+  source_id: ch13-united-states
+  source_span: L914
+  original_quote: 当然，哈珀首创了每月都聘用同一位设计师的观念。
+  claim_scope: source_claim
+  accessed_date: null

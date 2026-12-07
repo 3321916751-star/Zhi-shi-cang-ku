@@ -1,0 +1,26 @@
+# 证据表 · estridentistas-legacy
+# 生成：scripts/build_evidence.py（evidence_id / source_id / source_span / original_quote 不要手改）
+# 手填：field =「<字段组>/<项目>」，claim_scope = 五级之一
+# 空 field 或空 claim_scope 视为未登记，check_evidence.py 报 E。
+schema_version: 1
+kind: evidence-table
+ku_id: terms/estridentistas-legacy.md
+ku_type: term
+doc_id: ch29-latin-america-caribbean
+independence_group: book_ch29-latin-america-caribbean
+evidence:
+- evidence_id: evd-estridentistas-legacy-001
+  field: 创作过程/两方面
+  source_id: ch29-latin-america-caribbean
+  source_span: L362
+  original_quote: 现在回过头来看，Estridentista 出版物在两方面产生了影响。
+  claim_scope: basic_fact
+  accessed_date: null
+- evidence_id: evd-estridentistas-legacy-002
+  field: 创作过程/视觉
+  source_id: ch29-latin-america-caribbean
+  source_span: L362
+  original_quote: 其一，它们对前卫视觉观念的整合，影响了20世纪30年代其他墨西哥设计师的创作，特别是加布里埃尔·费尔南德斯·莱德斯马和弗朗西斯科·迪亚斯·德·莱昂，他们采取类似的手法为公共教育部设计了目录和展览公告；其二，门迪兹和阿尔瓦·德·拉·加农为《地平线》和其他几本由该出版社出版的书籍所创作的政治木刻版画封面和插图，预示了始于20世纪30年代，艺术家们在流行平面工作室（Taller
+    de Gráfica Popular）所创造的风格强烈的木刻版画图形。
+  claim_scope: basic_fact
+  accessed_date: null

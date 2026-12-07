@@ -1,0 +1,25 @@
+# 证据表 · mexican-railway-fnm
+# 生成：scripts/build_evidence.py（evidence_id / source_id / source_span / original_quote 不要手改）
+# 手填：field =「<字段组>/<项目>」，claim_scope = 五级之一
+# 空 field 或空 claim_scope 视为未登记，check_evidence.py 报 E。
+schema_version: 1
+kind: evidence-table
+ku_id: institutions/mexican-railway-fnm.md
+ku_type: institution
+doc_id: ch29-latin-america-caribbean
+independence_group: book_ch29-latin-america-caribbean
+evidence:
+- evidence_id: evd-mexican-railway-fnm-001
+  field: 基本信息/协助
+  source_id: ch29-latin-america-caribbean
+  source_span: L172
+  original_quote: 迪亚斯在一个由“科学家”（científicos）或知识分子组成的理事会的协助下执政，他们为迪亚斯提供了经济、社会规划及政策方面的建议。
+  claim_scope: basic_fact
+  accessed_date: null
+- evidence_id: evd-mexican-railway-fnm-002
+  field: 创作过程/建设
+  source_id: ch29-latin-america-caribbean
+  source_span: L172
+  original_quote: 通过现代化的港口、引入电信通信以及1909年将不同的铁路线合并成一家统一的国营公司——墨西哥国家铁路（Ferrocarriles Nacionales de México，FNM），迪亚斯逐步完成了墨西哥基础设施的建设。
+  claim_scope: basic_fact
+  accessed_date: null

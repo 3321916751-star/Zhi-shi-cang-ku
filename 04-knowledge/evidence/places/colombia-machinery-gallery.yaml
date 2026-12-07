@@ -1,0 +1,39 @@
+# 证据表 · colombia-machinery-gallery
+# 生成：scripts/build_evidence.py（evidence_id / source_id / source_span / original_quote 不要手改）
+# 手填：field =「<字段组>/<项目>」，claim_scope = 五级之一
+# 空 field 或空 claim_scope 视为未登记，check_evidence.py 报 E。
+schema_version: 1
+kind: evidence-table
+ku_id: places/colombia-machinery-gallery.md
+ku_type: place
+doc_id: ch30-latin-america-south
+independence_group: book_ch30-latin-america-south
+evidence:
+- evidence_id: evd-colombia-machinery-gallery-001
+  field: 创作过程/两馆
+  source_id: ch30-latin-america-south
+  source_span: L340
+  original_quote: 为了工业和农业博览会，委员会建造了两个展馆，一个专门用于展出工业产品，另一个则用于机械设备。
+  claim_scope: basic_fact
+  accessed_date: null
+- evidence_id: evd-colombia-machinery-gallery-002
+  field: 创作过程/仿照
+  source_id: ch30-latin-america-south
+  source_span: L340
+  original_quote: 后者无疑仿照了1889年巴黎世博会中杜特尔特(Duter)与康泰明(Contamin)的“机器展廊”（Galerie des Machines）。
+  claim_scope: basic_fact
+  accessed_date: null
+- evidence_id: evd-colombia-machinery-gallery-003
+  field: 创作过程/建筑师
+  source_id: ch30-latin-america-south
+  source_span: L340
+  original_quote: 工业馆的首席建筑师是马里亚诺·桑斯（Mariano Sanz de Sanatmaría, 1857—1915），他还设计过市政剧院（Municipal Theater），一个折中了欧洲各种风格元素的风格拼凑的作品，此类建筑在当时的哥伦比亚建筑中颇为典型。
+  claim_scope: basic_fact
+  accessed_date: null
+- evidence_id: evd-colombia-machinery-gallery-004
+  field: 创作过程/风格
+  source_id: ch30-latin-america-south
+  source_span: L340
+  original_quote: 它回溯借鉴的主要是新艺术风格，而不是向前展望现代。
+  claim_scope: basic_fact
+  accessed_date: null

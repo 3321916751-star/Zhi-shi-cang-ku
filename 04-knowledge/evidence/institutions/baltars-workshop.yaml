@@ -1,0 +1,25 @@
+# 证据表 · baltars-workshop
+# 生成：scripts/build_evidence.py（evidence_id / source_id / source_span / original_quote 不要手改）
+# 手填：field =「<字段组>/<项目>」，claim_scope = 五级之一
+# 空 field 或空 claim_scope 视为未登记，check_evidence.py 报 E。
+schema_version: 1
+kind: evidence-table
+ku_id: institutions/baltars-workshop.md
+ku_type: institution
+doc_id: ch25-central-eastern-europe
+independence_group: book_ch25-central-eastern-europe
+evidence:
+- evidence_id: evd-baltars-workshop-001
+  field: 基本信息/成立
+  source_id: ch25-central-eastern-europe
+  source_span: L785
+  original_quote: 1924年，三位艺术家罗斯·苏塔（Romans Suta, 1896—1944）、他的妻子亚历山大·贝尔科娃（Aleksandra Belcova, 1892—1981）和西吉斯蒙德·维贝格斯（Sigismunds Vidbergs, 1890—1970）创建了瓷器车间Baltars，用来生产和销售日常使用的现代陶瓷物品。
+  claim_scope: basic_fact
+  accessed_date: null
+- evidence_id: evd-baltars-workshop-002
+  field: 创作过程/设计
+  source_id: ch25-central-eastern-europe
+  source_span: L785
+  original_quote: 他们和苏联的茶具部分受前卫的至上主义设计启发，部分受原住民文化设计的启发，他们和其他艺术家制作了现代主义风格民俗主题的盘子，但到了1928年，由于经济困难，工厂不得不关闭。
+  claim_scope: basic_fact
+  accessed_date: null

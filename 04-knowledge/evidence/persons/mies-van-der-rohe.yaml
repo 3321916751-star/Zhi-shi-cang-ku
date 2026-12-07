@@ -1,0 +1,32 @@
+# 证据表 · mies-van-der-rohe
+# 生成：scripts/build_evidence.py（evidence_id / source_id / source_span / original_quote 不要手改）
+# 手填：field =「<字段组>/<项目>」，claim_scope = 五级之一
+# 空 field 或空 claim_scope 视为未登记，check_evidence.py 报 E。
+schema_version: 1
+kind: evidence-table
+ku_id: persons/mies-van-der-rohe.md
+ku_type: person
+doc_id: ch21-weimar-germany
+independence_group: book_ch21-weimar-germany
+evidence:
+- evidence_id: evd-mies-van-der-rohe-001
+  field: 基本信息/身份
+  source_id: ch21-weimar-germany
+  source_span: L353
+  original_quote: 建筑师米斯·凡·德·罗（Mies van der Rohe, 1886—1969）取代了迈耶的位置，在学校发展的最后阶段，他将研究的重心转移到了建筑的方向，家具、金属和壁画工作室被整合为独立的室内设计学院，自1932年起，室内建筑师丽丽·莱许（Lilly Reich, 1885—1947）掌管着这个部门，同时她还是纺织工作室的主管。
+  claim_scope: basic_fact
+  accessed_date: null
+- evidence_id: evd-mies-van-der-rohe-002
+  field: 创作过程/举措
+  source_id: ch21-weimar-germany
+  source_span: L355
+  original_quote: 米斯将学校划分为两个主要的发展领域：建筑与室内设计。
+  claim_scope: basic_fact
+  accessed_date: null
+- evidence_id: evd-mies-van-der-rohe-003
+  field: 评价与研究/结局
+  source_id: ch21-weimar-germany
+  source_span: L355
+  original_quote: 在1932年年末，已经包含有众多纳粹党人的德绍议会关闭了包豪斯，米斯将学校搬到了柏林一间空置的电话工厂里，1933年8月，他不得不关闭了学校。
+  claim_scope: basic_fact
+  accessed_date: null

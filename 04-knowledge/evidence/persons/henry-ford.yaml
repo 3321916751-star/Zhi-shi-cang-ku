@@ -1,0 +1,46 @@
+# 证据表 · henry-ford
+# 生成：scripts/build_evidence.py（evidence_id / source_id / source_span / original_quote 不要手改）
+# 手填：field =「<字段组>/<项目>」，claim_scope = 五级之一
+# 空 field 或空 claim_scope 视为未登记，check_evidence.py 报 E。
+schema_version: 1
+kind: evidence-table
+ku_id: persons/henry-ford.md
+ku_type: person
+doc_id: ch17-modern-design
+independence_group: book_ch17-modern-design
+evidence:
+- evidence_id: evd-henry-ford-001
+  field: 题名/中文名
+  source_id: ch17-modern-design
+  source_span: L108
+  original_quote: 亨利·福特（Henry Ford, 1863—1947年），一个在1896年制作出了四轮机动车的自行车机械师，一直保持独立并最终发展出机械化流水线作业模式，为汽车制造业做出了重大的贡献。
+  claim_scope: basic_fact
+  accessed_date: null
+- evidence_id: evd-henry-ford-002
+  field: 创作过程/Model A
+  source_id: ch17-modern-design
+  source_span: L108
+  original_quote: 最初，福特采用从外部供应商定购零部件的劳动密集型作业方式生产了他的第一台汽车，“Model A”型汽车。
+  claim_scope: basic_fact
+  accessed_date: null
+- evidence_id: evd-henry-ford-003
+  field: 创作过程/Model T
+  source_id: ch17-modern-design
+  source_span: L110
+  original_quote: 1908年，福特制造了最便宜的车，“Model T”型汽车。
+  claim_scope: basic_fact
+  accessed_date: null
+- evidence_id: evd-henry-ford-004
+  field: 创作过程/工厂
+  source_id: ch17-modern-design
+  source_span: L110
+  original_quote: 1910年，福特在密歇根的高地公园开了一家新的工厂，在这里Model T型汽车以每十秒一台的速度进行生产。
+  claim_scope: basic_fact
+  accessed_date: null
+- evidence_id: evd-henry-ford-005
+  field: 创作过程/造型
+  source_id: ch17-modern-design
+  source_span: L121
+  original_quote: 之后很多年里，福特一直拒绝改变造型同时拒绝其他的风格，而是牢牢把握黑色。
+  claim_scope: basic_fact
+  accessed_date: null

@@ -1,0 +1,4940 @@
+doc_id: ch34-asia-india-burma
+generated_by: scripts/scan_candidates.py
+rule: 词形信号只用于召回；type_hint 不构成类型判断，见 decisions.yaml
+counts:
+  candidates: 317
+candidates:
+- name: 抵制英国货运动
+  name_en: ''
+  names_in_text:
+  - 抵制英国货运动
+  type_hint: term
+  hint_by:
+  - 引号内术语
+  segments:
+  - c34.s01.p01
+  - c34.s04.p03
+  - c34.s04.p04
+  - c34.s04.p06
+  - c34.s04.p07
+  - c34.s05.p03
+  - c34.s07.p03
+  - c34.s08.p08
+  - c34.s09.p05
+  - c34.s11.p03
+  - c34.s16.p01
+  lines:
+  - 9
+  - 45
+  - 47
+  - 51
+  - 53
+  - 61
+  - 111
+  - 137
+  - 155
+  - 185
+  - 302
+  sample_sentence: 在20世纪之初，印度的工业化进程面临着无数的可能性，在抵抗英国的殖民统治时，他们缺乏资金和人力，尤其缺乏大批量产品的销售市场。
+  mentions: 15
+  status: candidate
+  figures: []
+- name: 印度工业
+  name_en: ''
+  names_in_text:
+  - 印度工业
+  type_hint: procedure
+  hint_by:
+  - 词尾「工业」
+  segments:
+  - c34.s08.p01
+  - c34.s08.p04
+  - c34.s08.p07
+  - c34.s08.p09
+  - c34.s09.p03
+  - c34.s09.p09
+  - c34.s16.p01
+  lines:
+  - 123
+  - 129
+  - 135
+  - 139
+  - 151
+  - 163
+  - 302
+  sample_sentence: 自1899年到1905年间，柯曾爵士（Lord Curzon）担任印度总督，他视自己为印度工业化的推动者，1905年，他创建了工商部（Department of
+  mentions: 7
+  status: candidate
+  figures: []
+- name: 《卡利安的珍宝》
+  name_en: ''
+  names_in_text:
+  - 《卡利安的珍宝》
+  type_hint: publication
+  hint_by:
+  - 书名号
+  segments:
+  - c34.s12.p03
+  lines:
+  - 254
+  sample_sentence: 巴伯拉·佩因特在1924年绘制的《卡利安的珍宝》（Kalyan Khajina）是最早的电影海报之一，它采用了拉维·瓦尔马的审美观念，佩因特不仅是一名电影导演，
+  mentions: 2
+  status: candidate
+  figures: []
+- name: 东南亚地区
+  name_en: ''
+  names_in_text:
+  - 东南亚地区
+  type_hint: place
+  hint_by:
+  - 地名后缀「地区」
+  segments:
+  - c34.s01.p03
+  lines:
+  - 13
+  sample_sentence: 无论怎样，并非仅是西方国家在东南亚地区及中国香港销售他们的产品，对于日本和中国内地商品而言，这里也是一个巨大的市场。
+  mentions: 2
+  status: candidate
+  figures: []
+- name: 众多工业
+  name_en: ''
+  names_in_text:
+  - 众多工业
+  type_hint: procedure
+  hint_by:
+  - 词尾「工业」
+  segments:
+  - c34.s08.p09
+  - c34.s09.p05
+  lines:
+  - 139
+  - 155
+  sample_sentence: 有相当多的人反对莫利爵士废除马德拉斯工业部的决定，随后，英国的殖民统治在一定程度上走回了原路。
+  mentions: 2
+  status: candidate
+  figures: []
+- name: 印刷技术
+  name_en: ''
+  names_in_text:
+  - 印刷技术
+  type_hint: procedure
+  hint_by:
+  - 词尾「技术」
+  segments:
+  - c34.s12.p02
+  - c34.s14.p05
+  lines:
+  - 252
+  - 292
+  sample_sentence: 早期的电影广告包括绘画横幅、剪贴画以及海报，在将要上映电影的城镇村庄中，这些印制的广告单被放置在饰有公牛的车辆上四处散发。
+  mentions: 2
+  status: candidate
+  figures: []
+- name: 印度手工业
+  name_en: ''
+  names_in_text:
+  - 印度手工业
+  type_hint: procedure
+  hint_by:
+  - 词尾「工业」
+  segments:
+  - c34.s05.p02
+  - c34.s05.p08
+  lines:
+  - 59
+  - 71
+  sample_sentence: 为了加快孟加拉棉纺织工业的发展，哈弗尔于1902年开始推广飞梭织布机，1733年，英国人约翰·凯（John Kay, 1704—1779）发明了这款机器，由此也
+  mentions: 2
+  status: candidate
+  figures: []
+- name: 声电影公司
+  name_en: Wadia Movietone
+  names_in_text:
+  - 声电影公司
+  - Wadia Movietone
+  - Sagar Movitone Productions
+  type_hint: person
+  hint_by:
+  - 中文名+括号英文名
+  segments:
+  - c34.s12.p01
+  - c34.s12.p06
+  lines:
+  - 250
+  - 267
+  sample_sentence: 第一幅电影广告是1896年在《印度时代周刊》上为推广“电影放映机”而刊登的，仅于数月之前法国人卢米埃尔兄弟才在巴黎介绍过它。
+  mentions: 2
+  status: candidate
+  figures: []
+- name: 巴拉拉姆
+  name_en: S. Balaram
+  names_in_text:
+  - 巴拉拉姆
+  - S. Balaram
+  - S.Balaram
+  type_hint: term
+  hint_by:
+  - 中文名+括号英文名
+  segments:
+  - c34.s07.p06
+  - c34.s16.p01
+  lines:
+  - 117
+  - 302
+  sample_sentence: 正如设计学者 S. 巴拉拉姆（S. Balaram）所示，甘地为他身边的事物赋予了新意，印度土布就这样具有了象征性的意义。
+  mentions: 2
+  status: candidate
+  figures: []
+- name: 本土手工业
+  name_en: ''
+  names_in_text:
+  - 本土手工业
+  type_hint: procedure
+  hint_by:
+  - 词尾「工业」
+  segments:
+  - c34.s03.p01
+  - c34.s09.p01
+  lines:
+  - 19
+  - 147
+  sample_sentence: 英国行使其帝国权力的一种方式就是在印度市场上广泛地销售其工业产品。
+  mentions: 2
+  status: candidate
+  figures: []
+- name: 自治
+  name_en: ''
+  names_in_text:
+  - 自治
+  type_hint: term
+  hint_by:
+  - 引号内术语
+  segments:
+  - c34.s01.p01
+  - c34.s07.p03
+  lines:
+  - 9
+  - 111
+  sample_sentence: 在20世纪之初，印度的工业化进程面临着无数的可能性，在抵抗英国的殖民统治时，他们缺乏资金和人力，尤其缺乏大批量产品的销售市场。
+  mentions: 2
+  status: candidate
+  figures: []
+- name: Hindu
+  name_en: ''
+  names_in_text:
+  - Hindu
+  type_hint: term
+  hint_by:
+  - 引号内术语
+  segments:
+  - c34.s17.p11
+  lines:
+  - 377
+  sample_sentence: 'Chatterton, Alfred. Industrial Evolution in India. Madras: The “Hindu” Office, 1'
+  mentions: 1
+  status: candidate
+  figures: []
+- name: Indian
+  name_en: ''
+  names_in_text:
+  - Indian
+  type_hint: term
+  hint_by:
+  - 引号内术语
+  segments:
+  - c34.s16.p03
+  lines:
+  - 306
+  sample_sentence: 有关于印度平面设计的信息来源于以下资料：克里斯托弗·平尼（Christopher Pinney）是研究印度印刷文化的专家，他撰写了大量极具价值的专著与论文，其中
+  mentions: 1
+  status: candidate
+  figures: []
+- name: The Dawn
+  name_en: ''
+  names_in_text:
+  - The Dawn
+  type_hint: term
+  hint_by:
+  - 引号内术语
+  segments:
+  - c34.s19.p08
+  lines:
+  - 694
+  sample_sentence: 'Unfolding of an Engagement: “The Dawn” on Science, Technical Education and Indus'
+  mentions: 1
+  status: candidate
+  figures: []
+- name: “机械工业城
+  name_en: ''
+  names_in_text:
+  - “机械工业城
+  type_hint: term
+  hint_by:
+  - 引号内术语
+  segments:
+  - c34.s05.p06
+  lines:
+  - 67
+  sample_sentence: 这段友谊的另一个结果便表现在库马拉斯瓦米出版于1909年的著作《印度工匠》（The Indian Craftsman）中，阿什比为此书撰写了前言，文中投射于印度
+  mentions: 1
+  status: candidate
+  figures: []
+- name: 《E.B.哈弗尔的东方主义》
+  name_en: ''
+  names_in_text:
+  - 《E.B.哈弗尔的东方主义》
+  type_hint: publication
+  hint_by:
+  - 书名号
+  segments:
+  - c34.s16.p01
+  lines:
+  - 302
+  sample_sentence: 由印度学者撰写的有关于印度工业化经济历史的材料数量极多，其中包括D.R.甘吉尔（D.R.Gadgil）的《近代印度工业变革，1860—1939》（The Ind
+  mentions: 1
+  status: candidate
+  figures: []
+- name: 《“天神的照片”：印度的图像印刷及政治斗争》
+  name_en: ''
+  names_in_text:
+  - 《“天神的照片”：印度的图像印刷及政治斗争》
+  type_hint: publication
+  hint_by:
+  - 书名号
+  segments:
+  - c34.s16.p03
+  lines:
+  - 306
+  sample_sentence: 有关于印度平面设计的信息来源于以下资料：克里斯托弗·平尼（Christopher Pinney）是研究印度印刷文化的专家，他撰写了大量极具价值的专著与论文，其中
+  mentions: 1
+  status: candidate
+  figures: []
+- name: 《“抵制英国货运动”在孟加拉，1903—1908》
+  name_en: ''
+  names_in_text:
+  - 《“抵制英国货运动”在孟加拉，1903—1908》
+  type_hint: publication
+  hint_by:
+  - 书名号
+  segments:
+  - c34.s16.p01
+  lines:
+  - 302
+  sample_sentence: 由印度学者撰写的有关于印度工业化经济历史的材料数量极多，其中包括D.R.甘吉尔（D.R.Gadgil）的《近代印度工业变革，1860—1939》（The Ind
+  mentions: 1
+  status: candidate
+  figures: []
+- name: 《一部印度历史的史诗，1757—1950：从投降到反抗，从独立到责任》
+  name_en: ''
+  names_in_text:
+  - 《一部印度历史的史诗，1757—1950：从投降到反抗，从独立到责任》
+  type_hint: publication
+  hint_by:
+  - 书名号
+  segments:
+  - c34.s16.p03
+  lines:
+  - 306
+  sample_sentence: 有关于印度平面设计的信息来源于以下资料：克里斯托弗·平尼（Christopher Pinney）是研究印度印刷文化的专家，他撰写了大量极具价值的专著与论文，其中
+  mentions: 1
+  status: candidate
+  figures: []
+- name: 《中医：中国及东南亚的消费文化》
+  name_en: ''
+  names_in_text:
+  - 《中医：中国及东南亚的消费文化》
+  type_hint: publication
+  hint_by:
+  - 书名号
+  segments:
+  - c34.s16.p05
+  lines:
+  - 310
+  sample_sentence: Packaging）在药品包装设计方面提供了有用的资料；舍曼·科克伦（Sherman Cochran）的专著《中医：中国及东南亚的消费文化》（Chinese M
+  mentions: 1
+  status: candidate
+  figures: []
+- name: 《为王公而制：印度贵族的设计日记》
+  name_en: ''
+  names_in_text:
+  - 《为王公而制：印度贵族的设计日记》
+  type_hint: publication
+  hint_by:
+  - 书名号
+  segments:
+  - c34.s16.p01
+  lines:
+  - 302
+  sample_sentence: 由印度学者撰写的有关于印度工业化经济历史的材料数量极多，其中包括D.R.甘吉尔（D.R.Gadgil）的《近代印度工业变革，1860—1939》（The Ind
+  mentions: 1
+  status: candidate
+  figures: []
+- name: 《南华早报》
+  name_en: ''
+  names_in_text:
+  - 《南华早报》
+  type_hint: publication
+  hint_by:
+  - 书名号
+  segments:
+  - c34.s14.p04
+  lines:
+  - 290
+  sample_sentence: 香港制造能力的进步还表现在了平面设计的发展中，它不仅被用于制作新工业产品的广告与包装，还广泛地应用在中国香港生产的众多药品上。
+  mentions: 1
+  status: candidate
+  figures: []
+- name: 《卡利安》
+  name_en: ''
+  names_in_text:
+  - 《卡利安》
+  type_hint: publication
+  hint_by:
+  - 书名号
+  segments:
+  - c34.s10.p04
+  lines:
+  - 177
+  sample_sentence: 在印刷历史学家B.S.肯萨凡（B.S.Kesavan）的计算中，20世纪初期有超过500种报纸期刊付梓，其中由孟加拉人拉玛南达·查特吉(Ramananda Ch
+  mentions: 1
+  status: candidate
+  figures: []
+- name: 《印刷的权利：流行出版物和殖民社会中的政治语言及文化，1778—1905》
+  name_en: ''
+  names_in_text:
+  - 《印刷的权利：流行出版物和殖民社会中的政治语言及文化，1778—1905》
+  type_hint: publication
+  hint_by:
+  - 书名号
+  segments:
+  - c34.s16.p03
+  lines:
+  - 306
+  sample_sentence: 有关于印度平面设计的信息来源于以下资料：克里斯托弗·平尼（Christopher Pinney）是研究印度印刷文化的专家，他撰写了大量极具价值的专著与论文，其中
+  mentions: 1
+  status: candidate
+  figures: []
+- name: 《印度之艺术基础与工业复兴》
+  name_en: ''
+  names_in_text:
+  - 《印度之艺术基础与工业复兴》
+  type_hint: publication
+  hint_by:
+  - 书名号
+  segments:
+  - c34.s05.p03
+  lines:
+  - 61
+  sample_sentence: 出于健康原因，哈弗尔在1906年回到了英国，却并未就此停止推广及撰写印度的艺术。
+  mentions: 1
+  status: candidate
+  figures: []
+- name: 《印度周报》
+  name_en: ''
+  names_in_text:
+  - 《印度周报》
+  type_hint: publication
+  hint_by:
+  - 书名号
+  segments:
+  - c34.s10.p04
+  lines:
+  - 177
+  sample_sentence: 在印刷历史学家B.S.肯萨凡（B.S.Kesavan）的计算中，20世纪初期有超过500种报纸期刊付梓，其中由孟加拉人拉玛南达·查特吉(Ramananda Ch
+  mentions: 1
+  status: candidate
+  figures: []
+- name: 《印度工业进化》
+  name_en: ''
+  names_in_text:
+  - 《印度工业进化》
+  type_hint: publication
+  hint_by:
+  - 书名号
+  segments:
+  - c34.s08.p07
+  lines:
+  - 135
+  sample_sentence: 1912年，他在马德拉斯出版了一本名为《印度工业进化》（Industrial Evolution in India）的论文集，其有关于手工技术乃工业化之基础的信
+  mentions: 1
+  status: candidate
+  figures: []
+- name: 《印度工匠》
+  name_en: ''
+  names_in_text:
+  - 《印度工匠》
+  type_hint: publication
+  hint_by:
+  - 书名号
+  segments:
+  - c34.s05.p06
+  lines:
+  - 67
+  sample_sentence: 这段友谊的另一个结果便表现在库马拉斯瓦米出版于1909年的著作《印度工匠》（The Indian Craftsman）中，阿什比为此书撰写了前言，文中投射于印度
+  mentions: 1
+  status: candidate
+  figures: []
+- name: 《印度时代周刊》
+  name_en: ''
+  names_in_text:
+  - 《印度时代周刊》
+  type_hint: publication
+  hint_by:
+  - 书名号
+  segments:
+  - c34.s12.p01
+  lines:
+  - 250
+  sample_sentence: 第一幅电影广告是1896年在《印度时代周刊》上为推广“电影放映机”而刊登的，仅于数月之前法国人卢米埃尔兄弟才在巴黎介绍过它。
+  mentions: 1
+  status: candidate
+  figures: []
+- name: 《印度时报周刊版》
+  name_en: ''
+  names_in_text:
+  - 《印度时报周刊版》
+  type_hint: publication
+  hint_by:
+  - 书名号
+  segments:
+  - c34.s10.p04
+  lines:
+  - 177
+  sample_sentence: 在印刷历史学家B.S.肯萨凡（B.S.Kesavan）的计算中，20世纪初期有超过500种报纸期刊付梓，其中由孟加拉人拉玛南达·查特吉(Ramananda Ch
+  mentions: 1
+  status: candidate
+  figures: []
+- name: 《印度电影：印度电影的视觉文化》
+  name_en: ''
+  names_in_text:
+  - 《印度电影：印度电影的视觉文化》
+  type_hint: publication
+  hint_by:
+  - 书名号
+  segments:
+  - c34.s16.p03
+  lines:
+  - 306
+  sample_sentence: 有关于印度平面设计的信息来源于以下资料：克里斯托弗·平尼（Christopher Pinney）是研究印度印刷文化的专家，他撰写了大量极具价值的专著与论文，其中
+  mentions: 1
+  status: candidate
+  figures: []
+- name: 《印度的企业与工业，1800—1947》
+  name_en: ''
+  names_in_text:
+  - 《印度的企业与工业，1800—1947》
+  type_hint: publication
+  hint_by:
+  - 书名号
+  segments:
+  - c34.s16.p01
+  lines:
+  - 302
+  sample_sentence: 由印度学者撰写的有关于印度工业化经济历史的材料数量极多，其中包括D.R.甘吉尔（D.R.Gadgil）的《近代印度工业变革，1860—1939》（The Ind
+  mentions: 1
+  status: candidate
+  figures: []
+- name: 《印度的工业化：私人企业的增长与冲突，1914—1947》
+  name_en: ''
+  names_in_text:
+  - 《印度的工业化：私人企业的增长与冲突，1914—1947》
+  type_hint: publication
+  hint_by:
+  - 书名号
+  segments:
+  - c34.s16.p01
+  lines:
+  - 302
+  sample_sentence: 由印度学者撰写的有关于印度工业化经济历史的材料数量极多，其中包括D.R.甘吉尔（D.R.Gadgil）的《近代印度工业变革，1860—1939》（The Ind
+  mentions: 1
+  status: candidate
+  figures: []
+- name: 《印度的工业变革》
+  name_en: ''
+  names_in_text:
+  - 《印度的工业变革》
+  type_hint: publication
+  hint_by:
+  - 书名号
+  segments:
+  - c34.s16.p01
+  lines:
+  - 302
+  sample_sentence: 由印度学者撰写的有关于印度工业化经济历史的材料数量极多，其中包括D.R.甘吉尔（D.R.Gadgil）的《近代印度工业变革，1860—1939》（The Ind
+  mentions: 1
+  status: candidate
+  figures: []
+- name: 《印度的工匠与艺术以及“抵制英国货运动”》
+  name_en: ''
+  names_in_text:
+  - 《印度的工匠与艺术以及“抵制英国货运动”》
+  type_hint: publication
+  hint_by:
+  - 书名号
+  segments:
+  - c34.s16.p01
+  lines:
+  - 302
+  sample_sentence: 由印度学者撰写的有关于印度工业化经济历史的材料数量极多，其中包括D.R.甘吉尔（D.R.Gadgil）的《近代印度工业变革，1860—1939》（The Ind
+  mentions: 1
+  status: candidate
+  figures: []
+- name: 《印度的经济发展》
+  name_en: ''
+  names_in_text:
+  - 《印度的经济发展》
+  type_hint: publication
+  hint_by:
+  - 书名号
+  segments:
+  - c34.s16.p01
+  lines:
+  - 302
+  sample_sentence: 由印度学者撰写的有关于印度工业化经济历史的材料数量极多，其中包括D.R.甘吉尔（D.R.Gadgil）的《近代印度工业变革，1860—1939》（The Ind
+  mentions: 1
+  status: candidate
+  figures: []
+- name: 《印度的经济史》
+  name_en: ''
+  names_in_text:
+  - 《印度的经济史》
+  type_hint: publication
+  hint_by:
+  - 书名号
+  segments:
+  - c34.s04.p02
+  lines:
+  - 43
+  sample_sentence: 印度仅有很少的资金来资助大型企业，这里最富有的贵族即便在英国的统治下，也保持着奢侈的生活方式，因此，他们对工业化的发展提不起任何兴趣。
+  mentions: 1
+  status: candidate
+  figures: []
+- name: 《印度经济发展状态》
+  name_en: ''
+  names_in_text:
+  - 《印度经济发展状态》
+  type_hint: publication
+  hint_by:
+  - 书名号
+  segments:
+  - c34.s08.p11
+  lines:
+  - 143
+  sample_sentence: 在一本1929年出版的著作《印度经济发展状态》（The Economic Development of India）中，英国经济学家维拉·安斯蒂（Vera An
+  mentions: 1
+  status: candidate
+  figures: []
+- name: 《印度经济政策与发展研究（1848—1939）》
+  name_en: ''
+  names_in_text:
+  - 《印度经济政策与发展研究（1848—1939）》
+  type_hint: publication
+  hint_by:
+  - 书名号
+  segments:
+  - c34.s16.p01
+  lines:
+  - 302
+  sample_sentence: 由印度学者撰写的有关于印度工业化经济历史的材料数量极多，其中包括D.R.甘吉尔（D.R.Gadgil）的《近代印度工业变革，1860—1939》（The Ind
+  mentions: 1
+  status: candidate
+  figures: []
+- name: 《印度艺术与工业复兴的基础》
+  name_en: ''
+  names_in_text:
+  - 《印度艺术与工业复兴的基础》
+  type_hint: publication
+  hint_by:
+  - 书名号
+  segments:
+  - c34.s16.p01
+  lines:
+  - 302
+  sample_sentence: 由印度学者撰写的有关于印度工业化经济历史的材料数量极多，其中包括D.R.甘吉尔（D.R.Gadgil）的《近代印度工业变革，1860—1939》（The Ind
+  mentions: 1
+  status: candidate
+  figures: []
+- name: 《印度装饰》
+  name_en: ''
+  names_in_text:
+  - 《印度装饰》
+  type_hint: publication
+  hint_by:
+  - 书名号
+  segments:
+  - c34.s16.p02
+  lines:
+  - 304
+  sample_sentence: Wood）等人编著的维多利亚及阿尔伯特博物馆装饰艺术运动展目录《装饰艺术运动1910—1939》（Art Deco 1910—1939）中撰写了一篇名为《印度装
+  mentions: 1
+  status: candidate
+  figures: []
+- name: 《印度：历史的莱拉，印度现当代油画拍卖，绘画与平面艺术》
+  name_en: ''
+  names_in_text:
+  - 《印度：历史的莱拉，印度现当代油画拍卖，绘画与平面艺术》
+  type_hint: publication
+  hint_by:
+  - 书名号
+  segments:
+  - c34.s16.p03
+  lines:
+  - 306
+  sample_sentence: 有关于印度平面设计的信息来源于以下资料：克里斯托弗·平尼（Christopher Pinney）是研究印度印刷文化的专家，他撰写了大量极具价值的专著与论文，其中
+  mentions: 1
+  status: candidate
+  figures: []
+- name: 《历史的节日：印度的美国广播公司——艺术、书籍与电影》
+  name_en: ''
+  names_in_text:
+  - 《历史的节日：印度的美国广播公司——艺术、书籍与电影》
+  type_hint: publication
+  hint_by:
+  - 书名号
+  segments:
+  - c34.s16.p03
+  lines:
+  - 306
+  sample_sentence: 有关于印度平面设计的信息来源于以下资料：克里斯托弗·平尼（Christopher Pinney）是研究印度印刷文化的专家，他撰写了大量极具价值的专著与论文，其中
+  mentions: 1
+  status: candidate
+  figures: []
+- name: 《哈里什昌德拉国王》
+  name_en: ''
+  names_in_text:
+  - 《哈里什昌德拉国王》
+  type_hint: publication
+  hint_by:
+  - 书名号
+  segments:
+  - c34.s12.p01
+  lines:
+  - 250
+  sample_sentence: 第一幅电影广告是1896年在《印度时代周刊》上为推广“电影放映机”而刊登的，仅于数月之前法国人卢米埃尔兄弟才在巴黎介绍过它。
+  mentions: 1
+  status: candidate
+  figures: []
+- name: 《客户与非利士人：英属印度的艺术与国家，1773—1947》
+  name_en: ''
+  names_in_text:
+  - 《客户与非利士人：英属印度的艺术与国家，1773—1947》
+  type_hint: publication
+  hint_by:
+  - 书名号
+  segments:
+  - c34.s16.p03
+  lines:
+  - 306
+  sample_sentence: 有关于印度平面设计的信息来源于以下资料：克里斯托弗·平尼（Christopher Pinney）是研究印度印刷文化的专家，他撰写了大量极具价值的专著与论文，其中
+  mentions: 1
+  status: candidate
+  figures: []
+- name: 《市场上的天神，印度日历艺术的经济》
+  name_en: ''
+  names_in_text:
+  - 《市场上的天神，印度日历艺术的经济》
+  type_hint: publication
+  hint_by:
+  - 书名号
+  segments:
+  - c34.s16.p03
+  lines:
+  - 306
+  sample_sentence: 有关于印度平面设计的信息来源于以下资料：克里斯托弗·平尼（Christopher Pinney）是研究印度印刷文化的专家，他撰写了大量极具价值的专著与论文，其中
+  mentions: 1
+  status: candidate
+  figures: []
+- name: 《库马拉斯瓦米：他的生活与工作》
+  name_en: ''
+  names_in_text:
+  - 《库马拉斯瓦米：他的生活与工作》
+  type_hint: publication
+  hint_by:
+  - 书名号
+  segments:
+  - c34.s16.p01
+  lines:
+  - 302
+  sample_sentence: 由印度学者撰写的有关于印度工业化经济历史的材料数量极多，其中包括D.R.甘吉尔（D.R.Gadgil）的《近代印度工业变革，1860—1939》（The Ind
+  mentions: 1
+  status: candidate
+  figures: []
+- name: 《恶毒的怪物：印度艺术受欧洲影响的历史》
+  name_en: ''
+  names_in_text:
+  - 《恶毒的怪物：印度艺术受欧洲影响的历史》
+  type_hint: publication
+  hint_by:
+  - 书名号
+  segments:
+  - c34.s16.p03
+  lines:
+  - 306
+  sample_sentence: 有关于印度平面设计的信息来源于以下资料：克里斯托弗·平尼（Christopher Pinney）是研究印度印刷文化的专家，他撰写了大量极具价值的专著与论文，其中
+  mentions: 1
+  status: candidate
+  figures: []
+- name: 《批评研究》
+  name_en: ''
+  names_in_text:
+  - 《批评研究》
+  type_hint: publication
+  hint_by:
+  - 书名号
+  segments:
+  - c34.s16.p03
+  lines:
+  - 306
+  sample_sentence: 有关于印度平面设计的信息来源于以下资料：克里斯托弗·平尼（Christopher Pinney）是研究印度印刷文化的专家，他撰写了大量极具价值的专著与论文，其中
+  mentions: 1
+  status: candidate
+  figures: []
+- name: 《摩呵婆多罗》
+  name_en: ''
+  names_in_text:
+  - 《摩呵婆多罗》
+  type_hint: publication
+  hint_by:
+  - 书名号
+  segments:
+  - c34.s07.p06
+  lines:
+  - 117
+  sample_sentence: 正如设计学者 S. 巴拉拉姆（S. Balaram）所示，甘地为他身边的事物赋予了新意，印度土布就这样具有了象征性的意义。
+  mentions: 1
+  status: candidate
+  figures: []
+- name: 《服装与人类经验》
+  name_en: ''
+  names_in_text:
+  - 《服装与人类经验》
+  type_hint: publication
+  hint_by:
+  - 书名号
+  segments:
+  - c34.s16.p01
+  lines:
+  - 302
+  sample_sentence: 由印度学者撰写的有关于印度工业化经济历史的材料数量极多，其中包括D.R.甘吉尔（D.R.Gadgil）的《近代印度工业变革，1860—1939》（The Ind
+  mentions: 1
+  status: candidate
+  figures: []
+- name: 《殖民地印度的艺术与民族主义，1850—1922：西方倾向》
+  name_en: ''
+  names_in_text:
+  - 《殖民地印度的艺术与民族主义，1850—1922：西方倾向》
+  type_hint: publication
+  hint_by:
+  - 书名号
+  segments:
+  - c34.s16.p03
+  lines:
+  - 306
+  sample_sentence: 有关于印度平面设计的信息来源于以下资料：克里斯托弗·平尼（Christopher Pinney）是研究印度印刷文化的专家，他撰写了大量极具价值的专著与论文，其中
+  mentions: 1
+  status: candidate
+  figures: []
+- name: 《现代评论》
+  name_en: ''
+  names_in_text:
+  - 《现代评论》
+  type_hint: publication
+  hint_by:
+  - 书名号
+  segments:
+  - c34.s10.p04
+  lines:
+  - 177
+  sample_sentence: 在印刷历史学家B.S.肯萨凡（B.S.Kesavan）的计算中，20世纪初期有超过500种报纸期刊付梓，其中由孟加拉人拉玛南达·查特吉(Ramananda Ch
+  mentions: 1
+  status: candidate
+  figures: []
+- name: 《甘地与印度土布，印度独立的织物》
+  name_en: ''
+  names_in_text:
+  - 《甘地与印度土布，印度独立的织物》
+  type_hint: publication
+  hint_by:
+  - 书名号
+  segments:
+  - c34.s16.p01
+  lines:
+  - 302
+  sample_sentence: 由印度学者撰写的有关于印度工业化经济历史的材料数量极多，其中包括D.R.甘吉尔（D.R.Gadgil）的《近代印度工业变革，1860—1939》（The Ind
+  mentions: 1
+  status: candidate
+  figures: []
+- name: 《甘地的生产象征意义及其与印度神话的联系》
+  name_en: ''
+  names_in_text:
+  - 《甘地的生产象征意义及其与印度神话的联系》
+  type_hint: publication
+  hint_by:
+  - 书名号
+  segments:
+  - c34.s16.p01
+  lines:
+  - 302
+  sample_sentence: 由印度学者撰写的有关于印度工业化经济历史的材料数量极多，其中包括D.R.甘吉尔（D.R.Gadgil）的《近代印度工业变革，1860—1939》（The Ind
+  mentions: 1
+  status: candidate
+  figures: []
+- name: 《甘地：囚犯的希望》
+  name_en: ''
+  names_in_text:
+  - 《甘地：囚犯的希望》
+  type_hint: publication
+  hint_by:
+  - 书名号
+  segments:
+  - c34.s16.p01
+  lines:
+  - 302
+  sample_sentence: 由印度学者撰写的有关于印度工业化经济历史的材料数量极多，其中包括D.R.甘吉尔（D.R.Gadgil）的《近代印度工业变革，1860—1939》（The Ind
+  mentions: 1
+  status: candidate
+  figures: []
+- name: 《真相画报》
+  name_en: ''
+  names_in_text:
+  - 《真相画报》
+  type_hint: publication
+  hint_by:
+  - 书名号
+  segments:
+  - c34.s14.p04
+  lines:
+  - 290
+  sample_sentence: 香港制造能力的进步还表现在了平面设计的发展中，它不仅被用于制作新工业产品的广告与包装，还广泛地应用在中国香港生产的众多药品上。
+  mentions: 1
+  status: candidate
+  figures: []
+- name: 《第三文本》
+  name_en: ''
+  names_in_text:
+  - 《第三文本》
+  type_hint: publication
+  hint_by:
+  - 书名号
+  segments:
+  - c34.s16.p01
+  lines:
+  - 302
+  sample_sentence: 由印度学者撰写的有关于印度工业化经济历史的材料数量极多，其中包括D.R.甘吉尔（D.R.Gadgil）的《近代印度工业变革，1860—1939》（The Ind
+  mentions: 1
+  status: candidate
+  figures: []
+- name: 《给未来者言》
+  name_en: ''
+  names_in_text:
+  - 《给未来者言》
+  type_hint: publication
+  hint_by:
+  - 书名号
+  segments:
+  - c34.s07.p01
+  lines:
+  - 99
+  sample_sentence: 1915年，莫罕达斯·甘地（Mohandas Gandhi, 1869—1948）自南非回到印度，在这之前，由他所倡导的抵抗英国统治运动并未获得足够的势头，因此
+  mentions: 1
+  status: candidate
+  figures: []
+- name: 《艺术与抵制英国货运动》
+  name_en: ''
+  names_in_text:
+  - 《艺术与抵制英国货运动》
+  type_hint: publication
+  hint_by:
+  - 书名号
+  segments:
+  - c34.s05.p07
+  lines:
+  - 69
+  sample_sentence: 在1910年抵达印度之后，库马拉斯瓦米在这里居住了3年，他开始更直接地接触到印度的社会和政治生活，在1911年出版的散文集《艺术与抵制英国货运动》（Art an
+  mentions: 1
+  status: candidate
+  figures: []
+- name: 《薄伽梵歌》
+  name_en: ''
+  names_in_text:
+  - 《薄伽梵歌》
+  type_hint: publication
+  hint_by:
+  - 书名号
+  segments:
+  - c34.s07.p06
+  lines:
+  - 117
+  sample_sentence: 正如设计学者 S. 巴拉拉姆（S. Balaram）所示，甘地为他身边的事物赋予了新意，印度土布就这样具有了象征性的意义。
+  mentions: 1
+  status: candidate
+  figures: []
+- name: 《装饰艺术运动1910—1939》
+  name_en: ''
+  names_in_text:
+  - 《装饰艺术运动1910—1939》
+  type_hint: publication
+  hint_by:
+  - 书名号
+  segments:
+  - c34.s16.p02
+  lines:
+  - 304
+  sample_sentence: Wood）等人编著的维多利亚及阿尔伯特博物馆装饰艺术运动展目录《装饰艺术运动1910—1939》（Art Deco 1910—1939）中撰写了一篇名为《印度装
+  mentions: 1
+  status: candidate
+  figures: []
+- name: 《设计问题》
+  name_en: ''
+  names_in_text:
+  - 《设计问题》
+  type_hint: publication
+  hint_by:
+  - 书名号
+  segments:
+  - c34.s16.p01
+  lines:
+  - 302
+  sample_sentence: 由印度学者撰写的有关于印度工业化经济历史的材料数量极多，其中包括D.R.甘吉尔（D.R.Gadgil）的《近代印度工业变革，1860—1939》（The Ind
+  mentions: 1
+  status: candidate
+  figures: []
+- name: 《近代印度工业变革，1860—1939》
+  name_en: ''
+  names_in_text:
+  - 《近代印度工业变革，1860—1939》
+  type_hint: publication
+  hint_by:
+  - 书名号
+  segments:
+  - c34.s16.p01
+  lines:
+  - 302
+  sample_sentence: 由印度学者撰写的有关于印度工业化经济历史的材料数量极多，其中包括D.R.甘吉尔（D.R.Gadgil）的《近代印度工业变革，1860—1939》（The Ind
+  mentions: 1
+  status: candidate
+  figures: []
+- name: 《阿南达·K.库马拉斯瓦米》
+  name_en: ''
+  names_in_text:
+  - 《阿南达·K.库马拉斯瓦米》
+  type_hint: publication
+  hint_by:
+  - 书名号
+  segments:
+  - c34.s16.p01
+  lines:
+  - 302
+  sample_sentence: 由印度学者撰写的有关于印度工业化经济历史的材料数量极多，其中包括D.R.甘吉尔（D.R.Gadgil）的《近代印度工业变革，1860—1939》（The Ind
+  mentions: 1
+  status: candidate
+  figures: []
+- name: 《香港制造：香港出口设计的历史，1900—1960》
+  name_en: ''
+  names_in_text:
+  - 《香港制造：香港出口设计的历史，1900—1960》
+  type_hint: publication
+  hint_by:
+  - 书名号
+  segments:
+  - c34.s16.p04
+  lines:
+  - 308
+  sample_sentence: '展览图册《香港制造：香港出口设计的历史，1900—1960》（Made in Hong Kong: A History of Export Design in '
+  mentions: 1
+  status: candidate
+  figures: []
+- name: 《香港葫芦卖乜药：中国传统药包创意设计启示》
+  name_en: ''
+  names_in_text:
+  - 《香港葫芦卖乜药：中国传统药包创意设计启示》
+  type_hint: publication
+  hint_by:
+  - 书名号
+  segments:
+  - c34.s16.p04
+  lines:
+  - 308
+  sample_sentence: '展览图册《香港制造：香港出口设计的历史，1900—1960》（Made in Hong Kong: A History of Export Design in '
+  mentions: 1
+  status: candidate
+  figures: []
+- name: 《麦德尔卡博士或妻子》
+  name_en: ''
+  names_in_text:
+  - 《麦德尔卡博士或妻子》
+  type_hint: publication
+  hint_by:
+  - 书名号
+  segments:
+  - c34.s12.p06
+  lines:
+  - 267
+  sample_sentence: 艺术装饰风格的图像通过电影海报进入了印度，这里的设计师们视这一风格为现代性的象征。
+  mentions: 1
+  status: candidate
+  figures: []
+- name: 《黎明》
+  name_en: ''
+  names_in_text:
+  - 《黎明》
+  type_hint: publication
+  hint_by:
+  - 书名号
+  segments:
+  - c34.s04.p03
+  lines:
+  - 45
+  sample_sentence: 直到1903年，自19世纪晚期就已出现的“抵制英国货运动”，或称自立运动才得到了广泛传播，尤其是在孟加拉，自1905年英国政府决定将这里划分为两个区域之后，运动
+  mentions: 1
+  status: candidate
+  figures: []
+- name: 《（不）在画上的国家？彩色石印技术与印度的“流行”政治，1878—1995》
+  name_en: ''
+  names_in_text:
+  - 《（不）在画上的国家？彩色石印技术与印度的“流行”政治，1878—1995》
+  type_hint: publication
+  hint_by:
+  - 书名号
+  segments:
+  - c34.s16.p03
+  lines:
+  - 306
+  sample_sentence: 有关于印度平面设计的信息来源于以下资料：克里斯托弗·平尼（Christopher Pinney）是研究印度印刷文化的专家，他撰写了大量极具价值的专著与论文，其中
+  mentions: 1
+  status: candidate
+  figures: []
+- name: 一位学生莫拉克
+  name_en: Mirajkar
+  names_in_text:
+  - 一位学生莫拉克
+  - Mirajkar
+  type_hint: term
+  hint_by:
+  - 中文名+括号英文名
+  segments:
+  - c34.s12.p05
+  lines:
+  - 265
+  sample_sentence: 众多的工作室倾向于生产廉价的海报而无视视像的质量，但J.J.艺校中那些精熟于现实主义风格的艺术家们却提高了观影公众的审美水平。
+  mentions: 1
+  status: candidate
+  figures: []
+- name: 一范围扩大到英联邦
+  name_en: ''
+  names_in_text:
+  - 一范围扩大到英联邦
+  type_hint: place
+  hint_by:
+  - 地名后缀「邦」
+  segments:
+  - c34.s14.p02
+  lines:
+  - 286
+  sample_sentence: 香港中小型工厂的产品种类繁多，它们的设计概念大多数来自国外，如日本或西方。
+  mentions: 1
+  status: candidate
+  figures: []
+- name: 主义者萨蒂什·钱德拉·穆克吉
+  name_en: Satish Chandra Mukherjee
+  names_in_text:
+  - 主义者萨蒂什·钱德拉·穆克吉
+  - Satish Chandra Mukherjee
+  type_hint: person
+  hint_by:
+  - 中文名+括号英文名+生卒年1865—1945
+  segments:
+  - c34.s04.p03
+  lines:
+  - 45
+  sample_sentence: 直到1903年，自19世纪晚期就已出现的“抵制英国货运动”，或称自立运动才得到了广泛传播，尤其是在孟加拉，自1905年英国政府决定将这里划分为两个区域之后，运动
+  mentions: 1
+  status: candidate
+  figures: []
+- name: 么前工业
+  name_en: ''
+  names_in_text:
+  - 么前工业
+  type_hint: procedure
+  hint_by:
+  - 词尾「工业」
+  segments:
+  - c34.s05.p08
+  lines:
+  - 71
+  sample_sentence: 哈弗尔与库马拉斯瓦米的许多评论都是很有道理的，他们都对曾在英国见到的因工业化而引发的恶劣影响心有余悸，也对印度手工业传统中逐渐遗失的真实性与精神性深表遗憾。
+  mentions: 1
+  status: candidate
+  figures: []
+- name: 乌美·辛格
+  name_en: Umaid Singh
+  names_in_text:
+  - 乌美·辛格
+  - Umaid Singh
+  type_hint: person
+  hint_by:
+  - 中文名+括号英文名
+  segments:
+  - c34.s06.p03
+  lines:
+  - 79
+  sample_sentence: 贵族们对宫殿的审美品位跨度既可从印度的传统形式发展到欧洲古典风格，亦可从印度撒拉逊人发展到印度哥特式风格，前者是模仿印度本土伊斯兰形式和图案的艺术风格，后者则模
+  mentions: 1
+  status: candidate
+  figures: []
+- name: 乌美巴哈旺宫
+  name_en: Umaid Bhawan Palace
+  names_in_text:
+  - 乌美巴哈旺宫
+  - Umaid Bhawan Palace
+  type_hint: person
+  hint_by:
+  - 中文名+括号英文名
+  segments:
+  - c34.s06.p03
+  lines:
+  - 79
+  sample_sentence: 贵族们对宫殿的审美品位跨度既可从印度的传统形式发展到欧洲古典风格，亦可从印度撒拉逊人发展到印度哥特式风格，前者是模仿印度本土伊斯兰形式和图案的艺术风格，后者则模
+  mentions: 1
+  status: candidate
+  figures: []
+- name: 乌莎
+  name_en: ''
+  names_in_text:
+  - 乌莎
+  type_hint: term
+  hint_by:
+  - 引号内术语
+  segments:
+  - c34.s09.p05
+  lines:
+  - 155
+  sample_sentence: 由于受到“抵制英国货运动”的影响，孟加拉省出现了大量中小型企业。
+  mentions: 1
+  status: candidate
+  figures: []
+- name: 乔治·伯德伍德
+  name_en: George Birdwood
+  names_in_text:
+  - 乔治·伯德伍德
+  - George Birdwood
+  type_hint: person
+  hint_by:
+  - 中文名+括号英文名
+  segments:
+  - c34.s05.p01
+  lines:
+  - 57
+  sample_sentence: '如同追随其后的艺术管理者约翰·洛克亚德·吉卜林（John Lockyard Kipling）和乔治·伯德伍德（George Birdwood）一样，E. B. '
+  mentions: 1
+  status: candidate
+  figures: []
+- name: 九龙藤器公司
+  name_en: Kowloon Rattan Ware Company
+  names_in_text:
+  - 九龙藤器公司
+  - Kowloon Rattan Ware Company
+  type_hint: person
+  hint_by:
+  - 中文名+括号英文名
+  segments:
+  - c34.s14.p02
+  lines:
+  - 286
+  sample_sentence: 香港中小型工厂的产品种类繁多，它们的设计概念大多数来自国外，如日本或西方。
+  mentions: 1
+  status: candidate
+  figures: []
+- name: 乡村手工业
+  name_en: ''
+  names_in_text:
+  - 乡村手工业
+  type_hint: procedure
+  hint_by:
+  - 词尾「工业」
+  segments:
+  - c34.s03.p07
+  lines:
+  - 37
+  sample_sentence: 在考量传统手工业地位所受的影响时可见，无论是乡村中的手工艺人，还是为奢侈市场工作的高水准手工艺人，无不受到了来自英国大工业产品的显著影响，然而，这仅是传统手工业
+  mentions: 1
+  status: candidate
+  figures: []
+- name: 亚洲石印局
+  name_en: Asiatic Litho Printing Press
+  names_in_text:
+  - 亚洲石印局
+  - Asiatic Litho Printing Press
+  type_hint: person
+  hint_by:
+  - 中文名+括号英文名
+  segments:
+  - c34.s14.p04
+  lines:
+  - 290
+  sample_sentence: 香港制造能力的进步还表现在了平面设计的发展中，它不仅被用于制作新工业产品的广告与包装，还广泛地应用在中国香港生产的众多药品上。
+  mentions: 1
+  status: candidate
+  figures: []
+- name: 伍德沃德婴儿肠痛水
+  name_en: Woodward's Gripe Water
+  names_in_text:
+  - 伍德沃德婴儿肠痛水
+  - Woodward's Gripe Water
+  type_hint: term
+  hint_by:
+  - 中文名+括号英文名
+  segments:
+  - c34.s11.p10
+  lines:
+  - 208
+  sample_sentence: 将产品与精神图像或故事结合的策略在1932年为伍德沃德婴儿肠痛水（Woodward's Gripe Water）的月份牌设计中表现得十分明显，印度画家莫哈带·维
+  mentions: 1
+  status: candidate
+  figures: []
+- name: 传统手工业
+  name_en: ''
+  names_in_text:
+  - 传统手工业
+  type_hint: procedure
+  hint_by:
+  - 词尾「工业」
+  segments:
+  - c34.s03.p07
+  lines:
+  - 37
+  sample_sentence: 在考量传统手工业地位所受的影响时可见，无论是乡村中的手工艺人，还是为奢侈市场工作的高水准手工艺人，无不受到了来自英国大工业产品的显著影响，然而，这仅是传统手工业
+  mentions: 1
+  status: candidate
+  figures: []
+- name: 伯德伍德
+  name_en: Birdwood
+  names_in_text:
+  - 伯德伍德
+  - Birdwood
+  type_hint: term
+  hint_by:
+  - 中文名+括号英文名
+  segments:
+  - c34.s07.p07
+  lines:
+  - 119
+  sample_sentence: 在巴拉拉姆的辨析中，我们可以看到，甘地倡导的土布纺织并未令印度的经济得以独立，反而成为了一种自立的民族符号，从而鼓舞了无数人参与到反抗英国的斗争中来。
+  mentions: 1
+  status: candidate
+  figures: []
+- name: 体手工业
+  name_en: ''
+  names_in_text:
+  - 体手工业
+  type_hint: procedure
+  hint_by:
+  - 词尾「工业」
+  segments:
+  - c34.s08.p07
+  lines:
+  - 135
+  sample_sentence: 1912年，他在马德拉斯出版了一本名为《印度工业进化》（Industrial Evolution in India）的论文集，其有关于手工技术乃工业化之基础的信
+  mentions: 1
+  status: candidate
+  figures: []
+- name: 促进工业
+  name_en: ''
+  names_in_text:
+  - 促进工业
+  type_hint: procedure
+  hint_by:
+  - 词尾「工业」
+  segments:
+  - c34.s04.p01
+  lines:
+  - 41
+  sample_sentence: 较之于欧美国家而言，印度的许多工厂在推行工业化的过程中遇到了更大的阻力，尤其是对于英国的生产商而言，他们更希望印度依然还是自己产品的销售市场，而非经济竞争对手。
+  mentions: 1
+  status: candidate
+  figures: []
+- name: 信复兴本土手工业
+  name_en: ''
+  names_in_text:
+  - 信复兴本土手工业
+  type_hint: procedure
+  hint_by:
+  - 词尾「工业」
+  segments:
+  - c34.s04.p02
+  lines:
+  - 43
+  sample_sentence: 印度仅有很少的资金来资助大型企业，这里最富有的贵族即便在英国的统治下，也保持着奢侈的生活方式，因此，他们对工业化的发展提不起任何兴趣。
+  mentions: 1
+  status: candidate
+  figures: []
+- name: 先驱型工业
+  name_en: ''
+  names_in_text:
+  - 先驱型工业
+  type_hint: procedure
+  hint_by:
+  - 词尾「工业」
+  segments:
+  - c34.s08.p06
+  lines:
+  - 133
+  sample_sentence: 部分印度人对马德拉斯工业部十分欢迎，这也令英国商人们警觉到新兴企业将使他们不得不面对本可避免的竞争。
+  mentions: 1
+  status: candidate
+  figures: []
+- name: 克里斯托弗·平尼
+  name_en: Christopher Pinney
+  names_in_text:
+  - 克里斯托弗·平尼
+  - Christopher Pinney
+  type_hint: person
+  hint_by:
+  - 中文名+括号英文名
+  segments:
+  - c34.s16.p03
+  lines:
+  - 306
+  sample_sentence: 有关于印度平面设计的信息来源于以下资料：克里斯托弗·平尼（Christopher Pinney）是研究印度印刷文化的专家，他撰写了大量极具价值的专著与论文，其中
+  mentions: 1
+  status: candidate
+  figures: []
+- name: 全印度纺织者协会
+  name_en: All-India Spinners Association
+  names_in_text:
+  - 全印度纺织者协会
+  - All-India Spinners Association
+  type_hint: person
+  hint_by:
+  - 中文名+括号英文名
+  segments:
+  - c34.s07.p03
+  lines:
+  - 111
+  sample_sentence: 1921年，甘地说服了印度国民大会党（the Indian National Congress）不仅接受“自治”作为主要的工作目标，还认识到“抵制英国货运动”是
+  mentions: 1
+  status: candidate
+  figures: []
+- name: 公叶什旺特·饶·霍尔卡尔二世
+  name_en: Maharaja Yeshwant Rao Holkar II
+  names_in_text:
+  - 公叶什旺特·饶·霍尔卡尔二世
+  - Maharaja Yeshwant Rao Holkar II
+  type_hint: person
+  hint_by:
+  - 中文名+括号英文名
+  segments:
+  - c34.s06.p04
+  lines:
+  - 81
+  sample_sentence: '在以欧洲现代风格设计的宫殿中，最具代表性的当属马尼克花园（Manik Bagh），这是印多尔王公叶什旺特·饶·霍尔卡尔二世（Maharaja Yeshwant '
+  mentions: 1
+  status: candidate
+  figures: []
+- name: 公司
+  name_en: Tai Ying Steel Window Manufactory Company
+  names_in_text:
+  - 公司
+  - Tai Ying Steel Window Manufactory Company
+  type_hint: person
+  hint_by:
+  - 中文名+括号英文名
+  segments:
+  - c34.s14.p02
+  lines:
+  - 286
+  sample_sentence: 香港中小型工厂的产品种类繁多，它们的设计概念大多数来自国外，如日本或西方。
+  mentions: 1
+  status: candidate
+  figures: []
+- name: 关蕙农
+  name_en: Kwan Wai Nung
+  names_in_text:
+  - 关蕙农
+  - Kwan Wai Nung
+  type_hint: person
+  hint_by:
+  - 中文名+括号英文名+生卒年1880—1956
+  segments:
+  - c34.s14.p04
+  lines:
+  - 290
+  sample_sentence: 香港制造能力的进步还表现在了平面设计的发展中，它不仅被用于制作新工业产品的广告与包装，还广泛地应用在中国香港生产的众多药品上。
+  mentions: 1
+  status: candidate
+  figures: []
+- name: 内战时期
+  name_en: ''
+  names_in_text:
+  - 内战时期
+  type_hint: term
+  hint_by:
+  - 词尾「时期」
+  segments:
+  - c34.s09.p04
+  lines:
+  - 153
+  sample_sentence: 无论印度工业设计师及工程师如何缺乏训练，内战时期出现的一大批中小型企业还是在以机器取代手工进行生产，不过，其中大多数企业很快就不复存在，仅有很少的一部分获得了成
+  mentions: 1
+  status: candidate
+  figures: []
+- name: 内维尔·图利
+  name_en: Neville Tuli
+  names_in_text:
+  - 内维尔·图利
+  - Neville Tuli
+  type_hint: person
+  hint_by:
+  - 中文名+括号英文名
+  segments:
+  - c34.s16.p03
+  lines:
+  - 306
+  sample_sentence: 有关于印度平面设计的信息来源于以下资料：克里斯托弗·平尼（Christopher Pinney）是研究印度印刷文化的专家，他撰写了大量极具价值的专著与论文，其中
+  mentions: 1
+  status: candidate
+  figures: []
+- name: 凤凰住宅
+  name_en: ''
+  names_in_text:
+  - 凤凰住宅
+  type_hint: term
+  hint_by:
+  - 引号内术语
+  segments:
+  - c34.s07.p01
+  lines:
+  - 99
+  sample_sentence: 1915年，莫罕达斯·甘地（Mohandas Gandhi, 1869—1948）自南非回到印度，在这之前，由他所倡导的抵抗英国统治运动并未获得足够的势头，因此
+  mentions: 1
+  status: candidate
+  figures: []
+- name: 制作新工业
+  name_en: ''
+  names_in_text:
+  - 制作新工业
+  type_hint: procedure
+  hint_by:
+  - 词尾「工业」
+  segments:
+  - c34.s14.p04
+  lines:
+  - 290
+  sample_sentence: 香港制造能力的进步还表现在了平面设计的发展中，它不仅被用于制作新工业产品的广告与包装，还广泛地应用在中国香港生产的众多药品上。
+  mentions: 1
+  status: candidate
+  figures: []
+- name: 制服
+  name_en: ''
+  names_in_text:
+  - 制服
+  type_hint: term
+  hint_by:
+  - 引号内术语
+  segments:
+  - c34.s07.p05
+  lines:
+  - 115
+  sample_sentence: 对于印度人，尤其是接受过教育的那些人而言，土布逐渐成为了抵抗的象征。
+  mentions: 1
+  status: candidate
+  figures: []
+- name: 加尔各答艺术工作室
+  name_en: ''
+  names_in_text:
+  - 加尔各答艺术工作室
+  type_hint: work
+  hint_by:
+  - 图版图34.04
+  segments: []
+  lines:
+  - 203
+  sample_sentence: 加尔各答艺术工作室，卡莉香烟，月历，1908年。
+  mentions: 1
+  status: candidate
+  figures:
+  - 图34.04
+- name: 包含商业印刷文化
+  name_en: ''
+  names_in_text:
+  - 包含商业印刷文化
+  type_hint: procedure
+  hint_by:
+  - 词尾「文化」
+  segments:
+  - c34.s16.p03
+  lines:
+  - 306
+  sample_sentence: 有关于印度平面设计的信息来源于以下资料：克里斯托弗·平尼（Christopher Pinney）是研究印度印刷文化的专家，他撰写了大量极具价值的专著与论文，其中
+  mentions: 1
+  status: candidate
+  figures: []
+- name: 包括南印度铁路
+  name_en: South Indian Railway
+  names_in_text:
+  - 包括南印度铁路
+  - South Indian Railway
+  type_hint: person
+  hint_by:
+  - 中文名+括号英文名
+  segments:
+  - c34.s11.p12
+  lines:
+  - 218
+  sample_sentence: 杜兰代不仅是一位认真的画家，同时也是一位水彩艺术家，他为包括南印度铁路（South Indian Railway）在内的英国和印度公司创作了大量的广告，作为一位
+  mentions: 1
+  status: candidate
+  figures: []
+- name: 化学制皮技术
+  name_en: ''
+  names_in_text:
+  - 化学制皮技术
+  type_hint: procedure
+  hint_by:
+  - 词尾「技术」
+  segments:
+  - c34.s08.p05
+  lines:
+  - 131
+  sample_sentence: 1898年，查特顿受命于政府，在E.B.哈弗尔曾任校长的马德拉斯艺术学校开展了一个设计与生产铝制家用容器的项目，由此找到了一种适合于工业生产的全新材料。
+  mentions: 1
+  status: candidate
+  figures: []
+- name: 北方邦
+  name_en: ''
+  names_in_text:
+  - 北方邦
+  type_hint: place
+  hint_by:
+  - 地名后缀「邦」
+  segments:
+  - c34.s09.p04
+  lines:
+  - 153
+  sample_sentence: 无论印度工业设计师及工程师如何缺乏训练，内战时期出现的一大批中小型企业还是在以机器取代手工进行生产，不过，其中大多数企业很快就不复存在，仅有很少的一部分获得了成
+  mentions: 1
+  status: candidate
+  figures: []
+- name: 华南钢铁厂
+  name_en: South China Iron Works
+  names_in_text:
+  - 华南钢铁厂
+  - South China Iron Works
+  type_hint: person
+  hint_by:
+  - 中文名+括号英文名
+  segments:
+  - c34.s14.p03
+  lines:
+  - 288
+  sample_sentence: 在 20 世纪 20 年代末至 30 年代之间，这一理念很明显地表现在各类产品中，如岭南硬件制造公司生产的手电筒。
+  mentions: 1
+  status: candidate
+  figures: []
+- name: 协会促进印度工业
+  name_en: ''
+  names_in_text:
+  - 协会促进印度工业
+  type_hint: procedure
+  hint_by:
+  - 词尾「工业」
+  segments:
+  - c34.s09.p03
+  lines:
+  - 151
+  sample_sentence: 1905年，当印度工业协会的活动开始减弱时，一个新的组织——印度工业会议接管了协会促进印度工业化的使命，经济历史学家和激进主义者R.C.达特是其第一任主席，成员
+  mentions: 1
+  status: candidate
+  figures: []
+- name: 协调帝国工业
+  name_en: ''
+  names_in_text:
+  - 协调帝国工业
+  type_hint: procedure
+  hint_by:
+  - 词尾「工业」
+  segments:
+  - c34.s08.p10
+  lines:
+  - 141
+  sample_sentence: 这份详细的建议中还写到应当在省内设立工业部，以协调帝国工业服务（Imperial Industrial Service），提高技术教育，并为新兴的示范工厂提供技
+  mentions: 1
+  status: candidate
+  figures: []
+- name: 协调帝国工业服务
+  name_en: Imperial Industrial Service
+  names_in_text:
+  - 协调帝国工业服务
+  - Imperial Industrial Service
+  type_hint: person
+  hint_by:
+  - 中文名+括号英文名
+  segments:
+  - c34.s08.p10
+  lines:
+  - 141
+  sample_sentence: 这份详细的建议中还写到应当在省内设立工业部，以协调帝国工业服务（Imperial Industrial Service），提高技术教育，并为新兴的示范工厂提供技
+  mentions: 1
+  status: candidate
+  figures: []
+- name: 博马石油公司
+  name_en: Burmah Oil
+  names_in_text:
+  - 博马石油公司
+  - Burmah Oil
+  type_hint: person
+  hint_by:
+  - 中文名+括号英文名
+  segments:
+  - c34.s09.p08
+  lines:
+  - 161
+  sample_sentence: 如同国外的大型企业一样，塔塔公司在发展中还需要一些能够生产钢铁制品的公司，其中一些也取得了显著的成功，如上述开始于20 世纪30年代的印度钢铁和金属制品有限公司
+  mentions: 1
+  status: candidate
+  figures: []
+- name: 印 度
+  name_en: ''
+  names_in_text:
+  - 印 度
+  type_hint: term
+  hint_by:
+  - 引号内术语
+  segments:
+  - c34.s16.p03
+  lines:
+  - 306
+  sample_sentence: 有关于印度平面设计的信息来源于以下资料：克里斯托弗·平尼（Christopher Pinney）是研究印度印刷文化的专家，他撰写了大量极具价值的专著与论文，其中
+  mentions: 1
+  status: candidate
+  figures: []
+- name: 印刷文化
+  name_en: ''
+  names_in_text:
+  - 印刷文化
+  type_hint: procedure
+  hint_by:
+  - 词尾「文化」
+  segments:
+  - c34.s11.p01
+  lines:
+  - 181
+  sample_sentence: 用以区分印度公众是否广泛参与印刷文化的标志，是这些图像有没有体现出根深蒂固的宗教及政治信仰，而非简单地以审美愉悦为目的。
+  mentions: 1
+  status: candidate
+  figures: []
+- name: 印度人来开展工业
+  name_en: ''
+  names_in_text:
+  - 印度人来开展工业
+  type_hint: procedure
+  hint_by:
+  - 词尾「工业」
+  segments:
+  - c34.s09.p07
+  lines:
+  - 159
+  sample_sentence: 帕西实业家贾姆谢特吉·纳斯尔万吉·塔塔（Jamshetji Nusserwanji Tata, 1839—1904）在1899年开始规划这家公司，但直到1907
+  mentions: 1
+  status: candidate
+  figures: []
+- name: 印度介绍工厂体系
+  name_en: ''
+  names_in_text:
+  - 印度介绍工厂体系
+  type_hint: term
+  hint_by:
+  - 词尾「体系」
+  segments:
+  - c34.s04.p02
+  lines:
+  - 43
+  sample_sentence: 印度仅有很少的资金来资助大型企业，这里最富有的贵族即便在英国的统治下，也保持着奢侈的生活方式，因此，他们对工业化的发展提不起任何兴趣。
+  mentions: 1
+  status: candidate
+  figures: []
+- name: 印度工业委员会
+  name_en: India Industrial Commission
+  names_in_text:
+  - 印度工业委员会
+  - India Industrial Commission
+  type_hint: person
+  hint_by:
+  - 中文名+括号英文名
+  segments:
+  - c34.s08.p09
+  lines:
+  - 139
+  sample_sentence: 有相当多的人反对莫利爵士废除马德拉斯工业部的决定，随后，英国的殖民统治在一定程度上走回了原路。
+  mentions: 1
+  status: candidate
+  figures: []
+- name: 印度推动工业
+  name_en: ''
+  names_in_text:
+  - 印度推动工业
+  type_hint: procedure
+  hint_by:
+  - 词尾「工业」
+  segments:
+  - c34.s03.p07
+  lines:
+  - 37
+  sample_sentence: 在考量传统手工业地位所受的影响时可见，无论是乡村中的手工艺人，还是为奢侈市场工作的高水准手工艺人，无不受到了来自英国大工业产品的显著影响，然而，这仅是传统手工业
+  mentions: 1
+  status: candidate
+  figures: []
+- name: 印度文化
+  name_en: ''
+  names_in_text:
+  - 印度文化
+  type_hint: procedure
+  hint_by:
+  - 词尾「文化」
+  segments:
+  - c34.s11.p17
+  lines:
+  - 237
+  sample_sentence: 同的方法，这是因为它的相机显然更具现代性而非传统性，手册中的图片描绘了一位被英国化了的印度女性手持柯达相机站立在耍蛇人的面前，在她身后，其他女性头顶陶罐正在行走
+  mentions: 1
+  status: candidate
+  figures: []
+- name: 印度时代
+  name_en: ''
+  names_in_text:
+  - 印度时代
+  type_hint: term
+  hint_by:
+  - 词尾「时代」
+  segments:
+  - c34.s12.p01
+  lines:
+  - 250
+  sample_sentence: 第一幅电影广告是1896年在《印度时代周刊》上为推广“电影放映机”而刊登的，仅于数月之前法国人卢米埃尔兄弟才在巴黎介绍过它。
+  mentions: 1
+  status: candidate
+  figures: []
+- name: 印度电影工业
+  name_en: ''
+  names_in_text:
+  - 印度电影工业
+  type_hint: procedure
+  hint_by:
+  - 词尾「工业」
+  segments:
+  - c34.s12.p01
+  lines:
+  - 250
+  sample_sentence: 第一幅电影广告是1896年在《印度时代周刊》上为推广“电影放映机”而刊登的，仅于数月之前法国人卢米埃尔兄弟才在巴黎介绍过它。
+  mentions: 1
+  status: candidate
+  figures: []
+- name: 印度自治
+  name_en: ''
+  names_in_text:
+  - 印度自治
+  type_hint: term
+  hint_by:
+  - 引号内术语
+  segments:
+  - c34.s07.p01
+  lines:
+  - 99
+  sample_sentence: 1915年，莫罕达斯·甘地（Mohandas Gandhi, 1869—1948）自南非回到印度，在这之前，由他所倡导的抵抗英国统治运动并未获得足够的势头，因此
+  mentions: 1
+  status: candidate
+  figures: []
+- name: 印度视觉文化
+  name_en: ''
+  names_in_text:
+  - 印度视觉文化
+  type_hint: procedure
+  hint_by:
+  - 词尾「文化」
+  segments:
+  - c34.s16.p03
+  lines:
+  - 306
+  sample_sentence: 有关于印度平面设计的信息来源于以下资料：克里斯托弗·平尼（Christopher Pinney）是研究印度印刷文化的专家，他撰写了大量极具价值的专著与论文，其中
+  mentions: 1
+  status: candidate
+  figures: []
+- name: 友恩公司
+  name_en: You On Company
+  names_in_text:
+  - 友恩公司
+  - You On Company
+  type_hint: person
+  hint_by:
+  - 中文名+括号英文名
+  segments:
+  - c34.s14.p02
+  lines:
+  - 286
+  sample_sentence: 香港中小型工厂的产品种类繁多，它们的设计概念大多数来自国外，如日本或西方。
+  mentions: 1
+  status: candidate
+  figures: []
+- name: 反工业
+  name_en: ''
+  names_in_text:
+  - 反工业
+  type_hint: procedure
+  hint_by:
+  - 词尾「工业」
+  segments:
+  - c34.s05.p05
+  lines:
+  - 65
+  sample_sentence: 哈弗尔的反工业观点来自研究南亚艺术的锡兰籍英国学者阿南达·肯特·库马拉斯瓦米（Ananda Kentish Coomaraswamy, 1877—1947），他
+  mentions: 1
+  status: candidate
+  figures: []
+- name: 反抗工业
+  name_en: ''
+  names_in_text:
+  - 反抗工业
+  type_hint: procedure
+  hint_by:
+  - 词尾「工业」
+  segments:
+  - c34.s16.p01
+  lines:
+  - 302
+  sample_sentence: 由印度学者撰写的有关于印度工业化经济历史的材料数量极多，其中包括D.R.甘吉尔（D.R.Gadgil）的《近代印度工业变革，1860—1939》（The Ind
+  mentions: 1
+  status: candidate
+  figures: []
+- name: 发展新工业
+  name_en: ''
+  names_in_text:
+  - 发展新工业
+  type_hint: procedure
+  hint_by:
+  - 词尾「工业」
+  segments:
+  - c34.s08.p11
+  lines:
+  - 143
+  sample_sentence: 在一本1929年出版的著作《印度经济发展状态》（The Economic Development of India）中，英国经济学家维拉·安斯蒂（Vera An
+  mentions: 1
+  status: candidate
+  figures: []
+- name: 发明文化
+  name_en: ''
+  names_in_text:
+  - 发明文化
+  type_hint: procedure
+  hint_by:
+  - 词尾「文化」
+  segments:
+  - c34.s09.p01
+  lines:
+  - 147
+  sample_sentence: 在 1910 年的年会中，印度国民大会党将本土手工业的衰弱归因于英国工业的入侵，这也是印度穷困景象的根源所在。
+  mentions: 1
+  status: candidate
+  figures: []
+- name: 另一方面则因技术
+  name_en: ''
+  names_in_text:
+  - 另一方面则因技术
+  type_hint: procedure
+  hint_by:
+  - 词尾「技术」
+  segments:
+  - c34.s03.p07
+  lines:
+  - 37
+  sample_sentence: 在考量传统手工业地位所受的影响时可见，无论是乡村中的手工艺人，还是为奢侈市场工作的高水准手工艺人，无不受到了来自英国大工业产品的显著影响，然而，这仅是传统手工业
+  mentions: 1
+  status: candidate
+  figures: []
+- name: 同时期
+  name_en: ''
+  names_in_text:
+  - 同时期
+  type_hint: term
+  hint_by:
+  - 词尾「时期」
+  segments:
+  - c34.s06.p04
+  lines:
+  - 81
+  sample_sentence: '在以欧洲现代风格设计的宫殿中，最具代表性的当属马尼克花园（Manik Bagh），这是印多尔王公叶什旺特·饶·霍尔卡尔二世（Maharaja Yeshwant '
+  mentions: 1
+  status: candidate
+  figures: []
+- name: 吴文正
+  name_en: Simon Go
+  names_in_text:
+  - 吴文正
+  - Simon Go
+  type_hint: person
+  hint_by:
+  - 中文名+括号英文名
+  segments:
+  - c34.s16.p04
+  lines:
+  - 308
+  sample_sentence: '展览图册《香港制造：香港出口设计的历史，1900—1960》（Made in Hong Kong: A History of Export Design in '
+  mentions: 1
+  status: candidate
+  figures: []
+- name: 哈弗尔
+  name_en: E.B.Havell
+  names_in_text:
+  - 哈弗尔
+  - E.B.Havell
+  type_hint: term
+  hint_by:
+  - 中文名+括号英文名
+  segments:
+  - c34.s01.p01
+  lines:
+  - 9
+  sample_sentence: 在20世纪之初，印度的工业化进程面临着无数的可能性，在抵抗英国的殖民统治时，他们缺乏资金和人力，尤其缺乏大批量产品的销售市场。
+  mentions: 1
+  status: candidate
+  figures: []
+- name: 哈罗兹
+  name_en: Harrods
+  names_in_text:
+  - 哈罗兹
+  - Harrods
+  type_hint: term
+  hint_by:
+  - 中文名+括号英文名
+  segments:
+  - c34.s06.p02
+  lines:
+  - 77
+  sample_sentence: 英国商品及服务的消费者上至豪奢至极的王公贵族，下至接受过大学教育的亲英派文员及其他专业人士。
+  mentions: 1
+  status: candidate
+  figures: []
+- name: 商业文化
+  name_en: ''
+  names_in_text:
+  - 商业文化
+  type_hint: procedure
+  hint_by:
+  - 词尾「文化」
+  segments:
+  - c34.s10.p03
+  lines:
+  - 175
+  sample_sentence: 在这些流行的图像之外，读物的出版也日渐丰富。
+  mentions: 1
+  status: candidate
+  figures: []
+- name: 商协会
+  name_en: Chinese Manufacturers Association
+  names_in_text:
+  - 商协会
+  - Chinese Manufacturers Association
+  type_hint: person
+  hint_by:
+  - 中文名+括号英文名
+  segments:
+  - c34.s14.p02
+  lines:
+  - 286
+  sample_sentence: 香港中小型工厂的产品种类繁多，它们的设计概念大多数来自国外，如日本或西方。
+  mentions: 1
+  status: candidate
+  figures: []
+- name: 因工业
+  name_en: ''
+  names_in_text:
+  - 因工业
+  type_hint: procedure
+  hint_by:
+  - 词尾「工业」
+  segments:
+  - c34.s05.p08
+  lines:
+  - 71
+  sample_sentence: 哈弗尔与库马拉斯瓦米的许多评论都是很有道理的，他们都对曾在英国见到的因工业化而引发的恶劣影响心有余悸，也对印度手工业传统中逐渐遗失的真实性与精神性深表遗憾。
+  mentions: 1
+  status: candidate
+  figures: []
+- name: 因甘地
+  name_en: Gandhi
+  names_in_text:
+  - 因甘地
+  - Gandhi
+  type_hint: term
+  hint_by:
+  - 中文名+括号英文名
+  segments:
+  - c34.s01.p01
+  lines:
+  - 9
+  sample_sentence: 在20世纪之初，印度的工业化进程面临着无数的可能性，在抵抗英国的殖民统治时，他们缺乏资金和人力，尤其缺乏大批量产品的销售市场。
+  mentions: 1
+  status: candidate
+  figures: []
+- name: 国务大臣莫利爵士
+  name_en: Lord Morley
+  names_in_text:
+  - 国务大臣莫利爵士
+  - Lord Morley
+  type_hint: person
+  hint_by:
+  - 中文名+括号英文名
+  segments:
+  - c34.s08.p06
+  lines:
+  - 133
+  sample_sentence: 部分印度人对马德拉斯工业部十分欢迎，这也令英国商人们警觉到新兴企业将使他们不得不面对本可避免的竞争。
+  mentions: 1
+  status: candidate
+  figures: []
+- name: 坚信工业
+  name_en: ''
+  names_in_text:
+  - 坚信工业
+  type_hint: procedure
+  hint_by:
+  - 词尾「工业」
+  segments:
+  - c34.s05.p03
+  lines:
+  - 61
+  sample_sentence: 出于健康原因，哈弗尔在1906年回到了英国，却并未就此停止推广及撰写印度的艺术。
+  mentions: 1
+  status: candidate
+  figures: []
+- name: 埃卡特·穆特修斯
+  name_en: ''
+  names_in_text:
+  - 埃卡特·穆特修斯
+  type_hint: work
+  hint_by:
+  - 图版图34.02
+  segments: []
+  lines:
+  - 87
+  sample_sentence: 埃卡特·穆特修斯，马尼克花园，门厅，1931 年。
+  mentions: 1
+  status: candidate
+  figures:
+  - 图34.02
+- name: 城市手工业
+  name_en: ''
+  names_in_text:
+  - 城市手工业
+  type_hint: procedure
+  hint_by:
+  - 词尾「工业」
+  segments:
+  - c34.s03.p05
+  lines:
+  - 33
+  sample_sentence: 乡村中的手工艺实践几乎从未改变过，本土手工艺人从他们的顾客那里接收原材料，然后对此进行加工制成物品。
+  mentions: 1
+  status: candidate
+  figures: []
+- name: 塔库塔
+  name_en: Tapati Guha-Takurta
+  names_in_text:
+  - 塔库塔
+  - Tapati Guha-Takurta
+  type_hint: person
+  hint_by:
+  - 中文名+括号英文名
+  segments:
+  - c34.s16.p03
+  lines:
+  - 306
+  sample_sentence: 有关于印度平面设计的信息来源于以下资料：克里斯托弗·平尼（Christopher Pinney）是研究印度印刷文化的专家，他撰写了大量极具价值的专著与论文，其中
+  mentions: 1
+  status: candidate
+  figures: []
+- name: 塞伦纺织厂
+  name_en: Salem Weaving Factory
+  names_in_text:
+  - 塞伦纺织厂
+  - Salem Weaving Factory
+  type_hint: person
+  hint_by:
+  - 中文名+括号英文名
+  segments:
+  - c34.s08.p05
+  lines:
+  - 131
+  sample_sentence: 1898年，查特顿受命于政府，在E.B.哈弗尔曾任校长的马德拉斯艺术学校开展了一个设计与生产铝制家用容器的项目，由此找到了一种适合于工业生产的全新材料。
+  mentions: 1
+  status: candidate
+  figures: []
+- name: 夏洛特·本顿
+  name_en: Charlotte Benton
+  names_in_text:
+  - 夏洛特·本顿
+  - Charlotte Benton
+  type_hint: person
+  hint_by:
+  - 中文名+括号英文名
+  segments:
+  - c34.s16.p01
+  lines:
+  - 302
+  sample_sentence: 由印度学者撰写的有关于印度工业化经济历史的材料数量极多，其中包括D.R.甘吉尔（D.R.Gadgil）的《近代印度工业变革，1860—1939》（The Ind
+  mentions: 1
+  status: candidate
+  figures: []
+- name: 大工业
+  name_en: ''
+  names_in_text:
+  - 大工业
+  type_hint: procedure
+  hint_by:
+  - 词尾「工业」
+  segments:
+  - c34.s01.p02
+  lines:
+  - 11
+  sample_sentence: 正如在印度所表现的一样，英国政府并不鼓励东南亚国家的工业化进程，而是希望能够在此获得原材料并售卖他们自己的大工业产品。
+  mentions: 1
+  status: candidate
+  figures: []
+- name: 奥斯汀·库珀
+  name_en: Austin Cooper
+  names_in_text:
+  - 奥斯汀·库珀
+  - Austin Cooper
+  type_hint: person
+  hint_by:
+  - 中文名+括号英文名
+  segments:
+  - c34.s11.p18
+  lines:
+  - 239
+  sample_sentence: 受统治者掌控的印度国家铁路也在20世纪30年代的广告宣传中使用了大量具有异国情调的图像，以此鼓励英国的旅行者乘坐火车游览印度。
+  mentions: 1
+  status: candidate
+  figures: []
+- name: 好地训练工业
+  name_en: ''
+  names_in_text:
+  - 好地训练工业
+  type_hint: procedure
+  hint_by:
+  - 词尾「工业」
+  segments:
+  - c34.s09.p08
+  lines:
+  - 161
+  sample_sentence: 如同国外的大型企业一样，塔塔公司在发展中还需要一些能够生产钢铁制品的公司，其中一些也取得了显著的成功，如上述开始于20 世纪30年代的印度钢铁和金属制品有限公司
+  mentions: 1
+  status: candidate
+  figures: []
+- name: 如吉卜林
+  name_en: Kipling
+  names_in_text:
+  - 如吉卜林
+  - Kipling
+  type_hint: term
+  hint_by:
+  - 中文名+括号英文名
+  segments:
+  - c34.s07.p07
+  lines:
+  - 119
+  sample_sentence: 在巴拉拉姆的辨析中，我们可以看到，甘地倡导的土布纺织并未令印度的经济得以独立，反而成为了一种自立的民族符号，从而鼓舞了无数人参与到反抗英国的斗争中来。
+  mentions: 1
+  status: candidate
+  figures: []
+- name: 如德林·甘吉林
+  name_en: Dhiren Ganguley
+  names_in_text:
+  - 如德林·甘吉林
+  - Dhiren Ganguley
+  type_hint: person
+  hint_by:
+  - 中文名+括号英文名
+  segments:
+  - c34.s12.p01
+  lines:
+  - 250
+  sample_sentence: 第一幅电影广告是1896年在《印度时代周刊》上为推广“电影放映机”而刊登的，仅于数月之前法国人卢米埃尔兄弟才在巴黎介绍过它。
+  mentions: 1
+  status: candidate
+  figures: []
+- name: 如艾琳·格雷
+  name_en: Eileen Gray
+  names_in_text:
+  - 如艾琳·格雷
+  - Eileen Gray
+  type_hint: person
+  hint_by:
+  - 中文名+括号英文名
+  segments:
+  - c34.s06.p04
+  lines:
+  - 81
+  sample_sentence: '在以欧洲现代风格设计的宫殿中，最具代表性的当属马尼克花园（Manik Bagh），这是印多尔王公叶什旺特·饶·霍尔卡尔二世（Maharaja Yeshwant '
+  mentions: 1
+  status: candidate
+  figures: []
+- name: 如英美烟草公司
+  name_en: British American Tobacco Company
+  names_in_text:
+  - 如英美烟草公司
+  - British American Tobacco Company
+  type_hint: person
+  hint_by:
+  - 中文名+括号英文名
+  segments:
+  - c34.s13.p02
+  lines:
+  - 273
+  sample_sentence: 最初，胡文虎自己设计了虎标万金油的海报，但随后他便招聘了知名商业艺术家来打造自己的广告宣传，其中最为重要的便是香港月份牌设计师关蕙农。
+  mentions: 1
+  status: candidate
+  figures: []
+- name: 如西屋
+  name_en: Westinghouse
+  names_in_text:
+  - 如西屋
+  - Westinghouse
+  type_hint: term
+  hint_by:
+  - 中文名+括号英文名
+  segments:
+  - c34.s09.p06
+  lines:
+  - 157
+  sample_sentence: 面对众多困难，仅有少数公司能够扩展为大型企业，塔塔钢铁公司（Tata Iron and Steel Company, TISCO）是其中最为成功的，虽然它 只是
+  mentions: 1
+  status: candidate
+  figures: []
+- name: 如路易威登
+  name_en: Louis Vuitton
+  names_in_text:
+  - 如路易威登
+  - Louis Vuitton
+  type_hint: person
+  hint_by:
+  - 中文名+括号英文名
+  segments:
+  - c34.s06.p02
+  lines:
+  - 77
+  sample_sentence: 英国商品及服务的消费者上至豪奢至极的王公贵族，下至接受过大学教育的亲英派文员及其他专业人士。
+  mentions: 1
+  status: candidate
+  figures: []
+- name: 威廉·斯宾塞·巴德托普勒斯
+  name_en: William Spencer Bagdatopolos
+  names_in_text:
+  - 威廉·斯宾塞·巴德托普勒斯
+  - William Spencer Bagdatopolos
+  type_hint: person
+  hint_by:
+  - 中文名+括号英文名+生卒年1888—1965
+  segments:
+  - c34.s11.p18
+  lines:
+  - 239
+  sample_sentence: 受统治者掌控的印度国家铁路也在20世纪30年代的广告宣传中使用了大量具有异国情调的图像，以此鼓励英国的旅行者乘坐火车游览印度。
+  mentions: 1
+  status: candidate
+  figures: []
+- name: 孟买之音
+  name_en: Bombay Talkies
+  names_in_text:
+  - 孟买之音
+  - Bombay Talkies
+  type_hint: person
+  hint_by:
+  - 中文名+括号英文名
+  segments:
+  - c34.s12.p01
+  lines:
+  - 250
+  sample_sentence: 第一幅电影广告是1896年在《印度时代周刊》上为推广“电影放映机”而刊登的，仅于数月之前法国人卢米埃尔兄弟才在巴黎介绍过它。
+  mentions: 1
+  status: candidate
+  figures: []
+- name: 孟买地区
+  name_en: ''
+  names_in_text:
+  - 孟买地区
+  type_hint: place
+  hint_by:
+  - 地名后缀「地区」
+  segments:
+  - c34.s09.p04
+  lines:
+  - 153
+  sample_sentence: 无论印度工业设计师及工程师如何缺乏训练，内战时期出现的一大批中小型企业还是在以机器取代手工进行生产，不过，其中大多数企业很快就不复存在，仅有很少的一部分获得了成
+  mentions: 1
+  status: candidate
+  figures: []
+- name: 孟买梦想家居展览会
+  name_en: ''
+  names_in_text:
+  - 孟买梦想家居展览会
+  type_hint: term
+  hint_by:
+  - 引号内术语
+  segments:
+  - c34.s06.p07
+  lines:
+  - 95
+  sample_sentence: 一战之后，中产阶级虽然在总人口中仍然仅占很少的比例，但他们的数量却有了显著的提高，他们推动了如家具、灯具这类廉价的大批量产品在市场上的发展，在上个世纪20年代末
+  mentions: 1
+  status: candidate
+  figures: []
+- name: 孟加拉人拉玛南达·查特吉
+  name_en: Ramananda Chatterjee
+  names_in_text:
+  - 孟加拉人拉玛南达·查特吉
+  - Ramananda Chatterjee
+  type_hint: person
+  hint_by:
+  - 中文名+括号英文名+生卒年1865—1943
+  segments:
+  - c34.s10.p04
+  lines:
+  - 177
+  sample_sentence: 在印刷历史学家B.S.肯萨凡（B.S.Kesavan）的计算中，20世纪初期有超过500种报纸期刊付梓，其中由孟加拉人拉玛南达·查特吉(Ramananda Ch
+  mentions: 1
+  status: candidate
+  figures: []
+- name: 孟加拉地区
+  name_en: ''
+  names_in_text:
+  - 孟加拉地区
+  type_hint: place
+  hint_by:
+  - 地名后缀「地区」
+  segments:
+  - c34.s09.p03
+  lines:
+  - 151
+  sample_sentence: 1905年，当印度工业协会的活动开始减弱时，一个新的组织——印度工业会议接管了协会促进印度工业化的使命，经济历史学家和激进主义者R.C.达特是其第一任主席，成员
+  mentions: 1
+  status: candidate
+  figures: []
+- name: 孟加拉棉纺织工业
+  name_en: ''
+  names_in_text:
+  - 孟加拉棉纺织工业
+  type_hint: procedure
+  hint_by:
+  - 词尾「工业」
+  segments:
+  - c34.s05.p02
+  lines:
+  - 59
+  sample_sentence: 为了加快孟加拉棉纺织工业的发展，哈弗尔于1902年开始推广飞梭织布机，1733年，英国人约翰·凯（John Kay, 1704—1779）发明了这款机器，由此也
+  mentions: 1
+  status: candidate
+  figures: []
+- name: 安迪塔·格什
+  name_en: Anindita Ghosh
+  names_in_text:
+  - 安迪塔·格什
+  - Anindita Ghosh
+  type_hint: person
+  hint_by:
+  - 中文名+括号英文名
+  segments:
+  - c34.s16.p03
+  lines:
+  - 306
+  sample_sentence: 有关于印度平面设计的信息来源于以下资料：克里斯托弗·平尼（Christopher Pinney）是研究印度印刷文化的专家，他撰写了大量极具价值的专著与论文，其中
+  mentions: 1
+  status: candidate
+  figures: []
+- name: 实业家拉拉·斯里·拉姆
+  name_en: Lala Shri Ram
+  names_in_text:
+  - 实业家拉拉·斯里·拉姆
+  - Lala Shri Ram
+  type_hint: person
+  hint_by:
+  - 中文名+括号英文名+生卒年1884—1963
+  segments:
+  - c34.s09.p05
+  lines:
+  - 155
+  sample_sentence: 由于受到“抵制英国货运动”的影响，孟加拉省出现了大量中小型企业。
+  mentions: 1
+  status: candidate
+  figures: []
+- name: 家莫哈带·维什瓦纳特·杜兰代
+  name_en: Mahadev Vishwanath Dhurandhar
+  names_in_text:
+  - 家莫哈带·维什瓦纳特·杜兰代
+  - Mahadev Vishwanath Dhurandhar
+  type_hint: person
+  hint_by:
+  - 中文名+括号英文名+生卒年1867—1944
+  segments:
+  - c34.s11.p10
+  lines:
+  - 208
+  sample_sentence: 将产品与精神图像或故事结合的策略在1932年为伍德沃德婴儿肠痛水（Woodward's Gripe Water）的月份牌设计中表现得十分明显，印度画家莫哈带·维
+  mentions: 1
+  status: candidate
+  figures: []
+- name: 巅峰时期
+  name_en: ''
+  names_in_text:
+  - 巅峰时期
+  type_hint: term
+  hint_by:
+  - 词尾「时期」
+  segments:
+  - c34.s14.p05
+  lines:
+  - 292
+  sample_sentence: 因为有最好的石印技术及其他先进的印刷技术，关蕙农的公司在当时首屈一指，在迈向成功后，新加坡、广州和上海的分公司相继开设，到了20世纪30年代的巅峰时期，公司每4
+  mentions: 1
+  status: candidate
+  figures: []
+- name: 工匠技术
+  name_en: ''
+  names_in_text:
+  - 工匠技术
+  type_hint: procedure
+  hint_by:
+  - 词尾「技术」
+  segments:
+  - c34.s09.p02
+  lines:
+  - 149
+  sample_sentence: 1900 年，印度国民大会党成立了一个工业委员会，次年开始以工业展览作为每次会议的一部分，1904 年，科学与工业教育促进协会的出现对于工业企业而言是一项重要的
+  mentions: 1
+  status: candidate
+  figures: []
+- name: 工商部
+  name_en: Department of Commerce and Industry
+  names_in_text:
+  - 工商部
+  - Department of Commerce and Industry
+  type_hint: term
+  hint_by:
+  - 中文名+括号英文名
+  segments:
+  - c34.s08.p01
+  lines:
+  - 123
+  sample_sentence: 自1899年到1905年间，柯曾爵士（Lord Curzon）担任印度总督，他视自己为印度工业化的推动者，1905年，他创建了工商部（Department of
+  mentions: 1
+  status: candidate
+  figures: []
+- name: 工技艺源自印度之神维斯瓦卡玛
+  name_en: Visvakarma
+  names_in_text:
+  - 工技艺源自印度之神维斯瓦卡玛
+  - Visvakarma
+  type_hint: term
+  hint_by:
+  - 中文名+括号英文名
+  segments:
+  - c34.s05.p06
+  lines:
+  - 67
+  sample_sentence: 这段友谊的另一个结果便表现在库马拉斯瓦米出版于1909年的著作《印度工匠》（The Indian Craftsman）中，阿什比为此书撰写了前言，文中投射于印度
+  mentions: 1
+  status: candidate
+  figures: []
+- name: 巴伯拉·佩因特
+  name_en: Baburao Painter
+  names_in_text:
+  - 巴伯拉·佩因特
+  - Baburao Painter
+  type_hint: person
+  hint_by:
+  - 中文名+括号英文名
+  segments:
+  - c34.s12.p01
+  lines:
+  - 250
+  sample_sentence: 第一幅电影广告是1896年在《印度时代周刊》上为推广“电影放映机”而刊登的，仅于数月之前法国人卢米埃尔兄弟才在巴黎介绍过它。
+  mentions: 1
+  status: candidate
+  figures:
+  - 图34.08
+- name: 巴塔公司
+  name_en: Bata
+  names_in_text:
+  - 巴塔公司
+  - Bata
+  type_hint: term
+  hint_by:
+  - 中文名+括号英文名
+  segments:
+  - c34.s11.p04
+  lines:
+  - 187
+  sample_sentence: 在一战即将结束的时候，印度中产阶级狂热的消费倾向吸引了海外众多大型公司前来设厂或拓展营销业务。
+  mentions: 1
+  status: candidate
+  figures: []
+- name: 巴特电影公司
+  name_en: Prabhat Film Company
+  names_in_text:
+  - 巴特电影公司
+  - Prabhat Film Company
+  type_hint: person
+  hint_by:
+  - 中文名+括号英文名
+  segments:
+  - c34.s12.p01
+  lines:
+  - 250
+  sample_sentence: 第一幅电影广告是1896年在《印度时代周刊》上为推广“电影放映机”而刊登的，仅于数月之前法国人卢米埃尔兄弟才在巴黎介绍过它。
+  mentions: 1
+  status: candidate
+  figures: []
+- name: 布尔乔亚
+  name_en: Georges Djo-Bourgeois
+  names_in_text:
+  - 布尔乔亚
+  - Georges Djo-Bourgeois
+  type_hint: person
+  hint_by:
+  - 中文名+括号英文名
+  segments:
+  - c34.s06.p04
+  lines:
+  - 81
+  sample_sentence: '在以欧洲现代风格设计的宫殿中，最具代表性的当属马尼克花园（Manik Bagh），这是印多尔王公叶什旺特·饶·霍尔卡尔二世（Maharaja Yeshwant '
+  mentions: 1
+  status: candidate
+  figures: []
+- name: 师伊凡·达·希瓦尔·布鲁恩斯
+  name_en: Ivan Da Silva Bruhns
+  names_in_text:
+  - 师伊凡·达·希瓦尔·布鲁恩斯
+  - Ivan Da Silva Bruhns
+  type_hint: person
+  hint_by:
+  - 中文名+括号英文名+生卒年1881—1980
+  segments:
+  - c34.s06.p05
+  lines:
+  - 91
+  sample_sentence: Corbusier）和贝里安（Perriand）的长躺椅，装饰有几何纹样的地毯则由法国家具及地毯设计师伊凡·达·希瓦尔·布鲁恩斯（Ivan Da Silva B
+  mentions: 1
+  status: candidate
+  figures: []
+- name: 帕克
+  name_en: D.G.Phalke
+  names_in_text:
+  - 帕克
+  - D.G.Phalke
+  type_hint: term
+  hint_by:
+  - 中文名+括号英文名
+  segments:
+  - c34.s12.p01
+  lines:
+  - 250
+  sample_sentence: 第一幅电影广告是1896年在《印度时代周刊》上为推广“电影放映机”而刊登的，仅于数月之前法国人卢米埃尔兄弟才在巴黎介绍过它。
+  mentions: 1
+  status: candidate
+  figures: []
+- name: 帕尔塔·米特
+  name_en: Partha Mitter
+  names_in_text:
+  - 帕尔塔·米特
+  - Partha Mitter
+  type_hint: person
+  hint_by:
+  - 中文名+括号英文名
+  segments:
+  - c34.s16.p03
+  lines:
+  - 306
+  sample_sentence: 有关于印度平面设计的信息来源于以下资料：克里斯托弗·平尼（Christopher Pinney）是研究印度印刷文化的专家，他撰写了大量极具价值的专著与论文，其中
+  mentions: 1
+  status: candidate
+  figures: []
+- name: 广生行化妆品公司
+  name_en: Kwong Sang Hong cosmetics company
+  names_in_text:
+  - 广生行化妆品公司
+  - Kwong Sang Hong cosmetics company
+  type_hint: person
+  hint_by:
+  - 中文名+括号英文名
+  segments:
+  - c34.s14.p05
+  lines:
+  - 292
+  sample_sentence: 因为有最好的石印技术及其他先进的印刷技术，关蕙农的公司在当时首屈一指，在迈向成功后，新加坡、广州和上海的分公司相继开设，到了20世纪30年代的巅峰时期，公司每4
+  mentions: 1
+  status: candidate
+  figures: []
+- name: 库马拉斯瓦米前往奇平坎普登
+  name_en: Chipping Campden
+  names_in_text:
+  - 库马拉斯瓦米前往奇平坎普登
+  - Chipping Campden
+  type_hint: person
+  hint_by:
+  - 中文名+括号英文名
+  segments:
+  - c34.s05.p05
+  lines:
+  - 65
+  sample_sentence: 哈弗尔的反工业观点来自研究南亚艺术的锡兰籍英国学者阿南达·肯特·库马拉斯瓦米（Ananda Kentish Coomaraswamy, 1877—1947），他
+  mentions: 1
+  status: candidate
+  figures: []
+- name: 废除马德拉斯工业
+  name_en: ''
+  names_in_text:
+  - 废除马德拉斯工业
+  type_hint: procedure
+  hint_by:
+  - 词尾「工业」
+  segments:
+  - c34.s08.p09
+  lines:
+  - 139
+  sample_sentence: 有相当多的人反对莫利爵士废除马德拉斯工业部的决定，随后，英国的殖民统治在一定程度上走回了原路。
+  mentions: 1
+  status: candidate
+  figures: []
+- name: 开始新工业
+  name_en: ''
+  names_in_text:
+  - 开始新工业
+  type_hint: procedure
+  hint_by:
+  - 词尾「工业」
+  segments:
+  - c34.s04.p04
+  lines:
+  - 47
+  sample_sentence: “抵制英国货运动”并非仅有一条策略，它的部分想法是开始新工业，另一些则是倾向于强化本土手工艺人。
+  mentions: 1
+  status: candidate
+  figures: []
+- name: 弗雷德·泰勒
+  name_en: Fred Taylor
+  names_in_text:
+  - 弗雷德·泰勒
+  - Fred Taylor
+  type_hint: person
+  hint_by:
+  - 中文名+括号英文名
+  segments:
+  - c34.s11.p18
+  lines:
+  - 239
+  sample_sentence: 受统治者掌控的印度国家铁路也在20世纪30年代的广告宣传中使用了大量具有异国情调的图像，以此鼓励英国的旅行者乘坐火车游览印度。
+  mentions: 1
+  status: candidate
+  figures: []
+- name: 强鹿
+  name_en: John Deere
+  names_in_text:
+  - 强鹿
+  - John Deere
+  type_hint: person
+  hint_by:
+  - 中文名+括号英文名
+  segments:
+  - c34.s09.p06
+  lines:
+  - 157
+  sample_sentence: 面对众多困难，仅有少数公司能够扩展为大型企业，塔塔钢铁公司（Tata Iron and Steel Company, TISCO）是其中最为成功的，虽然它 只是
+  mentions: 1
+  status: candidate
+  figures: []
+- name: 当印度工业
+  name_en: ''
+  names_in_text:
+  - 当印度工业
+  type_hint: procedure
+  hint_by:
+  - 词尾「工业」
+  segments:
+  - c34.s09.p03
+  lines:
+  - 151
+  sample_sentence: 1905年，当印度工业协会的活动开始减弱时，一个新的组织——印度工业会议接管了协会促进印度工业化的使命，经济历史学家和激进主义者R.C.达特是其第一任主席，成员
+  mentions: 1
+  status: candidate
+  figures: []
+- name: 当属马尼克花园
+  name_en: Manik Bagh
+  names_in_text:
+  - 当属马尼克花园
+  - Manik Bagh
+  type_hint: person
+  hint_by:
+  - 中文名+括号英文名
+  segments:
+  - c34.s06.p04
+  lines:
+  - 81
+  sample_sentence: '在以欧洲现代风格设计的宫殿中，最具代表性的当属马尼克花园（Manik Bagh），这是印多尔王公叶什旺特·饶·霍尔卡尔二世（Maharaja Yeshwant '
+  mentions: 1
+  status: candidate
+  figures: []
+- name: 彩色平版技术
+  name_en: ''
+  names_in_text:
+  - 彩色平版技术
+  type_hint: procedure
+  hint_by:
+  - 词尾「技术」
+  segments:
+  - c34.s10.p02
+  lines:
+  - 173
+  sample_sentence: Brijbasi）等人，而印刷文化自19世纪开始便已在加尔各答艺术工作室、拉维·瓦尔马工作室（Ravi Varma Studio）等地普及，这就保证了采用彩色平
+  mentions: 1
+  status: candidate
+  figures: []
+- name: 彩色石印技术
+  name_en: ''
+  names_in_text:
+  - 彩色石印技术
+  type_hint: procedure
+  hint_by:
+  - 词尾「技术」
+  segments:
+  - c34.s16.p03
+  lines:
+  - 306
+  sample_sentence: 有关于印度平面设计的信息来源于以下资料：克里斯托弗·平尼（Christopher Pinney）是研究印度印刷文化的专家，他撰写了大量极具价值的专著与论文，其中
+  mentions: 1
+  status: candidate
+  figures: []
+- name: 待印度手工业
+  name_en: ''
+  names_in_text:
+  - 待印度手工业
+  type_hint: procedure
+  hint_by:
+  - 词尾「工业」
+  segments:
+  - c34.s16.p01
+  lines:
+  - 302
+  sample_sentence: 由印度学者撰写的有关于印度工业化经济历史的材料数量极多，其中包括D.R.甘吉尔（D.R.Gadgil）的《近代印度工业变革，1860—1939》（The Ind
+  mentions: 1
+  status: candidate
+  figures: []
+- name: 德国人埃卡特·穆特修斯
+  name_en: Eckart Muthesius
+  names_in_text:
+  - 德国人埃卡特·穆特修斯
+  - Eckart Muthesius
+  type_hint: person
+  hint_by:
+  - 中文名+括号英文名+生卒年1904—1989
+  segments:
+  - c34.s06.p04
+  lines:
+  - 81
+  sample_sentence: '在以欧洲现代风格设计的宫殿中，最具代表性的当属马尼克花园（Manik Bagh），这是印多尔王公叶什旺特·饶·霍尔卡尔二世（Maharaja Yeshwant '
+  mentions: 1
+  status: candidate
+  figures: []
+- name: 德巴什希·班纳吉
+  name_en: Debashish Banerji
+  names_in_text:
+  - 德巴什希·班纳吉
+  - Debashish Banerji
+  type_hint: person
+  hint_by:
+  - 中文名+括号英文名
+  segments:
+  - c34.s16.p01
+  lines:
+  - 302
+  sample_sentence: 由印度学者撰写的有关于印度工业化经济历史的材料数量极多，其中包括D.R.甘吉尔（D.R.Gadgil）的《近代印度工业变革，1860—1939》（The Ind
+  mentions: 1
+  status: candidate
+  figures: []
+- name: 感当来自美国史密斯兄弟止咳水
+  name_en: Smith Brothers cough drops
+  names_in_text:
+  - 感当来自美国史密斯兄弟止咳水
+  - Smith Brothers cough drops
+  type_hint: person
+  hint_by:
+  - 中文名+括号英文名
+  segments:
+  - c34.s14.p05
+  lines:
+  - 292
+  sample_sentence: 因为有最好的石印技术及其他先进的印刷技术，关蕙农的公司在当时首屈一指，在迈向成功后，新加坡、广州和上海的分公司相继开设，到了20世纪30年代的巅峰时期，公司每4
+  mentions: 1
+  status: candidate
+  figures: []
+- name: 战当来自纺织工业
+  name_en: ''
+  names_in_text:
+  - 战当来自纺织工业
+  type_hint: procedure
+  hint_by:
+  - 词尾「工业」
+  segments:
+  - c34.s03.p01
+  lines:
+  - 19
+  sample_sentence: 英国行使其帝国权力的一种方式就是在印度市场上广泛地销售其工业产品。
+  mentions: 1
+  status: candidate
+  figures: []
+- name: 手工业
+  name_en: ''
+  names_in_text:
+  - 手工业
+  type_hint: procedure
+  hint_by:
+  - 词尾「工业」
+  segments:
+  - c34.s05.p07
+  lines:
+  - 69
+  sample_sentence: 在1910年抵达印度之后，库马拉斯瓦米在这里居住了3年，他开始更直接地接触到印度的社会和政治生活，在1911年出版的散文集《艺术与抵制英国货运动》（Art an
+  mentions: 1
+  status: candidate
+  figures: []
+- name: 手工业协会
+  name_en: ''
+  names_in_text:
+  - 手工业协会
+  type_hint: term
+  hint_by:
+  - 引号内术语
+  segments:
+  - c34.s05.p05
+  lines:
+  - 65
+  sample_sentence: 哈弗尔的反工业观点来自研究南亚艺术的锡兰籍英国学者阿南达·肯特·库马拉斯瓦米（Ananda Kentish Coomaraswamy, 1877—1947），他
+  mentions: 1
+  status: candidate
+  figures: []
+- name: 手工技术
+  name_en: ''
+  names_in_text:
+  - 手工技术
+  type_hint: procedure
+  hint_by:
+  - 词尾「技术」
+  segments:
+  - c34.s08.p07
+  lines:
+  - 135
+  sample_sentence: 1912年，他在马德拉斯出版了一本名为《印度工业进化》（Industrial Evolution in India）的论文集，其有关于手工技术乃工业化之基础的信
+  mentions: 1
+  status: candidate
+  figures: []
+- name: 拉维·瓦尔马工作室
+  name_en: Ravi Varma Studio
+  names_in_text:
+  - 拉维·瓦尔马工作室
+  - Ravi Varma Studio
+  type_hint: person
+  hint_by:
+  - 中文名+括号英文名
+  segments:
+  - c34.s10.p02
+  lines:
+  - 173
+  sample_sentence: Brijbasi）等人，而印刷文化自19世纪开始便已在加尔各答艺术工作室、拉维·瓦尔马工作室（Ravi Varma Studio）等地普及，这就保证了采用彩色平
+  mentions: 1
+  status: candidate
+  figures: []
+- name: 拉贾·拉维·瓦尔马
+  name_en: ''
+  names_in_text:
+  - 拉贾·拉维·瓦尔马
+  type_hint: work
+  hint_by:
+  - 图版图34.06
+  segments: []
+  lines:
+  - 234
+  sample_sentence: 拉贾·拉维·瓦尔马，王公香烟，月份牌，1912 年，私人收藏。
+  mentions: 1
+  status: candidate
+  figures:
+  - 图34.06
+- name: 拉贾斯坦邦
+  name_en: ''
+  names_in_text:
+  - 拉贾斯坦邦
+  type_hint: place
+  hint_by:
+  - 地名后缀「邦」
+  segments:
+  - c34.s11.p18
+  lines:
+  - 239
+  sample_sentence: 受统治者掌控的印度国家铁路也在20世纪30年代的广告宣传中使用了大量具有异国情调的图像，以此鼓励英国的旅行者乘坐火车游览印度。
+  mentions: 1
+  status: candidate
+  figures: []
+- name: 拉贾特·康塔雷
+  name_en: Rajat Kanta Ray
+  names_in_text:
+  - 拉贾特·康塔雷
+  - Rajat Kanta Ray
+  type_hint: person
+  hint_by:
+  - 中文名+括号英文名
+  segments:
+  - c34.s16.p01
+  lines:
+  - 302
+  sample_sentence: 由印度学者撰写的有关于印度工业化经济历史的材料数量极多，其中包括D.R.甘吉尔（D.R.Gadgil）的《近代印度工业变革，1860—1939》（The Ind
+  mentions: 1
+  status: candidate
+  figures: []
+- name: 持复兴传统手工业
+  name_en: ''
+  names_in_text:
+  - 持复兴传统手工业
+  type_hint: procedure
+  hint_by:
+  - 词尾「工业」
+  segments:
+  - c34.s05.p01
+  lines:
+  - 57
+  sample_sentence: '如同追随其后的艺术管理者约翰·洛克亚德·吉卜林（John Lockyard Kipling）和乔治·伯德伍德（George Birdwood）一样，E. B. '
+  mentions: 1
+  status: candidate
+  figures: []
+- name: 探寻印度未来工业
+  name_en: ''
+  names_in_text:
+  - 探寻印度未来工业
+  type_hint: procedure
+  hint_by:
+  - 词尾「工业」
+  segments:
+  - c34.s08.p09
+  lines:
+  - 139
+  sample_sentence: 有相当多的人反对莫利爵士废除马德拉斯工业部的决定，随后，英国的殖民统治在一定程度上走回了原路。
+  mentions: 1
+  status: candidate
+  figures: []
+- name: 推行工业
+  name_en: ''
+  names_in_text:
+  - 推行工业
+  type_hint: procedure
+  hint_by:
+  - 词尾「工业」
+  segments:
+  - c34.s04.p01
+  lines:
+  - 41
+  sample_sentence: 较之于欧美国家而言，印度的许多工厂在推行工业化的过程中遇到了更大的阻力，尤其是对于英国的生产商而言，他们更希望印度依然还是自己产品的销售市场，而非经济竞争对手。
+  mentions: 1
+  status: candidate
+  figures: []
+- name: 提高技术
+  name_en: ''
+  names_in_text:
+  - 提高技术
+  type_hint: procedure
+  hint_by:
+  - 词尾「技术」
+  segments:
+  - c34.s08.p10
+  lines:
+  - 141
+  sample_sentence: 这份详细的建议中还写到应当在省内设立工业部，以协调帝国工业服务（Imperial Industrial Service），提高技术教育，并为新兴的示范工厂提供技
+  mentions: 1
+  status: candidate
+  figures: []
+- name: 斯瓦德希老式留声机
+  name_en: ''
+  names_in_text:
+  - 斯瓦德希老式留声机
+  type_hint: term
+  hint_by:
+  - 引号内术语
+  segments:
+  - c34.s05.p04
+  lines:
+  - 63
+  sample_sentence: 在哈弗尔的愿景中，为了脱离工业化的可怕影响，印度人便应当生活在没有科技的环境中，无论是电话、汽车，还是“斯瓦德希老式留声机”（swadeshigramophon
+  mentions: 1
+  status: candidate
+  figures: []
+- name: 新工业
+  name_en: ''
+  names_in_text:
+  - 新工业
+  type_hint: procedure
+  hint_by:
+  - 词尾「工业」
+  segments:
+  - c34.s08.p09
+  lines:
+  - 139
+  sample_sentence: 有相当多的人反对莫利爵士废除马德拉斯工业部的决定，随后，英国的殖民统治在一定程度上走回了原路。
+  mentions: 1
+  status: candidate
+  figures: []
+- name: 方模式去发展工业
+  name_en: ''
+  names_in_text:
+  - 方模式去发展工业
+  type_hint: procedure
+  hint_by:
+  - 词尾「工业」
+  segments:
+  - c34.s01.p01
+  lines:
+  - 9
+  sample_sentence: 在20世纪之初，印度的工业化进程面临着无数的可能性，在抵抗英国的殖民统治时，他们缺乏资金和人力，尤其缺乏大批量产品的销售市场。
+  mentions: 1
+  status: candidate
+  figures: []
+- name: 无论印度工业
+  name_en: ''
+  names_in_text:
+  - 无论印度工业
+  type_hint: procedure
+  hint_by:
+  - 词尾「工业」
+  segments:
+  - c34.s09.p04
+  lines:
+  - 153
+  sample_sentence: 无论印度工业设计师及工程师如何缺乏训练，内战时期出现的一大批中小型企业还是在以机器取代手工进行生产，不过，其中大多数企业很快就不复存在，仅有很少的一部分获得了成
+  mentions: 1
+  status: candidate
+  figures: []
+- name: 日光牌香皂
+  name_en: Sunlight Soap
+  names_in_text:
+  - 日光牌香皂
+  - Sunlight Soap
+  type_hint: person
+  hint_by:
+  - 中文名+括号英文名
+  segments:
+  - c34.s11.p11
+  lines:
+  - 216
+  sample_sentence: 策略是为了同时迎合印度与英国的受众。
+  mentions: 1
+  status: candidate
+  figures: []
+- name: 早已完成工业
+  name_en: ''
+  names_in_text:
+  - 早已完成工业
+  type_hint: procedure
+  hint_by:
+  - 词尾「工业」
+  segments:
+  - c34.s09.p11
+  lines:
+  - 167
+  sample_sentence: 塔塔、沃尔昌德以及柏拉都是富有见地的企业家，他们坚信印度一旦独立，必将与早已完成工业化进程的国家展开竞争。
+  mentions: 1
+  status: candidate
+  figures: []
+- name: 明智结合
+  name_en: ''
+  names_in_text:
+  - 明智结合
+  type_hint: term
+  hint_by:
+  - 引号内术语
+  segments:
+  - c34.s08.p07
+  lines:
+  - 135
+  sample_sentence: 1912年，他在马德拉斯出版了一本名为《印度工业进化》（Industrial Evolution in India）的论文集，其有关于手工技术乃工业化之基础的信
+  mentions: 1
+  status: candidate
+  figures: []
+- name: 普什帕·辛达
+  name_en: Pushpa Sindar
+  names_in_text:
+  - 普什帕·辛达
+  - Pushpa Sindar
+  type_hint: person
+  hint_by:
+  - 中文名+括号英文名
+  segments:
+  - c34.s16.p03
+  lines:
+  - 306
+  sample_sentence: 有关于印度平面设计的信息来源于以下资料：克里斯托弗·平尼（Christopher Pinney）是研究印度印刷文化的专家，他撰写了大量极具价值的专著与论文，其中
+  mentions: 1
+  status: candidate
+  figures: []
+- name: 月份牌
+  name_en: Calendar posters
+  names_in_text:
+  - 月份牌
+  - Calendar posters
+  type_hint: term
+  hint_by:
+  - 中文名+括号英文名
+  segments:
+  - c34.s01.p03
+  lines:
+  - 13
+  sample_sentence: 无论怎样，并非仅是西方国家在东南亚地区及中国香港销售他们的产品，对于日本和中国内地商品而言，这里也是一个巨大的市场。
+  mentions: 1
+  status: candidate
+  figures: []
+- name: 月份牌王
+  name_en: ''
+  names_in_text:
+  - 月份牌王
+  type_hint: term
+  hint_by:
+  - 引号内术语
+  segments:
+  - c34.s14.p04
+  lines:
+  - 290
+  sample_sentence: 香港制造能力的进步还表现在了平面设计的发展中，它不仅被用于制作新工业产品的广告与包装，还广泛地应用在中国香港生产的众多药品上。
+  mentions: 1
+  status: candidate
+  figures: []
+- name: 朱迪斯·布朗
+  name_en: Judith Brown
+  names_in_text:
+  - 朱迪斯·布朗
+  - Judith Brown
+  type_hint: person
+  hint_by:
+  - 中文名+括号英文名
+  segments:
+  - c34.s16.p01
+  lines:
+  - 302
+  sample_sentence: 由印度学者撰写的有关于印度工业化经济历史的材料数量极多，其中包括D.R.甘吉尔（D.R.Gadgil）的《近代印度工业变革，1860—1939》（The Ind
+  mentions: 1
+  status: candidate
+  figures: []
+- name: 机械工业
+  name_en: ''
+  names_in_text:
+  - 机械工业
+  type_hint: procedure
+  hint_by:
+  - 词尾「工业」
+  segments:
+  - c34.s05.p06
+  lines:
+  - 67
+  sample_sentence: 这段友谊的另一个结果便表现在库马拉斯瓦米出版于1909年的著作《印度工匠》（The Indian Craftsman）中，阿什比为此书撰写了前言，文中投射于印度
+  mentions: 1
+  status: candidate
+  figures: []
+- name: 来发展工业
+  name_en: ''
+  names_in_text:
+  - 来发展工业
+  type_hint: procedure
+  hint_by:
+  - 词尾「工业」
+  segments:
+  - c34.s09.p01
+  lines:
+  - 147
+  sample_sentence: 在 1910 年的年会中，印度国民大会党将本土手工业的衰弱归因于英国工业的入侵，这也是印度穷困景象的根源所在。
+  mentions: 1
+  status: candidate
+  figures: []
+- name: 来自英国大工业
+  name_en: ''
+  names_in_text:
+  - 来自英国大工业
+  type_hint: procedure
+  hint_by:
+  - 词尾「工业」
+  segments:
+  - c34.s03.p07
+  lines:
+  - 37
+  sample_sentence: 在考量传统手工业地位所受的影响时可见，无论是乡村中的手工艺人，还是为奢侈市场工作的高水准手工艺人，无不受到了来自英国大工业产品的显著影响，然而，这仅是传统手工业
+  mentions: 1
+  status: candidate
+  figures: []
+- name: 杰工程工坊
+  name_en: ''
+  names_in_text:
+  - 杰工程工坊
+  type_hint: term
+  hint_by:
+  - 引号内术语
+  segments:
+  - c34.s09.p05
+  lines:
+  - 155
+  sample_sentence: 由于受到“抵制英国货运动”的影响，孟加拉省出现了大量中小型企业。
+  mentions: 1
+  status: candidate
+  figures: []
+- name: 查尔斯·阿什
+  name_en: Charles Ashbee
+  names_in_text:
+  - 查尔斯·阿什
+  - Charles Ashbee
+  type_hint: person
+  hint_by:
+  - 中文名+括号英文名
+  segments:
+  - c34.s05.p05
+  lines:
+  - 65
+  sample_sentence: 哈弗尔的反工业观点来自研究南亚艺术的锡兰籍英国学者阿南达·肯特·库马拉斯瓦米（Ananda Kentish Coomaraswamy, 1877—1947），他
+  mentions: 1
+  status: candidate
+  figures: []
+- name: 柯曾爵士
+  name_en: Lord Curzon
+  names_in_text:
+  - 柯曾爵士
+  - Lord Curzon
+  type_hint: person
+  hint_by:
+  - 中文名+括号英文名
+  segments:
+  - c34.s08.p01
+  lines:
+  - 123
+  sample_sentence: 自1899年到1905年间，柯曾爵士（Lord Curzon）担任印度总督，他视自己为印度工业化的推动者，1905年，他创建了工商部（Department of
+  mentions: 1
+  status: candidate
+  figures: []
+- name: 柯达
+  name_en: Kodak
+  names_in_text:
+  - 柯达
+  - Kodak
+  type_hint: term
+  hint_by:
+  - 中文名+括号英文名
+  segments:
+  - c34.s11.p04
+  lines:
+  - 187
+  sample_sentence: 在一战即将结束的时候，印度中产阶级狂热的消费倾向吸引了海外众多大型公司前来设厂或拓展营销业务。
+  mentions: 1
+  status: candidate
+  figures:
+  - 图34.07
+- name: 欧洲工业
+  name_en: ''
+  names_in_text:
+  - 欧洲工业
+  type_hint: procedure
+  hint_by:
+  - 词尾「工业」
+  segments:
+  - c34.s07.p07
+  lines:
+  - 119
+  sample_sentence: 在巴拉拉姆的辨析中，我们可以看到，甘地倡导的土布纺织并未令印度的经济得以独立，反而成为了一种自立的民族符号，从而鼓舞了无数人参与到反抗英国的斗争中来。
+  mentions: 1
+  status: candidate
+  figures: []
+- name: 欧洲工厂体系
+  name_en: ''
+  names_in_text:
+  - 欧洲工厂体系
+  type_hint: term
+  hint_by:
+  - 词尾「体系」
+  segments:
+  - c34.s08.p07
+  lines:
+  - 135
+  sample_sentence: 1912年，他在马德拉斯出版了一本名为《印度工业进化》（Industrial Evolution in India）的论文集，其有关于手工技术乃工业化之基础的信
+  mentions: 1
+  status: candidate
+  figures: []
+- name: 正如卡贾力·杰恩
+  name_en: Kajri Jain
+  names_in_text:
+  - 正如卡贾力·杰恩
+  - Kajri Jain
+  type_hint: person
+  hint_by:
+  - 中文名+括号英文名
+  segments:
+  - c34.s10.p04
+  lines:
+  - 177
+  sample_sentence: 在印刷历史学家B.S.肯萨凡（B.S.Kesavan）的计算中，20世纪初期有超过500种报纸期刊付梓，其中由孟加拉人拉玛南达·查特吉(Ramananda Ch
+  mentions: 1
+  status: candidate
+  figures: []
+- name: 正如威廉·莫里斯
+  name_en: William Morris
+  names_in_text:
+  - 正如威廉·莫里斯
+  - William Morris
+  type_hint: person
+  hint_by:
+  - 中文名+括号英文名
+  segments:
+  - c34.s05.p07
+  lines:
+  - 69
+  sample_sentence: 在1910年抵达印度之后，库马拉斯瓦米在这里居住了3年，他开始更直接地接触到印度的社会和政治生活，在1911年出版的散文集《艺术与抵制英国货运动》（Art an
+  mentions: 1
+  status: candidate
+  figures: []
+- name: 波兰设计师斯蒂芬·诺尔布林
+  name_en: Stefan Norblin
+  names_in_text:
+  - 波兰设计师斯蒂芬·诺尔布林
+  - Stefan Norblin
+  type_hint: person
+  hint_by:
+  - 中文名+括号英文名
+  segments:
+  - c34.s06.p03
+  lines:
+  - 79
+  sample_sentence: 贵族们对宫殿的审美品位跨度既可从印度的传统形式发展到欧洲古典风格，亦可从印度撒拉逊人发展到印度哥特式风格，前者是模仿印度本土伊斯兰形式和图案的艺术风格，后者则模
+  mentions: 1
+  status: candidate
+  figures: []
+- name: 流行
+  name_en: ''
+  names_in_text:
+  - 流行
+  type_hint: term
+  hint_by:
+  - 引号内术语
+  segments:
+  - c34.s16.p03
+  lines:
+  - 306
+  sample_sentence: 有关于印度平面设计的信息来源于以下资料：克里斯托弗·平尼（Christopher Pinney）是研究印度印刷文化的专家，他撰写了大量极具价值的专著与论文，其中
+  mentions: 1
+  status: candidate
+  figures: []
+- name: 消费文化
+  name_en: ''
+  names_in_text:
+  - 消费文化
+  type_hint: procedure
+  hint_by:
+  - 词尾「文化」
+  segments:
+  - c34.s16.p05
+  lines:
+  - 310
+  sample_sentence: Packaging）在药品包装设计方面提供了有用的资料；舍曼·科克伦（Sherman Cochran）的专著《中医：中国及东南亚的消费文化》（Chinese M
+  mentions: 1
+  status: candidate
+  figures: []
+- name: 火车站零售车
+  name_en: ''
+  names_in_text:
+  - 火车站零售车
+  type_hint: work
+  hint_by:
+  - 图版图34.01
+  segments: []
+  lines:
+  - 28
+  sample_sentence: 火车站零售车，20 世纪 20 年代。
+  mentions: 1
+  status: candidate
+  figures:
+  - 图34.01
+- name: 焦特布尔
+  name_en: Jodhpur
+  names_in_text:
+  - 焦特布尔
+  - Jodhpur
+  type_hint: term
+  hint_by:
+  - 中文名+括号英文名
+  segments:
+  - c34.s06.p03
+  lines:
+  - 79
+  sample_sentence: 贵族们对宫殿的审美品位跨度既可从印度的传统形式发展到欧洲古典风格，亦可从印度撒拉逊人发展到印度哥特式风格，前者是模仿印度本土伊斯兰形式和图案的艺术风格，后者则模
+  mentions: 1
+  status: candidate
+  figures: []
+- name: 照片
+  name_en: ''
+  names_in_text:
+  - 照片
+  type_hint: term
+  hint_by:
+  - 引号内术语
+  segments:
+  - c34.s16.p03
+  lines:
+  - 306
+  sample_sentence: 有关于印度平面设计的信息来源于以下资料：克里斯托弗·平尼（Christopher Pinney）是研究印度印刷文化的专家，他撰写了大量极具价值的专著与论文，其中
+  mentions: 1
+  status: candidate
+  figures: []
+- name: 熟知工业
+  name_en: ''
+  names_in_text:
+  - 熟知工业
+  type_hint: procedure
+  hint_by:
+  - 词尾「工业」
+  segments:
+  - c34.s04.p02
+  lines:
+  - 43
+  sample_sentence: 印度仅有很少的资金来资助大型企业，这里最富有的贵族即便在英国的统治下，也保持着奢侈的生活方式，因此，他们对工业化的发展提不起任何兴趣。
+  mentions: 1
+  status: candidate
+  figures: []
+- name: 爱德利·诺顿
+  name_en: Eardley Norton
+  names_in_text:
+  - 爱德利·诺顿
+  - Eardley Norton
+  type_hint: person
+  hint_by:
+  - 中文名+括号英文名
+  segments:
+  - c34.s08.p05
+  lines:
+  - 131
+  sample_sentence: 1898年，查特顿受命于政府，在E.B.哈弗尔曾任校长的马德拉斯艺术学校开展了一个设计与生产铝制家用容器的项目，由此找到了一种适合于工业生产的全新材料。
+  mentions: 1
+  status: candidate
+  figures: []
+- name: 王公香烟
+  name_en: Maharaja Cigarettes
+  names_in_text:
+  - 王公香烟
+  - Maharaja Cigarettes
+  type_hint: person
+  hint_by:
+  - 中文名+括号英文名
+  segments:
+  - c34.s11.p13
+  lines:
+  - 220
+  sample_sentence: 拉维·瓦尔马也许是印度第一位通过商业美术盈利的画家，直至1906年去世之后，他的画作依然还盛行于广告业界。
+  mentions: 1
+  status: candidate
+  figures: []
+- name: 玛格丽特·博克-怀特
+  name_en: ''
+  names_in_text:
+  - 玛格丽特·博克-怀特
+  type_hint: work
+  hint_by:
+  - 图版图34.03
+  segments: []
+  lines:
+  - 105
+  sample_sentence: 玛格丽特·博克-怀特，甘地纺织印度土布，1946年。
+  mentions: 1
+  status: candidate
+  figures:
+  - 图34.03
+- name: 玻璃工业
+  name_en: ''
+  names_in_text:
+  - 玻璃工业
+  type_hint: procedure
+  hint_by:
+  - 词尾「工业」
+  segments:
+  - c34.s09.p04
+  lines:
+  - 153
+  sample_sentence: 无论印度工业设计师及工程师如何缺乏训练，内战时期出现的一大批中小型企业还是在以机器取代手工进行生产，不过，其中大多数企业很快就不复存在，仅有很少的一部分获得了成
+  mentions: 1
+  status: candidate
+  figures: []
+- name: 甘吉尔
+  name_en: D.R.Gadgil
+  names_in_text:
+  - 甘吉尔
+  - D.R.Gadgil
+  type_hint: term
+  hint_by:
+  - 中文名+括号英文名
+  segments:
+  - c34.s16.p01
+  lines:
+  - 302
+  sample_sentence: 由印度学者撰写的有关于印度工业化经济历史的材料数量极多，其中包括D.R.甘吉尔（D.R.Gadgil）的《近代印度工业变革，1860—1939》（The Ind
+  mentions: 1
+  status: candidate
+  figures: []
+- name: 甘地帽
+  name_en: ''
+  names_in_text:
+  - 甘地帽
+  type_hint: term
+  hint_by:
+  - 引号内术语
+  segments:
+  - c34.s07.p04
+  lines:
+  - 113
+  sample_sentence: 自从确认了英国社会无法成为自由印度的可行范本之后，甘地就开始拒绝使用欧洲的布料，而是穿着以印度土布制成的服装，其中包括一种可环绕在身上的腰布（dhoti），偶尔
+  mentions: 1
+  status: candidate
+  figures: []
+- name: 甘西亚德斯·柏拉
+  name_en: Ghanshyamdas Birla
+  names_in_text:
+  - 甘西亚德斯·柏拉
+  - Ghanshyamdas Birla
+  type_hint: person
+  hint_by:
+  - 中文名+括号英文名+生卒年1894—1983
+  segments:
+  - c34.s09.p09
+  lines:
+  - 163
+  sample_sentence: 尽管塔塔的子公司并无特别令人印象深刻的表现，轧钢厂的成功却也鼓舞了印度的其他企业家考虑将工厂规模扩大。
+  mentions: 1
+  status: candidate
+  figures: []
+- name: 电影工业
+  name_en: ''
+  names_in_text:
+  - 电影工业
+  type_hint: procedure
+  hint_by:
+  - 词尾「工业」
+  segments:
+  - c34.s11.p12
+  lines:
+  - 218
+  sample_sentence: 杜兰代不仅是一位认真的画家，同时也是一位水彩艺术家，他为包括南印度铁路（South Indian Railway）在内的英国和印度公司创作了大量的广告，作为一位
+  mentions: 1
+  status: candidate
+  figures: []
+- name: 电影放映机
+  name_en: ''
+  names_in_text:
+  - 电影放映机
+  type_hint: term
+  hint_by:
+  - 引号内术语
+  segments:
+  - c34.s12.p01
+  lines:
+  - 250
+  sample_sentence: 第一幅电影广告是1896年在《印度时代周刊》上为推广“电影放映机”而刊登的，仅于数月之前法国人卢米埃尔兄弟才在巴黎介绍过它。
+  mentions: 1
+  status: candidate
+  figures: []
+- name: 电气
+  name_en: General Electric
+  names_in_text:
+  - 电气
+  - General Electric
+  type_hint: person
+  hint_by:
+  - 中文名+括号英文名
+  segments:
+  - c34.s11.p04
+  lines:
+  - 187
+  sample_sentence: 在一战即将结束的时候，印度中产阶级狂热的消费倾向吸引了海外众多大型公司前来设厂或拓展营销业务。
+  mentions: 1
+  status: candidate
+  figures: []
+- name: 省内设立工业
+  name_en: ''
+  names_in_text:
+  - 省内设立工业
+  type_hint: procedure
+  hint_by:
+  - 词尾「工业」
+  segments:
+  - c34.s08.p10
+  lines:
+  - 141
+  sample_sentence: 这份详细的建议中还写到应当在省内设立工业部，以协调帝国工业服务（Imperial Industrial Service），提高技术教育，并为新兴的示范工厂提供技
+  mentions: 1
+  status: candidate
+  figures: []
+- name: 石印技术
+  name_en: ''
+  names_in_text:
+  - 石印技术
+  type_hint: procedure
+  hint_by:
+  - 词尾「技术」
+  segments:
+  - c34.s14.p05
+  lines:
+  - 292
+  sample_sentence: 因为有最好的石印技术及其他先进的印刷技术，关蕙农的公司在当时首屈一指，在迈向成功后，新加坡、广州和上海的分公司相继开设，到了20世纪30年代的巅峰时期，公司每4
+  mentions: 1
+  status: candidate
+  figures: []
+- name: 研究印度印刷文化
+  name_en: ''
+  names_in_text:
+  - 研究印度印刷文化
+  type_hint: procedure
+  hint_by:
+  - 词尾「文化」
+  segments:
+  - c34.s16.p03
+  lines:
+  - 306
+  sample_sentence: 有关于印度平面设计的信息来源于以下资料：克里斯托弗·平尼（Christopher Pinney）是研究印度印刷文化的专家，他撰写了大量极具价值的专著与论文，其中
+  mentions: 1
+  status: candidate
+  figures: []
+- name: 示范工厂提供技术
+  name_en: ''
+  names_in_text:
+  - 示范工厂提供技术
+  type_hint: procedure
+  hint_by:
+  - 词尾「技术」
+  segments:
+  - c34.s08.p10
+  lines:
+  - 141
+  sample_sentence: 这份详细的建议中还写到应当在省内设立工业部，以协调帝国工业服务（Imperial Industrial Service），提高技术教育，并为新兴的示范工厂提供技
+  mentions: 1
+  status: candidate
+  figures: []
+- name: 第一位总理贾瓦拉哈尔·尼赫鲁
+  name_en: Jawaharlal Nehru
+  names_in_text:
+  - 第一位总理贾瓦拉哈尔·尼赫鲁
+  - Jawaharlal Nehru
+  type_hint: person
+  hint_by:
+  - 中文名+括号英文名
+  segments:
+  - c34.s07.p05
+  lines:
+  - 115
+  sample_sentence: 对于印度人，尤其是接受过教育的那些人而言，土布逐渐成为了抵抗的象征。
+  mentions: 1
+  status: candidate
+  figures: []
+- name: 第一届工业
+  name_en: ''
+  names_in_text:
+  - 第一届工业
+  type_hint: procedure
+  hint_by:
+  - 词尾「工业」
+  segments:
+  - c34.s14.p02
+  lines:
+  - 286
+  sample_sentence: 香港中小型工厂的产品种类繁多，它们的设计概念大多数来自国外，如日本或西方。
+  mentions: 1
+  status: candidate
+  figures: []
+- name: 简·施奈德
+  name_en: Jane Schneider
+  names_in_text:
+  - 简·施奈德
+  - Jane Schneider
+  type_hint: person
+  hint_by:
+  - 中文名+括号英文名
+  segments:
+  - c34.s16.p01
+  lines:
+  - 302
+  sample_sentence: 由印度学者撰写的有关于印度工业化经济历史的材料数量极多，其中包括D.R.甘吉尔（D.R.Gadgil）的《近代印度工业变革，1860—1939》（The Ind
+  mentions: 1
+  status: candidate
+  figures: []
+- name: 简单生活
+  name_en: ''
+  names_in_text:
+  - 简单生活
+  type_hint: term
+  hint_by:
+  - 引号内术语
+  segments:
+  - c34.s07.p02
+  lines:
+  - 109
+  sample_sentence: 1910年，当甘地与家人及朋友在距离约翰内斯堡不远的地方创建了托尔斯泰农场之后，他的理想得以付诸实施。
+  mentions: 1
+  status: candidate
+  figures: []
+- name: 管理者约翰·洛克亚德·吉卜林
+  name_en: John Lockyard Kipling
+  names_in_text:
+  - 管理者约翰·洛克亚德·吉卜林
+  - John Lockyard Kipling
+  type_hint: person
+  hint_by:
+  - 中文名+括号英文名
+  segments:
+  - c34.s05.p01
+  lines:
+  - 57
+  sample_sentence: '如同追随其后的艺术管理者约翰·洛克亚德·吉卜林（John Lockyard Kipling）和乔治·伯德伍德（George Birdwood）一样，E. B. '
+  mentions: 1
+  status: candidate
+  figures: []
+- name: 米歇尔·迪费
+  name_en: Michel Dufet
+  names_in_text:
+  - 米歇尔·迪费
+  - Michel Dufet
+  type_hint: person
+  hint_by:
+  - 中文名+括号英文名
+  segments:
+  - c34.s06.p04
+  lines:
+  - 81
+  sample_sentence: '在以欧洲现代风格设计的宫殿中，最具代表性的当属马尼克花园（Manik Bagh），这是印多尔王公叶什旺特·饶·霍尔卡尔二世（Maharaja Yeshwant '
+  mentions: 1
+  status: candidate
+  figures: []
+- name: 约翰·拉斯金
+  name_en: John Ruskin
+  names_in_text:
+  - 约翰·拉斯金
+  - John Ruskin
+  type_hint: person
+  hint_by:
+  - 中文名+括号英文名
+  segments:
+  - c34.s07.p01
+  lines:
+  - 99
+  sample_sentence: 1915年，莫罕达斯·甘地（Mohandas Gandhi, 1869—1948）自南非回到印度，在这之前，由他所倡导的抵抗英国统治运动并未获得足够的势头，因此
+  mentions: 1
+  status: candidate
+  figures: []
+- name: 纱车
+  name_en: ''
+  names_in_text:
+  - 纱车
+  type_hint: term
+  hint_by:
+  - 引号内术语
+  segments:
+  - c34.s07.p03
+  lines:
+  - 111
+  sample_sentence: 1921年，甘地说服了印度国民大会党（the Indian National Congress）不仅接受“自治”作为主要的工作目标，还认识到“抵制英国货运动”是
+  mentions: 1
+  status: candidate
+  figures: []
+- name: 纳拉文
+  name_en: Vishwanath S. Naravene
+  names_in_text:
+  - 纳拉文
+  - Vishwanath S. Naravene
+  type_hint: person
+  hint_by:
+  - 中文名+括号英文名
+  segments:
+  - c34.s16.p01
+  lines:
+  - 302
+  sample_sentence: 由印度学者撰写的有关于印度工业化经济历史的材料数量极多，其中包括D.R.甘吉尔（D.R.Gadgil）的《近代印度工业变革，1860—1939》（The Ind
+  mentions: 1
+  status: candidate
+  figures: []
+- name: 组织技术
+  name_en: ''
+  names_in_text:
+  - 组织技术
+  type_hint: procedure
+  hint_by:
+  - 词尾「技术」
+  segments:
+  - c34.s08.p08
+  lines:
+  - 137
+  sample_sentence: 查特顿相信，印度工匠们应当懂得所有能够获得成功的方式，如资金、组织技术以及适当的工具。
+  mentions: 1
+  status: candidate
+  figures: []
+- name: 经济学家图桑卡·罗伊
+  name_en: Tirthankar Roy
+  names_in_text:
+  - 经济学家图桑卡·罗伊
+  - Tirthankar Roy
+  type_hint: person
+  hint_by:
+  - 中文名+括号英文名
+  segments:
+  - c34.s03.p01
+  lines:
+  - 19
+  sample_sentence: 英国行使其帝国权力的一种方式就是在印度市场上广泛地销售其工业产品。
+  mentions: 1
+  status: candidate
+  figures: []
+- name: 维克多·维沃斯
+  name_en: Victor Veevers
+  names_in_text:
+  - 维克多·维沃斯
+  - Victor Veevers
+  type_hint: person
+  hint_by:
+  - 中文名+括号英文名+生卒年1885—1968
+  segments:
+  - c34.s11.p18
+  lines:
+  - 239
+  sample_sentence: 受统治者掌控的印度国家铁路也在20世纪30年代的广告宣传中使用了大量具有异国情调的图像，以此鼓励英国的旅行者乘坐火车游览印度。
+  mentions: 1
+  status: candidate
+  figures: []
+- name: 缅甸企业家胡文虎
+  name_en: Aw Boon Haw
+  names_in_text:
+  - 缅甸企业家胡文虎
+  - Aw Boon Haw
+  type_hint: person
+  hint_by:
+  - 中文名+括号英文名
+  segments:
+  - c34.s01.p03
+  lines:
+  - 13
+  sample_sentence: 无论怎样，并非仅是西方国家在东南亚地区及中国香港销售他们的产品，对于日本和中国内地商品而言，这里也是一个巨大的市场。
+  mentions: 1
+  status: candidate
+  figures: []
+- name: 缺少技术
+  name_en: ''
+  names_in_text:
+  - 缺少技术
+  type_hint: procedure
+  hint_by:
+  - 词尾「技术」
+  segments:
+  - c34.s04.p06
+  lines:
+  - 51
+  sample_sentence: 在“抵制英国货运动”的店铺中销售状况最好的产品当属餐具、陶瓷及某些布料。
+  mentions: 1
+  status: candidate
+  figures: []
+- name: 罗杰·利普西
+  name_en: Roger Lipsey
+  names_in_text:
+  - 罗杰·利普西
+  - Roger Lipsey
+  type_hint: person
+  hint_by:
+  - 中文名+括号英文名
+  segments:
+  - c34.s16.p01
+  lines:
+  - 302
+  sample_sentence: 由印度学者撰写的有关于印度工业化经济历史的材料数量极多，其中包括D.R.甘吉尔（D.R.Gadgil）的《近代印度工业变革，1860—1939》（The Ind
+  mentions: 1
+  status: candidate
+  figures: []
+- name: 考量传统手工业
+  name_en: ''
+  names_in_text:
+  - 考量传统手工业
+  type_hint: procedure
+  hint_by:
+  - 词尾「工业」
+  segments:
+  - c34.s03.p07
+  lines:
+  - 37
+  sample_sentence: 在考量传统手工业地位所受的影响时可见，无论是乡村中的手工艺人，还是为奢侈市场工作的高水准手工艺人，无不受到了来自英国大工业产品的显著影响，然而，这仅是传统手工业
+  mentions: 1
+  status: candidate
+  figures: []
+- name: 者阿南达·肯特·库马拉斯瓦米
+  name_en: Ananda Kentish Coomaraswamy
+  names_in_text:
+  - 者阿南达·肯特·库马拉斯瓦米
+  - Ananda Kentish Coomaraswamy
+  type_hint: person
+  hint_by:
+  - 中文名+括号英文名+生卒年1877—1947
+  segments:
+  - c34.s05.p05
+  lines:
+  - 65
+  sample_sentence: 哈弗尔的反工业观点来自研究南亚艺术的锡兰籍英国学者阿南达·肯特·库马拉斯瓦米（Ananda Kentish Coomaraswamy, 1877—1947），他
+  mentions: 1
+  status: candidate
+  figures: []
+- name: 而印刷文化
+  name_en: ''
+  names_in_text:
+  - 而印刷文化
+  type_hint: procedure
+  hint_by:
+  - 词尾「文化」
+  segments:
+  - c34.s10.p02
+  lines:
+  - 173
+  sample_sentence: Brijbasi）等人，而印刷文化自19世纪开始便已在加尔各答艺术工作室、拉维·瓦尔马工作室（Ravi Varma Studio）等地普及，这就保证了采用彩色平
+  mentions: 1
+  status: candidate
+  figures: []
+- name: 肯萨凡
+  name_en: B.S.Kesavan
+  names_in_text:
+  - 肯萨凡
+  - B.S.Kesavan
+  type_hint: term
+  hint_by:
+  - 中文名+括号英文名
+  segments:
+  - c34.s10.p04
+  lines:
+  - 177
+  sample_sentence: 在印刷历史学家B.S.肯萨凡（B.S.Kesavan）的计算中，20世纪初期有超过500种报纸期刊付梓，其中由孟加拉人拉玛南达·查特吉(Ramananda Ch
+  mentions: 1
+  status: candidate
+  figures: []
+- name: 胡文虎
+  name_en: Aw Boon Haw
+  names_in_text:
+  - 胡文虎
+  - Aw Boon Haw
+  type_hint: person
+  hint_by:
+  - 中文名+括号英文名+生卒年1882—1954
+  segments:
+  - c34.s13.p01
+  lines:
+  - 271
+  sample_sentence: 大多数中国人在东南亚从事小规模的地方贸易，但其中有一些受益于广泛的民族网络而成为了区域企业家，例如缅甸的胡文虎（Aw Boon Haw, 1882—1954），
+  mentions: 1
+  status: candidate
+  figures:
+  - 图34.09
+- name: 舍曼·科克伦
+  name_en: Sherman Cochran
+  names_in_text:
+  - 舍曼·科克伦
+  - Sherman Cochran
+  type_hint: person
+  hint_by:
+  - 中文名+括号英文名
+  segments:
+  - c34.s16.p05
+  lines:
+  - 310
+  sample_sentence: Packaging）在药品包装设计方面提供了有用的资料；舍曼·科克伦（Sherman Cochran）的专著《中医：中国及东南亚的消费文化》（Chinese M
+  mentions: 1
+  status: candidate
+  figures: []
+- name: 艺校
+  name_en: J.J.School of Art
+  names_in_text:
+  - 艺校
+  - J.J.School of Art
+  type_hint: term
+  hint_by:
+  - 中文名+括号英文名
+  segments:
+  - c34.s11.p12
+  lines:
+  - 218
+  sample_sentence: 杜兰代不仅是一位认真的画家，同时也是一位水彩艺术家，他为包括南印度铁路（South Indian Railway）在内的英国和印度公司创作了大量的广告，作为一位
+  mentions: 1
+  status: candidate
+  figures: []
+- name: 苏尼尔·库马尔·森
+  name_en: Sunil Kumar Sen
+  names_in_text:
+  - 苏尼尔·库马尔·森
+  - Sunil Kumar Sen
+  type_hint: person
+  hint_by:
+  - 中文名+括号英文名
+  segments:
+  - c34.s16.p01
+  lines:
+  - 302
+  sample_sentence: 由印度学者撰写的有关于印度工业化经济历史的材料数量极多，其中包括D.R.甘吉尔（D.R.Gadgil）的《近代印度工业变革，1860—1939》（The Ind
+  mentions: 1
+  status: candidate
+  figures: []
+- name: 英国人约翰·凯
+  name_en: John Kay
+  names_in_text:
+  - 英国人约翰·凯
+  - John Kay
+  type_hint: person
+  hint_by:
+  - 中文名+括号英文名+生卒年1704—1779
+  segments:
+  - c34.s05.p02
+  lines:
+  - 59
+  sample_sentence: 为了加快孟加拉棉纺织工业的发展，哈弗尔于1902年开始推广飞梭织布机，1733年，英国人约翰·凯（John Kay, 1704—1779）发明了这款机器，由此也
+  mentions: 1
+  status: candidate
+  figures: []
+- name: 英国同行实现工业
+  name_en: ''
+  names_in_text:
+  - 英国同行实现工业
+  type_hint: procedure
+  hint_by:
+  - 词尾「工业」
+  segments:
+  - c34.s05.p08
+  lines:
+  - 71
+  sample_sentence: 哈弗尔与库马拉斯瓦米的许多评论都是很有道理的，他们都对曾在英国见到的因工业化而引发的恶劣影响心有余悸，也对印度手工业传统中逐渐遗失的真实性与精神性深表遗憾。
+  mentions: 1
+  status: candidate
+  figures: []
+- name: 英国工业
+  name_en: ''
+  names_in_text:
+  - 英国工业
+  type_hint: procedure
+  hint_by:
+  - 词尾「工业」
+  segments:
+  - c34.s09.p01
+  lines:
+  - 147
+  sample_sentence: 在 1910 年的年会中，印度国民大会党将本土手工业的衰弱归因于英国工业的入侵，这也是印度穷困景象的根源所在。
+  mentions: 1
+  status: candidate
+  figures: []
+- name: 英国工程师阿尔弗雷德·查特顿
+  name_en: Alfred Chatterton
+  names_in_text:
+  - 英国工程师阿尔弗雷德·查特顿
+  - Alfred Chatterton
+  type_hint: person
+  hint_by:
+  - 中文名+括号英文名+生卒年1866—1958
+  segments:
+  - c34.s08.p04
+  lines:
+  - 129
+  sample_sentence: 年轻的英国工程师阿尔弗雷德·查特顿（Alfred Chatterton, 1866—1958）在1888年来到印度，任教于马德拉斯大学的工程学院。
+  mentions: 1
+  status: candidate
+  figures: []
+- name: 英国经济学家维拉·安斯蒂
+  name_en: Vera Anstey
+  names_in_text:
+  - 英国经济学家维拉·安斯蒂
+  - Vera Anstey
+  type_hint: person
+  hint_by:
+  - 中文名+括号英文名
+  segments:
+  - c34.s08.p11
+  lines:
+  - 143
+  sample_sentence: 在一本1929年出版的著作《印度经济发展状态》（The Economic Development of India）中，英国经济学家维拉·安斯蒂（Vera An
+  mentions: 1
+  status: candidate
+  figures: []
+- name: 英籍印度人
+  name_en: ''
+  names_in_text:
+  - 英籍印度人
+  type_hint: term
+  hint_by:
+  - 引号内术语
+  segments:
+  - c34.s06.p01
+  lines:
+  - 75
+  sample_sentence: 库马拉斯瓦米批判的那些典型“英籍印度人”，他们对廉价的欧洲设计仿品的沉迷，使得许多外国企业将之视为倾销的对象，这些企业或是通过当地代理商销售商品，或是在印度开设
+  mentions: 1
+  status: candidate
+  figures: []
+- name: 荷兰工业
+  name_en: ''
+  names_in_text:
+  - 荷兰工业
+  type_hint: procedure
+  hint_by:
+  - 词尾「工业」
+  segments:
+  - c34.s05.p03
+  lines:
+  - 61
+  sample_sentence: 出于健康原因，哈弗尔在1906年回到了英国，却并未就此停止推广及撰写印度的艺术。
+  mentions: 1
+  status: candidate
+  figures: []
+- name: 莫罕达斯·甘地
+  name_en: Mohandas Gandhi
+  names_in_text:
+  - 莫罕达斯·甘地
+  - Mohandas Gandhi
+  type_hint: person
+  hint_by:
+  - 中文名+括号英文名+生卒年1869—1948
+  segments:
+  - c34.s07.p01
+  lines:
+  - 99
+  sample_sentence: 1915年，莫罕达斯·甘地（Mohandas Gandhi, 1869—1948）自南非回到印度，在这之前，由他所倡导的抵抗英国统治运动并未获得足够的势头，因此
+  mentions: 1
+  status: candidate
+  figures: []
+- name: 莱诺铸排机公司
+  name_en: The Linotype company
+  names_in_text:
+  - 莱诺铸排机公司
+  - The Linotype company
+  type_hint: person
+  hint_by:
+  - 中文名+括号英文名
+  segments:
+  - c34.s10.p03
+  lines:
+  - 175
+  sample_sentence: 在这些流行的图像之外，读物的出版也日渐丰富。
+  mentions: 1
+  status: candidate
+  figures: []
+- name: 莲花电影公司
+  name_en: Lotus Film Company
+  names_in_text:
+  - 莲花电影公司
+  - Lotus Film Company
+  type_hint: person
+  hint_by:
+  - 中文名+括号英文名
+  segments:
+  - c34.s12.p01
+  lines:
+  - 250
+  sample_sentence: 第一幅电影广告是1896年在《印度时代周刊》上为推广“电影放映机”而刊登的，仅于数月之前法国人卢米埃尔兄弟才在巴黎介绍过它。
+  mentions: 1
+  status: candidate
+  figures: []
+- name: 菲利普
+  name_en: Philips
+  names_in_text:
+  - 菲利普
+  - Philips
+  type_hint: term
+  hint_by:
+  - 中文名+括号英文名
+  segments:
+  - c34.s11.p04
+  lines:
+  - 187
+  sample_sentence: 在一战即将结束的时候，印度中产阶级狂热的消费倾向吸引了海外众多大型公司前来设厂或拓展营销业务。
+  mentions: 1
+  status: candidate
+  figures: []
+- name: 萨米特·萨卡尔
+  name_en: Sumit Sarkar
+  names_in_text:
+  - 萨米特·萨卡尔
+  - Sumit Sarkar
+  type_hint: person
+  hint_by:
+  - 中文名+括号英文名
+  segments:
+  - c34.s16.p01
+  lines:
+  - 302
+  sample_sentence: 由印度学者撰写的有关于印度工业化经济历史的材料数量极多，其中包括D.R.甘吉尔（D.R.Gadgil）的《近代印度工业变革，1860—1939》（The Ind
+  mentions: 1
+  status: candidate
+  figures: []
+- name: 蒂姆·本顿
+  name_en: Tim Benton
+  names_in_text:
+  - 蒂姆·本顿
+  - Tim Benton
+  type_hint: person
+  hint_by:
+  - 中文名+括号英文名
+  segments:
+  - c34.s16.p01
+  lines:
+  - 302
+  sample_sentence: 由印度学者撰写的有关于印度工业化经济历史的材料数量极多，其中包括D.R.甘吉尔（D.R.Gadgil）的《近代印度工业变革，1860—1939》（The Ind
+  mentions: 1
+  status: candidate
+  figures: []
+- name: 虎标万金油
+  name_en: ''
+  names_in_text:
+  - 虎标万金油
+  type_hint: term
+  hint_by:
+  - 引号内术语
+  segments:
+  - c34.s13.p01
+  lines:
+  - 271
+  sample_sentence: 大多数中国人在东南亚从事小规模的地方贸易，但其中有一些受益于广泛的民族网络而成为了区域企业家，例如缅甸的胡文虎（Aw Boon Haw, 1882—1954），
+  mentions: 1
+  status: candidate
+  figures: []
+- name: 视觉文化
+  name_en: ''
+  names_in_text:
+  - 视觉文化
+  type_hint: procedure
+  hint_by:
+  - 词尾「文化」
+  segments:
+  - c34.s16.p03
+  lines:
+  - 306
+  sample_sentence: 有关于印度平面设计的信息来源于以下资料：克里斯托弗·平尼（Christopher Pinney）是研究印度印刷文化的专家，他撰写了大量极具价值的专著与论文，其中
+  mentions: 1
+  status: candidate
+  figures: []
+- name: 詹谢普尔
+  name_en: Jamshedpur
+  names_in_text:
+  - 詹谢普尔
+  - Jamshedpur
+  type_hint: term
+  hint_by:
+  - 中文名+括号英文名
+  segments:
+  - c34.s09.p07
+  lines:
+  - 159
+  sample_sentence: 帕西实业家贾姆谢特吉·纳斯尔万吉·塔塔（Jamshetji Nusserwanji Tata, 1839—1904）在1899年开始规划这家公司，但直到1907
+  mentions: 1
+  status: candidate
+  figures: []
+- name: 詹谢普尔技术
+  name_en: ''
+  names_in_text:
+  - 詹谢普尔技术
+  type_hint: procedure
+  hint_by:
+  - 词尾「技术」
+  segments:
+  - c34.s09.p07
+  lines:
+  - 159
+  sample_sentence: 帕西实业家贾姆谢特吉·纳斯尔万吉·塔塔（Jamshetji Nusserwanji Tata, 1839—1904）在1899年开始规划这家公司，但直到1907
+  mentions: 1
+  status: candidate
+  figures: []
+- name: 讨论工业
+  name_en: ''
+  names_in_text:
+  - 讨论工业
+  type_hint: procedure
+  hint_by:
+  - 词尾「工业」
+  segments:
+  - c34.s05.p05
+  lines:
+  - 65
+  sample_sentence: 哈弗尔的反工业观点来自研究南亚艺术的锡兰籍英国学者阿南达·肯特·库马拉斯瓦米（Ananda Kentish Coomaraswamy, 1877—1947），他
+  mentions: 1
+  status: candidate
+  figures: []
+- name: 贝里安
+  name_en: Perriand
+  names_in_text:
+  - 贝里安
+  - Perriand
+  type_hint: term
+  hint_by:
+  - 中文名+括号英文名
+  segments:
+  - c34.s06.p05
+  lines:
+  - 91
+  sample_sentence: Corbusier）和贝里安（Perriand）的长躺椅，装饰有几何纹样的地毯则由法国家具及地毯设计师伊凡·达·希瓦尔·布鲁恩斯（Ivan Da Silva B
+  mentions: 1
+  status: candidate
+  figures: []
+- name: 贾姆谢特吉·纳斯尔万吉·塔塔
+  name_en: Jamshetji Nusserwanji Tata
+  names_in_text:
+  - 贾姆谢特吉·纳斯尔万吉·塔塔
+  - Jamshetji Nusserwanji Tata
+  type_hint: person
+  hint_by:
+  - 中文名+括号英文名+生卒年1839—1904
+  segments:
+  - c34.s09.p07
+  lines:
+  - 159
+  sample_sentence: 帕西实业家贾姆谢特吉·纳斯尔万吉·塔塔（Jamshetji Nusserwanji Tata, 1839—1904）在1899年开始规划这家公司，但直到1907
+  mentions: 1
+  status: candidate
+  figures: []
+- name: 路易斯·萨格内特
+  name_en: Louis Sognot
+  names_in_text:
+  - 路易斯·萨格内特
+  - Louis Sognot
+  type_hint: person
+  hint_by:
+  - 中文名+括号英文名
+  segments:
+  - c34.s06.p04
+  lines:
+  - 81
+  sample_sentence: '在以欧洲现代风格设计的宫殿中，最具代表性的当属马尼克花园（Manik Bagh），这是印多尔王公叶什旺特·饶·霍尔卡尔二世（Maharaja Yeshwant '
+  mentions: 1
+  status: candidate
+  figures: []
+- name: 达特
+  name_en: R.C.Dutt
+  names_in_text:
+  - 达特
+  - R.C.Dutt
+  type_hint: term
+  hint_by:
+  - 中文名+括号英文名
+  segments:
+  - c34.s04.p02
+  lines:
+  - 43
+  sample_sentence: 印度仅有很少的资金来资助大型企业，这里最富有的贵族即便在英国的统治下，也保持着奢侈的生活方式，因此，他们对工业化的发展提不起任何兴趣。
+  mentions: 1
+  status: candidate
+  figures: []
+- name: 迈索尔
+  name_en: Mysore
+  names_in_text:
+  - 迈索尔
+  - Mysore
+  type_hint: term
+  hint_by:
+  - 中文名+括号英文名
+  segments:
+  - c34.s08.p06
+  lines:
+  - 133
+  sample_sentence: 部分印度人对马德拉斯工业部十分欢迎，这也令英国商人们警觉到新兴企业将使他们不得不面对本可避免的竞争。
+  mentions: 1
+  status: candidate
+  figures: []
+- name: 近代印度工业
+  name_en: ''
+  names_in_text:
+  - 近代印度工业
+  type_hint: procedure
+  hint_by:
+  - 词尾「工业」
+  segments:
+  - c34.s16.p01
+  lines:
+  - 302
+  sample_sentence: 由印度学者撰写的有关于印度工业化经济历史的材料数量极多，其中包括D.R.甘吉尔（D.R.Gadgil）的《近代印度工业变革，1860—1939》（The Ind
+  mentions: 1
+  status: candidate
+  figures: []
+- name: 进入工业
+  name_en: ''
+  names_in_text:
+  - 进入工业
+  type_hint: procedure
+  hint_by:
+  - 词尾「工业」
+  segments:
+  - c34.s12.p05
+  lines:
+  - 265
+  sample_sentence: 众多的工作室倾向于生产廉价的海报而无视视像的质量，但J.J.艺校中那些精熟于现实主义风格的艺术家们却提高了观影公众的审美水平。
+  mentions: 1
+  status: candidate
+  figures: []
+- name: 进步工业
+  name_en: ''
+  names_in_text:
+  - 进步工业
+  type_hint: procedure
+  hint_by:
+  - 词尾「工业」
+  segments:
+  - c34.s09.p11
+  lines:
+  - 167
+  sample_sentence: 塔塔、沃尔昌德以及柏拉都是富有见地的企业家，他们坚信印度一旦独立，必将与早已完成工业化进程的国家展开竞争。
+  mentions: 1
+  status: candidate
+  figures: []
+- name: 迪维亚·帕特尔
+  name_en: Divia Patel
+  names_in_text:
+  - 迪维亚·帕特尔
+  - Divia Patel
+  type_hint: person
+  hint_by:
+  - 中文名+括号英文名
+  segments:
+  - c34.s16.p03
+  lines:
+  - 306
+  sample_sentence: 有关于印度平面设计的信息来源于以下资料：克里斯托弗·平尼（Christopher Pinney）是研究印度印刷文化的专家，他撰写了大量极具价值的专著与论文，其中
+  mentions: 1
+  status: candidate
+  figures: []
+- name: 送到海外接受技术
+  name_en: ''
+  names_in_text:
+  - 送到海外接受技术
+  type_hint: procedure
+  hint_by:
+  - 词尾「技术」
+  segments:
+  - c34.s09.p02
+  lines:
+  - 149
+  sample_sentence: 1900 年，印度国民大会党成立了一个工业委员会，次年开始以工业展览作为每次会议的一部分，1904 年，科学与工业教育促进协会的出现对于工业企业而言是一项重要的
+  mentions: 1
+  status: candidate
+  figures: []
+- name: 选择购买顺应时代
+  name_en: ''
+  names_in_text:
+  - 选择购买顺应时代
+  type_hint: term
+  hint_by:
+  - 词尾「时代」
+  segments:
+  - c34.s06.p07
+  lines:
+  - 95
+  sample_sentence: 一战之后，中产阶级虽然在总人口中仍然仅占很少的比例，但他们的数量却有了显著的提高，他们推动了如家具、灯具这类廉价的大批量产品在市场上的发展，在上个世纪20年代末
+  mentions: 1
+  status: candidate
+  figures: []
+- name: 邓禄普
+  name_en: Dunlop
+  names_in_text:
+  - 邓禄普
+  - Dunlop
+  type_hint: term
+  hint_by:
+  - 中文名+括号英文名
+  segments:
+  - c34.s11.p04
+  lines:
+  - 187
+  sample_sentence: 在一战即将结束的时候，印度中产阶级狂热的消费倾向吸引了海外众多大型公司前来设厂或拓展营销业务。
+  mentions: 1
+  status: candidate
+  figures: []
+- name: 阿南达·库马拉斯瓦米
+  name_en: Ananda Coomaraswamy
+  names_in_text:
+  - 阿南达·库马拉斯瓦米
+  - Ananda Coomaraswamy
+  type_hint: person
+  hint_by:
+  - 中文名+括号英文名
+  segments:
+  - c34.s01.p01
+  lines:
+  - 9
+  sample_sentence: 在20世纪之初，印度的工业化进程面临着无数的可能性，在抵抗英国的殖民统治时，他们缺乏资金和人力，尤其缺乏大批量产品的销售市场。
+  mentions: 1
+  status: candidate
+  figures: []
+- name: 阿奇卡尔
+  name_en: M.R.Acharekar
+  names_in_text:
+  - 阿奇卡尔
+  - M.R.Acharekar
+  type_hint: person
+  hint_by:
+  - 中文名+括号英文名+生卒年1907—1979
+  segments:
+  - c34.s12.p05
+  lines:
+  - 265
+  sample_sentence: 众多的工作室倾向于生产廉价的海报而无视视像的质量，但J.J.艺校中那些精熟于现实主义风格的艺术家们却提高了观影公众的审美水平。
+  mentions: 1
+  status: candidate
+  figures: []
+- name: 阿尔弗雷德·查特顿
+  name_en: Alfred Chatterton
+  names_in_text:
+  - 阿尔弗雷德·查特顿
+  - Alfred Chatterton
+  type_hint: person
+  hint_by:
+  - 中文名+括号英文名
+  segments:
+  - c34.s01.p01
+  lines:
+  - 9
+  sample_sentence: 在20世纪之初，印度的工业化进程面临着无数的可能性，在抵抗英国的殖民统治时，他们缺乏资金和人力，尤其缺乏大批量产品的销售市场。
+  mentions: 1
+  status: candidate
+  figures: []
+- name: 阿明·贾弗
+  name_en: Amin Jafer
+  names_in_text:
+  - 阿明·贾弗
+  - Amin Jafer
+  type_hint: person
+  hint_by:
+  - 中文名+括号英文名
+  segments:
+  - c34.s16.p01
+  lines:
+  - 302
+  sample_sentence: 由印度学者撰写的有关于印度工业化经济历史的材料数量极多，其中包括D.R.甘吉尔（D.R.Gadgil）的《近代印度工业变革，1860—1939》（The Ind
+  mentions: 1
+  status: candidate
+  figures: []
+- name: 限公司
+  name_en: Premier Automobiles Ltd
+  names_in_text:
+  - 限公司
+  - Premier Automobiles Ltd
+  type_hint: person
+  hint_by:
+  - 中文名+括号英文名
+  segments:
+  - c34.s09.p09
+  lines:
+  - 163
+  sample_sentence: 尽管塔塔的子公司并无特别令人印象深刻的表现，轧钢厂的成功却也鼓舞了印度的其他企业家考虑将工厂规模扩大。
+  mentions: 1
+  status: candidate
+  figures: []
+- name: 雷切尔·德怀尔
+  name_en: Rachel Dwyer
+  names_in_text:
+  - 雷切尔·德怀尔
+  - Rachel Dwyer
+  type_hint: person
+  hint_by:
+  - 中文名+括号英文名
+  segments:
+  - c34.s16.p03
+  lines:
+  - 306
+  sample_sentence: 有关于印度平面设计的信息来源于以下资料：克里斯托弗·平尼（Christopher Pinney）是研究印度印刷文化的专家，他撰写了大量极具价值的专著与论文，其中
+  mentions: 1
+  status: candidate
+  figures: []
+- name: 雷明顿
+  name_en: Remington
+  names_in_text:
+  - 雷明顿
+  - Remington
+  type_hint: term
+  hint_by:
+  - 中文名+括号英文名
+  segments:
+  - c34.s06.p02
+  lines:
+  - 77
+  sample_sentence: 英国商品及服务的消费者上至豪奢至极的王公贵族，下至接受过大学教育的亲英派文员及其他专业人士。
+  mentions: 1
+  status: candidate
+  figures: []
+- name: 霍兰德
+  name_en: Holland
+  names_in_text:
+  - 霍兰德
+  - Holland
+  type_hint: term
+  hint_by:
+  - 中文名+括号英文名
+  segments:
+  - c34.s06.p02
+  lines:
+  - 77
+  sample_sentence: 英国商品及服务的消费者上至豪奢至极的王公贵族，下至接受过大学教育的亲英派文员及其他专业人士。
+  mentions: 1
+  status: candidate
+  figures: []
+- name: 韦纳
+  name_en: Annette B. Weiner
+  names_in_text:
+  - 韦纳
+  - Annette B. Weiner
+  type_hint: person
+  hint_by:
+  - 中文名+括号英文名
+  segments:
+  - c34.s16.p01
+  lines:
+  - 302
+  sample_sentence: 由印度学者撰写的有关于印度工业化经济历史的材料数量极多，其中包括D.R.甘吉尔（D.R.Gadgil）的《近代印度工业变革，1860—1939》（The Ind
+  mentions: 1
+  status: candidate
+  figures: []
+- name: 颂扬乡村手工业
+  name_en: ''
+  names_in_text:
+  - 颂扬乡村手工业
+  type_hint: procedure
+  hint_by:
+  - 词尾「工业」
+  segments:
+  - c34.s05.p03
+  lines:
+  - 61
+  sample_sentence: 出于健康原因，哈弗尔在1906年回到了英国，却并未就此停止推广及撰写印度的艺术。
+  mentions: 1
+  status: candidate
+  figures: []
+- name: 飞机公司
+  name_en: Hindustan Aircraft
+  names_in_text:
+  - 飞机公司
+  - Hindustan Aircraft
+  type_hint: person
+  hint_by:
+  - 中文名+括号英文名
+  segments:
+  - c34.s09.p10
+  lines:
+  - 165
+  sample_sentence: 所有的公司都想做大，1940年，沃尔昌德还在迈索尔国王（the King of Mysore）的代表——高级官员米尔扎·伊斯梅尔（Mirza Ismail）的协
+  mentions: 1
+  status: candidate
+  figures: []
+- name: 飞翔的王妃
+  name_en: ''
+  names_in_text:
+  - 飞翔的王妃
+  type_hint: work
+  hint_by:
+  - 图版图34.05
+  segments: []
+  lines:
+  - 213
+  sample_sentence: 飞翔的王妃，火柴盒封面。
+  mentions: 1
+  status: candidate
+  figures:
+  - 图34.05
+- name: 香港地区
+  name_en: ''
+  names_in_text:
+  - 香港地区
+  type_hint: place
+  hint_by:
+  - 地名后缀「地区」
+  segments:
+  - c34.s01.p02
+  lines:
+  - 11
+  sample_sentence: 正如在印度所表现的一样，英国政府并不鼓励东南亚国家的工业化进程，而是希望能够在此获得原材料并售卖他们自己的大工业产品。
+  mentions: 1
+  status: candidate
+  figures: []
+- name: 香港工业
+  name_en: ''
+  names_in_text:
+  - 香港工业
+  type_hint: procedure
+  hint_by:
+  - 词尾「工业」
+  segments:
+  - c34.s14.p02
+  lines:
+  - 286
+  sample_sentence: 香港中小型工厂的产品种类繁多，它们的设计概念大多数来自国外，如日本或西方。
+  mentions: 1
+  status: candidate
+  figures: []
+- name: 香港总督弥敦爵士
+  name_en: Sir Matthew Nathan
+  names_in_text:
+  - 香港总督弥敦爵士
+  - Sir Matthew Nathan
+  type_hint: person
+  hint_by:
+  - 中文名+括号英文名
+  segments:
+  - c34.s14.p01
+  lines:
+  - 284
+  sample_sentence: 在 20 世纪之初，中国香港的制造文化不仅范围广泛，且发展了很长的一段时间。
+  mentions: 1
+  status: candidate
+  figures: []
+- name: 马口铁公司
+  name_en: Tinplate Company
+  names_in_text:
+  - 马口铁公司
+  - Tinplate Company
+  type_hint: person
+  hint_by:
+  - 中文名+括号英文名
+  segments:
+  - c34.s09.p08
+  lines:
+  - 161
+  sample_sentence: 如同国外的大型企业一样，塔塔公司在发展中还需要一些能够生产钢铁制品的公司，其中一些也取得了显著的成功，如上述开始于20 世纪30年代的印度钢铁和金属制品有限公司
+  mentions: 1
+  status: candidate
+  figures: []
+- name: 马哈拉施特拉邦
+  name_en: ''
+  names_in_text:
+  - 马哈拉施特拉邦
+  type_hint: place
+  hint_by:
+  - 地名后缀「邦」
+  segments:
+  - c34.s09.p04
+  lines:
+  - 153
+  sample_sentence: 无论印度工业设计师及工程师如何缺乏训练，内战时期出现的一大批中小型企业还是在以机器取代手工进行生产，不过，其中大多数企业很快就不复存在，仅有很少的一部分获得了成
+  mentions: 1
+  status: candidate
+  figures: []
+- name: 马哈施特拉邦
+  name_en: ''
+  names_in_text:
+  - 马哈施特拉邦
+  type_hint: place
+  hint_by:
+  - 地名后缀「邦」
+  segments:
+  - c34.s12.p01
+  lines:
+  - 250
+  sample_sentence: 第一幅电影广告是1896年在《印度时代周刊》上为推广“电影放映机”而刊登的，仅于数月之前法国人卢米埃尔兄弟才在巴黎介绍过它。
+  mentions: 1
+  status: candidate
+  figures: []
+- name: 马哈施特拉邦电影公司
+  name_en: Maharashtra Film Company
+  names_in_text:
+  - 马哈施特拉邦电影公司
+  - Maharashtra Film Company
+  type_hint: person
+  hint_by:
+  - 中文名+括号英文名
+  segments:
+  - c34.s12.p01
+  lines:
+  - 250
+  sample_sentence: 第一幅电影广告是1896年在《印度时代周刊》上为推广“电影放映机”而刊登的，仅于数月之前法国人卢米埃尔兄弟才在巴黎介绍过它。
+  mentions: 1
+  status: candidate
+  figures: []
+- name: 马德拉斯工业
+  name_en: ''
+  names_in_text:
+  - 马德拉斯工业
+  type_hint: procedure
+  hint_by:
+  - 词尾「工业」
+  segments:
+  - c34.s08.p06
+  lines:
+  - 133
+  sample_sentence: 部分印度人对马德拉斯工业部十分欢迎，这也令英国商人们警觉到新兴企业将使他们不得不面对本可避免的竞争。
+  mentions: 1
+  status: candidate
+  figures: []
+- name: 高级官员米尔扎·伊斯梅尔
+  name_en: Mirza Ismail
+  names_in_text:
+  - 高级官员米尔扎·伊斯梅尔
+  - Mirza Ismail
+  type_hint: person
+  hint_by:
+  - 中文名+括号英文名
+  segments:
+  - c34.s09.p10
+  lines:
+  - 165
+  sample_sentence: 所有的公司都想做大，1940年，沃尔昌德还在迈索尔国王（the King of Mysore）的代表——高级官员米尔扎·伊斯梅尔（Mirza Ismail）的协
+  mentions: 1
+  status: candidate
+  figures: []
+- name: 鸭背
+  name_en: ''
+  names_in_text:
+  - 鸭背
+  type_hint: term
+  hint_by:
+  - 引号内术语
+  segments:
+  - c34.s09.p05
+  lines:
+  - 155
+  sample_sentence: 由于受到“抵制英国货运动”的影响，孟加拉省出现了大量中小型企业。
+  mentions: 1
+  status: candidate
+  figures: []
+- name: 麦肯齐
+  name_en: McKenzie's
+  names_in_text:
+  - 麦肯齐
+  - McKenzie's
+  type_hint: term
+  hint_by:
+  - 中文名+括号英文名
+  segments:
+  - c34.s06.p07
+  lines:
+  - 95
+  sample_sentence: 一战之后，中产阶级虽然在总人口中仍然仅占很少的比例，但他们的数量却有了显著的提高，他们推动了如家具、灯具这类廉价的大批量产品在市场上的发展，在上个世纪20年代末
+  mentions: 1
+  status: candidate
+  figures: []
+- name: 黎明会
+  name_en: ''
+  names_in_text:
+  - 黎明会
+  type_hint: term
+  hint_by:
+  - 引号内术语
+  segments:
+  - c34.s04.p03
+  lines:
+  - 45
+  sample_sentence: 直到1903年，自19世纪晚期就已出现的“抵制英国货运动”，或称自立运动才得到了广泛传播，尤其是在孟加拉，自1905年英国政府决定将这里划分为两个区域之后，运动
+  mentions: 1
+  status: candidate
+  figures: []
+- name: 黑天
+  name_en: ''
+  names_in_text:
+  - 黑天
+  type_hint: term
+  hint_by:
+  - 引号内术语
+  segments:
+  - c34.s07.p06
+  lines:
+  - 117
+  sample_sentence: 正如设计学者 S. 巴拉拉姆（S. Balaram）所示，甘地为他身边的事物赋予了新意，印度土布就这样具有了象征性的意义。
+  mentions: 1
+  status: candidate
+  figures: []

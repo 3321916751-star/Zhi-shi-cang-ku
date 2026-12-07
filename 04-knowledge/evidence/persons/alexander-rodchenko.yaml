@@ -1,0 +1,32 @@
+# 证据表 · alexander-rodchenko
+# 生成：scripts/build_evidence.py（evidence_id / source_id / source_span / original_quote 不要手改）
+# 手填：field =「<字段组>/<项目>」，claim_scope = 五级之一
+# 空 field 或空 claim_scope 视为未登记，check_evidence.py 报 E。
+schema_version: 1
+kind: evidence-table
+ku_id: persons/alexander-rodchenko.md
+ku_type: person
+doc_id: ch20-soviet-union
+independence_group: book_ch20-soviet-union
+evidence:
+- evidence_id: evd-alexander-rodchenko-001
+  field: 基本信息/生卒
+  source_id: ch20-soviet-union
+  source_span: L126
+  original_quote: 后来成为构成主义运动中心人物的亚历山大·罗德琴科（Alexander Rodchenko, 1891—1956）曾协助她的工作。
+  claim_scope: basic_fact
+  accessed_date: null
+- evidence_id: evd-alexander-rodchenko-002
+  field: 创作过程/设计
+  source_id: ch20-soviet-union
+  source_span: L185
+  original_quote: 作为一位艺术家，罗德琴科设计了苏联第一套工业设计课程。
+  claim_scope: basic_fact
+  accessed_date: null
+- evidence_id: evd-alexander-rodchenko-003
+  field: 评价与研究/设计观
+  source_id: ch20-soviet-union
+  source_span: L185
+  original_quote: 他并不把设计看成一个美学问题，而是强调创作意图、创作技巧和材料的结合。
+  claim_scope: basic_fact
+  accessed_date: null

@@ -1,0 +1,46 @@
+# 证据表 · norman-lindsay
+# 生成：scripts/build_evidence.py（evidence_id / source_id / source_span / original_quote 不要手改）
+# 手填：field =「<字段组>/<项目>」，claim_scope = 五级之一
+# 空 field 或空 claim_scope 视为未登记，check_evidence.py 报 E。
+schema_version: 1
+kind: evidence-table
+ku_id: persons/norman-lindsay.md
+ku_type: person
+doc_id: ch31-commonwealth
+independence_group: book_ch31-commonwealth
+evidence:
+- evidence_id: evd-norman-lindsay-001
+  field: 创作过程/发表
+  source_id: ch31-commonwealth
+  source_span: L507
+  original_quote: 艺术家诺曼·林赛（Norman Lindsay）的作品大量发表在《孤独之手》上，他是《公报》的漫画家和插画师，同时也是一位画家、蚀刻师和书籍插图师，还是澳大利亚最杰出的艺术家之一（见第14章）。
+  claim_scope: basic_fact
+  accessed_date: null
+- evidence_id: evd-norman-lindsay-002
+  field: 创作过程/家庭
+  source_id: ch31-commonwealth
+  source_span: L507
+  original_quote: 林赛出生于一个艺术家庭，其兄长是莱昂内尔（Lionel, 1874—1961），其妹是笔名为鲁比·林德（Ruby Lind）的鲁比·妮·林赛（Ruby née Lindsay, 1885—1919）。
+  claim_scope: basic_fact
+  accessed_date: null
+- evidence_id: evd-norman-lindsay-003
+  field: 创作过程/海报
+  source_id: ch31-commonwealth
+  source_span: L507
+  original_quote: 诺曼和莱昂内尔都曾是布莱迈尔·扬于1899年创办于墨尔本的海报公司的短暂合作者，而莱昂内尔和鲁比则都曾为《公报》绘画。
+  claim_scope: basic_fact
+  accessed_date: null
+- evidence_id: evd-norman-lindsay-004
+  field: 创作过程/封面
+  source_id: ch31-commonwealth
+  source_span: L511
+  original_quote: 1907年，诺曼·林赛为杂志绘制了第一个封面，而许多其他的艺术家在该杂志相对短暂发行期内都曾为杂志封面撰稿，提供了素描或水彩画、油画等作品（图31.11）。
+  claim_scope: basic_fact
+  accessed_date: null
+- evidence_id: evd-norman-lindsay-005
+  field: 创作过程/考拉
+  source_id: ch31-commonwealth
+  source_span: L509
+  original_quote: 《孤独之手》有一个与众不同的特点，那就是诺曼·林赛绘制的许多考拉熊“比利·蓝戈姆”（Billy Bluegum），其中一些是以连环漫画的形式出现的。
+  claim_scope: basic_fact
+  accessed_date: null

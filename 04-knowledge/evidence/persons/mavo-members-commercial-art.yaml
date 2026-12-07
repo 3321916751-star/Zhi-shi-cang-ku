@@ -1,0 +1,25 @@
+# 证据表 · mavo-members-commercial-art
+# 生成：scripts/build_evidence.py（evidence_id / source_id / source_span / original_quote 不要手改）
+# 手填：field =「<字段组>/<项目>」，claim_scope = 五级之一
+# 空 field 或空 claim_scope 视为未登记，check_evidence.py 报 E。
+schema_version: 1
+kind: evidence-table
+ku_id: persons/mavo-members-commercial-art.md
+ku_type: person
+doc_id: ch36-asia-japan
+independence_group: book_ch36-asia-japan
+evidence:
+- evidence_id: evd-mavo-members-commercial-art-001
+  field: 创作过程/村山
+  source_id: ch36-asia-japan
+  source_span: L370
+  original_quote: 在早期的工作生涯中，村山为儿童杂志和《女性指南》绘画插画。
+  claim_scope: basic_fact
+  accessed_date: null
+- evidence_id: evd-mavo-members-commercial-art-002
+  field: 创作过程/大浦
+  source_id: ch36-asia-japan
+  source_span: L370
+  original_quote: 大浦周造，马沃的另一位原创成员，在东京著名出版社“丸善雄松堂株式会社”担任广告艺术家和橱窗设计师，这个出版商同时也拥有自己的书店和生产部，生产安全剃须刀和墨水等产品。
+  claim_scope: basic_fact
+  accessed_date: null

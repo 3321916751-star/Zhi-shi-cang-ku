@@ -1,0 +1,32 @@
+# 证据表 · c37-seg-013
+# 生成：scripts/build_evidence.py（evidence_id / source_id / source_span / original_quote 不要手改）
+# 手填：field =「<字段组>/<项目>」，claim_scope = 五级之一
+# 空 field 或空 claim_scope 视为未登记，check_evidence.py 报 E。
+schema_version: 1
+kind: evidence-table
+ku_id: events/c37-seg-013.md
+ku_type: event
+doc_id: ch37-second-world-war
+independence_group: book_ch37-second-world-war
+evidence:
+- evidence_id: evd-c37-seg-013-001
+  field: 创作过程/要点1
+  source_id: ch37-second-world-war
+  source_span: L34
+  original_quote: 基于上述原因以及另外一些原因，德国很快消耗掉了它在战前积累的优势武器资源。
+  claim_scope: basic_fact
+  accessed_date: null
+- evidence_id: evd-c37-seg-013-002
+  field: 创作过程/要点2
+  source_id: ch37-second-world-war
+  source_span: L34
+  original_quote: 在1941年苏联生产出了T-34军事坦克，德国人却没有开发出任何一辆坦克。
+  claim_scope: basic_fact
+  accessed_date: null
+- evidence_id: evd-c37-seg-013-003
+  field: 创作过程/要点3
+  source_id: ch37-second-world-war
+  source_span: L34
+  original_quote: 针对对苏战争，德国人在1943年开始了豹式坦克的首版制造。
+  claim_scope: basic_fact
+  accessed_date: null

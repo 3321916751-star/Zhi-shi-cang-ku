@@ -1,0 +1,39 @@
+# 证据表 · robert-fulton-steamboat
+# 生成：scripts/build_evidence.py（evidence_id / source_id / source_span / original_quote 不要手改）
+# 手填：field =「<字段组>/<项目>」，claim_scope = 五级之一
+# 空 field 或空 claim_scope 视为未登记，check_evidence.py 报 E。
+schema_version: 1
+kind: evidence-table
+ku_id: persons/robert-fulton-steamboat.md
+ku_type: person
+doc_id: ch08-industrial-revolution
+independence_group: book_ch08-industrial-revolution
+evidence:
+- evidence_id: evd-robert-fulton-steamboat-001
+  field: 创作过程/蒸汽轮船
+  source_id: ch08-industrial-revolution
+  source_span: L750
+  original_quote: 1807年，即伊桑巴德·金德姆·布鲁内尔在英国以“大西方号”蒸汽船开启海洋航行新时代的30年前，美国艺术家和发明家罗伯特·富尔顿（Robert Fulton, 1765—1815年）成功设计出第一艘商用蒸汽轮船，该船同美国建造的其他船只一样，亦是针对内河航运而非远洋运输设计的。
+  claim_scope: basic_fact
+  accessed_date: null
+- evidence_id: evd-robert-fulton-steamboat-002
+  field: 创作过程/先行者
+  source_id: ch08-industrial-revolution
+  source_span: L750
+  original_quote: 1787年，英国发明家威廉·赛明顿（William Symington, 1763—1831年）利用蒸汽机驱动了一艘船。
+  claim_scope: basic_fact
+  accessed_date: null
+- evidence_id: evd-robert-fulton-steamboat-003
+  field: 创作过程/先行者
+  source_id: ch08-industrial-revolution
+  source_span: L750
+  original_quote: 同年，美国人约翰·菲奇（John Fitch, 1743—1798年）建造了一艘蒸汽轮船，并在费城进行了试航。
+  claim_scope: basic_fact
+  accessed_date: null
+- evidence_id: evd-robert-fulton-steamboat-004
+  field: 评价与研究/发展思路
+  source_id: ch08-industrial-revolution
+  source_span: L760
+  original_quote: 跟随着富尔顿的脚步，蒸汽船的发展遵循了两条思路：一是航行速度更快，二是船体更大。
+  claim_scope: source_claim
+  accessed_date: null

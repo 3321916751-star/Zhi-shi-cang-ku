@@ -1,0 +1,18 @@
+# 证据表 · return-to-order
+# 生成：scripts/build_evidence.py（evidence_id / source_id / source_span / original_quote 不要手改）
+# 手填：field =「<字段组>/<项目>」，claim_scope = 五级之一
+# 空 field 或空 claim_scope 视为未登记，check_evidence.py 报 E。
+schema_version: 1
+kind: evidence-table
+ku_id: terms/return-to-order.md
+ku_type: term
+doc_id: ch22-france
+independence_group: book_ch22-france
+evidence:
+- evidence_id: evd-return-to-order-001
+  field: 创作过程/主张
+  source_id: ch22-france
+  source_span: L14
+  original_quote: 这也表现为“回归秩序”运动，这场运动反对新艺术运动的精心装饰，提倡源自古 典主义和理性主义的更有节制的品质，许多人认为古典主义和理性主义构成了法国特质的核心。
+  claim_scope: basic_fact
+  accessed_date: null

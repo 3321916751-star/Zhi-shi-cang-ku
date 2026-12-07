@@ -1,0 +1,53 @@
+# 证据表 · joseph-hoffmann
+# 生成：scripts/build_evidence.py（evidence_id / source_id / source_span / original_quote 不要手改）
+# 手填：field =「<字段组>/<项目>」，claim_scope = 五级之一
+# 空 field 或空 claim_scope 视为未登记，check_evidence.py 报 E。
+schema_version: 1
+kind: evidence-table
+ku_id: persons/joseph-hoffmann.md
+ku_type: person
+doc_id: ch12-art-nouveau
+independence_group: book_ch12-art-nouveau
+evidence:
+- evidence_id: evd-joseph-hoffmann-001
+  field: 题名/中文名
+  source_id: ch12-art-nouveau
+  source_span: L461
+  original_quote: 到1900年，霍夫曼和穆萨两人被任命为应用艺术学院（Kunstgewerbeschule）的教授，在这里，他们和他们的学生开始用一种简洁的现代风格生产玻璃、陶瓷和金属制品。
+  claim_scope: basic_fact
+  accessed_date: null
+- evidence_id: evd-joseph-hoffmann-002
+  field: 创作过程/维也纳工作室
+  source_id: ch12-art-nouveau
+  source_span: L463
+  original_quote: 维纳·昆斯特·艾姆·豪斯（Wiener Kunst im Hause）做的摆设良好的家庭样板间很有可能应该归功于“维也纳工作室”（Wiener Werkstätte）的想法，由霍夫曼和穆萨以及他们的富有顾客弗里茨·威尔恩多佛（Fritz Wärndorfer, 1868—1939年）于1903年创建。
+  claim_scope: basic_fact
+  accessed_date: null
+- evidence_id: evd-joseph-hoffmann-003
+  field: 创作过程/方块
+  source_id: ch12-art-nouveau
+  source_span: L473
+  original_quote: 霍夫曼将方块作为一种装饰图案的做法无疑是受麦金托什启发，但根据他自己的美学观念而制作出来，从而为自己挣到了一个昵称“小方块”（Quadratl）。
+  claim_scope: basic_fact
+  accessed_date: null
+- evidence_id: evd-joseph-hoffmann-004
+  field: 创作过程/建筑
+  source_id: ch12-art-nouveau
+  source_span: L485
+  original_quote: 其中的第一个是普科斯多夫疗养院（Purkersdorf Sanatorium），一个在维也纳市郊的提供给遭受精神刺激或神经紧张的富有市民的疗养院。
+  claim_scope: basic_fact
+  accessed_date: null
+- evidence_id: evd-joseph-hoffmann-005
+  field: 创作过程/建筑
+  source_id: ch12-art-nouveau
+  source_span: L505
+  original_quote: 无论如何，相对于斯托克雷特宫（Palais Stoclet），一座由霍夫曼设计“维也纳工作室”在1904至1911年间着手布置，位于布鲁塞尔的豪华别墅，普科斯多夫疗养院只是一个序幕（图12.25）。
+  claim_scope: basic_fact
+  accessed_date: null
+- evidence_id: evd-joseph-hoffmann-006
+  field: 评价与研究/定位
+  source_id: ch12-art-nouveau
+  source_span: L451
+  original_quote: 起义是由画家古斯塔夫·克里姆特（Gustav Klimt, 1862—1918年）领导的，该组织的关键成员是建筑师约瑟夫·玛利亚·奥布里兹（Joseph Maria Olbrich），约瑟夫·霍夫曼（Joseph Hofmann, 1870—1956年）以及艺术家卡拉曼·穆萨（Koloman Moser, 1868—1918年）。
+  claim_scope: basic_fact
+  accessed_date: null

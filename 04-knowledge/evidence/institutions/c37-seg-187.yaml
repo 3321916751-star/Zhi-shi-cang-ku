@@ -1,0 +1,39 @@
+# 证据表 · c37-seg-187
+# 生成：scripts/build_evidence.py（evidence_id / source_id / source_span / original_quote 不要手改）
+# 手填：field =「<字段组>/<项目>」，claim_scope = 五级之一
+# 空 field 或空 claim_scope 视为未登记，check_evidence.py 报 E。
+schema_version: 1
+kind: evidence-table
+ku_id: institutions/c37-seg-187.md
+ku_type: institution
+doc_id: ch37-second-world-war
+independence_group: book_ch37-second-world-war
+evidence:
+- evidence_id: evd-c37-seg-187-001
+  field: 创作过程/要点1
+  source_id: ch37-second-world-war
+  source_span: L536
+  original_quote: 由于反对将关于控制系统的任务进行分解并分包给多个承包商分化处理的工作方式，一个集成化、系统化的工作方法被提出，雷达、计算机、火力控制设备等所有零部件将被统一设计，而个别组件的技术兼容性问题会在集成工作开展前解 决。
+  claim_scope: basic_fact
+  accessed_date: null
+- evidence_id: evd-c37-seg-187-002
+  field: 创作过程/要点2
+  source_id: ch37-second-world-war
+  source_span: L536
+  original_quote: 这相当于把辐射实验室指定为一个“系统集成商”，所面临的挑战是解决雷达与火力控制连接问题。
+  claim_scope: basic_fact
+  accessed_date: null
+- evidence_id: evd-c37-seg-187-003
+  field: 创作过程/要点3
+  source_id: ch37-second-world-war
+  source_span: L536
+  original_quote: 这种新的集成式方法使得马克56机枪（Mark 56）火力控制系统顺利完成，马克56机枪要求两个操作员在甲板上定位目标和调整雷达天线，而由两个另外的操作员处理计算机上的计算结果。
+  claim_scope: basic_fact
+  accessed_date: null
+- evidence_id: evd-c37-seg-187-004
+  field: 创作过程/要点4
+  source_id: ch37-second-world-war
+  source_span: L536
+  original_quote: 可惜的是拥有先进的处理方法的马克56在战时没能及时投入量产。
+  claim_scope: basic_fact
+  accessed_date: null

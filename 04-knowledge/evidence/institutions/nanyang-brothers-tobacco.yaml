@@ -1,0 +1,39 @@
+# 证据表 · nanyang-brothers-tobacco
+# 生成：scripts/build_evidence.py（evidence_id / source_id / source_span / original_quote 不要手改）
+# 手填：field =「<字段组>/<项目>」，claim_scope = 五级之一
+# 空 field 或空 claim_scope 视为未登记，check_evidence.py 报 E。
+schema_version: 1
+kind: evidence-table
+ku_id: institutions/nanyang-brothers-tobacco.md
+ku_type: institution
+doc_id: ch35-asia-china-siam
+independence_group: book_ch35-asia-china-siam
+evidence:
+- evidence_id: evd-nanyang-brothers-tobacco-001
+  field: 创作过程/迁移
+  source_id: ch35-asia-china-siam
+  source_span: L148
+  original_quote: 英美烟草最大的竞争对手是南洋兄弟烟草公司（Nanyang Brothers Tobacco Company），20世纪初，南洋兄弟成立于香港并于1913年迁至上海。
+  claim_scope: basic_fact
+  accessed_date: null
+- evidence_id: evd-nanyang-brothers-tobacco-002
+  field: 创作过程/艺术部
+  source_id: ch35-asia-china-siam
+  source_span: L148
+  original_quote: 如同英美烟草一样，公司也设立了自己的艺术部，曾参与推翻清王朝的艺术家和新闻工作者潘达微（Pan Dawei, 1881—1929）是艺术部的核心成员。
+  claim_scope: basic_fact
+  accessed_date: null
+- evidence_id: evd-nanyang-brothers-tobacco-003
+  field: 创作过程/国货
+  source_id: ch35-asia-china-siam
+  source_span: L148
+  original_quote: 在为南洋兄弟公司工作期间，潘达微 继续他的政治活动，招募海报艺术家将公司的烟草塑造为本土产品，以此作为国货运动的一部分。
+  claim_scope: basic_fact
+  accessed_date: null
+- evidence_id: evd-nanyang-brothers-tobacco-004
+  field: 创作过程/画家
+  source_id: ch35-asia-china-siam
+  source_span: L148
+  original_quote: 周柏生（Zhou Bosheng, 1887—1955）也曾为南洋兄弟烟草公司工作，他以在报纸及杂志上所绘的时装女性而闻名。
+  claim_scope: basic_fact
+  accessed_date: null

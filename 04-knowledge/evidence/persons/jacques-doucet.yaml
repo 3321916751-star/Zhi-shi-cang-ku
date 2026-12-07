@@ -1,0 +1,39 @@
+# 证据表 · jacques-doucet
+# 生成：scripts/build_evidence.py（evidence_id / source_id / source_span / original_quote 不要手改）
+# 手填：field =「<字段组>/<项目>」，claim_scope = 五级之一
+# 空 field 或空 claim_scope 视为未登记，check_evidence.py 报 E。
+schema_version: 1
+kind: evidence-table
+ku_id: persons/jacques-doucet.md
+ku_type: person
+doc_id: ch22-france
+independence_group: book_ch22-france
+evidence:
+- evidence_id: evd-jacques-doucet-001
+  field: 基本信息/身份
+  source_id: ch22-france
+  source_span: L59
+  original_quote: 其中，女装设计师雅克·杜塞（Jacques Doucet, 1853—1929）可能是最活跃的一位。
+  claim_scope: basic_fact
+  accessed_date: null
+- evidence_id: evd-jacques-doucet-002
+  field: 创作过程/委托
+  source_id: ch22-france
+  source_span: L59
+  original_quote: 他聘请了年轻的爱尔兰设计师艾琳·格雷（Eileen Gray, 1879—1976）为他设计一些家具，格雷1914年 完成了她的第一项设计委托，一座漆艺屏风。
+  claim_scope: basic_fact
+  accessed_date: null
+- evidence_id: evd-jacques-doucet-003
+  field: 创作过程/收藏
+  source_id: ch22-france
+  source_span: L59
+  original_quote: 杜塞在收藏了一件杰出的18世纪的艺术品后，卖掉了它，开始收藏现代绘画和雕塑，一度他曾拥有毕加索的《亚维农少女》。
+  claim_scope: basic_fact
+  accessed_date: null
+- evidence_id: evd-jacques-doucet-004
+  field: 创作过程/委托
+  source_id: ch22-france
+  source_span: L59
+  original_quote: 杜塞也是皮埃尔·勒格林（Pierre Legrain, 1889—1929）的主要客户，他聘用勒格林设计一些灵感来自非洲凳子和头枕的家具，充实自己的非洲艺术藏品。
+  claim_scope: basic_fact
+  accessed_date: null

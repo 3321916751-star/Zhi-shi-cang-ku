@@ -1,0 +1,39 @@
+# 证据表 · otto-georgi
+# 生成：scripts/build_evidence.py（evidence_id / source_id / source_span / original_quote 不要手改）
+# 手填：field =「<字段组>/<项目>」，claim_scope = 五级之一
+# 空 field 或空 claim_scope 视为未登记，check_evidence.py 报 E。
+schema_version: 1
+kind: evidence-table
+ku_id: persons/otto-georgi.md
+ku_type: person
+doc_id: ch30-latin-america-south
+independence_group: book_ch30-latin-america-south
+evidence:
+- evidence_id: evd-otto-georgi-001
+  field: 创作过程/获奖
+  source_id: ch30-latin-america-south
+  source_span: L160
+  original_quote: 海报在智利发展的一个重要时间段是1916年，往届圣地亚哥美术学院的绘画学生，艺术家奥托·乔治（Otto Georgi, 1890—1969），在大学团体学生会赞助的海报比赛中赢得了一等奖。
+  claim_scope: basic_fact
+  accessed_date: null
+- evidence_id: evd-otto-georgi-002
+  field: 创作过程/主题
+  source_id: ch30-latin-america-south
+  source_span: L160
+  original_quote: 这张海报是为了纪念一年一度的春节或学生日。
+  claim_scope: basic_fact
+  accessed_date: null
+- evidence_id: evd-otto-georgi-003
+  field: 创作过程/图像
+  source_id: ch30-latin-america-south
+  source_span: L160
+  original_quote: 乔治在海报中绘制了三个人物，一个小丑和两个戴面具的女人，并以狂欢为背景。
+  claim_scope: basic_fact
+  accessed_date: null
+- evidence_id: evd-otto-georgi-004
+  field: 创作过程/风格
+  source_id: ch30-latin-america-south
+  source_span: L160
+  original_quote: 构图上的平面化和风格化的人物形象，与弗雷和罗哈斯的带有19世纪现实主义传统的早期海报明显区别开来。
+  claim_scope: basic_fact
+  accessed_date: null

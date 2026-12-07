@@ -1,0 +1,81 @@
+# 证据表 · roman-capitals
+# 生成：scripts/build_evidence.py（evidence_id / source_id / source_span / original_quote 不要手改）
+# 手填：field =「<字段组>/<项目>」，claim_scope = 五级之一
+# 空 field 或空 claim_scope 视为未登记，check_evidence.py 报 E。
+schema_version: 1
+kind: evidence-table
+ku_id: terms/roman-capitals.md
+ku_type: term
+doc_id: ch03-classical-byzantine
+independence_group: book_ch03-classical-byzantine
+evidence:
+- evidence_id: evd-roman-capitals-001
+  field: 历史用法/碑文功能
+  source_id: ch03-classical-byzantine
+  source_span: L122
+  original_quote: 除了符号和宣传单，罗马人还发明了公共区域的其他传播方式，尤其通过公共纪念碑上的皇家碑文来记录庆祝军事胜利。
+  claim_scope: source_claim
+  accessed_date: null
+- evidence_id: evd-roman-capitals-002
+  field: 释义/碑铭字体
+  source_id: ch03-classical-byzantine
+  source_span: L122
+  original_quote: 碑文用方形大写字母书写，石匠把这些字母雕刻在石头上。
+  claim_scope: basic_fact
+  accessed_date: null
+- evidence_id: evd-roman-capitals-003
+  field: 历史用法/制作分工
+  source_id: ch03-classical-byzantine
+  source_span: L122
+  original_quote: 负责文字排布的人员被称为“造字师”（ordinator），他们先用画笔把字母形状画在石头上，之后的工作由石匠接手，最终雕刻成型的字母。
+  claim_scope: basic_fact
+  accessed_date: null
+- evidence_id: evd-roman-capitals-004
+  field: 历史用法/形式评价
+  source_id: ch03-classical-byzantine
+  source_span: L122
+  original_quote: 在发展的早期阶段，罗马字母已经具备了形式美感，此后的字体设计师在这一方面几乎无法超越前人。
+  claim_scope: interpretive_claim
+  accessed_date: null
+- evidence_id: evd-roman-capitals-005
+  field: 来源实例/图3.06
+  source_id: ch03-classical-byzantine
+  source_span: L130
+  original_quote: 图 3.06：罗马石刻铭文，圣十字博物馆，法国普瓦图省。
+  claim_scope: bibliographic_fact
+  accessed_date: null
+- evidence_id: evd-roman-capitals-006
+  field: 来源实例/图3.07
+  source_id: ch03-classical-byzantine
+  source_span: L141
+  original_quote: '图 3.07: 维吉尔梵蒂冈抄本上的简写大写字体，约 400 年。'
+  claim_scope: bibliographic_fact
+  accessed_date: null
+- evidence_id: evd-roman-capitals-007
+  field: 基本信息/时代
+  source_id: ch03-classical-byzantine
+  source_span: L150
+  original_quote: 在公元1世纪到公元3世纪期间，王室碑文在整个罗马帝国兴起。
+  claim_scope: basic_fact
+  accessed_date: null
+- evidence_id: evd-roman-capitals-008
+  field: 历史用法/碑文特征
+  source_id: ch03-classical-byzantine
+  source_span: L150
+  original_quote: 首先，它们被刻在赞美王权的公共古迹上。其次，它们的字母相对较大，而且规格与普通的私人书面写作有很大差别。再次，其书写及雕刻形态优美，并因描绘政府法令及庆祝军事胜利而被保存下来（图3.06）。
+  claim_scope: source_claim
+  accessed_date: null
+- evidence_id: evd-roman-capitals-009
+  field: 名称/分类
+  source_id: ch03-classical-byzantine
+  source_span: L150
+  original_quote: 除了古罗马方块大写字母，罗马人还发明了用于书面文字的其他两种简略字体：方形大写字体（capitalis quadrata）及简写大写字体（capitalis rustica，图3.07）。
+  claim_scope: entity_identity_only
+  accessed_date: null
+- evidence_id: evd-roman-capitals-010
+  field: 基本信息/出现场合
+  source_id: ch03-classical-byzantine
+  source_span: L150
+  original_quote: 这两种字体均用于非正式交流，可见于庞贝和赫库兰尼姆古城墙壁上张贴的告示。
+  claim_scope: basic_fact
+  accessed_date: null

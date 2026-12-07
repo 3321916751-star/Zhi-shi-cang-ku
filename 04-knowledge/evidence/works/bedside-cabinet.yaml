@@ -1,0 +1,67 @@
+# 证据表 · bedside-cabinet
+# 生成：scripts/build_evidence.py（evidence_id / source_id / source_span / original_quote 不要手改）
+# 手填：field =「<字段组>/<项目>」，claim_scope = 五级之一
+# 空 field 或空 claim_scope 视为未登记，check_evidence.py 报 E。
+schema_version: 1
+kind: evidence-table
+ku_id: works/bedside-cabinet.md
+ku_type: work
+doc_id: ch04-medieval-islamic
+independence_group: book_ch04-medieval-islamic
+evidence:
+- evidence_id: evd-bedside-cabinet-001
+  field: 基本信息/图版实例
+  source_id: ch04-medieval-islamic
+  source_span: L63
+  original_quote: 图 4.02：橡木床头柜，英国，1200—1300 年。
+  claim_scope: bibliographic_fact
+  accessed_date: null
+- evidence_id: evd-bedside-cabinet-002
+  field: 基本信息/材料
+  source_id: ch04-medieval-islamic
+  source_span: L67
+  original_quote: 家具如床头柜、橱柜、餐桌和床等均由木头制成。
+  claim_scope: source_claim
+  accessed_date: null
+- evidence_id: evd-bedside-cabinet-003
+  field: 基本信息/功能
+  source_id: ch04-medieval-islamic
+  source_span: L67
+  original_quote: 床头柜是可移动家具的经典之作，能够用于运输和储存物品。
+  claim_scope: source_claim
+  accessed_date: null
+- evidence_id: evd-bedside-cabinet-004
+  field: 版本与存世/使用者
+  source_id: ch04-medieval-islamic
+  source_span: L67
+  original_quote: 那些最为精巧且带有雕刻图案的家具通常为尊贵富有的地主使用，而农奴和劳苦大众只能睡在铺着垫子的地板上，用粗糙的木质板凳、长椅和桌子歇坐与进餐。
+  claim_scope: source_claim
+  accessed_date: null
+- evidence_id: evd-bedside-cabinet-005
+  field: 创作过程/形制差异
+  source_id: ch04-medieval-islamic
+  source_span: L69
+  original_quote: 正如爱德华·卢西·史密斯曾提到的，普通的床头柜有雕刻而成的柜脚和平坦的盖，而那些以移动为目的的床头柜则没有柜脚，盖设计成曲面用来防水。
+  claim_scope: interpretive_claim
+  accessed_date: null
+- evidence_id: evd-bedside-cabinet-006
+  field: 基本信息/材料
+  source_id: ch04-medieval-islamic
+  source_span: L69
+  original_quote: 大部分床头柜由橡木制成，这种材料特别耐用（图4.02）。
+  claim_scope: basic_fact
+  accessed_date: null
+- evidence_id: evd-bedside-cabinet-007
+  field: 创作过程/五金
+  source_id: ch04-medieval-islamic
+  source_span: L69
+  original_quote: 床头柜通常带锁，这由行会里的金属匠制作。
+  claim_scope: source_claim
+  accessed_date: null
+- evidence_id: evd-bedside-cabinet-008
+  field: 版本与存世/装饰
+  source_id: ch04-medieval-islamic
+  source_span: L69
+  original_quote: 大多数床头柜不加装饰，而有些则拥有精巧的雕刻图案，特别是圆形或复杂的环形纹饰。
+  claim_scope: source_claim
+  accessed_date: null

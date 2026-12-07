@@ -1,0 +1,46 @@
+# 证据表 · gilbert-rohde-herman-miller
+# 生成：scripts/build_evidence.py（evidence_id / source_id / source_span / original_quote 不要手改）
+# 手填：field =「<字段组>/<项目>」，claim_scope = 五级之一
+# 空 field 或空 claim_scope 视为未登记，check_evidence.py 报 E。
+schema_version: 1
+kind: evidence-table
+ku_id: persons/gilbert-rohde-herman-miller.md
+ku_type: person
+doc_id: ch28-united-states
+independence_group: book_ch28-united-states
+evidence:
+- evidence_id: evd-gilbert-rohde-herman-miller-001
+  field: 创作过程/任职
+  source_id: ch28-united-states
+  source_span: L222
+  original_quote: 他成功地说服了赫尔曼·米勒公司，在维持其众所周知的传统风格家具的同时，开创现代产品线。
+  claim_scope: basic_fact
+  accessed_date: null
+- evidence_id: evd-gilbert-rohde-herman-miller-002
+  field: 创作过程/任职
+  source_id: ch28-united-states
+  source_span: L222
+  original_quote: 1932年，罗德成为了赫尔曼·米勒公司的设计总监，他一直担任了这个职位直到1941年去世。
+  claim_scope: basic_fact
+  accessed_date: null
+- evidence_id: evd-gilbert-rohde-herman-miller-003
+  field: 创作过程/组合家具
+  source_id: ch28-united-states
+  source_span: L222
+  original_quote: 他的创新包括家居一睡一用餐组合家具系列，这些家具不像为传统的华丽大套房配备的家具那样只能限定于特定的空间。
+  claim_scope: basic_fact
+  accessed_date: null
+- evidence_id: evd-gilbert-rohde-herman-miller-004
+  field: 创作过程/组合家具
+  source_id: ch28-united-states
+  source_span: L222
+  original_quote: 他将一种新的灵活性带入到大多数美国家具制造商僵化的系统中。
+  claim_scope: basic_fact
+  accessed_date: null
+- evidence_id: evd-gilbert-rohde-herman-miller-005
+  field: 创作过程/EOG
+  source_id: ch28-united-states
+  source_span: L222
+  original_quote: 罗德还推出了他的“经理办公室组合家具”（EOG），这套系统包括15件模块元素，能组合出400种不同组合。
+  claim_scope: basic_fact
+  accessed_date: null

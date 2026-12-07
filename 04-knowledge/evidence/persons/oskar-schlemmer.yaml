@@ -1,0 +1,26 @@
+# 证据表 · oskar-schlemmer
+# 生成：scripts/build_evidence.py（evidence_id / source_id / source_span / original_quote 不要手改）
+# 手填：field =「<字段组>/<项目>」，claim_scope = 五级之一
+# 空 field 或空 claim_scope 视为未登记，check_evidence.py 报 E。
+schema_version: 1
+kind: evidence-table
+ku_id: persons/oskar-schlemmer.md
+ku_type: person
+doc_id: ch21-weimar-germany
+independence_group: book_ch21-weimar-germany
+evidence:
+- evidence_id: evd-oskar-schlemmer-001
+  field: 创作过程/作品
+  source_id: ch21-weimar-germany
+  source_span: L134
+  original_quote: 1922年，由奥斯卡·施莱默（Oskar Schlemmer）创作的环绕着学校名称的人物侧面 头像成为包豪斯的校徽，并沿用至最终闭校（图21.08）。
+  claim_scope: basic_fact
+  accessed_date: null
+- evidence_id: evd-oskar-schlemmer-002
+  field: 基本信息/身份
+  source_id: ch21-weimar-germany
+  source_span: L163
+  original_quote: 成为教员的艺术家还有德国的奥斯卡·施莱 默（Oskar Schlemmer, 1888—1943）和乔格·穆赫（Georg Muche, 1895—1986，译者注：作者在后文中标记卒年1987当为正确，此处可能为笔误）；瑞士画家保罗·克利（Paul Klee, 1879—1940），他教授的基础设计课程是对伊顿基础课程的补充；俄罗斯艺术家瓦西里·康定斯基（Wassily
+    Kandinsky, 1866—1944）。
+  claim_scope: basic_fact
+  accessed_date: null

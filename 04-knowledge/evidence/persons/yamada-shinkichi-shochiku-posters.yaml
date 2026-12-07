@@ -1,0 +1,32 @@
+# 证据表 · yamada-shinkichi-shochiku-posters
+# 生成：scripts/build_evidence.py（evidence_id / source_id / source_span / original_quote 不要手改）
+# 手填：field =「<字段组>/<项目>」，claim_scope = 五级之一
+# 空 field 或空 claim_scope 视为未登记，check_evidence.py 报 E。
+schema_version: 1
+kind: evidence-table
+ku_id: persons/yamada-shinkichi-shochiku-posters.md
+ku_type: person
+doc_id: ch36-asia-japan
+independence_group: book_ch36-asia-japan
+evidence:
+- evidence_id: evd-yamada-shinkichi-shochiku-posters-001
+  field: 创作过程/海报
+  source_id: ch36-asia-japan
+  source_span: L336
+  original_quote: 到1921年期间，山田信一（Yamada Shinkichi, 1904—1982）一直为这个公司的戏剧设计海报。
+  claim_scope: basic_fact
+  accessed_date: null
+- evidence_id: evd-yamada-shinkichi-shochiku-posters-002
+  field: 创作过程/画风
+  source_id: ch36-asia-japan
+  source_span: L336
+  original_quote: 而20世纪20年代，山田信一设计的海报发生了剧烈的改变，他的画风从象征主义和现代主义转变为20世纪20年代中期的坚韧不拔的现代主义。
+  claim_scope: basic_fact
+  accessed_date: null
+- evidence_id: evd-yamada-shinkichi-shochiku-posters-003
+  field: 创作过程/字体
+  source_id: ch36-asia-japan
+  source_span: L336
+  original_quote: 山田信一的海报主要运用明朝体和哥特体的加粗字体，有些海报采用来源于俄罗斯的结构主义。
+  claim_scope: basic_fact
+  accessed_date: null

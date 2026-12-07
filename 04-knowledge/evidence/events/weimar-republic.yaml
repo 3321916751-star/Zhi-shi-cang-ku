@@ -1,0 +1,39 @@
+# 证据表 · weimar-republic
+# 生成：scripts/build_evidence.py（evidence_id / source_id / source_span / original_quote 不要手改）
+# 手填：field =「<字段组>/<项目>」，claim_scope = 五级之一
+# 空 field 或空 claim_scope 视为未登记，check_evidence.py 报 E。
+schema_version: 1
+kind: evidence-table
+ku_id: events/weimar-republic.md
+ku_type: event
+doc_id: ch21-weimar-germany
+independence_group: book_ch21-weimar-germany
+evidence:
+- evidence_id: evd-weimar-republic-001
+  field: 基本信息/时间
+  source_id: ch21-weimar-germany
+  source_span: L7
+  original_quote: 德国在第一次世界大战失利后，德皇威廉二世（Kaiser Wilhelm II）出逃至荷兰，这终结了自1871年德国建国后延续了两代的君主政权。
+  claim_scope: basic_fact
+  accessed_date: null
+- evidence_id: evd-weimar-republic-002
+  field: 创作过程/建立
+  source_id: ch21-weimar-germany
+  source_span: L9
+  original_quote: 在这里，代表们撰写了新宪法，这部赋予女性选举权的宪法在当时的欧洲堪称自由之最。
+  claim_scope: basic_fact
+  accessed_date: null
+- evidence_id: evd-weimar-republic-003
+  field: 创作过程/冲突
+  source_id: ch21-weimar-germany
+  source_span: L11
+  original_quote: 在这14年间，共和国内始终充斥着关于价值冲突的紧张氛围，这一点十分明显地表现在了那些参与政党竞争的艺术、建筑、设计、文学与音乐领域中。
+  claim_scope: basic_fact
+  accessed_date: null
+- evidence_id: evd-weimar-republic-004
+  field: 评价与研究/终结
+  source_id: ch21-weimar-germany
+  source_span: L13
+  original_quote: 希特勒，这个民主政权最大的竞争对手，在1933年1月30日成为共和国的首脑。
+  claim_scope: basic_fact
+  accessed_date: null

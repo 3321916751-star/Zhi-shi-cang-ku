@@ -1,0 +1,32 @@
+# 证据表 · julio-ruelas
+# 生成：scripts/build_evidence.py（evidence_id / source_id / source_span / original_quote 不要手改）
+# 手填：field =「<字段组>/<项目>」，claim_scope = 五级之一
+# 空 field 或空 claim_scope 视为未登记，check_evidence.py 报 E。
+schema_version: 1
+kind: evidence-table
+ku_id: persons/julio-ruelas.md
+ku_type: person
+doc_id: ch15-other-industrialization
+independence_group: book_ch15-other-industrialization
+evidence:
+- evidence_id: evd-julio-ruelas-001
+  field: 题名/中文名
+  source_id: ch15-other-industrialization
+  source_span: L51
+  original_quote: 胡里奥·鲁拉斯(Julio Ruelas, 1870—1907年)采取了另一种画插图的方式。
+  claim_scope: basic_fact
+  accessed_date: null
+- evidence_id: evd-julio-ruelas-002
+  field: 创作过程/现代评论
+  source_id: ch15-other-industrialization
+  source_span: L51
+  original_quote: 他是自1898年至1911年在墨西哥城发行的《现代评论》（Revista Moderna）的首席插画家。
+  claim_scope: basic_fact
+  accessed_date: null
+- evidence_id: evd-julio-ruelas-003
+  field: 创作过程/德国深造
+  source_id: ch15-other-industrialization
+  source_span: L51
+  original_quote: 鲁拉斯原本是在墨西哥学习绘画，但他的家人把他送到德国，让他在卡尔斯鲁厄大学完成学业。
+  claim_scope: basic_fact
+  accessed_date: null

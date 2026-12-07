@@ -1,0 +1,39 @@
+# 证据表 · das-englische-haus
+# 生成：scripts/build_evidence.py（evidence_id / source_id / source_span / original_quote 不要手改）
+# 手填：field =「<字段组>/<项目>」，claim_scope = 五级之一
+# 空 field 或空 claim_scope 视为未登记，check_evidence.py 报 E。
+schema_version: 1
+kind: evidence-table
+ku_id: publications/das-englische-haus.md
+ku_type: publication
+doc_id: ch17-modern-design
+independence_group: book_ch17-modern-design
+evidence:
+- evidence_id: evd-das-englische-haus-001
+  field: 题名/中文名
+  source_id: ch17-modern-design
+  source_span: L157
+  original_quote: 回到德国之后，穆特修斯于1904年出版了极具影响力的三册书：《英国之家》（Das Englische Haus）。
+  claim_scope: basic_fact
+  accessed_date: null
+- evidence_id: evd-das-englische-haus-002
+  field: 创作过程/内容
+  source_id: ch17-modern-design
+  source_span: L157
+  original_quote: 在这几册书中，他详细地列举并描述了英国的艺术、手工艺、唯美主义文艺思潮、建筑、室内设计和家具设计，同时呈现了一部关于英国1851年“世界博览会”的编年史，包括皮金（Pugin）
+  claim_scope: basic_fact
+  accessed_date: null
+- evidence_id: evd-das-englische-haus-003
+  field: 评价与研究/定位
+  source_id: ch17-modern-design
+  source_span: L161
+  original_quote: 《英国之家》是第一本向德国民众全面介绍工艺美术运动历史的著作。
+  claim_scope: basic_fact
+  accessed_date: null
+- evidence_id: evd-das-englische-haus-004
+  field: 创作过程/形式
+  source_id: ch17-modern-design
+  source_span: L161
+  original_quote: 穆特修斯在其中呈现了完整的文献记载和许多插图、照片使它成为建筑师和设计师们的珍贵资源。
+  claim_scope: basic_fact
+  accessed_date: null

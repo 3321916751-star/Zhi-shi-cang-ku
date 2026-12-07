@@ -1,0 +1,32 @@
+# 证据表 · bengal-small-industries
+# 生成：scripts/build_evidence.py（evidence_id / source_id / source_span / original_quote 不要手改）
+# 手填：field =「<字段组>/<项目>」，claim_scope = 五级之一
+# 空 field 或空 claim_scope 视为未登记，check_evidence.py 报 E。
+schema_version: 1
+kind: evidence-table
+ku_id: terms/bengal-small-industries.md
+ku_type: term
+doc_id: ch34-asia-india-burma
+independence_group: book_ch34-asia-india-burma
+evidence:
+- evidence_id: evd-bengal-small-industries-001
+  field: 创作过程/涌现
+  source_id: ch34-asia-india-burma
+  source_span: L155
+  original_quote: 由于受到“抵制英国货运动”的影响，孟加拉省出现了大量中小型企业。
+  claim_scope: basic_fact
+  accessed_date: null
+- evidence_id: evd-bengal-small-industries-002
+  field: 创作过程/缝纫机
+  source_id: ch34-asia-india-burma
+  source_span: L155
+  original_quote: 虽然缝纫机在印度广受欢迎，但主要还是依赖海外进口，事实上，对众多工业产品持反对意见的甘地也十分青睐胜家缝纫机。
+  claim_scope: basic_fact
+  accessed_date: null
+- evidence_id: evd-bengal-small-industries-003
+  field: 创作过程/其他
+  source_id: ch34-asia-india-burma
+  source_span: L155
+  original_quote: 其他企业包括1920年成立的孟加拉防水材料有限公司，这里生产一种名为“鸭背”（Duck back）的橡胶产品；1932年成立的孟加拉电灯工坊；20世纪30年代成立的加尔各答风扇工坊；以及1933年成立的印度手电筒制造公司。
+  claim_scope: basic_fact
+  accessed_date: null

@@ -1,0 +1,18 @@
+# 证据表 · emmy-hennings
+# 生成：scripts/build_evidence.py（evidence_id / source_id / source_span / original_quote 不要手改）
+# 手填：field =「<字段组>/<项目>」，claim_scope = 五级之一
+# 空 field 或空 claim_scope 视为未登记，check_evidence.py 报 E。
+schema_version: 1
+kind: evidence-table
+ku_id: persons/emmy-hennings.md
+ku_type: person
+doc_id: ch18-avant-garde
+independence_group: book_ch18-avant-garde
+evidence:
+- evidence_id: evd-emmy-hennings-001
+  field: 基本信息/身份
+  source_id: ch18-avant-garde
+  source_span: L561
+  original_quote: 其中有两个德国人，雨果·鲍 尔(Hugo Ball, 1886—1927年)和他的搭档艾美·亨宁（Emmy Hennings, 1885—1948年），亨宁在1916年创立了伏尔泰酒馆（Cabaret Voltaire）。
+  claim_scope: basic_fact
+  accessed_date: null

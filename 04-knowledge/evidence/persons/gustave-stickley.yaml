@@ -1,0 +1,46 @@
+# 证据表 · gustave-stickley
+# 生成：scripts/build_evidence.py（evidence_id / source_id / source_span / original_quote 不要手改）
+# 手填：field =「<字段组>/<项目>」，claim_scope = 五级之一
+# 空 field 或空 claim_scope 视为未登记，check_evidence.py 报 E。
+schema_version: 1
+kind: evidence-table
+ku_id: persons/gustave-stickley.md
+ku_type: person
+doc_id: ch13-united-states
+independence_group: book_ch13-united-states
+evidence:
+- evidence_id: evd-gustave-stickley-001
+  field: 题名/中文名
+  source_id: ch13-united-states
+  source_span: L256
+  original_quote: 1857—1942年）不像特里格斯那样激进，但他也将设计视作一种具有社会责任的活动，他试图修正工艺美术工坊理念，使其适应于中产阶级市场的家具生产。
+  claim_scope: basic_fact
+  accessed_date: null
+- evidence_id: evd-gustave-stickley-002
+  field: 基本信息/公司
+  source_id: ch13-united-states
+  source_span: L256
+  original_quote: 他起初叫它联合工艺（United Crafts），但很快又更名为手艺人工坊（Craftsman Workshops）。
+  claim_scope: basic_fact
+  accessed_date: null
+- evidence_id: evd-gustave-stickley-003
+  field: 创作过程/布道家具
+  source_id: ch13-united-states
+  source_span: L258
+  original_quote: 尽管震颤派的简朴风格在斯蒂克利的设计中是有所显现的，但他们那种从简的美学在那些大型的橡木椅子、桌子、靠椅和柜子中却不怎么看得到，斯蒂克利将其称作“布道”（Mission），这或许和加利福尼亚的西班牙布道所那厚重的家具有关（图13.09）。
+  claim_scope: basic_fact
+  accessed_date: null
+- evidence_id: evd-gustave-stickley-004
+  field: 创作过程/杂志
+  source_id: ch13-united-states
+  source_span: L260
+  original_quote: 斯蒂克利在1901年创办了自己的杂志《手 《工艺者》（The Craftsman），以刊登他的家具并发表对于生活方式的观点。
+  claim_scope: basic_fact
+  accessed_date: null
+- evidence_id: evd-gustave-stickley-005
+  field: 创作过程/杂志
+  source_id: ch13-united-states
+  source_span: L260
+  original_quote: 该杂志提供了他思想和实践的最重要的解读，他在杂志中大谈其作为“民主艺术”（democratic art）的家具，认为它是俭朴生活的关键。
+  claim_scope: source_claim
+  accessed_date: null

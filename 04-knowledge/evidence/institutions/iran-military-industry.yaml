@@ -1,0 +1,46 @@
+# 证据表 · iran-military-industry
+# 生成：scripts/build_evidence.py（evidence_id / source_id / source_span / original_quote 不要手改）
+# 手填：field =「<字段组>/<项目>」，claim_scope = 五级之一
+# 空 field 或空 claim_scope 视为未登记，check_evidence.py 报 E。
+schema_version: 1
+kind: evidence-table
+ku_id: institutions/iran-military-industry.md
+ku_type: institution
+doc_id: ch32-middle-east
+independence_group: book_ch32-middle-east
+evidence:
+- evidence_id: evd-iran-military-industry-001
+  field: 创作过程/兴趣
+  source_id: ch32-middle-east
+  source_span: L993
+  original_quote: 作为一名军人，国王对武器和其他军用设备的生产尤其感兴趣。
+  claim_scope: basic_fact
+  accessed_date: null
+- evidence_id: evd-iran-military-industry-002
+  field: 创作过程/工厂
+  source_id: ch32-middle-east
+  source_span: L993
+  original_quote: 他在德黑兰建立了一家机关枪工厂，在沙赫巴兹建立了一家飞机工厂。
+  claim_scope: basic_fact
+  accessed_date: null
+- evidence_id: evd-iran-military-industry-003
+  field: 创作过程/拉尔森
+  source_id: ch32-middle-east
+  source_span: L993
+  original_quote: 瑞典工程师拉尔森（N. H. Larsson，生卒不详）在1933年受雇对该工厂实施规划和组织，1936年实施完毕。
+  claim_scope: basic_fact
+  accessed_date: null
+- evidence_id: evd-iran-military-industry-004
+  field: 创作过程/飞机
+  source_id: ch32-middle-east
+  source_span: L993
+  original_quote: 工厂生产的第一批飞机是5架哈维兰虎蛾（Havilland Tiger Moths），接着生产了5架奥达克斯（Audaxe），仍然是小型的英式双翼飞机。
+  claim_scope: basic_fact
+  accessed_date: null
+- evidence_id: evd-iran-military-industry-005
+  field: 创作过程/仿制
+  source_id: ch32-middle-east
+  source_span: L993
+  original_quote: 该工厂没有自主研发的飞机，而是生产已有设计和零部件的飞机。
+  claim_scope: basic_fact
+  accessed_date: null

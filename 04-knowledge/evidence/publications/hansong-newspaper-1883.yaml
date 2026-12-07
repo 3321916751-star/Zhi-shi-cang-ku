@@ -1,0 +1,39 @@
+# 证据表 · hansong-newspaper-1883
+# 生成：scripts/build_evidence.py（evidence_id / source_id / source_span / original_quote 不要手改）
+# 手填：field =「<字段组>/<项目>」，claim_scope = 五级之一
+# 空 field 或空 claim_scope 视为未登记，check_evidence.py 报 E。
+schema_version: 1
+kind: evidence-table
+ku_id: publications/hansong-newspaper-1883.md
+ku_type: publication
+doc_id: ch36-asia-japan
+independence_group: book_ch36-asia-japan
+evidence:
+- evidence_id: evd-hansong-newspaper-1883-001
+  field: 创作过程/发行
+  source_id: ch36-asia-japan
+  source_span: L541
+  original_quote: 第一份韩文报纸于1883年得以发行，在韩国进步党的努力下，日本政府文化与信息部决定每月三次发行《汉城新闻报》。
+  claim_scope: basic_fact
+  accessed_date: null
+- evidence_id: evd-hansong-newspaper-1883-002
+  field: 创作过程/排版
+  source_id: ch36-asia-japan
+  source_span: L541
+  original_quote: 《汉城新闻报》以汉字形式呈现，并且以不同大小字体的汉字进行排版，创造了一种视觉层次感。
+  claim_scope: basic_fact
+  accessed_date: null
+- evidence_id: evd-hansong-newspaper-1883-003
+  field: 创作过程/印刷
+  source_id: ch36-asia-japan
+  source_span: L541
+  original_quote: 使用日本进口的印刷机器，在日本技术工人的操作下，报纸在政府印刷部门进行印刷。
+  claim_scope: basic_fact
+  accessed_date: null
+- evidence_id: evd-hansong-newspaper-1883-004
+  field: 创作过程/内容
+  source_id: ch36-asia-japan
+  source_span: L541
+  original_quote: 作为政府出版物，这份报纸涵盖了韩国国内外的新闻，引入了西方新思想。
+  claim_scope: basic_fact
+  accessed_date: null

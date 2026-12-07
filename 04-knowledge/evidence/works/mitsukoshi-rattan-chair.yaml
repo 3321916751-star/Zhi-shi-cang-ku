@@ -1,0 +1,32 @@
+# 证据表 · mitsukoshi-rattan-chair
+# 生成：scripts/build_evidence.py（evidence_id / source_id / source_span / original_quote 不要手改）
+# 手填：field =「<字段组>/<项目>」，claim_scope = 五级之一
+# 空 field 或空 claim_scope 视为未登记，check_evidence.py 报 E。
+schema_version: 1
+kind: evidence-table
+ku_id: works/mitsukoshi-rattan-chair.md
+ku_type: work
+doc_id: ch36-asia-japan
+independence_group: book_ch36-asia-japan
+evidence:
+- evidence_id: evd-mitsukoshi-rattan-chair-001
+  field: 创作过程/藤椅
+  source_id: ch36-asia-japan
+  source_span: L104
+  original_quote: 其中，三越百货销售的藤椅，结合了繁琐的西式设计和本土元素，物美价廉，成为其热销品。
+  claim_scope: basic_fact
+  accessed_date: null
+- evidence_id: evd-mitsukoshi-rattan-chair-002
+  field: 创作过程/批量
+  source_id: ch36-asia-japan
+  source_span: L104
+  original_quote: 除了椅子，三越百货还大批生产了其他价格相对公道的家具——台灯、餐桌、书桌、茶几、花架。
+  claim_scope: basic_fact
+  accessed_date: null
+- evidence_id: evd-mitsukoshi-rattan-chair-003
+  field: 创作过程/简单
+  source_id: ch36-asia-japan
+  source_span: L104
+  original_quote: 不同于草井由一的混搭装饰风格只针对精英市场，这些批量生产的家具设计简单，有时体现了分裂主义或新艺术的装饰元素。
+  claim_scope: basic_fact
+  accessed_date: null

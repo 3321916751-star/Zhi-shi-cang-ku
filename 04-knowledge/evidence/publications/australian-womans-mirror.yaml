@@ -1,0 +1,53 @@
+# 证据表 · australian-womans-mirror
+# 生成：scripts/build_evidence.py（evidence_id / source_id / source_span / original_quote 不要手改）
+# 手填：field =「<字段组>/<项目>」，claim_scope = 五级之一
+# 空 field 或空 claim_scope 视为未登记，check_evidence.py 报 E。
+schema_version: 1
+kind: evidence-table
+ku_id: publications/australian-womans-mirror.md
+ku_type: publication
+doc_id: ch31-commonwealth
+independence_group: book_ch31-commonwealth
+evidence:
+- evidence_id: evd-australian-womans-mirror-001
+  field: 创作过程/内容
+  source_id: ch31-commonwealth
+  source_span: L530
+  original_quote: 它的特色内容包括家政学、食谱、园艺和制作衣服的建议以及美容方面的技巧。
+  claim_scope: basic_fact
+  accessed_date: null
+- evidence_id: evd-australian-womans-mirror-002
+  field: 创作过程/排版
+  source_id: ch31-commonwealth
+  source_span: L530
+  original_quote: 杂志的排版文字居多，文章和标题中还有一些小插图。
+  claim_scope: basic_fact
+  accessed_date: null
+- evidence_id: evd-australian-womans-mirror-003
+  field: 创作过程/报头
+  source_id: ch31-commonwealth
+  source_span: L530
+  original_quote: 很长一段时间里，封面上都有一个报头，其下印着杂志的名字。
+  claim_scope: basic_fact
+  accessed_date: null
+- evidence_id: evd-australian-womans-mirror-004
+  field: 创作过程/封面
+  source_id: ch31-commonwealth
+  source_span: L530
+  original_quote: 封面左边总是一个风格固定的现代化女性形象，有时来自法国的时尚插图，右边是一些介绍杂志内容的文字。
+  claim_scope: basic_fact
+  accessed_date: null
+- evidence_id: evd-australian-womans-mirror-005
+  field: 创作过程/装饰
+  source_id: ch31-commonwealth
+  source_span: L530
+  original_quote: 这些内容通常会被装饰线或者彩色边框框起来。
+  claim_scope: basic_fact
+  accessed_date: null
+- evidence_id: evd-australian-womans-mirror-006
+  field: 创作过程/摄影
+  source_id: ch31-commonwealth
+  source_span: L530
+  original_quote: 20世纪30年代后期，封面上出现了许多拥有现代发型，或戴着现代帽子的女性彩色摄影照片。
+  claim_scope: basic_fact
+  accessed_date: null

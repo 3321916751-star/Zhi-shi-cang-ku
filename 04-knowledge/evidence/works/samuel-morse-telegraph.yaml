@@ -1,0 +1,46 @@
+# 证据表 · samuel-morse-telegraph
+# 生成：scripts/build_evidence.py（evidence_id / source_id / source_span / original_quote 不要手改）
+# 手填：field =「<字段组>/<项目>」，claim_scope = 五级之一
+# 空 field 或空 claim_scope 视为未登记，check_evidence.py 报 E。
+schema_version: 1
+kind: evidence-table
+ku_id: works/samuel-morse-telegraph.md
+ku_type: work
+doc_id: ch13-united-states
+independence_group: book_ch13-united-states
+evidence:
+- evidence_id: evd-samuel-morse-telegraph-001
+  field: 题名/中文名
+  source_id: ch13-united-states
+  source_span: L396
+  original_quote: 在19世纪30年代后期，萨缪尔·F.B.摩尔斯（Samuel F. B. Morse, 1791—1872年）获得了他称之为电报的设备的专利权，可以通过电缆传输不同音长的电脉冲。
+  claim_scope: basic_fact
+  accessed_date: null
+- evidence_id: evd-samuel-morse-telegraph-002
+  field: 创作过程/电码
+  source_id: ch13-united-states
+  source_span: L396
+  original_quote: 作为对于英语语言的模拟，莫尔斯设计了一个点、横和空格组成的系统，人们称之为“莫尔斯电码”。
+  claim_scope: basic_fact
+  accessed_date: null
+- evidence_id: evd-samuel-morse-telegraph-003
+  field: 创作过程/线路
+  source_id: ch13-united-states
+  source_span: L396
+  original_quote: 为了传输他的第一封电报，他不得不等到了1844年，届时美国国会授权建成了从华盛顿到巴尔的摩的电报线。
+  claim_scope: basic_fact
+  accessed_date: null
+- evidence_id: evd-samuel-morse-telegraph-004
+  field: 创作过程/国际电码
+  source_id: ch13-united-states
+  source_span: L396
+  original_quote: 结果，1851年一个欧洲国家会议的代表们创建了一个变体，称为“国际莫尔斯电码”，现在人们仍然认为它要比莫尔斯原本的设计更为简单，也更为精确。
+  claim_scope: basic_fact
+  accessed_date: null
+- evidence_id: evd-samuel-morse-telegraph-005
+  field: 评价与研究/定位
+  source_id: ch13-united-states
+  source_span: L398
+  original_quote: 电报的发明昭示着声音可以通过电来进行远距离传输，并导致了电话的发明，这种设备可传输话语。
+  claim_scope: source_claim
+  accessed_date: null

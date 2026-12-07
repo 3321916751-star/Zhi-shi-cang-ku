@@ -1,0 +1,39 @@
+# 证据表 · jeannette-meunier
+# 生成：scripts/build_evidence.py（evidence_id / source_id / source_span / original_quote 不要手改）
+# 手填：field =「<字段组>/<项目>」，claim_scope = 五级之一
+# 空 field 或空 claim_scope 视为未登记，check_evidence.py 报 E。
+schema_version: 1
+kind: evidence-table
+ku_id: persons/jeannette-meunier.md
+ku_type: person
+doc_id: ch31-commonwealth
+independence_group: book_ch31-commonwealth
+evidence:
+- evidence_id: evd-jeannette-meunier-001
+  field: 创作过程/聘请
+  source_id: ch31-commonwealth
+  source_span: L31
+  original_quote: 1928年，T. 伊顿公司也聘请了一位法国装饰师，毕业于巴黎艺术学院（École des Beaux Arts）的珍妮特·梅尼耶（Jeannette Meunier，生卒不详）。
+  claim_scope: basic_fact
+  accessed_date: null
+- evidence_id: evd-jeannette-meunier-002
+  field: 创作过程/视野
+  source_id: ch31-commonwealth
+  source_span: L31
+  original_quote: 她广泛关注现代家具装饰风格，而不局限于法国风格的家具。
+  claim_scope: basic_fact
+  accessed_date: null
+- evidence_id: evd-jeannette-meunier-003
+  field: 创作过程/部门
+  source_id: ch31-commonwealth
+  source_span: L31
+  original_quote: 随后，她创立了一个新的现代风格部门（l'Intérieur Moderne），展示当地和进口的家具、面料、壁纸和配件。
+  claim_scope: basic_fact
+  accessed_date: null
+- evidence_id: evd-jeannette-meunier-004
+  field: 创作过程/引进
+  source_id: ch31-commonwealth
+  source_span: L31
+  original_quote: 1937年，位于蒙特利尔的伊顿公司引进了瑞典现代（Swedish Modern）风格和美国风格的小部分家具。
+  claim_scope: basic_fact
+  accessed_date: null

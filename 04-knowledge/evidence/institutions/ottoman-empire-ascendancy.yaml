@@ -1,0 +1,53 @@
+# 证据表 · ottoman-empire-ascendancy
+# 生成：scripts/build_evidence.py（evidence_id / source_id / source_span / original_quote 不要手改）
+# 手填：field =「<字段组>/<项目>」，claim_scope = 五级之一
+# 空 field 或空 claim_scope 视为未登记，check_evidence.py 报 E。
+schema_version: 1
+kind: evidence-table
+ku_id: institutions/ottoman-empire-ascendancy.md
+ku_type: institution
+doc_id: ch06-renaissance-ottoman
+independence_group: book_ch06-renaissance-ottoman
+evidence:
+- evidence_id: evd-ottoman-empire-ascendancy-001
+  field: 基本信息/巅峰期
+  source_id: ch06-renaissance-ottoman
+  source_span: L631
+  original_quote: 在15世纪和16世纪，奥斯曼帝国是世界上最强大的国家之一，部分原因是因统治者在战争 和武力征服中投入了大量资源。
+  claim_scope: source_claim
+  accessed_date: null
+- evidence_id: evd-ottoman-empire-ascendancy-002
+  field: 基本信息/得名
+  source_id: ch06-renaissance-ottoman
+  source_span: L631
+  original_quote: “奥斯曼”（Ottoman）一词来自奥斯曼（Osmen，土耳其君主，他在13世纪末建立了这个帝国）。
+  claim_scope: basic_fact
+  accessed_date: null
+- evidence_id: evd-ottoman-empire-ascendancy-003
+  field: 创作过程/扩张
+  source_id: ch06-renaissance-ottoman
+  source_span: L633
+  original_quote: 在扩张初期，奥斯曼和其臣子采用了伊斯兰帝国的经济和社会机构设置，并融合了拜占庭帝国和中亚土耳其帝国中的相应机构。
+  claim_scope: source_claim
+  accessed_date: null
+- evidence_id: evd-ottoman-empire-ascendancy-004
+  field: 创作过程/君主
+  source_id: ch06-renaissance-ottoman
+  source_span: L641
+  original_quote: 在塞利姆一世之子苏莱曼（Suleiman, 1520—1566年，又称苏莱曼大帝）漫长的统治 时期内，帝国达到了规模的顶峰。
+  claim_scope: basic_fact
+  accessed_date: null
+- evidence_id: evd-ottoman-empire-ascendancy-005
+  field: 评价与研究/版图
+  source_id: ch06-renaissance-ottoman
+  source_span: L631
+  original_quote: 在其巅峰时期，帝国版图覆盖了欧洲东南部安纳托利亚的大部分地区、乌克兰中东部大部分地区和包含埃及在内的部分北非地区。
+  claim_scope: basic_fact
+  accessed_date: null
+- evidence_id: evd-ottoman-empire-ascendancy-006
+  field: 评价与研究/地位
+  source_id: ch06-renaissance-ottoman
+  source_span: L8
+  original_quote: 尽管奥斯曼帝国和欧洲国家文化存在根本性差异，但奥斯曼帝国在建筑、艺术和科技领域中的成就足以与欧洲国家相匹敌。
+  claim_scope: source_claim
+  accessed_date: null

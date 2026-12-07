@@ -1,0 +1,32 @@
+# 证据表 · present-day-dress
+# 生成：scripts/build_evidence.py（evidence_id / source_id / source_span / original_quote 不要手改）
+# 手填：field =「<字段组>/<项目>」，claim_scope = 五级之一
+# 空 field 或空 claim_scope 视为未登记，check_evidence.py 报 E。
+schema_version: 1
+kind: evidence-table
+ku_id: publications/present-day-dress.md
+ku_type: publication
+doc_id: ch20-soviet-union
+independence_group: book_ch20-soviet-union
+evidence:
+- evidence_id: evd-present-day-dress-001
+  field: 基本信息/作者
+  source_id: ch20-soviet-union
+  source_span: L216
+  original_quote: 在1923年发表的一篇题为《现代服装——工作服》（Present Day Dress—Production Clothing）的文章中，斯捷潘诺娃从工业产品的角度讨论了服装设计。
+  claim_scope: basic_fact
+  accessed_date: null
+- evidence_id: evd-present-day-dress-002
+  field: 创作过程/主张
+  source_id: ch20-soviet-union
+  source_span: L216
+  original_quote: 她不仅支持用大规模生产代替手工缝制服装，而且她也反对将服装作为装饰物，推广能够实现特定功能的服装。
+  claim_scope: basic_fact
+  accessed_date: null
+- evidence_id: evd-present-day-dress-003
+  field: 评价与研究/分类
+  source_id: ch20-soviet-union
+  source_span: L216
+  original_quote: 她设计了两大类服装：工作服（生产服装）和休闲服（运动服装）（彩图03）。
+  claim_scope: basic_fact
+  accessed_date: null

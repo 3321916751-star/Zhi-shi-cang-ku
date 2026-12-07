@@ -1,0 +1,7860 @@
+doc_id: ch23-britain
+generated_by: scripts/scan_candidates.py
+rule: 词形信号只用于召回；type_hint 不构成类型判断，见 decisions.yaml
+counts:
+  candidates: 495
+candidates:
+- name: 东北地区
+  name_en: ''
+  names_in_text:
+  - 东北地区
+  type_hint: place
+  hint_by:
+  - 地名后缀「地区」
+  segments:
+  - c23.s08.p01
+  - c23.s08.p04
+  - c23.s08.p05
+  - c23.s08.p06
+  - c23.s08.p07
+  - c23.s08.p08
+  - c23.s13.p09
+  - c23.s15.p10
+  lines:
+  - 250
+  - 265
+  - 267
+  - 269
+  - 271
+  - 281
+  - 414
+  - 467
+  sample_sentence: 1921年，铁路法实施之后，英国相当多的铁路建设主要由以下四个公司进行管理：伦敦、英格兰中部和苏格兰铁路公司（LMS）、伦敦与东北地区铁路公司（LNER）、大西
+  mentions: 14
+  status: candidate
+  figures: []
+- name: 《设计史杂志》
+  name_en: ''
+  names_in_text:
+  - 《设计史杂志》
+  type_hint: publication
+  hint_by:
+  - 书名号
+  segments:
+  - c23.s15.p05
+  - c23.s15.p07
+  - c23.s15.p09
+  - c23.s15.p10
+  lines:
+  - 457
+  - 461
+  - 465
+  - 467
+  sample_sentence: 设计委员会出版了一系列很好的关于英国重要设计师的小传记。
+  mentions: 8
+  status: candidate
+  figures: []
+- name: 玛丽女王
+  name_en: ''
+  names_in_text:
+  - 玛丽女王
+  type_hint: term
+  hint_by:
+  - 引号内术语
+  segments:
+  - c23.s09.p01
+  - c23.s09.p02
+  - c23.s09.p03
+  lines:
+  - 287
+  - 297
+  - 299
+  sample_sentence: 在20世纪20年代与30年代早期，法国游轮的室内装饰设计——巴黎地区与诺曼底——为世界其他航线的游轮建立了一种新的设计标准。
+  mentions: 6
+  status: candidate
+  figures: []
+- name: Isokon
+  name_en: ''
+  names_in_text:
+  - Isokon
+  type_hint: term
+  hint_by:
+  - 引号内术语
+  segments:
+  - c23.s04.p05
+  - c23.s04.p07
+  - c23.s04.p09
+  lines:
+  - 122
+  - 126
+  - 138
+  sample_sentence: 作为一名家具设计师，科茨为P.E.L.有限责任公司设计了钢制椅和沙发床，为“Isokon”设计夹板书柜。
+  mentions: 5
+  status: candidate
+  figures: []
+- name: 吉尔·桑斯
+  name_en: Gill Sans
+  names_in_text:
+  - 吉尔·桑斯
+  - Gill Sans
+  type_hint: person
+  hint_by:
+  - 中文名+括号英文名
+  - 引号内术语
+  segments:
+  - c23.s08.p07
+  - c23.s12.p04
+  - c23.s12.p07
+  - c23.s12.p13
+  lines:
+  - 271
+  - 347
+  - 358
+  - 374
+  sample_sentence: 珀维斯设计的人物与德国路德维希·霍尔维恩（Ludwig Hohlwein）的海报有密切关系，但霍尔维恩早已经不再使用单调的色彩，而是在其人物上增加了更多表现形式
+  mentions: 5
+  status: candidate
+  figures: []
+- name: 英国工业
+  name_en: ''
+  names_in_text:
+  - 英国工业
+  type_hint: procedure
+  hint_by:
+  - 词尾「工业」
+  segments:
+  - c23.s01.p01
+  - c23.s01.p08
+  - c23.s03.p03
+  - c23.s05.p16
+  - c23.s15.p01
+  lines:
+  - 16
+  - 49
+  - 108
+  - 196
+  - 449
+  sample_sentence: 在《英格兰工业设计探索》这本书的最后章节里，也就是在这本1937年出版的研究册子里，尼古拉·佩夫斯纳（1902—1983）总结了他关于英国设计与制造业两年的研究
+  mentions: 5
+  status: candidate
+  figures: []
+- name: Venesta
+  name_en: ''
+  names_in_text:
+  - Venesta
+  type_hint: term
+  hint_by:
+  - 引号内术语
+  segments:
+  - c23.s04.p02
+  - c23.s04.p07
+  lines:
+  - 116
+  - 126
+  sample_sentence: 主导时期，即成功完成BBC室内设计的三位设计师麦格拉斯、科茨和希玛耶夫。
+  mentions: 3
+  status: candidate
+  figures: []
+- name: 《泰晤士报》
+  name_en: ''
+  names_in_text:
+  - 《泰晤士报》
+  type_hint: publication
+  hint_by:
+  - 书名号
+  segments:
+  - c23.s12.p10
+  lines:
+  - 364
+  sample_sentence: 在其整个生涯过程中，莫里森出版了大量的关于历史出版物的书籍，其中就包括《艺术印刷四百年》（Four Centuries of Fine Printing）（19
+  mentions: 3
+  status: candidate
+  figures: []
+- name: 优秀设计
+  name_en: ''
+  names_in_text:
+  - 优秀设计
+  type_hint: term
+  hint_by:
+  - 引号内术语
+  segments:
+  - c23.s05.p17
+  lines:
+  - 198
+  sample_sentence: 格劳克、卡林顿、里德和佩夫斯纳四人的作 品并没有说服英国大众接受现代设计的原则，但他们在“优秀设计”公共话语的拓展方面有着一定贡献，“优秀设计”同样也被BBC的
+  mentions: 3
+  status: candidate
+  figures: []
+- name: 公司
+  name_en: Gordon Russell Ltd.
+  names_in_text:
+  - 公司
+  - Gordon Russell Ltd.
+  - Practical Equipment Ltd
+  type_hint: term
+  hint_by:
+  - 中文名+括号英文名
+  - 引号内术语
+  segments:
+  - c23.s01.p04
+  - c23.s02.p06
+  - c23.s04.p12
+  lines:
+  - 22
+  - 94
+  - 144
+  sample_sentence: 像米尔纳·格雷一样，工业设计协会（Design and Industries Association）也反对英国制造商们对设计的漠视。
+  mentions: 3
+  status: candidate
+  figures: []
+- name: 奥斯丁7
+  name_en: ''
+  names_in_text:
+  - 奥斯丁7
+  type_hint: term
+  hint_by:
+  - 引号内术语
+  segments:
+  - c23.s07.p07
+  lines:
+  - 216
+  sample_sentence: 莫里斯的主要对手是赫伯特·奥斯丁(Herbert Austin, 1866—1941)，赫伯特·奥斯丁在1905年建立了自己的汽车工厂，并在一战期间获得绝 对的
+  mentions: 3
+  status: candidate
+  figures: []
+- name: 艾希莉·哈文登
+  name_en: Ashley Havinden
+  names_in_text:
+  - 艾希莉·哈文登
+  - Ashley Havinden
+  type_hint: person
+  hint_by:
+  - 中文名+括号英文名+生卒年1903—1973
+  - 中文名+括号英文名
+  segments:
+  - c23.s05.p05
+  - c23.s13.p02
+  - c23.s15.p10
+  lines:
+  - 164
+  - 382
+  - 467
+  sample_sentence: 艾希莉·哈文登（Ashley Havinden, 1903—1973）曾是克劳福德（Crawford）广告公司的艺术总监，他也设计现代地毯，就像建筑师塞吉·希玛
+  mentions: 3
+  status: candidate
+  figures:
+  - 图23.18
+- name: 英格兰工业
+  name_en: ''
+  names_in_text:
+  - 英格兰工业
+  type_hint: procedure
+  hint_by:
+  - 词尾「工业」
+  segments:
+  - c23.s01.p01
+  - c23.s05.p16
+  - c23.s15.p08
+  lines:
+  - 16
+  - 196
+  - 463
+  sample_sentence: 在《英格兰工业设计探索》这本书的最后章节里，也就是在这本1937年出版的研究册子里，尼古拉·佩夫斯纳（1902—1983）总结了他关于英国设计与制造业两年的研究
+  mentions: 3
+  status: candidate
+  figures: []
+- name: 银魅
+  name_en: ''
+  names_in_text:
+  - 银魅
+  type_hint: term
+  hint_by:
+  - 引号内术语
+  segments:
+  - c23.s07.p02
+  lines:
+  - 206
+  sample_sentence: 像欧洲其他国家一样，英国最开始聚焦于奢侈汽车，而非像T型小汽车一样供大众使用。
+  mentions: 3
+  status: candidate
+  figures: []
+- name: 飞船
+  name_en: ''
+  names_in_text:
+  - 飞船
+  type_hint: term
+  hint_by:
+  - 引号内术语
+  segments:
+  - c23.s10.p02
+  - c23.s10.p03
+  - c23.s10.p04
+  lines:
+  - 307
+  - 309
+  - 311
+  sample_sentence: 1927年，在最开始建立了欧洲航线的客服 服务之后，帝国航空公司（Imperial Airways）开始在波斯湾从开罗到伊拉克巴士拉这条航线上建立起国皇室包厢服
+  mentions: 3
+  status: candidate
+  figures: []
+- name: Cloister
+  name_en: ''
+  names_in_text:
+  - Cloister
+  type_hint: term
+  hint_by:
+  - 引号内术语
+  segments:
+  - c23.s12.p02
+  lines:
+  - 343
+  sample_sentence: 与推进德国“新印刷术”的扬·奇肖尔德（Jan Tschichold）不一样的是，莫里森在此之前并不是一名印刷工人。
+  mentions: 2
+  status: candidate
+  figures: []
+- name: Eno
+  name_en: ''
+  names_in_text:
+  - Eno
+  type_hint: term
+  hint_by:
+  - 引号内术语
+  segments:
+  - c23.s13.p04
+  - c23.s13.p05
+  lines:
+  - 393
+  - 395
+  sample_sentence: 斯勒汽车、“Eno”水果盐业、杜瓦的威士忌酒业（Dewar's Whiskey）、辛普森一家（Simpsons）和恺撒丝袜（Kaiser Silk Stocki
+  mentions: 2
+  status: candidate
+  figures: []
+- name: 《印刷术随笔》
+  name_en: ''
+  names_in_text:
+  - 《印刷术随笔》
+  type_hint: publication
+  hint_by:
+  - 书名号
+  segments:
+  - c23.s12.p09
+  - c23.s15.p09
+  lines:
+  - 362
+  - 465
+  sample_sentence: 在1946年的小册子《印刷术随笔》中，吉尔阐述了自己的印刷设计哲学，有两个方面，分别是“工业印刷”与“人工印刷”。
+  mentions: 2
+  status: candidate
+  figures: []
+- name: 《艺术与工业》
+  name_en: ''
+  names_in_text:
+  - 《艺术与工业》
+  type_hint: publication
+  hint_by:
+  - 书名号
+  segments:
+  - c23.s05.p15
+  lines:
+  - 194
+  sample_sentence: 诗人与艺术评论家赫伯特·里德（1893—1968）是机器美学最热情的支持者。
+  mentions: 2
+  status: candidate
+  figures: []
+- name: 《英格兰工业艺术调查》
+  name_en: ''
+  names_in_text:
+  - 《英格兰工业艺术调查》
+  type_hint: publication
+  hint_by:
+  - 书名号
+  segments:
+  - c23.s05.p16
+  - c23.s15.p08
+  lines:
+  - 196
+  - 463
+  sample_sentence: 尼古拉斯·佩夫斯纳（Nicholas Pevsner）是在现代主义方面有着很多争议的作者。
+  mentions: 2
+  status: candidate
+  figures: []
+- name: 《蒙纳纪事》
+  name_en: ''
+  names_in_text:
+  - 《蒙纳纪事》
+  type_hint: publication
+  hint_by:
+  - 书名号
+  segments:
+  - c23.s12.p14
+  lines:
+  - 376
+  sample_sentence: 通过杂志《蒙纳纪事》（Monotype Recorder）的影响提升了自身的声誉，蒙纳公司 的活动传递到大众之中，《蒙纳纪事》这本杂志是由美国印刷学者比阿特莉斯
+  mentions: 2
+  status: candidate
+  figures: []
+- name: 《设计》
+  name_en: ''
+  names_in_text:
+  - 《设计》
+  type_hint: publication
+  hint_by:
+  - 书名号
+  segments:
+  - c23.s05.p14
+  - c23.s15.p08
+  lines:
+  - 192
+  - 463
+  sample_sentence: 另外一个评论家诺埃尔·卡林顿（Noel Carrington, 1895—1989），他也是装帧设计师和出版商，他曾经尝试着将手工艺传统与现代设计需求联合起来。
+  mentions: 2
+  status: candidate
+  figures: []
+- name: 丹尼斯·夏普
+  name_en: Dennis Sharp
+  names_in_text:
+  - 丹尼斯·夏普
+  - Dennis Sharp
+  type_hint: person
+  hint_by:
+  - 中文名+括号英文名
+  segments:
+  - c23.s15.p06
+  - c23.s15.p07
+  lines:
+  - 459
+  - 461
+  sample_sentence: 在书和文章中对英国现代主义方面进行思考的，有朱利安·侯德（Julian Holder）的《“日常生活的设计”：英国现代主义的提升（1912—1944）》，该文收
+  mentions: 2
+  status: candidate
+  figures: []
+- name: 互补经济
+  name_en: ''
+  names_in_text:
+  - 互补经济
+  type_hint: term
+  hint_by:
+  - 引号内术语
+  segments:
+  - c23.s00.p04
+  lines:
+  - 12
+  sample_sentence: 营销管理局海报营销的潜在战略是“互补经济”的表现形式，“互补经济”意味着殖民地在原材料方面的供给，于是在插图中表现的是殖民地领土将自身的原材料送到英国以换取工业
+  mentions: 2
+  status: candidate
+  figures: []
+- name: 人工印刷
+  name_en: ''
+  names_in_text:
+  - 人工印刷
+  type_hint: term
+  hint_by:
+  - 引号内术语
+  segments:
+  - c23.s12.p09
+  lines:
+  - 362
+  sample_sentence: 在1946年的小册子《印刷术随笔》中，吉尔阐述了自己的印刷设计哲学，有两个方面，分别是“工业印刷”与“人工印刷”。
+  mentions: 2
+  status: candidate
+  figures: []
+- name: 伊妮德·马克思
+  name_en: Enid Marx
+  names_in_text:
+  - 伊妮德·马克思
+  - Enid Marx
+  type_hint: person
+  hint_by:
+  - 中文名+括号英文名+生卒年1902—1998
+  - 中文名+括号英文名
+  segments:
+  - c23.s01.p11
+  - c23.s05.p07
+  lines:
+  - 74
+  - 168
+  sample_sentence: 皮克也一样关注地铁交通车的设计。
+  mentions: 2
+  status: candidate
+  figures: []
+- name: 保罗·格林哈尔希
+  name_en: Paul Greenhalgh
+  names_in_text:
+  - 保罗·格林哈尔希
+  - Paul Greenhalgh
+  type_hint: person
+  hint_by:
+  - 中文名+括号英文名
+  segments:
+  - c23.s15.p02
+  - c23.s15.p06
+  lines:
+  - 451
+  - 459
+  sample_sentence: 相关的书籍、书的章节和文章包括：詹姆斯·皮托（James Peto）和堂娜·拉芙黛（Donna Loveday）的《现代英国（1929—1939）》，展览目录《
+  mentions: 2
+  status: candidate
+  figures: []
+- name: 克里斯汀·巴曼
+  name_en: Christian Barman
+  names_in_text:
+  - 克里斯汀·巴曼
+  - Christian Barman
+  type_hint: person
+  hint_by:
+  - 中文名+括号英文名+生卒年1898—1980
+  - 中文名+括号英文名
+  segments:
+  - c23.s05.p10
+  - c23.s15.p04
+  lines:
+  - 181
+  - 455
+  sample_sentence: 其他较为有特色的器皿，包括由克里斯汀·巴曼（Christian Barman, 1898—1980）所设计的流线型HMV电熨斗。
+  mentions: 2
+  status: candidate
+  figures: []
+- name: 埃德加·安斯沃思
+  name_en: Edgar Ainsworth
+  names_in_text:
+  - 埃德加·安斯沃思
+  - Edgar Ainsworth
+  type_hint: person
+  hint_by:
+  - 中文名+括号英文名+生卒年1906—1975
+  - 中文名+括号英文名
+  segments:
+  - c23.s00.p03
+  - c23.s10.p06
+  lines:
+  - 10
+  - 323
+  sample_sentence: 这些招贴中丰富多彩的表现形式，其实不比地铁系统广告缺乏表现力。
+  mentions: 2
+  status: candidate
+  figures:
+  - 图23.10
+- name: 奥斯丁20
+  name_en: ''
+  names_in_text:
+  - 奥斯丁20
+  type_hint: term
+  hint_by:
+  - 引号内术语
+  segments:
+  - c23.s07.p07
+  lines:
+  - 216
+  sample_sentence: 莫里斯的主要对手是赫伯特·奥斯丁(Herbert Austin, 1866—1941)，赫伯特·奥斯丁在1905年建立了自己的汽车工厂，并在一战期间获得绝 对的
+  mentions: 2
+  status: candidate
+  figures: []
+- name: 奥斯丁·库珀
+  name_en: Austin Cooper
+  names_in_text:
+  - 奥斯丁·库珀
+  - Austin Cooper
+  type_hint: person
+  hint_by:
+  - 中文名+括号英文名+生卒年1890—1964
+  segments:
+  - c23.s08.p09
+  - c23.s13.p09
+  lines:
+  - 283
+  - 414
+  sample_sentence: 伦敦、英格兰中部和苏格兰铁路部门的少量 现代招贴是委托法国艺术家 A. M. 卡桑尔德设计的，卡桑尔德则是这家公司主导设计哲学的一个例外，不过他对公司广告的整体
+  mentions: 2
+  status: candidate
+  figures: []
+- name: 威廉姆·莱瑟
+  name_en: William Lethaby
+  names_in_text:
+  - 威廉姆·莱瑟
+  - William Lethaby
+  type_hint: person
+  hint_by:
+  - 中文名+括号英文名+生卒年1857—1931
+  - 中文名+括号英文名
+  segments:
+  - c23.s05.p13
+  lines:
+  - 190
+  sample_sentence: 在20世纪二三十年代的英国，关于现代主义的讨论中有三个主要问题：传统与现代、英国风格与国际风格、手工艺与机器产品。
+  mentions: 2
+  status: candidate
+  figures: []
+- name: 尼古拉斯·佩夫斯纳
+  name_en: Nicholas Pevsner
+  names_in_text:
+  - 尼古拉斯·佩夫斯纳
+  - Nicholas Pevsner
+  - Nikolaus Pevsner
+  type_hint: person
+  hint_by:
+  - 中文名+括号英文名
+  segments:
+  - c23.s05.p16
+  - c23.s15.p08
+  lines:
+  - 196
+  - 463
+  sample_sentence: 尼古拉斯·佩夫斯纳（Nicholas Pevsner）是在现代主义方面有着很多争议的作者。
+  mentions: 2
+  status: candidate
+  figures: []
+- name: 工业设计公司
+  name_en: Industrial Design Partnership
+  names_in_text:
+  - 工业设计公司
+  - Industrial Design Partnership
+  type_hint: term
+  hint_by:
+  - 引号内术语
+  - 中文名+括号英文名
+  segments:
+  - c23.s01.p02
+  - c23.s01.p03
+  lines:
+  - 18
+  - 20
+  sample_sentence: 对于佩夫斯纳所描述的问题，英国各方面也在努力寻找解决方案。
+  mentions: 2
+  status: candidate
+  figures: []
+- name: 工业设计协会
+  name_en: Design and Industries Association
+  names_in_text:
+  - 工业设计协会
+  - Design and Industries Association
+  type_hint: term
+  hint_by:
+  - 中文名+括号英文名
+  segments:
+  - c23.s01.p04
+  - c23.s05.p13
+  lines:
+  - 22
+  - 190
+  sample_sentence: 像米尔纳·格雷一样，工业设计协会（Design and Industries Association）也反对英国制造商们对设计的漠视。
+  mentions: 2
+  status: candidate
+  figures: []
+- name: 巴西特-格雷
+  name_en: ''
+  names_in_text:
+  - 巴西特-格雷
+  type_hint: term
+  hint_by:
+  - 引号内术语
+  segments:
+  - c23.s01.p02
+  lines:
+  - 18
+  sample_sentence: 对于佩夫斯纳所描述的问题，英国各方面也在努力寻找解决方案。
+  mentions: 2
+  status: candidate
+  figures: []
+- name: 弗兰克·皮克
+  name_en: Frank Pick
+  names_in_text:
+  - 弗兰克·皮克
+  - Frank Pick
+  type_hint: person
+  hint_by:
+  - 中文名+括号英文名
+  segments:
+  - c23.s01.p07
+  - c23.s01.p14
+  lines:
+  - 39
+  - 80
+  sample_sentence: 两次世界大战期间，对英国设计最有影响力的工业设计协会成员是弗兰克·皮克（Frank Pick）。
+  mentions: 2
+  status: candidate
+  figures: []
+- name: 弗兰克·纽伯德
+  name_en: Frank Newbould
+  names_in_text:
+  - 弗兰克·纽伯德
+  - Frank Newbould
+  type_hint: person
+  hint_by:
+  - 中文名+括号英文名+生卒年1887—1951
+  - 中文名+括号英文名
+  segments:
+  - c23.s00.p03
+  - c23.s08.p06
+  lines:
+  - 10
+  - 269
+  sample_sentence: 这些招贴中丰富多彩的表现形式，其实不比地铁系统广告缺乏表现力。
+  mentions: 2
+  status: candidate
+  figures: []
+- name: 德国设计师汉斯·施莱格
+  name_en: Hans Schleger
+  names_in_text:
+  - 德国设计师汉斯·施莱格
+  - Hans Schleger
+  type_hint: person
+  hint_by:
+  - 中文名+括号英文名+生卒年1898—1976
+  - 中文名+括号英文名
+  segments:
+  - c23.s01.p09
+  - c23.s13.p08
+  lines:
+  - 59
+  - 412
+  sample_sentence: '皮克同样也雇佣其他海外艺术家，其中包括法国现代画家珍·杜巴斯（Jean Dupas）、匈牙利艺术家拉兹洛·莫霍利-纳吉（László Moholy-Nagy, '
+  mentions: 2
+  status: candidate
+  figures: []
+- name: 斯坦利·莫里森
+  name_en: Stanley Morison
+  names_in_text:
+  - 斯坦利·莫里森
+  - Stanley Morison
+  type_hint: person
+  hint_by:
+  - 中文名+括号英文名+生卒年1889—1967
+  - 中文名+括号英文名
+  segments:
+  - c23.s12.p01
+  - c23.s15.p09
+  lines:
+  - 341
+  - 465
+  sample_sentence: 1922年，斯坦利·莫里森（Stanley Morison, 1889—1967）被任命为蒙纳公司的版式设计顾问，他在接下来的40年里对英国排版印刷业发展方面产
+  mentions: 2
+  status: candidate
+  figures: []
+- name: 查尔斯·皮尔斯
+  name_en: Charles Pears
+  names_in_text:
+  - 查尔斯·皮尔斯
+  - Charles Pears
+  - CharlesPears
+  type_hint: person
+  hint_by:
+  - 中文名+括号英文名+生卒年1873—1958
+  segments:
+  - c23.s00.p03
+  - c23.s01.p08
+  lines:
+  - 10
+  - 49
+  sample_sentence: 这些招贴中丰富多彩的表现形式，其实不比地铁系统广告缺乏表现力。
+  mentions: 2
+  status: candidate
+  figures: []
+- name: 火星
+  name_en: ''
+  names_in_text:
+  - 火星
+  type_hint: term
+  hint_by:
+  - 引号内术语
+  segments:
+  - c23.s04.p04
+  lines:
+  - 120
+  sample_sentence: 当在朗街公寓项目工作的时候，科茨活跃 在两个组织之间，即“火星”（MARS）与“第一单元”（Unit One），这两个组织分别在现代建筑与设计方面有自身的特色。
+  mentions: 2
+  status: candidate
+  figures: []
+- name: 玛丽王后
+  name_en: ''
+  names_in_text:
+  - 玛丽王后
+  type_hint: term
+  hint_by:
+  - 引号内术语
+  segments:
+  - c23.s09.p04
+  lines:
+  - 301
+  sample_sentence: 俄里翁游轮是世界上第一艘装有空调设备的轮船，不过空调只限于餐厅使用。
+  mentions: 2
+  status: candidate
+  figures: []
+- name: 第一单元
+  name_en: ''
+  names_in_text:
+  - 第一单元
+  type_hint: term
+  hint_by:
+  - 引号内术语
+  segments:
+  - c23.s04.p04
+  lines:
+  - 120
+  sample_sentence: 当在朗街公寓项目工作的时候，科茨活跃 在两个组织之间，即“火星”（MARS）与“第一单元”（Unit One），这两个组织分别在现代建筑与设计方面有自身的特色。
+  mentions: 2
+  status: candidate
+  figures: []
+- name: 胡瑞德·泰勒
+  name_en: Fred Taylor
+  names_in_text:
+  - 胡瑞德·泰勒
+  - Fred Taylor
+  type_hint: person
+  hint_by:
+  - 中文名+括号英文名+生卒年1875—1963
+  - 中文名+括号英文名
+  segments:
+  - c23.s00.p03
+  - c23.s08.p06
+  lines:
+  - 10
+  - 269
+  sample_sentence: 这些招贴中丰富多彩的表现形式，其实不比地铁系统广告缺乏表现力。
+  mentions: 2
+  status: candidate
+  figures: []
+- name: 蒂姆·本顿
+  name_en: Tim Benton
+  names_in_text:
+  - 蒂姆·本顿
+  - Tim Benton
+  type_hint: person
+  hint_by:
+  - 中文名+括号英文名
+  segments:
+  - c23.s15.p06
+  - c23.s15.p07
+  lines:
+  - 459
+  - 461
+  sample_sentence: 在书和文章中对英国现代主义方面进行思考的，有朱利安·侯德（Julian Holder）的《“日常生活的设计”：英国现代主义的提升（1912—1944）》，该文收
+  mentions: 2
+  status: candidate
+  figures: []
+- name: 辛普森·皮卡迪利
+  name_en: ''
+  names_in_text:
+  - 辛普森·皮卡迪利
+  type_hint: term
+  hint_by:
+  - 引号内术语
+  segments:
+  - c23.s13.p05
+  lines:
+  - 395
+  sample_sentence: 同时，也有很多广告代理继续使用带有民间风味的插图，哈文登画了一幅现代艺术、设计和摄影的意象图，他抽象地描绘了克莱斯勒汽车（Chrysler Motors），而克
+  mentions: 2
+  status: candidate
+  figures: []
+- name: 限公司
+  name_en: Makers of Simple Furniture Ltd.
+  names_in_text:
+  - 限公司
+  - Makers of Simple Furniture Ltd.
+  type_hint: term
+  hint_by:
+  - 引号内术语
+  - 中文名+括号英文名
+  segments:
+  - c23.s04.p03
+  - c23.s04.p09
+  lines:
+  - 118
+  - 138
+  sample_sentence: 1933年，普里查德和威尔斯·科茨成立了一个建筑公司，很快这个公司改名为“Isokon股份有限公司”，公司的目标是设计标准化房间的原型，这一雄心壮志很快被纳入公
+  mentions: 2
+  status: candidate
+  figures: []
+- name: 雷克斯·惠斯勒
+  name_en: RexWhistler
+  names_in_text:
+  - 雷克斯·惠斯勒
+  - RexWhistler
+  - Rex Whistler
+  type_hint: person
+  hint_by:
+  - 中文名+括号英文名+生卒年1905—1944
+  segments:
+  - c23.s01.p08
+  - c23.s13.p12
+  lines:
+  - 49
+  - 428
+  sample_sentence: 他的主要策略是对目的地这一意象的重视，比如动物园、剧场、公园、音乐厅、周边乡村和一些特别的诸如奥林匹亚汽车展和英国工业展之类的重要事件。
+  mentions: 2
+  status: candidate
+  figures: []
+- name: 马里恩·多恩
+  name_en: Marion Dorn
+  names_in_text:
+  - 马里恩·多恩
+  - Marion Dorn
+  type_hint: person
+  hint_by:
+  - 中文名+括号英文名
+  segments:
+  - c23.s05.p04
+  - c23.s15.p05
+  lines:
+  - 162
+  - 457
+  sample_sentence: 相比利用动力机建立新的设计形式，大多数地毯制造商则喜欢继续使用传统的设计形式，尽管冒着低价销售的危险。
+  mentions: 2
+  status: candidate
+  figures: []
+- name: 麦克莱特·考福尔
+  name_en: E. McKnight Kauffer
+  names_in_text:
+  - 麦克莱特·考福尔
+  - E. McKnight Kauffer
+  type_hint: person
+  hint_by:
+  - 中文名+括号英文名+生卒年1890—1954
+  - 中文名+括号英文名
+  segments:
+  - c23.s00.p03
+  - c23.s15.p10
+  lines:
+  - 10
+  - 467
+  sample_sentence: 这些招贴中丰富多彩的表现形式，其实不比地铁系统广告缺乏表现力。
+  mentions: 2
+  status: candidate
+  figures: []
+- name: Ecko
+  name_en: ''
+  names_in_text:
+  - Ecko
+  type_hint: term
+  hint_by:
+  - 引号内术语
+  segments:
+  - c23.s05.p15
+  lines:
+  - 194
+  sample_sentence: 诗人与艺术评论家赫伯特·里德（1893—1968）是机器美学最热情的支持者。
+  mentions: 1
+  status: candidate
+  figures: []
+- name: H.H. 哈里斯
+  name_en: ''
+  names_in_text:
+  - H.H. 哈里斯
+  type_hint: work
+  hint_by:
+  - 图版图23.20
+  segments: []
+  lines:
+  - 422
+  sample_sentence: H.H. 哈里斯，《“保卫尔”有利于情绪消沉》，海报，1925 年。
+  mentions: 1
+  status: candidate
+  figures:
+  - 图23.20
+- name: P.E.L
+  name_en: ''
+  names_in_text:
+  - P.E.L
+  type_hint: term
+  hint_by:
+  - 引号内术语
+  segments:
+  - c23.s02.p06
+  lines:
+  - 94
+  sample_sentence: 大概在这同一时间，有几个英国制造商开始为国内消费者开发金属家具的生产线。
+  mentions: 1
+  status: candidate
+  figures: []
+- name: Plantin
+  name_en: ''
+  names_in_text:
+  - Plantin
+  type_hint: term
+  hint_by:
+  - 引号内术语
+  segments:
+  - c23.s12.p10
+  lines:
+  - 364
+  sample_sentence: 在其整个生涯过程中，莫里森出版了大量的关于历史出版物的书籍，其中就包括《艺术印刷四百年》（Four Centuries of Fine Printing）（19
+  mentions: 1
+  status: candidate
+  figures: []
+- name: R. D. 拉塞尔：墨菲收音机盒
+  name_en: ''
+  names_in_text:
+  - R. D. 拉塞尔：墨菲收音机盒
+  type_hint: work
+  hint_by:
+  - 图版图23.02
+  segments: []
+  lines:
+  - 45
+  sample_sentence: R. D. 拉塞尔：墨菲收音机盒，1930 年。
+  mentions: 1
+  status: candidate
+  figures:
+  - 图23.02
+- name: ·坎贝尔·科尔
+  name_en: Barbie Campbell Cole
+  names_in_text:
+  - ·坎贝尔·科尔
+  - Barbie Campbell Cole
+  type_hint: person
+  hint_by:
+  - 中文名+括号英文名
+  segments:
+  - c23.s15.p07
+  lines:
+  - 461
+  sample_sentence: 一些介绍制造与销售现代家具公司的著作与文章有：芭芭拉·蒂尔森（Barbara Tilson）的《家具计划1932—1938：关联德国》，该文收在《设计史杂志》，
+  mentions: 1
+  status: candidate
+  figures: []
+- name: “玛丽女王”
+  name_en: ''
+  names_in_text:
+  - “玛丽女王”
+  type_hint: work
+  hint_by:
+  - 图版图23.13
+  segments: []
+  lines:
+  - 293
+  sample_sentence: “玛丽女王”，休息室和鸡尾酒吧，1936 年。
+  mentions: 1
+  status: candidate
+  figures:
+  - 图23.13
+- name: 《1935年工业中的英国艺术》
+  name_en: ''
+  names_in_text:
+  - 《1935年工业中的英国艺术》
+  type_hint: publication
+  hint_by:
+  - 书名号
+  segments:
+  - c23.s15.p03
+  lines:
+  - 453
+  sample_sentence: 在这一时期，伍德汉姆还写了其他随笔和论文，其中有《1935年工业中的英国艺术》，该文刊载于《设计与工业：工业化的影响与设计中的技术变化》，还有一篇论文《两次大战
+  mentions: 1
+  status: candidate
+  figures: []
+- name: 《20世纪20年代与30年代的英国女性设计师：对职业与设计的重新界定》
+  name_en: ''
+  names_in_text:
+  - 《20世纪20年代与30年代的英国女性设计师：对职业与设计的重新界定》
+  type_hint: publication
+  hint_by:
+  - 书名号
+  segments:
+  - c23.s15.p05
+  lines:
+  - 457
+  sample_sentence: 设计委员会出版了一系列很好的关于英国重要设计师的小传记。
+  mentions: 1
+  status: candidate
+  figures: []
+- name: 《20世纪30年代早期壳牌广告中“自然”与“艺术”》
+  name_en: ''
+  names_in_text:
+  - 《20世纪30年代早期壳牌广告中“自然”与“艺术”》
+  type_hint: publication
+  hint_by:
+  - 书名号
+  segments:
+  - c23.s15.p10
+  lines:
+  - 467
+  sample_sentence: 关于书籍设计的讨论，我们可以从以下文中找到：P. M. 汉德欧（P. M. Handover）的《英国的书籍印刷》，该文收于肯尼思·德（Kenneth Day）
+  mentions: 1
+  status: candidate
+  figures: []
+- name: 《30年代的钢管家具》
+  name_en: ''
+  names_in_text:
+  - 《30年代的钢管家具》
+  type_hint: publication
+  hint_by:
+  - 书名号
+  segments:
+  - c23.s15.p07
+  lines:
+  - 461
+  sample_sentence: 一些介绍制造与销售现代家具公司的著作与文章有：芭芭拉·蒂尔森（Barbara Tilson）的《家具计划1932—1938：关联德国》，该文收在《设计史杂志》，
+  mentions: 1
+  status: candidate
+  figures: []
+- name: 《“东海岸玩具”：汤姆·珀维斯和伦敦与东北地区铁路公司》
+  name_en: ''
+  names_in_text:
+  - 《“东海岸玩具”：汤姆·珀维斯和伦敦与东北地区铁路公司》
+  type_hint: publication
+  hint_by:
+  - 书名号
+  segments:
+  - c23.s15.p10
+  lines:
+  - 467
+  sample_sentence: 关于书籍设计的讨论，我们可以从以下文中找到：P. M. 汉德欧（P. M. Handover）的《英国的书籍印刷》，该文收于肯尼思·德（Kenneth Day）
+  mentions: 1
+  status: candidate
+  figures: []
+- name: 《“日常生活的设计”：英国现代主义的提升（1912—1944）》
+  name_en: ''
+  names_in_text:
+  - 《“日常生活的设计”：英国现代主义的提升（1912—1944）》
+  type_hint: publication
+  hint_by:
+  - 书名号
+  segments:
+  - c23.s15.p06
+  lines:
+  - 459
+  sample_sentence: 在书和文章中对英国现代主义方面进行思考的，有朱利安·侯德（Julian Holder）的《“日常生活的设计”：英国现代主义的提升（1912—1944）》，该文收
+  mentions: 1
+  status: candidate
+  figures: []
+- name: 《三十年代：战前的英国艺术与设计》
+  name_en: ''
+  names_in_text:
+  - 《三十年代：战前的英国艺术与设计》
+  type_hint: publication
+  hint_by:
+  - 书名号
+  segments:
+  - c23.s15.p02
+  lines:
+  - 451
+  sample_sentence: 相关的书籍、书的章节和文章包括：詹姆斯·皮托（James Peto）和堂娜·拉芙黛（Donna Loveday）的《现代英国（1929—1939）》，展览目录《
+  mentions: 1
+  status: candidate
+  figures: []
+- name: 《两次大战期间的英国现代主义：历史性的考察》
+  name_en: ''
+  names_in_text:
+  - 《两次大战期间的英国现代主义：历史性的考察》
+  type_hint: publication
+  hint_by:
+  - 书名号
+  segments:
+  - c23.s15.p03
+  lines:
+  - 453
+  sample_sentence: 在这一时期，伍德汉姆还写了其他随笔和论文，其中有《1935年工业中的英国艺术》，该文刊载于《设计与工业：工业化的影响与设计中的技术变化》，还有一篇论文《两次大战
+  mentions: 1
+  status: candidate
+  figures: []
+- name: 《传统的现代：1918—1940之间的设计/传统与现代主义：两次大战之间的设计》
+  name_en: ''
+  names_in_text:
+  - 《传统的现代：1918—1940之间的设计/传统与现代主义：两次大战之间的设计》
+  type_hint: publication
+  hint_by:
+  - 书名号
+  segments:
+  - c23.s15.p03
+  lines:
+  - 453
+  sample_sentence: 在这一时期，伍德汉姆还写了其他随笔和论文，其中有《1935年工业中的英国艺术》，该文刊载于《设计与工业：工业化的影响与设计中的技术变化》，还有一篇论文《两次大战
+  mentions: 1
+  status: candidate
+  figures: []
+- name: 《关于佩夫斯纳调查的采访》
+  name_en: ''
+  names_in_text:
+  - 《关于佩夫斯纳调查的采访》
+  type_hint: publication
+  hint_by:
+  - 书名号
+  segments:
+  - c23.s15.p09
+  lines:
+  - 465
+  sample_sentence: （Robin Kinross）的《赫伯特·里德的〈艺术与工业〉：一种历史》，刊于《设计史杂志》，卷1，第1期（1988年）；还有波林·马奇（Pauline Ma
+  mentions: 1
+  status: candidate
+  figures: []
+- name: 《关于长椅的建议》
+  name_en: ''
+  names_in_text:
+  - 《关于长椅的建议》
+  type_hint: publication
+  hint_by:
+  - 书名号
+  segments:
+  - c23.s15.p07
+  lines:
+  - 461
+  sample_sentence: 一些介绍制造与销售现代家具公司的著作与文章有：芭芭拉·蒂尔森（Barbara Tilson）的《家具计划1932—1938：关联德国》，该文收在《设计史杂志》，
+  mentions: 1
+  status: candidate
+  figures: []
+- name: 《动力，伦敦地铁的神经中枢》
+  name_en: ''
+  names_in_text:
+  - 《动力，伦敦地铁的神经中枢》
+  type_hint: publication
+  hint_by:
+  - 书名号
+  segments:
+  - c23.s01.p08
+  lines:
+  - 49
+  sample_sentence: 他的主要策略是对目的地这一意象的重视，比如动物园、剧场、公园、音乐厅、周边乡村和一些特别的诸如奥林匹亚汽车展和英国工业展之类的重要事件。
+  mentions: 1
+  status: candidate
+  figures: []
+- name: 《印刷是无形的》
+  name_en: ''
+  names_in_text:
+  - 《印刷是无形的》
+  type_hint: publication
+  hint_by:
+  - 书名号
+  segments:
+  - c23.s12.p14
+  lines:
+  - 376
+  sample_sentence: 通过杂志《蒙纳纪事》（Monotype Recorder）的影响提升了自身的声誉，蒙纳公司 的活动传递到大众之中，《蒙纳纪事》这本杂志是由美国印刷学者比阿特莉斯
+  mentions: 1
+  status: candidate
+  figures: []
+- name: 《印刷术基本原理》
+  name_en: ''
+  names_in_text:
+  - 《印刷术基本原理》
+  type_hint: publication
+  hint_by:
+  - 书名号
+  segments:
+  - c23.s12.p10
+  lines:
+  - 364
+  sample_sentence: 在其整个生涯过程中，莫里森出版了大量的关于历史出版物的书籍，其中就包括《艺术印刷四百年》（Four Centuries of Fine Printing）（19
+  mentions: 1
+  status: candidate
+  figures: []
+- name: 《即将到来之事的预兆形式》
+  name_en: ''
+  names_in_text:
+  - 《即将到来之事的预兆形式》
+  type_hint: publication
+  hint_by:
+  - 书名号
+  segments:
+  - c23.s13.p07
+  lines:
+  - 399
+  sample_sentence: 这幅招贴设计让考福尔成为一名有着现代主义兴趣的商业艺术家。
+  mentions: 1
+  status: candidate
+  figures: []
+- name: 《历史今天》
+  name_en: ''
+  names_in_text:
+  - 《历史今天》
+  type_hint: publication
+  hint_by:
+  - 书名号
+  segments:
+  - c23.s15.p04
+  lines:
+  - 455
+  sample_sentence: 斯蒂芬·康斯坦丁（Stephen Constantine）在其文章中讨论了帝国营销管理局，即《购买与建设：帝国营销管理局的广告招贴》，还有大卫·梅雷迪斯（Dav
+  mentions: 1
+  status: candidate
+  figures: []
+- name: 《四福音》
+  name_en: ''
+  names_in_text:
+  - 《四福音》
+  type_hint: publication
+  hint_by:
+  - 书名号
+  segments:
+  - c23.s12.p08
+  lines:
+  - 360
+  sample_sentence: 吉尔设计的其他字体如“佩尔佩图阿”（Perpetua）（1929—1930）和“戈尔登可克瑞”（Golden Cockerel）（1929），这两种都更加倾向于
+  mentions: 1
+  status: candidate
+  figures: []
+- name: 《地铁的艺术》
+  name_en: ''
+  names_in_text:
+  - 《地铁的艺术》
+  type_hint: publication
+  hint_by:
+  - 书名号
+  segments:
+  - c23.s15.p04
+  lines:
+  - 455
+  sample_sentence: 斯蒂芬·康斯坦丁（Stephen Constantine）在其文章中讨论了帝国营销管理局，即《购买与建设：帝国营销管理局的广告招贴》，还有大卫·梅雷迪斯（Dav
+  mentions: 1
+  status: candidate
+  figures: []
+- name: 《埃里克·吉尔：肉体与精神》
+  name_en: ''
+  names_in_text:
+  - 《埃里克·吉尔：肉体与精神》
+  type_hint: publication
+  hint_by:
+  - 书名号
+  segments:
+  - c23.s15.p09
+  lines:
+  - 465
+  sample_sentence: （Robin Kinross）的《赫伯特·里德的〈艺术与工业〉：一种历史》，刊于《设计史杂志》，卷1，第1期（1988年）；还有波林·马奇（Pauline Ma
+  mentions: 1
+  status: candidate
+  figures: []
+- name: 《大英帝国：折中主义、经验主义与反工业化文化》
+  name_en: ''
+  names_in_text:
+  - 《大英帝国：折中主义、经验主义与反工业化文化》
+  type_hint: publication
+  hint_by:
+  - 书名号
+  segments:
+  - c23.s15.p02
+  lines:
+  - 451
+  sample_sentence: 相关的书籍、书的章节和文章包括：詹姆斯·皮托（James Peto）和堂娜·拉芙黛（Donna Loveday）的《现代英国（1929—1939）》，展览目录《
+  mentions: 1
+  status: candidate
+  figures: []
+- name: 《女性力量：家庭电学（1919—1940）》
+  name_en: ''
+  names_in_text:
+  - 《女性力量：家庭电学（1919—1940）》
+  type_hint: publication
+  hint_by:
+  - 书名号
+  segments:
+  - c23.s15.p05
+  lines:
+  - 457
+  sample_sentence: 设计委员会出版了一系列很好的关于英国重要设计师的小传记。
+  mentions: 1
+  status: candidate
+  figures: []
+- name: 《女性艺术家与装饰艺术（1880—1935）》
+  name_en: ''
+  names_in_text:
+  - 《女性艺术家与装饰艺术（1880—1935）》
+  type_hint: publication
+  hint_by:
+  - 书名号
+  segments:
+  - c23.s15.p05
+  lines:
+  - 457
+  sample_sentence: 设计委员会出版了一系列很好的关于英国重要设计师的小传记。
+  mentions: 1
+  status: candidate
+  figures: []
+- name: 《女性设计：两次大战期间英国的设计重构》
+  name_en: ''
+  names_in_text:
+  - 《女性设计：两次大战期间英国的设计重构》
+  type_hint: publication
+  hint_by:
+  - 书名号
+  segments:
+  - c23.s15.p05
+  lines:
+  - 457
+  sample_sentence: 设计委员会出版了一系列很好的关于英国重要设计师的小传记。
+  mentions: 1
+  status: candidate
+  figures: []
+- name: 《威尔斯·科茨：专题文章》
+  name_en: ''
+  names_in_text:
+  - 《威尔斯·科茨：专题文章》
+  type_hint: publication
+  hint_by:
+  - 书名号
+  segments:
+  - c23.s15.p05
+  lines:
+  - 457
+  sample_sentence: 设计委员会出版了一系列很好的关于英国重要设计师的小传记。
+  mentions: 1
+  status: candidate
+  figures: []
+- name: 《室内设计观察：女性主义、女性与设计》
+  name_en: ''
+  names_in_text:
+  - 《室内设计观察：女性主义、女性与设计》
+  type_hint: publication
+  hint_by:
+  - 书名号
+  segments:
+  - c23.s15.p05
+  lines:
+  - 457
+  sample_sentence: 设计委员会出版了一系列很好的关于英国重要设计师的小传记。
+  mentions: 1
+  status: candidate
+  figures: []
+- name: 《家具计划1932—1938：关联德国》
+  name_en: ''
+  names_in_text:
+  - 《家具计划1932—1938：关联德国》
+  type_hint: publication
+  hint_by:
+  - 书名号
+  segments:
+  - c23.s15.p07
+  lines:
+  - 461
+  sample_sentence: 一些介绍制造与销售现代家具公司的著作与文章有：芭芭拉·蒂尔森（Barbara Tilson）的《家具计划1932—1938：关联德国》，该文收在《设计史杂志》，
+  mentions: 1
+  status: candidate
+  figures: []
+- name: 《家务劳动研究》
+  name_en: ''
+  names_in_text:
+  - 《家务劳动研究》
+  type_hint: publication
+  hint_by:
+  - 书名号
+  segments:
+  - c23.s05.p12
+  lines:
+  - 188
+  sample_sentence: 在20世纪二三十年代，熨斗、灯具和收音机的新式设计是电器市场扩张的一个原因。
+  mentions: 1
+  status: candidate
+  figures: []
+- name: 《家务工程：家具的科学管理》
+  name_en: ''
+  names_in_text:
+  - 《家务工程：家具的科学管理》
+  type_hint: publication
+  hint_by:
+  - 书名号
+  segments:
+  - c23.s05.p12
+  lines:
+  - 188
+  sample_sentence: 在20世纪二三十年代，熨斗、灯具和收音机的新式设计是电器市场扩张的一个原因。
+  mentions: 1
+  status: candidate
+  figures: []
+- name: 《工业设计史（1919—1990）：设计领地》
+  name_en: ''
+  names_in_text:
+  - 《工业设计史（1919—1990）：设计领地》
+  type_hint: publication
+  hint_by:
+  - 书名号
+  segments:
+  - c23.s15.p02
+  lines:
+  - 451
+  sample_sentence: 相关的书籍、书的章节和文章包括：詹姆斯·皮托（James Peto）和堂娜·拉芙黛（Donna Loveday）的《现代英国（1929—1939）》，展览目录《
+  mentions: 1
+  status: candidate
+  figures: []
+- name: 《帝国意象：帝国营销管理局（1926—1932）》
+  name_en: ''
+  names_in_text:
+  - 《帝国意象：帝国营销管理局（1926—1932）》
+  type_hint: publication
+  hint_by:
+  - 书名号
+  segments:
+  - c23.s15.p04
+  lines:
+  - 455
+  sample_sentence: 斯蒂芬·康斯坦丁（Stephen Constantine）在其文章中讨论了帝国营销管理局，即《购买与建设：帝国营销管理局的广告招贴》，还有大卫·梅雷迪斯（Dav
+  mentions: 1
+  status: candidate
+  figures: []
+- name: 《广告与艺术家：艾希莉·哈文登（Ashley Havinden）》
+  name_en: ''
+  names_in_text:
+  - 《广告与艺术家：艾希莉·哈文登（Ashley Havinden）》
+  type_hint: publication
+  hint_by:
+  - 书名号
+  segments:
+  - c23.s15.p10
+  lines:
+  - 467
+  sample_sentence: 关于书籍设计的讨论，我们可以从以下文中找到：P. M. 汉德欧（P. M. Handover）的《英国的书籍印刷》，该文收于肯尼思·德（Kenneth Day）
+  mentions: 1
+  status: candidate
+  figures: []
+- name: 《广告区分：伦敦、英格兰中部、苏格兰铁路公司的艺术广告》
+  name_en: ''
+  names_in_text:
+  - 《广告区分：伦敦、英格兰中部、苏格兰铁路公司的艺术广告》
+  type_hint: publication
+  hint_by:
+  - 书名号
+  segments:
+  - c23.s15.p10
+  lines:
+  - 467
+  sample_sentence: 关于书籍设计的讨论，我们可以从以下文中找到：P. M. 汉德欧（P. M. Handover）的《英国的书籍印刷》，该文收于肯尼思·德（Kenneth Day）
+  mentions: 1
+  status: candidate
+  figures: []
+- name: 《建筑与设计史（1890—1939）》
+  name_en: ''
+  names_in_text:
+  - 《建筑与设计史（1890—1939）》
+  type_hint: publication
+  hint_by:
+  - 书名号
+  segments:
+  - c23.s15.p01
+  lines:
+  - 449
+  sample_sentence: 在 1900—1939 年期间，有大量关于英国设计的出版物。
+  mentions: 1
+  status: candidate
+  figures: []
+- name: 《建设伦敦地铁的人：弗兰克·皮克档案》
+  name_en: ''
+  names_in_text:
+  - 《建设伦敦地铁的人：弗兰克·皮克档案》
+  type_hint: publication
+  hint_by:
+  - 书名号
+  segments:
+  - c23.s15.p04
+  lines:
+  - 455
+  sample_sentence: 斯蒂芬·康斯坦丁（Stephen Constantine）在其文章中讨论了帝国营销管理局，即《购买与建设：帝国营销管理局的广告招贴》，还有大卫·梅雷迪斯（Dav
+  mentions: 1
+  status: candidate
+  figures: []
+- name: 《当代艺术》
+  name_en: ''
+  names_in_text:
+  - 《当代艺术》
+  type_hint: publication
+  hint_by:
+  - 书名号
+  segments:
+  - c23.s13.p07
+  lines:
+  - 399
+  sample_sentence: 这幅招贴设计让考福尔成为一名有着现代主义兴趣的商业艺术家。
+  mentions: 1
+  status: candidate
+  figures: []
+- name: 《性别&历史》
+  name_en: ''
+  names_in_text:
+  - 《性别&历史》
+  type_hint: publication
+  hint_by:
+  - 书名号
+  segments:
+  - c23.s15.p05
+  lines:
+  - 457
+  sample_sentence: 设计委员会出版了一系列很好的关于英国重要设计师的小传记。
+  mentions: 1
+  status: candidate
+  figures: []
+- name: 《戈登·拉塞尔》
+  name_en: ''
+  names_in_text:
+  - 《戈登·拉塞尔》
+  type_hint: publication
+  hint_by:
+  - 书名号
+  segments:
+  - c23.s15.p05
+  lines:
+  - 457
+  sample_sentence: 设计委员会出版了一系列很好的关于英国重要设计师的小传记。
+  mentions: 1
+  status: candidate
+  figures: []
+- name: 《打字的类型》
+  name_en: ''
+  names_in_text:
+  - 《打字的类型》
+  type_hint: publication
+  hint_by:
+  - 书名号
+  segments:
+  - c23.s12.p10
+  lines:
+  - 364
+  sample_sentence: 在其整个生涯过程中，莫里森出版了大量的关于历史出版物的书籍，其中就包括《艺术印刷四百年》（Four Centuries of Fine Printing）（19
+  mentions: 1
+  status: candidate
+  figures: []
+- name: 《文明中的设计》
+  name_en: ''
+  names_in_text:
+  - 《文明中的设计》
+  type_hint: publication
+  hint_by:
+  - 书名号
+  segments:
+  - c23.s05.p14
+  lines:
+  - 192
+  sample_sentence: 另外一个评论家诺埃尔·卡林顿（Noel Carrington, 1895—1989），他也是装帧设计师和出版商，他曾经尝试着将手工艺传统与现代设计需求联合起来。
+  mentions: 1
+  status: candidate
+  figures: []
+- name: 《斯坦利·莫里森（Stanley Morison）》
+  name_en: ''
+  names_in_text:
+  - 《斯坦利·莫里森（Stanley Morison）》
+  type_hint: publication
+  hint_by:
+  - 书名号
+  segments:
+  - c23.s15.p09
+  lines:
+  - 465
+  sample_sentence: （Robin Kinross）的《赫伯特·里德的〈艺术与工业〉：一种历史》，刊于《设计史杂志》，卷1，第1期（1988年）；还有波林·马奇（Pauline Ma
+  mentions: 1
+  status: candidate
+  figures: []
+- name: 《新建筑与包豪斯》
+  name_en: ''
+  names_in_text:
+  - 《新建筑与包豪斯》
+  type_hint: publication
+  hint_by:
+  - 书名号
+  segments:
+  - c23.s15.p06
+  lines:
+  - 459
+  sample_sentence: 在书和文章中对英国现代主义方面进行思考的，有朱利安·侯德（Julian Holder）的《“日常生活的设计”：英国现代主义的提升（1912—1944）》，该文收
+  mentions: 1
+  status: candidate
+  figures: []
+- name: 《日常生活的设计》
+  name_en: ''
+  names_in_text:
+  - 《日常生活的设计》
+  type_hint: publication
+  hint_by:
+  - 书名号
+  segments:
+  - c23.s05.p14
+  lines:
+  - 192
+  sample_sentence: 另外一个评论家诺埃尔·卡林顿（Noel Carrington, 1895—1989），他也是装帧设计师和出版商，他曾经尝试着将手工艺传统与现代设计需求联合起来。
+  mentions: 1
+  status: candidate
+  figures: []
+- name: 《明而不宣：女性设计师与英国设计的职业化（1920—1951）》
+  name_en: ''
+  names_in_text:
+  - 《明而不宣：女性设计师与英国设计的职业化（1920—1951）》
+  type_hint: publication
+  hint_by:
+  - 书名号
+  segments:
+  - c23.s15.p05
+  lines:
+  - 457
+  sample_sentence: 设计委员会出版了一系列很好的关于英国重要设计师的小传记。
+  mentions: 1
+  status: candidate
+  figures: []
+- name: 《欧洲与美国的书籍印刷（1915—1965）》
+  name_en: ''
+  names_in_text:
+  - 《欧洲与美国的书籍印刷（1915—1965）》
+  type_hint: publication
+  hint_by:
+  - 书名号
+  segments:
+  - c23.s15.p10
+  lines:
+  - 467
+  sample_sentence: 关于书籍设计的讨论，我们可以从以下文中找到：P. M. 汉德欧（P. M. Handover）的《英国的书籍印刷》，该文收于肯尼思·德（Kenneth Day）
+  mentions: 1
+  status: candidate
+  figures: []
+- name: 《每日信使报》
+  name_en: ''
+  names_in_text:
+  - 《每日信使报》
+  type_hint: publication
+  hint_by:
+  - 书名号
+  segments:
+  - c23.s13.p06
+  lines:
+  - 397
+  sample_sentence: 1915年，考福尔来到英国，除了其中一段时间在国外，其他时间都在英国，一直到1940年他回到美国。
+  mentions: 1
+  status: candidate
+  figures: []
+- name: 《每日前锋报》
+  name_en: ''
+  names_in_text:
+  - 《每日前锋报》
+  type_hint: publication
+  hint_by:
+  - 书名号
+  segments:
+  - c23.s10.p08
+  lines:
+  - 333
+  sample_sentence: 《每日前锋报》（Daily Herald）中的有棱角的鸟进行了改造，从而形成了这幅广告中的鸟的造型。
+  mentions: 1
+  status: candidate
+  figures: []
+- name: 《每日邮报》
+  name_en: ''
+  names_in_text:
+  - 《每日邮报》
+  type_hint: publication
+  hint_by:
+  - 书名号
+  segments:
+  - c23.s03.p04
+  lines:
+  - 110
+  sample_sentence: 1933 年的多兰大厅展（Dorland Hall Exhibition）和两年之后的柏林顿宫展（Burlington House），它们在很大程度上传播了关于
+  mentions: 1
+  status: candidate
+  figures: []
+- name: 《水晶高脚杯》
+  name_en: ''
+  names_in_text:
+  - 《水晶高脚杯》
+  type_hint: publication
+  hint_by:
+  - 书名号
+  segments:
+  - c23.s12.p14
+  lines:
+  - 376
+  sample_sentence: 通过杂志《蒙纳纪事》（Monotype Recorder）的影响提升了自身的声誉，蒙纳公司 的活动传递到大众之中，《蒙纳纪事》这本杂志是由美国印刷学者比阿特莉斯
+  mentions: 1
+  status: candidate
+  figures: []
+- name: 《汉斯·施莱格：设计人生》
+  name_en: ''
+  names_in_text:
+  - 《汉斯·施莱格：设计人生》
+  type_hint: publication
+  hint_by:
+  - 书名号
+  segments:
+  - c23.s15.p10
+  lines:
+  - 467
+  sample_sentence: 关于书籍设计的讨论，我们可以从以下文中找到：P. M. 汉德欧（P. M. Handover）的《英国的书籍印刷》，该文收于肯尼思·德（Kenneth Day）
+  mentions: 1
+  status: candidate
+  figures: []
+- name: 《汤姆·珀维斯的商业艺术》
+  name_en: ''
+  names_in_text:
+  - 《汤姆·珀维斯的商业艺术》
+  type_hint: publication
+  hint_by:
+  - 书名号
+  segments:
+  - c23.s15.p10
+  lines:
+  - 467
+  sample_sentence: 关于书籍设计的讨论，我们可以从以下文中找到：P. M. 汉德欧（P. M. Handover）的《英国的书籍印刷》，该文收于肯尼思·德（Kenneth Day）
+  mentions: 1
+  status: candidate
+  figures: []
+- name: 《泡沫》
+  name_en: ''
+  names_in_text:
+  - 《泡沫》
+  type_hint: publication
+  hint_by:
+  - 书名号
+  segments:
+  - c23.s08.p08
+  lines:
+  - 281
+  sample_sentence: 伦敦、英格兰中部和苏格兰铁路公司在伦敦与东北地区铁路公司的广告制作上使用了同样的手法。
+  mentions: 1
+  status: candidate
+  figures: []
+- name: 《玛丽安·斯特劳布（Marianne Straub）》
+  name_en: ''
+  names_in_text:
+  - 《玛丽安·斯特劳布（Marianne Straub）》
+  type_hint: publication
+  hint_by:
+  - 书名号
+  segments:
+  - c23.s15.p05
+  lines:
+  - 457
+  sample_sentence: 设计委员会出版了一系列很好的关于英国重要设计师的小传记。
+  mentions: 1
+  status: candidate
+  figures: []
+- name: 《现代生活中的设计与工业艺术表达》
+  name_en: ''
+  names_in_text:
+  - 《现代生活中的设计与工业艺术表达》
+  type_hint: publication
+  hint_by:
+  - 书名号
+  segments:
+  - c23.s15.p08
+  lines:
+  - 463
+  sample_sentence: '设计批评的著作有: 安东尼·伯特伦(Anthony Bertram) 的《设计》；诺埃尔·卡林顿（Noel Carrington）的《英国的工业设计》；约翰·格'
+  mentions: 1
+  status: candidate
+  figures: []
+- name: 《现代英国（1929—1939）》
+  name_en: ''
+  names_in_text:
+  - 《现代英国（1929—1939）》
+  type_hint: publication
+  hint_by:
+  - 书名号
+  segments:
+  - c23.s15.p02
+  lines:
+  - 451
+  sample_sentence: 相关的书籍、书的章节和文章包括：詹姆斯·皮托（James Peto）和堂娜·拉芙黛（Donna Loveday）的《现代英国（1929—1939）》，展览目录《
+  mentions: 1
+  status: candidate
+  figures: []
+- name: 《现代运动的先驱者》
+  name_en: ''
+  names_in_text:
+  - 《现代运动的先驱者》
+  type_hint: publication
+  hint_by:
+  - 书名号
+  segments:
+  - c23.s05.p16
+  lines:
+  - 196
+  sample_sentence: 尼古拉斯·佩夫斯纳（Nicholas Pevsner）是在现代主义方面有着很多争议的作者。
+  mentions: 1
+  status: candidate
+  figures: []
+- name: 《理性主义：现代运动的设计与理论》
+  name_en: ''
+  names_in_text:
+  - 《理性主义：现代运动的设计与理论》
+  type_hint: publication
+  hint_by:
+  - 书名号
+  segments:
+  - c23.s15.p06
+  lines:
+  - 459
+  sample_sentence: 在书和文章中对英国现代主义方面进行思考的，有朱利安·侯德（Julian Holder）的《“日常生活的设计”：英国现代主义的提升（1912—1944）》，该文收
+  mentions: 1
+  status: candidate
+  figures: []
+- name: 《电子家庭：两次大战期间的室内革命案例研究》
+  name_en: ''
+  names_in_text:
+  - 《电子家庭：两次大战期间的室内革命案例研究》
+  type_hint: publication
+  hint_by:
+  - 书名号
+  segments:
+  - c23.s15.p01
+  lines:
+  - 449
+  sample_sentence: 在 1900—1939 年期间，有大量关于英国设计的出版物。
+  mentions: 1
+  status: candidate
+  figures: []
+- name: 《米尔纳·格雷与米沙·布莱克（Misha Black）》
+  name_en: ''
+  names_in_text:
+  - 《米尔纳·格雷与米沙·布莱克（Misha Black）》
+  type_hint: publication
+  hint_by:
+  - 书名号
+  segments:
+  - c23.s15.p05
+  lines:
+  - 457
+  sample_sentence: 设计委员会出版了一系列很好的关于英国重要设计师的小传记。
+  mentions: 1
+  status: candidate
+  figures: []
+- name: 《艺术与工业：工业设计的原则》
+  name_en: ''
+  names_in_text:
+  - 《艺术与工业：工业设计的原则》
+  type_hint: publication
+  hint_by:
+  - 书名号
+  segments:
+  - c23.s15.p08
+  lines:
+  - 463
+  sample_sentence: '设计批评的著作有: 安东尼·伯特伦(Anthony Bertram) 的《设计》；诺埃尔·卡林顿（Noel Carrington）的《英国的工业设计》；约翰·格'
+  mentions: 1
+  status: candidate
+  figures: []
+- name: 《艺术印刷四百年》
+  name_en: ''
+  names_in_text:
+  - 《艺术印刷四百年》
+  type_hint: publication
+  hint_by:
+  - 书名号
+  segments:
+  - c23.s12.p10
+  lines:
+  - 364
+  sample_sentence: 在其整个生涯过程中，莫里森出版了大量的关于历史出版物的书籍，其中就包括《艺术印刷四百年》（Four Centuries of Fine Printing）（19
+  mentions: 1
+  status: candidate
+  figures: []
+- name: 《艺术史3》
+  name_en: ''
+  names_in_text:
+  - 《艺术史3》
+  type_hint: publication
+  hint_by:
+  - 书名号
+  segments:
+  - c23.s15.p02
+  lines:
+  - 451
+  sample_sentence: 相关的书籍、书的章节和文章包括：詹姆斯·皮托（James Peto）和堂娜·拉芙黛（Donna Loveday）的《现代英国（1929—1939）》，展览目录《
+  mentions: 1
+  status: candidate
+  figures: []
+- name: 《英国工业艺术调查》
+  name_en: ''
+  names_in_text:
+  - 《英国工业艺术调查》
+  type_hint: publication
+  hint_by:
+  - 书名号
+  segments:
+  - c23.s15.p01
+  lines:
+  - 449
+  sample_sentence: 在 1900—1939 年期间，有大量关于英国设计的出版物。
+  mentions: 1
+  status: candidate
+  figures: []
+- name: 《英国式折中主义：现代设计与民族意识（1870—1940）》
+  name_en: ''
+  names_in_text:
+  - 《英国式折中主义：现代设计与民族意识（1870—1940）》
+  type_hint: publication
+  hint_by:
+  - 书名号
+  segments:
+  - c23.s15.p02
+  lines:
+  - 451
+  sample_sentence: 相关的书籍、书的章节和文章包括：詹姆斯·皮托（James Peto）和堂娜·拉芙黛（Donna Loveday）的《现代英国（1929—1939）》，展览目录《
+  mentions: 1
+  status: candidate
+  figures: []
+- name: 《英国的书籍印刷》
+  name_en: ''
+  names_in_text:
+  - 《英国的书籍印刷》
+  type_hint: publication
+  hint_by:
+  - 书名号
+  segments:
+  - c23.s15.p10
+  lines:
+  - 467
+  sample_sentence: 关于书籍设计的讨论，我们可以从以下文中找到：P. M. 汉德欧（P. M. Handover）的《英国的书籍印刷》，该文收于肯尼思·德（Kenneth Day）
+  mentions: 1
+  status: candidate
+  figures: []
+- name: 《英国的工业设计》
+  name_en: ''
+  names_in_text:
+  - 《英国的工业设计》
+  type_hint: publication
+  hint_by:
+  - 书名号
+  segments:
+  - c23.s15.p08
+  lines:
+  - 463
+  sample_sentence: '设计批评的著作有: 安东尼·伯特伦(Anthony Bertram) 的《设计》；诺埃尔·卡林顿（Noel Carrington）的《英国的工业设计》；约翰·格'
+  mentions: 1
+  status: candidate
+  figures: []
+- name: 《英国的汽车制造业（1896—1939）》
+  name_en: ''
+  names_in_text:
+  - 《英国的汽车制造业（1896—1939）》
+  type_hint: publication
+  hint_by:
+  - 书名号
+  segments:
+  - c23.s15.p07
+  lines:
+  - 461
+  sample_sentence: 一些介绍制造与销售现代家具公司的著作与文章有：芭芭拉·蒂尔森（Barbara Tilson）的《家具计划1932—1938：关联德国》，该文收在《设计史杂志》，
+  mentions: 1
+  status: candidate
+  figures: []
+- name: 《英国经验（1896—1940）》
+  name_en: ''
+  names_in_text:
+  - 《英国经验（1896—1940）》
+  type_hint: publication
+  hint_by:
+  - 书名号
+  segments:
+  - c23.s15.p07
+  lines:
+  - 461
+  sample_sentence: 一些介绍制造与销售现代家具公司的著作与文章有：芭芭拉·蒂尔森（Barbara Tilson）的《家具计划1932—1938：关联德国》，该文收在《设计史杂志》，
+  mentions: 1
+  status: candidate
+  figures: []
+- name: 《英国设计调查（1915—1939）》
+  name_en: ''
+  names_in_text:
+  - 《英国设计调查（1915—1939）》
+  type_hint: publication
+  hint_by:
+  - 书名号
+  segments:
+  - c23.s15.p01
+  lines:
+  - 449
+  sample_sentence: 在 1900—1939 年期间，有大量关于英国设计的出版物。
+  mentions: 1
+  status: candidate
+  figures: []
+- name: 《英格兰工业设计探索》
+  name_en: ''
+  names_in_text:
+  - 《英格兰工业设计探索》
+  type_hint: publication
+  hint_by:
+  - 书名号
+  segments:
+  - c23.s01.p01
+  lines:
+  - 16
+  sample_sentence: 在《英格兰工业设计探索》这本书的最后章节里，也就是在这本1937年出版的研究册子里，尼古拉·佩夫斯纳（1902—1983）总结了他关于英国设计与制造业两年的研究
+  mentions: 1
+  status: candidate
+  figures: []
+- name: 《装饰》
+  name_en: ''
+  names_in_text:
+  - 《装饰》
+  type_hint: publication
+  hint_by:
+  - 书名号
+  segments:
+  - c23.s12.p03
+  lines:
+  - 345
+  sample_sentence: 除了为蒙纳公司做字体设计之外，莫里森还是一名杰出的印刷历史学家。
+  mentions: 1
+  status: candidate
+  figures: []
+- name: 《装饰的对象：性别、现代主义和20世纪30年代的英国陶瓷工业设计》
+  name_en: ''
+  names_in_text:
+  - 《装饰的对象：性别、现代主义和20世纪30年代的英国陶瓷工业设计》
+  type_hint: publication
+  hint_by:
+  - 书名号
+  segments:
+  - c23.s15.p05
+  lines:
+  - 457
+  sample_sentence: 设计委员会出版了一系列很好的关于英国重要设计师的小传记。
+  mentions: 1
+  status: candidate
+  figures: []
+- name: 《装饰艺术（1910—1939）》
+  name_en: ''
+  names_in_text:
+  - 《装饰艺术（1910—1939）》
+  type_hint: publication
+  hint_by:
+  - 书名号
+  segments:
+  - c23.s15.p06
+  lines:
+  - 459
+  sample_sentence: 在书和文章中对英国现代主义方面进行思考的，有朱利安·侯德（Julian Holder）的《“日常生活的设计”：英国现代主义的提升（1912—1944）》，该文收
+  mentions: 1
+  status: candidate
+  figures: []
+- name: 《设计与工业：工业化的影响与设计中的技术变化》
+  name_en: ''
+  names_in_text:
+  - 《设计与工业：工业化的影响与设计中的技术变化》
+  type_hint: publication
+  hint_by:
+  - 书名号
+  segments:
+  - c23.s15.p03
+  lines:
+  - 453
+  sample_sentence: 在这一时期，伍德汉姆还写了其他随笔和论文，其中有《1935年工业中的英国艺术》，该文刊载于《设计与工业：工业化的影响与设计中的技术变化》，还有一篇论文《两次大战
+  mentions: 1
+  status: candidate
+  figures: []
+- name: 《设计与帝国：20世纪20年代的英国设计》
+  name_en: ''
+  names_in_text:
+  - 《设计与帝国：20世纪20年代的英国设计》
+  type_hint: publication
+  hint_by:
+  - 书名号
+  segments:
+  - c23.s15.p02
+  lines:
+  - 451
+  sample_sentence: 相关的书籍、书的章节和文章包括：詹姆斯·皮托（James Peto）和堂娜·拉芙黛（Donna Loveday）的《现代英国（1929—1939）》，展览目录《
+  mentions: 1
+  status: candidate
+  figures: []
+- name: 《设计中的现代主义》
+  name_en: ''
+  names_in_text:
+  - 《设计中的现代主义》
+  type_hint: publication
+  hint_by:
+  - 书名号
+  segments:
+  - c23.s15.p06
+  lines:
+  - 459
+  sample_sentence: 在书和文章中对英国现代主义方面进行思考的，有朱利安·侯德（Julian Holder）的《“日常生活的设计”：英国现代主义的提升（1912—1944）》，该文收
+  mentions: 1
+  status: candidate
+  figures: []
+- name: 《设计中的英国传统》
+  name_en: ''
+  names_in_text:
+  - 《设计中的英国传统》
+  type_hint: publication
+  hint_by:
+  - 书名号
+  segments:
+  - c23.s15.p08
+  lines:
+  - 463
+  sample_sentence: '设计批评的著作有: 安东尼·伯特伦(Anthony Bertram) 的《设计》；诺埃尔·卡林顿（Noel Carrington）的《英国的工业设计》；约翰·格'
+  mentions: 1
+  status: candidate
+  figures: []
+- name: 《设计史》
+  name_en: ''
+  names_in_text:
+  - 《设计史》
+  type_hint: publication
+  hint_by:
+  - 书名号
+  segments:
+  - c23.s15.p03
+  lines:
+  - 453
+  sample_sentence: 在这一时期，伍德汉姆还写了其他随笔和论文，其中有《1935年工业中的英国艺术》，该文刊载于《设计与工业：工业化的影响与设计中的技术变化》，还有一篇论文《两次大战
+  mentions: 1
+  status: candidate
+  figures: []
+- name: 《设计现代性：艺术革命与信念（1885—1945）》
+  name_en: ''
+  names_in_text:
+  - 《设计现代性：艺术革命与信念（1885—1945）》
+  type_hint: publication
+  hint_by:
+  - 书名号
+  segments:
+  - c23.s15.p02
+  lines:
+  - 451
+  sample_sentence: 相关的书籍、书的章节和文章包括：詹姆斯·皮托（James Peto）和堂娜·拉芙黛（Donna Loveday）的《现代英国（1929—1939）》，展览目录《
+  mentions: 1
+  status: candidate
+  figures: []
+- name: 《设计问 题》
+  name_en: ''
+  names_in_text:
+  - 《设计问 题》
+  type_hint: publication
+  hint_by:
+  - 书名号
+  segments:
+  - c23.s15.p10
+  lines:
+  - 467
+  sample_sentence: 关于书籍设计的讨论，我们可以从以下文中找到：P. M. 汉德欧（P. M. Handover）的《英国的书籍印刷》，该文收于肯尼思·德（Kenneth Day）
+  mentions: 1
+  status: candidate
+  figures: []
+- name: 《购买与建设：帝国营销管理局的广告招贴》
+  name_en: ''
+  names_in_text:
+  - 《购买与建设：帝国营销管理局的广告招贴》
+  type_hint: publication
+  hint_by:
+  - 书名号
+  segments:
+  - c23.s15.p04
+  lines:
+  - 455
+  sample_sentence: 斯蒂芬·康斯坦丁（Stephen Constantine）在其文章中讨论了帝国营销管理局，即《购买与建设：帝国营销管理局的广告招贴》，还有大卫·梅雷迪斯（Dav
+  mentions: 1
+  status: candidate
+  figures: []
+- name: 《赫伯特·里德的〈艺术与工业〉：一种历史》
+  name_en: ''
+  names_in_text:
+  - 《赫伯特·里德的〈艺术与工业〉：一种历史》
+  type_hint: publication
+  hint_by:
+  - 书名号
+  segments:
+  - c23.s15.p09
+  lines:
+  - 465
+  sample_sentence: （Robin Kinross）的《赫伯特·里德的〈艺术与工业〉：一种历史》，刊于《设计史杂志》，卷1，第1期（1988年）；还有波林·马奇（Pauline Ma
+  mentions: 1
+  status: candidate
+  figures: []
+- name: 《走向理性美学》
+  name_en: ''
+  names_in_text:
+  - 《走向理性美学》
+  type_hint: publication
+  hint_by:
+  - 书名号
+  segments:
+  - c23.s15.p06
+  lines:
+  - 459
+  sample_sentence: 在书和文章中对英国现代主义方面进行思考的，有朱利安·侯德（Julian Holder）的《“日常生活的设计”：英国现代主义的提升（1912—1944）》，该文收
+  mentions: 1
+  status: candidate
+  figures: []
+- name: 《道德与消费：英国的装饰艺术》
+  name_en: ''
+  names_in_text:
+  - 《道德与消费：英国的装饰艺术》
+  type_hint: publication
+  hint_by:
+  - 书名号
+  segments:
+  - c23.s15.p06
+  lines:
+  - 459
+  sample_sentence: 在书和文章中对英国现代主义方面进行思考的，有朱利安·侯德（Julian Holder）的《“日常生活的设计”：英国现代主义的提升（1912—1944）》，该文收
+  mentions: 1
+  status: candidate
+  figures: []
+- name: 《非洲意象与英国帝国展上的设计》
+  name_en: ''
+  names_in_text:
+  - 《非洲意象与英国帝国展上的设计》
+  type_hint: publication
+  hint_by:
+  - 书名号
+  segments:
+  - c23.s15.p03
+  lines:
+  - 453
+  sample_sentence: 在这一时期，伍德汉姆还写了其他随笔和论文，其中有《1935年工业中的英国艺术》，该文刊载于《设计与工业：工业化的影响与设计中的技术变化》，还有一篇论文《两次大战
+  mentions: 1
+  status: candidate
+  figures: []
+- name: 《麦克莱特·考福尔（E. McKnight Kauffer）：设计师与大众》
+  name_en: ''
+  names_in_text:
+  - 《麦克莱特·考福尔（E. McKnight Kauffer）：设计师与大众》
+  type_hint: publication
+  hint_by:
+  - 书名号
+  segments:
+  - c23.s15.p10
+  lines:
+  - 467
+  sample_sentence: 关于书籍设计的讨论，我们可以从以下文中找到：P. M. 汉德欧（P. M. Handover）的《英国的书籍印刷》，该文收于肯尼思·德（Kenneth Day）
+  mentions: 1
+  status: candidate
+  figures: []
+- name: 一位名叫塞吉·希玛耶夫
+  name_en: Serge Chermayeff
+  names_in_text:
+  - 一位名叫塞吉·希玛耶夫
+  - Serge Chermayeff
+  type_hint: person
+  hint_by:
+  - 中文名+括号英文名+生卒年1900—1996
+  segments:
+  - c23.s02.p03
+  lines:
+  - 88
+  sample_sentence: 1928年，关于法国现代设计介绍到英国的更可靠证据与华林&吉洛公司（Waring&Gillow）有关。
+  mentions: 1
+  status: candidate
+  figures: []
+- name: 一位名叫米沙·布莱克
+  name_en: Misha Black
+  names_in_text:
+  - 一位名叫米沙·布莱克
+  - Misha Black
+  type_hint: person
+  hint_by:
+  - 中文名+括号英文名+生卒年1910—1977
+  segments:
+  - c23.s01.p02
+  lines:
+  - 18
+  sample_sentence: 对于佩夫斯纳所描述的问题，英国各方面也在努力寻找解决方案。
+  mentions: 1
+  status: candidate
+  figures: []
+- name: 一技术
+  name_en: ''
+  names_in_text:
+  - 一技术
+  type_hint: procedure
+  hint_by:
+  - 词尾「技术」
+  segments:
+  - c23.s13.p07
+  lines:
+  - 399
+  sample_sentence: 这幅招贴设计让考福尔成为一名有着现代主义兴趣的商业艺术家。
+  mentions: 1
+  status: candidate
+  figures: []
+- name: 一直崇拜科兹沃尔德
+  name_en: Cotswold
+  names_in_text:
+  - 一直崇拜科兹沃尔德
+  - Cotswold
+  type_hint: term
+  hint_by:
+  - 中文名+括号英文名
+  segments:
+  - c23.s01.p04
+  lines:
+  - 22
+  sample_sentence: 像米尔纳·格雷一样，工业设计协会（Design and Industries Association）也反对英国制造商们对设计的漠视。
+  mentions: 1
+  status: candidate
+  figures: []
+- name: 不像索耐特公司
+  name_en: Thonet
+  names_in_text:
+  - 不像索耐特公司
+  - Thonet
+  type_hint: term
+  hint_by:
+  - 中文名+括号英文名
+  segments:
+  - c23.s02.p05
+  lines:
+  - 92
+  sample_sentence: 最初，英国公众认为钢制家具只是适用于医院或办公室。
+  mentions: 1
+  status: candidate
+  figures: []
+- name: 世纪晚期克里斯多佛·德雷瑟
+  name_en: Christopher Dresser
+  names_in_text:
+  - 世纪晚期克里斯多佛·德雷瑟
+  - Christopher Dresser
+  type_hint: person
+  hint_by:
+  - 中文名+括号英文名
+  segments:
+  - c23.s05.p01
+  lines:
+  - 148
+  sample_sentence: 与家具产业一样，陶瓷、玻璃、银器和纺织之类的厂家也接受了现代运动中几何形式，而还有一些拥护现代主义的厂家倾向于法国现代设计 风格。
+  mentions: 1
+  status: candidate
+  figures: []
+- name: 世纪查尔斯·特雷克
+  name_en: Charles Eastlake
+  names_in_text:
+  - 世纪查尔斯·特雷克
+  - Charles Eastlake
+  type_hint: person
+  hint_by:
+  - 中文名+括号英文名
+  segments:
+  - c23.s05.p14
+  lines:
+  - 192
+  sample_sentence: 另外一个评论家诺埃尔·卡林顿（Noel Carrington, 1895—1989），他也是装帧设计师和出版商，他曾经尝试着将手工艺传统与现代设计需求联合起来。
+  mentions: 1
+  status: candidate
+  figures: []
+- name: 世纪约翰·康斯特布尔
+  name_en: John Constable
+  names_in_text:
+  - 世纪约翰·康斯特布尔
+  - John Constable
+  type_hint: person
+  hint_by:
+  - 中文名+括号英文名
+  segments:
+  - c23.s07.p14
+  lines:
+  - 246
+  sample_sentence: 在“快速启动”这一系列设计中，壳牌公司的特点间接地与巨鹰、猫头鹰和水獭的品行联系在一起。
+  mentions: 1
+  status: candidate
+  figures: []
+- name: 丘纳德公司
+  name_en: Cunard
+  names_in_text:
+  - 丘纳德公司
+  - Cunard
+  type_hint: term
+  hint_by:
+  - 中文名+括号英文名
+  segments:
+  - c23.s09.p01
+  lines:
+  - 287
+  sample_sentence: 在20世纪20年代与30年代早期，法国游轮的室内装饰设计——巴黎地区与诺曼底——为世界其他航线的游轮建立了一种新的设计标准。
+  mentions: 1
+  status: candidate
+  figures: []
+- name: 业务代表玛格丽特·桑斯特
+  name_en: Margaret Sangster
+  names_in_text:
+  - 业务代表玛格丽特·桑斯特
+  - Margaret Sangster
+  type_hint: person
+  hint_by:
+  - 中文名+括号英文名
+  segments:
+  - c23.s13.p02
+  lines:
+  - 382
+  sample_sentence: 克劳福德在柏林弄了一间办公室，所以对德国的广告与设计趋势很熟悉。
+  mentions: 1
+  status: candidate
+  figures: []
+- name: 东北地区铁路公司
+  name_en: LNER
+  names_in_text:
+  - 东北地区铁路公司
+  - LNER
+  type_hint: term
+  hint_by:
+  - 中文名+括号英文名
+  segments:
+  - c23.s08.p01
+  lines:
+  - 250
+  sample_sentence: 1921年，铁路法实施之后，英国相当多的铁路建设主要由以下四个公司进行管理：伦敦、英格兰中部和苏格兰铁路公司（LMS）、伦敦与东北地区铁路公司（LNER）、大西
+  mentions: 1
+  status: candidate
+  figures: []
+- name: 东岸愉悦
+  name_en: ''
+  names_in_text:
+  - 东岸愉悦
+  type_hint: term
+  hint_by:
+  - 引号内术语
+  segments:
+  - c23.s08.p07
+  lines:
+  - 271
+  sample_sentence: 珀维斯设计的人物与德国路德维希·霍尔维恩（Ludwig Hohlwein）的海报有密切关系，但霍尔维恩早已经不再使用单调的色彩，而是在其人物上增加了更多表现形式
+  mentions: 1
+  status: candidate
+  figures: []
+- name: 东海岸玩
+  name_en: ''
+  names_in_text:
+  - 东海岸玩
+  type_hint: term
+  hint_by:
+  - 引号内术语
+  segments:
+  - c23.s15.p10
+  lines:
+  - 467
+  sample_sentence: 关于书籍设计的讨论，我们可以从以下文中找到：P. M. 汉德欧（P. M. Handover）的《英国的书籍印刷》，该文收于肯尼思·德（Kenneth Day）
+  mentions: 1
+  status: candidate
+  figures: []
+- name: 东海愉悦
+  name_en: ''
+  names_in_text:
+  - 东海愉悦
+  type_hint: term
+  hint_by:
+  - 引号内术语
+  segments:
+  - c23.s08.p07
+  lines:
+  - 271
+  sample_sentence: 珀维斯设计的人物与德国路德维希·霍尔维恩（Ludwig Hohlwein）的海报有密切关系，但霍尔维恩早已经不再使用单调的色彩，而是在其人物上增加了更多表现形式
+  mentions: 1
+  status: candidate
+  figures: []
+- name: 两头象
+  name_en: Double-Elefans
+  names_in_text:
+  - 两头象
+  - Double-Elefans
+  type_hint: person
+  hint_by:
+  - 中文名+括号英文名
+  segments:
+  - c23.s12.p07
+  lines:
+  - 358
+  sample_sentence: 但是 “Gill Sans” 字体更有一些动势的感觉在里面，因而具有不同的特征（图 23.16）。
+  mentions: 1
+  status: candidate
+  figures: []
+- name: 中包括克里斯汀·博伊德尔
+  name_en: Christian Boydell
+  names_in_text:
+  - 中包括克里斯汀·博伊德尔
+  - Christian Boydell
+  type_hint: person
+  hint_by:
+  - 中文名+括号英文名
+  segments:
+  - c23.s15.p05
+  lines:
+  - 457
+  sample_sentence: 设计委员会出版了一系列很好的关于英国重要设计师的小传记。
+  mentions: 1
+  status: candidate
+  figures: []
+- name: 中包括法国现代画家珍·杜巴斯
+  name_en: Jean Dupas
+  names_in_text:
+  - 中包括法国现代画家珍·杜巴斯
+  - Jean Dupas
+  type_hint: person
+  hint_by:
+  - 中文名+括号英文名
+  segments:
+  - c23.s01.p09
+  lines:
+  - 59
+  sample_sentence: '皮克同样也雇佣其他海外艺术家，其中包括法国现代画家珍·杜巴斯（Jean Dupas）、匈牙利艺术家拉兹洛·莫霍利-纳吉（László Moholy-Nagy, '
+  mentions: 1
+  status: candidate
+  figures: []
+- name: 中反复地提到工业
+  name_en: ''
+  names_in_text:
+  - 中反复地提到工业
+  type_hint: procedure
+  hint_by:
+  - 词尾「工业」
+  segments:
+  - c23.s03.p01
+  lines:
+  - 104
+  sample_sentence: 1933年，除了伦敦及其分布世界的工作室和办公室的现代家具任务之外，BBC还在其广播节目中开办了“设计与现代生活”的系列收音机谈话节目，这一谈话节目的主题很广泛
+  mentions: 1
+  status: candidate
+  figures: []
+- name: 主导时期
+  name_en: ''
+  names_in_text:
+  - 主导时期
+  type_hint: term
+  hint_by:
+  - 词尾「时期」
+  segments:
+  - c23.s04.p02
+  lines:
+  - 116
+  sample_sentence: 主导时期，即成功完成BBC室内设计的三位设计师麦格拉斯、科茨和希玛耶夫。
+  mentions: 1
+  status: candidate
+  figures: []
+- name: 乔治·卡沃丹
+  name_en: George Carwardine
+  names_in_text:
+  - 乔治·卡沃丹
+  - George Carwardine
+  type_hint: person
+  hint_by:
+  - 中文名+括号英文名
+  segments:
+  - c23.s05.p11
+  lines:
+  - 183
+  sample_sentence: 或许，在20世纪30年代，英国电器设计中最有影响力、其影响力也最持久的是乔治·卡沃丹（George Carwardine）所设计的安格泡灯（图23.08）。
+  mentions: 1
+  status: candidate
+  figures:
+  - 图23.08
+- name: 乔治·瓦尔·迈尔
+  name_en: George Val Myer
+  names_in_text:
+  - 乔治·瓦尔·迈尔
+  - George Val Myer
+  type_hint: person
+  hint_by:
+  - 中文名+括号英文名+生卒年1883—1959
+  segments:
+  - c23.s02.p07
+  lines:
+  - 96
+  sample_sentence: P.E.L. 早期最重要的订单来自英国广播公司的新总部大楼即广播大厦的设计。
+  mentions: 1
+  status: candidate
+  figures: []
+- name: 乔治·黑姆
+  name_en: George Him
+  names_in_text:
+  - 乔治·黑姆
+  - George Him
+  type_hint: person
+  hint_by:
+  - 中文名+括号英文名+生卒年1900—1982
+  segments:
+  - c23.s13.p08
+  lines:
+  - 412
+  sample_sentence: 1932年，考福尔开始与画家伦德·汉弗莱斯（Lund Humphries）建立了联系。
+  mentions: 1
+  status: candidate
+  figures: []
+- name: 乔纳森·伍德汉姆
+  name_en: Jonathan Woodham
+  names_in_text:
+  - 乔纳森·伍德汉姆
+  - Jonathan Woodham
+  type_hint: person
+  hint_by:
+  - 中文名+括号英文名
+  segments:
+  - c23.s15.p02
+  lines:
+  - 451
+  sample_sentence: 相关的书籍、书的章节和文章包括：詹姆斯·皮托（James Peto）和堂娜·拉芙黛（Donna Loveday）的《现代英国（1929—1939）》，展览目录《
+  mentions: 1
+  status: candidate
+  figures: []
+- name: 二十世纪团体
+  name_en: ''
+  names_in_text:
+  - 二十世纪团体
+  type_hint: term
+  hint_by:
+  - 引号内术语
+  segments:
+  - c23.s02.p07
+  lines:
+  - 96
+  sample_sentence: P.E.L. 早期最重要的订单来自英国广播公司的新总部大楼即广播大厦的设计。
+  mentions: 1
+  status: candidate
+  figures: []
+- name: 亚头像出版社
+  name_en: Shakespeare Head Press
+  names_in_text:
+  - 亚头像出版社
+  - Shakespeare Head Press
+  type_hint: person
+  hint_by:
+  - 中文名+括号英文名
+  segments:
+  - c23.s12.p02
+  lines:
+  - 343
+  sample_sentence: 与推进德国“新印刷术”的扬·奇肖尔德（Jan Tschichold）不一样的是，莫里森在此之前并不是一名印刷工人。
+  mentions: 1
+  status: candidate
+  figures: []
+- name: 亚里茨
+  name_en: ''
+  names_in_text:
+  - 亚里茨
+  type_hint: term
+  hint_by:
+  - 引号内术语
+  segments:
+  - c23.s05.p03
+  lines:
+  - 160
+  sample_sentence: 很多彩色瓷器是由苏西·库珀（Susie Cooper, 1902—1995）和克拉里斯·克利夫（Clarice Cliff, 1899—1972）进行设计的。
+  mentions: 1
+  status: candidate
+  figures: []
+- name: 亨利·福特
+  name_en: Henry Ford
+  names_in_text:
+  - 亨利·福特
+  - Henry Ford
+  type_hint: person
+  hint_by:
+  - 中文名+括号英文名
+  segments:
+  - c23.s07.p01
+  lines:
+  - 204
+  sample_sentence: 或许由于蒸汽机车是在英国发明的，火车交通也首先是从这里扩展开来，英国在汽车方面并没有多大兴趣，因而将汽车的最初发展交给了德国、法国和美国。
+  mentions: 1
+  status: candidate
+  figures: []
+- name: 亨利·贝克
+  name_en: Henry Beck
+  names_in_text:
+  - 亨利·贝克
+  - Henry Beck
+  type_hint: person
+  hint_by:
+  - 中文名+括号英文名+生卒年1903—1974
+  segments:
+  - c23.s01.p13
+  lines:
+  - 78
+  sample_sentence: 地铁管理系统最富有成就的标志性事件就是亨利·贝克（Henry Beck, 1903—1974）所设计的全新理念的地铁站示意图。
+  mentions: 1
+  status: candidate
+  figures: []
+- name: 休史密斯
+  name_en: Kenneth D. Shoesmith
+  names_in_text:
+  - 休史密斯
+  - Kenneth D. Shoesmith
+  type_hint: person
+  hint_by:
+  - 中文名+括号英文名+生卒年1890—1939
+  segments:
+  - c23.s00.p03
+  lines:
+  - 10
+  sample_sentence: 这些招贴中丰富多彩的表现形式，其实不比地铁系统广告缺乏表现力。
+  mentions: 1
+  status: candidate
+  figures: []
+- name: 传奇
+  name_en: ''
+  names_in_text:
+  - 传奇
+  type_hint: term
+  hint_by:
+  - 引号内术语
+  segments:
+  - c23.s05.p03
+  lines:
+  - 160
+  sample_sentence: 很多彩色瓷器是由苏西·库珀（Susie Cooper, 1902—1995）和克拉里斯·克利夫（Clarice Cliff, 1899—1972）进行设计的。
+  mentions: 1
+  status: candidate
+  figures: []
+- name: 传奇器
+  name_en: ''
+  names_in_text:
+  - 传奇器
+  type_hint: term
+  hint_by:
+  - 引号内术语
+  segments:
+  - c23.s05.p03
+  lines:
+  - 160
+  sample_sentence: 很多彩色瓷器是由苏西·库珀（Susie Cooper, 1902—1995）和克拉里斯·克利夫（Clarice Cliff, 1899—1972）进行设计的。
+  mentions: 1
+  status: candidate
+  figures: []
+- name: 传奇女孩
+  name_en: ''
+  names_in_text:
+  - 传奇女孩
+  type_hint: term
+  hint_by:
+  - 引号内术语
+  segments:
+  - c23.s05.p03
+  lines:
+  - 160
+  sample_sentence: 很多彩色瓷器是由苏西·库珀（Susie Cooper, 1902—1995）和克拉里斯·克利夫（Clarice Cliff, 1899—1972）进行设计的。
+  mentions: 1
+  status: candidate
+  figures: []
+- name: 传统时代
+  name_en: ''
+  names_in_text:
+  - 传统时代
+  type_hint: term
+  hint_by:
+  - 词尾「时代」
+  segments:
+  - c23.s01.p05
+  lines:
+  - 24
+  sample_sentence: 直到20世纪30年代早期，拉塞尔的公司慢慢转向设计现代书柜、书架和其他有着光洁线条和表面的室内家具。
+  mentions: 1
+  status: candidate
+  figures: []
+- name: 伦德·汉弗莱斯
+  name_en: Lund Humphries
+  names_in_text:
+  - 伦德·汉弗莱斯
+  - Lund Humphries
+  type_hint: person
+  hint_by:
+  - 中文名+括号英文名
+  segments:
+  - c23.s13.p08
+  lines:
+  - 412
+  sample_sentence: 1932年，考福尔开始与画家伦德·汉弗莱斯（Lund Humphries）建立了联系。
+  mentions: 1
+  status: candidate
+  figures: []
+- name: 伦敦克莱瑞芝酒店
+  name_en: Claridge's Hotel
+  names_in_text:
+  - 伦敦克莱瑞芝酒店
+  - Claridge's Hotel
+  type_hint: term
+  hint_by:
+  - 中文名+括号英文名
+  segments:
+  - c23.s05.p04
+  lines:
+  - 162
+  sample_sentence: 相比利用动力机建立新的设计形式，大多数地毯制造商则喜欢继续使用传统的设计形式，尽管冒着低价销售的危险。
+  mentions: 1
+  status: candidate
+  figures: []
+- name: 伦敦客运委员会
+  name_en: London Passenger Transport Board
+  names_in_text:
+  - 伦敦客运委员会
+  - London Passenger Transport Board
+  type_hint: person
+  hint_by:
+  - 中文名+括号英文名
+  segments:
+  - c23.s01.p11
+  lines:
+  - 74
+  sample_sentence: 皮克也一样关注地铁交通车的设计。
+  mentions: 1
+  status: candidate
+  figures: []
+- name: 伦敦男装呢绒商奥斯丁·雷德
+  name_en: Austin Reed
+  names_in_text:
+  - 伦敦男装呢绒商奥斯丁·雷德
+  - Austin Reed
+  type_hint: person
+  hint_by:
+  - 中文名+括号英文名
+  segments:
+  - c23.s13.p09
+  lines:
+  - 414
+  sample_sentence: 在整个20世纪二三十年代，考福尔与艾希莉是当时现代主义中的最多才多艺的平面设计师。
+  mentions: 1
+  status: candidate
+  figures: []
+- name: 伯灵顿·瑟弗
+  name_en: Burlington Zephyr
+  names_in_text:
+  - 伯灵顿·瑟弗
+  - Burlington Zephyr
+  type_hint: person
+  hint_by:
+  - 中文名+括号英文名
+  segments:
+  - c23.s08.p04
+  lines:
+  - 265
+  sample_sentence: 气动力学的启发，在一定意义上，伯灵顿·瑟弗（Burlington Zephyr）所设计的“飞行的汉堡包”（Fliegende Hamburger）被看成是美国第
+  mentions: 1
+  status: candidate
+  figures: []
+- name: 伯特霍尔德·沃尔普
+  name_en: Berthold Wolpe
+  names_in_text:
+  - 伯特霍尔德·沃尔普
+  - Berthold Wolpe
+  type_hint: person
+  hint_by:
+  - 中文名+括号英文名+生卒年1905—1989
+  segments:
+  - c23.s12.p13
+  lines:
+  - 374
+  sample_sentence: 尽管蒙纳公司随后继续复兴了几种古典字体，但在广告和相关目的的活动中，公司也会委托一些现代设计师去补充“Gill Sans”字体的使用，其中就有艾希莉·克劳福德（
+  mentions: 1
+  status: candidate
+  figures: []
+- name: 伯纳德·纽迪吉特
+  name_en: Bernard Newdigate
+  names_in_text:
+  - 伯纳德·纽迪吉特
+  - Bernard Newdigate
+  type_hint: person
+  hint_by:
+  - 中文名+括号英文名+生卒年1869—1944
+  segments:
+  - c23.s12.p02
+  lines:
+  - 343
+  sample_sentence: 与推进德国“新印刷术”的扬·奇肖尔德（Jan Tschichold）不一样的是，莫里森在此之前并不是一名印刷工人。
+  mentions: 1
+  status: candidate
+  figures: []
+- name: 低限度平面
+  name_en: ''
+  names_in_text:
+  - 低限度平面
+  type_hint: term
+  hint_by:
+  - 引号内术语
+  segments:
+  - c23.s03.p03
+  lines:
+  - 108
+  sample_sentence: 1933年，通过戈雷尔报告的努力，一些致力于设计推广的群体在伦敦的多兰大厅（Dorland Hall）举办了一场大型的英国工业艺术展览。
+  mentions: 1
+  status: candidate
+  figures: []
+- name: 你觉得壳牌可靠
+  name_en: ''
+  names_in_text:
+  - 你觉得壳牌可靠
+  type_hint: term
+  hint_by:
+  - 引号内术语
+  segments:
+  - c23.s07.p14
+  lines:
+  - 246
+  sample_sentence: 在“快速启动”这一系列设计中，壳牌公司的特点间接地与巨鹰、猫头鹰和水獭的品行联系在一起。
+  mentions: 1
+  status: candidate
+  figures: []
+- name: 佩妮·斯帕克
+  name_en: Penny Sparke
+  names_in_text:
+  - 佩妮·斯帕克
+  - Penny Sparke
+  type_hint: person
+  hint_by:
+  - 中文名+括号英文名
+  segments:
+  - c23.s15.p02
+  lines:
+  - 451
+  sample_sentence: 相关的书籍、书的章节和文章包括：詹姆斯·皮托（James Peto）和堂娜·拉芙黛（Donna Loveday）的《现代英国（1929—1939）》，展览目录《
+  mentions: 1
+  status: candidate
+  figures: []
+- name: 佩尔佩图阿
+  name_en: ''
+  names_in_text:
+  - 佩尔佩图阿
+  type_hint: term
+  hint_by:
+  - 引号内术语
+  segments:
+  - c23.s12.p08
+  lines:
+  - 360
+  sample_sentence: 吉尔设计的其他字体如“佩尔佩图阿”（Perpetua）（1929—1930）和“戈尔登可克瑞”（Golden Cockerel）（1929），这两种都更加倾向于
+  mentions: 1
+  status: candidate
+  figures: []
+- name: 俄里翁
+  name_en: Orion
+  names_in_text:
+  - 俄里翁
+  - Orion
+  type_hint: term
+  hint_by:
+  - 中文名+括号英文名
+  segments:
+  - c23.s09.p03
+  lines:
+  - 299
+  sample_sentence: 另外，有着现代室内设计风格的两艘轮船是“俄里翁（Orion）”和“奥卡德斯（Orcades）”，前者完成于1935年，比“玛丽女王”早一年，而后者是在1937年
+  mentions: 1
+  status: candidate
+  figures: []
+- name: 俄里翁（Orion）
+  name_en: ''
+  names_in_text:
+  - 俄里翁（Orion）
+  type_hint: term
+  hint_by:
+  - 引号内术语
+  segments:
+  - c23.s09.p03
+  lines:
+  - 299
+  sample_sentence: 另外，有着现代室内设计风格的两艘轮船是“俄里翁（Orion）”和“奥卡德斯（Orcades）”，前者完成于1935年，比“玛丽女王”早一年，而后者是在1937年
+  mentions: 1
+  status: candidate
+  figures: []
+- name: 保罗·福洛
+  name_en: Paul Follot
+  names_in_text:
+  - 保罗·福洛
+  - Paul Follot
+  type_hint: person
+  hint_by:
+  - 中文名+括号英文名+生卒年1877—1941
+  segments:
+  - c23.s02.p03
+  lines:
+  - 88
+  sample_sentence: 1928年，关于法国现代设计介绍到英国的更可靠证据与华林&吉洛公司（Waring&Gillow）有关。
+  mentions: 1
+  status: candidate
+  figures: []
+- name: 保罗·科林
+  name_en: Paul Colin
+  names_in_text:
+  - 保罗·科林
+  - Paul Colin
+  type_hint: person
+  hint_by:
+  - 中文名+括号英文名
+  segments:
+  - c23.s13.p10
+  lines:
+  - 416
+  sample_sentence: 在20世纪30年代中期，许多平面设计师从欧洲其他国家移民到英国，他们像本地设计师一样，开始广泛地使用现代主义的手法。
+  mentions: 1
+  status: candidate
+  figures: []
+- name: 保罗·纳什
+  name_en: Paul Nash
+  names_in_text:
+  - 保罗·纳什
+  - Paul Nash
+  type_hint: person
+  hint_by:
+  - 中文名+括号英文名+生卒年1889—1946
+  segments:
+  - c23.s01.p11
+  lines:
+  - 74
+  sample_sentence: 皮克也一样关注地铁交通车的设计。
+  mentions: 1
+  status: candidate
+  figures: []
+- name: 克利夫
+  name_en: Cliff
+  names_in_text:
+  - 克利夫
+  - Cliff
+  type_hint: term
+  hint_by:
+  - 中文名+括号英文名
+  segments:
+  - c23.s05.p03
+  lines:
+  - 160
+  sample_sentence: 很多彩色瓷器是由苏西·库珀（Susie Cooper, 1902—1995）和克拉里斯·克利夫（Clarice Cliff, 1899—1972）进行设计的。
+  mentions: 1
+  status: candidate
+  figures: []
+- name: 克劳福德
+  name_en: Crawford
+  names_in_text:
+  - 克劳福德
+  - Crawford
+  type_hint: term
+  hint_by:
+  - 中文名+括号英文名
+  segments:
+  - c23.s05.p05
+  lines:
+  - 164
+  sample_sentence: 艾希莉·哈文登（Ashley Havinden, 1903—1973）曾是克劳福德（Crawford）广告公司的艺术总监，他也设计现代地毯，就像建筑师塞吉·希玛
+  mentions: 1
+  status: candidate
+  figures: []
+- name: 克拉里斯·克利夫
+  name_en: Clarice Cliff
+  names_in_text:
+  - 克拉里斯·克利夫
+  - Clarice Cliff
+  type_hint: person
+  hint_by:
+  - 中文名+括号英文名+生卒年1899—1972
+  segments:
+  - c23.s05.p03
+  lines:
+  - 160
+  sample_sentence: 很多彩色瓷器是由苏西·库珀（Susie Cooper, 1902—1995）和克拉里斯·克利夫（Clarice Cliff, 1899—1972）进行设计的。
+  mentions: 1
+  status: candidate
+  figures: []
+- name: 克林·安德森
+  name_en: Colin Anderson
+  names_in_text:
+  - 克林·安德森
+  - Colin Anderson
+  type_hint: person
+  hint_by:
+  - 中文名+括号英文名
+  segments:
+  - c23.s09.p03
+  lines:
+  - 299
+  sample_sentence: 另外，有着现代室内设计风格的两艘轮船是“俄里翁（Orion）”和“奥卡德斯（Orcades）”，前者完成于1935年，比“玛丽女王”早一年，而后者是在1937年
+  mentions: 1
+  status: candidate
+  figures: []
+- name: 克莱斯勒汽车
+  name_en: Chrysler Motors
+  names_in_text:
+  - 克莱斯勒汽车
+  - Chrysler Motors
+  type_hint: person
+  hint_by:
+  - 中文名+括号英文名
+  segments:
+  - c23.s13.p05
+  lines:
+  - 395
+  sample_sentence: 同时，也有很多广告代理继续使用带有民间风味的插图，哈文登画了一幅现代艺术、设计和摄影的意象图，他抽象地描绘了克莱斯勒汽车（Chrysler Motors），而克
+  mentions: 1
+  status: candidate
+  figures: []
+- name: 全新时代
+  name_en: ''
+  names_in_text:
+  - 全新时代
+  type_hint: term
+  hint_by:
+  - 词尾「时代」
+  segments:
+  - c23.s02.p09
+  lines:
+  - 100
+  sample_sentence: 麦格拉斯、希玛耶夫和科茨也为工作室和办公室设计家具、住宅电话、信号灯、麦克风架和指引标志。
+  mentions: 1
+  status: candidate
+  figures: []
+- name: 公司聘请奥古斯托
+  name_en: Augusto
+  names_in_text:
+  - 公司聘请奥古斯托
+  - Augusto
+  type_hint: term
+  hint_by:
+  - 中文名+括号英文名
+  segments:
+  - c23.s07.p03
+  lines:
+  - 208
+  sample_sentence: 有着精致的车身制造和配饰设计，劳斯莱斯和宾利都是典型的有钱人享受的汽车。
+  mentions: 1
+  status: candidate
+  figures: []
+- name: 兰现代主义建筑师布莱恩·罗克
+  name_en: Brian O'Rorke
+  names_in_text:
+  - 兰现代主义建筑师布莱恩·罗克
+  - Brian O'Rorke
+  type_hint: person
+  hint_by:
+  - 中文名+括号英文名+生卒年1901—1974
+  segments:
+  - c23.s09.p03
+  lines:
+  - 299
+  sample_sentence: 另外，有着现代室内设计风格的两艘轮船是“俄里翁（Orion）”和“奥卡德斯（Orcades）”，前者完成于1935年，比“玛丽女王”早一年，而后者是在1937年
+  mentions: 1
+  status: candidate
+  figures: []
+- name: 内文森
+  name_en: C.R.W.Nevinson
+  names_in_text:
+  - 内文森
+  - C.R.W.Nevinson
+  type_hint: person
+  hint_by:
+  - 中文名+括号英文名+生卒年1889—1946
+  segments:
+  - c23.s01.p08
+  lines:
+  - 49
+  sample_sentence: 他的主要策略是对目的地这一意象的重视，比如动物园、剧场、公园、音乐厅、周边乡村和一些特别的诸如奥林匹亚汽车展和英国工业展之类的重要事件。
+  mentions: 1
+  status: candidate
+  figures: []
+- name: 农萨奇出版社
+  name_en: Nonesuch Press
+  names_in_text:
+  - 农萨奇出版社
+  - Nonesuch Press
+  type_hint: person
+  hint_by:
+  - 中文名+括号英文名
+  segments:
+  - c23.s12.p02
+  lines:
+  - 343
+  sample_sentence: 与推进德国“新印刷术”的扬·奇肖尔德（Jan Tschichold）不一样的是，莫里森在此之前并不是一名印刷工人。
+  mentions: 1
+  status: candidate
+  figures: []
+- name: 凡奈莎·贝尔
+  name_en: Vanessa Bell
+  names_in_text:
+  - 凡奈莎·贝尔
+  - Vanessa Bell
+  type_hint: person
+  hint_by:
+  - 中文名+括号英文名+生卒年1879—1961
+  segments:
+  - c23.s05.p03
+  lines:
+  - 160
+  sample_sentence: 很多彩色瓷器是由苏西·库珀（Susie Cooper, 1902—1995）和克拉里斯·克利夫（Clarice Cliff, 1899—1972）进行设计的。
+  mentions: 1
+  status: candidate
+  figures: []
+- name: 凯文·戴维斯
+  name_en: Kevin Davies
+  names_in_text:
+  - 凯文·戴维斯
+  - Kevin Davies
+  type_hint: person
+  hint_by:
+  - 中文名+括号英文名
+  segments:
+  - c23.s15.p07
+  lines:
+  - 461
+  sample_sentence: 一些介绍制造与销售现代家具公司的著作与文章有：芭芭拉·蒂尔森（Barbara Tilson）的《家具计划1932—1938：关联德国》，该文收在《设计史杂志》，
+  mentions: 1
+  status: candidate
+  figures: []
+- name: 出版商巴兹尔·布莱克维尔
+  name_en: Basil Blackwell
+  names_in_text:
+  - 出版商巴兹尔·布莱克维尔
+  - Basil Blackwell
+  type_hint: person
+  hint_by:
+  - 中文名+括号英文名
+  segments:
+  - c23.s12.p02
+  lines:
+  - 343
+  sample_sentence: 与推进德国“新印刷术”的扬·奇肖尔德（Jan Tschichold）不一样的是，莫里森在此之前并不是一名印刷工人。
+  mentions: 1
+  status: candidate
+  figures: []
+- name: 到诸如塞吉·希玛耶夫
+  name_en: Serge Chermayeff
+  names_in_text:
+  - 到诸如塞吉·希玛耶夫
+  - Serge Chermayeff
+  type_hint: person
+  hint_by:
+  - 中文名+括号英文名
+  segments:
+  - c23.s03.p03
+  lines:
+  - 108
+  sample_sentence: 1933年，通过戈雷尔报告的努力，一些致力于设计推广的群体在伦敦的多兰大厅（Dorland Hall）举办了一场大型的英国工业艺术展览。
+  mentions: 1
+  status: candidate
+  figures: []
+- name: 前教学老师克里斯汀·戴尔
+  name_en: Christian Dell
+  names_in_text:
+  - 前教学老师克里斯汀·戴尔
+  - Christian Dell
+  type_hint: person
+  hint_by:
+  - 中文名+括号英文名
+  segments:
+  - c23.s05.p11
+  lines:
+  - 183
+  sample_sentence: 或许，在20世纪30年代，英国电器设计中最有影响力、其影响力也最持久的是乔治·卡沃丹（George Carwardine）所设计的安格泡灯（图23.08）。
+  mentions: 1
+  status: candidate
+  figures: []
+- name: 加冕礼
+  name_en: Coronation Scot
+  names_in_text:
+  - 加冕礼
+  - Coronation Scot
+  type_hint: person
+  hint_by:
+  - 中文名+括号英文名
+  segments:
+  - c23.s08.p04
+  lines:
+  - 265
+  sample_sentence: 气动力学的启发，在一定意义上，伯灵顿·瑟弗（Burlington Zephyr）所设计的“飞行的汉堡包”（Fliegende Hamburger）被看成是美国第
+  mentions: 1
+  status: candidate
+  figures: []
+- name: 动力
+  name_en: ''
+  names_in_text:
+  - 动力
+  type_hint: term
+  hint_by:
+  - 引号内术语
+  segments:
+  - c23.s01.p08
+  lines:
+  - 49
+  sample_sentence: 他的主要策略是对目的地这一意象的重视，比如动物园、剧场、公园、音乐厅、周边乡村和一些特别的诸如奥林匹亚汽车展和英国工业展之类的重要事件。
+  mentions: 1
+  status: candidate
+  figures: []
+- name: 勒·柯布西耶
+  name_en: Le Corbusier
+  names_in_text:
+  - 勒·柯布西耶
+  - Le Corbusier
+  type_hint: person
+  hint_by:
+  - 中文名+括号英文名
+  segments:
+  - c23.s04.p02
+  lines:
+  - 116
+  sample_sentence: 主导时期，即成功完成BBC室内设计的三位设计师麦格拉斯、科茨和希玛耶夫。
+  mentions: 1
+  status: candidate
+  figures: []
+- name: 包括凯特·贝恩斯
+  name_en: Kate Baynes
+  names_in_text:
+  - 包括凯特·贝恩斯
+  - Kate Baynes
+  type_hint: person
+  hint_by:
+  - 中文名+括号英文名
+  segments:
+  - c23.s15.p05
+  lines:
+  - 457
+  sample_sentence: 设计委员会出版了一系列很好的关于英国重要设计师的小传记。
+  mentions: 1
+  status: candidate
+  figures: []
+- name: 包括工业
+  name_en: ''
+  names_in_text:
+  - 包括工业
+  type_hint: procedure
+  hint_by:
+  - 词尾「工业」
+  segments:
+  - c23.s05.p17
+  lines:
+  - 198
+  sample_sentence: 格劳克、卡林顿、里德和佩夫斯纳四人的作 品并没有说服英国大众接受现代设计的原则，但他们在“优秀设计”公共话语的拓展方面有着一定贡献，“优秀设计”同样也被BBC的
+  mentions: 1
+  status: candidate
+  figures: []
+- name: 南方铁路公司
+  name_en: Southern Railways
+  names_in_text:
+  - 南方铁路公司
+  - Southern Railways
+  type_hint: person
+  hint_by:
+  - 中文名+括号英文名
+  segments:
+  - c23.s08.p09
+  lines:
+  - 283
+  sample_sentence: 伦敦、英格兰中部和苏格兰铁路部门的少量 现代招贴是委托法国艺术家 A. M. 卡桑尔德设计的，卡桑尔德则是这家公司主导设计哲学的一个例外，不过他对公司广告的整体
+  mentions: 1
+  status: candidate
+  figures: []
+- name: 厂效仿亨利·福特
+  name_en: Henry Ford
+  names_in_text:
+  - 厂效仿亨利·福特
+  - Henry Ford
+  type_hint: person
+  hint_by:
+  - 中文名+括号英文名
+  segments:
+  - c23.s07.p05
+  lines:
+  - 212
+  sample_sentence: 在小汽车市场，最初与福特汽车进行竞争的两个公司是莫里斯和奥斯丁。
+  mentions: 1
+  status: candidate
+  figures: []
+- name: 反工业
+  name_en: ''
+  names_in_text:
+  - 反工业
+  type_hint: procedure
+  hint_by:
+  - 词尾「工业」
+  segments:
+  - c23.s15.p02
+  lines:
+  - 451
+  sample_sentence: 相关的书籍、书的章节和文章包括：詹姆斯·皮托（James Peto）和堂娜·拉芙黛（Donna Loveday）的《现代英国（1929—1939）》，展览目录《
+  mentions: 1
+  status: candidate
+  figures: []
+- name: 吉尔·塞登
+  name_en: Jill Seddon
+  names_in_text:
+  - 吉尔·塞登
+  - Jill Seddon
+  type_hint: person
+  hint_by:
+  - 中文名+括号英文名
+  segments:
+  - c23.s15.p05
+  lines:
+  - 457
+  sample_sentence: 设计委员会出版了一系列很好的关于英国重要设计师的小传记。
+  mentions: 1
+  status: candidate
+  figures: []
+- name: 吉尼斯黑啤带给你力量
+  name_en: ''
+  names_in_text:
+  - 吉尼斯黑啤带给你力量
+  type_hint: term
+  hint_by:
+  - 引号内术语
+  segments:
+  - c23.s13.p15
+  lines:
+  - 441
+  sample_sentence: 理商 S. H. 班森所聘用的艺术家，他设计了许多幽默的形式，有名的主题包括“吉尼斯黑啤酒的美好一天”“吉尼斯黑啤酒，我的天使”和“吉尼斯黑啤带给你力量”。
+  mentions: 1
+  status: candidate
+  figures: []
+- name: 吉莉安·内勒
+  name_en: Gillian Naylor
+  names_in_text:
+  - 吉莉安·内勒
+  - Gillian Naylor
+  type_hint: person
+  hint_by:
+  - 中文名+括号英文名
+  segments:
+  - c23.s15.p06
+  lines:
+  - 459
+  sample_sentence: 在书和文章中对英国现代主义方面进行思考的，有朱利安·侯德（Julian Holder）的《“日常生活的设计”：英国现代主义的提升（1912—1944）》，该文收
+  mentions: 1
+  status: candidate
+  figures: []
+- name: 吉莱纳·伍德
+  name_en: Ghislaine Wood
+  names_in_text:
+  - 吉莱纳·伍德
+  - Ghislaine Wood
+  type_hint: person
+  hint_by:
+  - 中文名+括号英文名
+  segments:
+  - c23.s15.p06
+  lines:
+  - 459
+  sample_sentence: 在书和文章中对英国现代主义方面进行思考的，有朱利安·侯德（Julian Holder）的《“日常生活的设计”：英国现代主义的提升（1912—1944）》，该文收
+  mentions: 1
+  status: candidate
+  figures: []
+- name: 名叫弗弄
+  name_en: Vernon's
+  names_in_text:
+  - 名叫弗弄
+  - Vernon's
+  type_hint: term
+  hint_by:
+  - 中文名+括号英文名
+  segments:
+  - c23.s13.p11
+  lines:
+  - 426
+  sample_sentence: 1933年，史蒂芬·塔伦茨在邮政总局担任公关经理，而1933年帝国营销管理局（Empire Marketing Board）停止了运营。
+  mentions: 1
+  status: candidate
+  figures: []
+- name: 告业正处繁荣时期
+  name_en: ''
+  names_in_text:
+  - 告业正处繁荣时期
+  type_hint: term
+  hint_by:
+  - 词尾「时期」
+  segments:
+  - c23.s13.p01
+  lines:
+  - 380
+  sample_sentence: 20世纪二三十年代，英国广告业正处繁荣时期。
+  mentions: 1
+  status: candidate
+  figures: []
+- name: 唐纳德
+  name_en: Donald Brothers
+  names_in_text:
+  - 唐纳德
+  - Donald Brothers
+  type_hint: person
+  hint_by:
+  - 中文名+括号英文名
+  segments:
+  - c23.s04.p08
+  lines:
+  - 128
+  sample_sentence: 1932年，塞吉·希玛耶夫成立了普兰有限责任公司，在其比较短的生存时间中，这家公司后来成为英国一家现代家具的最大零售商。
+  mentions: 1
+  status: candidate
+  figures: []
+- name: 唐纳德·吉尔
+  name_en: MacDonald Gill
+  names_in_text:
+  - 唐纳德·吉尔
+  - MacDonald Gill
+  type_hint: person
+  hint_by:
+  - 中文名+括号英文名+生卒年1884—1957
+  segments:
+  - c23.s00.p03
+  lines:
+  - 10
+  sample_sentence: 这些招贴中丰富多彩的表现形式，其实不比地铁系统广告缺乏表现力。
+  mentions: 1
+  status: candidate
+  figures: []
+- name: 商皮尔金顿兄弟公司
+  name_en: Pilkington Brothers
+  names_in_text:
+  - 商皮尔金顿兄弟公司
+  - Pilkington Brothers
+  type_hint: person
+  hint_by:
+  - 中文名+括号英文名
+  segments:
+  - c23.s03.p03
+  lines:
+  - 108
+  sample_sentence: 1933年，通过戈雷尔报告的努力，一些致力于设计推广的群体在伦敦的多兰大厅（Dorland Hall）举办了一场大型的英国工业艺术展览。
+  mentions: 1
+  status: candidate
+  figures: []
+- name: 商赫利俄斯
+  name_en: Helios
+  names_in_text:
+  - 商赫利俄斯
+  - Helios
+  type_hint: term
+  hint_by:
+  - 中文名+括号英文名
+  segments:
+  - c23.s05.p07
+  lines:
+  - 168
+  sample_sentence: 当时，威尔顿皇家地毯厂和爱丁堡纺织厂是最有名的工厂，这两家工厂可以生产有着抽象设计的多节地毯。
+  mentions: 1
+  status: candidate
+  figures: []
+- name: 善变
+  name_en: ''
+  names_in_text:
+  - 善变
+  type_hint: term
+  hint_by:
+  - 引号内术语
+  segments:
+  - c23.s05.p03
+  lines:
+  - 160
+  sample_sentence: 很多彩色瓷器是由苏西·库珀（Susie Cooper, 1902—1995）和克拉里斯·克利夫（Clarice Cliff, 1899—1972）进行设计的。
+  mentions: 1
+  status: candidate
+  figures: []
+- name: 图画家亚历山大·阿雷克塞耶夫
+  name_en: Alexander Alexeieff
+  names_in_text:
+  - 图画家亚历山大·阿雷克塞耶夫
+  - Alexander Alexeieff
+  type_hint: person
+  hint_by:
+  - 中文名+括号英文名+生卒年1901—1982
+  segments:
+  - c23.s08.p06
+  lines:
+  - 269
+  sample_sentence: 伦敦与东北地区铁路公司中许多艺术家之前都曾为伦敦地铁做过招贴设计。
+  mentions: 1
+  status: candidate
+  figures: []
+- name: 坦噶尼喀
+  name_en: Tanganyika
+  names_in_text:
+  - 坦噶尼喀
+  - Tanganyika
+  type_hint: term
+  hint_by:
+  - 中文名+括号英文名
+  segments:
+  - c23.s00.p04
+  lines:
+  - 12
+  sample_sentence: 营销管理局海报营销的潜在战略是“互补经济”的表现形式，“互补经济”意味着殖民地在原材料方面的供给，于是在插图中表现的是殖民地领土将自身的原材料送到英国以换取工业
+  mentions: 1
+  status: candidate
+  figures: []
+- name: 埃里克·吉尔
+  name_en: Eric Gill
+  names_in_text:
+  - 埃里克·吉尔
+  - Eric Gill
+  type_hint: person
+  hint_by:
+  - 中文名+括号英文名
+  segments:
+  - c23.s08.p07
+  lines:
+  - 271
+  sample_sentence: 珀维斯设计的人物与德国路德维希·霍尔维恩（Ludwig Hohlwein）的海报有密切关系，但霍尔维恩早已经不再使用单调的色彩，而是在其人物上增加了更多表现形式
+  mentions: 1
+  status: candidate
+  figures:
+  - 图23.16
+- name: 埃里克·隆贝尔
+  name_en: Eric Lombers
+  names_in_text:
+  - 埃里克·隆贝尔
+  - Eric Lombers
+  type_hint: person
+  hint_by:
+  - 中文名+括号英文名+生卒年1914—1978
+  segments:
+  - c23.s13.p10
+  lines:
+  - 416
+  sample_sentence: 在20世纪30年代中期，许多平面设计师从欧洲其他国家移民到英国，他们像本地设计师一样，开始广泛地使用现代主义的手法。
+  mentions: 1
+  status: candidate
+  figures: []
+- name: 基思·莫里
+  name_en: Keith Murray
+  names_in_text:
+  - 基思·莫里
+  - Keith Murray
+  type_hint: person
+  hint_by:
+  - 中文名+括号英文名+生卒年1892—1981
+  segments:
+  - c23.s05.p01
+  lines:
+  - 148
+  sample_sentence: 与家具产业一样，陶瓷、玻璃、银器和纺织之类的厂家也接受了现代运动中几何形式，而还有一些拥护现代主义的厂家倾向于法国现代设计 风格。
+  mentions: 1
+  status: candidate
+  figures:
+  - 图23.06
+- name: 堂娜·拉芙黛
+  name_en: Donna Loveday
+  names_in_text:
+  - 堂娜·拉芙黛
+  - Donna Loveday
+  type_hint: person
+  hint_by:
+  - 中文名+括号英文名
+  segments:
+  - c23.s15.p02
+  lines:
+  - 451
+  sample_sentence: 相关的书籍、书的章节和文章包括：詹姆斯·皮托（James Peto）和堂娜·拉芙黛（Donna Loveday）的《现代英国（1929—1939）》，展览目录《
+  mentions: 1
+  status: candidate
+  figures: []
+- name: 塞吉·希玛耶夫
+  name_en: Serge Chermayeff
+  names_in_text:
+  - 塞吉·希玛耶夫
+  - Serge Chermayeff
+  type_hint: person
+  hint_by:
+  - 中文名+括号英文名
+  segments:
+  - c23.s05.p15
+  lines:
+  - 194
+  sample_sentence: 诗人与艺术评论家赫伯特·里德（1893—1968）是机器美学最热情的支持者。
+  mentions: 1
+  status: candidate
+  figures: []
+- name: 墨菲收音机公司
+  name_en: Murphy Radio Ltd
+  names_in_text:
+  - 墨菲收音机公司
+  - Murphy Radio Ltd
+  type_hint: person
+  hint_by:
+  - 中文名+括号英文名
+  segments:
+  - c23.s01.p06
+  lines:
+  - 37
+  sample_sentence: 戈登拉塞尔公司中最有名的设计是木质收音机盒，这是1930年戈登的哥哥R.D.拉塞尔（1903—1981）为墨菲收音机公司（Murphy Radio Ltd）所做
+  mentions: 1
+  status: candidate
+  figures: []
+- name: 壳牌
+  name_en: ''
+  names_in_text:
+  - 壳牌
+  type_hint: term
+  hint_by:
+  - 引号内术语
+  segments:
+  - c23.s07.p14
+  lines:
+  - 246
+  sample_sentence: 在“快速启动”这一系列设计中，壳牌公司的特点间接地与巨鹰、猫头鹰和水獭的品行联系在一起。
+  mentions: 1
+  status: candidate
+  figures: []
+- name: 壳牌公司
+  name_en: Shell Mex
+  names_in_text:
+  - 壳牌公司
+  - Shell Mex
+  type_hint: person
+  hint_by:
+  - 中文名+括号英文名
+  segments:
+  - c23.s07.p11
+  lines:
+  - 231
+  sample_sentence: 到1938年，一些国家控制了所有品牌汽油的销售、质量与油价。
+  mentions: 1
+  status: candidate
+  figures: []
+- name: 夏洛特·本顿
+  name_en: Charlotte Benton
+  names_in_text:
+  - 夏洛特·本顿
+  - Charlotte Benton
+  type_hint: person
+  hint_by:
+  - 中文名+括号英文名
+  segments:
+  - c23.s15.p06
+  lines:
+  - 459
+  sample_sentence: 在书和文章中对英国现代主义方面进行思考的，有朱利安·侯德（Julian Holder）的《“日常生活的设计”：英国现代主义的提升（1912—1944）》，该文收
+  mentions: 1
+  status: candidate
+  figures: []
+- name: 夏洛特·贝里安
+  name_en: Charlotte Perriand
+  names_in_text:
+  - 夏洛特·贝里安
+  - Charlotte Perriand
+  type_hint: person
+  hint_by:
+  - 中文名+括号英文名
+  segments:
+  - c23.s04.p02
+  lines:
+  - 116
+  sample_sentence: 主导时期，即成功完成BBC室内设计的三位设计师麦格拉斯、科茨和希玛耶夫。
+  mentions: 1
+  status: candidate
+  figures: []
+- name: 多兰
+  name_en: Dorland Hall
+  names_in_text:
+  - 多兰
+  - Dorland Hall
+  type_hint: person
+  hint_by:
+  - 中文名+括号英文名
+  segments:
+  - c23.s04.p03
+  lines:
+  - 118
+  sample_sentence: 1933年，普里查德和威尔斯·科茨成立了一个建筑公司，很快这个公司改名为“Isokon股份有限公司”，公司的目标是设计标准化房间的原型，这一雄心壮志很快被纳入公
+  mentions: 1
+  status: candidate
+  figures: []
+- name: 多兰大厅
+  name_en: Dorland Hall
+  names_in_text:
+  - 多兰大厅
+  - Dorland Hall
+  type_hint: person
+  hint_by:
+  - 中文名+括号英文名
+  segments:
+  - c23.s03.p03
+  lines:
+  - 108
+  sample_sentence: 1933年，通过戈雷尔报告的努力，一些致力于设计推广的群体在伦敦的多兰大厅（Dorland Hall）举办了一场大型的英国工业艺术展览。
+  mentions: 1
+  status: candidate
+  figures: []
+- name: 多兰大厅展
+  name_en: Dorland Hall Exhibition
+  names_in_text:
+  - 多兰大厅展
+  - Dorland Hall Exhibition
+  type_hint: person
+  hint_by:
+  - 中文名+括号英文名
+  segments:
+  - c23.s03.p04
+  lines:
+  - 110
+  sample_sentence: 1933 年的多兰大厅展（Dorland Hall Exhibition）和两年之后的柏林顿宫展（Burlington House），它们在很大程度上传播了关于
+  mentions: 1
+  status: candidate
+  figures: []
+- name: 多萝西·伯勒斯
+  name_en: DorothyBurroughes
+  names_in_text:
+  - 多萝西·伯勒斯
+  - DorothyBurroughes
+  type_hint: person
+  hint_by:
+  - 中文名+括号英文名+生卒年1895—1963
+  segments:
+  - c23.s01.p08
+  lines:
+  - 49
+  sample_sentence: 他的主要策略是对目的地这一意象的重视，比如动物园、剧场、公园、音乐厅、周边乡村和一些特别的诸如奥林匹亚汽车展和英国工业展之类的重要事件。
+  mentions: 1
+  status: candidate
+  figures: []
+- name: 大卫·梅雷迪斯
+  name_en: David Meredith
+  names_in_text:
+  - 大卫·梅雷迪斯
+  - David Meredith
+  type_hint: person
+  hint_by:
+  - 中文名+括号英文名
+  segments:
+  - c23.s15.p04
+  lines:
+  - 455
+  sample_sentence: 斯蒂芬·康斯坦丁（Stephen Constantine）在其文章中讨论了帝国营销管理局，即《购买与建设：帝国营销管理局的广告招贴》，还有大卫·梅雷迪斯（Dav
+  mentions: 1
+  status: candidate
+  figures: []
+- name: 大卫·耶利米
+  name_en: David Jeremiah
+  names_in_text:
+  - 大卫·耶利米
+  - David Jeremiah
+  type_hint: person
+  hint_by:
+  - 中文名+括号英文名
+  segments:
+  - c23.s15.p07
+  lines:
+  - 461
+  sample_sentence: 一些介绍制造与销售现代家具公司的著作与文章有：芭芭拉·蒂尔森（Barbara Tilson）的《家具计划1932—1938：关联德国》，该文收在《设计史杂志》，
+  mentions: 1
+  status: candidate
+  figures: []
+- name: 大西部
+  name_en: Great Western
+  names_in_text:
+  - 大西部
+  - Great Western
+  type_hint: person
+  hint_by:
+  - 中文名+括号英文名
+  segments:
+  - c23.s08.p09
+  lines:
+  - 283
+  sample_sentence: 伦敦、英格兰中部和苏格兰铁路部门的少量 现代招贴是委托法国艺术家 A. M. 卡桑尔德设计的，卡桑尔德则是这家公司主导设计哲学的一个例外，不过他对公司广告的整体
+  mentions: 1
+  status: candidate
+  figures: []
+- name: 大部分地区
+  name_en: ''
+  names_in_text:
+  - 大部分地区
+  type_hint: place
+  hint_by:
+  - 地名后缀「地区」
+  segments:
+  - c23.s08.p05
+  lines:
+  - 267
+  sample_sentence: 伦敦与东北地区铁路公司的铁路线遍布英国的大部分地区，从伦敦到英格兰东北部以及苏格兰。
+  mentions: 1
+  status: candidate
+  figures: []
+- name: 天使
+  name_en: ''
+  names_in_text:
+  - 天使
+  type_hint: term
+  hint_by:
+  - 引号内术语
+  segments:
+  - c23.s13.p15
+  lines:
+  - 441
+  sample_sentence: 理商 S. H. 班森所聘用的艺术家，他设计了许多幽默的形式，有名的主题包括“吉尼斯黑啤酒的美好一天”“吉尼斯黑啤酒，我的天使”和“吉尼斯黑啤带给你力量”。
+  mentions: 1
+  status: candidate
+  figures: []
+- name: 太平洋号
+  name_en: ''
+  names_in_text:
+  - 太平洋号
+  type_hint: term
+  hint_by:
+  - 引号内术语
+  segments:
+  - c23.s08.p02
+  lines:
+  - 252
+  sample_sentence: 雷斯利将其注意力集中在设计大而宽敞的旅客机车，1922年，新的机车系列发布了，即我们熟知的“太平洋号”。
+  mentions: 1
+  status: candidate
+  figures: []
+- name: 奈吉尔格·雷斯利
+  name_en: Nigel Gresley
+  names_in_text:
+  - 奈吉尔格·雷斯利
+  - Nigel Gresley
+  type_hint: person
+  hint_by:
+  - 中文名+括号英文名+生卒年1876—1941
+  segments:
+  - c23.s08.p01
+  lines:
+  - 250
+  sample_sentence: 1921年，铁路法实施之后，英国相当多的铁路建设主要由以下四个公司进行管理：伦敦、英格兰中部和苏格兰铁路公司（LMS）、伦敦与东北地区铁路公司（LNER）、大西
+  mentions: 1
+  status: candidate
+  figures:
+  - 图23.11
+- name: 奥利弗·希尔
+  name_en: Oliver Hill
+  names_in_text:
+  - 奥利弗·希尔
+  - Oliver Hill
+  type_hint: person
+  hint_by:
+  - 中文名+括号英文名+生卒年1887—1968
+  segments:
+  - c23.s03.p03
+  lines:
+  - 108
+  sample_sentence: 1933年，通过戈雷尔报告的努力，一些致力于设计推广的群体在伦敦的多兰大厅（Dorland Hall）举办了一场大型的英国工业艺术展览。
+  mentions: 1
+  status: candidate
+  figures: []
+- name: 奥利弗·格林
+  name_en: Oliver Green
+  names_in_text:
+  - 奥利弗·格林
+  - Oliver Green
+  type_hint: person
+  hint_by:
+  - 中文名+括号英文名
+  segments:
+  - c23.s15.p04
+  lines:
+  - 455
+  sample_sentence: 斯蒂芬·康斯坦丁（Stephen Constantine）在其文章中讨论了帝国营销管理局，即《购买与建设：帝国营销管理局的广告招贴》，还有大卫·梅雷迪斯（Dav
+  mentions: 1
+  status: candidate
+  figures: []
+- name: 奥利弗·西蒙
+  name_en: Oliver Simon
+  names_in_text:
+  - 奥利弗·西蒙
+  - Oliver Simon
+  type_hint: person
+  hint_by:
+  - 中文名+括号英文名+生卒年1895—1956
+  segments:
+  - c23.s12.p02
+  lines:
+  - 343
+  sample_sentence: 与推进德国“新印刷术”的扬·奇肖尔德（Jan Tschichold）不一样的是，莫里森在此之前并不是一名印刷工人。
+  mentions: 1
+  status: candidate
+  figures: []
+- name: 奥卡德斯
+  name_en: Orcades
+  names_in_text:
+  - 奥卡德斯
+  - Orcades
+  type_hint: term
+  hint_by:
+  - 中文名+括号英文名
+  segments:
+  - c23.s09.p03
+  lines:
+  - 299
+  sample_sentence: 另外，有着现代室内设计风格的两艘轮船是“俄里翁（Orion）”和“奥卡德斯（Orcades）”，前者完成于1935年，比“玛丽女王”早一年，而后者是在1937年
+  mentions: 1
+  status: candidate
+  figures: []
+- name: 奥图·纽拉特
+  name_en: Otto Neurath
+  names_in_text:
+  - 奥图·纽拉特
+  - Otto Neurath
+  type_hint: person
+  hint_by:
+  - 中文名+括号英文名
+  segments:
+  - c23.s10.p06
+  lines:
+  - 323
+  sample_sentence: 埃德加·安斯沃思（Edgar Ainsworth）是一名画家和商业艺术家，他也曾在壳牌公司工作过。
+  mentions: 1
+  status: candidate
+  figures: []
+- name: 奥托·林迪希
+  name_en: Otto Lindig
+  names_in_text:
+  - 奥托·林迪希
+  - Otto Lindig
+  type_hint: person
+  hint_by:
+  - 中文名+括号英文名
+  segments:
+  - c23.s05.p15
+  lines:
+  - 194
+  sample_sentence: 诗人与艺术评论家赫伯特·里德（1893—1968）是机器美学最热情的支持者。
+  mentions: 1
+  status: candidate
+  figures: []
+- name: 好商佳
+  name_en: ''
+  names_in_text:
+  - 好商佳
+  type_hint: term
+  hint_by:
+  - 引号内术语
+  segments:
+  - c23.s02.p03
+  lines:
+  - 88
+  sample_sentence: 1928年，关于法国现代设计介绍到英国的更可靠证据与华林&吉洛公司（Waring&Gillow）有关。
+  mentions: 1
+  status: candidate
+  figures: []
+- name: 如克里斯多佛·德雷瑟
+  name_en: Christopher Dresser
+  names_in_text:
+  - 如克里斯多佛·德雷瑟
+  - Christopher Dresser
+  type_hint: person
+  hint_by:
+  - 中文名+括号英文名
+  segments:
+  - c23.s01.p01
+  lines:
+  - 16
+  sample_sentence: 在《英格兰工业设计探索》这本书的最后章节里，也就是在这本1937年出版的研究册子里，尼古拉·佩夫斯纳（1902—1983）总结了他关于英国设计与制造业两年的研究
+  mentions: 1
+  status: candidate
+  figures: []
+- name: 如施本·卡特卡罗
+  name_en: Sherban Cantacazuno
+  names_in_text:
+  - 如施本·卡特卡罗
+  - Sherban Cantacazuno
+  type_hint: person
+  hint_by:
+  - 中文名+括号英文名
+  segments:
+  - c23.s15.p05
+  lines:
+  - 457
+  sample_sentence: 设计委员会出版了一系列很好的关于英国重要设计师的小传记。
+  mentions: 1
+  status: candidate
+  figures: []
+- name: 如米斯·凡·德·罗
+  name_en: Mies van der Rohe
+  names_in_text:
+  - 如米斯·凡·德·罗
+  - Mies van der Rohe
+  type_hint: person
+  hint_by:
+  - 中文名+括号英文名
+  segments:
+  - c23.s05.p15
+  lines:
+  - 194
+  sample_sentence: 诗人与艺术评论家赫伯特·里德（1893—1968）是机器美学最热情的支持者。
+  mentions: 1
+  status: candidate
+  figures: []
+- name: 如约翰·哈索尔
+  name_en: John Hassall
+  names_in_text:
+  - 如约翰·哈索尔
+  - John Hassall
+  type_hint: person
+  hint_by:
+  - 中文名+括号英文名
+  segments:
+  - c23.s13.p12
+  lines:
+  - 428
+  sample_sentence: 相比而言，英国商业艺术家中大多数都首先认为自己是画家或者插画师，而不是设计师。
+  mentions: 1
+  status: candidate
+  figures: []
+- name: 如美国人克莉丝汀·弗雷德里克
+  name_en: Christine Frederick
+  names_in_text:
+  - 如美国人克莉丝汀·弗雷德里克
+  - Christine Frederick
+  type_hint: person
+  hint_by:
+  - 中文名+括号英文名
+  segments:
+  - c23.s05.p12
+  lines:
+  - 188
+  sample_sentence: 在20世纪二三十年代，熨斗、灯具和收音机的新式设计是电器市场扩张的一个原因。
+  mentions: 1
+  status: candidate
+  figures: []
+- name: 如马里恩·多恩
+  name_en: Marion Dorn
+  names_in_text:
+  - 如马里恩·多恩
+  - Marion Dorn
+  type_hint: person
+  hint_by:
+  - 中文名+括号英文名+生卒年1896—1964
+  segments:
+  - c23.s01.p11
+  lines:
+  - 74
+  sample_sentence: 皮克也一样关注地铁交通车的设计。
+  mentions: 1
+  status: candidate
+  figures: []
+- name: 威士忌酒业
+  name_en: Dewar's Whiskey
+  names_in_text:
+  - 威士忌酒业
+  - Dewar's Whiskey
+  type_hint: term
+  hint_by:
+  - 中文名+括号英文名
+  segments:
+  - c23.s13.p04
+  lines:
+  - 393
+  sample_sentence: 斯勒汽车、“Eno”水果盐业、杜瓦的威士忌酒业（Dewar's Whiskey）、辛普森一家（Simpsons）和恺撒丝袜（Kaiser Silk Stocki
+  mentions: 1
+  status: candidate
+  figures: []
+- name: 威尔斯·科茨
+  name_en: Wells Coates
+  names_in_text:
+  - 威尔斯·科茨
+  - Wells Coates
+  type_hint: person
+  hint_by:
+  - 中文名+括号英文名
+  segments:
+  - c23.s03.p03
+  lines:
+  - 108
+  sample_sentence: 1933年，通过戈雷尔报告的努力，一些致力于设计推广的群体在伦敦的多兰大厅（Dorland Hall）举办了一场大型的英国工业艺术展览。
+  mentions: 1
+  status: candidate
+  figures: []
+- name: 威尔金森
+  name_en: A.J. Wilkinson
+  names_in_text:
+  - 威尔金森
+  - A.J. Wilkinson
+  type_hint: term
+  hint_by:
+  - 中文名+括号英文名
+  segments:
+  - c23.s05.p03
+  lines:
+  - 160
+  sample_sentence: 很多彩色瓷器是由苏西·库珀（Susie Cooper, 1902—1995）和克拉里斯·克利夫（Clarice Cliff, 1899—1972）进行设计的。
+  mentions: 1
+  status: candidate
+  figures: []
+- name: 威廉·克洛福德
+  name_en: William Crawford
+  names_in_text:
+  - 威廉·克洛福德
+  - William Crawford
+  type_hint: person
+  hint_by:
+  - 中文名+括号英文名+生卒年1840—1922
+  segments:
+  - c23.s00.p02
+  lines:
+  - 8
+  sample_sentence: 营销管理局的顾问团成员中就有威廉·克洛福德（William Crawford, 1840—1922）爵士，他是英国广告代理商行业的领导者之一，曾经主持过公众委员
+  mentions: 1
+  status: candidate
+  figures: []
+- name: 威廉·沃姆斯利
+  name_en: William Walmsley
+  names_in_text:
+  - 威廉·沃姆斯利
+  - William Walmsley
+  type_hint: person
+  hint_by:
+  - 中文名+括号英文名+生卒年1892—1961
+  segments:
+  - c23.s07.p04
+  lines:
+  - 210
+  sample_sentence: 战后捷豹汽车的光滑圆形曲面，有着与阿斯顿·马丁（Aston Martin）不一样的起点。
+  mentions: 1
+  status: candidate
+  figures: []
+- name: 威廉·莫里斯
+  name_en: William Morris
+  names_in_text:
+  - 威廉·莫里斯
+  - William Morris
+  type_hint: person
+  hint_by:
+  - 中文名+括号英文名+生卒年1877—1963
+  segments:
+  - c23.s07.p05
+  lines:
+  - 212
+  sample_sentence: 在小汽车市场，最初与福特汽车进行竞争的两个公司是莫里斯和奥斯丁。
+  mentions: 1
+  status: candidate
+  figures: []
+- name: 威廉·里昂斯
+  name_en: William Lyons
+  names_in_text:
+  - 威廉·里昂斯
+  - William Lyons
+  type_hint: person
+  hint_by:
+  - 中文名+括号英文名+生卒年1901—1985
+  segments:
+  - c23.s07.p04
+  lines:
+  - 210
+  sample_sentence: 战后捷豹汽车的光滑圆形曲面，有着与阿斯顿·马丁（Aston Martin）不一样的起点。
+  mentions: 1
+  status: candidate
+  figures: []
+- name: 安东尼·伯特伦
+  name_en: Anthony Bertram
+  names_in_text:
+  - 安东尼·伯特伦
+  - Anthony Bertram
+  type_hint: person
+  hint_by:
+  - 中文名+括号英文名
+  segments:
+  - c23.s15.p08
+  lines:
+  - 463
+  sample_sentence: '设计批评的著作有: 安东尼·伯特伦(Anthony Bertram) 的《设计》；诺埃尔·卡林顿（Noel Carrington）的《英国的工业设计》；约翰·格'
+  mentions: 1
+  status: candidate
+  figures: []
+- name: 安布罗斯·希尔
+  name_en: Ambrose Heal
+  names_in_text:
+  - 安布罗斯·希尔
+  - Ambrose Heal
+  type_hint: person
+  hint_by:
+  - 中文名+括号英文名+生卒年1872—1959
+  segments:
+  - c23.s02.p02
+  lines:
+  - 86
+  sample_sentence: 恰好就在法国博览会展会的一年之后，安布罗斯·希尔（Ambrose Heal, 1872—1959）为当时的中产阶级引进了一系列黑檀乌木家具，安布罗斯·希尔有一个
+  mentions: 1
+  status: candidate
+  figures: []
+- name: 安格泡灯
+  name_en: ''
+  names_in_text:
+  - 安格泡灯
+  type_hint: term
+  hint_by:
+  - 引号内术语
+  segments:
+  - c23.s05.p11
+  lines:
+  - 183
+  sample_sentence: 或许，在20世纪30年代，英国电器设计中最有影响力、其影响力也最持久的是乔治·卡沃丹（George Carwardine）所设计的安格泡灯（图23.08）。
+  mentions: 1
+  status: candidate
+  figures: []
+- name: 安蒂·潘塞拉
+  name_en: Anty Pansera
+  names_in_text:
+  - 安蒂·潘塞拉
+  - Anty Pansera
+  type_hint: person
+  hint_by:
+  - 中文名+括号英文名
+  segments:
+  - c23.s15.p03
+  lines:
+  - 453
+  sample_sentence: 在这一时期，伍德汉姆还写了其他随笔和论文，其中有《1935年工业中的英国艺术》，该文刊载于《设计与工业：工业化的影响与设计中的技术变化》，还有一篇论文《两次大战
+  mentions: 1
+  status: candidate
+  figures: []
+- name: 宾利
+  name_en: ''
+  names_in_text:
+  - 宾利
+  type_hint: term
+  hint_by:
+  - 引号内术语
+  segments:
+  - c23.s07.p02
+  lines:
+  - 206
+  sample_sentence: 像欧洲其他国家一样，英国最开始聚焦于奢侈汽车，而非像T型小汽车一样供大众使用。
+  mentions: 1
+  status: candidate
+  figures: []
+- name: 小汽车米诺尔
+  name_en: Minor
+  names_in_text:
+  - 小汽车米诺尔
+  - Minor
+  type_hint: term
+  hint_by:
+  - 中文名+括号英文名
+  segments:
+  - c23.s07.p06
+  lines:
+  - 214
+  sample_sentence: 1915年起，莫里斯开始设计更大版本的车型考利（Cowley），考利有两座与四座两个版本。
+  mentions: 1
+  status: candidate
+  figures: []
+- name: 尔德
+  name_en: Judy Attfield
+  names_in_text:
+  - 尔德
+  - Judy Attfield
+  type_hint: person
+  hint_by:
+  - 中文名+括号英文名
+  segments:
+  - c23.s15.p05
+  lines:
+  - 457
+  sample_sentence: 设计委员会出版了一系列很好的关于英国重要设计师的小传记。
+  mentions: 1
+  status: candidate
+  figures: []
+- name: 尼亚萨兰
+  name_en: Nyasaland
+  names_in_text:
+  - 尼亚萨兰
+  - Nyasaland
+  type_hint: term
+  hint_by:
+  - 中文名+括号英文名
+  segments:
+  - c23.s00.p04
+  lines:
+  - 12
+  sample_sentence: 营销管理局海报营销的潜在战略是“互补经济”的表现形式，“互补经济”意味着殖民地在原材料方面的供给，于是在插图中表现的是殖民地领土将自身的原材料送到英国以换取工业
+  mentions: 1
+  status: candidate
+  figures: []
+- name: 尼古拉斯·贝克
+  name_en: Nicholas Barker
+  names_in_text:
+  - 尼古拉斯·贝克
+  - Nicholas Barker
+  type_hint: person
+  hint_by:
+  - 中文名+括号英文名
+  segments:
+  - c23.s15.p09
+  lines:
+  - 465
+  sample_sentence: （Robin Kinross）的《赫伯特·里德的〈艺术与工业〉：一种历史》，刊于《设计史杂志》，卷1，第1期（1988年）；还有波林·马奇（Pauline Ma
+  mentions: 1
+  status: candidate
+  figures: []
+- name: 局长史蒂芬·塔伦茨
+  name_en: Stephen Tallents
+  names_in_text:
+  - 局长史蒂芬·塔伦茨
+  - Stephen Tallents
+  type_hint: person
+  hint_by:
+  - 中文名+括号英文名+生卒年1884—1958
+  segments:
+  - c23.s00.p01
+  lines:
+  - 6
+  sample_sentence: 的持续年份是1926年至1933年。
+  mentions: 1
+  status: candidate
+  figures: []
+- name: 工业印刷
+  name_en: ''
+  names_in_text:
+  - 工业印刷
+  type_hint: term
+  hint_by:
+  - 引号内术语
+  segments:
+  - c23.s12.p09
+  lines:
+  - 362
+  sample_sentence: 在1946年的小册子《印刷术随笔》中，吉尔阐述了自己的印刷设计哲学，有两个方面，分别是“工业印刷”与“人工印刷”。
+  mentions: 1
+  status: candidate
+  figures: []
+- name: 工程技术
+  name_en: ''
+  names_in_text:
+  - 工程技术
+  type_hint: procedure
+  hint_by:
+  - 词尾「技术」
+  segments:
+  - c23.s07.p02
+  lines:
+  - 206
+  sample_sentence: 像欧洲其他国家一样，英国最开始聚焦于奢侈汽车，而非像T型小汽车一样供大众使用。
+  mentions: 1
+  status: candidate
+  figures: []
+- name: 巴斯克维尔
+  name_en: Baskerville
+  names_in_text:
+  - 巴斯克维尔
+  - Baskerville
+  type_hint: term
+  hint_by:
+  - 中文名+括号英文名
+  segments:
+  - c23.s12.p03
+  lines:
+  - 345
+  sample_sentence: 除了为蒙纳公司做字体设计之外，莫里森还是一名杰出的印刷历史学家。
+  mentions: 1
+  status: candidate
+  figures: []
+- name: 巴纳德·林托特
+  name_en: E. Barnard Lintott
+  names_in_text:
+  - 巴纳德·林托特
+  - E. Barnard Lintott
+  type_hint: person
+  hint_by:
+  - 中文名+括号英文名+生卒年1875—1951
+  segments:
+  - c23.s00.p03
+  lines:
+  - 10
+  sample_sentence: 这些招贴中丰富多彩的表现形式，其实不比地铁系统广告缺乏表现力。
+  mentions: 1
+  status: candidate
+  figures: []
+- name: 巴黎地区
+  name_en: ''
+  names_in_text:
+  - 巴黎地区
+  type_hint: place
+  hint_by:
+  - 地名后缀「地区」
+  segments:
+  - c23.s09.p01
+  lines:
+  - 287
+  sample_sentence: 在20世纪20年代与30年代早期，法国游轮的室内装饰设计——巴黎地区与诺曼底——为世界其他航线的游轮建立了一种新的设计标准。
+  mentions: 1
+  status: candidate
+  figures: []
+- name: 布利奇特·埃利奥特
+  name_en: Bridget Elliott
+  names_in_text:
+  - 布利奇特·埃利奥特
+  - Bridget Elliott
+  type_hint: person
+  hint_by:
+  - 中文名+括号英文名
+  segments:
+  - c23.s15.p05
+  lines:
+  - 457
+  sample_sentence: 设计委员会出版了一系列很好的关于英国重要设计师的小传记。
+  mentions: 1
+  status: candidate
+  figures: []
+- name: 布斯
+  name_en: Mark Haworth-Booth
+  names_in_text:
+  - 布斯
+  - Mark Haworth-Booth
+  type_hint: person
+  hint_by:
+  - 中文名+括号英文名
+  segments:
+  - c23.s15.p10
+  lines:
+  - 467
+  sample_sentence: 关于书籍设计的讨论，我们可以从以下文中找到：P. M. 汉德欧（P. M. Handover）的《英国的书籍印刷》，该文收于肯尼思·德（Kenneth Day）
+  mentions: 1
+  status: candidate
+  figures: []
+- name: 布鲁斯·塔尔伯特
+  name_en: Bruce Talbert
+  names_in_text:
+  - 布鲁斯·塔尔伯特
+  - Bruce Talbert
+  type_hint: person
+  hint_by:
+  - 中文名+括号英文名
+  segments:
+  - c23.s01.p01
+  lines:
+  - 16
+  sample_sentence: 在《英格兰工业设计探索》这本书的最后章节里，也就是在这本1937年出版的研究册子里，尼古拉·佩夫斯纳（1902—1983）总结了他关于英国设计与制造业两年的研究
+  mentions: 1
+  status: candidate
+  figures: []
+- name: 希尔家
+  name_en: ''
+  names_in_text:
+  - 希尔家
+  type_hint: term
+  hint_by:
+  - 引号内术语
+  segments:
+  - c23.s02.p02
+  lines:
+  - 86
+  sample_sentence: 恰好就在法国博览会展会的一年之后，安布罗斯·希尔（Ambrose Heal, 1872—1959）为当时的中产阶级引进了一系列黑檀乌木家具，安布罗斯·希尔有一个
+  mentions: 1
+  status: candidate
+  figures: []
+- name: 帕特·施莱格
+  name_en: Pat Schleger
+  names_in_text:
+  - 帕特·施莱格
+  - Pat Schleger
+  type_hint: person
+  hint_by:
+  - 中文名+括号英文名
+  segments:
+  - c23.s15.p10
+  lines:
+  - 467
+  sample_sentence: 关于书籍设计的讨论，我们可以从以下文中找到：P. M. 汉德欧（P. M. Handover）的《英国的书籍印刷》，该文收于肯尼思·德（Kenneth Day）
+  mentions: 1
+  status: candidate
+  figures: []
+- name: 帕特·柯克汉姆
+  name_en: Pat Kirkham
+  names_in_text:
+  - 帕特·柯克汉姆
+  - Pat Kirkham
+  type_hint: person
+  hint_by:
+  - 中文名+括号英文名
+  segments:
+  - c23.s15.p05
+  lines:
+  - 457
+  sample_sentence: 设计委员会出版了一系列很好的关于英国重要设计师的小传记。
+  mentions: 1
+  status: candidate
+  figures: []
+- name: 帕金森火炉厂
+  name_en: Parkinson Stove Company
+  names_in_text:
+  - 帕金森火炉厂
+  - Parkinson Stove Company
+  type_hint: person
+  hint_by:
+  - 中文名+括号英文名
+  segments:
+  - c23.s05.p12
+  lines:
+  - 188
+  sample_sentence: 在20世纪二三十年代，熨斗、灯具和收音机的新式设计是电器市场扩张的一个原因。
+  mentions: 1
+  status: candidate
+  figures: []
+- name: 帝国航空
+  name_en: ''
+  names_in_text:
+  - 帝国航空
+  type_hint: term
+  hint_by:
+  - 引号内术语
+  segments:
+  - c23.s10.p06
+  lines:
+  - 323
+  sample_sentence: 埃德加·安斯沃思（Edgar Ainsworth）是一名画家和商业艺术家，他也曾在壳牌公司工作过。
+  mentions: 1
+  status: candidate
+  figures: []
+- name: 帝国航空公司
+  name_en: Imperial Airways
+  names_in_text:
+  - 帝国航空公司
+  - Imperial Airways
+  type_hint: person
+  hint_by:
+  - 中文名+括号英文名
+  segments:
+  - c23.s10.p02
+  lines:
+  - 307
+  sample_sentence: 1927年，在最开始建立了欧洲航线的客服 服务之后，帝国航空公司（Imperial Airways）开始在波斯湾从开罗到伊拉克巴士拉这条航线上建立起国皇室包厢服
+  mentions: 1
+  status: candidate
+  figures:
+  - 图23.14
+- name: 帝国营销管理局
+  name_en: Empire Marketing Board
+  names_in_text:
+  - 帝国营销管理局
+  - Empire Marketing Board
+  type_hint: person
+  hint_by:
+  - 中文名+括号英文名
+  segments:
+  - c23.s13.p01
+  lines:
+  - 380
+  sample_sentence: 20世纪二三十年代，英国广告业正处繁荣时期。
+  mentions: 1
+  status: candidate
+  figures: []
+- name: 席机械工程师威廉·斯坦菲尔德
+  name_en: William Stanfield
+  names_in_text:
+  - 席机械工程师威廉·斯坦菲尔德
+  - William Stanfield
+  type_hint: person
+  hint_by:
+  - 中文名+括号英文名+生卒年1876—1965
+  segments:
+  - c23.s08.p04
+  lines:
+  - 265
+  sample_sentence: 气动力学的启发，在一定意义上，伯灵顿·瑟弗（Burlington Zephyr）所设计的“飞行的汉堡包”（Fliegende Hamburger）被看成是美国第
+  mentions: 1
+  status: candidate
+  figures: []
+- name: 平面设计大师威廉·尼科尔森
+  name_en: William Nicholson
+  names_in_text:
+  - 平面设计大师威廉·尼科尔森
+  - William Nicholson
+  type_hint: person
+  hint_by:
+  - 中文名+括号英文名
+  segments:
+  - c23.s00.p03
+  lines:
+  - 10
+  sample_sentence: 这些招贴中丰富多彩的表现形式，其实不比地铁系统广告缺乏表现力。
+  mentions: 1
+  status: candidate
+  figures: []
+- name: 年埃里克·柯卡姆·科尔
+  name_en: Eric Kirkham Cole
+  names_in_text:
+  - 年埃里克·柯卡姆·科尔
+  - Eric Kirkham Cole
+  type_hint: person
+  hint_by:
+  - 中文名+括号英文名
+  segments:
+  - c23.s05.p08
+  lines:
+  - 170
+  sample_sentence: 现代家具方面的设计师主要倾向于利用德国和法国的资源，但显然很少关注到设计对象的新技术层面，尤其是电器和燃气装置方面。
+  mentions: 1
+  status: candidate
+  figures: []
+- name: 年帝国营销管理局
+  name_en: Empire Marketing Board
+  names_in_text:
+  - 年帝国营销管理局
+  - Empire Marketing Board
+  type_hint: person
+  hint_by:
+  - 中文名+括号英文名
+  segments:
+  - c23.s13.p11
+  lines:
+  - 426
+  sample_sentence: 1933年，史蒂芬·塔伦茨在邮政总局担任公关经理，而1933年帝国营销管理局（Empire Marketing Board）停止了运营。
+  mentions: 1
+  status: candidate
+  figures: []
+- name: 年度英国工业
+  name_en: ''
+  names_in_text:
+  - 年度英国工业
+  type_hint: procedure
+  hint_by:
+  - 词尾「工业」
+  segments:
+  - c23.s03.p04
+  lines:
+  - 110
+  sample_sentence: 1933 年的多兰大厅展（Dorland Hall Exhibition）和两年之后的柏林顿宫展（Burlington House），它们在很大程度上传播了关于
+  mentions: 1
+  status: candidate
+  figures: []
+- name: 底特律
+  name_en: Detroit
+  names_in_text:
+  - 底特律
+  - Detroit
+  type_hint: term
+  hint_by:
+  - 中文名+括号英文名
+  segments:
+  - c23.s07.p06
+  lines:
+  - 214
+  sample_sentence: 1915年起，莫里斯开始设计更大版本的车型考利（Cowley），考利有两座与四座两个版本。
+  mentions: 1
+  status: candidate
+  figures: []
+- name: 建筑师威尔斯·科茨
+  name_en: Wells Coates
+  names_in_text:
+  - 建筑师威尔斯·科茨
+  - Wells Coates
+  type_hint: person
+  hint_by:
+  - 中文名+括号英文名+生卒年1895—1958
+  segments:
+  - c23.s02.p07
+  lines:
+  - 96
+  sample_sentence: P.E.L. 早期最重要的订单来自英国广播公司的新总部大楼即广播大厦的设计。
+  mentions: 1
+  status: candidate
+  figures: []
+- name: 建筑设计师查尔斯·霍顿
+  name_en: Charles Holden
+  names_in_text:
+  - 建筑设计师查尔斯·霍顿
+  - Charles Holden
+  type_hint: person
+  hint_by:
+  - 中文名+括号英文名+生卒年1875—1960
+  segments:
+  - c23.s01.p10
+  lines:
+  - 72
+  sample_sentence: 除了对招贴艺术家的赞助之外，皮克还意识到设计的每个细节都很重要，不管是大的方面还是小的方面，对设计的关注成就了他的广阔视野，设计让社会变得更加美好，这也为他获得
+  mentions: 1
+  status: candidate
+  figures: []
+- name: 弗兰克·勃朗琼
+  name_en: Frank Brangwyn
+  names_in_text:
+  - 弗兰克·勃朗琼
+  - Frank Brangwyn
+  type_hint: person
+  hint_by:
+  - 中文名+括号英文名+生卒年1867—1956
+  segments:
+  - c23.s08.p06
+  lines:
+  - 269
+  sample_sentence: 伦敦与东北地区铁路公司中许多艺术家之前都曾为伦敦地铁做过招贴设计。
+  mentions: 1
+  status: candidate
+  figures: []
+- name: 弗朗西斯·梅内尔
+  name_en: Francis Meynell
+  names_in_text:
+  - 弗朗西斯·梅内尔
+  - Francis Meynell
+  type_hint: person
+  hint_by:
+  - 中文名+括号英文名+生卒年1891—1975
+  segments:
+  - c23.s12.p02
+  lines:
+  - 343
+  sample_sentence: 与推进德国“新印刷术”的扬·奇肖尔德（Jan Tschichold）不一样的是，莫里森在此之前并不是一名印刷工人。
+  mentions: 1
+  status: candidate
+  figures: []
+- name: 当皮尔斯购买约翰·米莱
+  name_en: Sir John Millais
+  names_in_text:
+  - 当皮尔斯购买约翰·米莱
+  - Sir John Millais
+  type_hint: person
+  hint_by:
+  - 中文名+括号英文名
+  segments:
+  - c23.s08.p08
+  lines:
+  - 281
+  sample_sentence: 伦敦、英格兰中部和苏格兰铁路公司在伦敦与东北地区铁路公司的广告制作上使用了同样的手法。
+  mentions: 1
+  status: candidate
+  figures: []
+- name: 得提到杰克·普里查德
+  name_en: Jack Pritchard
+  names_in_text:
+  - 得提到杰克·普里查德
+  - Jack Pritchard
+  type_hint: person
+  hint_by:
+  - 中文名+括号英文名+生卒年1899—1992
+  segments:
+  - c23.s04.p02
+  lines:
+  - 116
+  sample_sentence: 主导时期，即成功完成BBC室内设计的三位设计师麦格拉斯、科茨和希玛耶夫。
+  mentions: 1
+  status: candidate
+  figures: []
+- name: 德克萨斯州
+  name_en: ''
+  names_in_text:
+  - 德克萨斯州
+  type_hint: place
+  hint_by:
+  - 地名后缀「州」
+  segments:
+  - c23.s07.p08
+  lines:
+  - 218
+  sample_sentence: 福特、莫里斯和奥斯丁的投入生产，以及大 众家庭对汽车的使用，促进了小汽车在英国的扩张，也带来了英国乡村大道的建设，让乡村、村庄与城市变得通达。
+  mentions: 1
+  status: candidate
+  figures: []
+- name: 德国勒克哈特兄弟公司
+  name_en: Luckhardt brothers
+  names_in_text:
+  - 德国勒克哈特兄弟公司
+  - Luckhardt brothers
+  type_hint: term
+  hint_by:
+  - 中文名+括号英文名
+  segments:
+  - c23.s02.p06
+  lines:
+  - 94
+  sample_sentence: 大概在这同一时间，有几个英国制造商开始为国内消费者开发金属家具的生产线。
+  mentions: 1
+  status: candidate
+  figures: []
+- name: 德国路德维希·霍尔维恩
+  name_en: Ludwig Hohlwein
+  names_in_text:
+  - 德国路德维希·霍尔维恩
+  - Ludwig Hohlwein
+  type_hint: person
+  hint_by:
+  - 中文名+括号英文名
+  segments:
+  - c23.s08.p07
+  lines:
+  - 271
+  sample_sentence: 珀维斯设计的人物与德国路德维希·霍尔维恩（Ludwig Hohlwein）的海报有密切关系，但霍尔维恩早已经不再使用单调的色彩，而是在其人物上增加了更多表现形式
+  mentions: 1
+  status: candidate
+  figures: []
+- name: 德国麦森瓷展
+  name_en: Weissenh of Exhibition
+  names_in_text:
+  - 德国麦森瓷展
+  - Weissenh of Exhibition
+  type_hint: term
+  hint_by:
+  - 中文名+括号英文名
+  segments:
+  - c23.s02.p04
+  lines:
+  - 90
+  sample_sentence: 在英国，现代家具取得非常重要的进展，有两点原因：有一些斯堪的纳维亚家具设计师的美学趣味的影响。
+  mentions: 1
+  status: candidate
+  figures: []
+- name: 德意志工艺联盟
+  name_en: Deutscher Werkbund
+  names_in_text:
+  - 德意志工艺联盟
+  - Deutscher Werkbund
+  type_hint: person
+  hint_by:
+  - 中文名+括号英文名
+  segments:
+  - c23.s03.p02
+  lines:
+  - 106
+  sample_sentence: 在 BBC 访谈节目的前一年，英国商业部发布了一项报告，名称为“优秀设计与日常用品的生产与展览”，这项报告是洛德·戈雷尔（Lord Gorrell）主持的，因而
+  mentions: 1
+  status: candidate
+  figures: []
+- name: 德文郡
+  name_en: Devon
+  names_in_text:
+  - 德文郡
+  - Devon
+  type_hint: person
+  hint_by:
+  - 中文名+括号英文名
+  segments:
+  - c23.s08.p09
+  lines:
+  - 283
+  sample_sentence: 伦敦、英格兰中部和苏格兰铁路部门的少量 现代招贴是委托法国艺术家 A. M. 卡桑尔德设计的，卡桑尔德则是这家公司主导设计哲学的一个例外，不过他对公司广告的整体
+  mentions: 1
+  status: candidate
+  figures: []
+- name: 德雷瑟
+  name_en: Wayne-Dresser
+  names_in_text:
+  - 德雷瑟
+  - Wayne-Dresser
+  type_hint: person
+  hint_by:
+  - 中文名+括号英文名
+  segments:
+  - c23.s07.p08
+  lines:
+  - 218
+  sample_sentence: 福特、莫里斯和奥斯丁的投入生产，以及大 众家庭对汽车的使用，促进了小汽车在英国的扩张，也带来了英国乡村大道的建设，让乡村、村庄与城市变得通达。
+  mentions: 1
+  status: candidate
+  figures: []
+- name: 快速启动
+  name_en: ''
+  names_in_text:
+  - 快速启动
+  type_hint: term
+  hint_by:
+  - 引号内术语
+  segments:
+  - c23.s07.p14
+  lines:
+  - 246
+  sample_sentence: 在“快速启动”这一系列设计中，壳牌公司的特点间接地与巨鹰、猫头鹰和水獭的品行联系在一起。
+  mentions: 1
+  status: candidate
+  figures: []
+- name: 恺撒丝袜
+  name_en: Kaiser Silk Stockings
+  names_in_text:
+  - 恺撒丝袜
+  - Kaiser Silk Stockings
+  type_hint: person
+  hint_by:
+  - 中文名+括号英文名
+  segments:
+  - c23.s13.p04
+  lines:
+  - 393
+  sample_sentence: 斯勒汽车、“Eno”水果盐业、杜瓦的威士忌酒业（Dewar's Whiskey）、辛普森一家（Simpsons）和恺撒丝袜（Kaiser Silk Stocki
+  mentions: 1
+  status: candidate
+  figures: []
+- name: 意识到技术
+  name_en: ''
+  names_in_text:
+  - 意识到技术
+  type_hint: procedure
+  hint_by:
+  - 词尾「技术」
+  segments:
+  - c23.s12.p09
+  lines:
+  - 362
+  sample_sentence: 在1946年的小册子《印刷术随笔》中，吉尔阐述了自己的印刷设计哲学，有两个方面，分别是“工业印刷”与“人工印刷”。
+  mentions: 1
+  status: candidate
+  figures: []
+- name: 戈尔登可克瑞
+  name_en: ''
+  names_in_text:
+  - 戈尔登可克瑞
+  type_hint: term
+  hint_by:
+  - 引号内术语
+  segments:
+  - c23.s12.p08
+  lines:
+  - 360
+  sample_sentence: 吉尔设计的其他字体如“佩尔佩图阿”（Perpetua）（1929—1930）和“戈尔登可克瑞”（Golden Cockerel）（1929），这两种都更加倾向于
+  mentions: 1
+  status: candidate
+  figures: []
+- name: 戈登·拉塞尔：书架
+  name_en: ''
+  names_in_text:
+  - 戈登·拉塞尔：书架
+  type_hint: work
+  hint_by:
+  - 图版图23.01
+  segments: []
+  lines:
+  - 30
+  sample_sentence: 戈登·拉塞尔：书架，20 世纪 30 年代，私人收藏 / 图片。
+  mentions: 1
+  status: candidate
+  figures:
+  - 图23.01
+- name: 戈雷尔报告
+  name_en: ''
+  names_in_text:
+  - 戈雷尔报告
+  type_hint: term
+  hint_by:
+  - 引号内术语
+  segments:
+  - c23.s03.p02
+  lines:
+  - 106
+  sample_sentence: 在 BBC 访谈节目的前一年，英国商业部发布了一项报告，名称为“优秀设计与日常用品的生产与展览”，这项报告是洛德·戈雷尔（Lord Gorrell）主持的，因而
+  mentions: 1
+  status: candidate
+  figures: []
+- name: 手白星
+  name_en: White Star
+  names_in_text:
+  - 手白星
+  - White Star
+  type_hint: person
+  hint_by:
+  - 中文名+括号英文名
+  segments:
+  - c23.s09.p01
+  lines:
+  - 287
+  sample_sentence: 在20世纪20年代与30年代早期，法国游轮的室内装饰设计——巴黎地区与诺曼底——为世界其他航线的游轮建立了一种新的设计标准。
+  mentions: 1
+  status: candidate
+  figures: []
+- name: 打字员宾·米尔斯
+  name_en: Bingy Mills
+  names_in_text:
+  - 打字员宾·米尔斯
+  - Bingy Mills
+  type_hint: person
+  hint_by:
+  - 中文名+括号英文名
+  segments:
+  - c23.s13.p02
+  lines:
+  - 382
+  sample_sentence: 克劳福德在柏林弄了一间办公室，所以对德国的广告与设计趋势很熟悉。
+  mentions: 1
+  status: candidate
+  figures: []
+- name: 扬·奇肖尔德
+  name_en: Jan Tschichold
+  names_in_text:
+  - 扬·奇肖尔德
+  - Jan Tschichold
+  type_hint: person
+  hint_by:
+  - 中文名+括号英文名
+  segments:
+  - c23.s12.p02
+  lines:
+  - 343
+  sample_sentence: 与推进德国“新印刷术”的扬·奇肖尔德（Jan Tschichold）不一样的是，莫里森在此之前并不是一名印刷工人。
+  mentions: 1
+  status: candidate
+  figures: []
+- name: 批评家杰弗里·邦弗瑞
+  name_en: Geoffrey Boumphrey
+  names_in_text:
+  - 批评家杰弗里·邦弗瑞
+  - Geoffrey Boumphrey
+  type_hint: person
+  hint_by:
+  - 中文名+括号英文名+生卒年1894—1969
+  segments:
+  - c23.s04.p12
+  lines:
+  - 144
+  sample_sentence: Shand, 1895—1960）和批评家杰弗里·邦弗瑞（Geoffrey Boumphrey, 1894—1969）成立了“芬玛（Finmar）有限责任公司”
+  mentions: 1
+  status: candidate
+  figures: []
+- name: 批评家约翰·格劳克
+  name_en: John Gloag
+  names_in_text:
+  - 批评家约翰·格劳克
+  - John Gloag
+  type_hint: person
+  hint_by:
+  - 中文名+括号英文名+生卒年1896—1981
+  segments:
+  - c23.s05.p13
+  lines:
+  - 190
+  sample_sentence: 在20世纪二三十年代的英国，关于现代主义的讨论中有三个主要问题：传统与现代、英国风格与国际风格、手工艺与机器产品。
+  mentions: 1
+  status: candidate
+  figures: []
+- name: 折中主义
+  name_en: ''
+  names_in_text:
+  - 折中主义
+  type_hint: term
+  hint_by:
+  - 引号内术语
+  segments:
+  - c23.s09.p01
+  lines:
+  - 287
+  sample_sentence: 在20世纪20年代与30年代早期，法国游轮的室内装饰设计——巴黎地区与诺曼底——为世界其他航线的游轮建立了一种新的设计标准。
+  mentions: 1
+  status: candidate
+  figures: []
+- name: 换取工业
+  name_en: ''
+  names_in_text:
+  - 换取工业
+  type_hint: procedure
+  hint_by:
+  - 词尾「工业」
+  segments:
+  - c23.s00.p04
+  lines:
+  - 12
+  sample_sentence: 营销管理局海报营销的潜在战略是“互补经济”的表现形式，“互补经济”意味着殖民地在原材料方面的供给，于是在插图中表现的是殖民地领土将自身的原材料送到英国以换取工业
+  mentions: 1
+  status: candidate
+  figures: []
+- name: 斯图尔特广告公司
+  name_en: Stuart Advertising Agency Ltd
+  names_in_text:
+  - 斯图尔特广告公司
+  - Stuart Advertising Agency Ltd
+  type_hint: person
+  hint_by:
+  - 中文名+括号英文名
+  segments:
+  - c23.s10.p06
+  lines:
+  - 323
+  sample_sentence: 埃德加·安斯沃思（Edgar Ainsworth）是一名画家和商业艺术家，他也曾在壳牌公司工作过。
+  mentions: 1
+  status: candidate
+  figures: []
+- name: 斯坦利·莫里斯
+  name_en: ''
+  names_in_text:
+  - 斯坦利·莫里斯
+  type_hint: work
+  hint_by:
+  - 图版图23.17
+  segments: []
+  lines:
+  - 368
+  sample_sentence: 斯坦利·莫里斯，新罗马字体，1932年。
+  mentions: 1
+  status: candidate
+  figures:
+  - 图23.17
+- name: 斯特兰德酒店
+  name_en: Strand Hotel
+  names_in_text:
+  - 斯特兰德酒店
+  - Strand Hotel
+  type_hint: person
+  hint_by:
+  - 中文名+括号英文名
+  segments:
+  - c23.s02.p05
+  lines:
+  - 92
+  sample_sentence: 最初，英国公众认为钢制家具只是适用于医院或办公室。
+  mentions: 1
+  status: candidate
+  figures: []
+- name: 斯蒂芬·康斯坦丁
+  name_en: Stephen Constantine
+  names_in_text:
+  - 斯蒂芬·康斯坦丁
+  - Stephen Constantine
+  type_hint: person
+  hint_by:
+  - 中文名+括号英文名
+  segments:
+  - c23.s15.p04
+  lines:
+  - 455
+  sample_sentence: 斯蒂芬·康斯坦丁（Stephen Constantine）在其文章中讨论了帝国营销管理局，即《购买与建设：帝国营销管理局的广告招贴》，还有大卫·梅雷迪斯（Dav
+  mentions: 1
+  status: candidate
+  figures: []
+- name: 新兴汽车文化
+  name_en: ''
+  names_in_text:
+  - 新兴汽车文化
+  type_hint: procedure
+  hint_by:
+  - 词尾「文化」
+  segments:
+  - c23.s07.p08
+  lines:
+  - 218
+  sample_sentence: 福特、莫里斯和奥斯丁的投入生产，以及大 众家庭对汽车的使用，促进了小汽车在英国的扩张，也带来了英国乡村大道的建设，让乡村、村庄与城市变得通达。
+  mentions: 1
+  status: candidate
+  figures: []
+- name: 新印刷术
+  name_en: ''
+  names_in_text:
+  - 新印刷术
+  type_hint: term
+  hint_by:
+  - 引号内术语
+  segments:
+  - c23.s12.p02
+  lines:
+  - 343
+  sample_sentence: 与推进德国“新印刷术”的扬·奇肖尔德（Jan Tschichold）不一样的是，莫里森在此之前并不是一名印刷工人。
+  mentions: 1
+  status: candidate
+  figures: []
+- name: 新技术
+  name_en: ''
+  names_in_text:
+  - 新技术
+  type_hint: procedure
+  hint_by:
+  - 词尾「技术」
+  segments:
+  - c23.s05.p08
+  lines:
+  - 170
+  sample_sentence: 现代家具方面的设计师主要倾向于利用德国和法国的资源，但显然很少关注到设计对象的新技术层面，尤其是电器和燃气装置方面。
+  mentions: 1
+  status: candidate
+  figures: []
+- name: 新法兰克福
+  name_en: Neue Frankfurt
+  names_in_text:
+  - 新法兰克福
+  - Neue Frankfurt
+  type_hint: person
+  hint_by:
+  - 中文名+括号英文名
+  segments:
+  - c23.s03.p03
+  lines:
+  - 108
+  sample_sentence: 1933年，通过戈雷尔报告的努力，一些致力于设计推广的群体在伦敦的多兰大厅（Dorland Hall）举办了一场大型的英国工业艺术展览。
+  mentions: 1
+  status: candidate
+  figures: []
+- name: 曼·雷
+  name_en: ''
+  names_in_text:
+  - 曼·雷
+  type_hint: work
+  hint_by:
+  - 图版图23.04
+  segments: []
+  lines:
+  - 65
+  sample_sentence: 曼·雷，伦敦地铁海报，1939 年。
+  mentions: 1
+  status: candidate
+  figures:
+  - 图23.04
+- name: 曾经主持过公众委员会
+  name_en: Publicity Committee
+  names_in_text:
+  - 曾经主持过公众委员会
+  - Publicity Committee
+  type_hint: person
+  hint_by:
+  - 中文名+括号英文名
+  segments:
+  - c23.s00.p02
+  lines:
+  - 8
+  sample_sentence: 营销管理局的顾问团成员中就有威廉·克洛福德（William Crawford, 1840—1922）爵士，他是英国广告代理商行业的领导者之一，曾经主持过公众委员
+  mentions: 1
+  status: candidate
+  figures: []
+- name: 曾经受过巴格斯大夫·布拉泽斯
+  name_en: Beggarstaff Brothers
+  names_in_text:
+  - 曾经受过巴格斯大夫·布拉泽斯
+  - Beggarstaff Brothers
+  type_hint: person
+  hint_by:
+  - 中文名+括号英文名
+  segments:
+  - c23.s00.p03
+  lines:
+  - 10
+  sample_sentence: 这些招贴中丰富多彩的表现形式，其实不比地铁系统广告缺乏表现力。
+  mentions: 1
+  status: candidate
+  figures: []
+- name: 本博体
+  name_en: Bembo
+  names_in_text:
+  - 本博体
+  - Bembo
+  type_hint: term
+  hint_by:
+  - 中文名+括号英文名
+  segments:
+  - c23.s12.p03
+  lines:
+  - 345
+  sample_sentence: 除了为蒙纳公司做字体设计之外，莫里森还是一名杰出的印刷历史学家。
+  mentions: 1
+  status: candidate
+  figures: []
+- name: 朱利安·侯德
+  name_en: Julian Holder
+  names_in_text:
+  - 朱利安·侯德
+  - Julian Holder
+  type_hint: person
+  hint_by:
+  - 中文名+括号英文名
+  segments:
+  - c23.s15.p06
+  lines:
+  - 459
+  sample_sentence: 在书和文章中对英国现代主义方面进行思考的，有朱利安·侯德（Julian Holder）的《“日常生活的设计”：英国现代主义的提升（1912—1944）》，该文收
+  mentions: 1
+  status: candidate
+  figures: []
+- name: 李-艾略特
+  name_en: ''
+  names_in_text:
+  - 李-艾略特
+  type_hint: work
+  hint_by:
+  - 图版图23.15
+  segments: []
+  lines:
+  - 330
+  sample_sentence: 李-艾略特, 帝国航空海报, 1935 年。
+  mentions: 1
+  status: candidate
+  figures:
+  - 图23.15
+- name: 条航线上建立起国皇室包厢服务
+  name_en: Empire Services
+  names_in_text:
+  - 条航线上建立起国皇室包厢服务
+  - Empire Services
+  type_hint: person
+  hint_by:
+  - 中文名+括号英文名
+  segments:
+  - c23.s10.p02
+  lines:
+  - 307
+  sample_sentence: 1927年，在最开始建立了欧洲航线的客服 服务之后，帝国航空公司（Imperial Airways）开始在波斯湾从开罗到伊拉克巴士拉这条航线上建立起国皇室包厢服
+  mentions: 1
+  status: candidate
+  figures: []
+- name: 来自威廉·克洛福德
+  name_en: William Crawford
+  names_in_text:
+  - 来自威廉·克洛福德
+  - William Crawford
+  type_hint: person
+  hint_by:
+  - 中文名+括号英文名
+  segments:
+  - c23.s12.p13
+  lines:
+  - 374
+  sample_sentence: 尽管蒙纳公司随后继续复兴了几种古典字体，但在广告和相关目的的活动中，公司也会委托一些现代设计师去补充“Gill Sans”字体的使用，其中就有艾希莉·克劳福德（
+  mentions: 1
+  status: candidate
+  figures: []
+- name: 杰克·普瑞查德
+  name_en: Jack Pritchard
+  names_in_text:
+  - 杰克·普瑞查德
+  - Jack Pritchard
+  type_hint: person
+  hint_by:
+  - 中文名+括号英文名
+  segments:
+  - c23.s15.p07
+  lines:
+  - 461
+  sample_sentence: 一些介绍制造与销售现代家具公司的著作与文章有：芭芭拉·蒂尔森（Barbara Tilson）的《家具计划1932—1938：关联德国》，该文收在《设计史杂志》，
+  mentions: 1
+  status: candidate
+  figures: []
+- name: 杰克·贝丁顿
+  name_en: Jack Beddington
+  names_in_text:
+  - 杰克·贝丁顿
+  - Jack Beddington
+  type_hint: person
+  hint_by:
+  - 中文名+括号英文名+生卒年1893—1959
+  segments:
+  - c23.s07.p12
+  lines:
+  - 233
+  sample_sentence: 为了发起一场新的广告活动，壳牌公司聘用了杰克·贝丁顿（Jack Beddington, 1893—1959），他在1929年成为该公司的公关经理。
+  mentions: 1
+  status: candidate
+  figures: []
+- name: 杰拉尔德·普赖斯
+  name_en: Gerald Spencer Pryse
+  names_in_text:
+  - 杰拉尔德·普赖斯
+  - Gerald Spencer Pryse
+  type_hint: person
+  hint_by:
+  - 中文名+括号英文名
+  segments:
+  - c23.s00.p03
+  lines:
+  - 10
+  sample_sentence: 这些招贴中丰富多彩的表现形式，其实不比地铁系统广告缺乏表现力。
+  mentions: 1
+  status: candidate
+  figures: []
+- name: 杰拉尔德·萨莫斯
+  name_en: Gerald Summers
+  names_in_text:
+  - 杰拉尔德·萨莫斯
+  - Gerald Summers
+  type_hint: person
+  hint_by:
+  - 中文名+括号英文名+生卒年1899—1967
+  segments:
+  - c23.s04.p09
+  lines:
+  - 138
+  sample_sentence: 另外一个短期存活的公司是迈克简易家具股份有限公司（Makers of Simple Furniture Ltd.），这家公司生产限量版的现代家具。
+  mentions: 1
+  status: candidate
+  figures: []
+- name: 极少主义
+  name_en: ''
+  names_in_text:
+  - 极少主义
+  type_hint: term
+  hint_by:
+  - 引号内术语
+  segments:
+  - c23.s04.p03
+  lines:
+  - 118
+  sample_sentence: 1933年，普里查德和威尔斯·科茨成立了一个建筑公司，很快这个公司改名为“Isokon股份有限公司”，公司的目标是设计标准化房间的原型，这一雄心壮志很快被纳入公
+  mentions: 1
+  status: candidate
+  figures: []
+- name: 柏林顿宫展
+  name_en: Burlington House
+  names_in_text:
+  - 柏林顿宫展
+  - Burlington House
+  type_hint: person
+  hint_by:
+  - 中文名+括号英文名
+  segments:
+  - c23.s03.p04
+  lines:
+  - 110
+  sample_sentence: 1933 年的多兰大厅展（Dorland Hall Exhibition）和两年之后的柏林顿宫展（Burlington House），它们在很大程度上传播了关于
+  mentions: 1
+  status: candidate
+  figures: []
+- name: 柯温出版社
+  name_en: Curwen Press
+  names_in_text:
+  - 柯温出版社
+  - Curwen Press
+  type_hint: person
+  hint_by:
+  - 中文名+括号英文名
+  segments:
+  - c23.s12.p02
+  lines:
+  - 343
+  sample_sentence: 与推进德国“新印刷术”的扬·奇肖尔德（Jan Tschichold）不一样的是，莫里森在此之前并不是一名印刷工人。
+  mentions: 1
+  status: candidate
+  figures: []
+- name: 格尼·尼坦
+  name_en: Gurney Nuttin
+  names_in_text:
+  - 格尼·尼坦
+  - Gurney Nuttin
+  type_hint: person
+  hint_by:
+  - 中文名+括号英文名
+  segments:
+  - c23.s07.p02
+  lines:
+  - 206
+  sample_sentence: 像欧洲其他国家一样，英国最开始聚焦于奢侈汽车，而非像T型小汽车一样供大众使用。
+  mentions: 1
+  status: candidate
+  figures: []
+- name: 正如插画家哈尔·伍尔夫
+  name_en: Hal Woolf
+  names_in_text:
+  - 正如插画家哈尔·伍尔夫
+  - Hal Woolf
+  type_hint: person
+  hint_by:
+  - 中文名+括号英文名+生卒年1902—1962
+  segments:
+  - c23.s10.p09
+  lines:
+  - 335
+  sample_sentence: 艺术家为招贴广告做设计的形式有许多变化，比如从英国结构主义画家本·尼克尔森的抽象形式，到商业艺术家的图解形式都有。
+  mentions: 1
+  status: candidate
+  figures: []
+- name: 毛利塔里亚
+  name_en: Mauretania
+  names_in_text:
+  - 毛利塔里亚
+  - Mauretania
+  type_hint: term
+  hint_by:
+  - 中文名+括号英文名
+  segments:
+  - c23.s09.p01
+  lines:
+  - 287
+  sample_sentence: 在20世纪20年代与30年代早期，法国游轮的室内装饰设计——巴黎地区与诺曼底——为世界其他航线的游轮建立了一种新的设计标准。
+  mentions: 1
+  status: candidate
+  figures: []
+- name: 汉堡包
+  name_en: ''
+  names_in_text:
+  - 汉堡包
+  type_hint: term
+  hint_by:
+  - 引号内术语
+  segments:
+  - c23.s08.p04
+  lines:
+  - 265
+  sample_sentence: 气动力学的启发，在一定意义上，伯灵顿·瑟弗（Burlington Zephyr）所设计的“飞行的汉堡包”（Fliegende Hamburger）被看成是美国第
+  mentions: 1
+  status: candidate
+  figures: []
+- name: 汉德欧
+  name_en: P. M. Handover
+  names_in_text:
+  - 汉德欧
+  - P. M. Handover
+  type_hint: term
+  hint_by:
+  - 中文名+括号英文名
+  segments:
+  - c23.s15.p10
+  lines:
+  - 467
+  sample_sentence: 关于书籍设计的讨论，我们可以从以下文中找到：P. M. 汉德欧（P. M. Handover）的《英国的书籍印刷》，该文收于肯尼思·德（Kenneth Day）
+  mentions: 1
+  status: candidate
+  figures: []
+- name: 汤姆·埃克斯利
+  name_en: Tom Eckersley
+  names_in_text:
+  - 汤姆·埃克斯利
+  - Tom Eckersley
+  type_hint: person
+  hint_by:
+  - 中文名+括号英文名
+  segments:
+  - c23.s13.p10
+  lines:
+  - 416
+  sample_sentence: 在20世纪30年代中期，许多平面设计师从欧洲其他国家移民到英国，他们像本地设计师一样，开始广泛地使用现代主义的手法。
+  mentions: 1
+  status: candidate
+  figures: []
+- name: 汤姆·珀维斯
+  name_en: Tom Purvis
+  names_in_text:
+  - 汤姆·珀维斯
+  - Tom Purvis
+  type_hint: person
+  hint_by:
+  - 中文名+括号英文名+生卒年1888—1959
+  segments:
+  - c23.s08.p06
+  lines:
+  - 269
+  sample_sentence: 伦敦与东北地区铁路公司中许多艺术家之前都曾为伦敦地铁做过招贴设计。
+  mentions: 1
+  status: candidate
+  figures:
+  - 图23.12
+- name: 汽车文化
+  name_en: ''
+  names_in_text:
+  - 汽车文化
+  type_hint: procedure
+  hint_by:
+  - 词尾「文化」
+  segments:
+  - c23.s07.p07
+  lines:
+  - 216
+  sample_sentence: 莫里斯的主要对手是赫伯特·奥斯丁(Herbert Austin, 1866—1941)，赫伯特·奥斯丁在1905年建立了自己的汽车工厂，并在一战期间获得绝 对的
+  mentions: 1
+  status: candidate
+  figures: []
+- name: 沃尔特·格罗皮乌斯
+  name_en: Walter Gropius
+  names_in_text:
+  - 沃尔特·格罗皮乌斯
+  - Walter Gropius
+  type_hint: person
+  hint_by:
+  - 中文名+括号英文名
+  segments:
+  - c23.s04.p05
+  lines:
+  - 122
+  sample_sentence: 作为一名家具设计师，科茨为P.E.L.有限责任公司设计了钢制椅和沙发床，为“Isokon”设计夹板书柜。
+  mentions: 1
+  status: candidate
+  figures: []
+- name: 波林·马奇
+  name_en: Pauline Madge
+  names_in_text:
+  - 波林·马奇
+  - Pauline Madge
+  type_hint: person
+  hint_by:
+  - 中文名+括号英文名
+  segments:
+  - c23.s15.p09
+  lines:
+  - 465
+  sample_sentence: （Robin Kinross）的《赫伯特·里德的〈艺术与工业〉：一种历史》，刊于《设计史杂志》，卷1，第1期（1988年）；还有波林·马奇（Pauline Ma
+  mentions: 1
+  status: candidate
+  figures: []
+- name: 洛德·戈雷尔
+  name_en: Lord Gorrell
+  names_in_text:
+  - 洛德·戈雷尔
+  - Lord Gorrell
+  type_hint: person
+  hint_by:
+  - 中文名+括号英文名
+  segments:
+  - c23.s03.p02
+  lines:
+  - 106
+  sample_sentence: 在 BBC 访谈节目的前一年，英国商业部发布了一项报告，名称为“优秀设计与日常用品的生产与展览”，这项报告是洛德·戈雷尔（Lord Gorrell）主持的，因而
+  mentions: 1
+  status: candidate
+  figures: []
+- name: 流畅设计形式
+  name_en: ''
+  names_in_text:
+  - 流畅设计形式
+  type_hint: term
+  hint_by:
+  - 引号内术语
+  segments:
+  - c23.s05.p01
+  lines:
+  - 148
+  sample_sentence: 与家具产业一样，陶瓷、玻璃、银器和纺织之类的厂家也接受了现代运动中几何形式，而还有一些拥护现代主义的厂家倾向于法国现代设计 风格。
+  mentions: 1
+  status: candidate
+  figures: []
+- name: 浓缩保卫尔牛肉汁
+  name_en: Bovril
+  names_in_text:
+  - 浓缩保卫尔牛肉汁
+  - Bovril
+  type_hint: term
+  hint_by:
+  - 中文名+括号英文名
+  segments:
+  - c23.s13.p12
+  lines:
+  - 428
+  sample_sentence: 相比而言，英国商业艺术家中大多数都首先认为自己是画家或者插画师，而不是设计师。
+  mentions: 1
+  status: candidate
+  figures: []
+- name: 浮世绘
+  name_en: ''
+  names_in_text:
+  - 浮世绘
+  type_hint: term
+  hint_by:
+  - 引号内术语
+  segments:
+  - c23.s08.p07
+  lines:
+  - 271
+  sample_sentence: 珀维斯设计的人物与德国路德维希·霍尔维恩（Ludwig Hohlwein）的海报有密切关系，但霍尔维恩早已经不再使用单调的色彩，而是在其人物上增加了更多表现形式
+  mentions: 1
+  status: candidate
+  figures: []
+- name: 海报小组委员会
+  name_en: Poster Sub-Committee
+  names_in_text:
+  - 海报小组委员会
+  - Poster Sub-Committee
+  type_hint: person
+  hint_by:
+  - 中文名+括号英文名
+  segments:
+  - c23.s00.p02
+  lines:
+  - 8
+  sample_sentence: 营销管理局的顾问团成员中就有威廉·克洛福德（William Crawford, 1840—1922）爵士，他是英国广告代理商行业的领导者之一，曾经主持过公众委员
+  mentions: 1
+  status: candidate
+  figures: []
+- name: 深夜邮件
+  name_en: ''
+  names_in_text:
+  - 深夜邮件
+  type_hint: term
+  hint_by:
+  - 引号内术语
+  segments:
+  - c23.s13.p11
+  lines:
+  - 426
+  sample_sentence: 1933年，史蒂芬·塔伦茨在邮政总局担任公关经理，而1933年帝国营销管理局（Empire Marketing Board）停止了运营。
+  mentions: 1
+  status: candidate
+  figures: []
+- name: 温德姆·刘易斯
+  name_en: Wyndham Lewis
+  names_in_text:
+  - 温德姆·刘易斯
+  - Wyndham Lewis
+  type_hint: person
+  hint_by:
+  - 中文名+括号英文名
+  segments:
+  - c23.s13.p06
+  lines:
+  - 397
+  sample_sentence: 1915年，考福尔来到英国，除了其中一段时间在国外，其他时间都在英国，一直到1940年他回到美国。
+  mentions: 1
+  status: candidate
+  figures: []
+- name: 温迪·卡普兰
+  name_en: Wendy Kaplan
+  names_in_text:
+  - 温迪·卡普兰
+  - Wendy Kaplan
+  type_hint: person
+  hint_by:
+  - 中文名+括号英文名
+  segments:
+  - c23.s15.p02
+  lines:
+  - 451
+  sample_sentence: 相关的书籍、书的章节和文章包括：詹姆斯·皮托（James Peto）和堂娜·拉芙黛（Donna Loveday）的《现代英国（1929—1939）》，展览目录《
+  mentions: 1
+  status: candidate
+  figures: []
+- name: 燕子边车公司
+  name_en: Swallow Sidecar Company
+  names_in_text:
+  - 燕子边车公司
+  - Swallow Sidecar Company
+  type_hint: person
+  hint_by:
+  - 中文名+括号英文名
+  segments:
+  - c23.s07.p04
+  lines:
+  - 210
+  sample_sentence: 战后捷豹汽车的光滑圆形曲面，有着与阿斯顿·马丁（Aston Martin）不一样的起点。
+  mentions: 1
+  status: candidate
+  figures: []
+- name: 爱德华·约翰斯顿
+  name_en: Edward Johnston
+  names_in_text:
+  - 爱德华·约翰斯顿
+  - Edward Johnston
+  type_hint: person
+  hint_by:
+  - 中文名+括号英文名
+  segments:
+  - c23.s12.p04
+  lines:
+  - 347
+  sample_sentence: 尽管自身还是一名传统主义者，莫里森意识到了蒙纳的需求，至少需要一种现代字体进行使用。
+  mentions: 1
+  status: candidate
+  figures: []
+- name: 爵士时代
+  name_en: ''
+  names_in_text:
+  - 爵士时代
+  type_hint: term
+  hint_by:
+  - 词尾「时代」
+  segments:
+  - c23.s05.p02
+  lines:
+  - 158
+  sample_sentence: 莫里还为史蒂文森 & 威廉姆斯（Stevens & Williams）工厂设计过玻璃水瓶和葡萄酒杯，所采用的是简单干净的形状，史蒂文森 & 威廉姆斯工厂设计了“
+  mentions: 1
+  status: candidate
+  figures: []
+- name: 爵士时代鸡尾酒系列
+  name_en: ''
+  names_in_text:
+  - 爵士时代鸡尾酒系列
+  type_hint: term
+  hint_by:
+  - 引号内术语
+  segments:
+  - c23.s05.p02
+  lines:
+  - 158
+  sample_sentence: 莫里还为史蒂文森 & 威廉姆斯（Stevens & Williams）工厂设计过玻璃水瓶和葡萄酒杯，所采用的是简单干净的形状，史蒂文森 & 威廉姆斯工厂设计了“
+  mentions: 1
+  status: candidate
+  figures: []
+- name: 牛奶市场营销局
+  name_en: Milk Marketing Board
+  names_in_text:
+  - 牛奶市场营销局
+  - Milk Marketing Board
+  type_hint: person
+  hint_by:
+  - 中文名+括号英文名
+  segments:
+  - c23.s12.p13
+  lines:
+  - 374
+  sample_sentence: 尽管蒙纳公司随后继续复兴了几种古典字体，但在广告和相关目的的活动中，公司也会委托一些现代设计师去补充“Gill Sans”字体的使用，其中就有艾希莉·克劳福德（
+  mentions: 1
+  status: candidate
+  figures: []
+- name: 牛津
+  name_en: ''
+  names_in_text:
+  - 牛津
+  type_hint: term
+  hint_by:
+  - 引号内术语
+  segments:
+  - c23.s07.p05
+  lines:
+  - 212
+  sample_sentence: 在小汽车市场，最初与福特汽车进行竞争的两个公司是莫里斯和奥斯丁。
+  mentions: 1
+  status: candidate
+  figures: []
+- name: 玛丽·施罗德
+  name_en: Mary Schoeser
+  names_in_text:
+  - 玛丽·施罗德
+  - Mary Schoeser
+  type_hint: person
+  hint_by:
+  - 中文名+括号英文名
+  segments:
+  - c23.s15.p05
+  lines:
+  - 457
+  sample_sentence: 设计委员会出版了一系列很好的关于英国重要设计师的小传记。
+  mentions: 1
+  status: candidate
+  figures: []
+- name: 玛丽安·斯特劳布
+  name_en: Marianne Straub
+  names_in_text:
+  - 玛丽安·斯特劳布
+  - Marianne Straub
+  type_hint: person
+  hint_by:
+  - 中文名+括号英文名
+  segments:
+  - c23.s15.p05
+  lines:
+  - 457
+  sample_sentence: 设计委员会出版了一系列很好的关于英国重要设计师的小传记。
+  mentions: 1
+  status: candidate
+  figures: []
+- name: 玛格丽特·詹姆斯
+  name_en: MargaretCalkin James
+  names_in_text:
+  - 玛格丽特·詹姆斯
+  - MargaretCalkin James
+  type_hint: person
+  hint_by:
+  - 中文名+括号英文名+生卒年1895—1985
+  segments:
+  - c23.s01.p08
+  lines:
+  - 49
+  sample_sentence: 他的主要策略是对目的地这一意象的重视，比如动物园、剧场、公园、音乐厅、周边乡村和一些特别的诸如奥林匹亚汽车展和英国工业展之类的重要事件。
+  mentions: 1
+  status: candidate
+  figures: []
+- name: 现代生活
+  name_en: ''
+  names_in_text:
+  - 现代生活
+  type_hint: term
+  hint_by:
+  - 引号内术语
+  segments:
+  - c23.s03.p01
+  lines:
+  - 104
+  sample_sentence: 1933年，除了伦敦及其分布世界的工作室和办公室的现代家具任务之外，BBC还在其广播节目中开办了“设计与现代生活”的系列收音机谈话节目，这一谈话节目的主题很广泛
+  mentions: 1
+  status: candidate
+  figures: []
+- name: 现代艺术展
+  name_en: ''
+  names_in_text:
+  - 现代艺术展
+  type_hint: term
+  hint_by:
+  - 引号内术语
+  segments:
+  - c23.s02.p03
+  lines:
+  - 88
+  sample_sentence: 1928年，关于法国现代设计介绍到英国的更可靠证据与华林&吉洛公司（Waring&Gillow）有关。
+  mentions: 1
+  status: candidate
+  figures: []
+- name: 理想家居展
+  name_en: ''
+  names_in_text:
+  - 理想家居展
+  type_hint: term
+  hint_by:
+  - 引号内术语
+  segments:
+  - c23.s03.p04
+  lines:
+  - 110
+  sample_sentence: 1933 年的多兰大厅展（Dorland Hall Exhibition）和两年之后的柏林顿宫展（Burlington House），它们在很大程度上传播了关于
+  mentions: 1
+  status: candidate
+  figures: []
+- name: 理查德
+  name_en: J. M. Richards
+  names_in_text:
+  - 理查德
+  - J. M. Richards
+  type_hint: term
+  hint_by:
+  - 中文名+括号英文名
+  segments:
+  - c23.s15.p06
+  lines:
+  - 459
+  sample_sentence: 在书和文章中对英国现代主义方面进行思考的，有朱利安·侯德（Julian Holder）的《“日常生活的设计”：英国现代主义的提升（1912—1944）》，该文收
+  mentions: 1
+  status: candidate
+  figures: []
+- name: 瑞士海报画家利奥·马弗特
+  name_en: Leo Marfurt
+  names_in_text:
+  - 瑞士海报画家利奥·马弗特
+  - Leo Marfurt
+  type_hint: person
+  hint_by:
+  - 中文名+括号英文名+生卒年1894—1977
+  segments:
+  - c23.s08.p06
+  lines:
+  - 269
+  sample_sentence: 伦敦与东北地区铁路公司中许多艺术家之前都曾为伦敦地铁做过招贴设计。
+  mentions: 1
+  status: candidate
+  figures: []
+- name: 瓦尔鲍姆
+  name_en: Walbaum
+  names_in_text:
+  - 瓦尔鲍姆
+  - Walbaum
+  type_hint: term
+  hint_by:
+  - 中文名+括号英文名
+  segments:
+  - c23.s12.p03
+  lines:
+  - 345
+  sample_sentence: 除了为蒙纳公司做字体设计之外，莫里森还是一名杰出的印刷历史学家。
+  mentions: 1
+  status: candidate
+  figures: []
+- name: 画家伦德·汉弗莱斯
+  name_en: Lund Humphries
+  names_in_text:
+  - 画家伦德·汉弗莱斯
+  - Lund Humphries
+  type_hint: person
+  hint_by:
+  - 中文名+括号英文名
+  segments:
+  - c23.s13.p08
+  lines:
+  - 412
+  sample_sentence: 1932年，考福尔开始与画家伦德·汉弗莱斯（Lund Humphries）建立了联系。
+  mentions: 1
+  status: candidate
+  figures: []
+- name: 画家本·尼克尔森
+  name_en: Ben Nicholson
+  names_in_text:
+  - 画家本·尼克尔森
+  - Ben Nicholson
+  type_hint: person
+  hint_by:
+  - 中文名+括号英文名+生卒年1894—1982
+  segments:
+  - c23.s04.p04
+  lines:
+  - 120
+  sample_sentence: 当在朗街公寓项目工作的时候，科茨活跃 在两个组织之间，即“火星”（MARS）与“第一单元”（Unit One），这两个组织分别在现代建筑与设计方面有自身的特色。
+  mentions: 1
+  status: candidate
+  figures: []
+- name: 番红花
+  name_en: ''
+  names_in_text:
+  - 番红花
+  type_hint: term
+  hint_by:
+  - 引号内术语
+  segments:
+  - c23.s05.p03
+  lines:
+  - 160
+  sample_sentence: 很多彩色瓷器是由苏西·库珀（Susie Cooper, 1902—1995）和克拉里斯·克利夫（Clarice Cliff, 1899—1972）进行设计的。
+  mentions: 1
+  status: candidate
+  figures: []
+- name: 皮埃尔·让纳雷
+  name_en: Pierre Jeanneret
+  names_in_text:
+  - 皮埃尔·让纳雷
+  - Pierre Jeanneret
+  type_hint: person
+  hint_by:
+  - 中文名+括号英文名
+  segments:
+  - c23.s04.p02
+  lines:
+  - 116
+  sample_sentence: 主导时期，即成功完成BBC室内设计的三位设计师麦格拉斯、科茨和希玛耶夫。
+  mentions: 1
+  status: candidate
+  figures: []
+- name: 目朗街公寓
+  name_en: Lawn Road Flats
+  names_in_text:
+  - 目朗街公寓
+  - Lawn Road Flats
+  type_hint: person
+  hint_by:
+  - 中文名+括号英文名
+  segments:
+  - c23.s04.p03
+  lines:
+  - 118
+  sample_sentence: 1933年，普里查德和威尔斯·科茨成立了一个建筑公司，很快这个公司改名为“Isokon股份有限公司”，公司的目标是设计标准化房间的原型，这一雄心壮志很快被纳入公
+  mentions: 1
+  status: candidate
+  figures: []
+- name: 福尼尔
+  name_en: Fournier
+  names_in_text:
+  - 福尼尔
+  - Fournier
+  type_hint: term
+  hint_by:
+  - 中文名+括号英文名
+  segments:
+  - c23.s12.p03
+  lines:
+  - 345
+  sample_sentence: 除了为蒙纳公司做字体设计之外，莫里森还是一名杰出的印刷历史学家。
+  mentions: 1
+  status: candidate
+  figures: []
+- name: 移民设计师包括汉斯·施莱格
+  name_en: Hans Schleger
+  names_in_text:
+  - 移民设计师包括汉斯·施莱格
+  - Hans Schleger
+  type_hint: person
+  hint_by:
+  - 中文名+括号英文名
+  segments:
+  - c23.s13.p10
+  lines:
+  - 416
+  sample_sentence: 在20世纪30年代中期，许多平面设计师从欧洲其他国家移民到英国，他们像本地设计师一样，开始广泛地使用现代主义的手法。
+  mentions: 1
+  status: candidate
+  figures: []
+- name: 简·乐·维特
+  name_en: Jan Le Witt
+  names_in_text:
+  - 简·乐·维特
+  - Jan Le Witt
+  type_hint: person
+  hint_by:
+  - 中文名+括号英文名+生卒年1907—1991
+  segments:
+  - c23.s13.p08
+  lines:
+  - 412
+  sample_sentence: 1932年，考福尔开始与画家伦德·汉弗莱斯（Lund Humphries）建立了联系。
+  mentions: 1
+  status: candidate
+  figures: []
+- name: 米尔纳·格雷
+  name_en: Milner Gray
+  names_in_text:
+  - 米尔纳·格雷
+  - Milner Gray
+  type_hint: person
+  hint_by:
+  - 中文名+括号英文名+生卒年1899—1997
+  segments:
+  - c23.s01.p02
+  lines:
+  - 18
+  sample_sentence: 对于佩夫斯纳所描述的问题，英国各方面也在努力寻找解决方案。
+  mentions: 1
+  status: candidate
+  figures: []
+- name: 米沙·布莱克
+  name_en: Misha Black
+  names_in_text:
+  - 米沙·布莱克
+  - Misha Black
+  type_hint: person
+  hint_by:
+  - 中文名+括号英文名
+  segments:
+  - c23.s15.p05
+  lines:
+  - 457
+  sample_sentence: 设计委员会出版了一系列很好的关于英国重要设计师的小传记。
+  mentions: 1
+  status: candidate
+  figures: []
+- name: 米莉森特·简·泰普林
+  name_en: Millicent Jane Taplin
+  names_in_text:
+  - 米莉森特·简·泰普林
+  - Millicent Jane Taplin
+  type_hint: person
+  hint_by:
+  - 中文名+括号英文名
+  segments:
+  - c23.s15.p05
+  lines:
+  - 457
+  sample_sentence: 设计委员会出版了一系列很好的关于英国重要设计师的小传记。
+  mentions: 1
+  status: candidate
+  figures: []
+- name: 红犀牛
+  name_en: ''
+  names_in_text:
+  - 红犀牛
+  type_hint: term
+  hint_by:
+  - 引号内术语
+  segments:
+  - c23.s05.p09
+  lines:
+  - 179
+  sample_sentence: Radio Company），在形式、材料和产品方法上开辟了一条大胆的路径。
+  mentions: 1
+  status: candidate
+  figures: []
+- name: 约翰·休伊特
+  name_en: John Hewitt
+  names_in_text:
+  - 约翰·休伊特
+  - John Hewitt
+  type_hint: person
+  hint_by:
+  - 中文名+括号英文名
+  segments:
+  - c23.s15.p10
+  lines:
+  - 467
+  sample_sentence: 关于书籍设计的讨论，我们可以从以下文中找到：P. M. 汉德欧（P. M. Handover）的《英国的书籍印刷》，该文收于肯尼思·德（Kenneth Day）
+  mentions: 1
+  status: candidate
+  figures: []
+- name: 约翰·格劳克
+  name_en: John Gloag
+  names_in_text:
+  - 约翰·格劳克
+  - John Gloag
+  type_hint: person
+  hint_by:
+  - 中文名+括号英文名
+  segments:
+  - c23.s15.p08
+  lines:
+  - 463
+  sample_sentence: '设计批评的著作有: 安东尼·伯特伦(Anthony Bertram) 的《设计》；诺埃尔·卡林顿（Noel Carrington）的《英国的工业设计》；约翰·格'
+  mentions: 1
+  status: candidate
+  figures: []
+- name: 约翰·格里尔逊
+  name_en: John Grierson
+  names_in_text:
+  - 约翰·格里尔逊
+  - John Grierson
+  type_hint: person
+  hint_by:
+  - 中文名+括号英文名
+  segments:
+  - c23.s00.p01
+  lines:
+  - 6
+  sample_sentence: 的持续年份是1926年至1933年。
+  mentions: 1
+  status: candidate
+  figures: []
+- name: 约翰·罗伊
+  name_en: John Gilroy
+  names_in_text:
+  - 约翰·罗伊
+  - John Gilroy
+  type_hint: person
+  hint_by:
+  - 中文名+括号英文名+生卒年1898—1985
+  segments:
+  - c23.s13.p13
+  lines:
+  - 430
+  sample_sentence: 这种自由幽默式的表达方式，最有名的是约翰·罗伊（John Gilroy, 1898—1985）为吉尼斯啤酒设计的一系列招贴广告。
+  mentions: 1
+  status: candidate
+  figures:
+  - 图23.21
+- name: 纺织工业
+  name_en: ''
+  names_in_text:
+  - 纺织工业
+  type_hint: procedure
+  hint_by:
+  - 词尾「工业」
+  segments:
+  - c23.s05.p07
+  lines:
+  - 168
+  sample_sentence: 当时，威尔顿皇家地毯厂和爱丁堡纺织厂是最有名的工厂，这两家工厂可以生产有着抽象设计的多节地毯。
+  mentions: 1
+  status: candidate
+  figures: []
+- name: 维克多·马格林
+  name_en: Victor Margolin
+  names_in_text:
+  - 维克多·马格林
+  - Victor Margolin
+  type_hint: person
+  hint_by:
+  - 中文名+括号英文名
+  segments:
+  - c23.s15.p03
+  lines:
+  - 453
+  sample_sentence: 在这一时期，伍德汉姆还写了其他随笔和论文，其中有《1935年工业中的英国艺术》，该文刊载于《设计与工业：工业化的影响与设计中的技术变化》，还有一篇论文《两次大战
+  mentions: 1
+  status: candidate
+  figures: []
+- name: 罗伯特·吉宾斯
+  name_en: Robert Gibbings
+  names_in_text:
+  - 罗伯特·吉宾斯
+  - Robert Gibbings
+  type_hint: person
+  hint_by:
+  - 中文名+括号英文名+生卒年1889—1958
+  segments:
+  - c23.s12.p08
+  lines:
+  - 360
+  sample_sentence: 吉尔设计的其他字体如“佩尔佩图阿”（Perpetua）（1929—1930）和“戈尔登可克瑞”（Golden Cockerel）（1929），这两种都更加倾向于
+  mentions: 1
+  status: candidate
+  figures: []
+- name: 罗伯特·杜德利·贝斯特
+  name_en: Robert Dudley Best
+  names_in_text:
+  - 罗伯特·杜德利·贝斯特
+  - Robert Dudley Best
+  type_hint: person
+  hint_by:
+  - 中文名+括号英文名+生卒年1892—1984
+  segments:
+  - c23.s05.p11
+  lines:
+  - 183
+  sample_sentence: 或许，在20世纪30年代，英国电器设计中最有影响力、其影响力也最持久的是乔治·卡沃丹（George Carwardine）所设计的安格泡灯（图23.08）。
+  mentions: 1
+  status: candidate
+  figures: []
+- name: 罗得西亚
+  name_en: Rhodesia
+  names_in_text:
+  - 罗得西亚
+  - Rhodesia
+  type_hint: term
+  hint_by:
+  - 中文名+括号英文名
+  segments:
+  - c23.s00.p04
+  lines:
+  - 12
+  sample_sentence: 营销管理局海报营销的潜在战略是“互补经济”的表现形式，“互补经济”意味着殖民地在原材料方面的供给，于是在插图中表现的是殖民地领土将自身的原材料送到英国以换取工业
+  mentions: 1
+  status: candidate
+  figures: []
+- name: 美国摄影师曼·雷
+  name_en: Man Ray
+  names_in_text:
+  - 美国摄影师曼·雷
+  - Man Ray
+  type_hint: person
+  hint_by:
+  - 中文名+括号英文名
+  segments:
+  - c23.s01.p09
+  lines:
+  - 59
+  sample_sentence: '皮克同样也雇佣其他海外艺术家，其中包括法国现代画家珍·杜巴斯（Jean Dupas）、匈牙利艺术家拉兹洛·莫霍利-纳吉（László Moholy-Nagy, '
+  mentions: 1
+  status: candidate
+  figures: []
+- name: 美好一天
+  name_en: ''
+  names_in_text:
+  - 美好一天
+  type_hint: term
+  hint_by:
+  - 引号内术语
+  segments:
+  - c23.s13.p15
+  lines:
+  - 441
+  sample_sentence: 理商 S. H. 班森所聘用的艺术家，他设计了许多幽默的形式，有名的主题包括“吉尼斯黑啤酒的美好一天”“吉尼斯黑啤酒，我的天使”和“吉尼斯黑啤带给你力量”。
+  mentions: 1
+  status: candidate
+  figures: []
+- name: 考福尔
+  name_en: ''
+  names_in_text:
+  - 考福尔
+  type_hint: work
+  hint_by:
+  - 图版图23.19
+  segments: []
+  lines:
+  - 405
+  sample_sentence: 考福尔，《当代艺术》，封面，1936 年。
+  mentions: 1
+  status: candidate
+  figures:
+  - 图23.19
+- name: 而康沃尔
+  name_en: Cornwall
+  names_in_text:
+  - 而康沃尔
+  - Cornwall
+  type_hint: term
+  hint_by:
+  - 中文名+括号英文名
+  segments:
+  - c23.s08.p09
+  lines:
+  - 283
+  sample_sentence: 伦敦、英格兰中部和苏格兰铁路部门的少量 现代招贴是委托法国艺术家 A. M. 卡桑尔德设计的，卡桑尔德则是这家公司主导设计哲学的一个例外，不过他对公司广告的整体
+  mentions: 1
+  status: candidate
+  figures: []
+- name: 肖特兄弟公司
+  name_en: Short Brothers
+  names_in_text:
+  - 肖特兄弟公司
+  - Short Brothers
+  type_hint: person
+  hint_by:
+  - 中文名+括号英文名
+  segments:
+  - c23.s10.p02
+  lines:
+  - 307
+  sample_sentence: 1927年，在最开始建立了欧洲航线的客服 服务之后，帝国航空公司（Imperial Airways）开始在波斯湾从开罗到伊拉克巴士拉这条航线上建立起国皇室包厢服
+  mentions: 1
+  status: candidate
+  figures: []
+- name: 肯尼思·德
+  name_en: Kenneth Day
+  names_in_text:
+  - 肯尼思·德
+  - Kenneth Day
+  type_hint: person
+  hint_by:
+  - 中文名+括号英文名
+  segments:
+  - c23.s15.p10
+  lines:
+  - 467
+  sample_sentence: 关于书籍设计的讨论，我们可以从以下文中找到：P. M. 汉德欧（P. M. Handover）的《英国的书籍印刷》，该文收于肯尼思·德（Kenneth Day）
+  mentions: 1
+  status: candidate
+  figures: []
+- name: 肯尼思·理查森
+  name_en: Kenneth Richardson
+  names_in_text:
+  - 肯尼思·理查森
+  - Kenneth Richardson
+  type_hint: person
+  hint_by:
+  - 中文名+括号英文名
+  segments:
+  - c23.s15.p07
+  lines:
+  - 461
+  sample_sentence: 一些介绍制造与销售现代家具公司的著作与文章有：芭芭拉·蒂尔森（Barbara Tilson）的《家具计划1932—1938：关联德国》，该文收在《设计史杂志》，
+  mentions: 1
+  status: candidate
+  figures: []
+- name: 自然
+  name_en: ''
+  names_in_text:
+  - 自然
+  type_hint: term
+  hint_by:
+  - 引号内术语
+  segments:
+  - c23.s15.p10
+  lines:
+  - 467
+  sample_sentence: 关于书籍设计的讨论，我们可以从以下文中找到：P. M. 汉德欧（P. M. Handover）的《英国的书籍印刷》，该文收于肯尼思·德（Kenneth Day）
+  mentions: 1
+  status: candidate
+  figures: []
+- name: 航班
+  name_en: ''
+  names_in_text:
+  - 航班
+  type_hint: term
+  hint_by:
+  - 引号内术语
+  segments:
+  - c23.s10.p03
+  lines:
+  - 309
+  sample_sentence: 肖特兄弟公司继续改进“飞船”系列航班，到1936年，帝国航空公司发展了一种四引擎高双翼的飞机，在当时被称为“世界上最为奢华的航班”，装备方面有众多周知的S23号
+  mentions: 1
+  status: candidate
+  figures: []
+- name: 航空公司委托苏西·库珀
+  name_en: Susie Cooper
+  names_in_text:
+  - 航空公司委托苏西·库珀
+  - Susie Cooper
+  type_hint: person
+  hint_by:
+  - 中文名+括号英文名+生卒年1902—1995
+  segments:
+  - c23.s10.p04
+  lines:
+  - 311
+  sample_sentence: 座位方面增加了设计元素，航空公司委托苏西·库珀（Susie Cooper, 1902—1995）设计了一套独特的碗碟，库珀是英国有名的陶瓷艺术家。
+  mentions: 1
+  status: candidate
+  figures: []
+- name: 艰涩
+  name_en: ''
+  names_in_text:
+  - 艰涩
+  type_hint: term
+  hint_by:
+  - 引号内术语
+  segments:
+  - c23.s02.p05
+  lines:
+  - 92
+  sample_sentence: 最初，英国公众认为钢制家具只是适用于医院或办公室。
+  mentions: 1
+  status: candidate
+  figures: []
+- name: 艺术
+  name_en: ''
+  names_in_text:
+  - 艺术
+  type_hint: term
+  hint_by:
+  - 引号内术语
+  segments:
+  - c23.s15.p10
+  lines:
+  - 467
+  sample_sentence: 关于书籍设计的讨论，我们可以从以下文中找到：P. M. 汉德欧（P. M. Handover）的《英国的书籍印刷》，该文收于肯尼思·德（Kenneth Day）
+  mentions: 1
+  status: candidate
+  figures: []
+- name: 艺术家乔治·德诺姆·阿默
+  name_en: George Denholm Armour
+  names_in_text:
+  - 艺术家乔治·德诺姆·阿默
+  - George Denholm Armour
+  type_hint: person
+  hint_by:
+  - 中文名+括号英文名+生卒年1864—1949
+  segments:
+  - c23.s07.p10
+  lines:
+  - 229
+  sample_sentence: 在伦敦地铁系统中的弗兰克·皮克的领导下，壳牌公司发起了一场招贴活动，以鼓励汽车司机到英国各地的城镇与乡村观光，弗兰克·皮克委派当时有名的艺术家与设计师们进行旅行
+  mentions: 1
+  status: candidate
+  figures: []
+- name: 艺术家包括保罗·纳什
+  name_en: Paul Nash
+  names_in_text:
+  - 艺术家包括保罗·纳什
+  - Paul Nash
+  type_hint: person
+  hint_by:
+  - 中文名+括号英文名
+  segments:
+  - c23.s05.p03
+  lines:
+  - 160
+  sample_sentence: 很多彩色瓷器是由苏西·库珀（Susie Cooper, 1902—1995）和克拉里斯·克利夫（Clarice Cliff, 1899—1972）进行设计的。
+  mentions: 1
+  status: candidate
+  figures: []
+- name: 艺术家包括格雷厄姆·萨瑟兰
+  name_en: Graham Sutherland
+  names_in_text:
+  - 艺术家包括格雷厄姆·萨瑟兰
+  - Graham Sutherland
+  type_hint: person
+  hint_by:
+  - 中文名+括号英文名+生卒年1903—1980
+  segments:
+  - c23.s07.p14
+  lines:
+  - 246
+  sample_sentence: 在“快速启动”这一系列设计中，壳牌公司的特点间接地与巨鹰、猫头鹰和水獭的品行联系在一起。
+  mentions: 1
+  status: candidate
+  figures: []
+- name: 艺术装饰运动时期
+  name_en: ''
+  names_in_text:
+  - 艺术装饰运动时期
+  type_hint: term
+  hint_by:
+  - 词尾「时期」
+  segments:
+  - c23.s09.p01
+  lines:
+  - 287
+  sample_sentence: 在20世纪20年代与30年代早期，法国游轮的室内装饰设计——巴黎地区与诺曼底——为世界其他航线的游轮建立了一种新的设计标准。
+  mentions: 1
+  status: candidate
+  figures: []
+- name: 艺术评论家安东尼·伯特伦
+  name_en: Anthony Bertram
+  names_in_text:
+  - 艺术评论家安东尼·伯特伦
+  - Anthony Bertram
+  type_hint: person
+  hint_by:
+  - 中文名+括号英文名+生卒年1897—1978
+  segments:
+  - c23.s05.p14
+  lines:
+  - 192
+  sample_sentence: 另外一个评论家诺埃尔·卡林顿（Noel Carrington, 1895—1989），他也是装帧设计师和出版商，他曾经尝试着将手工艺传统与现代设计需求联合起来。
+  mentions: 1
+  status: candidate
+  figures: []
+- name: 艾伯塔斯
+  name_en: Albertus
+  names_in_text:
+  - 艾伯塔斯
+  - Albertus
+  type_hint: term
+  hint_by:
+  - 中文名+括号英文名
+  segments:
+  - c23.s12.p13
+  lines:
+  - 374
+  sample_sentence: 尽管蒙纳公司随后继续复兴了几种古典字体，但在广告和相关目的的活动中，公司也会委托一些现代设计师去补充“Gill Sans”字体的使用，其中就有艾希莉·克劳福德（
+  mentions: 1
+  status: candidate
+  figures: []
+- name: 艾布拉姆·盖姆斯
+  name_en: Abram Games
+  names_in_text:
+  - 艾布拉姆·盖姆斯
+  - Abram Games
+  type_hint: person
+  hint_by:
+  - 中文名+括号英文名+生卒年1914—1996
+  segments:
+  - c23.s13.p11
+  lines:
+  - 426
+  sample_sentence: 1933年，史蒂芬·塔伦茨在邮政总局担任公关经理，而1933年帝国营销管理局（Empire Marketing Board）停止了运营。
+  mentions: 1
+  status: candidate
+  figures: []
+- name: 艾希莉·克劳福德
+  name_en: Ashley Crawford
+  names_in_text:
+  - 艾希莉·克劳福德
+  - Ashley Crawford
+  type_hint: person
+  hint_by:
+  - 中文名+括号英文名
+  segments:
+  - c23.s12.p13
+  lines:
+  - 374
+  sample_sentence: 尽管蒙纳公司随后继续复兴了几种古典字体，但在广告和相关目的的活动中，公司也会委托一些现代设计师去补充“Gill Sans”字体的使用，其中就有艾希莉·克劳福德（
+  mentions: 1
+  status: candidate
+  figures: []
+- name: 艾德里安·阿林森
+  name_en: Adrian Allinson
+  names_in_text:
+  - 艾德里安·阿林森
+  - Adrian Allinson
+  type_hint: person
+  hint_by:
+  - 中文名+括号英文名+生卒年1890—1959
+  segments:
+  - c23.s00.p03
+  lines:
+  - 10
+  sample_sentence: 这些招贴中丰富多彩的表现形式，其实不比地铁系统广告缺乏表现力。
+  mentions: 1
+  status: candidate
+  figures: []
+- name: 艾略特
+  name_en: Theyre Lee-Elliott
+  names_in_text:
+  - 艾略特
+  - Theyre Lee-Elliott
+  type_hint: person
+  hint_by:
+  - 中文名+括号英文名+生卒年1903—1988
+  segments:
+  - c23.s10.p07
+  lines:
+  - 325
+  sample_sentence: 帝国航空所做的设计有些企业形象的味道。
+  mentions: 1
+  status: candidate
+  figures: []
+- name: 艾薇尔·布莱克
+  name_en: Avril Blake
+  names_in_text:
+  - 艾薇尔·布莱克
+  - Avril Blake
+  type_hint: person
+  hint_by:
+  - 中文名+括号英文名
+  segments:
+  - c23.s15.p05
+  lines:
+  - 457
+  sample_sentence: 设计委员会出版了一系列很好的关于英国重要设计师的小传记。
+  mentions: 1
+  status: candidate
+  figures: []
+- name: 芬玛
+  name_en: Finmar
+  names_in_text:
+  - 芬玛
+  - Finmar
+  type_hint: term
+  hint_by:
+  - 中文名+括号英文名
+  segments:
+  - c23.s04.p12
+  lines:
+  - 144
+  sample_sentence: Shand, 1895—1960）和批评家杰弗里·邦弗瑞（Geoffrey Boumphrey, 1894—1969）成立了“芬玛（Finmar）有限责任公司”
+  mentions: 1
+  status: candidate
+  figures: []
+- name: 芭芭拉·蒂尔森
+  name_en: Barbara Tilson
+  names_in_text:
+  - 芭芭拉·蒂尔森
+  - Barbara Tilson
+  type_hint: person
+  hint_by:
+  - 中文名+括号英文名
+  segments:
+  - c23.s15.p07
+  lines:
+  - 461
+  sample_sentence: 一些介绍制造与销售现代家具公司的著作与文章有：芭芭拉·蒂尔森（Barbara Tilson）的《家具计划1932—1938：关联德国》，该文收在《设计史杂志》，
+  mentions: 1
+  status: candidate
+  figures: []
+- name: 芭芭拉·赫普沃斯
+  name_en: Barbara Hepworth
+  names_in_text:
+  - 芭芭拉·赫普沃斯
+  - Barbara Hepworth
+  type_hint: person
+  hint_by:
+  - 中文名+括号英文名+生卒年1903—1975
+  segments:
+  - c23.s04.p04
+  lines:
+  - 120
+  sample_sentence: 当在朗街公寓项目工作的时候，科茨活跃 在两个组织之间，即“火星”（MARS）与“第一单元”（Unit One），这两个组织分别在现代建筑与设计方面有自身的特色。
+  mentions: 1
+  status: candidate
+  figures: []
+- name: 苏格兰火车头飞人
+  name_en: ''
+  names_in_text:
+  - 苏格兰火车头飞人
+  type_hint: term
+  hint_by:
+  - 引号内术语
+  segments:
+  - c23.s08.p07
+  lines:
+  - 271
+  sample_sentence: 珀维斯设计的人物与德国路德维希·霍尔维恩（Ludwig Hohlwein）的海报有密切关系，但霍尔维恩早已经不再使用单调的色彩，而是在其人物上增加了更多表现形式
+  mentions: 1
+  status: candidate
+  figures: []
+- name: 苏格兰铁路公司
+  name_en: LMS
+  names_in_text:
+  - 苏格兰铁路公司
+  - LMS
+  type_hint: term
+  hint_by:
+  - 中文名+括号英文名
+  segments:
+  - c23.s08.p01
+  lines:
+  - 250
+  sample_sentence: 1921年，铁路法实施之后，英国相当多的铁路建设主要由以下四个公司进行管理：伦敦、英格兰中部和苏格兰铁路公司（LMS）、伦敦与东北地区铁路公司（LNER）、大西
+  mentions: 1
+  status: candidate
+  figures: []
+- name: 苏特·沃登
+  name_en: Suzette Worden
+  names_in_text:
+  - 苏特·沃登
+  - Suzette Worden
+  type_hint: person
+  hint_by:
+  - 中文名+括号英文名
+  segments:
+  - c23.s15.p05
+  lines:
+  - 457
+  sample_sentence: 设计委员会出版了一系列很好的关于英国重要设计师的小传记。
+  mentions: 1
+  status: candidate
+  figures: []
+- name: 苏珊薇拉·库珀
+  name_en: Susan Vera Cooper
+  names_in_text:
+  - 苏珊薇拉·库珀
+  - Susan Vera Cooper
+  type_hint: person
+  hint_by:
+  - 中文名+括号英文名
+  segments:
+  - c23.s15.p05
+  lines:
+  - 457
+  sample_sentence: 设计委员会出版了一系列很好的关于英国重要设计师的小传记。
+  mentions: 1
+  status: candidate
+  figures: []
+- name: 苏西·库珀
+  name_en: Susie Cooper
+  names_in_text:
+  - 苏西·库珀
+  - Susie Cooper
+  type_hint: person
+  hint_by:
+  - 中文名+括号英文名+生卒年1902—1995
+  segments:
+  - c23.s05.p03
+  lines:
+  - 160
+  sample_sentence: 很多彩色瓷器是由苏西·库珀（Susie Cooper, 1902—1995）和克拉里斯·克利夫（Clarice Cliff, 1899—1972）进行设计的。
+  mentions: 1
+  status: candidate
+  figures: []
+- name: 英国大采购
+  name_en: Buy British
+  names_in_text:
+  - 英国大采购
+  - Buy British
+  type_hint: person
+  hint_by:
+  - 中文名+括号英文名
+  segments:
+  - c23.s13.p01
+  lines:
+  - 380
+  sample_sentence: 20世纪二三十年代，英国广告业正处繁荣时期。
+  mentions: 1
+  status: candidate
+  figures: []
+- name: 英国海外航空公司
+  name_en: British Overseas Airways Corporation
+  names_in_text:
+  - 英国海外航空公司
+  - British Overseas Airways Corporation
+  type_hint: person
+  hint_by:
+  - 中文名+括号英文名
+  segments:
+  - c23.s10.p04
+  lines:
+  - 311
+  sample_sentence: 座位方面增加了设计元素，航空公司委托苏西·库珀（Susie Cooper, 1902—1995）设计了一套独特的碗碟，库珀是英国有名的陶瓷艺术家。
+  mentions: 1
+  status: candidate
+  figures: []
+- name: 英国石油
+  name_en: ''
+  names_in_text:
+  - 英国石油
+  type_hint: term
+  hint_by:
+  - 引号内术语
+  segments:
+  - c23.s07.p11
+  lines:
+  - 231
+  sample_sentence: 到1938年，一些国家控制了所有品牌汽油的销售、质量与油价。
+  mentions: 1
+  status: candidate
+  figures: []
+- name: 英国艺术
+  name_en: ''
+  names_in_text:
+  - 英国艺术
+  type_hint: term
+  hint_by:
+  - 引号内术语
+  segments:
+  - c23.s03.p03
+  lines:
+  - 108
+  sample_sentence: 1933年，通过戈雷尔报告的努力，一些致力于设计推广的群体在伦敦的多兰大厅（Dorland Hall）举办了一场大型的英国工业艺术展览。
+  mentions: 1
+  status: candidate
+  figures: []
+- name: 英国陶瓷工业
+  name_en: ''
+  names_in_text:
+  - 英国陶瓷工业
+  type_hint: procedure
+  hint_by:
+  - 词尾「工业」
+  segments:
+  - c23.s15.p05
+  lines:
+  - 457
+  sample_sentence: 设计委员会出版了一系列很好的关于英国重要设计师的小传记。
+  mentions: 1
+  status: candidate
+  figures: []
+- name: 范登·普拉斯
+  name_en: Vanden Plas
+  names_in_text:
+  - 范登·普拉斯
+  - Vanden Plas
+  type_hint: person
+  hint_by:
+  - 中文名+括号英文名
+  segments:
+  - c23.s07.p02
+  lines:
+  - 206
+  sample_sentence: 像欧洲其他国家一样，英国最开始聚焦于奢侈汽车，而非像T型小汽车一样供大众使用。
+  mentions: 1
+  status: candidate
+  figures: []
+- name: 萨德伯里镇
+  name_en: Sudbury Town
+  names_in_text:
+  - 萨德伯里镇
+  - Sudbury Town
+  type_hint: person
+  hint_by:
+  - 中文名+括号英文名
+  segments:
+  - c23.s01.p10
+  lines:
+  - 72
+  sample_sentence: 除了对招贴艺术家的赞助之外，皮克还意识到设计的每个细节都很重要，不管是大的方面还是小的方面，对设计的关注成就了他的广阔视野，设计让社会变得更加美好，这也为他获得
+  mentions: 1
+  status: candidate
+  figures: []
+- name: 蒙纳公司
+  name_en: Monotype Corporation
+  names_in_text:
+  - 蒙纳公司
+  - Monotype Corporation
+  type_hint: person
+  hint_by:
+  - 中文名+括号英文名
+  segments:
+  - c23.s08.p07
+  lines:
+  - 271
+  sample_sentence: 珀维斯设计的人物与德国路德维希·霍尔维恩（Ludwig Hohlwein）的海报有密切关系，但霍尔维恩早已经不再使用单调的色彩，而是在其人物上增加了更多表现形式
+  mentions: 1
+  status: candidate
+  figures: []
+- name: 装饰协会
+  name_en: Fleuron Society
+  names_in_text:
+  - 装饰协会
+  - Fleuron Society
+  type_hint: person
+  hint_by:
+  - 中文名+括号英文名
+  segments:
+  - c23.s12.p02
+  lines:
+  - 343
+  sample_sentence: 与推进德国“新印刷术”的扬·奇肖尔德（Jan Tschichold）不一样的是，莫里森在此之前并不是一名印刷工人。
+  mentions: 1
+  status: candidate
+  figures: []
+- name: 装饰顾问
+  name_en: ''
+  names_in_text:
+  - 装饰顾问
+  type_hint: term
+  hint_by:
+  - 引号内术语
+  segments:
+  - c23.s02.p07
+  lines:
+  - 96
+  sample_sentence: P.E.L. 早期最重要的订单来自英国广播公司的新总部大楼即广播大厦的设计。
+  mentions: 1
+  status: candidate
+  figures: []
+- name: 詹姆斯·普瑞德
+  name_en: James Pryde
+  names_in_text:
+  - 詹姆斯·普瑞德
+  - James Pryde
+  type_hint: person
+  hint_by:
+  - 中文名+括号英文名
+  segments:
+  - c23.s00.p03
+  lines:
+  - 10
+  sample_sentence: 这些招贴中丰富多彩的表现形式，其实不比地铁系统广告缺乏表现力。
+  mentions: 1
+  status: candidate
+  figures: []
+- name: 詹姆斯·皮托
+  name_en: James Peto
+  names_in_text:
+  - 詹姆斯·皮托
+  - James Peto
+  type_hint: person
+  hint_by:
+  - 中文名+括号英文名
+  segments:
+  - c23.s15.p02
+  lines:
+  - 451
+  sample_sentence: 相关的书籍、书的章节和文章包括：詹姆斯·皮托（James Peto）和堂娜·拉芙黛（Donna Loveday）的《现代英国（1929—1939）》，展览目录《
+  mentions: 1
+  status: candidate
+  figures: []
+- name: 詹姆斯·费顿
+  name_en: James Fitton
+  names_in_text:
+  - 詹姆斯·费顿
+  - James Fitton
+  type_hint: person
+  hint_by:
+  - 中文名+括号英文名+生卒年1899—1982
+  segments:
+  - c23.s13.p11
+  lines:
+  - 426
+  sample_sentence: 1933年，史蒂芬·塔伦茨在邮政总局担任公关经理，而1933年帝国营销管理局（Empire Marketing Board）停止了运营。
+  mentions: 1
+  status: candidate
+  figures: []
+- name: 设计史学家保罗·格林哈尔希
+  name_en: Paul Greenhalgh
+  names_in_text:
+  - 设计史学家保罗·格林哈尔希
+  - Paul Greenhalgh
+  type_hint: person
+  hint_by:
+  - 中文名+括号英文名
+  segments:
+  - c23.s05.p02
+  lines:
+  - 158
+  sample_sentence: 莫里还为史蒂文森 & 威廉姆斯（Stevens & Williams）工厂设计过玻璃水瓶和葡萄酒杯，所采用的是简单干净的形状，史蒂文森 & 威廉姆斯工厂设计了“
+  mentions: 1
+  status: candidate
+  figures: []
+- name: 设计史学家约翰·休伊特
+  name_en: John Hewitt
+  names_in_text:
+  - 设计史学家约翰·休伊特
+  - John Hewitt
+  type_hint: person
+  hint_by:
+  - 中文名+括号英文名
+  segments:
+  - c23.s07.p11
+  lines:
+  - 231
+  sample_sentence: 到1938年，一些国家控制了所有品牌汽油的销售、质量与油价。
+  mentions: 1
+  status: candidate
+  figures: []
+- name: 设计师保罗·纳什
+  name_en: Paul Nash
+  names_in_text:
+  - 设计师保罗·纳什
+  - Paul Nash
+  type_hint: person
+  hint_by:
+  - 中文名+括号英文名
+  segments:
+  - c23.s04.p04
+  lines:
+  - 120
+  sample_sentence: 当在朗街公寓项目工作的时候，科茨活跃 在两个组织之间，即“火星”（MARS）与“第一单元”（Unit One），这两个组织分别在现代建筑与设计方面有自身的特色。
+  mentions: 1
+  status: candidate
+  figures: []
+- name: 设计师恩斯特·吉姆森
+  name_en: Ernst Gimson
+  names_in_text:
+  - 设计师恩斯特·吉姆森
+  - Ernst Gimson
+  type_hint: person
+  hint_by:
+  - 中文名+括号英文名+生卒年1864—1919
+  segments:
+  - c23.s01.p04
+  lines:
+  - 22
+  sample_sentence: 像米尔纳·格雷一样，工业设计协会（Design and Industries Association）也反对英国制造商们对设计的漠视。
+  mentions: 1
+  status: candidate
+  figures: []
+- name: 设计师斯坦利·埃奇
+  name_en: Stanley Edge
+  names_in_text:
+  - 设计师斯坦利·埃奇
+  - Stanley Edge
+  type_hint: person
+  hint_by:
+  - 中文名+括号英文名+生卒年1903—1990
+  segments:
+  - c23.s07.p07
+  lines:
+  - 216
+  sample_sentence: 莫里斯的主要对手是赫伯特·奥斯丁(Herbert Austin, 1866—1941)，赫伯特·奥斯丁在1905年建立了自己的汽车工厂，并在一战期间获得绝 对的
+  mentions: 1
+  status: candidate
+  figures: []
+- name: 设计师玛丽安·佩普拉
+  name_en: Marian Peplar
+  names_in_text:
+  - 设计师玛丽安·佩普拉
+  - Marian Peplar
+  type_hint: person
+  hint_by:
+  - 中文名+括号英文名+生卒年1904—1997
+  segments:
+  - c23.s05.p06
+  lines:
+  - 166
+  sample_sentence: 1909—1992）、雕刻家芭芭拉·赫普沃斯（Barbara Hepworth, 1903—1975）和设计师玛丽安·佩普拉（Marian Peplar, 19
+  mentions: 1
+  status: candidate
+  figures: []
+- name: 评论家诺埃尔·卡林顿
+  name_en: Noel Carrington
+  names_in_text:
+  - 评论家诺埃尔·卡林顿
+  - Noel Carrington
+  type_hint: person
+  hint_by:
+  - 中文名+括号英文名+生卒年1895—1989
+  segments:
+  - c23.s05.p14
+  lines:
+  - 192
+  sample_sentence: 另外一个评论家诺埃尔·卡林顿（Noel Carrington, 1895—1989），他也是装帧设计师和出版商，他曾经尝试着将手工艺传统与现代设计需求联合起来。
+  mentions: 1
+  status: candidate
+  figures: []
+- name: 诺埃尔·卡林顿
+  name_en: Noel Carrington
+  names_in_text:
+  - 诺埃尔·卡林顿
+  - Noel Carrington
+  type_hint: person
+  hint_by:
+  - 中文名+括号英文名
+  segments:
+  - c23.s15.p08
+  lines:
+  - 463
+  sample_sentence: '设计批评的著作有: 安东尼·伯特伦(Anthony Bertram) 的《设计》；诺埃尔·卡林顿（Noel Carrington）的《英国的工业设计》；约翰·格'
+  mentions: 1
+  status: candidate
+  figures: []
+- name: 谢里尔·巴克利
+  name_en: Cheryl Buckley
+  names_in_text:
+  - 谢里尔·巴克利
+  - Cheryl Buckley
+  type_hint: person
+  hint_by:
+  - 中文名+括号英文名
+  segments:
+  - c23.s15.p05
+  lines:
+  - 457
+  sample_sentence: 设计委员会出版了一系列很好的关于英国重要设计师的小传记。
+  mentions: 1
+  status: candidate
+  figures: []
+- name: 贝斯特
+  name_en: Best
+  names_in_text:
+  - 贝斯特
+  - Best
+  type_hint: term
+  hint_by:
+  - 中文名+括号英文名
+  segments:
+  - c23.s04.p08
+  lines:
+  - 128
+  sample_sentence: 1932年，塞吉·希玛耶夫成立了普兰有限责任公司，在其比较短的生存时间中，这家公司后来成为英国一家现代家具的最大零售商。
+  mentions: 1
+  status: candidate
+  figures: []
+- name: 贝斯特莱特
+  name_en: Bestlite
+  names_in_text:
+  - 贝斯特莱特
+  - Bestlite
+  type_hint: term
+  hint_by:
+  - 中文名+括号英文名
+  segments:
+  - c23.s05.p11
+  lines:
+  - 183
+  sample_sentence: 或许，在20世纪30年代，英国电器设计中最有影响力、其影响力也最持久的是乔治·卡沃丹（George Carwardine）所设计的安格泡灯（图23.08）。
+  mentions: 1
+  status: candidate
+  figures: []
+- name: 贝蒂·乔尔
+  name_en: Betty Joel
+  names_in_text:
+  - 贝蒂·乔尔
+  - Betty Joel
+  type_hint: person
+  hint_by:
+  - 中文名+括号英文名+生卒年1894—1985
+  segments:
+  - c23.s04.p10
+  lines:
+  - 140
+  sample_sentence: 按照法国室内装饰的路子，贝蒂·乔尔（Betty Joel, 1894—1985）设计了更多的奢侈家具。
+  mentions: 1
+  status: candidate
+  figures: []
+- name: 贺拉斯·泰勒
+  name_en: HoraceTaylor
+  names_in_text:
+  - 贺拉斯·泰勒
+  - HoraceTaylor
+  type_hint: person
+  hint_by:
+  - 中文名+括号英文名+生卒年1881—1934
+  segments:
+  - c23.s01.p08
+  lines:
+  - 49
+  sample_sentence: 他的主要策略是对目的地这一意象的重视，比如动物园、剧场、公园、音乐厅、周边乡村和一些特别的诸如奥林匹亚汽车展和英国工业展之类的重要事件。
+  mentions: 1
+  status: candidate
+  figures: []
+- name: 贾尼斯·海伦德
+  name_en: Janice Helland
+  names_in_text:
+  - 贾尼斯·海伦德
+  - Janice Helland
+  type_hint: person
+  hint_by:
+  - 中文名+括号英文名
+  segments:
+  - c23.s15.p05
+  lines:
+  - 457
+  sample_sentence: 设计委员会出版了一系列很好的关于英国重要设计师的小传记。
+  mentions: 1
+  status: candidate
+  figures: []
+- name: 赫伯特·奥斯丁
+  name_en: Herbert Austin
+  names_in_text:
+  - 赫伯特·奥斯丁
+  - Herbert Austin
+  type_hint: person
+  hint_by:
+  - 中文名+括号英文名+生卒年1866—1941
+  segments:
+  - c23.s07.p07
+  lines:
+  - 216
+  sample_sentence: 莫里斯的主要对手是赫伯特·奥斯丁(Herbert Austin, 1866—1941)，赫伯特·奥斯丁在1905年建立了自己的汽车工厂，并在一战期间获得绝 对的
+  mentions: 1
+  status: candidate
+  figures: []
+- name: 赫伯特·奥斯丁和斯坦利·埃奇
+  name_en: ''
+  names_in_text:
+  - 赫伯特·奥斯丁和斯坦利·埃奇
+  type_hint: work
+  hint_by:
+  - 图版图23.09
+  segments: []
+  lines:
+  - 224
+  sample_sentence: 赫伯特·奥斯丁和斯坦利·埃奇，“奥斯丁7”，1922年，版权信息：Heritage Image Partnership Ltd/Alamy.
+  mentions: 1
+  status: candidate
+  figures:
+  - 图23.09
+- name: 赫伯特·拜尔
+  name_en: Herbert Bayer
+  names_in_text:
+  - 赫伯特·拜尔
+  - Herbert Bayer
+  type_hint: person
+  hint_by:
+  - 中文名+括号英文名
+  segments:
+  - c23.s05.p15
+  lines:
+  - 194
+  sample_sentence: 诗人与艺术评论家赫伯特·里德（1893—1968）是机器美学最热情的支持者。
+  mentions: 1
+  status: candidate
+  figures: []
+- name: 赫利俄斯时期
+  name_en: ''
+  names_in_text:
+  - 赫利俄斯时期
+  type_hint: term
+  hint_by:
+  - 词尾「时期」
+  segments:
+  - c23.s05.p07
+  lines:
+  - 168
+  sample_sentence: 当时，威尔顿皇家地毯厂和爱丁堡纺织厂是最有名的工厂，这两家工厂可以生产有着抽象设计的多节地毯。
+  mentions: 1
+  status: candidate
+  figures: []
+- name: 赫里克
+  name_en: F. C. Herrick
+  names_in_text:
+  - 赫里克
+  - F. C. Herrick
+  type_hint: person
+  hint_by:
+  - 中文名+括号英文名+生卒年1887—1970
+  segments:
+  - c23.s00.p03
+  lines:
+  - 10
+  sample_sentence: 这些招贴中丰富多彩的表现形式，其实不比地铁系统广告缺乏表现力。
+  mentions: 1
+  status: candidate
+  figures: []
+- name: 超大粗体版本
+  name_en: ''
+  names_in_text:
+  - 超大粗体版本
+  type_hint: term
+  hint_by:
+  - 引号内术语
+  segments:
+  - c23.s12.p07
+  lines:
+  - 358
+  sample_sentence: 但是 “Gill Sans” 字体更有一些动势的感觉在里面，因而具有不同的特征（图 23.16）。
+  mentions: 1
+  status: candidate
+  figures: []
+- name: 车司机到英国文化
+  name_en: ''
+  names_in_text:
+  - 车司机到英国文化
+  type_hint: procedure
+  hint_by:
+  - 词尾「文化」
+  segments:
+  - c23.s07.p11
+  lines:
+  - 231
+  sample_sentence: 到1938年，一些国家控制了所有品牌汽油的销售、质量与油价。
+  mentions: 1
+  status: candidate
+  figures: []
+- name: 车型考利
+  name_en: Cowley
+  names_in_text:
+  - 车型考利
+  - Cowley
+  type_hint: term
+  hint_by:
+  - 中文名+括号英文名
+  segments:
+  - c23.s07.p06
+  lines:
+  - 214
+  sample_sentence: 1915年起，莫里斯开始设计更大版本的车型考利（Cowley），考利有两座与四座两个版本。
+  mentions: 1
+  status: candidate
+  figures: []
+- name: 辛普森一家
+  name_en: Simpsons
+  names_in_text:
+  - 辛普森一家
+  - Simpsons
+  type_hint: term
+  hint_by:
+  - 中文名+括号英文名
+  segments:
+  - c23.s13.p04
+  lines:
+  - 393
+  sample_sentence: 斯勒汽车、“Eno”水果盐业、杜瓦的威士忌酒业（Dewar's Whiskey）、辛普森一家（Simpsons）和恺撒丝袜（Kaiser Silk Stocki
+  mentions: 1
+  status: candidate
+  figures: []
+- name: 过渡时期
+  name_en: ''
+  names_in_text:
+  - 过渡时期
+  type_hint: term
+  hint_by:
+  - 词尾「时期」
+  segments:
+  - c23.s01.p05
+  lines:
+  - 24
+  sample_sentence: 直到20世纪30年代早期，拉塞尔的公司慢慢转向设计现代书柜、书架和其他有着光洁线条和表面的室内家具。
+  mentions: 1
+  status: candidate
+  figures: []
+- name: 迈克尔·哈文登
+  name_en: Michael Havinden
+  names_in_text:
+  - 迈克尔·哈文登
+  - Michael Havinden
+  type_hint: person
+  hint_by:
+  - 中文名+括号英文名
+  segments:
+  - c23.s15.p10
+  lines:
+  - 467
+  sample_sentence: 关于书籍设计的讨论，我们可以从以下文中找到：P. M. 汉德欧（P. M. Handover）的《英国的书籍印刷》，该文收于肯尼思·德（Kenneth Day）
+  mentions: 1
+  status: candidate
+  figures: []
+- name: 道林
+  name_en: Henry G. Dowling
+  names_in_text:
+  - 道林
+  - Henry G. Dowling
+  type_hint: person
+  hint_by:
+  - 中文名+括号英文名
+  segments:
+  - c23.s15.p01
+  lines:
+  - 449
+  sample_sentence: 在 1900—1939 年期间，有大量关于英国设计的出版物。
+  mentions: 1
+  status: candidate
+  figures: []
+- name: 邓肯·格朗特
+  name_en: Duncan Grant
+  names_in_text:
+  - 邓肯·格朗特
+  - Duncan Grant
+  type_hint: person
+  hint_by:
+  - 中文名+括号英文名+生卒年1885—1978
+  segments:
+  - c23.s05.p03
+  lines:
+  - 160
+  sample_sentence: 很多彩色瓷器是由苏西·库珀（Susie Cooper, 1902—1995）和克拉里斯·克利夫（Clarice Cliff, 1899—1972）进行设计的。
+  mentions: 1
+  status: candidate
+  figures: []
+- name: 邮政总局
+  name_en: GPO
+  names_in_text:
+  - 邮政总局
+  - GPO
+  type_hint: term
+  hint_by:
+  - 中文名+括号英文名
+  segments:
+  - c23.s13.p10
+  lines:
+  - 416
+  sample_sentence: 在20世纪30年代中期，许多平面设计师从欧洲其他国家移民到英国，他们像本地设计师一样，开始广泛地使用现代主义的手法。
+  mentions: 1
+  status: candidate
+  figures: []
+- name: 阿基塔利亚
+  name_en: Aquitania
+  names_in_text:
+  - 阿基塔利亚
+  - Aquitania
+  type_hint: term
+  hint_by:
+  - 中文名+括号英文名
+  segments:
+  - c23.s09.p01
+  lines:
+  - 287
+  sample_sentence: 在20世纪20年代与30年代早期，法国游轮的室内装饰设计——巴黎地区与诺曼底——为世界其他航线的游轮建立了一种新的设计标准。
+  mentions: 1
+  status: candidate
+  figures: []
+- name: 阿尔瓦·阿尔托
+  name_en: Alvar Aalto's
+  names_in_text:
+  - 阿尔瓦·阿尔托
+  - Alvar Aalto's
+  type_hint: person
+  hint_by:
+  - 中文名+括号英文名
+  segments:
+  - c23.s04.p07
+  lines:
+  - 126
+  sample_sentence: 通过在“Venesta”的多年工作，普里查德对夹板设计师是非常熟悉的，他让布鲁尔设计悬臂式躺椅，并希望带有阿尔瓦·阿尔托（Alvar Aalto's）的特色，即
+  mentions: 1
+  status: candidate
+  figures: []
+- name: 阿尔费尔德开办法古斯工厂
+  name_en: Fagus Factory
+  names_in_text:
+  - 阿尔费尔德开办法古斯工厂
+  - Fagus Factory
+  type_hint: person
+  hint_by:
+  - 中文名+括号英文名
+  segments:
+  - c23.s05.p16
+  lines:
+  - 196
+  sample_sentence: 尼古拉斯·佩夫斯纳（Nicholas Pevsner）是在现代主义方面有着很多争议的作者。
+  mentions: 1
+  status: candidate
+  figures: []
+- name: 阿斯顿·马丁
+  name_en: Aston Martin
+  names_in_text:
+  - 阿斯顿·马丁
+  - Aston Martin
+  type_hint: person
+  hint_by:
+  - 中文名+括号英文名
+  segments:
+  - c23.s07.p04
+  lines:
+  - 210
+  sample_sentence: 战后捷豹汽车的光滑圆形曲面，有着与阿斯顿·马丁（Aston Martin）不一样的起点。
+  mentions: 1
+  status: candidate
+  figures: []
+- name: 阿特莉斯·沃德
+  name_en: Beatrice Warde
+  names_in_text:
+  - 阿特莉斯·沃德
+  - Beatrice Warde
+  type_hint: person
+  hint_by:
+  - 中文名+括号英文名+生卒年1900—1969
+  segments:
+  - c23.s12.p14
+  lines:
+  - 376
+  sample_sentence: 通过杂志《蒙纳纪事》（Monotype Recorder）的影响提升了自身的声誉，蒙纳公司 的活动传递到大众之中，《蒙纳纪事》这本杂志是由美国印刷学者比阿特莉斯
+  mentions: 1
+  status: candidate
+  figures: []
+- name: 阿道夫·迈耶
+  name_en: Adolf Meyer
+  names_in_text:
+  - 阿道夫·迈耶
+  - Adolf Meyer
+  type_hint: person
+  hint_by:
+  - 中文名+括号英文名
+  segments:
+  - c23.s05.p16
+  lines:
+  - 196
+  sample_sentence: 尼古拉斯·佩夫斯纳（Nicholas Pevsner）是在现代主义方面有着很多争议的作者。
+  mentions: 1
+  status: candidate
+  figures: []
+- name: 院设计师奥利弗·柏西·伯纳德
+  name_en: Oliver Percy Bernard
+  names_in_text:
+  - 院设计师奥利弗·柏西·伯纳德
+  - Oliver Percy Bernard
+  type_hint: person
+  hint_by:
+  - 中文名+括号英文名+生卒年1881—1939
+  segments:
+  - c23.s02.p06
+  lines:
+  - 94
+  sample_sentence: 大概在这同一时间，有几个英国制造商开始为国内消费者开发金属家具的生产线。
+  mentions: 1
+  status: candidate
+  figures: []
+- name: 陶瓷工业
+  name_en: ''
+  names_in_text:
+  - 陶瓷工业
+  type_hint: procedure
+  hint_by:
+  - 词尾「工业」
+  segments:
+  - c23.s01.p02
+  lines:
+  - 18
+  sample_sentence: 对于佩夫斯纳所描述的问题，英国各方面也在努力寻找解决方案。
+  mentions: 1
+  status: candidate
+  figures: []
+- name: 雕刻家亨利·摩尔
+  name_en: Henry Moore
+  names_in_text:
+  - 雕刻家亨利·摩尔
+  - Henry Moore
+  type_hint: person
+  hint_by:
+  - 中文名+括号英文名+生卒年1898—1986
+  segments:
+  - c23.s04.p04
+  lines:
+  - 120
+  sample_sentence: 当在朗街公寓项目工作的时候，科茨活跃 在两个组织之间，即“火星”（MARS）与“第一单元”（Unit One），这两个组织分别在现代建筑与设计方面有自身的特色。
+  mentions: 1
+  status: candidate
+  figures: []
+- name: 雕刻家芭芭拉·赫普沃斯
+  name_en: Barbara Hepworth
+  names_in_text:
+  - 雕刻家芭芭拉·赫普沃斯
+  - Barbara Hepworth
+  type_hint: person
+  hint_by:
+  - 中文名+括号英文名+生卒年1903—1975
+  segments:
+  - c23.s05.p06
+  lines:
+  - 166
+  sample_sentence: 1909—1992）、雕刻家芭芭拉·赫普沃斯（Barbara Hepworth, 1903—1975）和设计师玛丽安·佩普拉（Marian Peplar, 19
+  mentions: 1
+  status: candidate
+  figures: []
+- name: 雷蒙德·麦格拉斯
+  name_en: Raymond McGrath
+  names_in_text:
+  - 雷蒙德·麦格拉斯
+  - Raymond McGrath
+  type_hint: person
+  hint_by:
+  - 中文名+括号英文名
+  segments:
+  - c23.s04.p02
+  lines:
+  - 116
+  sample_sentence: 主导时期，即成功完成BBC室内设计的三位设计师麦格拉斯、科茨和希玛耶夫。
+  mentions: 1
+  status: candidate
+  figures: []
+- name: 顾问团还包括弗兰克·皮克
+  name_en: Frank Pick
+  names_in_text:
+  - 顾问团还包括弗兰克·皮克
+  - Frank Pick
+  type_hint: person
+  hint_by:
+  - 中文名+括号英文名
+  segments:
+  - c23.s00.p02
+  lines:
+  - 8
+  sample_sentence: 营销管理局的顾问团成员中就有威廉·克洛福德（William Crawford, 1840—1922）爵士，他是英国广告代理商行业的领导者之一，曾经主持过公众委员
+  mentions: 1
+  status: candidate
+  figures: []
+- name: 马利纳
+  name_en: H.J.Mulliner
+  names_in_text:
+  - 马利纳
+  - H.J.Mulliner
+  type_hint: term
+  hint_by:
+  - 中文名+括号英文名
+  segments:
+  - c23.s07.p02
+  lines:
+  - 206
+  sample_sentence: 像欧洲其他国家一样，英国最开始聚焦于奢侈汽车，而非像T型小汽车一样供大众使用。
+  mentions: 1
+  status: candidate
+  figures: []
+- name: 马塞尔·布鲁尔
+  name_en: Marcel Breuer
+  names_in_text:
+  - 马塞尔·布鲁尔
+  - Marcel Breuer
+  type_hint: person
+  hint_by:
+  - 中文名+括号英文名
+  segments:
+  - c23.s04.p05
+  lines:
+  - 122
+  sample_sentence: 作为一名家具设计师，科茨为P.E.L.有限责任公司设计了钢制椅和沙发床，为“Isokon”设计夹板书柜。
+  mentions: 1
+  status: candidate
+  figures:
+  - 图23.05
+- name: 马尔科姆·约克
+  name_en: Malcolm Yorke
+  names_in_text:
+  - 马尔科姆·约克
+  - Malcolm Yorke
+  type_hint: person
+  hint_by:
+  - 中文名+括号英文名
+  segments:
+  - c23.s15.p09
+  lines:
+  - 465
+  sample_sentence: （Robin Kinross）的《赫伯特·里德的〈艺术与工业〉：一种历史》，刊于《设计史杂志》，卷1，第1期（1988年）；还有波林·马奇（Pauline Ma
+  mentions: 1
+  status: candidate
+  figures: []
+- name: 马里恩·斯特劳布
+  name_en: Marion Straub
+  names_in_text:
+  - 马里恩·斯特劳布
+  - Marion Straub
+  type_hint: person
+  hint_by:
+  - 中文名+括号英文名
+  segments:
+  - c23.s05.p07
+  lines:
+  - 168
+  sample_sentence: 当时，威尔顿皇家地毯厂和爱丁堡纺织厂是最有名的工厂，这两家工厂可以生产有着抽象设计的多节地毯。
+  mentions: 1
+  status: candidate
+  figures: []
+- name: 鹅图书出版社出版商艾伦·莱恩
+  name_en: Allen Lane
+  names_in_text:
+  - 鹅图书出版社出版商艾伦·莱恩
+  - Allen Lane
+  type_hint: person
+  hint_by:
+  - 中文名+括号英文名
+  segments:
+  - c23.s13.p08
+  lines:
+  - 412
+  sample_sentence: 1932年，考福尔开始与画家伦德·汉弗莱斯（Lund Humphries）建立了联系。
+  mentions: 1
+  status: candidate
+  figures: []
+- name: 麦克莱特·考福尔：伦敦地铁海报
+  name_en: ''
+  names_in_text:
+  - 麦克莱特·考福尔：伦敦地铁海报
+  type_hint: work
+  hint_by:
+  - 图版图23.03
+  segments: []
+  lines:
+  - 55
+  sample_sentence: 麦克莱特·考福尔：伦敦地铁海报，1930 年。
+  mentions: 1
+  status: candidate
+  figures:
+  - 图23.03
+- name: 麦格拉斯
+  name_en: McGrath
+  names_in_text:
+  - 麦格拉斯
+  - McGrath
+  type_hint: term
+  hint_by:
+  - 中文名+括号英文名
+  segments:
+  - c23.s02.p08
+  lines:
+  - 98
+  sample_sentence: 在 BBC，他们的任务是为办公室布置家具，乔治·瓦尔·迈尔在工作室的周围搭了一层外壳，然后再对工作室本身的各个部分进行设计与安装。
+  mentions: 1
+  status: candidate
+  figures: []
+- name: 黑姆
+  name_en: Lewitt-Him
+  names_in_text:
+  - 黑姆
+  - Lewitt-Him
+  type_hint: person
+  hint_by:
+  - 中文名+括号英文名
+  segments:
+  - c23.s13.p10
+  lines:
+  - 416
+  sample_sentence: 在20世纪30年代中期，许多平面设计师从欧洲其他国家移民到英国，他们像本地设计师一样，开始广泛地使用现代主义的手法。
+  mentions: 1
+  status: candidate
+  figures: []

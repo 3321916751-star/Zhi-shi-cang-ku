@@ -1,0 +1,32 @@
+# 证据表 · simpson-piccadilly-identity
+# 生成：scripts/build_evidence.py（evidence_id / source_id / source_span / original_quote 不要手改）
+# 手填：field =「<字段组>/<项目>」，claim_scope = 五级之一
+# 空 field 或空 claim_scope 视为未登记，check_evidence.py 报 E。
+schema_version: 1
+kind: evidence-table
+ku_id: works/simpson-piccadilly-identity.md
+ku_type: work
+doc_id: ch23-britain
+independence_group: book_ch23-britain
+evidence:
+- evidence_id: evd-simpson-piccadilly-identity-001
+  field: 基本信息/客户
+  source_id: ch23-britain
+  source_span: L395
+  original_quote: 辛普森家族企业是男装呢绒商，计划以“辛普森·皮卡迪利”（Simpson Piccadilly）为名在伦敦开一家商店，哈文登建议他在所有可能的形式上做零售的企业形象设计，比如广告、包装、服装标签和邀请卡等。
+  claim_scope: basic_fact
+  accessed_date: null
+- evidence_id: evd-simpson-piccadilly-identity-002
+  field: 创作过程/标志
+  source_id: ch23-britain
+  source_span: L395
+  original_quote: 为辛普森标志所做的设计中，有让店名两个字的字母糅 合在一起，形成层级秩序，并让“P”字母把其他字母统领起来。
+  claim_scope: basic_fact
+  accessed_date: null
+- evidence_id: evd-simpson-piccadilly-identity-003
+  field: 创作过程/媒介
+  source_id: ch23-britain
+  source_span: L395
+  original_quote: 1935年，当莫霍利-纳吉来到英国的时候，艾希莉已经可以为他寻找到“辛普森·皮卡迪利”项目，这是他们展示设计师才华的机会。
+  claim_scope: basic_fact
+  accessed_date: null

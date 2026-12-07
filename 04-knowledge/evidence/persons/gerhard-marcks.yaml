@@ -1,0 +1,25 @@
+# 证据表 · gerhard-marcks
+# 生成：scripts/build_evidence.py（evidence_id / source_id / source_span / original_quote 不要手改）
+# 手填：field =「<字段组>/<项目>」，claim_scope = 五级之一
+# 空 field 或空 claim_scope 视为未登记，check_evidence.py 报 E。
+schema_version: 1
+kind: evidence-table
+ku_id: persons/gerhard-marcks.md
+ku_type: person
+doc_id: ch21-weimar-germany
+independence_group: book_ch21-weimar-germany
+evidence:
+- evidence_id: evd-gerhard-marcks-001
+  field: 基本信息/身份
+  source_id: ch21-weimar-germany
+  source_span: L161
+  original_quote: 在其他学校中，学生们学习如何去制造家具、陶器、墙毯、彩色玻璃以及金属器物，而形式导师与工作室导师截然不同的背景则创造出一种紧张的氛围，可是，即便存在着这样的差异，这里却依然创造出了一些成功的结果，比如那些在表现主义雕塑家格哈德·马克斯（Gerhard Marcks, 1889—1981）麾下工作的学生们完成的陶器作品。
+  claim_scope: basic_fact
+  accessed_date: null
+- evidence_id: evd-gerhard-marcks-002
+  field: 创作过程/教学
+  source_id: ch21-weimar-germany
+  source_span: L361
+  original_quote: 当包豪斯迁至德绍后，魏玛时期的陶器工作室主管格哈德·马克斯前往哈雷艺术和设计学院任教，1928年，他成为该校的校长，自1925年至1930年，马克思在哈雷艺校与威廉·华根菲尔德一起为耶钠玻璃制品公司（Jena Glass Company）设计了那款著名的辛特拉咖啡渗滤壶（Sintrax coffee percolator）。
+  claim_scope: basic_fact
+  accessed_date: null

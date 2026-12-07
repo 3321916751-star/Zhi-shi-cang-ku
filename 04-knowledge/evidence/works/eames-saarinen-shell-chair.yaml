@@ -1,0 +1,32 @@
+# 证据表 · eames-saarinen-shell-chair
+# 生成：scripts/build_evidence.py（evidence_id / source_id / source_span / original_quote 不要手改）
+# 手填：field =「<字段组>/<项目>」，claim_scope = 五级之一
+# 空 field 或空 claim_scope 视为未登记，check_evidence.py 报 E。
+schema_version: 1
+kind: evidence-table
+ku_id: works/eames-saarinen-shell-chair.md
+ku_type: work
+doc_id: ch28-united-states
+independence_group: book_ch28-united-states
+evidence:
+- evidence_id: evd-eames-saarinen-shell-chair-001
+  field: 基本信息/设计者
+  source_id: ch28-united-states
+  source_span: L170
+  original_quote: 获胜者为查尔斯·伊姆斯（Charles Eames, 1907—1978）和埃罗·沙里宁（Eero Saarinen, 1910—1961），两者都是密歇根州克兰布鲁克艺术学院的学生。
+  claim_scope: basic_fact
+  accessed_date: null
+- evidence_id: evd-eames-saarinen-shell-chair-002
+  field: 创作过程/座椅
+  source_id: ch28-united-states
+  source_span: L170
+  original_quote: 他们设计的座椅有几个版本，采用了轻巧的夹板外壳，没有精巧的装饰，并都在橡胶基座上覆上纺织面料。
+  claim_scope: basic_fact
+  accessed_date: null
+- evidence_id: evd-eames-saarinen-shell-chair-003
+  field: 创作过程/存储
+  source_id: ch28-united-states
+  source_span: L170
+  original_quote: 他们两人也都设计了许多标准化的、不同尺寸的木质存储单元。
+  claim_scope: basic_fact
+  accessed_date: null

@@ -1,0 +1,39 @@
+# 证据表 · americani-typeface
+# 生成：scripts/build_evidence.py（evidence_id / source_id / source_span / original_quote 不要手改）
+# 手填：field =「<字段组>/<项目>」，claim_scope = 五级之一
+# 空 field 或空 claim_scope 视为未登记，check_evidence.py 报 E。
+schema_version: 1
+kind: evidence-table
+ku_id: terms/americani-typeface.md
+ku_type: term
+doc_id: ch32-middle-east
+independence_group: book_ch32-middle-east
+evidence:
+- evidence_id: evd-americani-typeface-001
+  field: 创作过程/铸字厂
+  source_id: ch32-middle-east
+  source_span: L862
+  original_quote: 美国出版社于1836年成立了第一家黎巴嫩铸字工厂。
+  claim_scope: basic_fact
+  accessed_date: null
+- evidence_id: evd-americani-typeface-002
+  field: 创作过程/模型
+  source_id: ch32-middle-east
+  source_span: L862
+  original_quote: 它的阿拉伯字体模型是基于奥斯曼著名书法家的图形作品，在莱比锡进行雕刻的。
+  claim_scope: basic_fact
+  accessed_date: null
+- evidence_id: evd-americani-typeface-003
+  field: 创作过程/Americani
+  source_id: ch32-middle-east
+  source_span: L862
+  original_quote: 被称为Americani的字体生产于贝鲁特，并出售至黎巴嫩其他印刷厂，如天主教出版社（L'Imprimerie Catholique）（图32.41）。
+  claim_scope: basic_fact
+  accessed_date: null
+- evidence_id: evd-americani-typeface-004
+  field: 创作过程/出口
+  source_id: ch32-middle-east
+  source_span: L862
+  original_quote: 这些字体还被出口到叙利亚、巴勒斯坦、伊拉克、波斯和非洲北部的马格里布，以及世界其他地方的国家。
+  claim_scope: basic_fact
+  accessed_date: null

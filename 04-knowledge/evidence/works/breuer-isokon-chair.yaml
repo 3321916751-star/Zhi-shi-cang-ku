@@ -1,0 +1,32 @@
+# 证据表 · breuer-isokon-chair
+# 生成：scripts/build_evidence.py（evidence_id / source_id / source_span / original_quote 不要手改）
+# 手填：field =「<字段组>/<项目>」，claim_scope = 五级之一
+# 空 field 或空 claim_scope 视为未登记，check_evidence.py 报 E。
+schema_version: 1
+kind: evidence-table
+ku_id: works/breuer-isokon-chair.md
+ku_type: work
+doc_id: ch23-britain
+independence_group: book_ch23-britain
+evidence:
+- evidence_id: evd-breuer-isokon-chair-001
+  field: 创作过程/启发
+  source_id: ch23-britain
+  source_span: L126
+  original_quote: 通过在“Venesta”的多年工作，普里查德对夹板设计师是非常熟悉的，他让布鲁尔设计悬臂式躺椅，并希望带有阿尔瓦·阿尔托（Alvar Aalto's）的特色，即阿尔瓦·阿尔托的实验家具中使用悬臂式木条的特色。
+  claim_scope: basic_fact
+  accessed_date: null
+- evidence_id: evd-breuer-isokon-chair-002
+  field: 创作过程/过程
+  source_id: ch23-britain
+  source_span: L126
+  original_quote: 布鲁尔在设计时，做了一个铝制的椅子模型，随后也做了一系列的改进，这把椅子使用了胶合板框架和填充软垫（图23.05），形式上看起来很优雅。
+  claim_scope: basic_fact
+  accessed_date: null
+- evidence_id: evd-breuer-isokon-chair-003
+  field: 评价与研究/定位
+  source_id: ch23-britain
+  source_span: L126
+  original_quote: 尽管这款椅子产量有限，价钱也不高，不过一直是英国两次大战之间现代家具设计中最好的一件。
+  claim_scope: basic_fact
+  accessed_date: null

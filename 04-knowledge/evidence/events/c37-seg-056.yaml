@@ -1,0 +1,32 @@
+# 证据表 · c37-seg-056
+# 生成：scripts/build_evidence.py（evidence_id / source_id / source_span / original_quote 不要手改）
+# 手填：field =「<字段组>/<项目>」，claim_scope = 五级之一
+# 空 field 或空 claim_scope 视为未登记，check_evidence.py 报 E。
+schema_version: 1
+kind: evidence-table
+ku_id: events/c37-seg-056.md
+ku_type: event
+doc_id: ch37-second-world-war
+independence_group: book_ch37-second-world-war
+evidence:
+- evidence_id: evd-c37-seg-056-001
+  field: 创作过程/要点1
+  source_id: ch37-second-world-war
+  source_span: L158
+  original_quote: 多尔芬与前赛车工程师哈里·李斯特（Harry Lester，生卒不详）共同为伞兵发明了一种可以折叠起来放在一个降落伞空投容器中的小型摩托车，代号为威尔士自行车（Welbike）。
+  claim_scope: basic_fact
+  accessed_date: null
+- evidence_id: evd-c37-seg-056-002
+  field: 创作过程/要点2
+  source_id: ch37-second-world-war
+  source_span: L158
+  original_quote: 这是有史以来专为英国海陆空三军所应用的最小的摩托车，它可以在地面上快速简易地组装，制造了大约4000辆供给各部队成员使用（图37.06）。
+  claim_scope: basic_fact
+  accessed_date: null
+- evidence_id: evd-c37-seg-056-003
+  field: 创作过程/要点3
+  source_id: ch37-second-world-war
+  source_span: L158
+  original_quote: 这个发明的两个缺点是低功耗和轮子小，战场上粗糙的路面造成了它的行动不便，甚至导致车辆在某些情况下被遗弃。
+  claim_scope: basic_fact
+  accessed_date: null

@@ -1,0 +1,32 @@
+# 证据表 · mexican-agricultural-equipment
+# 生成：scripts/build_evidence.py（evidence_id / source_id / source_span / original_quote 不要手改）
+# 手填：field =「<字段组>/<项目>」，claim_scope = 五级之一
+# 空 field 或空 claim_scope 视为未登记，check_evidence.py 报 E。
+schema_version: 1
+kind: evidence-table
+ku_id: terms/mexican-agricultural-equipment.md
+ku_type: term
+doc_id: ch29-latin-america-caribbean
+independence_group: book_ch29-latin-america-caribbean
+evidence:
+- evidence_id: evd-mexican-agricultural-equipment-001
+  field: 创作过程/犁具
+  source_id: ch29-latin-america-caribbean
+  source_span: L214
+  original_quote: 19世纪90年代，主要工具还是一只单把犁，使用时农民把犁钩在牛角上，依靠推力而非拉力使之工作。
+  claim_scope: basic_fact
+  accessed_date: null
+- evidence_id: evd-mexican-agricultural-equipment-002
+  field: 创作过程/制造
+  source_id: ch29-latin-america-caribbean
+  source_span: L214
+  original_quote: 本地工厂也开始制造农用设备，到20世纪30年代末，大约有了15家加工企业。
+  claim_scope: basic_fact
+  accessed_date: null
+- evidence_id: evd-mexican-agricultural-equipment-003
+  field: 创作过程/拖拉机
+  source_id: ch29-latin-america-caribbean
+  source_span: L214
+  original_quote: 为了实施自己的农业改革，拉扎罗·卡德纳斯不得不大量进口拖拉机，并将之租借给“村社”。
+  claim_scope: basic_fact
+  accessed_date: null

@@ -1,0 +1,46 @@
+# 证据表 · parole-in-liberta
+# 生成：scripts/build_evidence.py（evidence_id / source_id / source_span / original_quote 不要手改）
+# 手填：field =「<字段组>/<项目>」，claim_scope = 五级之一
+# 空 field 或空 claim_scope 视为未登记，check_evidence.py 报 E。
+schema_version: 1
+kind: evidence-table
+ku_id: terms/parole-in-liberta.md
+ku_type: term
+doc_id: ch18-avant-garde
+independence_group: book_ch18-avant-garde
+evidence:
+- evidence_id: evd-parole-in-liberta-001
+  field: 基本信息/概念
+  source_id: ch18-avant-garde
+  source_span: L420
+  original_quote: 随后，他介绍了词位假释（parole in libertà）或称为“自由词”（words in liberty）的概念，这是对他自己的实验的描述，约翰纳·德拉克将其称之为“语言的重新排序”（radical reordering of language）。
+  claim_scope: basic_fact
+  accessed_date: null
+- evidence_id: evd-parole-in-liberta-002
+  field: 创作过程/感性
+  source_id: ch18-avant-garde
+  source_span: L420
+  original_quote: 在1913年的宣言中，“语法的破坏——没有字符串的想象——自由之词”（Destruction of Syntax—Imagination without Strings—Words-in-Freedom）中，马里内蒂宣称未来主义代表了速度和同时性的新感性。
+  claim_scope: basic_fact
+  accessed_date: null
+- evidence_id: evd-parole-in-liberta-003
+  field: 创作过程/感性
+  source_id: ch18-avant-garde
+  source_span: L420
+  original_quote: “同时性”源自于立体派和俄尔甫斯流派，将多种艺术形式的体验描述在一起，马里内蒂利用它来指代当代体验多种感觉的状态，这是由于过多的新技术出现，如电报、电话、汽车和飞机。
+  claim_scope: basic_fact
+  accessed_date: null
+- evidence_id: evd-parole-in-liberta-004
+  field: 创作过程/手段
+  source_id: ch18-avant-garde
+  source_span: L420
+  original_quote: 他写道，诗人的新角色是“不用连接绳而通过基本自由的语言，将遥远的事情编织在一起”。
+  claim_scope: basic_fact
+  accessed_date: null
+- evidence_id: evd-parole-in-liberta-005
+  field: 创作过程/手段
+  source_id: ch18-avant-garde
+  source_span: L431
+  original_quote: 用二十种不同字体”，他认为这两个元素会增强语言的表现力。
+  claim_scope: basic_fact
+  accessed_date: null

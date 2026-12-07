@@ -1,0 +1,32 @@
+# 证据表 · earl-competitive-studio
+# 生成：scripts/build_evidence.py（evidence_id / source_id / source_span / original_quote 不要手改）
+# 手填：field =「<字段组>/<项目>」，claim_scope = 五级之一
+# 空 field 或空 claim_scope 视为未登记，check_evidence.py 报 E。
+schema_version: 1
+kind: evidence-table
+ku_id: persons/earl-competitive-studio.md
+ku_type: person
+doc_id: ch28-united-states
+independence_group: book_ch28-united-states
+evidence:
+- evidence_id: evd-earl-competitive-studio-001
+  field: 创作过程/竞争
+  source_id: ch28-united-states
+  source_span: L510
+  original_quote: 厄尔将设计师和模型师分成若干小组，为设计新款汽车开展竞争。
+  claim_scope: basic_fact
+  accessed_date: null
+- evidence_id: evd-earl-competitive-studio-002
+  field: 创作过程/竞争
+  source_id: ch28-united-states
+  source_span: L510
+  original_quote: 他和其他经理评价方案，选出最好的进行下一步开发。
+  claim_scope: basic_fact
+  accessed_date: null
+- evidence_id: evd-earl-competitive-studio-003
+  field: 创作过程/造型
+  source_id: ch28-united-states
+  source_span: L510
+  original_quote: 厄尔在设计中喜欢戏剧效果，并且通过大胆的造型达到效果，造型中可能包括长引擎盖、球形的挡泥板、圆的水平 格栅、雕塑般的保险杠以及汽车前面和侧面的镀铬条。
+  claim_scope: basic_fact
+  accessed_date: null

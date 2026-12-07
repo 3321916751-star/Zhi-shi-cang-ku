@@ -1,0 +1,46 @@
+# 证据表 · akke-kumlien
+# 生成：scripts/build_evidence.py（evidence_id / source_id / source_span / original_quote 不要手改）
+# 手填：field =「<字段组>/<项目>」，claim_scope = 五级之一
+# 空 field 或空 claim_scope 视为未登记，check_evidence.py 报 E。
+schema_version: 1
+kind: evidence-table
+ku_id: persons/akke-kumlien.md
+ku_type: person
+doc_id: ch26-scandinavia
+independence_group: book_ch26-scandinavia
+evidence:
+- evidence_id: evd-akke-kumlien-001
+  field: 基本信息/身份
+  source_id: ch26-scandinavia
+  source_span: L329
+  original_quote: 正像协会鼓励奥列佛工厂雇用艺术家爱德华德·哈尔德和西蒙·戈特那样，协会也鼓励 Norstedt & Sonsto 出版商聘请艺术家阿 克·科穆丽亚（Akke Kumlien, 1884—1949）作为全职艺术顾问。
+  claim_scope: basic_fact
+  accessed_date: null
+- evidence_id: evd-akke-kumlien-002
+  field: 创作过程/设计
+  source_id: ch26-scandinavia
+  source_span: L329
+  original_quote: 从1916年他在那工作起很多年里，科穆丽亚设计了无数新古典主义风格的书籍封面及标题页。
+  claim_scope: basic_fact
+  accessed_date: null
+- evidence_id: evd-akke-kumlien-003
+  field: 创作过程/字体
+  source_id: ch26-scandinavia
+  source_span: L329
+  original_quote: 他还创造了一种重要的且使用广泛的瑞典字体——科穆丽亚，由邮票铸造厂（Stempel）于1943年在德国发布。
+  claim_scope: basic_fact
+  accessed_date: null
+- evidence_id: evd-akke-kumlien-004
+  field: 创作过程/设计
+  source_id: ch26-scandinavia
+  source_span: L329
+  original_quote: 虽然与从1930年斯德哥尔摩展览引入的新功能主义风格相比，科穆丽亚是一名传统主义者，但他设计的书籍封面却有干净简洁的现代外观。
+  claim_scope: basic_fact
+  accessed_date: null
+- evidence_id: evd-akke-kumlien-005
+  field: 创作过程/继承
+  source_id: ch26-scandinavia
+  source_span: L329
+  original_quote: 福斯贝格早年曾在Baseland接受过排版师培训，同科穆丽亚一样他也设计字体，包括1938年的Parad和1941年的Lunda。
+  claim_scope: basic_fact
+  accessed_date: null

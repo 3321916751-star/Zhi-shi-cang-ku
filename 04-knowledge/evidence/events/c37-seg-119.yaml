@@ -1,0 +1,18 @@
+# 证据表 · c37-seg-119
+# 生成：scripts/build_evidence.py（evidence_id / source_id / source_span / original_quote 不要手改）
+# 手填：field =「<字段组>/<项目>」，claim_scope = 五级之一
+# 空 field 或空 claim_scope 视为未登记，check_evidence.py 报 E。
+schema_version: 1
+kind: evidence-table
+ku_id: events/c37-seg-119.md
+ku_type: event
+doc_id: ch37-second-world-war
+independence_group: book_ch37-second-world-war
+evidence:
+- evidence_id: evd-c37-seg-119-001
+  field: 创作过程/要点1
+  source_id: ch37-second-world-war
+  source_span: L313
+  original_quote: 苏霍伊（Sukhoi）、伊留申（Ilyushin）、拉沃契金（Lavochkin）、波利卡尔波夫（Polikarpov）和其他飞机设计师成立的实验设计局是国家资助的小型设计系统的一部分。
+  claim_scope: basic_fact
+  accessed_date: null

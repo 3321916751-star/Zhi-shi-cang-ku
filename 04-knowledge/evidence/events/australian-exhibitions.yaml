@@ -1,0 +1,53 @@
+# 证据表 · australian-exhibitions
+# 生成：scripts/build_evidence.py（evidence_id / source_id / source_span / original_quote 不要手改）
+# 手填：field =「<字段组>/<项目>」，claim_scope = 五级之一
+# 空 field 或空 claim_scope 视为未登记，check_evidence.py 报 E。
+schema_version: 1
+kind: evidence-table
+ku_id: events/australian-exhibitions.md
+ku_type: event
+doc_id: ch14-canada-australia-nz
+independence_group: book_ch14-canada-australia-nz
+evidence:
+- evidence_id: evd-australian-exhibitions-001
+  field: 题名/中文名
+  source_id: ch14-canada-australia-nz
+  source_span: L238
+  original_quote: 在 1851 年的水晶宫博览会上，除了来自塔斯马尼亚的家具之外，澳大利亚分部是缺少成品的。
+  claim_scope: basic_fact
+  accessed_date: null
+- evidence_id: evd-australian-exhibitions-002
+  field: 创作过程/机器展
+  source_id: ch14-canada-australia-nz
+  source_span: L240
+  original_quote: 1872年悉尼大都会展览的参观者们将机器视为工业化了的耕种手段，然而加拿大人却在数年之后展出了他们自己的农业设备。
+  claim_scope: basic_fact
+  accessed_date: null
+- evidence_id: evd-australian-exhibitions-003
+  field: 创作过程/博物馆
+  source_id: ch14-canada-australia-nz
+  source_span: L240
+  original_quote: 博物馆于1870年开放，它效法欧洲类似的场馆，这证明维多利亚殖民地对于工业化的态度是严肃的。
+  claim_scope: basic_fact
+  accessed_date: null
+- evidence_id: evd-australian-exhibitions-004
+  field: 创作过程/国际展
+  source_id: ch14-canada-australia-nz
+  source_span: L242
+  original_quote: 1879年，澳大利亚在悉尼举办了第一个国际性展览，第二年在墨尔本又举办了一届。
+  claim_scope: basic_fact
+  accessed_date: null
+- evidence_id: evd-australian-exhibitions-005
+  field: 创作过程/百年展
+  source_id: ch14-canada-australia-nz
+  source_span: L244
+  original_quote: 1888年墨尔本百年国际展会是较为出色的一届，展示了一系列澳大利亚在家具、玻璃、陶瓷、染织和机械等领域所取得的成就。
+  claim_scope: basic_fact
+  accessed_date: null
+- evidence_id: evd-australian-exhibitions-006
+  field: 创作过程/普及
+  source_id: ch14-canada-australia-nz
+  source_span: L244
+  original_quote: 在建立联邦之际，几乎所有的澳大利亚殖民地都已至少举办过一次会展了，这说明工业化的意愿已遍布这片大陆，尽管实现这种意愿的条件还没有齐备。
+  claim_scope: basic_fact
+  accessed_date: null

@@ -1,0 +1,39 @@
+# 证据表 · wladimiro-acosta
+# 生成：scripts/build_evidence.py（evidence_id / source_id / source_span / original_quote 不要手改）
+# 手填：field =「<字段组>/<项目>」，claim_scope = 五级之一
+# 空 field 或空 claim_scope 视为未登记，check_evidence.py 报 E。
+schema_version: 1
+kind: evidence-table
+ku_id: persons/wladimiro-acosta.md
+ku_type: person
+doc_id: ch30-latin-america-south
+independence_group: book_ch30-latin-america-south
+evidence:
+- evidence_id: evd-wladimiro-acosta-001
+  field: 创作过程/学习
+  source_id: ch30-latin-america-south
+  source_span: L225
+  original_quote: 曾在意大利和德国学习建筑和工程的俄罗斯建筑师瓦拉迪米若·阿科斯塔（Wladimiro Acosta, 1900—1967）于1929年来到阿根廷。
+  claim_scope: basic_fact
+  accessed_date: null
+- evidence_id: evd-wladimiro-acosta-002
+  field: 创作过程/影响
+  source_id: ch30-latin-america-south
+  source_span: L225
+  original_quote: 他深受德国及瑞士的一些理性主义规划师和建筑师的影响，比如新法兰克福（Neue Frankfurt）总建筑师恩斯特·梅（Ernst May）以及1927年加 入包豪斯学院直到1930年才离开的汉斯·迈耶（Hannes Meyer）。
+  claim_scope: basic_fact
+  accessed_date: null
+- evidence_id: evd-wladimiro-acosta-003
+  field: 创作过程/转向
+  source_id: ch30-latin-america-south
+  source_span: L225
+  original_quote: 阿科斯塔发现，在阿根廷很少有机会应用自己的现代主义建筑和城市规划理念，因此他设计了悬臂式钢管椅，这在拉丁美洲的现代家居设计中也是很少见的。
+  claim_scope: basic_fact
+  accessed_date: null
+- evidence_id: evd-wladimiro-acosta-004
+  field: 创作过程/教学
+  source_id: ch30-latin-america-south
+  source_span: L225
+  original_quote: 他深刻影响了阿根廷建筑学院的学生，并推动着在大学层面，如何结合建筑设计进行设计教学的思考。
+  claim_scope: basic_fact
+  accessed_date: null

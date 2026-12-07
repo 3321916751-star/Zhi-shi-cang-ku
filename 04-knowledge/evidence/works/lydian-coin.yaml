@@ -1,0 +1,81 @@
+# 证据表 · lydian-coin
+# 生成：scripts/build_evidence.py（evidence_id / source_id / source_span / original_quote 不要手改）
+# 手填：field =「<字段组>/<项目>」，claim_scope = 五级之一
+# 空 field 或空 claim_scope 视为未登记，check_evidence.py 报 E。
+schema_version: 1
+kind: evidence-table
+ku_id: works/lydian-coin.md
+ku_type: work
+doc_id: ch02-early-civilizations
+independence_group: book_ch02-early-civilizations
+evidence:
+- evidence_id: evd-lydian-coin-001
+  field: 基本信息/年代
+  source_id: ch02-early-civilizations
+  source_span: L61
+  original_quote: 苏美尔印章所导致的结果之一是公元前7世纪安纳托利亚西部的吕底亚人（Lydians）制造出的标准重量的硬币。
+  claim_scope: basic_fact
+  accessed_date: null
+- evidence_id: evd-lydian-coin-002
+  field: 基本信息/形制来源
+  source_id: ch02-early-civilizations
+  source_span: L61
+  original_quote: 硬币是价值的象征，可以用来交换货物和服务，它秉承于苏美尔印章的外形。
+  claim_scope: basic_fact
+  accessed_date: null
+- evidence_id: evd-lydian-coin-003
+  field: 评价与研究/符号系统论点
+  source_id: ch02-early-civilizations
+  source_span: L61
+  original_quote: 就像语言成为将经历与其表达分割开来的符号体系一样，货币作为一个经济价值的符号系统，将财富与实际货物分离开来。
+  claim_scope: basic_fact
+  accessed_date: null
+- evidence_id: evd-lydian-coin-004
+  field: 评价与研究/经济后果
+  source_id: ch02-early-civilizations
+  source_span: L61
+  original_quote: 因此，以货币形式积累财富成为可能，货币随之可以用于交换实际货物。
+  claim_scope: basic_fact
+  accessed_date: null
+- evidence_id: evd-lydian-coin-005
+  field: 评价与研究/经济后果
+  source_id: ch02-early-civilizations
+  source_span: L61
+  original_quote: 作为一种符号系统，货币可以在更广范围内促进货物交换，相比之前的交易手段覆盖面更广，同时也在不需要储存过量货物的情况下促进财富的积累。
+  claim_scope: basic_fact
+  accessed_date: null
+- evidence_id: evd-lydian-coin-006
+  field: 基本信息/年代
+  source_id: ch02-early-civilizations
+  source_span: L63
+  original_quote: 最早的硬币之一铸造于公元前560年到公元前546年间的吕底亚国王克利萨斯王（Croesus）统治时期，它描绘了一头牛和一头狮子面对面的情景（图2.04）。
+  claim_scope: basic_fact
+  accessed_date: null
+- evidence_id: evd-lydian-coin-007
+  field: 评价与研究/图像含义
+  source_id: ch02-early-civilizations
+  source_span: L63
+  original_quote: 这两只动物在一起的含义还未明确，但狮子可能是代表克利萨斯王自己。
+  claim_scope: basic_fact
+  accessed_date: null
+- evidence_id: evd-lydian-coin-008
+  field: 所有权与流传/后世形制
+  source_id: ch02-early-civilizations
+  source_span: L63
+  original_quote: 波斯大流士一世统治伊始，硬币上便刻有国王的肖像，从而表明经济是在他的控制之下。
+  claim_scope: basic_fact
+  accessed_date: null
+- evidence_id: evd-lydian-coin-009
+  field: 版本与存世/图版
+  source_id: ch02-early-civilizations
+  source_span: L82
+  original_quote: 图2.04：吕底亚金币，公元前560—公元前546年。
+  claim_scope: basic_fact
+  accessed_date: null
+- evidence_id: evd-lydian-coin-010
+  field: 评价与研究/社会分界
+  source_id: ch02-early-civilizations
+  source_span: L61
+  original_quote: 钱币的使用开始在苏美尔以 及之外的地区普及，并最终成为了希腊和罗马经济的一部分，并在那些能够发展包括作为价值抽象系统的钱币在内的交换体系和继续依靠以物易物甚至是掠夺的社会群体之间划分了明确的界限。
+  claim_scope: source_claim
+  accessed_date: null

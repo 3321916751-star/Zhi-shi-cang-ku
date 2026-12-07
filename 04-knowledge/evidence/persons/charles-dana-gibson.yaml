@@ -1,0 +1,25 @@
+# 证据表 · charles-dana-gibson
+# 生成：scripts/build_evidence.py（evidence_id / source_id / source_span / original_quote 不要手改）
+# 手填：field =「<字段组>/<项目>」，claim_scope = 五级之一
+# 空 field 或空 claim_scope 视为未登记，check_evidence.py 报 E。
+schema_version: 1
+kind: evidence-table
+ku_id: persons/charles-dana-gibson.md
+ku_type: person
+doc_id: ch19-first-world-war
+independence_group: book_ch19-first-world-war
+evidence:
+- evidence_id: evd-charles-dana-gibson-001
+  field: 基本信息/职务
+  source_id: ch19-first-world-war
+  source_span: L78
+  original_quote: 克瑞尔还创建了一个绘画宣传部（Division of Pictorial Publicity），由著名艺术家查尔斯·丹吉布森领导。
+  claim_scope: basic_fact
+  accessed_date: null
+- evidence_id: evd-charles-dana-gibson-002
+  field: 创作过程/主张
+  source_id: ch19-first-world-war
+  source_span: L78
+  original_quote: 吉布森批评一些部门最初的海报设计太过文字化，呼吁设计更多形象化的海报，“形象化的海报能够生动地描绘国家的需求，不管是在乡村、公路，还是美国的其他地方都应该随处可见”。
+  claim_scope: basic_fact
+  accessed_date: null

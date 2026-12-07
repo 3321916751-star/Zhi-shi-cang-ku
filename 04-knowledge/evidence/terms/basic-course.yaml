@@ -1,0 +1,32 @@
+# 证据表 · basic-course
+# 生成：scripts/build_evidence.py（evidence_id / source_id / source_span / original_quote 不要手改）
+# 手填：field =「<字段组>/<项目>」，claim_scope = 五级之一
+# 空 field 或空 claim_scope 视为未登记，check_evidence.py 报 E。
+schema_version: 1
+kind: evidence-table
+ku_id: terms/basic-course.md
+ku_type: term
+doc_id: ch21-weimar-germany
+independence_group: book_ch21-weimar-germany
+evidence:
+- evidence_id: evd-basic-course-001
+  field: 基本信息/性质
+  source_id: ch21-weimar-germany
+  source_span: L147
+  original_quote: 基础课是包豪斯教程中至关重要的一个环节，它为学生们进入专业工作室打下了基础，瑞士艺术家约翰内斯·伊顿（Johannes Itten, 1888—1967）被格罗皮乌斯聘请来担任这门课程的教学工作，他对于孩子们如何表现艺术能力有着强烈的兴趣。
+  claim_scope: basic_fact
+  accessed_date: null
+- evidence_id: evd-basic-course-002
+  field: 创作过程/内容
+  source_id: ch21-weimar-germany
+  source_span: L159
+  original_quote: 41 对比色之间的关系，并且使用如羽毛、软藤乃至绳子之类的特殊材质进行雕塑创作。
+  claim_scope: basic_fact
+  accessed_date: null
+- evidence_id: evd-basic-course-003
+  field: 创作过程/教师
+  source_id: ch21-weimar-germany
+  source_span: L175
+  original_quote: 莫霍利·纳吉接管了伊顿的基础课程，并成为金属工作室的形式导师，他是第一位对工业设计产生浓厚兴趣的教员，在他的努力下，包豪斯开始成为工业产品蓝本设计的引领者。
+  claim_scope: basic_fact
+  accessed_date: null

@@ -1,0 +1,32 @@
+# 证据表 · spanish-civil-war
+# 生成：scripts/build_evidence.py（evidence_id / source_id / source_span / original_quote 不要手改）
+# 手填：field =「<字段组>/<项目>」，claim_scope = 五级之一
+# 空 field 或空 claim_scope 视为未登记，check_evidence.py 报 E。
+schema_version: 1
+kind: evidence-table
+ku_id: events/spanish-civil-war.md
+ku_type: event
+doc_id: ch24-western-southern-europe
+independence_group: book_ch24-western-southern-europe
+evidence:
+- evidence_id: evd-spanish-civil-war-001
+  field: 基本信息/时间
+  source_id: ch24-western-southern-europe
+  source_span: L772
+  original_quote: 左派的政策和行动激起了1936年7月的军事政变，从而引发了内战。
+  claim_scope: basic_fact
+  accessed_date: null
+- evidence_id: evd-spanish-civil-war-002
+  field: 创作过程/双方
+  source_id: ch24-western-southern-europe
+  source_span: L774
+  original_quote: 弗兰科寻求并接受来自德国纳粹和意大利法西斯的军事援助，苏联则支持共和党人，并组织由国外战士组成的国际纵队。
+  claim_scope: basic_fact
+  accessed_date: null
+- evidence_id: evd-spanish-civil-war-003
+  field: 评价与研究/定位
+  source_id: ch24-western-southern-europe
+  source_span: L804
+  original_quote: 然而弗兰科的胜利宣告了内战的结束，这个希望在1939年4月破灭了。
+  claim_scope: basic_fact
+  accessed_date: null

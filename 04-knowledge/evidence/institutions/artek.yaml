@@ -1,0 +1,46 @@
+# 证据表 · artek
+# 生成：scripts/build_evidence.py（evidence_id / source_id / source_span / original_quote 不要手改）
+# 手填：field =「<字段组>/<项目>」，claim_scope = 五级之一
+# 空 field 或空 claim_scope 视为未登记，check_evidence.py 报 E。
+schema_version: 1
+kind: evidence-table
+ku_id: institutions/artek.md
+ku_type: institution
+doc_id: ch26-scandinavia
+independence_group: book_ch26-scandinavia
+evidence:
+- evidence_id: evd-artek-001
+  field: 基本信息/性质
+  source_id: ch26-scandinavia
+  source_span: L306
+  original_quote: 为了促进这一进程，奥托夫妇与享有大量木料收益的奥尔斯特罗姆（Ahlström）家族的梅尔·古利齐森（Maire Gullichsen, 1907—1990）、卡尔胡拉-伊塔拉玻璃厂以及艺术史学家尼尔斯-古斯塔夫·哈赫勒（Nils-Gustav Hahl, 1904—1941）一起成立阿尔泰克公司，其目的是销售奥托家具，玻璃和纺织品。
+  claim_scope: basic_fact
+  accessed_date: null
+- evidence_id: evd-artek-002
+  field: 创作过程/理念
+  source_id: ch26-scandinavia
+  source_span: L306
+  original_quote: 阿尔泰克——艺术和技术的差距的缩小——拥有一个画廊，以组织现代和应用艺术展览，包括毕加索和雷捷（Léger）的绘画和卡尔德的雕塑，其目的是发展芬兰的现代艺术文化。
+  claim_scope: basic_fact
+  accessed_date: null
+- evidence_id: evd-artek-003
+  field: 创作过程/业务
+  source_id: ch26-scandinavia
+  source_span: L306
+  original_quote: 此外，公司还承担了许多公共场所室内装饰的委托，范围从军事医院到名贵酒店再到萨沃伊饭店（Savoy），均由阿尔瓦和艾诺设计，这都是阿尔泰克的显耀成就。
+  claim_scope: basic_fact
+  accessed_date: null
+- evidence_id: evd-artek-004
+  field: 创作过程/管理者
+  source_id: ch26-scandinavia
+  source_span: L306
+  original_quote: 尼尔斯-古斯塔夫·哈赫勒和艾诺·阿尔托是首批管理者，艾诺在二战时哈赫勒死后仍独自掌管公司。
+  claim_scope: basic_fact
+  accessed_date: null
+- evidence_id: evd-artek-005
+  field: 创作过程/管理者
+  source_id: ch26-scandinavia
+  source_span: L306
+  original_quote: 玛雅·海金海默离开阿斯克家具有限公司后加入阿尔泰克，后为其工作了30年。
+  claim_scope: basic_fact
+  accessed_date: null

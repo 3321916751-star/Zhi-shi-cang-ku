@@ -1,0 +1,32 @@
+# 证据表 · middle-ages
+# 生成：scripts/build_evidence.py（evidence_id / source_id / source_span / original_quote 不要手改）
+# 手填：field =「<字段组>/<项目>」，claim_scope = 五级之一
+# 空 field 或空 claim_scope 视为未登记，check_evidence.py 报 E。
+schema_version: 1
+kind: evidence-table
+ku_id: terms/middle-ages.md
+ku_type: term
+doc_id: ch04-medieval-islamic
+independence_group: book_ch04-medieval-islamic
+evidence:
+- evidence_id: evd-middle-ages-001
+  field: 基本信息/上限
+  source_id: ch04-medieval-islamic
+  source_span: L14
+  original_quote: 欧洲中世纪或中古时期处于5世纪罗马帝国衰落至13世纪文艺复兴开始的这段时间内
+  claim_scope: basic_fact
+  accessed_date: null
+- evidence_id: evd-middle-ages-002
+  field: 基本信息/社会性质
+  source_id: ch04-medieval-islamic
+  source_span: L16
+  original_quote: 中世纪社会主要以农业社会为主，而这段时期也见证了城镇的早期发展。
+  claim_scope: source_claim
+  accessed_date: null
+- evidence_id: evd-middle-ages-003
+  field: 基本信息/经济雏形
+  source_id: ch04-medieval-islamic
+  source_span: L20
+  original_quote: 中世纪经济的雏形是自给自足和物物交换。
+  claim_scope: source_claim
+  accessed_date: null

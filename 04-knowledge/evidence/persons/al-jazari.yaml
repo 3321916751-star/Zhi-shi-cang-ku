@@ -1,0 +1,67 @@
+# 证据表 · al-jazari
+# 生成：scripts/build_evidence.py（evidence_id / source_id / source_span / original_quote 不要手改）
+# 手填：field =「<字段组>/<项目>」，claim_scope = 五级之一
+# 空 field 或空 claim_scope 视为未登记，check_evidence.py 报 E。
+schema_version: 1
+kind: evidence-table
+ku_id: persons/al-jazari.md
+ku_type: person
+doc_id: ch04-medieval-islamic
+independence_group: book_ch04-medieval-islamic
+evidence:
+- evidence_id: evd-al-jazari-001
+  field: 职业与生平履历/雇主
+  source_id: ch04-medieval-islamic
+  source_span: L219
+  original_quote: 作者艾尔·加扎利（al-Jazari, 1136—1206年）是一位多才多艺的工程师和发明家，服务于阿尔图格王朝的三名统治者，这些统治者在11世纪—12世纪间统治了安纳托利亚东部、叙利亚北部和伊拉克北部地区。
+  claim_scope: basic_fact
+  accessed_date: null
+- evidence_id: evd-al-jazari-002
+  field: 职业与生平履历/著述
+  source_id: ch04-medieval-islamic
+  source_span: L221
+  original_quote: 艾尔·加扎利于1198年开始撰写此书，历时28年。
+  claim_scope: basic_fact
+  accessed_date: null
+- evidence_id: evd-al-jazari-003
+  field: 评价与研究/影响判断
+  source_id: ch04-medieval-islamic
+  source_span: L221
+  original_quote: 其对后世的影响堪比阿基米德和巴努·穆萨兄弟。
+  claim_scope: source_claim
+  accessed_date: null
+- evidence_id: evd-al-jazari-004
+  field: 称号与头衔/本章另一定性
+  source_id: ch04-medieval-islamic
+  source_span: L223
+  original_quote: 与其说艾尔·加扎利是工程师，不如说他是手工艺人，他的装置考虑到了实验和错误的可能，并没有严格遵循力学定理。
+  claim_scope: source_claim
+  accessed_date: null
+- evidence_id: evd-al-jazari-005
+  field: 职业与生平履历/工作方式
+  source_id: ch04-medieval-islamic
+  source_span: L223
+  original_quote: 他因用纸张做出装置的模型和发明机械零件而出名，这些机械零件同他的机械设计不可分离。
+  claim_scope: basic_fact
+  accessed_date: null
+- evidence_id: evd-al-jazari-006
+  field: 作品/装置
+  source_id: ch04-medieval-islamic
+  source_span: L223
+  original_quote: 和巴努·穆萨兄弟一样，他对自动装置很感兴趣，设计了最早由水力驱动的自动闸门。
+  claim_scope: basic_fact
+  accessed_date: null
+- evidence_id: evd-al-jazari-007
+  field: 评价与研究/学界评价
+  source_id: ch04-medieval-islamic
+  source_span: L223
+  original_quote: 正如马克·E.罗森海姆（Mark E.Rosheim）提到的，像巴努·穆萨兄弟和艾尔·加扎利这样的阿拉伯发明家，比希腊人更注重实践性，他们的发明建立在前辈人工作的基础上，并根据机械原理发明了许多应用。
+  claim_scope: interpretive_claim
+  accessed_date: null
+- evidence_id: evd-al-jazari-008
+  field: 作品/器物
+  source_id: ch04-medieval-islamic
+  source_span: L213
+  original_quote: 图 4.08：艾尔·加扎利，水钟，《精巧机械装置知识》，1206 年。
+  claim_scope: bibliographic_fact
+  accessed_date: null

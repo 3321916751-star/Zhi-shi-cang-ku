@@ -1,0 +1,39 @@
+# 证据表 · canadian-aerodrome-company
+# 生成：scripts/build_evidence.py（evidence_id / source_id / source_span / original_quote 不要手改）
+# 手填：field =「<字段组>/<项目>」，claim_scope = 五级之一
+# 空 field 或空 claim_scope 视为未登记，check_evidence.py 报 E。
+schema_version: 1
+kind: evidence-table
+ku_id: institutions/canadian-aerodrome-company.md
+ku_type: institution
+doc_id: ch31-commonwealth
+independence_group: book_ch31-commonwealth
+evidence:
+- evidence_id: evd-canadian-aerodrome-company-001
+  field: 创作过程/创办
+  source_id: ch31-commonwealth
+  source_span: L157
+  original_quote: 追随“银箭”开创性飞行的脚步，为了创建本土的加拿大飞机工业，几位AEA的成员在亚历山大·格雷厄姆·贝尔的支持下，创办了加拿大机场公司（Canadian Aerodrome Company）。
+  claim_scope: basic_fact
+  accessed_date: null
+- evidence_id: evd-canadian-aerodrome-company-002
+  field: 创作过程/飞机
+  source_id: ch31-commonwealth
+  source_span: L157
+  original_quote: 他们制造的第一架飞机是巴德克1号（Baddeck 1），这是一架改进版的“银箭”。
+  claim_scope: basic_fact
+  accessed_date: null
+- evidence_id: evd-canadian-aerodrome-company-003
+  field: 创作过程/计划
+  source_id: ch31-commonwealth
+  source_span: L157
+  original_quote: 他们还制定了生产第二架飞机巴德克2号（Baddeck 2）的计划。
+  claim_scope: basic_fact
+  accessed_date: null
+- evidence_id: evd-canadian-aerodrome-company-004
+  field: 创作过程/局限
+  source_id: ch31-commonwealth
+  source_span: L157
+  original_quote: 虽然，在“银箭”的基础上，该公司进行了大量改进，但两版巴德克飞机都没有投入批量化生产。
+  claim_scope: basic_fact
+  accessed_date: null

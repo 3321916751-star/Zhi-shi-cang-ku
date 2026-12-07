@@ -1,0 +1,39 @@
+# 证据表 · lusterware
+# 生成：scripts/build_evidence.py（evidence_id / source_id / source_span / original_quote 不要手改）
+# 手填：field =「<字段组>/<项目>」，claim_scope = 五级之一
+# 空 field 或空 claim_scope 视为未登记，check_evidence.py 报 E。
+schema_version: 1
+kind: evidence-table
+ku_id: terms/lusterware.md
+ku_type: term
+doc_id: ch04-medieval-islamic
+independence_group: book_ch04-medieval-islamic
+evidence:
+- evidence_id: evd-lusterware-001
+  field: 历史用法/研究状况
+  source_id: ch04-medieval-islamic
+  source_span: L189
+  original_quote: 由于现存器物极少，伊斯兰陶器发源地仍在探索中。
+  claim_scope: source_claim
+  accessed_date: null
+- evidence_id: evd-lusterware-002
+  field: 基本信息/前史
+  source_id: ch04-medieval-islamic
+  source_span: L189
+  original_quote: 8世纪，釉彩开始盛行，并延续了几个世纪。
+  claim_scope: basic_fact
+  accessed_date: null
+- evidence_id: evd-lusterware-003
+  field: 历史用法/外部影响
+  source_id: ch04-medieval-islamic
+  source_span: L189
+  original_quote: 750至1258年，包括塞尔柱帝国（1040—1157年）的阿拔斯王朝（the Abassid dynasty）同中国进行了大量贸易，这毫无疑问使其在一定程度上受到中国陶瓷的影响。
+  claim_scope: source_claim
+  accessed_date: null
+- evidence_id: evd-lusterware-004
+  field: 名称/中文名
+  source_id: ch04-medieval-islamic
+  source_span: L189
+  original_quote: 表面有金属光泽的釉瓷可以产生虹彩效果，称作“光瓷”，它在9世纪后十分流行。
+  claim_scope: basic_fact
+  accessed_date: null

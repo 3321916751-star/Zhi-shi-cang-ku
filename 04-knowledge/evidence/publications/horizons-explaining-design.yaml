@@ -1,0 +1,32 @@
+# 证据表 · horizons-explaining-design
+# 生成：scripts/build_evidence.py（evidence_id / source_id / source_span / original_quote 不要手改）
+# 手填：field =「<字段组>/<项目>」，claim_scope = 五级之一
+# 空 field 或空 claim_scope 视为未登记，check_evidence.py 报 E。
+schema_version: 1
+kind: evidence-table
+ku_id: publications/horizons-explaining-design.md
+ku_type: publication
+doc_id: ch28-united-states
+independence_group: book_ch28-united-states
+evidence:
+- evidence_id: evd-horizons-explaining-design-001
+  field: 基本信息/作者
+  source_id: ch28-united-states
+  source_span: L454
+  original_quote: 贝尔·盖迪斯的《地平线》也许是第一部试图向公众解释设计师工作的著作。
+  claim_scope: basic_fact
+  accessed_date: null
+- evidence_id: evd-horizons-explaining-design-002
+  field: 创作过程/定义
+  source_id: ch28-united-states
+  source_span: L454
+  original_quote: 在恩斯特·艾莫·卡尔金斯将工业设计定义为一种设计造型或使产品更加有视觉吸引力的行为之后，贝尔·盖迪斯也将设计师描述为在商业世界创造美丽的艺术家。
+  claim_scope: basic_fact
+  accessed_date: null
+- evidence_id: evd-horizons-explaining-design-003
+  field: 创作过程/名言
+  source_id: ch28-united-states
+  source_span: L454
+  original_quote: “正如14世纪的艺术家凭借他们创作的大教堂被人铭记，”他写道，“20世纪的（艺术师）也会因为他们的工厂和那些工厂的产品被人记住。
+  claim_scope: basic_fact
+  accessed_date: null

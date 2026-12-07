@@ -1,0 +1,32 @@
+# 证据表 · garamond-type
+# 生成：scripts/build_evidence.py（evidence_id / source_id / source_span / original_quote 不要手改）
+# 手填：field =「<字段组>/<项目>」，claim_scope = 五级之一
+# 空 field 或空 claim_scope 视为未登记，check_evidence.py 报 E。
+schema_version: 1
+kind: evidence-table
+ku_id: terms/garamond-type.md
+ku_type: term
+doc_id: ch06-renaissance-ottoman
+independence_group: book_ch06-renaissance-ottoman
+evidence:
+- evidence_id: evd-garamond-type-001
+  field: 基本信息/师承
+  source_id: ch06-renaissance-ottoman
+  source_span: L531
+  original_quote: Garamond，约1490—1561年）是一位师从杰弗里·托里的独立印刷匠。
+  claim_scope: basic_fact
+  accessed_date: null
+- evidence_id: evd-garamond-type-002
+  field: 创作过程/希腊字体
+  source_id: ch06-renaissance-ottoman
+  source_span: L531
+  original_quote: 加拉蒙蒂的第一份委托是被称为“希腊皇家字体”（Grec du Roi）的希腊字母表，为19世纪前的希腊字母设计奠定了基调。
+  claim_scope: source_claim
+  accessed_date: null
+- evidence_id: evd-garamond-type-003
+  field: 创作过程/罗马字体
+  source_id: ch06-renaissance-ottoman
+  source_span: L531
+  original_quote: 然而，加拉蒙蒂更为出名的是其罗马字体，特别是1550年左右为印刷商罗伯特·艾斯提艾尼（Robert Estienne, 1503—1559年）设计的罗马体和斜体。
+  claim_scope: basic_fact
+  accessed_date: null

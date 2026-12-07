@@ -1,0 +1,39 @@
+# 证据表 · james-linton
+# 生成：scripts/build_evidence.py（evidence_id / source_id / source_span / original_quote 不要手改）
+# 手填：field =「<字段组>/<项目>」，claim_scope = 五级之一
+# 空 field 或空 claim_scope 视为未登记，check_evidence.py 报 E。
+schema_version: 1
+kind: evidence-table
+ku_id: persons/james-linton.md
+ku_type: person
+doc_id: ch14-canada-australia-nz
+independence_group: book_ch14-canada-australia-nz
+evidence:
+- evidence_id: evd-james-linton-001
+  field: 题名/中文名
+  source_id: ch14-canada-australia-nz
+  source_span: L254
+  original_quote: 杰姆斯·W.R.林顿（James W.R.Linton,1869—1947年）的画家父亲曾是拉斯金和莫里斯的朋友，来澳之前曾在伦敦斯莱德美术学院学习。
+  claim_scope: basic_fact
+  accessed_date: null
+- evidence_id: evd-james-linton-002
+  field: 基本信息/机构
+  source_id: ch14-canada-australia-nz
+  source_span: L254
+  original_quote: 1901年，他在珀斯创建了林顿艺术学院。
+  claim_scope: basic_fact
+  accessed_date: null
+- evidence_id: evd-james-linton-003
+  field: 创作过程/倡导
+  source_id: ch14-canada-australia-nz
+  source_span: L254
+  original_quote: 林顿看到了实用美术教育的匮乏，并鼓励这种教育的发展，尤其是他所擅长的家具设计。
+  claim_scope: basic_fact
+  accessed_date: null
+- evidence_id: evd-james-linton-004
+  field: 创作过程/影响
+  source_id: ch14-canada-australia-nz
+  source_span: L254
+  original_quote: 安妮·格雷（Anne Gray）认为，在这一时期的澳大利亚，林顿对于实用美术和装饰艺术的影响比任何人都要大，他培养的学生日后都成为各领域杰出的设计师。
+  claim_scope: basic_fact
+  accessed_date: null

@@ -1,0 +1,53 @@
+# 证据表 · great-depression-new-deal
+# 生成：scripts/build_evidence.py（evidence_id / source_id / source_span / original_quote 不要手改）
+# 手填：field =「<字段组>/<项目>」，claim_scope = 五级之一
+# 空 field 或空 claim_scope 视为未登记，check_evidence.py 报 E。
+schema_version: 1
+kind: evidence-table
+ku_id: events/great-depression-new-deal.md
+ku_type: event
+doc_id: ch28-united-states
+independence_group: book_ch28-united-states
+evidence:
+- evidence_id: evd-great-depression-new-deal-001
+  field: 创作过程/危机
+  source_id: ch28-united-states
+  source_span: L46
+  original_quote: 20世纪20年代的经济繁荣由于1929年10月的股市崩盘而破灭，这导致了20世纪30年代的大萧条。
+  claim_scope: basic_fact
+  accessed_date: null
+- evidence_id: evd-great-depression-new-deal-002
+  field: 创作过程/危机
+  source_id: ch28-united-states
+  source_span: L46
+  original_quote: 富兰克林·D.罗斯福1932年当选总统时，市场崩溃以来，约 $25\%$ 的劳动力失业，家庭收入降低约 $40\%$ 。
+  claim_scope: basic_fact
+  accessed_date: null
+- evidence_id: evd-great-depression-new-deal-003
+  field: 创作过程/新政
+  source_id: ch28-united-states
+  source_span: L46
+  original_quote: 罗斯福在就职的前100天，就推出了一系列条例稳定银行系统，为政府提供了新的监管权力，并且建立了田纳西河谷管理局，通过这个浩大的工程在农村的贫困地区建造水坝和发电厂。
+  claim_scope: basic_fact
+  accessed_date: null
+- evidence_id: evd-great-depression-new-deal-004
+  field: 创作过程/就业
+  source_id: ch28-united-states
+  source_span: L48
+  original_quote: 在罗斯福政府建立的各种机构中，为达成这一目的设置了“平民保育团”，它雇佣了250万名年轻人，通过植树和其他方式改造大片林地；还有“公共事业振兴署”，每年雇佣包括许多艺术家、作家、音乐家、演员和设计师在内的200多万员工，画壁画、写戏剧、创作海报，逐步改善成千上万 所学校、医院、机场以及其他公共设施。
+  claim_scope: basic_fact
+  accessed_date: null
+- evidence_id: evd-great-depression-new-deal-005
+  field: 创作过程/就业
+  source_id: ch28-united-states
+  source_span: L48
+  original_quote: 除了工作项目，联邦政府还创办了一个新的机构“社会保障局”，确保退休工人的收入。
+  claim_scope: basic_fact
+  accessed_date: null
+- evidence_id: evd-great-depression-new-deal-006
+  field: 创作过程/成效
+  source_id: ch28-united-states
+  source_span: L48
+  original_quote: 从1932年到1937年之间，罗斯福总统将失业率减少到 $9\%$ ，之后的数据一直保持稳定，直到1942年美国产业界做好准备，以饱满的力量为第二次世界大战制造武器、制服和装备。
+  claim_scope: basic_fact
+  accessed_date: null

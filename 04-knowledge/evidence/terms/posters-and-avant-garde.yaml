@@ -1,0 +1,25 @@
+# 证据表 · posters-and-avant-garde
+# 生成：scripts/build_evidence.py（evidence_id / source_id / source_span / original_quote 不要手改）
+# 手填：field =「<字段组>/<项目>」，claim_scope = 五级之一
+# 空 field 或空 claim_scope 视为未登记，check_evidence.py 报 E。
+schema_version: 1
+kind: evidence-table
+ku_id: terms/posters-and-avant-garde.md
+ku_type: term
+doc_id: ch19-first-world-war
+independence_group: book_ch19-first-world-war
+evidence:
+- evidence_id: evd-posters-and-avant-garde-001
+  field: 基本信息/特征
+  source_id: ch19-first-world-war
+  source_span: L96
+  original_quote: 大多数海报都具有高度说明性，并没有向媒体展示风格的创新。
+  claim_scope: basic_fact
+  accessed_date: null
+- evidence_id: evd-posters-and-avant-garde-002
+  field: 评价与研究/定位
+  source_id: ch19-first-world-war
+  source_span: L96
+  original_quote: 这一时期对于图像宣传的需求是强大的，但海报设计仍脱离了当时的先锋运动，如立体主义和未来主义运动，这些运动将从根本上改变海报的外观和其他相关的流行图形形式。
+  claim_scope: basic_fact
+  accessed_date: null

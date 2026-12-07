@@ -1,0 +1,39 @@
+# 证据表 · berhanena-salam-press
+# 生成：scripts/build_evidence.py（evidence_id / source_id / source_span / original_quote 不要手改）
+# 手填：field =「<字段组>/<项目>」，claim_scope = 五级之一
+# 空 field 或空 claim_scope 视为未登记，check_evidence.py 报 E。
+schema_version: 1
+kind: evidence-table
+ku_id: institutions/berhanena-salam-press.md
+ku_type: institution
+doc_id: ch33-africa
+independence_group: book_ch33-africa
+evidence:
+- evidence_id: evd-berhanena-salam-press-001
+  field: 创作过程/创办
+  source_id: ch33-africa
+  source_span: L331
+  original_quote: 1923年，他在皇宫里创办了自己的出版社。
+  claim_scope: basic_fact
+  accessed_date: null
+- evidence_id: evd-berhanena-salam-press-002
+  field: 创作过程/更名
+  source_id: ch33-africa
+  source_span: L331
+  original_quote: 当时被称为摄政王出版社，后更名为“光与和平”（Berhanena Salam）。
+  claim_scope: basic_fact
+  accessed_date: null
+- evidence_id: evd-berhanena-salam-press-003
+  field: 创作过程/设备
+  source_id: ch33-africa
+  source_span: L331
+  original_quote: 塞拉西希望出版报纸和书籍，出版社还设有一个平版印刷部用来生产印版。
+  claim_scope: basic_fact
+  accessed_date: null
+- evidence_id: evd-berhanena-salam-press-005
+  field: 创作过程/规模
+  source_id: ch33-africa
+  source_span: L331
+  original_quote: 包括由莫纳利克二世（Menelik）成立的政府出版社、塞拉西建立的摄政王出版社（Berhanena Salam），以及其他5个私人拥有的出版社。
+  claim_scope: basic_fact
+  accessed_date: null

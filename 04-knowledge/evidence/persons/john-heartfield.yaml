@@ -1,0 +1,39 @@
+# 证据表 · john-heartfield
+# 生成：scripts/build_evidence.py（evidence_id / source_id / source_span / original_quote 不要手改）
+# 手填：field =「<字段组>/<项目>」，claim_scope = 五级之一
+# 空 field 或空 claim_scope 视为未登记，check_evidence.py 报 E。
+schema_version: 1
+kind: evidence-table
+ku_id: persons/john-heartfield.md
+ku_type: person
+doc_id: ch21-weimar-germany
+independence_group: book_ch21-weimar-germany
+evidence:
+- evidence_id: evd-john-heartfield-001
+  field: 创作过程/身份
+  source_id: ch21-weimar-germany
+  source_span: L35
+  original_quote: 维兰特的哥哥赫尔穆特·赫兹菲尔德（Helmut Herzfelde, 1891—1968）担任了该报的设计工作。
+  claim_scope: basic_fact
+  accessed_date: null
+- evidence_id: evd-john-heartfield-002
+  field: 基本信息/原名
+  source_id: ch21-weimar-germany
+  source_span: L35
+  original_quote: 为了表达对德意志民族主义的反抗情绪，赫尔穆特将自己的德国姓名改为具有英国特色的约翰·哈特菲尔德（John Heartfeld）。
+  claim_scope: basic_fact
+  accessed_date: null
+- evidence_id: evd-john-heartfield-003
+  field: 创作过程/手法
+  source_id: ch21-weimar-germany
+  source_span: L56
+  original_quote: 哈特菲尔德将蒙太奇发展成为了一种具有政治鼓动性的手段，在他看来，较之于其艺术属性而言，蒙太奇更应当被划归于大众传播媒体的范畴。
+  claim_scope: basic_fact
+  accessed_date: null
+- evidence_id: evd-john-heartfield-004
+  field: 创作过程/工作
+  source_id: ch21-weimar-germany
+  source_span: L577
+  original_quote: 1930年，哈特菲尔德开始为发行量已达到45万册的AIZ杂志工作，他创造的蒙太奇图配文方式不仅被用于封面设计，还可单独用于封底。
+  claim_scope: basic_fact
+  accessed_date: null

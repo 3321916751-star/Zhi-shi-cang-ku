@@ -1,0 +1,18 @@
+# 证据表 · congo-free-state-1885
+# 生成：scripts/build_evidence.py（evidence_id / source_id / source_span / original_quote 不要手改）
+# 手填：field =「<字段组>/<项目>」，claim_scope = 五级之一
+# 空 field 或空 claim_scope 视为未登记，check_evidence.py 报 E。
+schema_version: 1
+kind: evidence-table
+ku_id: institutions/congo-free-state-1885.md
+ku_type: institution
+doc_id: ch33-africa
+independence_group: book_ch33-africa
+evidence:
+- evidence_id: evd-congo-free-state-1885-001
+  field: 创作过程/私人化
+  source_id: ch33-africa
+  source_span: L12
+  original_quote: 1885年，比利时的利奥波德国王将非洲中部的刚果自由邦（Congo Free State）纳入其私人领地，1908年，刚果成为比利时的殖民地。
+  claim_scope: basic_fact
+  accessed_date: null

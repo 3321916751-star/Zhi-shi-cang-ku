@@ -1,0 +1,46 @@
+# 证据表 · darmstadt-artists-colony
+# 生成：scripts/build_evidence.py（evidence_id / source_id / source_span / original_quote 不要手改）
+# 手填：field =「<字段组>/<项目>」，claim_scope = 五级之一
+# 空 field 或空 claim_scope 视为未登记，check_evidence.py 报 E。
+schema_version: 1
+kind: evidence-table
+ku_id: institutions/darmstadt-artists-colony.md
+ku_type: institution
+doc_id: ch12-art-nouveau
+independence_group: book_ch12-art-nouveau
+evidence:
+- evidence_id: evd-darmstadt-artists-colony-001
+  field: 题名/中文名
+  source_id: ch12-art-nouveau
+  source_span: L441
+  original_quote: 在1898至1899年间，大公邀请七名艺术家、建筑师和设计师在达姆施塔特郊外被称作“马蒂登荷亥”（Matildenhohe）的一块地上创建“艺术家领地”（Kunstler-Kolonie），从而将自己的委托扩展为一种新的艺术形式。
+  claim_scope: basic_fact
+  accessed_date: null
+- evidence_id: evd-darmstadt-artists-colony-002
+  field: 创作过程/整体艺术
+  source_id: ch12-art-nouveau
+  source_span: L441
+  original_quote: 这是德国人第一次尝试将创建一个社区作为一项整体艺术。
+  claim_scope: source_claim
+  accessed_date: null
+- evidence_id: evd-darmstadt-artists-colony-003
+  field: 创作过程/建筑
+  source_id: ch12-art-nouveau
+  source_span: L441
+  original_quote: 为“维也纳分离派”（Vienna Secession）设计过展览馆的奥地利建筑师约瑟夫·玛利亚·奥布里兹（Joseph Maria Olbrich, 1867—1908年）被邀请建造一座被称作“婚礼塔”（Hochzeitsturm）的大型展览空间以及一个工作室和大多数艺术家的居室。
+  claim_scope: basic_fact
+  accessed_date: null
+- evidence_id: evd-darmstadt-artists-colony-004
+  field: 创作过程/建筑
+  source_id: ch12-art-nouveau
+  source_span: L441
+  original_quote: 他的这个家被设想为一项整体艺术（Gesamtkunstwerk），里面的所有家具、陶瓷、灯具和天花板装饰是协调一致的。
+  claim_scope: basic_fact
+  accessed_date: null
+- evidence_id: evd-darmstadt-artists-colony-005
+  field: 评价与研究/定位
+  source_id: ch12-art-nouveau
+  source_span: L443
+  original_quote: 尽管这是一个英国艺术与手工艺理念被转化为德国版青年艺术的中心，“艺术家领地”没有形成独特的视觉风格，它也没有拥护工业到了“工作室联合会”在慕尼黑所试图达到的那种程度。
+  claim_scope: source_claim
+  accessed_date: null

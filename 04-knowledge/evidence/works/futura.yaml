@@ -1,0 +1,25 @@
+# 证据表 · futura
+# 生成：scripts/build_evidence.py（evidence_id / source_id / source_span / original_quote 不要手改）
+# 手填：field =「<字段组>/<项目>」，claim_scope = 五级之一
+# 空 field 或空 claim_scope 视为未登记，check_evidence.py 报 E。
+schema_version: 1
+kind: evidence-table
+ku_id: works/futura.md
+ku_type: work
+doc_id: ch21-weimar-germany
+independence_group: book_ch21-weimar-germany
+evidence:
+- evidence_id: evd-futura-001
+  field: 基本信息/设计者
+  source_id: ch21-weimar-germany
+  source_span: L485
+  original_quote: 在伦纳的设计中，费迪南的 无衬线字体被当作引导标识，在他的无衬线“未来体”（Futura）旁构成了有趣的平行线（图21.24）。
+  claim_scope: basic_fact
+  accessed_date: null
+- evidence_id: evd-futura-002
+  field: 创作过程/特点
+  source_id: ch21-weimar-germany
+  source_span: L489
+  original_quote: 这种有着强烈几何形式的字体与赫伯特·拜耳的“普遍”字体有一定的联系， 但是作为一位老练的字体设计师，伦纳在他的字母表中不仅确定了广告设计中实用的大号字形，还设计了小号的文本字样。
+  claim_scope: basic_fact
+  accessed_date: null

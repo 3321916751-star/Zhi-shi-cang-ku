@@ -1,0 +1,46 @@
+# 证据表 · jose-guadalupe-posada
+# 生成：scripts/build_evidence.py（evidence_id / source_id / source_span / original_quote 不要手改）
+# 手填：field =「<字段组>/<项目>」，claim_scope = 五级之一
+# 空 field 或空 claim_scope 视为未登记，check_evidence.py 报 E。
+schema_version: 1
+kind: evidence-table
+ku_id: persons/jose-guadalupe-posada.md
+ku_type: person
+doc_id: ch15-other-industrialization
+independence_group: book_ch15-other-industrialization
+evidence:
+- evidence_id: evd-jose-guadalupe-posada-001
+  field: 题名/中文名
+  source_id: ch15-other-industrialization
+  source_span: L47
+  original_quote: 甘布里多之类的印刷商所出版的东西主要面向知识分子阶层，但何塞·瓜达卢普·波萨达（José Guadalupe Posada, 1852—1913年）的作品却是为大众创作的。
+  claim_scope: basic_fact
+  accessed_date: null
+- evidence_id: evd-jose-guadalupe-posada-002
+  field: 创作过程/技法
+  source_id: ch15-other-industrialization
+  source_span: L47
+  original_quote: 他从石版开始，而后转至木刻和锌版，最后归于一种锌版蚀刻技巧，这使他能够用一种耐酸蜡笔在锌版上飞快地画画，再由酸腐蚀掉画面的其他部分。
+  claim_scope: basic_fact
+  accessed_date: null
+- evidence_id: evd-jose-guadalupe-posada-003
+  field: 创作过程/合作
+  source_id: ch15-other-industrialization
+  source_span: L49
+  original_quote: 在这里，波萨达从阿罗约手下的著名刻工曼努埃尔·马尼拉（Manuel Manilla，约1830—1895年）那里学到了锌版雕刻技术。
+  claim_scope: basic_fact
+  accessed_date: null
+- evidence_id: evd-jose-guadalupe-posada-004
+  field: 创作过程/封面插图
+  source_id: ch15-other-industrialization
+  source_span: L49
+  original_quote: 这些宽幅报纸印在廉价的有色纸张上面，在大街上只卖两分钱。
+  claim_scope: basic_fact
+  accessed_date: null
+- evidence_id: evd-jose-guadalupe-posada-005
+  field: 创作过程/骷髅
+  source_id: ch15-other-industrialization
+  source_span: L49
+  original_quote: 波萨达最先使用了骷髅的形象，或是calavera（意为“头骨”），这是一年一度的亡灵节庆典所使用的传统形象。
+  claim_scope: basic_fact
+  accessed_date: null

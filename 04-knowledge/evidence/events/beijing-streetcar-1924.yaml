@@ -1,0 +1,18 @@
+# 证据表 · beijing-streetcar-1924
+# 生成：scripts/build_evidence.py（evidence_id / source_id / source_span / original_quote 不要手改）
+# 手填：field =「<字段组>/<项目>」，claim_scope = 五级之一
+# 空 field 或空 claim_scope 视为未登记，check_evidence.py 报 E。
+schema_version: 1
+kind: evidence-table
+ku_id: events/beijing-streetcar-1924.md
+ku_type: event
+doc_id: ch35-asia-china-siam
+independence_group: book_ch35-asia-china-siam
+evidence:
+- evidence_id: evd-beijing-streetcar-1924-001
+  field: 创作过程/引进
+  source_id: ch35-asia-china-siam
+  source_span: L53
+  original_quote: 1924年，北京电车公司（Beijing Streetcar Company）引进了法国生产的电车，这虽然令人力车及车夫的数量锐减，却并未能完全替代他们。
+  claim_scope: basic_fact
+  accessed_date: null

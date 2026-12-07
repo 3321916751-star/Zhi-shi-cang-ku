@@ -1,0 +1,39 @@
+# 证据表 · handicraft-dominant-production
+# 生成：scripts/build_evidence.py（evidence_id / source_id / source_span / original_quote 不要手改）
+# 手填：field =「<字段组>/<项目>」，claim_scope = 五级之一
+# 空 field 或空 claim_scope 视为未登记，check_evidence.py 报 E。
+schema_version: 1
+kind: evidence-table
+ku_id: terms/handicraft-dominant-production.md
+ku_type: term
+doc_id: ch35-asia-china-siam
+independence_group: book_ch35-asia-china-siam
+evidence:
+- evidence_id: evd-handicraft-dominant-production-001
+  field: 创作过程/占比
+  source_id: ch35-asia-china-siam
+  source_span: L35
+  original_quote: 阿尔伯特·费惟恺(Albert Feuerwerker)指出，在共和时期，手工业仍然是占有主导地位的生产方式，直到1933年，它们承担了70%的工业产出。
+  claim_scope: basic_fact
+  accessed_date: null
+- evidence_id: evd-handicraft-dominant-production-002
+  field: 创作过程/农村
+  source_id: ch35-asia-china-siam
+  source_span: L35
+  original_quote: 人口数量中占据比例最大的农村人主要还是依赖自己的手工技术而非工业制品。
+  claim_scope: basic_fact
+  accessed_date: null
+- evidence_id: evd-handicraft-dominant-production-003
+  field: 创作过程/工坊
+  source_id: ch35-asia-china-siam
+  source_span: L35
+  original_quote: 虽然，绝大多数产品还是由乡村中的小型工坊或包括为有钱的客户定制奢侈品的郊区手工艺人生产制作，但农民们通常会在农闲之余从事家庭手工生产。
+  claim_scope: basic_fact
+  accessed_date: null
+- evidence_id: evd-handicraft-dominant-production-004
+  field: 创作过程/城市
+  source_id: ch35-asia-china-siam
+  source_span: L35
+  original_quote: 较大的工坊或“生产商”主要位于城市内，即便在经营中没有动力机械，但它们还是采用了现代工业的生产方式。
+  claim_scope: basic_fact
+  accessed_date: null

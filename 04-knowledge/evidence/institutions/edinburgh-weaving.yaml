@@ -1,0 +1,25 @@
+# 证据表 · edinburgh-weaving
+# 生成：scripts/build_evidence.py（evidence_id / source_id / source_span / original_quote 不要手改）
+# 手填：field =「<字段组>/<项目>」，claim_scope = 五级之一
+# 空 field 或空 claim_scope 视为未登记，check_evidence.py 报 E。
+schema_version: 1
+kind: evidence-table
+ku_id: institutions/edinburgh-weaving.md
+ku_type: institution
+doc_id: ch23-britain
+independence_group: book_ch23-britain
+evidence:
+- evidence_id: evd-edinburgh-weaving-001
+  field: 创作过程/能力
+  source_id: ch23-britain
+  source_span: L168
+  original_quote: 当时，威尔顿皇家地毯厂和爱丁堡纺织厂是最有名的工厂，这两家工厂可以生产有着抽象设计的多节地毯。
+  claim_scope: basic_fact
+  accessed_date: null
+- evidence_id: evd-edinburgh-weaving-002
+  field: 创作过程/客轮
+  source_id: ch23-britain
+  source_span: L299
+  original_quote: 爱丁堡纺织厂为他们提供了地毯设计，麦克莱特·考福尔、马里恩·多恩曾是这家地毯设计的雇员。
+  claim_scope: basic_fact
+  accessed_date: null

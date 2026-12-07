@@ -1,0 +1,18 @@
+# 证据表 · arnhem-land
+# 生成：scripts/build_evidence.py（evidence_id / source_id / source_span / original_quote 不要手改）
+# 手填：field =「<字段组>/<项目>」，claim_scope = 五级之一
+# 空 field 或空 claim_scope 视为未登记，check_evidence.py 报 E。
+schema_version: 1
+kind: evidence-table
+ku_id: places/arnhem-land.md
+ku_type: place
+doc_id: ch01-prehistory
+independence_group: book_ch01-prehistory
+evidence:
+- evidence_id: evd-arnhem-land-001
+  field: 基本信息/数量
+  source_id: ch01-prehistory
+  source_span: L114
+  original_quote: 澳大利亚北部阿纳姆地（Arnhem Land）的岩石艺术尤其丰富，在那里发现了原住民艺术家们创造的数百处遗迹，不夸张地说，包含上千幅图画，其中大多数都是绘画。
+  claim_scope: basic_fact
+  accessed_date: null

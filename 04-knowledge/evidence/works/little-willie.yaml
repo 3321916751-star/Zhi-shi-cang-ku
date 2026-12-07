@@ -1,0 +1,18 @@
+# 证据表 · little-willie
+# 生成：scripts/build_evidence.py（evidence_id / source_id / source_span / original_quote 不要手改）
+# 手填：field =「<字段组>/<项目>」，claim_scope = 五级之一
+# 空 field 或空 claim_scope 视为未登记，check_evidence.py 报 E。
+schema_version: 1
+kind: evidence-table
+ku_id: works/little-willie.md
+ku_type: work
+doc_id: ch19-first-world-war
+independence_group: book_ch19-first-world-war
+evidence:
+- evidence_id: evd-little-willie-001
+  field: 基本信息/身份
+  source_id: ch19-first-world-war
+  source_span: L19
+  original_quote: 第一个实验坦克叫作“小威利”（Little Willie），随后第二个版本“马克I”（MarkI）型坦克被研发，英国军队采用的就是它（图19.02）。
+  claim_scope: basic_fact
+  accessed_date: null

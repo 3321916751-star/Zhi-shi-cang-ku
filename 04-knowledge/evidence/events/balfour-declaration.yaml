@@ -1,0 +1,53 @@
+# 证据表 · balfour-declaration
+# 生成：scripts/build_evidence.py（evidence_id / source_id / source_span / original_quote 不要手改）
+# 手填：field =「<字段组>/<项目>」，claim_scope = 五级之一
+# 空 field 或空 claim_scope 视为未登记，check_evidence.py 报 E。
+schema_version: 1
+kind: evidence-table
+ku_id: events/balfour-declaration.md
+ku_type: event
+doc_id: ch32-middle-east
+independence_group: book_ch32-middle-east
+evidence:
+- evidence_id: evd-balfour-declaration-001
+  field: 创作过程/宣言
+  source_id: ch32-middle-east
+  source_span: L403
+  original_quote: 1917年出台了一个政治文件——《贝尔福宣言》，这一宣言使英国托管下的巴勒斯坦变得十分复杂。
+  claim_scope: basic_fact
+  accessed_date: null
+- evidence_id: evd-balfour-declaration-002
+  field: 创作过程/支持
+  source_id: ch32-middle-east
+  source_span: L403
+  original_quote: 该宣言指定英国支持犹太人在不损害现存阿拉伯社会利益的前提下，建立自己的国家。
+  claim_scope: basic_fact
+  accessed_date: null
+- evidence_id: evd-balfour-declaration-003
+  field: 创作过程/冲突
+  source_id: ch32-middle-east
+  source_span: L403
+  original_quote: 但是这项任务几乎无法完成，同时导致了冲突的持续上演。
+  claim_scope: basic_fact
+  accessed_date: null
+- evidence_id: evd-balfour-declaration-004
+  field: 创作过程/升级
+  source_id: ch32-middle-east
+  source_span: L403
+  original_quote: 随着犹太移民在1920年至1930年间的极速增加，尤其是希特勒在德国执政后，该地区的紧张局势开始升级。
+  claim_scope: basic_fact
+  accessed_date: null
+- evidence_id: evd-balfour-declaration-005
+  field: 创作过程/特拉维夫
+  source_id: ch32-middle-east
+  source_span: L403
+  original_quote: 由外国提供资金，犹太 人购买土地成为农场主，于1909年建立了新的城市特拉维夫。
+  claim_scope: basic_fact
+  accessed_date: null
+- evidence_id: evd-balfour-declaration-006
+  field: 创作过程/谋生
+  source_id: ch32-middle-east
+  source_span: L403
+  original_quote: 一部分携带充足资金的犹太人到达这里，开始经营自己的事业，其他犹太人运用自欧洲习得的技能谋生，还有一些则忙于贸易或者继续传统的农业耕作。
+  claim_scope: basic_fact
+  accessed_date: null

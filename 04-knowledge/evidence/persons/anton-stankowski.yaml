@@ -1,0 +1,39 @@
+# 证据表 · anton-stankowski
+# 生成：scripts/build_evidence.py（evidence_id / source_id / source_span / original_quote 不要手改）
+# 手填：field =「<字段组>/<项目>」，claim_scope = 五级之一
+# 空 field 或空 claim_scope 视为未登记，check_evidence.py 报 E。
+schema_version: 1
+kind: evidence-table
+ku_id: persons/anton-stankowski.md
+ku_type: person
+doc_id: ch24-western-southern-europe
+independence_group: book_ch24-western-southern-europe
+evidence:
+- evidence_id: evd-anton-stankowski-001
+  field: 创作过程/教育
+  source_id: ch24-western-southern-europe
+  source_span: L565
+  original_quote: 如前文所述， 安东·斯坦科夫斯基（Anton Stankowski, 1906—1998）是其杰出学生中的一位，1928年达兰在科隆国际出版展中看到了他的学生时期作品。
+  claim_scope: basic_fact
+  accessed_date: null
+- evidence_id: evd-anton-stankowski-002
+  field: 创作过程/任职
+  source_id: ch24-western-southern-europe
+  source_span: L567
+  original_quote: 最初，斯坦科夫斯基的工作职位是摄影师，到了1930年他也为公司的工业客户如Injecta压铸厂和Thécla钢铁厂制作摄影广告。
+  claim_scope: basic_fact
+  accessed_date: null
+- evidence_id: evd-anton-stankowski-003
+  field: 创作过程/方法
+  source_id: ch24-western-southern-europe
+  source_span: L567
+  original_quote: 该部门目标是强调照片的客观性和包括文本在内的整体构成的合理性。
+  claim_scope: basic_fact
+  accessed_date: null
+- evidence_id: evd-anton-stankowski-004
+  field: 评价与研究/定位
+  source_id: ch24-western-southern-europe
+  source_span: L569
+  original_quote: 在其他广告中，特别是在宣传达兰公司的那些广告期刊中，斯坦科夫斯基创造性地使用蒙太奇摄影，并广泛使用对角线手法，这使他的广告整体布局比沃尔特·塞利克斯的摄影海报更具动态感。
+  claim_scope: basic_fact
+  accessed_date: null

@@ -1,0 +1,32 @@
+# 证据表 · riitimaeki-flower-series
+# 生成：scripts/build_evidence.py（evidence_id / source_id / source_span / original_quote 不要手改）
+# 手填：field =「<字段组>/<项目>」，claim_scope = 五级之一
+# 空 field 或空 claim_scope 视为未登记，check_evidence.py 报 E。
+schema_version: 1
+kind: evidence-table
+ku_id: works/riitimaeki-flower-series.md
+ku_type: work
+doc_id: ch26-scandinavia
+independence_group: book_ch26-scandinavia
+evidence:
+- evidence_id: evd-riitimaeki-flower-series-001
+  field: 基本信息/设计者
+  source_id: ch26-scandinavia
+  source_span: L229
+  original_quote: 1933年艾诺和她的丈夫，建筑师阿尔瓦·阿尔托（1898—1976）赢得了一个由德利玛基赞助的奖项。
+  claim_scope: basic_fact
+  accessed_date: null
+- evidence_id: evd-riitimaeki-flower-series-002
+  field: 创作过程/设计
+  source_id: ch26-scandinavia
+  source_span: L229
+  original_quote: 他们设计的被人熟知的德利玛基花朵系列，由许多大小各异带喇叭口的玻璃杯、碗和盘子组成，以便能够堆叠起来。
+  claim_scope: basic_fact
+  accessed_date: null
+- evidence_id: evd-riitimaeki-flower-series-003
+  field: 创作过程/生产
+  source_id: ch26-scandinavia
+  source_span: L229
+  original_quote: 在当时由于最小号的器皿过于极端，所以这套器皿直到1953年才投入生产。
+  claim_scope: basic_fact
+  accessed_date: null

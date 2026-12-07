@@ -1,0 +1,32 @@
+# 证据表 · war-poster-service
+# 生成：scripts/build_evidence.py（evidence_id / source_id / source_span / original_quote 不要手改）
+# 手填：field =「<字段组>/<项目>」，claim_scope = 五级之一
+# 空 field 或空 claim_scope 视为未登记，check_evidence.py 报 E。
+schema_version: 1
+kind: evidence-table
+ku_id: institutions/war-poster-service.md
+ku_type: institution
+doc_id: ch31-commonwealth
+independence_group: book_ch31-commonwealth
+evidence:
+- evidence_id: evd-war-poster-service-001
+  field: 创作过程/广告
+  source_id: ch31-commonwealth
+  source_span: L185
+  original_quote: 广告公司在一战期间十分活跃，它们协助招兵、促进战争债券的投资、鼓励生产，同时为公民提供战争支持给予指导。
+  claim_scope: basic_fact
+  accessed_date: null
+- evidence_id: evd-war-poster-service-002
+  field: 创作过程/海报
+  source_id: ch31-commonwealth
+  source_span: L185
+  original_quote: 商业艺术工作室和印刷工厂制作的海报，有时是出于自发性的，有时是受人委托。
+  claim_scope: basic_fact
+  accessed_date: null
+- evidence_id: evd-war-poster-service-003
+  field: 创作过程/服务
+  source_id: ch31-commonwealth
+  source_span: L185
+  original_quote: 由于广告质量参差不齐，促使政府建立了战争海报服务部门（the War Poster Service），与此同时，现有的联邦机构也在为不同的目的而制作海报。
+  claim_scope: basic_fact
+  accessed_date: null

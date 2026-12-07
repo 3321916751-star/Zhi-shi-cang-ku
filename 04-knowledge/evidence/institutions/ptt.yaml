@@ -1,0 +1,39 @@
+# 证据表 · ptt
+# 生成：scripts/build_evidence.py（evidence_id / source_id / source_span / original_quote 不要手改）
+# 手填：field =「<字段组>/<项目>」，claim_scope = 五级之一
+# 空 field 或空 claim_scope 视为未登记，check_evidence.py 报 E。
+schema_version: 1
+kind: evidence-table
+ku_id: institutions/ptt.md
+ku_type: institution
+doc_id: ch24-western-southern-europe
+independence_group: book_ch24-western-southern-europe
+evidence:
+- evidence_id: evd-ptt-001
+  field: 创作过程/推动者
+  source_id: ch24-western-southern-europe
+  source_span: L332
+  original_quote: 英国人弗兰克·皮克（Frank Pick）为伦敦运输局（London Transport）创造了一种统一的设计形象，包括海报、建筑设施和轨道车辆，和他一样，20世纪20年代，让·弗郎索瓦·凡·罗延（Jean François van Royen, 1878—1942）在荷兰邮局（PTT）中也发挥了可与之相提并论的作用。
+  claim_scope: basic_fact
+  accessed_date: null
+- evidence_id: evd-ptt-002
+  field: 创作过程/设计范围
+  source_id: ch24-western-southern-europe
+  source_span: L334
+  original_quote: 起初，凡·罗延主要负责 PTT 的设计项目，包括通讯簿、宣传材料、邮票和电话机、公用电话亭、建筑设施以及办公家具等。
+  claim_scope: basic_fact
+  accessed_date: null
+- evidence_id: evd-ptt-003
+  field: 创作过程/组织
+  source_id: ch24-western-southern-europe
+  source_span: L336
+  original_quote: 但在1927年，公司建立了一个新的分部PPD——媒体和宣传服务部，从事信息材料生产制作。
+  claim_scope: basic_fact
+  accessed_date: null
+- evidence_id: evd-ptt-004
+  field: 创作过程/设计师
+  source_id: ch24-western-southern-europe
+  source_span: L342
+  original_quote: 20世纪30年代间，很多信奉“新版面”设计原则的设计师们开始为PTT公司工作。
+  claim_scope: basic_fact
+  accessed_date: null

@@ -1,0 +1,39 @@
+# 证据表 · eugene-grasset
+# 生成：scripts/build_evidence.py（evidence_id / source_id / source_span / original_quote 不要手改）
+# 手填：field =「<字段组>/<项目>」，claim_scope = 五级之一
+# 空 field 或空 claim_scope 视为未登记，check_evidence.py 报 E。
+schema_version: 1
+kind: evidence-table
+ku_id: persons/eugene-grasset.md
+ku_type: person
+doc_id: ch12-art-nouveau
+independence_group: book_ch12-art-nouveau
+evidence:
+- evidence_id: evd-eugene-grasset-001
+  field: 题名/中文名
+  source_id: ch12-art-nouveau
+  source_span: L221
+  original_quote: 格拉谢特（Grasset, 1841—1917年）是一位瑞士建筑师和艺术家，定居于巴黎，是19世纪90年代新艺术风格平面艺术的重要先驱。
+  claim_scope: basic_fact
+  accessed_date: null
+- evidence_id: evd-eugene-grasset-002
+  field: 创作过程/领域
+  source_id: ch12-art-nouveau
+  source_span: L221
+  original_quote: 虽然他主要是以其海报、书籍插图和字体设计而知名，还是一个多产的壁纸、挂毯、家具、陶瓷和珠宝设计师。
+  claim_scope: basic_fact
+  accessed_date: null
+- evidence_id: evd-eugene-grasset-003
+  field: 创作过程/《埃蒙四子之史》
+  source_id: ch12-art-nouveau
+  source_span: L221
+  original_quote: 该书出版于1883年，有许多威廉·莫里斯后期在凯尔姆斯特印刷厂所设计的书的优点，为法国书籍设计建立起新的标准。
+  claim_scope: basic_fact
+  accessed_date: null
+- evidence_id: evd-eugene-grasset-004
+  field: 创作过程/理论
+  source_id: ch12-art-nouveau
+  source_span: L229
+  original_quote: 作为教师，就像吉玛德和葛莱一样，格拉谢特将自然的植物看作是装饰的一个源泉，并将他的理论发表于1897年面世的《植物及其装饰化应用》（La Plante et ses Applications Ornamentales）一本书中。
+  claim_scope: basic_fact
+  accessed_date: null

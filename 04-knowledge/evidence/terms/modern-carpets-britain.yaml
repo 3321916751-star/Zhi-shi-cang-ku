@@ -1,0 +1,39 @@
+# 证据表 · modern-carpets-britain
+# 生成：scripts/build_evidence.py（evidence_id / source_id / source_span / original_quote 不要手改）
+# 手填：field =「<字段组>/<项目>」，claim_scope = 五级之一
+# 空 field 或空 claim_scope 视为未登记，check_evidence.py 报 E。
+schema_version: 1
+kind: evidence-table
+ku_id: terms/modern-carpets-britain.md
+ku_type: term
+doc_id: ch23-britain
+independence_group: book_ch23-britain
+evidence:
+- evidence_id: evd-modern-carpets-britain-001
+  field: 创作过程/传统
+  source_id: ch23-britain
+  source_span: L162
+  original_quote: 相比利用动力机建立新的设计形式，大多数地毯制造商则喜欢继续使用传统的设计形式，尽管冒着低价销售的危险。
+  claim_scope: basic_fact
+  accessed_date: null
+- evidence_id: evd-modern-carpets-britain-002
+  field: 创作过程/现代
+  source_id: ch23-britain
+  source_span: L162
+  original_quote: 然而，好几个厂家也委托使用现代设计，尤其是几何形状的地毯设计。
+  claim_scope: basic_fact
+  accessed_date: null
+- evidence_id: evd-modern-carpets-britain-003
+  field: 创作过程/设计者
+  source_id: ch23-britain
+  source_span: L162
+  original_quote: 在这些地毯设计师中，有一些是经过专业训练的，也有一些就是建筑师、艺术家，甚至是平面设计师。
+  claim_scope: basic_fact
+  accessed_date: null
+- evidence_id: evd-modern-carpets-britain-004
+  field: 创作过程/灵感
+  source_id: ch23-britain
+  source_span: L168
+  original_quote: 对于现代地毯的所有设计师来说，第一手灵感之源都是几年前的先锋艺术运动——立体派、纯粹派和未来派。
+  claim_scope: basic_fact
+  accessed_date: null

@@ -1,0 +1,25 @@
+# 证据表 · early-canadian-automobiles
+# 生成：scripts/build_evidence.py（evidence_id / source_id / source_span / original_quote 不要手改）
+# 手填：field =「<字段组>/<项目>」，claim_scope = 五级之一
+# 空 field 或空 claim_scope 视为未登记，check_evidence.py 报 E。
+schema_version: 1
+kind: evidence-table
+ku_id: works/early-canadian-automobiles.md
+ku_type: work
+doc_id: ch31-commonwealth
+independence_group: book_ch31-commonwealth
+evidence:
+- evidence_id: evd-early-canadian-automobiles-001
+  field: 创作过程/独立
+  source_id: ch31-commonwealth
+  source_span: L134
+  original_quote: 与美国和欧洲一样，独立发明家们在加拿大打造了第一款汽车设计。
+  claim_scope: basic_fact
+  accessed_date: null
+- evidence_id: evd-early-canadian-automobiles-002
+  field: 创作过程/三轮车
+  source_id: ch31-commonwealth
+  source_span: L134
+  original_quote: 1895年，汤姆·蒙哥马利（Tom Montgomery，生卒不详）设计了一辆三轮车，由一个必须手动上发条的巨大弹簧推动，行驶距离不超过一个城市街区。
+  claim_scope: basic_fact
+  accessed_date: null

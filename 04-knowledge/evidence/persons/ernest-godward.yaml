@@ -1,0 +1,53 @@
+# 证据表 · ernest-godward
+# 生成：scripts/build_evidence.py（evidence_id / source_id / source_span / original_quote 不要手改）
+# 手填：field =「<字段组>/<项目>」，claim_scope = 五级之一
+# 空 field 或空 claim_scope 视为未登记，check_evidence.py 报 E。
+schema_version: 1
+kind: evidence-table
+ku_id: persons/ernest-godward.md
+ku_type: person
+doc_id: ch31-commonwealth
+independence_group: book_ch31-commonwealth
+evidence:
+- evidence_id: evd-ernest-godward-001
+  field: 创作过程/移居
+  source_id: ch31-commonwealth
+  source_span: L630
+  original_quote: 欧内斯特·戈德沃德出生于伦敦，1886年移居新西兰，那时他还不过是个孩子。
+  claim_scope: basic_fact
+  accessed_date: null
+- evidence_id: evd-ernest-godward-002
+  field: 创作过程/自行车
+  source_id: ch31-commonwealth
+  source_span: L630
+  original_quote: 在但尼丁（Dunedin），他成为了南国自行车工厂（Southland Cycle Works）的合伙人，这家公司生产雀鹰牌自行车（Sparrowhawk cycles），同时也进口英国样式的自行车。
+  claim_scope: basic_fact
+  accessed_date: null
+- evidence_id: evd-ernest-godward-003
+  field: 创作过程/发夹
+  source_id: ch31-commonwealth
+  source_span: L630
+  original_quote: 他的发明中有一款螺旋形发夹，在世界范围内获得了专利，为其带来了一笔可观的财富。
+  claim_scope: basic_fact
+  accessed_date: null
+- evidence_id: evd-ernest-godward-004
+  field: 创作过程/汽化器
+  source_id: ch31-commonwealth
+  source_span: L632
+  original_quote: 也许戈德沃德最成功的发明是创造了汽化器 （carbureator）的前身，这种装置能够在点燃发生之前将汽油转化成气体。
+  claim_scope: basic_fact
+  accessed_date: null
+- evidence_id: evd-ernest-godward-005
+  field: 创作过程/伦敦
+  source_id: ch31-commonwealth
+  source_span: L632
+  original_quote: 鉴于新西兰汽车的缺乏，戈德沃德做出了一个并不让人意外的决定，他离开新西兰去了伦敦，并成立了戈德沃德汽化器公司（Godward Carburettor Company），同时还在伦敦附近的金斯顿开设了一家工厂。
+  claim_scope: basic_fact
+  accessed_date: null
+- evidence_id: evd-ernest-godward-006
+  field: 创作过程/美国
+  source_id: ch31-commonwealth
+  source_span: L632
+  original_quote: 10年后，美国陆军将戈德沃德的汽化器用在了卡车上，3年之后，将近600辆费城公交车都安装了这种装置，号称能提高约 $15\%$ 的马力。
+  claim_scope: basic_fact
+  accessed_date: null

@@ -1,0 +1,39 @@
+# 证据表 · martinez-vida-magazine
+# 生成：scripts/build_evidence.py（evidence_id / source_id / source_span / original_quote 不要手改）
+# 手填：field =「<字段组>/<项目>」，claim_scope = 五级之一
+# 空 field 或空 claim_scope 视为未登记，check_evidence.py 报 E。
+schema_version: 1
+kind: evidence-table
+ku_id: publications/martinez-vida-magazine.md
+ku_type: publication
+doc_id: ch30-latin-america-south
+independence_group: book_ch30-latin-america-south
+evidence:
+- evidence_id: evd-martinez-vida-magazine-001
+  field: 创作过程/插图
+  source_id: ch30-latin-america-south
+  source_span: L382
+  original_quote: 马丁内斯·德尔加多在离开芝加哥之前为《图形》创作了插图。
+  claim_scope: basic_fact
+  accessed_date: null
+- evidence_id: evd-martinez-vida-magazine-002
+  field: 创作过程/总监
+  source_id: ch30-latin-america-south
+  source_span: L382
+  original_quote: 回国后，他成为了哥伦比亚保险公司（Compañía Colombiana de Seguros）文化 出版物《文化》（Vida）的艺术总监。
+  claim_scope: basic_fact
+  accessed_date: null
+- evidence_id: evd-martinez-vida-magazine-003
+  field: 创作过程/折中
+  source_id: ch30-latin-america-south
+  source_span: L382
+  original_quote: 就如阿尔瓦罗·梅迪纳所指出的那样，马丁内斯·德尔加多的绘画风格是折中的。
+  claim_scope: basic_fact
+  accessed_date: null
+- evidence_id: evd-martinez-vida-magazine-004
+  field: 创作过程/多样
+  source_id: ch30-latin-america-south
+  source_span: L382
+  original_quote: 他是擅长运用精美线条的大师，但他为《文化》创作的插画风格却很多样化，既有高度装饰性的图像，也不乏更加现代的、汲取装饰艺术风格灵感的绘画。
+  claim_scope: basic_fact
+  accessed_date: null

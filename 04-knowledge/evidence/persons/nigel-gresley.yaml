@@ -1,0 +1,39 @@
+# 证据表 · nigel-gresley
+# 生成：scripts/build_evidence.py（evidence_id / source_id / source_span / original_quote 不要手改）
+# 手填：field =「<字段组>/<项目>」，claim_scope = 五级之一
+# 空 field 或空 claim_scope 视为未登记，check_evidence.py 报 E。
+schema_version: 1
+kind: evidence-table
+ku_id: persons/nigel-gresley.md
+ku_type: person
+doc_id: ch23-britain
+independence_group: book_ch23-britain
+evidence:
+- evidence_id: evd-nigel-gresley-001
+  field: 基本信息/身份
+  source_id: ch23-britain
+  source_span: L250
+  original_quote: 20世纪二三十年代，奈吉尔格·雷斯利（Nigel Gresley, 1876—1941）是伦敦与东北地区铁路公司的首席机械工程师，他主要设计主体引擎。
+  claim_scope: basic_fact
+  accessed_date: null
+- evidence_id: evd-nigel-gresley-002
+  field: 创作过程/重点
+  source_id: ch23-britain
+  source_span: L252
+  original_quote: 雷斯利将其注意力集中在设计大而宽敞的旅客机车，1922年，新的机车系列发布了，即我们熟知的“太平洋号”。
+  claim_scope: basic_fact
+  accessed_date: null
+- evidence_id: evd-nigel-gresley-003
+  field: 创作过程/系列
+  source_id: ch23-britain
+  source_span: L252
+  original_quote: 这个系列的最初三个机车，也就是A1、A2、A3，是主要根据机械动力而提升创新的，但是这些机车有着瘦长圆柱形的锅炉和较低的烟雾排管，这些设计的线条轮廓有显著的现代面貌。
+  claim_scope: basic_fact
+  accessed_date: null
+- evidence_id: evd-nigel-gresley-004
+  field: 创作过程/A4
+  source_id: ch23-britain
+  source_span: L252
+  original_quote: 雷斯利在A4设计中使用流线型设计，不过，A4与早期的三个设计也有些背离（图23.11）。
+  claim_scope: basic_fact
+  accessed_date: null

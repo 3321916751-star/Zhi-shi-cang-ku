@@ -1,0 +1,46 @@
+# 证据表 · dorland-hall-exhibition
+# 生成：scripts/build_evidence.py（evidence_id / source_id / source_span / original_quote 不要手改）
+# 手填：field =「<字段组>/<项目>」，claim_scope = 五级之一
+# 空 field 或空 claim_scope 视为未登记，check_evidence.py 报 E。
+schema_version: 1
+kind: evidence-table
+ku_id: events/dorland-hall-exhibition.md
+ku_type: event
+doc_id: ch23-britain
+independence_group: book_ch23-britain
+evidence:
+- evidence_id: evd-dorland-hall-exhibition-001
+  field: 基本信息/时间
+  source_id: ch23-britain
+  source_span: L108
+  original_quote: 1933年，通过戈雷尔报告的努力，一些致力于设计推广的群体在伦敦的多兰大厅（Dorland Hall）举办了一场大型的英国工业艺术展览。
+  claim_scope: basic_fact
+  accessed_date: null
+- evidence_id: evd-dorland-hall-exhibition-002
+  field: 创作过程/焦点
+  source_id: ch23-britain
+  source_span: L108
+  original_quote: 这次展览的焦点是室内艺术，展览也划分成好几个优秀设计对象的区域，以及一个由不同领域的建筑师和设计师的设计集合。
+  claim_scope: basic_fact
+  accessed_date: null
+- evidence_id: evd-dorland-hall-exhibition-003
+  field: 创作过程/创作者
+  source_id: ch23-britain
+  source_span: L108
+  original_quote: 这些成果创作者，包括从奥利弗·希尔（Oliver Hill, 1887—1968）到诸如塞吉·希玛耶夫（Serge Chermayeff）和威尔斯·科茨（Wells Coates）之类坚定的大陆现代主义者的作品，奥利弗·希尔为玻璃制造商皮尔金顿兄弟公司（Pilkington Brothers）设计了一件法国现代风格的玻璃家具。
+  claim_scope: basic_fact
+  accessed_date: null
+- evidence_id: evd-dorland-hall-exhibition-004
+  field: 评价与研究/影响
+  source_id: ch23-britain
+  source_span: L108
+  original_quote: 大量的展览彰显着工业设计协会关于优秀现代设计的哲学理念，至少在一定意义上是如此。
+  claim_scope: basic_fact
+  accessed_date: null
+- evidence_id: evd-dorland-hall-exhibition-005
+  field: 评价与研究/局限
+  source_id: ch23-britain
+  source_span: L110
+  original_quote: 1933 年的多兰大厅展（Dorland Hall Exhibition）和两年之后的柏林顿宫展（Burlington House），它们在很大程度上传播了关于优秀设计的概念，但是相比这些产品的更广泛的商业展览来说，这些展览在吸引大众方面并不成功，比如相比 1915 年开始的年度英国工业展会，以及 1908 年由《每日邮报》发起的“理想家居展”。
+  claim_scope: basic_fact
+  accessed_date: null

@@ -1,0 +1,39 @@
+# 证据表 · ernst-zeuner
+# 生成：scripts/build_evidence.py（evidence_id / source_id / source_span / original_quote 不要手改）
+# 手填：field =「<字段组>/<项目>」，claim_scope = 五级之一
+# 空 field 或空 claim_scope 视为未登记，check_evidence.py 报 E。
+schema_version: 1
+kind: evidence-table
+ku_id: persons/ernst-zeuner.md
+ku_type: person
+doc_id: ch29-latin-america-caribbean
+independence_group: book_ch29-latin-america-caribbean
+evidence:
+- evidence_id: evd-ernst-zeuner-001
+  field: 创作过程/移居
+  source_id: ch29-latin-america-caribbean
+  source_span: L575
+  original_quote: 环球书店的主要设计师是恩斯特·泽恩(Ernst Zeuner)，一位1922年来到巴西的德国移民。
+  claim_scope: basic_fact
+  accessed_date: null
+- evidence_id: evd-ernst-zeuner-002
+  field: 创作过程/学习
+  source_id: ch29-latin-america-caribbean
+  source_span: L575
+  original_quote: 在德国时，他曾在莱比锡图形艺术与书籍设计学院（Leipzig Hochschule für Graphische Kunst und Buchgewerbe）求学，他甚至还比当时尚年轻的简·奇措德（Jan Tschichold）要早几年就读该校。
+  claim_scope: basic_fact
+  accessed_date: null
+- evidence_id: evd-ernst-zeuner-003
+  field: 创作过程/影响
+  source_id: ch29-latin-america-caribbean
+  source_span: L575
+  original_quote: 两人都深受当时在莱比锡学院教授刻字与字体设计的教师瓦特·蒂曼（Walter Tiemann）的影响。
+  claim_scope: basic_fact
+  accessed_date: null
+- evidence_id: evd-ernst-zeuner-004
+  field: 创作过程/实践
+  source_id: ch29-latin-america-caribbean
+  source_span: L575
+  original_quote: 除了在莱比锡学院学习，恩斯特·泽恩还在当地承担了书法家和插画师的工作，并紧跟最新打印技术的发展潮流。
+  claim_scope: basic_fact
+  accessed_date: null

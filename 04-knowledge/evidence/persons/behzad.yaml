@@ -1,0 +1,32 @@
+# 证据表 · behzad
+# 生成：scripts/build_evidence.py（evidence_id / source_id / source_span / original_quote 不要手改）
+# 手填：field =「<字段组>/<项目>」，claim_scope = 五级之一
+# 空 field 或空 claim_scope 视为未登记，check_evidence.py 报 E。
+schema_version: 1
+kind: evidence-table
+ku_id: persons/behzad.md
+ku_type: person
+doc_id: ch04-medieval-islamic
+independence_group: book_ch04-medieval-islamic
+evidence:
+- evidence_id: evd-behzad-001
+  field: 职业与生平履历/所属机构
+  source_id: ch04-medieval-islamic
+  source_span: L167
+  original_quote: 从14世纪晚期到16世纪早期，一所著名的书法和袖珍画学院在呼罗珊（Khurasan，在现今伊朗）的赫拉特建立。
+  claim_scope: basic_fact
+  accessed_date: null
+- evidence_id: evd-behzad-002
+  field: 作品/风格贡献
+  source_id: ch04-medieval-islamic
+  source_span: L167
+  original_quote: 赫拉特学院最著名的艺术家是卡马尔·博扎德（Kamal ud-Din …… Behzad, 1450—1535 年），他在袖珍画中加入现实主义元素，并对后世袖珍画家产生了重要影响。
+  claim_scope: basic_fact
+  accessed_date: null
+- evidence_id: evd-behzad-003
+  field: 作品/题材
+  source_id: ch04-medieval-islamic
+  source_span: L167
+  original_quote: 伊斯兰教袖珍画绘制在诗歌集而非宗教手稿上，描绘了日常生活场景，类似林堡（Limbourg）兄弟绘制的更为逼真的袖珍画。
+  claim_scope: source_claim
+  accessed_date: null

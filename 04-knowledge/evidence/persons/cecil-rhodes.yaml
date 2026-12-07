@@ -1,0 +1,25 @@
+# 证据表 · cecil-rhodes
+# 生成：scripts/build_evidence.py（evidence_id / source_id / source_span / original_quote 不要手改）
+# 手填：field =「<字段组>/<项目>」，claim_scope = 五级之一
+# 空 field 或空 claim_scope 视为未登记，check_evidence.py 报 E。
+schema_version: 1
+kind: evidence-table
+ku_id: persons/cecil-rhodes.md
+ku_type: person
+doc_id: ch16-asia-africa-preindustrial
+independence_group: book_ch16-asia-africa-preindustrial
+evidence:
+- evidence_id: evd-cecil-rhodes-001
+  field: 题名/中文名
+  source_id: ch16-asia-africa-preindustrial
+  source_span: L218
+  original_quote: 钻石和黄金带来的财富愿景吸引了潜在的企业家，如英国人塞西尔·罗兹（Cecil Rhodes, 1853—1902年），他是戴比尔斯联合矿业有限公司（De Beers Consolidated Mines Ltd.）的联合创始人，该公司在1891年的钻石产量占世界总产量的 $90\%$ 。
+  claim_scope: basic_fact
+  accessed_date: null
+- evidence_id: evd-cecil-rhodes-002
+  field: 创作过程/财富
+  source_id: ch16-asia-africa-preindustrial
+  source_span: L218
+  original_quote: 很多人因掌握钻石和黄金的特许经营权发家致富，如罗兹，但这对在南非建立拥有受过良好教育并极具生产力的中产阶级的创新性经济并没有帮助。
+  claim_scope: basic_fact
+  accessed_date: null

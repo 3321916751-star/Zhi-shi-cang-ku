@@ -1,0 +1,25 @@
+# 证据表 · clementine-helene-dufau
+# 生成：scripts/build_evidence.py（evidence_id / source_id / source_span / original_quote 不要手改）
+# 手填：field =「<字段组>/<项目>」，claim_scope = 五级之一
+# 空 field 或空 claim_scope 视为未登记，check_evidence.py 报 E。
+schema_version: 1
+kind: evidence-table
+ku_id: persons/clementine-helene-dufau.md
+ku_type: person
+doc_id: ch16-asia-africa-preindustrial
+independence_group: book_ch16-asia-africa-preindustrial
+evidence:
+- evidence_id: evd-clementine-helene-dufau-001
+  field: 题名/中文名
+  source_id: ch16-asia-africa-preindustrial
+  source_span: L245
+  original_quote: 博览会的海报是由画家及海报艺术家克莱芒蒂娜·埃莱娜·杜芙（Clémentine-Helène Dufau, 1869—1937年）制作。
+  claim_scope: basic_fact
+  accessed_date: null
+- evidence_id: evd-clementine-helene-dufau-002
+  field: 创作过程/简化
+  source_id: ch16-asia-africa-preindustrial
+  source_span: L245
+  original_quote: 该海报浪漫地描绘出一个以新艺术运动风格塑造的平静安详的女神，它将当地的视觉艺术简化整合成东方幻想艺术（彩图57）。
+  claim_scope: basic_fact
+  accessed_date: null

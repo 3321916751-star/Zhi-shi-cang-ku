@@ -1,0 +1,39 @@
+# 证据表 · citroen-c-type
+# 生成：scripts/build_evidence.py（evidence_id / source_id / source_span / original_quote 不要手改）
+# 手填：field =「<字段组>/<项目>」，claim_scope = 五级之一
+# 空 field 或空 claim_scope 视为未登记，check_evidence.py 报 E。
+schema_version: 1
+kind: evidence-table
+ku_id: works/citroen-c-type.md
+ku_type: work
+doc_id: ch22-france
+independence_group: book_ch22-france
+evidence:
+- evidence_id: evd-citroen-c-type-001
+  field: 基本信息/设计者
+  source_id: ch22-france
+  source_span: L205
+  original_quote: 1921年年末，雪铁龙推出了C型车，这是一款小型两座车，由爱德蒙·莫雅哥（Edmond Moyet, 1884—1961）设计，工程师朱尔斯·萨洛蒙（Jules Salomon, 1873—1963）负责制造。
+  claim_scope: basic_fact
+  accessed_date: null
+- evidence_id: evd-citroen-c-type-002
+  field: 创作过程/市场
+  source_id: ch22-france
+  source_span: L205
+  original_quote: C型车的市场首先面向妇女，她们是汽车销售未开发的市场。
+  claim_scope: basic_fact
+  accessed_date: null
+- evidence_id: evd-citroen-c-type-003
+  field: 创作过程/特征
+  source_id: ch22-france
+  source_span: L205
+  original_quote: 一开始，C型旅行车仅有明黄色，因此宣传时使用昵称“Le Petit Citron”，是“柠檬”和公司名称“雪铁龙”的 双关语。
+  claim_scope: basic_fact
+  accessed_date: null
+- evidence_id: evd-citroen-c-type-004
+  field: 创作过程/影响
+  source_id: ch22-france
+  source_span: L215
+  original_quote: C2型车成为小型欧宝车的模板，即前面提到过的“树蛙”汽车，它很可能是第一款相对大批量制造的德国汽车。
+  claim_scope: basic_fact
+  accessed_date: null

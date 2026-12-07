@@ -1,0 +1,32 @@
+# 证据表 · pratt-industrial-design
+# 生成：scripts/build_evidence.py（evidence_id / source_id / source_span / original_quote 不要手改）
+# 手填：field =「<字段组>/<项目>」，claim_scope = 五级之一
+# 空 field 或空 claim_scope 视为未登记，check_evidence.py 报 E。
+schema_version: 1
+kind: evidence-table
+ku_id: institutions/pratt-industrial-design.md
+ku_type: institution
+doc_id: ch28-united-states
+independence_group: book_ch28-united-states
+evidence:
+- evidence_id: evd-pratt-industrial-design-001
+  field: 创作过程/开办
+  source_id: ch28-united-states
+  source_span: L691
+  original_quote: 1935年，多纳转去纽约的普拉特艺术学院，开设了相似的专业，一年后他聘用了考斯特罗和他的妻子，曾在卡耐基理工教雕塑的罗威娜·里德（Rowena Reed, 1900—1988）。
+  claim_scope: basic_fact
+  accessed_date: null
+- evidence_id: evd-pratt-industrial-design-002
+  field: 创作过程/发展
+  source_id: ch28-united-states
+  source_span: L691
+  original_quote: 考斯特罗夫妻和多纳随后在普拉特发展来自卡耐基模式的工业设计教育，直到1944年多纳去世后，亚历山大·考斯特罗和罗威娜·里德还在这里任教了许多年。
+  claim_scope: basic_fact
+  accessed_date: null
+- evidence_id: evd-pratt-industrial-design-003
+  field: 创作过程/影响
+  source_id: ch28-united-states
+  source_span: L691
+  original_quote: 也许普拉特学院的专业教育令人印象深刻，1940年纽约大学邀请唐纳德·戴斯凯协助创办工业设计系。
+  claim_scope: basic_fact
+  accessed_date: null

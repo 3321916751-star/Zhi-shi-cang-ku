@@ -1,0 +1,4992 @@
+doc_id: ch26-scandinavia
+generated_by: scripts/scan_candidates.py
+rule: 词形信号只用于召回；type_hint 不构成类型判断，见 decisions.yaml
+counts:
+  candidates: 317
+candidates:
+- name: 《斯堪的纳维亚设计历史》
+  name_en: ''
+  names_in_text:
+  - 《斯堪的纳维亚设计历史》
+  type_hint: publication
+  hint_by:
+  - 书名号
+  segments:
+  - c26.s13.p02
+  - c26.s13.p03
+  - c26.s13.p04
+  lines:
+  - 393
+  - 395
+  - 397
+  sample_sentence: '《理想与现实：瑞典现代性1900—1960》（Utopia & Reality: Modernity in Sweden, 1900—1960）是纽约诗人研究中'
+  mentions: 6
+  status: candidate
+  figures: []
+- name: 《女孩》
+  name_en: ''
+  names_in_text:
+  - 《女孩》
+  type_hint: publication
+  hint_by:
+  - 书名号
+  segments:
+  - c26.s11.p04
+  lines:
+  - 329
+  sample_sentence: 除了应用艺术，瑞典工艺品和设计学会也在努力提高图形艺术的质量，以符合格雷戈尔·保罗森的理念。
+  mentions: 2
+  status: candidate
+  figures: []
+- name: 《装饰和宣传艺术》
+  name_en: ''
+  names_in_text:
+  - 《装饰和宣传艺术》
+  type_hint: publication
+  hint_by:
+  - 书名号
+  segments:
+  - c26.s13.p03
+  - c26.s13.p04
+  lines:
+  - 395
+  - 397
+  sample_sentence: '丹麦现代设计取自展览目录《丹麦设计1910—1945：装饰艺术与功能主义建筑》（Dansk Design 1910—1945: Art deco & funkt'
+  mentions: 2
+  status: candidate
+  figures: []
+- name: 人设计良品
+  name_en: ''
+  names_in_text:
+  - 人设计良品
+  type_hint: term
+  hint_by:
+  - 引号内术语
+  segments:
+  - c26.s09.p03
+  - c26.s09.p08
+  lines:
+  - 227
+  - 240
+  sample_sentence: 在洪格尔加入卡尔胡拉同一年，玻璃厂举办了另一场比赛，这恰恰成为功能主义对芬兰玻璃行业的第一个影响。
+  mentions: 2
+  status: candidate
+  figures: []
+- name: 特森
+  name_en: Sverre Petterson
+  names_in_text:
+  - 特森
+  - Sverre Petterson
+  - Sverre Pettersen
+  type_hint: person
+  hint_by:
+  - 中文名+括号英文名+生卒年1994—1958
+  - 中文名+括号英文名+生卒年1884—1959
+  segments:
+  - c26.s06.p04
+  - c26.s11.p15
+  lines:
+  - 192
+  - 365
+  sample_sentence: 在陶瓷方面，诺拉·古尔布兰森（Nora Gulbrandsen, 1894—1978）被挪威应用艺术协会推荐给波斯格伦德瓷器厂（Porsgrund），在1928
+  mentions: 2
+  status: candidate
+  figures: []
+- name: 艺术
+  name_en: Britisk Brugskunst
+  names_in_text:
+  - 艺术
+  - Britisk Brugskunst
+  type_hint: term
+  hint_by:
+  - 引号内术语
+  - 中文名+括号英文名
+  segments:
+  - c26.s09.p12
+  - c26.s11.p13
+  lines:
+  - 256
+  - 361
+  sample_sentence: 因芬兰拥有大片的森林，故家具生产成为其主要的行业。
+  mentions: 2
+  status: candidate
+  figures: []
+- name: 艺术协会
+  name_en: Landsforbundet Norsk Brukskunst
+  names_in_text:
+  - 艺术协会
+  - Landsforbundet Norsk Brukskunst
+  - Landsforbundet Nandsk Brukskunst
+  type_hint: person
+  hint_by:
+  - 中文名+括号英文名
+  segments:
+  - c26.s06.p02
+  lines:
+  - 188
+  sample_sentence: 通过展览、出版物和与工业并行等手段，挪威工艺和设计协会成为战争期间设计辩论的重要论坛。
+  mentions: 2
+  status: candidate
+  figures: []
+- name: 设计协会
+  name_en: Landsforeningen Dansk Kunsthaandvaerk
+  names_in_text:
+  - 设计协会
+  - Landsforeningen Dansk Kunsthaandvaerk
+  - Landsforbundet Norsk Brukskunst
+  type_hint: person
+  hint_by:
+  - 中文名+括号英文名
+  segments:
+  - c26.s03.p01
+  - c26.s06.p01
+  lines:
+  - 118
+  - 186
+  sample_sentence: 在丹麦，工艺品与设计协会（Landsforeningen Dansk Kunsthaandvaerk）于1907年成立，但是不似其对瑞典产生的强烈影响，这个协会
+  mentions: 2
+  status: candidate
+  figures: []
+- name: 谢提尔·法伦
+  name_en: Kjetil Fallan
+  names_in_text:
+  - 谢提尔·法伦
+  - Kjetil Fallan
+  - Kjetil fallan
+  type_hint: person
+  hint_by:
+  - 中文名+括号英文名
+  segments:
+  - c26.s13.p01
+  - c26.s13.p04
+  lines:
+  - 391
+  - 397
+  sample_sentence: 这一阶段关于斯堪的纳维亚设计的早期调查包括大卫·麦克法登（David McFadden）主编的《斯堪的纳维亚现代设计1880—1980》（Scandinavia
+  mentions: 2
+  status: candidate
+  figures: []
+- name: Aero航空一起飞
+  name_en: ''
+  names_in_text:
+  - Aero航空一起飞
+  type_hint: term
+  hint_by:
+  - 引号内术语
+  segments:
+  - c26.s11.p08
+  lines:
+  - 337
+  sample_sentence: 在上世界20年代期间，瑞典广告艺术家仍然注重绘画和插图，仍然大量受法国海报艺术家和德国海报主义（Sachplakat）的影响。
+  mentions: 1
+  status: candidate
+  figures: []
+- name: F-17
+  name_en: ''
+  names_in_text:
+  - F-17
+  type_hint: term
+  hint_by:
+  - 引号内术语
+  segments:
+  - c26.s06.p03
+  lines:
+  - 190
+  sample_sentence: 尽管经历这些转折，一些设计师和制造商仍选择以现代风格设计和生产家用器具。
+  mentions: 1
+  status: candidate
+  figures: []
+- name: flyg
+  name_en: ''
+  names_in_text:
+  - flyg
+  type_hint: term
+  hint_by:
+  - 引号内术语
+  segments:
+  - c26.s11.p08
+  lines:
+  - 337
+  sample_sentence: 在上世界20年代期间，瑞典广告艺术家仍然注重绘画和插图，仍然大量受法国海报艺术家和德国海报主义（Sachplakat）的影响。
+  mentions: 1
+  status: candidate
+  figures: []
+- name: 《“新古典主义：丹麦20年代的设计》
+  name_en: ''
+  names_in_text:
+  - 《“新古典主义：丹麦20年代的设计》
+  type_hint: publication
+  hint_by:
+  - 书名号
+  segments:
+  - c26.s13.p03
+  lines:
+  - 395
+  sample_sentence: '丹麦现代设计取自展览目录《丹麦设计1910—1945：装饰艺术与功能主义建筑》（Dansk Design 1910—1945: Art deco & funkt'
+  mentions: 1
+  status: candidate
+  figures: []
+- name: 《丹麦平面设计中的建筑师》
+  name_en: ''
+  names_in_text:
+  - 《丹麦平面设计中的建筑师》
+  type_hint: publication
+  hint_by:
+  - 书名号
+  segments:
+  - c26.s13.p03
+  lines:
+  - 395
+  sample_sentence: '丹麦现代设计取自展览目录《丹麦设计1910—1945：装饰艺术与功能主义建筑》（Dansk Design 1910—1945: Art deco & funkt'
+  mentions: 1
+  status: candidate
+  figures: []
+- name: 《丹麦设计1910—1945：装饰艺术与功能主义建筑》
+  name_en: ''
+  names_in_text:
+  - 《丹麦设计1910—1945：装饰艺术与功能主义建筑》
+  type_hint: publication
+  hint_by:
+  - 书名号
+  segments:
+  - c26.s13.p03
+  lines:
+  - 395
+  sample_sentence: '丹麦现代设计取自展览目录《丹麦设计1910—1945：装饰艺术与功能主义建筑》（Dansk Design 1910—1945: Art deco & funkt'
+  mentions: 1
+  status: candidate
+  figures: []
+- name: 《丹麦设计》
+  name_en: ''
+  names_in_text:
+  - 《丹麦设计》
+  type_hint: publication
+  hint_by:
+  - 书名号
+  segments:
+  - c26.s13.p03
+  lines:
+  - 395
+  sample_sentence: '丹麦现代设计取自展览目录《丹麦设计1910—1945：装饰艺术与功能主义建筑》（Dansk Design 1910—1945: Art deco & funkt'
+  mentions: 1
+  status: candidate
+  figures: []
+- name: 《为自己设计房间：阿诺、阿托和阿泰克》
+  name_en: ''
+  names_in_text:
+  - 《为自己设计房间：阿诺、阿托和阿泰克》
+  type_hint: publication
+  hint_by:
+  - 书名号
+  segments:
+  - c26.s13.p04
+  lines:
+  - 397
+  sample_sentence: 对挪威工业设计最近学术研究的范例是谢提尔·法伦（Kjetil fallan）2007年的博士论文《现代转化：挪威工业设计文化的驯化，约1940—1970》（Mo
+  mentions: 1
+  status: candidate
+  figures: []
+- name: 《二十世纪丹麦家具设计和英国民间传统》
+  name_en: ''
+  names_in_text:
+  - 《二十世纪丹麦家具设计和英国民间传统》
+  type_hint: publication
+  hint_by:
+  - 书名号
+  segments:
+  - c26.s13.p03
+  lines:
+  - 395
+  sample_sentence: '丹麦现代设计取自展览目录《丹麦设计1910—1945：装饰艺术与功能主义建筑》（Dansk Design 1910—1945: Art deco & funkt'
+  mentions: 1
+  status: candidate
+  figures: []
+- name: 《卡耶·德绍BO的故事，1928—1941》
+  name_en: ''
+  names_in_text:
+  - 《卡耶·德绍BO的故事，1928—1941》
+  type_hint: publication
+  hint_by:
+  - 书名号
+  segments:
+  - c26.s13.p03
+  lines:
+  - 395
+  sample_sentence: '丹麦现代设计取自展览目录《丹麦设计1910—1945：装饰艺术与功能主义建筑》（Dansk Design 1910—1945: Art deco & funkt'
+  mentions: 1
+  status: candidate
+  figures: []
+- name: 《可爱的新古典主义道路：斯堪的纳维亚的装饰艺术》
+  name_en: ''
+  names_in_text:
+  - 《可爱的新古典主义道路：斯堪的纳维亚的装饰艺术》
+  type_hint: publication
+  hint_by:
+  - 书名号
+  segments:
+  - c26.s13.p01
+  lines:
+  - 391
+  sample_sentence: 这一阶段关于斯堪的纳维亚设计的早期调查包括大卫·麦克法登（David McFadden）主编的《斯堪的纳维亚现代设计1880—1980》（Scandinavia
+  mentions: 1
+  status: candidate
+  figures: []
+- name: 《在丹麦纺织品设计的先驱》
+  name_en: ''
+  names_in_text:
+  - 《在丹麦纺织品设计的先驱》
+  type_hint: publication
+  hint_by:
+  - 书名号
+  segments:
+  - c26.s13.p03
+  lines:
+  - 395
+  sample_sentence: '丹麦现代设计取自展览目录《丹麦设计1910—1945：装饰艺术与功能主义建筑》（Dansk Design 1910—1945: Art deco & funkt'
+  mentions: 1
+  status: candidate
+  figures: []
+- name: 《家具、绘画和应用设计：阿尔瓦·阿尔托寻找建筑形式》
+  name_en: ''
+  names_in_text:
+  - 《家具、绘画和应用设计：阿尔瓦·阿尔托寻找建筑形式》
+  type_hint: publication
+  hint_by:
+  - 书名号
+  segments:
+  - c26.s13.p04
+  lines:
+  - 397
+  sample_sentence: 对挪威工业设计最近学术研究的范例是谢提尔·法伦（Kjetil fallan）2007年的博士论文《现代转化：挪威工业设计文化的驯化，约1940—1970》（Mo
+  mentions: 1
+  status: candidate
+  figures: []
+- name: 《家具艺术或机器坐在？瑞典家具设计与激进改革》
+  name_en: ''
+  names_in_text:
+  - 《家具艺术或机器坐在？瑞典家具设计与激进改革》
+  type_hint: publication
+  hint_by:
+  - 书名号
+  segments:
+  - c26.s13.p02
+  lines:
+  - 393
+  sample_sentence: '《理想与现实：瑞典现代性1900—1960》（Utopia & Reality: Modernity in Sweden, 1900—1960）是纽约诗人研究中'
+  mentions: 1
+  status: candidate
+  figures: []
+- name: 《工业设计史1919—1990：设计领域》
+  name_en: ''
+  names_in_text:
+  - 《工业设计史1919—1990：设计领域》
+  type_hint: publication
+  hint_by:
+  - 书名号
+  segments:
+  - c26.s13.p01
+  lines:
+  - 391
+  sample_sentence: 这一阶段关于斯堪的纳维亚设计的早期调查包括大卫·麦克法登（David McFadden）主编的《斯堪的纳维亚现代设计1880—1980》（Scandinavia
+  mentions: 1
+  status: candidate
+  figures: []
+- name: 《建筑》
+  name_en: ''
+  names_in_text:
+  - 《建筑》
+  type_hint: publication
+  hint_by:
+  - 书名号
+  segments:
+  - c26.s03.p09
+  lines:
+  - 150
+  sample_sentence: 1965），他作为1919到1927年出版的建筑类杂志《建筑》（Arkitekten）的作家，通过论战推动了现代设计的发展。
+  mentions: 1
+  status: candidate
+  figures: []
+- name: 《建筑师》
+  name_en: ''
+  names_in_text:
+  - 《建筑师》
+  type_hint: publication
+  hint_by:
+  - 书名号
+  segments:
+  - c26.s11.p13
+  lines:
+  - 361
+  sample_sentence: 在书籍设计师中，凯·弗里斯·莫勒（Kai Friis Møller, 1888—1960）偏爱传统经典书籍印刷方法，反对大规模量产书籍。
+  mentions: 1
+  status: candidate
+  figures: []
+- name: 《彻底改变或停滞？瑞典的战后装饰艺术》
+  name_en: ''
+  names_in_text:
+  - 《彻底改变或停滞？瑞典的战后装饰艺术》
+  type_hint: publication
+  hint_by:
+  - 书名号
+  segments:
+  - c26.s13.p02
+  lines:
+  - 393
+  sample_sentence: '《理想与现实：瑞典现代性1900—1960》（Utopia & Reality: Modernity in Sweden, 1900—1960）是纽约诗人研究中'
+  mentions: 1
+  status: candidate
+  figures: []
+- name: 《批评评论》
+  name_en: ''
+  names_in_text:
+  - 《批评评论》
+  type_hint: publication
+  hint_by:
+  - 书名号
+  segments:
+  - c26.s03.p07
+  lines:
+  - 138
+  sample_sentence: 1926年，波尔·亨明森（Poul Henningsen, 1894—1967）和一群同行建筑师发起了一个激进 的呼吁，要求一种新的社会设计方法。
+  mentions: 1
+  status: candidate
+  figures: []
+- name: 《挪威形式：工业文化下的工艺与设计》
+  name_en: ''
+  names_in_text:
+  - 《挪威形式：工业文化下的工艺与设计》
+  type_hint: publication
+  hint_by:
+  - 书名号
+  segments:
+  - c26.s13.p04
+  lines:
+  - 397
+  sample_sentence: 对挪威工业设计最近学术研究的范例是谢提尔·法伦（Kjetil fallan）2007年的博士论文《现代转化：挪威工业设计文化的驯化，约1940—1970》（Mo
+  mentions: 1
+  status: candidate
+  figures: []
+- name: 《斯堪的纳维亚二十世纪的书籍设计》
+  name_en: ''
+  names_in_text:
+  - 《斯堪的纳维亚二十世纪的书籍设计》
+  type_hint: publication
+  hint_by:
+  - 书名号
+  segments:
+  - c26.s13.p01
+  lines:
+  - 391
+  sample_sentence: 这一阶段关于斯堪的纳维亚设计的早期调查包括大卫·麦克法登（David McFadden）主编的《斯堪的纳维亚现代设计1880—1980》（Scandinavia
+  mentions: 1
+  status: candidate
+  figures: []
+- name: 《斯堪的纳维亚国家：对福利社会的设计》
+  name_en: ''
+  names_in_text:
+  - 《斯堪的纳维亚国家：对福利社会的设计》
+  type_hint: publication
+  hint_by:
+  - 书名号
+  segments:
+  - c26.s13.p01
+  lines:
+  - 391
+  sample_sentence: 这一阶段关于斯堪的纳维亚设计的早期调查包括大卫·麦克法登（David McFadden）主编的《斯堪的纳维亚现代设计1880—1980》（Scandinavia
+  mentions: 1
+  status: candidate
+  figures: []
+- name: 《斯堪的纳维亚现代设计1880—1980》
+  name_en: ''
+  names_in_text:
+  - 《斯堪的纳维亚现代设计1880—1980》
+  type_hint: publication
+  hint_by:
+  - 书名号
+  segments:
+  - c26.s13.p01
+  lines:
+  - 391
+  sample_sentence: 这一阶段关于斯堪的纳维亚设计的早期调查包括大卫·麦克法登（David McFadden）主编的《斯堪的纳维亚现代设计1880—1980》（Scandinavia
+  mentions: 1
+  status: candidate
+  figures: []
+- name: 《斯堪的那维亚设计》
+  name_en: ''
+  names_in_text:
+  - 《斯堪的那维亚设计》
+  type_hint: publication
+  hint_by:
+  - 书名号
+  segments:
+  - c26.s13.p01
+  lines:
+  - 391
+  sample_sentence: 这一阶段关于斯堪的纳维亚设计的早期调查包括大卫·麦克法登（David McFadden）主编的《斯堪的纳维亚现代设计1880—1980》（Scandinavia
+  mentions: 1
+  status: candidate
+  figures: []
+- name: 《斯堪的那维亚设计：替代品的历史》
+  name_en: ''
+  names_in_text:
+  - 《斯堪的那维亚设计：替代品的历史》
+  type_hint: publication
+  hint_by:
+  - 书名号
+  segments:
+  - c26.s13.p01
+  lines:
+  - 391
+  sample_sentence: 这一阶段关于斯堪的纳维亚设计的早期调查包括大卫·麦克法登（David McFadden）主编的《斯堪的纳维亚现代设计1880—1980》（Scandinavia
+  mentions: 1
+  status: candidate
+  figures: []
+- name: 《更多美好的日用物品》
+  name_en: ''
+  names_in_text:
+  - 《更多美好的日用物品》
+  type_hint: publication
+  hint_by:
+  - 书名号
+  segments:
+  - c26.s01.p05
+  lines:
+  - 15
+  sample_sentence: 格雷格尔·波尔森于1919年出版的重要的著作《更多美好的日用物品》（Vackrare vardagsvara），形成了一个要为大众提供外表有 吸引力的物品的强大
+  mentions: 1
+  status: candidate
+  figures: []
+- name: 《来自未来的邀请：关于艺术与工艺学院发展为综合性大学的研究1871—1973》
+  name_en: ''
+  names_in_text:
+  - 《来自未来的邀请：关于艺术与工艺学院发展为综合性大学的研究1871—1973》
+  type_hint: publication
+  hint_by:
+  - 书名号
+  segments:
+  - c26.s13.p04
+  lines:
+  - 397
+  sample_sentence: 对挪威工业设计最近学术研究的范例是谢提尔·法伦（Kjetil fallan）2007年的博士论文《现代转化：挪威工业设计文化的驯化，约1940—1970》（Mo
+  mentions: 1
+  status: candidate
+  figures: []
+- name: 《殿堂或者狗窝》
+  name_en: ''
+  names_in_text:
+  - 《殿堂或者狗窝》
+  type_hint: publication
+  hint_by:
+  - 书名号
+  segments:
+  - c26.s10.p01
+  lines:
+  - 268
+  sample_sentence: 在一篇题名《殿堂或者狗窝》的论文中，奥托·布鲁诺指出阿尔瓦·奥托的家具产品并不能 满足普通民众的需要，称其为“贵族创造”。
+  mentions: 1
+  status: candidate
+  figures: []
+- name: 《每个人的美丽》
+  name_en: ''
+  names_in_text:
+  - 《每个人的美丽》
+  type_hint: publication
+  hint_by:
+  - 书名号
+  segments:
+  - c26.s01.p04
+  lines:
+  - 13
+  sample_sentence: 在瑞典，德意志制造联盟（the Deutscher Werkbund）对瑞典手工艺与设计协会（Svenska Slojdföreningen）的重新定位产生了显
+  mentions: 1
+  status: candidate
+  figures: []
+- name: 《海报》
+  name_en: ''
+  names_in_text:
+  - 《海报》
+  type_hint: publication
+  hint_by:
+  - 书名号
+  segments:
+  - c26.s11.p01
+  lines:
+  - 323
+  sample_sentence: 斯堪的纳维亚国家具有强大的工艺传统，在二战期间形成了大规模生产的设计方法，但是在印刷和平面艺术方面不太成熟。
+  mentions: 1
+  status: candidate
+  figures: []
+- name: 《现代主义设计》
+  name_en: ''
+  names_in_text:
+  - 《现代主义设计》
+  type_hint: publication
+  hint_by:
+  - 书名号
+  segments:
+  - c26.s13.p02
+  lines:
+  - 393
+  sample_sentence: '《理想与现实：瑞典现代性1900—1960》（Utopia & Reality: Modernity in Sweden, 1900—1960）是纽约诗人研究中'
+  mentions: 1
+  status: candidate
+  figures: []
+- name: 《现代转化：挪威工业设计文化的驯化，约1940—1970》
+  name_en: ''
+  names_in_text:
+  - 《现代转化：挪威工业设计文化的驯化，约1940—1970》
+  type_hint: publication
+  hint_by:
+  - 书名号
+  segments:
+  - c26.s13.p04
+  lines:
+  - 397
+  sample_sentence: 对挪威工业设计最近学术研究的范例是谢提尔·法伦（Kjetil fallan）2007年的博士论文《现代转化：挪威工业设计文化的驯化，约1940—1970》（Mo
+  mentions: 1
+  status: candidate
+  figures: []
+- name: 《理想与现实：瑞典现代性1900—1960》
+  name_en: ''
+  names_in_text:
+  - 《理想与现实：瑞典现代性1900—1960》
+  type_hint: publication
+  hint_by:
+  - 书名号
+  segments:
+  - c26.s13.p02
+  lines:
+  - 393
+  sample_sentence: '《理想与现实：瑞典现代性1900—1960》（Utopia & Reality: Modernity in Sweden, 1900—1960）是纽约诗人研究中'
+  mentions: 1
+  status: candidate
+  figures: []
+- name: 《瑞典优雅……或者可接受的现代化的一面？》
+  name_en: ''
+  names_in_text:
+  - 《瑞典优雅……或者可接受的现代化的一面？》
+  type_hint: publication
+  hint_by:
+  - 书名号
+  segments:
+  - c26.s13.p02
+  lines:
+  - 393
+  sample_sentence: '《理想与现实：瑞典现代性1900—1960》（Utopia & Reality: Modernity in Sweden, 1900—1960）是纽约诗人研究中'
+  mentions: 1
+  status: candidate
+  figures: []
+- name: 《瑞典手工艺和设计协会杂志》
+  name_en: ''
+  names_in_text:
+  - 《瑞典手工艺和设计协会杂志》
+  type_hint: publication
+  hint_by:
+  - 书名号
+  segments:
+  - c26.s01.p04
+  lines:
+  - 13
+  sample_sentence: 在瑞典，德意志制造联盟（the Deutscher Werkbund）对瑞典手工艺与设计协会（Svenska Slojdföreningen）的重新定位产生了显
+  mentions: 1
+  status: candidate
+  figures: []
+- name: 《芬兰现代设计》
+  name_en: ''
+  names_in_text:
+  - 《芬兰现代设计》
+  type_hint: publication
+  hint_by:
+  - 书名号
+  segments:
+  - c26.s13.p04
+  lines:
+  - 397
+  sample_sentence: 对挪威工业设计最近学术研究的范例是谢提尔·法伦（Kjetil fallan）2007年的博士论文《现代转化：挪威工业设计文化的驯化，约1940—1970》（Mo
+  mentions: 1
+  status: candidate
+  figures: []
+- name: 《芬兰现代设计：乌托邦理想和生活现实，1930—1997》
+  name_en: ''
+  names_in_text:
+  - 《芬兰现代设计：乌托邦理想和生活现实，1930—1997》
+  type_hint: publication
+  hint_by:
+  - 书名号
+  segments:
+  - c26.s13.p04
+  lines:
+  - 397
+  sample_sentence: 对挪威工业设计最近学术研究的范例是谢提尔·法伦（Kjetil fallan）2007年的博士论文《现代转化：挪威工业设计文化的驯化，约1940—1970》（Mo
+  mentions: 1
+  status: candidate
+  figures: []
+- name: 《芬兰的广告：1030年的影响与1890年的发展》
+  name_en: ''
+  names_in_text:
+  - 《芬兰的广告：1030年的影响与1890年的发展》
+  type_hint: publication
+  hint_by:
+  - 书名号
+  segments:
+  - c26.s13.p04
+  lines:
+  - 397
+  sample_sentence: 对挪威工业设计最近学术研究的范例是谢提尔·法伦（Kjetil fallan）2007年的博士论文《现代转化：挪威工业设计文化的驯化，约1940—1970》（Mo
+  mentions: 1
+  status: candidate
+  figures: []
+- name: 《芬兰设计：简史》
+  name_en: ''
+  names_in_text:
+  - 《芬兰设计：简史》
+  type_hint: publication
+  hint_by:
+  - 书名号
+  segments:
+  - c26.s13.p04
+  lines:
+  - 397
+  sample_sentence: 对挪威工业设计最近学术研究的范例是谢提尔·法伦（Kjetil fallan）2007年的博士论文《现代转化：挪威工业设计文化的驯化，约1940—1970》（Mo
+  mentions: 1
+  status: candidate
+  figures: []
+- name: 《装饰艺术1910—1939》
+  name_en: ''
+  names_in_text:
+  - 《装饰艺术1910—1939》
+  type_hint: publication
+  hint_by:
+  - 书名号
+  segments:
+  - c26.s13.p01
+  lines:
+  - 391
+  sample_sentence: 这一阶段关于斯堪的纳维亚设计的早期调查包括大卫·麦克法登（David McFadden）主编的《斯堪的纳维亚现代设计1880—1980》（Scandinavia
+  mentions: 1
+  status: candidate
+  figures: []
+- name: 《阿尔泰克1935—阿尔泰克1985》
+  name_en: ''
+  names_in_text:
+  - 《阿尔泰克1935—阿尔泰克1985》
+  type_hint: publication
+  hint_by:
+  - 书名号
+  segments:
+  - c26.s13.p04
+  lines:
+  - 397
+  sample_sentence: 对挪威工业设计最近学术研究的范例是谢提尔·法伦（Kjetil fallan）2007年的博士论文《现代转化：挪威工业设计文化的驯化，约1940—1970》（Mo
+  mentions: 1
+  status: candidate
+  figures: []
+- name: 《阿尔瓦、艾诺和奥托设计：比斯 肖夫伯格的收藏》
+  name_en: ''
+  names_in_text:
+  - 《阿尔瓦、艾诺和奥托设计：比斯 肖夫伯格的收藏》
+  type_hint: publication
+  hint_by:
+  - 书名号
+  segments:
+  - c26.s13.p04
+  lines:
+  - 397
+  sample_sentence: 对挪威工业设计最近学术研究的范例是谢提尔·法伦（Kjetil fallan）2007年的博士论文《现代转化：挪威工业设计文化的驯化，约1940—1970》（Mo
+  mentions: 1
+  status: candidate
+  figures: []
+- name: 两位工程师彼得·博阿斯·邦
+  name_en: Peter Boas Bang
+  names_in_text:
+  - 两位工程师彼得·博阿斯·邦
+  - Peter Boas Bang
+  type_hint: person
+  hint_by:
+  - 中文名+括号英文名+生卒年1900—1957
+  segments:
+  - c26.s04.p04
+  lines:
+  - 172
+  sample_sentence: 邦&奥拉夫森公司在后来几年内成为高端音响设备的首要制造商，于1925年由两位工程师彼得·博阿斯·邦（Peter Boas Bang, 1900—1957）和安德
+  mentions: 1
+  status: candidate
+  figures: []
+- name: 丹麦大型啤酒厂嘉士伯
+  name_en: Carlsberg
+  names_in_text:
+  - 丹麦大型啤酒厂嘉士伯
+  - Carlsberg
+  type_hint: term
+  hint_by:
+  - 中文名+括号英文名
+  segments:
+  - c26.s11.p11
+  lines:
+  - 350
+  sample_sentence: 业艺术传统，可追溯到建筑师和艺术家托瓦德·宾斯保尔（Torvald Bindesbøll, 1846—1908）在1904年为丹麦大型啤酒厂嘉士伯（Carlsb
+  mentions: 1
+  status: candidate
+  figures: []
+- name: 丹麦皇家美术学院
+  name_en: Det Kongelige Danske Kunstakakademi
+  names_in_text:
+  - 丹麦皇家美术学院
+  - Det Kongelige Danske Kunstakakademi
+  type_hint: person
+  hint_by:
+  - 中文名+括号英文名
+  segments:
+  - c26.s03.p01
+  lines:
+  - 118
+  sample_sentence: 在丹麦，工艺品与设计协会（Landsforeningen Dansk Kunsthaandvaerk）于1907年成立，但是不似其对瑞典产生的强烈影响，这个协会
+  mentions: 1
+  status: candidate
+  figures: []
+- name: 丹麦花布印刷厂
+  name_en: Dansk Kattuntrykkeri
+  names_in_text:
+  - 丹麦花布印刷厂
+  - Dansk Kattuntrykkeri
+  type_hint: person
+  hint_by:
+  - 中文名+括号英文名
+  segments:
+  - c26.s05.p03
+  lines:
+  - 182
+  sample_sentence: 部分原因是德绍承诺出售自己的网织物，面料设计师玛丽·古德梅·莱斯（Marie Gudme Leth, 1910—1997）成立了自己的纺织品车间——丹麦花布印刷
+  mentions: 1
+  status: candidate
+  figures: []
+- name: 主义建筑师保利·布罗姆斯特德
+  name_en: Pauli Blomstedt
+  names_in_text:
+  - 主义建筑师保利·布罗姆斯特德
+  - Pauli Blomstedt
+  type_hint: person
+  hint_by:
+  - 中文名+括号英文名+生卒年1900—1935
+  segments:
+  - c26.s09.p16
+  lines:
+  - 264
+  sample_sentence: 虽然中产阶级喜欢用木质家具装饰房子，但是在30年代钢管件还是在小范围得到生产，主要是在酒店、咖啡馆等这些公共场所。
+  mentions: 1
+  status: candidate
+  figures: []
+- name: 主张欧洲文化
+  name_en: ''
+  names_in_text:
+  - 主张欧洲文化
+  type_hint: procedure
+  hint_by:
+  - 词尾「文化」
+  segments:
+  - c26.s08.p06
+  lines:
+  - 219
+  sample_sentence: 布鲁诺与艺术和手工艺运动以及诸如林格伦等民族浪漫主义建筑师有着紧密的联系，他敦促学生将自然视为他们设计的源泉。
+  mentions: 1
+  status: candidate
+  figures: []
+- name: 主要负责工业
+  name_en: ''
+  names_in_text:
+  - 主要负责工业
+  type_hint: procedure
+  hint_by:
+  - 词尾「工业」
+  segments:
+  - c26.s01.p19
+  lines:
+  - 74
+  sample_sentence: 一些艺术家和建筑师都成功参与了一些工 业企业的生产制造，但是大部分设计工业产品的工程师都强调：北欧国家应该将那些设计家具、陶瓷、纺织品和其他家用物品的艺术家、工
+  mentions: 1
+  status: candidate
+  figures: []
+- name: 主要购物商场斯多克曼百货公司
+  name_en: Stockmann
+  names_in_text:
+  - 主要购物商场斯多克曼百货公司
+  - Stockmann
+  type_hint: term
+  hint_by:
+  - 中文名+括号英文名
+  segments:
+  - c26.s09.p12
+  lines:
+  - 256
+  sample_sentence: 因芬兰拥有大片的森林，故家具生产成为其主要的行业。
+  mentions: 1
+  status: candidate
+  figures: []
+- name: 乌托邦
+  name_en: ''
+  names_in_text:
+  - 乌托邦
+  type_hint: place
+  hint_by:
+  - 地名后缀「邦」
+  segments:
+  - c26.s13.p04
+  lines:
+  - 397
+  sample_sentence: 对挪威工业设计最近学术研究的范例是谢提尔·法伦（Kjetil fallan）2007年的博士论文《现代转化：挪威工业设计文化的驯化，约1940—1970》（Mo
+  mentions: 1
+  status: candidate
+  figures: []
+- name: 乔尔玛·萨霍勒
+  name_en: JormaSuhonen
+  names_in_text:
+  - 乔尔玛·萨霍勒
+  - JormaSuhonen
+  type_hint: person
+  hint_by:
+  - 中文名+括号英文名+生卒年1911—1987
+  segments:
+  - c26.s11.p17
+  lines:
+  - 376
+  sample_sentence: 在20世纪30年代，现代设计在芬兰广告业选择性萌芽。
+  mentions: 1
+  status: candidate
+  figures: []
+- name: 乔治·保利
+  name_en: Georg Pauli
+  names_in_text:
+  - 乔治·保利
+  - Georg Pauli
+  type_hint: person
+  hint_by:
+  - 中文名+括号英文名+生卒年1855—1935
+  segments:
+  - c26.s11.p04
+  lines:
+  - 329
+  sample_sentence: 除了应用艺术，瑞典工艺品和设计学会也在努力提高图形艺术的质量，以符合格雷戈尔·保罗森的理念。
+  mentions: 1
+  status: candidate
+  figures: []
+- name: 乔治·詹森
+  name_en: Georg Jensen
+  names_in_text:
+  - 乔治·詹森
+  - Georg Jensen
+  type_hint: person
+  hint_by:
+  - 中文名+括号英文名
+  segments:
+  - c26.s03.p08
+  lines:
+  - 140
+  sample_sentence: 亨明森以其基于激进社会进程的工业美学思想彻底颠覆了对标准物质和家具种类的惯例。
+  mentions: 1
+  status: candidate
+  figures: []
+- name: 亚尔莫·奥尔森
+  name_en: Hjalmar Olson
+  names_in_text:
+  - 亚尔莫·奥尔森
+  - Hjalmar Olson
+  type_hint: person
+  hint_by:
+  - 中文名+括号英文名+生卒年1902—1990
+  segments:
+  - c26.s01.p31
+  lines:
+  - 112
+  sample_sentence: 1937年被瑞典合作联盟(瑞典合作批发协会)收购后，古斯塔夫斯贝里瓷器工厂开始显著关注社会需求。
+  mentions: 1
+  status: candidate
+  figures: []
+- name: 人民之家
+  name_en: ''
+  names_in_text:
+  - 人民之家
+  type_hint: term
+  hint_by:
+  - 引号内术语
+  segments:
+  - c26.s01.p02
+  lines:
+  - 9
+  sample_sentence: 虽然北欧诸国政治局势有所不同，但在两次世界大战期间都拥有相对自由的政府。
+  mentions: 1
+  status: candidate
+  figures: []
+- name: 代主义建筑师西格德·莱韦伦兹
+  name_en: Sigurd Lewerentz
+  names_in_text:
+  - 代主义建筑师西格德·莱韦伦兹
+  - Sigurd Lewerentz
+  type_hint: person
+  hint_by:
+  - 中文名+括号英文名+生卒年1885—1975
+  segments:
+  - c26.s11.p05
+  lines:
+  - 331
+  sample_sentence: 受斯德哥尔摩展览的影响，像将功能主义引入应用艺术那样，也将应用功能主义引进到广告和排版业。
+  mentions: 1
+  status: candidate
+  figures: []
+- name: 价值体系
+  name_en: ''
+  names_in_text:
+  - 价值体系
+  type_hint: term
+  hint_by:
+  - 词尾「体系」
+  segments:
+  - c26.s01.p29
+  lines:
+  - 108
+  sample_sentence: 作为1931年展览的后续升温，五位建筑师——乌诺·阿伦、冈纳·阿斯普朗德、沃尔特·甘（Wolter Gahn, 1890—1985）、斯文·马克利乌斯（Sven
+  mentions: 1
+  status: candidate
+  figures: []
+- name: 伊塔拉玻璃厂
+  name_en: Iittala
+  names_in_text:
+  - 伊塔拉玻璃厂
+  - Iittala
+  type_hint: term
+  hint_by:
+  - 中文名+括号英文名
+  segments:
+  - c26.s09.p01
+  lines:
+  - 223
+  sample_sentence: 芬兰三大玻璃工厂分别为：最古老的建于1881年的伊塔拉玻璃厂（Iittala），成立于1889年的卡尔胡拉玻璃厂以及建立于1910年的德利玛基厂（Riihimä
+  mentions: 1
+  status: candidate
+  figures: []
+- name: 伊尔卡·霍维奥
+  name_en: Ilkka Huovio
+  names_in_text:
+  - 伊尔卡·霍维奥
+  - Ilkka Huovio
+  type_hint: person
+  hint_by:
+  - 中文名+括号英文名
+  segments:
+  - c26.s13.p04
+  lines:
+  - 397
+  sample_sentence: 对挪威工业设计最近学术研究的范例是谢提尔·法伦（Kjetil fallan）2007年的博士论文《现代转化：挪威工业设计文化的驯化，约1940—1970》（Mo
+  mentions: 1
+  status: candidate
+  figures: []
+- name: 伊莱克斯
+  name_en: Elektrolux
+  names_in_text:
+  - 伊莱克斯
+  - Elektrolux
+  type_hint: term
+  hint_by:
+  - 中文名+括号英文名
+  segments:
+  - c26.s01.p20
+  lines:
+  - 83
+  sample_sentence: 在第二次世界大战期间，其他几个工业公司也推出了重要的新设备和模型。
+  mentions: 1
+  status: candidate
+  figures: []
+- name: 传统主义者
+  name_en: ''
+  names_in_text:
+  - 传统主义者
+  type_hint: term
+  hint_by:
+  - 引号内术语
+  segments:
+  - c26.s01.p26
+  lines:
+  - 99
+  sample_sentence: 然而，那些制造工业产品的公司并没有拘泥于现代形式，在20世纪20年代后期瑞典的工艺与设计协会中，随着雷格尔·波尔森、乌诺·阿伦和其他人对功能性家居用品和建筑美学
+  mentions: 1
+  status: candidate
+  figures: []
+- name: 佩普
+  name_en: Lisa Johansson-Pape
+  names_in_text:
+  - 佩普
+  - Lisa Johansson-Pape
+  type_hint: person
+  hint_by:
+  - 中文名+括号英文名+生卒年1907—1989
+  segments:
+  - c26.s09.p13
+  lines:
+  - 258
+  sample_sentence: 斯多克曼百货公司的设计室以一家以斯德哥尔摩的百货商店诺迪斯科·科帕尼特（Nordisk Kompaniet）的设计室为模型而建立。
+  mentions: 1
+  status: candidate
+  figures: []
+- name: 促进瑞典工业
+  name_en: ''
+  names_in_text:
+  - 促进瑞典工业
+  type_hint: procedure
+  hint_by:
+  - 词尾「工业」
+  segments:
+  - c26.s01.p04
+  lines:
+  - 13
+  sample_sentence: 在瑞典，德意志制造联盟（the Deutscher Werkbund）对瑞典手工艺与设计协会（Svenska Slojdföreningen）的重新定位产生了显
+  mentions: 1
+  status: candidate
+  figures: []
+- name: 俄国时期
+  name_en: ''
+  names_in_text:
+  - 俄国时期
+  type_hint: term
+  hint_by:
+  - 词尾「时期」
+  segments:
+  - c26.s01.p01
+  lines:
+  - 7
+  sample_sentence: 一战爆发时，瑞典、丹麦和挪威宣布中立，而曾作为俄罗斯一部分的芬兰，在1917年俄国革命中也获得了独立。
+  mentions: 1
+  status: candidate
+  figures: []
+- name: 儒纳尔·恩格博姆
+  name_en: Runar Engblom
+  names_in_text:
+  - 儒纳尔·恩格博姆
+  - Runar Engblom
+  type_hint: person
+  hint_by:
+  - 中文名+括号英文名+生卒年1908—1965
+  segments:
+  - c26.s09.p13
+  lines:
+  - 258
+  sample_sentence: 斯多克曼百货公司的设计室以一家以斯德哥尔摩的百货商店诺迪斯科·科帕尼特（Nordisk Kompaniet）的设计室为模型而建立。
+  mentions: 1
+  status: candidate
+  figures: []
+- name: 克·科穆丽亚
+  name_en: Akke Kumlien
+  names_in_text:
+  - 克·科穆丽亚
+  - Akke Kumlien
+  type_hint: person
+  hint_by:
+  - 中文名+括号英文名+生卒年1884—1949
+  segments:
+  - c26.s11.p04
+  lines:
+  - 329
+  sample_sentence: 除了应用艺术，瑞典工艺品和设计学会也在努力提高图形艺术的质量，以符合格雷戈尔·保罗森的理念。
+  mentions: 1
+  status: candidate
+  figures: []
+- name: 克莱尔·塞尔库特
+  name_en: Claire Selkurt
+  names_in_text:
+  - 克莱尔·塞尔库特
+  - Claire Selkurt
+  type_hint: person
+  hint_by:
+  - 中文名+括号英文名
+  segments:
+  - c26.s13.p03
+  lines:
+  - 395
+  sample_sentence: '丹麦现代设计取自展览目录《丹麦设计1910—1945：装饰艺术与功能主义建筑》（Dansk Design 1910—1945: Art deco & funkt'
+  mentions: 1
+  status: candidate
+  figures: []
+- name: 公司
+  name_en: Asko
+  names_in_text:
+  - 公司
+  - Asko
+  type_hint: term
+  hint_by:
+  - 中文名+括号英文名
+  segments:
+  - c26.s09.p14
+  lines:
+  - 260
+  sample_sentence: 恩格博姆和另一韦斯特的学生玛雅·海金海默（Maija Heikinheimo, 1908—1963）同时为阿斯克家具公司（Asko）工作。
+  mentions: 1
+  status: candidate
+  figures: []
+- name: 共享美丽事物
+  name_en: ''
+  names_in_text:
+  - 共享美丽事物
+  type_hint: term
+  hint_by:
+  - 引号内术语
+  segments:
+  - c26.s01.p27
+  lines:
+  - 101
+  sample_sentence: 建筑师冈纳·阿斯普朗德设计了其主体结构，包括玻璃墙壁、屋顶花园和平坦的展览大厅。
+  mentions: 1
+  status: candidate
+  figures: []
+- name: 兼照明设计师雅各布·雅各布森
+  name_en: Jacob Jacobsen
+  names_in_text:
+  - 兼照明设计师雅各布·雅各布森
+  - Jacob Jacobsen
+  type_hint: person
+  hint_by:
+  - 中文名+括号英文名+生卒年1901—1996
+  segments:
+  - c26.s06.p06
+  lines:
+  - 203
+  sample_sentence: Luxo灯是当时的工业出口产品，由工程师兼照明设计师雅各布·雅各布森（Jacob Jacobsen, 1901—1996）根据1934年乔治·卡沃丁（Georg
+  mentions: 1
+  status: candidate
+  figures: []
+- name: 冈纳·阿斯普朗德
+  name_en: ''
+  names_in_text:
+  - 冈纳·阿斯普朗德
+  type_hint: work
+  hint_by:
+  - 图版图26.02
+  segments: []
+  lines:
+  - 46
+  sample_sentence: 冈纳·阿斯普朗德，赛纳椅，1925 年。
+  mentions: 1
+  status: candidate
+  figures:
+  - 图26.02
+- name: 凯拉瓦
+  name_en: Kerava
+  names_in_text:
+  - 凯拉瓦
+  - Kerava
+  type_hint: term
+  hint_by:
+  - 中文名+括号英文名
+  segments:
+  - c26.s09.p12
+  lines:
+  - 256
+  sample_sentence: 因芬兰拥有大片的森林，故家具生产成为其主要的行业。
+  mentions: 1
+  status: candidate
+  figures: []
+- name: 凯文·戴维斯
+  name_en: Kevin Davies
+  names_in_text:
+  - 凯文·戴维斯
+  - Kevin Davies
+  type_hint: person
+  hint_by:
+  - 中文名+括号英文名
+  segments:
+  - c26.s13.p03
+  lines:
+  - 395
+  sample_sentence: '丹麦现代设计取自展览目录《丹麦设计1910—1945：装饰艺术与功能主义建筑》（Dansk Design 1910—1945: Art deco & funkt'
+  mentions: 1
+  status: candidate
+  figures: []
+- name: 出自保罗·格林哈尔
+  name_en: Paul Greenhalgh
+  names_in_text:
+  - 出自保罗·格林哈尔
+  - Paul Greenhalgh
+  type_hint: person
+  hint_by:
+  - 中文名+括号英文名
+  segments:
+  - c26.s13.p02
+  lines:
+  - 393
+  sample_sentence: '《理想与现实：瑞典现代性1900—1960》（Utopia & Reality: Modernity in Sweden, 1900—1960）是纽约诗人研究中'
+  mentions: 1
+  status: candidate
+  figures: []
+- name: 出自夏洛特·本顿
+  name_en: Charlotte Benton
+  names_in_text:
+  - 出自夏洛特·本顿
+  - Charlotte Benton
+  type_hint: person
+  hint_by:
+  - 中文名+括号英文名
+  segments:
+  - c26.s13.p01
+  lines:
+  - 391
+  sample_sentence: 这一阶段关于斯堪的纳维亚设计的早期调查包括大卫·麦克法登（David McFadden）主编的《斯堪的纳维亚现代设计1880—1980》（Scandinavia
+  mentions: 1
+  status: candidate
+  figures: []
+- name: 创始人西格弗里德·吉迪恩
+  name_en: Siegfried Giedion
+  names_in_text:
+  - 创始人西格弗里德·吉迪恩
+  - Siegfried Giedion
+  type_hint: person
+  hint_by:
+  - 中文名+括号英文名
+  segments:
+  - c26.s10.p12
+  lines:
+  - 304
+  sample_sentence: 1933年，英国评论家莫顿·尚德（Morton Shand）在访问1930年的斯德哥尔摩展览后创造了持久主题“瑞典恩典”，并在伦敦百货公司Fortnum和Mas
+  mentions: 1
+  status: candidate
+  figures: []
+- name: 到早期瑞典设计改革者艾伦·凯
+  name_en: Ellen Kay
+  names_in_text:
+  - 到早期瑞典设计改革者艾伦·凯
+  - Ellen Kay
+  type_hint: person
+  hint_by:
+  - 中文名+括号英文名+生卒年1849—1926
+  segments:
+  - c26.s01.p04
+  lines:
+  - 13
+  sample_sentence: 在瑞典，德意志制造联盟（the Deutscher Werkbund）对瑞典手工艺与设计协会（Svenska Slojdföreningen）的重新定位产生了显
+  mentions: 1
+  status: candidate
+  figures: []
+- name: 劳特勒克
+  name_en: Toulouse-Lautrec
+  names_in_text:
+  - 劳特勒克
+  - Toulouse-Lautrec
+  type_hint: person
+  hint_by:
+  - 中文名+括号英文名
+  segments:
+  - c26.s11.p14
+  lines:
+  - 363
+  sample_sentence: 丹麦的海报艺术家对新排版理念不感兴趣，取代了传统的绘制图像，大量采用漫画手法，而且受法国和德国海报艺术家影响。
+  mentions: 1
+  status: candidate
+  figures: []
+- name: 勒克斯吸尘器
+  name_en: Lux vacuum
+  names_in_text:
+  - 勒克斯吸尘器
+  - Lux vacuum
+  type_hint: term
+  hint_by:
+  - 中文名+括号英文名
+  segments:
+  - c26.s01.p20
+  lines:
+  - 83
+  sample_sentence: 在第二次世界大战期间，其他几个工业公司也推出了重要的新设备和模型。
+  mentions: 1
+  status: candidate
+  figures: []
+- name: 包括詹妮弗·霍金·欧
+  name_en: Jennifer Hawking Opie
+  names_in_text:
+  - 包括詹妮弗·霍金·欧
+  - Jennifer Hawking Opie
+  type_hint: person
+  hint_by:
+  - 中文名+括号英文名
+  segments:
+  - c26.s13.p01
+  lines:
+  - 391
+  sample_sentence: 这一阶段关于斯堪的纳维亚设计的早期调查包括大卫·麦克法登（David McFadden）主编的《斯堪的纳维亚现代设计1880—1980》（Scandinavia
+  mentions: 1
+  status: candidate
+  figures: []
+- name: 北欧凹版印刷厂
+  name_en: Nordisk Rotogravyr
+  names_in_text:
+  - 北欧凹版印刷厂
+  - Nordisk Rotogravyr
+  type_hint: person
+  hint_by:
+  - 中文名+括号英文名
+  segments:
+  - c26.s11.p07
+  lines:
+  - 335
+  sample_sentence: 深受这次展览的影响，在他为北欧凹版印刷厂（Nordisk Rotogravyr）设计书籍时便采用了功能主义风格。
+  mentions: 1
+  status: candidate
+  figures: []
+- name: 医院到名贵酒店再到萨沃伊饭店
+  name_en: Savoy
+  names_in_text:
+  - 医院到名贵酒店再到萨沃伊饭店
+  - Savoy
+  type_hint: term
+  hint_by:
+  - 中文名+括号英文名
+  segments:
+  - c26.s10.p13
+  lines:
+  - 306
+  sample_sentence: 为了促进这一进程，奥托夫妇与享有大量木料收益的奥尔斯特罗姆（Ahlström）家族的梅尔·古利齐森（Maire Gullichsen, 1907—1990）、卡
+  mentions: 1
+  status: candidate
+  figures: []
+- name: 占主导地位而工业
+  name_en: ''
+  names_in_text:
+  - 占主导地位而工业
+  type_hint: procedure
+  hint_by:
+  - 词尾「工业」
+  segments:
+  - c26.s08.p03
+  lines:
+  - 213
+  sample_sentence: 由于芬兰此时农业占主导地位而工业欠发达，拉斯金（Ruskin）和莫里斯（Morris）的艺术和工艺品价值占重要地位。
+  mentions: 1
+  status: candidate
+  figures: []
+- name: 卡尔·古斯塔夫·赫利茨
+  name_en: Carl Gustav Herlitz
+  names_in_text:
+  - 卡尔·古斯塔夫·赫利茨
+  - Carl Gustav Herlitz
+  type_hint: person
+  hint_by:
+  - 中文名+括号英文名+生卒年1882—1961
+  segments:
+  - c26.s09.p06
+  lines:
+  - 233
+  sample_sentence: 与玻璃制造业相似，芬兰的陶瓷业经历了从手工艺到批量生产的转变。
+  mentions: 1
+  status: candidate
+  figures: []
+- name: 卡尔·玛姆斯登
+  name_en: Carl Malmsten
+  names_in_text:
+  - 卡尔·玛姆斯登
+  - Carl Malmsten
+  type_hint: person
+  hint_by:
+  - 中文名+括号英文名+生卒年1888—1972
+  segments:
+  - c26.s01.p06
+  lines:
+  - 17
+  sample_sentence: 1917年，瑞典手工艺与设计协会在斯德哥尔摩举办的当地的展览会中，发起了一场将良好的设计带给工人阶级的讨论。
+  mentions: 1
+  status: candidate
+  figures: []
+- name: 卡尔胡拉玻璃工厂
+  name_en: Karhula
+  names_in_text:
+  - 卡尔胡拉玻璃工厂
+  - Karhula
+  type_hint: term
+  hint_by:
+  - 中文名+括号英文名
+  segments:
+  - c26.s08.p05
+  lines:
+  - 217
+  sample_sentence: 作为一名设计师，布鲁诺为好几个国家项目设计家具，如1925年用于国际艺术博览会（Exposition Internationale des Arts Décor
+  mentions: 1
+  status: candidate
+  figures: []
+- name: 卡斯
+  name_en: Herman Munthe-Kaas
+  names_in_text:
+  - 卡斯
+  - Herman Munthe-Kaas
+  type_hint: person
+  hint_by:
+  - 中文名+括号英文名+生卒年1890—1977
+  segments:
+  - c26.s06.p03
+  lines:
+  - 190
+  sample_sentence: 尽管经历这些转折，一些设计师和制造商仍选择以现代风格设计和生产家用器具。
+  mentions: 1
+  status: candidate
+  figures: []
+- name: 卡斯塔
+  name_en: Kosta
+  names_in_text:
+  - 卡斯塔
+  - Kosta
+  type_hint: term
+  hint_by:
+  - 中文名+括号英文名
+  segments:
+  - c26.s01.p06
+  lines:
+  - 17
+  sample_sentence: 1917年，瑞典手工艺与设计协会在斯德哥尔摩举办的当地的展览会中，发起了一场将良好的设计带给工人阶级的讨论。
+  mentions: 1
+  status: candidate
+  figures: []
+- name: 卡沃迪恩
+  name_en: Carwardine
+  names_in_text:
+  - 卡沃迪恩
+  - Carwardine
+  type_hint: term
+  hint_by:
+  - 中文名+括号英文名
+  segments:
+  - c26.s06.p06
+  lines:
+  - 203
+  sample_sentence: Luxo灯是当时的工业出口产品，由工程师兼照明设计师雅各布·雅各布森（Jacob Jacobsen, 1901—1996）根据1934年乔治·卡沃丁（Georg
+  mentions: 1
+  status: candidate
+  figures: []
+- name: 卡耶·德绍
+  name_en: Kaj Dessau
+  names_in_text:
+  - 卡耶·德绍
+  - Kaj Dessau
+  type_hint: person
+  hint_by:
+  - 中文名+括号英文名
+  segments:
+  - c26.s05.p01
+  lines:
+  - 178
+  sample_sentence: 除了设计餐具外，卡耶·博乔森也致力于建立合作协会登·普尔莫特（Den Permanente），该协会位于哥本哈根，拥有大规模的展览厅，在那里设计师可以展示并售卖
+  mentions: 1
+  status: candidate
+  figures: []
+- name: 卡雷·克林特
+  name_en: Kaare Klint
+  names_in_text:
+  - 卡雷·克林特
+  - Kaare Klint
+  type_hint: person
+  hint_by:
+  - 中文名+括号英文名+生卒年1888—1954
+  segments:
+  - c26.s03.p02
+  lines:
+  - 120
+  sample_sentence: 从 1927 年开始，橱柜制造商协会发起了一年一度的展览盛会，后来在装饰艺术博物馆展开的竞争促进了新式家具的设计。
+  mentions: 1
+  status: candidate
+  figures: []
+- name: 卡雷·克林特于 1993 年为 Rudolph Rasmussen 公司设计的甲板椅
+  name_en: ''
+  names_in_text:
+  - 卡雷·克林特于 1993 年为 Rudolph Rasmussen 公司设计的甲板椅
+  type_hint: work
+  hint_by:
+  - 图版图26.08
+  segments: []
+  lines:
+  - 132
+  sample_sentence: 卡雷·克林特于 1993 年为 Rudolph Rasmussen 公司设计的甲板椅。
+  mentions: 1
+  status: candidate
+  figures:
+  - 图26.08
+- name: 却持续受民间文化
+  name_en: ''
+  names_in_text:
+  - 却持续受民间文化
+  type_hint: procedure
+  hint_by:
+  - 词尾「文化」
+  segments:
+  - c26.s06.p01
+  lines:
+  - 186
+  sample_sentence: 挪威和芬兰比瑞典和丹麦取得独立都晚得多，一部分原因是这两个国家在更容易受到国外影响的时候却持续受民间文化和民族浪漫主义所左右。
+  mentions: 1
+  status: candidate
+  figures: []
+- name: 历史学家费雷德利克·维尔哈根
+  name_en: Frederik Wildhagen
+  names_in_text:
+  - 历史学家费雷德利克·维尔哈根
+  - Frederik Wildhagen
+  type_hint: person
+  hint_by:
+  - 中文名+括号英文名
+  segments:
+  - c26.s06.p02
+  lines:
+  - 188
+  sample_sentence: 通过展览、出版物和与工业并行等手段，挪威工艺和设计协会成为战争期间设计辩论的重要论坛。
+  mentions: 1
+  status: candidate
+  figures: []
+- name: 参观芬兰赫尔辛基
+  name_en: ''
+  names_in_text:
+  - 参观芬兰赫尔辛基
+  type_hint: term
+  hint_by:
+  - 引号内术语
+  segments:
+  - c26.s11.p18
+  lines:
+  - 378
+  sample_sentence: 1958）都设计了不同风格的海报，从威玛斯的立体派作品到萨霍勒、洪格尔和弗斯特罗姆的海报作品都选用浓厚的色彩和无衬线字体。
+  mentions: 1
+  status: candidate
+  figures: []
+- name: 叙事体系
+  name_en: ''
+  names_in_text:
+  - 叙事体系
+  type_hint: term
+  hint_by:
+  - 词尾「体系」
+  segments:
+  - c26.s11.p14
+  lines:
+  - 363
+  sample_sentence: 丹麦的海报艺术家对新排版理念不感兴趣，取代了传统的绘制图像，大量采用漫画手法，而且受法国和德国海报艺术家影响。
+  mentions: 1
+  status: candidate
+  figures: []
+- name: 古尼拉·弗里克
+  name_en: Gunilla Frick
+  names_in_text:
+  - 古尼拉·弗里克
+  - Gunilla Frick
+  type_hint: person
+  hint_by:
+  - 中文名+括号英文名
+  segments:
+  - c26.s13.p02
+  lines:
+  - 393
+  sample_sentence: '《理想与现实：瑞典现代性1900—1960》（Utopia & Reality: Modernity in Sweden, 1900—1960）是纽约诗人研究中'
+  mentions: 1
+  status: candidate
+  figures: []
+- name: 古斯塔夫·哈赫勒
+  name_en: Nils-Gustav Hahl
+  names_in_text:
+  - 古斯塔夫·哈赫勒
+  - Nils-Gustav Hahl
+  type_hint: person
+  hint_by:
+  - 中文名+括号英文名+生卒年1904—1941
+  segments:
+  - c26.s10.p13
+  lines:
+  - 306
+  sample_sentence: 为了促进这一进程，奥托夫妇与享有大量木料收益的奥尔斯特罗姆（Ahlström）家族的梅尔·古利齐森（Maire Gullichsen, 1907—1990）、卡
+  mentions: 1
+  status: candidate
+  figures: []
+- name: 古斯塔夫斯贝里
+  name_en: Gustavsberg
+  names_in_text:
+  - 古斯塔夫斯贝里
+  - Gustavsberg
+  type_hint: term
+  hint_by:
+  - 中文名+括号英文名
+  segments:
+  - c26.s01.p06
+  lines:
+  - 17
+  sample_sentence: 1917年，瑞典手工艺与设计协会在斯德哥尔摩举办的当地的展览会中，发起了一场将良好的设计带给工人阶级的讨论。
+  mentions: 1
+  status: candidate
+  figures: []
+- name: 古斯塔夫斯贝里地区
+  name_en: ''
+  names_in_text:
+  - 古斯塔夫斯贝里地区
+  type_hint: place
+  hint_by:
+  - 地名后缀「地区」
+  segments:
+  - c26.s01.p27
+  lines:
+  - 101
+  sample_sentence: 建筑师冈纳·阿斯普朗德设计了其主体结构，包括玻璃墙壁、屋顶花园和平坦的展览大厅。
+  mentions: 1
+  status: candidate
+  figures: []
+- name: 司福尔·比特森
+  name_en: ''
+  names_in_text:
+  - 司福尔·比特森
+  type_hint: work
+  hint_by:
+  - 图版图26.19
+  segments: []
+  lines:
+  - 371
+  sample_sentence: 司福尔·比特森，《神秘女人》，海报，1929 年。丹麦设计博物馆 © DACS 2014。
+  mentions: 1
+  status: candidate
+  figures:
+  - 图26.19
+- name: 吉斯兰·伍兹
+  name_en: Ghislaine Woods
+  names_in_text:
+  - 吉斯兰·伍兹
+  - Ghislaine Woods
+  type_hint: person
+  hint_by:
+  - 中文名+括号英文名
+  segments:
+  - c26.s13.p01
+  lines:
+  - 391
+  sample_sentence: 这一阶段关于斯堪的纳维亚设计的早期调查包括大卫·麦克法登（David McFadden）主编的《斯堪的纳维亚现代设计1880—1980》（Scandinavia
+  mentions: 1
+  status: candidate
+  figures: []
+- name: 同时期
+  name_en: ''
+  names_in_text:
+  - 同时期
+  type_hint: term
+  hint_by:
+  - 词尾「时期」
+  segments:
+  - c26.s06.p04
+  lines:
+  - 192
+  sample_sentence: 在陶瓷方面，诺拉·古尔布兰森（Nora Gulbrandsen, 1894—1978）被挪威应用艺术协会推荐给波斯格伦德瓷器厂（Porsgrund），在1928
+  mentions: 1
+  status: candidate
+  figures: []
+- name: 呼应同时期
+  name_en: ''
+  names_in_text:
+  - 呼应同时期
+  type_hint: term
+  hint_by:
+  - 词尾「时期」
+  segments:
+  - c26.s11.p17
+  lines:
+  - 376
+  sample_sentence: 在20世纪30年代，现代设计在芬兰广告业选择性萌芽。
+  mentions: 1
+  status: candidate
+  figures: []
+- name: 哈德兰玻璃厂
+  name_en: Hadeland
+  names_in_text:
+  - 哈德兰玻璃厂
+  - Hadeland
+  type_hint: term
+  hint_by:
+  - 中文名+括号英文名
+  segments:
+  - c26.s06.p04
+  lines:
+  - 192
+  sample_sentence: 在陶瓷方面，诺拉·古尔布兰森（Nora Gulbrandsen, 1894—1978）被挪威应用艺术协会推荐给波斯格伦德瓷器厂（Porsgrund），在1928
+  mentions: 1
+  status: candidate
+  figures: []
+- name: 哈拉尔德·尼尔森
+  name_en: Harald Nielsen
+  names_in_text:
+  - 哈拉尔德·尼尔森
+  - Harald Nielsen
+  type_hint: person
+  hint_by:
+  - 中文名+括号英文名+生卒年1892—1977
+  segments:
+  - c26.s03.p10
+  lines:
+  - 152
+  sample_sentence: 乔治·詹森凭借其设计的产品在一战前取得的成功（见第17章）加之约翰·罗德和其他设计师的不懈努力确保了詹森公司在整个战争期间的成功。
+  mentions: 1
+  status: candidate
+  figures: []
+- name: 哈泽斯莱乌织布厂
+  name_en: Haderslev Klaedefabrik
+  names_in_text:
+  - 哈泽斯莱乌织布厂
+  - Haderslev Klaedefabrik
+  type_hint: person
+  hint_by:
+  - 中文名+括号英文名
+  segments:
+  - c26.s05.p03
+  lines:
+  - 182
+  sample_sentence: 部分原因是德绍承诺出售自己的网织物，面料设计师玛丽·古德梅·莱斯（Marie Gudme Leth, 1910—1997）成立了自己的纺织品车间——丹麦花布印刷
+  mentions: 1
+  status: candidate
+  figures: []
+- name: 商奥列佛
+  name_en: Orrefors
+  names_in_text:
+  - 商奥列佛
+  - Orrefors
+  type_hint: term
+  hint_by:
+  - 中文名+括号英文名
+  segments:
+  - c26.s01.p06
+  lines:
+  - 17
+  sample_sentence: 1917年，瑞典手工艺与设计协会在斯德哥尔摩举办的当地的展览会中，发起了一场将良好的设计带给工人阶级的讨论。
+  mentions: 1
+  status: candidate
+  figures: []
+- name: 商提达霍姆
+  name_en: Tidaholms Bruk
+  names_in_text:
+  - 商提达霍姆
+  - Tidaholms Bruk
+  type_hint: person
+  hint_by:
+  - 中文名+括号英文名
+  segments:
+  - c26.s01.p14
+  lines:
+  - 40
+  sample_sentence: 在巴黎展览会后的几年，瑞典手工艺与设计协会施压让企业雇佣艺术家和建筑师来进行设 计。
+  mentions: 1
+  status: candidate
+  figures: []
+- name: 喷枪技术
+  name_en: ''
+  names_in_text:
+  - 喷枪技术
+  type_hint: procedure
+  hint_by:
+  - 词尾「技术」
+  segments:
+  - c26.s11.p08
+  lines:
+  - 337
+  sample_sentence: 在上世界20年代期间，瑞典广告艺术家仍然注重绘画和插图，仍然大量受法国海报艺术家和德国海报主义（Sachplakat）的影响。
+  mentions: 1
+  status: candidate
+  figures: []
+- name: 因格哈特
+  name_en: Knud V. Engelhardt
+  names_in_text:
+  - 因格哈特
+  - Knud V. Engelhardt
+  type_hint: person
+  hint_by:
+  - 中文名+括号英文名+生卒年1882—1931
+  segments:
+  - c26.s11.p11
+  lines:
+  - 350
+  sample_sentence: 业艺术传统，可追溯到建筑师和艺术家托瓦德·宾斯保尔（Torvald Bindesbøll, 1846—1908）在1904年为丹麦大型啤酒厂嘉士伯（Carlsb
+  mentions: 1
+  status: candidate
+  figures: []
+- name: 国家工业
+  name_en: ''
+  names_in_text:
+  - 国家工业
+  type_hint: procedure
+  hint_by:
+  - 词尾「工业」
+  segments:
+  - c26.s08.p02
+  lines:
+  - 211
+  sample_sentence: 1871年，教育家卡尔·古斯塔夫·耶斯特兰达（Carl Gustaf Estlander, 1834—1910）建立了一所新的艺术和工艺品学校，为其工作在芬兰手
+  mentions: 1
+  status: candidate
+  figures: []
+- name: 圣杯
+  name_en: ''
+  names_in_text:
+  - 圣杯
+  type_hint: term
+  hint_by:
+  - 引号内术语
+  segments:
+  - c26.s01.p09
+  lines:
+  - 23
+  sample_sentence: 相对于古斯塔夫斯贝里陶瓷厂把重点放在针对工人阶级而进行的陶瓷设计上，奥列佛玻璃厂在1916年聘请了西蒙·戈特（Simon Gate, 1883—1945），在1
+  mentions: 1
+  status: candidate
+  figures: []
+- name: 埃列尔·萨里勒
+  name_en: Eliel Saarinen
+  names_in_text:
+  - 埃列尔·萨里勒
+  - Eliel Saarinen
+  type_hint: person
+  hint_by:
+  - 中文名+括号英文名
+  segments:
+  - c26.s09.p12
+  lines:
+  - 256
+  sample_sentence: 因芬兰拥有大片的森林，故家具生产成为其主要的行业。
+  mentions: 1
+  status: candidate
+  figures: []
+- name: 埃尔·利西茨基
+  name_en: El Lissitzky
+  names_in_text:
+  - 埃尔·利西茨基
+  - El Lissitzky
+  type_hint: person
+  hint_by:
+  - 中文名+括号英文名
+  segments:
+  - c26.s10.p17
+  lines:
+  - 319
+  sample_sentence: 采用阿尔瓦的设计，但二人还是为创作室内用品和展品而继续合作。
+  mentions: 1
+  status: candidate
+  figures: []
+- name: 埃尔默·马斯·奥尔
+  name_en: ''
+  names_in_text:
+  - 埃尔默·马斯·奥尔
+  type_hint: work
+  hint_by:
+  - 图版图26.03
+  segments: []
+  lines:
+  - 56
+  sample_sentence: 埃尔默·马斯·奥尔，沃尔沃 ÖV4，1927 年。
+  mentions: 1
+  status: candidate
+  figures:
+  - 图26.03
+- name: 基勒兰德
+  name_en: Thor B. Kielland
+  names_in_text:
+  - 基勒兰德
+  - Thor B. Kielland
+  type_hint: person
+  hint_by:
+  - 中文名+括号英文名+生卒年1894—1963
+  segments:
+  - c26.s06.p02
+  lines:
+  - 188
+  sample_sentence: 通过展览、出版物和与工业并行等手段，挪威工艺和设计协会成为战争期间设计辩论的重要论坛。
+  mentions: 1
+  status: candidate
+  figures: []
+- name: 塔伊托·奥伊公司
+  name_en: Taito Oy
+  names_in_text:
+  - 塔伊托·奥伊公司
+  - Taito Oy
+  type_hint: person
+  hint_by:
+  - 中文名+括号英文名
+  segments:
+  - c26.s09.p01
+  lines:
+  - 223
+  sample_sentence: 芬兰三大玻璃工厂分别为：最古老的建于1881年的伊塔拉玻璃厂（Iittala），成立于1889年的卡尔胡拉玻璃厂以及建立于1910年的德利玛基厂（Riihimä
+  mentions: 1
+  status: candidate
+  figures: []
+- name: 塔托公司
+  name_en: Taitoin
+  names_in_text:
+  - 塔托公司
+  - Taitoin
+  type_hint: term
+  hint_by:
+  - 中文名+括号英文名
+  segments:
+  - c26.s09.p11
+  lines:
+  - 254
+  sample_sentence: 金属制品也从工艺品发展成为工业化生产的组件。
+  mentions: 1
+  status: candidate
+  figures: []
+- name: 夏洛特
+  name_en: Charlotte
+  names_in_text:
+  - 夏洛特
+  - Charlotte
+  type_hint: term
+  hint_by:
+  - 中文名+括号英文名
+  segments:
+  - c26.s13.p01
+  lines:
+  - 391
+  sample_sentence: 这一阶段关于斯堪的纳维亚设计的早期调查包括大卫·麦克法登（David McFadden）主编的《斯堪的纳维亚现代设计1880—1980》（Scandinavia
+  mentions: 1
+  status: candidate
+  figures: []
+- name: 夏洛特·帕卢丹
+  name_en: Charlotte Paludan
+  names_in_text:
+  - 夏洛特·帕卢丹
+  - Charlotte Paludan
+  type_hint: person
+  hint_by:
+  - 中文名+括号英文名
+  segments:
+  - c26.s13.p03
+  lines:
+  - 395
+  sample_sentence: '丹麦现代设计取自展览目录《丹麦设计1910—1945：装饰艺术与功能主义建筑》（Dansk Design 1910—1945: Art deco & funkt'
+  mentions: 1
+  status: candidate
+  figures: []
+- name: 多路德维希·霍尔温
+  name_en: Ludwig Hohlwein
+  names_in_text:
+  - 多路德维希·霍尔温
+  - Ludwig Hohlwein
+  type_hint: person
+  hint_by:
+  - 中文名+括号英文名
+  segments:
+  - c26.s11.p03
+  lines:
+  - 327
+  sample_sentence: 在瑞典，从1910到1920年，艺术广告获得更多认可。
+  mentions: 1
+  status: candidate
+  figures: []
+- name: 大部分设计工业
+  name_en: ''
+  names_in_text:
+  - 大部分设计工业
+  type_hint: procedure
+  hint_by:
+  - 词尾「工业」
+  segments:
+  - c26.s01.p19
+  lines:
+  - 74
+  sample_sentence: 一些艺术家和建筑师都成功参与了一些工 业企业的生产制造，但是大部分设计工业产品的工程师都强调：北欧国家应该将那些设计家具、陶瓷、纺织品和其他家用物品的艺术家、工
+  mentions: 1
+  status: candidate
+  figures: []
+- name: 大黄蜂
+  name_en: ''
+  names_in_text:
+  - 大黄蜂
+  type_hint: term
+  hint_by:
+  - 引号内术语
+  segments:
+  - c26.s04.p03
+  lines:
+  - 170
+  sample_sentence: 费舍尔 & 尼尔森公司也生产了一款流行的摩托车，由佩德·A. 菲斯克设计的尼巴斯（Nimbus）。
+  mentions: 1
+  status: candidate
+  figures: []
+- name: 奥塔瓦
+  name_en: Otava
+  names_in_text:
+  - 奥塔瓦
+  - Otava
+  type_hint: term
+  hint_by:
+  - 中文名+括号英文名
+  segments:
+  - c26.s11.p16
+  lines:
+  - 374
+  sample_sentence: 一个早期芬兰本地的广告和广告海报设计公司“三”（De Tre）成立于1913年左右，创始人有托伊沃·维克斯特（Toivo Vikstedt, 1891—1930
+  mentions: 1
+  status: candidate
+  figures: []
+- name: 奥尔加·奥索尔
+  name_en: Olga Osol
+  names_in_text:
+  - 奥尔加·奥索尔
+  - Olga Osol
+  type_hint: person
+  hint_by:
+  - 中文名+括号英文名+生卒年1905—1994
+  segments:
+  - c26.s09.p07
+  lines:
+  - 238
+  sample_sentence: 阿拉伯公司于19世纪90年代开始聘请艺术家为其设计陶瓷制品。
+  mentions: 1
+  status: candidate
+  figures: []
+- name: 奥托·布鲁诺
+  name_en: Arttu Brummer
+  names_in_text:
+  - 奥托·布鲁诺
+  - Arttu Brummer
+  type_hint: person
+  hint_by:
+  - 中文名+括号英文名+生卒年1891—1951
+  segments:
+  - c26.s08.p04
+  lines:
+  - 215
+  sample_sentence: 奥托·布鲁诺（Arttu Brummer, 1891—1951）是芬兰最强有力的工艺品生产提倡者，同时也是阿多诺的合作伙伴。
+  mentions: 1
+  status: candidate
+  figures: []
+- name: 奥拉夫·克罗恩
+  name_en: Olaf Krohn
+  names_in_text:
+  - 奥拉夫·克罗恩
+  - Olaf Krohn
+  type_hint: person
+  hint_by:
+  - 中文名+括号英文名+生卒年1863—1933
+  segments:
+  - c26.s11.p15
+  lines:
+  - 365
+  sample_sentence: 在挪威，司福尔·比特森（Sverre Pettersen, 1884—1959）是一个装饰艺术家，也是一个有影响力的书籍设计师。
+  mentions: 1
+  status: candidate
+  figures: []
+- name: 如托内
+  name_en: Thonet
+  names_in_text:
+  - 如托内
+  - Thonet
+  type_hint: term
+  hint_by:
+  - 中文名+括号英文名
+  segments:
+  - c26.s10.p03
+  lines:
+  - 272
+  sample_sentence: 在结核病疗养院拜米欧（Paimio, 1929—1933）和维普瑞·莱布瑞（Viipuri Library, 1930—1935）之前的建筑委托中，阿尔瓦都选择
+  mentions: 1
+  status: candidate
+  figures: []
+- name: 学生奥莱·万斯特
+  name_en: Ole Wanscher
+  names_in_text:
+  - 学生奥莱·万斯特
+  - Ole Wanscher
+  type_hint: person
+  hint_by:
+  - 中文名+括号英文名+生卒年1903—1985
+  segments:
+  - c26.s03.p05
+  lines:
+  - 126
+  sample_sentence: 克林特为当代丹麦家具业做出巨大贡献，这不仅体现在他自己的设计上，同时也体现在他对自己的助手和学生所产生的影响上，而这些助手和学生各自都成长为杰出的设计师。
+  mentions: 1
+  status: candidate
+  figures: []
+- name: 学生玛雅·海金海默
+  name_en: Maija Heikinheimo
+  names_in_text:
+  - 学生玛雅·海金海默
+  - Maija Heikinheimo
+  type_hint: person
+  hint_by:
+  - 中文名+括号英文名+生卒年1908—1963
+  segments:
+  - c26.s09.p14
+  lines:
+  - 260
+  sample_sentence: 恩格博姆和另一韦斯特的学生玛雅·海金海默（Maija Heikinheimo, 1908—1963）同时为阿斯克家具公司（Asko）工作。
+  mentions: 1
+  status: candidate
+  figures: []
+- name: 安德斯·贝克曼
+  name_en: Anders Beckman
+  names_in_text:
+  - 安德斯·贝克曼
+  - Anders Beckman
+  type_hint: person
+  hint_by:
+  - 中文名+括号英文名+生卒年1907—1967
+  segments:
+  - c26.s11.p08
+  lines:
+  - 337
+  sample_sentence: 在上世界20年代期间，瑞典广告艺术家仍然注重绘画和插图，仍然大量受法国海报艺术家和德国海报主义（Sachplakat）的影响。
+  mentions: 1
+  status: candidate
+  figures:
+  - 图26.17
+- name: 安德森公司
+  name_en: David-Andersen
+  names_in_text:
+  - 安德森公司
+  - David-Andersen
+  type_hint: person
+  hint_by:
+  - 中文名+括号英文名
+  segments:
+  - c26.s06.p04
+  lines:
+  - 192
+  sample_sentence: 在陶瓷方面，诺拉·古尔布兰森（Nora Gulbrandsen, 1894—1978）被挪威应用艺术协会推荐给波斯格伦德瓷器厂（Porsgrund），在1928
+  mentions: 1
+  status: candidate
+  figures: []
+- name: 家卡尔·古斯塔夫·耶斯特兰达
+  name_en: Carl Gustaf Estlander
+  names_in_text:
+  - 家卡尔·古斯塔夫·耶斯特兰达
+  - Carl Gustaf Estlander
+  type_hint: person
+  hint_by:
+  - 中文名+括号英文名+生卒年1834—1910
+  segments:
+  - c26.s08.p02
+  lines:
+  - 211
+  sample_sentence: 1871年，教育家卡尔·古斯塔夫·耶斯特兰达（Carl Gustaf Estlander, 1834—1910）建立了一所新的艺术和工艺品学校，为其工作在芬兰手
+  mentions: 1
+  status: candidate
+  figures: []
+- name: 家庭展览
+  name_en: ''
+  names_in_text:
+  - 家庭展览
+  type_hint: term
+  hint_by:
+  - 引号内术语
+  segments:
+  - c26.s01.p12
+  lines:
+  - 36
+  sample_sentence: 奥列佛工厂由戈特和哈尔德设计的玻璃器具大受欢迎，在1925年法国国际艺术和装饰博览会上获得一枚金牌。
+  mentions: 1
+  status: candidate
+  figures: []
+- name: 容器
+  name_en: ''
+  names_in_text:
+  - 容器
+  type_hint: term
+  hint_by:
+  - 引号内术语
+  segments:
+  - c26.s09.p03
+  lines:
+  - 227
+  sample_sentence: 在洪格尔加入卡尔胡拉同一年，玻璃厂举办了另一场比赛，这恰恰成为功能主义对芬兰玻璃行业的第一个影响。
+  mentions: 1
+  status: candidate
+  figures: []
+- name: 尔曼·彼得森
+  name_en: Gunnar Biilman Petersen
+  names_in_text:
+  - 尔曼·彼得森
+  - Gunnar Biilman Petersen
+  type_hint: person
+  hint_by:
+  - 中文名+括号英文名+生卒年1897—1968
+  segments:
+  - c26.s11.p12
+  lines:
+  - 359
+  sample_sentence: 冈纳尔·比尔曼·彼得森（Gunnar Biilman Petersen, 1897—1968）曾在因格哈特工作室工作过一段时间，故因格哈特的多面倾向性在其作品中
+  mentions: 1
+  status: candidate
+  figures: []
+- name: 尔玛利·塔皮瓦拉
+  name_en: Ilmari Tapiovaara
+  names_in_text:
+  - 尔玛利·塔皮瓦拉
+  - Ilmari Tapiovaara
+  type_hint: person
+  hint_by:
+  - 中文名+括号英文名+生卒年1914—1999
+  segments:
+  - c26.s09.p15
+  lines:
+  - 262
+  sample_sentence: 阿斯克家具有限公司是芬兰第一家大规模生产家具的工厂。
+  mentions: 1
+  status: candidate
+  figures: []
+- name: 尼娜·斯特茨勒·莱维恩
+  name_en: Nina Stritzler Levine
+  names_in_text:
+  - 尼娜·斯特茨勒·莱维恩
+  - Nina Stritzler Levine
+  type_hint: person
+  hint_by:
+  - 中文名+括号英文名
+  segments:
+  - c26.s13.p04
+  lines:
+  - 397
+  sample_sentence: 对挪威工业设计最近学术研究的范例是谢提尔·法伦（Kjetil fallan）2007年的博士论文《现代转化：挪威工业设计文化的驯化，约1940—1970》（Mo
+  mentions: 1
+  status: candidate
+  figures: []
+- name: 尼尔森
+  name_en: H.M. Nielsen
+  names_in_text:
+  - 尼尔森
+  - H.M. Nielsen
+  type_hint: person
+  hint_by:
+  - 中文名+括号英文名+生卒年1870—1954
+  segments:
+  - c26.s04.p01
+  lines:
+  - 158
+  sample_sentence: 像在瑞典一样，丹麦的企业家、工程师和非正式的设计师都主要负责战争期间电子产品和交通运输系统的设计。
+  mentions: 1
+  status: candidate
+  figures: []
+- name: 尼巴斯
+  name_en: Nimbus
+  names_in_text:
+  - 尼巴斯
+  - Nimbus
+  type_hint: term
+  hint_by:
+  - 中文名+括号英文名
+  segments:
+  - c26.s04.p03
+  lines:
+  - 170
+  sample_sentence: 费舍尔 & 尼尔森公司也生产了一款流行的摩托车，由佩德·A. 菲斯克设计的尼巴斯（Nimbus）。
+  mentions: 1
+  status: candidate
+  figures: []
+- name: 工业文化
+  name_en: ''
+  names_in_text:
+  - 工业文化
+  type_hint: procedure
+  hint_by:
+  - 词尾「文化」
+  segments:
+  - c26.s13.p04
+  lines:
+  - 397
+  sample_sentence: 对挪威工业设计最近学术研究的范例是谢提尔·法伦（Kjetil fallan）2007年的博士论文《现代转化：挪威工业设计文化的驯化，约1940—1970》（Mo
+  mentions: 1
+  status: candidate
+  figures: []
+- name: 工程师兼设计师福克·曼纳斯特
+  name_en: Folke Mannerstedt
+  names_in_text:
+  - 工程师兼设计师福克·曼纳斯特
+  - Folke Mannerstedt
+  type_hint: person
+  hint_by:
+  - 中文名+括号英文名+生卒年1901—1987
+  segments:
+  - c26.s01.p23
+  lines:
+  - 93
+  sample_sentence: 在两次世界大战期间，瑞典的摩托车制造也非常活跃，其中大多摩托车都是由富世华公司制造的。
+  mentions: 1
+  status: candidate
+  figures: []
+- name: 工艺
+  name_en: ''
+  names_in_text:
+  - 工艺
+  type_hint: term
+  hint_by:
+  - 引号内术语
+  segments:
+  - c26.s09.p12
+  lines:
+  - 256
+  sample_sentence: 因芬兰拥有大片的森林，故家具生产成为其主要的行业。
+  mentions: 1
+  status: candidate
+  figures: []
+- name: 工艺品学校
+  name_en: Haandvaerkerskole
+  names_in_text:
+  - 工艺品学校
+  - Haandvaerkerskole
+  type_hint: term
+  hint_by:
+  - 中文名+括号英文名
+  segments:
+  - c26.s03.p01
+  lines:
+  - 118
+  sample_sentence: 在丹麦，工艺品与设计协会（Landsforeningen Dansk Kunsthaandvaerk）于1907年成立，但是不似其对瑞典产生的强烈影响，这个协会
+  mentions: 1
+  status: candidate
+  figures: []
+- name: 布·隆丁
+  name_en: Ib Lunding
+  names_in_text:
+  - 布·隆丁
+  - Ib Lunding
+  type_hint: person
+  hint_by:
+  - 中文名+括号英文名+生卒年1895—1983
+  segments:
+  - c26.s11.p11
+  lines:
+  - 350
+  sample_sentence: 业艺术传统，可追溯到建筑师和艺术家托瓦德·宾斯保尔（Torvald Bindesbøll, 1846—1908）在1904年为丹麦大型啤酒厂嘉士伯（Carlsb
+  mentions: 1
+  status: candidate
+  figures: []
+- name: 布拉格提卡
+  name_en: Praktika
+  names_in_text:
+  - 布拉格提卡
+  - Praktika
+  type_hint: term
+  hint_by:
+  - 中文名+括号英文名
+  segments:
+  - c26.s01.p27
+  lines:
+  - 101
+  sample_sentence: 建筑师冈纳·阿斯普朗德设计了其主体结构，包括玻璃墙壁、屋顶花园和平坦的展览大厅。
+  mentions: 1
+  status: candidate
+  figures: []
+- name: 布里塔·德鲁森
+  name_en: Brita Drewsen
+  names_in_text:
+  - 布里塔·德鲁森
+  - Brita Drewsen
+  type_hint: person
+  hint_by:
+  - 中文名+括号英文名+生卒年1887—1983
+  segments:
+  - c26.s05.p03
+  lines:
+  - 182
+  sample_sentence: 部分原因是德绍承诺出售自己的网织物，面料设计师玛丽·古德梅·莱斯（Marie Gudme Leth, 1910—1997）成立了自己的纺织品车间——丹麦花布印刷
+  mentions: 1
+  status: candidate
+  figures: []
+- name: 布鲁诺·塔克坎内
+  name_en: Bruno Tuukkanen
+  names_in_text:
+  - 布鲁诺·塔克坎内
+  - Bruno Tuukkanen
+  type_hint: person
+  hint_by:
+  - 中文名+括号英文名+生卒年1891—1979
+  segments:
+  - c26.s11.p16
+  lines:
+  - 374
+  sample_sentence: 一个早期芬兰本地的广告和广告海报设计公司“三”（De Tre）成立于1913年左右，创始人有托伊沃·维克斯特（Toivo Vikstedt, 1891—1930
+  mentions: 1
+  status: candidate
+  figures: []
+- name: 年乔治·卡沃丁
+  name_en: George Carwardine
+  names_in_text:
+  - 年乔治·卡沃丁
+  - George Carwardine
+  type_hint: person
+  hint_by:
+  - 中文名+括号英文名
+  segments:
+  - c26.s06.p06
+  lines:
+  - 203
+  sample_sentence: Luxo灯是当时的工业出口产品，由工程师兼照明设计师雅各布·雅各布森（Jacob Jacobsen, 1901—1996）根据1934年乔治·卡沃丁（Georg
+  mentions: 1
+  status: candidate
+  figures: []
+- name: 年代莫西·金斯伯格
+  name_en: Moisei Ginzburg
+  names_in_text:
+  - 年代莫西·金斯伯格
+  - Moisei Ginzburg
+  type_hint: person
+  hint_by:
+  - 中文名+括号英文名
+  segments:
+  - c26.s01.p30
+  lines:
+  - 110
+  sample_sentence: 对于像乌诺·阿伦这样信奉功能主义的设计师和建造师来说，功能主义哲学体现了其构建进步性社会环境的愿望，以满足每个人的需求。
+  mentions: 1
+  status: candidate
+  figures: []
+- name: 年公司聘请库尔特·耶克霍姆
+  name_en: Kurt Ekholm
+  names_in_text:
+  - 年公司聘请库尔特·耶克霍姆
+  - Kurt Ekholm
+  type_hint: person
+  hint_by:
+  - 中文名+括号英文名+生卒年1907—1975
+  segments:
+  - c26.s09.p08
+  lines:
+  - 240
+  sample_sentence: 到20世纪30年代，阿拉伯公司正在生产多达3万种不同的产品，这促使其需要提高生产效率。
+  mentions: 1
+  status: candidate
+  figures: []
+- name: 年加盟艺术公司
+  name_en: Arte
+  names_in_text:
+  - 年加盟艺术公司
+  - Arte
+  type_hint: term
+  hint_by:
+  - 中文名+括号英文名
+  segments:
+  - c26.s09.p14
+  lines:
+  - 260
+  sample_sentence: 恩格博姆和另一韦斯特的学生玛雅·海金海默（Maija Heikinheimo, 1908—1963）同时为阿斯克家具公司（Asko）工作。
+  mentions: 1
+  status: candidate
+  figures: []
+- name: 建立合作协会登·普尔莫特
+  name_en: Den Permanente
+  names_in_text:
+  - 建立合作协会登·普尔莫特
+  - Den Permanente
+  type_hint: person
+  hint_by:
+  - 中文名+括号英文名
+  segments:
+  - c26.s05.p01
+  lines:
+  - 178
+  sample_sentence: 除了设计餐具外，卡耶·博乔森也致力于建立合作协会登·普尔莫特（Den Permanente），该协会位于哥本哈根，拥有大规模的展览厅，在那里设计师可以展示并售卖
+  mentions: 1
+  status: candidate
+  figures: []
+- name: 建筑师哈拉尔德·阿尔斯
+  name_en: Harald Aars
+  names_in_text:
+  - 建筑师哈拉尔德·阿尔斯
+  - Harald Aars
+  type_hint: person
+  hint_by:
+  - 中文名+括号英文名+生卒年1875—1945
+  segments:
+  - c26.s06.p02
+  lines:
+  - 188
+  sample_sentence: 通过展览、出版物和与工业并行等手段，挪威工艺和设计协会成为战争期间设计辩论的重要论坛。
+  mentions: 1
+  status: candidate
+  figures: []
+- name: 建筑师斯特恩·埃勒·阿斯穆森
+  name_en: Steen Eiler Rasmussen
+  names_in_text:
+  - 建筑师斯特恩·埃勒·阿斯穆森
+  - Steen Eiler Rasmussen
+  type_hint: person
+  hint_by:
+  - 中文名+括号英文名+生卒年1898—1990
+  segments:
+  - c26.s11.p13
+  lines:
+  - 361
+  sample_sentence: 在书籍设计师中，凯·弗里斯·莫勒（Kai Friis Møller, 1888—1960）偏爱传统经典书籍印刷方法，反对大规模量产书籍。
+  mentions: 1
+  status: candidate
+  figures: []
+- name: 建筑师约瑟夫·弗兰克
+  name_en: Josef Frank
+  names_in_text:
+  - 建筑师约瑟夫·弗兰克
+  - Josef Frank
+  type_hint: person
+  hint_by:
+  - 中文名+括号英文名+生卒年1885—1967
+  segments:
+  - c26.s01.p18
+  lines:
+  - 72
+  sample_sentence: 艾斯特里德·埃里克森（Estrid Ericson, 1894—1981）于1924成立了一家名为“瑞典锡”（Svenskt Tenn）的室内设计公司，这家公司
+  mentions: 1
+  status: candidate
+  figures: []
+- name: 弗雷德里克·维尔哈根
+  name_en: Frederik Wildhagen
+  names_in_text:
+  - 弗雷德里克·维尔哈根
+  - Frederik Wildhagen
+  type_hint: person
+  hint_by:
+  - 中文名+括号英文名
+  segments:
+  - c26.s13.p04
+  lines:
+  - 397
+  sample_sentence: 对挪威工业设计最近学术研究的范例是谢提尔·法伦（Kjetil fallan）2007年的博士论文《现代转化：挪威工业设计文化的驯化，约1940—1970》（Mo
+  mentions: 1
+  status: candidate
+  figures: []
+- name: 当时一大技术
+  name_en: ''
+  names_in_text:
+  - 当时一大技术
+  type_hint: procedure
+  hint_by:
+  - 词尾「技术」
+  segments:
+  - c26.s04.p02
+  lines:
+  - 168
+  sample_sentence: Nilfsk 真空吸尘器是第一款此类便携式吸尘器，其名字来源于公司创始人。
+  mentions: 1
+  status: candidate
+  figures: []
+- name: 彼得·菲尔
+  name_en: Peter Fiell
+  names_in_text:
+  - 彼得·菲尔
+  - Peter Fiell
+  type_hint: person
+  hint_by:
+  - 中文名+括号英文名
+  segments:
+  - c26.s13.p01
+  lines:
+  - 391
+  sample_sentence: 这一阶段关于斯堪的纳维亚设计的早期调查包括大卫·麦克法登（David McFadden）主编的《斯堪的纳维亚现代设计1880—1980》（Scandinavia
+  mentions: 1
+  status: candidate
+  figures: []
+- name: 德国海报主义
+  name_en: Sachplakat
+  names_in_text:
+  - 德国海报主义
+  - Sachplakat
+  type_hint: term
+  hint_by:
+  - 中文名+括号英文名
+  segments:
+  - c26.s11.p08
+  lines:
+  - 337
+  sample_sentence: 在上世界20年代期间，瑞典广告艺术家仍然注重绘画和插图，仍然大量受法国海报艺术家和德国海报主义（Sachplakat）的影响。
+  mentions: 1
+  status: candidate
+  figures: []
+- name: 总理佩尔·阿尔宾·汉森
+  name_en: Per Albin Hansson
+  names_in_text:
+  - 总理佩尔·阿尔宾·汉森
+  - Per Albin Hansson
+  type_hint: person
+  hint_by:
+  - 中文名+括号英文名
+  segments:
+  - c26.s01.p02
+  lines:
+  - 9
+  sample_sentence: 虽然北欧诸国政治局势有所不同，但在两次世界大战期间都拥有相对自由的政府。
+  mentions: 1
+  status: candidate
+  figures: []
+- name: 战后返回中心工业
+  name_en: ''
+  names_in_text:
+  - 战后返回中心工业
+  type_hint: procedure
+  hint_by:
+  - 词尾「工业」
+  segments:
+  - c26.s09.p13
+  lines:
+  - 258
+  sample_sentence: 斯多克曼百货公司的设计室以一家以斯德哥尔摩的百货商店诺迪斯科·科帕尼特（Nordisk Kompaniet）的设计室为模型而建立。
+  mentions: 1
+  status: candidate
+  figures: []
+- name: 手工业
+  name_en: ''
+  names_in_text:
+  - 手工业
+  type_hint: procedure
+  hint_by:
+  - 词尾「工业」
+  segments:
+  - c26.s05.p01
+  lines:
+  - 178
+  sample_sentence: 除了设计餐具外，卡耶·博乔森也致力于建立合作协会登·普尔莫特（Den Permanente），该协会位于哥本哈根，拥有大规模的展览厅，在那里设计师可以展示并售卖
+  mentions: 1
+  status: candidate
+  figures: []
+- name: 托伊沃·维克斯特
+  name_en: Toivo Vikstedt
+  names_in_text:
+  - 托伊沃·维克斯特
+  - Toivo Vikstedt
+  type_hint: person
+  hint_by:
+  - 中文名+括号英文名+生卒年1891—1930
+  segments:
+  - c26.s11.p16
+  lines:
+  - 374
+  sample_sentence: 一个早期芬兰本地的广告和广告海报设计公司“三”（De Tre）成立于1913年左右，创始人有托伊沃·维克斯特（Toivo Vikstedt, 1891—1930
+  mentions: 1
+  status: candidate
+  figures: []
+- name: 托尼·玛纳
+  name_en: Toini Muona
+  names_in_text:
+  - 托尼·玛纳
+  - Toini Muona
+  type_hint: person
+  hint_by:
+  - 中文名+括号英文名+生卒年1904—1987
+  segments:
+  - c26.s09.p08
+  lines:
+  - 240
+  sample_sentence: 到20世纪30年代，阿拉伯公司正在生产多达3万种不同的产品，这促使其需要提高生产效率。
+  mentions: 1
+  status: candidate
+  figures: []
+- name: 托瓦德·宾斯保尔
+  name_en: ''
+  names_in_text:
+  - 托瓦德·宾斯保尔
+  type_hint: work
+  hint_by:
+  - 图版图26.18
+  segments: []
+  lines:
+  - 356
+  sample_sentence: 托瓦德·宾斯保尔，嘉士伯啤酒标志，1904 年。嘉士伯档案。
+  mentions: 1
+  status: candidate
+  figures:
+  - 图26.18
+- name: 托皮·维克斯特
+  name_en: ''
+  names_in_text:
+  - 托皮·维克斯特
+  type_hint: work
+  hint_by:
+  - 图版图26.20
+  segments: []
+  lines:
+  - 384
+  sample_sentence: 托皮·维克斯特，《上帝来了》，封面，1929 年。芬兰国家图书馆。
+  mentions: 1
+  status: candidate
+  figures:
+  - 图26.20
+- name: 托马斯·卡林
+  name_en: Tomas Kellein
+  names_in_text:
+  - 托马斯·卡林
+  - Tomas Kellein
+  type_hint: person
+  hint_by:
+  - 中文名+括号英文名
+  segments:
+  - c26.s13.p04
+  lines:
+  - 397
+  sample_sentence: 对挪威工业设计最近学术研究的范例是谢提尔·法伦（Kjetil fallan）2007年的博士论文《现代转化：挪威工业设计文化的驯化，约1940—1970》（Mo
+  mentions: 1
+  status: candidate
+  figures: []
+- name: 批评家艾瑞克·韦特格伦
+  name_en: Erik Wettergren
+  names_in_text:
+  - 批评家艾瑞克·韦特格伦
+  - Erik Wettergren
+  type_hint: person
+  hint_by:
+  - 中文名+括号英文名+生卒年1883—1961
+  segments:
+  - c26.s01.p04
+  lines:
+  - 13
+  sample_sentence: 在瑞典，德意志制造联盟（the Deutscher Werkbund）对瑞典手工艺与设计协会（Svenska Slojdföreningen）的重新定位产生了显
+  mentions: 1
+  status: candidate
+  figures: []
+- name: 报使人回想起瑞士赫伯特·马特
+  name_en: Herbert Matter
+  names_in_text:
+  - 报使人回想起瑞士赫伯特·马特
+  - Herbert Matter
+  type_hint: person
+  hint_by:
+  - 中文名+括号英文名
+  segments:
+  - c26.s11.p08
+  lines:
+  - 337
+  sample_sentence: 在上世界20年代期间，瑞典广告艺术家仍然注重绘画和插图，仍然大量受法国海报艺术家和德国海报主义（Sachplakat）的影响。
+  mentions: 1
+  status: candidate
+  figures: []
+- name: 拉斯金
+  name_en: Ruskin
+  names_in_text:
+  - 拉斯金
+  - Ruskin
+  type_hint: term
+  hint_by:
+  - 中文名+括号英文名
+  segments:
+  - c26.s08.p03
+  lines:
+  - 213
+  sample_sentence: 由于芬兰此时农业占主导地位而工业欠发达，拉斯金（Ruskin）和莫里斯（Morris）的艺术和工艺品价值占重要地位。
+  mentions: 1
+  status: candidate
+  figures: []
+- name: 挪威工业
+  name_en: ''
+  names_in_text:
+  - 挪威工业
+  type_hint: procedure
+  hint_by:
+  - 词尾「工业」
+  segments:
+  - c26.s13.p04
+  lines:
+  - 397
+  sample_sentence: 对挪威工业设计最近学术研究的范例是谢提尔·法伦（Kjetil fallan）2007年的博士论文《现代转化：挪威工业设计文化的驯化，约1940—1970》（Mo
+  mentions: 1
+  status: candidate
+  figures: []
+- name: 挪威工业设计文化
+  name_en: ''
+  names_in_text:
+  - 挪威工业设计文化
+  type_hint: procedure
+  hint_by:
+  - 词尾「文化」
+  segments:
+  - c26.s13.p04
+  lines:
+  - 397
+  sample_sentence: 对挪威工业设计最近学术研究的范例是谢提尔·法伦（Kjetil fallan）2007年的博士论文《现代转化：挪威工业设计文化的驯化，约1940—1970》（Mo
+  mentions: 1
+  status: candidate
+  figures: []
+- name: 接受
+  name_en: ''
+  names_in_text:
+  - 接受
+  type_hint: term
+  hint_by:
+  - 引号内术语
+  segments:
+  - c26.s01.p29
+  lines:
+  - 108
+  sample_sentence: 作为1931年展览的后续升温，五位建筑师——乌诺·阿伦、冈纳·阿斯普朗德、沃尔特·甘（Wolter Gahn, 1890—1985）、斯文·马克利乌斯（Sven
+  mentions: 1
+  status: candidate
+  figures: []
+- name: 摄影壁画科隆印刷展
+  name_en: Pressa in Cologne
+  names_in_text:
+  - 摄影壁画科隆印刷展
+  - Pressa in Cologne
+  type_hint: term
+  hint_by:
+  - 中文名+括号英文名
+  segments:
+  - c26.s10.p17
+  lines:
+  - 319
+  sample_sentence: 采用阿尔瓦的设计，但二人还是为创作室内用品和展品而继续合作。
+  mentions: 1
+  status: candidate
+  figures: []
+- name: 摩根斯·库奇
+  name_en: Mogens Koch
+  names_in_text:
+  - 摩根斯·库奇
+  - Mogens Koch
+  type_hint: person
+  hint_by:
+  - 中文名+括号英文名+生卒年1898—1992
+  segments:
+  - c26.s03.p05
+  lines:
+  - 126
+  sample_sentence: 克林特为当代丹麦家具业做出巨大贡献，这不仅体现在他自己的设计上，同时也体现在他对自己的助手和学生所产生的影响上，而这些助手和学生各自都成长为杰出的设计师。
+  mentions: 1
+  status: candidate
+  figures: []
+- name: 支持工业
+  name_en: ''
+  names_in_text:
+  - 支持工业
+  type_hint: procedure
+  hint_by:
+  - 词尾「工业」
+  segments:
+  - c26.s01.p05
+  lines:
+  - 15
+  sample_sentence: 格雷格尔·波尔森于1919年出版的重要的著作《更多美好的日用物品》（Vackrare vardagsvara），形成了一个要为大众提供外表有 吸引力的物品的强大
+  mentions: 1
+  status: candidate
+  figures: []
+- name: 斯文·马克利乌斯
+  name_en: Sven Markelius
+  names_in_text:
+  - 斯文·马克利乌斯
+  - Sven Markelius
+  type_hint: person
+  hint_by:
+  - 中文名+括号英文名+生卒年1889—1972
+  segments:
+  - c26.s01.p29
+  lines:
+  - 108
+  sample_sentence: 作为1931年展览的后续升温，五位建筑师——乌诺·阿伦、冈纳·阿斯普朗德、沃尔特·甘（Wolter Gahn, 1890—1985）、斯文·马克利乌斯（Sven
+  mentions: 1
+  status: candidate
+  figures: []
+- name: 斯文德·艾瑞克·莫勒
+  name_en: Svend Erik Moller
+  names_in_text:
+  - 斯文德·艾瑞克·莫勒
+  - Svend Erik Moller
+  type_hint: person
+  hint_by:
+  - 中文名+括号英文名
+  segments:
+  - c26.s13.p03
+  lines:
+  - 395
+  sample_sentence: '丹麦现代设计取自展览目录《丹麦设计1910—1945：装饰艺术与功能主义建筑》（Dansk Design 1910—1945: Art deco & funkt'
+  mentions: 1
+  status: candidate
+  figures: []
+- name: 斯温·博拉西
+  name_en: Sven Brasch
+  names_in_text:
+  - 斯温·博拉西
+  - Sven Brasch
+  type_hint: person
+  hint_by:
+  - 中文名+括号英文名+生卒年1886—1970
+  segments:
+  - c26.s11.p14
+  lines:
+  - 363
+  sample_sentence: 丹麦的海报艺术家对新排版理念不感兴趣，取代了传统的绘制图像，大量采用漫画手法，而且受法国和德国海报艺术家影响。
+  mentions: 1
+  status: candidate
+  figures: []
+- name: 斯维·格兰伦德
+  name_en: Svea Granlund
+  names_in_text:
+  - 斯维·格兰伦德
+  - Svea Granlund
+  type_hint: person
+  hint_by:
+  - 中文名+括号英文名+生卒年1901—1986
+  segments:
+  - c26.s09.p07
+  lines:
+  - 238
+  sample_sentence: 阿拉伯公司于19世纪90年代开始聘请艺术家为其设计陶瓷制品。
+  mentions: 1
+  status: candidate
+  figures: []
+- name: 斯蒂恩·埃勒斯
+  name_en: Steen Ejlers
+  names_in_text:
+  - 斯蒂恩·埃勒斯
+  - Steen Ejlers
+  type_hint: person
+  hint_by:
+  - 中文名+括号英文名
+  segments:
+  - c26.s13.p03
+  lines:
+  - 395
+  sample_sentence: '丹麦现代设计取自展览目录《丹麦设计1910—1945：装饰艺术与功能主义建筑》（Dansk Design 1910—1945: Art deco & funkt'
+  mentions: 1
+  status: candidate
+  figures: []
+- name: 新家
+  name_en: ''
+  names_in_text:
+  - 新家
+  type_hint: term
+  hint_by:
+  - 引号内术语
+  segments:
+  - c26.s06.p02
+  lines:
+  - 188
+  sample_sentence: 通过展览、出版物和与工业并行等手段，挪威工艺和设计协会成为战争期间设计辩论的重要论坛。
+  mentions: 1
+  status: candidate
+  figures: []
+- name: 新文化
+  name_en: ''
+  names_in_text:
+  - 新文化
+  type_hint: procedure
+  hint_by:
+  - 词尾「文化」
+  segments:
+  - c26.s01.p29
+  lines:
+  - 108
+  sample_sentence: 作为1931年展览的后续升温，五位建筑师——乌诺·阿伦、冈纳·阿斯普朗德、沃尔特·甘（Wolter Gahn, 1890—1985）、斯文·马克利乌斯（Sven
+  mentions: 1
+  status: candidate
+  figures: []
+- name: 新法兰克福计划
+  name_en: Neue Frankfurt
+  names_in_text:
+  - 新法兰克福计划
+  - Neue Frankfurt
+  type_hint: person
+  hint_by:
+  - 中文名+括号英文名
+  segments:
+  - c26.s03.p07
+  lines:
+  - 138
+  sample_sentence: 1926年，波尔·亨明森（Poul Henningsen, 1894—1967）和一群同行建筑师发起了一个激进 的呼吁，要求一种新的社会设计方法。
+  mentions: 1
+  status: candidate
+  figures: []
+- name: 新精神亭子
+  name_en: Pavillon de l'Esprit Nouveau
+  names_in_text:
+  - 新精神亭子
+  - Pavillon de l'Esprit Nouveau
+  type_hint: person
+  hint_by:
+  - 中文名+括号英文名
+  segments:
+  - c26.s01.p13
+  lines:
+  - 38
+  sample_sentence: 波尔森是一个实用主义者，提议瑞典政府的意图是基于传统展现国际形象，但是事实上他如乌诺·阿伦（Uno Åhrén, 1897—199）同样模仿了勒·柯布西耶设计的
+  mentions: 1
+  status: candidate
+  figures: []
+- name: 早期调查包括大卫·麦克法登
+  name_en: David McFadden
+  names_in_text:
+  - 早期调查包括大卫·麦克法登
+  - David McFadden
+  type_hint: person
+  hint_by:
+  - 中文名+括号英文名
+  segments:
+  - c26.s13.p01
+  lines:
+  - 391
+  sample_sentence: 这一阶段关于斯堪的纳维亚设计的早期调查包括大卫·麦克法登（David McFadden）主编的《斯堪的纳维亚现代设计1880—1980》（Scandinavia
+  mentions: 1
+  status: candidate
+  figures: []
+- name: 显示工业
+  name_en: ''
+  names_in_text:
+  - 显示工业
+  type_hint: procedure
+  hint_by:
+  - 词尾「工业」
+  segments:
+  - c26.s05.p03
+  lines:
+  - 182
+  sample_sentence: 部分原因是德绍承诺出售自己的网织物，面料设计师玛丽·古德梅·莱斯（Marie Gudme Leth, 1910—1997）成立了自己的纺织品车间——丹麦花布印刷
+  mentions: 1
+  status: candidate
+  figures: []
+- name: 木匠布鲁诺·马森
+  name_en: Bruno Mathsson
+  names_in_text:
+  - 木匠布鲁诺·马森
+  - Bruno Mathsson
+  type_hint: person
+  hint_by:
+  - 中文名+括号英文名+生卒年1907—1988
+  segments:
+  - c26.s01.p28
+  lines:
+  - 103
+  sample_sentence: 及木匠布鲁诺·马森（Bruno Mathsson, 1907—1988）创作的 Eva 椅，其中 Eva 椅由弯曲的压层木和网状的织物制作而成。
+  mentions: 1
+  status: candidate
+  figures: []
+- name: 术协会推荐给波斯格伦德瓷器厂
+  name_en: Porsgrund
+  names_in_text:
+  - 术协会推荐给波斯格伦德瓷器厂
+  - Porsgrund
+  type_hint: term
+  hint_by:
+  - 中文名+括号英文名
+  segments:
+  - c26.s06.p04
+  lines:
+  - 192
+  sample_sentence: 在陶瓷方面，诺拉·古尔布兰森（Nora Gulbrandsen, 1894—1978）被挪威应用艺术协会推荐给波斯格伦德瓷器厂（Porsgrund），在1928
+  mentions: 1
+  status: candidate
+  figures: []
+- name: 朱利尔贝格
+  name_en: Friedl Holzer-Kjellberg
+  names_in_text:
+  - 朱利尔贝格
+  - Friedl Holzer-Kjellberg
+  type_hint: person
+  hint_by:
+  - 中文名+括号英文名+生卒年1905—1993
+  segments:
+  - c26.s09.p07
+  lines:
+  - 238
+  sample_sentence: 阿拉伯公司于19世纪90年代开始聘请艺术家为其设计陶瓷制品。
+  mentions: 1
+  status: candidate
+  figures: []
+- name: 机会促进工业
+  name_en: ''
+  names_in_text:
+  - 机会促进工业
+  type_hint: procedure
+  hint_by:
+  - 词尾「工业」
+  segments:
+  - c26.s01.p01
+  lines:
+  - 7
+  sample_sentence: 一战爆发时，瑞典、丹麦和挪威宣布中立，而曾作为俄罗斯一部分的芬兰，在1917年俄国革命中也获得了独立。
+  mentions: 1
+  status: candidate
+  figures: []
+- name: 杰德·哈森非格
+  name_en: Gerd Hassenpfug
+  names_in_text:
+  - 杰德·哈森非格
+  - Gerd Hassenpfug
+  type_hint: person
+  hint_by:
+  - 中文名+括号英文名
+  segments:
+  - c26.s03.p05
+  lines:
+  - 126
+  sample_sentence: 克林特为当代丹麦家具业做出巨大贡献，这不仅体现在他自己的设计上，同时也体现在他对自己的助手和学生所产生的影响上，而这些助手和学生各自都成长为杰出的设计师。
+  mentions: 1
+  status: candidate
+  figures: []
+- name: 构成
+  name_en: ''
+  names_in_text:
+  - 构成
+  type_hint: term
+  hint_by:
+  - 引号内术语
+  segments:
+  - c26.s09.p12
+  lines:
+  - 256
+  sample_sentence: 因芬兰拥有大片的森林，故家具生产成为其主要的行业。
+  mentions: 1
+  status: candidate
+  figures: []
+- name: 格丽泰·嘉宝
+  name_en: Greta Garbo
+  names_in_text:
+  - 格丽泰·嘉宝
+  - Greta Garbo
+  type_hint: person
+  hint_by:
+  - 中文名+括号英文名
+  segments:
+  - c26.s11.p14
+  lines:
+  - 363
+  sample_sentence: 丹麦的海报艺术家对新排版理念不感兴趣，取代了传统的绘制图像，大量采用漫画手法，而且受法国和德国海报艺术家影响。
+  mentions: 1
+  status: candidate
+  figures: []
+- name: 格伦·洪格尔
+  name_en: Goran Hongell
+  names_in_text:
+  - 格伦·洪格尔
+  - Goran Hongell
+  type_hint: person
+  hint_by:
+  - 中文名+括号英文名+生卒年1902—1973
+  segments:
+  - c26.s09.p02
+  lines:
+  - 225
+  sample_sentence: 与雇佣设计师相反，三家企业在20世纪20年代晚期同时开始组织设计竞赛以发掘新的产品设计。
+  mentions: 1
+  status: candidate
+  figures: []
+- name: 格利塔·利萨·亚德霍姆·斯内尔曼
+  name_en: ''
+  names_in_text:
+  - 格利塔·利萨·亚德霍姆·斯内尔曼
+  type_hint: work
+  hint_by:
+  - 图版图26.13
+  segments: []
+  lines:
+  - 248
+  sample_sentence: 格利塔·利萨·亚德霍姆·斯内尔曼，阿拉伯公司，咖啡餐具，1930 年。
+  mentions: 1
+  status: candidate
+  figures:
+  - 图26.13
+- name: 梅尔·古利齐森
+  name_en: Maire Gullichsen
+  names_in_text:
+  - 梅尔·古利齐森
+  - Maire Gullichsen
+  type_hint: person
+  hint_by:
+  - 中文名+括号英文名+生卒年1907—1990
+  segments:
+  - c26.s10.p13
+  lines:
+  - 306
+  sample_sentence: 为了促进这一进程，奥托夫妇与享有大量木料收益的奥尔斯特罗姆（Ahlström）家族的梅尔·古利齐森（Maire Gullichsen, 1907—1990）、卡
+  mentions: 1
+  status: candidate
+  figures: []
+- name: 楼出自建筑师西格德·弗罗斯特
+  name_en: Sigurd Frosterus
+  names_in_text:
+  - 楼出自建筑师西格德·弗罗斯特
+  - Sigurd Frosterus
+  type_hint: person
+  hint_by:
+  - 中文名+括号英文名+生卒年1876—1956
+  segments:
+  - c26.s09.p12
+  lines:
+  - 256
+  sample_sentence: 因芬兰拥有大片的森林，故家具生产成为其主要的行业。
+  mentions: 1
+  status: candidate
+  figures: []
+- name: 汉斯·奥尔
+  name_en: Hans Aall
+  names_in_text:
+  - 汉斯·奥尔
+  - Hans Aall
+  type_hint: person
+  hint_by:
+  - 中文名+括号英文名+生卒年1869—1946
+  segments:
+  - c26.s06.p02
+  lines:
+  - 188
+  sample_sentence: 通过展览、出版物和与工业并行等手段，挪威工艺和设计协会成为战争期间设计辩论的重要论坛。
+  mentions: 1
+  status: candidate
+  figures: []
+- name: 沃尔特·甘
+  name_en: Wolter Gahn
+  names_in_text:
+  - 沃尔特·甘
+  - Wolter Gahn
+  type_hint: person
+  hint_by:
+  - 中文名+括号英文名+生卒年1890—1985
+  segments:
+  - c26.s01.p29
+  lines:
+  - 108
+  sample_sentence: 作为1931年展览的后续升温，五位建筑师——乌诺·阿伦、冈纳·阿斯普朗德、沃尔特·甘（Wolter Gahn, 1890—1985）、斯文·马克利乌斯（Sven
+  mentions: 1
+  status: candidate
+  figures: []
+- name: 沃纳·韦斯特
+  name_en: Werner West
+  names_in_text:
+  - 沃纳·韦斯特
+  - Werner West
+  type_hint: person
+  hint_by:
+  - 中文名+括号英文名+生卒年1890—1959
+  segments:
+  - c26.s09.p12
+  lines:
+  - 256
+  sample_sentence: 因芬兰拥有大片的森林，故家具生产成为其主要的行业。
+  mentions: 1
+  status: candidate
+  figures: []
+- name: 波尔·亨明森
+  name_en: Poul Henningsen
+  names_in_text:
+  - 波尔·亨明森
+  - Poul Henningsen
+  type_hint: person
+  hint_by:
+  - 中文名+括号英文名+生卒年1894—1967
+  segments:
+  - c26.s03.p07
+  lines:
+  - 138
+  sample_sentence: 1926年，波尔·亨明森（Poul Henningsen, 1894—1967）和一群同行建筑师发起了一个激进 的呼吁，要求一种新的社会设计方法。
+  mentions: 1
+  status: candidate
+  figures:
+  - 图26.09
+- name: 波曼公司
+  name_en: Boman
+  names_in_text:
+  - 波曼公司
+  - Boman
+  type_hint: term
+  hint_by:
+  - 中文名+括号英文名
+  segments:
+  - c26.s09.p11
+  lines:
+  - 254
+  sample_sentence: 金属制品也从工艺品发展成为工业化生产的组件。
+  mentions: 1
+  status: candidate
+  figures: []
+- name: 泰拉·伦德格伦
+  name_en: Tyra Lundgren
+  names_in_text:
+  - 泰拉·伦德格伦
+  - Tyra Lundgren
+  type_hint: person
+  hint_by:
+  - 中文名+括号英文名+生卒年1897—1979
+  segments:
+  - c26.s09.p07
+  lines:
+  - 238
+  sample_sentence: 阿拉伯公司于19世纪90年代开始聘请艺术家为其设计陶瓷制品。
+  mentions: 1
+  status: candidate
+  figures: []
+- name: 浓厚娜塔莉·科雷布斯
+  name_en: Natalie Krebs
+  names_in_text:
+  - 浓厚娜塔莉·科雷布斯
+  - Natalie Krebs
+  type_hint: person
+  hint_by:
+  - 中文名+括号英文名+生卒年1895—1978
+  segments:
+  - c26.s05.p02
+  lines:
+  - 180
+  sample_sentence: 在零售商店开始阶段，德绍强烈地推荐瑞典商品，包括斯德哥尔摩展览会上的一些小型展品，但是在1935年开始推广丹麦商品时，他在自己的工作室里举办了一个家具、地毯和室
+  mentions: 1
+  status: candidate
+  figures: []
+- name: 海博格
+  name_en: Heiberg
+  names_in_text:
+  - 海博格
+  - Heiberg
+  type_hint: term
+  hint_by:
+  - 中文名+括号英文名
+  segments:
+  - c26.s01.p15
+  lines:
+  - 50
+  sample_sentence: 另一位挪威的艺术家兼画家，让·海尔伯格（1884—1976），为听筒电话创造了一个成功的设计，此设计被瑞典的爱立信电话公司所采纳。
+  mentions: 1
+  status: candidate
+  figures: []
+- name: 深受路西恩·伯恩哈德
+  name_en: Lucian Bernhard
+  names_in_text:
+  - 深受路西恩·伯恩哈德
+  - Lucian Bernhard
+  type_hint: person
+  hint_by:
+  - 中文名+括号英文名
+  segments:
+  - c26.s11.p14
+  lines:
+  - 363
+  sample_sentence: 丹麦的海报艺术家对新排版理念不感兴趣，取代了传统的绘制图像，大量采用漫画手法，而且受法国和德国海报艺术家影响。
+  mentions: 1
+  status: candidate
+  figures: []
+- name: 火炉管
+  name_en: ''
+  names_in_text:
+  - 火炉管
+  type_hint: term
+  hint_by:
+  - 引号内术语
+  segments:
+  - c26.s04.p03
+  lines:
+  - 170
+  sample_sentence: 费舍尔 & 尼尔森公司也生产了一款流行的摩托车，由佩德·A. 菲斯克设计的尼巴斯（Nimbus）。
+  mentions: 1
+  status: candidate
+  figures: []
+- name: 爱德华·哈尔德
+  name_en: Edward Hald
+  names_in_text:
+  - 爱德华·哈尔德
+  - Edward Hald
+  type_hint: person
+  hint_by:
+  - 中文名+括号英文名+生卒年1883—1980
+  segments:
+  - c26.s01.p09
+  lines:
+  - 23
+  sample_sentence: 相对于古斯塔夫斯贝里陶瓷厂把重点放在针对工人阶级而进行的陶瓷设计上，奥列佛玻璃厂在1916年聘请了西蒙·戈特（Simon Gate, 1883—1945），在1
+  mentions: 1
+  status: candidate
+  figures: []
+- name: 特别偏爱马塞尔·布鲁尔
+  name_en: Marcel Breuer
+  names_in_text:
+  - 特别偏爱马塞尔·布鲁尔
+  - Marcel Breuer
+  type_hint: person
+  hint_by:
+  - 中文名+括号英文名
+  segments:
+  - c26.s10.p03
+  lines:
+  - 272
+  sample_sentence: 在结核病疗养院拜米欧（Paimio, 1929—1933）和维普瑞·莱布瑞（Viipuri Library, 1930—1935）之前的建筑委托中，阿尔瓦都选择
+  mentions: 1
+  status: candidate
+  figures: []
+- name: 玛丽安·加维尔
+  name_en: Marianne Strengell
+  names_in_text:
+  - 玛丽安·加维尔
+  - Marianne Strengell
+  type_hint: person
+  hint_by:
+  - 中文名+括号英文名+生卒年1909—1988
+  segments:
+  - c26.s05.p02
+  lines:
+  - 180
+  sample_sentence: 在零售商店开始阶段，德绍强烈地推荐瑞典商品，包括斯德哥尔摩展览会上的一些小型展品，但是在1935年开始推广丹麦商品时，他在自己的工作室里举办了一个家具、地毯和室
+  mentions: 1
+  status: candidate
+  figures: []
+- name: 玛丽安娜·艾娃
+  name_en: Marianne Aav
+  names_in_text:
+  - 玛丽安娜·艾娃
+  - Marianne Aav
+  type_hint: person
+  hint_by:
+  - 中文名+括号英文名
+  segments:
+  - c26.s13.p04
+  lines:
+  - 397
+  sample_sentence: 对挪威工业设计最近学术研究的范例是谢提尔·法伦（Kjetil fallan）2007年的博士论文《现代转化：挪威工业设计文化的驯化，约1940—1970》（Mo
+  mentions: 1
+  status: candidate
+  figures: []
+- name: 现代工业
+  name_en: ''
+  names_in_text:
+  - 现代工业
+  type_hint: procedure
+  hint_by:
+  - 词尾「工业」
+  segments:
+  - c26.s03.p07
+  lines:
+  - 138
+  sample_sentence: 1926年，波尔·亨明森（Poul Henningsen, 1894—1967）和一群同行建筑师发起了一个激进 的呼吁，要求一种新的社会设计方法。
+  mentions: 1
+  status: candidate
+  figures: []
+- name: 现代艺术文化
+  name_en: ''
+  names_in_text:
+  - 现代艺术文化
+  type_hint: procedure
+  hint_by:
+  - 词尾「文化」
+  segments:
+  - c26.s10.p13
+  lines:
+  - 306
+  sample_sentence: 为了促进这一进程，奥托夫妇与享有大量木料收益的奥尔斯特罗姆（Ahlström）家族的梅尔·古利齐森（Maire Gullichsen, 1907—1990）、卡
+  mentions: 1
+  status: candidate
+  figures: []
+- name: 玻璃丝绸
+  name_en: Silko
+  names_in_text:
+  - 玻璃丝绸
+  - Silko
+  type_hint: term
+  hint_by:
+  - 中文名+括号英文名
+  segments:
+  - c26.s09.p04
+  lines:
+  - 229
+  sample_sentence: 阿尔托的波纹系列的盛行为其他朴素的功能主义器皿铺就了道路。
+  mentions: 1
+  status: candidate
+  figures: []
+- name: 瑞典工业
+  name_en: ''
+  names_in_text:
+  - 瑞典工业
+  type_hint: procedure
+  hint_by:
+  - 词尾「工业」
+  segments:
+  - c26.s01.p06
+  lines:
+  - 17
+  sample_sentence: 1917年，瑞典手工艺与设计协会在斯德哥尔摩举办的当地的展览会中，发起了一场将良好的设计带给工人阶级的讨论。
+  mentions: 1
+  status: candidate
+  figures: []
+- name: 瑞典恩典
+  name_en: ''
+  names_in_text:
+  - 瑞典恩典
+  type_hint: term
+  hint_by:
+  - 引号内术语
+  segments:
+  - c26.s10.p12
+  lines:
+  - 304
+  sample_sentence: 1933年，英国评论家莫顿·尚德（Morton Shand）在访问1930年的斯德哥尔摩展览后创造了持久主题“瑞典恩典”，并在伦敦百货公司Fortnum和Mas
+  mentions: 1
+  status: candidate
+  figures: []
+- name: 瑞典皇家技术
+  name_en: ''
+  names_in_text:
+  - 瑞典皇家技术
+  type_hint: procedure
+  hint_by:
+  - 词尾「技术」
+  segments:
+  - c26.s09.p08
+  lines:
+  - 240
+  sample_sentence: 到20世纪30年代，阿拉伯公司正在生产多达3万种不同的产品，这促使其需要提高生产效率。
+  mentions: 1
+  status: candidate
+  figures: []
+- name: 瑞典锡
+  name_en: ''
+  names_in_text:
+  - 瑞典锡
+  type_hint: term
+  hint_by:
+  - 引号内术语
+  segments:
+  - c26.s01.p18
+  lines:
+  - 72
+  sample_sentence: 艾斯特里德·埃里克森（Estrid Ericson, 1894—1981）于1924成立了一家名为“瑞典锡”（Svenskt Tenn）的室内设计公司，这家公司
+  mentions: 1
+  status: candidate
+  figures: []
+- name: 瑞尼亚·索米伦·科克伦
+  name_en: Renja SouminenKokkonen
+  names_in_text:
+  - 瑞尼亚·索米伦·科克伦
+  - Renja SouminenKokkonen
+  type_hint: person
+  hint_by:
+  - 中文名+括号英文名
+  segments:
+  - c26.s13.p04
+  lines:
+  - 397
+  sample_sentence: 对挪威工业设计最近学术研究的范例是谢提尔·法伦（Kjetil fallan）2007年的博士论文《现代转化：挪威工业设计文化的驯化，约1940—1970》（Mo
+  mentions: 1
+  status: candidate
+  figures: []
+- name: 瓦尔德玛尔·安德森
+  name_en: Valdemar Andersen
+  names_in_text:
+  - 瓦尔德玛尔·安德森
+  - Valdemar Andersen
+  type_hint: person
+  hint_by:
+  - 中文名+括号英文名+生卒年1875—1978
+  segments:
+  - c26.s11.p14
+  lines:
+  - 363
+  sample_sentence: 丹麦的海报艺术家对新排版理念不感兴趣，取代了传统的绘制图像，大量采用漫画手法，而且受法国和德国海报艺术家影响。
+  mentions: 1
+  status: candidate
+  figures: []
+- name: 瓦西里椅子
+  name_en: Wassily
+  names_in_text:
+  - 瓦西里椅子
+  - Wassily
+  type_hint: term
+  hint_by:
+  - 中文名+括号英文名
+  segments:
+  - c26.s10.p03
+  lines:
+  - 272
+  sample_sentence: 在结核病疗养院拜米欧（Paimio, 1929—1933）和维普瑞·莱布瑞（Viipuri Library, 1930—1935）之前的建筑委托中，阿尔瓦都选择
+  mentions: 1
+  status: candidate
+  figures: []
+- name: 甘尼尔·尼曼
+  name_en: Gunnel Nyman
+  names_in_text:
+  - 甘尼尔·尼曼
+  - Gunnel Nyman
+  type_hint: person
+  hint_by:
+  - 中文名+括号英文名+生卒年1909—1948
+  segments:
+  - c26.s09.p11
+  lines:
+  - 254
+  sample_sentence: 金属制品也从工艺品发展成为工业化生产的组件。
+  mentions: 1
+  status: candidate
+  figures: []
+- name: 生产商迈瑞维尔
+  name_en: Merivaara
+  names_in_text:
+  - 生产商迈瑞维尔
+  - Merivaara
+  type_hint: term
+  hint_by:
+  - 中文名+括号英文名
+  segments:
+  - c26.s09.p16
+  lines:
+  - 264
+  sample_sentence: 虽然中产阶级喜欢用木质家具装饰房子，但是在30年代钢管件还是在小范围得到生产，主要是在酒店、咖啡馆等这些公共场所。
+  mentions: 1
+  status: candidate
+  figures: []
+- name: 画家
+  name_en: ''
+  names_in_text:
+  - 画家
+  type_hint: term
+  hint_by:
+  - 引号内术语
+  segments:
+  - c26.s11.p11
+  lines:
+  - 350
+  sample_sentence: 业艺术传统，可追溯到建筑师和艺术家托瓦德·宾斯保尔（Torvald Bindesbøll, 1846—1908）在1904年为丹麦大型啤酒厂嘉士伯（Carlsb
+  mentions: 1
+  status: candidate
+  figures: []
+- name: 画家佩·拉森·克隆格
+  name_en: Per Lasson Krogh
+  names_in_text:
+  - 画家佩·拉森·克隆格
+  - Per Lasson Krogh
+  type_hint: person
+  hint_by:
+  - 中文名+括号英文名+生卒年1889—1965
+  segments:
+  - c26.s11.p15
+  lines:
+  - 365
+  sample_sentence: 在挪威，司福尔·比特森（Sverre Pettersen, 1884—1959）是一个装饰艺术家，也是一个有影响力的书籍设计师。
+  mentions: 1
+  status: candidate
+  figures: []
+- name: 百货商店诺迪斯科·科帕尼特
+  name_en: Nordisk Kompaniet
+  names_in_text:
+  - 百货商店诺迪斯科·科帕尼特
+  - Nordisk Kompaniet
+  type_hint: person
+  hint_by:
+  - 中文名+括号英文名
+  segments:
+  - c26.s09.p13
+  lines:
+  - 258
+  sample_sentence: 斯多克曼百货公司的设计室以一家以斯德哥尔摩的百货商店诺迪斯科·科帕尼特（Nordisk Kompaniet）的设计室为模型而建立。
+  mentions: 1
+  status: candidate
+  figures: []
+- name: 社会学家阿尔瓦·麦达尔
+  name_en: Alva Myrdal
+  names_in_text:
+  - 社会学家阿尔瓦·麦达尔
+  - Alva Myrdal
+  type_hint: person
+  hint_by:
+  - 中文名+括号英文名+生卒年1902—1986
+  segments:
+  - c26.s01.p30
+  lines:
+  - 110
+  sample_sentence: 对于像乌诺·阿伦这样信奉功能主义的设计师和建造师来说，功能主义哲学体现了其构建进步性社会环境的愿望，以满足每个人的需求。
+  mentions: 1
+  status: candidate
+  figures: []
+- name: 社会进步设计体系
+  name_en: ''
+  names_in_text:
+  - 社会进步设计体系
+  type_hint: term
+  hint_by:
+  - 词尾「体系」
+  segments:
+  - c26.s01.p31
+  lines:
+  - 112
+  sample_sentence: 1937年被瑞典合作联盟(瑞典合作批发协会)收购后，古斯塔夫斯贝里瓷器工厂开始显著关注社会需求。
+  mentions: 1
+  status: candidate
+  figures: []
+- name: 福瑞德瑞克·维德海根
+  name_en: Frederick Wildhagen
+  names_in_text:
+  - 福瑞德瑞克·维德海根
+  - Frederick Wildhagen
+  type_hint: person
+  hint_by:
+  - 中文名+括号英文名
+  segments:
+  - c26.s13.p01
+  lines:
+  - 391
+  sample_sentence: 这一阶段关于斯堪的纳维亚设计的早期调查包括大卫·麦克法登（David McFadden）主编的《斯堪的纳维亚现代设计1880—1980》（Scandinavia
+  mentions: 1
+  status: candidate
+  figures: []
+- name: 简·海博格和约翰·克利斯蒂安·布赫克利斯
+  name_en: ''
+  names_in_text:
+  - 简·海博格和约翰·克利斯蒂安·布赫克利斯
+  type_hint: work
+  hint_by:
+  - 图版图26.04
+  segments: []
+  lines:
+  - 64
+  sample_sentence: 简·海博格和约翰·克利斯蒂安·布赫克利斯，爱立信 DHB 1001 电话，1932 年。
+  mentions: 1
+  status: candidate
+  figures:
+  - 图26.04
+- name: 米克尔森
+  name_en: A.Michelsen
+  names_in_text:
+  - 米克尔森
+  - A.Michelsen
+  type_hint: term
+  hint_by:
+  - 中文名+括号英文名
+  segments:
+  - c26.s03.p09
+  lines:
+  - 150
+  sample_sentence: 1965），他作为1919到1927年出版的建筑类杂志《建筑》（Arkitekten）的作家，通过论战推动了现代设计的发展。
+  mentions: 1
+  status: candidate
+  figures: []
+- name: 米勒
+  name_en: William C. Miller
+  names_in_text:
+  - 米勒
+  - William C. Miller
+  type_hint: person
+  hint_by:
+  - 中文名+括号英文名
+  segments:
+  - c26.s13.p04
+  lines:
+  - 397
+  sample_sentence: 对挪威工业设计最近学术研究的范例是谢提尔·法伦（Kjetil fallan）2007年的博士论文《现代转化：挪威工业设计文化的驯化，约1940—1970》（Mo
+  mentions: 1
+  status: candidate
+  figures: []
+- name: 约瑟夫·霍夫曼
+  name_en: Josef Hofman
+  names_in_text:
+  - 约瑟夫·霍夫曼
+  - Josef Hofman
+  type_hint: person
+  hint_by:
+  - 中文名+括号英文名
+  segments:
+  - c26.s10.p05
+  lines:
+  - 284
+  sample_sentence: 维普瑞凳子是1931—1932年阿尔瓦和艾诺为拜米欧疗养院设计的全系列家具和装置的序曲。
+  mentions: 1
+  status: candidate
+  figures: []
+- name: 纪初国家浪漫时期
+  name_en: ''
+  names_in_text:
+  - 纪初国家浪漫时期
+  type_hint: term
+  hint_by:
+  - 词尾「时期」
+  segments:
+  - c26.s08.p01
+  lines:
+  - 209
+  sample_sentence: 芬兰是北欧最后一个获得独立的国家。
+  mentions: 1
+  status: candidate
+  figures: []
+- name: 纳吉
+  name_en: Moholy-Nagy
+  names_in_text:
+  - 纳吉
+  - Moholy-Nagy
+  type_hint: person
+  hint_by:
+  - 中文名+括号英文名
+  segments:
+  - c26.s11.p07
+  lines:
+  - 335
+  sample_sentence: 深受这次展览的影响，在他为北欧凹版印刷厂（Nordisk Rotogravyr）设计书籍时便采用了功能主义风格。
+  mentions: 1
+  status: candidate
+  figures: []
+- name: 组织如丹麦装饰艺术博物馆
+  name_en: Danske Kunstindustrimuseum
+  names_in_text:
+  - 组织如丹麦装饰艺术博物馆
+  - Danske Kunstindustrimuseum
+  type_hint: person
+  hint_by:
+  - 中文名+括号英文名
+  segments:
+  - c26.s03.p01
+  lines:
+  - 118
+  sample_sentence: 在丹麦，工艺品与设计协会（Landsforeningen Dansk Kunsthaandvaerk）于1907年成立，但是不似其对瑞典产生的强烈影响，这个协会
+  mentions: 1
+  status: candidate
+  figures: []
+- name: 结核病疗养院拜米欧
+  name_en: Paimio
+  names_in_text:
+  - 结核病疗养院拜米欧
+  - Paimio
+  type_hint: person
+  hint_by:
+  - 中文名+括号英文名+生卒年1929—1933
+  segments:
+  - c26.s10.p03
+  lines:
+  - 272
+  sample_sentence: 在结核病疗养院拜米欧（Paimio, 1929—1933）和维普瑞·莱布瑞（Viipuri Library, 1930—1935）之前的建筑委托中，阿尔瓦都选择
+  mentions: 1
+  status: candidate
+  figures: []
+- name: 维普瑞·莱布瑞
+  name_en: Viipuri Library
+  names_in_text:
+  - 维普瑞·莱布瑞
+  - Viipuri Library
+  type_hint: person
+  hint_by:
+  - 中文名+括号英文名+生卒年1930—1935
+  segments:
+  - c26.s10.p03
+  lines:
+  - 272
+  sample_sentence: 在结核病疗养院拜米欧（Paimio, 1929—1933）和维普瑞·莱布瑞（Viipuri Library, 1930—1935）之前的建筑委托中，阿尔瓦都选择
+  mentions: 1
+  status: candidate
+  figures: []
+- name: 美国工业
+  name_en: ''
+  names_in_text:
+  - 美国工业
+  type_hint: procedure
+  hint_by:
+  - 词尾「工业」
+  segments:
+  - c26.s01.p22
+  lines:
+  - 91
+  sample_sentence: 莱克斯委任美国工业设计师 Raymond Loewy 进行流线型风格产品的设计，因而产品销量猛增，特别是气缸真空吸尘器、地板打蜡机和程式化的 L3000 冰箱销
+  mentions: 1
+  status: candidate
+  figures: []
+- name: 而发展工业
+  name_en: ''
+  names_in_text:
+  - 而发展工业
+  type_hint: procedure
+  hint_by:
+  - 词尾「工业」
+  segments:
+  - c26.s10.p11
+  lines:
+  - 302
+  sample_sentence: 拜米欧委员会也很重要，因为奥托夫妇与其他主要的芬兰制造商合作，特别是阿拉伯公司工厂，它生产基于阿尔瓦设计的瓷盥洗盆，还有塔伊托·奥伊，其为疗养院生产多种阿尔瓦的
+  mentions: 1
+  status: candidate
+  figures: []
+- name: 联盟重要推动者赫蒙·穆特修斯
+  name_en: Hermann Muthesius
+  names_in_text:
+  - 联盟重要推动者赫蒙·穆特修斯
+  - Hermann Muthesius
+  type_hint: person
+  hint_by:
+  - 中文名+括号英文名
+  segments:
+  - c26.s01.p04
+  lines:
+  - 13
+  sample_sentence: 在瑞典，德意志制造联盟（the Deutscher Werkbund）对瑞典手工艺与设计协会（Svenska Slojdföreningen）的重新定位产生了显
+  mentions: 1
+  status: candidate
+  figures: []
+- name: 肖像画家埃尔默·马斯·奥尔
+  name_en: Helmer Mas Olle
+  names_in_text:
+  - 肖像画家埃尔默·马斯·奥尔
+  - Helmer Mas Olle
+  type_hint: person
+  hint_by:
+  - 中文名+括号英文名+生卒年1884—1969
+  segments:
+  - c26.s01.p14
+  lines:
+  - 40
+  sample_sentence: 在巴黎展览会后的几年，瑞典手工艺与设计协会施压让企业雇佣艺术家和建筑师来进行设 计。
+  mentions: 1
+  status: candidate
+  figures: []
+- name: 能主义建筑师埃斯基尔·森达尔
+  name_en: Eskil Sundahl
+  names_in_text:
+  - 能主义建筑师埃斯基尔·森达尔
+  - Eskil Sundahl
+  type_hint: person
+  hint_by:
+  - 中文名+括号英文名+生卒年1890—1974
+  segments:
+  - c26.s01.p14
+  lines:
+  - 40
+  sample_sentence: 在巴黎展览会后的几年，瑞典手工艺与设计协会施压让企业雇佣艺术家和建筑师来进行设 计。
+  mentions: 1
+  status: candidate
+  figures: []
+- name: 膝盖
+  name_en: ''
+  names_in_text:
+  - 膝盖
+  type_hint: term
+  hint_by:
+  - 引号内术语
+  segments:
+  - c26.s10.p07
+  lines:
+  - 288
+  sample_sentence: 他们开发的用于将桦木或其他木材弯曲成曲面形状的技术可能是他们对家具设计最重要的贡献。
+  mentions: 1
+  status: candidate
+  figures: []
+- name: 艺术史家格雷格尔·波尔森
+  name_en: Gregor Paulsson
+  names_in_text:
+  - 艺术史家格雷格尔·波尔森
+  - Gregor Paulsson
+  type_hint: person
+  hint_by:
+  - 中文名+括号英文名+生卒年1889—1977
+  segments:
+  - c26.s01.p04
+  lines:
+  - 13
+  sample_sentence: 在瑞典，德意志制造联盟（the Deutscher Werkbund）对瑞典手工艺与设计协会（Svenska Slojdföreningen）的重新定位产生了显
+  mentions: 1
+  status: candidate
+  figures: []
+- name: 艺术家协会
+  name_en: Brukskunstnerlaget
+  names_in_text:
+  - 艺术家协会
+  - Brukskunstnerlaget
+  type_hint: term
+  hint_by:
+  - 中文名+括号英文名
+  segments:
+  - c26.s06.p02
+  lines:
+  - 188
+  sample_sentence: 通过展览、出版物和与工业并行等手段，挪威工艺和设计协会成为战争期间设计辩论的重要论坛。
+  mentions: 1
+  status: candidate
+  figures: []
+- name: 艺术家如纳尔·威玛斯
+  name_en: EinariWehmas
+  names_in_text:
+  - 艺术家如纳尔·威玛斯
+  - EinariWehmas
+  type_hint: person
+  hint_by:
+  - 中文名+括号英文名+生卒年1898—1955
+  segments:
+  - c26.s11.p17
+  lines:
+  - 376
+  sample_sentence: 在20世纪30年代，现代设计在芬兰广告业选择性萌芽。
+  mentions: 1
+  status: candidate
+  figures: []
+- name: 艺术画廊现代画廊
+  name_en: Galerie Moderne
+  names_in_text:
+  - 艺术画廊现代画廊
+  - Galerie Moderne
+  type_hint: person
+  hint_by:
+  - 中文名+括号英文名
+  segments:
+  - c26.s11.p09
+  lines:
+  - 339
+  sample_sentence: 贝克曼在斯德哥尔摩经营一家小工作室， 他推动提高了瑞典广告艺术家的地位。
+  mentions: 1
+  status: candidate
+  figures: []
+- name: 艾斯特里德·埃里克森
+  name_en: Estrid Ericson
+  names_in_text:
+  - 艾斯特里德·埃里克森
+  - Estrid Ericson
+  type_hint: person
+  hint_by:
+  - 中文名+括号英文名+生卒年1894—1981
+  segments:
+  - c26.s01.p18
+  lines:
+  - 72
+  sample_sentence: 艾斯特里德·埃里克森（Estrid Ericson, 1894—1981）于1924成立了一家名为“瑞典锡”（Svenskt Tenn）的室内设计公司，这家公司
+  mentions: 1
+  status: candidate
+  figures: []
+- name: 艾斯罗姆
+  name_en: Eric O.W.Ehrstrom
+  names_in_text:
+  - 艾斯罗姆
+  - Eric O.W.Ehrstrom
+  type_hint: person
+  hint_by:
+  - 中文名+括号英文名+生卒年1881—1934
+  segments:
+  - c26.s09.p07
+  lines:
+  - 238
+  sample_sentence: 阿拉伯公司于19世纪90年代开始聘请艺术家为其设计陶瓷制品。
+  mentions: 1
+  status: candidate
+  figures: []
+- name: 艾瑞克·卡德伯格
+  name_en: EricGardberg
+  names_in_text:
+  - 艾瑞克·卡德伯格
+  - EricGardberg
+  type_hint: person
+  hint_by:
+  - 中文名+括号英文名
+  segments:
+  - c26.s11.p17
+  lines:
+  - 376
+  sample_sentence: 在20世纪30年代，现代设计在芬兰广告业选择性萌芽。
+  mentions: 1
+  status: candidate
+  figures: []
+- name: 艾瑞克·福斯贝格
+  name_en: Karl-Erik Forsberg
+  names_in_text:
+  - 艾瑞克·福斯贝格
+  - Karl-Erik Forsberg
+  type_hint: person
+  hint_by:
+  - 中文名+括号英文名+生卒年1914—1995
+  segments:
+  - c26.s11.p04
+  lines:
+  - 329
+  sample_sentence: 除了应用艺术，瑞典工艺品和设计学会也在努力提高图形艺术的质量，以符合格雷戈尔·保罗森的理念。
+  mentions: 1
+  status: candidate
+  figures: []
+- name: 艾瑞克·达尔
+  name_en: Erik Dal
+  names_in_text:
+  - 艾瑞克·达尔
+  - Erik Dal
+  type_hint: person
+  hint_by:
+  - 中文名+括号英文名
+  segments:
+  - c26.s13.p01
+  lines:
+  - 391
+  sample_sentence: 这一阶段关于斯堪的纳维亚设计的早期调查包括大卫·麦克法登（David McFadden）主编的《斯堪的纳维亚现代设计1880—1980》（Scandinavia
+  mentions: 1
+  status: candidate
+  figures: []
+- name: 英国评论家莫顿·尚德
+  name_en: Morton Shand
+  names_in_text:
+  - 英国评论家莫顿·尚德
+  - Morton Shand
+  type_hint: person
+  hint_by:
+  - 中文名+括号英文名
+  segments:
+  - c26.s10.p12
+  lines:
+  - 304
+  sample_sentence: 1933年，英国评论家莫顿·尚德（Morton Shand）在访问1930年的斯德哥尔摩展览后创造了持久主题“瑞典恩典”，并在伦敦百货公司Fortnum和Mas
+  mentions: 1
+  status: candidate
+  figures: []
+- name: 莫里斯
+  name_en: Morris
+  names_in_text:
+  - 莫里斯
+  - Morris
+  type_hint: term
+  hint_by:
+  - 中文名+括号英文名
+  segments:
+  - c26.s08.p03
+  lines:
+  - 213
+  sample_sentence: 由于芬兰此时农业占主导地位而工业欠发达，拉斯金（Ruskin）和莫里斯（Morris）的艺术和工艺品价值占重要地位。
+  mentions: 1
+  status: candidate
+  figures: []
+- name: 菲斯克
+  name_en: Peder A. Fisker
+  names_in_text:
+  - 菲斯克
+  - Peder A. Fisker
+  type_hint: person
+  hint_by:
+  - 中文名+括号英文名+生卒年1875—1975
+  segments:
+  - c26.s04.p01
+  lines:
+  - 158
+  sample_sentence: 像在瑞典一样，丹麦的企业家、工程师和非正式的设计师都主要负责战争期间电子产品和交通运输系统的设计。
+  mentions: 1
+  status: candidate
+  figures: []
+- name: 萨克斯博石器
+  name_en: Saxbo
+  names_in_text:
+  - 萨克斯博石器
+  - Saxbo
+  type_hint: term
+  hint_by:
+  - 中文名+括号英文名
+  segments:
+  - c26.s05.p02
+  lines:
+  - 180
+  sample_sentence: 在零售商店开始阶段，德绍强烈地推荐瑞典商品，包括斯德哥尔摩展览会上的一些小型展品，但是在1935年开始推广丹麦商品时，他在自己的工作室里举办了一个家具、地毯和室
+  mentions: 1
+  status: candidate
+  figures: []
+- name: 萨沃伊
+  name_en: ''
+  names_in_text:
+  - 萨沃伊
+  type_hint: term
+  hint_by:
+  - 引号内术语
+  segments:
+  - c26.s09.p05
+  lines:
+  - 231
+  sample_sentence: 1936年阿尔瓦·阿尔托凭借一个花瓶的设计赢得了另一个卡尔胡拉-伊塔拉竞赛，花瓶波形轮廓灵感来源于芬兰的海岸线形状。
+  mentions: 1
+  status: candidate
+  figures: []
+- name: 蒂姆·本顿
+  name_en: Tim Benton
+  names_in_text:
+  - 蒂姆·本顿
+  - Tim Benton
+  type_hint: person
+  hint_by:
+  - 中文名+括号英文名
+  segments:
+  - c26.s13.p01
+  lines:
+  - 391
+  sample_sentence: 这一阶段关于斯堪的纳维亚设计的早期调查包括大卫·麦克法登（David McFadden）主编的《斯堪的纳维亚现代设计1880—1980》（Scandinavia
+  mentions: 1
+  status: candidate
+  figures: []
+- name: 蓝白色
+  name_en: ''
+  names_in_text:
+  - 蓝白色
+  type_hint: term
+  hint_by:
+  - 引号内术语
+  segments:
+  - c26.s09.p09
+  lines:
+  - 242
+  sample_sentence: 第二年，阿拉伯公司推出了耶克霍姆的另一套简易系列餐具 AR，因其上有厚厚的蓝色釉带环绕每件作品，它也被称为“蓝白色”(Sinivalko)。
+  mentions: 1
+  status: candidate
+  figures: []
+- name: 蓝色百合
+  name_en: ''
+  names_in_text:
+  - 蓝色百合
+  type_hint: term
+  hint_by:
+  - 引号内术语
+  segments:
+  - c26.s01.p07
+  lines:
+  - 19
+  sample_sentence: 威廉·科格（Wilhelm Käge, 1889—1960），前海报设计师，1917年加入古斯塔夫斯贝里陶瓷厂，在这一年设计了平民价格的成套餐具，带三种不同类型
+  mentions: 1
+  status: candidate
+  figures: []
+- name: 虽然挪威工业
+  name_en: ''
+  names_in_text:
+  - 虽然挪威工业
+  type_hint: procedure
+  hint_by:
+  - 词尾「工业」
+  segments:
+  - c26.s01.p01
+  lines:
+  - 7
+  sample_sentence: 一战爆发时，瑞典、丹麦和挪威宣布中立，而曾作为俄罗斯一部分的芬兰，在1917年俄国革命中也获得了独立。
+  mentions: 1
+  status: candidate
+  figures: []
+- name: 装饰性
+  name_en: ''
+  names_in_text:
+  - 装饰性
+  type_hint: term
+  hint_by:
+  - 引号内术语
+  segments:
+  - c26.s01.p08
+  lines:
+  - 21
+  sample_sentence: 科格设计的成套餐具显示了手工艺和设计协会的重点是在那些经良好设计的廉价的物品上。
+  mentions: 1
+  status: candidate
+  figures: []
+- name: 装饰艺术家联合协会
+  name_en: Prydkunstnerlaget
+  names_in_text:
+  - 装饰艺术家联合协会
+  - Prydkunstnerlaget
+  type_hint: term
+  hint_by:
+  - 中文名+括号英文名
+  segments:
+  - c26.s06.p02
+  lines:
+  - 188
+  sample_sentence: 通过展览、出版物和与工业并行等手段，挪威工艺和设计协会成为战争期间设计辩论的重要论坛。
+  mentions: 1
+  status: candidate
+  figures: []
+- name: 西格德·莱韦伦兹
+  name_en: Sigurd Lewerentz
+  names_in_text:
+  - 西格德·莱韦伦兹
+  - Sigurd Lewerentz
+  type_hint: person
+  hint_by:
+  - 中文名+括号英文名+生卒年1885—1975
+  segments:
+  - c26.s01.p14
+  lines:
+  - 40
+  sample_sentence: 在巴黎展览会后的几年，瑞典手工艺与设计协会施压让企业雇佣艺术家和建筑师来进行设 计。
+  mentions: 1
+  status: candidate
+  figures: []
+- name: 西蒙·戈特
+  name_en: Simon Gate
+  names_in_text:
+  - 西蒙·戈特
+  - Simon Gate
+  type_hint: person
+  hint_by:
+  - 中文名+括号英文名+生卒年1883—1945
+  segments:
+  - c26.s01.p09
+  lines:
+  - 23
+  sample_sentence: 相对于古斯塔夫斯贝里陶瓷厂把重点放在针对工人阶级而进行的陶瓷设计上，奥列佛玻璃厂在1916年聘请了西蒙·戈特（Simon Gate, 1883—1945），在1
+  mentions: 1
+  status: candidate
+  figures:
+  - 图26.01
+- name: 詹森·邦
+  name_en: Jens Bang
+  names_in_text:
+  - 詹森·邦
+  - Jens Bang
+  type_hint: person
+  hint_by:
+  - 中文名+括号英文名+生卒年1890—1965
+  segments:
+  - c26.s03.p11
+  lines:
+  - 154
+  sample_sentence: 与尼尔森简易朴实风格的银制品相对应的是詹森·邦（Jens Bang, 1890—1965）于20世纪20年代为霍姆加德（Holmegaard）玻璃工厂设计的玻璃
+  mentions: 1
+  status: candidate
+  figures: []
+- name: 论文包括吉莉·安奈勒
+  name_en: Gillian Naylor
+  names_in_text:
+  - 论文包括吉莉·安奈勒
+  - Gillian Naylor
+  type_hint: person
+  hint_by:
+  - 中文名+括号英文名
+  segments:
+  - c26.s13.p02
+  lines:
+  - 393
+  sample_sentence: '《理想与现实：瑞典现代性1900—1960》（Utopia & Reality: Modernity in Sweden, 1900—1960）是纽约诗人研究中'
+  mentions: 1
+  status: candidate
+  figures: []
+- name: 设计师冈纳·阿斯普朗德
+  name_en: Gunar Asplund
+  names_in_text:
+  - 设计师冈纳·阿斯普朗德
+  - Gunar Asplund
+  type_hint: person
+  hint_by:
+  - 中文名+括号英文名+生卒年1885—1940
+  segments:
+  - c26.s01.p06
+  lines:
+  - 17
+  sample_sentence: 1917年，瑞典手工艺与设计协会在斯德哥尔摩举办的当地的展览会中，发起了一场将良好的设计带给工人阶级的讨论。
+  mentions: 1
+  status: candidate
+  figures: []
+- name: 设计师协会阿多诺
+  name_en: Ornamo
+  names_in_text:
+  - 设计师协会阿多诺
+  - Ornamo
+  type_hint: term
+  hint_by:
+  - 中文名+括号英文名
+  segments:
+  - c26.s08.p03
+  lines:
+  - 213
+  sample_sentence: 由于芬兰此时农业占主导地位而工业欠发达，拉斯金（Ruskin）和莫里斯（Morris）的艺术和工艺品价值占重要地位。
+  mentions: 1
+  status: candidate
+  figures: []
+- name: 设计师艾诺·阿尔托
+  name_en: Aino Aalto
+  names_in_text:
+  - 设计师艾诺·阿尔托
+  - Aino Aalto
+  type_hint: person
+  hint_by:
+  - 中文名+括号英文名+生卒年1894—1949
+  segments:
+  - c26.s09.p03
+  lines:
+  - 227
+  sample_sentence: 在洪格尔加入卡尔胡拉同一年，玻璃厂举办了另一场比赛，这恰恰成为功能主义对芬兰玻璃行业的第一个影响。
+  mentions: 1
+  status: candidate
+  figures: []
+- name: 设计者汉斯·泰格纳
+  name_en: Hans Tegner
+  names_in_text:
+  - 设计者汉斯·泰格纳
+  - Hans Tegner
+  type_hint: person
+  hint_by:
+  - 中文名+括号英文名+生卒年1853—1952
+  segments:
+  - c26.s03.p01
+  lines:
+  - 118
+  sample_sentence: 在丹麦，工艺品与设计协会（Landsforeningen Dansk Kunsthaandvaerk）于1907年成立，但是不似其对瑞典产生的强烈影响，这个协会
+  mentions: 1
+  status: candidate
+  figures: []
+- name: 说明性技术
+  name_en: ''
+  names_in_text:
+  - 说明性技术
+  type_hint: procedure
+  hint_by:
+  - 词尾「技术」
+  segments:
+  - c26.s11.p14
+  lines:
+  - 363
+  sample_sentence: 丹麦的海报艺术家对新排版理念不感兴趣，取代了传统的绘制图像，大量采用漫画手法，而且受法国和德国海报艺术家影响。
+  mentions: 1
+  status: candidate
+  figures: []
+- name: 诺拉·古尔布兰森
+  name_en: Nora Gulbrandsen
+  names_in_text:
+  - 诺拉·古尔布兰森
+  - Nora Gulbrandsen
+  type_hint: person
+  hint_by:
+  - 中文名+括号英文名+生卒年1894—1978
+  segments:
+  - c26.s06.p04
+  lines:
+  - 192
+  sample_sentence: 在陶瓷方面，诺拉·古尔布兰森（Nora Gulbrandsen, 1894—1978）被挪威应用艺术协会推荐给波斯格伦德瓷器厂（Porsgrund），在1928
+  mentions: 1
+  status: candidate
+  figures: []
+- name: 贝卡·戈魏玛
+  name_en: Pekka Korvenmaa
+  names_in_text:
+  - 贝卡·戈魏玛
+  - Pekka Korvenmaa
+  type_hint: person
+  hint_by:
+  - 中文名+括号英文名
+  segments:
+  - c26.s13.p04
+  lines:
+  - 397
+  sample_sentence: 对挪威工业设计最近学术研究的范例是谢提尔·法伦（Kjetil fallan）2007年的博士论文《现代转化：挪威工业设计文化的驯化，约1940—1970》（Mo
+  mentions: 1
+  status: candidate
+  figures: []
+- name: 贝尔林铸造厂
+  name_en: Berling
+  names_in_text:
+  - 贝尔林铸造厂
+  - Berling
+  type_hint: term
+  hint_by:
+  - 中文名+括号英文名
+  segments:
+  - c26.s11.p04
+  lines:
+  - 329
+  sample_sentence: 除了应用艺术，瑞典工艺品和设计学会也在努力提高图形艺术的质量，以符合格雷戈尔·保罗森的理念。
+  mentions: 1
+  status: candidate
+  figures: []
+- name: 贵族创造
+  name_en: ''
+  names_in_text:
+  - 贵族创造
+  type_hint: term
+  hint_by:
+  - 引号内术语
+  segments:
+  - c26.s10.p01
+  lines:
+  - 268
+  sample_sentence: 在一篇题名《殿堂或者狗窝》的论文中，奥托·布鲁诺指出阿尔瓦·奥托的家具产品并不能 满足普通民众的需要，称其为“贵族创造”。
+  mentions: 1
+  status: candidate
+  figures: []
+- name: 赛纳椅
+  name_en: Senna
+  names_in_text:
+  - 赛纳椅
+  - Senna
+  type_hint: term
+  hint_by:
+  - 中文名+括号英文名
+  segments:
+  - c26.s01.p12
+  lines:
+  - 36
+  sample_sentence: 奥列佛工厂由戈特和哈尔德设计的玻璃器具大受欢迎，在1925年法国国际艺术和装饰博览会上获得一枚金牌。
+  mentions: 1
+  status: candidate
+  figures: []
+- name: 赫尔辛基咖啡馆尼森
+  name_en: Nissen
+  names_in_text:
+  - 赫尔辛基咖啡馆尼森
+  - Nissen
+  type_hint: term
+  hint_by:
+  - 中文名+括号英文名
+  segments:
+  - c26.s09.p13
+  lines:
+  - 258
+  sample_sentence: 斯多克曼百货公司的设计室以一家以斯德哥尔摩的百货商店诺迪斯科·科帕尼特（Nordisk Kompaniet）的设计室为模型而建立。
+  mentions: 1
+  status: candidate
+  figures: []
+- name: 赫尔辛基酒店托尼
+  name_en: Torni
+  names_in_text:
+  - 赫尔辛基酒店托尼
+  - Torni
+  type_hint: term
+  hint_by:
+  - 中文名+括号英文名
+  segments:
+  - c26.s09.p13
+  lines:
+  - 258
+  sample_sentence: 斯多克曼百货公司的设计室以一家以斯德哥尔摩的百货商店诺迪斯科·科帕尼特（Nordisk Kompaniet）的设计室为模型而建立。
+  mentions: 1
+  status: candidate
+  figures: []
+- name: 路西恩·伯恩哈德
+  name_en: Lucian Bernhard
+  names_in_text:
+  - 路西恩·伯恩哈德
+  - Lucian Bernhard
+  type_hint: person
+  hint_by:
+  - 中文名+括号英文名
+  segments:
+  - c26.s11.p01
+  lines:
+  - 323
+  sample_sentence: 斯堪的纳维亚国家具有强大的工艺传统，在二战期间形成了大规模生产的设计方法，但是在印刷和平面艺术方面不太成熟。
+  mentions: 1
+  status: candidate
+  figures: []
+- name: 邦 & 奥拉夫森设计 Beolit 39 收音机匣
+  name_en: ''
+  names_in_text:
+  - 邦 & 奥拉夫森设计 Beolit 39 收音机匣
+  type_hint: work
+  hint_by:
+  - 图版图26.10
+  segments: []
+  lines:
+  - 164
+  sample_sentence: 邦 & 奥拉夫森设计 Beolit 39 收音机匣。
+  mentions: 1
+  status: candidate
+  figures:
+  - 图26.10
+- name: 邮票铸造厂
+  name_en: Stempel
+  names_in_text:
+  - 邮票铸造厂
+  - Stempel
+  type_hint: term
+  hint_by:
+  - 中文名+括号英文名
+  segments:
+  - c26.s11.p04
+  lines:
+  - 329
+  sample_sentence: 除了应用艺术，瑞典工艺品和设计学会也在努力提高图形艺术的质量，以符合格雷戈尔·保罗森的理念。
+  mentions: 1
+  status: candidate
+  figures: []
+- name: 里斯·奥斯瓦德
+  name_en: Lise Osvald
+  names_in_text:
+  - 里斯·奥斯瓦德
+  - Lise Osvald
+  type_hint: person
+  hint_by:
+  - 中文名+括号英文名
+  segments:
+  - c26.s13.p03
+  lines:
+  - 395
+  sample_sentence: '丹麦现代设计取自展览目录《丹麦设计1910—1945：装饰艺术与功能主义建筑》（Dansk Design 1910—1945: Art deco & funkt'
+  mentions: 1
+  status: candidate
+  figures: []
+- name: 金属匠帕沃·泰内尔
+  name_en: Paavo Tynell
+  names_in_text:
+  - 金属匠帕沃·泰内尔
+  - Paavo Tynell
+  type_hint: person
+  hint_by:
+  - 中文名+括号英文名+生卒年1890—1973
+  segments:
+  - c26.s09.p11
+  lines:
+  - 254
+  sample_sentence: 金属制品也从工艺品发展成为工业化生产的组件。
+  mentions: 1
+  status: candidate
+  figures: []
+- name: 银匠卡耶·博乔森
+  name_en: Kaj Bojesen
+  names_in_text:
+  - 银匠卡耶·博乔森
+  - Kaj Bojesen
+  type_hint: person
+  hint_by:
+  - 中文名+括号英文名+生卒年1886—1958
+  segments:
+  - c26.s03.p08
+  lines:
+  - 140
+  sample_sentence: 亨明森以其基于激进社会进程的工业美学思想彻底颠覆了对标准物质和家具种类的惯例。
+  mentions: 1
+  status: candidate
+  figures: []
+- name: 销售艾诺
+  name_en: Aino
+  names_in_text:
+  - 销售艾诺
+  - Aino
+  type_hint: term
+  hint_by:
+  - 中文名+括号英文名
+  segments:
+  - c26.s09.p14
+  lines:
+  - 260
+  sample_sentence: 恩格博姆和另一韦斯特的学生玛雅·海金海默（Maija Heikinheimo, 1908—1963）同时为阿斯克家具公司（Asko）工作。
+  mentions: 1
+  status: candidate
+  figures: []
+- name: 阿克塞尔·温纳·格伦
+  name_en: Axel Wenner Gren
+  names_in_text:
+  - 阿克塞尔·温纳·格伦
+  - Axel Wenner Gren
+  type_hint: person
+  hint_by:
+  - 中文名+括号英文名+生卒年1881—1961
+  segments:
+  - c26.s01.p20
+  lines:
+  - 83
+  sample_sentence: 在第二次世界大战期间，其他几个工业公司也推出了重要的新设备和模型。
+  mentions: 1
+  status: candidate
+  figures:
+  - 图26.05
+- name: 阿克塞尔·索尔托
+  name_en: Axel Salto
+  names_in_text:
+  - 阿克塞尔·索尔托
+  - Axel Salto
+  type_hint: person
+  hint_by:
+  - 中文名+括号英文名+生卒年1889—1961
+  segments:
+  - c26.s05.p02
+  lines:
+  - 180
+  sample_sentence: 在零售商店开始阶段，德绍强烈地推荐瑞典商品，包括斯德哥尔摩展览会上的一些小型展品，但是在1935年开始推广丹麦商品时，他在自己的工作室里举办了一个家具、地毯和室
+  mentions: 1
+  status: candidate
+  figures: []
+- name: 阿尔瓦·奥托
+  name_en: Alvar Aalto
+  names_in_text:
+  - 阿尔瓦·奥托
+  - Alvar Aalto
+  type_hint: person
+  hint_by:
+  - 中文名+括号英文名
+  segments:
+  - c26.s09.p14
+  lines:
+  - 260
+  sample_sentence: 恩格博姆和另一韦斯特的学生玛雅·海金海默（Maija Heikinheimo, 1908—1963）同时为阿斯克家具公司（Asko）工作。
+  mentions: 1
+  status: candidate
+  figures:
+  - 图26.14
+  - 图26.15
+- name: 阿尔瓦和艾诺·阿尔托
+  name_en: ''
+  names_in_text:
+  - 阿尔瓦和艾诺·阿尔托
+  type_hint: work
+  hint_by:
+  - 图版图26.16
+  segments: []
+  lines:
+  - 313
+  sample_sentence: 阿尔瓦和艾诺·阿尔托，1939年，芬兰馆，纽约世界博览会。
+  mentions: 1
+  status: candidate
+  figures:
+  - 图26.16
+- name: 阿恩·科斯莫
+  name_en: Arne Korsmo
+  names_in_text:
+  - 阿恩·科斯莫
+  - Arne Korsmo
+  type_hint: person
+  hint_by:
+  - 中文名+括号英文名+生卒年1900—1968
+  segments:
+  - c26.s06.p04
+  lines:
+  - 192
+  sample_sentence: 在陶瓷方面，诺拉·古尔布兰森（Nora Gulbrandsen, 1894—1978）被挪威应用艺术协会推荐给波斯格伦德瓷器厂（Porsgrund），在1928
+  mentions: 1
+  status: candidate
+  figures: []
+- name: 阿拉伯公司
+  name_en: Arabia
+  names_in_text:
+  - 阿拉伯公司
+  - Arabia
+  type_hint: term
+  hint_by:
+  - 中文名+括号英文名
+  segments:
+  - c26.s09.p06
+  lines:
+  - 233
+  sample_sentence: 与玻璃制造业相似，芬兰的陶瓷业经历了从手工艺到批量生产的转变。
+  mentions: 1
+  status: candidate
+  figures: []
+- name: 随后同妻子卡瑞恩
+  name_en: Karin
+  names_in_text:
+  - 随后同妻子卡瑞恩
+  - Karin
+  type_hint: term
+  hint_by:
+  - 中文名+括号英文名
+  segments:
+  - c26.s11.p16
+  lines:
+  - 374
+  sample_sentence: 一个早期芬兰本地的广告和广告海报设计公司“三”（De Tre）成立于1913年左右，创始人有托伊沃·维克斯特（Toivo Vikstedt, 1891—1930
+  mentions: 1
+  status: candidate
+  figures: []
+- name: 雅各布·托斯特普
+  name_en: Jacob Tostrup
+  names_in_text:
+  - 雅各布·托斯特普
+  - Jacob Tostrup
+  type_hint: person
+  hint_by:
+  - 中文名+括号英文名
+  segments:
+  - c26.s06.p02
+  lines:
+  - 188
+  sample_sentence: 通过展览、出版物和与工业并行等手段，挪威工艺和设计协会成为战争期间设计辩论的重要论坛。
+  mentions: 1
+  status: candidate
+  figures: []
+- name: 雅各布·托斯特普·普莱茨
+  name_en: Jacob Tostrup Prytz
+  names_in_text:
+  - 雅各布·托斯特普·普莱茨
+  - Jacob Tostrup Prytz
+  type_hint: person
+  hint_by:
+  - 中文名+括号英文名+生卒年1886—1962
+  segments:
+  - c26.s06.p02
+  lines:
+  - 188
+  sample_sentence: 通过展览、出版物和与工业并行等手段，挪威工艺和设计协会成为战争期间设计辩论的重要论坛。
+  mentions: 1
+  status: candidate
+  figures: []
+- name: 雅各布·雅各布森
+  name_en: ''
+  names_in_text:
+  - 雅各布·雅各布森
+  type_hint: work
+  hint_by:
+  - 图版图26.11
+  segments: []
+  lines:
+  - 198
+  sample_sentence: 雅各布·雅各布森，Luxo L-1 台灯，1937 年。由 Nils Petter Dale 摄于挪威 © Luxo。
+  mentions: 1
+  status: candidate
+  figures:
+  - 图26.11
+- name: 霍姆加德
+  name_en: Holmegaard
+  names_in_text:
+  - 霍姆加德
+  - Holmegaard
+  type_hint: term
+  hint_by:
+  - 中文名+括号英文名
+  segments:
+  - c26.s03.p11
+  lines:
+  - 154
+  sample_sentence: 与尼尔森简易朴实风格的银制品相对应的是詹森·邦（Jens Bang, 1890—1965）于20世纪20年代为霍姆加德（Holmegaard）玻璃工厂设计的玻璃
+  mentions: 1
+  status: candidate
+  figures: []
+- name: 霍格拉啤酒杯
+  name_en: Hogla
+  names_in_text:
+  - 霍格拉啤酒杯
+  - Hogla
+  type_hint: term
+  hint_by:
+  - 中文名+括号英文名
+  segments:
+  - c26.s03.p11
+  lines:
+  - 154
+  sample_sentence: 与尼尔森简易朴实风格的银制品相对应的是詹森·邦（Jens Bang, 1890—1965）于20世纪20年代为霍姆加德（Holmegaard）玻璃工厂设计的玻璃
+  mentions: 1
+  status: candidate
+  figures: []
+- name: 面料设计师玛丽·古德梅·莱斯
+  name_en: Marie Gudme Leth
+  names_in_text:
+  - 面料设计师玛丽·古德梅·莱斯
+  - Marie Gudme Leth
+  type_hint: person
+  hint_by:
+  - 中文名+括号英文名+生卒年1910—1997
+  segments:
+  - c26.s05.p03
+  lines:
+  - 182
+  sample_sentence: 部分原因是德绍承诺出售自己的网织物，面料设计师玛丽·古德梅·莱斯（Marie Gudme Leth, 1910—1997）成立了自己的纺织品车间——丹麦花布印刷
+  mentions: 1
+  status: candidate
+  figures: []
+- name: 风格
+  name_en: Sachplakat
+  names_in_text:
+  - 风格
+  - Sachplakat
+  type_hint: term
+  hint_by:
+  - 中文名+括号英文名
+  segments:
+  - c26.s11.p01
+  lines:
+  - 323
+  sample_sentence: 斯堪的纳维亚国家具有强大的工艺传统，在二战期间形成了大规模生产的设计方法，但是在印刷和平面艺术方面不太成熟。
+  mentions: 1
+  status: candidate
+  figures: []
+- name: 马塞尔·布鲁尔
+  name_en: Marcel Breuer
+  names_in_text:
+  - 马塞尔·布鲁尔
+  - Marcel Breuer
+  type_hint: person
+  hint_by:
+  - 中文名+括号英文名
+  segments:
+  - c26.s06.p03
+  lines:
+  - 190
+  sample_sentence: 尽管经历这些转折，一些设计师和制造商仍选择以现代风格设计和生产家用器具。
+  mentions: 1
+  status: candidate
+  figures: []
+- name: 马里内蒂
+  name_en: Marinetti
+  names_in_text:
+  - 马里内蒂
+  - Marinetti
+  type_hint: term
+  hint_by:
+  - 中文名+括号英文名
+  segments:
+  - c26.s11.p04
+  lines:
+  - 329
+  sample_sentence: 除了应用艺术，瑞典工艺品和设计学会也在努力提高图形艺术的质量，以符合格雷戈尔·保罗森的理念。
+  mentions: 1
+  status: candidate
+  figures: []
+- name: 齐休
+  name_en: Tschichold
+  names_in_text:
+  - 齐休
+  - Tschichold
+  type_hint: term
+  hint_by:
+  - 中文名+括号英文名
+  segments:
+  - c26.s11.p13
+  lines:
+  - 361
+  sample_sentence: 在书籍设计师中，凯·弗里斯·莫勒（Kai Friis Møller, 1888—1960）偏爱传统经典书籍印刷方法，反对大规模量产书籍。
+  mentions: 1
+  status: candidate
+  figures: []

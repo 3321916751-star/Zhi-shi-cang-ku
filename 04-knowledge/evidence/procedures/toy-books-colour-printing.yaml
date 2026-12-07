@@ -1,0 +1,39 @@
+# 证据表 · toy-books-colour-printing
+# 生成：scripts/build_evidence.py（evidence_id / source_id / source_span / original_quote 不要手改）
+# 手填：field =「<字段组>/<项目>」，claim_scope = 五级之一
+# 空 field 或空 claim_scope 视为未登记，check_evidence.py 报 E。
+schema_version: 1
+kind: evidence-table
+ku_id: procedures/toy-books-colour-printing.md
+ku_type: procedure
+doc_id: ch10-arts-crafts
+independence_group: book_ch10-arts-crafts
+evidence:
+- evidence_id: evd-toy-books-colour-printing-001
+  field: 基本信息/时段
+  source_id: ch10-arts-crafts
+  source_span: L186
+  original_quote: 这在19世纪60至70年代儿童书籍的插图中最为明显，尤其是被称作“玩具书”（Toy-Books）的低龄读者图画书。
+  claim_scope: basic_fact
+  accessed_date: null
+- evidence_id: evd-toy-books-colour-printing-002
+  field: 创作过程/印刷
+  source_id: ch10-arts-crafts
+  source_span: L186
+  original_quote: 其中最好的例子是由彩色印刷商艾德蒙·伊文斯（Edmund Evans）生产，瓦尔特·克兰（Walter Crane, 1845—1915年）为之绘制插图的玩具书。
+  claim_scope: basic_fact
+  accessed_date: null
+- evidence_id: evd-toy-books-colour-printing-003
+  field: 创作过程/技术
+  source_id: ch10-arts-crafts
+  source_span: L186
+  original_quote: 从1863年所认识的伊文斯那里，克兰学习了复杂的木版彩印，这种方式自从19世纪30年代以后在商业印刷中成为可能。
+  claim_scope: basic_fact
+  accessed_date: null
+- evidence_id: evd-toy-books-colour-printing-004
+  field: 评价与研究/影响
+  source_id: ch10-arts-crafts
+  source_span: L186
+  original_quote: 《仙船》（The Fairy Ship, 1869年）以强烈的不对称构图和大胆的用色显示出其与日本版画的密切关系（彩图33），尤其是男子服装上绘有鸟和动物的风俗画如国芳（Kuniyoshi）的《吉原的麻雀》（Yoshiwara Sparrows）。
+  claim_scope: source_claim
+  accessed_date: null

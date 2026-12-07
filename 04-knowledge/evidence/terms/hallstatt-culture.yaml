@@ -1,0 +1,25 @@
+# 证据表 · hallstatt-culture
+# 生成：scripts/build_evidence.py（evidence_id / source_id / source_span / original_quote 不要手改）
+# 手填：field =「<字段组>/<项目>」，claim_scope = 五级之一
+# 空 field 或空 claim_scope 视为未登记，check_evidence.py 报 E。
+schema_version: 1
+kind: evidence-table
+ku_id: terms/hallstatt-culture.md
+ku_type: term
+doc_id: ch03-classical-byzantine
+independence_group: book_ch03-classical-byzantine
+evidence:
+- evidence_id: evd-hallstatt-culture-001
+  field: 基本信息/地点
+  source_id: ch03-classical-byzantine
+  source_span: L154
+  original_quote: 欧洲某些考古遗址已出土一批前罗马时期手工艺品，尤其是在奥地利的上奥地利州哈尔斯塔特（Hallstatt）遗址中，这里的铁剑和匕首是死者的陪葬品。
+  claim_scope: basic_fact
+  accessed_date: null
+- evidence_id: evd-hallstatt-culture-002
+  field: 释义/材料
+  source_id: ch03-classical-byzantine
+  source_span: L154
+  original_quote: 哈尔斯塔特文化中青铜、铁及金制品以青铜容器、头盔、盾牌及马饰为特点，制品内部刻有复杂的曲线图案，其中一些图案展现了动物或植物形象。
+  claim_scope: basic_fact
+  accessed_date: null

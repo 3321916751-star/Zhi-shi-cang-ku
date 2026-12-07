@@ -1,0 +1,18 @@
+# 证据表 · four-gospels-gill
+# 生成：scripts/build_evidence.py（evidence_id / source_id / source_span / original_quote 不要手改）
+# 手填：field =「<字段组>/<项目>」，claim_scope = 五级之一
+# 空 field 或空 claim_scope 视为未登记，check_evidence.py 报 E。
+schema_version: 1
+kind: evidence-table
+ku_id: works/four-gospels-gill.md
+ku_type: work
+doc_id: ch23-britain
+independence_group: book_ch23-britain
+evidence:
+- evidence_id: evd-four-gospels-gill-001
+  field: 创作过程/装饰
+  source_id: ch23-britain
+  source_span: L360
+  original_quote: 1931年出版的《四福音》（Four Gospels），吉 尔为了这本书以庄重豪华版本问世，他雕刻了很多样品，上面有瘦长的人物和叶片装饰、手绘的字母和精美的字体。
+  claim_scope: basic_fact
+  accessed_date: null

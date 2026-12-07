@@ -1,0 +1,60 @@
+# 证据表 · scriptorium
+# 生成：scripts/build_evidence.py（evidence_id / source_id / source_span / original_quote 不要手改）
+# 手填：field =「<字段组>/<项目>」，claim_scope = 五级之一
+# 空 field 或空 claim_scope 视为未登记，check_evidence.py 报 E。
+schema_version: 1
+kind: evidence-table
+ku_id: terms/scriptorium.md
+ku_type: term
+doc_id: ch04-medieval-islamic
+independence_group: book_ch04-medieval-islamic
+evidence:
+- evidence_id: evd-scriptorium-001
+  field: 基本信息/性质
+  source_id: ch04-medieval-islamic
+  source_span: L18
+  original_quote: 他们不仅擅长各种手工艺，还精通创作装饰精美的手稿，所有这些作品均来自被称为缮写室（scriptoria）的特殊工坊。
+  claim_scope: source_claim
+  accessed_date: null
+- evidence_id: evd-scriptorium-002
+  field: 基本信息/同址工种
+  source_id: ch04-medieval-islamic
+  source_span: L18
+  original_quote: 修道院工坊中常见铁匠、锁匠及手工具制造者，某些情况下修道院也是土地所有者，生活在修道院所辖地区的手工艺人用金属器具或编织品来支付租金。
+  claim_scope: source_claim
+  accessed_date: null
+- evidence_id: evd-scriptorium-003
+  field: 历史用法/时代
+  source_id: ch04-medieval-islamic
+  source_span: L116
+  original_quote: 公元初年（Christian era），大部分书籍在修道院的写作室或缮写室（scriptoria）中制作，那里有人员的基本分工。
+  claim_scope: basic_fact
+  accessed_date: null
+- evidence_id: evd-scriptorium-004
+  field: 释义/分工一
+  source_id: ch04-medieval-islamic
+  source_span: L116
+  original_quote: 除了抄写员——花费大量时间按照预定格式制作手写文本的修士和修女，饰稿员或插图师负责绘制装饰和文本配图。
+  claim_scope: source_claim
+  accessed_date: null
+- evidence_id: evd-scriptorium-005
+  field: 释义/分工三
+  source_id: ch04-medieval-islamic
+  source_span: L116
+  original_quote: 另外，第三类工种——作家（scrittore），兼有编辑和书稿制作负责人的职责。
+  claim_scope: source_claim
+  accessed_date: null
+- evidence_id: evd-scriptorium-006
+  field: 释义/分工三
+  source_id: ch04-medieval-islamic
+  source_span: L116
+  original_quote: 作家的另一项任务则是排版及指出哪些地方需要添加配图。
+  claim_scope: source_claim
+  accessed_date: null
+- evidence_id: evd-scriptorium-007
+  field: 历史用法/变化
+  source_id: ch04-medieval-islamic
+  source_span: L120
+  original_quote: 为了满足人们日益增长的图书需求，修道院的缮写室开始雇佣大批非专业工匠。
+  claim_scope: source_claim
+  accessed_date: null

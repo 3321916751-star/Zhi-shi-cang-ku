@@ -1,0 +1,32 @@
+# 证据表 · hani-motoko-womens-guide
+# 生成：scripts/build_evidence.py（evidence_id / source_id / source_span / original_quote 不要手改）
+# 手填：field =「<字段组>/<项目>」，claim_scope = 五级之一
+# 空 field 或空 claim_scope 视为未登记，check_evidence.py 报 E。
+schema_version: 1
+kind: evidence-table
+ku_id: persons/hani-motoko-womens-guide.md
+ku_type: person
+doc_id: ch36-asia-japan
+independence_group: book_ch36-asia-japan
+evidence:
+- evidence_id: evd-hani-motoko-womens-guide-001
+  field: 创作过程/倡导者
+  source_id: ch36-asia-japan
+  source_span: L112
+  original_quote: 其中最著名的当属羽仁元子（Hani Motoko, 1873—1957），著名女性畅读杂志《女性指南》的出版商。
+  claim_scope: basic_fact
+  accessed_date: null
+- evidence_id: evd-hani-motoko-womens-guide-002
+  field: 创作过程/站立
+  source_id: ch36-asia-japan
+  source_span: L112
+  original_quote: 羽仁主张从蹲坐的工作模式转型为站着工作的模式。
+  claim_scope: basic_fact
+  accessed_date: null
+- evidence_id: evd-hani-motoko-womens-guide-003
+  field: 创作过程/工作台
+  source_id: ch36-asia-japan
+  source_span: L112
+  original_quote: 截至1913年，《女 性指南》的邮购部门为员工提供了工作台，这些凸起的工作台安装了抽屉、分隔区和架子，用以存放厨房用具和事物。
+  claim_scope: basic_fact
+  accessed_date: null

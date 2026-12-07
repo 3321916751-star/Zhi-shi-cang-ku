@@ -1,0 +1,39 @@
+# 证据表 · qajar-modernization
+# 生成：scripts/build_evidence.py（evidence_id / source_id / source_span / original_quote 不要手改）
+# 手填：field =「<字段组>/<项目>」，claim_scope = 五级之一
+# 空 field 或空 claim_scope 视为未登记，check_evidence.py 报 E。
+schema_version: 1
+kind: evidence-table
+ku_id: events/qajar-modernization.md
+ku_type: event
+doc_id: ch32-middle-east
+independence_group: book_ch32-middle-east
+evidence:
+- evidence_id: evd-qajar-modernization-001
+  field: 创作过程/开始
+  source_id: ch32-middle-east
+  source_span: L947
+  original_quote: 波斯的现代化开始于19世纪中期，当时波斯处于卡扎尔王朝（Qajar）统治者纳赛尔·阿丁·沙哈（Nasser al-Din Shah）的统治之下。
+  claim_scope: basic_fact
+  accessed_date: null
+- evidence_id: evd-qajar-modernization-002
+  field: 创作过程/大学
+  source_id: ch32-middle-east
+  source_span: L947
+  original_quote: 沙哈（Nasser al-Din Shah）支持西方自然科学和教育方式，其首相埃米尔·卡比尔（Amir Kabir）建立了波斯第一所现代化大学——Dar-al Fonoun。
+  claim_scope: basic_fact
+  accessed_date: null
+- evidence_id: evd-qajar-modernization-003
+  field: 创作过程/学校
+  source_id: ch32-middle-east
+  source_span: L947
+  original_quote: 卡比尔（Kabir）还开办了第二所学校手工艺品工艺美术学校（Majma'-e Dar-al-Sanayeh），在那里，著名的艺术家向学生传授各种传统和现代的手工艺技巧和方法。
+  claim_scope: basic_fact
+  accessed_date: null
+- evidence_id: evd-qajar-modernization-004
+  field: 创作过程/改革
+  source_id: ch32-middle-east
+  source_span: L947
+  original_quote: 卡比尔也 组织了多次改革和市政工程，如鼓励出口贸易、建立德黑兰集市。
+  claim_scope: basic_fact
+  accessed_date: null

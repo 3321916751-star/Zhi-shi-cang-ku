@@ -1,0 +1,46 @@
+# 证据表 · composite-tool
+# 生成：scripts/build_evidence.py（evidence_id / source_id / source_span / original_quote 不要手改）
+# 手填：field =「<字段组>/<项目>」，claim_scope = 五级之一
+# 空 field 或空 claim_scope 视为未登记，check_evidence.py 报 E。
+schema_version: 1
+kind: evidence-table
+ku_id: terms/composite-tool.md
+ku_type: term
+doc_id: ch01-prehistory
+independence_group: book_ch01-prehistory
+evidence:
+- evidence_id: evd-composite-tool-001
+  field: 释义/判定标准
+  source_id: ch01-prehistory
+  source_span: L79
+  original_quote: 矛和箭头被认为是复合式工具，因为它们是由两种不同材料结合在一起组成的
+  claim_scope: source_claim
+  accessed_date: null
+- evidence_id: evd-composite-tool-002
+  field: 释义/连接手段
+  source_id: ch01-prehistory
+  source_span: L79
+  original_quote: 这些小石块被树脂、动物的筋或皮条制成的捆绑物固定在木条、骨头等其他杆状物体上
+  claim_scope: basic_fact
+  accessed_date: null
+- evidence_id: evd-composite-tool-003
+  field: 概念辨析/一处表述需注意
+  source_id: ch01-prehistory
+  source_span: L79
+  original_quote: 一些学者认为弓和箭是第一种复合的抛射武器，尽管箭本身就被定义为一种复合工具
+  claim_scope: interpretive_claim
+  accessed_date: null
+- evidence_id: evd-composite-tool-004
+  field: 来源实例/扁斧
+  source_id: ch01-prehistory
+  source_span: L98
+  original_quote: 新时期时代典型的扁斧是复合型工具，斧子头部由像玄武岩的磨制石器制成，斧子杆是木制的
+  claim_scope: basic_fact
+  accessed_date: null
+- evidence_id: evd-composite-tool-005
+  field: 来源实例/镰刀
+  source_id: ch01-prehistory
+  source_span: L100
+  original_quote: 第一批镰刀是复合型工具。这些镰刀有用火石制成的锯齿形刀片，插入弯曲的木头或骨头块里
+  claim_scope: basic_fact
+  accessed_date: null

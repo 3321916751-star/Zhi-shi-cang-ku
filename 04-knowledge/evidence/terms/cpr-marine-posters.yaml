@@ -1,0 +1,39 @@
+# 证据表 · cpr-marine-posters
+# 生成：scripts/build_evidence.py（evidence_id / source_id / source_span / original_quote 不要手改）
+# 手填：field =「<字段组>/<项目>」，claim_scope = 五级之一
+# 空 field 或空 claim_scope 视为未登记，check_evidence.py 报 E。
+schema_version: 1
+kind: evidence-table
+ku_id: terms/cpr-marine-posters.md
+ku_type: term
+doc_id: ch31-commonwealth
+independence_group: book_ch31-commonwealth
+evidence:
+- evidence_id: evd-cpr-marine-posters-001
+  field: 创作过程/海洋
+  source_id: ch31-commonwealth
+  source_span: L235
+  original_quote: 尽管有普维斯这样的设计师，但CPR聘请的绝大多数艺术家都专门从事海洋艺术创作，他们接受的委托业务通常是绘制一些能运用在平版印刷的海报上的加拿大太平洋公司的船只，令那些文案乏味的海报变得生动。
+  claim_scope: basic_fact
+  accessed_date: null
+- evidence_id: evd-cpr-marine-posters-002
+  field: 创作过程/对比
+  source_id: ch31-commonwealth
+  source_span: L235
+  original_quote: 这些海报与A.M.卡桑德尔及其他现代海报设计师为作为竞争对手的欧洲轮船公司所设计的那些夸张的设计师风格的符号形成鲜明的对比。
+  claim_scope: basic_fact
+  accessed_date: null
+- evidence_id: evd-cpr-marine-posters-003
+  field: 创作过程/手册
+  source_id: ch31-commonwealth
+  source_span: L235
+  original_quote: 除了海报之外，CPR还印发了大量奢华的小手册，这让它在20世纪20年代没有其他的余钱来宣传自己的邮轮。
+  claim_scope: basic_fact
+  accessed_date: null
+- evidence_id: evd-cpr-marine-posters-004
+  field: 创作过程/装饰
+  source_id: ch31-commonwealth
+  source_span: L235
+  original_quote: 金银叶的装饰丰富了色彩斑斓的小册子，册子上那些充满异域风情的目的地的景色插图都是由一些才华横溢的插画家操刀完成的。
+  claim_scope: basic_fact
+  accessed_date: null

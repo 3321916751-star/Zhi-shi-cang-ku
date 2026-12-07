@@ -1,0 +1,25 @@
+# 证据表 · c37-seg-099
+# 生成：scripts/build_evidence.py（evidence_id / source_id / source_span / original_quote 不要手改）
+# 手填：field =「<字段组>/<项目>」，claim_scope = 五级之一
+# 空 field 或空 claim_scope 视为未登记，check_evidence.py 报 E。
+schema_version: 1
+kind: evidence-table
+ku_id: terms/c37-seg-099.md
+ku_type: term
+doc_id: ch37-second-world-war
+independence_group: book_ch37-second-world-war
+evidence:
+- evidence_id: evd-c37-seg-099-001
+  field: 创作过程/要点1
+  source_id: ch37-second-world-war
+  source_span: L269
+  original_quote: 设计的，他引进了一些技术和设备旨在提高制作效率，便于储存和清洁，以及加强陶瓷耐久性。
+  claim_scope: basic_fact
+  accessed_date: null
+- evidence_id: evd-c37-seg-099-002
+  field: 创作过程/要点2
+  source_id: ch37-second-world-war
+  source_span: L269
+  original_quote: 他的创新包括叠杯和高脚杯，防止佐料流失的碟口，以及带有拉环把手的大托盘。
+  claim_scope: basic_fact
+  accessed_date: null

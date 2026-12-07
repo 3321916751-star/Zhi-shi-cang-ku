@@ -1,0 +1,9327 @@
+doc_id: ch13-united-states
+generated_by: scripts/scan_candidates.py
+rule: 词形信号只用于召回；type_hint 不构成类型判断，见 decisions.yaml
+counts:
+  candidates: 596
+candidates:
+- name: 《世纪》
+  name_en: ''
+  names_in_text:
+  - 《世纪》
+  type_hint: publication
+  hint_by:
+  - 书名号
+  segments:
+  - c13.s18.p11
+  - c13.s23.p06
+  - c13.s23.p07
+  lines:
+  - 623
+  - 914
+  - 924
+  sample_sentence: 除《莱斯利》之外，其他一些竞争者也在挑战哈珀出版帝国的霸主地位。
+  mentions: 7
+  status: candidate
+  figures: []
+- name: 公司
+  name_en: S.S. White Dental Manufacturing Company
+  names_in_text:
+  - 公司
+  - S.S. White Dental Manufacturing Company
+  - Phoenix Manufacturing Company
+  - Widdicomb FurnitureCompany
+  - Royal Furniture Company
+  - Century Furniture Company
+  - Sherwood School Furniture Company
+  - Tobey Furniture Company
+  type_hint: term
+  hint_by:
+  - 中文名+括号英文名
+  segments:
+  - c13.s03.p16
+  - c13.s06.p07
+  - c13.s06.p09
+  - c13.s06.p11
+  - c13.s09.p24
+  lines:
+  - 98
+  - 204
+  - 208
+  - 212
+  - 367
+  sample_sentence: 牙科设备的领衔参展商是S.S.怀特牙科设备生产制造公司（S.S. White Dental Manufacturing Company），厂址也在费城。
+  mentions: 7
+  status: candidate
+  figures: []
+- name: 《小伙子》
+  name_en: ''
+  names_in_text:
+  - 《小伙子》
+  type_hint: publication
+  hint_by:
+  - 书名号
+  segments:
+  - c13.s21.p04
+  - c13.s23.p08
+  - c13.s24.p04
+  - c13.s24.p06
+  - c13.s24.p11
+  lines:
+  - 837
+  - 926
+  - 939
+  - 943
+  - 959
+  sample_sentence: 斯通和金博尔公司在90年代早期从波士顿迁至芝加哥，恰逢芝加哥对于工艺美术运动的热衷。
+  mentions: 6
+  status: candidate
+  figures: []
+- name: 《哈珀周刊》
+  name_en: ''
+  names_in_text:
+  - 《哈珀周刊》
+  type_hint: publication
+  hint_by:
+  - 书名号
+  segments:
+  - c13.s18.p02
+  - c13.s18.p05
+  - c13.s18.p06
+  lines:
+  - 573
+  - 579
+  - 581
+  sample_sentence: Magazine)出现在1850年，《哈珀周刊》(Harper's Weekly)出现在1857年，女性杂志《时尚芭莎》（Harper's Bazar）出现于1
+  mentions: 5
+  status: candidate
+  figures: []
+- name: 《圣坛之书》
+  name_en: ''
+  names_in_text:
+  - 《圣坛之书》
+  type_hint: publication
+  hint_by:
+  - 书名号
+  segments:
+  - c13.s21.p15
+  - c13.s21.p17
+  - c13.s21.p18
+  - c13.s21.p19
+  lines:
+  - 877
+  - 886
+  - 888
+  - 890
+  sample_sentence: 法兰西和威尼斯字体与版式有着精致高雅的美学传统，而罗杰斯是第一位与这种美学建立关系的美国书籍设计师。
+  mentions: 4
+  status: candidate
+  figures: []
+- name: 《斯克里布纳》
+  name_en: ''
+  names_in_text:
+  - 《斯克里布纳》
+  type_hint: publication
+  hint_by:
+  - 书名号
+  segments:
+  - c13.s18.p11
+  - c13.s23.p06
+  - c13.s23.p07
+  lines:
+  - 623
+  - 914
+  - 924
+  sample_sentence: 除《莱斯利》之外，其他一些竞争者也在挑战哈珀出版帝国的霸主地位。
+  mentions: 3
+  status: candidate
+  figures: []
+- name: 《莱斯利》
+  name_en: ''
+  names_in_text:
+  - 《莱斯利》
+  type_hint: publication
+  hint_by:
+  - 书名号
+  segments:
+  - c13.s18.p10
+  - c13.s18.p11
+  lines:
+  - 621
+  - 623
+  sample_sentence: 《莱斯利》有着强烈的社会责任感，其激荡人心的报道也成为所谓“扒粪”（muckraking）的范例，“扒粪”即挖出肮脏丑恶的东西。
+  mentions: 3
+  status: candidate
+  figures: []
+- name: 布道
+  name_en: ''
+  names_in_text:
+  - 布道
+  type_hint: term
+  hint_by:
+  - 引号内术语
+  segments:
+  - c13.s08.p08
+  - c13.s09.p18
+  - c13.s09.p24
+  lines:
+  - 258
+  - 348
+  - 367
+  sample_sentence: 斯蒂克利公司生产的家具的简朴品位缘起于他在1876年百年博览会上看到的震颤派家具。
+  mentions: 3
+  status: candidate
+  figures: []
+- name: 黄金时代
+  name_en: ''
+  names_in_text:
+  - 黄金时代
+  type_hint: term
+  hint_by:
+  - 词尾「时代」
+  - 引号内术语
+  segments:
+  - c13.s14.p07
+  - c13.s23.p01
+  lines:
+  - 473
+  - 904
+  sample_sentence: 希格弗莱德·吉迪恩（Siegfried Giedion）指出，家务活的效率在清扫工作中是最能够得以显现的。
+  mentions: 3
+  status: candidate
+  figures: []
+- name: 《利平科特》
+  name_en: ''
+  names_in_text:
+  - 《利平科特》
+  type_hint: publication
+  hint_by:
+  - 书名号
+  segments:
+  - c13.s23.p06
+  - c13.s23.p07
+  lines:
+  - 914
+  - 924
+  sample_sentence: 较之于谢雷刻画的那些无忧无虑的妇女，潘菲尔德为哈珀描绘的女性是保守的。
+  mentions: 2
+  status: candidate
+  figures: []
+- name: 《哈珀新月刊》
+  name_en: ''
+  names_in_text:
+  - 《哈珀新月刊》
+  type_hint: publication
+  hint_by:
+  - 书名号
+  segments:
+  - c13.s18.p01
+  - c13.s18.p02
+  lines:
+  - 565
+  - 573
+  sample_sentence: 19世纪末期，大型企业的多样化生产得以发展，但在多样化方面出版业早在30年代就与之不相上下了。
+  mentions: 2
+  status: candidate
+  figures: []
+- name: 《家居品位点津》
+  name_en: ''
+  names_in_text:
+  - 《家居品位点津》
+  type_hint: publication
+  hint_by:
+  - 书名号
+  segments:
+  - c13.s06.p05
+  - c13.s08.p01
+  lines:
+  - 200
+  - 244
+  sample_sentence: 到了19世纪70年代早期，来自英国的其他潮流开始与新文艺复兴式家具竞争了。
+  mentions: 2
+  status: candidate
+  figures: []
+- name: 《尹兰德印刷》
+  name_en: ''
+  names_in_text:
+  - 《尹兰德印刷》
+  type_hint: publication
+  hint_by:
+  - 书名号
+  segments:
+  - c13.s24.p06
+  - c13.s24.p10
+  lines:
+  - 943
+  - 957
+  sample_sentence: 在芝加哥时，高迪作为印刷商和设计师的各类活动开始显现出一名自由商业艺术家的事业可能呈现的样子。
+  mentions: 2
+  status: candidate
+  figures: []
+- name: 《手工艺》
+  name_en: ''
+  names_in_text:
+  - 《手工艺》
+  type_hint: publication
+  hint_by:
+  - 书名号
+  segments:
+  - c13.s08.p03
+  - c13.s24.p07
+  lines:
+  - 248
+  - 945
+  sample_sentence: 19世纪90年代，工艺美术社团在波士顿、芝加哥和其他城市中建立起来。
+  mentions: 2
+  status: candidate
+  figures: []
+- name: 《淑女之家杂志》
+  name_en: ''
+  names_in_text:
+  - 《淑女之家杂志》
+  type_hint: publication
+  hint_by:
+  - 书名号
+  segments:
+  - c13.s09.p20
+  - c13.s09.p22
+  lines:
+  - 352
+  - 363
+  sample_sentence: 工艺美术运动的趣味得以推广的另一种方式是大众性杂志，如《美丽的家》（House Beautiful）和《淑女之家杂志》（Ladies' Home Journal
+  mentions: 2
+  status: candidate
+  figures: []
+- name: 《温特图尔证券投资》
+  name_en: ''
+  names_in_text:
+  - 《温特图尔证券投资》
+  type_hint: publication
+  hint_by:
+  - 书名号
+  segments:
+  - c13.s27.p03
+  lines:
+  - 1012
+  sample_sentence: 这一时期虽然没有关于美国设计教育的针对性研究，但斯图亚特·麦克唐纳（Stuart Macdonald）在《艺术教育的历史和哲学》（The History and
+  mentions: 2
+  status: candidate
+  figures: []
+- name: 《非利士人》
+  name_en: ''
+  names_in_text:
+  - 《非利士人》
+  type_hint: publication
+  hint_by:
+  - 书名号
+  segments:
+  - c13.s09.p17
+  lines:
+  - 346
+  sample_sentence: 式进行手工印刷。
+  mentions: 2
+  status: candidate
+  figures: []
+- name: 《黄面志》
+  name_en: ''
+  names_in_text:
+  - 《黄面志》
+  type_hint: publication
+  hint_by:
+  - 书名号
+  segments:
+  - c13.s21.p03
+  - c13.s24.p09
+  lines:
+  - 835
+  - 955
+  sample_sentence: 在英国，工艺美术运动的印刷所在挑战该国印刷品质的平庸，同样，在美国，受到工艺美术运动影响的小型印刷所对于美国的印刷业也产生了同样的作用。
+  mentions: 2
+  status: candidate
+  figures: []
+- name: 《黑人工匠》
+  name_en: ''
+  names_in_text:
+  - 《黑人工匠》
+  type_hint: publication
+  hint_by:
+  - 书名号
+  segments:
+  - c13.s04.p12
+  - c13.s04.p13
+  lines:
+  - 159
+  - 161
+  sample_sentence: 设计学校最初是在北方建立起来的，最早的生产中心也正是出现在那里，而这一趋势在内战之后向西扩展。
+  mentions: 2
+  status: candidate
+  figures: []
+- name: 世界工业
+  name_en: ''
+  names_in_text:
+  - 世界工业
+  type_hint: procedure
+  hint_by:
+  - 词尾「工业」
+  segments:
+  - c13.s03.p06
+  - c13.s15.p04
+  lines:
+  - 62
+  - 511
+  sample_sentence: 惠特沃斯和瓦利斯都为美国的生产效率所震撼，若非如此，瓦利斯会认为，以美国的品位，该国的出口到了世纪中叶仍旧是以原材料为主，尤其是南方的棉花和烟草，而它进口的工业
+  mentions: 2
+  status: candidate
+  figures: []
+- name: 亚兹莱
+  name_en: Aubrey Beardsley
+  names_in_text:
+  - 亚兹莱
+  - Aubrey Beardsley
+  type_hint: term
+  hint_by:
+  - 中文名+括号英文名
+  - 引号内术语
+  segments:
+  - c13.s21.p03
+  - c13.s24.p09
+  lines:
+  - 835
+  - 955
+  sample_sentence: 在英国，工艺美术运动的印刷所在挑战该国印刷品质的平庸，同样，在美国，受到工艺美术运动影响的小型印刷所对于美国的印刷业也产生了同样的作用。
+  mentions: 2
+  status: candidate
+  figures: []
+- name: 克劳德·费耶特·布拉格登
+  name_en: Claude Fayette Bragdon
+  names_in_text:
+  - 克劳德·费耶特·布拉格登
+  - Claude Fayette Bragdon
+  type_hint: person
+  hint_by:
+  - 中文名+括号英文名+生卒年1866—1946
+  - 中文名+括号英文名
+  segments:
+  - c13.s21.p04
+  - c13.s23.p08
+  lines:
+  - 837
+  - 926
+  sample_sentence: 斯通和金博尔公司在90年代早期从波士顿迁至芝加哥，恰逢芝加哥对于工艺美术运动的热衷。
+  mentions: 2
+  status: candidate
+  figures: []
+- name: 图片新闻
+  name_en: ''
+  names_in_text:
+  - 图片新闻
+  type_hint: term
+  hint_by:
+  - 引号内术语
+  segments:
+  - c13.s18.p02
+  lines:
+  - 573
+  sample_sentence: Magazine)出现在1850年，《哈珀周刊》(Harper's Weekly)出现在1857年，女性杂志《时尚芭莎》（Harper's Bazar）出现于1
+  mentions: 2
+  status: candidate
+  figures: []
+- name: 坎迪斯·惠勒
+  name_en: Candace Wheeler
+  names_in_text:
+  - 坎迪斯·惠勒
+  - Candace Wheeler
+  type_hint: person
+  hint_by:
+  - 中文名+括号英文名+生卒年1827—1923
+  - 中文名+括号英文名
+  segments:
+  - c13.s07.p06
+  - c13.s15.p03
+  lines:
+  - 232
+  - 509
+  sample_sentence: 百年博览会的陶瓷展给玛丽·路易丝·麦克劳林留下了深刻的印象，并且使辛辛那提成为女性陶瓷画工中心，而伦敦的皇家艺术刺绣学校的女学生做的刺绣展对坎迪斯·惠勒（Can
+  mentions: 2
+  status: candidate
+  figures: []
+- name: 大众文化
+  name_en: ''
+  names_in_text:
+  - 大众文化
+  type_hint: procedure
+  hint_by:
+  - 词尾「文化」
+  segments:
+  - c13.s16.p03
+  lines:
+  - 521
+  sample_sentence: 在大众文化之中的公民来说，吸取信息已逐渐成为其日常生活的一部分，无论这种信息是招贴上的一幅图画，还是报纸上的一段文字。
+  mentions: 2
+  status: candidate
+  figures: []
+- name: 奥斯卡·洛弗尔·特里格斯
+  name_en: Oscar Lovell Triggs
+  names_in_text:
+  - 奥斯卡·洛弗尔·特里格斯
+  - Oscar Lovell Triggs
+  type_hint: person
+  hint_by:
+  - 中文名+括号英文名+生卒年1865—1930
+  - 中文名+括号英文名
+  segments:
+  - c13.s08.p05
+  - c13.s09.p24
+  lines:
+  - 252
+  - 367
+  sample_sentence: 拉斯金和莫里斯提倡以小工坊为社会生产的基本单位。
+  mentions: 2
+  status: candidate
+  figures: []
+- name: 威尔·布拉德利
+  name_en: Will Bradley
+  names_in_text:
+  - 威尔·布拉德利
+  - Will Bradley
+  type_hint: person
+  hint_by:
+  - 中文名+括号英文名+生卒年1868—1962
+  segments:
+  - c13.s21.p04
+  - c13.s24.p01
+  lines:
+  - 837
+  - 930
+  sample_sentence: 斯通和金博尔公司在90年代早期从波士顿迁至芝加哥，恰逢芝加哥对于工艺美术运动的热衷。
+  mentions: 2
+  status: candidate
+  figures:
+  - 图13.27
+- name: 快乐
+  name_en: ''
+  names_in_text:
+  - 快乐
+  type_hint: term
+  hint_by:
+  - 引号内术语
+  segments:
+  - c13.s08.p04
+  lines:
+  - 250
+  sample_sentence: 在芝加哥，工艺美术社团与霍尔馆结为联盟，该馆是简·亚当斯（Jane Addams）和艾伦·盖茨·斯塔尔（Ellen Gates Starr）建立的慈善安居会。
+  mentions: 2
+  status: candidate
+  figures: []
+- name: 扒粪
+  name_en: ''
+  names_in_text:
+  - 扒粪
+  type_hint: term
+  hint_by:
+  - 引号内术语
+  segments:
+  - c13.s18.p10
+  lines:
+  - 621
+  sample_sentence: 《莱斯利》有着强烈的社会责任感，其激荡人心的报道也成为所谓“扒粪”（muckraking）的范例，“扒粪”即挖出肮脏丑恶的东西。
+  mentions: 2
+  status: candidate
+  figures: []
+- name: 普朗公司
+  name_en: L. Prang and Company
+  names_in_text:
+  - 普朗公司
+  - L. Prang and Company
+  - L.Prang and Company
+  type_hint: term
+  hint_by:
+  - 中文名+括号英文名
+  segments:
+  - c13.s16.p12
+  - c13.s21.p07
+  lines:
+  - 543
+  - 843
+  sample_sentence: '平版套色印刷术立足波士顿，路易斯·普朗（Louis Prang, 1824—1909年）于1860在那里创建了印刷旗舰公司，名为L.普朗公司（L. Prang '
+  mentions: 2
+  status: candidate
+  figures: []
+- name: 沃德公司
+  name_en: Montgomery Ward
+  names_in_text:
+  - 沃德公司
+  - Montgomery Ward
+  type_hint: person
+  hint_by:
+  - 中文名+括号英文名
+  segments:
+  - c13.s16.p07
+  - c13.s24.p03
+  lines:
+  - 529
+  - 937
+  sample_sentence: 安德森的几名学生将木刻技术传播到各个城市。
+  mentions: 2
+  status: candidate
+  figures: []
+- name: 画家约翰·斯隆
+  name_en: John Sloan
+  names_in_text:
+  - 画家约翰·斯隆
+  - John Sloan
+  type_hint: person
+  hint_by:
+  - 中文名+括号英文名+生卒年1871—1951
+  - 中文名+括号英文名
+  segments:
+  - c13.s21.p04
+  - c13.s23.p08
+  lines:
+  - 837
+  - 926
+  sample_sentence: 斯通和金博尔公司在90年代早期从波士顿迁至芝加哥，恰逢芝加哥对于工艺美术运动的热衷。
+  mentions: 2
+  status: candidate
+  figures: []
+- name: 莫德·豪·埃利奥特
+  name_en: Maud Howe Elliott
+  names_in_text:
+  - 莫德·豪·埃利奥特
+  - Maud Howe Elliott
+  type_hint: person
+  hint_by:
+  - 中文名+括号英文名
+  segments:
+  - c13.s15.p03
+  - c13.s27.p02
+  lines:
+  - 509
+  - 1010
+  sample_sentence: 追随费城百年博览会的脚步，芝加哥博览会也有一个妇女馆，其室内环境由坎迪斯·惠勒（Candace Wheeler）规划和设计。
+  mentions: 2
+  status: candidate
+  figures: []
+- name: 西尔斯·罗巴克公司
+  name_en: Sears Roebuck
+  names_in_text:
+  - 西尔斯·罗巴克公司
+  - Sears Roebuck
+  type_hint: person
+  hint_by:
+  - 中文名+括号英文名
+  segments:
+  - c13.s16.p07
+  - c13.s24.p03
+  lines:
+  - 529
+  - 937
+  sample_sentence: 安德森的几名学生将木刻技术传播到各个城市。
+  mentions: 2
+  status: candidate
+  figures: []
+- name: 马萨诸塞州
+  name_en: ''
+  names_in_text:
+  - 马萨诸塞州
+  type_hint: place
+  hint_by:
+  - 地名后缀「州」
+  segments:
+  - c13.s04.p11
+  - c13.s24.p07
+  lines:
+  - 157
+  - 945
+  sample_sentence: 史密斯在担任马萨诸塞州州立美术师范学校校长时发挥了最大的作用。
+  mentions: 2
+  status: candidate
+  figures: []
+- name: '1876'
+  name_en: ''
+  names_in_text:
+  - '1876'
+  type_hint: term
+  hint_by:
+  - 引号内术语
+  segments:
+  - c13.s03.p18
+  lines:
+  - 113
+  sample_sentence: 共有20多个火车头展出，包括“1876”，这是一台由鲍德温机车厂(Baldwin Locomotive Works)制造的火车机车。
+  mentions: 1
+  status: candidate
+  figures: []
+- name: Boss
+  name_en: ''
+  names_in_text:
+  - Boss
+  type_hint: term
+  hint_by:
+  - 引号内术语
+  segments:
+  - c13.s18.p05
+  lines:
+  - 579
+  sample_sentence: 《哈珀周刊》的另一位以夸大报道内战起家的画家是托马斯·纳斯特（Thomas Nast, 1840—1902年）。
+  mentions: 1
+  status: candidate
+  figures: []
+- name: qwerty
+  name_en: ''
+  names_in_text:
+  - qwerty
+  type_hint: term
+  hint_by:
+  - 引号内术语
+  segments:
+  - c13.s14.p12
+  lines:
+  - 483
+  sample_sentence: 在最初的设计中，肖尔斯以字母表顺序将键钮排成两排，但这种排法效率不高，因为打印杆常常会被卡住。
+  mentions: 1
+  status: candidate
+  figures: []
+- name: ·查普曼
+  name_en: John Gadsby Chapman
+  names_in_text:
+  - ·查普曼
+  - John Gadsby Chapman
+  type_hint: person
+  hint_by:
+  - 中文名+括号英文名+生卒年1808—1889
+  segments:
+  - c13.s21.p02
+  lines:
+  - 833
+  sample_sentence: '哈珀公司注重书籍的外在品质，它在这方面出类拔萃，如出版于1843至1846年之间的《哈珀彩色精装新图版圣经》（Harper''s Illuminated and '
+  mentions: 1
+  status: candidate
+  figures: []
+- name: 《1836年英国议会报告》
+  name_en: ''
+  names_in_text:
+  - 《1836年英国议会报告》
+  type_hint: publication
+  hint_by:
+  - 书名号
+  segments:
+  - c13.s03.p05
+  lines:
+  - 60
+  sample_sentence: 美国的优势在于，它以发展省工机械为大方向，越来越能够将分散的生产行为整合为更庞大的系统，从而有效地将人与机械统一在一起。
+  mentions: 1
+  status: candidate
+  figures: []
+- name: 《1876：世纪展》
+  name_en: ''
+  names_in_text:
+  - 《1876：世纪展》
+  type_hint: publication
+  hint_by:
+  - 书名号
+  segments:
+  - c13.s27.p02
+  lines:
+  - 1010
+  sample_sentence: 1860—1910》（The Rise of Big Business, 1860—1910）揭示了业务的扩展在19世纪时期成为设计发展的动力。
+  mentions: 1
+  status: candidate
+  figures: []
+- name: 《1893 年的芝加哥怀特城》
+  name_en: ''
+  names_in_text:
+  - 《1893 年的芝加哥怀特城》
+  type_hint: publication
+  hint_by:
+  - 书名号
+  segments:
+  - c13.s27.p02
+  lines:
+  - 1010
+  sample_sentence: 1860—1910》（The Rise of Big Business, 1860—1910）揭示了业务的扩展在19世纪时期成为设计发展的动力。
+  mentions: 1
+  status: candidate
+  figures: []
+- name: 《19世纪美国的图片》
+  name_en: ''
+  names_in_text:
+  - 《19世纪美国的图片》
+  type_hint: publication
+  hint_by:
+  - 书名号
+  segments:
+  - c13.s27.p04
+  lines:
+  - 1014
+  sample_sentence: 有关美国的技术和发明主题的书籍有很多。
+  mentions: 1
+  status: candidate
+  figures: []
+- name: 《“艺术即生活”：美国的工艺美术运动，1875—1920》
+  name_en: ''
+  names_in_text:
+  - 《“艺术即生活”：美国的工艺美术运动，1875—1920》
+  type_hint: publication
+  hint_by:
+  - 书名号
+  segments:
+  - c13.s27.p03
+  lines:
+  - 1012
+  sample_sentence: 这一时期虽然没有关于美国设计教育的针对性研究，但斯图亚特·麦克唐纳（Stuart Macdonald）在《艺术教育的历史和哲学》（The History and
+  mentions: 1
+  status: candidate
+  figures: []
+- name: 《一个美国佬石匠的旅行、观察与经历》
+  name_en: ''
+  names_in_text:
+  - 《一个美国佬石匠的旅行、观察与经历》
+  type_hint: publication
+  hint_by:
+  - 书名号
+  segments:
+  - c13.s01.p08
+  lines:
+  - 23
+  sample_sentence: （Horatio Greenough, 1805—1852 年）提出了一个早期论点，将简洁视作美国设计美学的根基。
+  mentions: 1
+  status: candidate
+  figures: []
+- name: 《世纪词典与百科全书》
+  name_en: ''
+  names_in_text:
+  - 《世纪词典与百科全书》
+  type_hint: publication
+  hint_by:
+  - 书名号
+  segments:
+  - c13.s18.p12
+  lines:
+  - 625
+  sample_sentence: 德·文尼作为印刷商的最伟大的成就是《世纪词典与百科全书》（Century Dictionary and Cyclopedia），以六卷本初次印刷于1889至18
+  mentions: 1
+  status: candidate
+  figures: []
+- name: 《两条道路》
+  name_en: ''
+  names_in_text:
+  - 《两条道路》
+  type_hint: publication
+  hint_by:
+  - 书名号
+  segments:
+  - c13.s08.p02
+  lines:
+  - 246
+  sample_sentence: 拉斯金的《两条道路》（The Two Paths）一书，同时也是他唯一写给装饰艺术的出版物，于1859年在美国出版，这一年到1892年之间，又 再版了19次。
+  mentions: 1
+  status: candidate
+  figures: []
+- name: 《丰泰投资组合》
+  name_en: ''
+  names_in_text:
+  - 《丰泰投资组合》
+  type_hint: publication
+  hint_by:
+  - 书名号
+  segments:
+  - c13.s27.p05
+  lines:
+  - 1016
+  sample_sentence: 的《美国图书设计与威廉·莫里斯》（American Book Design and William Morris）。
+  mentions: 1
+  status: candidate
+  figures: []
+- name: 《二十世纪铅字设计师》
+  name_en: ''
+  names_in_text:
+  - 《二十世纪铅字设计师》
+  type_hint: publication
+  hint_by:
+  - 书名号
+  segments:
+  - c13.s27.p05
+  lines:
+  - 1016
+  sample_sentence: 的《美国图书设计与威廉·莫里斯》（American Book Design and William Morris）。
+  mentions: 1
+  status: candidate
+  figures: []
+- name: 《云雀》
+  name_en: ''
+  names_in_text:
+  - 《云雀》
+  type_hint: publication
+  hint_by:
+  - 书名号
+  segments:
+  - c13.s23.p08
+  lines:
+  - 926
+  sample_sentence: 斯通和金博尔公司（Stone & Kimball）等一些小型印刷所都跟随了大发行量期刊的步伐。
+  mentions: 1
+  status: candidate
+  figures: []
+- name: 《伦敦新闻画报》
+  name_en: ''
+  names_in_text:
+  - 《伦敦新闻画报》
+  type_hint: publication
+  hint_by:
+  - 书名号
+  segments:
+  - c13.s18.p06
+  lines:
+  - 581
+  sample_sentence: 有一些杂志先于《哈珀周刊》强调插画的重要性，包括《戈迪淑女》（Godey's Lady's Book）和《格雷厄姆绅士淑女杂志》（Graham's Lady's
+  mentions: 1
+  status: candidate
+  figures: []
+- name: 《先驱报》
+  name_en: ''
+  names_in_text:
+  - 《先驱报》
+  type_hint: publication
+  hint_by:
+  - 书名号
+  segments:
+  - c13.s19.p02
+  lines:
+  - 631
+  sample_sentence: Gordon Bennett）的《纽约先驱报》（New York Herald）第一个将新闻图画作为其报道的一部分。
+  mentions: 1
+  status: candidate
+  figures: []
+- name: 《北极星》
+  name_en: ''
+  names_in_text:
+  - 《北极星》
+  type_hint: publication
+  hint_by:
+  - 书名号
+  segments:
+  - c13.s20.p27
+  lines:
+  - 827
+  sample_sentence: 随着美国对于墨西哥北部的侵占，西班牙语新闻在新吞并的领土上继续使用，而在19世纪，总共有130种西班牙语报纸。
+  mentions: 1
+  status: candidate
+  figures: []
+- name: 《十九世纪发明的进步》
+  name_en: ''
+  names_in_text:
+  - 《十九世纪发明的进步》
+  type_hint: publication
+  hint_by:
+  - 书名号
+  segments:
+  - c13.s27.p04
+  lines:
+  - 1014
+  sample_sentence: 有关美国的技术和发明主题的书籍有很多。
+  mentions: 1
+  status: candidate
+  figures: []
+- name: 《十九世纪的政府绘画大师：沃尔特·史密斯读本》
+  name_en: ''
+  names_in_text:
+  - 《十九世纪的政府绘画大师：沃尔特·史密斯读本》
+  type_hint: publication
+  hint_by:
+  - 书名号
+  segments:
+  - c13.s27.p03
+  lines:
+  - 1012
+  sample_sentence: 这一时期虽然没有关于美国设计教育的针对性研究，但斯图亚特·麦克唐纳（Stuart Macdonald）在《艺术教育的历史和哲学》（The History and
+  mentions: 1
+  status: candidate
+  figures: []
+- name: 《十九世纪的美国广告海报》
+  name_en: ''
+  names_in_text:
+  - 《十九世纪的美国广告海报》
+  type_hint: publication
+  hint_by:
+  - 书名号
+  segments:
+  - c13.s27.p05
+  lines:
+  - 1016
+  sample_sentence: 的《美国图书设计与威廉·莫里斯》（American Book Design and William Morris）。
+  mentions: 1
+  status: candidate
+  figures: []
+- name: 《十九世纪美国和英国的技术》
+  name_en: ''
+  names_in_text:
+  - 《十九世纪美国和英国的技术》
+  type_hint: publication
+  hint_by:
+  - 书名号
+  segments:
+  - c13.s27.p04
+  lines:
+  - 1014
+  sample_sentence: 有关美国的技术和发明主题的书籍有很多。
+  mentions: 1
+  status: candidate
+  figures: []
+- name: 《十九世纪艺术世界中的女性：伦敦和费城的女性艺术和设计学院》
+  name_en: ''
+  names_in_text:
+  - 《十九世纪艺术世界中的女性：伦敦和费城的女性艺术和设计学院》
+  type_hint: publication
+  hint_by:
+  - 书名号
+  segments:
+  - c13.s27.p03
+  lines:
+  - 1012
+  sample_sentence: 这一时期虽然没有关于美国设计教育的针对性研究，但斯图亚特·麦克唐纳（Stuart Macdonald）在《艺术教育的历史和哲学》（The History and
+  mentions: 1
+  status: candidate
+  figures: []
+- name: 《印刷字体拾遗：历史、形式和应用》
+  name_en: ''
+  names_in_text:
+  - 《印刷字体拾遗：历史、形式和应用》
+  type_hint: publication
+  hint_by:
+  - 书名号
+  segments:
+  - c13.s21.p20
+  lines:
+  - 892
+  sample_sentence: '阿普迪克在1922年出版了两卷本的《印刷字体拾遗：历史、形式和应用》（Printing Types: Their History, Forms and Use）'
+  mentions: 1
+  status: candidate
+  figures: []
+- name: 《印刷文字简史》
+  name_en: ''
+  names_in_text:
+  - 《印刷文字简史》
+  type_hint: publication
+  hint_by:
+  - 书名号
+  segments:
+  - c13.s27.p04
+  lines:
+  - 1014
+  sample_sentence: 有关美国的技术和发明主题的书籍有很多。
+  mentions: 1
+  status: candidate
+  figures: []
+- name: 《发明的母女：修订后的技术史笔记》
+  name_en: ''
+  names_in_text:
+  - 《发明的母女：修订后的技术史笔记》
+  type_hint: publication
+  hint_by:
+  - 书名号
+  segments:
+  - c13.s27.p04
+  lines:
+  - 1014
+  sample_sentence: 有关美国的技术和发明主题的书籍有很多。
+  mentions: 1
+  status: candidate
+  figures: []
+- name: 《哈珀周刊》封面
+  name_en: ''
+  names_in_text:
+  - 《哈珀周刊》封面
+  type_hint: work
+  hint_by:
+  - 图版图13.19
+  segments: []
+  lines:
+  - 570
+  sample_sentence: 《哈珀周刊》封面，1867 年 11 月 16 日。
+  mentions: 1
+  status: candidate
+  figures:
+  - 图13.19
+- name: 《哈珀圆桌》
+  name_en: ''
+  names_in_text:
+  - 《哈珀圆桌》
+  type_hint: publication
+  hint_by:
+  - 书名号
+  segments:
+  - c13.s18.p02
+  lines:
+  - 573
+  sample_sentence: Magazine)出现在1850年，《哈珀周刊》(Harper's Weekly)出现在1857年，女性杂志《时尚芭莎》（Harper's Bazar）出现于1
+  mentions: 1
+  status: candidate
+  figures: []
+- name: 《哈珀少年》
+  name_en: ''
+  names_in_text:
+  - 《哈珀少年》
+  type_hint: publication
+  hint_by:
+  - 书名号
+  segments:
+  - c13.s18.p02
+  lines:
+  - 573
+  sample_sentence: Magazine)出现在1850年，《哈珀周刊》(Harper's Weekly)出现在1857年，女性杂志《时尚芭莎》（Harper's Bazar）出现于1
+  mentions: 1
+  status: candidate
+  figures: []
+- name: 《哈珀彩色精装新图版圣经》
+  name_en: ''
+  names_in_text:
+  - 《哈珀彩色精装新图版圣经》
+  type_hint: publication
+  hint_by:
+  - 书名号
+  segments:
+  - c13.s21.p02
+  lines:
+  - 833
+  sample_sentence: '哈珀公司注重书籍的外在品质，它在这方面出类拔萃，如出版于1843至1846年之间的《哈珀彩色精装新图版圣经》（Harper''s Illuminated and '
+  mentions: 1
+  status: candidate
+  figures: []
+- name: 《哈珀月刊》
+  name_en: ''
+  names_in_text:
+  - 《哈珀月刊》
+  type_hint: publication
+  hint_by:
+  - 书名号
+  segments:
+  - c13.s23.p05
+  lines:
+  - 912
+  sample_sentence: 法国艺术家尤金·格拉塞（Eugène Grasset, 1845—1917年）在1889年受托创作的几幅招贴取得成功，而法国海报展在纽约也获得好评。
+  mentions: 1
+  status: candidate
+  figures: []
+- name: 《四足动物通史》
+  name_en: ''
+  names_in_text:
+  - 《四足动物通史》
+  type_hint: publication
+  hint_by:
+  - 书名号
+  segments:
+  - c13.s16.p06
+  lines:
+  - 527
+  sample_sentence: 出版商使用木版印刷技术将艺术家的线描转移到印刷用的凸木板上。
+  mentions: 1
+  status: candidate
+  figures: []
+- name: 《回声》
+  name_en: ''
+  names_in_text:
+  - 《回声》
+  type_hint: publication
+  hint_by:
+  - 书名号
+  segments:
+  - c13.s23.p08
+  lines:
+  - 926
+  sample_sentence: 斯通和金博尔公司（Stone & Kimball）等一些小型印刷所都跟随了大发行量期刊的步伐。
+  mentions: 1
+  status: candidate
+  figures: []
+- name: 《国际版权法》
+  name_en: ''
+  names_in_text:
+  - 《国际版权法》
+  type_hint: publication
+  hint_by:
+  - 书名号
+  segments:
+  - c13.s21.p01
+  lines:
+  - 831
+  sample_sentence: 费城和波士顿是19世纪早期重要的图书出版中心，尽管如此，纽约的一些公司后来居上，到1850年时控制了出版业，这毫无疑问是由于财富的集中和这座城市的商业化水平，一
+  mentions: 1
+  status: candidate
+  figures: []
+- name: 《圣经》
+  name_en: ''
+  names_in_text:
+  - 《圣经》
+  type_hint: publication
+  hint_by:
+  - 书名号
+  segments:
+  - c13.s16.p06
+  lines:
+  - 527
+  sample_sentence: 出版商使用木版印刷技术将艺术家的线描转移到印刷用的凸木板上。
+  mentions: 1
+  status: candidate
+  figures: []
+- name: 《圣马特奥县历史图册》
+  name_en: ''
+  names_in_text:
+  - 《圣马特奥县历史图册》
+  type_hint: publication
+  hint_by:
+  - 书名号
+  segments:
+  - c13.s16.p13
+  lines:
+  - 545
+  sample_sentence: 在西海岸，格拉夫顿·泰勒·布朗（Grafton Tyler Brown, 1841—1918年）在1867年建立了自己的平版印刷公司，名为G.T.布朗公司（G.
+  mentions: 1
+  status: candidate
+  figures: []
+- name: 《坎迪斯·惠勒：美国设计艺术与企业，1875—1900》
+  name_en: ''
+  names_in_text:
+  - 《坎迪斯·惠勒：美国设计艺术与企业，1875—1900》
+  type_hint: publication
+  hint_by:
+  - 书名号
+  segments:
+  - c13.s27.p03
+  lines:
+  - 1012
+  sample_sentence: 这一时期虽然没有关于美国设计教育的针对性研究，但斯图亚特·麦克唐纳（Stuart Macdonald）在《艺术教育的历史和哲学》（The History and
+  mentions: 1
+  status: candidate
+  figures: []
+- name: 《大急流城家具的百年历程》
+  name_en: ''
+  names_in_text:
+  - 《大急流城家具的百年历程》
+  type_hint: publication
+  hint_by:
+  - 书名号
+  segments:
+  - c13.s27.p03
+  lines:
+  - 1012
+  sample_sentence: 这一时期虽然没有关于美国设计教育的针对性研究，但斯图亚特·麦克唐纳（Stuart Macdonald）在《艺术教育的历史和哲学》（The History and
+  mentions: 1
+  status: candidate
+  figures: []
+- name: 《女性建筑中的艺术与手工艺》
+  name_en: ''
+  names_in_text:
+  - 《女性建筑中的艺术与手工艺》
+  type_hint: publication
+  hint_by:
+  - 书名号
+  segments:
+  - c13.s27.p02
+  lines:
+  - 1010
+  sample_sentence: 1860—1910》（The Rise of Big Business, 1860—1910）揭示了业务的扩展在19世纪时期成为设计发展的动力。
+  mentions: 1
+  status: candidate
+  figures: []
+- name: 《奴隶解放宣言》
+  name_en: ''
+  names_in_text:
+  - 《奴隶解放宣言》
+  type_hint: publication
+  hint_by:
+  - 书名号
+  segments:
+  - c13.s04.p12
+  lines:
+  - 159
+  sample_sentence: 设计学校最初是在北方建立起来的，最早的生产中心也正是出现在那里，而这一趋势在内战之后向西扩展。
+  mentions: 1
+  status: candidate
+  figures: []
+- name: 《妇女馆的艺术与工艺》
+  name_en: ''
+  names_in_text:
+  - 《妇女馆的艺术与工艺》
+  type_hint: publication
+  hint_by:
+  - 书名号
+  segments:
+  - c13.s15.p03
+  lines:
+  - 509
+  sample_sentence: 追随费城百年博览会的脚步，芝加哥博览会也有一个妇女馆，其室内环境由坎迪斯·惠勒（Candace Wheeler）规划和设计。
+  mentions: 1
+  status: candidate
+  figures: []
+- name: 《家具世界》
+  name_en: ''
+  names_in_text:
+  - 《家具世界》
+  type_hint: publication
+  hint_by:
+  - 书名号
+  segments:
+  - c13.s27.p03
+  lines:
+  - 1012
+  sample_sentence: 这一时期虽然没有关于美国设计教育的针对性研究，但斯图亚特·麦克唐纳（Stuart Macdonald）在《艺术教育的历史和哲学》（The History and
+  mentions: 1
+  status: candidate
+  figures: []
+- name: 《家具制造中的技术创新与设计经济学》
+  name_en: ''
+  names_in_text:
+  - 《家具制造中的技术创新与设计经济学》
+  type_hint: publication
+  hint_by:
+  - 书名号
+  segments:
+  - c13.s27.p03
+  lines:
+  - 1012
+  sample_sentence: 这一时期虽然没有关于美国设计教育的针对性研究，但斯图亚特·麦克唐纳（Stuart Macdonald）在《艺术教育的历史和哲学》（The History and
+  mentions: 1
+  status: candidate
+  figures: []
+- name: 《寻找为节省劳力的发明》
+  name_en: ''
+  names_in_text:
+  - 《寻找为节省劳力的发明》
+  type_hint: publication
+  hint_by:
+  - 书名号
+  segments:
+  - c13.s27.p04
+  lines:
+  - 1014
+  sample_sentence: 有关美国的技术和发明主题的书籍有很多。
+  mentions: 1
+  status: candidate
+  figures: []
+- name: 《工艺家具设计：大急流城的贡献，1895—1915》
+  name_en: ''
+  names_in_text:
+  - 《工艺家具设计：大急流城的贡献，1895—1915》
+  type_hint: publication
+  hint_by:
+  - 书名号
+  segments:
+  - c13.s27.p03
+  lines:
+  - 1012
+  sample_sentence: 这一时期虽然没有关于美国设计教育的针对性研究，但斯图亚特·麦克唐纳（Stuart Macdonald）在《艺术教育的历史和哲学》（The History and
+  mentions: 1
+  status: candidate
+  figures: []
+- name: 《工艺美术运动的篇章》
+  name_en: ''
+  names_in_text:
+  - 《工艺美术运动的篇章》
+  type_hint: publication
+  hint_by:
+  - 书名号
+  segments:
+  - c13.s08.p05
+  lines:
+  - 252
+  sample_sentence: 拉斯金和莫里斯提倡以小工坊为社会生产的基本单位。
+  mentions: 1
+  status: candidate
+  figures: []
+- name: 《布拉德利：他的书》
+  name_en: ''
+  names_in_text:
+  - 《布拉德利：他的书》
+  type_hint: publication
+  hint_by:
+  - 书名号
+  segments:
+  - c13.s24.p12
+  lines:
+  - 961
+  sample_sentence: 1894年，布拉德利离开芝加哥，前往马萨诸塞州的斯普林菲尔德，在那里，他继续着自由设计师的工作，为自行车、报纸和成药的生产商们创作招贴和其他平面作品。
+  mentions: 1
+  status: candidate
+  figures: []
+- name: 《弗兰克·劳埃德·赖特的装饰设计》
+  name_en: ''
+  names_in_text:
+  - 《弗兰克·劳埃德·赖特的装饰设计》
+  type_hint: publication
+  hint_by:
+  - 书名号
+  segments:
+  - c13.s27.p03
+  lines:
+  - 1012
+  sample_sentence: 这一时期虽然没有关于美国设计教育的针对性研究，但斯图亚特·麦克唐纳（Stuart Macdonald）在《艺术教育的历史和哲学》（The History and
+  mentions: 1
+  status: candidate
+  figures: []
+- name: 《弗兰克·莱斯利图报》
+  name_en: ''
+  names_in_text:
+  - 《弗兰克·莱斯利图报》
+  type_hint: work
+  hint_by:
+  - 图版图13.21
+  segments: []
+  lines:
+  - 617
+  sample_sentence: 《弗兰克·莱斯利图报》，1858 年 5 月 22 日，关于 “猪食牛奶生意” 丑闻的报道。
+  mentions: 1
+  status: candidate
+  figures:
+  - 图13.21
+- name: 《形式与功能》
+  name_en: ''
+  names_in_text:
+  - 《形式与功能》
+  type_hint: publication
+  hint_by:
+  - 书名号
+  segments:
+  - c13.s01.p08
+  lines:
+  - 23
+  sample_sentence: （Horatio Greenough, 1805—1852 年）提出了一个早期论点，将简洁视作美国设计美学的根基。
+  mentions: 1
+  status: candidate
+  figures: []
+- name: 《德国艺术与装饰》
+  name_en: ''
+  names_in_text:
+  - 《德国艺术与装饰》
+  type_hint: publication
+  hint_by:
+  - 书名号
+  segments:
+  - c13.s09.p18
+  lines:
+  - 348
+  sample_sentence: 在东奥罗拉，哈伯德建立起手工艺者和学徒的工作社群，它以最为松散的方式仿照了阿什比的英国祁坪凯姆敦的手工艺行会。
+  mentions: 1
+  status: candidate
+  figures: []
+- name: 《心情》
+  name_en: ''
+  names_in_text:
+  - 《心情》
+  type_hint: publication
+  hint_by:
+  - 书名号
+  segments:
+  - c13.s23.p08
+  lines:
+  - 926
+  sample_sentence: 斯通和金博尔公司（Stone & Kimball）等一些小型印刷所都跟随了大发行量期刊的步伐。
+  mentions: 1
+  status: candidate
+  figures: []
+- name: 《心若号角》
+  name_en: ''
+  names_in_text:
+  - 《心若号角》
+  type_hint: publication
+  hint_by:
+  - 书名号
+  segments:
+  - c13.s24.p11
+  lines:
+  - 959
+  sample_sentence: 布拉德利还从斯通和金博尔公司接到了很多项目，尤其是一系列宣传《小伙子》杂志的招贴。
+  mentions: 1
+  status: candidate
+  figures: []
+- name: 《戈迪淑女》
+  name_en: ''
+  names_in_text:
+  - 《戈迪淑女》
+  type_hint: publication
+  hint_by:
+  - 书名号
+  segments:
+  - c13.s18.p06
+  lines:
+  - 581
+  sample_sentence: 有一些杂志先于《哈珀周刊》强调插画的重要性，包括《戈迪淑女》（Godey's Lady's Book）和《格雷厄姆绅士淑女杂志》（Graham's Lady's
+  mentions: 1
+  status: candidate
+  figures: []
+- name: 《手 《工艺者》
+  name_en: ''
+  names_in_text:
+  - 《手 《工艺者》
+  type_hint: publication
+  hint_by:
+  - 书名号
+  segments:
+  - c13.s08.p09
+  lines:
+  - 260
+  sample_sentence: 斯蒂克利在1901年创办了自己的杂志《手 《工艺者》（The Craftsman），以刊登他的家具并发表对于生活方式的观点。
+  mentions: 1
+  status: candidate
+  figures: []
+- name: 《手工艺者》
+  name_en: ''
+  names_in_text:
+  - 《手工艺者》
+  type_hint: publication
+  hint_by:
+  - 书名号
+  segments:
+  - c13.s08.p10
+  lines:
+  - 262
+  sample_sentence: 《手工艺者》的发行遍及美国各地，它极大地推广了工艺美术运动的理念。
+  mentions: 1
+  status: candidate
+  figures: []
+- name: 《手绘素描与设计教师手册》
+  name_en: ''
+  names_in_text:
+  - 《手绘素描与设计教师手册》
+  type_hint: publication
+  hint_by:
+  - 书名号
+  segments:
+  - c13.s04.p10
+  lines:
+  - 155
+  sample_sentence: 英式设计教育体制在美国由沃尔特·史密斯（Walter Smith, 1836—1886年）得以发扬光大，此人是亨利·科尔设计学校的毕业生以及利兹艺术学校的前任校
+  mentions: 1
+  status: candidate
+  figures: []
+- name: 《托马斯·戴的家具设计》
+  name_en: ''
+  names_in_text:
+  - 《托马斯·戴的家具设计》
+  type_hint: publication
+  hint_by:
+  - 书名号
+  segments:
+  - c13.s27.p05
+  lines:
+  - 1016
+  sample_sentence: 的《美国图书设计与威廉·莫里斯》（American Book Design and William Morris）。
+  mentions: 1
+  status: candidate
+  figures: []
+- name: 《承诺与产品》
+  name_en: ''
+  names_in_text:
+  - 《承诺与产品》
+  type_hint: publication
+  hint_by:
+  - 书名号
+  segments:
+  - c13.s27.p05
+  lines:
+  - 1016
+  sample_sentence: 的《美国图书设计与威廉·莫里斯》（American Book Design and William Morris）。
+  mentions: 1
+  status: candidate
+  figures: []
+- name: 《技术史（卷5）》
+  name_en: ''
+  names_in_text:
+  - 《技术史（卷5）》
+  type_hint: publication
+  hint_by:
+  - 书名号
+  segments:
+  - c13.s27.p04
+  lines:
+  - 1014
+  sample_sentence: 有关美国的技术和发明主题的书籍有很多。
+  mentions: 1
+  status: candidate
+  figures: []
+- name: 《斯克里布纳月刊》
+  name_en: ''
+  names_in_text:
+  - 《斯克里布纳月刊》
+  type_hint: publication
+  hint_by:
+  - 书名号
+  segments:
+  - c13.s18.p11
+  lines:
+  - 623
+  sample_sentence: 除《莱斯利》之外，其他一些竞争者也在挑战哈珀出版帝国的霸主地位。
+  mentions: 1
+  status: candidate
+  figures: []
+- name: 《时尚芭莎》
+  name_en: ''
+  names_in_text:
+  - 《时尚芭莎》
+  type_hint: publication
+  hint_by:
+  - 书名号
+  segments:
+  - c13.s18.p02
+  lines:
+  - 573
+  sample_sentence: Magazine)出现在1850年，《哈珀周刊》(Harper's Weekly)出现在1857年，女性杂志《时尚芭莎》（Harper's Bazar）出现于1
+  mentions: 1
+  status: candidate
+  figures: []
+- name: 《有品位和没品位》
+  name_en: ''
+  names_in_text:
+  - 《有品位和没品位》
+  type_hint: publication
+  hint_by:
+  - 书名号
+  segments:
+  - c13.s09.p22
+  lines:
+  - 363
+  sample_sentence: 1863—1930年）编辑，这位设计改革家在《淑女之家杂志》成功地发起了一场运动，改进了美国火车车厢的过分华丽的装饰。
+  mentions: 1
+  status: candidate
+  figures: []
+- name: 《有色美国人杂志》
+  name_en: ''
+  names_in_text:
+  - 《有色美国人杂志》
+  type_hint: publication
+  hint_by:
+  - 书名号
+  segments:
+  - c13.s20.p27
+  lines:
+  - 827
+  sample_sentence: 随着美国对于墨西哥北部的侵占，西班牙语新闻在新吞并的领土上继续使用，而在19世纪，总共有130种西班牙语报纸。
+  mentions: 1
+  status: candidate
+  figures: []
+- name: 《机械化指挥：对匿名历史的贡献》
+  name_en: ''
+  names_in_text:
+  - 《机械化指挥：对匿名历史的贡献》
+  type_hint: publication
+  hint_by:
+  - 书名号
+  segments:
+  - c13.s27.p02
+  lines:
+  - 1010
+  sample_sentence: 1860—1910》（The Rise of Big Business, 1860—1910）揭示了业务的扩展在19世纪时期成为设计发展的动力。
+  mentions: 1
+  status: candidate
+  figures: []
+- name: 《杉多尔》
+  name_en: ''
+  names_in_text:
+  - 《杉多尔》
+  type_hint: publication
+  hint_by:
+  - 书名号
+  segments:
+  - c13.s21.p14
+  lines:
+  - 875
+  sample_sentence: 这种超越在他的第二种字体杉多尔中表现出来，这是在蒙台涅12年之后设计的。
+  mentions: 1
+  status: candidate
+  figures: []
+- name: 《格里森画室伴侣》
+  name_en: ''
+  names_in_text:
+  - 《格里森画室伴侣》
+  type_hint: publication
+  hint_by:
+  - 书名号
+  segments:
+  - c13.s18.p06
+  lines:
+  - 581
+  sample_sentence: 有一些杂志先于《哈珀周刊》强调插画的重要性，包括《戈迪淑女》（Godey's Lady's Book）和《格雷厄姆绅士淑女杂志》（Graham's Lady's
+  mentions: 1
+  status: candidate
+  figures: []
+- name: 《格雷厄姆绅士淑女杂志》
+  name_en: ''
+  names_in_text:
+  - 《格雷厄姆绅士淑女杂志》
+  type_hint: publication
+  hint_by:
+  - 书名号
+  segments:
+  - c13.s18.p06
+  lines:
+  - 581
+  sample_sentence: 有一些杂志先于《哈珀周刊》强调插画的重要性，包括《戈迪淑女》（Godey's Lady's Book）和《格雷厄姆绅士淑女杂志》（Graham's Lady's
+  mentions: 1
+  status: candidate
+  figures: []
+- name: 《民主艺术》
+  name_en: ''
+  names_in_text:
+  - 《民主艺术》
+  type_hint: publication
+  hint_by:
+  - 书名号
+  segments:
+  - c13.s27.p04
+  lines:
+  - 1014
+  sample_sentence: 有关美国的技术和发明主题的书籍有很多。
+  mentions: 1
+  status: candidate
+  figures: []
+- name: 《民族报》
+  name_en: ''
+  names_in_text:
+  - 《民族报》
+  type_hint: publication
+  hint_by:
+  - 书名号
+  segments:
+  - c13.s16.p01
+  lines:
+  - 517
+  sample_sentence: 在1874年的一篇文章里，《民族报》（The Nation）编辑劳伦斯·戈德金（Lawrence Godkin）创造了“多彩文明”（chromo-civiliz
+  mentions: 1
+  status: candidate
+  figures: []
+- name: 《消费者指南》
+  name_en: ''
+  names_in_text:
+  - 《消费者指南》
+  type_hint: publication
+  hint_by:
+  - 书名号
+  segments:
+  - c13.s16.p09
+  lines:
+  - 533
+  sample_sentence: 1828年，平版印刷在美国首度被用于商业。
+  mentions: 1
+  status: candidate
+  figures: []
+- name: 《猫头鹰》
+  name_en: ''
+  names_in_text:
+  - 《猫头鹰》
+  type_hint: publication
+  hint_by:
+  - 书名号
+  segments:
+  - c13.s23.p08
+  lines:
+  - 926
+  sample_sentence: 斯通和金博尔公司（Stone & Kimball）等一些小型印刷所都跟随了大发行量期刊的步伐。
+  mentions: 1
+  status: candidate
+  figures: []
+- name: 《现代艺术》
+  name_en: ''
+  names_in_text:
+  - 《现代艺术》
+  type_hint: publication
+  hint_by:
+  - 书名号
+  segments:
+  - c13.s21.p07
+  lines:
+  - 843
+  sample_sentence: 尽管罗杰斯为芝加哥小型印刷所打工，他当时居住在波士顿。
+  mentions: 1
+  status: candidate
+  figures: []
+- name: 《目录与计数：西尔斯·罗巴克公司的历史》
+  name_en: ''
+  names_in_text:
+  - 《目录与计数：西尔斯·罗巴克公司的历史》
+  type_hint: publication
+  hint_by:
+  - 书名号
+  segments:
+  - c13.s27.p04
+  lines:
+  - 1014
+  sample_sentence: 有关美国的技术和发明主题的书籍有很多。
+  mentions: 1
+  status: candidate
+  figures: []
+- name: 《移居法》
+  name_en: ''
+  names_in_text:
+  - 《移居法》
+  type_hint: publication
+  hint_by:
+  - 书名号
+  segments:
+  - c13.s01.p03
+  lines:
+  - 13
+  sample_sentence: 至内战结束，大部分生产制造产业集中在东北部。
+  mentions: 1
+  status: candidate
+  figures: []
+- name: 《红字》
+  name_en: ''
+  names_in_text:
+  - 《红字》
+  type_hint: publication
+  hint_by:
+  - 书名号
+  segments:
+  - c13.s23.p08
+  lines:
+  - 926
+  sample_sentence: 斯通和金博尔公司（Stone & Kimball）等一些小型印刷所都跟随了大发行量期刊的步伐。
+  mentions: 1
+  status: candidate
+  figures: []
+- name: 《约翰·亨利·贝尔特的家具和洛可可风格的复兴》
+  name_en: ''
+  names_in_text:
+  - 《约翰·亨利·贝尔特的家具和洛可可风格的复兴》
+  type_hint: publication
+  hint_by:
+  - 书名号
+  segments:
+  - c13.s27.p03
+  lines:
+  - 1012
+  sample_sentence: 这一时期虽然没有关于美国设计教育的针对性研究，但斯图亚特·麦克唐纳（Stuart Macdonald）在《艺术教育的历史和哲学》（The History and
+  mentions: 1
+  status: candidate
+  figures: []
+- name: 《纽约世界报》
+  name_en: ''
+  names_in_text:
+  - 《纽约世界报》
+  type_hint: publication
+  hint_by:
+  - 书名号
+  segments:
+  - c13.s19.p02
+  lines:
+  - 631
+  sample_sentence: Gordon Bennett）的《纽约先驱报》（New York Herald）第一个将新闻图画作为其报道的一部分。
+  mentions: 1
+  status: candidate
+  figures: []
+- name: 《纽约先驱报》
+  name_en: ''
+  names_in_text:
+  - 《纽约先驱报》
+  type_hint: publication
+  hint_by:
+  - 书名号
+  segments:
+  - c13.s19.p02
+  lines:
+  - 631
+  sample_sentence: Gordon Bennett）的《纽约先驱报》（New York Herald）第一个将新闻图画作为其报道的一部分。
+  mentions: 1
+  status: candidate
+  figures: []
+- name: 《纽约每日画报》
+  name_en: ''
+  names_in_text:
+  - 《纽约每日画报》
+  type_hint: publication
+  hint_by:
+  - 书名号
+  segments:
+  - c13.s16.p16
+  lines:
+  - 559
+  sample_sentence: 一系列发明使得照片的凸版印刷成为可能，这有赖于依据加尔文·莫斯（John Calvin Moss, 1838—1892年）的照相凸版术和费尔明·吉洛特（1820
+  mentions: 1
+  status: candidate
+  figures: []
+- name: 《美丽之家》
+  name_en: ''
+  names_in_text:
+  - 《美丽之家》
+  type_hint: publication
+  hint_by:
+  - 书名号
+  segments:
+  - c13.s24.p06
+  lines:
+  - 943
+  sample_sentence: 在芝加哥时，高迪作为印刷商和设计师的各类活动开始显现出一名自由商业艺术家的事业可能呈现的样子。
+  mentions: 1
+  status: candidate
+  figures: []
+- name: 《美丽的家》
+  name_en: ''
+  names_in_text:
+  - 《美丽的家》
+  type_hint: publication
+  hint_by:
+  - 书名号
+  segments:
+  - c13.s09.p20
+  lines:
+  - 352
+  sample_sentence: 工艺美术运动的趣味得以推广的另一种方式是大众性杂志，如《美丽的家》（House Beautiful）和《淑女之家杂志》（Ladies' Home Journal
+  mentions: 1
+  status: candidate
+  figures: []
+- name: 《美国之声》
+  name_en: ''
+  names_in_text:
+  - 《美国之声》
+  type_hint: publication
+  hint_by:
+  - 书名号
+  segments:
+  - c13.s20.p27
+  lines:
+  - 827
+  sample_sentence: 随着美国对于墨西哥北部的侵占，西班牙语新闻在新吞并的领土上继续使用，而在19世纪，总共有130种西班牙语报纸。
+  mentions: 1
+  status: candidate
+  figures: []
+- name: 《美国之星》
+  name_en: ''
+  names_in_text:
+  - 《美国之星》
+  type_hint: publication
+  hint_by:
+  - 书名号
+  segments:
+  - c13.s19.p04
+  lines:
+  - 635
+  sample_sentence: 最早的种群报纸和期刊生产成本很低，读者群相对较小。
+  mentions: 1
+  status: candidate
+  figures: []
+- name: 《美国制造业的历史第二卷，1860—1893》
+  name_en: ''
+  names_in_text:
+  - 《美国制造业的历史第二卷，1860—1893》
+  type_hint: publication
+  hint_by:
+  - 书名号
+  segments:
+  - c13.s27.p01
+  lines:
+  - 1000
+  sample_sentence: '亚瑟·普洛斯（Arthur Pulos）的《美国设计伦理：工业设计史》（American Design Ethic: A History of Industri'
+  mentions: 1
+  status: candidate
+  figures: []
+- name: 《美国图书设计与威廉·莫里斯》
+  name_en: ''
+  names_in_text:
+  - 《美国图书设计与威廉·莫里斯》
+  type_hint: publication
+  hint_by:
+  - 书名号
+  segments:
+  - c13.s27.p05
+  lines:
+  - 1016
+  sample_sentence: 的《美国图书设计与威廉·莫里斯》（American Book Design and William Morris）。
+  mentions: 1
+  status: candidate
+  figures: []
+- name: 《美国妇女的家》
+  name_en: ''
+  names_in_text:
+  - 《美国妇女的家》
+  type_hint: publication
+  hint_by:
+  - 书名号
+  segments:
+  - c13.s14.p03
+  lines:
+  - 450
+  sample_sentence: 对于凯瑟琳·比切（Catharine Beecher, 1800—1878年）来说，家务活儿是为了拥有权力而不是委身于人的。
+  mentions: 1
+  status: candidate
+  figures: []
+- name: 《美国家具史》
+  name_en: ''
+  names_in_text:
+  - 《美国家具史》
+  type_hint: publication
+  hint_by:
+  - 书名号
+  segments:
+  - c13.s27.p03
+  lines:
+  - 1012
+  sample_sentence: 这一时期虽然没有关于美国设计教育的针对性研究，但斯图亚特·麦克唐纳（Stuart Macdonald）在《艺术教育的历史和哲学》（The History and
+  mentions: 1
+  status: candidate
+  figures: []
+- name: 《美国家用制造（1640—1860）》
+  name_en: ''
+  names_in_text:
+  - 《美国家用制造（1640—1860）》
+  type_hint: publication
+  hint_by:
+  - 书名号
+  segments:
+  - c13.s27.p04
+  lines:
+  - 1014
+  sample_sentence: 有关美国的技术和发明主题的书籍有很多。
+  mentions: 1
+  status: candidate
+  figures: []
+- name: 《美国小册子》
+  name_en: ''
+  names_in_text:
+  - 《美国小册子》
+  type_hint: publication
+  hint_by:
+  - 书名号
+  segments:
+  - c13.s24.p12
+  lines:
+  - 961
+  sample_sentence: 1894年，布拉德利离开芝加哥，前往马萨诸塞州的斯普林菲尔德，在那里，他继续着自由设计师的工作，为自行车、报纸和成药的生产商们创作招贴和其他平面作品。
+  mentions: 1
+  status: candidate
+  figures: []
+- name: 《美国平面艺术 200 年》
+  name_en: ''
+  names_in_text:
+  - 《美国平面艺术 200 年》
+  type_hint: publication
+  hint_by:
+  - 书名号
+  segments:
+  - c13.s27.p04
+  lines:
+  - 1014
+  sample_sentence: 有关美国的技术和发明主题的书籍有很多。
+  mentions: 1
+  status: candidate
+  figures: []
+- name: 《美国平面艺术》
+  name_en: ''
+  names_in_text:
+  - 《美国平面艺术》
+  type_hint: publication
+  hint_by:
+  - 书名号
+  segments:
+  - c13.s27.p04
+  lines:
+  - 1014
+  sample_sentence: 有关美国的技术和发明主题的书籍有很多。
+  mentions: 1
+  status: candidate
+  figures: []
+- name: 《美国平面设计的起源，1870—1920》
+  name_en: ''
+  names_in_text:
+  - 《美国平面设计的起源，1870—1920》
+  type_hint: publication
+  hint_by:
+  - 书名号
+  segments:
+  - c13.s27.p04
+  lines:
+  - 1014
+  sample_sentence: 有关美国的技术和发明主题的书籍有很多。
+  mentions: 1
+  status: candidate
+  figures: []
+- name: 《美国广告海报200年》
+  name_en: ''
+  names_in_text:
+  - 《美国广告海报200年》
+  type_hint: publication
+  hint_by:
+  - 书名号
+  segments:
+  - c13.s27.p05
+  lines:
+  - 1016
+  sample_sentence: 的《美国图书设计与威廉·莫里斯》（American Book Design and William Morris）。
+  mentions: 1
+  status: candidate
+  figures: []
+- name: 《美国技术：个人与思想的历史》
+  name_en: ''
+  names_in_text:
+  - 《美国技术：个人与思想的历史》
+  type_hint: publication
+  hint_by:
+  - 书名号
+  segments:
+  - c13.s27.p04
+  lines:
+  - 1014
+  sample_sentence: 有关美国的技术和发明主题的书籍有很多。
+  mentions: 1
+  status: candidate
+  figures: []
+- name: 《美国杂志》
+  name_en: ''
+  names_in_text:
+  - 《美国杂志》
+  type_hint: publication
+  hint_by:
+  - 书名号
+  segments:
+  - c13.s27.p04
+  lines:
+  - 1014
+  sample_sentence: 有关美国的技术和发明主题的书籍有很多。
+  mentions: 1
+  status: candidate
+  figures: []
+- name: 《美国海报复兴：海报设计的伟大时代，1890—1900》
+  name_en: ''
+  names_in_text:
+  - 《美国海报复兴：海报设计的伟大时代，1890—1900》
+  type_hint: publication
+  hint_by:
+  - 书名号
+  segments:
+  - c13.s27.p05
+  lines:
+  - 1016
+  sample_sentence: 的《美国图书设计与威廉·莫里斯》（American Book Design and William Morris）。
+  mentions: 1
+  status: candidate
+  figures: []
+- name: 《美国的印刷书》
+  name_en: ''
+  names_in_text:
+  - 《美国的印刷书》
+  type_hint: publication
+  hint_by:
+  - 书名号
+  segments:
+  - c13.s27.p04
+  lines:
+  - 1014
+  sample_sentence: 有关美国的技术和发明主题的书籍有很多。
+  mentions: 1
+  status: candidate
+  figures: []
+- name: 《美国的大工业》
+  name_en: ''
+  names_in_text:
+  - 《美国的大工业》
+  type_hint: publication
+  hint_by:
+  - 书名号
+  segments:
+  - c13.s27.p04
+  lines:
+  - 1014
+  sample_sentence: 有关美国的技术和发明主题的书籍有很多。
+  mentions: 1
+  status: candidate
+  figures: []
+- name: 《美国的民族出版社：历史分析与指南》
+  name_en: ''
+  names_in_text:
+  - 《美国的民族出版社：历史分析与指南》
+  type_hint: publication
+  hint_by:
+  - 书名号
+  segments:
+  - c13.s27.p04
+  lines:
+  - 1014
+  sample_sentence: 有关美国的技术和发明主题的书籍有很多。
+  mentions: 1
+  status: candidate
+  figures: []
+- name: 《美国的艺术和手工艺运动，1876—1916》
+  name_en: ''
+  names_in_text:
+  - 《美国的艺术和手工艺运动，1876—1916》
+  type_hint: publication
+  hint_by:
+  - 书名号
+  segments:
+  - c13.s27.p03
+  lines:
+  - 1012
+  sample_sentence: 这一时期虽然没有关于美国设计教育的针对性研究，但斯图亚特·麦克唐纳（Stuart Macdonald）在《艺术教育的历史和哲学》（The History and
+  mentions: 1
+  status: candidate
+  figures: []
+- name: 《美国科技的社会史》
+  name_en: ''
+  names_in_text:
+  - 《美国科技的社会史》
+  type_hint: publication
+  hint_by:
+  - 书名号
+  segments:
+  - c13.s27.p04
+  lines:
+  - 1014
+  sample_sentence: 有关美国的技术和发明主题的书籍有很多。
+  mentions: 1
+  status: candidate
+  figures: []
+- name: 《美国符号》
+  name_en: ''
+  names_in_text:
+  - 《美国符号》
+  type_hint: publication
+  hint_by:
+  - 书名号
+  segments:
+  - c13.s27.p05
+  lines:
+  - 1016
+  sample_sentence: 的《美国图书设计与威廉·莫里斯》（American Book Design and William Morris）。
+  mentions: 1
+  status: candidate
+  figures: []
+- name: 《美国设计》
+  name_en: ''
+  names_in_text:
+  - 《美国设计》
+  type_hint: publication
+  hint_by:
+  - 书名号
+  segments:
+  - c13.s27.p01
+  lines:
+  - 1000
+  sample_sentence: '亚瑟·普洛斯（Arthur Pulos）的《美国设计伦理：工业设计史》（American Design Ethic: A History of Industri'
+  mentions: 1
+  status: candidate
+  figures: []
+- name: 《美国设计伦理：工业设计史》
+  name_en: ''
+  names_in_text:
+  - 《美国设计伦理：工业设计史》
+  type_hint: publication
+  hint_by:
+  - 书名号
+  segments:
+  - c13.s27.p01
+  lines:
+  - 1000
+  sample_sentence: '亚瑟·普洛斯（Arthur Pulos）的《美国设计伦理：工业设计史》（American Design Ethic: A History of Industri'
+  mentions: 1
+  status: candidate
+  figures: []
+- name: 《美国震颤派及其家具设计》
+  name_en: ''
+  names_in_text:
+  - 《美国震颤派及其家具设计》
+  type_hint: publication
+  hint_by:
+  - 书名号
+  segments:
+  - c13.s27.p03
+  lines:
+  - 1012
+  sample_sentence: 这一时期虽然没有关于美国设计教育的针对性研究，但斯图亚特·麦克唐纳（Stuart Macdonald）在《艺术教育的历史和哲学》（The History and
+  mentions: 1
+  status: candidate
+  figures: []
+- name: 《美的追求：美国人与美学运动》
+  name_en: ''
+  names_in_text:
+  - 《美的追求：美国人与美学运动》
+  type_hint: publication
+  hint_by:
+  - 书名号
+  segments:
+  - c13.s27.p03
+  lines:
+  - 1012
+  sample_sentence: 这一时期虽然没有关于美国设计教育的针对性研究，但斯图亚特·麦克唐纳（Stuart Macdonald）在《艺术教育的历史和哲学》（The History and
+  mentions: 1
+  status: candidate
+  figures: []
+- name: 《船体房屋与芝加哥工艺美术运动》
+  name_en: ''
+  names_in_text:
+  - 《船体房屋与芝加哥工艺美术运动》
+  type_hint: publication
+  hint_by:
+  - 书名号
+  segments:
+  - c13.s27.p03
+  lines:
+  - 1012
+  sample_sentence: 这一时期虽然没有关于美国设计教育的针对性研究，但斯图亚特·麦克唐纳（Stuart Macdonald）在《艺术教育的历史和哲学》（The History and
+  mentions: 1
+  status: candidate
+  figures: []
+- name: 《艺术和劳工：拉斯金、莫里斯和美国的工匠理想》
+  name_en: ''
+  names_in_text:
+  - 《艺术和劳工：拉斯金、莫里斯和美国的工匠理想》
+  type_hint: publication
+  hint_by:
+  - 书名号
+  segments:
+  - c13.s27.p03
+  lines:
+  - 1012
+  sample_sentence: 这一时期虽然没有关于美国设计教育的针对性研究，但斯图亚特·麦克唐纳（Stuart Macdonald）在《艺术教育的历史和哲学》（The History and
+  mentions: 1
+  status: candidate
+  figures: []
+- name: 《艺术和手工艺运动的历史篇章》
+  name_en: ''
+  names_in_text:
+  - 《艺术和手工艺运动的历史篇章》
+  type_hint: publication
+  hint_by:
+  - 书名号
+  segments:
+  - c13.s27.p03
+  lines:
+  - 1012
+  sample_sentence: 这一时期虽然没有关于美国设计教育的针对性研究，但斯图亚特·麦克唐纳（Stuart Macdonald）在《艺术教育的历史和哲学》（The History and
+  mentions: 1
+  status: candidate
+  figures: []
+- name: 《艺术教育的历史和哲学》
+  name_en: ''
+  names_in_text:
+  - 《艺术教育的历史和哲学》
+  type_hint: publication
+  hint_by:
+  - 书名号
+  segments:
+  - c13.s27.p03
+  lines:
+  - 1012
+  sample_sentence: 这一时期虽然没有关于美国设计教育的针对性研究，但斯图亚特·麦克唐纳（Stuart Macdonald）在《艺术教育的历史和哲学》（The History and
+  mentions: 1
+  status: candidate
+  figures: []
+- name: 《艺术的敏锐感：十九世纪费城的非洲裔美国物质文化》
+  name_en: ''
+  names_in_text:
+  - 《艺术的敏锐感：十九世纪费城的非洲裔美国物质文化》
+  type_hint: publication
+  hint_by:
+  - 书名号
+  segments:
+  - c13.s27.p05
+  lines:
+  - 1016
+  sample_sentence: 的《美国图书设计与威廉·莫里斯》（American Book Design and William Morris）。
+  mentions: 1
+  status: candidate
+  figures: []
+- name: 《芝加哥家具：艺术，工艺与产业，1833—1933》
+  name_en: ''
+  names_in_text:
+  - 《芝加哥家具：艺术，工艺与产业，1833—1933》
+  type_hint: publication
+  hint_by:
+  - 书名号
+  segments:
+  - c13.s27.p03
+  lines:
+  - 1012
+  sample_sentence: 这一时期虽然没有关于美国设计教育的针对性研究，但斯图亚特·麦克唐纳（Stuart Macdonald）在《艺术教育的历史和哲学》（The History and
+  mentions: 1
+  status: candidate
+  figures: []
+- name: 《莎乐美》
+  name_en: ''
+  names_in_text:
+  - 《莎乐美》
+  type_hint: publication
+  hint_by:
+  - 书名号
+  segments:
+  - c13.s21.p03
+  lines:
+  - 835
+  sample_sentence: 在英国，工艺美术运动的印刷所在挑战该国印刷品质的平庸，同样，在美国，受到工艺美术运动影响的小型印刷所对于美国的印刷业也产生了同样的作用。
+  mentions: 1
+  status: candidate
+  figures: []
+- name: 《装饰艺术》
+  name_en: ''
+  names_in_text:
+  - 《装饰艺术》
+  type_hint: publication
+  hint_by:
+  - 书名号
+  segments:
+  - c13.s09.p18
+  lines:
+  - 348
+  sample_sentence: 在东奥罗拉，哈伯德建立起手工艺者和学徒的工作社群，它以最为松散的方式仿照了阿什比的英国祁坪凯姆敦的手工艺行会。
+  mentions: 1
+  status: candidate
+  figures: []
+- name: 《装饰艺术中的技术创新》
+  name_en: ''
+  names_in_text:
+  - 《装饰艺术中的技术创新》
+  type_hint: publication
+  hint_by:
+  - 书名号
+  segments:
+  - c13.s27.p04
+  lines:
+  - 1014
+  sample_sentence: 有关美国的技术和发明主题的书籍有很多。
+  mentions: 1
+  status: candidate
+  figures: []
+- name: 《解放》
+  name_en: ''
+  names_in_text:
+  - 《解放》
+  type_hint: publication
+  hint_by:
+  - 书名号
+  segments:
+  - c13.s18.p05
+  lines:
+  - 579
+  sample_sentence: 《哈珀周刊》的另一位以夸大报道内战起家的画家是托马斯·纳斯特（Thomas Nast, 1840—1902年）。
+  mentions: 1
+  status: candidate
+  figures: []
+- name: 《设计百年：1876年费城国际展览的历史》
+  name_en: ''
+  names_in_text:
+  - 《设计百年：1876年费城国际展览的历史》
+  type_hint: publication
+  hint_by:
+  - 书名号
+  segments:
+  - c13.s27.p02
+  lines:
+  - 1010
+  sample_sentence: 1860—1910》（The Rise of Big Business, 1860—1910）揭示了业务的扩展在19世纪时期成为设计发展的动力。
+  mentions: 1
+  status: candidate
+  figures: []
+- name: 《路标》
+  name_en: ''
+  names_in_text:
+  - 《路标》
+  type_hint: publication
+  hint_by:
+  - 书名号
+  segments:
+  - c13.s02.p04
+  lines:
+  - 33
+  sample_sentence: 在安·李的倡导下，震颤派成员力图避免过度与奢华，他们相信美是一种使用的功能并由此拒绝过度装饰。
+  mentions: 1
+  status: candidate
+  figures: []
+- name: 《辉煌的企业：1876年百年纪念展以及首席建 筑师 H.J. 施瓦茨曼》
+  name_en: ''
+  names_in_text:
+  - 《辉煌的企业：1876年百年纪念展以及首席建 筑师 H.J. 施瓦茨曼》
+  type_hint: publication
+  hint_by:
+  - 书名号
+  segments:
+  - c13.s27.p02
+  lines:
+  - 1010
+  sample_sentence: 1860—1910》（The Rise of Big Business, 1860—1910）揭示了业务的扩展在19世纪时期成为设计发展的动力。
+  mentions: 1
+  status: candidate
+  figures: []
+- name: 《通俗工业艺术教育》
+  name_en: ''
+  names_in_text:
+  - 《通俗工业艺术教育》
+  type_hint: publication
+  hint_by:
+  - 书名号
+  segments:
+  - c13.s04.p11
+  lines:
+  - 157
+  sample_sentence: 史密斯在担任马萨诸塞州州立美术师范学校校长时发挥了最大的作用。
+  mentions: 1
+  status: candidate
+  figures: []
+- name: 《道格拉斯月刊》
+  name_en: ''
+  names_in_text:
+  - 《道格拉斯月刊》
+  type_hint: publication
+  hint_by:
+  - 书名号
+  segments:
+  - c13.s20.p27
+  lines:
+  - 827
+  sample_sentence: 随着美国对于墨西哥北部的侵占，西班牙语新闻在新吞并的领土上继续使用，而在19世纪，总共有130种西班牙语报纸。
+  mentions: 1
+  status: candidate
+  figures: []
+- name: 《重新评估》
+  name_en: ''
+  names_in_text:
+  - 《重新评估》
+  type_hint: publication
+  hint_by:
+  - 书名号
+  segments:
+  - c13.s27.p05
+  lines:
+  - 1016
+  sample_sentence: 的《美国图书设计与威廉·莫里斯》（American Book Design and William Morris）。
+  mentions: 1
+  status: candidate
+  figures: []
+- name: 《金山新闻》
+  name_en: ''
+  names_in_text:
+  - 《金山新闻》
+  type_hint: publication
+  hint_by:
+  - 书名号
+  segments:
+  - c13.s19.p04
+  lines:
+  - 635
+  sample_sentence: 最早的种群报纸和期刊生产成本很低，读者群相对较小。
+  mentions: 1
+  status: candidate
+  figures: []
+- name: 《镜子制造者：美国广告的历史及其创造者》
+  name_en: ''
+  names_in_text:
+  - 《镜子制造者：美国广告的历史及其创造者》
+  type_hint: publication
+  hint_by:
+  - 书名号
+  segments:
+  - c13.s27.p05
+  lines:
+  - 1016
+  sample_sentence: 的《美国图书设计与威廉·莫里斯》（American Book Design and William Morris）。
+  mentions: 1
+  status: candidate
+  figures: []
+- name: 《震颤派传统与设计》
+  name_en: ''
+  names_in_text:
+  - 《震颤派传统与设计》
+  type_hint: publication
+  hint_by:
+  - 书名号
+  segments:
+  - c13.s27.p03
+  lines:
+  - 1012
+  sample_sentence: 这一时期虽然没有关于美国设计教育的针对性研究，但斯图亚特·麦克唐纳（Stuart Macdonald）在《艺术教育的历史和哲学》（The History and
+  mentions: 1
+  status: candidate
+  figures: []
+- name: 《震颤派设计》
+  name_en: ''
+  names_in_text:
+  - 《震颤派设计》
+  type_hint: publication
+  hint_by:
+  - 书名号
+  segments:
+  - c13.s27.p03
+  lines:
+  - 1012
+  sample_sentence: 这一时期虽然没有关于美国设计教育的针对性研究，但斯图亚特·麦克唐纳（Stuart Macdonald）在《艺术教育的历史和哲学》（The History and
+  mentions: 1
+  status: candidate
+  figures: []
+- name: 《霍比马》
+  name_en: ''
+  names_in_text:
+  - 《霍比马》
+  type_hint: publication
+  hint_by:
+  - 书名号
+  segments:
+  - c13.s21.p19
+  lines:
+  - 890
+  sample_sentence: 《圣坛之书》显现出阿普迪克对工艺美术运动的痴迷，而他很快就改换了这种厚重的装饰风格，代之以文艺复兴时代书籍的理性的秩序。
+  mentions: 1
+  status: candidate
+  figures: []
+- name: 《非洲裔美国人的期刊发行，1838—1909》
+  name_en: ''
+  names_in_text:
+  - 《非洲裔美国人的期刊发行，1838—1909》
+  type_hint: publication
+  hint_by:
+  - 书名号
+  segments:
+  - c13.s27.p05
+  lines:
+  - 1016
+  sample_sentence: 的《美国图书设计与威廉·莫里斯》（American Book Design and William Morris）。
+  mentions: 1
+  status: candidate
+  figures: []
+- name: 《非洲裔美国艺术家的国际评论》
+  name_en: ''
+  names_in_text:
+  - 《非洲裔美国艺术家的国际评论》
+  type_hint: publication
+  hint_by:
+  - 书名号
+  segments:
+  - c13.s27.p05
+  lines:
+  - 1016
+  sample_sentence: 的《美国图书设计与威廉·莫里斯》（American Book Design and William Morris）。
+  mentions: 1
+  status: candidate
+  figures: []
+- name: 《黑人 之声》
+  name_en: ''
+  names_in_text:
+  - 《黑人 之声》
+  type_hint: publication
+  hint_by:
+  - 书名号
+  segments:
+  - c13.s20.p27
+  lines:
+  - 827
+  sample_sentence: 随着美国对于墨西哥北部的侵占，西班牙语新闻在新吞并的领土上继续使用，而在19世纪，总共有130种西班牙语报纸。
+  mentions: 1
+  status: candidate
+  figures: []
+- name: 《黑人艺术家》
+  name_en: ''
+  names_in_text:
+  - 《黑人艺术家》
+  type_hint: publication
+  hint_by:
+  - 书名号
+  segments:
+  - c13.s27.p05
+  lines:
+  - 1016
+  sample_sentence: 的《美国图书设计与威廉·莫里斯》（American Book Design and William Morris）。
+  mentions: 1
+  status: candidate
+  figures: []
+- name: 一名热烈拥护联邦
+  name_en: ''
+  names_in_text:
+  - 一名热烈拥护联邦
+  type_hint: place
+  hint_by:
+  - 地名后缀「邦」
+  segments:
+  - c13.s18.p05
+  lines:
+  - 579
+  sample_sentence: 《哈珀周刊》的另一位以夸大报道内战起家的画家是托马斯·纳斯特（Thomas Nast, 1840—1902年）。
+  mentions: 1
+  status: candidate
+  figures: []
+- name: 一幅参照前工业
+  name_en: ''
+  names_in_text:
+  - 一幅参照前工业
+  type_hint: procedure
+  hint_by:
+  - 词尾「工业」
+  segments:
+  - c13.s03.p14
+  lines:
+  - 86
+  sample_sentence: 百年博览会鲜明地展示出美国在机器方面的巨大进步与所展出的廉价产品的充裕之间的联系，这些廉价产品标志着大众消费社会的到来。
+  mentions: 1
+  status: candidate
+  figures: []
+- name: 一时代
+  name_en: ''
+  names_in_text:
+  - 一时代
+  type_hint: term
+  hint_by:
+  - 词尾「时代」
+  segments:
+  - c13.s07.p06
+  lines:
+  - 232
+  sample_sentence: 百年博览会的陶瓷展给玛丽·路易丝·麦克劳林留下了深刻的印象，并且使辛辛那提成为女性陶瓷画工中心，而伦敦的皇家艺术刺绣学校的女学生做的刺绣展对坎迪斯·惠勒（Can
+  mentions: 1
+  status: candidate
+  figures: []
+- name: 一段时期
+  name_en: ''
+  names_in_text:
+  - 一段时期
+  type_hint: term
+  hint_by:
+  - 词尾「时期」
+  segments:
+  - c13.s20.p27
+  lines:
+  - 827
+  sample_sentence: 随着美国对于墨西哥北部的侵占，西班牙语新闻在新吞并的领土上继续使用，而在19世纪，总共有130种西班牙语报纸。
+  mentions: 1
+  status: candidate
+  figures: []
+- name: 不谙技术
+  name_en: ''
+  names_in_text:
+  - 不谙技术
+  type_hint: procedure
+  hint_by:
+  - 词尾「技术」
+  segments:
+  - c13.s14.p03
+  lines:
+  - 450
+  sample_sentence: 对于凯瑟琳·比切（Catharine Beecher, 1800—1878年）来说，家务活儿是为了拥有权力而不是委身于人的。
+  mentions: 1
+  status: candidate
+  figures: []
+- name: 世纪大众文化
+  name_en: ''
+  names_in_text:
+  - 世纪大众文化
+  type_hint: procedure
+  hint_by:
+  - 词尾「文化」
+  segments:
+  - c13.s16.p12
+  lines:
+  - 543
+  sample_sentence: '平版套色印刷术立足波士顿，路易斯·普朗（Louis Prang, 1824—1909年）于1860在那里创建了印刷旗舰公司，名为L.普朗公司（L. Prang '
+  mentions: 1
+  status: candidate
+  figures: []
+- name: 世纪尼古拉斯·詹森
+  name_en: Nicolas Jenson
+  names_in_text:
+  - 世纪尼古拉斯·詹森
+  - Nicolas Jenson
+  type_hint: person
+  hint_by:
+  - 中文名+括号英文名
+  segments:
+  - c13.s21.p13
+  lines:
+  - 873
+  sample_sentence: 1896年，罗杰斯来到河畔印刷所，它是霍顿·米夫林公司（Houghton Mifflin & Company）的子公司，他在那儿开始了书籍设计师的生涯。
+  mentions: 1
+  status: candidate
+  figures: []
+- name: 世纪时期
+  name_en: ''
+  names_in_text:
+  - 世纪时期
+  type_hint: term
+  hint_by:
+  - 词尾「时期」
+  segments:
+  - c13.s27.p02
+  lines:
+  - 1010
+  sample_sentence: 1860—1910》（The Rise of Big Business, 1860—1910）揭示了业务的扩展在19世纪时期成为设计发展的动力。
+  mentions: 1
+  status: candidate
+  figures: []
+- name: 世纪美国工业
+  name_en: ''
+  names_in_text:
+  - 世纪美国工业
+  type_hint: procedure
+  hint_by:
+  - 词尾「工业」
+  segments:
+  - c13.s13.p01
+  lines:
+  - 432
+  sample_sentence: 19世纪美国工业最大的变化之一体现在造船业。
+  mentions: 1
+  status: candidate
+  figures: []
+- name: 两位年轻人赫伯特·斯通
+  name_en: Herbert Stone
+  names_in_text:
+  - 两位年轻人赫伯特·斯通
+  - Herbert Stone
+  type_hint: person
+  hint_by:
+  - 中文名+括号英文名
+  segments:
+  - c13.s21.p04
+  lines:
+  - 837
+  sample_sentence: 斯通和金博尔公司在90年代早期从波士顿迁至芝加哥，恰逢芝加哥对于工艺美术运动的热衷。
+  mentions: 1
+  status: candidate
+  figures: []
+- name: 中包括劳拉·弗莱
+  name_en: Laura Fry
+  names_in_text:
+  - 中包括劳拉·弗莱
+  - Laura Fry
+  type_hint: person
+  hint_by:
+  - 中文名+括号英文名+生卒年1847—1943
+  segments:
+  - c13.s07.p05
+  lines:
+  - 230
+  sample_sentence: 百年博览会过后，陶瓷设计的改进体现在几个方面。
+  mentions: 1
+  status: candidate
+  figures: []
+- name: 丹尼尔·伯克利·阿普迪克
+  name_en: Daniel Berkeley Updike
+  names_in_text:
+  - 丹尼尔·伯克利·阿普迪克
+  - Daniel Berkeley Updike
+  type_hint: person
+  hint_by:
+  - 中文名+括号英文名+生卒年1860—1941
+  segments:
+  - c13.s21.p17
+  lines:
+  - 886
+  sample_sentence: 在罗杰斯到河畔印刷所之前，丹尼尔·伯克利·阿普迪克（Daniel Berkeley Updike, 1860—1941年）在那里工作。
+  mentions: 1
+  status: candidate
+  figures: []
+- name: 乐山
+  name_en: ''
+  names_in_text:
+  - 乐山
+  type_hint: term
+  hint_by:
+  - 引号内术语
+  segments:
+  - c13.s21.p18
+  lines:
+  - 888
+  sample_sentence: Grosvenor Goodhue, 1869—1924 年）设计，用三年时间完成（图 13.24）。
+  mentions: 1
+  status: candidate
+  figures: []
+- name: 乔治
+  name_en: J.George
+  names_in_text:
+  - 乔治
+  - J.George
+  type_hint: term
+  hint_by:
+  - 中文名+括号英文名
+  segments:
+  - c13.s08.p08
+  lines:
+  - 258
+  sample_sentence: 斯蒂克利公司生产的家具的简朴品位缘起于他在1876年百年博览会上看到的震颤派家具。
+  mentions: 1
+  status: candidate
+  figures: []
+- name: 乔治·伊士曼
+  name_en: George Eastman
+  names_in_text:
+  - 乔治·伊士曼
+  - George Eastman
+  type_hint: person
+  hint_by:
+  - 中文名+括号英文名+生卒年1854—1932
+  segments:
+  - c13.s11.p06
+  lines:
+  - 406
+  sample_sentence: 乔治·伊士曼（George Eastman, 1854—1932年）创造了大众性相机，它采用了胶卷，而不是以前曾是产业标准的干片技术。
+  mentions: 1
+  status: candidate
+  figures: []
+- name: 乔治·威斯汀豪斯
+  name_en: George Westinghouse
+  names_in_text:
+  - 乔治·威斯汀豪斯
+  - George Westinghouse
+  type_hint: person
+  hint_by:
+  - 中文名+括号英文名
+  segments:
+  - c13.s11.p11
+  lines:
+  - 420
+  sample_sentence: Electric Company）组建于1892年，他们在1900年成立了科研实验室。
+  mentions: 1
+  status: candidate
+  figures: []
+- name: 乔治·瓦利斯
+  name_en: George Wallis
+  names_in_text:
+  - 乔治·瓦利斯
+  - George Wallis
+  type_hint: person
+  hint_by:
+  - 中文名+括号英文名
+  segments:
+  - c13.s03.p01
+  lines:
+  - 52
+  sample_sentence: 追随伦敦水晶宫博览会的脚步，美国急匆匆地在纽约建起了自己的样板。
+  mentions: 1
+  status: candidate
+  figures: []
+- name: 乔治·科利斯
+  name_en: ''
+  names_in_text:
+  - 乔治·科利斯
+  type_hint: work
+  hint_by:
+  - 图版图13.02
+  segments: []
+  lines:
+  - 80
+  sample_sentence: 乔治·科利斯, 蒸汽机, 费城百年博览会, 1876 年。
+  mentions: 1
+  status: candidate
+  figures:
+  - 图13.02
+- name: 乔治·聂德肯
+  name_en: George Niedecken
+  names_in_text:
+  - 乔治·聂德肯
+  - George Niedecken
+  type_hint: person
+  hint_by:
+  - 中文名+括号英文名+生卒年1878—1945
+  segments:
+  - c13.s09.p26
+  lines:
+  - 378
+  sample_sentence: 赖特为其早先设计的许多房屋构思了家具样式。
+  mentions: 1
+  status: candidate
+  figures: []
+- name: 乔治·铂尔曼
+  name_en: George Pullman
+  names_in_text:
+  - 乔治·铂尔曼
+  - George Pullman
+  type_hint: person
+  hint_by:
+  - 中文名+括号英文名+生卒年1831—1897
+  segments:
+  - c13.s03.p18
+  lines:
+  - 113
+  sample_sentence: 共有20多个火车头展出，包括“1876”，这是一台由鲍德温机车厂(Baldwin Locomotive Works)制造的火车机车。
+  mentions: 1
+  status: candidate
+  figures: []
+- name: 乔纳森·普朗
+  name_en: Jonathan Prown
+  names_in_text:
+  - 乔纳森·普朗
+  - Jonathan Prown
+  type_hint: person
+  hint_by:
+  - 中文名+括号英文名
+  segments:
+  - c13.s27.p05
+  lines:
+  - 1016
+  sample_sentence: 的《美国图书设计与威廉·莫里斯》（American Book Design and William Morris）。
+  mentions: 1
+  status: candidate
+  figures: []
+- name: 亚历山大·威尔逊·德雷克
+  name_en: Alexander Wilson Drake
+  names_in_text:
+  - 亚历山大·威尔逊·德雷克
+  - Alexander Wilson Drake
+  type_hint: person
+  hint_by:
+  - 中文名+括号英文名+生卒年1843—1916
+  segments:
+  - c13.s18.p11
+  lines:
+  - 623
+  sample_sentence: 除《莱斯利》之外，其他一些竞争者也在挑战哈珀出版帝国的霸主地位。
+  mentions: 1
+  status: candidate
+  figures: []
+- name: 亚历山大·安德森
+  name_en: Alexander Anderson
+  names_in_text:
+  - 亚历山大·安德森
+  - Alexander Anderson
+  type_hint: person
+  hint_by:
+  - 中文名+括号英文名+生卒年1775—1870
+  segments:
+  - c13.s16.p06
+  lines:
+  - 527
+  sample_sentence: 出版商使用木版印刷技术将艺术家的线描转移到印刷用的凸木板上。
+  mentions: 1
+  status: candidate
+  figures: []
+- name: 亚历山大·杰克逊·戴维斯
+  name_en: ''
+  names_in_text:
+  - 亚历山大·杰克逊·戴维斯
+  type_hint: work
+  hint_by:
+  - 图版图13.06
+  segments: []
+  lines:
+  - 182
+  sample_sentence: 亚历山大·杰克逊·戴维斯，为“林德赫斯特”别墅设计的无扶手单人椅，纽约，塔里敦，1838 年左右。版权信息：Image © The Metropolitan M
+  mentions: 1
+  status: candidate
+  figures:
+  - 图13.06
+- name: 亚历山大·格拉汉姆·贝尔
+  name_en: Alexander Graham Bell
+  names_in_text:
+  - 亚历山大·格拉汉姆·贝尔
+  - Alexander Graham Bell
+  type_hint: person
+  hint_by:
+  - 中文名+括号英文名+生卒年1847—1922
+  segments:
+  - c13.s11.p02
+  lines:
+  - 398
+  sample_sentence: 电报的发明昭示着声音可以通过电来进行远距离传输，并导致了电话的发明，这种设备可传输话语。
+  mentions: 1
+  status: candidate
+  figures: []
+- name: 亚当斯
+  name_en: Joseph A. Adams
+  names_in_text:
+  - 亚当斯
+  - Joseph A. Adams
+  type_hint: person
+  hint_by:
+  - 中文名+括号英文名+生卒年1803—1880
+  segments:
+  - c13.s21.p02
+  lines:
+  - 833
+  sample_sentence: '哈珀公司注重书籍的外在品质，它在这方面出类拔萃，如出版于1843至1846年之间的《哈珀彩色精装新图版圣经》（Harper''s Illuminated and '
+  mentions: 1
+  status: candidate
+  figures: []
+- name: 亚拉巴马州
+  name_en: ''
+  names_in_text:
+  - 亚拉巴马州
+  type_hint: place
+  hint_by:
+  - 地名后缀「州」
+  segments:
+  - c13.s04.p13
+  lines:
+  - 161
+  sample_sentence: 布克·T.华盛顿（Booker T. Washington）成为南方黑人教育需求的代言人，他力主一种社会节制的道路，并鼓励未来的黑人学生不要远离农业和手工业的根
+  mentions: 1
+  status: candidate
+  figures: []
+- name: 亚瑟·普洛斯
+  name_en: Arthur Pulos
+  names_in_text:
+  - 亚瑟·普洛斯
+  - Arthur Pulos
+  type_hint: person
+  hint_by:
+  - 中文名+括号英文名
+  segments:
+  - c13.s27.p01
+  lines:
+  - 1000
+  sample_sentence: '亚瑟·普洛斯（Arthur Pulos）的《美国设计伦理：工业设计史》（American Design Ethic: A History of Industri'
+  mentions: 1
+  status: candidate
+  figures: []
+- name: 产品服务体系
+  name_en: ''
+  names_in_text:
+  - 产品服务体系
+  type_hint: term
+  hint_by:
+  - 词尾「体系」
+  segments:
+  - c13.s10.p04
+  lines:
+  - 390
+  sample_sentence: 垂直一体化的一个结果就是认可每一种产品或产品批次，无论是缝纫机还是工业机械，都要要求其自身的技术支持。
+  mentions: 1
+  status: candidate
+  figures: []
+- name: 亨利·科尔
+  name_en: Henry Cole
+  names_in_text:
+  - 亨利·科尔
+  - Henry Cole
+  type_hint: person
+  hint_by:
+  - 中文名+括号英文名
+  segments:
+  - c13.s03.p05
+  lines:
+  - 60
+  sample_sentence: 美国的优势在于，它以发展省工机械为大方向，越来越能够将分散的生产行为整合为更庞大的系统，从而有效地将人与机械统一在一起。
+  mentions: 1
+  status: candidate
+  figures: []
+- name: 人民工业
+  name_en: ''
+  names_in_text:
+  - 人民工业
+  type_hint: procedure
+  hint_by:
+  - 词尾「工业」
+  segments:
+  - c13.s08.p05
+  lines:
+  - 252
+  sample_sentence: 拉斯金和莫里斯提倡以小工坊为社会生产的基本单位。
+  mentions: 1
+  status: candidate
+  figures: []
+- name: 人里包括希格弗莱德·吉迪恩
+  name_en: Siegfried Giedion
+  names_in_text:
+  - 人里包括希格弗莱德·吉迪恩
+  - Siegfried Giedion
+  type_hint: person
+  hint_by:
+  - 中文名+括号英文名
+  segments:
+  - c13.s10.p05
+  lines:
+  - 392
+  sample_sentence: 研究机械化的历史学家们一直不太理解产品服务是工业社会的重要组成成分。
+  mentions: 1
+  status: candidate
+  figures: []
+- name: 伊士曼柯达公司
+  name_en: Eastman Kodak Company
+  names_in_text:
+  - 伊士曼柯达公司
+  - Eastman Kodak Company
+  type_hint: person
+  hint_by:
+  - 中文名+括号英文名
+  segments:
+  - c13.s11.p06
+  lines:
+  - 406
+  sample_sentence: 乔治·伊士曼（George Eastman, 1854—1932年）创造了大众性相机，它采用了胶卷，而不是以前曾是产业标准的干片技术。
+  mentions: 1
+  status: candidate
+  figures: []
+- name: 伊莱亚斯·豪
+  name_en: Elias Howe
+  names_in_text:
+  - 伊莱亚斯·豪
+  - Elias Howe
+  type_hint: person
+  hint_by:
+  - 中文名+括号英文名+生卒年1819—1867
+  segments:
+  - c13.s14.p04
+  lines:
+  - 457
+  sample_sentence: 如同炉灶一样，伊莱亚斯·豪（Elias Howe, 1819—1867年）在1846年获得专利的缝纫机也给人们带来了两种期待：改善妇女的生活，同时，增高了居家生
+  mentions: 1
+  status: candidate
+  figures: []
+- name: 伍顿秘书办公桌
+  name_en: ''
+  names_in_text:
+  - 伍顿秘书办公桌
+  type_hint: work
+  hint_by:
+  - 图版图13.03
+  segments: []
+  lines:
+  - 94
+  sample_sentence: 伍顿秘书办公桌，1876 年。
+  mentions: 1
+  status: candidate
+  figures:
+  - 图13.03
+- name: 伟大时代
+  name_en: ''
+  names_in_text:
+  - 伟大时代
+  type_hint: term
+  hint_by:
+  - 词尾「时代」
+  segments:
+  - c13.s27.p05
+  lines:
+  - 1016
+  sample_sentence: 的《美国图书设计与威廉·莫里斯》（American Book Design and William Morris）。
+  mentions: 1
+  status: candidate
+  figures: []
+- name: 伯德
+  name_en: E.B. Bird
+  names_in_text:
+  - 伯德
+  - E.B. Bird
+  type_hint: person
+  hint_by:
+  - 中文名+括号英文名+生卒年1867—1943
+  segments:
+  - c13.s23.p08
+  lines:
+  - 926
+  sample_sentence: 斯通和金博尔公司（Stone & Kimball）等一些小型印刷所都跟随了大发行量期刊的步伐。
+  mentions: 1
+  status: candidate
+  figures: []
+- name: 伯格
+  name_en: David F. Burg
+  names_in_text:
+  - 伯格
+  - David F. Burg
+  type_hint: person
+  hint_by:
+  - 中文名+括号英文名
+  segments:
+  - c13.s27.p02
+  lines:
+  - 1010
+  sample_sentence: 1860—1910》（The Rise of Big Business, 1860—1910）揭示了业务的扩展在19世纪时期成为设计发展的动力。
+  mentions: 1
+  status: candidate
+  figures: []
+- name: 伯特伦·格罗夫纳·古德休
+  name_en: Bertram Grosvenor Goodhue
+  names_in_text:
+  - 伯特伦·格罗夫纳·古德休
+  - Bertram Grosvenor Goodhue
+  type_hint: person
+  hint_by:
+  - 中文名+括号英文名+生卒年1869—1924
+  segments:
+  - c13.s21.p03
+  lines:
+  - 835
+  sample_sentence: 在英国，工艺美术运动的印刷所在挑战该国印刷品质的平庸，同样，在美国，受到工艺美术运动影响的小型印刷所对于美国的印刷业也产生了同样的作用。
+  mentions: 1
+  status: candidate
+  figures: []
+- name: 伯顿
+  name_en: John S. Pemberton
+  names_in_text:
+  - 伯顿
+  - John S. Pemberton
+  type_hint: person
+  hint_by:
+  - 中文名+括号英文名
+  segments:
+  - c13.s25.p02
+  lines:
+  - 967
+  sample_sentence: 随着包装货品取代了散装货品，包装就成了产品的新的广告空间。
+  mentions: 1
+  status: candidate
+  figures: []
+- name: 但威尔·布拉德利
+  name_en: Will Bradley
+  names_in_text:
+  - 但威尔·布拉德利
+  - Will Bradley
+  type_hint: person
+  hint_by:
+  - 中文名+括号英文名
+  segments:
+  - c13.s24.p09
+  lines:
+  - 955
+  sample_sentence: 尽管高迪在芝加哥的作为首度显现出一名自由设计师的生活状况，但威尔·布拉德利（Will Bradley）这样一位有才华的对于字体有着特殊灵感的绘图师还是可以游刃有
+  mentions: 1
+  status: candidate
+  figures: []
+- name: 但斯图亚特·麦克唐纳
+  name_en: Stuart Macdonald
+  names_in_text:
+  - 但斯图亚特·麦克唐纳
+  - Stuart Macdonald
+  type_hint: person
+  hint_by:
+  - 中文名+括号英文名
+  segments:
+  - c13.s27.p03
+  lines:
+  - 1012
+  sample_sentence: 这一时期虽然没有关于美国设计教育的针对性研究，但斯图亚特·麦克唐纳（Stuart Macdonald）在《艺术教育的历史和哲学》（The History and
+  mentions: 1
+  status: candidate
+  figures: []
+- name: 但达得·亨特
+  name_en: Dard Hunter
+  names_in_text:
+  - 但达得·亨特
+  - Dard Hunter
+  type_hint: person
+  hint_by:
+  - 中文名+括号英文名+生卒年1883—1966
+  segments:
+  - c13.s09.p18
+  lines:
+  - 348
+  sample_sentence: 在东奥罗拉，哈伯德建立起手工艺者和学徒的工作社群，它以最为松散的方式仿照了阿什比的英国祁坪凯姆敦的手工艺行会。
+  mentions: 1
+  status: candidate
+  figures: []
+- name: 佚名
+  name_en: ''
+  names_in_text:
+  - 佚名
+  type_hint: work
+  hint_by:
+  - 图版图13.01
+  segments: []
+  lines:
+  - 42
+  sample_sentence: 佚名，震颤派座椅。
+  mentions: 1
+  status: candidate
+  figures:
+  - 图13.01
+- name: 佛罗伦萨·伦德伯格
+  name_en: Florence Lundborg
+  names_in_text:
+  - 佛罗伦萨·伦德伯格
+  - Florence Lundborg
+  type_hint: person
+  hint_by:
+  - 中文名+括号英文名+生卒年1871—1949
+  segments:
+  - c13.s23.p08
+  lines:
+  - 926
+  sample_sentence: 斯通和金博尔公司（Stone & Kimball）等一些小型印刷所都跟随了大发行量期刊的步伐。
+  mentions: 1
+  status: candidate
+  figures: []
+- name: 佩内洛普·布洛克
+  name_en: Penelope Bullock
+  names_in_text:
+  - 佩内洛普·布洛克
+  - Penelope Bullock
+  type_hint: person
+  hint_by:
+  - 中文名+括号英文名
+  segments:
+  - c13.s27.p05
+  lines:
+  - 1016
+  sample_sentence: 的《美国图书设计与威廉·莫里斯》（American Book Design and William Morris）。
+  mentions: 1
+  status: candidate
+  figures: []
+- name: 例如塞缪尔·柯尔特
+  name_en: Samuel Colt
+  names_in_text:
+  - 例如塞缪尔·柯尔特
+  - Samuel Colt
+  type_hint: person
+  hint_by:
+  - 中文名+括号英文名
+  segments:
+  - c13.s01.p05
+  lines:
+  - 17
+  sample_sentence: 尽管美国生产体系在1851年伦敦举办的“水晶宫”博览会上产生强烈的影响，但与英国不同的是，美国似乎并没有意识到设计在生产过程中的价值。
+  mentions: 1
+  status: candidate
+  figures: []
+- name: 促使玛丽亚·朗沃思·尼克尔斯
+  name_en: Maria Longworth Nichols
+  names_in_text:
+  - 促使玛丽亚·朗沃思·尼克尔斯
+  - Maria Longworth Nichols
+  type_hint: person
+  hint_by:
+  - 中文名+括号英文名+生卒年1849—1932
+  segments:
+  - c13.s07.p05
+  lines:
+  - 230
+  sample_sentence: 百年博览会过后，陶瓷设计的改进体现在几个方面。
+  mentions: 1
+  status: candidate
+  figures: []
+- name: 保守主义者
+  name_en: ''
+  names_in_text:
+  - 保守主义者
+  type_hint: term
+  hint_by:
+  - 引号内术语
+  segments:
+  - c13.s23.p01
+  lines:
+  - 904
+  sample_sentence: 平版印刷海报的黄金时代大约是在1860年至1900年之间。
+  mentions: 1
+  status: candidate
+  figures: []
+- name: 先锋号
+  name_en: ''
+  names_in_text:
+  - 先锋号
+  type_hint: term
+  hint_by:
+  - 引号内术语
+  segments:
+  - c13.s03.p18
+  lines:
+  - 113
+  sample_sentence: 共有20多个火车头展出，包括“1876”，这是一台由鲍德温机车厂(Baldwin Locomotive Works)制造的火车机车。
+  mentions: 1
+  status: candidate
+  figures: []
+- name: 光电话
+  name_en: ''
+  names_in_text:
+  - 光电话
+  type_hint: term
+  hint_by:
+  - 引号内术语
+  segments:
+  - c13.s11.p02
+  lines:
+  - 398
+  sample_sentence: 电报的发明昭示着声音可以通过电来进行远距离传输，并导致了电话的发明，这种设备可传输话语。
+  mentions: 1
+  status: candidate
+  figures: []
+- name: 克拉克
+  name_en: Victor S. Clark
+  names_in_text:
+  - 克拉克
+  - Victor S. Clark
+  type_hint: person
+  hint_by:
+  - 中文名+括号英文名
+  segments:
+  - c13.s27.p01
+  lines:
+  - 1000
+  sample_sentence: '亚瑟·普洛斯（Arthur Pulos）的《美国设计伦理：工业设计史》（American Design Ethic: A History of Industri'
+  mentions: 1
+  status: candidate
+  figures: []
+- name: 克罗地亚工程师尼古拉·特斯拉
+  name_en: Nikolai Tesla
+  names_in_text:
+  - 克罗地亚工程师尼古拉·特斯拉
+  - Nikolai Tesla
+  type_hint: person
+  hint_by:
+  - 中文名+括号英文名+生卒年1856—1943
+  segments:
+  - c13.s11.p11
+  lines:
+  - 420
+  sample_sentence: Electric Company）组建于1892年，他们在1900年成立了科研实验室。
+  mentions: 1
+  status: candidate
+  figures: []
+- name: 全套服务广告代理商
+  name_en: ''
+  names_in_text:
+  - 全套服务广告代理商
+  type_hint: term
+  hint_by:
+  - 引号内术语
+  segments:
+  - c13.s22.p01
+  lines:
+  - 898
+  sample_sentence: 美国第一代广告代理商沃尔尼·B.帕尔默（Volney B. Palmer）和约翰·L.胡坡（John L. Hooper）是在19世纪40年代早期开始运作的，尽
+  mentions: 1
+  status: candidate
+  figures: []
+- name: 全州
+  name_en: ''
+  names_in_text:
+  - 全州
+  type_hint: place
+  hint_by:
+  - 地名后缀「州」
+  segments:
+  - c13.s04.p10
+  lines:
+  - 155
+  sample_sentence: 英式设计教育体制在美国由沃尔特·史密斯（Walter Smith, 1836—1886年）得以发扬光大，此人是亨利·科尔设计学校的毕业生以及利兹艺术学校的前任校
+  mentions: 1
+  status: candidate
+  figures: []
+- name: 全州工业
+  name_en: ''
+  names_in_text:
+  - 全州工业
+  type_hint: procedure
+  hint_by:
+  - 词尾「工业」
+  segments:
+  - c13.s04.p10
+  lines:
+  - 155
+  sample_sentence: 英式设计教育体制在美国由沃尔特·史密斯（Walter Smith, 1836—1886年）得以发扬光大，此人是亨利·科尔设计学校的毕业生以及利兹艺术学校的前任校
+  mentions: 1
+  status: candidate
+  figures: []
+- name: 公司产品文化
+  name_en: ''
+  names_in_text:
+  - 公司产品文化
+  type_hint: procedure
+  hint_by:
+  - 词尾「文化」
+  segments:
+  - c13.s10.p04
+  lines:
+  - 390
+  sample_sentence: 垂直一体化的一个结果就是认可每一种产品或产品批次，无论是缝纫机还是工业机械，都要要求其自身的技术支持。
+  mentions: 1
+  status: candidate
+  figures: []
+- name: 兰姆森公司
+  name_en: Lamson
+  names_in_text:
+  - 兰姆森公司
+  - Lamson
+  type_hint: term
+  hint_by:
+  - 中文名+括号英文名
+  segments:
+  - c13.s23.p08
+  lines:
+  - 926
+  sample_sentence: 斯通和金博尔公司（Stone & Kimball）等一些小型印刷所都跟随了大发行量期刊的步伐。
+  mentions: 1
+  status: candidate
+  figures: []
+- name: 内恩斯托克
+  name_en: N.I. Bienenstock
+  names_in_text:
+  - 内恩斯托克
+  - N.I. Bienenstock
+  type_hint: term
+  hint_by:
+  - 中文名+括号英文名
+  segments:
+  - c13.s27.p03
+  lines:
+  - 1012
+  sample_sentence: 这一时期虽然没有关于美国设计教育的针对性研究，但斯图亚特·麦克唐纳（Stuart Macdonald）在《艺术教育的历史和哲学》（The History and
+  mentions: 1
+  status: candidate
+  figures: []
+- name: 内森·罗森伯格
+  name_en: Nathan Rosenberg
+  names_in_text:
+  - 内森·罗森伯格
+  - Nathan Rosenberg
+  type_hint: person
+  hint_by:
+  - 中文名+括号英文名
+  segments:
+  - c13.s27.p03
+  lines:
+  - 1012
+  sample_sentence: 这一时期虽然没有关于美国设计教育的针对性研究，但斯图亚特·麦克唐纳（Stuart Macdonald）在《艺术教育的历史和哲学》（The History and
+  mentions: 1
+  status: candidate
+  figures: []
+- name: 军火工业
+  name_en: ''
+  names_in_text:
+  - 军火工业
+  type_hint: procedure
+  hint_by:
+  - 词尾「工业」
+  segments:
+  - c13.s03.p01
+  lines:
+  - 52
+  sample_sentence: 追随伦敦水晶宫博览会的脚步，美国急匆匆地在纽约建起了自己的样板。
+  mentions: 1
+  status: candidate
+  figures: []
+- name: 几件女性工业
+  name_en: ''
+  names_in_text:
+  - 几件女性工业
+  type_hint: procedure
+  hint_by:
+  - 词尾「工业」
+  segments:
+  - c13.s04.p01
+  lines:
+  - 137
+  sample_sentence: 在妇女馆中，与那些发明大相径庭的是几件女性工业艺术展品，其中一件来自辛辛那提大学设计学院，颇为引人注目。
+  mentions: 1
+  status: candidate
+  figures: []
+- name: 凡尼·帕尔莫
+  name_en: Fanny Palmer
+  names_in_text:
+  - 凡尼·帕尔莫
+  - Fanny Palmer
+  type_hint: person
+  hint_by:
+  - 中文名+括号英文名+生卒年1812—1876
+  segments:
+  - c13.s16.p11
+  lines:
+  - 541
+  sample_sentence: 柯里尔和艾伍兹都想获得复制名画的权利，而他们自己的合作画家，如查尔斯·帕森斯（Charles Parsons, 1821—1910年）或凡尼·帕尔莫（Fanny
+  mentions: 1
+  status: candidate
+  figures:
+  - 图13.18
+- name: 凯瑟琳·比切设计的炉子
+  name_en: ''
+  names_in_text:
+  - 凯瑟琳·比切设计的炉子
+  type_hint: work
+  hint_by:
+  - 图版图13.13
+  segments: []
+  lines:
+  - 446
+  sample_sentence: 凯瑟琳·比切设计的炉子，《美国妇女之家》，1869 年。
+  mentions: 1
+  status: candidate
+  figures:
+  - 图13.13
+- name: 切·斯托
+  name_en: Harriet Beecher Stowe
+  names_in_text:
+  - 切·斯托
+  - Harriet Beecher Stowe
+  type_hint: person
+  hint_by:
+  - 中文名+括号英文名
+  segments:
+  - c13.s14.p03
+  lines:
+  - 450
+  sample_sentence: 对于凯瑟琳·比切（Catharine Beecher, 1800—1878年）来说，家务活儿是为了拥有权力而不是委身于人的。
+  mentions: 1
+  status: candidate
+  figures: []
+- name: 刘易斯·里德
+  name_en: Louis Rhead
+  names_in_text:
+  - 刘易斯·里德
+  - Louis Rhead
+  type_hint: person
+  hint_by:
+  - 中文名+括号英文名+生卒年1857—1926
+  segments:
+  - c13.s23.p07
+  lines:
+  - 924
+  sample_sentence: 其他为大发行量杂志设计海报的艺术家有为《利平科特》工作的威尔·卡尔科威尔（Will Carqueville, 1871—1946年），为《斯克里布纳》工作的马克
+  mentions: 1
+  status: candidate
+  figures: []
+- name: 创建者弗雷德里克·格里森
+  name_en: Frederick Gleason
+  names_in_text:
+  - 创建者弗雷德里克·格里森
+  - Frederick Gleason
+  type_hint: person
+  hint_by:
+  - 中文名+括号英文名
+  segments:
+  - c13.s18.p06
+  lines:
+  - 581
+  sample_sentence: 有一些杂志先于《哈珀周刊》强调插画的重要性，包括《戈迪淑女》（Godey's Lady's Book）和《格雷厄姆绅士淑女杂志》（Graham's Lady's
+  mentions: 1
+  status: candidate
+  figures: []
+- name: 创造者弗雷德里克·巴特勒迪
+  name_en: FredericBartholdi
+  names_in_text:
+  - 创造者弗雷德里克·巴特勒迪
+  - FredericBartholdi
+  type_hint: person
+  hint_by:
+  - 中文名+括号英文名
+  segments:
+  - c13.s03.p11
+  lines:
+  - 72
+  sample_sentence: Corliss, 1817—1888年）设计，他曾经为改进詹姆斯·瓦特（James Watt）的早期发明（图13.02）做出巨大贡献。
+  mentions: 1
+  status: candidate
+  figures: []
+- name: 利奥波德
+  name_en: Leopold
+  names_in_text:
+  - 利奥波德
+  - Leopold
+  type_hint: term
+  hint_by:
+  - 中文名+括号英文名
+  segments:
+  - c13.s08.p08
+  lines:
+  - 258
+  sample_sentence: 斯蒂克利公司生产的家具的简朴品位缘起于他在1876年百年博览会上看到的震颤派家具。
+  mentions: 1
+  status: candidate
+  figures: []
+- name: 到工厂生产体系
+  name_en: ''
+  names_in_text:
+  - 到工厂生产体系
+  type_hint: term
+  hint_by:
+  - 词尾「体系」
+  segments:
+  - c13.s01.p02
+  lines:
+  - 11
+  sample_sentence: 从家庭生产体系到工厂生产体系，北方的转变亦步亦趋。
+  mentions: 1
+  status: candidate
+  figures: []
+- name: 前往马萨诸塞州
+  name_en: ''
+  names_in_text:
+  - 前往马萨诸塞州
+  type_hint: place
+  hint_by:
+  - 地名后缀「州」
+  segments:
+  - c13.s24.p12
+  lines:
+  - 961
+  sample_sentence: 1894年，布拉德利离开芝加哥，前往马萨诸塞州的斯普林菲尔德，在那里，他继续着自由设计师的工作，为自行车、报纸和成药的生产商们创作招贴和其他平面作品。
+  mentions: 1
+  status: candidate
+  figures: []
+- name: 加尔文·莫斯
+  name_en: John Calvin Moss
+  names_in_text:
+  - 加尔文·莫斯
+  - John Calvin Moss
+  type_hint: person
+  hint_by:
+  - 中文名+括号英文名+生卒年1838—1892
+  segments:
+  - c13.s16.p16
+  lines:
+  - 559
+  sample_sentence: 一系列发明使得照片的凸版印刷成为可能，这有赖于依据加尔文·莫斯（John Calvin Moss, 1838—1892年）的照相凸版术和费尔明·吉洛特（1820
+  mentions: 1
+  status: candidate
+  figures: []
+- name: 务交给爱德华·潘菲尔德
+  name_en: Edward Penfield
+  names_in_text:
+  - 务交给爱德华·潘菲尔德
+  - Edward Penfield
+  type_hint: person
+  hint_by:
+  - 中文名+括号英文名+生卒年1866—1925
+  segments:
+  - c13.s23.p05
+  lines:
+  - 912
+  sample_sentence: 法国艺术家尤金·格拉塞（Eugène Grasset, 1845—1917年）在1889年受托创作的几幅招贴取得成功，而法国海报展在纽约也获得好评。
+  mentions: 1
+  status: candidate
+  figures: []
+- name: 包括叶芝
+  name_en: Yeats
+  names_in_text:
+  - 包括叶芝
+  - Yeats
+  type_hint: term
+  hint_by:
+  - 中文名+括号英文名
+  segments:
+  - c13.s21.p04
+  lines:
+  - 837
+  sample_sentence: 斯通和金博尔公司在90年代早期从波士顿迁至芝加哥，恰逢芝加哥对于工艺美术运动的热衷。
+  mentions: 1
+  status: candidate
+  figures: []
+- name: 包括埃德加·艾伦·坡
+  name_en: Edgar Allen Poe
+  names_in_text:
+  - 包括埃德加·艾伦·坡
+  - Edgar Allen Poe
+  type_hint: person
+  hint_by:
+  - 中文名+括号英文名
+  segments:
+  - c13.s21.p04
+  lines:
+  - 837
+  sample_sentence: 斯通和金博尔公司在90年代早期从波士顿迁至芝加哥，恰逢芝加哥对于工艺美术运动的热衷。
+  mentions: 1
+  status: candidate
+  figures: []
+- name: 包括埃德温·奥斯丁·艾
+  name_en: Edwin Austin Abbey
+  names_in_text:
+  - 包括埃德温·奥斯丁·艾
+  - Edwin Austin Abbey
+  type_hint: person
+  hint_by:
+  - 中文名+括号英文名+生卒年1852—1911
+  segments:
+  - c13.s18.p03
+  lines:
+  - 575
+  sample_sentence: 哈珀兄弟公司可能是第一个雇佣艺术总监的出版商。
+  mentions: 1
+  status: candidate
+  figures: []
+- name: 包括埃琳·鲍里斯
+  name_en: Eileen Boris
+  names_in_text:
+  - 包括埃琳·鲍里斯
+  - Eileen Boris
+  type_hint: person
+  hint_by:
+  - 中文名+括号英文名
+  segments:
+  - c13.s27.p03
+  lines:
+  - 1012
+  sample_sentence: 这一时期虽然没有关于美国设计教育的针对性研究，但斯图亚特·麦克唐纳（Stuart Macdonald）在《艺术教育的历史和哲学》（The History and
+  mentions: 1
+  status: candidate
+  figures: []
+- name: 包括德国人约翰·亨利·贝尔特
+  name_en: German John Henry Belter
+  names_in_text:
+  - 包括德国人约翰·亨利·贝尔特
+  - German John Henry Belter
+  type_hint: person
+  hint_by:
+  - 中文名+括号英文名+生卒年1804—1863
+  segments:
+  - c13.s06.p02
+  lines:
+  - 175
+  sample_sentence: 在欧洲1848年革命前后的数年中，德国和法国的木刻师傅和细木工大举移民美国，这其中 包括德国人约翰·亨利·贝尔特（German John Henry Belte
+  mentions: 1
+  status: candidate
+  figures: []
+- name: 包括技术
+  name_en: ''
+  names_in_text:
+  - 包括技术
+  type_hint: procedure
+  hint_by:
+  - 词尾「技术」
+  segments:
+  - c13.s10.p02
+  lines:
+  - 386
+  sample_sentence: 从内战结束到20世纪开始的岁月中，美国成为世界制造大国，这是在一些因素的驱策之下形成的，包括技术革新的提速，劳动力供给的扩展，中产阶级的兴起以及全国性市场的成长
+  mentions: 1
+  status: candidate
+  figures: []
+- name: 北卡罗来纳州
+  name_en: ''
+  names_in_text:
+  - 北卡罗来纳州
+  type_hint: place
+  hint_by:
+  - 地名后缀「州」
+  segments:
+  - c13.s06.p03
+  lines:
+  - 185
+  sample_sentence: 也有一些本地的细木工为大城小镇中的客户做活，他们与到达美国的欧洲雕刻师形成对照。
+  mentions: 1
+  status: candidate
+  figures: []
+- name: 华盛顿
+  name_en: Booker T. Washington
+  names_in_text:
+  - 华盛顿
+  - Booker T. Washington
+  type_hint: person
+  hint_by:
+  - 中文名+括号英文名
+  segments:
+  - c13.s04.p13
+  lines:
+  - 161
+  sample_sentence: 布克·T.华盛顿（Booker T. Washington）成为南方黑人教育需求的代言人，他力主一种社会节制的道路，并鼓励未来的黑人学生不要远离农业和手工业的根
+  mentions: 1
+  status: candidate
+  figures: []
+- name: 华而不实
+  name_en: ''
+  names_in_text:
+  - 华而不实
+  type_hint: term
+  hint_by:
+  - 引号内术语
+  segments:
+  - c13.s07.p03
+  lines:
+  - 226
+  sample_sentence: 乔治·瓦利斯在1853年给英国政府的报告中对美国陶瓷生产商持批评态度，他认为他们迎合了低水准的公众趣味。
+  mentions: 1
+  status: candidate
+  figures: []
+- name: 博览会上丹尼尔·彭汉
+  name_en: Daniel Burnham
+  names_in_text:
+  - 博览会上丹尼尔·彭汉
+  - Daniel Burnham
+  type_hint: person
+  hint_by:
+  - 中文名+括号英文名+生卒年1846—1912
+  segments:
+  - c13.s15.p01
+  lines:
+  - 497
+  sample_sentence: 1876年世界哥伦比亚博览会的核心象征是巨大的科利斯蒸汽机，它为许多产品供能。
+  mentions: 1
+  status: candidate
+  figures: []
+- name: 博览会时期
+  name_en: ''
+  names_in_text:
+  - 博览会时期
+  type_hint: term
+  hint_by:
+  - 词尾「时期」
+  segments:
+  - c13.s07.p04
+  lines:
+  - 228
+  sample_sentence: 美国的陶瓷设计师认可日本设计的特性，接受那种极简主义和聪敏的空间布置，无论是漆器还是木刻版画。
+  mentions: 1
+  status: candidate
+  figures: []
+- name: 卡洛琳·汤森德
+  name_en: Caroline Townsend
+  names_in_text:
+  - 卡洛琳·汤森德
+  - Caroline Townsend
+  type_hint: person
+  hint_by:
+  - 中文名+括号英文名+生卒年1854—1889
+  segments:
+  - c13.s07.p10
+  lines:
+  - 240
+  sample_sentence: 1883年，惠勒与蒂芙尼分道扬镳，并建立 了艺术家联盟，而这正是蒂芙尼从他的公司名称中去掉的一个称谓。
+  mentions: 1
+  status: candidate
+  figures: []
+- name: 卡罗尔·爱尔兰
+  name_en: Carol Irish
+  names_in_text:
+  - 卡罗尔·爱尔兰
+  - Carol Irish
+  type_hint: person
+  hint_by:
+  - 中文名+括号英文名
+  segments:
+  - c13.s27.p03
+  lines:
+  - 1012
+  sample_sentence: 这一时期虽然没有关于美国设计教育的针对性研究，但斯图亚特·麦克唐纳（Stuart Macdonald）在《艺术教育的历史和哲学》（The History and
+  mentions: 1
+  status: candidate
+  figures: []
+- name: 印刷技术
+  name_en: ''
+  names_in_text:
+  - 印刷技术
+  type_hint: procedure
+  hint_by:
+  - 词尾「技术」
+  segments:
+  - c13.s16.p03
+  lines:
+  - 521
+  sample_sentence: 在大众文化之中的公民来说，吸取信息已逐渐成为其日常生活的一部分，无论这种信息是招贴上的一幅图画，还是报纸上的一段文字。
+  mentions: 1
+  status: candidate
+  figures: []
+- name: 印第安纳波利斯伍顿桌椅公司
+  name_en: Wooton Desk Company of Indianapolis
+  names_in_text:
+  - 印第安纳波利斯伍顿桌椅公司
+  - Wooton Desk Company of Indianapolis
+  type_hint: person
+  hint_by:
+  - 中文名+括号英文名
+  segments:
+  - c13.s03.p14
+  lines:
+  - 86
+  sample_sentence: 百年博览会鲜明地展示出美国在机器方面的巨大进步与所展出的廉价产品的充裕之间的联系，这些廉价产品标志着大众消费社会的到来。
+  mentions: 1
+  status: candidate
+  figures: []
+- name: 历史学家保罗·约翰逊
+  name_en: Paul Johnson
+  names_in_text:
+  - 历史学家保罗·约翰逊
+  - Paul Johnson
+  type_hint: person
+  hint_by:
+  - 中文名+括号英文名
+  segments:
+  - c13.s03.p08
+  lines:
+  - 66
+  sample_sentence: 历史学家保罗·约翰逊（Paul Johnson）给出了几个令人信服的原因，说明美国制造业和工业化的快速扩张。
+  mentions: 1
+  status: candidate
+  figures: []
+- name: 历史学家埃琳·鲍里斯
+  name_en: Eileen Boris
+  names_in_text:
+  - 历史学家埃琳·鲍里斯
+  - Eileen Boris
+  type_hint: person
+  hint_by:
+  - 中文名+括号英文名
+  segments:
+  - c13.s08.p10
+  lines:
+  - 262
+  sample_sentence: 《手工艺者》的发行遍及美国各地，它极大地推广了工艺美术运动的理念。
+  mentions: 1
+  status: candidate
+  figures: []
+- name: 历史学家格伦·波特
+  name_en: Glen Porter
+  names_in_text:
+  - 历史学家格伦·波特
+  - Glen Porter
+  type_hint: person
+  hint_by:
+  - 中文名+括号英文名
+  segments:
+  - c13.s10.p02
+  lines:
+  - 386
+  sample_sentence: 从内战结束到20世纪开始的岁月中，美国成为世界制造大国，这是在一些因素的驱策之下形成的，包括技术革新的提速，劳动力供给的扩展，中产阶级的兴起以及全国性市场的成长
+  mentions: 1
+  status: candidate
+  figures: []
+- name: 历史学家迈克尔·艾特玛
+  name_en: MichaelEttema
+  names_in_text:
+  - 历史学家迈克尔·艾特玛
+  - MichaelEttema
+  type_hint: person
+  hint_by:
+  - 中文名+括号英文名
+  segments:
+  - c13.s06.p04
+  lines:
+  - 187
+  sample_sentence: 贝尔特和其他为奢侈品市场生产家具的制造商采用劳动密集型生产，几乎没有受到始自19世纪30年代家具工业中不断增加机器的使用的影响。
+  mentions: 1
+  status: candidate
+  figures: []
+- name: 历史学家露丝·施瓦茨·柯旺
+  name_en: Ruth Schwarz Cowan
+  names_in_text:
+  - 历史学家露丝·施瓦茨·柯旺
+  - Ruth Schwarz Cowan
+  type_hint: person
+  hint_by:
+  - 中文名+括号英文名
+  segments:
+  - c13.s14.p02
+  lines:
+  - 440
+  sample_sentence: 居家度日在技术上的转变是围绕着一种铸铁厨灶展开的，这种炉灶的最初形态形成于19世纪早期。
+  mentions: 1
+  status: candidate
+  figures: []
+- name: 双妹
+  name_en: ''
+  names_in_text:
+  - 双妹
+  type_hint: term
+  hint_by:
+  - 引号内术语
+  segments:
+  - c13.s24.p11
+  lines:
+  - 959
+  sample_sentence: 布拉德利还从斯通和金博尔公司接到了很多项目，尤其是一系列宣传《小伙子》杂志的招贴。
+  mentions: 1
+  status: candidate
+  figures: []
+- name: 发明创造文化
+  name_en: ''
+  names_in_text:
+  - 发明创造文化
+  type_hint: procedure
+  hint_by:
+  - 词尾「文化」
+  segments:
+  - c13.s03.p25
+  lines:
+  - 133
+  sample_sentence: 尽管如此，19世纪后期的美国业已适应了一种发明创造的文化，由此任何有想法的人都能 够继续下去，并将自己的想法开发成为一种可出售的产品。
+  mentions: 1
+  status: candidate
+  figures: []
+- name: 取名德尔莫尼科
+  name_en: Delmonico
+  names_in_text:
+  - 取名德尔莫尼科
+  - Delmonico
+  type_hint: term
+  hint_by:
+  - 中文名+括号英文名
+  segments:
+  - c13.s03.p19
+  lines:
+  - 115
+  sample_sentence: 铂尔曼的第一列餐车车厢于1868年上市，取名德尔莫尼科（Delmonico），这是纽约一家著名餐馆的名字。
+  mentions: 1
+  status: candidate
+  figures: []
+- name: 口腔科电动机
+  name_en: ''
+  names_in_text:
+  - 口腔科电动机
+  type_hint: term
+  hint_by:
+  - 引号内术语
+  segments:
+  - c13.s03.p16
+  lines:
+  - 98
+  sample_sentence: 牙科设备的领衔参展商是S.S.怀特牙科设备生产制造公司（S.S. White Dental Manufacturing Company），厂址也在费城。
+  mentions: 1
+  status: candidate
+  figures: []
+- name: 古斯塔夫·斯蒂克利
+  name_en: ''
+  names_in_text:
+  - 古斯塔夫·斯蒂克利
+  type_hint: work
+  hint_by:
+  - 图版图13.09
+  segments: []
+  lines:
+  - 344
+  sample_sentence: 古斯塔夫·斯蒂克利，目录页，1909 年左右。
+  mentions: 1
+  status: candidate
+  figures:
+  - 图13.09
+- name: 古斯塔夫·赫特
+  name_en: Gustave Herter
+  names_in_text:
+  - 古斯塔夫·赫特
+  - Gustave Herter
+  type_hint: person
+  hint_by:
+  - 中文名+括号英文名+生卒年1830—1898
+  segments:
+  - c13.s06.p06
+  lines:
+  - 202
+  sample_sentence: 一家高级家具公司受到伊斯特莱克的书籍的启示，这就是纽约赫特兄弟装饰公司（New Yorkdecorating firm of Herter Brothers）。
+  mentions: 1
+  status: candidate
+  figures: []
+- name: 另一位设计师埃德加·索姆斯
+  name_en: Edgar Somes
+  names_in_text:
+  - 另一位设计师埃德加·索姆斯
+  - Edgar Somes
+  type_hint: person
+  hint_by:
+  - 中文名+括号英文名+生卒年1856—1940
+  segments:
+  - c13.s06.p09
+  lines:
+  - 208
+  sample_sentence: 为家具厂工作的设计师必须多才多艺。
+  mentions: 1
+  status: candidate
+  figures: []
+- name: 另见肯·艾姆斯
+  name_en: Ken Ames
+  names_in_text:
+  - 另见肯·艾姆斯
+  - Ken Ames
+  type_hint: person
+  hint_by:
+  - 中文名+括号英文名
+  segments:
+  - c13.s27.p03
+  lines:
+  - 1012
+  sample_sentence: 这一时期虽然没有关于美国设计教育的针对性研究，但斯图亚特·麦克唐纳（Stuart Macdonald）在《艺术教育的历史和哲学》（The History and
+  mentions: 1
+  status: candidate
+  figures: []
+- name: 可参见约瑟夫·布卢门撒尔
+  name_en: Joseph Blumenthal
+  names_in_text:
+  - 可参见约瑟夫·布卢门撒尔
+  - Joseph Blumenthal
+  type_hint: person
+  hint_by:
+  - 中文名+括号英文名
+  segments:
+  - c13.s27.p04
+  lines:
+  - 1014
+  sample_sentence: 有关美国的技术和发明主题的书籍有很多。
+  mentions: 1
+  status: candidate
+  figures: []
+- name: 可口可乐
+  name_en: ''
+  names_in_text:
+  - 可口可乐
+  type_hint: term
+  hint_by:
+  - 引号内术语
+  segments:
+  - c13.s25.p02
+  lines:
+  - 967
+  sample_sentence: 随着包装货品取代了散装货品，包装就成了产品的新的广告空间。
+  mentions: 1
+  status: candidate
+  figures: []
+- name: 同父异母兄弟克里斯蒂安·赫特
+  name_en: Christian Herter
+  names_in_text:
+  - 同父异母兄弟克里斯蒂安·赫特
+  - Christian Herter
+  type_hint: person
+  hint_by:
+  - 中文名+括号英文名+生卒年1840—1883
+  segments:
+  - c13.s06.p06
+  lines:
+  - 202
+  sample_sentence: 一家高级家具公司受到伊斯特莱克的书籍的启示，这就是纽约赫特兄弟装饰公司（New Yorkdecorating firm of Herter Brothers）。
+  mentions: 1
+  status: candidate
+  figures: []
+- name: 名叫弗雷德里克·道格拉斯
+  name_en: Frederick Douglass
+  names_in_text:
+  - 名叫弗雷德里克·道格拉斯
+  - Frederick Douglass
+  type_hint: person
+  hint_by:
+  - 中文名+括号英文名+生卒年1818—1895
+  segments:
+  - c13.s20.p27
+  lines:
+  - 827
+  sample_sentence: 随着美国对于墨西哥北部的侵占，西班牙语新闻在新吞并的领土上继续使用，而在19世纪，总共有130种西班牙语报纸。
+  mentions: 1
+  status: candidate
+  figures: []
+- name: 哈尔·摩根
+  name_en: Hal Morgan
+  names_in_text:
+  - 哈尔·摩根
+  - Hal Morgan
+  type_hint: person
+  hint_by:
+  - 中文名+括号英文名
+  segments:
+  - c13.s27.p05
+  lines:
+  - 1016
+  sample_sentence: 的《美国图书设计与威廉·莫里斯》（American Book Design and William Morris）。
+  mentions: 1
+  status: candidate
+  figures: []
+- name: 哈巴谷
+  name_en: H.J.Habakkuk
+  names_in_text:
+  - 哈巴谷
+  - H.J.Habakkuk
+  type_hint: term
+  hint_by:
+  - 中文名+括号英文名
+  segments:
+  - c13.s27.p04
+  lines:
+  - 1014
+  sample_sentence: 有关美国的技术和发明主题的书籍有很多。
+  mentions: 1
+  status: candidate
+  figures: []
+- name: 哲学家乔治·桑塔亚纳
+  name_en: George Santayana
+  names_in_text:
+  - 哲学家乔治·桑塔亚纳
+  - George Santayana
+  type_hint: person
+  hint_by:
+  - 中文名+括号英文名
+  segments:
+  - c13.s21.p04
+  lines:
+  - 837
+  sample_sentence: 斯通和金博尔公司在90年代早期从波士顿迁至芝加哥，恰逢芝加哥对于工艺美术运动的热衷。
+  mentions: 1
+  status: candidate
+  figures: []
+- name: 唐·马雷克
+  name_en: Don Marek
+  names_in_text:
+  - 唐·马雷克
+  - Don Marek
+  type_hint: person
+  hint_by:
+  - 中文名+括号英文名
+  segments:
+  - c13.s27.p03
+  lines:
+  - 1012
+  sample_sentence: 这一时期虽然没有关于美国设计教育的针对性研究，但斯图亚特·麦克唐纳（Stuart Macdonald）在《艺术教育的历史和哲学》（The History and
+  mentions: 1
+  status: candidate
+  figures: []
+- name: 唐恩
+  name_en: H.R.Towne
+  names_in_text:
+  - 唐恩
+  - H.R.Towne
+  type_hint: person
+  hint_by:
+  - 中文名+括号英文名+生卒年1844—1924
+  segments:
+  - c13.s10.p04
+  lines:
+  - 390
+  sample_sentence: 垂直一体化的一个结果就是认可每一种产品或产品批次，无论是缝纫机还是工业机械，都要要求其自身的技术支持。
+  mentions: 1
+  status: candidate
+  figures: []
+- name: 商贸文化
+  name_en: ''
+  names_in_text:
+  - 商贸文化
+  type_hint: procedure
+  hint_by:
+  - 词尾「文化」
+  segments:
+  - c13.s24.p02
+  lines:
+  - 932
+  sample_sentence: 在19世纪90年代早期，高迪和布拉德利都是芝加哥活跃设计群体的一部分。
+  mentions: 1
+  status: candidate
+  figures: []
+- name: 国际莫尔斯电码
+  name_en: ''
+  names_in_text:
+  - 国际莫尔斯电码
+  type_hint: term
+  hint_by:
+  - 引号内术语
+  segments:
+  - c13.s11.p01
+  lines:
+  - 396
+  sample_sentence: 英国人迈克尔·法拉第（Michael Faraday）在1820年至1831年之间研发出以磁场产生电流的方法，这使发明家们的思维超乎于机械重复，创造出新生的电力
+  mentions: 1
+  status: candidate
+  figures: []
+- name: 图图伊拉岛
+  name_en: ''
+  names_in_text:
+  - 图图伊拉岛
+  type_hint: place
+  hint_by:
+  - 地名后缀「岛」
+  segments:
+  - c13.s15.p05
+  lines:
+  - 513
+  sample_sentence: 在殖民地扩张方面，美国姗姗来迟，并且不得不满足于一些蝇头小利，而那些欧洲大国对这些根本就不屑一顾，它们已经窃取了亚洲、非洲和中东的许多地方。
+  mentions: 1
+  status: candidate
+  figures: []
+- name: 图实施阿尔弗雷德·赛耶·马汉
+  name_en: Alfred Thayer Mahan
+  names_in_text:
+  - 图实施阿尔弗雷德·赛耶·马汉
+  - Alfred Thayer Mahan
+  type_hint: person
+  hint_by:
+  - 中文名+括号英文名+生卒年1840—1914
+  segments:
+  - c13.s13.p02
+  lines:
+  - 434
+  sample_sentence: 在19世纪结束之前，造船业已从一种手工艺转变成为工业化的生产流程，钢铁取代了木材，蒸汽取代了船帆，模型或设计图取代了工匠的特定知识。
+  mentions: 1
+  status: candidate
+  figures: []
+- name: 图画故事
+  name_en: ''
+  names_in_text:
+  - 图画故事
+  type_hint: term
+  hint_by:
+  - 引号内术语
+  segments:
+  - c13.s19.p02
+  lines:
+  - 631
+  sample_sentence: Gordon Bennett）的《纽约先驱报》（New York Herald）第一个将新闻图画作为其报道的一部分。
+  mentions: 1
+  status: candidate
+  figures: []
+- name: 土坐便
+  name_en: ''
+  names_in_text:
+  - 土坐便
+  type_hint: term
+  hint_by:
+  - 引号内术语
+  segments:
+  - c13.s14.p03
+  lines:
+  - 450
+  sample_sentence: 对于凯瑟琳·比切（Catharine Beecher, 1800—1878年）来说，家务活儿是为了拥有权力而不是委身于人的。
+  mentions: 1
+  status: candidate
+  figures: []
+- name: 培训工业
+  name_en: ''
+  names_in_text:
+  - 培训工业
+  type_hint: procedure
+  hint_by:
+  - 词尾「工业」
+  segments:
+  - c13.s04.p11
+  lines:
+  - 157
+  sample_sentence: 史密斯在担任马萨诸塞州州立美术师范学校校长时发挥了最大的作用。
+  mentions: 1
+  status: candidate
+  figures: []
+- name: 塞尔温·伊梅奇
+  name_en: Selwyn Image
+  names_in_text:
+  - 塞尔温·伊梅奇
+  - Selwyn Image
+  type_hint: person
+  hint_by:
+  - 中文名+括号英文名
+  segments:
+  - c13.s21.p19
+  lines:
+  - 890
+  sample_sentence: 《圣坛之书》显现出阿普迪克对工艺美术运动的痴迷，而他很快就改换了这种厚重的装饰风格，代之以文艺复兴时代书籍的理性的秩序。
+  mentions: 1
+  status: candidate
+  figures: []
+- name: 塞巴斯蒂安·卡特
+  name_en: Sebastian Carter
+  names_in_text:
+  - 塞巴斯蒂安·卡特
+  - Sebastian Carter
+  type_hint: person
+  hint_by:
+  - 中文名+括号英文名
+  segments:
+  - c13.s27.p05
+  lines:
+  - 1016
+  sample_sentence: 的《美国图书设计与威廉·莫里斯》（American Book Design and William Morris）。
+  mentions: 1
+  status: candidate
+  figures: []
+- name: 声音
+  name_en: ''
+  names_in_text:
+  - 声音
+  type_hint: term
+  hint_by:
+  - 引号内术语
+  segments:
+  - c13.s25.p06
+  lines:
+  - 982
+  sample_sentence: 维斯仔裤拉开，呈现出典型的19世纪的倾向，即用一种夸张的手法强调一种产品的质量——在这个例子中，它要强调牛仔裤的结实程度（图13.28）。
+  mentions: 1
+  status: candidate
+  figures: []
+- name: 外科手术技术
+  name_en: ''
+  names_in_text:
+  - 外科手术技术
+  type_hint: procedure
+  hint_by:
+  - 词尾「技术」
+  segments:
+  - c13.s03.p15
+  lines:
+  - 88
+  sample_sentence: 在百年博览会中所展出的实用产品中，可以看到批量生产的医疗和牙科器械。
+  mentions: 1
+  status: candidate
+  figures: []
+- name: 多彩文明
+  name_en: ''
+  names_in_text:
+  - 多彩文明
+  type_hint: term
+  hint_by:
+  - 引号内术语
+  segments:
+  - c13.s16.p01
+  lines:
+  - 517
+  sample_sentence: 在1874年的一篇文章里，《民族报》（The Nation）编辑劳伦斯·戈德金（Lawrence Godkin）创造了“多彩文明”（chromo-civiliz
+  mentions: 1
+  status: candidate
+  figures: []
+- name: 多彩石印版
+  name_en: ''
+  names_in_text:
+  - 多彩石印版
+  type_hint: term
+  hint_by:
+  - 引号内术语
+  segments:
+  - c13.s16.p01
+  lines:
+  - 517
+  sample_sentence: 在1874年的一篇文章里，《民族报》（The Nation）编辑劳伦斯·戈德金（Lawrence Godkin）创造了“多彩文明”（chromo-civiliz
+  mentions: 1
+  status: candidate
+  figures: []
+- name: 大工业
+  name_en: ''
+  names_in_text:
+  - 大工业
+  type_hint: procedure
+  hint_by:
+  - 词尾「工业」
+  segments:
+  - c13.s27.p04
+  lines:
+  - 1014
+  sample_sentence: 有关美国的技术和发明主题的书籍有很多。
+  mentions: 1
+  status: candidate
+  figures: []
+- name: 大急流城座椅公司
+  name_en: Grand Rapids Chair Company
+  names_in_text:
+  - 大急流城座椅公司
+  - Grand Rapids Chair Company
+  type_hint: person
+  hint_by:
+  - 中文名+括号英文名
+  segments:
+  - c13.s06.p07
+  lines:
+  - 204
+  sample_sentence: 家具制作行业原本集中在东北部，尤其是纽约、费城和波士顿，而到了举办百年博览会的时候，这个行业已经扩展到了中西部。
+  mentions: 1
+  status: candidate
+  figures: []
+- name: 奥斯卡·洛弗尔·瑞格
+  name_en: Oscar Lovell Triggs
+  names_in_text:
+  - 奥斯卡·洛弗尔·瑞格
+  - Oscar Lovell Triggs
+  type_hint: person
+  hint_by:
+  - 中文名+括号英文名
+  segments:
+  - c13.s27.p03
+  lines:
+  - 1012
+  sample_sentence: 这一时期虽然没有关于美国设计教育的针对性研究，但斯图亚特·麦克唐纳（Stuart Macdonald）在《艺术教育的历史和哲学》（The History and
+  mentions: 1
+  status: candidate
+  figures: []
+- name: 奥斯瓦尔德·库珀
+  name_en: Oswald Cooper
+  names_in_text:
+  - 奥斯瓦尔德·库珀
+  - Oswald Cooper
+  type_hint: person
+  hint_by:
+  - 中文名+括号英文名
+  segments:
+  - c13.s24.p06
+  lines:
+  - 943
+  sample_sentence: 在芝加哥时，高迪作为印刷商和设计师的各类活动开始显现出一名自由商业艺术家的事业可能呈现的样子。
+  mentions: 1
+  status: candidate
+  figures: []
+- name: 奥特姆·斯坦利
+  name_en: Autumn Stanley
+  names_in_text:
+  - 奥特姆·斯坦利
+  - Autumn Stanley
+  type_hint: person
+  hint_by:
+  - 中文名+括号英文名
+  segments:
+  - c13.s27.p04
+  lines:
+  - 1014
+  sample_sentence: 有关美国的技术和发明主题的书籍有很多。
+  mentions: 1
+  status: candidate
+  figures: []
+- name: 女红
+  name_en: ''
+  names_in_text:
+  - 女红
+  type_hint: term
+  hint_by:
+  - 引号内术语
+  segments:
+  - c13.s07.p06
+  lines:
+  - 232
+  sample_sentence: 百年博览会的陶瓷展给玛丽·路易丝·麦克劳林留下了深刻的印象，并且使辛辛那提成为女性陶瓷画工中心，而伦敦的皇家艺术刺绣学校的女学生做的刺绣展对坎迪斯·惠勒（Can
+  mentions: 1
+  status: candidate
+  figures: []
+- name: 如一位名叫马修·布雷迪
+  name_en: Mathew Brady
+  names_in_text:
+  - 如一位名叫马修·布雷迪
+  - Mathew Brady
+  type_hint: person
+  hint_by:
+  - 中文名+括号英文名
+  segments:
+  - c13.s18.p04
+  lines:
+  - 577
+  sample_sentence: 该杂志的一位首席插画家是画家兼记者温斯 洛·霍默（Winslow Homer, 1836—1910 年），他关于内战的描绘使杂志的发行量骤增。
+  mentions: 1
+  status: candidate
+  figures: []
+- name: 如布鲁斯·塔尔伯特
+  name_en: Bruce Talbert
+  names_in_text:
+  - 如布鲁斯·塔尔伯特
+  - Bruce Talbert
+  type_hint: person
+  hint_by:
+  - 中文名+括号英文名
+  segments:
+  - c13.s06.p06
+  lines:
+  - 202
+  sample_sentence: 一家高级家具公司受到伊斯特莱克的书籍的启示，这就是纽约赫特兄弟装饰公司（New Yorkdecorating firm of Herter Brothers）。
+  mentions: 1
+  status: candidate
+  figures: []
+- name: 如查尔斯·帕森斯
+  name_en: Charles Parsons
+  names_in_text:
+  - 如查尔斯·帕森斯
+  - Charles Parsons
+  type_hint: person
+  hint_by:
+  - 中文名+括号英文名+生卒年1821—1910
+  segments:
+  - c13.s16.p11
+  lines:
+  - 541
+  sample_sentence: 柯里尔和艾伍兹都想获得复制名画的权利，而他们自己的合作画家，如查尔斯·帕森斯（Charles Parsons, 1821—1910年）或凡尼·帕尔莫（Fanny
+  mentions: 1
+  status: candidate
+  figures: []
+- name: 如湖畔印刷
+  name_en: Lakeside Press
+  names_in_text:
+  - 如湖畔印刷
+  - Lakeside Press
+  type_hint: person
+  hint_by:
+  - 中文名+括号英文名
+  segments:
+  - c13.s24.p02
+  lines:
+  - 932
+  sample_sentence: 在19世纪90年代早期，高迪和布拉德利都是芝加哥活跃设计群体的一部分。
+  mentions: 1
+  status: candidate
+  figures: []
+- name: 如罗伯特·贾德森·克拉克
+  name_en: Robert Judson Clark
+  names_in_text:
+  - 如罗伯特·贾德森·克拉克
+  - Robert Judson Clark
+  type_hint: person
+  hint_by:
+  - 中文名+括号英文名
+  segments:
+  - c13.s27.p03
+  lines:
+  - 1012
+  sample_sentence: 这一时期虽然没有关于美国设计教育的针对性研究，但斯图亚特·麦克唐纳（Stuart Macdonald）在《艺术教育的历史和哲学》（The History and
+  mentions: 1
+  status: candidate
+  figures: []
+- name: 妻子贝莎
+  name_en: Bertha
+  names_in_text:
+  - 妻子贝莎
+  - Bertha
+  type_hint: person
+  hint_by:
+  - 中文名+括号英文名+生卒年1869—1935
+  segments:
+  - c13.s24.p04
+  lines:
+  - 939
+  sample_sentence: 高迪是一位多产的字体设计师。
+  mentions: 1
+  status: candidate
+  figures: []
+- name: 委托威尔·布拉德利
+  name_en: Will Bradley
+  names_in_text:
+  - 委托威尔·布拉德利
+  - Will Bradley
+  type_hint: person
+  hint_by:
+  - 中文名+括号英文名
+  segments:
+  - c13.s21.p05
+  lines:
+  - 839
+  sample_sentence: 斯通选择了卡斯隆字体设计了大部分的书籍。
+  mentions: 1
+  status: candidate
+  figures: []
+- name: 委托林·博伊德·本顿
+  name_en: Linn Boyd Benton
+  names_in_text:
+  - 委托林·博伊德·本顿
+  - Linn Boyd Benton
+  type_hint: person
+  hint_by:
+  - 中文名+括号英文名+生卒年1844—1932
+  segments:
+  - c13.s18.p11
+  lines:
+  - 623
+  sample_sentence: 除《莱斯利》之外，其他一些竞争者也在挑战哈珀出版帝国的霸主地位。
+  mentions: 1
+  status: candidate
+  figures: []
+- name: 威尔·卡尔科威尔
+  name_en: Will Carqueville
+  names_in_text:
+  - 威尔·卡尔科威尔
+  - Will Carqueville
+  type_hint: person
+  hint_by:
+  - 中文名+括号英文名+生卒年1871—1946
+  segments:
+  - c13.s23.p07
+  lines:
+  - 924
+  sample_sentence: 其他为大发行量杂志设计海报的艺术家有为《利平科特》工作的威尔·卡尔科威尔（Will Carqueville, 1871—1946年），为《斯克里布纳》工作的马克
+  mentions: 1
+  status: candidate
+  figures: []
+- name: 威廉·克鲁姆
+  name_en: William Croome
+  names_in_text:
+  - 威廉·克鲁姆
+  - William Croome
+  type_hint: person
+  hint_by:
+  - 中文名+括号英文名+生卒年1790—1860
+  segments:
+  - c13.s16.p08
+  lines:
+  - 531
+  sample_sentence: 到了19世纪中叶，美国的钞票制版已享誉世界，国内刻版公司也为外国政府做了大量工作。
+  mentions: 1
+  status: candidate
+  figures: []
+- name: 威廉·波尔丁
+  name_en: William Paulding
+  names_in_text:
+  - 威廉·波尔丁
+  - William Paulding
+  type_hint: person
+  hint_by:
+  - 中文名+括号英文名
+  segments:
+  - c13.s06.p01
+  lines:
+  - 173
+  sample_sentence: 1853年，在写给英国政府的关于美国设计的报告中，乔治·瓦利斯写道，美国各城各镇都在制作家具：“精工细作的镂刻是普遍规则，而不是特例。
+  mentions: 1
+  status: candidate
+  figures: []
+- name: 威廉姆斯
+  name_en: Trevor I.Williams
+  names_in_text:
+  - 威廉姆斯
+  - Trevor I.Williams
+  type_hint: person
+  hint_by:
+  - 中文名+括号英文名
+  segments:
+  - c13.s27.p04
+  lines:
+  - 1014
+  sample_sentence: 有关美国的技术和发明主题的书籍有很多。
+  mentions: 1
+  status: candidate
+  figures: []
+- name: 威金斯
+  name_en: W.A.Dwiggins
+  names_in_text:
+  - 威金斯
+  - W.A.Dwiggins
+  type_hint: term
+  hint_by:
+  - 中文名+括号英文名
+  segments:
+  - c13.s24.p06
+  lines:
+  - 943
+  sample_sentence: 在芝加哥时，高迪作为印刷商和设计师的各类活动开始显现出一名自由商业艺术家的事业可能呈现的样子。
+  mentions: 1
+  status: candidate
+  figures: []
+- name: 学生掌握农业技术
+  name_en: ''
+  names_in_text:
+  - 学生掌握农业技术
+  type_hint: procedure
+  hint_by:
+  - 词尾「技术」
+  segments:
+  - c13.s04.p13
+  lines:
+  - 161
+  sample_sentence: 布克·T.华盛顿（Booker T. Washington）成为南方黑人教育需求的代言人，他力主一种社会节制的道路，并鼓励未来的黑人学生不要远离农业和手工业的根
+  mentions: 1
+  status: candidate
+  figures: []
+- name: 孩童时代
+  name_en: ''
+  names_in_text:
+  - 孩童时代
+  type_hint: term
+  hint_by:
+  - 词尾「时代」
+  segments:
+  - c13.s24.p09
+  lines:
+  - 955
+  sample_sentence: 尽管高迪在芝加哥的作为首度显现出一名自由设计师的生活状况，但威尔·布拉德利（Will Bradley）这样一位有才华的对于字体有着特殊灵感的绘图师还是可以游刃有
+  mentions: 1
+  status: candidate
+  figures: []
+- name: 它名叫布朗尼
+  name_en: Brownie
+  names_in_text:
+  - 它名叫布朗尼
+  - Brownie
+  type_hint: term
+  hint_by:
+  - 中文名+括号英文名
+  segments:
+  - c13.s11.p07
+  lines:
+  - 408
+  sample_sentence: 作为一种商业战略，伊士曼采取了不断革新的政治，而到了90年代中期，他已经创立了一个实验部，职员包括研发新产品的物理学家和化学家。
+  mentions: 1
+  status: candidate
+  figures: []
+- name: 安·李
+  name_en: Ann Lee
+  names_in_text:
+  - 安·李
+  - Ann Lee
+  type_hint: person
+  hint_by:
+  - 中文名+括号英文名
+  segments:
+  - c13.s02.p01
+  lines:
+  - 27
+  sample_sentence: 简洁是19世纪震颤派设计的基调，尤其是在其发展高峰期（1820—1850年）。
+  mentions: 1
+  status: candidate
+  figures: []
+- name: 安全槽
+  name_en: ''
+  names_in_text:
+  - 安全槽
+  type_hint: term
+  hint_by:
+  - 引号内术语
+  segments:
+  - c13.s03.p15
+  lines:
+  - 88
+  sample_sentence: 在百年博览会中所展出的实用产品中，可以看到批量生产的医疗和牙科器械。
+  mentions: 1
+  status: candidate
+  figures: []
+- name: 家庭生产体系
+  name_en: ''
+  names_in_text:
+  - 家庭生产体系
+  type_hint: term
+  hint_by:
+  - 词尾「体系」
+  segments:
+  - c13.s01.p02
+  lines:
+  - 11
+  sample_sentence: 从家庭生产体系到工厂生产体系，北方的转变亦步亦趋。
+  mentions: 1
+  status: candidate
+  figures: []
+- name: 密歇根州
+  name_en: ''
+  names_in_text:
+  - 密歇根州
+  type_hint: place
+  hint_by:
+  - 地名后缀「州」
+  segments:
+  - c13.s06.p07
+  lines:
+  - 204
+  sample_sentence: 家具制作行业原本集中在东北部，尤其是纽约、费城和波士顿，而到了举办百年博览会的时候，这个行业已经扩展到了中西部。
+  mentions: 1
+  status: candidate
+  figures: []
+- name: 小杂志
+  name_en: ''
+  names_in_text:
+  - 小杂志
+  type_hint: term
+  hint_by:
+  - 引号内术语
+  segments:
+  - c13.s21.p04
+  lines:
+  - 837
+  sample_sentence: 斯通和金博尔公司在90年代早期从波士顿迁至芝加哥，恰逢芝加哥对于工艺美术运动的热衷。
+  mentions: 1
+  status: candidate
+  figures: []
+- name: 小纸片
+  name_en: ''
+  names_in_text:
+  - 小纸片
+  type_hint: term
+  hint_by:
+  - 引号内术语
+  segments:
+  - c13.s16.p12
+  lines:
+  - 543
+  sample_sentence: '平版套色印刷术立足波士顿，路易斯·普朗（Louis Prang, 1824—1909年）于1860在那里创建了印刷旗舰公司，名为L.普朗公司（L. Prang '
+  mentions: 1
+  status: candidate
+  figures: []
+- name: 小范围内接受工业
+  name_en: ''
+  names_in_text:
+  - 小范围内接受工业
+  type_hint: procedure
+  hint_by:
+  - 词尾「工业」
+  segments:
+  - c13.s02.p04
+  lines:
+  - 33
+  sample_sentence: 在安·李的倡导下，震颤派成员力图避免过度与奢华，他们相信美是一种使用的功能并由此拒绝过度装饰。
+  mentions: 1
+  status: candidate
+  figures: []
+- name: 尔博姆
+  name_en: Claude Fayette Bragdon
+  names_in_text:
+  - 尔博姆
+  - Claude Fayette Bragdon
+  type_hint: person
+  hint_by:
+  - 中文名+括号英文名+生卒年1872—1956
+  segments:
+  - c13.s21.p04
+  lines:
+  - 837
+  sample_sentence: 斯通和金博尔公司在90年代早期从波士顿迁至芝加哥，恰逢芝加哥对于工艺美术运动的热衷。
+  mentions: 1
+  status: candidate
+  figures: []
+- name: 尔斯·普罗托伊斯·施坦因梅茨
+  name_en: Charles Proteus Steinmetz
+  names_in_text:
+  - 尔斯·普罗托伊斯·施坦因梅茨
+  - Charles Proteus Steinmetz
+  type_hint: person
+  hint_by:
+  - 中文名+括号英文名+生卒年1865—1923
+  segments:
+  - c13.s11.p11
+  lines:
+  - 420
+  sample_sentence: Electric Company）组建于1892年，他们在1900年成立了科研实验室。
+  mentions: 1
+  status: candidate
+  figures: []
+- name: 尔特
+  name_en: Cornelius Vanderbilt
+  names_in_text:
+  - 尔特
+  - Cornelius Vanderbilt
+  type_hint: person
+  hint_by:
+  - 中文名+括号英文名
+  segments:
+  - c13.s06.p06
+  lines:
+  - 202
+  sample_sentence: 一家高级家具公司受到伊斯特莱克的书籍的启示，这就是纽约赫特兄弟装饰公司（New Yorkdecorating firm of Herter Brothers）。
+  mentions: 1
+  status: candidate
+  figures: []
+- name: 尤伊克
+  name_en: Bewick
+  names_in_text:
+  - 尤伊克
+  - Bewick
+  type_hint: term
+  hint_by:
+  - 中文名+括号英文名
+  segments:
+  - c13.s16.p06
+  lines:
+  - 527
+  sample_sentence: 出版商使用木版印刷技术将艺术家的线描转移到印刷用的凸木板上。
+  mentions: 1
+  status: candidate
+  figures: []
+- name: 尼古拉·特斯拉
+  name_en: Nicola Tesla
+  names_in_text:
+  - 尼古拉·特斯拉
+  - Nicola Tesla
+  type_hint: person
+  hint_by:
+  - 中文名+括号英文名
+  segments:
+  - c13.s14.p07
+  lines:
+  - 473
+  sample_sentence: 希格弗莱德·吉迪恩（Siegfried Giedion）指出，家务活的效率在清扫工作中是最能够得以显现的。
+  mentions: 1
+  status: candidate
+  figures: []
+- name: 尽管像弗莱德·高迪
+  name_en: Fred Goudy
+  names_in_text:
+  - 尽管像弗莱德·高迪
+  - Fred Goudy
+  type_hint: person
+  hint_by:
+  - 中文名+括号英文名+生卒年1865—1947
+  segments:
+  - c13.s24.p01
+  lines:
+  - 930
+  sample_sentence: 正如艾伦·马祖尔·汤姆森（Ellen Mazur Thomson）所说，19世纪末，商业画家受雇于 五个行业：印刷，书籍报刊出版，平版印刷和招贴，广告代理以及商
+  mentions: 1
+  status: candidate
+  figures: []
+- name: 尽管美国生产体系
+  name_en: ''
+  names_in_text:
+  - 尽管美国生产体系
+  type_hint: term
+  hint_by:
+  - 词尾「体系」
+  segments:
+  - c13.s01.p05
+  lines:
+  - 17
+  sample_sentence: 尽管美国生产体系在1851年伦敦举办的“水晶宫”博览会上产生强烈的影响，但与英国不同的是，美国似乎并没有意识到设计在生产过程中的价值。
+  mentions: 1
+  status: candidate
+  figures: []
+- name: 居家装饰
+  name_en: ''
+  names_in_text:
+  - 居家装饰
+  type_hint: term
+  hint_by:
+  - 引号内术语
+  segments:
+  - c13.s07.p01
+  lines:
+  - 222
+  sample_sentence: 1882年，作家、批评家奥斯卡·王尔德（Oscar Wilde）指责美国人，说他们没有品位，他在周游美国的大城小镇时还做了几次讲座。
+  mentions: 1
+  status: candidate
+  figures: []
+- name: 山姆大叔牧场
+  name_en: ''
+  names_in_text:
+  - 山姆大叔牧场
+  type_hint: term
+  hint_by:
+  - 引号内术语
+  segments:
+  - c13.s23.p03
+  lines:
+  - 908
+  sample_sentence: 从起居室到纺织品店，平版印刷海报描绘了白人中产阶级生活的一个侧面。
+  mentions: 1
+  status: candidate
+  figures: []
+- name: 工厂生产体系
+  name_en: ''
+  names_in_text:
+  - 工厂生产体系
+  type_hint: term
+  hint_by:
+  - 词尾「体系」
+  segments:
+  - c13.s01.p02
+  lines:
+  - 11
+  sample_sentence: 从家庭生产体系到工厂生产体系，北方的转变亦步亦趋。
+  mentions: 1
+  status: candidate
+  figures: []
+- name: 工程师约瑟夫·惠特沃斯
+  name_en: Joseph Whitworth
+  names_in_text:
+  - 工程师约瑟夫·惠特沃斯
+  - Joseph Whitworth
+  type_hint: person
+  hint_by:
+  - 中文名+括号英文名
+  segments:
+  - c13.s03.p01
+  lines:
+  - 52
+  sample_sentence: 追随伦敦水晶宫博览会的脚步，美国急匆匆地在纽约建起了自己的样板。
+  mentions: 1
+  status: candidate
+  figures: []
+- name: 工艺美术
+  name_en: ''
+  names_in_text:
+  - 工艺美术
+  type_hint: term
+  hint_by:
+  - 引号内术语
+  segments:
+  - c13.s09.p25
+  lines:
+  - 369
+  sample_sentence: '芝加哥也是弗兰克·劳埃德·赖特（Frank Lloyd Wright, 1867—1959 年）做题为“机器的工艺美术”演讲的地方，这篇 1901 年 3 月 '
+  mentions: 1
+  status: candidate
+  figures: []
+- name: 布鲁尔公司
+  name_en: Ott and Brewer
+  names_in_text:
+  - 布鲁尔公司
+  - Ott and Brewer
+  type_hint: term
+  hint_by:
+  - 中文名+括号英文名
+  segments:
+  - c13.s07.p04
+  lines:
+  - 228
+  sample_sentence: 美国的陶瓷设计师认可日本设计的特性，接受那种极简主义和聪敏的空间布置，无论是漆器还是木刻版画。
+  mentions: 1
+  status: candidate
+  figures: []
+- name: 布鲁斯·罗杰斯
+  name_en: Bruce Rogers
+  names_in_text:
+  - 布鲁斯·罗杰斯
+  - Bruce Rogers
+  type_hint: person
+  hint_by:
+  - 中文名+括号英文名+生卒年1870—1957
+  segments:
+  - c13.s21.p05
+  lines:
+  - 839
+  sample_sentence: 斯通选择了卡斯隆字体设计了大部分的书籍。
+  mentions: 1
+  status: candidate
+  figures: []
+- name: 希格弗来德·基顿
+  name_en: Siegfried Giedion
+  names_in_text:
+  - 希格弗来德·基顿
+  - Siegfried Giedion
+  type_hint: person
+  hint_by:
+  - 中文名+括号英文名
+  segments:
+  - c13.s27.p02
+  lines:
+  - 1010
+  sample_sentence: 1860—1910》（The Rise of Big Business, 1860—1910）揭示了业务的扩展在19世纪时期成为设计发展的动力。
+  mentions: 1
+  status: candidate
+  figures: []
+- name: 希格弗莱德·吉迪恩
+  name_en: Siegfried Giedion
+  names_in_text:
+  - 希格弗莱德·吉迪恩
+  - Siegfried Giedion
+  type_hint: person
+  hint_by:
+  - 中文名+括号英文名
+  segments:
+  - c13.s14.p07
+  lines:
+  - 473
+  sample_sentence: 希格弗莱德·吉迪恩（Siegfried Giedion）指出，家务活的效率在清扫工作中是最能够得以显现的。
+  mentions: 1
+  status: candidate
+  figures: []
+- name: 帕尔默
+  name_en: Volney B. Palmer
+  names_in_text:
+  - 帕尔默
+  - Volney B. Palmer
+  type_hint: person
+  hint_by:
+  - 中文名+括号英文名
+  segments:
+  - c13.s22.p01
+  lines:
+  - 898
+  sample_sentence: 美国第一代广告代理商沃尔尼·B.帕尔默（Volney B. Palmer）和约翰·L.胡坡（John L. Hooper）是在19世纪40年代早期开始运作的，尽
+  mentions: 1
+  status: candidate
+  figures: []
+- name: 帕特里克·亨利·里曾
+  name_en: Patrick Henry Reason
+  names_in_text:
+  - 帕特里克·亨利·里曾
+  - Patrick Henry Reason
+  type_hint: person
+  hint_by:
+  - 中文名+括号英文名+生卒年1816—1898
+  segments:
+  - c13.s16.p08
+  lines:
+  - 531
+  sample_sentence: 到了19世纪中叶，美国的钞票制版已享誉世界，国内刻版公司也为外国政府做了大量工作。
+  mentions: 1
+  status: candidate
+  figures: []
+- name: 席设计师之一亚历山大·散蒂耶
+  name_en: Alexander Sandier
+  names_in_text:
+  - 席设计师之一亚历山大·散蒂耶
+  - Alexander Sandier
+  type_hint: person
+  hint_by:
+  - 中文名+括号英文名+生卒年1843—1916
+  segments:
+  - c13.s06.p06
+  lines:
+  - 202
+  sample_sentence: 一家高级家具公司受到伊斯特莱克的书籍的启示，这就是纽约赫特兄弟装饰公司（New Yorkdecorating firm of Herter Brothers）。
+  mentions: 1
+  status: candidate
+  figures: []
+- name: 干片技术
+  name_en: ''
+  names_in_text:
+  - 干片技术
+  type_hint: procedure
+  hint_by:
+  - 词尾「技术」
+  segments:
+  - c13.s11.p06
+  lines:
+  - 406
+  sample_sentence: 乔治·伊士曼（George Eastman, 1854—1932年）创造了大众性相机，它采用了胶卷，而不是以前曾是产业标准的干片技术。
+  mentions: 1
+  status: candidate
+  figures: []
+- name: 年加入密西根制椅公司
+  name_en: Michigan Chair Company
+  names_in_text:
+  - 年加入密西根制椅公司
+  - Michigan Chair Company
+  type_hint: person
+  hint_by:
+  - 中文名+括号英文名
+  segments:
+  - c13.s06.p09
+  lines:
+  - 208
+  sample_sentence: 为家具厂工作的设计师必须多才多艺。
+  mentions: 1
+  status: candidate
+  figures: []
+- name: 年退出联邦
+  name_en: ''
+  names_in_text:
+  - 年退出联邦
+  type_hint: place
+  hint_by:
+  - 地名后缀「邦」
+  segments:
+  - c13.s01.p01
+  lines:
+  - 9
+  sample_sentence: 时至1850年，除夏威夷和阿拉斯加外，美国已将几乎所有现有领土并入自己的版图。
+  mentions: 1
+  status: candidate
+  figures: []
+- name: 开罗街
+  name_en: ''
+  names_in_text:
+  - 开罗街
+  type_hint: term
+  hint_by:
+  - 引号内术语
+  segments:
+  - c13.s15.p04
+  lines:
+  - 511
+  sample_sentence: 电作为工业世界的新兴技术风起云涌，这加剧了世界工业社会和非工业社会的分化。
+  mentions: 1
+  status: candidate
+  figures: []
+- name: 弗兰克·劳埃德·赖特
+  name_en: Frank Lloyd Wright
+  names_in_text:
+  - 弗兰克·劳埃德·赖特
+  - Frank Lloyd Wright
+  type_hint: person
+  hint_by:
+  - 中文名+括号英文名+生卒年1867—1959
+  segments:
+  - c13.s09.p25
+  lines:
+  - 369
+  sample_sentence: '芝加哥也是弗兰克·劳埃德·赖特（Frank Lloyd Wright, 1867—1959 年）做题为“机器的工艺美术”演讲的地方，这篇 1901 年 3 月 '
+  mentions: 1
+  status: candidate
+  figures:
+  - 图13.11
+- name: 弗兰克·帕尔默
+  name_en: ''
+  names_in_text:
+  - 弗兰克·帕尔默
+  type_hint: work
+  hint_by:
+  - 图版图13.04
+  segments: []
+  lines:
+  - 110
+  sample_sentence: 弗兰克·帕尔默，假腿专利，1846 年。
+  mentions: 1
+  status: candidate
+  figures:
+  - 图13.04
+- name: 弗兰克·罗宾逊
+  name_en: Frank Robinson
+  names_in_text:
+  - 弗兰克·罗宾逊
+  - Frank Robinson
+  type_hint: person
+  hint_by:
+  - 中文名+括号英文名
+  segments:
+  - c13.s25.p02
+  lines:
+  - 967
+  sample_sentence: 随着包装货品取代了散装货品，包装就成了产品的新的广告空间。
+  mentions: 1
+  status: candidate
+  figures: []
+- name: 弗罗斯特
+  name_en: A.W.Frost
+  names_in_text:
+  - 弗罗斯特
+  - A.W.Frost
+  type_hint: person
+  hint_by:
+  - 中文名+括号英文名+生卒年1851—1928
+  segments:
+  - c13.s18.p03
+  lines:
+  - 575
+  sample_sentence: 哈珀兄弟公司可能是第一个雇佣艺术总监的出版商。
+  mentions: 1
+  status: candidate
+  figures: []
+- name: 弗里德里克·艾夫斯
+  name_en: Frederic Ives
+  names_in_text:
+  - 弗里德里克·艾夫斯
+  - Frederic Ives
+  type_hint: person
+  hint_by:
+  - 中文名+括号英文名+生卒年1856—1937
+  segments:
+  - c13.s16.p16
+  lines:
+  - 559
+  sample_sentence: 一系列发明使得照片的凸版印刷成为可能，这有赖于依据加尔文·莫斯（John Calvin Moss, 1838—1892年）的照相凸版术和费尔明·吉洛特（1820
+  mentions: 1
+  status: candidate
+  figures: []
+- name: 当约瑟夫·普利策
+  name_en: Joseph Pulitzer
+  names_in_text:
+  - 当约瑟夫·普利策
+  - Joseph Pulitzer
+  type_hint: person
+  hint_by:
+  - 中文名+括号英文名
+  segments:
+  - c13.s19.p02
+  lines:
+  - 631
+  sample_sentence: Gordon Bennett）的《纽约先驱报》（New York Herald）第一个将新闻图画作为其报道的一部分。
+  mentions: 1
+  status: candidate
+  figures: []
+- name: 德国总警监汉斯·若雷克
+  name_en: Hans Reuleux
+  names_in_text:
+  - 德国总警监汉斯·若雷克
+  - Hans Reuleux
+  type_hint: person
+  hint_by:
+  - 中文名+括号英文名
+  segments:
+  - c13.s03.p13
+  lines:
+  - 84
+  sample_sentence: 为在机器设计上的机械进步增光添彩，有些美国制造商将机器装饰得如家具一样。
+  mentions: 1
+  status: candidate
+  figures: []
+- name: 怀特城
+  name_en: ''
+  names_in_text:
+  - 怀特城
+  type_hint: term
+  hint_by:
+  - 引号内术语
+  segments:
+  - c13.s15.p02
+  lines:
+  - 499
+  sample_sentence: 本届博览会也被称为“怀特城”，它的电器大楼吸引了最多的观众，标志着电能新的重要作用。
+  mentions: 1
+  status: candidate
+  figures: []
+- name: 情况可参见布鲁诺·吉伯蒂
+  name_en: Bruno Giberti
+  names_in_text:
+  - 情况可参见布鲁诺·吉伯蒂
+  - Bruno Giberti
+  type_hint: person
+  hint_by:
+  - 中文名+括号英文名
+  segments:
+  - c13.s27.p02
+  lines:
+  - 1010
+  sample_sentence: 1860—1910》（The Rise of Big Business, 1860—1910）揭示了业务的扩展在19世纪时期成为设计发展的动力。
+  mentions: 1
+  status: candidate
+  figures: []
+- name: 惠特沃斯负责技术
+  name_en: ''
+  names_in_text:
+  - 惠特沃斯负责技术
+  type_hint: procedure
+  hint_by:
+  - 词尾「技术」
+  segments:
+  - c13.s03.p01
+  lines:
+  - 52
+  sample_sentence: 追随伦敦水晶宫博览会的脚步，美国急匆匆地在纽约建起了自己的样板。
+  mentions: 1
+  status: candidate
+  figures: []
+- name: 戴维·汉克斯
+  name_en: David Hanks
+  names_in_text:
+  - 戴维·汉克斯
+  - David Hanks
+  type_hint: person
+  hint_by:
+  - 中文名+括号英文名
+  segments:
+  - c13.s27.p03
+  lines:
+  - 1012
+  sample_sentence: 这一时期虽然没有关于美国设计教育的针对性研究，但斯图亚特·麦克唐纳（Stuart Macdonald）在《艺术教育的历史和哲学》（The History and
+  mentions: 1
+  status: candidate
+  figures: []
+- name: 手工业
+  name_en: ''
+  names_in_text:
+  - 手工业
+  type_hint: procedure
+  hint_by:
+  - 词尾「工业」
+  segments:
+  - c13.s04.p13
+  lines:
+  - 161
+  sample_sentence: 布克·T.华盛顿（Booker T. Washington）成为南方黑人教育需求的代言人，他力主一种社会节制的道路，并鼓励未来的黑人学生不要远离农业和手工业的根
+  mentions: 1
+  status: candidate
+  figures: []
+- name: 手艺人工坊
+  name_en: Craftsman Workshops
+  names_in_text:
+  - 手艺人工坊
+  - Craftsman Workshops
+  type_hint: person
+  hint_by:
+  - 中文名+括号英文名
+  segments:
+  - c13.s08.p07
+  lines:
+  - 256
+  sample_sentence: 1857—1942年）不像特里格斯那样激进，但他也将设计视作一种具有社会责任的活动，他试图修正工艺美术工坊理念，使其适应于中产阶级市场的家具生产。
+  mentions: 1
+  status: candidate
+  figures: []
+- name: 托马斯·戴
+  name_en: ''
+  names_in_text:
+  - 托马斯·戴
+  type_hint: work
+  hint_by:
+  - 图版图13.08
+  segments: []
+  lines:
+  - 196
+  sample_sentence: 托马斯·戴，摇椅，1855-1860 年左右。
+  mentions: 1
+  status: candidate
+  figures:
+  - 图13.08
+- name: 托马斯·爱迪生
+  name_en: ''
+  names_in_text:
+  - 托马斯·爱迪生
+  type_hint: work
+  hint_by:
+  - 图版图13.16
+  segments: []
+  lines:
+  - 505
+  sample_sentence: 托马斯·爱迪生，光之塔，电器大楼，世界哥伦比亚博览会，1893 年。
+  mentions: 1
+  status: candidate
+  figures:
+  - 图13.16
+- name: 托马斯·纳斯特
+  name_en: Thomas Nast
+  names_in_text:
+  - 托马斯·纳斯特
+  - Thomas Nast
+  type_hint: person
+  hint_by:
+  - 中文名+括号英文名+生卒年1840—1902
+  segments:
+  - c13.s18.p05
+  lines:
+  - 579
+  sample_sentence: 《哈珀周刊》的另一位以夸大报道内战起家的画家是托马斯·纳斯特（Thomas Nast, 1840—1902年）。
+  mentions: 1
+  status: candidate
+  figures:
+  - 图13.20
+- name: 托马斯·阿尔瓦·爱迪生
+  name_en: Thomas Alva Edison
+  names_in_text:
+  - 托马斯·阿尔瓦·爱迪生
+  - Thomas Alva Edison
+  type_hint: person
+  hint_by:
+  - 中文名+括号英文名+生卒年1847—1931
+  segments:
+  - c13.s11.p03
+  lines:
+  - 400
+  sample_sentence: 贝尔本能地开发出一套发明的程序，他凭借这种程序可以创造出现有成就的新的应用，但使发明成为一种职业的是托马斯·阿尔瓦·爱迪生（Thomas Alva Edison
+  mentions: 1
+  status: candidate
+  figures: []
+- name: 批发式分销体系
+  name_en: ''
+  names_in_text:
+  - 批发式分销体系
+  type_hint: term
+  hint_by:
+  - 词尾「体系」
+  segments:
+  - c13.s10.p02
+  lines:
+  - 386
+  sample_sentence: 从内战结束到20世纪开始的岁月中，美国成为世界制造大国，这是在一些因素的驱策之下形成的，包括技术革新的提速，劳动力供给的扩展，中产阶级的兴起以及全国性市场的成长
+  mentions: 1
+  status: candidate
+  figures: []
+- name: 批评家奥斯卡·王尔德
+  name_en: Oscar Wilde
+  names_in_text:
+  - 批评家奥斯卡·王尔德
+  - Oscar Wilde
+  type_hint: person
+  hint_by:
+  - 中文名+括号英文名
+  segments:
+  - c13.s07.p01
+  lines:
+  - 222
+  sample_sentence: 1882年，作家、批评家奥斯卡·王尔德（Oscar Wilde）指责美国人，说他们没有品位，他在周游美国的大城小镇时还做了几次讲座。
+  mentions: 1
+  status: candidate
+  figures: []
+- name: 拜伦
+  name_en: Edward W. Byron
+  names_in_text:
+  - 拜伦
+  - Edward W. Byron
+  type_hint: person
+  hint_by:
+  - 中文名+括号英文名
+  segments:
+  - c13.s27.p04
+  lines:
+  - 1014
+  sample_sentence: 有关美国的技术和发明主题的书籍有很多。
+  mentions: 1
+  status: candidate
+  figures: []
+- name: 指派平面设计师威尔·布拉德利
+  name_en: Will Bradley
+  names_in_text:
+  - 指派平面设计师威尔·布拉德利
+  - Will Bradley
+  type_hint: person
+  hint_by:
+  - 中文名+括号英文名
+  segments:
+  - c13.s09.p22
+  lines:
+  - 363
+  sample_sentence: 1863—1930年）编辑，这位设计改革家在《淑女之家杂志》成功地发起了一场运动，改进了美国火车车厢的过分华丽的装饰。
+  mentions: 1
+  status: candidate
+  figures: []
+- name: 换轮胎
+  name_en: ''
+  names_in_text:
+  - 换轮胎
+  type_hint: term
+  hint_by:
+  - 引号内术语
+  segments:
+  - c13.s25.p07
+  lines:
+  - 992
+  sample_sentence: 各公司也会选择一些平民人物作为商标，意在营建一种产品的人情味儿。
+  mentions: 1
+  status: candidate
+  figures: []
+- name: 描述美国文化
+  name_en: ''
+  names_in_text:
+  - 描述美国文化
+  type_hint: procedure
+  hint_by:
+  - 词尾「文化」
+  segments:
+  - c13.s16.p01
+  lines:
+  - 517
+  sample_sentence: 在1874年的一篇文章里，《民族报》（The Nation）编辑劳伦斯·戈德金（Lawrence Godkin）创造了“多彩文明”（chromo-civiliz
+  mentions: 1
+  status: candidate
+  figures: []
+- name: 摩尔斯
+  name_en: Samuel F. B. Morse
+  names_in_text:
+  - 摩尔斯
+  - Samuel F. B. Morse
+  type_hint: person
+  hint_by:
+  - 中文名+括号英文名+生卒年1791—1872
+  segments:
+  - c13.s11.p01
+  lines:
+  - 396
+  sample_sentence: 英国人迈克尔·法拉第（Michael Faraday）在1820年至1831年之间研发出以磁场产生电流的方法，这使发明家们的思维超乎于机械重复，创造出新生的电力
+  mentions: 1
+  status: candidate
+  figures: []
+- name: 改良型洗衣机
+  name_en: ''
+  names_in_text:
+  - 改良型洗衣机
+  type_hint: term
+  hint_by:
+  - 引号内术语
+  segments:
+  - c13.s02.p08
+  lines:
+  - 48
+  sample_sentence: 如果震颤派是更为野心勃勃的制造商，他们可能会在1851年水晶宫博览会获得相当大的关注，而他们那简洁实用的设计也本可以在展会上与柯尔特左轮手枪和麦考密克收割机等其
+  mentions: 1
+  status: candidate
+  figures: []
+- name: 改进詹姆斯·瓦特
+  name_en: James Watt
+  names_in_text:
+  - 改进詹姆斯·瓦特
+  - James Watt
+  type_hint: person
+  hint_by:
+  - 中文名+括号英文名
+  segments:
+  - c13.s03.p11
+  lines:
+  - 72
+  sample_sentence: Corliss, 1817—1888年）设计，他曾经为改进詹姆斯·瓦特（James Watt）的早期发明（图13.02）做出巨大贡献。
+  mentions: 1
+  status: candidate
+  figures: []
+- name: 政治体系
+  name_en: ''
+  names_in_text:
+  - 政治体系
+  type_hint: term
+  hint_by:
+  - 词尾「体系」
+  segments:
+  - c13.s03.p25
+  lines:
+  - 133
+  sample_sentence: 尽管如此，19世纪后期的美国业已适应了一种发明创造的文化，由此任何有想法的人都能 够继续下去，并将自己的想法开发成为一种可出售的产品。
+  mentions: 1
+  status: candidate
+  figures: []
+- name: 教徒约瑟夫·米查姆
+  name_en: Joseph Meacham
+  names_in_text:
+  - 教徒约瑟夫·米查姆
+  - Joseph Meacham
+  type_hint: person
+  hint_by:
+  - 中文名+括号英文名
+  segments:
+  - c13.s02.p04
+  lines:
+  - 33
+  sample_sentence: 在安·李的倡导下，震颤派成员力图避免过度与奢华，他们相信美是一种使用的功能并由此拒绝过度装饰。
+  mentions: 1
+  status: candidate
+  figures: []
+- name: 文艺复兴时代
+  name_en: ''
+  names_in_text:
+  - 文艺复兴时代
+  type_hint: term
+  hint_by:
+  - 词尾「时代」
+  segments:
+  - c13.s21.p19
+  lines:
+  - 890
+  sample_sentence: 《圣坛之书》显现出阿普迪克对工艺美术运动的痴迷，而他很快就改换了这种厚重的装饰风格，代之以文艺复兴时代书籍的理性的秩序。
+  mentions: 1
+  status: candidate
+  figures: []
+- name: 斯坦尼克
+  name_en: Edward J. Stanek
+  names_in_text:
+  - 斯坦尼克
+  - Edward J. Stanek
+  type_hint: person
+  hint_by:
+  - 中文名+括号英文名
+  segments:
+  - c13.s27.p03
+  lines:
+  - 1012
+  sample_sentence: 这一时期虽然没有关于美国设计教育的针对性研究，但斯图亚特·麦克唐纳（Stuart Macdonald）在《艺术教育的历史和哲学》（The History and
+  mentions: 1
+  status: candidate
+  figures: []
+- name: 斯桥平版印刷海报公司
+  name_en: Strobridge Lithographing Company
+  names_in_text:
+  - 斯桥平版印刷海报公司
+  - Strobridge Lithographing Company
+  type_hint: person
+  hint_by:
+  - 中文名+括号英文名
+  segments:
+  - c13.s23.p01
+  lines:
+  - 904
+  sample_sentence: 平版印刷海报的黄金时代大约是在1860年至1900年之间。
+  mentions: 1
+  status: candidate
+  figures: []
+- name: 新兴技术
+  name_en: ''
+  names_in_text:
+  - 新兴技术
+  type_hint: procedure
+  hint_by:
+  - 词尾「技术」
+  segments:
+  - c13.s15.p04
+  lines:
+  - 511
+  sample_sentence: 电作为工业世界的新兴技术风起云涌，这加剧了世界工业社会和非工业社会的分化。
+  mentions: 1
+  status: candidate
+  figures: []
+- name: 新南方
+  name_en: ''
+  names_in_text:
+  - 新南方
+  type_hint: term
+  hint_by:
+  - 引号内术语
+  segments:
+  - c13.s10.p01
+  lines:
+  - 384
+  sample_sentence: 随着内战的爆发，许多南方白人领袖都憧憬着一个可以和北方那生机勃勃的工业化经济相媲美的“新南方”。
+  mentions: 1
+  status: candidate
+  figures: []
+- name: 新工业制度
+  name_en: ''
+  names_in_text:
+  - 新工业制度
+  type_hint: term
+  hint_by:
+  - 引号内术语
+  segments:
+  - c13.s08.p05
+  lines:
+  - 252
+  sample_sentence: 拉斯金和莫里斯提倡以小工坊为社会生产的基本单位。
+  mentions: 1
+  status: candidate
+  figures: []
+- name: 新技术
+  name_en: ''
+  names_in_text:
+  - 新技术
+  type_hint: procedure
+  hint_by:
+  - 词尾「技术」
+  segments:
+  - c13.s14.p05
+  lines:
+  - 459
+  sample_sentence: 辛格成功的原因之一在于其销售系统，该系统有三个基本点：一是建立展示站，以消除妇女对于机械的排斥；二是实行以旧换新，以新机器一半的价钱收购旧机器；三是允许消费者分
+  mentions: 1
+  status: candidate
+  figures: []
+- name: 新时代
+  name_en: ''
+  names_in_text:
+  - 新时代
+  type_hint: term
+  hint_by:
+  - 词尾「时代」
+  segments:
+  - c13.s15.p01
+  lines:
+  - 497
+  sample_sentence: 1876年世界哥伦比亚博览会的核心象征是巨大的科利斯蒸汽机，它为许多产品供能。
+  mentions: 1
+  status: candidate
+  figures: []
+- name: 新泽西州
+  name_en: ''
+  names_in_text:
+  - 新泽西州
+  type_hint: place
+  hint_by:
+  - 地名后缀「州」
+  segments:
+  - c13.s07.p04
+  lines:
+  - 228
+  sample_sentence: 美国的陶瓷设计师认可日本设计的特性，接受那种极简主义和聪敏的空间布置，无论是漆器还是木刻版画。
+  mentions: 1
+  status: candidate
+  figures: []
+- name: 新泽西州州
+  name_en: ''
+  names_in_text:
+  - 新泽西州州
+  type_hint: place
+  hint_by:
+  - 地名后缀「州」
+  segments:
+  - c13.s07.p04
+  lines:
+  - 228
+  sample_sentence: 美国的陶瓷设计师认可日本设计的特性，接受那种极简主义和聪敏的空间布置，无论是漆器还是木刻版画。
+  mentions: 1
+  status: candidate
+  figures: []
+- name: 施瓦兹
+  name_en: Marvin D. Schwartz
+  names_in_text:
+  - 施瓦兹
+  - Marvin D. Schwartz
+  type_hint: person
+  hint_by:
+  - 中文名+括号英文名
+  segments:
+  - c13.s27.p03
+  lines:
+  - 1012
+  sample_sentence: 这一时期虽然没有关于美国设计教育的针对性研究，但斯图亚特·麦克唐纳（Stuart Macdonald）在《艺术教育的历史和哲学》（The History and
+  mentions: 1
+  status: candidate
+  figures: []
+- name: 无法接受快速工业
+  name_en: ''
+  names_in_text:
+  - 无法接受快速工业
+  type_hint: procedure
+  hint_by:
+  - 词尾「工业」
+  segments:
+  - c13.s02.p01
+  lines:
+  - 27
+  sample_sentence: 简洁是19世纪震颤派设计的基调，尤其是在其发展高峰期（1820—1850年）。
+  mentions: 1
+  status: candidate
+  figures: []
+- name: 旧金山地区
+  name_en: ''
+  names_in_text:
+  - 旧金山地区
+  type_hint: place
+  hint_by:
+  - 地名后缀「地区」
+  segments:
+  - c13.s16.p13
+  lines:
+  - 545
+  sample_sentence: 在西海岸，格拉夫顿·泰勒·布朗（Grafton Tyler Brown, 1841—1918年）在1867年建立了自己的平版印刷公司，名为G.T.布朗公司（G.
+  mentions: 1
+  status: candidate
+  figures: []
+- name: 易卜生
+  name_en: Ibsen
+  names_in_text:
+  - 易卜生
+  - Ibsen
+  type_hint: term
+  hint_by:
+  - 中文名+括号英文名
+  segments:
+  - c13.s21.p04
+  lines:
+  - 837
+  sample_sentence: 斯通和金博尔公司在90年代早期从波士顿迁至芝加哥，恰逢芝加哥对于工艺美术运动的热衷。
+  mentions: 1
+  status: candidate
+  figures: []
+- name: 木刻技术
+  name_en: ''
+  names_in_text:
+  - 木刻技术
+  type_hint: procedure
+  hint_by:
+  - 词尾「技术」
+  segments:
+  - c13.s16.p07
+  lines:
+  - 529
+  sample_sentence: 安德森的几名学生将木刻技术传播到各个城市。
+  mentions: 1
+  status: candidate
+  figures: []
+- name: 木版印刷技术
+  name_en: ''
+  names_in_text:
+  - 木版印刷技术
+  type_hint: procedure
+  hint_by:
+  - 词尾「技术」
+  segments:
+  - c13.s16.p06
+  lines:
+  - 527
+  sample_sentence: 出版商使用木版印刷技术将艺术家的线描转移到印刷用的凸木板上。
+  mentions: 1
+  status: candidate
+  figures: []
+- name: 本次世博会工业
+  name_en: ''
+  names_in_text:
+  - 本次世博会工业
+  type_hint: procedure
+  hint_by:
+  - 词尾「工业」
+  segments:
+  - c13.s15.p04
+  lines:
+  - 511
+  sample_sentence: 电作为工业世界的新兴技术风起云涌，这加剧了世界工业社会和非工业社会的分化。
+  mentions: 1
+  status: candidate
+  figures: []
+- name: 机械发明文化
+  name_en: ''
+  names_in_text:
+  - 机械发明文化
+  type_hint: procedure
+  hint_by:
+  - 词尾「文化」
+  segments:
+  - c13.s03.p04
+  lines:
+  - 58
+  sample_sentence: 瓦利斯将美国品位的进步描述为对欧洲时尚与欧洲风格的青睐，使人们注意到那种“近乎东方式的对于华美的爱好”正在取代早期定居者简朴的品位和习性。
+  mentions: 1
+  status: candidate
+  figures: []
+- name: 李维·斯特劳斯公司
+  name_en: ''
+  names_in_text:
+  - 李维·斯特劳斯公司
+  type_hint: work
+  hint_by:
+  - 图版图13.28
+  segments: []
+  lines:
+  - 978
+  sample_sentence: 李维·斯特劳斯公司，商标，1897 年。
+  mentions: 1
+  status: candidate
+  figures:
+  - 图13.28
+- name: 杜兰德
+  name_en: Asher B. Durand
+  names_in_text:
+  - 杜兰德
+  - Asher B. Durand
+  type_hint: person
+  hint_by:
+  - 中文名+括号英文名+生卒年1796—1886
+  segments:
+  - c13.s16.p08
+  lines:
+  - 531
+  sample_sentence: 到了19世纪中叶，美国的钞票制版已享誉世界，国内刻版公司也为外国政府做了大量工作。
+  mentions: 1
+  status: candidate
+  figures: []
+- name: 杜波依斯
+  name_en: W.E.B.DuBois
+  names_in_text:
+  - 杜波依斯
+  - W.E.B.DuBois
+  type_hint: term
+  hint_by:
+  - 中文名+括号英文名
+  segments:
+  - c13.s04.p12
+  lines:
+  - 159
+  sample_sentence: 设计学校最初是在北方建立起来的，最早的生产中心也正是出现在那里，而这一趋势在内战之后向西扩展。
+  mentions: 1
+  status: candidate
+  figures: []
+- name: 来自马萨诸塞州
+  name_en: ''
+  names_in_text:
+  - 来自马萨诸塞州
+  type_hint: place
+  hint_by:
+  - 地名后缀「州」
+  segments:
+  - c13.s07.p06
+  lines:
+  - 232
+  sample_sentence: 百年博览会的陶瓷展给玛丽·路易丝·麦克劳林留下了深刻的印象，并且使辛辛那提成为女性陶瓷画工中心，而伦敦的皇家艺术刺绣学校的女学生做的刺绣展对坎迪斯·惠勒（Can
+  mentions: 1
+  status: candidate
+  figures: []
+- name: 杰伊·古尔德
+  name_en: Jay Gould
+  names_in_text:
+  - 杰伊·古尔德
+  - Jay Gould
+  type_hint: person
+  hint_by:
+  - 中文名+括号英文名
+  segments:
+  - c13.s06.p06
+  lines:
+  - 202
+  sample_sentence: 一家高级家具公司受到伊斯特莱克的书籍的启示，这就是纽约赫特兄弟装饰公司（New Yorkdecorating firm of Herter Brothers）。
+  mentions: 1
+  status: candidate
+  figures: []
+- name: 林德赫斯特
+  name_en: ''
+  names_in_text:
+  - 林德赫斯特
+  type_hint: term
+  hint_by:
+  - 引号内术语
+  segments:
+  - c13.s06.p01
+  lines:
+  - 173
+  sample_sentence: 1853年，在写给英国政府的关于美国设计的报告中，乔治·瓦利斯写道，美国各城各镇都在制作家具：“精工细作的镂刻是普遍规则，而不是特例。
+  mentions: 1
+  status: candidate
+  figures: []
+- name: 林登
+  name_en: W.J.Linton
+  names_in_text:
+  - 林登
+  - W.J.Linton
+  type_hint: term
+  hint_by:
+  - 中文名+括号英文名
+  segments:
+  - c13.s16.p06
+  lines:
+  - 527
+  sample_sentence: 出版商使用木版印刷技术将艺术家的线描转移到印刷用的凸木板上。
+  mentions: 1
+  status: candidate
+  figures: []
+- name: 查尔斯·伊斯特莱克
+  name_en: Charles Eastlake
+  names_in_text:
+  - 查尔斯·伊斯特莱克
+  - Charles Eastlake
+  type_hint: person
+  hint_by:
+  - 中文名+括号英文名
+  segments:
+  - c13.s06.p05
+  lines:
+  - 200
+  sample_sentence: 到了19世纪70年代早期，来自英国的其他潮流开始与新文艺复兴式家具竞争了。
+  mentions: 1
+  status: candidate
+  figures: []
+- name: 查尔斯·伦尼·麦金托什
+  name_en: Charles Rennie Mackintosh
+  names_in_text:
+  - 查尔斯·伦尼·麦金托什
+  - Charles Rennie Mackintosh
+  type_hint: person
+  hint_by:
+  - 中文名+括号英文名
+  segments:
+  - c13.s09.p26
+  lines:
+  - 378
+  sample_sentence: 赖特为其早先设计的许多房屋构思了家具样式。
+  mentions: 1
+  status: candidate
+  figures: []
+- name: 查尔斯·斯克里布纳之子
+  name_en: Charles Scribner's Sons
+  names_in_text:
+  - 查尔斯·斯克里布纳之子
+  - Charles Scribner's Sons
+  type_hint: person
+  hint_by:
+  - 中文名+括号英文名
+  segments:
+  - c13.s18.p11
+  lines:
+  - 623
+  sample_sentence: 除《莱斯利》之外，其他一些竞争者也在挑战哈珀出版帝国的霸主地位。
+  mentions: 1
+  status: candidate
+  figures: []
+- name: 查尔斯·罗伯特·阿什
+  name_en: Charles Robert Ashbee
+  names_in_text:
+  - 查尔斯·罗伯特·阿什
+  - Charles Robert Ashbee
+  type_hint: person
+  hint_by:
+  - 中文名+括号英文名
+  segments:
+  - c13.s08.p02
+  lines:
+  - 246
+  sample_sentence: 拉斯金的《两条道路》（The Two Paths）一书，同时也是他唯一写给装饰艺术的出版物，于1859年在美国出版，这一年到1892年之间，又 再版了19次。
+  mentions: 1
+  status: candidate
+  figures: []
+- name: 查尔斯·辛格尔
+  name_en: Charles Singer
+  names_in_text:
+  - 查尔斯·辛格尔
+  - Charles Singer
+  type_hint: person
+  hint_by:
+  - 中文名+括号英文名
+  segments:
+  - c13.s27.p04
+  lines:
+  - 1014
+  sample_sentence: 有关美国的技术和发明主题的书籍有很多。
+  mentions: 1
+  status: candidate
+  figures: []
+- name: 校长托马斯·布雷德伍德
+  name_en: Thomas Braidwood
+  names_in_text:
+  - 校长托马斯·布雷德伍德
+  - Thomas Braidwood
+  type_hint: person
+  hint_by:
+  - 中文名+括号英文名+生卒年1818—1906
+  segments:
+  - c13.s04.p03
+  lines:
+  - 141
+  sample_sentence: 与此同时，校长托马斯·布雷德伍德（Thomas Braidwood, 1818—1906 年）想要将亨利科尔的艺术与工业的观念引入费城，这位苏格兰人将科尔对于艺
+  mentions: 1
+  status: candidate
+  figures: []
+- name: 格拉夫顿·泰勒·布朗
+  name_en: Grafton Tyler Brown
+  names_in_text:
+  - 格拉夫顿·泰勒·布朗
+  - Grafton Tyler Brown
+  type_hint: person
+  hint_by:
+  - 中文名+括号英文名+生卒年1841—1918
+  segments:
+  - c13.s16.p13
+  lines:
+  - 545
+  sample_sentence: 在西海岸，格拉夫顿·泰勒·布朗（Grafton Tyler Brown, 1841—1918年）在1867年建立了自己的平版印刷公司，名为G.T.布朗公司（G.
+  mentions: 1
+  status: candidate
+  figures: []
+- name: 格雷姆·查莫斯
+  name_en: F. Graeme Chalmers
+  names_in_text:
+  - 格雷姆·查莫斯
+  - F. Graeme Chalmers
+  type_hint: person
+  hint_by:
+  - 中文名+括号英文名
+  segments:
+  - c13.s27.p03
+  lines:
+  - 1012
+  sample_sentence: 这一时期虽然没有关于美国设计教育的针对性研究，但斯图亚特·麦克唐纳（Stuart Macdonald）在《艺术教育的历史和哲学》（The History and
+  mentions: 1
+  status: candidate
+  figures: []
+- name: 梅尔斯兄弟公司
+  name_en: Myers Bros.
+  names_in_text:
+  - 梅尔斯兄弟公司
+  - Myers Bros.
+  type_hint: person
+  hint_by:
+  - 中文名+括号英文名
+  segments:
+  - c13.s23.p02
+  lines:
+  - 906
+  sample_sentence: 广告海报构图方面的一次重大转变是从将产品或事件的作为海报中的主打元素到将其纳入一则叙事或故事之中，而叙事或故事又赋予它额外的意义并为它增加了卖点。
+  mentions: 1
+  status: candidate
+  figures: []
+- name: 梅特林克
+  name_en: Maeterlinck
+  names_in_text:
+  - 梅特林克
+  - Maeterlinck
+  type_hint: term
+  hint_by:
+  - 中文名+括号英文名
+  segments:
+  - c13.s21.p04
+  lines:
+  - 837
+  sample_sentence: 斯通和金博尔公司在90年代早期从波士顿迁至芝加哥，恰逢芝加哥对于工艺美术运动的热衷。
+  mentions: 1
+  status: candidate
+  figures: []
+- name: 椅子因总统威廉·麦金利
+  name_en: William McKinley
+  names_in_text:
+  - 椅子因总统威廉·麦金利
+  - William McKinley
+  type_hint: person
+  hint_by:
+  - 中文名+括号英文名
+  segments:
+  - c13.s06.p09
+  lines:
+  - 208
+  sample_sentence: 为家具厂工作的设计师必须多才多艺。
+  mentions: 1
+  status: candidate
+  figures: []
+- name: 歌剧院
+  name_en: ''
+  names_in_text:
+  - 歌剧院
+  type_hint: term
+  hint_by:
+  - 引号内术语
+  segments:
+  - c13.s06.p12
+  lines:
+  - 214
+  sample_sentence: 安德鲁公司特色产品之一是课桌，前面有一张橡木折叠椅，后面有写字台。
+  mentions: 1
+  status: candidate
+  figures: []
+- name: 正如艾伦·马祖尔·汤姆森
+  name_en: Ellen Mazur Thomson
+  names_in_text:
+  - 正如艾伦·马祖尔·汤姆森
+  - Ellen Mazur Thomson
+  type_hint: person
+  hint_by:
+  - 中文名+括号英文名
+  segments:
+  - c13.s24.p01
+  lines:
+  - 930
+  sample_sentence: 正如艾伦·马祖尔·汤姆森（Ellen Mazur Thomson）所说，19世纪末，商业画家受雇于 五个行业：印刷，书籍报刊出版，平版印刷和招贴，广告代理以及商
+  mentions: 1
+  status: candidate
+  figures: []
+- name: 民主艺术
+  name_en: ''
+  names_in_text:
+  - 民主艺术
+  type_hint: term
+  hint_by:
+  - 引号内术语
+  segments:
+  - c13.s08.p09
+  lines:
+  - 260
+  sample_sentence: 斯蒂克利在1901年创办了自己的杂志《手 《工艺者》（The Craftsman），以刊登他的家具并发表对于生活方式的观点。
+  mentions: 1
+  status: candidate
+  figures: []
+- name: 水晶宫
+  name_en: ''
+  names_in_text:
+  - 水晶宫
+  type_hint: term
+  hint_by:
+  - 引号内术语
+  segments:
+  - c13.s01.p05
+  lines:
+  - 17
+  sample_sentence: 尽管美国生产体系在1851年伦敦举办的“水晶宫”博览会上产生强烈的影响，但与英国不同的是，美国似乎并没有意识到设计在生产过程中的价值。
+  mentions: 1
+  status: candidate
+  figures: []
+- name: 汤姆·霍尔
+  name_en: Tom Hall
+  names_in_text:
+  - 汤姆·霍尔
+  - Tom Hall
+  type_hint: person
+  hint_by:
+  - 中文名+括号英文名
+  segments:
+  - c13.s24.p11
+  lines:
+  - 959
+  sample_sentence: 布拉德利还从斯通和金博尔公司接到了很多项目，尤其是一系列宣传《小伙子》杂志的招贴。
+  mentions: 1
+  status: candidate
+  figures: []
+- name: 沃伦·查普尔
+  name_en: Warren Chappell
+  names_in_text:
+  - 沃伦·查普尔
+  - Warren Chappell
+  type_hint: person
+  hint_by:
+  - 中文名+括号英文名
+  segments:
+  - c13.s27.p04
+  lines:
+  - 1014
+  sample_sentence: 有关美国的技术和发明主题的书籍有很多。
+  mentions: 1
+  status: candidate
+  figures: []
+- name: 沃克
+  name_en: William H. Walker
+  names_in_text:
+  - 沃克
+  - William H. Walker
+  type_hint: person
+  hint_by:
+  - 中文名+括号英文名+生卒年1869—1934
+  segments:
+  - c13.s11.p06
+  lines:
+  - 406
+  sample_sentence: 乔治·伊士曼（George Eastman, 1854—1932年）创造了大众性相机，它采用了胶卷，而不是以前曾是产业标准的干片技术。
+  mentions: 1
+  status: candidate
+  figures: []
+- name: 沃尔布里奇公司
+  name_en: Niedecken-Walbridge Company
+  names_in_text:
+  - 沃尔布里奇公司
+  - Niedecken-Walbridge Company
+  type_hint: person
+  hint_by:
+  - 中文名+括号英文名
+  segments:
+  - c13.s09.p26
+  lines:
+  - 378
+  sample_sentence: 赖特为其早先设计的许多房屋构思了家具样式。
+  mentions: 1
+  status: candidate
+  figures: []
+- name: 沃尔特·史密斯
+  name_en: Walter Smith
+  names_in_text:
+  - 沃尔特·史密斯
+  - Walter Smith
+  type_hint: person
+  hint_by:
+  - 中文名+括号英文名+生卒年1836—1886
+  segments:
+  - c13.s04.p10
+  lines:
+  - 155
+  sample_sentence: 英式设计教育体制在美国由沃尔特·史密斯（Walter Smith, 1836—1886年）得以发扬光大，此人是亨利·科尔设计学校的毕业生以及利兹艺术学校的前任校
+  mentions: 1
+  status: candidate
+  figures: []
+- name: 沃尔特·多温·提格
+  name_en: Walter Dorwin Teague
+  names_in_text:
+  - 沃尔特·多温·提格
+  - Walter Dorwin Teague
+  type_hint: person
+  hint_by:
+  - 中文名+括号英文名
+  segments:
+  - c13.s11.p09
+  lines:
+  - 416
+  sample_sentence: 出现，梅斯试图反其道而行之，他相信训练有素的科学家所掌管的有条有理的研究项目也可以产生好的效果。
+  mentions: 1
+  status: candidate
+  figures: []
+- name: 沃特玛·马金撒勒
+  name_en: Ottmar Mergenthaler
+  names_in_text:
+  - 沃特玛·马金撒勒
+  - Ottmar Mergenthaler
+  type_hint: person
+  hint_by:
+  - 中文名+括号英文名+生卒年1854—1899
+  segments:
+  - c13.s16.p03
+  lines:
+  - 521
+  sample_sentence: 在大众文化之中的公民来说，吸取信息已逐渐成为其日常生活的一部分，无论这种信息是招贴上的一幅图画，还是报纸上的一段文字。
+  mentions: 1
+  status: candidate
+  figures: []
+- name: 河流
+  name_en: ''
+  names_in_text:
+  - 河流
+  type_hint: place
+  hint_by:
+  - 地名后缀「河流」
+  segments:
+  - c13.s06.p07
+  lines:
+  - 204
+  sample_sentence: 家具制作行业原本集中在东北部，尤其是纽约、费城和波士顿，而到了举办百年博览会的时候，这个行业已经扩展到了中西部。
+  mentions: 1
+  status: candidate
+  figures: []
+- name: 法兰西斯·巴罗
+  name_en: ''
+  names_in_text:
+  - 法兰西斯·巴罗
+  type_hint: work
+  hint_by:
+  - 图版图13.29
+  segments: []
+  lines:
+  - 988
+  sample_sentence: 法兰西斯·巴罗，主人的声音，1889 年。
+  mentions: 1
+  status: candidate
+  figures:
+  - 图13.29
+- name: 法国散文家米歇尔·德·蒙台涅
+  name_en: Michel de Montaigne
+  names_in_text:
+  - 法国散文家米歇尔·德·蒙台涅
+  - Michel de Montaigne
+  type_hint: person
+  hint_by:
+  - 中文名+括号英文名
+  segments:
+  - c13.s21.p13
+  lines:
+  - 873
+  sample_sentence: 1896年，罗杰斯来到河畔印刷所，它是霍顿·米夫林公司（Houghton Mifflin & Company）的子公司，他在那儿开始了书籍设计师的生涯。
+  mentions: 1
+  status: candidate
+  figures: []
+- name: 法国釉下彩技术
+  name_en: ''
+  names_in_text:
+  - 法国釉下彩技术
+  type_hint: procedure
+  hint_by:
+  - 词尾「技术」
+  segments:
+  - c13.s07.p05
+  lines:
+  - 230
+  sample_sentence: 百年博览会过后，陶瓷设计的改进体现在几个方面。
+  mentions: 1
+  status: candidate
+  figures: []
+- name: 波利·厄尔
+  name_en: Polly Earl
+  names_in_text:
+  - 波利·厄尔
+  - Polly Earl
+  type_hint: person
+  hint_by:
+  - 中文名+括号英文名
+  segments:
+  - c13.s27.p04
+  lines:
+  - 1014
+  sample_sentence: 有关美国的技术和发明主题的书籍有很多。
+  mentions: 1
+  status: candidate
+  figures: []
+- name: 波斯特
+  name_en: Robert C. Post
+  names_in_text:
+  - 波斯特
+  - Robert C. Post
+  type_hint: person
+  hint_by:
+  - 中文名+括号英文名
+  segments:
+  - c13.s27.p02
+  lines:
+  - 1010
+  sample_sentence: 1860—1910》（The Rise of Big Business, 1860—1910）揭示了业务的扩展在19世纪时期成为设计发展的动力。
+  mentions: 1
+  status: candidate
+  figures: []
+- name: 洛·霍默
+  name_en: Winslow Homer
+  names_in_text:
+  - 洛·霍默
+  - Winslow Homer
+  type_hint: person
+  hint_by:
+  - 中文名+括号英文名+生卒年1836—1910
+  segments:
+  - c13.s18.p04
+  lines:
+  - 577
+  sample_sentence: 该杂志的一位首席插画家是画家兼记者温斯 洛·霍默（Winslow Homer, 1836—1910 年），他关于内战的描绘使杂志的发行量骤增。
+  mentions: 1
+  status: candidate
+  figures: []
+- name: 洪培
+  name_en: A.W.Hompe
+  names_in_text:
+  - 洪培
+  - A.W.Hompe
+  type_hint: person
+  hint_by:
+  - 中文名+括号英文名+生卒年1865—1938
+  segments:
+  - c13.s06.p09
+  lines:
+  - 208
+  sample_sentence: 为家具厂工作的设计师必须多才多艺。
+  mentions: 1
+  status: candidate
+  figures: []
+- name: 洲裔美国物质文化
+  name_en: ''
+  names_in_text:
+  - 洲裔美国物质文化
+  type_hint: procedure
+  hint_by:
+  - 词尾「文化」
+  segments:
+  - c13.s27.p05
+  lines:
+  - 1016
+  sample_sentence: 的《美国图书设计与威廉·莫里斯》（American Book Design and William Morris）。
+  mentions: 1
+  status: candidate
+  figures: []
+- name: 海报方面请参阅斯蒂芬·福克斯
+  name_en: Stephen Fox
+  names_in_text:
+  - 海报方面请参阅斯蒂芬·福克斯
+  - Stephen Fox
+  type_hint: person
+  hint_by:
+  - 中文名+括号英文名
+  segments:
+  - c13.s27.p05
+  lines:
+  - 1016
+  sample_sentence: 的《美国图书设计与威廉·莫里斯》（American Book Design and William Morris）。
+  mentions: 1
+  status: candidate
+  figures: []
+- name: 温迪·卡普兰
+  name_en: Wendy Kaplan
+  names_in_text:
+  - 温迪·卡普兰
+  - Wendy Kaplan
+  type_hint: person
+  hint_by:
+  - 中文名+括号英文名
+  segments:
+  - c13.s27.p03
+  lines:
+  - 1012
+  sample_sentence: 这一时期虽然没有关于美国设计教育的针对性研究，但斯图亚特·麦克唐纳（Stuart Macdonald）在《艺术教育的历史和哲学》（The History and
+  mentions: 1
+  status: candidate
+  figures: []
+- name: 渴望
+  name_en: ''
+  names_in_text:
+  - 渴望
+  type_hint: term
+  hint_by:
+  - 引号内术语
+  segments:
+  - c13.s03.p01
+  lines:
+  - 52
+  sample_sentence: 追随伦敦水晶宫博览会的脚步，美国急匆匆地在纽约建起了自己的样板。
+  mentions: 1
+  status: candidate
+  figures: []
+- name: 澳大利亚人弗兰克·南基韦尔
+  name_en: Frank Nankivell
+  names_in_text:
+  - 澳大利亚人弗兰克·南基韦尔
+  - Frank Nankivell
+  type_hint: person
+  hint_by:
+  - 中文名+括号英文名+生卒年1865—1959
+  segments:
+  - c13.s23.p08
+  lines:
+  - 926
+  sample_sentence: 斯通和金博尔公司（Stone & Kimball）等一些小型印刷所都跟随了大发行量期刊的步伐。
+  mentions: 1
+  status: candidate
+  figures: []
+- name: 点缀
+  name_en: ''
+  names_in_text:
+  - 点缀
+  type_hint: term
+  hint_by:
+  - 引号内术语
+  segments:
+  - c13.s18.p06
+  lines:
+  - 581
+  sample_sentence: 有一些杂志先于《哈珀周刊》强调插画的重要性，包括《戈迪淑女》（Godey's Lady's Book）和《格雷厄姆绅士淑女杂志》（Graham's Lady's
+  mentions: 1
+  status: candidate
+  figures: []
+- name: 照相浮雕技术
+  name_en: ''
+  names_in_text:
+  - 照相浮雕技术
+  type_hint: procedure
+  hint_by:
+  - 词尾「技术」
+  segments:
+  - c13.s16.p16
+  lines:
+  - 559
+  sample_sentence: 一系列发明使得照片的凸版印刷成为可能，这有赖于依据加尔文·莫斯（John Calvin Moss, 1838—1892年）的照相凸版术和费尔明·吉洛特（1820
+  mentions: 1
+  status: candidate
+  figures: []
+- name: 爱德华·潘菲尔德
+  name_en: ''
+  names_in_text:
+  - 爱德华·潘菲尔德
+  type_hint: work
+  hint_by:
+  - 图版图13.25
+  segments: []
+  lines:
+  - 920
+  sample_sentence: 爱德华·潘菲尔德，哈珀杂志，招贴，1897 年。
+  mentions: 1
+  status: candidate
+  figures:
+  - 图13.25
+- name: 爱烟
+  name_en: ''
+  names_in_text:
+  - 爱烟
+  type_hint: term
+  hint_by:
+  - 引号内术语
+  segments:
+  - c13.s23.p02
+  lines:
+  - 906
+  sample_sentence: 广告海报构图方面的一次重大转变是从将产品或事件的作为海报中的主打元素到将其纳入一则叙事或故事之中，而叙事或故事又赋予它额外的意义并为它增加了卖点。
+  mentions: 1
+  status: candidate
+  figures: []
+- name: 特赖姆夫旋转式洗衣机
+  name_en: Triumph Rotary Washer
+  names_in_text:
+  - 特赖姆夫旋转式洗衣机
+  - Triumph Rotary Washer
+  type_hint: person
+  hint_by:
+  - 中文名+括号英文名
+  segments:
+  - c13.s03.p23
+  lines:
+  - 129
+  sample_sentence: 那个时代普遍认为女性设计师最适合做装饰，无论是陶瓷、纺织，还是室内的装饰，但妇女馆却反其道而行之，以75位女性机械师和发明家的展品为主导，而这些女性都以其发明获
+  mentions: 1
+  status: candidate
+  figures: []
+- name: 玛丽·布莱克
+  name_en: Mary Black
+  names_in_text:
+  - 玛丽·布莱克
+  - Mary Black
+  type_hint: person
+  hint_by:
+  - 中文名+括号英文名
+  segments:
+  - c13.s27.p05
+  lines:
+  - 1016
+  sample_sentence: 的《美国图书设计与威廉·莫里斯》（American Book Design and William Morris）。
+  mentions: 1
+  status: candidate
+  figures: []
+- name: 玛丽·珍·史密斯·麦迪根
+  name_en: Mary Jean Smith Madigan
+  names_in_text:
+  - 玛丽·珍·史密斯·麦迪根
+  - Mary Jean Smith Madigan
+  type_hint: person
+  hint_by:
+  - 中文名+括号英文名
+  segments:
+  - c13.s06.p05
+  lines:
+  - 200
+  sample_sentence: 到了19世纪70年代早期，来自英国的其他潮流开始与新文艺复兴式家具竞争了。
+  mentions: 1
+  status: candidate
+  figures: []
+- name: 玛丽·路易丝·麦克劳林
+  name_en: Marie Louise McLaughlin
+  names_in_text:
+  - 玛丽·路易丝·麦克劳林
+  - Marie Louise McLaughlin
+  type_hint: person
+  hint_by:
+  - 中文名+括号英文名+生卒年1847—1939
+  segments:
+  - c13.s07.p05
+  lines:
+  - 230
+  sample_sentence: 百年博览会过后，陶瓷设计的改进体现在几个方面。
+  mentions: 1
+  status: candidate
+  figures: []
+- name: 玛莎·科斯顿
+  name_en: Martha Coston
+  names_in_text:
+  - 玛莎·科斯顿
+  - Martha Coston
+  type_hint: person
+  hint_by:
+  - 中文名+括号英文名+生卒年1826—1904
+  segments:
+  - c13.s03.p24
+  lines:
+  - 131
+  sample_sentence: 然而，除了居家用品之外，女性发明家们对其他产品也颇感兴趣。
+  mentions: 1
+  status: candidate
+  figures: []
+- name: 珀塞尔
+  name_en: Carroll W.Pursell
+  names_in_text:
+  - 珀塞尔
+  - Carroll W.Pursell
+  type_hint: person
+  hint_by:
+  - 中文名+括号英文名
+  segments:
+  - c13.s27.p04
+  lines:
+  - 1014
+  sample_sentence: 有关美国的技术和发明主题的书籍有很多。
+  mentions: 1
+  status: candidate
+  figures: []
+- name: 琼·斯普里格
+  name_en: June Sprigg
+  names_in_text:
+  - 琼·斯普里格
+  - June Sprigg
+  type_hint: person
+  hint_by:
+  - 中文名+括号英文名
+  segments:
+  - c13.s27.p03
+  lines:
+  - 1012
+  sample_sentence: 这一时期虽然没有关于美国设计教育的针对性研究，但斯图亚特·麦克唐纳（Stuart Macdonald）在《艺术教育的历史和哲学》（The History and
+  mentions: 1
+  status: candidate
+  figures: []
+- name: 瑞·琼斯
+  name_en: Steven Loring Jones
+  names_in_text:
+  - 瑞·琼斯
+  - Steven Loring Jones
+  type_hint: person
+  hint_by:
+  - 中文名+括号英文名
+  segments:
+  - c13.s27.p05
+  lines:
+  - 1016
+  sample_sentence: 的《美国图书设计与威廉·莫里斯》（American Book Design and William Morris）。
+  mentions: 1
+  status: candidate
+  figures: []
+- name: 瓦尔特·克兰
+  name_en: Walter Crane
+  names_in_text:
+  - 瓦尔特·克兰
+  - Walter Crane
+  type_hint: person
+  hint_by:
+  - 中文名+括号英文名
+  segments:
+  - c13.s08.p02
+  lines:
+  - 246
+  sample_sentence: 拉斯金的《两条道路》（The Two Paths）一书，同时也是他唯一写给装饰艺术的出版物，于1859年在美国出版，这一年到1892年之间，又 再版了19次。
+  mentions: 1
+  status: candidate
+  figures: []
+- name: 生产莱纳斯·耶鲁
+  name_en: LinusYale
+  names_in_text:
+  - 生产莱纳斯·耶鲁
+  - LinusYale
+  type_hint: person
+  hint_by:
+  - 中文名+括号英文名
+  segments:
+  - c13.s10.p04
+  lines:
+  - 390
+  sample_sentence: 垂直一体化的一个结果就是认可每一种产品或产品批次，无论是缝纫机还是工业机械，都要要求其自身的技术支持。
+  mentions: 1
+  status: candidate
+  figures: []
+- name: 电器时代
+  name_en: ''
+  names_in_text:
+  - 电器时代
+  type_hint: term
+  hint_by:
+  - 词尾「时代」
+  segments:
+  - c13.s15.p01
+  lines:
+  - 497
+  sample_sentence: 1876年世界哥伦比亚博览会的核心象征是巨大的科利斯蒸汽机，它为许多产品供能。
+  mentions: 1
+  status: candidate
+  figures: []
+- name: 画家沃尔特·舍洛
+  name_en: Walter Shirlaw
+  names_in_text:
+  - 画家沃尔特·舍洛
+  - Walter Shirlaw
+  type_hint: person
+  hint_by:
+  - 中文名+括号英文名+生卒年1838—1909
+  segments:
+  - c13.s16.p08
+  lines:
+  - 531
+  sample_sentence: 到了19世纪中叶，美国的钞票制版已享誉世界，国内刻版公司也为外国政府做了大量工作。
+  mentions: 1
+  status: candidate
+  figures: []
+- name: 白人文化
+  name_en: ''
+  names_in_text:
+  - 白人文化
+  type_hint: procedure
+  hint_by:
+  - 词尾「文化」
+  segments:
+  - c13.s25.p08
+  lines:
+  - 994
+  sample_sentence: 19世纪末，美国制造业的种族隔离因素在许多产品商标中都显而易见，它们或神话或嘲弄了那些非白人的种族群体。
+  mentions: 1
+  status: candidate
+  figures: []
+- name: 白人记者乔尔·钱德勒·哈里斯
+  name_en: Joel Chandler Harris
+  names_in_text:
+  - 白人记者乔尔·钱德勒·哈里斯
+  - Joel Chandler Harris
+  type_hint: person
+  hint_by:
+  - 中文名+括号英文名
+  segments:
+  - c13.s18.p11
+  lines:
+  - 623
+  sample_sentence: 除《莱斯利》之外，其他一些竞争者也在挑战哈珀出版帝国的霸主地位。
+  mentions: 1
+  status: candidate
+  figures: []
+- name: 皇家佃农
+  name_en: ''
+  names_in_text:
+  - 皇家佃农
+  type_hint: term
+  hint_by:
+  - 引号内术语
+  segments:
+  - c13.s09.p19
+  lines:
+  - 350
+  sample_sentence: 哈伯德是一位成功的企业家，他推广了工艺美术运动的风格，让更多的人了解了它。
+  mentions: 1
+  status: candidate
+  figures: []
+- name: 皮尔庞特·摩根
+  name_en: J. Pierpont Morgan
+  names_in_text:
+  - 皮尔庞特·摩根
+  - J. Pierpont Morgan
+  type_hint: person
+  hint_by:
+  - 中文名+括号英文名
+  segments:
+  - c13.s06.p06
+  lines:
+  - 202
+  sample_sentence: 一家高级家具公司受到伊斯特莱克的书籍的启示，这就是纽约赫特兄弟装饰公司（New Yorkdecorating firm of Herter Brothers）。
+  mentions: 1
+  status: candidate
+  figures: []
+- name: 皮金
+  name_en: A.W.N.Pugin
+  names_in_text:
+  - 皮金
+  - A.W.N.Pugin
+  type_hint: term
+  hint_by:
+  - 中文名+括号英文名
+  segments:
+  - c13.s06.p01
+  lines:
+  - 173
+  sample_sentence: 1853年，在写给英国政府的关于美国设计的报告中，乔治·瓦利斯写道，美国各城各镇都在制作家具：“精工细作的镂刻是普遍规则，而不是特例。
+  mentions: 1
+  status: candidate
+  figures: []
+- name: 盖伊公司
+  name_en: Berkey and Gay
+  names_in_text:
+  - 盖伊公司
+  - Berkey and Gay
+  type_hint: term
+  hint_by:
+  - 中文名+括号英文名
+  segments:
+  - c13.s06.p07
+  lines:
+  - 204
+  sample_sentence: 家具制作行业原本集中在东北部，尤其是纽约、费城和波士顿，而到了举办百年博览会的时候，这个行业已经扩展到了中西部。
+  mentions: 1
+  status: candidate
+  figures: []
+- name: 直到给予美国工业
+  name_en: ''
+  names_in_text:
+  - 直到给予美国工业
+  type_hint: procedure
+  hint_by:
+  - 词尾「工业」
+  segments:
+  - c13.s03.p06
+  lines:
+  - 62
+  sample_sentence: 惠特沃斯和瓦利斯都为美国的生产效率所震撼，若非如此，瓦利斯会认为，以美国的品位，该国的出口到了世纪中叶仍旧是以原材料为主，尤其是南方的棉花和烟草，而它进口的工业
+  mentions: 1
+  status: candidate
+  figures: []
+- name: 相关技术
+  name_en: ''
+  names_in_text:
+  - 相关技术
+  type_hint: procedure
+  hint_by:
+  - 词尾「技术」
+  segments:
+  - c13.s04.p09
+  lines:
+  - 153
+  sample_sentence: 在百年博览会上，美国在机器设计方面的成就使它在工业艺术方面的亮相黯然失色，如对家具、陶瓷、纺织、金工等的设计，这也成为一种动力，拉动了工业艺术教育的发展。
+  mentions: 1
+  status: candidate
+  figures: []
+- name: 睡觉
+  name_en: ''
+  names_in_text:
+  - 睡觉
+  type_hint: term
+  hint_by:
+  - 引号内术语
+  segments:
+  - c13.s25.p07
+  lines:
+  - 992
+  sample_sentence: 各公司也会选择一些平民人物作为商标，意在营建一种产品的人情味儿。
+  mentions: 1
+  status: candidate
+  figures: []
+- name: 研究包括谢林·里奇曼
+  name_en: Sherry Richmond
+  names_in_text:
+  - 研究包括谢林·里奇曼
+  - Sherry Richmond
+  type_hint: person
+  hint_by:
+  - 中文名+括号英文名
+  segments:
+  - c13.s27.p03
+  lines:
+  - 1012
+  sample_sentence: 这一时期虽然没有关于美国设计教育的针对性研究，但斯图亚特·麦克唐纳（Stuart Macdonald）在《艺术教育的历史和哲学》（The History and
+  mentions: 1
+  status: candidate
+  figures: []
+- name: 社会文化
+  name_en: ''
+  names_in_text:
+  - 社会文化
+  type_hint: procedure
+  hint_by:
+  - 词尾「文化」
+  segments:
+  - c13.s03.p22
+  lines:
+  - 127
+  sample_sentence: 1876年，美国的女性已在从事许多活动，而不再限于料理家务这个社会文化所赋予她们的角色了。
+  mentions: 1
+  status: candidate
+  figures: []
+- name: 神化日常
+  name_en: ''
+  names_in_text:
+  - 神化日常
+  type_hint: term
+  hint_by:
+  - 引号内术语
+  segments:
+  - c13.s07.p01
+  lines:
+  - 222
+  sample_sentence: 1882年，作家、批评家奥斯卡·王尔德（Oscar Wilde）指责美国人，说他们没有品位，他在周游美国的大城小镇时还做了几次讲座。
+  mentions: 1
+  status: candidate
+  figures: []
+- name: 科布登·桑德森
+  name_en: T.J.Cobden-Sanderson
+  names_in_text:
+  - 科布登·桑德森
+  - T.J.Cobden-Sanderson
+  type_hint: person
+  hint_by:
+  - 中文名+括号英文名+生卒年1859—1940
+  segments:
+  - c13.s08.p04
+  lines:
+  - 250
+  sample_sentence: 在芝加哥，工艺美术社团与霍尔馆结为联盟，该馆是简·亚当斯（Jane Addams）和艾伦·盖茨·斯塔尔（Ellen Gates Starr）建立的慈善安居会。
+  mentions: 1
+  status: candidate
+  figures: []
+- name: 程师克里斯托夫·拉森·肖尔斯
+  name_en: Christopher Latham Sholes
+  names_in_text:
+  - 程师克里斯托夫·拉森·肖尔斯
+  - Christopher Latham Sholes
+  type_hint: person
+  hint_by:
+  - 中文名+括号英文名+生卒年1819—1890
+  segments:
+  - c13.s14.p10
+  lines:
+  - 479
+  sample_sentence: 第一架批量生产的打字机于1868年获得专利，由机械工程师克里斯托夫·拉森·肖尔斯（Christopher Latham Sholes, 1819—1890年）与
+  mentions: 1
+  status: candidate
+  figures: []
+- name: 筑师亚历山大·杰克逊·戴维斯
+  name_en: Alexander JacksonDavis
+  names_in_text:
+  - 筑师亚历山大·杰克逊·戴维斯
+  - Alexander JacksonDavis
+  type_hint: person
+  hint_by:
+  - 中文名+括号英文名+生卒年1803—1892
+  segments:
+  - c13.s06.p01
+  lines:
+  - 173
+  sample_sentence: 1853年，在写给英国政府的关于美国设计的报告中，乔治·瓦利斯写道，美国各城各镇都在制作家具：“精工细作的镂刻是普遍规则，而不是特例。
+  mentions: 1
+  status: candidate
+  figures: []
+- name: 简·亚当斯
+  name_en: Jane Addams
+  names_in_text:
+  - 简·亚当斯
+  - Jane Addams
+  type_hint: person
+  hint_by:
+  - 中文名+括号英文名
+  segments:
+  - c13.s08.p04
+  lines:
+  - 250
+  sample_sentence: 在芝加哥，工艺美术社团与霍尔馆结为联盟，该馆是简·亚当斯（Jane Addams）和艾伦·盖茨·斯塔尔（Ellen Gates Starr）建立的慈善安居会。
+  mentions: 1
+  status: candidate
+  figures: []
+- name: 管理体系
+  name_en: ''
+  names_in_text:
+  - 管理体系
+  type_hint: term
+  hint_by:
+  - 词尾「体系」
+  segments:
+  - c13.s06.p10
+  lines:
+  - 210
+  sample_sentence: 19世纪后半叶，另一个重要的家具制造中心是芝加哥。
+  mentions: 1
+  status: candidate
+  figures: []
+- name: 米克尔
+  name_en: Jeffrey L. Meikle
+  names_in_text:
+  - 米克尔
+  - Jeffrey L. Meikle
+  type_hint: person
+  hint_by:
+  - 中文名+括号英文名
+  segments:
+  - c13.s27.p01
+  lines:
+  - 1000
+  sample_sentence: '亚瑟·普洛斯（Arthur Pulos）的《美国设计伦理：工业设计史》（American Design Ethic: A History of Industri'
+  mentions: 1
+  status: candidate
+  figures: []
+- name: 米迦勒·艾特马
+  name_en: Michael Ettema
+  names_in_text:
+  - 米迦勒·艾特马
+  - Michael Ettema
+  type_hint: person
+  hint_by:
+  - 中文名+括号英文名
+  segments:
+  - c13.s27.p03
+  lines:
+  - 1012
+  sample_sentence: 这一时期虽然没有关于美国设计教育的针对性研究，但斯图亚特·麦克唐纳（Stuart Macdonald）在《艺术教育的历史和哲学》（The History and
+  mentions: 1
+  status: candidate
+  figures: []
+- name: 约瑟夫·霍夫曼
+  name_en: Josef Hoffmann
+  names_in_text:
+  - 约瑟夫·霍夫曼
+  - Josef Hoffmann
+  type_hint: person
+  hint_by:
+  - 中文名+括号英文名
+  segments:
+  - c13.s09.p26
+  lines:
+  - 378
+  sample_sentence: 赖特为其早先设计的许多房屋构思了家具样式。
+  mentions: 1
+  status: candidate
+  figures: []
+- name: 约翰·克罗西
+  name_en: John Kruesi
+  names_in_text:
+  - 约翰·克罗西
+  - John Kruesi
+  type_hint: person
+  hint_by:
+  - 中文名+括号英文名+生卒年1843—1899
+  segments:
+  - c13.s11.p03
+  lines:
+  - 400
+  sample_sentence: 贝尔本能地开发出一套发明的程序，他凭借这种程序可以创造出现有成就的新的应用，但使发明成为一种职业的是托马斯·阿尔瓦·爱迪生（Thomas Alva Edison
+  mentions: 1
+  status: candidate
+  figures: []
+- name: 约翰·萨廷
+  name_en: John Sartain
+  names_in_text:
+  - 约翰·萨廷
+  - John Sartain
+  type_hint: person
+  hint_by:
+  - 中文名+括号英文名+生卒年1808—1897
+  segments:
+  - c13.s18.p06
+  lines:
+  - 581
+  sample_sentence: 有一些杂志先于《哈珀周刊》强调插画的重要性，包括《戈迪淑女》（Godey's Lady's Book）和《格雷厄姆绅士淑女杂志》（Graham's Lady's
+  mentions: 1
+  status: candidate
+  figures: []
+- name: 约翰·马斯
+  name_en: John Maass
+  names_in_text:
+  - 约翰·马斯
+  - John Maass
+  type_hint: person
+  hint_by:
+  - 中文名+括号英文名
+  segments:
+  - c13.s27.p02
+  lines:
+  - 1010
+  sample_sentence: 1860—1910》（The Rise of Big Business, 1860—1910）揭示了业务的扩展在19世纪时期成为设计发展的动力。
+  mentions: 1
+  status: candidate
+  figures: []
+- name: 纳撒尼尔·柯里尔
+  name_en: Nathaniel Currier
+  names_in_text:
+  - 纳撒尼尔·柯里尔
+  - Nathaniel Currier
+  type_hint: person
+  hint_by:
+  - 中文名+括号英文名+生卒年1813—1888
+  segments:
+  - c13.s16.p10
+  lines:
+  - 539
+  sample_sentence: 早期平版印刷公司中的佼佼者是柯里尔和艾伍兹公司（Currier and Ives），尽管他们主要生产的是黑白版画，这些版画再由大批妇女手工染色。
+  mentions: 1
+  status: candidate
+  figures: []
+- name: 经济增长时期
+  name_en: ''
+  names_in_text:
+  - 经济增长时期
+  type_hint: term
+  hint_by:
+  - 词尾「时期」
+  segments:
+  - c13.s01.p04
+  lines:
+  - 15
+  sample_sentence: 最终推动国家统一的是铁路。
+  mentions: 1
+  status: candidate
+  figures: []
+- name: 维克多·马格林
+  name_en: Victor Margolin
+  names_in_text:
+  - 维克多·马格林
+  - Victor Margolin
+  type_hint: person
+  hint_by:
+  - 中文名+括号英文名
+  segments:
+  - c13.s27.p05
+  lines:
+  - 1016
+  sample_sentence: 的《美国图书设计与威廉·莫里斯》（American Book Design and William Morris）。
+  mentions: 1
+  status: candidate
+  figures: []
+- name: 维维安·布里赫塔
+  name_en: Vivian Brichta
+  names_in_text:
+  - 维维安·布里赫塔
+  - Vivian Brichta
+  type_hint: person
+  hint_by:
+  - 中文名+括号英文名
+  segments:
+  - c13.s27.p05
+  lines:
+  - 1016
+  sample_sentence: 的《美国图书设计与威廉·莫里斯》（American Book Design and William Morris）。
+  mentions: 1
+  status: candidate
+  figures: []
+- name: 缅因州
+  name_en: ''
+  names_in_text:
+  - 缅因州
+  type_hint: place
+  hint_by:
+  - 地名后缀「州」
+  segments:
+  - c13.s02.p01
+  lines:
+  - 27
+  sample_sentence: 简洁是19世纪震颤派设计的基调，尤其是在其发展高峰期（1820—1850年）。
+  mentions: 1
+  status: candidate
+  figures: []
+- name: 编辑劳伦斯·戈德金
+  name_en: Lawrence Godkin
+  names_in_text:
+  - 编辑劳伦斯·戈德金
+  - Lawrence Godkin
+  type_hint: person
+  hint_by:
+  - 中文名+括号英文名
+  segments:
+  - c13.s16.p01
+  lines:
+  - 517
+  sample_sentence: 在1874年的一篇文章里，《民族报》（The Nation）编辑劳伦斯·戈德金（Lawrence Godkin）创造了“多彩文明”（chromo-civiliz
+  mentions: 1
+  status: candidate
+  figures: []
+- name: 罗伯特·富尔顿
+  name_en: Robert Fulton
+  names_in_text:
+  - 罗伯特·富尔顿
+  - Robert Fulton
+  type_hint: person
+  hint_by:
+  - 中文名+括号英文名
+  segments:
+  - c13.s01.p05
+  lines:
+  - 17
+  sample_sentence: 尽管美国生产体系在1851年伦敦举办的“水晶宫”博览会上产生强烈的影响，但与英国不同的是，美国似乎并没有意识到设计在生产过程中的价值。
+  mentions: 1
+  status: candidate
+  figures: []
+- name: 罗德岛
+  name_en: ''
+  names_in_text:
+  - 罗德岛
+  type_hint: place
+  hint_by:
+  - 地名后缀「岛」
+  segments:
+  - c13.s04.p09
+  lines:
+  - 153
+  sample_sentence: 在百年博览会上，美国在机器设计方面的成就使它在工业艺术方面的亮相黯然失色，如对家具、陶瓷、纺织、金工等的设计，这也成为一种动力，拉动了工业艺术教育的发展。
+  mentions: 1
+  status: candidate
+  figures: []
+- name: 罗拉·米尔顿·特莱恩
+  name_en: Rolla Milton Tryon
+  names_in_text:
+  - 罗拉·米尔顿·特莱恩
+  - Rolla Milton Tryon
+  type_hint: person
+  hint_by:
+  - 中文名+括号英文名
+  segments:
+  - c13.s27.p04
+  lines:
+  - 1014
+  sample_sentence: 有关美国的技术和发明主题的书籍有很多。
+  mentions: 1
+  status: candidate
+  figures: []
+- name: 罗斯
+  name_en: Milton C. Rose
+  names_in_text:
+  - 罗斯
+  - Milton C. Rose
+  type_hint: person
+  hint_by:
+  - 中文名+括号英文名
+  segments:
+  - c13.s27.p03
+  lines:
+  - 1012
+  sample_sentence: 这一时期虽然没有关于美国设计教育的针对性研究，但斯图亚特·麦克唐纳（Stuart Macdonald）在《艺术教育的历史和哲学》（The History and
+  mentions: 1
+  status: candidate
+  figures: []
+- name: 罗斯威尔·史密斯
+  name_en: Roswell Smith
+  names_in_text:
+  - 罗斯威尔·史密斯
+  - Roswell Smith
+  type_hint: person
+  hint_by:
+  - 中文名+括号英文名
+  segments:
+  - c13.s18.p11
+  lines:
+  - 623
+  sample_sentence: 除《莱斯利》之外，其他一些竞争者也在挑战哈珀出版帝国的霸主地位。
+  mentions: 1
+  status: candidate
+  figures: []
+- name: 美国印象派画家约翰·托契曼
+  name_en: John Twachtman
+  names_in_text:
+  - 美国印象派画家约翰·托契曼
+  - John Twachtman
+  type_hint: person
+  hint_by:
+  - 中文名+括号英文名+生卒年1853—1902
+  segments:
+  - c13.s23.p08
+  lines:
+  - 926
+  sample_sentence: 斯通和金博尔公司（Stone & Kimball）等一些小型印刷所都跟随了大发行量期刊的步伐。
+  mentions: 1
+  status: candidate
+  figures: []
+- name: 美国变得日益工业
+  name_en: ''
+  names_in_text:
+  - 美国变得日益工业
+  type_hint: procedure
+  hint_by:
+  - 词尾「工业」
+  segments:
+  - c13.s02.p07
+  lines:
+  - 46
+  sample_sentence: 震颤派群体盛及于1850年左右，而后他们的成员数量就开始衰减了。
+  mentions: 1
+  status: candidate
+  figures: []
+- name: 美国工业
+  name_en: ''
+  names_in_text:
+  - 美国工业
+  type_hint: procedure
+  hint_by:
+  - 词尾「工业」
+  segments:
+  - c13.s04.p05
+  lines:
+  - 145
+  sample_sentence: 其他学校紧随其后。
+  mentions: 1
+  status: candidate
+  figures: []
+- name: 美国技术
+  name_en: ''
+  names_in_text:
+  - 美国技术
+  type_hint: procedure
+  hint_by:
+  - 词尾「技术」
+  segments:
+  - c13.s27.p04
+  lines:
+  - 1014
+  sample_sentence: 有关美国的技术和发明主题的书籍有很多。
+  mentions: 1
+  status: candidate
+  figures: []
+- name: 美国文化
+  name_en: ''
+  names_in_text:
+  - 美国文化
+  type_hint: procedure
+  hint_by:
+  - 词尾「文化」
+  segments:
+  - c13.s16.p07
+  lines:
+  - 529
+  sample_sentence: 安德森的几名学生将木刻技术传播到各个城市。
+  mentions: 1
+  status: candidate
+  figures: []
+- name: 美国日趋工业
+  name_en: ''
+  names_in_text:
+  - 美国日趋工业
+  type_hint: procedure
+  hint_by:
+  - 词尾「工业」
+  segments:
+  - c13.s01.p02
+  lines:
+  - 11
+  sample_sentence: 从家庭生产体系到工厂生产体系，北方的转变亦步亦趋。
+  mentions: 1
+  status: candidate
+  figures: []
+- name: 老板
+  name_en: ''
+  names_in_text:
+  - 老板
+  type_hint: term
+  hint_by:
+  - 引号内术语
+  segments:
+  - c13.s18.p05
+  lines:
+  - 579
+  sample_sentence: 《哈珀周刊》的另一位以夸大报道内战起家的画家是托马斯·纳斯特（Thomas Nast, 1840—1902年）。
+  mentions: 1
+  status: candidate
+  figures: []
+- name: 而南方各州
+  name_en: ''
+  names_in_text:
+  - 而南方各州
+  type_hint: place
+  hint_by:
+  - 地名后缀「州」
+  segments:
+  - c13.s01.p01
+  lines:
+  - 9
+  sample_sentence: 时至1850年，除夏威夷和阿拉斯加外，美国已将几乎所有现有领土并入自己的版图。
+  mentions: 1
+  status: candidate
+  figures: []
+- name: 而格伦·波特
+  name_en: Glen Porter
+  names_in_text:
+  - 而格伦·波特
+  - Glen Porter
+  type_hint: person
+  hint_by:
+  - 中文名+括号英文名
+  segments:
+  - c13.s27.p01
+  lines:
+  - 1000
+  sample_sentence: '亚瑟·普洛斯（Arthur Pulos）的《美国设计伦理：工业设计史》（American Design Ethic: A History of Industri'
+  mentions: 1
+  status: candidate
+  figures: []
+- name: 职员包括查尔斯·巴彻勒
+  name_en: Charles Batchelor
+  names_in_text:
+  - 职员包括查尔斯·巴彻勒
+  - Charles Batchelor
+  type_hint: person
+  hint_by:
+  - 中文名+括号英文名+生卒年1845—1910
+  segments:
+  - c13.s11.p03
+  lines:
+  - 400
+  sample_sentence: 贝尔本能地开发出一套发明的程序，他凭借这种程序可以创造出现有成就的新的应用，但使发明成为一种职业的是托马斯·阿尔瓦·爱迪生（Thomas Alva Edison
+  mentions: 1
+  status: candidate
+  figures: []
+- name: 肯伯
+  name_en: E.W.Kemble
+  names_in_text:
+  - 肯伯
+  - E.W.Kemble
+  type_hint: person
+  hint_by:
+  - 中文名+括号英文名+生卒年1861—1933
+  segments:
+  - c13.s18.p03
+  lines:
+  - 575
+  sample_sentence: 哈珀兄弟公司可能是第一个雇佣艺术总监的出版商。
+  mentions: 1
+  status: candidate
+  figures: []
+- name: 肯塔基州
+  name_en: ''
+  names_in_text:
+  - 肯塔基州
+  type_hint: place
+  hint_by:
+  - 地名后缀「州」
+  segments:
+  - c13.s02.p01
+  lines:
+  - 27
+  sample_sentence: 简洁是19世纪震颤派设计的基调，尤其是在其发展高峰期（1820—1850年）。
+  mentions: 1
+  status: candidate
+  figures: []
+- name: 肯尼思·梅斯
+  name_en: C.E.Kenneth Mess
+  names_in_text:
+  - 肯尼思·梅斯
+  - C.E.Kenneth Mess
+  type_hint: person
+  hint_by:
+  - 中文名+括号英文名+生卒年1882—1960
+  segments:
+  - c13.s11.p08
+  lines:
+  - 410
+  sample_sentence: 伊士曼雇用了C.E.肯尼思·梅斯（C.E.Kenneth Mess, 1882—1960年）作为实验室的领导，这是一位英国彩色摄影专家，他承诺管理实验室十年，不
+  mentions: 1
+  status: candidate
+  figures: []
+- name: 肯德尔
+  name_en: David W. Kendall
+  names_in_text:
+  - 肯德尔
+  - David W. Kendall
+  type_hint: person
+  hint_by:
+  - 中文名+括号英文名+生卒年1851—1910
+  segments:
+  - c13.s06.p09
+  lines:
+  - 208
+  sample_sentence: 为家具厂工作的设计师必须多才多艺。
+  mentions: 1
+  status: candidate
+  figures: []
+- name: 胡坡
+  name_en: John L. Hooper
+  names_in_text:
+  - 胡坡
+  - John L. Hooper
+  type_hint: person
+  hint_by:
+  - 中文名+括号英文名
+  segments:
+  - c13.s22.p01
+  lines:
+  - 898
+  sample_sentence: 美国第一代广告代理商沃尔尼·B.帕尔默（Volney B. Palmer）和约翰·L.胡坡（John L. Hooper）是在19世纪40年代早期开始运作的，尽
+  mentions: 1
+  status: candidate
+  figures: []
+- name: 能力
+  name_en: ''
+  names_in_text:
+  - 能力
+  type_hint: term
+  hint_by:
+  - 引号内术语
+  segments:
+  - c13.s03.p12
+  lines:
+  - 74
+  sample_sentence: 琳琅满目的展品遍布于许多专门的展厅之中，分别为艺术、农业、制造业以及其他主题。
+  mentions: 1
+  status: candidate
+  figures: []
+- name: 自己职员约瑟夫·泰曼
+  name_en: Joseph Twyman
+  names_in_text:
+  - 自己职员约瑟夫·泰曼
+  - Joseph Twyman
+  type_hint: person
+  hint_by:
+  - 中文名+括号英文名+生卒年1842—1904
+  segments:
+  - c13.s09.p24
+  lines:
+  - 367
+  sample_sentence: 相比之下，芝加哥的托比家具公司（Tobey Furniture Company）则试图销售更为货真价实的工艺美术运动风格的家具。
+  mentions: 1
+  status: candidate
+  figures: []
+- name: 自赛勒斯·麦考密克
+  name_en: Cyrus McCormick
+  names_in_text:
+  - 自赛勒斯·麦考密克
+  - Cyrus McCormick
+  type_hint: person
+  hint_by:
+  - 中文名+括号英文名
+  segments:
+  - c13.s12.p01
+  lines:
+  - 424
+  sample_sentence: 在内战后的年月里，大型机械化农场的形成与美国经济的其他领域的工业化齐头并进。
+  mentions: 1
+  status: candidate
+  figures: []
+- name: 艺术
+  name_en: ''
+  names_in_text:
+  - 艺术
+  type_hint: term
+  hint_by:
+  - 引号内术语
+  segments:
+  - c13.s21.p20
+  lines:
+  - 892
+  sample_sentence: '阿普迪克在1922年出版了两卷本的《印刷字体拾遗：历史、形式和应用》（Printing Types: Their History, Forms and Use）'
+  mentions: 1
+  status: candidate
+  figures: []
+- name: 艺术家包括威尔·布拉德
+  name_en: Will Bradley
+  names_in_text:
+  - 艺术家包括威尔·布拉德
+  - Will Bradley
+  type_hint: person
+  hint_by:
+  - 中文名+括号英文名
+  segments:
+  - c13.s23.p08
+  lines:
+  - 926
+  sample_sentence: 斯通和金博尔公司（Stone & Kimball）等一些小型印刷所都跟随了大发行量期刊的步伐。
+  mentions: 1
+  status: candidate
+  figures: []
+- name: 艺术能够改进工业
+  name_en: ''
+  names_in_text:
+  - 艺术能够改进工业
+  type_hint: procedure
+  hint_by:
+  - 词尾「工业」
+  segments:
+  - c13.s04.p03
+  lines:
+  - 141
+  sample_sentence: 与此同时，校长托马斯·布雷德伍德（Thomas Braidwood, 1818—1906 年）想要将亨利科尔的艺术与工业的观念引入费城，这位苏格兰人将科尔对于艺
+  mentions: 1
+  status: candidate
+  figures: []
+- name: 艺美术运动建筑师查尔斯·沃塞
+  name_en: Charles Voysey
+  names_in_text:
+  - 艺美术运动建筑师查尔斯·沃塞
+  - Charles Voysey
+  type_hint: person
+  hint_by:
+  - 中文名+括号英文名
+  segments:
+  - c13.s09.p22
+  lines:
+  - 363
+  sample_sentence: 1863—1930年）编辑，这位设计改革家在《淑女之家杂志》成功地发起了一场运动，改进了美国火车车厢的过分华丽的装饰。
+  mentions: 1
+  status: candidate
+  figures: []
+- name: 艾伍兹公司
+  name_en: Currier and Ives
+  names_in_text:
+  - 艾伍兹公司
+  - Currier and Ives
+  type_hint: term
+  hint_by:
+  - 中文名+括号英文名
+  segments:
+  - c13.s16.p10
+  lines:
+  - 539
+  sample_sentence: 早期平版印刷公司中的佼佼者是柯里尔和艾伍兹公司（Currier and Ives），尽管他们主要生产的是黑白版画，这些版画再由大批妇女手工染色。
+  mentions: 1
+  status: candidate
+  figures: []
+- name: 艾伦·吉尔伯特
+  name_en: C. Allan Gilbert
+  names_in_text:
+  - 艾伦·吉尔伯特
+  - C. Allan Gilbert
+  type_hint: person
+  hint_by:
+  - 中文名+括号英文名+生卒年1873—1929
+  segments:
+  - c13.s23.p07
+  lines:
+  - 924
+  sample_sentence: 其他为大发行量杂志设计海报的艺术家有为《利平科特》工作的威尔·卡尔科威尔（Will Carqueville, 1871—1946年），为《斯克里布纳》工作的马克
+  mentions: 1
+  status: candidate
+  figures: []
+- name: 艾伦·梅热·汤姆森
+  name_en: Ellen Mazur Thomson
+  names_in_text:
+  - 艾伦·梅热·汤姆森
+  - Ellen Mazur Thomson
+  type_hint: person
+  hint_by:
+  - 中文名+括号英文名
+  segments:
+  - c13.s27.p04
+  lines:
+  - 1014
+  sample_sentence: 有关美国的技术和发明主题的书籍有很多。
+  mentions: 1
+  status: candidate
+  figures: []
+- name: 艾伦·盖茨·斯塔尔
+  name_en: Ellen Gates Starr
+  names_in_text:
+  - 艾伦·盖茨·斯塔尔
+  - Ellen Gates Starr
+  type_hint: person
+  hint_by:
+  - 中文名+括号英文名
+  segments:
+  - c13.s08.p04
+  lines:
+  - 250
+  sample_sentence: 在芝加哥，工艺美术社团与霍尔馆结为联盟，该馆是简·亚当斯（Jane Addams）和艾伦·盖茨·斯塔尔（Ellen Gates Starr）建立的慈善安居会。
+  mentions: 1
+  status: candidate
+  figures: []
+- name: 艾尔公司
+  name_en: N.W.Ayer
+  names_in_text:
+  - 艾尔公司
+  - N.W.Ayer
+  type_hint: term
+  hint_by:
+  - 中文名+括号英文名
+  segments:
+  - c13.s25.p07
+  lines:
+  - 992
+  sample_sentence: 各公司也会选择一些平民人物作为商标，意在营建一种产品的人情味儿。
+  mentions: 1
+  status: candidate
+  figures: []
+- name: 艾拉·布里赫塔
+  name_en: Ira Brichta
+  names_in_text:
+  - 艾拉·布里赫塔
+  - Ira Brichta
+  type_hint: person
+  hint_by:
+  - 中文名+括号英文名
+  segments:
+  - c13.s27.p05
+  lines:
+  - 1016
+  sample_sentence: 的《美国图书设计与威廉·莫里斯》（American Book Design and William Morris）。
+  mentions: 1
+  status: candidate
+  figures: []
+- name: 艾斯利
+  name_en: Icely
+  names_in_text:
+  - 艾斯利
+  - Icely
+  type_hint: term
+  hint_by:
+  - 中文名+括号英文名
+  segments:
+  - c13.s03.p13
+  lines:
+  - 84
+  sample_sentence: 为在机器设计上的机械进步增光添彩，有些美国制造商将机器装饰得如家具一样。
+  mentions: 1
+  status: candidate
+  figures: []
+- name: 艾米丽·梅森
+  name_en: Emily Mason
+  names_in_text:
+  - 艾米丽·梅森
+  - Emily Mason
+  type_hint: person
+  hint_by:
+  - 中文名+括号英文名
+  segments:
+  - c13.s27.p03
+  lines:
+  - 1012
+  sample_sentence: 这一时期虽然没有关于美国设计教育的针对性研究，但斯图亚特·麦克唐纳（Stuart Macdonald）在《艺术教育的历史和哲学》（The History and
+  mentions: 1
+  status: candidate
+  figures: []
+- name: 艾耶
+  name_en: Francis Wayland Ayer
+  names_in_text:
+  - 艾耶
+  - Francis Wayland Ayer
+  type_hint: person
+  hint_by:
+  - 中文名+括号英文名+生卒年1848—1923
+  segments:
+  - c13.s22.p01
+  lines:
+  - 898
+  sample_sentence: 美国第一代广告代理商沃尔尼·B.帕尔默（Volney B. Palmer）和约翰·L.胡坡（John L. Hooper）是在19世纪40年代早期开始运作的，尽
+  mentions: 1
+  status: candidate
+  figures: []
+- name: 苏珊·卡特
+  name_en: Susan Carter
+  names_in_text:
+  - 苏珊·卡特
+  - Susan Carter
+  type_hint: person
+  hint_by:
+  - 中文名+括号英文名
+  segments:
+  - c13.s04.p08
+  lines:
+  - 151
+  sample_sentence: 纽约设计学校由苏珊·卡特（Susan Carter）等人创建于1852年，它后来成为库伯联盟学院的一部分。
+  mentions: 1
+  status: candidate
+  figures: []
+- name: 苏珊·奥特斯·汤普森
+  name_en: Susan Otis Thompson
+  names_in_text:
+  - 苏珊·奥特斯·汤普森
+  - Susan Otis Thompson
+  type_hint: person
+  hint_by:
+  - 中文名+括号英文名
+  segments:
+  - c13.s27.p04
+  lines:
+  - 1014
+  sample_sentence: 有关美国的技术和发明主题的书籍有很多。
+  mentions: 1
+  status: candidate
+  figures: []
+- name: 英国人托尔伯·蓝斯顿
+  name_en: Tolbert Lanston
+  names_in_text:
+  - 英国人托尔伯·蓝斯顿
+  - Tolbert Lanston
+  type_hint: person
+  hint_by:
+  - 中文名+括号英文名+生卒年1844—1913
+  segments:
+  - c13.s16.p04
+  lines:
+  - 523
+  sample_sentence: 整行铸排机的操作员一次排一行字，而效率更高的自动铸字机可以像打字机一样做出单个字符的版面，英国人托尔伯·蓝斯顿（Tolbert Lanston, 1844—19
+  mentions: 1
+  status: candidate
+  figures: []
+- name: 英国人迈克尔·法拉第
+  name_en: Michael Faraday
+  names_in_text:
+  - 英国人迈克尔·法拉第
+  - Michael Faraday
+  type_hint: person
+  hint_by:
+  - 中文名+括号英文名
+  segments:
+  - c13.s11.p01
+  lines:
+  - 396
+  sample_sentence: 英国人迈克尔·法拉第（Michael Faraday）在1820年至1831年之间研发出以磁场产生电流的方法，这使发明家们的思维超乎于机械重复，创造出新生的电力
+  mentions: 1
+  status: candidate
+  figures: []
+- name: 英国工业
+  name_en: ''
+  names_in_text:
+  - 英国工业
+  type_hint: procedure
+  hint_by:
+  - 词尾「工业」
+  segments:
+  - c13.s02.p01
+  lines:
+  - 27
+  sample_sentence: 简洁是19世纪震颤派设计的基调，尤其是在其发展高峰期（1820—1850年）。
+  mentions: 1
+  status: candidate
+  figures: []
+- name: 英国画家法兰西斯·巴罗
+  name_en: Francis Barraud
+  names_in_text:
+  - 英国画家法兰西斯·巴罗
+  - Francis Barraud
+  type_hint: person
+  hint_by:
+  - 中文名+括号英文名+生卒年1856—1924
+  segments:
+  - c13.s25.p06
+  lines:
+  - 982
+  sample_sentence: 维斯仔裤拉开，呈现出典型的19世纪的倾向，即用一种夸张的手法强调一种产品的质量——在这个例子中，它要强调牛仔裤的结实程度（图13.28）。
+  mentions: 1
+  status: candidate
+  figures: []
+- name: 英国设计师赫伯特·霍恩
+  name_en: Herbert Horne
+  names_in_text:
+  - 英国设计师赫伯特·霍恩
+  - Herbert Horne
+  type_hint: person
+  hint_by:
+  - 中文名+括号英文名
+  segments:
+  - c13.s21.p19
+  lines:
+  - 890
+  sample_sentence: 《圣坛之书》显现出阿普迪克对工艺美术运动的痴迷，而他很快就改换了这种厚重的装饰风格，代之以文艺复兴时代书籍的理性的秩序。
+  mentions: 1
+  status: candidate
+  figures: []
+- name: 英戈尔斯·金博尔
+  name_en: Ingalls Kimball
+  names_in_text:
+  - 英戈尔斯·金博尔
+  - Ingalls Kimball
+  type_hint: person
+  hint_by:
+  - 中文名+括号英文名
+  segments:
+  - c13.s21.p04
+  lines:
+  - 837
+  sample_sentence: 斯通和金博尔公司在90年代早期从波士顿迁至芝加哥，恰逢芝加哥对于工艺美术运动的热衷。
+  mentions: 1
+  status: candidate
+  figures: []
+- name: 英裔绘画总监沃尔特·史密斯
+  name_en: Walter Smith
+  names_in_text:
+  - 英裔绘画总监沃尔特·史密斯
+  - Walter Smith
+  type_hint: person
+  hint_by:
+  - 中文名+括号英文名
+  segments:
+  - c13.s07.p06
+  lines:
+  - 232
+  sample_sentence: 百年博览会的陶瓷展给玛丽·路易丝·麦克劳林留下了深刻的印象，并且使辛辛那提成为女性陶瓷画工中心，而伦敦的皇家艺术刺绣学校的女学生做的刺绣展对坎迪斯·惠勒（Can
+  mentions: 1
+  status: candidate
+  figures: []
+- name: 茨·泰勒
+  name_en: William Watts Taylor
+  names_in_text:
+  - 茨·泰勒
+  - William Watts Taylor
+  type_hint: person
+  hint_by:
+  - 中文名+括号英文名
+  segments:
+  - c13.s07.p05
+  lines:
+  - 230
+  sample_sentence: 百年博览会过后，陶瓷设计的改进体现在几个方面。
+  mentions: 1
+  status: candidate
+  figures: []
+- name: 药方
+  name_en: ''
+  names_in_text:
+  - 药方
+  type_hint: term
+  hint_by:
+  - 引号内术语
+  segments:
+  - c13.s07.p02
+  lines:
+  - 224
+  sample_sentence: 如前所述，在王尔德之前，从乔治·瓦利斯到沃尔特·史密斯，已经有好几位英国人批评过美国品位了。
+  mentions: 1
+  status: candidate
+  figures: []
+- name: 莎朗·达林
+  name_en: Sharon Darling
+  names_in_text:
+  - 莎朗·达林
+  - Sharon Darling
+  type_hint: person
+  hint_by:
+  - 中文名+括号英文名
+  segments:
+  - c13.s27.p03
+  lines:
+  - 1012
+  sample_sentence: 这一时期虽然没有关于美国设计教育的针对性研究，但斯图亚特·麦克唐纳（Stuart Macdonald）在《艺术教育的历史和哲学》（The History and
+  mentions: 1
+  status: candidate
+  figures: []
+- name: 莫尔斯电码
+  name_en: ''
+  names_in_text:
+  - 莫尔斯电码
+  type_hint: term
+  hint_by:
+  - 引号内术语
+  segments:
+  - c13.s11.p01
+  lines:
+  - 396
+  sample_sentence: 英国人迈克尔·法拉第（Michael Faraday）在1820年至1831年之间研发出以磁场产生电流的方法，这使发明家们的思维超乎于机械重复，创造出新生的电力
+  mentions: 1
+  status: candidate
+  figures: []
+- name: 莫里斯·德·盖兰的《杉多尔》
+  name_en: ''
+  names_in_text:
+  - 莫里斯·德·盖兰的《杉多尔》
+  type_hint: work
+  hint_by:
+  - 图版图13.23
+  segments: []
+  lines:
+  - 863
+  sample_sentence: 莫里斯·德·盖兰的《杉多尔》，以布鲁斯·罗杰斯的杉多尔字体排印，1915 年。
+  mentions: 1
+  status: candidate
+  figures:
+  - 图13.23
+- name: 莫里斯椅
+  name_en: ''
+  names_in_text:
+  - 莫里斯椅
+  type_hint: term
+  hint_by:
+  - 引号内术语
+  segments:
+  - c13.s09.p23
+  lines:
+  - 365
+  sample_sentence: 在受工艺美术运动启示，为大众市场生产的家具中，有一种舒适的椅子，人们称之为“莫里斯椅”，因为它仿造了飞利浦·韦伯（Phillip Webb）为莫里斯公司（Mor
+  mentions: 1
+  status: candidate
+  figures: []
+- name: 莱恩德克
+  name_en: J. C. Leyendecker
+  names_in_text:
+  - 莱恩德克
+  - J. C. Leyendecker
+  type_hint: person
+  hint_by:
+  - 中文名+括号英文名+生卒年1874—1971
+  segments:
+  - c13.s23.p07
+  lines:
+  - 924
+  sample_sentence: 其他为大发行量杂志设计海报的艺术家有为《利平科特》工作的威尔·卡尔科威尔（Will Carqueville, 1871—1946年），为《斯克里布纳》工作的马克
+  mentions: 1
+  status: candidate
+  figures: []
+- name: 菲律宾群岛
+  name_en: ''
+  names_in_text:
+  - 菲律宾群岛
+  type_hint: place
+  hint_by:
+  - 地名后缀「岛」
+  segments:
+  - c13.s15.p05
+  lines:
+  - 513
+  sample_sentence: 在殖民地扩张方面，美国姗姗来迟，并且不得不满足于一些蝇头小利，而那些欧洲大国对这些根本就不屑一顾，它们已经窃取了亚洲、非洲和中东的许多地方。
+  mentions: 1
+  status: candidate
+  figures: []
+- name: 萨拉·华盛顿·金·彼得
+  name_en: Sarah Worthington King Peter
+  names_in_text:
+  - 萨拉·华盛顿·金·彼得
+  - Sarah Worthington King Peter
+  type_hint: person
+  hint_by:
+  - 中文名+括号英文名
+  segments:
+  - c13.s04.p02
+  lines:
+  - 139
+  sample_sentence: 世界上第一所专门为女性建立的设计学校可能就是伦敦女子设计学校了（见第9章）。
+  mentions: 1
+  status: candidate
+  figures: []
+- name: 著名绘图教师沃尔特·史密斯
+  name_en: Walter Smith
+  names_in_text:
+  - 著名绘图教师沃尔特·史密斯
+  - Walter Smith
+  type_hint: person
+  hint_by:
+  - 中文名+括号英文名
+  segments:
+  - c13.s27.p03
+  lines:
+  - 1012
+  sample_sentence: 这一时期虽然没有关于美国设计教育的针对性研究，但斯图亚特·麦克唐纳（Stuart Macdonald）在《艺术教育的历史和哲学》（The History and
+  mentions: 1
+  status: candidate
+  figures: []
+- name: 葛德文
+  name_en: E.W. Godwin
+  names_in_text:
+  - 葛德文
+  - E.W. Godwin
+  type_hint: term
+  hint_by:
+  - 中文名+括号英文名
+  segments:
+  - c13.s06.p06
+  lines:
+  - 202
+  sample_sentence: 一家高级家具公司受到伊斯特莱克的书籍的启示，这就是纽约赫特兄弟装饰公司（New Yorkdecorating firm of Herter Brothers）。
+  mentions: 1
+  status: candidate
+  figures: []
+- name: 蒙哥马利·沃德公司
+  name_en: Montgomery Ward
+  names_in_text:
+  - 蒙哥马利·沃德公司
+  - Montgomery Ward
+  type_hint: person
+  hint_by:
+  - 中文名+括号英文名
+  segments:
+  - c13.s22.p01
+  lines:
+  - 898
+  sample_sentence: 美国第一代广告代理商沃尔尼·B.帕尔默（Volney B. Palmer）和约翰·L.胡坡（John L. Hooper）是在19世纪40年代早期开始运作的，尽
+  mentions: 1
+  status: candidate
+  figures: []
+- name: 蒙塔莱格罗
+  name_en: Montallegro
+  names_in_text:
+  - 蒙塔莱格罗
+  - Montallegro
+  type_hint: term
+  hint_by:
+  - 中文名+括号英文名
+  segments:
+  - c13.s21.p19
+  lines:
+  - 890
+  sample_sentence: 《圣坛之书》显现出阿普迪克对工艺美术运动的痴迷，而他很快就改换了这种厚重的装饰风格，代之以文艺复兴时代书籍的理性的秩序。
+  mentions: 1
+  status: candidate
+  figures: []
+- name: 蒸汽机时代
+  name_en: ''
+  names_in_text:
+  - 蒸汽机时代
+  type_hint: term
+  hint_by:
+  - 词尾「时代」
+  segments:
+  - c13.s15.p01
+  lines:
+  - 497
+  sample_sentence: 1876年世界哥伦比亚博览会的核心象征是巨大的科利斯蒸汽机，它为许多产品供能。
+  mentions: 1
+  status: candidate
+  figures: []
+- name: 装饰艺术
+  name_en: ''
+  names_in_text:
+  - 装饰艺术
+  type_hint: term
+  hint_by:
+  - 引号内术语
+  segments:
+  - c13.s07.p04
+  lines:
+  - 228
+  sample_sentence: 美国的陶瓷设计师认可日本设计的特性，接受那种极简主义和聪敏的空间布置，无论是漆器还是木刻版画。
+  mentions: 1
+  status: candidate
+  figures: []
+- name: 装饰过度
+  name_en: ''
+  names_in_text:
+  - 装饰过度
+  type_hint: term
+  hint_by:
+  - 引号内术语
+  segments:
+  - c13.s07.p03
+  lines:
+  - 226
+  sample_sentence: 乔治·瓦利斯在1853年给英国政府的报告中对美国陶瓷生产商持批评态度，他认为他们迎合了低水准的公众趣味。
+  mentions: 1
+  status: candidate
+  figures: []
+- name: 西奥多·娄·德·文尼
+  name_en: Theodore Low De Vinne
+  names_in_text:
+  - 西奥多·娄·德·文尼
+  - Theodore Low De Vinne
+  type_hint: person
+  hint_by:
+  - 中文名+括号英文名+生卒年1824—1914
+  segments:
+  - c13.s18.p11
+  lines:
+  - 623
+  sample_sentence: 除《莱斯利》之外，其他一些竞争者也在挑战哈珀出版帝国的霸主地位。
+  mentions: 1
+  status: candidate
+  figures: []
+- name: 西奥多·德·文尼
+  name_en: ''
+  names_in_text:
+  - 西奥多·德·文尼
+  type_hint: work
+  hint_by:
+  - 图版图13.22
+  segments: []
+  lines:
+  - 823
+  sample_sentence: 西奥多·德·文尼，《世纪词典与百科全书》，1889–1891 年。
+  mentions: 1
+  status: candidate
+  figures:
+  - 图13.22
+- name: 西屋电气公司
+  name_en: Westinghouse Company
+  names_in_text:
+  - 西屋电气公司
+  - Westinghouse Company
+  type_hint: person
+  hint_by:
+  - 中文名+括号英文名
+  segments:
+  - c13.s15.p01
+  lines:
+  - 497
+  sample_sentence: 1876年世界哥伦比亚博览会的核心象征是巨大的科利斯蒸汽机，它为许多产品供能。
+  mentions: 1
+  status: candidate
+  figures: []
+- name: 西部画家弗雷德里克·雷明顿
+  name_en: Frederic Remington
+  names_in_text:
+  - 西部画家弗雷德里克·雷明顿
+  - Frederic Remington
+  type_hint: person
+  hint_by:
+  - 中文名+括号英文名+生卒年1861—1909
+  segments:
+  - c13.s18.p03
+  lines:
+  - 575
+  sample_sentence: 哈珀兄弟公司可能是第一个雇佣艺术总监的出版商。
+  mentions: 1
+  status: candidate
+  figures: []
+- name: 詹姆斯·普莱斯特·伍德
+  name_en: James Playsted Wood
+  names_in_text:
+  - 詹姆斯·普莱斯特·伍德
+  - James Playsted Wood
+  type_hint: person
+  hint_by:
+  - 中文名+括号英文名
+  segments:
+  - c13.s27.p04
+  lines:
+  - 1014
+  sample_sentence: 有关美国的技术和发明主题的书籍有很多。
+  mentions: 1
+  status: candidate
+  figures: []
+- name: 詹姆斯·艾伍兹
+  name_en: James Ives
+  names_in_text:
+  - 詹姆斯·艾伍兹
+  - James Ives
+  type_hint: person
+  hint_by:
+  - 中文名+括号英文名+生卒年1824—1895
+  segments:
+  - c13.s16.p10
+  lines:
+  - 539
+  sample_sentence: 早期平版印刷公司中的佼佼者是柯里尔和艾伍兹公司（Currier and Ives），尽管他们主要生产的是黑白版画，这些版画再由大批妇女手工染色。
+  mentions: 1
+  status: candidate
+  figures: []
+- name: 诸如弗兰克·劳埃德·赖特
+  name_en: Frank Lloyd Wright
+  names_in_text:
+  - 诸如弗兰克·劳埃德·赖特
+  - Frank Lloyd Wright
+  type_hint: person
+  hint_by:
+  - 中文名+括号英文名
+  segments:
+  - c13.s08.p09
+  lines:
+  - 260
+  sample_sentence: 斯蒂克利在1901年创办了自己的杂志《手 《工艺者》（The Craftsman），以刊登他的家具并发表对于生活方式的观点。
+  mentions: 1
+  status: candidate
+  figures: []
+- name: 谙熟路易十四时代
+  name_en: ''
+  names_in_text:
+  - 谙熟路易十四时代
+  type_hint: term
+  hint_by:
+  - 词尾「时代」
+  segments:
+  - c13.s06.p09
+  lines:
+  - 208
+  sample_sentence: 为家具厂工作的设计师必须多才多艺。
+  mentions: 1
+  status: candidate
+  figures: []
+- name: 谢伊盖尔
+  name_en: John G. Shea
+  names_in_text:
+  - 谢伊盖尔
+  - John G. Shea
+  type_hint: person
+  hint_by:
+  - 中文名+括号英文名
+  segments:
+  - c13.s27.p03
+  lines:
+  - 1012
+  sample_sentence: 这一时期虽然没有关于美国设计教育的针对性研究，但斯图亚特·麦克唐纳（Stuart Macdonald）在《艺术教育的历史和哲学》（The History and
+  mentions: 1
+  status: candidate
+  figures: []
+- name: 贝尔电话公司
+  name_en: Bell Telephone Company
+  names_in_text:
+  - 贝尔电话公司
+  - Bell Telephone Company
+  type_hint: person
+  hint_by:
+  - 中文名+括号英文名
+  segments:
+  - c13.s11.p02
+  lines:
+  - 398
+  sample_sentence: 电报的发明昭示着声音可以通过电来进行远距离传输，并导致了电话的发明，这种设备可传输话语。
+  mentions: 1
+  status: candidate
+  figures: []
+- name: 费尔班克公司
+  name_en: N.K.Fairbank
+  names_in_text:
+  - 费尔班克公司
+  - N.K.Fairbank
+  type_hint: term
+  hint_by:
+  - 中文名+括号英文名
+  segments:
+  - c13.s25.p08
+  lines:
+  - 994
+  sample_sentence: 19世纪末，美国制造业的种族隔离因素在许多产品商标中都显而易见，它们或神话或嘲弄了那些非白人的种族群体。
+  mentions: 1
+  status: candidate
+  figures: []
+- name: 费里·西兹公司
+  name_en: Ferry Seeds
+  names_in_text:
+  - 费里·西兹公司
+  - Ferry Seeds
+  type_hint: person
+  hint_by:
+  - 中文名+括号英文名
+  segments:
+  - c13.s22.p01
+  lines:
+  - 898
+  sample_sentence: 美国第一代广告代理商沃尔尼·B.帕尔默（Volney B. Palmer）和约翰·L.胡坡（John L. Hooper）是在19世纪40年代早期开始运作的，尽
+  mentions: 1
+  status: candidate
+  figures: []
+- name: 起初叫它联合工艺
+  name_en: United Crafts
+  names_in_text:
+  - 起初叫它联合工艺
+  - United Crafts
+  type_hint: person
+  hint_by:
+  - 中文名+括号英文名
+  segments:
+  - c13.s08.p07
+  lines:
+  - 256
+  sample_sentence: 1857—1942年）不像特里格斯那样激进，但他也将设计视作一种具有社会责任的活动，他试图修正工艺美术工坊理念，使其适应于中产阶级市场的家具生产。
+  mentions: 1
+  status: candidate
+  figures: []
+- name: 跃出工厂阶段
+  name_en: ''
+  names_in_text:
+  - 跃出工厂阶段
+  type_hint: term
+  hint_by:
+  - 引号内术语
+  segments:
+  - c13.s08.p05
+  lines:
+  - 252
+  sample_sentence: 拉斯金和莫里斯提倡以小工坊为社会生产的基本单位。
+  mentions: 1
+  status: candidate
+  figures: []
+- name: 路易十五时代
+  name_en: ''
+  names_in_text:
+  - 路易十五时代
+  type_hint: term
+  hint_by:
+  - 词尾「时代」
+  segments:
+  - c13.s06.p09
+  lines:
+  - 208
+  sample_sentence: 为家具厂工作的设计师必须多才多艺。
+  mentions: 1
+  status: candidate
+  figures: []
+- name: 路易斯·康福特·蒂芙尼
+  name_en: Louis Comfort Tiffany
+  names_in_text:
+  - 路易斯·康福特·蒂芙尼
+  - Louis Comfort Tiffany
+  type_hint: person
+  hint_by:
+  - 中文名+括号英文名
+  segments:
+  - c13.s07.p08
+  lines:
+  - 236
+  sample_sentence: 到了1879年，惠勒已经与路易斯·康福特·蒂芙尼（Louis Comfort Tiffany）合作。
+  mentions: 1
+  status: candidate
+  figures: []
+- name: 路易斯·普朗
+  name_en: Louis Prang
+  names_in_text:
+  - 路易斯·普朗
+  - Louis Prang
+  type_hint: person
+  hint_by:
+  - 中文名+括号英文名+生卒年1824—1909
+  segments:
+  - c13.s16.p12
+  lines:
+  - 543
+  sample_sentence: '平版套色印刷术立足波士顿，路易斯·普朗（Louis Prang, 1824—1909年）于1860在那里创建了印刷旗舰公司，名为L.普朗公司（L. Prang '
+  mentions: 1
+  status: candidate
+  figures: []
+- name: 辛格的泛美博览会纪念品
+  name_en: ''
+  names_in_text:
+  - 辛格的泛美博览会纪念品
+  type_hint: work
+  hint_by:
+  - 图版图13.14
+  segments: []
+  lines:
+  - 453
+  sample_sentence: 辛格的泛美博览会纪念品，1901 年左右。
+  mentions: 1
+  status: candidate
+  figures:
+  - 图13.14
+- name: 辛格缝纫机公司
+  name_en: Singer Sewing Machines
+  names_in_text:
+  - 辛格缝纫机公司
+  - Singer Sewing Machines
+  type_hint: person
+  hint_by:
+  - 中文名+括号英文名
+  segments:
+  - c13.s22.p01
+  lines:
+  - 898
+  sample_sentence: 美国第一代广告代理商沃尔尼·B.帕尔默（Volney B. Palmer）和约翰·L.胡坡（John L. Hooper）是在19世纪40年代早期开始运作的，尽
+  mentions: 1
+  status: candidate
+  figures: []
+- name: 达利
+  name_en: F.O.C. Darley
+  names_in_text:
+  - 达利
+  - F.O.C. Darley
+  type_hint: person
+  hint_by:
+  - 中文名+括号英文名+生卒年1822—1888
+  segments:
+  - c13.s16.p08
+  lines:
+  - 531
+  sample_sentence: 到了19世纪中叶，美国的钞票制版已享誉世界，国内刻版公司也为外国政府做了大量工作。
+  mentions: 1
+  status: candidate
+  figures: []
+- name: 达得·亨特
+  name_en: ''
+  names_in_text:
+  - 达得·亨特
+  type_hint: work
+  hint_by:
+  - 图版图13.10
+  segments: []
+  lines:
+  - 358
+  sample_sentence: 达得·亨特，台灯。
+  mentions: 1
+  status: candidate
+  figures:
+  - 图13.10
+- name: 进行工业
+  name_en: ''
+  names_in_text:
+  - 进行工业
+  type_hint: procedure
+  hint_by:
+  - 词尾「工业」
+  segments:
+  - c13.s14.p09
+  lines:
+  - 477
+  sample_sentence: 尽管功效是19世纪家居设计的主旋律，也还有其他的一些观念与之并驾齐驱，如舒适、安全以及宜人。
+  mentions: 1
+  status: candidate
+  figures: []
+- name: 迪布瓦
+  name_en: W.E.B. DuBois
+  names_in_text:
+  - 迪布瓦
+  - W.E.B. DuBois
+  type_hint: term
+  hint_by:
+  - 中文名+括号英文名
+  segments:
+  - c13.s27.p05
+  lines:
+  - 1016
+  sample_sentence: 的《美国图书设计与威廉·莫里斯》（American Book Design and William Morris）。
+  mentions: 1
+  status: candidate
+  figures: []
+- name: 适应市场
+  name_en: ''
+  names_in_text:
+  - 适应市场
+  type_hint: term
+  hint_by:
+  - 引号内术语
+  segments:
+  - c13.s07.p03
+  lines:
+  - 226
+  sample_sentence: 乔治·瓦利斯在1853年给英国政府的报告中对美国陶瓷生产商持批评态度，他认为他们迎合了低水准的公众趣味。
+  mentions: 1
+  status: candidate
+  figures: []
+- name: 通俗工业
+  name_en: ''
+  names_in_text:
+  - 通俗工业
+  type_hint: procedure
+  hint_by:
+  - 词尾「工业」
+  segments:
+  - c13.s04.p11
+  lines:
+  - 157
+  sample_sentence: 史密斯在担任马萨诸塞州州立美术师范学校校长时发挥了最大的作用。
+  mentions: 1
+  status: candidate
+  figures: []
+- name: 铂尔曼餐车车厢
+  name_en: ''
+  names_in_text:
+  - 铂尔曼餐车车厢
+  type_hint: work
+  hint_by:
+  - 图版图13.05
+  segments: []
+  lines:
+  - 122
+  sample_sentence: 铂尔曼餐车车厢，招贴。
+  mentions: 1
+  status: candidate
+  figures:
+  - 图13.05
+- name: 镀镍技术
+  name_en: ''
+  names_in_text:
+  - 镀镍技术
+  type_hint: procedure
+  hint_by:
+  - 词尾「技术」
+  segments:
+  - c13.s03.p15
+  lines:
+  - 88
+  sample_sentence: 在百年博览会中所展出的实用产品中，可以看到批量生产的医疗和牙科器械。
+  mentions: 1
+  status: candidate
+  figures: []
+- name: 阿尔伯特·哈伯德
+  name_en: Elbert Hubbard
+  names_in_text:
+  - 阿尔伯特·哈伯德
+  - Elbert Hubbard
+  type_hint: person
+  hint_by:
+  - 中文名+括号英文名+生卒年1856—1915
+  segments:
+  - c13.s08.p11
+  lines:
+  - 264
+  sample_sentence: 阿尔伯特·哈伯德（Elbert Hubbard, 1856—1915年）对工艺美术运动的理念的态度则不是那么刻板。
+  mentions: 1
+  status: candidate
+  figures: []
+- name: 阿本德罗思
+  name_en: Abendroth
+  names_in_text:
+  - 阿本德罗思
+  - Abendroth
+  type_hint: term
+  hint_by:
+  - 中文名+括号英文名
+  segments:
+  - c13.s23.p03
+  lines:
+  - 908
+  sample_sentence: 从起居室到纺织品店，平版印刷海报描绘了白人中产阶级生活的一个侧面。
+  mentions: 1
+  status: candidate
+  figures: []
+- name: 阿米莉亚·佩克
+  name_en: Amelia Peck
+  names_in_text:
+  - 阿米莉亚·佩克
+  - Amelia Peck
+  type_hint: person
+  hint_by:
+  - 中文名+括号英文名
+  segments:
+  - c13.s27.p03
+  lines:
+  - 1012
+  sample_sentence: 这一时期虽然没有关于美国设计教育的针对性研究，但斯图亚特·麦克唐纳（Stuart Macdonald）在《艺术教育的历史和哲学》（The History and
+  mentions: 1
+  status: candidate
+  figures: []
+- name: 限公司
+  name_en: J.A.Fay and Co.
+  names_in_text:
+  - 限公司
+  - J.A.Fay and Co.
+  type_hint: term
+  hint_by:
+  - 中文名+括号英文名
+  segments:
+  - c13.s03.p12
+  lines:
+  - 74
+  sample_sentence: 琳琅满目的展品遍布于许多专门的展厅之中，分别为艺术、农业、制造业以及其他主题。
+  mentions: 1
+  status: candidate
+  figures: []
+- name: 隐形
+  name_en: ''
+  names_in_text:
+  - 隐形
+  type_hint: term
+  hint_by:
+  - 引号内术语
+  segments:
+  - c13.s23.p03
+  lines:
+  - 908
+  sample_sentence: 从起居室到纺织品店，平版印刷海报描绘了白人中产阶级生活的一个侧面。
+  mentions: 1
+  status: candidate
+  figures: []
+- name: 雇佣兵
+  name_en: ''
+  names_in_text:
+  - 雇佣兵
+  type_hint: term
+  hint_by:
+  - 引号内术语
+  segments:
+  - c13.s18.p05
+  lines:
+  - 579
+  sample_sentence: 《哈珀周刊》的另一位以夸大报道内战起家的画家是托马斯·纳斯特（Thomas Nast, 1840—1902年）。
+  mentions: 1
+  status: candidate
+  figures: []
+- name: 雷明顿 2 号
+  name_en: ''
+  names_in_text:
+  - 雷明顿 2 号
+  type_hint: term
+  hint_by:
+  - 引号内术语
+  segments:
+  - c13.s14.p13
+  lines:
+  - 485
+  sample_sentence: 肖尔斯自己无法生产，于是将专利卖给了军火生产商 E. 雷明顿父子公司（E. Remington & Son），该公司自 1878 年后在销售上开始取得成功，这归
+  mentions: 1
+  status: candidate
+  figures: []
+- name: 雷明顿打字机 2 号
+  name_en: ''
+  names_in_text:
+  - 雷明顿打字机 2 号
+  type_hint: work
+  hint_by:
+  - 图版图13.15
+  segments: []
+  lines:
+  - 491
+  sample_sentence: 雷明顿打字机 2 号，1878 年左右。
+  mentions: 1
+  status: candidate
+  figures:
+  - 图13.15
+- name: 霍兰德
+  name_en: J.C.Holland
+  names_in_text:
+  - 霍兰德
+  - J.C.Holland
+  type_hint: term
+  hint_by:
+  - 中文名+括号英文名
+  segments:
+  - c13.s18.p11
+  lines:
+  - 623
+  sample_sentence: 除《莱斯利》之外，其他一些竞争者也在挑战哈珀出版帝国的霸主地位。
+  mentions: 1
+  status: candidate
+  figures: []
+- name: 霍华德·派尔
+  name_en: Howard Pyle
+  names_in_text:
+  - 霍华德·派尔
+  - Howard Pyle
+  type_hint: person
+  hint_by:
+  - 中文名+括号英文名+生卒年1853—1911
+  segments:
+  - c13.s18.p03
+  lines:
+  - 575
+  sample_sentence: 哈珀兄弟公司可能是第一个雇佣艺术总监的出版商。
+  mentions: 1
+  status: candidate
+  figures: []
+- name: 霍姆亚德
+  name_en: E.J.Holmyard
+  names_in_text:
+  - 霍姆亚德
+  - E.J.Holmyard
+  type_hint: term
+  hint_by:
+  - 中文名+括号英文名
+  segments:
+  - c13.s27.p04
+  lines:
+  - 1014
+  sample_sentence: 有关美国的技术和发明主题的书籍有很多。
+  mentions: 1
+  status: candidate
+  figures: []
+- name: 霍尔
+  name_en: A.R.Hall
+  names_in_text:
+  - 霍尔
+  - A.R.Hall
+  type_hint: term
+  hint_by:
+  - 中文名+括号英文名
+  segments:
+  - c13.s27.p04
+  lines:
+  - 1014
+  sample_sentence: 有关美国的技术和发明主题的书籍有很多。
+  mentions: 1
+  status: candidate
+  figures: []
+- name: 霍尔农
+  name_en: Clarence P. Hornung
+  names_in_text:
+  - 霍尔农
+  - Clarence P. Hornung
+  type_hint: person
+  hint_by:
+  - 中文名+括号英文名
+  segments:
+  - c13.s27.p04
+  lines:
+  - 1014
+  sample_sentence: 有关美国的技术和发明主题的书籍有很多。
+  mentions: 1
+  status: candidate
+  figures: []
+- name: 非工业
+  name_en: ''
+  names_in_text:
+  - 非工业
+  type_hint: procedure
+  hint_by:
+  - 词尾「工业」
+  segments:
+  - c13.s15.p04
+  lines:
+  - 511
+  sample_sentence: 电作为工业世界的新兴技术风起云涌，这加剧了世界工业社会和非工业社会的分化。
+  mentions: 1
+  status: candidate
+  figures: []
+- name: 飞利浦·韦伯
+  name_en: Phillip Webb
+  names_in_text:
+  - 飞利浦·韦伯
+  - Phillip Webb
+  type_hint: person
+  hint_by:
+  - 中文名+括号英文名
+  segments:
+  - c13.s09.p23
+  lines:
+  - 365
+  sample_sentence: 在受工艺美术运动启示，为大众市场生产的家具中，有一种舒适的椅子，人们称之为“莫里斯椅”，因为它仿造了飞利浦·韦伯（Phillip Webb）为莫里斯公司（Mor
+  mentions: 1
+  status: candidate
+  figures: []
+- name: 马克·霍普金斯
+  name_en: Mark Hopkins
+  names_in_text:
+  - 马克·霍普金斯
+  - Mark Hopkins
+  type_hint: person
+  hint_by:
+  - 中文名+括号英文名
+  segments:
+  - c13.s06.p06
+  lines:
+  - 202
+  sample_sentence: 一家高级家具公司受到伊斯特莱克的书籍的启示，这就是纽约赫特兄弟装饰公司（New Yorkdecorating firm of Herter Brothers）。
+  mentions: 1
+  status: candidate
+  figures: []
+- name: 马克斯菲尔德·帕里什
+  name_en: Maxfield Parrish
+  names_in_text:
+  - 马克斯菲尔德·帕里什
+  - Maxfield Parrish
+  type_hint: person
+  hint_by:
+  - 中文名+括号英文名+生卒年1870—1966
+  segments:
+  - c13.s23.p07
+  lines:
+  - 924
+  sample_sentence: 其他为大发行量杂志设计海报的艺术家有为《利平科特》工作的威尔·卡尔科威尔（Will Carqueville, 1871—1946年），为《斯克里布纳》工作的马克
+  mentions: 1
+  status: candidate
+  figures: []
+- name: 马克穆多
+  name_en: Mackmurdo
+  names_in_text:
+  - 马克穆多
+  - Mackmurdo
+  type_hint: term
+  hint_by:
+  - 中文名+括号英文名
+  segments:
+  - c13.s21.p19
+  lines:
+  - 890
+  sample_sentence: 《圣坛之书》显现出阿普迪克对工艺美术运动的痴迷，而他很快就改换了这种厚重的装饰风格，代之以文艺复兴时代书籍的理性的秩序。
+  mentions: 1
+  status: candidate
+  figures: []
+- name: 马尔齐奥
+  name_en: Peter C. Marzio
+  names_in_text:
+  - 马尔齐奥
+  - Peter C. Marzio
+  type_hint: person
+  hint_by:
+  - 中文名+括号英文名
+  segments:
+  - c13.s27.p04
+  lines:
+  - 1014
+  sample_sentence: 有关美国的技术和发明主题的书籍有很多。
+  mentions: 1
+  status: candidate
+  figures: []
+- name: 马特公司
+  name_en: Nelson-Matter and Company
+  names_in_text:
+  - 马特公司
+  - Nelson-Matter and Company
+  type_hint: person
+  hint_by:
+  - 中文名+括号英文名
+  segments:
+  - c13.s06.p07
+  lines:
+  - 204
+  sample_sentence: 家具制作行业原本集中在东北部，尤其是纽约、费城和波士顿，而到了举办百年博览会的时候，这个行业已经扩展到了中西部。
+  mentions: 1
+  status: candidate
+  figures: []
+- name: 马萨诸塞州州
+  name_en: ''
+  names_in_text:
+  - 马萨诸塞州州
+  type_hint: place
+  hint_by:
+  - 地名后缀「州」
+  segments:
+  - c13.s04.p10
+  lines:
+  - 155
+  sample_sentence: 英式设计教育体制在美国由沃尔特·史密斯（Walter Smith, 1836—1886年）得以发扬光大，此人是亨利·科尔设计学校的毕业生以及利兹艺术学校的前任校
+  mentions: 1
+  status: candidate
+  figures: []
+- name: 高迪
+  name_en: Frederic W. Goudy
+  names_in_text:
+  - 高迪
+  - Frederic W. Goudy
+  type_hint: person
+  hint_by:
+  - 中文名+括号英文名
+  segments:
+  - c13.s27.p05
+  lines:
+  - 1016
+  sample_sentence: 的《美国图书设计与威廉·莫里斯》（American Book Design and William Morris）。
+  mentions: 1
+  status: candidate
+  figures: []
+- name: 魏乐志字体
+  name_en: Village font
+  names_in_text:
+  - 魏乐志字体
+  - Village font
+  type_hint: term
+  hint_by:
+  - 中文名+括号英文名
+  segments:
+  - c13.s24.p04
+  lines:
+  - 939
+  sample_sentence: 高迪是一位多产的字体设计师。
+  mentions: 1
+  status: candidate
+  figures: []
+- name: 魏乐志手工艺
+  name_en: ''
+  names_in_text:
+  - 魏乐志手工艺
+  type_hint: term
+  hint_by:
+  - 引号内术语
+  segments:
+  - c13.s24.p07
+  lines:
+  - 945
+  sample_sentence: 在 1904 年，当高迪夫妇在波士顿工艺美术社团的杂志《手工艺》上读到了一篇关于“魏乐志手工艺”的文章时，他们对工艺美术理想的信仰引领他们将魏乐志印刷所迁至马萨
+  mentions: 1
+  status: candidate
+  figures: []
+- name: 鲁克伍德陶瓷厂
+  name_en: Rookwood Pottery
+  names_in_text:
+  - 鲁克伍德陶瓷厂
+  - Rookwood Pottery
+  type_hint: person
+  hint_by:
+  - 中文名+括号英文名
+  segments:
+  - c13.s07.p05
+  lines:
+  - 230
+  sample_sentence: 百年博览会过后，陶瓷设计的改进体现在几个方面。
+  mentions: 1
+  status: candidate
+  figures: []
+- name: 鲁斯·施瓦茨·科万
+  name_en: Ruth Schwartz Cowan
+  names_in_text:
+  - 鲁斯·施瓦茨·科万
+  - Ruth Schwartz Cowan
+  type_hint: person
+  hint_by:
+  - 中文名+括号英文名
+  segments:
+  - c13.s27.p04
+  lines:
+  - 1014
+  sample_sentence: 有关美国的技术和发明主题的书籍有很多。
+  mentions: 1
+  status: candidate
+  figures: []
+- name: 鲍尔斯
+  name_en: J.M.Bowles
+  names_in_text:
+  - 鲍尔斯
+  - J.M.Bowles
+  type_hint: term
+  hint_by:
+  - 中文名+括号英文名
+  segments:
+  - c13.s21.p07
+  lines:
+  - 843
+  sample_sentence: 尽管罗杰斯为芝加哥小型印刷所打工，他当时居住在波士顿。
+  mentions: 1
+  status: candidate
+  figures: []
+- name: 鲍德温机车厂
+  name_en: Baldwin Locomotive Works
+  names_in_text:
+  - 鲍德温机车厂
+  - Baldwin Locomotive Works
+  type_hint: person
+  hint_by:
+  - 中文名+括号英文名
+  segments:
+  - c13.s03.p18
+  lines:
+  - 113
+  sample_sentence: 共有20多个火车头展出，包括“1876”，这是一台由鲍德温机车厂(Baldwin Locomotive Works)制造的火车机车。
+  mentions: 1
+  status: candidate
+  figures: []
+- name: 鲍里斯·艾米特
+  name_en: Boris Emmet
+  names_in_text:
+  - 鲍里斯·艾米特
+  - Boris Emmet
+  type_hint: person
+  hint_by:
+  - 中文名+括号英文名
+  segments:
+  - c13.s27.p04
+  lines:
+  - 1014
+  sample_sentence: 有关美国的技术和发明主题的书籍有很多。
+  mentions: 1
+  status: candidate
+  figures: []
+- name: 麦克莱伦
+  name_en: George B. McClellan
+  names_in_text:
+  - 麦克莱伦
+  - George B. McClellan
+  type_hint: person
+  hint_by:
+  - 中文名+括号英文名
+  segments:
+  - c13.s07.p04
+  lines:
+  - 228
+  sample_sentence: 美国的陶瓷设计师认可日本设计的特性，接受那种极简主义和聪敏的空间布置，无论是漆器还是木刻版画。
+  mentions: 1
+  status: candidate
+  figures: []
+- name: 麦凯·休·贝利·司各特
+  name_en: Mackay Hugh Baillie Scott
+  names_in_text:
+  - 麦凯·休·贝利·司各特
+  - Mackay Hugh Baillie Scott
+  type_hint: person
+  hint_by:
+  - 中文名+括号英文名
+  segments:
+  - c13.s09.p22
+  lines:
+  - 363
+  sample_sentence: 1863—1930年）编辑，这位设计改革家在《淑女之家杂志》成功地发起了一场运动，改进了美国火车车厢的过分华丽的装饰。
+  mentions: 1
+  status: candidate
+  figures: []
+- name: 鼎盛时期
+  name_en: ''
+  names_in_text:
+  - 鼎盛时期
+  type_hint: term
+  hint_by:
+  - 词尾「时期」
+  segments:
+  - c13.s19.p01
+  lines:
+  - 629
+  sample_sentence: 认识到画面对于增加销售量的作用，报纸出版商和编辑一开始就比杂志出版商更加重视图像。
+  mentions: 1
+  status: candidate
+  figures: []
+- name: 鼠之灾灭鼠灵
+  name_en: ''
+  names_in_text:
+  - 鼠之灾灭鼠灵
+  type_hint: work
+  hint_by:
+  - 图版图13.30
+  segments: []
+  lines:
+  - 1006
+  sample_sentence: 鼠之灾灭鼠灵，招贴，1885 年。
+  mentions: 1
+  status: candidate
+  figures:
+  - 图13.30

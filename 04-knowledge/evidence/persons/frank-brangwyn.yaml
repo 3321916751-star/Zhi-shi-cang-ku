@@ -1,0 +1,18 @@
+# 证据表 · frank-brangwyn
+# 生成：scripts/build_evidence.py（evidence_id / source_id / source_span / original_quote 不要手改）
+# 手填：field =「<字段组>/<项目>」，claim_scope = 五级之一
+# 空 field 或空 claim_scope 视为未登记，check_evidence.py 报 E。
+schema_version: 1
+kind: evidence-table
+ku_id: persons/frank-brangwyn.md
+ku_type: person
+doc_id: ch19-first-world-war
+independence_group: book_ch19-first-world-war
+evidence:
+- evidence_id: evd-frank-brangwyn-001
+  field: 基本信息/身份
+  source_id: ch19-first-world-war
+  source_span: L76
+  original_quote: 虽然这些英国战争海报是由一些有经验的艺术家创作的，但是有一个例外是弗兰克·布兰格温（Frank Brangwyn, 1867—1956年），他是一个强大的绘图员，通过绘制严酷战争暴行的图纸，使英国公众购买战争债券，为水手和士兵购买烟草提供资金。
+  claim_scope: basic_fact
+  accessed_date: null

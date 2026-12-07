@@ -1,0 +1,46 @@
+# 证据表 · beggarstaff-brothers-posters
+# 生成：scripts/build_evidence.py（evidence_id / source_id / source_span / original_quote 不要手改）
+# 手填：field =「<字段组>/<项目>」，claim_scope = 五级之一
+# 空 field 或空 claim_scope 视为未登记，check_evidence.py 报 E。
+schema_version: 1
+kind: evidence-table
+ku_id: works/beggarstaff-brothers-posters.md
+ku_type: work
+doc_id: ch09-exhibitions-britain
+independence_group: book_ch09-exhibitions-britain
+evidence:
+- evidence_id: evd-beggarstaff-brothers-posters-001
+  field: 创作过程/方法
+  source_id: ch09-exhibitions-britain
+  source_span: L273
+  original_quote: 虽然凯恩蔑视海报这种形式，然而称自己为“贝格斯塔夫兄弟”（Beggarstaff Brothers）的两位学院派画家威廉·尼古尔森（William Nicholson, 1872—1949年）和他的内弟詹姆斯·普莱德（James Pryde, 1866—1941年）剪裁出各种 彩色形状并将其粘贴到平板上，创立了一种新型简约风格的海报。
+  claim_scope: basic_fact
+  accessed_date: null
+- evidence_id: evd-beggarstaff-brothers-posters-002
+  field: 创作过程/客户
+  source_id: ch09-exhibitions-britain
+  source_span: L273
+  original_quote: 从1894年到1899年的合作期间，他们为剧场、博览会和商业产品制作各种海报，但是总量不大。
+  claim_scope: basic_fact
+  accessed_date: null
+- evidence_id: evd-beggarstaff-brothers-posters-003
+  field: 评价与研究/意义
+  source_id: ch09-exhibitions-britain
+  source_span: L273
+  original_quote: 他们的客户意识到了把兄弟二人的学院派艺术形式转化为商业设计的可行性，虽然贝格斯塔夫兄弟的设计并不是都能付诸印刷，但是那些被印刷出来的作品立即就能在海内外设计师圈子里产生巨大影响。
+  claim_scope: source_claim
+  accessed_date: null
+- evidence_id: evd-beggarstaff-brothers-posters-004
+  field: 创作过程/代表作
+  source_id: ch09-exhibitions-britain
+  source_span: L273
+  original_quote: 传统意义上的叙事绘画风格与更简约图形之间的区别非常明显，后者的代表作是1895年贝格斯塔夫兄弟为朗特里可可公司（Rowntree Cocoa）设计的海报，它已经成为商业艺术的一个标志，其内容是一杯浓热的可可和三位具有上层阶级特征的人形简图（彩图28）。
+  claim_scope: basic_fact
+  accessed_date: null
+- evidence_id: evd-beggarstaff-brothers-posters-005
+  field: 评价与研究/意义
+  source_id: ch09-exhibitions-britain
+  source_span: L273
+  original_quote: 贝格斯塔夫兄弟将人物简化为图形碎片以及素白色背景等设计特征预示着下个世纪海报设计的简洁趋势。
+  claim_scope: interpretive_claim
+  accessed_date: null

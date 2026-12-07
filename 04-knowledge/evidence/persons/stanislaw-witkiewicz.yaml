@@ -1,0 +1,32 @@
+# 证据表 · stanislaw-witkiewicz
+# 生成：scripts/build_evidence.py（evidence_id / source_id / source_span / original_quote 不要手改）
+# 手填：field =「<字段组>/<项目>」，claim_scope = 五级之一
+# 空 field 或空 claim_scope 视为未登记，check_evidence.py 报 E。
+schema_version: 1
+kind: evidence-table
+ku_id: persons/stanislaw-witkiewicz.md
+ku_type: person
+doc_id: ch25-central-eastern-europe
+independence_group: book_ch25-central-eastern-europe
+evidence:
+- evidence_id: evd-stanislaw-witkiewicz-001
+  field: 基本信息/身份
+  source_id: ch25-central-eastern-europe
+  source_span: L296
+  original_quote: 在巴拉涅茨基关注生产、劳动力和商品质量的同时，作家兼艺术家兼艺术评论家斯坦尼斯拉夫·维特凯维奇（Stanisław Witkiewicz, 1851—1915）对探索波兰民族风格更为感兴趣。
+  claim_scope: basic_fact
+  accessed_date: null
+- evidence_id: evd-stanislaw-witkiewicz-002
+  field: 创作过程/借鉴
+  source_id: ch25-central-eastern-europe
+  source_span: L296
+  original_quote: 维特凯维奇着迷于他们的木制家具和家居用品，被他认为是典型的波兰风格，他也借鉴了居民原木小屋的本土设计，特别是半山墙的屋顶设计。
+  claim_scope: basic_fact
+  accessed_date: null
+- evidence_id: evd-stanislaw-witkiewicz-003
+  field: 创作过程/住宅
+  source_id: ch25-central-eastern-europe
+  source_span: L298
+  original_quote: 这是试图提高高山族建筑风格地位的一次尝试，使其在总体艺术工作中与英国威廉·莫里斯的红房子、比利时亨利·范·德费尔·德(Henry van de Velde)的花场(Bloemenwerf)的地位相近。
+  claim_scope: basic_fact
+  accessed_date: null

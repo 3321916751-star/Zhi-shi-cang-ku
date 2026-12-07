@@ -1,0 +1,53 @@
+# 证据表 · emile-galle
+# 生成：scripts/build_evidence.py（evidence_id / source_id / source_span / original_quote 不要手改）
+# 手填：field =「<字段组>/<项目>」，claim_scope = 五级之一
+# 空 field 或空 claim_scope 视为未登记，check_evidence.py 报 E。
+schema_version: 1
+kind: evidence-table
+ku_id: persons/emile-galle.md
+ku_type: person
+doc_id: ch12-art-nouveau
+independence_group: book_ch12-art-nouveau
+evidence:
+- evidence_id: evd-emile-galle-001
+  field: 题名/中文名
+  source_id: ch12-art-nouveau
+  source_span: L204
+  original_quote: 南锡的设计师，尤其是艾米勒·葛莱（Emile Galle, 1846—1904 年），偏好于将自然中更为直 接的形象吸收到他们的家具、玻璃器和铁工艺品中。
+  claim_scope: basic_fact
+  accessed_date: null
+- evidence_id: evd-emile-galle-002
+  field: 评价与研究/定位
+  source_id: ch12-art-nouveau
+  source_span: L204
+  original_quote: 葛莱是南锡设计师的引领者，到1901年时他已经把他们自己组织命名为“南锡学派”（1'École de Nancy）。
+  claim_scope: basic_fact
+  accessed_date: null
+- evidence_id: evd-emile-galle-003
+  field: 创作过程/玻璃
+  source_id: ch12-art-nouveau
+  source_span: L204
+  original_quote: 其中最吸引人的是他的夹层玻璃（verre doublé）或分层玻璃技法。
+  claim_scope: basic_fact
+  accessed_date: null
+- evidence_id: evd-emile-galle-004
+  field: 创作过程/家具
+  source_id: ch12-art-nouveau
+  source_span: L206
+  original_quote: 他发展出两种家具设计和生产的方法：第一种，镶嵌工艺或者说是镶嵌木，专精于家具和装饰品生产，比如床架、盘子、椅背和衣帽架，上面是由不同颜色的木头所组成的植物或花的图画，其中有一些形式也是用浮雕做成的；第二种，他还充满兴趣地制作更大尺寸的家具，并建起了一家装备有机器的工厂，这家工厂曾经一度雇用了大约300名工人。
+  claim_scope: basic_fact
+  accessed_date: null
+- evidence_id: evd-emile-galle-005
+  field: 创作过程/自然观
+  source_id: ch12-art-nouveau
+  source_span: L211
+  original_quote: 他不太关心抽象结构方面的创新，而关注于创造表现自然的技术，不管是在一盏看起来像花的灯上，还是在二维表面上描绘植物、昆虫，或动物，它可以是木头、陶瓷，或者是玻璃。
+  claim_scope: source_claim
+  accessed_date: null
+- evidence_id: evd-emile-galle-006
+  field: 创作过程/自然观
+  source_id: ch12-art-nouveau
+  source_span: L211
+  original_quote: 历史学者黛博拉·西沃曼（Deborah Silverman）呼吁关注葛莱对于象征主义艺术和诗的兴趣，这引导他去探索自然，去触摸心灵的内心世界。
+  claim_scope: source_claim
+  accessed_date: null

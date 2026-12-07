@@ -1,0 +1,39 @@
+# 证据表 · un-coup-de-des
+# 生成：scripts/build_evidence.py（evidence_id / source_id / source_span / original_quote 不要手改）
+# 手填：field =「<字段组>/<项目>」，claim_scope = 五级之一
+# 空 field 或空 claim_scope 视为未登记，check_evidence.py 报 E。
+schema_version: 1
+kind: evidence-table
+ku_id: works/un-coup-de-des.md
+ku_type: work
+doc_id: ch18-avant-garde
+independence_group: book_ch18-avant-garde
+evidence:
+- evidence_id: evd-un-coup-de-des-001
+  field: 基本信息/首次发表
+  source_id: ch18-avant-garde
+  source_span: L13
+  original_quote: 发表在英国杂志《国际都市》（Cosmopolis）的诗《骰子一掷，不会改变偶然》（Un coup de dés jamais n'abolira le hasard, A throw of the dice will never abolish chance）中，马拉美拒绝像传统的诗文一样，用规矩的诗行堆砌文字。
+  claim_scope: basic_fact
+  accessed_date: null
+- evidence_id: evd-un-coup-de-des-002
+  field: 创作过程/版式
+  source_id: ch18-avant-garde
+  source_span: L13
+  original_quote: 对于马拉美来说，页面上空白空间的作用远不止背景这么简单，它传递了一种静谧感，页面上的文字就像其中的声音。
+  claim_scope: basic_fact
+  accessed_date: null
+- evidence_id: evd-un-coup-de-des-003
+  field: 创作过程/字体
+  source_id: ch18-avant-garde
+  source_span: L13
+  original_quote: 马拉美信仰文本视觉的呈现改变了诗本身的内涵，这使他 在他的诗《骰子一掷，不会改变偶然》中采用了别的字体（融合了不同大小的常规罗马字体的斜体形式）。
+  claim_scope: basic_fact
+  accessed_date: null
+- evidence_id: evd-un-coup-de-des-004
+  field: 评价与研究/意义
+  source_id: ch18-avant-garde
+  source_span: L122
+  original_quote: 阿波利奈尔《视觉诗》比马拉美的《骰子一掷，不会改变偶然》更加世俗化和多变，《视觉诗》影响了众多国家的诗人，那些诗人想创造一种现代诗的形式，这种诗的形式与其他作品中的同步性体验一致。
+  claim_scope: basic_fact
+  accessed_date: null

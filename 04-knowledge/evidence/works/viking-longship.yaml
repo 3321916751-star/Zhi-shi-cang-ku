@@ -1,0 +1,46 @@
+# 证据表 · viking-longship
+# 生成：scripts/build_evidence.py（evidence_id / source_id / source_span / original_quote 不要手改）
+# 手填：field =「<字段组>/<项目>」，claim_scope = 五级之一
+# 空 field 或空 claim_scope 视为未登记，check_evidence.py 报 E。
+schema_version: 1
+kind: evidence-table
+ku_id: works/viking-longship.md
+ku_type: work
+doc_id: ch04-medieval-islamic
+independence_group: book_ch04-medieval-islamic
+evidence:
+- evidence_id: evd-viking-longship-001
+  field: 评价与研究/使用性质
+  source_id: ch04-medieval-islamic
+  source_span: L16
+  original_quote: 维京人（Vikings）就处于入侵者之列，公元800至1000年间，他们袭击了欧洲沿海地区。
+  claim_scope: source_claim
+  accessed_date: null
+- evidence_id: evd-viking-longship-002
+  field: 基本信息/推进
+  source_id: ch04-medieval-islamic
+  source_span: L16
+  original_quote: 他们的战船带有桅杆及方形帆，这类似于罗马三排桨座战船，也是由桨手驱动。
+  claim_scope: source_claim
+  accessed_date: null
+- evidence_id: evd-viking-longship-003
+  field: 基本信息/装饰
+  source_id: ch04-medieval-islamic
+  source_span: L16
+  original_quote: 船首处弯曲度极大，而船身则精心雕刻着复杂的抽象装饰图案。
+  claim_scope: basic_fact
+  accessed_date: null
+- evidence_id: evd-viking-longship-004
+  field: 创作过程/环节
+  source_id: ch04-medieval-islamic
+  source_span: L16
+  original_quote: 维京人寻求的是征服而非贸易，因此帆船的设计、建造及装饰可能是维京手工艺人的首要任务。
+  claim_scope: source_claim
+  accessed_date: null
+- evidence_id: evd-viking-longship-005
+  field: 版本与存世/数量
+  source_id: ch04-medieval-islamic
+  source_span: L16
+  original_quote: 造船业而非农业成为维京经济的中心，这些北欧族群成功创建了拥有2,000艘舰船的船队，并于10世纪早期驶入君士坦丁堡。
+  claim_scope: basic_fact
+  accessed_date: null

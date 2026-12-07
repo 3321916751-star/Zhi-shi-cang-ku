@@ -1,0 +1,39 @@
+# 证据表 · essex-house-press
+# 生成：scripts/build_evidence.py（evidence_id / source_id / source_span / original_quote 不要手改）
+# 手填：field =「<字段组>/<项目>」，claim_scope = 五级之一
+# 空 field 或空 claim_scope 视为未登记，check_evidence.py 报 E。
+schema_version: 1
+kind: evidence-table
+ku_id: institutions/essex-house-press.md
+ku_type: institution
+doc_id: ch10-arts-crafts
+independence_group: book_ch10-arts-crafts
+evidence:
+- evidence_id: evd-essex-house-press-001
+  field: 基本信息/创办
+  source_id: ch10-arts-crafts
+  source_span: L357
+  original_quote: 查尔斯·罗伯特·阿什比在他成立手工艺行会和学校的两年后在伦敦创办了艾塞克斯府印刷厂（Essex House Press）。
+  claim_scope: basic_fact
+  accessed_date: null
+- evidence_id: evd-essex-house-press-002
+  field: 创作过程/人力
+  source_id: ch10-arts-crafts
+  source_span: L357
+  original_quote: 他购买的两台莫里斯曾经在凯尔姆斯哥特用过的阿尔宾印刷机（Albion presses）和对莫里斯团队关键成员的雇佣使他在开业之初更为轻松。
+  claim_scope: basic_fact
+  accessed_date: null
+- evidence_id: evd-essex-house-press-003
+  field: 创作过程/出版
+  source_id: ch10-arts-crafts
+  source_span: L86
+  original_quote: 1875年，莫里斯成为商会的唯一所有人，于是商会被更名为“莫里斯公司”（Morris &
+  claim_scope: basic_fact
+  accessed_date: null
+- evidence_id: evd-essex-house-press-004
+  field: 评价与研究/定位
+  source_id: ch10-arts-crafts
+  source_span: L260
+  original_quote: Press）出版了他的《竞争性行业中的工艺》（Craftsmanship in Competitive Industry）一书，推动了艺术与手工艺运动中道德价值观的统一。
+  claim_scope: source_claim
+  accessed_date: null

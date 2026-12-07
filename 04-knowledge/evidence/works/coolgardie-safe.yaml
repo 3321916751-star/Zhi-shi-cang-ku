@@ -1,0 +1,46 @@
+# 证据表 · coolgardie-safe
+# 生成：scripts/build_evidence.py（evidence_id / source_id / source_span / original_quote 不要手改）
+# 手填：field =「<字段组>/<项目>」，claim_scope = 五级之一
+# 空 field 或空 claim_scope 视为未登记，check_evidence.py 报 E。
+schema_version: 1
+kind: evidence-table
+ku_id: works/coolgardie-safe.md
+ku_type: work
+doc_id: ch14-canada-australia-nz
+independence_group: book_ch14-canada-australia-nz
+evidence:
+- evidence_id: evd-coolgardie-safe-001
+  field: 题名/中文名
+  source_id: ch14-canada-australia-nz
+  source_span: L177
+  original_quote: 另外一种早期的澳大利亚产品是用于冷冻肉类的库尔加迪保冷食柜，它源于当地，而非欧洲。
+  claim_scope: basic_fact
+  accessed_date: null
+- evidence_id: evd-coolgardie-safe-002
+  field: 创作过程/来源
+  source_id: ch14-canada-australia-nz
+  source_span: L177
+  original_quote: 这种食柜很可能改装自用袋鼠皮缝制的土著肉食柜。
+  claim_scope: basic_fact
+  accessed_date: null
+- evidence_id: evd-coolgardie-safe-003
+  field: 基本信息/展示
+  source_id: ch14-canada-australia-nz
+  source_span: L177
+  original_quote: 它由A.P.麦考密克（A.P.McCormick，生卒年不详）首度展示于1892年，地点是西澳大利亚的矿业城镇卡尔古利，这台初始的保冷食柜由木架和防蝇纱网构成。
+  claim_scope: basic_fact
+  accessed_date: null
+- evidence_id: evd-coolgardie-safe-004
+  field: 创作过程/原理
+  source_id: ch14-canada-australia-nz
+  source_span: L177
+  original_quote: 西部气候干旱，水可以从那种材料上迅速蒸发，这样就会冷却穿过食柜的空气。
+  claim_scope: basic_fact
+  accessed_date: null
+- evidence_id: evd-coolgardie-safe-005
+  field: 创作过程/改进
+  source_id: ch14-canada-australia-nz
+  source_span: L177
+  original_quote: 后来，人们生产出一种钢架食柜，它出现在许多内陆地区家庭的走廊上（图 14.08）。
+  claim_scope: basic_fact
+  accessed_date: null

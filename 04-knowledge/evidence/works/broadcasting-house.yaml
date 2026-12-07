@@ -1,0 +1,53 @@
+# 证据表 · broadcasting-house
+# 生成：scripts/build_evidence.py（evidence_id / source_id / source_span / original_quote 不要手改）
+# 手填：field =「<字段组>/<项目>」，claim_scope = 五级之一
+# 空 field 或空 claim_scope 视为未登记，check_evidence.py 报 E。
+schema_version: 1
+kind: evidence-table
+ku_id: works/broadcasting-house.md
+ku_type: work
+doc_id: ch23-britain
+independence_group: book_ch23-britain
+evidence:
+- evidence_id: evd-broadcasting-house-001
+  field: 基本信息/完工
+  source_id: ch23-britain
+  source_span: L96
+  original_quote: P.E.L. 早期最重要的订单来自英国广播公司的新总部大楼即广播大厦的设计。
+  claim_scope: basic_fact
+  accessed_date: null
+- evidence_id: evd-broadcasting-house-002
+  field: 创作过程/团队
+  source_id: ch23-britain
+  source_span: L96
+  original_quote: 乔治·瓦尔·迈尔负责包括广播工作室装备的所有室内设计的任务，为了完成任务他找了助手，并介绍塞吉·希玛耶夫和建筑师威尔斯·科茨（Wells Coates, 1895—1958）来到公司。
+  claim_scope: basic_fact
+  accessed_date: null
+- evidence_id: evd-broadcasting-house-003
+  field: 创作过程/家具
+  source_id: ch23-britain
+  source_span: L98
+  original_quote: 广播大厦购买了大量的来自 P.E.L. 的 RP6 标准形式的椅子，也从奥地利设计师布鲁诺·波洛克（Bruno Pollock，生卒不详）那里购买了这款椅子的版权，这样的话他们可以独自有权使用这款椅子。
+  claim_scope: basic_fact
+  accessed_date: null
+- evidence_id: evd-broadcasting-house-004
+  field: 创作过程/设备
+  source_id: ch23-britain
+  source_span: L100
+  original_quote: 麦格拉斯、希玛耶夫和科茨也为工作室和办公室设计家具、住宅电话、信号灯、麦克风架和指引标志。
+  claim_scope: basic_fact
+  accessed_date: null
+- evidence_id: evd-broadcasting-house-005
+  field: 评价与研究/定位
+  source_id: ch23-britain
+  source_span: L100
+  original_quote: 广播大楼的室内设计更是一个让人印象深刻的现代主义设计的案例——比其室外设计更具有冒险性——让形式与技术创新更加融为一体的设计。
+  claim_scope: basic_fact
+  accessed_date: null
+- evidence_id: evd-broadcasting-house-006
+  field: 评价与研究/意义
+  source_id: ch23-britain
+  source_span: L100
+  original_quote: 在英国，尽管室内家具设计受到现代主义的影响非常缓慢，但是这种设计为BBC提供了一种理念，其实BBC也正在寻求一种大胆的视觉形式以表明自身已经进入广播通讯的全新时代。
+  claim_scope: basic_fact
+  accessed_date: null

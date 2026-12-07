@@ -1,0 +1,18 @@
+# 证据表 · read-art-and-industry-illustrations
+# 生成：scripts/build_evidence.py（evidence_id / source_id / source_span / original_quote 不要手改）
+# 手填：field =「<字段组>/<项目>」，claim_scope = 五级之一
+# 空 field 或空 claim_scope 视为未登记，check_evidence.py 报 E。
+schema_version: 1
+kind: evidence-table
+ku_id: works/read-art-and-industry-illustrations.md
+ku_type: work
+doc_id: ch23-britain
+independence_group: book_ch23-britain
+evidence:
+- evidence_id: evd-read-art-and-industry-illustrations-001
+  field: 创作过程/英国案例
+  source_id: ch23-britain
+  source_span: L194
+  original_quote: 在其著作的插图中，里德将英国现代设计联合在一起，比如威治伍德陶瓷厂、伦敦交通公交车站和塞吉·希玛耶夫（Serge Chermayeff）设计的带有传统意味形式的“Ecko”收音机匣子，以及德国近期的设计实例，如米斯·凡·德·罗（Mies van der Rohe）所设计的悬臂椅和包豪斯陶瓷工作室的奥托·林迪希（Otto Lindig）设计的陶瓷。
+  claim_scope: basic_fact
+  accessed_date: null

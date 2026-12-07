@@ -1,0 +1,2011 @@
+{
+  "schema": "contract-extract/1",
+  "source_root": "D:/知识库",
+  "source_files": [
+    {
+      "path": "知识元分析/INFO-KU/知识元内容与字段详细说明.md",
+      "sha256": "c08f9180e436524e672d7e288bb4de6d6abaf9a6c6cbd72533b6d377355068b0",
+      "lines": 516
+    },
+    {
+      "path": "知识元分析/PNP-KU/按类型/00-通用规则与元数据.md",
+      "sha256": "2be1f9daee349e43ad3e3f0806aae8bf8b996643d1c569348ac85e3ce5a65771",
+      "lines": 194
+    },
+    {
+      "path": "知识元分析/PNP-KU/按类型/01-人物-person.md",
+      "sha256": "ef8d7dd26714facd8e2fea2141283916d4751def27a2016caebe6c46ef42f17e",
+      "lines": 999
+    },
+    {
+      "path": "知识元分析/PNP-KU/按类型/02-家族-family.md",
+      "sha256": "ba06b5b57b74d3f831e3112cc8736f82d38b0b423c4cfd43e9a0650abde5907c",
+      "lines": 291
+    },
+    {
+      "path": "知识元分析/PNP-KU/按类型/03-机构-institution.md",
+      "sha256": "6ccc5d98c6cb20866d966119ee178edf8cb3adb68444b49de5f40a0207aa0dae",
+      "lines": 418
+    },
+    {
+      "path": "知识元分析/PNP-KU/按类型/04-地点-place.md",
+      "sha256": "2f81b2bb6cf633751ea16387d5fda8f4498443d56a50ab2dae7ecf261dccc961",
+      "lines": 1129
+    },
+    {
+      "path": "知识元分析/PNP-KU/按类型/05-作品-work.md",
+      "sha256": "51427883afa61a57c61c92a02932ce49b857a1c2916cb5b63a8ca19ad651dcb3",
+      "lines": 621
+    },
+    {
+      "path": "知识元分析/PNP-KU/按类型/06-文献-archive.md",
+      "sha256": "0ae3fe14def1df48e37ca21b6d411562259fd4406cd92399c742a5aeefc5aa44",
+      "lines": 1568
+    },
+    {
+      "path": "知识元分析/PNP-KU/按类型/07-术语-term.md",
+      "sha256": "a6d9209ada3075cc76e303044a2fc2522fcdb0790aaa2108ef31fa4adbf475ef",
+      "lines": 398
+    },
+    {
+      "path": "知识元分析/PNP-KU/按类型/08-程序-procedure.md",
+      "sha256": "7c318c40c335c4defd956fa9debe0e30fe76b7788e75faedb06536a779d8087b",
+      "lines": 493
+    },
+    {
+      "path": "知识元分析/PNP-KU/按类型/09-事件-event.md",
+      "sha256": "d125b92abd0916d0fc58ca44d322fd3505052c70606095dda03b51017d91d467",
+      "lines": 241
+    }
+  ],
+  "common": {
+    "required": [
+      {
+        "field": "title",
+        "desc": "中文主标题及必要原文；有同名对象时保留消歧信息。",
+        "line": 77
+      },
+      {
+        "field": "name_en",
+        "desc": "有依据的英文名；描述性翻译应注明，不从文件名猜。",
+        "line": 78
+      },
+      {
+        "field": "type",
+        "desc": "`person / institution / place / work / publication / term / procedure / event` 之一。",
+        "line": 79
+      },
+      {
+        "field": "sources",
+        "desc": "本条实际绑定的来源列表；每条有可引用的身份和定位。",
+        "line": 80
+      },
+      {
+        "field": "created",
+        "desc": "该记录创建日期；修订生产文件时不得重置原日期。",
+        "line": 81
+      },
+      {
+        "field": "updated",
+        "desc": "此记录最近实质修订日期。",
+        "line": 82
+      },
+      {
+        "field": "confidence",
+        "desc": "当前判断把握：`low / medium / high`；不能由长度或来源数量自动生成。",
+        "line": 83
+      },
+      {
+        "field": "consensus",
+        "desc": "当前接收状态：`tentative / confirmed / disputed`；不能把模型写完当作人工确认。",
+        "line": 84
+      },
+      {
+        "field": "source_count",
+        "desc": "去重后来源绑定记录数，须与 `sources` 一致；不是独立证据来源数量。",
+        "line": 85
+      },
+      {
+        "field": "last_verified",
+        "desc": "最近一次实际核对日期；正文必须说明该次核对的范围。",
+        "line": 86
+      },
+      {
+        "field": "review_due",
+        "desc": "计划复核日期，不表示到期前一切内容都正确。示范暂以一年为间隔，不制定全库统一周期。",
+        "line": 87
+      },
+      {
+        "field": "version",
+        "desc": "记录版本；本包是独立示范稿，故从 1 起，不改变底本版本。",
+        "line": 88
+      }
+    ],
+    "conditional": [
+      {
+        "field": "sub_type",
+        "desc": "类型内部细分；必须符合对象本身，如数学家归 scholar、图书馆归 library。",
+        "line": 94
+      },
+      {
+        "field": "tags",
+        "desc": "主题、时期等检索标签；标签共现不是正式关系。",
+        "line": 95
+      },
+      {
+        "field": "disambiguation",
+        "desc": "同名、同题或不同版本间的身份区别。",
+        "line": 96
+      },
+      {
+        "field": "doc_id",
+        "desc": "历史来源入口标识；多来源对象以 `sources` 逐项绑定为准，不能误挂别的书。",
+        "line": 97
+      },
+      {
+        "field": "name_original",
+        "desc": "原语言名称；与英文转写、中文名区分。",
+        "line": 98
+      },
+      {
+        "field": "language_original",
+        "desc": "原名语言，通常用语言代码。",
+        "line": 99
+      },
+      {
+        "field": "script_original",
+        "desc": "原文书写系统，如 Cyrl；有必要时使用。",
+        "line": 100
+      },
+      {
+        "field": "name_latinized",
+        "desc": "拉丁字母转写，注明采用的拼写。",
+        "line": 101
+      },
+      {
+        "field": "name_ascii",
+        "desc": "确有检索／系统需要时的 ASCII 变体。",
+        "line": 102
+      },
+      {
+        "field": "name_zh",
+        "desc": "中文规范名；历史上已确认的译名状态不能随意降级。",
+        "line": 103
+      },
+      {
+        "field": "aliases",
+        "desc": "可用于检索的真实异名／译名；相邻概念和范围不同的名称不能无条件合并。",
+        "line": 104
+      },
+      {
+        "field": "authority_sources",
+        "desc": "姓名或身份规范控制来源；提供来源和标识，不只写“权威”。",
+        "line": 105
+      },
+      {
+        "field": "translation_status",
+        "desc": "译名状态；如 confirmed、provisional、disputed、machine_suggested。确认须有可追溯依据。",
+        "line": 106
+      },
+      {
+        "field": "translation_note",
+        "desc": "转写、译名选择或异名处理的具体依据。",
+        "line": 107
+      },
+      {
+        "field": "evidence_status",
+        "desc": "`unverified / source_backed / partially_verified / externally_verified / model_supported`。针对证据状况，不等于出版许可。",
+        "line": 108
+      },
+      {
+        "field": "verification_level",
+        "desc": "L1–L7 的验证入口标签。`consensus != tentative` 时必有；它不是事实正确率评分。",
+        "line": 109
+      },
+      {
+        "field": "verification_methods",
+        "desc": "实际用过的方法，及其范围；网页阅读、书中核对、馆藏核对不能混写成同一种工作。",
+        "line": 110
+      },
+      {
+        "field": "primary_domain",
+        "desc": "主要研究领域。",
+        "line": 111
+      },
+      {
+        "field": "secondary_domains",
+        "desc": "其他有实质关联的研究领域。",
+        "line": 112
+      },
+      {
+        "field": "primary_dimension",
+        "desc": "主分析维度。",
+        "line": 113
+      },
+      {
+        "field": "secondary_dimensions",
+        "desc": "其他分析维度。",
+        "line": 114
+      },
+      {
+        "field": "primary_theme",
+        "desc": "稳定主题代码，如 B.2；与 Topic 研究问题区分。",
+        "line": 115
+      },
+      {
+        "field": "secondary_themes",
+        "desc": "其他稳定主题。",
+        "line": 116
+      },
+      {
+        "field": "role_in_theme",
+        "desc": "在主题中承担的材料角色。",
+        "line": 117
+      },
+      {
+        "field": "topic_memberships",
+        "desc": "多对多研究议题归属，每项说明为什么属于该问题。",
+        "line": 118
+      },
+      {
+        "field": "hierarchy_scope_note",
+        "desc": "对象如何支撑层级研究问题；填写研究内容，不写批次操作流水账。",
+        "line": 119
+      },
+      {
+        "field": "relations",
+        "desc": "已逐项判断类型、方向、端点和证据的关系断言。",
+        "line": 120
+      },
+      {
+        "field": "weak_associations",
+        "desc": "仍有研究价值、尚未达到正式关系要求的联系。",
+        "line": 121
+      },
+      {
+        "field": "related",
+        "desc": "历史导航兼容字段，不可当成正式关系事实源。",
+        "line": 122
+      },
+      {
+        "field": "conflicts",
+        "desc": "历史兼容字段；现行争议详记工作包，并保留可追溯入口。",
+        "line": 123
+      }
+    ],
+    "legacy": [
+      {
+        "field": "name_original_language",
+        "desc": "与 `language_original` 对照，迁移后保持语言值。",
+        "line": 131
+      },
+      {
+        "field": "name_confidence",
+        "desc": "名称判断把握及原确认依据；与整条内容置信度不同。",
+        "line": 132
+      },
+      {
+        "field": "name_review_note",
+        "desc": "名称判断把握及原确认依据；与整条内容置信度不同。",
+        "line": 132
+      },
+      {
+        "field": "title_translation_status",
+        "desc": "作品／出版物题名的译名状态、把握和依据，和人名确认分别保留。",
+        "line": 133
+      },
+      {
+        "field": "title_translation_confidence",
+        "desc": "作品／出版物题名的译名状态、把握和依据，和人名确认分别保留。",
+        "line": 133
+      },
+      {
+        "field": "title_translation_note",
+        "desc": "作品／出版物题名的译名状态、把握和依据，和人名确认分别保留。",
+        "line": 133
+      },
+      {
+        "field": "term_original",
+        "desc": "术语原文和语言；可留作术语专有内容，与公共名称保持一致。",
+        "line": 134
+      },
+      {
+        "field": "term_original_language",
+        "desc": "术语原文和语言；可留作术语专有内容，与公共名称保持一致。",
+        "line": 134
+      },
+      {
+        "field": "term_zh",
+        "desc": "首选译名及有依据的变体。",
+        "line": 135
+      },
+      {
+        "field": "term_zh_variants",
+        "desc": "首选译名及有依据的变体。",
+        "line": 135
+      },
+      {
+        "field": "academic_translation_status",
+        "desc": "学术译名状态，不能用新名称字段覆盖掉原确认信息。",
+        "line": 136
+      },
+      {
+        "field": "avoid_translations",
+        "desc": "应避免的误译及选择理由；对概念消歧有实质作用。",
+        "line": 137
+      },
+      {
+        "field": "preferred_translation_note",
+        "desc": "应避免的误译及选择理由；对概念消歧有实质作用。",
+        "line": 137
+      }
+    ],
+    "nested": [
+      {
+        "field": "sources[].citation",
+        "desc": "作者／编者、标题、出版项等可引用书目信息。",
+        "line": 147
+      },
+      {
+        "field": "sources[].location",
+        "desc": "章节、页码、图号、具体段落或网页分节。",
+        "line": 148
+      },
+      {
+        "field": "sources[].url",
+        "desc": "具体来源页面；链接尚在不等于当次已成功访问。",
+        "line": 149
+      },
+      {
+        "field": "sources[].evidence_ref.doc_id",
+        "desc": "真实来源目录标识；没有摄入目录的外部页面不编造 doc_id。",
+        "line": 150
+      },
+      {
+        "field": "sources[].evidence_ref.source_file",
+        "desc": "真实存在的原文文件。",
+        "line": 151
+      },
+      {
+        "field": "sources[].evidence_ref.chapter_id",
+        "desc": "对应章节标识。",
+        "line": 152
+      },
+      {
+        "field": "sources[].evidence_ref.chunk_id",
+        "desc": "有真实切块记录才填。",
+        "line": 153
+      },
+      {
+        "field": "sources[].evidence_ref.source_file_status",
+        "desc": "精确原文尚未定位时记录 `needs_precise_source_file` 等实际状态；不填写假路径。",
+        "line": 155
+      },
+      {
+        "field": "relations[].relation_type",
+        "desc": "当前受控词表中的谓词，必须符合端点类别和方向。",
+        "line": 165
+      },
+      {
+        "field": "relations[].target",
+        "desc": "实际存在的目标文件；本包在输出目录，故使用可解析的相对路径。",
+        "line": 166
+      },
+      {
+        "field": "relations[].target_type",
+        "desc": "目标的真实对象类型。",
+        "line": 167
+      },
+      {
+        "field": "relations[].note",
+        "desc": "用自然语言解释关系的具体含义。",
+        "line": 168
+      },
+      {
+        "field": "relations[].evidence",
+        "desc": "支持该关系的内容，而非仅重复关系名字。",
+        "line": 169
+      },
+      {
+        "field": "relations[].evidence_ref",
+        "desc": "本地原文定位或外部 URL；指向能支持关系的证据。",
+        "line": 170
+      },
+      {
+        "field": "relations[].claim_id",
+        "desc": "确有对应 Claim 时的标识；不能虚构来满足格式。",
+        "line": 171
+      },
+      {
+        "field": "relations[].confidence",
+        "desc": "本条关系的把握，不机械继承整条 KU 分数。",
+        "line": 172
+      },
+      {
+        "field": "relations[].relation_source",
+        "desc": "explicit、inferred_by_model、inferred_by_rule、migrated_from_related 等真实产生方式；explicit 本身不等于来源原文直说。",
+        "line": 173
+      },
+      {
+        "field": "relations[].review_status",
+        "desc": "evidence_backed_relation、needs_evidence、weak_inference、conflict 等实际状态。",
+        "line": 174
+      },
+      {
+        "field": "relations[].bidirectional_required",
+        "desc": "依关系契约是否需要逆向投影。",
+        "line": 175
+      },
+      {
+        "field": "relations[].inverse_relation_type",
+        "desc": "词表规定的逆向谓词，不靠英文直觉临时造词。",
+        "line": 176
+      },
+      {
+        "field": "weak_associations[].target",
+        "desc": "比较或背景联系的对象。",
+        "line": 177
+      },
+      {
+        "field": "weak_associations[].reason",
+        "desc": "联系有什么研究价值。",
+        "line": 178
+      },
+      {
+        "field": "weak_associations[].confidence",
+        "desc": "对该候选联系的把握。",
+        "line": 179
+      },
+      {
+        "field": "weak_associations[].evidence_gap",
+        "desc": "与正式关系相比缺什么证据或方向判断。",
+        "line": 180
+      }
+    ]
+  },
+  "pnp_common": {
+    "minimal": [
+      {
+        "field": "title",
+        "desc": "字符串，单值 | `中文名（English name）`。人物有据全名优先；无通行译名时采用忠实暂译并在内容注明；书信可用双语描述性题名",
+        "line": 25
+      },
+      {
+        "field": "name_en",
+        "desc": "字符串，单值 | 与 title 中的英文名指向同一对象；英文惯用名与意大利语等原语名分清",
+        "line": 26
+      },
+      {
+        "field": "type",
+        "desc": "受控字符串 | `person` / `family` / `institution` / `place` / `work` / `archive` / `term` / `procedure` / `event`",
+        "line": 27
+      },
+      {
+        "field": "evidence_status",
+        "desc": "受控字符串 | 依真实支持情况填写；整卡状态不代替逐事实的证据范围",
+        "line": 28
+      },
+      {
+        "field": "sources",
+        "desc": "对象列表，允许多条 | 登记实际采用的来源；不同非连续页段分别定位，或逐段说明对应关系",
+        "line": 29
+      },
+      {
+        "field": "sources[].citation",
+        "desc": "字符串 | 来源书目信息，默认 Chicago 17；详见第8节",
+        "line": 30
+      },
+      {
+        "field": "sources[].location",
+        "desc": "字符串 | 书籍明写章节、印刷页、必要的 PDF 页及行段；网页用实际小节／属性／记录位置",
+        "line": 31
+      },
+      {
+        "field": "sources[].sentence_summary",
+        "desc": "字符串 | 对支持本卡内容的句意作简短转述；不是逐字引文，也不是整本书的泛泛介绍",
+        "line": 32
+      },
+      {
+        "field": "sources[].original_quotes",
+        "desc": "对象列表，按原书出处启用 | 保存实际原书摘录；无原书直接出处的来源不造空引文占位",
+        "line": 33
+      },
+      {
+        "field": "sources[].original_quotes[].source_span",
+        "desc": "字符串 | 每条摘录自己的精确定位；不连续位置分条",
+        "line": 34
+      },
+      {
+        "field": "sources[].original_quotes[].text",
+        "desc": "原语言字符串，可用块标量 | 保留实际原文和断行；不把句意摘要反译为引文，不把 OCR 冒称扫描页逐字校勘",
+        "line": 35
+      },
+      {
+        "field": "sources[].evidence_ref",
+        "desc": "定位对象 | 用于本地可追溯来源的原始定位；外部网页按实际 URL、访问日期、记录／版本定位，不伪填下列本地路径",
+        "line": 36
+      },
+      {
+        "field": "sources[].evidence_ref.doc_id",
+        "desc": "字符串 | 实际来源标识，须能与来源登记／过程证据对应",
+        "line": 37
+      },
+      {
+        "field": "sources[].evidence_ref.source_file",
+        "desc": "路径字符串 | 实际来源文件路径；不得填不存在的假路径",
+        "line": 38
+      },
+      {
+        "field": "sources[].evidence_ref.source_span",
+        "desc": "字符串 | 具体行范围及适用的印刷页、PDF 页；来源版本指纹可引用登记和过程，不在每卡重复全清单",
+        "line": 39
+      },
+      {
+        "field": "created",
+        "desc": "`YYYY-MM-DD` | 对应实际创建日期",
+        "line": 40
+      },
+      {
+        "field": "updated",
+        "desc": "`YYYY-MM-DD` | 对应实际更新日期；不能代替验证日期",
+        "line": 41
+      }
+    ],
+    "conditional": [
+      {
+        "field": "sub_type",
+        "desc": "具体子类字符串　边界：如建筑、书信、文献载体等有实际区分需要时使用；不因此增加第十类知识元",
+        "line": 47
+      },
+      {
+        "field": "tags",
+        "desc": "标签　边界：按实际内容选用；标签不自动成为知识关系或发现层级",
+        "line": 48
+      },
+      {
+        "field": "process_ref",
+        "desc": "必要过程定位　边界：连接既有阅读、对齐或裁决记录；不复制过程正文进卡",
+        "line": 49
+      },
+      {
+        "field": "confidence",
+        "desc": "`low` / `medium` / `high`　边界：有判断依据才赋值；不默认全库同一值",
+        "line": 50
+      },
+      {
+        "field": "consensus",
+        "desc": "`tentative` / `disputed` / `confirmed`　边界：记录实际共识状态；来源多不自动等于 confirmed",
+        "line": 51
+      },
+      {
+        "field": "verification_level",
+        "desc": "既有接口兼容的 `L1–L7`　边界：仅在实际核验后填写；本说明不另解释或重定义各级",
+        "line": 52
+      },
+      {
+        "field": "last_verified",
+        "desc": "实际验证日期　边界：只有实际验证事件发生后才填写",
+        "line": 53
+      },
+      {
+        "field": "review_due",
+        "desc": "明确复查安排　边界：无复查安排不制造日期",
+        "line": 54
+      },
+      {
+        "field": "source_count",
+        "desc": "去重来源数　边界：如存储，必须与实际来源绑定一致；也可派生",
+        "line": 55
+      },
+      {
+        "field": "version",
+        "desc": "既有机器接口兼容字段　边界：普通文档不强制填初稿版本；Git 和过程记录追溯修改",
+        "line": 56
+      },
+      {
+        "field": "relations",
+        "desc": "历史兼容字段　边界：现有 frontmatter.relations 只作迁移对照，不是新写正式关系的入口",
+        "line": 58
+      },
+      {
+        "field": "weak_associations",
+        "desc": "弱关联的历史兼容表达　边界：不自动转正；共现与正文链接同样不自动成为正式边",
+        "line": 59
+      }
+    ]
+  },
+  "types": {
+    "person": {
+      "zh": "人物",
+      "code": "person",
+      "directory": "04-knowledge/units/persons/",
+      "boundary": "具体人物；亲缘、师承、职务和称号分别表达",
+      "registered": 1262,
+      "groups": [
+        {
+          "name": "姓名",
+          "items": "全名；惯用名；别名；昵称；原语拼写。人物规范展示名以有据全名为主，不变更稳定路径",
+          "line": 15
+        },
+        {
+          "name": "称号与头衔",
+          "items": "荣誉称号、贵族头衔、其他称谓分别成条：名称；性质；授予者；授予／适用时间；证据",
+          "line": 16
+        },
+        {
+          "name": "基本信息",
+          "items": "性别；出生日期；死亡日期；出生地；去世地；国籍或历史政治归属；文化归属",
+          "line": 17
+        },
+        {
+          "name": "身份",
+          "items": "画家、素描家、赞助人等分别成条：身份标签；必要的活动时期／语境；证据。示例不是每人必有的身份",
+          "line": 18
+        },
+        {
+          "name": "亲缘",
+          "items": "父亲；母亲；配偶；女儿；儿子；姐妹；兄弟；其他亲属。各关系分别记录对象、关系性质、必要时间及证据；配偶、子女等允许多条",
+          "line": 19
+        },
+        {
+          "name": "家族归属",
+          "items": "家族；支系；归属方式；时间；证据",
+          "line": 20
+        },
+        {
+          "name": "教育与师承",
+          "items": "时间；教师或机构；学习内容；地点；证据",
+          "line": 21
+        },
+        {
+          "name": "职业与生平履历",
+          "items": "依通用履历格式逐条记录工作、迁居、任职、委托、购置等活动",
+          "line": 22
+        },
+        {
+          "name": "作品",
+          "items": "依作品清单格式；本人著述／书信另列 archive 引用，不混入研究该人物的文献",
+          "line": 23
+        },
+        {
+          "name": "评价与研究",
+          "items": "分别依通用评价、研究文献格式记录",
+          "line": 24
+        }
+      ],
+      "fields": [
+        {
+          "field": "name_original",
+          "desc": "原文全名及对应语言变体；公共元数据与正文不得互相矛盾。",
+          "line": 221
+        },
+        {
+          "field": "aliases",
+          "desc": "已有依据的同一对象异名，不把不同对象混成别名。",
+          "line": 222
+        },
+        {
+          "field": "birth_death",
+          "desc": "生卒日期及历法／精度，缺一端时保留已知部分。",
+          "line": 223
+        },
+        {
+          "field": "birthplace",
+          "desc": "出生地，分开历史行政归属与今地名。",
+          "line": 224
+        },
+        {
+          "field": "deathplace",
+          "desc": "去世地点及历史／现代定位。",
+          "line": 225
+        },
+        {
+          "field": "nationality",
+          "desc": "国籍、政治归属、文化背景分别说明，避免用现代国家直接替换历史身份。",
+          "line": 226
+        },
+        {
+          "field": "occupation",
+          "desc": "有依据的职业、职务与研究身份。",
+          "line": 227
+        },
+        {
+          "field": "period",
+          "desc": "所处历史时期；不能替代精确生卒或任职年表。",
+          "line": 228
+        },
+        {
+          "field": "domain",
+          "desc": "专业或应用领域；与库的层级 domain 编码区分。",
+          "line": 229
+        },
+        {
+          "field": "education",
+          "desc": "求学、毕业、学位及对应年代，不把硕士与博士混写。",
+          "line": 230
+        },
+        {
+          "field": "associated_institutions",
+          "desc": "就学、任职等关联机构，说明具体关系。",
+          "line": 231
+        },
+        {
+          "field": "contribution_scope",
+          "desc": "本人的贡献范围及与后世应用的区别。",
+          "line": 232
+        },
+        {
+          "field": "major_contributions",
+          "desc": "分项写研究、创作或实践贡献，并绑定来源。",
+          "line": 233
+        },
+        {
+          "field": "representative_works",
+          "desc": "代表性作品／研究成果及其身份；有条目时提供链接。",
+          "line": 234
+        },
+        {
+          "field": "key_publications",
+          "desc": "著作和论文的书目、年份、标识；书目核对不等于全文核读。",
+          "line": 235
+        },
+        {
+          "field": "education_and_associations",
+          "desc": "师承、受教、合作与学术影响；不能默认都是正式博士指导。",
+          "line": 236
+        },
+        {
+          "field": "awards",
+          "desc": "奖项、授予对象、授予机构与年份；不明确的项目不补造。",
+          "line": 237
+        },
+        {
+          "field": "influenced_by",
+          "desc": "受到的影响、研究背景及来源归属；关系强度与证据相称。",
+          "line": 238
+        },
+        {
+          "field": "influences",
+          "desc": "后续影响与接收史，区分直接影响、相似性和后人评价。",
+          "line": 239
+        },
+        {
+          "field": "family",
+          "desc": "与生平有关的家庭信息，保持人物之间的贡献归属。",
+          "line": 240
+        },
+        {
+          "field": "research_boundary",
+          "desc": "实质性对象边界，例如数学基础与后世可视化作品的区别。",
+          "line": 241
+        }
+      ],
+      "field_status": "verbatim",
+      "field_note": "补充条件字段：`key_works` 与 `representative_works` 对照保留；`key_publications` 专列出版物。师承、奖项、家庭、合作、教育等有可靠信息时均可扩展，不因短模板未列而删去。",
+      "info_lead": "核心是人的生平、职责、贡献与接收史。不是用一次署名代替整个人，也不把后世应用全部归给奠基者。",
+      "info_lead_line": 215,
+      "sources": [
+        "PNP-KU/按类型/01-人物-person.md",
+        "知识元分析/INFO-KU/知识元内容与字段详细说明.md"
+      ]
+    },
+    "family": {
+      "zh": "家族",
+      "code": "family",
+      "directory": "04-knowledge/units/families/",
+      "boundary": "有据家族／支系；不以同姓或受雇推定成员",
+      "registered": 98,
+      "groups": [
+        {
+          "name": "名称",
+          "items": "中文规范名；英文规范名；原语名；别名；历史名称条目",
+          "line": 15
+        },
+        {
+          "name": "基本信息",
+          "items": "家族／支系性质；起源地点；最早有据活动时间；终止时间（若有证据）；主要活动地域",
+          "line": 16
+        },
+        {
+          "name": "起源与支系",
+          "items": "起源叙述及性质（史料记载／传说／研究判断）；上属家族；支系。每条记录所指对象、时期、依据",
+          "line": 17
+        },
+        {
+          "name": "成员",
+          "items": "按成员格式：人物；成员角色；所属支系；活动时期；归属依据",
+          "line": 18
+        },
+        {
+          "name": "联姻",
+          "items": "时间；婚姻双方人物；相关家族／支系；证据，不仅列两个家族名",
+          "line": 19
+        },
+        {
+          "name": "称号与继承",
+          "items": "称号；实际持有人；适用时期；继承前后对象；继承方式；证据",
+          "line": 20
+        },
+        {
+          "name": "赞助活动",
+          "items": "时间；行动者；受助者／受托者；作品或项目；行为；地点；证据",
+          "line": 21
+        },
+        {
+          "name": "财产与收藏",
+          "items": "宅邸、地产、作品／收藏分别登记对象；所有权变迁、管理与存放依通用格式",
+          "line": 22
+        },
+        {
+          "name": "家族沿革",
+          "items": "迁徙、分支、继承等事件按时间逐条；已在专门列表详记者仅引用",
+          "line": 23
+        },
+        {
+          "name": "评价与研究",
+          "items": "依通用格式",
+          "line": 24
+        }
+      ],
+      "fields": [],
+      "field_status": "missing",
+      "field_note": "",
+      "info_lead": "",
+      "info_lead_line": null,
+      "sources": [
+        "PNP-KU/按类型/02-家族-family.md"
+      ]
+    },
+    "institution": {
+      "zh": "机构与政治实体",
+      "code": "institution",
+      "directory": "04-knowledge/units/institutions/",
+      "boundary": "组织及政治实体；不同于同名建筑和城市",
+      "registered": 208,
+      "groups": [
+        {
+          "name": "名称",
+          "items": "中文规范名；英文规范名；原语名；简称；别名；历史名称条目",
+          "line": 15
+        },
+        {
+          "name": "基本信息",
+          "items": "机构性质；成立时间；终止时间；职能；有据管辖范围",
+          "line": 16
+        },
+        {
+          "name": "地点",
+          "items": "所在地；机构地址；迁址记录。按时期区分总部、分支及活动场所",
+          "line": 17
+        },
+        {
+          "name": "创设与组织",
+          "items": "创设者；上属机构；下属组织；前身；继承机构；各项附时间、关系性质与证据",
+          "line": 18
+        },
+        {
+          "name": "负责人",
+          "items": "人物；职位；任职开始；任职结束；职责；证据",
+          "line": 19
+        },
+        {
+          "name": "成员",
+          "items": "人物／机构；成员身份；加入时间；退出时间；证据",
+          "line": 20
+        },
+        {
+          "name": "活动与变更",
+          "items": "成立、合并、拆分、制度调整、项目等依时间逐条",
+          "line": 21
+        },
+        {
+          "name": "赞助与收藏",
+          "items": "赞助对象、项目、收藏对象及行动角色；财产所有权与管理权分条",
+          "line": 22
+        },
+        {
+          "name": "评价与研究",
+          "items": "依通用格式",
+          "line": 23
+        }
+      ],
+      "fields": [
+        {
+          "field": "official_name",
+          "desc": "机构正式名称及其语言，不凭中文简称创造新机构。",
+          "line": 251
+        },
+        {
+          "field": "name_zh",
+          "desc": "中文名及真实译名变体，与名称确认记录相对应。",
+          "line": 252
+        },
+        {
+          "field": "institution_type",
+          "desc": "实际组织性质，如大学图书馆；不是根据馆藏对象推断类别。",
+          "line": 253
+        },
+        {
+          "field": "parent_institution",
+          "desc": "上级／隶属机构，有来源时记录组织关系。",
+          "line": 254
+        },
+        {
+          "field": "location",
+          "desc": "对象所在或事件发生地点；分清机构、地址、建筑及历史地名。",
+          "line": 255
+        },
+        {
+          "field": "active_period",
+          "desc": "机构存续、开放或活动时期，说明日期的具体含义。",
+          "line": 256
+        },
+        {
+          "field": "founding_year",
+          "desc": "成立年或已知开放年，不能在两者之间无说明替换。",
+          "line": 257
+        },
+        {
+          "field": "functions",
+          "desc": "实际职责和服务，不只列“重要机构”。",
+          "line": 258
+        },
+        {
+          "field": "collections",
+          "desc": "馆藏或收藏领域；全藏与个例分开。",
+          "line": 259
+        },
+        {
+          "field": "representative_holdings",
+          "desc": "具体馆藏对象及版本、年代、馆藏号。",
+          "line": 260
+        },
+        {
+          "field": "catalogue_identifiers",
+          "desc": "可定位具体实物或记录的馆藏号。",
+          "line": 261
+        },
+        {
+          "field": "publishing_roles",
+          "desc": "机构出版的刊物或出版职责，与所藏出版物不同。",
+          "line": 262
+        },
+        {
+          "field": "access_conditions",
+          "desc": "阅读、预约、申请等访问条件，标注核对日期。",
+          "line": 263
+        },
+        {
+          "field": "digital_access",
+          "desc": "数字资源与访问方式，不以局部数字化推断全部可用。",
+          "line": 264
+        },
+        {
+          "field": "associated_persons",
+          "desc": "相关人物及关系理由；馆藏作者不自动成为机构成员。",
+          "line": 265
+        },
+        {
+          "field": "associated_works",
+          "desc": "有来源的具体作品联系，说明馆藏、参与、表现或使用等关系。",
+          "line": 266
+        },
+        {
+          "field": "preservation_role",
+          "desc": "保存、编目、修复、传播等具体作用。",
+          "line": 267
+        },
+        {
+          "field": "geographic_boundary",
+          "desc": "机构身份与空间地址的区别。",
+          "line": 268
+        },
+        {
+          "field": "academic_significance",
+          "desc": "对具体研究问题的价值，写出原因和证据归属。",
+          "line": 269
+        }
+      ],
+      "field_status": "verbatim",
+      "field_note": "补充条件字段：`associated_publications` 记机构有关出版物；`period_active` 与 `active_period` 对照；地址坐标与组织身份分开，`location_coords` 旧值若实际是城市名，不冒充经纬度。",
+      "info_lead": "核心是组织身份、存续、职能、收藏或生产活动。机构的馆藏年代不是机构成立年代。",
+      "info_lead_line": 245,
+      "sources": [
+        "PNP-KU/按类型/03-机构-institution.md",
+        "知识元分析/INFO-KU/知识元内容与字段详细说明.md"
+      ]
+    },
+    "place": {
+      "zh": "地点及建筑空间",
+      "code": "place",
+      "directory": "04-knowledge/units/places/",
+      "boundary": "地理与建筑空间；不与政治行动主体或内部作品合并",
+      "registered": 328,
+      "groups": [
+        {
+          "name": "名称",
+          "items": "中文地名；英文地名；原语地名；别名；历史名称条目",
+          "line": 15
+        },
+        {
+          "name": "基本信息",
+          "items": "地点性质；地理位置；坐标；必要的空间范围说明",
+          "line": 16
+        },
+        {
+          "name": "分期归属",
+          "items": "时间；行政／政治归属对象；归属层级或性质；证据",
+          "line": 17
+        },
+        {
+          "name": "历史角色",
+          "items": "时间；城市／地区的功能或地位；关联政权／机构；证据",
+          "line": 18
+        },
+        {
+          "name": "空间沿革",
+          "items": "建置、范围变动、功能变化依时间逐条",
+          "line": 19
+        },
+        {
+          "name": "相关活动",
+          "items": "本章事件；活动时间；参与者；具体场所；证据",
+          "line": 20
+        },
+        {
+          "name": "评价与研究",
+          "items": "依通用格式",
+          "line": 21
+        }
+      ],
+      "fields": [
+        {
+          "field": "modern_name",
+          "desc": "现用地名及范围，不覆盖历史名称。",
+          "line": 279
+        },
+        {
+          "field": "historical_names",
+          "desc": "历史称谓及各自年代／范围；不同区域不能当成完全同义词。",
+          "line": 280
+        },
+        {
+          "field": "place_type",
+          "desc": "城市、区域、遗址等地理对象性质。",
+          "line": 281
+        },
+        {
+          "field": "country",
+          "desc": "适用年代的国家归属；跨国或历史变更应说明。",
+          "line": 282
+        },
+        {
+          "field": "coordinates",
+          "desc": "坐标或空间数据定位；区域与线路不强行变成单点。",
+          "line": 283
+        },
+        {
+          "field": "spatial_scope",
+          "desc": "该条采用的地理范围与定义来源。",
+          "line": 284
+        },
+        {
+          "field": "administrative_context",
+          "desc": "行政或统计分类体系及其时期。",
+          "line": 285
+        },
+        {
+          "field": "subregions",
+          "desc": "子区域及划分依据，不将不同体系的分区拼接。",
+          "line": 286
+        },
+        {
+          "field": "historical_context",
+          "desc": "与对象有关的历史环境和使用情境；来源概括与研究分析分清。",
+          "line": 287
+        },
+        {
+          "field": "period_active",
+          "desc": "旧字段：机构可表示存续期；地域应说明它是否仅指研究重点时期。",
+          "line": 288
+        },
+        {
+          "field": "related_events",
+          "desc": "具体相关事件与联系理由，不因同地发生就自动建立强关系。",
+          "line": 289
+        },
+        {
+          "field": "associated_persons",
+          "desc": "相关人物及关系理由；馆藏作者不自动成为机构成员。",
+          "line": 290
+        },
+        {
+          "field": "associated_works",
+          "desc": "有来源的具体作品联系，说明馆藏、参与、表现或使用等关系。",
+          "line": 291
+        },
+        {
+          "field": "data_context",
+          "desc": "地理对象在具体数据、普查或图形中的统计口径。",
+          "line": 292
+        },
+        {
+          "field": "map_boundary",
+          "desc": "历史图示覆盖范围与其他区域定义的差别。",
+          "line": 293
+        },
+        {
+          "field": "academic_significance",
+          "desc": "对具体研究问题的价值，写出原因和证据归属。",
+          "line": 294
+        }
+      ],
+      "field_status": "verbatim",
+      "field_note": "补充条件字段：`location_coords` 原来常混用地名和坐标，须按实际含义拆开；`associated_cases` 保留原联系并对照具体 event/work，不恢复已废弃的 case 类型。地域不因含图书馆或博物馆就变成 institution。",
+      "info_lead": "核心是空间身份、不同年代的范围、行政背景及与研究对象的地域联系。",
+      "info_lead_line": 273,
+      "sources": [
+        "PNP-KU/按类型/04-地点-place.md",
+        "知识元分析/INFO-KU/知识元内容与字段详细说明.md"
+      ]
+    },
+    "work": {
+      "zh": "艺术作品与设计对象",
+      "code": "work",
+      "directory": "04-knowledge/units/works/",
+      "boundary": "独立艺术／设计对象；区分原作、复制、草图、方案及构件",
+      "registered": 537,
+      "groups": [
+        {
+          "name": "题名",
+          "items": "中文题名；英文题名；原题名；别题；题名性质（原题／后拟／描述性暂题）",
+          "line": 15
+        },
+        {
+          "name": "基本信息",
+          "items": "作品类型；媒介；材质；技法；主题／题材；作品描述",
+          "line": 16
+        },
+        {
+          "name": "尺寸",
+          "items": "尺寸项目；数值；单位；测量范围（画面／载体／带框等）；证据，每项分开",
+          "line": 17
+        },
+        {
+          "name": "创作者",
+          "items": "人物／作坊；创作角色；具体部位；参与时期；归属状态；证据",
+          "line": 18
+        },
+        {
+          "name": "委托与赞助",
+          "items": "委托人；赞助人；付款人；委托条件分别记录，角色不互相推定",
+          "line": 19
+        },
+        {
+          "name": "创作过程",
+          "items": "委托时间；创作开始；创作完成；创作地点；草图、方案、修改等按时间成条",
+          "line": 20
+        },
+        {
+          "name": "版本与存世",
+          "items": "原作／复制／草图等版本性质；相关版本引用；完成状态；存世状态及状态日期",
+          "line": 21
+        },
+        {
+          "name": "所有权与流传",
+          "items": "依通用所有权变迁格式，不把中介、借展机构视为所有者",
+          "line": 22
+        },
+        {
+          "name": "保管与存放",
+          "items": "时间；保管机构；实际存放地点；馆藏编号；对象范围；证据",
+          "line": 23
+        },
+        {
+          "name": "评价与研究",
+          "items": "依通用格式",
+          "line": 24
+        }
+      ],
+      "fields": [
+        {
+          "field": "title_original",
+          "desc": "作品／出版物原题名及已知题名变体。",
+          "line": 304
+        },
+        {
+          "field": "aliases",
+          "desc": "已有依据的同一对象异名，不把不同对象混成别名。",
+          "line": 305
+        },
+        {
+          "field": "creator",
+          "desc": "创作人、设计者、绘制者等按职责分列。",
+          "line": 306
+        },
+        {
+          "field": "commissioner",
+          "desc": "委托、批准、资助等职责，避免与创作者混淆。",
+          "line": 307
+        },
+        {
+          "field": "date",
+          "desc": "日期及事件性质，如创作、完成、发射、发表；多实例分别记录。",
+          "line": 308
+        },
+        {
+          "field": "year",
+          "desc": "年份概要；与 date、publication_year 的具体含义保持一致。",
+          "line": 309
+        },
+        {
+          "field": "material_medium",
+          "desc": "材料与媒介，注明适用实例；对应新版 medium。",
+          "line": 310
+        },
+        {
+          "field": "dimensions",
+          "desc": "尺寸、单位及次序，不把局部尺寸推广到整个系列。",
+          "line": 311
+        },
+        {
+          "field": "mass",
+          "desc": "物质量及单位，适用于可核对的实体。",
+          "line": 312
+        },
+        {
+          "field": "format",
+          "desc": "形制、版式或载体组织方式。",
+          "line": 313
+        },
+        {
+          "field": "collection",
+          "desc": "收藏／保存身份；原件、版本、复制品分开。",
+          "line": 314
+        },
+        {
+          "field": "current_location",
+          "desc": "当前所在或已知保存状态，不能冒充实时追踪数据。",
+          "line": 315
+        },
+        {
+          "field": "image_assets",
+          "desc": "真实图像文件／可引用图像链接及版本；没有本地资产时不造路径。",
+          "line": 316
+        },
+        {
+          "field": "visual_features",
+          "desc": "画面构成、图例、符号与布局等可观察特征。",
+          "line": 317
+        },
+        {
+          "field": "encoding",
+          "desc": "数据或信息如何映射为位置、大小、颜色、形状等。",
+          "line": 318
+        },
+        {
+          "field": "depicted_subject",
+          "desc": "图形直接表现的内容，与用途和倡导目标区分。",
+          "line": 319
+        },
+        {
+          "field": "intended_audience",
+          "desc": "预期读者及来源；预期理解与实测理解不同。",
+          "line": 320
+        },
+        {
+          "field": "cultural_context",
+          "desc": "创作、传播和理解所处的文化条件。",
+          "line": 321
+        },
+        {
+          "field": "design_analysis",
+          "desc": "对构图、编码和阅读机制的分析，写明分析归属。",
+          "line": 322
+        },
+        {
+          "field": "academic_significance",
+          "desc": "对具体研究问题的价值，写出原因和证据归属。",
+          "line": 323
+        },
+        {
+          "field": "critiques",
+          "desc": "具名批评或明确标为分析的问题，不把所有批评写成定论。",
+          "line": 324
+        },
+        {
+          "field": "instance_boundary",
+          "desc": "单件、系列、版本、复制品之间的边界。",
+          "line": 325
+        }
+      ],
+      "field_status": "verbatim",
+      "field_note": "补充条件字段：新版 `medium` 与旧 `material_medium` 同义对照；`year` 与 `date` 记录不同粒度时应一致。作品图像如已存在，`image_assets` 应保留路径、图注、版本与来源，不能因新模板没写而移除。",
+      "info_lead": "核心是特定作品的创作者、日期、材料、形制、视觉编码、表现内容及理解方式。",
+      "info_lead_line": 298,
+      "sources": [
+        "PNP-KU/按类型/05-作品-work.md",
+        "知识元分析/INFO-KU/知识元内容与字段详细说明.md"
+      ]
+    },
+    "archive": {
+      "zh": "文献与档案",
+      "code": "archive",
+      "directory": "04-knowledge/units/archives/",
+      "boundary": "档案及学术文献；区分原件、抄本、版本、刊录及转引",
+      "registered": 584,
+      "groups": [
+        {
+          "name": "题名",
+          "items": "中文题名；英文题名；原题名；别题；原题／自拟题性质",
+          "line": 15
+        },
+        {
+          "name": "基本信息",
+          "items": "文献类型；语言；载体；内容摘要；涉及对象或已有实体引用",
+          "line": 16
+        },
+        {
+          "name": "责任者",
+          "items": "作者；编者；译者；抄写者分别成条，注明责任范围与时期",
+          "line": 17
+        },
+        {
+          "name": "通信对象",
+          "items": "发信人；收信人；抄送人等按实际文献分别记录，不套用到非通信文献",
+          "line": 18
+        },
+        {
+          "name": "成文",
+          "items": "成文时间；成文地点；签署时间；寄发时间；寄发地点，按实际情况选用",
+          "line": 19
+        },
+        {
+          "name": "版本",
+          "items": "版本名称／版次；日期；与其他版本的关系；对应文献引用；证据",
+          "line": 20
+        },
+        {
+          "name": "出版",
+          "items": "出版者；出版地；出版年；期刊名；卷；期；页码；DOI／ISBN 等各自独立，限定具体版本",
+          "line": 21
+        },
+        {
+          "name": "保管",
+          "items": "保管机构；馆藏／档案系列；索书号；卷册；叶码／页码；馆藏记录日期",
+          "line": 22
+        },
+        {
+          "name": "刊录与转引",
+          "items": "刊录／引用文献；对应版本；引用位置；全文／节录／转述性质；证据",
+          "line": 23
+        },
+        {
+          "name": "相关研究",
+          "items": "相关研究文献依通用格式；实际阅读版本、范围与核验过程记03",
+          "line": 24
+        }
+      ],
+      "fields": [],
+      "field_status": "missing",
+      "field_note": "",
+      "info_lead": "",
+      "info_lead_line": null,
+      "sources": [
+        "PNP-KU/按类型/06-文献-archive.md"
+      ]
+    },
+    "term": {
+      "zh": "概念与术语",
+      "code": "term",
+      "directory": "04-knowledge/units/terms/",
+      "boundary": "概念、词义和用法；不同于具体实例或一次事件",
+      "registered": 196,
+      "groups": [
+        {
+          "name": "名称",
+          "items": "中文名称；英文名称；原语词形；变体；缩略语",
+          "line": 15
+        },
+        {
+          "name": "基本信息",
+          "items": "定义；适用范围；不适用边界；必要的时代／地域限定",
+          "line": 16
+        },
+        {
+          "name": "释义",
+          "items": "每种有据释义单列：定义者／来源；定义内容；时间；语境；证据",
+          "line": 17
+        },
+        {
+          "name": "历史用法",
+          "items": "时间；使用者；文献／活动语境；具体含义；证据",
+          "line": 18
+        },
+        {
+          "name": "概念辨析",
+          "items": "相关概念；相同点；差别；可否替换及条件；证据",
+          "line": 19
+        },
+        {
+          "name": "来源实例",
+          "items": "来源对象；具体用例；章页／段落；所体现的含义",
+          "line": 20
+        },
+        {
+          "name": "评价与研究",
+          "items": "依通用格式",
+          "line": 21
+        }
+      ],
+      "fields": [
+        {
+          "field": "term_original",
+          "desc": "原文术语，不以文件名替代原文考证。",
+          "line": 370
+        },
+        {
+          "field": "term_original_language",
+          "desc": "原文术语语言。",
+          "line": 371
+        },
+        {
+          "field": "term_zh",
+          "desc": "中文术语及其适用范围，避免过宽译名抹去技术区别。",
+          "line": 372
+        },
+        {
+          "field": "academic_translation_status",
+          "desc": "学术译名的现有状态；与定义的证据状态分开。",
+          "line": 373
+        },
+        {
+          "field": "definition",
+          "desc": "定义和必要特征，不能只用单件例子代替概念。",
+          "line": 374
+        },
+        {
+          "field": "scope_note",
+          "desc": "适用范围、排除项和边界情况。",
+          "line": 375
+        },
+        {
+          "field": "domain",
+          "desc": "专业或应用领域；与库的层级 domain 编码区分。",
+          "line": 376
+        },
+        {
+          "field": "characteristics",
+          "desc": "常见特征；与定义所必需的条件区分。",
+          "line": 377
+        },
+        {
+          "field": "proposed_by",
+          "desc": "有证据的提出者；未确定不等于不存在。",
+          "line": 378
+        },
+        {
+          "field": "proposed_period",
+          "desc": "术语形成或使用时期，不能把最早已见例子当成确定发明年。",
+          "line": 379
+        },
+        {
+          "field": "broader_terms",
+          "desc": "上位概念及分类依据。",
+          "line": 380
+        },
+        {
+          "field": "narrower_terms",
+          "desc": "下位概念；分析性细分与正式建档术语区分。",
+          "line": 381
+        },
+        {
+          "field": "related_terms",
+          "desc": "邻近概念与关联性质。",
+          "line": 382
+        },
+        {
+          "field": "distinctions",
+          "desc": "与容易混淆的概念／对象有何区别。",
+          "line": 383
+        },
+        {
+          "field": "examples",
+          "desc": "有来源的实例；实例特征不全部提升为通用定义。",
+          "line": 384
+        },
+        {
+          "field": "applications",
+          "desc": "使用场景与用途，分清历史使用和可能应用。",
+          "line": 385
+        },
+        {
+          "field": "theoretical_lineage",
+          "desc": "概念历史联系与待证谱系，避免无证据线性继承链。",
+          "line": 386
+        },
+        {
+          "field": "critiques",
+          "desc": "具名批评或明确标为分析的问题，不把所有批评写成定论。",
+          "line": 387
+        },
+        {
+          "field": "historical_context",
+          "desc": "与对象有关的历史环境和使用情境；来源概括与研究分析分清。",
+          "line": 388
+        },
+        {
+          "field": "reading_method",
+          "desc": "实质阅读提示，如先辨单位、边界和图例。",
+          "line": 389
+        },
+        {
+          "field": "source_interpretation",
+          "desc": "来源作者的具体解释及其归属，保留有价值的学术视角。",
+          "line": 390
+        }
+      ],
+      "field_status": "verbatim",
+      "field_note": "补充条件字段：`term_zh_variants / avoid_translations / preferred_translation_note` 保存译名变体、误译和依据。概念沿革、争议、比较与适用边界可以成段撰写，不限于一句 definition。",
+      "info_lead": "核心是概念定义、必要特征、使用范围、沿革、近邻概念和实例。",
+      "info_lead_line": 364,
+      "sources": [
+        "PNP-KU/按类型/07-术语-term.md",
+        "知识元分析/INFO-KU/知识元内容与字段详细说明.md"
+      ]
+    },
+    "procedure": {
+      "zh": "程序、机制与惯例",
+      "code": "procedure",
+      "directory": "04-knowledge/units/procedures/",
+      "boundary": "一般程序、机制或惯例；不从单一个案制造通则",
+      "registered": 40,
+      "groups": [
+        {
+          "name": "名称",
+          "items": "中文名称；英文名称；原语称谓；别名",
+          "line": 15
+        },
+        {
+          "name": "基本信息",
+          "items": "目的；适用条件；适用范围；输入；预期输出，各自独立",
+          "line": 16
+        },
+        {
+          "name": "参与角色",
+          "items": "角色名称；职责；参与环节；证据，不与特定案例人物混写",
+          "line": 17
+        },
+        {
+          "name": "步骤",
+          "items": "顺序；触发条件；行动；执行角色；输入；输出／后续环节；证据，每步一条",
+          "line": 18
+        },
+        {
+          "name": "规则与例外",
+          "items": "规则或条件；适用情境；允许的变体／例外；证据",
+          "line": 19
+        },
+        {
+          "name": "历史变化",
+          "items": "时间；改变的环节／规则；地域或制度语境；证据",
+          "line": 20
+        },
+        {
+          "name": "实施案例",
+          "items": "时间；实际参与者；地点；作品／文献引用；实施过程；实际结果；证据",
+          "line": 21
+        },
+        {
+          "name": "评价与研究",
+          "items": "依通用格式",
+          "line": 22
+        }
+      ],
+      "fields": [
+        {
+          "field": "action_name",
+          "desc": "方法的动作对象及目标，回答要做什么。",
+          "line": 400
+        },
+        {
+          "field": "name_en",
+          "desc": "方法的英文名称，与公共元数据一致。",
+          "line": 401
+        },
+        {
+          "field": "term_zh",
+          "desc": "中文术语及其适用范围，避免过宽译名抹去技术区别。",
+          "line": 402
+        },
+        {
+          "field": "period_developed",
+          "desc": "发展、成熟、流行的时期，分别判断。",
+          "line": 403
+        },
+        {
+          "field": "developed_by",
+          "desc": "实践者、提出者或发展者，只有证据充分才认定唯一发明者。",
+          "line": 404
+        },
+        {
+          "field": "inputs",
+          "desc": "执行方法所需材料、信息或前提。",
+          "line": 405
+        },
+        {
+          "field": "materials_used",
+          "desc": "材料和工具及其适用年代／实例。",
+          "line": 406
+        },
+        {
+          "field": "process_steps",
+          "desc": "有序步骤，写出动作及结果；不将单件图注直接伪造成通用工艺。",
+          "line": 407
+        },
+        {
+          "field": "step_attribution",
+          "desc": "区分历史作者规定的程序与基于来源整理的方法分解。",
+          "line": 408
+        },
+        {
+          "field": "outputs",
+          "desc": "方法产出的实体、数据、图形或其他结果。",
+          "line": 409
+        },
+        {
+          "field": "operating_mechanism",
+          "desc": "输入经操作如何产生结果；这是 procedure 的核心知识。",
+          "line": 410
+        },
+        {
+          "field": "constraints",
+          "desc": "使用条件、局限与参数范围，不编造统一数值。",
+          "line": 411
+        },
+        {
+          "field": "quality_checks",
+          "desc": "与方法本身相关的检查，如试印效果；不是知识库门禁操作。",
+          "line": 412
+        },
+        {
+          "field": "roles",
+          "desc": "设计、制作、出版等参与角色及分工。",
+          "line": 413
+        },
+        {
+          "field": "example_works",
+          "desc": "方法应用的实例作品；作品与方法相区分。",
+          "line": 414
+        },
+        {
+          "field": "predecessor_procedures",
+          "desc": "有证据的前身工艺；只有比较依据时明确为邻近方法比较。",
+          "line": 415
+        },
+        {
+          "field": "successor_procedures",
+          "desc": "有证据的后续／替代工艺，保留地区、时期和用途限定。",
+          "line": 416
+        },
+        {
+          "field": "historical_context",
+          "desc": "与对象有关的历史环境和使用情境；来源概括与研究分析分清。",
+          "line": 417
+        },
+        {
+          "field": "significance",
+          "desc": "方法带来的具体能力及历史作用。",
+          "line": 418
+        }
+      ],
+      "field_status": "verbatim",
+      "field_note": "",
+      "info_lead": "核心是怎样做、为何有效、得到什么、有什么条件和限制。来源支持的工艺细节必须保留。",
+      "info_lead_line": 394,
+      "sources": [
+        "PNP-KU/按类型/08-程序-procedure.md",
+        "知识元分析/INFO-KU/知识元内容与字段详细说明.md"
+      ]
+    },
+    "event": {
+      "zh": "事件",
+      "code": "event",
+      "directory": "04-knowledge/units/events/",
+      "boundary": "一次具体发生及其阶段；区分计划、尝试、取消与实际发生",
+      "registered": 114,
+      "groups": [
+        {
+          "name": "名称",
+          "items": "中文名称；英文名称；原称／别称；题名性质",
+          "line": 15
+        },
+        {
+          "name": "基本信息",
+          "items": "事件性质；开始时间；结束时间；地点；事件描述",
+          "line": 16
+        },
+        {
+          "name": "参与者",
+          "items": "人物／机构／家族；具体角色；参与阶段；证据",
+          "line": 17
+        },
+        {
+          "name": "背景与缘起",
+          "items": "条件；相关先行事件；来源归因。事实背景和因果解释分开",
+          "line": 18
+        },
+        {
+          "name": "经过",
+          "items": "时间；阶段；行动者；行动；地点；直接结果；证据，每项行动成条",
+          "line": 19
+        },
+        {
+          "name": "结果与后续",
+          "items": "实际结果；发生时间；涉及对象；来源解释的后续影响及其判断主体",
+          "line": 20
+        },
+        {
+          "name": "相关对象",
+          "items": "作品；文献；地点；程序等已有实体引用及其与事件的具体联系",
+          "line": 21
+        },
+        {
+          "name": "不同叙述与研究",
+          "items": "各来源叙述的主体和范围；字段保留异文值，裁决理由记03，研究文献依通用格式",
+          "line": 22
+        }
+      ],
+      "fields": [
+        {
+          "field": "event_original",
+          "desc": "原事件名称或明确注明的描述性命名。",
+          "line": 428
+        },
+        {
+          "field": "date_range",
+          "desc": "事件起止、重要阶段及日期精度，不能随意扩展终点。",
+          "line": 429
+        },
+        {
+          "field": "location",
+          "desc": "对象所在或事件发生地点；分清机构、地址、建筑及历史地名。",
+          "line": 430
+        },
+        {
+          "field": "participants",
+          "desc": "参与人、组织、团队与其角色。",
+          "line": 431
+        },
+        {
+          "field": "participant_roles",
+          "desc": "各方做了什么，避免将所有结果归给单一人物。",
+          "line": 432
+        },
+        {
+          "field": "cause",
+          "desc": "来源支持的起因与背景；解释不自动等于因果识别。",
+          "line": 433
+        },
+        {
+          "field": "process",
+          "desc": "按时间或阶段展开实际发生的过程。",
+          "line": 434
+        },
+        {
+          "field": "key_dates",
+          "desc": "关键节点及对应发生项。",
+          "line": 435
+        },
+        {
+          "field": "inputs",
+          "desc": "执行方法所需材料、信息或前提。",
+          "line": 436
+        },
+        {
+          "field": "associated_works",
+          "desc": "有来源的具体作品联系，说明馆藏、参与、表现或使用等关系。",
+          "line": 437
+        },
+        {
+          "field": "associated_publications",
+          "desc": "与事件相关的报告、图书或文献及其角色。",
+          "line": 438
+        },
+        {
+          "field": "outputs",
+          "desc": "方法产出的实体、数据、图形或其他结果。",
+          "line": 439
+        },
+        {
+          "field": "result",
+          "desc": "已知结果和来源评价，区分即时结果与后续影响。",
+          "line": 440
+        },
+        {
+          "field": "outcome_boundary",
+          "desc": "本事件结果与其他地区、时期、行动的区别。",
+          "line": 441
+        },
+        {
+          "field": "source_basis",
+          "desc": "支撑时间、参与、过程、结果的不同证据。",
+          "line": 442
+        },
+        {
+          "field": "causation_boundary",
+          "desc": "时间先后、叙事解释与因果效应之间的证据区别。",
+          "line": 443
+        },
+        {
+          "field": "academic_significance",
+          "desc": "对具体研究问题的价值，写出原因和证据归属。",
+          "line": 444
+        }
+      ],
+      "field_status": "verbatim",
+      "field_note": "",
+      "info_lead": "核心是什么时候、在哪里、由谁、因何、经过什么过程、产生什么结果。不同阶段与因果强度须清楚。",
+      "info_lead_line": 422,
+      "sources": [
+        "PNP-KU/按类型/09-事件-event.md",
+        "知识元分析/INFO-KU/知识元内容与字段详细说明.md"
+      ]
+    }
+  },
+  "info_only_types": {
+    "publication": {
+      "zh": "出版物",
+      "fields": [
+        {
+          "field": "publication_type",
+          "desc": "单书、系列、论文、报告等出版身份。",
+          "line": 335
+        },
+        {
+          "field": "title_original",
+          "desc": "作品／出版物原题名及已知题名变体。",
+          "line": 336
+        },
+        {
+          "field": "author",
+          "desc": "作者或机构责任者，不把主持者一律写成唯一作者。",
+          "line": 337
+        },
+        {
+          "field": "editor",
+          "desc": "编者／主持者的具体职责及证据措辞。",
+          "line": 338
+        },
+        {
+          "field": "publisher",
+          "desc": "出版机构；与编制机关、印刷者分别判断。",
+          "line": 339
+        },
+        {
+          "field": "publication_place",
+          "desc": "出版地，绑定具体版本。",
+          "line": 340
+        },
+        {
+          "field": "publication_year",
+          "desc": "作品出版年份、系列时段及版次差异。",
+          "line": 341
+        },
+        {
+          "field": "edition",
+          "desc": "版次、系列层与单卷层的身份区别。",
+          "line": 342
+        },
+        {
+          "field": "language",
+          "desc": "出版物语言，不等于知识元撰写语言。",
+          "line": 343
+        },
+        {
+          "field": "volume_issue",
+          "desc": "卷、期、年度等著录信息。",
+          "line": 344
+        },
+        {
+          "field": "pages",
+          "desc": "页码／图版数及其单位；系列不强行给单一页数。",
+          "line": 345
+        },
+        {
+          "field": "doi",
+          "desc": "已确认的数字对象标识，区分原版与后来的数字出版版本。",
+          "line": 346
+        },
+        {
+          "field": "isbn",
+          "desc": "对应书籍版本的 ISBN；历史原版与现代重印分开。",
+          "line": 347
+        },
+        {
+          "field": "worldcat",
+          "desc": "对应 OCLC／WorldCat 书目记录，未查到不生成号码。",
+          "line": 348
+        },
+        {
+          "field": "archive_url",
+          "desc": "具体馆藏／数字档案链接；另说明当前访问与历史著录状态。",
+          "line": 349
+        },
+        {
+          "field": "contents",
+          "desc": "内容结构、章节或所含图版，有实质介绍。",
+          "line": 350
+        },
+        {
+          "field": "core_arguments",
+          "desc": "作者明确提出的论点；图集不必强行虚构一个总论点。",
+          "line": 351
+        },
+        {
+          "field": "methodology",
+          "desc": "研究、编制或图形表达方法；说明是作者自述还是读者分析。",
+          "line": 352
+        },
+        {
+          "field": "key_concepts_introduced",
+          "desc": "来源可证明的概念贡献；相关术语不等于首次提出。",
+          "line": 353
+        },
+        {
+          "field": "impact",
+          "desc": "接收、传播与研究影响，保留具名证言及时间。",
+          "line": 354
+        },
+        {
+          "field": "citation_count",
+          "desc": "指定平台、日期和查询口径下的引用数；可选，不能替代学术判断。",
+          "line": 355
+        },
+        {
+          "field": "related_ku",
+          "desc": "出版物涉及的知识元及关系理由，保留可追踪链接。",
+          "line": 356
+        },
+        {
+          "field": "chicago_citation",
+          "desc": "Chicago 引用串；以实际核对到的出版项为限。",
+          "line": 357
+        },
+        {
+          "field": "apa_citation",
+          "desc": "APA 引用串；不凭格式补造缺少的作者或出版机构。",
+          "line": 358
+        },
+        {
+          "field": "bibliographic_boundary",
+          "desc": "系列、卷册、统计年、版年、馆藏覆盖期的区别。",
+          "line": 359
+        },
+        {
+          "field": "chapter_contributor",
+          "desc": "二级文献中具体章节作者的贡献，不充当被研究出版物的作者。",
+          "line": 360
+        }
+      ],
+      "lead": "核心是书目身份与内容：出版责任、版本、论述／图版、方法与接收。书目越完整越好，但不以 ISBN 代替内容。",
+      "lead_line": 329,
+      "field_note": "补充条件字段：`journal` 适用于论文所属期刊，本系列不适用；`year` 对照 `publication_year`；`doi / isbn / worldcat` 只填确有标识。没有标识不妨碍完整介绍出版物内容和影响。",
+      "field_note_line": 362,
+      "source": "知识元分析/INFO-KU/知识元内容与字段详细说明.md"
+    }
+  },
+  "counts": {
+    "pnp_types": 9,
+    "info_types": 8,
+    "common_required": 12,
+    "common_conditional": 30,
+    "common_legacy": 13,
+    "nested_paths": 24,
+    "type_fields_verbatim": 135,
+    "types_without_field_contract": [
+      "family",
+      "archive"
+    ]
+  }
+}

@@ -1,0 +1,53 @@
+# 证据表 · massey-harris
+# 生成：scripts/build_evidence.py（evidence_id / source_id / source_span / original_quote 不要手改）
+# 手填：field =「<字段组>/<项目>」，claim_scope = 五级之一
+# 空 field 或空 claim_scope 视为未登记，check_evidence.py 报 E。
+schema_version: 1
+kind: evidence-table
+ku_id: institutions/massey-harris.md
+ku_type: institution
+doc_id: ch14-canada-australia-nz
+independence_group: book_ch14-canada-australia-nz
+evidence:
+- evidence_id: evd-massey-harris-001
+  field: 题名/中文名
+  source_id: ch14-canada-australia-nz
+  source_span: L45
+  original_quote: 梅西是早期公司之一，它最终成为加拿大最大的农用设备生产商。
+  claim_scope: basic_fact
+  accessed_date: null
+- evidence_id: evd-massey-harris-002
+  field: 创作过程/起步
+  source_id: ch14-canada-australia-nz
+  source_span: L45
+  original_quote: 公司建于1847年，一开始生产的是犁、耙等简单工具，但在购买了两种美国产品的制造权后便得以飞速发展。
+  claim_scope: basic_fact
+  accessed_date: null
+- evidence_id: evd-massey-harris-003
+  field: 创作过程/合并
+  source_id: ch14-canada-australia-nz
+  source_span: L47
+  original_quote: 1891年，梅西公司与其主要竞争对手哈里斯公司合并，建立起梅西-哈里斯公司（Massey-Harris）。
+  claim_scope: basic_fact
+  accessed_date: null
+- evidence_id: evd-massey-harris-004
+  field: 创作过程/收购
+  source_id: ch14-canada-australia-nz
+  source_span: L49
+  original_quote: 1891年年末，在合并数月之后，梅西-哈里斯就收购了帕特森-威斯纳公司(Paterson-Wisner)。
+  claim_scope: basic_fact
+  accessed_date: null
+- evidence_id: evd-massey-harris-005
+  field: 创作过程/全链条
+  source_id: ch14-canada-australia-nz
+  source_span: L49
+  original_quote: 帕特森-威斯纳公司专事播种和耕耘机具，它使得新近扩张的梅西-哈里斯公司掌控了从播种到收获的全部农耕设备的生产。
+  claim_scope: basic_fact
+  accessed_date: null
+- evidence_id: evd-massey-harris-006
+  field: 创作过程/出口
+  source_id: ch14-canada-australia-nz
+  source_span: L51
+  original_quote: 到了1888年，公司在全世界都设有代理，包括南美洲、欧洲、俄罗斯、小亚细亚、南非和澳大利亚。
+  claim_scope: basic_fact
+  accessed_date: null

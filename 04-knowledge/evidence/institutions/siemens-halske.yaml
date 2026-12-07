@@ -1,0 +1,46 @@
+# 证据表 · siemens-halske
+# 生成：scripts/build_evidence.py（evidence_id / source_id / source_span / original_quote 不要手改）
+# 手填：field =「<字段组>/<项目>」，claim_scope = 五级之一
+# 空 field 或空 claim_scope 视为未登记，check_evidence.py 报 E。
+schema_version: 1
+kind: evidence-table
+ku_id: institutions/siemens-halske.md
+ku_type: institution
+doc_id: ch11-exhibitions-europe
+independence_group: book_ch11-exhibitions-europe
+evidence:
+- evidence_id: evd-siemens-halske-001
+  field: 基本信息/领域
+  source_id: ch11-exhibitions-europe
+  source_span: L131
+  original_quote: 德国工业生产率激增的一个原因是几个大型企业的建立，到19时期后期，西门子-哈尔斯 克（Siemens & Halske）公司和克虏伯公司在新兴的电力设备和武器装备领域里建立起了世界性的领导权。
+  claim_scope: basic_fact
+  accessed_date: null
+- evidence_id: evd-siemens-halske-002
+  field: 基本信息/成立年
+  source_id: ch11-exhibitions-europe
+  source_span: L131
+  original_quote: 西门子－哈尔斯克公司成立于1847年，最初是一个电机领域里的小工厂。
+  claim_scope: basic_fact
+  accessed_date: null
+- evidence_id: evd-siemens-halske-003
+  field: 创作过程/发电机
+  source_id: ch11-exhibitions-europe
+  source_span: L131
+  original_quote: 1866年，工程师及创办人之一，维纳·西门子（Werner Siemens, 1816—1892年）发明了发电机，这开启了廉价电力的时代。
+  claim_scope: basic_fact
+  accessed_date: null
+- evidence_id: evd-siemens-halske-004
+  field: 创作过程/电话机
+  source_id: ch11-exhibitions-europe
+  source_span: L131
+  original_quote: 作为批量化生产的早期拥护者，他们能够每天生产多达200部电话机。
+  claim_scope: basic_fact
+  accessed_date: null
+- evidence_id: evd-siemens-halske-005
+  field: 创作过程/电力交通
+  source_id: ch11-exhibitions-europe
+  source_span: L141
+  original_quote: 1881 年，公司建造了第一辆有轨电车，随后在城市电力交通设计方面起到了巨大作用（图 11.06）。
+  claim_scope: basic_fact
+  accessed_date: null

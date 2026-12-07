@@ -1,0 +1,32 @@
+# 证据表 · narkompros
+# 生成：scripts/build_evidence.py（evidence_id / source_id / source_span / original_quote 不要手改）
+# 手填：field =「<字段组>/<项目>」，claim_scope = 五级之一
+# 空 field 或空 claim_scope 视为未登记，check_evidence.py 报 E。
+schema_version: 1
+kind: evidence-table
+ku_id: institutions/narkompros.md
+ku_type: institution
+doc_id: ch20-soviet-union
+independence_group: book_ch20-soviet-union
+evidence:
+- evidence_id: evd-narkompros-001
+  field: 基本信息/性质
+  source_id: ch20-soviet-union
+  source_span: L33
+  original_quote: 到1918年年初，布尔什维克开始设立大 量政府部门，包括人民教育委员会（People's Commissariat of Enlightenment，即教育部）和国民经济最高委员会（VSNKh 或 Vesenkha）。
+  claim_scope: basic_fact
+  accessed_date: null
+- evidence_id: evd-narkompros-002
+  field: 创作过程/下属机构
+  source_id: ch20-soviet-union
+  source_span: L126
+  original_quote: 为了完成广泛的教育任务，委员会设立了艺术部。
+  claim_scope: basic_fact
+  accessed_date: null
+- evidence_id: evd-narkompros-003
+  field: 评价与研究/业绩
+  source_id: ch20-soviet-union
+  source_span: L126
+  original_quote: 它的分部之一负责设计了1200多张革命纪念日海报和组织了近2000场扫盲活动。
+  claim_scope: basic_fact
+  accessed_date: null

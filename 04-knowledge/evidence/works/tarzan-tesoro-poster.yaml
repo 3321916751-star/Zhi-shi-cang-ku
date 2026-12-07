@@ -1,0 +1,32 @@
+# 证据表 · tarzan-tesoro-poster
+# 生成：scripts/build_evidence.py（evidence_id / source_id / source_span / original_quote 不要手改）
+# 手填：field =「<字段组>/<项目>」，claim_scope = 五级之一
+# 空 field 或空 claim_scope 视为未登记，check_evidence.py 报 E。
+schema_version: 1
+kind: evidence-table
+ku_id: works/tarzan-tesoro-poster.md
+ku_type: work
+doc_id: ch29-latin-america-caribbean
+independence_group: book_ch29-latin-america-caribbean
+evidence:
+- evidence_id: evd-tarzan-tesoro-poster-001
+  field: 基本信息/年份
+  source_id: ch29-latin-america-caribbean
+  source_span: L156
+  original_quote: 1942年他为《人猿泰山与神秘宝藏》（Tarzan y el Tesoro Oculto）设计的海报让观众兴奋不已。
+  claim_scope: basic_fact
+  accessed_date: null
+- evidence_id: evd-tarzan-tesoro-poster-002
+  field: 创作过程/风格
+  source_id: ch29-latin-america-caribbean
+  source_span: L156
+  original_quote: 用大胆的颜色，海报以漫画风格绘制，刻画了一位肌肉健硕、在丛林中蹿上跃下的泰山——海报中还结合了跳跃的老虎和一群横冲直撞的大象的形象。
+  claim_scope: basic_fact
+  accessed_date: null
+- evidence_id: evd-tarzan-tesoro-poster-003
+  field: 创作过程/形象
+  source_id: ch29-latin-america-caribbean
+  source_span: L156
+  original_quote: 在其他几个同期制作的海报里，里瓦达拉有意突出主演的视觉形象，就像他在墨西哥电影《昨日之路》（Caminos de Ayer）的海报中对演员豪尔赫·尼格列夫（Jorge Negrete）的头部表现或是像在威廉·惠尔曼（William Wellman）导演的电影《博格斯特》（Beau Geste）里对于加里·库珀（Gary Cooper）的处理那样。
+  claim_scope: basic_fact
+  accessed_date: null

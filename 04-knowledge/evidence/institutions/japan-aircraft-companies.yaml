@@ -1,0 +1,39 @@
+# 证据表 · japan-aircraft-companies
+# 生成：scripts/build_evidence.py（evidence_id / source_id / source_span / original_quote 不要手改）
+# 手填：field =「<字段组>/<项目>」，claim_scope = 五级之一
+# 空 field 或空 claim_scope 视为未登记，check_evidence.py 报 E。
+schema_version: 1
+kind: evidence-table
+ku_id: institutions/japan-aircraft-companies.md
+ku_type: institution
+doc_id: ch36-asia-japan
+independence_group: book_ch36-asia-japan
+evidence:
+- evidence_id: evd-japan-aircraft-companies-001
+  field: 创作过程/两类
+  source_id: ch36-asia-japan
+  source_span: L184
+  original_quote: 一类是已建立的造船业，它们拥有广泛的工程技术、丰富的经验并且在第一次世界大战中受益良多。
+  claim_scope: basic_fact
+  accessed_date: null
+- evidence_id: evd-japan-aircraft-companies-002
+  field: 创作过程/三菱
+  source_id: ch36-asia-japan
+  source_span: L184
+  original_quote: 其中主要的代表就是三菱财阀旗下的重工业企业。
+  claim_scope: basic_fact
+  accessed_date: null
+- evidence_id: evd-japan-aircraft-companies-003
+  field: 创作过程/新公司
+  source_id: ch36-asia-japan
+  source_span: L186
+  original_quote: 起初的时候，爱 知主要生产时钟和留声机，后面受海军委托开始生产水上飞机。
+  claim_scope: basic_fact
+  accessed_date: null
+- evidence_id: evd-japan-aircraft-companies-004
+  field: 创作过程/军方
+  source_id: ch36-asia-japan
+  source_span: L186
+  original_quote: 为了帮助本土公司的发展，日本军队和海军邀请了海外顾问，进口了一些重要的单翼机、双翼机和水上飞机模型并为本土产商购买了一些通用的外国飞机引擎的许可证。
+  claim_scope: basic_fact
+  accessed_date: null

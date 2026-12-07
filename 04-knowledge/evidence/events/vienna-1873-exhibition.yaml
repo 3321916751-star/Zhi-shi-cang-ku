@@ -1,0 +1,39 @@
+# 证据表 · vienna-1873-exhibition
+# 生成：scripts/build_evidence.py（evidence_id / source_id / source_span / original_quote 不要手改）
+# 手填：field =「<字段组>/<项目>」，claim_scope = 五级之一
+# 空 field 或空 claim_scope 视为未登记，check_evidence.py 报 E。
+schema_version: 1
+kind: evidence-table
+ku_id: events/vienna-1873-exhibition.md
+ku_type: event
+doc_id: ch11-exhibitions-europe
+independence_group: book_ch11-exhibitions-europe
+evidence:
+- evidence_id: evd-vienna-1873-exhibition-001
+  field: 创作过程/目的
+  source_id: ch11-exhibitions-europe
+  source_span: L193
+  original_quote: 为了尝试与欧洲更为工业化的国家相竞争，并与亚洲国家建立关系，政府决定1873年 在维也纳举办一次世界博览会。
+  claim_scope: basic_fact
+  accessed_date: null
+- evidence_id: evd-vienna-1873-exhibition-002
+  field: 创作过程/政策背景
+  source_id: ch11-exhibitions-europe
+  source_span: L193
+  original_quote: 1867年建立二元制的一个后果是奥地利选择改变其对外政策，从一个欧洲中心国家转向包含亚洲。
+  claim_scope: basic_fact
+  accessed_date: null
+- evidence_id: evd-vienna-1873-exhibition-003
+  field: 创作过程/场馆
+  source_id: ch11-exhibitions-europe
+  source_span: L193
+  original_quote: 除了工业主场馆之外，还有为机械、美术和农业设立的独立场馆以及很多更小的场馆。
+  claim_scope: basic_fact
+  accessed_date: null
+- evidence_id: evd-vienna-1873-exhibition-004
+  field: 评价与研究/特点
+  source_id: ch11-exhibitions-europe
+  source_span: L193
+  original_quote: 在1873年的展览上，特别值得注意的是有来自近东和中东地区的国家，以及亚洲国家的广泛参与。
+  claim_scope: basic_fact
+  accessed_date: null

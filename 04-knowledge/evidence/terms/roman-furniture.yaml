@@ -1,0 +1,39 @@
+# 证据表 · roman-furniture
+# 生成：scripts/build_evidence.py（evidence_id / source_id / source_span / original_quote 不要手改）
+# 手填：field =「<字段组>/<项目>」，claim_scope = 五级之一
+# 空 field 或空 claim_scope 视为未登记，check_evidence.py 报 E。
+schema_version: 1
+kind: evidence-table
+ku_id: terms/roman-furniture.md
+ku_type: term
+doc_id: ch03-classical-byzantine
+independence_group: book_ch03-classical-byzantine
+evidence:
+- evidence_id: evd-roman-furniture-001
+  field: 基本信息/总体判断
+  source_id: ch03-classical-byzantine
+  source_span: L101
+  original_quote: 罗马人也未能进一步发展出比肩希腊独特家具的美学，如克里斯莫斯椅那样优雅的家具。
+  claim_scope: interpretive_claim
+  accessed_date: null
+- evidence_id: evd-roman-furniture-002
+  field: 释义/原因
+  source_id: ch03-classical-byzantine
+  source_span: L101
+  original_quote: 由于缺乏希腊人追求事物本质的强烈哲学使命感，罗马人更倾向于在家具中添加浮华的装饰。
+  claim_scope: interpretive_claim
+  accessed_date: null
+- evidence_id: evd-roman-furniture-003
+  field: 来源实例/富人长沙发
+  source_id: ch03-classical-byzantine
+  source_span: L101
+  original_quote: 在家具领域，为富人设计的长沙发采用青铜雕刻装饰，尖顶上的装饰图案为动物头部或者美娜德与萨提尔（maenads and satyrs）的半身像，这种风格在1500年前就预示着18世纪 下半叶洛可可建筑装饰艺术风格的盛行。
+  claim_scope: basic_fact
+  accessed_date: null
+- evidence_id: evd-roman-furniture-004
+  field: 来源实例/克尔利斯椅（sella curulis）
+  source_id: ch03-classical-byzantine
+  source_span: L101
+  original_quote: 除此之外，还有一些数量较少的公务家具，如地方法官使用的克尔利斯椅（sella curulis），这种X型折叠椅类似于埃及人和希腊人此前的设计。
+  claim_scope: basic_fact
+  accessed_date: null

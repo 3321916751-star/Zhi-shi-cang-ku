@@ -1,0 +1,39 @@
+# 证据表 · journal-of-design-manufactures
+# 生成：scripts/build_evidence.py（evidence_id / source_id / source_span / original_quote 不要手改）
+# 手填：field =「<字段组>/<项目>」，claim_scope = 五级之一
+# 空 field 或空 claim_scope 视为未登记，check_evidence.py 报 E。
+schema_version: 1
+kind: evidence-table
+ku_id: publications/journal-of-design-manufactures.md
+ku_type: publication
+doc_id: ch09-exhibitions-britain
+independence_group: book_ch09-exhibitions-britain
+evidence:
+- evidence_id: evd-journal-of-design-manufactures-001
+  field: 创作过程/创办
+  source_id: ch09-exhibitions-britain
+  source_span: L69
+  original_quote: 作为一种引发关于设计理念和设计质量新讨论的方式，他在1849年创办了一份设计杂志《设计与制造学报》（Journal of Design and Manufactures）。
+  claim_scope: basic_fact
+  accessed_date: null
+- evidence_id: evd-journal-of-design-manufactures-002
+  field: 创作过程/主编
+  source_id: ch09-exhibitions-britain
+  source_span: L69
+  original_quote: 艺术家理查德·瑞德格瑞福作为杂志主编，在其有力领导下，杂志发行了三年，在此期间倡导了一种美学，目的是扭转当时英国大多数产品呈现出的历史折中主义以及视觉夸张混乱的状态。
+  claim_scope: basic_fact
+  accessed_date: null
+- evidence_id: evd-journal-of-design-manufactures-003
+  field: 评价与研究/意义
+  source_id: ch09-exhibitions-britain
+  source_span: L69
+  original_quote: 《设计与制造学报》实际上是一份艺术评论期刊，普金和约翰·拉斯金等作者为英国刚刚萌芽的设计评论传统做出了贡献。
+  claim_scope: interpretive_claim
+  accessed_date: null
+- evidence_id: evd-journal-of-design-manufactures-004
+  field: 创作过程/主张
+  source_id: ch09-exhibitions-britain
+  source_span: L71
+  original_quote: 这份杂志关注的核心是装饰品方面的问题，作者们表示装饰的重要性应当排在仅次于被装饰对象的地位。
+  claim_scope: source_claim
+  accessed_date: null

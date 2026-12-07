@@ -1,0 +1,39 @@
+# 证据表 · australian-car-names
+# 生成：scripts/build_evidence.py（evidence_id / source_id / source_span / original_quote 不要手改）
+# 手填：field =「<字段组>/<项目>」，claim_scope = 五级之一
+# 空 field 或空 claim_scope 视为未登记，check_evidence.py 报 E。
+schema_version: 1
+kind: evidence-table
+ku_id: terms/australian-car-names.md
+ku_type: term
+doc_id: ch31-commonwealth
+independence_group: book_ch31-commonwealth
+evidence:
+- evidence_id: evd-australian-car-names-001
+  field: 创作过程/民族
+  source_id: ch31-commonwealth
+  source_span: L323
+  original_quote: 杰克逊还指出，许多澳大利亚汽车的名字都充满了民族自豪感，如澳大利斯（Australis）、澳斯崔尔（Austral）、澳大利亚六区（Australian Six）、澳斯汽车（Auscar）和南十字（Southern Cross）。
+  claim_scope: basic_fact
+  accessed_date: null
+- evidence_id: evd-australian-car-names-002
+  field: 创作过程/内陆
+  source_id: ch31-commonwealth
+  source_span: L323
+  original_quote: 一些名字是从澳大利亚内陆生活中获取的灵感，例如剪羊毛者（Shearer）、袋鼠（Roo）和犍（Bullock）。
+  claim_scope: basic_fact
+  accessed_date: null
+- evidence_id: evd-australian-car-names-003
+  field: 创作过程/南十字
+  source_id: ch31-commonwealth
+  source_span: L323
+  original_quote: 南十字的原型车是由两位飞行员——查尔斯·金斯福德·史密斯爵士（Sir Charles Kingford Smith, 1897—1935）与吉姆·马克斯（Jim Marks，生卒不详）和马克斯的父亲一同设计的。
+  claim_scope: basic_fact
+  accessed_date: null
+- evidence_id: evd-australian-car-names-004
+  field: 创作过程/流线
+  source_id: ch31-commonwealth
+  source_span: L323
+  original_quote: 他们在该车上运用了流线型的设计，甚至比世界第一款流线型车，诞生于1934年的克莱斯勒气流车（Chrysler Airfow）还要早几年。
+  claim_scope: basic_fact
+  accessed_date: null

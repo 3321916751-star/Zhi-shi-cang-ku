@@ -1,0 +1,39 @@
+# 证据表 · black-press-cartoonists
+# 生成：scripts/build_evidence.py（evidence_id / source_id / source_span / original_quote 不要手改）
+# 手填：field =「<字段组>/<项目>」，claim_scope = 五级之一
+# 空 field 或空 claim_scope 视为未登记，check_evidence.py 报 E。
+schema_version: 1
+kind: evidence-table
+ku_id: persons/black-press-cartoonists.md
+ku_type: person
+doc_id: ch28-united-states
+independence_group: book_ch28-united-states
+evidence:
+- evidence_id: evd-black-press-cartoonists-001
+  field: 创作过程/出路
+  source_id: ch28-united-states
+  source_span: L939
+  original_quote: 相反，黑人艺术家的主要出路是黑人报纸，也被贬义地称为“种族报纸”，许多艺术家为它们设计版式或绘制漫画。
+  claim_scope: basic_fact
+  accessed_date: null
+- evidence_id: evd-black-press-cartoonists-002
+  field: 创作过程/卫报
+  source_id: ch28-united-states
+  source_span: L939
+  original_quote: 最老的黑人报纸是创办于1905年的《芝加哥卫报》，到第一次世界大战时已经成为美国最大的黑人周刊。
+  claim_scope: basic_fact
+  accessed_date: null
+- evidence_id: evd-black-press-cartoonists-003
+  field: 创作过程/漫画
+  source_id: ch28-united-states
+  source_span: L939
+  original_quote: 《卫报》的其他漫画家还有二战后加入《卫报》的切斯特·考莫多尔（Chester Commodore, 1914—2004）；从《匹兹堡信报》开始漫画师的职业生涯的杰基·奥姆斯（Jackie Ormes, 1911—1985），他为《卫报》绘制的四格卡通Patty-Jo'n'Ginger战后非常成功。
+  claim_scope: basic_fact
+  accessed_date: null
+- evidence_id: evd-black-press-cartoonists-004
+  field: 创作过程/漫画
+  source_id: ch28-united-states
+  source_span: L939
+  original_quote: 幽默是哈林顿表达对种族歧视的仇恨的方式，他将它体现在他著名的角色“波特丝”（Bootsie）身上。
+  claim_scope: basic_fact
+  accessed_date: null

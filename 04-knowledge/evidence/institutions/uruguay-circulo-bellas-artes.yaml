@@ -1,0 +1,46 @@
+# 证据表 · uruguay-circulo-bellas-artes
+# 生成：scripts/build_evidence.py（evidence_id / source_id / source_span / original_quote 不要手改）
+# 手填：field =「<字段组>/<项目>」，claim_scope = 五级之一
+# 空 field 或空 claim_scope 视为未登记，check_evidence.py 报 E。
+schema_version: 1
+kind: evidence-table
+ku_id: institutions/uruguay-circulo-bellas-artes.md
+ku_type: institution
+doc_id: ch30-latin-america-south
+independence_group: book_ch30-latin-america-south
+evidence:
+- evidence_id: evd-uruguay-circulo-bellas-artes-001
+  field: 创作过程/成立
+  source_id: ch30-latin-america-south
+  source_span: L450
+  original_quote: 1905年，巴特列·奥多涅斯任职两年后，一群商人、知识分子和艺术家在蒙得维的亚举行会议，成立了“美术圈”（Circulo de Bellas Artes）。
+  claim_scope: basic_fact
+  accessed_date: null
+- evidence_id: evd-uruguay-circulo-bellas-artes-002
+  field: 创作过程/培训
+  source_id: ch30-latin-america-south
+  source_span: L450
+  original_quote: 该团体对画家和雕塑家的教育兴致勃勃，但也提供工业艺术和平面艺术的培训。
+  claim_scope: basic_fact
+  accessed_date: null
+- evidence_id: evd-uruguay-circulo-bellas-artes-003
+  field: 创作过程/理念
+  source_id: ch30-latin-america-south
+  source_span: L450
+  original_quote: 他们认为，工业艺术是国家经济发展的重点，为此新学校中建立了石膏作业、铁工、木工、建筑装饰物的工作室。
+  claim_scope: basic_fact
+  accessed_date: null
+- evidence_id: evd-uruguay-circulo-bellas-artes-004
+  field: 创作过程/广告
+  source_id: ch30-latin-america-south
+  source_span: L450
+  original_quote: 学生还可以学习平面艺术，为从事广告工作做准备。
+  claim_scope: basic_fact
+  accessed_date: null
+- evidence_id: evd-uruguay-circulo-bellas-artes-005
+  field: 创作过程/校长
+  source_id: ch30-latin-america-south
+  source_span: L450
+  original_quote: 画家卡洛斯·玛丽亚·埃雷拉（Carlos María Herrera, 1875—1914）作为第一任校长，将自己生命的最后9年奉献给了这所学校。
+  claim_scope: basic_fact
+  accessed_date: null

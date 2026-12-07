@@ -1,0 +1,25 @@
+# 证据表 · iliad-layout-prieto
+# 生成：scripts/build_evidence.py（evidence_id / source_id / source_span / original_quote 不要手改）
+# 手填：field =「<字段组>/<项目>」，claim_scope = 五级之一
+# 空 field 或空 claim_scope 视为未登记，check_evidence.py 报 E。
+schema_version: 1
+kind: evidence-table
+ku_id: works/iliad-layout-prieto.md
+ku_type: work
+doc_id: ch29-latin-america-caribbean
+independence_group: book_ch29-latin-america-caribbean
+evidence:
+- evidence_id: evd-iliad-layout-prieto-001
+  field: 创作过程/版面
+  source_id: ch29-latin-america-caribbean
+  source_span: L368
+  original_quote: 例如，为荷马的《伊利亚特》（Iliad）设计的页面布局采用了宽边缘 设计、精致的首字母，以及与马努蒂尔乌斯·奥尔德斯（Aldus Manutius）出版的书类似，用精细线条勾勒的插图。
+  claim_scope: basic_fact
+  accessed_date: null
+- evidence_id: evd-iliad-layout-prieto-002
+  field: 创作过程/影响
+  source_id: ch29-latin-america-caribbean
+  source_span: L368
+  original_quote: 威廉·莫里斯的凯尔姆斯科特出版社（The Kelmscott Press）出版的书籍也对其产生了影响，莫里斯对于书籍各个部分，如印刷、插图、排版和装订的关注，都可以在这批书中找到例证。
+  claim_scope: basic_fact
+  accessed_date: null

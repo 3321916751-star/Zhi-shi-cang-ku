@@ -1,0 +1,33 @@
+# 证据表 · faulkner-pattern-tiles
+# 生成：scripts/build_evidence.py（evidence_id / source_id / source_span / original_quote 不要手改）
+# 手填：field =「<字段组>/<项目>」，claim_scope = 五级之一
+# 空 field 或空 claim_scope 视为未登记，check_evidence.py 报 E。
+schema_version: 1
+kind: evidence-table
+ku_id: works/faulkner-pattern-tiles.md
+ku_type: work
+doc_id: ch10-arts-crafts
+independence_group: book_ch10-arts-crafts
+evidence:
+- evidence_id: evd-faulkner-pattern-tiles-001
+  field: 基本信息/设计者
+  source_id: ch10-arts-crafts
+  source_span: L59
+  original_quote: 商行的设计师大部分为男性，很少的几个女性也与男性合伙人或设计师有着亲缘关系，包括专门从事于绘画瓷砖的——爱德华的妻子乔治亚娜·伯恩-琼斯（Georgiana Burne-Jones, 1840—1920年）以及莫里斯的合伙人查尔斯·福克纳（Charles Faulkner, 1833—1892年）的妹妹露西（Lucy, 1839—1910年）和凯特·福克纳（Kate
+    Faulkner, 1841—1898年）。
+  claim_scope: basic_fact
+  accessed_date: null
+- evidence_id: evd-faulkner-pattern-tiles-002
+  field: 创作过程/露西
+  source_id: ch10-arts-crafts
+  source_span: L61
+  original_quote: Faulkner）擅长于在家庭或教会室内创造叙事性场景的人物形象瓷砖，而凯特·福克纳则设计了大量图案瓷砖，它们可以作为一种装饰设计重复运用于房间里，或者组合后融入到家具中。
+  claim_scope: basic_fact
+  accessed_date: null
+- evidence_id: evd-faulkner-pattern-tiles-003
+  field: 创作过程/牡丹图案
+  source_id: ch10-arts-crafts
+  source_span: L61
+  original_quote: 这些图案中有一种牡丹图案，它有着弯曲的茎和轻淡描绘的花朵，它不像日本影响下的设计那么轻快，但比莫里斯繁缛重复的图案要明快得多（图10.02）。
+  claim_scope: source_claim
+  accessed_date: null

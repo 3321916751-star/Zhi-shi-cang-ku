@@ -1,0 +1,25 @@
+# 证据表 · la-raza-cosmica
+# 生成：scripts/build_evidence.py（evidence_id / source_id / source_span / original_quote 不要手改）
+# 手填：field =「<字段组>/<项目>」，claim_scope = 五级之一
+# 空 field 或空 claim_scope 视为未登记，check_evidence.py 报 E。
+schema_version: 1
+kind: evidence-table
+ku_id: publications/la-raza-cosmica.md
+ku_type: publication
+doc_id: ch29-latin-america-caribbean
+independence_group: book_ch29-latin-america-caribbean
+evidence:
+- evidence_id: evd-la-raza-cosmica-001
+  field: 创作过程/出版
+  source_id: ch29-latin-america-caribbean
+  source_span: L192
+  original_quote: 在1925年出版的著作《宇宙种族》（La Raza Cósmica）中，瓦斯康塞洛斯写道，当他不再担任教育部长时，美洲人民会成为伊比利亚美洲（Ibero-American）的熔炉。
+  claim_scope: basic_fact
+  accessed_date: null
+- evidence_id: evd-la-raza-cosmica-002
+  field: 创作过程/观点
+  source_id: ch29-latin-america-caribbean
+  source_span: L192
+  original_quote: 他认为，人们的种族混合可能会成为充满活力的新文明的源泉。
+  claim_scope: basic_fact
+  accessed_date: null

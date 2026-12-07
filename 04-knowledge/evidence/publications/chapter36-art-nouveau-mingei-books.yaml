@@ -1,0 +1,32 @@
+# 证据表 · chapter36-art-nouveau-mingei-books
+# 生成：scripts/build_evidence.py（evidence_id / source_id / source_span / original_quote 不要手改）
+# 手填：field =「<字段组>/<项目>」，claim_scope = 五级之一
+# 空 field 或空 claim_scope 视为未登记，check_evidence.py 报 E。
+schema_version: 1
+kind: evidence-table
+ku_id: publications/chapter36-art-nouveau-mingei-books.md
+ku_type: publication
+doc_id: ch36-asia-japan
+independence_group: book_ch36-asia-japan
+evidence:
+- evidence_id: evd-chapter36-art-nouveau-mingei-books-001
+  field: 创作过程/新艺术
+  source_id: ch36-asia-japan
+  source_span: L581
+  original_quote: 'Art Nouveau in Japan 1900—1923: e New Age of Crafts and Design. Tokyo: e National Museum of Modern Art, 2005.'
+  claim_scope: basic_fact
+  accessed_date: null
+- evidence_id: evd-chapter36-art-nouveau-mingei-books-002
+  field: 创作过程/政治
+  source_id: ch36-asia-japan
+  source_span: L587
+  original_quote: 'Brandt, Kim. Kingdom of Beauty: Mingei and the Politics of Folk Art in Imperial Japan. Durham and London: Duke University Press, 2007.'
+  claim_scope: basic_fact
+  accessed_date: null
+- evidence_id: evd-chapter36-art-nouveau-mingei-books-003
+  field: 创作过程/理论
+  source_id: ch36-asia-japan
+  source_span: L690
+  original_quote: 'Kikuchi, Yuko. Japanese Modernisation and Mingei eory: Cultural Nationalism and Oriental Orientalism. London and New York: Routledge Curzon, 2004.'
+  claim_scope: basic_fact
+  accessed_date: null

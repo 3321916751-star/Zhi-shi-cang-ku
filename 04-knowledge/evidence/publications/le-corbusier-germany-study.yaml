@@ -1,0 +1,39 @@
+# 证据表 · le-corbusier-germany-study
+# 生成：scripts/build_evidence.py（evidence_id / source_id / source_span / original_quote 不要手改）
+# 手填：field =「<字段组>/<项目>」，claim_scope = 五级之一
+# 空 field 或空 claim_scope 视为未登记，check_evidence.py 报 E。
+schema_version: 1
+kind: evidence-table
+ku_id: publications/le-corbusier-germany-study.md
+ku_type: publication
+doc_id: ch17-modern-design
+independence_group: book_ch17-modern-design
+evidence:
+- evidence_id: evd-le-corbusier-germany-study-001
+  field: 题名/中文名
+  source_id: ch17-modern-design
+  source_span: L380
+  original_quote: 而以瑞士建筑学家查尔斯·让妮雷（Charles Jeanneret）又名勒·柯布西耶为代表，却在法国积极介绍现代建筑和设计原则。
+  claim_scope: basic_fact
+  accessed_date: null
+- evidence_id: evd-le-corbusier-germany-study-002
+  field: 基本信息/出版
+  source_id: ch17-modern-design
+  source_span: L380
+  original_quote: 与那些对德国风格和艺术组织保持怀疑的批判家相比，勒·柯布西耶在1912年出版了一本名为《德国的装饰艺术运动》（Étude sur le Mouvement d'Art Décoratif en Allemagne）的书，在书中他写道法国装饰艺术的现状基本就是“不管格拉塞，不管拉斯金，不管莫里斯”，并且称赞那些他在德国观察到的实用艺术的新方向。
+  claim_scope: basic_fact
+  accessed_date: null
+- evidence_id: evd-le-corbusier-germany-study-003
+  field: 创作过程/批评
+  source_id: ch17-modern-design
+  source_span: L380
+  original_quote: 通过比较，他表达出法国所处的那种毫无亮点，无可展示的尴尬境地。
+  claim_scope: basic_fact
+  accessed_date: null
+- evidence_id: evd-le-corbusier-germany-study-004
+  field: 创作过程/实践
+  source_id: ch17-modern-design
+  source_span: L380
+  original_quote: 在巴黎，他进行建筑实践并建了工作室生产现代家具，后又将法国的建筑和设计进一步推向了那层障壁，也许文化的彻底交流与发展就在不远。
+  claim_scope: basic_fact
+  accessed_date: null

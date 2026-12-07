@@ -1,0 +1,25 @@
+# 证据表 · swadeshi-strategies
+# 生成：scripts/build_evidence.py（evidence_id / source_id / source_span / original_quote 不要手改）
+# 手填：field =「<字段组>/<项目>」，claim_scope = 五级之一
+# 空 field 或空 claim_scope 视为未登记，check_evidence.py 报 E。
+schema_version: 1
+kind: evidence-table
+ku_id: events/swadeshi-strategies.md
+ku_type: event
+doc_id: ch34-asia-india-burma
+independence_group: book_ch34-asia-india-burma
+evidence:
+- evidence_id: evd-swadeshi-strategies-001
+  field: 创作过程/两条路径
+  source_id: ch34-asia-india-burma
+  source_span: L47
+  original_quote: “抵制英国货运动”并非仅有一条策略，它的部分想法是开始新工业，另一些则是倾向于强化本土手工艺人。
+  claim_scope: basic_fact
+  accessed_date: null
+- evidence_id: evd-swadeshi-strategies-002
+  field: 创作过程/推广
+  source_id: ch34-asia-india-burma
+  source_span: L47
+  original_quote: 自19世纪90年代开始，人们通过参加展览及开设类似于英国货商场的商店来推广国产货，英国货商场建立于1891年，一年之后，印度商店也随之成立，到了1905年分区之后，加尔各答的“抵制英国货运动”商店数量已大大增加。
+  claim_scope: basic_fact
+  accessed_date: null

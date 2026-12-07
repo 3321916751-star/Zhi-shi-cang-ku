@@ -1,0 +1,25 @@
+# 证据表 · mckay-massey-harris
+# 生成：scripts/build_evidence.py（evidence_id / source_id / source_span / original_quote 不要手改）
+# 手填：field =「<字段组>/<项目>」，claim_scope = 五级之一
+# 空 field 或空 claim_scope 视为未登记，check_evidence.py 报 E。
+schema_version: 1
+kind: evidence-table
+ku_id: institutions/mckay-massey-harris.md
+ku_type: institution
+doc_id: ch31-commonwealth
+independence_group: book_ch31-commonwealth
+evidence:
+- evidence_id: evd-mckay-massey-harris-001
+  field: 创作过程/供应商
+  source_id: ch31-commonwealth
+  source_span: L302
+  original_quote: 麦克凯成为澳大利亚最大的农场设备供应商，向客户提供维修服务和其他形式的服务。
+  claim_scope: basic_fact
+  accessed_date: null
+- evidence_id: evd-mckay-massey-harris-002
+  field: 创作过程/合并
+  source_id: ch31-commonwealth
+  source_span: L302
+  original_quote: 1930年，该公司与加拿大马西-哈里斯公司（Canadian firm Massey-Harris）合并成为麦凯-马西-哈里斯公司（McKay-Massey-Harris），为澳大利亚带来了一系列新型的拖拉机，也使这家才成立不久的年轻公司成为世界上最大的农场设备供应商之一。
+  claim_scope: basic_fact
+  accessed_date: null

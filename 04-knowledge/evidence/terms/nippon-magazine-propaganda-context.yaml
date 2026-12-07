@@ -1,0 +1,32 @@
+# 证据表 · nippon-magazine-propaganda-context
+# 生成：scripts/build_evidence.py（evidence_id / source_id / source_span / original_quote 不要手改）
+# 手填：field =「<字段组>/<项目>」，claim_scope = 五级之一
+# 空 field 或空 claim_scope 视为未登记，check_evidence.py 报 E。
+schema_version: 1
+kind: evidence-table
+ku_id: terms/nippon-magazine-propaganda-context.md
+ku_type: term
+doc_id: ch36-asia-japan
+independence_group: book_ch36-asia-japan
+evidence:
+- evidence_id: evd-nippon-magazine-propaganda-context-001
+  field: 创作过程/背景
+  source_id: ch36-asia-japan
+  source_span: L435
+  original_quote: 1934年，当杂志《日本》第一次进入人们的视野，日本已经占领了中国东北，并建立了满洲国傀儡政权。
+  claim_scope: basic_fact
+  accessed_date: null
+- evidence_id: evd-nippon-magazine-propaganda-context-002
+  field: 创作过程/宣传
+  source_id: ch36-asia-japan
+  source_span: L435
+  original_quote: 此时的日本已经处于军事备战状态，而《日本》杂志的内容仍深深地扎根于日本的宣传项目中。
+  claim_scope: basic_fact
+  accessed_date: null
+- evidence_id: evd-nippon-magazine-propaganda-context-003
+  field: 创作过程/技术
+  source_id: ch36-asia-japan
+  source_span: L435
+  original_quote: 然而，为了更好地呈现杂志的内容，名取之助与其员工开始采用更加新颖时髦的技术，广泛运用新颖的排版和蒙太奇摄影方式。
+  claim_scope: basic_fact
+  accessed_date: null

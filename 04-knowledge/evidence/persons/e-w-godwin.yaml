@@ -1,0 +1,46 @@
+# 证据表 · e-w-godwin
+# 生成：scripts/build_evidence.py（evidence_id / source_id / source_span / original_quote 不要手改）
+# 手填：field =「<字段组>/<项目>」，claim_scope = 五级之一
+# 空 field 或空 claim_scope 视为未登记，check_evidence.py 报 E。
+schema_version: 1
+kind: evidence-table
+ku_id: persons/e-w-godwin.md
+ku_type: person
+doc_id: ch10-arts-crafts
+independence_group: book_ch10-arts-crafts
+evidence:
+- evidence_id: evd-e-w-godwin-001
+  field: 创作过程/美学立场
+  source_id: ch10-arts-crafts
+  source_span: L162
+  original_quote: 艺术运动设计师并没有接受拉斯金和莫里斯的道德价值和社会理想。
+  claim_scope: source_claim
+  accessed_date: null
+- evidence_id: evd-e-w-godwin-002
+  field: 创作过程/美学立场
+  source_id: ch10-arts-crafts
+  source_span: L162
+  original_quote: 戈德温（E. W. Godwin, 1833—1886年）是最为欣赏日本美学的人，尽管相对于别致的表象而言，如樱花、身着和服的女人，或者宁静的园林，他对比较抽象地运用的空间和比例更感兴趣。
+  claim_scope: source_claim
+  accessed_date: null
+- evidence_id: evd-e-w-godwin-003
+  field: 创作过程/作品
+  source_id: ch10-arts-crafts
+  source_span: L162
+  original_quote: 戈德温1867年的自助餐桌最早是设计出来给他自己用的，后来由英国家具制造商威廉·瓦特（William Watt）投入批量化生产，这件家具典型体现了他对日本美学情感的运用（图10.06）。
+  claim_scope: basic_fact
+  accessed_date: null
+- evidence_id: evd-e-w-godwin-004
+  field: 评价与研究/风格
+  source_id: ch10-arts-crafts
+  source_span: L162
+  original_quote: 实与虚的平衡赋予了餐桌以一种轻灵，塑造出了戈德温为瓦特所设计的盎格鲁－日本（Anglo-Japanese）客厅系列家具的风格特征。
+  claim_scope: source_claim
+  accessed_date: null
+- evidence_id: evd-e-w-godwin-005
+  field: 创作过程/合作
+  source_id: ch10-arts-crafts
+  source_span: L172
+  original_quote: 戈德温对日本的痴迷被他的朋友，美国侨民、画家麦克尼尔·惠斯勒（McNeill Whistler, 1834—1903年）所分享，戈德温1878年给他设计了一处被称为“白屋”（White House）的住所。
+  claim_scope: basic_fact
+  accessed_date: null

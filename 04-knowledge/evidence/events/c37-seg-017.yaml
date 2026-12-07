@@ -1,0 +1,32 @@
+# 证据表 · c37-seg-017
+# 生成：scripts/build_evidence.py（evidence_id / source_id / source_span / original_quote 不要手改）
+# 手填：field =「<字段组>/<项目>」，claim_scope = 五级之一
+# 空 field 或空 claim_scope 视为未登记，check_evidence.py 报 E。
+schema_version: 1
+kind: evidence-table
+ku_id: events/c37-seg-017.md
+ku_type: event
+doc_id: ch37-second-world-war
+independence_group: book_ch37-second-world-war
+evidence:
+- evidence_id: evd-c37-seg-017-001
+  field: 创作过程/要点1
+  source_id: ch37-second-world-war
+  source_span: L47
+  original_quote: 德国最大的军用飞机制造有商容克飞机汽车制造厂（Junkers Flugzeug und Motorenwerke）、多纳飞机制造厂（Dorner Flugzeugwerke）、海因凯尔飞机制造公司（Heinkel Flugzeugwerke）、赫舍尔子母公司（Henschel & Sohn），以及梅塞施密特公司（Messerschmitt AG）等。
+  claim_scope: basic_fact
+  accessed_date: null
+- evidence_id: evd-c37-seg-017-002
+  field: 创作过程/要点2
+  source_id: ch37-second-world-war
+  source_span: L47
+  original_quote: 梅塞施密特公司是以其首席飞机设计师威利·梅塞施密特（Willy Messerschmitt, 1898—1978）的名字命名的。
+  claim_scope: basic_fact
+  accessed_date: null
+- evidence_id: evd-c37-seg-017-003
+  field: 创作过程/要点3
+  source_id: ch37-second-world-war
+  source_span: L47
+  original_quote: 在1943年，德国的飞机产量下降到了对 手的百分之二十，一些历史学家预言，德国已经从一个军备大国没落成了一个技术手段匮乏而无法支撑战争的国家。
+  claim_scope: basic_fact
+  accessed_date: null

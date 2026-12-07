@@ -1,0 +1,26 @@
+# 证据表 · shanghai-graphic-design-bibliography
+# 生成：scripts/build_evidence.py（evidence_id / source_id / source_span / original_quote 不要手改）
+# 手填：field =「<字段组>/<项目>」，claim_scope = 五级之一
+# 空 field 或空 claim_scope 视为未登记，check_evidence.py 报 E。
+schema_version: 1
+kind: evidence-table
+ku_id: publications/shanghai-graphic-design-bibliography.md
+ku_type: publication
+doc_id: ch35-asia-china-siam
+independence_group: book_ch35-asia-china-siam
+evidence:
+- evidence_id: evd-shanghai-graphic-design-bibliography-001
+  field: 创作过程/梁庄爱伦
+  source_id: ch35-asia-china-siam
+  source_span: L378
+  original_quote: '在平面设计中，梁庄爱伦撰写了有关于月份牌的专业著作《兜售幸福：上海20世纪初的月份牌和视觉文化》（Selling Happiness: Calendar Posters and Visual Culture in Early-Twentieth-Century Shanghai）以及一篇有关《上海漫画》（Shanghai Sketch）的优秀网文《上海漫画，文学的新感觉派学校和城市生活场景》（Shanghai
+    Manhua, the Neo-Sensationalist School of Literature, and Scenes of Urban Life）。'
+  claim_scope: basic_fact
+  accessed_date: null
+- evidence_id: evd-shanghai-graphic-design-bibliography-002
+  field: 创作过程/米尼克
+  source_id: ch35-asia-china-siam
+  source_span: L378
+  original_quote: 斯科特·米尼克（Scott Minick）和焦平（Jiao Ping）的《20世纪中国平面设计》（Chinese Graphic Design in the Twentieth Century）是有关民国时期前后平面设计研究的很好的切入点。
+  claim_scope: basic_fact
+  accessed_date: null

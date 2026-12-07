@@ -1,0 +1,32 @@
+# 证据表 · pramathanath-bose
+# 生成：scripts/build_evidence.py（evidence_id / source_id / source_span / original_quote 不要手改）
+# 手填：field =「<字段组>/<项目>」，claim_scope = 五级之一
+# 空 field 或空 claim_scope 视为未登记，check_evidence.py 报 E。
+schema_version: 1
+kind: evidence-table
+ku_id: persons/pramathanath-bose.md
+ku_type: person
+doc_id: ch16-asia-africa-preindustrial
+independence_group: book_ch16-asia-africa-preindustrial
+evidence:
+- evidence_id: evd-pramathanath-bose-001
+  field: 题名/中文名
+  source_id: ch16-asia-africa-preindustrial
+  source_span: L117
+  original_quote: 比如在1886年，孟加拉地质学家帕拉马森纳·博斯（Pramathanath Bose, 1855—1935年）出版了一本小册子，其内容包括呼吁孟加拉提供更好的技术教育，呼吁成立一家独立的科学和技术研究所，呼吁建设一个工业发展的社会。
+  claim_scope: basic_fact
+  accessed_date: null
+- evidence_id: evd-pramathanath-bose-002
+  field: 创作过程/术语
+  source_id: ch16-asia-africa-preindustrial
+  source_span: L117
+  original_quote: 在博斯的这本小册子里，他提出了“科学工业”（science-industries）这一术语，其内容涵盖了纺织、制革、玻璃制造和冶金。
+  claim_scope: basic_fact
+  accessed_date: null
+- evidence_id: evd-pramathanath-bose-003
+  field: 创作过程/影响
+  source_id: ch16-asia-africa-preindustrial
+  source_span: L117
+  original_quote: 博斯的倡议引发了1891年工业会议的召开，而这次会议举行的主要的影响是印度工业协会就此成立。
+  claim_scope: basic_fact
+  accessed_date: null

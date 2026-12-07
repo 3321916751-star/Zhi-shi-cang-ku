@@ -1,0 +1,39 @@
+# 证据表 · australian-manufacturers-journal
+# 生成：scripts/build_evidence.py（evidence_id / source_id / source_span / original_quote 不要手改）
+# 手填：field =「<字段组>/<项目>」，claim_scope = 五级之一
+# 空 field 或空 claim_scope 视为未登记，check_evidence.py 报 E。
+schema_version: 1
+kind: evidence-table
+ku_id: institutions/australian-manufacturers-journal.md
+ku_type: institution
+doc_id: ch31-commonwealth
+independence_group: book_ch31-commonwealth
+evidence:
+- evidence_id: evd-australian-manufacturers-journal-001
+  field: 创作过程/贸易
+  source_id: ch31-commonwealth
+  source_span: L265
+  original_quote: 在联邦时期，澳大利亚主要出口羊毛和金属，进口日常用品。
+  claim_scope: basic_fact
+  accessed_date: null
+- evidence_id: evd-australian-manufacturers-journal-002
+  field: 创作过程/商会
+  source_id: ch31-commonwealth
+  source_span: L265
+  original_quote: 澳大利亚制造商联合商会（Associated Chambers of Manufacturers of Australia）汇集了殖民时期创建的独立制造商，并于1910年至1925年间出版《制造商杂志》（Manufacturer's Journal），来推进工业文化。
+  claim_scope: basic_fact
+  accessed_date: null
+- evidence_id: evd-australian-manufacturers-journal-003
+  field: 创作过程/市场
+  source_id: ch31-commonwealth
+  source_span: L265
+  original_quote: 澳大利亚六个殖民地联盟创建了一个新的国家市场，给工业化带来了强烈的推动。
+  claim_scope: basic_fact
+  accessed_date: null
+- evidence_id: evd-australian-manufacturers-journal-004
+  field: 创作过程/人口
+  source_id: ch31-commonwealth
+  source_span: L265
+  original_quote: 到1918年，澳大利亚人口从1901年的380万迅速增长超过500万。
+  claim_scope: basic_fact
+  accessed_date: null

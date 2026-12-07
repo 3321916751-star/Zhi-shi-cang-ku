@@ -1,0 +1,39 @@
+# 证据表 · imperial-airways
+# 生成：scripts/build_evidence.py（evidence_id / source_id / source_span / original_quote 不要手改）
+# 手填：field =「<字段组>/<项目>」，claim_scope = 五级之一
+# 空 field 或空 claim_scope 视为未登记，check_evidence.py 报 E。
+schema_version: 1
+kind: evidence-table
+ku_id: institutions/imperial-airways.md
+ku_type: institution
+doc_id: ch23-britain
+independence_group: book_ch23-britain
+evidence:
+- evidence_id: evd-imperial-airways-001
+  field: 基本信息/成立
+  source_id: ch23-britain
+  source_span: L305
+  original_quote: 1924 年，帝国航空由此成立了。
+  claim_scope: basic_fact
+  accessed_date: null
+- evidence_id: evd-imperial-airways-002
+  field: 创作过程/使命
+  source_id: ch23-britain
+  source_span: L305
+  original_quote: 其使命也包括飞向欧洲的航线，就像之前小的航空公司一样，其主要目的是开辟飞向欧洲、亚洲和中东的远行航线，总之，要在世界各个地方展现英国作为帝国的风范，即通过航空与其他国家发展贸易以加强英国与世界各个角落之间的联系，这一意图也体现在 1924 年温布利展与帝国营销管理局的系列项目上。
+  claim_scope: basic_fact
+  accessed_date: null
+- evidence_id: evd-imperial-airways-003
+  field: 创作过程/邮件
+  source_id: ch23-britain
+  source_span: L307
+  original_quote: 1937年，该航空公司参与了邮政局向其殖民地国家发送邮件的项目，仅一年之内就向非洲和印度运输了100吨邮件。
+  claim_scope: basic_fact
+  accessed_date: null
+- evidence_id: evd-imperial-airways-004
+  field: 创作过程/合并
+  source_id: ch23-britain
+  source_span: L311
+  original_quote: 1935年，英国航空有限责任公司成立了，1939年它和帝国航空合并，并一起成立了由政府管理下的英国海外航空公司（British Overseas Airways Corporation）（BOAC），这使英国成为支持自身国度民族航空的第一大力量。
+  claim_scope: basic_fact
+  accessed_date: null

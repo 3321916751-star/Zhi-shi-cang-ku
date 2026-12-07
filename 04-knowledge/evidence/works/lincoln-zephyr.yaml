@@ -1,0 +1,39 @@
+# 证据表 · lincoln-zephyr
+# 生成：scripts/build_evidence.py（evidence_id / source_id / source_span / original_quote 不要手改）
+# 手填：field =「<字段组>/<项目>」，claim_scope = 五级之一
+# 空 field 或空 claim_scope 视为未登记，check_evidence.py 报 E。
+schema_version: 1
+kind: evidence-table
+ku_id: works/lincoln-zephyr.md
+ku_type: work
+doc_id: ch28-united-states
+independence_group: book_ch28-united-states
+evidence:
+- evidence_id: evd-lincoln-zephyr-001
+  field: 基本信息/设计者
+  source_id: ch28-united-states
+  source_span: L485
+  original_quote: 凭借以往设计的背景以及在通用汽车公司亨利·厄尔手下的短期工作的经验，格里高利设计了福特版的流线型轿车林肯“和风”汽车（Lincoln Zephyr），这款车在备受吹捧而销售并不理想的克莱斯勒“气流”轿车上市2年后的1936年上市销售（图28.16）。
+  claim_scope: basic_fact
+  accessed_date: null
+- evidence_id: evd-lincoln-zephyr-002
+  field: 创作过程/参考
+  source_id: ch28-united-states
+  source_span: L485
+  original_quote: “和风”车的设计参考了丹麦设计师约翰·加尔达（John Tjaarda, 1897—1962）为布里格斯制造公司（Briggs）设计的“梦之车”，这家公司是底特律的一家为福特和林肯提供车身的公司。
+  claim_scope: basic_fact
+  accessed_date: null
+- evidence_id: evd-lincoln-zephyr-003
+  field: 创作过程/参考
+  source_id: ch28-united-states
+  source_span: L485
+  original_quote: 加尔达曾受过航空工程师的教育，最初在加利福尼亚设计定制车身，逐渐精通豪华车优雅的造型设计。
+  claim_scope: basic_fact
+  accessed_date: null
+- evidence_id: evd-lincoln-zephyr-004
+  field: 创作过程/参考
+  source_id: ch28-united-states
+  source_span: L485
+  original_quote: 就像格里高利一样，在他为通用汽车的亨利·厄尔工作不久后，布里格斯公司就聘请他负责新建的设计中心。
+  claim_scope: basic_fact
+  accessed_date: null

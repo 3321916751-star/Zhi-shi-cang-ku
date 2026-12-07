@@ -1,0 +1,46 @@
+# 证据表 · henry-beck-tube-map
+# 生成：scripts/build_evidence.py（evidence_id / source_id / source_span / original_quote 不要手改）
+# 手填：field =「<字段组>/<项目>」，claim_scope = 五级之一
+# 空 field 或空 claim_scope 视为未登记，check_evidence.py 报 E。
+schema_version: 1
+kind: evidence-table
+ku_id: works/henry-beck-tube-map.md
+ku_type: work
+doc_id: ch23-britain
+independence_group: book_ch23-britain
+evidence:
+- evidence_id: evd-henry-beck-tube-map-001
+  field: 基本信息/设计者
+  source_id: ch23-britain
+  source_span: L78
+  original_quote: 地铁管理系统最富有成就的标志性事件就是亨利·贝克（Henry Beck, 1903—1974）所设计的全新理念的地铁站示意图。
+  claim_scope: basic_fact
+  accessed_date: null
+- evidence_id: evd-henry-beck-tube-map-002
+  field: 创作过程/起始
+  source_id: ch23-britain
+  source_span: L78
+  original_quote: 1931年，贝克开始了地铁示意图新版本的设计工作，他当时是受雇于地铁系统，不过只是一名工程测绘人员。
+  claim_scope: basic_fact
+  accessed_date: null
+- evidence_id: evd-henry-beck-tube-map-003
+  field: 创作过程/创新
+  source_id: ch23-britain
+  source_span: L78
+  original_quote: 亨利·贝克所设计的地铁示意图有两点创新：他实现地图站点之间的距离淡化，只是让它们之间的空间感相似而已，这样的话每一站的情况都尽在眼底；他利用水平线、垂直线和对角线的方位系统来表达路线，而不是具体绘制路线本身（彩图17）。
+  claim_scope: basic_fact
+  accessed_date: null
+- evidence_id: evd-henry-beck-tube-map-004
+  field: 基本信息/发布
+  source_id: ch23-britain
+  source_span: L78
+  original_quote: 1933年，这份新设计的地铁示意图被成功地引荐给公众，不过在后来的几个版本中贝克也陆续地做了一些改进，有一些被接受了，这些改动让示意图更加完善。
+  claim_scope: basic_fact
+  accessed_date: null
+- evidence_id: evd-henry-beck-tube-map-005
+  field: 创作过程/后续
+  source_id: ch23-britain
+  source_span: L78
+  original_quote: 1938年，贝克设计了伦敦整个交通系统的综合性图表，不过当时并没有发布出来，因为交通委员会觉得这份图标包含了过于庞杂的信息。
+  claim_scope: basic_fact
+  accessed_date: null

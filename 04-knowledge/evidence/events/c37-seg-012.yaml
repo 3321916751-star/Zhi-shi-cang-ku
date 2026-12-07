@@ -1,0 +1,39 @@
+# 证据表 · c37-seg-012
+# 生成：scripts/build_evidence.py（evidence_id / source_id / source_span / original_quote 不要手改）
+# 手填：field =「<字段组>/<项目>」，claim_scope = 五级之一
+# 空 field 或空 claim_scope 视为未登记，check_evidence.py 报 E。
+schema_version: 1
+kind: evidence-table
+ku_id: events/c37-seg-012.md
+ku_type: event
+doc_id: ch37-second-world-war
+independence_group: book_ch37-second-world-war
+evidence:
+- evidence_id: evd-c37-seg-012-001
+  field: 创作过程/要点1
+  source_id: ch37-second-world-war
+  source_span: L32
+  original_quote: 在建立有效可行的军备筹措计划过程中，德国还面临着一些其他的困难，例如希特勒对于新式武器的某些不明确的决策，以及他对于他人决策偶尔的干扰。
+  claim_scope: basic_fact
+  accessed_date: null
+- evidence_id: evd-c37-seg-012-002
+  field: 创作过程/要点2
+  source_id: ch37-second-world-war
+  source_span: L32
+  original_quote: 此外，纳粹党的高级官员也不愿意充分利用德国的科学家和工程师。
+  claim_scope: basic_fact
+  accessed_date: null
+- evidence_id: evd-c37-seg-012-003
+  field: 创作过程/要点3
+  source_id: ch37-second-world-war
+  source_span: L32
+  original_quote: 这些官员缺乏科学背景知识，因此他们的决策更多地基于直觉和自我利益的保护需求，而非基于广泛的科学知识以及各部门之间广泛合作基础上的战略愿景。
+  claim_scope: basic_fact
+  accessed_date: null
+- evidence_id: evd-c37-seg-012-004
+  field: 创作过程/要点4
+  source_id: ch37-second-world-war
+  source_span: L32
+  original_quote: 同时德国也失去了许多有才华的犹太科学家，这些犹太科学家为躲避纳粹的迫害移居到英国、美国和许多其他地方。
+  claim_scope: basic_fact
+  accessed_date: null

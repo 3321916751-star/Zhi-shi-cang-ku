@@ -1,0 +1,39 @@
+# 证据表 · sivitanidios-school
+# 生成：scripts/build_evidence.py（evidence_id / source_id / source_span / original_quote 不要手改）
+# 手填：field =「<字段组>/<项目>」，claim_scope = 五级之一
+# 空 field 或空 claim_scope 视为未登记，check_evidence.py 报 E。
+schema_version: 1
+kind: evidence-table
+ku_id: institutions/sivitanidios-school.md
+ku_type: institution
+doc_id: ch24-western-southern-europe
+independence_group: book_ch24-western-southern-europe
+evidence:
+- evidence_id: evd-sivitanidios-school-001
+  field: 基本信息/成立
+  source_id: ch24-western-southern-europe
+  source_span: L840
+  original_quote: 解决这个问题的一个尝试是1926年在雅典成立的斯维塔蒂斯工艺美术学校（Sivitanidios School of Arts and Crafts），尽管该学校直到1929—1930学年才开始运行。
+  claim_scope: basic_fact
+  accessed_date: null
+- evidence_id: evd-sivitanidios-school-002
+  field: 创作过程/资金
+  source_id: ch24-western-southern-europe
+  source_span: L840
+  original_quote: 它的建立是通过两个富有的商人斯维塔蒂斯兄弟的遗产实现的，他们设想建立一个与成立于1780年的法国国立工艺美术学院（France's École Nationale Supérieure d'Arts et Métiers）相当的机构。
+  claim_scope: basic_fact
+  accessed_date: null
+- evidence_id: evd-sivitanidios-school-003
+  field: 创作过程/目标
+  source_id: ch24-western-southern-europe
+  source_span: L840
+  original_quote: 巴黎学校的办学重点是力学和工业化，这也是希腊学校的办学目标。
+  claim_scope: basic_fact
+  accessed_date: null
+- evidence_id: evd-sivitanidios-school-004
+  field: 创作过程/治理
+  source_id: ch24-western-southern-europe
+  source_span: L840
+  original_quote: 这所学校由国家经济部管理，从而促使它培养的大批毕业生能为国家工业化进程做出贡献。
+  claim_scope: basic_fact
+  accessed_date: null

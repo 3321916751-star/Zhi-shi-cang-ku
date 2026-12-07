@@ -1,0 +1,53 @@
+# 证据表 · worlds-columbian-exposition-1893
+# 生成：scripts/build_evidence.py（evidence_id / source_id / source_span / original_quote 不要手改）
+# 手填：field =「<字段组>/<项目>」，claim_scope = 五级之一
+# 空 field 或空 claim_scope 视为未登记，check_evidence.py 报 E。
+schema_version: 1
+kind: evidence-table
+ku_id: events/worlds-columbian-exposition-1893.md
+ku_type: event
+doc_id: ch13-united-states
+independence_group: book_ch13-united-states
+evidence:
+- evidence_id: evd-worlds-columbian-exposition-1893-001
+  field: 题名/中文名
+  source_id: ch13-united-states
+  source_span: L497
+  original_quote: 17年后的哥伦比亚博览会上，蒸汽机时代终结，电器时代开始。
+  claim_scope: basic_fact
+  accessed_date: null
+- evidence_id: evd-worlds-columbian-exposition-1893-002
+  field: 创作过程/电气时代
+  source_id: ch13-united-states
+  source_span: L497
+  original_quote: 为了完成这项伟业，西屋电气公司（Westinghouse Company）建立了世界上最大的发电厂，它的产能据称相当于芝加哥商业区用电量的两到三倍。
+  claim_scope: basic_fact
+  accessed_date: null
+- evidence_id: evd-worlds-columbian-exposition-1893-003
+  field: 基本信息/别称
+  source_id: ch13-united-states
+  source_span: L499
+  original_quote: 本届博览会也被称为“怀特城”，它的电器大楼吸引了最多的观众，标志着电能新的重要作用。
+  claim_scope: basic_fact
+  accessed_date: null
+- evidence_id: evd-worlds-columbian-exposition-1893-004
+  field: 创作过程/电器大楼
+  source_id: ch13-united-states
+  source_span: L499
+  original_quote: 凤凰玻璃公司建造了爱迪生光之塔，它拥有78英尺高的中轴，饰以各种彩色的光球，它们在闪光时可以呈现出各种不同的图案（图13.16）。
+  claim_scope: basic_fact
+  accessed_date: null
+- evidence_id: evd-worlds-columbian-exposition-1893-005
+  field: 创作过程/妇女馆
+  source_id: ch13-united-states
+  source_span: L509
+  original_quote: 追随费城百年博览会的脚步，芝加哥博览会也有一个妇女馆，其室内环境由坎迪斯·惠勒（Candace Wheeler）规划和设计。
+  claim_scope: basic_fact
+  accessed_date: null
+- evidence_id: evd-worlds-columbian-exposition-1893-006
+  field: 创作过程/殖民展示
+  source_id: ch13-united-states
+  source_span: L511
+  original_quote: 如同之前和之后的博览会一样，本次世博会工业世界和殖民地土著社会之间也是天差地别，皂白分明的。
+  claim_scope: source_claim
+  accessed_date: null

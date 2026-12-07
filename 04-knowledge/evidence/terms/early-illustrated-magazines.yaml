@@ -1,0 +1,39 @@
+# 证据表 · early-illustrated-magazines
+# 生成：scripts/build_evidence.py（evidence_id / source_id / source_span / original_quote 不要手改）
+# 手填：field =「<字段组>/<项目>」，claim_scope = 五级之一
+# 空 field 或空 claim_scope 视为未登记，check_evidence.py 报 E。
+schema_version: 1
+kind: evidence-table
+ku_id: terms/early-illustrated-magazines.md
+ku_type: term
+doc_id: ch29-latin-america-caribbean
+independence_group: book_ch29-latin-america-caribbean
+evidence:
+- evidence_id: evd-early-illustrated-magazines-001
+  field: 创作过程/刊物
+  source_id: ch29-latin-america-caribbean
+  source_span: L587
+  original_quote: 在新世纪第一批出现的画报中，包括成立于1902年的《槌子》（O Malho）、三年后出现的儿童杂志O Tico-Tico以及于1908年首发的Fon-Fon！
+  claim_scope: basic_fact
+  accessed_date: null
+- evidence_id: evd-early-illustrated-magazines-002
+  field: 创作过程/内容
+  source_id: ch29-latin-america-caribbean
+  source_span: L587
+  original_quote: 这些杂志致力于描绘现代城市生活，它们不依靠纯艺术家，而是倚重于新一代的讽刺漫画家，他们能绘制封面、插图和卡通。
+  claim_scope: basic_fact
+  accessed_date: null
+- evidence_id: evd-early-illustrated-magazines-003
+  field: 创作过程/作者
+  source_id: ch29-latin-america-caribbean
+  source_span: L587
+  original_quote: J.卡洛斯（J.Carlos,1884—1950）是个中翘楚，其全名为何塞·卡洛斯·德·布里托·厄·寸哈（José Carlos de Brito e Cunha）。
+  claim_scope: basic_fact
+  accessed_date: null
+- evidence_id: evd-early-illustrated-magazines-004
+  field: 创作过程/代表
+  source_id: ch29-latin-america-caribbean
+  source_span: L587
+  original_quote: 他的风格规避了19世纪法国漫画家的复杂图案，这些法国漫画家大都用黑白双色创作，并且通过复杂的线条图案来实现想表达的效果。
+  claim_scope: basic_fact
+  accessed_date: null

@@ -1,0 +1,39 @@
+# 证据表 · henry-van-de-velde-belgium
+# 生成：scripts/build_evidence.py（evidence_id / source_id / source_span / original_quote 不要手改）
+# 手填：field =「<字段组>/<项目>」，claim_scope = 五级之一
+# 空 field 或空 claim_scope 视为未登记，check_evidence.py 报 E。
+schema_version: 1
+kind: evidence-table
+ku_id: persons/henry-van-de-velde-belgium.md
+ku_type: person
+doc_id: ch24-western-southern-europe
+independence_group: book_ch24-western-southern-europe
+evidence:
+- evidence_id: evd-henry-van-de-velde-belgium-001
+  field: 基本信息/返回
+  source_id: ch24-western-southern-europe
+  source_span: L366
+  original_quote: 1926年，亨利·凡·德·威尔德在国外多年后回到了比利时。
+  claim_scope: basic_fact
+  accessed_date: null
+- evidence_id: evd-henry-van-de-velde-belgium-002
+  field: 创作过程/德国经历
+  source_id: ch24-western-southern-europe
+  source_span: L366
+  original_quote: 在德国，凡·德·威尔德是魏玛工艺美术学校的创始人兼院长，第一次世界大战后这个学校变成了包豪斯。
+  claim_scope: basic_fact
+  accessed_date: null
+- evidence_id: evd-henry-van-de-velde-belgium-003
+  field: 创作过程/ISAD
+  source_id: ch24-western-southern-europe
+  source_span: L374
+  original_quote: 在当时的科学艺术部长胡斯曼（Huysmans）的大力支持和国王阿尔伯特一世的许可下，高等装饰艺术学院（Institut Supérieur des Arts Décoratifs，简称ISAD）于1927年在历史上著名的香格里拉坎布尔修道院（Abbey of La Cambre）敞开了大门。
+  claim_scope: basic_fact
+  accessed_date: null
+- evidence_id: evd-henry-van-de-velde-belgium-004
+  field: 创作过程/后期
+  source_id: ch24-western-southern-europe
+  source_span: L388
+  original_quote: 到20世纪30年代，他再次活跃于主要的工业委托及政府咨询当中。
+  claim_scope: basic_fact
+  accessed_date: null

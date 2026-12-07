@@ -1,0 +1,33 @@
+# 证据表 · chapter35-articles-and-web
+# 生成：scripts/build_evidence.py（evidence_id / source_id / source_span / original_quote 不要手改）
+# 手填：field =「<字段组>/<项目>」，claim_scope = 五级之一
+# 空 field 或空 claim_scope 视为未登记，check_evidence.py 报 E。
+schema_version: 1
+kind: evidence-table
+ku_id: publications/chapter35-articles-and-web.md
+ku_type: publication
+doc_id: ch35-asia-china-siam
+independence_group: book_ch35-asia-china-siam
+evidence:
+- evidence_id: evd-chapter35-articles-and-web-001
+  field: 创作过程/王受之
+  source_id: ch35-asia-china-siam
+  source_span: L664
+  original_quote: 'Wang, Shou Zhi, Chinese Modern Design: A Retrospective, Design Issues 6, no. 1 (Fall 1989).'
+  claim_scope: basic_fact
+  accessed_date: null
+- evidence_id: evd-chapter35-articles-and-web-002
+  field: 创作过程/叶文心
+  source_id: ch35-asia-china-siam
+  source_span: L666
+  original_quote: 'Yeh, Wen-hsin, Shanghai Modernity: Commerce and Culture in a Republican City, The China Quarterly, no. 150 (June 1997).'
+  claim_scope: basic_fact
+  accessed_date: null
+- evidence_id: evd-chapter35-articles-and-web-003
+  field: 创作过程/网络
+  source_id: ch35-asia-china-siam
+  source_span: L672
+  original_quote: Ellen Johnston Laing, Shanghai Manhua, the Neo-Sensationalist School of Literature, and Scenesof Urban Life, MCIC Resource Center, http://mclc.osu.edu/rc/pubs/laing.htm (accessed October
+    2, 2014).
+  claim_scope: basic_fact
+  accessed_date: null

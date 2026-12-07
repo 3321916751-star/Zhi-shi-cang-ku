@@ -1,0 +1,39 @@
+# 证据表 · bamum-script-njoya
+# 生成：scripts/build_evidence.py（evidence_id / source_id / source_span / original_quote 不要手改）
+# 手填：field =「<字段组>/<项目>」，claim_scope = 五级之一
+# 空 field 或空 claim_scope 视为未登记，check_evidence.py 报 E。
+schema_version: 1
+kind: evidence-table
+ku_id: terms/bamum-script-njoya.md
+ku_type: term
+doc_id: ch33-africa
+independence_group: book_ch33-africa
+evidence:
+- evidence_id: evd-bamum-script-njoya-001
+  field: 创作过程/计划
+  source_id: ch33-africa
+  source_span: L337
+  original_quote: 使用音节进行的最广泛的出版计划，是兴建于19世纪末的喀麦隆（Cameroon）巴姆穆王国（Bamum Kingdom，最初是德国殖民地）。
+  claim_scope: basic_fact
+  accessed_date: null
+- evidence_id: evd-bamum-script-njoya-002
+  field: 创作过程/文字
+  source_id: ch33-africa
+  source_span: L339
+  original_quote: 他还创造了日历，保持行政记录，并撰写了一部著作，被萨奇·马弗恩迪克瓦（Saki Mafundikwa）拿来与印度圣经（Kama Sutra）相媲美，上述这些均采用了一种叫作“SHü-mom”的写作系统。
+  claim_scope: basic_fact
+  accessed_date: null
+- evidence_id: evd-bamum-script-njoya-003
+  field: 创作过程/图像
+  source_id: ch33-africa
+  source_span: L339
+  original_quote: 国王得到一群才华横溢的艺术家的协助，艺术家们创作图像来补充他的文本，这使人想起欧洲中世纪的手稿传统。
+  claim_scope: basic_fact
+  accessed_date: null
+- evidence_id: evd-bamum-script-njoya-004
+  field: 创作过程/摧毁
+  source_id: ch33-africa
+  source_span: L339
+  original_quote: 一战后，法国人从德国人手里争夺喀麦隆时，他们摧毁了恩乔亚国王发明的印刷出版系统，摧毁了他的图书馆，焚烧了很多他的著作。
+  claim_scope: basic_fact
+  accessed_date: null

@@ -1,0 +1,32 @@
+# 证据表 · psychology-in-advertising
+# 生成：scripts/build_evidence.py（evidence_id / source_id / source_span / original_quote 不要手改）
+# 手填：field =「<字段组>/<项目>」，claim_scope = 五级之一
+# 空 field 或空 claim_scope 视为未登记，check_evidence.py 报 E。
+schema_version: 1
+kind: evidence-table
+ku_id: terms/psychology-in-advertising.md
+ku_type: term
+doc_id: ch28-united-states
+independence_group: book_ch28-united-states
+evidence:
+- evidence_id: evd-psychology-in-advertising-001
+  field: 创作过程/心理学
+  source_id: ch28-united-states
+  source_span: L817
+  original_quote: 依赖心理学作为一种工具设计广告活动减少了美术总监、插画师、文案的自发性，他们不得不在一个指导广告创作的动机框架下工作。
+  claim_scope: basic_fact
+  accessed_date: null
+- evidence_id: evd-psychology-in-advertising-002
+  field: 创作过程/对比
+  source_id: ch28-united-states
+  source_span: L817
+  original_quote: 这种方式完全不同于源自大多数欧洲广告的美国广告代理公司的工作方式，在欧洲广告中，艺术家有很大的余地去创造有视觉吸引力的海报或其他平面媒介。
+  claim_scope: basic_fact
+  accessed_date: null
+- evidence_id: evd-psychology-in-advertising-003
+  field: 创作过程/卡尔金斯
+  source_id: ch28-united-states
+  source_span: L817
+  original_quote: 在广告管理者中，欧内斯特·埃尔莫·卡尔金斯和他的卡尔金斯&霍尔登公司，在赋予广告非凡的视觉品质方面处于领先地位。
+  claim_scope: basic_fact
+  accessed_date: null

@@ -1,0 +1,32 @@
+# 证据表 · zhou-muqiao-style
+# 生成：scripts/build_evidence.py（evidence_id / source_id / source_span / original_quote 不要手改）
+# 手填：field =「<字段组>/<项目>」，claim_scope = 五级之一
+# 空 field 或空 claim_scope 视为未登记，check_evidence.py 报 E。
+schema_version: 1
+kind: evidence-table
+ku_id: persons/zhou-muqiao-style.md
+ku_type: person
+doc_id: ch35-asia-china-siam
+independence_group: book_ch35-asia-china-siam
+evidence:
+- evidence_id: evd-zhou-muqiao-style-001
+  field: 创作过程/第一
+  source_id: ch35-asia-china-siam
+  source_span: L144
+  original_quote: 一些学者认为，周慕桥应该是第一位月份牌艺术家，因为，自19世纪80年代开始，他为吴友如（Wu Youru）的《飞影阁画报》（Feiyingge huabao）设计了描绘着迷人女郎的插画，由此确立了个人的艺术风格。
+  claim_scope: basic_fact
+  accessed_date: null
+- evidence_id: evd-zhou-muqiao-style-002
+  field: 创作过程/风格
+  source_id: ch35-asia-china-siam
+  source_span: L144
+  original_quote: 在为英美烟草及纽约标准石油公司（Standard Oil of New York）等其他商业客户绘制海报时，他绘制的女性虽然穿着新式的中式裙装，却置身于传统的风景之中。
+  claim_scope: basic_fact
+  accessed_date: null
+- evidence_id: evd-zhou-muqiao-style-003
+  field: 创作过程/边框
+  source_id: ch35-asia-china-siam
+  source_span: L144
+  original_quote: 他也会在她们的周边绘制精细的边框以及产品的包装和铭牌，1914年，他为协和贸易公司（Xiehe Trading Company）绘制的海报就是这样的形式（彩图74）。
+  claim_scope: basic_fact
+  accessed_date: null

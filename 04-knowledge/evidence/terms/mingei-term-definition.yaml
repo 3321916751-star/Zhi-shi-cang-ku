@@ -1,0 +1,39 @@
+# 证据表 · mingei-term-definition
+# 生成：scripts/build_evidence.py（evidence_id / source_id / source_span / original_quote 不要手改）
+# 手填：field =「<字段组>/<项目>」，claim_scope = 五级之一
+# 空 field 或空 claim_scope 视为未登记，check_evidence.py 报 E。
+schema_version: 1
+kind: evidence-table
+ku_id: terms/mingei-term-definition.md
+ku_type: term
+doc_id: ch36-asia-japan
+independence_group: book_ch36-asia-japan
+evidence:
+- evidence_id: evd-mingei-term-definition-001
+  field: 创作过程/理论
+  source_id: ch36-asia-japan
+  source_span: L124
+  original_quote: 设计领域对宣传西式生活做出了巨大的努力，与此同时，由柳宗悦为首以及其他设计师则大力发展民间艺术理论，大力推广日本的本土 工艺传统。
+  claim_scope: basic_fact
+  accessed_date: null
+- evidence_id: evd-mingei-term-definition-002
+  field: 创作过程/词源
+  source_id: ch36-asia-japan
+  source_span: L124
+  original_quote: 日语中民间艺术是由两个汉字以及日语词缩写构成的，也表示“流行工艺”。
+  claim_scope: basic_fact
+  accessed_date: null
+- evidence_id: evd-mingei-term-definition-003
+  field: 创作过程/定义
+  source_id: ch36-asia-japan
+  source_span: L124
+  original_quote: 他将民间艺术严格定义为默默无闻的手工艺家创造的家庭日常用品。
+  claim_scope: basic_fact
+  accessed_date: null
+- evidence_id: evd-mingei-term-definition-004
+  field: 创作过程/思想
+  source_id: ch36-asia-japan
+  source_span: L124
+  original_quote: 虽然说莫里斯和约翰·拉斯金对柳宗悦和日本的其他艺术家产生了深远的影响，但柳宗悦也将英国思想家的思想和价值观与佛学融合为一体。
+  claim_scope: basic_fact
+  accessed_date: null

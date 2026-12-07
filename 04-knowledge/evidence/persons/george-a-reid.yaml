@@ -1,0 +1,18 @@
+# 证据表 · george-a-reid
+# 生成：scripts/build_evidence.py（evidence_id / source_id / source_span / original_quote 不要手改）
+# 手填：field =「<字段组>/<项目>」，claim_scope = 五级之一
+# 空 field 或空 claim_scope 视为未登记，check_evidence.py 报 E。
+schema_version: 1
+kind: evidence-table
+ku_id: persons/george-a-reid.md
+ku_type: person
+doc_id: ch31-commonwealth
+independence_group: book_ch31-commonwealth
+evidence:
+- evidence_id: evd-george-a-reid-001
+  field: 创作过程/莫里斯
+  source_id: ch31-commonwealth
+  source_span: L75
+  original_quote: 乔治·里德（George A. Reid, 1860—1947）是一位学院派叙事画家和壁画师，他于1912年成为安大略省艺术学院（Ontario College of Art）的第一任校长，里德推崇莫里斯的设计思想，特别是其所提倡的艺术应与手工艺相结合的观点。
+  claim_scope: basic_fact
+  accessed_date: null

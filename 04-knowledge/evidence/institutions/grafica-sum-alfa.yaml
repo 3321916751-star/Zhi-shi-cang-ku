@@ -1,0 +1,46 @@
+# 证据表 · grafica-sum-alfa
+# 生成：scripts/build_evidence.py（evidence_id / source_id / source_span / original_quote 不要手改）
+# 手填：field =「<字段组>/<项目>」，claim_scope = 五级之一
+# 空 field 或空 claim_scope 视为未登记，check_evidence.py 报 E。
+schema_version: 1
+kind: evidence-table
+ku_id: institutions/grafica-sum-alfa.md
+ku_type: institution
+doc_id: ch30-latin-america-south
+independence_group: book_ch30-latin-america-south
+evidence:
+- evidence_id: evd-grafica-sum-alfa-001
+  field: 创作过程/本土
+  source_id: ch30-latin-america-south
+  source_span: L436
+  original_quote: 莱昂西奥·马丁内斯创作了更具本土感和幽默感的广告，诗人乔布·皮姆的文字则填充了广告画面。
+  claim_scope: basic_fact
+  accessed_date: null
+- evidence_id: evd-grafica-sum-alfa-002
+  field: 创作过程/插图
+  source_id: ch30-latin-america-south
+  source_span: L436
+  original_quote: 20世纪20年代，被称为阿尔法的亚历山大·阿方索·拉林（Alejandro Alfonzo Larrain, 1908—?）也在从事广告插图。
+  claim_scope: basic_fact
+  accessed_date: null
+- evidence_id: evd-grafica-sum-alfa-003
+  field: 创作过程/工作室
+  source_id: ch30-latin-america-south
+  source_span: L436
+  original_quote: 1924年，与劳尔·桑塔纳均有合作的阿尔法和里奥罗·奥拉马斯创建了广告插画工作室“图形总和”（Gráfica Sum）。
+  claim_scope: basic_fact
+  accessed_date: null
+- evidence_id: evd-grafica-sum-alfa-004
+  field: 创作过程/倒闭
+  source_id: ch30-latin-america-south
+  source_span: L436
+  original_quote: 不幸的是，由于缺乏愿意购买插图的客户，工作室很快倒闭了。
+  claim_scope: basic_fact
+  accessed_date: null
+- evidence_id: evd-grafica-sum-alfa-005
+  field: 创作过程/先驱
+  source_id: ch30-latin-america-south
+  source_span: L436
+  original_quote: 随后，拉林成立了另一家公司，即阿尔法广告公司（Publicidad Alfa），并成为了此后委内瑞纳广告公司的先驱。
+  claim_scope: basic_fact
+  accessed_date: null

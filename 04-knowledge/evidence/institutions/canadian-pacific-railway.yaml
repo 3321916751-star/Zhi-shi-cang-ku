@@ -1,0 +1,46 @@
+# 证据表 · canadian-pacific-railway
+# 生成：scripts/build_evidence.py（evidence_id / source_id / source_span / original_quote 不要手改）
+# 手填：field =「<字段组>/<项目>」，claim_scope = 五级之一
+# 空 field 或空 claim_scope 视为未登记，check_evidence.py 报 E。
+schema_version: 1
+kind: evidence-table
+ku_id: institutions/canadian-pacific-railway.md
+ku_type: institution
+doc_id: ch14-canada-australia-nz
+independence_group: book_ch14-canada-australia-nz
+evidence:
+- evidence_id: evd-canadian-pacific-railway-001
+  field: 题名/中文名
+  source_id: ch14-canada-australia-nz
+  source_span: L29
+  original_quote: 为支撑这些活动以及其他一些活动，也为将加拿大各个分散的省区连在一起，形成一个壁垒，对抗美国的扩张，加拿大第一条横贯大陆的铁路在1881年开工并于1885年完工。
+  claim_scope: basic_fact
+  accessed_date: null
+- evidence_id: evd-canadian-pacific-railway-002
+  field: 创作过程/多元经营
+  source_id: ch14-canada-australia-nz
+  source_span: L29
+  original_quote: 为减少债务，加拿大太平洋铁路公司（Canadian Pacific Railway，简称CPR），开始考察其他赚取收入的方法。
+  claim_scope: basic_fact
+  accessed_date: null
+- evidence_id: evd-canadian-pacific-railway-003
+  field: 创作过程/造船
+  source_id: ch14-canada-australia-nz
+  source_span: L29
+  original_quote: 1883年，该铁路公司决定建造三艘客货两用船，并将项目交给苏格兰造船厂，它们比加拿大船厂在使用新的钢架结构技术方面条件更加成熟。
+  claim_scope: basic_fact
+  accessed_date: null
+- evidence_id: evd-canadian-pacific-railway-004
+  field: 创作过程/航线
+  source_id: ch14-canada-australia-nz
+  source_span: L29
+  original_quote: 加拿大太平洋铁路公司建立了加拿大太平洋线，它始于五大湖区，但在数年之后，便可以驾船从加拿大驶往欧洲和亚洲了。
+  claim_scope: basic_fact
+  accessed_date: null
+- evidence_id: evd-canadian-pacific-railway-005
+  field: 创作过程/竞争合并
+  source_id: ch14-canada-australia-nz
+  source_span: L29
+  original_quote: 一些路线有限、小的铁路公司开始与加拿大太平洋铁路公司竞争，到了1918年， 其中一些并入政府下属的加拿大国家铁路公司（Canadian National Railways），形成了第二条横贯大陆的铁路，与加拿大太平洋铁路公司形成竞争。
+  claim_scope: basic_fact
+  accessed_date: null

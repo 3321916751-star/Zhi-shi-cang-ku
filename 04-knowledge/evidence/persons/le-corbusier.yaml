@@ -1,0 +1,46 @@
+# 证据表 · le-corbusier
+# 生成：scripts/build_evidence.py（evidence_id / source_id / source_span / original_quote 不要手改）
+# 手填：field =「<字段组>/<项目>」，claim_scope = 五级之一
+# 空 field 或空 claim_scope 视为未登记，check_evidence.py 报 E。
+schema_version: 1
+kind: evidence-table
+ku_id: persons/le-corbusier.md
+ku_type: person
+doc_id: ch22-france
+independence_group: book_ch22-france
+evidence:
+- evidence_id: evd-le-corbusier-001
+  field: 基本信息/生卒
+  source_id: ch22-france
+  source_span: L86
+  original_quote: 三年后，建筑师查尔斯-爱德华·杰尼尔，他后来被称为勒·柯布西耶（Le Corbusier, 1887—1965），画家阿米蒂·奥泽方（Amédée Ozenfant, 1886—1966）和一位诗人保罗·德尔梅（Paul Dermée, 1886—1951）创办了一本《新精神》杂志。
+  claim_scope: basic_fact
+  accessed_date: null
+- evidence_id: evd-le-corbusier-002
+  field: 创作过程/著作
+  source_id: ch22-france
+  source_span: L88
+  original_quote: 他在1923年出版的著作《走向新建筑》一书中坚持自己对机器美学的 论战，尽管这本书来自他和奥泽方一起在《新精神》杂志中发表的文章。
+  claim_scope: basic_fact
+  accessed_date: null
+- evidence_id: evd-le-corbusier-003
+  field: 创作过程/主张
+  source_id: ch22-france
+  source_span: L88
+  original_quote: 他最突出的观点是“机器是设计的理想模板”。
+  claim_scope: basic_fact
+  accessed_date: null
+- evidence_id: evd-le-corbusier-004
+  field: 评价与研究/评价
+  source_id: ch22-france
+  source_span: L88
+  original_quote: 艺术家-装饰家协会的许多成员所做的装饰艺术，在勒·柯布西耶看来，是“一种死去的精神的不可饶恕的见证者”。
+  claim_scope: basic_fact
+  accessed_date: null
+- evidence_id: evd-le-corbusier-005
+  field: 评价与研究/评价
+  source_id: ch22-france
+  source_span: L101
+  original_quote: 然而，那时他的住宅并没有帕图和鲁尔曼的“收藏家之家”那么引人注目，长期来看，当对室内装饰和家具的奢侈品市场的兴趣和支持开始下降，特别是在1929年大萧条之后，勒·柯布西耶对其他设计师产生了更深远的影响。
+  claim_scope: basic_fact
+  accessed_date: null

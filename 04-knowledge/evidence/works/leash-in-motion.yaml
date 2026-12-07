@@ -1,0 +1,25 @@
+# 证据表 · leash-in-motion
+# 生成：scripts/build_evidence.py（evidence_id / source_id / source_span / original_quote 不要手改）
+# 手填：field =「<字段组>/<项目>」，claim_scope = 五级之一
+# 空 field 或空 claim_scope 视为未登记，check_evidence.py 报 E。
+schema_version: 1
+kind: evidence-table
+ku_id: works/leash-in-motion.md
+ku_type: work
+doc_id: ch18-avant-garde
+independence_group: book_ch18-avant-garde
+evidence:
+- evidence_id: evd-leash-in-motion-001
+  field: 基本信息/年份
+  source_id: ch18-avant-garde
+  source_span: L403
+  original_quote: 巴拉在1912创作的《运动的皮带》（Leash in Motion）
+  claim_scope: basic_fact
+  accessed_date: null
+- evidence_id: evd-leash-in-motion-002
+  field: 创作过程/主题
+  source_id: ch18-avant-garde
+  source_span: L590
+  original_quote: 类似于巴拉 的《拴着皮带的狗》，这幅画描绘了不同运动阶段的机械人物，走下楼梯，但像1910至1911年的最复杂的立体主义画面一样，它打破了以往对画作的理解。
+  claim_scope: basic_fact
+  accessed_date: null

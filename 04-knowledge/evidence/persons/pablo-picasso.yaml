@@ -1,0 +1,39 @@
+# 证据表 · pablo-picasso
+# 生成：scripts/build_evidence.py（evidence_id / source_id / source_span / original_quote 不要手改）
+# 手填：field =「<字段组>/<项目>」，claim_scope = 五级之一
+# 空 field 或空 claim_scope 视为未登记，check_evidence.py 报 E。
+schema_version: 1
+kind: evidence-table
+ku_id: persons/pablo-picasso.md
+ku_type: person
+doc_id: ch18-avant-garde
+independence_group: book_ch18-avant-garde
+evidence:
+- evidence_id: evd-pablo-picasso-001
+  field: 基本信息/身份
+  source_id: ch18-avant-garde
+  source_span: L66
+  original_quote: 巴勃罗·毕加索（Pablo Picasso, 1881—1973年）和乔治·布拉克（Georges Braque, 1882—1963年）是在1909年到1912年分析性立体主义时期最杰出的两位立体主义画家，他们分析、拆分、又重组对象，所以所画的对象可以通过视觉线索而不是以往自然主义性质的构图被理解。
+  claim_scope: basic_fact
+  accessed_date: null
+- evidence_id: evd-pablo-picasso-002
+  field: 创作过程/分析阶段
+  source_id: ch18-avant-garde
+  source_span: L68
+  original_quote: 对很多学者而言，毕加索1906年创作的绘画作品《亚维农的少女》（Les Demoiselles d'Avignon）首次为深层次的立体主义技巧提供一个基础。
+  claim_scope: basic_fact
+  accessed_date: null
+- evidence_id: evd-pablo-picasso-003
+  field: 创作过程/材料实验
+  source_id: ch18-avant-garde
+  source_span: L72
+  original_quote: 毕加索以他1912年的作品《有藤椅的静物》（Still Life With Chair Caning），进一步加强了立体主义画的物质性。
+  claim_scope: basic_fact
+  accessed_date: null
+- evidence_id: evd-pablo-picasso-004
+  field: 创作过程/材料实验
+  source_id: ch18-avant-garde
+  source_span: L91
+  original_quote: 1912年后，毕加索的《苏士酒的酒瓶》和其他剪贴画的装饰性趋势在他之后的设计作品中更为突出，如他1917年为俄罗斯芭蕾舞团的芭蕾舞《游行》（Parade）设计的 布景和服装以及1921年他的绘画作品《三个音乐家》（Three Musicians），这幅作品的色彩布局安排得恰到好处。
+  claim_scope: basic_fact
+  accessed_date: null

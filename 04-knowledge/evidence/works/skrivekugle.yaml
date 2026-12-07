@@ -1,0 +1,46 @@
+# 证据表 · skrivekugle
+# 生成：scripts/build_evidence.py（evidence_id / source_id / source_span / original_quote 不要手改）
+# 手填：field =「<字段组>/<项目>」，claim_scope = 五级之一
+# 空 field 或空 claim_scope 视为未登记，check_evidence.py 报 E。
+schema_version: 1
+kind: evidence-table
+ku_id: works/skrivekugle.md
+ku_type: work
+doc_id: ch11-exhibitions-europe
+independence_group: book_ch11-exhibitions-europe
+evidence:
+- evidence_id: evd-skrivekugle-001
+  field: 基本信息/性质
+  source_id: ch11-exhibitions-europe
+  source_span: L300
+  original_quote: 在哥本哈根及海外广受注意的丹麦产品是“写作球”（Skrivekugle），由一位名为马林·汉森的牧师（H. J. R. Malling-Hansen, 1835—1890年）开发，通常被认为是最早的打字机。
+  claim_scope: basic_fact
+  accessed_date: null
+- evidence_id: evd-skrivekugle-002
+  field: 基本信息/年份
+  source_id: ch11-exhibitions-europe
+  source_span: L300
+  original_quote: 该产品的最早版本始于1870年，之后出现了一些其他的样式（图11.13）。
+  claim_scope: basic_fact
+  accessed_date: null
+- evidence_id: evd-skrivekugle-003
+  field: 创作过程/初衷
+  source_id: ch11-exhibitions-europe
+  source_span: L300
+  original_quote: 最初它是为了给失聪和失明的人用的，实际上则作为一件适用于所有人的办公室机器而广泛出口。
+  claim_scope: source_claim
+  accessed_date: null
+- evidence_id: evd-skrivekugle-004
+  field: 基本信息/材质
+  source_id: ch11-exhibitions-europe
+  source_span: L300
+  original_quote: 它与精确测量工具相类似，是用黄铜制造的，包含一堆有着凸起式字体的机械式插入杆，在注入墨水并按压时能在纸上打印出文字。
+  claim_scope: basic_fact
+  accessed_date: null
+- evidence_id: evd-skrivekugle-005
+  field: 评价与研究/传播
+  source_id: ch11-exhibitions-europe
+  source_span: L300
+  original_quote: 尽管在设计上多少有些不同的美国模型更便宜，且优于它，但写作球直到1910年时仍然在一些欧洲办公室中被使用。
+  claim_scope: basic_fact
+  accessed_date: null

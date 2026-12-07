@@ -1,0 +1,39 @@
+# 证据表 · gibbon-public-responsibility
+# 生成：scripts/build_evidence.py（evidence_id / source_id / source_span / original_quote 不要手改）
+# 手填：field =「<字段组>/<项目>」，claim_scope = 五级之一
+# 空 field 或空 claim_scope 视为未登记，check_evidence.py 报 E。
+schema_version: 1
+kind: evidence-table
+ku_id: persons/gibbon-public-responsibility.md
+ku_type: person
+doc_id: ch31-commonwealth
+independence_group: book_ch31-commonwealth
+evidence:
+- evidence_id: evd-gibbon-public-responsibility-001
+  field: 创作过程/就任
+  source_id: ch31-commonwealth
+  source_span: L223
+  original_quote: 1913年，吉本来到加拿大，取代了哈姆成为广告主管，并在其任上增加了广告的公益责任。
+  claim_scope: basic_fact
+  accessed_date: null
+- evidence_id: evd-gibbon-public-responsibility-002
+  field: 创作过程/公益
+  source_id: ch31-commonwealth
+  source_span: L223
+  original_quote: 这位新官上任的首个举措是将法语材料纳入公司的广告计划中。
+  claim_scope: basic_fact
+  accessed_date: null
+- evidence_id: evd-gibbon-public-responsibility-003
+  field: 创作过程/翻译
+  source_id: ch31-commonwealth
+  source_span: L223
+  original_quote: 随后，那些早先仅用英语印制的手册、传单和海报现在也被翻译成了法语。
+  claim_scope: basic_fact
+  accessed_date: null
+- evidence_id: evd-gibbon-public-responsibility-004
+  field: 创作过程/民间
+  source_id: ch31-commonwealth
+  source_span: L223
+  original_quote: 吉本对民间艺术和文学有着浓厚的兴趣，并负责了许多民间节日，例如高地聚会（Highland Gathering）和班夫印度日（BanffIndian Days），以及在加拿大太平洋酒店举办的包括民谣、民舞和手工艺品的大西部加拿大节（the Great West Canadian Festivals），使其成为铁路游客的目的地。
+  claim_scope: basic_fact
+  accessed_date: null

@@ -1,0 +1,25 @@
+# 证据表 · benton-atf-typefaces
+# 生成：scripts/build_evidence.py（evidence_id / source_id / source_span / original_quote 不要手改）
+# 手填：field =「<字段组>/<项目>」，claim_scope = 五级之一
+# 空 field 或空 claim_scope 视为未登记，check_evidence.py 报 E。
+schema_version: 1
+kind: evidence-table
+ku_id: persons/benton-atf-typefaces.md
+ku_type: person
+doc_id: ch28-united-states
+independence_group: book_ch28-united-states
+evidence:
+- evidence_id: evd-benton-atf-typefaces-001
+  field: 创作过程/设计
+  source_id: ch28-united-states
+  source_span: L1031
+  original_quote: 本顿还设计了“障碍”中字体（Stymie Medium），“障碍”体家族下也有各种不同粗度（1931），它与“托尔”体（Tower，1934）和“菲尼克斯”体（Phenix，1935）一起，延续了本顿早期的“新哥特”缩紧体（News Gothic Condensed）的风格，并且随着一些字母的造型变得圆润而更加时尚。
+  claim_scope: basic_fact
+  accessed_date: null
+- evidence_id: evd-benton-atf-typefaces-002
+  field: 创作过程/传播
+  source_id: ch28-united-states
+  source_span: L1031
+  original_quote: 且由于被城市标识所采用，并以各种变体传播开来，逐渐成为美国字体现代主义的代表（图28.30）。
+  claim_scope: basic_fact
+  accessed_date: null

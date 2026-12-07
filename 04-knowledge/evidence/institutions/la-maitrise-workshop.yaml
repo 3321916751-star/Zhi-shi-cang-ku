@@ -1,0 +1,25 @@
+# 证据表 · la-maitrise-workshop
+# 生成：scripts/build_evidence.py（evidence_id / source_id / source_span / original_quote 不要手改）
+# 手填：field =「<字段组>/<项目>」，claim_scope = 五级之一
+# 空 field 或空 claim_scope 视为未登记，check_evidence.py 报 E。
+schema_version: 1
+kind: evidence-table
+ku_id: institutions/la-maitrise-workshop.md
+ku_type: institution
+doc_id: ch22-france
+independence_group: book_ch22-france
+evidence:
+- evidence_id: evd-la-maitrise-workshop-001
+  field: 基本信息/领导者
+  source_id: ch22-france
+  source_span: L20
+  original_quote: 毛里斯·杜弗莱纳（Maurice Dufrene, 1876—1955）领导了拉斐德百货商店的工作室“拉·迈特瑞斯”（La Maîtrise），而保罗·福洛（Paul Follot, 1877—1941）负责乐蓬马歇百货公司的工作室“波莫纳”（Pomone）。
+  claim_scope: basic_fact
+  accessed_date: null
+- evidence_id: evd-la-maitrise-workshop-002
+  field: 评价与研究/评价
+  source_id: ch22-france
+  source_span: L20
+  original_quote: 他们两位都是多才多艺的设计师，尽管两者都没有独特的风格。
+  claim_scope: basic_fact
+  accessed_date: null

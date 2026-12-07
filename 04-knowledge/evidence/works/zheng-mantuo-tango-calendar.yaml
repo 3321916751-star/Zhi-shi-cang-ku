@@ -1,0 +1,18 @@
+# 证据表 · zheng-mantuo-tango-calendar
+# 生成：scripts/build_evidence.py（evidence_id / source_id / source_span / original_quote 不要手改）
+# 手填：field =「<字段组>/<项目>」，claim_scope = 五级之一
+# 空 field 或空 claim_scope 视为未登记，check_evidence.py 报 E。
+schema_version: 1
+kind: evidence-table
+ku_id: works/zheng-mantuo-tango-calendar.md
+ku_type: work
+doc_id: ch35-asia-china-siam
+independence_group: book_ch35-asia-china-siam
+evidence:
+- evidence_id: evd-zheng-mantuo-tango-calendar-001
+  field: 创作过程/图像
+  source_id: ch35-asia-china-siam
+  source_span: L165
+  original_quote: 1927年左右，郑曼陀为无锡茂伦丝缎厂（Wuxi Maolun Silk and Satin Factory）绘制的月份牌中刻画了两位身着丝质旗袍、脚蹬高跟鞋正在跳探戈的女郎，较之于周慕桥几年前所绘的那种保守形象，这种图像充满解放的意味。
+  claim_scope: basic_fact
+  accessed_date: null

@@ -1,0 +1,67 @@
+# 证据表 · audac
+# 生成：scripts/build_evidence.py（evidence_id / source_id / source_span / original_quote 不要手改）
+# 手填：field =「<字段组>/<项目>」，claim_scope = 五级之一
+# 空 field 或空 claim_scope 视为未登记，check_evidence.py 报 E。
+schema_version: 1
+kind: evidence-table
+ku_id: institutions/audac.md
+ku_type: institution
+doc_id: ch28-united-states
+independence_group: book_ch28-united-states
+evidence:
+- evidence_id: evd-audac-001
+  field: 创作过程/成员
+  source_id: ch28-united-states
+  source_span: L135
+  original_quote: 几乎所有在“美国设计师画廊”举办过展览的设计师都加入了同年创办的“美国装饰艺术和手工艺联合会”（AUDAC）。
+  claim_scope: basic_fact
+  accessed_date: null
+- evidence_id: evd-audac-002
+  field: 创作过程/成员
+  source_id: ch28-united-states
+  source_span: L135
+  original_quote: 它部分上也是对1929年理查德·巴赫邀请一群 著名建筑师设计家具和装饰品，在大都会博物馆举办“建筑和工业艺术展”的一种回应。
+  claim_scope: basic_fact
+  accessed_date: null
+- evidence_id: evd-audac-003
+  field: 创作过程/展览
+  source_id: ch28-united-states
+  source_span: L135
+  original_quote: 1930年，AUDAC在奥地利人弗雷德里克·基斯勒（Frederick Kiesler, 1890—1965）的领导下，举办了自己的展览，反对巴赫的观点，即建筑师应在应用艺术领域承担领导作用。
+  claim_scope: basic_fact
+  accessed_date: null
+- evidence_id: evd-audac-004
+  field: 创作过程/展览
+  source_id: ch28-united-states
+  source_span: L135
+  original_quote: 但它将包括纺织品、家具、无线电机柜、工业设计、排版、建筑和应用艺术品等多种多样的物品放在一起。
+  claim_scope: basic_fact
+  accessed_date: null
+- evidence_id: evd-audac-005
+  field: 创作过程/出版
+  source_id: ch28-united-states
+  source_span: L137
+  original_quote: 这本书赞美机械化生产，宣传一种舒适的中产阶级生活方式，将它作为设计的首要目的。
+  claim_scope: basic_fact
+  accessed_date: null
+- evidence_id: evd-audac-006
+  field: 创作过程/出版
+  source_id: ch28-united-states
+  source_span: L137
+  original_quote: 批评家刘易斯·芒福德(Lewis Mumford)是其中最极端的，他批评了炫耀性消费，表达对欧洲阶级体系的不满，呼唤一种“不势利和不存在阶级区隔”的新的设计伦理。
+  claim_scope: basic_fact
+  accessed_date: null
+- evidence_id: evd-audac-007
+  field: 创作过程/停摆
+  source_id: ch28-united-states
+  source_span: L139
+  original_quote: 如果不是大萧条 使 AUDAC 难以获得资金继续举办活动，它很可能成为美国版的德意志制造联盟或者法国装饰家—艺术家协会，因为它已经吸引了许多知名的工业设计师、应用艺术家、摄影师、平面设计师和建筑师。
+  claim_scope: basic_fact
+  accessed_date: null
+- evidence_id: evd-audac-008
+  field: 创作过程/停摆
+  source_id: ch28-united-states
+  source_span: L139
+  original_quote: 然而，德意志制造联盟在整个德国都有活跃的地方分会，AUDAC 则不同，它的会员集中在纽约，缺乏制造商和政府的支持以维持它的活动。
+  claim_scope: basic_fact
+  accessed_date: null

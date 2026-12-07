@@ -1,0 +1,39 @@
+# 证据表 · iran-airlines
+# 生成：scripts/build_evidence.py（evidence_id / source_id / source_span / original_quote 不要手改）
+# 手填：field =「<字段组>/<项目>」，claim_scope = 五级之一
+# 空 field 或空 claim_scope 视为未登记，check_evidence.py 报 E。
+schema_version: 1
+kind: evidence-table
+ku_id: institutions/iran-airlines.md
+ku_type: institution
+doc_id: ch32-middle-east
+independence_group: book_ch32-middle-east
+evidence:
+- evidence_id: evd-iran-airlines-001
+  field: 创作过程/容克斯
+  source_id: ch32-middle-east
+  source_span: L979
+  original_quote: 1927年，伊朗政府还同德国航空公司容克斯（Junkers）一起成立了一家商业航空公司，即伊朗容克斯航空公司（Junkers Airline Company of Iran）。
+  claim_scope: basic_fact
+  accessed_date: null
+- evidence_id: evd-iran-airlines-002
+  field: 创作过程/运营
+  source_id: ch32-middle-east
+  source_span: L979
+  original_quote: 容克斯（Junkers）建成了多条航线运送旅客，同时发送信件，但是该企业没有像铁路那样成功。
+  claim_scope: basic_fact
+  accessed_date: null
+- evidence_id: evd-iran-airlines-003
+  field: 创作过程/国家航空
+  source_id: ch32-middle-east
+  source_span: L981
+  original_quote: 1932年结束合作关系，直到1938年，国内的航空旅行出现了缺口，当时，邮政和电话部门购买了几架英国飞机，并培训飞行员，同时创办了伊朗国家航空公司。
+  claim_scope: basic_fact
+  accessed_date: null
+- evidence_id: evd-iran-airlines-004
+  field: 创作过程/信件
+  source_id: ch32-middle-east
+  source_span: L981
+  original_quote: 虽然主要是为了传递信件，这些飞机仍然运送少量旅客。
+  claim_scope: basic_fact
+  accessed_date: null

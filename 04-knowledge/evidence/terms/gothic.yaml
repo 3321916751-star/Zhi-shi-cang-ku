@@ -1,0 +1,32 @@
+# 证据表 · gothic
+# 生成：scripts/build_evidence.py（evidence_id / source_id / source_span / original_quote 不要手改）
+# 手填：field =「<字段组>/<项目>」，claim_scope = 五级之一
+# 空 field 或空 claim_scope 视为未登记，check_evidence.py 报 E。
+schema_version: 1
+kind: evidence-table
+ku_id: terms/gothic.md
+ku_type: term
+doc_id: ch04-medieval-islamic
+independence_group: book_ch04-medieval-islamic
+evidence:
+- evidence_id: evd-gothic-001
+  field: 基本信息/特征
+  source_id: ch04-medieval-islamic
+  source_span: L97
+  original_quote: 哥特式（Gothic）教堂高耸入云的尖塔，雕刻着精美圣徒肖像的外墙，以及令人惊叹的内部空间，无一不展现了真正的中世纪美学。
+  claim_scope: source_claim
+  accessed_date: null
+- evidence_id: evd-gothic-002
+  field: 基本信息/起始
+  source_id: ch04-medieval-islamic
+  source_span: L97
+  original_quote: 教堂建筑黄金时代，有时亦称为“教堂的十字军东征”（cathedral crusade），最早始于12世纪，持续时间超过150年。
+  claim_scope: basic_fact
+  accessed_date: null
+- evidence_id: evd-gothic-003
+  field: 来源实例/建筑
+  source_id: ch04-medieval-islamic
+  source_span: L97
+  original_quote: 这一时期建造的大教堂包括巴黎圣母院（Notre-Dame de Paris）、沙特尔大教堂（Chartres）及鲁昂大教堂（Rouen）。
+  claim_scope: basic_fact
+  accessed_date: null

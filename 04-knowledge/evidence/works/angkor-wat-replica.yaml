@@ -1,0 +1,32 @@
+# 证据表 · angkor-wat-replica
+# 生成：scripts/build_evidence.py（evidence_id / source_id / source_span / original_quote 不要手改）
+# 手填：field =「<字段组>/<项目>」，claim_scope = 五级之一
+# 空 field 或空 claim_scope 视为未登记，check_evidence.py 报 E。
+schema_version: 1
+kind: evidence-table
+ku_id: works/angkor-wat-replica.md
+ku_type: work
+doc_id: ch22-france
+independence_group: book_ch22-france
+evidence:
+- evidence_id: evd-angkor-wat-replica-001
+  field: 基本信息/建造
+  source_id: ch22-france
+  source_span: L245
+  original_quote: 在所有法国殖民地展厅中，最令人印象深刻的是柬埔寨吴哥窑的复制品，这是由查尔斯和加布里埃尔·布兰奇的“法国建筑公司”建造的。
+  claim_scope: basic_fact
+  accessed_date: null
+- evidence_id: evd-angkor-wat-replica-002
+  field: 评价与研究/评价
+  source_id: ch22-france
+  source_span: L245
+  original_quote: 根据一位批评家的说法，这个展厅更代表了由于本地武装斗争消失而法国人现在试图恢复的文化，却并不那么能代表当代柬埔寨的伟大文化遗产。
+  claim_scope: basic_fact
+  accessed_date: null
+- evidence_id: evd-angkor-wat-replica-003
+  field: 创作过程/内容
+  source_id: ch22-france
+  source_span: L245
+  original_quote: 为了传达这种印象，设计的一项重要任务就是重现法帝国多元文化环境下的舒适的本地生活的形象。
+  claim_scope: basic_fact
+  accessed_date: null

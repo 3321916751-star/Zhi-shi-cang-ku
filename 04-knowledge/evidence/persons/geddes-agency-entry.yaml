@@ -1,0 +1,25 @@
+# 证据表 · geddes-agency-entry
+# 生成：scripts/build_evidence.py（evidence_id / source_id / source_span / original_quote 不要手改）
+# 手填：field =「<字段组>/<项目>」，claim_scope = 五级之一
+# 空 field 或空 claim_scope 视为未登记，check_evidence.py 报 E。
+schema_version: 1
+kind: evidence-table
+ku_id: persons/geddes-agency-entry.md
+ku_type: person
+doc_id: ch28-united-states
+independence_group: book_ch28-united-states
+evidence:
+- evidence_id: evd-geddes-agency-entry-001
+  field: 创作过程/介绍
+  source_id: ch28-united-states
+  source_span: L293
+  original_quote: 事实上，贝尔·盖迪斯正是通过智威汤逊广告公司总裁斯坦利·里索介绍，才在20世纪20年代末开始为制造商工作。
+  claim_scope: basic_fact
+  accessed_date: null
+- evidence_id: evd-geddes-agency-entry-002
+  field: 创作过程/事务所
+  source_id: ch28-united-states
+  source_span: L293
+  original_quote: 1927年他创办了自己的事务所，是这些重要的美国工业设计师中的第一个，他从智威汤逊广告公司的客户那里承接到各种概念设计项目，从设计西蒙公司的现代风格的家具到为托莱多量器公司的重新设计量器和绘制新工厂大楼的草图。
+  claim_scope: basic_fact
+  accessed_date: null

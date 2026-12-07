@@ -1,0 +1,25 @@
+# 证据表 · ezra-pound
+# 生成：scripts/build_evidence.py（evidence_id / source_id / source_span / original_quote 不要手改）
+# 手填：field =「<字段组>/<项目>」，claim_scope = 五级之一
+# 空 field 或空 claim_scope 视为未登记，check_evidence.py 报 E。
+schema_version: 1
+kind: evidence-table
+ku_id: persons/ezra-pound.md
+ku_type: person
+doc_id: ch18-avant-garde
+independence_group: book_ch18-avant-garde
+evidence:
+- evidence_id: evd-ezra-pound-001
+  field: 基本信息/身份
+  source_id: ch18-avant-garde
+  source_span: L529
+  original_quote: 尽管在马里内蒂影响下，只将一个英国画家C.R.W.内文森（C.R.W.Nevinson,1889—1946年）转变为未来主义者，其他的艺术家特别是美国外籍诗人埃兹拉·庞德（Ezra Pound）也充分 地运用他的想法形成了与之类似的自己的运动。
+  claim_scope: basic_fact
+  accessed_date: null
+- evidence_id: evd-ezra-pound-002
+  field: 创作过程/命名
+  source_id: ch18-avant-garde
+  source_span: L529
+  original_quote: 庞德将其命名为旋涡主义画派（Vorticism），他从“漩涡”（vortex）中衍生出的一种能量的集中。
+  claim_scope: basic_fact
+  accessed_date: null

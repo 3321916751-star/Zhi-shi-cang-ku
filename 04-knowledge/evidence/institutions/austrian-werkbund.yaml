@@ -1,0 +1,32 @@
+# 证据表 · austrian-werkbund
+# 生成：scripts/build_evidence.py（evidence_id / source_id / source_span / original_quote 不要手改）
+# 手填：field =「<字段组>/<项目>」，claim_scope = 五级之一
+# 空 field 或空 claim_scope 视为未登记，check_evidence.py 报 E。
+schema_version: 1
+kind: evidence-table
+ku_id: institutions/austrian-werkbund.md
+ku_type: institution
+doc_id: ch25-central-eastern-europe
+independence_group: book_ch25-central-eastern-europe
+evidence:
+- evidence_id: evd-austrian-werkbund-001
+  field: 基本信息/成立
+  source_id: ch25-central-eastern-europe
+  source_span: L553
+  original_quote: 奥地利制造联盟是其在德国母公司的一个分支协会，成立于1912年，但远不及德国公司活跃。
+  claim_scope: basic_fact
+  accessed_date: null
+- evidence_id: evd-austrian-werkbund-002
+  field: 创作过程/重振
+  source_id: ch25-central-eastern-europe
+  source_span: L555
+  original_quote: 1928年左右，约瑟夫·弗兰克领导了一项 运动，使该协会重新振作起来，从而选出了新的领导班子。
+  claim_scope: basic_fact
+  accessed_date: null
+- evidence_id: evd-austrian-werkbund-003
+  field: 创作过程/分裂
+  source_id: ch25-central-eastern-europe
+  source_span: L561
+  original_quote: 到1933年年底，奥地利工艺已经分成了两个阵营：“老工艺”几乎包括所有的社会主义者和犹太人；而“新工艺”主要包括那些跟随霍夫曼的保守派和罗马天主教成员。
+  claim_scope: basic_fact
+  accessed_date: null

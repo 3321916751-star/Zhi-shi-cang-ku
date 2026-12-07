@@ -1,0 +1,39 @@
+# 证据表 · finnish-pavilion-1900
+# 生成：scripts/build_evidence.py（evidence_id / source_id / source_span / original_quote 不要手改）
+# 手填：field =「<字段组>/<项目>」，claim_scope = 五级之一
+# 空 field 或空 claim_scope 视为未登记，check_evidence.py 报 E。
+schema_version: 1
+kind: evidence-table
+ku_id: places/finnish-pavilion-1900.md
+ku_type: place
+doc_id: ch12-art-nouveau
+independence_group: book_ch12-art-nouveau
+evidence:
+- evidence_id: evd-finnish-pavilion-1900-001
+  field: 题名/中文名
+  source_id: ch12-art-nouveau
+  source_span: L600
+  original_quote: “民族浪漫主义”风格在巴黎首次展现于国际观众面前是在赫曼·格——塞利乌斯（Herman Gesellius, 1874—1916年）、阿勒玛斯·林格伦（Armas Lindgren, 1874—1929年）和埃利尔·沙里宁（Eliel Saarinen, 1873—1950年）的建筑公司为1900年的法国国际博览会所设计的芬兰馆中央大厅中。
+  claim_scope: basic_fact
+  accessed_date: null
+- evidence_id: evd-finnish-pavilion-1900-002
+  field: 创作过程/壁画
+  source_id: ch12-art-nouveau
+  source_span: L600
+  original_quote: 在这儿，人们可以看到传统教堂的拱形穹顶上有由艺术家阿克塞利·卡伦-卡勒拉（Akseli Gallen-Kallela, 1865—1931年）所画的受芬兰历史和文化所启发的爱国主义壁画。
+  claim_scope: basic_fact
+  accessed_date: null
+- evidence_id: evd-finnish-pavilion-1900-003
+  field: 创作过程/装饰
+  source_id: ch12-art-nouveau
+  source_span: L600
+  original_quote: 还有令人联想起维京船头的木雕图案，或许增色了古老北欧部落会议厅的质朴家具。
+  claim_scope: basic_fact
+  accessed_date: null
+- evidence_id: evd-finnish-pavilion-1900-004
+  field: 创作过程/鸢尾花屋
+  source_id: ch12-art-nouveau
+  source_span: L600
+  original_quote: 展馆里的鸢尾花屋（Iris Room）是由鸢尾花工作室搭建的，该工作室由瑞典人肯特·路易斯·斯派尔（Count Louis Sparre, 1863—1964年）在芬兰东部小城波尔沃（Porvoo）成立。
+  claim_scope: basic_fact
+  accessed_date: null

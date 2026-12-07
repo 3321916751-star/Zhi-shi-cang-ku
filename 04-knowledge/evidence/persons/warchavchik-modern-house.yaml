@@ -1,0 +1,39 @@
+# 证据表 · warchavchik-modern-house
+# 生成：scripts/build_evidence.py（evidence_id / source_id / source_span / original_quote 不要手改）
+# 手填：field =「<字段组>/<项目>」，claim_scope = 五级之一
+# 空 field 或空 claim_scope 视为未登记，check_evidence.py 报 E。
+schema_version: 1
+kind: evidence-table
+ku_id: persons/warchavchik-modern-house.md
+ku_type: person
+doc_id: ch29-latin-america-caribbean
+independence_group: book_ch29-latin-america-caribbean
+evidence:
+- evidence_id: evd-warchavchik-modern-house-001
+  field: 创作过程/引入
+  source_id: ch29-latin-america-caribbean
+  source_span: L471
+  original_quote: 其中便包括俄罗斯移民建筑师格雷戈里·沃彻维奇克（Gregori Warchavchik，1896—1972），正是他将现代建筑引入巴西。
+  claim_scope: basic_fact
+  accessed_date: null
+- evidence_id: evd-warchavchik-modern-house-002
+  field: 创作过程/住宅
+  source_id: ch29-latin-america-caribbean
+  source_span: L471
+  original_quote: 格雷戈里于1923年来到圣保罗，到1928年，他为自己建造了一座房子，被认为是该国的第一个现代住宅。
+  claim_scope: basic_fact
+  accessed_date: null
+- evidence_id: evd-warchavchik-modern-house-003
+  field: 创作过程/展厅
+  source_id: ch29-latin-america-caribbean
+  source_span: L471
+  original_quote: 两年后，格雷戈里又建了第二所房子，即“现代主义房屋”（Casa Modernista），并将之作为展厅向公众开放。
+  claim_scope: basic_fact
+  accessed_date: null
+- evidence_id: evd-warchavchik-modern-house-004
+  field: 创作过程/家具
+  source_id: ch29-latin-america-caribbean
+  source_span: L471
+  original_quote: 格雷戈里所设计的大量现代家具都在该展厅的不同房间里展示，这也让公众有机会看到现代室内可能的样子。
+  claim_scope: basic_fact
+  accessed_date: null

@@ -1,0 +1,39 @@
+# 证据表 · gorey-advertising-figures
+# 生成：scripts/build_evidence.py（evidence_id / source_id / source_span / original_quote 不要手改）
+# 手填：field =「<字段组>/<项目>」，claim_scope = 五级之一
+# 空 field 或空 claim_scope 视为未登记，check_evidence.py 报 E。
+schema_version: 1
+kind: evidence-table
+ku_id: terms/gorey-advertising-figures.md
+ku_type: term
+doc_id: ch32-middle-east
+independence_group: book_ch32-middle-east
+evidence:
+- evidence_id: evd-gorey-advertising-figures-001
+  field: 创作过程/人物
+  source_id: ch32-middle-east
+  source_span: L89
+  original_quote: 与霍尔维恩（Hohlwein）类似，伊哈珀·胡鲁斯·戈里（Ihap Hulusi Gorey）通常在自己的海报及广告设计中加入人物形象，由此将广告中的产品、机构或者服务与特定消费群体关联起来。
+  claim_scope: basic_fact
+  accessed_date: null
+- evidence_id: evd-gorey-advertising-figures-002
+  field: 创作过程/中产
+  source_id: ch32-middle-east
+  source_span: L89
+  original_quote: 他所刻画的中产阶级大多身着现代服饰，从而加强了阿塔图尔克所倡导的土耳其市民采纳西方时尚的政策。
+  claim_scope: basic_fact
+  accessed_date: null
+- evidence_id: evd-gorey-advertising-figures-003
+  field: 创作过程/客户
+  source_id: ch32-middle-east
+  source_span: L89
+  original_quote: 国内的客户主要有食品、酒类、咖啡生产商，以及一些国内企业生产制造的非工业化产品；国外的客户主要有拜耳（Bayer）、倍耐力（Pirelli）、柯达（Kodak）。
+  claim_scope: basic_fact
+  accessed_date: null
+- evidence_id: evd-gorey-advertising-figures-004
+  field: 创作过程/家电
+  source_id: ch32-middle-east
+  source_span: L89
+  original_quote: 伊哈珀·胡鲁斯·戈里（Ihap Hulusi Gorey）还经常为美国和德国的波尔拉兄弟（Bourla Brothers）家用电器产品绘制广告和海报。
+  claim_scope: basic_fact
+  accessed_date: null

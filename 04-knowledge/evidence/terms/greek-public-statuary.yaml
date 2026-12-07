@@ -1,0 +1,67 @@
+# 证据表 · greek-public-statuary
+# 生成：scripts/build_evidence.py（evidence_id / source_id / source_span / original_quote 不要手改）
+# 手填：field =「<字段组>/<项目>」，claim_scope = 五级之一
+# 空 field 或空 claim_scope 视为未登记，check_evidence.py 报 E。
+schema_version: 1
+kind: evidence-table
+ku_id: terms/greek-public-statuary.md
+ku_type: term
+doc_id: ch03-classical-byzantine
+independence_group: book_ch03-classical-byzantine
+evidence:
+- evidence_id: evd-greek-public-statuary-001
+  field: 历史用法/图像与文本
+  source_id: ch03-classical-byzantine
+  source_span: L24
+  original_quote: 尽管希腊哲学家擅长在道德、社会关切的问题及美好生活本质方面进行抽象思考，但在希腊社会中图像比文本扮演着更为重要的角色。
+  claim_scope: source_claim
+  accessed_date: null
+- evidence_id: evd-greek-public-statuary-002
+  field: 基本信息/时期
+  source_id: ch03-classical-byzantine
+  source_span: L24
+  original_quote: 特别是在古风时期及古典时期早期，希腊民众的读写能力较弱，因此图像在公共交流中起着尤为重要的作用。
+  claim_scope: basic_fact
+  accessed_date: null
+- evidence_id: evd-greek-public-statuary-003
+  field: 历史用法/作家使用
+  source_id: ch03-classical-byzantine
+  source_span: L24
+  original_quote: 阿里斯托芬、亚里士多德等作家也会参考悬挂在店铺上方公共标示牌上的图像。
+  claim_scope: basic_fact
+  accessed_date: null
+- evidence_id: evd-greek-public-statuary-004
+  field: 历史用法/制作方式不明
+  source_id: ch03-classical-byzantine
+  source_span: L24
+  original_quote: 然而，不仅是标示牌上的内容，而且连这些图像是雕刻还是绘制上去的都无从知晓。
+  claim_scope: source_claim
+  accessed_date: null
+- evidence_id: evd-greek-public-statuary-005
+  field: 基本信息/载体
+  source_id: ch03-classical-byzantine
+  source_span: L24
+  original_quote: 通过雕像和神殿中楣的绘画，希腊神祇、英雄、运动员及战士的新形象更多刻画在公共建筑物、集贸市场甚至是房门入口。
+  claim_scope: basic_fact
+  accessed_date: null
+- evidence_id: evd-greek-public-statuary-006
+  field: 释义/形象特征
+  source_id: ch03-classical-byzantine
+  source_span: L24
+  original_quote: 这些图形以理想的男性和女性身体为特色，它们通常更倾向于赞美男性英雄的成就。
+  claim_scope: source_claim
+  accessed_date: null
+- evidence_id: evd-greek-public-statuary-007
+  field: 概念辨析/与商店标示牌
+  source_id: ch03-classical-byzantine
+  source_span: L24
+  original_quote: 公共雕像与起着标示商店和最早广告作用的标示牌不同，它们呈现出对理想化行为的表达。
+  claim_scope: source_claim
+  accessed_date: null
+- evidence_id: evd-greek-public-statuary-008
+  field: 释义/功能
+  source_id: ch03-classical-byzantine
+  source_span: L24
+  original_quote: 雕像是以物化的形式来塑造公共价值，通过雕像向公众树立行为典范，正如广告以更为商业化的方式在未来社会中发挥的作用一样。
+  claim_scope: interpretive_claim
+  accessed_date: null

@@ -1,0 +1,39 @@
+# 证据表 · japan-aviation-research
+# 生成：scripts/build_evidence.py（evidence_id / source_id / source_span / original_quote 不要手改）
+# 手填：field =「<字段组>/<项目>」，claim_scope = 五级之一
+# 空 field 或空 claim_scope 视为未登记，check_evidence.py 报 E。
+schema_version: 1
+kind: evidence-table
+ku_id: institutions/japan-aviation-research.md
+ku_type: institution
+doc_id: ch36-asia-japan
+independence_group: book_ch36-asia-japan
+evidence:
+- evidence_id: evd-japan-aviation-research-001
+  field: 创作过程/研究小组
+  source_id: ch36-asia-japan
+  source_span: L182
+  original_quote: 通过对法国的飞机模型和进口的法尔芒框架的逆向研究，日本制造了它的第一架单引擎飞机。
+  claim_scope: basic_fact
+  accessed_date: null
+- evidence_id: evd-japan-aviation-research-002
+  field: 创作过程/一战
+  source_id: ch36-asia-japan
+  source_span: L182
+  original_quote: 第一次世界大战中，日本在中国与德军对抗中首次使用飞机，这也是促进日本在战后发展航空业的原因。
+  claim_scope: basic_fact
+  accessed_date: null
+- evidence_id: evd-japan-aviation-research-003
+  field: 创作过程/实验室
+  source_id: ch36-asia-japan
+  source_span: L182
+  original_quote: 1918年，东京大学建立了航空实验室，开始稳定地培养航空工程师。
+  claim_scope: basic_fact
+  accessed_date: null
+- evidence_id: evd-japan-aviation-research-004
+  field: 创作过程/自主
+  source_id: ch36-asia-japan
+  source_span: L182
+  original_quote: 开始的时候，他们在来自不同公司的受聘外国专家手下工作，但是慢慢地，他们取而代之，成为日本主要的工程师并负责为国家生产自己的新型飞机或发动机。
+  claim_scope: basic_fact
+  accessed_date: null

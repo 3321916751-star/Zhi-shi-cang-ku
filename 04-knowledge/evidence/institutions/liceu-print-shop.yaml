@@ -1,0 +1,25 @@
+# 证据表 · liceu-print-shop
+# 生成：scripts/build_evidence.py（evidence_id / source_id / source_span / original_quote 不要手改）
+# 手填：field =「<字段组>/<项目>」，claim_scope = 五级之一
+# 空 field 或空 claim_scope 视为未登记，check_evidence.py 报 E。
+schema_version: 1
+kind: evidence-table
+ku_id: institutions/liceu-print-shop.md
+ku_type: institution
+doc_id: ch29-latin-america-caribbean
+independence_group: book_ch29-latin-america-caribbean
+evidence:
+- evidence_id: evd-liceu-print-shop-001
+  field: 创作过程/运营
+  source_id: ch29-latin-america-caribbean
+  source_span: L553
+  original_quote: 大型印刷商中有一家是作为前文已经提及的圣保罗艺术与贸易学院（Liceu de Artes e Oficios de Sao Paulo）的一部分运营的。
+  claim_scope: basic_fact
+  accessed_date: null
+- evidence_id: evd-liceu-print-shop-002
+  field: 创作过程/设备
+  source_id: ch29-latin-america-caribbean
+  source_span: L553
+  original_quote: 它有着设备齐全的平面设计工作室和打印室，学院的师生们在这里可以印制出高质量的作品。
+  claim_scope: basic_fact
+  accessed_date: null

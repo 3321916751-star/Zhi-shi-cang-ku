@@ -1,0 +1,32 @@
+# 证据表 · lever-store-nigeria
+# 生成：scripts/build_evidence.py（evidence_id / source_id / source_span / original_quote 不要手改）
+# 手填：field =「<字段组>/<项目>」，claim_scope = 五级之一
+# 空 field 或空 claim_scope 视为未登记，check_evidence.py 报 E。
+schema_version: 1
+kind: evidence-table
+ku_id: institutions/lever-store-nigeria.md
+ku_type: institution
+doc_id: ch33-africa
+independence_group: book_ch33-africa
+evidence:
+- evidence_id: evd-lever-store-nigeria-001
+  field: 创作过程/尝试
+  source_id: ch33-africa
+  source_span: L68
+  original_quote: 欧洲商贸企业中有一个失败的例子，即肥皂制造商威廉姆·利华（William Lever）试图在非洲建立类似英国伍尔沃思商店（British Woolworth stores）的尝试。
+  claim_scope: basic_fact
+  accessed_date: null
+- evidence_id: evd-lever-store-nigeria-002
+  field: 创作过程/陈列
+  source_id: ch33-africa
+  source_span: L68
+  original_quote: 1922年左右，该公司在尼日利亚的拉各斯开了一家店，明码标价的商品陈列在柜台上的开敞式托盘里，出纳员坐在出口处收款。
+  claim_scope: basic_fact
+  accessed_date: null
+- evidence_id: evd-lever-store-nigeria-003
+  field: 创作过程/失败
+  source_id: ch33-africa
+  source_span: L68
+  original_quote: 然而，非洲消费者并没有顺利接受这种销售模式，此类商店无法与传统的市场摊位竞争，最终被迫关闭。
+  claim_scope: basic_fact
+  accessed_date: null

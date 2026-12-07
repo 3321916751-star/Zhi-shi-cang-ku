@@ -1,0 +1,40 @@
+# 证据表 · chapter35-china-art-books
+# 生成：scripts/build_evidence.py（evidence_id / source_id / source_span / original_quote 不要手改）
+# 手填：field =「<字段组>/<项目>」，claim_scope = 五级之一
+# 空 field 或空 claim_scope 视为未登记，check_evidence.py 报 E。
+schema_version: 1
+kind: evidence-table
+ku_id: publications/chapter35-china-art-books.md
+ku_type: publication
+doc_id: ch35-asia-china-siam
+independence_group: book_ch35-asia-china-siam
+evidence:
+- evidence_id: evd-chapter35-china-art-books-001
+  field: 创作过程/目录
+  source_id: ch35-asia-china-siam
+  source_span: L412
+  original_quote: 'Andrews, Julia F. and Kuiyi Shen. A Century in Crisis: Modernity and Tradition in the Art of Twentieth-Century China. With essays by Jonathan Spence, Shan Guolin, Christina Chu, Xue Yongnian,
+    and Mayching Kao. New York: Guggenheim Museum, 1998.'
+  claim_scope: basic_fact
+  accessed_date: null
+- evidence_id: evd-chapter35-china-art-books-002
+  field: 创作过程/革命
+  source_id: ch35-asia-china-siam
+  source_span: L460
+  original_quote: 'Crozier, Ralph. Art and Revolution in Modern China: The Lingnan (Cantonese) School of Painting, 1906–1951. Berkeley, Los Angeles, and London: University of California Press, 1988.'
+  claim_scope: basic_fact
+  accessed_date: null
+- evidence_id: evd-chapter35-china-art-books-003
+  field: 创作过程/苏立文
+  source_id: ch35-asia-china-siam
+  source_span: L628
+  original_quote: '—Art and Artists of Twentieth-Century China. Berkeley, Los Angeles, and London: University of California Press, 1996.'
+  claim_scope: basic_fact
+  accessed_date: null
+- evidence_id: evd-chapter35-china-art-books-004
+  field: 创作过程/辞典
+  source_id: ch35-asia-china-siam
+  source_span: L630
+  original_quote: '—Modern Chinese Artists: A Biographical Dictionary. Berkeley, Los Angeles, and London: University of California Press, 2006.'
+  claim_scope: basic_fact
+  accessed_date: null

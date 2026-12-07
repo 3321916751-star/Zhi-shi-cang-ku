@@ -1,0 +1,32 @@
+# 证据表 · bezalel-structure
+# 生成：scripts/build_evidence.py（evidence_id / source_id / source_span / original_quote 不要手改）
+# 手填：field =「<字段组>/<项目>」，claim_scope = 五级之一
+# 空 field 或空 claim_scope 视为未登记，check_evidence.py 报 E。
+schema_version: 1
+kind: evidence-table
+ku_id: institutions/bezalel-structure.md
+ku_type: institution
+doc_id: ch32-middle-east
+independence_group: book_ch32-middle-east
+evidence:
+- evidence_id: evd-bezalel-structure-001
+  field: 创作过程/三部分
+  source_id: ch32-middle-east
+  source_span: L367
+  original_quote: 斯科特兹（Boris Schatz）将学校分为3个部分：艺术学校，针对最有才华的学生；工作坊、夜校，针对各种各样的手工技能；博物馆，用来收藏犹太艺术珍品、文物、该地区的动植物。
+  claim_scope: basic_fact
+  accessed_date: null
+- evidence_id: evd-bezalel-structure-002
+  field: 创作过程/专业
+  source_id: ch32-middle-east
+  source_span: L367
+  original_quote: 1909年，贝扎雷学校拥有银器工艺、木石雕刻、木工等专业，以及一个专门研究镶嵌画的部门。
+  claim_scope: basic_fact
+  accessed_date: null
+- evidence_id: evd-bezalel-structure-003
+  field: 创作过程/增设
+  source_id: ch32-middle-east
+  source_span: L367
+  original_quote: 之后，开设了金属镶嵌工作室（Damascene work）——一种起源于大马士革的金属切割技艺、藤编家具、金属模锻和平版印刷等专业，工作坊的数量也在持续增加。
+  claim_scope: basic_fact
+  accessed_date: null

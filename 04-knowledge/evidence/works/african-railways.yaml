@@ -1,0 +1,46 @@
+# 证据表 · african-railways
+# 生成：scripts/build_evidence.py（evidence_id / source_id / source_span / original_quote 不要手改）
+# 手填：field =「<字段组>/<项目>」，claim_scope = 五级之一
+# 空 field 或空 claim_scope 视为未登记，check_evidence.py 报 E。
+schema_version: 1
+kind: evidence-table
+ku_id: works/african-railways.md
+ku_type: work
+doc_id: ch16-asia-africa-preindustrial
+independence_group: book_ch16-asia-africa-preindustrial
+evidence:
+- evidence_id: evd-african-railways-001
+  field: 题名/中文名
+  source_id: ch16-asia-africa-preindustrial
+  source_span: L202
+  original_quote: 西方列强在开发非洲的原材料用以出口时所面临的最大问题就是极不便利的运输条件。
+  claim_scope: basic_fact
+  accessed_date: null
+- evidence_id: evd-african-railways-002
+  field: 创作过程/作用
+  source_id: ch16-asia-africa-preindustrial
+  source_span: L202
+  original_quote: 这个问题通过引入铁路得以缓解，铁路作为先进科技的象征巩固了欧洲的统治，同时加强了列强收集和出口非洲广阔资源的能力。
+  claim_scope: basic_fact
+  accessed_date: null
+- evidence_id: evd-african-railways-003
+  field: 创作过程/市场
+  source_id: ch16-asia-africa-preindustrial
+  source_span: L202
+  original_quote: 修建铁路同时为英国、德国、法国和比利时的企业家打开了新市场，他们在为他们的机器设备和铁路机车寻找新出路。
+  claim_scope: basic_fact
+  accessed_date: null
+- evidence_id: evd-african-railways-004
+  field: 基本信息/客户
+  source_id: ch16-asia-africa-preindustrial
+  source_span: L202
+  original_quote: 大多数情况下，他们的客户是殖民政府。
+  claim_scope: basic_fact
+  accessed_date: null
+- evidence_id: evd-african-railways-005
+  field: 创作过程/规划
+  source_id: ch16-asia-africa-preindustrial
+  source_span: L202
+  original_quote: 因为很多不同的公司参与铁路建设，所以洲际铁路系统是以零敲碎打的模式创建起来的，缺少整体的规划。
+  claim_scope: basic_fact
+  accessed_date: null

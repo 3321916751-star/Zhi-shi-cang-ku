@@ -1,0 +1,53 @@
+# 证据表 · african-syllabaries
+# 生成：scripts/build_evidence.py（evidence_id / source_id / source_span / original_quote 不要手改）
+# 手填：field =「<字段组>/<项目>」，claim_scope = 五级之一
+# 空 field 或空 claim_scope 视为未登记，check_evidence.py 报 E。
+schema_version: 1
+kind: evidence-table
+ku_id: terms/african-syllabaries.md
+ku_type: term
+doc_id: ch33-africa
+independence_group: book_ch33-africa
+evidence:
+- evidence_id: evd-african-syllabaries-001
+  field: 创作过程/描绘
+  source_id: ch33-africa
+  source_span: L335
+  original_quote: 萨奇·马弗恩迪克瓦（Saki Mafundikwa）曾经描绘过一些音节表。
+  claim_scope: basic_fact
+  accessed_date: null
+- evidence_id: evd-african-syllabaries-002
+  field: 创作过程/班图
+  source_id: ch33-africa
+  source_span: L335
+  original_quote: 在南非，班图文字同时有语音和象形符号，包括对家庭成员、勇士、酋长和花盆的一些表达，以及传闻、战争、激情等一些抽象概念。
+  claim_scope: basic_fact
+  accessed_date: null
+- evidence_id: evd-african-syllabaries-003
+  field: 创作过程/索马里
+  source_id: ch33-africa
+  source_span: L335
+  original_quote: 1921年索马里学者坎纳德（Yaasiin Cismaan Kenadiid, 1919—1988）创建了索马里语音节表，不过并未被广泛使用。
+  claim_scope: basic_fact
+  accessed_date: null
+- evidence_id: evd-african-syllabaries-004
+  field: 创作过程/个人发明
+  source_id: ch33-africa
+  source_span: L335
+  original_quote: 另外一些由个人发明的音节表，例如卡马拉（Kisimi Kamara, 1890—1962），萨拉里昂的一位穆斯林裁缝，他在1921年为门德语创造了195个字符的音节表；库洛巴依（Woyo Couloubayi，生卒不详），在1930年为班巴拉语发明了音节表；祖伯（Wido Zobo，生卒不详），20世纪30年代在利比里亚，为洛马语发明了音节表；比利（Chief Gbili，生卒不详），在上世纪30年代为利比里亚的格贝列人创造了音节表。
+  claim_scope: basic_fact
+  accessed_date: null
+- evidence_id: evd-african-syllabaries-005
+  field: 创作过程/瓦赫
+  source_id: ch33-africa
+  source_span: L335
+  original_quote: 利比里亚的巴萨人拥有一种被称为“瓦赫”（Vah）的较为古老的书写形式，是巴萨人发明的最初用来逃避奴隶贸易的书写音节表。
+  claim_scope: basic_fact
+  accessed_date: null
+- evidence_id: evd-african-syllabaries-006
+  field: 创作过程/复兴
+  source_id: ch33-africa
+  source_span: L335
+  original_quote: 没落了一段时间之后，在1900年被托马斯·路易斯（Thomas Ghianvoodeh Lewis，生卒不详）重新使用，路易斯是利比里亚化学家，他创建了学校并教授这种语言。
+  claim_scope: basic_fact
+  accessed_date: null

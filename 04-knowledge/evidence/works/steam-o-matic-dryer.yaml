@@ -1,0 +1,39 @@
+# 证据表 · steam-o-matic-dryer
+# 生成：scripts/build_evidence.py（evidence_id / source_id / source_span / original_quote 不要手改）
+# 手填：field =「<字段组>/<项目>」，claim_scope = 五级之一
+# 空 field 或空 claim_scope 视为未登记，check_evidence.py 报 E。
+schema_version: 1
+kind: evidence-table
+ku_id: works/steam-o-matic-dryer.md
+ku_type: work
+doc_id: ch28-united-states
+independence_group: book_ch28-united-states
+evidence:
+- evidence_id: evd-steam-o-matic-dryer-001
+  field: 创作过程/产品
+  source_id: ch28-united-states
+  source_span: L399
+  original_quote: 虽然直到二战后史蒂文斯才赢得了更广泛的认可，但他在战前就设计了许多商业上获得成功的商品，比如世界第一款家用蒸汽电熨斗“蒸汽-O-马提克”（Steam-O-Matic）；新发明“汉密尔顿干衣机”，史蒂文斯为它设计了一个带圆角的白盒子，与贝尔·盖迪斯为美国标准公司设计的电炉相似。
+  claim_scope: basic_fact
+  accessed_date: null
+- evidence_id: evd-steam-o-matic-dryer-002
+  field: 创作过程/造型
+  source_id: ch28-united-states
+  source_span: L399
+  original_quote: 但是，他不是一个形式上的纯粹主义者，他在这款干衣机上添加了有凹槽垂直面板。
+  claim_scope: basic_fact
+  accessed_date: null
+- evidence_id: evd-steam-o-matic-dryer-003
+  field: 创作过程/凹槽
+  source_id: ch28-united-states
+  source_span: L399
+  original_quote: 这些凹槽的功能就像是窗户两侧的窗帘，能让史蒂文斯预想的用户——家庭主妇们，看到待洗的衣物在机器里翻腾。
+  claim_scope: basic_fact
+  accessed_date: null
+- evidence_id: evd-steam-o-matic-dryer-004
+  field: 创作过程/凹槽
+  source_id: ch28-united-states
+  source_span: L399
+  original_quote: 对这个设计元素的说明之一是它通过揭示烘干的过程，增强了家庭主妇为她的家庭服务的感觉。
+  claim_scope: basic_fact
+  accessed_date: null

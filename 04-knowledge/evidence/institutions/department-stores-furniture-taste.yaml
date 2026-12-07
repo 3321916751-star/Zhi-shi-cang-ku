@@ -1,0 +1,39 @@
+# 证据表 · department-stores-furniture-taste
+# 生成：scripts/build_evidence.py（evidence_id / source_id / source_span / original_quote 不要手改）
+# 手填：field =「<字段组>/<项目>」，claim_scope = 五级之一
+# 空 field 或空 claim_scope 视为未登记，check_evidence.py 报 E。
+schema_version: 1
+kind: evidence-table
+ku_id: institutions/department-stores-furniture-taste.md
+ku_type: institution
+doc_id: ch31-commonwealth
+independence_group: book_ch31-commonwealth
+evidence:
+- evidence_id: evd-department-stores-furniture-taste-001
+  field: 创作过程/影响
+  source_id: ch31-commonwealth
+  source_span: L31
+  original_quote: 大型百货商店，尤其是位于多伦多的伊顿公司（Eaton's）和辛普森公司，对塑造大众对家具的品位方面有着很大的影响。
+  claim_scope: basic_fact
+  accessed_date: null
+- evidence_id: evd-department-stores-furniture-taste-002
+  field: 创作过程/橱窗
+  source_id: ch31-commonwealth
+  source_span: L31
+  original_quote: 与巴黎的同行一样，它们通过橱窗展示来推广新风格，偶尔也会委托外界设计师设计原创作品。
+  claim_scope: basic_fact
+  accessed_date: null
+- evidence_id: evd-department-stores-furniture-taste-003
+  field: 创作过程/巴黎
+  source_id: ch31-commonwealth
+  source_span: L31
+  original_quote: 1925年，在巴黎艺术装饰博览会（Exposition des Arts Décoratifs）期间或是博览会后不久，T. 伊顿公司（T. Eaton Company）、伊顿公司的业主们和其他零售商纷纷在巴黎购买了法国现代艺术（art moderne）风格的家具与家装配件。
+  claim_scope: basic_fact
+  accessed_date: null
+- evidence_id: evd-department-stores-furniture-taste-004
+  field: 创作过程/售卖
+  source_id: ch31-commonwealth
+  source_span: L31
+  original_quote: 这些公司要么直接售卖这 些产品，要么仿制，同时还从密歇根州大急流城的工厂进口所谓的“法国”现代（moderne）风格家具。
+  claim_scope: basic_fact
+  accessed_date: null

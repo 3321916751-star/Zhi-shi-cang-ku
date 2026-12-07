@@ -1,0 +1,32 @@
+# 证据表 · rolaco-mac
+# 生成：scripts/build_evidence.py（evidence_id / source_id / source_span / original_quote 不要手改）
+# 手填：field =「<字段组>/<项目>」，claim_scope = 五级之一
+# 空 field 或空 claim_scope 视为未登记，check_evidence.py 报 E。
+schema_version: 1
+kind: evidence-table
+ku_id: institutions/rolaco-mac.md
+ku_type: institution
+doc_id: ch24-western-southern-europe
+independence_group: book_ch24-western-southern-europe
+evidence:
+- evidence_id: evd-rolaco-mac-001
+  field: 基本信息/成立
+  source_id: ch24-western-southern-europe
+  source_span: L711
+  original_quote: 在马德里，现代家具首屈一指的生产商是Rolaco-MAC公司，它成立于1932年，是当时两家金属家具公司合并的产物。
+  claim_scope: basic_fact
+  accessed_date: null
+- evidence_id: evd-rolaco-mac-002
+  field: 创作过程/产品
+  source_id: ch24-western-southern-europe
+  source_span: L711
+  original_quote: 该公司专注于生产钢管构成的家具，并拥有密斯·凡·德·罗和马谢·布鲁尔的产品在西班牙的独家生产权。
+  claim_scope: basic_fact
+  accessed_date: null
+- evidence_id: evd-rolaco-mac-003
+  field: 创作过程/合作
+  source_id: ch24-western-southern-europe
+  source_span: L711
+  original_quote: 这家公司也和马德里当地的设计师如加西亚·梅卡达（García Mercadal）和路易斯·费杜奇·鲁伊斯（Luiz Feduchi Ruiz, 1901—1975）合作。
+  claim_scope: basic_fact
+  accessed_date: null

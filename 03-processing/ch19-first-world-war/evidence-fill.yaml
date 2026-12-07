@@ -1,0 +1,453 @@
+schema_version: 1
+kind: evidence-fill
+note: 键：ku_id → evidence_id → [field, claim_scope]；由 scripts/make_cards.py 生成，可人工修订。
+fill:
+  events/first-world-war.md:
+    evd-first-world-war-001:
+    - 基本信息/时间
+    - basic_fact
+    evd-first-world-war-002:
+    - 基本信息/导火索
+    - basic_fact
+    evd-first-world-war-003:
+    - 创作过程/阵营
+    - basic_fact
+    evd-first-world-war-004:
+    - 创作过程/伤亡
+    - basic_fact
+    evd-first-world-war-005:
+    - 评价与研究/后果
+    - basic_fact
+  events/sarajevo-assassination.md:
+    evd-sarajevo-assassination-001:
+    - 创作过程/事件
+    - basic_fact
+    evd-sarajevo-assassination-002:
+    - 创作过程/后果
+    - basic_fact
+    evd-sarajevo-assassination-003:
+    - 创作过程/后果
+    - basic_fact
+  terms/wwi-trench-warfare.md:
+    evd-wwi-trench-warfare-001:
+    - 基本信息/背景
+    - basic_fact
+    evd-wwi-trench-warfare-002:
+    - 创作过程/战术
+    - basic_fact
+    evd-wwi-trench-warfare-003:
+    - 创作过程/战术
+    - basic_fact
+  publications/all-quiet-on-the-western-front.md:
+    evd-all-quiet-on-the-western-front-001:
+    - 创作过程/主题
+    - basic_fact
+  terms/maxim-gun.md:
+    evd-maxim-gun-001:
+    - 基本信息/时期
+    - basic_fact
+    evd-maxim-gun-002:
+    - 创作过程/改进
+    - basic_fact
+    evd-maxim-gun-003:
+    - 创作过程/德国型号
+    - basic_fact
+  works/vickers-machine-gun.md:
+    evd-vickers-machine-gun-001:
+    - 基本信息/来源
+    - basic_fact
+    evd-vickers-machine-gun-002:
+    - 基本信息/采用
+    - basic_fact
+    evd-vickers-machine-gun-003:
+    - 创作过程/用途
+    - basic_fact
+    evd-vickers-machine-gun-004:
+    - 创作过程/用途
+    - basic_fact
+  institutions/krupp.md:
+    evd-krupp-001:
+    - 基本信息/国家
+    - basic_fact
+    evd-krupp-002:
+    - 创作过程/代表产品
+    - basic_fact
+    evd-krupp-003:
+    - 创作过程/优势
+    - basic_fact
+  works/big-bertha.md:
+    evd-big-bertha-001:
+    - 基本信息/类型
+    - basic_fact
+    evd-big-bertha-002:
+    - 创作过程/战例
+    - basic_fact
+  works/long-max.md:
+    evd-long-max-001:
+    - 基本信息/尺寸
+    - basic_fact
+    evd-long-max-002:
+    - 创作过程/操作
+    - basic_fact
+    evd-long-max-003:
+    - 创作过程/射程
+    - basic_fact
+  terms/tank.md:
+    evd-tank-001:
+    - 评价与研究/定位
+    - basic_fact
+    evd-tank-002:
+    - 基本信息/结构
+    - basic_fact
+    evd-tank-003:
+    - 创作过程/规模
+    - basic_fact
+  works/little-willie.md:
+    evd-little-willie-001:
+    - 基本信息/身份
+    - basic_fact
+  works/mark-i-tank.md:
+    evd-mark-i-tank-001:
+    - 基本信息/版本
+    - basic_fact
+    evd-mark-i-tank-002:
+    - 创作过程/作战
+    - basic_fact
+  works/mark-v-tank.md:
+    evd-mark-v-tank-001:
+    - 创作过程/问题
+    - basic_fact
+    evd-mark-v-tank-002:
+    - 基本信息/改进
+    - basic_fact
+    evd-mark-v-tank-003:
+    - 基本信息/改进
+    - basic_fact
+    evd-mark-v-tank-004:
+    - 创作过程/采用
+    - basic_fact
+  works/char-schneider.md:
+    evd-char-schneider-001:
+    - 基本信息/制造商
+    - basic_fact
+    evd-char-schneider-002:
+    - 创作过程/结果
+    - basic_fact
+  works/maschinengewehr-08.md:
+    evd-maschinengewehr-08-001:
+    - 基本信息/类型
+    - basic_fact
+  terms/submarine-warfare.md:
+    evd-submarine-warfare-001:
+    - 基本信息/一方
+    - basic_fact
+    evd-submarine-warfare-002:
+    - 创作过程/手段
+    - basic_fact
+    evd-submarine-warfare-003:
+    - 创作过程/反制
+    - basic_fact
+    evd-submarine-warfare-004:
+    - 评价与研究/结果
+    - basic_fact
+  works/lusitania.md:
+    evd-lusitania-001:
+    - 创作过程/事件
+    - basic_fact
+  works/ua-submarine.md:
+    evd-ua-submarine-001:
+    - 基本信息/年份
+    - basic_fact
+  terms/anti-submarine-technologies.md:
+    evd-anti-submarine-technologies-001:
+    - 基本信息/技术
+    - basic_fact
+    evd-anti-submarine-technologies-002:
+    - 创作过程/效果
+    - basic_fact
+    evd-anti-submarine-technologies-003:
+    - 评价与研究/定位
+    - basic_fact
+  terms/military-aviation-wwi.md:
+    evd-military-aviation-wwi-001:
+    - 评价与研究/定位
+    - basic_fact
+    evd-military-aviation-wwi-002:
+    - 基本信息/初期功能
+    - basic_fact
+    evd-military-aviation-wwi-003:
+    - 基本信息/末期功能
+    - basic_fact
+    evd-military-aviation-wwi-004:
+    - 创作过程/结构
+    - basic_fact
+    evd-military-aviation-wwi-005:
+    - 创作过程/乘员
+    - basic_fact
+  persons/louis-charles-breguet.md:
+    evd-louis-charles-breguet-001:
+    - 基本信息/身份
+    - basic_fact
+    evd-louis-charles-breguet-002:
+    - 创作过程/材料
+    - basic_fact
+    evd-louis-charles-breguet-003:
+    - 评价与研究/定位
+    - basic_fact
+  works/breguet-14.md:
+    evd-breguet-14-001:
+    - 基本信息/材料
+    - basic_fact
+    evd-breguet-14-002:
+    - 创作过程/基础
+    - basic_fact
+    evd-breguet-14-003:
+    - 创作过程/用途
+    - basic_fact
+  works/nieuport-11-and-17.md:
+    evd-nieuport-11-and-17-001:
+    - 基本信息/型号
+    - basic_fact
+  works/junkers-j1.md:
+    evd-junkers-j1-001:
+    - 基本信息/完成
+    - basic_fact
+  works/zeppelin-airship.md:
+    evd-zeppelin-airship-001:
+    - 创作过程/结构
+    - basic_fact
+    evd-zeppelin-airship-002:
+    - 基本信息/命名
+    - basic_fact
+    evd-zeppelin-airship-003:
+    - 创作过程/用途
+    - basic_fact
+    evd-zeppelin-airship-004:
+    - 评价与研究/弱点
+    - basic_fact
+  terms/propaganda-term.md:
+    evd-propaganda-term-001:
+    - 基本信息/词源
+    - basic_fact
+    evd-propaganda-term-002:
+    - 基本信息/国内称谓
+    - basic_fact
+    evd-propaganda-term-003:
+    - 评价与研究/目的
+    - basic_fact
+    evd-propaganda-term-004:
+    - 创作过程/媒介
+    - basic_fact
+    evd-propaganda-term-005:
+    - 创作过程/形式
+    - basic_fact
+  institutions/german-wartime-propaganda-office.md:
+    evd-german-wartime-propaganda-office-001:
+    - 基本信息/目的
+    - basic_fact
+    evd-german-wartime-propaganda-office-002:
+    - 创作过程/机构
+    - basic_fact
+  institutions/british-war-propaganda-bureau.md:
+    evd-british-war-propaganda-bureau-001:
+    - 基本信息/指导
+    - basic_fact
+    evd-british-war-propaganda-bureau-002:
+    - 创作过程/目标
+    - basic_fact
+    evd-british-war-propaganda-bureau-003:
+    - 创作过程/手段
+    - basic_fact
+    evd-british-war-propaganda-bureau-004:
+    - 创作过程/手段
+    - basic_fact
+    evd-british-war-propaganda-bureau-005:
+    - 创作过程/手段
+    - basic_fact
+  institutions/committee-on-public-information.md:
+    evd-committee-on-public-information-001:
+    - 基本信息/成立
+    - basic_fact
+    evd-committee-on-public-information-002:
+    - 创作过程/领导
+    - basic_fact
+    evd-committee-on-public-information-003:
+    - 评价与研究/产出
+    - basic_fact
+  institutions/division-of-pictorial-publicity.md:
+    evd-division-of-pictorial-publicity-001:
+    - 基本信息/领导
+    - basic_fact
+    evd-division-of-pictorial-publicity-002:
+    - 创作过程/招募来源
+    - basic_fact
+    evd-division-of-pictorial-publicity-003:
+    - 创作过程/招募来源
+    - basic_fact
+    evd-division-of-pictorial-publicity-004:
+    - 创作过程/代表艺术家
+    - basic_fact
+  persons/charles-dana-gibson.md:
+    evd-charles-dana-gibson-001:
+    - 基本信息/职务
+    - basic_fact
+    evd-charles-dana-gibson-002:
+    - 创作过程/主张
+    - basic_fact
+  persons/george-creel.md:
+    evd-george-creel-001:
+    - 基本信息/身份
+    - basic_fact
+    evd-george-creel-002:
+    - 创作过程/举措
+    - basic_fact
+  terms/british-recruitment-posters.md:
+    evd-british-recruitment-posters-001:
+    - 基本信息/国家
+    - basic_fact
+    evd-british-recruitment-posters-002:
+    - 创作过程/背景
+    - basic_fact
+    evd-british-recruitment-posters-003:
+    - 基本信息/主体
+    - basic_fact
+  works/kitchener-poster.md:
+    evd-kitchener-poster-001:
+    - 基本信息/设计者
+    - basic_fact
+    evd-kitchener-poster-002:
+    - 评价与研究/策略
+    - basic_fact
+  works/british-womens-appeal-poster.md:
+    evd-british-womens-appeal-poster-001:
+    - 基本信息/设计者
+    - basic_fact
+  works/daddy-what-did-you-do.md:
+    evd-daddy-what-did-you-do-001:
+    - 基本信息/设计者
+    - basic_fact
+    evd-daddy-what-did-you-do-002:
+    - 创作过程/画面
+    - basic_fact
+  persons/frank-brangwyn.md:
+    evd-frank-brangwyn-001:
+    - 基本信息/身份
+    - basic_fact
+  terms/american-poster-style.md:
+    evd-american-poster-style-001:
+    - 基本信息/作者背景
+    - basic_fact
+    evd-american-poster-style-002:
+    - 创作过程/风格
+    - basic_fact
+  works/uncle-sam-i-want-you.md:
+    evd-uncle-sam-i-want-you-001:
+    - 基本信息/设计者
+    - basic_fact
+    evd-uncle-sam-i-want-you-002:
+    - 创作过程/图像
+    - basic_fact
+    evd-uncle-sam-i-want-you-003:
+    - 创作过程/文字
+    - basic_fact
+  works/christie-girl.md:
+    evd-christie-girl-001:
+    - 基本信息/设计者
+    - basic_fact
+    evd-christie-girl-002:
+    - 创作过程/策略
+    - basic_fact
+  terms/german-brute-posters.md:
+    evd-german-brute-posters-001:
+    - 基本信息/对象
+    - basic_fact
+    evd-german-brute-posters-002:
+    - 创作过程/图像
+    - basic_fact
+    evd-german-brute-posters-003:
+    - 创作过程/图像
+    - basic_fact
+    evd-german-brute-posters-004:
+    - 创作过程/图像
+    - basic_fact
+  terms/german-wartime-posters.md:
+    evd-german-wartime-posters-001:
+    - 评价与研究/定位
+    - basic_fact
+    evd-german-wartime-posters-002:
+    - 基本信息/委托
+    - basic_fact
+    evd-german-wartime-posters-003:
+    - 创作过程/设计师
+    - basic_fact
+    evd-german-wartime-posters-004:
+    - 创作过程/主题
+    - basic_fact
+  terms/german-blackletter.md:
+    evd-german-blackletter-001:
+    - 创作过程/比较
+    - basic_fact
+    evd-german-blackletter-002:
+    - 创作过程/理由
+    - basic_fact
+  works/ludendorff-disabled-fund-poster.md:
+    evd-ludendorff-disabled-fund-poster-001:
+    - 基本信息/对象
+    - basic_fact
+    evd-ludendorff-disabled-fund-poster-002:
+    - 创作过程/图像
+    - basic_fact
+    evd-ludendorff-disabled-fund-poster-003:
+    - 创作过程/图像
+    - basic_fact
+    evd-ludendorff-disabled-fund-poster-004:
+    - 创作过程/构图
+    - basic_fact
+  persons/louis-raemakers.md:
+    evd-louis-raemakers-001:
+    - 基本信息/身份
+    - basic_fact
+    evd-louis-raemakers-002:
+    - 创作过程/目的
+    - basic_fact
+  institutions/allied-national-poster-designers.md:
+    evd-allied-national-poster-designers-001:
+    - 基本信息/国家
+    - basic_fact
+  terms/posters-and-avant-garde.md:
+    evd-posters-and-avant-garde-001:
+    - 基本信息/特征
+    - basic_fact
+    evd-posters-and-avant-garde-002:
+    - 评价与研究/定位
+    - basic_fact
+  publications/wwi-poster-bibliography.md:
+    evd-wwi-poster-bibliography-001:
+    - 基本信息/类型
+    - basic_fact
+    evd-wwi-poster-bibliography-002:
+    - 基本信息/代表
+    - basic_fact
+    evd-wwi-poster-bibliography-003:
+    - 评价与研究/定位
+    - basic_fact
+  publications/wwi-weapons-bibliography.md:
+    evd-wwi-weapons-bibliography-001:
+    - 基本信息/类型
+    - basic_fact
+    evd-wwi-weapons-bibliography-002:
+    - 基本信息/代表
+    - basic_fact
+    evd-wwi-weapons-bibliography-003:
+    - 创作过程/主题
+    - basic_fact
+  terms/maxim-machine-gun-wwi.md:
+    evd-maxim-machine-gun-wwi-001:
+    - 基本信息/时期
+    - basic_fact
+    evd-maxim-machine-gun-wwi-002:
+    - 创作过程/改进
+    - basic_fact
+    evd-maxim-machine-gun-wwi-003:
+    - 创作过程/德国型号
+    - basic_fact

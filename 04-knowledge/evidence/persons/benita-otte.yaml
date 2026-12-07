@@ -1,0 +1,25 @@
+# 证据表 · benita-otte
+# 生成：scripts/build_evidence.py（evidence_id / source_id / source_span / original_quote 不要手改）
+# 手填：field =「<字段组>/<项目>」，claim_scope = 五级之一
+# 空 field 或空 claim_scope 视为未登记，check_evidence.py 报 E。
+schema_version: 1
+kind: evidence-table
+ku_id: persons/benita-otte.md
+ku_type: person
+doc_id: ch21-weimar-germany
+independence_group: book_ch21-weimar-germany
+evidence:
+- evidence_id: evd-benita-otte-001
+  field: 创作过程/作品
+  source_id: ch21-weimar-germany
+  source_span: L159
+  original_quote: 例如，编织工作室中的学生贝妮塔·奥特（Benita Otte, 1892—1976）创作的样式复杂的手工编织地毯中充分地展现了纤维、色彩、形状和质感之间的对比及互补关系（图21.09）。
+  claim_scope: basic_fact
+  accessed_date: null
+- evidence_id: evd-benita-otte-002
+  field: 创作过程/教学
+  source_id: ch21-weimar-germany
+  source_span: L365
+  original_quote: 奥特掌管着纺织工作室，她在这里开设的课程更倾向于开放式的艺术实验，而非如德绍那样具有发展前景的机械化生产；迪克曼管理着家具工作室，他所有的设计都是用木材或悬臂钢制成的家具；在陶瓷方面，玛格丽特·弗里德兰德-维尔登海恩圆满地完成了前文所提到过的柏林皇家瓷厂在哈雷的订单；另一位毕业于金属工作室的高才生沃尔夫冈·廷佩尔（Wolfgang Tümpel, 1903—1978）则成为在灯具、碗、茶壶以及其他金属产品方面备受赞誉的设计师。
+  claim_scope: basic_fact
+  accessed_date: null

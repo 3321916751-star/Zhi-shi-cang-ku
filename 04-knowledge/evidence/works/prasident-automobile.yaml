@@ -1,0 +1,32 @@
+# 证据表 · prasident-automobile
+# 生成：scripts/build_evidence.py（evidence_id / source_id / source_span / original_quote 不要手改）
+# 手填：field =「<字段组>/<项目>」，claim_scope = 五级之一
+# 空 field 或空 claim_scope 视为未登记，check_evidence.py 报 E。
+schema_version: 1
+kind: evidence-table
+ku_id: works/prasident-automobile.md
+ku_type: work
+doc_id: ch11-exhibitions-europe
+independence_group: book_ch11-exhibitions-europe
+evidence:
+- evidence_id: evd-prasident-automobile-001
+  field: 基本信息/年份
+  source_id: ch11-exhibitions-europe
+  source_span: L236
+  original_quote: 1898年，该地区生产出了它的第一台汽车，“总裁”（Präsident），该车是受到了卡尔·本茨在德国创造的辉腾汽车（Phaeton）的启发。
+  claim_scope: basic_fact
+  accessed_date: null
+- evidence_id: evd-prasident-automobile-002
+  field: 评价与研究/定位
+  source_id: ch11-exhibitions-europe
+  source_span: L236
+  original_quote: “总裁”看起来更像是一个不用马的车，而不是一辆汽车，是中欧生产的第一辆汽车，也是世界最早的几辆车之一。
+  claim_scope: source_claim
+  accessed_date: null
+- evidence_id: evd-prasident-automobile-003
+  field: 创作过程/车体
+  source_id: ch11-exhibitions-europe
+  source_span: L236
+  original_quote: 木制车体，其设计源于公司以前制作木马车厢的经验，放在一个钢架上，而车轮也跟车体一样，遵循着马车的先例。
+  claim_scope: basic_fact
+  accessed_date: null

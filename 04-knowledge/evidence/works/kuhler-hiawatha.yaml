@@ -1,0 +1,46 @@
+# 证据表 · kuhler-hiawatha
+# 生成：scripts/build_evidence.py（evidence_id / source_id / source_span / original_quote 不要手改）
+# 手填：field =「<字段组>/<项目>」，claim_scope = 五级之一
+# 空 field 或空 claim_scope 视为未登记，check_evidence.py 报 E。
+schema_version: 1
+kind: evidence-table
+ku_id: works/kuhler-hiawatha.md
+ku_type: work
+doc_id: ch28-united-states
+independence_group: book_ch28-united-states
+evidence:
+- evidence_id: evd-kuhler-hiawatha-001
+  field: 创作过程/顾问
+  source_id: ch28-united-states
+  source_span: L596
+  original_quote: 1932 年开始，奥托·库勒通过担任美国机车公司（ALCO）的顾问，巩固了作为流线型 机车设计师的声望。
+  claim_scope: basic_fact
+  accessed_date: null
+- evidence_id: evd-kuhler-hiawatha-002
+  field: 创作过程/护罩
+  source_id: ch28-united-states
+  source_span: L596
+  original_quote: 库勒为 ALCO 最早完成的成功设计是 1934 年左右的密尔沃基铁路的“海华沙”机车（Hiawatha）。
+  claim_scope: basic_fact
+  accessed_date: null
+- evidence_id: evd-kuhler-hiawatha-003
+  field: 创作过程/护罩
+  source_id: ch28-united-states
+  source_span: L596
+  original_quote: 正如他在几年前所绘制的效果图所展现的那样，他为发动机设计了一个光滑的护罩，它略微凸出的前端让人想到“伯灵顿和风”列车，区别在于“和风”机车的工程师座椅在前面，而“海华沙”机车的工程师座椅在后面。
+  claim_scope: basic_fact
+  accessed_date: null
+- evidence_id: evd-kuhler-hiawatha-004
+  field: 创作过程/速度
+  source_id: ch28-united-states
+  source_span: L596
+  original_quote: 1935 年，当“海华沙”的引擎投入使用时，它们实现了世界上最快的客运服务。
+  claim_scope: basic_fact
+  accessed_date: null
+- evidence_id: evd-kuhler-hiawatha-005
+  field: 创作过程/速度
+  source_id: ch28-united-states
+  source_span: L596
+  original_quote: 库勒与密尔沃基铁路的首席机械师卡尔·F.奈斯特隆（Karl F. Nystrom，生卒不详）合作，为“海华沙”号火车设计了一节引人注目的游览车厢，车厢内宽敞的窗户被一根拱形的垂直条夸张地分开。
+  claim_scope: basic_fact
+  accessed_date: null

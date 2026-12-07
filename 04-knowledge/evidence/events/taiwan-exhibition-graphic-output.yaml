@@ -1,0 +1,39 @@
+# 证据表 · taiwan-exhibition-graphic-output
+# 生成：scripts/build_evidence.py（evidence_id / source_id / source_span / original_quote 不要手改）
+# 手填：field =「<字段组>/<项目>」，claim_scope = 五级之一
+# 空 field 或空 claim_scope 视为未登记，check_evidence.py 报 E。
+schema_version: 1
+kind: evidence-table
+ku_id: events/taiwan-exhibition-graphic-output.md
+ku_type: event
+doc_id: ch36-asia-japan
+independence_group: book_ch36-asia-japan
+evidence:
+- evidence_id: evd-taiwan-exhibition-graphic-output-001
+  field: 创作过程/涌现
+  source_id: ch36-asia-japan
+  source_span: L506
+  original_quote: 展会的举行促进了一大批平面设计作品，包括海报、街标以及其他宣传作品的涌现。
+  claim_scope: basic_fact
+  accessed_date: null
+- evidence_id: evd-taiwan-exhibition-graphic-output-002
+  field: 创作过程/海报
+  source_id: ch36-asia-japan
+  source_span: L506
+  original_quote: 在此期间，日本设计师冢本觉治（生卒不详）设计了两幅海报，其中一幅海报表现了一只巨大的和平鸽盘旋于展会建筑周围。
+  claim_scope: basic_fact
+  accessed_date: null
+- evidence_id: evd-taiwan-exhibition-graphic-output-003
+  field: 创作过程/广告
+  source_id: ch36-asia-japan
+  source_span: L506
+  original_quote: 当时的企业为了宣传自己公司的产品，在城区的躺椅、街灯以及垃圾箱上贴满了广告宣传单，广告宣传也由此在中国台湾地区普遍流行起来。
+  claim_scope: basic_fact
+  accessed_date: null
+- evidence_id: evd-taiwan-exhibition-graphic-output-004
+  field: 创作过程/规模
+  source_id: ch36-asia-japan
+  source_span: L506
+  original_quote: 这次展会虽然在规模和内容上都比当时世界性的展会要小，但是它比当时在 世界其他地方举行的展会要大得多。
+  claim_scope: basic_fact
+  accessed_date: null

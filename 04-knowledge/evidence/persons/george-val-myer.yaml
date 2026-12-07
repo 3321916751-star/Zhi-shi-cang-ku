@@ -1,0 +1,32 @@
+# 证据表 · george-val-myer
+# 生成：scripts/build_evidence.py（evidence_id / source_id / source_span / original_quote 不要手改）
+# 手填：field =「<字段组>/<项目>」，claim_scope = 五级之一
+# 空 field 或空 claim_scope 视为未登记，check_evidence.py 报 E。
+schema_version: 1
+kind: evidence-table
+ku_id: persons/george-val-myer.md
+ku_type: person
+doc_id: ch23-britain
+independence_group: book_ch23-britain
+evidence:
+- evidence_id: evd-george-val-myer-001
+  field: 基本信息/身份
+  source_id: ch23-britain
+  source_span: L96
+  original_quote: BBC雇用了一位澳 大利亚的名叫乔治·瓦尔·迈尔的年轻建筑设计师作为公司的“装饰顾问”，这位设计师当时已经从澳大利亚移民到英国。
+  claim_scope: basic_fact
+  accessed_date: null
+- evidence_id: evd-george-val-myer-002
+  field: 创作过程/引荐
+  source_id: ch23-britain
+  source_span: L96
+  original_quote: 乔治·瓦尔·迈尔负责包括广播工作室装备的所有室内设计的任务，为了完成任务他找了助手，并介绍塞吉·希玛耶夫和建筑师威尔斯·科茨（Wells Coates, 1895—1958）来到公司。
+  claim_scope: basic_fact
+  accessed_date: null
+- evidence_id: evd-george-val-myer-003
+  field: 创作过程/团体
+  source_id: ch23-britain
+  source_span: L96
+  original_quote: 1930年，为了促进英国现代建筑与设计，他们三个成立“二十世纪团体”（Twentieth Century Group）。
+  claim_scope: basic_fact
+  accessed_date: null

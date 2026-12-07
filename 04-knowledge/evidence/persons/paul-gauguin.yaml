@@ -1,0 +1,39 @@
+# 证据表 · paul-gauguin
+# 生成：scripts/build_evidence.py（evidence_id / source_id / source_span / original_quote 不要手改）
+# 手填：field =「<字段组>/<项目>」，claim_scope = 五级之一
+# 空 field 或空 claim_scope 视为未登记，check_evidence.py 报 E。
+schema_version: 1
+kind: evidence-table
+ku_id: persons/paul-gauguin.md
+ku_type: person
+doc_id: ch18-avant-garde
+independence_group: book_ch18-avant-garde
+evidence:
+- evidence_id: evd-paul-gauguin-001
+  field: 基本信息/身份
+  source_id: ch18-avant-garde
+  source_span: L15
+  original_quote: 保罗·高更（Paul Gauguin, 1848—1903 年）与象征派（Symbolist）诗人志同道合，为了表达强烈的感受和情感，他们经常分享对自然主义的反对意见和他们对超越形式限制的兴趣。
+  claim_scope: basic_fact
+  accessed_date: null
+- evidence_id: evd-paul-gauguin-002
+  field: 创作过程/题材
+  source_id: ch18-avant-garde
+  source_span: L15
+  original_quote: 他离开法国前往塔希提岛（Tahiti），在那里他创作了很多绘画和雕塑作品，这些作品都传递了他对自然生活的神秘感受。
+  claim_scope: basic_fact
+  accessed_date: null
+- evidence_id: evd-paul-gauguin-003
+  field: 创作过程/形式
+  source_id: ch18-avant-garde
+  source_span: L31
+  original_quote: 在塔希提岛的时候，高更对木版画有了新的认识，在几个世纪以前大规模生产图像的重要方式就是采用木版画。
+  claim_scope: basic_fact
+  accessed_date: null
+- evidence_id: evd-paul-gauguin-004
+  field: 评价与研究/定位
+  source_id: ch18-avant-garde
+  source_span: L44
+  original_quote: 但他对原始生活和原始艺术形式的痴迷，使他成为一群来自德累斯顿（Dresden）的年轻艺术家心中的前辈，这些年轻艺术家包括厄恩斯特·路德维希·柯克纳（Ernst Ludwig Kirchner, 1880—1938年）、埃里希·黑克尔（Erich Heckel, 1883—1970年）和卡尔·施密特-劳特劳夫（Karl Schmidt-Rotluff, 1884—1976年）。
+  claim_scope: basic_fact
+  accessed_date: null

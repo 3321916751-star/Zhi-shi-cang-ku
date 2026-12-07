@@ -1,0 +1,25 @@
+# 证据表 · alastair-morrison
+# 生成：scripts/build_evidence.py（evidence_id / source_id / source_span / original_quote 不要手改）
+# 手填：field =「<字段组>/<项目>」，claim_scope = 五级之一
+# 空 field 或空 claim_scope 视为未登记，check_evidence.py 报 E。
+schema_version: 1
+kind: evidence-table
+ku_id: persons/alastair-morrison.md
+ku_type: person
+doc_id: ch31-commonwealth
+independence_group: book_ch31-commonwealth
+evidence:
+- evidence_id: evd-alastair-morrison-001
+  field: 创作过程/学习
+  source_id: ch31-commonwealth
+  source_span: L552
+  original_quote: 莫里森曾在墨尔本学习艺术，起初是一名自由职业的平面设计师，随后他来到悉尼，之后与柯林斯夫妇一样，为了得到更多历练，他也去了伦敦。
+  claim_scope: basic_fact
+  accessed_date: null
+- evidence_id: evd-alastair-morrison-002
+  field: 创作过程/客户
+  source_id: ch31-commonwealth
+  source_span: L552
+  original_quote: 在离开莫霍利-纳吉工作室后，莫里森还为其他的英国客户进行设计，其中包括出版商伦德·汉弗莱斯（Lund Humphries）和壳牌石油，后者在杰克·贝丁顿（Jack Beddington）的艺术指导下开发了一项知名的广告活动（见第23章）。
+  claim_scope: basic_fact
+  accessed_date: null

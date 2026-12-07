@@ -1,0 +1,25 @@
+# 证据表 · c37-seg-078
+# 生成：scripts/build_evidence.py（evidence_id / source_id / source_span / original_quote 不要手改）
+# 手填：field =「<字段组>/<项目>」，claim_scope = 五级之一
+# 空 field 或空 claim_scope 视为未登记，check_evidence.py 报 E。
+schema_version: 1
+kind: evidence-table
+ku_id: events/c37-seg-078.md
+ku_type: event
+doc_id: ch37-second-world-war
+independence_group: book_ch37-second-world-war
+evidence:
+- evidence_id: evd-c37-seg-078-001
+  field: 创作过程/要点1
+  source_id: ch37-second-world-war
+  source_span: L216
+  original_quote: 为了与皇家航空研究院合作，弗兰克·琼斯（Frank Jones, 1914—1988）与埃里克·李维斯（Alec Reeves, 1902—1971）共同研发了一种名为“双簧管”的导航系统，该系统能够将轰炸精度控制到50码之内。
+  claim_scope: basic_fact
+  accessed_date: null
+- evidence_id: evd-c37-seg-078-002
+  field: 创作过程/要点2
+  source_id: ch37-second-world-war
+  source_span: L216
+  original_quote: 这是在二战期间所使用的最为精密的轰炸系统，同时它不会受到敌人的干扰。
+  claim_scope: basic_fact
+  accessed_date: null

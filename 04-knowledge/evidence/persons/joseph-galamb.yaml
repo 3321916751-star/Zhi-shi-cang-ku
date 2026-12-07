@@ -1,0 +1,39 @@
+# 证据表 · joseph-galamb
+# 生成：scripts/build_evidence.py（evidence_id / source_id / source_span / original_quote 不要手改）
+# 手填：field =「<字段组>/<项目>」，claim_scope = 五级之一
+# 空 field 或空 claim_scope 视为未登记，check_evidence.py 报 E。
+schema_version: 1
+kind: evidence-table
+ku_id: persons/joseph-galamb.md
+ku_type: person
+doc_id: ch17-modern-design
+independence_group: book_ch17-modern-design
+evidence:
+- evidence_id: evd-joseph-galamb-001
+  field: 题名/中文名
+  source_id: ch17-modern-design
+  source_span: L123
+  original_quote: 福特公司首席设计师约瑟夫·加兰（Joseph Galamb, 1881—1955年）是一名机械工程师，曾在匈牙利学习。
+  claim_scope: basic_fact
+  accessed_date: null
+- evidence_id: evd-joseph-galamb-002
+  field: 创作过程/汽车犁
+  source_id: ch17-modern-design
+  source_span: L123
+  original_quote: 这台机器最初被称为“汽车犁”，而不是拖拉机，它采用汽车零部件制造，但福特在十年之内并未进一步将它完善。
+  claim_scope: basic_fact
+  accessed_date: null
+- evidence_id: evd-joseph-galamb-003
+  field: 创作过程/福特森F型
+  source_id: ch17-modern-design
+  source_span: L123
+  original_quote: 1917年，他开始生产“福特森F型”，这是第一批量产轻型拖拉机。
+  claim_scope: basic_fact
+  accessed_date: null
+- evidence_id: evd-joseph-galamb-004
+  field: 创作过程/出口
+  source_id: ch17-modern-design
+  source_span: L123
+  original_quote: 但它还是在几年内占据了美国市场的主要销售份额并很快开始销往国外，尤其是苏维埃共和国，当新的共产主义政府于1917年执政时，百废待兴，在建立自己的工业之前只能严重依赖进口。
+  claim_scope: basic_fact
+  accessed_date: null

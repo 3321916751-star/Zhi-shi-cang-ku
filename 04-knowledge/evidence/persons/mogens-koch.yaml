@@ -1,0 +1,39 @@
+# 证据表 · mogens-koch
+# 生成：scripts/build_evidence.py（evidence_id / source_id / source_span / original_quote 不要手改）
+# 手填：field =「<字段组>/<项目>」，claim_scope = 五级之一
+# 空 field 或空 claim_scope 视为未登记，check_evidence.py 报 E。
+schema_version: 1
+kind: evidence-table
+ku_id: persons/mogens-koch.md
+ku_type: person
+doc_id: ch26-scandinavia
+independence_group: book_ch26-scandinavia
+evidence:
+- evidence_id: evd-mogens-koch-001
+  field: 基本信息/身份
+  source_id: ch26-scandinavia
+  source_span: L126
+  original_quote: 摩根斯·库奇（Mogens Koch, 1898—1992）是克林特的一名前助手，他于1932年设计的MK旅行椅保留了克林特对于合理风格的追求，但是完全摒弃了克林特的制作方法，改用紧密针织物作为椅背材料。
+  claim_scope: basic_fact
+  accessed_date: null
+- evidence_id: evd-mogens-koch-002
+  field: 创作过程/MK旅行椅
+  source_id: ch26-scandinavia
+  source_span: L126
+  original_quote: 库奇的椅子同前面所述的杰德·哈森非格（Gerd Hassenpfug）1928年在包豪斯设计的折叠椅子非常接近。
+  claim_scope: basic_fact
+  accessed_date: null
+- evidence_id: evd-mogens-koch-003
+  field: 创作过程/生产
+  source_id: ch26-scandinavia
+  source_span: L126
+  original_quote: 同布鲁诺·马森的Eva椅一样，这种旅行椅在瑞典创造了2年后仍由于太过激进而不能吸引家具制造商，直到1960年才投入生产。
+  claim_scope: basic_fact
+  accessed_date: null
+- evidence_id: evd-mogens-koch-004
+  field: 创作过程/后期
+  source_id: ch26-scandinavia
+  source_span: L126
+  original_quote: 库奇后来设计的家具争议较小，很多作品灵感受早期历史类型所启发。
+  claim_scope: basic_fact
+  accessed_date: null

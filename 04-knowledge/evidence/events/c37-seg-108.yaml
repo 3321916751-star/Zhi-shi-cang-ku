@@ -1,0 +1,32 @@
+# 证据表 · c37-seg-108
+# 生成：scripts/build_evidence.py（evidence_id / source_id / source_span / original_quote 不要手改）
+# 手填：field =「<字段组>/<项目>」，claim_scope = 五级之一
+# 空 field 或空 claim_scope 视为未登记，check_evidence.py 报 E。
+schema_version: 1
+kind: evidence-table
+ku_id: events/c37-seg-108.md
+ku_type: event
+doc_id: ch37-second-world-war
+independence_group: book_ch37-second-world-war
+evidence:
+- evidence_id: evd-c37-seg-108-001
+  field: 创作过程/要点1
+  source_id: ch37-second-world-war
+  source_span: L291
+  original_quote: 德国于 1941 年 6 月入侵苏联，整个苏联为之震惊。
+  claim_scope: basic_fact
+  accessed_date: null
+- evidence_id: evd-c37-seg-108-002
+  field: 创作过程/要点2
+  source_id: ch37-second-world-war
+  source_span: L291
+  original_quote: 因为德国公然撕毁了仅仅在两年前才签订的互不侵犯条约。
+  claim_scope: basic_fact
+  accessed_date: null
+- evidence_id: evd-c37-seg-108-003
+  field: 创作过程/要点3
+  source_id: ch37-second-world-war
+  source_span: L291
+  original_quote: 因此在二战期间，苏联并没有积极地增强其军事能力，而仅仅采取了一些基本措施以防备一旦入侵发生时国家能迅速武装起来。
+  claim_scope: basic_fact
+  accessed_date: null

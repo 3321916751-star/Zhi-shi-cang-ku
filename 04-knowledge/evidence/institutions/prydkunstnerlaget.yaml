@@ -1,0 +1,32 @@
+# 证据表 · prydkunstnerlaget
+# 生成：scripts/build_evidence.py（evidence_id / source_id / source_span / original_quote 不要手改）
+# 手填：field =「<字段组>/<项目>」，claim_scope = 五级之一
+# 空 field 或空 claim_scope 视为未登记，check_evidence.py 报 E。
+schema_version: 1
+kind: evidence-table
+ku_id: institutions/prydkunstnerlaget.md
+ku_type: institution
+doc_id: ch26-scandinavia
+independence_group: book_ch26-scandinavia
+evidence:
+- evidence_id: evd-prydkunstnerlaget-001
+  field: 基本信息/性质
+  source_id: ch26-scandinavia
+  source_span: L188
+  original_quote: 1929年，一群以工艺为向导的艺术家脱离挪威应用艺术协会并创办新的团体——装饰艺术家联合协会（Prydkunstnerlaget），以期待用挪威的本土传统取代涌现的新古典主义。
+  claim_scope: basic_fact
+  accessed_date: null
+- evidence_id: evd-prydkunstnerlaget-002
+  field: 创作过程/主张
+  source_id: ch26-scandinavia
+  source_span: L188
+  original_quote: 该团体批判大批量产品的匿名质量，并试图将设计重置回工艺品中。
+  claim_scope: basic_fact
+  accessed_date: null
+- evidence_id: evd-prydkunstnerlaget-003
+  field: 创作过程/演变
+  source_id: ch26-scandinavia
+  source_span: L188
+  original_quote: 从1931年起，这一团体被称为应用艺术家协会（Brukskunstnerlaget），并于同年成为挪威应用艺术协会（Landsforbundet Nandsk Brukskunst）的下属单位。
+  claim_scope: basic_fact
+  accessed_date: null

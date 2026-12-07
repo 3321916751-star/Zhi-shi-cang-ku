@@ -1,0 +1,32 @@
+# 证据表 · new-brunswick-youth-training
+# 生成：scripts/build_evidence.py（evidence_id / source_id / source_span / original_quote 不要手改）
+# 手填：field =「<字段组>/<项目>」，claim_scope = 五级之一
+# 空 field 或空 claim_scope 视为未登记，check_evidence.py 报 E。
+schema_version: 1
+kind: evidence-table
+ku_id: events/new-brunswick-youth-training.md
+ku_type: event
+doc_id: ch31-commonwealth
+independence_group: book_ch31-commonwealth
+evidence:
+- evidence_id: evd-new-brunswick-youth-training-001
+  field: 创作过程/设立
+  source_id: ch31-commonwealth
+  source_span: L97
+  original_quote: 在新不伦瑞克省，教育部于1937年设立了一个青年培训项目，为年轻人提供逐渐失传的手工艺课程。
+  claim_scope: basic_fact
+  accessed_date: null
+- evidence_id: evd-new-brunswick-youth-training-002
+  field: 创作过程/课程
+  source_id: ch31-commonwealth
+  source_span: L97
+  original_quote: 课程包括在各个社区教授木工、纺织、刺绣和地毯制作。
+  claim_scope: basic_fact
+  accessed_date: null
+- evidence_id: evd-new-brunswick-youth-training-003
+  field: 创作过程/参与
+  source_id: ch31-commonwealth
+  source_span: L97
+  original_quote: 在短短两年内，超过2000名女孩参与了该课程，同时许多男孩利用当地的桦木和枫木进行家具制造的培训。
+  claim_scope: basic_fact
+  accessed_date: null

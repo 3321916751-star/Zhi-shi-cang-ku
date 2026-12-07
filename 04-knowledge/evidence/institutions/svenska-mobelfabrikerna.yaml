@@ -1,0 +1,39 @@
+# 证据表 · svenska-mobelfabrikerna
+# 生成：scripts/build_evidence.py（evidence_id / source_id / source_span / original_quote 不要手改）
+# 手填：field =「<字段组>/<项目>」，claim_scope = 五级之一
+# 空 field 或空 claim_scope 视为未登记，check_evidence.py 报 E。
+schema_version: 1
+kind: evidence-table
+ku_id: institutions/svenska-mobelfabrikerna.md
+ku_type: institution
+doc_id: ch26-scandinavia
+independence_group: book_ch26-scandinavia
+evidence:
+- evidence_id: evd-svenska-mobelfabrikerna-001
+  field: 基本信息/性质
+  source_id: ch26-scandinavia
+  source_span: L70
+  original_quote: 除了促使企业雇佣艺术家来提高日常商品的质量，瑞典的工艺与设计还会与例如AB瑞典家具厂（AB Svenska Möbelfabrikerna）等家具制造商进行业务合作，从而大规模生产大众的高品质家具。
+  claim_scope: basic_fact
+  accessed_date: null
+- evidence_id: evd-svenska-mobelfabrikerna-002
+  field: 创作过程/产出
+  source_id: ch26-scandinavia
+  source_span: L70
+  original_quote: 该公司与瑞典工艺和设计协会合作生产的产品仅仅是其产出的一小部分，其具有庞大的产出，其中包括约100种不同的家具套房以及个别其他的部分。
+  claim_scope: basic_fact
+  accessed_date: null
+- evidence_id: evd-svenska-mobelfabrikerna-003
+  field: 创作过程/理念
+  source_id: ch26-scandinavia
+  source_span: L70
+  original_quote: 该协会与AB瑞典家具厂的合作承诺了双方都要创造有吸引力的工业品，还要鼓励许多以手工为主的作坊，其中包括瑞典家具业的大部分作坊，因为这些作坊可以提供强有力的支持。
+  claim_scope: basic_fact
+  accessed_date: null
+- evidence_id: evd-svenska-mobelfabrikerna-004
+  field: 创作过程/相关
+  source_id: ch26-scandinavia
+  source_span: L70
+  original_quote: 瑞典的一些著名家具工匠和建筑师大多都为 北欧百货公司设计家具，它是一个大型百货公司，并且具备自己的家具作坊。
+  claim_scope: basic_fact
+  accessed_date: null

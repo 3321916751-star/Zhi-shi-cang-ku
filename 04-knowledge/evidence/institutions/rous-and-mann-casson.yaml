@@ -1,0 +1,46 @@
+# 证据表 · rous-and-mann-casson
+# 生成：scripts/build_evidence.py（evidence_id / source_id / source_span / original_quote 不要手改）
+# 手填：field =「<字段组>/<项目>」，claim_scope = 五级之一
+# 空 field 或空 claim_scope 视为未登记，check_evidence.py 报 E。
+schema_version: 1
+kind: evidence-table
+ku_id: institutions/rous-and-mann-casson.md
+ku_type: institution
+doc_id: ch31-commonwealth
+independence_group: book_ch31-commonwealth
+evidence:
+- evidence_id: evd-rous-and-mann-casson-001
+  field: 创作过程/跳槽
+  source_id: ch31-commonwealth
+  source_span: L199
+  original_quote: 1912年，格瑞普有限公司的艺术总监A.H.罗伯森（A.H.Robson）跳槽到竞争对手的公司——罗斯曼恩公司（Rous and Mann）。
+  claim_scope: basic_fact
+  accessed_date: null
+- evidence_id: evd-rous-and-mann-casson-002
+  field: 创作过程/质量
+  source_id: ch31-commonwealth
+  source_span: L199
+  original_quote: 这是一家成立于三年前，重视高质量产品的印刷公司。
+  claim_scope: basic_fact
+  accessed_date: null
+- evidence_id: evd-rous-and-mann-casson-003
+  field: 创作过程/邀请
+  source_id: ch31-commonwealth
+  source_span: L201
+  original_quote: 继罗伯森跳槽到罗斯曼恩公司之后，格瑞普有限公司只有富兰克林·卡迈克尔、汤姆·汤普森、亚瑟·李斯默和弗雷德·瓦利四位艺术家，他们受阿尔弗雷德·卡森（Alfred Casson, 1898—1992）邀请加入七人画派。
+  claim_scope: basic_fact
+  accessed_date: null
+- evidence_id: evd-rous-and-mann-casson-004
+  field: 创作过程/卡森
+  source_id: ch31-commonwealth
+  source_span: L201
+  original_quote: 卡森是在1921年弗朗茨·约翰斯顿离开之后加入的。
+  claim_scope: basic_fact
+  accessed_date: null
+- evidence_id: evd-rous-and-mann-casson-005
+  field: 创作过程/丝网
+  source_id: ch31-commonwealth
+  source_span: L201
+  original_quote: 1927年，卡森离开罗斯曼恩公司成为桑普森·马修斯公司（Sampson Matthews）的艺术总监，该公司是一家将丝网漏印法（serigraphy）或称丝网印刷技术（screen-printing）引进加拿大的印刷公司。
+  claim_scope: basic_fact
+  accessed_date: null

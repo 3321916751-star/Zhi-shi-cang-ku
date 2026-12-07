@@ -1,0 +1,39 @@
+# 证据表 · nosotros-florida-vanguard
+# 生成：scripts/build_evidence.py（evidence_id / source_id / source_span / original_quote 不要手改）
+# 手填：field =「<字段组>/<项目>」，claim_scope = 五级之一
+# 空 field 或空 claim_scope 视为未登记，check_evidence.py 报 E。
+schema_version: 1
+kind: evidence-table
+ku_id: terms/nosotros-florida-vanguard.md
+ku_type: term
+doc_id: ch30-latin-america-south
+independence_group: book_ch30-latin-america-south
+evidence:
+- evidence_id: evd-nosotros-florida-vanguard-001
+  field: 创作过程/我们
+  source_id: ch30-latin-america-south
+  source_span: L293
+  original_quote: 《我们》（Nosotros）是阿根廷第一批文学杂志之一，在1907年至1943年之间发行，表现了当时的文学潮流。
+  claim_scope: basic_fact
+  accessed_date: null
+- evidence_id: evd-nosotros-florida-vanguard-002
+  field: 创作过程/抵制
+  source_id: ch30-latin-america-south
+  source_span: L293
+  original_quote: 但到了20世纪20年代，该杂志却变成了被以豪尔赫·路易斯·博尔赫斯（Jorge Luis Borges）为代表的先锋作家强烈抵制的刊物。
+  claim_scope: basic_fact
+  accessed_date: null
+- evidence_id: evd-nosotros-florida-vanguard-003
+  field: 创作过程/博尔赫斯
+  source_id: ch30-latin-america-south
+  source_span: L293
+  original_quote: 博尔赫斯是尝试用前卫技 法写作的佛罗里达作家团体的一分子。
+  claim_scope: basic_fact
+  accessed_date: null
+- evidence_id: evd-nosotros-florida-vanguard-004
+  field: 创作过程/刊物
+  source_id: ch30-latin-america-south
+  source_span: L293
+  original_quote: 其他的实验性杂志还有《棱镜》（Prisma, 1921—1922）、《弓》（Proa, 1924—1926）和《南方》（Sur, 1931—1970）。
+  claim_scope: basic_fact
+  accessed_date: null

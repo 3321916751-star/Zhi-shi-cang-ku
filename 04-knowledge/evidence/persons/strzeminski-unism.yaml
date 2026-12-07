@@ -1,0 +1,32 @@
+# 证据表 · strzeminski-unism
+# 生成：scripts/build_evidence.py（evidence_id / source_id / source_span / original_quote 不要手改）
+# 手填：field =「<字段组>/<项目>」，claim_scope = 五级之一
+# 空 field 或空 claim_scope 视为未登记，check_evidence.py 报 E。
+schema_version: 1
+kind: evidence-table
+ku_id: persons/strzeminski-unism.md
+ku_type: person
+doc_id: ch25-central-eastern-europe
+independence_group: book_ch25-central-eastern-europe
+evidence:
+- evidence_id: evd-strzeminski-unism-001
+  field: 基本信息/身份
+  source_id: ch25-central-eastern-europe
+  source_span: L338
+  original_quote: 他曾在俄罗斯政府美术部IZO担任职务，此外他还是卡济米尔·马列维奇（Kazimir Malevich）在斯摩棱斯克的UNOVIS集团代表。
+  claim_scope: basic_fact
+  accessed_date: null
+- evidence_id: evd-strzeminski-unism-002
+  field: 创作过程/联合理论
+  source_id: ch25-central-eastern-europe
+  source_span: L349
+  original_quote: 除了文章，杂志还刊登建筑主义室内设计的图纸，虽然这对当时的实际项目没有影响，但其提供了相对于克拉科夫学校传统设计的一个现代主义的替代版本，一年之内，《方块》集团分裂成两个派别，一个基于斯塔夫斯基的联合（Unizm）理论，它将艺术定义为一个可以影响生活的自主实践活动，另一个派生于斯杜卡的功利理论，认为艺术应该由社会需求决定。
+  claim_scope: basic_fact
+  accessed_date: null
+- evidence_id: evd-strzeminski-unism-003
+  field: 创作过程/教学
+  source_id: ch25-central-eastern-europe
+  source_span: L351
+  original_quote: 在这个项目中，他们教女孩设计和生产布料，他们基于一系列正式练习引入一套激进的课程，从飞机的轮廓到符合人体结构的衣服缝制，这些设计练习涉及范围非常广。
+  claim_scope: basic_fact
+  accessed_date: null

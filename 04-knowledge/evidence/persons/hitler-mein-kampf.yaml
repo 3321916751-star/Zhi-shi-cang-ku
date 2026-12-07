@@ -1,0 +1,53 @@
+# 证据表 · hitler-mein-kampf
+# 生成：scripts/build_evidence.py（evidence_id / source_id / source_span / original_quote 不要手改）
+# 手填：field =「<字段组>/<项目>」，claim_scope = 五级之一
+# 空 field 或空 claim_scope 视为未登记，check_evidence.py 报 E。
+schema_version: 1
+kind: evidence-table
+ku_id: persons/hitler-mein-kampf.md
+ku_type: person
+doc_id: ch27-italy-germany-ussr-portugal
+independence_group: book_ch27-italy-germany-ussr-portugal
+evidence:
+- evidence_id: evd-hitler-mein-kampf-001
+  field: 创作过程/入党
+  source_id: ch27-italy-germany-ussr-portugal
+  source_span: L464
+  original_quote: 1919年，阿道夫·希特勒，这位第一次世界大战中在德国军队服役的奥地利人，加入了一个不知名的政治组织——德国工人党（DAP），1920年这个政党更名为“德国国家社会主义工人党”（NSDAP）。
+  claim_scope: basic_fact
+  accessed_date: null
+- evidence_id: evd-hitler-mein-kampf-002
+  field: 创作过程/入党
+  source_id: ch27-italy-germany-ussr-portugal
+  source_span: L464
+  original_quote: 希特勒成为了这个政党的主要宣传者，并且很快成为了领袖，他推崇德国民族主义、反犹太主义和与大企业对抗。
+  claim_scope: basic_fact
+  accessed_date: null
+- evidence_id: evd-hitler-mein-kampf-003
+  field: 创作过程/著作
+  source_id: ch27-italy-germany-ussr-portugal
+  source_span: L473
+  original_quote: 1923年，他由于在一家喧嚣的慕尼黑酒馆煽动群众推翻柏林政府而被捕。
+  claim_scope: basic_fact
+  accessed_date: null
+- evidence_id: evd-hitler-mein-kampf-004
+  field: 创作过程/著作
+  source_id: ch27-italy-germany-ussr-portugal
+  source_span: L473
+  original_quote: 他因叛国罪入狱，在狱中写了《我的奋斗》一书，这本书暴露了他恶毒的种族主义以及他认为强者有权统治弱者的信念（图27.22）。
+  claim_scope: basic_fact
+  accessed_date: null
+- evidence_id: evd-hitler-mein-kampf-005
+  field: 创作过程/宣传观
+  source_id: ch27-italy-germany-ussr-portugal
+  source_span: L473
+  original_quote: 在关于战争宣传的重要章节，他承认第一次世界大战中盟军的优势，阐述了一种未来的宣传策略。
+  claim_scope: basic_fact
+  accessed_date: null
+- evidence_id: evd-hitler-mein-kampf-006
+  field: 创作过程/宣传观
+  source_id: ch27-italy-germany-ussr-portugal
+  source_span: L473
+  original_quote: 对于大众，他写道：“他们总是在准备注意到一件事情之前需要一段时间，并且只有在简单的理念被上千次地重复之后，大众才会最终记住它们。
+  claim_scope: basic_fact
+  accessed_date: null

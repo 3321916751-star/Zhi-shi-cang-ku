@@ -1,0 +1,46 @@
+# 证据表 · frederick-winslow-taylor
+# 生成：scripts/build_evidence.py（evidence_id / source_id / source_span / original_quote 不要手改）
+# 手填：field =「<字段组>/<项目>」，claim_scope = 五级之一
+# 空 field 或空 claim_scope 视为未登记，check_evidence.py 报 E。
+schema_version: 1
+kind: evidence-table
+ku_id: persons/frederick-winslow-taylor.md
+ku_type: person
+doc_id: ch17-modern-design
+independence_group: book_ch17-modern-design
+evidence:
+- evidence_id: evd-frederick-winslow-taylor-001
+  field: 题名/中文名
+  source_id: ch17-modern-design
+  source_span: L558
+  original_quote: 关于工作效率，最伟大的理论家就是弗雷德里克·温斯洛·泰勒（Frederick Winslow Taylor, 1865—1915年），他是一个献身于研究如何提高生产效率的工程师，他规范工人的工作表现，并 把人力劳动集成在一个更大的生产系统中。
+  claim_scope: basic_fact
+  accessed_date: null
+- evidence_id: evd-frederick-winslow-taylor-002
+  field: 创作过程/铁铲
+  source_id: ch17-modern-design
+  source_span: L558
+  original_quote: 为了实现这一目标，他重新设计了工人的铁铲，以让他们可以铲一整天。
+  claim_scope: basic_fact
+  accessed_date: null
+- evidence_id: evd-frederick-winslow-taylor-003
+  field: 创作过程/方法
+  source_id: ch17-modern-design
+  source_span: L558
+  original_quote: 因此，泰勒提倡工作计划应该由中央管理部门来规划，由这个部门来为工人提供材料并且监督他们的工作进度。
+  claim_scope: basic_fact
+  accessed_date: null
+- evidence_id: evd-frederick-winslow-taylor-004
+  field: 创作过程/著作
+  source_id: ch17-modern-design
+  source_span: L579
+  original_quote: 1911年，吉尔布雷斯和泰勒针对他们研究的方法出版了书籍，泰勒的著作《科学管理的原则》（The Principles of Scientific Management）是广泛推广高效的动作，泰勒声称科学管理的目的在于保证雇主和雇员成功的最大可能性。
+  claim_scope: basic_fact
+  accessed_date: null
+- evidence_id: evd-frederick-winslow-taylor-005
+  field: 创作过程/局限
+  source_id: ch17-modern-design
+  source_span: L579
+  original_quote: 泰勒的想法与拉斯金和莫里斯的理论对立，泰勒对于效率的看法，是以牺牲工作满意度为条件的，这正是手工艺理论家认为工厂系统应该唾弃的东西。
+  claim_scope: basic_fact
+  accessed_date: null

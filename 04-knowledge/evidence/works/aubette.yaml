@@ -1,0 +1,39 @@
+# 证据表 · aubette
+# 生成：scripts/build_evidence.py（evidence_id / source_id / source_span / original_quote 不要手改）
+# 手填：field =「<字段组>/<项目>」，claim_scope = 五级之一
+# 空 field 或空 claim_scope 视为未登记，check_evidence.py 报 E。
+schema_version: 1
+kind: evidence-table
+ku_id: works/aubette.md
+ku_type: work
+doc_id: ch22-france
+independence_group: book_ch22-france
+evidence:
+- evidence_id: evd-aubette-001
+  field: 基本信息/性质
+  source_id: ch22-france
+  source_span: L78
+  original_quote: 他也参与了一个大型法国项目——斯特拉斯堡的黎明宫咖啡舞蹈厅的室内设计。
+  claim_scope: basic_fact
+  accessed_date: null
+- evidence_id: evd-aubette-002
+  field: 基本信息/设计者
+  source_id: ch22-france
+  source_span: L78
+  original_quote: 这个项目交给了达达派艺术家汉斯·阿尔普设计，阿尔普还邀请凡·杜斯伯格与自己的妻子索菲·陶伯-阿尔普共同合作。
+  claim_scope: basic_fact
+  accessed_date: null
+- evidence_id: evd-aubette-003
+  field: 创作过程/分工
+  source_id: ch22-france
+  source_span: L78
+  original_quote: 凡·杜斯伯格还为标志设计了字体，以及陶瓷器皿上的“黎明宫”标识，字体采用了他1918年到1919年设计的直线型的风格派字体。
+  claim_scope: basic_fact
+  accessed_date: null
+- evidence_id: evd-aubette-004
+  field: 评价与研究/结局
+  source_id: ch22-france
+  source_span: L80
+  original_quote: 在“黎明宫咖啡厅”庆祝10周年的时候，几乎所有凡·杜斯伯格和阿尔普夫妇的设计已经消失了。
+  claim_scope: basic_fact
+  accessed_date: null

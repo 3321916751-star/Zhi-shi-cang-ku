@@ -1,0 +1,39 @@
+# 证据表 · el-machete-newspaper
+# 生成：scripts/build_evidence.py（evidence_id / source_id / source_span / original_quote 不要手改）
+# 手填：field =「<字段组>/<项目>」，claim_scope = 五级之一
+# 空 field 或空 claim_scope 视为未登记，check_evidence.py 报 E。
+schema_version: 1
+kind: evidence-table
+ku_id: publications/el-machete-newspaper.md
+ku_type: publication
+doc_id: ch29-latin-america-caribbean
+independence_group: book_ch29-latin-america-caribbean
+evidence:
+- evidence_id: evd-el-machete-newspaper-001
+  field: 创作过程/创办
+  source_id: ch29-latin-america-caribbean
+  source_span: L422
+  original_quote: 这些艺术家创办了一本名为《开山刀》（El Machete）的报纸，这是对19世纪的政治简报的复兴，当时报纸曾作为曼努埃尔·马尼拉（Manuel Manilla）和瓜达卢·佩波萨达（Guadalupe Posada）木刻作品的载体（见第15章）。
+  claim_scope: basic_fact
+  accessed_date: null
+- evidence_id: evd-el-machete-newspaper-002
+  field: 创作过程/批评
+  source_id: ch29-latin-america-caribbean
+  source_span: L422
+  original_quote: 除了恢复这一简报传统，《开山刀》延续了几年前由一些讽刺漫画杂志，如El Hijo de El Ahuizote和《彩色》（Multicolor）等开启的政治批评。
+  claim_scope: basic_fact
+  accessed_date: null
+- evidence_id: evd-el-machete-newspaper-003
+  field: 创作过程/差异
+  source_id: ch29-latin-america-caribbean
+  source_span: L422
+  original_quote: 只有这份报纸的媒介采用了木刻版画而非线条绘画，同时《开山刀》的批评对象针对的是整个统治阶级而非个别政客。
+  claim_scope: basic_fact
+  accessed_date: null
+- evidence_id: evd-el-machete-newspaper-004
+  field: 创作过程/停刊
+  source_id: ch29-latin-america-caribbean
+  source_span: L431
+  original_quote: 1929年，该报停刊，翌年，普卢塔库·卡莱斯（Plutarco Calles）总统明令取缔了墨西哥共产党。
+  claim_scope: basic_fact
+  accessed_date: null

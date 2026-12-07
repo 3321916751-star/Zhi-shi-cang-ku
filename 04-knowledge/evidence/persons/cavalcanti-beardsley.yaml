@@ -1,0 +1,18 @@
+# 证据表 · cavalcanti-beardsley
+# 生成：scripts/build_evidence.py（evidence_id / source_id / source_span / original_quote 不要手改）
+# 手填：field =「<字段组>/<项目>」，claim_scope = 五级之一
+# 空 field 或空 claim_scope 视为未登记，check_evidence.py 报 E。
+schema_version: 1
+kind: evidence-table
+ku_id: persons/cavalcanti-beardsley.md
+ku_type: person
+doc_id: ch29-latin-america-caribbean
+independence_group: book_ch29-latin-america-caribbean
+evidence:
+- evidence_id: evd-cavalcanti-beardsley-001
+  field: 创作过程/影响
+  source_id: ch29-latin-america-caribbean
+  source_span: L557
+  original_quote: 比亚兹莱的影响更加直接体现在埃米利亚诺·德·卡瓦尔坎蒂（Emiliano de Cavalcanti）的早期作品中，特别是在他1919年为奥斯卡·王 尔德（Oscar Wilde）的《雷丁监狱之歌》（Ballad of Reading Gaol）设计的扉页和1924年同样是为王尔德部分完成的戏剧《佛罗伦萨悲剧》（A Florentine Tragedy）所绘制的插画之中，这种影响体现得尤其明显。
+  claim_scope: basic_fact
+  accessed_date: null

@@ -1,0 +1,32 @@
+# 证据表 · verre-double
+# 生成：scripts/build_evidence.py（evidence_id / source_id / source_span / original_quote 不要手改）
+# 手填：field =「<字段组>/<项目>」，claim_scope = 五级之一
+# 空 field 或空 claim_scope 视为未登记，check_evidence.py 报 E。
+schema_version: 1
+kind: evidence-table
+ku_id: terms/verre-double.md
+ku_type: term
+doc_id: ch12-art-nouveau
+independence_group: book_ch12-art-nouveau
+evidence:
+- evidence_id: evd-verre-double-001
+  field: 题名/中文名
+  source_id: ch12-art-nouveau
+  source_span: L204
+  original_quote: 其中最吸引人的是他的夹层玻璃（verre doublé）或分层玻璃技法。
+  claim_scope: basic_fact
+  accessed_date: null
+- evidence_id: evd-verre-double-002
+  field: 创作过程/工艺
+  source_id: ch12-art-nouveau
+  source_span: L204
+  original_quote: 这种技法是将不同颜色的玻璃片一层叠一层地堆积起来，然后切割成层次化样式以形成他的设计，由此，葛莱获得了丰富的多彩效果（图12.11）。
+  claim_scope: basic_fact
+  accessed_date: null
+- evidence_id: evd-verre-double-003
+  field: 创作过程/应用
+  source_id: ch12-art-nouveau
+  source_span: L204
+  original_quote: 他将这项技术应用于花瓶产品以及玻璃灯罩，他把这看作是将自然带入家庭的媒介。
+  claim_scope: basic_fact
+  accessed_date: null

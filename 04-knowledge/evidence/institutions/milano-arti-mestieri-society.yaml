@@ -1,0 +1,25 @@
+# 证据表 · milano-arti-mestieri-society
+# 生成：scripts/build_evidence.py（evidence_id / source_id / source_span / original_quote 不要手改）
+# 手填：field =「<字段组>/<项目>」，claim_scope = 五级之一
+# 空 field 或空 claim_scope 视为未登记，check_evidence.py 报 E。
+schema_version: 1
+kind: evidence-table
+ku_id: institutions/milano-arti-mestieri-society.md
+ku_type: institution
+doc_id: ch11-exhibitions-europe
+independence_group: book_ch11-exhibitions-europe
+evidence:
+- evidence_id: evd-milano-arti-mestieri-society-001
+  field: 基本信息/成立年
+  source_id: ch11-exhibitions-europe
+  source_span: L262
+  original_quote: 对于这种状况的补救，一群米兰制造商在1851年成立了“米兰艺术与手工艺激励协会”（Società d’Incorragiamento per le Arti e Mestieri di Milano）。
+  claim_scope: basic_fact
+  accessed_date: null
+- evidence_id: evd-milano-arti-mestieri-society-002
+  field: 创作过程/培训
+  source_id: ch11-exhibitions-europe
+  source_span: L262
+  original_quote: 该协会最初目的是提供在化学、工业物理、应用力学以及丝绸机械化生产方面的高级技术培训，这推动了“高等技术研究院”（Advanced Technical Institute）的成立，它最终成为米兰理工大学（Politecnico di Milano）。
+  claim_scope: basic_fact
+  accessed_date: null

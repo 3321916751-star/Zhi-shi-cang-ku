@@ -1,0 +1,39 @@
+# 证据表 · kimura-iehei-kao-ads
+# 生成：scripts/build_evidence.py（evidence_id / source_id / source_span / original_quote 不要手改）
+# 手填：field =「<字段组>/<项目>」，claim_scope = 五级之一
+# 空 field 或空 claim_scope 视为未登记，check_evidence.py 报 E。
+schema_version: 1
+kind: evidence-table
+ku_id: persons/kimura-iehei-kao-ads.md
+ku_type: person
+doc_id: ch36-asia-japan
+independence_group: book_ch36-asia-japan
+evidence:
+- evidence_id: evd-kimura-iehei-kao-ads-001
+  field: 创作过程/团队
+  source_id: ch36-asia-japan
+  source_span: L407
+  original_quote: 同时，伊藤还聘请了木村伊兵卫加入他的团队，原因是他已经对他的东京式细节摄影技巧相当熟悉。
+  claim_scope: basic_fact
+  accessed_date: null
+- evidence_id: evd-kimura-iehei-kao-ads-002
+  field: 创作过程/新闻广告
+  source_id: ch36-asia-japan
+  source_span: L409
+  original_quote: 这一系列中比较著名便是1931年所制作的一则广告，广告中，一片空地上，屹立着一间临时性的棚屋，棚屋外一名妇女在洗衣服，屋外的线上晾着刚洗好的衣服。
+  claim_scope: basic_fact
+  accessed_date: null
+- evidence_id: evd-kimura-iehei-kao-ads-003
+  field: 创作过程/社会功能
+  source_id: ch36-asia-japan
+  source_span: L409
+  original_quote: 虽然木村的广告主要表现了花王肥皂在日本公民间的知名度，它同时也引起了人们对当时民众的生活环境的注意，发挥了社会性的功能。
+  claim_scope: basic_fact
+  accessed_date: null
+- evidence_id: evd-kimura-iehei-kao-ads-004
+  field: 创作过程/蒙太奇
+  source_id: ch36-asia-japan
+  source_span: L409
+  original_quote: 而伊藤所拍摄的广告则采用了蒙太奇的摄影手法，成为了当时日本最先进的摄影作品之一。
+  claim_scope: basic_fact
+  accessed_date: null

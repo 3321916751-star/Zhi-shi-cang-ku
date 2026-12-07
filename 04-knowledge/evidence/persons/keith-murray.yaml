@@ -1,0 +1,39 @@
+# 证据表 · keith-murray
+# 生成：scripts/build_evidence.py（evidence_id / source_id / source_span / original_quote 不要手改）
+# 手填：field =「<字段组>/<项目>」，claim_scope = 五级之一
+# 空 field 或空 claim_scope 视为未登记，check_evidence.py 报 E。
+schema_version: 1
+kind: evidence-table
+ku_id: persons/keith-murray.md
+ku_type: person
+doc_id: ch23-britain
+independence_group: book_ch23-britain
+evidence:
+- evidence_id: evd-keith-murray-001
+  field: 评价与研究/定位
+  source_id: ch23-britain
+  source_span: L148
+  original_quote: 在这些产业的设计师中，基思·莫里（Keith Murray, 1892—1981）是“流畅设计形式”的最有力的支持者，尽管他的设计中还保持着英国传统的痕迹。
+  claim_scope: basic_fact
+  accessed_date: null
+- evidence_id: evd-keith-murray-002
+  field: 创作过程/转向
+  source_id: ch23-britain
+  source_span: L148
+  original_quote: 基思·莫里的身份是一名建筑师，在20世纪30年代早期由于找不到工作，他转向设计领域，他设计过玻璃、金属和陶瓷。
+  claim_scope: basic_fact
+  accessed_date: null
+- evidence_id: evd-keith-murray-003
+  field: 创作过程/陶瓷
+  source_id: ch23-britain
+  source_span: L148
+  original_quote: 自19世纪晚期克里斯多佛·德雷瑟（Christopher Dresser）以来，他是一个继其之后的第一代自由设计师，像德雷瑟一样，他将现代风格引进一些不同领域的厂家。
+  claim_scope: basic_fact
+  accessed_date: null
+- evidence_id: evd-keith-murray-004
+  field: 创作过程/玻璃
+  source_id: ch23-britain
+  source_span: L158
+  original_quote: 莫里还为史蒂文森 & 威廉姆斯（Stevens & Williams）工厂设计过玻璃水瓶和葡萄酒杯，所采用的是简单干净的形状，史蒂文森 & 威廉姆斯工厂设计了“爵士时代鸡尾酒系列”，还有为威治伍德陶器（商标名称）设计咖啡器具和陶瓷啤酒杯以及水壶等产品，威治伍德陶器是英国最老的陶瓷制造商（图 23.06）。
+  claim_scope: basic_fact
+  accessed_date: null

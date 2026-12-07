@@ -1,0 +1,18 @@
+# 证据表 · liberia-ethiopia-independence
+# 生成：scripts/build_evidence.py（evidence_id / source_id / source_span / original_quote 不要手改）
+# 手填：field =「<字段组>/<项目>」，claim_scope = 五级之一
+# 空 field 或空 claim_scope 视为未登记，check_evidence.py 报 E。
+schema_version: 1
+kind: evidence-table
+ku_id: terms/liberia-ethiopia-independence.md
+ku_type: term
+doc_id: ch33-africa
+independence_group: book_ch33-africa
+evidence:
+- evidence_id: evd-liberia-ethiopia-independence-001
+  field: 创作过程/例外
+  source_id: ch33-africa
+  source_span: L12
+  original_quote: 最初，利比里亚（Liberia）是除埃塞俄比亚（Ethiopia）之外唯一保持领土独立的国家。
+  claim_scope: basic_fact
+  accessed_date: null

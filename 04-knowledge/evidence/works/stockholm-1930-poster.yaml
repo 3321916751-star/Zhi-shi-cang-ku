@@ -1,0 +1,32 @@
+# 证据表 · stockholm-1930-poster
+# 生成：scripts/build_evidence.py（evidence_id / source_id / source_span / original_quote 不要手改）
+# 手填：field =「<字段组>/<项目>」，claim_scope = 五级之一
+# 空 field 或空 claim_scope 视为未登记，check_evidence.py 报 E。
+schema_version: 1
+kind: evidence-table
+ku_id: works/stockholm-1930-poster.md
+ku_type: work
+doc_id: ch26-scandinavia
+independence_group: book_ch26-scandinavia
+evidence:
+- evidence_id: evd-stockholm-1930-poster-001
+  field: 基本信息/性质
+  source_id: ch26-scandinavia
+  source_span: L331
+  original_quote: 受斯德哥尔摩展览的影响，像将功能主义引入应用艺术那样，也将应用功能主义引进到广告和排版业。
+  claim_scope: basic_fact
+  accessed_date: null
+- evidence_id: evd-stockholm-1930-poster-002
+  field: 创作过程/主图
+  source_id: ch26-scandinavia
+  source_span: L331
+  original_quote: 展览的官方海报中的主要的图像是印着展览日期的几个数字剪影，它由早期现代主义建筑师西格德·莱韦伦兹（Sigurd Lewerentz, 1885—1975）设计。
+  claim_scope: basic_fact
+  accessed_date: null
+- evidence_id: evd-stockholm-1930-poster-003
+  field: 创作过程/延伸
+  source_id: ch26-scandinavia
+  source_span: L331
+  original_quote: 莱韦伦兹同时负责设计作为展览会标志的发光板，挂于高大的广告柱上。
+  claim_scope: basic_fact
+  accessed_date: null

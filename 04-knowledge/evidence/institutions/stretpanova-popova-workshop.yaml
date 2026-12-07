@@ -1,0 +1,32 @@
+# 证据表 · stretpanova-popova-workshop
+# 生成：scripts/build_evidence.py（evidence_id / source_id / source_span / original_quote 不要手改）
+# 手填：field =「<字段组>/<项目>」，claim_scope = 五级之一
+# 空 field 或空 claim_scope 视为未登记，check_evidence.py 报 E。
+schema_version: 1
+kind: evidence-table
+ku_id: institutions/stretpanova-popova-workshop.md
+ku_type: institution
+doc_id: ch20-soviet-union
+independence_group: book_ch20-soviet-union
+evidence:
+- evidence_id: evd-stretpanova-popova-workshop-001
+  field: 基本信息/性质
+  source_id: ch20-soviet-union
+  source_span: L214
+  original_quote: 瓦尔瓦拉·斯捷潘诺娃和柳博芙·波波娃响应号召在莫斯科国立第一纺织品印花厂成立了一个设计车间，她们过去都曾参与过艺术文化学院关于构成主义的辩论。
+  claim_scope: basic_fact
+  accessed_date: null
+- evidence_id: evd-stretpanova-popova-workshop-002
+  field: 创作过程/设计
+  source_id: ch20-soviet-union
+  source_span: L216
+  original_quote: 她们创造了富有活力的设计模式，通常使用两种浓烈的色彩，偶尔使用黑色。
+  claim_scope: basic_fact
+  accessed_date: null
+- evidence_id: evd-stretpanova-popova-workshop-003
+  field: 评价与研究/定位
+  source_id: ch20-soviet-union
+  source_span: L216
+  original_quote: 斯捷潘诺娃创作出了超过150种设计，其中约24种投入生产。
+  claim_scope: basic_fact
+  accessed_date: null

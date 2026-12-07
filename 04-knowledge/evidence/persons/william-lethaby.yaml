@@ -1,0 +1,39 @@
+# 证据表 · william-lethaby
+# 生成：scripts/build_evidence.py（evidence_id / source_id / source_span / original_quote 不要手改）
+# 手填：field =「<字段组>/<项目>」，claim_scope = 五级之一
+# 空 field 或空 claim_scope 视为未登记，check_evidence.py 报 E。
+schema_version: 1
+kind: evidence-table
+ku_id: persons/william-lethaby.md
+ku_type: person
+doc_id: ch10-arts-crafts
+independence_group: book_ch10-arts-crafts
+evidence:
+- evidence_id: evd-william-lethaby-001
+  field: 创作过程/转向
+  source_id: ch10-arts-crafts
+  source_span: L369
+  original_quote: 在肯顿公司（Kenton and Company）1892年转让之后，莱斯比继续将自己定位为一个教育家而不是建筑师或家具设计师。
+  claim_scope: basic_fact
+  accessed_date: null
+- evidence_id: evd-william-lethaby-002
+  field: 创作过程/信念
+  source_id: ch10-arts-crafts
+  source_span: L369
+  original_quote: 虽然莱斯比不是拉斯金或者莫里斯的绝对追随者，但他分享了他们关于技艺重要性的信念，还间接地参与了他们对科尔设计学校的批评，在那里制图是训练设计师的主要方式。
+  claim_scope: source_claim
+  accessed_date: null
+- evidence_id: evd-william-lethaby-003
+  field: 创作过程/任职
+  source_id: ch10-arts-crafts
+  source_span: L375
+  original_quote: 此时，莱斯比领导着该学院，在克兰离开的同一年，他被任命为皇家艺术学院设计与装饰领域的教授。
+  claim_scope: basic_fact
+  accessed_date: null
+- evidence_id: evd-william-lethaby-004
+  field: 评价与研究/影响
+  source_id: ch10-arts-crafts
+  source_span: L377
+  original_quote: 莱斯比对于中央学校和皇家艺术学院的影响和克兰在皇家艺术学院的影响意味着伦敦议会和国家政府的认可，通过在制图、绘画和模仿方面的指导来教授设计的旧式教育体系极其需要改变。
+  claim_scope: source_claim
+  accessed_date: null

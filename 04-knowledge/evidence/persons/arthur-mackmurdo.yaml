@@ -1,0 +1,46 @@
+# 证据表 · arthur-mackmurdo
+# 生成：scripts/build_evidence.py（evidence_id / source_id / source_span / original_quote 不要手改）
+# 手填：field =「<字段组>/<项目>」，claim_scope = 五级之一
+# 空 field 或空 claim_scope 视为未登记，check_evidence.py 报 E。
+schema_version: 1
+kind: evidence-table
+ku_id: persons/arthur-mackmurdo.md
+ku_type: person
+doc_id: ch10-arts-crafts
+independence_group: book_ch10-arts-crafts
+evidence:
+- evidence_id: evd-arthur-mackmurdo-001
+  field: 基本信息/身份
+  source_id: ch10-arts-crafts
+  source_span: L130
+  original_quote: 莫里斯公司多方面的涉猎给英国年轻设计师树立了一个强有力的榜样，如阿瑟·赫吉特·马克穆多（Arthur Heygate Mackmurdo, 1851—1942 年），他同样渴望将手工艺技术用于美的物品的生产。
+  claim_scope: basic_fact
+  accessed_date: null
+- evidence_id: evd-arthur-mackmurdo-002
+  field: 创作过程/世纪行会
+  source_id: ch10-arts-crafts
+  source_span: L130
+  original_quote: 马克穆多和希文·伊米奇（Selwyn Image, 1849—1930 年）怀着将普通物品的生产提升至艺术领域的目的在 1882 年成立了“世纪行会”（Century Guild）。
+  claim_scope: basic_fact
+  accessed_date: null
+- evidence_id: evd-arthur-mackmurdo-003
+  field: 创作过程/主张
+  source_id: ch10-arts-crafts
+  source_span: L130
+  original_quote: 遵循着莫里斯对“次要艺术”（The Lesser Arts）的呼吁以消除美术与装饰艺术的分离，马克穆多提议：“在绘画和雕塑之外恢复建筑、装饰、玻璃彩绘、陶器、木刻和金属工艺的应有地位。
+  claim_scope: source_claim
+  accessed_date: null
+- evidence_id: evd-arthur-mackmurdo-004
+  field: 评价与研究/风格
+  source_id: ch10-arts-crafts
+  source_span: L136
+  original_quote: 像克里斯托弗·德莱赛（Christopher Dresser）一样，他更倾向于日本对空间的感觉，尽管他只是通过忠实地依据自然去再现那些图像，而不是像德莱赛那样分析其潜在的结构。
+  claim_scope: source_claim
+  accessed_date: null
+- evidence_id: evd-arthur-mackmurdo-005
+  field: 创作过程/作品
+  source_id: ch10-arts-crafts
+  source_span: L150
+  original_quote: 马克穆多在其1883年的雕花椅的花型剪影上重复了他在《雷恩市教堂》中所用的旋转线条，而在“克罗莫的鸟”（Cromer Bird）印花棉布设计中，在清淡的花卉背景上印有花卉和鸟的花纹。
+  claim_scope: basic_fact
+  accessed_date: null

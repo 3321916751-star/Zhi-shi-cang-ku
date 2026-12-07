@@ -1,0 +1,25 @@
+# 证据表 · lear-foundation
+# 生成：scripts/build_evidence.py（evidence_id / source_id / source_span / original_quote 不要手改）
+# 手填：field =「<字段组>/<项目>」，claim_scope = 五级之一
+# 空 field 或空 claim_scope 视为未登记，check_evidence.py 报 E。
+schema_version: 1
+kind: evidence-table
+ku_id: institutions/lear-foundation.md
+ku_type: institution
+doc_id: ch29-latin-america-caribbean
+independence_group: book_ch29-latin-america-caribbean
+evidence:
+- evidence_id: evd-lear-foundation-001
+  field: 创作过程/圈层
+  source_id: ch29-latin-america-caribbean
+  source_span: L396
+  original_quote: 在 20 世纪 30 年代，两位设计师都属于支持卡德纳斯政权的社会主义项目，有着政治进步意识的艺术家和作家圈子里的成员。
+  claim_scope: basic_fact
+  accessed_date: null
+- evidence_id: evd-lear-foundation-002
+  field: 创作过程/海报
+  source_id: ch29-latin-america-caribbean
+  source_span: L396
+  original_quote: 1933 年，费尔南德斯·莱德斯马成为了革命的艺术家和作家（League of Revolutionary Artists and Writers，缩写 LEAR）这一激进联盟的创始成员，同时他也继续为各种社团和政治因素进行海报设计。
+  claim_scope: basic_fact
+  accessed_date: null

@@ -1,0 +1,39 @@
+# 证据表 · yamashita-seigai-shiseido
+# 生成：scripts/build_evidence.py（evidence_id / source_id / source_span / original_quote 不要手改）
+# 手填：field =「<字段组>/<项目>」，claim_scope = 五级之一
+# 空 field 或空 claim_scope 视为未登记，check_evidence.py 报 E。
+schema_version: 1
+kind: evidence-table
+ku_id: persons/yamashita-seigai-shiseido.md
+ku_type: person
+doc_id: ch36-asia-japan
+independence_group: book_ch36-asia-japan
+evidence:
+- evidence_id: evd-yamashita-seigai-shiseido-001
+  field: 创作过程/转变
+  source_id: ch36-asia-japan
+  source_span: L321
+  original_quote: 1929年，资生堂公司聘用山明清贵（1897—1980）后，资生堂广告不再是往日法国时尚插画的风格。
+  claim_scope: basic_fact
+  accessed_date: null
+- evidence_id: evd-yamashita-seigai-shiseido-002
+  field: 创作过程/比亚兹莱
+  source_id: ch36-asia-japan
+  source_span: L321
+  original_quote: 他从比亚兹莱身上，学到了优雅的线条设计并将它运用于广告和海报设计中。
+  claim_scope: basic_fact
+  accessed_date: null
+- evidence_id: evd-yamashita-seigai-shiseido-003
+  field: 创作过程/花纹
+  source_id: ch36-asia-japan
+  source_span: L321
+  original_quote: 山明清贵的花纹设计更偏向于孩子气，不同于乔治教皇的设计甚至超越了他们（图36.07）。
+  claim_scope: basic_fact
+  accessed_date: null
+- evidence_id: evd-yamashita-seigai-shiseido-004
+  field: 创作过程/艺术总监
+  source_id: ch36-asia-japan
+  source_span: L321
+  original_quote: 从资生堂的工作生涯到1980年去世期间，山明清贵曾离开公司几次为他人工作，包括就职于日本科博并于1934—1936年期间为图画杂志《日本》担当艺术总监。
+  claim_scope: basic_fact
+  accessed_date: null

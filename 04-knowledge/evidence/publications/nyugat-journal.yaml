@@ -1,0 +1,32 @@
+# 证据表 · nyugat-journal
+# 生成：scripts/build_evidence.py（evidence_id / source_id / source_span / original_quote 不要手改）
+# 手填：field =「<字段组>/<项目>」，claim_scope = 五级之一
+# 空 field 或空 claim_scope 视为未登记，check_evidence.py 报 E。
+schema_version: 1
+kind: evidence-table
+ku_id: publications/nyugat-journal.md
+ku_type: publication
+doc_id: ch25-central-eastern-europe
+independence_group: book_ch25-central-eastern-europe
+evidence:
+- evidence_id: evd-nyugat-journal-001
+  field: 基本信息/成立
+  source_id: ch25-central-eastern-europe
+  source_span: L614
+  original_quote: 一个采用了一种新的设计形式的主要杂志是文学杂志《西方》（Nyugat），成立于1908年。
+  claim_scope: basic_fact
+  accessed_date: null
+- evidence_id: evd-nyugat-journal-002
+  field: 创作过程/内容
+  source_id: ch25-central-eastern-europe
+  source_span: L614
+  original_quote: 它出版了从象征主义和自然主义到印象主义等一系列风格的诗歌和散文。
+  claim_scope: basic_fact
+  accessed_date: null
+- evidence_id: evd-nyugat-journal-003
+  field: 创作过程/设计
+  source_id: ch25-central-eastern-europe
+  source_span: L614
+  original_quote: 埃勒克·法拉斯（Elek Falus, 1884—1950）将新艺术风格的形式特征与匈牙利民间艺术的元素相结合，设计了书籍封面和一些内页，以及杂志出版的书籍封面。
+  claim_scope: basic_fact
+  accessed_date: null

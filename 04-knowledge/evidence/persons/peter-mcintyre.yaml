@@ -1,0 +1,25 @@
+# 证据表 · peter-mcintyre
+# 生成：scripts/build_evidence.py（evidence_id / source_id / source_span / original_quote 不要手改）
+# 手填：field =「<字段组>/<项目>」，claim_scope = 五级之一
+# 空 field 或空 claim_scope 视为未登记，check_evidence.py 报 E。
+schema_version: 1
+kind: evidence-table
+ku_id: persons/peter-mcintyre.md
+ku_type: person
+doc_id: ch31-commonwealth
+independence_group: book_ch31-commonwealth
+evidence:
+- evidence_id: evd-peter-mcintyre-001
+  field: 创作过程/早期
+  source_id: ch31-commonwealth
+  source_span: L692
+  original_quote: 彼得·麦金太尔（Peter McIntyre, 1862—1932）是最早设计这类海报的人之一，他为箭牌雨衣（Arrow Brand）和虎牌茶叶（Tiger Teas）制作的海报便运用了类似很多欧洲和美国同类海报的奢华字体。
+  claim_scope: basic_fact
+  accessed_date: null
+- evidence_id: evd-peter-mcintyre-002
+  field: 创作过程/先驱
+  source_id: ch31-commonwealth
+  source_span: L692
+  original_quote: 作为但尼丁卡克斯顿印刷公司的创始人及新西兰平版印刷的先驱之一，麦金太尔懂得平版印刷有很多可能性，并且一直在他于卡克斯顿印刷的海报中积极探索着这些可能。
+  claim_scope: basic_fact
+  accessed_date: null

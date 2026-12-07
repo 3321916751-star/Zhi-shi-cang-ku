@@ -1,0 +1,46 @@
+# 证据表 · argentine-industrial-union-gm
+# 生成：scripts/build_evidence.py（evidence_id / source_id / source_span / original_quote 不要手改）
+# 手填：field =「<字段组>/<项目>」，claim_scope = 五级之一
+# 空 field 或空 claim_scope 视为未登记，check_evidence.py 报 E。
+schema_version: 1
+kind: evidence-table
+ku_id: events/argentine-industrial-union-gm.md
+ku_type: event
+doc_id: ch30-latin-america-south
+independence_group: book_ch30-latin-america-south
+evidence:
+- evidence_id: evd-argentine-industrial-union-gm-001
+  field: 创作过程/联盟
+  source_id: ch30-latin-america-south
+  source_span: L211
+  original_quote: 20 世纪 20 年代，阿根廷工业逐步发展，部分是由于诸如阿根廷工业联盟（Unión Industrial Argentina）之类社团的推动，它们组织展览，并开展促进工业增长的其他活动。
+  claim_scope: basic_fact
+  accessed_date: null
+- evidence_id: evd-argentine-industrial-union-gm-002
+  field: 创作过程/出口
+  source_id: ch30-latin-america-south
+  source_span: L211
+  original_quote: 1924 年，通用汽车公司开始向阿根廷出口雪佛兰双辉腾（Chevrolet Double Phaeton）车型，并获得了成功。
+  claim_scope: basic_fact
+  accessed_date: null
+- evidence_id: evd-argentine-industrial-union-gm-003
+  field: 创作过程/装配
+  source_id: ch30-latin-america-south
+  source_span: L211
+  original_quote: 次年，通用汽车公司决定通过建立装配线来降低成本。
+  claim_scope: basic_fact
+  accessed_date: null
+- evidence_id: evd-argentine-industrial-union-gm-004
+  field: 创作过程/本地
+  source_id: ch30-latin-america-south
+  source_span: L211
+  original_quote: 装配线上生产了一个卡车底盘和几款汽车模型，其中包括一款被称为“特别阿根廷”（Especial Argentino），专为阿根廷市场而设计的双辉腾版本。
+  claim_scope: basic_fact
+  accessed_date: null
+- evidence_id: evd-argentine-industrial-union-gm-005
+  field: 创作过程/扩产
+  source_id: ch30-latin-america-south
+  source_span: L211
+  original_quote: 随着销售额的增加，通用汽车公司在装配线中添加了奥兹莫比尔（Oldsmobiles）、奥克兰（Oaklands）和庞蒂亚克（Pontiacs）车型的生产。
+  claim_scope: basic_fact
+  accessed_date: null

@@ -1,0 +1,32 @@
+# 证据表 · metz-co
+# 生成：scripts/build_evidence.py（evidence_id / source_id / source_span / original_quote 不要手改）
+# 手填：field =「<字段组>/<项目>」，claim_scope = 五级之一
+# 空 field 或空 claim_scope 视为未登记，check_evidence.py 报 E。
+schema_version: 1
+kind: evidence-table
+ku_id: institutions/metz-co.md
+ku_type: institution
+doc_id: ch24-western-southern-europe
+independence_group: book_ch24-western-southern-europe
+evidence:
+- evidence_id: evd-metz-co-001
+  field: 基本信息/性质
+  source_id: ch24-western-southern-europe
+  source_span: L142
+  original_quote: 梅茨公司自19世纪以纺织商起家。
+  claim_scope: basic_fact
+  accessed_date: null
+- evidence_id: evd-metz-co-002
+  field: 创作过程/产品
+  source_id: ch24-western-southern-europe
+  source_span: L142
+  original_quote: 除了莱尔丹的玻璃器皿、梅茨还帮德·普勒格（De Ploeg）纺织公司和德·迪斯泰尔（De Distel）公司分销纺织品。
+  claim_scope: basic_fact
+  accessed_date: null
+- evidence_id: evd-metz-co-003
+  field: 创作过程/策略
+  source_id: ch24-western-southern-europe
+  source_span: L148
+  original_quote: 德·里乌夫采取了一个开明的策略，最初支持像德·普勒格和德·迪斯泰尔这样的本地小企业，之后开始委托里特维德和范·德·列克设计制作一小批前卫的家具和地毯，以迎合有限市场的口味。
+  claim_scope: basic_fact
+  accessed_date: null

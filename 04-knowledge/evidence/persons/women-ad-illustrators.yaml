@@ -1,0 +1,39 @@
+# 证据表 · women-ad-illustrators
+# 生成：scripts/build_evidence.py（evidence_id / source_id / source_span / original_quote 不要手改）
+# 手填：field =「<字段组>/<项目>」，claim_scope = 五级之一
+# 空 field 或空 claim_scope 视为未登记，check_evidence.py 报 E。
+schema_version: 1
+kind: evidence-table
+ku_id: persons/women-ad-illustrators.md
+ku_type: person
+doc_id: ch28-united-states
+independence_group: book_ch28-united-states
+evidence:
+- evidence_id: evd-women-ad-illustrators-001
+  field: 创作过程/马什
+  source_id: ch28-united-states
+  source_span: L825
+  original_quote: 马什专门为家电制造商工作，试图向妇女的家庭购物冲动和她们的烹饪能力提出诉求；而奥尼尔擅长表现腼腆的孩子，他们的形象被吉露果冻、家乐氏和奥克多（Oxydol）公司采用。
+  claim_scope: basic_fact
+  accessed_date: null
+- evidence_id: evd-women-ad-illustrators-002
+  field: 创作过程/奥尼尔
+  source_id: ch28-united-states
+  source_span: L825
+  original_quote: 奥尼尔在她的一些广告中使用的“丘比特娃娃”，也许是第一款被单独做成商品的广告形象。
+  claim_scope: basic_fact
+  accessed_date: null
+- evidence_id: evd-women-ad-illustrators-003
+  field: 创作过程/麦克梅恩
+  source_id: ch28-united-states
+  source_span: L825
+  original_quote: 尼萨·麦克梅恩笔下的妇女绘画形象比传统形象更有深度，她将她们在棕榄香皂和其他一些重要顾客的广告上画成埃及公主、护士或社会名流。
+  claim_scope: basic_fact
+  accessed_date: null
+- evidence_id: evd-women-ad-illustrators-004
+  field: 创作过程/麦克梅恩
+  source_id: ch28-united-states
+  source_span: L825
+  original_quote: 1936年，她为通用磨坊食品公司创作了“贝蒂妙厨”的形象，并且多年持续更新这个商标。
+  claim_scope: basic_fact
+  accessed_date: null

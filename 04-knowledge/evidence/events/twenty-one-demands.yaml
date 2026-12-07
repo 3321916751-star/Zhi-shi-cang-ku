@@ -1,0 +1,39 @@
+# 证据表 · twenty-one-demands
+# 生成：scripts/build_evidence.py（evidence_id / source_id / source_span / original_quote 不要手改）
+# 手填：field =「<字段组>/<项目>」，claim_scope = 五级之一
+# 空 field 或空 claim_scope 视为未登记，check_evidence.py 报 E。
+schema_version: 1
+kind: evidence-table
+ku_id: events/twenty-one-demands.md
+ku_type: event
+doc_id: ch36-asia-japan
+independence_group: book_ch36-asia-japan
+evidence:
+- evidence_id: evd-twenty-one-demands-001
+  field: 创作过程/二十一条
+  source_id: ch36-asia-japan
+  source_span: L15
+  original_quote: 1915年，日本对中国提出了“二十一条”，迫使中国承认日本在中国特定区域的特殊权利。
+  claim_scope: basic_fact
+  accessed_date: null
+- evidence_id: evd-twenty-one-demands-002
+  field: 创作过程/九一八
+  source_id: ch36-asia-japan
+  source_span: L17
+  original_quote: 1931年，日军制造了九一八事变，掠夺了中国东北领土的控制权。
+  claim_scope: basic_fact
+  accessed_date: null
+- evidence_id: evd-twenty-one-demands-003
+  field: 创作过程/日伪
+  source_id: ch36-asia-japan
+  source_span: L17
+  original_quote: 第二年，日本建立了“日伪政府”，并继续掠夺中国东北的资源，将其作为日本商品的补充市场，并从自己短缺贫瘠的国内农业土地上向此地运送移民者。
+  claim_scope: basic_fact
+  accessed_date: null
+- evidence_id: evd-twenty-one-demands-004
+  field: 创作过程/侵华
+  source_id: ch36-asia-japan
+  source_span: L17
+  original_quote: 1937年，日本发动全面侵华战争，这场战争一直持续到二战结束，1940年，日本制定了“大东亚共荣圈”，扩张军备力量，并在1941年偷袭了美国的珍珠港。
+  claim_scope: basic_fact
+  accessed_date: null

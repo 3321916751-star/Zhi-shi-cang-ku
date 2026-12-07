@@ -1,0 +1,32 @@
+# 证据表 · organic-home-furnishings-1941
+# 生成：scripts/build_evidence.py（evidence_id / source_id / source_span / original_quote 不要手改）
+# 手填：field =「<字段组>/<项目>」，claim_scope = 五级之一
+# 空 field 或空 claim_scope 视为未登记，check_evidence.py 报 E。
+schema_version: 1
+kind: evidence-table
+ku_id: events/organic-home-furnishings-1941.md
+ku_type: event
+doc_id: ch28-united-states
+independence_group: book_ch28-united-states
+evidence:
+- evidence_id: evd-organic-home-furnishings-1941-001
+  field: 创作过程/主持
+  source_id: ch28-united-states
+  source_span: L170
+  original_quote: 诺伊斯负责的第一场重要展览是1941年的“家居有机设计展”（图28.04）。
+  claim_scope: basic_fact
+  accessed_date: null
+- evidence_id: evd-organic-home-furnishings-1941-002
+  field: 创作过程/方式
+  source_id: ch28-united-states
+  source_span: L170
+  original_quote: 展览展出了一场按照博物馆提倡的纯粹主义现代设计风格举办的家具设计比赛的优胜作品。
+  claim_scope: basic_fact
+  accessed_date: null
+- evidence_id: evd-organic-home-furnishings-1941-003
+  field: 创作过程/定义
+  source_id: ch28-united-states
+  source_span: L170
+  original_quote: “有机设计”被定义为整体中部件的和谐组织，并且限定不能有“徒劳的装饰或 丰富性”。
+  claim_scope: basic_fact
+  accessed_date: null

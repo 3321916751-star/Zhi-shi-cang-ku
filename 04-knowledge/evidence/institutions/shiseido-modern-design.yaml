@@ -1,0 +1,32 @@
+# 证据表 · shiseido-modern-design
+# 生成：scripts/build_evidence.py（evidence_id / source_id / source_span / original_quote 不要手改）
+# 手填：field =「<字段组>/<项目>」，claim_scope = 五级之一
+# 空 field 或空 claim_scope 视为未登记，check_evidence.py 报 E。
+schema_version: 1
+kind: evidence-table
+ku_id: institutions/shiseido-modern-design.md
+ku_type: institution
+doc_id: ch36-asia-japan
+independence_group: book_ch36-asia-japan
+evidence:
+- evidence_id: evd-shiseido-modern-design-001
+  field: 创作过程/转型
+  source_id: ch36-asia-japan
+  source_span: L310
+  original_quote: 1872年，它成立了日本第一家西式制药厂，后来它逐步从制药转向美容产品，1915年，它成为了日本领先的化妆品制造商。
+  claim_scope: basic_fact
+  accessed_date: null
+- evidence_id: evd-shiseido-modern-design-002
+  field: 创作过程/标志
+  source_id: ch36-asia-japan
+  source_span: L310
+  original_quote: 作为一名艺术家和商人，福原信三在1915年设计了资生堂的标志，使用一个框图中饰以两朵山茶花，使人想起日本传统的饰章，并通过将公司名设计成个性化的罗马字体和将字母S设计成一个波浪形状的丰富视觉效果，强调资生堂与法国的联系。
+  claim_scope: basic_fact
+  accessed_date: null
+- evidence_id: evd-shiseido-modern-design-003
+  field: 创作过程/创意部
+  source_id: ch36-asia-japan
+  source_span: L310
+  original_quote: 1916年，他在公司设立了创意部，主要设计包装、新 闻报纸和杂志广告以及橱窗设计。
+  claim_scope: basic_fact
+  accessed_date: null

@@ -1,0 +1,32 @@
+# 证据表 · tipografia-vargas
+# 生成：scripts/build_evidence.py（evidence_id / source_id / source_span / original_quote 不要手改）
+# 手填：field =「<字段组>/<项目>」，claim_scope = 五级之一
+# 空 field 或空 claim_scope 视为未登记，check_evidence.py 报 E。
+schema_version: 1
+kind: evidence-table
+ku_id: institutions/tipografia-vargas.md
+ku_type: institution
+doc_id: ch30-latin-america-south
+independence_group: book_ch30-latin-america-south
+evidence:
+- evidence_id: evd-tipografia-vargas-001
+  field: 创作过程/样板
+  source_id: ch30-latin-america-south
+  source_span: L414
+  original_quote: Guruceaga, 1897—1974）于1919年成立，这是一个很全面的集团，包括一家印刷厂、一个名为编辑精英（Editorial Elite）的出版社以及出版于20世纪二三十年代委内瑞拉的一些主流报纸和杂志。
+  claim_scope: basic_fact
+  accessed_date: null
+- evidence_id: evd-tipografia-vargas-002
+  field: 创作过程/精英
+  source_id: ch30-latin-america-south
+  source_span: L414
+  original_quote: 1925年，德·古鲁萨加推出了《精英》（Elite），这本插图周刊成为了当时的主要文化杂志。
+  claim_scope: basic_fact
+  accessed_date: null
+- evidence_id: evd-tipografia-vargas-003
+  field: 创作过程/人才
+  source_id: ch30-latin-america-south
+  source_span: L414
+  original_quote: 加拉加斯最好的作家和插画家为其服务，摄影也是该杂志的一大特色。
+  claim_scope: basic_fact
+  accessed_date: null

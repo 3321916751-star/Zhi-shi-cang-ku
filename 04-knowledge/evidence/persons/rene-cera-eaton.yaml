@@ -1,0 +1,25 @@
+# 证据表 · rene-cera-eaton
+# 生成：scripts/build_evidence.py（evidence_id / source_id / source_span / original_quote 不要手改）
+# 手填：field =「<字段组>/<项目>」，claim_scope = 五级之一
+# 空 field 或空 claim_scope 视为未登记，check_evidence.py 报 E。
+schema_version: 1
+kind: evidence-table
+ku_id: persons/rene-cera-eaton.md
+ku_type: person
+doc_id: ch31-commonwealth
+independence_group: book_ch31-commonwealth
+evidence:
+- evidence_id: evd-rene-cera-eaton-001
+  field: 创作过程/聘请
+  source_id: ch31-commonwealth
+  source_span: L31
+  original_quote: 伊顿公司聘请了一位法国建筑师——勒内·塞拉（René Cera, 1895—1992）来为他们的门店进行家具设计与室内设计，同时也为他们的客户提供家居室内装潢。
+  claim_scope: basic_fact
+  accessed_date: null
+- evidence_id: evd-rene-cera-eaton-002
+  field: 创作过程/城市
+  source_id: ch31-commonwealth
+  source_span: L31
+  original_quote: 门店位于蒙特利尔，这是一座设计风格与法国相近，而风格趋势又超越了加拿大的城市。
+  claim_scope: basic_fact
+  accessed_date: null

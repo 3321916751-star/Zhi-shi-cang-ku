@@ -1,0 +1,32 @@
+# 证据表 · national-tourism-company
+# 生成：scripts/build_evidence.py（evidence_id / source_id / source_span / original_quote 不要手改）
+# 手填：field =「<字段组>/<项目>」，claim_scope = 五级之一
+# 空 field 或空 claim_scope 视为未登记，check_evidence.py 报 E。
+schema_version: 1
+kind: evidence-table
+ku_id: institutions/national-tourism-company.md
+ku_type: institution
+doc_id: ch29-latin-america-caribbean
+independence_group: book_ch29-latin-america-caribbean
+evidence:
+- evidence_id: evd-national-tourism-company-001
+  field: 创作过程/成立
+  source_id: ch29-latin-america-caribbean
+  source_span: L164
+  original_quote: Nacional de Turismo）成立，以协调包括旅游业在内的各个行业。
+  claim_scope: basic_fact
+  accessed_date: null
+- evidence_id: evd-national-tourism-company-002
+  field: 创作过程/取代
+  source_id: ch29-latin-america-caribbean
+  source_span: L164
+  original_quote: 它取代了成立于1919年的一个更早的组织——全国旅游推介委员会（the Comision Nacional para el Fomento del Turismo）。
+  claim_scope: basic_fact
+  accessed_date: null
+- evidence_id: evd-national-tourism-company-003
+  field: 创作过程/宣传
+  source_id: ch29-latin-america-caribbean
+  source_span: L164
+  original_quote: 与此同时，官方旅游组织为游客印发了相关材料，个体企业，诸如广场（the Plaza）和林肯（the Lincoln）等酒店，佛罗里达（La Florida）饭店，以及博迪桂塔·德尔梅迪奥（La Bodeguita del Medio）等酒吧，自己设计了本店的宣传册、菜单和纪念品标签。
+  claim_scope: basic_fact
+  accessed_date: null

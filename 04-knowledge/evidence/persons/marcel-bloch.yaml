@@ -1,0 +1,39 @@
+# 证据表 · marcel-bloch
+# 生成：scripts/build_evidence.py（evidence_id / source_id / source_span / original_quote 不要手改）
+# 手填：field =「<字段组>/<项目>」，claim_scope = 五级之一
+# 空 field 或空 claim_scope 视为未登记，check_evidence.py 报 E。
+schema_version: 1
+kind: evidence-table
+ku_id: persons/marcel-bloch.md
+ku_type: person
+doc_id: ch22-france
+independence_group: book_ch22-france
+evidence:
+- evidence_id: evd-marcel-bloch-001
+  field: 基本信息/身份
+  source_id: ch22-france
+  source_span: L223
+  original_quote: 法国政府要求航空工程师马塞尔·布洛克（Marcel Bloch, 1892—1986）监督制造“科德龙G3”飞机。
+  claim_scope: basic_fact
+  accessed_date: null
+- evidence_id: evd-marcel-bloch-002
+  field: 创作过程/作品
+  source_id: ch22-france
+  source_span: L223
+  original_quote: 当布洛克被要求为飞机设计一个新的方向舵时，他制作了一种改进较大的螺旋桨，他称之为“伊莱尔”。
+  claim_scope: basic_fact
+  accessed_date: null
+- evidence_id: evd-marcel-bloch-003
+  field: 创作过程/公司
+  source_id: ch22-france
+  source_span: L225
+  original_quote: 1928年建立法国航空部之后，马塞尔·布洛克回归飞机设计，聘用了几位年轻的工程师，并建立了一家新公司“马塞尔·布洛克航空公司”。
+  claim_scope: basic_fact
+  accessed_date: null
+- evidence_id: evd-marcel-bloch-004
+  field: 创作过程/订单
+  source_id: ch22-france
+  source_span: L225
+  original_quote: 1931年年末，这家公司接到了政府订单，生产专门用于医疗援助的单引擎飞机MB80和三引擎 的10座飞机MB120。
+  claim_scope: basic_fact
+  accessed_date: null

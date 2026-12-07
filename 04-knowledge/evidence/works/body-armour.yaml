@@ -1,0 +1,53 @@
+# 证据表 · body-armour
+# 生成：scripts/build_evidence.py（evidence_id / source_id / source_span / original_quote 不要手改）
+# 手填：field =「<字段组>/<项目>」，claim_scope = 五级之一
+# 空 field 或空 claim_scope 视为未登记，check_evidence.py 报 E。
+schema_version: 1
+kind: evidence-table
+ku_id: works/body-armour.md
+ku_type: work
+doc_id: ch04-medieval-islamic
+independence_group: book_ch04-medieval-islamic
+evidence:
+- evidence_id: evd-body-armour-001
+  field: 基本信息/第一阶段
+  source_id: ch04-medieval-islamic
+  source_span: L30
+  original_quote: 中世纪士兵最初受锁子甲的保护，这是一种由小铁环相连形成网格曲面所组成的盔甲。
+  claim_scope: basic_fact
+  accessed_date: null
+- evidence_id: evd-body-armour-002
+  field: 版本与存世/锁子甲来源
+  source_id: ch04-medieval-islamic
+  source_span: L30
+  original_quote: 锁子甲的发明归功于巴比伦人，随后被传至世界各地。
+  claim_scope: source_claim
+  accessed_date: null
+- evidence_id: evd-body-armour-003
+  field: 版本与存世/更替时间
+  source_id: ch04-medieval-islamic
+  source_span: L30
+  original_quote: 在13世纪晚期或14世纪早期，锁子甲被胸部、腿部的板甲及头盔所取代。
+  claim_scope: basic_fact
+  accessed_date: null
+- evidence_id: evd-body-armour-004
+  field: 基本信息/结构
+  source_id: ch04-medieval-islamic
+  source_span: L30
+  original_quote: 一整套盔甲由链接在一起的各式各样的金属板组成。
+  claim_scope: basic_fact
+  accessed_date: null
+- evidence_id: evd-body-armour-005
+  field: 版本与存世/失效时间
+  source_id: ch04-medieval-islamic
+  source_span: L30
+  original_quote: 15世纪中，枪支取代刀剑成为主要作战武器，装甲板便失去效力，此后主要被用于仪式。
+  claim_scope: basic_fact
+  accessed_date: null
+- evidence_id: evd-body-armour-006
+  field: 创作者/制造者
+  source_id: ch04-medieval-islamic
+  source_span: L30
+  original_quote: 盔甲由技艺精湛的铁匠制成，他们擅长制作适合装备骑士以及战 马的特殊装甲板。
+  claim_scope: source_claim
+  accessed_date: null

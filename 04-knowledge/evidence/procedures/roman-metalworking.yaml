@@ -1,0 +1,74 @@
+# 证据表 · roman-metalworking
+# 生成：scripts/build_evidence.py（evidence_id / source_id / source_span / original_quote 不要手改）
+# 手填：field =「<字段组>/<项目>」，claim_scope = 五级之一
+# 空 field 或空 claim_scope 视为未登记，check_evidence.py 报 E。
+schema_version: 1
+kind: evidence-table
+ku_id: procedures/roman-metalworking.md
+ku_type: procedure
+doc_id: ch03-classical-byzantine
+independence_group: book_ch03-classical-byzantine
+evidence:
+- evidence_id: evd-roman-metalworking-001
+  field: 历史变化/军工优先
+  source_id: ch03-classical-byzantine
+  source_span: L95
+  original_quote: 罗马人倾向于创制战争用品以保证军队的数量和规模。
+  claim_scope: source_claim
+  accessed_date: null
+- evidence_id: evd-roman-metalworking-002
+  field: 参与角色/生产组织
+  source_id: ch03-classical-byzantine
+  source_span: L95
+  original_quote: 事实上，公元前100年之前，他们在锡拉库扎（Syracuse）、雷焦（Reggio）及其他城市建造了大规模装甲工厂，此后又将工厂转移至距金属矿山较近的地方。
+  claim_scope: basic_fact
+  accessed_date: null
+- evidence_id: evd-roman-metalworking-003
+  field: 实施案例/军备
+  source_id: ch03-classical-byzantine
+  source_span: L95
+  original_quote: 罗马金工及铁匠忙于军工生产任务，包括盾牌、宝剑、头盔。
+  claim_scope: basic_fact
+  accessed_date: null
+- evidence_id: evd-roman-metalworking-004
+  field: 基本信息/产品范围
+  source_id: ch03-classical-byzantine
+  source_span: L99
+  original_quote: 除了像攻城器械那样的军备武器及道路、桥梁和城市规划等大型市政项目，罗马人还致力于制作手工艺品，其日用手工艺品范围远超早期其他文明。
+  claim_scope: basic_fact
+  accessed_date: null
+- evidence_id: evd-roman-metalworking-005
+  field: 基本信息/主要材料
+  source_id: ch03-classical-byzantine
+  source_span: L99
+  original_quote: 罗马工匠常用金属作为制作材料，并注重使用黄铜、锡和铁这三种材料。
+  claim_scope: basic_fact
+  accessed_date: null
+- evidence_id: evd-roman-metalworking-006
+  field: 基本信息/材料分工
+  source_id: ch03-classical-byzantine
+  source_span: L99
+  original_quote: 事实上，罗马人是最先认识到铁的真正价值的，他们将铁原料广泛用于铸造战剑，而锡材料则被更多地用于家用器具。
+  claim_scope: basic_fact
+  accessed_date: null
+- evidence_id: evd-roman-metalworking-007
+  field: 步骤/塑模与制模
+  source_id: ch03-classical-byzantine
+  source_span: L99
+  original_quote: 金属工匠的其中一项工作内容便是塑模，然后再制出模具。
+  claim_scope: source_claim
+  accessed_date: null
+- evidence_id: evd-roman-metalworking-008
+  field: 步骤/铸后加工
+  source_id: ch03-classical-byzantine
+  source_span: L99
+  original_quote: 铸造后的金属器件还需经过车床反转及切割。
+  claim_scope: basic_fact
+  accessed_date: null
+- evidence_id: evd-roman-metalworking-009
+  field: 规则与例外/批量生产
+  source_id: ch03-classical-byzantine
+  source_span: L99
+  original_quote: 无论是金属还是陶瓷器物，用模具制造器物成了批量生产小件器物的基本方式。
+  claim_scope: source_claim
+  accessed_date: null

@@ -1,0 +1,32 @@
+# 证据表 · barcelona-1929-expo
+# 生成：scripts/build_evidence.py（evidence_id / source_id / source_span / original_quote 不要手改）
+# 手填：field =「<字段组>/<项目>」，claim_scope = 五级之一
+# 空 field 或空 claim_scope 视为未登记，check_evidence.py 报 E。
+schema_version: 1
+kind: evidence-table
+ku_id: events/barcelona-1929-expo.md
+ku_type: event
+doc_id: ch24-western-southern-europe
+independence_group: book_ch24-western-southern-europe
+evidence:
+- evidence_id: evd-barcelona-1929-expo-001
+  field: 基本信息/时间
+  source_id: ch24-western-southern-europe
+  source_span: L683
+  original_quote: 1929年的国际展览可以追溯到1913年。
+  claim_scope: basic_fact
+  accessed_date: null
+- evidence_id: evd-barcelona-1929-expo-002
+  field: 创作过程/扩展
+  source_id: ch24-western-southern-europe
+  source_span: L685
+  original_quote: 考虑到这一展览是一个提高国内凝聚力，促进与海外泛西班牙裔国家团结的契机，统治者决定将展览主题扩展到工业、体育和艺术领域。
+  claim_scope: basic_fact
+  accessed_date: null
+- evidence_id: evd-barcelona-1929-expo-003
+  field: 创作过程/平行展
+  source_id: ch24-western-southern-europe
+  source_span: L685
+  original_quote: 他还提议在塞维利亚同时举办平行展——“伊比利亚美洲展”（Exposición Ibero-Americana），希望促进西班牙和其他西语国家和地区的友好关系。
+  claim_scope: basic_fact
+  accessed_date: null

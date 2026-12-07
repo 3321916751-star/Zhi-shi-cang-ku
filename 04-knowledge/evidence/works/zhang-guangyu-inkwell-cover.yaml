@@ -1,0 +1,25 @@
+# 证据表 · zhang-guangyu-inkwell-cover
+# 生成：scripts/build_evidence.py（evidence_id / source_id / source_span / original_quote 不要手改）
+# 手填：field =「<字段组>/<项目>」，claim_scope = 五级之一
+# 空 field 或空 claim_scope 视为未登记，check_evidence.py 报 E。
+schema_version: 1
+kind: evidence-table
+ku_id: works/zhang-guangyu-inkwell-cover.md
+ku_type: work
+doc_id: ch35-asia-china-siam
+independence_group: book_ch35-asia-china-siam
+evidence:
+- evidence_id: evd-zhang-guangyu-inkwell-cover-001
+  field: 创作过程/封面
+  source_id: ch35-asia-china-siam
+  source_span: L314
+  original_quote: 张光宇为《时代漫画》第一期绘制的封面向世人宣告杂志将采取战斗的姿态，他将一个墨水瓶画成坐在马背上的战士，马的身体是一张纸，腿则是铅笔，尾巴是刷子，脑袋则是橡皮擦。
+  claim_scope: basic_fact
+  accessed_date: null
+- evidence_id: evd-zhang-guangyu-inkwell-cover-002
+  field: 创作过程/作者
+  source_id: ch35-asia-china-siam
+  source_span: L314
+  original_quote: 在短暂的发行期内，《时代漫画》发表了超过100位漫画家的作品，他们中的大多数人都在日本发动侵略后积极地参加了武装抗日宣传组织。
+  claim_scope: basic_fact
+  accessed_date: null

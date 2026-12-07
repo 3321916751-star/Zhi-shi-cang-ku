@@ -1,0 +1,39 @@
+# 证据表 · xin-qing-nian-magazine
+# 生成：scripts/build_evidence.py（evidence_id / source_id / source_span / original_quote 不要手改）
+# 手填：field =「<字段组>/<项目>」，claim_scope = 五级之一
+# 空 field 或空 claim_scope 视为未登记，check_evidence.py 报 E。
+schema_version: 1
+kind: evidence-table
+ku_id: publications/xin-qing-nian-magazine.md
+ku_type: publication
+doc_id: ch35-asia-china-siam
+independence_group: book_ch35-asia-china-siam
+evidence:
+- evidence_id: evd-xin-qing-nian-magazine-001
+  field: 创作过程/契机
+  source_id: ch35-asia-china-siam
+  source_span: L254
+  original_quote: 五四运动后井喷的出版业为平面设计带来了新的契机，这种机遇尤为明显地表现在大量书籍和期刊的封面创作中，其中许多出版物也催生了新文化运动，这最初是由1915年创刊的极富影响力的《新青年》（Hsin ching-nien）杂志发起的。
+  claim_scope: basic_fact
+  accessed_date: null
+- evidence_id: evd-xin-qing-nian-magazine-002
+  field: 创作过程/传播
+  source_id: ch35-asia-china-siam
+  source_span: L254
+  original_quote: 虽然《新青年》致力于传播海外科学和进步的哲学思想，但它最初也曾作为反对袁世凯政权及其追随者的工具。
+  claim_scope: basic_fact
+  accessed_date: null
+- evidence_id: evd-xin-qing-nian-magazine-003
+  field: 创作过程/转向
+  source_id: ch35-asia-china-siam
+  source_span: L254
+  original_quote: 在受到俄国革命的影响之后，《新青年》开始推广马克思主义哲学，自1920年起，杂志成为了中国共产党的支持者。
+  claim_scope: basic_fact
+  accessed_date: null
+- evidence_id: evd-xin-qing-nian-magazine-004
+  field: 创作过程/停刊
+  source_id: ch35-asia-china-siam
+  source_span: L254
+  original_quote: 自1920年起，杂志成为了中国共产党的支持者。1926年，《新青年》停刊。
+  claim_scope: basic_fact
+  accessed_date: null

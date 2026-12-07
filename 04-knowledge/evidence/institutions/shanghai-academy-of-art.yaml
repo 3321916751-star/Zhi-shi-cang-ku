@@ -1,0 +1,39 @@
+# 证据表 · shanghai-academy-of-art
+# 生成：scripts/build_evidence.py（evidence_id / source_id / source_span / original_quote 不要手改）
+# 手填：field =「<字段组>/<项目>」，claim_scope = 五级之一
+# 空 field 或空 claim_scope 视为未登记，check_evidence.py 报 E。
+schema_version: 1
+kind: evidence-table
+ku_id: institutions/shanghai-academy-of-art.md
+ku_type: institution
+doc_id: ch35-asia-china-siam
+independence_group: book_ch35-asia-china-siam
+evidence:
+- evidence_id: evd-shanghai-academy-of-art-001
+  field: 创作过程/发展
+  source_id: ch35-asia-china-siam
+  source_span: L83
+  original_quote: 在上海，画家刘海粟（Liu Haisu, 1896—1994）也像林风眠那样拥有西方艺术的学习背景，他在1912年开办了一家小型艺术学校，到了1921年，这所学校已发展成为上海美术专科学校（Shanghai Academy of Art），这是当地最大的学校，所设课程包括手工艺和商业美术，其内容涵盖中西方绘画及其他艺术门类。
+  claim_scope: basic_fact
+  accessed_date: null
+- evidence_id: evd-shanghai-academy-of-art-002
+  field: 创作过程/洪青
+  source_id: ch35-asia-china-siam
+  source_span: L83
+  original_quote: 对建筑装饰有着浓厚兴趣的设计系负责人洪青（Hong Qing, 1913—1979）也是一位曾留学巴黎的建筑师。
+  claim_scope: basic_fact
+  accessed_date: null
+- evidence_id: evd-shanghai-academy-of-art-003
+  field: 创作过程/培养
+  source_id: ch35-asia-china-siam
+  source_span: L83
+  original_quote: 对于上海的广告客户、杂志和出版社而言，上海美专是最为重要的平面设计师培养基地，这里的学生在接受了西化的绘画艺术教育后能够较为充分地理解商业美术。
+  claim_scope: basic_fact
+  accessed_date: null
+- evidence_id: evd-shanghai-academy-of-art-004
+  field: 创作过程/其他学校
+  source_id: ch35-asia-china-siam
+  source_span: L83
+  original_quote: 上海其他培养商业艺术家的学校包括东方（Dongfang）和新华艺专（Shinhua Art Academies），它们都将装饰艺术风格引入到了课程中来。
+  claim_scope: basic_fact
+  accessed_date: null

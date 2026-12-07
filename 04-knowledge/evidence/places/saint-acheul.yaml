@@ -1,0 +1,18 @@
+# 证据表 · saint-acheul
+# 生成：scripts/build_evidence.py（evidence_id / source_id / source_span / original_quote 不要手改）
+# 手填：field =「<字段组>/<项目>」，claim_scope = 五级之一
+# 空 field 或空 claim_scope 视为未登记，check_evidence.py 报 E。
+schema_version: 1
+kind: evidence-table
+ku_id: places/saint-acheul.md
+ku_type: place
+doc_id: ch01-prehistory
+independence_group: book_ch01-prehistory
+evidence:
+- evidence_id: evd-saint-acheul-001
+  field: 历史角色/阿舍利工具的得名地
+  source_id: ch01-prehistory
+  source_span: L42
+  original_quote: 虽然阿舍利工具发展于非洲，但是它的名字起源于法国亚眠一个叫圣阿舍利的郊区，19世纪人们在那里发现了这些工具的样品。
+  claim_scope: basic_fact
+  accessed_date: null

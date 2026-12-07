@@ -1,0 +1,32 @@
+# 证据表 · hans-neuburg
+# 生成：scripts/build_evidence.py（evidence_id / source_id / source_span / original_quote 不要手改）
+# 手填：field =「<字段组>/<项目>」，claim_scope = 五级之一
+# 空 field 或空 claim_scope 视为未登记，check_evidence.py 报 E。
+schema_version: 1
+kind: evidence-table
+ku_id: persons/hans-neuburg.md
+ku_type: person
+doc_id: ch24-western-southern-europe
+independence_group: book_ch24-western-southern-europe
+evidence:
+- evidence_id: evd-hans-neuburg-001
+  field: 基本信息/身份
+  source_id: ch24-western-southern-europe
+  source_span: L563
+  original_quote: 同年，达兰聘请了汉斯·诺伊堡（Hans Neuburg, 1904—1983）担任广告撰稿人。
+  claim_scope: basic_fact
+  accessed_date: null
+- evidence_id: evd-hans-neuburg-002
+  field: 创作过程/传播
+  source_id: ch24-western-southern-europe
+  source_span: L573
+  original_quote: Advertising）以及大量讲座和文章来宣传“工业制图”（industrial graphics）。
+  claim_scope: basic_fact
+  accessed_date: null
+- evidence_id: evd-hans-neuburg-003
+  field: 创作过程/实践
+  source_id: ch24-western-southern-europe
+  source_span: L573
+  original_quote: 在斯坦科夫斯基为达兰公司做出开创性贡献后，诺伊堡和他共同完成了温特图尔（Winterthur）的一家工程公司——苏尔寿兄弟（Sulzer Brothers）公司的广告活动。
+  claim_scope: basic_fact
+  accessed_date: null

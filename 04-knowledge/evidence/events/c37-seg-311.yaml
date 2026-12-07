@@ -1,0 +1,25 @@
+# 证据表 · c37-seg-311
+# 生成：scripts/build_evidence.py（evidence_id / source_id / source_span / original_quote 不要手改）
+# 手填：field =「<字段组>/<项目>」，claim_scope = 五级之一
+# 空 field 或空 claim_scope 视为未登记，check_evidence.py 报 E。
+schema_version: 1
+kind: evidence-table
+ku_id: events/c37-seg-311.md
+ku_type: event
+doc_id: ch37-second-world-war
+independence_group: book_ch37-second-world-war
+evidence:
+- evidence_id: evd-c37-seg-311-001
+  field: 创作过程/要点1
+  source_id: ch37-second-world-war
+  source_span: L883
+  original_quote: 所有国家的一个重要的宣传主题就是告诫“隔墙有耳”。
+  claim_scope: basic_fact
+  accessed_date: null
+- evidence_id: evd-c37-seg-311-002
+  field: 创作过程/要点2
+  source_id: ch37-second-world-war
+  source_span: L883
+  original_quote: 约翰·阿瑟顿（John Atherton, 1900—1952）的一份说明性海报就表现了这一主题，上面是一个十字架，以及一个头盔，子弹带旁边是标语“无心之语带来死亡”。
+  claim_scope: basic_fact
+  accessed_date: null

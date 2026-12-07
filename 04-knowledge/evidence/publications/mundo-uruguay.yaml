@@ -1,0 +1,32 @@
+# 证据表 · mundo-uruguay
+# 生成：scripts/build_evidence.py（evidence_id / source_id / source_span / original_quote 不要手改）
+# 手填：field =「<字段组>/<项目>」，claim_scope = 五级之一
+# 空 field 或空 claim_scope 视为未登记，check_evidence.py 报 E。
+schema_version: 1
+kind: evidence-table
+ku_id: publications/mundo-uruguay.md
+ku_type: publication
+doc_id: ch30-latin-america-south
+independence_group: book_ch30-latin-america-south
+evidence:
+- evidence_id: evd-mundo-uruguay-001
+  field: 创作过程/创刊
+  source_id: ch30-latin-america-south
+  source_span: L496
+  original_quote: 1919年，《乌拉圭世界》（Mundo Uruguay）紧随着《年鉴》发布。
+  claim_scope: basic_fact
+  accessed_date: null
+- evidence_id: evd-mundo-uruguay-002
+  field: 创作过程/模仿
+  source_id: ch30-latin-america-south
+  source_span: L496
+  original_quote: 密切模仿布宜诺斯艾利斯的《阿根廷的世界》（Mundo Argentino），《乌拉圭世界》在20世纪20年代成为乌拉圭领军插画杂志，以摄影而不是插图为特色。
+  claim_scope: basic_fact
+  accessed_date: null
+- evidence_id: evd-mundo-uruguay-003
+  field: 创作过程/摄影师
+  source_id: ch30-latin-america-south
+  source_span: L496
+  original_quote: 由卡普若（Capurro）广告公司出版的《乌拉圭世界》聘请了一些蒙得维的亚的顶尖摄影师，如安瑟莫·卡伯恩（Anselmo Carbone，生卒不详）、奥拉西奥（Horacio，生卒不详）和阿尔弗雷多·坎托（Alfredo Canto，生卒不详）等。
+  claim_scope: basic_fact
+  accessed_date: null

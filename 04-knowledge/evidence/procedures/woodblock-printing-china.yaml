@@ -1,0 +1,32 @@
+# 证据表 · woodblock-printing-china
+# 生成：scripts/build_evidence.py（evidence_id / source_id / source_span / original_quote 不要手改）
+# 手填：field =「<字段组>/<项目>」，claim_scope = 五级之一
+# 空 field 或空 claim_scope 视为未登记，check_evidence.py 报 E。
+schema_version: 1
+kind: evidence-table
+ku_id: procedures/woodblock-printing-china.md
+ku_type: procedure
+doc_id: ch05-asia-africa-americas
+independence_group: book_ch05-asia-africa-americas
+evidence:
+- evidence_id: evd-woodblock-printing-china-001
+  field: 基本信息/年代
+  source_id: ch05-asia-africa-americas
+  source_span: L82
+  original_quote: 据说大约在公元770年，凸版印刷已经非常发达。
+  claim_scope: source_claim
+  accessed_date: null
+- evidence_id: evd-woodblock-printing-china-002
+  field: 步骤/一 绘写
+  source_id: ch05-asia-africa-americas
+  source_span: L82
+  original_quote: 书画家或工匠先在宣纸上用毛笔和墨绘画作品和书法，然后将其雕镌在木板上，上墨后就可以印刷。
+  claim_scope: basic_fact
+  accessed_date: null
+- evidence_id: evd-woodblock-printing-china-003
+  field: 实施案例/《金刚经》
+  source_id: ch05-asia-africa-americas
+  source_span: L82
+  original_quote: 雕版印刷被用于印刷最古老的书籍——中国版的《金刚经》（Diamond Sutra）；这是一本早期手卷形式的佛教文本，在868年的唐朝（图5.04）时期出版。
+  claim_scope: basic_fact
+  accessed_date: null

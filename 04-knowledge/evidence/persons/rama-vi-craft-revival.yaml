@@ -1,0 +1,25 @@
+# 证据表 · rama-vi-craft-revival
+# 生成：scripts/build_evidence.py（evidence_id / source_id / source_span / original_quote 不要手改）
+# 手填：field =「<字段组>/<项目>」，claim_scope = 五级之一
+# 空 field 或空 claim_scope 视为未登记，check_evidence.py 报 E。
+schema_version: 1
+kind: evidence-table
+ku_id: persons/rama-vi-craft-revival.md
+ku_type: person
+doc_id: ch35-asia-china-siam
+independence_group: book_ch35-asia-china-siam
+evidence:
+- evidence_id: evd-rama-vi-craft-revival-001
+  field: 创作过程/发现
+  source_id: ch35-asia-china-siam
+  source_span: L332
+  original_quote: 拉玛六世国王（King Vajiravudh）继位后发现暹罗的工艺品已经几乎完全被忽视了，他感叹于西化精英们更偏爱热水瓶和廉价的香烟，而非本地制造的碗及贝母盒。
+  claim_scope: basic_fact
+  accessed_date: null
+- evidence_id: evd-rama-vi-craft-revival-002
+  field: 创作过程/感叹
+  source_id: ch35-asia-china-siam
+  source_span: L332
+  original_quote: 他感叹于西化精英们更偏爱热水瓶和廉价的香烟，而非本地制造的碗及贝母盒。
+  claim_scope: basic_fact
+  accessed_date: null

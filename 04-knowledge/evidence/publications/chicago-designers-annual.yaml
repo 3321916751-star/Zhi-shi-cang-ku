@@ -1,0 +1,32 @@
+# 证据表 · chicago-designers-annual
+# 生成：scripts/build_evidence.py（evidence_id / source_id / source_span / original_quote 不要手改）
+# 手填：field =「<字段组>/<项目>」，claim_scope = 五级之一
+# 空 field 或空 claim_scope 视为未登记，check_evidence.py 报 E。
+schema_version: 1
+kind: evidence-table
+ku_id: publications/chicago-designers-annual.md
+ku_type: publication
+doc_id: ch28-united-states
+independence_group: book_ch28-united-states
+evidence:
+- evidence_id: evd-chicago-designers-annual-001
+  field: 基本信息/成员
+  source_id: ch28-united-states
+  source_span: L1070
+  original_quote: 埃弗里尔为广告排版制作木刻插图，达波尔是书法家，雷设计出版物和广告传单，切普设计包装和产品，狄更斯的专长是工业造型、包装和版面设计，库珀设计版面和字体，米德尔顿设计字体，雅各布森是美国集装箱公司的设计总监。
+  claim_scope: basic_fact
+  accessed_date: null
+- evidence_id: evd-chicago-designers-annual-002
+  field: 创作过程/年鉴
+  source_id: ch28-united-states
+  source_span: L1070
+  original_quote: 因此，这个组织将他们的年度宣传手册制作得令人印象非常深刻，有助于帮助他们为芝加哥平面设计艺术建立全国性的声望。
+  claim_scope: basic_fact
+  accessed_date: null
+- evidence_id: evd-chicago-designers-annual-003
+  field: 创作过程/展览
+  source_id: ch28-united-states
+  source_span: L1070
+  original_quote: 芝加哥的天才们也在“排版艺术协会”每年的芝加哥印刷展上展露 才华，这个展览帮助芝加哥树立了鲜明的平面设计的形象。
+  claim_scope: basic_fact
+  accessed_date: null

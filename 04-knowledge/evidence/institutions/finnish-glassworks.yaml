@@ -1,0 +1,46 @@
+# 证据表 · finnish-glassworks
+# 生成：scripts/build_evidence.py（evidence_id / source_id / source_span / original_quote 不要手改）
+# 手填：field =「<字段组>/<项目>」，claim_scope = 五级之一
+# 空 field 或空 claim_scope 视为未登记，check_evidence.py 报 E。
+schema_version: 1
+kind: evidence-table
+ku_id: institutions/finnish-glassworks.md
+ku_type: institution
+doc_id: ch26-scandinavia
+independence_group: book_ch26-scandinavia
+evidence:
+- evidence_id: evd-finnish-glassworks-001
+  field: 基本信息/性质
+  source_id: ch26-scandinavia
+  source_span: L223
+  original_quote: 芬兰三大玻璃工厂分别为：最古老的建于1881年的伊塔拉玻璃厂（Iittala），成立于1889年的卡尔胡拉玻璃厂以及建立于1910年的德利玛基厂（Riihimäki）。
+  claim_scope: basic_fact
+  accessed_date: null
+- evidence_id: evd-finnish-glassworks-002
+  field: 创作过程/收购
+  source_id: ch26-scandinavia
+  source_span: L223
+  original_quote: 卡尔胡拉工厂于1917年收购了伊塔拉，新公司以卡尔胡拉-伊塔拉的名义销售其玻璃器皿，直到1959年。
+  claim_scope: basic_fact
+  accessed_date: null
+- evidence_id: evd-finnish-glassworks-003
+  field: 创作过程/分工
+  source_id: ch26-scandinavia
+  source_span: L223
+  original_quote: 自从收购了伊塔拉后，卡尔胡拉便把精力集中在瓶子和压制玻璃上面，而伊塔拉则专门生产 吹制玻璃。
+  claim_scope: basic_fact
+  accessed_date: null
+- evidence_id: evd-finnish-glassworks-004
+  field: 创作过程/分工
+  source_id: ch26-scandinavia
+  source_span: L223
+  original_quote: 德利玛基是三家公司中规模最大，也可能是最多样化的公司，从1927年起为塔伊托·奥伊公司（Taito Oy）制造照明玻璃以及用作容器和家用的玻璃。
+  claim_scope: basic_fact
+  accessed_date: null
+- evidence_id: evd-finnish-glassworks-005
+  field: 创作过程/转型
+  source_id: ch26-scandinavia
+  source_span: L225
+  original_quote: 与雇佣设计师相反，三家企业在20世纪20年代晚期同时开始组织设计竞赛以发掘新的产品设计。
+  claim_scope: basic_fact
+  accessed_date: null

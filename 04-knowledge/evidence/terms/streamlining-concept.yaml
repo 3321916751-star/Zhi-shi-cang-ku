@@ -1,0 +1,32 @@
+# 证据表 · streamlining-concept
+# 生成：scripts/build_evidence.py（evidence_id / source_id / source_span / original_quote 不要手改）
+# 手填：field =「<字段组>/<项目>」，claim_scope = 五级之一
+# 空 field 或空 claim_scope 视为未登记，check_evidence.py 报 E。
+schema_version: 1
+kind: evidence-table
+ku_id: terms/streamlining-concept.md
+ku_type: term
+doc_id: ch28-united-states
+independence_group: book_ch28-united-states
+evidence:
+- evidence_id: evd-streamlining-concept-001
+  field: 基本信息/出处
+  source_id: ch28-united-states
+  source_span: L297
+  original_quote: 他最先在1932年出版的著作《地平线》中提出这个概念。
+  claim_scope: basic_fact
+  accessed_date: null
+- evidence_id: evd-streamlining-concept-002
+  field: 创作过程/原理
+  source_id: ch28-united-states
+  source_span: L297
+  original_quote: 他写道：“物品是流线型的，当它的外表面是这样设计的，在通过水或者空气那样的流体时，这个物体以涡旋或局部真空的形式，在造成阻力的流体中创造的最小扰动。
+  claim_scope: basic_fact
+  accessed_date: null
+- evidence_id: evd-streamlining-concept-003
+  field: 创作过程/扩散
+  source_id: ch28-united-states
+  source_span: L297
+  original_quote: ”贝尔·盖迪斯认为流线型会提高交通工具运动时的效率，因为它能减小风阻，但是事实上，它成为了一种风格手段，用于从火车和面包机，到胸罩和字体的每一件物品上。
+  claim_scope: basic_fact
+  accessed_date: null

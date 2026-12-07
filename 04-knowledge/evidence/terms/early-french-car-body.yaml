@@ -1,0 +1,53 @@
+# 证据表 · early-french-car-body
+# 生成：scripts/build_evidence.py（evidence_id / source_id / source_span / original_quote 不要手改）
+# 手填：field =「<字段组>/<项目>」，claim_scope = 五级之一
+# 空 field 或空 claim_scope 视为未登记，check_evidence.py 报 E。
+schema_version: 1
+kind: evidence-table
+ku_id: terms/early-french-car-body.md
+ku_type: term
+doc_id: ch17-modern-design
+independence_group: book_ch17-modern-design
+evidence:
+- evidence_id: evd-early-french-car-body-001
+  field: 题名/中文名
+  source_id: ch17-modern-design
+  source_span: L46
+  original_quote: 只要发动机安装在车的后部，有车灯的马车形式即可保留，“无马马车”（horseless carriage）的名称尚可继续使用。
+  claim_scope: basic_fact
+  accessed_date: null
+- evidence_id: evd-early-french-car-body-002
+  field: 创作过程/引擎盖
+  source_id: ch17-modern-design
+  source_span: L46
+  original_quote: 而当勒瓦索尔将发动机移至车体前部后，一个新设计组件必须添加，即金属引擎盖。
+  claim_scope: basic_fact
+  accessed_date: null
+- evidence_id: evd-early-french-car-body-003
+  field: 创作过程/操控
+  source_id: ch17-modern-design
+  source_span: L46
+  original_quote: 1900年，绝大多数法国汽车都用方向盘取代了方向舵，很多也安装了挡泥板。
+  claim_scope: basic_fact
+  accessed_date: null
+- evidence_id: evd-early-french-car-body-004
+  field: 基本信息/用户
+  source_id: ch17-modern-design
+  source_span: L46
+  original_quote: 法国早期汽车的购买者多是富人，因此制造商为了满足他们的需求，制作了沉重的带有封闭驾驶室的汽车。
+  claim_scope: basic_fact
+  accessed_date: null
+- evidence_id: evd-early-french-car-body-005
+  field: 创作过程/封闭车厢
+  source_id: ch17-modern-design
+  source_span: L46
+  original_quote: 第一辆驾驶室全封闭的汽车是雷诺的“小轿车”（coupé）。
+  claim_scope: basic_fact
+  accessed_date: null
+- evidence_id: evd-early-french-car-body-006
+  field: 创作过程/材质
+  source_id: ch17-modern-design
+  source_span: L46
+  original_quote: 这些大型轿车的车身都是高级定制的，车厢制作者用昂贵的木料做门，以皮革制作内部坐垫。
+  claim_scope: basic_fact
+  accessed_date: null

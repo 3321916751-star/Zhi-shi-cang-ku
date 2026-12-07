@@ -1,0 +1,32 @@
+# 证据表 · estado-novo-intervention
+# 生成：scripts/build_evidence.py（evidence_id / source_id / source_span / original_quote 不要手改）
+# 手填：field =「<字段组>/<项目>」，claim_scope = 五级之一
+# 空 field 或空 claim_scope 视为未登记，check_evidence.py 报 E。
+schema_version: 1
+kind: evidence-table
+ku_id: terms/estado-novo-intervention.md
+ku_type: term
+doc_id: ch29-latin-america-caribbean
+independence_group: book_ch29-latin-america-caribbean
+evidence:
+- evidence_id: evd-estado-novo-intervention-001
+  field: 创作过程/宪法
+  source_id: ch29-latin-america-caribbean
+  source_span: L504
+  original_quote: 1937年，热图利奥·瓦加斯取得独裁权力之后不久，新宪法赋予国家在适当时候拥有干涉经济的权利。
+  claim_scope: basic_fact
+  accessed_date: null
+- evidence_id: evd-estado-novo-intervention-002
+  field: 创作过程/自给
+  source_id: ch29-latin-america-caribbean
+  source_span: L504
+  original_quote: 政府的强权和技术官僚期待能使巴西在生活消费品方面自给自足，但是自给自足对军方同样具有吸引力，它们可以指挥基础工业生产本国的军需物资。
+  claim_scope: basic_fact
+  accessed_date: null
+- evidence_id: evd-estado-novo-intervention-003
+  field: 创作过程/国有化
+  source_id: ch29-latin-america-caribbean
+  source_span: L504
+  original_quote: “国有化”一词被采纳，并不意味着政府完全控制了工业，而是表示尽可能采用当地的原材料和半成品。
+  claim_scope: basic_fact
+  accessed_date: null

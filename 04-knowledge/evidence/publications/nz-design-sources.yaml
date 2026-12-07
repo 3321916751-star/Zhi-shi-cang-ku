@@ -1,0 +1,40 @@
+# 证据表 · nz-design-sources
+# 生成：scripts/build_evidence.py（evidence_id / source_id / source_span / original_quote 不要手改）
+# 手填：field =「<字段组>/<项目>」，claim_scope = 五级之一
+# 空 field 或空 claim_scope 视为未登记，check_evidence.py 报 E。
+schema_version: 1
+kind: evidence-table
+ku_id: publications/nz-design-sources.md
+ku_type: publication
+doc_id: ch31-commonwealth
+independence_group: book_ch31-commonwealth
+evidence:
+- evidence_id: evd-nz-design-sources-001
+  field: 创作过程/分散
+  source_id: ch31-commonwealth
+  source_span: L717
+  original_quote: 新西兰的工业化信息来自分散的来源材料。
+  claim_scope: basic_fact
+  accessed_date: null
+- evidence_id: evd-nz-design-sources-002
+  field: 创作过程/工艺
+  source_id: ch31-commonwealth
+  source_span: L717
+  original_quote: '在工艺和室内艺术方面，如下著作给予了帮助：安·卡尔霍恩（Ann Calhoun）的《新西兰的艺术和手工艺运动，1870—1940：女性崭露头角》（The Arts and Crafts Movement in New Zealand, 1870—1940: Women Make Their Mark）和道格拉斯·劳埃德·詹金斯（Douglas Lloyd Jenkins）的《在家：新西兰设计百年》（At
+    Home: A Century of New Zealand Design）。'
+  claim_scope: basic_fact
+  accessed_date: null
+- evidence_id: evd-nz-design-sources-003
+  field: 创作过程/陶瓷
+  source_id: ch31-commonwealth
+  source_span: L717
+  original_quote: '克里斯托弗·汤普森（Christopher Thompson）的硕士论文《面对设计：新西兰陶瓷设计案例研究》（Confronting Design: Case Studies in the Design of Ceramics in New Zealand）提供了有关战争期间陶瓷的广泛信息。'
+  claim_scope: basic_fact
+  accessed_date: null
+- evidence_id: evd-nz-design-sources-004
+  field: 创作过程/平面
+  source_id: ch31-commonwealth
+  source_span: L717
+  original_quote: '在平面设计方面，哈米什·汤普森（Hamish Thompson）的《张贴：新西兰海报艺术的百年》（Paste Up: A Century of New Zealand Poster Art）以及理查德·沃尔夫（Richard Wolfe）的《精心打造的新西兰：商标的世纪》（Well Made New Zealand: A Century of Trademarks）都是主要的参考材料。'
+  claim_scope: basic_fact
+  accessed_date: null

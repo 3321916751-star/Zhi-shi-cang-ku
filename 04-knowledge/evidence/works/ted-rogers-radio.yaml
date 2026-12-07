@@ -1,0 +1,39 @@
+# 证据表 · ted-rogers-radio
+# 生成：scripts/build_evidence.py（evidence_id / source_id / source_span / original_quote 不要手改）
+# 手填：field =「<字段组>/<项目>」，claim_scope = 五级之一
+# 空 field 或空 claim_scope 视为未登记，check_evidence.py 报 E。
+schema_version: 1
+kind: evidence-table
+ku_id: works/ted-rogers-radio.md
+ku_type: work
+doc_id: ch31-commonwealth
+independence_group: book_ch31-commonwealth
+evidence:
+- evidence_id: evd-ted-rogers-radio-001
+  field: 创作过程/产业
+  source_id: ch31-commonwealth
+  source_span: L33
+  original_quote: 加拿大也有蓬勃发展的收音机产业，在20世纪20年代，许多制造商都参与其中。
+  claim_scope: basic_fact
+  accessed_date: null
+- evidence_id: evd-ted-rogers-radio-002
+  field: 创作过程/突破
+  source_id: ch31-commonwealth
+  source_span: L33
+  original_quote: 早期的收音机依靠电池，但泰德·罗杰斯（Ted Rogers, 1900—1939）发明了可以在家用电流下运行的收音机，取得了重大突破。
+  claim_scope: basic_fact
+  accessed_date: null
+- evidence_id: evd-ted-rogers-radio-003
+  field: 创作过程/份额
+  source_id: ch31-commonwealth
+  source_span: L33
+  original_quote: 随后，罗杰斯无电池收音机接收装置（Rogers Batteryless Radio Receiving Sets）拥有了加拿大收音机市场上的极大份额。
+  claim_scope: basic_fact
+  accessed_date: null
+- evidence_id: evd-ted-rogers-radio-004
+  field: 创作过程/造型
+  source_id: ch31-commonwealth
+  source_span: L33
+  original_quote: 早期用电池的收音机基本上都是一个前方带有表盘的抛光木箱，但在1927年罗杰斯获得了交流管（AC tube）专利后，他开始销售一种落地收音机，它由胡桃木制成，接收机则收纳在一个由四条弯腿支撑的盒子里。
+  claim_scope: basic_fact
+  accessed_date: null

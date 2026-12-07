@@ -1,0 +1,46 @@
+# 证据表 · calico-cotton-trade
+# 生成：scripts/build_evidence.py（evidence_id / source_id / source_span / original_quote 不要手改）
+# 手填：field =「<字段组>/<项目>」，claim_scope = 五级之一
+# 空 field 或空 claim_scope 视为未登记，check_evidence.py 报 E。
+schema_version: 1
+kind: evidence-table
+ku_id: terms/calico-cotton-trade.md
+ku_type: term
+doc_id: ch07-cultural-encounters
+independence_group: book_ch07-cultural-encounters
+evidence:
+- evidence_id: evd-calico-cotton-trade-001
+  field: 创作过程/运输
+  source_id: ch07-cultural-encounters
+  source_span: L422
+  original_quote: 自苏拉特出海，印度制造的船只将一种名叫calico的（得名自印度城市卡利卡特）国产白棉布运送至非洲、中东和东南亚市场。
+  claim_scope: basic_fact
+  accessed_date: null
+- evidence_id: evd-calico-cotton-trade-002
+  field: 创作过程/供应
+  source_id: ch07-cultural-encounters
+  source_span: L422
+  original_quote: 17世纪英国与印度贸易关系开始升温，英国也开始进口这种棉织品，印度生产商也根据外国人的品位供应花纹布匹。
+  claim_scope: basic_fact
+  accessed_date: null
+- evidence_id: evd-calico-cotton-trade-003
+  field: 创作过程/供应
+  source_id: ch07-cultural-encounters
+  source_span: L422
+  original_quote: 白棉布经常用于壁挂、床单和礼服。
+  claim_scope: basic_fact
+  accessed_date: null
+- evidence_id: evd-calico-cotton-trade-004
+  field: 评价与研究/影响
+  source_id: ch07-cultural-encounters
+  source_span: L424
+  original_quote: 这就促进了英国国内用进口原材料生产白棉布纺织业的发展，并使得白棉布取代羊毛，成为英国首屈一指的产业。
+  claim_scope: source_claim
+  accessed_date: null
+- evidence_id: evd-calico-cotton-trade-005
+  field: 评价与研究/收入
+  source_id: ch07-cultural-encounters
+  source_span: L424
+  original_quote: 虽然英国禁止白棉布，印度纺织品营销成就深远，给莫卧儿宫廷带来可观的收入，尽管宫廷成员有点轻视贸易，并且比起往制造业投资，他们对培养奢华生活方式更感兴趣。
+  claim_scope: source_claim
+  accessed_date: null

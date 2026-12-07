@@ -1,0 +1,32 @@
+# 证据表 · stefan-lorant
+# 生成：scripts/build_evidence.py（evidence_id / source_id / source_span / original_quote 不要手改）
+# 手填：field =「<字段组>/<项目>」，claim_scope = 五级之一
+# 空 field 或空 claim_scope 视为未登记，check_evidence.py 报 E。
+schema_version: 1
+kind: evidence-table
+ku_id: persons/stefan-lorant.md
+ku_type: person
+doc_id: ch21-weimar-germany
+independence_group: book_ch21-weimar-germany
+evidence:
+- evidence_id: evd-stefan-lorant-001
+  field: 基本信息/身份
+  source_id: ch21-weimar-germany
+  source_span: L540
+  original_quote: 科尔夫的主要竞争对手是《慕尼黑画报》驻柏林办公室的主编斯蒂凡·洛伦特（Stefan Lorant, 1901—1997）。
+  claim_scope: basic_fact
+  accessed_date: null
+- evidence_id: evd-stefan-lorant-002
+  field: 创作过程/手法
+  source_id: ch21-weimar-germany
+  source_span: L540
+  original_quote: 科尔夫通过发展技术印刷出整版照片以令其更具戏剧性，而曾担任电影摄像师和导演的洛伦特则通过版式创造来展现照片最大的优点，也就是使用双页排版来让自己的照片比别人更大。
+  claim_scope: basic_fact
+  accessed_date: null
+- evidence_id: evd-stefan-lorant-003
+  field: 评价与研究/定位
+  source_id: ch21-weimar-germany
+  source_span: L540
+  original_quote: 较之于20年代的其他编辑，洛伦特在组织照片叙述故事方面的熟练技巧令他成为杂志艺术总监的模范。
+  claim_scope: basic_fact
+  accessed_date: null

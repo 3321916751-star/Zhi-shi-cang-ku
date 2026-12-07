@@ -1,0 +1,19 @@
+# 证据表 · chapter36-dissertation-lacquer
+# 生成：scripts/build_evidence.py（evidence_id / source_id / source_span / original_quote 不要手改）
+# 手填：field =「<字段组>/<项目>」，claim_scope = 五级之一
+# 空 field 或空 claim_scope 视为未登记，check_evidence.py 报 E。
+schema_version: 1
+kind: evidence-table
+ku_id: publications/chapter36-dissertation-lacquer.md
+ku_type: publication
+doc_id: ch36-asia-japan
+independence_group: book_ch36-asia-japan
+evidence:
+- evidence_id: evd-chapter36-dissertation-lacquer-001
+  field: 创作过程/漆艺
+  source_id: ch36-asia-japan
+  source_span: L929
+  original_quote: 'Dees, Jan., Facing Modern Times: e Revival of Japanese Lacquer Art, 1890—1950, PhD dissertation, University of Leiden, 2007. http://openaccess.leidenuniv.nl/bitstream/1887/11458/6/Jan%2BDees%2BBW%2Bcompleet-1.pdf
+    - (accessed October 2, 2014).'
+  claim_scope: basic_fact
+  accessed_date: null

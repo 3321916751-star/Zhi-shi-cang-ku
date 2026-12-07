@@ -1,0 +1,39 @@
+# 证据表 · herman-obrister
+# 生成：scripts/build_evidence.py（evidence_id / source_id / source_span / original_quote 不要手改）
+# 手填：field =「<字段组>/<项目>」，claim_scope = 五级之一
+# 空 field 或空 claim_scope 视为未登记，check_evidence.py 报 E。
+schema_version: 1
+kind: evidence-table
+ku_id: persons/herman-obrister.md
+ku_type: person
+doc_id: ch12-art-nouveau
+independence_group: book_ch12-art-nouveau
+evidence:
+- evidence_id: evd-herman-obrister-001
+  field: 题名/中文名
+  source_id: ch12-art-nouveau
+  source_span: L421
+  original_quote: 1862—1927年）在慕尼黑展示了一系列被一些人宣称是“新应用艺术的诞生”的刺绣。
+  claim_scope: basic_fact
+  accessed_date: null
+- evidence_id: evd-herman-obrister-002
+  field: 创作过程/刺绣
+  source_id: ch12-art-nouveau
+  source_span: L421
+  original_quote: 在1894年返回慕尼黑之前，奥布里斯特已经在佛罗伦萨经营着一个刺绣工作室。
+  claim_scope: basic_fact
+  accessed_date: null
+- evidence_id: evd-herman-obrister-003
+  field: 创作过程/自然研究
+  source_id: ch12-art-nouveau
+  source_span: L421
+  original_quote: 他就像其他艺术家，如法国的埃米尔·盖勒那样孜孜不倦地研究自然，从中获取了对于装饰的理解。
+  claim_scope: source_claim
+  accessed_date: null
+- evidence_id: evd-herman-obrister-004
+  field: 创作过程/联合会与学校
+  source_id: ch12-art-nouveau
+  source_span: L423
+  original_quote: 奥布里斯特和恩代尔都参与了慕尼黑的“手工艺术工作室联合会”（Vereinigte Werkstätten für Kunst im Handwerk）的创建，联合会于1897年在该市“玻璃宫”（Glaspalast）的应用艺术展之后成立。
+  claim_scope: basic_fact
+  accessed_date: null

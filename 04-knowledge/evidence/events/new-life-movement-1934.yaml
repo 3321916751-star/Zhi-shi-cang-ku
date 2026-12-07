@@ -1,0 +1,18 @@
+# 证据表 · new-life-movement-1934
+# 生成：scripts/build_evidence.py（evidence_id / source_id / source_span / original_quote 不要手改）
+# 手填：field =「<字段组>/<项目>」，claim_scope = 五级之一
+# 空 field 或空 claim_scope 视为未登记，check_evidence.py 报 E。
+schema_version: 1
+kind: evidence-table
+ku_id: events/new-life-movement-1934.md
+ku_type: event
+doc_id: ch35-asia-china-siam
+independence_group: book_ch35-asia-china-siam
+evidence:
+- evidence_id: evd-new-life-movement-1934-001
+  field: 创作过程/主旨
+  source_id: ch35-asia-china-siam
+  source_span: L21
+  original_quote: 由蒋介石号召的“新生活运动”主旨在于加强个人纪律、打造个性、反对浪费与腐败，国民党试图通过 宣传活动和对不守条约之人加以惩罚来实现运动的主张。
+  claim_scope: basic_fact
+  accessed_date: null

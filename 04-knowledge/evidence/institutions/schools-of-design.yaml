@@ -1,0 +1,39 @@
+# 证据表 · schools-of-design
+# 生成：scripts/build_evidence.py（evidence_id / source_id / source_span / original_quote 不要手改）
+# 手填：field =「<字段组>/<项目>」，claim_scope = 五级之一
+# 空 field 或空 claim_scope 视为未登记，check_evidence.py 报 E。
+schema_version: 1
+kind: evidence-table
+ku_id: institutions/schools-of-design.md
+ku_type: institution
+doc_id: ch09-exhibitions-britain
+independence_group: book_ch09-exhibitions-britain
+evidence:
+- evidence_id: evd-schools-of-design-001
+  field: 创作过程/宗旨
+  source_id: ch09-exhibitions-britain
+  source_span: L19
+  original_quote: 设计学校的成立也许是特选委员会调查与建议所能实现的最重要成就，其目的在于培养设计师，而不是像传统艺术学院一样培养艺术家。
+  claim_scope: source_claim
+  accessed_date: null
+- evidence_id: evd-schools-of-design-002
+  field: 基本信息/首建时间
+  source_id: ch09-exhibitions-britain
+  source_span: L19
+  original_quote: 1837年，第一所设计学校建成开班，主要教授绘画课程，老师们也尽量选取具有一定历史价值的产品代替传统的人体模特进行教学。
+  claim_scope: basic_fact
+  accessed_date: null
+- evidence_id: evd-schools-of-design-003
+  field: 创作过程/扩张
+  source_id: ch09-exhibitions-britain
+  source_span: L23
+  original_quote: 1842 到 1852 年间，总共有 21 家公办分校在曼彻斯特（Manchester）、伯明翰（Birmingham）、谢菲尔德（Sheffield）、纽卡斯尔（Newcastle）、考文垂（Coventry）、利兹（Leeds）和其他城市创立或捐建成立，致力于为本地工业培养设计师。
+  claim_scope: basic_fact
+  accessed_date: null
+- evidence_id: evd-schools-of-design-004
+  field: 评价与研究/规模
+  source_id: ch09-exhibitions-britain
+  source_span: L99
+  original_quote: 科尔在政府连任至1873年，当他出席1864年的特选委员会时，艺术学校的规模已经达到90所，培养约16,000名学生，同时专为贫困人群提供艺术教育的学校也接收了70,000名儿童。
+  claim_scope: basic_fact
+  accessed_date: null

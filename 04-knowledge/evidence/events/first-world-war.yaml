@@ -1,0 +1,46 @@
+# 证据表 · first-world-war
+# 生成：scripts/build_evidence.py（evidence_id / source_id / source_span / original_quote 不要手改）
+# 手填：field =「<字段组>/<项目>」，claim_scope = 五级之一
+# 空 field 或空 claim_scope 视为未登记，check_evidence.py 报 E。
+schema_version: 1
+kind: evidence-table
+ku_id: events/first-world-war.md
+ku_type: event
+doc_id: ch19-first-world-war
+independence_group: book_ch19-first-world-war
+evidence:
+- evidence_id: evd-first-world-war-001
+  field: 基本信息/时间
+  source_id: ch19-first-world-war
+  source_span: L7
+  original_quote: 1914年8月，第一次世界大战爆发了。
+  claim_scope: basic_fact
+  accessed_date: null
+- evidence_id: evd-first-world-war-002
+  field: 基本信息/导火索
+  source_id: ch19-first-world-war
+  source_span: L7
+  original_quote: 塞尔维亚民族主义者在萨拉热窝刺杀了奥匈帝国的王位继承人斐迪南大公。
+  claim_scope: basic_fact
+  accessed_date: null
+- evidence_id: evd-first-world-war-003
+  field: 创作过程/阵营
+  source_id: ch19-first-world-war
+  source_span: L7
+  original_quote: 主要对抗者是德国与另两个同盟国，即奥匈帝国和奥斯曼帝国，协约国包括法国、俄国、意大利和日本。
+  claim_scope: basic_fact
+  accessed_date: null
+- evidence_id: evd-first-world-war-004
+  field: 创作过程/伤亡
+  source_id: ch19-first-world-war
+  source_span: L7
+  original_quote: 在停战时期，双方有800多万名士兵、水手和飞行员遇害，估计有1,300万平民丧生。
+  claim_scope: basic_fact
+  accessed_date: null
+- evidence_id: evd-first-world-war-005
+  field: 评价与研究/后果
+  source_id: ch19-first-world-war
+  source_span: L7
+  original_quote: 另外这场战争导致了德国、俄罗斯、匈牙利和奥斯曼四大帝国的崩溃。
+  claim_scope: basic_fact
+  accessed_date: null

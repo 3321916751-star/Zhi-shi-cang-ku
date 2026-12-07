@@ -1,0 +1,39 @@
+# 证据表 · nupe-craft-goods
+# 生成：scripts/build_evidence.py（evidence_id / source_id / source_span / original_quote 不要手改）
+# 手填：field =「<字段组>/<项目>」，claim_scope = 五级之一
+# 空 field 或空 claim_scope 视为未登记，check_evidence.py 报 E。
+schema_version: 1
+kind: evidence-table
+ku_id: procedures/nupe-craft-goods.md
+ku_type: procedure
+doc_id: ch33-africa
+independence_group: book_ch33-africa
+evidence:
+- evidence_id: evd-nupe-craft-goods-001
+  field: 创作过程/目的
+  source_id: ch33-africa
+  source_span: L46
+  original_quote: 生产的目的是满足日常生活所需，这其中也包括奢侈品项目。
+  claim_scope: basic_fact
+  accessed_date: null
+- evidence_id: evd-nupe-craft-goods-002
+  field: 创作过程/铁匠
+  source_id: ch33-africa
+  source_span: L46
+  original_quote: 例如，铁匠为种植业制造农具，特别是锄头（他们锻造的铁刃会被固定在木柄上），当他们发现自己有多余的产品时，其他家庭成员会到附近的城镇和村庄去进行销售。
+  claim_scope: basic_fact
+  accessed_date: null
+- evidence_id: evd-nupe-craft-goods-003
+  field: 创作过程/黄铜匠
+  source_id: ch33-africa
+  source_span: L46
+  original_quote: 黄铜匠生产用于装饰的奢侈品，也制作很多其他值钱的物品——剑柄、匕首、马饰、碗、壶、盘、勺以及黄铜与铜打造的各种容器。
+  claim_scope: basic_fact
+  accessed_date: null
+- evidence_id: evd-nupe-craft-goods-004
+  field: 创作过程/出口
+  source_id: ch33-africa
+  source_span: L46
+  original_quote: 在20世纪40年 代早期，努佩的黄铜匠专注于生产出口商品，也专门为游客制作一些零散物件，个别物品具有独特形状与装饰性图案。
+  claim_scope: basic_fact
+  accessed_date: null

@@ -1,0 +1,39 @@
+# 证据表 · kaminski-bartlomiejczyk
+# 生成：scripts/build_evidence.py（evidence_id / source_id / source_span / original_quote 不要手改）
+# 手填：field =「<字段组>/<项目>」，claim_scope = 五级之一
+# 空 field 或空 claim_scope 视为未登记，check_evidence.py 报 E。
+schema_version: 1
+kind: evidence-table
+ku_id: persons/kaminski-bartlomiejczyk.md
+ku_type: person
+doc_id: ch25-central-eastern-europe
+independence_group: book_ch25-central-eastern-europe
+evidence:
+- evidence_id: evd-kaminski-bartlomiejczyk-001
+  field: 基本信息/身份
+  source_id: ch25-central-eastern-europe
+  source_span: L383
+  original_quote: 波兰的第一批现代海报艺术家的工作可以与欧洲任何其他地方的艺术家相媲美，他们是瑟格蒙特·卡米斯基（Zygmunt Kamiński, 1888—1969）和埃德蒙德·巴特洛米切克（Edmund Bartłomiejczyk, 1885—1950）的前学生，二者曾在华沙理工学院建筑系教书。
+  claim_scope: basic_fact
+  accessed_date: null
+- evidence_id: evd-kaminski-bartlomiejczyk-002
+  field: 创作过程/卡米斯基
+  source_id: ch25-central-eastern-europe
+  source_span: L383
+  original_quote: 卡米斯基举办了徒手绘画活动，并发展了一个紧密的四年绘图课程，从几何形状开始，然后转移到大自然、石膏模型和实物模型。
+  claim_scope: basic_fact
+  accessed_date: null
+- evidence_id: evd-kaminski-bartlomiejczyk-003
+  field: 创作过程/巴特洛米切克
+  source_id: ch25-central-eastern-europe
+  source_span: L383
+  original_quote: 从1917年起，巴特洛米切克以角度绘图的方式领导该项目，学 生被教导利用平面空间渲染三维形式。
+  claim_scope: basic_fact
+  accessed_date: null
+- evidence_id: evd-kaminski-bartlomiejczyk-004
+  field: 评价与研究/定位
+  source_id: ch25-central-eastern-europe
+  source_span: L383
+  original_quote: 卡米斯基和巴特洛米切克都设计海报，但他们都采用描绘性的风格，在媒介上没有开辟新天地。
+  claim_scope: basic_fact
+  accessed_date: null

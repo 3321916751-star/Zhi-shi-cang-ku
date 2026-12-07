@@ -1,0 +1,2845 @@
+doc_id: ch05-asia-africa-americas
+generated_by: scripts/scan_candidates.py
+rule: 词形信号只用于召回；type_hint 不构成类型判断，见 decisions.yaml
+counts:
+  candidates: 184
+candidates:
+- name: 中国文化
+  name_en: ''
+  names_in_text:
+  - 中国文化
+  type_hint: procedure
+  hint_by:
+  - 词尾「文化」
+  segments:
+  - c05.s05.p01
+  - c05.s05.p02
+  - c05.s05.p04
+  lines:
+  - 106
+  - 111
+  - 115
+  sample_sentence: 7世纪初，日本已经吸收了大量来自中国的科技和文化影响。
+  mentions: 3
+  status: candidate
+  figures: []
+- name: 平安时代
+  name_en: ''
+  names_in_text:
+  - 平安时代
+  type_hint: term
+  hint_by:
+  - 词尾「时代」
+  segments:
+  - c05.s05.p02
+  - c05.s05.p05
+  - c05.s06.p03
+  lines:
+  - 111
+  - 117
+  - 133
+  sample_sentence: 直到平安时代，中国文化依旧影响着日本和其他东亚地区的艺术与生活，就如同地中海文明对欧洲文化的强烈影响一样。
+  mentions: 3
+  status: candidate
+  figures: []
+- name: 《金刚经》
+  name_en: ''
+  names_in_text:
+  - 《金刚经》
+  type_hint: publication
+  hint_by:
+  - 书名号
+  segments:
+  - c05.s04.p02
+  lines:
+  - 82
+  sample_sentence: 据说大约在公元770年，凸版印刷已经非常发达。
+  mentions: 2
+  status: candidate
+  figures: []
+- name: 前哥伦布时期
+  name_en: ''
+  names_in_text:
+  - 前哥伦布时期
+  type_hint: term
+  hint_by:
+  - 词尾「时期」
+  segments:
+  - c05.s12.p04
+  lines:
+  - 258
+  sample_sentence: 'Visual Arts of Africa: Gender, Power, and Life Cycle Rituals）关注了一些与非洲工艺品有关的社会问题。'
+  mentions: 2
+  status: candidate
+  figures: []
+- name: 片地区
+  name_en: ''
+  names_in_text:
+  - 片地区
+  type_hint: place
+  hint_by:
+  - 地名后缀「地区」
+  segments:
+  - c05.s08.p01
+  - c05.s08.p08
+  lines:
+  - 168
+  - 190
+  sample_sentence: 在公元纪年早期，来自希腊罗马世界的商人就与非洲大陆的东北海岸有了接触。
+  mentions: 2
+  status: candidate
+  figures: []
+- name: 玛雅文化
+  name_en: ''
+  names_in_text:
+  - 玛雅文化
+  type_hint: procedure
+  hint_by:
+  - 词尾「文化」
+  segments:
+  - c05.s09.p04
+  - c05.s09.p05
+  lines:
+  - 216
+  - 218
+  sample_sentence: 大约在公元200到700年之间，莫希（Moche）文化主导着秘鲁北海岸，它同样使用陶瓷模具进行批量生产。
+  mentions: 2
+  status: candidate
+  figures: []
+- name: 磁州
+  name_en: ''
+  names_in_text:
+  - 磁州
+  type_hint: place
+  hint_by:
+  - 地名后缀「州」
+  segments:
+  - c05.s03.p14
+  lines:
+  - 66
+  sample_sentence: 其他的窑炉有：生产青瓷的越窑、建窑、耀州窑；生产有乳浊釉和窑变釉瓷的钧窑；擅长生产黑白花瓷器的磁州窑以及将有色釉料添加到白瓷中的青白窑。
+  mentions: 2
+  status: candidate
+  figures: []
+- name: 莫切文化
+  name_en: Moche
+  names_in_text:
+  - 莫切文化
+  - Moche
+  type_hint: procedure
+  hint_by:
+  - 中文名+括号英文名
+  - 词尾「文化」
+  segments:
+  - c05.s01.p04
+  lines:
+  - 13
+  sample_sentence: 早在欧洲人到来之前，拉丁美洲也出现了精 致复杂的文化。
+  mentions: 2
+  status: candidate
+  figures: []
+- name: 部分地区
+  name_en: ''
+  names_in_text:
+  - 部分地区
+  type_hint: place
+  hint_by:
+  - 地名后缀「地区」
+  segments:
+  - c05.s07.p03
+  - c05.s08.p06
+  lines:
+  - 143
+  - 186
+  sample_sentence: 罗湿陀罗拘陀（Rashtrakutas）、瞿折罗-普腊蒂哈腊（Gurjara Pratiharas）和波罗（Palas）三个王朝争夺着北方的控制权。
+  mentions: 2
+  status: candidate
+  figures: []
+- name: onnade
+  name_en: ''
+  names_in_text:
+  - onnade
+  type_hint: term
+  hint_by:
+  - 引号内术语
+  segments:
+  - c05.s06.p02
+  lines:
+  - 131
+  sample_sentence: 平假名文字来源于中国书法的草书。
+  mentions: 1
+  status: candidate
+  figures: []
+- name: sosho
+  name_en: ''
+  names_in_text:
+  - sosho
+  type_hint: term
+  hint_by:
+  - 引号内术语
+  segments:
+  - c05.s06.p02
+  lines:
+  - 131
+  sample_sentence: 平假名文字来源于中国书法的草书。
+  mentions: 1
+  status: candidate
+  figures: []
+- name: 《一万件中国艺术品：模具与大批量生产》
+  name_en: ''
+  names_in_text:
+  - 《一万件中国艺术品：模具与大批量生产》
+  type_hint: publication
+  hint_by:
+  - 书名号
+  segments:
+  - c05.s12.p01
+  lines:
+  - 252
+  sample_sentence: '我对中国的模块化生产的阐述来源于雷德侯教授（Lothar Ledderose）的《一万件中国艺术品：模具与大批量生产》（Ten Thousand Things:'
+  mentions: 1
+  status: candidate
+  figures: []
+- name: 《东亚印刷传统是否影响了欧洲的文艺复兴？》
+  name_en: ''
+  names_in_text:
+  - 《东亚印刷传统是否影响了欧洲的文艺复兴？》
+  type_hint: publication
+  hint_by:
+  - 书名号
+  segments:
+  - c05.s12.p01
+  lines:
+  - 252
+  sample_sentence: '我对中国的模块化生产的阐述来源于雷德侯教授（Lothar Ledderose）的《一万件中国艺术品：模具与大批量生产》（Ten Thousand Things:'
+  mentions: 1
+  status: candidate
+  figures: []
+- name: 《中世纪印度的城市手工业和工匠：十三至十八世纪》
+  name_en: ''
+  names_in_text:
+  - 《中世纪印度的城市手工业和工匠：十三至十八世纪》
+  type_hint: publication
+  hint_by:
+  - 书名号
+  segments:
+  - c05.s12.p03
+  lines:
+  - 256
+  sample_sentence: （Did East Asian Printing Traditions Influence the European Renaissance?
+  mentions: 1
+  status: candidate
+  figures: []
+- name: 《中世纪印度科技650—1750》
+  name_en: ''
+  names_in_text:
+  - 《中世纪印度科技650—1750》
+  type_hint: publication
+  hint_by:
+  - 书名号
+  segments:
+  - c05.s12.p03
+  lines:
+  - 256
+  sample_sentence: （Did East Asian Printing Traditions Influence the European Renaissance?
+  mentions: 1
+  status: candidate
+  figures: []
+- name: 《中国工艺：历史、技艺与形式》
+  name_en: ''
+  names_in_text:
+  - 《中国工艺：历史、技艺与形式》
+  type_hint: publication
+  hint_by:
+  - 书名号
+  segments:
+  - c05.s12.p01
+  lines:
+  - 252
+  sample_sentence: '我对中国的模块化生产的阐述来源于雷德侯教授（Lothar Ledderose）的《一万件中国艺术品：模具与大批量生产》（Ten Thousand Things:'
+  mentions: 1
+  status: candidate
+  figures: []
+- name: 《中美洲艺术——从奥尔梅克文明到阿兹特克文明·修订版》
+  name_en: ''
+  names_in_text:
+  - 《中美洲艺术——从奥尔梅克文明到阿兹特克文明·修订版》
+  type_hint: publication
+  hint_by:
+  - 书名号
+  segments:
+  - c05.s12.p04
+  lines:
+  - 258
+  sample_sentence: 'Visual Arts of Africa: Gender, Power, and Life Cycle Rituals）关注了一些与非洲工艺品有关的社会问题。'
+  mentions: 1
+  status: candidate
+  figures: []
+- name: 《前哥伦布时期的墨西哥科技与设计》
+  name_en: ''
+  names_in_text:
+  - 《前哥伦布时期的墨西哥科技与设计》
+  type_hint: publication
+  hint_by:
+  - 书名号
+  segments:
+  - c05.s12.p04
+  lines:
+  - 258
+  sample_sentence: 'Visual Arts of Africa: Gender, Power, and Life Cycle Rituals）关注了一些与非洲工艺品有关的社会问题。'
+  mentions: 1
+  status: candidate
+  figures: []
+- name: 《古诗四帖》
+  name_en: ''
+  names_in_text:
+  - 《古诗四帖》
+  type_hint: publication
+  hint_by:
+  - 书名号
+  segments:
+  - c05.s04.p04
+  lines:
+  - 91
+  sample_sentence: 然而，雕版印刷并没有取代书法，书法仍然是一种受人尊敬的艺术。
+  mentions: 1
+  status: candidate
+  figures: []
+- name: 《安第斯艺术——从查文文化到印加文化·第二版》
+  name_en: ''
+  names_in_text:
+  - 《安第斯艺术——从查文文化到印加文化·第二版》
+  type_hint: publication
+  hint_by:
+  - 书名号
+  segments:
+  - c05.s12.p04
+  lines:
+  - 258
+  sample_sentence: 'Visual Arts of Africa: Gender, Power, and Life Cycle Rituals）关注了一些与非洲工艺品有关的社会问题。'
+  mentions: 1
+  status: candidate
+  figures: []
+- name: 《廉颇蔺相如列传》
+  name_en: ''
+  names_in_text:
+  - 《廉颇蔺相如列传》
+  type_hint: publication
+  hint_by:
+  - 书名号
+  segments:
+  - c05.s04.p08
+  lines:
+  - 100
+  sample_sentence: 尽管印刷术在向活字印刷升级，但书法仍然是一个受欢迎的艺术形式。
+  mentions: 1
+  status: candidate
+  figures: []
+- name: 《枕草子》
+  name_en: ''
+  names_in_text:
+  - 《枕草子》
+  type_hint: publication
+  hint_by:
+  - 书名号
+  segments:
+  - c05.s06.p03
+  lines:
+  - 133
+  sample_sentence: 在平安时代，女性创作了经久不衰的文学。
+  mentions: 1
+  status: candidate
+  figures: []
+- name: 《梦溪笔谈》
+  name_en: ''
+  names_in_text:
+  - 《梦溪笔谈》
+  type_hint: publication
+  hint_by:
+  - 书名号
+  segments:
+  - c05.s04.p05
+  lines:
+  - 93
+  sample_sentence: 宋代的科学家和官员沈括（1031—1095年）在其1088年出版的《梦溪笔谈》手稿中记载了毕昇（990—1051年）在1045年左右发明的活字印刷术，这项技术早
+  mentions: 1
+  status: candidate
+  figures: []
+- name: 《武经总要》
+  name_en: ''
+  names_in_text:
+  - 《武经总要》
+  type_hint: publication
+  hint_by:
+  - 书名号
+  segments:
+  - c05.s03.p17
+  lines:
+  - 72
+  sample_sentence: 在宋朝时期，最具突破性的发明是武器，而各种武器的发明则建立于火药的发明之上。
+  mentions: 1
+  status: candidate
+  figures: []
+- name: 《源氏物语》
+  name_en: ''
+  names_in_text:
+  - 《源氏物语》
+  type_hint: publication
+  hint_by:
+  - 书名号
+  segments:
+  - c05.s06.p03
+  lines:
+  - 133
+  sample_sentence: 在平安时代，女性创作了经久不衰的文学。
+  mentions: 1
+  status: candidate
+  figures: []
+- name: 《论艺术和自然界的秘密以及论魔法的荒诞的信》
+  name_en: ''
+  names_in_text:
+  - 《论艺术和自然界的秘密以及论魔法的荒诞的信》
+  type_hint: publication
+  hint_by:
+  - 书名号
+  segments:
+  - c05.s03.p17
+  lines:
+  - 72
+  sample_sentence: 在宋朝时期，最具突破性的发明是武器，而各种武器的发明则建立于火药的发明之上。
+  mentions: 1
+  status: candidate
+  figures: []
+- name: 《非洲皇家艺术：形式的威严》
+  name_en: ''
+  names_in_text:
+  - 《非洲皇家艺术：形式的威严》
+  type_hint: publication
+  hint_by:
+  - 书名号
+  segments:
+  - c05.s12.p03
+  lines:
+  - 256
+  sample_sentence: （Did East Asian Printing Traditions Influence the European Renaissance?
+  mentions: 1
+  status: candidate
+  figures: []
+- name: 《非洲视觉艺术：性别、权力和生命轮回仪式》
+  name_en: ''
+  names_in_text:
+  - 《非洲视觉艺术：性别、权力和生命轮回仪式》
+  type_hint: publication
+  hint_by:
+  - 书名号
+  segments:
+  - c05.s12.p03
+  lines:
+  - 256
+  sample_sentence: （Did East Asian Printing Traditions Influence the European Renaissance?
+  mentions: 1
+  status: candidate
+  figures: []
+- name: 一段时期
+  name_en: ''
+  names_in_text:
+  - 一段时期
+  type_hint: term
+  hint_by:
+  - 词尾「时期」
+  segments:
+  - c05.s01.p01
+  lines:
+  - 7
+  sample_sentence: 罗马陨落之后，欧洲经历了一段时期的文化和经济衰退，而希腊罗马文化影响之外的世界其他地区则继续沿着自身的道路发展，却不料随后遭遇了欧洲殖民扩张。
+  mentions: 1
+  status: candidate
+  figures: []
+- name: 三迹
+  name_en: ''
+  names_in_text:
+  - 三迹
+  type_hint: term
+  hint_by:
+  - 引号内术语
+  segments:
+  - c05.s06.p04
+  lines:
+  - 135
+  sample_sentence: 书法仍然是宫廷的一门艺术，贵族阶层通过抄写中国的诗词学习书法。
+  mentions: 1
+  status: candidate
+  figures: []
+- name: 世界许多地区
+  name_en: ''
+  names_in_text:
+  - 世界许多地区
+  type_hint: place
+  hint_by:
+  - 地名后缀「地区」
+  segments:
+  - c05.s03.p09
+  lines:
+  - 48
+  sample_sentence: 宋朝支持商业扩张，与世界许多地区发展了贸易关系。
+  mentions: 1
+  status: candidate
+  figures: []
+- name: 东亚地区
+  name_en: ''
+  names_in_text:
+  - 东亚地区
+  type_hint: place
+  hint_by:
+  - 地名后缀「地区」
+  segments:
+  - c05.s05.p02
+  lines:
+  - 111
+  sample_sentence: 直到平安时代，中国文化依旧影响着日本和其他东亚地区的艺术与生活，就如同地中海文明对欧洲文化的强烈影响一样。
+  mentions: 1
+  status: candidate
+  figures: []
+- name: 中国联系紧密时期
+  name_en: ''
+  names_in_text:
+  - 中国联系紧密时期
+  type_hint: term
+  hint_by:
+  - 词尾「时期」
+  segments:
+  - c05.s06.p01
+  lines:
+  - 129
+  sample_sentence: 10世纪初，很大程度上由于唐朝瓦解之后的动乱，日本切断了与中国的联系。
+  mentions: 1
+  status: candidate
+  figures: []
+- name: 中美洲部分地区
+  name_en: ''
+  names_in_text:
+  - 中美洲部分地区
+  type_hint: place
+  hint_by:
+  - 地名后缀「地区」
+  segments:
+  - c05.s09.p05
+  lines:
+  - 218
+  sample_sentence: 在特奥蒂瓦坎文明和早期奥尔梅克文明（Olmec culture）的强烈影响下，墨西哥南部和中美洲部分地区的玛雅文化获得了极大的发展。
+  mentions: 1
+  status: candidate
+  figures: []
+- name: 丽贝卡·斯通·米勒
+  name_en: Rebecca Stone Miller
+  names_in_text:
+  - 丽贝卡·斯通·米勒
+  - Rebecca Stone Miller
+  type_hint: person
+  hint_by:
+  - 中文名+括号英文名
+  segments:
+  - c05.s12.p04
+  lines:
+  - 258
+  sample_sentence: 'Visual Arts of Africa: Gender, Power, and Life Cycle Rituals）关注了一些与非洲工艺品有关的社会问题。'
+  mentions: 1
+  status: candidate
+  figures: []
+- name: 之间达到鼎盛时期
+  name_en: ''
+  names_in_text:
+  - 之间达到鼎盛时期
+  type_hint: term
+  hint_by:
+  - 词尾「时期」
+  segments:
+  - c05.s09.p05
+  lines:
+  - 218
+  sample_sentence: 在特奥蒂瓦坎文明和早期奥尔梅克文明（Olmec culture）的强烈影响下，墨西哥南部和中美洲部分地区的玛雅文化获得了极大的发展。
+  mentions: 1
+  status: candidate
+  figures: []
+- name: 乔瑟芬·李约瑟
+  name_en: Joseph Needham
+  names_in_text:
+  - 乔瑟芬·李约瑟
+  - Joseph Needham
+  type_hint: person
+  hint_by:
+  - 中文名+括号英文名
+  segments:
+  - c05.s03.p19
+  lines:
+  - 76
+  sample_sentence: 中国国内对外国奢侈品和香料的高需求孕育 了海上贸易，因此获得政府支持的造船产业成为主要产业，进而雇用了许多熟练的工匠。
+  mentions: 1
+  status: candidate
+  figures: []
+- name: 五代十国时期
+  name_en: ''
+  names_in_text:
+  - 五代十国时期
+  type_hint: term
+  hint_by:
+  - 词尾「时期」
+  segments:
+  - c05.s03.p18
+  lines:
+  - 74
+  sample_sentence: 火药战争的开始远早于黑火药配方的出版。
+  mentions: 1
+  status: candidate
+  figures: []
+- name: 亚地区
+  name_en: ''
+  names_in_text:
+  - 亚地区
+  type_hint: place
+  hint_by:
+  - 地名后缀「地区」
+  segments:
+  - c05.s08.p11
+  lines:
+  - 196
+  sample_sentence: 在北非中部，即今天的乍得、尼日利亚、利比亚地区，加涅姆（Kanem）王国在公元前6世纪左右亚述帝国瓦解之后建立起来，而穆斯林商人在11世纪引入了伊斯兰教。
+  mentions: 1
+  status: candidate
+  figures: []
+- name: 伊索闪米特
+  name_en: Ethio-Semitic
+  names_in_text:
+  - 伊索闪米特
+  - Ethio-Semitic
+  type_hint: person
+  hint_by:
+  - 中文名+括号英文名
+  segments:
+  - c05.s08.p03
+  lines:
+  - 180
+  sample_sentence: 除了极少数语言之外，在创立欧洲文字出版物的殖民列强到来之前，许多非洲语言都维持着口述传统。
+  mentions: 1
+  status: candidate
+  figures: []
+- name: 佉卢文
+  name_en: Kharosthi
+  names_in_text:
+  - 佉卢文
+  - Kharosthi
+  type_hint: term
+  hint_by:
+  - 中文名+括号英文名
+  segments:
+  - c05.s07.p09
+  lines:
+  - 155
+  sample_sentence: 印度的第一个文字系统婆罗米文（Brahmi）是阿拉姆语（Aramaic）派生出来的语言。
+  mentions: 1
+  status: candidate
+  figures: []
+- name: 作大马士革钢
+  name_en: Damascus steel
+  names_in_text:
+  - 作大马士革钢
+  - Damascus steel
+  type_hint: term
+  hint_by:
+  - 中文名+括号英文名
+  segments:
+  - c05.s07.p06
+  lines:
+  - 149
+  sample_sentence: 印度缺乏金银矿，因此不得不进口这些金属。
+  mentions: 1
+  status: candidate
+  figures: []
+- name: 倭马亚
+  name_en: Umayyad
+  names_in_text:
+  - 倭马亚
+  - Umayyad
+  type_hint: term
+  hint_by:
+  - 中文名+括号英文名
+  segments:
+  - c05.s08.p04
+  lines:
+  - 182
+  sample_sentence: 从7世纪初开始，伊斯兰教在非洲北部和西部迅速传播开来。
+  mentions: 1
+  status: candidate
+  figures: []
+- name: 先前铁器时代
+  name_en: ''
+  names_in_text:
+  - 先前铁器时代
+  type_hint: term
+  hint_by:
+  - 词尾「时代」
+  segments:
+  - c05.s01.p03
+  lines:
+  - 11
+  sample_sentence: 来自希腊罗马世界的贸易者过去一直保持着与非洲大陆东北海岸的联系，但他们的贸易地位在罗马帝国衰落后被穆斯林商人所取代。
+  mentions: 1
+  status: candidate
+  figures: []
+- name: 先进技术
+  name_en: ''
+  names_in_text:
+  - 先进技术
+  type_hint: procedure
+  hint_by:
+  - 词尾「技术」
+  segments:
+  - c05.s01.p02
+  lines:
+  - 9
+  sample_sentence: 中国早在公元前2世纪就开始尝试组装线生产技术。
+  mentions: 1
+  status: candidate
+  figures: []
+- name: 克久拉霍
+  name_en: Khajuraho
+  names_in_text:
+  - 克久拉霍
+  - Khajuraho
+  type_hint: term
+  hint_by:
+  - 中文名+括号英文名
+  segments:
+  - c05.s07.p02
+  lines:
+  - 141
+  sample_sentence: 学者们对印度中世纪开始的时期存在分歧，但据一些学者观点，7世纪或8世纪很可能是一个起点。
+  mentions: 1
+  status: candidate
+  figures: []
+- name: 全盛时期
+  name_en: ''
+  names_in_text:
+  - 全盛时期
+  type_hint: term
+  hint_by:
+  - 词尾「时期」
+  segments:
+  - c05.s08.p09
+  lines:
+  - 192
+  sample_sentence: 在11世纪，穆拉比特（Almoravid）王朝强大起来，其军队不仅活跃在非洲北部，而且也击败了西部的加纳帝国。
+  mentions: 1
+  status: candidate
+  figures: []
+- name: 军队
+  name_en: ''
+  names_in_text:
+  - 军队
+  type_hint: term
+  hint_by:
+  - 引号内术语
+  segments:
+  - c05.s03.p02
+  lines:
+  - 29
+  sample_sentence: 陶瓷模块的使用和陶俑组装工人的团队组织标志着中国对批量生产技术的思考和探索。
+  mentions: 1
+  status: candidate
+  figures: []
+- name: 冶炼炉等铁器时代
+  name_en: ''
+  names_in_text:
+  - 冶炼炉等铁器时代
+  type_hint: term
+  hint_by:
+  - 词尾「时代」
+  segments:
+  - c05.s08.p12
+  lines:
+  - 198
+  sample_sentence: 在非洲南部，班图部落继承铁器时代的技术，缓慢地从大陆的中心向南迁移。
+  mentions: 1
+  status: candidate
+  figures: []
+- name: 凯鲁万
+  name_en: Kairouan
+  names_in_text:
+  - 凯鲁万
+  - Kairouan
+  type_hint: term
+  hint_by:
+  - 中文名+括号英文名
+  segments:
+  - c05.s08.p06
+  lines:
+  - 186
+  sample_sentence: 10世纪北非的大部分人口都接受了该教。
+  mentions: 1
+  status: candidate
+  figures: []
+- name: 到印加文化
+  name_en: ''
+  names_in_text:
+  - 到印加文化
+  type_hint: procedure
+  hint_by:
+  - 词尾「文化」
+  segments:
+  - c05.s12.p04
+  lines:
+  - 258
+  sample_sentence: 'Visual Arts of Africa: Gender, Power, and Life Cycle Rituals）关注了一些与非洲工艺品有关的社会问题。'
+  mentions: 1
+  status: candidate
+  figures: []
+- name: 加涅姆
+  name_en: Kanem
+  names_in_text:
+  - 加涅姆
+  - Kanem
+  type_hint: term
+  hint_by:
+  - 中文名+括号英文名
+  segments:
+  - c05.s08.p11
+  lines:
+  - 196
+  sample_sentence: 在北非中部，即今天的乍得、尼日利亚、利比亚地区，加涅姆（Kanem）王国在公元前6世纪左右亚述帝国瓦解之后建立起来，而穆斯林商人在11世纪引入了伊斯兰教。
+  mentions: 1
+  status: candidate
+  figures: []
+- name: 北极地区
+  name_en: ''
+  names_in_text:
+  - 北极地区
+  type_hint: place
+  hint_by:
+  - 地名后缀「地区」
+  segments:
+  - c05.s12.p02
+  lines:
+  - 254
+  sample_sentence: （proto-Inuits）所取代。
+  mentions: 1
+  status: candidate
+  figures: []
+- name: 北极苔原地区
+  name_en: ''
+  names_in_text:
+  - 北极苔原地区
+  type_hint: place
+  hint_by:
+  - 地名后缀「地区」
+  segments:
+  - c05.s01.p04
+  lines:
+  - 13
+  sample_sentence: 早在欧洲人到来之前，拉丁美洲也出现了精 致复杂的文化。
+  mentions: 1
+  status: candidate
+  figures: []
+- name: 南地区
+  name_en: ''
+  names_in_text:
+  - 南地区
+  type_hint: place
+  hint_by:
+  - 地名后缀「地区」
+  segments:
+  - c05.s08.p01
+  lines:
+  - 168
+  sample_sentence: 在公元纪年早期，来自希腊罗马世界的商人就与非洲大陆的东北海岸有了接触。
+  mentions: 1
+  status: candidate
+  figures: []
+- name: 南宋时期
+  name_en: ''
+  names_in_text:
+  - 南宋时期
+  type_hint: term
+  hint_by:
+  - 词尾「时期」
+  segments:
+  - c05.s03.p12
+  lines:
+  - 62
+  sample_sentence: 装饰艺术在宋代，尤其在南宋时期繁荣起来。
+  mentions: 1
+  status: candidate
+  figures: []
+- name: 南非地区
+  name_en: ''
+  names_in_text:
+  - 南非地区
+  type_hint: place
+  hint_by:
+  - 地名后缀「地区」
+  segments:
+  - c05.s08.p12
+  lines:
+  - 198
+  sample_sentence: 在非洲南部，班图部落继承铁器时代的技术，缓慢地从大陆的中心向南迁移。
+  mentions: 1
+  status: candidate
+  figures: []
+- name: 印刷文化
+  name_en: ''
+  names_in_text:
+  - 印刷文化
+  type_hint: procedure
+  hint_by:
+  - 词尾「文化」
+  segments:
+  - c05.s07.p01
+  lines:
+  - 139
+  sample_sentence: 印度虽然在亚洲是仅次于中国的第二大地理区域，但其在生产和印刷文化方面的发展要缓慢得多。
+  mentions: 1
+  status: candidate
+  figures: []
+- name: 印度次大陆大部分地区
+  name_en: ''
+  names_in_text:
+  - 印度次大陆大部分地区
+  type_hint: place
+  hint_by:
+  - 地名后缀「地区」
+  segments:
+  - c05.s07.p09
+  lines:
+  - 155
+  sample_sentence: 印度的第一个文字系统婆罗米文（Brahmi）是阿拉姆语（Aramaic）派生出来的语言。
+  mentions: 1
+  status: candidate
+  figures: []
+- name: 厄立特里亚地区
+  name_en: ''
+  names_in_text:
+  - 厄立特里亚地区
+  type_hint: place
+  hint_by:
+  - 地名后缀「地区」
+  segments:
+  - c05.s08.p03
+  lines:
+  - 180
+  sample_sentence: 除了极少数语言之外，在创立欧洲文字出版物的殖民列强到来之前，许多非洲语言都维持着口述传统。
+  mentions: 1
+  status: candidate
+  figures: []
+- name: 古典时期
+  name_en: ''
+  names_in_text:
+  - 古典时期
+  type_hint: term
+  hint_by:
+  - 词尾「时期」
+  segments:
+  - c05.s07.p02
+  lines:
+  - 141
+  sample_sentence: 学者们对印度中世纪开始的时期存在分歧，但据一些学者观点，7世纪或8世纪很可能是一个起点。
+  mentions: 1
+  status: candidate
+  figures: []
+- name: 史密斯
+  name_en: Fred T. Smith
+  names_in_text:
+  - 史密斯
+  - Fred T. Smith
+  type_hint: person
+  hint_by:
+  - 中文名+括号英文名
+  segments:
+  - c05.s12.p03
+  lines:
+  - 256
+  sample_sentence: （Did East Asian Printing Traditions Influence the European Renaissance?
+  mentions: 1
+  status: candidate
+  figures: []
+- name: 吉兹语
+  name_en: Geez
+  names_in_text:
+  - 吉兹语
+  - Geez
+  type_hint: term
+  hint_by:
+  - 中文名+括号英文名
+  segments:
+  - c05.s08.p03
+  lines:
+  - 180
+  sample_sentence: 除了极少数语言之外，在创立欧洲文字出版物的殖民列强到来之前，许多非洲语言都维持着口述传统。
+  mentions: 1
+  status: candidate
+  figures: []
+- name: 唐朝时期
+  name_en: ''
+  names_in_text:
+  - 唐朝时期
+  type_hint: term
+  hint_by:
+  - 词尾「时期」
+  segments:
+  - c05.s03.p04
+  lines:
+  - 33
+  sample_sentence: 早在商朝，中国就能生产白陶。
+  mentions: 1
+  status: candidate
+  figures: []
+- name: 唐玄宗统治时期
+  name_en: ''
+  names_in_text:
+  - 唐玄宗统治时期
+  type_hint: term
+  hint_by:
+  - 词尾「时期」
+  segments:
+  - c05.s04.p04
+  lines:
+  - 91
+  sample_sentence: 然而，雕版印刷并没有取代书法，书法仍然是一种受人尊敬的艺术。
+  mentions: 1
+  status: candidate
+  figures: []
+- name: 因纽特文化
+  name_en: ''
+  names_in_text:
+  - 因纽特文化
+  type_hint: procedure
+  hint_by:
+  - 词尾「文化」
+  segments:
+  - c05.s12.p02
+  lines:
+  - 254
+  sample_sentence: （proto-Inuits）所取代。
+  mentions: 1
+  status: candidate
+  figures: []
+- name: 图勒
+  name_en: Thule
+  names_in_text:
+  - 图勒
+  - Thule
+  type_hint: term
+  hint_by:
+  - 中文名+括号英文名
+  segments:
+  - c05.s10.p02
+  lines:
+  - 246
+  sample_sentence: 在公元前 500 年至公元 1500 年期间，生活在加拿大北部和格陵兰岛北极苔原的人们取得了巨大的技术进步，被称为多塞特（Dorset）文化。
+  mentions: 1
+  status: candidate
+  figures: []
+- name: 图勒文化
+  name_en: ''
+  names_in_text:
+  - 图勒文化
+  type_hint: procedure
+  hint_by:
+  - 词尾「文化」
+  segments:
+  - c05.s12.p02
+  lines:
+  - 254
+  sample_sentence: （proto-Inuits）所取代。
+  mentions: 1
+  status: candidate
+  figures: []
+- name: 图瓦雷克
+  name_en: Taureg
+  names_in_text:
+  - 图瓦雷克
+  - Taureg
+  type_hint: term
+  hint_by:
+  - 中文名+括号英文名
+  segments:
+  - c05.s08.p03
+  lines:
+  - 180
+  sample_sentence: 除了极少数语言之外，在创立欧洲文字出版物的殖民列强到来之前，许多非洲语言都维持着口述传统。
+  mentions: 1
+  status: candidate
+  figures: []
+- name: 土著泰米尔族
+  name_en: Tamils
+  names_in_text:
+  - 土著泰米尔族
+  - Tamils
+  type_hint: term
+  hint_by:
+  - 中文名+括号英文名
+  segments:
+  - c05.s07.p03
+  lines:
+  - 143
+  sample_sentence: 罗湿陀罗拘陀（Rashtrakutas）、瞿折罗-普腊蒂哈腊（Gurjara Pratiharas）和波罗（Palas）三个王朝争夺着北方的控制权。
+  mentions: 1
+  status: candidate
+  figures: []
+- name: 在北方邦城市瓦拉纳西（Varanasi）附近的沙那阿育王石柱遗迹上雕刻的婆罗米文
+  name_en: ''
+  names_in_text:
+  - 在北方邦城市瓦拉纳西（Varanasi）附近的沙那阿育王石柱遗迹上雕刻的婆罗米文
+  type_hint: work
+  hint_by:
+  - 图版图5.07
+  segments: []
+  lines:
+  - 163
+  sample_sentence: 在北方邦城市瓦拉纳西（Varanasi）附近的沙那阿育王石柱遗迹上雕刻的婆罗米文，印度，公元前3世纪。版权信息：Robert Preston Photograp
+  mentions: 1
+  status: candidate
+  figures:
+  - 图5.07
+- name: 城市手工业
+  name_en: ''
+  names_in_text:
+  - 城市手工业
+  type_hint: procedure
+  hint_by:
+  - 词尾「工业」
+  segments:
+  - c05.s12.p03
+  lines:
+  - 256
+  sample_sentence: （Did East Asian Printing Traditions Influence the European Renaissance?
+  mentions: 1
+  status: candidate
+  figures: []
+- name: 多塞特
+  name_en: Dorset
+  names_in_text:
+  - 多塞特
+  - Dorset
+  type_hint: term
+  hint_by:
+  - 中文名+括号英文名
+  segments:
+  - c05.s10.p02
+  lines:
+  - 246
+  sample_sentence: 在公元前 500 年至公元 1500 年期间，生活在加拿大北部和格陵兰岛北极苔原的人们取得了巨大的技术进步，被称为多塞特（Dorset）文化。
+  mentions: 1
+  status: candidate
+  figures: []
+- name: 大清真寺
+  name_en: Great Mosque
+  names_in_text:
+  - 大清真寺
+  - Great Mosque
+  type_hint: person
+  hint_by:
+  - 中文名+括号英文名
+  segments:
+  - c05.s08.p06
+  lines:
+  - 186
+  sample_sentence: 10世纪北非的大部分人口都接受了该教。
+  mentions: 1
+  status: candidate
+  figures: []
+- name: 大片沙漠地区
+  name_en: ''
+  names_in_text:
+  - 大片沙漠地区
+  type_hint: place
+  hint_by:
+  - 地名后缀「地区」
+  segments:
+  - c05.s08.p08
+  lines:
+  - 190
+  sample_sentence: 倭马亚王朝在756年瓦解，之后几代阿拉伯统治者都试图征服马格利布（Maghreb）的大片沙漠地区。
+  mentions: 1
+  status: candidate
+  figures: []
+- name: 大部分时期
+  name_en: ''
+  names_in_text:
+  - 大部分时期
+  type_hint: term
+  hint_by:
+  - 词尾「时期」
+  segments:
+  - c05.s05.p02
+  lines:
+  - 111
+  sample_sentence: 直到平安时代，中国文化依旧影响着日本和其他东亚地区的艺术与生活，就如同地中海文明对欧洲文化的强烈影响一样。
+  mentions: 1
+  status: candidate
+  figures: []
+- name: 大陆物质文化
+  name_en: ''
+  names_in_text:
+  - 大陆物质文化
+  type_hint: procedure
+  hint_by:
+  - 词尾「文化」
+  segments:
+  - c05.s08.p01
+  lines:
+  - 168
+  sample_sentence: 在公元纪年早期，来自希腊罗马世界的商人就与非洲大陆的东北海岸有了接触。
+  mentions: 1
+  status: candidate
+  figures: []
+- name: 奈良时代
+  name_en: ''
+  names_in_text:
+  - 奈良时代
+  type_hint: term
+  hint_by:
+  - 词尾「时代」
+  segments:
+  - c05.s05.p02
+  lines:
+  - 111
+  sample_sentence: 直到平安时代，中国文化依旧影响着日本和其他东亚地区的艺术与生活，就如同地中海文明对欧洲文化的强烈影响一样。
+  mentions: 1
+  status: candidate
+  figures: []
+- name: 奥卡巴
+  name_en: Uqba
+  names_in_text:
+  - 奥卡巴
+  - Uqba
+  type_hint: term
+  hint_by:
+  - 中文名+括号英文名
+  segments:
+  - c05.s08.p06
+  lines:
+  - 186
+  sample_sentence: 10世纪北非的大部分人口都接受了该教。
+  mentions: 1
+  status: candidate
+  figures: []
+- name: 孝谦
+  name_en: Shotuku
+  names_in_text:
+  - 孝谦
+  - Shotuku
+  type_hint: term
+  hint_by:
+  - 中文名+括号英文名
+  segments:
+  - c05.s05.p03
+  lines:
+  - 113
+  sample_sentence: 早在8世纪，雕版印刷的书籍就从中国的寺庙传入日本，日本最早雕版印刷的范本是佛教经文的微型卷轴。
+  mentions: 1
+  status: candidate
+  figures: []
+- name: 宋朝时期
+  name_en: ''
+  names_in_text:
+  - 宋朝时期
+  type_hint: term
+  hint_by:
+  - 词尾「时期」
+  segments:
+  - c05.s03.p17
+  lines:
+  - 72
+  sample_sentence: 在宋朝时期，最具突破性的发明是武器，而各种武器的发明则建立于火药的发明之上。
+  mentions: 1
+  status: candidate
+  figures: []
+- name: 小野道风
+  name_en: Ono Michikaze
+  names_in_text:
+  - 小野道风
+  - Ono Michikaze
+  type_hint: person
+  hint_by:
+  - 中文名+括号英文名+生卒年894—966
+  segments:
+  - c05.s06.p04
+  lines:
+  - 135
+  sample_sentence: 书法仍然是宫廷的一门艺术，贵族阶层通过抄写中国的诗词学习书法。
+  mentions: 1
+  status: candidate
+  figures: []
+- name: 小镇伊博乌科渥
+  name_en: Igbo-Ukwu
+  names_in_text:
+  - 小镇伊博乌科渥
+  - Igbo-Ukwu
+  type_hint: person
+  hint_by:
+  - 中文名+括号英文名
+  segments:
+  - c05.s08.p02
+  lines:
+  - 170
+  sample_sentence: 在尼日利亚东南部的一个小镇伊博乌科渥（Igbo-Ukwu）和其他附近的遗址考古发掘中，人们发现青铜铸造在9世纪逐渐兴盛繁荣起来， 考古学家找到了不同类型的黄铜、
+  mentions: 1
+  status: candidate
+  figures: []
+- name: 尤金尼亚·瓦里纳
+  name_en: Eugenia Varina
+  names_in_text:
+  - 尤金尼亚·瓦里纳
+  - Eugenia Varina
+  type_hint: person
+  hint_by:
+  - 中文名+括号英文名
+  segments:
+  - c05.s12.p03
+  lines:
+  - 256
+  sample_sentence: （Did East Asian Printing Traditions Influence the European Renaissance?
+  mentions: 1
+  status: candidate
+  figures: []
+- name: 尾形月耕
+  name_en: ''
+  names_in_text:
+  - 尾形月耕
+  type_hint: work
+  hint_by:
+  - 图版图5.06
+  segments: []
+  lines:
+  - 123
+  sample_sentence: 尾形月耕，“工匠宗近在日本神道教神灵的帮助下锻造‘Ko-Kitsune’（小狐狸）刀”，雕版印刷，1887 年。
+  mentions: 1
+  status: candidate
+  figures:
+  - 图5.06
+- name: 崇尚中国文化
+  name_en: ''
+  names_in_text:
+  - 崇尚中国文化
+  type_hint: procedure
+  hint_by:
+  - 词尾「文化」
+  segments:
+  - c05.s05.p02
+  lines:
+  - 111
+  sample_sentence: 直到平安时代，中国文化依旧影响着日本和其他东亚地区的艺术与生活，就如同地中海文明对欧洲文化的强烈影响一样。
+  mentions: 1
+  status: candidate
+  figures: []
+- name: 市场体系
+  name_en: ''
+  names_in_text:
+  - 市场体系
+  type_hint: term
+  hint_by:
+  - 词尾「体系」
+  segments:
+  - c05.s03.p10
+  lines:
+  - 50
+  sample_sentence: 一个全国性的市场体系发展了起来，造福了许多人的财富走向繁荣进步。
+  mentions: 1
+  status: candidate
+  figures: []
+- name: 帝时期
+  name_en: ''
+  names_in_text:
+  - 帝时期
+  type_hint: term
+  hint_by:
+  - 词尾「时期」
+  segments:
+  - c05.s04.p01
+  lines:
+  - 80
+  sample_sentence: 在欧洲出现类似的发明之前，中国在印刷上已经有大规模机械化生产的倾向。
+  mentions: 1
+  status: candidate
+  figures: []
+- name: 年德里苏丹国
+  name_en: Delhi Sultanate
+  names_in_text:
+  - 年德里苏丹国
+  - Delhi Sultanate
+  type_hint: person
+  hint_by:
+  - 中文名+括号英文名
+  segments:
+  - c05.s07.p03
+  lines:
+  - 143
+  sample_sentence: 罗湿陀罗拘陀（Rashtrakutas）、瞿折罗-普腊蒂哈腊（Gurjara Pratiharas）和波罗（Palas）三个王朝争夺着北方的控制权。
+  mentions: 1
+  status: candidate
+  figures: []
+- name: 年明治维新时期
+  name_en: ''
+  names_in_text:
+  - 年明治维新时期
+  type_hint: term
+  hint_by:
+  - 词尾「时期」
+  segments:
+  - c05.s05.p05
+  lines:
+  - 117
+  sample_sentence: 在平安时代后期，精致的宫廷生活因为新武 士阶层的出现而受到挑战。
+  mentions: 1
+  status: candidate
+  figures: []
+- name: 年秦朝时期
+  name_en: ''
+  names_in_text:
+  - 年秦朝时期
+  type_hint: term
+  hint_by:
+  - 词尾「时期」
+  segments:
+  - c05.s03.p03
+  lines:
+  - 31
+  sample_sentence: 早期工厂式的生产制度从公元前206年秦朝时期获得成功并存续至公元220年，它在汉代漆器的生产中同样发挥着显著作用。
+  mentions: 1
+  status: candidate
+  figures: []
+- name: 库立克
+  name_en: ''
+  names_in_text:
+  - 库立克
+  type_hint: term
+  hint_by:
+  - 引号内术语
+  segments:
+  - c05.s12.p02
+  lines:
+  - 254
+  sample_sentence: （proto-Inuits）所取代。
+  mentions: 1
+  status: candidate
+  figures: []
+- name: 当源赖朝
+  name_en: Minamoto Yoritomo
+  names_in_text:
+  - 当源赖朝
+  - Minamoto Yoritomo
+  type_hint: person
+  hint_by:
+  - 中文名+括号英文名
+  segments:
+  - c05.s05.p05
+  lines:
+  - 117
+  sample_sentence: 在平安时代后期，精致的宫廷生活因为新武 士阶层的出现而受到挑战。
+  mentions: 1
+  status: candidate
+  figures: []
+- name: 手伊斯兰贸易帝国台克鲁尔
+  name_en: Takrur
+  names_in_text:
+  - 手伊斯兰贸易帝国台克鲁尔
+  - Takrur
+  type_hint: term
+  hint_by:
+  - 中文名+括号英文名
+  segments:
+  - c05.s08.p10
+  lines:
+  - 194
+  sample_sentence: 国王依靠穆斯林学者来提供财务管理和其他治理这片疆域所必需的文职技能。
+  mentions: 1
+  status: candidate
+  figures: []
+- name: 手工生产技术
+  name_en: ''
+  names_in_text:
+  - 手工生产技术
+  type_hint: procedure
+  hint_by:
+  - 词尾「技术」
+  segments:
+  - c05.s01.p04
+  lines:
+  - 13
+  sample_sentence: 早在欧洲人到来之前，拉丁美洲也出现了精 致复杂的文化。
+  mentions: 1
+  status: candidate
+  figures: []
+- name: 托勒密
+  name_en: Ptolemaic
+  names_in_text:
+  - 托勒密
+  - Ptolemaic
+  type_hint: term
+  hint_by:
+  - 中文名+括号英文名
+  segments:
+  - c05.s08.p04
+  lines:
+  - 182
+  sample_sentence: 从7世纪初开始，伊斯兰教在非洲北部和西部迅速传播开来。
+  mentions: 1
+  status: candidate
+  figures: []
+- name: 托马斯·克里斯坦森
+  name_en: Thomas Christensen
+  names_in_text:
+  - 托马斯·克里斯坦森
+  - Thomas Christensen
+  type_hint: person
+  hint_by:
+  - 中文名+括号英文名
+  segments:
+  - c05.s12.p01
+  lines:
+  - 252
+  sample_sentence: '我对中国的模块化生产的阐述来源于雷德侯教授（Lothar Ledderose）的《一万件中国艺术品：模具与大批量生产》（Ten Thousand Things:'
+  mentions: 1
+  status: candidate
+  figures: []
+- name: 批量生产技术
+  name_en: ''
+  names_in_text:
+  - 批量生产技术
+  type_hint: procedure
+  hint_by:
+  - 词尾「技术」
+  segments:
+  - c05.s03.p02
+  lines:
+  - 29
+  sample_sentence: 陶瓷模块的使用和陶俑组装工人的团队组织标志着中国对批量生产技术的思考和探索。
+  mentions: 1
+  status: candidate
+  figures: []
+- name: 拉丁美洲古代文化
+  name_en: ''
+  names_in_text:
+  - 拉丁美洲古代文化
+  type_hint: procedure
+  hint_by:
+  - 词尾「文化」
+  segments:
+  - c05.s09.p04
+  lines:
+  - 216
+  sample_sentence: 大约在公元200到700年之间，莫希（Moche）文化主导着秘鲁北海岸，它同样使用陶瓷模具进行批量生产。
+  mentions: 1
+  status: candidate
+  figures: []
+- name: 描绘宫廷场景的玛雅花瓶
+  name_en: ''
+  names_in_text:
+  - 描绘宫廷场景的玛雅花瓶
+  type_hint: work
+  hint_by:
+  - 图版图5.11
+  segments: []
+  lines:
+  - 235
+  sample_sentence: 描绘宫廷场景的玛雅花瓶，墨西哥，古典时期，600—900 年。
+  mentions: 1
+  status: candidate
+  figures:
+  - 图5.11
+- name: 提非纳文
+  name_en: Tifinagh
+  names_in_text:
+  - 提非纳文
+  - Tifinagh
+  type_hint: term
+  hint_by:
+  - 中文名+括号英文名
+  segments:
+  - c05.s08.p03
+  lines:
+  - 180
+  sample_sentence: 除了极少数语言之外，在创立欧洲文字出版物的殖民列强到来之前，许多非洲语言都维持着口述传统。
+  mentions: 1
+  status: candidate
+  figures: []
+- name: 摩揭陀
+  name_en: Maura
+  names_in_text:
+  - 摩揭陀
+  - Maura
+  type_hint: term
+  hint_by:
+  - 中文名+括号英文名
+  segments:
+  - c05.s07.p09
+  lines:
+  - 155
+  sample_sentence: 印度的第一个文字系统婆罗米文（Brahmi）是阿拉姆语（Aramaic）派生出来的语言。
+  mentions: 1
+  status: candidate
+  figures: []
+- name: 撒勒城
+  name_en: Kumbi Saleh
+  names_in_text:
+  - 撒勒城
+  - Kumbi Saleh
+  type_hint: person
+  hint_by:
+  - 中文名+括号英文名
+  segments:
+  - c05.s08.p09
+  lines:
+  - 192
+  sample_sentence: 在11世纪，穆拉比特（Almoravid）王朝强大起来，其军队不仅活跃在非洲北部，而且也击败了西部的加纳帝国。
+  mentions: 1
+  status: candidate
+  figures: []
+- name: 撒哈拉沙漠
+  name_en: ''
+  names_in_text:
+  - 撒哈拉沙漠
+  type_hint: place
+  hint_by:
+  - 地名后缀「沙漠」
+  segments:
+  - c05.s08.p09
+  lines:
+  - 192
+  sample_sentence: 在11世纪，穆拉比特（Almoravid）王朝强大起来，其军队不仅活跃在非洲北部，而且也击败了西部的加纳帝国。
+  mentions: 1
+  status: candidate
+  figures: []
+- name: 文字系统婆罗米文
+  name_en: Brahmi
+  names_in_text:
+  - 文字系统婆罗米文
+  - Brahmi
+  type_hint: term
+  hint_by:
+  - 中文名+括号英文名
+  segments:
+  - c05.s07.p09
+  lines:
+  - 155
+  sample_sentence: 印度的第一个文字系统婆罗米文（Brahmi）是阿拉姆语（Aramaic）派生出来的语言。
+  mentions: 1
+  status: candidate
+  figures: []
+- name: 斯里兰卡岛
+  name_en: ''
+  names_in_text:
+  - 斯里兰卡岛
+  type_hint: place
+  hint_by:
+  - 地名后缀「岛」
+  segments:
+  - c05.s07.p03
+  lines:
+  - 143
+  sample_sentence: 罗湿陀罗拘陀（Rashtrakutas）、瞿折罗-普腊蒂哈腊（Gurjara Pratiharas）和波罗（Palas）三个王朝争夺着北方的控制权。
+  mentions: 1
+  status: candidate
+  figures: []
+- name: 新马里
+  name_en: Mali
+  names_in_text:
+  - 新马里
+  - Mali
+  type_hint: term
+  hint_by:
+  - 中文名+括号英文名
+  segments:
+  - c05.s08.p10
+  lines:
+  - 194
+  sample_sentence: 国王依靠穆斯林学者来提供财务管理和其他治理这片疆域所必需的文职技能。
+  mentions: 1
+  status: candidate
+  figures: []
+- name: 日本幕府时代
+  name_en: ''
+  names_in_text:
+  - 日本幕府时代
+  type_hint: term
+  hint_by:
+  - 词尾「时代」
+  segments:
+  - c05.s05.p05
+  lines:
+  - 117
+  sample_sentence: 在平安时代后期，精致的宫廷生活因为新武 士阶层的出现而受到挑战。
+  mentions: 1
+  status: candidate
+  figures: []
+- name: 早期奥尔梅克文明
+  name_en: Olmec culture
+  names_in_text:
+  - 早期奥尔梅克文明
+  - Olmec culture
+  type_hint: term
+  hint_by:
+  - 中文名+括号英文名
+  segments:
+  - c05.s09.p05
+  lines:
+  - 218
+  sample_sentence: 在特奥蒂瓦坎文明和早期奥尔梅克文明（Olmec culture）的强烈影响下，墨西哥南部和中美洲部分地区的玛雅文化获得了极大的发展。
+  mentions: 1
+  status: candidate
+  figures: []
+- name: 早期文化
+  name_en: ''
+  names_in_text:
+  - 早期文化
+  type_hint: procedure
+  hint_by:
+  - 词尾「文化」
+  segments:
+  - c05.s08.p01
+  lines:
+  - 168
+  sample_sentence: 在公元纪年早期，来自希腊罗马世界的商人就与非洲大陆的东北海岸有了接触。
+  mentions: 1
+  status: candidate
+  figures: []
+- name: 早期萨巴特克
+  name_en: Zapotec
+  names_in_text:
+  - 早期萨巴特克
+  - Zapotec
+  type_hint: term
+  hint_by:
+  - 中文名+括号英文名
+  segments:
+  - c05.s09.p01
+  lines:
+  - 202
+  sample_sentence: 在欧洲征服者到来之前，居住在从墨西哥延展至南美广阔大陆上的人们与世界其他地方相互隔离，形成了复杂的文化。
+  mentions: 1
+  status: candidate
+  figures: []
+- name: 昌德拉
+  name_en: Chandela
+  names_in_text:
+  - 昌德拉
+  - Chandela
+  type_hint: term
+  hint_by:
+  - 中文名+括号英文名
+  segments:
+  - c05.s07.p02
+  lines:
+  - 141
+  sample_sentence: 学者们对印度中世纪开始的时期存在分歧，但据一些学者观点，7世纪或8世纪很可能是一个起点。
+  mentions: 1
+  status: candidate
+  figures: []
+- name: 普腊蒂哈腊
+  name_en: Gurjara Pratiharas
+  names_in_text:
+  - 普腊蒂哈腊
+  - Gurjara Pratiharas
+  type_hint: person
+  hint_by:
+  - 中文名+括号英文名
+  segments:
+  - c05.s07.p03
+  lines:
+  - 143
+  sample_sentence: 罗湿陀罗拘陀（Rashtrakutas）、瞿折罗-普腊蒂哈腊（Gurjara Pratiharas）和波罗（Palas）三个王朝争夺着北方的控制权。
+  mentions: 1
+  status: candidate
+  figures: []
+- name: 本土准文字柏柏尔语
+  name_en: Berber
+  names_in_text:
+  - 本土准文字柏柏尔语
+  - Berber
+  type_hint: term
+  hint_by:
+  - 中文名+括号英文名
+  segments:
+  - c05.s08.p03
+  lines:
+  - 180
+  sample_sentence: 除了极少数语言之外，在创立欧洲文字出版物的殖民列强到来之前，许多非洲语言都维持着口述传统。
+  mentions: 1
+  status: candidate
+  figures: []
+- name: 本土文化
+  name_en: ''
+  names_in_text:
+  - 本土文化
+  type_hint: procedure
+  hint_by:
+  - 词尾「文化」
+  segments:
+  - c05.s06.p01
+  lines:
+  - 129
+  sample_sentence: 10世纪初，很大程度上由于唐朝瓦解之后的动乱，日本切断了与中国的联系。
+  mentions: 1
+  status: candidate
+  figures: []
+- name: 朱罗
+  name_en: Chola
+  names_in_text:
+  - 朱罗
+  - Chola
+  type_hint: term
+  hint_by:
+  - 中文名+括号英文名
+  segments:
+  - c05.s07.p03
+  lines:
+  - 143
+  sample_sentence: 罗湿陀罗拘陀（Rashtrakutas）、瞿折罗-普腊蒂哈腊（Gurjara Pratiharas）和波罗（Palas）三个王朝争夺着北方的控制权。
+  mentions: 1
+  status: candidate
+  figures: []
+- name: 来书写梵文
+  name_en: Devanagari
+  names_in_text:
+  - 来书写梵文
+  - Devanagari
+  type_hint: term
+  hint_by:
+  - 中文名+括号英文名
+  segments:
+  - c05.s07.p10
+  lines:
+  - 157
+  sample_sentence: 另外，笈多文也很重要，这是一种产生于4世纪到6世纪印度北部的字母文字系统，根据4世纪笈多帝国的统治者而命名。
+  mentions: 1
+  status: candidate
+  figures: []
+- name: 来自闪米特文化
+  name_en: ''
+  names_in_text:
+  - 来自闪米特文化
+  type_hint: procedure
+  hint_by:
+  - 词尾「文化」
+  segments:
+  - c05.s07.p09
+  lines:
+  - 155
+  sample_sentence: 印度的第一个文字系统婆罗米文（Brahmi）是阿拉姆语（Aramaic）派生出来的语言。
+  mentions: 1
+  status: candidate
+  figures: []
+- name: 林地
+  name_en: ''
+  names_in_text:
+  - 林地
+  type_hint: term
+  hint_by:
+  - 引号内术语
+  segments:
+  - c05.s10.p01
+  lines:
+  - 244
+  sample_sentence: 中美洲和南美洲的文明曾远比北美发达。
+  mentions: 1
+  status: candidate
+  figures: []
+- name: 林地时期
+  name_en: ''
+  names_in_text:
+  - 林地时期
+  type_hint: term
+  hint_by:
+  - 词尾「时期」
+  segments:
+  - c05.s10.p01
+  lines:
+  - 244
+  sample_sentence: 中美洲和南美洲的文明曾远比北美发达。
+  mentions: 1
+  status: candidate
+  figures: []
+- name: 查文文化
+  name_en: ''
+  names_in_text:
+  - 查文文化
+  type_hint: procedure
+  hint_by:
+  - 词尾「文化」
+  segments:
+  - c05.s12.p04
+  lines:
+  - 258
+  sample_sentence: 'Visual Arts of Africa: Gender, Power, and Life Cycle Rituals）关注了一些与非洲工艺品有关的社会问题。'
+  mentions: 1
+  status: candidate
+  figures: []
+- name: 样发展出农业文化
+  name_en: ''
+  names_in_text:
+  - 样发展出农业文化
+  type_hint: procedure
+  hint_by:
+  - 词尾「文化」
+  segments:
+  - c05.s08.p12
+  lines:
+  - 198
+  sample_sentence: 在非洲南部，班图部落继承铁器时代的技术，缓慢地从大陆的中心向南迁移。
+  mentions: 1
+  status: candidate
+  figures: []
+- name: 格陵兰岛
+  name_en: ''
+  names_in_text:
+  - 格陵兰岛
+  type_hint: place
+  hint_by:
+  - 地名后缀「岛」
+  segments:
+  - c05.s10.p02
+  lines:
+  - 246
+  sample_sentence: 在公元前 500 年至公元 1500 年期间，生活在加拿大北部和格陵兰岛北极苔原的人们取得了巨大的技术进步，被称为多塞特（Dorset）文化。
+  mentions: 1
+  status: candidate
+  figures: []
+- name: 横穿撒哈拉沙漠
+  name_en: ''
+  names_in_text:
+  - 横穿撒哈拉沙漠
+  type_hint: place
+  hint_by:
+  - 地名后缀「沙漠」
+  segments:
+  - c05.s08.p06
+  lines:
+  - 186
+  sample_sentence: 10世纪北非的大部分人口都接受了该教。
+  mentions: 1
+  status: candidate
+  figures: []
+- name: 欧洲文化
+  name_en: ''
+  names_in_text:
+  - 欧洲文化
+  type_hint: procedure
+  hint_by:
+  - 词尾「文化」
+  segments:
+  - c05.s05.p02
+  lines:
+  - 111
+  sample_sentence: 直到平安时代，中国文化依旧影响着日本和其他东亚地区的艺术与生活，就如同地中海文明对欧洲文化的强烈影响一样。
+  mentions: 1
+  status: candidate
+  figures: []
+- name: 汉字
+  name_en: ''
+  names_in_text:
+  - 汉字
+  type_hint: term
+  hint_by:
+  - 引号内术语
+  segments:
+  - c05.s06.p01
+  lines:
+  - 129
+  sample_sentence: 10世纪初，很大程度上由于唐朝瓦解之后的动乱，日本切断了与中国的联系。
+  mentions: 1
+  status: candidate
+  figures: []
+- name: 沃灵顿·史密斯
+  name_en: H.Warrington Smyth
+  names_in_text:
+  - 沃灵顿·史密斯
+  - H.Warrington Smyth
+  type_hint: person
+  hint_by:
+  - 中文名+括号英文名
+  segments:
+  - c05.s03.p06
+  lines:
+  - 37
+  sample_sentence: 除了陶瓷和漆器的批量生产之外，中国人还有其他创新的工业化方式。
+  mentions: 1
+  status: candidate
+  figures: []
+- name: 法蒂玛
+  name_en: Fatimid
+  names_in_text:
+  - 法蒂玛
+  - Fatimid
+  type_hint: term
+  hint_by:
+  - 中文名+括号英文名
+  segments:
+  - c05.s08.p08
+  lines:
+  - 190
+  sample_sentence: 倭马亚王朝在756年瓦解，之后几代阿拉伯统治者都试图征服马格利布（Maghreb）的大片沙漠地区。
+  mentions: 1
+  status: candidate
+  figures: []
+- name: 波罗
+  name_en: Palas
+  names_in_text:
+  - 波罗
+  - Palas
+  type_hint: term
+  hint_by:
+  - 中文名+括号英文名
+  segments:
+  - c05.s07.p03
+  lines:
+  - 143
+  sample_sentence: 罗湿陀罗拘陀（Rashtrakutas）、瞿折罗-普腊蒂哈腊（Gurjara Pratiharas）和波罗（Palas）三个王朝争夺着北方的控制权。
+  mentions: 1
+  status: candidate
+  figures: []
+- name: 清少纳言
+  name_en: Sei Shonagon
+  names_in_text:
+  - 清少纳言
+  - Sei Shonagon
+  type_hint: person
+  hint_by:
+  - 中文名+括号英文名
+  segments:
+  - c05.s06.p03
+  lines:
+  - 133
+  sample_sentence: 在平安时代，女性创作了经久不衰的文学。
+  mentions: 1
+  status: candidate
+  figures: []
+- name: 漆器生产技术
+  name_en: ''
+  names_in_text:
+  - 漆器生产技术
+  type_hint: procedure
+  hint_by:
+  - 词尾「技术」
+  segments:
+  - c05.s01.p02
+  lines:
+  - 9
+  sample_sentence: 中国早在公元前2世纪就开始尝试组装线生产技术。
+  mentions: 1
+  status: candidate
+  figures: []
+- name: 火器
+  name_en: ''
+  names_in_text:
+  - 火器
+  type_hint: term
+  hint_by:
+  - 引号内术语
+  segments:
+  - c05.s03.p18
+  lines:
+  - 74
+  sample_sentence: 火药战争的开始远早于黑火药配方的出版。
+  mentions: 1
+  status: candidate
+  figures: []
+- name: 玛丽·艾伦·米勒
+  name_en: Mary Ellen Miller
+  names_in_text:
+  - 玛丽·艾伦·米勒
+  - Mary Ellen Miller
+  type_hint: person
+  hint_by:
+  - 中文名+括号英文名
+  segments:
+  - c05.s12.p04
+  lines:
+  - 258
+  sample_sentence: 'Visual Arts of Africa: Gender, Power, and Life Cycle Rituals）关注了一些与非洲工艺品有关的社会问题。'
+  mentions: 1
+  status: candidate
+  figures: []
+- name: 班图
+  name_en: Bantu
+  names_in_text:
+  - 班图
+  - Bantu
+  type_hint: term
+  hint_by:
+  - 中文名+括号英文名
+  segments:
+  - c05.s01.p03
+  lines:
+  - 11
+  sample_sentence: 来自希腊罗马世界的贸易者过去一直保持着与非洲大陆东北海岸的联系，但他们的贸易地位在罗马帝国衰落后被穆斯林商人所取代。
+  mentions: 1
+  status: candidate
+  figures: []
+- name: 瓦哈卡
+  name_en: Oaxaca
+  names_in_text:
+  - 瓦哈卡
+  - Oaxaca
+  type_hint: term
+  hint_by:
+  - 中文名+括号英文名
+  segments:
+  - c05.s09.p01
+  lines:
+  - 202
+  sample_sentence: 在欧洲征服者到来之前，居住在从墨西哥延展至南美广阔大陆上的人们与世界其他地方相互隔离，形成了复杂的文化。
+  mentions: 1
+  status: candidate
+  figures: []
+- name: 瓮棺
+  name_en: ''
+  names_in_text:
+  - 瓮棺
+  type_hint: work
+  hint_by:
+  - 图版图5.09
+  segments: []
+  lines:
+  - 210
+  sample_sentence: 瓮棺，萨巴特克，瓦哈卡，约 2 世纪。
+  mentions: 1
+  status: candidate
+  figures:
+  - 图5.09
+- name: 男手
+  name_en: ''
+  names_in_text:
+  - 男手
+  type_hint: term
+  hint_by:
+  - 引号内术语
+  segments:
+  - c05.s06.p02
+  lines:
+  - 131
+  sample_sentence: 平假名文字来源于中国书法的草书。
+  mentions: 1
+  status: candidate
+  figures: []
+- name: 直到平安时代
+  name_en: ''
+  names_in_text:
+  - 直到平安时代
+  type_hint: term
+  hint_by:
+  - 词尾「时代」
+  segments:
+  - c05.s05.p02
+  lines:
+  - 111
+  sample_sentence: 直到平安时代，中国文化依旧影响着日本和其他东亚地区的艺术与生活，就如同地中海文明对欧洲文化的强烈影响一样。
+  mentions: 1
+  status: candidate
+  figures: []
+- name: 短暂时期
+  name_en: ''
+  names_in_text:
+  - 短暂时期
+  type_hint: term
+  hint_by:
+  - 词尾「时期」
+  segments:
+  - c05.s03.p08
+  lines:
+  - 41
+  sample_sentence: 在公元907年唐朝灭亡至960年宋朝建立的短暂时期内，中国经历了一系列的动荡，经过了
+  mentions: 1
+  status: candidate
+  figures: []
+- name: 磁州窑瓷枕
+  name_en: ''
+  names_in_text:
+  - 磁州窑瓷枕
+  type_hint: work
+  hint_by:
+  - 图版图5.03
+  segments: []
+  lines:
+  - 56
+  sample_sentence: 磁州窑瓷枕，北宋，960—1127 年。
+  mentions: 1
+  status: candidate
+  figures:
+  - 图5.03
+- name: 秦始皇兵马俑士兵
+  name_en: ''
+  names_in_text:
+  - 秦始皇兵马俑士兵
+  type_hint: work
+  hint_by:
+  - 图版图5.01
+  segments: []
+  lines:
+  - 25
+  sample_sentence: 秦始皇兵马俑士兵，再现了秦始皇的军队，中国陕西西安，公元前 3 世纪晚期。
+  mentions: 1
+  status: candidate
+  figures:
+  - 图5.01
+- name: 秧马
+  name_en: ''
+  names_in_text:
+  - 秧马
+  type_hint: term
+  hint_by:
+  - 引号内术语
+  segments:
+  - c05.s03.p15
+  lines:
+  - 68
+  sample_sentence: 宋朝除高质量的装饰艺术和瓷器外，还产生了大量的发明。
+  mentions: 1
+  status: candidate
+  figures: []
+- name: 穆斯林文化
+  name_en: ''
+  names_in_text:
+  - 穆斯林文化
+  type_hint: procedure
+  hint_by:
+  - 词尾「文化」
+  segments:
+  - c05.s07.p03
+  lines:
+  - 143
+  sample_sentence: 罗湿陀罗拘陀（Rashtrakutas）、瞿折罗-普腊蒂哈腊（Gurjara Pratiharas）和波罗（Palas）三个王朝争夺着北方的控制权。
+  mentions: 1
+  status: candidate
+  figures: []
+- name: 笈多王朝
+  name_en: Gupta
+  names_in_text:
+  - 笈多王朝
+  - Gupta
+  type_hint: term
+  hint_by:
+  - 中文名+括号英文名
+  segments:
+  - c05.s07.p01
+  lines:
+  - 139
+  sample_sentence: 印度虽然在亚洲是仅次于中国的第二大地理区域，但其在生产和印刷文化方面的发展要缓慢得多。
+  mentions: 1
+  status: candidate
+  figures: []
+- name: 管理技术
+  name_en: ''
+  names_in_text:
+  - 管理技术
+  type_hint: procedure
+  hint_by:
+  - 词尾「技术」
+  segments:
+  - c05.s03.p02
+  lines:
+  - 29
+  sample_sentence: 陶瓷模块的使用和陶俑组装工人的团队组织标志着中国对批量生产技术的思考和探索。
+  mentions: 1
+  status: candidate
+  figures: []
+- name: 索宁克
+  name_en: Soninke
+  names_in_text:
+  - 索宁克
+  - Soninke
+  type_hint: term
+  hint_by:
+  - 中文名+括号英文名
+  segments:
+  - c05.s08.p09
+  lines:
+  - 192
+  sample_sentence: 在11世纪，穆拉比特（Almoravid）王朝强大起来，其军队不仅活跃在非洲北部，而且也击败了西部的加纳帝国。
+  mentions: 1
+  status: candidate
+  figures: []
+- name: 繁荣时期
+  name_en: ''
+  names_in_text:
+  - 繁荣时期
+  type_hint: term
+  hint_by:
+  - 词尾「时期」
+  segments:
+  - c05.s09.p01
+  lines:
+  - 202
+  sample_sentence: 在欧洲征服者到来之前，居住在从墨西哥延展至南美广阔大陆上的人们与世界其他地方相互隔离，形成了复杂的文化。
+  mentions: 1
+  status: candidate
+  figures: []
+- name: 纪左右到达格陵兰岛
+  name_en: ''
+  names_in_text:
+  - 纪左右到达格陵兰岛
+  type_hint: place
+  hint_by:
+  - 地名后缀「岛」
+  segments:
+  - c05.s12.p02
+  lines:
+  - 254
+  sample_sentence: （proto-Inuits）所取代。
+  mentions: 1
+  status: candidate
+  figures: []
+- name: 纪阿育王统治时期
+  name_en: ''
+  names_in_text:
+  - 纪阿育王统治时期
+  type_hint: term
+  hint_by:
+  - 词尾「时期」
+  segments:
+  - c05.s07.p09
+  lines:
+  - 155
+  sample_sentence: 印度的第一个文字系统婆罗米文（Brahmi）是阿拉姆语（Aramaic）派生出来的语言。
+  mentions: 1
+  status: candidate
+  figures: []
+- name: 纳塔尔省
+  name_en: KwaZulu-Natal
+  names_in_text:
+  - 纳塔尔省
+  - KwaZulu-Natal
+  type_hint: term
+  hint_by:
+  - 中文名+括号英文名
+  segments:
+  - c05.s08.p12
+  lines:
+  - 198
+  sample_sentence: 在非洲南部，班图部落继承铁器时代的技术，缓慢地从大陆的中心向南迁移。
+  mentions: 1
+  status: candidate
+  figures: []
+- name: 维什瓦卡玛
+  name_en: Vishwakarma
+  names_in_text:
+  - 维什瓦卡玛
+  - Vishwakarma
+  type_hint: term
+  hint_by:
+  - 中文名+括号英文名
+  segments:
+  - c05.s07.p07
+  lines:
+  - 151
+  sample_sentence: 维贾雅·拉马斯瓦米（Vijaya Ramaswamy）描述了印度南部朱罗王朝工匠的生活。
+  mentions: 1
+  status: candidate
+  figures: []
+- name: 维贾雅·拉马斯瓦米
+  name_en: Vijaya Ramaswamy
+  names_in_text:
+  - 维贾雅·拉马斯瓦米
+  - Vijaya Ramaswamy
+  type_hint: person
+  hint_by:
+  - 中文名+括号英文名
+  segments:
+  - c05.s07.p07
+  lines:
+  - 151
+  sample_sentence: 维贾雅·拉马斯瓦米（Vijaya Ramaswamy）描述了印度南部朱罗王朝工匠的生活。
+  mentions: 1
+  status: candidate
+  figures: []
+- name: 罗湿陀罗拘陀
+  name_en: Rashtrakutas
+  names_in_text:
+  - 罗湿陀罗拘陀
+  - Rashtrakutas
+  type_hint: term
+  hint_by:
+  - 中文名+括号英文名
+  segments:
+  - c05.s07.p03
+  lines:
+  - 143
+  sample_sentence: 罗湿陀罗拘陀（Rashtrakutas）、瞿折罗-普腊蒂哈腊（Gurjara Pratiharas）和波罗（Palas）三个王朝争夺着北方的控制权。
+  mentions: 1
+  status: candidate
+  figures: []
+- name: 而奥斯卡·萨利纳斯·弗洛里斯
+  name_en: Oscar Salinas Flores
+  names_in_text:
+  - 而奥斯卡·萨利纳斯·弗洛里斯
+  - Oscar Salinas Flores
+  type_hint: person
+  hint_by:
+  - 中文名+括号英文名
+  segments:
+  - c05.s12.p04
+  lines:
+  - 258
+  sample_sentence: 'Visual Arts of Africa: Gender, Power, and Life Cycle Rituals）关注了一些与非洲工艺品有关的社会问题。'
+  mentions: 1
+  status: candidate
+  figures: []
+- name: 而希腊罗马文化
+  name_en: ''
+  names_in_text:
+  - 而希腊罗马文化
+  type_hint: procedure
+  hint_by:
+  - 词尾「文化」
+  segments:
+  - c05.s01.p01
+  lines:
+  - 7
+  sample_sentence: 罗马陨落之后，欧洲经历了一段时期的文化和经济衰退，而希腊罗马文化影响之外的世界其他地区则继续沿着自身的道路发展，却不料随后遭遇了欧洲殖民扩张。
+  mentions: 1
+  status: candidate
+  figures: []
+- name: 而朱迪斯·佩兰尼
+  name_en: Judith Perani
+  names_in_text:
+  - 而朱迪斯·佩兰尼
+  - Judith Perani
+  type_hint: person
+  hint_by:
+  - 中文名+括号英文名
+  segments:
+  - c05.s12.p03
+  lines:
+  - 256
+  sample_sentence: （Did East Asian Printing Traditions Influence the European Renaissance?
+  mentions: 1
+  status: candidate
+  figures: []
+- name: 脱蜡铸造的青铜器皿
+  name_en: ''
+  names_in_text:
+  - 脱蜡铸造的青铜器皿
+  type_hint: work
+  hint_by:
+  - 图版图5.08
+  segments: []
+  lines:
+  - 176
+  sample_sentence: 脱蜡铸造的青铜器皿，伊博乌科渥，尼日利亚东部，9世纪。
+  mentions: 1
+  status: candidate
+  figures:
+  - 图5.08
+- name: 舢板
+  name_en: ''
+  names_in_text:
+  - 舢板
+  type_hint: term
+  hint_by:
+  - 引号内术语
+  segments:
+  - c05.s03.p06
+  lines:
+  - 37
+  sample_sentence: 除了陶瓷和漆器的批量生产之外，中国人还有其他创新的工业化方式。
+  mentions: 1
+  status: candidate
+  figures: []
+- name: 艺术文化
+  name_en: ''
+  names_in_text:
+  - 艺术文化
+  type_hint: procedure
+  hint_by:
+  - 词尾「文化」
+  segments:
+  - c05.s07.p03
+  lines:
+  - 143
+  sample_sentence: 罗湿陀罗拘陀（Rashtrakutas）、瞿折罗-普腊蒂哈腊（Gurjara Pratiharas）和波罗（Palas）三个王朝争夺着北方的控制权。
+  mentions: 1
+  status: candidate
+  figures: []
+- name: 苏珊娜·普莱斯顿·布莉尔
+  name_en: Suzanne Preston Blier
+  names_in_text:
+  - 苏珊娜·普莱斯顿·布莉尔
+  - Suzanne Preston Blier
+  type_hint: person
+  hint_by:
+  - 中文名+括号英文名
+  segments:
+  - c05.s12.p03
+  lines:
+  - 256
+  sample_sentence: （Did East Asian Printing Traditions Influence the European Renaissance?
+  mentions: 1
+  status: candidate
+  figures: []
+- name: 莫希
+  name_en: Moche
+  names_in_text:
+  - 莫希
+  - Moche
+  type_hint: term
+  hint_by:
+  - 中文名+括号英文名
+  segments:
+  - c05.s09.p04
+  lines:
+  - 216
+  sample_sentence: 大约在公元200到700年之间，莫希（Moche）文化主导着秘鲁北海岸，它同样使用陶瓷模具进行批量生产。
+  mentions: 1
+  status: candidate
+  figures: []
+- name: 莫希一位统治者的肖像容器
+  name_en: ''
+  names_in_text:
+  - 莫希一位统治者的肖像容器
+  type_hint: work
+  hint_by:
+  - 图版图5.10
+  segments: []
+  lines:
+  - 224
+  sample_sentence: 莫希一位统治者的肖像容器，秘鲁北海岸，公元前 100—公元 500 年。
+  mentions: 1
+  status: candidate
+  figures:
+  - 图5.10
+- name: 莫希文化
+  name_en: ''
+  names_in_text:
+  - 莫希文化
+  type_hint: procedure
+  hint_by:
+  - 词尾「文化」
+  segments:
+  - c05.s09.p04
+  lines:
+  - 216
+  sample_sentence: 大约在公元200到700年之间，莫希（Moche）文化主导着秘鲁北海岸，它同样使用陶瓷模具进行批量生产。
+  mentions: 1
+  status: candidate
+  figures: []
+- name: 萨巴特克人
+  name_en: The Zapotec
+  names_in_text:
+  - 萨巴特克人
+  - The Zapotec
+  type_hint: person
+  hint_by:
+  - 中文名+括号英文名
+  segments:
+  - c05.s01.p04
+  lines:
+  - 13
+  sample_sentence: 早在欧洲人到来之前，拉丁美洲也出现了精 致复杂的文化。
+  mentions: 1
+  status: candidate
+  figures: []
+- name: 蒂玛家族掌权时期
+  name_en: ''
+  names_in_text:
+  - 蒂玛家族掌权时期
+  type_hint: term
+  hint_by:
+  - 词尾「时期」
+  segments:
+  - c05.s08.p08
+  lines:
+  - 190
+  sample_sentence: 倭马亚王朝在756年瓦解，之后几代阿拉伯统治者都试图征服马格利布（Maghreb）的大片沙漠地区。
+  mentions: 1
+  status: candidate
+  figures: []
+- name: 藤原佐理
+  name_en: Fujiwara Sukemasa
+  names_in_text:
+  - 藤原佐理
+  - Fujiwara Sukemasa
+  type_hint: person
+  hint_by:
+  - 中文名+括号英文名+生卒年944—998
+  segments:
+  - c05.s06.p04
+  lines:
+  - 135
+  sample_sentence: 书法仍然是宫廷的一门艺术，贵族阶层通过抄写中国的诗词学习书法。
+  mentions: 1
+  status: candidate
+  figures: []
+- name: 藤原行成
+  name_en: Fujiwara Yukinari
+  names_in_text:
+  - 藤原行成
+  - Fujiwara Yukinari
+  type_hint: person
+  hint_by:
+  - 中文名+括号英文名+生卒年972—1027
+  segments:
+  - c05.s06.p04
+  lines:
+  - 135
+  sample_sentence: 书法仍然是宫廷的一门艺术，贵族阶层通过抄写中国的诗词学习书法。
+  mentions: 1
+  status: candidate
+  figures: []
+- name: 视作早期工业
+  name_en: ''
+  names_in_text:
+  - 视作早期工业
+  type_hint: procedure
+  hint_by:
+  - 词尾「工业」
+  segments:
+  - c05.s03.p16
+  lines:
+  - 70
+  sample_sentence: 在此期间，中国生产了大量的钢铁，这让一些历史学家将其视作早期工业革命，而它并没有像欧洲成熟的工业革命一样激发经济发展和帝国的野心。
+  mentions: 1
+  status: candidate
+  figures: []
+- name: 试图征服马格利布
+  name_en: Maghreb
+  names_in_text:
+  - 试图征服马格利布
+  - Maghreb
+  type_hint: term
+  hint_by:
+  - 中文名+括号英文名
+  segments:
+  - c05.s08.p08
+  lines:
+  - 190
+  sample_sentence: 倭马亚王朝在756年瓦解，之后几代阿拉伯统治者都试图征服马格利布（Maghreb）的大片沙漠地区。
+  mentions: 1
+  status: candidate
+  figures: []
+- name: 试组装线生产技术
+  name_en: ''
+  names_in_text:
+  - 试组装线生产技术
+  type_hint: procedure
+  hint_by:
+  - 词尾「技术」
+  segments:
+  - c05.s01.p02
+  lines:
+  - 9
+  sample_sentence: 中国早在公元前2世纪就开始尝试组装线生产技术。
+  mentions: 1
+  status: candidate
+  figures: []
+- name: 诺克文化
+  name_en: ''
+  names_in_text:
+  - 诺克文化
+  type_hint: procedure
+  hint_by:
+  - 词尾「文化」
+  segments:
+  - c05.s08.p01
+  lines:
+  - 168
+  sample_sentence: 在公元纪年早期，来自希腊罗马世界的商人就与非洲大陆的东北海岸有了接触。
+  mentions: 1
+  status: candidate
+  figures: []
+- name: 进口自地中海地区
+  name_en: ''
+  names_in_text:
+  - 进口自地中海地区
+  type_hint: place
+  hint_by:
+  - 地名后缀「地区」
+  segments:
+  - c05.s03.p07
+  lines:
+  - 39
+  sample_sentence: 在其他发明方面，中国还发明了防止马匹窒息的胸带马具。
+  mentions: 1
+  status: candidate
+  figures: []
+- name: 部落继承铁器时代
+  name_en: ''
+  names_in_text:
+  - 部落继承铁器时代
+  type_hint: term
+  hint_by:
+  - 词尾「时代」
+  segments:
+  - c05.s08.p12
+  lines:
+  - 198
+  sample_sentence: 在非洲南部，班图部落继承铁器时代的技术，缓慢地从大陆的中心向南迁移。
+  mentions: 1
+  status: candidate
+  figures: []
+- name: 重要军事技术
+  name_en: ''
+  names_in_text:
+  - 重要军事技术
+  type_hint: procedure
+  hint_by:
+  - 词尾「技术」
+  segments:
+  - c05.s03.p17
+  lines:
+  - 72
+  sample_sentence: 在宋朝时期，最具突破性的发明是武器，而各种武器的发明则建立于火药的发明之上。
+  mentions: 1
+  status: candidate
+  figures: []
+- name: 镀锡技术
+  name_en: ''
+  names_in_text:
+  - 镀锡技术
+  type_hint: procedure
+  hint_by:
+  - 词尾「技术」
+  segments:
+  - c05.s07.p04
+  lines:
+  - 145
+  sample_sentence: 印度各地的工匠都十分活跃。
+  mentions: 1
+  status: candidate
+  figures: []
+- name: 阿伊努
+  name_en: Ainu
+  names_in_text:
+  - 阿伊努
+  - Ainu
+  type_hint: term
+  hint_by:
+  - 中文名+括号英文名
+  segments:
+  - c05.s05.p04
+  lines:
+  - 115
+  sample_sentence: 木材和金属加工、陶瓷、漆器和纺织生产等工艺技巧都与朝廷相关，这些手艺由大师级的工匠严密保守，只有少数工匠通过学徒培训能够成为继任者。
+  mentions: 1
+  status: candidate
+  figures: []
+- name: 阿尔班山地区
+  name_en: ''
+  names_in_text:
+  - 阿尔班山地区
+  type_hint: place
+  hint_by:
+  - 地名后缀「地区」
+  segments:
+  - c05.s09.p02
+  lines:
+  - 204
+  sample_sentence: 阿尔班山地区仅有大约25,000人，而位于今天的墨西哥城不远的特奥蒂瓦坎（Teotihuacán）是一个可能有多达20万居民的大都市。
+  mentions: 1
+  status: candidate
+  figures: []
+- name: 阿拉伯建筑技术
+  name_en: ''
+  names_in_text:
+  - 阿拉伯建筑技术
+  type_hint: procedure
+  hint_by:
+  - 词尾「技术」
+  segments:
+  - c05.s08.p06
+  lines:
+  - 186
+  sample_sentence: 10世纪北非的大部分人口都接受了该教。
+  mentions: 1
+  status: candidate
+  figures: []
+- name: 阿拉伯文化
+  name_en: ''
+  names_in_text:
+  - 阿拉伯文化
+  type_hint: procedure
+  hint_by:
+  - 词尾「文化」
+  segments:
+  - c05.s08.p11
+  lines:
+  - 196
+  sample_sentence: 在北非中部，即今天的乍得、尼日利亚、利比亚地区，加涅姆（Kanem）王国在公元前6世纪左右亚述帝国瓦解之后建立起来，而穆斯林商人在11世纪引入了伊斯兰教。
+  mentions: 1
+  status: candidate
+  figures: []
+- name: 阿拉姆语
+  name_en: Aramaic
+  names_in_text:
+  - 阿拉姆语
+  - Aramaic
+  type_hint: term
+  hint_by:
+  - 中文名+括号英文名
+  segments:
+  - c05.s07.p09
+  lines:
+  - 155
+  sample_sentence: 印度的第一个文字系统婆罗米文（Brahmi）是阿拉姆语（Aramaic）派生出来的语言。
+  mentions: 1
+  status: candidate
+  figures: []
+- name: 阿育
+  name_en: Ashoka
+  names_in_text:
+  - 阿育
+  - Ashoka
+  type_hint: term
+  hint_by:
+  - 中文名+括号英文名
+  segments:
+  - c05.s07.p09
+  lines:
+  - 155
+  sample_sentence: 印度的第一个文字系统婆罗米文（Brahmi）是阿拉姆语（Aramaic）派生出来的语言。
+  mentions: 1
+  status: candidate
+  figures: []
+- name: 雷德侯教授
+  name_en: Lothar Ledderose
+  names_in_text:
+  - 雷德侯教授
+  - Lothar Ledderose
+  type_hint: person
+  hint_by:
+  - 中文名+括号英文名
+  segments:
+  - c05.s12.p01
+  lines:
+  - 252
+  sample_sentence: '我对中国的模块化生产的阐述来源于雷德侯教授（Lothar Ledderose）的《一万件中国艺术品：模具与大批量生产》（Ten Thousand Things:'
+  mentions: 1
+  status: candidate
+  figures: []
+- name: 青花
+  name_en: ''
+  names_in_text:
+  - 青花
+  type_hint: term
+  hint_by:
+  - 引号内术语
+  segments:
+  - c05.s03.p04
+  lines:
+  - 33
+  sample_sentence: 早在商朝，中国就能生产白陶。
+  mentions: 1
+  status: candidate
+  figures: []
+- name: 高雅审美文化
+  name_en: ''
+  names_in_text:
+  - 高雅审美文化
+  type_hint: procedure
+  hint_by:
+  - 词尾「文化」
+  segments:
+  - c05.s05.p02
+  lines:
+  - 111
+  sample_sentence: 直到平安时代，中国文化依旧影响着日本和其他东亚地区的艺术与生活，就如同地中海文明对欧洲文化的强烈影响一样。
+  mentions: 1
+  status: candidate
+  figures: []

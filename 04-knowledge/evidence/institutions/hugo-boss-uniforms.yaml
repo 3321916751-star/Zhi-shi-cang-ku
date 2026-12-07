@@ -1,0 +1,32 @@
+# 证据表 · hugo-boss-uniforms
+# 生成：scripts/build_evidence.py（evidence_id / source_id / source_span / original_quote 不要手改）
+# 手填：field =「<字段组>/<项目>」，claim_scope = 五级之一
+# 空 field 或空 claim_scope 视为未登记，check_evidence.py 报 E。
+schema_version: 1
+kind: evidence-table
+ku_id: institutions/hugo-boss-uniforms.md
+ku_type: institution
+doc_id: ch27-italy-germany-ussr-portugal
+independence_group: book_ch27-italy-germany-ussr-portugal
+evidence:
+- evidence_id: evd-hugo-boss-uniforms-001
+  field: 创作过程/经历
+  source_id: ch27-italy-germany-ussr-portugal
+  source_span: L600
+  original_quote: 纳粹制服的主要供应商是1924年创建了一家服装公司的雨果·波士（Hugo Boss, 1885—1948），他曾由于严酷的经济形势而破产，接着1931年重建了公司，同年他加入了纳粹党。
+  claim_scope: basic_fact
+  accessed_date: null
+- evidence_id: evd-hugo-boss-uniforms-002
+  field: 创作过程/供应
+  source_id: ch27-italy-germany-ussr-portugal
+  source_span: L600
+  original_quote: 他成为了许多纳粹组织制服的官方供应商，其中包括冲锋队、党卫军、希特勒青年团和国家社会主义运动队。
+  claim_scope: basic_fact
+  accessed_date: null
+- evidence_id: evd-hugo-boss-uniforms-003
+  field: 创作过程/劳工
+  source_id: ch27-italy-germany-ussr-portugal
+  source_span: L600
+  original_quote: 为了满足战争最后几年对更多制服的需求，波士使用战犯和强征的劳工工作。
+  claim_scope: basic_fact
+  accessed_date: null

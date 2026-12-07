@@ -1,0 +1,46 @@
+# 证据表 · gustav-klimt
+# 生成：scripts/build_evidence.py（evidence_id / source_id / source_span / original_quote 不要手改）
+# 手填：field =「<字段组>/<项目>」，claim_scope = 五级之一
+# 空 field 或空 claim_scope 视为未登记，check_evidence.py 报 E。
+schema_version: 1
+kind: evidence-table
+ku_id: persons/gustav-klimt.md
+ku_type: person
+doc_id: ch12-art-nouveau
+independence_group: book_ch12-art-nouveau
+evidence:
+- evidence_id: evd-gustav-klimt-001
+  field: 题名/中文名
+  source_id: ch12-art-nouveau
+  source_span: L451
+  original_quote: 起义是由画家古斯塔夫·克里姆特（Gustav Klimt, 1862—1918年）领导的，该组织的关键成员是建筑师约瑟夫·玛利亚·奥布里兹（Joseph Maria Olbrich），约瑟夫·霍夫曼（Joseph Hofmann, 1870—1956年）以及艺术家卡拉曼·穆萨（Koloman Moser, 1868—1918年）。
+  claim_scope: basic_fact
+  accessed_date: null
+- evidence_id: evd-gustav-klimt-002
+  field: 创作过程/展览海报
+  source_id: ch12-art-nouveau
+  source_span: L524
+  original_quote: 古斯塔夫·克里姆特为第一届“分离派”展览所做的海报描绘了“分离派”艺术家与他们“艺术家之家”（Künstlerhaus）里的老一代艺术家之间所发生的像特修斯（Teseus）和米诺陶罗斯（Minotaur）之间的战斗一样的斗争。
+  claim_scope: basic_fact
+  accessed_date: null
+- evidence_id: evd-gustav-klimt-003
+  field: 创作过程/展览海报
+  source_id: ch12-art-nouveau
+  source_span: L524
+  original_quote: 在上部正在搏斗的特修斯和底部的字母之间，是克里姆特所留下来的前所未有的大块白色空间。
+  claim_scope: basic_fact
+  accessed_date: null
+- evidence_id: evd-gustav-klimt-004
+  field: 创作过程/装饰字母
+  source_id: ch12-art-nouveau
+  source_span: L526
+  original_quote: 克里姆特对装饰字母的兴趣源于鲁道夫·凡·拉里奇(Rudolf von Larisch, 1856—1934年)的理论，他在应用艺术学校（School of Applied Arts）教授字体排印学和纹章学，霍夫曼和穆萨也曾在这里执教。
+  claim_scope: basic_fact
+  accessed_date: null
+- evidence_id: evd-gustav-klimt-005
+  field: 创作过程/马赛克
+  source_id: ch12-art-nouveau
+  source_span: L514
+  original_quote: 尽管霍夫曼用同样丰富的材料创造了所有的室内空间，但是餐厅里古斯塔夫·克里姆特的马赛克壁画，霍夫曼设 计的风格化小地毯、嵌花地板和大理石墙壁则是斯托克雷特宫内艺术绝对性存在的最佳体现（彩图43）。
+  claim_scope: basic_fact
+  accessed_date: null

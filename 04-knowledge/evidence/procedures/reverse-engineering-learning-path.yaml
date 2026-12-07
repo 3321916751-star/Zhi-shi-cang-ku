@@ -1,0 +1,25 @@
+# 证据表 · reverse-engineering-learning-path
+# 生成：scripts/build_evidence.py（evidence_id / source_id / source_span / original_quote 不要手改）
+# 手填：field =「<字段组>/<项目>」，claim_scope = 五级之一
+# 空 field 或空 claim_scope 视为未登记，check_evidence.py 报 E。
+schema_version: 1
+kind: evidence-table
+ku_id: procedures/reverse-engineering-learning-path.md
+ku_type: procedure
+doc_id: ch36-asia-japan
+independence_group: book_ch36-asia-japan
+evidence:
+- evidence_id: evd-reverse-engineering-learning-path-001
+  field: 创作过程/学习路径
+  source_id: ch36-asia-japan
+  source_span: L144
+  original_quote: 无论是造船、铁路建设还是飞机设计、汽车生产，日本的学习之路在于从国外购买模型进行大量的试验，并通过时不时的逆向试验改进具有可行性的地方，再到由政府或是军队基地或是私人企业安排生产。
+  claim_scope: basic_fact
+  accessed_date: null
+- evidence_id: evd-reverse-engineering-learning-path-002
+  field: 创作过程/外国专家
+  source_id: ch36-asia-japan
+  source_span: L144
+  original_quote: 早期进展中，日本聘请了大量外国专家，如英国最著名的海军建筑师爱德华·里德（183c—1906），他监管了日本第一艘军舰的构造。
+  claim_scope: basic_fact
+  accessed_date: null

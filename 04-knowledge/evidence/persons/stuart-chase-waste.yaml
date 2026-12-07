@@ -1,0 +1,53 @@
+# 证据表 · stuart-chase-waste
+# 生成：scripts/build_evidence.py（evidence_id / source_id / source_span / original_quote 不要手改）
+# 手填：field =「<字段组>/<项目>」，claim_scope = 五级之一
+# 空 field 或空 claim_scope 视为未登记，check_evidence.py 报 E。
+schema_version: 1
+kind: evidence-table
+ku_id: persons/stuart-chase-waste.md
+ku_type: person
+doc_id: ch28-united-states
+independence_group: book_ch28-united-states
+evidence:
+- evidence_id: evd-stuart-chase-waste-001
+  field: 创作过程/著作
+  source_id: ch28-united-states
+  source_span: L30
+  original_quote: 他们中有斯图尔特·蔡斯（Stuart Chase），他是一位统计学家，曾在20世纪20年代撰写了一系列著作，包括《垃圾的悲剧》（1925年）、与F.J.肖林克合作的（F.J.Shlink）《你的金钱的价值》（1927年）和《人和机器》（1929年）。
+  claim_scope: basic_fact
+  accessed_date: null
+- evidence_id: evd-stuart-chase-waste-002
+  field: 创作过程/批判
+  source_id: ch28-united-states
+  source_span: L30
+  original_quote: 在这些著作中，他提出美国工业正在生产远超过人民需要的东西，许多商品质量可疑。
+  claim_scope: basic_fact
+  accessed_date: null
+- evidence_id: evd-stuart-chase-waste-003
+  field: 创作过程/批判
+  source_id: ch28-united-states
+  source_span: L30
+  original_quote: 蔡斯特别反对滥用资源，生产“破烂、垃圾和废物”。
+  claim_scope: basic_fact
+  accessed_date: null
+- evidence_id: evd-stuart-chase-waste-004
+  field: 创作过程/批判
+  source_id: ch28-united-states
+  source_span: L30
+  original_quote: 在1932年的预言性的声明中，他写道：“我们的孩子和孙子将支付痛苦的账单。
+  claim_scope: basic_fact
+  accessed_date: null
+- evidence_id: evd-stuart-chase-waste-005
+  field: 创作过程/机构评价
+  source_id: ch28-united-states
+  source_span: L32
+  original_quote: 在《你的金钱的价值》中，他和他的合作者将赫伯特·胡佛管理了8年的商务部下属的一个联邦实验室——“标准局”，作为评价产品和辨别劣质产品的常规监管机构的典范。
+  claim_scope: basic_fact
+  accessed_date: null
+- evidence_id: evd-stuart-chase-waste-006
+  field: 创作过程/机构评价
+  source_id: ch28-united-states
+  source_span: L32
+  original_quote: 蔡斯在20世纪30年代初期的消费者运动中非常活跃，这场运动最终导致了1936年“消费者协会”的成立，作为一家独立的产品—测试和信息发布组织。
+  claim_scope: basic_fact
+  accessed_date: null

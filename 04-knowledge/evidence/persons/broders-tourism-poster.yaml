@@ -1,0 +1,47 @@
+# 证据表 · broders-tourism-poster
+# 生成：scripts/build_evidence.py（evidence_id / source_id / source_span / original_quote 不要手改）
+# 手填：field =「<字段组>/<项目>」，claim_scope = 五级之一
+# 空 field 或空 claim_scope 视为未登记，check_evidence.py 报 E。
+schema_version: 1
+kind: evidence-table
+ku_id: persons/broders-tourism-poster.md
+ku_type: person
+doc_id: ch33-africa
+independence_group: book_ch33-africa
+evidence:
+- evidence_id: evd-broders-tourism-poster-001
+  field: 创作过程/地位
+  source_id: ch33-africa
+  source_span: L426
+  original_quote: 该海报以一个带有尖塔的风格化建筑为主题形象，小船作为背景，还融入了大号无衬线字母；罗杰·布罗代尔（Roger Broders, 1883—1953）也许是两次世界大战期间法国旅游海报的首位设计师，曾定期为P. L. M. 工作，除了他们的北非旅行线路，还推动该公司在法国的旅游目的地的多样化，例如阿尔萨斯洛林（Alsace Lorraine）、维希（Vichy）、汝拉（Jura）和法国阿尔卑斯（French
+    Alps）。
+  claim_scope: basic_fact
+  accessed_date: null
+- evidence_id: evd-broders-tourism-poster-002
+  field: 创作过程/风格
+  source_id: ch33-africa
+  source_span: L426
+  original_quote: 布罗代尔（Broders）尤其为人称道的是描绘里维埃拉（Côte d'Azur）多姿多彩 的度假胜地的海报。
+  claim_scope: basic_fact
+  accessed_date: null
+- evidence_id: evd-broders-tourism-poster-003
+  field: 创作过程/例外
+  source_id: ch33-africa
+  source_span: L426
+  original_quote: 他为突尼斯郊区苏咖拉（La Soukra）的高尔夫球场做的海报设计，是少数几个没有本土主义图像的作品之一，除了前景中的年轻球童所穿的毡帽。
+  claim_scope: basic_fact
+  accessed_date: null
+- evidence_id: evd-broders-tourism-poster-004
+  field: 创作过程/幽默
+  source_id: ch33-africa
+  source_span: L428
+  original_quote: 总的来说，北非旅行海报没有幽默感，但布罗代尔（Broders）的一幅作品是个例外，该作品为 C. G. T. 赞助的汽车旅游以其所用的定制款 雷诺汽车所创作。
+  claim_scope: basic_fact
+  accessed_date: null
+- evidence_id: evd-broders-tourism-poster-005
+  field: 创作过程/沙漠车
+  source_id: ch33-africa
+  source_span: L428
+  original_quote: 这款车有6个轮子，还有和坦克一样的底盘，不仅能够通过撒哈拉沙漠，也能够从阿尔及利亚的Colomb-Béchar到南非的开普敦横穿非洲大陆。
+  claim_scope: basic_fact
+  accessed_date: null

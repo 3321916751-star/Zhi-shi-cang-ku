@@ -1,0 +1,32 @@
+# 证据表 · cellini-salt-cellar
+# 生成：scripts/build_evidence.py（evidence_id / source_id / source_span / original_quote 不要手改）
+# 手填：field =「<字段组>/<项目>」，claim_scope = 五级之一
+# 空 field 或空 claim_scope 视为未登记，check_evidence.py 报 E。
+schema_version: 1
+kind: evidence-table
+ku_id: works/cellini-salt-cellar.md
+ku_type: work
+doc_id: ch06-renaissance-ottoman
+independence_group: book_ch06-renaissance-ottoman
+evidence:
+- evidence_id: evd-cellini-salt-cellar-001
+  field: 基本信息/年代
+  source_id: ch06-renaissance-ottoman
+  source_span: L122
+  original_quote: 1540年，塞里尼抵达法国时，他随身带了一只原为红衣主教伊波利托·艾斯特（Ippolito d'Este）设计盐罐的陶土模具，他在1540到1543年间为国王完成了这件黄金珐琅质地的作品（彩图12）。
+  claim_scope: basic_fact
+  accessed_date: null
+- evidence_id: evd-cellini-salt-cellar-002
+  field: 创作过程/形象
+  source_id: ch06-renaissance-ottoman
+  source_span: L122
+  original_quote: 这只精美的盐罐包含了许多形象，其中最著名的两个是：“海”（通常被称之为海神），象征着盐的发源地；化身为美妇的“土地”，代表了胡椒的发源。
+  claim_scope: source_claim
+  accessed_date: null
+- evidence_id: evd-cellini-salt-cellar-003
+  field: 评价与研究/意义
+  source_id: ch06-renaissance-ottoman
+  source_span: L124
+  original_quote: 这种实用物件所体现出来的复杂肖像造型要求文艺复兴时期的工匠们掌握丰富的文化知识。
+  claim_scope: interpretive_claim
+  accessed_date: null

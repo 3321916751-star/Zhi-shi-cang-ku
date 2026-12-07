@@ -1,0 +1,440 @@
+# 第一章 证据缺口处置表（人工）
+# ===============================================================
+# 对象：status.py 报出的 58 个无证据字段。
+# 依据：00-config/evidence-adaptation.yaml §7（三条路）与 §7.1（编纂判断登记）。
+#
+# 三种 action，含义完全不同，不能混：
+#   add_quote  原文有句，只是没摘 → 给行号与逐字句，脚本插进卡片再走证据门禁
+#   editorial  原文不会有句，是编者归纳（身份定位、设计史意义、工序补齐）→ 登记 §7.1
+#   absent     否定式记载（本章未记、未讨论）→ 登记 §7.1，kind=declared_absent
+#
+# quote 必须逐字。apply_gapfill.py 会按 span 行逐字比对原文，差一个字即拒绝写入——
+# 这一步不许靠「看起来对」。若脚本报 not found，改的是本文件，不是卡片。
+#
+# also 表示这条引文同时支持的其他字段（写进 _review.yml 的 claim_ids，不复制证据行）。
+
+doc_id: ch01-prehistory
+decided: 2026-12-02
+rules_ref: 00-config/evidence-adaptation.yaml
+
+items:
+
+# ---------------------------------------------------------------
+# persons/christian-jurgensen-thomsen.md
+# ---------------------------------------------------------------
+- ku: persons/christian-jurgensen-thomsen.md
+  field: 姓名/异写说明
+  action: editorial
+  kind: editorial_judgment
+  why: 字段内容是「原文写法与常见通译不同、差异待核」——这是录文校勘，属编纂判断。契约先例第 4 条已定：异写说明本身不单独计证据。
+
+- ku: persons/christian-jurgensen-thomsen.md
+  field: 身份/与设计史的关系
+  action: editorial
+  kind: editorial_judgment
+  why: 「其框架为器物断代提供坐标」是本书用法与设计史定位的归纳，原文只述其目的与方法，未作关系判断。
+
+- ku: persons/christian-jurgensen-thomsen.md
+  field: 评价与研究/本书评价
+  action: absent
+  kind: declared_absent
+  why: 字段内容即「未作人物评价」，是否定式记载；要求它为「没有评价」提供证据，等于逼人造证据。
+
+- ku: persons/christian-jurgensen-thomsen.md
+  field: 评价与研究/影响
+  action: add_quote
+  span: L81
+  quote: 在苏格兰，考古学家丹尼尔·威尔逊(Daniel Wilson, 1816—1892年)以三时代系统为依据，在丹麦国家博物馆模仿了托姆森的古器排列方式，并于1851年发表了一本专著，在其中向以母语为英语的大众介绍了“史前”一词
+  claim_scope: basic_fact
+  why: 托姆森的「影响」在本章只以威尔逊的模仿与转介呈现，这句直陈。
+
+# ---------------------------------------------------------------
+# persons/daniel-wilson.md
+# ---------------------------------------------------------------
+- ku: persons/daniel-wilson.md
+  field: 身份/主要角色
+  action: extend
+  via: evd-daniel-wilson-002
+  why: 已有引文「向以母语为英语的大众介绍了『史前』一词」直接支持「英语世界的转介者」，此前只挂了「出版」一个字段。
+
+- ku: persons/daniel-wilson.md
+  field: 评价与研究/与托姆森的分工
+  action: extend
+  via: evd-daniel-wilson-001
+  why: 已有引文「以三时代系统为依据……模仿了托姆森的古器排列方式」正是分工的直陈，此前只挂了「依据」与「行为」。
+
+# ---------------------------------------------------------------
+# persons/louis-leakey.md
+# ---------------------------------------------------------------
+- ku: persons/louis-leakey.md
+  field: 身份/与设计史的关系
+  action: add_quote
+  span: L40
+  quote: 考古学家认为在奥杜韦文化前很可能已经开始应用工具了，但是奥杜韦的样品是现存最早可辨识的工具
+  claim_scope: source_claim
+  why: 字段的「实物基准」半句由此句直陈（现存最早可辨识）；「与设计史的关系」是编纂归纳，故用 source_claim 而非 basic_fact，并在判读 note 写明。
+
+# ---------------------------------------------------------------
+# procedures/aurignacian-industry.md
+# ---------------------------------------------------------------
+- ku: procedures/aurignacian-industry.md
+  field: 名称/英文名
+  action: extend
+  via: evd-aurignacian-industry-001
+  why: 已有引文含「奥瑞纳（Aurignacian）文化」，英文名就在句中。
+
+- ku: procedures/aurignacian-industry.md
+  field: 名称/分期口语
+  action: extend
+  via: evd-aurignacian-industry-002
+  why: 已有引文「对奥瑞纳期的命名……」含本书使用的「奥瑞纳期」这一口语称法。
+
+- ku: procedures/aurignacian-industry.md
+  field: 步骤/一 备核
+  action: extend
+  via: evd-aurignacian-industry-001
+  why: 已引的 L77 长句（Mode 4 与奥瑞纳）后半段即「用精制岩心而非粗糙鳞片石」，备核与取长刀两事都在其中。原判为新增，实为同一句，改按 claim_ids 挂两个字段。
+- ku: procedures/aurignacian-industry.md
+  field: 步骤/二 取长刀
+  action: extend
+  via: evd-aurignacian-industry-001
+  why: 同句「打造而成的长火石刀」即取长刀这一步；与备核共用一句，不另立证据行。
+
+- ku: procedures/aurignacian-industry.md
+  field: 步骤/三 骨角加工
+  action: add_quote
+  span: L77
+  quote: 以及由处理过的骨头或鹿角制成的工具（图1.03）
+  claim_scope: basic_fact
+  why: 骨角加工在本章只有这一句，卡片「处理骨头与鹿角」即由此出。
+
+- ku: procedures/aurignacian-industry.md
+  field: 历史变化/前接
+  action: editorial
+  kind: editorial_judgment
+  why: 原文分别记 Mode 3 与 Mode 4，从未说奥瑞纳前接莫斯特；「前接」是按 Mode 序号推得的编排，属编纂。
+
+- ku: procedures/aurignacian-industry.md
+  field: 历史变化/后接
+  action: editorial
+  kind: editorial_judgment
+  why: 原文说「智人还发明了 Mode 5」，未表述奥瑞纳之后接细石器；后接关系同样是按序号推得。
+
+- ku: procedures/aurignacian-industry.md
+  field: 评价与研究/自我意识的判据
+  action: add_quote
+  span: L77
+  quote: 奥瑞纳时期工具所表现的自我意识水平暗示了智人和早期物种及亚种群的不同之处
+  claim_scope: source_claim
+  why: 「本书认为」的判断，来源直陈但不属可核硬事实。
+
+# ---------------------------------------------------------------
+# procedures/levallois-technique.md
+# ---------------------------------------------------------------
+- ku: procedures/levallois-technique.md
+  field: 名称/英文名
+  action: extend
+  via: evd-levallois-technique-001
+  why: 已有引文含「勒瓦卢瓦技术（Levallois technique）」。
+
+- ku: procedures/levallois-technique.md
+  field: 步骤/二 取片
+  action: editorial
+  kind: editorial_judgment
+  why: 本章只记「石芯像龟甲一样通体磨光」（修核），未述剥片；「取片」是按勒瓦卢瓦技术序列补的工序名。若把它当有据字段，就是拿常识冒充本章记载。
+
+- ku: procedures/levallois-technique.md
+  field: 评价与研究/设计史意义
+  action: editorial
+  kind: editorial_judgment
+  why: 「形状在剥片前已由石核修整决定」是就工序推出的设计学解读，原文未作此论。
+
+# ---------------------------------------------------------------
+# procedures/oldowan-industry.md
+# ---------------------------------------------------------------
+- ku: procedures/oldowan-industry.md
+  field: 名称/编号别名
+  action: add_quote
+  span: L40
+  quote: 奥杜韦工具另一个更具时代感的名称是“Mode 1”，从而将其与阿舍利（Acheulean）石器“Mode 2”以及奥杜韦文化后续其他文化“Modes”相区分
+  claim_scope: basic_fact
+  why: Mode 1 与 Mode 2 的区分在这一句里直陈。
+
+- ku: procedures/oldowan-industry.md
+  field: 基本信息/分布
+  action: add_quote
+  span: L40
+  quote: 奥杜韦文化在东非繁盛起来之后传播到了南非。在南亚、西南亚地区和欧洲多地也发现了这种工具。
+  claim_scope: basic_fact
+  also: [实施案例/扩散]
+  why: 分布与扩散是同一句的两面，前者记范围、后者记路径，用 claim_ids 挂两个字段。
+
+- ku: procedures/oldowan-industry.md
+  field: 基本信息/考古地位
+  action: add_quote
+  span: L40
+  quote: 考古学家认为在奥杜韦文化前很可能已经开始应用工具了，但是奥杜韦的样品是现存最早可辨识的工具。
+  claim_scope: source_claim
+  why: 「现存最早可辨识」是考古学界的判断（考古学家认为），不是可核硬事实。
+
+- ku: procedures/oldowan-industry.md
+  field: 参与角色/首批工具发现者
+  action: extend
+  via: evd-oldowan-industry-002
+  why: 已有引文含「路易斯·利基于20世纪30年代发现第一批这种类型的工具」，此前只挂了「命名来源」。
+
+- ku: procedures/oldowan-industry.md
+  field: 实施案例/命名地
+  action: extend
+  via: evd-oldowan-industry-002
+  why: 同一句含「得名于坦桑尼亚的奥杜韦峡谷」。
+
+- ku: procedures/oldowan-industry.md
+  field: 实施案例/图版
+  action: add_quote
+  span: L56
+  quote: 图1.01：玛卡龚杜雷（Melka Kunrure）出土的奥杜韦文化砍斫器，埃塞俄比亚。
+  claim_scope: basic_fact
+  why: 图注直陈出土地与器名；按契约先例第 3 条，图注属 basic_fact，span 写图号加行号。
+
+- ku: procedures/oldowan-industry.md
+  field: 评价与研究/与后续工业的关系
+  action: add_quote
+  span: L42
+  quote: 奥杜韦工具之后的新式工具属于阿舍利工具，该类工具在170万年前，也就是奥杜韦工具制造逐渐衰落的时期，开始传播到整个非洲和亚洲及欧洲的大多数地方。
+  claim_scope: basic_fact
+  why: 「之后」「衰落」两个关系词都在句中，是来源直陈的更替叙述。
+
+# ---------------------------------------------------------------
+# terms/composite-tool.md
+# ---------------------------------------------------------------
+- ku: terms/composite-tool.md
+  field: 概念辨析/与「工具」的区别
+  action: editorial
+  kind: editorial_judgment
+  why: 字段给的是一个负例（单件材料者不属此类），原文未作此对照；它是定义性的辨析，不是来源陈述。
+
+- ku: terms/composite-tool.md
+  field: 历史用法/出现阶段
+  action: extend
+  via: evd-composite-tool-001
+  why: 已有引文「矛和箭头被认为是复合式工具」即 Mode 5 阶段的用例。
+
+- ku: terms/composite-tool.md
+  field: 历史用法/延续
+  action: absent
+  kind: declared_absent
+  why: 字段内容即「本书未讨论其后演变」，属否定式记载。
+
+- ku: terms/composite-tool.md
+  field: 评价与研究/设计史意义
+  action: editorial
+  kind: editorial_judgment
+  why: 「效能取决于连接与杆件，而不只是刃口」是就捆绑句推出的设计学分析，原文只说捆绑方式。
+
+# ---------------------------------------------------------------
+# terms/three-age-system.md
+# ---------------------------------------------------------------
+- ku: terms/three-age-system.md
+  field: 释义/建立目的
+  action: extend
+  via: evd-three-age-system-002
+  why: 已有引文「托姆森的目的是找到一个……分类的体系」就是建立目的。
+
+- ku: terms/three-age-system.md
+  field: 释义/排列方法
+  action: extend
+  via: evd-three-age-system-003
+  why: 已有引文含「基于外观、材料和其他因素将相似的史前古器物联系起来」「按年代顺序排列群组」，方法全在句中。
+
+- ku: terms/three-age-system.md
+  field: 基本信息/与「文明」的关系
+  action: add_quote
+  span: L16
+  quote: 石器时代的结束在时间上大致与可称为“文明”社会的出现是一致的
+  claim_scope: source_claim
+  why: 本章的「大致一致」是作者的年代判断，非精确断代。
+
+- ku: terms/three-age-system.md
+  field: 概念辨析/与次级分期的区别
+  action: extend
+  via: evd-three-age-system-003
+  why: 已有引文含「将石器时代进一步划分为三个部分」，正是框架层与内部分期的层级差。
+
+- ku: terms/three-age-system.md
+  field: 概念辨析/与「史前史」的区别
+  action: add_quote
+  span: L14
+  quote: 然而，对 “史前史”（prehistory）和 “历史”（history）的不同理解超越了人类的进化史范畴。
+  claim_scope: source_claim
+  why: 史前史按有无文字痕迹划定这一区分，本章在 L14 交代；三时代按材料，见 L16 与 L81。
+
+- ku: terms/three-age-system.md
+  field: 概念辨析/适用范围
+  action: add_quote
+  span: L83
+  quote: 然而，应该注意到这些时期在世界各个地方 延续了数千年的时间，各个地区的社会和科技特点各不相同。
+  claim_scope: source_claim
+  why: 适用范围与地区差异的限定语，来源直陈。
+
+- ku: terms/three-age-system.md
+  field: 历史用法/传播
+  action: add_quote
+  span: L81
+  quote: 在苏格兰，考古学家丹尼尔·威尔逊(Daniel Wilson, 1816—1892年)以三时代系统为依据，在丹麦国家博物馆模仿了托姆森的古器排列方式，并于1851年发表了一本专著，在其中向以母语为英语的大众介绍了“史前”一词
+  claim_scope: basic_fact
+  why: 传播路径（丹麦→苏格兰→英语读者）与年份都在句中。
+
+- ku: terms/three-age-system.md
+  field: 历史用法/后续争议
+  action: extend
+  via: evd-three-age-system-001
+  why: 已有引文「史前史划分的争论中心是……三个时期的系统」就是卡片所说的争议表述。
+
+- ku: terms/three-age-system.md
+  field: 评价与研究/本书立场
+  action: add_quote
+  span: L32
+  quote: 因此，我们必须要小心那些认为任何文化现象都是线性演变的叙事，但我们应该意识到，在世界上的一些地方，语言、艺术和技术的进展比其他地方更为迅速。
+  claim_scope: source_claim
+  why: 支持「要求读者注意地区差异与线性演变叙事的危险」半句；「采用该框架组织全章」是编纂观察，在判读 note 注明。
+
+# ---------------------------------------------------------------
+# works/acheulean-handaxe.md
+# ---------------------------------------------------------------
+- ku: works/acheulean-handaxe.md
+  field: 题名/英文名
+  action: add_quote
+  span: L40
+  quote: 奥杜韦工具另一个更具时代感的名称是“Mode 1”，从而将其与阿舍利（Acheulean）石器“Mode 2”以及奥杜韦文化后续其他文化“Modes”相区分
+  claim_scope: basic_fact
+  why: 本章唯一给出 Acheulean 拼写的位置（L42 只有中文「阿舍利」）。
+
+- ku: works/acheulean-handaxe.md
+  field: 基本信息/材质
+  action: add_quote
+  span: L44
+  quote: 尽管可能许多手斧都是像奥杜韦工具一样由鹅卵石或圆石制成，但也有其他手斧是由天然的岩石如火石、石英等打制而成，所制成的形状也比奥杜韦时期的工具更具目的性。
+  claim_scope: basic_fact
+  also: [创作过程/取材]
+  why: 材质与取材是同一句的两面（用什么料 / 料从哪来），用 claim_ids 挂两处。
+
+- ku: works/acheulean-handaxe.md
+  field: 基本信息/同组器物
+  action: add_quote
+  span: L44
+  quote: 除了不同形状的手斧，阿舍利工具中还包括切肉刀、刮刀和再加工的鳞片刀。
+  claim_scope: basic_fact
+  why: 同组器物的完整列举就在这一句。
+
+- ku: works/acheulean-handaxe.md
+  field: 创作过程/加工
+  action: add_quote
+  span: L44
+  quote: 除了锤石，工具制造者还用骨头、鹿角和木材制作斧子。
+  claim_scope: basic_fact
+  why: 锤具材质与「用骨头、鹿角、木材」直陈。
+
+- ku: works/acheulean-handaxe.md
+  field: 创作过程/预设性
+  action: add_quote
+  span: L44
+  quote: 有一些推测认为制作者的思考过程可能使得他们能够提前预想工具使用的几个步骤，这样不仅能够将粗糙的石头外形塑造成精致的成品，也能考虑到再去创造多个工具，正如从原石上剥离大块的鳞片石后，可以把它切削成小块的鳞片石以备他用。
+  claim_scope: interpretive_claim
+  why: 原文冠以「有一些推测认为」，属具名之外的推测，不能写成硬事实。
+
+- ku: works/acheulean-handaxe.md
+  field: 评价与研究/用途
+  action: add_quote
+  span: L46
+  quote: 阿舍利工具的用途只是一种推测，但目前的观点认为它们是有多种用途，不仅能用于从树上伐取木材或者切肉，也能用于刮切兽皮。
+  claim_scope: source_claim
+  why: 「现状的观点」+「只是推测」，是学界判断而非可核事实。
+
+- ku: works/acheulean-handaxe.md
+  field: 评价与研究/择偶说
+  action: add_quote
+  span: L46
+  quote: 这种理论支持了另一种推测，即手斧可能是男性用来寻找另一半的展示品，因为大的石手斧显示了男性拥有足够的力量和技巧来传宗接代。
+  claim_scope: interpretive_claim
+  why: 原文明写「另一种推测」并给出理由链；卡片此前写「由上一条推得」是误记——原文其实直陈了这一推测，改卡不引句反而是错的。
+
+# ---------------------------------------------------------------
+# works/holmgaard-bow.md
+# ---------------------------------------------------------------
+- ku: works/holmgaard-bow.md
+  field: 评价与研究/复合性
+  action: add_quote
+  span: L79
+  quote: 一些学者认为弓和箭是第一种复合的抛射武器，尽管箭本身就被定义为一种复合工具
+  claim_scope: source_claim
+  why: 「一些学者认为」须保留归属；后半句「箭本身就被定义」是本章的定义陈述。
+
+# ---------------------------------------------------------------
+# works/jomon-pottery.md
+# ---------------------------------------------------------------
+- ku: works/jomon-pottery.md
+  field: 基本信息/材质
+  action: add_quote
+  span: L110
+  quote: 可以说绳文陶罐代表的是早期工艺而不是工具制造，因为该器皿设计生成了一种物的恒定形态，这是对黏土这一材料的成功运用。
+  claim_scope: source_claim
+  also: [评价与研究/器物性质]
+  why: 一句同时给出材质（黏土）与器物性质（早期工艺而非工具制造），按 claim_ids 挂两处。
+
+- ku: works/jomon-pottery.md
+  field: 基本信息/装饰
+  action: add_quote
+  span: L110
+  quote: 陶器主要用来做饭和贮存东西，常用装饰为绳子按压所形成的图案。
+  claim_scope: basic_fact
+  why: 绳压纹样直陈；「随技术发展器形保持直立而表现多样」在另一句，归入成形与装饰两条。
+
+- ku: works/jomon-pottery.md
+  field: 创作过程/二 成形
+  action: add_quote
+  span: L110
+  quote: 随着这项技术的发展，罐的基本形式保持着直立，但是呈现出不同的表现形式
+  claim_scope: basic_fact
+  why: 成形只记「直立基本形」这一点，原文未述具体制坯手法。
+
+- ku: works/jomon-pottery.md
+  field: 创作过程/三 装饰
+  action: add_quote
+  span: L110
+  quote: 因此我们推断这些重复的几何图形可能仅有装饰的功能，表现出了人类最早使用装饰的冲动。
+  claim_scope: interpretive_claim
+  why: 「我们推断」+「可能」，是作者的推断，不是纹样功能的定论。
+
+- ku: works/jomon-pottery.md
+  field: 版本与存世/收藏
+  action: absent
+  kind: declared_absent
+  why: 本章未记收藏机构与编号，只有图1.05 的版权署名。原卡片把版权署当收藏，是把图片版权误作藏品归属；改为「本章未记收藏」并保留版权行作为说明，才是如实记账。
+
+# ---------------------------------------------------------------
+# works/langdale-polished-axe.md
+# ---------------------------------------------------------------
+- ku: works/langdale-polished-axe.md
+  field: 题名/器类
+  action: extend
+  via: evd-langdale-polished-axe-004
+  why: 已有图注引文「绿岩斧，兰代尔派克斧头工场产品」即器类与产地。
+
+- ku: works/langdale-polished-axe.md
+  field: 创作过程/一 采石
+  action: extend
+  via: evd-langdale-polished-axe-002
+  why: 已有引文含「湖区是提取硬石来生产抛光斧头和扁斧的诸多地区之一」。
+
+- ku: works/langdale-polished-axe.md
+  field: 创作过程/二 打磨
+  action: extend
+  via: evd-langdale-polished-axe-001
+  why: 已有引文含「对玄武岩和绿岩等不适合做片刀的石头进行打磨和抛光」。
+
+- ku: works/langdale-polished-axe.md
+  field: 创作过程/三 抛光
+  action: extend
+  via: evd-langdale-polished-axe-001
+  why: 同一句含「抛光」，与打磨共用一个动作句；两者是同一工艺的两段，不复制证据行。

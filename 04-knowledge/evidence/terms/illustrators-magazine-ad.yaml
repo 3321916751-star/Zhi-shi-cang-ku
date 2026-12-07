@@ -1,0 +1,32 @@
+# 证据表 · illustrators-magazine-ad
+# 生成：scripts/build_evidence.py（evidence_id / source_id / source_span / original_quote 不要手改）
+# 手填：field =「<字段组>/<项目>」，claim_scope = 五级之一
+# 空 field 或空 claim_scope 视为未登记，check_evidence.py 报 E。
+schema_version: 1
+kind: evidence-table
+ku_id: terms/illustrators-magazine-ad.md
+ku_type: term
+doc_id: ch28-united-states
+independence_group: book_ch28-united-states
+evidence:
+- evidence_id: evd-illustrators-magazine-ad-001
+  field: 创作过程/流通
+  source_id: ch28-united-states
+  source_span: L827
+  original_quote: 无论插画师描绘了小镇居民的家居形象还是衣冠楚楚的都市人，他们在两次世界大战之间的日子里，在广告和杂志两个世界之间流通。
+  claim_scope: basic_fact
+  accessed_date: null
+- evidence_id: evd-illustrators-magazine-ad-002
+  field: 创作过程/支撑
+  source_id: ch28-united-states
+  source_span: L827
+  original_quote: 这两个世界事实上联系非常紧密，因为大部分广告会发表在流通广泛的杂志上，而广告实际上支撑了杂志出版。
+  claim_scope: basic_fact
+  accessed_date: null
+- evidence_id: evd-illustrators-magazine-ad-003
+  field: 创作过程/封面
+  source_id: ch28-united-states
+  source_span: L827
+  original_quote: 诺曼·洛克威尔（Norman Rockwell, 1894—1978）、J.C. 莱恩德克或尼萨·麦克梅恩（Neysa McMein）为《星期六晚邮报》设计的封面拓宽了艺术家的公众认知度，实际上也提升了他们在广告业中的地位。
+  claim_scope: basic_fact
+  accessed_date: null

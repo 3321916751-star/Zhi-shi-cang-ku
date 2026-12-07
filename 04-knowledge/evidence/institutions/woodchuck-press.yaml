@@ -1,0 +1,32 @@
+# 证据表 · woodchuck-press
+# 生成：scripts/build_evidence.py（evidence_id / source_id / source_span / original_quote 不要手改）
+# 手填：field =「<字段组>/<项目>」，claim_scope = 五级之一
+# 空 field 或空 claim_scope 视为未登记，check_evidence.py 报 E。
+schema_version: 1
+kind: evidence-table
+ku_id: institutions/woodchuck-press.md
+ku_type: institution
+doc_id: ch31-commonwealth
+independence_group: book_ch31-commonwealth
+evidence:
+- evidence_id: evd-woodchuck-press-001
+  field: 创作过程/创办
+  source_id: ch31-commonwealth
+  source_span: L217
+  original_quote: 1933年，梭罗创办了私人出版社——伍德摩克出版社（the Woodchuck Press），他的书成为加拿大私立出版社运动（the Canadian private press movement）的重要范例。
+  claim_scope: basic_fact
+  accessed_date: null
+- evidence_id: evd-woodchuck-press-002
+  field: 创作过程/范例
+  source_id: ch31-commonwealth
+  source_span: L217
+  original_quote: 梭罗除了在出版书籍方面的工作外，他还设计了许多展览目录册，并与《加拿大论坛》（Canadian Forum）——一份创刊于1920年的进步政治文化杂志关系密切。
+  claim_scope: basic_fact
+  accessed_date: null
+- evidence_id: evd-woodchuck-press-003
+  field: 创作过程/目录
+  source_id: ch31-commonwealth
+  source_span: L217
+  original_quote: 20世纪20年代至30年代初，梭罗曾担任该杂志的艺术总监，在这段时间里，他不仅为多期封面绘制了插图，还不断地为之提供其他艺术作品。
+  claim_scope: basic_fact
+  accessed_date: null

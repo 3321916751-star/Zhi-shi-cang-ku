@@ -1,0 +1,39 @@
+# 证据表 · herbert-hoover-efficiency
+# 生成：scripts/build_evidence.py（evidence_id / source_id / source_span / original_quote 不要手改）
+# 手填：field =「<字段组>/<项目>」，claim_scope = 五级之一
+# 空 field 或空 claim_scope 视为未登记，check_evidence.py 报 E。
+schema_version: 1
+kind: evidence-table
+ku_id: persons/herbert-hoover-efficiency.md
+ku_type: person
+doc_id: ch28-united-states
+independence_group: book_ch28-united-states
+evidence:
+- evidence_id: evd-herbert-hoover-efficiency-001
+  field: 创作过程/海外
+  source_id: ch28-united-states
+  source_span: L28
+  original_quote: 1921年至1929年期间曾担任商务部长的工 程师赫伯特·胡佛（Herbert Hoover），强烈支持美国公司无需政府许可的海外扩张。
+  claim_scope: basic_fact
+  accessed_date: null
+- evidence_id: evd-herbert-hoover-efficiency-002
+  field: 创作过程/报告
+  source_id: ch28-united-states
+  source_span: L28
+  original_quote: 在国内，他强烈推崇工业效率，在《1921年工业废物报告》的制定中起到重要作用，这份报告提出要通过标准化和简化的制造方式来减少工业废物。
+  claim_scope: basic_fact
+  accessed_date: null
+- evidence_id: evd-herbert-hoover-efficiency-003
+  field: 创作过程/部门
+  source_id: ch28-united-states
+  source_span: L28
+  original_quote: 作为商务部长，胡佛发起了一个简化操作的新部门，推动制造商和消费者之间达成协议，来削减消费商品的尺寸和规格。
+  claim_scope: basic_fact
+  accessed_date: null
+- evidence_id: evd-herbert-hoover-efficiency-004
+  field: 创作过程/部门
+  source_id: ch28-united-states
+  source_span: L28
+  original_quote: 1929年他就任总统后继续支持类似的政策。
+  claim_scope: basic_fact
+  accessed_date: null

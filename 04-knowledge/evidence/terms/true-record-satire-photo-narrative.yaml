@@ -1,0 +1,32 @@
+# 证据表 · true-record-satire-photo-narrative
+# 生成：scripts/build_evidence.py（evidence_id / source_id / source_span / original_quote 不要手改）
+# 手填：field =「<字段组>/<项目>」，claim_scope = 五级之一
+# 空 field 或空 claim_scope 视为未登记，check_evidence.py 报 E。
+schema_version: 1
+kind: evidence-table
+ku_id: terms/true-record-satire-photo-narrative.md
+ku_type: term
+doc_id: ch35-asia-china-siam
+independence_group: book_ch35-asia-china-siam
+evidence:
+- evidence_id: evd-true-record-satire-photo-narrative-001
+  field: 创作过程/漫画
+  source_id: ch35-asia-china-siam
+  source_span: L225
+  original_quote: 在民国时期，用漫画针砭时事也许是《真相画报》的首创，它为20世纪20年代后期如《上海画报》（Shanghai Sketch）这类讽刺杂志提供 了大量的漫画。
+  claim_scope: basic_fact
+  accessed_date: null
+- evidence_id: evd-true-record-satire-photo-narrative-002
+  field: 创作过程/摄影
+  source_id: ch35-asia-china-siam
+  source_span: L225
+  original_quote: 作为第一个使用照片叙事的杂志，《真相画报》革命性地创造了更为丰富的表现手法，这也对之后的画报杂志产生了巨大的影响。
+  claim_scope: basic_fact
+  accessed_date: null
+- evidence_id: evd-true-record-satire-photo-narrative-003
+  field: 创作过程/停刊
+  source_id: ch35-asia-china-siam
+  source_span: L225
+  original_quote: 对袁世凯政府的批判令杂志在一年后便被迫停刊。
+  claim_scope: basic_fact
+  accessed_date: null

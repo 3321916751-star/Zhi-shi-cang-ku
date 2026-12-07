@@ -1,0 +1,46 @@
+# 证据表 · brazil-foreign-subsidiaries
+# 生成：scripts/build_evidence.py（evidence_id / source_id / source_span / original_quote 不要手改）
+# 手填：field =「<字段组>/<项目>」，claim_scope = 五级之一
+# 空 field 或空 claim_scope 视为未登记，check_evidence.py 报 E。
+schema_version: 1
+kind: evidence-table
+ku_id: terms/brazil-foreign-subsidiaries.md
+ku_type: term
+doc_id: ch29-latin-america-caribbean
+independence_group: book_ch29-latin-america-caribbean
+evidence:
+- evidence_id: evd-brazil-foreign-subsidiaries-001
+  field: 创作过程/生产
+  source_id: ch29-latin-america-caribbean
+  source_span: L489
+  original_quote: 直到20世纪20年代和30年代，巴西的工厂才开始大量生产重型机械、运输设备和电器。
+  claim_scope: basic_fact
+  accessed_date: null
+- evidence_id: evd-brazil-foreign-subsidiaries-002
+  field: 创作过程/子公司
+  source_id: ch29-latin-america-caribbean
+  source_span: L489
+  original_quote: 这些工厂大多是外国公司的子公司，它们的产品在国外设计，在巴西制造。
+  claim_scope: basic_fact
+  accessed_date: null
+- evidence_id: evd-brazil-foreign-subsidiaries-003
+  field: 创作过程/资本
+  source_id: ch29-latin-america-caribbean
+  source_span: L489
+  original_quote: 第一次世界大战后，这些工厂主要由美国公司所有。
+  claim_scope: basic_fact
+  accessed_date: null
+- evidence_id: evd-brazil-foreign-subsidiaries-004
+  field: 创作过程/实例
+  source_id: ch29-latin-america-caribbean
+  source_span: L489
+  original_quote: 灯具是在位于里 约热内卢的通用电气公司的一家工厂里生产的，农业机械是由国际收割机公司的子公司制造，而办公设备则在邮寄名单公司（Addressograph-Multigraph）拥有的一家工厂里生产。
+  claim_scope: basic_fact
+  accessed_date: null
+- evidence_id: evd-brazil-foreign-subsidiaries-005
+  field: 创作过程/流线
+  source_id: ch29-latin-america-caribbean
+  source_span: L489
+  original_quote: 20世纪30年代，荷兰电子集团飞利浦制造了具有流线型外观的胶木（Bakelite）收音机，当时广播刚刚流行，该产品得到了广泛销售。
+  claim_scope: basic_fact
+  accessed_date: null

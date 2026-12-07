@@ -1,0 +1,25 @@
+# 证据表 · latin-america-import-substitution
+# 生成：scripts/build_evidence.py（evidence_id / source_id / source_span / original_quote 不要手改）
+# 手填：field =「<字段组>/<项目>」，claim_scope = 五级之一
+# 空 field 或空 claim_scope 视为未登记，check_evidence.py 报 E。
+schema_version: 1
+kind: evidence-table
+ku_id: terms/latin-america-import-substitution.md
+ku_type: term
+doc_id: ch29-latin-america-caribbean
+independence_group: book_ch29-latin-america-caribbean
+evidence:
+- evidence_id: evd-latin-america-import-substitution-001
+  field: 创作过程/替代
+  source_id: ch29-latin-america-caribbean
+  source_span: L12
+  original_quote: 战争切断了拉美与其欧洲供应商之间的联系，与此同时又加速了进口替代品的过程，或用本地产的商品替代进口产品。
+  claim_scope: basic_fact
+  accessed_date: null
+- evidence_id: evd-latin-america-import-substitution-002
+  field: 创作过程/国家
+  source_id: ch29-latin-america-caribbean
+  source_span: L12
+  original_quote: 到了20世纪20年代，阿根廷、巴西、智利、墨西哥以及乌拉圭等国家开始逐渐发展出活跃的工业部门。
+  claim_scope: basic_fact
+  accessed_date: null

@@ -1,0 +1,60 @@
+# 证据表 · metal-pen-box
+# 生成：scripts/build_evidence.py（evidence_id / source_id / source_span / original_quote 不要手改）
+# 手填：field =「<字段组>/<项目>」，claim_scope = 五级之一
+# 空 field 或空 claim_scope 视为未登记，check_evidence.py 报 E。
+schema_version: 1
+kind: evidence-table
+ku_id: works/metal-pen-box.md
+ku_type: work
+doc_id: ch04-medieval-islamic
+independence_group: book_ch04-medieval-islamic
+evidence:
+- evidence_id: evd-metal-pen-box-001
+  field: 基本信息/材质
+  source_id: ch04-medieval-islamic
+  source_span: L183
+  original_quote: 金属器物，主要材质是青铜或黄铜，在伊斯兰社会得到广泛使用。
+  claim_scope: basic_fact
+  accessed_date: null
+- evidence_id: evd-metal-pen-box-002
+  field: 基本信息/用途
+  source_id: ch04-medieval-islamic
+  source_span: L183
+  original_quote: 装饰精致的小盒子可作女性的化妆盒，也可以当作男性的笔盒。
+  claim_scope: source_claim
+  accessed_date: null
+- evidence_id: evd-metal-pen-box-003
+  field: 基本信息/材质
+  source_id: ch04-medieval-islamic
+  source_span: L183
+  original_quote: 精巧的装饰具有极高的价值，大多数的容器都镶嵌着由铜、银或金制成的复杂装饰线。
+  claim_scope: basic_fact
+  accessed_date: null
+- evidence_id: evd-metal-pen-box-004
+  field: 创作过程/装饰题材
+  source_id: ch04-medieval-islamic
+  source_span: L183
+  original_quote: 例如13世纪出自波斯或阿富汗的金属笔盒，其内部绘有用库法体书写的、装饰形式统一的赞颂所有者的短句。
+  claim_scope: basic_fact
+  accessed_date: null
+- evidence_id: evd-metal-pen-box-005
+  field: 创作者/署名方式
+  source_id: ch04-medieval-islamic
+  source_span: L183
+  original_quote: 艺术家沙兹（Shazi，生卒年不详）也在盒子上签名并注有日期，从而成为伊斯兰装饰艺术署名的第一人。
+  claim_scope: basic_fact
+  accessed_date: null
+- evidence_id: evd-metal-pen-box-006
+  field: 评价与研究/制度背景
+  source_id: ch04-medieval-islamic
+  source_span: L185
+  original_quote: 就像沙兹的笔盒那样，在金属器物上镶嵌铭文及纹章来赞美资助人的做法非常普遍。
+  claim_scope: source_claim
+  accessed_date: null
+- evidence_id: evd-metal-pen-box-007
+  field: 创作过程/材料来源
+  source_id: ch04-medieval-islamic
+  source_span: L185
+  original_quote: 镶嵌匠人为不同的庇护人工作，而庇护人会为其提供镶嵌所需的贵重金属。
+  claim_scope: source_claim
+  accessed_date: null

@@ -1,0 +1,32 @@
+# 证据表 · swiss-red-arrow
+# 生成：scripts/build_evidence.py（evidence_id / source_id / source_span / original_quote 不要手改）
+# 手填：field =「<字段组>/<项目>」，claim_scope = 五级之一
+# 空 field 或空 claim_scope 视为未登记，check_evidence.py 报 E。
+schema_version: 1
+kind: evidence-table
+ku_id: works/swiss-red-arrow.md
+ku_type: work
+doc_id: ch24-western-southern-europe
+independence_group: book_ch24-western-southern-europe
+evidence:
+- evidence_id: evd-swiss-red-arrow-001
+  field: 基本信息/运行
+  source_id: ch24-western-southern-europe
+  source_span: L472
+  original_quote: 其中第一列就是“红箭”（Red Arrow）火车，它是一辆1935年开始投入运行的有轨电车。
+  claim_scope: basic_fact
+  accessed_date: null
+- evidence_id: evd-swiss-red-arrow-002
+  field: 创作过程/形式
+  source_id: ch24-western-southern-europe
+  source_span: L472
+  original_quote: 此车有着改良的流线型外观，很可能借鉴了匈牙利工程师保罗·亚雷（Paul Jaray, 1899—1974）早前在瑞士做顾问工作时开发的原型流线型汽车车体。
+  claim_scope: basic_fact
+  accessed_date: null
+- evidence_id: evd-swiss-red-arrow-003
+  field: 创作过程/视野
+  source_id: ch24-western-southern-europe
+  source_span: L472
+  original_quote: 它大大的玻璃窗提供了很好的视野，尤其是对那些坐火车进山旅游的滑雪爱好者来说。
+  claim_scope: basic_fact
+  accessed_date: null

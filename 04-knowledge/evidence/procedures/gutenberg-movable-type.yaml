@@ -1,0 +1,39 @@
+# 证据表 · gutenberg-movable-type
+# 生成：scripts/build_evidence.py（evidence_id / source_id / source_span / original_quote 不要手改）
+# 手填：field =「<字段组>/<项目>」，claim_scope = 五级之一
+# 空 field 或空 claim_scope 视为未登记，check_evidence.py 报 E。
+schema_version: 1
+kind: evidence-table
+ku_id: procedures/gutenberg-movable-type.md
+ku_type: procedure
+doc_id: ch06-renaissance-ottoman
+independence_group: book_ch06-renaissance-ottoman
+evidence:
+- evidence_id: evd-gutenberg-movable-type-001
+  field: 基本信息/发明者
+  source_id: ch06-renaissance-ottoman
+  source_span: L173
+  original_quote: 虽然活字印刷术起源于大约1045年的中国，而德国美因茨（Mainz）的约翰·古腾堡（Johann Gutenberg, 1398—1468年）在15世纪中期设计出了一种类似的、利用浮刻字母版进行印刷的方法。
+  claim_scope: basic_fact
+  accessed_date: null
+- evidence_id: evd-gutenberg-movable-type-002
+  field: 创作过程/原理
+  source_id: ch06-renaissance-ottoman
+  source_span: L173
+  original_quote: 正如中国的活字印刷术由雕版印刷术改进而来，古腾堡也是受到了欧洲早期雕版印刷的影响。
+  claim_scope: source_claim
+  accessed_date: null
+- evidence_id: evd-gutenberg-movable-type-003
+  field: 创作过程/墨水
+  source_id: ch06-renaissance-ottoman
+  source_span: L185
+  original_quote: 为了取代木刻雕版印刷工使用的稀薄水性墨水，古腾堡发明了一种利用亚麻籽油和灯烟制作的浓墨水，并应用到了印刷机上。
+  claim_scope: basic_fact
+  accessed_date: null
+- evidence_id: evd-gutenberg-movable-type-004
+  field: 创作过程/印刷机
+  source_id: ch06-renaissance-ottoman
+  source_span: L185
+  original_quote: 这种印刷机包含了一个由大型螺杆控制上升下降的金属板，它源自于早期制作葡萄酒、奶酪等所用的挤压装置。
+  claim_scope: source_claim
+  accessed_date: null

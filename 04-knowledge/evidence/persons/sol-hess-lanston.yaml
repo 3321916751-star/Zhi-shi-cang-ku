@@ -1,0 +1,39 @@
+# 证据表 · sol-hess-lanston
+# 生成：scripts/build_evidence.py（evidence_id / source_id / source_span / original_quote 不要手改）
+# 手填：field =「<字段组>/<项目>」，claim_scope = 五级之一
+# 空 field 或空 claim_scope 视为未登记，check_evidence.py 报 E。
+schema_version: 1
+kind: evidence-table
+ku_id: persons/sol-hess-lanston.md
+ku_type: person
+doc_id: ch28-united-states
+independence_group: book_ch28-united-states
+evidence:
+- evidence_id: evd-sol-hess-lanston-001
+  field: 基本信息/身份
+  source_id: ch28-united-states
+  source_span: L1043
+  original_quote: 高迪接任1902年加入这家公司的索尔·赫斯（Sol Hess, 1886—1953）担任兰斯顿的美术总监。
+  claim_scope: basic_fact
+  accessed_date: null
+- evidence_id: evd-sol-hess-lanston-002
+  field: 创作过程/工作
+  source_id: ch28-united-states
+  source_span: L1043
+  original_quote: 赫斯的工作既包括从活字铸字厂选择字体用于整行铸排机，也包括设计新字体。
+  claim_scope: basic_fact
+  accessed_date: null
+- evidence_id: evd-sol-hess-lanston-003
+  field: 创作过程/风格
+  source_id: ch28-united-states
+  source_span: L1043
+  original_quote: 就像莫里斯·富勒·本顿在ATF所做的工作，赫斯能设计从传统到现代的不同风格的字体。
+  claim_scope: basic_fact
+  accessed_date: null
+- evidence_id: evd-sol-hess-lanston-004
+  field: 创作过程/邮报
+  source_id: ch28-united-states
+  source_span: L1043
+  original_quote: 1939年，他重新设计了《星期六晚邮报》的版面，在当时的邮报字体中增加了两种——“邮报”粗斜体（Post Stout Italic）和“邮报”黑斜体（Post Black Italic）。
+  claim_scope: basic_fact
+  accessed_date: null

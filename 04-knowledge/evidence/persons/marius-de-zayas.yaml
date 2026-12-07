@@ -1,0 +1,32 @@
+# 证据表 · marius-de-zayas
+# 生成：scripts/build_evidence.py（evidence_id / source_id / source_span / original_quote 不要手改）
+# 手填：field =「<字段组>/<项目>」，claim_scope = 五级之一
+# 空 field 或空 claim_scope 视为未登记，check_evidence.py 报 E。
+schema_version: 1
+kind: evidence-table
+ku_id: persons/marius-de-zayas.md
+ku_type: person
+doc_id: ch18-avant-garde
+independence_group: book_ch18-avant-garde
+evidence:
+- evidence_id: evd-marius-de-zayas-001
+  field: 基本信息/身份
+  source_id: ch18-avant-garde
+  source_span: L613
+  original_quote: 与斯蒂格利茨合作的是墨西哥艺术家马里乌斯·代·萨亚斯（Marius de Zayas, 1880—1961年），及出生在巴黎的法国和西班牙混血弗朗西斯·皮比亚（Francis Picabia, 1879—1953年）。
+  claim_scope: basic_fact
+  accessed_date: null
+- evidence_id: evd-marius-de-zayas-002
+  field: 创作过程/贡献
+  source_id: ch18-avant-garde
+  source_span: L613
+  original_quote: 代·萨亚斯是阿波利奈尔的朋友，他第一个将新视觉诗歌介 绍到美国。
+  claim_scope: basic_fact
+  accessed_date: null
+- evidence_id: evd-marius-de-zayas-003
+  field: 创作过程/合作
+  source_id: ch18-avant-garde
+  source_span: L613
+  original_quote: 在《291》中，他曾与诗人阿格奈什·埃恩斯特·迈尔（Agnes Ernst Meyer, 1887—1970年）合作了一首“同时诗”，这首诗以迈尔的自由文本为基础。
+  claim_scope: basic_fact
+  accessed_date: null

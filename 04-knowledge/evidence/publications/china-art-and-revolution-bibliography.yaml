@@ -1,0 +1,26 @@
+# 证据表 · china-art-and-revolution-bibliography
+# 生成：scripts/build_evidence.py（evidence_id / source_id / source_span / original_quote 不要手改）
+# 手填：field =「<字段组>/<项目>」，claim_scope = 五级之一
+# 空 field 或空 claim_scope 视为未登记，check_evidence.py 报 E。
+schema_version: 1
+kind: evidence-table
+ku_id: publications/china-art-and-revolution-bibliography.md
+ku_type: publication
+doc_id: ch35-asia-china-siam
+independence_group: book_ch35-asia-china-siam
+evidence:
+- evidence_id: evd-china-art-and-revolution-bibliography-001
+  field: 创作过程/辞典
+  source_id: ch35-asia-china-siam
+  source_span: L382
+  original_quote: '苏立文（Michael Sullivan）的《20世纪中国艺术与艺术家》（Art and Artists of Twentieth-Century China）及他的《现代中国艺术家：传记辞典》（Modern Chinese Artists: A Biographical Dictionary）都提供了有关民国时期平面设计和设计师的重要信息。'
+  claim_scope: basic_fact
+  accessed_date: null
+- evidence_id: evd-china-art-and-revolution-bibliography-002
+  field: 创作过程/革命
+  source_id: ch35-asia-china-siam
+  source_span: L382
+  original_quote: '关于革命出版物的资料可见于拉尔夫·克罗泽（Ralph Crozier）的《现代中国的艺术与革命：岭南学校的绘画，1906—1951》[Art and Revolution in Modern China: The Lingnan (Cantonese) School of Painting, 1906—1951]，此外，何莫邪（Christoph Harbsmeier）的《漫画家丰子恺：佛教面孔下的社会现实主义》（The
+    Cartoonist Feng Zikai: Social Realism with a Buddhist Face）描绘了革命运动中的一位漫画大家。'
+  claim_scope: basic_fact
+  accessed_date: null

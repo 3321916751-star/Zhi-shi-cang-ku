@@ -1,0 +1,32 @@
+# 证据表 · lettre-ocean
+# 生成：scripts/build_evidence.py（evidence_id / source_id / source_span / original_quote 不要手改）
+# 手填：field =「<字段组>/<项目>」，claim_scope = 五级之一
+# 空 field 或空 claim_scope 视为未登记，check_evidence.py 报 E。
+schema_version: 1
+kind: evidence-table
+ku_id: publications/lettre-ocean.md
+ku_type: publication
+doc_id: ch18-avant-garde
+independence_group: book_ch18-avant-garde
+evidence:
+- evidence_id: evd-lettre-ocean-001
+  field: 基本信息/年份
+  source_id: ch18-avant-garde
+  source_span: L111
+  original_quote: 虽然纪尧姆·阿波利奈尔的多数视觉诗呈现的图案都容易辨认，但他其中一篇写自1914年名为“文字海洋”（Lettre-Océan）的诗，文本布局十分复杂，以不同的方式表达诗歌的深意。
+  claim_scope: basic_fact
+  accessed_date: null
+- evidence_id: evd-lettre-ocean-002
+  field: 创作过程/主题
+  source_id: ch18-avant-garde
+  source_span: L111
+  original_quote: 这一主题是关于在巴黎的阿波利奈尔和他在墨西哥的弟弟艾伯特间跨大西洋的互访。
+  claim_scope: basic_fact
+  accessed_date: null
+- evidence_id: evd-lettre-ocean-003
+  field: 创作过程/版面
+  source_id: ch18-avant-garde
+  source_span: L111
+  original_quote: 正如约翰纳·德拉克（Johanna Drucker）所说，这首诗是一种拼贴画，语言的片段部分是视觉上的排列，而不是以一种预先规定好的顺序出现。
+  claim_scope: basic_fact
+  accessed_date: null

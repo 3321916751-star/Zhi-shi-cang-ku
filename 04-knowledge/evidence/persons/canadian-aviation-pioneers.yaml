@@ -1,0 +1,25 @@
+# 证据表 · canadian-aviation-pioneers
+# 生成：scripts/build_evidence.py（evidence_id / source_id / source_span / original_quote 不要手改）
+# 手填：field =「<字段组>/<项目>」，claim_scope = 五级之一
+# 空 field 或空 claim_scope 视为未登记，check_evidence.py 报 E。
+schema_version: 1
+kind: evidence-table
+ku_id: persons/canadian-aviation-pioneers.md
+ku_type: person
+doc_id: ch31-commonwealth
+independence_group: book_ch31-commonwealth
+evidence:
+- evidence_id: evd-canadian-aviation-pioneers-001
+  field: 创作过程/先驱
+  source_id: ch31-commonwealth
+  source_span: L151
+  original_quote: 加拿大飞机行业的两位先驱是华莱士·鲁珀特·特恩布尔（Wallace Rupert Turnbull, 1870—1954），一名于美国就读机械工程的加拿大人；亚历山大·格雷厄姆·贝尔（Alexander Graham Bell, 1847—1922），美国电话发明家，他曾在布雷顿角岛（Cape Breton Island）设立了一个研究实验室，来研究载人战斗机。
+  claim_scope: basic_fact
+  accessed_date: null
+- evidence_id: evd-canadian-aviation-pioneers-002
+  field: 创作过程/对比
+  source_id: ch31-commonwealth
+  source_span: L151
+  original_quote: 特恩布尔是一名孤独的发明家，而贝尔则聚集了一组可以进行航空知识互补的专家，并称之为空中实验协会（Aerial Experiment Association，简称 AEA）。
+  claim_scope: basic_fact
+  accessed_date: null

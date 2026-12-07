@@ -1,0 +1,39 @@
+# 证据表 · miguel-covarrubias-ny
+# 生成：scripts/build_evidence.py（evidence_id / source_id / source_span / original_quote 不要手改）
+# 手填：field =「<字段组>/<项目>」，claim_scope = 五级之一
+# 空 field 或空 claim_scope 视为未登记，check_evidence.py 报 E。
+schema_version: 1
+kind: evidence-table
+ku_id: persons/miguel-covarrubias-ny.md
+ku_type: person
+doc_id: ch29-latin-america-caribbean
+independence_group: book_ch29-latin-america-caribbean
+evidence:
+- evidence_id: evd-miguel-covarrubias-ny-001
+  field: 基本信息/身份
+  source_id: ch29-latin-america-caribbean
+  source_span: L282
+  original_quote: 另一位杰出的讽刺漫画家和插画家是米格尔·科瓦鲁比亚斯（Miguel Covarrubias, 1904—1957），不同寻常的是，他并非在墨西哥，而是在纽约逐渐树立起自己的声誉。
+  claim_scope: basic_fact
+  accessed_date: null
+- evidence_id: evd-miguel-covarrubias-ny-002
+  field: 创作过程/纽约
+  source_id: ch29-latin-america-caribbean
+  source_span: L282
+  original_quote: 在纽约，他成为了一位服务于《名利场》和《纽约客》，声名卓著的插画家和讽刺漫画家。
+  claim_scope: basic_fact
+  accessed_date: null
+- evidence_id: evd-miguel-covarrubias-ny-003
+  field: 创作过程/亚洲
+  source_id: ch29-latin-america-caribbean
+  source_span: L282
+  original_quote: 1930年年初，他曾前往亚洲旅行，结果是完成了一本由他自己自作自画的著作《巴厘岛》（Island of Bali）。
+  claim_scope: basic_fact
+  accessed_date: null
+- evidence_id: evd-miguel-covarrubias-ny-004
+  field: 创作过程/归墨
+  source_id: ch29-latin-america-caribbean
+  source_span: L282
+  original_quote: 20世纪40年代初，回到墨西哥后，科瓦鲁比亚斯开始在国立艺术学院里教授人类学，并成为了舞蹈系的负责人。
+  claim_scope: basic_fact
+  accessed_date: null

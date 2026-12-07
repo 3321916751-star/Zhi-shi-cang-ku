@@ -1,0 +1,39 @@
+# 证据表 · cymric-tudric-series
+# 生成：scripts/build_evidence.py（evidence_id / source_id / source_span / original_quote 不要手改）
+# 手填：field =「<字段组>/<项目>」，claim_scope = 五级之一
+# 空 field 或空 claim_scope 视为未登记，check_evidence.py 报 E。
+schema_version: 1
+kind: evidence-table
+ku_id: works/cymric-tudric-series.md
+ku_type: work
+doc_id: ch10-arts-crafts
+independence_group: book_ch10-arts-crafts
+evidence:
+- evidence_id: evd-cymric-tudric-series-001
+  field: 基本信息/产品
+  source_id: ch10-arts-crafts
+  source_span: L276
+  original_quote: “Cymric”和“Tudric”系列产品，包括茶具、葡萄酒壶、烛台、镜框、墨水池、饼干盒以及首饰，这些产品具有同时期凯尔特复兴风格的文化真实性但又与该风格没有关系。
+  claim_scope: basic_fact
+  accessed_date: null
+- evidence_id: evd-cymric-tudric-series-002
+  field: 创作过程/Cymric
+  source_id: ch10-arts-crafts
+  source_span: L276
+  original_quote: 最初的金银Cymric系列产品是手工制造的，而Tudric白镴器物所瞄准的是一个更便宜的市场，是由机器生产的（图10.10）。
+  claim_scope: basic_fact
+  accessed_date: null
+- evidence_id: evd-cymric-tudric-series-003
+  field: 评价与研究/定位
+  source_id: ch10-arts-crafts
+  source_span: L276
+  original_quote: 作品上的凯尔特图画被作为营销手段。
+  claim_scope: source_claim
+  accessed_date: null
+- evidence_id: evd-cymric-tudric-series-004
+  field: 创作过程/推动者
+  source_id: ch10-arts-crafts
+  source_span: L276
+  original_quote: 推动凯尔特系列产品的背后动力是来自马恩岛(Isle of Man)的阿奇博·克诺斯(Archibald Knox, 1864—1933年)，那里受爱尔兰影响很大，在来到伦敦为利伯提工作之前，他在那里获得了关于凯尔特装饰的专业知识。
+  claim_scope: basic_fact
+  accessed_date: null

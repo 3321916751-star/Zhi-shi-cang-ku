@@ -1,0 +1,46 @@
+# 证据表 · ukiyo-e
+# 生成：scripts/build_evidence.py（evidence_id / source_id / source_span / original_quote 不要手改）
+# 手填：field =「<字段组>/<项目>」，claim_scope = 五级之一
+# 空 field 或空 claim_scope 视为未登记，check_evidence.py 报 E。
+schema_version: 1
+kind: evidence-table
+ku_id: terms/ukiyo-e.md
+ku_type: term
+doc_id: ch15-other-industrialization
+independence_group: book_ch15-other-industrialization
+evidence:
+- evidence_id: evd-ukiyo-e-001
+  field: 题名/中文名
+  source_id: ch15-other-industrialization
+  source_span: L318
+  original_quote: 在江户时代，木版画是记录日常生活的主要视觉手段。
+  claim_scope: basic_fact
+  accessed_date: null
+- evidence_id: evd-ukiyo-e-002
+  field: 基本信息/题材
+  source_id: ch15-other-industrialization
+  source_span: L318
+  original_quote: 画家们描绘着那个时代的艺伎、演员和山川风貌，这些人包括：铃木春信（Suzuki Harunobu，约1725—1770年）、安藤广重（Utagawa Hiroshige, 1797—1858年）、喜多川歌麿（Kitagawa Utamaro，约1753—1806年）以及葛饰北斋（Katsushika Hokusai, 1760—1849年）。
+  claim_scope: basic_fact
+  accessed_date: null
+- evidence_id: evd-ukiyo-e-003
+  field: 创作过程/分工
+  source_id: ch15-other-industrialization
+  source_span: L318
+  original_quote: 通常，画家们制作画稿，刻工们会将其转至木板之上，而后印刷工们会做出色彩丰富的版画。
+  claim_scope: basic_fact
+  accessed_date: null
+- evidence_id: evd-ukiyo-e-004
+  field: 创作过程/特性
+  source_id: ch15-other-industrialization
+  source_span: L318
+  original_quote: 这种风格后来对西方艺术家产生了很大的影响，它有几种特性：非对称构图，主体形象周围有充足的留白，坚实的黑色轮廓线勾勒形体，不同的木版印出的平面化色彩结合在画面之上。
+  claim_scope: basic_fact
+  accessed_date: null
+- evidence_id: evd-ukiyo-e-005
+  field: 创作过程/西传
+  source_id: ch15-other-industrialization
+  source_span: L320
+  original_quote: 日本在19世纪50年代开始进行海外贸易，此后，西方世界逐渐熟悉了江户时代的浮世绘，这种版画留存了富有生机的前工业时代的生活，里面有充满诱惑的艺伎和活灵活现的演员。
+  claim_scope: basic_fact
+  accessed_date: null

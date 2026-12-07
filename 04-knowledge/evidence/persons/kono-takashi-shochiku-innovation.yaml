@@ -1,0 +1,32 @@
+# 证据表 · kono-takashi-shochiku-innovation
+# 生成：scripts/build_evidence.py（evidence_id / source_id / source_span / original_quote 不要手改）
+# 手填：field =「<字段组>/<项目>」，claim_scope = 五级之一
+# 空 field 或空 claim_scope 视为未登记，check_evidence.py 报 E。
+schema_version: 1
+kind: evidence-table
+ku_id: persons/kono-takashi-shochiku-innovation.md
+ku_type: person
+doc_id: ch36-asia-japan
+independence_group: book_ch36-asia-japan
+evidence:
+- evidence_id: evd-kono-takashi-shochiku-innovation-001
+  field: 创作过程/聘任
+  source_id: ch36-asia-japan
+  source_span: L338
+  original_quote: 1929年，松竹株式会社聘用东京艺术学校毕业生河野贵至（Kono Takashi, 1906—1999）担任创意部部长，包括设计戏剧集、舞蹈表演、电影和广告创造、LM海报。
+  claim_scope: basic_fact
+  accessed_date: null
+- evidence_id: evd-kono-takashi-shochiku-innovation-002
+  field: 创作过程/革新
+  source_id: ch36-asia-japan
+  source_span: L338
+  original_quote: 河野贵至为松竹株式会社设计的海报革新了LM的海报媒介，主要特色为插画图和紧凑杂乱的字体。
+  claim_scope: basic_fact
+  accessed_date: null
+- evidence_id: evd-kono-takashi-shochiku-innovation-003
+  field: 创作过程/影响
+  source_id: ch36-asia-japan
+  source_span: L338
+  original_quote: 事实上，河野贵至对战后的设计师如横尾忠则和田中一光产生了重要影响。
+  claim_scope: basic_fact
+  accessed_date: null

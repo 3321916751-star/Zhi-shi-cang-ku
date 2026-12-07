@@ -1,0 +1,32 @@
+# 证据表 · taiwan-modern-marketing-media
+# 生成：scripts/build_evidence.py（evidence_id / source_id / source_span / original_quote 不要手改）
+# 手填：field =「<字段组>/<项目>」，claim_scope = 五级之一
+# 空 field 或空 claim_scope 视为未登记，check_evidence.py 报 E。
+schema_version: 1
+kind: evidence-table
+ku_id: terms/taiwan-modern-marketing-media.md
+ku_type: term
+doc_id: ch36-asia-japan
+independence_group: book_ch36-asia-japan
+evidence:
+- evidence_id: evd-taiwan-modern-marketing-media-001
+  field: 创作过程/推广
+  source_id: ch36-asia-japan
+  source_span: L496
+  original_quote: 殖民统治时期，日本企业开始使用现代化的市场推广方法来拍广告，设计产品包装，构思零售途径以及橱窗布置。
+  claim_scope: basic_fact
+  accessed_date: null
+- evidence_id: evd-taiwan-modern-marketing-media-002
+  field: 创作过程/媒介
+  source_id: ch36-asia-japan
+  source_span: L496
+  original_quote: 在推广技艺的同时，报纸、杂志、书籍和海报等也在那个时代流行起来。
+  claim_scope: basic_fact
+  accessed_date: null
+- evidence_id: evd-taiwan-modern-marketing-media-003
+  field: 创作过程/广告
+  source_id: ch36-asia-japan
+  source_span: L496
+  original_quote: 同日本和中国大陆一样，受到西方平面设计风格影响的台湾当地杂志中也开始插入广告元素。
+  claim_scope: basic_fact
+  accessed_date: null

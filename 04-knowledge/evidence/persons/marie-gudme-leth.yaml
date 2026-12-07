@@ -1,0 +1,32 @@
+# 证据表 · marie-gudme-leth
+# 生成：scripts/build_evidence.py（evidence_id / source_id / source_span / original_quote 不要手改）
+# 手填：field =「<字段组>/<项目>」，claim_scope = 五级之一
+# 空 field 或空 claim_scope 视为未登记，check_evidence.py 报 E。
+schema_version: 1
+kind: evidence-table
+ku_id: persons/marie-gudme-leth.md
+ku_type: person
+doc_id: ch26-scandinavia
+independence_group: book_ch26-scandinavia
+evidence:
+- evidence_id: evd-marie-gudme-leth-001
+  field: 基本信息/身份
+  source_id: ch26-scandinavia
+  source_span: L182
+  original_quote: 部分原因是德绍承诺出售自己的网织物，面料设计师玛丽·古德梅·莱斯（Marie Gudme Leth, 1910—1997）成立了自己的纺织品车间——丹麦花布印刷厂（Dansk Kattuntrykkeri）。
+  claim_scope: basic_fact
+  accessed_date: null
+- evidence_id: evd-marie-gudme-leth-002
+  field: 创作过程/风格
+  source_id: ch26-scandinavia
+  source_span: L182
+  original_quote: 莱斯的布料以绘制民俗风格而不是抽象的图案著称。
+  claim_scope: basic_fact
+  accessed_date: null
+- evidence_id: evd-marie-gudme-leth-003
+  field: 创作过程/题材
+  source_id: ch26-scandinavia
+  source_span: L182
+  original_quote: 她1935年和1935年I、II期布料图案上不但绘制农村住宅和风车，同时也绘制了工厂以显示工业化的发展。
+  claim_scope: basic_fact
+  accessed_date: null

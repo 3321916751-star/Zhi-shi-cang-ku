@@ -1,0 +1,32 @@
+# 证据表 · kastanakis-spachis
+# 生成：scripts/build_evidence.py（evidence_id / source_id / source_span / original_quote 不要手改）
+# 手填：field =「<字段组>/<项目>」，claim_scope = 五级之一
+# 空 field 或空 claim_scope 视为未登记，check_evidence.py 报 E。
+schema_version: 1
+kind: evidence-table
+ku_id: institutions/kastanakis-spachis.md
+ku_type: institution
+doc_id: ch24-western-southern-europe
+independence_group: book_ch24-western-southern-europe
+evidence:
+- evidence_id: evd-kastanakis-spachis-001
+  field: 基本信息/性质
+  source_id: ch24-western-southern-europe
+  source_span: L867
+  original_quote: 卡赞扎基斯-斯波拉凯斯（Kastanakis-Spachis）是希腊最早的广告和商业艺术工作室之一，其主要成员有尼可斯·卡赞扎基斯（Nikos Kastanakis，生卒不详）和A.斯波拉凯斯（A. Spachis，生卒不详）。
+  claim_scope: basic_fact
+  accessed_date: null
+- evidence_id: evd-kastanakis-spachis-002
+  field: 创作过程/客户
+  source_id: ch24-western-southern-europe
+  source_span: L867
+  original_quote: 该工作室的客户包括“帕帕斯查特斯”（Papastratos）烟草公司，并为这家公司以不同的现代风格设计了第一批海报（图24.33）。
+  claim_scope: basic_fact
+  accessed_date: null
+- evidence_id: evd-kastanakis-spachis-003
+  field: 创作过程/风格
+  source_id: ch24-western-southern-europe
+  source_span: L867
+  original_quote: 与其他广告公司的作品相比，卡赞扎基斯-斯波拉凯斯工作室的设计最接近对图像片段和排版布局进行试验的现代法国海报风格，以及只在广告对象大图添加公司名称而无文案线的德国海报。
+  claim_scope: basic_fact
+  accessed_date: null

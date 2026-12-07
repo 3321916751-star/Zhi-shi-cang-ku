@@ -1,0 +1,32 @@
+# 证据表 · antykwa-poltawskiego
+# 生成：scripts/build_evidence.py（evidence_id / source_id / source_span / original_quote 不要手改）
+# 手填：field =「<字段组>/<项目>」，claim_scope = 五级之一
+# 空 field 或空 claim_scope 视为未登记，check_evidence.py 报 E。
+schema_version: 1
+kind: evidence-table
+ku_id: works/antykwa-poltawskiego.md
+ku_type: work
+doc_id: ch25-central-eastern-europe
+independence_group: book_ch25-central-eastern-europe
+evidence:
+- evidence_id: evd-antykwa-poltawskiego-001
+  field: 基本信息/设计者
+  source_id: ch25-central-eastern-europe
+  source_span: L411
+  original_quote: 在印刷类型设计方面进步较小，只有阿达姆·耶瑟·博达夫斯基（Adam Jerzy Półtawski, 1881—1952）在1928年设计的博达夫斯基古字体（Antykwa Półtawskiego），同时他也设计了波兰独立后的第一张钞票。
+  claim_scope: basic_fact
+  accessed_date: null
+- evidence_id: evd-antykwa-poltawskiego-002
+  field: 评价与研究/定位
+  source_id: ch25-central-eastern-europe
+  source_span: L411
+  original_quote: 虽然有些人认为，华沙铸造厂在1931年最初投产的博达夫斯基古字体有助于波兰书籍设计中现代风格的形成，但另一些人则认为某些字母，特别是斜体字并没有设计好。
+  claim_scope: basic_fact
+  accessed_date: null
+- evidence_id: evd-antykwa-poltawskiego-003
+  field: 创作过程/后续
+  source_id: ch25-central-eastern-europe
+  source_span: L411
+  original_quote: 然而，第二次世界大战后，波兰国家型铸造厂重新铸造和修改了博达夫斯基古字体，它后来成为波兰一段时间内最受欢迎的字体。
+  claim_scope: basic_fact
+  accessed_date: null

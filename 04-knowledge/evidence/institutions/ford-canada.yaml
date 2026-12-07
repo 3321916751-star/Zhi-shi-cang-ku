@@ -1,0 +1,53 @@
+# 证据表 · ford-canada
+# 生成：scripts/build_evidence.py（evidence_id / source_id / source_span / original_quote 不要手改）
+# 手填：field =「<字段组>/<项目>」，claim_scope = 五级之一
+# 空 field 或空 claim_scope 视为未登记，check_evidence.py 报 E。
+schema_version: 1
+kind: evidence-table
+ku_id: institutions/ford-canada.md
+ku_type: institution
+doc_id: ch31-commonwealth
+independence_group: book_ch31-commonwealth
+evidence:
+- evidence_id: evd-ford-canada-001
+  field: 创作过程/成立
+  source_id: ch31-commonwealth
+  source_span: L138
+  original_quote: 在加拿大成立的第一家美国汽车公司是1904年的加拿大福特公司。
+  claim_scope: basic_fact
+  accessed_date: null
+- evidence_id: evd-ford-canada-002
+  field: 创作过程/产量
+  source_id: ch31-commonwealth
+  source_span: L138
+  original_quote: 当年，新公司生产了117辆C型车。
+  claim_scope: basic_fact
+  accessed_date: null
+- evidence_id: evd-ford-canada-003
+  field: 创作过程/车型
+  source_id: ch31-commonwealth
+  source_span: L138
+  original_quote: 1907年，福特制造了四款不同的汽车：B型、C型、R型和S型。
+  claim_scope: basic_fact
+  accessed_date: null
+- evidence_id: evd-ford-canada-004
+  field: 创作过程/T型
+  source_id: ch31-commonwealth
+  source_span: L138
+  original_quote: 而到1908年，T型车取而代之，并因使用了部分加拿大原件而与美国设计有一些差异。
+  claim_scope: basic_fact
+  accessed_date: null
+- evidence_id: evd-ford-canada-005
+  field: 创作过程/复制
+  source_id: ch31-commonwealth
+  source_span: L138
+  original_quote: 在二战前几十年里，福特生产了许多复制美国福特的加拿大车型，不过比美国的产量要低很多。
+  claim_scope: basic_fact
+  accessed_date: null
+- evidence_id: evd-ford-canada-006
+  field: 创作过程/差异
+  source_id: ch31-commonwealth
+  source_span: L138
+  original_quote: 两者之间也存在不少差异，例如，加拿大福特的无蓬座椅的样式要更加多样化，而且加拿大福特还于1936年生产了至尊豪华（Special Deluxe）轿车。
+  claim_scope: basic_fact
+  accessed_date: null

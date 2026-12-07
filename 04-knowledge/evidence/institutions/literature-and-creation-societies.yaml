@@ -1,0 +1,32 @@
+# 证据表 · literature-and-creation-societies
+# 生成：scripts/build_evidence.py（evidence_id / source_id / source_span / original_quote 不要手改）
+# 手填：field =「<字段组>/<项目>」，claim_scope = 五级之一
+# 空 field 或空 claim_scope 视为未登记，check_evidence.py 报 E。
+schema_version: 1
+kind: evidence-table
+ku_id: institutions/literature-and-creation-societies.md
+ku_type: institution
+doc_id: ch35-asia-china-siam
+independence_group: book_ch35-asia-china-siam
+evidence:
+- evidence_id: evd-literature-and-creation-societies-001
+  field: 创作过程/成立
+  source_id: ch35-asia-china-siam
+  source_span: L260
+  original_quote: 最初，大量新作家都加入了一个团体以推进他们的想法，其中两个最具影响力的团体是1920年成立的“文学社”与次年成立的“创造社”。
+  claim_scope: basic_fact
+  accessed_date: null
+- evidence_id: evd-literature-and-creation-societies-002
+  field: 创作过程/编辑
+  source_id: ch35-asia-china-siam
+  source_span: L260
+  original_quote: 1921年，文学社参与了商务印书馆出版物《短篇小说杂志》（Short Story Magazine）的编辑工作，文学家夏志清（C. T. Hsia）指出，直到20世纪30年代初，这本杂志都是中国现代文学主要的发展平台。
+  claim_scope: basic_fact
+  accessed_date: null
+- evidence_id: evd-literature-and-creation-societies-003
+  field: 创作过程/封面
+  source_id: ch35-asia-china-siam
+  source_span: L260
+  original_quote: 如同竞争对手创造社的《创造月刊》（Creation Monthly）一样，《短篇小说杂志》的封面采用了醒目的图形。
+  claim_scope: basic_fact
+  accessed_date: null

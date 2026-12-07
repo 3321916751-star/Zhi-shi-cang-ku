@@ -1,0 +1,46 @@
+# 证据表 · knud-engelhardt
+# 生成：scripts/build_evidence.py（evidence_id / source_id / source_span / original_quote 不要手改）
+# 手填：field =「<字段组>/<项目>」，claim_scope = 五级之一
+# 空 field 或空 claim_scope 视为未登记，check_evidence.py 报 E。
+schema_version: 1
+kind: evidence-table
+ku_id: persons/knud-engelhardt.md
+ku_type: person
+doc_id: ch26-scandinavia
+independence_group: book_ch26-scandinavia
+evidence:
+- evidence_id: evd-knud-engelhardt-001
+  field: 基本信息/身份
+  source_id: ch26-scandinavia
+  source_span: L350
+  original_quote: 克鲁德·V.因格哈特（Knud V. Engelhardt, 1882—1931）有时被认为是丹麦的第一个专业设计师。
+  claim_scope: basic_fact
+  accessed_date: null
+- evidence_id: evd-knud-engelhardt-002
+  field: 创作过程/设计项目
+  source_id: ch26-scandinavia
+  source_span: L350
+  original_quote: 在1910年他与布·隆丁（Ib Lunding, 1895—1983）合作为哥本哈根电车公司设计的一个早期项目中，将目的地标志和手册与电车车厢及其内部“硬”设计相结合。
+  claim_scope: basic_fact
+  accessed_date: null
+- evidence_id: evd-knud-engelhardt-003
+  field: 创作过程/设计项目
+  source_id: ch26-scandinavia
+  source_span: L350
+  original_quote: 一年前，因格哈特表示有兴趣在哥本哈根电话簿的新设计中将装饰性和使用性结合起 来，其封面上镀金字母致敬了维也纳分裂艺术家Alfred Roller的高度风格化形式。
+  claim_scope: basic_fact
+  accessed_date: null
+- evidence_id: evd-knud-engelhardt-004
+  field: 创作过程/方法
+  source_id: ch26-scandinavia
+  source_span: L350
+  original_quote: 然而，在目录中他使用简单粗体字母、适当比例和标准间距的组合创造出了清晰的信息层次，以达到合理组织信息的目的。
+  claim_scope: basic_fact
+  accessed_date: null
+- evidence_id: evd-knud-engelhardt-005
+  field: 创作过程/作品
+  source_id: ch26-scandinavia
+  source_span: L350
+  original_quote: 他的实用印刷体字母在他为哥本哈根北部小城根措夫特设计的道路标志上体现得淋漓尽致。
+  claim_scope: basic_fact
+  accessed_date: null

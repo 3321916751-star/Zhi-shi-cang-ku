@@ -1,0 +1,39 @@
+# 证据表 · al-kashkul
+# 生成：scripts/build_evidence.py（evidence_id / source_id / source_span / original_quote 不要手改）
+# 手填：field =「<字段组>/<项目>」，claim_scope = 五级之一
+# 空 field 或空 claim_scope 视为未登记，check_evidence.py 报 E。
+schema_version: 1
+kind: evidence-table
+ku_id: publications/al-kashkul.md
+ku_type: publication
+doc_id: ch32-middle-east
+independence_group: book_ch32-middle-east
+evidence:
+- evidence_id: evd-al-kashkul-001
+  field: 创作过程/创刊
+  source_id: ch32-middle-east
+  source_span: L248
+  original_quote: 632 森特斯（Juan Sintes）早些时候曾与另外一本幽默杂志《剪贴报》（al-Kashkul, Scrapbook）合作，该杂志由所罗门·法齐（Sulayman Fawzi）创刊于1921年。
+  claim_scope: basic_fact
+  accessed_date: null
+- evidence_id: evd-al-kashkul-002
+  field: 创作过程/对象
+  source_id: ch32-middle-east
+  source_span: L248
+  original_quote: 与《星期一》不同的是，《剪贴报》（al-Kashkul, Scrapbook）的评论对象大多是政府而非文化人物或者名人。
+  claim_scope: basic_fact
+  accessed_date: null
+- evidence_id: evd-al-kashkul-003
+  field: 创作过程/讽刺
+  source_id: ch32-middle-east
+  source_span: L248
+  original_quote: 两次世界大战期间，《剪贴报》（al-Kashkul, Scrapbook）谴责埃及国民党（leading nationalist party）的腐败，同时批评埃及政府在英国事务上的做法。
+  claim_scope: basic_fact
+  accessed_date: null
+- evidence_id: evd-al-kashkul-004
+  field: 创作过程/发行
+  source_id: ch32-middle-east
+  source_span: L248
+  original_quote: 该刊物每周发行，每期配有4张占满全页的彩色漫画，经常抨击著名的政治人物。
+  claim_scope: basic_fact
+  accessed_date: null

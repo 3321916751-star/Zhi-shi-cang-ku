@@ -1,0 +1,39 @@
+# 证据表 · advertising-illustrators-style
+# 生成：scripts/build_evidence.py（evidence_id / source_id / source_span / original_quote 不要手改）
+# 手填：field =「<字段组>/<项目>」，claim_scope = 五级之一
+# 空 field 或空 claim_scope 视为未登记，check_evidence.py 报 E。
+schema_version: 1
+kind: evidence-table
+ku_id: persons/advertising-illustrators-style.md
+ku_type: person
+doc_id: ch28-united-states
+independence_group: book_ch28-united-states
+evidence:
+- evidence_id: evd-advertising-illustrators-style-001
+  field: 创作过程/菲利普斯
+  source_id: ch28-united-states
+  source_span: L823
+  original_quote: 科尔斯·菲利普斯（Coles Phillips, 1880—1927）擅长描绘留着短发、衣着暴露的女郎，她推销裤袜以及很多平凡的商品。
+  claim_scope: basic_fact
+  accessed_date: null
+- evidence_id: evd-advertising-illustrators-style-002
+  field: 创作过程/安德伍德
+  source_id: ch28-united-states
+  source_span: L823
+  original_quote: 克拉伦斯·安德伍德（Clarence Underwood, 1871—1929）选用的娴静的模特不那么大胆，但仍有足够的吸引力以销售伍德伯里和棕榄香皂。
+  claim_scope: basic_fact
+  accessed_date: null
+- evidence_id: evd-advertising-illustrators-style-003
+  field: 创作过程/施特勒
+  source_id: ch28-united-states
+  source_span: L823
+  original_quote: 他绘制的奶牛用一瓶波顿牛奶喂养牛犊的图像导致了波顿的“埃尔西奶牛运动”。
+  claim_scope: basic_fact
+  accessed_date: null
+- evidence_id: evd-advertising-illustrators-style-004
+  field: 创作过程/施特勒
+  source_id: ch28-united-states
+  source_span: L823
+  original_quote: 施特勒 1944 年还创作了最早的“护林熊”（森林防火标志，是一头穿着护林人员制服的漫画熊）海报。
+  claim_scope: basic_fact
+  accessed_date: null

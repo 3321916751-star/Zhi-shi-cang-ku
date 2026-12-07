@@ -1,0 +1,39 @@
+# 证据表 · iran-e-emruz-magazine
+# 生成：scripts/build_evidence.py（evidence_id / source_id / source_span / original_quote 不要手改）
+# 手填：field =「<字段组>/<项目>」，claim_scope = 五级之一
+# 空 field 或空 claim_scope 视为未登记，check_evidence.py 报 E。
+schema_version: 1
+kind: evidence-table
+ku_id: publications/iran-e-emruz-magazine.md
+ku_type: publication
+doc_id: ch32-middle-east
+independence_group: book_ch32-middle-east
+evidence:
+- evidence_id: evd-iran-e-emruz-magazine-001
+  field: 创作过程/模板
+  source_id: ch32-middle-east
+  source_span: L1044
+  original_quote: 尽管该杂志被政府停办，《古代伊朗》(Iran-e Bastan)也许一度成为了Reza国王自己创办的杂志《今日伊朗》(Iran-e Emruz, Today's Iran)的模板，后者在1939年开始发行，编辑是小说家穆罕默德·合扎依（Muhammad Hejazi），他在礼萨国王一年前成立的公共智慧局印刷委员会 担任负责人。
+  claim_scope: basic_fact
+  accessed_date: null
+- evidence_id: evd-iran-e-emruz-magazine-002
+  field: 创作过程/形象
+  source_id: ch32-middle-east
+  source_span: L1044
+  original_quote: 《今日伊朗》和《土耳其基马尔主义》（la Turquie Kamaliste）一样，希望表现伊朗现代化的强大形象（彩图67）。
+  claim_scope: basic_fact
+  accessed_date: null
+- evidence_id: evd-iran-e-emruz-magazine-003
+  field: 创作过程/女性
+  source_id: ch32-middle-east
+  source_span: L1044
+  original_quote: 该杂志的特色是描写通过出色的体育竞技、在工厂上班、参与艺术，甚至开飞机来反抗传统女性形象的女性文章。
+  claim_scope: basic_fact
+  accessed_date: null
+- evidence_id: evd-iran-e-emruz-magazine-004
+  field: 创作过程/排版
+  source_id: ch32-middle-east
+  source_span: L1044
+  original_quote: 该出版物的中部通常会使用富有创造力的排版格式来展示图片（图32.46）。
+  claim_scope: basic_fact
+  accessed_date: null

@@ -1,0 +1,25 @@
+# 证据表 · siam-self-sufficiency-craft
+# 生成：scripts/build_evidence.py（evidence_id / source_id / source_span / original_quote 不要手改）
+# 手填：field =「<字段组>/<项目>」，claim_scope = 五级之一
+# 空 field 或空 claim_scope 视为未登记，check_evidence.py 报 E。
+schema_version: 1
+kind: evidence-table
+ku_id: terms/siam-self-sufficiency-craft.md
+ku_type: term
+doc_id: ch35-asia-china-siam
+independence_group: book_ch35-asia-china-siam
+evidence:
+- evidence_id: evd-siam-self-sufficiency-craft-001
+  field: 创作过程/自给
+  source_id: ch35-asia-china-siam
+  source_span: L25
+  original_quote: 虽然暹罗保持了独立并信奉经济上的自给自足，但它依然主要依赖出口柚木和锡，而且仅有极少数自主生产的完成品，地方手工业生产在本地乡村的持续发展情况与印度较为近似，而城市则支持着一些小型的工业生产，如金属、瓷砖及家具工坊、印刷机和重型机械维护。
+  claim_scope: basic_fact
+  accessed_date: null
+- evidence_id: evd-siam-self-sufficiency-craft-002
+  field: 创作过程/展览
+  source_id: ch35-asia-china-siam
+  source_span: L25
+  original_quote: 在大多数情况下，殖民者将本土手工艺视作一种艺术形式在欧洲展览。
+  claim_scope: basic_fact
+  accessed_date: null

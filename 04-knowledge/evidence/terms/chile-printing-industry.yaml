@@ -1,0 +1,53 @@
+# 证据表 · chile-printing-industry
+# 生成：scripts/build_evidence.py（evidence_id / source_id / source_span / original_quote 不要手改）
+# 手填：field =「<字段组>/<项目>」，claim_scope = 五级之一
+# 空 field 或空 claim_scope 视为未登记，check_evidence.py 报 E。
+schema_version: 1
+kind: evidence-table
+ku_id: terms/chile-printing-industry.md
+ku_type: term
+doc_id: ch30-latin-america-south
+independence_group: book_ch30-latin-america-south
+evidence:
+- evidence_id: evd-chile-printing-industry-001
+  field: 创作过程/规模
+  source_id: ch30-latin-america-south
+  source_span: L101
+  original_quote: 19世纪末，随着扫盲率的相对提升，当时智利国内拥有约200家印刷厂，尽管大多数规模较小且类型有限。
+  claim_scope: basic_fact
+  accessed_date: null
+- evidence_id: evd-chile-printing-industry-002
+  field: 创作过程/大厂
+  source_id: ch30-latin-america-south
+  source_span: L101
+  original_quote: 最大的三家印刷工厂是塞万提斯印刷（Imprenta Cervantes）、圣地亚哥的巴塞罗那平版印刷（Imprenta y Litografia Barcelona）和瓦尔帕莱索的社会宇宙平版印刷（Sociedad Imprenta y Litografia Universo）。
+  claim_scope: basic_fact
+  accessed_date: null
+- evidence_id: evd-chile-printing-industry-003
+  field: 创作过程/材料
+  source_id: ch30-latin-america-south
+  source_span: L101
+  original_quote: 印刷用的各种字体和小插图主要来自英国和法国。
+  claim_scope: basic_fact
+  accessed_date: null
+- evidence_id: evd-chile-printing-industry-004
+  field: 创作过程/字体
+  source_id: ch30-latin-america-south
+  source_span: L101
+  original_quote: 20世纪30年代，一些现代装饰字体十分流行，如来自美国字体公司（American Typefounders），由莫里斯·富勒·本顿（Morris Fuller Benton）设计的百老汇（Broadway）字体，就是受法国字体影响的一种艺术装饰风格的字体。
+  claim_scope: basic_fact
+  accessed_date: null
+- evidence_id: evd-chile-printing-industry-005
+  field: 创作过程/期刊
+  source_id: ch30-latin-america-south
+  source_span: L101
+  original_quote: 两本期刊的编辑均为西班牙移民曼努埃尔·拉莫斯·乔托尔纳（Manuel Ramos Ochotorena，生卒不详），他曾发表过一些与印刷史及新技术相关的文章，如介绍1892年左右引入智利的照相凸版印刷术等。
+  claim_scope: basic_fact
+  accessed_date: null
+- evidence_id: evd-chile-printing-industry-006
+  field: 创作过程/制版
+  source_id: ch30-latin-america-south
+  source_span: L101
+  original_quote: 照相制版逐渐开始取代平版印刷，这也促成了流行杂志上出现了越来越多的照片。
+  claim_scope: basic_fact
+  accessed_date: null

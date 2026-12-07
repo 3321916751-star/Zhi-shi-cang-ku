@@ -1,0 +1,39 @@
+# 证据表 · calkins-beauty-as-tool
+# 生成：scripts/build_evidence.py（evidence_id / source_id / source_span / original_quote 不要手改）
+# 手填：field =「<字段组>/<项目>」，claim_scope = 五级之一
+# 空 field 或空 claim_scope 视为未登记，check_evidence.py 报 E。
+schema_version: 1
+kind: evidence-table
+ku_id: persons/calkins-beauty-as-tool.md
+ku_type: person
+doc_id: ch28-united-states
+independence_group: book_ch28-united-states
+evidence:
+- evidence_id: evd-calkins-beauty-as-tool-001
+  field: 创作过程/文章
+  source_id: ch28-united-states
+  source_span: L283
+  original_quote: 1927年刊登在发行甚广的《大西洋周刊》上的一篇文章《美丽，新商业工具》中，卡尔金斯描述“好品位如何从广告到包装，从包装到产品上得到传达，随着发展的文化和复杂性，要与公众的审美趣味保持一致”。
+  claim_scope: basic_fact
+  accessed_date: null
+- evidence_id: evd-calkins-beauty-as-tool-002
+  field: 创作过程/立场
+  source_id: ch28-united-states
+  source_span: L283
+  original_quote: 尽管基于“视觉吸引力”提升销售是卡尔金斯的底线，但他赞成现代产品造型，反对采用历史风格的普遍惯例。
+  claim_scope: basic_fact
+  accessed_date: null
+- evidence_id: evd-calkins-beauty-as-tool-003
+  field: 创作过程/思想
+  source_id: ch28-united-states
+  source_span: L283
+  original_quote: 在这个意义上，他追随始于约翰·拉斯金和威廉·莫里斯的关于适当设计的思想，但与他们不同，他坚信一个好设计应该代表“时代的美学精神”。
+  claim_scope: basic_fact
+  accessed_date: null
+- evidence_id: evd-calkins-beauty-as-tool-004
+  field: 创作过程/影响
+  source_id: ch28-united-states
+  source_span: L283
+  original_quote: 在卡尔金斯&霍尔登广告公司和其他广告公司的指导下，制造商开始理解设计的价值，他们让广告公司推荐专家，这一做法持续了整个20世纪30年代。
+  claim_scope: basic_fact
+  accessed_date: null

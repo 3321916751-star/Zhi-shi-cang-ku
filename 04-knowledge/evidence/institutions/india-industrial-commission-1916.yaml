@@ -1,0 +1,25 @@
+# 证据表 · india-industrial-commission-1916
+# 生成：scripts/build_evidence.py（evidence_id / source_id / source_span / original_quote 不要手改）
+# 手填：field =「<字段组>/<项目>」，claim_scope = 五级之一
+# 空 field 或空 claim_scope 视为未登记，check_evidence.py 报 E。
+schema_version: 1
+kind: evidence-table
+ku_id: institutions/india-industrial-commission-1916.md
+ku_type: institution
+doc_id: ch34-asia-india-burma
+independence_group: book_ch34-asia-india-burma
+evidence:
+- evidence_id: evd-india-industrial-commission-1916-001
+  field: 创作过程/成立
+  source_id: ch34-asia-india-burma
+  source_span: L139
+  original_quote: 这刺激了包括棉纺织、皮革鞣制以及造船业在内的众多工业项目，为了适应这一现实状况，尤其是为了强化印度的生产力，英国政府于1916年成立了印度工业委员会（India Industrial Commission），其主要责权在于探寻印度未来工业发展的可能性，以及为开展长久的工业政策打好基础工作。
+  claim_scope: basic_fact
+  accessed_date: null
+- evidence_id: evd-india-industrial-commission-1916-002
+  field: 创作过程/报告
+  source_id: ch34-asia-india-burma
+  source_span: L139
+  original_quote: 在广泛的研究之后，委员会于1918年做出了一项最终报告，其中提到，英国政府应当在国家的工业化发展中扮演一个更为积极的角色。
+  claim_scope: basic_fact
+  accessed_date: null

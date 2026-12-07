@@ -1,0 +1,46 @@
+# 证据表 · liceu-artes-oficios
+# 生成：scripts/build_evidence.py（evidence_id / source_id / source_span / original_quote 不要手改）
+# 手填：field =「<字段组>/<项目>」，claim_scope = 五级之一
+# 空 field 或空 claim_scope 视为未登记，check_evidence.py 报 E。
+schema_version: 1
+kind: evidence-table
+ku_id: institutions/liceu-artes-oficios.md
+ku_type: institution
+doc_id: ch29-latin-america-caribbean
+independence_group: book_ch29-latin-america-caribbean
+evidence:
+- evidence_id: evd-liceu-artes-oficios-001
+  field: 创作过程/创立
+  source_id: ch29-latin-america-caribbean
+  source_span: L453
+  original_quote: 在装饰艺术领域为熟练工人设立的巴西第一所培训学校是圣保罗艺术与贸易学院（Liceu de Artes e Oficios de Sao Paulo），其前身是1873年成立的大众教学传播协会（Society for the Propagation of Popular Instruction），1882年课程改革后随之改名。
+  claim_scope: basic_fact
+  accessed_date: null
+- evidence_id: evd-liceu-artes-oficios-002
+  field: 创作过程/宗旨
+  source_id: ch29-latin-america-caribbean
+  source_span: L453
+  original_quote: 追随威廉·莫里斯的理想和英国的工艺美术运动，学校旨在为本地工业训练工匠和工人。
+  claim_scope: basic_fact
+  accessed_date: null
+- evidence_id: evd-liceu-artes-oficios-003
+  field: 创作过程/课程
+  source_id: ch29-latin-america-caribbean
+  source_span: L453
+  original_quote: 它引入了一系列课程，其中既涉及机械设计，又涵盖许多实践课目，如家具制造、木工和金工以及锁具加工等。
+  claim_scope: basic_fact
+  accessed_date: null
+- evidence_id: evd-liceu-artes-oficios-004
+  field: 创作过程/改革
+  source_id: ch29-latin-america-caribbean
+  source_span: L453
+  original_quote: 1895年，在期待创办一所纯艺术院校的建筑师兼工程师弗朗西斯科·德·宝拉·拉莫斯·德·阿泽维多（Francisco de Paula Ramos de Azevedo, 1851—1928）的指导下，该校进行了一次更广泛的改革。
+  claim_scope: basic_fact
+  accessed_date: null
+- evidence_id: evd-liceu-artes-oficios-005
+  field: 创作过程/销售
+  source_id: ch29-latin-america-caribbean
+  source_span: L453
+  original_quote: 在1905年之后，学院获得许可，开始销售来自其工作坊的家具及其他产品，就像包豪斯若干年后做的那样。
+  claim_scope: basic_fact
+  accessed_date: null

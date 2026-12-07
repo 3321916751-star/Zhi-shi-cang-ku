@@ -1,0 +1,25 @@
+# 证据表 · pan-am-posters
+# 生成：scripts/build_evidence.py（evidence_id / source_id / source_span / original_quote 不要手改）
+# 手填：field =「<字段组>/<项目>」，claim_scope = 五级之一
+# 空 field 或空 claim_scope 视为未登记，check_evidence.py 报 E。
+schema_version: 1
+kind: evidence-table
+ku_id: works/pan-am-posters.md
+ku_type: work
+doc_id: ch28-united-states
+independence_group: book_ch28-united-states
+evidence:
+- evidence_id: evd-pan-am-posters-001
+  field: 创作过程/插图
+  source_id: ch28-united-states
+  source_span: L646
+  original_quote: 泛美航空用一系列海报宣传它的跨洋飞行，海报使用了艺术家保罗·乔治·劳勒（Paul George Lawler，生卒不详）绘制的生动的插图。
+  claim_scope: basic_fact
+  accessed_date: null
+- evidence_id: evd-pan-am-posters-002
+  field: 创作过程/目的地
+  source_id: ch28-united-states
+  source_span: L646
+  original_quote: 他将泛美航空的目的地，如南美洲的安第斯山脉和里约热内卢以及太平洋的夏威夷和帕果-帕果描绘的富有异国情调，游客可以在那里发现多姿多彩的当地文化。
+  claim_scope: basic_fact
+  accessed_date: null

@@ -1,0 +1,46 @@
+# 证据表 · zaibatsu-family-conglomerates
+# 生成：scripts/build_evidence.py（evidence_id / source_id / source_span / original_quote 不要手改）
+# 手填：field =「<字段组>/<项目>」，claim_scope = 五级之一
+# 空 field 或空 claim_scope 视为未登记，check_evidence.py 报 E。
+schema_version: 1
+kind: evidence-table
+ku_id: institutions/zaibatsu-family-conglomerates.md
+ku_type: institution
+doc_id: ch36-asia-japan
+independence_group: book_ch36-asia-japan
+evidence:
+- evidence_id: evd-zaibatsu-family-conglomerates-001
+  field: 创作过程/控制
+  source_id: ch36-asia-japan
+  source_span: L11
+  original_quote: 大正时代见证了城市新型中产阶级的出现，但是强大的经济命脉依旧掌握在少数富有的商人手中，他们带领着财阀或者家族式大企业，在诸如银行、造船、炼铁、采矿和化学行业等不同的领域控制国家经济。
+  claim_scope: basic_fact
+  accessed_date: null
+- evidence_id: evd-zaibatsu-family-conglomerates-002
+  field: 创作过程/四大
+  source_id: ch36-asia-japan
+  source_span: L11
+  original_quote: 最初的“四大”财阀为三井、三菱、住友和安田（Mitsui, Mitsubishi, Sumitomo, Yasuda）。
+  claim_scope: basic_fact
+  accessed_date: null
+- evidence_id: evd-zaibatsu-family-conglomerates-003
+  field: 创作过程/整合
+  source_id: ch36-asia-japan
+  source_span: L11
+  original_quote: 和许多欧美的大型企业一样，他们企图建立自己的商业结构，让不同的企业尽可能垂直型整合。
+  claim_scope: basic_fact
+  accessed_date: null
+- evidence_id: evd-zaibatsu-family-conglomerates-004
+  field: 创作过程/新财阀
+  source_id: ch36-asia-japan
+  source_span: L11
+  original_quote: 紧随其后的是第二波“新财阀”，他们由野心勃勃的年轻企业创立，他们中的许多人都在工程学院接受过教育。
+  claim_scope: basic_fact
+  accessed_date: null
+- evidence_id: evd-zaibatsu-family-conglomerates-005
+  field: 创作过程/军方
+  source_id: ch36-asia-japan
+  source_span: L11
+  original_quote: 当日本在20世纪30年代开始实行军事化的时候，老财阀和新财阀都与军方密切合作。
+  claim_scope: basic_fact
+  accessed_date: null

@@ -1,0 +1,32 @@
+# 证据表 · sandeman-donald-brand
+# 生成：scripts/build_evidence.py（evidence_id / source_id / source_span / original_quote 不要手改）
+# 手填：field =「<字段组>/<项目>」，claim_scope = 五级之一
+# 空 field 或空 claim_scope 视为未登记，check_evidence.py 报 E。
+schema_version: 1
+kind: evidence-table
+ku_id: works/sandeman-donald-brand.md
+ku_type: work
+doc_id: ch27-italy-germany-ussr-portugal
+independence_group: book_ch27-italy-germany-ussr-portugal
+evidence:
+- evidence_id: evd-sandeman-donald-brand-001
+  field: 创作过程/形象
+  source_id: ch27-italy-germany-ussr-portugal
+  source_span: L737
+  original_quote: 事实上，最值得纪念的波尔图红酒广告并不来自葡萄牙艺术家。
+  claim_scope: basic_fact
+  accessed_date: null
+- evidence_id: evd-sandeman-donald-brand-002
+  field: 创作过程/形象
+  source_id: ch27-italy-germany-ussr-portugal
+  source_span: L737
+  original_quote: 它描绘了一个叫作“桑德曼·唐”的人物轮廓，穿着来自科英布拉（Coimbra）的黑色传统斗篷和宽檐西班牙帽子（图27.39）。
+  claim_scope: basic_fact
+  accessed_date: null
+- evidence_id: evd-sandeman-donald-brand-003
+  field: 创作过程/创作
+  source_id: ch27-italy-germany-ussr-portugal
+  source_span: L737
+  original_quote: 这个形象成为了广为流传的商标，它是1928年由乔治·马斯沃特-布朗（George Massiot-Brown，生卒不详）为一家1790年创立于英国，1810年建于波尔图的英国红酒公司——“桑德曼之家”创作的。
+  claim_scope: basic_fact
+  accessed_date: null

@@ -1,0 +1,33 @@
+# 证据表 · mexican-deco-architecture
+# 生成：scripts/build_evidence.py（evidence_id / source_id / source_span / original_quote 不要手改）
+# 手填：field =「<字段组>/<项目>」，claim_scope = 五级之一
+# 空 field 或空 claim_scope 视为未登记，check_evidence.py 报 E。
+schema_version: 1
+kind: evidence-table
+ku_id: terms/mexican-deco-architecture.md
+ku_type: term
+doc_id: ch29-latin-america-caribbean
+independence_group: book_ch29-latin-america-caribbean
+evidence:
+- evidence_id: evd-mexican-deco-architecture-001
+  field: 创作过程/影响
+  source_id: ch29-latin-america-caribbean
+  source_span: L210
+  original_quote: 装饰艺术风格的确对现代墨西哥建筑产生了强烈的影响，并且在墨西哥城的一些公共建筑和私人住宅上表现得尤为明显。
+  claim_scope: basic_fact
+  accessed_date: null
+- evidence_id: evd-mexican-deco-architecture-002
+  field: 创作过程/代表
+  source_id: ch29-latin-america-caribbean
+  source_span: L210
+  original_quote: 其中比较有代表性的公共建筑包括：墨西哥铁路职工建设联盟（he Edificio de la Alianza de Ferrocarrileros Mexicanos）、警局与消防局（the Estación de Policia y Bomberos）、安东尼奥·卡索中央电话（Central de Teléfonos Antonio Caso）以及墨西哥银行（Banco
+    de Mexico）。
+  claim_scope: basic_fact
+  accessed_date: null
+- evidence_id: evd-mexican-deco-architecture-003
+  field: 创作过程/工匠
+  source_id: ch29-latin-america-caribbean
+  source_span: L210
+  original_quote: 铁匠设计了图案精巧的门和栏杆，现代照明设施是定制的，木匠负责安装装饰面板，而陶艺家则负责创造建筑的外墙装饰，有时也可能会运用一些前西班牙时期的图像，例如电话局（Oficinas de Teléfonos）的外墙设计，便是电话放在墨西哥地图背景之上的一组浮雕。
+  claim_scope: basic_fact
+  accessed_date: null

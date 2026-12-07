@@ -1,0 +1,32 @@
+# 证据表 · castel-beranger
+# 生成：scripts/build_evidence.py（evidence_id / source_id / source_span / original_quote 不要手改）
+# 手填：field =「<字段组>/<项目>」，claim_scope = 五级之一
+# 空 field 或空 claim_scope 视为未登记，check_evidence.py 报 E。
+schema_version: 1
+kind: evidence-table
+ku_id: places/castel-beranger.md
+ku_type: place
+doc_id: ch12-art-nouveau
+independence_group: book_ch12-art-nouveau
+evidence:
+- evidence_id: evd-castel-beranger-001
+  field: 题名/中文名
+  source_id: ch12-art-nouveau
+  source_span: L164
+  original_quote: 贝郎榭公寓，是吉玛德于1895年至1898年间在巴黎设计的豪华公寓，是他想要创造除建筑之外所有家具和一个项目中所有装饰元素的一个范例。
+  claim_scope: basic_fact
+  accessed_date: null
+- evidence_id: evd-castel-beranger-002
+  field: 创作过程/鞭形线
+  source_id: ch12-art-nouveau
+  source_span: L164
+  original_quote: 砖石外观几乎没法创新，但吉玛德所增加的门和由弯曲的铁和铜线条所组成的阳台超越了宾在他工作室家具中对于鞭形线的更缓和融入。
+  claim_scope: basic_fact
+  accessed_date: null
+- evidence_id: evd-castel-beranger-003
+  field: 创作过程/生命活力
+  source_id: ch12-art-nouveau
+  source_span: L164
+  original_quote: 吉玛德对于作为一种设计构成部分的“生命活力”的更为肆意的使用，是在他为建筑庭院所创造的铸铁喷泉设计上。
+  claim_scope: basic_fact
+  accessed_date: null

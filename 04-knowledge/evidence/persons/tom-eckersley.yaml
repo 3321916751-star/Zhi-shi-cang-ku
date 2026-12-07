@@ -1,0 +1,18 @@
+# 证据表 · tom-eckersley
+# 生成：scripts/build_evidence.py（evidence_id / source_id / source_span / original_quote 不要手改）
+# 手填：field =「<字段组>/<项目>」，claim_scope = 五级之一
+# 空 field 或空 claim_scope 视为未登记，check_evidence.py 报 E。
+schema_version: 1
+kind: evidence-table
+ku_id: persons/tom-eckersley.md
+ku_type: person
+doc_id: ch23-britain
+independence_group: book_ch23-britain
+evidence:
+- evidence_id: evd-tom-eckersley-001
+  field: 创作过程/合作
+  source_id: ch23-britain
+  source_span: L416
+  original_quote: 汤姆·埃克斯利（Tom Eckersley）是一 名英国设计师，他在英国与埃里克·隆贝尔（Eric Lombers, 1914—1978）建立起合作伙伴关系，两人在为壳牌公司、伦敦交通和邮政总局（GPO）工作期间开始采用现代设计风格。
+  claim_scope: basic_fact
+  accessed_date: null

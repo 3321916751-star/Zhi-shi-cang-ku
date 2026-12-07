@@ -1,0 +1,39 @@
+# 证据表 · maxims-advertising
+# 生成：scripts/build_evidence.py（evidence_id / source_id / source_span / original_quote 不要手改）
+# 手填：field =「<字段组>/<项目>」，claim_scope = 五级之一
+# 空 field 或空 claim_scope 视为未登记，check_evidence.py 报 E。
+schema_version: 1
+kind: evidence-table
+ku_id: institutions/maxims-advertising.md
+ku_type: institution
+doc_id: ch29-latin-america-caribbean
+independence_group: book_ch29-latin-america-caribbean
+evidence:
+- evidence_id: evd-maxims-advertising-001
+  field: 创作过程/创办
+  source_id: ch29-latin-america-caribbean
+  source_span: L302
+  original_quote: 马克西姆斯（Maxim's）是当时颇具代表性的广告公司之一，它由西班牙艺术家马克斯·拉莫斯（Máximo Ramos，生卒不详）于1909年创办。
+  claim_scope: basic_fact
+  accessed_date: null
+- evidence_id: evd-maxims-advertising-002
+  field: 创作过程/先驱
+  source_id: ch29-latin-america-caribbean
+  source_span: L302
+  original_quote: 马克西姆斯是墨西哥广告公司中第一批创制自己作品的公司。
+  claim_scope: basic_fact
+  accessed_date: null
+- evidence_id: evd-maxims-advertising-003
+  field: 创作过程/风格
+  source_id: ch29-latin-america-caribbean
+  source_span: L302
+  original_quote: 他开创了马 克西姆斯的几何风格，这在其为男士服装公司布赫尔兄弟（Bücher Brothers）的广告中表现得特别明显。
+  claim_scope: basic_fact
+  accessed_date: null
+- evidence_id: evd-maxims-advertising-004
+  field: 创作过程/影响
+  source_id: ch29-latin-america-caribbean
+  source_span: L302
+  original_quote: 这些广告里通常都会有一位穿着优雅的绅士，他们常常以纯色为背景，站在一个几何形状（有时是圆形，有时是方形或是钻石形）旁边，让人不由得想起德国海报艺术家路德维希·霍尔韦因（Ludwig Hohlwein）作品中的男性形象。
+  claim_scope: basic_fact
+  accessed_date: null

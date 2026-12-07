@@ -1,0 +1,25 @@
+# 证据表 · national-products-exhibition-1928
+# 生成：scripts/build_evidence.py（evidence_id / source_id / source_span / original_quote 不要手改）
+# 手填：field =「<字段组>/<项目>」，claim_scope = 五级之一
+# 空 field 或空 claim_scope 视为未登记，check_evidence.py 报 E。
+schema_version: 1
+kind: evidence-table
+ku_id: events/national-products-exhibition-1928.md
+ku_type: event
+doc_id: ch35-asia-china-siam
+independence_group: book_ch35-asia-china-siam
+evidence:
+- evidence_id: evd-national-products-exhibition-1928-001
+  field: 创作过程/发起
+  source_id: ch35-asia-china-siam
+  source_span: L130
+  original_quote: 1928年，国民党的商贸部在上海发起了一场声势浩大的国货展，蒋介石在为此发表的演讲中指出了这些展品的存在与国民党统一中国之间的联系，同时也确定了良好的公民与国货消费之间的关系。
+  claim_scope: basic_fact
+  accessed_date: null
+- evidence_id: evd-national-products-exhibition-1928-002
+  field: 创作过程/巡回
+  source_id: ch35-asia-china-siam
+  source_span: L130
+  original_quote: 展览的成功举办也鼓舞了商贸部计划举办一场巡回展，希望能够以此来鼓励生活于东南亚的中国人购买国货。
+  claim_scope: basic_fact
+  accessed_date: null

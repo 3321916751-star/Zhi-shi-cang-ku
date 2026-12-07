@@ -1,0 +1,32 @@
+# 证据表 · valdemar-andersen-poster
+# 生成：scripts/build_evidence.py（evidence_id / source_id / source_span / original_quote 不要手改）
+# 手填：field =「<字段组>/<项目>」，claim_scope = 五级之一
+# 空 field 或空 claim_scope 视为未登记，check_evidence.py 报 E。
+schema_version: 1
+kind: evidence-table
+ku_id: persons/valdemar-andersen-poster.md
+ku_type: person
+doc_id: ch26-scandinavia
+independence_group: book_ch26-scandinavia
+evidence:
+- evidence_id: evd-valdemar-andersen-poster-001
+  field: 基本信息/身份
+  source_id: ch26-scandinavia
+  source_span: L363
+  original_quote: 瓦尔德玛尔·安德森（Valdemar Andersen, 1875—1978），一名活跃在1900年左右的海报设计师，被认为是丹麦位列第一的海报设计师，正如朱勒斯·切（Jules Ché）之于法国那样。
+  claim_scope: basic_fact
+  accessed_date: null
+- evidence_id: evd-valdemar-andersen-poster-002
+  field: 创作过程/风格
+  source_id: ch26-scandinavia
+  source_span: L363
+  original_quote: 最初他受图卢兹-劳特勒克（Toulouse-Lautrec）影响，开发出一种与之相近的叙事体系，减少了描绘增加了说明。
+  claim_scope: basic_fact
+  accessed_date: null
+- evidence_id: evd-valdemar-andersen-poster-003
+  field: 创作过程/风格
+  source_id: ch26-scandinavia
+  source_span: L363
+  original_quote: 除了做海报设计，安德森基于相同的说明性技术设计图书封面。
+  claim_scope: basic_fact
+  accessed_date: null

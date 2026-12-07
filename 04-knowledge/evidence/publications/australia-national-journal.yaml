@@ -1,0 +1,39 @@
+# 证据表 · australia-national-journal
+# 生成：scripts/build_evidence.py（evidence_id / source_id / source_span / original_quote 不要手改）
+# 手填：field =「<字段组>/<项目>」，claim_scope = 五级之一
+# 空 field 或空 claim_scope 视为未登记，check_evidence.py 报 E。
+schema_version: 1
+kind: evidence-table
+ku_id: publications/australia-national-journal.md
+ku_type: publication
+doc_id: ch31-commonwealth
+independence_group: book_ch31-commonwealth
+evidence:
+- evidence_id: evd-australia-national-journal-001
+  field: 创作过程/收购
+  source_id: ch31-commonwealth
+  source_span: L540
+  original_quote: 约翰·费尔法克斯父子公司（John Fairfax and Sons）在1934年收购了乌尔·史密斯的两本杂志《澳大利亚艺术》和《家》。
+  claim_scope: basic_fact
+  accessed_date: null
+- evidence_id: evd-australia-national-journal-002
+  field: 创作过程/新刊
+  source_id: ch31-commonwealth
+  source_span: L540
+  original_quote: '后来，他又创办了一本新杂志《澳大利亚：国家期刊》(Australia: National Journal)，于1939年首发。'
+  claim_scope: basic_fact
+  accessed_date: null
+- evidence_id: evd-australia-national-journal-003
+  field: 创作过程/版式
+  source_id: ch31-commonwealth
+  source_span: L540
+  original_quote: 对于新杂志的平面版式，乌尔·史密斯侧重于设计，插图不再得到重视，并聘用了道格拉斯·安南德、道尔·柯林斯、哈尔·默萨姆（Hal Missingham, 1906—1994）和伊莱恩·哈克斯顿（Elaine Haxton, 1909—1999）等优秀设计师。
+  claim_scope: basic_fact
+  accessed_date: null
+- evidence_id: evd-australia-national-journal-004
+  field: 创作过程/工业
+  source_id: ch31-commonwealth
+  source_span: L540
+  original_quote: 相比于史密斯之前的两本杂志，不同之处在于新杂志促进了工业与艺术、建筑和设计一道，成为了澳大利亚发展成就的标志。
+  claim_scope: basic_fact
+  accessed_date: null

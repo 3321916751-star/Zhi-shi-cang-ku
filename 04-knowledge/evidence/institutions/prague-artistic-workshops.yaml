@@ -1,0 +1,32 @@
+# 证据表 · prague-artistic-workshops
+# 生成：scripts/build_evidence.py（evidence_id / source_id / source_span / original_quote 不要手改）
+# 手填：field =「<字段组>/<项目>」，claim_scope = 五级之一
+# 空 field 或空 claim_scope 视为未登记，check_evidence.py 报 E。
+schema_version: 1
+kind: evidence-table
+ku_id: institutions/prague-artistic-workshops.md
+ku_type: institution
+doc_id: ch18-avant-garde
+independence_group: book_ch18-avant-garde
+evidence:
+- evidence_id: evd-prague-artistic-workshops-001
+  field: 基本信息/成立
+  source_id: ch18-avant-garde
+  source_span: L206
+  original_quote: ”同年，为了复兴布拉格的装饰艺术工业，贾尼亚克、古卡尔和乔乔升建立了布拉格艺术协会（Prague Artistic Workshops）（PUD）。
+  claim_scope: basic_fact
+  accessed_date: null
+- evidence_id: evd-prague-artistic-workshops-002
+  field: 创作过程/实践
+  source_id: ch18-avant-garde
+  source_span: L206
+  original_quote: 像对待建筑一样，他们把切面的重要性变成装饰性设备的基本原则，包括椅子、桌子、钟表、衣柜、床铺、枝形吊灯甚至是像砚台一样的小物品。
+  claim_scope: basic_fact
+  accessed_date: null
+- evidence_id: evd-prague-artistic-workshops-003
+  field: 创作过程/实践
+  source_id: ch18-avant-garde
+  source_span: L206
+  original_quote: 帕维尔多切面的沙发就是一个非常好的例子。
+  claim_scope: basic_fact
+  accessed_date: null

@@ -1,0 +1,32 @@
+# 证据表 · aubrey-beardsley-in-china
+# 生成：scripts/build_evidence.py（evidence_id / source_id / source_span / original_quote 不要手改）
+# 手填：field =「<字段组>/<项目>」，claim_scope = 五级之一
+# 空 field 或空 claim_scope 视为未登记，check_evidence.py 报 E。
+schema_version: 1
+kind: evidence-table
+ku_id: persons/aubrey-beardsley-in-china.md
+ku_type: person
+doc_id: ch35-asia-china-siam
+independence_group: book_ch35-asia-china-siam
+evidence:
+- evidence_id: evd-aubrey-beardsley-in-china-001
+  field: 创作过程/介绍
+  source_id: ch35-asia-china-siam
+  source_span: L262
+  original_quote: 在《创造月刊》中，“世纪末的艺术家”奥伯利·比亚兹莱（Aubrey Beardsley），这位以充满性挑逗的画作震惊了维多利亚时代英国的艺术家第一次被介绍给了中国的文学家们。
+  claim_scope: basic_fact
+  accessed_date: null
+- evidence_id: evd-aubrey-beardsley-in-china-002
+  field: 创作过程/引入
+  source_id: ch35-asia-china-siam
+  source_span: L262
+  original_quote: 比亚兹莱的装饰风格是由创造社一位年轻的成员叶灵凤（Ye Lingfeng, 1905—1975）带入中国的，他后来被称为“中国的比亚兹莱”。
+  claim_scope: basic_fact
+  accessed_date: null
+- evidence_id: evd-aubrey-beardsley-in-china-003
+  field: 创作过程/争论
+  source_id: ch35-asia-china-siam
+  source_span: L262
+  original_quote: 叶灵凤对比亚兹莱的模仿激怒了中国民国时期最具影响力的作家鲁迅（Lu Xun, 1881—1936），虽然鲁迅不仅对 英国的插画十分感兴趣，还对比亚兹莱繁复细密的绘画风格甚为激赏，却无法忍受叶灵凤仿效比亚兹莱的画风。
+  claim_scope: basic_fact
+  accessed_date: null

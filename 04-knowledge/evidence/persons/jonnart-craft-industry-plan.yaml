@@ -1,0 +1,32 @@
+# 证据表 · jonnart-craft-industry-plan
+# 生成：scripts/build_evidence.py（evidence_id / source_id / source_span / original_quote 不要手改）
+# 手填：field =「<字段组>/<项目>」，claim_scope = 五级之一
+# 空 field 或空 claim_scope 视为未登记，check_evidence.py 报 E。
+schema_version: 1
+kind: evidence-table
+ku_id: persons/jonnart-craft-industry-plan.md
+ku_type: person
+doc_id: ch33-africa
+independence_group: book_ch33-africa
+evidence:
+- evidence_id: evd-jonnart-craft-industry-plan-001
+  field: 创作过程/任职
+  source_id: ch33-africa
+  source_span: L161
+  original_quote: 1900年，查尔斯-塞勒斯汀·杰拉德（Charles-Celéstin Jonnart）在阿尔及利亚担任总督。
+  claim_scope: basic_fact
+  accessed_date: null
+- evidence_id: evd-jonnart-craft-industry-plan-002
+  field: 创作过程/计划
+  source_id: ch33-africa
+  source_span: L161
+  original_quote: 他制定了一个工艺工业计划，以此说明他关注保护阿尔及利亚的本土传统。
+  claim_scope: basic_fact
+  accessed_date: null
+- evidence_id: evd-jonnart-craft-industry-plan-003
+  field: 创作过程/委托
+  source_id: ch33-africa
+  source_span: L161
+  original_quote: 杰拉德到任后不久，委托装饰艺术改革专家马里乌斯·瓦尚（Marius Vachon, 1850—1928）对阿尔及利亚的艺术产业进行调查。
+  claim_scope: basic_fact
+  accessed_date: null

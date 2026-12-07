@@ -1,0 +1,25 @@
+# 证据表 · first-international-dada-fair
+# 生成：scripts/build_evidence.py（evidence_id / source_id / source_span / original_quote 不要手改）
+# 手填：field =「<字段组>/<项目>」，claim_scope = 五级之一
+# 空 field 或空 claim_scope 视为未登记，check_evidence.py 报 E。
+schema_version: 1
+kind: evidence-table
+ku_id: events/first-international-dada-fair.md
+ku_type: event
+doc_id: ch21-weimar-germany
+independence_group: book_ch21-weimar-germany
+evidence:
+- evidence_id: evd-first-international-dada-fair-001
+  field: 基本信息/时间
+  source_id: ch21-weimar-germany
+  source_span: L80
+  original_quote: 一场名为“第一国际达达展”（the First International Dada Fair）的展览成为他们运动的高潮，一连串的画作、物品以及标识唤醒了前来观展的公众，令他们严肃正视达达有关于艺术终结的宣言。
+  claim_scope: basic_fact
+  accessed_date: null
+- evidence_id: evd-first-international-dada-fair-002
+  field: 创作过程/作品
+  source_id: ch21-weimar-germany
+  source_span: L80
+  original_quote: 悬挂在天花板上的是鲁道夫·施力希特（Rudolf Schlichter）创作的作品，如同蒙太奇艺术一样，他用猪头和军服这两种并列的元素嘲讽军队。
+  claim_scope: basic_fact
+  accessed_date: null

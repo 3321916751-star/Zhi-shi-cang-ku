@@ -1,0 +1,25 @@
+# 证据表 · primavera-workshop
+# 生成：scripts/build_evidence.py（evidence_id / source_id / source_span / original_quote 不要手改）
+# 手填：field =「<字段组>/<项目>」，claim_scope = 五级之一
+# 空 field 或空 claim_scope 视为未登记，check_evidence.py 报 E。
+schema_version: 1
+kind: evidence-table
+ku_id: institutions/primavera-workshop.md
+ku_type: institution
+doc_id: ch22-france
+independence_group: book_ch22-france
+evidence:
+- evidence_id: evd-primavera-workshop-001
+  field: 基本信息/建立者
+  source_id: ch22-france
+  source_span: L20
+  original_quote: “巴黎春天”百货公司的应用艺术工作室“普里马韦拉”（Primavera），由艺术家-装饰家协会前会长雷内·吉列尔（René Guillere, 1878—1931）建立，他任命自己的妻子夏洛特·乔森特-吉列尔（Charlotte Chaucet-Guillere, 1878—1964）担任美术总监。
+  claim_scope: basic_fact
+  accessed_date: null
+- evidence_id: evd-primavera-workshop-002
+  field: 创作过程/服务
+  source_id: ch22-france
+  source_span: L20
+  original_quote: 这些工作室在知名装饰艺术家和艺术家-装饰家协会活跃分子的领导下，为中产阶级提供室内设计服务和限量版家具。
+  claim_scope: basic_fact
+  accessed_date: null

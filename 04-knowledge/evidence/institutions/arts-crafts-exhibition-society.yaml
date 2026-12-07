@@ -1,0 +1,39 @@
+# 证据表 · arts-crafts-exhibition-society
+# 生成：scripts/build_evidence.py（evidence_id / source_id / source_span / original_quote 不要手改）
+# 手填：field =「<字段组>/<项目>」，claim_scope = 五级之一
+# 空 field 或空 claim_scope 视为未登记，check_evidence.py 报 E。
+schema_version: 1
+kind: evidence-table
+ku_id: institutions/arts-crafts-exhibition-society.md
+ku_type: institution
+doc_id: ch10-arts-crafts
+independence_group: book_ch10-arts-crafts
+evidence:
+- evidence_id: evd-arts-crafts-exhibition-society-001
+  field: 基本信息/成立年
+  source_id: ch10-arts-crafts
+  source_span: L211
+  original_quote: 相反，是1886年从“艺术工作者协会”中分裂出来的人所组织的“艺术与手工艺展览协会”（Arts and Crafts Exhibition Society），组织举办了一系列公共展览和讲座以更广泛地传播手工艺复兴的理想。
+  claim_scope: basic_fact
+  accessed_date: null
+- evidence_id: evd-arts-crafts-exhibition-society-002
+  field: 基本信息/首任主席
+  source_id: ch10-arts-crafts
+  source_span: L211
+  original_quote: 该协会第一任主席是瓦尔特·克兰，他后来除为书籍和期刊设计插图外，还设计了纺织品、壁纸和其他装饰艺术品。
+  claim_scope: basic_fact
+  accessed_date: null
+- evidence_id: evd-arts-crafts-exhibition-society-003
+  field: 创作过程/主张
+  source_id: ch10-arts-crafts
+  source_span: L213
+  original_quote: “艺术与手工艺展览协会”持续不断举办了一系列展览，这些展览均把与艺术家并行的手工艺人看作是合法设计师。
+  claim_scope: source_claim
+  accessed_date: null
+- evidence_id: evd-arts-crafts-exhibition-society-004
+  field: 评价与研究/传播
+  source_id: ch10-arts-crafts
+  source_span: L213
+  original_quote: 它经过英格兰传播到了欧洲大陆，北至苏格兰和爱尔兰，然后跨越大西洋一直到美国的范围内，在传播艺术与手工艺运动的理想中起了主要作用。
+  claim_scope: basic_fact
+  accessed_date: null

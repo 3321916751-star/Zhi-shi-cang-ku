@@ -1,0 +1,60 @@
+# 证据表 · van-horne-cpr-publicity
+# 生成：scripts/build_evidence.py（evidence_id / source_id / source_span / original_quote 不要手改）
+# 手填：field =「<字段组>/<项目>」，claim_scope = 五级之一
+# 空 field 或空 claim_scope 视为未登记，check_evidence.py 报 E。
+schema_version: 1
+kind: evidence-table
+ku_id: persons/van-horne-cpr-publicity.md
+ku_type: person
+doc_id: ch14-canada-australia-nz
+independence_group: book_ch14-canada-australia-nz
+evidence:
+- evidence_id: evd-van-horne-cpr-publicity-001
+  field: 题名/中文名
+  source_id: ch14-canada-australia-nz
+  source_span: L126
+  original_quote: 该计划是由威廉·科尼利厄斯·范·霍恩（William Cornelius Van Horne, 1843—1915年）启动的，这个美国人在1882年成为公司的总经理，而后在1888年成为其总裁。
+  claim_scope: basic_fact
+  accessed_date: null
+- evidence_id: evd-van-horne-cpr-publicity-002
+  field: 创作过程/系统构想
+  source_id: ch14-canada-australia-nz
+  source_span: L126
+  original_quote: 这是一个系统工程，意在将铁路旅行、海上旅行、饭店以及在该国西部创建国家公园的计划联结在一起。
+  claim_scope: basic_fact
+  accessed_date: null
+- evidence_id: evd-van-horne-cpr-publicity-003
+  field: 创作过程/基础设施
+  source_id: ch14-canada-australia-nz
+  source_span: L128
+  original_quote: 在加拿大国内，CPR在范·霍恩的领导下承接了两座大型饭店的建造——位于魁北克市的富于历史感的弗兰特纳克饭店以及西部的班 芙温泉酒店。
+  claim_scope: basic_fact
+  accessed_date: null
+- evidence_id: evd-van-horne-cpr-publicity-004
+  field: 创作过程/广告宣传
+  source_id: ch14-canada-australia-nz
+  source_span: L130
+  original_quote: 他投资报刊广告、海报以及宣传手册。
+  claim_scope: basic_fact
+  accessed_date: null
+- evidence_id: evd-van-horne-cpr-publicity-005
+  field: 创作过程/摄影
+  source_id: ch14-canada-australia-nz
+  source_span: L132
+  original_quote: 范·霍恩也委托了蒙特利尔的一家摄影公司，威廉·诺特曼父子公司（William Notman and Son），去拍摄西部草原以及穿越落基山脉的铁路线的建设场面。
+  claim_scope: basic_fact
+  accessed_date: null
+- evidence_id: evd-van-horne-cpr-publicity-006
+  field: 创作过程/交接
+  source_id: ch14-canada-australia-nz
+  source_span: L134
+  original_quote: 汉姆后来建立了CPR的宣传部，其职能为策划和实施促销计划， 以吸引乘客。
+  claim_scope: basic_fact
+  accessed_date: null
+- evidence_id: evd-van-horne-cpr-publicity-007
+  field: 创作过程/多语分发
+  source_id: ch14-canada-australia-nz
+  source_span: L136
+  original_quote: 为吸引国际旅客，那些宣传材料以多种语言出版，并且由国外的几百家代理广泛分发。
+  claim_scope: basic_fact
+  accessed_date: null

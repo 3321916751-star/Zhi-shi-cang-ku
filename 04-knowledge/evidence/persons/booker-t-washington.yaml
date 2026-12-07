@@ -1,0 +1,39 @@
+# 证据表 · booker-t-washington
+# 生成：scripts/build_evidence.py（evidence_id / source_id / source_span / original_quote 不要手改）
+# 手填：field =「<字段组>/<项目>」，claim_scope = 五级之一
+# 空 field 或空 claim_scope 视为未登记，check_evidence.py 报 E。
+schema_version: 1
+kind: evidence-table
+ku_id: persons/booker-t-washington.md
+ku_type: person
+doc_id: ch13-united-states
+independence_group: book_ch13-united-states
+evidence:
+- evidence_id: evd-booker-t-washington-001
+  field: 题名/中文名
+  source_id: ch13-united-states
+  source_span: L161
+  original_quote: 布克·T.华盛顿（Booker T. Washington）成为南方黑人教育需求的代言人，他力主一种社会节制的道路，并鼓励未来的黑人学生不要远离农业和手工业的根脉。
+  claim_scope: basic_fact
+  accessed_date: null
+- evidence_id: evd-booker-t-washington-002
+  field: 创作过程/塔斯基吉学院
+  source_id: ch13-united-states
+  source_span: L161
+  original_quote: 1881年，他在亚拉巴马州的塔斯基吉建立了塔斯基吉师范与工业学院。
+  claim_scope: basic_fact
+  accessed_date: null
+- evidence_id: evd-booker-t-washington-003
+  field: 创作过程/理念
+  source_id: ch13-united-states
+  source_span: L161
+  original_quote: 在塔斯基吉，华盛顿教授学生掌握农业技术和手工艺，授之以渔，树立起自力更生的教学宗旨。
+  claim_scope: basic_fact
+  accessed_date: null
+- evidence_id: evd-booker-t-washington-004
+  field: 创作过程/分歧
+  source_id: ch13-united-states
+  source_span: L163
+  original_quote: 华盛顿强调专业技艺和自力更生，这使他与W.E.B.杜波依斯产生了矛盾。
+  claim_scope: basic_fact
+  accessed_date: null

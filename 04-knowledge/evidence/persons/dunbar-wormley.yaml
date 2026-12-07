@@ -1,0 +1,32 @@
+# 证据表 · dunbar-wormley
+# 生成：scripts/build_evidence.py（evidence_id / source_id / source_span / original_quote 不要手改）
+# 手填：field =「<字段组>/<项目>」，claim_scope = 五级之一
+# 空 field 或空 claim_scope 视为未登记，check_evidence.py 报 E。
+schema_version: 1
+kind: evidence-table
+ku_id: persons/dunbar-wormley.md
+ku_type: person
+doc_id: ch28-united-states
+independence_group: book_ch28-united-states
+evidence:
+- evidence_id: evd-dunbar-wormley-001
+  field: 创作过程/任职
+  source_id: ch28-united-states
+  source_span: L194
+  original_quote: 在印第安纳，邓巴公司（Dunbar Company）雇佣了曾为芝加哥的马歇尔·菲尔德百货公司设计传统家具的设计师爱德华·沃姆利（Edward Wormley, 1907—1995），从1931年开始同时销售传统和现代风格的两种家具。
+  claim_scope: basic_fact
+  accessed_date: null
+- evidence_id: evd-dunbar-wormley-002
+  field: 创作过程/双线
+  source_id: ch28-united-states
+  source_span: L194
+  original_quote: 虽然沃姆利开始设计古董家具，但他很快就用新款家具填满了每个房间。
+  claim_scope: basic_fact
+  accessed_date: null
+- evidence_id: evd-dunbar-wormley-003
+  field: 创作过程/转折
+  source_id: ch28-united-states
+  source_span: L194
+  original_quote: 到了1944年，邓巴公司的现代家具备受欢迎，他们因此减少了传统家具的生产。
+  claim_scope: basic_fact
+  accessed_date: null

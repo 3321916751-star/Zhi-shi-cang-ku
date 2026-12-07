@@ -1,0 +1,39 @@
+# 证据表 · marli-ehrmann-new-bauhaus
+# 生成：scripts/build_evidence.py（evidence_id / source_id / source_span / original_quote 不要手改）
+# 手填：field =「<字段组>/<项目>」，claim_scope = 五级之一
+# 空 field 或空 claim_scope 视为未登记，check_evidence.py 报 E。
+schema_version: 1
+kind: evidence-table
+ku_id: persons/marli-ehrmann-new-bauhaus.md
+ku_type: person
+doc_id: ch28-united-states
+independence_group: book_ch28-united-states
+evidence:
+- evidence_id: evd-marli-ehrmann-new-bauhaus-001
+  field: 创作过程/获奖
+  source_id: ch28-united-states
+  source_span: L709
+  original_quote: “有机家居设计展”的纺织品竞赛一等奖的获奖者是玛丽·埃尔曼（Marli Ehrmann, 1904—1982），她曾在包豪斯学习纺织品设计，那时她在芝加哥设计学校负责纺织品设计专业。
+  claim_scope: basic_fact
+  accessed_date: null
+- evidence_id: evd-marli-ehrmann-new-bauhaus-002
+  field: 创作过程/任职
+  source_id: ch28-united-states
+  source_span: L709
+  original_quote: 这家学校的负责人是前包豪斯教师拉兹洛·莫霍利-纳吉。
+  claim_scope: basic_fact
+  accessed_date: null
+- evidence_id: evd-marli-ehrmann-new-bauhaus-003
+  field: 创作过程/学校
+  source_id: ch28-united-states
+  source_span: L709
+  original_quote: 1937年他受民间组织“艺术与工业联合会”的邀请来到芝加哥，负责一所最初叫作“新包豪斯”的设计学校。
+  claim_scope: basic_fact
+  accessed_date: null
+- evidence_id: evd-marli-ehrmann-new-bauhaus-004
+  field: 创作过程/学校
+  source_id: ch28-united-states
+  source_span: L709
+  original_quote: 莫霍利担任校长的十年中，学 校也经历了一些变化，1937年开办时叫“新包豪斯”，1942年改建为一所设计学校，1944年后改为设计学院。
+  claim_scope: basic_fact
+  accessed_date: null

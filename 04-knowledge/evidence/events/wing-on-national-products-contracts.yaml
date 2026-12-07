@@ -1,0 +1,25 @@
+# 证据表 · wing-on-national-products-contracts
+# 生成：scripts/build_evidence.py（evidence_id / source_id / source_span / original_quote 不要手改）
+# 手填：field =「<字段组>/<项目>」，claim_scope = 五级之一
+# 空 field 或空 claim_scope 视为未登记，check_evidence.py 报 E。
+schema_version: 1
+kind: evidence-table
+ku_id: events/wing-on-national-products-contracts.md
+ku_type: event
+doc_id: ch35-asia-china-siam
+independence_group: book_ch35-asia-china-siam
+evidence:
+- evidence_id: evd-wing-on-national-products-contracts-001
+  field: 创作过程/要求
+  source_id: ch35-asia-china-siam
+  source_span: L128
+  original_quote: 国货运动也影响了上海的百货商店，它们必须满足“买国货”的要求。
+  claim_scope: basic_fact
+  accessed_date: null
+- evidence_id: evd-wing-on-national-products-contracts-002
+  field: 创作过程/签约
+  source_id: ch35-asia-china-siam
+  source_span: L128
+  original_quote: 1930年，永安百货商场与约70家国内供应商签约，并为它们提供海外最新潮流样本以助其生产出高水准商品，同时还派出自己的技术人员为它们提供所需服务。
+  claim_scope: basic_fact
+  accessed_date: null

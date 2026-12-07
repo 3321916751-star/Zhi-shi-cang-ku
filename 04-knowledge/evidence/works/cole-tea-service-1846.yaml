@@ -1,0 +1,39 @@
+# 证据表 · cole-tea-service-1846
+# 生成：scripts/build_evidence.py（evidence_id / source_id / source_span / original_quote 不要手改）
+# 手填：field =「<字段组>/<项目>」，claim_scope = 五级之一
+# 空 field 或空 claim_scope 视为未登记，check_evidence.py 报 E。
+schema_version: 1
+kind: evidence-table
+ku_id: works/cole-tea-service-1846.md
+ku_type: work
+doc_id: ch09-exhibitions-britain
+independence_group: book_ch09-exhibitions-britain
+evidence:
+- evidence_id: evd-cole-tea-service-1846-001
+  field: 基本信息/年代
+  source_id: ch09-exhibitions-britain
+  source_span: L42
+  original_quote: 在艺术制造领域，科尔唯一的作品是他在1846年为参加艺术协会（Society of Arts）举办的竞赛而设计的日用茶具（图9.01）。
+  claim_scope: basic_fact
+  accessed_date: null
+- evidence_id: evd-cole-tea-service-1846-002
+  field: 基本信息/材质
+  source_id: ch09-exhibitions-britain
+  source_span: L42
+  original_quote: 科尔在装饰艺术上没有接受过训练，但在对茶壶、碗、杯子、碟子和奶壶的素白色骨瓷设计上，体现出他崇尚简约的理念和风格。
+  claim_scope: basic_fact
+  accessed_date: null
+- evidence_id: evd-cole-tea-service-1846-003
+  field: 创作过程/装饰
+  source_id: ch09-exhibitions-britain
+  source_span: L42
+  original_quote: 茶具的主要装饰元素是，作为茶壶把手的公羊羊头造型以及作为壶嘴的另一种动物头造型。
+  claim_scope: basic_fact
+  accessed_date: null
+- evidence_id: evd-cole-tea-service-1846-004
+  field: 创作过程/生产
+  source_id: ch09-exhibitions-britain
+  source_span: L42
+  original_quote: 科尔说服了著名的瓷器制造商明顿（Minton）以他为名生产这套茶具，后来的销售情况非常理想。
+  claim_scope: basic_fact
+  accessed_date: null

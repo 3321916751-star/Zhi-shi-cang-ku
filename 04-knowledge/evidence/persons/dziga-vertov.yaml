@@ -1,0 +1,32 @@
+# 证据表 · dziga-vertov
+# 生成：scripts/build_evidence.py（evidence_id / source_id / source_span / original_quote 不要手改）
+# 手填：field =「<字段组>/<项目>」，claim_scope = 五级之一
+# 空 field 或空 claim_scope 视为未登记，check_evidence.py 报 E。
+schema_version: 1
+kind: evidence-table
+ku_id: persons/dziga-vertov.md
+ku_type: person
+doc_id: ch20-soviet-union
+independence_group: book_ch20-soviet-union
+evidence:
+- evidence_id: evd-dziga-vertov-001
+  field: 基本信息/生卒
+  source_id: ch20-soviet-union
+  source_span: L242
+  original_quote: 吉加·维尔托夫（Dziga Vertov, 1896—1954）是新闻短片导演界的一位前辈，同时也是苏联最重要的电影理论家之一。
+  claim_scope: basic_fact
+  accessed_date: null
+- evidence_id: evd-dziga-vertov-002
+  field: 创作过程/作品
+  source_id: ch20-soviet-union
+  source_span: L242
+  original_quote: 他在1917年担任苏联第一部新闻短片的编辑，后来又在1922年至1925年间制作了自己的月刊新闻电影《电影真理》（Kino Pravda）。
+  claim_scope: basic_fact
+  accessed_date: null
+- evidence_id: evd-dziga-vertov-003
+  field: 创作过程/观点
+  source_id: ch20-soviet-union
+  source_span: L242
+  original_quote: 维尔托夫相信摄像机可以以一种人眼无法做到的方式来揭露世界。
+  claim_scope: basic_fact
+  accessed_date: null

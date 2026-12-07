@@ -1,0 +1,39 @@
+# 证据表 · gutenberg-bible
+# 生成：scripts/build_evidence.py（evidence_id / source_id / source_span / original_quote 不要手改）
+# 手填：field =「<字段组>/<项目>」，claim_scope = 五级之一
+# 空 field 或空 claim_scope 视为未登记，check_evidence.py 报 E。
+schema_version: 1
+kind: evidence-table
+ku_id: publications/gutenberg-bible.md
+ku_type: publication
+doc_id: ch06-renaissance-ottoman
+independence_group: book_ch06-renaissance-ottoman
+evidence:
+- evidence_id: evd-gutenberg-bible-001
+  field: 基本信息/年代
+  source_id: ch06-renaissance-ottoman
+  source_span: L189
+  original_quote: 1450 到 1455 年间，古腾堡为了完成第一本《圣经》的印刷做出了一系列努力，但这是一个令人悲伤的故事。
+  claim_scope: basic_fact
+  accessed_date: null
+- evidence_id: evd-gutenberg-bible-002
+  field: 创作过程/出版
+  source_id: ch06-renaissance-ottoman
+  source_span: L193
+  original_quote: 之后，福斯特与皮特达成共同印刷《圣经》的协议，并使其于1455年问世。
+  claim_scope: basic_fact
+  accessed_date: null
+- evidence_id: evd-gutenberg-bible-003
+  field: 评价与研究/版式
+  source_id: ch06-renaissance-ottoman
+  source_span: L195
+  original_quote: 这本书设计精美，每页设计了两个42行的分栏，两个分栏在栏边留出了很大的空白。
+  claim_scope: basic_fact
+  accessed_date: null
+- evidence_id: evd-gutenberg-bible-004
+  field: 评价与研究/字型规模
+  source_id: ch06-renaissance-ottoman
+  source_span: L195
+  original_quote: 古腾堡的一副字型包括了290种活字，其中包含了几种不同的字体和两三个或更多字母组成的连体字。
+  claim_scope: basic_fact
+  accessed_date: null

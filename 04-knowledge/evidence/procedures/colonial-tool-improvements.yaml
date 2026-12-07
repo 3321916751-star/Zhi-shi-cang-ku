@@ -1,0 +1,32 @@
+# 证据表 · colonial-tool-improvements
+# 生成：scripts/build_evidence.py（evidence_id / source_id / source_span / original_quote 不要手改）
+# 手填：field =「<字段组>/<项目>」，claim_scope = 五级之一
+# 空 field 或空 claim_scope 视为未登记，check_evidence.py 报 E。
+schema_version: 1
+kind: evidence-table
+ku_id: procedures/colonial-tool-improvements.md
+ku_type: procedure
+doc_id: ch07-cultural-encounters
+independence_group: book_ch07-cultural-encounters
+evidence:
+- evidence_id: evd-colonial-tool-improvements-001
+  field: 创作过程/镰刀
+  source_id: ch07-cultural-encounters
+  source_span: L220
+  original_quote: 效仿斧子的改进，新英格兰的农民也把欧洲较短的镰刀加长、加弯，这样能在农田中站得稍直，工作更久也不会疲惫。
+  claim_scope: basic_fact
+  accessed_date: null
+- evidence_id: evd-colonial-tool-improvements-002
+  field: 评价与研究/意义
+  source_id: ch07-cultural-encounters
+  source_span: L222
+  original_quote: 工具的不断改进最终为美洲生产力的发展提供了坚实的基础。
+  claim_scope: source_claim
+  accessed_date: null
+- evidence_id: evd-colonial-tool-improvements-003
+  field: 评价与研究/创新主体
+  source_id: ch07-cultural-encounters
+  source_span: L224
+  original_quote: 改良斧头和镰刀的人既不是工匠也不是工程师，他们是务实的普通人，其创新的设计更像是朴素的手工改进，而非传统手艺。
+  claim_scope: source_claim
+  accessed_date: null

@@ -1,0 +1,18 @@
+# 证据表 · phoenix-settlement
+# 生成：scripts/build_evidence.py（evidence_id / source_id / source_span / original_quote 不要手改）
+# 手填：field =「<字段组>/<项目>」，claim_scope = 五级之一
+# 空 field 或空 claim_scope 视为未登记，check_evidence.py 报 E。
+schema_version: 1
+kind: evidence-table
+ku_id: places/phoenix-settlement.md
+ku_type: place
+doc_id: ch34-asia-india-burma
+independence_group: book_ch34-asia-india-burma
+evidence:
+- evidence_id: evd-phoenix-settlement-001
+  field: 创作过程/计划
+  source_id: ch34-asia-india-burma
+  source_span: L99
+  original_quote: 1904年，尚在南非的甘地开始了“凤凰住宅”（Phoenix Settlement）项目，他希望建造一个能够自我维护的社区，但不久之后就因政治工作的问题而不得不离开此地。
+  claim_scope: basic_fact
+  accessed_date: null

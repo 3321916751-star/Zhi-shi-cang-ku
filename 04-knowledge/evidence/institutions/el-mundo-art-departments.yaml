@@ -1,0 +1,32 @@
+# 证据表 · el-mundo-art-departments
+# 生成：scripts/build_evidence.py（evidence_id / source_id / source_span / original_quote 不要手改）
+# 手填：field =「<字段组>/<项目>」，claim_scope = 五级之一
+# 空 field 或空 claim_scope 视为未登记，check_evidence.py 报 E。
+schema_version: 1
+kind: evidence-table
+ku_id: institutions/el-mundo-art-departments.md
+ku_type: institution
+doc_id: ch29-latin-america-caribbean
+independence_group: book_ch29-latin-america-caribbean
+evidence:
+- evidence_id: evd-el-mundo-art-departments-001
+  field: 创作过程/部门
+  source_id: ch29-latin-america-caribbean
+  source_span: L251
+  original_quote: 该杂志社有三个视觉创作部门：一个负责创作原创艺术作品，另一个负责版画制作，第三个负责摄影。
+  claim_scope: basic_fact
+  accessed_date: null
+- evidence_id: evd-el-mundo-art-departments-002
+  field: 创作过程/委托
+  source_id: ch29-latin-america-caribbean
+  source_span: L251
+  original_quote: 原创绘画和版画也委托一些已有建树的艺术家创作。
+  claim_scope: basic_fact
+  accessed_date: null
+- evidence_id: evd-el-mundo-art-departments-003
+  field: 创作过程/产出
+  source_id: ch29-latin-america-caribbean
+  source_span: L251
+  original_quote: 他们创作封面、 插图文学作品，有时也设计装饰性图案。
+  claim_scope: basic_fact
+  accessed_date: null

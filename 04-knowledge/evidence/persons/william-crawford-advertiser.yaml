@@ -1,0 +1,32 @@
+# 证据表 · william-crawford-advertiser
+# 生成：scripts/build_evidence.py（evidence_id / source_id / source_span / original_quote 不要手改）
+# 手填：field =「<字段组>/<项目>」，claim_scope = 五级之一
+# 空 field 或空 claim_scope 视为未登记，check_evidence.py 报 E。
+schema_version: 1
+kind: evidence-table
+ku_id: persons/william-crawford-advertiser.md
+ku_type: person
+doc_id: ch23-britain
+independence_group: book_ch23-britain
+evidence:
+- evidence_id: evd-william-crawford-advertiser-001
+  field: 基本信息/身份
+  source_id: ch23-britain
+  source_span: L8
+  original_quote: 营销管理局的顾问团成员中就有威廉·克洛福德（William Crawford, 1840—1922）爵士，他是英国广告代理商行业的领导者之一，曾经主持过公众委员会（Publicity Committee）的工作；顾问团还包括弗兰克·皮克（Frank Pick），他曾经是海报小组委员会（Poster Sub-Committee）的负责人。
+  claim_scope: basic_fact
+  accessed_date: null
+- evidence_id: evd-william-crawford-advertiser-002
+  field: 创作过程/国际经验
+  source_id: ch23-britain
+  source_span: L382
+  original_quote: 克劳福德在柏林弄了一间办公室，所以对德国的广告与设计趋势很熟悉。
+  claim_scope: basic_fact
+  accessed_date: null
+- evidence_id: evd-william-crawford-advertiser-003
+  field: 创作过程/活动
+  source_id: ch23-britain
+  source_span: L380
+  original_quote: 尽管在零售广告中比较成功，威廉·克洛福德将主要精力用在公众活动上，他受雇于各种政府部门，在帝国营销管理局（Empire Marketing Board）中也很活跃，还主持了1931年的英国大采购（Buy British）活动。
+  claim_scope: basic_fact
+  accessed_date: null

@@ -1,0 +1,53 @@
+# 证据表 · council-for-art-and-industry
+# 生成：scripts/build_evidence.py（evidence_id / source_id / source_span / original_quote 不要手改）
+# 手填：field =「<字段组>/<项目>」，claim_scope = 五级之一
+# 空 field 或空 claim_scope 视为未登记，check_evidence.py 报 E。
+schema_version: 1
+kind: evidence-table
+ku_id: institutions/council-for-art-and-industry.md
+ku_type: institution
+doc_id: ch23-britain
+independence_group: book_ch23-britain
+evidence:
+- evidence_id: evd-council-for-art-and-industry-001
+  field: 基本信息/主席
+  source_id: ch23-britain
+  source_span: L106
+  original_quote: 艺术与工业委员会是由弗兰克·皮克作为主席领导的，他是优秀设计的 强大提倡者与推动力。
+  claim_scope: basic_fact
+  accessed_date: null
+- evidence_id: evd-council-for-art-and-industry-002
+  field: 创作过程/成员
+  source_id: ch23-britain
+  source_span: L106
+  original_quote: 这个委员会的成员包括实业家、设计师和批评家，其中只有一个是女性。
+  claim_scope: basic_fact
+  accessed_date: null
+- evidence_id: evd-council-for-art-and-industry-003
+  field: 创作过程/经费
+  source_id: ch23-britain
+  source_span: L106
+  original_quote: 尽管艺术与工业委员会是由政府成立的，但是并没有政府的年度资助，于是委员会不得不以项目基础来向政府寻求财政支持。
+  claim_scope: basic_fact
+  accessed_date: null
+- evidence_id: evd-council-for-art-and-industry-004
+  field: 评价与研究/定位
+  source_id: ch23-britain
+  source_span: L106
+  original_quote: 跟不依赖于德国政府的德意志工艺联盟（Deutscher Werkbund）不一样，艺术和工业委员会是第一个由政府机构任命的设计促进组织之一。
+  claim_scope: basic_fact
+  accessed_date: null
+- evidence_id: evd-council-for-art-and-industry-005
+  field: 创作过程/报告
+  source_id: ch23-britain
+  source_span: L106
+  original_quote: 20世纪30年代，艺术与工业委员会发布过好几个报告，通过这些报告，它试图想让英国海外贸易政策认可设计并将其作为关键的方面。
+  claim_scope: basic_fact
+  accessed_date: null
+- evidence_id: evd-council-for-art-and-industry-006
+  field: 创作过程/目标
+  source_id: ch23-britain
+  source_span: L106
+  original_quote: 委员会也在国内消费者中努力提升优秀设计的价值，也广泛传播过自从1915年工业设计协会成立以来所一直努力的目标。
+  claim_scope: basic_fact
+  accessed_date: null

@@ -1,0 +1,39 @@
+# 证据表 · mingei-class-gender-basis
+# 生成：scripts/build_evidence.py（evidence_id / source_id / source_span / original_quote 不要手改）
+# 手填：field =「<字段组>/<项目>」，claim_scope = 五级之一
+# 空 field 或空 claim_scope 视为未登记，check_evidence.py 报 E。
+schema_version: 1
+kind: evidence-table
+ku_id: terms/mingei-class-gender-basis.md
+ku_type: term
+doc_id: ch36-asia-japan
+independence_group: book_ch36-asia-japan
+evidence:
+- evidence_id: evd-mingei-class-gender-basis-001
+  field: 创作过程/呼吁
+  source_id: ch36-asia-japan
+  source_span: L136
+  original_quote: 基姆·勃兰特呼吁公众对新兴民间艺术工艺品的阶级和性别基础的关注。
+  claim_scope: basic_fact
+  accessed_date: null
+- evidence_id: evd-mingei-class-gender-basis-002
+  field: 创作过程/消费群体
+  source_id: ch36-asia-japan
+  source_span: L136
+  original_quote: 尽管在他看来，民间艺术工艺品应是家家必备，但事实上，富裕的城市中产阶级成为主要的消费群体。
+  claim_scope: basic_fact
+  accessed_date: null
+- evidence_id: evd-mingei-class-gender-basis-003
+  field: 创作过程/主妇
+  source_id: ch36-asia-japan
+  source_span: L136
+  original_quote: 能引起主妇购买欲的产品主要是家用产品，包括餐巾纸、桌布、灯罩、手巾、窗帘和垫子。
+  claim_scope: basic_fact
+  accessed_date: null
+- evidence_id: evd-mingei-class-gender-basis-004
+  field: 创作过程/转折
+  source_id: ch36-asia-japan
+  source_span: L136
+  original_quote: 在日本军队向中国宣战期间，它不再是向特权阶级宣传一种新的城市生活方式，而是用于增强民族的凝聚力的一种手段，从而有助于构建日本操控的统一亚洲或大东亚共荣圈。
+  claim_scope: basic_fact
+  accessed_date: null

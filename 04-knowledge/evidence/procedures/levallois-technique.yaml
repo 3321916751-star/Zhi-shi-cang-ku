@@ -1,0 +1,32 @@
+# 证据表 · levallois-technique
+# 生成：scripts/build_evidence.py（evidence_id / source_id / source_span / original_quote 不要手改）
+# 手填：field =「<字段组>/<项目>」，claim_scope = 五级之一
+# 空 field 或空 claim_scope 视为未登记，check_evidence.py 报 E。
+schema_version: 1
+kind: evidence-table
+ku_id: procedures/levallois-technique.md
+ku_type: procedure
+doc_id: ch01-prehistory
+independence_group: book_ch01-prehistory
+evidence:
+- evidence_id: evd-levallois-technique-001
+  field: 名称/所属工业
+  source_id: ch01-prehistory
+  source_span: L75
+  original_quote: “Mode 3”，亦即莫斯特（Mousterian）类型，由阿舍利石器演变而来，其特点是由一种被称为勒瓦卢瓦技术（Levallois technique）的复杂工序制作而成
+  claim_scope: basic_fact
+  accessed_date: null
+- evidence_id: evd-levallois-technique-002
+  field: 步骤/一 修核
+  source_id: ch01-prehistory
+  source_span: L75
+  original_quote: 该技术是一种系统的方法，它能将鳞片石石芯像龟甲一样通体磨光。这种技术与穴居人有关
+  claim_scope: source_claim
+  accessed_date: null
+- evidence_id: evd-levallois-technique-003
+  field: 基本信息/关联人群
+  source_id: ch01-prehistory
+  source_span: L75
+  original_quote: 穴居人是现代人或智人的一个亚种群，最初出现于600,000年到350,000年前
+  claim_scope: basic_fact
+  accessed_date: null

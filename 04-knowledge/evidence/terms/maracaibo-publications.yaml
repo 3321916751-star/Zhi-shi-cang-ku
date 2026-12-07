@@ -1,0 +1,18 @@
+# 证据表 · maracaibo-publications
+# 生成：scripts/build_evidence.py（evidence_id / source_id / source_span / original_quote 不要手改）
+# 手填：field =「<字段组>/<项目>」，claim_scope = 五级之一
+# 空 field 或空 claim_scope 视为未登记，check_evidence.py 报 E。
+schema_version: 1
+kind: evidence-table
+ku_id: terms/maracaibo-publications.md
+ku_type: term
+doc_id: ch30-latin-america-south
+independence_group: book_ch30-latin-america-south
+evidence:
+- evidence_id: evd-maracaibo-publications-001
+  field: 创作过程/传统
+  source_id: ch30-latin-america-south
+  source_span: L408
+  original_quote: 除了加拉加斯，祖利亚州州府马拉开波市也有着悠久的出版历史，该市曾发行过杂志《祖利亚插图》（El Zulia Ilustrado, 1888—1891）以及在1879年至1917年之间行销的日报《留声机》（El Fonógrafo）等。
+  claim_scope: basic_fact
+  accessed_date: null

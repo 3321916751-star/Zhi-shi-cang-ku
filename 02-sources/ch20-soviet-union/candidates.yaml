@@ -1,0 +1,5987 @@
+doc_id: ch20-soviet-union
+generated_by: scripts/scan_candidates.py
+rule: 词形信号只用于召回；type_hint 不构成类型判断，见 decisions.yaml
+counts:
+  candidates: 379
+candidates:
+- name: 科高等艺术暨技术
+  name_en: ''
+  names_in_text:
+  - 科高等艺术暨技术
+  type_hint: procedure
+  hint_by:
+  - 词尾「技术」
+  segments:
+  - c20.s06.p01
+  - c20.s06.p02
+  - c20.s06.p04
+  - c20.s06.p08
+  - c20.s07.p05
+  - c20.s07.p06
+  - c20.s07.p07
+  - c20.s08.p08
+  - c20.s10.p14
+  - c20.s11.p11
+  - c20.s11.p12
+  - c20.s11.p18
+  - c20.s13.p02
+  - c20.s13.p06
+  lines:
+  - 177
+  - 179
+  - 183
+  - 202
+  - 222
+  - 224
+  - 226
+  - 274
+  - 323
+  - 368
+  - 381
+  - 401
+  - 409
+  - 417
+  sample_sentence: 1920年11月29日列宁签署了一条国家法令，允许建立莫斯科高等艺术暨技术学院（Vkhutemas），这是一所为工业行业培养艺术和设计大师的新式学校。
+  mentions: 15
+  status: candidate
+  figures: []
+- name: 莫塞普罗姆
+  name_en: ''
+  names_in_text:
+  - 莫塞普罗姆
+  type_hint: term
+  hint_by:
+  - 引号内术语
+  segments:
+  - c20.s10.p04
+  - c20.s10.p06
+  - c20.s10.p07
+  lines:
+  - 296
+  - 300
+  - 302
+  sample_sentence: 由于俄国的商业艺术家先前没有接受过商业广告方面的训练，并且此前国内也没有做广告的传统，苏俄设计师们不得不自己探索道路。
+  mentions: 9
+  status: candidate
+  figures: []
+- name: 艺术文化
+  name_en: ''
+  names_in_text:
+  - 艺术文化
+  type_hint: procedure
+  hint_by:
+  - 词尾「文化」
+  segments:
+  - c20.s04.p04
+  - c20.s06.p04
+  - c20.s07.p01
+  - c20.s10.p15
+  lines:
+  - 132
+  - 183
+  - 214
+  - 325
+  sample_sentence: 1920年3月由艺术部设立的“艺术文化学院”（INKhUK）就是争论的中心。
+  mentions: 7
+  status: candidate
+  figures: []
+- name: 罗斯塔之窗
+  name_en: ''
+  names_in_text:
+  - 罗斯塔之窗
+  type_hint: term
+  hint_by:
+  - 引号内术语
+  segments:
+  - c20.s02.p13
+  - c20.s10.p09
+  - c20.s11.p17
+  lines:
+  - 80
+  - 313
+  - 399
+  sample_sentence: 的来自亚麻油毡版。
+  mentions: 5
+  status: candidate
+  figures: []
+- name: 《左派艺术》
+  name_en: ''
+  names_in_text:
+  - 《左派艺术》
+  type_hint: publication
+  hint_by:
+  - 书名号
+  segments:
+  - c20.s11.p05
+  - c20.s11.p06
+  - c20.s11.p10
+  lines:
+  - 343
+  - 351
+  - 366
+  sample_sentence: 在纺织品、剧院场景和电影海报的设计中，构成主义美学的作品占据了中心地位。
+  mentions: 4
+  status: candidate
+  figures: []
+- name: 《第三国际纪念塔》
+  name_en: ''
+  names_in_text:
+  - 《第三国际纪念塔》
+  type_hint: publication
+  hint_by:
+  - 书名号
+  segments:
+  - c20.s04.p08
+  - c20.s04.p10
+  lines:
+  - 151
+  - 163
+  sample_sentence: 比“美术、雕塑与建筑的结合体”小组的画家和建筑师设计的作品更有雄心的是艺术部画家——弗拉基米尔·塔特林（Vladimir Tatlin, 1885—1953）创
+  mentions: 3
+  status: candidate
+  figures: []
+- name: 塞利姆·卡恩·马戈梅多夫
+  name_en: Selim Khan-Magomedov
+  names_in_text:
+  - 塞利姆·卡恩·马戈梅多夫
+  - Selim Khan-Magomedov
+  type_hint: person
+  hint_by:
+  - 中文名+括号英文名
+  segments:
+  - c20.s06.p08
+  - c20.s13.p01
+  - c20.s13.p06
+  lines:
+  - 202
+  - 407
+  - 417
+  sample_sentence: 由于金工和木工课程的实践性较强，在俄国国内工业设计的职业也鲜为人知，很少有学生进入这两个系学习。
+  mentions: 3
+  status: candidate
+  figures: []
+- name: 夹板
+  name_en: ''
+  names_in_text:
+  - 夹板
+  type_hint: term
+  hint_by:
+  - 引号内术语
+  segments:
+  - c20.s02.p06
+  - c20.s02.p13
+  lines:
+  - 49
+  - 80
+  sample_sentence: 在这些海报中，写实手法比象征手法更为常见。
+  mentions: 3
+  status: candidate
+  figures: []
+- name: 结合体
+  name_en: ''
+  names_in_text:
+  - 结合体
+  type_hint: term
+  hint_by:
+  - 引号内术语
+  segments:
+  - c20.s04.p07
+  - c20.s04.p08
+  lines:
+  - 149
+  - 151
+  sample_sentence: 艺术部的理论家和画家不仅发起了一场关于生产艺术的争论，他们也有志于探索新的社会主义国家将会采用何种外观的建筑和纪念碑。
+  mentions: 3
+  status: candidate
+  figures: []
+- name: 艺术世界
+  name_en: ''
+  names_in_text:
+  - 艺术世界
+  type_hint: term
+  hint_by:
+  - 引号内术语
+  segments:
+  - c20.s01.p03
+  - c20.s01.p05
+  - c20.s02.p18
+  lines:
+  - 12
+  - 27
+  - 97
+  sample_sentence: 很多漫画家为了俄国期刊发展到艺术学院接受训练，师从已有成就的画家，如圣彼得堡的伊利娅·列平（Ilya Repin, 1844—1930）和莫斯科的瓦伦汀·谢罗夫
+  mentions: 3
+  status: candidate
+  figures: []
+- name: 《两个正方形的故事》
+  name_en: ''
+  names_in_text:
+  - 《两个正方形的故事》
+  type_hint: publication
+  hint_by:
+  - 书名号
+  segments:
+  - c20.s03.p05
+  - c20.s03.p06
+  lines:
+  - 120
+  - 122
+  sample_sentence: 利西茨基也设计了一本儿童读物《两个正方形的故事》（About Two Squares），画中的红黑色正方形源自马列维奇的作画形式（彩图02）。
+  mentions: 2
+  status: candidate
+  figures: []
+- name: 《关于它》
+  name_en: ''
+  names_in_text:
+  - 《关于它》
+  type_hint: publication
+  hint_by:
+  - 书名号
+  segments:
+  - c20.s11.p08
+  - c20.s11.p13
+  lines:
+  - 355
+  - 383
+  sample_sentence: 1923年，罗德琴科为马雅科夫斯基的诗作《关于它》（Pro Eto，图20.16和图20.17）设计封面，这部作品讲述了诗人和他的爱人莉莉·布里克（Lili B
+  mentions: 2
+  status: candidate
+  figures: []
+- name: 《小道消息》
+  name_en: ''
+  names_in_text:
+  - 《小道消息》
+  type_hint: publication
+  hint_by:
+  - 书名号
+  segments:
+  - c20.s10.p15
+  lines:
+  - 325
+  sample_sentence: 与鼓动性广告的技巧相比，这些电影海报的设计师们试图捕捉一部电影的气氛或风格。
+  mentions: 2
+  status: candidate
+  figures: []
+- name: 《新左派艺术》
+  name_en: ''
+  names_in_text:
+  - 《新左派艺术》
+  type_hint: publication
+  hint_by:
+  - 书名号
+  segments:
+  - c20.s11.p10
+  lines:
+  - 366
+  sample_sentence: 片的使用激发了罗德琴科的摄影兴趣，这促成了他后来在书籍杂志封面上更多地使用照片，并且最终成为一名杰出的摄影师。
+  mentions: 2
+  status: candidate
+  figures: []
+- name: 《电影》
+  name_en: ''
+  names_in_text:
+  - 《电影》
+  type_hint: publication
+  hint_by:
+  - 书名号
+  segments:
+  - c20.s11.p05
+  - c20.s11.p06
+  lines:
+  - 343
+  - 351
+  sample_sentence: 在纺织品、剧院场景和电影海报的设计中，构成主义美学的作品占据了中心地位。
+  mentions: 2
+  status: candidate
+  figures: []
+- name: 《电影真理》
+  name_en: ''
+  names_in_text:
+  - 《电影真理》
+  type_hint: publication
+  hint_by:
+  - 书名号
+  segments:
+  - c20.s08.p01
+  lines:
+  - 242
+  sample_sentence: 列宁很清楚电影可以作为一种政治宣传工具。
+  mentions: 2
+  status: candidate
+  figures: []
+- name: 《马戏团》
+  name_en: ''
+  names_in_text:
+  - 《马戏团》
+  type_hint: publication
+  hint_by:
+  - 书名号
+  segments:
+  - c20.s11.p17
+  lines:
+  - 399
+  sample_sentence: 项专门为儿童创立一种文学形式的计划。
+  mentions: 2
+  status: candidate
+  figures: []
+- name: 亚历山大·拉夫连基耶夫
+  name_en: Alexander Lavrentiev
+  names_in_text:
+  - 亚历山大·拉夫连基耶夫
+  - Alexander Lavrentiev
+  type_hint: person
+  hint_by:
+  - 中文名+括号英文名
+  segments:
+  - c20.s13.p01
+  - c20.s13.p06
+  lines:
+  - 407
+  - 417
+  sample_sentence: 俄国和苏联政治经济通史的资料来源包括唐纳德·特里高德（Donald Treadgold）和赫伯特·J.埃里森（Herbert J. Ellison）的《20世纪
+  mentions: 2
+  status: candidate
+  figures: []
+- name: 利亚·迪克曼
+  name_en: Leah Dickerman
+  names_in_text:
+  - 利亚·迪克曼
+  - Leah Dickerman
+  type_hint: person
+  hint_by:
+  - 中文名+括号英文名
+  segments:
+  - c20.s13.p01
+  - c20.s13.p03
+  lines:
+  - 407
+  - 411
+  sample_sentence: 俄国和苏联政治经济通史的资料来源包括唐纳德·特里高德（Donald Treadgold）和赫伯特·J.埃里森（Herbert J. Ellison）的《20世纪
+  mentions: 2
+  status: candidate
+  figures: []
+- name: 吉加·维尔托夫
+  name_en: Dziga Vertov
+  names_in_text:
+  - 吉加·维尔托夫
+  - Dziga Vertov
+  type_hint: person
+  hint_by:
+  - 中文名+括号英文名+生卒年1896—1954
+  - 中文名+括号英文名
+  segments:
+  - c20.s08.p01
+  - c20.s10.p04
+  lines:
+  - 242
+  - 296
+  sample_sentence: 列宁很清楚电影可以作为一种政治宣传工具。
+  mentions: 2
+  status: candidate
+  figures: []
+- name: 埃尔·利西茨基
+  name_en: ElLissitzky
+  names_in_text:
+  - 埃尔·利西茨基
+  - ElLissitzky
+  - El Lissitzky
+  type_hint: person
+  hint_by:
+  - 中文名+括号英文名+生卒年1890—1941
+  - 中文名+括号英文名
+  segments:
+  - c20.s03.p03
+  - c20.s08.p08
+  lines:
+  - 109
+  - 274
+  sample_sentence: 在维特伯斯克艺术学院，埃尔·利西茨基（ElLissitzky, 1890—1941）和马列维奇一样也偏爱至上主义，战前他曾在德国达姆施塔特市（Darmstadt
+  mentions: 2
+  status: candidate
+  figures:
+  - 图20.06
+  - 图20.18
+- name: 安东·拉温斯基
+  name_en: Anton Lavinsky
+  names_in_text:
+  - 安东·拉温斯基
+  - Anton Lavinsky
+  type_hint: person
+  hint_by:
+  - 中文名+括号英文名
+  segments:
+  - c20.s06.p09
+  - c20.s10.p10
+  lines:
+  - 204
+  - 315
+  sample_sentence: 在木工系成立初期，它的课程是基于工艺传统而非指向大规模生产而设计物品。
+  mentions: 2
+  status: candidate
+  figures: []
+- name: 弗拉基米尔·勒布德夫
+  name_en: Vladimir Lebedev
+  names_in_text:
+  - 弗拉基米尔·勒布德夫
+  - Vladimir Lebedev
+  type_hint: person
+  hint_by:
+  - 中文名+括号英文名+生卒年1891—1967
+  - 中文名+括号英文名
+  segments:
+  - c20.s02.p13
+  - c20.s11.p17
+  lines:
+  - 80
+  - 399
+  sample_sentence: 的来自亚麻油毡版。
+  mentions: 2
+  status: candidate
+  figures: []
+- name: 战时共产主义时期
+  name_en: ''
+  names_in_text:
+  - 战时共产主义时期
+  type_hint: term
+  hint_by:
+  - 词尾「时期」
+  segments:
+  - c20.s02.p02
+  - c20.s04.p10
+  lines:
+  - 33
+  - 163
+  sample_sentence: 到1918年年初，布尔什维克开始设立大 量政府部门，包括人民教育委员会（People's Commissariat of Enlightenment，即教育部）
+  mentions: 2
+  status: candidate
+  figures: []
+- name: 现代工业
+  name_en: ''
+  names_in_text:
+  - 现代工业
+  type_hint: procedure
+  hint_by:
+  - 词尾「工业」
+  segments:
+  - c20.s06.p07
+  - c20.s07.p07
+  lines:
+  - 189
+  - 226
+  sample_sentence: 1925年巴黎艺术装饰和现代工业国际博览会上，从罗德琴科为苏联展馆设计的工人俱乐部模型（图20.09）中可以明显看出他在家具设计方面使用了类似的方法。
+  mentions: 2
+  status: candidate
+  figures: []
+- name: 生物力学
+  name_en: ''
+  names_in_text:
+  - 生物力学
+  type_hint: term
+  hint_by:
+  - 引号内术语
+  segments:
+  - c20.s08.p02
+  - c20.s08.p04
+  lines:
+  - 251
+  - 255
+  sample_sentence: 维尔托夫与剧院导演弗谢沃洛德·梅耶赫德（Vsevolod Meyerhold, 1874—1940）都渴望突破传统电影的桎梏。
+  mentions: 2
+  status: candidate
+  figures: []
+- name: 金木系
+  name_en: ''
+  names_in_text:
+  - 金木系
+  type_hint: term
+  hint_by:
+  - 引号内术语
+  segments:
+  - c20.s06.p04
+  - c20.s07.p06
+  lines:
+  - 183
+  - 224
+  sample_sentence: 莫斯科高等艺术暨技术学院的教职工在全苏联所有不同的艺术流派中都有代表人物。
+  mentions: 2
+  status: candidate
+  figures: []
+- name: Proun
+  name_en: ''
+  names_in_text:
+  - Proun
+  type_hint: term
+  hint_by:
+  - 引号内术语
+  segments:
+  - c20.s03.p03
+  lines:
+  - 109
+  sample_sentence: 在维特伯斯克艺术学院，埃尔·利西茨基（ElLissitzky, 1890—1941）和马列维奇一样也偏爱至上主义，战前他曾在德国达姆施塔特市（Darmstadt
+  mentions: 1
+  status: candidate
+  figures: []
+- name: ‘莫塞普罗姆’才
+  name_en: ''
+  names_in_text:
+  - ‘莫塞普罗姆’才
+  type_hint: term
+  hint_by:
+  - 引号内术语
+  segments:
+  - c20.s10.p07
+  lines:
+  - 302
+  sample_sentence: 马雅科夫斯基和罗德琴科在为“莫塞普罗姆”的设计工作中注入了更为激进的广告感。
+  mentions: 1
+  status: candidate
+  figures: []
+- name: 《1905年俄罗斯的图形艺术》
+  name_en: ''
+  names_in_text:
+  - 《1905年俄罗斯的图形艺术》
+  type_hint: publication
+  hint_by:
+  - 书名号
+  segments:
+  - c20.s13.p05
+  lines:
+  - 415
+  sample_sentence: 苏珊·康普顿（Susan Compton）的《俄罗斯先锋派书籍，1917—1934》（Russian Avant-Garde Books, 1917—1934）
+  mentions: 1
+  status: candidate
+  figures: []
+- name: 《20世纪20年代的苏联商业设计》
+  name_en: ''
+  names_in_text:
+  - 《20世纪20年代的苏联商业设计》
+  type_hint: publication
+  hint_by:
+  - 书名号
+  segments:
+  - c20.s13.p03
+  lines:
+  - 411
+  sample_sentence: '彼得·凯内兹的《宣传国家的诞生：苏联动员群众的方法，1917—1929》（The Birth of the Propaganda State: Soviet M'
+  mentions: 1
+  status: candidate
+  figures: []
+- name: 《20世纪20年代的革命服装：苏联服装和纺织品》
+  name_en: ''
+  names_in_text:
+  - 《20世纪20年代的革命服装：苏联服装和纺织品》
+  type_hint: publication
+  hint_by:
+  - 书名号
+  segments:
+  - c20.s13.p05
+  lines:
+  - 415
+  sample_sentence: 苏珊·康普顿（Susan Compton）的《俄罗斯先锋派书籍，1917—1934》（Russian Avant-Garde Books, 1917—1934）
+  mentions: 1
+  status: candidate
+  figures: []
+- name: 《20世纪的俄罗斯》
+  name_en: ''
+  names_in_text:
+  - 《20世纪的俄罗斯》
+  type_hint: publication
+  hint_by:
+  - 书名号
+  segments:
+  - c20.s13.p01
+  lines:
+  - 407
+  sample_sentence: 俄国和苏联政治经济通史的资料来源包括唐纳德·特里高德（Donald Treadgold）和赫伯特·J.埃里森（Herbert J. Ellison）的《20世纪
+  mentions: 1
+  status: candidate
+  figures: []
+- name: 《“莫塞普罗姆”香烟女孩》
+  name_en: ''
+  names_in_text:
+  - 《“莫塞普罗姆”香烟女孩》
+  type_hint: publication
+  hint_by:
+  - 书名号
+  segments:
+  - c20.s10.p06
+  lines:
+  - 300
+  sample_sentence: “莫塞普罗姆”是罗德琴科和马雅科夫斯基最大的客户之一。
+  mentions: 1
+  status: candidate
+  figures: []
+- name: 《亚历山大·维斯宁和俄罗斯构成主义全集》
+  name_en: ''
+  names_in_text:
+  - 《亚历山大·维斯宁和俄罗斯构成主义全集》
+  type_hint: publication
+  hint_by:
+  - 书名号
+  segments:
+  - c20.s13.p01
+  lines:
+  - 407
+  sample_sentence: 俄国和苏联政治经济通史的资料来源包括唐纳德·特里高德（Donald Treadgold）和赫伯特·J.埃里森（Herbert J. Ellison）的《20世纪
+  mentions: 1
+  status: candidate
+  figures: []
+- name: 《亚历山大·罗德琴科》
+  name_en: ''
+  names_in_text:
+  - 《亚历山大·罗德琴科》
+  type_hint: publication
+  hint_by:
+  - 书名号
+  segments:
+  - c20.s13.p01
+  lines:
+  - 407
+  sample_sentence: 俄国和苏联政治经济通史的资料来源包括唐纳德·特里高德（Donald Treadgold）和赫伯特·J.埃里森（Herbert J. Ellison）的《20世纪
+  mentions: 1
+  status: candidate
+  figures: []
+- name: 《传统与革命：俄罗斯先锋派艺术中的犹太文艺复兴》
+  name_en: ''
+  names_in_text:
+  - 《传统与革命：俄罗斯先锋派艺术中的犹太文艺复兴》
+  type_hint: publication
+  hint_by:
+  - 书名号
+  segments:
+  - c20.s13.p01
+  lines:
+  - 407
+  sample_sentence: 俄国和苏联政治经济通史的资料来源包括唐纳德·特里高德（Donald Treadgold）和赫伯特·J.埃里森（Herbert J. Ellison）的《20世纪
+  mentions: 1
+  status: candidate
+  figures: []
+- name: 《你参加志愿军了吗？》
+  name_en: ''
+  names_in_text:
+  - 《你参加志愿军了吗？》
+  type_hint: publication
+  hint_by:
+  - 书名号
+  segments:
+  - c20.s02.p09
+  lines:
+  - 62
+  sample_sentence: 另一个偏爱现实主义风格的画家是德米特里·莫尔（Dmitry Moor, 1883—1946），他除了设计海报之外，还给宣传列车作画，也为不计其数的期刊创作讽刺画
+  mentions: 1
+  status: candidate
+  figures: []
+- name: 《俄罗斯先锋派书籍，1917—1934》
+  name_en: ''
+  names_in_text:
+  - 《俄罗斯先锋派书籍，1917—1934》
+  type_hint: publication
+  hint_by:
+  - 书名号
+  segments:
+  - c20.s13.p05
+  lines:
+  - 415
+  sample_sentence: 苏珊·康普顿（Susan Compton）的《俄罗斯先锋派书籍，1917—1934》（Russian Avant-Garde Books, 1917—1934）
+  mentions: 1
+  status: candidate
+  figures: []
+- name: 《俄罗斯先锋派图书，1910—1934》
+  name_en: ''
+  names_in_text:
+  - 《俄罗斯先锋派图书，1910—1934》
+  type_hint: publication
+  hint_by:
+  - 书名号
+  segments:
+  - c20.s13.p05
+  lines:
+  - 415
+  sample_sentence: 苏珊·康普顿（Susan Compton）的《俄罗斯先锋派书籍，1917—1934》（Russian Avant-Garde Books, 1917—1934）
+  mentions: 1
+  status: candidate
+  figures: []
+- name: 《俄罗斯先锋派电影海报》
+  name_en: ''
+  names_in_text:
+  - 《俄罗斯先锋派电影海报》
+  type_hint: publication
+  hint_by:
+  - 书名号
+  segments:
+  - c20.s13.p04
+  lines:
+  - 413
+  sample_sentence: Russische Plakatkunst des 20. Jahrhundert）。
+  mentions: 1
+  status: candidate
+  figures: []
+- name: 《俄罗斯先锋派：新视角》
+  name_en: ''
+  names_in_text:
+  - 《俄罗斯先锋派：新视角》
+  type_hint: publication
+  hint_by:
+  - 书名号
+  segments:
+  - c20.s13.p01
+  lines:
+  - 407
+  sample_sentence: 俄国和苏联政治经济通史的资料来源包括唐纳德·特里高德（Donald Treadgold）和赫伯特·J.埃里森（Herbert J. Ellison）的《20世纪
+  mentions: 1
+  status: candidate
+  figures: []
+- name: 《俄罗斯和苏联剧院，1905—1932》
+  name_en: ''
+  names_in_text:
+  - 《俄罗斯和苏联剧院，1905—1932》
+  type_hint: publication
+  hint_by:
+  - 书名号
+  segments:
+  - c20.s13.p05
+  lines:
+  - 415
+  sample_sentence: 苏珊·康普顿（Susan Compton）的《俄罗斯先锋派书籍，1917—1934》（Russian Avant-Garde Books, 1917—1934）
+  mentions: 1
+  status: candidate
+  figures: []
+- name: 《俄罗斯工业化：历史视角》
+  name_en: ''
+  names_in_text:
+  - 《俄罗斯工业化：历史视角》
+  type_hint: publication
+  hint_by:
+  - 书名号
+  segments:
+  - c20.s13.p01
+  lines:
+  - 407
+  sample_sentence: 俄国和苏联政治经济通史的资料来源包括唐纳德·特里高德（Donald Treadgold）和赫伯特·J.埃里森（Herbert J. Ellison）的《20世纪
+  mentions: 1
+  status: candidate
+  figures: []
+- name: 《俄罗斯构成主义》
+  name_en: ''
+  names_in_text:
+  - 《俄罗斯构成主义》
+  type_hint: publication
+  hint_by:
+  - 书名号
+  segments:
+  - c20.s13.p01
+  lines:
+  - 407
+  sample_sentence: 俄国和苏联政治经济通史的资料来源包括唐纳德·特里高德（Donald Treadgold）和赫伯特·J.埃里森（Herbert J. Ellison）的《20世纪
+  mentions: 1
+  status: candidate
+  figures: []
+- name: 《俄罗斯设计：传统与实践，1920—1960》
+  name_en: ''
+  names_in_text:
+  - 《俄罗斯设计：传统与实践，1920—1960》
+  type_hint: publication
+  hint_by:
+  - 书名号
+  segments:
+  - c20.s13.p06
+  lines:
+  - 417
+  sample_sentence: Textiles of the 1920s）中则阐释了服装的问题。
+  mentions: 1
+  status: candidate
+  figures: []
+- name: 《傻大哥》
+  name_en: ''
+  names_in_text:
+  - 《傻大哥》
+  type_hint: publication
+  hint_by:
+  - 书名号
+  segments:
+  - c20.s01.p03
+  lines:
+  - 12
+  sample_sentence: 很多漫画家为了俄国期刊发展到艺术学院接受训练，师从已有成就的画家，如圣彼得堡的伊利娅·列平（Ilya Repin, 1844—1930）和莫斯科的瓦伦汀·谢罗夫
+  mentions: 1
+  status: candidate
+  figures: []
+- name: 《先锋前沿：俄罗斯与西方，1910—1930》
+  name_en: ''
+  names_in_text:
+  - 《先锋前沿：俄罗斯与西方，1910—1930》
+  type_hint: publication
+  hint_by:
+  - 书名号
+  segments:
+  - c20.s13.p02
+  lines:
+  - 409
+  sample_sentence: 盖尔·哈里森·罗曼（Gail Harrison Roman）和弗吉尼亚·哈格尔施泰因·马奎特（Virginia Hagelstein Marquardt）在他们
+  mentions: 1
+  status: candidate
+  figures: []
+- name: 《共产党宣言》
+  name_en: ''
+  names_in_text:
+  - 《共产党宣言》
+  type_hint: publication
+  hint_by:
+  - 书名号
+  segments:
+  - c20.s02.p04
+  lines:
+  - 37
+  sample_sentence: 布尔什维克掌权后，列宁对于什么才是一种新的布尔什维克艺术毫无头绪。
+  mentions: 1
+  status: candidate
+  figures: []
+- name: 《冰淇淋》
+  name_en: ''
+  names_in_text:
+  - 《冰淇淋》
+  type_hint: publication
+  hint_by:
+  - 书名号
+  segments:
+  - c20.s11.p17
+  lines:
+  - 399
+  sample_sentence: 项专门为儿童创立一种文学形式的计划。
+  mentions: 1
+  status: candidate
+  figures: []
+- name: 《十月革命时期的艺术》
+  name_en: ''
+  names_in_text:
+  - 《十月革命时期的艺术》
+  type_hint: publication
+  hint_by:
+  - 书名号
+  segments:
+  - c20.s13.p06
+  lines:
+  - 417
+  sample_sentence: Textiles of the 1920s）中则阐释了服装的问题。
+  mentions: 1
+  status: candidate
+  figures: []
+- name: 《印刷生产》
+  name_en: ''
+  names_in_text:
+  - 《印刷生产》
+  type_hint: publication
+  hint_by:
+  - 书名号
+  segments:
+  - c20.s11.p14
+  lines:
+  - 393
+  sample_sentence: 20世纪20年代另一位活跃的出版设计师是所罗门·特林格特。
+  mentions: 1
+  status: candidate
+  figures: []
+- name: 《反乌托邦：1917至1946年间的罗德琴科、利西茨基和莫霍利·纳吉》
+  name_en: ''
+  names_in_text:
+  - 《反乌托邦：1917至1946年间的罗德琴科、利西茨基和莫霍利·纳吉》
+  type_hint: publication
+  hint_by:
+  - 书名号
+  segments:
+  - c20.s13.p01
+  lines:
+  - 407
+  sample_sentence: 俄国和苏联政治经济通史的资料来源包括唐纳德·特里高德（Donald Treadgold）和赫伯特·J.埃里森（Herbert J. Ellison）的《20世纪
+  mentions: 1
+  status: candidate
+  figures: []
+- name: 《发言人的论坛报》
+  name_en: ''
+  names_in_text:
+  - 《发言人的论坛报》
+  type_hint: publication
+  hint_by:
+  - 书名号
+  segments:
+  - c20.s03.p04
+  lines:
+  - 111
+  sample_sentence: 利西茨基加入了马列维奇组建的小组“新艺术拥护者”。
+  mentions: 1
+  status: candidate
+  figures: []
+- name: 《周四的男人》
+  name_en: ''
+  names_in_text:
+  - 《周四的男人》
+  type_hint: publication
+  hint_by:
+  - 书名号
+  segments:
+  - c20.s08.p06
+  lines:
+  - 270
+  sample_sentence: 在亚历山大·泰罗夫（Alexander Tairov）的卡莫尼剧院（Kamerny Theater），建筑师亚历山大·维斯宁（Alexander Vesnin,
+  mentions: 1
+  status: candidate
+  figures: []
+- name: 《唯一的孩子》
+  name_en: ''
+  names_in_text:
+  - 《唯一的孩子》
+  type_hint: publication
+  hint_by:
+  - 书名号
+  segments:
+  - c20.s11.p15
+  lines:
+  - 395
+  sample_sentence: 除了不断出版各种成人读物，也有许多儿童书籍面世。
+  mentions: 1
+  status: candidate
+  figures: []
+- name: 《图像的力量：列宁和斯大林时期的苏联政治海报》
+  name_en: ''
+  names_in_text:
+  - 《图像的力量：列宁和斯大林时期的苏联政治海报》
+  type_hint: publication
+  hint_by:
+  - 书名号
+  segments:
+  - c20.s13.p04
+  lines:
+  - 413
+  sample_sentence: Russische Plakatkunst des 20. Jahrhundert）。
+  mentions: 1
+  status: candidate
+  figures: []
+- name: 《圈套》
+  name_en: ''
+  names_in_text:
+  - 《圈套》
+  type_hint: publication
+  hint_by:
+  - 书名号
+  segments:
+  - c20.s01.p02
+  lines:
+  - 10
+  sample_sentence: 一些编辑和画家创办了近400个讽刺期刊来支持这项运动，年底开始出现一些名字激进的杂志，像是《机关枪》（Machine-Gun）、《弓箭》（Arrow）、《圈套》
+  mentions: 1
+  status: candidate
+  figures: []
+- name: 《地狱邮局》
+  name_en: ''
+  names_in_text:
+  - 《地狱邮局》
+  type_hint: publication
+  hint_by:
+  - 书名号
+  segments:
+  - c20.s01.p02
+  lines:
+  - 10
+  sample_sentence: 一些编辑和画家创办了近400个讽刺期刊来支持这项运动，年底开始出现一些名字激进的杂志，像是《机关枪》（Machine-Gun）、《弓箭》（Arrow）、《圈套》
+  mentions: 1
+  status: candidate
+  figures: []
+- name: 《埃尔·利西茨基：生活、书信与文章》
+  name_en: ''
+  names_in_text:
+  - 《埃尔·利西茨基：生活、书信与文章》
+  type_hint: publication
+  hint_by:
+  - 书名号
+  segments:
+  - c20.s13.p01
+  lines:
+  - 407
+  sample_sentence: 俄国和苏联政治经济通史的资料来源包括唐纳德·特里高德（Donald Treadgold）和赫伯特·J.埃里森（Herbert J. Ellison）的《20世纪
+  mentions: 1
+  status: candidate
+  figures: []
+- name: 《基尔萨诺夫拥有“话语权”》
+  name_en: ''
+  names_in_text:
+  - 《基尔萨诺夫拥有“话语权”》
+  type_hint: publication
+  hint_by:
+  - 书名号
+  segments:
+  - c20.s11.p14
+  lines:
+  - 393
+  sample_sentence: 20世纪20年代另一位活跃的出版设计师是所罗门·特林格特。
+  mentions: 1
+  status: candidate
+  figures: []
+- name: 《定义俄罗斯平面艺术，1898—1934：从加吉列夫到斯大林》
+  name_en: ''
+  names_in_text:
+  - 《定义俄罗斯平面艺术，1898—1934：从加吉列夫到斯大林》
+  type_hint: publication
+  hint_by:
+  - 书名号
+  segments:
+  - c20.s13.p03
+  lines:
+  - 411
+  sample_sentence: '彼得·凯内兹的《宣传国家的诞生：苏联动员群众的方法，1917—1929》（The Birth of the Propaganda State: Soviet M'
+  mentions: 1
+  status: candidate
+  figures: []
+- name: 《定义构成主义》
+  name_en: ''
+  names_in_text:
+  - 《定义构成主义》
+  type_hint: publication
+  hint_by:
+  - 书名号
+  segments:
+  - c20.s13.p01
+  lines:
+  - 407
+  sample_sentence: 俄国和苏联政治经济通史的资料来源包括唐纳德·特里高德（Donald Treadgold）和赫伯特·J.埃里森（Herbert J. Ellison）的《20世纪
+  mentions: 1
+  status: candidate
+  figures: []
+- name: 《宣传国家的诞生：苏联动员群众的方法，1917—1929》
+  name_en: ''
+  names_in_text:
+  - 《宣传国家的诞生：苏联动员群众的方法，1917—1929》
+  type_hint: publication
+  hint_by:
+  - 书名号
+  segments:
+  - c20.s13.p03
+  lines:
+  - 411
+  sample_sentence: '彼得·凯内兹的《宣传国家的诞生：苏联动员群众的方法，1917—1929》（The Birth of the Propaganda State: Soviet M'
+  mentions: 1
+  status: candidate
+  figures: []
+- name: 《对于声音》
+  name_en: ''
+  names_in_text:
+  - 《对于声音》
+  type_hint: publication
+  hint_by:
+  - 书名号
+  segments:
+  - c20.s11.p13
+  lines:
+  - 383
+  sample_sentence: 如前所述，罗德琴科的设计风格重视出版物的封面，也强调使用类似《关于它》中的照片插图，而埃尔·利西茨基更关心读者整体的阅读体验，在风格上也更接近马列维奇而不是构成
+  mentions: 1
+  status: candidate
+  figures: []
+- name: 《小山羊》
+  name_en: ''
+  names_in_text:
+  - 《小山羊》
+  type_hint: publication
+  hint_by:
+  - 书名号
+  segments:
+  - c20.s03.p03
+  lines:
+  - 109
+  sample_sentence: 在维特伯斯克艺术学院，埃尔·利西茨基（ElLissitzky, 1890—1941）和马列维奇一样也偏爱至上主义，战前他曾在德国达姆施塔特市（Darmstadt
+  mentions: 1
+  status: candidate
+  figures: []
+- name: 《布尔什维克海报》
+  name_en: ''
+  names_in_text:
+  - 《布尔什维克海报》
+  type_hint: publication
+  hint_by:
+  - 书名号
+  segments:
+  - c20.s13.p04
+  lines:
+  - 413
+  sample_sentence: Russische Plakatkunst des 20. Jahrhundert）。
+  mentions: 1
+  status: candidate
+  figures: []
+- name: 《年轻警卫》
+  name_en: ''
+  names_in_text:
+  - 《年轻警卫》
+  type_hint: publication
+  hint_by:
+  - 书名号
+  segments:
+  - c20.s11.p12
+  lines:
+  - 381
+  sample_sentence: Senkin, 1894—1963）合作，后者也曾是莫斯科高等艺术暨技术学院的学生。
+  mentions: 1
+  status: candidate
+  figures: []
+- name: 《弓箭》
+  name_en: ''
+  names_in_text:
+  - 《弓箭》
+  type_hint: publication
+  hint_by:
+  - 书名号
+  segments:
+  - c20.s01.p02
+  lines:
+  - 10
+  sample_sentence: 一些编辑和画家创办了近400个讽刺期刊来支持这项运动，年底开始出现一些名字激进的杂志，像是《机关枪》（Machine-Gun）、《弓箭》（Arrow）、《圈套》
+  mentions: 1
+  status: candidate
+  figures: []
+- name: 《弗拉基米尔·塔特林与俄罗斯先锋派》
+  name_en: ''
+  names_in_text:
+  - 《弗拉基米尔·塔特林与俄罗斯先锋派》
+  type_hint: publication
+  hint_by:
+  - 书名号
+  segments:
+  - c20.s13.p01
+  lines:
+  - 407
+  sample_sentence: 俄国和苏联政治经济通史的资料来源包括唐纳德·特里高德（Donald Treadgold）和赫伯特·J.埃里森（Herbert J. Ellison）的《20世纪
+  mentions: 1
+  status: candidate
+  figures: []
+- name: 《当代建筑》
+  name_en: ''
+  names_in_text:
+  - 《当代建筑》
+  type_hint: publication
+  hint_by:
+  - 书名号
+  segments:
+  - c20.s11.p06
+  lines:
+  - 351
+  sample_sentence: 期的所有文学和艺术流派中，《左派艺术》极力坚持将前卫激进的观点在文学和日常物品的设计中付诸实践。
+  mentions: 1
+  status: candidate
+  figures: []
+- name: 《慷慨的乌龟》
+  name_en: ''
+  names_in_text:
+  - 《慷慨的乌龟》
+  type_hint: publication
+  hint_by:
+  - 书名号
+  segments:
+  - c20.s08.p03
+  lines:
+  - 253
+  sample_sentence: 梅耶赫德关于表演和编剧的激进理论与构成主义的“雕塑是艺术家用原材料创造出一种外在结构”的观点完美契合。
+  mentions: 1
+  status: candidate
+  figures: []
+- name: 《我们》
+  name_en: ''
+  names_in_text:
+  - 《我们》
+  type_hint: publication
+  hint_by:
+  - 书名号
+  segments:
+  - c20.s08.p01
+  lines:
+  - 242
+  sample_sentence: 列宁很清楚电影可以作为一种政治宣传工具。
+  mentions: 1
+  status: candidate
+  figures: []
+- name: 《技术与生活之美》
+  name_en: ''
+  names_in_text:
+  - 《技术与生活之美》
+  type_hint: publication
+  hint_by:
+  - 书名号
+  segments:
+  - c20.s04.p02
+  lines:
+  - 128
+  sample_sentence: 艺术部的主要目标是制定一项发展战略，来让艺术家从事工业设计。
+  mentions: 1
+  status: candidate
+  figures: []
+- name: 《技术的美学任务》
+  name_en: ''
+  names_in_text:
+  - 《技术的美学任务》
+  type_hint: publication
+  hint_by:
+  - 书名号
+  segments:
+  - c20.s04.p02
+  lines:
+  - 128
+  sample_sentence: 艺术部的主要目标是制定一项发展战略，来让艺术家从事工业设计。
+  mentions: 1
+  status: candidate
+  figures: []
+- name: 《斯特伯格兄弟：掀起一场苏联设计的革命》
+  name_en: ''
+  names_in_text:
+  - 《斯特伯格兄弟：掀起一场苏联设计的革命》
+  type_hint: publication
+  hint_by:
+  - 书名号
+  segments:
+  - c20.s13.p04
+  lines:
+  - 413
+  sample_sentence: Russische Plakatkunst des 20. Jahrhundert）。
+  mentions: 1
+  status: candidate
+  figures: []
+- name: 《昨天和今天》
+  name_en: ''
+  names_in_text:
+  - 《昨天和今天》
+  type_hint: publication
+  hint_by:
+  - 书名号
+  segments:
+  - c20.s11.p17
+  lines:
+  - 399
+  sample_sentence: 项专门为儿童创立一种文学形式的计划。
+  mentions: 1
+  status: candidate
+  figures: []
+- name: 《未来：先锋派和犹太书籍》
+  name_en: ''
+  names_in_text:
+  - 《未来：先锋派和犹太书籍》
+  type_hint: publication
+  hint_by:
+  - 书名号
+  segments:
+  - c20.s13.p01
+  lines:
+  - 407
+  sample_sentence: 俄国和苏联政治经济通史的资料来源包括唐纳德·特里高德（Donald Treadgold）和赫伯特·J.埃里森（Herbert J. Ellison）的《20世纪
+  mentions: 1
+  status: candidate
+  figures: []
+- name: 《机关枪》
+  name_en: ''
+  names_in_text:
+  - 《机关枪》
+  type_hint: publication
+  hint_by:
+  - 书名号
+  segments:
+  - c20.s01.p02
+  lines:
+  - 10
+  sample_sentence: 一些编辑和画家创办了近400个讽刺期刊来支持这项运动，年底开始出现一些名字激进的杂志，像是《机关枪》（Machine-Gun）、《弓箭》（Arrow）、《圈套》
+  mentions: 1
+  status: candidate
+  figures: []
+- name: 《构成主义》
+  name_en: ''
+  names_in_text:
+  - 《构成主义》
+  type_hint: publication
+  hint_by:
+  - 书名号
+  segments:
+  - c20.s04.p04
+  lines:
+  - 132
+  sample_sentence: 1920年3月由艺术部设立的“艺术文化学院”（INKhUK）就是争论的中心。
+  mentions: 1
+  status: candidate
+  figures: []
+- name: 《泰瑞金之死》
+  name_en: ''
+  names_in_text:
+  - 《泰瑞金之死》
+  type_hint: publication
+  hint_by:
+  - 书名号
+  segments:
+  - c20.s08.p04
+  lines:
+  - 255
+  sample_sentence: 瓦尔瓦拉·斯捷潘诺娃为梅耶赫德导演的另 一部作品——俄国作家亚历山大·苏科霍夫·科贝林（Alexander Sukhovo-Kobylin）创作的《泰瑞金之死》
+  mentions: 1
+  status: candidate
+  figures: []
+- name: 《消息报》
+  name_en: ''
+  names_in_text:
+  - 《消息报》
+  type_hint: publication
+  hint_by:
+  - 书名号
+  segments:
+  - c20.s08.p07
+  lines:
+  - 272
+  sample_sentence: 在新经济政策开始实施时，先锋剧院特有的精巧构成主义设计风也形成了展览设计的雏形，尤其是第一个五年计划实施期间在国内更加流行。
+  mentions: 1
+  status: candidate
+  figures: []
+- name: 《混乱中的地球》
+  name_en: ''
+  names_in_text:
+  - 《混乱中的地球》
+  type_hint: publication
+  hint_by:
+  - 书名号
+  segments:
+  - c20.s08.p05
+  lines:
+  - 268
+  sample_sentence: 在整个20世纪20年代，梅耶赫德和其他导演一直与那些保持着各自独特构成主义风格的设计师合作。
+  mentions: 1
+  status: candidate
+  figures: []
+- name: 《牛虻》
+  name_en: ''
+  names_in_text:
+  - 《牛虻》
+  type_hint: publication
+  hint_by:
+  - 书名号
+  segments:
+  - c20.s01.p02
+  lines:
+  - 10
+  sample_sentence: 一些编辑和画家创办了近400个讽刺期刊来支持这项运动，年底开始出现一些名字激进的杂志，像是《机关枪》（Machine-Gun）、《弓箭》（Arrow）、《圈套》
+  mentions: 1
+  status: candidate
+  figures: []
+- name: 《献给死去的乌托邦：20世纪俄罗斯艺术海报》
+  name_en: ''
+  names_in_text:
+  - 《献给死去的乌托邦：20世纪俄罗斯艺术海报》
+  type_hint: publication
+  hint_by:
+  - 书名号
+  segments:
+  - c20.s13.p03
+  lines:
+  - 411
+  sample_sentence: '彼得·凯内兹的《宣传国家的诞生：苏联动员群众的方法，1917—1929》（The Birth of the Propaganda State: Soviet M'
+  mentions: 1
+  status: candidate
+  figures: []
+- name: 《现代服装——工作服》
+  name_en: ''
+  names_in_text:
+  - 《现代服装——工作服》
+  type_hint: publication
+  hint_by:
+  - 书名号
+  segments:
+  - c20.s07.p02
+  lines:
+  - 216
+  sample_sentence: 斯捷潘诺娃和波波娃引进了一种全新的模式，这种模式源自构成主义者的实验设计和相应的材料处理方法。
+  mentions: 1
+  status: candidate
+  figures: []
+- name: 《瓦尔瓦拉·斯捷潘诺娃全集》
+  name_en: ''
+  names_in_text:
+  - 《瓦尔瓦拉·斯捷潘诺娃全集》
+  type_hint: publication
+  hint_by:
+  - 书名号
+  segments:
+  - c20.s13.p01
+  lines:
+  - 407
+  sample_sentence: 俄国和苏联政治经济通史的资料来源包括唐纳德·特里高德（Donald Treadgold）和赫伯特·J.埃里森（Herbert J. Ellison）的《20世纪
+  mentions: 1
+  status: candidate
+  figures: []
+- name: 《电 影之眼》
+  name_en: ''
+  names_in_text:
+  - 《电 影之眼》
+  type_hint: publication
+  hint_by:
+  - 书名号
+  segments:
+  - c20.s08.p01
+  lines:
+  - 242
+  sample_sentence: 列宁很清楚电影可以作为一种政治宣传工具。
+  mentions: 1
+  status: candidate
+  figures: []
+- name: 《盘子从哪来？》
+  name_en: ''
+  names_in_text:
+  - 《盘子从哪来？》
+  type_hint: publication
+  hint_by:
+  - 书名号
+  segments:
+  - c20.s11.p18
+  lines:
+  - 401
+  sample_sentence: 苏联政府还开始推广一种特殊的儿童书籍，这种书旨在让孩子们关注科学技术。
+  mentions: 1
+  status: candidate
+  figures: []
+- name: 《真理报》
+  name_en: ''
+  names_in_text:
+  - 《真理报》
+  type_hint: publication
+  hint_by:
+  - 书名号
+  segments:
+  - c20.s07.p01
+  lines:
+  - 214
+  sample_sentence: 像十月革命不久后的大多数行业一样，纺织工业由于缺乏原材料而不得不主要依赖廉价纤维。
+  mentions: 1
+  status: candidate
+  figures: []
+- name: 《红色 的楔子打击白色》
+  name_en: ''
+  names_in_text:
+  - 《红色 的楔子打击白色》
+  type_hint: publication
+  hint_by:
+  - 书名号
+  segments:
+  - c20.s03.p04
+  lines:
+  - 111
+  sample_sentence: 利西茨基加入了马列维奇组建的小组“新艺术拥护者”。
+  mentions: 1
+  status: candidate
+  figures: []
+- name: 《罗德琴科与波波娃》
+  name_en: ''
+  names_in_text:
+  - 《罗德琴科与波波娃》
+  type_hint: publication
+  hint_by:
+  - 书名号
+  segments:
+  - c20.s13.p01
+  lines:
+  - 407
+  sample_sentence: 俄国和苏联政治经济通史的资料来源包括唐纳德·特里高德（Donald Treadgold）和赫伯特·J.埃里森（Herbert J. Ellison）的《20世纪
+  mentions: 1
+  status: candidate
+  figures: []
+- name: 《苏联建设》
+  name_en: ''
+  names_in_text:
+  - 《苏联建设》
+  type_hint: publication
+  hint_by:
+  - 书名号
+  segments:
+  - c20.s13.p01
+  lines:
+  - 407
+  sample_sentence: 俄国和苏联政治经济通史的资料来源包括唐纳德·特里高德（Donald Treadgold）和赫伯特·J.埃里森（Herbert J. Ellison）的《20世纪
+  mentions: 1
+  status: candidate
+  figures: []
+- name: 《苏联科学、技术与设计：渗透与融合》
+  name_en: ''
+  names_in_text:
+  - 《苏联科学、技术与设计：渗透与融合》
+  type_hint: publication
+  hint_by:
+  - 书名号
+  segments:
+  - c20.s13.p01
+  lines:
+  - 407
+  sample_sentence: 俄国和苏联政治经济通史的资料来源包括唐纳德·特里高德（Donald Treadgold）和赫伯特·J.埃里森（Herbert J. Ellison）的《20世纪
+  mentions: 1
+  status: candidate
+  figures: []
+- name: 《苏联经济史，1917—1991》
+  name_en: ''
+  names_in_text:
+  - 《苏联经济史，1917—1991》
+  type_hint: publication
+  hint_by:
+  - 书名号
+  segments:
+  - c20.s13.p01
+  lines:
+  - 407
+  sample_sentence: 俄国和苏联政治经济通史的资料来源包括唐纳德·特里高德（Donald Treadgold）和赫伯特·J.埃里森（Herbert J. Ellison）的《20世纪
+  mentions: 1
+  status: candidate
+  figures: []
+- name: 《苏联通史》
+  name_en: ''
+  names_in_text:
+  - 《苏联通史》
+  type_hint: publication
+  hint_by:
+  - 书名号
+  segments:
+  - c20.s13.p01
+  lines:
+  - 407
+  sample_sentence: 俄国和苏联政治经济通史的资料来源包括唐纳德·特里高德（Donald Treadgold）和赫伯特·J.埃里森（Herbert J. Ellison）的《20世纪
+  mentions: 1
+  status: candidate
+  figures: []
+- name: 《莫斯科高等艺术暨技术学院，莫斯科，1920—1930》
+  name_en: ''
+  names_in_text:
+  - 《莫斯科高等艺术暨技术学院，莫斯科，1920—1930》
+  type_hint: publication
+  hint_by:
+  - 书名号
+  segments:
+  - c20.s13.p06
+  lines:
+  - 417
+  sample_sentence: Textiles of the 1920s）中则阐释了服装的问题。
+  mentions: 1
+  status: candidate
+  figures: []
+- name: 《设计集锦：1917—1937年间苏联平面设计，梅里尔·C.伯尔曼选集》
+  name_en: ''
+  names_in_text:
+  - 《设计集锦：1917—1937年间苏联平面设计，梅里尔·C.伯尔曼选集》
+  type_hint: publication
+  hint_by:
+  - 书名号
+  segments:
+  - c20.s13.p03
+  lines:
+  - 411
+  sample_sentence: '彼得·凯内兹的《宣传国家的诞生：苏联动员群众的方法，1917—1929》（The Birth of the Propaganda State: Soviet M'
+  mentions: 1
+  status: candidate
+  figures: []
+- name: 《革命后俄罗斯的新式平面设计》
+  name_en: ''
+  names_in_text:
+  - 《革命后俄罗斯的新式平面设计》
+  type_hint: publication
+  hint_by:
+  - 书名号
+  segments:
+  - c20.s13.p03
+  lines:
+  - 411
+  sample_sentence: '彼得·凯内兹的《宣传国家的诞生：苏联动员群众的方法，1917—1929》（The Birth of the Propaganda State: Soviet M'
+  mentions: 1
+  status: candidate
+  figures: []
+- name: 《革命图像》
+  name_en: ''
+  names_in_text:
+  - 《革命图像》
+  type_hint: publication
+  hint_by:
+  - 书名号
+  segments:
+  - c20.s13.p05
+  lines:
+  - 415
+  sample_sentence: 苏珊·康普顿（Susan Compton）的《俄罗斯先锋派书籍，1917—1934》（Russian Avant-Garde Books, 1917—1934）
+  mentions: 1
+  status: candidate
+  figures: []
+- name: 《鞭子》
+  name_en: ''
+  names_in_text:
+  - 《鞭子》
+  type_hint: publication
+  hint_by:
+  - 书名号
+  segments:
+  - c20.s01.p02
+  lines:
+  - 10
+  sample_sentence: 一些编辑和画家创办了近400个讽刺期刊来支持这项运动，年底开始出现一些名字激进的杂志，像是《机关枪》（Machine-Gun）、《弓箭》（Arrow）、《圈套》
+  mentions: 1
+  status: candidate
+  figures: []
+- name: 《飞翔：航空节》
+  name_en: ''
+  names_in_text:
+  - 《飞翔：航空节》
+  type_hint: publication
+  hint_by:
+  - 书名号
+  segments:
+  - c20.s11.p07
+  lines:
+  - 353
+  sample_sentence: 罗德琴科还为自己书的封面选取了类似的小海报风格。
+  mentions: 1
+  status: candidate
+  figures: []
+- name: 《马列维奇：1910至1930年间的至上主义与俄罗斯艺术变革》
+  name_en: ''
+  names_in_text:
+  - 《马列维奇：1910至1930年间的至上主义与俄罗斯艺术变革》
+  type_hint: publication
+  hint_by:
+  - 书名号
+  segments:
+  - c20.s13.p01
+  lines:
+  - 407
+  sample_sentence: 俄国和苏联政治经济通史的资料来源包括唐纳德·特里高德（Donald Treadgold）和赫伯特·J.埃里森（Herbert J. Ellison）的《20世纪
+  mentions: 1
+  status: candidate
+  figures: []
+- name: 《马雅科夫斯基嘲讽》
+  name_en: ''
+  names_in_text:
+  - 《马雅科夫斯基嘲讽》
+  type_hint: publication
+  hint_by:
+  - 书名号
+  segments:
+  - c20.s11.p07
+  lines:
+  - 353
+  sample_sentence: 罗德琴科还为自己书的封面选取了类似的小海报风格。
+  mentions: 1
+  status: candidate
+  figures: []
+- name: 《马雅科夫斯基大笑》
+  name_en: ''
+  names_in_text:
+  - 《马雅科夫斯基大笑》
+  type_hint: publication
+  hint_by:
+  - 书名号
+  segments:
+  - c20.s11.p07
+  lines:
+  - 353
+  sample_sentence: 罗德琴科还为自己书的封面选取了类似的小海报风格。
+  mentions: 1
+  status: candidate
+  figures: []
+- name: 《马雅科夫斯基微笑》
+  name_en: ''
+  names_in_text:
+  - 《马雅科夫斯基微笑》
+  type_hint: publication
+  hint_by:
+  - 书名号
+  segments:
+  - c20.s11.p07
+  lines:
+  - 353
+  sample_sentence: 罗德琴科还为自己书的封面选取了类似的小海报风格。
+  mentions: 1
+  status: candidate
+  figures: []
+- name: 《麻雀》
+  name_en: ''
+  names_in_text:
+  - 《麻雀》
+  type_hint: publication
+  hint_by:
+  - 书名号
+  segments:
+  - c20.s11.p17
+  lines:
+  - 399
+  sample_sentence: 项专门为儿童创立一种文学形式的计划。
+  mentions: 1
+  status: candidate
+  figures: []
+- name: 《黄油盘子》
+  name_en: ''
+  names_in_text:
+  - 《黄油盘子》
+  type_hint: publication
+  hint_by:
+  - 书名号
+  segments:
+  - c20.s01.p03
+  lines:
+  - 12
+  sample_sentence: 很多漫画家为了俄国期刊发展到艺术学院接受训练，师从已有成就的画家，如圣彼得堡的伊利娅·列平（Ilya Repin, 1844—1930）和莫斯科的瓦伦汀·谢罗夫
+  mentions: 1
+  status: candidate
+  figures: []
+- name: 《黑方块》
+  name_en: ''
+  names_in_text:
+  - 《黑方块》
+  type_hint: publication
+  hint_by:
+  - 书名号
+  segments:
+  - c20.s03.p02
+  lines:
+  - 107
+  sample_sentence: 维特伯斯克艺术学院的主要人物是画家卡希米尔·马列维奇（Kazimir Malevich, 1878—1935），他曾在1915年发起了至上主义运动。
+  mentions: 1
+  status: candidate
+  figures: []
+- name: 《鼓动与广告》
+  name_en: ''
+  names_in_text:
+  - 《鼓动与广告》
+  type_hint: publication
+  hint_by:
+  - 书名号
+  segments:
+  - c20.s10.p04
+  lines:
+  - 296
+  sample_sentence: 由于俄国的商业艺术家先前没有接受过商业广告方面的训练，并且此前国内也没有做广告的传统，苏俄设计师们不得不自己探索道路。
+  mentions: 1
+  status: candidate
+  figures: []
+- name: 一位教授尼古拉·库普里亚诺夫
+  name_en: Nikolai Kuprianov
+  names_in_text:
+  - 一位教授尼古拉·库普里亚诺夫
+  - Nikolai Kuprianov
+  type_hint: person
+  hint_by:
+  - 中文名+括号英文名+生卒年1894—1933
+  segments:
+  - c20.s06.p11
+  lines:
+  - 208
+  sample_sentence: 在陶瓷系，阿列克谢·菲利波夫（Alexei Filippov，生卒不详）是最有影响力的教师。
+  mentions: 1
+  status: candidate
+  figures: []
+- name: 一名叫伊戈尔·西科斯基
+  name_en: Igor Sikorsky
+  names_in_text:
+  - 一名叫伊戈尔·西科斯基
+  - Igor Sikorsky
+  type_hint: person
+  hint_by:
+  - 中文名+括号英文名+生卒年1889—1972
+  segments:
+  - c20.s09.p01
+  lines:
+  - 278
+  sample_sentence: 在20世纪初西方国家为了设计汽车和飞机而激烈竞争的时候，沙俄政府仍然不为所动。
+  mentions: 1
+  status: candidate
+  figures: []
+- name: 一场反抗沙皇尼古拉斯二世
+  name_en: Czar Nicholas II
+  names_in_text:
+  - 一场反抗沙皇尼古拉斯二世
+  - Czar Nicholas II
+  type_hint: person
+  hint_by:
+  - 中文名+括号英文名
+  segments:
+  - c20.s01.p01
+  lines:
+  - 8
+  sample_sentence: 20 世纪初期，因为沙皇不愿意放弃对国家的独裁统治，愤怒的俄国工人和农民联合策划了一场反抗沙皇尼古拉斯二世（Czar Nicholas II）统治的运动。
+  mentions: 1
+  status: candidate
+  figures: []
+- name: 上主义画家
+  name_en: Suprematists
+  names_in_text:
+  - 上主义画家
+  - Suprematists
+  type_hint: term
+  hint_by:
+  - 中文名+括号英文名
+  segments:
+  - c20.s02.p18
+  lines:
+  - 97
+  sample_sentence: 器工厂（Imperial Porcelain Factory）。
+  mentions: 1
+  status: candidate
+  figures: []
+- name: 世俗文化
+  name_en: ''
+  names_in_text:
+  - 世俗文化
+  type_hint: procedure
+  hint_by:
+  - 词尾「文化」
+  segments:
+  - c20.s03.p03
+  lines:
+  - 109
+  sample_sentence: 在维特伯斯克艺术学院，埃尔·利西茨基（ElLissitzky, 1890—1941）和马列维奇一样也偏爱至上主义，战前他曾在德国达姆施塔特市（Darmstadt
+  mentions: 1
+  status: candidate
+  figures: []
+- name: 中央航空水动力研究院
+  name_en: Central Aero-Hydrodynamic Institute
+  names_in_text:
+  - 中央航空水动力研究院
+  - Central Aero-Hydrodynamic Institute
+  type_hint: person
+  hint_by:
+  - 中文名+括号英文名
+  segments:
+  - c20.s09.p02
+  lines:
+  - 280
+  sample_sentence: 十月革命后，安德烈·图波列夫（Andrei Tupolev, 1889—1972）成为苏联主要的飞机设计师。
+  mentions: 1
+  status: candidate
+  figures: []
+- name: 主要技术
+  name_en: ''
+  names_in_text:
+  - 主要技术
+  type_hint: procedure
+  hint_by:
+  - 词尾「技术」
+  segments:
+  - c20.s10.p06
+  lines:
+  - 300
+  sample_sentence: “莫塞普罗姆”是罗德琴科和马雅科夫斯基最大的客户之一。
+  mentions: 1
+  status: candidate
+  figures: []
+- name: 义诗人维利米尔·赫列勃尼科夫
+  name_en: Velomir Khlebnikov
+  names_in_text:
+  - 义诗人维利米尔·赫列勃尼科夫
+  - Velomir Khlebnikov
+  type_hint: person
+  hint_by:
+  - 中文名+括号英文名
+  segments:
+  - c20.s08.p06
+  lines:
+  - 270
+  sample_sentence: 在亚历山大·泰罗夫（Alexander Tairov）的卡莫尼剧院（Kamerny Theater），建筑师亚历山大·维斯宁（Alexander Vesnin,
+  mentions: 1
+  status: candidate
+  figures: []
+- name: 乌托邦
+  name_en: ''
+  names_in_text:
+  - 乌托邦
+  type_hint: place
+  hint_by:
+  - 地名后缀「邦」
+  segments:
+  - c20.s13.p03
+  lines:
+  - 411
+  sample_sentence: '彼得·凯内兹的《宣传国家的诞生：苏联动员群众的方法，1917—1929》（The Birth of the Propaganda State: Soviet M'
+  mentions: 1
+  status: candidate
+  figures: []
+- name: 事工业
+  name_en: ''
+  names_in_text:
+  - 事工业
+  type_hint: procedure
+  hint_by:
+  - 词尾「工业」
+  segments:
+  - c20.s04.p02
+  lines:
+  - 128
+  sample_sentence: 艺术部的主要目标是制定一项发展战略，来让艺术家从事工业设计。
+  mentions: 1
+  status: candidate
+  figures: []
+- name: 五年计划时期
+  name_en: ''
+  names_in_text:
+  - 五年计划时期
+  type_hint: term
+  hint_by:
+  - 词尾「时期」
+  segments:
+  - c20.s06.p12
+  lines:
+  - 210
+  sample_sentence: 到 1930 年学校关闭时，苏联进入了第一个五年计划时期，其主要目标是发展大型工业企业，而不是学院设计师们此前接受培训并准备进入的消费行业。
+  mentions: 1
+  status: candidate
+  figures: []
+- name: 亚力克·诺夫
+  name_en: Alec Nove
+  names_in_text:
+  - 亚力克·诺夫
+  - Alec Nove
+  type_hint: person
+  hint_by:
+  - 中文名+括号英文名
+  segments:
+  - c20.s13.p01
+  lines:
+  - 407
+  sample_sentence: 俄国和苏联政治经济通史的资料来源包括唐纳德·特里高德（Donald Treadgold）和赫伯特·J.埃里森（Herbert J. Ellison）的《20世纪
+  mentions: 1
+  status: candidate
+  figures: []
+- name: 亚历山大·泰罗夫
+  name_en: Alexander Tairov
+  names_in_text:
+  - 亚历山大·泰罗夫
+  - Alexander Tairov
+  type_hint: person
+  hint_by:
+  - 中文名+括号英文名
+  segments:
+  - c20.s08.p06
+  lines:
+  - 270
+  sample_sentence: 在亚历山大·泰罗夫（Alexander Tairov）的卡莫尼剧院（Kamerny Theater），建筑师亚历山大·维斯宁（Alexander Vesnin,
+  mentions: 1
+  status: candidate
+  figures: []
+- name: 亚历山大·维斯宁
+  name_en: Alexander Vesnin
+  names_in_text:
+  - 亚历山大·维斯宁
+  - Alexander Vesnin
+  type_hint: person
+  hint_by:
+  - 中文名+括号英文名+生卒年1883—1959
+  segments:
+  - c20.s02.p14
+  lines:
+  - 82
+  sample_sentence: 布尔什维克人革命胜利后巩固政权的方式之一是举行庆祝革命纪念日、红军纪念日等公众仪式活动，或者重现迫使沙皇退位的攻占冬宫（Winter Palace）这样的重大事
+  mentions: 1
+  status: candidate
+  figures: []
+- name: 亚历山大·罗德琴科
+  name_en: Alexander Rodchenko
+  names_in_text:
+  - 亚历山大·罗德琴科
+  - Alexander Rodchenko
+  type_hint: person
+  hint_by:
+  - 中文名+括号英文名+生卒年1891—1956
+  segments:
+  - c20.s04.p01
+  lines:
+  - 126
+  sample_sentence: 人民教育委员会（Narkompros）是布尔什维克掌权后不久就设立的部门之一。
+  mentions: 1
+  status: candidate
+  figures:
+  - 图20.09
+  - 图20.11
+  - 图20.13
+  - 图20.15
+  - 图20.16
+  - 图20.17
+- name: 亚历山大·诺莫夫
+  name_en: Alexander Naumov
+  names_in_text:
+  - 亚历山大·诺莫夫
+  - Alexander Naumov
+  type_hint: person
+  hint_by:
+  - 中文名+括号英文名+生卒年1899—1928
+  segments:
+  - c20.s10.p14
+  lines:
+  - 323
+  sample_sentence: 在政府开始提倡用意识形态的方法来刻画公众人物形象之前，电影海报制作早在1925至1929年间就兴盛起来。
+  mentions: 1
+  status: candidate
+  figures: []
+- name: 人民教育委员会
+  name_en: Narkompros
+  names_in_text:
+  - 人民教育委员会
+  - Narkompros
+  type_hint: term
+  hint_by:
+  - 中文名+括号英文名
+  segments:
+  - c20.s04.p01
+  lines:
+  - 126
+  sample_sentence: 人民教育委员会（Narkompros）是布尔什维克掌权后不久就设立的部门之一。
+  mentions: 1
+  status: candidate
+  figures: []
+- name: 什么？
+  name_en: ''
+  names_in_text:
+  - 什么？
+  type_hint: term
+  hint_by:
+  - 引号内术语
+  segments:
+  - c20.s03.p04
+  lines:
+  - 111
+  sample_sentence: 利西茨基加入了马列维奇组建的小组“新艺术拥护者”。
+  mentions: 1
+  status: candidate
+  figures: []
+- name: 伊利亚·查什尼克
+  name_en: Ilya Chashnik
+  names_in_text:
+  - 伊利亚·查什尼克
+  - Ilya Chashnik
+  type_hint: person
+  hint_by:
+  - 中文名+括号英文名+生卒年1902—1929
+  segments:
+  - c20.s07.p08
+  lines:
+  - 228
+  sample_sentence: 在陶瓷方面，塞奇·切霍宁革命后不久就在列宁格勒（前身为彼得格勒）的罗蒙诺索夫瓷器厂开创了一种鼓舞人心的陶瓷风格，这个瓷器厂在20世纪20年代初一直都是新颖设计的
+  mentions: 1
+  status: candidate
+  figures: []
+- name: 伊利娅·列平
+  name_en: Ilya Repin
+  names_in_text:
+  - 伊利娅·列平
+  - Ilya Repin
+  type_hint: person
+  hint_by:
+  - 中文名+括号英文名+生卒年1844—1930
+  segments:
+  - c20.s01.p03
+  lines:
+  - 12
+  sample_sentence: 很多漫画家为了俄国期刊发展到艺术学院接受训练，师从已有成就的画家，如圣彼得堡的伊利娅·列平（Ilya Repin, 1844—1930）和莫斯科的瓦伦汀·谢罗夫
+  mentions: 1
+  status: candidate
+  figures: []
+- name: 伊娃·齐塞尔
+  name_en: Eva Zeisel
+  names_in_text:
+  - 伊娃·齐塞尔
+  - Eva Zeisel
+  type_hint: person
+  hint_by:
+  - 中文名+括号英文名
+  segments:
+  - c20.s07.p09
+  lines:
+  - 238
+  sample_sentence: 同年苏丁升职，匈牙利陶瓷艺术家伊娃·斯特里克（Eva Stricker, 1906—2011）抵达苏联并开始在罗蒙诺索夫工厂工作。
+  mentions: 1
+  status: candidate
+  figures: []
+- name: 作家兼翻译家塞缪尔·马尔沙克
+  name_en: Samuil Marshak
+  names_in_text:
+  - 作家兼翻译家塞缪尔·马尔沙克
+  - Samuil Marshak
+  type_hint: person
+  hint_by:
+  - 中文名+括号英文名+生卒年1887—1964
+  segments:
+  - c20.s11.p17
+  lines:
+  - 399
+  sample_sentence: 项专门为儿童创立一种文学形式的计划。
+  mentions: 1
+  status: candidate
+  figures: []
+- name: 作家费奥多尔·陀思妥耶夫斯基
+  name_en: Fyodor Dostoyevsky
+  names_in_text:
+  - 作家费奥多尔·陀思妥耶夫斯基
+  - Fyodor Dostoyevsky
+  type_hint: person
+  hint_by:
+  - 中文名+括号英文名
+  segments:
+  - c20.s02.p04
+  lines:
+  - 37
+  sample_sentence: 布尔什维克掌权后，列宁对于什么才是一种新的布尔什维克艺术毫无头绪。
+  mentions: 1
+  status: candidate
+  figures: []
+- name: 作者卡尔·马克思
+  name_en: Karl Marx
+  names_in_text:
+  - 作者卡尔·马克思
+  - Karl Marx
+  type_hint: person
+  hint_by:
+  - 中文名+括号英文名
+  segments:
+  - c20.s02.p04
+  lines:
+  - 37
+  sample_sentence: 布尔什维克掌权后，列宁对于什么才是一种新的布尔什维克艺术毫无头绪。
+  mentions: 1
+  status: candidate
+  figures: []
+- name: 俄国国内工业
+  name_en: ''
+  names_in_text:
+  - 俄国国内工业
+  type_hint: procedure
+  hint_by:
+  - 词尾「工业」
+  segments:
+  - c20.s06.p08
+  lines:
+  - 202
+  sample_sentence: 由于金工和木工课程的实践性较强，在俄国国内工业设计的职业也鲜为人知，很少有学生进入这两个系学习。
+  mentions: 1
+  status: candidate
+  figures: []
+- name: 俄罗斯工业
+  name_en: ''
+  names_in_text:
+  - 俄罗斯工业
+  type_hint: procedure
+  hint_by:
+  - 词尾「工业」
+  segments:
+  - c20.s13.p01
+  lines:
+  - 407
+  sample_sentence: 俄国和苏联政治经济通史的资料来源包括唐纳德·特里高德（Donald Treadgold）和赫伯特·J.埃里森（Herbert J. Ellison）的《20世纪
+  mentions: 1
+  status: candidate
+  figures: []
+- name: 俄罗斯苏维埃联邦
+  name_en: ''
+  names_in_text:
+  - 俄罗斯苏维埃联邦
+  type_hint: place
+  hint_by:
+  - 地名后缀「邦」
+  segments:
+  - c20.s02.p03
+  lines:
+  - 35
+  sample_sentence: 布尔什维克设计了多种宣传方式，包括公共艺术、一个大型的海报宣传活动和一些纪念胜利的公共节日，他们还制造了遍布全国的宣传列车和船只。
+  mentions: 1
+  status: candidate
+  figures: []
+- name: 克里斯托弗·芒特
+  name_en: Christopher Mount
+  names_in_text:
+  - 克里斯托弗·芒特
+  - Christopher Mount
+  type_hint: person
+  hint_by:
+  - 中文名+括号英文名
+  segments:
+  - c20.s13.p04
+  lines:
+  - 413
+  sample_sentence: Russische Plakatkunst des 20. Jahrhundert）。
+  mentions: 1
+  status: candidate
+  figures: []
+- name: 克里斯蒂娜·洛德
+  name_en: Christina Lodder
+  names_in_text:
+  - 克里斯蒂娜·洛德
+  - Christina Lodder
+  type_hint: person
+  hint_by:
+  - 中文名+括号英文名
+  segments:
+  - c20.s13.p01
+  lines:
+  - 407
+  sample_sentence: 俄国和苏联政治经济通史的资料来源包括唐纳德·特里高德（Donald Treadgold）和赫伯特·J.埃里森（Herbert J. Ellison）的《20世纪
+  mentions: 1
+  status: candidate
+  figures: []
+- name: 全联盟农业展览会
+  name_en: All-Union Agricultural Exhibition
+  names_in_text:
+  - 全联盟农业展览会
+  - All-Union Agricultural Exhibition
+  type_hint: person
+  hint_by:
+  - 中文名+括号英文名
+  segments:
+  - c20.s08.p07
+  lines:
+  - 272
+  sample_sentence: 在新经济政策开始实施时，先锋剧院特有的精巧构成主义设计风也形成了展览设计的雏形，尤其是第一个五年计划实施期间在国内更加流行。
+  mentions: 1
+  status: candidate
+  figures: []
+- name: 全联盟印刷展览
+  name_en: All-Union Polygraphic Exhibition
+  names_in_text:
+  - 全联盟印刷展览
+  - All-Union Polygraphic Exhibition
+  type_hint: person
+  hint_by:
+  - 中文名+括号英文名
+  segments:
+  - c20.s08.p08
+  lines:
+  - 274
+  sample_sentence: 最为成功的是埃尔·利西茨基（El Lissitzky）于1927年在莫斯科举办的全联盟印刷展览（All-Union Polygraphic Exhibition
+  mentions: 1
+  status: candidate
+  figures: []
+- name: 公众政治教育中央委员会
+  name_en: ''
+  names_in_text:
+  - 公众政治教育中央委员会
+  type_hint: term
+  hint_by:
+  - 引号内术语
+  segments:
+  - c20.s02.p19
+  lines:
+  - 99
+  sample_sentence: 内战期间为赢得民众支持而展开的争夺战使得布尔什维克人清楚地认识到了齐心合力做宣传的重要性。
+  mentions: 1
+  status: candidate
+  figures: []
+- name: 共产党中央委员会
+  name_en: Central Committee of the Communist Party
+  names_in_text:
+  - 共产党中央委员会
+  - Central Committee of the Communist Party
+  type_hint: person
+  hint_by:
+  - 中文名+括号英文名
+  segments:
+  - c20.s02.p19
+  lines:
+  - 99
+  sample_sentence: 内战期间为赢得民众支持而展开的争夺战使得布尔什维克人清楚地认识到了齐心合力做宣传的重要性。
+  mentions: 1
+  status: candidate
+  figures: []
+- name: 内战时期
+  name_en: ''
+  names_in_text:
+  - 内战时期
+  type_hint: term
+  hint_by:
+  - 词尾「时期」
+  segments:
+  - c20.s13.p04
+  lines:
+  - 413
+  sample_sentence: Russische Plakatkunst des 20. Jahrhundert）。
+  mentions: 1
+  status: candidate
+  figures: []
+- name: 况可参考米哈伊尔·阿尼克斯特
+  name_en: Mikhail Anikst
+  names_in_text:
+  - 况可参考米哈伊尔·阿尼克斯特
+  - Mikhail Anikst
+  type_hint: person
+  hint_by:
+  - 中文名+括号英文名
+  segments:
+  - c20.s13.p03
+  lines:
+  - 411
+  sample_sentence: '彼得·凯内兹的《宣传国家的诞生：苏联动员群众的方法，1917—1929》（The Birth of the Propaganda State: Soviet M'
+  mentions: 1
+  status: candidate
+  figures: []
+- name: 凯西·波特
+  name_en: Cathy Porter
+  names_in_text:
+  - 凯西·波特
+  - Cathy Porter
+  type_hint: person
+  hint_by:
+  - 中文名+括号英文名
+  segments:
+  - c20.s13.p05
+  lines:
+  - 415
+  sample_sentence: 苏珊·康普顿（Susan Compton）的《俄罗斯先锋派书籍，1917—1934》（Russian Avant-Garde Books, 1917—1934）
+  mentions: 1
+  status: candidate
+  figures: []
+- name: 出自画家米克黑尔·切列姆内赫
+  name_en: Mikhail Cheremnykh
+  names_in_text:
+  - 出自画家米克黑尔·切列姆内赫
+  - Mikhail Cheremnykh
+  type_hint: person
+  hint_by:
+  - 中文名+括号英文名+生卒年1893—1930
+  segments:
+  - c20.s02.p13
+  lines:
+  - 80
+  sample_sentence: 的来自亚麻油毡版。
+  mentions: 1
+  status: candidate
+  figures: []
+- name: 击碎北极地区
+  name_en: ''
+  names_in_text:
+  - 击碎北极地区
+  type_hint: place
+  hint_by:
+  - 地名后缀「地区」
+  segments:
+  - c20.s09.p05
+  lines:
+  - 286
+  sample_sentence: 一个更加具有俄国特色的设计是破冰船，坚固的船头足以击碎北极地区的坚冰。
+  mentions: 1
+  status: candidate
+  figures: []
+- name: 切斯特顿
+  name_en: G. K. Chesterton
+  names_in_text:
+  - 切斯特顿
+  - G. K. Chesterton
+  type_hint: term
+  hint_by:
+  - 中文名+括号英文名
+  segments:
+  - c20.s08.p06
+  lines:
+  - 270
+  sample_sentence: 在亚历山大·泰罗夫（Alexander Tairov）的卡莫尼剧院（Kamerny Theater），建筑师亚历山大·维斯宁（Alexander Vesnin,
+  mentions: 1
+  status: candidate
+  figures: []
+- name: 列宁号
+  name_en: V. I. Lenin
+  names_in_text:
+  - 列宁号
+  - V. I. Lenin
+  type_hint: term
+  hint_by:
+  - 中文名+括号英文名
+  segments:
+  - c20.s02.p16
+  lines:
+  - 86
+  sample_sentence: 以与人们直接交流，赢得他们对红军和布尔什维克的支持。
+  mentions: 1
+  status: candidate
+  figures: []
+- name: 利平
+  name_en: Ivan Bilibin
+  names_in_text:
+  - 利平
+  - Ivan Bilibin
+  type_hint: person
+  hint_by:
+  - 中文名+括号英文名+生卒年1876—1942
+  segments:
+  - c20.s01.p05
+  lines:
+  - 27
+  sample_sentence: 在“艺术世界”团体中为讽刺期刊创作漫画的画家有鲍里斯·安斯菲尔德（Boris Anisfeld, 1879—1973）、伊凡·比利平（Ivan Bilibin,
+  mentions: 1
+  status: candidate
+  figures: []
+- name: 剧院导演弗谢沃洛德·梅耶赫德
+  name_en: Vsevolod Meyerhold
+  names_in_text:
+  - 剧院导演弗谢沃洛德·梅耶赫德
+  - Vsevolod Meyerhold
+  type_hint: person
+  hint_by:
+  - 中文名+括号英文名+生卒年1874—1940
+  segments:
+  - c20.s08.p02
+  lines:
+  - 251
+  sample_sentence: 维尔托夫与剧院导演弗谢沃洛德·梅耶赫德（Vsevolod Meyerhold, 1874—1940）都渴望突破传统电影的桎梏。
+  mentions: 1
+  status: candidate
+  figures: []
+- name: 包括吉尔吉·斯坦伯格
+  name_en: Gyorgy Stenberg
+  names_in_text:
+  - 包括吉尔吉·斯坦伯格
+  - Gyorgy Stenberg
+  type_hint: person
+  hint_by:
+  - 中文名+括号英文名
+  segments:
+  - c20.s10.p14
+  lines:
+  - 323
+  sample_sentence: 在政府开始提倡用意识形态的方法来刻画公众人物形象之前，电影海报制作早在1925至1929年间就兴盛起来。
+  mentions: 1
+  status: candidate
+  figures: []
+- name: 包括斯蒂芬妮·巴朗
+  name_en: Stephanie Barron
+  names_in_text:
+  - 包括斯蒂芬妮·巴朗
+  - Stephanie Barron
+  type_hint: person
+  hint_by:
+  - 中文名+括号英文名
+  segments:
+  - c20.s13.p01
+  lines:
+  - 407
+  sample_sentence: 俄国和苏联政治经济通史的资料来源包括唐纳德·特里高德（Donald Treadgold）和赫伯特·J.埃里森（Herbert J. Ellison）的《20世纪
+  mentions: 1
+  status: candidate
+  figures: []
+- name: 北极地区
+  name_en: ''
+  names_in_text:
+  - 北极地区
+  type_hint: place
+  hint_by:
+  - 地名后缀「地区」
+  segments:
+  - c20.s09.p05
+  lines:
+  - 286
+  sample_sentence: 一个更加具有俄国特色的设计是破冰船，坚固的船头足以击碎北极地区的坚冰。
+  mentions: 1
+  status: candidate
+  figures: []
+- name: 匿名
+  name_en: ''
+  names_in_text:
+  - 匿名
+  type_hint: work
+  hint_by:
+  - 图版图20.01
+  segments: []
+  lines:
+  - 20
+  sample_sentence: 匿名，《牛虻》，1906 年。
+  mentions: 1
+  status: candidate
+  figures:
+  - 图20.01
+- name: 十月革命时期
+  name_en: ''
+  names_in_text:
+  - 十月革命时期
+  type_hint: term
+  hint_by:
+  - 词尾「时期」
+  segments:
+  - c20.s13.p06
+  lines:
+  - 417
+  sample_sentence: Textiles of the 1920s）中则阐释了服装的问题。
+  mentions: 1
+  status: candidate
+  figures: []
+- name: 博内尔
+  name_en: Victoria E. Bonnell
+  names_in_text:
+  - 博内尔
+  - Victoria E. Bonnell
+  type_hint: person
+  hint_by:
+  - 中文名+括号英文名
+  segments:
+  - c20.s13.p04
+  lines:
+  - 413
+  sample_sentence: Russische Plakatkunst des 20. Jahrhundert）。
+  mentions: 1
+  status: candidate
+  figures: []
+- name: 卡莫尼剧院
+  name_en: Kamerny Theater
+  names_in_text:
+  - 卡莫尼剧院
+  - Kamerny Theater
+  type_hint: person
+  hint_by:
+  - 中文名+括号英文名
+  segments:
+  - c20.s08.p06
+  lines:
+  - 270
+  sample_sentence: 在亚历山大·泰罗夫（Alexander Tairov）的卡莫尼剧院（Kamerny Theater），建筑师亚历山大·维斯宁（Alexander Vesnin,
+  mentions: 1
+  status: candidate
+  figures: []
+- name: 印刷工业
+  name_en: ''
+  names_in_text:
+  - 印刷工业
+  type_hint: procedure
+  hint_by:
+  - 词尾「工业」
+  segments:
+  - c20.s11.p14
+  lines:
+  - 393
+  sample_sentence: 20世纪20年代另一位活跃的出版设计师是所罗门·特林格特。
+  mentions: 1
+  status: candidate
+  figures: []
+- name: 历史学家约翰·布朗特
+  name_en: John Bowlt
+  names_in_text:
+  - 历史学家约翰·布朗特
+  - John Bowlt
+  type_hint: person
+  hint_by:
+  - 中文名+括号英文名
+  segments:
+  - c20.s07.p06
+  lines:
+  - 224
+  sample_sentence: 构成主义设计不能改变服装业或纺织业，在家具领域同样如此。
+  mentions: 1
+  status: candidate
+  figures: []
+- name: 反乌托邦
+  name_en: ''
+  names_in_text:
+  - 反乌托邦
+  type_hint: place
+  hint_by:
+  - 地名后缀「邦」
+  segments:
+  - c20.s13.p01
+  lines:
+  - 407
+  sample_sentence: 俄国和苏联政治经济通史的资料来源包括唐纳德·特里高德（Donald Treadgold）和赫伯特·J.埃里森（Herbert J. Ellison）的《20世纪
+  mentions: 1
+  status: candidate
+  figures: []
+- name: 发展大型工业
+  name_en: ''
+  names_in_text:
+  - 发展大型工业
+  type_hint: procedure
+  hint_by:
+  - 词尾「工业」
+  segments:
+  - c20.s06.p12
+  lines:
+  - 210
+  sample_sentence: 到 1930 年学校关闭时，苏联进入了第一个五年计划时期，其主要目标是发展大型工业企业，而不是学院设计师们此前接受培训并准备进入的消费行业。
+  mentions: 1
+  status: candidate
+  figures: []
+- name: 取名伊利亚·穆罗梅茨
+  name_en: Ilya Muromets
+  names_in_text:
+  - 取名伊利亚·穆罗梅茨
+  - Ilya Muromets
+  type_hint: person
+  hint_by:
+  - 中文名+括号英文名
+  segments:
+  - c20.s09.p01
+  lines:
+  - 278
+  sample_sentence: 在20世纪初西方国家为了设计汽车和飞机而激烈竞争的时候，沙俄政府仍然不为所动。
+  mentions: 1
+  status: candidate
+  figures: []
+- name: 古斯塔夫·克鲁特西斯
+  name_en: Gustav Klutsis
+  names_in_text:
+  - 古斯塔夫·克鲁特西斯
+  - Gustav Klutsis
+  type_hint: person
+  hint_by:
+  - 中文名+括号英文名+生卒年1895—1944
+  segments:
+  - c20.s11.p11
+  lines:
+  - 368
+  sample_sentence: 除了罗德琴科，曾经在莫斯科高等艺术暨技术学院求学和任教的古斯塔夫·克鲁特西斯（Gustav Klutsis, 1895—1944），在他早期的职业生涯中也广泛使
+  mentions: 1
+  status: candidate
+  figures: []
+- name: 史蒂文·怀特
+  name_en: Steven White
+  names_in_text:
+  - 史蒂文·怀特
+  - Steven White
+  type_hint: person
+  hint_by:
+  - 中文名+括号英文名
+  segments:
+  - c20.s13.p04
+  lines:
+  - 413
+  sample_sentence: Russische Plakatkunst des 20. Jahrhundert）。
+  mentions: 1
+  status: candidate
+  figures: []
+- name: 叶夫根尼·兰瑟
+  name_en: Yevgeny Lancere
+  names_in_text:
+  - 叶夫根尼·兰瑟
+  - Yevgeny Lancere
+  type_hint: person
+  hint_by:
+  - 中文名+括号英文名+生卒年1875—1946
+  segments:
+  - c20.s01.p05
+  lines:
+  - 27
+  sample_sentence: 在“艺术世界”团体中为讽刺期刊创作漫画的画家有鲍里斯·安斯菲尔德（Boris Anisfeld, 1879—1973）、伊凡·比利平（Ivan Bilibin,
+  mentions: 1
+  status: candidate
+  figures: []
+- name: 吉尼亚·哈格尔施泰因·马奎特
+  name_en: Virginia Hagelstein Marquardt
+  names_in_text:
+  - 吉尼亚·哈格尔施泰因·马奎特
+  - Virginia Hagelstein Marquardt
+  type_hint: person
+  hint_by:
+  - 中文名+括号英文名
+  segments:
+  - c20.s13.p02
+  lines:
+  - 409
+  sample_sentence: 盖尔·哈里森·罗曼（Gail Harrison Roman）和弗吉尼亚·哈格尔施泰因·马奎特（Virginia Hagelstein Marquardt）在他们
+  mentions: 1
+  status: candidate
+  figures: []
+- name: 吉欧尔吉·斯特伯格
+  name_en: Gyorgy Stenberg
+  names_in_text:
+  - 吉欧尔吉·斯特伯格
+  - Gyorgy Stenberg
+  type_hint: person
+  hint_by:
+  - 中文名+括号英文名+生卒年1900—1933
+  segments:
+  - c20.s04.p04
+  lines:
+  - 132
+  sample_sentence: 1920年3月由艺术部设立的“艺术文化学院”（INKhUK）就是争论的中心。
+  mentions: 1
+  status: candidate
+  figures: []
+- name: 同步
+  name_en: ''
+  names_in_text:
+  - 同步
+  type_hint: term
+  hint_by:
+  - 引号内术语
+  segments:
+  - c20.s03.p06
+  lines:
+  - 122
+  sample_sentence: 尽管故事的含意模糊不清，但利西茨基在书中的设计与传统的一行一行的文字加附属图释的形式相比，呈现了一种不同的图形排列方法。
+  mentions: 1
+  status: candidate
+  figures: []
+- name: 同盟
+  name_en: Deutscher Werkbund
+  names_in_text:
+  - 同盟
+  - Deutscher Werkbund
+  type_hint: person
+  hint_by:
+  - 中文名+括号英文名
+  segments:
+  - c20.s04.p02
+  lines:
+  - 128
+  sample_sentence: 艺术部的主要目标是制定一项发展战略，来让艺术家从事工业设计。
+  mentions: 1
+  status: candidate
+  figures: []
+- name: 后来弗拉基米尔·斯特伯格
+  name_en: Vladimir Stenberg
+  names_in_text:
+  - 后来弗拉基米尔·斯特伯格
+  - Vladimir Stenberg
+  type_hint: person
+  hint_by:
+  - 中文名+括号英文名+生卒年1889—1982
+  segments:
+  - c20.s04.p04
+  lines:
+  - 132
+  sample_sentence: 1920年3月由艺术部设立的“艺术文化学院”（INKhUK）就是争论的中心。
+  mentions: 1
+  status: candidate
+  figures: []
+- name: 器工厂
+  name_en: Imperial Porcelain Factory
+  names_in_text:
+  - 器工厂
+  - Imperial Porcelain Factory
+  type_hint: person
+  hint_by:
+  - 中文名+括号英文名
+  segments:
+  - c20.s02.p18
+  lines:
+  - 97
+  sample_sentence: 器工厂（Imperial Porcelain Factory）。
+  mentions: 1
+  status: candidate
+  figures: []
+- name: 埃里森
+  name_en: Herbert J. Ellison
+  names_in_text:
+  - 埃里森
+  - Herbert J. Ellison
+  type_hint: person
+  hint_by:
+  - 中文名+括号英文名
+  segments:
+  - c20.s13.p01
+  lines:
+  - 407
+  sample_sentence: 俄国和苏联政治经济通史的资料来源包括唐纳德·特里高德（Donald Treadgold）和赫伯特·J.埃里森（Herbert J. Ellison）的《20世纪
+  mentions: 1
+  status: candidate
+  figures: []
+- name: 塔拉什基诺
+  name_en: Talashkino
+  names_in_text:
+  - 塔拉什基诺
+  - Talashkino
+  type_hint: term
+  hint_by:
+  - 中文名+括号英文名
+  segments:
+  - c20.s07.p07
+  lines:
+  - 226
+  sample_sentence: 这与苏联建筑师康斯坦丁·梅尔尼科夫（Konstantin Melnikov, 1890—1974）、尼古拉·拉多夫斯基（Nikolai Ladovsky, 18
+  mentions: 1
+  status: candidate
+  figures: []
+- name: 塞奇·切霍宁
+  name_en: Sergei Chekhonin
+  names_in_text:
+  - 塞奇·切霍宁
+  - Sergei Chekhonin
+  type_hint: person
+  hint_by:
+  - 中文名+括号英文名+生卒年1878—1936
+  segments:
+  - c20.s02.p17
+  lines:
+  - 88
+  sample_sentence: 除了列车和船只，画家们也在瓷器上画此类形象。
+  mentions: 1
+  status: candidate
+  figures: []
+- name: 塞奇·特列季亚科夫
+  name_en: Sergei Tretiakov
+  names_in_text:
+  - 塞奇·特列季亚科夫
+  - Sergei Tretiakov
+  type_hint: person
+  hint_by:
+  - 中文名+括号英文名
+  segments:
+  - c20.s11.p07
+  lines:
+  - 353
+  sample_sentence: 罗德琴科还为自己书的封面选取了类似的小海报风格。
+  mentions: 1
+  status: candidate
+  figures: []
+- name: 塞奇·艾森斯坦
+  name_en: Sergei Eisenstein
+  names_in_text:
+  - 塞奇·艾森斯坦
+  - Sergei Eisenstein
+  type_hint: person
+  hint_by:
+  - 中文名+括号英文名
+  segments:
+  - c20.s10.p04
+  lines:
+  - 296
+  sample_sentence: 由于俄国的商业艺术家先前没有接受过商业广告方面的训练，并且此前国内也没有做广告的传统，苏俄设计师们不得不自己探索道路。
+  mentions: 1
+  status: candidate
+  figures: []
+- name: 塞门·基尔萨诺夫
+  name_en: Semen Kirsanov
+  names_in_text:
+  - 塞门·基尔萨诺夫
+  - Semen Kirsanov
+  type_hint: person
+  hint_by:
+  - 中文名+括号英文名
+  segments:
+  - c20.s11.p14
+  lines:
+  - 393
+  sample_sentence: 20世纪20年代另一位活跃的出版设计师是所罗门·特林格特。
+  mentions: 1
+  status: candidate
+  figures: []
+- name: 多偏远地区
+  name_en: ''
+  names_in_text:
+  - 多偏远地区
+  type_hint: place
+  hint_by:
+  - 地名后缀「地区」
+  segments:
+  - c20.s02.p16
+  lines:
+  - 86
+  sample_sentence: 以与人们直接交流，赢得他们对红军和布尔什维克的支持。
+  mentions: 1
+  status: candidate
+  figures: []
+- name: 多波勒特
+  name_en: ''
+  names_in_text:
+  - 多波勒特
+  type_hint: term
+  hint_by:
+  - 引号内术语
+  segments:
+  - c20.s10.p04
+  lines:
+  - 296
+  sample_sentence: 由于俄国的商业艺术家先前没有接受过商业广告方面的训练，并且此前国内也没有做广告的传统，苏俄设计师们不得不自己探索道路。
+  mentions: 1
+  status: candidate
+  figures: []
+- name: 大型百货商场古姆
+  name_en: GUM
+  names_in_text:
+  - 大型百货商场古姆
+  - GUM
+  type_hint: term
+  hint_by:
+  - 中文名+括号英文名
+  segments:
+  - c20.s10.p04
+  lines:
+  - 296
+  sample_sentence: 由于俄国的商业艺术家先前没有接受过商业广告方面的训练，并且此前国内也没有做广告的传统，苏俄设计师们不得不自己探索道路。
+  mentions: 1
+  status: candidate
+  figures: []
+- name: 奥尔佳
+  name_en: Olga
+  names_in_text:
+  - 奥尔佳
+  - Olga
+  type_hint: person
+  hint_by:
+  - 中文名+括号英文名+生卒年1892—1956
+  segments:
+  - c20.s11.p18
+  lines:
+  - 401
+  sample_sentence: 苏联政府还开始推广一种特殊的儿童书籍，这种书旨在让孩子们关注科学技术。
+  mentions: 1
+  status: candidate
+  figures: []
+- name: 奥尔加·罗扎诺瓦
+  name_en: Olga Rozanova
+  names_in_text:
+  - 奥尔加·罗扎诺瓦
+  - Olga Rozanova
+  type_hint: person
+  hint_by:
+  - 中文名+括号英文名+生卒年1886—1981
+  segments:
+  - c20.s04.p01
+  lines:
+  - 126
+  sample_sentence: 人民教育委员会（Narkompros）是布尔什维克掌权后不久就设立的部门之一。
+  mentions: 1
+  status: candidate
+  figures: []
+- name: 奥希普·布里克
+  name_en: Osip Brik
+  names_in_text:
+  - 奥希普·布里克
+  - Osip Brik
+  type_hint: person
+  hint_by:
+  - 中文名+括号英文名+生卒年1888—1937
+  segments:
+  - c20.s04.p03
+  lines:
+  - 130
+  sample_sentence: 内战期间，俄国工厂有的因承受不了从私人所有制转型到计划经济体制的压力而衰败， 有的工厂被红军征用来生产军用物品。
+  mentions: 1
+  status: candidate
+  figures: []
+- name: 奥拉夫·古尔布兰森
+  name_en: Olaf Gulbrannson
+  names_in_text:
+  - 奥拉夫·古尔布兰森
+  - Olaf Gulbrannson
+  type_hint: person
+  hint_by:
+  - 中文名+括号英文名+生卒年1873—1958
+  segments:
+  - c20.s01.p03
+  lines:
+  - 12
+  sample_sentence: 很多漫画家为了俄国期刊发展到艺术学院接受训练，师从已有成就的画家，如圣彼得堡的伊利娅·列平（Ilya Repin, 1844—1930）和莫斯科的瓦伦汀·谢罗夫
+  mentions: 1
+  status: candidate
+  figures: []
+- name: 如尼古拉·阿瑟夫
+  name_en: Nikolai Aseev
+  names_in_text:
+  - 如尼古拉·阿瑟夫
+  - Nikolai Aseev
+  type_hint: person
+  hint_by:
+  - 中文名+括号英文名
+  segments:
+  - c20.s11.p07
+  lines:
+  - 353
+  sample_sentence: 罗德琴科还为自己书的封面选取了类似的小海报风格。
+  mentions: 1
+  status: candidate
+  figures: []
+- name: 如莫斯克雷夫
+  name_en: Mosdrev
+  names_in_text:
+  - 如莫斯克雷夫
+  - Mosdrev
+  type_hint: term
+  hint_by:
+  - 中文名+括号英文名
+  segments:
+  - c20.s07.p06
+  lines:
+  - 224
+  sample_sentence: 构成主义设计不能改变服装业或纺织业，在家具领域同样如此。
+  mentions: 1
+  status: candidate
+  figures: []
+- name: 如莫斯科图形学院
+  name_en: Moscow Graphics Institute
+  names_in_text:
+  - 如莫斯科图形学院
+  - Moscow Graphics Institute
+  type_hint: person
+  hint_by:
+  - 中文名+括号英文名
+  segments:
+  - c20.s06.p12
+  lines:
+  - 210
+  sample_sentence: 到 1930 年学校关闭时，苏联进入了第一个五年计划时期，其主要目标是发展大型工业企业，而不是学院设计师们此前接受培训并准备进入的消费行业。
+  mentions: 1
+  status: candidate
+  figures: []
+- name: 妮娜·巴布瑞娜
+  name_en: Nina Baburina
+  names_in_text:
+  - 妮娜·巴布瑞娜
+  - Nina Baburina
+  type_hint: person
+  hint_by:
+  - 中文名+括号英文名
+  segments:
+  - c20.s13.p03
+  lines:
+  - 411
+  sample_sentence: '彼得·凯内兹的《宣传国家的诞生：苏联动员群众的方法，1917—1929》（The Birth of the Propaganda State: Soviet M'
+  mentions: 1
+  status: candidate
+  figures: []
+- name: 妻子瓦尔瓦拉·斯捷潘诺娃
+  name_en: Varvara Stepanova
+  names_in_text:
+  - 妻子瓦尔瓦拉·斯捷潘诺娃
+  - Varvara Stepanova
+  type_hint: person
+  hint_by:
+  - 中文名+括号英文名+生卒年1894—1958
+  segments:
+  - c20.s04.p04
+  lines:
+  - 132
+  sample_sentence: 1920年3月由艺术部设立的“艺术文化学院”（INKhUK）就是争论的中心。
+  mentions: 1
+  status: candidate
+  figures: []
+- name: 姆斯季斯拉夫·多布金斯基
+  name_en: Mstislav Dobuzhinsky
+  names_in_text:
+  - 姆斯季斯拉夫·多布金斯基
+  - Mstislav Dobuzhinsky
+  type_hint: person
+  hint_by:
+  - 中文名+括号英文名+生卒年1875—1957
+  segments:
+  - c20.s01.p05
+  lines:
+  - 27
+  sample_sentence: 在“艺术世界”团体中为讽刺期刊创作漫画的画家有鲍里斯·安斯菲尔德（Boris Anisfeld, 1879—1973）、伊凡·比利平（Ivan Bilibin,
+  mentions: 1
+  status: candidate
+  figures: []
+- name: 威廉·布莱克威尔
+  name_en: William Blackwell
+  names_in_text:
+  - 威廉·布莱克威尔
+  - William Blackwell
+  type_hint: person
+  hint_by:
+  - 中文名+括号英文名
+  segments:
+  - c20.s13.p01
+  lines:
+  - 407
+  sample_sentence: 俄国和苏联政治经济通史的资料来源包括唐纳德·特里高德（Donald Treadgold）和赫伯特·J.埃里森（Herbert J. Ellison）的《20世纪
+  mentions: 1
+  status: candidate
+  figures: []
+- name: 子们关注科学技术
+  name_en: ''
+  names_in_text:
+  - 子们关注科学技术
+  type_hint: procedure
+  hint_by:
+  - 词尾「技术」
+  segments:
+  - c20.s11.p18
+  lines:
+  - 401
+  sample_sentence: 苏联政府还开始推广一种特殊的儿童书籍，这种书旨在让孩子们关注科学技术。
+  mentions: 1
+  status: candidate
+  figures: []
+- name: 学习喷绘技术
+  name_en: ''
+  names_in_text:
+  - 学习喷绘技术
+  type_hint: procedure
+  hint_by:
+  - 词尾「技术」
+  segments:
+  - c20.s07.p05
+  lines:
+  - 222
+  sample_sentence: 除了斯捷潘诺娃和波波娃的几何纺织品设计，许多从莫斯科高等艺术暨技术学院毕业的纺织设计师倾向于使用重复图案，然而这些图案在抽象或写实的程度上各不相同。
+  mentions: 1
+  status: candidate
+  figures: []
+- name: 学生尼古拉·苏丁
+  name_en: Nikolai Suetin
+  names_in_text:
+  - 学生尼古拉·苏丁
+  - Nikolai Suetin
+  type_hint: person
+  hint_by:
+  - 中文名+括号英文名+生卒年1897—1954
+  segments:
+  - c20.s07.p08
+  lines:
+  - 228
+  sample_sentence: 在陶瓷方面，塞奇·切霍宁革命后不久就在列宁格勒（前身为彼得格勒）的罗蒙诺索夫瓷器厂开创了一种鼓舞人心的陶瓷风格，这个瓷器厂在20世纪20年代初一直都是新颖设计的
+  mentions: 1
+  status: candidate
+  figures: []
+- name: 学生罗戈
+  name_en: Rogozhin
+  names_in_text:
+  - 学生罗戈
+  - Rogozhin
+  type_hint: term
+  hint_by:
+  - 中文名+括号英文名
+  segments:
+  - c20.s06.p10
+  lines:
+  - 206
+  sample_sentence: 大约在木工系和金工系合并时，埃尔·利西茨基和弗拉基米尔·塔特林相继加入了木工系。
+  mentions: 1
+  status: candidate
+  figures: []
+- name: 学生西蒙·特林格特
+  name_en: Simon Telingater
+  names_in_text:
+  - 学生西蒙·特林格特
+  - Simon Telingater
+  type_hint: person
+  hint_by:
+  - 中文名+括号英文名
+  segments:
+  - c20.s08.p08
+  lines:
+  - 274
+  sample_sentence: 最为成功的是埃尔·利西茨基（El Lissitzky）于1927年在莫斯科举办的全联盟印刷展览（All-Union Polygraphic Exhibition
+  mentions: 1
+  status: candidate
+  figures: []
+- name: 安德烈·图波列夫
+  name_en: Andrei Tupolev
+  names_in_text:
+  - 安德烈·图波列夫
+  - Andrei Tupolev
+  type_hint: person
+  hint_by:
+  - 中文名+括号英文名+生卒年1889—1972
+  segments:
+  - c20.s09.p02
+  lines:
+  - 280
+  sample_sentence: 十月革命后，安德烈·图波列夫（Andrei Tupolev, 1889—1972）成为苏联主要的飞机设计师。
+  mentions: 1
+  status: candidate
+  figures: []
+- name: 宣传列车
+  name_en: ''
+  names_in_text:
+  - 宣传列车
+  type_hint: term
+  hint_by:
+  - 引号内术语
+  segments:
+  - c20.s02.p16
+  lines:
+  - 86
+  sample_sentence: 以与人们直接交流，赢得他们对红军和布尔什维克的支持。
+  mentions: 1
+  status: candidate
+  figures: []
+- name: 宣传瓷器
+  name_en: ''
+  names_in_text:
+  - 宣传瓷器
+  type_hint: term
+  hint_by:
+  - 引号内术语
+  segments:
+  - c20.s02.p17
+  lines:
+  - 88
+  sample_sentence: 除了列车和船只，画家们也在瓷器上画此类形象。
+  mentions: 1
+  status: candidate
+  figures: []
+- name: 宣扬现代犹太文化
+  name_en: ''
+  names_in_text:
+  - 宣扬现代犹太文化
+  type_hint: procedure
+  hint_by:
+  - 词尾「文化」
+  segments:
+  - c20.s11.p15
+  lines:
+  - 395
+  sample_sentence: 除了不断出版各种成人读物，也有许多儿童书籍面世。
+  mentions: 1
+  status: candidate
+  figures: []
+- name: 家亚历山大·苏科霍夫·科贝林
+  name_en: Alexander Sukhovo-Kobylin
+  names_in_text:
+  - 家亚历山大·苏科霍夫·科贝林
+  - Alexander Sukhovo-Kobylin
+  type_hint: person
+  hint_by:
+  - 中文名+括号英文名
+  segments:
+  - c20.s08.p04
+  lines:
+  - 255
+  sample_sentence: 瓦尔瓦拉·斯捷潘诺娃为梅耶赫德导演的另 一部作品——俄国作家亚历山大·苏科霍夫·科贝林（Alexander Sukhovo-Kobylin）创作的《泰瑞金之死》
+  mentions: 1
+  status: candidate
+  figures: []
+- name: 尼古拉·拉多夫斯基
+  name_en: Nikolai Ladovsky
+  names_in_text:
+  - 尼古拉·拉多夫斯基
+  - Nikolai Ladovsky
+  type_hint: person
+  hint_by:
+  - 中文名+括号英文名+生卒年1881—1941
+  segments:
+  - c20.s07.p07
+  lines:
+  - 226
+  sample_sentence: 这与苏联建筑师康斯坦丁·梅尔尼科夫（Konstantin Melnikov, 1890—1974）、尼古拉·拉多夫斯基（Nikolai Ladovsky, 18
+  mentions: 1
+  status: candidate
+  figures: []
+- name: 尼古拉·普如萨科夫
+  name_en: Nikolai Prusakov
+  names_in_text:
+  - 尼古拉·普如萨科夫
+  - Nikolai Prusakov
+  type_hint: person
+  hint_by:
+  - 中文名+括号英文名+生卒年1900—1952
+  segments:
+  - c20.s10.p14
+  lines:
+  - 323
+  sample_sentence: 在政府开始提倡用意识形态的方法来刻画公众人物形象之前，电影海报制作早在1925至1929年间就兴盛起来。
+  mentions: 1
+  status: candidate
+  figures: []
+- name: 尼古拉·普鲁萨科夫
+  name_en: Nikolai Prusakov
+  names_in_text:
+  - 尼古拉·普鲁萨科夫
+  - Nikolai Prusakov
+  type_hint: person
+  hint_by:
+  - 中文名+括号英文名+生卒年1900—1952
+  segments:
+  - c20.s06.p11
+  lines:
+  - 208
+  sample_sentence: 在陶瓷系，阿列克谢·菲利波夫（Alexei Filippov，生卒不详）是最有影响力的教师。
+  mentions: 1
+  status: candidate
+  figures: []
+- name: 尼古拉·苏丁
+  name_en: ''
+  names_in_text:
+  - 尼古拉·苏丁
+  type_hint: work
+  hint_by:
+  - 图版图20.10
+  segments: []
+  lines:
+  - 234
+  sample_sentence: 尼古拉·苏丁，至上主义茶壶，约 1925 年。
+  mentions: 1
+  status: candidate
+  figures:
+  - 图20.10
+- name: 展情况可参考克劳斯·威斯契科
+  name_en: Klaus Waschik
+  names_in_text:
+  - 展情况可参考克劳斯·威斯契科
+  - Klaus Waschik
+  type_hint: person
+  hint_by:
+  - 中文名+括号英文名
+  segments:
+  - c20.s13.p03
+  lines:
+  - 411
+  sample_sentence: '彼得·凯内兹的《宣传国家的诞生：苏联动员群众的方法，1917—1929》（The Birth of the Propaganda State: Soviet M'
+  mentions: 1
+  status: candidate
+  figures: []
+- name: 工农统治永不终结
+  name_en: ''
+  names_in_text:
+  - 工农统治永不终结
+  type_hint: term
+  hint_by:
+  - 引号内术语
+  segments:
+  - c20.s02.p18
+  lines:
+  - 97
+  sample_sentence: 器工厂（Imperial Porcelain Factory）。
+  mentions: 1
+  status: candidate
+  figures: []
+- name: 工艺美术
+  name_en: Arts and Crafts
+  names_in_text:
+  - 工艺美术
+  - Arts and Crafts
+  type_hint: term
+  hint_by:
+  - 中文名+括号英文名
+  segments:
+  - c20.s11.p03
+  lines:
+  - 339
+  sample_sentence: 虽然沙俄时期书籍的产量很大，但俄语排版尚未取得什么成果。
+  mentions: 1
+  status: candidate
+  figures: []
+- name: 布拉诺夫
+  name_en: M. Bulanov
+  names_in_text:
+  - 布拉诺夫
+  - M. Bulanov
+  type_hint: term
+  hint_by:
+  - 中文名+括号英文名
+  segments:
+  - c20.s10.p06
+  lines:
+  - 300
+  sample_sentence: “莫塞普罗姆”是罗德琴科和马雅科夫斯基最大的客户之一。
+  mentions: 1
+  status: candidate
+  figures: []
+- name: 布鲁诺·保罗
+  name_en: Bruno Paul
+  names_in_text:
+  - 布鲁诺·保罗
+  - Bruno Paul
+  type_hint: person
+  hint_by:
+  - 中文名+括号英文名+生卒年1874—1968
+  segments:
+  - c20.s01.p03
+  lines:
+  - 12
+  sample_sentence: 很多漫画家为了俄国期刊发展到艺术学院接受训练，师从已有成就的画家，如圣彼得堡的伊利娅·列平（Ilya Repin, 1844—1930）和莫斯科的瓦伦汀·谢罗夫
+  mentions: 1
+  status: candidate
+  figures: []
+- name: 希蒙·博伊科
+  name_en: Szymon Bojko
+  names_in_text:
+  - 希蒙·博伊科
+  - Szymon Bojko
+  type_hint: person
+  hint_by:
+  - 中文名+括号英文名
+  segments:
+  - c20.s13.p03
+  lines:
+  - 411
+  sample_sentence: '彼得·凯内兹的《宣传国家的诞生：苏联动员群众的方法，1917—1929》（The Birth of the Propaganda State: Soviet M'
+  mentions: 1
+  status: candidate
+  figures: []
+- name: 年苏联戈斯达特出版社
+  name_en: Gosizdat
+  names_in_text:
+  - 年苏联戈斯达特出版社
+  - Gosizdat
+  type_hint: term
+  hint_by:
+  - 中文名+括号英文名
+  segments:
+  - c20.s03.p05
+  lines:
+  - 120
+  sample_sentence: 利西茨基也设计了一本儿童读物《两个正方形的故事》（About Two Squares），画中的红黑色正方形源自马列维奇的作画形式（彩图02）。
+  mentions: 1
+  status: candidate
+  figures: []
+- name: 年革命时期
+  name_en: ''
+  names_in_text:
+  - 年革命时期
+  type_hint: term
+  hint_by:
+  - 词尾「时期」
+  segments:
+  - c20.s13.p05
+  lines:
+  - 415
+  sample_sentence: 苏珊·康普顿（Susan Compton）的《俄罗斯先锋派书籍，1917—1934》（Russian Avant-Garde Books, 1917—1934）
+  mentions: 1
+  status: candidate
+  figures: []
+- name: 库尔托·里格
+  name_en: Kultur Lige
+  names_in_text:
+  - 库尔托·里格
+  - Kultur Lige
+  type_hint: person
+  hint_by:
+  - 中文名+括号英文名
+  segments:
+  - c20.s11.p15
+  lines:
+  - 395
+  sample_sentence: 除了不断出版各种成人读物，也有许多儿童书籍面世。
+  mentions: 1
+  status: candidate
+  figures: []
+- name: 康斯坦丁·耶昂
+  name_en: Konstantin Yuon
+  names_in_text:
+  - 康斯坦丁·耶昂
+  - Konstantin Yuon
+  type_hint: person
+  hint_by:
+  - 中文名+括号英文名+生卒年1875—1958
+  segments:
+  - c20.s10.p06
+  lines:
+  - 300
+  sample_sentence: “莫塞普罗姆”是罗德琴科和马雅科夫斯基最大的客户之一。
+  mentions: 1
+  status: candidate
+  figures: []
+- name: 康斯坦丁·路德尼特斯基
+  name_en: Konstantin Rudnitzky
+  names_in_text:
+  - 康斯坦丁·路德尼特斯基
+  - Konstantin Rudnitzky
+  type_hint: person
+  hint_by:
+  - 中文名+括号英文名
+  segments:
+  - c20.s13.p05
+  lines:
+  - 415
+  sample_sentence: 苏珊·康普顿（Susan Compton）的《俄罗斯先锋派书籍，1917—1934》（Russian Avant-Garde Books, 1917—1934）
+  mentions: 1
+  status: candidate
+  figures: []
+- name: 建立莫斯科高等艺术暨技术学院
+  name_en: Vkhutemas
+  names_in_text:
+  - 建立莫斯科高等艺术暨技术学院
+  - Vkhutemas
+  type_hint: term
+  hint_by:
+  - 中文名+括号英文名
+  segments:
+  - c20.s06.p01
+  lines:
+  - 177
+  sample_sentence: 1920年11月29日列宁签署了一条国家法令，允许建立莫斯科高等艺术暨技术学院（Vkhutemas），这是一所为工业行业培养艺术和设计大师的新式学校。
+  mentions: 1
+  status: candidate
+  figures: []
+- name: 建筑师亚历山大·维斯宁
+  name_en: Alexander Vesnin
+  names_in_text:
+  - 建筑师亚历山大·维斯宁
+  - Alexander Vesnin
+  type_hint: person
+  hint_by:
+  - 中文名+括号英文名+生卒年1883—1959
+  segments:
+  - c20.s08.p06
+  lines:
+  - 270
+  sample_sentence: 在亚历山大·泰罗夫（Alexander Tairov）的卡莫尼剧院（Kamerny Theater），建筑师亚历山大·维斯宁（Alexander Vesnin,
+  mentions: 1
+  status: candidate
+  figures: []
+- name: 建筑师维克多
+  name_en: Viktor
+  names_in_text:
+  - 建筑师维克多
+  - Viktor
+  type_hint: person
+  hint_by:
+  - 中文名+括号英文名+生卒年1882—1950
+  segments:
+  - c20.s02.p14
+  lines:
+  - 82
+  sample_sentence: 布尔什维克人革命胜利后巩固政权的方式之一是举行庆祝革命纪念日、红军纪念日等公众仪式活动，或者重现迫使沙皇退位的攻占冬宫（Winter Palace）这样的重大事
+  mentions: 1
+  status: candidate
+  figures: []
+- name: 建造者
+  name_en: ''
+  names_in_text:
+  - 建造者
+  type_hint: term
+  hint_by:
+  - 引号内术语
+  segments:
+  - c20.s10.p04
+  lines:
+  - 296
+  sample_sentence: 由于俄国的商业艺术家先前没有接受过商业广告方面的训练，并且此前国内也没有做广告的传统，苏俄设计师们不得不自己探索道路。
+  mentions: 1
+  status: candidate
+  figures: []
+- name: 开放时期
+  name_en: ''
+  names_in_text:
+  - 开放时期
+  type_hint: term
+  hint_by:
+  - 词尾「时期」
+  segments:
+  - c20.s02.p20
+  lines:
+  - 101
+  sample_sentence: 内战结束之后，布尔什维克制定了两项重要宣传任务，他们称之为“政治教育”。
+  mentions: 1
+  status: candidate
+  figures: []
+- name: 弗拉基米尔·伊里奇·列宁
+  name_en: Vladimir Ilyich Lenin
+  names_in_text:
+  - 弗拉基米尔·伊里奇·列宁
+  - Vladimir Ilyich Lenin
+  type_hint: person
+  hint_by:
+  - 中文名+括号英文名
+  segments:
+  - c20.s02.p01
+  lines:
+  - 31
+  sample_sentence: 1905年的示威抗议运动后，尽管沙皇尼古拉斯二世继续在位，但多场起义引起了他的不安，导致他最终于1917年2月退位。
+  mentions: 1
+  status: candidate
+  figures: []
+- name: 弗拉基米尔·塔特林
+  name_en: Vladimir Tatlin
+  names_in_text:
+  - 弗拉基米尔·塔特林
+  - Vladimir Tatlin
+  type_hint: person
+  hint_by:
+  - 中文名+括号英文名+生卒年1885—1953
+  segments:
+  - c20.s04.p08
+  lines:
+  - 151
+  sample_sentence: 比“美术、雕塑与建筑的结合体”小组的画家和建筑师设计的作品更有雄心的是艺术部画家——弗拉基米尔·塔特林（Vladimir Tatlin, 1885—1953）创
+  mentions: 1
+  status: candidate
+  figures:
+  - 图20.08
+- name: 弗拉基米尔·科兹林斯基
+  name_en: Vladimir Kozlinsky
+  names_in_text:
+  - 弗拉基米尔·科兹林斯基
+  - Vladimir Kozlinsky
+  type_hint: person
+  hint_by:
+  - 中文名+括号英文名+生卒年1881—1967
+  segments:
+  - c20.s02.p13
+  lines:
+  - 80
+  sample_sentence: 的来自亚麻油毡版。
+  mentions: 1
+  status: candidate
+  figures: []
+- name: 弗拉基米尔·马雅科夫斯基
+  name_en: ''
+  names_in_text:
+  - 弗拉基米尔·马雅科夫斯基
+  type_hint: work
+  hint_by:
+  - 图版图20.04
+  segments: []
+  lines:
+  - 77
+  sample_sentence: 弗拉基米尔·马雅科夫斯基，第132号“罗斯塔之窗”，1920年。版权信息：INTERFOTO/Alamy.
+  mentions: 1
+  status: candidate
+  figures:
+  - 图20.04
+- name: 弗谢沃洛德·普多夫金
+  name_en: Vsevolod Pudovkin
+  names_in_text:
+  - 弗谢沃洛德·普多夫金
+  - Vsevolod Pudovkin
+  type_hint: person
+  hint_by:
+  - 中文名+括号英文名
+  segments:
+  - c20.s10.p12
+  lines:
+  - 319
+  sample_sentence: 除了促销商品，在新经济政策实行时期广告业在电影宣传方面也发挥了重要作用。
+  mentions: 1
+  status: candidate
+  figures: []
+- name: 弗里德里希·恩格斯
+  name_en: Friedrich Engels
+  names_in_text:
+  - 弗里德里希·恩格斯
+  - Friedrich Engels
+  type_hint: person
+  hint_by:
+  - 中文名+括号英文名
+  segments:
+  - c20.s02.p04
+  lines:
+  - 37
+  sample_sentence: 布尔什维克掌权后，列宁对于什么才是一种新的布尔什维克艺术毫无头绪。
+  mentions: 1
+  status: candidate
+  figures: []
+- name: 弗雷德里克·温斯洛·泰勒
+  name_en: Frederick Winslow Taylor
+  names_in_text:
+  - 弗雷德里克·温斯洛·泰勒
+  - Frederick Winslow Taylor
+  type_hint: person
+  hint_by:
+  - 中文名+括号英文名
+  segments:
+  - c20.s08.p02
+  lines:
+  - 251
+  sample_sentence: 维尔托夫与剧院导演弗谢沃洛德·梅耶赫德（Vsevolod Meyerhold, 1874—1940）都渴望突破传统电影的桎梏。
+  mentions: 1
+  status: candidate
+  figures: []
+- name: 当代服装作坊
+  name_en: ''
+  names_in_text:
+  - 当代服装作坊
+  type_hint: term
+  hint_by:
+  - 引号内术语
+  segments:
+  - c20.s07.p04
+  lines:
+  - 220
+  sample_sentence: '（Nedezda Lamanova, 1861—1941）在革命前就已经是拥有自己服装店的著名设计师了，她在1918年成立了“当代服装作坊”（Workshop '
+  mentions: 1
+  status: candidate
+  figures: []
+- name: 当时普提洛夫工厂
+  name_en: Putilov Factory
+  names_in_text:
+  - 当时普提洛夫工厂
+  - Putilov Factory
+  type_hint: person
+  hint_by:
+  - 中文名+括号英文名
+  segments:
+  - c20.s09.p01
+  lines:
+  - 278
+  sample_sentence: 在20世纪初西方国家为了设计汽车和飞机而激烈竞争的时候，沙俄政府仍然不为所动。
+  mentions: 1
+  status: candidate
+  figures: []
+- name: 彼得·凯内兹
+  name_en: Peter Kenez
+  names_in_text:
+  - 彼得·凯内兹
+  - Peter Kenez
+  type_hint: person
+  hint_by:
+  - 中文名+括号英文名
+  segments:
+  - c20.s13.p01
+  lines:
+  - 407
+  sample_sentence: 俄国和苏联政治经济通史的资料来源包括唐纳德·特里高德（Donald Treadgold）和赫伯特·J.埃里森（Herbert J. Ellison）的《20世纪
+  mentions: 1
+  status: candidate
+  figures: []
+- name: 彼得·加拉西
+  name_en: Peter Galassi
+  names_in_text:
+  - 彼得·加拉西
+  - Peter Galassi
+  type_hint: person
+  hint_by:
+  - 中文名+括号英文名
+  segments:
+  - c20.s13.p01
+  lines:
+  - 407
+  sample_sentence: 俄国和苏联政治经济通史的资料来源包括唐纳德·特里高德（Donald Treadgold）和赫伯特·J.埃里森（Herbert J. Ellison）的《20世纪
+  mentions: 1
+  status: candidate
+  figures: []
+- name: 德博拉·怀伊
+  name_en: Deborah Wye
+  names_in_text:
+  - 德博拉·怀伊
+  - Deborah Wye
+  type_hint: person
+  hint_by:
+  - 中文名+括号英文名
+  segments:
+  - c20.s13.p05
+  lines:
+  - 415
+  sample_sentence: 苏珊·康普顿（Susan Compton）的《俄罗斯先锋派书籍，1917—1934》（Russian Avant-Garde Books, 1917—1934）
+  mentions: 1
+  status: candidate
+  figures: []
+- name: 德国达姆施塔特市
+  name_en: Darmstadt
+  names_in_text:
+  - 德国达姆施塔特市
+  - Darmstadt
+  type_hint: term
+  hint_by:
+  - 中文名+括号英文名
+  segments:
+  - c20.s03.p03
+  lines:
+  - 109
+  sample_sentence: 在维特伯斯克艺术学院，埃尔·利西茨基（ElLissitzky, 1890—1941）和马列维奇一样也偏爱至上主义，战前他曾在德国达姆施塔特市（Darmstadt
+  mentions: 1
+  status: candidate
+  figures: []
+- name: 德特吉茨
+  name_en: Detgiz
+  names_in_text:
+  - 德特吉茨
+  - Detgiz
+  type_hint: term
+  hint_by:
+  - 中文名+括号英文名
+  segments:
+  - c20.s11.p17
+  lines:
+  - 399
+  sample_sentence: 项专门为儿童创立一种文学形式的计划。
+  mentions: 1
+  status: candidate
+  figures: []
+- name: 德皇威廉二世
+  name_en: Kaiser Wilhelm
+  names_in_text:
+  - 德皇威廉二世
+  - Kaiser Wilhelm
+  type_hint: person
+  hint_by:
+  - 中文名+括号英文名
+  segments:
+  - c20.s01.p03
+  lines:
+  - 12
+  sample_sentence: 很多漫画家为了俄国期刊发展到艺术学院接受训练，师从已有成就的画家，如圣彼得堡的伊利娅·列平（Ilya Repin, 1844—1930）和莫斯科的瓦伦汀·谢罗夫
+  mentions: 1
+  status: candidate
+  figures: []
+- name: 德米特里·莫尔
+  name_en: Dmitry Moor
+  names_in_text:
+  - 德米特里·莫尔
+  - Dmitry Moor
+  type_hint: person
+  hint_by:
+  - 中文名+括号英文名+生卒年1883—1946
+  segments:
+  - c20.s02.p09
+  lines:
+  - 62
+  sample_sentence: 另一个偏爱现实主义风格的画家是德米特里·莫尔（Dmitry Moor, 1883—1946），他除了设计海报之外，还给宣传列车作画，也为不计其数的期刊创作讽刺画
+  mentions: 1
+  status: candidate
+  figures:
+  - 图20.02
+  - 图20.03
+- name: 想起英国画家阿尔弗雷德·利特
+  name_en: Alfred Leete
+  names_in_text:
+  - 想起英国画家阿尔弗雷德·利特
+  - Alfred Leete
+  type_hint: person
+  hint_by:
+  - 中文名+括号英文名
+  segments:
+  - c20.s02.p09
+  lines:
+  - 62
+  sample_sentence: 另一个偏爱现实主义风格的画家是德米特里·莫尔（Dmitry Moor, 1883—1946），他除了设计海报之外，还给宣传列车作画，也为不计其数的期刊创作讽刺画
+  mentions: 1
+  status: candidate
+  figures: []
+- name: 戈斯基诺影业
+  name_en: Goskino
+  names_in_text:
+  - 戈斯基诺影业
+  - Goskino
+  type_hint: term
+  hint_by:
+  - 中文名+括号英文名
+  segments:
+  - c20.s10.p12
+  lines:
+  - 319
+  sample_sentence: 除了促销商品，在新经济政策实行时期广告业在电影宣传方面也发挥了重要作用。
+  mentions: 1
+  status: candidate
+  figures: []
+- name: 戈斯达特
+  name_en: ''
+  names_in_text:
+  - 戈斯达特
+  type_hint: term
+  hint_by:
+  - 引号内术语
+  segments:
+  - c20.s10.p10
+  lines:
+  - 315
+  sample_sentence: 这些宣传海报和包装的宣言式视觉和语言风格在苏联商业广告中产生了一种新的鼓动性效 果，这是一种只有一小部分艺术家会追随的风格。
+  mentions: 1
+  status: candidate
+  figures: []
+- name: 戈斯达特出版社
+  name_en: Gosizdat
+  names_in_text:
+  - 戈斯达特出版社
+  - Gosizdat
+  type_hint: term
+  hint_by:
+  - 中文名+括号英文名
+  segments:
+  - c20.s10.p03
+  lines:
+  - 294
+  sample_sentence: Department Store）和负责报纸、书籍杂志出版的国营出版社——戈斯达特出版社（Gosizdat）等也会提供促销商品。
+  mentions: 1
+  status: candidate
+  figures: []
+- name: 战前俄国未来主义
+  name_en: Russian Futurist
+  names_in_text:
+  - 战前俄国未来主义
+  - Russian Futurist
+  type_hint: person
+  hint_by:
+  - 中文名+括号英文名
+  segments:
+  - c20.s03.p01
+  lines:
+  - 105
+  sample_sentence: 十月革命后，列宁把所有先锋派艺术家统称为“未来主义者”（Futurist），而不仅仅只是那些与战前俄国未来主义（Russian Futurist）团体有关的艺术
+  mentions: 1
+  status: candidate
+  figures: []
+- name: 户包括销售轻工业
+  name_en: ''
+  names_in_text:
+  - 户包括销售轻工业
+  type_hint: procedure
+  hint_by:
+  - 词尾「工业」
+  segments:
+  - c20.s10.p04
+  lines:
+  - 296
+  sample_sentence: 由于俄国的商业艺术家先前没有接受过商业广告方面的训练，并且此前国内也没有做广告的传统，苏俄设计师们不得不自己探索道路。
+  mentions: 1
+  status: candidate
+  figures: []
+- name: 扎利安尼辛
+  name_en: B.Zemlyanitsyn
+  names_in_text:
+  - 扎利安尼辛
+  - B.Zemlyanitsyn
+  type_hint: term
+  hint_by:
+  - 中文名+括号英文名
+  segments:
+  - c20.s06.p10
+  lines:
+  - 206
+  sample_sentence: 大约在木工系和金工系合并时，埃尔·利西茨基和弗拉基米尔·塔特林相继加入了木工系。
+  mentions: 1
+  status: candidate
+  figures: []
+- name: 扎卡尔·贝科夫
+  name_en: Zakhar Bykov
+  names_in_text:
+  - 扎卡尔·贝科夫
+  - Zakhar Bykov
+  type_hint: person
+  hint_by:
+  - 中文名+括号英文名
+  segments:
+  - c20.s06.p06
+  lines:
+  - 187
+  sample_sentence: 罗德琴科把金工系当作实验室，力图使自己及自己学生构思的新物品适应当前实际的工业生产技术条件。
+  mentions: 1
+  status: candidate
+  figures: []
+- name: 托拉斯
+  name_en: ''
+  names_in_text:
+  - 托拉斯
+  type_hint: term
+  hint_by:
+  - 引号内术语
+  segments:
+  - c20.s05.p03
+  lines:
+  - 171
+  sample_sentence: 在新经济政策实行期间，国民经济最高委员会（Vesenkha）建立了一系列名为“格拉奇”（Glavki）或者说是“托拉斯”（Trusts）的行政机构来管理整个工业
+  mentions: 1
+  status: candidate
+  figures: []
+- name: 拉瑞莎·扎朵娃
+  name_en: Larissa Zhadova
+  names_in_text:
+  - 拉瑞莎·扎朵娃
+  - Larissa Zhadova
+  type_hint: person
+  hint_by:
+  - 中文名+括号英文名
+  segments:
+  - c20.s13.p01
+  lines:
+  - 407
+  sample_sentence: 俄国和苏联政治经济通史的资料来源包括唐纳德·特里高德（Donald Treadgold）和赫伯特·J.埃里森（Herbert J. Ellison）的《20世纪
+  mentions: 1
+  status: candidate
+  figures: []
+- name: 拉脱维亚·亚历山大·艾普斯特
+  name_en: Latvian Alexander Apsit
+  names_in_text:
+  - 拉脱维亚·亚历山大·艾普斯特
+  - Latvian Alexander Apsit
+  type_hint: person
+  hint_by:
+  - 中文名+括号英文名+生卒年1880—1944
+  segments:
+  - c20.s02.p08
+  lines:
+  - 53
+  sample_sentence: 事各种活动的工人、农民和士兵。
+  mentions: 1
+  status: candidate
+  figures: []
+- name: 排版印刷技术
+  name_en: ''
+  names_in_text:
+  - 排版印刷技术
+  type_hint: procedure
+  hint_by:
+  - 词尾「技术」
+  segments:
+  - c20.s10.p01
+  lines:
+  - 290
+  sample_sentence: 在十月革命以前，很多面向俄国人的广告都是在海外制作的，特别是那些为海外商品做广告的海报。
+  mentions: 1
+  status: candidate
+  figures: []
+- name: 探索时期
+  name_en: ''
+  names_in_text:
+  - 探索时期
+  type_hint: term
+  hint_by:
+  - 词尾「时期」
+  segments:
+  - c20.s05.p04
+  lines:
+  - 173
+  sample_sentence: 由于苏联必须补充那些在沙俄时期曾大量进口但现在却无法再获得的货物，因此新经济政策 时期是工业实践的探索时期，在一定程度上也具有开放性。
+  mentions: 1
+  status: candidate
+  figures: []
+- name: 攻占冬宫
+  name_en: Winter Palace
+  names_in_text:
+  - 攻占冬宫
+  - Winter Palace
+  type_hint: person
+  hint_by:
+  - 中文名+括号英文名
+  segments:
+  - c20.s02.p14
+  lines:
+  - 82
+  sample_sentence: 布尔什维克人革命胜利后巩固政权的方式之一是举行庆祝革命纪念日、红军纪念日等公众仪式活动，或者重现迫使沙皇退位的攻占冬宫（Winter Palace）这样的重大事
+  mentions: 1
+  status: candidate
+  figures: []
+- name: 政治教育
+  name_en: ''
+  names_in_text:
+  - 政治教育
+  type_hint: term
+  hint_by:
+  - 引号内术语
+  segments:
+  - c20.s02.p20
+  lines:
+  - 101
+  sample_sentence: 内战结束之后，布尔什维克制定了两项重要宣传任务，他们称之为“政治教育”。
+  mentions: 1
+  status: candidate
+  figures: []
+- name: 斯大林时期
+  name_en: ''
+  names_in_text:
+  - 斯大林时期
+  type_hint: term
+  hint_by:
+  - 词尾「时期」
+  segments:
+  - c20.s13.p04
+  lines:
+  - 413
+  sample_sentence: Russische Plakatkunst des 20. Jahrhundert）。
+  mentions: 1
+  status: candidate
+  figures: []
+- name: 斯摩棱斯克
+  name_en: Smolensk
+  names_in_text:
+  - 斯摩棱斯克
+  - Smolensk
+  type_hint: term
+  hint_by:
+  - 中文名+括号英文名
+  segments:
+  - c20.s03.p04
+  lines:
+  - 111
+  sample_sentence: 利西茨基加入了马列维奇组建的小组“新艺术拥护者”。
+  mentions: 1
+  status: candidate
+  figures: []
+- name: 斯米尔诺夫
+  name_en: N. G. Smirnov
+  names_in_text:
+  - 斯米尔诺夫
+  - N. G. Smirnov
+  type_hint: term
+  hint_by:
+  - 中文名+括号英文名
+  segments:
+  - c20.s11.p18
+  lines:
+  - 401
+  sample_sentence: 苏联政府还开始推广一种特殊的儿童书籍，这种书旨在让孩子们关注科学技术。
+  mentions: 1
+  status: candidate
+  figures: []
+- name: 斯蒂芬·马卡罗夫
+  name_en: Stepan Makarov
+  names_in_text:
+  - 斯蒂芬·马卡罗夫
+  - Stepan Makarov
+  type_hint: person
+  hint_by:
+  - 中文名+括号英文名+生卒年1848—1904
+  segments:
+  - c20.s09.p05
+  lines:
+  - 286
+  sample_sentence: 一个更加具有俄国特色的设计是破冰船，坚固的船头足以击碎北极地区的坚冰。
+  mentions: 1
+  status: candidate
+  figures: []
+- name: 新艺术拥护者
+  name_en: ''
+  names_in_text:
+  - 新艺术拥护者
+  type_hint: term
+  hint_by:
+  - 引号内术语
+  segments:
+  - c20.s03.p04
+  lines:
+  - 111
+  sample_sentence: 利西茨基加入了马列维奇组建的小组“新艺术拥护者”。
+  mentions: 1
+  status: candidate
+  figures: []
+- name: 方式引入艺术文化
+  name_en: ''
+  names_in_text:
+  - 方式引入艺术文化
+  type_hint: procedure
+  hint_by:
+  - 词尾「文化」
+  segments:
+  - c20.s04.p04
+  lines:
+  - 132
+  sample_sentence: 1920年3月由艺术部设立的“艺术文化学院”（INKhUK）就是争论的中心。
+  mentions: 1
+  status: candidate
+  figures: []
+- name: 无产阶级
+  name_en: ''
+  names_in_text:
+  - 无产阶级
+  type_hint: term
+  hint_by:
+  - 引号内术语
+  segments:
+  - c20.s10.p09
+  lines:
+  - 313
+  sample_sentence: 除了海报和商标，罗德琴科和马雅科夫斯基还专门研究带有政治色彩的糖果包装，比如一个叫“无产阶级”（Proletarian）品牌的包装，它有两个特征：一是在糖纸上描
+  mentions: 1
+  status: candidate
+  figures: []
+- name: 时剧作家费尔南德·克朗米林克
+  name_en: Fernand Crommelynk
+  names_in_text:
+  - 时剧作家费尔南德·克朗米林克
+  - Fernand Crommelynk
+  type_hint: person
+  hint_by:
+  - 中文名+括号英文名
+  segments:
+  - c20.s08.p03
+  lines:
+  - 253
+  sample_sentence: 梅耶赫德关于表演和编剧的激进理论与构成主义的“雕塑是艺术家用原材料创造出一种外在结构”的观点完美契合。
+  mentions: 1
+  status: candidate
+  figures: []
+- name: 普罗恩房间
+  name_en: ''
+  names_in_text:
+  - 普罗恩房间
+  type_hint: term
+  hint_by:
+  - 引号内术语
+  segments:
+  - c20.s08.p08
+  lines:
+  - 274
+  sample_sentence: 最为成功的是埃尔·利西茨基（El Lissitzky）于1927年在莫斯科举办的全联盟印刷展览（All-Union Polygraphic Exhibition
+  mentions: 1
+  status: candidate
+  figures: []
+- name: 木材工业
+  name_en: ''
+  names_in_text:
+  - 木材工业
+  type_hint: procedure
+  hint_by:
+  - 词尾「工业」
+  segments:
+  - c20.s06.p09
+  lines:
+  - 204
+  sample_sentence: 在木工系成立初期，它的课程是基于工艺传统而非指向大规模生产而设计物品。
+  mentions: 1
+  status: candidate
+  figures: []
+- name: 未来主义者
+  name_en: ''
+  names_in_text:
+  - 未来主义者
+  type_hint: term
+  hint_by:
+  - 引号内术语
+  segments:
+  - c20.s03.p01
+  lines:
+  - 105
+  sample_sentence: 十月革命后，列宁把所有先锋派艺术家统称为“未来主义者”（Futurist），而不仅仅只是那些与战前俄国未来主义（Russian Futurist）团体有关的艺术
+  mentions: 1
+  status: candidate
+  figures: []
+- name: 术暨技术
+  name_en: ''
+  names_in_text:
+  - 术暨技术
+  type_hint: procedure
+  hint_by:
+  - 词尾「技术」
+  segments:
+  - c20.s07.p06
+  lines:
+  - 224
+  sample_sentence: 构成主义设计不能改变服装业或纺织业，在家具领域同样如此。
+  mentions: 1
+  status: candidate
+  figures: []
+- name: 来自艺术文化
+  name_en: ''
+  names_in_text:
+  - 来自艺术文化
+  type_hint: procedure
+  hint_by:
+  - 词尾「文化」
+  segments:
+  - c20.s06.p09
+  lines:
+  - 204
+  sample_sentence: 在木工系成立初期，它的课程是基于工艺传统而非指向大规模生产而设计物品。
+  mentions: 1
+  status: candidate
+  figures: []
+- name: 柳博芙·波波娃
+  name_en: Liubov Popova
+  names_in_text:
+  - 柳博芙·波波娃
+  - Liubov Popova
+  type_hint: person
+  hint_by:
+  - 中文名+括号英文名+生卒年1889—1924
+  segments:
+  - c20.s04.p05
+  lines:
+  - 145
+  sample_sentence: 1921年年末，艺术理论家奥希普·布里克提出艺术文化学院的画家应该开始在生产中绘画而不是在画架上作画。
+  mentions: 1
+  status: candidate
+  figures:
+  - 图20.12
+- name: 柳德米拉·马雅科夫斯基亚
+  name_en: Ludmilla Mayakovskaya
+  names_in_text:
+  - 柳德米拉·马雅科夫斯基亚
+  - Ludmilla Mayakovskaya
+  type_hint: person
+  hint_by:
+  - 中文名+括号英文名+生卒年1884—1963
+  segments:
+  - c20.s07.p05
+  lines:
+  - 222
+  sample_sentence: 除了斯捷潘诺娃和波波娃的几何纺织品设计，许多从莫斯科高等艺术暨技术学院毕业的纺织设计师倾向于使用重复图案，然而这些图案在抽象或写实的程度上各不相同。
+  mentions: 1
+  status: candidate
+  figures: []
+- name: 栅栏区
+  name_en: Pale of Settlement
+  names_in_text:
+  - 栅栏区
+  - Pale of Settlement
+  type_hint: term
+  hint_by:
+  - 中文名+括号英文名
+  segments:
+  - c20.s03.p01
+  lines:
+  - 105
+  sample_sentence: 十月革命后，列宁把所有先锋派艺术家统称为“未来主义者”（Futurist），而不仅仅只是那些与战前俄国未来主义（Russian Futurist）团体有关的艺术
+  mentions: 1
+  status: candidate
+  figures: []
+- name: 校长帕维尔·诺维茨基
+  name_en: Pavel Novitsky
+  names_in_text:
+  - 校长帕维尔·诺维茨基
+  - Pavel Novitsky
+  type_hint: person
+  hint_by:
+  - 中文名+括号英文名+生卒年1888—1971
+  segments:
+  - c20.s06.p04
+  lines:
+  - 183
+  sample_sentence: 莫斯科高等艺术暨技术学院的教职工在全苏联所有不同的艺术流派中都有代表人物。
+  mentions: 1
+  status: candidate
+  figures: []
+- name: 校长弗拉基米尔·法沃尔斯基
+  name_en: Vladimir Favorsky
+  names_in_text:
+  - 校长弗拉基米尔·法沃尔斯基
+  - Vladimir Favorsky
+  type_hint: person
+  hint_by:
+  - 中文名+括号英文名+生卒年1886—1964
+  segments:
+  - c20.s06.p04
+  lines:
+  - 183
+  sample_sentence: 莫斯科高等艺术暨技术学院的教职工在全苏联所有不同的艺术流派中都有代表人物。
+  mentions: 1
+  status: candidate
+  figures: []
+- name: 格拉奇
+  name_en: ''
+  names_in_text:
+  - 格拉奇
+  type_hint: term
+  hint_by:
+  - 引号内术语
+  segments:
+  - c20.s05.p03
+  lines:
+  - 171
+  sample_sentence: 在新经济政策实行期间，国民经济最高委员会（Vesenkha）建立了一系列名为“格拉奇”（Glavki）或者说是“托拉斯”（Trusts）的行政机构来管理整个工业
+  mentions: 1
+  status: candidate
+  figures: []
+- name: 格蕾娜
+  name_en: Galena
+  names_in_text:
+  - 格蕾娜
+  - Galena
+  type_hint: person
+  hint_by:
+  - 中文名+括号英文名+生卒年1891—1967
+  segments:
+  - c20.s11.p18
+  lines:
+  - 401
+  sample_sentence: 苏联政府还开始推广一种特殊的儿童书籍，这种书旨在让孩子们关注科学技术。
+  mentions: 1
+  status: candidate
+  figures: []
+- name: 格里戈里·波里索夫
+  name_en: Grigori Borisov
+  names_in_text:
+  - 格里戈里·波里索夫
+  - Grigori Borisov
+  type_hint: person
+  hint_by:
+  - 中文名+括号英文名+生卒年1899—1942
+  segments:
+  - c20.s10.p14
+  lines:
+  - 323
+  sample_sentence: 在政府开始提倡用意识形态的方法来刻画公众人物形象之前，电影海报制作早在1925至1929年间就兴盛起来。
+  mentions: 1
+  status: candidate
+  figures: []
+- name: 沙俄时期
+  name_en: ''
+  names_in_text:
+  - 沙俄时期
+  type_hint: term
+  hint_by:
+  - 词尾「时期」
+  segments:
+  - c20.s05.p04
+  lines:
+  - 173
+  sample_sentence: 由于苏联必须补充那些在沙俄时期曾大量进口但现在却无法再获得的货物，因此新经济政策 时期是工业实践的探索时期，在一定程度上也具有开放性。
+  mentions: 1
+  status: candidate
+  figures: []
+- name: 注重技术
+  name_en: ''
+  names_in_text:
+  - 注重技术
+  type_hint: procedure
+  hint_by:
+  - 词尾「技术」
+  segments:
+  - c20.s06.p04
+  lines:
+  - 183
+  sample_sentence: 莫斯科高等艺术暨技术学院的教职工在全苏联所有不同的艺术流派中都有代表人物。
+  mentions: 1
+  status: candidate
+  figures: []
+- name: 洛夫
+  name_en: Andrei Rublev
+  names_in_text:
+  - 洛夫
+  - Andrei Rublev
+  type_hint: person
+  hint_by:
+  - 中文名+括号英文名
+  segments:
+  - c20.s02.p04
+  lines:
+  - 37
+  sample_sentence: 布尔什维克掌权后，列宁对于什么才是一种新的布尔什维克艺术毫无头绪。
+  mentions: 1
+  status: candidate
+  figures: []
+- name: 海报设计师雅科夫·茹科勒斯基
+  name_en: Yakov Ruklevsky
+  names_in_text:
+  - 海报设计师雅科夫·茹科勒斯基
+  - Yakov Ruklevsky
+  type_hint: person
+  hint_by:
+  - 中文名+括号英文名+生卒年1884—1965
+  segments:
+  - c20.s10.p14
+  lines:
+  - 323
+  sample_sentence: 在政府开始提倡用意识形态的方法来刻画公众人物形象之前，电影海报制作早在1925至1929年间就兴盛起来。
+  mentions: 1
+  status: candidate
+  figures: []
+- name: 海铁路车辆厂
+  name_en: Russian Baltic Railroad Car Factory
+  names_in_text:
+  - 海铁路车辆厂
+  - Russian Baltic Railroad Car Factory
+  type_hint: person
+  hint_by:
+  - 中文名+括号英文名
+  segments:
+  - c20.s09.p01
+  lines:
+  - 278
+  sample_sentence: 在20世纪初西方国家为了设计汽车和飞机而激烈竞争的时候，沙俄政府仍然不为所动。
+  mentions: 1
+  status: candidate
+  figures: []
+- name: 然而克里斯汀娜·洛德
+  name_en: Christina Lodder
+  names_in_text:
+  - 然而克里斯汀娜·洛德
+  - Christina Lodder
+  type_hint: person
+  hint_by:
+  - 中文名+括号英文名
+  segments:
+  - c20.s04.p05
+  lines:
+  - 145
+  sample_sentence: 1921年年末，艺术理论家奥希普·布里克提出艺术文化学院的画家应该开始在生产中绘画而不是在画架上作画。
+  mentions: 1
+  status: candidate
+  figures: []
+- name: 爱人莉莉·布里克
+  name_en: Lili Brik
+  names_in_text:
+  - 爱人莉莉·布里克
+  - Lili Brik
+  type_hint: person
+  hint_by:
+  - 中文名+括号英文名
+  segments:
+  - c20.s11.p08
+  lines:
+  - 355
+  sample_sentence: 1923年，罗德琴科为马雅科夫斯基的诗作《关于它》（Pro Eto，图20.16和图20.17）设计封面，这部作品讲述了诗人和他的爱人莉莉·布里克（Lili B
+  mentions: 1
+  status: candidate
+  figures: []
+- name: 牙利陶瓷艺术家伊娃·斯特里克
+  name_en: Eva Stricker
+  names_in_text:
+  - 牙利陶瓷艺术家伊娃·斯特里克
+  - Eva Stricker
+  type_hint: person
+  hint_by:
+  - 中文名+括号英文名+生卒年1906—2011
+  segments:
+  - c20.s07.p09
+  lines:
+  - 238
+  sample_sentence: 同年苏丁升职，匈牙利陶瓷艺术家伊娃·斯特里克（Eva Stricker, 1906—2011）抵达苏联并开始在罗蒙诺索夫工厂工作。
+  mentions: 1
+  status: candidate
+  figures: []
+- name: 特舍妮娃公主
+  name_en: Tenisheva
+  names_in_text:
+  - 特舍妮娃公主
+  - Tenisheva
+  type_hint: term
+  hint_by:
+  - 中文名+括号英文名
+  segments:
+  - c20.s07.p07
+  lines:
+  - 226
+  sample_sentence: 这与苏联建筑师康斯坦丁·梅尔尼科夫（Konstantin Melnikov, 1890—1974）、尼古拉·拉多夫斯基（Nikolai Ladovsky, 18
+  mentions: 1
+  status: candidate
+  figures: []
+- name: 玛吉特·罗威尔
+  name_en: Margit Rowell
+  names_in_text:
+  - 玛吉特·罗威尔
+  - Margit Rowell
+  type_hint: person
+  hint_by:
+  - 中文名+括号英文名
+  segments:
+  - c20.s13.p05
+  lines:
+  - 415
+  sample_sentence: 苏珊·康普顿（Susan Compton）的《俄罗斯先锋派书籍，1917—1934》（Russian Avant-Garde Books, 1917—1934）
+  mentions: 1
+  status: candidate
+  figures: []
+- name: 玛格丽塔·图皮岑
+  name_en: Margarita Tupitsyn
+  names_in_text:
+  - 玛格丽塔·图皮岑
+  - Margarita Tupitsyn
+  type_hint: person
+  hint_by:
+  - 中文名+括号英文名
+  segments:
+  - c20.s13.p01
+  lines:
+  - 407
+  sample_sentence: 俄国和苏联政治经济通史的资料来源包括唐纳德·特里高德（Donald Treadgold）和赫伯特·J.埃里森（Herbert J. Ellison）的《20世纪
+  mentions: 1
+  status: candidate
+  figures: []
+- name: 瓦伦汀·谢罗夫
+  name_en: Valentin Serov
+  names_in_text:
+  - 瓦伦汀·谢罗夫
+  - Valentin Serov
+  type_hint: person
+  hint_by:
+  - 中文名+括号英文名+生卒年1865—1911
+  segments:
+  - c20.s01.p03
+  lines:
+  - 12
+  sample_sentence: 很多漫画家为了俄国期刊发展到艺术学院接受训练，师从已有成就的画家，如圣彼得堡的伊利娅·列平（Ilya Repin, 1844—1930）和莫斯科的瓦伦汀·谢罗夫
+  mentions: 1
+  status: candidate
+  figures: []
+- name: 生产分部
+  name_en: Art and Production Subsection
+  names_in_text:
+  - 生产分部
+  - Art and Production Subsection
+  type_hint: term
+  hint_by:
+  - 中文名+括号英文名
+  segments:
+  - c20.s04.p01
+  lines:
+  - 126
+  sample_sentence: 人民教育委员会（Narkompros）是布尔什维克掌权后不久就设立的部门之一。
+  mentions: 1
+  status: candidate
+  figures: []
+- name: 生产技术
+  name_en: ''
+  names_in_text:
+  - 生产技术
+  type_hint: procedure
+  hint_by:
+  - 词尾「技术」
+  segments:
+  - c20.s06.p06
+  lines:
+  - 187
+  sample_sentence: 罗德琴科把金工系当作实验室，力图使自己及自己学生构思的新物品适应当前实际的工业生产技术条件。
+  mentions: 1
+  status: candidate
+  figures: []
+- name: 生产艺术
+  name_en: ''
+  names_in_text:
+  - 生产艺术
+  type_hint: term
+  hint_by:
+  - 引号内术语
+  segments:
+  - c20.s04.p03
+  lines:
+  - 130
+  sample_sentence: 内战期间，俄国工厂有的因承受不了从私人所有制转型到计划经济体制的压力而衰败， 有的工厂被红军征用来生产军用物品。
+  mentions: 1
+  status: candidate
+  figures: []
+- name: 电影之眼
+  name_en: ''
+  names_in_text:
+  - 电影之眼
+  type_hint: term
+  hint_by:
+  - 引号内术语
+  segments:
+  - c20.s08.p01
+  lines:
+  - 242
+  sample_sentence: 列宁很清楚电影可以作为一种政治宣传工具。
+  mentions: 1
+  status: candidate
+  figures: []
+- name: 电影摄影技术
+  name_en: ''
+  names_in_text:
+  - 电影摄影技术
+  type_hint: procedure
+  hint_by:
+  - 词尾「技术」
+  segments:
+  - c20.s10.p13
+  lines:
+  - 321
+  sample_sentence: Kuleshov）作为苏联电影导演界的领头羊，倡导了很多开创性的电影技巧，包括剪辑和蒙太奇的理论及表演艺术和电影摄影技术的新方法。
+  mentions: 1
+  status: candidate
+  figures: []
+- name: 电气化俄国
+  name_en: GOELRO
+  names_in_text:
+  - 电气化俄国
+  - GOELRO
+  type_hint: term
+  hint_by:
+  - 中文名+括号英文名
+  segments:
+  - c20.s05.p02
+  lines:
+  - 169
+  sample_sentence: 农业比工业恢复快得多，工业还在协调与管理问题上苦苦挣扎。
+  mentions: 1
+  status: candidate
+  figures: []
+- name: 画家卡希米尔·马列维奇
+  name_en: Kazimir Malevich
+  names_in_text:
+  - 画家卡希米尔·马列维奇
+  - Kazimir Malevich
+  type_hint: person
+  hint_by:
+  - 中文名+括号英文名+生卒年1878—1935
+  segments:
+  - c20.s03.p02
+  lines:
+  - 107
+  sample_sentence: 维特伯斯克艺术学院的主要人物是画家卡希米尔·马列维奇（Kazimir Malevich, 1878—1935），他曾在1915年发起了至上主义运动。
+  mentions: 1
+  status: candidate
+  figures: []
+- name: 画家瓦西里·康定斯基
+  name_en: Wassily Kandinsky
+  names_in_text:
+  - 画家瓦西里·康定斯基
+  - Wassily Kandinsky
+  type_hint: person
+  hint_by:
+  - 中文名+括号英文名+生卒年1866—1944
+  segments:
+  - c20.s04.p04
+  lines:
+  - 132
+  sample_sentence: 1920年3月由艺术部设立的“艺术文化学院”（INKhUK）就是争论的中心。
+  mentions: 1
+  status: candidate
+  figures: []
+- name: 画家维克多·戴尼
+  name_en: Viktor Deni
+  names_in_text:
+  - 画家维克多·戴尼
+  - Viktor Deni
+  type_hint: person
+  hint_by:
+  - 中文名+括号英文名
+  segments:
+  - c20.s02.p10
+  lines:
+  - 64
+  sample_sentence: 画家维克多·戴尼（Viktor Deni）是讽刺海报的重要画家，他主要讽刺沙皇的拥护者和资本家一类人。
+  mentions: 1
+  status: candidate
+  figures: []
+- name: 画家马克·夏加尔
+  name_en: Marc Chagall
+  names_in_text:
+  - 画家马克·夏加尔
+  - Marc Chagall
+  type_hint: person
+  hint_by:
+  - 中文名+括号英文名
+  segments:
+  - c20.s03.p03
+  lines:
+  - 109
+  sample_sentence: 在维特伯斯克艺术学院，埃尔·利西茨基（ElLissitzky, 1890—1941）和马列维奇一样也偏爱至上主义，战前他曾在德国达姆施塔特市（Darmstadt
+  mentions: 1
+  status: candidate
+  figures: []
+- name: 盖尔·哈里森·罗曼
+  name_en: Gail Harrison Roman
+  names_in_text:
+  - 盖尔·哈里森·罗曼
+  - Gail Harrison Roman
+  type_hint: person
+  hint_by:
+  - 中文名+括号英文名
+  segments:
+  - c20.s13.p02
+  lines:
+  - 409
+  sample_sentence: 盖尔·哈里森·罗曼（Gail Harrison Roman）和弗吉尼亚·哈格尔施泰因·马奎特（Virginia Hagelstein Marquardt）在他们
+  mentions: 1
+  status: candidate
+  figures: []
+- name: 立体派
+  name_en: Cubist
+  names_in_text:
+  - 立体派
+  - Cubist
+  type_hint: term
+  hint_by:
+  - 中文名+括号英文名
+  segments:
+  - c20.s03.p03
+  lines:
+  - 109
+  sample_sentence: 在维特伯斯克艺术学院，埃尔·利西茨基（ElLissitzky, 1890—1941）和马列维奇一样也偏爱至上主义，战前他曾在德国达姆施塔特市（Darmstadt
+  mentions: 1
+  status: candidate
+  figures: []
+- name: 米克黑尔·塔拉布金
+  name_en: Mikhail Tarabukin
+  names_in_text:
+  - 米克黑尔·塔拉布金
+  - Mikhail Tarabukin
+  type_hint: person
+  hint_by:
+  - 中文名+括号英文名+生卒年1889—1956
+  segments:
+  - c20.s04.p03
+  lines:
+  - 130
+  sample_sentence: 内战期间，俄国工厂有的因承受不了从私人所有制转型到计划经济体制的压力而衰败， 有的工厂被红军征用来生产军用物品。
+  mentions: 1
+  status: candidate
+  figures: []
+- name: 米哈伊尔·德卢加奇
+  name_en: Mikhail Dlugach
+  names_in_text:
+  - 米哈伊尔·德卢加奇
+  - Mikhail Dlugach
+  type_hint: person
+  hint_by:
+  - 中文名+括号英文名+生卒年1893—1989
+  segments:
+  - c20.s10.p14
+  lines:
+  - 323
+  sample_sentence: 在政府开始提倡用意识形态的方法来刻画公众人物形象之前，电影海报制作早在1925至1929年间就兴盛起来。
+  mentions: 1
+  status: candidate
+  figures: []
+- name: 米哈伊尔·盖曼
+  name_en: Mikhail Guerman
+  names_in_text:
+  - 米哈伊尔·盖曼
+  - Mikhail Guerman
+  type_hint: person
+  hint_by:
+  - 中文名+括号英文名
+  segments:
+  - c20.s13.p06
+  lines:
+  - 417
+  sample_sentence: Textiles of the 1920s）中则阐释了服装的问题。
+  mentions: 1
+  status: candidate
+  figures: []
+- name: 索基诺
+  name_en: Sovkino
+  names_in_text:
+  - 索基诺
+  - Sovkino
+  type_hint: term
+  hint_by:
+  - 中文名+括号英文名
+  segments:
+  - c20.s10.p12
+  lines:
+  - 319
+  sample_sentence: 除了促销商品，在新经济政策实行时期广告业在电影宣传方面也发挥了重要作用。
+  mentions: 1
+  status: candidate
+  figures: []
+- name: 红军星
+  name_en: ''
+  names_in_text:
+  - 红军星
+  type_hint: term
+  hint_by:
+  - 引号内术语
+  segments:
+  - c20.s10.p09
+  lines:
+  - 313
+  sample_sentence: 除了海报和商标，罗德琴科和马雅科夫斯基还专门研究带有政治色彩的糖果包装，比如一个叫“无产阶级”（Proletarian）品牌的包装，它有两个特征：一是在糖纸上描
+  mentions: 1
+  status: candidate
+  figures: []
+- name: 红星号
+  name_en: Red Star
+  names_in_text:
+  - 红星号
+  - Red Star
+  type_hint: person
+  hint_by:
+  - 中文名+括号英文名
+  segments:
+  - c20.s02.p16
+  lines:
+  - 86
+  sample_sentence: 以与人们直接交流，赢得他们对红军和布尔什维克的支持。
+  mentions: 1
+  status: candidate
+  figures: []
+- name: 约翰·米尔纳
+  name_en: John Milner
+  names_in_text:
+  - 约翰·米尔纳
+  - John Milner
+  type_hint: person
+  hint_by:
+  - 中文名+括号英文名
+  segments:
+  - c20.s13.p01
+  lines:
+  - 407
+  sample_sentence: 俄国和苏联政治经济通史的资料来源包括唐纳德·特里高德（Donald Treadgold）和赫伯特·J.埃里森（Herbert J. Ellison）的《20世纪
+  mentions: 1
+  status: candidate
+  figures: []
+- name: 纪念碑宣传计划
+  name_en: ''
+  names_in_text:
+  - 纪念碑宣传计划
+  type_hint: term
+  hint_by:
+  - 引号内术语
+  segments:
+  - c20.s02.p04
+  lines:
+  - 37
+  sample_sentence: 布尔什维克掌权后，列宁对于什么才是一种新的布尔什维克艺术毫无头绪。
+  mentions: 1
+  status: candidate
+  figures: []
+- name: 纳萨罗夫
+  name_en: Yuri V. Nasarov
+  names_in_text:
+  - 纳萨罗夫
+  - Yuri V. Nasarov
+  type_hint: person
+  hint_by:
+  - 中文名+括号英文名
+  segments:
+  - c20.s13.p06
+  lines:
+  - 417
+  sample_sentence: Textiles of the 1920s）中则阐释了服装的问题。
+  mentions: 1
+  status: candidate
+  figures: []
+- name: 纺织工业
+  name_en: ''
+  names_in_text:
+  - 纺织工业
+  type_hint: procedure
+  hint_by:
+  - 词尾「工业」
+  segments:
+  - c20.s07.p01
+  lines:
+  - 214
+  sample_sentence: 像十月革命不久后的大多数行业一样，纺织工业由于缺乏原材料而不得不主要依赖廉价纤维。
+  mentions: 1
+  status: candidate
+  figures: []
+- name: 经济政策实行时期
+  name_en: ''
+  names_in_text:
+  - 经济政策实行时期
+  type_hint: term
+  hint_by:
+  - 词尾「时期」
+  segments:
+  - c20.s10.p12
+  lines:
+  - 319
+  sample_sentence: 除了促销商品，在新经济政策实行时期广告业在电影宣传方面也发挥了重要作用。
+  mentions: 1
+  status: candidate
+  figures: []
+- name: 经济政策执行时期
+  name_en: ''
+  names_in_text:
+  - 经济政策执行时期
+  type_hint: term
+  hint_by:
+  - 词尾「时期」
+  segments:
+  - c20.s10.p02
+  lines:
+  - 292
+  sample_sentence: 在新经济政策执行时期，由于国营销售部门和其他的国营企业要与私营企业竞争，它们需要雇佣艺术家为自己的产品做广告。
+  mentions: 1
+  status: candidate
+  figures: []
+- name: 维特伯斯克艺术学院
+  name_en: The Vitebsk Art Institute
+  names_in_text:
+  - 维特伯斯克艺术学院
+  - The Vitebsk Art Institute
+  type_hint: person
+  hint_by:
+  - 中文名+括号英文名
+  segments:
+  - c20.s03.p01
+  lines:
+  - 105
+  sample_sentence: 十月革命后，列宁把所有先锋派艺术家统称为“未来主义者”（Futurist），而不仅仅只是那些与战前俄国未来主义（Russian Futurist）团体有关的艺术
+  mentions: 1
+  status: candidate
+  figures: []
+- name: 编辑阿列克谢·甘
+  name_en: Alexei Gan
+  names_in_text:
+  - 编辑阿列克谢·甘
+  - Alexei Gan
+  type_hint: person
+  hint_by:
+  - 中文名+括号英文名
+  segments:
+  - c20.s11.p06
+  lines:
+  - 351
+  sample_sentence: 期的所有文学和艺术流派中，《左派艺术》极力坚持将前卫激进的观点在文学和日常物品的设计中付诸实践。
+  mentions: 1
+  status: candidate
+  figures: []
+- name: 罗伯斯庇尔
+  name_en: Robespierre
+  names_in_text:
+  - 罗伯斯庇尔
+  - Robespierre
+  type_hint: term
+  hint_by:
+  - 中文名+括号英文名
+  segments:
+  - c20.s02.p04
+  lines:
+  - 37
+  sample_sentence: 布尔什维克掌权后，列宁对于什么才是一种新的布尔什维克艺术毫无头绪。
+  mentions: 1
+  status: candidate
+  figures: []
+- name: 罗斯塔通讯社
+  name_en: ROSTA
+  names_in_text:
+  - 罗斯塔通讯社
+  - ROSTA
+  type_hint: term
+  hint_by:
+  - 中文名+括号英文名
+  segments:
+  - c20.s02.p11
+  lines:
+  - 66
+  sample_sentence: 内战期间较成功的海报宣传活动之一就是由罗斯塔通讯社（ROSTA）指导的。
+  mentions: 1
+  status: candidate
+  figures: []
+- name: 罗门·特林格特
+  name_en: Solomon Telingater
+  names_in_text:
+  - 罗门·特林格特
+  - Solomon Telingater
+  type_hint: person
+  hint_by:
+  - 中文名+括号英文名+生卒年1903—1969
+  segments:
+  - c20.s06.p11
+  lines:
+  - 208
+  sample_sentence: 在陶瓷系，阿列克谢·菲利波夫（Alexei Filippov，生卒不详）是最有影响力的教师。
+  mentions: 1
+  status: candidate
+  figures: []
+- name: 美国山姆大叔
+  name_en: Uncle Sam
+  names_in_text:
+  - 美国山姆大叔
+  - Uncle Sam
+  type_hint: person
+  hint_by:
+  - 中文名+括号英文名
+  segments:
+  - c20.s02.p13
+  lines:
+  - 80
+  sample_sentence: 的来自亚麻油毡版。
+  mentions: 1
+  status: candidate
+  figures: []
+- name: 而大卫·金
+  name_en: David King
+  names_in_text:
+  - 而大卫·金
+  - David King
+  type_hint: person
+  hint_by:
+  - 中文名+括号英文名
+  segments:
+  - c20.s13.p05
+  lines:
+  - 415
+  sample_sentence: 苏珊·康普顿（Susan Compton）的《俄罗斯先锋派书籍，1917—1934》（Russian Avant-Garde Books, 1917—1934）
+  mentions: 1
+  status: candidate
+  figures: []
+- name: 而苏珊·帕克
+  name_en: Susan Pack
+  names_in_text:
+  - 而苏珊·帕克
+  - Susan Pack
+  type_hint: person
+  hint_by:
+  - 中文名+括号英文名
+  segments:
+  - c20.s13.p04
+  lines:
+  - 413
+  sample_sentence: Russische Plakatkunst des 20. Jahrhundert）。
+  mentions: 1
+  status: candidate
+  figures: []
+- name: 耐普曼
+  name_en: ''
+  names_in_text:
+  - 耐普曼
+  type_hint: term
+  hint_by:
+  - 引号内术语
+  segments:
+  - c20.s05.p01
+  lines:
+  - 167
+  sample_sentence: 内战结束时，俄国经济举步维艰。
+  mentions: 1
+  status: candidate
+  figures: []
+- name: 耶尔马克
+  name_en: ''
+  names_in_text:
+  - 耶尔马克
+  type_hint: term
+  hint_by:
+  - 引号内术语
+  segments:
+  - c20.s09.p05
+  lines:
+  - 286
+  sample_sentence: 一个更加具有俄国特色的设计是破冰船，坚固的船头足以击碎北极地区的坚冰。
+  mentions: 1
+  status: candidate
+  figures: []
+- name: 联建筑师康斯坦丁·梅尔尼科夫
+  name_en: Konstantin Melnikov
+  names_in_text:
+  - 联建筑师康斯坦丁·梅尔尼科夫
+  - Konstantin Melnikov
+  type_hint: person
+  hint_by:
+  - 中文名+括号英文名+生卒年1890—1974
+  segments:
+  - c20.s07.p07
+  lines:
+  - 226
+  sample_sentence: 这与苏联建筑师康斯坦丁·梅尔尼科夫（Konstantin Melnikov, 1890—1974）、尼古拉·拉多夫斯基（Nikolai Ladovsky, 18
+  mentions: 1
+  status: candidate
+  figures: []
+- name: 自法国革命时期
+  name_en: ''
+  names_in_text:
+  - 自法国革命时期
+  type_hint: term
+  hint_by:
+  - 词尾「时期」
+  segments:
+  - c20.s01.p03
+  lines:
+  - 12
+  sample_sentence: 很多漫画家为了俄国期刊发展到艺术学院接受训练，师从已有成就的画家，如圣彼得堡的伊利娅·列平（Ilya Repin, 1844—1930）和莫斯科的瓦伦汀·谢罗夫
+  mentions: 1
+  status: candidate
+  figures: []
+- name: 航空先驱尼古拉·茹科夫斯基
+  name_en: Nikolai Zhukovsky
+  names_in_text:
+  - 航空先驱尼古拉·茹科夫斯基
+  - Nikolai Zhukovsky
+  type_hint: person
+  hint_by:
+  - 中文名+括号英文名+生卒年1847—1921
+  segments:
+  - c20.s09.p02
+  lines:
+  - 280
+  sample_sentence: 十月革命后，安德烈·图波列夫（Andrei Tupolev, 1889—1972）成为苏联主要的飞机设计师。
+  mentions: 1
+  status: candidate
+  figures: []
+- name: 艺术学院
+  name_en: Stroganov School of Applied Art
+  names_in_text:
+  - 艺术学院
+  - Stroganov School of Applied Art
+  type_hint: person
+  hint_by:
+  - 中文名+括号英文名
+  segments:
+  - c20.s06.p01
+  lines:
+  - 177
+  sample_sentence: 1920年11月29日列宁签署了一条国家法令，允许建立莫斯科高等艺术暨技术学院（Vkhutemas），这是一所为工业行业培养艺术和设计大师的新式学校。
+  mentions: 1
+  status: candidate
+  figures: []
+- name: 艺术家亚历山德拉·埃克斯特
+  name_en: Alexandra Ekster
+  names_in_text:
+  - 艺术家亚历山德拉·埃克斯特
+  - Alexandra Ekster
+  type_hint: person
+  hint_by:
+  - 中文名+括号英文名+生卒年1882—1949
+  segments:
+  - c20.s08.p07
+  lines:
+  - 272
+  sample_sentence: 在新经济政策开始实施时，先锋剧院特有的精巧构成主义设计风也形成了展览设计的雏形，尤其是第一个五年计划实施期间在国内更加流行。
+  mentions: 1
+  status: candidate
+  figures: []
+- name: 艺术工作室
+  name_en: SVOMAS
+  names_in_text:
+  - 艺术工作室
+  - SVOMAS
+  type_hint: term
+  hint_by:
+  - 中文名+括号英文名
+  segments:
+  - c20.s06.p01
+  lines:
+  - 177
+  sample_sentence: 1920年11月29日列宁签署了一条国家法令，允许建立莫斯科高等艺术暨技术学院（Vkhutemas），这是一所为工业行业培养艺术和设计大师的新式学校。
+  mentions: 1
+  status: candidate
+  figures: []
+- name: 艺术文化学院
+  name_en: ''
+  names_in_text:
+  - 艺术文化学院
+  type_hint: term
+  hint_by:
+  - 引号内术语
+  segments:
+  - c20.s04.p04
+  lines:
+  - 132
+  sample_sentence: 1920年3月由艺术部设立的“艺术文化学院”（INKhUK）就是争论的中心。
+  mentions: 1
+  status: candidate
+  figures: []
+- name: 艺术而艺术
+  name_en: ''
+  names_in_text:
+  - 艺术而艺术
+  type_hint: term
+  hint_by:
+  - 引号内术语
+  segments:
+  - c20.s04.p04
+  lines:
+  - 132
+  sample_sentence: 1920年3月由艺术部设立的“艺术文化学院”（INKhUK）就是争论的中心。
+  mentions: 1
+  status: candidate
+  figures: []
+- name: 艺术而进行艺术创作
+  name_en: ''
+  names_in_text:
+  - 艺术而进行艺术创作
+  type_hint: term
+  hint_by:
+  - 引号内术语
+  segments:
+  - c20.s04.p04
+  lines:
+  - 132
+  sample_sentence: 1920年3月由艺术部设立的“艺术文化学院”（INKhUK）就是争论的中心。
+  mentions: 1
+  status: candidate
+  figures: []
+- name: 艺术部
+  name_en: IZO
+  names_in_text:
+  - 艺术部
+  - IZO
+  type_hint: term
+  hint_by:
+  - 中文名+括号英文名
+  segments:
+  - c20.s03.p01
+  lines:
+  - 105
+  sample_sentence: 十月革命后，列宁把所有先锋派艺术家统称为“未来主义者”（Futurist），而不仅仅只是那些与战前俄国未来主义（Russian Futurist）团体有关的艺术
+  mentions: 1
+  status: candidate
+  figures: []
+- name: 艾拉·罗森菲
+  name_en: Alla Rosenfeld
+  names_in_text:
+  - 艾拉·罗森菲
+  - Alla Rosenfeld
+  type_hint: person
+  hint_by:
+  - 中文名+括号英文名
+  segments:
+  - c20.s13.p03
+  lines:
+  - 411
+  sample_sentence: '彼得·凯内兹的《宣传国家的诞生：苏联动员群众的方法，1917—1929》（The Birth of the Propaganda State: Soviet M'
+  mentions: 1
+  status: candidate
+  figures: []
+- name: 苏珊·康普顿
+  name_en: Susan Compton
+  names_in_text:
+  - 苏珊·康普顿
+  - Susan Compton
+  type_hint: person
+  hint_by:
+  - 中文名+括号英文名
+  segments:
+  - c20.s13.p05
+  lines:
+  - 415
+  sample_sentence: 苏珊·康普顿（Susan Compton）的《俄罗斯先锋派书籍，1917—1934》（Russian Avant-Garde Books, 1917—1934）
+  mentions: 1
+  status: candidate
+  figures: []
+- name: 苏联宣传列车
+  name_en: ''
+  names_in_text:
+  - 苏联宣传列车
+  type_hint: work
+  hint_by:
+  - 图版图20.05
+  segments: []
+  lines:
+  - 93
+  sample_sentence: 苏联宣传列车，约 1922 年。
+  mentions: 1
+  status: candidate
+  figures:
+  - 图20.05
+- name: 苏联第一套工业
+  name_en: ''
+  names_in_text:
+  - 苏联第一套工业
+  type_hint: procedure
+  hint_by:
+  - 词尾「工业」
+  segments:
+  - c20.s06.p05
+  lines:
+  - 185
+  sample_sentence: 罗德琴科主管“金工系”（Metfak），他同时也教授基础课。
+  mentions: 1
+  status: candidate
+  figures: []
+- name: 英雄丹东
+  name_en: Danton
+  names_in_text:
+  - 英雄丹东
+  - Danton
+  type_hint: term
+  hint_by:
+  - 中文名+括号英文名
+  segments:
+  - c20.s02.p04
+  lines:
+  - 37
+  sample_sentence: 布尔什维克掌权后，列宁对于什么才是一种新的布尔什维克艺术毫无头绪。
+  mentions: 1
+  status: candidate
+  figures: []
+- name: 莉迪亚·扎勒托娃
+  name_en: Lidia Zaletova
+  names_in_text:
+  - 莉迪亚·扎勒托娃
+  - Lidia Zaletova
+  type_hint: person
+  hint_by:
+  - 中文名+括号英文名
+  segments:
+  - c20.s13.p05
+  lines:
+  - 415
+  sample_sentence: 苏珊·康普顿（Susan Compton）的《俄罗斯先锋派书籍，1917—1934》（Russian Avant-Garde Books, 1917—1934）
+  mentions: 1
+  status: candidate
+  figures: []
+- name: 莫伊西·金兹伯格
+  name_en: Moisei Ginzburg
+  names_in_text:
+  - 莫伊西·金兹伯格
+  - Moisei Ginzburg
+  type_hint: person
+  hint_by:
+  - 中文名+括号英文名+生卒年1892—1946
+  segments:
+  - c20.s07.p07
+  lines:
+  - 226
+  sample_sentence: 这与苏联建筑师康斯坦丁·梅尔尼科夫（Konstantin Melnikov, 1890—1974）、尼古拉·拉多夫斯基（Nikolai Ladovsky, 18
+  mentions: 1
+  status: candidate
+  figures: []
+- name: 莫里斯·塔奇曼
+  name_en: Maurice Tuchman
+  names_in_text:
+  - 莫里斯·塔奇曼
+  - Maurice Tuchman
+  type_hint: person
+  hint_by:
+  - 中文名+括号英文名
+  segments:
+  - c20.s13.p01
+  lines:
+  - 407
+  sample_sentence: 俄国和苏联政治经济通史的资料来源包括唐纳德·特里高德（Donald Treadgold）和赫伯特·J.埃里森（Herbert J. Ellison）的《20世纪
+  mentions: 1
+  status: candidate
+  figures: []
+- name: 莱恩德克
+  name_en: J.C.Leyendecker
+  names_in_text:
+  - 莱恩德克
+  - J.C.Leyendecker
+  type_hint: term
+  hint_by:
+  - 中文名+括号英文名
+  segments:
+  - c20.s10.p11
+  lines:
+  - 317
+  sample_sentence: 与这种鼓动式的广告形成鲜明对照的是，一些艺术家从早期欧美设计师和插画家如J.C.莱恩德克（J.C.Leyendecker）、路德维希·霍尔维恩（LudwigHo
+  mentions: 1
+  status: candidate
+  figures: []
+- name: 萨沙·马蒙托夫
+  name_en: Sasha Mamontov
+  names_in_text:
+  - 萨沙·马蒙托夫
+  - Sasha Mamontov
+  type_hint: person
+  hint_by:
+  - 中文名+括号英文名
+  segments:
+  - c20.s07.p07
+  lines:
+  - 226
+  sample_sentence: 这与苏联建筑师康斯坦丁·梅尔尼科夫（Konstantin Melnikov, 1890—1974）、尼古拉·拉多夫斯基（Nikolai Ladovsky, 18
+  mentions: 1
+  status: candidate
+  figures: []
+- name: 虽然沙俄时期
+  name_en: ''
+  names_in_text:
+  - 虽然沙俄时期
+  type_hint: term
+  hint_by:
+  - 词尾「时期」
+  segments:
+  - c20.s11.p03
+  lines:
+  - 339
+  sample_sentence: 虽然沙俄时期书籍的产量很大，但俄语排版尚未取得什么成果。
+  mentions: 1
+  status: candidate
+  figures: []
+- name: 血腥周日
+  name_en: ''
+  names_in_text:
+  - 血腥周日
+  type_hint: term
+  hint_by:
+  - 引号内术语
+  segments:
+  - c20.s01.p01
+  lines:
+  - 8
+  sample_sentence: 20 世纪初期，因为沙皇不愿意放弃对国家的独裁统治，愤怒的俄国工人和农民联合策划了一场反抗沙皇尼古拉斯二世（Czar Nicholas II）统治的运动。
+  mentions: 1
+  status: candidate
+  figures: []
+- name: 詹姆斯·蒙哥马利·弗拉格
+  name_en: James Montgomery Flagg
+  names_in_text:
+  - 詹姆斯·蒙哥马利·弗拉格
+  - James Montgomery Flagg
+  type_hint: person
+  hint_by:
+  - 中文名+括号英文名
+  segments:
+  - c20.s02.p09
+  lines:
+  - 62
+  sample_sentence: 另一个偏爱现实主义风格的画家是德米特里·莫尔（Dmitry Moor, 1883—1946），他除了设计海报之外，还给宣传列车作画，也为不计其数的期刊创作讽刺画
+  mentions: 1
+  status: candidate
+  figures: []
+- name: 诗人弗拉基米尔·马雅科夫斯基
+  name_en: Vladimir Mayakovsky
+  names_in_text:
+  - 诗人弗拉基米尔·马雅科夫斯基
+  - Vladimir Mayakovsky
+  type_hint: person
+  hint_by:
+  - 中文名+括号英文名+生卒年1893—1930
+  segments:
+  - c20.s02.p13
+  lines:
+  - 80
+  sample_sentence: 的来自亚麻油毡版。
+  mentions: 1
+  status: candidate
+  figures: []
+- name: 诗人杰米扬·拜德尼
+  name_en: Demyan Bedni
+  names_in_text:
+  - 诗人杰米扬·拜德尼
+  - Demyan Bedni
+  type_hint: person
+  hint_by:
+  - 中文名+括号英文名
+  segments:
+  - c20.s02.p10
+  lines:
+  - 64
+  sample_sentence: 画家维克多·戴尼（Viktor Deni）是讽刺海报的重要画家，他主要讽刺沙皇的拥护者和资本家一类人。
+  mentions: 1
+  status: candidate
+  figures: []
+- name: 话语权
+  name_en: ''
+  names_in_text:
+  - 话语权
+  type_hint: term
+  hint_by:
+  - 引号内术语
+  segments:
+  - c20.s11.p14
+  lines:
+  - 393
+  sample_sentence: 20世纪20年代另一位活跃的出版设计师是所罗门·特林格特。
+  mentions: 1
+  status: candidate
+  figures: []
+- name: 负责教授生产技术
+  name_en: ''
+  names_in_text:
+  - 负责教授生产技术
+  type_hint: procedure
+  hint_by:
+  - 词尾「技术」
+  segments:
+  - c20.s06.p05
+  lines:
+  - 185
+  sample_sentence: 罗德琴科主管“金工系”（Metfak），他同时也教授基础课。
+  mentions: 1
+  status: candidate
+  figures: []
+- name: 费克
+  name_en: ''
+  names_in_text:
+  - 费克
+  type_hint: term
+  hint_by:
+  - 引号内术语
+  segments:
+  - c20.s06.p02
+  lines:
+  - 179
+  sample_sentence: 莫斯科高等艺术暨技术学院的课程包括一套基础课程和很多院系单独开设的课程，这些院系包括绘画系，雕塑系，纺织系，陶瓷系，印刷、字体及插画系，木工系，金工系以及建筑系
+  mentions: 1
+  status: candidate
+  figures: []
+- name: 资料来源包括唐纳德·特里高德
+  name_en: Donald Treadgold
+  names_in_text:
+  - 资料来源包括唐纳德·特里高德
+  - Donald Treadgold
+  type_hint: person
+  hint_by:
+  - 中文名+括号英文名
+  segments:
+  - c20.s13.p01
+  lines:
+  - 407
+  sample_sentence: 俄国和苏联政治经济通史的资料来源包括唐纳德·特里高德（Donald Treadgold）和赫伯特·J.埃里森（Herbert J. Ellison）的《20世纪
+  mentions: 1
+  status: candidate
+  figures: []
+- name: 路德维希·霍尔维恩
+  name_en: LudwigHohlwein
+  names_in_text:
+  - 路德维希·霍尔维恩
+  - LudwigHohlwein
+  type_hint: person
+  hint_by:
+  - 中文名+括号英文名
+  segments:
+  - c20.s10.p11
+  lines:
+  - 317
+  sample_sentence: 与这种鼓动式的广告形成鲜明对照的是，一些艺术家从早期欧美设计师和插画家如J.C.莱恩德克（J.C.Leyendecker）、路德维希·霍尔维恩（LudwigHo
+  mentions: 1
+  status: candidate
+  figures: []
+- name: 过艺术文化
+  name_en: ''
+  names_in_text:
+  - 过艺术文化
+  type_hint: procedure
+  hint_by:
+  - 词尾「文化」
+  segments:
+  - c20.s07.p01
+  lines:
+  - 214
+  sample_sentence: 像十月革命不久后的大多数行业一样，纺织工业由于缺乏原材料而不得不主要依赖廉价纤维。
+  mentions: 1
+  status: candidate
+  figures: []
+- name: 逾越节
+  name_en: Passover
+  names_in_text:
+  - 逾越节
+  - Passover
+  type_hint: term
+  hint_by:
+  - 中文名+括号英文名
+  segments:
+  - c20.s03.p03
+  lines:
+  - 109
+  sample_sentence: 在维特伯斯克艺术学院，埃尔·利西茨基（ElLissitzky, 1890—1941）和马列维奇一样也偏爱至上主义，战前他曾在德国达姆施塔特市（Darmstadt
+  mentions: 1
+  status: candidate
+  figures: []
+- name: 部苏联导演伊万·佩列斯季阿尼
+  name_en: Ivan Perestiani
+  names_in_text:
+  - 部苏联导演伊万·佩列斯季阿尼
+  - Ivan Perestiani
+  type_hint: person
+  hint_by:
+  - 中文名+括号英文名
+  segments:
+  - c20.s10.p15
+  lines:
+  - 325
+  sample_sentence: 与鼓动性广告的技巧相比，这些电影海报的设计师们试图捕捉一部电影的气氛或风格。
+  mentions: 1
+  status: candidate
+  figures: []
+- name: 配置体系
+  name_en: ''
+  names_in_text:
+  - 配置体系
+  type_hint: term
+  hint_by:
+  - 词尾「体系」
+  segments:
+  - c20.s11.p01
+  lines:
+  - 335
+  sample_sentence: 虽然俄国有大量的文盲，但是它在第一次世界大战初期是位居德国之后的书籍年出版量第二大的国家。
+  mentions: 1
+  status: candidate
+  figures: []
+- name: 里克提出艺术文化
+  name_en: ''
+  names_in_text:
+  - 里克提出艺术文化
+  type_hint: procedure
+  hint_by:
+  - 词尾「文化」
+  segments:
+  - c20.s04.p05
+  lines:
+  - 145
+  sample_sentence: 1921年年末，艺术理论家奥希普·布里克提出艺术文化学院的画家应该开始在生产中绘画而不是在画架上作画。
+  mentions: 1
+  status: candidate
+  figures: []
+- name: 金工系
+  name_en: ''
+  names_in_text:
+  - 金工系
+  type_hint: term
+  hint_by:
+  - 引号内术语
+  segments:
+  - c20.s06.p05
+  lines:
+  - 185
+  sample_sentence: 罗德琴科主管“金工系”（Metfak），他同时也教授基础课。
+  mentions: 1
+  status: candidate
+  figures: []
+- name: 阿列克谢·甘
+  name_en: Alexei Gan
+  names_in_text:
+  - 阿列克谢·甘
+  - Alexei Gan
+  type_hint: person
+  hint_by:
+  - 中文名+括号英文名+生卒年1889—1940
+  segments:
+  - c20.s04.p04
+  lines:
+  - 132
+  sample_sentence: 1920年3月由艺术部设立的“艺术文化学院”（INKhUK）就是争论的中心。
+  mentions: 1
+  status: candidate
+  figures:
+  - 图20.07
+- name: 阿布拉姆采沃
+  name_en: Abramtsevo
+  names_in_text:
+  - 阿布拉姆采沃
+  - Abramtsevo
+  type_hint: term
+  hint_by:
+  - 中文名+括号英文名
+  segments:
+  - c20.s07.p07
+  lines:
+  - 226
+  sample_sentence: 这与苏联建筑师康斯坦丁·梅尔尼科夫（Konstantin Melnikov, 1890—1974）、尼古拉·拉多夫斯基（Nikolai Ladovsky, 18
+  mentions: 1
+  status: candidate
+  figures: []
+- name: 阿纳托利·贝尔斯基
+  name_en: Anatoly Belsky
+  names_in_text:
+  - 阿纳托利·贝尔斯基
+  - Anatoly Belsky
+  type_hint: person
+  hint_by:
+  - 中文名+括号英文名+生卒年1896—1970
+  segments:
+  - c20.s10.p14
+  lines:
+  - 323
+  sample_sentence: 在政府开始提倡用意识形态的方法来刻画公众人物形象之前，电影海报制作早在1925至1929年间就兴盛起来。
+  mentions: 1
+  status: candidate
+  figures: []
+- name: 阿莫
+  name_en: AMO
+  names_in_text:
+  - 阿莫
+  - AMO
+  type_hint: term
+  hint_by:
+  - 中文名+括号英文名
+  segments:
+  - c20.s09.p04
+  lines:
+  - 284
+  sample_sentence: 地面运输则发展较慢。
+  mentions: 1
+  status: candidate
+  figures: []
+- name: 陶瓷工业
+  name_en: ''
+  names_in_text:
+  - 陶瓷工业
+  type_hint: procedure
+  hint_by:
+  - 词尾「工业」
+  segments:
+  - c20.s07.p09
+  lines:
+  - 238
+  sample_sentence: 同年苏丁升职，匈牙利陶瓷艺术家伊娃·斯特里克（Eva Stricker, 1906—2011）抵达苏联并开始在罗蒙诺索夫工厂工作。
+  mentions: 1
+  status: candidate
+  figures: []
+- name: 零度作画
+  name_en: ''
+  names_in_text:
+  - 零度作画
+  type_hint: term
+  hint_by:
+  - 引号内术语
+  segments:
+  - c20.s03.p02
+  lines:
+  - 107
+  sample_sentence: 维特伯斯克艺术学院的主要人物是画家卡希米尔·马列维奇（Kazimir Malevich, 1878—1935），他曾在1915年发起了至上主义运动。
+  mentions: 1
+  status: candidate
+  figures: []
+- name: 雷克拉姆电影
+  name_en: Reklam
+  names_in_text:
+  - 雷克拉姆电影
+  - Reklam
+  type_hint: term
+  hint_by:
+  - 中文名+括号英文名
+  segments:
+  - c20.s10.p14
+  lines:
+  - 323
+  sample_sentence: 在政府开始提倡用意识形态的方法来刻画公众人物形象之前，电影海报制作早在1925至1929年间就兴盛起来。
+  mentions: 1
+  status: candidate
+  figures: []
+- name: 雷兹诺切斯特
+  name_en: ''
+  names_in_text:
+  - 雷兹诺切斯特
+  type_hint: term
+  hint_by:
+  - 引号内术语
+  segments:
+  - c20.s10.p04
+  lines:
+  - 296
+  sample_sentence: 由于俄国的商业艺术家先前没有接受过商业广告方面的训练，并且此前国内也没有做广告的传统，苏俄设计师们不得不自己探索道路。
+  mentions: 1
+  status: candidate
+  figures: []
+- name: 雷蒙德·哈钦斯
+  name_en: Raymond Hutchings
+  names_in_text:
+  - 雷蒙德·哈钦斯
+  - Raymond Hutchings
+  type_hint: person
+  hint_by:
+  - 中文名+括号英文名
+  segments:
+  - c20.s13.p01
+  lines:
+  - 407
+  sample_sentence: 俄国和苏联政治经济通史的资料来源包括唐纳德·特里高德（Donald Treadgold）和赫伯特·J.埃里森（Herbert J. Ellison）的《20世纪
+  mentions: 1
+  status: candidate
+  figures: []
+- name: 露丝·加普特·加布里埃尔
+  name_en: Ruth Apter-Gabriel
+  names_in_text:
+  - 露丝·加普特·加布里埃尔
+  - Ruth Apter-Gabriel
+  type_hint: person
+  hint_by:
+  - 中文名+括号英文名
+  segments:
+  - c20.s13.p01
+  lines:
+  - 407
+  sample_sentence: 俄国和苏联政治经济通史的资料来源包括唐纳德·特里高德（Donald Treadgold）和赫伯特·J.埃里森（Herbert J. Ellison）的《20世纪
+  mentions: 1
+  status: candidate
+  figures: []
+- name: 领导彼得格勒罗蒙诺索夫工厂
+  name_en: Lomonosov Factory
+  names_in_text:
+  - 领导彼得格勒罗蒙诺索夫工厂
+  - Lomonosov Factory
+  type_hint: person
+  hint_by:
+  - 中文名+括号英文名
+  segments:
+  - c20.s02.p17
+  lines:
+  - 88
+  sample_sentence: 除了列车和船只，画家们也在瓷器上画此类形象。
+  mentions: 1
+  status: candidate
+  figures: []
+- name: 飞机设计局
+  name_en: Aircraft Design Bureau
+  names_in_text:
+  - 飞机设计局
+  - Aircraft Design Bureau
+  type_hint: person
+  hint_by:
+  - 中文名+括号英文名
+  segments:
+  - c20.s09.p02
+  lines:
+  - 280
+  sample_sentence: 十月革命后，安德烈·图波列夫（Andrei Tupolev, 1889—1972）成为苏联主要的飞机设计师。
+  mentions: 1
+  status: candidate
+  figures: []
+- name: 马尔俞汀
+  name_en: Ivan A. Malyutin
+  names_in_text:
+  - 马尔俞汀
+  - Ivan A. Malyutin
+  type_hint: person
+  hint_by:
+  - 中文名+括号英文名+生卒年1889—1932
+  segments:
+  - c20.s02.p13
+  lines:
+  - 80
+  sample_sentence: 的来自亚麻油毡版。
+  mentions: 1
+  status: candidate
+  figures: []
+- name: 马格达莱纳·达布罗夫斯基
+  name_en: Magdalena Dabrowski
+  names_in_text:
+  - 马格达莱纳·达布罗夫斯基
+  - Magdalena Dabrowski
+  type_hint: person
+  hint_by:
+  - 中文名+括号英文名
+  segments:
+  - c20.s13.p01
+  lines:
+  - 407
+  sample_sentence: 俄国和苏联政治经济通史的资料来源包括唐纳德·特里高德（Donald Treadgold）和赫伯特·J.埃里森（Herbert J. Ellison）的《20世纪
+  mentions: 1
+  status: candidate
+  figures: []
+- name: 高委员会
+  name_en: Vesenkha
+  names_in_text:
+  - 高委员会
+  - Vesenkha
+  type_hint: term
+  hint_by:
+  - 中文名+括号英文名
+  segments:
+  - c20.s05.p03
+  lines:
+  - 171
+  sample_sentence: 在新经济政策实行期间，国民经济最高委员会（Vesenkha）建立了一系列名为“格拉奇”（Glavki）或者说是“托拉斯”（Trusts）的行政机构来管理整个工业
+  mentions: 1
+  status: candidate
+  figures: []
+- name: 高等建筑学院
+  name_en: Moscow Graphics Institute
+  names_in_text:
+  - 高等建筑学院
+  - Moscow Graphics Institute
+  type_hint: person
+  hint_by:
+  - 中文名+括号英文名
+  segments:
+  - c20.s06.p12
+  lines:
+  - 210
+  sample_sentence: 到 1930 年学校关闭时，苏联进入了第一个五年计划时期，其主要目标是发展大型工业企业，而不是学院设计师们此前接受培训并准备进入的消费行业。
+  mentions: 1
+  status: candidate
+  figures: []
+- name: 高等艺术工艺学院
+  name_en: Vkhutein
+  names_in_text:
+  - 高等艺术工艺学院
+  - Vkhutein
+  type_hint: term
+  hint_by:
+  - 中文名+括号英文名
+  segments:
+  - c20.s06.p04
+  lines:
+  - 183
+  sample_sentence: 莫斯科高等艺术暨技术学院的教职工在全苏联所有不同的艺术流派中都有代表人物。
+  mentions: 1
+  status: candidate
+  figures: []
+- name: 鲍里斯·安斯菲尔德
+  name_en: Boris Anisfeld
+  names_in_text:
+  - 鲍里斯·安斯菲尔德
+  - Boris Anisfeld
+  type_hint: person
+  hint_by:
+  - 中文名+括号英文名+生卒年1879—1973
+  segments:
+  - c20.s01.p05
+  lines:
+  - 27
+  sample_sentence: 在“艺术世界”团体中为讽刺期刊创作漫画的画家有鲍里斯·安斯菲尔德（Boris Anisfeld, 1879—1973）、伊凡·比利平（Ivan Bilibin,
+  mentions: 1
+  status: candidate
+  figures: []
+- name: 鲍里斯·库什纳
+  name_en: Boris Kushner
+  names_in_text:
+  - 鲍里斯·库什纳
+  - Boris Kushner
+  type_hint: person
+  hint_by:
+  - 中文名+括号英文名+生卒年1888—1937
+  segments:
+  - c20.s04.p03
+  lines:
+  - 130
+  sample_sentence: 内战期间，俄国工厂有的因承受不了从私人所有制转型到计划经济体制的压力而衰败， 有的工厂被红军征用来生产军用物品。
+  mentions: 1
+  status: candidate
+  figures: []
+- name: 鲍里斯·库斯妥基耶夫
+  name_en: Boris Kustodiev
+  names_in_text:
+  - 鲍里斯·库斯妥基耶夫
+  - Boris Kustodiev
+  type_hint: person
+  hint_by:
+  - 中文名+括号英文名+生卒年1878—1927
+  segments:
+  - c20.s01.p05
+  lines:
+  - 27
+  sample_sentence: 在“艺术世界”团体中为讽刺期刊创作漫画的画家有鲍里斯·安斯菲尔德（Boris Anisfeld, 1879—1973）、伊凡·比利平（Ivan Bilibin,
+  mentions: 1
+  status: candidate
+  figures: []
+- name: 鲍里斯·阿尔瓦托夫
+  name_en: Boris Arvatov
+  names_in_text:
+  - 鲍里斯·阿尔瓦托夫
+  - Boris Arvatov
+  type_hint: person
+  hint_by:
+  - 中文名+括号英文名+生卒年1896—1940
+  segments:
+  - c20.s04.p03
+  lines:
+  - 130
+  sample_sentence: 内战期间，俄国工厂有的因承受不了从私人所有制转型到计划经济体制的压力而衰败， 有的工厂被红军征用来生产军用物品。
+  mentions: 1
+  status: candidate
+  figures: []
+- name: 鼓动宣传
+  name_en: ''
+  names_in_text:
+  - 鼓动宣传
+  type_hint: term
+  hint_by:
+  - 引号内术语
+  segments:
+  - c20.s02.p19
+  lines:
+  - 99
+  sample_sentence: 内战期间为赢得民众支持而展开的争夺战使得布尔什维克人清楚地认识到了齐心合力做宣传的重要性。
+  mentions: 1
+  status: candidate
+  figures: []

@@ -1,0 +1,25 @@
+# 证据表 · jamshedji-tata-planning
+# 生成：scripts/build_evidence.py（evidence_id / source_id / source_span / original_quote 不要手改）
+# 手填：field =「<字段组>/<项目>」，claim_scope = 五级之一
+# 空 field 或空 claim_scope 视为未登记，check_evidence.py 报 E。
+schema_version: 1
+kind: evidence-table
+ku_id: persons/jamshedji-tata-planning.md
+ku_type: person
+doc_id: ch34-asia-india-burma
+independence_group: book_ch34-asia-india-burma
+evidence:
+- evidence_id: evd-jamshedji-tata-planning-001
+  field: 创作过程/规划
+  source_id: ch34-asia-india-burma
+  source_span: L159
+  original_quote: 帕西实业家贾姆谢特吉·纳斯尔万吉·塔塔（Jamshetji Nusserwanji Tata, 1839—1904）在1899年开始规划这家公司，但直到1907年，即他去世3年之后，塔塔公司还并未开始生产钢铁。
+  claim_scope: basic_fact
+  accessed_date: null
+- evidence_id: evd-jamshedji-tata-planning-002
+  field: 创作过程/资金
+  source_id: ch34-asia-india-burma
+  source_span: L159
+  original_quote: 塔塔未能成功地从英国寻获资金，随后却在印度的家庭投资者与众多支持者那里获得了所有的运行资金，所有的机器都来自德国，而最初的专家团队也由美国人组成。
+  claim_scope: basic_fact
+  accessed_date: null

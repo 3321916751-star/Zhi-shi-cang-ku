@@ -1,0 +1,32 @@
+# 证据表 · iraq-oil-and-industry
+# 生成：scripts/build_evidence.py（evidence_id / source_id / source_span / original_quote 不要手改）
+# 手填：field =「<字段组>/<项目>」，claim_scope = 五级之一
+# 空 field 或空 claim_scope 视为未登记，check_evidence.py 报 E。
+schema_version: 1
+kind: evidence-table
+ku_id: events/iraq-oil-and-industry.md
+ku_type: event
+doc_id: ch32-middle-east
+independence_group: book_ch32-middle-east
+evidence:
+- evidence_id: evd-iraq-oil-and-industry-001
+  field: 创作过程/原因
+  source_id: ch32-middle-east
+  source_span: L343
+  original_quote: 石油的发现与开采，可能是伊拉克在两次世界大战期间无法进一步发展工业的主要原因。
+  claim_scope: basic_fact
+  accessed_date: null
+- evidence_id: evd-iraq-oil-and-industry-002
+  field: 创作过程/公司
+  source_id: ch32-middle-east
+  source_span: L343
+  original_quote: 1912年，英国、荷兰、德国各方的代表机构组成了土耳其石油公司（the Turkish Petroleum Company, TPC），并获得了政府特许在摩苏尔和巴格达周围寻找石油。
+  claim_scope: basic_fact
+  accessed_date: null
+- evidence_id: evd-iraq-oil-and-industry-003
+  field: 创作过程/发现
+  source_id: ch32-middle-east
+  source_span: L343
+  original_quote: 1927年，在基尔库克附近发现石油，从此，石油便成为伊拉克的主要输出物，并缓解了对发展制造业经济的需求。
+  claim_scope: basic_fact
+  accessed_date: null

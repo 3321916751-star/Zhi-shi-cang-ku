@@ -1,0 +1,67 @@
+# 证据表 · book-of-ingenious-devices
+# 生成：scripts/build_evidence.py（evidence_id / source_id / source_span / original_quote 不要手改）
+# 手填：field =「<字段组>/<项目>」，claim_scope = 五级之一
+# 空 field 或空 claim_scope 视为未登记，check_evidence.py 报 E。
+schema_version: 1
+kind: evidence-table
+ku_id: publications/book-of-ingenious-devices.md
+ku_type: publication
+doc_id: ch04-medieval-islamic
+independence_group: book_ch04-medieval-islamic
+evidence:
+- evidence_id: evd-book-of-ingenious-devices-001
+  field: 书目信息/编著年代
+  source_id: ch04-medieval-islamic
+  source_span: L199
+  original_quote: 850年，巴格达哈里发委任他们编著了包含大量插图的《精巧装置之书》（Book of Ingenious Devices）。
+  claim_scope: basic_fact
+  accessed_date: null
+- evidence_id: evd-book-of-ingenious-devices-002
+  field: 内容与结构/材料来源
+  source_id: ch04-medieval-islamic
+  source_span: L199
+  original_quote: 他们收集了希腊、中国、印度及波斯早期数学家、科学家和工程师创作的文本，从中挑选优质作品予以改进，同时他们自己也发明了许多设备。
+  claim_scope: source_claim
+  accessed_date: null
+- evidence_id: evd-book-of-ingenious-devices-003
+  field: 评价与研究/与前贤关系
+  source_id: ch04-medieval-islamic
+  source_span: L199
+  original_quote: 尽管他们将拜占庭菲隆和亚历山大希罗视作楷模，但是其成就已远远超越了这些前辈。
+  claim_scope: source_claim
+  accessed_date: null
+- evidence_id: evd-book-of-ingenious-devices-004
+  field: 内容与结构/装置示例
+  source_id: ch04-medieval-islamic
+  source_span: L201
+  original_quote: 在书中，他们描绘了大量带有机关的装置，例如一种出水管可以先倒出酒，再倒出水，最后倒出酒水混合物。
+  claim_scope: basic_fact
+  accessed_date: null
+- evidence_id: evd-book-of-ingenious-devices-005
+  field: 内容与结构/技术手段
+  source_id: ch04-medieval-islamic
+  source_span: L201
+  original_quote: 为了实现这一效果，他们需要精通空气静力学和液体静力压，以及应用人类历史上首次有记载的锥形阀作为控制装置。
+  claim_scope: basic_fact
+  accessed_date: null
+- evidence_id: evd-book-of-ingenious-devices-006
+  field: 内容与结构/自动装置
+  source_id: ch04-medieval-islamic
+  source_span: L203
+  original_quote: 《精巧装置之书》描述了许多自动喷水器，而此前希腊先辈很少关注这些。
+  claim_scope: source_claim
+  accessed_date: null
+- evidence_id: evd-book-of-ingenious-devices-007
+  field: 内容与结构/自动装置
+  source_id: ch04-medieval-islamic
+  source_span: L203
+  original_quote: 其中一个喷水器可以交替喷出盾形或百合花形的水流，而其拥有两个喷头的改良喷水器可以调节水从单一喷口喷出或者以盾牌的形状喷出。
+  claim_scope: basic_fact
+  accessed_date: null
+- evidence_id: evd-book-of-ingenious-devices-008
+  field: 内容与结构/风力装置
+  source_id: ch04-medieval-islamic
+  source_span: L203
+  original_quote: 兄弟几人还预想了首个风力驱动的喷泉。
+  claim_scope: basic_fact
+  accessed_date: null

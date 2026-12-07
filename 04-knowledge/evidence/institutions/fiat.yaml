@@ -1,0 +1,32 @@
+# 证据表 · fiat
+# 生成：scripts/build_evidence.py（evidence_id / source_id / source_span / original_quote 不要手改）
+# 手填：field =「<字段组>/<项目>」，claim_scope = 五级之一
+# 空 field 或空 claim_scope 视为未登记，check_evidence.py 报 E。
+schema_version: 1
+kind: evidence-table
+ku_id: institutions/fiat.md
+ku_type: institution
+doc_id: ch17-modern-design
+independence_group: book_ch17-modern-design
+evidence:
+- evidence_id: evd-fiat-001
+  field: 题名/中文名
+  source_id: ch17-modern-design
+  source_span: L60
+  original_quote: 第一个引起国际性关注的意大利汽车公司是菲亚特（Fabbrica Italiani Automobili Torino）。
+  claim_scope: basic_fact
+  accessed_date: null
+- evidence_id: evd-fiat-002
+  field: 基本信息/成立
+  source_id: ch17-modern-design
+  source_span: L60
+  original_quote: 它1899年建立于都灵，创始人是乔瓦尼·阿涅利（Giovanni Agneli, 1866—1945年）。
+  claim_scope: basic_fact
+  accessed_date: null
+- evidence_id: evd-fiat-003
+  field: 创作过程/技术
+  source_id: ch17-modern-design
+  source_span: L60
+  original_quote: 最初这家公司采用了欧洲最先进的技术，例如把发动机前置，同时也自己研制了一些独特的定制车，此外还试图研发除了工业车辆以外的一系列其他的工业产品，比如航海航空所使用的引擎。
+  claim_scope: basic_fact
+  accessed_date: null

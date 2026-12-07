@@ -1,0 +1,39 @@
+# 证据表 · railway-nationalization
+# 生成：scripts/build_evidence.py（evidence_id / source_id / source_span / original_quote 不要手改）
+# 手填：field =「<字段组>/<项目>」，claim_scope = 五级之一
+# 空 field 或空 claim_scope 视为未登记，check_evidence.py 报 E。
+schema_version: 1
+kind: evidence-table
+ku_id: events/railway-nationalization.md
+ku_type: event
+doc_id: ch36-asia-japan
+independence_group: book_ch36-asia-japan
+evidence:
+- evidence_id: evd-railway-nationalization-001
+  field: 创作过程/国有化
+  source_id: ch36-asia-japan
+  source_span: L156
+  original_quote: 1906年，日本出台《铁路国有法案》。
+  claim_scope: basic_fact
+  accessed_date: null
+- evidence_id: evd-railway-nationalization-002
+  field: 创作过程/蒸汽火车
+  source_id: ch36-asia-japan
+  source_span: L156
+  original_quote: 1893年，日本在神户设计并制造了第一辆蒸汽火车，其外形和英国的蒸汽火车一模一样。
+  claim_scope: basic_fact
+  accessed_date: null
+- evidence_id: evd-railway-nationalization-003
+  field: 创作过程/特里维希克
+  source_id: ch36-asia-japan
+  source_span: L156
+  original_quote: 1888年，理查德·弗朗西斯·特里维希克（1850—1931）离开英国来到日本，负责所有车辆的生产，其中也包括该蒸汽火车的生产。
+  claim_scope: basic_fact
+  accessed_date: null
+- evidence_id: evd-railway-nationalization-004
+  field: 创作过程/车厢
+  source_id: ch36-asia-japan
+  source_span: L156
+  original_quote: 同年，三洋铁路公司引进了日本第一节餐车车厢，两年后，又引进了第一辆卧铺车厢。
+  claim_scope: basic_fact
+  accessed_date: null

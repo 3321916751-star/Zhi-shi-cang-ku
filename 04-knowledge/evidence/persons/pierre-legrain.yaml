@@ -1,0 +1,25 @@
+# 证据表 · pierre-legrain
+# 生成：scripts/build_evidence.py（evidence_id / source_id / source_span / original_quote 不要手改）
+# 手填：field =「<字段组>/<项目>」，claim_scope = 五级之一
+# 空 field 或空 claim_scope 视为未登记，check_evidence.py 报 E。
+schema_version: 1
+kind: evidence-table
+ku_id: persons/pierre-legrain.md
+ku_type: person
+doc_id: ch22-france
+independence_group: book_ch22-france
+evidence:
+- evidence_id: evd-pierre-legrain-001
+  field: 创作过程/影响
+  source_id: ch22-france
+  source_span: L59
+  original_quote: 勒格林主要使用木材创作，他创作的座椅、长凳和凳子深受非洲阿善堤、恩贡贝和芒贝图语地区以及其他西部、中部非洲部落的雕刻师所做器物的影响。
+  claim_scope: basic_fact
+  accessed_date: null
+- evidence_id: evd-pierre-legrain-002
+  field: 创作过程/材料
+  source_id: ch22-france
+  source_span: L59
+  original_quote: 勒格林也尝试一些新材料，常常呈现出一种不同寻常的对比效果，正如从他的一款扶手椅上所能看到的，椅座和靠背饰面使用毛刺枫木，装饰着鲨鱼皮的方块。
+  claim_scope: basic_fact
+  accessed_date: null

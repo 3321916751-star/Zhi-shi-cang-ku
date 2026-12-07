@@ -1,0 +1,4791 @@
+doc_id: ch22-france
+generated_by: scripts/scan_candidates.py
+rule: 词形信号只用于召回；type_hint 不构成类型判断，见 decisions.yaml
+counts:
+  candidates: 307
+candidates:
+- name: 佩尼奥
+  name_en: ''
+  names_in_text:
+  - 佩尼奥
+  type_hint: term
+  hint_by:
+  - 引号内术语
+  segments:
+  - c22.s15.p01
+  - c22.s15.p02
+  - c22.s15.p03
+  - c22.s15.p04
+  - c22.s15.p05
+  lines:
+  - 368
+  - 370
+  - 372
+  - 374
+  - 376
+  sample_sentence: 1923年，两个重要的字体公司合并组成了“德贝尔尼和佩尼奥”公司，这是20世纪二三十年代最重要的造字公司。
+  mentions: 9
+  status: candidate
+  figures: []
+- name: 诺曼底
+  name_en: ''
+  names_in_text:
+  - 诺曼底
+  type_hint: term
+  hint_by:
+  - 引号内术语
+  segments:
+  - c22.s10.p04
+  - c22.s10.p05
+  - c22.s10.p06
+  - c22.s10.p07
+  lines:
+  - 255
+  - 257
+  - 259
+  - 261
+  sample_sentence: “法兰西”号后，跨大西洋总公司建造了“诺曼底”号，它成为这家公司的最大骄傲。
+  mentions: 8
+  status: candidate
+  figures: []
+- name: 《时尚》
+  name_en: ''
+  names_in_text:
+  - 《时尚》
+  type_hint: publication
+  hint_by:
+  - 书名号
+  segments:
+  - c22.s13.p02
+  - c22.s13.p03
+  - c22.s15.p08
+  lines:
+  - 280
+  - 282
+  - 382
+  sample_sentence: 1925年吕西安·沃格尔的Gazette du Bon Ton杂志停刊，美国出版商康泰纳仕收购了这本杂志并将它合并到了自己的《时尚》杂志中。
+  mentions: 7
+  status: candidate
+  figures: []
+- name: 《新精神》
+  name_en: ''
+  names_in_text:
+  - 《新精神》
+  type_hint: publication
+  hint_by:
+  - 书名号
+  segments:
+  - c22.s04.p02
+  - c22.s04.p03
+  - c22.s06.p02
+  - c22.s06.p04
+  lines:
+  - 86
+  - 88
+  - 120
+  - 138
+  sample_sentence: 三年后，建筑师查尔斯-爱德华·杰尼尔，他后来被称为勒·柯布西耶（Le Corbusier, 1887—1965），画家阿米蒂·奥泽方（Amédée Ozenfa
+  mentions: 5
+  status: candidate
+  figures: []
+- name: 气流
+  name_en: ''
+  names_in_text:
+  - 气流
+  type_hint: term
+  hint_by:
+  - 引号内术语
+  segments:
+  - c22.s08.p06
+  - c22.s08.p07
+  - c22.s08.p10
+  lines:
+  - 195
+  - 197
+  - 203
+  sample_sentence: 标致 402 具有流畅的线条和圆润的盾牌形护罩，它保护了大灯。
+  mentions: 4
+  status: candidate
+  figures: []
+- name: 法兰西
+  name_en: ''
+  names_in_text:
+  - 法兰西
+  type_hint: term
+  hint_by:
+  - 引号内术语
+  segments:
+  - c22.s10.p02
+  - c22.s10.p03
+  - c22.s10.p04
+  - c22.s10.p06
+  lines:
+  - 251
+  - 253
+  - 255
+  - 259
+  sample_sentence: 20世纪二三十年代装饰艺术的主要赞助者是“跨大西洋总公司”，它负责运营法国的客轮船队。
+  mentions: 4
+  status: candidate
+  figures: []
+- name: 现代艺术联盟
+  name_en: UAM
+  names_in_text:
+  - 现代艺术联盟
+  - UAM
+  type_hint: term
+  hint_by:
+  - 引号内术语
+  - 中文名+括号英文名
+  segments:
+  - c22.s07.p05
+  - c22.s11.p01
+  - c22.s15.p03
+  lines:
+  - 174
+  - 270
+  - 372
+  sample_sentence: 仅有一次艺术家-装饰家协会展览中的活跃设计师参加了沙龙展，那是在1934年，许多从SAD退出的设计师组成的“现代艺术联盟”在沙龙举办了一次作品特展，但“现代艺术
+  mentions: 4
+  status: candidate
+  figures: []
+- name: 《工艺美术图形》
+  name_en: ''
+  names_in_text:
+  - 《工艺美术图形》
+  type_hint: publication
+  hint_by:
+  - 书名号
+  segments:
+  - c22.s13.p05
+  - c22.s15.p05
+  lines:
+  - 286
+  - 376
+  sample_sentence: 20世纪20年代末，许多摄影家开始为Vu杂志以及其他杂志制作扩展人物报道，也正式创作一些复杂的跨页广告。
+  mentions: 3
+  status: candidate
+  figures: []
+- name: 同一时期
+  name_en: ''
+  names_in_text:
+  - 同一时期
+  type_hint: term
+  hint_by:
+  - 词尾「时期」
+  segments:
+  - c22.s01.p06
+  - c22.s06.p05
+  - c22.s06.p07
+  lines:
+  - 18
+  - 140
+  - 144
+  sample_sentence: 他们同时也设计店面和为个人客户做室内装饰设计。
+  mentions: 3
+  status: candidate
+  figures: []
+- name: 巴黎春天
+  name_en: ''
+  names_in_text:
+  - 巴黎春天
+  type_hint: term
+  hint_by:
+  - 引号内术语
+  segments:
+  - c22.s01.p07
+  - c22.s15.p09
+  lines:
+  - 20
+  - 384
+  sample_sentence: 与私人工作室相似的还有那些隶属于大型巴黎百货公司的工作室。
+  mentions: 3
+  status: candidate
+  figures: []
+- name: 拉·迈特瑞斯
+  name_en: ''
+  names_in_text:
+  - 拉·迈特瑞斯
+  type_hint: term
+  hint_by:
+  - 引号内术语
+  segments:
+  - c22.s01.p07
+  - c22.s06.p06
+  - c22.s06.p07
+  lines:
+  - 20
+  - 142
+  - 144
+  sample_sentence: 与私人工作室相似的还有那些隶属于大型巴黎百货公司的工作室。
+  mentions: 3
+  status: candidate
+  figures: []
+- name: 斯塔迪
+  name_en: ''
+  names_in_text:
+  - 斯塔迪
+  type_hint: term
+  hint_by:
+  - 引号内术语
+  segments:
+  - c22.s01.p07
+  - c22.s06.p02
+  - c22.s06.p06
+  lines:
+  - 20
+  - 120
+  - 142
+  sample_sentence: 与私人工作室相似的还有那些隶属于大型巴黎百货公司的工作室。
+  mentions: 3
+  status: candidate
+  figures: []
+- name: 毕弗
+  name_en: ''
+  names_in_text:
+  - 毕弗
+  type_hint: term
+  hint_by:
+  - 引号内术语
+  segments:
+  - c22.s15.p02
+  - c22.s15.p04
+  lines:
+  - 370
+  - 374
+  sample_sentence: 他的转折点是1925年参观了装饰艺术博览会，在那里他看到了家具、室内设计和建筑中的现代主义新风格。
+  mentions: 3
+  status: candidate
+  figures: []
+- name: 法国大使馆
+  name_en: ''
+  names_in_text:
+  - 法国大使馆
+  type_hint: term
+  hint_by:
+  - 引号内术语
+  segments:
+  - c22.s01.p11
+  - c22.s01.p12
+  - c22.s06.p09
+  lines:
+  - 28
+  - 30
+  - 155
+  sample_sentence: 艺术家 - 装饰家协会为这次展会创建了一间“法国大使馆”，里面包含25个装饰华丽的房间，沿一个庭院的三边排列。
+  mentions: 3
+  status: candidate
+  figures: []
+- name: 马迪里奥斯
+  name_en: ''
+  names_in_text:
+  - 马迪里奥斯
+  type_hint: term
+  hint_by:
+  - 引号内术语
+  segments:
+  - c22.s15.p09
+  - c22.s15.p10
+  - c22.s15.p11
+  lines:
+  - 384
+  - 386
+  - 388
+  sample_sentence: 1924年阿列克谢·布罗多维奇在一场艺术家舞会的海报竞赛中获胜，后来他又在1925年的装饰艺术博览会上赢得了纺织品、银器、瓷器和珠宝等设计的五枚奖章。
+  mentions: 3
+  status: candidate
+  figures: []
+- name: 《不妥协者》
+  name_en: ''
+  names_in_text:
+  - 《不妥协者》
+  type_hint: publication
+  hint_by:
+  - 书名号
+  segments:
+  - c22.s13.p14
+  - c22.s13.p15
+  lines:
+  - 312
+  - 314
+  sample_sentence: 卡桑德拉 1925 年为巴黎报纸《不妥协者》（L'Intransigeant）制作的海报体现了这种新方向（图 22.16）。
+  mentions: 2
+  status: candidate
+  figures: []
+- name: 《今日装饰艺术》
+  name_en: ''
+  names_in_text:
+  - 《今日装饰艺术》
+  type_hint: publication
+  hint_by:
+  - 书名号
+  segments:
+  - c22.s06.p04
+  - c22.s17.p01
+  lines:
+  - 138
+  - 394
+  sample_sentence: 1925年装饰艺术博览会时，勒·柯布西耶出版了《今日装饰艺术》，这是一本收录《新精神》杂志过往论文的合集。
+  mentions: 2
+  status: candidate
+  figures: []
+- name: 《北线快车》
+  name_en: ''
+  names_in_text:
+  - 《北线快车》
+  type_hint: publication
+  hint_by:
+  - 书名号
+  segments:
+  - c22.s08.p01
+  - c22.s13.p16
+  lines:
+  - 178
+  - 324
+  sample_sentence: 两次世界大战之间，法国少有的复杂设计项目之一是拉乌尔·多特里（Raoul Dautry, 1880—1951）在20世纪20年代后期为法国国家铁路所做的火车设计
+  mentions: 2
+  status: candidate
+  figures: []
+- name: 《北部之星》
+  name_en: ''
+  names_in_text:
+  - 《北部之星》
+  type_hint: publication
+  hint_by:
+  - 书名号
+  segments:
+  - c22.s08.p01
+  - c22.s13.p16
+  lines:
+  - 178
+  - 324
+  sample_sentence: 两次世界大战之间，法国少有的复杂设计项目之一是拉乌尔·多特里（Raoul Dautry, 1880—1951）在20世纪20年代后期为法国国家铁路所做的火车设计
+  mentions: 2
+  status: candidate
+  figures: []
+- name: 《工艺美术工作者》
+  name_en: ''
+  names_in_text:
+  - 《工艺美术工作者》
+  type_hint: publication
+  hint_by:
+  - 书名号
+  segments:
+  - c22.s15.p05
+  - c22.s15.p07
+  lines:
+  - 376
+  - 380
+  sample_sentence: 查尔斯·佩尼奥不仅仅是一位字体创造者。
+  mentions: 2
+  status: candidate
+  figures: []
+- name: 《文学》
+  name_en: ''
+  names_in_text:
+  - 《文学》
+  type_hint: publication
+  hint_by:
+  - 书名号
+  segments:
+  - c22.s05.p01
+  lines:
+  - 105
+  sample_sentence: 1918年诗人纪尧姆·阿波利奈尔死于流感传播，一个年轻的作家团体继承了他的思想，这个团体成员包括安德烈·布莱顿、波勒·艾吕雅、菲利普·苏波特和路易斯·阿拉贡，他
+  mentions: 2
+  status: candidate
+  figures: []
+- name: 《走向新建筑》
+  name_en: ''
+  names_in_text:
+  - 《走向新建筑》
+  type_hint: publication
+  hint_by:
+  - 书名号
+  segments:
+  - c22.s04.p03
+  - c22.s17.p01
+  lines:
+  - 88
+  - 394
+  sample_sentence: 《新精神》对嘈杂的不满，与战后法国装饰艺术广泛渴求的秩序感是一致的，但是这些编者以支持简陋的几何体作为补救方式，这使他们与艺术家-装饰家协会背道而驰，他们所宣称
+  mentions: 2
+  status: candidate
+  figures: []
+- name: 伊莱尔
+  name_en: ''
+  names_in_text:
+  - 伊莱尔
+  type_hint: term
+  hint_by:
+  - 引号内术语
+  segments:
+  - c22.s08.p16
+  lines:
+  - 223
+  sample_sentence: 法国政府要求航空工程师马塞尔·布洛克（Marcel Bloch, 1892—1986）监督制造“科德龙G3”飞机。
+  mentions: 2
+  status: candidate
+  figures: []
+- name: 关系
+  name_en: ''
+  names_in_text:
+  - 关系
+  type_hint: term
+  hint_by:
+  - 引号内术语
+  segments:
+  - c22.s03.p01
+  lines:
+  - 76
+  sample_sentence: 提奥·凡·杜斯伯格在荷兰发起了风格派运动后，在德国度过三年时光，成为德国构成主义运动的中心人物以及魏玛包豪斯的对手，接着他在1923年移居巴黎。
+  mentions: 2
+  status: candidate
+  figures: []
+- name: 大沙龙
+  name_en: ''
+  names_in_text:
+  - 大沙龙
+  type_hint: term
+  hint_by:
+  - 引号内术语
+  segments:
+  - c22.s01.p14
+  lines:
+  - 48
+  sample_sentence: 博览会上最典型的奢侈展厅是皮埃尔·帕图和雅克-埃米尔·鲁尔曼设计的“收藏家之家”。
+  mentions: 2
+  status: candidate
+  figures: []
+- name: 奥克斯第三区
+  name_en: ''
+  names_in_text:
+  - 奥克斯第三区
+  type_hint: term
+  hint_by:
+  - 引号内术语
+  segments:
+  - c22.s15.p09
+  - c22.s15.p11
+  lines:
+  - 384
+  - 388
+  sample_sentence: 1924年阿列克谢·布罗多维奇在一场艺术家舞会的海报竞赛中获胜，后来他又在1925年的装饰艺术博览会上赢得了纺织品、银器、瓷器和珠宝等设计的五枚奖章。
+  mentions: 2
+  status: candidate
+  figures: []
+- name: 宝贝
+  name_en: ''
+  names_in_text:
+  - 宝贝
+  type_hint: term
+  hint_by:
+  - 引号内术语
+  segments:
+  - c22.s08.p03
+  lines:
+  - 182
+  sample_sentence: 法国是早期汽车设计的领袖，它的领先一直持续到20世纪二三十年代。
+  mentions: 2
+  status: candidate
+  figures: []
+- name: 家居艺术沙龙
+  name_en: ''
+  names_in_text:
+  - 家居艺术沙龙
+  type_hint: term
+  hint_by:
+  - 引号内术语
+  segments:
+  - c22.s07.p01
+  - c22.s07.p02
+  lines:
+  - 159
+  - 168
+  sample_sentence: 1923年年度“家居艺术沙龙”成立，成为一个完全独立于艺术家-装饰家协会的组织，表明两次世界大战之间法国设计理念如何分裂。
+  mentions: 2
+  status: candidate
+  figures: []
+- name: 平时期
+  name_en: ''
+  names_in_text:
+  - 平时期
+  type_hint: term
+  hint_by:
+  - 词尾「时期」
+  segments:
+  - c22.s01.p05
+  - c22.s04.p04
+  lines:
+  - 16
+  - 90
+  sample_sentence: SAD 的成员在沙龙中展示的展品是面向奢侈品市场的，但 1914 年举办第一次沙龙后，1919 年沙龙以展出廉价家具为特色。
+  mentions: 2
+  status: candidate
+  figures: []
+- name: 当代城市
+  name_en: ''
+  names_in_text:
+  - 当代城市
+  type_hint: term
+  hint_by:
+  - 引号内术语
+  segments:
+  - c22.s04.p02
+  - c22.s04.p04
+  lines:
+  - 86
+  - 90
+  sample_sentence: 三年后，建筑师查尔斯-爱德华·杰尼尔，他后来被称为勒·柯布西耶（Le Corbusier, 1887—1965），画家阿米蒂·奥泽方（Amédée Ozenfa
+  mentions: 2
+  status: candidate
+  figures: []
+- name: 收藏家之家
+  name_en: ''
+  names_in_text:
+  - 收藏家之家
+  type_hint: term
+  hint_by:
+  - 引号内术语
+  segments:
+  - c22.s01.p14
+  - c22.s04.p06
+  lines:
+  - 48
+  - 101
+  sample_sentence: 博览会上最典型的奢侈展厅是皮埃尔·帕图和雅克-埃米尔·鲁尔曼设计的“收藏家之家”。
+  mentions: 2
+  status: candidate
+  figures: []
+- name: 新精神馆
+  name_en: ''
+  names_in_text:
+  - 新精神馆
+  type_hint: term
+  hint_by:
+  - 引号内术语
+  segments:
+  - c22.s04.p04
+  - c22.s04.p06
+  lines:
+  - 90
+  - 101
+  sample_sentence: 尽管勒·柯布西耶反对传统装饰艺术，1925年装饰艺术博览会的组织者还是邀请他设计一座建筑师住宅。
+  mentions: 2
+  status: candidate
+  figures: []
+- name: 日食401
+  name_en: ''
+  names_in_text:
+  - 日食401
+  type_hint: term
+  hint_by:
+  - 引号内术语
+  segments:
+  - c22.s08.p04
+  lines:
+  - 184
+  sample_sentence: 20世纪30年代初，标致公司通过推出更有活力的车身设计引导了法国汽车产业。
+  mentions: 2
+  status: candidate
+  figures: []
+- name: 未来体
+  name_en: ''
+  names_in_text:
+  - 未来体
+  type_hint: term
+  hint_by:
+  - 引号内术语
+  segments:
+  - c22.s15.p04
+  lines:
+  - 374
+  sample_sentence: 虽然查尔斯·佩尼奥通过佩尼奥字体很快获得了成功，并且最终“毕弗”也很成功，但他的其他的字体选择则并非如此。
+  mentions: 2
+  status: candidate
+  figures: []
+- name: 林宝宝
+  name_en: ''
+  names_in_text:
+  - 林宝宝
+  type_hint: term
+  hint_by:
+  - 引号内术语
+  segments:
+  - c22.s06.p05
+  lines:
+  - 140
+  sample_sentence: 可移动的家具中包括一张钢管制成的圆形玻璃床头桌，它可以升降到你想要的高度；一张带有折叠可收纳的方形软木桌面的茶几；以及一张也带着软木桌面和镀铬的钢质桌腿的餐桌，
+  mentions: 2
+  status: candidate
+  figures: []
+- name: 法国艺术品公司
+  name_en: ''
+  names_in_text:
+  - 法国艺术品公司
+  type_hint: term
+  hint_by:
+  - 引号内术语
+  segments:
+  - c22.s01.p05
+  lines:
+  - 16
+  sample_sentence: SAD 的成员在沙龙中展示的展品是面向奢侈品市场的，但 1914 年举办第一次沙龙后，1919 年沙龙以展出廉价家具为特色。
+  mentions: 2
+  status: candidate
+  figures: []
+- name: 让·卡吕
+  name_en: Jean Carlu
+  names_in_text:
+  - 让·卡吕
+  - Jean Carlu
+  type_hint: person
+  hint_by:
+  - 中文名+括号英文名+生卒年1900—1997
+  segments:
+  - c22.s07.p04
+  - c22.s13.p13
+  lines:
+  - 172
+  - 310
+  sample_sentence: 几年后，组织者开始用创始平面设计师设计的年度海报宣传沙龙，如弗朗西斯·伯纳德（Francis Bernard, 1900—1979）、雅克·内森-加拉蒙（Jac
+  mentions: 2
+  status: candidate
+  figures: []
+- name: 黎明宫咖啡厅
+  name_en: ''
+  names_in_text:
+  - 黎明宫咖啡厅
+  type_hint: term
+  hint_by:
+  - 引号内术语
+  segments:
+  - c22.s03.p03
+  lines:
+  - 80
+  sample_sentence: 索菲·陶伯-阿尔普设计了点心店和茶室，以及私密的“黎明宫酒吧”，而汉斯·阿尔普用自由有机形风格装饰了地下室的美式酒吧和地下舞厅。
+  mentions: 2
+  status: candidate
+  figures: []
+- name: 4CV
+  name_en: ''
+  names_in_text:
+  - 4CV
+  type_hint: term
+  hint_by:
+  - 引号内术语
+  segments:
+  - c22.s08.p10
+  lines:
+  - 203
+  sample_sentence: “Juvaquatre”，这些车型和空气动力学造型的标致车相比，设计都更保守。
+  mentions: 1
+  status: candidate
+  figures: []
+- name: A. M. 卡桑德拉
+  name_en: ''
+  names_in_text:
+  - A. M. 卡桑德拉
+  type_hint: work
+  hint_by:
+  - 图版图22.17
+  segments: []
+  lines:
+  - 334
+  sample_sentence: A. M. 卡桑德拉，《北部之星》，海报，1927 年。
+  mentions: 1
+  status: candidate
+  figures:
+  - 图22.17
+- name: A.M.卡桑德拉
+  name_en: ''
+  names_in_text:
+  - A.M.卡桑德拉
+  type_hint: work
+  hint_by:
+  - 图版图22.16
+  segments: []
+  lines:
+  - 320
+  sample_sentence: A.M.卡桑德拉，《不妥协者》海报，1925年。
+  mentions: 1
+  status: candidate
+  figures:
+  - 图22.16
+- name: Juvaquatre
+  name_en: ''
+  names_in_text:
+  - Juvaquatre
+  type_hint: term
+  hint_by:
+  - 引号内术语
+  segments:
+  - c22.s08.p10
+  lines:
+  - 203
+  sample_sentence: “Juvaquatre”，这些车型和空气动力学造型的标致车相比，设计都更保守。
+  mentions: 1
+  status: candidate
+  figures: []
+- name: Lit
+  name_en: ''
+  names_in_text:
+  - Lit
+  type_hint: term
+  hint_by:
+  - 引号内术语
+  segments:
+  - c22.s05.p01
+  lines:
+  - 105
+  sample_sentence: 1918年诗人纪尧姆·阿波利奈尔死于流感传播，一个年轻的作家团体继承了他的思想，这个团体成员包括安德烈·布莱顿、波勒·艾吕雅、菲利普·苏波特和路易斯·阿拉贡，他
+  mentions: 1
+  status: candidate
+  figures: []
+- name: Littérature
+  name_en: ''
+  names_in_text:
+  - Littérature
+  type_hint: term
+  hint_by:
+  - 引号内术语
+  segments:
+  - c22.s05.p01
+  lines:
+  - 105
+  sample_sentence: 1918年诗人纪尧姆·阿波利奈尔死于流感传播，一个年轻的作家团体继承了他的思想，这个团体成员包括安德烈·布莱顿、波勒·艾吕雅、菲利普·苏波特和路易斯·阿拉贡，他
+  mentions: 1
+  status: candidate
+  figures: []
+- name: Monasix
+  name_en: ''
+  names_in_text:
+  - Monasix
+  type_hint: term
+  hint_by:
+  - 引号内术语
+  segments:
+  - c22.s08.p08
+  lines:
+  - 199
+  sample_sentence: 1899年，在标致公司在巴黎展出第一款蒸汽动力交通工具10年后，路易斯·雷诺在巴黎车展上推出了他的两款新车。
+  mentions: 1
+  status: candidate
+  figures: []
+- name: Odéon
+  name_en: ''
+  names_in_text:
+  - Odéon
+  type_hint: term
+  hint_by:
+  - 引号内术语
+  segments:
+  - c22.s13.p17
+  lines:
+  - 326
+  sample_sentence: 让·卡吕和瑞士艺术家查尔斯·卢波也采用了立体主义的手法，但两者的海报都不像卡桑德拉的海报那么富有动感。
+  mentions: 1
+  status: candidate
+  figures: []
+- name: Ratures
+  name_en: ''
+  names_in_text:
+  - Ratures
+  type_hint: term
+  hint_by:
+  - 引号内术语
+  segments:
+  - c22.s05.p01
+  lines:
+  - 105
+  sample_sentence: 1918年诗人纪尧姆·阿波利奈尔死于流感传播，一个年轻的作家团体继承了他的思想，这个团体成员包括安德烈·布莱顿、波勒·艾吕雅、菲利普·苏波特和路易斯·阿拉贡，他
+  mentions: 1
+  status: candidate
+  figures: []
+- name: 《1925年装饰艺术：巴黎展会的个人回忆》
+  name_en: ''
+  names_in_text:
+  - 《1925年装饰艺术：巴黎展会的个人回忆》
+  type_hint: publication
+  hint_by:
+  - 书名号
+  segments:
+  - c22.s17.p01
+  lines:
+  - 394
+  sample_sentence: 这一时期现代设计通史中关于法国的材料很丰富。
+  mentions: 1
+  status: candidate
+  figures: []
+- name: 《20世纪20年代风格》
+  name_en: ''
+  names_in_text:
+  - 《20世纪20年代风格》
+  type_hint: publication
+  hint_by:
+  - 书名号
+  segments:
+  - c22.s17.p01
+  lines:
+  - 394
+  sample_sentence: 这一时期现代设计通史中关于法国的材料很丰富。
+  mentions: 1
+  status: candidate
+  figures: []
+- name: 《20年代装饰艺术和30/40年代的装饰艺术》
+  name_en: ''
+  names_in_text:
+  - 《20年代装饰艺术和30/40年代的装饰艺术》
+  type_hint: publication
+  hint_by:
+  - 书名号
+  segments:
+  - c22.s17.p01
+  lines:
+  - 394
+  sample_sentence: 这一时期现代设计通史中关于法国的材料很丰富。
+  mentions: 1
+  status: candidate
+  figures: []
+- name: 《391》
+  name_en: ''
+  names_in_text:
+  - 《391》
+  type_hint: publication
+  hint_by:
+  - 书名号
+  segments:
+  - c22.s05.p01
+  lines:
+  - 105
+  sample_sentence: 1918年诗人纪尧姆·阿波利奈尔死于流感传播，一个年轻的作家团体继承了他的思想，这个团体成员包括安德烈·布莱顿、波勒·艾吕雅、菲利普·苏波特和路易斯·阿拉贡，他
+  mentions: 1
+  status: candidate
+  figures: []
+- name: 《A.M.卡桑德拉》
+  name_en: ''
+  names_in_text:
+  - 《A.M.卡桑德拉》
+  type_hint: publication
+  hint_by:
+  - 书名号
+  segments:
+  - c22.s17.p02
+  lines:
+  - 396
+  sample_sentence: 装饰艺术风格的平面设计的一般性著作有史蒂文·海勒和路易斯·菲利的《装饰艺术字体：20世纪20、30年代的时尚字体和欧洲装饰》和琼·德莱的《装饰艺术风格海报和平面
+  mentions: 1
+  status: candidate
+  figures: []
+- name: 《A.M.卡桑德拉的海报》
+  name_en: ''
+  names_in_text:
+  - 《A.M.卡桑德拉的海报》
+  type_hint: publication
+  hint_by:
+  - 书名号
+  segments:
+  - c22.s17.p02
+  lines:
+  - 396
+  sample_sentence: 装饰艺术风格的平面设计的一般性著作有史蒂文·海勒和路易斯·菲利的《装饰艺术字体：20世纪20、30年代的时尚字体和欧洲装饰》和琼·德莱的《装饰艺术风格海报和平面
+  mentions: 1
+  status: candidate
+  figures: []
+- name: 《为了国家裁军》
+  name_en: ''
+  names_in_text:
+  - 《为了国家裁军》
+  type_hint: publication
+  hint_by:
+  - 书名号
+  segments:
+  - c22.s13.p17
+  lines:
+  - 326
+  sample_sentence: 让·卡吕和瑞士艺术家查尔斯·卢波也采用了立体主义的手法，但两者的海报都不像卡桑德拉的海报那么富有动感。
+  mentions: 1
+  status: candidate
+  figures: []
+- name: 《二十世纪家具设计》
+  name_en: ''
+  names_in_text:
+  - 《二十世纪家具设计》
+  type_hint: publication
+  hint_by:
+  - 书名号
+  segments:
+  - c22.s17.p01
+  lines:
+  - 394
+  sample_sentence: 这一时期现代设计通史中关于法国的材料很丰富。
+  mentions: 1
+  status: candidate
+  figures: []
+- name: 《亚维农少女》
+  name_en: ''
+  names_in_text:
+  - 《亚维农少女》
+  type_hint: publication
+  hint_by:
+  - 书名号
+  segments:
+  - c22.s01.p16
+  lines:
+  - 59
+  sample_sentence: 在法国，装饰艺术家和时尚联系密切。
+  mentions: 1
+  status: candidate
+  figures: []
+- name: 《保罗·柯林：广告设计师》
+  name_en: ''
+  names_in_text:
+  - 《保罗·柯林：广告设计师》
+  type_hint: publication
+  hint_by:
+  - 书名号
+  segments:
+  - c22.s17.p02
+  lines:
+  - 396
+  sample_sentence: 装饰艺术风格的平面设计的一般性著作有史蒂文·海勒和路易斯·菲利的《装饰艺术字体：20世纪20、30年代的时尚字体和欧洲装饰》和琼·德莱的《装饰艺术风格海报和平面
+  mentions: 1
+  status: candidate
+  figures: []
+- name: 《凡尔赛条约》
+  name_en: ''
+  names_in_text:
+  - 《凡尔赛条约》
+  type_hint: publication
+  hint_by:
+  - 书名号
+  segments:
+  - c22.s01.p01
+  lines:
+  - 8
+  sample_sentence: 第一次世界大战结束，法国作为大国之一，试图从德国索取巨额赔款补偿损失，并使德国未来无力再次侵略。
+  mentions: 1
+  status: candidate
+  figures: []
+- name: 《利润与损失》
+  name_en: ''
+  names_in_text:
+  - 《利润与损失》
+  type_hint: publication
+  hint_by:
+  - 书名号
+  segments:
+  - c22.s10.p01
+  lines:
+  - 249
+  sample_sentence: 20世纪30年代起，法国开始遭受大萧条的影响，手工艺人和装饰艺术家发现难以谋生。
+  mentions: 1
+  status: candidate
+  figures: []
+- name: 《勒·柯布西耶，设计师：家具，1929》
+  name_en: ''
+  names_in_text:
+  - 《勒·柯布西耶，设计师：家具，1929》
+  type_hint: publication
+  hint_by:
+  - 书名号
+  segments:
+  - c22.s17.p01
+  lines:
+  - 394
+  sample_sentence: 这一时期现代设计通史中关于法国的材料很丰富。
+  mentions: 1
+  status: candidate
+  figures: []
+- name: 《地平线》
+  name_en: ''
+  names_in_text:
+  - 《地平线》
+  type_hint: publication
+  hint_by:
+  - 书名号
+  segments:
+  - c22.s08.p01
+  lines:
+  - 178
+  sample_sentence: 两次世界大战之间，法国少有的复杂设计项目之一是拉乌尔·多特里（Raoul Dautry, 1880—1951）在20世纪20年代后期为法国国家铁路所做的火车设计
+  mentions: 1
+  status: candidate
+  figures: []
+- name: 《工业设计史，1919—1990：设计的疆域》
+  name_en: ''
+  names_in_text:
+  - 《工业设计史，1919—1990：设计的疆域》
+  type_hint: publication
+  hint_by:
+  - 书名号
+  segments:
+  - c22.s17.p01
+  lines:
+  - 394
+  sample_sentence: 这一时期现代设计通史中关于法国的材料很丰富。
+  mentions: 1
+  status: candidate
+  figures: []
+- name: 《工人和集体农场的女孩》
+  name_en: ''
+  names_in_text:
+  - 《工人和集体农场的女孩》
+  type_hint: publication
+  hint_by:
+  - 书名号
+  segments:
+  - c22.s11.p02
+  lines:
+  - 272
+  sample_sentence: 这次展览不同寻常地有了许多外国展厅，超过40个。
+  mentions: 1
+  status: candidate
+  figures: []
+- name: 《巴黎1937：现代生活中的艺术与技术国际博览会五十周年》
+  name_en: ''
+  names_in_text:
+  - 《巴黎1937：现代生活中的艺术与技术国际博览会五十周年》
+  type_hint: publication
+  hint_by:
+  - 书名号
+  segments:
+  - c22.s17.p01
+  lines:
+  - 394
+  sample_sentence: 这一时期现代设计通史中关于法国的材料很丰富。
+  mentions: 1
+  status: candidate
+  figures: []
+- name: 《巴黎的达达主义》
+  name_en: ''
+  names_in_text:
+  - 《巴黎的达达主义》
+  type_hint: publication
+  hint_by:
+  - 书名号
+  segments:
+  - c22.s17.p01
+  lines:
+  - 394
+  sample_sentence: 这一时期现代设计通史中关于法国的材料很丰富。
+  mentions: 1
+  status: candidate
+  figures: []
+- name: 《布局的理论与实践》
+  name_en: ''
+  names_in_text:
+  - 《布局的理论与实践》
+  type_hint: publication
+  hint_by:
+  - 书名号
+  segments:
+  - c22.s15.p07
+  lines:
+  - 380
+  sample_sentence: 1931年，法国印刷商和设计批评家亚历山大·托尔梅出版了一本重要的著作《布局的理论与实践》。
+  mentions: 1
+  status: candidate
+  figures: []
+- name: 《布罗多维奇》
+  name_en: ''
+  names_in_text:
+  - 《布罗多维奇》
+  type_hint: publication
+  hint_by:
+  - 书名号
+  segments:
+  - c22.s17.p02
+  lines:
+  - 396
+  sample_sentence: 装饰艺术风格的平面设计的一般性著作有史蒂文·海勒和路易斯·菲利的《装饰艺术字体：20世纪20、30年代的时尚字体和欧洲装饰》和琼·德莱的《装饰艺术风格海报和平面
+  mentions: 1
+  status: candidate
+  figures: []
+- name: 《带刺的心灵》
+  name_en: ''
+  names_in_text:
+  - 《带刺的心灵》
+  type_hint: publication
+  hint_by:
+  - 书名号
+  segments:
+  - c22.s05.p03
+  lines:
+  - 114
+  sample_sentence: 但是巴黎的达达主义成员没有政治行为，他们所做的最多只是试图用大胆的语言和刺激性的搞怪使观众感到惊诧。
+  mentions: 1
+  status: candidate
+  figures: []
+- name: 《慕尼黑插画杂志》
+  name_en: ''
+  names_in_text:
+  - 《慕尼黑插画杂志》
+  type_hint: publication
+  hint_by:
+  - 书名号
+  segments:
+  - c22.s13.p04
+  lines:
+  - 284
+  sample_sentence: 德国的插图杂志，如《柏林插画杂志》《慕尼黑插画杂志》以及其他杂志成为以新方式看待世界的典范，并且它们模仿了其他地方相似刊物的作品。
+  mentions: 1
+  status: candidate
+  figures: []
+- name: 《新精神：巴黎的纯粹主义，1918—1925》
+  name_en: ''
+  names_in_text:
+  - 《新精神：巴黎的纯粹主义，1918—1925》
+  type_hint: publication
+  hint_by:
+  - 书名号
+  segments:
+  - c22.s17.p01
+  lines:
+  - 394
+  sample_sentence: 这一时期现代设计通史中关于法国的材料很丰富。
+  mentions: 1
+  status: candidate
+  figures: []
+- name: 《无情的女人》
+  name_en: ''
+  names_in_text:
+  - 《无情的女人》
+  type_hint: publication
+  hint_by:
+  - 书名号
+  segments:
+  - c22.s06.p02
+  lines:
+  - 120
+  sample_sentence: 1922年，建筑师罗伯特·马莱特-史提文斯（Robert Mallet-Stevens, 1886—1945）出版了一本建筑版画集，引用了《新精神》的编辑所歌颂
+  mentions: 1
+  status: candidate
+  figures: []
+- name: 《时尚女人》
+  name_en: ''
+  names_in_text:
+  - 《时尚女人》
+  type_hint: publication
+  hint_by:
+  - 书名号
+  segments:
+  - c22.s13.p01
+  lines:
+  - 278
+  sample_sentence: 第一次世界大战后，Gazette du Bon Ton、Jardin des Modes和其他战前巴黎顶级时尚杂志继续成为乔治·巴比尔（George Barbi
+  mentions: 1
+  status: candidate
+  figures: []
+- name: 《时尚芭莎》
+  name_en: ''
+  names_in_text:
+  - 《时尚芭莎》
+  type_hint: publication
+  hint_by:
+  - 书名号
+  segments:
+  - c22.s13.p06
+  lines:
+  - 288
+  sample_sentence: 布歇在摄影技术上投入了大量精力，对一些实验性的技术抱有浓厚的兴趣，如摄影蒙太奇、曝光过度，以及将一个图像叠加到另一个图像上。
+  mentions: 1
+  status: candidate
+  figures: []
+- name: 《曲折》
+  name_en: ''
+  names_in_text:
+  - 《曲折》
+  type_hint: publication
+  hint_by:
+  - 书名号
+  segments:
+  - c22.s03.p01
+  lines:
+  - 76
+  sample_sentence: 提奥·凡·杜斯伯格在荷兰发起了风格派运动后，在德国度过三年时光，成为德国构成主义运动的中心人物以及魏玛包豪斯的对手，接着他在1923年移居巴黎。
+  mentions: 1
+  status: candidate
+  figures: []
+- name: 《柏林插画杂志》
+  name_en: ''
+  names_in_text:
+  - 《柏林插画杂志》
+  type_hint: publication
+  hint_by:
+  - 书名号
+  segments:
+  - c22.s13.p04
+  lines:
+  - 284
+  sample_sentence: 德国的插图杂志，如《柏林插画杂志》《慕尼黑插画杂志》以及其他杂志成为以新方式看待世界的典范，并且它们模仿了其他地方相似刊物的作品。
+  mentions: 1
+  status: candidate
+  figures: []
+- name: 《气心》
+  name_en: ''
+  names_in_text:
+  - 《气心》
+  type_hint: publication
+  hint_by:
+  - 书名号
+  segments:
+  - c22.s05.p03
+  lines:
+  - 114
+  sample_sentence: 但是巴黎的达达主义成员没有政治行为，他们所做的最多只是试图用大胆的语言和刺激性的搞怪使观众感到惊诧。
+  mentions: 1
+  status: candidate
+  figures: []
+- name: 《法国现代主义和装饰艺术：新艺术运动到勒·柯布西耶》
+  name_en: ''
+  names_in_text:
+  - 《法国现代主义和装饰艺术：新艺术运动到勒·柯布西耶》
+  type_hint: publication
+  hint_by:
+  - 书名号
+  segments:
+  - c22.s17.p01
+  lines:
+  - 394
+  sample_sentence: 这一时期现代设计通史中关于法国的材料很丰富。
+  mentions: 1
+  status: candidate
+  figures: []
+- name: 《法国装饰艺术：艺术家-装饰家协会，1900—1942》
+  name_en: ''
+  names_in_text:
+  - 《法国装饰艺术：艺术家-装饰家协会，1900—1942》
+  type_hint: publication
+  hint_by:
+  - 书名号
+  segments:
+  - c22.s17.p01
+  lines:
+  - 394
+  sample_sentence: 这一时期现代设计通史中关于法国的材料很丰富。
+  mentions: 1
+  status: candidate
+  figures: []
+- name: 《纯粹主义》
+  name_en: ''
+  names_in_text:
+  - 《纯粹主义》
+  type_hint: publication
+  hint_by:
+  - 书名号
+  segments:
+  - c22.s04.p02
+  lines:
+  - 86
+  sample_sentence: 三年后，建筑师查尔斯-爱德华·杰尼尔，他后来被称为勒·柯布西耶（Le Corbusier, 1887—1965），画家阿米蒂·奥泽方（Amédée Ozenfa
+  mentions: 1
+  status: candidate
+  figures: []
+- name: 《艺术、品味、美》
+  name_en: ''
+  names_in_text:
+  - 《艺术、品味、美》
+  type_hint: publication
+  hint_by:
+  - 书名号
+  segments:
+  - c22.s13.p01
+  lines:
+  - 278
+  sample_sentence: 第一次世界大战后，Gazette du Bon Ton、Jardin des Modes和其他战前巴黎顶级时尚杂志继续成为乔治·巴比尔（George Barbi
+  mentions: 1
+  status: candidate
+  figures: []
+- name: 《艾琳·格雷：所有感觉的建筑师》
+  name_en: ''
+  names_in_text:
+  - 《艾琳·格雷：所有感觉的建筑师》
+  type_hint: publication
+  hint_by:
+  - 书名号
+  segments:
+  - c22.s17.p01
+  lines:
+  - 394
+  sample_sentence: 这一时期现代设计通史中关于法国的材料很丰富。
+  mentions: 1
+  status: candidate
+  figures: []
+- name: 《蓝鸟》
+  name_en: ''
+  names_in_text:
+  - 《蓝鸟》
+  type_hint: publication
+  hint_by:
+  - 书名号
+  segments:
+  - c22.s08.p01
+  lines:
+  - 178
+  sample_sentence: 两次世界大战之间，法国少有的复杂设计项目之一是拉乌尔·多特里（Raoul Dautry, 1880—1951）在20世纪20年代后期为法国国家铁路所做的火车设计
+  mentions: 1
+  status: candidate
+  figures: []
+- name: 《装饰的二十年代和三十年代》
+  name_en: ''
+  names_in_text:
+  - 《装饰的二十年代和三十年代》
+  type_hint: publication
+  hint_by:
+  - 书名号
+  segments:
+  - c22.s17.p01
+  lines:
+  - 394
+  sample_sentence: 这一时期现代设计通史中关于法国的材料很丰富。
+  mentions: 1
+  status: candidate
+  figures: []
+- name: 《装饰艺术字体：20世纪20、30年代的时尚字体和欧洲装饰》
+  name_en: ''
+  names_in_text:
+  - 《装饰艺术字体：20世纪20、30年代的时尚字体和欧洲装饰》
+  type_hint: publication
+  hint_by:
+  - 书名号
+  segments:
+  - c22.s17.p02
+  lines:
+  - 396
+  sample_sentence: 装饰艺术风格的平面设计的一般性著作有史蒂文·海勒和路易斯·菲利的《装饰艺术字体：20世纪20、30年代的时尚字体和欧洲装饰》和琼·德莱的《装饰艺术风格海报和平面
+  mentions: 1
+  status: candidate
+  figures: []
+- name: 《装饰艺术风格海报和平面设计》
+  name_en: ''
+  names_in_text:
+  - 《装饰艺术风格海报和平面设计》
+  type_hint: publication
+  hint_by:
+  - 书名号
+  segments:
+  - c22.s17.p02
+  lines:
+  - 396
+  sample_sentence: 装饰艺术风格的平面设计的一般性著作有史蒂文·海勒和路易斯·菲利的《装饰艺术字体：20世纪20、30年代的时尚字体和欧洲装饰》和琼·德莱的《装饰艺术风格海报和平面
+  mentions: 1
+  status: candidate
+  figures: []
+- name: 《装饰艺术风格的精神和辉煌》
+  name_en: ''
+  names_in_text:
+  - 《装饰艺术风格的精神和辉煌》
+  type_hint: publication
+  hint_by:
+  - 书名号
+  segments:
+  - c22.s17.p01
+  lines:
+  - 394
+  sample_sentence: 这一时期现代设计通史中关于法国的材料很丰富。
+  mentions: 1
+  status: candidate
+  figures: []
+- name: 《装饰艺术风格，1893—1940》
+  name_en: ''
+  names_in_text:
+  - 《装饰艺术风格，1893—1940》
+  type_hint: publication
+  hint_by:
+  - 书名号
+  segments:
+  - c22.s17.p01
+  lines:
+  - 394
+  sample_sentence: 这一时期现代设计通史中关于法国的材料很丰富。
+  mentions: 1
+  status: candidate
+  figures: []
+- name: 《设计的现代主义》
+  name_en: ''
+  names_in_text:
+  - 《设计的现代主义》
+  type_hint: publication
+  hint_by:
+  - 书名号
+  segments:
+  - c22.s17.p01
+  lines:
+  - 394
+  sample_sentence: 这一时期现代设计通史中关于法国的材料很丰富。
+  mentions: 1
+  status: candidate
+  figures: []
+- name: 《设计的现代性：革命和说服的艺术，1885—1945》
+  name_en: ''
+  names_in_text:
+  - 《设计的现代性：革命和说服的艺术，1885—1945》
+  type_hint: publication
+  hint_by:
+  - 书名号
+  segments:
+  - c22.s17.p01
+  lines:
+  - 394
+  sample_sentence: 这一时期现代设计通史中关于法国的材料很丰富。
+  mentions: 1
+  status: candidate
+  figures: []
+- name: 《设计：传统和现代主义：两次大战之间的设计》
+  name_en: ''
+  names_in_text:
+  - 《设计：传统和现代主义：两次大战之间的设计》
+  type_hint: publication
+  hint_by:
+  - 书名号
+  segments:
+  - c22.s17.p01
+  lines:
+  - 394
+  sample_sentence: 这一时期现代设计通史中关于法国的材料很丰富。
+  mentions: 1
+  status: candidate
+  figures: []
+- name: 《达达公报》
+  name_en: ''
+  names_in_text:
+  - 《达达公报》
+  type_hint: publication
+  hint_by:
+  - 书名号
+  segments:
+  - c22.s05.p01
+  lines:
+  - 105
+  sample_sentence: 1918年诗人纪尧姆·阿波利奈尔死于流感传播，一个年轻的作家团体继承了他的思想，这个团体成员包括安德烈·布莱顿、波勒·艾吕雅、菲利普·苏波特和路易斯·阿拉贡，他
+  mentions: 1
+  status: candidate
+  figures: []
+- name: 《达达电话》
+  name_en: ''
+  names_in_text:
+  - 《达达电话》
+  type_hint: publication
+  hint_by:
+  - 书名号
+  segments:
+  - c22.s05.p01
+  lines:
+  - 105
+  sample_sentence: 1918年诗人纪尧姆·阿波利奈尔死于流感传播，一个年轻的作家团体继承了他的思想，这个团体成员包括安德烈·布莱顿、波勒·艾吕雅、菲利普·苏波特和路易斯·阿拉贡，他
+  mentions: 1
+  status: candidate
+  figures: []
+- name: 《运动和娱乐》
+  name_en: ''
+  names_in_text:
+  - 《运动和娱乐》
+  type_hint: publication
+  hint_by:
+  - 书名号
+  segments:
+  - c22.s13.p01
+  lines:
+  - 278
+  sample_sentence: 第一次世界大战后，Gazette du Bon Ton、Jardin des Modes和其他战前巴黎顶级时尚杂志继续成为乔治·巴比尔（George Barbi
+  mentions: 1
+  status: candidate
+  figures: []
+- name: 《风格与设计，1919—1929》
+  name_en: ''
+  names_in_text:
+  - 《风格与设计，1919—1929》
+  type_hint: publication
+  hint_by:
+  - 书名号
+  segments:
+  - c22.s17.p01
+  lines:
+  - 394
+  sample_sentence: 这一时期现代设计通史中关于法国的材料很丰富。
+  mentions: 1
+  status: candidate
+  figures: []
+- name: 《风格派》
+  name_en: ''
+  names_in_text:
+  - 《风格派》
+  type_hint: publication
+  hint_by:
+  - 书名号
+  segments:
+  - c22.s17.p01
+  lines:
+  - 394
+  sample_sentence: 这一时期现代设计通史中关于法国的材料很丰富。
+  mentions: 1
+  status: candidate
+  figures: []
+- name: 《风格的黄金时代：装饰艺术风格时画》
+  name_en: ''
+  names_in_text:
+  - 《风格的黄金时代：装饰艺术风格时画》
+  type_hint: publication
+  hint_by:
+  - 书名号
+  segments:
+  - c22.s17.p02
+  lines:
+  - 396
+  sample_sentence: 装饰艺术风格的平面设计的一般性著作有史蒂文·海勒和路易斯·菲利的《装饰艺术字体：20世纪20、30年代的时尚字体和欧洲装饰》和琼·德莱的《装饰艺术风格海报和平面
+  mentions: 1
+  status: candidate
+  figures: []
+- name: 《鲁尔曼：装饰艺术风格的天才》
+  name_en: ''
+  names_in_text:
+  - 《鲁尔曼：装饰艺术风格的天才》
+  type_hint: publication
+  hint_by:
+  - 书名号
+  segments:
+  - c22.s17.p01
+  lines:
+  - 394
+  sample_sentence: 这一时期现代设计通史中关于法国的材料很丰富。
+  mentions: 1
+  status: candidate
+  figures: []
+- name: 《鹦鹉》
+  name_en: ''
+  names_in_text:
+  - 《鹦鹉》
+  type_hint: publication
+  hint_by:
+  - 书名号
+  segments:
+  - c22.s01.p14
+  lines:
+  - 48
+  sample_sentence: 博览会上最典型的奢侈展厅是皮埃尔·帕图和雅克-埃米尔·鲁尔曼设计的“收藏家之家”。
+  mentions: 1
+  status: candidate
+  figures: []
+- name: 一位牙科技师乔治·波林
+  name_en: Georges Paulin
+  names_in_text:
+  - 一位牙科技师乔治·波林
+  - Georges Paulin
+  type_hint: person
+  hint_by:
+  - 中文名+括号英文名+生卒年1902—1942
+  segments:
+  - c22.s08.p04
+  lines:
+  - 184
+  sample_sentence: 20世纪30年代初，标致公司通过推出更有活力的车身设计引导了法国汽车产业。
+  mentions: 1
+  status: candidate
+  figures: []
+- name: 丈夫罗伯特·德劳内
+  name_en: Robert Delaunay
+  names_in_text:
+  - 丈夫罗伯特·德劳内
+  - Robert Delaunay
+  type_hint: person
+  hint_by:
+  - 中文名+括号英文名+生卒年1885—1941
+  segments:
+  - c22.s06.p02
+  lines:
+  - 120
+  sample_sentence: 1922年，建筑师罗伯特·马莱特-史提文斯（Robert Mallet-Stevens, 1886—1945）出版了一本建筑版画集，引用了《新精神》的编辑所歌颂
+  mentions: 1
+  status: candidate
+  figures: []
+- name: 三叶草
+  name_en: ''
+  names_in_text:
+  - 三叶草
+  type_hint: term
+  hint_by:
+  - 引号内术语
+  segments:
+  - c22.s08.p12
+  lines:
+  - 215
+  sample_sentence: C型车的下一版本是C2，雪铁龙公司增加了第三个座位。
+  mentions: 1
+  status: candidate
+  figures: []
+- name: 世纪罗马粗黑体
+  name_en: Fat Face
+  names_in_text:
+  - 世纪罗马粗黑体
+  - Fat Face
+  type_hint: person
+  hint_by:
+  - 中文名+括号英文名
+  segments:
+  - c22.s15.p01
+  lines:
+  - 368
+  sample_sentence: 1923年，两个重要的字体公司合并组成了“德贝尔尼和佩尼奥”公司，这是20世纪二三十年代最重要的造字公司。
+  mentions: 1
+  status: candidate
+  figures: []
+- name: 两匹马力
+  name_en: ''
+  names_in_text:
+  - 两匹马力
+  type_hint: term
+  hint_by:
+  - 引号内术语
+  segments:
+  - c22.s08.p14
+  lines:
+  - 219
+  sample_sentence: 虽然7型车是一款革命性的汽车，生产了许多辆，但它的开发使安德烈·雪铁龙破产，在这款车推出后几个月，雪铁龙公司被轮胎制造商米其林公司收购。
+  mentions: 1
+  status: candidate
+  figures: []
+- name: 中包括伯纳德·威勒摩特
+  name_en: BernardVillemot
+  names_in_text:
+  - 中包括伯纳德·威勒摩特
+  - BernardVillemot
+  type_hint: person
+  hint_by:
+  - 中文名+括号英文名+生卒年1911—1989
+  segments:
+  - c22.s13.p21
+  lines:
+  - 349
+  sample_sentence: 卡桑德拉主要是一名海报艺术家，同时他也设计目录、画册，甚至排版。
+  mentions: 1
+  status: candidate
+  figures: []
+- name: 丹麦建筑师考·范·伊斯特伦
+  name_en: Cor van Eesteren
+  names_in_text:
+  - 丹麦建筑师考·范·伊斯特伦
+  - Cor van Eesteren
+  type_hint: person
+  hint_by:
+  - 中文名+括号英文名+生卒年1897—1988
+  segments:
+  - c22.s03.p01
+  lines:
+  - 76
+  sample_sentence: 提奥·凡·杜斯伯格在荷兰发起了风格派运动后，在德国度过三年时光，成为德国构成主义运动的中心人物以及魏玛包豪斯的对手，接着他在1923年移居巴黎。
+  mentions: 1
+  status: candidate
+  figures: []
+- name: 乔·哈默
+  name_en: ''
+  names_in_text:
+  - 乔·哈默
+  type_hint: term
+  hint_by:
+  - 引号内术语
+  segments:
+  - c22.s08.p07
+  lines:
+  - 197
+  sample_sentence: 具有相似的弧形前端，尽管“气流”轿车在美国不如标致402以及随后的其他空气动力学造型的汽车在欧洲那么流行。
+  mentions: 1
+  status: candidate
+  figures: []
+- name: 乔治·佩尼奥
+  name_en: Georges Peignot
+  names_in_text:
+  - 乔治·佩尼奥
+  - Georges Peignot
+  type_hint: person
+  hint_by:
+  - 中文名+括号英文名+生卒年1872—1915
+  segments:
+  - c22.s15.p01
+  lines:
+  - 368
+  sample_sentence: 1923年，两个重要的字体公司合并组成了“德贝尔尼和佩尼奥”公司，这是20世纪二三十年代最重要的造字公司。
+  mentions: 1
+  status: candidate
+  figures: []
+- name: 乔治·勒帕普
+  name_en: GeorgeLepape
+  names_in_text:
+  - 乔治·勒帕普
+  - GeorgeLepape
+  type_hint: person
+  hint_by:
+  - 中文名+括号英文名+生卒年1887—1971
+  segments:
+  - c22.s13.p01
+  lines:
+  - 278
+  sample_sentence: 第一次世界大战后，Gazette du Bon Ton、Jardin des Modes和其他战前巴黎顶级时尚杂志继续成为乔治·巴比尔（George Barbi
+  mentions: 1
+  status: candidate
+  figures: []
+- name: 乔治·哈默尔
+  name_en: George Hamel
+  names_in_text:
+  - 乔治·哈默尔
+  - George Hamel
+  type_hint: person
+  hint_by:
+  - 中文名+括号英文名+生卒年1900—1972
+  segments:
+  - c22.s08.p07
+  lines:
+  - 197
+  sample_sentence: 具有相似的弧形前端，尽管“气流”轿车在美国不如标致402以及随后的其他空气动力学造型的汽车在欧洲那么流行。
+  mentions: 1
+  status: candidate
+  figures: []
+- name: 亨利·勒·莫尼耶
+  name_en: Henri Le Monnier
+  names_in_text:
+  - 亨利·勒·莫尼耶
+  - Henri Le Monnier
+  type_hint: person
+  hint_by:
+  - 中文名+括号英文名+生卒年1893—1978
+  segments:
+  - c22.s13.p13
+  lines:
+  - 310
+  sample_sentence: 们的力量相对薄弱，对法国媒体的未来影响不大。
+  mentions: 1
+  status: candidate
+  figures: []
+- name: 亨利·波泰
+  name_en: Henri Potez
+  names_in_text:
+  - 亨利·波泰
+  - Henri Potez
+  type_hint: person
+  hint_by:
+  - 中文名+括号英文名+生卒年1891—1981
+  segments:
+  - c22.s08.p16
+  lines:
+  - 223
+  sample_sentence: 法国政府要求航空工程师马塞尔·布洛克（Marcel Bloch, 1892—1986）监督制造“科德龙G3”飞机。
+  mentions: 1
+  status: candidate
+  figures: []
+- name: 亨利·艾斯珀特
+  name_en: Roger-Henri Expert
+  names_in_text:
+  - 亨利·艾斯珀特
+  - Roger-Henri Expert
+  type_hint: person
+  hint_by:
+  - 中文名+括号英文名+生卒年1882—1955
+  segments:
+  - c22.s10.p06
+  lines:
+  - 259
+  sample_sentence: “诺曼底”号的室内都采用了装饰艺术风格或现代主义风格。
+  mentions: 1
+  status: candidate
+  figures: []
+- name: 人穆罕默德·费迈·阿迦博士
+  name_en: Mehemed Fehmy Agha
+  names_in_text:
+  - 人穆罕默德·费迈·阿迦博士
+  - Mehemed Fehmy Agha
+  type_hint: person
+  hint_by:
+  - 中文名+括号英文名+生卒年1896—1978
+  segments:
+  - c22.s15.p08
+  lines:
+  - 382
+  sample_sentence: 无论如何，20世纪二三十年代最优秀的法国平面设计的特点是有趣且与现代艺术相关联。
+  mentions: 1
+  status: candidate
+  figures: []
+- name: 他胜利了！Vu杂志封面
+  name_en: ''
+  names_in_text:
+  - 他胜利了！Vu杂志封面
+  type_hint: work
+  hint_by:
+  - 图版图22.15
+  segments: []
+  lines:
+  - 302
+  sample_sentence: 他胜利了！Vu杂志封面，1933年。
+  mentions: 1
+  status: candidate
+  figures:
+  - 图22.15
+- name: 伟大文化
+  name_en: ''
+  names_in_text:
+  - 伟大文化
+  type_hint: procedure
+  hint_by:
+  - 词尾「文化」
+  segments:
+  - c22.s09.p04
+  lines:
+  - 245
+  sample_sentence: 在所有法国殖民地展厅中，最令人印象深刻的是柬埔寨吴哥窑的复制品，这是由查尔斯和加布里埃尔·布兰奇的“法国建筑公司”建造的。
+  mentions: 1
+  status: candidate
+  figures: []
+- name: 但索耐特公司
+  name_en: Thonet
+  names_in_text:
+  - 但索耐特公司
+  - Thonet
+  type_hint: term
+  hint_by:
+  - 中文名+括号英文名
+  segments:
+  - c22.s06.p07
+  lines:
+  - 144
+  sample_sentence: 贝里安加入勒·柯布西埃和皮埃尔·纳雷的工作室之前，曾在她负责的“拉·迈特瑞斯”工作室和毛里斯·杜弗莱纳一起学习，并在那里与勒·柯布西埃和纳雷合作，为这家公司开发
+  mentions: 1
+  status: candidate
+  figures: []
+- name: 住宅
+  name_en: ''
+  names_in_text:
+  - 住宅
+  type_hint: term
+  hint_by:
+  - 引号内术语
+  segments:
+  - c22.s04.p04
+  lines:
+  - 90
+  sample_sentence: 尽管勒·柯布西耶反对传统装饰艺术，1925年装饰艺术博览会的组织者还是邀请他设计一座建筑师住宅。
+  mentions: 1
+  status: candidate
+  figures: []
+- name: 俄国人伊利亚·扎达尼维奇
+  name_en: Ilia Zdanevich
+  names_in_text:
+  - 俄国人伊利亚·扎达尼维奇
+  - Ilia Zdanevich
+  type_hint: person
+  hint_by:
+  - 中文名+括号英文名+生卒年1894—1975
+  segments:
+  - c22.s05.p03
+  lines:
+  - 114
+  sample_sentence: 但是巴黎的达达主义成员没有政治行为，他们所做的最多只是试图用大胆的语言和刺激性的搞怪使观众感到惊诧。
+  mentions: 1
+  status: candidate
+  figures: []
+- name: 保罗·柯林
+  name_en: PaulColin
+  names_in_text:
+  - 保罗·柯林
+  - PaulColin
+  type_hint: person
+  hint_by:
+  - 中文名+括号英文名+生卒年1892—1985
+  segments:
+  - c22.s13.p13
+  lines:
+  - 310
+  sample_sentence: 们的力量相对薄弱，对法国媒体的未来影响不大。
+  mentions: 1
+  status: candidate
+  figures: []
+- name: 先锋设计师女裁缝马德琳·维奥
+  name_en: Madeleine Vionnet
+  names_in_text:
+  - 先锋设计师女裁缝马德琳·维奥
+  - Madeleine Vionnet
+  type_hint: person
+  hint_by:
+  - 中文名+括号英文名+生卒年1876—1975
+  segments:
+  - c22.s01.p18
+  lines:
+  - 70
+  sample_sentence: 设计师们无须为大批量制造创作原型，他们更可能如其客户所期待的那样充满想象力和极尽奢华。
+  mentions: 1
+  status: candidate
+  figures: []
+- name: 出租车
+  name_en: Marne
+  names_in_text:
+  - 出租车
+  - Marne
+  type_hint: term
+  hint_by:
+  - 中文名+括号英文名
+  segments:
+  - c22.s08.p08
+  lines:
+  - 199
+  sample_sentence: 1899年，在标致公司在巴黎展出第一款蒸汽动力交通工具10年后，路易斯·雷诺在巴黎车展上推出了他的两款新车。
+  mentions: 1
+  status: candidate
+  figures: []
+- name: 列昂·贝尼尼
+  name_en: Leon Benigni
+  names_in_text:
+  - 列昂·贝尼尼
+  - Leon Benigni
+  type_hint: person
+  hint_by:
+  - 中文名+括号英文名+生卒年1892—1948
+  segments:
+  - c22.s13.p02
+  lines:
+  - 280
+  sample_sentence: 1925年吕西安·沃格尔的Gazette du Bon Ton杂志停刊，美国出版商康泰纳仕收购了这本杂志并将它合并到了自己的《时尚》杂志中。
+  mentions: 1
+  status: candidate
+  figures: []
+- name: 前哥伦布时期
+  name_en: ''
+  names_in_text:
+  - 前哥伦布时期
+  type_hint: term
+  hint_by:
+  - 词尾「时期」
+  segments:
+  - c22.s01.p09
+  lines:
+  - 24
+  sample_sentence: 装饰艺术风格早期的形式受到法国现代艺术形式的影响，特别是野兽派强烈的色彩和立体主义的分析性的线条。
+  mentions: 1
+  status: candidate
+  figures: []
+- name: 前学生弗洛伦斯·亨利
+  name_en: Florence Henri
+  names_in_text:
+  - 前学生弗洛伦斯·亨利
+  - Florence Henri
+  type_hint: person
+  hint_by:
+  - 中文名+括号英文名+生卒年1893—1982
+  segments:
+  - c22.s13.p06
+  lines:
+  - 288
+  sample_sentence: 布歇在摄影技术上投入了大量精力，对一些实验性的技术抱有浓厚的兴趣，如摄影蒙太奇、曝光过度，以及将一个图像叠加到另一个图像上。
+  mentions: 1
+  status: candidate
+  figures: []
+- name: 力量
+  name_en: ''
+  names_in_text:
+  - 力量
+  type_hint: term
+  hint_by:
+  - 引号内术语
+  segments:
+  - c22.s01.p11
+  lines:
+  - 28
+  sample_sentence: 艺术家 - 装饰家协会为这次展会创建了一间“法国大使馆”，里面包含25个装饰华丽的房间，沿一个庭院的三边排列。
+  mentions: 1
+  status: candidate
+  figures: []
+- name: 加拉蒙
+  name_en: Jacques Nathan-Garamond
+  names_in_text:
+  - 加拉蒙
+  - Jacques Nathan-Garamond
+  type_hint: person
+  hint_by:
+  - 中文名+括号英文名+生卒年1910—2001
+  segments:
+  - c22.s07.p04
+  lines:
+  - 172
+  sample_sentence: 几年后，组织者开始用创始平面设计师设计的年度海报宣传沙龙，如弗朗西斯·伯纳德（Francis Bernard, 1900—1979）、雅克·内森-加拉蒙（Jac
+  mentions: 1
+  status: candidate
+  figures: []
+- name: 勒·柯布西耶
+  name_en: Le Corbusier
+  names_in_text:
+  - 勒·柯布西耶
+  - Le Corbusier
+  type_hint: person
+  hint_by:
+  - 中文名+括号英文名+生卒年1887—1965
+  segments:
+  - c22.s04.p02
+  lines:
+  - 86
+  sample_sentence: 三年后，建筑师查尔斯-爱德华·杰尼尔，他后来被称为勒·柯布西耶（Le Corbusier, 1887—1965），画家阿米蒂·奥泽方（Amédée Ozenfa
+  mentions: 1
+  status: candidate
+  figures:
+  - 图22.05
+- name: 卡桑德拉
+  name_en: A.M.Cassandre
+  names_in_text:
+  - 卡桑德拉
+  - A.M.Cassandre
+  type_hint: person
+  hint_by:
+  - 中文名+括号英文名+生卒年1901—1968
+  segments:
+  - c22.s13.p13
+  lines:
+  - 310
+  sample_sentence: 们的力量相对薄弱，对法国媒体的未来影响不大。
+  mentions: 1
+  status: candidate
+  figures: []
+- name: 印刷娱乐
+  name_en: ''
+  names_in_text:
+  - 印刷娱乐
+  type_hint: term
+  hint_by:
+  - 引号内术语
+  segments:
+  - c22.s15.p06
+  lines:
+  - 378
+  sample_sentence: 佩尼奥也与排版师、美术总监和批评家马西米兰·沃克斯（Maximilian Vox，1894—1974）合作，以“印刷娱乐”为标题制作了一系列令人惊叹的样本书。
+  mentions: 1
+  status: candidate
+  figures: []
+- name: 另一位朋友让·迪帕
+  name_en: Jean Dupas
+  names_in_text:
+  - 另一位朋友让·迪帕
+  - Jean Dupas
+  type_hint: person
+  hint_by:
+  - 中文名+括号英文名+生卒年1882—1964
+  segments:
+  - c22.s01.p14
+  lines:
+  - 48
+  sample_sentence: 博览会上最典型的奢侈展厅是皮埃尔·帕图和雅克-埃米尔·鲁尔曼设计的“收藏家之家”。
+  mentions: 1
+  status: candidate
+  figures: []
+- name: 史提文斯
+  name_en: Robert Mallet-Stevens
+  names_in_text:
+  - 史提文斯
+  - Robert Mallet-Stevens
+  type_hint: person
+  hint_by:
+  - 中文名+括号英文名+生卒年1886—1945
+  segments:
+  - c22.s06.p02
+  lines:
+  - 120
+  sample_sentence: 1922年，建筑师罗伯特·马莱特-史提文斯（Robert Mallet-Stevens, 1886—1945）出版了一本建筑版画集，引用了《新精神》的编辑所歌颂
+  mentions: 1
+  status: candidate
+  figures: []
+- name: 吉列尔
+  name_en: Charlotte Chaucet-Guillere
+  names_in_text:
+  - 吉列尔
+  - Charlotte Chaucet-Guillere
+  type_hint: person
+  hint_by:
+  - 中文名+括号英文名+生卒年1878—1964
+  segments:
+  - c22.s01.p07
+  lines:
+  - 20
+  sample_sentence: 与私人工作室相似的还有那些隶属于大型巴黎百货公司的工作室。
+  mentions: 1
+  status: candidate
+  figures: []
+- name: 同存主义
+  name_en: ''
+  names_in_text:
+  - 同存主义
+  type_hint: term
+  hint_by:
+  - 引号内术语
+  segments:
+  - c22.s06.p02
+  lines:
+  - 120
+  sample_sentence: 1922年，建筑师罗伯特·马莱特-史提文斯（Robert Mallet-Stevens, 1886—1945）出版了一本建筑版画集，引用了《新精神》的编辑所歌颂
+  mentions: 1
+  status: candidate
+  figures: []
+- name: 后背
+  name_en: ''
+  names_in_text:
+  - 后背
+  type_hint: term
+  hint_by:
+  - 引号内术语
+  segments:
+  - c22.s08.p11
+  lines:
+  - 205
+  sample_sentence: 三大主要汽车制造商中，雪铁龙比较接近亨利·福特的大批量制造模式。
+  mentions: 1
+  status: candidate
+  figures: []
+- name: 唯一性
+  name_en: ''
+  names_in_text:
+  - 唯一性
+  type_hint: term
+  hint_by:
+  - 引号内术语
+  segments:
+  - c22.s10.p01
+  lines:
+  - 249
+  sample_sentence: 20世纪30年代起，法国开始遭受大萧条的影响，手工艺人和装饰艺术家发现难以谋生。
+  mentions: 1
+  status: candidate
+  figures: []
+- name: 回归秩序
+  name_en: ''
+  names_in_text:
+  - 回归秩序
+  type_hint: term
+  hint_by:
+  - 引号内术语
+  segments:
+  - c22.s01.p04
+  lines:
+  - 14
+  sample_sentence: 在德意志制造联盟促进大批量制造的同时，法国政府则支持将奢侈品作为法国制造的首要部分，很大程度上这是因为法国与德国和英国在大批量制造的廉价产品上开展竞争并不容易。
+  mentions: 1
+  status: candidate
+  figures: []
+- name: 国民车
+  name_en: ''
+  names_in_text:
+  - 国民车
+  type_hint: term
+  hint_by:
+  - 引号内术语
+  segments:
+  - c22.s08.p10
+  lines:
+  - 203
+  sample_sentence: “Juvaquatre”，这些车型和空气动力学造型的标致车相比，设计都更保守。
+  mentions: 1
+  status: candidate
+  figures: []
+- name: 国际殖民地展
+  name_en: ''
+  names_in_text:
+  - 国际殖民地展
+  type_hint: term
+  hint_by:
+  - 引号内术语
+  segments:
+  - c22.s09.p01
+  lines:
+  - 231
+  sample_sentence: 20世纪20年代SAD展览并没有如何表现法国巨大的殖民帝国的状况，除了间接表现为使用从殖民地运来的外国木材，安德烈·格鲁特、埃尔·勒·格林、苏和米尔以及其他设计
+  mentions: 1
+  status: candidate
+  figures: []
+- name: 国际现代建筑协会
+  name_en: ''
+  names_in_text:
+  - 国际现代建筑协会
+  type_hint: term
+  hint_by:
+  - 引号内术语
+  segments:
+  - c22.s06.p08
+  lines:
+  - 153
+  sample_sentence: 1929年当SAD展的评委拒绝举办一场大规模的现代家具展时，许多成员离开这个组织，组建了“现代艺术家联盟”（Union of Modern Artists）。
+  mentions: 1
+  status: candidate
+  figures: []
+- name: 埃托雷·布加蒂
+  name_en: Ettore Bugatti
+  names_in_text:
+  - 埃托雷·布加蒂
+  - Ettore Bugatti
+  type_hint: person
+  hint_by:
+  - 中文名+括号英文名+生卒年1881—1947
+  segments:
+  - c22.s08.p03
+  lines:
+  - 182
+  sample_sentence: 法国是早期汽车设计的领袖，它的领先一直持续到20世纪二三十年代。
+  mentions: 1
+  status: candidate
+  figures: []
+- name: 夏洛特·贝里安
+  name_en: Charlotte Perriand
+  names_in_text:
+  - 夏洛特·贝里安
+  - Charlotte Perriand
+  type_hint: person
+  hint_by:
+  - 中文名+括号英文名+生卒年1903—1999
+  segments:
+  - c22.s06.p06
+  lines:
+  - 142
+  sample_sentence: 艾琳·格雷从设计异国情调或漆艺木质的奢侈家具向便宜的钢管家具的转变，在1928年的艺术家-装饰家沙龙上表现得很明显，那时有许多设计师推出了钢管家具，无疑受到一年
+  mentions: 1
+  status: candidate
+  figures: []
+- name: 夏洛特·贝里安、勒·柯布西耶、皮埃尔·纳雷
+  name_en: ''
+  names_in_text:
+  - 夏洛特·贝里安、勒·柯布西耶、皮埃尔·纳雷
+  type_hint: work
+  hint_by:
+  - 图版图22.09
+  segments: []
+  lines:
+  - 150
+  sample_sentence: 夏洛特·贝里安、勒·柯布西耶、皮埃尔·纳雷，躺椅，1928年。
+  mentions: 1
+  status: candidate
+  figures:
+  - 图22.09
+- name: 多兰社
+  name_en: ''
+  names_in_text:
+  - 多兰社
+  type_hint: term
+  hint_by:
+  - 引号内术语
+  segments:
+  - c22.s15.p08
+  lines:
+  - 382
+  sample_sentence: 无论如何，20世纪二三十年代最优秀的法国平面设计的特点是有趣且与现代艺术相关联。
+  mentions: 1
+  status: candidate
+  figures: []
+- name: 多来自本地文化
+  name_en: ''
+  names_in_text:
+  - 多来自本地文化
+  type_hint: procedure
+  hint_by:
+  - 词尾「文化」
+  segments:
+  - c22.s14.p01
+  lines:
+  - 353
+  sample_sentence: 身体像一堆轮胎的“米其林人”是最早的法国商标之一。
+  mentions: 1
+  status: candidate
+  figures: []
+- name: 多米尼克工作室
+  name_en: Dominique
+  names_in_text:
+  - 多米尼克工作室
+  - Dominique
+  type_hint: term
+  hint_by:
+  - 中文名+括号英文名
+  segments:
+  - c22.s01.p06
+  lines:
+  - 18
+  sample_sentence: 他们同时也设计店面和为个人客户做室内装饰设计。
+  mentions: 1
+  status: candidate
+  figures: []
+- name: 大会议室
+  name_en: ''
+  names_in_text:
+  - 大会议室
+  type_hint: term
+  hint_by:
+  - 引号内术语
+  segments:
+  - c22.s03.p03
+  lines:
+  - 80
+  sample_sentence: 索菲·陶伯-阿尔普设计了点心店和茶室，以及私密的“黎明宫酒吧”，而汉斯·阿尔普用自由有机形风格装饰了地下室的美式酒吧和地下舞厅。
+  mentions: 1
+  status: candidate
+  figures: []
+- name: 大多数法国工业
+  name_en: ''
+  names_in_text:
+  - 大多数法国工业
+  type_hint: procedure
+  hint_by:
+  - 词尾「工业」
+  segments:
+  - c22.s07.p02
+  lines:
+  - 168
+  sample_sentence: 布莱顿本人强烈支持发明家应该在创造新的家居用品中承担应有的职责，事实上甚至比大多数法国工业家还要迫切。
+  mentions: 1
+  status: candidate
+  figures: []
+- name: 大艺术文化
+  name_en: ''
+  names_in_text:
+  - 大艺术文化
+  type_hint: procedure
+  hint_by:
+  - 词尾「文化」
+  segments:
+  - c22.s15.p07
+  lines:
+  - 380
+  sample_sentence: 1931年，法国印刷商和设计批评家亚历山大·托尔梅出版了一本重要的著作《布局的理论与实践》。
+  mentions: 1
+  status: candidate
+  figures: []
+- name: 大西洋航线
+  name_en: ''
+  names_in_text:
+  - 大西洋航线
+  type_hint: term
+  hint_by:
+  - 引号内术语
+  segments:
+  - c22.s01.p06
+  lines:
+  - 18
+  sample_sentence: 他们同时也设计店面和为个人客户做室内装饰设计。
+  mentions: 1
+  status: candidate
+  figures: []
+- name: 失败
+  name_en: ''
+  names_in_text:
+  - 失败
+  type_hint: term
+  hint_by:
+  - 引号内术语
+  segments:
+  - c22.s05.p01
+  lines:
+  - 105
+  sample_sentence: 1918年诗人纪尧姆·阿波利奈尔死于流感传播，一个年轻的作家团体继承了他的思想，这个团体成员包括安德烈·布莱顿、波勒·艾吕雅、菲利普·苏波特和路易斯·阿拉贡，他
+  mentions: 1
+  status: candidate
+  figures: []
+- name: 奥弗斯主义
+  name_en: ''
+  names_in_text:
+  - 奥弗斯主义
+  type_hint: term
+  hint_by:
+  - 引号内术语
+  segments:
+  - c22.s06.p02
+  lines:
+  - 120
+  sample_sentence: 1922年，建筑师罗伯特·马莱特-史提文斯（Robert Mallet-Stevens, 1886—1945）出版了一本建筑版画集，引用了《新精神》的编辑所歌颂
+  mentions: 1
+  status: candidate
+  figures: []
+- name: 奥里奥尔
+  name_en: ''
+  names_in_text:
+  - 奥里奥尔
+  type_hint: term
+  hint_by:
+  - 引号内术语
+  segments:
+  - c22.s15.p01
+  lines:
+  - 368
+  sample_sentence: 1923年，两个重要的字体公司合并组成了“德贝尔尼和佩尼奥”公司，这是20世纪二三十年代最重要的造字公司。
+  mentions: 1
+  status: candidate
+  figures: []
+- name: 女裁缝让娜·朗文
+  name_en: Jeanne Lanvin
+  names_in_text:
+  - 女裁缝让娜·朗文
+  - Jeanne Lanvin
+  type_hint: person
+  hint_by:
+  - 中文名+括号英文名+生卒年1867—1946
+  segments:
+  - c22.s01.p18
+  lines:
+  - 70
+  sample_sentence: 设计师们无须为大批量制造创作原型，他们更可能如其客户所期待的那样充满想象力和极尽奢华。
+  mentions: 1
+  status: candidate
+  figures: []
+- name: 女装设计师雅克·杜塞
+  name_en: Jacques Doucet
+  names_in_text:
+  - 女装设计师雅克·杜塞
+  - Jacques Doucet
+  type_hint: person
+  hint_by:
+  - 中文名+括号英文名+生卒年1853—1929
+  segments:
+  - c22.s01.p16
+  lines:
+  - 59
+  sample_sentence: 在法国，装饰艺术家和时尚联系密切。
+  mentions: 1
+  status: candidate
+  figures: []
+- name: 如弗朗西斯·伯纳德
+  name_en: Francis Bernard
+  names_in_text:
+  - 如弗朗西斯·伯纳德
+  - Francis Bernard
+  type_hint: person
+  hint_by:
+  - 中文名+括号英文名+生卒年1900—1979
+  segments:
+  - c22.s07.p04
+  lines:
+  - 172
+  sample_sentence: 几年后，组织者开始用创始平面设计师设计的年度海报宣传沙龙，如弗朗西斯·伯纳德（Francis Bernard, 1900—1979）、雅克·内森-加拉蒙（Jac
+  mentions: 1
+  status: candidate
+  figures: []
+- name: 如让·迪兰
+  name_en: Jean d'Ylen
+  names_in_text:
+  - 如让·迪兰
+  - Jean d'Ylen
+  type_hint: person
+  hint_by:
+  - 中文名+括号英文名+生卒年1886—1938
+  segments:
+  - c22.s13.p13
+  lines:
+  - 310
+  sample_sentence: 们的力量相对薄弱，对法国媒体的未来影响不大。
+  mentions: 1
+  status: candidate
+  figures: []
+- name: 如雷蒙德·萨维
+  name_en: Raymond Savignac
+  names_in_text:
+  - 如雷蒙德·萨维
+  - Raymond Savignac
+  type_hint: person
+  hint_by:
+  - 中文名+括号英文名+生卒年1907—2002
+  segments:
+  - c22.s13.p21
+  lines:
+  - 349
+  sample_sentence: 卡桑德拉主要是一名海报艺术家，同时他也设计目录、画册，甚至排版。
+  mentions: 1
+  status: candidate
+  figures: []
+- name: 安德烈·格鲁特
+  name_en: ''
+  names_in_text:
+  - 安德烈·格鲁特
+  type_hint: work
+  hint_by:
+  - 图版图22.01
+  segments: []
+  lines:
+  - 36
+  sample_sentence: 安德烈·格鲁特，鲨鱼五斗橱，1925年。
+  mentions: 1
+  status: candidate
+  figures:
+  - 图22.01
+- name: 实验技术
+  name_en: ''
+  names_in_text:
+  - 实验技术
+  type_hint: procedure
+  hint_by:
+  - 词尾「技术」
+  segments:
+  - c22.s13.p06
+  lines:
+  - 288
+  sample_sentence: 布歇在摄影技术上投入了大量精力，对一些实验性的技术抱有浓厚的兴趣，如摄影蒙太奇、曝光过度，以及将一个图像叠加到另一个图像上。
+  mentions: 1
+  status: candidate
+  figures: []
+- name: 家庭组织协会
+  name_en: ''
+  names_in_text:
+  - 家庭组织协会
+  type_hint: term
+  hint_by:
+  - 引号内术语
+  segments:
+  - c22.s07.p01
+  lines:
+  - 159
+  sample_sentence: 1923年年度“家居艺术沙龙”成立，成为一个完全独立于艺术家-装饰家协会的组织，表明两次世界大战之间法国设计理念如何分裂。
+  mentions: 1
+  status: candidate
+  figures: []
+- name: 展厅确认法国工业
+  name_en: ''
+  names_in_text:
+  - 展厅确认法国工业
+  type_hint: procedure
+  hint_by:
+  - 词尾「工业」
+  segments:
+  - c22.s11.p01
+  lines:
+  - 270
+  sample_sentence: 当1929年人们开始计划1937年展览时，没有几个人能预见到开幕时，欧洲已经到了另一场世界大战的边缘。
+  mentions: 1
+  status: candidate
+  figures: []
+- name: 工作室
+  name_en: Studium
+  names_in_text:
+  - 工作室
+  - Studium
+  type_hint: term
+  hint_by:
+  - 中文名+括号英文名
+  segments:
+  - c22.s01.p07
+  lines:
+  - 20
+  sample_sentence: 与私人工作室相似的还有那些隶属于大型巴黎百货公司的工作室。
+  mentions: 1
+  status: candidate
+  figures: []
+- name: 工程师朱尔斯·萨洛蒙
+  name_en: Jules Salomon
+  names_in_text:
+  - 工程师朱尔斯·萨洛蒙
+  - Jules Salomon
+  type_hint: person
+  hint_by:
+  - 中文名+括号英文名+生卒年1873—1963
+  segments:
+  - c22.s08.p11
+  lines:
+  - 205
+  sample_sentence: 三大主要汽车制造商中，雪铁龙比较接近亨利·福特的大批量制造模式。
+  mentions: 1
+  status: candidate
+  figures: []
+- name: 巴黎伏瓦辛规划
+  name_en: ''
+  names_in_text:
+  - 巴黎伏瓦辛规划
+  type_hint: term
+  hint_by:
+  - 引号内术语
+  segments:
+  - c22.s04.p04
+  lines:
+  - 90
+  sample_sentence: 尽管勒·柯布西耶反对传统装饰艺术，1925年装饰艺术博览会的组织者还是邀请他设计一座建筑师住宅。
+  mentions: 1
+  status: candidate
+  figures: []
+- name: 巴黎跟随日本漆艺师菅原精造
+  name_en: Sugawara Seizo
+  names_in_text:
+  - 巴黎跟随日本漆艺师菅原精造
+  - Sugawara Seizo
+  type_hint: person
+  hint_by:
+  - 中文名+括号英文名+生卒年1884—1937
+  segments:
+  - c22.s01.p13
+  lines:
+  - 39
+  sample_sentence: 而趋向更功能化的设计的是弗朗西斯·茹尔丹设计的吸烟室和其中布置的书柜、壁柜和座椅，立体主义的影响也可以在让·杜南（Jean Dunand, 1877—1942）
+  mentions: 1
+  status: candidate
+  figures: []
+- name: 布尔乔亚
+  name_en: Georges Djo-Bourgeois
+  names_in_text:
+  - 布尔乔亚
+  - Georges Djo-Bourgeois
+  type_hint: person
+  hint_by:
+  - 中文名+括号英文名+生卒年1898—1937
+  segments:
+  - c22.s06.p02
+  lines:
+  - 120
+  sample_sentence: 1922年，建筑师罗伯特·马莱特-史提文斯（Robert Mallet-Stevens, 1886—1945）出版了一本建筑版画集，引用了《新精神》的编辑所歌颂
+  mentions: 1
+  status: candidate
+  figures: []
+- name: 帕图
+  name_en: Patout
+  names_in_text:
+  - 帕图
+  - Patout
+  type_hint: person
+  hint_by:
+  - 中文名+括号英文名+生卒年1879—1965
+  segments:
+  - c22.s01.p14
+  lines:
+  - 48
+  sample_sentence: 博览会上最典型的奢侈展厅是皮埃尔·帕图和雅克-埃米尔·鲁尔曼设计的“收藏家之家”。
+  mentions: 1
+  status: candidate
+  figures: []
+- name: 帝国经济
+  name_en: ''
+  names_in_text:
+  - 帝国经济
+  type_hint: term
+  hint_by:
+  - 引号内术语
+  segments:
+  - c22.s01.p02
+  lines:
+  - 10
+  sample_sentence: 法国政府一直在奢侈品制造方面支持国家至上，不鼓励为国内和海外市场大批量制造不那么昂贵的产品。
+  mentions: 1
+  status: candidate
+  figures: []
+- name: 平平面宣传事务
+  name_en: ''
+  names_in_text:
+  - 平平面宣传事务
+  type_hint: term
+  hint_by:
+  - 引号内术语
+  segments:
+  - c22.s13.p17
+  lines:
+  - 326
+  sample_sentence: 让·卡吕和瑞士艺术家查尔斯·卢波也采用了立体主义的手法，但两者的海报都不像卡桑德拉的海报那么富有动感。
+  mentions: 1
+  status: candidate
+  figures: []
+- name: 平面设计师文化
+  name_en: ''
+  names_in_text:
+  - 平面设计师文化
+  type_hint: procedure
+  hint_by:
+  - 词尾「文化」
+  segments:
+  - c22.s15.p05
+  lines:
+  - 376
+  sample_sentence: 查尔斯·佩尼奥不仅仅是一位字体创造者。
+  mentions: 1
+  status: candidate
+  figures: []
+- name: 平面设计师马塞尔·贾诺
+  name_en: Marcel Jacno
+  names_in_text:
+  - 平面设计师马塞尔·贾诺
+  - Marcel Jacno
+  type_hint: person
+  hint_by:
+  - 中文名+括号英文名+生卒年1904—1989
+  segments:
+  - c22.s15.p04
+  lines:
+  - 374
+  sample_sentence: 虽然查尔斯·佩尼奥通过佩尼奥字体很快获得了成功，并且最终“毕弗”也很成功，但他的其他的字体选择则并非如此。
+  mentions: 1
+  status: candidate
+  figures: []
+- name: 床船
+  name_en: ''
+  names_in_text:
+  - 床船
+  type_hint: term
+  hint_by:
+  - 引号内术语
+  segments:
+  - c22.s01.p17
+  lines:
+  - 68
+  sample_sentence: 为杜塞工作之前，也在杜南向菅原精选学习漆艺前，艾琳·格雷就曾追随他深入研究漆艺。
+  mentions: 1
+  status: candidate
+  figures: []
+- name: 建筑师鲍里斯·艾芬
+  name_en: Boris Iofan
+  names_in_text:
+  - 建筑师鲍里斯·艾芬
+  - Boris Iofan
+  type_hint: person
+  hint_by:
+  - 中文名+括号英文名+生卒年1891—1976
+  segments:
+  - c22.s11.p02
+  lines:
+  - 272
+  sample_sentence: 这次展览不同寻常地有了许多外国展厅，超过40个。
+  mentions: 1
+  status: candidate
+  figures: []
+- name: 开路先锋
+  name_en: ''
+  names_in_text:
+  - 开路先锋
+  type_hint: term
+  hint_by:
+  - 引号内术语
+  segments:
+  - c22.s08.p14
+  lines:
+  - 219
+  sample_sentence: 虽然7型车是一款革命性的汽车，生产了许多辆，但它的开发使安德烈·雪铁龙破产，在这款车推出后几个月，雪铁龙公司被轮胎制造商米其林公司收购。
+  mentions: 1
+  status: candidate
+  figures: []
+- name: 弗朗西斯·伯纳德
+  name_en: ''
+  names_in_text:
+  - 弗朗西斯·伯纳德
+  type_hint: work
+  hint_by:
+  - 图版图22.10
+  segments: []
+  lines:
+  - 165
+  sample_sentence: 弗朗西斯·伯纳德，第七届家居艺术沙龙，海报，1930 年。
+  mentions: 1
+  status: candidate
+  figures:
+  - 图22.10
+- name: 微型车
+  name_en: ''
+  names_in_text:
+  - 微型车
+  type_hint: term
+  hint_by:
+  - 引号内术语
+  segments:
+  - c22.s08.p14
+  lines:
+  - 219
+  sample_sentence: 虽然7型车是一款革命性的汽车，生产了许多辆，但它的开发使安德烈·雪铁龙破产，在这款车推出后几个月，雪铁龙公司被轮胎制造商米其林公司收购。
+  mentions: 1
+  status: candidate
+  figures: []
+- name: 微笑奶牛
+  name_en: ''
+  names_in_text:
+  - 微笑奶牛
+  type_hint: term
+  hint_by:
+  - 引号内术语
+  segments:
+  - c22.s14.p02
+  lines:
+  - 355
+  sample_sentence: 一些最著名的标志是人物或动物，它们与那时的产品密切关联。
+  mentions: 1
+  status: candidate
+  figures: []
+- name: 德里昂
+  name_en: Drian
+  names_in_text:
+  - 德里昂
+  - Drian
+  type_hint: person
+  hint_by:
+  - 中文名+括号英文名+生卒年1885—1961
+  segments:
+  - c22.s13.p03
+  lines:
+  - 282
+  sample_sentence: '1925年后，摄影逐渐开始替代时装画，但《时尚》和其他杂志的时尚编辑还继续使用埃尔特（Erté, 1892—1990）、克里斯蒂安·贝拉尔（Christian '
+  mentions: 1
+  status: candidate
+  figures: []
+- name: 心灵之夜
+  name_en: ''
+  names_in_text:
+  - 心灵之夜
+  type_hint: term
+  hint_by:
+  - 引号内术语
+  segments:
+  - c22.s05.p03
+  lines:
+  - 114
+  sample_sentence: 但是巴黎的达达主义成员没有政治行为，他们所做的最多只是试图用大胆的语言和刺激性的搞怪使观众感到惊诧。
+  mentions: 1
+  status: candidate
+  figures: []
+- name: 性化
+  name_en: ''
+  names_in_text:
+  - 性化
+  type_hint: term
+  hint_by:
+  - 引号内术语
+  segments:
+  - c22.s10.p01
+  lines:
+  - 249
+  sample_sentence: 20世纪30年代起，法国开始遭受大萧条的影响，手工艺人和装饰艺术家发现难以谋生。
+  mentions: 1
+  status: candidate
+  figures: []
+- name: 意大利人弗拉米尼奥·贝托尼
+  name_en: Flaminio Bertoni
+  names_in_text:
+  - 意大利人弗拉米尼奥·贝托尼
+  - Flaminio Bertoni
+  type_hint: person
+  hint_by:
+  - 中文名+括号英文名+生卒年1903—1964
+  segments:
+  - c22.s08.p13
+  lines:
+  - 217
+  sample_sentence: 20世纪20年代，用户最初购买雪铁龙是因为其性能表现，而购买C型车系列则是因为它们的与众不同。
+  mentions: 1
+  status: candidate
+  figures: []
+- name: 感觉
+  name_en: ''
+  names_in_text:
+  - 感觉
+  type_hint: term
+  hint_by:
+  - 引号内术语
+  segments:
+  - c22.s04.p01
+  lines:
+  - 84
+  sample_sentence: 1917年11月，纪尧姆·阿波利奈尔做了一场名为“新精神和诗人”的讲座，其中他将“新精神”等同于古典主义的“好的感觉”。
+  mentions: 1
+  status: candidate
+  figures: []
+- name: 慕尼黑工坊
+  name_en: ''
+  names_in_text:
+  - 慕尼黑工坊
+  type_hint: term
+  hint_by:
+  - 引号内术语
+  segments:
+  - c22.s01.p03
+  lines:
+  - 12
+  sample_sentence: 在法国美学层级中，纯艺术一直高于装饰和设计艺术。
+  mentions: 1
+  status: candidate
+  figures: []
+- name: 战争时期
+  name_en: ''
+  names_in_text:
+  - 战争时期
+  type_hint: term
+  hint_by:
+  - 词尾「时期」
+  segments:
+  - c22.s04.p04
+  lines:
+  - 90
+  sample_sentence: 尽管勒·柯布西耶反对传统装饰艺术，1925年装饰艺术博览会的组织者还是邀请他设计一座建筑师住宅。
+  mentions: 1
+  status: candidate
+  figures: []
+- name: 拉·穆欣娜
+  name_en: Vera Mukhina
+  names_in_text:
+  - 拉·穆欣娜
+  - Vera Mukhina
+  type_hint: person
+  hint_by:
+  - 中文名+括号英文名
+  segments:
+  - c22.s11.p02
+  lines:
+  - 272
+  sample_sentence: 这次展览不同寻常地有了许多外国展厅，超过40个。
+  mentions: 1
+  status: candidate
+  figures: []
+- name: 拉乌尔·多特里
+  name_en: Raoul Dautry
+  names_in_text:
+  - 拉乌尔·多特里
+  - Raoul Dautry
+  type_hint: person
+  hint_by:
+  - 中文名+括号英文名+生卒年1880—1951
+  segments:
+  - c22.s08.p01
+  lines:
+  - 178
+  sample_sentence: 两次世界大战之间，法国少有的复杂设计项目之一是拉乌尔·多特里（Raoul Dautry, 1880—1951）在20世纪20年代后期为法国国家铁路所做的火车设计
+  mentions: 1
+  status: candidate
+  figures: []
+- name: 拉麦森现代
+  name_en: ''
+  names_in_text:
+  - 拉麦森现代
+  type_hint: term
+  hint_by:
+  - 引号内术语
+  segments:
+  - c22.s01.p07
+  lines:
+  - 20
+  sample_sentence: 与私人工作室相似的还有那些隶属于大型巴黎百货公司的工作室。
+  mentions: 1
+  status: candidate
+  figures: []
+- name: 摄影技术
+  name_en: ''
+  names_in_text:
+  - 摄影技术
+  type_hint: procedure
+  hint_by:
+  - 词尾「技术」
+  segments:
+  - c22.s13.p06
+  lines:
+  - 288
+  sample_sentence: 布歇在摄影技术上投入了大量精力，对一些实验性的技术抱有浓厚的兴趣，如摄影蒙太奇、曝光过度，以及将一个图像叠加到另一个图像上。
+  mentions: 1
+  status: candidate
+  figures: []
+- name: 文学
+  name_en: ''
+  names_in_text:
+  - 文学
+  type_hint: term
+  hint_by:
+  - 引号内术语
+  segments:
+  - c22.s05.p01
+  lines:
+  - 105
+  sample_sentence: 1918年诗人纪尧姆·阿波利奈尔死于流感传播，一个年轻的作家团体继承了他的思想，这个团体成员包括安德烈·布莱顿、波勒·艾吕雅、菲利普·苏波特和路易斯·阿拉贡，他
+  mentions: 1
+  status: candidate
+  figures: []
+- name: 斯曼
+  name_en: Charles Gesmar
+  names_in_text:
+  - 斯曼
+  - Charles Gesmar
+  type_hint: person
+  hint_by:
+  - 中文名+括号英文名+生卒年1900—1928
+  segments:
+  - c22.s13.p20
+  lines:
+  - 347
+  sample_sentence: 卡桑德拉、卡吕和卢波设计的海报主要面向商业，保罗·柯林擅长描绘音乐厅和夜总会中的演员，正如图鲁斯·劳特累克在上个世纪末所做的那样。
+  mentions: 1
+  status: candidate
+  figures: []
+- name: 斯芬克斯
+  name_en: ''
+  names_in_text:
+  - 斯芬克斯
+  type_hint: term
+  hint_by:
+  - 引号内术语
+  segments:
+  - c22.s15.p01
+  lines:
+  - 368
+  sample_sentence: 1923年，两个重要的字体公司合并组成了“德贝尔尼和佩尼奥”公司，这是20世纪二三十年代最重要的造字公司。
+  mentions: 1
+  status: candidate
+  figures: []
+- name: 新客观主义
+  name_en: ''
+  names_in_text:
+  - 新客观主义
+  type_hint: term
+  hint_by:
+  - 引号内术语
+  segments:
+  - c22.s13.p12
+  lines:
+  - 308
+  sample_sentence: 法国广告摄影将德国“新客观主义”和超现实主义的影响混合起来，常常为图片添加奇特的或诗歌般的元素。
+  mentions: 1
+  status: candidate
+  figures: []
+- name: 新技术
+  name_en: ''
+  names_in_text:
+  - 新技术
+  type_hint: procedure
+  hint_by:
+  - 词尾「技术」
+  segments:
+  - c22.s06.p09
+  lines:
+  - 155
+  sample_sentence: 1928年，法国和德国的关系有了较大改善，因此艺术家-装饰家协会邀请德意志制造联盟参加1930年沙龙展。
+  mentions: 1
+  status: candidate
+  figures: []
+- name: 新排版
+  name_en: ''
+  names_in_text:
+  - 新排版
+  type_hint: term
+  hint_by:
+  - 引号内术语
+  segments:
+  - c22.s15.p07
+  lines:
+  - 380
+  sample_sentence: 1931年，法国印刷商和设计批评家亚历山大·托尔梅出版了一本重要的著作《布局的理论与实践》。
+  mentions: 1
+  status: candidate
+  figures: []
+- name: 新排版设计
+  name_en: ''
+  names_in_text:
+  - 新排版设计
+  type_hint: term
+  hint_by:
+  - 引号内术语
+  segments:
+  - c22.s13.p03
+  lines:
+  - 282
+  sample_sentence: '1925年后，摄影逐渐开始替代时装画，但《时尚》和其他杂志的时尚编辑还继续使用埃尔特（Erté, 1892—1990）、克里斯蒂安·贝拉尔（Christian '
+  mentions: 1
+  status: candidate
+  figures: []
+- name: 新精神
+  name_en: ''
+  names_in_text:
+  - 新精神
+  type_hint: term
+  hint_by:
+  - 引号内术语
+  segments:
+  - c22.s04.p01
+  lines:
+  - 84
+  sample_sentence: 1917年11月，纪尧姆·阿波利奈尔做了一场名为“新精神和诗人”的讲座，其中他将“新精神”等同于古典主义的“好的感觉”。
+  mentions: 1
+  status: candidate
+  figures: []
+- name: 新视角
+  name_en: ''
+  names_in_text:
+  - 新视角
+  type_hint: term
+  hint_by:
+  - 引号内术语
+  segments:
+  - c22.s13.p05
+  lines:
+  - 286
+  sample_sentence: 20世纪20年代末，许多摄影家开始为Vu杂志以及其他杂志制作扩展人物报道，也正式创作一些复杂的跨页广告。
+  mentions: 1
+  status: candidate
+  figures: []
+- name: 旋翼机实验室
+  name_en: ''
+  names_in_text:
+  - 旋翼机实验室
+  type_hint: term
+  hint_by:
+  - 引号内术语
+  segments:
+  - c22.s08.p18
+  lines:
+  - 227
+  sample_sentence: 法国飞机设计中第三位重要人物是电气工程师路易斯-查尔斯·宝玑（Louis-Charles Bréguet, 1880—1955），他在1909年制造了自己的飞机
+  mentions: 1
+  status: candidate
+  figures: []
+- name: 日食
+  name_en: ''
+  names_in_text:
+  - 日食
+  type_hint: term
+  hint_by:
+  - 引号内术语
+  segments:
+  - c22.s08.p04
+  lines:
+  - 184
+  sample_sentence: 20世纪30年代初，标致公司通过推出更有活力的车身设计引导了法国汽车产业。
+  mentions: 1
+  status: candidate
+  figures: []
+- name: 普吕尼耶
+  name_en: ''
+  names_in_text:
+  - 普吕尼耶
+  type_hint: term
+  hint_by:
+  - 引号内术语
+  segments:
+  - c22.s15.p09
+  lines:
+  - 384
+  sample_sentence: 1924年阿列克谢·布罗多维奇在一场艺术家舞会的海报竞赛中获胜，后来他又在1925年的装饰艺术博览会上赢得了纺织品、银器、瓷器和珠宝等设计的五枚奖章。
+  mentions: 1
+  status: candidate
+  figures: []
+- name: 普通法国人
+  name_en: ''
+  names_in_text:
+  - 普通法国人
+  type_hint: term
+  hint_by:
+  - 引号内术语
+  segments:
+  - c22.s06.p01
+  lines:
+  - 118
+  sample_sentence: 1925 年装饰艺术博览会被认为在国内和国际上都很成功，但它也被批评为强调为富人设计 的奢侈品，而不为普通人设计。
+  mentions: 1
+  status: candidate
+  figures: []
+- name: 普遍属性
+  name_en: ''
+  names_in_text:
+  - 普遍属性
+  type_hint: term
+  hint_by:
+  - 引号内术语
+  segments:
+  - c22.s04.p02
+  lines:
+  - 86
+  sample_sentence: 三年后，建筑师查尔斯-爱德华·杰尼尔，他后来被称为勒·柯布西耶（Le Corbusier, 1887—1965），画家阿米蒂·奥泽方（Amédée Ozenfa
+  mentions: 1
+  status: candidate
+  figures: []
+- name: 普里马韦拉
+  name_en: ''
+  names_in_text:
+  - 普里马韦拉
+  type_hint: term
+  hint_by:
+  - 引号内术语
+  segments:
+  - c22.s01.p07
+  lines:
+  - 20
+  sample_sentence: 与私人工作室相似的还有那些隶属于大型巴黎百货公司的工作室。
+  mentions: 1
+  status: candidate
+  figures: []
+- name: 曼·雷
+  name_en: Man Ray
+  names_in_text:
+  - 曼·雷
+  - Man Ray
+  type_hint: person
+  hint_by:
+  - 中文名+括号英文名+生卒年1890—1976
+  segments:
+  - c22.s13.p03
+  lines:
+  - 282
+  sample_sentence: '1925年后，摄影逐渐开始替代时装画，但《时尚》和其他杂志的时尚编辑还继续使用埃尔特（Erté, 1892—1990）、克里斯蒂安·贝拉尔（Christian '
+  mentions: 1
+  status: candidate
+  figures: []
+- name: 朋友艺术家路易斯·里加尔
+  name_en: Louis Rigal
+  names_in_text:
+  - 朋友艺术家路易斯·里加尔
+  - Louis Rigal
+  type_hint: person
+  hint_by:
+  - 中文名+括号英文名+生卒年1880—1955
+  segments:
+  - c22.s01.p14
+  lines:
+  - 48
+  sample_sentence: 博览会上最典型的奢侈展厅是皮埃尔·帕图和雅克-埃米尔·鲁尔曼设计的“收藏家之家”。
+  mentions: 1
+  status: candidate
+  figures: []
+- name: 朗文装饰工作室
+  name_en: ''
+  names_in_text:
+  - 朗文装饰工作室
+  type_hint: term
+  hint_by:
+  - 引号内术语
+  segments:
+  - c22.s01.p18
+  lines:
+  - 70
+  sample_sentence: 设计师们无须为大批量制造创作原型，他们更可能如其客户所期待的那样充满想象力和极尽奢华。
+  mentions: 1
+  status: candidate
+  figures: []
+- name: 本杰明·拉比耶
+  name_en: ''
+  names_in_text:
+  - 本杰明·拉比耶
+  type_hint: work
+  hint_by:
+  - 图版图22.19
+  segments: []
+  lines:
+  - 363
+  sample_sentence: 本杰明·拉比耶，微笑的奶牛，带商标的海报，1921年。
+  mentions: 1
+  status: candidate
+  figures:
+  - 图22.19
+- name: 机器
+  name_en: ''
+  names_in_text:
+  - 机器
+  type_hint: term
+  hint_by:
+  - 引号内术语
+  segments:
+  - c22.s04.p03
+  lines:
+  - 88
+  sample_sentence: 《新精神》对嘈杂的不满，与战后法国装饰艺术广泛渴求的秩序感是一致的，但是这些编者以支持简陋的几何体作为补救方式，这使他们与艺术家-装饰家协会背道而驰，他们所宣称
+  mentions: 1
+  status: candidate
+  figures: []
+- name: 机器美学
+  name_en: ''
+  names_in_text:
+  - 机器美学
+  type_hint: term
+  hint_by:
+  - 引号内术语
+  segments:
+  - c22.s04.p03
+  lines:
+  - 88
+  sample_sentence: 《新精神》对嘈杂的不满，与战后法国装饰艺术广泛渴求的秩序感是一致的，但是这些编者以支持简陋的几何体作为补救方式，这使他们与艺术家-装饰家协会背道而驰，他们所宣称
+  mentions: 1
+  status: candidate
+  figures: []
+- name: 机器，等等
+  name_en: ''
+  names_in_text:
+  - 机器，等等
+  type_hint: term
+  hint_by:
+  - 引号内术语
+  segments:
+  - c22.s04.p03
+  lines:
+  - 88
+  sample_sentence: 《新精神》对嘈杂的不满，与战后法国装饰艺术广泛渴求的秩序感是一致的，但是这些编者以支持简陋的几何体作为补救方式，这使他们与艺术家-装饰家协会背道而驰，他们所宣称
+  mentions: 1
+  status: candidate
+  figures: []
+- name: 机械玛丽
+  name_en: ''
+  names_in_text:
+  - 机械玛丽
+  type_hint: term
+  hint_by:
+  - 引号内术语
+  segments:
+  - c22.s07.p04
+  lines:
+  - 172
+  sample_sentence: 几年后，组织者开始用创始平面设计师设计的年度海报宣传沙龙，如弗朗西斯·伯纳德（Francis Bernard, 1900—1979）、雅克·内森-加拉蒙（Jac
+  mentions: 1
+  status: candidate
+  figures: []
+- name: 林人
+  name_en: ''
+  names_in_text:
+  - 林人
+  type_hint: term
+  hint_by:
+  - 引号内术语
+  segments:
+  - c22.s14.p01
+  lines:
+  - 353
+  sample_sentence: 身体像一堆轮胎的“米其林人”是最早的法国商标之一。
+  mentions: 1
+  status: candidate
+  figures: []
+- name: 林轮胎人
+  name_en: ''
+  names_in_text:
+  - 林轮胎人
+  type_hint: term
+  hint_by:
+  - 引号内术语
+  segments:
+  - c22.s06.p05
+  lines:
+  - 140
+  sample_sentence: 可移动的家具中包括一张钢管制成的圆形玻璃床头桌，它可以升降到你想要的高度；一张带有折叠可收纳的方形软木桌面的茶几；以及一张也带着软木桌面和镀铬的钢质桌腿的餐桌，
+  mentions: 1
+  status: candidate
+  figures: []
+- name: 柠檬
+  name_en: ''
+  names_in_text:
+  - 柠檬
+  type_hint: term
+  hint_by:
+  - 引号内术语
+  segments:
+  - c22.s08.p11
+  lines:
+  - 205
+  sample_sentence: 三大主要汽车制造商中，雪铁龙比较接近亨利·福特的大批量制造模式。
+  mentions: 1
+  status: candidate
+  figures: []
+- name: 查尔斯·佩尼奥
+  name_en: Charles Peignot
+  names_in_text:
+  - 查尔斯·佩尼奥
+  - Charles Peignot
+  type_hint: person
+  hint_by:
+  - 中文名+括号英文名+生卒年1897—1983
+  segments:
+  - c22.s15.p01
+  lines:
+  - 368
+  sample_sentence: 1923年，两个重要的字体公司合并组成了“德贝尔尼和佩尼奥”公司，这是20世纪二三十年代最重要的造字公司。
+  mentions: 1
+  status: candidate
+  figures: []
+- name: 查尔斯·卢波
+  name_en: Charles Loupot
+  names_in_text:
+  - 查尔斯·卢波
+  - Charles Loupot
+  type_hint: person
+  hint_by:
+  - 中文名+括号英文名+生卒年1892—1962
+  segments:
+  - c22.s13.p13
+  lines:
+  - 310
+  sample_sentence: 们的力量相对薄弱，对法国媒体的未来影响不大。
+  mentions: 1
+  status: candidate
+  figures:
+  - 图22.18
+- name: 查尔斯·马丁
+  name_en: Charles Martin
+  names_in_text:
+  - 查尔斯·马丁
+  - Charles Martin
+  type_hint: person
+  hint_by:
+  - 中文名+括号英文名+生卒年1884—1934
+  segments:
+  - c22.s13.p01
+  lines:
+  - 278
+  sample_sentence: 第一次世界大战后，Gazette du Bon Ton、Jardin des Modes和其他战前巴黎顶级时尚杂志继续成为乔治·巴比尔（George Barbi
+  mentions: 1
+  status: candidate
+  figures: []
+- name: 标致402
+  name_en: ''
+  names_in_text:
+  - 标致402
+  type_hint: term
+  hint_by:
+  - 引号内术语
+  segments:
+  - c22.s08.p05
+  lines:
+  - 193
+  sample_sentence: 1935年，标致公司在“标致402”上推出了它的第一款空气动力学车身设计，设计师之一是亨利·托马斯（生卒不详），他在加入标致公司新成立的设计部之前，曾为许多定制
+  mentions: 1
+  status: candidate
+  figures: []
+- name: 树蛙
+  name_en: ''
+  names_in_text:
+  - 树蛙
+  type_hint: term
+  hint_by:
+  - 引号内术语
+  segments:
+  - c22.s08.p12
+  lines:
+  - 215
+  sample_sentence: C型车的下一版本是C2，雪铁龙公司增加了第三个座位。
+  mentions: 1
+  status: candidate
+  figures: []
+- name: 格拉塞
+  name_en: ''
+  names_in_text:
+  - 格拉塞
+  type_hint: term
+  hint_by:
+  - 引号内术语
+  segments:
+  - c22.s15.p01
+  lines:
+  - 368
+  sample_sentence: 1923年，两个重要的字体公司合并组成了“德贝尔尼和佩尼奥”公司，这是20世纪二三十年代最重要的造字公司。
+  mentions: 1
+  status: candidate
+  figures: []
+- name: 欧洲
+  name_en: ''
+  names_in_text:
+  - 欧洲
+  type_hint: term
+  hint_by:
+  - 引号内术语
+  segments:
+  - c22.s15.p04
+  lines:
+  - 374
+  sample_sentence: 虽然查尔斯·佩尼奥通过佩尼奥字体很快获得了成功，并且最终“毕弗”也很成功，但他的其他的字体选择则并非如此。
+  mentions: 1
+  status: candidate
+  figures: []
+- name: 毛里斯·杜弗莱纳
+  name_en: Maurice Dufrene
+  names_in_text:
+  - 毛里斯·杜弗莱纳
+  - Maurice Dufrene
+  type_hint: person
+  hint_by:
+  - 中文名+括号英文名+生卒年1876—1955
+  segments:
+  - c22.s01.p07
+  lines:
+  - 20
+  sample_sentence: 与私人工作室相似的还有那些隶属于大型巴黎百货公司的工作室。
+  mentions: 1
+  status: candidate
+  figures: []
+- name: 毛里斯·玛泰特
+  name_en: Maurice Matet
+  names_in_text:
+  - 毛里斯·玛泰特
+  - Maurice Matet
+  type_hint: person
+  hint_by:
+  - 中文名+括号英文名+生卒年1903—1989
+  segments:
+  - c22.s01.p07
+  lines:
+  - 20
+  sample_sentence: 与私人工作室相似的还有那些隶属于大型巴黎百货公司的工作室。
+  mentions: 1
+  status: candidate
+  figures: []
+- name: 汽车造型师
+  name_en: ''
+  names_in_text:
+  - 汽车造型师
+  type_hint: term
+  hint_by:
+  - 引号内术语
+  segments:
+  - c22.s08.p04
+  lines:
+  - 184
+  sample_sentence: 20世纪30年代初，标致公司通过推出更有活力的车身设计引导了法国汽车产业。
+  mentions: 1
+  status: candidate
+  figures: []
+- name: 法国工程师让·安捷尔
+  name_en: Jean Andreau
+  names_in_text:
+  - 法国工程师让·安捷尔
+  - Jean Andreau
+  type_hint: person
+  hint_by:
+  - 中文名+括号英文名+生卒年1890—1953
+  segments:
+  - c22.s08.p05
+  lines:
+  - 193
+  sample_sentence: 1935年，标致公司在“标致402”上推出了它的第一款空气动力学车身设计，设计师之一是亨利·托马斯（生卒不详），他在加入标致公司新成立的设计部之前，曾为许多定制
+  mentions: 1
+  status: candidate
+  figures: []
+- name: 法国建筑公司
+  name_en: ''
+  names_in_text:
+  - 法国建筑公司
+  type_hint: term
+  hint_by:
+  - 引号内术语
+  segments:
+  - c22.s09.p04
+  lines:
+  - 245
+  sample_sentence: 在所有法国殖民地展厅中，最令人印象深刻的是柬埔寨吴哥窑的复制品，这是由查尔斯和加布里埃尔·布兰奇的“法国建筑公司”建造的。
+  mentions: 1
+  status: candidate
+  figures: []
+- name: 泡芙
+  name_en: ''
+  names_in_text:
+  - 泡芙
+  type_hint: term
+  hint_by:
+  - 引号内术语
+  segments:
+  - c22.s15.p04
+  lines:
+  - 374
+  sample_sentence: 虽然查尔斯·佩尼奥通过佩尼奥字体很快获得了成功，并且最终“毕弗”也很成功，但他的其他的字体选择则并非如此。
+  mentions: 1
+  status: candidate
+  figures: []
+- name: 波泰25
+  name_en: ''
+  names_in_text:
+  - 波泰25
+  type_hint: term
+  hint_by:
+  - 引号内术语
+  segments:
+  - c22.s08.p16
+  lines:
+  - 223
+  sample_sentence: 法国政府要求航空工程师马塞尔·布洛克（Marcel Bloch, 1892—1986）监督制造“科德龙G3”飞机。
+  mentions: 1
+  status: candidate
+  figures: []
+- name: 波泰36
+  name_en: ''
+  names_in_text:
+  - 波泰36
+  type_hint: term
+  hint_by:
+  - 引号内术语
+  segments:
+  - c22.s08.p16
+  lines:
+  - 223
+  sample_sentence: 法国政府要求航空工程师马塞尔·布洛克（Marcel Bloch, 1892—1986）监督制造“科德龙G3”飞机。
+  mentions: 1
+  status: candidate
+  figures: []
+- name: 波泰60
+  name_en: ''
+  names_in_text:
+  - 波泰60
+  type_hint: term
+  hint_by:
+  - 引号内术语
+  segments:
+  - c22.s08.p16
+  lines:
+  - 223
+  sample_sentence: 法国政府要求航空工程师马塞尔·布洛克（Marcel Bloch, 1892—1986）监督制造“科德龙G3”飞机。
+  mentions: 1
+  status: candidate
+  figures: []
+- name: 波泰661
+  name_en: ''
+  names_in_text:
+  - 波泰661
+  type_hint: term
+  hint_by:
+  - 引号内术语
+  segments:
+  - c22.s08.p16
+  lines:
+  - 223
+  sample_sentence: 法国政府要求航空工程师马塞尔·布洛克（Marcel Bloch, 1892—1986）监督制造“科德龙G3”飞机。
+  mentions: 1
+  status: candidate
+  figures: []
+- name: 波莫纳
+  name_en: ''
+  names_in_text:
+  - 波莫纳
+  type_hint: term
+  hint_by:
+  - 引号内术语
+  segments:
+  - c22.s01.p07
+  lines:
+  - 20
+  sample_sentence: 与私人工作室相似的还有那些隶属于大型巴黎百货公司的工作室。
+  mentions: 1
+  status: candidate
+  figures: []
+- name: 爱尔兰设计师艾琳·格雷
+  name_en: Eileen Gray
+  names_in_text:
+  - 爱尔兰设计师艾琳·格雷
+  - Eileen Gray
+  type_hint: person
+  hint_by:
+  - 中文名+括号英文名+生卒年1879—1976
+  segments:
+  - c22.s01.p16
+  lines:
+  - 59
+  sample_sentence: 在法国，装饰艺术家和时尚联系密切。
+  mentions: 1
+  status: candidate
+  figures: []
+- name: 爱德蒙·莫雅哥
+  name_en: Edmond Moyet
+  names_in_text:
+  - 爱德蒙·莫雅哥
+  - Edmond Moyet
+  type_hint: person
+  hint_by:
+  - 中文名+括号英文名+生卒年1884—1961
+  segments:
+  - c22.s08.p11
+  lines:
+  - 205
+  sample_sentence: 三大主要汽车制造商中，雪铁龙比较接近亨利·福特的大批量制造模式。
+  mentions: 1
+  status: candidate
+  figures: []
+- name: 特色产品
+  name_en: ''
+  names_in_text:
+  - 特色产品
+  type_hint: term
+  hint_by:
+  - 引号内术语
+  segments:
+  - c22.s10.p01
+  lines:
+  - 249
+  sample_sentence: 20世纪30年代起，法国开始遭受大萧条的影响，手工艺人和装饰艺术家发现难以谋生。
+  mentions: 1
+  status: candidate
+  figures: []
+- name: 特里斯坦·查拉
+  name_en: ''
+  names_in_text:
+  - 特里斯坦·查拉
+  type_hint: work
+  hint_by:
+  - 图版图22.06
+  segments: []
+  lines:
+  - 110
+  sample_sentence: 特里斯坦·查拉，《带刺的心灵》，封面，1922年。
+  mentions: 1
+  status: candidate
+  figures:
+  - 图22.06
+- name: 现代工业
+  name_en: ''
+  names_in_text:
+  - 现代工业
+  type_hint: procedure
+  hint_by:
+  - 词尾「工业」
+  segments:
+  - c22.s01.p07
+  lines:
+  - 20
+  sample_sentence: 与私人工作室相似的还有那些隶属于大型巴黎百货公司的工作室。
+  mentions: 1
+  status: candidate
+  figures: []
+- name: 现代艺术家联盟
+  name_en: ''
+  names_in_text:
+  - 现代艺术家联盟
+  type_hint: term
+  hint_by:
+  - 引号内术语
+  segments:
+  - c22.s06.p08
+  lines:
+  - 153
+  sample_sentence: 1929年当SAD展的评委拒绝举办一场大规模的现代家具展时，许多成员离开这个组织，组建了“现代艺术家联盟”（Union of Modern Artists）。
+  mentions: 1
+  status: candidate
+  figures: []
+- name: 现法帝国多元文化
+  name_en: ''
+  names_in_text:
+  - 现法帝国多元文化
+  type_hint: procedure
+  hint_by:
+  - 词尾「文化」
+  segments:
+  - c22.s09.p04
+  lines:
+  - 245
+  sample_sentence: 在所有法国殖民地展厅中，最令人印象深刻的是柬埔寨吴哥窑的复制品，这是由查尔斯和加布里埃尔·布兰奇的“法国建筑公司”建造的。
+  mentions: 1
+  status: candidate
+  figures: []
+- name: 玻璃工艺师毛里斯·马力诺
+  name_en: Maurice Marinot
+  names_in_text:
+  - 玻璃工艺师毛里斯·马力诺
+  - Maurice Marinot
+  type_hint: person
+  hint_by:
+  - 中文名+括号英文名+生卒年1882—1960
+  segments:
+  - c22.s01.p06
+  lines:
+  - 18
+  sample_sentence: 他们同时也设计店面和为个人客户做室内装饰设计。
+  mentions: 1
+  status: candidate
+  figures: []
+- name: 玻璃等工业
+  name_en: ''
+  names_in_text:
+  - 玻璃等工业
+  type_hint: procedure
+  hint_by:
+  - 词尾「工业」
+  segments:
+  - c22.s01.p09
+  lines:
+  - 24
+  sample_sentence: 装饰艺术风格早期的形式受到法国现代艺术形式的影响，特别是野兽派强烈的色彩和立体主义的分析性的线条。
+  mentions: 1
+  status: candidate
+  figures: []
+- name: 班卓琴
+  name_en: ''
+  names_in_text:
+  - 班卓琴
+  type_hint: term
+  hint_by:
+  - 引号内术语
+  segments:
+  - c22.s15.p04
+  lines:
+  - 374
+  sample_sentence: 虽然查尔斯·佩尼奥通过佩尼奥字体很快获得了成功，并且最终“毕弗”也很成功，但他的其他的字体选择则并非如此。
+  mentions: 1
+  status: candidate
+  figures: []
+- name: 班牙人爱德华·加西亚·贝尼托
+  name_en: Edouard Garcia Benito
+  names_in_text:
+  - 班牙人爱德华·加西亚·贝尼托
+  - Edouard Garcia Benito
+  type_hint: person
+  hint_by:
+  - 中文名+括号英文名+生卒年1891—1981
+  segments:
+  - c22.s13.p02
+  lines:
+  - 280
+  sample_sentence: 1925年吕西安·沃格尔的Gazette du Bon Ton杂志停刊，美国出版商康泰纳仕收购了这本杂志并将它合并到了自己的《时尚》杂志中。
+  mentions: 1
+  status: candidate
+  figures: []
+- name: 理想模板
+  name_en: ''
+  names_in_text:
+  - 理想模板
+  type_hint: term
+  hint_by:
+  - 引号内术语
+  segments:
+  - c22.s04.p03
+  lines:
+  - 88
+  sample_sentence: 《新精神》对嘈杂的不满，与战后法国装饰艺术广泛渴求的秩序感是一致的，但是这些编者以支持简陋的几何体作为补救方式，这使他们与艺术家-装饰家协会背道而驰，他们所宣称
+  mentions: 1
+  status: candidate
+  figures: []
+- name: 瑞士人赫伯特·勒平
+  name_en: Herbert Leupin
+  names_in_text:
+  - 瑞士人赫伯特·勒平
+  - Herbert Leupin
+  type_hint: person
+  hint_by:
+  - 中文名+括号英文名+生卒年1916—1999
+  segments:
+  - c22.s13.p21
+  lines:
+  - 349
+  sample_sentence: 卡桑德拉主要是一名海报艺术家，同时他也设计目录、画册，甚至排版。
+  mentions: 1
+  status: candidate
+  figures: []
+- name: 电影
+  name_en: ''
+  names_in_text:
+  - 电影
+  type_hint: term
+  hint_by:
+  - 引号内术语
+  segments:
+  - c22.s15.p04
+  lines:
+  - 374
+  sample_sentence: 虽然查尔斯·佩尼奥通过佩尼奥字体很快获得了成功，并且最终“毕弗”也很成功，但他的其他的字体选择则并非如此。
+  mentions: 1
+  status: candidate
+  figures: []
+- name: 电线
+  name_en: ''
+  names_in_text:
+  - 电线
+  type_hint: term
+  hint_by:
+  - 引号内术语
+  segments:
+  - c22.s13.p15
+  lines:
+  - 314
+  sample_sentence: 卡桑德拉的海报精于通过图像和文字的片段创造一种全新的海报语言。
+  mentions: 1
+  status: candidate
+  figures: []
+- name: 男士娱乐
+  name_en: ''
+  names_in_text:
+  - 男士娱乐
+  type_hint: term
+  hint_by:
+  - 引号内术语
+  segments:
+  - c22.s10.p06
+  lines:
+  - 259
+  sample_sentence: “诺曼底”号的室内都采用了装饰艺术风格或现代主义风格。
+  mentions: 1
+  status: candidate
+  figures: []
+- name: 画家毛里斯·布泰·德·蒙韦尔
+  name_en: Maurice Boutet de Monvel
+  names_in_text:
+  - 画家毛里斯·布泰·德·蒙韦尔
+  - Maurice Boutet de Monvel
+  type_hint: person
+  hint_by:
+  - 中文名+括号英文名+生卒年1851—1913
+  segments:
+  - c22.s01.p06
+  lines:
+  - 18
+  sample_sentence: 他们同时也设计店面和为个人客户做室内装饰设计。
+  mentions: 1
+  status: candidate
+  figures: []
+- name: 皮埃尔·勒格林
+  name_en: Pierre Legrain
+  names_in_text:
+  - 皮埃尔·勒格林
+  - Pierre Legrain
+  type_hint: person
+  hint_by:
+  - 中文名+括号英文名+生卒年1889—1929
+  segments:
+  - c22.s01.p16
+  lines:
+  - 59
+  sample_sentence: 在法国，装饰艺术家和时尚联系密切。
+  mentions: 1
+  status: candidate
+  figures: []
+- name: 皮埃尔·夏罗
+  name_en: Pierre Chareau
+  names_in_text:
+  - 皮埃尔·夏罗
+  - Pierre Chareau
+  type_hint: person
+  hint_by:
+  - 中文名+括号英文名+生卒年1883—1950
+  segments:
+  - c22.s06.p08
+  lines:
+  - 153
+  sample_sentence: 1929年当SAD展的评委拒绝举办一场大规模的现代家具展时，许多成员离开这个组织，组建了“现代艺术家联盟”（Union of Modern Artists）。
+  mentions: 1
+  status: candidate
+  figures: []
+- name: 皮埃尔·布歇
+  name_en: Pierre Boucher
+  names_in_text:
+  - 皮埃尔·布歇
+  - Pierre Boucher
+  type_hint: person
+  hint_by:
+  - 中文名+括号英文名+生卒年1908—2000
+  segments:
+  - c22.s13.p05
+  lines:
+  - 286
+  sample_sentence: 20世纪20年代末，许多摄影家开始为Vu杂志以及其他杂志制作扩展人物报道，也正式创作一些复杂的跨页广告。
+  mentions: 1
+  status: candidate
+  figures: []
+- name: 皮埃尔·帕图
+  name_en: ''
+  names_in_text:
+  - 皮埃尔·帕图
+  type_hint: work
+  hint_by:
+  - 图版图22.03
+  segments: []
+  lines:
+  - 54
+  sample_sentence: 皮埃尔·帕图，收藏家之家，1925年。约瑟夫·伯纳德的雕塑。
+  mentions: 1
+  status: candidate
+  figures:
+  - 图22.03
+- name: 盖伊·阿诺克斯
+  name_en: Guy Arnoux
+  names_in_text:
+  - 盖伊·阿诺克斯
+  - Guy Arnoux
+  type_hint: person
+  hint_by:
+  - 中文名+括号英文名+生卒年1886—1951
+  segments:
+  - c22.s13.p02
+  lines:
+  - 280
+  sample_sentence: 1925年吕西安·沃格尔的Gazette du Bon Ton杂志停刊，美国出版商康泰纳仕收购了这本杂志并将它合并到了自己的《时尚》杂志中。
+  mentions: 1
+  status: candidate
+  figures: []
+- name: 目标-型
+  name_en: ''
+  names_in_text:
+  - 目标-型
+  type_hint: term
+  hint_by:
+  - 引号内术语
+  segments:
+  - c22.s04.p05
+  lines:
+  - 99
+  sample_sentence: 勒·柯布西耶的家具设计理念很接近赫尔曼·穆特修斯在1914年德意志制造联盟的争论中提出的理论。
+  mentions: 1
+  status: candidate
+  figures: []
+- name: 目部
+  name_en: ''
+  names_in_text:
+  - 目部
+  type_hint: term
+  hint_by:
+  - 引号内术语
+  segments:
+  - c22.s10.p05
+  lines:
+  - 257
+  sample_sentence: “诺曼底”号是用于豪华旅行的，因此聘请了法国顶级的装饰艺术风格的建筑师和装饰艺术家做设计。
+  mentions: 1
+  status: candidate
+  figures: []
+- name: 秋季沙龙
+  name_en: ''
+  names_in_text:
+  - 秋季沙龙
+  type_hint: term
+  hint_by:
+  - 引号内术语
+  segments:
+  - c22.s01.p15
+  lines:
+  - 57
+  sample_sentence: 鲁尔曼（Ruhlmann, 1879—1933）一般被认为是法国最伟大的装饰艺术风格的家具工艺家。
+  mentions: 1
+  status: candidate
+  figures: []
+- name: 科德龙G3
+  name_en: ''
+  names_in_text:
+  - 科德龙G3
+  type_hint: term
+  hint_by:
+  - 引号内术语
+  segments:
+  - c22.s08.p16
+  lines:
+  - 223
+  sample_sentence: 法国政府要求航空工程师马塞尔·布洛克（Marcel Bloch, 1892—1986）监督制造“科德龙G3”飞机。
+  mentions: 1
+  status: candidate
+  figures: []
+- name: 科高等艺术暨技术
+  name_en: ''
+  names_in_text:
+  - 科高等艺术暨技术
+  type_hint: procedure
+  hint_by:
+  - 词尾「技术」
+  segments:
+  - c22.s06.p05
+  lines:
+  - 140
+  sample_sentence: 可移动的家具中包括一张钢管制成的圆形玻璃床头桌，它可以升降到你想要的高度；一张带有折叠可收纳的方形软木桌面的茶几；以及一张也带着软木桌面和镀铬的钢质桌腿的餐桌，
+  mentions: 1
+  status: candidate
+  figures: []
+- name: 索妮娅·德劳内
+  name_en: Sonia Delaunay
+  names_in_text:
+  - 索妮娅·德劳内
+  - Sonia Delaunay
+  type_hint: person
+  hint_by:
+  - 中文名+括号英文名+生卒年1885—1979
+  segments:
+  - c22.s06.p02
+  lines:
+  - 120
+  sample_sentence: 1922年，建筑师罗伯特·马莱特-史提文斯（Robert Mallet-Stevens, 1886—1945）出版了一本建筑版画集，引用了《新精神》的编辑所歌颂
+  mentions: 1
+  status: candidate
+  figures:
+  - 图22.07
+- name: 索肖火箭
+  name_en: ''
+  names_in_text:
+  - 索肖火箭
+  type_hint: term
+  hint_by:
+  - 引号内术语
+  segments:
+  - c22.s08.p07
+  lines:
+  - 197
+  sample_sentence: 具有相似的弧形前端，尽管“气流”轿车在美国不如标致402以及随后的其他空气动力学造型的汽车在欧洲那么流行。
+  mentions: 1
+  status: candidate
+  figures: []
+- name: 罗兰机构
+  name_en: ''
+  names_in_text:
+  - 罗兰机构
+  type_hint: term
+  hint_by:
+  - 引号内术语
+  segments:
+  - c22.s01.p15
+  lines:
+  - 57
+  sample_sentence: 鲁尔曼（Ruhlmann, 1879—1933）一般被认为是法国最伟大的装饰艺术风格的家具工艺家。
+  mentions: 1
+  status: candidate
+  figures: []
+- name: 罗杰-亨利·艾斯珀特
+  name_en: ''
+  names_in_text:
+  - 罗杰-亨利·艾斯珀特
+  type_hint: work
+  hint_by:
+  - 图版图22.14
+  segments: []
+  lines:
+  - 266
+  sample_sentence: 罗杰-亨利·艾斯珀特，“诺曼底”号宏伟的主沙龙，1935 年。© Bettmann/CORBIS. 装饰面板由尚·杜帕设计制作，锡质花瓶由毛里斯·多拉设计制作，
+  mentions: 1
+  status: candidate
+  figures:
+  - 图22.14
+- name: 罗杰·帕瑞
+  name_en: Roger Parry
+  names_in_text:
+  - 罗杰·帕瑞
+  - Roger Parry
+  type_hint: person
+  hint_by:
+  - 中文名+括号英文名+生卒年1905—1977
+  segments:
+  - c22.s13.p06
+  lines:
+  - 288
+  sample_sentence: 布歇在摄影技术上投入了大量精力，对一些实验性的技术抱有浓厚的兴趣，如摄影蒙太奇、曝光过度，以及将一个图像叠加到另一个图像上。
+  mentions: 1
+  status: candidate
+  figures: []
+- name: 而保罗·福洛
+  name_en: Paul Follot
+  names_in_text:
+  - 而保罗·福洛
+  - Paul Follot
+  type_hint: person
+  hint_by:
+  - 中文名+括号英文名+生卒年1877—1941
+  segments:
+  - c22.s01.p07
+  lines:
+  - 20
+  sample_sentence: 与私人工作室相似的还有那些隶属于大型巴黎百货公司的工作室。
+  mentions: 1
+  status: candidate
+  figures: []
+- name: 航空快运公司
+  name_en: ''
+  names_in_text:
+  - 航空快运公司
+  type_hint: term
+  hint_by:
+  - 引号内术语
+  segments:
+  - c22.s08.p18
+  lines:
+  - 227
+  sample_sentence: 法国飞机设计中第三位重要人物是电气工程师路易斯-查尔斯·宝玑（Louis-Charles Bréguet, 1880—1955），他在1909年制造了自己的飞机
+  mentions: 1
+  status: candidate
+  figures: []
+- name: 舶建筑师弗拉迪米尔·亚克维奇
+  name_en: Vladimir Yourkevitch
+  names_in_text:
+  - 舶建筑师弗拉迪米尔·亚克维奇
+  - Vladimir Yourkevitch
+  type_hint: person
+  hint_by:
+  - 中文名+括号英文名+生卒年1885—1964
+  segments:
+  - c22.s10.p04
+  lines:
+  - 255
+  sample_sentence: “法兰西”号后，跨大西洋总公司建造了“诺曼底”号，它成为这家公司的最大骄傲。
+  mentions: 1
+  status: candidate
+  figures: []
+- name: 艺术家之家
+  name_en: ''
+  names_in_text:
+  - 艺术家之家
+  type_hint: term
+  hint_by:
+  - 引号内术语
+  segments:
+  - c22.s03.p01
+  lines:
+  - 76
+  sample_sentence: 提奥·凡·杜斯伯格在荷兰发起了风格派运动后，在德国度过三年时光，成为德国构成主义运动的中心人物以及魏玛包豪斯的对手，接着他在1923年移居巴黎。
+  mentions: 1
+  status: candidate
+  figures: []
+- name: 芒贝图语地区
+  name_en: ''
+  names_in_text:
+  - 芒贝图语地区
+  type_hint: place
+  hint_by:
+  - 地名后缀「地区」
+  segments:
+  - c22.s01.p16
+  lines:
+  - 59
+  sample_sentence: 在法国，装饰艺术家和时尚联系密切。
+  mentions: 1
+  status: candidate
+  figures: []
+- name: 菲利普·佩蒂特
+  name_en: Phillipe Petit
+  names_in_text:
+  - 菲利普·佩蒂特
+  - Phillipe Petit
+  type_hint: person
+  hint_by:
+  - 中文名+括号英文名+生卒年1900—1945
+  segments:
+  - c22.s01.p06
+  lines:
+  - 18
+  sample_sentence: 他们同时也设计店面和为个人客户做室内装饰设计。
+  mentions: 1
+  status: candidate
+  figures: []
+- name: 萨瓦里
+  name_en: ''
+  names_in_text:
+  - 萨瓦里
+  type_hint: term
+  hint_by:
+  - 引号内术语
+  segments:
+  - c22.s01.p05
+  lines:
+  - 16
+  sample_sentence: SAD 的成员在沙龙中展示的展品是面向奢侈品市场的，但 1914 年举办第一次沙龙后，1919 年沙龙以展出廉价家具为特色。
+  mentions: 1
+  status: candidate
+  figures: []
+- name: 装饰家协会
+  name_en: SAD
+  names_in_text:
+  - 装饰家协会
+  - SAD
+  type_hint: term
+  hint_by:
+  - 中文名+括号英文名
+  segments:
+  - c22.s01.p03
+  lines:
+  - 12
+  sample_sentence: 在法国美学层级中，纯艺术一直高于装饰和设计艺术。
+  mentions: 1
+  status: candidate
+  figures: []
+- name: 装饰艺术
+  name_en: ''
+  names_in_text:
+  - 装饰艺术
+  type_hint: term
+  hint_by:
+  - 引号内术语
+  segments:
+  - c22.s01.p08
+  lines:
+  - 22
+  sample_sentence: 这次展览与一种今天被称为“装饰艺术”风格的风格相关，虽然，这个词语直到20世纪60年代才出现。
+  mentions: 1
+  status: candidate
+  figures: []
+- name: 西方文化
+  name_en: ''
+  names_in_text:
+  - 西方文化
+  type_hint: procedure
+  hint_by:
+  - 词尾「文化」
+  segments:
+  - c22.s10.p01
+  lines:
+  - 249
+  sample_sentence: 20世纪30年代起，法国开始遭受大萧条的影响，手工艺人和装饰艺术家发现难以谋生。
+  mentions: 1
+  status: candidate
+  figures: []
+- name: 要求航空工程师马塞尔·布洛克
+  name_en: Marcel Bloch
+  names_in_text:
+  - 要求航空工程师马塞尔·布洛克
+  - Marcel Bloch
+  type_hint: person
+  hint_by:
+  - 中文名+括号英文名+生卒年1892—1986
+  segments:
+  - c22.s08.p16
+  lines:
+  - 223
+  sample_sentence: 法国政府要求航空工程师马塞尔·布洛克（Marcel Bloch, 1892—1986）监督制造“科德龙G3”飞机。
+  mentions: 1
+  status: candidate
+  figures: []
+- name: 让·杜南
+  name_en: Jean Dunand
+  names_in_text:
+  - 让·杜南
+  - Jean Dunand
+  type_hint: person
+  hint_by:
+  - 中文名+括号英文名+生卒年1877—1942
+  segments:
+  - c22.s01.p13
+  lines:
+  - 39
+  sample_sentence: 而趋向更功能化的设计的是弗朗西斯·茹尔丹设计的吸烟室和其中布置的书柜、壁柜和座椅，立体主义的影响也可以在让·杜南（Jean Dunand, 1877—1942）
+  mentions: 1
+  status: candidate
+  figures:
+  - 图22.02
+- name: 让·皮福尔卡
+  name_en: ''
+  names_in_text:
+  - 让·皮福尔卡
+  type_hint: work
+  hint_by:
+  - 图版图22.08
+  segments: []
+  lines:
+  - 135
+  sample_sentence: 让·皮福尔卡，银质茶具，1925年。
+  mentions: 1
+  status: candidate
+  figures:
+  - 图22.08
+- name: 让·维克多·德默尔
+  name_en: ''
+  names_in_text:
+  - 让·维克多·德默尔
+  type_hint: work
+  hint_by:
+  - 图版图22.13
+  segments: []
+  lines:
+  - 237
+  sample_sentence: 让·维克多·德默尔，国际殖民地展海报，1931年。
+  mentions: 1
+  status: candidate
+  figures:
+  - 图22.13
+- name: 设计师亨利·帕孔
+  name_en: Henri Pacon
+  names_in_text:
+  - 设计师亨利·帕孔
+  - Henri Pacon
+  type_hint: person
+  hint_by:
+  - 中文名+括号英文名+生卒年1882—1946
+  segments:
+  - c22.s08.p01
+  lines:
+  - 178
+  sample_sentence: 两次世界大战之间，法国少有的复杂设计项目之一是拉乌尔·多特里（Raoul Dautry, 1880—1951）在20世纪20年代后期为法国国家铁路所做的火车设计
+  mentions: 1
+  status: candidate
+  figures: []
+- name: 设计师保罗·艾里布
+  name_en: Paul Iribe
+  names_in_text:
+  - 设计师保罗·艾里布
+  - Paul Iribe
+  type_hint: person
+  hint_by:
+  - 中文名+括号英文名+生卒年1883—1935
+  segments:
+  - c22.s10.p01
+  lines:
+  - 249
+  sample_sentence: 20世纪30年代起，法国开始遭受大萧条的影响，手工艺人和装饰艺术家发现难以谋生。
+  mentions: 1
+  status: candidate
+  figures: []
+- name: 诗人
+  name_en: ''
+  names_in_text:
+  - 诗人
+  type_hint: term
+  hint_by:
+  - 引号内术语
+  segments:
+  - c22.s04.p01
+  lines:
+  - 84
+  sample_sentence: 1917年11月，纪尧姆·阿波利奈尔做了一场名为“新精神和诗人”的讲座，其中他将“新精神”等同于古典主义的“好的感觉”。
+  mentions: 1
+  status: candidate
+  figures: []
+- name: 说明法国文化
+  name_en: ''
+  names_in_text:
+  - 说明法国文化
+  type_hint: procedure
+  hint_by:
+  - 词尾「文化」
+  segments:
+  - c22.s09.p03
+  lines:
+  - 243
+  sample_sentence: 西非展厅强化了原始风格的刻板形象。
+  mentions: 1
+  status: candidate
+  figures: []
+- name: 跨大西洋总公司
+  name_en: ''
+  names_in_text:
+  - 跨大西洋总公司
+  type_hint: term
+  hint_by:
+  - 引号内术语
+  segments:
+  - c22.s10.p02
+  lines:
+  - 251
+  sample_sentence: 20世纪二三十年代装饰艺术的主要赞助者是“跨大西洋总公司”，它负责运营法国的客轮船队。
+  mentions: 1
+  status: candidate
+  figures: []
+- name: 路易斯·乔米斯
+  name_en: Gustave-Louis Jaulmes
+  names_in_text:
+  - 路易斯·乔米斯
+  - Gustave-Louis Jaulmes
+  type_hint: person
+  hint_by:
+  - 中文名+括号英文名+生卒年1873—1959
+  segments:
+  - c22.s01.p06
+  lines:
+  - 18
+  sample_sentence: 他们同时也设计店面和为个人客户做室内装饰设计。
+  mentions: 1
+  status: candidate
+  figures: []
+- name: 路易斯·布莱顿
+  name_en: Jules-Louis Breton
+  names_in_text:
+  - 路易斯·布莱顿
+  - Jules-Louis Breton
+  type_hint: person
+  hint_by:
+  - 中文名+括号英文名+生卒年1872—1940
+  segments:
+  - c22.s07.p01
+  lines:
+  - 159
+  sample_sentence: 1923年年度“家居艺术沙龙”成立，成为一个完全独立于艺术家-装饰家协会的组织，表明两次世界大战之间法国设计理念如何分裂。
+  mentions: 1
+  status: candidate
+  figures: []
+- name: 路易斯·科罗莱
+  name_en: Louis Coroller
+  names_in_text:
+  - 路易斯·科罗莱
+  - Louis Coroller
+  type_hint: person
+  hint_by:
+  - 中文名+括号英文名+生卒年1893—1988
+  segments:
+  - c22.s08.p16
+  lines:
+  - 223
+  sample_sentence: 法国政府要求航空工程师马塞尔·布洛克（Marcel Bloch, 1892—1986）监督制造“科德龙G3”飞机。
+  mentions: 1
+  status: candidate
+  figures: []
+- name: 达尔马特
+  name_en: ''
+  names_in_text:
+  - 达尔马特
+  type_hint: term
+  hint_by:
+  - 引号内术语
+  segments:
+  - c22.s08.p07
+  lines:
+  - 197
+  sample_sentence: 具有相似的弧形前端，尽管“气流”轿车在美国不如标致402以及随后的其他空气动力学造型的汽车在欧洲那么流行。
+  mentions: 1
+  status: candidate
+  figures: []
+- name: 钢铁
+  name_en: ''
+  names_in_text:
+  - 钢铁
+  type_hint: term
+  hint_by:
+  - 引号内术语
+  segments:
+  - c22.s15.p03
+  lines:
+  - 372
+  sample_sentence: 1930年，查尔斯·佩尼奥加入“现代艺术联盟”，他在那里继续与成员之一的卡桑德拉保持合作。
+  mentions: 1
+  status: candidate
+  figures: []
+- name: 银匠让·皮福尔卡
+  name_en: Jean Puiforcat
+  names_in_text:
+  - 银匠让·皮福尔卡
+  - Jean Puiforcat
+  type_hint: person
+  hint_by:
+  - 中文名+括号英文名+生卒年1897—1945
+  segments:
+  - c22.s06.p03
+  lines:
+  - 129
+  sample_sentence: 现代主义风格的另一位实践者是银匠让·皮福尔卡（Jean Puiforcat, 1897—1945），他也是一位雕塑家，他将新的几何形态用于水罐、茶和咖啡具以及其
+  mentions: 1
+  status: candidate
+  figures: []
+- name: 阻碍
+  name_en: ''
+  names_in_text:
+  - 阻碍
+  type_hint: term
+  hint_by:
+  - 引号内术语
+  segments:
+  - c22.s04.p01
+  lines:
+  - 84
+  sample_sentence: 1917年11月，纪尧姆·阿波利奈尔做了一场名为“新精神和诗人”的讲座，其中他将“新精神”等同于古典主义的“好的感觉”。
+  mentions: 1
+  status: candidate
+  figures: []
+- name: 阿尔伯特·拉托
+  name_en: Armand-Albert Rateau
+  names_in_text:
+  - 阿尔伯特·拉托
+  - Armand-Albert Rateau
+  type_hint: person
+  hint_by:
+  - 中文名+括号英文名+生卒年1882—1938
+  segments:
+  - c22.s01.p18
+  lines:
+  - 70
+  sample_sentence: 设计师们无须为大批量制造创作原型，他们更可能如其客户所期待的那样充满想象力和极尽奢华。
+  mentions: 1
+  status: candidate
+  figures: []
+- name: 阿瑟利亚
+  name_en: ''
+  names_in_text:
+  - 阿瑟利亚
+  type_hint: term
+  hint_by:
+  - 引号内术语
+  segments:
+  - c22.s15.p09
+  lines:
+  - 384
+  sample_sentence: 1924年阿列克谢·布罗多维奇在一场艺术家舞会的海报竞赛中获胜，后来他又在1925年的装饰艺术博览会上赢得了纺织品、银器、瓷器和珠宝等设计的五枚奖章。
+  mentions: 1
+  status: candidate
+  figures: []
+- name: 雅克-埃米尔·鲁尔曼
+  name_en: ''
+  names_in_text:
+  - 雅克-埃米尔·鲁尔曼
+  type_hint: work
+  hint_by:
+  - 图版图22.04
+  segments: []
+  lines:
+  - 65
+  sample_sentence: 雅克-埃米尔·鲁尔曼，战车橱柜，1919 年。
+  mentions: 1
+  status: candidate
+  figures:
+  - 图22.04
+- name: 雪铁龙
+  name_en: ''
+  names_in_text:
+  - 雪铁龙
+  type_hint: term
+  hint_by:
+  - 引号内术语
+  segments:
+  - c22.s08.p11
+  lines:
+  - 205
+  sample_sentence: 三大主要汽车制造商中，雪铁龙比较接近亨利·福特的大批量制造模式。
+  mentions: 1
+  status: candidate
+  figures: []
+- name: 雪铁龙 5CV
+  name_en: ''
+  names_in_text:
+  - 雪铁龙 5CV
+  type_hint: work
+  hint_by:
+  - 图版图22.12
+  segments: []
+  lines:
+  - 211
+  sample_sentence: 雪铁龙 5CV，C 型，跑车，1924 年。
+  mentions: 1
+  status: candidate
+  figures:
+  - 图22.12
+- name: 霍恩
+  name_en: George Hoyningen-Heune
+  names_in_text:
+  - 霍恩
+  - George Hoyningen-Heune
+  type_hint: person
+  hint_by:
+  - 中文名+括号英文名+生卒年1900—1968
+  segments:
+  - c22.s13.p03
+  lines:
+  - 282
+  sample_sentence: '1925年后，摄影逐渐开始替代时装画，但《时尚》和其他杂志的时尚编辑还继续使用埃尔特（Erté, 1892—1990）、克里斯蒂安·贝拉尔（Christian '
+  mentions: 1
+  status: candidate
+  figures: []
+- name: 霍斯特
+  name_en: Horst P. Horst
+  names_in_text:
+  - 霍斯特
+  - Horst P. Horst
+  type_hint: person
+  hint_by:
+  - 中文名+括号英文名+生卒年1906—1999
+  segments:
+  - c22.s13.p03
+  lines:
+  - 282
+  sample_sentence: '1925年后，摄影逐渐开始替代时装画，但《时尚》和其他杂志的时尚编辑还继续使用埃尔特（Erté, 1892—1990）、克里斯蒂安·贝拉尔（Christian '
+  mentions: 1
+  status: candidate
+  figures: []
+- name: 首席设计师马塞尔·普尔图
+  name_en: Marcel Pourtout
+  names_in_text:
+  - 首席设计师马塞尔·普尔图
+  - Marcel Pourtout
+  type_hint: person
+  hint_by:
+  - 中文名+括号英文名+生卒年1894—1979
+  segments:
+  - c22.s08.p04
+  lines:
+  - 184
+  sample_sentence: 20世纪30年代初，标致公司通过推出更有活力的车身设计引导了法国汽车产业。
+  mentions: 1
+  status: candidate
+  figures: []
+- name: 马塞尔·布洛克航空公司
+  name_en: ''
+  names_in_text:
+  - 马塞尔·布洛克航空公司
+  type_hint: term
+  hint_by:
+  - 引号内术语
+  segments:
+  - c22.s08.p17
+  lines:
+  - 225
+  sample_sentence: 1928年建立法国航空部之后，马塞尔·布洛克回归飞机设计，聘用了几位年轻的工程师，并建立了一家新公司“马塞尔·布洛克航空公司”。
+  mentions: 1
+  status: candidate
+  figures: []
+- name: 马塞尔·普尔图
+  name_en: ''
+  names_in_text:
+  - 马塞尔·普尔图
+  type_hint: work
+  hint_by:
+  - 图版图22.11
+  segments: []
+  lines:
+  - 190
+  sample_sentence: 马塞尔·普尔图，标致“日食 401”，1934 年。版权信息：Peoge of Archives.
+  mentions: 1
+  status: candidate
+  figures:
+  - 图22.11
+- name: 马尔索
+  name_en: Pierre Fix-Masseau
+  names_in_text:
+  - 马尔索
+  - Pierre Fix-Masseau
+  type_hint: person
+  hint_by:
+  - 中文名+括号英文名+生卒年1869—1967
+  segments:
+  - c22.s08.p01
+  lines:
+  - 178
+  sample_sentence: 两次世界大战之间，法国少有的复杂设计项目之一是拉乌尔·多特里（Raoul Dautry, 1880—1951）在20世纪20年代后期为法国国家铁路所做的火车设计
+  mentions: 1
+  status: candidate
+  figures: []
+- name: 马恩
+  name_en: ''
+  names_in_text:
+  - 马恩
+  type_hint: term
+  hint_by:
+  - 引号内术语
+  segments:
+  - c22.s08.p08
+  lines:
+  - 199
+  sample_sentence: 1899年，在标致公司在巴黎展出第一款蒸汽动力交通工具10年后，路易斯·雷诺在巴黎车展上推出了他的两款新车。
+  mentions: 1
+  status: candidate
+  figures: []
+- name: 鲁尔曼
+  name_en: Ruhlmann
+  names_in_text:
+  - 鲁尔曼
+  - Ruhlmann
+  type_hint: person
+  hint_by:
+  - 中文名+括号英文名+生卒年1879—1933
+  segments:
+  - c22.s01.p15
+  lines:
+  - 57
+  sample_sentence: 鲁尔曼（Ruhlmann, 1879—1933）一般被认为是法国最伟大的装饰艺术风格的家具工艺家。
+  mentions: 1
+  status: candidate
+  figures: []
+- name: 鲸鱼盐
+  name_en: ''
+  names_in_text:
+  - 鲸鱼盐
+  type_hint: term
+  hint_by:
+  - 引号内术语
+  segments:
+  - c22.s14.p02
+  lines:
+  - 355
+  sample_sentence: 一些最著名的标志是人物或动物，它们与那时的产品密切关联。
+  mentions: 1
+  status: candidate
+  figures: []
+- name: 黄金时代
+  name_en: ''
+  names_in_text:
+  - 黄金时代
+  type_hint: term
+  hint_by:
+  - 词尾「时代」
+  segments:
+  - c22.s17.p02
+  lines:
+  - 396
+  sample_sentence: 装饰艺术风格的平面设计的一般性著作有史蒂文·海勒和路易斯·菲利的《装饰艺术字体：20世纪20、30年代的时尚字体和欧洲装饰》和琼·德莱的《装饰艺术风格海报和平面
+  mentions: 1
+  status: candidate
+  figures: []
+- name: 黎明宫
+  name_en: ''
+  names_in_text:
+  - 黎明宫
+  type_hint: term
+  hint_by:
+  - 引号内术语
+  segments:
+  - c22.s03.p02
+  lines:
+  - 78
+  sample_sentence: 20世纪20年代末期，凡·杜斯伯格作为色彩顾问和设计师在荷兰和德国设计了几个建筑项 目。
+  mentions: 1
+  status: candidate
+  figures: []
+- name: 黎明宫酒吧
+  name_en: ''
+  names_in_text:
+  - 黎明宫酒吧
+  type_hint: term
+  hint_by:
+  - 引号内术语
+  segments:
+  - c22.s03.p03
+  lines:
+  - 80
+  sample_sentence: 索菲·陶伯-阿尔普设计了点心店和茶室，以及私密的“黎明宫酒吧”，而汉斯·阿尔普用自由有机形风格装饰了地下室的美式酒吧和地下舞厅。
+  mentions: 1
+  status: candidate
+  figures: []

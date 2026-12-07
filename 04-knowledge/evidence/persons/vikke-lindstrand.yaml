@@ -1,0 +1,18 @@
+# 证据表 · vikke-lindstrand
+# 生成：scripts/build_evidence.py（evidence_id / source_id / source_span / original_quote 不要手改）
+# 手填：field =「<字段组>/<项目>」，claim_scope = 五级之一
+# 空 field 或空 claim_scope 视为未登记，check_evidence.py 报 E。
+schema_version: 1
+kind: evidence-table
+ku_id: persons/vikke-lindstrand.md
+ku_type: person
+doc_id: ch26-scandinavia
+independence_group: book_ch26-scandinavia
+evidence:
+- evidence_id: evd-vikke-lindstrand-001
+  field: 创作过程/重点
+  source_id: ch26-scandinavia
+  source_span: L34
+  original_quote: （Vicke Lindstrand, 1904—1983），他把更多的重点放在器皿的形状和玻璃材料的反射特性上，也如戈特和哈尔德最开始做的那样同样继续着切割技艺。
+  claim_scope: basic_fact
+  accessed_date: null

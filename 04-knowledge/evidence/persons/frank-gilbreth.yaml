@@ -1,0 +1,32 @@
+# 证据表 · frank-gilbreth
+# 生成：scripts/build_evidence.py（evidence_id / source_id / source_span / original_quote 不要手改）
+# 手填：field =「<字段组>/<项目>」，claim_scope = 五级之一
+# 空 field 或空 claim_scope 视为未登记，check_evidence.py 报 E。
+schema_version: 1
+kind: evidence-table
+ku_id: persons/frank-gilbreth.md
+ku_type: person
+doc_id: ch17-modern-design
+independence_group: book_ch17-modern-design
+evidence:
+- evidence_id: evd-frank-gilbreth-001
+  field: 题名/中文名
+  source_id: ch17-modern-design
+  source_span: L579
+  original_quote: 另外一位效率学专家，弗兰克·吉尔布雷斯（Frank Gilbreth, 1868—1924年），他将动作研究的重点放在动作本身（图17.25）。
+  claim_scope: basic_fact
+  accessed_date: null
+- evidence_id: evd-frank-gilbreth-002
+  field: 创作过程/方法
+  source_id: ch17-modern-design
+  source_span: L579
+  original_quote: 他和他的妻子莉莲（Lillian, 1878—1972年），一位心理学家，把工人的动作用延时拍摄拍下来，然后分解动作看看哪些动作是无用的。
+  claim_scope: basic_fact
+  accessed_date: null
+- evidence_id: evd-frank-gilbreth-003
+  field: 创作过程/出版
+  source_id: ch17-modern-design
+  source_span: L579
+  original_quote: 1911年，吉尔布雷斯和泰勒针对他们研究的方法出版了书籍，泰勒的著作《科学管理的原则》（The Principles of Scientific Management）是广泛推广高效的动作，泰勒声称科学管理的目的在于保证雇主和雇员成功的最大可能性。
+  claim_scope: basic_fact
+  accessed_date: null

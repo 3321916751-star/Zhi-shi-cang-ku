@@ -1,0 +1,32 @@
+# 证据表 · simonson-pavilion-design
+# 生成：scripts/build_evidence.py（evidence_id / source_id / source_span / original_quote 不要手改）
+# 手填：field =「<字段组>/<项目>」，claim_scope = 五级之一
+# 空 field 或空 claim_scope 视为未登记，check_evidence.py 报 E。
+schema_version: 1
+kind: evidence-table
+ku_id: persons/simonson-pavilion-design.md
+ku_type: person
+doc_id: ch32-middle-east
+independence_group: book_ch32-middle-east
+evidence:
+- evidence_id: evd-simonson-pavilion-design-001
+  field: 创作过程/西门森
+  source_id: ch32-middle-east
+  source_span: L542
+  original_quote: 纽约展览会的主要设计者是李·西门森（Lee Simonson），一位美国著名的舞台设计师，因绚丽夺目的灯光和富有表现力的舞台设计而闻名，由他设计的戏剧有埃尔默·赖斯（Elmer Rice）的《加算器》（The Adding Machine）等。
+  claim_scope: basic_fact
+  accessed_date: null
+- evidence_id: evd-simonson-pavilion-design-002
+  field: 创作过程/物品
+  source_id: ch32-middle-east
+  source_span: L542
+  original_quote: 展馆充满了各种各样具有象征意义的物品，包括从一所古代的犹太教会堂挖掘出来的大理石地基，以 及从罗马提图斯凯旋门的一座雕像得来的一个巨型犹太教灯台。
+  claim_scope: basic_fact
+  accessed_date: null
+- evidence_id: evd-simonson-pavilion-design-003
+  field: 创作过程/浮雕
+  source_id: ch32-middle-east
+  source_span: L542
+  original_quote: 三座巨型铜制压花浮雕雕像装饰在展馆入口，分别代表学者、劳动者和耕作者（图32.25）。
+  claim_scope: basic_fact
+  accessed_date: null

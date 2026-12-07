@@ -1,0 +1,39 @@
+# 证据表 · hangul-under-japanese-rule
+# 生成：scripts/build_evidence.py（evidence_id / source_id / source_span / original_quote 不要手改）
+# 手填：field =「<字段组>/<项目>」，claim_scope = 五级之一
+# 空 field 或空 claim_scope 视为未登记，check_evidence.py 报 E。
+schema_version: 1
+kind: evidence-table
+ku_id: events/hangul-under-japanese-rule.md
+ku_type: event
+doc_id: ch36-asia-japan
+independence_group: book_ch36-asia-japan
+evidence:
+- evidence_id: evd-hangul-under-japanese-rule-001
+  field: 创作过程/诞生
+  source_id: ch36-asia-japan
+  source_span: L537
+  original_quote: 用于韩语书写的韩语字符诞生于15世纪（见第7章）。
+  claim_scope: basic_fact
+  accessed_date: null
+- evidence_id: evd-hangul-under-japanese-rule-002
+  field: 创作过程/公文
+  source_id: ch36-asia-japan
+  source_span: L537
+  original_quote: 受到韩国民族主义的影响及西方传教者的推动，韩语字符于1894年首次运用于韩国公文中，并出现在次年的韩国小学课本中。
+  claim_scope: basic_fact
+  accessed_date: null
+- evidence_id: evd-hangul-under-japanese-rule-003
+  field: 创作过程/混合
+  source_id: ch36-asia-japan
+  source_span: L537
+  original_quote: 1910年日本侵占韩国后，日语成为了韩国的官方语言，但是韩语字符在韩国人所创办的学校中仍然被教授，尽管大部分情况下，韩国人书写使用的字体都是汉字与韩语字符的混合体。
+  claim_scope: basic_fact
+  accessed_date: null
+- evidence_id: evd-hangul-under-japanese-rule-004
+  field: 创作过程/禁止
+  source_id: ch36-asia-japan
+  source_span: L537
+  original_quote: 日本政府自1938年以后，开始禁止韩国人在学校教授韩语。
+  claim_scope: basic_fact
+  accessed_date: null

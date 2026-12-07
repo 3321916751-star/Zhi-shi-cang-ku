@@ -1,0 +1,39 @@
+# 证据表 · bent-wood-technique
+# 生成：scripts/build_evidence.py（evidence_id / source_id / source_span / original_quote 不要手改）
+# 手填：field =「<字段组>/<项目>」，claim_scope = 五级之一
+# 空 field 或空 claim_scope 视为未登记，check_evidence.py 报 E。
+schema_version: 1
+kind: evidence-table
+ku_id: terms/bent-wood-technique.md
+ku_type: term
+doc_id: ch26-scandinavia
+independence_group: book_ch26-scandinavia
+evidence:
+- evidence_id: evd-bent-wood-technique-001
+  field: 基本信息/性质
+  source_id: ch26-scandinavia
+  source_span: L286
+  original_quote: 阿尔瓦与奥托·柯霍勒合作为拜米欧疗养院制作了几把使用弯曲桦木和模压胶合板的椅子。
+  claim_scope: basic_fact
+  accessed_date: null
+- evidence_id: evd-bent-wood-technique-002
+  field: 创作过程/原理
+  source_id: ch26-scandinavia
+  source_span: L288
+  original_quote: 这种技术被称作“弯曲的膝盖”，它能使常规僵硬的木材转变成灵活具有弹性的有机形式。
+  claim_scope: basic_fact
+  accessed_date: null
+- evidence_id: evd-bent-wood-technique-003
+  field: 创作过程/工序
+  source_id: ch26-scandinavia
+  source_span: L288
+  original_quote: 为了使木材更具灵活性，工人在橡树实心的一端锯槽，然后将薄木条粘在槽中，并将木材弯曲到一个合适的角度。
+  claim_scope: basic_fact
+  accessed_date: null
+- evidence_id: evd-bent-wood-technique-004
+  field: 评价与研究/定位
+  source_id: ch26-scandinavia
+  source_span: L288
+  original_quote: 他们开发的用于将桦木或其他木材弯曲成曲面形状的技术可能是他们对家具设计最重要的贡献。
+  claim_scope: basic_fact
+  accessed_date: null

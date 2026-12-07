@@ -1,0 +1,32 @@
+# 证据表 · wright-taliesin-centers
+# 生成：scripts/build_evidence.py（evidence_id / source_id / source_span / original_quote 不要手改）
+# 手填：field =「<字段组>/<项目>」，claim_scope = 五级之一
+# 空 field 或空 claim_scope 视为未登记，check_evidence.py 报 E。
+schema_version: 1
+kind: evidence-table
+ku_id: persons/wright-taliesin-centers.md
+ku_type: person
+doc_id: ch28-united-states
+independence_group: book_ch28-united-states
+evidence:
+- evidence_id: evd-wright-taliesin-centers-001
+  field: 创作过程/机器
+  source_id: ch28-united-states
+  source_span: L723
+  original_quote: 赖特高度赞扬1901年在意义深远的赫尔大厦讲演厅建设中使用的机器，他设想他的中心的学生应该学习最新的技术，应该学会使用最现代的机器。
+  claim_scope: basic_fact
+  accessed_date: null
+- evidence_id: evd-wright-taliesin-centers-002
+  field: 创作过程/劳作
+  source_id: ch28-united-states
+  source_span: L723
+  original_quote: 赖特另一个方面的观点是学生每天要花几个小时劳作，并且通过销售他们设计的东西可以为中心带来收入。
+  claim_scope: basic_fact
+  accessed_date: null
+- evidence_id: evd-wright-taliesin-centers-003
+  field: 创作过程/塔利埃森
+  source_id: ch28-united-states
+  source_span: L723
+  original_quote: 赖特在威斯康辛的家和工作室由 于靠近塔利埃森，所以被称为“塔利埃森团”，然而这个学院侧重建筑而不是设计，并且学生主要协助赖特的设计实践，而不是做自己的设计。
+  claim_scope: basic_fact
+  accessed_date: null

@@ -1,0 +1,39 @@
+# 证据表 · eastlake-household-taste
+# 生成：scripts/build_evidence.py（evidence_id / source_id / source_span / original_quote 不要手改）
+# 手填：field =「<字段组>/<项目>」，claim_scope = 五级之一
+# 空 field 或空 claim_scope 视为未登记，check_evidence.py 报 E。
+schema_version: 1
+kind: evidence-table
+ku_id: publications/eastlake-household-taste.md
+ku_type: publication
+doc_id: ch13-united-states
+independence_group: book_ch13-united-states
+evidence:
+- evidence_id: evd-eastlake-household-taste-001
+  field: 题名/中文名
+  source_id: ch13-united-states
+  source_span: L200
+  original_quote: 查尔斯·伊斯特莱克（Charles Eastlake）的《家居品位点津》(Household Taste)一书就是早期的求新求变的呼吁，该书 于1872年在美国首次出版，五年之后在英国再版。
+  claim_scope: basic_fact
+  accessed_date: null
+- evidence_id: evd-eastlake-household-taste-002
+  field: 创作过程/主张
+  source_id: ch13-united-states
+  source_span: L200
+  original_quote: 伊斯特莱克是英国设计改革运动中的翘楚，他追随拉斯金，呼吁材料的真实，鼓吹家具设计的简洁与功能性。
+  claim_scope: basic_fact
+  accessed_date: null
+- evidence_id: evd-eastlake-household-taste-003
+  field: 创作过程/传播
+  source_id: ch13-united-states
+  source_span: L200
+  original_quote: 在百年博览会中展出了大量的受到伊斯特莱克启示的家具件套，英国的、美国的都有，而这些家具开阔了公众的眼界，让他们看到了新的选项。
+  claim_scope: basic_fact
+  accessed_date: null
+- evidence_id: evd-eastlake-household-taste-004
+  field: 创作过程/市场
+  source_id: ch13-united-states
+  source_span: L200
+  original_quote: 玛丽·珍·史密斯·麦迪根（Mary Jean Smith Madigan）看到，受到伊斯特莱克影响的家具有四种市场：一是家具公司和高级装饰公司所订购的家具个件；二是由直销商销售的小批量生产的价格适中的款式；三是在批发市场进行销售的工厂生产的家具；四是卖给劳工阶层的廉价家具。
+  claim_scope: source_claim
+  accessed_date: null

@@ -1,0 +1,46 @@
+# 证据表 · mukei-members-craft
+# 生成：scripts/build_evidence.py（evidence_id / source_id / source_span / original_quote 不要手改）
+# 手填：field =「<字段组>/<项目>」，claim_scope = 五级之一
+# 空 field 或空 claim_scope 视为未登记，check_evidence.py 报 E。
+schema_version: 1
+kind: evidence-table
+ku_id: persons/mukei-members-craft.md
+ku_type: person
+doc_id: ch36-asia-japan
+independence_group: book_ch36-asia-japan
+evidence:
+- evidence_id: evd-mukei-members-craft-001
+  field: 创作过程/成员
+  source_id: ch36-asia-japan
+  source_span: L35
+  original_quote: 虽然该团体主要由金属工艺师组成，但也包含其他工艺师。
+  claim_scope: basic_fact
+  accessed_date: null
+- evidence_id: evd-mukei-members-craft-002
+  field: 创作过程/融合
+  source_id: ch36-asia-japan
+  source_span: L35
+  original_quote: 无相的工艺师们创作的特点是现代风格与形态的结合，起源于西方，并结合了日本的工艺技术。
+  claim_scope: basic_fact
+  accessed_date: null
+- evidence_id: evd-mukei-members-craft-003
+  field: 创作过程/山崎
+  source_id: ch36-asia-japan
+  source_span: L35
+  original_quote: 他坚持设计新形式和主题式的装饰图案，在1929年的一篇文章中，他批判了那些只学会了欧洲表面细节的工艺师。
+  claim_scope: basic_fact
+  accessed_date: null
+- evidence_id: evd-mukei-members-craft-004
+  field: 创作过程/花瓶
+  source_id: ch36-asia-japan
+  source_span: L35
+  original_quote: 山崎的整体设计观念在高村丰周的金属花瓶的设计中很明显地得到体现，该作品被艺术家们称为“插花建筑”。
+  claim_scope: basic_fact
+  accessed_date: null
+- evidence_id: evd-mukei-members-craft-005
+  field: 创作过程/解散
+  source_id: ch36-asia-japan
+  source_span: L35
+  original_quote: 不像欧洲先锋派的一些艺术家们，无相设计师们的目标非常多变，到了1933年，由于没有稳固的方案，设计成员们逐渐解散了。
+  claim_scope: basic_fact
+  accessed_date: null

@@ -1,0 +1,46 @@
+# 证据表 · ruhlmann
+# 生成：scripts/build_evidence.py（evidence_id / source_id / source_span / original_quote 不要手改）
+# 手填：field =「<字段组>/<项目>」，claim_scope = 五级之一
+# 空 field 或空 claim_scope 视为未登记，check_evidence.py 报 E。
+schema_version: 1
+kind: evidence-table
+ku_id: persons/ruhlmann.md
+ku_type: person
+doc_id: ch22-france
+independence_group: book_ch22-france
+evidence:
+- evidence_id: evd-ruhlmann-001
+  field: 基本信息/身份
+  source_id: ch22-france
+  source_span: L57
+  original_quote: 鲁尔曼（Ruhlmann, 1879—1933）一般被认为是法国最伟大的装饰艺术风格的家具工艺家。
+  claim_scope: basic_fact
+  accessed_date: null
+- evidence_id: evd-ruhlmann-002
+  field: 创作过程/风格
+  source_id: ch22-france
+  source_span: L57
+  original_quote: 他比其他任何人都坚持18世纪古典主义风格，其作品以优雅的造型而广为人知，这些家具的体量精心地平衡在纤细的锥形腿上。
+  claim_scope: basic_fact
+  accessed_date: null
+- evidence_id: evd-ruhlmann-003
+  field: 创作过程/作品
+  source_id: ch22-france
+  source_span: L57
+  original_quote: 这两者都在1919年他在“秋季沙龙”展出的餐具柜上体现出来（图22.04）。
+  claim_scope: basic_fact
+  accessed_date: null
+- evidence_id: evd-ruhlmann-004
+  field: 创作过程/公司
+  source_id: ch22-france
+  source_span: L57
+  original_quote: 鲁尔曼一战前曾短暂创办的“鲁尔曼和罗兰机构”成为法国最负盛名的装饰公司，尽管它从未盈利，并且只是家族生意。
+  claim_scope: basic_fact
+  accessed_date: null
+- evidence_id: evd-ruhlmann-005
+  field: 创作过程/材料
+  source_id: ch22-france
+  source_span: L57
+  original_quote: 鲁尔曼喜欢有异国情调的木材和豪华的材料，他公开声明他喜欢为有钱人设计，因为他们有非凡的品位并且能够承担费用。
+  claim_scope: basic_fact
+  accessed_date: null

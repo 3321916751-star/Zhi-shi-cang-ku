@@ -1,0 +1,32 @@
+# 证据表 · waring-gillow
+# 生成：scripts/build_evidence.py（evidence_id / source_id / source_span / original_quote 不要手改）
+# 手填：field =「<字段组>/<项目>」，claim_scope = 五级之一
+# 空 field 或空 claim_scope 视为未登记，check_evidence.py 报 E。
+schema_version: 1
+kind: evidence-table
+ku_id: institutions/waring-gillow.md
+ku_type: institution
+doc_id: ch23-britain
+independence_group: book_ch23-britain
+evidence:
+- evidence_id: evd-waring-gillow-001
+  field: 基本信息/客户
+  source_id: ch23-britain
+  source_span: L88
+  original_quote: 华林&吉洛公司是伦敦的一家家具制造商，这家制造商专为轮船、酒店、使馆和私人供应较为昂贵的家具。
+  claim_scope: basic_fact
+  accessed_date: null
+- evidence_id: evd-waring-gillow-002
+  field: 创作过程/工作室
+  source_id: ch23-britain
+  source_span: L88
+  original_quote: 同一年，一位名叫塞吉·希玛耶夫（Serge Chermayeff, 1900—1996）的俄国人加入这家公司，成为其新成立的现代艺术工作室的负责人，塞吉·希玛耶夫还是一个小男孩时就来到英格兰，之前他一直在英国的一家装饰 公司工作。
+  claim_scope: basic_fact
+  accessed_date: null
+- evidence_id: evd-waring-gillow-003
+  field: 创作过程/展览
+  source_id: ch23-britain
+  source_span: L88
+  original_quote: 华林&吉洛公司在伦敦展厅有68间展位，这次展览拓展了英国公众的视野，广泛地介绍了法国现代风格。
+  claim_scope: basic_fact
+  accessed_date: null

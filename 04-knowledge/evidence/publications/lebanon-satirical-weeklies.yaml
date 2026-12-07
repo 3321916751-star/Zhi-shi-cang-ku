@@ -1,0 +1,39 @@
+# 证据表 · lebanon-satirical-weeklies
+# 生成：scripts/build_evidence.py（evidence_id / source_id / source_span / original_quote 不要手改）
+# 手填：field =「<字段组>/<项目>」，claim_scope = 五级之一
+# 空 field 或空 claim_scope 视为未登记，check_evidence.py 报 E。
+schema_version: 1
+kind: evidence-table
+ku_id: publications/lebanon-satirical-weeklies.md
+ku_type: publication
+doc_id: ch32-middle-east
+independence_group: book_ch32-middle-east
+evidence:
+- evidence_id: evd-lebanon-satirical-weeklies-001
+  field: 创作过程/周刊
+  source_id: ch32-middle-east
+  source_span: L913
+  original_quote: 和埃及一样，黎巴嫩有自己的讽刺类周刊，包括《黄蜂》（al-Dabbur，诗人Yusuf Mukarzal创建于1923年）、《猎人》（al-Sayyad，创建于1943年，同年黎巴嫩独立）。
+  claim_scope: basic_fact
+  accessed_date: null
+- evidence_id: evd-lebanon-satirical-weeklies-002
+  field: 创作过程/黄蜂
+  source_id: ch32-middle-east
+  source_span: L913
+  original_quote: 《黄蜂》（al-Dabbur）雇佣了自由艺术家绘制封面，制作漫画（图32.42），主要是针对男性读者，有时候会开一些损害女性利益的玩笑，大体上维持着一种重男轻女的态度。
+  claim_scope: basic_fact
+  accessed_date: null
+- evidence_id: evd-lebanon-satirical-weeklies-003
+  field: 创作过程/批判
+  source_id: ch32-middle-east
+  source_span: L913
+  original_quote: 该杂志封面是图形报头，用粗体字书写杂志名称，并画了一个长着翅膀的女性，她的双手放在下巴下面，好像是一名神秘的女祭司。
+  claim_scope: basic_fact
+  accessed_date: null
+- evidence_id: evd-lebanon-satirical-weeklies-004
+  field: 创作过程/嘲笑
+  source_id: ch32-middle-east
+  source_span: L913
+  original_quote: 《批判》（al-Naqid）与贝鲁特的同类杂志《黄蜂》（al-Dabbur）一样，也发布了一些取笑女性的漫画，根据不同的人物原型来表现女性，如盛气凌人的妻子形象。
+  claim_scope: basic_fact
+  accessed_date: null

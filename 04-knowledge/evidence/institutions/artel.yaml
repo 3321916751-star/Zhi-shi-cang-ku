@@ -1,0 +1,39 @@
+# 证据表 · artel
+# 生成：scripts/build_evidence.py（evidence_id / source_id / source_span / original_quote 不要手改）
+# 手填：field =「<字段组>/<项目>」，claim_scope = 五级之一
+# 空 field 或空 claim_scope 视为未登记，check_evidence.py 报 E。
+schema_version: 1
+kind: evidence-table
+ku_id: institutions/artel.md
+ku_type: institution
+doc_id: ch25-central-eastern-europe
+independence_group: book_ch25-central-eastern-europe
+evidence:
+- evidence_id: evd-artel-001
+  field: 基本信息/成立
+  source_id: ch25-central-eastern-europe
+  source_span: L25
+  original_quote: 科特拉对历史主义的拒绝也可以体现在一个名叫艾泰尔（Artël）的艺术家合作团体的作品中，这个团体由一群年轻的画家、应用艺术家和建筑师于1908年成立。
+  claim_scope: basic_fact
+  accessed_date: null
+- evidence_id: evd-artel-002
+  field: 创作过程/信条
+  source_id: ch25-central-eastern-europe
+  source_span: L27
+  original_quote: 该团体的信条令人想起其可能的模仿对象维也纳工作坊（the Vienna Workshops）——提升手工艺水平，生产形式优美、质地优良的有用之物。
+  claim_scope: basic_fact
+  accessed_date: null
+- evidence_id: evd-artel-003
+  field: 创作过程/展览
+  source_id: ch25-central-eastern-europe
+  source_span: L27
+  original_quote: 他们展示的舞台扩大到1914年科隆制造联盟展、1923年意大利蒙扎装饰艺术展，最后到1925年巴黎国际艺术装饰博览会。
+  claim_scope: basic_fact
+  accessed_date: null
+- evidence_id: evd-artel-004
+  field: 评价与研究/定位
+  source_id: ch25-central-eastern-europe
+  source_span: L51
+  original_quote: 艾泰尔于1934年破产，并于次年解散。
+  claim_scope: basic_fact
+  accessed_date: null

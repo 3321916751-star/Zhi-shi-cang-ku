@@ -1,0 +1,32 @@
+# 证据表 · tokyo-higher-art-technical-school
+# 生成：scripts/build_evidence.py（evidence_id / source_id / source_span / original_quote 不要手改）
+# 手填：field =「<字段组>/<项目>」，claim_scope = 五级之一
+# 空 field 或空 claim_scope 视为未登记，check_evidence.py 报 E。
+schema_version: 1
+kind: evidence-table
+ku_id: institutions/tokyo-higher-art-technical-school.md
+ku_type: institution
+doc_id: ch36-asia-japan
+independence_group: book_ch36-asia-japan
+evidence:
+- evidence_id: evd-tokyo-higher-art-technical-school-001
+  field: 创作过程/来源
+  source_id: ch36-asia-japan
+  source_span: L53
+  original_quote: 相比于工业艺术研究所的地理位置，它的设计师则主要来源于东京学校，大部分就读于东京高等艺术与技术大学。
+  claim_scope: basic_fact
+  accessed_date: null
+- evidence_id: evd-tokyo-higher-art-technical-school-002
+  field: 创作过程/成立
+  source_id: ch36-asia-japan
+  source_span: L53
+  original_quote: 该学校成立于1922年，由政府出资赞助。
+  claim_scope: basic_fact
+  accessed_date: null
+- evidence_id: evd-tokyo-higher-art-technical-school-003
+  field: 创作过程/人才
+  source_id: ch36-asia-japan
+  source_span: L53
+  original_quote: 在第二次世界大战后，它曾培育出了丰口克平（Katsuhei, 1905—1991）、剑持勇（1912—1971）、渡边力（1911—2013）、小杉二郎（1915—1981）、小池朝雄（1913—1992）和芳武茂介（1909—1993）等声名赫赫的设计师和设计教育家。
+  claim_scope: basic_fact
+  accessed_date: null

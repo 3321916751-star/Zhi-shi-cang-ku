@@ -1,0 +1,32 @@
+# 证据表 · caravel
+# 生成：scripts/build_evidence.py（evidence_id / source_id / source_span / original_quote 不要手改）
+# 手填：field =「<字段组>/<项目>」，claim_scope = 五级之一
+# 空 field 或空 claim_scope 视为未登记，check_evidence.py 报 E。
+schema_version: 1
+kind: evidence-table
+ku_id: works/caravel.md
+ku_type: work
+doc_id: ch06-renaissance-ottoman
+independence_group: book_ch06-renaissance-ottoman
+evidence:
+- evidence_id: evd-caravel-001
+  field: 评价与研究/历史作用
+  source_id: ch06-renaissance-ottoman
+  source_span: L98
+  original_quote: 15 到 17 世纪期间，葡萄牙崛起成为世界上航海大国的主要原因之一是他们设计出了一种轻型帆船“卡拉维尔”（caravel），这是葡萄牙王子以及航海家亨利（Henry）用来探索非洲海岸的原创发明（图 6.03）。
+  claim_scope: source_claim
+  accessed_date: null
+- evidence_id: evd-caravel-002
+  field: 创作过程/形制
+  source_id: ch06-renaissance-ottoman
+  source_span: L98
+  original_quote: 卡拉维尔轻帆船是一种阔体船只，配有两到三根桅杆，采用了三角形船帆。
+  claim_scope: basic_fact
+  accessed_date: null
+- evidence_id: evd-caravel-003
+  field: 创作过程/性能
+  source_id: ch06-renaissance-ottoman
+  source_span: L98
+  original_quote: 它可以高速航行，葡萄牙人在探索非洲海岸时使用得非常频繁。
+  claim_scope: basic_fact
+  accessed_date: null

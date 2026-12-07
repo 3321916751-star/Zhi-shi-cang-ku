@@ -1,0 +1,32 @@
+# 证据表 · blok-group
+# 生成：scripts/build_evidence.py（evidence_id / source_id / source_span / original_quote 不要手改）
+# 手填：field =「<字段组>/<项目>」，claim_scope = 五级之一
+# 空 field 或空 claim_scope 视为未登记，check_evidence.py 报 E。
+schema_version: 1
+kind: evidence-table
+ku_id: institutions/blok-group.md
+ku_type: institution
+doc_id: ch25-central-eastern-europe
+independence_group: book_ch25-central-eastern-europe
+evidence:
+- evidence_id: evd-blok-group-001
+  field: 基本信息/成立
+  source_id: ch25-central-eastern-europe
+  source_span: L338
+  original_quote: 1923年，在拉脱维亚维尔纽斯举行的新艺术展览上，出现了一组波兰艺术家的作品，第二年他们在华沙组建了一个协会，并推出一本名叫《方块》（Blok）的杂志，以在波兰推广建构主义。
+  claim_scope: basic_fact
+  accessed_date: null
+- evidence_id: evd-blok-group-002
+  field: 创作过程/成员
+  source_id: ch25-central-eastern-europe
+  source_span: L338
+  original_quote: 展览的两个联合组织者之一瓦德斯拉夫·歇米斯基（Władysław Strzemiński, 1893—1952），在俄罗斯出生，并在那里学习工程和艺术。
+  claim_scope: basic_fact
+  accessed_date: null
+- evidence_id: evd-blok-group-003
+  field: 创作过程/杂志
+  source_id: ch25-central-eastern-europe
+  source_span: L349
+  original_quote: 厚重的黑色着墨将文本分区，与图片交替出现（图25.12）。
+  claim_scope: basic_fact
+  accessed_date: null

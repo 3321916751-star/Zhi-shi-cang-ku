@@ -1,0 +1,46 @@
+# 证据表 · paris-cigarette-poster
+# 生成：scripts/build_evidence.py（evidence_id / source_id / source_span / original_quote 不要手改）
+# 手填：field =「<字段组>/<项目>」，claim_scope = 五级之一
+# 空 field 或空 claim_scope 视为未登记，check_evidence.py 报 E。
+schema_version: 1
+kind: evidence-table
+ku_id: works/paris-cigarette-poster.md
+ku_type: work
+doc_id: ch15-other-industrialization
+independence_group: book_ch15-other-industrialization
+evidence:
+- evidence_id: evd-paris-cigarette-poster-001
+  field: 题名/中文名
+  source_id: ch15-other-industrialization
+  source_span: L252
+  original_quote: 在整个19世纪，拉美商业艺术家主要汲取的是欧洲艺术中的传统趣味，但在阿根廷首都布宜诺斯艾利斯，却是新艺术运动产生了一种特殊的影响。
+  claim_scope: basic_fact
+  accessed_date: null
+- evidence_id: evd-paris-cigarette-poster-002
+  field: 创作过程/大赛
+  source_id: ch15-other-industrialization
+  source_span: L254
+  original_quote: 1900年，一场为宣传品牌为“巴黎”的阿根廷香烟的全国海报设计大赛成功举办之后，一位名叫曼努埃尔·马格瑞特（Manuel Malagrida, 1864—1946年）的西班牙移民组织了国际大赛，该比赛一共产生了500种招贴设计。
+  claim_scope: basic_fact
+  accessed_date: null
+- evidence_id: evd-paris-cigarette-poster-003
+  field: 创作过程/奖金
+  source_id: ch15-other-industrialization
+  source_span: L254
+  original_quote: 一二三等奖归于欧洲设计师名下，包括意大利的莱奥波尔多·麦提尔科维奇（Leopoldo Metlicovitz）和西班牙的雷蒙德·卡萨斯（Raymond Casas），但第四名却是阿根廷人佩奥·科利瓦迪诺（Pio Collivadino, 1869—1945年），这是一位生在80年代的现代主义画家，他拒绝写实风格的学院派绘画。
+  claim_scope: basic_fact
+  accessed_date: null
+- evidence_id: evd-paris-cigarette-poster-004
+  field: 创作过程/图像
+  source_id: ch15-other-industrialization
+  source_span: L254
+  original_quote: 科利瓦迪诺的招贴表现了一群中产阶级人士津津有味地吸着香烟的场面。
+  claim_scope: basic_fact
+  accessed_date: null
+- evidence_id: evd-paris-cigarette-poster-005
+  field: 创作过程/字体
+  source_id: ch15-other-industrialization
+  source_span: L254
+  original_quote: 这种字体是受到了赫克多·吉玛德（Hector Guimard）为巴黎地铁站设计的别致字体的启示。
+  claim_scope: basic_fact
+  accessed_date: null

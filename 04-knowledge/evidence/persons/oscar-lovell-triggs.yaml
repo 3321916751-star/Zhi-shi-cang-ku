@@ -1,0 +1,46 @@
+# 证据表 · oscar-lovell-triggs
+# 生成：scripts/build_evidence.py（evidence_id / source_id / source_span / original_quote 不要手改）
+# 手填：field =「<字段组>/<项目>」，claim_scope = 五级之一
+# 空 field 或空 claim_scope 视为未登记，check_evidence.py 报 E。
+schema_version: 1
+kind: evidence-table
+ku_id: persons/oscar-lovell-triggs.md
+ku_type: person
+doc_id: ch13-united-states
+independence_group: book_ch13-united-states
+evidence:
+- evidence_id: evd-oscar-lovell-triggs-001
+  field: 题名/中文名
+  source_id: ch13-united-states
+  source_span: L252
+  original_quote: 基于这种理论，奥斯卡·洛弗尔·特里格斯（Oscar Lovell Triggs, 1865—1930年）提出了一个激进的建议：创建一种“新工业制度”。
+  claim_scope: basic_fact
+  accessed_date: null
+- evidence_id: evd-oscar-lovell-triggs-002
+  field: 创作过程/新工业制度
+  source_id: ch13-united-states
+  source_span: L252
+  original_quote: 特里格斯将工艺美术运动视作“跃出工厂阶段”的一条道路，从而去创造一种生产流程，它可以提升手工艺者的工作体验，为消费者提供美的产品。
+  claim_scope: source_claim
+  accessed_date: null
+- evidence_id: evd-oscar-lovell-triggs-003
+  field: 创作过程/工业艺术联盟
+  source_id: ch13-united-states
+  source_span: L252
+  original_quote: 为了这个目的，他在1899年创建了工业艺术联盟。
+  claim_scope: basic_fact
+  accessed_date: null
+- evidence_id: evd-oscar-lovell-triggs-004
+  field: 创作过程/著作
+  source_id: ch13-united-states
+  source_span: L252
+  original_quote: 1902年，特里格斯出版了一本著作，名为《工艺美术运动的篇章》（Chapters in the History of the Arts and Crafts Movement）。
+  claim_scope: basic_fact
+  accessed_date: null
+- evidence_id: evd-oscar-lovell-triggs-005
+  field: 创作过程/人民工业学院
+  source_id: ch13-united-states
+  source_span: L252
+  original_quote: 工业艺术联盟一直维持到1904年，那一年，特里格斯开始筹建一所社会主义大学，即人民工业学院，其纲领是将艺术与科学的课程同实践经验结合在一起。
+  claim_scope: basic_fact
+  accessed_date: null

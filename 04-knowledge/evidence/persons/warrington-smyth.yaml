@@ -1,0 +1,18 @@
+# 证据表 · warrington-smyth
+# 生成：scripts/build_evidence.py（evidence_id / source_id / source_span / original_quote 不要手改）
+# 手填：field =「<字段组>/<项目>」，claim_scope = 五级之一
+# 空 field 或空 claim_scope 视为未登记，check_evidence.py 报 E。
+schema_version: 1
+kind: evidence-table
+ku_id: persons/warrington-smyth.md
+ku_type: person
+doc_id: ch05-asia-africa-americas
+independence_group: book_ch05-asia-africa-americas
+evidence:
+- evidence_id: evd-warrington-smyth-001
+  field: 评价与研究/判断
+  source_id: ch05-asia-africa-americas
+  source_span: L37
+  original_quote: 历史学家H.沃灵顿·史密斯（H.Warrington Smyth）认为，中式帆船是一种高效的设计，特别适合航行于狂风暴雨的海区。
+  claim_scope: interpretive_claim
+  accessed_date: null

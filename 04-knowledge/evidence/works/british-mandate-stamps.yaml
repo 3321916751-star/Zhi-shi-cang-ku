@@ -1,0 +1,39 @@
+# 证据表 · british-mandate-stamps
+# 生成：scripts/build_evidence.py（evidence_id / source_id / source_span / original_quote 不要手改）
+# 手填：field =「<字段组>/<项目>」，claim_scope = 五级之一
+# 空 field 或空 claim_scope 视为未登记，check_evidence.py 报 E。
+schema_version: 1
+kind: evidence-table
+ku_id: works/british-mandate-stamps.md
+ku_type: work
+doc_id: ch32-middle-east
+independence_group: book_ch32-middle-east
+evidence:
+- evidence_id: evd-british-mandate-stamps-001
+  field: 创作过程/委托
+  source_id: ch32-middle-east
+  source_span: L405
+  original_quote: 英国试图通过多种渠道保持公平公正的形象，如20世纪20年代委托发行的邮票。
+  claim_scope: basic_fact
+  accessed_date: null
+- evidence_id: evd-british-mandate-stamps-002
+  field: 创作过程/竞赛
+  source_id: ch32-middle-east
+  source_span: L405
+  original_quote: 邮票方案通过设计竞赛确定，大多数参与者是英国艺术家。
+  claim_scope: basic_fact
+  accessed_date: null
+- evidence_id: evd-british-mandate-stamps-003
+  field: 创作过程/发行
+  source_id: ch32-middle-east
+  source_span: L405
+  original_quote: 一组四幅邮票在1927年发行，使用了英语、阿拉伯语和希伯来语三种语言，描绘着诸如拉结墓、圆顶清真寺和城堡（the Citadel）（图32.21）等地点。
+  claim_scope: basic_fact
+  accessed_date: null
+- evidence_id: evd-british-mandate-stamps-004
+  field: 创作过程/意图
+  source_id: ch32-middle-east
+  source_span: L405
+  original_quote: 这些都意在传达一种可能性，即不同族群共居在巴勒斯坦，以及共享公共图像系统。
+  claim_scope: basic_fact
+  accessed_date: null

@@ -1,0 +1,39 @@
+# 证据表 · heavy-plough
+# 生成：scripts/build_evidence.py（evidence_id / source_id / source_span / original_quote 不要手改）
+# 手填：field =「<字段组>/<项目>」，claim_scope = 五级之一
+# 空 field 或空 claim_scope 视为未登记，check_evidence.py 报 E。
+schema_version: 1
+kind: evidence-table
+ku_id: works/heavy-plough.md
+ku_type: work
+doc_id: ch04-medieval-islamic
+independence_group: book_ch04-medieval-islamic
+evidence:
+- evidence_id: evd-heavy-plough-001
+  field: 基本信息/类别
+  source_id: ch04-medieval-islamic
+  source_span: L26
+  original_quote: 农民充分利用了新型农具，特别是重轮犁。
+  claim_scope: source_claim
+  accessed_date: null
+- evidence_id: evd-heavy-plough-002
+  field: 基本信息/适用土壤
+  source_id: ch04-medieval-islamic
+  source_span: L26
+  original_quote: 它与地中海的轻型农具不同，能够开垦欧洲厚实的土壤。
+  claim_scope: source_claim
+  accessed_date: null
+- evidence_id: evd-heavy-plough-003
+  field: 创作过程/牵引
+  source_id: ch04-medieval-islamic
+  source_span: L26
+  original_quote: 新型犁具仍需畜力拉动，它们最初由八头公牛拖动，后来因马匹更为强壮且速度更快而成为更理想的选择。
+  claim_scope: basic_fact
+  accessed_date: null
+- evidence_id: evd-heavy-plough-004
+  field: 基本信息/刃部
+  source_id: ch04-medieval-islamic
+  source_span: L34
+  original_quote: 重型轮铧犁的铁制刀刃取代了地中海耕犁的木齿。
+  claim_scope: basic_fact
+  accessed_date: null

@@ -1,0 +1,25 @@
+# 证据表 · brazil-industrial-interest
+# 生成：scripts/build_evidence.py（evidence_id / source_id / source_span / original_quote 不要手改）
+# 手填：field =「<字段组>/<项目>」，claim_scope = 五级之一
+# 空 field 或空 claim_scope 视为未登记，check_evidence.py 报 E。
+schema_version: 1
+kind: evidence-table
+ku_id: terms/brazil-industrial-interest.md
+ku_type: term
+doc_id: ch29-latin-america-caribbean
+independence_group: book_ch29-latin-america-caribbean
+evidence:
+- evidence_id: evd-brazil-industrial-interest-001
+  field: 创作过程/增长
+  source_id: ch29-latin-america-caribbean
+  source_span: L447
+  original_quote: 尽管农业出口在巴西经济中占优势地位，但对工业的兴趣也在日渐增长。
+  claim_scope: basic_fact
+  accessed_date: null
+- evidence_id: evd-brazil-industrial-interest-002
+  field: 创作过程/转变
+  source_id: ch29-latin-america-caribbean
+  source_span: L447
+  original_quote: 只是此前难得有动机来强调这一点，但在一战后，不争的事实是外国进口量下降，国内产品需求变得更强烈了。
+  claim_scope: basic_fact
+  accessed_date: null

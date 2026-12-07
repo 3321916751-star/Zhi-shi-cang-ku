@@ -1,0 +1,18 @@
+# 证据表 · leica-camera
+# 生成：scripts/build_evidence.py（evidence_id / source_id / source_span / original_quote 不要手改）
+# 手填：field =「<字段组>/<项目>」，claim_scope = 五级之一
+# 空 field 或空 claim_scope 视为未登记，check_evidence.py 报 E。
+schema_version: 1
+kind: evidence-table
+ku_id: works/leica-camera.md
+ku_type: work
+doc_id: ch21-weimar-germany
+independence_group: book_ch21-weimar-germany
+evidence:
+- evidence_id: evd-leica-camera-001
+  field: 基本信息/发明者
+  source_id: ch21-weimar-germany
+  source_span: L538
+  original_quote: 他们之所以能够摆脱前辈们所使用的那种笨重的平板相机，完全得益于1913年奥斯卡·巴纳克（Oskar Barnack, 1879—1936）发明的轻便型莱卡相机以及1925年上市销售的阿曼诺克斯（Ermanox）相机，这些相机都使用可多次曝光的35毫米电影胶卷，特别是阿曼诺克斯携带的感光镜头也令 室内摄影可以不再依赖闪光灯。
+  claim_scope: basic_fact
+  accessed_date: null

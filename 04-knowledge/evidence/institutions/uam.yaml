@@ -1,0 +1,32 @@
+# 证据表 · uam
+# 生成：scripts/build_evidence.py（evidence_id / source_id / source_span / original_quote 不要手改）
+# 手填：field =「<字段组>/<项目>」，claim_scope = 五级之一
+# 空 field 或空 claim_scope 视为未登记，check_evidence.py 报 E。
+schema_version: 1
+kind: evidence-table
+ku_id: institutions/uam.md
+ku_type: institution
+doc_id: ch22-france
+independence_group: book_ch22-france
+evidence:
+- evidence_id: evd-uam-001
+  field: 基本信息/成立
+  source_id: ch22-france
+  source_span: L153
+  original_quote: 1929年当SAD展的评委拒绝举办一场大规模的现代家具展时，许多成员离开这个组织，组建了“现代艺术家联盟”（Union of Modern Artists）。
+  claim_scope: basic_fact
+  accessed_date: null
+- evidence_id: evd-uam-002
+  field: 创作过程/成员
+  source_id: ch22-france
+  source_span: L153
+  original_quote: 创始成员几乎都是建筑师或家具设计师，包括罗伯特·马莱特-史提文斯、弗朗西斯·茹尔丹、雷内·赫比斯特和皮埃尔·夏罗（Pierre Chareau, 1883—1950）、海伦·亨利、夏洛特·贝里安、艾琳·格雷，以及长期呼吁现代主义发展方向的勒·柯布西耶。
+  claim_scope: basic_fact
+  accessed_date: null
+- evidence_id: evd-uam-003
+  field: 评价与研究/评价
+  source_id: ch22-france
+  source_span: L153
+  original_quote: 事实上，这个联盟不能使它的展览脱离个人展示，走向更集体的项目，比起SAD而言，对面向工业的设计所做的贡献多不了多少。
+  claim_scope: basic_fact
+  accessed_date: null

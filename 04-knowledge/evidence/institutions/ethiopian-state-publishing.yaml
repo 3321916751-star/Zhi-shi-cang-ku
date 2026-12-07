@@ -1,0 +1,32 @@
+# 证据表 · ethiopian-state-publishing
+# 生成：scripts/build_evidence.py（evidence_id / source_id / source_span / original_quote 不要手改）
+# 手填：field =「<字段组>/<项目>」，claim_scope = 五级之一
+# 空 field 或空 claim_scope 视为未登记，check_evidence.py 报 E。
+schema_version: 1
+kind: evidence-table
+ku_id: institutions/ethiopian-state-publishing.md
+ku_type: institution
+doc_id: ch33-africa
+independence_group: book_ch33-africa
+evidence:
+- evidence_id: evd-ethiopian-state-publishing-001
+  field: 创作过程/印刷机
+  source_id: ch33-africa
+  source_span: L329
+  original_quote: 第一台印刷机在1863年被引进到埃塞俄比亚，但直到1911年莫纳利克二世（Menalik）才建立了一个政府出版社，这为以后出版业的发展提供了主要动力。
+  claim_scope: basic_fact
+  accessed_date: null
+- evidence_id: evd-ethiopian-state-publishing-002
+  field: 创作过程/计划
+  source_id: ch33-africa
+  source_span: L329
+  original_quote: 莫纳利克国王的政府出版社只是他广泛的现代化项目的一部分，其他还包括现代化的桥梁和现代公路建设、电报线架设、国家银行和邮政系统的建立，以及医院、西式学校和酒店的开放。
+  claim_scope: basic_fact
+  accessed_date: null
+- evidence_id: evd-ethiopian-state-publishing-003
+  field: 创作过程/出版
+  source_id: ch33-africa
+  source_span: L329
+  original_quote: 莫纳利克国王试图利用出版社刊印刷有助于塞俄比亚发展的官方文件及书籍。
+  claim_scope: basic_fact
+  accessed_date: null

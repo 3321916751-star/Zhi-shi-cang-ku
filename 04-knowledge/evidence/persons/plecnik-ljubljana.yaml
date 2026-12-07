@@ -1,0 +1,32 @@
+# 证据表 · plecnik-ljubljana
+# 生成：scripts/build_evidence.py（evidence_id / source_id / source_span / original_quote 不要手改）
+# 手填：field =「<字段组>/<项目>」，claim_scope = 五级之一
+# 空 field 或空 claim_scope 视为未登记，check_evidence.py 报 E。
+schema_version: 1
+kind: evidence-table
+ku_id: persons/plecnik-ljubljana.md
+ku_type: person
+doc_id: ch25-central-eastern-europe
+independence_group: book_ch25-central-eastern-europe
+evidence:
+- evidence_id: evd-plecnik-ljubljana-001
+  field: 基本信息/身份
+  source_id: ch25-central-eastern-europe
+  source_span: L711
+  original_quote: 虽然他在国会大厦，卢布尔雅那设计了几座坚固的建筑及其内部设计，但是在1936年至1941年间完成的大学图书馆才是他的主要成就。
+  claim_scope: basic_fact
+  accessed_date: null
+- evidence_id: evd-plecnik-ljubljana-002
+  field: 创作过程/家具
+  source_id: ch25-central-eastern-europe
+  source_span: L711
+  original_quote: 普尔克尼克对细节的关注在他为普雷洛夫赛克（Prelovšek）家族的卢布尔雅那私人别墅设计的家具中也是显而易见，他在那里综合了埃及和希腊风格，设计了一套优雅的客厅椅子，上面是黑漆。
+  claim_scope: basic_fact
+  accessed_date: null
+- evidence_id: evd-plecnik-ljubljana-003
+  field: 评价与研究/定位
+  source_id: ch25-central-eastern-europe
+  source_span: L713
+  original_quote: 普尔克尼克在中欧建筑师和室内设计师中占有独特地位。
+  claim_scope: basic_fact
+  accessed_date: null

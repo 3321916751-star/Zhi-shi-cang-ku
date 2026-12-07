@@ -1,0 +1,32 @@
+# 证据表 · union-pacific-m10000
+# 生成：scripts/build_evidence.py（evidence_id / source_id / source_span / original_quote 不要手改）
+# 手填：field =「<字段组>/<项目>」，claim_scope = 五级之一
+# 空 field 或空 claim_scope 视为未登记，check_evidence.py 报 E。
+schema_version: 1
+kind: evidence-table
+ku_id: works/union-pacific-m10000.md
+ku_type: work
+doc_id: ch28-united-states
+independence_group: book_ch28-united-states
+evidence:
+- evidence_id: evd-union-pacific-m10000-001
+  field: 创作过程/车身
+  source_id: ch28-united-states
+  source_span: L586
+  original_quote: 1934年，联合太平洋铁路的M-10000投入使用，它具有子弹头的造型和来自大量空洞实验的管形车身。
+  claim_scope: basic_fact
+  accessed_date: null
+- evidence_id: evd-union-pacific-m10000-002
+  field: 创作过程/车身
+  source_id: ch28-united-states
+  source_span: L586
+  original_quote: 铝质车身明显减轻了火车的重量，而它的高度也比其他火车矮了很多，门窗水平排列在车身上减少阻力。
+  claim_scope: basic_fact
+  accessed_date: null
+- evidence_id: evd-union-pacific-m10000-003
+  field: 创作过程/内饰
+  source_id: ch28-united-states
+  source_span: L586
+  original_quote: 除了创新的外观设计，M-10000具有吸引人的内饰和诱人的色彩方案，舒适的座椅以及可供乘客购餐的自助餐厨房。
+  claim_scope: basic_fact
+  accessed_date: null

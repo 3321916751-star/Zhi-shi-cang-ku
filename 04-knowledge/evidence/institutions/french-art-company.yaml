@@ -1,0 +1,25 @@
+# 证据表 · french-art-company
+# 生成：scripts/build_evidence.py（evidence_id / source_id / source_span / original_quote 不要手改）
+# 手填：field =「<字段组>/<项目>」，claim_scope = 五级之一
+# 空 field 或空 claim_scope 视为未登记，check_evidence.py 报 E。
+schema_version: 1
+kind: evidence-table
+ku_id: institutions/french-art-company.md
+ku_type: institution
+doc_id: ch22-france
+independence_group: book_ch22-france
+evidence:
+- evidence_id: evd-french-art-company-001
+  field: 创作过程/制造
+  source_id: ch22-france
+  source_span: L16
+  original_quote: “博雷尔与萨瓦里”公司是一家曾经是战时物资供应商的航空公司，他们大批量制造了苏和米尔新成立的“法国艺术品公司”产品目录上可供订购的家具。
+  claim_scope: basic_fact
+  accessed_date: null
+- evidence_id: evd-french-art-company-002
+  field: 创作过程/产品
+  source_id: ch22-france
+  source_span: L16
+  original_quote: “法国艺术品公司”的成员学习了萨穆尔·宾的新艺术运动工作室和保罗·波切利的马丁工作室，设计制作包括家具、纺织品和其他小物品在内的装饰艺术品。
+  claim_scope: basic_fact
+  accessed_date: null

@@ -1,0 +1,18 @@
+# 证据表 · royal-wilton-carpet
+# 生成：scripts/build_evidence.py（evidence_id / source_id / source_span / original_quote 不要手改）
+# 手填：field =「<字段组>/<项目>」，claim_scope = 五级之一
+# 空 field 或空 claim_scope 视为未登记，check_evidence.py 报 E。
+schema_version: 1
+kind: evidence-table
+ku_id: institutions/royal-wilton-carpet.md
+ku_type: institution
+doc_id: ch23-britain
+independence_group: book_ch23-britain
+evidence:
+- evidence_id: evd-royal-wilton-carpet-001
+  field: 创作过程/能力
+  source_id: ch23-britain
+  source_span: L168
+  original_quote: 当时，威尔顿皇家地毯厂和爱丁堡纺织厂是最有名的工厂，这两家工厂可以生产有着抽象设计的多节地毯。
+  claim_scope: basic_fact
+  accessed_date: null

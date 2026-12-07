@@ -1,0 +1,39 @@
+# 证据表 · nyk-line-liners
+# 生成：scripts/build_evidence.py（evidence_id / source_id / source_span / original_quote 不要手改）
+# 手填：field =「<字段组>/<项目>」，claim_scope = 五级之一
+# 空 field 或空 claim_scope 视为未登记，check_evidence.py 报 E。
+schema_version: 1
+kind: evidence-table
+ku_id: institutions/nyk-line-liners.md
+ku_type: institution
+doc_id: ch36-asia-japan
+independence_group: book_ch36-asia-japan
+evidence:
+- evidence_id: evd-nyk-line-liners-001
+  field: 创作过程/垄断
+  source_id: ch36-asia-japan
+  source_span: L150
+  original_quote: 1896年早期，于1885年成立的日本邮船会社合并了两大现存的船业公司，成为了日本主要海洋班轮、游轮、商船的国家垄断企业。
+  claim_scope: basic_fact
+  accessed_date: null
+- evidence_id: evd-nyk-line-liners-002
+  field: 创作过程/地位
+  source_id: ch36-asia-japan
+  source_span: L150
+  original_quote: 到1901年，日本邮船会社已成为世界第七大造船公司。
+  claim_scope: basic_fact
+  accessed_date: null
+- evidence_id: evd-nyk-line-liners-003
+  field: 创作过程/班轮
+  source_id: ch36-asia-japan
+  source_span: L150
+  original_quote: 20世纪20年代后期，公司着手于设计和建造两大世界级的海洋班轮浅间丸，1929年开始服役；龙田丸，1930年创建。
+  claim_scope: basic_fact
+  accessed_date: null
+- evidence_id: evd-nyk-line-liners-004
+  field: 创作过程/奢华
+  source_id: ch36-asia-japan
+  source_span: L150
+  original_quote: 这两艘班轮均由三菱造船打造，是日本奢华的海上之旅的缩影——船上配备有富丽堂皇的公用舱室、舒适享受的客舱和甲板之上的游泳池。
+  claim_scope: basic_fact
+  accessed_date: null

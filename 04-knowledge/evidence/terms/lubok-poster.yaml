@@ -1,0 +1,25 @@
+# 证据表 · lubok-poster
+# 生成：scripts/build_evidence.py（evidence_id / source_id / source_span / original_quote 不要手改）
+# 手填：field =「<字段组>/<项目>」，claim_scope = 五级之一
+# 空 field 或空 claim_scope 视为未登记，check_evidence.py 报 E。
+schema_version: 1
+kind: evidence-table
+ku_id: terms/lubok-poster.md
+ku_type: term
+doc_id: ch20-soviet-union
+independence_group: book_ch20-soviet-union
+evidence:
+- evidence_id: evd-lubok-poster-001
+  field: 基本信息/性质
+  source_id: ch20-soviet-union
+  source_span: L49
+  original_quote: 这些图像一个重要的先例就是“夹板”（lubok）海报，这是一种带有插图的木版画或单面大报，自17世纪早期就在农民阶级中流通。
+  claim_scope: basic_fact
+  accessed_date: null
+- evidence_id: evd-lubok-poster-002
+  field: 创作过程/形式
+  source_id: ch20-soviet-union
+  source_span: L49
+  original_quote: “夹板”海报把图片与文字相结合，它呈现的故事或寓言的主题涉及宗教、民间传说和政治问题。
+  claim_scope: basic_fact
+  accessed_date: null

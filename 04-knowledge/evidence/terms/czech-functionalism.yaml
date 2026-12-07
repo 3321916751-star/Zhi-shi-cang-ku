@@ -1,0 +1,25 @@
+# 证据表 · czech-functionalism
+# 生成：scripts/build_evidence.py（evidence_id / source_id / source_span / original_quote 不要手改）
+# 手填：field =「<字段组>/<项目>」，claim_scope = 五级之一
+# 空 field 或空 claim_scope 视为未登记，check_evidence.py 报 E。
+schema_version: 1
+kind: evidence-table
+ku_id: terms/czech-functionalism.md
+ku_type: term
+doc_id: ch25-central-eastern-europe
+independence_group: book_ch25-central-eastern-europe
+evidence:
+- evidence_id: evd-czech-functionalism-001
+  field: 基本信息/性质
+  source_id: ch25-central-eastern-europe
+  source_span: L73
+  original_quote: 来自法国的勒·柯布西耶的建筑产生了一定的影响，同时德国新型社会住宅发展中的极简 设计白院聚落（Weissenhof Siedlung），以及那些源于包豪斯和其他地方对家具和家用物品的简单设计方法，都强烈地刺激着捷克建筑师和设计师。
+  claim_scope: basic_fact
+  accessed_date: null
+- evidence_id: evd-czech-functionalism-002
+  field: 创作过程/采纳
+  source_id: ch25-central-eastern-europe
+  source_span: L73
+  original_quote: 到20世纪30年代初，功能主义作为全新的运动在捷克斯洛伐克被呼吁，又被受过良好教育且具有国际思想的捷克中产阶级采纳为其独特的风格。
+  claim_scope: basic_fact
+  accessed_date: null

@@ -1,0 +1,39 @@
+# 证据表 · 291-magazine
+# 生成：scripts/build_evidence.py（evidence_id / source_id / source_span / original_quote 不要手改）
+# 手填：field =「<字段组>/<项目>」，claim_scope = 五级之一
+# 空 field 或空 claim_scope 视为未登记，check_evidence.py 报 E。
+schema_version: 1
+kind: evidence-table
+ku_id: publications/291-magazine.md
+ku_type: publication
+doc_id: ch18-avant-garde
+independence_group: book_ch18-avant-garde
+evidence:
+- evidence_id: evd-291-magazine-001
+  field: 基本信息/创办
+  source_id: ch18-avant-garde
+  source_span: L613
+  original_quote: 他抵达纽约的那一年，美国摄影师阿尔弗雷德·斯蒂格利茨（Alfred Stieglitz, 1864—1946年）开始出版一本名为《291》的艺术杂志，命名源自1905年以来一直运营的现代艺术画廊的地址。
+  claim_scope: basic_fact
+  accessed_date: null
+- evidence_id: evd-291-magazine-002
+  field: 创作过程/作用
+  source_id: ch18-avant-garde
+  source_span: L613
+  original_quote: 代·萨亚斯是阿波利奈尔的朋友，他第一个将新视觉诗歌介 绍到美国。
+  claim_scope: basic_fact
+  accessed_date: null
+- evidence_id: evd-291-magazine-003
+  field: 创作过程/内容
+  source_id: ch18-avant-garde
+  source_span: L613
+  original_quote: 在《291》中，他曾与诗人阿格奈什·埃恩斯特·迈尔（Agnes Ernst Meyer, 1887—1970年）合作了一首“同时诗”，这首诗以迈尔的自由文本为基础。
+  claim_scope: basic_fact
+  accessed_date: null
+- evidence_id: evd-291-magazine-004
+  field: 创作过程/内容
+  source_id: ch18-avant-garde
+  source_span: L613
+  original_quote: 皮比亚为《291》创作了一组他称之为“机械化”的肖像画，像杜尚的作品“Apolinère Enameled”一样，“机械化”的肖像是人的替代物，经常带有性暗示。
+  claim_scope: basic_fact
+  accessed_date: null

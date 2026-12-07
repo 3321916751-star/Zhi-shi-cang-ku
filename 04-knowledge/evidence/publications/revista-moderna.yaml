@@ -1,0 +1,39 @@
+# 证据表 · revista-moderna
+# 生成：scripts/build_evidence.py（evidence_id / source_id / source_span / original_quote 不要手改）
+# 手填：field =「<字段组>/<项目>」，claim_scope = 五级之一
+# 空 field 或空 claim_scope 视为未登记，check_evidence.py 报 E。
+schema_version: 1
+kind: evidence-table
+ku_id: publications/revista-moderna.md
+ku_type: publication
+doc_id: ch29-latin-america-caribbean
+independence_group: book_ch29-latin-america-caribbean
+evidence:
+- evidence_id: evd-revista-moderna-001
+  field: 创作过程/主导
+  source_id: ch29-latin-america-caribbean
+  source_span: L257
+  original_quote: 波费里奥时期主导性的文化杂志是在1898年至1911年间发行的《现代评论》（Revista Moderna）。
+  claim_scope: basic_fact
+  accessed_date: null
+- evidence_id: evd-revista-moderna-002
+  field: 创作过程/人员
+  source_id: ch29-latin-america-caribbean
+  source_span: L257
+  original_quote: 它的主编是律师、新闻记者兼学者杰斯·鲁塔（Jesús Urueta），而其首席艺术家是胡利奥·鲁拉斯，此人在刊物上留下了永久的 视觉印记。
+  claim_scope: basic_fact
+  accessed_date: null
+- evidence_id: evd-revista-moderna-003
+  field: 创作过程/地位
+  source_id: ch29-latin-america-caribbean
+  source_span: L261
+  original_quote: 在发行期间，《现代评论》被一些人认为是拉丁美洲的现代主义文学的主要声音。
+  claim_scope: basic_fact
+  accessed_date: null
+- evidence_id: evd-revista-moderna-004
+  field: 创作过程/比较
+  source_id: ch29-latin-america-caribbean
+  source_span: L261
+  original_quote: 不过，比亚兹莱只是一位优秀的绘图者和插画家，而鲁拉斯还在绘画和版画制作领域获得了很高成就。
+  claim_scope: basic_fact
+  accessed_date: null

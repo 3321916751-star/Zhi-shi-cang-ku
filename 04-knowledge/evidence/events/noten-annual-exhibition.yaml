@@ -1,0 +1,39 @@
+# 证据表 · noten-annual-exhibition
+# 生成：scripts/build_evidence.py（evidence_id / source_id / source_span / original_quote 不要手改）
+# 手填：field =「<字段组>/<项目>」，claim_scope = 五级之一
+# 空 field 或空 claim_scope 视为未登记，check_evidence.py 报 E。
+schema_version: 1
+kind: evidence-table
+ku_id: events/noten-annual-exhibition.md
+ku_type: event
+doc_id: ch36-asia-japan
+independence_group: book_ch36-asia-japan
+evidence:
+- evidence_id: evd-noten-annual-exhibition-001
+  field: 创作过程/提案
+  source_id: ch36-asia-japan
+  source_span: L23
+  original_quote: 1911年，农业部和商业部部长Makino Nobuaki（1861—1949）提出了一项加快日本工业品市场化的提案，以促进日本对外出口。
+  claim_scope: basic_fact
+  accessed_date: null
+- evidence_id: evd-noten-annual-exhibition-002
+  field: 创作过程/建议
+  source_id: ch36-asia-japan
+  source_span: L23
+  original_quote: 东京高等工艺美院的两位教授提交了提案，其中包含了一系列有效建议，包括：在外交部设立一个官方工艺品局；开设工艺品展览并设立优秀设计奖，并将这些作品用于生产出口；建立工艺品博物馆，展出日本和世界其他地区的工艺品。
+  claim_scope: basic_fact
+  accessed_date: null
+- evidence_id: evd-noten-annual-exhibition-003
+  field: 创作过程/诺滕
+  source_id: ch36-asia-japan
+  source_span: L23
+  original_quote: 大正时代的1913年年初，农业部和商业部创办了一个简称为诺滕（Noten）的年度展览，展出可用于生产出口的新式工艺品设计。
+  claim_scope: basic_fact
+  accessed_date: null
+- evidence_id: evd-noten-annual-exhibition-004
+  field: 创作过程/支持
+  source_id: ch36-asia-japan
+  source_span: L23
+  original_quote: 虽然该展览曾多次改名，它依然举办到了1939年，并且将年度展览发展成为对工艺师最有价值的支持。
+  claim_scope: basic_fact
+  accessed_date: null

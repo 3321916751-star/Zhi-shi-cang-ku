@@ -1,0 +1,53 @@
+# 证据表 · fortunato-depero
+# 生成：scripts/build_evidence.py（evidence_id / source_id / source_span / original_quote 不要手改）
+# 手填：field =「<字段组>/<项目>」，claim_scope = 五级之一
+# 空 field 或空 claim_scope 视为未登记，check_evidence.py 报 E。
+schema_version: 1
+kind: evidence-table
+ku_id: persons/fortunato-depero.md
+ku_type: person
+doc_id: ch27-italy-germany-ussr-portugal
+independence_group: book_ch27-italy-germany-ussr-portugal
+evidence:
+- evidence_id: evd-fortunato-depero-001
+  field: 基本信息/身份
+  source_id: ch27-italy-germany-ussr-portugal
+  source_span: L88
+  original_quote: 德佩罗在法西斯时期是这两者中比较活跃的一位。
+  claim_scope: basic_fact
+  accessed_date: null
+- evidence_id: evd-fortunato-depero-002
+  field: 创作过程/艺术之家
+  source_id: ch27-italy-germany-ussr-portugal
+  source_span: L88
+  original_quote: 1919年在他的家乡——罗韦雷托，他创办了他的“德佩罗艺术之家”，类似巴拉的“艺术之家”（Casa d'Arte）。
+  claim_scope: basic_fact
+  accessed_date: null
+- evidence_id: evd-fortunato-depero-003
+  field: 创作过程/艺术之家
+  source_id: ch27-italy-germany-ussr-portugal
+  source_span: L88
+  original_quote: 德佩罗设计一次性或使用次数有限的家具、玩具、挂毯、枕头和衣服。
+  claim_scope: basic_fact
+  accessed_date: null
+- evidence_id: evd-fortunato-depero-004
+  field: 创作过程/室内
+  source_id: ch27-italy-germany-ussr-portugal
+  source_span: L90
+  original_quote: 除了设计物品，德佩罗偶尔也做室内设计，特别著名的是他为罗马的“魔鬼酒店”所做的狂野的装饰设计，在这个酒店里，他根据但丁的叙事诗《神曲》，设计了三个主题房间，分别为地狱、炼狱和天堂。
+  claim_scope: basic_fact
+  accessed_date: null
+- evidence_id: evd-fortunato-depero-005
+  field: 创作过程/广告
+  source_id: ch27-italy-germany-ussr-portugal
+  source_span: L90
+  original_quote: 他还充当了广告艺术家和插画家，与许多客户开展合作，特别是生产开胃酒和其他饮料的堪培利公司（Campari），他为他们设计了许多使用抽象形象和装饰的古怪广告。
+  claim_scope: basic_fact
+  accessed_date: null
+- evidence_id: evd-fortunato-depero-006
+  field: 创作过程/广告
+  source_id: ch27-italy-germany-ussr-portugal
+  source_span: L90
+  original_quote: 1932年他出版了新书《未来主义公共艺术的宣言》，继续他的论战和自我宣传，这本书认为未来主义与广告之间具有密切联系，并将广告定义为未来的艺术。
+  claim_scope: basic_fact
+  accessed_date: null

@@ -1,0 +1,102 @@
+# 证据表 · cuneiform
+# 生成：scripts/build_evidence.py（evidence_id / source_id / source_span / original_quote 不要手改）
+# 手填：field =「<字段组>/<项目>」，claim_scope = 五级之一
+# 空 field 或空 claim_scope 视为未登记，check_evidence.py 报 E。
+schema_version: 1
+kind: evidence-table
+ku_id: terms/cuneiform.md
+ku_type: term
+doc_id: ch02-early-civilizations
+independence_group: book_ch02-early-civilizations
+evidence:
+- evidence_id: evd-cuneiform-001
+  field: 评价与研究/本章评价
+  source_id: ch02-early-civilizations
+  source_span: L39
+  original_quote: 苏美尔人以众多的发明而闻名，但其中最重要的还是楔形文字的发明。
+  claim_scope: basic_fact
+  accessed_date: null
+- evidence_id: evd-cuneiform-002
+  field: 基本信息/年代
+  source_id: ch02-early-civilizations
+  source_span: L39
+  original_quote: 虽然之前类文字的形式与乌鲁克早期有关，学者们认为楔形文字是最早有记载的文字，可追溯到公元前3000年前。
+  claim_scope: basic_fact
+  accessed_date: null
+- evidence_id: evd-cuneiform-003
+  field: 名称/词源
+  source_id: ch02-early-civilizations
+  source_span: L39
+  original_quote: 术语“楔形文字”（cuneiform）源于拉丁词语“楔形的”（wedge-shaped），这参考了箭头的外形。
+  claim_scope: basic_fact
+  accessed_date: null
+- evidence_id: evd-cuneiform-004
+  field: 基本信息/源头
+  source_id: ch02-early-civilizations
+  source_span: L39
+  original_quote: 楔形文字发源于象形文字系统，即每个单字都形似实物。
+  claim_scope: basic_fact
+  accessed_date: null
+- evidence_id: evd-cuneiform-005
+  field: 释义/演变机制
+  source_id: ch02-early-civilizations
+  source_span: L39
+  original_quote: 随着时间的推移，象形文字逐渐抽象化，而且其数量也缩减了将近三分之二（图2.02）。
+  claim_scope: basic_fact
+  accessed_date: null
+- evidence_id: evd-cuneiform-006
+  field: 释义/语音化
+  source_id: ch02-early-civilizations
+  source_span: L41
+  original_quote: 随着象形文字数量的减少，保留下来的部分都带有了多重含义，而其整体上变得愈发音韵化或体现了基于声音的视觉化。
+  claim_scope: basic_fact
+  accessed_date: null
+- evidence_id: evd-cuneiform-007
+  field: 基本信息/书写材料
+  source_id: ch02-early-civilizations
+  source_span: L41
+  original_quote: 在该地区莎草纸和纸张发明之前的很长一段时间，记录员都是用芦苇笔在湿黏土上刻写楔形文字，然后将其放在太阳下晒干或放进窑里烤干。
+  claim_scope: basic_fact
+  accessed_date: null
+- evidence_id: evd-cuneiform-008
+  field: 历史用法/产生动力
+  source_id: ch02-early-civilizations
+  source_span: L51
+  original_quote: 生产这些文字泥板的动力是为了促进商业发展。
+  claim_scope: basic_fact
+  accessed_date: null
+- evidence_id: evd-cuneiform-009
+  field: 历史用法/主要用途
+  source_id: ch02-early-civilizations
+  source_span: L51
+  original_quote: 这些泥板文书的主要内容是关于商业或行政事务，也有学校用它来进行简单书写符号和单词练习。
+  claim_scope: basic_fact
+  accessed_date: null
+- evidence_id: evd-cuneiform-010
+  field: 历史用法/扩展用途
+  source_id: ch02-early-civilizations
+  source_span: L51
+  original_quote: 后来，除了商业和行政文档，它还用于皇家和私人刻印、私人和官方书信以及宗教或仪式宣讲。
+  claim_scope: basic_fact
+  accessed_date: null
+- evidence_id: evd-cuneiform-011
+  field: 概念辨析/与印章
+  source_id: ch02-early-civilizations
+  source_span: L53
+  original_quote: 楔形文字的发明是在苏美尔地区可视化表达的一种类型。
+  claim_scope: basic_fact
+  accessed_date: null
+- evidence_id: evd-cuneiform-012
+  field: 概念辨析/与埃及文字
+  source_id: ch02-early-civilizations
+  source_span: L134
+  original_quote: 作为一种文字系统，埃及人并没有采用楔形文字发展成的抽象音标符号。
+  claim_scope: basic_fact
+  accessed_date: null
+- evidence_id: evd-cuneiform-013
+  field: 来源实例/图版
+  source_id: ch02-early-civilizations
+  source_span: L46
+  original_quote: 图2.02：苏美尔文（Sumerian）和阿卡德文（Akkadian）双语楔形铭文，美索不达米亚，巴比伦，公元前4世纪至公元前1世纪。
+  claim_scope: basic_fact
+  accessed_date: null

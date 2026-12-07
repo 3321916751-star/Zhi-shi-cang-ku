@@ -1,0 +1,32 @@
+# 证据表 · japan-communist-party-ban
+# 生成：scripts/build_evidence.py（evidence_id / source_id / source_span / original_quote 不要手改）
+# 手填：field =「<字段组>/<项目>」，claim_scope = 五级之一
+# 空 field 或空 claim_scope 视为未登记，check_evidence.py 报 E。
+schema_version: 1
+kind: evidence-table
+ku_id: events/japan-communist-party-ban.md
+ku_type: event
+doc_id: ch36-asia-japan
+independence_group: book_ch36-asia-japan
+evidence:
+- evidence_id: evd-japan-communist-party-ban-001
+  field: 创作过程/开放限制
+  source_id: ch36-asia-japan
+  source_span: L9
+  original_quote: 日本政府在政策的制定上比大正时代更加开放了，但极端的政治组织依旧还是不能被容忍。
+  claim_scope: basic_fact
+  accessed_date: null
+- evidence_id: evd-japan-communist-party-ban-002
+  field: 创作过程/成立
+  source_id: ch36-asia-japan
+  source_span: L9
+  original_quote: 1917年的布尔什维克革命刺激了1922年日本共产党的成 立，但是两年后就被解散了。
+  claim_scope: basic_fact
+  accessed_date: null
+- evidence_id: evd-japan-communist-party-ban-003
+  field: 创作过程/取缔
+  source_id: ch36-asia-japan
+  source_span: L9
+  original_quote: 与此同时，一系列的社会主义组织也同时被禁止。
+  claim_scope: basic_fact
+  accessed_date: null

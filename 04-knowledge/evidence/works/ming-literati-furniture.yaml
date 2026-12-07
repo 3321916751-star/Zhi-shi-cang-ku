@@ -1,0 +1,39 @@
+# 证据表 · ming-literati-furniture
+# 生成：scripts/build_evidence.py（evidence_id / source_id / source_span / original_quote 不要手改）
+# 手填：field =「<字段组>/<项目>」，claim_scope = 五级之一
+# 空 field 或空 claim_scope 视为未登记，check_evidence.py 报 E。
+schema_version: 1
+kind: evidence-table
+ku_id: works/ming-literati-furniture.md
+ku_type: work
+doc_id: ch07-cultural-encounters
+independence_group: book_ch07-cultural-encounters
+evidence:
+- evidence_id: evd-ming-literati-furniture-001
+  field: 评价与研究/市场
+  source_id: ch07-cultural-encounters
+  source_span: L446
+  original_quote: 与国际瓷器市场不同，中国明清时期的家具更多地是为满足国内的消费需求而不销往国外。
+  claim_scope: basic_fact
+  accessed_date: null
+- evidence_id: evd-ming-literati-furniture-002
+  field: 创作过程/装饰
+  source_id: ch07-cultural-encounters
+  source_span: L453
+  original_quote: 供应皇室和用于出口的家具装饰或用外涂漆料，或用螺钿。
+  claim_scope: basic_fact
+  accessed_date: null
+- evidence_id: evd-ming-literati-furniture-003
+  field: 评价与研究/文人美学
+  source_id: ch07-cultural-encounters
+  source_span: L455
+  original_quote: 与宫廷的奢华趣味不同，受到明朝皇帝猜忌的中国文人形成了简约、内敛和典雅的美学观，这也是贵族购买古典家具时所遵循的基本原则。
+  claim_scope: source_claim
+  accessed_date: null
+- evidence_id: evd-ming-literati-furniture-004
+  field: 创作过程/代表作
+  source_id: ch07-cultural-encounters
+  source_span: L455
+  original_quote: 明清时代家具的杰出代表作是一种“官帽椅”，它的靠背上沿水平的横杆形似于明代官员帽子的两翼，并因此得名（图7.17）。
+  claim_scope: basic_fact
+  accessed_date: null

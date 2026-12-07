@@ -1,0 +1,32 @@
+# 证据表 · morris-minor
+# 生成：scripts/build_evidence.py（evidence_id / source_id / source_span / original_quote 不要手改）
+# 手填：field =「<字段组>/<项目>」，claim_scope = 五级之一
+# 空 field 或空 claim_scope 视为未登记，check_evidence.py 报 E。
+schema_version: 1
+kind: evidence-table
+ku_id: works/morris-minor.md
+ku_type: work
+doc_id: ch23-britain
+independence_group: book_ch23-britain
+evidence:
+- evidence_id: evd-morris-minor-001
+  field: 基本信息/推出
+  source_id: ch23-britain
+  source_span: L214
+  original_quote: 1928年，公司引进了一种形式更加新颖的小汽车米诺尔（Minor），与当时流行的奥斯丁7（Austin7）形成竞争。
+  claim_scope: basic_fact
+  accessed_date: null
+- evidence_id: evd-morris-minor-002
+  field: 评价与研究/失败原因
+  source_id: ch23-britain
+  source_span: L214
+  original_quote: 但是米诺尔这款小汽车卖得并不好，因为它出现的时机不对，那会儿大众更愿意将汽车当作便利工具，而且这款汽车在价格上与奥斯丁比也无法获得优势。
+  claim_scope: basic_fact
+  accessed_date: null
+- evidence_id: evd-morris-minor-003
+  field: 创作过程/战后
+  source_id: ch23-britain
+  source_span: L214
+  original_quote: 二战以后，一种新的设计形式将其重新引进之后，汽车设计体量更大也更舒适而且价格也更加便宜，这样米诺尔才一举成功。
+  claim_scope: basic_fact
+  accessed_date: null

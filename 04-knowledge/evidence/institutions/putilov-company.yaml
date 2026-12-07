@@ -1,0 +1,46 @@
+# 证据表 · putilov-company
+# 生成：scripts/build_evidence.py（evidence_id / source_id / source_span / original_quote 不要手改）
+# 手填：field =「<字段组>/<项目>」，claim_scope = 五级之一
+# 空 field 或空 claim_scope 视为未登记，check_evidence.py 报 E。
+schema_version: 1
+kind: evidence-table
+ku_id: institutions/putilov-company.md
+ku_type: institution
+doc_id: ch17-modern-design
+independence_group: book_ch17-modern-design
+evidence:
+- evidence_id: evd-putilov-company-001
+  field: 题名/中文名
+  source_id: ch17-modern-design
+  source_span: L550
+  original_quote: 在1917年革命之前，俄罗斯最成功的工厂 是圣彼得堡的普梯洛夫公司（Putilov Company of St. Petersburg）。
+  claim_scope: basic_fact
+  accessed_date: null
+- evidence_id: evd-putilov-company-002
+  field: 基本信息/原型
+  source_id: ch17-modern-design
+  source_span: L550
+  original_quote: 普梯洛夫公司的原型是德国的克虏伯公司，它依靠国家军队企业的赞助，为了那些赚钱的合同去设计制造军舰、大炮和其他军事装备。
+  claim_scope: basic_fact
+  accessed_date: null
+- evidence_id: evd-putilov-company-003
+  field: 创作过程/早期
+  source_id: ch17-modern-design
+  source_span: L550
+  original_quote: 1903年，当普梯洛夫公司收到了一大笔来自政府的军事订单时，这成为公司的转折点。
+  claim_scope: basic_fact
+  accessed_date: null
+- evidence_id: evd-putilov-company-004
+  field: 创作过程/转折
+  source_id: ch17-modern-design
+  source_span: L550
+  original_quote: 在此之前，公司专注于机车制造，在此之后成为俄罗斯大炮的主要供应商。
+  claim_scope: basic_fact
+  accessed_date: null
+- evidence_id: evd-putilov-company-005
+  field: 评价与研究/定位
+  source_id: ch17-modern-design
+  source_span: L550
+  original_quote: 因此，革命前俄罗斯的设计主要是工程设计，并注重运输和军事。
+  claim_scope: basic_fact
+  accessed_date: null

@@ -1,0 +1,32 @@
+# 证据表 · lebanon-early-press
+# 生成：scripts/build_evidence.py（evidence_id / source_id / source_span / original_quote 不要手改）
+# 手填：field =「<字段组>/<项目>」，claim_scope = 五级之一
+# 空 field 或空 claim_scope 视为未登记，check_evidence.py 报 E。
+schema_version: 1
+kind: evidence-table
+ku_id: events/lebanon-early-press.md
+ku_type: event
+doc_id: ch32-middle-east
+independence_group: book_ch32-middle-east
+evidence:
+- evidence_id: evd-lebanon-early-press-001
+  field: 创作过程/传统
+  source_id: ch32-middle-east
+  source_span: L858
+  original_quote: 黎巴嫩悠久的印刷传统开始于几个宗教出版社。
+  claim_scope: basic_fact
+  accessed_date: null
+- evidence_id: evd-lebanon-early-press-002
+  field: 创作过程/阿勒颇
+  source_id: ch32-middle-east
+  source_span: L858
+  original_quote: 18世纪初，阿勒颇的族长在阿勒颇成立了一个出版社，1706年至1711年间，该出版社为东正教教堂（the Eastern Orthodox Church）出版发行了许多的宗教刊物。
+  claim_scope: basic_fact
+  accessed_date: null
+- evidence_id: evd-lebanon-early-press-003
+  field: 创作过程/首书
+  source_id: ch32-middle-east
+  source_span: L858
+  original_quote: 该出版社于1735年出版了自己的第一本阿拉伯语书籍，采用由该出版社创办人、天主教修道院的阿卜杜拉·扎克哈（Abdallah Zakher, 1684—1748）设计的活字印刷术。
+  claim_scope: basic_fact
+  accessed_date: null

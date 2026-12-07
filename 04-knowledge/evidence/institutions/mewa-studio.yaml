@@ -1,0 +1,32 @@
+# 证据表 · mewa-studio
+# 生成：scripts/build_evidence.py（evidence_id / source_id / source_span / original_quote 不要手改）
+# 手填：field =「<字段组>/<项目>」，claim_scope = 五级之一
+# 空 field 或空 claim_scope 视为未登记，check_evidence.py 报 E。
+schema_version: 1
+kind: evidence-table
+ku_id: institutions/mewa-studio.md
+ku_type: institution
+doc_id: ch25-central-eastern-europe
+independence_group: book_ch25-central-eastern-europe
+evidence:
+- evidence_id: evd-mewa-studio-001
+  field: 基本信息/成立
+  source_id: ch25-central-eastern-europe
+  source_span: L395
+  original_quote: 1933年，这三个人组成了一个工作室“海鸥”（Mewa），他们在那里一起工作直到1936年。
+  claim_scope: basic_fact
+  accessed_date: null
+- evidence_id: evd-mewa-studio-002
+  field: 评价与研究/定位
+  source_id: ch25-central-eastern-europe
+  source_span: L395
+  original_quote: 一些人认为这个工作室是波兰在两次世界大战期间最重要的工作室。
+  claim_scope: basic_fact
+  accessed_date: null
+- evidence_id: evd-mewa-studio-003
+  field: 创作过程/业务
+  source_id: ch25-central-eastern-europe
+  source_span: L395
+  original_quote: 三位主要设计师多才多艺，能够从事海报、邮票设计以及大型彩绘壁画的一系列工作。
+  claim_scope: basic_fact
+  accessed_date: null

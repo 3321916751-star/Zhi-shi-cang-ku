@@ -1,0 +1,53 @@
+# 证据表 · ottoman-carpets
+# 生成：scripts/build_evidence.py（evidence_id / source_id / source_span / original_quote 不要手改）
+# 手填：field =「<字段组>/<项目>」，claim_scope = 五级之一
+# 空 field 或空 claim_scope 视为未登记，check_evidence.py 报 E。
+schema_version: 1
+kind: evidence-table
+ku_id: terms/ottoman-carpets.md
+ku_type: term
+doc_id: ch15-other-industrialization
+independence_group: book_ch15-other-industrialization
+evidence:
+- evidence_id: evd-ottoman-carpets-001
+  field: 题名/中文名
+  source_id: ch15-other-industrialization
+  source_span: L467
+  original_quote: 有一个产业在奥斯曼帝国非常兴旺发达，而且在与欧洲的竞争中占据上风，这就是织毯业，主要兴盛于土耳其安那托利亚地区。
+  claim_scope: basic_fact
+  accessed_date: null
+- evidence_id: evd-ottoman-carpets-002
+  field: 创作过程/批量
+  source_id: ch15-other-industrialization
+  source_span: L467
+  original_quote: 尽管土耳其织毯主要是被当作一种独特的工艺精良的手工制品在西方销售，但大多数毯子实际上是批量生产的。
+  claim_scope: basic_fact
+  accessed_date: null
+- evidence_id: evd-ottoman-carpets-003
+  field: 创作过程/图案
+  source_id: ch15-other-industrialization
+  source_span: L467
+  original_quote: 土耳其厂商自己不做织毯的设计，相反，欧美毯商常常会给他们提供一些图案，以满足西方人的品位。
+  claim_scope: basic_fact
+  accessed_date: null
+- evidence_id: evd-ottoman-carpets-004
+  field: 创作过程/技术
+  source_id: ch15-other-industrialization
+  source_span: L467
+  original_quote: 毛纱是机器制造的，而非手工，而且合成染料也取代了自然染料。
+  claim_scope: basic_fact
+  accessed_date: null
+- evidence_id: evd-ottoman-carpets-005
+  field: 创作过程/分工
+  source_id: ch15-other-industrialization
+  source_span: L467
+  original_quote: 在土耳其伊兹密尔地区，几个商人在1897年联手创立了东方织毯公司，使他们能够在出口市场中占据优势。
+  claim_scope: basic_fact
+  accessed_date: null
+- evidence_id: evd-ottoman-carpets-006
+  field: 创作过程/分工
+  source_id: ch15-other-industrialization
+  source_span: L467
+  original_quote: 厂家付给女性的工资较低，这一点和欧洲厂家一样，而劳动分工也成为安那托利亚地区织工去技术化的主要因素。
+  claim_scope: source_claim
+  accessed_date: null

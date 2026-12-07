@@ -1,0 +1,39 @@
+# 证据表 · minculpop
+# 生成：scripts/build_evidence.py（evidence_id / source_id / source_span / original_quote 不要手改）
+# 手填：field =「<字段组>/<项目>」，claim_scope = 五级之一
+# 空 field 或空 claim_scope 视为未登记，check_evidence.py 报 E。
+schema_version: 1
+kind: evidence-table
+ku_id: institutions/minculpop.md
+ku_type: institution
+doc_id: ch27-italy-germany-ussr-portugal
+independence_group: book_ch27-italy-germany-ussr-portugal
+evidence:
+- evidence_id: evd-minculpop-001
+  field: 基本信息/性质
+  source_id: ch27-italy-germany-ussr-portugal
+  source_span: L35
+  original_quote: 希特勒成为元首后不久便建立了由约瑟夫·戈培尔（Joseph Goebbels）领导的宣传和教育部，相比而言，直到1933年，法西斯执政10多年后，墨索里尼才创立了一个出版和宣传的副部级机构。
+  claim_scope: basic_fact
+  accessed_date: null
+- evidence_id: evd-minculpop-002
+  field: 创作过程/前身
+  source_id: ch27-italy-germany-ussr-portugal
+  source_span: L35
+  original_quote: 在那之前，出版、电影、广播以及其他形式的宣传都由他自己的出版办公室管理。
+  claim_scope: basic_fact
+  accessed_date: null
+- evidence_id: evd-minculpop-003
+  field: 创作过程/职能
+  source_id: ch27-italy-germany-ussr-portugal
+  source_span: L35
+  original_quote: 直到1937年，他的政府才建立了一个职能全面的宣传部门，叫作“流行文化部”（Minculpop）。
+  claim_scope: basic_fact
+  accessed_date: null
+- evidence_id: evd-minculpop-004
+  field: 创作过程/职能
+  source_id: ch27-italy-germany-ussr-portugal
+  source_span: L35
+  original_quote: 它合并了以前的各个宣传办公室，并且首次面对政府以往侧重负面审核的问题，试图以更积极的方式在社会生活各方面宣传法西斯主义理论。
+  claim_scope: basic_fact
+  accessed_date: null

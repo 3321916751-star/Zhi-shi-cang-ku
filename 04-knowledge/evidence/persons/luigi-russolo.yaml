@@ -1,0 +1,25 @@
+# 证据表 · luigi-russolo
+# 生成：scripts/build_evidence.py（evidence_id / source_id / source_span / original_quote 不要手改）
+# 手填：field =「<字段组>/<项目>」，claim_scope = 五级之一
+# 空 field 或空 claim_scope 视为未登记，check_evidence.py 报 E。
+schema_version: 1
+kind: evidence-table
+ku_id: persons/luigi-russolo.md
+ku_type: person
+doc_id: ch18-avant-garde
+independence_group: book_ch18-avant-garde
+evidence:
+- evidence_id: evd-luigi-russolo-001
+  field: 基本信息/身份
+  source_id: ch18-avant-garde
+  source_span: L403
+  original_quote: 他招募了一群意大利艺术家，包括翁贝托·薄邱尼（Umberto Boccioni, 1882—1916年）、卡洛·卡拉（Carlo Carrà, 1881—1966年）、路易吉·卢梭罗（Luigi Russolo, 1885—1947年）、贾科莫·巴拉（Giacomo Balla, 1895—1911年）和基诺·塞维里尼（Gino Severini, 1883—1966年），并鼓励他们创作油画、雕塑、音乐，以表达速度的感觉。
+  claim_scope: basic_fact
+  accessed_date: null
+- evidence_id: evd-luigi-russolo-002
+  field: 创作过程/参与
+  source_id: ch18-avant-garde
+  source_span: L403
+  original_quote: 几年后，他扩大了未来主义艺术的领域，包括绘画、雕塑、电影、摄影、音乐和文学。
+  claim_scope: basic_fact
+  accessed_date: null

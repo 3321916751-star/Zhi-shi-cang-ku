@@ -1,0 +1,32 @@
+# 证据表 · nyc-fair-second-hall
+# 生成：scripts/build_evidence.py（evidence_id / source_id / source_span / original_quote 不要手改）
+# 手填：field =「<字段组>/<项目>」，claim_scope = 五级之一
+# 空 field 或空 claim_scope 视为未登记，check_evidence.py 报 E。
+schema_version: 1
+kind: evidence-table
+ku_id: terms/nyc-fair-second-hall.md
+ku_type: term
+doc_id: ch31-commonwealth
+independence_group: book_ch31-commonwealth
+evidence:
+- evidence_id: evd-nyc-fair-second-hall-001
+  field: 创作过程/展厅
+  source_id: ch31-commonwealth
+  source_span: L177
+  original_quote: 第二展厅主要展出了加拿大的自然资源和主要产业，如矿业、农业、林业等。
+  claim_scope: basic_fact
+  accessed_date: null
+- evidence_id: evd-nyc-fair-second-hall-002
+  field: 创作过程/批评
+  source_id: ch31-commonwealth
+  source_span: L177
+  original_quote: 评论家抱怨道：这些展品已经过时，没能足够代表当代的加拿大。
+  claim_scope: basic_fact
+  accessed_date: null
+- evidence_id: evd-nyc-fair-second-hall-003
+  field: 创作过程/缺席
+  source_id: ch31-commonwealth
+  source_span: L177
+  original_quote: 最重要的事实是，尽管日益活跃的制造业在农具、铁路发动机、无线电和飞机设计上取得了重大突破，但加拿大在纽约的展品却没有强调本国并非只是一个资源国，而是作为制造业大国的潜在竞争力。
+  claim_scope: basic_fact
+  accessed_date: null

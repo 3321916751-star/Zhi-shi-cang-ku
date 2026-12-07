@@ -1,0 +1,46 @@
+# 证据表 · steglitzer-werkstatt
+# 生成：scripts/build_evidence.py（evidence_id / source_id / source_span / original_quote 不要手改）
+# 手填：field =「<字段组>/<项目>」，claim_scope = 五级之一
+# 空 field 或空 claim_scope 视为未登记，check_evidence.py 报 E。
+schema_version: 1
+kind: evidence-table
+ku_id: institutions/steglitzer-werkstatt.md
+ku_type: institution
+doc_id: ch17-modern-design
+independence_group: book_ch17-modern-design
+evidence:
+- evidence_id: evd-steglitzer-werkstatt-001
+  field: 题名/中文名
+  source_id: ch17-modern-design
+  source_span: L302
+  original_quote: 受慕尼黑和德累斯顿的新艺术工作室的影响，艾姆克和他的两个同学：乔治·贝尔维（George Belwe, 1878—1954年）和弗里德·威廉·克莱肯斯（Fried Wilhelm Kleukens, 1878—1956年）于1900年在柏林建立了他们自己的工作室，并将其命名为：Steglitzer工作坊（Steglitzer Werkstatt）。
+  claim_scope: basic_fact
+  accessed_date: null
+- evidence_id: evd-steglitzer-werkstatt-002
+  field: 创作过程/基础
+  source_id: ch17-modern-design
+  source_span: L302
+  original_quote: 同时，他们以排版而不是插画为基础，所有的项目都是源于他们对排版和字样的理解。
+  claim_scope: basic_fact
+  accessed_date: null
+- evidence_id: evd-steglitzer-werkstatt-003
+  field: 创作过程/产品
+  source_id: ch17-modern-design
+  source_span: L302
+  original_quote: 他们三个很快设计并印刷了很多“小图像”类型的样例，如前瑞典国家图书馆标签，商业用和问候用卡片、明信片、商标和出版商的标志。
+  claim_scope: basic_fact
+  accessed_date: null
+- evidence_id: evd-steglitzer-werkstatt-004
+  field: 创作过程/客户
+  source_id: ch17-modern-design
+  source_span: L302
+  original_quote: 他们主要的客户 是黏合剂（Syndetikon），一家为海报、纸玩偶、集邮等提供胶水的胶水制造商（彩图61）。
+  claim_scope: basic_fact
+  accessed_date: null
+- evidence_id: evd-steglitzer-werkstatt-005
+  field: 创作过程/成员贡献
+  source_id: ch17-modern-design
+  source_span: L302
+  original_quote: 艾姆克的老婆克拉拉（Clara, 1869—1918年）作为屈指可数的威廉二世时期的女商业艺术家，同样也为公司制作过不少魅力十足的海报，其中有些海报后来被制作成了广告邮票。
+  claim_scope: basic_fact
+  accessed_date: null

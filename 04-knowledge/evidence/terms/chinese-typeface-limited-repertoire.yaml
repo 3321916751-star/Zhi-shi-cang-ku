@@ -1,0 +1,39 @@
+# 证据表 · chinese-typeface-limited-repertoire
+# 生成：scripts/build_evidence.py（evidence_id / source_id / source_span / original_quote 不要手改）
+# 手填：field =「<字段组>/<项目>」，claim_scope = 五级之一
+# 空 field 或空 claim_scope 视为未登记，check_evidence.py 报 E。
+schema_version: 1
+kind: evidence-table
+ku_id: terms/chinese-typeface-limited-repertoire.md
+ku_type: term
+doc_id: ch35-asia-china-siam
+independence_group: book_ch35-asia-china-siam
+evidence:
+- evidence_id: evd-chinese-typeface-limited-repertoire-001
+  field: 创作过程/传教士
+  source_id: ch35-asia-china-siam
+  source_span: L291
+  original_quote: 传教士出版社在19世纪开发了最为广泛使用的中文字体。
+  claim_scope: basic_fact
+  accessed_date: null
+- evidence_id: evd-chinese-typeface-limited-repertoire-002
+  field: 创作过程/宋体
+  source_id: ch35-asia-china-siam
+  source_span: L291
+  original_quote: 在传教士字体中最具代表性的当属英国人威廉·姜别利（William Gamble, 1830—1866）发明的宋体（译者注：这里所说的“发明”应当指姜别利发明的电镀法及以这种方法制成的7种宋体铅字），或称“美华体”，这种几近于完美的字体却并不能满足一些接受过教育的中国人对书法的鉴赏标准。
+  claim_scope: basic_fact
+  accessed_date: null
+- evidence_id: evd-chinese-typeface-limited-repertoire-003
+  field: 创作过程/修改
+  source_id: ch35-asia-china-siam
+  source_span: L291
+  original_quote: 为商务印书馆及其他出版商工作的排印工人努力创造更多便于使用的字体，不过，他们所获得的成功却极为有限，而且，原始的传教士宋体字也在日本人的帮助下经过了多次修改，成为了汉字与日文最为常用的字体。
+  claim_scope: basic_fact
+  accessed_date: null
+- evidence_id: evd-chinese-typeface-limited-repertoire-004
+  field: 创作过程/仿宋
+  source_id: ch35-asia-china-siam
+  source_span: L291
+  original_quote: 作为对早期宋体字的模仿成果，由个人创造的仿宋体（1916）成为中华书局购买使用的最为重要的字体（图35.10）。
+  claim_scope: basic_fact
+  accessed_date: null

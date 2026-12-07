@@ -1,0 +1,32 @@
+# 证据表 · manifesto-of-futurism
+# 生成：scripts/build_evidence.py（evidence_id / source_id / source_span / original_quote 不要手改）
+# 手填：field =「<字段组>/<项目>」，claim_scope = 五级之一
+# 空 field 或空 claim_scope 视为未登记，check_evidence.py 报 E。
+schema_version: 1
+kind: evidence-table
+ku_id: publications/manifesto-of-futurism.md
+ku_type: publication
+doc_id: ch18-avant-garde
+independence_group: book_ch18-avant-garde
+evidence:
+- evidence_id: evd-manifesto-of-futurism-001
+  field: 基本信息/发表
+  source_id: ch18-avant-garde
+  source_span: L210
+  original_quote: 1909年2月，菲利波·托马索·马里内蒂（Filippo Tommaso Marinetti, 1876—1944年）在法国《费加罗报》（Le Figaro）发表了未来主义运动（Futurist movement）宣言，他清楚这将比在他的家乡意大利尝试类似的事情获得更广泛的受众和更多的宣传度（图18.09）。
+  claim_scope: basic_fact
+  accessed_date: null
+- evidence_id: evd-manifesto-of-futurism-002
+  field: 创作过程/主张
+  source_id: ch18-avant-garde
+  source_span: L214
+  original_quote: 马里内蒂发表在《费加罗报》的未来主义宣言继续了他反对过去的斗争，同时宣布新世界是速度、战争和暴力的世界。
+  claim_scope: basic_fact
+  accessed_date: null
+- evidence_id: evd-manifesto-of-futurism-003
+  field: 创作过程/新世界
+  source_id: ch18-avant-garde
+  source_span: L214
+  original_quote: 宣言富含侵略性的隐喻以及挑战了对于美的传统观念，马里内蒂的宣言“一个在散弹上呼啸的汽车似乎比胜利女神更
+  claim_scope: basic_fact
+  accessed_date: null

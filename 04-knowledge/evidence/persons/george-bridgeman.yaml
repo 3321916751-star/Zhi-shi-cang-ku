@@ -1,0 +1,39 @@
+# 证据表 · george-bridgeman
+# 生成：scripts/build_evidence.py（evidence_id / source_id / source_span / original_quote 不要手改）
+# 手填：field =「<字段组>/<项目>」，claim_scope = 五级之一
+# 空 field 或空 claim_scope 视为未登记，check_evidence.py 报 E。
+schema_version: 1
+kind: evidence-table
+ku_id: persons/george-bridgeman.md
+ku_type: person
+doc_id: ch31-commonwealth
+independence_group: book_ch31-commonwealth
+evidence:
+- evidence_id: evd-george-bridgeman-001
+  field: 创作过程/移居
+  source_id: ch31-commonwealth
+  source_span: L686
+  original_quote: 布里奇曼是一个英国人，于20世纪20年代中期来到了新西兰。
+  claim_scope: basic_fact
+  accessed_date: null
+- evidence_id: evd-george-bridgeman-002
+  field: 创作过程/总监
+  source_id: ch31-commonwealth
+  source_span: L686
+  original_quote: 在经历 了电影工艺公司和旅游与宣传部的工作后，他成为了政府国家宣传工作室（National Publicity Studios）的艺术总监，制作关于健康和安全主题的海报。
+  claim_scope: basic_fact
+  accessed_date: null
+- evidence_id: evd-george-bridgeman-003
+  field: 创作过程/代表作
+  source_id: ch31-commonwealth
+  source_span: L686
+  original_quote: 布里奇曼的代表作是20世纪40年代的几张海报，海报通过展示鲁莽驾驶的灾难性后果——一个悲痛欲绝的司机抱着一个死去的小女孩，旁边还有一辆失控的汽车，来达到促进驾车安全的目的。
+  claim_scope: basic_fact
+  accessed_date: null
+- evidence_id: evd-george-bridgeman-004
+  field: 创作过程/字体
+  source_id: ch31-commonwealth
+  source_span: L686
+  original_quote: 作为一名设计师，他深知字体设计的重要性，并且在自己的海报中运用自如。
+  claim_scope: basic_fact
+  accessed_date: null

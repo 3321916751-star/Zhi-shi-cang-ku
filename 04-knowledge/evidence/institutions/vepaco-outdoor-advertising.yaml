@@ -1,0 +1,32 @@
+# 证据表 · vepaco-outdoor-advertising
+# 生成：scripts/build_evidence.py（evidence_id / source_id / source_span / original_quote 不要手改）
+# 手填：field =「<字段组>/<项目>」，claim_scope = 五级之一
+# 空 field 或空 claim_scope 视为未登记，check_evidence.py 报 E。
+schema_version: 1
+kind: evidence-table
+ku_id: institutions/vepaco-outdoor-advertising.md
+ku_type: institution
+doc_id: ch30-latin-america-south
+independence_group: book_ch30-latin-america-south
+evidence:
+- evidence_id: evd-vepaco-outdoor-advertising-001
+  field: 创作过程/率先
+  source_id: ch30-latin-america-south
+  source_span: L438
+  original_quote: 从 1925 年开始，委内瑞拉公共广告公司（Vepaco）率先推出户外广告。
+  claim_scope: basic_fact
+  accessed_date: null
+- evidence_id: evd-vepaco-outdoor-advertising-002
+  field: 创作过程/广告牌
+  source_id: ch30-latin-america-south
+  source_span: L438
+  original_quote: 他们利用在城市以及路边建造的广告牌宣传新型企业客户的产品，例如壳牌石油公司和红旗香烟（Bandera Roja）的产品。
+  claim_scope: basic_fact
+  accessed_date: null
+- evidence_id: evd-vepaco-outdoor-advertising-003
+  field: 创作过程/插图
+  source_id: ch30-latin-america-south
+  source_span: L438
+  original_quote: 其活动特色是拉斐尔·里奥罗·奥拉马斯设计的临时插图。
+  claim_scope: basic_fact
+  accessed_date: null

@@ -1,0 +1,40 @@
+# 证据表 · cassandre
+# 生成：scripts/build_evidence.py（evidence_id / source_id / source_span / original_quote 不要手改）
+# 手填：field =「<字段组>/<项目>」，claim_scope = 五级之一
+# 空 field 或空 claim_scope 视为未登记，check_evidence.py 报 E。
+schema_version: 1
+kind: evidence-table
+ku_id: persons/cassandre.md
+ku_type: person
+doc_id: ch22-france
+independence_group: book_ch22-france
+evidence:
+- evidence_id: evd-cassandre-001
+  field: 基本信息/身份
+  source_id: ch22-france
+  source_span: L310
+  original_quote: 一些艺术家，如让·迪兰（Jean d'Ylen, 1886—1938）和亨利·勒·莫尼耶（Henri Le Monnier, 1893—1978）只是延续了卡皮耶罗的风格，而另外一些，尤其是A.M.卡桑德拉（A.M.Cassandre, 1901—1968）、让·卡吕（Jean Carlu, 1900—1997）、保罗·柯林（PaulColin, 1892—1985）和查尔斯·卢波（Charles
+    Loupot, 1892—1962）明显偏离了这种风格。
+  claim_scope: basic_fact
+  accessed_date: null
+- evidence_id: evd-cassandre-002
+  field: 创作过程/手法
+  source_id: ch22-france
+  source_span: L312
+  original_quote: 为了表现这份报纸传递新闻的速度，他选择了一个电报线连接耳朵的男人头部。
+  claim_scope: basic_fact
+  accessed_date: null
+- evidence_id: evd-cassandre-003
+  field: 创作过程/作品
+  source_id: ch22-france
+  source_span: L314
+  original_quote: 卡桑德拉的海报精于通过图像和文字的片段创造一种全新的海报语言。
+  claim_scope: basic_fact
+  accessed_date: null
+- evidence_id: evd-cassandre-004
+  field: 创作过程/字体
+  source_id: ch22-france
+  source_span: L324
+  original_quote: 大多数情况下，他喜欢厚重的无衬线字体，它们并不 给他的构成增加任何无关的装饰元素。
+  claim_scope: basic_fact
+  accessed_date: null

@@ -1,0 +1,39 @@
+# 证据表 · marcel-duchamp
+# 生成：scripts/build_evidence.py（evidence_id / source_id / source_span / original_quote 不要手改）
+# 手填：field =「<字段组>/<项目>」，claim_scope = 五级之一
+# 空 field 或空 claim_scope 视为未登记，check_evidence.py 报 E。
+schema_version: 1
+kind: evidence-table
+ku_id: persons/marcel-duchamp.md
+ku_type: person
+doc_id: ch18-avant-garde
+independence_group: book_ch18-avant-garde
+evidence:
+- evidence_id: evd-marcel-duchamp-001
+  field: 基本信息/身份
+  source_id: ch18-avant-garde
+  source_span: L590
+  original_quote: 国际现代艺术展览会(International Exhibition of Modern Art)，又称军械库展览，于1913年在纽约开幕，法国艺术家马塞尔·杜尚（Marcel Duchamp, 1887—1968年）的绘画作品《下楼梯的裸女》（Nude Descending a Staircase）引起了人们的一片哗然。
+  claim_scope: basic_fact
+  accessed_date: null
+- evidence_id: evd-marcel-duchamp-002
+  field: 创作过程/观念
+  source_id: ch18-avant-garde
+  source_span: L590
+  original_quote: 1913年，杜尚建造了他的第一个“现成品”（readymades），日常生活的对象，如瓶架和安装在凳子上的自行车轮，他宣称是艺术，因为他把他们放在了展览上。
+  claim_scope: basic_fact
+  accessed_date: null
+- evidence_id: evd-marcel-duchamp-003
+  field: 创作过程/观念
+  source_id: ch18-avant-garde
+  source_span: L592
+  original_quote: 杜尚的语言表达的主要主张是艺术可以是一个想法，也可以是一个对象。
+  claim_scope: basic_fact
+  accessed_date: null
+- evidence_id: evd-marcel-duchamp-004
+  field: 创作过程/观念
+  source_id: ch18-avant-garde
+  source_span: L592
+  original_quote: 他向纽约独立艺术家协会（New York's Society of Independent Artists）组织的一个展览提交了一个瓷质小便池，将这一说法推到极限。
+  claim_scope: basic_fact
+  accessed_date: null

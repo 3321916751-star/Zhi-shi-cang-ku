@@ -1,0 +1,32 @@
+# 证据表 · cuban-print-adaptation
+# 生成：scripts/build_evidence.py（evidence_id / source_id / source_span / original_quote 不要手改）
+# 手填：field =「<字段组>/<项目>」，claim_scope = 五级之一
+# 空 field 或空 claim_scope 视为未登记，check_evidence.py 报 E。
+schema_version: 1
+kind: evidence-table
+ku_id: terms/cuban-print-adaptation.md
+ku_type: term
+doc_id: ch29-latin-america-caribbean
+independence_group: book_ch29-latin-america-caribbean
+evidence:
+- evidence_id: evd-cuban-print-adaptation-001
+  field: 基本信息/设计地
+  source_id: ch29-latin-america-caribbean
+  source_span: L88
+  original_quote: 对于印刷类广告来说，平面图形常常是在纽约进行设计，设计原稿也将进行适合于古巴消费者的修改，并翻译成西班牙语。
+  claim_scope: basic_fact
+  accessed_date: null
+- evidence_id: evd-cuban-print-adaptation-002
+  field: 创作过程/领先
+  source_id: ch29-latin-america-caribbean
+  source_span: L88
+  original_quote: 由于美国广告公司在古巴有很大基数，所以古巴对于最新广告技术的应用通常会比其他拉丁美洲国家要早许多年。
+  claim_scope: basic_fact
+  accessed_date: null
+- evidence_id: evd-cuban-print-adaptation-003
+  field: 创作过程/消费者
+  source_id: ch29-latin-america-caribbean
+  source_span: L88
+  original_quote: 因此，古巴发展出一个能够把握时尚趋势的复杂消费者群体，他们的生活方式深受最新的美国时尚潮流影响。
+  claim_scope: basic_fact
+  accessed_date: null

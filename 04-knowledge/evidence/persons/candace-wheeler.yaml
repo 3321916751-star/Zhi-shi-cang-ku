@@ -1,0 +1,46 @@
+# 证据表 · candace-wheeler
+# 生成：scripts/build_evidence.py（evidence_id / source_id / source_span / original_quote 不要手改）
+# 手填：field =「<字段组>/<项目>」，claim_scope = 五级之一
+# 空 field 或空 claim_scope 视为未登记，check_evidence.py 报 E。
+schema_version: 1
+kind: evidence-table
+ku_id: persons/candace-wheeler.md
+ku_type: person
+doc_id: ch13-united-states
+independence_group: book_ch13-united-states
+evidence:
+- evidence_id: evd-candace-wheeler-001
+  field: 题名/中文名
+  source_id: ch13-united-states
+  source_span: L232
+  original_quote: 百年博览会的陶瓷展给玛丽·路易丝·麦克劳林留下了深刻的印象，并且使辛辛那提成为女性陶瓷画工中心，而伦敦的皇家艺术刺绣学校的女学生做的刺绣展对坎迪斯·惠勒（Candace Wheeler, 1827—1923年）来说有着天翻地覆的影响，使她在装饰艺术领域为女性创造新的机会。
+  claim_scope: basic_fact
+  accessed_date: null
+- evidence_id: evd-candace-wheeler-002
+  field: 创作过程/协会
+  source_id: ch13-united-states
+  source_span: L234
+  original_quote: 百年博览会之后的第二年，惠勒在纽约建立了装饰艺术协会。
+  claim_scope: basic_fact
+  accessed_date: null
+- evidence_id: evd-candace-wheeler-003
+  field: 创作过程/蒂芙尼合作
+  source_id: ch13-united-states
+  source_span: L236
+  original_quote: 到了1879年，惠勒已经与路易斯·康福特·蒂芙尼（Louis Comfort Tiffany）合作。
+  claim_scope: basic_fact
+  accessed_date: null
+- evidence_id: evd-candace-wheeler-004
+  field: 创作过程/艺术家联盟
+  source_id: ch13-united-states
+  source_span: L240
+  original_quote: 1883年，惠勒与蒂芙尼分道扬镳，并建立 了艺术家联盟，而这正是蒂芙尼从他的公司名称中去掉的一个称谓。
+  claim_scope: basic_fact
+  accessed_date: null
+- evidence_id: evd-candace-wheeler-005
+  field: 创作过程/世博会
+  source_id: ch13-united-states
+  source_span: L509
+  original_quote: 追随费城百年博览会的脚步，芝加哥博览会也有一个妇女馆，其室内环境由坎迪斯·惠勒（Candace Wheeler）规划和设计。
+  claim_scope: basic_fact
+  accessed_date: null

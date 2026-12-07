@@ -1,0 +1,39 @@
+# 证据表 · short-flying-boats
+# 生成：scripts/build_evidence.py（evidence_id / source_id / source_span / original_quote 不要手改）
+# 手填：field =「<字段组>/<项目>」，claim_scope = 五级之一
+# 空 field 或空 claim_scope 视为未登记，check_evidence.py 报 E。
+schema_version: 1
+kind: evidence-table
+ku_id: works/short-flying-boats.md
+ku_type: work
+doc_id: ch23-britain
+independence_group: book_ch23-britain
+evidence:
+- evidence_id: evd-short-flying-boats-001
+  field: 创作过程/航线
+  source_id: ch23-britain
+  source_span: L307
+  original_quote: 1929年，航空公司在从伦敦到卡拉奇的航线上首次引进了这种服务，其航线是加尔各答S8，其机型是由肖特兄弟公司（Short Brothers）生产的三个引擎的双翼飞机。
+  claim_scope: basic_fact
+  accessed_date: null
+- evidence_id: evd-short-flying-boats-002
+  field: 创作过程/改进
+  source_id: ch23-britain
+  source_span: L309
+  original_quote: 肖特兄弟公司继续改进“飞船”系列航班，到1936年，帝国航空公司发展了一种四引擎高双翼的飞机，在当时被称为“世界上最为奢华的航班”，装备方面有众多周知的S23号帝国飞行体，与早期的S8双翼飞机完全不一样。
+  claim_scope: basic_fact
+  accessed_date: null
+- evidence_id: evd-short-flying-boats-003
+  field: 创作过程/机舱
+  source_id: ch23-britain
+  source_span: L309
+  original_quote: 船体设计成流线型的样式，与美国DC-3设计相同，最有名的还是宽敞的舞会大厅、抽烟室以及舒适的座位（图23.14）。
+  claim_scope: basic_fact
+  accessed_date: null
+- evidence_id: evd-short-flying-boats-004
+  field: 基本信息/机型
+  source_id: ch23-britain
+  source_span: L309
+  original_quote: 有可以躺下的座椅、软垫扶手和头靠设计，这与早期帝国航空机舱中装置的藤椅不知要舒服到哪里去了。
+  claim_scope: basic_fact
+  accessed_date: null

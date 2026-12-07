@@ -1,0 +1,5350 @@
+doc_id: ch14-canada-australia-nz
+generated_by: scripts/scan_candidates.py
+rule: 词形信号只用于召回；type_hint 不构成类型判断，见 decisions.yaml
+counts:
+  candidates: 341
+candidates:
+- name: 《公报》
+  name_en: ''
+  names_in_text:
+  - 《公报》
+  type_hint: publication
+  hint_by:
+  - 书名号
+  segments:
+  - c14.s11.p07
+  - c14.s11.p08
+  lines:
+  - 286
+  - 288
+  sample_sentence: 在所有19世纪的刊物中，无论是幽默、文学，还是画报，对澳大利亚受众影响最大的是一种名为《公报》（Bulletin）的周刊。
+  mentions: 8
+  status: candidate
+  figures: []
+- name: 联邦
+  name_en: ''
+  names_in_text:
+  - 联邦
+  type_hint: place
+  hint_by:
+  - 地名后缀「邦」
+  segments:
+  - c14.s06.p03
+  - c14.s06.p05
+  - c14.s07.p12
+  - c14.s09.p03
+  - c14.s11.p08
+  lines:
+  - 146
+  - 150
+  - 202
+  - 234
+  - 288
+  sample_sentence: 各殖民地在联邦建立之前彼此龙争虎斗，而它的建立使澳大利亚成为一个统一的全国市场，大大促进了制造业的成长。
+  mentions: 6
+  status: candidate
+  figures: []
+- name: 《加拿大新闻画报》
+  name_en: ''
+  names_in_text:
+  - 《加拿大新闻画报》
+  type_hint: publication
+  hint_by:
+  - 书名号
+  segments:
+  - c14.s03.p07
+  - c14.s03.p08
+  - c14.s03.p09
+  lines:
+  - 106
+  - 116
+  - 118
+  sample_sentence: 总的来说，加拿大印刷和插图的发展源于其他地方革新的启示。
+  mentions: 4
+  status: candidate
+  figures:
+  - 图14.06
+- name: 《伦敦新闻画报》
+  name_en: ''
+  names_in_text:
+  - 《伦敦新闻画报》
+  type_hint: publication
+  hint_by:
+  - 书名号
+  segments:
+  - c14.s03.p03
+  - c14.s03.p07
+  - c14.s11.p05
+  lines:
+  - 90
+  - 106
+  - 274
+  sample_sentence: 平版印刷于1832年引进加拿大，在此之前，报纸杂志的插图主要由线雕师制作，他们大多来自于英国。
+  mentions: 3
+  status: candidate
+  figures: []
+- name: 《克拉里恩》
+  name_en: ''
+  names_in_text:
+  - 《克拉里恩》
+  type_hint: publication
+  hint_by:
+  - 书名号
+  segments:
+  - c14.s11.p03
+  - c14.s11.p04
+  lines:
+  - 270
+  - 272
+  sample_sentence: 《潘趣》在澳大利亚的七十二变催生了其他的一些幽默杂志，以及加入了一些幽默画的严肃杂志。
+  mentions: 3
+  status: candidate
+  figures: []
+- name: 《格里普》
+  name_en: ''
+  names_in_text:
+  - 《格里普》
+  type_hint: publication
+  hint_by:
+  - 书名号
+  segments:
+  - c14.s03.p09
+  lines:
+  - 118
+  sample_sentence: 有些刊物在模仿《加拿大新闻画报》，包括《多米宁画报》（Dominion Illustrated）、《图说加拿大》（Canadian Graphic）以及开始时是
+  mentions: 3
+  status: candidate
+  figures: []
+- name: 《潘趣》
+  name_en: ''
+  names_in_text:
+  - 《潘趣》
+  type_hint: publication
+  hint_by:
+  - 书名号
+  segments:
+  - c14.s11.p02
+  - c14.s11.p03
+  - c14.s11.p08
+  lines:
+  - 262
+  - 270
+  - 288
+  sample_sentence: 除了报纸，还有大批的期刊，从幽默杂志到带插图的周刊和月刊，一应俱全。
+  mentions: 3
+  status: candidate
+  figures: []
+- name: 冷冻技术
+  name_en: ''
+  names_in_text:
+  - 冷冻技术
+  type_hint: procedure
+  hint_by:
+  - 词尾「技术」
+  segments:
+  - c14.s07.p07
+  - c14.s13.p04
+  - c14.s13.p05
+  lines:
+  - 187
+  - 338
+  - 340
+  sample_sentence: 詹姆斯·哈里森（James Harrison, 1816—1893年）率先发展了冷冻技术，使肉类、奶制品及其他产品可以深度冻结，以至可以远销欧洲，这大大激发了澳
+  mentions: 3
+  status: candidate
+  figures: []
+- name: 英联邦
+  name_en: ''
+  names_in_text:
+  - 英联邦
+  type_hint: place
+  hint_by:
+  - 地名后缀「邦」
+  - 引号内术语
+  segments:
+  - c14.s02.p20
+  - c14.s02.p23
+  lines:
+  - 53
+  - 79
+  sample_sentence: 加拿大在19世纪生产的大多数产品都衍生于美国专利，而不是出自原创与发明。
+  mentions: 3
+  status: candidate
+  figures: []
+- name: 《南十字星报》
+  name_en: ''
+  names_in_text:
+  - 《南十字星报》
+  type_hint: publication
+  hint_by:
+  - 书名号
+  segments:
+  - c14.s14.p01
+  - c14.s14.p02
+  lines:
+  - 377
+  - 379
+  sample_sentence: 早期的新西兰印刷商做了许多给皈依基督教的毛利人印刷圣经和赞美诗的工作。
+  mentions: 2
+  status: candidate
+  figures: []
+- name: 《南十字星日报》
+  name_en: ''
+  names_in_text:
+  - 《南十字星日报》
+  type_hint: publication
+  hint_by:
+  - 书名号
+  segments:
+  - c14.s14.p02
+  lines:
+  - 379
+  sample_sentence: Zealander）的自由思想势同水火。
+  mentions: 2
+  status: candidate
+  figures: []
+- name: 《哈丁新西兰年鉴》
+  name_en: ''
+  names_in_text:
+  - 《哈丁新西兰年鉴》
+  type_hint: publication
+  hint_by:
+  - 书名号
+  segments:
+  - c14.s14.p04
+  - c14.s14.p05
+  lines:
+  - 383
+  - 385
+  sample_sentence: 新西兰在19世纪后期最杰出的排版专家是罗伯特·库普兰·哈丁（Robert Coupland Harding, 1849—1916年），事实上他也是一个获得国际承
+  mentions: 2
+  status: candidate
+  figures: []
+- name: 《怀唐伊条约》
+  name_en: ''
+  names_in_text:
+  - 《怀唐伊条约》
+  type_hint: publication
+  hint_by:
+  - 书名号
+  segments:
+  - c14.s13.p02
+  - c14.s14.p01
+  lines:
+  - 334
+  - 377
+  sample_sentence: 在英国海军军官和探险家詹姆斯·库克（James Cook）中尉在1769年至1770年之间的那次航行之后，以英国人为主的欧洲人就开始登陆新西兰。
+  mentions: 2
+  status: candidate
+  figures: []
+- name: 《排字工》
+  name_en: ''
+  names_in_text:
+  - 《排字工》
+  type_hint: publication
+  hint_by:
+  - 书名号
+  segments:
+  - c14.s14.p05
+  - c14.s14.p09
+  lines:
+  - 385
+  - 396
+  sample_sentence: 《哈丁新西兰年鉴》在版式和印刷上出类拔萃。
+  mentions: 2
+  status: candidate
+  figures: []
+- name: 《新西兰人报》
+  name_en: ''
+  names_in_text:
+  - 《新西兰人报》
+  type_hint: publication
+  hint_by:
+  - 书名号
+  segments:
+  - c14.s14.p01
+  - c14.s14.p02
+  lines:
+  - 377
+  - 379
+  sample_sentence: 早期的新西兰印刷商做了许多给皈依基督教的毛利人印刷圣经和赞美诗的工作。
+  mentions: 2
+  status: candidate
+  figures: []
+- name: 《新西兰先驱报》
+  name_en: ''
+  names_in_text:
+  - 《新西兰先驱报》
+  type_hint: publication
+  hint_by:
+  - 书名号
+  segments:
+  - c14.s14.p01
+  - c14.s14.p02
+  lines:
+  - 377
+  - 379
+  sample_sentence: 早期的新西兰印刷商做了许多给皈依基督教的毛利人印刷圣经和赞美诗的工作。
+  mentions: 2
+  status: candidate
+  figures: []
+- name: 《澳大利亚杂志》
+  name_en: ''
+  names_in_text:
+  - 《澳大利亚杂志》
+  type_hint: publication
+  hint_by:
+  - 书名号
+  segments:
+  - c14.s11.p03
+  - c14.s11.p04
+  lines:
+  - 270
+  - 272
+  sample_sentence: 《潘趣》在澳大利亚的七十二变催生了其他的一些幽默杂志，以及加入了一些幽默画的严肃杂志。
+  mentions: 2
+  status: candidate
+  figures: []
+- name: 《风景如画的加拿大》
+  name_en: ''
+  names_in_text:
+  - 《风景如画的加拿大》
+  type_hint: publication
+  hint_by:
+  - 书名号
+  segments:
+  - c14.s03.p04
+  lines:
+  - 92
+  sample_sentence: 木版也是《风景如画的加拿大》（Picturesque Canada）的主要印刷媒介，这本杂志被认为是那个时代最为雄心勃勃的刊物（图14.05）。
+  mentions: 2
+  status: candidate
+  figures:
+  - 图14.05
+- name: 之家
+  name_en: ''
+  names_in_text:
+  - 之家
+  type_hint: term
+  hint_by:
+  - 引号内术语
+  segments:
+  - c14.s08.p02
+  lines:
+  - 216
+  sample_sentence: 安·加尔巴利（Ann Galbally）曾说，到了19世纪80年代，唯美主义文艺思潮的室内装饰已遍布墨尔本，那里有像卡里左克这样的店铺，他们出售的布匹和物件在英
+  mentions: 2
+  status: candidate
+  figures: []
+- name: 乔治·兰伯特
+  name_en: George Lambert
+  names_in_text:
+  - 乔治·兰伯特
+  - George Lambert
+  type_hint: person
+  hint_by:
+  - 中文名+括号英文名+生卒年1873—1930
+  segments:
+  - c14.s11.p04
+  - c14.s11.p08
+  lines:
+  - 272
+  - 288
+  sample_sentence: 《澳大利亚杂志》设定了一种所谓纯艺术封面设计的高标准，但它仅在1899年持续了6期。
+  mentions: 2
+  status: candidate
+  figures: []
+- name: 凯利
+  name_en: J.D.Kelly
+  names_in_text:
+  - 凯利
+  - J.D.Kelly
+  type_hint: person
+  hint_by:
+  - 中文名+括号英文名+生卒年1863—1932
+  segments:
+  - c14.s03.p06
+  - c14.s03.p11
+  lines:
+  - 104
+  - 122
+  sample_sentence: 另一种印刷技术的采用为书籍、地图和地图册的出版商开启了新的机遇，这就是平版印刷术。
+  mentions: 2
+  status: candidate
+  figures: []
+- name: 印刷技术
+  name_en: ''
+  names_in_text:
+  - 印刷技术
+  type_hint: procedure
+  hint_by:
+  - 词尾「技术」
+  segments:
+  - c14.s03.p06
+  - c14.s04.p03
+  lines:
+  - 104
+  - 130
+  sample_sentence: 另一种印刷技术的采用为书籍、地图和地图册的出版商开启了新的机遇，这就是平版印刷术。
+  mentions: 2
+  status: candidate
+  figures: []
+- name: 复制技术
+  name_en: ''
+  names_in_text:
+  - 复制技术
+  type_hint: procedure
+  hint_by:
+  - 词尾「技术」
+  segments:
+  - c14.s03.p05
+  - c14.s04.p03
+  lines:
+  - 102
+  - 130
+  sample_sentence: 随着多伦多刻版公司的拓展，弗雷德里克·布里格登（Frederick Brigden）采用了最新的复制技术，包括摄影和照相凸版印刷。
+  mentions: 2
+  status: candidate
+  figures: []
+- name: 威尔·布拉德利
+  name_en: Will Bradley
+  names_in_text:
+  - 威尔·布拉德利
+  - Will Bradley
+  type_hint: person
+  hint_by:
+  - 中文名+括号英文名
+  segments:
+  - c14.s03.p10
+  - c14.s11.p04
+  lines:
+  - 120
+  - 272
+  sample_sentence: 有一些格里普有限公司的职员从属于多伦多艺术学生联盟，该联盟在1893年至1904年之间出版的年历成为工艺美术运动和新艺术运动对加拿大施加影响的端口。
+  mentions: 2
+  status: candidate
+  figures: []
+- name: 布朗
+  name_en: J.J.Brown
+  names_in_text:
+  - 布朗
+  - J.J.Brown
+  type_hint: term
+  hint_by:
+  - 中文名+括号英文名
+  segments:
+  - c14.s02.p09
+  - c14.s16.p01
+  lines:
+  - 31
+  - 429
+  sample_sentence: 加拿大人最早是在19世纪50年代开始建造火车机车的，尽管他们采用的设计来自其他地方，尤其是英国和美国。
+  mentions: 2
+  status: candidate
+  figures: []
+- name: 弗雷德里克·布里格登
+  name_en: Frederick Brigden Sr.
+  names_in_text:
+  - 弗雷德里克·布里格登
+  - Frederick Brigden Sr.
+  - Frederick Brigden
+  type_hint: person
+  hint_by:
+  - 中文名+括号英文名+生卒年1841—1917
+  - 中文名+括号英文名
+  segments:
+  - c14.s03.p03
+  - c14.s03.p05
+  lines:
+  - 90
+  - 102
+  sample_sentence: 平版印刷于1832年引进加拿大，在此之前，报纸杂志的插图主要由线雕师制作，他们大多来自于英国。
+  mentions: 2
+  status: candidate
+  figures: []
+- name: 沙漠
+  name_en: ''
+  names_in_text:
+  - 沙漠
+  type_hint: place
+  hint_by:
+  - 地名后缀「沙漠」
+  segments:
+  - c14.s07.p01
+  - c14.s16.p02
+  lines:
+  - 154
+  - 431
+  sample_sentence: 在第一批英国开拓者到达之时，北美大陆的印第安人就已经居住在那里了，同样，澳大利亚原住民实则是澳洲的初创者。
+  mentions: 2
+  status: candidate
+  figures: []
+- name: 澳大利亚工业
+  name_en: ''
+  names_in_text:
+  - 澳大利亚工业
+  type_hint: procedure
+  hint_by:
+  - 词尾「工业」
+  segments:
+  - c14.s07.p09
+  - c14.s16.p03
+  lines:
+  - 191
+  - 433
+  sample_sentence: 这种将国内培养的发明创造拿到国外进行生产的趋势妨碍了澳大利亚工业的发展。
+  mentions: 2
+  status: candidate
+  figures: []
+- name: 限公司
+  name_en: Grip Ltd
+  names_in_text:
+  - 限公司
+  - Grip Ltd
+  - Kosmic Co.
+  type_hint: person
+  hint_by:
+  - 中文名+括号英文名
+  segments:
+  - c14.s03.p09
+  - c14.s08.p02
+  lines:
+  - 118
+  - 216
+  sample_sentence: 有些刊物在模仿《加拿大新闻画报》，包括《多米宁画报》（Dominion Illustrated）、《图说加拿大》（Canadian Graphic）以及开始时是
+  mentions: 2
+  status: candidate
+  figures: []
+- name: 麦克唐纳
+  name_en: John A. MacDonald
+  names_in_text:
+  - 麦克唐纳
+  - John A. MacDonald
+  - John A. McDonald
+  type_hint: person
+  hint_by:
+  - 中文名+括号英文名
+  segments:
+  - c14.s02.p13
+  - c14.s03.p09
+  lines:
+  - 39
+  - 118
+  sample_sentence: 为促进加拿大的工业化，约翰·A.麦克唐纳（John A. MacDonald）的保守党政府引入了一种民族主义的“发展方案”，以发展加拿大的工业生产替代进口。
+  mentions: 2
+  status: candidate
+  figures: []
+- name: Banjo
+  name_en: ''
+  names_in_text:
+  - Banjo
+  type_hint: term
+  hint_by:
+  - 引号内术语
+  segments:
+  - c14.s11.p07
+  lines:
+  - 286
+  sample_sentence: 在所有19世纪的刊物中，无论是幽默、文学，还是画报，对澳大利亚受众影响最大的是一种名为《公报》（Bulletin）的周刊。
+  mentions: 1
+  status: candidate
+  figures: []
+- name: Coo-ee
+  name_en: ''
+  names_in_text:
+  - Coo-ee
+  type_hint: term
+  hint_by:
+  - 引号内术语
+  segments:
+  - c14.s12.p08
+  lines:
+  - 321
+  sample_sentence: 另外一种影射澳大利亚内陆生活的东西是澳洲原住民，他们的形象出现在与土著文化毫不相干的产品上，带有刻意的反讽，这些产品包括成药、出口肉类、茶叶和黄油。
+  mentions: 1
+  status: candidate
+  figures: []
+- name: Hop
+  name_en: ''
+  names_in_text:
+  - Hop
+  type_hint: term
+  hint_by:
+  - 引号内术语
+  segments:
+  - c14.s11.p08
+  lines:
+  - 288
+  sample_sentence: 像以前的各种《潘趣》一样，《公报》也培养了一批澳大利亚出版界首屈一指的漫画家。
+  mentions: 1
+  status: candidate
+  figures: []
+- name: kapai
+  name_en: ''
+  names_in_text:
+  - kapai
+  type_hint: term
+  hint_by:
+  - 引号内术语
+  segments:
+  - c14.s14.p10
+  lines:
+  - 398
+  sample_sentence: 报纸和期刊的兴办得到各类广告的支持，其中数量最多的是啤酒公司、食品和成药生产商、烟草公司，以及肥皂和洗涤剂一类家用产品的制造商。
+  mentions: 1
+  status: candidate
+  figures: []
+- name: 《一家全球性公司：梅西·弗格森公司的国际发展史》
+  name_en: ''
+  names_in_text:
+  - 《一家全球性公司：梅西·弗格森公司的国际发展史》
+  type_hint: publication
+  hint_by:
+  - 书名号
+  segments:
+  - c14.s16.p01
+  lines:
+  - 429
+  sample_sentence: '有关20世纪初加拿大工业化及发明的书籍和文章包括J.J.布朗(J.J.Brown)的《流亡的想法:加拿大发明的历史》（Ideas in Exile: A His'
+  mentions: 1
+  status: candidate
+  figures: []
+- name: 《书籍装饰插图》
+  name_en: ''
+  names_in_text:
+  - 《书籍装饰插图》
+  type_hint: publication
+  hint_by:
+  - 书名号
+  segments:
+  - c14.s03.p10
+  lines:
+  - 120
+  sample_sentence: 有一些格里普有限公司的职员从属于多伦多艺术学生联盟，该联盟在1893年至1904年之间出版的年历成为工艺美术运动和新艺术运动对加拿大施加影响的端口。
+  mentions: 1
+  status: candidate
+  figures: []
+- name: 《伦敦先驱报》
+  name_en: ''
+  names_in_text:
+  - 《伦敦先驱报》
+  type_hint: publication
+  hint_by:
+  - 书名号
+  segments:
+  - c14.s11.p02
+  lines:
+  - 262
+  sample_sentence: 除了报纸，还有大批的期刊，从幽默杂志到带插图的周刊和月刊，一应俱全。
+  mentions: 1
+  status: candidate
+  figures: []
+- name: 《先知从沙漠来：澳大利亚的创造精神，1788—1972》
+  name_en: ''
+  names_in_text:
+  - 《先知从沙漠来：澳大利亚的创造精神，1788—1972》
+  type_hint: publication
+  hint_by:
+  - 书名号
+  segments:
+  - c14.s16.p02
+  lines:
+  - 431
+  sample_sentence: 我在研究中所参考的关于早期澳大利亚工业化的书籍有：彼得·科克伦（Peter Cochrane）的《工业化与依存关系：澳大利亚经济发展之路，1870—1939》（
+  mentions: 1
+  status: candidate
+  figures: []
+- name: 《克里语音律的赞美诗》
+  name_en: ''
+  names_in_text:
+  - 《克里语音律的赞美诗》
+  type_hint: publication
+  hint_by:
+  - 书名号
+  segments:
+  - c14.s03.p01
+  lines:
+  - 86
+  sample_sentence: 加拿大印刷业的发展归功于一些个体企业家。
+  mentions: 1
+  status: candidate
+  figures: []
+- name: 《内陆印刷商》
+  name_en: ''
+  names_in_text:
+  - 《内陆印刷商》
+  type_hint: publication
+  hint_by:
+  - 书名号
+  segments:
+  - c14.s14.p09
+  lines:
+  - 396
+  sample_sentence: 他是第一个为在新西兰建立标准化铸字和造纸衡量系统而奔走的人。
+  mentions: 1
+  status: candidate
+  figures: []
+- name: 《军舰鸟报》
+  name_en: ''
+  names_in_text:
+  - 《军舰鸟报》
+  type_hint: publication
+  hint_by:
+  - 书名号
+  segments:
+  - c14.s14.p02
+  lines:
+  - 379
+  sample_sentence: Zealander）的自由思想势同水火。
+  mentions: 1
+  status: candidate
+  figures: []
+- name: 《制造商：20世纪60年代的澳大利亚制造业成就》
+  name_en: ''
+  names_in_text:
+  - 《制造商：20世纪60年代的澳大利亚制造业成就》
+  type_hint: publication
+  hint_by:
+  - 书名号
+  segments:
+  - c14.s16.p02
+  lines:
+  - 431
+  sample_sentence: 我在研究中所参考的关于早期澳大利亚工业化的书籍有：彼得·科克伦（Peter Cochrane）的《工业化与依存关系：澳大利亚经济发展之路，1870—1939》（
+  mentions: 1
+  status: candidate
+  figures: []
+- name: 《加拿大商业史，1867—1914》
+  name_en: ''
+  names_in_text:
+  - 《加拿大商业史，1867—1914》
+  type_hint: publication
+  hint_by:
+  - 书名号
+  segments:
+  - c14.s16.p01
+  lines:
+  - 429
+  sample_sentence: '有关20世纪初加拿大工业化及发明的书籍和文章包括J.J.布朗(J.J.Brown)的《流亡的想法:加拿大发明的历史》（Ideas in Exile: A His'
+  mentions: 1
+  status: candidate
+  figures: []
+- name: 《加拿大国家铁路史》
+  name_en: ''
+  names_in_text:
+  - 《加拿大国家铁路史》
+  type_hint: publication
+  hint_by:
+  - 书名号
+  segments:
+  - c14.s16.p01
+  lines:
+  - 429
+  sample_sentence: '有关20世纪初加拿大工业化及发明的书籍和文章包括J.J.布朗(J.J.Brown)的《流亡的想法:加拿大发明的历史》（Ideas in Exile: A His'
+  mentions: 1
+  status: candidate
+  figures: []
+- name: 《加拿大手工艺传统》
+  name_en: ''
+  names_in_text:
+  - 《加拿大手工艺传统》
+  type_hint: publication
+  hint_by:
+  - 书名号
+  segments:
+  - c14.s16.p01
+  lines:
+  - 429
+  sample_sentence: '有关20世纪初加拿大工业化及发明的书籍和文章包括J.J.布朗(J.J.Brown)的《流亡的想法:加拿大发明的历史》（Ideas in Exile: A His'
+  mentions: 1
+  status: candidate
+  figures: []
+- name: 《加拿大杂志》
+  name_en: ''
+  names_in_text:
+  - 《加拿大杂志》
+  type_hint: publication
+  hint_by:
+  - 书名号
+  segments:
+  - c14.s03.p03
+  lines:
+  - 90
+  sample_sentence: 平版印刷于1832年引进加拿大，在此之前，报纸杂志的插图主要由线雕师制作，他们大多来自于英国。
+  mentions: 1
+  status: candidate
+  figures: []
+- name: 《加拿大海报100年》
+  name_en: ''
+  names_in_text:
+  - 《加拿大海报100年》
+  type_hint: publication
+  hint_by:
+  - 书名号
+  segments:
+  - c14.s16.p01
+  lines:
+  - 429
+  sample_sentence: '有关20世纪初加拿大工业化及发明的书籍和文章包括J.J.布朗(J.J.Brown)的《流亡的想法:加拿大发明的历史》（Ideas in Exile: A His'
+  mentions: 1
+  status: candidate
+  figures: []
+- name: 《加拿大海报图册》
+  name_en: ''
+  names_in_text:
+  - 《加拿大海报图册》
+  type_hint: publication
+  hint_by:
+  - 书名号
+  segments:
+  - c14.s16.p01
+  lines:
+  - 429
+  sample_sentence: '有关20世纪初加拿大工业化及发明的书籍和文章包括J.J.布朗(J.J.Brown)的《流亡的想法:加拿大发明的历史》（Ideas in Exile: A His'
+  mentions: 1
+  status: candidate
+  figures: []
+- name: 《加拿大的农业工具：竞争研究》
+  name_en: ''
+  names_in_text:
+  - 《加拿大的农业工具：竞争研究》
+  type_hint: publication
+  hint_by:
+  - 书名号
+  segments:
+  - c14.s16.p01
+  lines:
+  - 429
+  sample_sentence: '有关20世纪初加拿大工业化及发明的书籍和文章包括J.J.布朗(J.J.Brown)的《流亡的想法:加拿大发明的历史》（Ideas in Exile: A His'
+  mentions: 1
+  status: candidate
+  figures: []
+- name: 《加拿大经济史》
+  name_en: ''
+  names_in_text:
+  - 《加拿大经济史》
+  type_hint: publication
+  hint_by:
+  - 书名号
+  segments:
+  - c14.s16.p01
+  lines:
+  - 429
+  sample_sentence: '有关20世纪初加拿大工业化及发明的书籍和文章包括J.J.布朗(J.J.Brown)的《流亡的想法:加拿大发明的历史》（Ideas in Exile: A His'
+  mentions: 1
+  status: candidate
+  figures: []
+- name: 《加拿大：一部经济史》
+  name_en: ''
+  names_in_text:
+  - 《加拿大：一部经济史》
+  type_hint: publication
+  hint_by:
+  - 书名号
+  segments:
+  - c14.s16.p01
+  lines:
+  - 429
+  sample_sentence: '有关20世纪初加拿大工业化及发明的书籍和文章包括J.J.布朗(J.J.Brown)的《流亡的想法:加拿大发明的历史》（Ideas in Exile: A His'
+  mentions: 1
+  status: candidate
+  figures: []
+- name: 《吊灯和比利茶：澳大利亚生活目录，1880—1940》
+  name_en: ''
+  names_in_text:
+  - 《吊灯和比利茶：澳大利亚生活目录，1880—1940》
+  type_hint: publication
+  hint_by:
+  - 书名号
+  segments:
+  - c14.s16.p02
+  lines:
+  - 431
+  sample_sentence: 我在研究中所参考的关于早期澳大利亚工业化的书籍有：彼得·科克伦（Peter Cochrane）的《工业化与依存关系：澳大利亚经济发展之路，1870—1939》（
+  mentions: 1
+  status: candidate
+  figures: []
+- name: 《哈利法克斯公报》
+  name_en: ''
+  names_in_text:
+  - 《哈利法克斯公报》
+  type_hint: publication
+  hint_by:
+  - 书名号
+  segments:
+  - c14.s03.p01
+  lines:
+  - 86
+  sample_sentence: 加拿大印刷业的发展归功于一些个体企业家。
+  mentions: 1
+  status: candidate
+  figures: []
+- name: 《商业与文学公报》
+  name_en: ''
+  names_in_text:
+  - 《商业与文学公报》
+  type_hint: publication
+  hint_by:
+  - 书名号
+  segments:
+  - c14.s03.p01
+  lines:
+  - 86
+  sample_sentence: 加拿大印刷业的发展归功于一些个体企业家。
+  mentions: 1
+  status: candidate
+  figures: []
+- name: 《图说加拿大》
+  name_en: ''
+  names_in_text:
+  - 《图说加拿大》
+  type_hint: publication
+  hint_by:
+  - 书名号
+  segments:
+  - c14.s03.p09
+  lines:
+  - 118
+  sample_sentence: 有些刊物在模仿《加拿大新闻画报》，包括《多米宁画报》（Dominion Illustrated）、《图说加拿大》（Canadian Graphic）以及开始时是
+  mentions: 1
+  status: candidate
+  figures: []
+- name: 《在国内：一个世纪的新西兰设计》
+  name_en: ''
+  names_in_text:
+  - 《在国内：一个世纪的新西兰设计》
+  type_hint: publication
+  hint_by:
+  - 书名号
+  segments:
+  - c14.s16.p04
+  lines:
+  - 435
+  sample_sentence: 新西兰产业化的相关研究极为广泛。
+  mentions: 1
+  status: candidate
+  figures: []
+- name: 《在新西兰的家：房屋、历史、人》
+  name_en: ''
+  names_in_text:
+  - 《在新西兰的家：房屋、历史、人》
+  type_hint: publication
+  hint_by:
+  - 书名号
+  segments:
+  - c14.s16.p04
+  lines:
+  - 435
+  sample_sentence: 新西兰产业化的相关研究极为广泛。
+  mentions: 1
+  status: candidate
+  figures: []
+- name: 《墨尔本新闻画报》
+  name_en: ''
+  names_in_text:
+  - 《墨尔本新闻画报》
+  type_hint: publication
+  hint_by:
+  - 书名号
+  segments:
+  - c14.s11.p05
+  lines:
+  - 274
+  sample_sentence: 除了幽默杂志和文学杂志以外，其他一些出版物也刊载插图，描绘当代和历史的场景和事件。
+  mentions: 1
+  status: candidate
+  figures: []
+- name: 《墨尔本时代报画报》
+  name_en: ''
+  names_in_text:
+  - 《墨尔本时代报画报》
+  type_hint: publication
+  hint_by:
+  - 书名号
+  segments:
+  - c14.s11.p05
+  lines:
+  - 274
+  sample_sentence: 除了幽默杂志和文学杂志以外，其他一些出版物也刊载插图，描绘当代和历史的场景和事件。
+  mentions: 1
+  status: candidate
+  figures: []
+- name: 《墨尔本潘趣》
+  name_en: ''
+  names_in_text:
+  - 《墨尔本潘趣》
+  type_hint: publication
+  hint_by:
+  - 书名号
+  segments:
+  - c14.s11.p02
+  lines:
+  - 262
+  sample_sentence: 除了报纸，还有大批的期刊，从幽默杂志到带插图的周刊和月刊，一应俱全。
+  mentions: 1
+  status: candidate
+  figures:
+  - 图14.11
+- name: 《墨尔本邮报插图版》
+  name_en: ''
+  names_in_text:
+  - 《墨尔本邮报插图版》
+  type_hint: publication
+  hint_by:
+  - 书名号
+  segments:
+  - c14.s11.p05
+  lines:
+  - 274
+  sample_sentence: 除了幽默杂志和文学杂志以外，其他一些出版物也刊载插图，描绘当代和历史的场景和事件。
+  mentions: 1
+  status: candidate
+  figures: []
+- name: 《多米宁画报》
+  name_en: ''
+  names_in_text:
+  - 《多米宁画报》
+  type_hint: publication
+  hint_by:
+  - 书名号
+  segments:
+  - c14.s03.p09
+  lines:
+  - 118
+  sample_sentence: 有些刊物在模仿《加拿大新闻画报》，包括《多米宁画报》（Dominion Illustrated）、《图说加拿大》（Canadian Graphic）以及开始时是
+  mentions: 1
+  status: candidate
+  figures: []
+- name: 《奥克兰公报》
+  name_en: ''
+  names_in_text:
+  - 《奥克兰公报》
+  type_hint: publication
+  hint_by:
+  - 书名号
+  segments:
+  - c14.s14.p01
+  lines:
+  - 377
+  sample_sentence: 早期的新西兰印刷商做了许多给皈依基督教的毛利人印刷圣经和赞美诗的工作。
+  mentions: 1
+  status: candidate
+  figures: []
+- name: 《封面：澳大利亚杂志封面的艺术》
+  name_en: ''
+  names_in_text:
+  - 《封面：澳大利亚杂志封面的艺术》
+  type_hint: publication
+  hint_by:
+  - 书名号
+  segments:
+  - c14.s16.p03
+  lines:
+  - 433
+  sample_sentence: the Great War）很好地总结了澳大利亚的早期展览情况。
+  mentions: 1
+  status: candidate
+  figures: []
+- name: 《展览帝国：自水晶宫到第一次世界大战期间英国、印度和澳大利亚的展览》
+  name_en: ''
+  names_in_text:
+  - 《展览帝国：自水晶宫到第一次世界大战期间英国、印度和澳大利亚的展览》
+  type_hint: publication
+  hint_by:
+  - 书名号
+  segments:
+  - c14.s16.p02
+  lines:
+  - 431
+  sample_sentence: 我在研究中所参考的关于早期澳大利亚工业化的书籍有：彼得·科克伦（Peter Cochrane）的《工业化与依存关系：澳大利亚经济发展之路，1870—1939》（
+  mentions: 1
+  status: candidate
+  figures: []
+- name: 《工业化与依存关系：澳大利亚经济发展之路，1870—1939》
+  name_en: ''
+  names_in_text:
+  - 《工业化与依存关系：澳大利亚经济发展之路，1870—1939》
+  type_hint: publication
+  hint_by:
+  - 书名号
+  segments:
+  - c14.s16.p02
+  lines:
+  - 431
+  sample_sentence: 我在研究中所参考的关于早期澳大利亚工业化的书籍有：彼得·科克伦（Peter Cochrane）的《工业化与依存关系：澳大利亚经济发展之路，1870—1939》（
+  mentions: 1
+  status: candidate
+  figures: []
+- name: 《工作室》
+  name_en: ''
+  names_in_text:
+  - 《工作室》
+  type_hint: publication
+  hint_by:
+  - 书名号
+  segments:
+  - c14.s03.p10
+  lines:
+  - 120
+  sample_sentence: 有一些格里普有限公司的职员从属于多伦多艺术学生联盟，该联盟在1893年至1904年之间出版的年历成为工艺美术运动和新艺术运动对加拿大施加影响的端口。
+  mentions: 1
+  status: candidate
+  figures: []
+- name: 《工艺美术》
+  name_en: ''
+  names_in_text:
+  - 《工艺美术》
+  type_hint: publication
+  hint_by:
+  - 书名号
+  segments:
+  - c14.s08.p04
+  lines:
+  - 220
+  sample_sentence: 19世纪后期澳大利亚艺术与设计之争的核心内容。
+  mentions: 1
+  status: candidate
+  figures: []
+- name: 《工艺美术论集》
+  name_en: ''
+  names_in_text:
+  - 《工艺美术论集》
+  type_hint: publication
+  hint_by:
+  - 书名号
+  segments:
+  - c14.s08.p04
+  lines:
+  - 220
+  sample_sentence: 19世纪后期澳大利亚艺术与设计之争的核心内容。
+  mentions: 1
+  status: candidate
+  figures: []
+- name: 《席间闲谈》
+  name_en: ''
+  names_in_text:
+  - 《席间闲谈》
+  type_hint: publication
+  hint_by:
+  - 书名号
+  segments:
+  - c14.s11.p03
+  lines:
+  - 270
+  sample_sentence: 《潘趣》在澳大利亚的七十二变催生了其他的一些幽默杂志，以及加入了一些幽默画的严肃杂志。
+  mentions: 1
+  status: candidate
+  figures: []
+- name: 《张贴：一个世纪的新西兰海报艺术》
+  name_en: ''
+  names_in_text:
+  - 《张贴：一个世纪的新西兰海报艺术》
+  type_hint: publication
+  hint_by:
+  - 书名号
+  segments:
+  - c14.s16.p04
+  lines:
+  - 435
+  sample_sentence: 新西兰产业化的相关研究极为广泛。
+  mentions: 1
+  status: candidate
+  figures: []
+- name: 《悉尼先驱报》
+  name_en: ''
+  names_in_text:
+  - 《悉尼先驱报》
+  type_hint: publication
+  hint_by:
+  - 书名号
+  segments:
+  - c14.s11.p01
+  lines:
+  - 260
+  sample_sentence: 澳大利亚各殖民地都建起了印刷所，用英国运来的印刷机、字符、纸张和油墨印发官方文件。
+  mentions: 1
+  status: candidate
+  figures: []
+- name: 《悉尼公报》
+  name_en: ''
+  names_in_text:
+  - 《悉尼公报》
+  type_hint: publication
+  hint_by:
+  - 书名号
+  segments:
+  - c14.s11.p01
+  lines:
+  - 260
+  sample_sentence: 澳大利亚各殖民地都建起了印刷所，用英国运来的印刷机、字符、纸张和油墨印发官方文件。
+  mentions: 1
+  status: candidate
+  figures: []
+- name: 《悉尼新闻画报》
+  name_en: ''
+  names_in_text:
+  - 《悉尼新闻画报》
+  type_hint: publication
+  hint_by:
+  - 书名号
+  segments:
+  - c14.s11.p05
+  lines:
+  - 274
+  sample_sentence: 除了幽默杂志和文学杂志以外，其他一些出版物也刊载插图，描绘当代和历史的场景和事件。
+  mentions: 1
+  status: candidate
+  figures: []
+- name: 《我们走的路：澳大利亚流行杂志，1856—1969》
+  name_en: ''
+  names_in_text:
+  - 《我们走的路：澳大利亚流行杂志，1856—1969》
+  type_hint: publication
+  hint_by:
+  - 书名号
+  segments:
+  - c14.s16.p03
+  lines:
+  - 433
+  sample_sentence: the Great War）很好地总结了澳大利亚的早期展览情况。
+  mentions: 1
+  status: candidate
+  figures: []
+- name: 《排字工：月报和文学评论》
+  name_en: ''
+  names_in_text:
+  - 《排字工：月报和文学评论》
+  type_hint: publication
+  hint_by:
+  - 书名号
+  segments:
+  - c14.s14.p05
+  lines:
+  - 385
+  sample_sentence: 《哈丁新西兰年鉴》在版式和印刷上出类拔萃。
+  mentions: 1
+  status: candidate
+  figures: []
+- name: 《排字错误：月报和文学评论》
+  name_en: ''
+  names_in_text:
+  - 《排字错误：月报和文学评论》
+  type_hint: work
+  hint_by:
+  - 图版图14.18
+  segments: []
+  lines:
+  - 421
+  sample_sentence: 《排字错误：月报和文学评论》，卷一，封面，1887 年。
+  mentions: 1
+  status: candidate
+  figures:
+  - 图14.18
+- name: 《收获胜利：梅西·哈里斯的故事》
+  name_en: ''
+  names_in_text:
+  - 《收获胜利：梅西·哈里斯的故事》
+  type_hint: publication
+  hint_by:
+  - 书名号
+  segments:
+  - c14.s16.p01
+  lines:
+  - 429
+  sample_sentence: '有关20世纪初加拿大工业化及发明的书籍和文章包括J.J.布朗(J.J.Brown)的《流亡的想法:加拿大发明的历史》（Ideas in Exile: A His'
+  mentions: 1
+  status: candidate
+  figures: []
+- name: 《斯特德评论》
+  name_en: ''
+  names_in_text:
+  - 《斯特德评论》
+  type_hint: publication
+  hint_by:
+  - 书名号
+  segments:
+  - c14.s11.p03
+  lines:
+  - 270
+  sample_sentence: 《潘趣》在澳大利亚的七十二变催生了其他的一些幽默杂志，以及加入了一些幽默画的严肃杂志。
+  mentions: 1
+  status: candidate
+  figures: []
+- name: 《新公路向东：越过加拿大的高山，草原与河流》
+  name_en: ''
+  names_in_text:
+  - 《新公路向东：越过加拿大的高山，草原与河流》
+  type_hint: publication
+  hint_by:
+  - 书名号
+  segments:
+  - c14.s04.p03
+  lines:
+  - 130
+  sample_sentence: 范·霍恩本人领导了铁路公司最初的广告宣传，以招揽乘客。
+  mentions: 1
+  status: candidate
+  figures: []
+- name: 《新南威尔士广告报》
+  name_en: ''
+  names_in_text:
+  - 《新南威尔士广告报》
+  type_hint: publication
+  hint_by:
+  - 书名号
+  segments:
+  - c14.s11.p01
+  lines:
+  - 260
+  sample_sentence: 澳大利亚各殖民地都建起了印刷所，用英国运来的印刷机、字符、纸张和油墨印发官方文件。
+  mentions: 1
+  status: candidate
+  figures: []
+- name: 《新斯科舍杂志与比较文学评论》
+  name_en: ''
+  names_in_text:
+  - 《新斯科舍杂志与比较文学评论》
+  type_hint: publication
+  hint_by:
+  - 书名号
+  segments:
+  - c14.s03.p01
+  lines:
+  - 86
+  sample_sentence: 加拿大印刷业的发展归功于一些个体企业家。
+  mentions: 1
+  status: candidate
+  figures: []
+- name: 《新西兰信报》
+  name_en: ''
+  names_in_text:
+  - 《新西兰信报》
+  type_hint: publication
+  hint_by:
+  - 书名号
+  segments:
+  - c14.s14.p02
+  lines:
+  - 379
+  sample_sentence: Zealander）的自由思想势同水火。
+  mentions: 1
+  status: candidate
+  figures: []
+- name: 《新西兰国内的毛利艺术在欧洲的应用，约1890—1914》
+  name_en: ''
+  names_in_text:
+  - 《新西兰国内的毛利艺术在欧洲的应用，约1890—1914》
+  type_hint: publication
+  hint_by:
+  - 书名号
+  segments:
+  - c14.s16.p04
+  lines:
+  - 435
+  sample_sentence: 新西兰产业化的相关研究极为广泛。
+  mentions: 1
+  status: candidate
+  figures: []
+- name: 《新西兰图景》
+  name_en: ''
+  names_in_text:
+  - 《新西兰图景》
+  type_hint: publication
+  hint_by:
+  - 书名号
+  segments:
+  - c14.s14.p03
+  lines:
+  - 381
+  sample_sentence: 新西兰最早的带插图的刊物是《新西兰图景和妇女杂志》（The New Zealand Graphic and Ladies' Journal），于1890年面世，
+  mentions: 1
+  status: candidate
+  figures: []
+- name: 《新西兰图景和妇女杂志》
+  name_en: ''
+  names_in_text:
+  - 《新西兰图景和妇女杂志》
+  type_hint: publication
+  hint_by:
+  - 书名号
+  segments:
+  - c14.s14.p03
+  lines:
+  - 381
+  sample_sentence: 新西兰最早的带插图的刊物是《新西兰图景和妇女杂志》（The New Zealand Graphic and Ladies' Journal），于1890年面世，
+  mentions: 1
+  status: candidate
+  figures: []
+- name: 《新西兰的精良制造：百年商标设计》
+  name_en: ''
+  names_in_text:
+  - 《新西兰的精良制造：百年商标设计》
+  type_hint: publication
+  hint_by:
+  - 书名号
+  segments:
+  - c14.s16.p04
+  lines:
+  - 435
+  sample_sentence: 新西兰产业化的相关研究极为广泛。
+  mentions: 1
+  status: candidate
+  figures: []
+- name: 《新西兰的艺术和手工艺运动，1870—1940：妇女的功绩》
+  name_en: ''
+  names_in_text:
+  - 《新西兰的艺术和手工艺运动，1870—1940：妇女的功绩》
+  type_hint: publication
+  hint_by:
+  - 书名号
+  segments:
+  - c14.s16.p04
+  lines:
+  - 435
+  sample_sentence: 新西兰产业化的相关研究极为广泛。
+  mentions: 1
+  status: candidate
+  figures: []
+- name: 《无名的学科：澳大利亚工业设计史》
+  name_en: ''
+  names_in_text:
+  - 《无名的学科：澳大利亚工业设计史》
+  type_hint: publication
+  hint_by:
+  - 书名号
+  segments:
+  - c14.s16.p03
+  lines:
+  - 433
+  sample_sentence: the Great War）很好地总结了澳大利亚的早期展览情况。
+  mentions: 1
+  status: candidate
+  figures: []
+- name: 《星期六夜报》
+  name_en: ''
+  names_in_text:
+  - 《星期六夜报》
+  type_hint: publication
+  hint_by:
+  - 书名号
+  segments:
+  - c14.s03.p09
+  lines:
+  - 118
+  sample_sentence: 有些刊物在模仿《加拿大新闻画报》，包括《多米宁画报》（Dominion Illustrated）、《图说加拿大》（Canadian Graphic）以及开始时是
+  mentions: 1
+  status: candidate
+  figures: []
+- name: 《晚邮报》
+  name_en: ''
+  names_in_text:
+  - 《晚邮报》
+  type_hint: publication
+  hint_by:
+  - 书名号
+  segments:
+  - c14.s14.p09
+  lines:
+  - 396
+  sample_sentence: 他是第一个为在新西兰建立标准化铸字和造纸衡量系统而奔走的人。
+  mentions: 1
+  status: candidate
+  figures: []
+- name: 《杠杆到旋转挖铲：澳大利亚的乡村男人与机械》
+  name_en: ''
+  names_in_text:
+  - 《杠杆到旋转挖铲：澳大利亚的乡村男人与机械》
+  type_hint: publication
+  hint_by:
+  - 书名号
+  segments:
+  - c14.s16.p02
+  lines:
+  - 431
+  sample_sentence: 我在研究中所参考的关于早期澳大利亚工业化的书籍有：彼得·科克伦（Peter Cochrane）的《工业化与依存关系：澳大利亚经济发展之路，1870—1939》（
+  mentions: 1
+  status: candidate
+  figures: []
+- name: 《来自曼利的小男孩》
+  name_en: ''
+  names_in_text:
+  - 《来自曼利的小男孩》
+  type_hint: publication
+  hint_by:
+  - 书名号
+  segments:
+  - c14.s11.p08
+  lines:
+  - 288
+  sample_sentence: 像以前的各种《潘趣》一样，《公报》也培养了一批澳大利亚出版界首屈一指的漫画家。
+  mentions: 1
+  status: candidate
+  figures: []
+- name: 《民意》
+  name_en: ''
+  names_in_text:
+  - 《民意》
+  type_hint: publication
+  hint_by:
+  - 书名号
+  segments:
+  - c14.s03.p07
+  lines:
+  - 106
+  sample_sentence: 总的来说，加拿大印刷和插图的发展源于其他地方革新的启示。
+  mentions: 1
+  status: candidate
+  figures: []
+- name: 《流亡的想法:加拿大发明的历史》
+  name_en: ''
+  names_in_text:
+  - 《流亡的想法:加拿大发明的历史》
+  type_hint: publication
+  hint_by:
+  - 书名号
+  segments:
+  - c14.s16.p01
+  lines:
+  - 429
+  sample_sentence: '有关20世纪初加拿大工业化及发明的书籍和文章包括J.J.布朗(J.J.Brown)的《流亡的想法:加拿大发明的历史》（Ideas in Exile: A His'
+  mentions: 1
+  status: candidate
+  figures: []
+- name: 《涂染：澳大利亚漫画艺术调查》
+  name_en: ''
+  names_in_text:
+  - 《涂染：澳大利亚漫画艺术调查》
+  type_hint: publication
+  hint_by:
+  - 书名号
+  segments:
+  - c14.s16.p03
+  lines:
+  - 433
+  sample_sentence: the Great War）很好地总结了澳大利亚的早期展览情况。
+  mentions: 1
+  status: candidate
+  figures: []
+- name: 《漫步者》
+  name_en: ''
+  names_in_text:
+  - 《漫步者》
+  type_hint: publication
+  hint_by:
+  - 书名号
+  segments:
+  - c14.s11.p03
+  lines:
+  - 270
+  sample_sentence: 《潘趣》在澳大利亚的七十二变催生了其他的一些幽默杂志，以及加入了一些幽默画的严肃杂志。
+  mentions: 1
+  status: candidate
+  figures: []
+- name: 《澳大利亚人》
+  name_en: ''
+  names_in_text:
+  - 《澳大利亚人》
+  type_hint: publication
+  hint_by:
+  - 书名号
+  segments:
+  - c14.s11.p01
+  lines:
+  - 260
+  sample_sentence: 澳大利亚各殖民地都建起了印刷所，用英国运来的印刷机、字符、纸张和油墨印发官方文件。
+  mentions: 1
+  status: candidate
+  figures: []
+- name: 《澳大利亚人在国内：自1788年至1914年澳大利亚国内室内装饰的历史》
+  name_en: ''
+  names_in_text:
+  - 《澳大利亚人在国内：自1788年至1914年澳大利亚国内室内装饰的历史》
+  type_hint: publication
+  hint_by:
+  - 书名号
+  segments:
+  - c14.s16.p03
+  lines:
+  - 433
+  sample_sentence: the Great War）很好地总结了澳大利亚的早期展览情况。
+  mentions: 1
+  status: candidate
+  figures: []
+- name: 《澳大利亚人生活中的维勒威、飞镖和CA-15》
+  name_en: ''
+  names_in_text:
+  - 《澳大利亚人生活中的维勒威、飞镖和CA-15》
+  type_hint: publication
+  hint_by:
+  - 书名号
+  segments:
+  - c14.s16.p02
+  lines:
+  - 431
+  sample_sentence: 我在研究中所参考的关于早期澳大利亚工业化的书籍有：彼得·科克伦（Peter Cochrane）的《工业化与依存关系：澳大利亚经济发展之路，1870—1939》（
+  mentions: 1
+  status: candidate
+  figures: []
+- name: 《澳大利亚家庭》
+  name_en: ''
+  names_in_text:
+  - 《澳大利亚家庭》
+  type_hint: publication
+  hint_by:
+  - 书名号
+  segments:
+  - c14.s16.p03
+  lines:
+  - 433
+  sample_sentence: the Great War）很好地总结了澳大利亚的早期展览情况。
+  mentions: 1
+  status: candidate
+  figures: []
+- name: 《澳大利亚掠影》
+  name_en: ''
+  names_in_text:
+  - 《澳大利亚掠影》
+  type_hint: publication
+  hint_by:
+  - 书名号
+  segments:
+  - c14.s11.p05
+  lines:
+  - 274
+  sample_sentence: 除了幽默杂志和文学杂志以外，其他一些出版物也刊载插图，描绘当代和历史的场景和事件。
+  mentions: 1
+  status: candidate
+  figures: []
+- name: 《澳大利亚新闻画报》
+  name_en: ''
+  names_in_text:
+  - 《澳大利亚新闻画报》
+  type_hint: publication
+  hint_by:
+  - 书名号
+  segments:
+  - c14.s11.p05
+  lines:
+  - 274
+  sample_sentence: 除了幽默杂志和文学杂志以外，其他一些出版物也刊载插图，描绘当代和历史的场景和事件。
+  mentions: 1
+  status: candidate
+  figures:
+  - 图14.12
+- name: 《澳大利亚画报》
+  name_en: ''
+  names_in_text:
+  - 《澳大利亚画报》
+  type_hint: publication
+  hint_by:
+  - 书名号
+  segments:
+  - c14.s11.p06
+  lines:
+  - 284
+  sample_sentence: Sketcher）以及《澳大利亚画报》（Pictorial Australian）。
+  mentions: 1
+  status: candidate
+  figures: []
+- name: 《澳大利亚的符号》
+  name_en: ''
+  names_in_text:
+  - 《澳大利亚的符号》
+  type_hint: publication
+  hint_by:
+  - 书名号
+  segments:
+  - c14.s16.p03
+  lines:
+  - 433
+  sample_sentence: the Great War）很好地总结了澳大利亚的早期展览情况。
+  mentions: 1
+  status: candidate
+  figures: []
+- name: 《澳大利亚艺术》
+  name_en: ''
+  names_in_text:
+  - 《澳大利亚艺术》
+  type_hint: publication
+  hint_by:
+  - 书名号
+  segments:
+  - c14.s10.p02
+  lines:
+  - 250
+  sample_sentence: 在悉尼，悉尼机修技术学院自1883年起开始在其设计学院提供课程。
+  mentions: 1
+  status: candidate
+  figures: []
+- name: 《澳大利亚设计，1880—1970》
+  name_en: ''
+  names_in_text:
+  - 《澳大利亚设计，1880—1970》
+  type_hint: publication
+  hint_by:
+  - 书名号
+  segments:
+  - c14.s16.p03
+  lines:
+  - 433
+  sample_sentence: the Great War）很好地总结了澳大利亚的早期展览情况。
+  mentions: 1
+  status: candidate
+  figures: []
+- name: 《澳大利亚邮政画报》
+  name_en: ''
+  names_in_text:
+  - 《澳大利亚邮政画报》
+  type_hint: publication
+  hint_by:
+  - 书名号
+  segments:
+  - c14.s11.p05
+  lines:
+  - 274
+  sample_sentence: 除了幽默杂志和文学杂志以外，其他一些出版物也刊载插图，描绘当代和历史的场景和事件。
+  mentions: 1
+  status: candidate
+  figures: []
+- name: 《牛虻》
+  name_en: ''
+  names_in_text:
+  - 《牛虻》
+  type_hint: publication
+  hint_by:
+  - 书名号
+  segments:
+  - c14.s11.p04
+  lines:
+  - 272
+  sample_sentence: 《澳大利亚杂志》设定了一种所谓纯艺术封面设计的高标准，但它仅在1899年持续了6期。
+  mentions: 1
+  status: candidate
+  figures: []
+- name: 《牛蚁》
+  name_en: ''
+  names_in_text:
+  - 《牛蚁》
+  type_hint: publication
+  hint_by:
+  - 书名号
+  segments:
+  - c14.s11.p03
+  lines:
+  - 270
+  sample_sentence: 《潘趣》在澳大利亚的七十二变催生了其他的一些幽默杂志，以及加入了一些幽默画的严肃杂志。
+  mentions: 1
+  status: candidate
+  figures: []
+- name: 《现代主义的先驱：澳大利亚的艺术与手工艺运动》
+  name_en: ''
+  names_in_text:
+  - 《现代主义的先驱：澳大利亚的艺术与手工艺运动》
+  type_hint: publication
+  hint_by:
+  - 书名号
+  segments:
+  - c14.s16.p03
+  lines:
+  - 433
+  sample_sentence: the Great War）很好地总结了澳大利亚的早期展览情况。
+  mentions: 1
+  status: candidate
+  figures: []
+- name: 《细线：澳大利亚商业艺术史》
+  name_en: ''
+  names_in_text:
+  - 《细线：澳大利亚商业艺术史》
+  type_hint: publication
+  hint_by:
+  - 书名号
+  segments:
+  - c14.s16.p03
+  lines:
+  - 433
+  sample_sentence: the Great War）很好地总结了澳大利亚的早期展览情况。
+  mentions: 1
+  status: candidate
+  figures: []
+- name: 《花招》
+  name_en: ''
+  names_in_text:
+  - 《花招》
+  type_hint: publication
+  hint_by:
+  - 书名号
+  segments:
+  - c14.s11.p03
+  lines:
+  - 270
+  sample_sentence: 《潘趣》在澳大利亚的七十二变催生了其他的一些幽默杂志，以及加入了一些幽默画的严肃杂志。
+  mentions: 1
+  status: candidate
+  figures: []
+- name: 《英美杂志》
+  name_en: ''
+  names_in_text:
+  - 《英美杂志》
+  type_hint: publication
+  hint_by:
+  - 书名号
+  segments:
+  - c14.s03.p03
+  lines:
+  - 90
+  sample_sentence: 平版印刷于1832年引进加拿大，在此之前，报纸杂志的插图主要由线雕师制作，他们大多来自于英国。
+  mentions: 1
+  status: candidate
+  figures: []
+- name: 《莫里斯公司：拉斐尔前派画家和澳大利亚南部的工艺美术运动》
+  name_en: ''
+  names_in_text:
+  - 《莫里斯公司：拉斐尔前派画家和澳大利亚南部的工艺美术运动》
+  type_hint: publication
+  hint_by:
+  - 书名号
+  segments:
+  - c14.s16.p03
+  lines:
+  - 433
+  sample_sentence: the Great War）很好地总结了澳大利亚的早期展览情况。
+  mentions: 1
+  status: candidate
+  figures: []
+- name: 《蒙特利尔明星报》
+  name_en: ''
+  names_in_text:
+  - 《蒙特利尔明星报》
+  type_hint: publication
+  hint_by:
+  - 书名号
+  segments:
+  - c14.s03.p08
+  lines:
+  - 116
+  sample_sentence: 《加拿大新闻画报》使得画家和插画家第一次有机会接触到全国的读者。
+  mentions: 1
+  status: candidate
+  figures: []
+- name: 《蚂蚁》
+  name_en: ''
+  names_in_text:
+  - 《蚂蚁》
+  type_hint: publication
+  hint_by:
+  - 书名号
+  segments:
+  - c14.s11.p03
+  lines:
+  - 270
+  sample_sentence: 《潘趣》在澳大利亚的七十二变催生了其他的一些幽默杂志，以及加入了一些幽默画的严肃杂志。
+  mentions: 1
+  status: candidate
+  figures: []
+- name: 《设计澳大利亚：设计史读物》
+  name_en: ''
+  names_in_text:
+  - 《设计澳大利亚：设计史读物》
+  type_hint: publication
+  hint_by:
+  - 书名号
+  segments:
+  - c14.s16.p03
+  lines:
+  - 433
+  sample_sentence: the Great War）很好地总结了澳大利亚的早期展览情况。
+  mentions: 1
+  status: candidate
+  figures: []
+- name: 《评论的评论》
+  name_en: ''
+  names_in_text:
+  - 《评论的评论》
+  type_hint: publication
+  hint_by:
+  - 书名号
+  segments:
+  - c14.s11.p03
+  lines:
+  - 270
+  sample_sentence: 《潘趣》在澳大利亚的七十二变催生了其他的一些幽默杂志，以及加入了一些幽默画的严肃杂志。
+  mentions: 1
+  status: candidate
+  figures: []
+- name: 《魁北克公报》
+  name_en: ''
+  names_in_text:
+  - 《魁北克公报》
+  type_hint: publication
+  hint_by:
+  - 书名号
+  segments:
+  - c14.s03.p01
+  lines:
+  - 86
+  sample_sentence: 加拿大印刷业的发展归功于一些个体企业家。
+  mentions: 1
+  status: candidate
+  figures: []
+- name: 《魁北克杂志》
+  name_en: ''
+  names_in_text:
+  - 《魁北克杂志》
+  type_hint: publication
+  hint_by:
+  - 书名号
+  segments:
+  - c14.s03.p01
+  lines:
+  - 86
+  sample_sentence: 加拿大印刷业的发展归功于一些个体企业家。
+  mentions: 1
+  status: candidate
+  figures: []
+- name: 一位名叫乔治·汉姆
+  name_en: George Ham
+  names_in_text:
+  - 一位名叫乔治·汉姆
+  - George Ham
+  type_hint: person
+  hint_by:
+  - 中文名+括号英文名+生卒年1847—1926
+  segments:
+  - c14.s04.p05
+  lines:
+  - 134
+  sample_sentence: 1893年，在成为CPR总裁的数年之后，范·霍恩将宣传工作交给前任旅客代理人戴维·麦克尼克尔（David McNicholl，生卒年不详），协助他工作的是一位名
+  mentions: 1
+  status: candidate
+  figures: []
+- name: 一位名叫刘易斯·贾维斯·哈维
+  name_en: Lewis Jarvis Harvey
+  names_in_text:
+  - 一位名叫刘易斯·贾维斯·哈维
+  - Lewis Jarvis Harvey
+  type_hint: person
+  hint_by:
+  - 中文名+括号英文名+生卒年1871—1949
+  segments:
+  - c14.s10.p05
+  lines:
+  - 256
+  sample_sentence: 在昆士兰，另一位名叫约瑟夫·奥古斯丁·克拉克（Joseph Augustine Clarke, 1844—1890年），是南肯辛顿毕业生，在1881年成为布里斯
+  mentions: 1
+  status: candidate
+  figures: []
+- name: 一位名叫让·泰龙
+  name_en: Jean Talon
+  names_in_text:
+  - 一位名叫让·泰龙
+  - Jean Talon
+  type_hint: person
+  hint_by:
+  - 中文名+括号英文名+生卒年1625—1694
+  segments:
+  - c14.s02.p01
+  lines:
+  - 9
+  sample_sentence: 17世纪70年代，英国在东北部领地建立了第一批定居点，后被称为加拿大。
+  mentions: 1
+  status: candidate
+  figures: []
+- name: 七人集团
+  name_en: ''
+  names_in_text:
+  - 七人集团
+  type_hint: term
+  hint_by:
+  - 引号内术语
+  segments:
+  - c14.s03.p06
+  lines:
+  - 104
+  sample_sentence: 另一种印刷技术的采用为书籍、地图和地图册的出版商开启了新的机遇，这就是平版印刷术。
+  mentions: 1
+  status: candidate
+  figures: []
+- name: 万纳缝纫机
+  name_en: ''
+  names_in_text:
+  - 万纳缝纫机
+  type_hint: work
+  hint_by:
+  - 图版图14.03
+  segments: []
+  lines:
+  - 72
+  sample_sentence: 万纳缝纫机，1870 年左右。
+  mentions: 1
+  status: candidate
+  figures:
+  - 图14.03
+- name: 专题研究见米姆·科佐利诺
+  name_en: Mimmo Cozzolino
+  names_in_text:
+  - 专题研究见米姆·科佐利诺
+  - Mimmo Cozzolino
+  type_hint: person
+  hint_by:
+  - 中文名+括号英文名
+  segments:
+  - c14.s16.p03
+  lines:
+  - 433
+  sample_sentence: the Great War）很好地总结了澳大利亚的早期展览情况。
+  mentions: 1
+  status: candidate
+  figures: []
+- name: 世纪初加拿大工业
+  name_en: ''
+  names_in_text:
+  - 世纪初加拿大工业
+  type_hint: procedure
+  hint_by:
+  - 词尾「工业」
+  segments:
+  - c14.s16.p01
+  lines:
+  - 429
+  sample_sentence: '有关20世纪初加拿大工业化及发明的书籍和文章包括J.J.布朗(J.J.Brown)的《流亡的想法:加拿大发明的历史》（Ideas in Exile: A His'
+  mentions: 1
+  status: candidate
+  figures: []
+- name: 中一位名叫约翰·阿伦森
+  name_en: John Allanson
+  names_in_text:
+  - 中一位名叫约翰·阿伦森
+  - John Allanson
+  type_hint: person
+  hint_by:
+  - 中文名+括号英文名+生卒年1800—1859
+  segments:
+  - c14.s03.p03
+  lines:
+  - 90
+  sample_sentence: 平版印刷于1832年引进加拿大，在此之前，报纸杂志的插图主要由线雕师制作，他们大多来自于英国。
+  mentions: 1
+  status: candidate
+  figures: []
+- name: 丹尼尔·怀特
+  name_en: Daniel White
+  names_in_text:
+  - 丹尼尔·怀特
+  - Daniel White
+  type_hint: person
+  hint_by:
+  - 中文名+括号英文名
+  segments:
+  - c14.s09.p01
+  lines:
+  - 230
+  sample_sentence: 澳大利亚远离欧洲，这种地理位置对于发展马车制造和铁路车辆行业都是一种优势，使之可以同来自国外的更为昂贵的成品车辆竞争。
+  mentions: 1
+  status: candidate
+  figures: []
+- name: 之屋
+  name_en: ''
+  names_in_text:
+  - 之屋
+  type_hint: term
+  hint_by:
+  - 引号内术语
+  segments:
+  - c14.s08.p02
+  lines:
+  - 216
+  sample_sentence: 安·加尔巴利（Ann Galbally）曾说，到了19世纪80年代，唯美主义文艺思潮的室内装饰已遍布墨尔本，那里有像卡里左克这样的店铺，他们出售的布匹和物件在英
+  mentions: 1
+  status: candidate
+  figures: []
+- name: 乌姆
+  name_en: ''
+  names_in_text:
+  - 乌姆
+  type_hint: term
+  hint_by:
+  - 引号内术语
+  segments:
+  - c14.s13.p01
+  lines:
+  - 325
+  sample_sentence: 第一批来到这片后来被称为新西兰的土地上的定居者是毛利人，他们是来自南太平洋的波利尼西亚族群。
+  mentions: 1
+  status: candidate
+  figures: []
+- name: 乔治·博伊德
+  name_en: George Boyd
+  names_in_text:
+  - 乔治·博伊德
+  - George Boyd
+  type_hint: person
+  hint_by:
+  - 中文名+括号英文名+生卒年1825—1886
+  segments:
+  - c14.s13.p10
+  lines:
+  - 350
+  sample_sentence: 有一种产业的确获得了适度的成功，这就是陶瓷制造。
+  mentions: 1
+  status: candidate
+  figures: []
+- name: 书目包括梅里尔·丹尼森
+  name_en: Merrill Denison
+  names_in_text:
+  - 书目包括梅里尔·丹尼森
+  - Merrill Denison
+  type_hint: person
+  hint_by:
+  - 中文名+括号英文名
+  segments:
+  - c14.s16.p01
+  lines:
+  - 429
+  sample_sentence: '有关20世纪初加拿大工业化及发明的书籍和文章包括J.J.布朗(J.J.Brown)的《流亡的想法:加拿大发明的历史》（Ideas in Exile: A His'
+  mentions: 1
+  status: candidate
+  figures: []
+- name: 书籍包括罗宾·博伊德
+  name_en: Robin Boyd
+  names_in_text:
+  - 书籍包括罗宾·博伊德
+  - Robin Boyd
+  type_hint: person
+  hint_by:
+  - 中文名+括号英文名
+  segments:
+  - c14.s16.p03
+  lines:
+  - 433
+  sample_sentence: the Great War）很好地总结了澳大利亚的早期展览情况。
+  mentions: 1
+  status: candidate
+  figures: []
+- name: 书籍边框
+  name_en: ''
+  names_in_text:
+  - 书籍边框
+  type_hint: term
+  hint_by:
+  - 引号内术语
+  segments:
+  - c14.s14.p04
+  lines:
+  - 383
+  sample_sentence: 新西兰在19世纪后期最杰出的排版专家是罗伯特·库普兰·哈丁（Robert Coupland Harding, 1849—1916年），事实上他也是一个获得国际承
+  mentions: 1
+  status: candidate
+  figures: []
+- name: 亚北极地区
+  name_en: ''
+  names_in_text:
+  - 亚北极地区
+  type_hint: place
+  hint_by:
+  - 地名后缀「地区」
+  segments:
+  - c14.s02.p02
+  lines:
+  - 11
+  sample_sentence: 法国人和英国人都没有能够充分欣赏那片土地上的土著和先民设计上的钟灵毓秀。
+  mentions: 1
+  status: candidate
+  figures: []
+- name: 亚国家美术馆总监伯纳德·霍尔
+  name_en: Bernard Hall
+  names_in_text:
+  - 亚国家美术馆总监伯纳德·霍尔
+  - Bernard Hall
+  type_hint: person
+  hint_by:
+  - 中文名+括号英文名+生卒年1859—1935
+  segments:
+  - c14.s08.p05
+  lines:
+  - 222
+  sample_sentence: 这个墨尔本组织的成员之一，维多利亚国家美术馆总监伯纳德·霍尔（Bernard Hall, 1859—1935年），基于讨论将一种实用美术课程引入国家美术馆各下属
+  mentions: 1
+  status: candidate
+  figures: []
+- name: 亚瑟·杜赫斯特·赖利
+  name_en: Arthur Dewhurst Riley
+  names_in_text:
+  - 亚瑟·杜赫斯特·赖利
+  - Arthur Dewhurst Riley
+  type_hint: person
+  hint_by:
+  - 中文名+括号英文名+生卒年1860—1929
+  segments:
+  - c14.s13.p16
+  lines:
+  - 371
+  sample_sentence: 这些学校最初几任校长都曾在英国接受教育，并将南肯辛顿模式引入新西兰。
+  mentions: 1
+  status: candidate
+  figures: []
+- name: 亨利·拉坦
+  name_en: Henry Ruttan
+  names_in_text:
+  - 亨利·拉坦
+  - Henry Ruttan
+  type_hint: person
+  hint_by:
+  - 中文名+括号英文名+生卒年1792—1871
+  segments:
+  - c14.s02.p11
+  lines:
+  - 35
+  sample_sentence: 加拿大的发明家们在各个方面为客车车厢的设计做出了贡献。
+  mentions: 1
+  status: candidate
+  figures: []
+- name: 亨利·朱利安
+  name_en: Henri Julien
+  names_in_text:
+  - 亨利·朱利安
+  - Henri Julien
+  type_hint: person
+  hint_by:
+  - 中文名+括号英文名+生卒年1852—1908
+  segments:
+  - c14.s03.p08
+  lines:
+  - 116
+  sample_sentence: 《加拿大新闻画报》使得画家和插画家第一次有机会接触到全国的读者。
+  mentions: 1
+  status: candidate
+  figures: []
+- name: 人包括威廉·阿姆斯特朗
+  name_en: William Armstrong
+  names_in_text:
+  - 人包括威廉·阿姆斯特朗
+  - William Armstrong
+  type_hint: person
+  hint_by:
+  - 中文名+括号英文名+生卒年1882—1914
+  segments:
+  - c14.s03.p08
+  lines:
+  - 116
+  sample_sentence: 《加拿大新闻画报》使得画家和插画家第一次有机会接触到全国的读者。
+  mentions: 1
+  status: candidate
+  figures: []
+- name: 人想到美国同时代
+  name_en: ''
+  names_in_text:
+  - 人想到美国同时代
+  type_hint: term
+  hint_by:
+  - 词尾「时代」
+  segments:
+  - c14.s11.p04
+  lines:
+  - 272
+  sample_sentence: 《澳大利亚杂志》设定了一种所谓纯艺术封面设计的高标准，但它仅在1899年持续了6期。
+  mentions: 1
+  status: candidate
+  figures: []
+- name: 伊斯特布鲁克
+  name_en: W.T.Easterbrook
+  names_in_text:
+  - 伊斯特布鲁克
+  - W.T.Easterbrook
+  type_hint: term
+  hint_by:
+  - 中文名+括号英文名
+  segments:
+  - c14.s16.p01
+  lines:
+  - 429
+  sample_sentence: '有关20世纪初加拿大工业化及发明的书籍和文章包括J.J.布朗(J.J.Brown)的《流亡的想法:加拿大发明的历史》（Ideas in Exile: A His'
+  mentions: 1
+  status: candidate
+  figures: []
+- name: 休·维克多·麦凯
+  name_en: Hugh Victor McKay
+  names_in_text:
+  - 休·维克多·麦凯
+  - Hugh Victor McKay
+  type_hint: person
+  hint_by:
+  - 中文名+括号英文名+生卒年1865—1926
+  segments:
+  - c14.s07.p11
+  lines:
+  - 200
+  sample_sentence: 其他一些提高农业效率的发明包括垦荒犁，它由理查德（Richard, 1837—1919年）和克拉伦斯·史密斯（Clarence Smith, 1855—1901
+  mentions: 1
+  status: candidate
+  figures: []
+- name: 促使安森·麦基姆
+  name_en: Anson McKim
+  names_in_text:
+  - 促使安森·麦基姆
+  - Anson McKim
+  type_hint: person
+  hint_by:
+  - 中文名+括号英文名+生卒年1855—1917
+  segments:
+  - c14.s03.p05
+  lines:
+  - 102
+  sample_sentence: 随着多伦多刻版公司的拓展，弗雷德里克·布里格登（Frederick Brigden）采用了最新的复制技术，包括摄影和照相凸版印刷。
+  mentions: 1
+  status: candidate
+  figures: []
+- name: 促进工业
+  name_en: ''
+  names_in_text:
+  - 促进工业
+  type_hint: procedure
+  hint_by:
+  - 词尾「工业」
+  segments:
+  - c14.s13.p15
+  lines:
+  - 360
+  sample_sentence: 有人希望大型展览会可以促进工业经济的生成，而19世纪新西兰的美术和设计教育却几乎
+  mentions: 1
+  status: candidate
+  figures: []
+- name: 克唐纳
+  name_en: J. E. H. McDonald
+  names_in_text:
+  - 克唐纳
+  - J. E. H. McDonald
+  type_hint: person
+  hint_by:
+  - 中文名+括号英文名+生卒年1873—1932
+  segments:
+  - c14.s03.p06
+  lines:
+  - 104
+  sample_sentence: 另一种印刷技术的采用为书籍、地图和地图册的出版商开启了新的机遇，这就是平版印刷术。
+  mentions: 1
+  status: candidate
+  figures: []
+- name: 克拉伦斯·史密斯
+  name_en: Clarence Smith
+  names_in_text:
+  - 克拉伦斯·史密斯
+  - Clarence Smith
+  type_hint: person
+  hint_by:
+  - 中文名+括号英文名+生卒年1855—1901
+  segments:
+  - c14.s07.p11
+  lines:
+  - 200
+  sample_sentence: 其他一些提高农业效率的发明包括垦荒犁，它由理查德（Richard, 1837—1919年）和克拉伦斯·史密斯（Clarence Smith, 1855—1901
+  mentions: 1
+  status: candidate
+  figures: []
+- name: 克拉克
+  name_en: J.R.Clarke
+  names_in_text:
+  - 克拉克
+  - J.R.Clarke
+  type_hint: term
+  hint_by:
+  - 中文名+括号英文名
+  segments:
+  - c14.s12.p06
+  lines:
+  - 309
+  sample_sentence: 杨和他的画友们专事海报，但其他一些画家却开展了更广泛的业务。
+  mentions: 1
+  status: candidate
+  figures: []
+- name: 克里斯托弗·门兹
+  name_en: Christopher Menz
+  names_in_text:
+  - 克里斯托弗·门兹
+  - Christopher Menz
+  type_hint: person
+  hint_by:
+  - 中文名+括号英文名
+  segments:
+  - c14.s16.p03
+  lines:
+  - 433
+  sample_sentence: the Great War）很好地总结了澳大利亚的早期展览情况。
+  mentions: 1
+  status: candidate
+  figures: []
+- name: 公司
+  name_en: Edgar Manufacturing Company
+  names_in_text:
+  - 公司
+  - Edgar Manufacturing Company
+  type_hint: person
+  hint_by:
+  - 中文名+括号英文名
+  segments:
+  - c14.s02.p20
+  lines:
+  - 53
+  sample_sentence: 加拿大在19世纪生产的大多数产品都衍生于美国专利，而不是出自原创与发明。
+  mentions: 1
+  status: candidate
+  figures: []
+- name: 内勒
+  name_en: R.T.Naylor
+  names_in_text:
+  - 内勒
+  - R.T.Naylor
+  type_hint: term
+  hint_by:
+  - 中文名+括号英文名
+  segments:
+  - c14.s16.p01
+  lines:
+  - 429
+  sample_sentence: '有关20世纪初加拿大工业化及发明的书籍和文章包括J.J.布朗(J.J.Brown)的《流亡的想法:加拿大发明的历史》（Ideas in Exile: A His'
+  mentions: 1
+  status: candidate
+  figures: []
+- name: 凤凰铸铁厂
+  name_en: Phoenix Foundry
+  names_in_text:
+  - 凤凰铸铁厂
+  - Phoenix Foundry
+  type_hint: person
+  hint_by:
+  - 中文名+括号英文名
+  segments:
+  - c14.s09.p04
+  lines:
+  - 236
+  sample_sentence: 一开始，铁路和铁路车辆都靠进口，但到了80年代，大多数设备就可以在本地生产了。
+  mentions: 1
+  status: candidate
+  figures: []
+- name: 刘易斯·里德
+  name_en: Louis Rhead
+  names_in_text:
+  - 刘易斯·里德
+  - Louis Rhead
+  type_hint: person
+  hint_by:
+  - 中文名+括号英文名
+  segments:
+  - c14.s03.p10
+  lines:
+  - 120
+  sample_sentence: 有一些格里普有限公司的职员从属于多伦多艺术学生联盟，该联盟在1893年至1904年之间出版的年历成为工艺美术运动和新艺术运动对加拿大施加影响的端口。
+  mentions: 1
+  status: candidate
+  figures: []
+- name: 利文斯顿·“跳”·霍普金斯
+  name_en: ''
+  names_in_text:
+  - 利文斯顿·“跳”·霍普金斯
+  type_hint: work
+  hint_by:
+  - 图版图14.13
+  segments: []
+  lines:
+  - 294
+  sample_sentence: 利文斯顿·“跳”·霍普金斯，《来自曼利的小男孩》，素描，1905 年。版权信息：National Library of Australia
+  mentions: 1
+  status: candidate
+  figures:
+  - 图14.13
+- name: 刻版师威廉·莱戈
+  name_en: William Leggo
+  names_in_text:
+  - 刻版师威廉·莱戈
+  - William Leggo
+  type_hint: person
+  hint_by:
+  - 中文名+括号英文名+生卒年1830—1915
+  segments:
+  - c14.s03.p07
+  lines:
+  - 106
+  sample_sentence: 总的来说，加拿大印刷和插图的发展源于其他地方革新的启示。
+  mentions: 1
+  status: candidate
+  figures: []
+- name: 加拿大人威廉·戴维森
+  name_en: William Davidson
+  names_in_text:
+  - 加拿大人威廉·戴维森
+  - William Davidson
+  type_hint: person
+  hint_by:
+  - 中文名+括号英文名+生卒年1826—1924
+  segments:
+  - c14.s13.p04
+  lines:
+  - 338
+  sample_sentence: 毛利人和欧洲人都种地，但毛利人的耕作随着他们土地的减少而减少。
+  mentions: 1
+  status: candidate
+  figures: []
+- name: 加拿大国家铁路公司
+  name_en: Canadian National Railways
+  names_in_text:
+  - 加拿大国家铁路公司
+  - Canadian National Railways
+  type_hint: person
+  hint_by:
+  - 中文名+括号英文名
+  segments:
+  - c14.s02.p08
+  lines:
+  - 29
+  sample_sentence: 19世纪后期是一个向西扩张的时期，也是一个以矿业和森林创造财富的时期，同时这还是一个殖民地增加的时期。
+  mentions: 1
+  status: candidate
+  figures: []
+- name: 加拿大太平洋铁路公司
+  name_en: CPR
+  names_in_text:
+  - 加拿大太平洋铁路公司
+  - CPR
+  type_hint: term
+  hint_by:
+  - 中文名+括号英文名
+  segments:
+  - c14.s04.p01
+  lines:
+  - 126
+  sample_sentence: 加拿大太平洋铁路公司（CPR）在铁路还没有在1885年竣工之前就已开始培植其宣传计划。
+  mentions: 1
+  status: candidate
+  figures: []
+- name: 包括辛格公司
+  name_en: Singer
+  names_in_text:
+  - 包括辛格公司
+  - Singer
+  type_hint: term
+  hint_by:
+  - 中文名+括号英文名
+  segments:
+  - c14.s02.p21
+  lines:
+  - 55
+  sample_sentence: 很多产品都基于美国先例或美国专利，但加拿大也有原创产品，例如上文提及的扶轮雪犁，简化后成为旋转式清雪机。
+  mentions: 1
+  status: candidate
+  figures: []
+- name: 协会注重工业
+  name_en: ''
+  names_in_text:
+  - 协会注重工业
+  type_hint: procedure
+  hint_by:
+  - 词尾「工业」
+  segments:
+  - c14.s13.p09
+  lines:
+  - 348
+  sample_sentence: 该协会注重工业发展的尝试收效甚微，殖民地工业委员会所做的类似的努力也不甚成功。
+  mentions: 1
+  status: candidate
+  figures: []
+- name: 南岛
+  name_en: ''
+  names_in_text:
+  - 南岛
+  type_hint: place
+  hint_by:
+  - 地名后缀「岛」
+  segments:
+  - c14.s13.p12
+  lines:
+  - 354
+  sample_sentence: 尽管新西兰没有生产出多少产品，但有些企业家和市民领袖却急于要在他们自己的展览中展示国内国外的产品，包括农产品。
+  mentions: 1
+  status: candidate
+  figures: []
+- name: 卫理公会派牧师詹姆斯·埃文斯
+  name_en: James Evans
+  names_in_text:
+  - 卫理公会派牧师詹姆斯·埃文斯
+  - James Evans
+  type_hint: person
+  hint_by:
+  - 中文名+括号英文名+生卒年1801—1846
+  segments:
+  - c14.s03.p01
+  lines:
+  - 86
+  sample_sentence: 加拿大印刷业的发展归功于一些个体企业家。
+  mentions: 1
+  status: candidate
+  figures: []
+- name: 历史学家格雷斯·科克伦
+  name_en: Grace Cochrane
+  names_in_text:
+  - 历史学家格雷斯·科克伦
+  - Grace Cochrane
+  type_hint: person
+  hint_by:
+  - 中文名+括号英文名
+  segments:
+  - c14.s08.p04
+  lines:
+  - 220
+  sample_sentence: 19世纪后期澳大利亚艺术与设计之争的核心内容。
+  mentions: 1
+  status: candidate
+  figures: []
+- name: 发展方案
+  name_en: ''
+  names_in_text:
+  - 发展方案
+  type_hint: term
+  hint_by:
+  - 引号内术语
+  segments:
+  - c14.s02.p13
+  lines:
+  - 39
+  sample_sentence: 为促进加拿大的工业化，约翰·A.麦克唐纳（John A. MacDonald）的保守党政府引入了一种民族主义的“发展方案”，以发展加拿大的工业生产替代进口。
+  mentions: 1
+  status: candidate
+  figures: []
+- name: 另外一家同时期
+  name_en: ''
+  names_in_text:
+  - 另外一家同时期
+  type_hint: term
+  hint_by:
+  - 词尾「时期」
+  segments:
+  - c14.s03.p09
+  lines:
+  - 118
+  sample_sentence: 有些刊物在模仿《加拿大新闻画报》，包括《多米宁画报》（Dominion Illustrated）、《图说加拿大》（Canadian Graphic）以及开始时是
+  mentions: 1
+  status: candidate
+  figures: []
+- name: 叫弗里德里克·约克·沃尔斯利
+  name_en: Frederick York Wolseley
+  names_in_text:
+  - 叫弗里德里克·约克·沃尔斯利
+  - Frederick York Wolseley
+  type_hint: person
+  hint_by:
+  - 中文名+括号英文名+生卒年1837—1889
+  segments:
+  - c14.s07.p08
+  lines:
+  - 189
+  sample_sentence: 羊是19世纪澳大利亚经济的一种主要养殖产品，人们饲养它们，获取它们的毛和肉。
+  mentions: 1
+  status: candidate
+  figures: []
+- name: 可参见亨利·戈登·格林
+  name_en: Henry Gordon Green
+  names_in_text:
+  - 可参见亨利·戈登·格林
+  - Henry Gordon Green
+  type_hint: person
+  hint_by:
+  - 中文名+括号英文名
+  segments:
+  - c14.s16.p01
+  lines:
+  - 429
+  sample_sentence: '有关20世纪初加拿大工业化及发明的书籍和文章包括J.J.布朗(J.J.Brown)的《流亡的想法:加拿大发明的历史》（Ideas in Exile: A His'
+  mentions: 1
+  status: candidate
+  figures: []
+- name: 史蒂文斯
+  name_en: G.R.Stevens
+  names_in_text:
+  - 史蒂文斯
+  - G.R.Stevens
+  type_hint: term
+  hint_by:
+  - 中文名+括号英文名
+  segments:
+  - c14.s16.p01
+  lines:
+  - 429
+  sample_sentence: '有关20世纪初加拿大工业化及发明的书籍和文章包括J.J.布朗(J.J.Brown)的《流亡的想法:加拿大发明的历史》（Ideas in Exile: A His'
+  mentions: 1
+  status: candidate
+  figures: []
+- name: 各技术
+  name_en: ''
+  names_in_text:
+  - 各技术
+  type_hint: procedure
+  hint_by:
+  - 词尾「技术」
+  segments:
+  - c14.s13.p17
+  lines:
+  - 373
+  sample_sentence: 赖利极其推崇威廉·莫里斯的观念，同时也支持南肯辛顿教学模式。
+  mentions: 1
+  status: candidate
+  figures: []
+- name: 名叫托马斯·布赖登
+  name_en: Thomas Brydone
+  names_in_text:
+  - 名叫托马斯·布赖登
+  - Thomas Brydone
+  type_hint: person
+  hint_by:
+  - 中文名+括号英文名+生卒年1837—1904
+  segments:
+  - c14.s13.p04
+  lines:
+  - 338
+  sample_sentence: 毛利人和欧洲人都种地，但毛利人的耕作随着他们土地的减少而减少。
+  mentions: 1
+  status: candidate
+  figures: []
+- name: 名叫约瑟夫·奥古斯丁·克拉克
+  name_en: Joseph Augustine Clarke
+  names_in_text:
+  - 名叫约瑟夫·奥古斯丁·克拉克
+  - Joseph Augustine Clarke
+  type_hint: person
+  hint_by:
+  - 中文名+括号英文名+生卒年1844—1890
+  segments:
+  - c14.s10.p05
+  lines:
+  - 256
+  sample_sentence: 在昆士兰，另一位名叫约瑟夫·奥古斯丁·克拉克（Joseph Augustine Clarke, 1844—1890年），是南肯辛顿毕业生，在1881年成为布里斯
+  mentions: 1
+  status: candidate
+  figures: []
+- name: 吕西安·亨利
+  name_en: Lucien Henry
+  names_in_text:
+  - 吕西安·亨利
+  - Lucien Henry
+  type_hint: person
+  hint_by:
+  - 中文名+括号英文名
+  segments:
+  - c14.s12.p08
+  lines:
+  - 321
+  sample_sentence: 另外一种影射澳大利亚内陆生活的东西是澳洲原住民，他们的形象出现在与土著文化毫不相干的产品上，带有刻意的反讽，这些产品包括成药、出口肉类、茶叶和黄油。
+  mentions: 1
+  status: candidate
+  figures: []
+- name: 吕西安·迪尚尼约
+  name_en: Lucien Dechaineaux
+  names_in_text:
+  - 吕西安·迪尚尼约
+  - Lucien Dechaineaux
+  type_hint: person
+  hint_by:
+  - 中文名+括号英文名+生卒年1869—1957
+  segments:
+  - c14.s10.p02
+  lines:
+  - 250
+  sample_sentence: 在悉尼，悉尼机修技术学院自1883年起开始在其设计学院提供课程。
+  mentions: 1
+  status: candidate
+  figures: []
+- name: 哈丽特·艾奎斯特
+  name_en: Harriet Edquist
+  names_in_text:
+  - 哈丽特·艾奎斯特
+  - Harriet Edquist
+  type_hint: person
+  hint_by:
+  - 中文名+括号英文名
+  segments:
+  - c14.s16.p03
+  lines:
+  - 433
+  sample_sentence: the Great War）很好地总结了澳大利亚的早期展览情况。
+  mentions: 1
+  status: candidate
+  figures: []
+- name: 哈利·韦斯顿
+  name_en: Harry Weston
+  names_in_text:
+  - 哈利·韦斯顿
+  - Harry Weston
+  type_hint: person
+  hint_by:
+  - 中文名+括号英文名+生卒年1874—1938
+  segments:
+  - c14.s12.p05
+  lines:
+  - 307
+  sample_sentence: 杨于1899年在墨尔本成立的海报工作室昙花一现，它包括另外三名艺术家——哈利·韦斯顿（Harry Weston, 1874—1938年）、诺尔曼·林赛（Norm
+  mentions: 1
+  status: candidate
+  figures: []
+- name: 哈里·吉尔
+  name_en: Harry Gill
+  names_in_text:
+  - 哈里·吉尔
+  - Harry Gill
+  type_hint: person
+  hint_by:
+  - 中文名+括号英文名+生卒年1855—1916
+  segments:
+  - c14.s10.p03
+  lines:
+  - 252
+  sample_sentence: 墨尔本有各种各样的教育设施。
+  mentions: 1
+  status: candidate
+  figures: []
+- name: 哈里斯公司
+  name_en: Massey-Harris
+  names_in_text:
+  - 哈里斯公司
+  - Massey-Harris
+  type_hint: person
+  hint_by:
+  - 中文名+括号英文名
+  segments:
+  - c14.s02.p17
+  lines:
+  - 47
+  sample_sentence: 1891年，梅西公司与其主要竞争对手哈里斯公司合并，建立起梅西-哈里斯公司（Massey-Harris）。
+  mentions: 1
+  status: candidate
+  figures: []
+- name: 哥哥莱昂内尔
+  name_en: Lionel
+  names_in_text:
+  - 哥哥莱昂内尔
+  - Lionel
+  type_hint: person
+  hint_by:
+  - 中文名+括号英文名+生卒年1874—1961
+  segments:
+  - c14.s12.p05
+  lines:
+  - 307
+  sample_sentence: 杨于1899年在墨尔本成立的海报工作室昙花一现，它包括另外三名艺术家——哈利·韦斯顿（Harry Weston, 1874—1938年）、诺尔曼·林赛（Norm
+  mentions: 1
+  status: candidate
+  figures: []
+- name: 土著文化
+  name_en: ''
+  names_in_text:
+  - 土著文化
+  type_hint: procedure
+  hint_by:
+  - 词尾「文化」
+  segments:
+  - c14.s12.p08
+  lines:
+  - 321
+  sample_sentence: 另外一种影射澳大利亚内陆生活的东西是澳洲原住民，他们的形象出现在与土著文化毫不相干的产品上，带有刻意的反讽，这些产品包括成药、出口肉类、茶叶和黄油。
+  mentions: 1
+  status: candidate
+  figures: []
+- name: 圣经
+  name_en: ''
+  names_in_text:
+  - 圣经
+  type_hint: term
+  hint_by:
+  - 引号内术语
+  segments:
+  - c14.s11.p07
+  lines:
+  - 286
+  sample_sentence: 在所有19世纪的刊物中，无论是幽默、文学，还是画报，对澳大利亚受众影响最大的是一种名为《公报》（Bulletin）的周刊。
+  mentions: 1
+  status: candidate
+  figures: []
+- name: 塞缪尔·托马斯·吉尔
+  name_en: Samuel Thomas Gill
+  names_in_text:
+  - 塞缪尔·托马斯·吉尔
+  - Samuel Thomas Gill
+  type_hint: person
+  hint_by:
+  - 中文名+括号英文名+生卒年1818—1880
+  segments:
+  - c14.s12.p06
+  lines:
+  - 309
+  sample_sentence: 杨和他的画友们专事海报，但其他一些画家却开展了更广泛的业务。
+  mentions: 1
+  status: candidate
+  figures: []
+- name: 墨尔本时代
+  name_en: ''
+  names_in_text:
+  - 墨尔本时代
+  type_hint: term
+  hint_by:
+  - 词尾「时代」
+  segments:
+  - c14.s11.p05
+  lines:
+  - 274
+  sample_sentence: 除了幽默杂志和文学杂志以外，其他一些出版物也刊载插图，描绘当代和历史的场景和事件。
+  mentions: 1
+  status: candidate
+  figures: []
+- name: 多伦多工业
+  name_en: ''
+  names_in_text:
+  - 多伦多工业
+  type_hint: procedure
+  hint_by:
+  - 词尾「工业」
+  segments:
+  - c14.s02.p22
+  lines:
+  - 76
+  sample_sentence: 19世纪50年代，加拿大的手工艺和装饰艺术在一些地区性博览会展出，例如安大略省的金斯顿农业博览会。
+  mentions: 1
+  status: candidate
+  figures: []
+- name: 多伦多平版印刷公司
+  name_en: Toronto Lithographing Company
+  names_in_text:
+  - 多伦多平版印刷公司
+  - Toronto Lithographing Company
+  type_hint: person
+  hint_by:
+  - 中文名+括号英文名
+  segments:
+  - c14.s03.p06
+  lines:
+  - 104
+  sample_sentence: 另一种印刷技术的采用为书籍、地图和地图册的出版商开启了新的机遇，这就是平版印刷术。
+  mentions: 1
+  status: candidate
+  figures: []
+- name: 大卫·布莱尔
+  name_en: David Blair
+  names_in_text:
+  - 大卫·布莱尔
+  - David Blair
+  type_hint: person
+  hint_by:
+  - 中文名+括号英文名+生卒年1850—1925
+  segments:
+  - c14.s13.p16
+  lines:
+  - 371
+  sample_sentence: 这些学校最初几任校长都曾在英国接受教育，并将南肯辛顿模式引入新西兰。
+  mentions: 1
+  status: candidate
+  figures: []
+- name: 奇瑟姆公司
+  name_en: Scoullar and Chisholm
+  names_in_text:
+  - 奇瑟姆公司
+  - Scoullar and Chisholm
+  type_hint: term
+  hint_by:
+  - 中文名+括号英文名
+  segments:
+  - c14.s13.p13
+  lines:
+  - 356
+  sample_sentence: 尽管大多数城镇都有木匠为当地市场生产家具，但也有些公司在用机械手段批量生产家具。
+  mentions: 1
+  status: candidate
+  figures: []
+- name: 奶业技术
+  name_en: ''
+  names_in_text:
+  - 奶业技术
+  type_hint: procedure
+  hint_by:
+  - 词尾「技术」
+  segments:
+  - c14.s13.p05
+  lines:
+  - 340
+  sample_sentence: 乳品业也受益于冷冻技术，这使得远洋运输牛奶、奶油和奶酪成为可能。
+  mentions: 1
+  status: candidate
+  figures: []
+- name: 威廉·克鲁克尚克
+  name_en: William Cruikshank
+  names_in_text:
+  - 威廉·克鲁克尚克
+  - William Cruikshank
+  type_hint: person
+  hint_by:
+  - 中文名+括号英文名+生卒年1848—1922
+  segments:
+  - c14.s03.p08
+  lines:
+  - 116
+  sample_sentence: 《加拿大新闻画报》使得画家和插画家第一次有机会接触到全国的读者。
+  mentions: 1
+  status: candidate
+  figures: []
+- name: 威廉·科尼利厄斯·范·霍恩
+  name_en: William Cornelius Van Horne
+  names_in_text:
+  - 威廉·科尼利厄斯·范·霍恩
+  - William Cornelius Van Horne
+  type_hint: person
+  hint_by:
+  - 中文名+括号英文名+生卒年1843—1915
+  segments:
+  - c14.s04.p01
+  lines:
+  - 126
+  sample_sentence: 加拿大太平洋铁路公司（CPR）在铁路还没有在1885年竣工之前就已开始培植其宣传计划。
+  mentions: 1
+  status: candidate
+  figures: []
+- name: 威廉·诺特曼父子公司
+  name_en: William Notman and Son
+  names_in_text:
+  - 威廉·诺特曼父子公司
+  - William Notman and Son
+  type_hint: person
+  hint_by:
+  - 中文名+括号英文名
+  segments:
+  - c14.s04.p04
+  lines:
+  - 132
+  sample_sentence: 旅行海报始于那些鼓动人们坐蒸汽船去亚洲的海报画，充分利用了平版印刷术，以丰富的色彩来描绘风景。
+  mentions: 1
+  status: candidate
+  figures: []
+- name: 威斯纳公司
+  name_en: Paterson-Wisner
+  names_in_text:
+  - 威斯纳公司
+  - Paterson-Wisner
+  type_hint: person
+  hint_by:
+  - 中文名+括号英文名
+  segments:
+  - c14.s02.p18
+  lines:
+  - 49
+  sample_sentence: 在合并的前后，梅西公司从其他公司那里购买了专利，例如多伦多收割机割草机公司，或者直接收购整个公司。
+  mentions: 1
+  status: candidate
+  figures: []
+- name: 安·加尔巴利
+  name_en: Ann Galbally
+  names_in_text:
+  - 安·加尔巴利
+  - Ann Galbally
+  type_hint: person
+  hint_by:
+  - 中文名+括号英文名
+  segments:
+  - c14.s08.p02
+  lines:
+  - 216
+  sample_sentence: 安·加尔巴利（Ann Galbally）曾说，到了19世纪80年代，唯美主义文艺思潮的室内装饰已遍布墨尔本，那里有像卡里左克这样的店铺，他们出售的布匹和物件在英
+  mentions: 1
+  status: candidate
+  figures: []
+- name: 安·卡尔霍恩
+  name_en: Ann Calhoun
+  names_in_text:
+  - 安·卡尔霍恩
+  - Ann Calhoun
+  type_hint: person
+  hint_by:
+  - 中文名+括号英文名
+  segments:
+  - c14.s16.p04
+  lines:
+  - 435
+  sample_sentence: 新西兰产业化的相关研究极为广泛。
+  mentions: 1
+  status: candidate
+  figures: []
+- name: 安·彼得森
+  name_en: Ann Petersen
+  names_in_text:
+  - 安·彼得森
+  - Ann Petersen
+  type_hint: person
+  hint_by:
+  - 中文名+括号英文名
+  segments:
+  - c14.s16.p04
+  lines:
+  - 435
+  sample_sentence: 新西兰产业化的相关研究极为广泛。
+  mentions: 1
+  status: candidate
+  figures: []
+- name: 安妮·格雷
+  name_en: Anne Gray
+  names_in_text:
+  - 安妮·格雷
+  - Anne Gray
+  type_hint: person
+  hint_by:
+  - 中文名+括号英文名
+  segments:
+  - c14.s10.p04
+  lines:
+  - 254
+  sample_sentence: 杰姆斯·W.R.林顿（James W.R.Linton,1869—1947年）的画家父亲曾是拉斯金和莫里斯的朋友，来澳之前曾在伦敦斯莱德美术学院学习。
+  mentions: 1
+  status: candidate
+  figures: []
+- name: 宣传本土工业
+  name_en: ''
+  names_in_text:
+  - 宣传本土工业
+  type_hint: procedure
+  hint_by:
+  - 词尾「工业」
+  segments:
+  - c14.s11.p07
+  lines:
+  - 286
+  sample_sentence: 在所有19世纪的刊物中，无论是幽默、文学，还是画报，对澳大利亚受众影响最大的是一种名为《公报》（Bulletin）的周刊。
+  mentions: 1
+  status: candidate
+  figures: []
+- name: 小杂志
+  name_en: ''
+  names_in_text:
+  - 小杂志
+  type_hint: term
+  hint_by:
+  - 引号内术语
+  segments:
+  - c14.s11.p04
+  lines:
+  - 272
+  sample_sentence: 《澳大利亚杂志》设定了一种所谓纯艺术封面设计的高标准，但它仅在1899年持续了6期。
+  mentions: 1
+  status: candidate
+  figures: []
+- name: 尤伊克
+  name_en: Thomas Bewick
+  names_in_text:
+  - 尤伊克
+  - Thomas Bewick
+  type_hint: person
+  hint_by:
+  - 中文名+括号英文名
+  segments:
+  - c14.s03.p03
+  lines:
+  - 90
+  sample_sentence: 平版印刷于1832年引进加拿大，在此之前，报纸杂志的插图主要由线雕师制作，他们大多来自于英国。
+  mentions: 1
+  status: candidate
+  figures: []
+- name: 工业技术
+  name_en: ''
+  names_in_text:
+  - 工业技术
+  type_hint: procedure
+  hint_by:
+  - 词尾「技术」
+  segments:
+  - c14.s13.p03
+  lines:
+  - 336
+  sample_sentence: 欧洲开拓者们从这片土地上攫取着资源——海豹皮、木材和亚麻——他们带来有着特殊装备的轮船，用以猎杀鲸鱼。
+  mentions: 1
+  status: candidate
+  figures: []
+- name: 工程师古斯塔夫·德·拉瓦尔
+  name_en: Gustaf de Laval
+  names_in_text:
+  - 工程师古斯塔夫·德·拉瓦尔
+  - Gustaf de Laval
+  type_hint: person
+  hint_by:
+  - 中文名+括号英文名+生卒年1845—1913
+  segments:
+  - c14.s13.p05
+  lines:
+  - 340
+  sample_sentence: 乳品业也受益于冷冻技术，这使得远洋运输牛奶、奶油和奶酪成为可能。
+  mentions: 1
+  status: candidate
+  figures: []
+- name: 巴尼史密斯车辆公司
+  name_en: Barney and Smith Car Company
+  names_in_text:
+  - 巴尼史密斯车辆公司
+  - Barney and Smith Car Company
+  type_hint: term
+  hint_by:
+  - 中文名+括号英文名
+  segments:
+  - c14.s02.p10
+  lines:
+  - 33
+  sample_sentence: 19世纪后期，火车机车和车厢的建造成为重要的产业，这得益于钢铁工业的增长。
+  mentions: 1
+  status: candidate
+  figures: []
+- name: 巴巴拉·布鲁克斯
+  name_en: Barbara Brookes
+  names_in_text:
+  - 巴巴拉·布鲁克斯
+  - Barbara Brookes
+  type_hint: person
+  hint_by:
+  - 中文名+括号英文名
+  segments:
+  - c14.s16.p04
+  lines:
+  - 435
+  sample_sentence: 新西兰产业化的相关研究极为广泛。
+  mentions: 1
+  status: candidate
+  figures: []
+- name: 布罗切
+  name_en: W.D.Blatchly
+  names_in_text:
+  - 布罗切
+  - W.D.Blatchly
+  type_hint: person
+  hint_by:
+  - 中文名+括号英文名+生卒年1838—1903
+  segments:
+  - c14.s03.p06
+  lines:
+  - 104
+  sample_sentence: 另一种印刷技术的采用为书籍、地图和地图册的出版商开启了新的机遇，这就是平版印刷术。
+  mentions: 1
+  status: candidate
+  figures: []
+- name: 布里斯班技术
+  name_en: ''
+  names_in_text:
+  - 布里斯班技术
+  type_hint: procedure
+  hint_by:
+  - 词尾「技术」
+  segments:
+  - c14.s10.p05
+  lines:
+  - 256
+  sample_sentence: 在昆士兰，另一位名叫约瑟夫·奥古斯丁·克拉克（Joseph Augustine Clarke, 1844—1890年），是南肯辛顿毕业生，在1881年成为布里斯
+  mentions: 1
+  status: candidate
+  figures: []
+- name: 帕奇哈
+  name_en: ''
+  names_in_text:
+  - 帕奇哈
+  type_hint: term
+  hint_by:
+  - 引号内术语
+  segments:
+  - c14.s13.p02
+  lines:
+  - 334
+  sample_sentence: 在英国海军军官和探险家詹姆斯·库克（James Cook）中尉在1769年至1770年之间的那次航行之后，以英国人为主的欧洲人就开始登陆新西兰。
+  mentions: 1
+  status: candidate
+  figures: []
+- name: 帕特森
+  name_en: Donald G. Paterson
+  names_in_text:
+  - 帕特森
+  - Donald G. Paterson
+  type_hint: person
+  hint_by:
+  - 中文名+括号英文名
+  segments:
+  - c14.s16.p01
+  lines:
+  - 429
+  sample_sentence: '有关20世纪初加拿大工业化及发明的书籍和文章包括J.J.布朗(J.J.Brown)的《流亡的想法:加拿大发明的历史》（Ideas in Exile: A His'
+  mentions: 1
+  status: candidate
+  figures: []
+- name: 年新西兰工业
+  name_en: ''
+  names_in_text:
+  - 年新西兰工业
+  type_hint: procedure
+  hint_by:
+  - 词尾「工业」
+  segments:
+  - c14.s13.p14
+  lines:
+  - 358
+  sample_sentence: 诸如斯库拉和奇瑟姆之类的公司参加了在1865年达尼丁博览会之后的一些展览。
+  mentions: 1
+  status: candidate
+  figures: []
+- name: 年英联邦
+  name_en: ''
+  names_in_text:
+  - 年英联邦
+  type_hint: place
+  hint_by:
+  - 地名后缀「邦」
+  segments:
+  - c14.s01.p01
+  lines:
+  - 5
+  sample_sentence: 在研究殖民主义的学者中，有些人会区分开拓型殖民地和占领型殖民地。
+  mentions: 1
+  status: candidate
+  figures: []
+- name: 库尔加迪保冷食柜
+  name_en: ''
+  names_in_text:
+  - 库尔加迪保冷食柜
+  type_hint: work
+  hint_by:
+  - 图版图14.08
+  segments: []
+  lines:
+  - 183
+  sample_sentence: 库尔加迪保冷食柜，1900 - 1910 年左右。
+  mentions: 1
+  status: candidate
+  figures:
+  - 图14.08
+- name: 建立联邦
+  name_en: ''
+  names_in_text:
+  - 建立联邦
+  type_hint: place
+  hint_by:
+  - 地名后缀「邦」
+  segments:
+  - c14.s09.p08
+  lines:
+  - 244
+  sample_sentence: 悉尼和墨尔本的这两次国际性展览过后，有太多的展览紧随其后举办，在19世纪余下来的时间里层出不穷。
+  mentions: 1
+  status: candidate
+  figures: []
+- name: 建筑师威廉·梅森
+  name_en: William Mason
+  names_in_text:
+  - 建筑师威廉·梅森
+  - William Mason
+  type_hint: person
+  hint_by:
+  - 中文名+括号英文名+生卒年1810—1897
+  segments:
+  - c14.s13.p12
+  lines:
+  - 354
+  sample_sentence: 尽管新西兰没有生产出多少产品，但有些企业家和市民领袖却急于要在他们自己的展览中展示国内国外的产品，包括农产品。
+  mentions: 1
+  status: candidate
+  figures: []
+- name: 建筑师盖伊恩·珀切斯
+  name_en: Guyon Purchas
+  names_in_text:
+  - 建筑师盖伊恩·珀切斯
+  - Guyon Purchas
+  type_hint: person
+  hint_by:
+  - 中文名+括号英文名+生卒年1862—1940
+  segments:
+  - c14.s08.p05
+  lines:
+  - 222
+  sample_sentence: 这个墨尔本组织的成员之一，维多利亚国家美术馆总监伯纳德·霍尔（Bernard Hall, 1859—1935年），基于讨论将一种实用美术课程引入国家美术馆各下属
+  mentions: 1
+  status: candidate
+  figures: []
+- name: 建筑师维欧勒·勒·杜克
+  name_en: Viollet-le-Duc
+  names_in_text:
+  - 建筑师维欧勒·勒·杜克
+  - Viollet-le-Duc
+  type_hint: person
+  hint_by:
+  - 中文名+括号英文名
+  segments:
+  - c14.s10.p02
+  lines:
+  - 250
+  sample_sentence: 在悉尼，悉尼机修技术学院自1883年起开始在其设计学院提供课程。
+  mentions: 1
+  status: candidate
+  figures: []
+- name: 建议政府建立技术
+  name_en: ''
+  names_in_text:
+  - 建议政府建立技术
+  type_hint: procedure
+  hint_by:
+  - 词尾「技术」
+  segments:
+  - c14.s13.p17
+  lines:
+  - 373
+  sample_sentence: 赖利极其推崇威廉·莫里斯的观念，同时也支持南肯辛顿教学模式。
+  mentions: 1
+  status: candidate
+  figures: []
+- name: 开展造船工业
+  name_en: ''
+  names_in_text:
+  - 开展造船工业
+  type_hint: procedure
+  hint_by:
+  - 词尾「工业」
+  segments:
+  - c14.s02.p01
+  lines:
+  - 9
+  sample_sentence: 17世纪70年代，英国在东北部领地建立了第一批定居点，后被称为加拿大。
+  mentions: 1
+  status: candidate
+  figures: []
+- name: 弗兰克·马奥尼
+  name_en: Frank Mahony
+  names_in_text:
+  - 弗兰克·马奥尼
+  - Frank Mahony
+  type_hint: person
+  hint_by:
+  - 中文名+括号英文名+生卒年1862—1917
+  segments:
+  - c14.s11.p08
+  lines:
+  - 288
+  sample_sentence: 像以前的各种《潘趣》一样，《公报》也培养了一批澳大利亚出版界首屈一指的漫画家。
+  mentions: 1
+  status: candidate
+  figures: []
+- name: 弗兰西斯·威尔豪斯
+  name_en: Frances Wheelhouse
+  names_in_text:
+  - 弗兰西斯·威尔豪斯
+  - Frances Wheelhouse
+  type_hint: person
+  hint_by:
+  - 中文名+括号英文名
+  segments:
+  - c14.s16.p02
+  lines:
+  - 431
+  sample_sentence: 我在研究中所参考的关于早期澳大利亚工业化的书籍有：彼得·科克伦（Peter Cochrane）的《工业化与依存关系：澳大利亚经济发展之路，1870—1939》（
+  mentions: 1
+  status: candidate
+  figures: []
+- name: 形成手工业
+  name_en: ''
+  names_in_text:
+  - 形成手工业
+  type_hint: procedure
+  hint_by:
+  - 词尾「工业」
+  segments:
+  - c14.s08.p04
+  lines:
+  - 220
+  sample_sentence: 19世纪后期澳大利亚艺术与设计之争的核心内容。
+  mentions: 1
+  status: candidate
+  figures: []
+- name: 影射内陆地区
+  name_en: ''
+  names_in_text:
+  - 影射内陆地区
+  type_hint: place
+  hint_by:
+  - 地名后缀「地区」
+  segments:
+  - c14.s12.p07
+  lines:
+  - 311
+  sample_sentence: 商标在澳大利亚一直没有广泛使用，直到19世纪60年代至80年代，政府颁布法律，要求注册商标，以防止复制。
+  mentions: 1
+  status: candidate
+  figures: []
+- name: 彼得·科克伦
+  name_en: Peter Cochrane
+  names_in_text:
+  - 彼得·科克伦
+  - Peter Cochrane
+  type_hint: person
+  hint_by:
+  - 中文名+括号英文名
+  segments:
+  - c14.s16.p02
+  lines:
+  - 431
+  sample_sentence: 我在研究中所参考的关于早期澳大利亚工业化的书籍有：彼得·科克伦（Peter Cochrane）的《工业化与依存关系：澳大利亚经济发展之路，1870—1939》（
+  mentions: 1
+  status: candidate
+  figures: []
+- name: 彼得·霍芬伯格
+  name_en: Peter Hoffenberg
+  names_in_text:
+  - 彼得·霍芬伯格
+  - Peter Hoffenberg
+  type_hint: person
+  hint_by:
+  - 中文名+括号英文名
+  segments:
+  - c14.s16.p02
+  lines:
+  - 431
+  sample_sentence: 我在研究中所参考的关于早期澳大利亚工业化的书籍有：彼得·科克伦（Peter Cochrane）的《工业化与依存关系：澳大利亚经济发展之路，1870—1939》（
+  mentions: 1
+  status: candidate
+  figures: []
+- name: 德华·潘菲尔德
+  name_en: Edward Penfield
+  names_in_text:
+  - 德华·潘菲尔德
+  - Edward Penfield
+  type_hint: person
+  hint_by:
+  - 中文名+括号英文名
+  segments:
+  - c14.s11.p04
+  lines:
+  - 272
+  sample_sentence: 《澳大利亚杂志》设定了一种所谓纯艺术封面设计的高标准，但它仅在1899年持续了6期。
+  mentions: 1
+  status: candidate
+  figures: []
+- name: 德国铜版画
+  name_en: ''
+  names_in_text:
+  - 德国铜版画
+  type_hint: work
+  hint_by:
+  - 图版图14.07
+  segments: []
+  lines:
+  - 164
+  sample_sentence: 德国铜版画，描绘手持回飞镖的澳大利亚原住民，1890 年左右。
+  mentions: 1
+  status: candidate
+  figures:
+  - 图14.07
+- name: 悉尼技术
+  name_en: ''
+  names_in_text:
+  - 悉尼技术
+  type_hint: procedure
+  hint_by:
+  - 词尾「技术」
+  segments:
+  - c14.s10.p02
+  lines:
+  - 250
+  sample_sentence: 在悉尼，悉尼机修技术学院自1883年起开始在其设计学院提供课程。
+  mentions: 1
+  status: candidate
+  figures: []
+- name: 悉尼机修技术
+  name_en: ''
+  names_in_text:
+  - 悉尼机修技术
+  type_hint: procedure
+  hint_by:
+  - 词尾「技术」
+  segments:
+  - c14.s10.p02
+  lines:
+  - 250
+  sample_sentence: 在悉尼，悉尼机修技术学院自1883年起开始在其设计学院提供课程。
+  mentions: 1
+  status: candidate
+  figures: []
+- name: 惠勒威尔森公司
+  name_en: Wheeler and Wilson
+  names_in_text:
+  - 惠勒威尔森公司
+  - Wheeler and Wilson
+  type_hint: term
+  hint_by:
+  - 中文名+括号英文名
+  segments:
+  - c14.s02.p21
+  lines:
+  - 55
+  sample_sentence: 很多产品都基于美国先例或美国专利，但加拿大也有原创产品，例如上文提及的扶轮雪犁，简化后成为旋转式清雪机。
+  mentions: 1
+  status: candidate
+  figures: []
+- name: 惠灵顿技术
+  name_en: ''
+  names_in_text:
+  - 惠灵顿技术
+  type_hint: procedure
+  hint_by:
+  - 词尾「技术」
+  segments:
+  - c14.s13.p16
+  lines:
+  - 371
+  sample_sentence: 这些学校最初几任校长都曾在英国接受教育，并将南肯辛顿模式引入新西兰。
+  mentions: 1
+  status: candidate
+  figures: []
+- name: 戴维·亨利·苏特
+  name_en: David Henry Souter
+  names_in_text:
+  - 戴维·亨利·苏特
+  - David Henry Souter
+  type_hint: person
+  hint_by:
+  - 中文名+括号英文名+生卒年1862—1935
+  segments:
+  - c14.s11.p08
+  lines:
+  - 288
+  sample_sentence: 像以前的各种《潘趣》一样，《公报》也培养了一批澳大利亚出版界首屈一指的漫画家。
+  mentions: 1
+  status: candidate
+  figures: []
+- name: 戴维·肯·赫顿
+  name_en: David Con Hutton
+  names_in_text:
+  - 戴维·肯·赫顿
+  - David Con Hutton
+  type_hint: person
+  hint_by:
+  - 中文名+括号英文名+生卒年1843—1910
+  segments:
+  - c14.s13.p16
+  lines:
+  - 371
+  sample_sentence: 这些学校最初几任校长都曾在英国接受教育，并将南肯辛顿模式引入新西兰。
+  mentions: 1
+  status: candidate
+  figures: []
+- name: 托雷斯海峡岛
+  name_en: ''
+  names_in_text:
+  - 托雷斯海峡岛
+  type_hint: place
+  hint_by:
+  - 地名后缀「岛」
+  segments:
+  - c14.s06.p01
+  lines:
+  - 142
+  sample_sentence: 在18世纪中叶，欧洲关于南部海域土地商机的文字汗牛充栋，尤其是那块被称为未知的南方大陆的土地。
+  mentions: 1
+  status: candidate
+  figures: []
+- name: 持各殖民地建立联邦
+  name_en: ''
+  names_in_text:
+  - 持各殖民地建立联邦
+  type_hint: place
+  hint_by:
+  - 地名后缀「邦」
+  segments:
+  - c14.s11.p07
+  lines:
+  - 286
+  sample_sentence: 在所有19世纪的刊物中，无论是幽默、文学，还是画报，对澳大利亚受众影响最大的是一种名为《公报》（Bulletin）的周刊。
+  mentions: 1
+  status: candidate
+  figures: []
+- name: 按照克里斯托弗·汤姆普森
+  name_en: Christopher Thompson
+  names_in_text:
+  - 按照克里斯托弗·汤姆普森
+  - Christopher Thompson
+  type_hint: person
+  hint_by:
+  - 中文名+括号英文名
+  segments:
+  - c14.s13.p09
+  lines:
+  - 348
+  sample_sentence: 该协会注重工业发展的尝试收效甚微，殖民地工业委员会所做的类似的努力也不甚成功。
+  mentions: 1
+  status: candidate
+  figures: []
+- name: 探险家詹姆斯·库克
+  name_en: James Cook
+  names_in_text:
+  - 探险家詹姆斯·库克
+  - James Cook
+  type_hint: person
+  hint_by:
+  - 中文名+括号英文名
+  segments:
+  - c14.s13.p02
+  lines:
+  - 334
+  sample_sentence: 在英国海军军官和探险家詹姆斯·库克（James Cook）中尉在1769年至1770年之间的那次航行之后，以英国人为主的欧洲人就开始登陆新西兰。
+  mentions: 1
+  status: candidate
+  figures: []
+- name: 效忠英联邦
+  name_en: ''
+  names_in_text:
+  - 效忠英联邦
+  type_hint: place
+  hint_by:
+  - 地名后缀「邦」
+  segments:
+  - c14.s01.p01
+  lines:
+  - 5
+  sample_sentence: 在研究殖民主义的学者中，有些人会区分开拓型殖民地和占领型殖民地。
+  mentions: 1
+  status: candidate
+  figures: []
+- name: 文恩·林赛
+  name_en: Vane Lindesay
+  names_in_text:
+  - 文恩·林赛
+  - Vane Lindesay
+  type_hint: person
+  hint_by:
+  - 中文名+括号英文名
+  segments:
+  - c14.s16.p03
+  lines:
+  - 433
+  sample_sentence: the Great War）很好地总结了澳大利亚的早期展览情况。
+  mentions: 1
+  status: candidate
+  figures: []
+- name: 斯图尔特·威尔逊
+  name_en: Stewart Wilson
+  names_in_text:
+  - 斯图尔特·威尔逊
+  - Stewart Wilson
+  type_hint: person
+  hint_by:
+  - 中文名+括号英文名
+  segments:
+  - c14.s16.p02
+  lines:
+  - 431
+  sample_sentence: 我在研究中所参考的关于早期澳大利亚工业化的书籍有：彼得·科克伦（Peter Cochrane）的《工业化与依存关系：澳大利亚经济发展之路，1870—1939》（
+  mentions: 1
+  status: candidate
+  figures: []
+- name: 新技术
+  name_en: ''
+  names_in_text:
+  - 新技术
+  type_hint: procedure
+  hint_by:
+  - 词尾「技术」
+  segments:
+  - c14.s03.p07
+  lines:
+  - 106
+  sample_sentence: 总的来说，加拿大印刷和插图的发展源于其他地方革新的启示。
+  mentions: 1
+  status: candidate
+  figures: []
+- name: 早期澳大利亚工业
+  name_en: ''
+  names_in_text:
+  - 早期澳大利亚工业
+  type_hint: procedure
+  hint_by:
+  - 词尾「工业」
+  segments:
+  - c14.s16.p02
+  lines:
+  - 431
+  sample_sentence: 我在研究中所参考的关于早期澳大利亚工业化的书籍有：彼得·科克伦（Peter Cochrane）的《工业化与依存关系：澳大利亚经济发展之路，1870—1939》（
+  mentions: 1
+  status: candidate
+  figures: []
+- name: 普尔曼豪华车辆公司
+  name_en: Pullman Palace Car Company
+  names_in_text:
+  - 普尔曼豪华车辆公司
+  - Pullman Palace Car Company
+  type_hint: person
+  hint_by:
+  - 中文名+括号英文名
+  segments:
+  - c14.s02.p10
+  lines:
+  - 33
+  sample_sentence: 19世纪后期，火车机车和车厢的建造成为重要的产业，这得益于钢铁工业的增长。
+  mentions: 1
+  status: candidate
+  figures: []
+- name: 朗塞斯顿技术
+  name_en: ''
+  names_in_text:
+  - 朗塞斯顿技术
+  type_hint: procedure
+  hint_by:
+  - 词尾「技术」
+  segments:
+  - c14.s10.p02
+  lines:
+  - 250
+  sample_sentence: 在悉尼，悉尼机修技术学院自1883年起开始在其设计学院提供课程。
+  mentions: 1
+  status: candidate
+  figures: []
+- name: 木刻家卢修斯·李察·奥布莱恩
+  name_en: Lucius Richard O'Brien
+  names_in_text:
+  - 木刻家卢修斯·李察·奥布莱恩
+  - Lucius Richard O'Brien
+  type_hint: person
+  hint_by:
+  - 中文名+括号英文名+生卒年1832—1899
+  segments:
+  - c14.s03.p04
+  lines:
+  - 92
+  sample_sentence: 木版也是《风景如画的加拿大》（Picturesque Canada）的主要印刷媒介，这本杂志被认为是那个时代最为雄心勃勃的刊物（图14.05）。
+  mentions: 1
+  status: candidate
+  figures: []
+- name: 本土工业
+  name_en: ''
+  names_in_text:
+  - 本土工业
+  type_hint: procedure
+  hint_by:
+  - 词尾「工业」
+  segments:
+  - c14.s13.p08
+  lines:
+  - 346
+  sample_sentence: 1880年是具有开创性的一年，人们创建了许多社团和委员会，以讨论新西兰未来的工业化问题。
+  mentions: 1
+  status: candidate
+  figures: []
+- name: 杜德利·哈代
+  name_en: Dudley Hardy
+  names_in_text:
+  - 杜德利·哈代
+  - Dudley Hardy
+  type_hint: person
+  hint_by:
+  - 中文名+括号英文名
+  segments:
+  - c14.s12.p03
+  lines:
+  - 303
+  sample_sentence: 悉尼艺术家协会在1897年举办了展览，当时展出了一些海报，意在说明艺术可以走出专业画廊，进入商业领域。
+  mentions: 1
+  status: candidate
+  figures: []
+- name: 杭吉
+  name_en: ''
+  names_in_text:
+  - 杭吉
+  type_hint: term
+  hint_by:
+  - 引号内术语
+  segments:
+  - c14.s13.p01
+  lines:
+  - 325
+  sample_sentence: 第一批来到这片后来被称为新西兰的土地上的定居者是毛利人，他们是来自南太平洋的波利尼西亚族群。
+  mentions: 1
+  status: candidate
+  figures: []
+- name: 杰姆斯·克罗森
+  name_en: James Crossen
+  names_in_text:
+  - 杰姆斯·克罗森
+  - James Crossen
+  type_hint: person
+  hint_by:
+  - 中文名+括号英文名+生卒年1826—1890
+  segments:
+  - c14.s02.p10
+  lines:
+  - 33
+  sample_sentence: 19世纪后期，火车机车和车厢的建造成为重要的产业，这得益于钢铁工业的增长。
+  mentions: 1
+  status: candidate
+  figures: []
+- name: 杰弗里·卡班
+  name_en: Geoffrey Caban
+  names_in_text:
+  - 杰弗里·卡班
+  - Geoffrey Caban
+  type_hint: person
+  hint_by:
+  - 中文名+括号英文名
+  segments:
+  - c14.s16.p03
+  lines:
+  - 433
+  sample_sentence: the Great War）很好地总结了澳大利亚的早期展览情况。
+  mentions: 1
+  status: candidate
+  figures: []
+- name: 杰弗里·瑟尔
+  name_en: Geoffrey Serle
+  names_in_text:
+  - 杰弗里·瑟尔
+  - Geoffrey Serle
+  type_hint: person
+  hint_by:
+  - 中文名+括号英文名
+  segments:
+  - c14.s16.p02
+  lines:
+  - 431
+  sample_sentence: 我在研究中所参考的关于早期澳大利亚工业化的书籍有：彼得·科克伦（Peter Cochrane）的《工业化与依存关系：澳大利亚经济发展之路，1870—1939》（
+  mentions: 1
+  status: candidate
+  figures: []
+- name: 杰弗里斯
+  name_en: C.W.Jefferys
+  names_in_text:
+  - 杰弗里斯
+  - C.W.Jefferys
+  type_hint: person
+  hint_by:
+  - 中文名+括号英文名+生卒年1869—1951
+  segments:
+  - c14.s03.p06
+  lines:
+  - 104
+  sample_sentence: 另一种印刷技术的采用为书籍、地图和地图册的出版商开启了新的机遇，这就是平版印刷术。
+  mentions: 1
+  status: candidate
+  figures: []
+- name: 杰西·瑟尔
+  name_en: Jessie Searle
+  names_in_text:
+  - 杰西·瑟尔
+  - Jessie Searle
+  type_hint: person
+  hint_by:
+  - 中文名+括号英文名
+  segments:
+  - c14.s16.p03
+  lines:
+  - 433
+  sample_sentence: the Great War）很好地总结了澳大利亚的早期展览情况。
+  mentions: 1
+  status: candidate
+  figures: []
+- name: 林登
+  name_en: Bewick's disciple W.J. Linton
+  names_in_text:
+  - 林登
+  - Bewick's disciple W.J. Linton
+  type_hint: term
+  hint_by:
+  - 中文名+括号英文名
+  segments:
+  - c14.s03.p03
+  lines:
+  - 90
+  sample_sentence: 平版印刷于1832年引进加拿大，在此之前，报纸杂志的插图主要由线雕师制作，他们大多来自于英国。
+  mentions: 1
+  status: candidate
+  figures: []
+- name: 林赛
+  name_en: Lindesay
+  names_in_text:
+  - 林赛
+  - Lindesay
+  type_hint: term
+  hint_by:
+  - 中文名+括号英文名
+  segments:
+  - c14.s16.p03
+  lines:
+  - 433
+  sample_sentence: the Great War）很好地总结了澳大利亚的早期展览情况。
+  mentions: 1
+  status: candidate
+  figures: []
+- name: 林顿
+  name_en: James W.R.Linton
+  names_in_text:
+  - 林顿
+  - James W.R.Linton
+  type_hint: person
+  hint_by:
+  - 中文名+括号英文名+生卒年1869—1947
+  segments:
+  - c14.s10.p04
+  lines:
+  - 254
+  sample_sentence: 杰姆斯·W.R.林顿（James W.R.Linton,1869—1947年）的画家父亲曾是拉斯金和莫里斯的朋友，来澳之前曾在伦敦斯莱德美术学院学习。
+  mentions: 1
+  status: candidate
+  figures: []
+- name: 格拉斯·劳埃德·詹金斯
+  name_en: Douglas Lloyd Jenkins
+  names_in_text:
+  - 格拉斯·劳埃德·詹金斯
+  - Douglas Lloyd Jenkins
+  type_hint: person
+  hint_by:
+  - 中文名+括号英文名
+  segments:
+  - c14.s13.p13
+  lines:
+  - 356
+  sample_sentence: 尽管大多数城镇都有木匠为当地市场生产家具，但也有些公司在用机械手段批量生产家具。
+  mentions: 1
+  status: candidate
+  figures: []
+- name: 格雷齐尔肉类出口公司
+  name_en: ''
+  names_in_text:
+  - 格雷齐尔肉类出口公司
+  type_hint: work
+  hint_by:
+  - 图版图14.14
+  segments: []
+  lines:
+  - 317
+  sample_sentence: 格雷齐尔肉类出口公司，商标，1896 年。
+  mentions: 1
+  status: candidate
+  figures:
+  - 图14.14
+- name: 正如历史学家迈克尔·伯格
+  name_en: Michael Bogle
+  names_in_text:
+  - 正如历史学家迈克尔·伯格
+  - Michael Bogle
+  type_hint: person
+  hint_by:
+  - 中文名+括号英文名
+  segments:
+  - c14.s08.p03
+  lines:
+  - 218
+  sample_sentence: 正如历史学家迈克尔·伯格（Michael Bogle）所指出的那样，约翰·拉斯金的影响是
+  mentions: 1
+  status: candidate
+  figures: []
+- name: 正如彼得·霍芬伯格
+  name_en: Peter Hoffenberg
+  names_in_text:
+  - 正如彼得·霍芬伯格
+  - Peter Hoffenberg
+  type_hint: person
+  hint_by:
+  - 中文名+括号英文名
+  segments:
+  - c14.s09.p06
+  lines:
+  - 240
+  sample_sentence: 正如彼得·霍芬伯格（Peter Hoffenberg）所指出的那样，机器展览在澳大利亚各殖民地是非常流行的，这包括北美洲机械的展示，尤其是需求量很大的农用机械。
+  mentions: 1
+  status: candidate
+  figures: []
+- name: 殖民地决定成立联邦
+  name_en: ''
+  names_in_text:
+  - 殖民地决定成立联邦
+  type_hint: place
+  hint_by:
+  - 地名后缀「邦」
+  segments:
+  - c14.s06.p02
+  lines:
+  - 144
+  sample_sentence: 澳大利亚被划定为六个独立的殖民地，并且一直处于英国控制之下，直到1901年，各殖民地决定成立联邦并成为一个独立的国家。
+  mentions: 1
+  status: candidate
+  figures: []
+- name: 殖民地工业
+  name_en: ''
+  names_in_text:
+  - 殖民地工业
+  type_hint: procedure
+  hint_by:
+  - 词尾「工业」
+  segments:
+  - c14.s13.p09
+  lines:
+  - 348
+  sample_sentence: 该协会注重工业发展的尝试收效甚微，殖民地工业委员会所做的类似的努力也不甚成功。
+  mentions: 1
+  status: candidate
+  figures: []
+- name: 毛利人的瓦卡奥拉
+  name_en: ''
+  names_in_text:
+  - 毛利人的瓦卡奥拉
+  type_hint: work
+  hint_by:
+  - 图版图14.15
+  segments: []
+  lines:
+  - 330
+  sample_sentence: 毛利人的瓦卡奥拉，1774 年左右。
+  mentions: 1
+  status: candidate
+  figures:
+  - 图14.15
+- name: 水彩画家本杰明·爱德华·明斯
+  name_en: Benjamin Edward Minns
+  names_in_text:
+  - 水彩画家本杰明·爱德华·明斯
+  - Benjamin Edward Minns
+  type_hint: person
+  hint_by:
+  - 中文名+括号英文名+生卒年1863—1927
+  segments:
+  - c14.s11.p08
+  lines:
+  - 288
+  sample_sentence: 像以前的各种《潘趣》一样，《公报》也培养了一批澳大利亚出版界首屈一指的漫画家。
+  mentions: 1
+  status: candidate
+  figures: []
+- name: 汤森·加利克公司
+  name_en: Tonson Garlick Company
+  names_in_text:
+  - 汤森·加利克公司
+  - Tonson Garlick Company
+  type_hint: person
+  hint_by:
+  - 中文名+括号英文名
+  segments:
+  - c14.s13.p13
+  lines:
+  - 356
+  sample_sentence: 尽管大多数城镇都有木匠为当地市场生产家具，但也有些公司在用机械手段批量生产家具。
+  mentions: 1
+  status: candidate
+  figures: []
+- name: 沃尔特·克兰
+  name_en: Walter Crane
+  names_in_text:
+  - 沃尔特·克兰
+  - Walter Crane
+  type_hint: person
+  hint_by:
+  - 中文名+括号英文名
+  segments:
+  - c14.s03.p10
+  lines:
+  - 120
+  sample_sentence: 有一些格里普有限公司的职员从属于多伦多艺术学生联盟，该联盟在1893年至1904年之间出版的年历成为工艺美术运动和新艺术运动对加拿大施加影响的端口。
+  mentions: 1
+  status: candidate
+  figures: []
+- name: 河流
+  name_en: ''
+  names_in_text:
+  - 河流
+  type_hint: place
+  hint_by:
+  - 地名后缀「河流」
+  segments:
+  - c14.s04.p03
+  lines:
+  - 130
+  sample_sentence: 范·霍恩本人领导了铁路公司最初的广告宣传，以招揽乘客。
+  mentions: 1
+  status: candidate
+  figures: []
+- name: 法国流亡者吕西安·亨利
+  name_en: Lucien Henry
+  names_in_text:
+  - 法国流亡者吕西安·亨利
+  - Lucien Henry
+  type_hint: person
+  hint_by:
+  - 中文名+括号英文名+生卒年1850—1896
+  segments:
+  - c14.s10.p02
+  lines:
+  - 250
+  sample_sentence: 在悉尼，悉尼机修技术学院自1883年起开始在其设计学院提供课程。
+  mentions: 1
+  status: candidate
+  figures: []
+- name: 泰西
+  name_en: Robert Stacey
+  names_in_text:
+  - 泰西
+  - Robert Stacey
+  type_hint: person
+  hint_by:
+  - 中文名+括号英文名
+  segments:
+  - c14.s16.p01
+  lines:
+  - 429
+  sample_sentence: '有关20世纪初加拿大工业化及发明的书籍和文章包括J.J.布朗(J.J.Brown)的《流亡的想法:加拿大发明的历史》（Ideas in Exile: A His'
+  mentions: 1
+  status: candidate
+  figures: []
+- name: 流浪汉
+  name_en: ''
+  names_in_text:
+  - 流浪汉
+  type_hint: term
+  hint_by:
+  - 引号内术语
+  segments:
+  - c14.s12.p07
+  lines:
+  - 311
+  sample_sentence: 商标在澳大利亚一直没有广泛使用，直到19世纪60年代至80年代，政府颁布法律，要求注册商标，以防止复制。
+  mentions: 1
+  status: candidate
+  figures: []
+- name: 漫画家约翰·本戈
+  name_en: John Bengough
+  names_in_text:
+  - 漫画家约翰·本戈
+  - John Bengough
+  type_hint: person
+  hint_by:
+  - 中文名+括号英文名+生卒年1851—1923
+  segments:
+  - c14.s03.p09
+  lines:
+  - 118
+  sample_sentence: 有些刊物在模仿《加拿大新闻画报》，包括《多米宁画报》（Dominion Illustrated）、《图说加拿大》（Canadian Graphic）以及开始时是
+  mentions: 1
+  status: candidate
+  figures: []
+- name: 澳大利亚
+  name_en: ''
+  names_in_text:
+  - 澳大利亚
+  type_hint: term
+  hint_by:
+  - 引号内术语
+  segments:
+  - c14.s11.p07
+  lines:
+  - 286
+  sample_sentence: 在所有19世纪的刊物中，无论是幽默、文学，还是画报，对澳大利亚受众影响最大的是一种名为《公报》（Bulletin）的周刊。
+  mentions: 1
+  status: candidate
+  figures: []
+- name: 澳大利亚玻璃制品公司
+  name_en: Australian Glass Company
+  names_in_text:
+  - 澳大利亚玻璃制品公司
+  - Australian Glass Company
+  type_hint: person
+  hint_by:
+  - 中文名+括号英文名
+  segments:
+  - c14.s08.p07
+  lines:
+  - 226
+  sample_sentence: 澳大利亚首批玻璃制品是由约瑟夫·罗斯（Joseph Ross，约1836—1909年）于1865年生产的，他在悉尼的恒心玻璃制品厂制造玻璃瓶。
+  mentions: 1
+  status: candidate
+  figures: []
+- name: 澳洲
+  name_en: ''
+  names_in_text:
+  - 澳洲
+  type_hint: term
+  hint_by:
+  - 引号内术语
+  segments:
+  - c14.s12.p08
+  lines:
+  - 321
+  sample_sentence: 另外一种影射澳大利亚内陆生活的东西是澳洲原住民，他们的形象出现在与土著文化毫不相干的产品上，带有刻意的反讽，这些产品包括成药、出口肉类、茶叶和黄油。
+  mentions: 1
+  status: candidate
+  figures: []
+- name: 热带地区
+  name_en: ''
+  names_in_text:
+  - 热带地区
+  type_hint: place
+  hint_by:
+  - 地名后缀「地区」
+  segments:
+  - c14.s12.p07
+  lines:
+  - 311
+  sample_sentence: 商标在澳大利亚一直没有广泛使用，直到19世纪60年代至80年代，政府颁布法律，要求注册商标，以防止复制。
+  mentions: 1
+  status: candidate
+  figures: []
+- name: 爱德华·威廉·佩顿
+  name_en: Edward William Payton
+  names_in_text:
+  - 爱德华·威廉·佩顿
+  - Edward William Payton
+  type_hint: person
+  hint_by:
+  - 中文名+括号英文名+生卒年1859—1944
+  segments:
+  - c14.s13.p16
+  lines:
+  - 371
+  sample_sentence: 这些学校最初几任校长都曾在英国接受教育，并将南肯辛顿模式引入新西兰。
+  mentions: 1
+  status: candidate
+  figures: []
+- name: 特伦斯·莱恩
+  name_en: Terrence Lane
+  names_in_text:
+  - 特伦斯·莱恩
+  - Terrence Lane
+  type_hint: person
+  hint_by:
+  - 中文名+括号英文名
+  segments:
+  - c14.s16.p03
+  lines:
+  - 433
+  sample_sentence: the Great War）很好地总结了澳大利亚的早期展览情况。
+  mentions: 1
+  status: candidate
+  figures: []
+- name: 班卓琴
+  name_en: ''
+  names_in_text:
+  - 班卓琴
+  type_hint: term
+  hint_by:
+  - 引号内术语
+  segments:
+  - c14.s11.p07
+  lines:
+  - 286
+  sample_sentence: 在所有19世纪的刊物中，无论是幽默、文学，还是画报，对澳大利亚受众影响最大的是一种名为《公报》（Bulletin）的周刊。
+  mentions: 1
+  status: candidate
+  figures: []
+- name: 理查德
+  name_en: Richard
+  names_in_text:
+  - 理查德
+  - Richard
+  type_hint: person
+  hint_by:
+  - 中文名+括号英文名+生卒年1837—1919
+  segments:
+  - c14.s07.p11
+  lines:
+  - 200
+  sample_sentence: 其他一些提高农业效率的发明包括垦荒犁，它由理查德（Richard, 1837—1919年）和克拉伦斯·史密斯（Clarence Smith, 1855—1901
+  mentions: 1
+  status: candidate
+  figures: []
+- name: 理查德·沃尔夫
+  name_en: Richard Wolfe
+  names_in_text:
+  - 理查德·沃尔夫
+  - Richard Wolfe
+  type_hint: person
+  hint_by:
+  - 中文名+括号英文名
+  segments:
+  - c14.s16.p04
+  lines:
+  - 435
+  sample_sentence: 新西兰产业化的相关研究极为广泛。
+  mentions: 1
+  status: candidate
+  figures: []
+- name: 瓦卡奥拉
+  name_en: ''
+  names_in_text:
+  - 瓦卡奥拉
+  type_hint: term
+  hint_by:
+  - 引号内术语
+  segments:
+  - c14.s13.p01
+  lines:
+  - 325
+  sample_sentence: 第一批来到这片后来被称为新西兰的土地上的定居者是毛利人，他们是来自南太平洋的波利尼西亚族群。
+  mentions: 1
+  status: candidate
+  figures: []
+- name: 白线雕技术
+  name_en: ''
+  names_in_text:
+  - 白线雕技术
+  type_hint: procedure
+  hint_by:
+  - 词尾「技术」
+  segments:
+  - c14.s03.p03
+  lines:
+  - 90
+  sample_sentence: 平版印刷于1832年引进加拿大，在此之前，报纸杂志的插图主要由线雕师制作，他们大多来自于英国。
+  mentions: 1
+  status: candidate
+  figures: []
+- name: 相关研究包括彼得·科夫里
+  name_en: Peter Cuffley
+  names_in_text:
+  - 相关研究包括彼得·科夫里
+  - Peter Cuffley
+  type_hint: person
+  hint_by:
+  - 中文名+括号英文名
+  segments:
+  - c14.s16.p02
+  lines:
+  - 431
+  sample_sentence: 我在研究中所参考的关于早期澳大利亚工业化的书籍有：彼得·科克伦（Peter Cochrane）的《工业化与依存关系：澳大利亚经济发展之路，1870—1939》（
+  mentions: 1
+  status: candidate
+  figures: []
+- name: 科堡车辆厂
+  name_en: Cobourg Car Works
+  names_in_text:
+  - 科堡车辆厂
+  - Cobourg Car Works
+  type_hint: person
+  hint_by:
+  - 中文名+括号英文名
+  segments:
+  - c14.s02.p10
+  lines:
+  - 33
+  sample_sentence: 19世纪后期，火车机车和车厢的建造成为重要的产业，这得益于钢铁工业的增长。
+  mentions: 1
+  status: candidate
+  figures: []
+- name: 穿越落基山脉
+  name_en: ''
+  names_in_text:
+  - 穿越落基山脉
+  type_hint: place
+  hint_by:
+  - 地名后缀「山脉」
+  segments:
+  - c14.s04.p04
+  lines:
+  - 132
+  sample_sentence: 旅行海报始于那些鼓动人们坐蒸汽船去亚洲的海报画，充分利用了平版印刷术，以丰富的色彩来描绘风景。
+  mentions: 1
+  status: candidate
+  figures: []
+- name: 筹建工业
+  name_en: ''
+  names_in_text:
+  - 筹建工业
+  type_hint: procedure
+  hint_by:
+  - 词尾「工业」
+  segments:
+  - c14.s09.p06
+  lines:
+  - 240
+  sample_sentence: 正如彼得·霍芬伯格（Peter Hoffenberg）所指出的那样，机器展览在澳大利亚各殖民地是非常流行的，这包括北美洲机械的展示，尤其是需求量很大的农用机械。
+  mentions: 1
+  status: candidate
+  figures: []
+- name: 索耶公司
+  name_en: L. and P. Sawyer
+  names_in_text:
+  - 索耶公司
+  - L. and P. Sawyer
+  type_hint: term
+  hint_by:
+  - 中文名+括号英文名
+  segments:
+  - c14.s02.p16
+  lines:
+  - 45
+  sample_sentence: 梅西是早期公司之一，它最终成为加拿大最大的农用设备生产商。
+  mentions: 1
+  status: candidate
+  figures: []
+- name: 约瑟夫·豪公司
+  name_en: Joseph Hall Co.
+  names_in_text:
+  - 约瑟夫·豪公司
+  - Joseph Hall Co.
+  type_hint: person
+  hint_by:
+  - 中文名+括号英文名
+  segments:
+  - c14.s02.p16
+  lines:
+  - 45
+  sample_sentence: 梅西是早期公司之一，它最终成为加拿大最大的农用设备生产商。
+  mentions: 1
+  status: candidate
+  figures: []
+- name: 约翰·弗菲
+  name_en: ''
+  names_in_text:
+  - 约翰·弗菲
+  type_hint: work
+  hint_by:
+  - 图版图14.10
+  segments: []
+  lines:
+  - 208
+  sample_sentence: 约翰·弗菲，弗菲水车，1890 年左右。
+  mentions: 1
+  status: candidate
+  figures:
+  - 图14.10
+- name: 约翰·斯隆
+  name_en: John Sloan
+  names_in_text:
+  - 约翰·斯隆
+  - John Sloan
+  type_hint: person
+  hint_by:
+  - 中文名+括号英文名
+  segments:
+  - c14.s11.p04
+  lines:
+  - 272
+  sample_sentence: 《澳大利亚杂志》设定了一种所谓纯艺术封面设计的高标准，但它仅在1899年持续了6期。
+  mentions: 1
+  status: candidate
+  figures: []
+- name: 约翰·海恩斯
+  name_en: John Haynes
+  names_in_text:
+  - 约翰·海恩斯
+  - John Haynes
+  type_hint: person
+  hint_by:
+  - 中文名+括号英文名+生卒年1850—1917
+  segments:
+  - c14.s11.p07
+  lines:
+  - 286
+  sample_sentence: 在所有19世纪的刊物中，无论是幽默、文学，还是画报，对澳大利亚受众影响最大的是一种名为《公报》（Bulletin）的周刊。
+  mentions: 1
+  status: candidate
+  figures: []
+- name: 约翰·里德利
+  name_en: John Ridley
+  names_in_text:
+  - 约翰·里德利
+  - John Ridley
+  type_hint: person
+  hint_by:
+  - 中文名+括号英文名+生卒年1806—1887
+  segments:
+  - c14.s07.p05
+  lines:
+  - 175
+  sample_sentence: 1886年）和约翰·里德利（John Ridley, 1806—1887年）。
+  mentions: 1
+  status: candidate
+  figures: []
+- name: 纽波特铁路工厂
+  name_en: Newport Railway Workshops
+  names_in_text:
+  - 纽波特铁路工厂
+  - Newport Railway Workshops
+  type_hint: person
+  hint_by:
+  - 中文名+括号英文名
+  segments:
+  - c14.s09.p04
+  lines:
+  - 236
+  sample_sentence: 一开始，铁路和铁路车辆都靠进口，但到了80年代，大多数设备就可以在本地生产了。
+  mentions: 1
+  status: candidate
+  figures: []
+- name: 网版技术
+  name_en: ''
+  names_in_text:
+  - 网版技术
+  type_hint: procedure
+  hint_by:
+  - 词尾「技术」
+  segments:
+  - c14.s03.p07
+  lines:
+  - 106
+  sample_sentence: 总的来说，加拿大印刷和插图的发展源于其他地方革新的启示。
+  mentions: 1
+  status: candidate
+  figures: []
+- name: 罗伯特·库普兰·哈丁
+  name_en: Robert Coupland Harding
+  names_in_text:
+  - 罗伯特·库普兰·哈丁
+  - Robert Coupland Harding
+  type_hint: person
+  hint_by:
+  - 中文名+括号英文名+生卒年1849—1916
+  segments:
+  - c14.s14.p04
+  lines:
+  - 383
+  sample_sentence: 新西兰在19世纪后期最杰出的排版专家是罗伯特·库普兰·哈丁（Robert Coupland Harding, 1849—1916年），事实上他也是一个获得国际承
+  mentions: 1
+  status: candidate
+  figures: []
+- name: 罗伯特·维尔·克劳奇
+  name_en: Robert Weir Crouch
+  names_in_text:
+  - 罗伯特·维尔·克劳奇
+  - Robert Weir Crouch
+  type_hint: person
+  hint_by:
+  - 中文名+括号英文名+生卒年1865—1943
+  segments:
+  - c14.s03.p10
+  lines:
+  - 120
+  sample_sentence: 有一些格里普有限公司的职员从属于多伦多艺术学生联盟，该联盟在1893年至1904年之间出版的年历成为工艺美术运动和新艺术运动对加拿大施加影响的端口。
+  mentions: 1
+  status: candidate
+  figures: []
+- name: 罗伯特·霍尔登
+  name_en: Robert Holden
+  names_in_text:
+  - 罗伯特·霍尔登
+  - Robert Holden
+  type_hint: person
+  hint_by:
+  - 中文名+括号英文名
+  segments:
+  - c14.s16.p03
+  lines:
+  - 433
+  sample_sentence: the Great War）很好地总结了澳大利亚的早期展览情况。
+  mentions: 1
+  status: candidate
+  figures: []
+- name: 罗素汽车公司
+  name_en: Russell Motor Car Company
+  names_in_text:
+  - 罗素汽车公司
+  - Russell Motor Car Company
+  type_hint: person
+  hint_by:
+  - 中文名+括号英文名
+  segments:
+  - c14.s02.p20
+  lines:
+  - 53
+  sample_sentence: 加拿大在19世纪生产的大多数产品都衍生于美国专利，而不是出自原创与发明。
+  mentions: 1
+  status: candidate
+  figures: []
+- name: 罗素汽车公司生产的汽车
+  name_en: ''
+  names_in_text:
+  - 罗素汽车公司生产的汽车
+  type_hint: work
+  hint_by:
+  - 图版图14.02
+  segments: []
+  lines:
+  - 61
+  sample_sentence: 罗素汽车公司生产的汽车，1910 年左右。
+  mentions: 1
+  status: candidate
+  figures:
+  - 图14.02
+- name: 而大西部铁路公司
+  name_en: Great Western Railway
+  names_in_text:
+  - 而大西部铁路公司
+  - Great Western Railway
+  type_hint: person
+  hint_by:
+  - 中文名+括号英文名
+  segments:
+  - c14.s02.p09
+  lines:
+  - 31
+  sample_sentence: 加拿大人最早是在19世纪50年代开始建造火车机车的，尽管他们采用的设计来自其他地方，尤其是英国和美国。
+  mentions: 1
+  status: candidate
+  figures: []
+- name: 艺术家包括威廉·本戈
+  name_en: William Bengough
+  names_in_text:
+  - 艺术家包括威廉·本戈
+  - William Bengough
+  type_hint: person
+  hint_by:
+  - 中文名+括号英文名+生卒年1863—1932
+  segments:
+  - c14.s03.p06
+  lines:
+  - 104
+  sample_sentence: 另一种印刷技术的采用为书籍、地图和地图册的出版商开启了新的机遇，这就是平版印刷术。
+  mentions: 1
+  status: candidate
+  figures: []
+- name: 艾伍兹公司
+  name_en: Currier and Ives
+  names_in_text:
+  - 艾伍兹公司
+  - Currier and Ives
+  type_hint: term
+  hint_by:
+  - 中文名+括号英文名
+  segments:
+  - c14.s03.p06
+  lines:
+  - 104
+  sample_sentence: 另一种印刷技术的采用为书籍、地图和地图册的出版商开启了新的机遇，这就是平版印刷术。
+  mentions: 1
+  status: candidate
+  figures: []
+- name: 艾特肯
+  name_en: Hugh G.J.Aitken
+  names_in_text:
+  - 艾特肯
+  - Hugh G.J.Aitken
+  type_hint: person
+  hint_by:
+  - 中文名+括号英文名
+  segments:
+  - c14.s16.p01
+  lines:
+  - 429
+  sample_sentence: '有关20世纪初加拿大工业化及发明的书籍和文章包括J.J.布朗(J.J.Brown)的《流亡的想法:加拿大发明的历史》（Ideas in Exile: A His'
+  mentions: 1
+  status: candidate
+  figures: []
+- name: 英国人布拉迈尔·杨
+  name_en: Blamire Young
+  names_in_text:
+  - 英国人布拉迈尔·杨
+  - Blamire Young
+  type_hint: person
+  hint_by:
+  - 中文名+括号英文名+生卒年1862—1935
+  segments:
+  - c14.s12.p04
+  lines:
+  - 305
+  sample_sentence: 这个团体的主要人物是英国人布拉迈尔·杨（Blamire Young, 1862—1935年）。
+  mentions: 1
+  status: candidate
+  figures: []
+- name: 英国人菲尔·梅
+  name_en: Phil May
+  names_in_text:
+  - 英国人菲尔·梅
+  - Phil May
+  type_hint: person
+  hint_by:
+  - 中文名+括号英文名+生卒年1864—1903
+  segments:
+  - c14.s11.p08
+  lines:
+  - 288
+  sample_sentence: 像以前的各种《潘趣》一样，《公报》也培养了一批澳大利亚出版界首屈一指的漫画家。
+  mentions: 1
+  status: candidate
+  figures: []
+- name: 莫里斯
+  name_en: Forges St.-Maurice
+  names_in_text:
+  - 莫里斯
+  - Forges St.-Maurice
+  type_hint: person
+  hint_by:
+  - 中文名+括号英文名
+  segments:
+  - c14.s02.p01
+  lines:
+  - 9
+  sample_sentence: 17世纪70年代，英国在东北部领地建立了第一批定居点，后被称为加拿大。
+  mentions: 1
+  status: candidate
+  figures: []
+- name: 莱恩德克
+  name_en: J.C.Leyendecker
+  names_in_text:
+  - 莱恩德克
+  - J.C.Leyendecker
+  type_hint: term
+  hint_by:
+  - 中文名+括号英文名
+  segments:
+  - c14.s12.p03
+  lines:
+  - 303
+  sample_sentence: 悉尼艺术家协会在1897年举办了展览，当时展出了一些海报，意在说明艺术可以走出专业画廊，进入商业领域。
+  mentions: 1
+  status: candidate
+  figures: []
+- name: 菲利普斯
+  name_en: W.G.Phillips
+  names_in_text:
+  - 菲利普斯
+  - W.G.Phillips
+  type_hint: term
+  hint_by:
+  - 中文名+括号英文名
+  segments:
+  - c14.s16.p01
+  lines:
+  - 429
+  sample_sentence: '有关20世纪初加拿大工业化及发明的书籍和文章包括J.J.布朗(J.J.Brown)的《流亡的想法:加拿大发明的历史》（Ideas in Exile: A His'
+  mentions: 1
+  status: candidate
+  figures: []
+- name: 落基山山脉
+  name_en: ''
+  names_in_text:
+  - 落基山山脉
+  type_hint: place
+  hint_by:
+  - 地名后缀「山脉」
+  segments:
+  - c14.s02.p12
+  lines:
+  - 37
+  sample_sentence: 火车机车扶轮雪犁的基本专利是在1869年投入使用的，但安大略的莱斯利兄弟公司要造出CPR可以拿去测试的工作模型还得要经过几个周期。
+  mentions: 1
+  status: candidate
+  figures: []
+- name: 蒙特利尔铸字厂
+  name_en: Montreal Type Foundry
+  names_in_text:
+  - 蒙特利尔铸字厂
+  - Montreal Type Foundry
+  type_hint: person
+  hint_by:
+  - 中文名+括号英文名
+  segments:
+  - c14.s03.p02
+  lines:
+  - 88
+  sample_sentence: 蒙特利尔铸字厂（Montreal Type Foundry）创建于19世纪30年代，是加拿大最早的字体生产商之一，而当时所有的字体设计都来自国外。
+  mentions: 1
+  status: candidate
+  figures: []
+- name: 裔加拿大人威尔弗里德·劳雷尔
+  name_en: Wilfrid Laurier
+  names_in_text:
+  - 裔加拿大人威尔弗里德·劳雷尔
+  - Wilfrid Laurier
+  type_hint: person
+  hint_by:
+  - 中文名+括号英文名
+  segments:
+  - c14.s02.p14
+  lines:
+  - 41
+  sample_sentence: 在 1896 至 1911 年期间，加拿大首相，法裔加拿大人威尔弗里德·劳雷尔（Wilfrid Laurier）执政期间，经济的繁荣来自于各个方面，其中之一是小
+  mentions: 1
+  status: candidate
+  figures: []
+- name: 西澳采矿工业
+  name_en: ''
+  names_in_text:
+  - 西澳采矿工业
+  type_hint: procedure
+  hint_by:
+  - 词尾「工业」
+  segments:
+  - c14.s09.p04
+  lines:
+  - 236
+  sample_sentence: 一开始，铁路和铁路车辆都靠进口，但到了80年代，大多数设备就可以在本地生产了。
+  mentions: 1
+  status: candidate
+  figures: []
+- name: 西蒙·杰克逊
+  name_en: Simon Jackson
+  names_in_text:
+  - 西蒙·杰克逊
+  - Simon Jackson
+  type_hint: person
+  hint_by:
+  - 中文名+括号英文名
+  segments:
+  - c14.s16.p03
+  lines:
+  - 433
+  sample_sentence: the Great War）很好地总结了澳大利亚的早期展览情况。
+  mentions: 1
+  status: candidate
+  figures: []
+- name: 詹姆斯·哈里森
+  name_en: James Harrison
+  names_in_text:
+  - 詹姆斯·哈里森
+  - James Harrison
+  type_hint: person
+  hint_by:
+  - 中文名+括号英文名+生卒年1816—1893
+  segments:
+  - c14.s07.p07
+  lines:
+  - 187
+  sample_sentence: 詹姆斯·哈里森（James Harrison, 1816—1893年）率先发展了冷冻技术，使肉类、奶制品及其他产品可以深度冻结，以至可以远销欧洲，这大大激发了澳
+  mentions: 1
+  status: candidate
+  figures: []
+- name: 詹姆斯·希斯洛普
+  name_en: ''
+  names_in_text:
+  - 詹姆斯·希斯洛普
+  type_hint: work
+  hint_by:
+  - 图版图14.16
+  segments: []
+  lines:
+  - 366
+  sample_sentence: 詹姆斯·希斯洛普, 展览建筑, 新西兰和南部海域博览会, 达尼丁, 1889 年。
+  mentions: 1
+  status: candidate
+  figures:
+  - 图14.16
+- name: 许多内陆地区
+  name_en: ''
+  names_in_text:
+  - 许多内陆地区
+  type_hint: place
+  hint_by:
+  - 地名后缀「地区」
+  segments:
+  - c14.s07.p06
+  lines:
+  - 177
+  sample_sentence: 另外一种早期的澳大利亚产品是用于冷冻肉类的库尔加迪保冷食柜，它源于当地，而非欧洲。
+  mentions: 1
+  status: candidate
+  figures: []
+- name: 设计方面可参考哈米什·汤普森
+  name_en: Hamish Thompson
+  names_in_text:
+  - 设计方面可参考哈米什·汤普森
+  - Hamish Thompson
+  type_hint: person
+  hint_by:
+  - 中文名+括号英文名
+  segments:
+  - c14.s16.p04
+  lines:
+  - 435
+  sample_sentence: 新西兰产业化的相关研究极为广泛。
+  mentions: 1
+  status: candidate
+  figures: []
+- name: 说明工业
+  name_en: ''
+  names_in_text:
+  - 说明工业
+  type_hint: procedure
+  hint_by:
+  - 词尾「工业」
+  segments:
+  - c14.s09.p08
+  lines:
+  - 244
+  sample_sentence: 悉尼和墨尔本的这两次国际性展览过后，有太多的展览紧随其后举办，在19世纪余下来的时间里层出不穷。
+  mentions: 1
+  status: candidate
+  figures: []
+- name: 诸如亨利·劳森
+  name_en: Henry Lawson
+  names_in_text:
+  - 诸如亨利·劳森
+  - Henry Lawson
+  type_hint: person
+  hint_by:
+  - 中文名+括号英文名
+  segments:
+  - c14.s11.p07
+  lines:
+  - 286
+  sample_sentence: 在所有19世纪的刊物中，无论是幽默、文学，还是画报，对澳大利亚受众影响最大的是一种名为《公报》（Bulletin）的周刊。
+  mentions: 1
+  status: candidate
+  figures: []
+- name: 诺伊费尔德
+  name_en: E.P.Neufeld
+  names_in_text:
+  - 诺伊费尔德
+  - E.P.Neufeld
+  type_hint: term
+  hint_by:
+  - 中文名+括号英文名
+  segments:
+  - c14.s16.p01
+  lines:
+  - 429
+  sample_sentence: '有关20世纪初加拿大工业化及发明的书籍和文章包括J.J.布朗(J.J.Brown)的《流亡的想法:加拿大发明的历史》（Ideas in Exile: A His'
+  mentions: 1
+  status: candidate
+  figures: []
+- name: 诺尔曼·林赛
+  name_en: Norman Lindsay
+  names_in_text:
+  - 诺尔曼·林赛
+  - Norman Lindsay
+  type_hint: person
+  hint_by:
+  - 中文名+括号英文名+生卒年1879—1969
+  segments:
+  - c14.s12.p05
+  lines:
+  - 307
+  sample_sentence: 杨于1899年在墨尔本成立的海报工作室昙花一现，它包括另外三名艺术家——哈利·韦斯顿（Harry Weston, 1874—1938年）、诺尔曼·林赛（Norm
+  mentions: 1
+  status: candidate
+  figures: []
+- name: 贝克公司
+  name_en: Westman and Baker
+  names_in_text:
+  - 贝克公司
+  - Westman and Baker
+  type_hint: term
+  hint_by:
+  - 中文名+括号英文名
+  segments:
+  - c14.s03.p02
+  lines:
+  - 88
+  sample_sentence: 蒙特利尔铸字厂（Montreal Type Foundry）创建于19世纪30年代，是加拿大最早的字体生产商之一，而当时所有的字体设计都来自国外。
+  mentions: 1
+  status: candidate
+  figures: []
+- name: 车匠约翰·弗菲
+  name_en: John Furphy
+  names_in_text:
+  - 车匠约翰·弗菲
+  - John Furphy
+  type_hint: person
+  hint_by:
+  - 中文名+括号英文名+生卒年1842—1920
+  segments:
+  - c14.s07.p12
+  lines:
+  - 202
+  sample_sentence: '弗菲水车是联邦建立之前的那段时期里生产的最为有用的东西之一，它由经验丰富的车匠约翰·弗菲（John Furphy, 1842—1920 年）发明于 19 世纪 '
+  mentions: 1
+  status: candidate
+  figures: []
+- name: 迈克尔·伯格
+  name_en: Michael Bogle
+  names_in_text:
+  - 迈克尔·伯格
+  - Michael Bogle
+  type_hint: person
+  hint_by:
+  - 中文名+括号英文名
+  segments:
+  - c14.s16.p03
+  lines:
+  - 433
+  sample_sentence: the Great War）很好地总结了澳大利亚的早期展览情况。
+  mentions: 1
+  status: candidate
+  figures: []
+- name: 还鼓励家庭手工业
+  name_en: ''
+  names_in_text:
+  - 还鼓励家庭手工业
+  type_hint: procedure
+  hint_by:
+  - 词尾「工业」
+  segments:
+  - c14.s02.p01
+  lines:
+  - 9
+  sample_sentence: 17世纪70年代，英国在东北部领地建立了第一批定居点，后被称为加拿大。
+  mentions: 1
+  status: candidate
+  figures: []
+- name: 造业议院主席查尔斯·霍斯金斯
+  name_en: Charles Hoskins
+  names_in_text:
+  - 造业议院主席查尔斯·霍斯金斯
+  - Charles Hoskins
+  type_hint: person
+  hint_by:
+  - 中文名+括号英文名+生卒年1851—1926
+  segments:
+  - c14.s06.p04
+  lines:
+  - 148
+  sample_sentence: 当然，制造业的发展艰苦卓绝。
+  mentions: 1
+  status: candidate
+  figures: []
+- name: 道格拉斯·劳埃德·詹金斯
+  name_en: Douglas Lloyd Jenkins
+  names_in_text:
+  - 道格拉斯·劳埃德·詹金斯
+  - Douglas Lloyd Jenkins
+  type_hint: person
+  hint_by:
+  - 中文名+括号英文名
+  segments:
+  - c14.s16.p04
+  lines:
+  - 435
+  sample_sentence: 新西兰产业化的相关研究极为广泛。
+  mentions: 1
+  status: candidate
+  figures: []
+- name: 里德里克·马利特·贝尔史密斯
+  name_en: Frederic Marlett Bell-Smith
+  names_in_text:
+  - 里德里克·马利特·贝尔史密斯
+  - Frederic Marlett Bell-Smith
+  type_hint: person
+  hint_by:
+  - 中文名+括号英文名+生卒年1846—1923
+  segments:
+  - c14.s03.p08
+  lines:
+  - 116
+  sample_sentence: 《加拿大新闻画报》使得画家和插画家第一次有机会接触到全国的读者。
+  mentions: 1
+  status: candidate
+  figures: []
+- name: 钢架结构技术
+  name_en: ''
+  names_in_text:
+  - 钢架结构技术
+  type_hint: procedure
+  hint_by:
+  - 词尾「技术」
+  segments:
+  - c14.s02.p08
+  lines:
+  - 29
+  sample_sentence: 19世纪后期是一个向西扩张的时期，也是一个以矿业和森林创造财富的时期，同时这还是一个殖民地增加的时期。
+  mentions: 1
+  status: candidate
+  figures: []
+- name: 钢铁工业
+  name_en: ''
+  names_in_text:
+  - 钢铁工业
+  type_hint: procedure
+  hint_by:
+  - 词尾「工业」
+  segments:
+  - c14.s02.p10
+  lines:
+  - 33
+  sample_sentence: 19世纪后期，火车机车和车厢的建造成为重要的产业，这得益于钢铁工业的增长。
+  mentions: 1
+  status: candidate
+  figures: []
+- name: 阿奇博尔德
+  name_en: J.F.Archibald
+  names_in_text:
+  - 阿奇博尔德
+  - J.F.Archibald
+  type_hint: person
+  hint_by:
+  - 中文名+括号英文名+生卒年1856—1919
+  segments:
+  - c14.s11.p07
+  lines:
+  - 286
+  sample_sentence: 在所有19世纪的刊物中，无论是幽默、文学，还是画报，对澳大利亚受众影响最大的是一种名为《公报》（Bulletin）的周刊。
+  mentions: 1
+  status: candidate
+  figures: []
+- name: 阿尔丰斯·穆夏
+  name_en: Alphonse Mucha
+  names_in_text:
+  - 阿尔丰斯·穆夏
+  - Alphonse Mucha
+  type_hint: person
+  hint_by:
+  - 中文名+括号英文名
+  segments:
+  - c14.s12.p03
+  lines:
+  - 303
+  sample_sentence: 悉尼艺术家协会在1897年举办了展览，当时展出了一些海报，意在说明艺术可以走出专业画廊，进入商业领域。
+  mentions: 1
+  status: candidate
+  figures: []
+- name: 险家托马斯·利文斯敦·米歇尔
+  name_en: Thomas Livingstone Mitchell
+  names_in_text:
+  - 险家托马斯·利文斯敦·米歇尔
+  - Thomas Livingstone Mitchell
+  type_hint: person
+  hint_by:
+  - 中文名+括号英文名+生卒年1792—1855
+  segments:
+  - c14.s07.p03
+  lines:
+  - 171
+  sample_sentence: 14.07）。
+  mentions: 1
+  status: candidate
+  figures: []
+- name: 陶艺师包括英国人詹姆斯·赖特
+  name_en: James Wright
+  names_in_text:
+  - 陶艺师包括英国人詹姆斯·赖特
+  - James Wright
+  type_hint: person
+  hint_by:
+  - 中文名+括号英文名+生卒年1819—1887
+  segments:
+  - c14.s13.p10
+  lines:
+  - 350
+  sample_sentence: 有一种产业的确获得了适度的成功，这就是陶瓷制造。
+  mentions: 1
+  status: candidate
+  figures: []
+- name: 雇佣工业
+  name_en: ''
+  names_in_text:
+  - 雇佣工业
+  type_hint: procedure
+  hint_by:
+  - 词尾「工业」
+  segments:
+  - c14.s08.p07
+  lines:
+  - 226
+  sample_sentence: 澳大利亚首批玻璃制品是由约瑟夫·罗斯（Joseph Ross，约1836—1909年）于1865年生产的，他在悉尼的恒心玻璃制品厂制造玻璃瓶。
+  mentions: 1
+  status: candidate
+  figures: []
+- name: 雷尔
+  name_en: Laurier
+  names_in_text:
+  - 雷尔
+  - Laurier
+  type_hint: term
+  hint_by:
+  - 中文名+括号英文名
+  segments:
+  - c14.s02.p23
+  lines:
+  - 79
+  sample_sentence: 在政治上，加拿大国家博览会是加拿大试图摆脱英国影响的另一种征兆。
+  mentions: 1
+  status: candidate
+  figures: []
+- name: 雷德里克·斯普劳斯顿·查利纳
+  name_en: Frederick Sproston Challener
+  names_in_text:
+  - 雷德里克·斯普劳斯顿·查利纳
+  - Frederick Sproston Challener
+  type_hint: person
+  hint_by:
+  - 中文名+括号英文名+生卒年1869—1959
+  segments:
+  - c14.s03.p11
+  lines:
+  - 122
+  sample_sentence: 艺术联盟的成员也对海报画很感兴趣，但加拿大海报在19世纪的发展没有或很少显现出欧洲新潮流的影响，同时也鲜受美国90年代那富于表现力的杂志和报刊海报的影响。
+  mentions: 1
+  status: candidate
+  figures: []
+- name: 霍华德
+  name_en: A.H.Howard
+  names_in_text:
+  - 霍华德
+  - A.H.Howard
+  type_hint: person
+  hint_by:
+  - 中文名+括号英文名+生卒年1854—1916
+  segments:
+  - c14.s03.p10
+  lines:
+  - 120
+  sample_sentence: 有一些格里普有限公司的职员从属于多伦多艺术学生联盟，该联盟在1893年至1904年之间出版的年历成为工艺美术运动和新艺术运动对加拿大施加影响的端口。
+  mentions: 1
+  status: candidate
+  figures: []
+- name: 霍尔
+  name_en: Cecil R. Hall
+  names_in_text:
+  - 霍尔
+  - Cecil R. Hall
+  type_hint: person
+  hint_by:
+  - 中文名+括号英文名
+  segments:
+  - c14.s16.p02
+  lines:
+  - 431
+  sample_sentence: 我在研究中所参考的关于早期澳大利亚工业化的书籍有：彼得·科克伦（Peter Cochrane）的《工业化与依存关系：澳大利亚经济发展之路，1870—1939》（
+  mentions: 1
+  status: candidate
+  figures: []
+- name: 霍巴特技术
+  name_en: ''
+  names_in_text:
+  - 霍巴特技术
+  type_hint: procedure
+  hint_by:
+  - 词尾「技术」
+  segments:
+  - c14.s10.p02
+  lines:
+  - 250
+  sample_sentence: 在悉尼，悉尼机修技术学院自1883年起开始在其设计学院提供课程。
+  mentions: 1
+  status: candidate
+  figures: []
+- name: 马尔
+  name_en: William L.Marr
+  names_in_text:
+  - 马尔
+  - William L.Marr
+  type_hint: person
+  hint_by:
+  - 中文名+括号英文名
+  segments:
+  - c14.s16.p01
+  lines:
+  - 429
+  sample_sentence: '有关20世纪初加拿大工业化及发明的书籍和文章包括J.J.布朗(J.J.Brown)的《流亡的想法:加拿大发明的历史》（Ideas in Exile: A His'
+  mentions: 1
+  status: candidate
+  figures: []
+- name: 麦基姆公司
+  name_en: A. McKim and Company
+  names_in_text:
+  - 麦基姆公司
+  - A. McKim and Company
+  type_hint: term
+  hint_by:
+  - 中文名+括号英文名
+  segments:
+  - c14.s03.p05
+  lines:
+  - 102
+  sample_sentence: 随着多伦多刻版公司的拓展，弗雷德里克·布里格登（Frederick Brigden）采用了最新的复制技术，包括摄影和照相凸版印刷。
+  mentions: 1
+  status: candidate
+  figures: []
+- name: 黄金时代
+  name_en: ''
+  names_in_text:
+  - 黄金时代
+  type_hint: term
+  hint_by:
+  - 词尾「时代」
+  segments:
+  - c14.s02.p06
+  lines:
+  - 25
+  sample_sentence: 在19世纪早期，造船业在当时的殖民地新斯科舍得以迅速发展。
+  mentions: 1
+  status: candidate
+  figures: []

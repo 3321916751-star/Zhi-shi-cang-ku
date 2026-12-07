@@ -1,0 +1,25 @@
+# 证据表 · wpa-regional-art-centers
+# 生成：scripts/build_evidence.py（evidence_id / source_id / source_span / original_quote 不要手改）
+# 手填：field =「<字段组>/<项目>」，claim_scope = 五级之一
+# 空 field 或空 claim_scope 视为未登记，check_evidence.py 报 E。
+schema_version: 1
+kind: evidence-table
+ku_id: institutions/wpa-regional-art-centers.md
+ku_type: institution
+doc_id: ch28-united-states
+independence_group: book_ch28-united-states
+evidence:
+- evidence_id: evd-wpa-regional-art-centers-001
+  field: 基本信息/性质
+  source_id: ch28-united-states
+  source_span: L436
+  original_quote: 温斯洛看到了作为富兰克林·D.罗斯福的“工作项目总署”（WPA）的一部分的“区域艺术中心”的潜在突破口。
+  claim_scope: basic_fact
+  accessed_date: null
+- evidence_id: evd-wpa-regional-art-centers-002
+  field: 创作过程/融合
+  source_id: ch28-united-states
+  source_span: L436
+  original_quote: 在这些中心以及WPA为海报和家具制作设立的工作室中，黑人和白人可以并肩工作，这种景象那时候在工业设计和平面设计的商业世界中从未实现过。
+  claim_scope: basic_fact
+  accessed_date: null

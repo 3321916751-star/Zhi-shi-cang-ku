@@ -1,0 +1,32 @@
+# 证据表 · inkhuk
+# 生成：scripts/build_evidence.py（evidence_id / source_id / source_span / original_quote 不要手改）
+# 手填：field =「<字段组>/<项目>」，claim_scope = 五级之一
+# 空 field 或空 claim_scope 视为未登记，check_evidence.py 报 E。
+schema_version: 1
+kind: evidence-table
+ku_id: institutions/inkhuk.md
+ku_type: institution
+doc_id: ch20-soviet-union
+independence_group: book_ch20-soviet-union
+evidence:
+- evidence_id: evd-inkhuk-001
+  field: 基本信息/性质
+  source_id: ch20-soviet-union
+  source_span: L132
+  original_quote: 1920年3月由艺术部设立的“艺术文化学院”（INKhUK）就是争论的中心。
+  claim_scope: basic_fact
+  accessed_date: null
+- evidence_id: evd-inkhuk-002
+  field: 创作过程/研究转向
+  source_id: ch20-soviet-union
+  source_span: L132
+  original_quote: 因此艺术文化学院采用了一种更客观的方式研究外形和材料及它们的特质，包括质感、颜色、体积、空间和结构。
+  claim_scope: basic_fact
+  accessed_date: null
+- evidence_id: evd-inkhuk-003
+  field: 创作过程/事件
+  source_id: ch20-soviet-union
+  source_span: L132
+  original_quote: 1921年3月，艺术文化学院内组建了构成主义第一小组。
+  claim_scope: basic_fact
+  accessed_date: null

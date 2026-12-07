@@ -1,0 +1,32 @@
+# 证据表 · rafael-penagos
+# 生成：scripts/build_evidence.py（evidence_id / source_id / source_span / original_quote 不要手改）
+# 手填：field =「<字段组>/<项目>」，claim_scope = 五级之一
+# 空 field 或空 claim_scope 视为未登记，check_evidence.py 报 E。
+schema_version: 1
+kind: evidence-table
+ku_id: persons/rafael-penagos.md
+ku_type: person
+doc_id: ch24-western-southern-europe
+independence_group: book_ch24-western-southern-europe
+evidence:
+- evidence_id: evd-rafael-penagos-001
+  field: 基本信息/生卒
+  source_id: ch24-western-southern-europe
+  source_span: L748
+  original_quote: 和里巴斯和巴尔托洛齐一样，拉斐尔·佩纳戈斯也在巴黎学习过，他的导师是哈维尔·戈斯（Javier Gosé, 1876—1915）。
+  claim_scope: basic_fact
+  accessed_date: null
+- evidence_id: evd-rafael-penagos-002
+  field: 创作过程/回国
+  source_id: ch24-western-southern-europe
+  source_span: L748
+  original_quote: 1914年，佩纳戈斯回到西班牙，以插画师的身份开始了广泛的艺术实践。
+  claim_scope: basic_fact
+  accessed_date: null
+- evidence_id: evd-rafael-penagos-003
+  field: 创作过程/形象
+  source_id: ch24-western-southern-europe
+  source_span: L748
+  original_quote: 他的广告设计中描述的女人比传统的妖艳风格更自信、更具攻击性。
+  claim_scope: basic_fact
+  accessed_date: null

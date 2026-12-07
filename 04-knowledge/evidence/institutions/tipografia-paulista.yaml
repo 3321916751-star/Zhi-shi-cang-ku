@@ -1,0 +1,18 @@
+# 证据表 · tipografia-paulista
+# 生成：scripts/build_evidence.py（evidence_id / source_id / source_span / original_quote 不要手改）
+# 手填：field =「<字段组>/<项目>」，claim_scope = 五级之一
+# 空 field 或空 claim_scope 视为未登记，check_evidence.py 报 E。
+schema_version: 1
+kind: evidence-table
+ku_id: institutions/tipografia-paulista.md
+ku_type: institution
+doc_id: ch29-latin-america-caribbean
+independence_group: book_ch29-latin-america-caribbean
+evidence:
+- evidence_id: evd-tipografia-paulista-001
+  field: 创作过程/创办
+  source_id: ch29-latin-america-caribbean
+  source_span: L551
+  original_quote: 由一位意大利人，何塞·那不勒斯（José Napoli）成立于1904年的保利斯塔排版公司，就像前文提及的那样，曾为意大利社区出版了许多期刊，但同时也印制了两份主要的先锋派评论《号角》及《紫色世界和其他世界》。
+  claim_scope: basic_fact
+  accessed_date: null

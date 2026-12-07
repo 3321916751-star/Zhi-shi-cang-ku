@@ -1,0 +1,53 @@
+# 证据表 · canadian-shipbuilding
+# 生成：scripts/build_evidence.py（evidence_id / source_id / source_span / original_quote 不要手改）
+# 手填：field =「<字段组>/<项目>」，claim_scope = 五级之一
+# 空 field 或空 claim_scope 视为未登记，check_evidence.py 报 E。
+schema_version: 1
+kind: evidence-table
+ku_id: institutions/canadian-shipbuilding.md
+ku_type: institution
+doc_id: ch14-canada-australia-nz
+independence_group: book_ch14-canada-australia-nz
+evidence:
+- evidence_id: evd-canadian-shipbuilding-001
+  field: 题名/中文名
+  source_id: ch14-canada-australia-nz
+  source_span: L25
+  original_quote: 在19世纪早期，造船业在当时的殖民地新斯科舍得以迅速发展。
+  claim_scope: basic_fact
+  accessed_date: null
+- evidence_id: evd-canadian-shipbuilding-002
+  field: 创作过程/名船
+  source_id: ch14-canada-australia-nz
+  source_span: L25
+  original_quote: 哥伦布号和仁弗鲁男爵号在当时被认为是世界上最大的帆船。
+  claim_scope: basic_fact
+  accessed_date: null
+- evidence_id: evd-canadian-shipbuilding-003
+  field: 基本信息/黄金时代
+  source_id: ch14-canada-australia-nz
+  source_span: L25
+  original_quote: 加拿大造船业的黄金时代出现在1849年至1895年之间，在这一时期，人们已经造出装备完整的木船。
+  claim_scope: basic_fact
+  accessed_date: null
+- evidence_id: evd-canadian-shipbuilding-004
+  field: 创作过程/规模
+  source_id: ch14-canada-australia-nz
+  source_span: L25
+  original_quote: 1878年，加拿大商业船队有7,196艘船只，这使得加拿大成为世界第四大船舶拥有国。
+  claim_scope: basic_fact
+  accessed_date: null
+- evidence_id: evd-canadian-shipbuilding-005
+  field: 创作过程/市场
+  source_id: ch14-canada-australia-nz
+  source_span: L25
+  original_quote: 加拿大船只在英国有现成的市场，这是由于它们的设计非常新颖。
+  claim_scope: basic_fact
+  accessed_date: null
+- evidence_id: evd-canadian-shipbuilding-006
+  field: 创作过程/衰落
+  source_id: ch14-canada-australia-nz
+  source_span: L25
+  original_quote: 当然，在英国、德国和丹麦的船厂转型生产铁甲帆船和蒸汽船后，加拿大船厂是无法与它们竞争的。
+  claim_scope: basic_fact
+  accessed_date: null

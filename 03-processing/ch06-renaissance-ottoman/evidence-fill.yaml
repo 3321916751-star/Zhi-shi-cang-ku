@@ -1,0 +1,587 @@
+schema_version: 1
+kind: evidence-fill
+note: 键：ku_id → evidence_id → [field, claim_scope]；由 scripts/make_cards.py 生成，可人工修订。
+fill:
+  terms/renaissance-break-thesis.md:
+    evd-renaissance-break-thesis-001:
+    - 评价与研究/质疑对象
+    - source_claim
+    evd-renaissance-break-thesis-002:
+    - 评价与研究/主张
+    - source_claim
+    evd-renaissance-break-thesis-003:
+    - 评价与研究/对读方法
+    - source_claim
+  publications/francis-bacon-instauration.md:
+    evd-francis-bacon-instauration-001:
+    - 基本信息/年代
+    - basic_fact
+    evd-francis-bacon-instauration-002:
+    - 内容/两种情形
+    - source_claim
+    evd-francis-bacon-instauration-003:
+    - 评价与研究/机械观
+    - source_claim
+  persons/galileo-mechanical-proportion.md:
+    evd-galileo-mechanical-proportion-001:
+    - 基本信息/生卒
+    - basic_fact
+    evd-galileo-mechanical-proportion-002:
+    - 创作过程/贡献
+    - source_claim
+    evd-galileo-mechanical-proportion-003:
+    - 创作过程/方法
+    - basic_fact
+    evd-galileo-mechanical-proportion-004:
+    - 评价与研究/平衡理论
+    - source_claim
+    evd-galileo-mechanical-proportion-005:
+    - 评价与研究/意义
+    - interpretive_claim
+  publications/ramelli-diverse-machines.md:
+    evd-ramelli-diverse-machines-001:
+    - 基本信息/年代
+    - basic_fact
+    evd-ramelli-diverse-machines-002:
+    - 内容/性质
+    - source_claim
+  procedures/division-of-labour-prehistory.md:
+    evd-division-of-labour-prehistory-001:
+    - 基本信息/时间
+    - source_claim
+    evd-division-of-labour-prehistory-002:
+    - 步骤/一 先驱
+    - basic_fact
+    evd-division-of-labour-prehistory-003:
+    - 步骤/二 调查
+    - basic_fact
+    evd-division-of-labour-prehistory-004:
+    - 步骤/四 拆分
+    - basic_fact
+  institutions/verrocchio-workshop.md:
+    evd-verrocchio-workshop-001:
+    - 评价与研究/地位
+    - source_claim
+    evd-verrocchio-workshop-002:
+    - 创作过程/出身
+    - basic_fact
+    evd-verrocchio-workshop-003:
+    - 创作过程/组织
+    - basic_fact
+    evd-verrocchio-workshop-004:
+    - 创作过程/技能积累
+    - source_claim
+    evd-verrocchio-workshop-005:
+    - 评价与研究/代表委托
+    - basic_fact
+  persons/leonardo-da-vinci-workshop.md:
+    evd-leonardo-da-vinci-workshop-001:
+    - 创作过程/学徒
+    - basic_fact
+    evd-leonardo-da-vinci-workshop-002:
+    - 创作过程/独立
+    - basic_fact
+    evd-leonardo-da-vinci-workshop-003:
+    - 评价与研究/自我定位
+    - source_claim
+    evd-leonardo-da-vinci-workshop-004:
+    - 创作过程/米兰
+    - basic_fact
+  works/murano-glass.md:
+    evd-murano-glass-001:
+    - 基本信息/地位
+    - source_claim
+    evd-murano-glass-002:
+    - 评价与研究/产业规模
+    - basic_fact
+    evd-murano-glass-003:
+    - 创作过程/风格演变
+    - source_claim
+  institutions/venice-arsenal.md:
+    evd-venice-arsenal-001:
+    - 基本信息/建成
+    - basic_fact
+    evd-venice-arsenal-002:
+    - 创作过程/生产手段
+    - source_claim
+    evd-venice-arsenal-003:
+    - 评价与研究/规模
+    - basic_fact
+    evd-venice-arsenal-004:
+    - 创作过程/三步工序
+    - basic_fact
+    evd-venice-arsenal-005:
+    - 评价与研究/效率
+    - source_claim
+    evd-venice-arsenal-006:
+    - 评价与研究/历史地位
+    - interpretive_claim
+  works/caravel.md:
+    evd-caravel-001:
+    - 评价与研究/历史作用
+    - source_claim
+    evd-caravel-002:
+    - 创作过程/形制
+    - basic_fact
+    evd-caravel-003:
+    - 创作过程/性能
+    - basic_fact
+  works/carrack.md:
+    evd-carrack-001:
+    - 创作过程/形制
+    - basic_fact
+    evd-carrack-002:
+    - 创作过程/帆索具
+    - source_claim
+  institutions/dutch-east-india-company.md:
+    evd-dutch-east-india-company-001:
+    - 基本信息/成立
+    - basic_fact
+    evd-dutch-east-india-company-002:
+    - 评价与研究/制度创新
+    - source_claim
+  works/fluitschip.md:
+    evd-fluitschip-001:
+    - 评价与研究/历史评价
+    - source_claim
+    evd-fluitschip-002:
+    - 创作过程/形制
+    - basic_fact
+    evd-fluitschip-003:
+    - 创作过程/用途
+    - basic_fact
+    evd-fluitschip-004:
+    - 评价与研究/成本优势
+    - source_claim
+    evd-fluitschip-005:
+    - 评价与研究/影响
+    - source_claim
+  works/cellini-salt-cellar.md:
+    evd-cellini-salt-cellar-001:
+    - 基本信息/年代
+    - basic_fact
+    evd-cellini-salt-cellar-002:
+    - 创作过程/形象
+    - source_claim
+    evd-cellini-salt-cellar-003:
+    - 评价与研究/意义
+    - interpretive_claim
+  persons/colbert-industrial-policy.md:
+    evd-colbert-industrial-policy-001:
+    - 基本信息/职务
+    - basic_fact
+    evd-colbert-industrial-policy-002:
+    - 基本信息/主张
+    - source_claim
+    evd-colbert-industrial-policy-003:
+    - 创作过程/做法
+    - source_claim
+    evd-colbert-industrial-policy-004:
+    - 评价与研究/成效
+    - interpretive_claim
+  institutions/gobelins-manufactory.md:
+    evd-gobelins-manufactory-001:
+    - 创作过程/组织
+    - basic_fact
+    evd-gobelins-manufactory-002:
+    - 评价与研究/代表人物
+    - basic_fact
+    evd-gobelins-manufactory-003:
+    - 评价与研究/勒·布朗设计
+    - basic_fact
+    evd-gobelins-manufactory-004:
+    - 基本信息/风格
+    - source_claim
+  works/english-chest-of-drawers.md:
+    evd-english-chest-of-drawers-001:
+    - 基本信息/年代
+    - basic_fact
+    evd-english-chest-of-drawers-002:
+    - 创作过程/抽屉柜
+    - basic_fact
+    evd-english-chest-of-drawers-003:
+    - 创作过程/演变
+    - basic_fact
+    evd-english-chest-of-drawers-004:
+    - 创作过程/高脚橱柜
+    - basic_fact
+  procedures/gutenberg-movable-type.md:
+    evd-gutenberg-movable-type-001:
+    - 基本信息/发明者
+    - basic_fact
+    evd-gutenberg-movable-type-002:
+    - 创作过程/原理
+    - source_claim
+    evd-gutenberg-movable-type-003:
+    - 创作过程/墨水
+    - basic_fact
+    evd-gutenberg-movable-type-004:
+    - 创作过程/印刷机
+    - source_claim
+  publications/gutenberg-bible.md:
+    evd-gutenberg-bible-001:
+    - 基本信息/年代
+    - basic_fact
+    evd-gutenberg-bible-002:
+    - 创作过程/出版
+    - basic_fact
+    evd-gutenberg-bible-003:
+    - 评价与研究/版式
+    - basic_fact
+    evd-gutenberg-bible-004:
+    - 评价与研究/字型规模
+    - basic_fact
+  procedures/intaglio-engraving.md:
+    evd-intaglio-engraving-001:
+    - 基本信息/出现
+    - source_claim
+    evd-intaglio-engraving-002:
+    - 创作过程/来源
+    - source_claim
+    evd-intaglio-engraving-003:
+    - 创作过程/工艺
+    - basic_fact
+    evd-intaglio-engraving-004:
+    - 评价与研究/原理
+    - source_claim
+  publications/nuremberg-chronicle.md:
+    evd-nuremberg-chronicle-001:
+    - 评价与研究/历史地位
+    - source_claim
+    evd-nuremberg-chronicle-002:
+    - 创作过程/出版商
+    - basic_fact
+    evd-nuremberg-chronicle-003:
+    - 评价与研究/生产规模
+    - basic_fact
+    evd-nuremberg-chronicle-004:
+    - 创作过程/插图
+    - basic_fact
+  events/printing-and-reformation.md:
+    evd-printing-and-reformation-001:
+    - 创作过程/动因
+    - interpretive_claim
+    evd-printing-and-reformation-002:
+    - 创作过程/触发
+    - basic_fact
+    evd-printing-and-reformation-003:
+    - 评价与研究/印刷作用
+    - source_claim
+  persons/lucas-cranach-elder.md:
+    evd-lucas-cranach-elder-001:
+    - 创作过程/肖像
+    - basic_fact
+    evd-lucas-cranach-elder-002:
+    - 创作过程/印刷品
+    - basic_fact
+    evd-lucas-cranach-elder-003:
+    - 创作过程/木刻
+    - basic_fact
+    evd-lucas-cranach-elder-004:
+    - 评价与研究/工坊
+    - source_claim
+  persons/albrecht-durer.md:
+    evd-albrecht-durer-001:
+    - 基本信息/身份
+    - basic_fact
+    evd-albrecht-durer-002:
+    - 评价与研究/特点
+    - source_claim
+    evd-albrecht-durer-003:
+    - 创作过程/技艺
+    - basic_fact
+    evd-albrecht-durer-004:
+    - 创作过程/传承
+    - basic_fact
+  persons/nicolas-jenson.md:
+    evd-nicolas-jenson-001:
+    - 创作过程/字模
+    - source_claim
+    evd-nicolas-jenson-002:
+    - 创作过程/出身
+    - basic_fact
+    evd-nicolas-jenson-003:
+    - 创作过程/迁移
+    - interpretive_claim
+  institutions/aldine-press.md:
+    evd-aldine-press-001:
+    - 评价与研究/贡献
+    - source_claim
+    evd-aldine-press-002:
+    - 创作过程/出版
+    - basic_fact
+    evd-aldine-press-003:
+    - 创作过程/排版
+    - basic_fact
+  terms/italic-type.md:
+    evd-italic-type-001:
+    - 基本信息/设计者
+    - source_claim
+    evd-italic-type-002:
+    - 评价与研究/当代用法
+    - source_claim
+    evd-italic-type-003:
+    - 评价与研究/口袋书
+    - interpretive_claim
+  publications/hypnerotomachia-poliphili.md:
+    evd-hypnerotomachia-poliphili-001:
+    - 评价与研究/影响
+    - source_claim
+    evd-hypnerotomachia-poliphili-002:
+    - 创作过程/木刻
+    - basic_fact
+    evd-hypnerotomachia-poliphili-003:
+    - 创作过程/版式
+    - basic_fact
+    evd-hypnerotomachia-poliphili-004:
+    - 创作过程/字体
+    - basic_fact
+  publications/champ-fleury.md:
+    evd-champ-fleury-001:
+    - 基本信息/年代
+    - basic_fact
+    evd-champ-fleury-002:
+    - 创作过程/记号
+    - source_claim
+    evd-champ-fleury-003:
+    - 创作过程/网格
+    - basic_fact
+  terms/garamond-type.md:
+    evd-garamond-type-001:
+    - 基本信息/师承
+    - basic_fact
+    evd-garamond-type-002:
+    - 创作过程/希腊字体
+    - source_claim
+    evd-garamond-type-003:
+    - 创作过程/罗马字体
+    - basic_fact
+  persons/william-caxton.md:
+    evd-william-caxton-001:
+    - 创作过程/首印
+    - basic_fact
+    evd-william-caxton-002:
+    - 创作过程/出版社
+    - basic_fact
+    evd-william-caxton-003:
+    - 评价与研究/语言影响
+    - source_claim
+    evd-william-caxton-004:
+    - 评价与研究/模式
+    - interpretive_claim
+    evd-william-caxton-005:
+    - 创作过程/书目
+    - basic_fact
+  institutions/plantin-press.md:
+    evd-plantin-press-001:
+    - 创作过程/字模
+    - basic_fact
+    evd-plantin-press-002:
+    - 创作过程/装饰
+    - basic_fact
+    evd-plantin-press-003:
+    - 评价与研究/传承
+    - basic_fact
+  procedures/hebrew-printing.md:
+    evd-hebrew-printing-001:
+    - 基本信息/人群
+    - basic_fact
+    evd-hebrew-printing-002:
+    - 创作过程/意大利
+    - source_claim
+    evd-hebrew-printing-003:
+    - 创作过程/布拉格
+    - basic_fact
+  terms/rise-of-newspapers.md:
+    evd-rise-of-newspapers-001:
+    - 基本信息/类别
+    - basic_fact
+    evd-rise-of-newspapers-002:
+    - 创作过程/最早报纸
+    - source_claim
+    evd-rise-of-newspapers-003:
+    - 创作过程/英国
+    - basic_fact
+    evd-rise-of-newspapers-004:
+    - 评价与研究/意义
+    - interpretive_claim
+  institutions/ottoman-empire-ascendancy.md:
+    evd-ottoman-empire-ascendancy-001:
+    - 基本信息/巅峰期
+    - source_claim
+    evd-ottoman-empire-ascendancy-002:
+    - 基本信息/得名
+    - basic_fact
+    evd-ottoman-empire-ascendancy-003:
+    - 创作过程/扩张
+    - source_claim
+    evd-ottoman-empire-ascendancy-004:
+    - 创作过程/君主
+    - basic_fact
+    evd-ottoman-empire-ascendancy-005:
+    - 评价与研究/版图
+    - basic_fact
+    evd-ottoman-empire-ascendancy-006:
+    - 评价与研究/地位
+    - source_claim
+  persons/suleiman-the-magnificent.md:
+    evd-suleiman-the-magnificent-001:
+    - 基本信息/生卒/在位
+    - basic_fact
+    evd-suleiman-the-magnificent-002:
+    - 创作过程/帝国建设
+    - basic_fact
+    evd-suleiman-the-magnificent-003:
+    - 创作过程/行会
+    - basic_fact
+    evd-suleiman-the-magnificent-004:
+    - 基本信息/身份
+    - basic_fact
+    evd-suleiman-the-magnificent-005:
+    - 创作过程/赞助
+    - basic_fact
+  works/iznik-tiles.md:
+    evd-iznik-tiles-001:
+    - 基本信息/产地
+    - source_claim
+    evd-iznik-tiles-002:
+    - 创作过程/扶持
+    - basic_fact
+    evd-iznik-tiles-003:
+    - 创作过程/风格
+    - basic_fact
+    evd-iznik-tiles-004:
+    - 创作过程/色彩
+    - basic_fact
+  terms/saz-style.md:
+    evd-saz-style-001:
+    - 创作过程/移植
+    - source_claim
+    evd-saz-style-002:
+    - 基本信息/描述者
+    - basic_fact
+    evd-saz-style-003:
+    - 创作过程/创造者
+    - basic_fact
+    evd-saz-style-004:
+    - 创作过程/生平
+    - basic_fact
+  works/ottoman-brazier.md:
+    evd-ottoman-brazier-001:
+    - 基本信息/类别
+    - basic_fact
+    evd-ottoman-brazier-002:
+    - 基本信息/用途
+    - basic_fact
+    evd-ottoman-brazier-003:
+    - 创作过程/源流
+    - source_claim
+    evd-ottoman-brazier-004:
+    - 创作过程/产地
+    - basic_fact
+  works/yatagan-sword.md:
+    evd-yatagan-sword-001:
+    - 评价与研究/地位
+    - source_claim
+    evd-yatagan-sword-002:
+    - 创作过程/盔甲
+    - basic_fact
+    evd-yatagan-sword-003:
+    - 创作过程/弯刀
+    - basic_fact
+    evd-yatagan-sword-004:
+    - 创作过程/定型
+    - basic_fact
+  works/great-turkish-bombard.md:
+    evd-great-turkish-bombard-001:
+    - 基本信息/尺度
+    - basic_fact
+    evd-great-turkish-bombard-002:
+    - 评价与研究/火器进步
+    - basic_fact
+    evd-great-turkish-bombard-003:
+    - 创作过程/铸造者
+    - basic_fact
+    evd-great-turkish-bombard-004:
+    - 评价与研究/作用
+    - source_claim
+    evd-great-turkish-bombard-005:
+    - 创作过程/铸造厂
+    - basic_fact
+  institutions/ottoman-naval-shipbuilding.md:
+    evd-ottoman-naval-shipbuilding-001:
+    - 基本信息/动力
+    - basic_fact
+    evd-ottoman-naval-shipbuilding-002:
+    - 创作过程/轻帆船
+    - basic_fact
+    evd-ottoman-naval-shipbuilding-003:
+    - 评价与研究/船型
+    - basic_fact
+    evd-ottoman-naval-shipbuilding-004:
+    - 创作过程/军械厂
+    - basic_fact
+    evd-ottoman-naval-shipbuilding-005:
+    - 创作过程/海军学校
+    - basic_fact
+  terms/diwani-calligraphy.md:
+    evd-diwani-calligraphy-001:
+    - 基本信息/性质
+    - source_claim
+    evd-diwani-calligraphy-002:
+    - 创作过程/迪瓦尼
+    - basic_fact
+    evd-diwani-calligraphy-003:
+    - 创作过程/图格拉
+    - basic_fact
+    evd-diwani-calligraphy-004:
+    - 创作过程/抄写员
+    - basic_fact
+    evd-diwani-calligraphy-005:
+    - 评价与研究/功能
+    - source_claim
+  persons/nakkas-osman.md:
+    evd-nakkas-osman-001:
+    - 创作过程/风格
+    - basic_fact
+    evd-nakkas-osman-002:
+    - 创作过程/插画
+    - basic_fact
+    evd-nakkas-osman-003:
+    - 创作过程/题材
+    - basic_fact
+    evd-nakkas-osman-004:
+    - 评价与研究/特点
+    - source_claim
+  persons/muteferrika-press.md:
+    evd-muteferrika-press-001:
+    - 基本信息/年代
+    - basic_fact
+    evd-muteferrika-press-002:
+    - 创作过程/背景
+    - basic_fact
+    evd-muteferrika-press-003:
+    - 评价与研究/反对
+    - source_claim
+    evd-muteferrika-press-004:
+    - 评价与研究/《印刷的效用》
+    - source_claim
+    evd-muteferrika-press-005:
+    - 创作过程/字体
+    - basic_fact
+  procedures/arabic-type-in-europe.md:
+    evd-arabic-type-in-europe-001:
+    - 创作过程/首印
+    - basic_fact
+    evd-arabic-type-in-europe-002:
+    - 评价与研究/目的
+    - source_claim
+    evd-arabic-type-in-europe-003:
+    - 创作过程/梅蒂奇出版社
+    - basic_fact
+    evd-arabic-type-in-europe-004:
+    - 创作过程/应用
+    - basic_fact
+    evd-arabic-type-in-europe-005:
+    - 评价与研究/延续
+    - basic_fact

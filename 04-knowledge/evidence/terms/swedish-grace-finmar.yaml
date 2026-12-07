@@ -1,0 +1,32 @@
+# 证据表 · swedish-grace-finmar
+# 生成：scripts/build_evidence.py（evidence_id / source_id / source_span / original_quote 不要手改）
+# 手填：field =「<字段组>/<项目>」，claim_scope = 五级之一
+# 空 field 或空 claim_scope 视为未登记，check_evidence.py 报 E。
+schema_version: 1
+kind: evidence-table
+ku_id: terms/swedish-grace-finmar.md
+ku_type: term
+doc_id: ch26-scandinavia
+independence_group: book_ch26-scandinavia
+evidence:
+- evidence_id: evd-swedish-grace-finmar-001
+  field: 基本信息/性质
+  source_id: ch26-scandinavia
+  source_span: L304
+  original_quote: 1933年，英国评论家莫顿·尚德（Morton Shand）在访问1930年的斯德哥尔摩展览后创造了持久主题“瑞典恩典”，并在伦敦百货公司Fortnum和Mason举办阿尔瓦家具展览。
+  claim_scope: basic_fact
+  accessed_date: null
+- evidence_id: evd-swedish-grace-finmar-002
+  field: 创作过程/Finmar
+  source_id: ch26-scandinavia
+  source_span: L304
+  original_quote: 这个点子非常成功，使得尚德和几个合伙人创办Finmar公司，以在英国本土进口和销售商品（见第23章）。
+  claim_scope: basic_fact
+  accessed_date: null
+- evidence_id: evd-swedish-grace-finmar-003
+  field: 创作过程/瑞士
+  source_id: ch26-scandinavia
+  source_span: L304
+  original_quote: 瑞士建筑评论家兼瑞士伯尔尼现代 家具连锁店 Wohnbedarf 的创始人西格弗里德·吉迪恩（Siegfried Giedion）邀请奥托在瑞士分销他的家具，从而产生了几件有助于在国外扩张利润的作品。
+  claim_scope: basic_fact
+  accessed_date: null

@@ -1,0 +1,39 @@
+# 证据表 · chrysler-full-line
+# 生成：scripts/build_evidence.py（evidence_id / source_id / source_span / original_quote 不要手改）
+# 手填：field =「<字段组>/<项目>」，claim_scope = 五级之一
+# 空 field 或空 claim_scope 视为未登记，check_evidence.py 报 E。
+schema_version: 1
+kind: evidence-table
+ku_id: institutions/chrysler-full-line.md
+ku_type: institution
+doc_id: ch28-united-states
+independence_group: book_ch28-united-states
+evidence:
+- evidence_id: evd-chrysler-full-line-001
+  field: 创作过程/扩张
+  source_id: ch28-united-states
+  source_span: L536
+  original_quote: 克莱斯勒公司创办之后不久就开始了扩张，特别将竞争目标锁定了通用汽车。
+  claim_scope: basic_fact
+  accessed_date: null
+- evidence_id: evd-chrysler-full-line-002
+  field: 创作过程/车型
+  source_id: ch28-united-states
+  source_span: L536
+  original_quote: 1926年，它推出了一款豪华轿车“克莱斯勒帝王”试图挑战通用公司的凯迪拉克。
+  claim_scope: basic_fact
+  accessed_date: null
+- evidence_id: evd-chrysler-full-line-003
+  field: 创作过程/车型
+  source_id: ch28-united-states
+  source_span: L536
+  original_quote: 两年后，克莱斯勒推出了“普利茅斯”（Plymouth）车，与通用公司较便 宜的雪佛兰汽车竞争。
+  claim_scope: basic_fact
+  accessed_date: null
+- evidence_id: evd-chrysler-full-line-004
+  field: 创作过程/整合
+  source_id: ch28-united-states
+  source_span: L536
+  original_quote: 至此，克莱斯勒具有了和通用汽车的各个价格段车型竞争的产品线。
+  claim_scope: basic_fact
+  accessed_date: null

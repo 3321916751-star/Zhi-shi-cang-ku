@@ -1,0 +1,32 @@
+# 证据表 · maxim-machine-gun-wwi
+# 生成：scripts/build_evidence.py（evidence_id / source_id / source_span / original_quote 不要手改）
+# 手填：field =「<字段组>/<项目>」，claim_scope = 五级之一
+# 空 field 或空 claim_scope 视为未登记，check_evidence.py 报 E。
+schema_version: 1
+kind: evidence-table
+ku_id: terms/maxim-machine-gun-wwi.md
+ku_type: term
+doc_id: ch19-first-world-war
+independence_group: book_ch19-first-world-war
+evidence:
+- evidence_id: evd-maxim-machine-gun-wwi-001
+  field: 基本信息/时期
+  source_id: ch19-first-world-war
+  source_span: L15
+  original_quote: 1896年，维克斯父子公司收购了一家公司，该公司生产制造了19世纪广泛使用的马克沁机枪。
+  claim_scope: basic_fact
+  accessed_date: null
+- evidence_id: evd-maxim-machine-gun-wwi-002
+  field: 创作过程/改进
+  source_id: ch19-first-world-war
+  source_span: L15
+  original_quote: 这种枪机通过减轻重量、引入由高强度金属合金制成的组件来改进设计。
+  claim_scope: basic_fact
+  accessed_date: null
+- evidence_id: evd-maxim-machine-gun-wwi-003
+  field: 创作过程/德国型号
+  source_id: ch19-first-world-war
+  source_span: L15
+  original_quote: 德国生产的马克沁机枪的一个型号被称为“机枪08”（Maschinengewehr 08），这几乎是对之前武器的直接复制。
+  claim_scope: basic_fact
+  accessed_date: null

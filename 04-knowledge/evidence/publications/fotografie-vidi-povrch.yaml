@@ -1,0 +1,25 @@
+# 证据表 · fotografie-vidi-povrch
+# 生成：scripts/build_evidence.py（evidence_id / source_id / source_span / original_quote 不要手改）
+# 手填：field =「<字段组>/<项目>」，claim_scope = 五级之一
+# 空 field 或空 claim_scope 视为未登记，check_evidence.py 报 E。
+schema_version: 1
+kind: evidence-table
+ku_id: publications/fotografie-vidi-povrch.md
+ku_type: publication
+doc_id: ch25-central-eastern-europe
+independence_group: book_ch25-central-eastern-europe
+evidence:
+- evidence_id: evd-fotografie-vidi-povrch-001
+  field: 基本信息/性质
+  source_id: ch25-central-eastern-europe
+  source_span: L241
+  original_quote: 在 1935 年，国家平面艺术学院出版《看照片表面》（Fotografie vidi povrch），由苏特纳尔和摄影师杨罗米尔·冯科（Jaromir Funke）合作完成。
+  claim_scope: basic_fact
+  accessed_date: null
+- evidence_id: evd-fotografie-vidi-povrch-002
+  field: 创作过程/内容
+  source_id: ch25-central-eastern-europe
+  source_span: L241
+  original_quote: 作为战争期间在捷克斯洛伐克出版的最重要的摄影书之一，它通过各方面学者对在校生摄影作品的评论，探索视觉感觉方面的问题。
+  claim_scope: basic_fact
+  accessed_date: null

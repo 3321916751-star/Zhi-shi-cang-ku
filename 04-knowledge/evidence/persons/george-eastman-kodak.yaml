@@ -1,0 +1,46 @@
+# 证据表 · george-eastman-kodak
+# 生成：scripts/build_evidence.py（evidence_id / source_id / source_span / original_quote 不要手改）
+# 手填：field =「<字段组>/<项目>」，claim_scope = 五级之一
+# 空 field 或空 claim_scope 视为未登记，check_evidence.py 报 E。
+schema_version: 1
+kind: evidence-table
+ku_id: persons/george-eastman-kodak.md
+ku_type: person
+doc_id: ch13-united-states
+independence_group: book_ch13-united-states
+evidence:
+- evidence_id: evd-george-eastman-kodak-001
+  field: 题名/中文名
+  source_id: ch13-united-states
+  source_span: L406
+  original_quote: 乔治·伊士曼（George Eastman, 1854—1932年）创造了大众性相机，它采用了胶卷，而不是以前曾是产业标准的干片技术。
+  claim_scope: basic_fact
+  accessed_date: null
+- evidence_id: evd-george-eastman-kodak-002
+  field: 创作过程/胶卷
+  source_id: ch13-united-states
+  source_span: L406
+  original_quote: 他们先创制了胶卷盒，以替代干片盒，而后又开发出一种特制的纸质胶卷， 最终比电影胶片还要耐久。
+  claim_scope: basic_fact
+  accessed_date: null
+- evidence_id: evd-george-eastman-kodak-003
+  field: 创作过程/柯达
+  source_id: ch13-united-states
+  source_span: L406
+  original_quote: 伊士曼想出了一个名字——柯达，作为他在1888年上市的相机的名称。
+  claim_scope: basic_fact
+  accessed_date: null
+- evidence_id: evd-george-eastman-kodak-004
+  field: 创作过程/商业模式
+  source_id: ch13-united-states
+  source_span: L406
+  original_quote: 结果，伊士曼造就了一个新的业余摄影师的大众市场，他的广告语是：“你按下快门，其他的交给我们”。
+  claim_scope: basic_fact
+  accessed_date: null
+- evidence_id: evd-george-eastman-kodak-005
+  field: 基本信息/公司
+  source_id: ch13-united-states
+  source_span: L406
+  original_quote: 自1892起，伊士曼的公司就以伊士曼柯达公司（Eastman Kodak Company）来命名了。
+  claim_scope: basic_fact
+  accessed_date: null

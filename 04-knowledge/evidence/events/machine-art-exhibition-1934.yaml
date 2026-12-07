@@ -1,0 +1,25 @@
+# 证据表 · machine-art-exhibition-1934
+# 生成：scripts/build_evidence.py（evidence_id / source_id / source_span / original_quote 不要手改）
+# 手填：field =「<字段组>/<项目>」，claim_scope = 五级之一
+# 空 field 或空 claim_scope 视为未登记，check_evidence.py 报 E。
+schema_version: 1
+kind: evidence-table
+ku_id: events/machine-art-exhibition-1934.md
+ku_type: event
+doc_id: ch28-united-states
+independence_group: book_ch28-united-states
+evidence:
+- evidence_id: evd-machine-art-exhibition-1934-001
+  field: 创作过程/展品
+  source_id: ch28-united-states
+  source_span: L153
+  original_quote: 这些建筑朴素的形式也可以在约翰逊和巴瑞1934年举办的“机器艺术展”上展出的日用产品上得到体现。
+  claim_scope: basic_fact
+  accessed_date: null
+- evidence_id: evd-machine-art-exhibition-1934-002
+  field: 创作过程/封面
+  source_id: ch28-united-states
+  source_span: L153
+  original_quote: 展览目录的封面上有一张滚珠轴承的特写照片，这个图像试图说明策展人所提倡的“机器美学”。
+  claim_scope: basic_fact
+  accessed_date: null

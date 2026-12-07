@@ -1,0 +1,32 @@
+# 证据表 · brummer-palace-or-hovel
+# 生成：scripts/build_evidence.py（evidence_id / source_id / source_span / original_quote 不要手改）
+# 手填：field =「<字段组>/<项目>」，claim_scope = 五级之一
+# 空 field 或空 claim_scope 视为未登记，check_evidence.py 报 E。
+schema_version: 1
+kind: evidence-table
+ku_id: publications/brummer-palace-or-hovel.md
+ku_type: publication
+doc_id: ch26-scandinavia
+independence_group: book_ch26-scandinavia
+evidence:
+- evidence_id: evd-brummer-palace-or-hovel-001
+  field: 基本信息/性质
+  source_id: ch26-scandinavia
+  source_span: L268
+  original_quote: 在一篇题名《殿堂或者狗窝》的论文中，奥托·布鲁诺指出阿尔瓦·奥托的家具产品并不能 满足普通民众的需要，称其为“贵族创造”。
+  claim_scope: basic_fact
+  accessed_date: null
+- evidence_id: evd-brummer-palace-or-hovel-002
+  field: 创作过程/理由
+  source_id: ch26-scandinavia
+  source_span: L268
+  original_quote: 布鲁诺批评奥托的形式语言，因为它太过独创性而推断它很难成为民族主义修辞的一部分。
+  claim_scope: basic_fact
+  accessed_date: null
+- evidence_id: evd-brummer-palace-or-hovel-003
+  field: 创作过程/反驳
+  source_id: ch26-scandinavia
+  source_span: L268
+  original_quote: 诚然，功能主义在20世纪20年代和30年代在芬兰没有找到肥沃的土地，但是布鲁诺仍不确切地称奥托的设计是精英主义，就好像他拒绝承认30年代晚期奥托的建筑已经达到能够表现健全北欧风格的程度。
+  claim_scope: basic_fact
+  accessed_date: null

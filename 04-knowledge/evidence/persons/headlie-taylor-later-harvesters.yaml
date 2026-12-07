@@ -1,0 +1,32 @@
+# 证据表 · headlie-taylor-later-harvesters
+# 生成：scripts/build_evidence.py（evidence_id / source_id / source_span / original_quote 不要手改）
+# 手填：field =「<字段组>/<项目>」，claim_scope = 五级之一
+# 空 field 或空 claim_scope 视为未登记，check_evidence.py 报 E。
+schema_version: 1
+kind: evidence-table
+ku_id: persons/headlie-taylor-later-harvesters.md
+ku_type: person
+doc_id: ch31-commonwealth
+independence_group: book_ch31-commonwealth
+evidence:
+- evidence_id: evd-headlie-taylor-later-harvesters-001
+  field: 创作过程/改进
+  source_id: ch31-commonwealth
+  source_span: L300
+  original_quote: 随后他又进行了一系列的收割台和收割机的改进，并一直持续到20世纪50年代。
+  claim_scope: basic_fact
+  accessed_date: null
+- evidence_id: evd-headlie-taylor-later-harvesters-002
+  field: 创作过程/亚麻
+  source_id: ch31-commonwealth
+  source_span: L300
+  original_quote: 在第二次世界大战期间，他设计了三台能收割亚麻的设备。
+  claim_scope: basic_fact
+  accessed_date: null
+- evidence_id: evd-headlie-taylor-later-harvesters-003
+  field: 创作过程/拖拉机
+  source_id: ch31-commonwealth
+  source_span: L300
+  original_quote: 同样由泰勒发明，但不如上述一系列产品成功的是麦克凯在1916年的推出的“阳光”拖拉机（“Sunshine”tractor），因缺乏市场，该产品在三年后被迫放弃。
+  claim_scope: basic_fact
+  accessed_date: null

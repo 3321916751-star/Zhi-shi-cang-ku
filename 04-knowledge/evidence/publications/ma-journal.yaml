@@ -1,0 +1,32 @@
+# 证据表 · ma-journal
+# 生成：scripts/build_evidence.py（evidence_id / source_id / source_span / original_quote 不要手改）
+# 手填：field =「<字段组>/<项目>」，claim_scope = 五级之一
+# 空 field 或空 claim_scope 视为未登记，check_evidence.py 报 E。
+schema_version: 1
+kind: evidence-table
+ku_id: publications/ma-journal.md
+ku_type: publication
+doc_id: ch25-central-eastern-europe
+independence_group: book_ch25-central-eastern-europe
+evidence:
+- evidence_id: evd-ma-journal-001
+  field: 基本信息/性质
+  source_id: ch25-central-eastern-europe
+  source_span: L650
+  original_quote: 在其消亡的几个星期内，卡萨克开始了另一个杂志《今天》（Ma），很快成为匈牙利前卫的声音。
+  claim_scope: basic_fact
+  accessed_date: null
+- evidence_id: evd-ma-journal-002
+  field: 创作过程/海报
+  source_id: ch25-central-eastern-europe
+  source_span: L652
+  original_quote: 在《今天》的第一期，卡萨克发表了一篇题为《海报与新绘画》的文章，其中他把“激进主义的精神”与好的海报进行联合。
+  claim_scope: basic_fact
+  accessed_date: null
+- evidence_id: evd-ma-journal-003
+  field: 创作过程/构成主义
+  source_id: ch25-central-eastern-europe
+  source_span: L663
+  original_quote: 虽然没有作为一个艺术家的训练，他也开始制作由几何的线条和形状组成的构成主义艺术，他把这个新的构成主义的外观引入《今天》的封面，以及他为《今天》和维也纳出版商设计的几本书籍的封面。
+  claim_scope: basic_fact
+  accessed_date: null

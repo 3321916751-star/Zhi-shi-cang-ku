@@ -1,0 +1,53 @@
+# 证据表 · centennial-exhibition-1876
+# 生成：scripts/build_evidence.py（evidence_id / source_id / source_span / original_quote 不要手改）
+# 手填：field =「<字段组>/<项目>」，claim_scope = 五级之一
+# 空 field 或空 claim_scope 视为未登记，check_evidence.py 报 E。
+schema_version: 1
+kind: evidence-table
+ku_id: events/centennial-exhibition-1876.md
+ku_type: event
+doc_id: ch13-united-states
+independence_group: book_ch13-united-states
+evidence:
+- evidence_id: evd-centennial-exhibition-1876-001
+  field: 题名/中文名
+  source_id: ch13-united-states
+  source_span: L68
+  original_quote: 百年博览会是为纪念美国独立一百周年而策划的，是一场大规模的产品交易会，吸引了国内外 13,720 个参展者。
+  claim_scope: basic_fact
+  accessed_date: null
+- evidence_id: evd-centennial-exhibition-1876-002
+  field: 评价与研究/定位
+  source_id: ch13-united-states
+  source_span: L68
+  original_quote: 它从许多方面来讲都是一个大事件，至少它改变了其他工业国先前将美国看作是一个二流国家的认知，美国以其不同凡响的技术发明能力让它们对该国刮目相看。
+  claim_scope: source_claim
+  accessed_date: null
+- evidence_id: evd-centennial-exhibition-1876-003
+  field: 创作过程/象征物
+  source_id: ch13-united-states
+  source_span: L70
+  original_quote: 展会的象征物是世界上最大的蒸汽机——庞大的科利斯蒸汽机，由乔治·科利斯（George
+  claim_scope: basic_fact
+  accessed_date: null
+- evidence_id: evd-centennial-exhibition-1876-004
+  field: 创作过程/妇女馆
+  source_id: ch13-united-states
+  source_span: L74
+  original_quote: 其中还有妇女馆，这是在国际展会中首度出现且完全为展示女性成就而设立的展馆。
+  claim_scope: basic_fact
+  accessed_date: null
+- evidence_id: evd-centennial-exhibition-1876-005
+  field: 创作过程/机器
+  source_id: ch13-united-states
+  source_span: L74
+  original_quote: 到了百年展的时代，美国在木材加工机械方面，已处于世界领先地位。
+  claim_scope: basic_fact
+  accessed_date: null
+- evidence_id: evd-centennial-exhibition-1876-006
+  field: 评价与研究/定位
+  source_id: ch13-united-states
+  source_span: L86
+  original_quote: 百年博览会鲜明地展示出美国在机器方面的巨大进步与所展出的廉价产品的充裕之间的联系，这些廉价产品标志着大众消费社会的到来。
+  claim_scope: source_claim
+  accessed_date: null

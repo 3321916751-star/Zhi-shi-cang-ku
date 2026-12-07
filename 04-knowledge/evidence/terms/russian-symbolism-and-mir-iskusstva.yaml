@@ -1,0 +1,32 @@
+# 证据表 · russian-symbolism-and-mir-iskusstva
+# 生成：scripts/build_evidence.py（evidence_id / source_id / source_span / original_quote 不要手改）
+# 手填：field =「<字段组>/<项目>」，claim_scope = 五级之一
+# 空 field 或空 claim_scope 视为未登记，check_evidence.py 报 E。
+schema_version: 1
+kind: evidence-table
+ku_id: terms/russian-symbolism-and-mir-iskusstva.md
+ku_type: term
+doc_id: ch18-avant-garde
+independence_group: book_ch18-avant-garde
+evidence:
+- evidence_id: evd-russian-symbolism-and-mir-iskusstva-001
+  field: 基本信息/时期
+  source_id: ch18-avant-garde
+  source_span: L492
+  original_quote: 俄国的诗歌和艺术在19世纪末和20世纪初受到欧洲象征主义运动的强烈影响。
+  claim_scope: basic_fact
+  accessed_date: null
+- evidence_id: evd-russian-symbolism-and-mir-iskusstva-002
+  field: 创作过程/象征主义
+  source_id: ch18-avant-garde
+  source_span: L492
+  original_quote: 俄国象征主义诗人如瓦列里·布赖森（Valery Bryusov）、安德烈·别雷（Andrey Bely）、亚历山大·勃洛克（Alexandr Blok）都对神秘主义感兴趣，同时受画家帕维尔·库兹涅佐夫（Pavel Kuznetsov, 1878—1968年）和尼古拉·米尔托（Nikolai Milioti, 1875—1943年）的影响。
+  claim_scope: basic_fact
+  accessed_date: null
+- evidence_id: evd-russian-symbolism-and-mir-iskusstva-003
+  field: 创作过程/转向
+  source_id: ch18-avant-garde
+  source_span: L492
+  original_quote: 与米尔·伊斯库斯瓦（Mir Iskusstva）或艺术世界集团相比，其领军人物艺术家亚历山大·伯尼斯（Alexander Benois, 1870—1960年）和经理谢尔盖·列夫（Sergei Diaghilev）对欧洲艺术的新潮流，尤其是对高更、凡·高、塞尚所属的后印象派绘画给予关注和回应，因此他们将俄罗斯艺术家和作家的注意力更多地转向了当代欧洲运动。
+  claim_scope: basic_fact
+  accessed_date: null

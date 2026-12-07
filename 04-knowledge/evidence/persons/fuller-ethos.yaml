@@ -1,0 +1,32 @@
+# 证据表 · fuller-ethos
+# 生成：scripts/build_evidence.py（evidence_id / source_id / source_span / original_quote 不要手改）
+# 手填：field =「<字段组>/<项目>」，claim_scope = 五级之一
+# 空 field 或空 claim_scope 视为未登记，check_evidence.py 报 E。
+schema_version: 1
+kind: evidence-table
+ku_id: persons/fuller-ethos.md
+ku_type: person
+doc_id: ch28-united-states
+independence_group: book_ch28-united-states
+evidence:
+- evidence_id: evd-fuller-ethos-001
+  field: 基本信息/身份
+  source_id: ch28-united-states
+  source_span: L403
+  original_quote: R. 巴克敏斯特·富勒既是一位发明家又是设计师，这一点超越了其他顾问设计师。
+  claim_scope: basic_fact
+  accessed_date: null
+- evidence_id: evd-fuller-ethos-002
+  field: 创作过程/理念
+  source_id: ch28-united-states
+  source_span: L403
+  original_quote: 他反对有计划废止制度，支持经济地利用世界的资源的设计理念。
+  claim_scope: basic_fact
+  accessed_date: null
+- evidence_id: evd-fuller-ethos-003
+  field: 创作过程/环境
+  source_id: ch28-united-states
+  source_span: L403
+  original_quote: 20世纪二三十年代，设计领域很少有设计师意识到要对环境管理的问题负责，而富勒在他的著作中表达了这样的观点，并且在设计中付诸实践。
+  claim_scope: basic_fact
+  accessed_date: null

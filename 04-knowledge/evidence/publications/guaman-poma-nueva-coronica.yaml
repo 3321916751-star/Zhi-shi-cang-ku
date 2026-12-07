@@ -1,0 +1,25 @@
+# 证据表 · guaman-poma-nueva-coronica
+# 生成：scripts/build_evidence.py（evidence_id / source_id / source_span / original_quote 不要手改）
+# 手填：field =「<字段组>/<项目>」，claim_scope = 五级之一
+# 空 field 或空 claim_scope 视为未登记，check_evidence.py 报 E。
+schema_version: 1
+kind: evidence-table
+ku_id: publications/guaman-poma-nueva-coronica.md
+ku_type: publication
+doc_id: ch07-cultural-encounters
+independence_group: book_ch07-cultural-encounters
+evidence:
+- evidence_id: evd-guaman-poma-nueva-coronica-001
+  field: 评价与研究/背景
+  source_id: ch07-cultural-encounters
+  source_span: L94
+  original_quote: 伴随着西班牙人的征服，一些天主教教士完成了一项浩大的人种学研究项目，并出版了附有插图的书籍。
+  claim_scope: source_claim
+  accessed_date: null
+- evidence_id: evd-guaman-poma-nueva-coronica-002
+  field: 基本信息/作者
+  source_id: ch07-cultural-encounters
+  source_span: L162
+  original_quote: Guamán Poma de Ayala，约1535—约1616年）是土生土长的秘鲁人，他的著作《新历史与好政府》持有不同观点。
+  claim_scope: basic_fact
+  accessed_date: null

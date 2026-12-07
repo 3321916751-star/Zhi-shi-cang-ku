@@ -1,0 +1,32 @@
+# 证据表 · haus-am-horn
+# 生成：scripts/build_evidence.py（evidence_id / source_id / source_span / original_quote 不要手改）
+# 手填：field =「<字段组>/<项目>」，claim_scope = 五级之一
+# 空 field 或空 claim_scope 视为未登记，check_evidence.py 报 E。
+schema_version: 1
+kind: evidence-table
+ku_id: places/haus-am-horn.md
+ku_type: place
+doc_id: ch21-weimar-germany
+independence_group: book_ch21-weimar-germany
+evidence:
+- evidence_id: evd-haus-am-horn-001
+  field: 题名/中文名
+  source_id: ch21-weimar-germany
+  source_span: L200
+  original_quote: 家具工作室拥有大量成功的设计作品，这些家具被放置于萨默菲尔德别墅、儿童之家试验基地以及1923年为包豪斯展会而设计建造的“霍恩街住宅”（Haus am Horn）。
+  claim_scope: basic_fact
+  accessed_date: null
+- evidence_id: evd-haus-am-horn-002
+  field: 创作过程/特点
+  source_id: ch21-weimar-germany
+  source_span: L204
+  original_quote: 在格罗皮乌斯的建筑设计搭档阿道夫·迈耶的帮助下，乔格·穆赫（Georg Muche, 1895—1987）设计的这所屋舍运用了德国当时最新的材料和厨房设备，与萨默菲尔德别墅相比，这里使用了更多来自工作室中的家具产品，来自家具工作室的马塞尔·布劳耶和埃里希·迪克曼（Erich Dieckmann, 1896—1944）为住宅设计了现代风格的家具作品，莫霍利·纳吉运用荧光灯管设计了灯光效果，这里还摆放了其他一些独特的设计，如地毯、瓷砖、暖气以及厨房陶瓷容器。
+  claim_scope: basic_fact
+  accessed_date: null
+- evidence_id: evd-haus-am-horn-003
+  field: 评价与研究/意义
+  source_id: ch21-weimar-germany
+  source_span: L202
+  original_quote: 在展览中，格罗皮乌斯发表了一场演讲以阐述他在结合艺术与技术时所追求的新理念，这一观点事实上更为突出地表现在了廉价型大批量产品设计范本“霍恩街住宅”中。
+  claim_scope: basic_fact
+  accessed_date: null

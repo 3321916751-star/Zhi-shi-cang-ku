@@ -1,0 +1,25 @@
+# 证据表 · mergenthaler-linotype
+# 生成：scripts/build_evidence.py（evidence_id / source_id / source_span / original_quote 不要手改）
+# 手填：field =「<字段组>/<项目>」，claim_scope = 五级之一
+# 空 field 或空 claim_scope 视为未登记，check_evidence.py 报 E。
+schema_version: 1
+kind: evidence-table
+ku_id: institutions/mergenthaler-linotype.md
+ku_type: institution
+doc_id: ch28-united-states
+independence_group: book_ch28-united-states
+evidence:
+- evidence_id: evd-mergenthaler-linotype-001
+  field: 创作过程/成立
+  source_id: ch28-united-states
+  source_span: L1052
+  original_quote: 默根特勒整行铸排机公司最初成立于1886年，销售奥特马·默根特勒（Ottmar Mergenthaler）的整行铸排机。
+  claim_scope: basic_fact
+  accessed_date: null
+- evidence_id: evd-mergenthaler-linotype-002
+  field: 创作过程/取向
+  source_id: ch28-united-states
+  source_span: L1052
+  original_quote: 作为领先的书籍和报纸铸排设备制造商，默根特勒对可读性具有强烈的兴趣。
+  claim_scope: basic_fact
+  accessed_date: null

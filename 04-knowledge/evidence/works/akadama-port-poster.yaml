@@ -1,0 +1,39 @@
+# 证据表 · akadama-port-poster
+# 生成：scripts/build_evidence.py（evidence_id / source_id / source_span / original_quote 不要手改）
+# 手填：field =「<字段组>/<项目>」，claim_scope = 五级之一
+# 空 field 或空 claim_scope 视为未登记，check_evidence.py 报 E。
+schema_version: 1
+kind: evidence-table
+ku_id: works/akadama-port-poster.md
+ku_type: work
+doc_id: ch36-asia-japan
+independence_group: book_ch36-asia-japan
+evidence:
+- evidence_id: evd-akadama-port-poster-001
+  field: 创作过程/寿屋
+  source_id: ch36-asia-japan
+  source_span: L275
+  original_quote: 1922年，该白酒制造公司介绍了其设计的一张海报。
+  claim_scope: basic_fact
+  accessed_date: null
+- evidence_id: evd-akadama-port-poster-002
+  field: 创作过程/打破传统
+  source_id: ch36-asia-japan
+  source_span: L286
+  original_quote: 这张宣传公司赤玉波特酒的海报却是首次打破了之前的美人画传统。
+  claim_scope: basic_fact
+  accessed_date: null
+- evidence_id: evd-akadama-port-poster-003
+  field: 创作过程/制作
+  source_id: ch36-asia-japan
+  source_span: L286
+  original_quote: 由坂田俊雄（Kataoka Toshiro, 1882—1946）主导、井上茂（Inoue Mokuda，生卒不详）设计和川口照相工作室拍摄，这幅海报成为早期的日本现代化的象征。
+  claim_scope: basic_fact
+  accessed_date: null
+- evidence_id: evd-akadama-port-poster-004
+  field: 创作过程/技术
+  source_id: ch36-asia-japan
+  source_span: L286
+  original_quote: 不仅是因为海报中女性手持波特酒诱惑性地看着顾客的动作，更是因为它是日本首张运用了凹版印刷技术的海报。
+  claim_scope: basic_fact
+  accessed_date: null

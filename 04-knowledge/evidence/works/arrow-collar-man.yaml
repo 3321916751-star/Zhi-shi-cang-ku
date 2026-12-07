@@ -1,0 +1,39 @@
+# 证据表 · arrow-collar-man
+# 生成：scripts/build_evidence.py（evidence_id / source_id / source_span / original_quote 不要手改）
+# 手填：field =「<字段组>/<项目>」，claim_scope = 五级之一
+# 空 field 或空 claim_scope 视为未登记，check_evidence.py 报 E。
+schema_version: 1
+kind: evidence-table
+ku_id: works/arrow-collar-man.md
+ku_type: work
+doc_id: ch28-united-states
+independence_group: book_ch28-united-states
+evidence:
+- evidence_id: evd-arrow-collar-man-001
+  field: 基本信息/委托方
+  source_id: ch28-united-states
+  source_span: L819
+  original_quote: 卡尔金斯 & 霍尔登公司聘用了几位著名艺术家和插画师，如以《星期六晚邮报》的封面和广告插图而闻名的 J.C. 莱恩德克（J. C. Leyendecker, 1874—1951）。
+  claim_scope: basic_fact
+  accessed_date: null
+- evidence_id: evd-arrow-collar-man-002
+  field: 创作过程/构思
+  source_id: ch28-united-states
+  source_span: L819
+  original_quote: 卡尔金斯 & 霍尔登公司的美术总监汤姆·霍尔（TomHall，生卒不详）决定为箭牌衣领的广告绘制一位英俊的男士，他戴的箭牌衣领是整体着装的一部分，而不仅仅展示衣领本身。
+  claim_scope: basic_fact
+  accessed_date: null
+- evidence_id: evd-arrow-collar-man-003
+  field: 创作过程/形象
+  source_id: ch28-united-states
+  source_span: L819
+  original_quote: 正如查尔斯·戴纳·吉布森（Charles Dana Gibson）以前将“吉布森女孩”塑造为世纪之交的理想女性，莱恩德克的“箭牌衣领男士”以他的情人查尔斯·比奇为模特，塑造了一位温文尔雅、穿着无可挑剔的男性角色，他迷住了一位打扮精致的美国有闲阶层的妇女（彩图 46）。
+  claim_scope: basic_fact
+  accessed_date: null
+- evidence_id: evd-arrow-collar-man-004
+  field: 创作过程/客户
+  source_id: ch28-united-states
+  source_span: L819
+  original_quote: 他为这些客户创作了许多衣冠楚楚的男性形象，他们可以轻而易举地从弗朗西斯·斯科特·菲茨杰拉德的小说中走出来。
+  claim_scope: basic_fact
+  accessed_date: null

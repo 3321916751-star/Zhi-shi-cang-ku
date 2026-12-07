@@ -1,0 +1,39 @@
+# 证据表 · intaglio-engraving
+# 生成：scripts/build_evidence.py（evidence_id / source_id / source_span / original_quote 不要手改）
+# 手填：field =「<字段组>/<项目>」，claim_scope = 五级之一
+# 空 field 或空 claim_scope 视为未登记，check_evidence.py 报 E。
+schema_version: 1
+kind: evidence-table
+ku_id: procedures/intaglio-engraving.md
+ku_type: procedure
+doc_id: ch06-renaissance-ottoman
+independence_group: book_ch06-renaissance-ottoman
+evidence:
+- evidence_id: evd-intaglio-engraving-001
+  field: 基本信息/出现
+  source_id: ch06-renaissance-ottoman
+  source_span: L199
+  original_quote: 就在古腾堡用活字创造自己的印刷体系时，另一项多重文字图画印刷方法，即雕刻铜版印刷术在德国莱茵兰和意大利北部两地独立出现。
+  claim_scope: source_claim
+  accessed_date: null
+- evidence_id: evd-intaglio-engraving-002
+  field: 创作过程/来源
+  source_id: ch06-renaissance-ottoman
+  source_span: L199
+  original_quote: 两者似乎都是从金属加工工艺行业，如金匠或军械制造工延伸出来的新技术。
+  claim_scope: source_claim
+  accessed_date: null
+- evidence_id: evd-intaglio-engraving-003
+  field: 创作过程/工艺
+  source_id: ch06-renaissance-ottoman
+  source_span: L199
+  original_quote: 1400年前后，欧洲 的磨坊为纸张生产供应了充足的原料；工匠们在图形和文字的金属雕版技术上已经非常成熟，他们开始在铜版基础上研磨凹线来制作新式雕版，将油烟当作墨水涂抹上去，再用纸张拓下字迹。
+  claim_scope: basic_fact
+  accessed_date: null
+- evidence_id: evd-intaglio-engraving-004
+  field: 评价与研究/原理
+  source_id: ch06-renaissance-ottoman
+  source_span: L199
+  original_quote: 这项技术叫作“凹雕术”（intaglio），与浮雕术用凸面印刷的方法正好相反。
+  claim_scope: source_claim
+  accessed_date: null

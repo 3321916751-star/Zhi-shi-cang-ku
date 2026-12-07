@@ -1,0 +1,39 @@
+# 证据表 · new-york-1939-chile-pavilion
+# 生成：scripts/build_evidence.py（evidence_id / source_id / source_span / original_quote 不要手改）
+# 手填：field =「<字段组>/<项目>」，claim_scope = 五级之一
+# 空 field 或空 claim_scope 视为未登记，check_evidence.py 报 E。
+schema_version: 1
+kind: evidence-table
+ku_id: places/new-york-1939-chile-pavilion.md
+ku_type: place
+doc_id: ch30-latin-america-south
+independence_group: book_ch30-latin-america-south
+evidence:
+- evidence_id: evd-new-york-1939-chile-pavilion-001
+  field: 创作过程/人种学
+  source_id: ch30-latin-america-south
+  source_span: L53
+  original_quote: 因此，在1939年纽约世博会上，智利展馆里的马普切展览发展成一个更为宽泛的人种学的展览。
+  claim_scope: basic_fact
+  accessed_date: null
+- evidence_id: evd-new-york-1939-chile-pavilion-002
+  field: 创作过程/矿业
+  source_id: ch30-latin-america-south
+  source_span: L53
+  original_quote: 这个由纽约建筑师特奥多·史密斯-米勒（Theodore Smith-Miller，生卒不详）设计的展馆，和塞维利亚展一样，以矿业展为特点。
+  claim_scope: basic_fact
+  accessed_date: null
+- evidence_id: evd-new-york-1939-chile-pavilion-003
+  field: 创作过程/旅游
+  source_id: ch30-latin-america-south
+  source_span: L53
+  original_quote: 与之不同的是，本次展览还包括一个促进旅游的部分。
+  claim_scope: basic_fact
+  accessed_date: null
+- evidence_id: evd-new-york-1939-chile-pavilion-004
+  field: 创作过程/装饰
+  source_id: ch30-latin-america-south
+  source_span: L53
+  original_quote: 展馆装饰由画家兼海报艺术家卡米洛·莫里（Camilo Mori, 1896—1973）监督，他也为展馆创作了一幅大型室内壁画。
+  claim_scope: basic_fact
+  accessed_date: null

@@ -1,0 +1,46 @@
+# 证据表 · persian-craft-skills
+# 生成：scripts/build_evidence.py（evidence_id / source_id / source_span / original_quote 不要手改）
+# 手填：field =「<字段组>/<项目>」，claim_scope = 五级之一
+# 空 field 或空 claim_scope 视为未登记，check_evidence.py 报 E。
+schema_version: 1
+kind: evidence-table
+ku_id: terms/persian-craft-skills.md
+ku_type: term
+doc_id: ch32-middle-east
+independence_group: book_ch32-middle-east
+evidence:
+- evidence_id: evd-persian-craft-skills-001
+  field: 创作过程/技能
+  source_id: ch32-middle-east
+  source_span: L959
+  original_quote: 当地工匠掌握了各种各样的技能，为满足国内的消费需求生产出各种物品。
+  claim_scope: basic_fact
+  accessed_date: null
+- evidence_id: evd-persian-craft-skills-002
+  field: 创作过程/铜器
+  source_id: ch32-middle-east
+  source_span: L959
+  original_quote: 铜器及黄铜艺人可以制造锅和水壶、玻璃水瓶、盘子、茶壶、咖啡壶和烹饪用的小盆。
+  claim_scope: basic_fact
+  accessed_date: null
+- evidence_id: evd-persian-craft-skills-003
+  field: 创作过程/木匠
+  source_id: ch32-middle-east
+  source_span: L959
+  original_quote: 木匠们为家庭制造家具——床、普通桌子、椅子、床头柜以及女性放嫁妆的大箱子。
+  claim_scope: basic_fact
+  accessed_date: null
+- evidence_id: evd-persian-craft-skills-004
+  field: 创作过程/锅炉
+  source_id: ch32-middle-east
+  source_span: L959
+  original_quote: 工业化程度较高的产品包括铜制大锅炉，公共浴池通常会用它烧水。
+  claim_scope: basic_fact
+  accessed_date: null
+- evidence_id: evd-persian-craft-skills-005
+  field: 创作过程/装饰
+  source_id: ch32-middle-east
+  source_span: L959
+  original_quote: 工匠们使用雕刻、压花等技术在一些物体上创作装饰物。
+  claim_scope: basic_fact
+  accessed_date: null

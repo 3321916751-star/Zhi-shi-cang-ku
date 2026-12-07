@@ -1,0 +1,39 @@
+# 证据表 · new-york-pavilion-exhibits
+# 生成：scripts/build_evidence.py（evidence_id / source_id / source_span / original_quote 不要手改）
+# 手填：field =「<字段组>/<项目>」，claim_scope = 五级之一
+# 空 field 或空 claim_scope 视为未登记，check_evidence.py 报 E。
+schema_version: 1
+kind: evidence-table
+ku_id: terms/new-york-pavilion-exhibits.md
+ku_type: term
+doc_id: ch29-latin-america-caribbean
+independence_group: book_ch29-latin-america-caribbean
+evidence:
+- evidence_id: evd-new-york-pavilion-exhibits-001
+  field: 创作过程/商品
+  source_id: ch29-latin-america-caribbean
+  source_span: L518
+  original_quote: 展馆内展出了各类巴西商品，包括各种热带硬木、纤维和矿石。
+  claim_scope: basic_fact
+  accessed_date: null
+- evidence_id: evd-new-york-pavilion-exhibits-002
+  field: 创作过程/缺口
+  source_id: ch29-latin-america-caribbean
+  source_span: L518
+  original_quote: 在当下的工业发展阶段，巴西没有什么能够展示的值得出口的制造业产品。
+  claim_scope: basic_fact
+  accessed_date: null
+- evidence_id: evd-new-york-pavilion-exhibits-003
+  field: 创作过程/策略
+  source_id: ch29-latin-america-caribbean
+  source_span: L518
+  original_quote: 取而代之的是，这次展览突出展示了原材料及其在工业应用中的潜力。
+  claim_scope: basic_fact
+  accessed_date: null
+- evidence_id: evd-new-york-pavilion-exhibits-004
+  field: 创作过程/咖啡
+  source_id: ch29-latin-america-caribbean
+  source_span: L518
+  original_quote: 重点展示的产品除了原材料之外，还有咖啡，这仍然是巴西的主要消费产品。
+  claim_scope: basic_fact
+  accessed_date: null

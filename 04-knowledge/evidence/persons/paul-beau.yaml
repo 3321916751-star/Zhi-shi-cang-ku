@@ -1,0 +1,53 @@
+# 证据表 · paul-beau
+# 生成：scripts/build_evidence.py（evidence_id / source_id / source_span / original_quote 不要手改）
+# 手填：field =「<字段组>/<项目>」，claim_scope = 五级之一
+# 空 field 或空 claim_scope 视为未登记，check_evidence.py 报 E。
+schema_version: 1
+kind: evidence-table
+ku_id: persons/paul-beau.md
+ku_type: person
+doc_id: ch31-commonwealth
+independence_group: book_ch31-commonwealth
+evidence:
+- evidence_id: evd-paul-beau-001
+  field: 创作过程/贡献
+  source_id: ch31-commonwealth
+  source_span: L57
+  original_quote: 除了家具学校的教授，还有一些独立的工匠也为魁北克手工业的发展做出了贡献。
+  claim_scope: basic_fact
+  accessed_date: null
+- evidence_id: evd-paul-beau-002
+  field: 创作过程/铁匠
+  source_id: ch31-commonwealth
+  source_span: L57
+  original_quote: 其中最突出的是一位名为保罗·博（Paul Beau, 1871—1949）的铁匠。
+  claim_scope: basic_fact
+  accessed_date: null
+- evidence_id: evd-paul-beau-003
+  field: 创作过程/反机器
+  source_id: ch31-commonwealth
+  source_span: L57
+  original_quote: 他反对依赖机器，推崇像欧洲工匠前人那样手工作业。
+  claim_scope: basic_fact
+  accessed_date: null
+- evidence_id: evd-paul-beau-004
+  field: 创作过程/金属
+  source_id: ch31-commonwealth
+  source_span: L57
+  original_quote: 博制作了各种各样的物件，并以擅长结合各种不同，色彩对比鲜明的金属而著称，例如黄铜和红铜的结合。
+  claim_scope: basic_fact
+  accessed_date: null
+- evidence_id: evd-paul-beau-005
+  field: 创作过程/装饰
+  source_id: ch31-commonwealth
+  source_span: L57
+  original_quote: 他钟情于装饰，无论是古典瓮上的希腊几何图案还是信箱上的飘落的树叶，他都喜欢。
+  claim_scope: basic_fact
+  accessed_date: null
+- evidence_id: evd-paul-beau-006
+  field: 创作过程/建筑
+  source_id: ch31-commonwealth
+  source_span: L57
+  original_quote: 同时，他也承办了许多建筑委员会的事务，如生产电动工具、壁炉配件、门把手和锻铁格栅，甚至偶尔还有风向标。
+  claim_scope: basic_fact
+  accessed_date: null

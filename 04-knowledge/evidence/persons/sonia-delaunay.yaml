@@ -1,0 +1,25 @@
+# 证据表 · sonia-delaunay
+# 生成：scripts/build_evidence.py（evidence_id / source_id / source_span / original_quote 不要手改）
+# 手填：field =「<字段组>/<项目>」，claim_scope = 五级之一
+# 空 field 或空 claim_scope 视为未登记，check_evidence.py 报 E。
+schema_version: 1
+kind: evidence-table
+ku_id: persons/sonia-delaunay.md
+ku_type: person
+doc_id: ch22-france
+independence_group: book_ch22-france
+evidence:
+- evidence_id: evd-sonia-delaunay-001
+  field: 基本信息/身份
+  source_id: ch22-france
+  source_span: L120
+  original_quote: 在时尚界，索妮娅·德劳内（Sonia Delaunay, 1885—1979）曾和她的丈夫罗伯特·德劳内（Robert Delaunay, 1885—1941）一起以被称为“奥弗斯主义”或“同存主义”的几何形式创作彩色抽象画，并将这些理念用于装饰艺术中，首先是在她和作家布莱斯·桑德拉尔（见第18章）一起制作的一本书上，接着是舞台装置、戏服、时装、纺织品以及室内设计。
+  claim_scope: basic_fact
+  accessed_date: null
+- evidence_id: evd-sonia-delaunay-002
+  field: 创作过程/应用
+  source_id: ch22-france
+  source_span: L120
+  original_quote: 1925年，她甚至在一辆汽车上用同样的色彩图案宣传她的服装设计（图22.07）。
+  claim_scope: basic_fact
+  accessed_date: null

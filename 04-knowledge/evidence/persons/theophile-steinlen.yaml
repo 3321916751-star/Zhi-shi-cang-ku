@@ -1,0 +1,32 @@
+# 证据表 · theophile-steinlen
+# 生成：scripts/build_evidence.py（evidence_id / source_id / source_span / original_quote 不要手改）
+# 手填：field =「<字段组>/<项目>」，claim_scope = 五级之一
+# 空 field 或空 claim_scope 视为未登记，check_evidence.py 报 E。
+schema_version: 1
+kind: evidence-table
+ku_id: persons/theophile-steinlen.md
+ku_type: person
+doc_id: ch11-exhibitions-europe
+independence_group: book_ch11-exhibitions-europe
+evidence:
+- evidence_id: evd-theophile-steinlen-001
+  field: 基本信息/身份
+  source_id: ch11-exhibitions-europe
+  source_span: L104
+  original_quote: 除了与新艺术运动关系紧密的阿方斯·穆查之外，那个时期的第三位重要海报艺术家是泰奥菲勒-亚历山大·斯泰因勒（Théophile-Alexandre Steinlen, 1859—1901年），年轻时候的他就从瑞士来到了巴黎。
+  claim_scope: basic_fact
+  accessed_date: null
+- evidence_id: evd-theophile-steinlen-002
+  field: 创作过程/主题选择
+  source_id: ch11-exhibitions-europe
+  source_span: L104
+  original_quote: 与其他人如谢雷特和劳特累克不一样，斯泰因勒在选择主题时有着社会原因。
+  claim_scope: source_claim
+  accessed_date: null
+- evidence_id: evd-theophile-steinlen-003
+  field: 创作过程/风格来源
+  source_id: ch11-exhibitions-europe
+  source_span: L104
+  original_quote: 受法国作家埃米尔·左拉（Emile Zola）的现实主义社会小说所启迪，他在为石版画印刷商查尔斯·沃尼（Charles Verneau）所画的海报上描绘了这样的角色，展现出了巴黎社会类型中从劳动者到富人的一个横截面。
+  claim_scope: source_claim
+  accessed_date: null

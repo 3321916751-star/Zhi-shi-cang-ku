@@ -1,0 +1,46 @@
+# 证据表 · working-mens-college
+# 生成：scripts/build_evidence.py（evidence_id / source_id / source_span / original_quote 不要手改）
+# 手填：field =「<字段组>/<项目>」，claim_scope = 五级之一
+# 空 field 或空 claim_scope 视为未登记，check_evidence.py 报 E。
+schema_version: 1
+kind: evidence-table
+ku_id: institutions/working-mens-college.md
+ku_type: institution
+doc_id: ch10-arts-crafts
+independence_group: book_ch10-arts-crafts
+evidence:
+- evidence_id: evd-working-mens-college-001
+  field: 基本信息/成立年
+  source_id: ch10-arts-crafts
+  source_span: L23
+  original_quote: 这个学院在那一年刚刚由“基督教社会主义运动”（Christian Socialist movement）中的杰出人物弗里德里克·丹尼森·莫里斯（F. D. Maurice, 1805—1872年）创立。
+  claim_scope: basic_fact
+  accessed_date: null
+- evidence_id: evd-working-mens-college-002
+  field: 创作过程/目的
+  source_id: ch10-arts-crafts
+  source_span: L23
+  original_quote: 工人学院的目的是为工人提供一种比他们在工厂所能接受到的更深层次的知识。
+  claim_scope: source_claim
+  accessed_date: null
+- evidence_id: evd-working-mens-college-003
+  field: 创作过程/课程
+  source_id: ch10-arts-crafts
+  source_span: L23
+  original_quote: 这需要通过包括制图、历史、科学和艺术方面的一系列课程来实现。
+  claim_scope: basic_fact
+  accessed_date: null
+- evidence_id: evd-working-mens-college-004
+  field: 创作过程/教师
+  source_id: ch10-arts-crafts
+  source_span: L23
+  original_quote: 拉 斯金说服了罗塞蒂和马多克斯·布朗到学院里授课，爱德华·伯恩·琼斯也加入了他们。
+  claim_scope: basic_fact
+  accessed_date: null
+- evidence_id: evd-working-mens-college-005
+  field: 评价与研究/延伸
+  source_id: ch10-arts-crafts
+  source_span: L23
+  original_quote: 学院的另一位行政人员阿瑟·赫吉特·马克穆多（Arthur Heygate Mackmurdo）数年之后成立了“世纪行会”（Century Guild），这是“艺术与手工艺运动”中一个杰出的工作室。
+  claim_scope: basic_fact
+  accessed_date: null

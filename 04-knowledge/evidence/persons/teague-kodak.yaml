@@ -1,0 +1,32 @@
+# 证据表 · teague-kodak
+# 生成：scripts/build_evidence.py（evidence_id / source_id / source_span / original_quote 不要手改）
+# 手填：field =「<字段组>/<项目>」，claim_scope = 五级之一
+# 空 field 或空 claim_scope 视为未登记，check_evidence.py 报 E。
+schema_version: 1
+kind: evidence-table
+ku_id: persons/teague-kodak.md
+ku_type: person
+doc_id: ch28-united-states
+independence_group: book_ch28-united-states
+evidence:
+- evidence_id: evd-teague-kodak-001
+  field: 创作过程/改造
+  source_id: ch28-united-states
+  source_span: L359
+  original_quote: 柯达公司从大都会博物馆的理查德·巴赫那里得到了他的名字，提革帮助柯达将他们的照相机从朴素的黑盒子转变为时尚的商品。
+  claim_scope: basic_fact
+  accessed_date: null
+- evidence_id: evd-teague-kodak-002
+  field: 创作过程/形象
+  source_id: ch28-united-states
+  source_span: L359
+  original_quote: 此外，柯达公司还邀请提革重新设计标志、包装、展厅和展览。
+  claim_scope: basic_fact
+  accessed_date: null
+- evidence_id: evd-teague-kodak-003
+  field: 创作过程/形象
+  source_id: ch28-united-states
+  source_span: L359
+  original_quote: 他后来还为许多制造商工作过，包括暖气、散热器、办公机器以及其他一些机器，他的员工赋予这些产品整洁现代的造型。
+  claim_scope: basic_fact
+  accessed_date: null

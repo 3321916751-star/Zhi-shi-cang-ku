@@ -1,0 +1,32 @@
+# 证据表 · bill-mitchell-cadillac
+# 生成：scripts/build_evidence.py（evidence_id / source_id / source_span / original_quote 不要手改）
+# 手填：field =「<字段组>/<项目>」，claim_scope = 五级之一
+# 空 field 或空 claim_scope 视为未登记，check_evidence.py 报 E。
+schema_version: 1
+kind: evidence-table
+ku_id: persons/bill-mitchell-cadillac.md
+ku_type: person
+doc_id: ch28-united-states
+independence_group: book_ch28-united-states
+evidence:
+- evidence_id: evd-bill-mitchell-cadillac-001
+  field: 创作过程/入行
+  source_id: ch28-united-states
+  source_span: L520
+  original_quote: 在1935年年末通用公司雇用他之前是一位广告插画家。
+  claim_scope: basic_fact
+  accessed_date: null
+- evidence_id: evd-bill-mitchell-cadillac-002
+  field: 创作过程/作品
+  source_id: ch28-united-states
+  source_span: L520
+  original_quote: 仅仅一年后，厄尔任命他担任“凯迪拉克”工作室的领导，在那里最初他负责“凯迪拉克60特别款”轿车，这款车优雅的造型、迷人的曲线格栅、平顶、无踏板以及车窗周边的细镀铬外框，影响了整个汽车工业。
+  claim_scope: basic_fact
+  accessed_date: null
+- evidence_id: evd-bill-mitchell-cadillac-003
+  field: 创作过程/影响
+  source_id: ch28-united-states
+  source_span: L520
+  original_quote: 米切尔一生为通用公司工作，1959年厄尔退休后他接替担任设计总监。
+  claim_scope: basic_fact
+  accessed_date: null

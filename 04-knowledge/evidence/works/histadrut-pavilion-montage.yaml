@@ -1,0 +1,46 @@
+# 证据表 · histadrut-pavilion-montage
+# 生成：scripts/build_evidence.py（evidence_id / source_id / source_span / original_quote 不要手改）
+# 手填：field =「<字段组>/<项目>」，claim_scope = 五级之一
+# 空 field 或空 claim_scope 视为未登记，check_evidence.py 报 E。
+schema_version: 1
+kind: evidence-table
+ku_id: works/histadrut-pavilion-montage.md
+ku_type: work
+doc_id: ch32-middle-east
+independence_group: book_ch32-middle-east
+evidence:
+- evidence_id: evd-histadrut-pavilion-montage-001
+  field: 创作过程/景观
+  source_id: ch32-middle-east
+  source_span: L534
+  original_quote: 雅各·尼特辛（Yaakov Nitzan, 1900—2000）是景观设计的先驱，积极参与当地的园林景观文化发展，为露天展会进行了景观设计。
+  claim_scope: basic_fact
+  accessed_date: null
+- evidence_id: evd-histadrut-pavilion-montage-002
+  field: 创作过程/陈列
+  source_id: ch32-middle-east
+  source_span: L534
+  original_quote: 展馆的内部陈列也明显透露着现代的设计，特别是巴勒斯坦工业展馆，容纳了来自犹太人的200家工业企业的展示、国家学院展馆（the National Institutes Pavilion）以及以色列总工会（Histadrut）展馆。
+  claim_scope: basic_fact
+  accessed_date: null
+- evidence_id: evd-histadrut-pavilion-montage-003
+  field: 创作过程/包豪斯
+  source_id: ch32-middle-east
+  source_span: L534
+  original_quote: 摩西·拉维夫（Moshe Raviv）在来巴黎学习摄影之前，与克利（Klee）、康定斯基（Kandinsky）和阿尔博斯（Albers）一起在德绍的包豪斯（Dessau Bauhaus）学习。
+  claim_scope: basic_fact
+  accessed_date: null
+- evidence_id: evd-histadrut-pavilion-montage-004
+  field: 创作过程/Moi-Ver
+  source_id: ch32-middle-east
+  source_span: L534
+  original_quote: 在巴黎时他被称为Moi-Ver，因20世纪30年代早期的几本摄影集非常出色而崭露头角，影集采用一张单独的照片横跨两页的排版方式精致地呈现出蒙太奇效果。
+  claim_scope: basic_fact
+  accessed_date: null
+- evidence_id: evd-histadrut-pavilion-montage-005
+  field: 创作过程/蒙太奇
+  source_id: ch32-middle-east
+  source_span: L534
+  original_quote: 摩西·拉维夫的蒙太奇照片也为这次展会的目录册和广告增光添彩。
+  claim_scope: basic_fact
+  accessed_date: null

@@ -1,0 +1,32 @@
+# 证据表 · mucha-stamps-banknotes
+# 生成：scripts/build_evidence.py（evidence_id / source_id / source_span / original_quote 不要手改）
+# 手填：field =「<字段组>/<项目>」，claim_scope = 五级之一
+# 空 field 或空 claim_scope 视为未登记，check_evidence.py 报 E。
+schema_version: 1
+kind: evidence-table
+ku_id: works/mucha-stamps-banknotes.md
+ku_type: work
+doc_id: ch25-central-eastern-europe
+independence_group: book_ch25-central-eastern-europe
+evidence:
+- evidence_id: evd-mucha-stamps-banknotes-001
+  field: 基本信息/设计者
+  source_id: ch25-central-eastern-europe
+  source_span: L181
+  original_quote: 慕夏设计的第一个邮票系列以布拉格城堡（The Prague Castle）为主要元素，布拉格城堡既是捷克国家身份最突出的象征，也体现了强烈的传统色彩。
+  claim_scope: basic_fact
+  accessed_date: null
+- evidence_id: evd-mucha-stamps-banknotes-002
+  field: 创作过程/钞票
+  source_id: ch25-central-eastern-europe
+  source_span: L181
+  original_quote: 慕夏大量使用新艺术运动中的装饰和字体，同时还运用包括狮子、鹰、鸽子在内的具有捷克国家色彩的符号。
+  claim_scope: basic_fact
+  accessed_date: null
+- evidence_id: evd-mucha-stamps-banknotes-003
+  field: 创作过程/国徽
+  source_id: ch25-central-eastern-europe
+  source_span: L181
+  original_quote: 除了邮票和纸币，慕夏还设计 了其他国家标志，例如国徽的初始版本，他甚至还为警察制服的设计提出建议。
+  claim_scope: basic_fact
+  accessed_date: null

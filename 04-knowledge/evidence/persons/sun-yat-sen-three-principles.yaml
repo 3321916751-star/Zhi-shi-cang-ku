@@ -1,0 +1,25 @@
+# 证据表 · sun-yat-sen-three-principles
+# 生成：scripts/build_evidence.py（evidence_id / source_id / source_span / original_quote 不要手改）
+# 手填：field =「<字段组>/<项目>」，claim_scope = 五级之一
+# 空 field 或空 claim_scope 视为未登记，check_evidence.py 报 E。
+schema_version: 1
+kind: evidence-table
+ku_id: persons/sun-yat-sen-three-principles.md
+ku_type: person
+doc_id: ch35-asia-china-siam
+independence_group: book_ch35-asia-china-siam
+evidence:
+- evidence_id: evd-sun-yat-sen-three-principles-001
+  field: 创作过程/合作
+  source_id: ch35-asia-china-siam
+  source_span: L19
+  original_quote: 由于未能成功地获得西方国家的支持，孙中山在国民党与共产党间建立了合作关系，并在接受了俄国的支持后按照苏维埃阵线重组了自己的政党。
+  claim_scope: basic_fact
+  accessed_date: null
+- evidence_id: evd-sun-yat-sen-three-principles-002
+  field: 创作过程/三民主义
+  source_id: ch35-asia-china-siam
+  source_span: L19
+  original_quote: 1924年的第一次政党会议中，国民党接受了孙中山的三民主义：民族、民权、民生。
+  claim_scope: basic_fact
+  accessed_date: null

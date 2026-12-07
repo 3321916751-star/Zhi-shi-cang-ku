@@ -1,0 +1,39 @@
+# 证据表 · sussex-chair
+# 生成：scripts/build_evidence.py（evidence_id / source_id / source_span / original_quote 不要手改）
+# 手填：field =「<字段组>/<项目>」，claim_scope = 五级之一
+# 空 field 或空 claim_scope 视为未登记，check_evidence.py 报 E。
+schema_version: 1
+kind: evidence-table
+ku_id: works/sussex-chair.md
+ku_type: work
+doc_id: ch10-arts-crafts
+independence_group: book_ch10-arts-crafts
+evidence:
+- evidence_id: evd-sussex-chair-001
+  field: 创作过程/发展
+  source_id: ch10-arts-crafts
+  source_span: L102
+  original_quote: 从据说由但丁·迦百利·罗塞蒂（Dante Gabriel Rosetti, 1828—1882年）构思的木制藤编扶手椅开始，商行在这个原型基础上发展出一系列产品。
+  claim_scope: source_claim
+  accessed_date: null
+- evidence_id: evd-sussex-chair-002
+  field: 基本信息/原型
+  source_id: ch10-arts-crafts
+  source_span: L104
+  original_quote: “萨塞克斯椅”的名字源于它所仿制的是在萨塞克斯（Sussex）发现的一把乡村椅子，但它的设计其实是基于摄政风格原型。
+  claim_scope: basic_fact
+  accessed_date: null
+- evidence_id: evd-sussex-chair-003
+  field: 创作过程/部件
+  source_id: ch10-arts-crafts
+  source_span: L104
+  original_quote: 其中的改变是由于共用了一些通用部件如轴、水平架和腿。
+  claim_scope: basic_fact
+  accessed_date: null
+- evidence_id: evd-sussex-chair-004
+  field: 评价与研究/价格
+  source_id: ch10-arts-crafts
+  source_span: L104
+  original_quote: 这些椅子大概是商会所生产家具中最便宜的品类了，但莫里斯依然不能使椅子便宜到让工人阶级消费者用得起。
+  claim_scope: interpretive_claim
+  accessed_date: null

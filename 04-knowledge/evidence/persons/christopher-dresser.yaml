@@ -1,0 +1,53 @@
+# 证据表 · christopher-dresser
+# 生成：scripts/build_evidence.py（evidence_id / source_id / source_span / original_quote 不要手改）
+# 手填：field =「<字段组>/<项目>」，claim_scope = 五级之一
+# 空 field 或空 claim_scope 视为未登记，check_evidence.py 报 E。
+schema_version: 1
+kind: evidence-table
+ku_id: persons/christopher-dresser.md
+ku_type: person
+doc_id: ch09-exhibitions-britain
+independence_group: book_ch09-exhibitions-britain
+evidence:
+- evidence_id: evd-christopher-dresser-001
+  field: 评价与研究/定位
+  source_id: ch09-exhibitions-britain
+  source_span: L123
+  original_quote: 这是一位非同寻常的学生，他把出众的绘画技艺与深厚的植物学结合在一起，而企业家精神让他成为英国19世纪晚期最重要的一名“艺术产品”设计师。
+  claim_scope: interpretive_claim
+  accessed_date: null
+- evidence_id: evd-christopher-dresser-002
+  field: 创作过程/教育
+  source_id: ch09-exhibitions-britain
+  source_span: L125
+  original_quote: 经过两年的学习，他获得一份奖学金并开始进行植物学图谱的绘制工作。
+  claim_scope: basic_fact
+  accessed_date: null
+- evidence_id: evd-christopher-dresser-003
+  field: 创作过程/学术
+  source_id: ch09-exhibitions-britain
+  source_span: L125
+  original_quote: 虽然他不是接受过专业植物学教育的植物学家，但其学识仍然得到几家大学的认可，而且获得德国耶拿（Jena）大学颁发的荣誉博士学位。
+  claim_scope: basic_fact
+  accessed_date: null
+- evidence_id: evd-christopher-dresser-004
+  field: 创作过程/实践
+  source_id: ch09-exhibitions-britain
+  source_span: L125
+  original_quote: 德雷瑟有时被称为是“艺术界的植物学家”（art-botanist），他在设计学校教授植物学图绘课程，为艺术学生出版了两本植物学图书，还为欧文·琼斯的《装饰法则》绘制了一份植物和花卉图谱。
+  claim_scope: basic_fact
+  accessed_date: null
+- evidence_id: evd-christopher-dresser-005
+  field: 创作过程/实践
+  source_id: ch09-exhibitions-britain
+  source_span: L127
+  original_quote: 德雷瑟在植物学领域的知识和对自然的兴趣为其艺术设计生涯打下了坚实的基础，并最终通过陶器、铁艺以及表现力极强的玻璃花瓶和电镀茶具的设计体现出来。
+  claim_scope: source_claim
+  accessed_date: null
+- evidence_id: evd-christopher-dresser-006
+  field: 评价与研究/定位
+  source_id: ch09-exhibitions-britain
+  source_span: L139
+  original_quote: 需要强调的是，德雷瑟反对各种风格杂糅混合的设计，常被誉为现代风格的鼻祖。
+  claim_scope: interpretive_claim
+  accessed_date: null

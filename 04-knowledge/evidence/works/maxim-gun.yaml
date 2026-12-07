@@ -1,0 +1,46 @@
+# 证据表 · maxim-gun
+# 生成：scripts/build_evidence.py（evidence_id / source_id / source_span / original_quote 不要手改）
+# 手填：field =「<字段组>/<项目>」，claim_scope = 五级之一
+# 空 field 或空 claim_scope 视为未登记，check_evidence.py 报 E。
+schema_version: 1
+kind: evidence-table
+ku_id: works/maxim-gun.md
+ku_type: work
+doc_id: ch16-asia-africa-preindustrial
+independence_group: book_ch16-asia-africa-preindustrial
+evidence:
+- evidence_id: evd-maxim-gun-001
+  field: 题名/中文名
+  source_id: ch16-asia-africa-preindustrial
+  source_span: L191
+  original_quote: 然而在1885年美国发明家海勒姆·马克沁（Hiram Maxim, 1840—1916年）向英国军队示范了其发明的自动便携式机枪后，这支枪的销售量下滑了（图16.09）。
+  claim_scope: basic_fact
+  accessed_date: null
+- evidence_id: evd-maxim-gun-002
+  field: 创作过程/原理
+  source_id: ch16-asia-africa-preindustrial
+  source_span: L191
+  original_quote: 马克沁机枪依靠每一发子弹的反冲力来弹出弹壳并填充下一发子弹。
+  claim_scope: basic_fact
+  accessed_date: null
+- evidence_id: evd-maxim-gun-003
+  field: 创作过程/性能
+  source_id: ch16-asia-africa-preindustrial
+  source_span: L191
+  original_quote: 它可以每分钟发射500发子弹，相当于100支来复枪的火力。
+  claim_scope: basic_fact
+  accessed_date: null
+- evidence_id: evd-maxim-gun-004
+  field: 评价与研究/定位
+  source_id: ch16-asia-africa-preindustrial
+  source_span: L191
+  original_quote: 不仅英国的军队使用马克沁机枪，其他欧洲国家的军队也使用该武器。
+  claim_scope: basic_fact
+  accessed_date: null
+- evidence_id: evd-maxim-gun-005
+  field: 创作过程/实战
+  source_id: ch16-asia-africa-preindustrial
+  source_span: L193
+  original_quote: 马克沁机枪在1898年英国军队占领苏丹的战役中扮演了重要的角色，当时，英军只有44门大炮和20支马克沁机枪，却打败了人数远远多于他们、拥有50,000人的托钵僧军，几千名托钵僧士兵在这场战争中丧生。
+  claim_scope: basic_fact
+  accessed_date: null

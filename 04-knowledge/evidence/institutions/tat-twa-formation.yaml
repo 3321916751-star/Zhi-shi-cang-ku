@@ -1,0 +1,39 @@
+# 证据表 · tat-twa-formation
+# 生成：scripts/build_evidence.py（evidence_id / source_id / source_span / original_quote 不要手改）
+# 手填：field =「<字段组>/<项目>」，claim_scope = 五级之一
+# 空 field 或空 claim_scope 视为未登记，check_evidence.py 报 E。
+schema_version: 1
+kind: evidence-table
+ku_id: institutions/tat-twa-formation.md
+ku_type: institution
+doc_id: ch28-united-states
+independence_group: book_ch28-united-states
+evidence:
+- evidence_id: evd-tat-twa-formation-001
+  field: 创作过程/TAT
+  source_id: ch28-united-states
+  source_span: L652
+  original_quote: 包含宾夕法尼亚铁路在内的大财团洲际空运公司（TAT），组织了第一条美国东西海岸航线。
+  claim_scope: basic_fact
+  accessed_date: null
+- evidence_id: evd-tat-twa-formation-002
+  field: 创作过程/TAT
+  source_id: ch28-united-states
+  source_span: L652
+  original_quote: 1929年，TAT推出了一条航空和铁路联合路线，让乘客从火车到飞机转换几次，但这条线路被证明并不成功，并且这个财团不到一年后解散。
+  claim_scope: basic_fact
+  accessed_date: null
+- evidence_id: evd-tat-twa-formation-003
+  field: 创作过程/TWA
+  source_id: ch28-united-states
+  source_span: L654
+  original_quote: TAT合并了“西部航空快运”，组建了“洲际和西部航空”（T&WA），简称TWA。
+  claim_scope: basic_fact
+  accessed_date: null
+- evidence_id: evd-tat-twa-formation-004
+  field: 创作过程/转向
+  source_id: ch28-united-states
+  source_span: L654
+  original_quote: TWA转向其他制造商，包括以前只为军队设计飞机的道格拉斯飞机公司。
+  claim_scope: basic_fact
+  accessed_date: null

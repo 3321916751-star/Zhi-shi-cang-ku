@@ -1,0 +1,39 @@
+# 证据表 · canadian-cantilever-chair
+# 生成：scripts/build_evidence.py（evidence_id / source_id / source_span / original_quote 不要手改）
+# 手填：field =「<字段组>/<项目>」，claim_scope = 五级之一
+# 空 field 或空 claim_scope 视为未登记，check_evidence.py 报 E。
+schema_version: 1
+kind: evidence-table
+ku_id: works/canadian-cantilever-chair.md
+ku_type: work
+doc_id: ch31-commonwealth
+independence_group: book_ch31-commonwealth
+evidence:
+- evidence_id: evd-canadian-cantilever-chair-001
+  field: 创作过程/倾向
+  source_id: ch31-commonwealth
+  source_span: L27
+  original_quote: 怀特还指出，加拿大家具倾向于以国外流行或是国外设计师所设计的产品为基础来制造家具。
+  claim_scope: basic_fact
+  accessed_date: null
+- evidence_id: evd-canadian-cantilever-chair-002
+  field: 创作过程/生产
+  source_id: ch31-commonwealth
+  source_span: L27
+  original_quote: 第一把加拿大悬臂椅是由标准管公司（The Standard Tube Company）——一家医院设备制造商生产的。
+  claim_scope: basic_fact
+  accessed_date: null
+- evidence_id: evd-canadian-cantilever-chair-003
+  field: 创作过程/原型
+  source_id: ch31-commonwealth
+  source_span: L27
+  original_quote: 这把椅子是以密斯·凡·德·罗（Mies van der Rohe）1927年设计的MR20管状钢扶手椅为原型的便宜版本。
+  claim_scope: basic_fact
+  accessed_date: null
+- evidence_id: evd-canadian-cantilever-chair-004
+  field: 创作过程/差异
+  source_id: ch31-commonwealth
+  source_span: L27
+  original_quote: 二者的区别在于加拿大的悬臂椅使用带图案的织物取代了原本由帆布或皮革制成的椅垫和靠背。
+  claim_scope: basic_fact
+  accessed_date: null

@@ -1,0 +1,39 @@
+# 证据表 · goudy-lanston-types
+# 生成：scripts/build_evidence.py（evidence_id / source_id / source_span / original_quote 不要手改）
+# 手填：field =「<字段组>/<项目>」，claim_scope = 五级之一
+# 空 field 或空 claim_scope 视为未登记，check_evidence.py 报 E。
+schema_version: 1
+kind: evidence-table
+ku_id: persons/goudy-lanston-types.md
+ku_type: person
+doc_id: ch28-united-states
+independence_group: book_ch28-united-states
+evidence:
+- evidence_id: evd-goudy-lanston-types-001
+  field: 创作过程/任职
+  source_id: ch28-united-states
+  source_span: L1043
+  original_quote: 1920年，兰斯顿公司咨询了美国最多产的字体设计师弗里德里克·高迪（Frederic Goudy），是否可以为机器印刷的开发字体，并且很快聘请他担任美术总监，高迪一直担任这个职位直到1939年。
+  claim_scope: basic_fact
+  accessed_date: null
+- evidence_id: evd-goudy-lanston-types-002
+  field: 基本信息/身份
+  source_id: ch28-united-states
+  source_span: L1043
+  original_quote: 高迪加入兰斯顿的时候，既是印刷设计的学者也是字体设计师。
+  claim_scope: basic_fact
+  accessed_date: null
+- evidence_id: evd-goudy-lanston-types-003
+  field: 创作过程/出版社
+  source_id: ch28-united-states
+  source_span: L1043
+  original_quote: 他还管理着他和妻子伯莎1903年创立的乡村出版社（Village Press）（见第13章）。
+  claim_scope: basic_fact
+  accessed_date: null
+- evidence_id: evd-goudy-lanston-types-004
+  field: 创作过程/字体
+  source_id: ch28-united-states
+  source_span: L1043
+  original_quote: 高迪最成功的字体却是基于对印刷设计历史的深厚知识，其中包括“迪普登”体（Deepdene，1927），这是一种精致的带有适度埃及特点的旧风格字体；还有1915年设计的“高迪”旧风格体（Goudy Old Style），后来被用于机器生产。
+  claim_scope: basic_fact
+  accessed_date: null

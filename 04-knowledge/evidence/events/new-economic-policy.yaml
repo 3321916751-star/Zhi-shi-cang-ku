@@ -1,0 +1,32 @@
+# 证据表 · new-economic-policy
+# 生成：scripts/build_evidence.py（evidence_id / source_id / source_span / original_quote 不要手改）
+# 手填：field =「<字段组>/<项目>」，claim_scope = 五级之一
+# 空 field 或空 claim_scope 视为未登记，check_evidence.py 报 E。
+schema_version: 1
+kind: evidence-table
+ku_id: events/new-economic-policy.md
+ku_type: event
+doc_id: ch20-soviet-union
+independence_group: book_ch20-soviet-union
+evidence:
+- evidence_id: evd-new-economic-policy-001
+  field: 基本信息/时间
+  source_id: ch20-soviet-union
+  source_span: L167
+  original_quote: 为了促进经济复苏，列宁实行了新经济政策（New Economic Policy，简称NEP），为了使经济再次流动，它允许资本主义的小幅度回归。
+  claim_scope: basic_fact
+  accessed_date: null
+- evidence_id: evd-new-economic-policy-002
+  field: 创作过程/内容
+  source_id: ch20-soviet-union
+  source_span: L167
+  original_quote: 该政策在农业领域的成效最为显著，因为农民可以耕种自己的土地并取得收入。
+  claim_scope: basic_fact
+  accessed_date: null
+- evidence_id: evd-new-economic-policy-003
+  field: 创作过程/影响
+  source_id: ch20-soviet-union
+  source_span: L173
+  original_quote: 由于苏联必须补充那些在沙俄时期曾大量进口但现在却无法再获得的货物，因此新经济政策 时期是工业实践的探索时期，在一定程度上也具有开放性。
+  claim_scope: basic_fact
+  accessed_date: null

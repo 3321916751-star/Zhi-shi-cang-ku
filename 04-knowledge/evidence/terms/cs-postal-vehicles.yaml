@@ -1,0 +1,25 @@
+# 证据表 · cs-postal-vehicles
+# 生成：scripts/build_evidence.py（evidence_id / source_id / source_span / original_quote 不要手改）
+# 手填：field =「<字段组>/<项目>」，claim_scope = 五级之一
+# 空 field 或空 claim_scope 视为未登记，check_evidence.py 报 E。
+schema_version: 1
+kind: evidence-table
+ku_id: terms/cs-postal-vehicles.md
+ku_type: term
+doc_id: ch25-central-eastern-europe
+independence_group: book_ch25-central-eastern-europe
+evidence:
+- evidence_id: evd-cs-postal-vehicles-001
+  field: 基本信息/性质
+  source_id: ch25-central-eastern-europe
+  source_span: L608
+  original_quote: 1908年左右，两家工厂开始为匈牙利邮政局生产小型货车，这两家工厂都使用的是由机械师和发明家约翰·克森卡（János Csonka, 1852—1939）设计的发动机，克森卡被认为在1902年设计了匈牙利第一辆汽车。
+  claim_scope: basic_fact
+  accessed_date: null
+- evidence_id: evd-cs-postal-vehicles-002
+  field: 创作过程/创新
+  source_id: ch25-central-eastern-europe
+  source_span: L608
+  original_quote: 箱式货车在设计上与当时的旅游观光车没有什么不同，但是使用车辆后部用来储存的想法是新颖的，并且匈牙利是欧洲最早把邮递机动化的国家之一。
+  claim_scope: basic_fact
+  accessed_date: null

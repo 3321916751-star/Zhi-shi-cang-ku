@@ -1,0 +1,32 @@
+# 证据表 · lesser-arts-lecture
+# 生成：scripts/build_evidence.py（evidence_id / source_id / source_span / original_quote 不要手改）
+# 手填：field =「<字段组>/<项目>」，claim_scope = 五级之一
+# 空 field 或空 claim_scope 视为未登记，check_evidence.py 报 E。
+schema_version: 1
+kind: evidence-table
+ku_id: publications/lesser-arts-lecture.md
+ku_type: publication
+doc_id: ch10-arts-crafts
+independence_group: book_ch10-arts-crafts
+evidence:
+- evidence_id: evd-lesser-arts-lecture-001
+  field: 创作过程/主张
+  source_id: ch10-arts-crafts
+  source_span: L116
+  original_quote: 在他的企业里，莫里斯成功打破了他1877年在题为“次要艺术”（The Lesser Arts）的演讲中所声称的美术与装饰艺术之间的等级。
+  claim_scope: basic_fact
+  accessed_date: null
+- evidence_id: evd-lesser-arts-lecture-002
+  field: 创作过程/批评
+  source_id: ch10-arts-crafts
+  source_span: L116
+  original_quote: 在该演讲中，他尖锐批评了亨利·科尔的设计学校给学生们所教授的机械方法。
+  claim_scope: source_claim
+  accessed_date: null
+- evidence_id: evd-lesser-arts-lecture-003
+  field: 评价与研究/立场
+  source_id: ch10-arts-crafts
+  source_span: L116
+  original_quote: 莫里斯认为，他反对的是对观察和经验无可取代这一规则的灌输。
+  claim_scope: source_claim
+  accessed_date: null

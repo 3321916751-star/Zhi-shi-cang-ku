@@ -1,0 +1,39 @@
+# 证据表 · danquah-self-help
+# 生成：scripts/build_evidence.py（evidence_id / source_id / source_span / original_quote 不要手改）
+# 手填：field =「<字段组>/<项目>」，claim_scope = 五级之一
+# 空 field 或空 claim_scope 视为未登记，check_evidence.py 报 E。
+schema_version: 1
+kind: evidence-table
+ku_id: persons/danquah-self-help.md
+ku_type: person
+doc_id: ch33-africa
+independence_group: book_ch33-africa
+evidence:
+- evidence_id: evd-danquah-self-help-001
+  field: 创作过程/身份
+  source_id: ch33-africa
+  source_span: L151
+  original_quote: 其他呼吁经济解放的非洲领导人包括J.B.丹卡（J.B.Danquah,1895—1965）。
+  claim_scope: basic_fact
+  accessed_date: null
+- evidence_id: evd-danquah-self-help-002
+  field: 创作过程/著作
+  source_id: ch33-africa
+  source_span: L151
+  original_quote: 丹卡是黄金海岸的一位律师和报纸编辑，1943年出版了名为《自助和扩张》（Self-Help and Expansion）的小册子，其中他强烈地主张黄金海岸的非洲人必须制造和购买自己的商品。
+  claim_scope: basic_fact
+  accessed_date: null
+- evidence_id: evd-danquah-self-help-003
+  field: 创作过程/工业化
+  source_id: ch33-africa
+  source_span: L151
+  original_quote: 丹卡声称“我们必须使我们的国家工业化”，他同时主张掌握外国产品的进口和销售。
+  claim_scope: basic_fact
+  accessed_date: null
+- evidence_id: evd-danquah-self-help-004
+  field: 创作过程/合作社
+  source_id: ch33-africa
+  source_span: L151
+  original_quote: 丹卡呼吁建立生产者和消费者合作社，以保持在国外商业活动的利润。
+  claim_scope: basic_fact
+  accessed_date: null

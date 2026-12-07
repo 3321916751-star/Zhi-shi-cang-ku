@@ -1,0 +1,32 @@
+# 证据表 · francis-bacon-instauration
+# 生成：scripts/build_evidence.py（evidence_id / source_id / source_span / original_quote 不要手改）
+# 手填：field =「<字段组>/<项目>」，claim_scope = 五级之一
+# 空 field 或空 claim_scope 视为未登记，check_evidence.py 报 E。
+schema_version: 1
+kind: evidence-table
+ku_id: publications/francis-bacon-instauration.md
+ku_type: publication
+doc_id: ch06-renaissance-ottoman
+independence_group: book_ch06-renaissance-ottoman
+evidence:
+- evidence_id: evd-francis-bacon-instauration-001
+  field: 基本信息/年代
+  source_id: ch06-renaissance-ottoman
+  source_span: L24
+  original_quote: 培根1620年著有短篇文章《伟大的复兴》（The Great Instauration），意为恢复人间乐园的愿景。
+  claim_scope: basic_fact
+  accessed_date: null
+- evidence_id: evd-francis-bacon-instauration-002
+  field: 内容/两种情形
+  source_id: ch06-renaissance-ottoman
+  source_span: L24
+  original_quote: 他在引言中区分了两种情况，一种是将科学理论应用到实践中却失效，一种是机械艺术“不断地得到发展，并变得愈加完善”。
+  claim_scope: source_claim
+  accessed_date: null
+- evidence_id: evd-francis-bacon-instauration-003
+  field: 评价与研究/机械观
+  source_id: ch06-renaissance-ottoman
+  source_span: L24
+  original_quote: 尽管机械刚开始的时候可能显得笨拙而粗糙，“但是它们有潜力达到最终的完美”。
+  claim_scope: source_claim
+  accessed_date: null

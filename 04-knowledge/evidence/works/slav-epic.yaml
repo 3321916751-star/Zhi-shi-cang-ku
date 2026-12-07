@@ -1,0 +1,25 @@
+# 证据表 · slav-epic
+# 生成：scripts/build_evidence.py（evidence_id / source_id / source_span / original_quote 不要手改）
+# 手填：field =「<字段组>/<项目>」，claim_scope = 五级之一
+# 空 field 或空 claim_scope 视为未登记，check_evidence.py 报 E。
+schema_version: 1
+kind: evidence-table
+ku_id: works/slav-epic.md
+ku_type: work
+doc_id: ch25-central-eastern-europe
+independence_group: book_ch25-central-eastern-europe
+evidence:
+- evidence_id: evd-slav-epic-001
+  field: 基本信息/性质
+  source_id: ch25-central-eastern-europe
+  source_span: L183
+  original_quote: 他归国后主要的作品是一套由20幅大型油画构成的，被称为斯拉夫史诗（Slav Epic）的组画。
+  claim_scope: basic_fact
+  accessed_date: null
+- evidence_id: evd-slav-epic-002
+  field: 创作过程/反响
+  source_id: ch25-central-eastern-europe
+  source_span: L183
+  original_quote: 自1928年推出后，这套组画收到了大众不同的回应，特别是相比于一套将他们带回国家战争历史的组画，许多人在这个时候对现代主义风格中的国际性更感兴趣。
+  claim_scope: basic_fact
+  accessed_date: null

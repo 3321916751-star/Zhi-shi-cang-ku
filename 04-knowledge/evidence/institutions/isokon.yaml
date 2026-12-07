@@ -1,0 +1,32 @@
+# 证据表 · isokon
+# 生成：scripts/build_evidence.py（evidence_id / source_id / source_span / original_quote 不要手改）
+# 手填：field =「<字段组>/<项目>」，claim_scope = 五级之一
+# 空 field 或空 claim_scope 视为未登记，check_evidence.py 报 E。
+schema_version: 1
+kind: evidence-table
+ku_id: institutions/isokon.md
+ku_type: institution
+doc_id: ch23-britain
+independence_group: book_ch23-britain
+evidence:
+- evidence_id: evd-isokon-001
+  field: 基本信息/成立
+  source_id: ch23-britain
+  source_span: L118
+  original_quote: 1933年，普里查德和威尔斯·科茨成立了一个建筑公司，很快这个公司改名为“Isokon股份有限公司”，公司的目标是设计标准化房间的原型，这一雄心壮志很快被纳入公司的第一个大项目朗街公寓（Lawn Road Flats）中，这个项目是由钢筋混凝土建成的四层标准化公寓。
+  claim_scope: basic_fact
+  accessed_date: null
+- evidence_id: evd-isokon-002
+  field: 创作过程/转向
+  source_id: ch23-britain
+  source_span: L122
+  original_quote: 这时，格罗皮乌斯成为“Isokon”
+  claim_scope: basic_fact
+  accessed_date: null
+- evidence_id: evd-isokon-003
+  field: 创作过程/人员
+  source_id: ch23-britain
+  source_span: L124
+  original_quote: 在设计方面的实际控制者，他推荐布鲁尔为首席设计师。
+  claim_scope: basic_fact
+  accessed_date: null

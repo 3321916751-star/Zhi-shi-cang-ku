@@ -1,0 +1,39 @@
+# 证据表 · arte-journal
+# 生成：scripts/build_evidence.py（evidence_id / source_id / source_span / original_quote 不要手改）
+# 手填：field =「<字段组>/<项目>」，claim_scope = 五级之一
+# 空 field 或空 claim_scope 视为未登记，check_evidence.py 报 E。
+schema_version: 1
+kind: evidence-table
+ku_id: publications/arte-journal.md
+ku_type: publication
+doc_id: ch24-western-southern-europe
+independence_group: book_ch24-western-southern-europe
+evidence:
+- evidence_id: evd-arte-journal-001
+  field: 基本信息/出版
+  source_id: ch24-western-southern-europe
+  source_span: L768
+  original_quote: 《艺术》（Arte）这本杂志以排版知名，这是一本在1934年至1935年由安瑞科·克罗斯-比达尔（Enric Crous-Vidal, 1908—1987）在莱里达（Lleida）创立和编辑的前卫出版物。
+  claim_scope: basic_fact
+  accessed_date: null
+- evidence_id: evd-arte-journal-002
+  field: 创作过程/内容
+  source_id: ch24-western-southern-europe
+  source_span: L768
+  original_quote: 他是一个很好的“书法家”，并在他的杂志上发表了关于广告、设计和排版的视觉方面的各种文章。
+  claim_scope: basic_fact
+  accessed_date: null
+- evidence_id: evd-arte-journal-003
+  field: 创作过程/流亡
+  source_id: ch24-western-southern-europe
+  source_span: L768
+  original_quote: 1939年，弗朗西斯科·弗兰科上台，安瑞科移民到法国。
+  claim_scope: basic_fact
+  accessed_date: null
+- evidence_id: evd-arte-journal-004
+  field: 创作过程/运动
+  source_id: ch24-western-southern-europe
+  source_span: L768
+  original_quote: 后来，他成为一个成功的字体设计师，并成为“拉丁图形”（grafica latina）运动的强大推动者。
+  claim_scope: basic_fact
+  accessed_date: null

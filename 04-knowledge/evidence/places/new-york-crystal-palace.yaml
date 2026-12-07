@@ -1,0 +1,46 @@
+# 证据表 · new-york-crystal-palace
+# 生成：scripts/build_evidence.py（evidence_id / source_id / source_span / original_quote 不要手改）
+# 手填：field =「<字段组>/<项目>」，claim_scope = 五级之一
+# 空 field 或空 claim_scope 视为未登记，check_evidence.py 报 E。
+schema_version: 1
+kind: evidence-table
+ku_id: places/new-york-crystal-palace.md
+ku_type: place
+doc_id: ch13-united-states
+independence_group: book_ch13-united-states
+evidence:
+- evidence_id: evd-new-york-crystal-palace-001
+  field: 题名/中文名
+  source_id: ch13-united-states
+  source_span: L52
+  original_quote: 追随伦敦水晶宫博览会的脚步，美国急匆匆地在纽约建起了自己的样板。
+  claim_scope: basic_fact
+  accessed_date: null
+- evidence_id: evd-new-york-crystal-palace-002
+  field: 创作过程/英国观察员
+  source_id: ch13-united-states
+  source_span: L52
+  original_quote: 这个展览引起英国政府的注意，他们派了两位观察员，前来评估美国的技术和设计水准，其中一位是才华横溢的工程师约瑟夫·惠特沃斯（Joseph Whitworth）——英国一流的机床制造家；另一位是乔治·瓦利斯（George Wallis）——伯明翰 公立艺术和设计学校的校长。
+  claim_scope: basic_fact
+  accessed_date: null
+- evidence_id: evd-new-york-crystal-palace-003
+  field: 创作过程/惠特沃斯评价
+  source_id: ch13-united-states
+  source_span: L52
+  original_quote: ”惠特沃斯的确是高瞻远瞩，看到美国对机器的接纳最终会使它成为世界首要经济体。
+  claim_scope: source_claim
+  accessed_date: null
+- evidence_id: evd-new-york-crystal-palace-004
+  field: 创作过程/瓦利斯评价
+  source_id: ch13-united-states
+  source_span: L54
+  original_quote: 他发现美国趣味仍旧是欧洲范例的翻版。
+  claim_scope: basic_fact
+  accessed_date: null
+- evidence_id: evd-new-york-crystal-palace-005
+  field: 创作过程/瓦利斯评价
+  source_id: ch13-united-states
+  source_span: L58
+  original_quote: 比照惠特沃斯和瓦利斯的报告，最为重要的区别在于：惠特沃斯确信美国的机械发明文化会使它最终超越英国；而瓦利斯则自得地认为，美国制造业所获得的成功至少在一定程度上归功于移民到这片土地上的欧洲工人。
+  claim_scope: source_claim
+  accessed_date: null

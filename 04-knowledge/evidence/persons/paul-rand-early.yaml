@@ -1,0 +1,46 @@
+# 证据表 · paul-rand-early
+# 生成：scripts/build_evidence.py（evidence_id / source_id / source_span / original_quote 不要手改）
+# 手填：field =「<字段组>/<项目>」，claim_scope = 五级之一
+# 空 field 或空 claim_scope 视为未登记，check_evidence.py 报 E。
+schema_version: 1
+kind: evidence-table
+ku_id: persons/paul-rand-early.md
+ku_type: person
+doc_id: ch28-united-states
+independence_group: book_ch28-united-states
+evidence:
+- evidence_id: evd-paul-rand-early-001
+  field: 基本信息/身份
+  source_id: ch28-united-states
+  source_span: L1082
+  original_quote: 保罗·兰德1934年左右在纽约做自由设计师。
+  claim_scope: basic_fact
+  accessed_date: null
+- evidence_id: evd-paul-rand-early-002
+  field: 创作过程/晋升
+  source_id: ch28-united-states
+  source_span: L1082
+  original_quote: 兰德设计的创造性的社论跨页封面展现了他的能力，很快被升为“时尚先生-皇冠”纽约办公室的美术总监，在那里他也为《时尚先生》杂志设计了时尚的跨页。
+  claim_scope: basic_fact
+  accessed_date: null
+- evidence_id: evd-paul-rand-early-003
+  field: 创作过程/趋势
+  source_id: ch28-united-states
+  source_span: L1082
+  original_quote: 他没有像比尔那么强的实验性，但他的设计展现出一种智慧，从而得到了不同寻常的绘画与拼贴图像的并置。
+  claim_scope: basic_fact
+  accessed_date: null
+- evidence_id: evd-paul-rand-early-004
+  field: 创作过程/圣诞
+  source_id: ch28-united-states
+  source_span: L1082
+  original_quote: 这一点在1940年《趋势》圣诞节的一期封面上表现得非常明显，他设计将铁丝网上交错的条充当了礼品包装的丝带，围住了战俘，表示了德国占领捷克斯洛伐克和波兰。
+  claim_scope: basic_fact
+  accessed_date: null
+- evidence_id: evd-paul-rand-early-005
+  field: 创作过程/公司
+  source_id: ch28-united-states
+  source_span: L1082
+  original_quote: 1941年，兰德成为了一家新成立的广告公司威廉·H.温特劳布有限公司（William H.Weintraub & Co.）的美术总监，在这家公司，他曾为迪斯尼礼帽、皇冠白兰地、杜本内、El Producto雪茄等公司做设计。
+  claim_scope: basic_fact
+  accessed_date: null

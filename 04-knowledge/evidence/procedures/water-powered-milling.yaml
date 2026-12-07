@@ -1,0 +1,74 @@
+# 证据表 · water-powered-milling
+# 生成：scripts/build_evidence.py（evidence_id / source_id / source_span / original_quote 不要手改）
+# 手填：field =「<字段组>/<项目>」，claim_scope = 五级之一
+# 空 field 或空 claim_scope 视为未登记，check_evidence.py 报 E。
+schema_version: 1
+kind: evidence-table
+ku_id: procedures/water-powered-milling.md
+ku_type: procedure
+doc_id: ch04-medieval-islamic
+independence_group: book_ch04-medieval-islamic
+evidence:
+- evidence_id: evd-water-powered-milling-001
+  field: 参与角色/建造者
+  source_id: ch04-medieval-islamic
+  source_span: L78
+  original_quote: 中世纪工程师还建造了水磨作为动力来源。
+  claim_scope: source_claim
+  accessed_date: null
+- evidence_id: evd-water-powered-milling-002
+  field: 评价与研究/争议
+  source_id: ch04-medieval-islamic
+  source_span: L78
+  original_quote: 亚当·卢卡斯（Adam Lucas）等学者曾质疑一些科技史学家提出的观点，即中世纪水磨的使用被视为工业革命的一种早期形式。
+  claim_scope: interpretive_claim
+  accessed_date: null
+- evidence_id: evd-water-powered-milling-003
+  field: 规则与例外/旧说修正
+  source_id: ch04-medieval-islamic
+  source_span: L78
+  original_quote: 卢卡斯指出这些水磨的数量不仅比此前宣称的少，而且这一工 具已经在希腊人、罗马人、中国人以及伊斯兰社会的民众中得到广泛应用。
+  claim_scope: interpretive_claim
+  accessed_date: null
+- evidence_id: evd-water-powered-milling-004
+  field: 规则与例外/真正差异
+  source_id: ch04-medieval-islamic
+  source_span: L78
+  original_quote: 然而，中世纪把水磨应用到日用消费品生产中，这促进了交换经济的产生，而在古典时期，这一经济结构尚未成形。
+  claim_scope: source_claim
+  accessed_date: null
+- evidence_id: evd-water-powered-milling-005
+  field: 基本信息/技术发达地区
+  source_id: ch04-medieval-islamic
+  source_span: L83
+  original_quote: 卢卡斯指出，英国、法国及意大利是这一时期科技最为发达的地区。
+  claim_scope: interpretive_claim
+  accessed_date: null
+- evidence_id: evd-water-powered-milling-006
+  field: 历史变化/技术继承
+  source_id: ch04-medieval-islamic
+  source_span: L83
+  original_quote: 中世纪工程师进一步开发了罗马水磨的潜力，通过在水磨操作过程中加入凸轮、曲柄及杵锤等新的机械发明得以实现。
+  claim_scope: basic_fact
+  accessed_date: null
+- evidence_id: evd-water-powered-milling-007
+  field: 步骤/三
+  source_id: ch04-medieval-islamic
+  source_span: L83
+  original_quote: 因此，这些水磨适用于一系列工业生产程序，从清洗布料或毛织品（这一过程被称作漂洗）到挤压树皮和大麻，再到锻铁和鼓风。
+  claim_scope: basic_fact
+  accessed_date: null
+- evidence_id: evd-water-powered-milling-008
+  field: 基本信息/产品种类
+  source_id: ch04-medieval-islamic
+  source_span: L83
+  original_quote: 卢卡斯提到，西欧将水磨用于生产17种不同产品的生产，包括麦芽、呢绒、皮革、大麻、铁、木材、丝绸、橄榄油、矿石、电线及颜料等。
+  claim_scope: interpretive_claim
+  accessed_date: null
+- evidence_id: evd-water-powered-milling-009
+  field: 历史变化/劳动后果
+  source_id: ch04-medieval-islamic
+  source_span: L83
+  original_quote: 卢卡斯认为，水 磨在这些行业的使用解放了一批工人，使他们可以从事其他工作，恰似蒸汽机在工业革命中所起的作用。
+  claim_scope: interpretive_claim
+  accessed_date: null

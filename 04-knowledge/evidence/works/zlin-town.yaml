@@ -1,0 +1,32 @@
+# 证据表 · zlin-town
+# 生成：scripts/build_evidence.py（evidence_id / source_id / source_span / original_quote 不要手改）
+# 手填：field =「<字段组>/<项目>」，claim_scope = 五级之一
+# 空 field 或空 claim_scope 视为未登记，check_evidence.py 报 E。
+schema_version: 1
+kind: evidence-table
+ku_id: works/zlin-town.md
+ku_type: work
+doc_id: ch25-central-eastern-europe
+independence_group: book_ch25-central-eastern-europe
+evidence:
+- evidence_id: evd-zlin-town-001
+  field: 基本信息/性质
+  source_id: ch25-central-eastern-europe
+  source_span: L118
+  original_quote: 1921年，杨·科特拉在他曾经的学生弗兰迪塞克·利迪亚·加赫拉（František Lydia Gahura, 1891—1958）的协助下，开始与巴塔公司合作推 进关于建设巴塔自己的小镇兹林（Zlin）的计划，兹林位于摩拉维亚南部，巴塔公司曾在这里建有鞋厂。
+  claim_scope: basic_fact
+  accessed_date: null
+- evidence_id: evd-zlin-town-002
+  field: 创作过程/材料
+  source_id: ch25-central-eastern-europe
+  source_span: L118
+  original_quote: 兹林的建筑基于标准化施工技术，并使用钢筋混凝土、钢和玻璃等现代材料。
+  claim_scope: basic_fact
+  accessed_date: null
+- evidence_id: evd-zlin-town-003
+  field: 创作过程/重复
+  source_id: ch25-central-eastern-europe
+  source_span: L118
+  original_quote: 大型工厂建筑基本的直线形式在学校、宿舍，甚至电影院和酒店等其他建筑体系中被重复使用。
+  claim_scope: basic_fact
+  accessed_date: null

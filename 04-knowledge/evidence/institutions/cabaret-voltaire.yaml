@@ -1,0 +1,39 @@
+# 证据表 · cabaret-voltaire
+# 生成：scripts/build_evidence.py（evidence_id / source_id / source_span / original_quote 不要手改）
+# 手填：field =「<字段组>/<项目>」，claim_scope = 五级之一
+# 空 field 或空 claim_scope 视为未登记，check_evidence.py 报 E。
+schema_version: 1
+kind: evidence-table
+ku_id: institutions/cabaret-voltaire.md
+ku_type: institution
+doc_id: ch18-avant-garde
+independence_group: book_ch18-avant-garde
+evidence:
+- evidence_id: evd-cabaret-voltaire-001
+  field: 基本信息/创立
+  source_id: ch18-avant-garde
+  source_span: L561
+  original_quote: 其中有两个德国人，雨果·鲍 尔(Hugo Ball, 1886—1927年)和他的搭档艾美·亨宁（Emmy Hennings, 1885—1948年），亨宁在1916年创立了伏尔泰酒馆（Cabaret Voltaire）。
+  claim_scope: basic_fact
+  accessed_date: null
+- evidence_id: evd-cabaret-voltaire-002
+  field: 创作过程/活动
+  source_id: ch18-avant-garde
+  source_span: L561
+  original_quote: 在那里，他们有新的挑衅表演，包括舞者、音乐家和诗人。
+  claim_scope: basic_fact
+  accessed_date: null
+- evidence_id: evd-cabaret-voltaire-003
+  field: 创作过程/活动
+  source_id: ch18-avant-garde
+  source_span: L561
+  original_quote: 鲍尔创作了语音诗（phonetic poem），由无意义音节组成，他有时在一个烦琐的圆柱形纸板服装上朗诵。
+  claim_scope: basic_fact
+  accessed_date: null
+- evidence_id: evd-cabaret-voltaire-004
+  field: 创作过程/立场
+  source_id: ch18-avant-garde
+  source_span: L561
+  original_quote: 他将歌舞表演的活动描述为对现行的社会秩序的抵制。
+  claim_scope: basic_fact
+  accessed_date: null

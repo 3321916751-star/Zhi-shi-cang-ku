@@ -1,0 +1,18 @@
+# 证据表 · gomez-dictatorship-venezuela
+# 生成：scripts/build_evidence.py（evidence_id / source_id / source_span / original_quote 不要手改）
+# 手填：field =「<字段组>/<项目>」，claim_scope = 五级之一
+# 空 field 或空 claim_scope 视为未登记，check_evidence.py 报 E。
+schema_version: 1
+kind: evidence-table
+ku_id: events/gomez-dictatorship-venezuela.md
+ku_type: event
+doc_id: ch30-latin-america-south
+independence_group: book_ch30-latin-america-south
+evidence:
+- evidence_id: evd-gomez-dictatorship-venezuela-001
+  field: 创作过程/夺权
+  source_id: ch30-latin-america-south
+  source_span: L392
+  original_quote: 1909年，胡安·维森特·戈麦斯将军（Juan Vicente Gómez）继承了卡斯特罗的位置，并从虚弱的总统那里夺取了权力，随后铁腕控制委内瑞拉，直到1935年他去世为止。
+  claim_scope: basic_fact
+  accessed_date: null

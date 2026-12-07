@@ -1,0 +1,39 @@
+# 证据表 · bohemia-magazine
+# 生成：scripts/build_evidence.py（evidence_id / source_id / source_span / original_quote 不要手改）
+# 手填：field =「<字段组>/<项目>」，claim_scope = 五级之一
+# 空 field 或空 claim_scope 视为未登记，check_evidence.py 报 E。
+schema_version: 1
+kind: evidence-table
+ku_id: publications/bohemia-magazine.md
+ku_type: publication
+doc_id: ch29-latin-america-caribbean
+independence_group: book_ch29-latin-america-caribbean
+evidence:
+- evidence_id: evd-bohemia-magazine-001
+  field: 创作过程/核心
+  source_id: ch29-latin-america-caribbean
+  source_span: L90
+  original_quote: 该视觉文化的核心是三本由古巴人创办的杂志：《波希米亚》（Bohemia）、《社交》（Social）和《海报》（Carteles）。
+  claim_scope: basic_fact
+  accessed_date: null
+- evidence_id: evd-bohemia-magazine-002
+  field: 创作过程/创刊
+  source_id: ch29-latin-america-caribbean
+  source_span: L90
+  original_quote: 1908年，米格尔·安赫尔·克韦多·佩雷斯（Miguel Angel Quevedo Pérez，生卒不详）出版了第一期周刊插画杂志《波西米亚》。
+  claim_scope: basic_fact
+  accessed_date: null
+- evidence_id: evd-bohemia-magazine-003
+  field: 创作过程/模板
+  source_id: ch29-latin-america-caribbean
+  source_span: L90
+  original_quote: 以《伦敦新闻画报》（The Illustrated London News）之类的欧洲刊物为模板，该杂志就像其他画报杂志一样以广泛的新闻覆盖面而著称，但克韦多·佩雷斯还在杂志上刊发了不少关于各类艺术的文章，甚至还有诗歌和小说故事。
+  claim_scope: basic_fact
+  accessed_date: null
+- evidence_id: evd-bohemia-magazine-004
+  field: 创作过程/平台
+  source_id: ch29-latin-america-caribbean
+  source_span: L90
+  original_quote: 在整个拉丁美洲具有很高传阅度的《波希米亚》杂志，则成为了表达反对富尔亨西奥·巴蒂斯塔政权声音的主要平台。
+  claim_scope: basic_fact
+  accessed_date: null

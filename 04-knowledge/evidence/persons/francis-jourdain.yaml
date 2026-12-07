@@ -1,0 +1,39 @@
+# 证据表 · francis-jourdain
+# 生成：scripts/build_evidence.py（evidence_id / source_id / source_span / original_quote 不要手改）
+# 手填：field =「<字段组>/<项目>」，claim_scope = 五级之一
+# 空 field 或空 claim_scope 视为未登记，check_evidence.py 报 E。
+schema_version: 1
+kind: evidence-table
+ku_id: persons/francis-jourdain.md
+ku_type: person
+doc_id: ch17-modern-design
+independence_group: book_ch17-modern-design
+evidence:
+- evidence_id: evd-francis-jourdain-001
+  field: 题名/中文名
+  source_id: ch17-modern-design
+  source_span: L374
+  original_quote: 弗朗西斯其实在1903年秋季沙龙上展出自己的作品了，只是他通常继续简 化他的作品，然后以很低的价格卖出。
+  claim_scope: basic_fact
+  accessed_date: null
+- evidence_id: evd-francis-jourdain-002
+  field: 创作过程/参展
+  source_id: ch17-modern-design
+  source_span: L374
+  original_quote: 通过这种盈利方式，1912年建立了自己的工作室——现代工作室（Ateliers Modernes）。
+  claim_scope: basic_fact
+  accessed_date: null
+- evidence_id: evd-francis-jourdain-003
+  field: 创作过程/工作室
+  source_id: ch17-modern-design
+  source_span: L374
+  original_quote: 在沙龙的一次展览上，乔代恩展现出与其他设计师那种昂贵奢华的设计完全不同的简约风格的全新设计，他想要给客户一种不昂贵但整洁的感觉。
+  claim_scope: basic_fact
+  accessed_date: null
+- evidence_id: evd-francis-jourdain-004
+  field: 创作过程/准则
+  source_id: ch17-modern-design
+  source_span: L374
+  original_quote: 尽管弗朗西斯·乔代恩既不是工艺美术运动的成员，也不是德意志制造联盟的一员，但他的的确确是第一个将家具的功能信奉为家具设计准则的设计师。
+  claim_scope: basic_fact
+  accessed_date: null

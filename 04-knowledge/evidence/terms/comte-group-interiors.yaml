@@ -1,0 +1,39 @@
+# 证据表 · comte-group-interiors
+# 生成：scripts/build_evidence.py（evidence_id / source_id / source_span / original_quote 不要手改）
+# 手填：field =「<字段组>/<项目>」，claim_scope = 五级之一
+# 空 field 或空 claim_scope 视为未登记，check_evidence.py 报 E。
+schema_version: 1
+kind: evidence-table
+ku_id: terms/comte-group-interiors.md
+ku_type: term
+doc_id: ch30-latin-america-south
+independence_group: book_ch30-latin-america-south
+evidence:
+- evidence_id: evd-comte-group-interiors-001
+  field: 创作过程/合作
+  source_id: ch30-latin-america-south
+  source_span: L221
+  original_quote: 布斯蒂略也和这个团体合作设计李奥-李奥宾馆的内部装饰。
+  claim_scope: basic_fact
+  accessed_date: null
+- evidence_id: evd-comte-group-interiors-002
+  field: 创作过程/简化
+  source_id: ch30-latin-america-south
+  source_span: L221
+  original_quote: 他们采用了路易十六风格的设计，但除去了原有风格的细节，加入传统的阿根廷家具元素。
+  claim_scope: basic_fact
+  accessed_date: null
+- evidence_id: evd-comte-group-interiors-003
+  field: 创作过程/材料
+  source_id: ch30-latin-america-south
+  source_span: L221
+  original_quote: 他们选择了一种黑白混合的木材，并用鲜艳的手工织物装饰家具。
+  claim_scope: basic_fact
+  accessed_date: null
+- evidence_id: evd-comte-group-interiors-004
+  field: 创作过程/延续
+  source_id: ch30-latin-america-south
+  source_span: L221
+  original_quote: 结果是直到第二次世界大战结束之前，孔德小组在整个圣卡洛斯-德巴里洛切地区的其他项目中都运用了同样的设计形式。
+  claim_scope: basic_fact
+  accessed_date: null

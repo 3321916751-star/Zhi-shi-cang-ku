@@ -1,0 +1,32 @@
+# 证据表 · wendingen
+# 生成：scripts/build_evidence.py（evidence_id / source_id / source_span / original_quote 不要手改）
+# 手填：field =「<字段组>/<项目>」，claim_scope = 五级之一
+# 空 field 或空 claim_scope 视为未登记，check_evidence.py 报 E。
+schema_version: 1
+kind: evidence-table
+ku_id: publications/wendingen.md
+ku_type: publication
+doc_id: ch24-western-southern-europe
+independence_group: book_ch24-western-southern-europe
+evidence:
+- evidence_id: evd-wendingen-001
+  field: 基本信息/创刊
+  source_id: ch24-western-southern-europe
+  source_span: L62
+  original_quote: 它由建筑师亨利迪克斯·西奥多勒斯·韦德维尔德（Hendricus Theodorus Wijdeveld, 1885—1987）创刊于1918年，停刊于1932年，主要关注建筑，也有关于装饰和许多其他文化类主题的文章。
+  claim_scope: basic_fact
+  accessed_date: null
+- evidence_id: evd-wendingen-002
+  field: 创作过程/形式
+  source_id: ch24-western-southern-europe
+  source_span: L62
+  original_quote: 这本杂志印在米纸上，与日本的木刻版本一样，由酒椰棕榈纤维装订。
+  claim_scope: basic_fact
+  accessed_date: null
+- evidence_id: evd-wendingen-003
+  field: 评价与研究/定位
+  source_id: ch24-western-southern-europe
+  source_span: L62
+  original_quote: 文化杂志《曲折》（Wendingen）月刊传达了许多阿姆斯特丹学派的价值观。
+  claim_scope: basic_fact
+  accessed_date: null

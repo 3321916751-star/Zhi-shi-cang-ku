@@ -1,0 +1,32 @@
+# 证据表 · nippon-studio-naito
+# 生成：scripts/build_evidence.py（evidence_id / source_id / source_span / original_quote 不要手改）
+# 手填：field =「<字段组>/<项目>」，claim_scope = 五级之一
+# 空 field 或空 claim_scope 视为未登记，check_evidence.py 报 E。
+schema_version: 1
+kind: evidence-table
+ku_id: institutions/nippon-studio-naito.md
+ku_type: institution
+doc_id: ch36-asia-japan
+independence_group: book_ch36-asia-japan
+evidence:
+- evidence_id: evd-nippon-studio-naito-001
+  field: 创作过程/成立
+  source_id: ch36-asia-japan
+  source_span: L429
+  original_quote: 1933年，新闻摄影记者名取之助（1910—1962）成立了一家多用途的设计小组——日本工作室。
+  claim_scope: basic_fact
+  accessed_date: null
+- evidence_id: evd-nippon-studio-naito-002
+  field: 创作过程/学习
+  source_id: ch36-asia-japan
+  source_span: L429
+  original_quote: 名取曾在1928年到1932年期间在德国学习商业应用艺术及新闻摄影学。
+  claim_scope: basic_fact
+  accessed_date: null
+- evidence_id: evd-nippon-studio-naito-003
+  field: 创作过程/经历
+  source_id: ch36-asia-japan
+  source_span: L429
+  original_quote: 这次工作经历使他更深刻地理解了德国周刊的内涵。
+  claim_scope: basic_fact
+  accessed_date: null

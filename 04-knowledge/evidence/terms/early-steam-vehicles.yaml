@@ -1,0 +1,39 @@
+# 证据表 · early-steam-vehicles
+# 生成：scripts/build_evidence.py（evidence_id / source_id / source_span / original_quote 不要手改）
+# 手填：field =「<字段组>/<项目>」，claim_scope = 五级之一
+# 空 field 或空 claim_scope 视为未登记，check_evidence.py 报 E。
+schema_version: 1
+kind: evidence-table
+ku_id: terms/early-steam-vehicles.md
+ku_type: term
+doc_id: ch17-modern-design
+independence_group: book_ch17-modern-design
+evidence:
+- evidence_id: evd-early-steam-vehicles-001
+  field: 题名/中文名
+  source_id: ch17-modern-design
+  source_span: L23
+  original_quote: 在内燃机发明之前，法国人尼古拉斯－约瑟夫·库诺（Nicholas-Joseph Cugnot）等发明家曾试图用蒸汽机制作小型车辆。
+  claim_scope: basic_fact
+  accessed_date: null
+- evidence_id: evd-early-steam-vehicles-002
+  field: 创作过程/性能
+  source_id: ch17-modern-design
+  source_span: L23
+  original_quote: 这辆牵引车可以拉动一架大炮并承载四人，以每小时两英里的速度前进，但很快大家就发现它极难操控（见第八章）。
+  claim_scope: basic_fact
+  accessed_date: null
+- evidence_id: evd-early-steam-vehicles-003
+  field: 基本信息/埃文斯
+  source_id: ch17-modern-design
+  source_span: L23
+  original_quote: 美国第一项蒸汽驱动车专利在1789年被奥利佛·埃文斯（Oliver Evans, 1755—1819年）获得。
+  claim_scope: basic_fact
+  accessed_date: null
+- evidence_id: evd-early-steam-vehicles-004
+  field: 创作过程/特里维希克
+  source_id: ch17-modern-design
+  source_span: L23
+  original_quote: 在此之前，最早的蒸汽机车发明者英国人理查德·特里维希克（Richard Trevithick）在1801年制作了一辆蒸汽动力马车（见第八章），但在一段短暂的试用期后便被证实并不可行。
+  claim_scope: basic_fact
+  accessed_date: null

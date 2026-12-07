@@ -1,0 +1,46 @@
+# 证据表 · das-plakat
+# 生成：scripts/build_evidence.py（evidence_id / source_id / source_span / original_quote 不要手改）
+# 手填：field =「<字段组>/<项目>」，claim_scope = 五级之一
+# 空 field 或空 claim_scope 视为未登记，check_evidence.py 报 E。
+schema_version: 1
+kind: evidence-table
+ku_id: publications/das-plakat.md
+ku_type: publication
+doc_id: ch17-modern-design
+independence_group: book_ch17-modern-design
+evidence:
+- evidence_id: evd-das-plakat-001
+  field: 题名/中文名
+  source_id: ch17-modern-design
+  source_span: L253
+  original_quote: 随着1905年海报之友协会（Verein der Plakatfreunde）的成立以及随后发行的月刊《海报》（Das Plakat），率先集中发布了关于商业艺术的阐述和讨论。
+  claim_scope: basic_fact
+  accessed_date: null
+- evidence_id: evd-das-plakat-002
+  field: 创作过程/范围
+  source_id: ch17-modern-design
+  source_span: L300
+  original_quote: 起步阶段主要针对海报艺术的发展，在之后的11年中慢慢扩展到工业领域的商业艺术运用，例如：海报、包装、商标。
+  claim_scope: basic_fact
+  accessed_date: null
+- evidence_id: evd-das-plakat-003
+  field: 创作过程/内容
+  source_id: ch17-modern-design
+  source_span: L300
+  original_quote: 通过展示一些当代的设计和发布一些萨克斯和其他协作者共同撰写的批判性的文章，《海报》成功以 一家商业艺术公司的身份博得了群众的眼球。
+  claim_scope: basic_fact
+  accessed_date: null
+- evidence_id: evd-das-plakat-004
+  field: 创作过程/影响
+  source_id: ch17-modern-design
+  source_span: L300
+  original_quote: “Gebrauschgraphik”这一术语最初是用来描述“功能性图形”，但通过《海报》很多年轻艺术家看到了作为商业设计师谋生的可能性。
+  claim_scope: basic_fact
+  accessed_date: null
+- evidence_id: evd-das-plakat-005
+  field: 创作过程/影响
+  source_id: ch17-modern-design
+  source_span: L300
+  original_quote: 杂志也影响了很多实用艺术院校，将商业艺术加入学校的课程中。
+  claim_scope: basic_fact
+  accessed_date: null

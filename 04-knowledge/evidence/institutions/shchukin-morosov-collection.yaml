@@ -1,0 +1,32 @@
+# 证据表 · shchukin-morosov-collection
+# 生成：scripts/build_evidence.py（evidence_id / source_id / source_span / original_quote 不要手改）
+# 手填：field =「<字段组>/<项目>」，claim_scope = 五级之一
+# 空 field 或空 claim_scope 视为未登记，check_evidence.py 报 E。
+schema_version: 1
+kind: evidence-table
+ku_id: institutions/shchukin-morosov-collection.md
+ku_type: institution
+doc_id: ch18-avant-garde
+independence_group: book_ch18-avant-garde
+evidence:
+- evidence_id: evd-shchukin-morosov-collection-001
+  field: 基本信息/收藏家
+  source_id: ch18-avant-garde
+  source_span: L494
+  original_quote: 俄罗斯的谢尔盖·希丘金（Sergei Shchukin）和伊万·莫罗索夫（Ivan Morosov）是最早购买亨利·马蒂斯野兽派绘画作品及毕加索的早期立体派作品的艺术收藏家。
+  claim_scope: basic_fact
+  accessed_date: null
+- evidence_id: evd-shchukin-morosov-collection-002
+  field: 创作过程/可看流派
+  source_id: ch18-avant-garde
+  source_span: L494
+  original_quote: 参观这些收藏家的住 宅，发现年轻的俄罗斯艺术家能够了解野兽派、立体主义、后印象主义和印象主义。
+  claim_scope: basic_fact
+  accessed_date: null
+- evidence_id: evd-shchukin-morosov-collection-003
+  field: 评价与研究/定位
+  source_id: ch18-avant-garde
+  source_span: L494
+  original_quote: 与这些作品的相遇，引导他们展开追求自己的探索，如在绘画和诗歌方面。
+  claim_scope: basic_fact
+  accessed_date: null

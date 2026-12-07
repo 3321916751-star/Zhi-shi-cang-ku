@@ -1,0 +1,53 @@
+# 证据表 · ibn-muqlah
+# 生成：scripts/build_evidence.py（evidence_id / source_id / source_span / original_quote 不要手改）
+# 手填：field =「<字段组>/<项目>」，claim_scope = 五级之一
+# 空 field 或空 claim_scope 视为未登记，check_evidence.py 报 E。
+schema_version: 1
+kind: evidence-table
+ku_id: persons/ibn-muqlah.md
+ku_type: person
+doc_id: ch04-medieval-islamic
+independence_group: book_ch04-medieval-islamic
+evidence:
+- evidence_id: evd-ibn-muqlah-001
+  field: 职业与生平履历/编撰成果
+  source_id: ch04-medieval-islamic
+  source_span: L163
+  original_quote: 10世纪早期，作为阿拉伯三大书法家之首的伊本·穆格莱（Ibn Muqlah，约885—940年）编撰了六种行草风格书写字体，史称“六种笔法”（al aqlam al-sitta）。
+  claim_scope: basic_fact
+  accessed_date: null
+- evidence_id: evd-ibn-muqlah-002
+  field: 身份/工作性质
+  source_id: ch04-medieval-islamic
+  source_span: L163
+  original_quote: 他并没有发明新字体，而是创造了抄写现存手稿的方法。
+  claim_scope: source_claim
+  accessed_date: null
+- evidence_id: evd-ibn-muqlah-003
+  field: 职业与生平履历/方法主张
+  source_id: ch04-medieval-islamic
+  source_span: L163
+  original_quote: 为此，他建立了一套有序且通用的规则来替代更私人化的书法风格。
+  claim_scope: source_claim
+  accessed_date: null
+- evidence_id: evd-ibn-muqlah-004
+  field: 作品/规则体系
+  source_id: ch04-medieval-islamic
+  source_span: L163
+  original_quote: 其比例书写格式（al-Khatt-al-Mansub）基于一套几何原理，奠定了阿拉伯语的书写标准。
+  claim_scope: basic_fact
+  accessed_date: null
+- evidence_id: evd-ibn-muqlah-005
+  field: 作品/后世效力
+  source_id: ch04-medieval-islamic
+  source_span: L163
+  original_quote: 他的六种基本书写风格都受制于同一标准，而这一标准一直延续到现在。
+  claim_scope: source_claim
+  accessed_date: null
+- evidence_id: evd-ibn-muqlah-006
+  field: 评价与研究/影响力
+  source_id: ch04-medieval-islamic
+  source_span: L165
+  original_quote: 伊本·穆格莱的主要成就在于创建了书写的规则化和装饰性的字体（图4.07），其书写规则的影响力持续了几个朝代，但这一书法规则在10世纪至11世纪早期受到来自伊本·巴瓦卜（Ibn al-Bawwab）的挑战（10世纪—1022年）。
+  claim_scope: source_claim
+  accessed_date: null

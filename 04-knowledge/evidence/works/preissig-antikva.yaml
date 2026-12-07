@@ -1,0 +1,25 @@
+# 证据表 · preissig-antikva
+# 生成：scripts/build_evidence.py（evidence_id / source_id / source_span / original_quote 不要手改）
+# 手填：field =「<字段组>/<项目>」，claim_scope = 五级之一
+# 空 field 或空 claim_scope 视为未登记，check_evidence.py 报 E。
+schema_version: 1
+kind: evidence-table
+ku_id: works/preissig-antikva.md
+ku_type: work
+doc_id: ch25-central-eastern-europe
+independence_group: book_ch25-central-eastern-europe
+evidence:
+- evidence_id: evd-preissig-antikva-001
+  field: 基本信息/发布
+  source_id: ch25-central-eastern-europe
+  source_span: L169
+  original_quote: 多年来，他一直从事改进古典书用字体的工作，最终捷克国家印刷局（Czech Sate Printing Office）于1925年将其剪切并发布为派西古字体（Preissig Antikva）。
+  claim_scope: basic_fact
+  accessed_date: null
+- evidence_id: evd-preissig-antikva-002
+  field: 评价与研究/定位
+  source_id: ch25-central-eastern-europe
+  source_span: L169
+  original_quote: 这成为捷克字体设计的里程碑和后来设计师的灵感源泉（图25.07）。
+  claim_scope: basic_fact
+  accessed_date: null

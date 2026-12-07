@@ -1,0 +1,25 @@
+# 证据表 · uncials
+# 生成：scripts/build_evidence.py（evidence_id / source_id / source_span / original_quote 不要手改）
+# 手填：field =「<字段组>/<项目>」，claim_scope = 五级之一
+# 空 field 或空 claim_scope 视为未登记，check_evidence.py 报 E。
+schema_version: 1
+kind: evidence-table
+ku_id: terms/uncials.md
+ku_type: term
+doc_id: ch03-classical-byzantine
+independence_group: book_ch03-classical-byzantine
+evidence:
+- evidence_id: evd-uncials-001
+  field: 基本信息/出现年代
+  source_id: ch03-classical-byzantine
+  source_span: L81
+  original_quote: 到公元2世纪，希腊抄写员创造了更多被称为安色尔字体（uncials）的圆形文字。
+  claim_scope: basic_fact
+  accessed_date: null
+- evidence_id: evd-uncials-002
+  field: 历史用法/主要载体
+  source_id: ch03-classical-byzantine
+  source_span: L81
+  original_quote: 他们在莎草纸手稿上书写这些文字，这种形式成为记录希腊思想的一种主要方式，而这些字母也可见于木板、蜡板或泥板上。
+  claim_scope: basic_fact
+  accessed_date: null

@@ -1,0 +1,32 @@
+# 证据表 · ford-model-a
+# 生成：scripts/build_evidence.py（evidence_id / source_id / source_span / original_quote 不要手改）
+# 手填：field =「<字段组>/<项目>」，claim_scope = 五级之一
+# 空 field 或空 claim_scope 视为未登记，check_evidence.py 报 E。
+schema_version: 1
+kind: evidence-table
+ku_id: works/ford-model-a.md
+ku_type: work
+doc_id: ch28-united-states
+independence_group: book_ch28-united-states
+evidence:
+- evidence_id: evd-ford-model-a-001
+  field: 创作过程/停产
+  source_id: ch28-united-states
+  source_span: L477
+  original_quote: 在 1927 年福特停止生产 T 型车之前，共制造了超过 1500 万辆。
+  claim_scope: basic_fact
+  accessed_date: null
+- evidence_id: evd-ford-model-a-002
+  field: 创作过程/新车
+  source_id: ch28-united-states
+  source_span: L477
+  original_quote: 1927 年公司开始拟定计划生产 A 型车，这款车的名字象征了一个新的开始。
+  claim_scope: basic_fact
+  accessed_date: null
+- evidence_id: evd-ford-model-a-003
+  field: 创作过程/车身
+  source_id: ch28-united-states
+  source_span: L477
+  original_quote: 他将车身设计留给了继任的福特汽车公司总裁，他的儿子埃德塞尔（Edsel, 1893—1943），埃德塞尔将这款车设计为林肯车的缩小版，林肯车是福特公司 1922 年购买了林肯汽车公司后制造的一款豪华车型（图 28.15）。
+  claim_scope: basic_fact
+  accessed_date: null

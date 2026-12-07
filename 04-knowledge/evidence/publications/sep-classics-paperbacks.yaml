@@ -1,0 +1,32 @@
+# 证据表 · sep-classics-paperbacks
+# 生成：scripts/build_evidence.py（evidence_id / source_id / source_span / original_quote 不要手改）
+# 手填：field =「<字段组>/<项目>」，claim_scope = 五级之一
+# 空 field 或空 claim_scope 视为未登记，check_evidence.py 报 E。
+schema_version: 1
+kind: evidence-table
+ku_id: publications/sep-classics-paperbacks.md
+ku_type: publication
+doc_id: ch29-latin-america-caribbean
+independence_group: book_ch29-latin-america-caribbean
+evidence:
+- evidence_id: evd-sep-classics-paperbacks-001
+  field: 创作过程/出版
+  source_id: ch29-latin-america-caribbean
+  source_span: L368
+  original_quote: 在散文家和短篇小说家胡里奥·托里（Julio Torri, 1889—1970）的指导下，此人也是编辑文化出版社的创始人之一，公共教育部（Secretaría de Educación Pública, SEP）的编辑部门出版了许多经典文学作品的平装书版本。
+  claim_scope: basic_fact
+  accessed_date: null
+- evidence_id: evd-sep-classics-paperbacks-002
+  field: 创作过程/设计
+  source_id: ch29-latin-america-caribbean
+  source_span: L368
+  original_quote: 这些书很有可能是由画家瓦莱里奥·普列托（Valerio Prieto, 1882—1932）设计的，因为这位艺术家之前有过设计藏书票的经验。
+  claim_scope: basic_fact
+  accessed_date: null
+- evidence_id: evd-sep-classics-paperbacks-003
+  field: 创作过程/手法
+  source_id: ch29-latin-america-caribbean
+  source_span: L368
+  original_quote: 普列托的设计手法是从印刷史中汲取最佳案例为己所用。
+  claim_scope: basic_fact
+  accessed_date: null

@@ -1,0 +1,18 @@
+# 证据表 · ford-model-t-britain
+# 生成：scripts/build_evidence.py（evidence_id / source_id / source_span / original_quote 不要手改）
+# 手填：field =「<字段组>/<项目>」，claim_scope = 五级之一
+# 空 field 或空 claim_scope 视为未登记，check_evidence.py 报 E。
+schema_version: 1
+kind: evidence-table
+ku_id: works/ford-model-t-britain.md
+ku_type: work
+doc_id: ch23-britain
+independence_group: book_ch23-britain
+evidence:
+- evidence_id: evd-ford-model-t-britain-001
+  field: 创作过程/生产
+  source_id: ch23-britain
+  source_span: L204
+  original_quote: 亨利·福特（Henry Ford）发明的T型小汽车是第一次投入大众生产的小轿车，这在英国很快赢得了市场，他于1911年建立了装配厂，于是福特汽车公司也开始制造轿车和卡车。
+  claim_scope: basic_fact
+  accessed_date: null

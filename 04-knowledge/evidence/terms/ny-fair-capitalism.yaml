@@ -1,0 +1,25 @@
+# 证据表 · ny-fair-capitalism
+# 生成：scripts/build_evidence.py（evidence_id / source_id / source_span / original_quote 不要手改）
+# 手填：field =「<字段组>/<项目>」，claim_scope = 五级之一
+# 空 field 或空 claim_scope 视为未登记，check_evidence.py 报 E。
+schema_version: 1
+kind: evidence-table
+ku_id: terms/ny-fair-capitalism.md
+ku_type: term
+doc_id: ch28-united-states
+independence_group: book_ch28-united-states
+evidence:
+- evidence_id: evd-ny-fair-capitalism-001
+  field: 创作过程/理想
+  source_id: ch28-united-states
+  source_span: L735
+  original_quote: 纽约世博会的组织者同样充满理想主义地提出他们的目的是促进人类进步，但他们更露骨地提出美国公司资本主义是实现这个目的的手段。
+  claim_scope: basic_fact
+  accessed_date: null
+- evidence_id: evd-ny-fair-capitalism-002
+  field: 创作过程/商业
+  source_id: ch28-united-states
+  source_span: L735
+  original_quote: 纽约世博会比芝加哥世博会招募了更多的公司，因而将强烈的商业气息添加到描述美国精彩未来的高尚的辞藻中。
+  claim_scope: basic_fact
+  accessed_date: null

@@ -1,0 +1,46 @@
+# 证据表 · imperial-airways-advertising
+# 生成：scripts/build_evidence.py（evidence_id / source_id / source_span / original_quote 不要手改）
+# 手填：field =「<字段组>/<项目>」，claim_scope = 五级之一
+# 空 field 或空 claim_scope 视为未登记，check_evidence.py 报 E。
+schema_version: 1
+kind: evidence-table
+ku_id: events/imperial-airways-advertising.md
+ku_type: event
+doc_id: ch23-britain
+independence_group: book_ch23-britain
+evidence:
+- evidence_id: evd-imperial-airways-advertising-001
+  field: 基本信息/性质
+  source_id: ch23-britain
+  source_span: L321
+  original_quote: 在帝国航空的广告活动之中，帝国航空聚焦于提升自身的航空质量，尤其是其国际航线。
+  claim_scope: basic_fact
+  accessed_date: null
+- evidence_id: evd-imperial-airways-advertising-002
+  field: 创作过程/主题
+  source_id: ch23-britain
+  source_span: L321
+  original_quote: 这主要体现在两个方面：一是强调航运的速度，因为如果他们选择坐飞机回到英国，海外英国人可能在家里待更长时间。
+  claim_scope: basic_fact
+  accessed_date: null
+- evidence_id: evd-imperial-airways-advertising-003
+  field: 创作过程/艺术家
+  source_id: ch23-britain
+  source_span: L323
+  original_quote: 另外一些海报显示了机舱室内剖面图特征以描绘飞机上的各种设施和服务。
+  claim_scope: basic_fact
+  accessed_date: null
+- evidence_id: evd-imperial-airways-advertising-004
+  field: 创作过程/代理
+  source_id: ch23-britain
+  source_span: L323
+  original_quote: 斯图尔特广告公司（Stuart Advertising Agency Ltd）是伦敦最大的代理公司之一，至少负责了航空公司的一部分广告业务。
+  claim_scope: basic_fact
+  accessed_date: null
+- evidence_id: evd-imperial-airways-advertising-005
+  field: 创作过程/展览
+  source_id: ch23-britain
+  source_span: L323
+  original_quote: 1935年，航空公司聘用了先锋艺术家和包豪斯前教师拉兹洛·莫霍利-纳吉，这位艺术家就在同一年来到英国，他设计了一场大型展览，名称为“帝国航空”，这场展览在各个场地几乎展示了两年，最后一场展览地点是在一辆行驶的铁轨车上。
+  claim_scope: basic_fact
+  accessed_date: null

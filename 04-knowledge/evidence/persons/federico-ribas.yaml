@@ -1,0 +1,39 @@
+# 证据表 · federico-ribas
+# 生成：scripts/build_evidence.py（evidence_id / source_id / source_span / original_quote 不要手改）
+# 手填：field =「<字段组>/<项目>」，claim_scope = 五级之一
+# 空 field 或空 claim_scope 视为未登记，check_evidence.py 报 E。
+schema_version: 1
+kind: evidence-table
+ku_id: persons/federico-ribas.md
+ku_type: person
+doc_id: ch24-western-southern-europe
+independence_group: book_ch24-western-southern-europe
+evidence:
+- evidence_id: evd-federico-ribas-001
+  field: 基本信息/生卒
+  source_id: ch24-western-southern-europe
+  source_span: L736
+  original_quote: 法国的影响力在马德里的三个顶尖设计师的 作品中体现得尤为明显，他们是费德里科·里巴斯（Federico Ribas, 1890—1952）、塞尔瓦多·巴尔托洛齐（Salvador Bartolozzi, 1882—1950）、拉斐尔·佩纳戈斯（Rafael de Penagos, 1889—1954）。
+  claim_scope: basic_fact
+  accessed_date: null
+- evidence_id: evd-federico-ribas-002
+  field: 创作过程/巴黎
+  source_id: ch24-western-southern-europe
+  source_span: L736
+  original_quote: 在1914年第一次世界大战爆发，里巴斯返回西班牙之前，他在插画、漫画领域取得了成功，并担任布宜诺斯艾利斯和巴黎的时尚杂志的艺术总监。
+  claim_scope: basic_fact
+  accessed_date: null
+- evidence_id: evd-federico-ribas-003
+  field: 创作过程/马德里
+  source_id: ch24-western-southern-europe
+  source_span: L736
+  original_quote: 在马德里，他担任“芬芳少女”（Perfumería Gal）的艺术总监，并在那里工作了很多年。
+  claim_scope: basic_fact
+  accessed_date: null
+- evidence_id: evd-federico-ribas-004
+  field: 创作过程/装饰风格
+  source_id: ch24-western-southern-europe
+  source_span: L736
+  original_quote: 他为公司设计包装、广告和海报时所采用的装饰风格，参考了厄特 （Erté）在巴黎为一些法国时尚杂志设计的时装插图和杂志封面（见第22章）以及法国世纪之交的艺术家朱尔斯·谢雷特（Jules Chéret）设计的海报。
+  claim_scope: basic_fact
+  accessed_date: null

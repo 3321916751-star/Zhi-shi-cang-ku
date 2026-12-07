@@ -1,0 +1,32 @@
+# 证据表 · grasset-typeface
+# 生成：scripts/build_evidence.py（evidence_id / source_id / source_span / original_quote 不要手改）
+# 手填：field =「<字段组>/<项目>」，claim_scope = 五级之一
+# 空 field 或空 claim_scope 视为未登记，check_evidence.py 报 E。
+schema_version: 1
+kind: evidence-table
+ku_id: works/grasset-typeface.md
+ku_type: work
+doc_id: ch12-art-nouveau
+independence_group: book_ch12-art-nouveau
+evidence:
+- evidence_id: evd-grasset-typeface-001
+  field: 题名/中文名
+  source_id: ch12-art-nouveau
+  source_span: L227
+  original_quote: （Peignot et Cie），由乔治·培诺特（Georges Peignot, 1872—1915 年）领导的一家巴黎铸造厂，铸造了一种由艺术家设计的装饰字体以及装饰。
+  claim_scope: basic_fact
+  accessed_date: null
+- evidence_id: evd-grasset-typeface-002
+  field: 评价与研究/定位
+  source_id: ch12-art-nouveau
+  source_span: L227
+  original_quote: 他们将这种字体称作“格拉谢特”，这或许是第一个以设计师命名的字体，在法国出版界引起了相当大的轰动。
+  claim_scope: source_claim
+  accessed_date: null
+- evidence_id: evd-grasset-typeface-003
+  field: 创作过程/传播
+  source_id: ch12-art-nouveau
+  source_span: L227
+  original_quote: 朱尔斯·麦耶－格拉非把这种字体予以吸收后用在《现代之家》的出版物中，并在 1900 年的巴黎世界博览会上进行了广泛的展出。
+  claim_scope: basic_fact
+  accessed_date: null

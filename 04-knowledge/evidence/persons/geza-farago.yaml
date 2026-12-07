@@ -1,0 +1,32 @@
+# 证据表 · geza-farago
+# 生成：scripts/build_evidence.py（evidence_id / source_id / source_span / original_quote 不要手改）
+# 手填：field =「<字段组>/<项目>」，claim_scope = 五级之一
+# 空 field 或空 claim_scope 视为未登记，check_evidence.py 报 E。
+schema_version: 1
+kind: evidence-table
+ku_id: persons/geza-farago.md
+ku_type: person
+doc_id: ch25-central-eastern-europe
+independence_group: book_ch25-central-eastern-europe
+evidence:
+- evidence_id: evd-geza-farago-001
+  field: 基本信息/身份
+  source_id: ch25-central-eastern-europe
+  source_span: L616
+  original_quote: 海报设计师中最好表现了在霍尔蒂上台后匈牙利中产阶级在双君主制下情形的一幅图像是格萨·法拉格（Géza Faragó, 1877—1928）曾在巴黎与艾尔冯斯·慕恰一起进行研究。
+  claim_scope: basic_fact
+  accessed_date: null
+- evidence_id: evd-geza-farago-002
+  field: 创作过程/风格
+  source_id: ch25-central-eastern-europe
+  source_span: L616
+  original_quote: 他的海报设计以穿着时髦的男人和女人享受中产阶级生活的舒适为特征。
+  claim_scope: basic_fact
+  accessed_date: null
+- evidence_id: evd-geza-farago-003
+  field: 创作过程/代表
+  source_id: ch25-central-eastern-europe
+  source_span: L616
+  original_quote: 法拉格本质上是一名插图画家，他的图像添加了文字，如他为Törley香槟设计的著名海报，描绘了一名柔弱的年轻男子穿着晚礼服在抽一支雪茄，他的香槟玻璃杯、手套和一枝躺着的玫瑰摆放在旁边的桌子上（彩图29）。
+  claim_scope: basic_fact
+  accessed_date: null

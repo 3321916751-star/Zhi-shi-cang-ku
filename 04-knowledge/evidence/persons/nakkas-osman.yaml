@@ -1,0 +1,39 @@
+# 证据表 · nakkas-osman
+# 生成：scripts/build_evidence.py（evidence_id / source_id / source_span / original_quote 不要手改）
+# 手填：field =「<字段组>/<项目>」，claim_scope = 五级之一
+# 空 field 或空 claim_scope 视为未登记，check_evidence.py 报 E。
+schema_version: 1
+kind: evidence-table
+ku_id: persons/nakkas-osman.md
+ku_type: person
+doc_id: ch06-renaissance-ottoman
+independence_group: book_ch06-renaissance-ottoman
+evidence:
+- evidence_id: evd-nakkas-osman-001
+  field: 创作过程/风格
+  source_id: ch06-renaissance-ottoman
+  source_span: L720
+  original_quote: 16世纪晚期，那卡斯·奥斯曼（Nakkas Osman，生卒年不详）在任首席微型画画师期间发展出了一种经典风格的绘画形式。
+  claim_scope: basic_fact
+  accessed_date: null
+- evidence_id: evd-nakkas-osman-002
+  field: 创作过程/插画
+  source_id: ch06-renaissance-ottoman
+  source_span: L720
+  original_quote: 1560—1570年间，他完成的最早的书籍插画是一份波斯手稿的土耳其语译本。
+  claim_scope: basic_fact
+  accessed_date: null
+- evidence_id: evd-nakkas-osman-003
+  field: 创作过程/题材
+  source_id: ch06-renaissance-ottoman
+  source_span: L720
+  original_quote: 另外，他还为官方历史和几百年前先知穆罕默德的传记史诗完成了书籍的插画工作。
+  claim_scope: basic_fact
+  accessed_date: null
+- evidence_id: evd-nakkas-osman-004
+  field: 评价与研究/特点
+  source_id: ch06-renaissance-ottoman
+  source_span: L720
+  original_quote: 奥斯曼的绘画以对细节的关注而闻名，其作品对继任的宫廷画师产生了重要影响。
+  claim_scope: source_claim
+  accessed_date: null

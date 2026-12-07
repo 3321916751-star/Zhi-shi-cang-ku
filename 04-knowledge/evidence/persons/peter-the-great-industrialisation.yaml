@@ -1,0 +1,46 @@
+# 证据表 · peter-the-great-industrialisation
+# 生成：scripts/build_evidence.py（evidence_id / source_id / source_span / original_quote 不要手改）
+# 手填：field =「<字段组>/<项目>」，claim_scope = 五级之一
+# 空 field 或空 claim_scope 视为未登记，check_evidence.py 报 E。
+schema_version: 1
+kind: evidence-table
+ku_id: persons/peter-the-great-industrialisation.md
+ku_type: person
+doc_id: ch08-industrial-revolution
+independence_group: book_ch08-industrial-revolution
+evidence:
+- evidence_id: evd-peter-the-great-industrialisation-001
+  field: 基本信息/在位
+  source_id: ch08-industrial-revolution
+  source_span: L663
+  original_quote: 1689年彼得大帝（Peter the Great, 1672—1725年）开始了对俄罗斯的统治，他意识到了建立强大陆军和海军以巩固俄罗斯在西方地位的必要性。
+  claim_scope: basic_fact
+  accessed_date: null
+- evidence_id: evd-peter-the-great-industrialisation-002
+  field: 创作过程/西巡
+  source_id: ch08-industrial-revolution
+  source_span: L663
+  original_quote: 他到荷兰和英国进修船舶建造，并且访问了各种工厂和军工厂。
+  claim_scope: basic_fact
+  accessed_date: null
+- evidence_id: evd-peter-the-great-industrialisation-003
+  field: 创作过程/工业
+  source_id: ch08-industrial-revolution
+  source_span: L665
+  original_quote: 为了供应军备，他集中力量发展冶金工业。
+  claim_scope: basic_fact
+  accessed_date: null
+- evidence_id: evd-peter-the-great-industrialisation-004
+  field: 评价与研究/目的
+  source_id: ch08-industrial-revolution
+  source_span: L667
+  original_quote: 俄罗斯发展工业及设计行业的目的并不再是为了满足新消费社会的需求。
+  claim_scope: source_claim
+  accessed_date: null
+- evidence_id: evd-peter-the-great-industrialisation-005
+  field: 评价与研究/局限
+  source_id: ch08-industrial-revolution
+  source_span: L667
+  original_quote: 因此，设计活动主要集中体现于军事生产或 权贵消费的奢侈品上。
+  claim_scope: source_claim
+  accessed_date: null

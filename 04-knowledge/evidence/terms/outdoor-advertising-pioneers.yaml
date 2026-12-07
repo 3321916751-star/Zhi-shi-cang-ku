@@ -1,0 +1,18 @@
+# 证据表 · outdoor-advertising-pioneers
+# 生成：scripts/build_evidence.py（evidence_id / source_id / source_span / original_quote 不要手改）
+# 手填：field =「<字段组>/<项目>」，claim_scope = 五级之一
+# 空 field 或空 claim_scope 视为未登记，check_evidence.py 报 E。
+schema_version: 1
+kind: evidence-table
+ku_id: terms/outdoor-advertising-pioneers.md
+ku_type: term
+doc_id: ch29-latin-america-caribbean
+independence_group: book_ch29-latin-america-caribbean
+evidence:
+- evidence_id: evd-outdoor-advertising-pioneers-001
+  field: 创作过程/先驱
+  source_id: ch29-latin-america-caribbean
+  source_span: L638
+  original_quote: ）、西奥·吉加斯（Theo Gygas，生卒不详）和富尔维奥·朋纳兹（Fulvio Pennacchi, 1905—1992），他的主业是绘画，但是和奥瑟夫一样成为了巴西户外广告发展的先驱。
+  claim_scope: basic_fact
+  accessed_date: null

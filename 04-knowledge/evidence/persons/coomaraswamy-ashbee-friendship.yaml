@@ -1,0 +1,25 @@
+# 证据表 · coomaraswamy-ashbee-friendship
+# 生成：scripts/build_evidence.py（evidence_id / source_id / source_span / original_quote 不要手改）
+# 手填：field =「<字段组>/<项目>」，claim_scope = 五级之一
+# 空 field 或空 claim_scope 视为未登记，check_evidence.py 报 E。
+schema_version: 1
+kind: evidence-table
+ku_id: persons/coomaraswamy-ashbee-friendship.md
+ku_type: person
+doc_id: ch34-asia-india-burma
+independence_group: book_ch34-asia-india-burma
+evidence:
+- evidence_id: evd-coomaraswamy-ashbee-friendship-001
+  field: 创作过程/来源
+  source_id: ch34-asia-india-burma
+  source_span: L65
+  original_quote: 哈弗尔的反工业观点来自研究南亚艺术的锡兰籍英国学者阿南达·肯特·库马拉斯瓦米（Ananda Kentish Coomaraswamy, 1877—1947），他也是查尔斯·阿什比（Charles Ashbee）及其他工艺美术运动相关成员的朋友。
+  claim_scope: basic_fact
+  accessed_date: null
+- evidence_id: evd-coomaraswamy-ashbee-friendship-002
+  field: 创作过程/友谊
+  source_id: ch34-asia-india-burma
+  source_span: L65
+  original_quote: 1907年，库马拉斯瓦米前往奇平坎普登（Chipping Campden），5年前，阿什比在这里成立了一个名为“手工业协会”（the Guild of Handicraft）的工艺美术运动工作室，直到1910年前往印度旅行之前，库马拉斯瓦米都在这里与阿什比讨论工业化的消极后果。
+  claim_scope: basic_fact
+  accessed_date: null

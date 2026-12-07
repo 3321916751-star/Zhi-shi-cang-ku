@@ -1,0 +1,39 @@
+# 证据表 · bezalel-teachers
+# 生成：scripts/build_evidence.py（evidence_id / source_id / source_span / original_quote 不要手改）
+# 手填：field =「<字段组>/<项目>」，claim_scope = 五级之一
+# 空 field 或空 claim_scope 视为未登记，check_evidence.py 报 E。
+schema_version: 1
+kind: evidence-table
+ku_id: persons/bezalel-teachers.md
+ku_type: person
+doc_id: ch32-middle-east
+independence_group: book_ch32-middle-east
+evidence:
+- evidence_id: evd-bezalel-teachers-001
+  field: 创作过程/利林
+  source_id: ch32-middle-east
+  source_span: L369
+  original_quote: 俄国艺术家埃弗兰·摩西·利林（Ephraim Moshe Lilien, 1874—1925）在学校创立时加入，他来到巴勒斯坦并在贝扎雷学校教授艺术，但没有停留太长时间。
+  claim_scope: basic_fact
+  accessed_date: null
+- evidence_id: evd-bezalel-teachers-002
+  field: 创作过程/拉班
+  source_id: ch32-middle-east
+  source_span: L369
+  original_quote: 其他教师来自波兰和俄国，主要有担任贝扎雷模压金属系系主任的 Ze'ev 拉班（Ze'ev Raban, 1890—1970），他曾在慕尼黑应用艺术学校学习；俄国人迈尔·古尔-阿里（Meir Gur-Arie, 1891—1951），他从贝扎雷学校毕业并留校教授牙雕；来自俄国的希姆尔·珀苏（Shmuel Persov, 1885—1961），曾在大马士革学习银丝工艺，之后来到巴勒斯坦并在贝扎雷学校担任银丝工艺系系主任。
+  claim_scope: basic_fact
+  accessed_date: null
+- evidence_id: evd-bezalel-teachers-003
+  field: 创作过程/也门
+  source_id: ch32-middle-east
+  source_span: L369
+  original_quote: 然而，更多在该系工作的教师是 来自也门的犹太人。
+  claim_scope: basic_fact
+  accessed_date: null
+- evidence_id: evd-bezalel-teachers-004
+  field: 创作过程/班戴维
+  source_id: ch32-middle-east
+  source_span: L369
+  original_quote: 希姆尔·班-戴维（Shmuel Ben-David, 1884—1927），是鲍里斯·斯科特兹（Boris Schatz）在索菲亚艺术学校的校友，负责管理贝扎雷织毯工作室。
+  claim_scope: basic_fact
+  accessed_date: null

@@ -1,0 +1,32 @@
+# 证据表 · arabian-peninsula-states
+# 生成：scripts/build_evidence.py（evidence_id / source_id / source_span / original_quote 不要手改）
+# 手填：field =「<字段组>/<项目>」，claim_scope = 五级之一
+# 空 field 或空 claim_scope 视为未登记，check_evidence.py 报 E。
+schema_version: 1
+kind: evidence-table
+ku_id: events/arabian-peninsula-states.md
+ku_type: event
+doc_id: ch32-middle-east
+independence_group: book_ch32-middle-east
+evidence:
+- evidence_id: evd-arabian-peninsula-states-001
+  field: 创作过程/地理
+  source_id: ch32-middle-east
+  source_span: L931
+  original_quote: 阿拉伯半岛由超过100万平方公里的陆地组成，大部分是沙漠地区。
+  claim_scope: basic_fact
+  accessed_date: null
+- evidence_id: evd-arabian-peninsula-states-002
+  field: 创作过程/沙特
+  source_id: ch32-middle-east
+  source_span: L931
+  original_quote: 沙特阿拉伯王国将一些分散的部落聚在一起，于1932年成立了王国。
+  claim_scope: basic_fact
+  accessed_date: null
+- evidence_id: evd-arabian-peninsula-states-003
+  field: 创作过程/也门
+  source_id: ch32-middle-east
+  source_span: L931
+  original_quote: 也门在1918年以前处在奥斯曼帝国的统治下，1918年奥斯曼帝国瓦解后，伊玛目·叶哈雅·穆罕穆德（Imam Yahya Muhammad）自己成立了也门王国。
+  claim_scope: basic_fact
+  accessed_date: null

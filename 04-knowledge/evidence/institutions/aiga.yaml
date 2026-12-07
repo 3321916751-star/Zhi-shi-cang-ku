@@ -1,0 +1,39 @@
+# 证据表 · aiga
+# 生成：scripts/build_evidence.py（evidence_id / source_id / source_span / original_quote 不要手改）
+# 手填：field =「<字段组>/<项目>」，claim_scope = 五级之一
+# 空 field 或空 claim_scope 视为未登记，check_evidence.py 报 E。
+schema_version: 1
+kind: evidence-table
+ku_id: institutions/aiga.md
+ku_type: institution
+doc_id: ch17-modern-design
+independence_group: book_ch17-modern-design
+evidence:
+- evidence_id: evd-aiga-001
+  field: 题名/中文名
+  source_id: ch17-modern-design
+  source_span: L741
+  original_quote: 人们日益注意到高质量商业印刷的重要性，一小部分在字体艺术、海报艺术、书本设计领域 的领军人物和一些印刷厂的老板联合起来，1914年在纽约一起建立了美国平面设计协会(AIGA)。
+  claim_scope: basic_fact
+  accessed_date: null
+- evidence_id: evd-aiga-002
+  field: 创作过程/活动项目
+  source_id: ch17-modern-design
+  source_span: L741
+  original_quote: 美国平面设计协会计划要通过一个大项目提升字体艺术的水平，这个项目包括出版、排版、参与国内外印刷艺术展。
+  claim_scope: basic_fact
+  accessed_date: null
+- evidence_id: evd-aiga-003
+  field: 创作过程/会员
+  source_id: ch17-modern-design
+  source_span: L741
+  original_quote: 最初，他们急需各路人才入会，包括艺术家、印刷商、出版商、蚀刻师、雕刻师、摄影师、平版家、电板工人等。
+  claim_scope: basic_fact
+  accessed_date: null
+- evidence_id: evd-aiga-004
+  field: 创作过程/转向
+  source_id: ch17-modern-design
+  source_span: L741
+  original_quote: 虽然起初可以入会的人员包括印刷技术和设计方面的人员，但是美国平面设计协会逐渐开始激发设计师的兴趣，而不是找那些在出版行业工作的人。
+  claim_scope: basic_fact
+  accessed_date: null

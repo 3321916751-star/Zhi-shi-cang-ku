@@ -1,0 +1,32 @@
+# 证据表 · paul-colin
+# 生成：scripts/build_evidence.py（evidence_id / source_id / source_span / original_quote 不要手改）
+# 手填：field =「<字段组>/<项目>」，claim_scope = 五级之一
+# 空 field 或空 claim_scope 视为未登记，check_evidence.py 报 E。
+schema_version: 1
+kind: evidence-table
+ku_id: persons/paul-colin.md
+ku_type: person
+doc_id: ch22-france
+independence_group: book_ch22-france
+evidence:
+- evidence_id: evd-paul-colin-001
+  field: 基本信息/身份
+  source_id: ch22-france
+  source_span: L347
+  original_quote: 卡桑德拉、卡吕和卢波设计的海报主要面向商业，保罗·柯林擅长描绘音乐厅和夜总会中的演员，正如图鲁斯·劳特累克在上个世纪末所做的那样。
+  claim_scope: basic_fact
+  accessed_date: null
+- evidence_id: evd-paul-colin-002
+  field: 创作过程/题材
+  source_id: ch22-france
+  source_span: L347
+  original_quote: 1925年巴黎音乐厅最流行的表演是黑人舞蹈家和歌手约瑟芬·贝克的表演，柯林描绘了她和一些伴奏的音乐家（彩图14）。
+  claim_scope: basic_fact
+  accessed_date: null
+- evidence_id: evd-paul-colin-003
+  field: 创作过程/教育
+  source_id: ch22-france
+  source_span: L349
+  original_quote: 柯林主要是一名海报设计师，他还开办了一所学校，几千名有抱负的海报设计师在那里接受教育。
+  claim_scope: basic_fact
+  accessed_date: null

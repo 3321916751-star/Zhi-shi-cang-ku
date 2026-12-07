@@ -1,0 +1,32 @@
+# 证据表 · asia-express-train-design
+# 生成：scripts/build_evidence.py（evidence_id / source_id / source_span / original_quote 不要手改）
+# 手填：field =「<字段组>/<项目>」，claim_scope = 五级之一
+# 空 field 或空 claim_scope 视为未登记，check_evidence.py 报 E。
+schema_version: 1
+kind: evidence-table
+ku_id: works/asia-express-train-design.md
+ku_type: work
+doc_id: ch36-asia-japan
+independence_group: book_ch36-asia-japan
+evidence:
+- evidence_id: evd-asia-express-train-design-001
+  field: 创作过程/设施
+  source_id: ch36-asia-japan
+  source_span: L457
+  original_quote: 铁路公司专门为日本游客沿铁路站点建造了宾馆等设施，同时，还在当地建设了学校、医院及其他公共设施。
+  claim_scope: basic_fact
+  accessed_date: null
+- evidence_id: evd-asia-express-train-design-002
+  field: 创作过程/设计
+  source_id: ch36-asia-japan
+  source_span: L457
+  original_quote: 为了鼓励日本及其他国家的游客游览中国东北，列车的设计采用了先进的艺术设计手法，将设计重点放在改进其流线型火车亚洲列车的速度及舒适度上。
+  claim_scope: basic_fact
+  accessed_date: null
+- evidence_id: evd-asia-express-train-design-003
+  field: 创作过程/流线型
+  source_id: ch36-asia-japan
+  source_span: L457
+  original_quote: 流线型手法首次运用，是在日本建造的两列大型的列车的设计上，其目的是提高1934年在中国东北首次运营的载货列 车的现代感和速度（图36.12）。
+  claim_scope: basic_fact
+  accessed_date: null

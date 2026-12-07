@@ -1,0 +1,25 @@
+# 证据表 · basic-design-education-book
+# 生成：scripts/build_evidence.py（evidence_id / source_id / source_span / original_quote 不要手改）
+# 手填：field =「<字段组>/<项目>」，claim_scope = 五级之一
+# 空 field 或空 claim_scope 视为未登记，check_evidence.py 报 E。
+schema_version: 1
+kind: evidence-table
+ku_id: publications/basic-design-education-book.md
+ku_type: publication
+doc_id: ch36-asia-japan
+independence_group: book_ch36-asia-japan
+evidence:
+- evidence_id: evd-basic-design-education-book-001
+  field: 创作过程/出版
+  source_id: ch36-asia-japan
+  source_span: L88
+  original_quote: 1934年，川喜田七郎和小学教师竹由川（Takei Katsuo）（生卒不详）出版了艺术与设计教育的相关书籍，名为《基础设计教育》（Kosei Kyoku Taikei），书中相当详细地介绍了包豪斯项目，还囊括了康丁斯基的翻译作品和约翰·伊 登的教育素材。
+  claim_scope: basic_fact
+  accessed_date: null
+- evidence_id: evd-basic-design-education-book-002
+  field: 创作过程/影响
+  source_id: ch36-asia-japan
+  source_span: L88
+  original_quote: 后来，竹由川和其他教育家将书中颂扬的一些基础艺术教育思想引入到了小学的课程中。
+  claim_scope: basic_fact
+  accessed_date: null

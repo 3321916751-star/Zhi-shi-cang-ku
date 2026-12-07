@@ -1,0 +1,32 @@
+# 证据表 · african-transport-enterprises
+# 生成：scripts/build_evidence.py（evidence_id / source_id / source_span / original_quote 不要手改）
+# 手填：field =「<字段组>/<项目>」，claim_scope = 五级之一
+# 空 field 或空 claim_scope 视为未登记，check_evidence.py 报 E。
+schema_version: 1
+kind: evidence-table
+ku_id: institutions/african-transport-enterprises.md
+ku_type: institution
+doc_id: ch33-africa
+independence_group: book_ch33-africa
+evidence:
+- evidence_id: evd-african-transport-enterprises-001
+  field: 创作过程/技工
+  source_id: ch33-africa
+  source_span: L26
+  original_quote: 一些非洲人经过培训成为机修车间的技工，但欧洲人拥有并经营铁路。
+  claim_scope: basic_fact
+  accessed_date: null
+- evidence_id: evd-african-transport-enterprises-002
+  field: 创作过程/经营
+  source_id: ch33-africa
+  source_span: L26
+  original_quote: 非洲的企业经营着一定数量的运输服务业，但铁路车辆是从国外进口的，汽车、卡车和公共汽车也均购自海外。
+  claim_scope: basic_fact
+  accessed_date: null
+- evidence_id: evd-african-transport-enterprises-003
+  field: 创作过程/油料
+  source_id: ch33-africa
+  source_span: L26
+  original_quote: 汽油由诸如壳牌这样的外国石油公司提供，20世纪20年代末期时，这些公司开始在非洲建设加油站。
+  claim_scope: basic_fact
+  accessed_date: null

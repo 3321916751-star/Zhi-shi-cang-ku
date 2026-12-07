@@ -1,0 +1,25 @@
+# 证据表 · domestic-electrical-expansion
+# 生成：scripts/build_evidence.py（evidence_id / source_id / source_span / original_quote 不要手改）
+# 手填：field =「<字段组>/<项目>」，claim_scope = 五级之一
+# 空 field 或空 claim_scope 视为未登记，check_evidence.py 报 E。
+schema_version: 1
+kind: evidence-table
+ku_id: terms/domestic-electrical-expansion.md
+ku_type: term
+doc_id: ch23-britain
+independence_group: book_ch23-britain
+evidence:
+- evidence_id: evd-domestic-electrical-expansion-001
+  field: 创作过程/推动
+  source_id: ch23-britain
+  source_span: L188
+  original_quote: 在20世纪二三十年代，熨斗、灯具和收音机的新式设计是电器市场扩张的一个原因。
+  claim_scope: basic_fact
+  accessed_date: null
+- evidence_id: evd-domestic-electrical-expansion-002
+  field: 创作过程/商品
+  source_id: ch23-britain
+  source_span: L188
+  original_quote: 英国厂家引进了一大批室内电器商品——取暖器、烤箱、真空吸尘器和厨房设备。
+  claim_scope: basic_fact
+  accessed_date: null

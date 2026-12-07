@@ -1,0 +1,39 @@
+# 证据表 · karel-teige
+# 生成：scripts/build_evidence.py（evidence_id / source_id / source_span / original_quote 不要手改）
+# 手填：field =「<字段组>/<项目>」，claim_scope = 五级之一
+# 空 field 或空 claim_scope 视为未登记，check_evidence.py 报 E。
+schema_version: 1
+kind: evidence-table
+ku_id: persons/karel-teige.md
+ku_type: person
+doc_id: ch25-central-eastern-europe
+independence_group: book_ch25-central-eastern-europe
+evidence:
+- evidence_id: evd-karel-teige-001
+  field: 基本信息/身份
+  source_id: ch25-central-eastern-europe
+  source_span: L199
+  original_quote: 卡雷尔·泰格（Karel Teige）是20世纪二三十年代捷克先锋平面设计的核心理论家。
+  claim_scope: basic_fact
+  accessed_date: null
+- evidence_id: evd-karel-teige-002
+  field: 创作过程/图片诗
+  source_id: ch25-central-eastern-europe
+  source_span: L199
+  original_quote: 泰格认为图片诗是可以代替写作的视觉叙事工具。
+  claim_scope: basic_fact
+  accessed_date: null
+- evidence_id: evd-karel-teige-003
+  field: 创作过程/诗学主义
+  source_id: ch25-central-eastern-europe
+  source_span: L199
+  original_quote: 泰格于1924年将这种理念融入他包含社会与审美两个维度的诗学主义（Poetism）理论中。
+  claim_scope: basic_fact
+  accessed_date: null
+- evidence_id: evd-karel-teige-004
+  field: 创作过程/贡献
+  source_id: ch25-central-eastern-europe
+  source_span: L69
+  original_quote: 泰格在战争间期积极参与到捷克许多关于建筑的辩论中，但他对现代文化的最大贡献在于他作为一名版面设计理论家和书籍期刊的设计家，不仅为他自己，也为其他作家撰写或编辑的书籍报刊进行版式设计。
+  claim_scope: basic_fact
+  accessed_date: null

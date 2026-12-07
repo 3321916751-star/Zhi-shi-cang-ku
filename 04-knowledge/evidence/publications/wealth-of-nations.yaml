@@ -1,0 +1,39 @@
+# 证据表 · wealth-of-nations
+# 生成：scripts/build_evidence.py（evidence_id / source_id / source_span / original_quote 不要手改）
+# 手填：field =「<字段组>/<项目>」，claim_scope = 五级之一
+# 空 field 或空 claim_scope 视为未登记，check_evidence.py 报 E。
+schema_version: 1
+kind: evidence-table
+ku_id: publications/wealth-of-nations.md
+ku_type: publication
+doc_id: ch08-industrial-revolution
+independence_group: book_ch08-industrial-revolution
+evidence:
+- evidence_id: evd-wealth-of-nations-001
+  field: 创作过程/核心主张
+  source_id: ch08-industrial-revolution
+  source_span: L26
+  original_quote: 1776年，亚当·斯密（Adam Smith）在其开创性的政治经济学著作《国富论》（The Wealth of Nations）中称赞自由市场是资本主义这一新经济体系的核心。
+  claim_scope: source_claim
+  accessed_date: null
+- evidence_id: evd-wealth-of-nations-002
+  field: 创作过程/基础设施
+  source_id: ch08-industrial-revolution
+  source_span: L26
+  original_quote: 斯密为雄心勃勃的企业化创新背书正名，肯定建设银行、工厂、运河和铁路等基础设施来促进生产和产品分配的必要性。
+  claim_scope: source_claim
+  accessed_date: null
+- evidence_id: evd-wealth-of-nations-003
+  field: 评价与研究/配套条件
+  source_id: ch08-industrial-revolution
+  source_span: L26
+  original_quote: 保持这样一个体系的稳定运行需要教育的进步和农业的重大改革，这样就可以解放更多的劳动力进入工厂工作。
+  claim_scope: source_claim
+  accessed_date: null
+- evidence_id: evd-wealth-of-nations-004
+  field: 评价与研究/利润
+  source_id: ch08-industrial-revolution
+  source_span: L26
+  original_quote: 另外，这也意味着需要寻找途径，通过降低商品价格来增加利润。
+  claim_scope: basic_fact
+  accessed_date: null

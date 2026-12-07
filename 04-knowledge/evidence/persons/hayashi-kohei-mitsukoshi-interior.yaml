@@ -1,0 +1,39 @@
+# 证据表 · hayashi-kohei-mitsukoshi-interior
+# 生成：scripts/build_evidence.py（evidence_id / source_id / source_span / original_quote 不要手改）
+# 手填：field =「<字段组>/<项目>」，claim_scope = 五级之一
+# 空 field 或空 claim_scope 视为未登记，check_evidence.py 报 E。
+schema_version: 1
+kind: evidence-table
+ku_id: persons/hayashi-kohei-mitsukoshi-interior.md
+ku_type: person
+doc_id: ch36-asia-japan
+independence_group: book_ch36-asia-japan
+evidence:
+- evidence_id: evd-hayashi-kohei-mitsukoshi-interior-001
+  field: 创作过程/聘请
+  source_id: ch36-asia-japan
+  source_span: L100
+  original_quote: 1906年，三越百货聘请草井由一（Hayashi Kohei，生卒不详）为其室内设计师，继而成为第一家拥有室内设计师的百货商场。
+  claim_scope: basic_fact
+  accessed_date: null
+- evidence_id: evd-hayashi-kohei-mitsukoshi-interior-002
+  field: 创作过程/风格
+  source_id: ch36-asia-japan
+  source_span: L100
+  original_quote: 他以日本风格来设计大使馆，却运用传统的西式风格如路易斯十五、詹姆士一世、英式别墅等风格来进行三越百货的家具陈列设计。
+  claim_scope: basic_fact
+  accessed_date: null
+- evidence_id: evd-hayashi-kohei-mitsukoshi-interior-003
+  field: 创作过程/淡化
+  source_id: ch36-asia-japan
+  source_span: L100
+  original_quote: 桑迪指出，草井由一的设计风格是在西式建筑上加入装饰以淡化其所谓的“西式感”。
+  claim_scope: basic_fact
+  accessed_date: null
+- evidence_id: evd-hayashi-kohei-mitsukoshi-interior-004
+  field: 创作过程/消费阶级
+  source_id: ch36-asia-japan
+  source_span: L100
+  original_quote: 草井由一大手笔地运用西式风格，价格昂贵，但它们在三越百货的展示却发挥了巨大的作用，正如桑迪所言，它们孕育了一个新的消费阶级，起初是富裕的中产阶级，继而再到更加广泛的新兴中产阶级。
+  claim_scope: basic_fact
+  accessed_date: null

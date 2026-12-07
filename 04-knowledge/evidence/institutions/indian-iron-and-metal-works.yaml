@@ -1,0 +1,32 @@
+# 证据表 · indian-iron-and-metal-works
+# 生成：scripts/build_evidence.py（evidence_id / source_id / source_span / original_quote 不要手改）
+# 手填：field =「<字段组>/<项目>」，claim_scope = 五级之一
+# 空 field 或空 claim_scope 视为未登记，check_evidence.py 报 E。
+schema_version: 1
+kind: evidence-table
+ku_id: institutions/indian-iron-and-metal-works.md
+ku_type: institution
+doc_id: ch34-asia-india-burma
+independence_group: book_ch34-asia-india-burma
+evidence:
+- evidence_id: evd-indian-iron-and-metal-works-001
+  field: 创作过程/背景
+  source_id: ch34-asia-india-burma
+  source_span: L153
+  original_quote: 无论印度工业设计师及工程师如何缺乏训练，内战时期出现的一大批中小型企业还是在以机器取代手工进行生产，不过，其中大多数企业很快就不复存在，仅有很少的一部分获得了成功。
+  claim_scope: basic_fact
+  accessed_date: null
+- evidence_id: evd-indian-iron-and-metal-works-002
+  field: 创作过程/产品
+  source_id: ch34-asia-india-burma
+  source_span: L153
+  original_quote: 例如，印度钢铁和金属制品有限公司生产圆铁钉、铁丝网及其他相关商品，1908年成立的派萨基金玻璃工坊（the Paisa Fund Glass Works）位于马哈拉施特拉邦的德来冈市，是第一家以玻璃容 器生产为主的工厂。
+  claim_scope: basic_fact
+  accessed_date: null
+- evidence_id: evd-indian-iron-and-metal-works-003
+  field: 创作过程/重建
+  source_id: ch34-asia-india-burma
+  source_span: L161
+  original_quote: 如同国外的大型企业一样，塔塔公司在发展中还需要一些能够生产钢铁制品的公司，其中一些也取得了显著的成功，如上述开始于20 世纪30年代的印度钢铁和金属制品有限公司，是以一家10年前倒闭的公司为基础建立的。
+  claim_scope: basic_fact
+  accessed_date: null

@@ -1,0 +1,19 @@
+# 证据表 · akzidenz-grotesk
+# 生成：scripts/build_evidence.py（evidence_id / source_id / source_span / original_quote 不要手改）
+# 手填：field =「<字段组>/<项目>」，claim_scope = 五级之一
+# 空 field 或空 claim_scope 视为未登记，check_evidence.py 报 E。
+schema_version: 1
+kind: evidence-table
+ku_id: works/akzidenz-grotesk.md
+ku_type: work
+doc_id: ch21-weimar-germany
+independence_group: book_ch21-weimar-germany
+evidence:
+- evidence_id: evd-akzidenz-grotesk-001
+  field: 基本信息/类型
+  source_id: ch21-weimar-germany
+  source_span: L483
+  original_quote: 字体设计师的地位有所不同，在20世纪20年代间，德国产生了一大批现代字体，其中有一些后来在海外得到了广泛地运用，“商业异体”（Akzidenz Grotesk）是德国早期的无衬线字体样式，它于19世纪晚期被停止使用，随后就出现了德国最早的现代几何形式无衬线字体“几何体”（Erbar），这种字体是雅各布·艾尔巴尔（Jacob Erbar, 1878—1935）在1926年设计的，这位设计师曾追随爱德华·约翰斯顿（Edward
+    Johnston）曾经的学生安娜·西蒙斯（Anna Simons）学习，1908年，在为伦敦地下铁设计之前，爱德华创造了他的第一款无衬线字体（Feder-Grotesk）。
+  claim_scope: basic_fact
+  accessed_date: null

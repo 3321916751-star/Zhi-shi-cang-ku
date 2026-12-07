@@ -1,0 +1,39 @@
+# 证据表 · normandie
+# 生成：scripts/build_evidence.py（evidence_id / source_id / source_span / original_quote 不要手改）
+# 手填：field =「<字段组>/<项目>」，claim_scope = 五级之一
+# 空 field 或空 claim_scope 视为未登记，check_evidence.py 报 E。
+schema_version: 1
+kind: evidence-table
+ku_id: works/normandie.md
+ku_type: work
+doc_id: ch22-france
+independence_group: book_ch22-france
+evidence:
+- evidence_id: evd-normandie-001
+  field: 基本信息/首航
+  source_id: ch22-france
+  source_span: L255
+  original_quote: 这艘船1931年开始工作，但它的装备配置，包括所有机器和室内装饰直到1935年年初首航才彻底完成。
+  claim_scope: basic_fact
+  accessed_date: null
+- evidence_id: evd-normandie-002
+  field: 创作过程/结构
+  source_id: ch22-france
+  source_span: L255
+  original_quote: 诺曼底号在结构上有很多创新，特别是俄国移民船舶建筑师弗拉迪米尔·亚克维奇（Vladimir Yourkevitch, 1885—1964）设计的两端狭窄的船体和水下的球首，亚克维奇曾经设计俄国战舰，以开发现代船体而闻名。
+  claim_scope: basic_fact
+  accessed_date: null
+- evidence_id: evd-normandie-003
+  field: 创作过程/资金
+  source_id: ch22-france
+  source_span: L257
+  original_quote: 政府在室内设计上花费的巨额资金支持聘请了上百名设计师和工艺师。
+  claim_scope: basic_fact
+  accessed_date: null
+- evidence_id: evd-normandie-004
+  field: 评价与研究/定位
+  source_id: ch22-france
+  source_span: L261
+  original_quote: 虽然客船未来的设计最终倾向更加民主而不是贵族化的布局和室内设计，但“诺曼底”号为轮船室内设计制定了一个未来设计都不得不参照的高标准。
+  claim_scope: basic_fact
+  accessed_date: null

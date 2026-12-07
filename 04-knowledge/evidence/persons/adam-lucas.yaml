@@ -1,0 +1,53 @@
+# 证据表 · adam-lucas
+# 生成：scripts/build_evidence.py（evidence_id / source_id / source_span / original_quote 不要手改）
+# 手填：field =「<字段组>/<项目>」，claim_scope = 五级之一
+# 空 field 或空 claim_scope 视为未登记，check_evidence.py 报 E。
+schema_version: 1
+kind: evidence-table
+ku_id: persons/adam-lucas.md
+ku_type: person
+doc_id: ch04-medieval-islamic
+independence_group: book_ch04-medieval-islamic
+evidence:
+- evidence_id: evd-adam-lucas-001
+  field: 职业与生平履历/学术立场
+  source_id: ch04-medieval-islamic
+  source_span: L78
+  original_quote: 亚当·卢卡斯（Adam Lucas）等学者曾质疑一些科技史学家提出的观点，即中世纪水磨的使用被视为工业革命的一种早期形式。
+  claim_scope: interpretive_claim
+  accessed_date: null
+- evidence_id: evd-adam-lucas-002
+  field: 职业与生平履历/判断依据一
+  source_id: ch04-medieval-islamic
+  source_span: L78
+  original_quote: 卢卡斯指出这些水磨的数量不仅比此前宣称的少，而且这一工 具已经在希腊人、罗马人、中国人以及伊斯兰社会的民众中得到广泛应用。
+  claim_scope: interpretive_claim
+  accessed_date: null
+- evidence_id: evd-adam-lucas-003
+  field: 作品/论断：技术地理
+  source_id: ch04-medieval-islamic
+  source_span: L83
+  original_quote: 卢卡斯指出，英国、法国及意大利是这一时期科技最为发达的地区。
+  claim_scope: interpretive_claim
+  accessed_date: null
+- evidence_id: evd-adam-lucas-004
+  field: 作品/论断：产品谱系
+  source_id: ch04-medieval-islamic
+  source_span: L83
+  original_quote: 卢卡斯提到，西欧将水磨用于生产17种不同产品的生产，包括麦芽、呢绒、皮革、大麻、铁、木材、丝绸、橄榄油、矿石、电线及颜料等。
+  claim_scope: interpretive_claim
+  accessed_date: null
+- evidence_id: evd-adam-lucas-005
+  field: 作品/论断：劳动效果
+  source_id: ch04-medieval-islamic
+  source_span: L83
+  original_quote: 卢卡斯认为，水 磨在这些行业的使用解放了一批工人，使他们可以从事其他工作，恰似蒸汽机在工业革命中所起的作用。
+  claim_scope: interpretive_claim
+  accessed_date: null
+- evidence_id: evd-adam-lucas-006
+  field: 作品/论断：传播年代
+  source_id: ch04-medieval-islamic
+  source_span: L197
+  original_quote: 历史学家亚当·卢卡斯曾写道，水磨最早于7世纪传入地中海地区。
+  claim_scope: interpretive_claim
+  accessed_date: null

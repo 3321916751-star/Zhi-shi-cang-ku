@@ -1,0 +1,32 @@
+# 证据表 · red-seal-ships
+# 生成：scripts/build_evidence.py（evidence_id / source_id / source_span / original_quote 不要手改）
+# 手填：field =「<字段组>/<项目>」，claim_scope = 五级之一
+# 空 field 或空 claim_scope 视为未登记，check_evidence.py 报 E。
+schema_version: 1
+kind: evidence-table
+ku_id: works/red-seal-ships.md
+ku_type: work
+doc_id: ch07-cultural-encounters
+independence_group: book_ch07-cultural-encounters
+evidence:
+- evidence_id: evd-red-seal-ships-001
+  field: 基本信息/授权
+  source_id: ch07-cultural-encounters
+  source_span: L476
+  original_quote: 日本人还有其他类型的船只，如带有武装的朱印（Red Seal）船经德川幕府授予朱印，可以经营海外贸易。
+  claim_scope: basic_fact
+  accessed_date: null
+- evidence_id: evd-red-seal-ships-002
+  field: 创作过程/设计
+  source_id: ch07-cultural-encounters
+  source_span: L476
+  original_quote: 朱印船比葡萄牙克拉克商船稍小，它结合了西方、日本和中国的船舶设计。
+  claim_scope: basic_fact
+  accessed_date: null
+- evidence_id: evd-red-seal-ships-003
+  field: 创作过程/订购
+  source_id: ch07-cultural-encounters
+  source_span: L476
+  original_quote: 在建立起与东南亚的贸易之后，富裕的日本商业家族掌握着船只，他们不断从暹罗的大城府（Ayutthaya）订购新的船只，因为那里不仅可以保证优秀的船舶建造质量，还有高品质的暹罗木材。
+  claim_scope: basic_fact
+  accessed_date: null

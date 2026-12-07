@@ -1,0 +1,32 @@
+# 证据表 · mendelsohn-new-bezalel
+# 生成：scripts/build_evidence.py（evidence_id / source_id / source_span / original_quote 不要手改）
+# 手填：field =「<字段组>/<项目>」，claim_scope = 五级之一
+# 空 field 或空 claim_scope 视为未登记，check_evidence.py 报 E。
+schema_version: 1
+kind: evidence-table
+ku_id: persons/mendelsohn-new-bezalel.md
+ku_type: person
+doc_id: ch32-middle-east
+independence_group: book_ch32-middle-east
+evidence:
+- evidence_id: evd-mendelsohn-new-bezalel-001
+  field: 创作过程/成员
+  source_id: ch32-middle-east
+  source_span: L495
+  original_quote: 新贝扎雷的执行委员会成员包括建筑师艾里特·门德尔松（Erich Mendelsohn, 1887—1953），他在德国时曾经名声大噪，代表作是为工业建筑所画的表现主义草图，以及已完成的波茨坦的爱因斯坦塔、柏林的 Schocken 百货大楼和 Universum 电影院。
+  claim_scope: basic_fact
+  accessed_date: null
+- evidence_id: evd-mendelsohn-new-bezalel-002
+  field: 创作过程/苏联
+  source_id: ch32-middle-east
+  source_span: L495
+  original_quote: 门德尔松曾随其他德国的理想主义者一起前往苏联，并于 1926 年设计了圣彼得堡的红旗纺织厂（the Red Flag Textile Factory）。
+  claim_scope: basic_fact
+  accessed_date: null
+- evidence_id: evd-mendelsohn-new-bezalel-003
+  field: 创作过程/巴勒斯坦
+  source_id: ch32-middle-east
+  source_span: L495
+  original_quote: 在巴勒斯坦期间（1935—1941），门德尔松作为一名现代风格的建筑师将现代风格引入这里，与之前的地方长官罗纳德·斯托尔斯 爵士（Sir Roland Storrs）的浪漫的传统主义背道而驰。
+  claim_scope: basic_fact
+  accessed_date: null

@@ -1,0 +1,60 @@
+# 证据表 · cuban-cigar-labels
+# 生成：scripts/build_evidence.py（evidence_id / source_id / source_span / original_quote 不要手改）
+# 手填：field =「<字段组>/<项目>」，claim_scope = 五级之一
+# 空 field 或空 claim_scope 视为未登记，check_evidence.py 报 E。
+schema_version: 1
+kind: evidence-table
+ku_id: terms/cuban-cigar-labels.md
+ku_type: term
+doc_id: ch15-other-industrialization
+independence_group: book_ch15-other-industrialization
+evidence:
+- evidence_id: evd-cuban-cigar-labels-001
+  field: 题名/中文名
+  source_id: ch15-other-industrialization
+  source_span: L273
+  original_quote: 在西班牙占领时期，蔗糖一直是主要的出口商品，而雪茄是古巴最成功的工业产品。
+  claim_scope: basic_fact
+  accessed_date: null
+- evidence_id: evd-cuban-cigar-labels-002
+  field: 基本信息/工艺
+  source_id: ch15-other-industrialization
+  source_span: L273
+  original_quote: 在古巴，这些平版印刷商标使用了11种色彩，而每一种都需要准备单独的一块巴伐利亚石灰石。
+  claim_scope: basic_fact
+  accessed_date: null
+- evidence_id: evd-cuban-cigar-labels-003
+  field: 基本信息/包装
+  source_id: ch15-other-industrialization
+  source_span: L273
+  original_quote: 商标被贴在雪松木盒子上，这种盒子成为古巴雪茄的标准包装。
+  claim_scope: basic_fact
+  accessed_date: null
+- evidence_id: evd-cuban-cigar-labels-004
+  field: 创作过程/商标
+  source_id: ch15-other-industrialization
+  source_span: L273
+  original_quote: 他们将公司的徽标印在盒子上，而西班牙移民雷蒙·阿隆尼（Ramon Allones，生卒年不详）则开始在他始创于1837年的雪茄品牌上使用多彩的平版印刷标志。
+  claim_scope: basic_fact
+  accessed_date: null
+- evidence_id: evd-cuban-cigar-labels-005
+  field: 创作过程/图像
+  source_id: ch15-other-industrialization
+  source_span: L275
+  original_quote: 弗兰斯·哈尔斯（Franz Hals）、华托（Watteau）、提埃坡罗（Tiepolo）以及其他许多画家都成为图像来源，他们的画被用在精致的商标设计中，与富于装饰性的字体和丰裕的阿拉伯装饰图案合而为一。
+  claim_scope: basic_fact
+  accessed_date: null
+- evidence_id: evd-cuban-cigar-labels-006
+  field: 创作过程/品牌名
+  source_id: ch15-other-industrialization
+  source_span: L275
+  original_quote: 品牌名称各式各样，有著名的历史人物，如宾虚（Ben Hur），还有莎士比亚戏剧中的角色，如罗密欧与朱丽叶，这实际上是最著名的品牌之一。
+  claim_scope: basic_fact
+  accessed_date: null
+- evidence_id: evd-cuban-cigar-labels-007
+  field: 创作过程/条带
+  source_id: ch15-other-industrialization
+  source_span: L275
+  original_quote: 它充当了一种附加的包装元素，用以标识品牌。
+  claim_scope: basic_fact
+  accessed_date: null

@@ -1,0 +1,32 @@
+# 证据表 · charles-kettering
+# 生成：scripts/build_evidence.py（evidence_id / source_id / source_span / original_quote 不要手改）
+# 手填：field =「<字段组>/<项目>」，claim_scope = 五级之一
+# 空 field 或空 claim_scope 视为未登记，check_evidence.py 报 E。
+schema_version: 1
+kind: evidence-table
+ku_id: persons/charles-kettering.md
+ku_type: person
+doc_id: ch17-modern-design
+independence_group: book_ch17-modern-design
+evidence:
+- evidence_id: evd-charles-kettering-001
+  field: 题名/中文名
+  source_id: ch17-modern-design
+  source_span: L129
+  original_quote: 查尔斯·凯特林（Charles Kettering, 1876—1958年）看到了汽车工程领域有待提升的空间，于是他在1909年离开了国家先进出纳公司，并与人合办了代顿工程试验公司（德科），以期设 计车载电器设备。
+  claim_scope: basic_fact
+  accessed_date: null
+- evidence_id: evd-charles-kettering-002
+  field: 创作过程/发明
+  source_id: ch17-modern-design
+  source_span: L129
+  original_quote: 在德科改进了汽车的照明和点火系统并发明了电启动后，这项发明在1912年被凯迪拉克使用。
+  claim_scope: basic_fact
+  accessed_date: null
+- evidence_id: evd-charles-kettering-003
+  field: 创作过程/并入
+  source_id: ch17-modern-design
+  source_span: L129
+  original_quote: 1916年，德科成为通用汽车的子公司，开始服务于除凯迪拉克以外的其他大型汽车品牌。
+  claim_scope: basic_fact
+  accessed_date: null

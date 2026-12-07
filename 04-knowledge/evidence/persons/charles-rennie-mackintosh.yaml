@@ -1,0 +1,47 @@
+# 证据表 · charles-rennie-mackintosh
+# 生成：scripts/build_evidence.py（evidence_id / source_id / source_span / original_quote 不要手改）
+# 手填：field =「<字段组>/<项目>」，claim_scope = 五级之一
+# 空 field 或空 claim_scope 视为未登记，check_evidence.py 报 E。
+schema_version: 1
+kind: evidence-table
+ku_id: persons/charles-rennie-mackintosh.md
+ku_type: person
+doc_id: ch12-art-nouveau
+independence_group: book_ch12-art-nouveau
+evidence:
+- evidence_id: evd-charles-rennie-mackintosh-001
+  field: 题名/中文名
+  source_id: ch12-art-nouveau
+  source_span: L292
+  original_quote: 除了所有这些本土活动外，格拉斯哥学院在海外最为人知的代表是一个小组，包括玛格丽特 （Margaret, 1865—1933年）和弗朗西斯·麦克唐纳（Frances Macdonald, 1873—1921年），她们嫁给了同窗查尔斯·雷尼·麦金托什（Charles Rennie Mackintosh, 1868—1928年）和赫伯特·麦克奈尔（Herbert MacNair,
+    1870—1945年）。
+  claim_scope: basic_fact
+  accessed_date: null
+- evidence_id: evd-charles-rennie-mackintosh-002
+  field: 创作过程/格拉斯哥艺术学院
+  source_id: ch12-art-nouveau
+  source_span: L296
+  original_quote: 1896 年，在成功获得新格拉斯哥艺术学院大楼的设计项目后，麦金托什开始把自己定义为一名建筑师，他负责这个项目的阳台设计一直到 1909 年（图 12.14）。
+  claim_scope: basic_fact
+  accessed_date: null
+- evidence_id: evd-charles-rennie-mackintosh-003
+  field: 创作过程/格拉斯哥艺术学院
+  source_id: ch12-art-nouveau
+  source_span: L296
+  original_quote: 对于麦金托什而言，装饰是有节制的，严格从属于建筑甚至是一件家具的结构。
+  claim_scope: source_claim
+  accessed_date: null
+- evidence_id: evd-charles-rennie-mackintosh-004
+  field: 创作过程/方格子
+  source_id: ch12-art-nouveau
+  source_span: L309
+  original_quote: “艺术爱好者之家”中的许多元素被吸收到麦金托什为出版商瓦尔特·布兰奇（Walter Blackie）设计的“希尔住宅”（Hill House）中。
+  claim_scope: basic_fact
+  accessed_date: null
+- evidence_id: evd-charles-rennie-mackintosh-005
+  field: 创作过程/茶馆家具
+  source_id: ch12-art-nouveau
+  source_span: L324
+  original_quote: 麦金托什的一些最有特色的家具就是为这些茶馆所设计的，这些家具为设计师提供了比家用家具市场所能接受的一些更具想象力东西的可能。
+  claim_scope: basic_fact
+  accessed_date: null

@@ -1,0 +1,46 @@
+# 证据表 · kana-syllabaries
+# 生成：scripts/build_evidence.py（evidence_id / source_id / source_span / original_quote 不要手改）
+# 手填：field =「<字段组>/<项目>」，claim_scope = 五级之一
+# 空 field 或空 claim_scope 视为未登记，check_evidence.py 报 E。
+schema_version: 1
+kind: evidence-table
+ku_id: terms/kana-syllabaries.md
+ku_type: term
+doc_id: ch05-asia-africa-americas
+independence_group: book_ch05-asia-africa-americas
+evidence:
+- evidence_id: evd-kana-syllabaries-001
+  field: 基本信息/年代
+  source_id: ch05-asia-africa-americas
+  source_span: L129
+  original_quote: 在9世纪，在简化汉字的基础上，他们又创建了两个音节表——平假名和片假名，用此来代表语音。
+  claim_scope: basic_fact
+  accessed_date: null
+- evidence_id: evd-kana-syllabaries-002
+  field: 释义/平假名来源
+  source_id: ch05-asia-africa-americas
+  source_span: L131
+  original_quote: 平假名文字来源于中国书法的草书。
+  claim_scope: basic_fact
+  accessed_date: null
+- evidence_id: evd-kana-syllabaries-003
+  field: 历史用法/性别分工
+  source_id: ch05-asia-africa-americas
+  source_span: L131
+  original_quote: 在采用音节表之前，日本人用中国常规文字（楷书）书写，这被称为“男手”（otokode）或男性书写，而女性使用名为“sosho”的草书。
+  claim_scope: source_claim
+  accessed_date: null
+- evidence_id: evd-kana-syllabaries-004
+  field: 历史用法/onnade
+  source_id: ch05-asia-africa-americas
+  source_span: L131
+  original_quote: 因此，平假名最初在女性之间流行，由于女性的采用，它被称为“onnade”或女性书写。
+  claim_scope: source_claim
+  accessed_date: null
+- evidence_id: evd-kana-syllabaries-005
+  field: 评价与研究/书面日语
+  source_id: ch05-asia-africa-americas
+  source_span: L131
+  original_quote: 最终，一种由数千个中文汉字加假名组合而成的混合书写方式成为书面日语的标准。
+  claim_scope: source_claim
+  accessed_date: null

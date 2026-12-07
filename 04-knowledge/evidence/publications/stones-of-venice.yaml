@@ -1,0 +1,39 @@
+# 证据表 · stones-of-venice
+# 生成：scripts/build_evidence.py（evidence_id / source_id / source_span / original_quote 不要手改）
+# 手填：field =「<字段组>/<项目>」，claim_scope = 五级之一
+# 空 field 或空 claim_scope 视为未登记，check_evidence.py 报 E。
+schema_version: 1
+kind: evidence-table
+ku_id: publications/stones-of-venice.md
+ku_type: publication
+doc_id: ch10-arts-crafts
+independence_group: book_ch10-arts-crafts
+evidence:
+- evidence_id: evd-stones-of-venice-001
+  field: 基本信息/出版年
+  source_id: ch10-arts-crafts
+  source_span: L11
+  original_quote: 1853年，他出版了《威尼斯之石》（The Stones of Venice），此书延续了普金（A. W. N. Pugin）几年前关于哥特艺术的论断。
+  claim_scope: basic_fact
+  accessed_date: null
+- evidence_id: evd-stones-of-venice-002
+  field: 创作过程/与普金关系
+  source_id: ch10-arts-crafts
+  source_span: L11
+  original_quote: 但是拉斯金支持较为适度的威尼斯哥特式，而不是启迪了普金大多数设计的大教堂的新哥特式。
+  claim_scope: source_claim
+  accessed_date: null
+- evidence_id: evd-stones-of-venice-003
+  field: 创作过程/与普金关系
+  source_id: ch10-arts-crafts
+  source_span: L11
+  original_quote: 拉斯金并不是普金那样的虔诚信徒，他对宣扬一种宗教风格并无兴趣。
+  claim_scope: interpretive_claim
+  accessed_date: null
+- evidence_id: evd-stones-of-venice-004
+  field: 评价与研究/重点
+  source_id: ch10-arts-crafts
+  source_span: L11
+  original_quote: 在他的著名章节“哥特的天性”（The Nature of Gothic）中，他越过风格而指向威尼斯建造者的劳动实践，赞扬手与眼之间错综复杂的关系，他
+  claim_scope: source_claim
+  accessed_date: null

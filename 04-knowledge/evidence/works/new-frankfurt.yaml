@@ -1,0 +1,32 @@
+# 证据表 · new-frankfurt
+# 生成：scripts/build_evidence.py（evidence_id / source_id / source_span / original_quote 不要手改）
+# 手填：field =「<字段组>/<项目>」，claim_scope = 五级之一
+# 空 field 或空 claim_scope 视为未登记，check_evidence.py 报 E。
+schema_version: 1
+kind: evidence-table
+ku_id: works/new-frankfurt.md
+ku_type: work
+doc_id: ch21-weimar-germany
+independence_group: book_ch21-weimar-germany
+evidence:
+- evidence_id: evd-new-frankfurt-001
+  field: 基本信息/领导者
+  source_id: ch21-weimar-germany
+  source_span: L381
+  original_quote: 梅组建了一个名为“新法兰克福”（The New Frankfurt）的多学科设计团队，其中包括建筑师、规划师、家具设计师和图形设计师。
+  claim_scope: basic_fact
+  accessed_date: null
+- evidence_id: evd-new-frankfurt-002
+  field: 创作过程/方法
+  source_id: ch21-weimar-germany
+  source_span: L381
+  original_quote: 在面对这样一个巨大的项目时，他计划采用一些方式来削减技术成本，比如制作模块化的门窗和其他建筑组件，可拼搭组合的地板预制件，以及特定位置上使用的混凝土预制墙板。
+  claim_scope: basic_fact
+  accessed_date: null
+- evidence_id: evd-new-frankfurt-003
+  field: 评价与研究/定位
+  source_id: ch21-weimar-germany
+  source_span: L402
+  original_quote: 标示系统组合而成的城市整体环境设计项目。
+  claim_scope: basic_fact
+  accessed_date: null

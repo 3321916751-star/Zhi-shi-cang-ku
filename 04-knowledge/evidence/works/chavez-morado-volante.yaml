@@ -1,0 +1,25 @@
+# 证据表 · chavez-morado-volante
+# 生成：scripts/build_evidence.py（evidence_id / source_id / source_span / original_quote 不要手改）
+# 手填：field =「<字段组>/<项目>」，claim_scope = 五级之一
+# 空 field 或空 claim_scope 视为未登记，check_evidence.py 报 E。
+schema_version: 1
+kind: evidence-table
+ku_id: works/chavez-morado-volante.md
+ku_type: work
+doc_id: ch29-latin-america-caribbean
+independence_group: book_ch29-latin-america-caribbean
+evidence:
+- evidence_id: evd-chavez-morado-volante-001
+  field: 创作过程/主张
+  source_id: ch29-latin-america-caribbean
+  source_span: L441
+  original_quote: 另一张由乔斯·查韦斯·莫拉多完成的volante则促进平面图形宣传成为一 种联合社区反抗压迫的有效手段。
+  claim_scope: basic_fact
+  accessed_date: null
+- evidence_id: evd-chavez-morado-volante-002
+  field: 创作过程/场景
+  source_id: ch29-latin-america-caribbean
+  source_span: L441
+  original_quote: 这幅亚麻油毡雕版印制图形刻画了一个男人，与另一个手持套索的牛仔相伴，正将靴子递给一位老枪手的场景。
+  claim_scope: basic_fact
+  accessed_date: null

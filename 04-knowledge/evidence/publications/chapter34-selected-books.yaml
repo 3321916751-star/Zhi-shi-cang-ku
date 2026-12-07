@@ -1,0 +1,32 @@
+# 证据表 · chapter34-selected-books
+# 生成：scripts/build_evidence.py（evidence_id / source_id / source_span / original_quote 不要手改）
+# 手填：field =「<字段组>/<项目>」，claim_scope = 五级之一
+# 空 field 或空 claim_scope 视为未登记，check_evidence.py 报 E。
+schema_version: 1
+kind: evidence-table
+ku_id: publications/chapter34-selected-books.md
+ku_type: publication
+doc_id: ch34-asia-india-burma
+independence_group: book_ch34-asia-india-burma
+evidence:
+- evidence_id: evd-chapter34-selected-books-001
+  field: 创作过程/亚洲艺术
+  source_id: ch34-asia-india-burma
+  source_span: L316
+  original_quote: 'Clark, John. Modern Asian Art. Honolulu: University of Hawaii Press, 1998.'
+  claim_scope: basic_fact
+  accessed_date: null
+- evidence_id: evd-chapter34-selected-books-002
+  field: 创作过程/企业
+  source_id: ch34-asia-india-burma
+  source_span: L328
+  original_quote: 'Davenport-Hines, R. P. T. and Geoffrey Jones, British Business in Asia since 1860. Cambridge: Cambridge University Press, 1989.'
+  claim_scope: basic_fact
+  accessed_date: null
+- evidence_id: evd-chapter34-selected-books-003
+  field: 创作过程/电影
+  source_id: ch34-asia-india-burma
+  source_span: L347
+  original_quote: 'Barnouw, Erik and S. Krishnaswamy. Indian Film, 2nd ed. New York, Oxford, and New Delhi: Oxford University Press, 1980.'
+  claim_scope: basic_fact
+  accessed_date: null

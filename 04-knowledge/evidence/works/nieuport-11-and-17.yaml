@@ -1,0 +1,18 @@
+# 证据表 · nieuport-11-and-17
+# 生成：scripts/build_evidence.py（evidence_id / source_id / source_span / original_quote 不要手改）
+# 手填：field =「<字段组>/<项目>」，claim_scope = 五级之一
+# 空 field 或空 claim_scope 视为未登记，check_evidence.py 报 E。
+schema_version: 1
+kind: evidence-table
+ku_id: works/nieuport-11-and-17.md
+ku_type: work
+doc_id: ch19-first-world-war
+independence_group: book_ch19-first-world-war
+evidence:
+- evidence_id: evd-nieuport-11-and-17-001
+  field: 基本信息/型号
+  source_id: ch19-first-world-war
+  source_span: L46
+  original_quote: 其中法国军用“纽波特11”（Nieuport 11）型号飞机，由于体积小巧被称为“宝宝”（Bébé）或“婴儿”，而接替“纽波特11”型号飞机的“纽波特17”型飞机体积略大，超过其竞争对手福克公司的飞机，事实上，德国最高指挥部复制了它的设计。
+  claim_scope: basic_fact
+  accessed_date: null

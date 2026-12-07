@@ -1,0 +1,32 @@
+# 证据表 · priester-match-poster
+# 生成：scripts/build_evidence.py（evidence_id / source_id / source_span / original_quote 不要手改）
+# 手填：field =「<字段组>/<项目>」，claim_scope = 五级之一
+# 空 field 或空 claim_scope 视为未登记，check_evidence.py 报 E。
+schema_version: 1
+kind: evidence-table
+ku_id: works/priester-match-poster.md
+ku_type: work
+doc_id: ch17-modern-design
+independence_group: book_ch17-modern-design
+evidence:
+- evidence_id: evd-priester-match-poster-001
+  field: 题名/中文名
+  source_id: ch17-modern-design
+  source_span: L259
+  original_quote: 抵达德国柏林后不久，他参加了普里斯特火柴（Priester Match Company）公司发起的海报设计大赛，而这种新的艺术形式也使他成为比赛中的佼佼者。
+  claim_scope: basic_fact
+  accessed_date: null
+- evidence_id: evd-priester-match-poster-002
+  field: 创作过程/图形
+  source_id: ch17-modern-design
+  source_span: L259
+  original_quote: 他的获奖设计作品的成功在于通过木质火柴的堆叠来映射出文字“Priester”，而不是像其他艺术家那样只是将几个大大的字母罗列在海报上。
+  claim_scope: basic_fact
+  accessed_date: null
+- evidence_id: evd-priester-match-poster-003
+  field: 创作过程/背景
+  source_id: ch17-modern-design
+  source_span: L259
+  original_quote: 同时，黑色大理石纹路的背景有些独特，但却与火柴的图样形成了鲜明的对比。
+  claim_scope: basic_fact
+  accessed_date: null

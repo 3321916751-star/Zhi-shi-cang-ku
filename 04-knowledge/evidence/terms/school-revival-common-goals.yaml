@@ -1,0 +1,25 @@
+# 证据表 · school-revival-common-goals
+# 生成：scripts/build_evidence.py（evidence_id / source_id / source_span / original_quote 不要手改）
+# 手填：field =「<字段组>/<项目>」，claim_scope = 五级之一
+# 空 field 或空 claim_scope 视为未登记，check_evidence.py 报 E。
+schema_version: 1
+kind: evidence-table
+ku_id: terms/school-revival-common-goals.md
+ku_type: term
+doc_id: ch31-commonwealth
+independence_group: book_ch31-commonwealth
+evidence:
+- evidence_id: evd-school-revival-common-goals-001
+  field: 创作过程/目标
+  source_id: ch31-commonwealth
+  source_span: L63
+  original_quote: 家具学校和工艺品复兴计划有着许多共同的宗旨，它们都是提高魁北克经济竞争力这一宏伟目标的一部分。
+  claim_scope: basic_fact
+  accessed_date: null
+- evidence_id: evd-school-revival-common-goals-002
+  field: 创作过程/信念
+  source_id: ch31-commonwealth
+  source_span: L63
+  original_quote: 二者皆反对大规模生产模式，并都基于这样一种信念：工艺品生产，无论是昂贵的家具还是廉价的旅游地毯，都比工业文化更符合魁北克人的生活方式。
+  claim_scope: basic_fact
+  accessed_date: null

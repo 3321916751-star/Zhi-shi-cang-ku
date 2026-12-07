@@ -1,0 +1,32 @@
+# 证据表 · mexican-auto-assembly
+# 生成：scripts/build_evidence.py（evidence_id / source_id / source_span / original_quote 不要手改）
+# 手填：field =「<字段组>/<项目>」，claim_scope = 五级之一
+# 空 field 或空 claim_scope 视为未登记，check_evidence.py 报 E。
+schema_version: 1
+kind: evidence-table
+ku_id: terms/mexican-auto-assembly.md
+ku_type: term
+doc_id: ch29-latin-america-caribbean
+independence_group: book_ch29-latin-america-caribbean
+evidence:
+- evidence_id: evd-mexican-auto-assembly-001
+  field: 创作过程/装配
+  source_id: ch29-latin-america-caribbean
+  source_span: L218
+  original_quote: 和拉丁美洲其他地方一样，墨西哥在第二次 世界大战之前未曾制造过自己的汽车，虽然一些主要的美国汽车公司都在当地开设了汽车装配厂。
+  claim_scope: basic_fact
+  accessed_date: null
+- evidence_id: evd-mexican-auto-assembly-002
+  field: 创作过程/装配
+  source_id: ch29-latin-america-caribbean
+  source_span: L218
+  original_quote: 1922年，别克是第一家在当地设厂的企业，1925年是福特汽车公司，克莱斯勒也在1937年前后进入了墨西哥。
+  claim_scope: basic_fact
+  accessed_date: null
+- evidence_id: evd-mexican-auto-assembly-003
+  field: 创作过程/尝试
+  source_id: ch29-latin-america-caribbean
+  source_span: L218
+  original_quote: 该车由一家美国公司制造，并依据阿兹特克文明中心将之命名为阿纳瓦克（Anáhuac），不过总共也只生产了四台。
+  claim_scope: basic_fact
+  accessed_date: null

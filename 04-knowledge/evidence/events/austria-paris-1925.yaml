@@ -1,0 +1,32 @@
+# 证据表 · austria-paris-1925
+# 生成：scripts/build_evidence.py（evidence_id / source_id / source_span / original_quote 不要手改）
+# 手填：field =「<字段组>/<项目>」，claim_scope = 五级之一
+# 空 field 或空 claim_scope 视为未登记，check_evidence.py 报 E。
+schema_version: 1
+kind: evidence-table
+ku_id: events/austria-paris-1925.md
+ku_type: event
+doc_id: ch25-central-eastern-europe
+independence_group: book_ch25-central-eastern-europe
+evidence:
+- evidence_id: evd-austria-paris-1925-001
+  field: 基本信息/性质
+  source_id: ch25-central-eastern-europe
+  source_span: L529
+  original_quote: 相反，政府决定重新回归维也纳的奢侈品生产，并赢得一定声誉。
+  claim_scope: basic_fact
+  accessed_date: null
+- evidence_id: evd-austria-paris-1925-002
+  field: 创作过程/设计
+  source_id: ch25-central-eastern-europe
+  source_span: L529
+  original_quote: 他采用了古典风格对主馆进行设计。
+  claim_scope: basic_fact
+  accessed_date: null
+- evidence_id: evd-austria-paris-1925-003
+  field: 创作过程/结果
+  source_id: ch25-central-eastern-europe
+  source_span: L529
+  original_quote: 尽管奥地利的展品十分奢华，但这些展品并不符合法国公众的消费观，而且在国内受到了一定程度的批评，被认为是一次巨大的失败。
+  claim_scope: basic_fact
+  accessed_date: null

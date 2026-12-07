@@ -1,0 +1,32 @@
+# 证据表 · ottawa-agreement-hong-kong
+# 生成：scripts/build_evidence.py（evidence_id / source_id / source_span / original_quote 不要手改）
+# 手填：field =「<字段组>/<项目>」，claim_scope = 五级之一
+# 空 field 或空 claim_scope 视为未登记，check_evidence.py 报 E。
+schema_version: 1
+kind: evidence-table
+ku_id: events/ottawa-agreement-hong-kong.md
+ku_type: event
+doc_id: ch34-asia-india-burma
+independence_group: book_ch34-asia-india-burma
+evidence:
+- evidence_id: evd-ottawa-agreement-hong-kong-001
+  field: 创作过程/许可
+  source_id: ch34-asia-india-burma
+  source_span: L286
+  original_quote: 1932年的渥太华协定最初允许香港生产商将他们的产品售往海外其他的英国殖民地，之后这一范围扩大到英联邦国家，这不仅打 开了一个全新的市场，还刺激了额外的制造。
+  claim_scope: basic_fact
+  accessed_date: null
+- evidence_id: evd-ottawa-agreement-hong-kong-002
+  field: 创作过程/出口
+  source_id: ch34-asia-india-burma
+  source_span: L286
+  original_quote: 伴随着协议的许可，香港公司成功地向马来西亚、印度及非洲的其他英国殖民地出口了他们制造的产品。
+  claim_scope: basic_fact
+  accessed_date: null
+- evidence_id: evd-ottawa-agreement-hong-kong-003
+  field: 创作过程/协会
+  source_id: ch34-asia-india-burma
+  source_span: L286
+  original_quote: 作为香港工业生产力持续上升的表现，“中国制造商协会（Chinese Manufacturers Association）”于1934年成立，并在不久之后举行了第一届工业产品展览会，在1939年的第二届展览中，工业设计协会已广泛接受了包括现代生产模式、风格和市场营销在内的各项全新理念。
+  claim_scope: basic_fact
+  accessed_date: null

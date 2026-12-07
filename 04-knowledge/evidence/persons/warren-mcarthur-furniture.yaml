@@ -1,0 +1,46 @@
+# 证据表 · warren-mcarthur-furniture
+# 生成：scripts/build_evidence.py（evidence_id / source_id / source_span / original_quote 不要手改）
+# 手填：field =「<字段组>/<项目>」，claim_scope = 五级之一
+# 空 field 或空 claim_scope 视为未登记，check_evidence.py 报 E。
+schema_version: 1
+kind: evidence-table
+ku_id: persons/warren-mcarthur-furniture.md
+ku_type: person
+doc_id: ch28-united-states
+independence_group: book_ch28-united-states
+evidence:
+- evidence_id: evd-warren-mcarthur-furniture-001
+  field: 创作过程/创办
+  source_id: ch28-united-states
+  source_span: L211
+  original_quote: 另一家较小型的金属家具制造公司是由沃伦·麦克阿瑟（Warren McArthur, 1885—1961）1929年在洛杉矶创办的。
+  claim_scope: basic_fact
+  accessed_date: null
+- evidence_id: evd-warren-mcarthur-furniture-002
+  field: 创作过程/创办
+  source_id: ch28-united-states
+  source_span: L211
+  original_quote: 麦克阿瑟原来接受工程师的教育，后来开始生产定制家具，然而很快他找到了连接金属件的新方法，从而便于面向商业市场生产适度批量的家具。
+  claim_scope: basic_fact
+  accessed_date: null
+- evidence_id: evd-warren-mcarthur-furniture-003
+  field: 创作过程/工艺
+  source_id: ch28-united-states
+  source_span: L211
+  original_quote: 使他的家具与众不同的是他使用了一种工艺，使染色层成为金属的一部分而不只是外涂层。
+  claim_scope: basic_fact
+  accessed_date: null
+- evidence_id: evd-warren-mcarthur-furniture-004
+  field: 创作过程/工艺
+  source_id: ch28-united-states
+  source_span: L211
+  original_quote: 因而他销售的家具能具有高尔夫绿、爱丽丝蓝等彩色金属色调。
+  claim_scope: basic_fact
+  accessed_date: null
+- evidence_id: evd-warren-mcarthur-furniture-005
+  field: 创作过程/产品
+  source_id: ch28-united-states
+  source_span: L211
+  original_quote: 他公司最重要的家具之一是麦克阿瑟的户外躺椅，他称之为“太阳法斯特”（Sun Fast），因为它能承受日晒和雨淋。
+  claim_scope: basic_fact
+  accessed_date: null

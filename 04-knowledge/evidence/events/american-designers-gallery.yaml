@@ -1,0 +1,39 @@
+# 证据表 · american-designers-gallery
+# 生成：scripts/build_evidence.py（evidence_id / source_id / source_span / original_quote 不要手改）
+# 手填：field =「<字段组>/<项目>」，claim_scope = 五级之一
+# 空 field 或空 claim_scope 视为未登记，check_evidence.py 报 E。
+schema_version: 1
+kind: evidence-table
+ku_id: events/american-designers-gallery.md
+ku_type: event
+doc_id: ch28-united-states
+independence_group: book_ch28-united-states
+evidence:
+- evidence_id: evd-american-designers-gallery-001
+  field: 创作过程/策略
+  source_id: ch28-united-states
+  source_span: L129
+  original_quote: 这个叫作“美国设计师画廊”的协会1928年举办了第一次展览，与梅西百货的“工业中的艺术展”同年，并且采用了同样的策略，为每个设计师设立了独立的空间。
+  claim_scope: basic_fact
+  accessed_date: null
+- evidence_id: evd-american-designers-gallery-002
+  field: 创作过程/策略
+  source_id: ch28-united-states
+  source_span: L129
+  original_quote: 这种策略以前在欧洲展览中也曾用过，至少可追溯到1900年的巴黎世界博览会，那时塞缪尔·宾为代理的尤金·盖拉德，乔治·德·费 尔以及其他应用艺术家的作品都留了独立的空间。
+  claim_scope: basic_fact
+  accessed_date: null
+- evidence_id: evd-american-designers-gallery-003
+  field: 创作过程/参展
+  source_id: ch28-united-states
+  source_span: L131
+  original_quote: “美国设计师画廊”的第一次展览为各位设计师提供了10个房间以及其他产品的展区。
+  claim_scope: basic_fact
+  accessed_date: null
+- evidence_id: evd-american-designers-gallery-004
+  field: 创作过程/目的
+  source_id: ch28-united-states
+  source_span: L131
+  original_quote: 它的目的是宣传美国设计可能呈现的新面貌。
+  claim_scope: basic_fact
+  accessed_date: null

@@ -1,0 +1,46 @@
+# 证据表 · crown-crystal-glass
+# 生成：scripts/build_evidence.py（evidence_id / source_id / source_span / original_quote 不要手改）
+# 手填：field =「<字段组>/<项目>」，claim_scope = 五级之一
+# 空 field 或空 claim_scope 视为未登记，check_evidence.py 报 E。
+schema_version: 1
+kind: evidence-table
+ku_id: institutions/crown-crystal-glass.md
+ku_type: institution
+doc_id: ch31-commonwealth
+independence_group: book_ch31-commonwealth
+evidence:
+- evidence_id: evd-crown-crystal-glass-001
+  field: 创作过程/AGM
+  source_id: ch31-commonwealth
+  source_span: L383
+  original_quote: 澳大利亚的玻璃制造有限公司（The Australian Glass Manufacturers Co.，简称AGM）通过在全国各地收购其他公司和开设分公司，在澳大利亚获得了垄断地位。
+  claim_scope: basic_fact
+  accessed_date: null
+- evidence_id: evd-crown-crystal-glass-002
+  field: 创作过程/图案
+  source_id: ch31-commonwealth
+  source_span: L383
+  original_quote: 这家公司采用了富有民族主义精神的设计，许多当地野生动物的图案如袋鼠、鸸鹋、笑翠鸟，以及一些植物形象如特洛皮花和法兰绒花，都被用于装饰玻璃制品。
+  claim_scope: basic_fact
+  accessed_date: null
+- evidence_id: evd-crown-crystal-glass-003
+  field: 创作过程/磨砂
+  source_id: ch31-commonwealth
+  source_span: L383
+  original_quote: 该公司还生产一些具有装饰艺术风格的磨砂玻璃制品，让人不由得想起法国设计师雷内·拉利克（René Lalique）的玻璃作品。
+  claim_scope: basic_fact
+  accessed_date: null
+- evidence_id: evd-crown-crystal-glass-004
+  field: 创作过程/嘉年华
+  source_id: ch31-commonwealth
+  source_span: L383
+  original_quote: 比较特别的还有以闪闪发光的绚烂色彩而著称的嘉年华玻璃（Carnival Glass）。
+  claim_scope: basic_fact
+  accessed_date: null
+- evidence_id: evd-crown-crystal-glass-005
+  field: 创作过程/合并
+  source_id: ch31-commonwealth
+  source_span: L383
+  original_quote: 这种玻璃是在1918年至1926年间由澳大利亚水晶玻璃有限公司（Australian Crystal Glass Ltd）制造的，这家公司与AGM的皇冠玻璃厂（AGM's Crown Glass Works）合并为皇冠水晶玻璃公司（Crown Crystal Glass Company），并在20世纪30年代推出了切割水晶，以补充其压制玻璃器皿。
+  claim_scope: basic_fact
+  accessed_date: null

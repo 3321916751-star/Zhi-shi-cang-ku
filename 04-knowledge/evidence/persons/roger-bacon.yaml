@@ -1,0 +1,40 @@
+# 证据表 · roger-bacon
+# 生成：scripts/build_evidence.py（evidence_id / source_id / source_span / original_quote 不要手改）
+# 手填：field =「<字段组>/<项目>」，claim_scope = 五级之一
+# 空 field 或空 claim_scope 视为未登记，check_evidence.py 报 E。
+schema_version: 1
+kind: evidence-table
+ku_id: persons/roger-bacon.md
+ku_type: person
+doc_id: ch04-medieval-islamic
+independence_group: book_ch04-medieval-islamic
+evidence:
+- evidence_id: evd-roger-bacon-001
+  field: 基本信息/生卒
+  source_id: ch04-medieval-islamic
+  source_span: L89
+  original_quote: 相比之下，艺术家维拉尔·德·奥内库尔（Villard de Honnecourt，约1200—1250年）的视野更为开阔，而英国哲学家和方济会修士罗吉尔·培根（Roger Bacon，约1214—1294年）也是如此。
+  claim_scope: basic_fact
+  accessed_date: null
+- evidence_id: evd-roger-bacon-002
+  field: 评价与研究/学界评价
+  source_id: ch04-medieval-islamic
+  source_span: L89
+  original_quote: 很多学 者认为培根是从书本中获得了大量知识，而非通过他所提倡的“科学方法”。
+  claim_scope: interpretive_claim
+  accessed_date: null
+- evidence_id: evd-roger-bacon-003
+  field: 作品/论著
+  source_id: ch04-medieval-islamic
+  source_span: L89
+  original_quote: 1250年培根发表了他的论著《论艺术和自然界的秘密以及论魔法荒诞的信》（Epistola de Secretis Operibus Artis et Naturae, et de Nullitate Magiae），在论著中，他预见了各式各样的未来机器，包括没有桨手的船只、取代动物的可快速移动的汽车、带有人工机翼的飞行机器（像鸟的翅膀一样拍打空气）以及可以沉入水底且不会有任何危险的设备；他还阐述了贤者之石（philosopher's
+    stone，译者注：贤者之石是炼金术的最高境界）的配方以及出现在欧洲的最早的火药配方（最后一种成分用密语表示）。
+  claim_scope: bibliographic_fact
+  accessed_date: null
+- evidence_id: evd-roger-bacon-004
+  field: 教育与师承/老师
+  source_id: ch04-medieval-islamic
+  source_span: L91
+  original_quote: 培根还是第一个系统性讨论光学法则的中世纪作家罗伯特·格罗斯泰斯特（Robert Grosseteste, 1168—1253年）的学生。
+  claim_scope: basic_fact
+  accessed_date: null

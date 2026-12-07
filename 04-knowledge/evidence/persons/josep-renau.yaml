@@ -1,0 +1,32 @@
+# 证据表 · josep-renau
+# 生成：scripts/build_evidence.py（evidence_id / source_id / source_span / original_quote 不要手改）
+# 手填：field =「<字段组>/<项目>」，claim_scope = 五级之一
+# 空 field 或空 claim_scope 视为未登记，check_evidence.py 报 E。
+schema_version: 1
+kind: evidence-table
+ku_id: persons/josep-renau.md
+ku_type: person
+doc_id: ch24-western-southern-europe
+independence_group: book_ch24-western-southern-europe
+evidence:
+- evidence_id: evd-josep-renau-001
+  field: 基本信息/生卒
+  source_id: ch24-western-southern-europe
+  source_span: L754
+  original_quote: 阿图罗·巴利斯特（Arturo Ballester, 1892—1981）和何塞普·雷诺（Josep Renau, 1907—1982）是瓦伦西亚20世纪30年代初商业海报领域和其他平面设计领域里的重要人物。
+  claim_scope: basic_fact
+  accessed_date: null
+- evidence_id: evd-josep-renau-002
+  field: 创作过程/技术
+  source_id: ch24-western-southern-europe
+  source_span: L798
+  original_quote: 内战 期间，雷诺为共产党设计了号召力强大的摄影蒙太奇海报，其中结合了摄影和喷枪技术。
+  claim_scope: basic_fact
+  accessed_date: null
+- evidence_id: evd-josep-renau-003
+  field: 创作过程/内战
+  source_id: ch24-western-southern-europe
+  source_span: L800
+  original_quote: 内战开始后，雷诺加入共和党政府担任美术总干事，在那里他负责监督马德里普拉多(Prado)博物馆许多珍贵绘画的撤离工作，以避免敌人的空袭。
+  claim_scope: basic_fact
+  accessed_date: null

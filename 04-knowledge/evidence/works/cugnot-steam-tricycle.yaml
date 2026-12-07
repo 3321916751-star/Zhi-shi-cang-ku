@@ -1,0 +1,32 @@
+# 证据表 · cugnot-steam-tricycle
+# 生成：scripts/build_evidence.py（evidence_id / source_id / source_span / original_quote 不要手改）
+# 手填：field =「<字段组>/<项目>」，claim_scope = 五级之一
+# 空 field 或空 claim_scope 视为未登记，check_evidence.py 报 E。
+schema_version: 1
+kind: evidence-table
+ku_id: works/cugnot-steam-tricycle.md
+ku_type: work
+doc_id: ch08-industrial-revolution
+independence_group: book_ch08-industrial-revolution
+evidence:
+- evidence_id: evd-cugnot-steam-tricycle-001
+  field: 基本信息/作者
+  source_id: ch08-industrial-revolution
+  source_span: L581
+  original_quote: 尼古拉斯·约瑟夫·古诺（Nicolas-Joseph Cugnot, 1725—1804 年）是一位法国军事工程师，他制造了被认为是第一辆真正机动车的蒸汽三轮车（图 8.15）。
+  claim_scope: basic_fact
+  accessed_date: null
+- evidence_id: evd-cugnot-steam-tricycle-002
+  field: 创作过程/牵引机
+  source_id: ch08-industrial-revolution
+  source_span: L581
+  original_quote: 古诺在 1769 年和 1770 年设计制造的两台用于牵引火炮的蒸汽牵引机内含纽克曼和瓦特独立设计的双缸蒸汽机。
+  claim_scope: basic_fact
+  accessed_date: null
+- evidence_id: evd-cugnot-steam-tricycle-003
+  field: 评价与研究/背景
+  source_id: ch08-industrial-revolution
+  source_span: L581
+  original_quote: 与英国一样，法国在大革命前也有一批热衷于发明创造的工程师，然而他们缺乏资本支持、创业者的野心和中产阶级消费市场来推动发明向实际应用转化。
+  claim_scope: source_claim
+  accessed_date: null

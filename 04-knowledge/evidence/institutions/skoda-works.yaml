@@ -1,0 +1,32 @@
+# 证据表 · skoda-works
+# 生成：scripts/build_evidence.py（evidence_id / source_id / source_span / original_quote 不要手改）
+# 手填：field =「<字段组>/<项目>」，claim_scope = 五级之一
+# 空 field 或空 claim_scope 视为未登记，check_evidence.py 报 E。
+schema_version: 1
+kind: evidence-table
+ku_id: institutions/skoda-works.md
+ku_type: institution
+doc_id: ch25-central-eastern-europe
+independence_group: book_ch25-central-eastern-europe
+evidence:
+- evidence_id: evd-skoda-works-001
+  field: 基本信息/性质
+  source_id: ch25-central-eastern-europe
+  source_span: L141
+  original_quote: 斯柯达公司（Škoda Works）最初制造武器，但在1924年，它收购了成立于1985年，制造自行车的劳林与克里门特公司（Laurin & Klement）。
+  claim_scope: basic_fact
+  accessed_date: null
+- evidence_id: evd-skoda-works-002
+  field: 创作过程/早期
+  source_id: ch25-central-eastern-europe
+  source_span: L141
+  original_quote: 第一款使用斯柯达商标的汽车是豪华的希斯巴诺-苏莎（Hispano-Suiza）轿车，斯柯达公司购买了在捷克斯洛伐克生产该款汽车的许可证。
+  claim_scope: basic_fact
+  accessed_date: null
+- evidence_id: evd-skoda-works-003
+  field: 创作过程/突破
+  source_id: ch25-central-eastern-europe
+  source_span: L141
+  original_quote: 通过于1934年推出的两款汽车斯柯达大众（Škoda Popular）和斯柯达迅捷（Škoda Rapid），斯柯达在20世纪30年代取得了突破。
+  claim_scope: basic_fact
+  accessed_date: null

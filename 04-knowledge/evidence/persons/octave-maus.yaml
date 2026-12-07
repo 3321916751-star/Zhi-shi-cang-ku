@@ -1,0 +1,32 @@
+# 证据表 · octave-maus
+# 生成：scripts/build_evidence.py（evidence_id / source_id / source_span / original_quote 不要手改）
+# 手填：field =「<字段组>/<项目>」，claim_scope = 五级之一
+# 空 field 或空 claim_scope 视为未登记，check_evidence.py 报 E。
+schema_version: 1
+kind: evidence-table
+ku_id: persons/octave-maus.md
+ku_type: person
+doc_id: ch12-art-nouveau
+independence_group: book_ch12-art-nouveau
+evidence:
+- evidence_id: evd-octave-maus-001
+  field: 题名/中文名
+  source_id: ch12-art-nouveau
+  source_span: L29
+  original_quote: 这项事业中心人物是律师奥克托瓦·麦斯（Octave Maus, 1856—1919年），他于1881年创办了评论《现代艺术》（L'Arte Moderne），在这本杂志里，他倡导艺 术对生活各个层面的渗透，就像威廉·莫里斯所做的那样。
+  claim_scope: basic_fact
+  accessed_date: null
+- evidence_id: evd-octave-maus-002
+  field: 创作过程/组织活动
+  source_id: ch12-art-nouveau
+  source_span: L29
+  original_quote: 麦斯成为一个新艺术家组织“二十人”（Société les Vingt，也被称作Les Vingt）的秘书，该组织由20位艺术家组成，他们将自己的作品与著名象征主义艺术家和国外后印象派艺术家如勒东（Redon）、修拉（Seurat）、图鲁斯·劳特累克（Toulouse-Lautrec）、塞尚（Cézanne）和凡·高（Van Gogh）的作品一起展示。
+  claim_scope: basic_fact
+  accessed_date: null
+- evidence_id: evd-octave-maus-003
+  field: 创作过程/早期使用
+  source_id: ch12-art-nouveau
+  source_span: L7
+  original_quote: 然而，更早的使用是在1884年，比利时艺术推动者奥克特瓦·慕斯（Octave Maus）和其他合作者将他们自己称作“Art Nouveau”的追随者，这个词汇在这里只是被理解为一种新的艺术。
+  claim_scope: basic_fact
+  accessed_date: null

@@ -1,0 +1,18 @@
+# 证据表 · mci-split-from-mazoku
+# 生成：scripts/build_evidence.py（evidence_id / source_id / source_span / original_quote 不要手改）
+# 手填：field =「<字段组>/<项目>」，claim_scope = 五级之一
+# 空 field 或空 claim_scope 视为未登记，check_evidence.py 报 E。
+schema_version: 1
+kind: evidence-table
+ku_id: events/mci-split-from-mazoku.md
+ku_type: event
+doc_id: ch36-asia-japan
+independence_group: book_ch36-asia-japan
+evidence:
+- evidence_id: evd-mci-split-from-mazoku-001
+  field: 创作过程/理由
+  source_id: ch36-asia-japan
+  source_span: L45
+  original_quote: 一些旧部官员大力主张农商部一分为二，他们认为经济和贸易在过度强调农业的影响下黯然失色。
+  claim_scope: basic_fact
+  accessed_date: null

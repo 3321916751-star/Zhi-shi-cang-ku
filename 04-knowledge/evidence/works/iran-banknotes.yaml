@@ -1,0 +1,39 @@
+# 证据表 · iran-banknotes
+# 生成：scripts/build_evidence.py（evidence_id / source_id / source_span / original_quote 不要手改）
+# 手填：field =「<字段组>/<项目>」，claim_scope = 五级之一
+# 空 field 或空 claim_scope 视为未登记，check_evidence.py 报 E。
+schema_version: 1
+kind: evidence-table
+ku_id: works/iran-banknotes.md
+ku_type: work
+doc_id: ch32-middle-east
+independence_group: book_ch32-middle-east
+evidence:
+- evidence_id: evd-iran-banknotes-001
+  field: 创作过程/首版
+  source_id: ch32-middle-east
+  source_span: L1005
+  original_quote: 1888年后，第一版波斯纸币在波斯出版发行，当时，英国所有的新东方银行开始在波斯一些城市进行经营。
+  claim_scope: basic_fact
+  accessed_date: null
+- evidence_id: evd-iran-banknotes-002
+  field: 创作过程/特权
+  source_id: ch32-middle-east
+  source_span: L1005
+  original_quote: 一年后，纳赛尔·阿-丁（Naser al-Din）授予波斯帝国银行发行纸币（eskenas）的特权，尽管这家银行是伊丽莎白特许建立的，波斯帝国银行还是 成为了伊朗的国家官方银行。
+  claim_scope: basic_fact
+  accessed_date: null
+- evidence_id: evd-iran-banknotes-003
+  field: 创作过程/印刷
+  source_id: ch32-middle-east
+  source_span: L1005
+  original_quote: 纸币是由英国工厂印刷的，票据经过精雕细琢，配有丰富的装饰物以及纳赛尔·阿-丁（Naser al-Din）、狮子和宝剑（波斯帝国的象征）的轮廓画（图32.45）。
+  claim_scope: basic_fact
+  accessed_date: null
+- evidence_id: evd-iran-banknotes-004
+  field: 创作过程/画像
+  source_id: ch32-middle-east
+  source_span: L1005
+  original_quote: Melli银行在1927年成立后，接受了发行纸币的人物，将早期的设计图换成了包含礼萨国王（Reza Shah）画像的纸币。
+  claim_scope: basic_fact
+  accessed_date: null

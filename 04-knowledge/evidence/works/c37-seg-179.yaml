@@ -1,0 +1,18 @@
+# 证据表 · c37-seg-179
+# 生成：scripts/build_evidence.py（evidence_id / source_id / source_span / original_quote 不要手改）
+# 手填：field =「<字段组>/<项目>」，claim_scope = 五级之一
+# 空 field 或空 claim_scope 视为未登记，check_evidence.py 报 E。
+schema_version: 1
+kind: evidence-table
+ku_id: works/c37-seg-179.md
+ku_type: work
+doc_id: ch37-second-world-war
+independence_group: book_ch37-second-world-war
+evidence:
+- evidence_id: evd-c37-seg-179-001
+  field: 创作过程/要点1
+  source_id: ch37-second-world-war
+  source_span: L507
+  original_quote: 却挽救了无数溺水的飞行员和水手的生命。
+  claim_scope: basic_fact
+  accessed_date: null

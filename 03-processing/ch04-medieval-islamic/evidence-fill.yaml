@@ -1,0 +1,438 @@
+# 第四章证据判读表
+# 键：ku_id → evidence_id → [field, claim_scope]
+# field 与卡上「组/项目」逐字一致；claim_scope 取五级之一。
+# 判读顺序按 00-config/evidence-adaptation.yaml 的 claim_scope_decision_order。
+# 同一句支持多个字段时，field 取主字段，其余写进 04-knowledge/evidence/_review.yml 的 claim_ids。
+fill:
+  persons/abu-bakr.md:
+    evd-abu-bakr-001: [身份/工种位置, source_claim]
+    evd-abu-bakr-002: [作品/水准, source_claim]
+
+  persons/adam-lucas.md:
+    evd-adam-lucas-001: [职业与生平履历/学术立场, interpretive_claim]
+    evd-adam-lucas-002: [职业与生平履历/判断依据一, interpretive_claim]
+    evd-adam-lucas-003: [作品/论断：技术地理, interpretive_claim]
+    evd-adam-lucas-004: [作品/论断：产品谱系, interpretive_claim]
+    evd-adam-lucas-005: [作品/论断：劳动效果, interpretive_claim]
+    evd-adam-lucas-006: [作品/论断：传播年代, interpretive_claim]
+
+  persons/al-jazari.md:
+    evd-al-jazari-001: [职业与生平履历/雇主, basic_fact]
+    evd-al-jazari-002: [职业与生平履历/著述, basic_fact]
+    evd-al-jazari-003: [评价与研究/影响判断, source_claim]
+    evd-al-jazari-004: [称号与头衔/本章另一定性, source_claim]
+    evd-al-jazari-005: [职业与生平履历/工作方式, basic_fact]
+    evd-al-jazari-006: [作品/装置, basic_fact]
+    evd-al-jazari-007: [评价与研究/学界评价, interpretive_claim]
+    evd-al-jazari-008: [作品/器物, bibliographic_fact]
+
+  persons/behzad.md:
+    evd-behzad-001: [职业与生平履历/所属机构, basic_fact]
+    evd-behzad-002: [作品/风格贡献, basic_fact]
+    evd-behzad-003: [作品/题材, source_claim]
+
+  persons/bint-al-ibari.md:
+    evd-bint-al-ibari-001: [教育与师承/老师, basic_fact]
+    evd-bint-al-ibari-002: [身份/社会地位, source_claim]
+
+  persons/charlemagne.md:
+    evd-charlemagne-001: [职业与生平履历/与卡洛林小草书体, basic_fact]
+    evd-charlemagne-002: [基本信息/在位期（本章表述）, basic_fact]
+    evd-charlemagne-003: [职业与生平履历/文字事业, source_claim]
+
+  persons/henri-pirenne.md:
+    evd-henri-pirenne-001: [评价与研究/本章用法, source_claim]
+    evd-henri-pirenne-002: [作品/论断, interpretive_claim]
+    evd-henri-pirenne-003: [作品/补充, source_claim]
+    evd-henri-pirenne-004: [作品/著作一, bibliographic_fact]
+
+  persons/ibn-al-bawwab.md:
+    evd-ibn-al-bawwab-001: [评价与研究/与前任关系, source_claim]
+    evd-ibn-al-bawwab-002: [作品/创制字体, basic_fact]
+    evd-ibn-al-bawwab-003: [教育与师承/学生, basic_fact]
+
+  persons/ibn-muqlah.md:
+    evd-ibn-muqlah-001: [职业与生平履历/编撰成果, basic_fact]
+    evd-ibn-muqlah-002: [身份/工作性质, source_claim]
+    evd-ibn-muqlah-003: [职业与生平履历/方法主张, source_claim]
+    evd-ibn-muqlah-004: [作品/规则体系, basic_fact]
+    evd-ibn-muqlah-005: [作品/后世效力, source_claim]
+    evd-ibn-muqlah-006: [评价与研究/影响力, source_claim]
+
+  persons/jean-gimpel.md:
+    evd-jean-gimpel-001: [作品/论断：环境, interpretive_claim]
+    evd-jean-gimpel-002: [作品/论断：污染, interpretive_claim]
+    evd-jean-gimpel-003: [作品/论断：法规, basic_fact]
+    evd-jean-gimpel-004: [作品/论断：分期, interpretive_claim]
+    evd-jean-gimpel-005: [作品/论断：差异, interpretive_claim]
+    evd-jean-gimpel-006: [作品/著作一, bibliographic_fact]
+
+  persons/konrad-keyser.md:
+    evd-konrad-keyser-001: [作品/著作, bibliographic_fact]
+    evd-konrad-keyser-002: [作品/内容, source_claim]
+
+  persons/lynn-white.md:
+    evd-lynn-white-001: [作品/论断, interpretive_claim]
+    evd-lynn-white-002: [作品/学术地位, bibliographic_fact]
+
+  persons/mumford.md:
+    evd-mumford-001: [作品/论断：分期, interpretive_claim]
+    evd-mumford-002: [作品/论断：年代, basic_fact]
+    evd-mumford-003: [作品/论断：经济意义, interpretive_claim]
+
+  persons/robert-grosseteste.md:
+    evd-robert-grosseteste-001: [教育与师承/学生, basic_fact]
+
+  persons/roger-bacon.md:
+    evd-roger-bacon-001: [基本信息/生卒, basic_fact]
+    evd-roger-bacon-002: [评价与研究/学界评价, interpretive_claim]
+    evd-roger-bacon-003: [作品/论著, bibliographic_fact]
+    evd-roger-bacon-004: [教育与师承/老师, basic_fact]
+
+  persons/shazi.md:
+    evd-shazi-001: [作品/署名, basic_fact]
+    evd-shazi-002: [作品/代表作, basic_fact]
+    evd-shazi-003: [评价与研究/制度意义, source_claim]
+
+  persons/villard-de-honnecourt.md:
+    evd-villard-de-honnecourt-001: [基本信息/生卒, basic_fact]
+    evd-villard-de-honnecourt-002: [基本信息/世纪, basic_fact]
+    evd-villard-de-honnecourt-003: [作品/设想, basic_fact]
+    evd-villard-de-honnecourt-004: [作品/设想, basic_fact]
+    evd-villard-de-honnecourt-005: [作品/设想, basic_fact]
+    evd-villard-de-honnecourt-006: [作品/观察对象, basic_fact]
+    evd-villard-de-honnecourt-007: [评价与研究/定位, source_claim]
+    evd-villard-de-honnecourt-008: [评价与研究/本章判断, source_claim]
+    evd-villard-de-honnecourt-009: [职业与生平履历/活动, source_claim]
+
+  persons/yaqut-al-mustasimi.md:
+    evd-yaqut-al-mustasimi-001: [评价与研究/本章定位, source_claim]
+    evd-yaqut-al-mustasimi-002: [职业与生平履历/技术改良, basic_fact]
+    evd-yaqut-al-mustasimi-003: [称号与头衔/行业称号, source_claim]
+    evd-yaqut-al-mustasimi-004: [作品/作品地位, source_claim]
+    evd-yaqut-al-mustasimi-005: [教育与师承/老师, basic_fact]
+
+  procedures/cathedral-construction.md:
+    evd-cathedral-construction-001: [基本信息/组织原则, source_claim]
+    evd-cathedral-construction-002: [基本信息/场地, basic_fact]
+    evd-cathedral-construction-003: [步骤/二, basic_fact]
+    evd-cathedral-construction-004: [历史变化/现代评价, interpretive_claim]
+    evd-cathedral-construction-005: [历史变化/后续影响, source_claim]
+    evd-cathedral-construction-006: [评价与研究/本章判断, source_claim]
+    evd-cathedral-construction-007: [基本信息/时段, basic_fact]
+
+  procedures/islamic-metalwork.md:
+    evd-islamic-metalwork-001: [基本信息/材料, basic_fact]
+    evd-islamic-metalwork-002: [实施案例/器类, source_claim]
+    evd-islamic-metalwork-003: [实施案例/器类, source_claim]
+    evd-islamic-metalwork-004: [基本信息/主要装饰, basic_fact]
+    evd-islamic-metalwork-005: [基本信息/黄金时代, basic_fact]
+    evd-islamic-metalwork-006: [规则与例外/署名, basic_fact]
+    evd-islamic-metalwork-007: [规则与例外/传承, interpretive_claim]
+    evd-islamic-metalwork-008: [规则与例外/身份, source_claim]
+    evd-islamic-metalwork-009: [参与角色/学徒, source_claim]
+    evd-islamic-metalwork-010: [参与角色/铸造匠, basic_fact]
+    evd-islamic-metalwork-011: [参与角色/庇护人, basic_fact]
+    evd-islamic-metalwork-012: [历史变化/风格传播, source_claim]
+    evd-islamic-metalwork-013: [实施案例/器物, basic_fact]
+
+  procedures/manuscript-production.md:
+    evd-manuscript-production-001: [基本信息/场所, basic_fact]
+    evd-manuscript-production-002: [参与角色/抄写员, source_claim]
+    evd-manuscript-production-003: [参与角色/作家（scrittore）, source_claim]
+    evd-manuscript-production-004: [步骤/一, source_claim]
+    evd-manuscript-production-005: [规则与例外/人员变化, source_claim]
+    evd-manuscript-production-006: [规则与例外/流动, source_claim]
+    evd-manuscript-production-007: [规则与例外/性别, source_claim]
+
+  procedures/textile-mechanization.md:
+    evd-textile-mechanization-001: [评价与研究/本章定位, source_claim]
+    evd-textile-mechanization-002: [历史变化/文化比较, source_claim]
+    evd-textile-mechanization-003: [基本信息/地域, basic_fact]
+    evd-textile-mechanization-004: [步骤/织造, basic_fact]
+    evd-textile-mechanization-005: [步骤/后整理, source_claim]
+    evd-textile-mechanization-006: [历史变化/传播, basic_fact]
+    evd-textile-mechanization-007: [规则与例外/行会约束, source_claim]
+    evd-textile-mechanization-008: [规则与例外/空间后果, source_claim]
+
+  procedures/water-powered-milling.md:
+    evd-water-powered-milling-001: [参与角色/建造者, source_claim]
+    evd-water-powered-milling-002: [评价与研究/争议, interpretive_claim]
+    evd-water-powered-milling-003: [规则与例外/旧说修正, interpretive_claim]
+    evd-water-powered-milling-004: [规则与例外/真正差异, source_claim]
+    evd-water-powered-milling-005: [基本信息/技术发达地区, interpretive_claim]
+    evd-water-powered-milling-006: [历史变化/技术继承, basic_fact]
+    evd-water-powered-milling-007: [步骤/三, basic_fact]
+    evd-water-powered-milling-008: [基本信息/产品种类, interpretive_claim]
+    evd-water-powered-milling-009: [历史变化/劳动后果, interpretive_claim]
+
+  publications/bellifortis.md:
+    evd-bellifortis-001: [书目信息/题名, bibliographic_fact]
+    evd-bellifortis-002: [内容与结构/武器条目, source_claim]
+    evd-bellifortis-003: [内容与结构/生产主张, source_claim]
+    evd-bellifortis-004: [版本与流传/后续发展, basic_fact]
+
+  publications/book-of-ingenious-devices.md:
+    evd-book-of-ingenious-devices-001: [书目信息/编著年代, basic_fact]
+    evd-book-of-ingenious-devices-002: [内容与结构/材料来源, source_claim]
+    evd-book-of-ingenious-devices-003: [评价与研究/与前贤关系, source_claim]
+    evd-book-of-ingenious-devices-004: [内容与结构/装置示例, basic_fact]
+    evd-book-of-ingenious-devices-005: [内容与结构/技术手段, basic_fact]
+    evd-book-of-ingenious-devices-006: [内容与结构/自动装置, source_claim]
+    evd-book-of-ingenious-devices-007: [内容与结构/自动装置, basic_fact]
+    evd-book-of-ingenious-devices-008: [内容与结构/风力装置, basic_fact]
+
+  publications/book-of-knowledge-of-ingenious-mechanical-devices.md:
+    evd-book-of-knowledge-of-ingenious-mechanical-devices-001: [书目信息/题名, bibliographic_fact]
+    evd-book-of-knowledge-of-ingenious-mechanical-devices-002: [书目信息/出版年, bibliographic_fact]
+    evd-book-of-knowledge-of-ingenious-mechanical-devices-003: [书目信息/起始年, basic_fact]
+    evd-book-of-knowledge-of-ingenious-mechanical-devices-004: [评价与研究/影响判断, source_claim]
+    evd-book-of-knowledge-of-ingenious-mechanical-devices-005: [内容与结构/分类数, basic_fact]
+    evd-book-of-knowledge-of-ingenious-mechanical-devices-006: [内容与结构/体例, source_claim]
+    evd-book-of-knowledge-of-ingenious-mechanical-devices-007: [评价与研究/学者评价, interpretive_claim]
+
+  terms/aniconism.md:
+    evd-aniconism-001: [基本信息/本章表述, source_claim]
+    evd-aniconism-002: [基本信息/替代方式, source_claim]
+    evd-aniconism-003: [释义/书法的双重功能, source_claim]
+    evd-aniconism-004: [历史用法/钱币改革, basic_fact]
+    evd-aniconism-005: [历史用法/对比, source_claim]
+
+  terms/books-of-hours.md:
+    evd-books-of-hours-001: [基本信息/流行时间, basic_fact]
+    evd-books-of-hours-002: [基本信息/内容, source_claim]
+    evd-books-of-hours-003: [历史用法/功能转向, source_claim]
+
+  terms/carolingian-minuscule.md:
+    evd-carolingian-minuscule-001: [释义/前身样式, source_claim]
+    evd-carolingian-minuscule-002: [基本信息/地位, source_claim]
+    evd-carolingian-minuscule-003: [历史用法/政治背景, basic_fact]
+    evd-carolingian-minuscule-004: [历史用法/改革目的, source_claim]
+    evd-carolingian-minuscule-005: [释义/字形特征, basic_fact]
+    evd-carolingian-minuscule-006: [历史用法/传播结果, source_claim]
+
+  terms/craft-guild.md:
+    evd-craft-guild-001: [基本信息/职能, source_claim]
+    evd-craft-guild-002: [评价与研究/本章定位, source_claim]
+    evd-craft-guild-003: [基本信息/性质, source_claim]
+    evd-craft-guild-004: [基本信息/职能, source_claim]
+    evd-craft-guild-005: [评价与研究/消极面, source_claim]
+    evd-craft-guild-006: [评价与研究/积极面, source_claim]
+    evd-craft-guild-007: [评价与研究/消极面, source_claim]
+    evd-craft-guild-008: [基本信息/层级, source_claim]
+    evd-craft-guild-009: [基本信息/层级, source_claim]
+    evd-craft-guild-010: [基本信息/学徒年龄, basic_fact]
+    evd-craft-guild-011: [释义/规则内容, basic_fact]
+    evd-craft-guild-012: [基本信息/规模实例, basic_fact]
+    evd-craft-guild-013: [概念辨析/与「创新」, source_claim]
+    evd-craft-guild-014: [历史用法/演变, source_claim]
+
+  terms/epigraphic-ware.md:
+    evd-epigraphic-ware-001: [基本信息/时段, basic_fact]
+    evd-epigraphic-ware-002: [历史用法/前史, basic_fact]
+    evd-epigraphic-ware-003: [历史用法/研究状况, source_claim]
+
+  terms/gothic.md:
+    evd-gothic-001: [基本信息/特征, source_claim]
+    evd-gothic-002: [基本信息/起始, basic_fact]
+    evd-gothic-003: [来源实例/建筑, basic_fact]
+
+  terms/heraldry.md:
+    evd-heraldry-001: [基本信息/初始持有者, source_claim]
+    evd-heraldry-002: [基本信息/佩戴者身份, source_claim]
+    evd-heraldry-003: [基本信息/承载物, source_claim]
+    evd-heraldry-004: [历史用法/范围扩大, source_claim]
+    evd-heraldry-005: [历史用法/制度后果, source_claim]
+    evd-heraldry-006: [历史用法/商业借用, source_claim]
+    evd-heraldry-007: [来源实例/店名, basic_fact]
+    evd-heraldry-008: [来源实例/制作方式, source_claim]
+
+  terms/herat-school.md:
+    evd-herat-school-001: [基本信息/地点, basic_fact]
+    evd-herat-school-002: [历史用法/题材, source_claim]
+    evd-herat-school-003: [历史用法/代表艺术家, basic_fact]
+    evd-herat-school-004: [历史用法/影响, source_claim]
+
+  terms/islamic-calligraphy.md:
+    evd-islamic-calligraphy-001: [基本信息/功能, source_claim]
+    evd-islamic-calligraphy-002: [基本信息/职业地位, source_claim]
+    evd-islamic-calligraphy-003: [释义/社会地位, source_claim]
+    evd-islamic-calligraphy-004: [历史用法/学徒训练, source_claim]
+    evd-islamic-calligraphy-005: [历史用法/学徒训练, source_claim]
+    evd-islamic-calligraphy-006: [历史用法/建筑铭文, source_claim]
+    evd-islamic-calligraphy-007: [历史用法/器物铭文, basic_fact]
+
+  terms/kufic.md:
+    evd-kufic-001: [名称/得名, basic_fact]
+    evd-kufic-002: [基本信息/写本用途, basic_fact]
+    evd-kufic-003: [历史用法/器物实例, basic_fact]
+
+  terms/lusterware.md:
+    evd-lusterware-001: [历史用法/研究状况, source_claim]
+    evd-lusterware-002: [基本信息/前史, basic_fact]
+    evd-lusterware-003: [历史用法/外部影响, source_claim]
+    evd-lusterware-004: [名称/中文名, basic_fact]
+
+  terms/manorialism.md:
+    evd-manorialism-001: [基本信息/所属, basic_fact]
+    evd-manorialism-002: [基本信息/依附者, source_claim]
+    evd-manorialism-003: [释义/交换关系, source_claim]
+    evd-manorialism-004: [基本信息/富裕阶层构成, source_claim]
+    evd-manorialism-005: [评价与研究/本章判断, source_claim]
+
+  terms/middle-ages.md:
+    evd-middle-ages-001: [基本信息/上限, basic_fact]
+    evd-middle-ages-002: [基本信息/社会性质, source_claim]
+    evd-middle-ages-003: [基本信息/经济雏形, source_claim]
+
+  terms/paper.md:
+    evd-paper-001: [基本信息/前用载体, basic_fact]
+    evd-paper-002: [基本信息/传入, basic_fact]
+    evd-paper-003: [历史用法/书写影响, source_claim]
+
+  terms/proportional-writing.md:
+    evd-proportional-writing-001: [名称/相关名, basic_fact]
+    evd-proportional-writing-002: [释义/性质, source_claim]
+    evd-proportional-writing-003: [释义/作用, source_claim]
+    evd-proportional-writing-004: [基本信息/基础, basic_fact]
+    evd-proportional-writing-005: [历史用法/延续, source_claim]
+    evd-proportional-writing-006: [历史用法/挑战, source_claim]
+
+  terms/scriptorium.md:
+    evd-scriptorium-001: [基本信息/性质, source_claim]
+    evd-scriptorium-002: [基本信息/同址工种, source_claim]
+    evd-scriptorium-003: [历史用法/时代, basic_fact]
+    evd-scriptorium-004: [释义/分工一, source_claim]
+    evd-scriptorium-005: [释义/分工三, source_claim]
+    evd-scriptorium-006: [释义/分工三, source_claim]
+    evd-scriptorium-007: [历史用法/变化, source_claim]
+
+  terms/standardization.md:
+    evd-standardization-001: [基本信息/最早文本, bibliographic_fact]
+    evd-standardization-002: [历史用法/起点, source_claim]
+    evd-standardization-003: [基本信息/分类系统, basic_fact]
+    evd-standardization-004: [历史用法/扩展, source_claim]
+
+  works/albarello.md:
+    evd-albarello-001: [基本信息/产地, basic_fact]
+    evd-albarello-002: [基本信息/原始用途, basic_fact]
+    evd-albarello-003: [版本与存世/传入意大利, source_claim]
+    evd-albarello-004: [版本与存世/时间, basic_fact]
+    evd-albarello-005: [创作过程/意大利装饰, source_claim]
+
+  works/bedside-cabinet.md:
+    evd-bedside-cabinet-001: [基本信息/图版实例, bibliographic_fact]
+    evd-bedside-cabinet-002: [基本信息/材料, source_claim]
+    evd-bedside-cabinet-003: [基本信息/功能, source_claim]
+    evd-bedside-cabinet-004: [版本与存世/使用者, source_claim]
+    evd-bedside-cabinet-005: [创作过程/形制差异, interpretive_claim]
+    evd-bedside-cabinet-006: [基本信息/材料, basic_fact]
+    evd-bedside-cabinet-007: [创作过程/五金, source_claim]
+    evd-bedside-cabinet-008: [版本与存世/装饰, source_claim]
+
+  works/body-armour.md:
+    evd-body-armour-001: [基本信息/第一阶段, basic_fact]
+    evd-body-armour-002: [版本与存世/锁子甲来源, source_claim]
+    evd-body-armour-003: [版本与存世/更替时间, basic_fact]
+    evd-body-armour-004: [基本信息/结构, basic_fact]
+    evd-body-armour-005: [版本与存世/失效时间, basic_fact]
+    evd-body-armour-006: [创作者/制造者, source_claim]
+
+  works/book-of-kells.md:
+    evd-book-of-kells-001: [基本信息/类别, source_claim]
+    evd-book-of-kells-002: [题名/本章称谓, entity_identity_only]
+    evd-book-of-kells-003: [基本信息/编撰时间, basic_fact]
+    evd-book-of-kells-004: [创作过程/代表页, basic_fact]
+    evd-book-of-kells-005: [创作过程/图文关系, basic_fact]
+    evd-book-of-kells-006: [版本与存世/同类写本, basic_fact]
+
+  works/castle-clock.md:
+    evd-castle-clock-001: [基本信息/类别, source_claim]
+    evd-castle-clock-002: [基本信息/显示, basic_fact]
+    evd-castle-clock-003: [创作过程/音乐机构, basic_fact]
+    evd-castle-clock-004: [基本信息/出处, bibliographic_fact]
+
+  works/dagobert-folding-chair.md:
+    evd-dagobert-folding-chair-001: [创作过程/形制来源, source_claim]
+    evd-dagobert-folding-chair-002: [创作者/所有者, basic_fact]
+    evd-dagobert-folding-chair-003: [评价与研究/本章定性, source_claim]
+    evd-dagobert-folding-chair-004: [基本信息/年代, basic_fact]
+
+  works/eyeglasses.md:
+    evd-eyeglasses-001: [题名/本章称谓, source_claim]
+    evd-eyeglasses-002: [基本信息/出现, basic_fact]
+    evd-eyeglasses-003: [基本信息/核心部件, source_claim]
+    evd-eyeglasses-004: [基本信息/结构, basic_fact]
+    evd-eyeglasses-005: [评价与研究/图像证据, bibliographic_fact]
+    evd-eyeglasses-006: [基本信息/类别, source_claim]
+
+  works/heavy-plough.md:
+    evd-heavy-plough-001: [基本信息/类别, source_claim]
+    evd-heavy-plough-002: [基本信息/适用土壤, source_claim]
+    evd-heavy-plough-003: [创作过程/牵引, basic_fact]
+    evd-heavy-plough-004: [基本信息/刃部, basic_fact]
+
+  works/horse-collar.md:
+    evd-horse-collar-001: [基本信息/对照, source_claim]
+    evd-horse-collar-002: [基本信息/起源, basic_fact]
+    evd-horse-collar-003: [创作过程/力学效果, source_claim]
+    evd-horse-collar-004: [评价与研究/效果, basic_fact]
+
+  works/horseshoe.md:
+    evd-horseshoe-001: [基本信息/广泛应用, basic_fact]
+    evd-horseshoe-002: [创作过程/用法, basic_fact]
+
+  works/mechanical-clock.md:
+    evd-mechanical-clock-001: [评价与研究/具名观点, interpretive_claim]
+    evd-mechanical-clock-002: [基本信息/最早记录, basic_fact]
+    evd-mechanical-clock-003: [评价与研究/论证, interpretive_claim]
+
+  works/metal-pen-box.md:
+    evd-metal-pen-box-001: [基本信息/材质, basic_fact]
+    evd-metal-pen-box-002: [基本信息/用途, source_claim]
+    evd-metal-pen-box-003: [基本信息/材质, basic_fact]
+    evd-metal-pen-box-004: [创作过程/装饰题材, basic_fact]
+    evd-metal-pen-box-005: [创作者/署名方式, basic_fact]
+    evd-metal-pen-box-006: [评价与研究/制度背景, source_claim]
+    evd-metal-pen-box-007: [创作过程/材料来源, source_claim]
+
+  works/stirrup.md:
+    evd-stirrup-001: [基本信息/来源, source_claim]
+    evd-stirrup-002: [评价与研究/具名观点, interpretive_claim]
+    evd-stirrup-003: [基本信息/形制, basic_fact]
+
+  works/trebuchet.md:
+    evd-trebuchet-001: [基本信息/作用方式, source_claim]
+    evd-trebuchet-002: [创作过程/起源, source_claim]
+    evd-trebuchet-003: [创作过程/欧洲使用, basic_fact]
+    evd-trebuchet-004: [基本信息/动力改动, source_claim]
+    evd-trebuchet-005: [评价与研究/变种, source_claim]
+    evd-trebuchet-006: [评价与研究/同类辨析, source_claim]
+    evd-trebuchet-007: [基本信息/题注年代, bibliographic_fact]
+
+  works/tres-riches-heures.md:
+    evd-tres-riches-heures-001: [基本信息/年代（图注）, bibliographic_fact]
+    evd-tres-riches-heures-002: [基本信息/制作地, basic_fact]
+    evd-tres-riches-heures-003: [委托与赞助/委托方式, basic_fact]
+    evd-tres-riches-heures-004: [基本信息/制作年代（正文）, basic_fact]
+    evd-tres-riches-heures-005: [创作过程/图文关系, source_claim]
+    evd-tres-riches-heures-006: [创作过程/月份插画, basic_fact]
+    evd-tres-riches-heures-007: [创作过程/版式, basic_fact]
+    evd-tres-riches-heures-008: [版本与存世/后世角色, source_claim]
+
+  works/viking-longship.md:
+    evd-viking-longship-001: [评价与研究/使用性质, source_claim]
+    evd-viking-longship-002: [基本信息/推进, source_claim]
+    evd-viking-longship-003: [基本信息/装饰, basic_fact]
+    evd-viking-longship-004: [创作过程/环节, source_claim]
+    evd-viking-longship-005: [版本与存世/数量, basic_fact]
+
+  works/villard-sketchbook.md:
+    evd-villard-sketchbook-001: [版本与存世/保存缘由, source_claim]
+    evd-villard-sketchbook-002: [基本信息/年代, basic_fact]
+    evd-villard-sketchbook-003: [创作过程/内容范围, basic_fact]
+    evd-villard-sketchbook-004: [创作过程/教堂装置, basic_fact]
+    evd-villard-sketchbook-005: [创作过程/工程设想, basic_fact]
+    evd-villard-sketchbook-006: [创作过程/工程设想, basic_fact]
+    evd-villard-sketchbook-007: [创作过程/工程设想, basic_fact]
+    evd-villard-sketchbook-008: [创作过程/自然观察, basic_fact]

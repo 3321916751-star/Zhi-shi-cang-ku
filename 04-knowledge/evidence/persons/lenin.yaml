@@ -1,0 +1,47 @@
+# 证据表 · lenin
+# 生成：scripts/build_evidence.py（evidence_id / source_id / source_span / original_quote 不要手改）
+# 手填：field =「<字段组>/<项目>」，claim_scope = 五级之一
+# 空 field 或空 claim_scope 视为未登记，check_evidence.py 报 E。
+schema_version: 1
+kind: evidence-table
+ku_id: persons/lenin.md
+ku_type: person
+doc_id: ch20-soviet-union
+independence_group: book_ch20-soviet-union
+evidence:
+- evidence_id: evd-lenin-001
+  field: 基本信息/身份
+  source_id: ch20-soviet-union
+  source_span: L31
+  original_quote: 10月，临时政府垮台了，随后由弗拉基米尔·伊里奇·列宁（Vladimir Ilyich Lenin）领导的布尔什维克掌握了政权。
+  claim_scope: basic_fact
+  accessed_date: null
+- evidence_id: evd-lenin-002
+  field: 创作过程/政治举措
+  source_id: ch20-soviet-union
+  source_span: L33
+  original_quote: 为了维持政权，列宁废除了所有非布尔什维克的报纸，用大规模宣传战来为布尔什维克政权和红军赢得支持。
+  claim_scope: basic_fact
+  accessed_date: null
+- evidence_id: evd-lenin-003
+  field: 基本信息/艺术偏好
+  source_id: ch20-soviet-union
+  source_span: L37
+  original_quote: 布尔什维克掌权后，列宁对于什么才是一种新的布尔什维克艺术毫无头绪。
+  claim_scope: basic_fact
+  accessed_date: null
+- evidence_id: evd-lenin-004
+  field: 创作过程/文化举措
+  source_id: ch20-soviet-union
+  source_span: L37
+  original_quote: 1918年4月，他开展了“纪念碑宣传计划”，提出将原 有纪念沙皇和他们统治的纪念碑拆掉并且换成革命英雄的雕像，像是《共产党宣言》（Communist Manifesto）的作者卡尔·马克思（Karl Marx）和弗里德里希·恩格斯（Friedrich Engels）、法国大革命中的英雄丹东（Danton）和罗伯斯庇尔（Robespierre）、文化名人如安德烈·比洛夫（Andrei
+    Rublev）、画家兼作家费奥多尔·陀思妥耶夫斯基（Fyodor Dostoyevsky）。
+  claim_scope: basic_fact
+  accessed_date: null
+- evidence_id: evd-lenin-005
+  field: 创作过程/经济举措
+  source_id: ch20-soviet-union
+  source_span: L167
+  original_quote: 为了促进经济复苏，列宁实行了新经济政策（New Economic Policy，简称NEP），为了使经济再次流动，它允许资本主义的小幅度回归。
+  claim_scope: basic_fact
+  accessed_date: null

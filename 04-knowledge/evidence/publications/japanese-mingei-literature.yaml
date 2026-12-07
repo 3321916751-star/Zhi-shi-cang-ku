@@ -1,0 +1,32 @@
+# 证据表 · japanese-mingei-literature
+# 生成：scripts/build_evidence.py（evidence_id / source_id / source_span / original_quote 不要手改）
+# 手填：field =「<字段组>/<项目>」，claim_scope = 五级之一
+# 空 field 或空 claim_scope 视为未登记，check_evidence.py 报 E。
+schema_version: 1
+kind: evidence-table
+ku_id: publications/japanese-mingei-literature.md
+ku_type: publication
+doc_id: ch36-asia-japan
+independence_group: book_ch36-asia-japan
+evidence:
+- evidence_id: evd-japanese-mingei-literature-001
+  field: 创作过程/代表
+  source_id: ch36-asia-japan
+  source_span: L565
+  original_quote: 研究民间艺术理论的两部代表作是基姆·勃兰特的《美丽王国：帝国主义日本的民俗艺术和民间艺术政策》以及菊池裕子的《日本现代化和民俗艺术理论：文化民族主义及东方主义》。
+  claim_scope: basic_fact
+  accessed_date: null
+- evidence_id: evd-japanese-mingei-literature-002
+  field: 创作过程/文章
+  source_id: ch36-asia-japan
+  source_span: L565
+  original_quote: 针对这一主题，裕子曾经还发表过几篇文章来完善他的理论，这些文章包括《刘浩太郎出生地的神话》《社会历史状况下民俗艺术理论的形成》以及1994版《设计史刊》第7页以及《民俗艺术的混合以及东方化》和《民族史刊》第10页第4行。
+  claim_scope: basic_fact
+  accessed_date: null
+- evidence_id: evd-japanese-mingei-literature-003
+  field: 创作过程/补足
+  source_id: ch36-asia-japan
+  source_span: L565
+  original_quote: 另外，布莱恩的文章《博纳特·里奇和日本民族技艺运动：成型时期》以及《设计史刊》第2页，第2至3行中的内容则补足了那些民俗艺术理论书籍和文章中的观点。
+  claim_scope: basic_fact
+  accessed_date: null

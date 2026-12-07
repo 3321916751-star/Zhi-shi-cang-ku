@@ -1,0 +1,46 @@
+# 证据表 · cultivation-system
+# 生成：scripts/build_evidence.py（evidence_id / source_id / source_span / original_quote 不要手改）
+# 手填：field =「<字段组>/<项目>」，claim_scope = 五级之一
+# 空 field 或空 claim_scope 视为未登记，check_evidence.py 报 E。
+schema_version: 1
+kind: evidence-table
+ku_id: terms/cultivation-system.md
+ku_type: term
+doc_id: ch16-asia-africa-preindustrial
+independence_group: book_ch16-asia-africa-preindustrial
+evidence:
+- evidence_id: evd-cultivation-system-001
+  field: 题名/中文名
+  source_id: ch16-asia-africa-preindustrial
+  source_span: L251
+  original_quote: 荷兰在印度群岛开采资源的方式，尤其在爪哇岛，是一种被称作“耕作制度”（Cultivation System）的机制。
+  claim_scope: basic_fact
+  accessed_date: null
+- evidence_id: evd-cultivation-system-002
+  field: 创作过程/机制
+  source_id: ch16-asia-africa-preindustrial
+  source_span: L251
+  original_quote: 它要求村庄专门划分出一部分 土地来种植出口作物，交付荷兰当局以抵税。
+  claim_scope: basic_fact
+  accessed_date: null
+- evidence_id: evd-cultivation-system-003
+  field: 创作过程/局限
+  source_id: ch16-asia-africa-preindustrial
+  source_span: L251
+  original_quote: 这种制度基于农业生产，并没有为群岛引入技术，也没有刺激当地的经济发展。
+  claim_scope: basic_fact
+  accessed_date: null
+- evidence_id: evd-cultivation-system-004
+  field: 创作过程/转向
+  source_id: ch16-asia-africa-preindustrial
+  source_span: L251
+  original_quote: 最终，他们取得了成功，并导致原材料出口的显著增长，同时为殖民地种植园经济打下基础，荷兰企业家创办的私营企业促成了种植园经济模式的发展。
+  claim_scope: basic_fact
+  accessed_date: null
+- evidence_id: evd-cultivation-system-005
+  field: 创作过程/交通
+  source_id: ch16-asia-africa-preindustrial
+  source_span: L251
+  original_quote: 这种新的企业形式的出现促成了爪哇岛和苏门答腊岛的公路和铁路建设，进而为向外部群岛运输业务的产生创造条件。
+  claim_scope: basic_fact
+  accessed_date: null

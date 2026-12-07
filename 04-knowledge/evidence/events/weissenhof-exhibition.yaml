@@ -1,0 +1,25 @@
+# 证据表 · weissenhof-exhibition
+# 生成：scripts/build_evidence.py（evidence_id / source_id / source_span / original_quote 不要手改）
+# 手填：field =「<字段组>/<项目>」，claim_scope = 五级之一
+# 空 field 或空 claim_scope 视为未登记，check_evidence.py 报 E。
+schema_version: 1
+kind: evidence-table
+ku_id: events/weissenhof-exhibition.md
+ku_type: event
+doc_id: ch21-weimar-germany
+independence_group: book_ch21-weimar-germany
+evidence:
+- evidence_id: evd-weissenhof-exhibition-001
+  field: 基本信息/时间
+  source_id: ch21-weimar-germany
+  source_span: L404
+  original_quote: 在建筑师米斯·凡·德·罗的主持下，魏森霍夫国际建筑展成为建筑设计中最先进思想的展示平台。
+  claim_scope: basic_fact
+  accessed_date: null
+- evidence_id: evd-weissenhof-exhibition-002
+  field: 评价与研究/定位
+  source_id: ch21-weimar-germany
+  source_span: L404
+  original_quote: 它被设置于米斯设计的一座公寓大楼内，这座建筑内包含有独立住宅和一些联排式住宅，它们的设计师均为欧洲建筑界的领军人物，如沃尔特·格罗皮乌斯、彼得·贝伦斯、勒·柯布西耶（Le Corbusier）、汉斯·夏隆（Hans Scharoun, 1893—1972）以及维克托·布儒瓦（Victor Bourgeois, 1897—1972）。
+  claim_scope: basic_fact
+  accessed_date: null

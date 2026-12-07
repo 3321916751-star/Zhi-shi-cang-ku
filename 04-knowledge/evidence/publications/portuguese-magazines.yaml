@@ -1,0 +1,48 @@
+# 证据表 · portuguese-magazines
+# 生成：scripts/build_evidence.py（evidence_id / source_id / source_span / original_quote 不要手改）
+# 手填：field =「<字段组>/<项目>」，claim_scope = 五级之一
+# 空 field 或空 claim_scope 视为未登记，check_evidence.py 报 E。
+schema_version: 1
+kind: evidence-table
+ku_id: publications/portuguese-magazines.md
+ku_type: publication
+doc_id: ch27-italy-germany-ussr-portugal
+independence_group: book_ch27-italy-germany-ussr-portugal
+evidence:
+- evidence_id: evd-portuguese-magazines-001
+  field: 创作过程/杂志
+  source_id: ch27-italy-germany-ussr-portugal
+  source_span: L754
+  original_quote: 这些艺术家绘制插图的出版物各不相同。
+  claim_scope: basic_fact
+  accessed_date: null
+- evidence_id: evd-portuguese-magazines-002
+  field: 创作过程/杂志
+  source_id: ch27-italy-germany-ussr-portugal
+  source_span: L754
+  original_quote: 这一时期出版的杂志有普通杂志ABC（图27.40），以及两名建筑师考提奈力·太摩（Cottinelli Telmo, 1897—1948）和曼努埃尔·奥利维拉·拉莫斯（Manuel Oliveira Ramos，生卒不详）管理的儿童杂志ABC-Zinho；《插图》杂志；以爱德华多·特谢拉·科埃略（Eduardo Teixera Coelho, 1919—2005）的连环画为特色的讽刺周刊《始终安全》（Sempre
+    Fixe）；以及建筑师何塞·帕切科（José Pacheco, 1885—1934）担任文学和艺术总监的《同期》（Contemporaneous）杂志，他曾经为Orpheu设计过第一期封面，后来创办了《同期》作为 接替的杂志。
+  claim_scope: basic_fact
+  accessed_date: null
+- evidence_id: evd-portuguese-magazines-003
+  field: 创作过程/艺术家
+  source_id: ch27-italy-germany-ussr-portugal
+  source_span: L754
+  original_quote: 除了上述插画家和艺术总监，这些新杂志还吸引了一些更年轻的艺术家，如贝尔纳多·雷罗·马克斯洛（Bernardo Loureiro Marques, 1898—1962），卡洛斯·博特略（Carlos Botelho, 1899—1982）和詹姆·马丁斯·巴拉塔（Jaime Martins Barata, 1899—1970），还有出版漫画时使用笔名“汤姆”的托马斯·德·梅洛（Thomaz
+    de Mello, 1906—1990）。
+  claim_scope: basic_fact
+  accessed_date: null
+- evidence_id: evd-portuguese-magazines-004
+  field: 创作过程/延伸
+  source_id: ch27-italy-germany-ussr-portugal
+  source_span: L754
+  original_quote: 除了为周刊和月刊绘制插图，这些艺术家也设计书籍封面，为商业公司设计海报。
+  claim_scope: basic_fact
+  accessed_date: null
+- evidence_id: evd-portuguese-magazines-005
+  field: 创作过程/延伸
+  source_id: ch27-italy-germany-ussr-portugal
+  source_span: L754
+  original_quote: 他们中许多人都是葡萄牙第一代现代主义画家，并且一些人也为武装政变之后的新政权工作。
+  claim_scope: basic_fact
+  accessed_date: null

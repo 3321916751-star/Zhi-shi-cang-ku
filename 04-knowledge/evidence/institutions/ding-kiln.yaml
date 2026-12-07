@@ -1,0 +1,32 @@
+# 证据表 · ding-kiln
+# 生成：scripts/build_evidence.py（evidence_id / source_id / source_span / original_quote 不要手改）
+# 手填：field =「<字段组>/<项目>」，claim_scope = 五级之一
+# 空 field 或空 claim_scope 视为未登记，check_evidence.py 报 E。
+schema_version: 1
+kind: evidence-table
+ku_id: institutions/ding-kiln.md
+ku_type: institution
+doc_id: ch05-asia-africa-americas
+independence_group: book_ch05-asia-africa-americas
+evidence:
+- evidence_id: evd-ding-kiln-001
+  field: 基本信息/产品
+  source_id: ch05-asia-africa-americas
+  source_span: L62
+  original_quote: 龙泉窑专门生产青瓷，而定窑则以生产纯净的白瓷闻名。
+  claim_scope: basic_fact
+  accessed_date: null
+- evidence_id: evd-ding-kiln-002
+  field: 活动与变更/地位
+  source_id: ch05-asia-africa-americas
+  source_span: L64
+  original_quote: 定窑的陶瓷被认为是最薄的宋瓷，是宋代五种经典陶瓷之一。
+  claim_scope: source_claim
+  accessed_date: null
+- evidence_id: evd-ding-kiln-003
+  field: 创设与组织/重要发明
+  source_id: ch05-asia-africa-americas
+  source_span: L64
+  original_quote: 定窑的一个重要的发明是使用了呈阶梯式叠置的筒形窑具，以此增加一次性烧制的数量。
+  claim_scope: basic_fact
+  accessed_date: null

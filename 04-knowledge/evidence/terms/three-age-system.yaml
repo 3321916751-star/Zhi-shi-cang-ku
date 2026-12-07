@@ -1,0 +1,74 @@
+# 证据表 · three-age-system
+# 生成：scripts/build_evidence.py（evidence_id / source_id / source_span / original_quote 不要手改）
+# 手填：field =「<字段组>/<项目>」，claim_scope = 五级之一
+# 空 field 或空 claim_scope 视为未登记，check_evidence.py 报 E。
+schema_version: 1
+kind: evidence-table
+ku_id: terms/three-age-system.md
+ku_type: term
+doc_id: ch01-prehistory
+independence_group: book_ch01-prehistory
+evidence:
+- evidence_id: evd-three-age-system-001
+  field: 释义/划分依据
+  source_id: ch01-prehistory
+  source_span: L16
+  original_quote: 史前史划分的争论中心是一个将“能人”和人类工具制造分离成三个时期的系统，这个系统以石头、青铜、铁三种原材料的使用进行划分
+  claim_scope: basic_fact
+  accessed_date: null
+- evidence_id: evd-three-age-system-002
+  field: 释义/建立者
+  source_id: ch01-prehistory
+  source_span: L81
+  original_quote: 石器时代是丹麦考古学家、克里斯蒂安斯泰恩森·托姆森（Jurgensen Thomsen, 1788—1865年）于19世纪初系统总结的三个时代之一，另两个时代是青铜时代和铁器时代
+  claim_scope: basic_fact
+  accessed_date: null
+- evidence_id: evd-three-age-system-003
+  field: 基本信息/次级划分
+  source_id: ch01-prehistory
+  source_span: L83
+  original_quote: 考虑到石器时代比其后两个时代持续的时间长很多，学者们将石器时代进一步划分为三个部分，即旧石器时代、中石器时代和新石器时代
+  claim_scope: basic_fact
+  accessed_date: null
+- evidence_id: evd-three-age-system-004
+  field: 基本信息/年代区间
+  source_id: ch01-prehistory
+  source_span: L83
+  original_quote: 旧石器时代从200万年前一直延伸到公元前10000年；中石器时代是从公元前10000年到公元前7000年；新石器时代为公元前7000年到公元前2300年
+  claim_scope: basic_fact
+  accessed_date: null
+- evidence_id: evd-three-age-system-005
+  field: 基本信息/与「文明」的关系
+  source_id: ch01-prehistory
+  source_span: L16
+  original_quote: 石器时代的结束在时间上大致与可称为“文明”社会的出现是一致的
+  claim_scope: basic_fact
+  accessed_date: null
+- evidence_id: evd-three-age-system-006
+  field: 概念辨析/与「史前史」的区别
+  source_id: ch01-prehistory
+  source_span: L14
+  original_quote: 然而，对 “史前史”（prehistory）和 “历史”（history）的不同理解超越了人类的进化史范畴。
+  claim_scope: basic_fact
+  accessed_date: null
+- evidence_id: evd-three-age-system-007
+  field: 概念辨析/适用范围
+  source_id: ch01-prehistory
+  source_span: L83
+  original_quote: 然而，应该注意到这些时期在世界各个地方 延续了数千年的时间，各个地区的社会和科技特点各不相同。
+  claim_scope: basic_fact
+  accessed_date: null
+- evidence_id: evd-three-age-system-008
+  field: 历史用法/传播
+  source_id: ch01-prehistory
+  source_span: L81
+  original_quote: 在苏格兰，考古学家丹尼尔·威尔逊(Daniel Wilson, 1816—1892年)以三时代系统为依据，在丹麦国家博物馆模仿了托姆森的古器排列方式，并于1851年发表了一本专著，在其中向以母语为英语的大众介绍了“史前”一词
+  claim_scope: basic_fact
+  accessed_date: null
+- evidence_id: evd-three-age-system-009
+  field: 评价与研究/本书立场
+  source_id: ch01-prehistory
+  source_span: L32
+  original_quote: 因此，我们必须要小心那些认为任何文化现象都是线性演变的叙事，但我们应该意识到，在世界上的一些地方，语言、艺术和技术的进展比其他地方更为迅速。
+  claim_scope: basic_fact
+  accessed_date: null

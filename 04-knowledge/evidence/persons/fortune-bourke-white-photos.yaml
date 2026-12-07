@@ -1,0 +1,32 @@
+# 证据表 · fortune-bourke-white-photos
+# 生成：scripts/build_evidence.py（evidence_id / source_id / source_span / original_quote 不要手改）
+# 手填：field =「<字段组>/<项目>」，claim_scope = 五级之一
+# 空 field 或空 claim_scope 视为未登记，check_evidence.py 报 E。
+schema_version: 1
+kind: evidence-table
+ku_id: persons/fortune-bourke-white-photos.md
+ku_type: person
+doc_id: ch28-united-states
+independence_group: book_ch28-united-states
+evidence:
+- evidence_id: evd-fortune-bourke-white-photos-001
+  field: 创作过程/理念
+  source_id: ch28-united-states
+  source_span: L904
+  original_quote: 克莱兰保守的设计似乎与卢斯的理念格格不入，卢斯认为照片应该在《财富》的编辑策略中处于中心地位。
+  claim_scope: basic_fact
+  accessed_date: null
+- evidence_id: evd-fortune-bourke-white-photos-002
+  field: 创作过程/聘请
+  source_id: ch28-united-states
+  source_span: L904
+  original_quote: 1929年，第一期杂志出版前，卢斯聘请了克拉伦斯·怀特的学生玛格丽特·伯克-怀特担任助理摄影师。
+  claim_scope: basic_fact
+  accessed_date: null
+- evidence_id: evd-fortune-bourke-white-photos-003
+  field: 创作过程/摄影
+  source_id: ch28-united-states
+  source_span: L904
+  original_quote: 在此后的几年中，她在美国、德国和苏联为《财富》拍摄工业场景，为杂志增添了更现代的外观。
+  claim_scope: basic_fact
+  accessed_date: null

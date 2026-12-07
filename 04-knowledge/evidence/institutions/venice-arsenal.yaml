@@ -1,0 +1,53 @@
+# 证据表 · venice-arsenal
+# 生成：scripts/build_evidence.py（evidence_id / source_id / source_span / original_quote 不要手改）
+# 手填：field =「<字段组>/<项目>」，claim_scope = 五级之一
+# 空 field 或空 claim_scope 视为未登记，check_evidence.py 报 E。
+schema_version: 1
+kind: evidence-table
+ku_id: institutions/venice-arsenal.md
+ku_type: institution
+doc_id: ch06-renaissance-ottoman
+independence_group: book_ch06-renaissance-ottoman
+evidence:
+- evidence_id: evd-venice-arsenal-001
+  field: 基本信息/建成
+  source_id: ch06-renaissance-ottoman
+  source_span: L82
+  original_quote: 这里的军械厂（Arsenal）建成于1104年左右，主要用作威尼斯海军维修船只的船坞。
+  claim_scope: basic_fact
+  accessed_date: null
+- evidence_id: evd-venice-arsenal-002
+  field: 创作过程/生产手段
+  source_id: ch06-renaissance-ottoman
+  source_span: L82
+  original_quote: 军械厂采用了领先的工业化手段，例如劳动力分配、采用标准件制造，甚至建成了一条水道生产线——船只主体在水道中移动，依序完成各制造阶段的工作。
+  claim_scope: source_claim
+  accessed_date: null
+- evidence_id: evd-venice-arsenal-003
+  field: 评价与研究/规模
+  source_id: ch06-renaissance-ottoman
+  source_span: L84
+  original_quote: 16世纪早期，这家军械厂达到了顶峰，雇用了16,000名工人在生产线上工作。
+  claim_scope: basic_fact
+  accessed_date: null
+- evidence_id: evd-venice-arsenal-004
+  field: 创作过程/三步工序
+  source_id: ch06-renaissance-ottoman
+  source_span: L84
+  original_quote: 与之前先建造船身不同，它采用了新式的三步工序来提高效率：第一步是建造框架；第二步是用木板覆盖船身，再建造船舱；第三步是将军械厂制造的各类部件送到各个建造区域中进行安装。
+  claim_scope: basic_fact
+  accessed_date: null
+- evidence_id: evd-venice-arsenal-005
+  field: 评价与研究/效率
+  source_id: ch06-renaissance-ottoman
+  source_span: L84
+  original_quote: 在最高效的生产时期，军械厂能够在一天之内交付一艘建成的海军船只。
+  claim_scope: source_claim
+  accessed_date: null
+- evidence_id: evd-venice-arsenal-006
+  field: 评价与研究/历史地位
+  source_id: ch06-renaissance-ottoman
+  source_span: L84
+  original_quote: 凭借着广阔的生产空间、大量的劳动力和工序流程的有效组织，一些学者认为这家军械厂是欧洲工业革命之前最大的工业综合体。
+  claim_scope: interpretive_claim
+  accessed_date: null

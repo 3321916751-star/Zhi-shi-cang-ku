@@ -1,0 +1,53 @@
+# 证据表 · fanfrolico-press
+# 生成：scripts/build_evidence.py（evidence_id / source_id / source_span / original_quote 不要手改）
+# 手填：field =「<字段组>/<项目>」，claim_scope = 五级之一
+# 空 field 或空 claim_scope 视为未登记，check_evidence.py 报 E。
+schema_version: 1
+kind: evidence-table
+ku_id: institutions/fanfrolico-press.md
+ku_type: institution
+doc_id: ch31-commonwealth
+independence_group: book_ch31-commonwealth
+evidence:
+- evidence_id: evd-fanfrolico-press-001
+  field: 创作过程/出版业
+  source_id: ch31-commonwealth
+  source_span: L544
+  original_quote: 出版商们如悉尼的安 格斯和罗伯逊（Angus and Robertson）、墨尔本的霍索恩出版社（Hawthorn Press）、阿德莱德的哈塞尔出版社（Hassell Press）都委托艺术家们进行书籍封面设计，却没有哪个是鹤立鸡群的。
+  claim_scope: basic_fact
+  accessed_date: null
+- evidence_id: evd-fanfrolico-press-002
+  field: 创作过程/运动
+  source_id: ch31-commonwealth
+  source_span: L544
+  original_quote: 澳大利亚在两次世纪大战期间还出现了一次小型的私人出版社运动。
+  claim_scope: basic_fact
+  accessed_date: null
+- evidence_id: evd-fanfrolico-press-003
+  field: 创作过程/格林
+  source_id: ch31-commonwealth
+  source_span: L544
+  original_quote: 格林出版社的所有权归工作室，悉尼·乌尔·史密斯用它来印刷自己的版画目录和澳大利亚限量版发行协会（Australian Limited Editions Society）的书，他也是协会中的活跃成员。
+  claim_scope: basic_fact
+  accessed_date: null
+- evidence_id: evd-fanfrolico-press-004
+  field: 创作过程/范芙洛利克
+  source_id: ch31-commonwealth
+  source_span: L544
+  original_quote: 其他的私人出版社包括由悉尼艺术家、艺术商人和画廊总监约翰·布拉肯（John Brackenreg, 1905—1986）成立的传奇出版社（Legend Press）以及艺术家诺曼·林赛和其他一些人在1923年左右创办的范芙洛利克出版社（Fanfrolico Press）。
+  claim_scope: basic_fact
+  accessed_date: null
+- evidence_id: evd-fanfrolico-press-005
+  field: 创作过程/林赛
+  source_id: ch31-commonwealth
+  source_span: L544
+  original_quote: 范芙洛利克出版社出版了许多美观的限量版书籍，大部分由林赛绘制插图，他还参与了扉页、首字母和封面的设计。
+  claim_scope: basic_fact
+  accessed_date: null
+- evidence_id: evd-fanfrolico-press-006
+  field: 创作过程/比较
+  source_id: ch31-commonwealth
+  source_span: L544
+  original_quote: 厄休拉·普朗斯特（Ursula Prunster）将这些书比作《黄皮书》（The Yellow Book）、《萨沃伊》（The Savoy）以及其他的由奥布里·比尔兹利（Aubrey Beardsley）绘制插图的世纪末英国出版物。
+  claim_scope: basic_fact
+  accessed_date: null

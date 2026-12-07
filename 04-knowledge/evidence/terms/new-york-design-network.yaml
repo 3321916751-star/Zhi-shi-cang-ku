@@ -1,0 +1,32 @@
+# 证据表 · new-york-design-network
+# 生成：scripts/build_evidence.py（evidence_id / source_id / source_span / original_quote 不要手改）
+# 手填：field =「<字段组>/<项目>」，claim_scope = 五级之一
+# 空 field 或空 claim_scope 视为未登记，check_evidence.py 报 E。
+schema_version: 1
+kind: evidence-table
+ku_id: terms/new-york-design-network.md
+ku_type: term
+doc_id: ch28-united-states
+independence_group: book_ch28-united-states
+evidence:
+- evidence_id: evd-new-york-design-network-001
+  field: 创作过程/集中
+  source_id: ch28-united-states
+  source_span: L291
+  original_quote: 工业设计源自纽约，大多数广告代理公司都创办在那里。
+  claim_scope: basic_fact
+  accessed_date: null
+- evidence_id: evd-new-york-design-network-002
+  field: 创作过程/分隔
+  source_id: ch28-united-states
+  source_span: L291
+  original_quote: 所有这些重要的工业设计师都在纽约开设事务所，而大多数涉足家具、纺织品和其他现代装饰艺术的设计师也是如此。
+  claim_scope: basic_fact
+  accessed_date: null
+- evidence_id: evd-new-york-design-network-003
+  field: 创作过程/推荐
+  source_id: ch28-united-states
+  source_span: L293
+  original_quote: 居住在纽约的另一个优点是那里有许多广告 代理公司，他们可以将工业设计师推荐给他们的客户。
+  claim_scope: basic_fact
+  accessed_date: null

@@ -1,0 +1,18 @@
+# 证据表 · british-womens-appeal-poster
+# 生成：scripts/build_evidence.py（evidence_id / source_id / source_span / original_quote 不要手改）
+# 手填：field =「<字段组>/<项目>」，claim_scope = 五级之一
+# 空 field 或空 claim_scope 视为未登记，check_evidence.py 报 E。
+schema_version: 1
+kind: evidence-table
+ku_id: works/british-womens-appeal-poster.md
+ku_type: work
+doc_id: ch19-first-world-war
+independence_group: book_ch19-first-world-war
+evidence:
+- evidence_id: evd-british-womens-appeal-poster-001
+  field: 基本信息/设计者
+  source_id: ch19-first-world-war
+  source_span: L76
+  original_quote: 还有一个典型的海报是E.V.凯利（E.V.Kealy，生卒年不详）设计的，在海报的标语中写道“英国女性的呼吁——向前进！
+  claim_scope: basic_fact
+  accessed_date: null

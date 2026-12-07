@@ -1,0 +1,18 @@
+# 证据表 · c37-seg-181
+# 生成：scripts/build_evidence.py（evidence_id / source_id / source_span / original_quote 不要手改）
+# 手填：field =「<字段组>/<项目>」，claim_scope = 五级之一
+# 空 field 或空 claim_scope 视为未登记，check_evidence.py 报 E。
+schema_version: 1
+kind: evidence-table
+ku_id: terms/c37-seg-181.md
+ku_type: term
+doc_id: ch37-second-world-war
+independence_group: book_ch37-second-world-war
+evidence:
+- evidence_id: evd-c37-seg-181-001
+  field: 创作过程/要点1
+  source_id: ch37-second-world-war
+  source_span: L513
+  original_quote: 还有很多设计师也曾在海军服役。
+  claim_scope: basic_fact
+  accessed_date: null

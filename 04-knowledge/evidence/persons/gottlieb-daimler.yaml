@@ -1,0 +1,46 @@
+# 证据表 · gottlieb-daimler
+# 生成：scripts/build_evidence.py（evidence_id / source_id / source_span / original_quote 不要手改）
+# 手填：field =「<字段组>/<项目>」，claim_scope = 五级之一
+# 空 field 或空 claim_scope 视为未登记，check_evidence.py 报 E。
+schema_version: 1
+kind: evidence-table
+ku_id: persons/gottlieb-daimler.md
+ku_type: person
+doc_id: ch17-modern-design
+independence_group: book_ch17-modern-design
+evidence:
+- evidence_id: evd-gottlieb-daimler-001
+  field: 题名/中文名
+  source_id: ch17-modern-design
+  source_span: L34
+  original_quote: 1834—1900年）、威廉·迈巴赫（Wilhelm Maybach, 1846—1929年）以及卡尔·本茨（Karl Benz, 1844—1929年）在19世纪80年代中期完善了内燃机并制造出第一批机动车。
+  claim_scope: basic_fact
+  accessed_date: null
+- evidence_id: evd-gottlieb-daimler-002
+  field: 创作过程/改进
+  source_id: ch17-modern-design
+  source_span: L34
+  original_quote: 虽然戴姆勒并不是内燃机的发明者，但他将内燃机变得更小更轻并提升了它的转速。
+  claim_scope: basic_fact
+  accessed_date: null
+- evidence_id: evd-gottlieb-daimler-003
+  field: 创作过程/车辆
+  source_id: ch17-modern-design
+  source_span: L34
+  original_quote: 同年，他们制造了一台摩托车，这也是世界上第一辆摩托车。
+  claim_scope: basic_fact
+  accessed_date: null
+- evidence_id: evd-gottlieb-daimler-004
+  field: 创作过程/车辆
+  source_id: ch17-modern-design
+  source_span: L36
+  original_quote: 1896年，戴姆勒公司为一位英国客户创造了世上第一辆卡车：配有铁圈车轮的平板式机动车。
+  claim_scope: basic_fact
+  accessed_date: null
+- evidence_id: evd-gottlieb-daimler-005
+  field: 创作过程/传播
+  source_id: ch17-modern-design
+  source_span: L38
+  original_quote: 在戴姆勒说服法国机械制造商潘哈德勒瓦所公司为他生产发动机的同时，将汽车制造业也传播到了法国。
+  claim_scope: basic_fact
+  accessed_date: null

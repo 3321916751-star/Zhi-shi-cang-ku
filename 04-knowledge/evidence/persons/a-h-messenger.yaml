@@ -1,0 +1,18 @@
+# 证据表 · a-h-messenger
+# 生成：scripts/build_evidence.py（evidence_id / source_id / source_span / original_quote 不要手改）
+# 手填：field =「<字段组>/<项目>」，claim_scope = 五级之一
+# 空 field 或空 claim_scope 视为未登记，check_evidence.py 报 E。
+schema_version: 1
+kind: evidence-table
+ku_id: persons/a-h-messenger.md
+ku_type: person
+doc_id: ch31-commonwealth
+independence_group: book_ch31-commonwealth
+evidence:
+- evidence_id: evd-a-h-messenger-001
+  field: 创作过程/专属
+  source_id: ch31-commonwealth
+  source_span: L688
+  original_quote: 林业局也有自己的专属商业艺术家A.H.麦森吉尔（A.H.Messenger, 1877—1962），他曾是《奥克兰周刊新闻》（Auckland Weekly News）的艺术编辑， 也是一位热心的环保主义者。
+  claim_scope: basic_fact
+  accessed_date: null

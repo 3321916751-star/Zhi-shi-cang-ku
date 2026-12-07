@@ -1,0 +1,39 @@
+# 证据表 · barr-refine-simplify
+# 生成：scripts/build_evidence.py（evidence_id / source_id / source_span / original_quote 不要手改）
+# 手填：field =「<字段组>/<项目>」，claim_scope = 五级之一
+# 空 field 或空 claim_scope 视为未登记，check_evidence.py 报 E。
+schema_version: 1
+kind: evidence-table
+ku_id: persons/barr-refine-simplify.md
+ku_type: person
+doc_id: ch28-united-states
+independence_group: book_ch28-united-states
+evidence:
+- evidence_id: evd-barr-refine-simplify-001
+  field: 创作过程/职责
+  source_id: ch28-united-states
+  source_span: L155
+  original_quote: 巴瑞在这本目录的前言中明确提出：艺术家—设计师的职责不是装饰或精工细作，而是精炼、简化和完善。
+  claim_scope: basic_fact
+  accessed_date: null
+- evidence_id: evd-barr-refine-simplify-002
+  field: 创作过程/几何
+  source_id: ch28-united-states
+  source_span: L155
+  original_quote: 他写道：几何是美的基础，它可以在平底锅质朴的设计或机器的功能性形式中找到。
+  claim_scope: basic_fact
+  accessed_date: null
+- evidence_id: evd-barr-refine-simplify-003
+  field: 创作过程/陈列
+  source_id: ch28-united-states
+  source_span: L155
+  original_quote: 这次展览将弹簧、实验室烧杯和螺旋桨等工业产品与代表相似美学的家具或办公室的日用 产品一起展出，强化了这一理念（图28.03）。
+  claim_scope: basic_fact
+  accessed_date: null
+- evidence_id: evd-barr-refine-simplify-004
+  field: 创作过程/功能
+  source_id: ch28-united-states
+  source_span: L155
+  original_quote: 虽然，巴瑞并不要求形式严格追随功能，但他的确提出物品的形式至少应该在某种形式上体现功能。
+  claim_scope: basic_fact
+  accessed_date: null

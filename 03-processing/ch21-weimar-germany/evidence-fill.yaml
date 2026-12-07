@@ -1,0 +1,674 @@
+schema_version: 1
+kind: evidence-fill
+note: 键：ku_id → evidence_id → [field, claim_scope]；由 scripts/make_cards.py 生成，可人工修订。
+fill:
+  events/weimar-republic.md:
+    evd-weimar-republic-001:
+    - 基本信息/时间
+    - basic_fact
+    evd-weimar-republic-002:
+    - 创作过程/建立
+    - basic_fact
+    evd-weimar-republic-003:
+    - 创作过程/冲突
+    - basic_fact
+    evd-weimar-republic-004:
+    - 评价与研究/终结
+    - basic_fact
+  institutions/november-group.md:
+    evd-november-group-001:
+    - 基本信息/性质
+    - basic_fact
+  persons/hans_polzig.md:
+    evd-hans_polzig-001:
+    - 基本信息/身份
+    - basic_fact
+    evd-hans_polzig-002:
+    - 创作过程/观点
+    - basic_fact
+    evd-hans_polzig-003:
+    - 创作过程/争议
+    - basic_fact
+  persons/robert-bosch.md:
+    evd-robert-bosch-001:
+    - 基本信息/身份
+    - basic_fact
+  persons/walter-gropius.md:
+    evd-walter-gropius-001:
+    - 基本信息/生卒
+    - basic_fact
+    evd-walter-gropius-002:
+    - 创作过程/经历
+    - basic_fact
+    evd-walter-gropius-003:
+    - 创作过程/理念
+    - basic_fact
+  works/fagus-factory.md:
+    evd-fagus-factory-001:
+    - 基本信息/设计者
+    - basic_fact
+  persons/bruno-taut.md:
+    evd-bruno-taut-001:
+    - 基本信息/生卒
+    - basic_fact
+    evd-bruno-taut-002:
+    - 创作过程/主张
+    - basic_fact
+    evd-bruno-taut-003:
+    - 创作过程/构想
+    - basic_fact
+    evd-bruno-taut-004:
+    - 评价与研究/定位
+    - basic_fact
+  terms/berlin-dada.md:
+    evd-berlin-dada-001:
+    - 创作过程/手段
+    - basic_fact
+    evd-berlin-dada-002:
+    - 创作过程/起源
+    - basic_fact
+    evd-berlin-dada-003:
+    - 创作过程/手段
+    - basic_fact
+    evd-berlin-dada-004:
+    - 创作过程/高潮
+    - basic_fact
+  persons/richard-huelsenbeck.md:
+    evd-richard-huelsenbeck-001:
+    - 基本信息/事件
+    - basic_fact
+  institutions/malik-verlag.md:
+    evd-malik-verlag-001:
+    - 基本信息/创办者
+    - basic_fact
+    evd-malik-verlag-002:
+    - 创作过程/设计
+    - basic_fact
+  persons/john-heartfield.md:
+    evd-john-heartfield-001:
+    - 创作过程/身份
+    - basic_fact
+    evd-john-heartfield-002:
+    - 基本信息/原名
+    - basic_fact
+    evd-john-heartfield-003:
+    - 创作过程/手法
+    - basic_fact
+    evd-john-heartfield-004:
+    - 创作过程/工作
+    - basic_fact
+  persons/raoul-hausmann.md:
+    evd-raoul-hausmann-001:
+    - 创作过程/设计
+    - basic_fact
+    evd-raoul-hausmann-002:
+    - 创作过程/手法
+    - basic_fact
+    evd-raoul-hausmann-003:
+    - 创作过程/作品
+    - basic_fact
+  persons/hannah-hoch.md:
+    evd-hannah-hoch-001:
+    - 基本信息/身份
+    - basic_fact
+    evd-hannah-hoch-002:
+    - 创作过程/代表作
+    - basic_fact
+    evd-hannah-hoch-003:
+    - 创作过程/主题
+    - basic_fact
+  persons/george-grosz.md:
+    evd-george-grosz-001:
+    - 基本信息/生卒
+    - basic_fact
+    evd-george-grosz-002:
+    - 创作过程/手法
+    - basic_fact
+    evd-george-grosz-003:
+    - 创作过程/政治
+    - basic_fact
+  terms/german-constructivism.md:
+    evd-german-constructivism-001:
+    - 评价与研究/目标
+    - basic_fact
+    evd-german-constructivism-002:
+    - 基本信息/时间
+    - basic_fact
+    evd-german-constructivism-003:
+    - 创作过程/成员来源
+    - basic_fact
+  publications/veshch-journal.md:
+    evd-veshch-journal-001:
+    - 基本信息/编辑
+    - basic_fact
+    evd-veshch-journal-002:
+    - 创作过程/使命
+    - basic_fact
+    evd-veshch-journal-003:
+    - 评价与研究/定位
+    - basic_fact
+  persons/theo-van-doesburg.md:
+    evd-theo-van-doesburg-001:
+    - 基本信息/生卒
+    - basic_fact
+    evd-theo-van-doesburg-002:
+    - 评价与研究/风格
+    - basic_fact
+    evd-theo-van-doesburg-003:
+    - 创作过程/工作室
+    - basic_fact
+  persons/kurt-schwitters.md:
+    evd-kurt-schwitters-001:
+    - 基本信息/生卒
+    - basic_fact
+    evd-kurt-schwitters-002:
+    - 创作过程/运动
+    - basic_fact
+    evd-kurt-schwitters-003:
+    - 创作过程/设计
+    - basic_fact
+    evd-kurt-schwitters-004:
+    - 评价与研究/定位
+    - basic_fact
+  events/first-international-dada-fair.md:
+    evd-first-international-dada-fair-001:
+    - 基本信息/时间
+    - basic_fact
+    evd-first-international-dada-fair-002:
+    - 创作过程/作品
+    - basic_fact
+  publications/bauhaus-manifesto.md:
+    evd-bauhaus-manifesto-001:
+    - 基本信息/作者
+    - basic_fact
+    evd-bauhaus-manifesto-002:
+    - 创作过程/封面
+    - basic_fact
+    evd-bauhaus-manifesto-003:
+    - 创作过程/理念
+    - basic_fact
+  persons/lionel-feininger.md:
+    evd-lionel-feininger-001:
+    - 创作过程/作品
+    - basic_fact
+  persons/oskar-schlemmer.md:
+    evd-oskar-schlemmer-001:
+    - 创作过程/作品
+    - basic_fact
+    evd-oskar-schlemmer-002:
+    - 基本信息/身份
+    - basic_fact
+  works/bauhaus-emblem.md:
+    evd-bauhaus-emblem-001:
+    - 基本信息/设计者
+    - basic_fact
+  persons/johannes-itten.md:
+    evd-johannes-itten-001:
+    - 基本信息/身份
+    - basic_fact
+    evd-johannes-itten-002:
+    - 创作过程/理念
+    - basic_fact
+    evd-johannes-itten-003:
+    - 创作过程/信仰
+    - basic_fact
+    evd-johannes-itten-004:
+    - 评价与研究/结局
+    - basic_fact
+  terms/basic-course.md:
+    evd-basic-course-001:
+    - 基本信息/性质
+    - basic_fact
+    evd-basic-course-002:
+    - 创作过程/内容
+    - basic_fact
+    evd-basic-course-003:
+    - 创作过程/教师
+    - basic_fact
+  persons/benita-otte.md:
+    evd-benita-otte-001:
+    - 创作过程/作品
+    - basic_fact
+    evd-benita-otte-002:
+    - 创作过程/教学
+    - basic_fact
+  persons/gerhard-marcks.md:
+    evd-gerhard-marcks-001:
+    - 基本信息/身份
+    - basic_fact
+    evd-gerhard-marcks-002:
+    - 创作过程/教学
+    - basic_fact
+  persons/paul-klee.md:
+    evd-paul-klee-001:
+    - 基本信息/身份
+    - basic_fact
+    evd-paul-klee-002:
+    - 评价与研究/定位
+    - basic_fact
+  persons/wassily-kandinsky-bauhaus.md:
+    evd-wassily-kandinsky-bauhaus-001:
+    - 基本信息/身份
+    - basic_fact
+    evd-wassily-kandinsky-bauhaus-002:
+    - 创作过程/影响
+    - basic_fact
+    evd-wassily-kandinsky-bauhaus-003:
+    - 评价与研究/命名
+    - basic_fact
+  persons/lászló-moholy-nagy.md:
+    evd-lászló-moholy-nagy-001:
+    - 基本信息/生卒及身份
+    - basic_fact
+    evd-lászló-moholy-nagy-002:
+    - 评价与研究/定位
+    - basic_fact
+    evd-lászló-moholy-nagy-003:
+    - 创作过程/贡献
+    - basic_fact
+  persons/marianne-brandt.md:
+    evd-marianne-brandt-001:
+    - 创作过程/设计
+    - basic_fact
+    evd-marianne-brandt-002:
+    - 评价与研究/定位
+    - basic_fact
+  works/wagenfeld-lamp.md:
+    evd-wagenfeld-lamp-001:
+    - 基本信息/设计者
+    - basic_fact
+  works/sommerfeld-villa.md:
+    evd-sommerfeld-villa-001:
+    - 基本信息/设计者
+    - basic_fact
+    evd-sommerfeld-villa-002:
+    - 创作过程/合作者
+    - basic_fact
+  works/haus-am-horn.md:
+    evd-haus-am-horn-001:
+    - 基本信息/时间
+    - basic_fact
+    evd-haus-am-horn-002:
+    - 创作过程/特点
+    - basic_fact
+    evd-haus-am-horn-003:
+    - 评价与研究/意义
+    - basic_fact
+  persons/alma-buscher.md:
+    evd-alma-buscher-001:
+    - 基本信息/身份
+    - basic_fact
+  persons/herbert-bayer.md:
+    evd-herbert-bayer-001:
+    - 基本信息/身份
+    - basic_fact
+    evd-herbert-bayer-002:
+    - 创作过程/设计
+    - basic_fact
+    evd-herbert-bayer-003:
+    - 创作过程/职务
+    - basic_fact
+  persons/joost-schmidt.md:
+    evd-joost-schmidt-001:
+    - 创作过程/设计
+    - basic_fact
+    evd-joost-schmidt-002:
+    - 创作过程/职务
+    - basic_fact
+  events/bauhaus-1923-exhibition.md:
+    evd-bauhaus-1923-exhibition-001:
+    - 基本信息/时间
+    - basic_fact
+  works/bauhaus-dessau-building.md:
+    evd-bauhaus-dessau-building-001:
+    - 基本信息/设计者
+    - basic_fact
+  works/wassily-chair.md:
+    evd-wassily-chair-001:
+    - 基本信息/设计者
+    - basic_fact
+    evd-wassily-chair-002:
+    - 创作过程/灵感
+    - basic_fact
+    evd-wassily-chair-003:
+    - 评价与研究/市场化
+    - basic_fact
+  works/kandem-lamp.md:
+    evd-kandem-lamp-001:
+    - 基本信息/设计者
+    - basic_fact
+    evd-kandem-lamp-002:
+    - 评价与研究/定位
+    - basic_fact
+  works/universal-alphabet.md:
+    evd-universal-alphabet-001:
+    - 基本信息/设计者
+    - basic_fact
+    evd-universal-alphabet-002:
+    - 评价与研究/局限
+    - basic_fact
+    evd-universal-alphabet-003:
+    - 创作过程/目的
+    - basic_fact
+  publications/bauhaus-books-series.md:
+    evd-bauhaus-books-series-001:
+    - 基本信息/编辑
+    - basic_fact
+    evd-bauhaus-books-series-002:
+    - 创作过程/规模
+    - basic_fact
+    evd-bauhaus-books-series-003:
+    - 评价与研究/设计
+    - basic_fact
+  persons/hannes-meyer.md:
+    evd-hannes-meyer-001:
+    - 基本信息/身份
+    - basic_fact
+    evd-hannes-meyer-002:
+    - 创作过程/理念
+    - basic_fact
+    evd-hannes-meyer-003:
+    - 创作过程/举措
+    - basic_fact
+    evd-hannes-meyer-004:
+    - 评价与研究/结局
+    - basic_fact
+  persons/mies-van-der-rohe.md:
+    evd-mies-van-der-rohe-001:
+    - 基本信息/身份
+    - basic_fact
+    evd-mies-van-der-rohe-002:
+    - 创作过程/举措
+    - basic_fact
+    evd-mies-van-der-rohe-003:
+    - 评价与研究/结局
+    - basic_fact
+  persons/lilly-reich.md:
+    evd-lilly-reich-001:
+    - 基本信息/身份
+    - basic_fact
+    evd-lilly-reich-002:
+    - 创作过程/观点
+    - basic_fact
+  institutions/burg-giebichenstein-halle.md:
+    evd-burg-giebichenstein-halle-001:
+    - 基本信息/性质
+    - basic_fact
+    evd-burg-giebichenstein-halle-002:
+    - 评价与研究/定位
+    - basic_fact
+  institutions/itten-school.md:
+    evd-itten-school-001:
+    - 基本信息/性质
+    - basic_fact
+  institutions/riemann-school.md:
+    evd-riemann-school-001:
+    - 基本信息/性质
+    - basic_fact
+    evd-riemann-school-002:
+    - 评价与研究/定位
+    - basic_fact
+  works/britz-housing.md:
+    evd-britz-housing-001:
+    - 基本信息/设计者
+    - basic_fact
+  works/new-frankfurt.md:
+    evd-new-frankfurt-001:
+    - 基本信息/领导者
+    - basic_fact
+    evd-new-frankfurt-002:
+    - 创作过程/方法
+    - basic_fact
+    evd-new-frankfurt-003:
+    - 评价与研究/定位
+    - basic_fact
+  works/frankfurt-kitchen.md:
+    evd-frankfurt-kitchen-001:
+    - 基本信息/设计者
+    - basic_fact
+    evd-frankfurt-kitchen-002:
+    - 创作过程/形式
+    - basic_fact
+    evd-frankfurt-kitchen-003:
+    - 创作过程/理念
+    - basic_fact
+  events/weissenhof-exhibition.md:
+    evd-weissenhof-exhibition-001:
+    - 基本信息/时间
+    - basic_fact
+    evd-weissenhof-exhibition-002:
+    - 评价与研究/定位
+    - basic_fact
+  works/cantilever-chair-mies.md:
+    evd-cantilever-chair-mies-001:
+    - 基本信息/设计者
+    - basic_fact
+    evd-cantilever-chair-mies-002:
+    - 评价与研究/定位
+    - basic_fact
+  works/cesca-chair.md:
+    evd-cesca-chair-001:
+    - 基本信息/设计者
+    - basic_fact
+    evd-cesca-chair-002:
+    - 评价与研究/定位
+    - basic_fact
+  institutions/tonet.md:
+    evd-tonet-001:
+    - 基本信息/性质
+    - basic_fact
+    evd-tonet-002:
+    - 评价与研究/结局
+    - basic_fact
+  events/form-ohne-ornament-exhibition.md:
+    evd-form-ohne-ornament-exhibition-001:
+    - 基本信息/时间
+    - basic_fact
+  terms/din-standard.md:
+    evd-din-standard-001:
+    - 基本信息/倡导
+    - basic_fact
+    evd-din-standard-002:
+    - 创作过程/内容
+    - basic_fact
+  works/sintrax-coffee-percolator.md:
+    evd-sintrax-coffee-percolator-001:
+    - 基本信息/设计者
+    - basic_fact
+    evd-sintrax-coffee-percolator-002:
+    - 基本信息/时间
+    - basic_fact
+  works/halle-tea-set.md:
+    evd-halle-tea-set-001:
+    - 基本信息/设计者
+    - basic_fact
+    evd-halle-tea-set-002:
+    - 创作过程/形制
+    - basic_fact
+  works/opel-tree-frog.md:
+    evd-opel-tree-frog-001:
+    - 基本信息/生产
+    - basic_fact
+    evd-opel-tree-frog-002:
+    - 创作过程/定位
+    - basic_fact
+  institutions/mercedes-benz.md:
+    evd-mercedes-benz-001:
+    - 基本信息/成立
+    - basic_fact
+    evd-mercedes-benz-002:
+    - 创作过程/产品
+    - basic_fact
+  publications/gebrauchsgraphik.md:
+    evd-gebrauchsgraphik-001:
+    - 基本信息/时间
+    - basic_fact
+    evd-gebrauchsgraphik-002:
+    - 评价与研究/定位
+    - basic_fact
+  persons/ludwig-hohlwein.md:
+    evd-ludwig-hohlwein-001:
+    - 基本信息/身份
+    - basic_fact
+    evd-ludwig-hohlwein-002:
+    - 创作过程/风格
+    - basic_fact
+    evd-ludwig-hohlwein-003:
+    - 创作过程/领域
+    - basic_fact
+  persons/fritz-ehmcke.md:
+    evd-fritz-ehmcke-001:
+    - 基本信息/身份
+    - basic_fact
+    evd-fritz-ehmcke-002:
+    - 创作过程/设计
+    - basic_fact
+    evd-fritz-ehmcke-003:
+    - 评价与研究/评价
+    - basic_fact
+    evd-fritz-ehmcke-004:
+    - 创作过程/立场
+    - basic_fact
+  works/akzidenz-grotesk.md:
+    evd-akzidenz-grotesk-001:
+    - 基本信息/类型
+    - basic_fact
+  persons/paul-renner.md:
+    evd-paul-renner-001:
+    - 基本信息/身份
+    - basic_fact
+    evd-paul-renner-002:
+    - 创作过程/职务
+    - basic_fact
+    evd-paul-renner-003:
+    - 评价与研究/定位
+    - basic_fact
+  works/futura.md:
+    evd-futura-001:
+    - 基本信息/设计者
+    - basic_fact
+    evd-futura-002:
+    - 创作过程/特点
+    - basic_fact
+  persons/rudolf-koch.md:
+    evd-rudolf-koch-001:
+    - 基本信息/身份
+    - basic_fact
+    evd-rudolf-koch-002:
+    - 创作过程/风格
+    - basic_fact
+    evd-rudolf-koch-003:
+    - 创作过程/作品
+    - basic_fact
+  persons/jan-tschichold.md:
+    evd-jan-tschichold-001:
+    - 基本信息/身份
+    - basic_fact
+    evd-jan-tschichold-002:
+    - 创作过程/准则
+    - basic_fact
+    evd-jan-tschichold-003:
+    - 创作过程/著作
+    - basic_fact
+    evd-jan-tschichold-004:
+    - 评价与研究/结局
+    - basic_fact
+  terms/new-typography.md:
+    evd-new-typography-001:
+    - 基本信息/倡导者
+    - basic_fact
+    evd-new-typography-002:
+    - 创作过程/准则
+    - basic_fact
+    evd-new-typography-003:
+    - 评价与研究/传播
+    - basic_fact
+  institutions/werbebau.md:
+    evd-werbebau-001:
+    - 基本信息/性质
+    - basic_fact
+    evd-werbebau-002:
+    - 创作过程/手法
+    - basic_fact
+  publications/berliner-illustrierte-zeitung.md:
+    evd-berliner-illustrierte-zeitung-001:
+    - 基本信息/创办
+    - basic_fact
+    evd-berliner-illustrierte-zeitung-002:
+    - 创作过程/发行
+    - basic_fact
+  persons/kurt-korf.md:
+    evd-kurt-korf-001:
+    - 基本信息/身份
+    - basic_fact
+    evd-kurt-korf-002:
+    - 创作过程/贡献
+    - basic_fact
+  works/leica-camera.md:
+    evd-leica-camera-001:
+    - 基本信息/发明者
+    - basic_fact
+  persons/stefan-lorant.md:
+    evd-stefan-lorant-001:
+    - 基本信息/身份
+    - basic_fact
+    evd-stefan-lorant-002:
+    - 创作过程/手法
+    - basic_fact
+    evd-stefan-lorant-003:
+    - 评价与研究/定位
+    - basic_fact
+  publications/arbeiter-illustrierte-zeitung.md:
+    evd-arbeiter-illustrierte-zeitung-001:
+    - 基本信息/类型
+    - basic_fact
+    evd-arbeiter-illustrierte-zeitung-002:
+    - 创作过程/前身
+    - basic_fact
+    evd-arbeiter-illustrierte-zeitung-003:
+    - 创作过程/发行
+    - basic_fact
+  works/adolf-superman-montage.md:
+    evd-adolf-superman-montage-001:
+    - 基本信息/作者
+    - basic_fact
+    evd-adolf-superman-montage-002:
+    - 创作过程/手法
+    - basic_fact
+  persons/hans-polzig.md:
+    evd-hans-polzig-001:
+    - 基本信息/身份
+    - basic_fact
+    evd-hans-polzig-002:
+    - 创作过程/观点
+    - basic_fact
+    evd-hans-polzig-003:
+    - 创作过程/争议
+    - basic_fact
+  persons/laszlo-moholy-nagy.md:
+    evd-laszlo-moholy-nagy-001:
+    - 基本信息/生卒及身份
+    - basic_fact
+    evd-laszlo-moholy-nagy-002:
+    - 评价与研究/定位
+    - basic_fact
+    evd-laszlo-moholy-nagy-003:
+    - 创作过程/贡献
+    - basic_fact
+  places/sommerfeld-villa.md:
+    evd-sommerfeld-villa-001:
+    - 基本信息/设计者
+    - basic_fact
+    evd-sommerfeld-villa-002:
+    - 创作过程/合作者
+    - basic_fact
+  places/haus-am-horn.md:
+    evd-haus-am-horn-001:
+    - 基本信息/时间
+    - basic_fact
+    evd-haus-am-horn-002:
+    - 创作过程/特点
+    - basic_fact
+    evd-haus-am-horn-003:
+    - 评价与研究/意义
+    - basic_fact

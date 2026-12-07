@@ -1,0 +1,39 @@
+# 证据表 · tomorrow-magazine
+# 生成：scripts/build_evidence.py（evidence_id / source_id / source_span / original_quote 不要手改）
+# 手填：field =「<字段组>/<项目>」，claim_scope = 五级之一
+# 空 field 或空 claim_scope 视为未登记，check_evidence.py 报 E。
+schema_version: 1
+kind: evidence-table
+ku_id: publications/tomorrow-magazine.md
+ku_type: publication
+doc_id: ch31-commonwealth
+independence_group: book_ch31-commonwealth
+evidence:
+- evidence_id: evd-tomorrow-magazine-001
+  field: 创作过程/撰稿
+  source_id: ch31-commonwealth
+  source_span: L662
+  original_quote: 其他为《新西兰画刊》撰稿的插画师还包括新西兰第一批现代画家之一弗朗西斯·霍奇金斯（Frances Hodgkins, 1869—1947）以及安德鲁·肯纳威·亨德森（Andrew Kennaway Henderson, 1879—1960），他于1904年开始担任《周刊》（The Weekly Press）的商业与平版印刷画家。
+  claim_scope: basic_fact
+  accessed_date: null
+- evidence_id: evd-tomorrow-magazine-002
+  field: 创作过程/职业
+  source_id: ch31-commonwealth
+  source_span: L662
+  original_quote: 在此之前，亨德森还曾撰写、绘制并出版了两期插画幽默杂志《乐趣》（Fun），并持续出版了两年。
+  claim_scope: basic_fact
+  accessed_date: null
+- evidence_id: evd-tomorrow-magazine-003
+  field: 创作过程/明天
+  source_id: ch31-commonwealth
+  source_span: L662
+  original_quote: 1936年在工党赢得全国大选后不久，他开始编辑和经营一本激进的政治与文学杂志《明天》（Tomorrow），于1940年被关停，成为了审查制度的受害者。
+  claim_scope: basic_fact
+  accessed_date: null
+- evidence_id: evd-tomorrow-magazine-004
+  field: 创作过程/漫画
+  source_id: ch31-commonwealth
+  source_span: L662
+  original_quote: 杂志每期都会刊登亨德森的一幅漫画作品，每张画作都会批评一个不同的机构，无论是新闻界、军队、教会还是商界。
+  claim_scope: basic_fact
+  accessed_date: null

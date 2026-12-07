@@ -1,0 +1,39 @@
+# 证据表 · bloemenwerf
+# 生成：scripts/build_evidence.py（evidence_id / source_id / source_span / original_quote 不要手改）
+# 手填：field =「<字段组>/<项目>」，claim_scope = 五级之一
+# 空 field 或空 claim_scope 视为未登记，check_evidence.py 报 E。
+schema_version: 1
+kind: evidence-table
+ku_id: places/bloemenwerf.md
+ku_type: place
+doc_id: ch12-art-nouveau
+independence_group: book_ch12-art-nouveau
+evidence:
+- evidence_id: evd-bloemenwerf-001
+  field: 题名/中文名
+  source_id: ch12-art-nouveau
+  source_span: L67
+  original_quote: 凡·德·维尔德对于作为象征主义者的灵巧对立面的质朴美学的承诺在“居住的房子”（Bloemenwerf）中得到呈现，这个房子是他1895年至1896年间在于克勒（Uccle）乡间为自己和妻子设计和建造的。
+  claim_scope: basic_fact
+  accessed_date: null
+- evidence_id: evd-bloemenwerf-002
+  field: 评价与研究/定位
+  source_id: ch12-art-nouveau
+  source_span: L67
+  original_quote: “居住的房子”被比作威廉·莫里斯的“红屋”，因为它展示了房主对于生活的判断（图12.02）。
+  claim_scope: basic_fact
+  accessed_date: null
+- evidence_id: evd-bloemenwerf-003
+  field: 创作过程/设计
+  source_id: ch12-art-nouveau
+  source_span: L67
+  original_quote: 然而，莫里斯邀请朋友进行合作，凡·德·维尔德则自己设计了所有的东西——房子以及所有的家具、室内设计，甚至包括为妻子设计的一件与房子装饰格调相一致的长裙。
+  claim_scope: basic_fact
+  accessed_date: null
+- evidence_id: evd-bloemenwerf-004
+  field: 创作过程/风格
+  source_id: ch12-art-nouveau
+  source_span: L67
+  original_quote: 这个村舍一样的房子外观更接近于韦伯和沃塞的英国乡村建筑而不是霍塔的都市别墅。
+  claim_scope: basic_fact
+  accessed_date: null

@@ -1,0 +1,39 @@
+# 证据表 · montreal-type-foundry
+# 生成：scripts/build_evidence.py（evidence_id / source_id / source_span / original_quote 不要手改）
+# 手填：field =「<字段组>/<项目>」，claim_scope = 五级之一
+# 空 field 或空 claim_scope 视为未登记，check_evidence.py 报 E。
+schema_version: 1
+kind: evidence-table
+ku_id: institutions/montreal-type-foundry.md
+ku_type: institution
+doc_id: ch14-canada-australia-nz
+independence_group: book_ch14-canada-australia-nz
+evidence:
+- evidence_id: evd-montreal-type-foundry-001
+  field: 题名/中文名
+  source_id: ch14-canada-australia-nz
+  source_span: L88
+  original_quote: 蒙特利尔铸字厂（Montreal Type Foundry）创建于19世纪30年代，是加拿大最早的字体生产商之一，而当时所有的字体设计都来自国外。
+  claim_scope: basic_fact
+  accessed_date: null
+- evidence_id: evd-montreal-type-foundry-002
+  field: 创作过程/中心转移
+  source_id: ch14-canada-australia-nz
+  source_span: L88
+  original_quote: 到了1887年，加拿大的印刷中心已从蒙特利尔移至多伦多；同年，这里创建了多伦多铸字厂，它将美国铸模分配到全国各地的分厂。
+  claim_scope: basic_fact
+  accessed_date: null
+- evidence_id: evd-montreal-type-foundry-003
+  field: 创作过程/本土字体
+  source_id: ch14-canada-australia-nz
+  source_span: L88
+  original_quote: 事实上，加拿大的第一种字体卡蒂亚字体直到1967年才设计出来。
+  claim_scope: basic_fact
+  accessed_date: null
+- evidence_id: evd-montreal-type-foundry-004
+  field: 创作过程/铸排机
+  source_id: ch14-canada-australia-nz
+  source_span: L88
+  original_quote: 蒙特利尔的莱诺铸排机公司在1891年生产出加拿大第一台莱诺铸排机，在加的美国莱诺公司生产出第二台，它收购了蒙特利尔的公司。
+  claim_scope: basic_fact
+  accessed_date: null

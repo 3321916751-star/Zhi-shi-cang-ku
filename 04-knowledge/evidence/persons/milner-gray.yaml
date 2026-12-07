@@ -1,0 +1,32 @@
+# 证据表 · milner-gray
+# 生成：scripts/build_evidence.py（evidence_id / source_id / source_span / original_quote 不要手改）
+# 手填：field =「<字段组>/<项目>」，claim_scope = 五级之一
+# 空 field 或空 claim_scope 视为未登记，check_evidence.py 报 E。
+schema_version: 1
+kind: evidence-table
+ku_id: persons/milner-gray.md
+ku_type: person
+doc_id: ch23-britain
+independence_group: book_ch23-britain
+evidence:
+- evidence_id: evd-milner-gray-001
+  field: 基本信息/身份
+  source_id: ch23-britain
+  source_span: L18
+  original_quote: 协会发起人之一是米尔纳·格雷（Milner Gray, 1899—1997），他是长期活跃在工业艺术协会的成员，米尔纳·格雷也是伦敦第一个多功能设计工作室“巴西特-格雷”（Bassett-Gray）的合伙创立人，这个工作室成立于1921年，其业务最开始集中在书籍装帧、画图设计和广告设计，不过后来扩展到了包装工程和陶瓷工业。
+  claim_scope: basic_fact
+  accessed_date: null
+- evidence_id: evd-milner-gray-002
+  field: 创作过程/方法
+  source_id: ch23-britain
+  source_span: L20
+  original_quote: 在新公司的早期宣传资料中，格雷强调调查研究是设计师必备的资源装备。
+  claim_scope: basic_fact
+  accessed_date: null
+- evidence_id: evd-milner-gray-003
+  field: 评价与研究/定位
+  source_id: ch23-britain
+  source_span: L20
+  original_quote: 对他来说这意味着找到消费者所需求的东西，在这一问题方面他还开创了先驱性的方法。
+  claim_scope: basic_fact
+  accessed_date: null

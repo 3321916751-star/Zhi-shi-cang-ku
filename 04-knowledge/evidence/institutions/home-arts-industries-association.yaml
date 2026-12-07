@@ -1,0 +1,32 @@
+# 证据表 · home-arts-industries-association
+# 生成：scripts/build_evidence.py（evidence_id / source_id / source_span / original_quote 不要手改）
+# 手填：field =「<字段组>/<项目>」，claim_scope = 五级之一
+# 空 field 或空 claim_scope 视为未登记，check_evidence.py 报 E。
+schema_version: 1
+kind: evidence-table
+ku_id: institutions/home-arts-industries-association.md
+ku_type: institution
+doc_id: ch10-arts-crafts
+independence_group: book_ch10-arts-crafts
+evidence:
+- evidence_id: evd-home-arts-industries-association-001
+  field: 基本信息/成立年
+  source_id: ch10-arts-crafts
+  source_span: L215
+  original_quote: 1884年，全体成员为男性的“艺术工作者协会”成立的同一年，一群基本为中产阶级的女性成立了“家庭艺术与工业协会”（the Home Arts and Industries Association）。
+  claim_scope: basic_fact
+  accessed_date: null
+- evidence_id: evd-home-arts-industries-association-002
+  field: 创作过程/目的
+  source_id: ch10-arts-crafts
+  source_span: L215
+  original_quote: 该协会以慈善事业的方式运作，其目的是将手工艺方面的知识，包括各种老手艺的恢复，带给与城市里的艺术知识相隔绝的乡村和小城镇。
+  claim_scope: source_claim
+  accessed_date: null
+- evidence_id: evd-home-arts-industries-association-003
+  field: 评价与研究/意义
+  source_id: ch10-arts-crafts
+  source_span: L215
+  original_quote: 尽管并不是明确地指向某个女性追随者，但该组织确实给许多女性提供了重要的培训资源，她们极可能来自于工人阶级以及中产阶级。
+  claim_scope: source_claim
+  accessed_date: null

@@ -1,0 +1,25 @@
+# 证据表 · paris-1855-exhibition
+# 生成：scripts/build_evidence.py（evidence_id / source_id / source_span / original_quote 不要手改）
+# 手填：field =「<字段组>/<项目>」，claim_scope = 五级之一
+# 空 field 或空 claim_scope 视为未登记，check_evidence.py 报 E。
+schema_version: 1
+kind: evidence-table
+ku_id: events/paris-1855-exhibition.md
+ku_type: event
+doc_id: ch11-exhibitions-europe
+independence_group: book_ch11-exhibitions-europe
+evidence:
+- evidence_id: evd-paris-1855-exhibition-001
+  field: 基本信息/年份
+  source_id: ch11-exhibitions-europe
+  source_span: L16
+  original_quote: 在拿破仑三世的指导下，法国1855年组织了该国的第一次世界博览会，它与水晶宫展览不同，皇帝支持展览具有艺术特色，并且展览宣示着法国作为一种文明力量的强烈意识。
+  claim_scope: basic_fact
+  accessed_date: null
+- evidence_id: evd-paris-1855-exhibition-002
+  field: 基本信息/性质
+  source_id: ch11-exhibitions-europe
+  source_span: L30
+  original_quote: 伴随着 1855 年的世界博览会，直到 19 世纪末，法国又组织了一系列其他展览。
+  claim_scope: basic_fact
+  accessed_date: null

@@ -1,0 +1,39 @@
+# 证据表 · koloman-moser
+# 生成：scripts/build_evidence.py（evidence_id / source_id / source_span / original_quote 不要手改）
+# 手填：field =「<字段组>/<项目>」，claim_scope = 五级之一
+# 空 field 或空 claim_scope 视为未登记，check_evidence.py 报 E。
+schema_version: 1
+kind: evidence-table
+ku_id: persons/koloman-moser.md
+ku_type: person
+doc_id: ch12-art-nouveau
+independence_group: book_ch12-art-nouveau
+evidence:
+- evidence_id: evd-koloman-moser-001
+  field: 题名/中文名
+  source_id: ch12-art-nouveau
+  source_span: L451
+  original_quote: 起义是由画家古斯塔夫·克里姆特（Gustav Klimt, 1862—1918年）领导的，该组织的关键成员是建筑师约瑟夫·玛利亚·奥布里兹（Joseph Maria Olbrich），约瑟夫·霍夫曼（Joseph Hofmann, 1870—1956年）以及艺术家卡拉曼·穆萨（Koloman Moser, 1868—1918年）。
+  claim_scope: basic_fact
+  accessed_date: null
+- evidence_id: evd-koloman-moser-002
+  field: 创作过程/教学
+  source_id: ch12-art-nouveau
+  source_span: L461
+  original_quote: 到1900年，霍夫曼和穆萨两人被任命为应用艺术学院（Kunstgewerbeschule）的教授，在这里，他们和他们的学生开始用一种简洁的现代风格生产玻璃、陶瓷和金属制品。
+  claim_scope: basic_fact
+  accessed_date: null
+- evidence_id: evd-koloman-moser-003
+  field: 创作过程/维也纳工作室
+  source_id: ch12-art-nouveau
+  source_span: L463
+  original_quote: 维纳·昆斯特·艾姆·豪斯（Wiener Kunst im Hause）做的摆设良好的家庭样板间很有可能应该归功于“维也纳工作室”（Wiener Werkstätte）的想法，由霍夫曼和穆萨以及他们的富有顾客弗里茨·威尔恩多佛（Fritz Wärndorfer, 1868—1939年）于1903年创建。
+  claim_scope: basic_fact
+  accessed_date: null
+- evidence_id: evd-koloman-moser-004
+  field: 创作过程/维也纳工作室
+  source_id: ch12-art-nouveau
+  source_span: L463
+  original_quote: 霍夫曼和穆萨并不反对机器本身，但他们试图保护工匠的范畴而没有像“工作室联合会”指导者所乐于做的那样全面接受机器。
+  claim_scope: source_claim
+  accessed_date: null

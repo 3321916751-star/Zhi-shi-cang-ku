@@ -1,0 +1,32 @@
+# 证据表 · funkis-tradis-debate
+# 生成：scripts/build_evidence.py（evidence_id / source_id / source_span / original_quote 不要手改）
+# 手填：field =「<字段组>/<项目>」，claim_scope = 五级之一
+# 空 field 或空 claim_scope 视为未登记，check_evidence.py 报 E。
+schema_version: 1
+kind: evidence-table
+ku_id: terms/funkis-tradis-debate.md
+ku_type: term
+doc_id: ch26-scandinavia
+independence_group: book_ch26-scandinavia
+evidence:
+- evidence_id: evd-funkis-tradis-debate-001
+  field: 基本信息/性质
+  source_id: ch26-scandinavia
+  source_span: L99
+  original_quote: 然而，那些制造工业产品的公司并没有拘泥于现代形式，在20世纪20年代后期瑞典的工艺与设计协会中，随着雷格尔·波尔森、乌诺·阿伦和其他人对功能性家居用品和建筑美学的促进，功能主义（funkis）与传统主义（tradis）之间的争论加剧。
+  claim_scope: basic_fact
+  accessed_date: null
+- evidence_id: evd-funkis-tradis-debate-002
+  field: 创作过程/传统派
+  source_id: ch26-scandinavia
+  source_span: L99
+  original_quote: 在家具设计师卡尔·玛姆斯登的领导下，“传统主义者”纷纷站出来捍卫个体工匠的地位。
+  claim_scope: basic_fact
+  accessed_date: null
+- evidence_id: evd-funkis-tradis-debate-003
+  field: 创作过程/结果
+  source_id: ch26-scandinavia
+  source_span: L99
+  original_quote: 尽管如此，功能主义者还是占了上风，在1930年，波尔森带领组织了斯德哥尔摩展览，广泛展示了一些家居用品和建筑，这些东西都具备功能主义设计的精华，其在瑞典的设计中占据主导地位。
+  claim_scope: basic_fact
+  accessed_date: null

@@ -1,0 +1,25 @@
+# 证据表 · uruguay-industrial-limits
+# 生成：scripts/build_evidence.py（evidence_id / source_id / source_span / original_quote 不要手改）
+# 手填：field =「<字段组>/<项目>」，claim_scope = 五级之一
+# 空 field 或空 claim_scope 视为未登记，check_evidence.py 报 E。
+schema_version: 1
+kind: evidence-table
+ku_id: terms/uruguay-industrial-limits.md
+ku_type: term
+doc_id: ch30-latin-america-south
+independence_group: book_ch30-latin-america-south
+evidence:
+- evidence_id: evd-uruguay-industrial-limits-001
+  field: 创作过程/限制
+  source_id: ch30-latin-america-south
+  source_span: L478
+  original_quote: 显然，工作大学的发展会受到乌拉圭工业发展程度的限制。
+  claim_scope: basic_fact
+  accessed_date: null
+- evidence_id: evd-uruguay-industrial-limits-002
+  field: 创作过程/比较
+  source_id: ch30-latin-america-south
+  source_span: L478
+  original_quote: 与欧洲和北美相比，乌拉圭的工业发展水平不高，但其计划确认并延展了“奥特洛斯战役”（Battle y Ordóñez）的前期愿景，政府的支持可以帮助对工业发展至关重要的建筑师、设计师、图形艺术家以及技术专家的成长教育。
+  claim_scope: basic_fact
+  accessed_date: null

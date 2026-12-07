@@ -1,0 +1,46 @@
+# 证据表 · el-cojo-ilustrado
+# 生成：scripts/build_evidence.py（evidence_id / source_id / source_span / original_quote 不要手改）
+# 手填：field =「<字段组>/<项目>」，claim_scope = 五级之一
+# 空 field 或空 claim_scope 视为未登记，check_evidence.py 报 E。
+schema_version: 1
+kind: evidence-table
+ku_id: publications/el-cojo-ilustrado.md
+ku_type: publication
+doc_id: ch30-latin-america-south
+independence_group: book_ch30-latin-america-south
+evidence:
+- evidence_id: evd-el-cojo-ilustrado-001
+  field: 创作过程/读者
+  source_id: ch30-latin-america-south
+  source_span: L408
+  original_quote: 虽然19世纪末期，委内瑞拉大部分人口还是文盲，但如同其他拉美国家一样，该国见多识广的阶级支持着各种报纸和插画杂志。
+  claim_scope: basic_fact
+  accessed_date: null
+- evidence_id: evd-el-cojo-ilustrado-002
+  field: 创作过程/领军
+  source_id: ch30-latin-america-south
+  source_span: L408
+  original_quote: 领军杂志就是在加拉加斯出版的《插图跛子》（El Cojo Ilustrado）。
+  claim_scope: basic_fact
+  accessed_date: null
+- evidence_id: evd-el-cojo-ilustrado-003
+  field: 创作过程/促销
+  source_id: ch30-latin-america-south
+  source_span: L408
+  original_quote: 它实际上是跛脚烟草厂（Fábrica de Tabacos “El Cojo”）的促销刊物。
+  claim_scope: basic_fact
+  accessed_date: null
+- evidence_id: evd-el-cojo-ilustrado-004
+  field: 创作过程/内容
+  source_id: ch30-latin-america-south
+  source_span: L408
+  original_quote: 从1892年开始出版直到1915年停刊，《插图跛子》刊登着委内瑞拉最优秀的作家作品，并且展现了非常高的印刷质量。
+  claim_scope: basic_fact
+  accessed_date: null
+- evidence_id: evd-el-cojo-ilustrado-005
+  field: 创作过程/设计
+  source_id: ch30-latin-america-south
+  source_span: L408
+  original_quote: 它采用了三栏式的排版，其封面是精美艺术的复制品以及进口插图。
+  claim_scope: basic_fact
+  accessed_date: null

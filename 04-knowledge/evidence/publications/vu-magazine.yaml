@@ -1,0 +1,25 @@
+# 证据表 · vu-magazine
+# 生成：scripts/build_evidence.py（evidence_id / source_id / source_span / original_quote 不要手改）
+# 手填：field =「<字段组>/<项目>」，claim_scope = 五级之一
+# 空 field 或空 claim_scope 视为未登记，check_evidence.py 报 E。
+schema_version: 1
+kind: evidence-table
+ku_id: publications/vu-magazine.md
+ku_type: publication
+doc_id: ch22-france
+independence_group: book_ch22-france
+evidence:
+- evidence_id: evd-vu-magazine-001
+  field: 基本信息/创办
+  source_id: ch22-france
+  source_span: L284
+  original_quote: 1928年，吕西安·沃格尔创办了一本 新的新闻周刊 $Vu$ 杂志，它几乎全部依赖照片，成为法国第一本这样的杂志。
+  claim_scope: basic_fact
+  accessed_date: null
+- evidence_id: evd-vu-magazine-002
+  field: 创作过程/内容
+  source_id: ch22-france
+  source_span: L286
+  original_quote: 20世纪20年代末，许多摄影家开始为Vu杂志以及其他杂志制作扩展人物报道，也正式创作一些复杂的跨页广告。
+  claim_scope: basic_fact
+  accessed_date: null

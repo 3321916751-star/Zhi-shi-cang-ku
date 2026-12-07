@@ -1,0 +1,39 @@
+# 证据表 · deskey-tubular-furniture
+# 生成：scripts/build_evidence.py（evidence_id / source_id / source_span / original_quote 不要手改）
+# 手填：field =「<字段组>/<项目>」，claim_scope = 五级之一
+# 空 field 或空 claim_scope 视为未登记，check_evidence.py 报 E。
+schema_version: 1
+kind: evidence-table
+ku_id: persons/deskey-tubular-furniture.md
+ku_type: person
+doc_id: ch28-united-states
+independence_group: book_ch28-united-states
+evidence:
+- evidence_id: evd-deskey-tubular-furniture-001
+  field: 创作过程/首创
+  source_id: ch28-united-states
+  source_span: L196
+  original_quote: 唐纳德·戴斯凯可能是美国第一位设计大批量生产的钢管家具的设计师。
+  claim_scope: basic_fact
+  accessed_date: null
+- evidence_id: evd-deskey-tubular-furniture-002
+  field: 创作过程/委托
+  source_id: ch28-united-states
+  source_span: L196
+  original_quote: 他最初为自己的公司戴斯凯-沃尔默设计钢管餐桌和座椅，并且制造了有限的批次，但1928年左右他为伊普西兰蒂·里德（Ypsilanti Reed）家具公司设计了一套 客厅家具，包括钢管沙发、安乐椅和餐桌，这是一家位于大急流城耐克塞斯专门生产大批量制造家具的公司。
+  claim_scope: basic_fact
+  accessed_date: null
+- evidence_id: evd-deskey-tubular-furniture-003
+  field: 创作过程/风格
+  source_id: ch28-united-states
+  source_span: L196
+  original_quote: 就像20世纪30年代大部分美国制造的钢管家具，戴斯凯的家具源自欧洲样式，不同的是，座椅将舒适的毛绒靠垫和扶手与简单的金属框架组合在一起。
+  claim_scope: basic_fact
+  accessed_date: null
+- evidence_id: evd-deskey-tubular-furniture-004
+  field: 创作过程/产品
+  source_id: ch28-united-states
+  source_span: L196
+  original_quote: 戴斯凯还为同一家公司设计了一系列藤沙发、摇椅、小餐桌以及几套钢管桥牌桌和座椅。
+  claim_scope: basic_fact
+  accessed_date: null

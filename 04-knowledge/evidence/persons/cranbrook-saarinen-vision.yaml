@@ -1,0 +1,39 @@
+# 证据表 · cranbrook-saarinen-vision
+# 生成：scripts/build_evidence.py（evidence_id / source_id / source_span / original_quote 不要手改）
+# 手填：field =「<字段组>/<项目>」，claim_scope = 五级之一
+# 空 field 或空 claim_scope 视为未登记，check_evidence.py 报 E。
+schema_version: 1
+kind: evidence-table
+ku_id: persons/cranbrook-saarinen-vision.md
+ku_type: person
+doc_id: ch28-united-states
+independence_group: book_ch28-united-states
+evidence:
+- evidence_id: evd-cranbrook-saarinen-vision-001
+  field: 创作过程/目标
+  source_id: ch28-united-states
+  source_span: L703
+  original_quote: 按照沙里宁提出的克兰布鲁克学院的目标，它不是一所传统趣味的学校，而是有经验的教师指导学生工作的社区。
+  claim_scope: basic_fact
+  accessed_date: null
+- evidence_id: evd-cranbrook-saarinen-vision-002
+  field: 创作过程/建筑
+  source_id: ch28-united-states
+  source_span: L703
+  original_quote: 就像沃尔特·格罗皮乌斯设计了德绍包豪斯校舍，并在里面装上包豪斯车间生产家具和灯具那样，沙里宁也设计了许多克兰布鲁克学院教学区的建筑，除了克兰布鲁克艺术学院、金斯伍德女子学院和克兰布鲁克男子学院以外，还有克兰布鲁克的博物馆和图书馆。
+  claim_scope: basic_fact
+  accessed_date: null
+- evidence_id: evd-cranbrook-saarinen-vision-003
+  field: 创作过程/家具
+  source_id: ch28-united-states
+  source_span: L703
+  original_quote: 沙里宁为院长住宅设计了定制家具，它们能与维也纳和巴黎的工作室的精湛的手工艺和有节制的优雅相媲美。
+  claim_scope: basic_fact
+  accessed_date: null
+- evidence_id: evd-cranbrook-saarinen-vision-004
+  field: 创作过程/家具
+  source_id: ch28-united-states
+  source_span: L703
+  original_quote: 沙里宁从斯堪的纳维亚聘请了一些教师担任克兰布鲁克工作车间的领导。
+  claim_scope: basic_fact
+  accessed_date: null

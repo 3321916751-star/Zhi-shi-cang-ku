@@ -1,0 +1,46 @@
+# 证据表 · german-applied-art-museums
+# 生成：scripts/build_evidence.py（evidence_id / source_id / source_span / original_quote 不要手改）
+# 手填：field =「<字段组>/<项目>」，claim_scope = 五级之一
+# 空 field 或空 claim_scope 视为未登记，check_evidence.py 报 E。
+schema_version: 1
+kind: evidence-table
+ku_id: institutions/german-applied-art-museums.md
+ku_type: institution
+doc_id: ch11-exhibitions-europe
+independence_group: book_ch11-exhibitions-europe
+evidence:
+- evidence_id: evd-german-applied-art-museums-001
+  field: 基本信息/先例
+  source_id: ch11-exhibitions-europe
+  source_span: L125
+  original_quote: 遵循着伦敦南肯辛顿博物馆的先例，应用艺术博物馆的建立也在逐步进行。
+  claim_scope: basic_fact
+  accessed_date: null
+- evidence_id: evd-german-applied-art-museums-002
+  field: 基本信息/城市
+  source_id: ch11-exhibitions-europe
+  source_span: L125
+  original_quote: 从统一之前的19世纪60年代开始，博物馆开始在所有主要城市中建立起来，包括柏林、慕尼黑、莱比锡和科隆。
+  claim_scope: basic_fact
+  accessed_date: null
+- evidence_id: evd-german-applied-art-museums-003
+  field: 创作过程/收藏
+  source_id: ch11-exhibitions-europe
+  source_span: L125
+  original_quote: 他们召集了许多19世纪的理论家，包括森宝（Semper），所相信的对于现代设计有着范例价值的各种历史文物。
+  claim_scope: basic_fact
+  accessed_date: null
+- evidence_id: evd-german-applied-art-museums-004
+  field: 创作过程/负责人
+  source_id: ch11-exhibitions-europe
+  source_span: L125
+  original_quote: 德国应用艺术博物馆的负责人，如柏林的艺术史学家尤利乌斯·莱辛（Julius Lessing, 1843—1908年）和汉堡的贾斯特斯·布里克曼（Justus Brinckmann, 1843—1915年），在德国应用艺术的全国讨论中起着重要作用。
+  claim_scope: basic_fact
+  accessed_date: null
+- evidence_id: evd-german-applied-art-museums-005
+  field: 评价与研究/争论
+  source_id: ch11-exhibitions-europe
+  source_span: L125
+  original_quote: 艺术史学者米歇尔·施瓦茨（Mitchell Schwarzer）注意到，莱辛反对历史经典对于现代设计的作用，相反，他坚持认为对于应用艺术家的灵感而言，他们所应当注意的是现代工业生产流程而不是历史。
+  claim_scope: source_claim
+  accessed_date: null

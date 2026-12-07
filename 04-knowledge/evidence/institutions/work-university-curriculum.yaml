@@ -1,0 +1,18 @@
+# 证据表 · work-university-curriculum
+# 生成：scripts/build_evidence.py（evidence_id / source_id / source_span / original_quote 不要手改）
+# 手填：field =「<字段组>/<项目>」，claim_scope = 五级之一
+# 空 field 或空 claim_scope 视为未登记，check_evidence.py 报 E。
+schema_version: 1
+kind: evidence-table
+ku_id: institutions/work-university-curriculum.md
+ku_type: institution
+doc_id: ch30-latin-america-south
+independence_group: book_ch30-latin-america-south
+evidence:
+- evidence_id: evd-work-university-curriculum-001
+  field: 创作过程/扩展
+  source_id: ch30-latin-america-south
+  source_span: L476
+  original_quote: 该大学巩固和扩大了早期的工业教育计划，并制定了从机械、建筑到海军工程，以及装饰艺术、平面设计、工人晚间课程等方面的课程。
+  claim_scope: basic_fact
+  accessed_date: null

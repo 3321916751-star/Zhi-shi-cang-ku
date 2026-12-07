@@ -1,0 +1,40 @@
+# 证据表 · jack-pritchard
+# 生成：scripts/build_evidence.py（evidence_id / source_id / source_span / original_quote 不要手改）
+# 手填：field =「<字段组>/<项目>」，claim_scope = 五级之一
+# 空 field 或空 claim_scope 视为未登记，check_evidence.py 报 E。
+schema_version: 1
+kind: evidence-table
+ku_id: persons/jack-pritchard.md
+ku_type: person
+doc_id: ch23-britain
+independence_group: book_ch23-britain
+evidence:
+- evidence_id: evd-jack-pritchard-001
+  field: 基本信息/身份
+  source_id: ch23-britain
+  source_span: L116
+  original_quote: 谈到科茨对现代建筑和室内设计的主要支持，得提到杰克·普里查德（Jack Pritchard, 1899—1992），他在“Venesta”胶合板工厂担任市场经理的时候就开始着手提升相关方面的现代设计水平，在“Venesta”胶合板工厂的时候，他还举办过一个主要由勒·柯布西耶（Le Corbusier）、皮埃尔·让纳雷（Pierre Jeanneret）和夏洛特·贝里安（Charlotte
+    Perriand）共同参与的展览。
+  claim_scope: basic_fact
+  accessed_date: null
+- evidence_id: evd-jack-pritchard-002
+  field: 创作过程/公司
+  source_id: ch23-britain
+  source_span: L118
+  original_quote: 1933年，普里查德和威尔斯·科茨成立了一个建筑公司，很快这个公司改名为“Isokon股份有限公司”，公司的目标是设计标准化房间的原型，这一雄心壮志很快被纳入公司的第一个大项目朗街公寓（Lawn Road Flats）中，这个项目是由钢筋混凝土建成的四层标准化公寓。
+  claim_scope: basic_fact
+  accessed_date: null
+- evidence_id: evd-jack-pritchard-003
+  field: 创作过程/转向
+  source_id: ch23-britain
+  source_span: L122
+  original_quote: 这时，格罗皮乌斯成为“Isokon”
+  claim_scope: basic_fact
+  accessed_date: null
+- evidence_id: evd-jack-pritchard-004
+  field: 创作过程/用人
+  source_id: ch23-britain
+  source_span: L124
+  original_quote: 普里查德也雇用了拉兹洛·莫霍利-纳吉来为公司设计传单。
+  claim_scope: basic_fact
+  accessed_date: null

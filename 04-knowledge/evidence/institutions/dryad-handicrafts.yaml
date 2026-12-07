@@ -1,0 +1,46 @@
+# 证据表 · dryad-handicrafts
+# 生成：scripts/build_evidence.py（evidence_id / source_id / source_span / original_quote 不要手改）
+# 手填：field =「<字段组>/<项目>」，claim_scope = 五级之一
+# 空 field 或空 claim_scope 视为未登记，check_evidence.py 报 E。
+schema_version: 1
+kind: evidence-table
+ku_id: institutions/dryad-handicrafts.md
+ku_type: institution
+doc_id: ch17-modern-design
+independence_group: book_ch17-modern-design
+evidence:
+- evidence_id: evd-dryad-handicrafts-001
+  field: 题名/中文名
+  source_id: ch17-modern-design
+  source_span: L392
+  original_quote: 1907年，皮奇成立了德律阿得斯手工艺公司（Dryad Handicrafts），以手工生产高品质藤家具为宗旨。
+  claim_scope: basic_fact
+  accessed_date: null
+- evidence_id: evd-dryad-handicrafts-002
+  field: 基本信息/设计师
+  source_id: ch17-modern-design
+  source_span: L392
+  original_quote: 他的设计师本杰明·弗莱彻（Benjamin Fletcher, 1868—1951年）是莱斯特艺术学校（Leicester School of Art）校长。
+  claim_scope: basic_fact
+  accessed_date: null
+- evidence_id: evd-dryad-handicrafts-003
+  field: 创作过程/风格
+  source_id: ch17-modern-design
+  source_span: L392
+  original_quote: 弗莱彻从彼得·贝伦斯、理查德·利莫切米德（Richard Riemerschmid）和约瑟夫·霍夫曼等德国和奥地利设计师工作中，为现代藤家具发现了一个有力的先例，但是他和皮切拒绝了倾向几何的大陆的设计，反而更偏好兼容性更好、素质柔韧的藤条的曲线的形式（图17.18）。
+  claim_scope: basic_fact
+  accessed_date: null
+- evidence_id: evd-dryad-handicrafts-004
+  field: 创作过程/市场
+  source_id: ch17-modern-design
+  source_span: L392
+  original_quote: 德律阿得斯公司在国内外的展览上都展示了自己的产品，其拥有重量轻、耐久性长以及风格与热带气候和文化具有兼容等特性，让其在英国大陆和殖民地卖得都很好。
+  claim_scope: basic_fact
+  accessed_date: null
+- evidence_id: evd-dryad-handicrafts-005
+  field: 创作过程/扩展
+  source_id: ch17-modern-design
+  source_span: L394
+  original_quote: 1912年他与设计师、金属冶炼师威廉·皮克（William Pick，生卒年不详）达成合作关系，成立了德律阿得斯金属产品公司。
+  claim_scope: basic_fact
+  accessed_date: null

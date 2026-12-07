@@ -1,0 +1,461 @@
+schema_version: 1
+kind: evidence-fill
+note: 键：ku_id → evidence_id → [field, claim_scope]；由 scripts/make_cards.py 生成，可人工修订。
+fill:
+  terms/industrial-revolution-term.md:
+    evd-industrial-revolution-term-001:
+    - 评价与研究/命名
+    - basic_fact
+    evd-industrial-revolution-term-002:
+    - 基本信息/时间
+    - source_claim
+    evd-industrial-revolution-term-003:
+    - 创作过程/关键事件
+    - basic_fact
+    evd-industrial-revolution-term-004:
+    - 评价与研究/影响
+    - source_claim
+  works/newcomen-watt-steam-engine.md:
+    evd-newcomen-watt-steam-engine-001:
+    - 创作过程/发明
+    - basic_fact
+    evd-newcomen-watt-steam-engine-002:
+    - 评价与研究/影响
+    - source_claim
+  works/spinning-jenny-water-frame.md:
+    evd-spinning-jenny-water-frame-001:
+    - 评价与研究/意义
+    - source_claim
+    evd-spinning-jenny-water-frame-002:
+    - 创作过程/珍妮纺纱机
+    - basic_fact
+    evd-spinning-jenny-water-frame-003:
+    - 创作过程/水力纺纱机
+    - basic_fact
+    evd-spinning-jenny-water-frame-004:
+    - 评价与研究/阿克莱特角色
+    - interpretive_claim
+  procedures/factory-system.md:
+    evd-factory-system-001:
+    - 创作过程/规模
+    - source_claim
+    evd-factory-system-002:
+    - 创作过程/替代
+    - basic_fact
+    evd-factory-system-003:
+    - 评价与研究/技能
+    - source_claim
+    evd-factory-system-004:
+    - 评价与研究/代价
+    - source_claim
+  publications/wealth-of-nations.md:
+    evd-wealth-of-nations-001:
+    - 创作过程/核心主张
+    - source_claim
+    evd-wealth-of-nations-002:
+    - 创作过程/基础设施
+    - source_claim
+    evd-wealth-of-nations-003:
+    - 评价与研究/配套条件
+    - source_claim
+    evd-wealth-of-nations-004:
+    - 评价与研究/利润
+    - basic_fact
+  persons/trevithick-locomotive.md:
+    evd-trevithick-locomotive-001:
+    - 基本信息/身份
+    - basic_fact
+    evd-trevithick-locomotive-002:
+    - 评价与研究/能力
+    - source_claim
+    evd-trevithick-locomotive-003:
+    - 创作过程/引擎
+    - basic_fact
+    evd-trevithick-locomotive-004:
+    - 创作过程/贡献
+    - source_claim
+    evd-trevithick-locomotive-005:
+    - 评价与研究/取向
+    - interpretive_claim
+  persons/george-stephenson-railway.md:
+    evd-george-stephenson-railway-001:
+    - 评价与研究/训练
+    - basic_fact
+    evd-george-stephenson-railway-002:
+    - 创作过程/启蒙
+    - basic_fact
+    evd-george-stephenson-railway-003:
+    - 创作过程/实验
+    - basic_fact
+    evd-george-stephenson-railway-004:
+    - 创作过程/公司
+    - basic_fact
+    evd-george-stephenson-railway-005:
+    - 评价与研究/订单
+    - basic_fact
+  persons/brunel-great-western.md:
+    evd-brunel-great-western-001:
+    - 评价与研究/地位
+    - source_claim
+    evd-brunel-great-western-002:
+    - 创作过程/铁路
+    - basic_fact
+    evd-brunel-great-western-003:
+    - 创作过程/蒸汽船
+    - basic_fact
+    evd-brunel-great-western-004:
+    - 评价与研究/成就
+    - basic_fact
+    evd-brunel-great-western-005:
+    - 评价与研究/成就
+    - source_claim
+  publications/chippendale-director.md:
+    evd-chippendale-director-001:
+    - 评价与研究/行业惯例
+    - basic_fact
+    evd-chippendale-director-002:
+    - 创作过程/风格
+    - basic_fact
+    evd-chippendale-director-003:
+    - 基本信息/年代
+    - basic_fact
+    evd-chippendale-director-004:
+    - 创作过程/风格
+    - basic_fact
+  persons/matthew-boulton-soho.md:
+    evd-matthew-boulton-soho-001:
+    - 评价与研究/背景
+    - basic_fact
+    evd-matthew-boulton-soho-002:
+    - 创作过程/合伙
+    - basic_fact
+    evd-matthew-boulton-soho-003:
+    - 评价与研究/地位
+    - source_claim
+    evd-matthew-boulton-soho-004:
+    - 创作过程/规模化
+    - basic_fact
+    evd-matthew-boulton-soho-005:
+    - 创作过程/产品
+    - basic_fact
+  persons/wedgwood-queensware.md:
+    evd-wedgwood-queensware-001:
+    - 基本信息/身份
+    - basic_fact
+    evd-wedgwood-queensware-002:
+    - 创作过程/产品
+    - basic_fact
+    evd-wedgwood-queensware-003:
+    - 创作过程/分工
+    - source_claim
+    evd-wedgwood-queensware-004:
+    - 创作过程/产品
+    - basic_fact
+    evd-wedgwood-queensware-005:
+    - 创作过程/工厂
+    - basic_fact
+    evd-wedgwood-queensware-006:
+    - 创作过程/营销
+    - basic_fact
+    evd-wedgwood-queensware-007:
+    - 创作过程/营销
+    - basic_fact
+  persons/william-caslon-type.md:
+    evd-william-caslon-type-001:
+    - 基本信息/身份
+    - basic_fact
+    evd-william-caslon-type-002:
+    - 基本信息/风格
+    - source_claim
+    evd-william-caslon-type-003:
+    - 评价与研究/地位
+    - source_claim
+    evd-william-caslon-type-004:
+    - 创作过程/英阿字体
+    - basic_fact
+    evd-william-caslon-type-005:
+    - 创作过程/古体字
+    - source_claim
+    evd-william-caslon-type-006:
+    - 创作过程/样张
+    - basic_fact
+  persons/john-baskerville-press.md:
+    evd-john-baskerville-press-001:
+    - 基本信息/身份
+    - basic_fact
+    evd-john-baskerville-press-002:
+    - 基本信息/字体风格
+    - source_claim
+    evd-john-baskerville-press-003:
+    - 创作过程/出版社
+    - basic_fact
+    evd-john-baskerville-press-004:
+    - 创作过程/印刷改良
+    - basic_fact
+    evd-john-baskerville-press-005:
+    - 创作过程/版面
+    - source_claim
+    evd-john-baskerville-press-006:
+    - 评价与研究/代表作
+    - basic_fact
+    evd-john-baskerville-press-007:
+    - 评价与研究/影响
+    - source_claim
+  works/joseph-priestley-timeline.md:
+    evd-joseph-priestley-timeline-001:
+    - 创作过程/设计
+    - basic_fact
+    evd-joseph-priestley-timeline-002:
+    - 创作过程/需求
+    - source_claim
+    evd-joseph-priestley-timeline-003:
+    - 评价与研究/反响
+    - source_claim
+  persons/william-playfair-charts.md:
+    evd-william-playfair-charts-001:
+    - 创作过程/渊源
+    - source_claim
+    evd-william-playfair-charts-002:
+    - 创作过程/经历
+    - basic_fact
+    evd-william-playfair-charts-003:
+    - 评价与研究/思想
+    - source_claim
+    evd-william-playfair-charts-004:
+    - 创作过程/图解
+    - basic_fact
+    evd-william-playfair-charts-005:
+    - 评价与研究/演进
+    - basic_fact
+  works/koenig-steam-press.md:
+    evd-koenig-steam-press-001:
+    - 创作过程/发明
+    - source_claim
+    evd-koenig-steam-press-002:
+    - 创作过程/资金
+    - basic_fact
+    evd-koenig-steam-press-003:
+    - 创作过程/专利
+    - basic_fact
+    evd-koenig-steam-press-004:
+    - 评价与研究/提速
+    - basic_fact
+    evd-koenig-steam-press-005:
+    - 评价与研究/应用
+    - source_claim
+  procedures/lithography.md:
+    evd-lithography-001:
+    - 基本信息/原理
+    - basic_fact
+    evd-lithography-002:
+    - 创作过程/对比
+    - basic_fact
+    evd-lithography-003:
+    - 评价与研究/传入
+    - source_claim
+  terms/mass-media-industrial-revolution.md:
+    evd-mass-media-industrial-revolution-001:
+    - 评价与研究/成因
+    - source_claim
+    evd-mass-media-industrial-revolution-002:
+    - 评价与研究/背景
+    - source_claim
+  institutions/sevres-porcelain.md:
+    evd-sevres-porcelain-001:
+    - 基本信息/地点
+    - basic_fact
+    evd-sevres-porcelain-002:
+    - 基本信息/年代
+    - basic_fact
+    evd-sevres-porcelain-003:
+    - 评价与研究/地位
+    - source_claim
+    evd-sevres-porcelain-004:
+    - 创作过程/赞助
+    - basic_fact
+    evd-sevres-porcelain-005:
+    - 创作过程/作品
+    - basic_fact
+    evd-sevres-porcelain-006:
+    - 评价与研究/背景
+    - source_claim
+  works/cugnot-steam-tricycle.md:
+    evd-cugnot-steam-tricycle-001:
+    - 基本信息/作者
+    - basic_fact
+    evd-cugnot-steam-tricycle-002:
+    - 创作过程/牵引机
+    - basic_fact
+    evd-cugnot-steam-tricycle-003:
+    - 评价与研究/背景
+    - source_claim
+  persons/fournier-le-jeune.md:
+    evd-fournier-le-jeune-001:
+    - 基本信息/身份
+    - basic_fact
+    evd-fournier-le-jeune-002:
+    - 创作过程/字体
+    - basic_fact
+  families/didot-family-type.md:
+    evd-didot-family-type-001:
+    - 评价与研究/风格
+    - source_claim
+    evd-didot-family-type-002:
+    - 基本信息/起源
+    - basic_fact
+    evd-didot-family-type-003:
+    - 创作过程/传承
+    - basic_fact
+    evd-didot-family-type-004:
+    - 创作过程/字体
+    - basic_fact
+    evd-didot-family-type-005:
+    - 评价与研究/特征
+    - source_claim
+  terms/braille-system.md:
+    evd-braille-system-001:
+    - 评价与研究/贡献
+    - source_claim
+    evd-braille-system-002:
+    - 基本信息/字符
+    - basic_fact
+    evd-braille-system-003:
+    - 创作过程/阅读
+    - basic_fact
+  works/biedermeier-furniture.md:
+    evd-biedermeier-furniture-001:
+    - 创作过程/受众
+    - basic_fact
+    evd-biedermeier-furniture-002:
+    - 创作过程/源流
+    - source_claim
+    evd-biedermeier-furniture-003:
+    - 评价与研究/名称
+    - basic_fact
+  persons/bodoni-type.md:
+    evd-bodoni-type-001:
+    - 基本信息/身份
+    - basic_fact
+    evd-bodoni-type-002:
+    - 创作过程/机构
+    - basic_fact
+    evd-bodoni-type-003:
+    - 创作过程/字体
+    - basic_fact
+    evd-bodoni-type-004:
+    - 创作过程/风格
+    - source_claim
+    evd-bodoni-type-005:
+    - 创作过程/风格
+    - basic_fact
+    evd-bodoni-type-006:
+    - 评价与研究/传统
+    - source_claim
+  persons/peter-the-great-industrialisation.md:
+    evd-peter-the-great-industrialisation-001:
+    - 基本信息/在位
+    - basic_fact
+    evd-peter-the-great-industrialisation-002:
+    - 创作过程/西巡
+    - basic_fact
+    evd-peter-the-great-industrialisation-003:
+    - 创作过程/工业
+    - basic_fact
+    evd-peter-the-great-industrialisation-004:
+    - 评价与研究/目的
+    - source_claim
+    evd-peter-the-great-industrialisation-005:
+    - 评价与研究/局限
+    - source_claim
+  works/russian-samovar.md:
+    evd-russian-samovar-001:
+    - 基本信息/市场
+    - basic_fact
+    evd-russian-samovar-002:
+    - 创作过程/形制
+    - basic_fact
+    evd-russian-samovar-003:
+    - 创作过程/加热
+    - basic_fact
+  works/whitney-cotton-gin.md:
+    evd-whitney-cotton-gin-001:
+    - 创作过程/结构
+    - basic_fact
+    evd-whitney-cotton-gin-002:
+    - 评价与研究/外观
+    - source_claim
+    evd-whitney-cotton-gin-003:
+    - 评价与研究/影响
+    - source_claim
+  persons/whitney-interchangeable-parts.md:
+    evd-whitney-interchangeable-parts-001:
+    - 创作过程/合同
+    - basic_fact
+    evd-whitney-interchangeable-parts-002:
+    - 创作过程/机械工具
+    - source_claim
+    evd-whitney-interchangeable-parts-003:
+    - 创作过程/通用部件
+    - source_claim
+    evd-whitney-interchangeable-parts-004:
+    - 评价与研究/影响
+    - source_claim
+  persons/el-terry-clocks.md:
+    evd-el-terry-clocks-001:
+    - 创作过程/订单
+    - basic_fact
+    evd-el-terry-clocks-002:
+    - 创作过程/座钟
+    - basic_fact
+  persons/samuel-colt-revolver.md:
+    evd-samuel-colt-revolver-001:
+    - 创作过程/改良
+    - basic_fact
+    evd-samuel-colt-revolver-002:
+    - 创作过程/产品
+    - basic_fact
+    evd-samuel-colt-revolver-003:
+    - 评价与研究/转折
+    - source_claim
+  persons/mccormick-reaper.md:
+    evd-mccormick-reaper-001:
+    - 评价与研究/背景
+    - basic_fact
+    evd-mccormick-reaper-002:
+    - 创作过程/收割机
+    - basic_fact
+    evd-mccormick-reaper-003:
+    - 评价与研究/特点
+    - source_claim
+  persons/robert-fulton-steamboat.md:
+    evd-robert-fulton-steamboat-001:
+    - 创作过程/蒸汽轮船
+    - basic_fact
+    evd-robert-fulton-steamboat-002:
+    - 创作过程/先行者
+    - basic_fact
+    evd-robert-fulton-steamboat-003:
+    - 创作过程/先行者
+    - basic_fact
+    evd-robert-fulton-steamboat-004:
+    - 评价与研究/发展思路
+    - source_claim
+  procedures/wood-type-letters.md:
+    evd-wood-type-letters-001:
+    - 评价与研究/地位
+    - source_claim
+    evd-wood-type-letters-002:
+    - 创作过程/突破
+    - basic_fact
+    evd-wood-type-letters-003:
+    - 创作过程/应用
+    - basic_fact
+    evd-wood-type-letters-004:
+    - 创作过程/威尔斯
+    - basic_fact
+    evd-wood-type-letters-005:
+    - 创作过程/机械
+    - basic_fact
+    evd-wood-type-letters-006:
+    - 评价与研究/自由
+    - source_claim

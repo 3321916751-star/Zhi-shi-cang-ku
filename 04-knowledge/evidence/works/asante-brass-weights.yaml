@@ -1,0 +1,39 @@
+# 证据表 · asante-brass-weights
+# 生成：scripts/build_evidence.py（evidence_id / source_id / source_span / original_quote 不要手改）
+# 手填：field =「<字段组>/<项目>」，claim_scope = 五级之一
+# 空 field 或空 claim_scope 视为未登记，check_evidence.py 报 E。
+schema_version: 1
+kind: evidence-table
+ku_id: works/asante-brass-weights.md
+ku_type: work
+doc_id: ch07-cultural-encounters
+independence_group: book_ch07-cultural-encounters
+evidence:
+- evidence_id: evd-asante-brass-weights-001
+  field: 评价与研究/产业背景
+  source_id: ch07-cultural-encounters
+  source_span: L37
+  original_quote: 17 世纪的阿桑特王国（the Asenta kingdom）控制着如今西非加纳的中、南部大部分地区，王国在当时是工艺品生产的一大中心。
+  claim_scope: source_claim
+  accessed_date: null
+- evidence_id: evd-asante-brass-weights-002
+  field: 创作过程/源流
+  source_id: ch07-cultural-encounters
+  source_span: L37
+  original_quote: 生活在库马西的穆斯林生意人带来了新的装饰样式和艺术形式，如黄铜质地的容器和几何形的砝码。
+  claim_scope: basic_fact
+  accessed_date: null
+- evidence_id: evd-asante-brass-weights-003
+  field: 创作过程/形制
+  source_id: ch07-cultural-encounters
+  source_span: L37
+  original_quote: 这些黄铜砝码最早的形态是正方形或长方形，一侧刻绘几何图案。
+  claim_scope: basic_fact
+  accessed_date: null
+- evidence_id: evd-asante-brass-weights-004
+  field: 评价与研究/文化意涵
+  source_id: ch07-cultural-encounters
+  source_span: L37
+  original_quote: 到了 18 世纪，阿桑特的工匠也开始制作实用器及贵重器物样式的砝码，在这些砝码上还出现了相关谚语中的动物和人物的造型（图 7.01）。
+  claim_scope: basic_fact
+  accessed_date: null

@@ -1,0 +1,39 @@
+# 证据表 · tokugawa-sakoku
+# 生成：scripts/build_evidence.py（evidence_id / source_id / source_span / original_quote 不要手改）
+# 手填：field =「<字段组>/<项目>」，claim_scope = 五级之一
+# 空 field 或空 claim_scope 视为未登记，check_evidence.py 报 E。
+schema_version: 1
+kind: evidence-table
+ku_id: events/tokugawa-sakoku.md
+ku_type: event
+doc_id: ch07-cultural-encounters
+independence_group: book_ch07-cultural-encounters
+evidence:
+- evidence_id: evd-tokugawa-sakoku-001
+  field: 创作过程/背景
+  source_id: ch07-cultural-encounters
+  source_span: L535
+  original_quote: 在德川幕府之前，日本的海外贸易已经非常活跃。
+  claim_scope: basic_fact
+  accessed_date: null
+- evidence_id: evd-tokugawa-sakoku-002
+  field: 创作过程/政策
+  source_id: ch07-cultural-encounters
+  source_span: L537
+  original_quote: 出于天主教和外族对本国影响的担忧，德川幕府的统治者施行了闭关锁国政策。
+  claim_scope: basic_fact
+  accessed_date: null
+- evidence_id: evd-tokugawa-sakoku-003
+  field: 创作过程/政策
+  source_id: ch07-cultural-encounters
+  source_span: L537
+  original_quote: 1633年至1639年发布的这一系列法令基本消除了外来的印记。
+  claim_scope: basic_fact
+  accessed_date: null
+- evidence_id: evd-tokugawa-sakoku-004
+  field: 创作过程/措施
+  source_id: ch07-cultural-encounters
+  source_span: L537
+  original_quote: 天主教被宣布为非法存在，包括耶稣会在内的外国传教士都遭到驱逐。
+  claim_scope: basic_fact
+  accessed_date: null

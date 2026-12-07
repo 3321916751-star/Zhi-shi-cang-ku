@@ -1,0 +1,32 @@
+# 证据表 · bratislava-school-of-applied-arts
+# 生成：scripts/build_evidence.py（evidence_id / source_id / source_span / original_quote 不要手改）
+# 手填：field =「<字段组>/<项目>」，claim_scope = 五级之一
+# 空 field 或空 claim_scope 视为未登记，check_evidence.py 报 E。
+schema_version: 1
+kind: evidence-table
+ku_id: institutions/bratislava-school-of-applied-arts.md
+ku_type: institution
+doc_id: ch25-central-eastern-europe
+independence_group: book_ch25-central-eastern-europe
+evidence:
+- evidence_id: evd-bratislava-school-of-applied-arts-001
+  field: 基本信息/性质
+  source_id: ch25-central-eastern-europe
+  source_span: L131
+  original_quote: 画家和艺术史学家约瑟夫·维德拉（Josef Vydra, 1884—1959年）创办了这所被一名记者称为“布拉迪斯拉发的包豪斯”的学校。
+  claim_scope: basic_fact
+  accessed_date: null
+- evidence_id: evd-bratislava-school-of-applied-arts-002
+  field: 创作过程/影响
+  source_id: ch25-central-eastern-europe
+  source_span: L131
+  original_quote: 维德拉很有可能因为包豪斯学院教授约瑟夫·亚伯斯（Josef Albers）在布拉格艺术教育会议上的讲座而受其影响。
+  claim_scope: basic_fact
+  accessed_date: null
+- evidence_id: evd-bratislava-school-of-applied-arts-003
+  field: 评价与研究/定位
+  source_id: ch25-central-eastern-europe
+  source_span: L137
+  original_quote: 总体而言，布拉迪斯拉发应用艺术学院成功地促进了不同院系间的合作精神，是捷克斯洛伐克最接近包豪斯教育理念的学院，也是在不同的艺术实践中最接近功能主义风格的学院。
+  claim_scope: basic_fact
+  accessed_date: null

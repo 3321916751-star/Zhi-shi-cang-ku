@@ -1,0 +1,39 @@
+# 证据表 · li-yu-warm-chair
+# 生成：scripts/build_evidence.py（evidence_id / source_id / source_span / original_quote 不要手改）
+# 手填：field =「<字段组>/<项目>」，claim_scope = 五级之一
+# 空 field 或空 claim_scope 视为未登记，check_evidence.py 报 E。
+schema_version: 1
+kind: evidence-table
+ku_id: persons/li-yu-warm-chair.md
+ku_type: person
+doc_id: ch07-cultural-encounters
+independence_group: book_ch07-cultural-encounters
+evidence:
+- evidence_id: evd-li-yu-warm-chair-001
+  field: 评价与研究/地位
+  source_id: ch07-cultural-encounters
+  source_span: L460
+  original_quote: 明清时期，李渔（1611—1680年）最能代表当时文人对于室内装饰和家具的态度。
+  claim_scope: source_claim
+  accessed_date: null
+- evidence_id: evd-li-yu-warm-chair-002
+  field: 创作过程/著作
+  source_id: ch07-cultural-encounters
+  source_span: L460
+  original_quote: 他辞官转而追求美的哲学，另外在园艺、织物和家具制作上也有相当丰富的经验。
+  claim_scope: basic_fact
+  accessed_date: null
+- evidence_id: evd-li-yu-warm-chair-003
+  field: 创作过程/著作
+  source_id: ch07-cultural-encounters
+  source_span: L460
+  original_quote: 在作品《闲情偶寄》中，他对室内装饰表达了自己的看法。
+  claim_scope: basic_fact
+  accessed_date: null
+- evidence_id: evd-li-yu-warm-chair-004
+  field: 创作过程/暖椅
+  source_id: ch07-cultural-encounters
+  source_span: L462
+  original_quote: 李渔也提倡实用性，他设想了一种由书桌和椅子组合成的“暖椅”，书桌下面有火盆或者可以放置炭火的金属盘，这样用几块炭火就可以保暖；桌子的侧面有小门，方便书童添加木炭；这种组合还被用于床铺，椅子串上两根横杆还能变成一顶轿子。
+  claim_scope: basic_fact
+  accessed_date: null

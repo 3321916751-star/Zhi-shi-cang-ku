@@ -1,0 +1,46 @@
+# 证据表 · taut-inoue-workshop
+# 生成：scripts/build_evidence.py（evidence_id / source_id / source_span / original_quote 不要手改）
+# 手填：field =「<字段组>/<项目>」，claim_scope = 五级之一
+# 空 field 或空 claim_scope 视为未登记，check_evidence.py 报 E。
+schema_version: 1
+kind: evidence-table
+ku_id: works/taut-inoue-workshop.md
+ku_type: work
+doc_id: ch36-asia-japan
+independence_group: book_ch36-asia-japan
+evidence:
+- evidence_id: evd-taut-inoue-workshop-001
+  field: 创作过程/创作
+  source_id: ch36-asia-japan
+  source_span: L59
+  original_quote: 而他在日本期间，曾经为群马县的井上福一郎（Inoue Fusaichiro, 1898—1993）工坊进行了大量创作。
+  claim_scope: basic_fact
+  accessed_date: null
+- evidence_id: evd-taut-inoue-workshop-002
+  field: 创作过程/竹子
+  source_id: ch36-asia-japan
+  source_span: L59
+  original_quote: 陶特将竹子视为表 达日本现代化的最高标准。
+  claim_scope: basic_fact
+  accessed_date: null
+- evidence_id: evd-taut-inoue-workshop-003
+  field: 创作过程/台灯
+  source_id: ch36-asia-japan
+  source_span: L59
+  original_quote: 在他众多的设计作品中，其中有一架台灯高度复刻了1924年威廉·华根菲尔德和卡尔·朱恩克斯在莫霍利·纳吉的包豪斯金属工坊中共同设计的塑料玻璃铬金台灯。
+  claim_scope: basic_fact
+  accessed_date: null
+- evidence_id: evd-taut-inoue-workshop-004
+  field: 创作过程/出售
+  source_id: ch36-asia-japan
+  source_span: L59
+  original_quote: 自1935年起，井上便将陶特的部分设计作品出售给了东京的Miratesu工艺店。
+  claim_scope: basic_fact
+  accessed_date: null
+- evidence_id: evd-taut-inoue-workshop-005
+  field: 创作过程/东方主义
+  source_id: ch36-asia-japan
+  source_span: L61
+  original_quote: 虽然日本实用艺术家特别钟爱西方的现代元素，但陶特却对这些现代元素嗤之以鼻，更加佐证了他是彻底的东方主义者。
+  claim_scope: basic_fact
+  accessed_date: null

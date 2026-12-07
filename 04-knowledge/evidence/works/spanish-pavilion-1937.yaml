@@ -1,0 +1,32 @@
+# 证据表 · spanish-pavilion-1937
+# 生成：scripts/build_evidence.py（evidence_id / source_id / source_span / original_quote 不要手改）
+# 手填：field =「<字段组>/<项目>」，claim_scope = 五级之一
+# 空 field 或空 claim_scope 视为未登记，check_evidence.py 报 E。
+schema_version: 1
+kind: evidence-table
+ku_id: works/spanish-pavilion-1937.md
+ku_type: work
+doc_id: ch24-western-southern-europe
+independence_group: book_ch24-western-southern-europe
+evidence:
+- evidence_id: evd-spanish-pavilion-1937-001
+  field: 基本信息/时间
+  source_id: ch24-western-southern-europe
+  source_span: L802
+  original_quote: 毕加索在1937年巴黎世界博览会上为西班牙馆绘制壁画，这是共和党政府首脑拉戈·卡瓦列罗推动的项目，旨在为共和党从国外获得经济和政治支持。
+  claim_scope: basic_fact
+  accessed_date: null
+- evidence_id: evd-spanish-pavilion-1937-002
+  field: 创作过程/建筑
+  source_id: ch24-western-southern-europe
+  source_span: L802
+  original_quote: 由理性主义建筑师约瑟夫·尤伊斯·塞尔特（Josep Lluis Sert）和路易斯·拉卡萨（Luis Lacasa, 1899—1966）设计的展馆，除了有毕加索的《格尔尼卡》和琼·米罗（Joan Miro）的巨幅壁画外，还有雷诺拍摄的名为《加泰罗尼亚农民的反抗》（Catalan Peasant in Revolt）的一系列壁画式照片。
+  claim_scope: basic_fact
+  accessed_date: null
+- evidence_id: evd-spanish-pavilion-1937-003
+  field: 评价与研究/定位
+  source_id: ch24-western-southern-europe
+  source_span: L804
+  original_quote: 作为流亡者的毕加索和米罗也贡献了自己的力量，雷诺的照片展示了西班牙生活的全景，即使战争的阴霾覆盖了欧洲的其他地方，展馆也给人带来了希望的感觉。
+  claim_scope: basic_fact
+  accessed_date: null

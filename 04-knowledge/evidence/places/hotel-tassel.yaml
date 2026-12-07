@@ -1,0 +1,32 @@
+# 证据表 · hotel-tassel
+# 生成：scripts/build_evidence.py（evidence_id / source_id / source_span / original_quote 不要手改）
+# 手填：field =「<字段组>/<项目>」，claim_scope = 五级之一
+# 空 field 或空 claim_scope 视为未登记，check_evidence.py 报 E。
+schema_version: 1
+kind: evidence-table
+ku_id: places/hotel-tassel.md
+ku_type: place
+doc_id: ch12-art-nouveau
+independence_group: book_ch12-art-nouveau
+evidence:
+- evidence_id: evd-hotel-tassel-001
+  field: 题名/中文名
+  source_id: ch12-art-nouveau
+  source_span: L39
+  original_quote: 他在布鲁塞尔为比利时工人阶级做了很多家居设计，他为工程师和同胞共济会设计的住所塔塞尔公馆（Hôtel Tassel）——埃米尔·塔赛尔（Émile Tassel）——依然是他的建筑设计中最被人所屡屡提及的。
+  claim_scope: basic_fact
+  accessed_date: null
+- evidence_id: evd-hotel-tassel-002
+  field: 创作过程/一体化室内
+  source_id: ch12-art-nouveau
+  source_span: L39
+  original_quote: 霍塔试图创造一种一体化的室内设计，鞭形线不仅在铁栏杆上很明显，从一楼到二楼的弧形楼梯上也是如此，在灯具，甚至天窗彩绘玻璃上也有一些图案（图12.01）。
+  claim_scope: basic_fact
+  accessed_date: null
+- evidence_id: evd-hotel-tassel-003
+  field: 评价与研究/定位
+  source_id: ch12-art-nouveau
+  source_span: L48
+  original_quote: 塔赛尔公馆的鞭形线经常被直线或拱形框起来，他的室内设计没有像德·泽森特那样，将感性淹没。
+  claim_scope: source_claim
+  accessed_date: null

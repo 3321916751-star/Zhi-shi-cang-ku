@@ -1,0 +1,32 @@
+# 证据表 · black-mountain-albers
+# 生成：scripts/build_evidence.py（evidence_id / source_id / source_span / original_quote 不要手改）
+# 手填：field =「<字段组>/<项目>」，claim_scope = 五级之一
+# 空 field 或空 claim_scope 视为未登记，check_evidence.py 报 E。
+schema_version: 1
+kind: evidence-table
+ku_id: persons/black-mountain-albers.md
+ku_type: person
+doc_id: ch28-united-states
+independence_group: book_ch28-united-states
+evidence:
+- evidence_id: evd-black-mountain-albers-001
+  field: 创作过程/黑山
+  source_id: ch28-united-states
+  source_span: L721
+  original_quote: 另一位前包豪斯的教师约瑟夫·亚伯斯(Josef Albers, 1888—1976)也在黑山学院保留了包豪斯精神，这是一所实验性的学校，包含视觉、文化、 戏剧和音乐艺术等专业。
+  claim_scope: basic_fact
+  accessed_date: null
+- evidence_id: evd-black-mountain-albers-002
+  field: 创作过程/约瑟夫
+  source_id: ch28-united-states
+  source_span: L721
+  original_quote: 亚伯斯最初是一名画家和印刷技师，他教授了一门设计课程，让学生学习以新的方式看待周围环境。
+  claim_scope: basic_fact
+  accessed_date: null
+- evidence_id: evd-black-mountain-albers-003
+  field: 创作过程/课程
+  source_id: ch28-united-states
+  source_span: L721
+  original_quote: 1940年左右，学校开设了一些建筑和家具设计的课程，尽管黑山学院从未在这些领域有过正式的教学项目。
+  claim_scope: basic_fact
+  accessed_date: null

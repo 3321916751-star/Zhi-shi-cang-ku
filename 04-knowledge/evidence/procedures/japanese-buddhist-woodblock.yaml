@@ -1,0 +1,32 @@
+# 证据表 · japanese-buddhist-woodblock
+# 生成：scripts/build_evidence.py（evidence_id / source_id / source_span / original_quote 不要手改）
+# 手填：field =「<字段组>/<项目>」，claim_scope = 五级之一
+# 空 field 或空 claim_scope 视为未登记，check_evidence.py 报 E。
+schema_version: 1
+kind: evidence-table
+ku_id: procedures/japanese-buddhist-woodblock.md
+ku_type: procedure
+doc_id: ch07-cultural-encounters
+independence_group: book_ch07-cultural-encounters
+evidence:
+- evidence_id: evd-japanese-buddhist-woodblock-001
+  field: 创作过程/主体
+  source_id: ch07-cultural-encounters
+  source_span: L501
+  original_quote: 到 11 世纪，日本佛教寺院开始用木制雕版印刷宗教读物。
+  claim_scope: basic_fact
+  accessed_date: null
+- evidence_id: evd-japanese-buddhist-woodblock-002
+  field: 创作过程/局限
+  source_id: ch07-cultural-encounters
+  source_span: L501
+  original_quote: 只有主要的大型寺院才能负担得起印刷费用，故印刷和书籍大部分也仅集中在寺院范围之内，而当时的公众教育水平也不足以为印刷业成长提供市场。
+  claim_scope: basic_fact
+  accessed_date: null
+- evidence_id: evd-japanese-buddhist-woodblock-003
+  field: 评价与研究/状况
+  source_id: ch07-cultural-encounters
+  source_span: L501
+  original_quote: 在 16 世纪活字印刷引入之前，日本的印刷技术进步甚微。
+  claim_scope: source_claim
+  accessed_date: null

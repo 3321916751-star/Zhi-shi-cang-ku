@@ -1,0 +1,25 @@
+# 证据表 · design-profession-growth
+# 生成：scripts/build_evidence.py（evidence_id / source_id / source_span / original_quote 不要手改）
+# 手填：field =「<字段组>/<项目>」，claim_scope = 五级之一
+# 空 field 或空 claim_scope 视为未登记，check_evidence.py 报 E。
+schema_version: 1
+kind: evidence-table
+ku_id: terms/design-profession-growth.md
+ku_type: term
+doc_id: ch28-united-states
+independence_group: book_ch28-united-states
+evidence:
+- evidence_id: evd-design-profession-growth-001
+  field: 创作过程/成长
+  source_id: ch28-united-states
+  source_span: L452
+  original_quote: 尽管对于谁可以成为设计师，存在一些限制，但工业设计职业在20世纪20年代到二战时成长迅猛，二战中许多设计师应征入伍效力。
+  claim_scope: basic_fact
+  accessed_date: null
+- evidence_id: evd-design-profession-growth-002
+  field: 创作过程/价值
+  source_id: ch28-united-states
+  source_span: L452
+  original_quote: 不断有案例表明，工业设计不仅能改进产品外观，经常也能改进产品功能，而且还能更高效和低成本地制造这些产品，并且最重要的是能提升，经常还是非常可观地提升销售。
+  claim_scope: basic_fact
+  accessed_date: null

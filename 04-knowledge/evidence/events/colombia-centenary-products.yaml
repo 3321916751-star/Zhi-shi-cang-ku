@@ -1,0 +1,32 @@
+# 证据表 · colombia-centenary-products
+# 生成：scripts/build_evidence.py（evidence_id / source_id / source_span / original_quote 不要手改）
+# 手填：field =「<字段组>/<项目>」，claim_scope = 五级之一
+# 空 field 或空 claim_scope 视为未登记，check_evidence.py 报 E。
+schema_version: 1
+kind: evidence-table
+ku_id: events/colombia-centenary-products.md
+ku_type: event
+doc_id: ch30-latin-america-south
+independence_group: book_ch30-latin-america-south
+evidence:
+- evidence_id: evd-colombia-centenary-products-001
+  field: 创作过程/多样
+  source_id: ch30-latin-america-south
+  source_span: L342
+  original_quote: 两个展馆均展示了各种各样的产品。
+  claim_scope: basic_fact
+  accessed_date: null
+- evidence_id: evd-colombia-centenary-products-002
+  field: 创作过程/纺织
+  source_id: ch30-latin-america-south
+  source_span: L342
+  original_quote: 其中，纺织品尤其突出，各类纺织品、室内装饰织物和各种面料的样品都得到了展示。
+  claim_scope: basic_fact
+  accessed_date: null
+- evidence_id: evd-colombia-centenary-products-003
+  field: 创作过程/产品
+  source_id: ch30-latin-america-south
+  source_span: L342
+  original_quote: 不同的展厅还陈列有玻璃、电动时钟、咖啡研磨机、马蹄铁、化妆品、化肥、抛光机、面条机以及其他旨在通过其绝对体量给观众留下深刻印象的众多其他产品。
+  claim_scope: basic_fact
+  accessed_date: null

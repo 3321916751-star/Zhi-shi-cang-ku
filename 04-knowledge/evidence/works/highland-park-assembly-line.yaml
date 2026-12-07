@@ -1,0 +1,46 @@
+# 证据表 · highland-park-assembly-line
+# 生成：scripts/build_evidence.py（evidence_id / source_id / source_span / original_quote 不要手改）
+# 手填：field =「<字段组>/<项目>」，claim_scope = 五级之一
+# 空 field 或空 claim_scope 视为未登记，check_evidence.py 报 E。
+schema_version: 1
+kind: evidence-table
+ku_id: works/highland-park-assembly-line.md
+ku_type: work
+doc_id: ch17-modern-design
+independence_group: book_ch17-modern-design
+evidence:
+- evidence_id: evd-highland-park-assembly-line-001
+  field: 题名/中文名
+  source_id: ch17-modern-design
+  source_span: L110
+  original_quote: 1910年，福特在密歇根的高地公园开了一家新的工厂，在这里Model T型汽车以每十秒一台的速度进行生产。
+  claim_scope: basic_fact
+  accessed_date: null
+- evidence_id: evd-highland-park-assembly-line-002
+  field: 创作过程/机器
+  source_id: ch17-modern-design
+  source_span: L112
+  original_quote: 同18世纪和19世纪很多美国公司一样，福特公司试图尽可能地以机器代替人工生产。
+  claim_scope: basic_fact
+  accessed_date: null
+- evidence_id: evd-highland-park-assembly-line-003
+  field: 创作过程/传送带
+  source_id: ch17-modern-design
+  source_span: L112
+  original_quote: 为了让工人们更快操作，福特安装了连续的传送带把需要的部件传送到他们的手边而不是让他们离开工位去获取部件。
+  claim_scope: basic_fact
+  accessed_date: null
+- evidence_id: evd-highland-park-assembly-line-004
+  field: 创作过程/底盘线
+  source_id: ch17-modern-design
+  source_span: L121
+  original_quote: 这条组装线将底盘组装时间从12小时以上减少到不到3小时（图17.06）。
+  claim_scope: basic_fact
+  accessed_date: null
+- evidence_id: evd-highland-park-assembly-line-005
+  field: 评价与研究/定位
+  source_id: ch17-modern-design
+  source_span: L121
+  original_quote: 流水线使得很多人不需要培训就可以胜任这份工作，但同时这也使工人陷入机器式的劳作，这正是威廉·莫里斯以及艺术与手工艺改革者所批判的工厂体系。
+  claim_scope: basic_fact
+  accessed_date: null

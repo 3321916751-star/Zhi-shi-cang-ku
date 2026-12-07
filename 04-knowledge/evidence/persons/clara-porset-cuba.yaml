@@ -1,0 +1,39 @@
+# 证据表 · clara-porset-cuba
+# 生成：scripts/build_evidence.py（evidence_id / source_id / source_span / original_quote 不要手改）
+# 手填：field =「<字段组>/<项目>」，claim_scope = 五级之一
+# 空 field 或空 claim_scope 视为未登记，check_evidence.py 报 E。
+schema_version: 1
+kind: evidence-table
+ku_id: persons/clara-porset-cuba.md
+ku_type: person
+doc_id: ch29-latin-america-caribbean
+independence_group: book_ch29-latin-america-caribbean
+evidence:
+- evidence_id: evd-clara-porset-cuba-001
+  field: 创作过程/求学
+  source_id: ch29-latin-america-caribbean
+  source_span: L78
+  original_quote: 波塞特曾在一所纽约的私立中学里学习，随后进入哥伦比亚大学深造。
+  claim_scope: basic_fact
+  accessed_date: null
+- evidence_id: evd-clara-porset-cuba-002
+  field: 创作过程/实践
+  source_id: ch29-latin-america-caribbean
+  source_span: L78
+  original_quote: 返回古巴后，波塞特开始为俱乐部、学校和私人住宅设计定制家具。
+  claim_scope: basic_fact
+  accessed_date: null
+- evidence_id: evd-clara-porset-cuba-003
+  field: 创作过程/术语
+  source_id: ch29-latin-america-caribbean
+  source_span: L78
+  original_quote: 她反对特奥多罗·贝利大力推广的各种历史风格，并面向公众开设与室内相关的讲座，用“室内设计”（interior design）这一术语替换了当时被广泛使用的“室内装饰”（interior decoration）。
+  claim_scope: basic_fact
+  accessed_date: null
+- evidence_id: evd-clara-porset-cuba-004
+  field: 创作过程/辨析
+  source_id: ch29-latin-america-caribbean
+  source_span: L78
+  original_quote: 在演讲中，克拉拉特意强调了室内装饰作为一种装饰活动，和由德国功能主义所提出的室内设计新概念作为一种封闭空间的组织之间的区别。
+  claim_scope: basic_fact
+  accessed_date: null

@@ -1,0 +1,46 @@
+# 证据表 · otto-eckmann
+# 生成：scripts/build_evidence.py（evidence_id / source_id / source_span / original_quote 不要手改）
+# 手填：field =「<字段组>/<项目>」，claim_scope = 五级之一
+# 空 field 或空 claim_scope 视为未登记，check_evidence.py 报 E。
+schema_version: 1
+kind: evidence-table
+ku_id: persons/otto-eckmann.md
+ku_type: person
+doc_id: ch12-art-nouveau
+independence_group: book_ch12-art-nouveau
+evidence:
+- evidence_id: evd-otto-eckmann-001
+  field: 题名/中文名
+  source_id: ch12-art-nouveau
+  source_span: L334
+  original_quote: 《潘》以新艺术风格的平面艺术家奥托·艾克曼（Otto Eckmann）首次做出来的书页边缘小插图为特色（彩图41）。
+  claim_scope: basic_fact
+  accessed_date: null
+- evidence_id: evd-otto-eckmann-002
+  field: 创作过程/艾克曼体
+  source_id: ch12-art-nouveau
+  source_span: L334
+  original_quote: 1900年，鲁哈德斯铸造厂（Rudhard'sche Foundry）将一种艾克曼字母表铸造成金属字体，被称作艾克曼体（图12.16）。
+  claim_scope: basic_fact
+  accessed_date: null
+- evidence_id: evd-otto-eckmann-003
+  field: 创作过程/艾克曼体
+  source_id: ch12-art-nouveau
+  source_span: L356
+  original_quote: 治·奥理奥勒相似，艾克曼也是用扁形笔写字母，反映出与欧洲其他地方的新艺术的艺术家同样的受到了日本美学的影响。
+  claim_scope: basic_fact
+  accessed_date: null
+- evidence_id: evd-otto-eckmann-004
+  field: 评价与研究/定位
+  source_id: ch12-art-nouveau
+  source_span: L356
+  original_quote: 尽管艾克曼体相对于正文更适合于书籍、杂志的标题和题头，但它很可能是德国第一种反映出现代感性的字体。
+  claim_scope: source_claim
+  accessed_date: null
+- evidence_id: evd-otto-eckmann-005
+  field: 创作过程/著作
+  source_id: ch12-art-nouveau
+  source_span: L362
+  original_quote: 艾克曼在他1901年出版的书籍《艾克曼体范例》(Eckmann-Shriftprobe)中进一步传播着他关于字体设计的想法。
+  claim_scope: basic_fact
+  accessed_date: null

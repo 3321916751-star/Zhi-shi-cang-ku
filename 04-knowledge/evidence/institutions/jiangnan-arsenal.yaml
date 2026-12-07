@@ -1,0 +1,46 @@
+# 证据表 · jiangnan-arsenal
+# 生成：scripts/build_evidence.py（evidence_id / source_id / source_span / original_quote 不要手改）
+# 手填：field =「<字段组>/<项目>」，claim_scope = 五级之一
+# 空 field 或空 claim_scope 视为未登记，check_evidence.py 报 E。
+schema_version: 1
+kind: evidence-table
+ku_id: institutions/jiangnan-arsenal.md
+ku_type: institution
+doc_id: ch15-other-industrialization
+independence_group: book_ch15-other-industrialization
+evidence:
+- evidence_id: evd-jiangnan-arsenal-001
+  field: 题名/中文名
+  source_id: ch15-other-industrialization
+  source_span: L384
+  original_quote: 在中国工业化进程的第一阶段（1861—1872年），重点是在军备和造船上，而非建立面向广义消费市场的工厂，而广义消费市场在中国尚未存在。
+  claim_scope: basic_fact
+  accessed_date: null
+- evidence_id: evd-jiangnan-arsenal-002
+  field: 基本信息/相关
+  source_id: ch15-other-industrialization
+  source_span: L384
+  original_quote: 除了江南制造局之外，还有其他一些项目， 包括上海制造局、宁波制造局、天津机械厂以及福州船政学堂，后者也成为学习西方科技和语言的中心。
+  claim_scope: basic_fact
+  accessed_date: null
+- evidence_id: evd-jiangnan-arsenal-003
+  field: 创作过程/人才
+  source_id: ch15-other-industrialization
+  source_span: L384
+  original_quote: 尽管缺少政府支持，制造局和船厂还是培养了一小群中国工程师和技师的骨干，他们会设计船只、武器和机械，这对于中国的现代化和国防都是不可或缺的。
+  claim_scope: basic_fact
+  accessed_date: null
+- evidence_id: evd-jiangnan-arsenal-004
+  field: 创作过程/转向
+  source_id: ch15-other-industrialization
+  source_span: L384
+  original_quote: 在70年代早期，中国的工业化政策从官办武器生产转向更为宽泛的官方涉足较少的武器生产。
+  claim_scope: basic_fact
+  accessed_date: null
+- evidence_id: evd-jiangnan-arsenal-005
+  field: 创作过程/企业
+  source_id: ch15-other-industrialization
+  source_span: L384
+  original_quote: 这一时期的重要企业包括上海棉纺厂和招商局轮船股份有限公司，后者受到了李鸿章的提携，此人曾在工业化的最初阶段协助过曾国藩。
+  claim_scope: basic_fact
+  accessed_date: null

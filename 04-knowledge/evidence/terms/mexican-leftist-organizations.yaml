@@ -1,0 +1,25 @@
+# 证据表 · mexican-leftist-organizations
+# 生成：scripts/build_evidence.py（evidence_id / source_id / source_span / original_quote 不要手改）
+# 手填：field =「<字段组>/<项目>」，claim_scope = 五级之一
+# 空 field 或空 claim_scope 视为未登记，check_evidence.py 报 E。
+schema_version: 1
+kind: evidence-table
+ku_id: terms/mexican-leftist-organizations.md
+ku_type: term
+doc_id: ch29-latin-america-caribbean
+independence_group: book_ch29-latin-america-caribbean
+evidence:
+- evidence_id: evd-mexican-leftist-organizations-001
+  field: 创作过程/涌现
+  source_id: ch29-latin-america-caribbean
+  source_span: L422
+  original_quote: 紧随墨西哥和俄罗斯革命，各种左派组织在墨西哥如雨后春笋般出现。
+  claim_scope: basic_fact
+  accessed_date: null
+- evidence_id: evd-mexican-leftist-organizations-002
+  field: 创作过程/成立
+  source_id: ch29-latin-america-caribbean
+  source_span: L422
+  original_quote: 墨西哥共产党（The Communist Party of Mexico）于1919年 成立，工人总工会（Confederación General de Trabajadores）于1921年成立，技工、画家及雕塑家联盟（Sindicato de Obreros Técnicos, Pintores y Sculptores，缩写为SOTPE）于1923年成立。
+  claim_scope: basic_fact
+  accessed_date: null

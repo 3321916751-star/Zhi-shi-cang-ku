@@ -1,0 +1,19 @@
+# 证据表 · gustavo-carrasco
+# 生成：scripts/build_evidence.py（evidence_id / source_id / source_span / original_quote 不要手改）
+# 手填：field =「<字段组>/<项目>」，claim_scope = 五级之一
+# 空 field 或空 claim_scope 视为未登记，check_evidence.py 报 E。
+schema_version: 1
+kind: evidence-table
+ku_id: persons/gustavo-carrasco.md
+ku_type: person
+doc_id: ch30-latin-america-south
+independence_group: book_ch30-latin-america-south
+evidence:
+- evidence_id: evd-gustavo-carrasco-001
+  field: 创作过程/封面
+  source_id: ch30-latin-america-south
+  source_span: L140
+  original_quote: 20世纪30年代中期，曾在圣地亚哥高等艺术学院与俄罗斯的移民艺术家鲍里斯·格里戈里耶夫（Boris Grigoriev, 1886—1939）一起学习，并有在柏林应用设计学院学习经历的画家及图形艺术家古斯塔夫·卡拉斯科（Gustavo Carrasco, 1907—1999）开始为蜿蜒出版社工作，并于1937年为智利作家图书馆（Library of Chilean
+    Writers）设计了一系列颇为赏心悦目的封面。
+  claim_scope: basic_fact
+  accessed_date: null

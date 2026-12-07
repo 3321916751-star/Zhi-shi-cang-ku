@@ -1,0 +1,25 @@
+# 证据表 · juan-gris
+# 生成：scripts/build_evidence.py（evidence_id / source_id / source_span / original_quote 不要手改）
+# 手填：field =「<字段组>/<项目>」，claim_scope = 五级之一
+# 空 field 或空 claim_scope 视为未登记，check_evidence.py 报 E。
+schema_version: 1
+kind: evidence-table
+ku_id: persons/juan-gris.md
+ku_type: person
+doc_id: ch18-avant-garde
+independence_group: book_ch18-avant-garde
+evidence:
+- evidence_id: evd-juan-gris-001
+  field: 基本信息/身份
+  source_id: ch18-avant-garde
+  source_span: L78
+  original_quote: 在这个阶段，其他的艺术家，像胡安·格里斯（Juan Gris, 1887—1927年）、阿尔伯特·格瑞兹（Albert Gleizes, 1881—1953年）、吉恩·梅青格尔（Jean Metzinger, 1883—1956年）、费尔南德·莱热（Fernand Léger, 1881—1955年）和罗伯特·德劳内（Robert Delaunay, 1885—1941年），他们开始研究布拉克和毕加索创始的立体主义，并把立体主义向不同的方向发展。
+  claim_scope: basic_fact
+  accessed_date: null
+- evidence_id: evd-juan-gris-002
+  field: 创作过程/构图
+  source_id: ch18-avant-garde
+  source_span: L78
+  original_quote: 比如其中一种是朝着更简单易懂的方向发展，即描绘生活和肖像，构建容易识别的对象片段。
+  claim_scope: basic_fact
+  accessed_date: null

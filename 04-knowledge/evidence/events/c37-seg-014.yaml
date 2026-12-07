@@ -1,0 +1,32 @@
+# 证据表 · c37-seg-014
+# 生成：scripts/build_evidence.py（evidence_id / source_id / source_span / original_quote 不要手改）
+# 手填：field =「<字段组>/<项目>」，claim_scope = 五级之一
+# 空 field 或空 claim_scope 视为未登记，check_evidence.py 报 E。
+schema_version: 1
+kind: evidence-table
+ku_id: events/c37-seg-014.md
+ku_type: event
+doc_id: ch37-second-world-war
+independence_group: book_ch37-second-world-war
+evidence:
+- evidence_id: evd-c37-seg-014-001
+  field: 创作过程/要点1
+  source_id: ch37-second-world-war
+  source_span: L41
+  original_quote: 缺乏足够实验的盲目生产导致了许多坦克存在机械故障。
+  claim_scope: basic_fact
+  accessed_date: null
+- evidence_id: evd-c37-seg-014-002
+  field: 创作过程/要点2
+  source_id: ch37-second-world-war
+  source_span: L41
+  original_quote: 虽然这些问题最终得到了补救，但是也损失了大量宝贵的人力、物力和时间。
+  claim_scope: basic_fact
+  accessed_date: null
+- evidence_id: evd-c37-seg-014-003
+  field: 创作过程/要点3
+  source_id: ch37-second-world-war
+  source_span: L41
+  original_quote: 事实上，德国的军事努力也直接迫使了苏联加强对T-34坦克的改造，但是德国的工厂却由于盟军的轰炸而无法生产足够的豹式坦克。
+  claim_scope: basic_fact
+  accessed_date: null

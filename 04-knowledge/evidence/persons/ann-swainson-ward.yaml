@@ -1,0 +1,46 @@
+# 证据表 · ann-swainson-ward
+# 生成：scripts/build_evidence.py（evidence_id / source_id / source_span / original_quote 不要手改）
+# 手填：field =「<字段组>/<项目>」，claim_scope = 五级之一
+# 空 field 或空 claim_scope 视为未登记，check_evidence.py 报 E。
+schema_version: 1
+kind: evidence-table
+ku_id: persons/ann-swainson-ward.md
+ku_type: person
+doc_id: ch28-united-states
+independence_group: book_ch28-united-states
+evidence:
+- evidence_id: evd-ann-swainson-ward-001
+  field: 基本信息/身份
+  source_id: ch28-united-states
+  source_span: L379
+  original_quote: 蒙哥马利·沃德百货公司的设计部总监长期由安·斯文森（Ann Swainson, 1900—1955）担任，她是这家公司的第一位女性主管。
+  claim_scope: basic_fact
+  accessed_date: null
+- evidence_id: evd-ann-swainson-ward-002
+  field: 创作过程/背景
+  source_id: ch28-united-states
+  source_span: L379
+  original_quote: 生于瑞典的斯文森曾在哥伦比亚大学学习纯艺术和应用艺术，蒙哥马利·沃德雇佣她之前，她曾担任康涅狄格州的蔡斯黄铜和青铜公司的设计总监。
+  claim_scope: basic_fact
+  accessed_date: null
+- evidence_id: evd-ann-swainson-ward-003
+  field: 创作过程/团队
+  source_id: ch28-united-states
+  source_span: L379
+  original_quote: 她在芝加哥组建了一个相当大的由建筑师、产品和包装设计师组成的团队。
+  claim_scope: basic_fact
+  accessed_date: null
+- evidence_id: evd-ann-swainson-ward-004
+  field: 创作过程/目录
+  source_id: ch28-united-states
+  source_span: L381
+  original_quote: 斯文森在蒙哥马利·沃德公司的第一项大挑战是重新设计公司的邮购目录，这个项目花了5年时间才完成。
+  claim_scope: basic_fact
+  accessed_date: null
+- evidence_id: evd-ann-swainson-ward-005
+  field: 创作过程/目录
+  source_id: ch28-united-states
+  source_span: L381
+  original_quote: 通过新的产品目录，公司利润呈指数级增长。
+  claim_scope: basic_fact
+  accessed_date: null

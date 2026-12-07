@@ -1,0 +1,32 @@
+# 证据表 · c37-seg-016
+# 生成：scripts/build_evidence.py（evidence_id / source_id / source_span / original_quote 不要手改）
+# 手填：field =「<字段组>/<项目>」，claim_scope = 五级之一
+# 空 field 或空 claim_scope 视为未登记，check_evidence.py 报 E。
+schema_version: 1
+kind: evidence-table
+ku_id: events/c37-seg-016.md
+ku_type: event
+doc_id: ch37-second-world-war
+independence_group: book_ch37-second-world-war
+evidence:
+- evidence_id: evd-c37-seg-016-001
+  field: 创作过程/要点1
+  source_id: ch37-second-world-war
+  source_span: L45
+  original_quote: “虎王”是一个强大的武器，它的装甲几乎是坚不可摧的，它拥有超过20英尺长的主炮，可以从相当远的距离穿透其他车辆的装甲。
+  claim_scope: basic_fact
+  accessed_date: null
+- evidence_id: evd-c37-seg-016-002
+  field: 创作过程/要点2
+  source_id: ch37-second-world-war
+  source_span: L45
+  original_quote: 然而它有一个致命的缺点，即它的发动机不能达到实际的需求，因此它庞大的体积使得它在战场上行动迟缓，并且频繁发生故障。
+  claim_scope: basic_fact
+  accessed_date: null
+- evidence_id: evd-c37-seg-016-003
+  field: 创作过程/要点3
+  source_id: ch37-second-world-war
+  source_span: L45
+  original_quote: 许多“虎王”因在战场上燃料耗尽而不得不被遗弃或摧毁。
+  claim_scope: basic_fact
+  accessed_date: null

@@ -1,0 +1,33 @@
+# 证据表 · vargas-publicidad
+# 生成：scripts/build_evidence.py（evidence_id / source_id / source_span / original_quote 不要手改）
+# 手填：field =「<字段组>/<项目>」，claim_scope = 五级之一
+# 空 field 或空 claim_scope 视为未登记，check_evidence.py 报 E。
+schema_version: 1
+kind: evidence-table
+ku_id: institutions/vargas-publicidad.md
+ku_type: institution
+doc_id: ch29-latin-america-caribbean
+independence_group: book_ch29-latin-america-caribbean
+evidence:
+- evidence_id: evd-vargas-publicidad-001
+  field: 创作过程/签约
+  source_id: ch29-latin-america-caribbean
+  source_span: L324
+  original_quote: 电影制造商常常与广告公司或个人艺术家签约为自己制作海报。
+  claim_scope: basic_fact
+  accessed_date: null
+- evidence_id: evd-vargas-publicidad-002
+  field: 创作过程/最大
+  source_id: ch29-latin-america-caribbean
+  source_span: L324
+  original_quote: 20世纪30年代最大的宣传机构是瓦加斯广告（Vargas Publicidad），该公司由胡安·安东尼奥·瓦加斯·奥坎波（Juan Antonio Vargas Ocampo, 1901—1955）领导，此前他还曾创办过流行杂志《蜿蜒》和《精品杂志》，他自1931年起涉足电影宣传领域。
+  claim_scope: basic_fact
+  accessed_date: null
+- evidence_id: evd-vargas-publicidad-003
+  field: 创作过程/艺术家
+  source_id: ch29-latin-america-caribbean
+  source_span: L324
+  original_quote: 公司创办的头几年里，瓦加斯麾下聚集了一大批年轻艺术家，其中包括莱奥波多·门多萨（Leopoldo Mendoza, 1921—1994），他是在瓦加斯工作室从学徒起步的；赫里伯托·安德拉德（Heriberto Andrade, 1931—至今，未经确认）；创始人奥坎波的儿 子，胡安·安东尼奥·瓦加斯·布里奥内斯（Juan Antonio Vargas Briones,
+    1919—1970）。
+  claim_scope: basic_fact
+  accessed_date: null

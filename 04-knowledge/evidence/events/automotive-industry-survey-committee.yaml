@@ -1,0 +1,39 @@
+# 证据表 · automotive-industry-survey-committee
+# 生成：scripts/build_evidence.py（evidence_id / source_id / source_span / original_quote 不要手改）
+# 手填：field =「<字段组>/<项目>」，claim_scope = 五级之一
+# 空 field 或空 claim_scope 视为未登记，check_evidence.py 报 E。
+schema_version: 1
+kind: evidence-table
+ku_id: events/automotive-industry-survey-committee.md
+ku_type: event
+doc_id: ch36-asia-japan
+independence_group: book_ch36-asia-japan
+evidence:
+- evidence_id: evd-automotive-industry-survey-committee-001
+  field: 创作过程/委员会
+  source_id: ch36-asia-japan
+  source_span: L172
+  original_quote: 1931年，日本商工部成立了汽车产业调查委员会。
+  claim_scope: basic_fact
+  accessed_date: null
+- evidence_id: evd-automotive-industry-survey-committee-002
+  field: 创作过程/三企业
+  source_id: ch36-asia-japan
+  source_span: L172
+  original_quote: 于是，三大企业——五十铃、尼桑和丰田成为该领域的领军人物。
+  claim_scope: basic_fact
+  accessed_date: null
+- evidence_id: evd-automotive-industry-survey-committee-003
+  field: 创作过程/改名
+  source_id: ch36-asia-japan
+  source_span: L172
+  original_quote: 1932年，由于“达特之子”在日语发音中不吉利，改名为大产汽车。
+  claim_scope: basic_fact
+  accessed_date: null
+- evidence_id: evd-automotive-industry-survey-committee-004
+  field: 创作过程/流水线
+  source_id: ch36-asia-japan
+  source_span: L172
+  original_quote: 他从美国带来了几位工程师并合作帮助尼桑建立了一个较之于日本其他汽车公司更像美国流水线的生产工艺。
+  claim_scope: basic_fact
+  accessed_date: null

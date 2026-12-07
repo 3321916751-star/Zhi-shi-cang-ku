@@ -1,0 +1,25 @@
+# 证据表 · sagrada-familia
+# 生成：scripts/build_evidence.py（evidence_id / source_id / source_span / original_quote 不要手改）
+# 手填：field =「<字段组>/<项目>」，claim_scope = 五级之一
+# 空 field 或空 claim_scope 视为未登记，check_evidence.py 报 E。
+schema_version: 1
+kind: evidence-table
+ku_id: places/sagrada-familia.md
+ku_type: place
+doc_id: ch12-art-nouveau
+independence_group: book_ch12-art-nouveau
+evidence:
+- evidence_id: evd-sagrada-familia-001
+  field: 题名/中文名
+  source_id: ch12-art-nouveau
+  source_span: L641
+  original_quote: 高迪的典范之作是至今仍未完工的圣家族大教堂（Catedral de la Sagrada Familia），对此，他从 1883 年一直工作到 1926 年他去世。
+  claim_scope: basic_fact
+  accessed_date: null
+- evidence_id: evd-sagrada-familia-002
+  field: 创作过程/形制
+  source_id: ch12-art-nouveau
+  source_span: L641
+  original_quote: 高耸的塔尖和建筑宽广的内部拱门以及它众多的雕像，令人联想起欧洲哥特教堂的工程和设计。
+  claim_scope: basic_fact
+  accessed_date: null

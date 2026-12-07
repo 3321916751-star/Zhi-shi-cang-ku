@@ -1,0 +1,32 @@
+# 证据表 · krupp
+# 生成：scripts/build_evidence.py（evidence_id / source_id / source_span / original_quote 不要手改）
+# 手填：field =「<字段组>/<项目>」，claim_scope = 五级之一
+# 空 field 或空 claim_scope 视为未登记，check_evidence.py 报 E。
+schema_version: 1
+kind: evidence-table
+ku_id: institutions/krupp.md
+ku_type: institution
+doc_id: ch19-first-world-war
+independence_group: book_ch19-first-world-war
+evidence:
+- evidence_id: evd-krupp-001
+  field: 基本信息/国家
+  source_id: ch19-first-world-war
+  source_span: L17
+  original_quote: 德国不是第一个研制现代机枪的国家，但它在大炮生产方面表现出色，特别是克虏伯工程师设计的大炮，因此德国成为全球最大的军备供应国。
+  claim_scope: basic_fact
+  accessed_date: null
+- evidence_id: evd-krupp-002
+  field: 创作过程/代表产品
+  source_id: ch19-first-world-war
+  source_span: L17
+  original_quote: 该公司最强大的炮是“贝尔莎大炮”（Big Bertha），这是一种会移动的榴弹炮，可以发射重达一吨且超过9英里距离的炮弹。
+  claim_scope: basic_fact
+  accessed_date: null
+- evidence_id: evd-krupp-003
+  field: 创作过程/优势
+  source_id: ch19-first-world-war
+  source_span: L19
+  original_quote: 克虏伯大炮帮助德国人在远距离进攻敌人上面占据了一定的优势，但是坦克的研发，英国是最成功的，这帮助协约国赢得了战争。
+  claim_scope: basic_fact
+  accessed_date: null

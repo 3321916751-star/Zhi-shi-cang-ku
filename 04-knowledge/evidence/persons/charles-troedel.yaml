@@ -1,0 +1,39 @@
+# 证据表 · charles-troedel
+# 生成：scripts/build_evidence.py（evidence_id / source_id / source_span / original_quote 不要手改）
+# 手填：field =「<字段组>/<项目>」，claim_scope = 五级之一
+# 空 field 或空 claim_scope 视为未登记，check_evidence.py 报 E。
+schema_version: 1
+kind: evidence-table
+ku_id: persons/charles-troedel.md
+ku_type: person
+doc_id: ch14-canada-australia-nz
+independence_group: book_ch14-canada-australia-nz
+evidence:
+- evidence_id: evd-charles-troedel-001
+  field: 题名/中文名
+  source_id: ch14-canada-australia-nz
+  source_span: L299
+  original_quote: 在澳大利亚各殖民地，最早的平版印刷始自于查尔斯·绰德尔（Charles Troedel，约 1836—1906 年）。
+  claim_scope: basic_fact
+  accessed_date: null
+- evidence_id: evd-charles-troedel-002
+  field: 基本信息/公司
+  source_id: ch14-canada-australia-nz
+  source_span: L299
+  original_quote: 1863 年，他创立了自己的企业，称为绰德尔有限公司，1910 年后更名为绰德尔和库珀公司。
+  claim_scope: basic_fact
+  accessed_date: null
+- evidence_id: evd-charles-troedel-003
+  field: 创作过程/产品
+  source_id: ch14-canada-australia-nz
+  source_span: L299
+  original_quote: 年复一年，公司制作出各种各样的平版印刷品，包括演艺海报和商业广告海报、广告卡片、信笺、股票、商业标签，以及书籍插图。
+  claim_scope: basic_fact
+  accessed_date: null
+- evidence_id: evd-charles-troedel-004
+  field: 创作过程/海报中心
+  source_id: ch14-canada-australia-nz
+  source_span: L303
+  original_quote: 尽管悉尼举办了海报展，但墨尔本却成为海报艺术中心，这在一定程度上是由于绰德尔有限公司的活动，这家公司制作平版印刷广告海报，同时也是由于一些艺术家在那里定居，并创立了艺术海报工作室。
+  claim_scope: basic_fact
+  accessed_date: null

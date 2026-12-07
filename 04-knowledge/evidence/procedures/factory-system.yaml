@@ -1,0 +1,39 @@
+# 证据表 · factory-system
+# 生成：scripts/build_evidence.py（evidence_id / source_id / source_span / original_quote 不要手改）
+# 手填：field =「<字段组>/<项目>」，claim_scope = 五级之一
+# 空 field 或空 claim_scope 视为未登记，check_evidence.py 报 E。
+schema_version: 1
+kind: evidence-table
+ku_id: procedures/factory-system.md
+ku_type: procedure
+doc_id: ch08-industrial-revolution
+independence_group: book_ch08-industrial-revolution
+evidence:
+- evidence_id: evd-factory-system-001
+  field: 创作过程/规模
+  source_id: ch08-industrial-revolution
+  source_span: L24
+  original_quote: 工厂体系并不完全是工业革命的首创，但是 与工业革命前不同的是工厂扩张的规模，其不断地将工人的工作范围进一步细化，并促进了人力和机械动力的结合。
+  claim_scope: source_claim
+  accessed_date: null
+- evidence_id: evd-factory-system-002
+  field: 创作过程/替代
+  source_id: ch08-industrial-revolution
+  source_span: L24
+  original_quote: 随着新式机械的发明，工厂主们寻觅各种方法来替代人力。
+  claim_scope: basic_fact
+  accessed_date: null
+- evidence_id: evd-factory-system-003
+  field: 评价与研究/技能
+  source_id: ch08-industrial-revolution
+  source_span: L24
+  original_quote: 这导致工厂对于工人技能要求的降低，因此工作岗位也越发减少；机器为工厂提升了生产效率，工厂主对于产量的要求则变得更高。
+  claim_scope: source_claim
+  accessed_date: null
+- evidence_id: evd-factory-system-004
+  field: 评价与研究/代价
+  source_id: ch08-industrial-revolution
+  source_span: L24
+  original_quote: 虽然最初劳动法的缺位导致儿童不是被送入学校接受教育，而是作为童工被送进工厂工作，并且所有的工人都必须以极长时间工作来保持机器的生产运行，但工厂生产扩大的同时也提供了更多的工作机会。
+  claim_scope: source_claim
+  accessed_date: null

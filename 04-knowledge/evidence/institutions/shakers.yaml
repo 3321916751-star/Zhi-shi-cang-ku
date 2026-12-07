@@ -1,0 +1,53 @@
+# 证据表 · shakers
+# 生成：scripts/build_evidence.py（evidence_id / source_id / source_span / original_quote 不要手改）
+# 手填：field =「<字段组>/<项目>」，claim_scope = 五级之一
+# 空 field 或空 claim_scope 视为未登记，check_evidence.py 报 E。
+schema_version: 1
+kind: evidence-table
+ku_id: institutions/shakers.md
+ku_type: institution
+doc_id: ch13-united-states
+independence_group: book_ch13-united-states
+evidence:
+- evidence_id: evd-shakers-001
+  field: 题名/中文名
+  source_id: ch13-united-states
+  source_span: L27
+  original_quote: 震颤派是一个宗教群体，由一位名为安·李（Ann Lee）的英国妇女创建，她在1774年带着一小群追随者来到纽约。
+  claim_scope: basic_fact
+  accessed_date: null
+- evidence_id: evd-shakers-002
+  field: 创作过程/定居点
+  source_id: ch13-united-states
+  source_span: L27
+  original_quote: 至1840年，已有4,000至6,000名男子、妇女和孩子生活在遍及缅因州和肯塔基州的18个定居点了。
+  claim_scope: basic_fact
+  accessed_date: null
+- evidence_id: evd-shakers-003
+  field: 创作过程/发明
+  source_id: ch13-united-states
+  source_span: L29
+  original_quote: 震颤派成员持守设计的目的是满足生活最基本的需求这一信念，发明出各式各样的工具和机械，包括常见的晒衣夹、水能驱动的冷却风扇、豌豆脱壳机、肥料撒施机、 金属笔、苹果削皮器和挖核器。
+  claim_scope: basic_fact
+  accessed_date: null
+- evidence_id: evd-shakers-004
+  field: 创作过程/理念
+  source_id: ch13-united-states
+  source_span: L31
+  original_quote: 对于震颤派而言，工作是侍奉神的体现。
+  claim_scope: basic_fact
+  accessed_date: null
+- evidence_id: evd-shakers-005
+  field: 创作过程/理念
+  source_id: ch13-united-states
+  source_span: L33
+  original_quote: 在安·李的倡导下，震颤派成员力图避免过度与奢华，他们相信美是一种使用的功能并由此拒绝过度装饰。
+  claim_scope: source_claim
+  accessed_date: null
+- evidence_id: evd-shakers-006
+  field: 基本信息/高峰期
+  source_id: ch13-united-states
+  source_span: L27
+  original_quote: 简洁是19世纪震颤派设计的基调，尤其是在其发展高峰期（1820—1850年）。
+  claim_scope: basic_fact
+  accessed_date: null

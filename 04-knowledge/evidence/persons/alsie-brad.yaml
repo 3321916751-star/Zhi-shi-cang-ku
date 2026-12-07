@@ -1,0 +1,25 @@
+# 证据表 · alsie-brad
+# 生成：scripts/build_evidence.py（evidence_id / source_id / source_span / original_quote 不要手改）
+# 手填：field =「<字段组>/<项目>」，claim_scope = 五级之一
+# 空 field 或空 claim_scope 视为未登记，check_evidence.py 报 E。
+schema_version: 1
+kind: evidence-table
+ku_id: persons/alsie-brad.md
+ku_type: person
+doc_id: ch23-britain
+independence_group: book_ch23-britain
+evidence:
+- evidence_id: evd-alsie-brad-001
+  field: 创作过程/厨房
+  source_id: ch23-britain
+  source_span: L188
+  original_quote: 阿尔希·布莱德设计了让家务工作更加合理化的厨房，1935年也为帕金森火炉厂（Parkinson Stove Company）设计了煤气炉。
+  claim_scope: basic_fact
+  accessed_date: null
+- evidence_id: evd-alsie-brad-002
+  field: 创作过程/煤气炉
+  source_id: ch23-britain
+  source_span: L188
+  original_quote: 虽然，妇女们几乎不到由男子主导的工程行业，但是她们在评估和提升新的省力电子产品的有效使用中是非常活跃的。
+  claim_scope: basic_fact
+  accessed_date: null

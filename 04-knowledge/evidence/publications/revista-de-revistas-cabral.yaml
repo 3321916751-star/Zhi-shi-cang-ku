@@ -1,0 +1,32 @@
+# 证据表 · revista-de-revistas-cabral
+# 生成：scripts/build_evidence.py（evidence_id / source_id / source_span / original_quote 不要手改）
+# 手填：field =「<字段组>/<项目>」，claim_scope = 五级之一
+# 空 field 或空 claim_scope 视为未登记，check_evidence.py 报 E。
+schema_version: 1
+kind: evidence-table
+ku_id: publications/revista-de-revistas-cabral.md
+ku_type: publication
+doc_id: ch29-latin-america-caribbean
+independence_group: book_ch29-latin-america-caribbean
+evidence:
+- evidence_id: evd-revista-de-revistas-cabral-001
+  field: 创作过程/刊行
+  source_id: ch29-latin-america-caribbean
+  source_span: L274
+  original_quote: 在这一过渡时期，另一份重要的周刊画报是创刊于1910年的《精品杂志》（Revista de Revistas）。
+  claim_scope: basic_fact
+  accessed_date: null
+- evidence_id: evd-revista-de-revistas-cabral-002
+  field: 创作过程/定位
+  source_id: ch29-latin-america-caribbean
+  source_span: L274
+  original_quote: 相比于迪亚斯执政期间价格昂贵的各类画报，《精品杂志》相对便宜，并且更加面向大众。
+  claim_scope: basic_fact
+  accessed_date: null
+- evidence_id: evd-revista-de-revistas-cabral-003
+  field: 创作过程/封面
+  source_id: ch29-latin-america-caribbean
+  source_span: L274
+  original_quote: 许多《精品杂志》的封面都是由埃内斯托·加西亚·卡布拉尔完成的，他的设计通常以扭曲的卡通人物和反映中产阶级和上层阶级的日常生活场景为特点，而这两个阶级也是杂志的主要读者群（彩图51）。
+  claim_scope: basic_fact
+  accessed_date: null

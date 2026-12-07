@@ -1,0 +1,32 @@
+# 证据表 · gazette-du-bon-ton
+# 生成：scripts/build_evidence.py（evidence_id / source_id / source_span / original_quote 不要手改）
+# 手填：field =「<字段组>/<项目>」，claim_scope = 五级之一
+# 空 field 或空 claim_scope 视为未登记，check_evidence.py 报 E。
+schema_version: 1
+kind: evidence-table
+ku_id: publications/gazette-du-bon-ton.md
+ku_type: publication
+doc_id: ch17-modern-design
+independence_group: book_ch17-modern-design
+evidence:
+- evidence_id: evd-gazette-du-bon-ton-001
+  field: 题名/中文名
+  source_id: ch17-modern-design
+  source_span: L363
+  original_quote: 莱帕普所塑造的人物形象成为法国许多杂志时尚插画的原型，其中包括《时尚公报》（Gazette du Bon Ton），该杂志是由企业家吕西安·沃格尔（Lucien Vogel, 1886—1954年）在1912—1925年间出版和编辑的。
+  claim_scope: basic_fact
+  accessed_date: null
+- evidence_id: evd-gazette-du-bon-ton-002
+  field: 创作过程/内容
+  source_id: ch17-modern-design
+  source_span: L363
+  original_quote: 除了呈现一些关于巴黎首席评论家们对音乐、芭蕾、戏剧的评论文章，公报还刊登了巴黎有名的时尚插画。
+  claim_scope: basic_fact
+  accessed_date: null
+- evidence_id: evd-gazette-du-bon-ton-003
+  field: 创作过程/排版
+  source_id: ch17-modern-design
+  source_span: L363
+  original_quote: 整部杂志采用科钦（Cochin）字样，并采用最高档次的印刷和排版。
+  claim_scope: basic_fact
+  accessed_date: null

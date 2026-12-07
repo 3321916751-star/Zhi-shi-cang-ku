@@ -1,0 +1,39 @@
+# 证据表 · man-magazine
+# 生成：scripts/build_evidence.py（evidence_id / source_id / source_span / original_quote 不要手改）
+# 手填：field =「<字段组>/<项目>」，claim_scope = 五级之一
+# 空 field 或空 claim_scope 视为未登记，check_evidence.py 报 E。
+schema_version: 1
+kind: evidence-table
+ku_id: publications/man-magazine.md
+ku_type: publication
+doc_id: ch31-commonwealth
+independence_group: book_ch31-commonwealth
+evidence:
+- evidence_id: evd-man-magazine-001
+  field: 创作过程/翻版
+  source_id: ch31-commonwealth
+  source_span: L542
+  original_quote: 《男人》（Man）是一本针对男性的杂志，1936年开始出版，几乎是美国杂志《时尚先生》（Esquire）的翻版，甚至照搬了其标志性形象，由辛西姆·坎贝尔（E. Simms Campbell）创作的小苏丹和他的吉祥物爱斯基（Esky），一个小老头，这个图形也成为了《时尚先生》的商标。
+  claim_scope: basic_fact
+  accessed_date: null
+- evidence_id: evd-man-magazine-002
+  field: 创作过程/差异
+  source_id: ch31-commonwealth
+  source_span: L542
+  original_quote: 两本杂志的区别之一是，《时尚先生》的编辑阿诺德·金格里奇（Arnold Gingrich）寻找并出版高质量的小说，而《男人》的作者们薪资很低，其投稿的故事也经不起推敲。
+  claim_scope: basic_fact
+  accessed_date: null
+- evidence_id: evd-man-magazine-003
+  field: 创作过程/儿童
+  source_id: ch31-commonwealth
+  source_span: L542
+  original_quote: 儿童类的杂志不得不和大量来自英国的少男少女杂志竞争，而英国恰恰有着为青少年出版书籍和杂志的悠久传统。
+  claim_scope: basic_fact
+  accessed_date: null
+- evidence_id: evd-man-magazine-004
+  field: 创作过程/本土
+  source_id: ch31-commonwealth
+  source_span: L542
+  original_quote: 澳大利亚的出版物包括《朋友》（Pals）、《彗星》（The Comet）和《十字路口》（Crossroads），其封面都是以动作为主的视觉主题。
+  claim_scope: basic_fact
+  accessed_date: null

@@ -1,0 +1,46 @@
+# 证据表 · stoclet-palace
+# 生成：scripts/build_evidence.py（evidence_id / source_id / source_span / original_quote 不要手改）
+# 手填：field =「<字段组>/<项目>」，claim_scope = 五级之一
+# 空 field 或空 claim_scope 视为未登记，check_evidence.py 报 E。
+schema_version: 1
+kind: evidence-table
+ku_id: places/stoclet-palace.md
+ku_type: place
+doc_id: ch12-art-nouveau
+independence_group: book_ch12-art-nouveau
+evidence:
+- evidence_id: evd-stoclet-palace-001
+  field: 题名/中文名
+  source_id: ch12-art-nouveau
+  source_span: L505
+  original_quote: 无论如何，相对于斯托克雷特宫（Palais Stoclet），一座由霍夫曼设计“维也纳工作室”在1904至1911年间着手布置，位于布鲁塞尔的豪华别墅，普科斯多夫疗养院只是一个序幕（图12.25）。
+  claim_scope: basic_fact
+  accessed_date: null
+- evidence_id: evd-stoclet-palace-002
+  field: 基本信息/主顾
+  source_id: ch12-art-nouveau
+  source_span: L505
+  original_quote: 该主顾是一个名叫阿道夫·斯特克利特（Adolphe Stoclet）的比利时商人，他不计花费，这使得霍夫曼和他的工匠们能够去购买最奢侈的材料，以一种细心协调的室内设计进行尝试。
+  claim_scope: basic_fact
+  accessed_date: null
+- evidence_id: evd-stoclet-palace-003
+  field: 创作过程/材料
+  source_id: ch12-art-nouveau
+  source_span: L514
+  original_quote: 墙是用各类大理石建成的，家具包含着像蔷薇木这样的稀有材料。
+  claim_scope: basic_fact
+  accessed_date: null
+- evidence_id: evd-stoclet-palace-004
+  field: 创作过程/外观
+  source_id: ch12-art-nouveau
+  source_span: L514
+  original_quote: 外观由成组的直线连同网格窗户、支撑着四座海格力斯（Hercules）雕像的塔组成，就像奥布里兹的“分离派”建筑一样，暗示着一座艺术的神殿。
+  claim_scope: basic_fact
+  accessed_date: null
+- evidence_id: evd-stoclet-palace-005
+  field: 创作过程/餐厅
+  source_id: ch12-art-nouveau
+  source_span: L514
+  original_quote: 尽管霍夫曼用同样丰富的材料创造了所有的室内空间，但是餐厅里古斯塔夫·克里姆特的马赛克壁画，霍夫曼设 计的风格化小地毯、嵌花地板和大理石墙壁则是斯托克雷特宫内艺术绝对性存在的最佳体现（彩图43）。
+  claim_scope: basic_fact
+  accessed_date: null

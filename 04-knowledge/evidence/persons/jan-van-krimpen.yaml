@@ -1,0 +1,39 @@
+# 证据表 · jan-van-krimpen
+# 生成：scripts/build_evidence.py（evidence_id / source_id / source_span / original_quote 不要手改）
+# 手填：field =「<字段组>/<项目>」，claim_scope = 五级之一
+# 空 field 或空 claim_scope 视为未登记，check_evidence.py 报 E。
+schema_version: 1
+kind: evidence-table
+ku_id: persons/jan-van-krimpen.md
+ku_type: person
+doc_id: ch24-western-southern-europe
+independence_group: book_ch24-western-southern-europe
+evidence:
+- evidence_id: evd-jan-van-krimpen-001
+  field: 基本信息/身份
+  source_id: ch24-western-southern-europe
+  source_span: L243
+  original_quote: 作为字体和书籍设计师，德·鲁斯最强大的竞争对手是扬·凡·科里本（Jan van Krimpen, 1892—1958）。
+  claim_scope: basic_fact
+  accessed_date: null
+- evidence_id: evd-jan-van-krimpen-002
+  field: 创作过程/字体
+  source_id: ch24-western-southern-europe
+  source_span: L247
+  original_quote: 1925年巴黎装饰艺术展览会的所有官方荷兰出版物都采用了这种字体（图24.08），巴黎人称之为罗马体（Roman）。
+  claim_scope: basic_fact
+  accessed_date: null
+- evidence_id: evd-jan-van-krimpen-003
+  field: 创作过程/任职
+  source_id: ch24-western-southern-europe
+  source_span: L249
+  original_quote: 在卢泰西亚体大获成功后，恩斯赫德公司聘请凡·科里本担任第一任全职艺术总监，类似于德·鲁斯在TFA的职位。
+  claim_scope: basic_fact
+  accessed_date: null
+- evidence_id: evd-jan-van-krimpen-004
+  field: 创作过程/原则
+  source_id: ch24-western-southern-europe
+  source_span: L249
+  original_quote: 作为书籍设计师，他的首要任务是保证可读性，因此他的出版物缺乏德·鲁斯的那种装饰质感和历史参照。
+  claim_scope: basic_fact
+  accessed_date: null

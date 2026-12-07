@@ -1,0 +1,39 @@
+# 证据表 · paul-doumer
+# 生成：scripts/build_evidence.py（evidence_id / source_id / source_span / original_quote 不要手改）
+# 手填：field =「<字段组>/<项目>」，claim_scope = 五级之一
+# 空 field 或空 claim_scope 视为未登记，check_evidence.py 报 E。
+schema_version: 1
+kind: evidence-table
+ku_id: persons/paul-doumer.md
+ku_type: person
+doc_id: ch16-asia-africa-preindustrial
+independence_group: book_ch16-asia-africa-preindustrial
+evidence:
+- evidence_id: evd-paul-doumer-001
+  field: 题名/中文名
+  source_id: ch16-asia-africa-preindustrial
+  source_span: L243
+  original_quote: 保罗·杜梅（Paul Doumer, 1837—1932年）于1897至1902年间任印度支那总督，在他的领导下，法国殖民者征取重税，并将越南人驱除出他们自己创建的企业。
+  claim_scope: basic_fact
+  accessed_date: null
+- evidence_id: evd-paul-doumer-002
+  field: 创作过程/工程
+  source_id: ch16-asia-africa-preindustrial
+  source_span: L243
+  original_quote: 杜梅引入法国工程师来修建铁路、公路、运河、桥梁，以及其他公共设施。
+  claim_scope: basic_fact
+  accessed_date: null
+- evidence_id: evd-paul-doumer-003
+  field: 创作过程/资源
+  source_id: ch16-asia-africa-preindustrial
+  source_span: L243
+  original_quote: 这一地区所有法国资本的主要目的都是对当地自然资源的掠夺，如大米、煤矿和橡胶。
+  claim_scope: basic_fact
+  accessed_date: null
+- evidence_id: evd-paul-doumer-004
+  field: 创作过程/制造
+  source_id: ch16-asia-africa-preindustrial
+  source_span: L243
+  original_quote: 他们没有兴趣发展当地的制造业，因此越南当地的需求要么通过进口法国商品满足，要么通过当地的小规模日常用品生产满足，在其他大部分的殖民地也是如此。
+  claim_scope: basic_fact
+  accessed_date: null

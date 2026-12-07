@@ -1,0 +1,32 @@
+# 证据表 · small-producers-vs-zaibatsu
+# 生成：scripts/build_evidence.py（evidence_id / source_id / source_span / original_quote 不要手改）
+# 手填：field =「<字段组>/<项目>」，claim_scope = 五级之一
+# 空 field 或空 claim_scope 视为未登记，check_evidence.py 报 E。
+schema_version: 1
+kind: evidence-table
+ku_id: terms/small-producers-vs-zaibatsu.md
+ku_type: term
+doc_id: ch36-asia-japan
+independence_group: book_ch36-asia-japan
+evidence:
+- evidence_id: evd-small-producers-vs-zaibatsu-001
+  field: 创作过程/小规模
+  source_id: ch36-asia-japan
+  source_span: L11
+  original_quote: 相对地，财阀之外的其他日本生产商规模都很小，仅有不到100名的员工，有的厂商甚至不足10名员工。
+  claim_scope: basic_fact
+  accessed_date: null
+- evidence_id: evd-small-producers-vs-zaibatsu-002
+  field: 创作过程/分工
+  source_id: ch36-asia-japan
+  source_span: L13
+  original_quote: 日本财阀的控制领域主要集中于重工业和军事技术，而维持国内日常生活的消费品大多都由小公司生产，这一点非常不同于美国和欧洲。
+  claim_scope: basic_fact
+  accessed_date: null
+- evidence_id: evd-small-producers-vs-zaibatsu-003
+  field: 创作过程/市场
+  source_id: ch36-asia-japan
+  source_span: L13
+  original_quote: 而日本的实际消费群体比美国或欧洲的消费群体小很多，并且日本的经济体还包括大量农村人口，且他们的生活水平远远不及城市居民的生活水平高。
+  claim_scope: basic_fact
+  accessed_date: null

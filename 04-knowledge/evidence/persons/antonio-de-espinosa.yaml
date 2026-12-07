@@ -1,0 +1,39 @@
+# 证据表 · antonio-de-espinosa
+# 生成：scripts/build_evidence.py（evidence_id / source_id / source_span / original_quote 不要手改）
+# 手填：field =「<字段组>/<项目>」，claim_scope = 五级之一
+# 空 field 或空 claim_scope 视为未登记，check_evidence.py 报 E。
+schema_version: 1
+kind: evidence-table
+ku_id: persons/antonio-de-espinosa.md
+ku_type: person
+doc_id: ch07-cultural-encounters
+independence_group: book_ch07-cultural-encounters
+evidence:
+- evidence_id: evd-antonio-de-espinosa-001
+  field: 评价与研究/地位
+  source_id: ch07-cultural-encounters
+  source_span: L168
+  original_quote: 墨西哥真正制造铅字的第一人是来自塞维利亚的铸字工安东尼奥·德·埃斯皮诺萨（Antonio de Espinosa, 生年不详—1630 年）。
+  claim_scope: source_claim
+  accessed_date: null
+- evidence_id: evd-antonio-de-espinosa-002
+  field: 创作过程/任职
+  source_id: ch07-cultural-encounters
+  source_span: L168
+  original_quote: 他为胡安·帕布洛设计了新的字样，帮助他提高了第一批出版物的质量。
+  claim_scope: basic_fact
+  accessed_date: null
+- evidence_id: evd-antonio-de-espinosa-003
+  field: 创作过程/自立
+  source_id: ch07-cultural-encounters
+  source_span: L168
+  original_quote: 埃斯皮诺萨最终开始了自己的出版社生意，在出版物设计和发行量方面都超过了之前供职的公司。
+  claim_scope: basic_fact
+  accessed_date: null
+- evidence_id: evd-antonio-de-espinosa-004
+  field: 创作过程/字体
+  source_id: ch07-cultural-encounters
+  source_span: L168
+  original_quote: 期间值得一提的是阿隆索·德·莫利纳（Alonso de Molina）1571 年的《西墨双语词典》（Vocabulario en Lengua Castellana y Mexicano），埃斯皮诺萨在处理书中标题首字母时使用了罗马字体，在围绕插图的正文中使用了圆润的哥特字体。
+  claim_scope: basic_fact
+  accessed_date: null

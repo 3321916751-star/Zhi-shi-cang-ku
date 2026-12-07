@@ -1,0 +1,46 @@
+# 证据表 · cape-dutch-furniture
+# 生成：scripts/build_evidence.py（evidence_id / source_id / source_span / original_quote 不要手改）
+# 手填：field =「<字段组>/<项目>」，claim_scope = 五级之一
+# 空 field 或空 claim_scope 视为未登记，check_evidence.py 报 E。
+schema_version: 1
+kind: evidence-table
+ku_id: works/cape-dutch-furniture.md
+ku_type: work
+doc_id: ch33-africa
+independence_group: book_ch33-africa
+evidence:
+- evidence_id: evd-cape-dutch-furniture-001
+  field: 创作过程/风格
+  source_id: ch33-africa
+  source_span: L264
+  original_quote: 18世纪初，开普敦的工匠们已经开发出了独特风格的木制家具，这种清冷的审美使许多荷兰殖民者想起自己的加尔文派（Calvinist）过往。
+  claim_scope: basic_fact
+  accessed_date: null
+- evidence_id: evd-cape-dutch-furniture-002
+  field: 创作过程/装饰
+  source_id: ch33-africa
+  source_span: L264
+  original_quote: 家具没有附加的装饰，除了简单的桌椅板凳会做成各种形状的腿。
+  claim_scope: basic_fact
+  accessed_date: null
+- evidence_id: evd-cape-dutch-furniture-003
+  field: 创作过程/材料
+  source_id: ch33-africa
+  source_span: L264
+  original_quote: 椅子和长凳有木制、藤编或软垫，藤编被广泛使用。
+  claim_scope: basic_fact
+  accessed_date: null
+- evidence_id: evd-cape-dutch-furniture-004
+  field: 创作过程/椅背
+  source_id: ch33-africa
+  source_span: L264
+  original_quote: 虽然一些椅子雕刻有装饰图案做椅背装饰，其他的椅子也和震教徒（Shakers）的家具一样简单。
+  claim_scope: basic_fact
+  accessed_date: null
+- evidence_id: evd-cape-dutch-furniture-005
+  field: 创作过程/柜箱
+  source_id: ch33-africa
+  source_span: L264
+  original_quote: 橱柜和箱子往往是巨大的，偶尔有简单的镶嵌。
+  claim_scope: basic_fact
+  accessed_date: null

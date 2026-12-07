@@ -1,0 +1,46 @@
+# 证据表 · nature-of-gothic
+# 生成：scripts/build_evidence.py（evidence_id / source_id / source_span / original_quote 不要手改）
+# 手填：field =「<字段组>/<项目>」，claim_scope = 五级之一
+# 空 field 或空 claim_scope 视为未登记，check_evidence.py 报 E。
+schema_version: 1
+kind: evidence-table
+ku_id: terms/nature-of-gothic.md
+ku_type: term
+doc_id: ch10-arts-crafts
+independence_group: book_ch10-arts-crafts
+evidence:
+- evidence_id: evd-nature-of-gothic-001
+  field: 创作过程/主张
+  source_id: ch10-arts-crafts
+  source_span: L11
+  original_quote: 在他的著名章节“哥特的天性”（The Nature of Gothic）中，他越过风格而指向威尼斯建造者的劳动实践，赞扬手与眼之间错综复杂的关系，他
+  claim_scope: source_claim
+  accessed_date: null
+- evidence_id: evd-nature-of-gothic-002
+  field: 创作过程/批评
+  source_id: ch10-arts-crafts
+  source_span: L15
+  original_quote: 与密尔（Mill）相反，拉斯金在“哥特艺术的本质”（The Nature of Gothic）中认为，劳动分工侵害了人类的自尊。
+  claim_scope: source_claim
+  accessed_date: null
+- evidence_id: evd-nature-of-gothic-003
+  field: 创作过程/批评
+  source_id: ch10-arts-crafts
+  source_span: L15
+  original_quote: “人被划分为细小的部分——被打碎为生活的片段和碎屑；以至于一个人身上所剩余的所有才智碎片已经不足以制作一个扣针或一个钉子，而只能在制作一个扣针针尖或者一个钉子头中耗尽自身。
+  claim_scope: source_claim
+  accessed_date: null
+- evidence_id: evd-nature-of-gothic-004
+  field: 创作过程/规则
+  source_id: ch10-arts-crafts
+  source_span: L17
+  original_quote: “哥特艺术的本质”中最为人再三引用的段落是拉斯金对创造富有价值的产品和提高劳动力所描述的三条规则：
+  claim_scope: basic_fact
+  accessed_date: null
+- evidence_id: evd-nature-of-gothic-005
+  field: 创作过程/规则
+  source_id: ch10-arts-crafts
+  source_span: L19
+  original_quote: 1. 永远不要鼓励制作没有任何必要性的任何物品，这类物品没有什么创造性值得分享。
+  claim_scope: source_claim
+  accessed_date: null

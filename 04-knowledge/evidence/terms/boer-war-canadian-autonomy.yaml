@@ -1,0 +1,25 @@
+# 证据表 · boer-war-canadian-autonomy
+# 生成：scripts/build_evidence.py（evidence_id / source_id / source_span / original_quote 不要手改）
+# 手填：field =「<字段组>/<项目>」，claim_scope = 五级之一
+# 空 field 或空 claim_scope 视为未登记，check_evidence.py 报 E。
+schema_version: 1
+kind: evidence-table
+ku_id: terms/boer-war-canadian-autonomy.md
+ku_type: term
+doc_id: ch31-commonwealth
+independence_group: book_ch31-commonwealth
+evidence:
+- evidence_id: evd-boer-war-canadian-autonomy-001
+  field: 创作过程/考验
+  source_id: ch31-commonwealth
+  source_span: L11
+  original_quote: 1899年，布尔战争①（Anglo-Boer War）期间，加拿大迎来了获得自主权的一次考验：当时英国要求加方派兵支援皇家军队。
+  claim_scope: basic_fact
+  accessed_date: null
+- evidence_id: evd-boer-war-canadian-autonomy-002
+  field: 创作过程/派兵
+  source_id: ch31-commonwealth
+  source_span: L11
+  original_quote: 加拿大承诺派遣志愿军奔赴前线听从英国的号令。
+  claim_scope: basic_fact
+  accessed_date: null

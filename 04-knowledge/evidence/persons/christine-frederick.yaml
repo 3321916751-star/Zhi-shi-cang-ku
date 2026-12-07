@@ -1,0 +1,25 @@
+# 证据表 · christine-frederick
+# 生成：scripts/build_evidence.py（evidence_id / source_id / source_span / original_quote 不要手改）
+# 手填：field =「<字段组>/<项目>」，claim_scope = 五级之一
+# 空 field 或空 claim_scope 视为未登记，check_evidence.py 报 E。
+schema_version: 1
+kind: evidence-table
+ku_id: persons/christine-frederick.md
+ku_type: person
+doc_id: ch23-britain
+independence_group: book_ch23-britain
+evidence:
+- evidence_id: evd-christine-frederick-001
+  field: 创作过程/著作
+  source_id: ch23-britain
+  source_span: L188
+  original_quote: 1920年，克莉丝汀·弗雷德里克出版了一本名为《家务工程：家具的科学管理》的书。
+  claim_scope: basic_fact
+  accessed_date: null
+- evidence_id: evd-christine-frederick-002
+  field: 创作过程/影响
+  source_id: ch23-britain
+  source_span: L188
+  original_quote: 尽管大多数电器产品的设计师是男性，但根据诸如美国人克莉丝汀·弗雷德里克（Christine Frederick）之类的管理专家的理论指导，阿尔希·布莱德（生卒不详）女士提升了产品在家庭中的有效利用。
+  claim_scope: basic_fact
+  accessed_date: null

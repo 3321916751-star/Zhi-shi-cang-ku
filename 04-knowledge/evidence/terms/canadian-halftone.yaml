@@ -1,0 +1,46 @@
+# 证据表 · canadian-halftone
+# 生成：scripts/build_evidence.py（evidence_id / source_id / source_span / original_quote 不要手改）
+# 手填：field =「<字段组>/<项目>」，claim_scope = 五级之一
+# 空 field 或空 claim_scope 视为未登记，check_evidence.py 报 E。
+schema_version: 1
+kind: evidence-table
+ku_id: terms/canadian-halftone.md
+ku_type: term
+doc_id: ch14-canada-australia-nz
+independence_group: book_ch14-canada-australia-nz
+evidence:
+- evidence_id: evd-canadian-halftone-001
+  field: 题名/中文名
+  source_id: ch14-canada-australia-nz
+  source_span: L106
+  original_quote: 当然，网版技术是加拿大人的发明，这是一种能够通过使用不同纯度的小点来模拟连续色调图像的新技术。
+  claim_scope: basic_fact
+  accessed_date: null
+- evidence_id: evd-canadian-halftone-002
+  field: 基本信息/相关人物
+  source_id: ch14-canada-australia-nz
+  source_span: L106
+  original_quote: 乔治·爱德华·德巴拉茨（Georges-Édouard Desbarats, 1838—1893年）与刻版师威廉·莱戈（William Leggo, 1830—1915年）合作，于1869年将网版插图引入他的杂志《加拿大新闻画报》（Canadian Illustrated News）（图14.06）。
+  claim_scope: basic_fact
+  accessed_date: null
+- evidence_id: evd-canadian-halftone-003
+  field: 创作过程/应用
+  source_id: ch14-canada-australia-nz
+  source_span: L106
+  original_quote: 杂志的总部设在蒙特利尔，其格局追随先前的《伦敦新闻画报》（Illustrated LondonNews），但它是第一个带有 印刷照片的加拿大出版物。
+  claim_scope: basic_fact
+  accessed_date: null
+- evidence_id: evd-canadian-halftone-004
+  field: 创作过程/法文版
+  source_id: ch14-canada-australia-nz
+  source_span: L106
+  original_quote: 在1871年，德巴拉茨开始出版《加拿大新闻画报》的法国版本《民意》（L'Opinion Publique）杂志。
+  claim_scope: basic_fact
+  accessed_date: null
+- evidence_id: evd-canadian-halftone-005
+  field: 创作过程/原理
+  source_id: ch14-canada-australia-nz
+  source_span: L106
+  original_quote: 在网版印刷中，图像要透过丝网拍照，以将其转化为点状图案，而后再转到印版之上。
+  claim_scope: basic_fact
+  accessed_date: null

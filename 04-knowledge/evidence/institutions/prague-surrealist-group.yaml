@@ -1,0 +1,25 @@
+# 证据表 · prague-surrealist-group
+# 生成：scripts/build_evidence.py（evidence_id / source_id / source_span / original_quote 不要手改）
+# 手填：field =「<字段组>/<项目>」，claim_scope = 五级之一
+# 空 field 或空 claim_scope 视为未登记，check_evidence.py 报 E。
+schema_version: 1
+kind: evidence-table
+ku_id: institutions/prague-surrealist-group.md
+ku_type: institution
+doc_id: ch25-central-eastern-europe
+independence_group: book_ch25-central-eastern-europe
+evidence:
+- evidence_id: evd-prague-surrealist-group-001
+  field: 基本信息/成立
+  source_id: ch25-central-eastern-europe
+  source_span: L229
+  original_quote: 1934年，施德斯基、托恩和泰格成为新成立的布拉格超现实主义团体的成员，该团体与法国超现实主义团体举办联合展览，同时展出翻译自法国超现实主义作家的作品。
+  claim_scope: basic_fact
+  accessed_date: null
+- evidence_id: evd-prague-surrealist-group-002
+  field: 创作过程/影响
+  source_id: ch25-central-eastern-europe
+  source_span: L229
+  original_quote: 在捷克版本的保罗·艾吕雅（Paul Eluard）作品中，施德斯基采用老式版画的形式为封面制作了拼贴图画，并另外设计了四张拼贴图画作为文字的插图。
+  claim_scope: basic_fact
+  accessed_date: null

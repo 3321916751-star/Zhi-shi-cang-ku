@@ -1,0 +1,25 @@
+# 证据表 · bloody-sunday
+# 生成：scripts/build_evidence.py（evidence_id / source_id / source_span / original_quote 不要手改）
+# 手填：field =「<字段组>/<项目>」，claim_scope = 五级之一
+# 空 field 或空 claim_scope 视为未登记，check_evidence.py 报 E。
+schema_version: 1
+kind: evidence-table
+ku_id: events/bloody-sunday.md
+ku_type: event
+doc_id: ch20-soviet-union
+independence_group: book_ch20-soviet-union
+evidence:
+- evidence_id: evd-bloody-sunday-001
+  field: 基本信息/时间
+  source_id: ch20-soviet-union
+  source_span: L8
+  original_quote: 20 世纪初期，因为沙皇不愿意放弃对国家的独裁统治，愤怒的俄国工人和农民联合策划了一场反抗沙皇尼古拉斯二世（Czar Nicholas II）统治的运动。
+  claim_scope: basic_fact
+  accessed_date: null
+- evidence_id: evd-bloody-sunday-002
+  field: 创作过程/经过
+  source_id: ch20-soviet-union
+  source_span: L8
+  original_quote: 1905 年 1 月，抗议的人们成群结队游行到沙皇的住所，遭到了沙皇士兵的扫射，这就是著名的“血腥周日”（Bloody Sunday）事件，由此一场大规模的反沙皇运动暴发了。
+  claim_scope: basic_fact
+  accessed_date: null

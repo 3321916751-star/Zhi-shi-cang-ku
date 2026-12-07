@@ -1,0 +1,39 @@
+# 证据表 · chile-book-covers-1930s
+# 生成：scripts/build_evidence.py（evidence_id / source_id / source_span / original_quote 不要手改）
+# 手填：field =「<字段组>/<项目>」，claim_scope = 五级之一
+# 空 field 或空 claim_scope 视为未登记，check_evidence.py 报 E。
+schema_version: 1
+kind: evidence-table
+ku_id: terms/chile-book-covers-1930s.md
+ku_type: term
+doc_id: ch30-latin-america-south
+independence_group: book_ch30-latin-america-south
+evidence:
+- evidence_id: evd-chile-book-covers-1930s-001
+  field: 创作过程/目录
+  source_id: ch30-latin-america-south
+  source_span: L138
+  original_quote: 到1936年年底，以埃尔西利亚出版社为例，其出版目录中赫然在列的便有800多个书名。
+  claim_scope: basic_fact
+  accessed_date: null
+- evidence_id: evd-chile-book-covers-1930s-002
+  field: 创作过程/封面
+  source_id: ch30-latin-america-south
+  source_span: L138
+  original_quote: 主要出版商的书籍封面经常采用字体设计和装饰边框的简单结合。
+  claim_scope: basic_fact
+  accessed_date: null
+- evidence_id: evd-chile-book-covers-1930s-003
+  field: 创作过程/字体
+  source_id: ch30-latin-america-south
+  source_span: L138
+  original_quote: 印刷字体可以在传统和现代形式之间转变，就像装饰图案那样。
+  claim_scope: basic_fact
+  accessed_date: null
+- evidence_id: evd-chile-book-covers-1930s-004
+  field: 创作过程/委托
+  source_id: ch30-latin-america-south
+  source_span: L138
+  original_quote: 20世纪30年代，学生们从应用设计学院一毕业，便总会有几个人收到设计委托任务，为更加现代的封面设计插图和现代装饰字体。
+  claim_scope: basic_fact
+  accessed_date: null

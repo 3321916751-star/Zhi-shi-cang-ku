@@ -1,0 +1,32 @@
+# 证据表 · lord-curzon-industrial-policy
+# 生成：scripts/build_evidence.py（evidence_id / source_id / source_span / original_quote 不要手改）
+# 手填：field =「<字段组>/<项目>」，claim_scope = 五级之一
+# 空 field 或空 claim_scope 视为未登记，check_evidence.py 报 E。
+schema_version: 1
+kind: evidence-table
+ku_id: persons/lord-curzon-industrial-policy.md
+ku_type: person
+doc_id: ch34-asia-india-burma
+independence_group: book_ch34-asia-india-burma
+evidence:
+- evidence_id: evd-lord-curzon-industrial-policy-001
+  field: 创作过程/推动
+  source_id: ch34-asia-india-burma
+  source_span: L123
+  original_quote: 自1899年到1905年间，柯曾爵士（Lord Curzon）担任印度总督，他视自己为印度工业化的推动者，1905年，他创建了工商部（Department of Commerce and Industry）。
+  claim_scope: basic_fact
+  accessed_date: null
+- evidence_id: evd-lord-curzon-industrial-policy-002
+  field: 创作过程/矛盾
+  source_id: ch34-asia-india-burma
+  source_span: L123
+  original_quote: 他清楚地知道绝大多数印度人仅接受过农业生产的训练，且几乎无法适应其他一切外来事物，这个矛盾还十分典型地表现在英国统治者面对印度的工业化发展时所处的位置上，这些被殖民者更愿意消费英国货而非本国产品，因此仅有少数市场展开了与英国国家利益的竞争。
+  claim_scope: basic_fact
+  accessed_date: null
+- evidence_id: evd-lord-curzon-industrial-policy-003
+  field: 创作过程/短暂
+  source_id: ch34-asia-india-burma
+  source_span: L123
+  original_quote: 事实上，柯曾建立的这个部门仅存在了很短的时间，其受益者仅为英国企业家中的精英群体以及亲英的印度人。
+  claim_scope: basic_fact
+  accessed_date: null

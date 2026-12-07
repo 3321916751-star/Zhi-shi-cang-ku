@@ -1,0 +1,32 @@
+# 证据表 · colombia-technical-education
+# 生成：scripts/build_evidence.py（evidence_id / source_id / source_span / original_quote 不要手改）
+# 手填：field =「<字段组>/<项目>」，claim_scope = 五级之一
+# 空 field 或空 claim_scope 视为未登记，check_evidence.py 报 E。
+schema_version: 1
+kind: evidence-table
+ku_id: procedures/colombia-technical-education.md
+ku_type: procedure
+doc_id: ch30-latin-america-south
+independence_group: book_ch30-latin-america-south
+evidence:
+- evidence_id: evd-colombia-technical-education-001
+  field: 创作过程/官方
+  source_id: ch30-latin-america-south
+  source_span: L354
+  original_quote: 早在19世纪70年代，哥伦比亚就有官方活动负责建立一个技术教育系统。
+  claim_scope: basic_fact
+  accessed_date: null
+- evidence_id: evd-colombia-technical-education-002
+  field: 创作过程/摇摆
+  source_id: ch30-latin-america-south
+  source_span: L354
+  original_quote: 许多艺术和贸易学院（Escuelas de Artes y Oficios）建立起来，但考虑到当时工业发展乏力的现状，这些学校在到底教授如铁工、木工和剪裁的传统工艺，还是教授如力学、建筑、铁器和陶器等适应更现代行业的课程之间摇摆不定。
+  claim_scope: basic_fact
+  accessed_date: null
+- evidence_id: evd-colombia-technical-education-003
+  field: 创作过程/艺术
+  source_id: ch30-latin-america-south
+  source_span: L354
+  original_quote: 一些学校的课程中也加入了珠宝制作、银饰、皮革制品和木雕等艺术手工艺品制作课。
+  claim_scope: basic_fact
+  accessed_date: null

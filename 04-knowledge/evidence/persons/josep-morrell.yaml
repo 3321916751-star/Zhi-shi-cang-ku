@@ -1,0 +1,32 @@
+# 证据表 · josep-morrell
+# 生成：scripts/build_evidence.py（evidence_id / source_id / source_span / original_quote 不要手改）
+# 手填：field =「<字段组>/<项目>」，claim_scope = 五级之一
+# 空 field 或空 claim_scope 视为未登记，check_evidence.py 报 E。
+schema_version: 1
+kind: evidence-table
+ku_id: persons/josep-morrell.md
+ku_type: person
+doc_id: ch24-western-southern-europe
+independence_group: book_ch24-western-southern-europe
+evidence:
+- evidence_id: evd-josep-morrell-001
+  field: 基本信息/生卒
+  source_id: ch24-western-southern-europe
+  source_span: L750
+  original_quote: 在巴塞罗那，约瑟夫·莫雷尔（Josep Morrell, 1899—1949）也是装饰海报的主要代表人物，他对其他西班牙设计师有很大影响。
+  claim_scope: basic_fact
+  accessed_date: null
+- evidence_id: evd-josep-morrell-002
+  field: 创作过程/技巧
+  source_id: ch24-western-southern-europe
+  source_span: L750
+  original_quote: 他的设计技巧十分多元，在“莫芙特”（Molfort）丝袜的海报上，他诙谐地描绘了一个穿着浴袍的男人在穿丝袜的场景。
+  claim_scope: basic_fact
+  accessed_date: null
+- evidence_id: evd-josep-morrell-003
+  field: 创作过程/代表
+  source_id: ch24-western-southern-europe
+  source_span: L750
+  original_quote: 他的“莫诺普尔汽油”（Monopol Gasoline）海报作品从一只虫子的视角来刻画一个气泵，因此气泵被夸张放大，从而与工人的肌肉和文字部分的线条形成对比。
+  claim_scope: basic_fact
+  accessed_date: null

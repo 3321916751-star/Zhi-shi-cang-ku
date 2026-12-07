@@ -1,0 +1,32 @@
+# 证据表 · l-h-o-o-q
+# 生成：scripts/build_evidence.py（evidence_id / source_id / source_span / original_quote 不要手改）
+# 手填：field =「<字段组>/<项目>」，claim_scope = 五级之一
+# 空 field 或空 claim_scope 视为未登记，check_evidence.py 报 E。
+schema_version: 1
+kind: evidence-table
+ku_id: works/l-h-o-o-q.md
+ku_type: work
+doc_id: ch18-avant-garde
+independence_group: book_ch18-avant-garde
+evidence:
+- evidence_id: evd-l-h-o-o-q-001
+  field: 基本信息/年份
+  source_id: ch18-avant-garde
+  source_span: L604
+  original_quote: 杜尚最风趣的视觉“现成品”是他1919年重新加工达·芬奇的《蒙娜丽莎》的明信片。
+  claim_scope: basic_fact
+  accessed_date: null
+- evidence_id: evd-l-h-o-o-q-002
+  field: 创作过程/手法
+  source_id: ch18-avant-garde
+  source_span: L604
+  original_quote: 杜尚，他经常玩与性别有关的想法，在蒙娜丽莎的脸上画了一个法国山羊胡子，并将“L.H.O.O.Q.”写在明信片的边缘下方，用法语快速阅读这就变成了“她有一个热屁股”（Elle a chaud au cul）（图18.22）。
+  claim_scope: basic_fact
+  accessed_date: null
+- evidence_id: evd-l-h-o-o-q-003
+  field: 评价与研究/定位
+  source_id: ch18-avant-garde
+  source_span: L604
+  original_quote: 杜尚关于对象或图像的概念方法的重要性，在后达达主义（later Dadaists）和超现实主义者（Surrealists）的拼贴画和照片中体现得尤为明显。
+  claim_scope: basic_fact
+  accessed_date: null

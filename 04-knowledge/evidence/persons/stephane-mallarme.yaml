@@ -1,0 +1,46 @@
+# 证据表 · stephane-mallarme
+# 生成：scripts/build_evidence.py（evidence_id / source_id / source_span / original_quote 不要手改）
+# 手填：field =「<字段组>/<项目>」，claim_scope = 五级之一
+# 空 field 或空 claim_scope 视为未登记，check_evidence.py 报 E。
+schema_version: 1
+kind: evidence-table
+ku_id: persons/stephane-mallarme.md
+ku_type: person
+doc_id: ch18-avant-garde
+independence_group: book_ch18-avant-garde
+evidence:
+- evidence_id: evd-stephane-mallarme-001
+  field: 基本信息/身份
+  source_id: ch18-avant-garde
+  source_span: L11
+  original_quote: 但是，真正把精力直接转移到页面文字的视觉布局的人是史蒂芬·马拉美（Stéphane Mallarmé, 1842—1898年），他觉得诗歌的语言应该在学术界占一席之地。
+  claim_scope: basic_fact
+  accessed_date: null
+- evidence_id: evd-stephane-mallarme-002
+  field: 创作过程/排版
+  source_id: ch18-avant-garde
+  source_span: L13
+  original_quote: 发表在英国杂志《国际都市》（Cosmopolis）的诗《骰子一掷，不会改变偶然》（Un coup de dés jamais n'abolira le hasard, A throw of the dice will never abolish chance）中，马拉美拒绝像传统的诗文一样，用规矩的诗行堆砌文字。
+  claim_scope: basic_fact
+  accessed_date: null
+- evidence_id: evd-stephane-mallarme-003
+  field: 创作过程/语言观
+  source_id: ch18-avant-garde
+  source_span: L13
+  original_quote: 对于马拉美来说，页面上空白空间的作用远不止背景这么简单，它传递了一种静谧感，页面上的文字就像其中的声音。
+  claim_scope: basic_fact
+  accessed_date: null
+- evidence_id: evd-stephane-mallarme-004
+  field: 创作过程/排版
+  source_id: ch18-avant-garde
+  source_span: L13
+  original_quote: 马拉美信仰文本视觉的呈现改变了诗本身的内涵，这使他 在他的诗《骰子一掷，不会改变偶然》中采用了别的字体（融合了不同大小的常规罗马字体的斜体形式）。
+  claim_scope: basic_fact
+  accessed_date: null
+- evidence_id: evd-stephane-mallarme-005
+  field: 评价与研究/定位
+  source_id: ch18-avant-garde
+  source_span: L15
+  original_quote: 在马拉美之前，其他作家也曾尝试过新布局的文字样式，但是在20世纪初期，《骰子一掷，不会改变偶然》对那些与先锋派运动有关的诗人们产生的影响最为深刻。
+  claim_scope: basic_fact
+  accessed_date: null

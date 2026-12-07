@@ -1,0 +1,25 @@
+# 证据表 · chiang-kai-shek-nanjing-decade
+# 生成：scripts/build_evidence.py（evidence_id / source_id / source_span / original_quote 不要手改）
+# 手填：field =「<字段组>/<项目>」，claim_scope = 五级之一
+# 空 field 或空 claim_scope 视为未登记，check_evidence.py 报 E。
+schema_version: 1
+kind: evidence-table
+ku_id: persons/chiang-kai-shek-nanjing-decade.md
+ku_type: person
+doc_id: ch35-asia-china-siam
+independence_group: book_ch35-asia-china-siam
+evidence:
+- evidence_id: evd-chiang-kai-shek-nanjing-decade-001
+  field: 创作过程/掌权
+  source_id: ch35-asia-china-siam
+  source_span: L21
+  original_quote: 1925年，孙中山逝世，政党的领导权被移交给曾领导军队发起北伐战争掌控中国南方及中部地区的蒋介石（Chiang Kai-shek），他不仅不再延续孙中山倡导的国共合作关系，还处决了共产党的许多领导者，此后，国民党和共产党之间发生了长时间的内战。
+  claim_scope: basic_fact
+  accessed_date: null
+- evidence_id: evd-chiang-kai-shek-nanjing-decade-002
+  field: 创作过程/南京
+  source_id: ch35-asia-china-siam
+  source_span: L21
+  original_quote: 蒋介石选择南京作为新政府的首都，从1927年到1937年的执政时期也被称为“南京十年”。
+  claim_scope: basic_fact
+  accessed_date: null

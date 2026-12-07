@@ -1,0 +1,53 @@
+# 证据表 · victor-horta
+# 生成：scripts/build_evidence.py（evidence_id / source_id / source_span / original_quote 不要手改）
+# 手填：field =「<字段组>/<项目>」，claim_scope = 五级之一
+# 空 field 或空 claim_scope 视为未登记，check_evidence.py 报 E。
+schema_version: 1
+kind: evidence-table
+ku_id: persons/victor-horta.md
+ku_type: person
+doc_id: ch12-art-nouveau
+independence_group: book_ch12-art-nouveau
+evidence:
+- evidence_id: evd-victor-horta-001
+  field: 题名/中文名
+  source_id: ch12-art-nouveau
+  source_span: L39
+  original_quote: 更具国际知名度的设计师是比利时建筑师维克多·霍塔（Victor Horta, 1861—1947年）。
+  claim_scope: basic_fact
+  accessed_date: null
+- evidence_id: evd-victor-horta-002
+  field: 创作过程/鞭形线
+  source_id: ch12-art-nouveau
+  source_span: L39
+  original_quote: 他 在新艺术中的地位很大程度上是因为他对鞭形线从植物世界向有着曲线美的铁支架的转化，这种形式成为他几个建筑的中心主旨。
+  claim_scope: basic_fact
+  accessed_date: null
+- evidence_id: evd-victor-horta-003
+  field: 创作过程/塔塞尔公馆
+  source_id: ch12-art-nouveau
+  source_span: L39
+  original_quote: 霍塔试图创造一种一体化的室内设计，鞭形线不仅在铁栏杆上很明显，从一楼到二楼的弧形楼梯上也是如此，在灯具，甚至天窗彩绘玻璃上也有一些图案（图12.01）。
+  claim_scope: basic_fact
+  accessed_date: null
+- evidence_id: evd-victor-horta-004
+  field: 创作过程/思想来源
+  source_id: ch12-art-nouveau
+  source_span: L48
+  original_quote: 他对铁的恣意使用更多地与象征主义者对技巧的理念相关，而不是对室内设计准则的忠诚。
+  claim_scope: source_claim
+  accessed_date: null
+- evidence_id: evd-victor-horta-005
+  field: 创作过程/思想来源
+  source_id: ch12-art-nouveau
+  source_span: L48
+  original_quote: 在底部，霍塔的设计意识显示了对法国建筑师和思想家魏欧勒·勒·杜克（Eugène Viollet-le-Duc, 1814—1879年）的准则的致敬，他喜欢通过铁的可见性应用强调建筑的结构而不是将它隐藏起来。
+  claim_scope: basic_fact
+  accessed_date: null
+- evidence_id: evd-victor-horta-006
+  field: 创作过程/鞭形线
+  source_id: ch12-art-nouveau
+  source_span: L48
+  original_quote: 据说霍塔曾对吉玛德说，“我舍弃了花和叶，而选择了茎”。
+  claim_scope: source_claim
+  accessed_date: null

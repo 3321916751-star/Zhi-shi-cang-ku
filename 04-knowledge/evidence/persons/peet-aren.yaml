@@ -1,0 +1,25 @@
+# 证据表 · peet-aren
+# 生成：scripts/build_evidence.py（evidence_id / source_id / source_span / original_quote 不要手改）
+# 手填：field =「<字段组>/<项目>」，claim_scope = 五级之一
+# 空 field 或空 claim_scope 视为未登记，check_evidence.py 报 E。
+schema_version: 1
+kind: evidence-table
+ku_id: persons/peet-aren.md
+ku_type: person
+doc_id: ch25-central-eastern-europe
+independence_group: book_ch25-central-eastern-europe
+evidence:
+- evidence_id: evd-peet-aren-001
+  field: 基本信息/身份
+  source_id: ch25-central-eastern-europe
+  source_span: L793
+  original_quote: 在这一时期，爱沙尼亚杰出的绘画艺术家之一是皮特·阿伦（Peet Aren, 1889—1970），这位现代画家和木刻艺术家，从菜单到广告海报创造了许多形式的商业艺术。
+  claim_scope: basic_fact
+  accessed_date: null
+- evidence_id: evd-peet-aren-002
+  field: 创作过程/刻字
+  source_id: ch25-central-eastern-europe
+  source_span: L793
+  original_quote: 他还专门以几种不同的风格进行刻字，这些风格有时伴随着他的绘画，但也是他自己的特色（图25.28）。
+  claim_scope: basic_fact
+  accessed_date: null

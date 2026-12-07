@@ -1,0 +1,25 @@
+# 证据表 · siam-1932-art-school
+# 生成：scripts/build_evidence.py（evidence_id / source_id / source_span / original_quote 不要手改）
+# 手填：field =「<字段组>/<项目>」，claim_scope = 五级之一
+# 空 field 或空 claim_scope 视为未登记，check_evidence.py 报 E。
+schema_version: 1
+kind: evidence-table
+ku_id: institutions/siam-1932-art-school.md
+ku_type: institution
+doc_id: ch35-asia-china-siam
+independence_group: book_ch35-asia-china-siam
+evidence:
+- evidence_id: evd-siam-1932-art-school-001
+  field: 创作过程/政变
+  source_id: ch35-asia-china-siam
+  source_span: L354
+  original_quote: 在 1932 年的政变之后，暹罗从君主专制政体转变为君主立宪制，但拉玛七世的统治仍然延续至 1935 年。
+  claim_scope: basic_fact
+  accessed_date: null
+- evidence_id: evd-siam-1932-art-school-002
+  field: 创作过程/职业
+  source_id: ch35-asia-china-siam
+  source_span: L354
+  original_quote: 政变之后成立的教育部在 1933 年创办了一所新的艺术学校，学校不再像之前的艺术与手工艺学校那样以传统为重心，而是将焦点放到了西方科技上，这一改变令许多毕业生将商业艺术家视作成功的职业选择。
+  claim_scope: basic_fact
+  accessed_date: null

@@ -1,0 +1,46 @@
+# 证据表 · cromos-colombia
+# 生成：scripts/build_evidence.py（evidence_id / source_id / source_span / original_quote 不要手改）
+# 手填：field =「<字段组>/<项目>」，claim_scope = 五级之一
+# 空 field 或空 claim_scope 视为未登记，check_evidence.py 报 E。
+schema_version: 1
+kind: evidence-table
+ku_id: publications/cromos-colombia.md
+ku_type: publication
+doc_id: ch30-latin-america-south
+independence_group: book_ch30-latin-america-south
+evidence:
+- evidence_id: evd-cromos-colombia-001
+  field: 创作过程/广告
+  source_id: ch30-latin-america-south
+  source_span: L362
+  original_quote: 广告也出现在一本成立于1916年的早期插画杂志《科洛莫斯》（Cromos）上。
+  claim_scope: basic_fact
+  accessed_date: null
+- evidence_id: evd-cromos-colombia-002
+  field: 创作过程/封面
+  source_id: ch30-latin-america-south
+  source_span: L362
+  original_quote: 《科洛莫斯》的编辑通常会复制哥伦比亚和欧洲艺术家的作品作为杂志封面，第一个被使用的作品来自科里奥拉诺·雷多（Coriolano Leudo, 1866—1957）。
+  claim_scope: basic_fact
+  accessed_date: null
+- evidence_id: evd-cromos-colombia-003
+  field: 创作过程/雷多
+  source_id: ch30-latin-america-south
+  source_span: L362
+  original_quote: 他是一名杰出的波哥大画家，也是波哥大美术学院第一批教授之一。
+  claim_scope: basic_fact
+  accessed_date: null
+- evidence_id: evd-cromos-colombia-004
+  field: 创作过程/插画
+  source_id: ch30-latin-america-south
+  source_span: L362
+  original_quote: 雷多还是一位插画家，其作品包括被广泛使用的批评酒类消费的政府教科书插图等。
+  claim_scope: basic_fact
+  accessed_date: null
+- evidence_id: evd-cromos-colombia-005
+  field: 创作过程/外来
+  source_id: ch30-latin-america-south
+  source_span: L362
+  original_quote: 1926年，从意大利抵达波哥大的意大利艺术家里纳尔多·斯堪多洛格里克（Rinaldo Scandroglio，生卒不详）也为《科洛莫斯》创作了大量插图，其中不少绘画借鉴了立体派和未来主义的先例。
+  claim_scope: basic_fact
+  accessed_date: null

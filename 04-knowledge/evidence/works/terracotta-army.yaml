@@ -1,0 +1,39 @@
+# 证据表 · terracotta-army
+# 生成：scripts/build_evidence.py（evidence_id / source_id / source_span / original_quote 不要手改）
+# 手填：field =「<字段组>/<项目>」，claim_scope = 五级之一
+# 空 field 或空 claim_scope 视为未登记，check_evidence.py 报 E。
+schema_version: 1
+kind: evidence-table
+ku_id: works/terracotta-army.md
+ku_type: work
+doc_id: ch05-asia-africa-americas
+independence_group: book_ch05-asia-africa-americas
+evidence:
+- evidence_id: evd-terracotta-army-001
+  field: 基本信息/年代
+  source_id: ch05-asia-africa-americas
+  source_span: L19
+  original_quote: 中国第一个皇帝秦始皇于公元前221年统一中国，这时中国已经可以熟练地运用大规模的技术生产陶俑。
+  claim_scope: basic_fact
+  accessed_date: null
+- evidence_id: evd-terracotta-army-002
+  field: 创作者/生产组织
+  source_id: ch05-asia-africa-americas
+  source_span: L19
+  original_quote: 负责生产这些陶俑的是具有高度严密组织的官窑。
+  claim_scope: basic_fact
+  accessed_date: null
+- evidence_id: evd-terracotta-army-003
+  field: 创作过程/模块化
+  source_id: ch05-asia-africa-americas
+  source_span: L19
+  original_quote: 每个陶俑一般由七大部分组成，需要分别塑造然后用湿黏土粘接。
+  claim_scope: basic_fact
+  accessed_date: null
+- evidence_id: evd-terracotta-army-004
+  field: 创作过程/组合方式
+  source_id: ch05-asia-africa-americas
+  source_span: L19
+  original_quote: 生产过程不采用装配线，而是小队工人在监工的管理下使用相同的、数量有限的基本部件进行制作。
+  claim_scope: source_claim
+  accessed_date: null

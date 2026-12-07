@@ -1,0 +1,39 @@
+# 证据表 · estridentistas-urbe-cover
+# 生成：scripts/build_evidence.py（evidence_id / source_id / source_span / original_quote 不要手改）
+# 手填：field =「<字段组>/<项目>」，claim_scope = 五级之一
+# 空 field 或空 claim_scope 视为未登记，check_evidence.py 报 E。
+schema_version: 1
+kind: evidence-table
+ku_id: works/estridentistas-urbe-cover.md
+ku_type: work
+doc_id: ch29-latin-america-caribbean
+independence_group: book_ch29-latin-america-caribbean
+evidence:
+- evidence_id: evd-estridentistas-urbe-cover-001
+  field: 基本信息/设计者
+  source_id: ch29-latin-america-caribbean
+  source_span: L345
+  original_quote: '随后出版的是阿瑟斯的长诗《城市：五章回布尔什维克超级诗歌》（Urbe: superpoemabolchevique en 5 cantos），并由吉恩·查洛（Jean Charlot）设计了木刻版画封面。'
+  claim_scope: basic_fact
+  accessed_date: null
+- evidence_id: evd-estridentistas-urbe-cover-002
+  field: 创作过程/城市
+  source_id: ch29-latin-america-caribbean
+  source_span: L345
+  original_quote: 封面上放置了一个大标题字，并配上模板字体及两座大型公寓楼的图像，以象征书中诗歌的城市主题。
+  claim_scope: basic_fact
+  accessed_date: null
+- evidence_id: evd-estridentistas-urbe-cover-003
+  field: 创作过程/色彩
+  source_id: ch29-latin-america-caribbean
+  source_span: L345
+  original_quote: 中性色背景上所选择的红色和黑色让人不由得联想到俄罗斯构成主义对于颜色的偏爱。
+  claim_scope: basic_fact
+  accessed_date: null
+- evidence_id: evd-estridentistas-urbe-cover-004
+  field: 创作过程/无线电
+  source_id: ch29-latin-america-caribbean
+  source_span: L345
+  original_quote: 封面上有一排醒目的黑色图形，其上分布着标题字母，并在其下面显示出各种复杂的线性图案。
+  claim_scope: basic_fact
+  accessed_date: null

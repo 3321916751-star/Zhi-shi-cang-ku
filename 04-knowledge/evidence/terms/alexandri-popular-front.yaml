@@ -1,0 +1,39 @@
+# 证据表 · alexandri-popular-front
+# 生成：scripts/build_evidence.py（evidence_id / source_id / source_span / original_quote 不要手改）
+# 手填：field =「<字段组>/<项目>」，claim_scope = 五级之一
+# 空 field 或空 claim_scope 视为未登记，check_evidence.py 报 E。
+schema_version: 1
+kind: evidence-table
+ku_id: terms/alexandri-popular-front.md
+ku_type: term
+doc_id: ch30-latin-america-south
+independence_group: book_ch30-latin-america-south
+evidence:
+- evidence_id: evd-alexandri-popular-front-001
+  field: 创作过程/选举
+  source_id: ch30-latin-america-south
+  source_span: L15
+  original_quote: 1932年，智利重返民主选举，曾在20世纪20年代初担任总统的阿图罗·亚历山德里（Arturo Alessandri）重新当选。
+  claim_scope: basic_fact
+  accessed_date: null
+- evidence_id: evd-alexandri-popular-front-002
+  field: 创作过程/政策
+  source_id: ch30-latin-america-south
+  source_span: L15
+  original_quote: 和他前任的伊瓦涅斯一样，亚历山德里期待通过推进工业和政府项目减少失业，但是他同样忽略了工人阶级的社会需求，而且还组织了一个大规模的民间准军事力量来威胁左派。
+  claim_scope: basic_fact
+  accessed_date: null
+- evidence_id: evd-alexandri-popular-front-003
+  field: 创作过程/阵线
+  source_id: ch30-latin-america-south
+  source_span: L15
+  original_quote: 在亚历山德里执政期间，左派政党集合一些温和派形成了人民阵线（Popular Front），它围绕民主、社会福利和工业化的目标，将中产阶级和工人阶级团结在一起。
+  claim_scope: basic_fact
+  accessed_date: null
+- evidence_id: evd-alexandri-popular-front-004
+  field: 创作过程/反法西斯
+  source_id: ch30-latin-america-south
+  source_span: L15
+  original_quote: 同时它强烈反对欧洲的法西斯运动。
+  claim_scope: basic_fact
+  accessed_date: null

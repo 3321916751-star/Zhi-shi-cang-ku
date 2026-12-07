@@ -1,0 +1,39 @@
+# 证据表 · asko-furniture
+# 生成：scripts/build_evidence.py（evidence_id / source_id / source_span / original_quote 不要手改）
+# 手填：field =「<字段组>/<项目>」，claim_scope = 五级之一
+# 空 field 或空 claim_scope 视为未登记，check_evidence.py 报 E。
+schema_version: 1
+kind: evidence-table
+ku_id: institutions/asko-furniture.md
+ku_type: institution
+doc_id: ch26-scandinavia
+independence_group: book_ch26-scandinavia
+evidence:
+- evidence_id: evd-asko-furniture-001
+  field: 基本信息/性质
+  source_id: ch26-scandinavia
+  source_span: L262
+  original_quote: 阿斯克家具有限公司是芬兰第一家大规模生产家具的工厂。
+  claim_scope: basic_fact
+  accessed_date: null
+- evidence_id: evd-asko-furniture-002
+  field: 创作过程/主张
+  source_id: ch26-scandinavia
+  source_span: L262
+  original_quote: 它生产传统的家具组合，然而海金海默和在她之后的尔玛利·塔皮瓦拉（Ilmari Tapiovaara, 1914—1999）都主张引进一套现代功能主义生产线。
+  claim_scope: basic_fact
+  accessed_date: null
+- evidence_id: evd-asko-furniture-003
+  field: 创作过程/人物
+  source_id: ch26-scandinavia
+  source_span: L262
+  original_quote: 从工业艺术中心学校毕业后，塔皮瓦拉工作于阿尔泰克的伦敦办公室，之后又在巴黎的勒·柯布西耶建筑室当学徒。
+  claim_scope: basic_fact
+  accessed_date: null
+- evidence_id: evd-asko-furniture-004
+  field: 创作过程/人物
+  source_id: ch26-scandinavia
+  source_span: L262
+  original_quote: 有了这个背景，他回到芬兰从1937年到1940年担任阿斯克的艺术总监。
+  claim_scope: basic_fact
+  accessed_date: null

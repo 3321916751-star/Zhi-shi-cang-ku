@@ -1,0 +1,25 @@
+# 证据表 · japan-air-expansion-1937
+# 生成：scripts/build_evidence.py（evidence_id / source_id / source_span / original_quote 不要手改）
+# 手填：field =「<字段组>/<项目>」，claim_scope = 五级之一
+# 空 field 或空 claim_scope 视为未登记，check_evidence.py 报 E。
+schema_version: 1
+kind: evidence-table
+ku_id: events/japan-air-expansion-1937.md
+ku_type: event
+doc_id: ch36-asia-japan
+independence_group: book_ch36-asia-japan
+evidence:
+- evidence_id: evd-japan-air-expansion-1937-001
+  field: 创作过程/宣战
+  source_id: ch36-asia-japan
+  source_span: L192
+  original_quote: 自1937年日本向中国宣战，日本便加大了对亚洲的军事扩张。
+  claim_scope: basic_fact
+  accessed_date: null
+- evidence_id: evd-japan-air-expansion-1937-002
+  field: 创作过程/重建
+  source_id: ch36-asia-japan
+  source_span: L192
+  original_quote: 1938年，为亚太共荣圈的发展，日本重建了国际航空公司，不费吹灰之力地发展了其在亚洲的航线。
+  claim_scope: basic_fact
+  accessed_date: null

@@ -1,0 +1,32 @@
+# 证据表 · vladimir-tatlin
+# 生成：scripts/build_evidence.py（evidence_id / source_id / source_span / original_quote 不要手改）
+# 手填：field =「<字段组>/<项目>」，claim_scope = 五级之一
+# 空 field 或空 claim_scope 视为未登记，check_evidence.py 报 E。
+schema_version: 1
+kind: evidence-table
+ku_id: persons/vladimir-tatlin.md
+ku_type: person
+doc_id: ch20-soviet-union
+independence_group: book_ch20-soviet-union
+evidence:
+- evidence_id: evd-vladimir-tatlin-001
+  field: 基本信息/生卒
+  source_id: ch20-soviet-union
+  source_span: L151
+  original_quote: 比“美术、雕塑与建筑的结合体”小组的画家和建筑师设计的作品更有雄心的是艺术部画家——弗拉基米尔·塔特林（Vladimir Tatlin, 1885—1953）创作的《第三国际纪念塔》（Monument to the Third International）。
+  claim_scope: basic_fact
+  accessed_date: null
+- evidence_id: evd-vladimir-tatlin-002
+  field: 创作过程/设计
+  source_id: ch20-soviet-union
+  source_span: L206
+  original_quote: 他和他的学生罗戈任（Rogozhin）设计的一把椅子由弹性弯曲木条组成，这些木条绑在一起支撑着悬臂座椅。
+  claim_scope: basic_fact
+  accessed_date: null
+- evidence_id: evd-vladimir-tatlin-003
+  field: 评价与研究/风格
+  source_id: ch20-soviet-union
+  source_span: L206
+  original_quote: 它柔和弯曲的外形和乳头形的杯口象征着女人的乳房，也表明塔特林对有机元素的重视。
+  claim_scope: basic_fact
+  accessed_date: null

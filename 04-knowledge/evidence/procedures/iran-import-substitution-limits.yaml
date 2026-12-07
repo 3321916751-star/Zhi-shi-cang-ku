@@ -1,0 +1,32 @@
+# 证据表 · iran-import-substitution-limits
+# 生成：scripts/build_evidence.py（evidence_id / source_id / source_span / original_quote 不要手改）
+# 手填：field =「<字段组>/<项目>」，claim_scope = 五级之一
+# 空 field 或空 claim_scope 视为未登记，check_evidence.py 报 E。
+schema_version: 1
+kind: evidence-table
+ku_id: procedures/iran-import-substitution-limits.md
+ku_type: procedure
+doc_id: ch32-middle-east
+independence_group: book_ch32-middle-east
+evidence:
+- evidence_id: evd-iran-import-substitution-limits-001
+  field: 创作过程/替代
+  source_id: ch32-middle-east
+  source_span: L989
+  original_quote: 在礼萨国王并未实现进口代替品的生产，新工厂们设法满足当地大部分的消费需求。
+  claim_scope: basic_fact
+  accessed_date: null
+- evidence_id: evd-iran-import-substitution-limits-002
+  field: 创作过程/工匠
+  source_id: ch32-middle-east
+  source_span: L989
+  original_quote: 工匠仍然使用传统生产技术，少数增加了作坊内的员工或购买生产机器来提高产量。
+  claim_scope: basic_fact
+  accessed_date: null
+- evidence_id: evd-iran-import-substitution-limits-003
+  field: 创作过程/地毯
+  source_id: ch32-middle-east
+  source_span: L989
+  original_quote: 地毯行业是个例外，政府监督地毯的生产，成功管理市场和生产现代化。
+  claim_scope: basic_fact
+  accessed_date: null

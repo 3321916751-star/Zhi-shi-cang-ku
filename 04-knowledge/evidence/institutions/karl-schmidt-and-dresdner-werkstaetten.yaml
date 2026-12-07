@@ -1,0 +1,32 @@
+# 证据表 · karl-schmidt-and-dresdner-werkstaetten
+# 生成：scripts/build_evidence.py（evidence_id / source_id / source_span / original_quote 不要手改）
+# 手填：field =「<字段组>/<项目>」，claim_scope = 五级之一
+# 空 field 或空 claim_scope 视为未登记，check_evidence.py 报 E。
+schema_version: 1
+kind: evidence-table
+ku_id: institutions/karl-schmidt-and-dresdner-werkstaetten.md
+ku_type: institution
+doc_id: ch17-modern-design
+independence_group: book_ch17-modern-design
+evidence:
+- evidence_id: evd-karl-schmidt-and-dresdner-werkstaetten-001
+  field: 题名/中文名
+  source_id: ch17-modern-design
+  source_span: L171
+  original_quote: 卡尔·施密特是德累斯顿工作室（Dresdner Werkstatten）的创立者，工作室聘用了德国的一些优秀家具设计师，拥有最先进的机械技术，主旨是为大众市场生产相对便宜的优质家具和其他家庭产品。
+  claim_scope: basic_fact
+  accessed_date: null
+- evidence_id: evd-karl-schmidt-and-dresdner-werkstaetten-002
+  field: 创作过程/联盟
+  source_id: ch17-modern-design
+  source_span: L171
+  original_quote: 他与卡尔·施密特（Karl Schmidt, 1873—1948年）一起完善了联盟的组织蓝图。
+  claim_scope: basic_fact
+  accessed_date: null
+- evidence_id: evd-karl-schmidt-and-dresdner-werkstaetten-003
+  field: 创作过程/船舶
+  source_id: ch17-modern-design
+  source_span: L175
+  original_quote: 例如，帝国航海公司（Imperial Navy）雇佣卡尔·施密特工作室为其设计船舶内饰，这一举措使该公司拿到了商业航运公司的佣金，例如汉堡－美洲线（Hamburg-Amerika Line）和北德轮船公司（North German Lloyd）。
+  claim_scope: basic_fact
+  accessed_date: null

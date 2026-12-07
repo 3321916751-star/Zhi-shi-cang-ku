@@ -1,0 +1,39 @@
+# 证据表 · johannes-itten
+# 生成：scripts/build_evidence.py（evidence_id / source_id / source_span / original_quote 不要手改）
+# 手填：field =「<字段组>/<项目>」，claim_scope = 五级之一
+# 空 field 或空 claim_scope 视为未登记，check_evidence.py 报 E。
+schema_version: 1
+kind: evidence-table
+ku_id: persons/johannes-itten.md
+ku_type: person
+doc_id: ch21-weimar-germany
+independence_group: book_ch21-weimar-germany
+evidence:
+- evidence_id: evd-johannes-itten-001
+  field: 基本信息/身份
+  source_id: ch21-weimar-germany
+  source_span: L147
+  original_quote: 基础课是包豪斯教程中至关重要的一个环节，它为学生们进入专业工作室打下了基础，瑞士艺术家约翰内斯·伊顿（Johannes Itten, 1888—1967）被格罗皮乌斯聘请来担任这门课程的教学工作，他对于孩子们如何表现艺术能力有着强烈的兴趣。
+  claim_scope: basic_fact
+  accessed_date: null
+- evidence_id: evd-johannes-itten-002
+  field: 创作过程/理念
+  source_id: ch21-weimar-germany
+  source_span: L147
+  original_quote: 伊顿培养每一个学生的创造性，通过培养学生自觉性、强化观察与分析能力的训练塑造出完人。
+  claim_scope: basic_fact
+  accessed_date: null
+- evidence_id: evd-johannes-itten-003
+  field: 创作过程/信仰
+  source_id: ch21-weimar-germany
+  source_span: L173
+  original_quote: 他对拜火教（Mazdaznan）的精神信仰极为崇拜，并将之灌输给新生们，这对整个学校都产生了极为深刻的影响，比如，食堂因此而仅提供素食。
+  claim_scope: basic_fact
+  accessed_date: null
+- evidence_id: evd-johannes-itten-004
+  field: 评价与研究/结局
+  source_id: ch21-weimar-germany
+  source_span: L367
+  original_quote: 1923年，约翰内斯·伊顿离开了包豪斯，1926年，他在柏林开办了自己的学校，这里为有志于艺术、建筑、摄影、广告艺术、时尚设计以及其他设计类型的学生提供基础艺术教育，教师团队包括在包豪斯就曾协助过伊顿讲授基础课程的乔格·穆赫，在这里，他依然是纺织工作室的主管。
+  claim_scope: basic_fact
+  accessed_date: null

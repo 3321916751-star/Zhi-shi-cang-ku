@@ -1,0 +1,32 @@
+# 证据表 · consumer-industries-advertising
+# 生成：scripts/build_evidence.py（evidence_id / source_id / source_span / original_quote 不要手改）
+# 手填：field =「<字段组>/<项目>」，claim_scope = 五级之一
+# 空 field 或空 claim_scope 视为未登记，check_evidence.py 报 E。
+schema_version: 1
+kind: evidence-table
+ku_id: terms/consumer-industries-advertising.md
+ku_type: term
+doc_id: ch36-asia-japan
+independence_group: book_ch36-asia-japan
+evidence:
+- evidence_id: evd-consumer-industries-advertising-001
+  field: 创作过程/典范
+  source_id: ch36-asia-japan
+  source_span: L308
+  original_quote: 20 世纪 20 年代，各种各样的公司成为了广告活动的典范。
+  claim_scope: basic_fact
+  accessed_date: null
+- evidence_id: evd-consumer-industries-advertising-002
+  field: 创作过程/行业
+  source_id: ch36-asia-japan
+  source_span: L308
+  original_quote: 这些公司主要是消费行业，尤其是美容和卫生产品、香烟、糖果和啤酒等消费行业。
+  claim_scope: basic_fact
+  accessed_date: null
+- evidence_id: evd-consumer-industries-advertising-003
+  field: 创作过程/佼佼者
+  source_id: ch36-asia-japan
+  source_span: L308
+  original_quote: 其中，专利药品制造商、俱乐部化妆品公司、森永糖果公司、三宝乐啤酒、樱花啤酒和麒麟啤酒当属消费行业的佼佼者。
+  claim_scope: basic_fact
+  accessed_date: null

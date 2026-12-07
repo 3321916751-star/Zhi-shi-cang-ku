@@ -1,0 +1,32 @@
+# 证据表 · lecturas-clasicas-ninos
+# 生成：scripts/build_evidence.py（evidence_id / source_id / source_span / original_quote 不要手改）
+# 手填：field =「<字段组>/<项目>」，claim_scope = 五级之一
+# 空 field 或空 claim_scope 视为未登记，check_evidence.py 报 E。
+schema_version: 1
+kind: evidence-table
+ku_id: publications/lecturas-clasicas-ninos.md
+ku_type: publication
+doc_id: ch29-latin-america-caribbean
+independence_group: book_ch29-latin-america-caribbean
+evidence:
+- evidence_id: evd-lecturas-clasicas-ninos-001
+  field: 创作过程/水平
+  source_id: ch29-latin-america-caribbean
+  source_span: L377
+  original_quote: 随着《儿童经典读物》（Lecturas clásicas para niños）的出版，公共教育部的书籍设计达到了一个新的水平，这部两卷本的图书出版于1924年和1925年（图29.10）。
+  claim_scope: basic_fact
+  accessed_date: null
+- evidence_id: evd-lecturas-clasicas-ninos-002
+  field: 创作过程/设计
+  source_id: ch29-latin-america-caribbean
+  source_span: L377
+  original_quote: 该书由瓦斯康塞洛斯发起，并由艺术家罗伯托·蒙特内格罗和加布里埃尔·费尔南德斯·莱德斯马（Gabriel Fernández Ledesma, 1900—1983）设计并绘制。
+  claim_scope: basic_fact
+  accessed_date: null
+- evidence_id: evd-lecturas-clasicas-ninos-003
+  field: 创作过程/训练
+  source_id: ch29-latin-america-caribbean
+  source_span: L377
+  original_quote: 两人都曾在国立美术学院（Escuela Nacional de Bellas Artes）学习过绘画。
+  claim_scope: basic_fact
+  accessed_date: null

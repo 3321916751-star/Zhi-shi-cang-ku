@@ -1,0 +1,53 @@
+# 证据表 · cunard-line
+# 生成：scripts/build_evidence.py（evidence_id / source_id / source_span / original_quote 不要手改）
+# 手填：field =「<字段组>/<项目>」，claim_scope = 五级之一
+# 空 field 或空 claim_scope 视为未登记，check_evidence.py 报 E。
+schema_version: 1
+kind: evidence-table
+ku_id: institutions/cunard-line.md
+ku_type: institution
+doc_id: ch17-modern-design
+independence_group: book_ch17-modern-design
+evidence:
+- evidence_id: evd-cunard-line-001
+  field: 题名/中文名
+  source_id: ch17-modern-design
+  source_span: L415
+  original_quote: 1907年，丘纳德公司的两个豪华远洋班轮开始服役，卢西塔尼亚号（Lusitania）和毛里塔尼亚号（Mauritania）。
+  claim_scope: basic_fact
+  accessed_date: null
+- evidence_id: evd-cunard-line-002
+  field: 基本信息/设计
+  source_id: ch17-modern-design
+  source_span: L417
+  original_quote: 丘纳德公司的高级海军建筑师，伦纳德·帕斯凯迪（Leonard Peskett, 1861—1924年），设计了这两艘船，准备在1907年服役。
+  claim_scope: basic_fact
+  accessed_date: null
+- evidence_id: evd-cunard-line-003
+  field: 创作过程/竞争
+  source_id: ch17-modern-design
+  source_span: L417
+  original_quote: 奥运号于1911年首航，是当时世界上最豪华的轮船。
+  claim_scope: basic_fact
+  accessed_date: null
+- evidence_id: evd-cunard-line-004
+  field: 创作过程/分工
+  source_id: ch17-modern-design
+  source_span: L419
+  original_quote: 不同于白星公司最初为所有船的同一等级船舱只采用同一种内部设计，丘纳德公司雇用了不同的设计师为每一个内部船舱进行设计。
+  claim_scope: basic_fact
+  accessed_date: null
+- evidence_id: evd-cunard-line-005
+  field: 创作过程/工艺
+  source_id: ch17-modern-design
+  source_span: L419
+  original_quote: 丘纳德公司从巴勒斯坦运来300名工匠在船舱内做木饰活，这些人在现场辛劳数月，就如同几百年前曾在雄伟的欧洲大教堂里劳作的那些工匠一样。
+  claim_scope: basic_fact
+  accessed_date: null
+- evidence_id: evd-cunard-line-006
+  field: 评价与研究/定位
+  source_id: ch17-modern-design
+  source_span: L419
+  original_quote: 之后，又被丘纳德公司的阿基塔尼亚号所超越，阿基塔尼亚号内部有帕拉弟奥建筑风格式的休息室，路易十六风格的餐厅，伊丽莎白时代的烧烤房，还有源自埃及设计灵感的游泳池。
+  claim_scope: basic_fact
+  accessed_date: null

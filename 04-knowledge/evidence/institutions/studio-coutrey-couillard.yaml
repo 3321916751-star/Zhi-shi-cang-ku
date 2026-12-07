@@ -1,0 +1,53 @@
+# 证据表 · studio-coutrey-couillard
+# 生成：scripts/build_evidence.py（evidence_id / source_id / source_span / original_quote 不要手改）
+# 手填：field =「<字段组>/<项目>」，claim_scope = 五级之一
+# 空 field 或空 claim_scope 视为未登记，check_evidence.py 报 E。
+schema_version: 1
+kind: evidence-table
+ku_id: institutions/studio-coutrey-couillard.md
+ku_type: institution
+doc_id: ch31-commonwealth
+independence_group: book_ch31-commonwealth
+evidence:
+- evidence_id: evd-studio-coutrey-couillard-001
+  field: 创作过程/工作室
+  source_id: ch31-commonwealth
+  source_span: L247
+  original_quote: 库勒德在蒙特利尔有着自己的设计工作室——库特里工作室（Studio Coutrey），在那里他不仅为CPR创作海报，还为蒙特利尔市和魁北克省创作。
+  claim_scope: basic_fact
+  accessed_date: null
+- evidence_id: evd-studio-coutrey-couillard-002
+  field: 创作过程/概念
+  source_id: ch31-commonwealth
+  source_span: L247
+  original_quote: 与艾瓦特不同，库勒德偶尔创作一些不带概念插图的海报，就像卡桑德尔在他的许多设计中所展现的那样。
+  claim_scope: basic_fact
+  accessed_date: null
+- evidence_id: evd-studio-coutrey-couillard-003
+  field: 创作过程/来源
+  source_id: ch31-commonwealth
+  source_span: L247
+  original_quote: 这或许是由于他曾在魁北克同乡劳昂·博宁（Raoul Bonin）设计的海报中接触到了这种手法。
+  claim_scope: basic_fact
+  accessed_date: null
+- evidence_id: evd-studio-coutrey-couillard-004
+  field: 创作过程/海报
+  source_id: ch31-commonwealth
+  source_span: L247
+  original_quote: 库勒德的海报《看见下一个欧洲》（See Europe Next）描绘的是一个弯曲的红色箭头正指向一幅绘制在救生圈里的西欧版图。
+  claim_scope: basic_fact
+  accessed_date: null
+- evidence_id: evd-studio-coutrey-couillard-005
+  field: 创作过程/获奖
+  source_id: ch31-commonwealth
+  source_span: L247
+  original_quote: 在1939年CPR出版前，该海报赢得了海报比赛大奖。
+  claim_scope: basic_fact
+  accessed_date: null
+- evidence_id: evd-studio-coutrey-couillard-006
+  field: 创作过程/设计师
+  source_id: ch31-commonwealth
+  source_span: L247
+  original_quote: 在20世纪30年代为CPR创作现代海报的设计师还包括詹姆斯·克罗卡特（James Crockart）、澳大利亚裔美国人约翰维克里（John Vickery, 1906—1983）和上文提及的富于创造力的汤姆·普维斯。
+  claim_scope: basic_fact
+  accessed_date: null

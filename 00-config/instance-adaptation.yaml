@@ -1,0 +1,394 @@
+# 具体知识元（实例层）适配决策
+# ---------------------------------------------------------------
+# 这一步回答的问题：**一张具体的卡，怎样才算成立？**
+# 类型层（第一步）管"有哪些类型、每类有哪些字段"；
+# 实例层（本文件）管"一张卡怎么写、来源怎么记、状态怎么算、关系怎么连、什么算编造"。
+#
+# 本文件是唯一手写处，02-instance/ 下全部为生成物。
+# 每条决策必须给出依据；凭感觉的判断一律标 proposed / open_question，不装成定论。
+
+schema_version: 1
+kind: instance-adaptation
+scope: 单张知识元卡（无来源的事实不建卡）
+
+# ===============================================================
+# D1 血统选择：同一批真实卡片里存在两套互不兼容的实例契约
+# ===============================================================
+lineage:
+  decision: pnp
+  accepted: pnp
+  rejected: info-ku
+  reason: >-
+    D:/知识库 的 18 篇 PNP 卡用 9 个顶层键；INFO-KU 那 8 份示范卡用 20 个以上
+    （tags、primary_domain、primary_theme、topic_memberships、hierarchy_scope_note…）。
+    后者与 H1「任何类型不得新增元数据字段」直接冲突；且把 Topic/Theme/Domain
+    写进卡内，会让主题结构随单卡漂移，与"结构由语义涌现、不预设"相悖。
+  cost: >-
+    放弃 v2 的 tags / domain 检索便利。若第三步确需主题归属，
+    写入卡外的结构文件并只留 slug 引用，不在卡内新增键。
+  evidence:
+    - "18 篇 PNP 卡顶层键实测：title/name_en/type/evidence_status/sources/created/updated/process_ref/relations"
+    - "8 份 INFO-KU 卡顶层键实测：含 tags/topic_memberships/primary_theme 等 12 个 PNP 没有的键"
+  open_question: Q5
+
+# 顶层键白名单。多一个即 ERROR，少一个视必填表（来自类型层注册表）
+# 注意：sub_type 与 tags 是类型层明确保留的**领域扩展口子**，必须放行。
+# 真正的违规不是"用了 tags"，而是把主题/维度结构写进卡内（topic_memberships 等），
+# 那会让知识发现层的结构随单卡漂移。两者不能混为一谈。
+top_level_keys:
+  required_any: [title, name_en, type, evidence_status, sources, created, updated]
+  optional: [process_ref, relations, sub_type, tags]
+  forbidden_examples: [topic_memberships, primary_theme, primary_domain, hierarchy_scope_note, role_in_theme, name_zh, language_original, translation_status]
+
+# ===============================================================
+# D2 正文骨架：两节不可省，字段用三列表格
+# ===============================================================
+skeleton:
+  required_sections: ["## 内容", "## 关系与证据"]
+  description_heading: 描述
+  field_table:
+    required_columns: [项目, 内容, 依据]
+    basis_required: true          # 「依据」列不得为空；空 = 该字段无据，应写"资料未载"
+    note: 依据列写 S 编号；无编号说明该行没有来源支撑，属编造嫌疑
+  relation_table:
+    required_columns: [方向与关系, 关联知识元, 语境与证据]
+  language:
+    description_must_have_zh_and_en: true
+    reason: 设计史文献多语种，中英并置便于交叉核对；缺英文不阻塞建卡，只提示
+
+# ===============================================================
+# D3 关系真源：正文关系表 vs frontmatter 镜像
+# ===============================================================
+relation_source:
+  primary: 正文「关系记录」表
+  mirror: frontmatter.relations
+  rule: 镜像只能是表的子集（允许只为部分关系建机器索引），不得出现表中没有的端点
+  reason: >-
+    18 篇里 13 篇有关系表，仅 8 篇有 frontmatter.relations，且数量互不相等
+    （02 号卡 11 条 vs 67 条，11 号卡 26 条 vs 387 条）。两处都当权威必然冲突，
+    只能裁一个：正文表在阅读时可见、带语境，选它。
+  enforcement: check_instance.py REL.FM_NOT_IN_TABLE
+
+# ===============================================================
+# D4 类型路由：archive / publication 的边界
+# ===============================================================
+type_routing:
+  detectors:
+    - id: R1
+      from: archive
+      to: publication
+      action: propose            # 只提候选，交人工裁决，绝不自动改
+      min_signals: 2
+      signals:
+        - id: isbn
+          pattern: "97[89][-\\s]?[0-9][-\\s0-9]{8,}[0-9Xx]"
+        - id: publisher_word
+          pattern: "(出版社|Press|Verlag|Éditions|Editions|University Press|Publishing)"
+        - id: edition_word
+          pattern: "(\\bed\\.|edition|reprinted|版\\b|第[一二三四五六七八九十0-9]+版)"
+        - id: periodical
+          pattern: "(\\bvol\\.|\\bno\\.|\\bpp\\.\\(?\\s*(19|20)\\d{2}|ISSN)"
+        - id: isbn_field
+          field: isbn
+      note: >-
+        原 PNP 体系把书、图录、期刊放在 archive 下；本系统第一步已引入 publication。
+        出版物若仍记 archive，会让 publication 类型永远空置，并把"已刊出版物"与
+        "未刊档案"混为一类——这两类在证据独立性上完全不同。
+  boundary_rule: >-
+    已刊行、有出版者与版次的出版物流通物 → publication；
+    未刊书信、账册、合同原件、登记簿、机构文书 → archive；
+    已刊史料汇编（书信集、文献集）→ 倾向 publication，但因含原始文本，
+    需在 publication 卡内用 contents 说明所含档案，不得因刊行而抹去档案属性。
+
+# ===============================================================
+# D5 来源对象 schema 与独立性
+# ===============================================================
+source_object:
+  required: [citation, location, sentence_summary]
+  recommended: [evidence_ref]
+  evidence_ref_keys: [doc_id, source_file, source_span]
+  quote_requirement:
+    at_least_one_per_card: true
+    min_chars: 15
+    reason: 全卡一条原文都没有，等于没取过原文，只能是 unverified
+  independence:
+    key: 归一化 citation（去标点空白、截前 120 字符）
+    rule: 同一 citation 多次登记只算一个独立组；同一来源的不同页码不算第二来源
+    observed_trap: >-
+      01 号卡 8 条来源、7 段引文，归一后只有 2 个独立来源（Haskell 1980、Hope 2002），
+      其余是同一本书的不同章节与页码。
+  domain_classes:
+    authority:            # 机构权威记录/国家或大学目录，可支撑外部核验
+      - "*.gov"
+      - "*.gov.*"
+      - "*.edu"
+      - "*.ac.*"
+      - "worldcat.org"
+      - "viaf.org"
+      - "getty.edu"
+      - "si.edu"
+      - "metmuseum.org"
+      - "britishmuseum.org"
+      - "catalogo.fondazionezeri.unibo.it"
+    repository:           # 扫描件/仓储，不等于权威著录
+      - "archive.org"
+      - "gallica.bnf.fr"
+      - "books.google.com"
+    open_reference:       # 可改动、不可作终局依据
+      - "wikipedia.org"
+      - "*.wikipedia.org"
+      - "*.fandom.com"
+  authority_note: 权威域只说明"该记录由机构维护"，不等于该条陈述已被核验。
+
+# ===============================================================
+# D6 状态只看结构上限，不替人下结论
+# ===============================================================
+status_ceiling:
+  rule:
+    no_source: unverified
+    no_quote_anywhere: unverified
+    one_group: source_backed
+    two_plus_groups: partially_verified
+    two_plus_groups_with_authority: externally_verified
+  enforcement:
+    declared_above_ceiling: ERROR        # 过度声明
+    declared_below_ceiling: INFO         # 原契约"逐条陈述取最低值"，低声明合法
+  reason: >-
+    状态必须由脚本算，不能手填。但脚本只能算"结构上最多能到哪一级"，
+    不能替人判断每条陈述是否真的被两份独立来源支持。
+    因此这里只做超声明拦截，不自动升级。
+
+# ===============================================================
+# D7 关系谓词登记表
+# ===============================================================
+relation_predicates:
+  source_of_baseline: 18 篇真实卡实测（41 个不同谓词）
+  canonical_rules:
+    - 有方向的谓词必须成对登记 inverse；同一对不得两个方向都当正向用
+    - 同义谓词只留一个主名，其余记 alias，出现 alias 时报 WARN 并给替换建议
+  aliases:
+    influenced: influenced_by
+    authored_by: created_by
+    author_of: creator_of
+    cited_by: cites
+  # 观测到、且在本领域继续使用的谓词
+  observed:
+    - {name: created_by, zh: 由…创作, inverse: creator_of, domain: [work, publication], range: [person, institution]}
+    - {name: creator_of, zh: 创作了, inverse: created_by, domain: [person, institution], range: [work, publication]}
+    - {name: commissioned_by, zh: 受…委托, inverse: commissioner_of, domain: [work], range: [person, institution]}
+    - {name: commissioner_of, zh: 委托了, inverse: commissioned_by, domain: [person, institution], range: [work], status: proposed_inverse}
+    - {name: located_at, zh: 位于, inverse: location_of, domain: [work, institution, place], range: [place]}
+    - {name: location_of, zh: 所在地包含, inverse: located_at, domain: [place], range: [work, institution, place]}
+    - {name: contains, zh: 包含, inverse: contained_in, domain: [family, archive, institution, place], range: [person, work, archive, place]}
+    - {name: supported_by, zh: 受…支持, inverse: supports, domain: [person, institution, work, publication], range: [person, institution]}
+    - {name: contributed_by, zh: 有…参与, inverse: contributed_to, domain: [work, publication, event], range: [person, institution]}
+    - {name: has_participant, zh: 参与者, inverse: participated_in, domain: [event], range: [person, institution]}
+    - {name: participated_in, zh: 参与了, inverse: has_participant, domain: [person, institution], range: [event]}
+    - {name: has_subject, zh: 题材为, inverse: subject_of, domain: [work], range: [person, term, event, place]}
+    - {name: subject_of, zh: 是…的题材, inverse: has_subject, domain: [person, term, event, place], range: [work]}
+    - {name: cites, zh: 引用, inverse: cited_by_alias, domain: [publication, archive, work], range: [publication, archive]}
+    - {name: published_by, zh: 由…出版, inverse: publisher_of, domain: [publication, archive], range: [institution]}
+    - {name: compiled_by, zh: 由…编纂, inverse: compiler_of, domain: [publication, archive], range: [person, institution]}
+    - {name: friend_of, zh: 与…为友, inverse: friend_of, symmetric: true, domain: [person], range: [person]}
+    - {name: spouse_of, zh: 配偶, inverse: spouse_of, symmetric: true, domain: [person], range: [person]}
+    - {name: trained_by, zh: 受…训练, inverse: trained, domain: [person], range: [person, institution]}
+    - {name: advised_by, zh: 受…指导, inverse: advised, domain: [person], range: [person]}
+    - {name: introduced_by, zh: 由…引见, inverse: introduced, domain: [person], range: [person]}
+    - {name: educated_at, zh: 就读于, inverse: educated, domain: [person], range: [institution]}
+    - {name: employed_by, zh: 受雇于, inverse: employed, domain: [person], range: [institution]}
+    - {name: member_of, zh: 成员, inverse: has_member, domain: [person], range: [institution, family]}
+    - {name: patronized_by, zh: 受…赞助, inverse: patron_of, domain: [person, work], range: [person, institution]}
+    - {name: acquired_by, zh: 由…获得, inverse: acquired, domain: [work, archive], range: [person, institution]}
+    - {name: owned_by, zh: 由…所有, inverse: owns, domain: [work, archive], range: [person, institution]}
+    - {name: held_by, zh: 由…藏, inverse: holder_of, domain: [work, archive], range: [institution]}
+    - {name: holder_of, zh: 藏有, inverse: held_by, domain: [institution], range: [work, archive]}
+    - {name: influenced_by, zh: 受…影响, inverse: influences, domain: [person, work], range: [person, work]}
+    - {name: supplied_by, zh: 由…供给, inverse: supplied, domain: [work], range: [person, institution]}
+    - {name: installed_at, zh: 安置于, inverse: installation_of, domain: [work], range: [place]}
+    - {name: site_of_manifestation, zh: 体现于, inverse: manifested_in, domain: [place], range: [work, procedure]}
+    - {name: scene_of, zh: 发生于, inverse: occurred_at, domain: [place], range: [event]}
+    - {name: disputed_with, zh: 与…争议, inverse: disputed_with, symmetric: true, domain: [institution, person], range: [institution, person]}
+    - {name: privilege_granted_by, zh: 由…授予特权, inverse: granted_privilege_to, domain: [institution, person], range: [institution]}
+    - {name: uses_procedure, zh: 采用程序, inverse: used_by, domain: [work, event, institution], range: [procedure]}
+    - {name: derived_from, zh: 源自, inverse: source_of_derivation, domain: [work, publication], range: [work, publication]}
+  # 设计史特有、原体系没有的谓词。全部标 proposed，等第三步章节校验后再定
+  proposed:
+    - {name: designed_by, zh: 由…设计, inverse: designer_of, reason: 设计史以"设计者—设计物"为主轴，与美术史的 created_by 不可混同}
+    - {name: manufactured_by, zh: 由…制造, inverse: manufacturer_of, reason: 工业化生产把设计者与制造者分开，委托/创作谓词盖不住}
+    - {name: distributed_by, zh: 由…经销, inverse: distributor_of, reason: 样本册、目录、零售渠道是设计流通的关键环节}
+    - {name: published_in, zh: 刊载于, inverse: publishes, reason: 设计刊物、年鉴、厂商样本册的发表关系区别于出版关系}
+    - {name: exhibited_at, zh: 展出于, inverse: exhibited, reason: 博览会与展览是设计史断代与接受史的主要证据}
+    - {name: documented_in, zh: 见于, inverse: documents, reason: 设计物常缺失原件，靠图录、照片、档案记载留痕}
+    - {name: based_on, zh: 取材于, inverse: source_of, reason: 纹样、型制、样式的沿用与改写}
+    - {name: part_of, zh: 属于, inverse: has_part, reason: 成套家具、系列产品、建筑构件的整体与部件}
+    - {name: style_of, zh: 风格归属, inverse: styled_by, reason: 风格/流派若作为 term 建卡，需要可核的关系而非形容词}
+    - {name: restored_by, zh: 由…修复, inverse: restored, reason: 修复改变实物状态，直接影响"存世形态"的断言}
+  # 第一章实测暴露的缺口。不是凭空补：每一条都因建卡时无谓词可用才加，
+  # 全部 proposed，等第二、三章复核；复核不通过的删掉并把卡片关系降级为 pending。
+  proposed_from_chapter1:
+    - {name: discovered_by, zh: 由…发现, inverse: discoverer_of, reason: "奥杜韦工具由利基 1930 年代在奥杜韦峡谷发现——考古发现事件不等于创作"}
+    - {name: discoverer_of, zh: 发现了, inverse: discovered_by, reason: 上条反向}
+    - {name: named_after, zh: 得名于, inverse: namesake_of, reason: "奥杜韦文化得名于奥杜韦峡谷、阿舍利得名于圣阿舍利——命名关系常被误写成 located_at"}
+    - {name: namesake_of, zh: 是…的命名来源, inverse: named_after, reason: 上条反向}
+    - {name: precedes, zh: 早于, inverse: follows, reason: "Mode 1→2→3→4→5 是技术序列而非派生关系，用 derived_from 会把编年说成因果"}
+    - {name: follows, zh: 晚于, inverse: precedes, reason: 上条反向}
+    - {name: instance_of, zh: 属于（类）, inverse: has_instance, reason: "候姆皋弓之于复合工具：具体器物属于一个类型，不是整体与部件"}
+    - {name: has_instance, zh: 实例, inverse: instance_of, reason: 上条反向}
+    - {name: formulated_by, zh: 由…提出, inverse: formulates, reason: "三时代体系由托姆森系统总结——分类体系不是被创作的，用 created_by 会误导"}
+    - {name: formulates, zh: 提出了, inverse: formulated_by, reason: 上条反向}
+  # 第四步边界审计新增。只有一条，理由记在 boundary-rules.yaml 的 revisions 里。
+  proposed_from_audit:
+    - {name: evolved_from, zh: 由…演变而来, inverse: evolves_into, reason: "L75「Mode 3 由阿舍利石器演变而来」——derived_from 只覆盖作品衍生，技术谱系套它会与器物衍生混成一个谓词"}
+    - {name: evolves_into, zh: 演变为, inverse: evolved_from, reason: 上条反向}
+  # 建第 14 张卡（阿舍利工业）时补。不是设计出来的谓词，是原有 93 个里没有一个能用：
+  # 手斧属于阿舍利工业，instance_of 的 range 是 work/term（讲「类—实例」），
+  # part_of 要求两端同层（work 属 work），follows 只能表达先后。三条都表达不了「归属某工业」。
+  proposed_from_industry_card:
+    - {name: belongs_to, zh: 属于（工业／传统）, inverse: includes, reason: "手斧是阿舍利工业组合中的一类器型；原计划用 instance_of，但它的域是类—实例，工业不是类，用它会把手斧说成阿舍利的一个实例"}
+    - {name: includes, zh: 含（器物）, inverse: belongs_to, reason: 上条反向}
+  # 补岩画批（2026-12-03）时加。五处遗址与「岩画」类别之间，36 个谓词一个也写不出：
+  # instance_of 的域是 work/archive（写成「遗址是岩画的实例」，主体说反了），
+  # has_instance 的值域同样是 work/archive，part_of 要求同层且是构成，exhibited 是展出。
+  # 定义域/值域不在此重复，由 boundary-rules.yaml 的 predicate_bounds 合并进来。
+  proposed_from_rockart:
+    - {name: bears, zh: 出有（某类作品）, inverse: attested_at, reason: "遗址出有某类作品的实例。不写成 instance_of，是因为实例是图像、不是遗址；对象只填类别术语，单件建卡后应改用 has_instance"}
+    - {name: attested_at, zh: 见于, inverse: bears, reason: 上条反向}
+
+# ===============================================================
+# D8 校验码表：门禁的每一个判断都必须在此登记
+# ===============================================================
+checks:
+  META.NO_FRONTMATTER: {level: E, meaning: 没有可解析的 YAML frontmatter}
+  META.UNKNOWN_KEY: {level: E, meaning: 顶层键不在白名单（违反 H1）}
+  META.REQUIRED: {level: E, meaning: 缺类型层规定的必填顶层键}
+  META.TYPE: {level: E, meaning: type 不在注册表枚举内}
+  META.STATUS_VALUE: {level: E, meaning: evidence_status 不在受控值内}
+  META.STATUS_OVERCLAIM: {level: E, meaning: 声明状态高于结构上限}
+  META.STATUS_UNDERCLAIM: {level: I, meaning: 声明低于结构上限，可能可升级}
+  META.SUBTYPE_UNKNOWN: {level: W, meaning: sub_type 不在该类型登记的子类词表内}
+  META.TAGS_SHAPE: {level: W, meaning: tags 不是字符串列表／元素过长／重复}
+  STRUCT.NO_CONTENT: {level: E, meaning: 缺「## 内容」一节}
+  STRUCT.NO_EVIDENCE: {level: E, meaning: 缺「## 关系与证据」一节}
+  STRUCT.NO_DESCRIPTION: {level: W, meaning: 内容节下没有「描述」子节}
+  LANG.NO_EN: {level: W, meaning: 描述缺英文段}
+  SRC.NONE: {level: E, meaning: sources 为空——无来源不建卡}
+  SRC.NO_CITATION: {level: E, meaning: 来源缺 citation}
+  SRC.NO_LOCATION: {level: E, meaning: 来源缺 location（页码/行号/档号）}
+  SRC.NO_SUMMARY: {level: E, meaning: 来源缺 sentence_summary，无法说明它支撑了什么}
+  SRC.QUOTE_EMPTY: {level: E, meaning: original_quotes 存在但 text 为空或过短}
+  SRC.MIMIC: {level: E, meaning: 引文与句意摘要几乎相同，属摘要冒充引文（H3）}
+  SRC.NO_QUOTE_ANY: {level: E, meaning: 全卡没有任何原文引文}
+  SRC.DUP_CITATION: {level: W, meaning: 同一条 citation 重复登记，可能虚增来源数}
+  SRC.NO_EVIDENCE_REF: {level: I, meaning: 有引文但缺 evidence_ref，无法回查文件与行号}
+  EVID.DANGLING_S: {level: E, meaning: 正文引用了 S5 但只有 3 条来源}
+  EVID.BASIS_EMPTY: {level: W, meaning: 字段表某行「依据」为空}
+  FIELD.NO_BASIS_COL: {level: W, meaning: 字段表缺「依据」列}
+  FIELD.GROUP_UNKNOWN: {level: I, meaning: 字段组标题多数不落在类型层分组内——契约分组是骨架，实际卡按内容组织，只作提示}
+  FIELD.GROUP_MISSING: {level: I, meaning: 类型层登记的分组未在本卡出现}
+  REL.PRED_UNKNOWN: {level: W, meaning: 关系谓词未登记}
+  REL.PRED_ALIAS: {level: W, meaning: 使用了别名谓词，应改主名}
+  REL.PRED_PROPOSED: {level: I, meaning: 使用了待第三步确认的拟增谓词}
+  REL.TARGET_MISSING: {level: W, meaning: 关系端点没有对应卡片（进入待建卡队列）}
+  REL.NO_EVIDENCE: {level: W, meaning: 关系行没有证据列内容}
+  REL.FM_NOT_IN_TABLE: {level: W, meaning: frontmatter 镜像出现表里没有的端点}
+  REL.NONE: {level: I, meaning: 全卡没有任何关系}
+  PROC.NOISE: {level: W, meaning: 正文残留工作流水账用语}
+  PROC.REF_MISSING: {level: I, meaning: 缺 process_ref，无法回溯到工作记录}
+  PATH.FOREIGN_ABS: {level: E, meaning: 出现他人机器的绝对路径（H4）}
+  LINEAGE.OTHER: {level: E, meaning: 血统不符（INFO-KU v2 卡），本契约不接收}
+  # ---- 类型边界（第四步新增，规则见 00-config/boundary-rules.yaml）----
+  BND.DIR_MISMATCH: {level: E, meaning: 卡片所在目录与该类型登记目录不符}
+  BND.SUBTYPE_FOREIGN: {level: E, meaning: 子类属于另一类型，通常意味卡片放错了类型}
+  BND.REL_DOMAIN: {level: E, meaning: 关系主体类型不在谓词定义域内}
+  BND.REL_RANGE: {level: E, meaning: 关系目标类型不在谓词值域内}
+  BND.REL_LEVEL: {level: E, meaning: 构成类关系跨了层（如 part_of）}
+  BND.REL_LEVEL_WARN: {level: W, meaning: 编年关系跨了层，可能是借代，须说明给哪一端断代}
+  BND.REL_RANGE_UNKNOWN: {level: I, meaning: 目标无卡且推不出类型，值域未校验}
+  BND.GROUP_FOREIGN: {level: W, meaning: 使用了另一类型专属的分组}
+  BND.TITLE_SIGNAL: {level: W, meaning: 名称词形按判据更像另一类型}
+  BND.KIND_ITEM_MIX: {level: W, meaning: 器型与单件混在同一张 work 卡}
+  BND.KIND_ONLY: {level: I, meaning: work 卡实为器型，实例须另建卡}
+  BND.INDUSTRY_QUESTION: {level: I, meaning: procedure 名称含文化/工业，须按定义句确认}
+  BND.INVERSE_MISSING: {level: I, meaning: 关系有反向谓词但对方未回指}
+  BND.PRED_UNBOUNDED: {level: I, meaning: 谓词没有定义域/值域，越界无法判定}
+
+# ===============================================================
+# 待第三步章节回答
+# ===============================================================
+open_questions:
+  - id: Q5
+    question: 主题归属（Topic/Theme/Domain）放卡内还是卡外？
+    current: 卡外结构文件，卡内不新增键
+    need: 章节建卡后看是否需要按主题反查；若需要，做卡外索引而不是改卡
+    status: decided
+    decision: "卡外。卡内不新增主题键，主题在 ⑧ 结构层涌现后写 structure/。"
+    basis: "主题是结构层的涌现物；写进卡等于把「涌现」写死，违反手册 P7（知识发现靠语义推理，不预设）。"
+    decided_at: 2026-12-02
+    decided_by: run-2026-12-02
+  - id: Q6
+    question: 设计史的"风格/流派"建 term 卡还是只作标签？
+    current: 倾向 term 卡 + style_of 谓词，理由是可核证据
+    status: decided
+    decision: "建 term 卡 + style_of 谓词；不降为标签。"
+    basis: "标签不能被引用、不能被证伪、不能挂证据；term 卡可以。与 Q1 同答（类型不新增，仍用 term）。"
+    decided_at: 2026-12-02
+    decided_by: run-2026-12-02
+  - id: Q7
+    question: 实物缺失时（仅存照片/图录）work 卡的 current_location 怎么填？
+    current: 填"未查清／原件不存"，并用 documented_in 连到图录；不得留空
+    status: decided
+    decision: "填「本章未记收藏机构与编号」，不填「未查清」，不留空；图片版权与图录信息另记附注，不进 location。"
+    basis: "绳文陶罐卡实证：原写「图1.05 版权署 The British Museum」把图片版权当成藏品归属，已改。版权行只说照片由谁提供，不证明藏品藏于该馆。"
+    decided_at: 2026-12-02
+    decided_by: run-2026-12-02
+  - id: Q8
+    question: 建筑与室内是否仍归 place 的 building 子类？
+    current: 继承第一步，不新增类型
+    status: merged
+    decision: "继承 place.building 子类，不新增类型；建筑作设计对象时按 Q2 建 work 卡。"
+    merged_into: Q2
+    basis: "见 Q2。"
+    decided_at: 2026-12-02
+    decided_by: run-2026-12-02
+  - id: Q23
+    question: 只有图版题注、没有正文叙述的对象（如印度河流域印模、黏土牛车模型、奥贝德碗），要不要建 work 卡？
+    current: >-
+      第二章有七个这样的对象：题注给名称、出土地、年代与版权，正文一句不复述其形制与工艺。
+      按「一句一卡是空壳」的口径全部缓建，但它们确实是具体的、可指认的器物。
+    status: parked
+    decision: >-
+      暂不建。work 卡的「形制与装饰」「工艺与做法」两组在这种材料下只能写「本章未载」，
+      建出来的卡是三行题注加五行空缺；而它们作为某张卡的图版实例已经记在
+      「来源实例」组里，检索时不会丢。
+    trigger: >-
+      出现任一情形即重议：① 第二份来源对同一件器物给出形制或工艺描述；② 某张卡的关系需要
+      以这些器物为端点（例如「印模 attested_at 摩亨佐达罗」之外还需要器物件级关系）；
+      ③ 图录类来源进入本库。
+    basis: >-
+      Q10（图像层不建卡）与本章 decisions.yaml 同类判断对齐：题注的证明力只够支撑
+      「存在此物、出土地、年代」，不够支撑一件器物的知识条目。代价是器物层在印度河流域、
+      中美洲、爱琴海三处都只有地点与类别，没有单件。
+    decided_at: 2026-12-03
+    decided_by: run-2026-12-03
+
+  - id: Q24
+    question: term→term 要不要增设「对照／并称」类谓词？（甲骨文↔金文、楔形文字↔埃及象形文字、汉字↔甲骨文）
+    current: >-
+      第二章有六组原文直陈的对照关系写不进关系层：谓词表里 term 之间只有 follows／precedes／
+      evolved_from／belongs_to 可用，全部断言先后或源流。原文写的是「用以区分金文」
+      「并没有采用楔形文字发展成的抽象音标符号」「与甲骨文相关的一种文字是古文」——
+      是并称与对照，不是演变。
+    status: parked
+    decision: >-
+      暂不增设。六组关系全部写进卡片正文对照，图上一层关系不建。
+      evolved_from 能把这些边连起来，但会把「对照」说成「源流」，正是 H6 要防的借代。
+    trigger: >-
+      出现任一情形即重议：① 关系层要做跨章的文字谱系或样式对照查询；② 同章出现 ≥3 组
+      带年代先后的 term→term 对照（此时 follows 可用，不必新增）；③ 材料里有明确用词
+      （「演变」「源于」「借用」「并称」）需要区分。
+    basis: >-
+      谓词只在「确实无词可用」时加（AGENTS.md 六）。本章的六组对照，用现成谓词都能勉强连上，
+      只是语义会偏；而偏的代价在图上不可见、在查询时会误导。宁可让 20 张卡没有出边，
+      也不新增一个只为本章服务的谓词。
+    decided_at: 2026-12-03
+    decided_by: run-2026-12-03

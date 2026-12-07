@@ -1,0 +1,18 @@
+# 证据表 · lusitania
+# 生成：scripts/build_evidence.py（evidence_id / source_id / source_span / original_quote 不要手改）
+# 手填：field =「<字段组>/<项目>」，claim_scope = 五级之一
+# 空 field 或空 claim_scope 视为未登记，check_evidence.py 报 E。
+schema_version: 1
+kind: evidence-table
+ku_id: works/lusitania.md
+ku_type: work
+doc_id: ch19-first-world-war
+independence_group: book_ch19-first-world-war
+evidence:
+- evidence_id: evd-lusitania-001
+  field: 创作过程/事件
+  source_id: ch19-first-world-war
+  source_span: L25
+  original_quote: 另外，在1915年，德国军队又击沉了英国游轮卢西塔尼亚号（Lusitania），船上有近2,000名乘客和工作人员。
+  claim_scope: basic_fact
+  accessed_date: null

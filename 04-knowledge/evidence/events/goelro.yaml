@@ -1,0 +1,25 @@
+# 证据表 · goelro
+# 生成：scripts/build_evidence.py（evidence_id / source_id / source_span / original_quote 不要手改）
+# 手填：field =「<字段组>/<项目>」，claim_scope = 五级之一
+# 空 field 或空 claim_scope 视为未登记，check_evidence.py 报 E。
+schema_version: 1
+kind: evidence-table
+ku_id: events/goelro.md
+ku_type: event
+doc_id: ch20-soviet-union
+independence_group: book_ch20-soviet-union
+evidence:
+- evidence_id: evd-goelro-001
+  field: 基本信息/性质
+  source_id: ch20-soviet-union
+  source_span: L169
+  original_quote: 领导层预想到需要有一个总体规划来引导经济，随后为了实行普遍电气化，第一个经济计划——电气化俄国（GOELRO）诞生了。
+  claim_scope: basic_fact
+  accessed_date: null
+- evidence_id: evd-goelro-002
+  field: 创作过程/成效
+  source_id: ch20-soviet-union
+  source_span: L169
+  original_quote: 但是直到1928年第一个五年计划启动时，该计划才妥善地协调了国内上千个工厂和其他企业的用电问题。
+  claim_scope: basic_fact
+  accessed_date: null

@@ -1,0 +1,32 @@
+# 证据表 · about-two-squares
+# 生成：scripts/build_evidence.py（evidence_id / source_id / source_span / original_quote 不要手改）
+# 手填：field =「<字段组>/<项目>」，claim_scope = 五级之一
+# 空 field 或空 claim_scope 视为未登记，check_evidence.py 报 E。
+schema_version: 1
+kind: evidence-table
+ku_id: publications/about-two-squares.md
+ku_type: publication
+doc_id: ch20-soviet-union
+independence_group: book_ch20-soviet-union
+evidence:
+- evidence_id: evd-about-two-squares-001
+  field: 基本信息/作者/设计
+  source_id: ch20-soviet-union
+  source_span: L120
+  original_quote: 利西茨基也设计了一本儿童读物《两个正方形的故事》（About Two Squares），画中的红黑色正方形源自马列维奇的作画形式（彩图02）。
+  claim_scope: basic_fact
+  accessed_date: null
+- evidence_id: evd-about-two-squares-002
+  field: 基本信息/出版
+  source_id: ch20-soviet-union
+  source_span: L120
+  original_quote: 他于1920年在维特伯斯克创作了这本书，但是直到1922年苏联戈斯达特出版社（Gosizdat）才在柏林出版此书。
+  claim_scope: basic_fact
+  accessed_date: null
+- evidence_id: evd-about-two-squares-003
+  field: 创作过程/设计方法
+  source_id: ch20-soviet-union
+  source_span: L122
+  original_quote: 他在排版设计中大胆地使用不同大小和粗细的铅字互相组合，而且他的对角线布局使得视觉元素平行排列，使读者得以更顺畅地读完。
+  claim_scope: basic_fact
+  accessed_date: null

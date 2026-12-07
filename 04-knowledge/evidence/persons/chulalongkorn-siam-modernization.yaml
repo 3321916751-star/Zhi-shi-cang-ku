@@ -1,0 +1,32 @@
+# 证据表 · chulalongkorn-siam-modernization
+# 生成：scripts/build_evidence.py（evidence_id / source_id / source_span / original_quote 不要手改）
+# 手填：field =「<字段组>/<项目>」，claim_scope = 五级之一
+# 空 field 或空 claim_scope 视为未登记，check_evidence.py 报 E。
+schema_version: 1
+kind: evidence-table
+ku_id: persons/chulalongkorn-siam-modernization.md
+ku_type: person
+doc_id: ch35-asia-china-siam
+independence_group: book_ch35-asia-china-siam
+evidence:
+- evidence_id: evd-chulalongkorn-siam-modernization-001
+  field: 创作过程/改革
+  source_id: ch35-asia-china-siam
+  source_span: L332
+  original_quote: 暹罗的现代化改革开始于19世纪朱拉隆功国王（King Chulalongkorn）统治时期，他的统治直到1910年为止。
+  claim_scope: basic_fact
+  accessed_date: null
+- evidence_id: evd-chulalongkorn-siam-modernization-002
+  field: 创作过程/外交
+  source_id: ch35-asia-china-siam
+  source_span: L332
+  original_quote: 通过巧妙的外交手段，朱拉隆功国王保护了国家，并使其在1949年永久性地更名为泰国。
+  claim_scope: basic_fact
+  accessed_date: null
+- evidence_id: evd-chulalongkorn-siam-modernization-003
+  field: 创作过程/体制
+  source_id: ch35-asia-china-siam
+  source_span: L332
+  original_quote: 从殖民地时期开始，这个国家就在进行行政组织和教育体制的改革。
+  claim_scope: basic_fact
+  accessed_date: null

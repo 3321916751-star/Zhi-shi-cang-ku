@@ -1,0 +1,32 @@
+# 证据表 · nejmensi-dum
+# 生成：scripts/build_evidence.py（evidence_id / source_id / source_span / original_quote 不要手改）
+# 手填：field =「<字段组>/<项目>」，claim_scope = 五级之一
+# 空 field 或空 claim_scope 视为未登记，check_evidence.py 报 E。
+schema_version: 1
+kind: evidence-table
+ku_id: works/nejmensi-dum.md
+ku_type: work
+doc_id: ch25-central-eastern-europe
+independence_group: book_ch25-central-eastern-europe
+evidence:
+- evidence_id: evd-nejmensi-dum-001
+  field: 基本信息/设计者
+  source_id: ch25-central-eastern-europe
+  source_span: L249
+  original_quote: 书籍封面布置有一个红色的正方形，下面是平行四边形网格，网格内外点缀有人物图像，这是捷克所有功能主义设计师手中最具概念性的封面之一。
+  claim_scope: basic_fact
+  accessed_date: null
+- evidence_id: evd-nejmensi-dum-002
+  field: 创作过程/含义
+  source_id: ch25-central-eastern-europe
+  source_span: L249
+  original_quote: 苏特纳尔选择了红色正方形，同利西茨基的外形相近，网格代表了普通城市或者社区。
+  claim_scope: basic_fact
+  accessed_date: null
+- evidence_id: evd-nejmensi-dum-003
+  field: 评价与研究/定位
+  source_id: ch25-central-eastern-europe
+  source_span: L251
+  original_quote: 苏特纳尔的设计打破了书籍封面设计的每一个惯例，解释了利西茨基的术语“Proun”，定位自身于书的封面和抽象艺术作品之间（图25.10）。
+  claim_scope: basic_fact
+  accessed_date: null

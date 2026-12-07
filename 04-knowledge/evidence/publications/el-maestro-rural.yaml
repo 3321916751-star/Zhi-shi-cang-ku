@@ -1,0 +1,32 @@
+# 证据表 · el-maestro-rural
+# 生成：scripts/build_evidence.py（evidence_id / source_id / source_span / original_quote 不要手改）
+# 手填：field =「<字段组>/<项目>」，claim_scope = 五级之一
+# 空 field 或空 claim_scope 视为未登记，check_evidence.py 报 E。
+schema_version: 1
+kind: evidence-table
+ku_id: publications/el-maestro-rural.md
+ku_type: publication
+doc_id: ch29-latin-america-caribbean
+independence_group: book_ch29-latin-america-caribbean
+evidence:
+- evidence_id: evd-el-maestro-rural-001
+  field: 创作过程/参与
+  source_id: ch29-latin-america-caribbean
+  source_span: L407
+  original_quote: 在卡德纳斯政权期间，迪亚斯·德·莱昂还 参与了多个官方出版物的工作，包括由公共教育部出版的《乡村教师》（El Maestro Rural）和由他任艺术总监的《墨西哥艺术与生活》（Mexican Art and Life）。
+  claim_scope: basic_fact
+  accessed_date: null
+- evidence_id: evd-el-maestro-rural-002
+  field: 创作过程/读者
+  source_id: ch29-latin-america-caribbean
+  source_span: L407
+  original_quote: 后者是针对北美读者的宣传杂志。
+  claim_scope: basic_fact
+  accessed_date: null
+- evidence_id: evd-el-maestro-rural-003
+  field: 创作过程/形式
+  source_id: ch29-latin-america-caribbean
+  source_span: L407
+  original_quote: 两本杂志都是大开本，都以摄影和当代墨西哥生活的照片蒙太奇为特点，这也暗示着某些来自苏联杂志《建设中的苏联》（USSR in Construction）的影响。
+  claim_scope: basic_fact
+  accessed_date: null

@@ -1,0 +1,39 @@
+# 证据表 · doves-bible
+# 生成：scripts/build_evidence.py（evidence_id / source_id / source_span / original_quote 不要手改）
+# 手填：field =「<字段组>/<项目>」，claim_scope = 五级之一
+# 空 field 或空 claim_scope 视为未登记，check_evidence.py 报 E。
+schema_version: 1
+kind: evidence-table
+ku_id: publications/doves-bible.md
+ku_type: publication
+doc_id: ch10-arts-crafts
+independence_group: book_ch10-arts-crafts
+evidence:
+- evidence_id: evd-doves-bible-001
+  field: 基本信息/卷数
+  source_id: ch10-arts-crafts
+  source_span: L353
+  original_quote: 其最大成果是五卷本《丹弗圣经》（Doves
+  claim_scope: basic_fact
+  accessed_date: null
+- evidence_id: evd-doves-bible-002
+  field: 基本信息/出版
+  source_id: ch10-arts-crafts
+  source_span: L355
+  original_quote: Bible），发行于1903至1905年。
+  claim_scope: basic_fact
+  accessed_date: null
+- evidence_id: evd-doves-bible-003
+  field: 评价与研究/定位
+  source_id: ch10-arts-crafts
+  source_span: L355
+  original_quote: 因为其严格的布局和对字体的依赖而不是传达文本观念的装饰，《丹弗圣经》指明了通向现代字体排印风格的道路。
+  claim_scope: source_claim
+  accessed_date: null
+- evidence_id: evd-doves-bible-004
+  field: 创作过程/首字母
+  source_id: ch10-arts-crafts
+  source_span: L355
+  original_quote: 就像印刷厂出版的其他书籍一样，爱德华·约翰斯顿（Edward Johnston）所设计的首字母为该书增色很多，这位书法大家在中心学校（Central School）时曾在莱斯比指导下学习和工作（图10.15）。
+  claim_scope: basic_fact
+  accessed_date: null

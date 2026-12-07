@@ -1,0 +1,33 @@
+# 证据表 · wwi-poster-bibliography
+# 生成：scripts/build_evidence.py（evidence_id / source_id / source_span / original_quote 不要手改）
+# 手填：field =「<字段组>/<项目>」，claim_scope = 五级之一
+# 空 field 或空 claim_scope 视为未登记，check_evidence.py 报 E。
+schema_version: 1
+kind: evidence-table
+ku_id: publications/wwi-poster-bibliography.md
+ku_type: publication
+doc_id: ch19-first-world-war
+independence_group: book_ch19-first-world-war
+evidence:
+- evidence_id: evd-wwi-poster-bibliography-001
+  field: 基本信息/类型
+  source_id: ch19-first-world-war
+  source_span: L110
+  original_quote: 目前有大量关于第一次世界大战的宣传海报。
+  claim_scope: basic_fact
+  accessed_date: null
+- evidence_id: evd-wwi-poster-bibliography-002
+  field: 基本信息/代表
+  source_id: ch19-first-world-war
+  source_span: L110
+  original_quote: '在这些文献中，关于海报的有莫里斯·里卡兹（Maurice Rickards）的《第一次世界大战海报》（Posters of the First World War）、《战争、革命与和平：1914—1945年胡佛档案馆宣传海报》（War, Revolution and Peace: Propaganda Posters From the Hoover Institution
+    Archives, 1914—1945），阿兰·威尔（Alain Weill）的《海报：一个世界性的调查和历史》（The Poster: A Worldwide Survey and History）以及《爸爸，你在战争中做了什么？'
+  claim_scope: basic_fact
+  accessed_date: null
+- evidence_id: evd-wwi-poster-bibliography-003
+  field: 评价与研究/定位
+  source_id: ch19-first-world-war
+  source_span: L110
+  original_quote: 埃里克·范（Eric Van Schaak）发表在《设计问题》（Design Issues）杂志2006年第1期的文章《第一次世界 大战中的图片宣传》（The Division of Pictorial Publicity in World War I），该论文是对战争期间美国海报宣传工作的一个重要说明。
+  claim_scope: basic_fact
+  accessed_date: null

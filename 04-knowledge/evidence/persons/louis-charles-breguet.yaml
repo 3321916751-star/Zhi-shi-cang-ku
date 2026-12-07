@@ -1,0 +1,32 @@
+# 证据表 · louis-charles-breguet
+# 生成：scripts/build_evidence.py（evidence_id / source_id / source_span / original_quote 不要手改）
+# 手填：field =「<字段组>/<项目>」，claim_scope = 五级之一
+# 空 field 或空 claim_scope 视为未登记，check_evidence.py 报 E。
+schema_version: 1
+kind: evidence-table
+ku_id: persons/louis-charles-breguet.md
+ku_type: person
+doc_id: ch19-first-world-war
+independence_group: book_ch19-first-world-war
+evidence:
+- evidence_id: evd-louis-charles-breguet-001
+  field: 基本信息/身份
+  source_id: ch19-first-world-war
+  source_span: L46
+  original_quote: 法国的路易斯－夏尔乐·布雷盖最初制造了一个旋翼机，是直升机的前身，但他制造的最 著名的飞机是一架侦察机，曾在法国战争中使用。
+  claim_scope: basic_fact
+  accessed_date: null
+- evidence_id: evd-louis-charles-breguet-002
+  field: 创作过程/材料
+  source_id: ch19-first-world-war
+  source_span: L46
+  original_quote: 布雷盖是最早将制造飞机所使用的木材材料换成硬铝和铝合金材料的设计师，他设计和制造的“宝玑14”（Breguet 14）型飞机，几乎完全是由硬铝和铝合金材料所制成的。
+  claim_scope: basic_fact
+  accessed_date: null
+- evidence_id: evd-louis-charles-breguet-003
+  field: 评价与研究/定位
+  source_id: ch19-first-world-war
+  source_span: L46
+  original_quote: 战争结束后，布雷盖创立了航空运输公司（Compagnie des Messageries Aeriennes），最终成为法国航空公司（Air France）。
+  claim_scope: basic_fact
+  accessed_date: null

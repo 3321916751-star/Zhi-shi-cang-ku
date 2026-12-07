@@ -1,0 +1,32 @@
+# 证据表 · kino-pravda
+# 生成：scripts/build_evidence.py（evidence_id / source_id / source_span / original_quote 不要手改）
+# 手填：field =「<字段组>/<项目>」，claim_scope = 五级之一
+# 空 field 或空 claim_scope 视为未登记，check_evidence.py 报 E。
+schema_version: 1
+kind: evidence-table
+ku_id: publications/kino-pravda.md
+ku_type: publication
+doc_id: ch20-soviet-union
+independence_group: book_ch20-soviet-union
+evidence:
+- evidence_id: evd-kino-pravda-001
+  field: 基本信息/作者
+  source_id: ch20-soviet-union
+  source_span: L242
+  original_quote: 他在1917年担任苏联第一部新闻短片的编辑，后来又在1922年至1925年间制作了自己的月刊新闻电影《电影真理》（Kino Pravda）。
+  claim_scope: basic_fact
+  accessed_date: null
+- evidence_id: evd-kino-pravda-002
+  field: 创作过程/字幕设计
+  source_id: ch20-soviet-union
+  source_span: L242
+  original_quote: ”从《电影真理》的第13部续集开始，罗德琴科开始为电影加入字幕，每部影片的字幕都是电影独具活力的一部分。
+  claim_scope: basic_fact
+  accessed_date: null
+- evidence_id: evd-kino-pravda-003
+  field: 评价与研究/定位
+  source_id: ch20-soviet-union
+  source_span: L242
+  original_quote: 这也许是第一次将动画用于电影，直到电影引入声音时在背景的空白处加入几行文字。
+  claim_scope: basic_fact
+  accessed_date: null

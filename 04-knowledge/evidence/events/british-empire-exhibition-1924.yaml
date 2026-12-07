@@ -1,0 +1,32 @@
+# 证据表 · british-empire-exhibition-1924
+# 生成：scripts/build_evidence.py（evidence_id / source_id / source_span / original_quote 不要手改）
+# 手填：field =「<字段组>/<项目>」，claim_scope = 五级之一
+# 空 field 或空 claim_scope 视为未登记，check_evidence.py 报 E。
+schema_version: 1
+kind: evidence-table
+ku_id: events/british-empire-exhibition-1924.md
+ku_type: event
+doc_id: ch31-commonwealth
+independence_group: book_ch31-commonwealth
+evidence:
+- evidence_id: evd-british-empire-exhibition-1924-001
+  field: 创作过程/风格
+  source_id: ch31-commonwealth
+  source_span: L560
+  original_quote: 在1924年温布利的大英帝国展览中，澳大利亚馆的学院派古典主义表达的是一种英国的意象，加拿大馆和新西兰馆也是如此。
+  claim_scope: basic_fact
+  accessed_date: null
+- evidence_id: evd-british-empire-exhibition-1924-002
+  field: 创作过程/展品
+  source_id: ch31-commonwealth
+  source_span: L560
+  original_quote: 展品强调了澳大利亚向英国和欧洲提供原材料的能力，并现场展示了剪羊毛、一个开采中的金矿以及一间烘焙屋——它能向参观者提供用澳大利亚原料制成的蛋糕。
+  claim_scope: basic_fact
+  accessed_date: null
+- evidence_id: evd-british-empire-exhibition-1924-003
+  field: 创作过程/缺席
+  source_id: ch31-commonwealth
+  source_span: L560
+  original_quote: 澳大利亚并没有参加1925年巴黎的艺术博览会，也没有参加其他两次世界大战期间的展览会。
+  claim_scope: basic_fact
+  accessed_date: null

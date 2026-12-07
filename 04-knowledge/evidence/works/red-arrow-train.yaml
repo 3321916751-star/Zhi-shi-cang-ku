@@ -1,0 +1,60 @@
+# 证据表 · red-arrow-train
+# 生成：scripts/build_evidence.py（evidence_id / source_id / source_span / original_quote 不要手改）
+# 手填：field =「<字段组>/<项目>」，claim_scope = 五级之一
+# 空 field 或空 claim_scope 视为未登记，check_evidence.py 报 E。
+schema_version: 1
+kind: evidence-table
+ku_id: works/red-arrow-train.md
+ku_type: work
+doc_id: ch27-italy-germany-ussr-portugal
+independence_group: book_ch27-italy-germany-ussr-portugal
+evidence:
+- evidence_id: evd-red-arrow-train-001
+  field: 创作过程/基础
+  source_id: ch27-italy-germany-ussr-portugal
+  source_span: L709
+  original_quote: 19世纪沙皇在他们大规模铁路建设的最初阶段就曾经进口铁路装备，但直到1902年俄国才能生产自己的火车。
+  claim_scope: basic_fact
+  accessed_date: null
+- evidence_id: evd-red-arrow-train-002
+  field: 创作过程/基础
+  source_id: ch27-italy-germany-ussr-portugal
+  source_span: L709
+  original_quote: 科洛姆纳（Kolomna）火车厂是一家重要的火车制造厂，为包括莫斯科-喀山铁路在内的大多数俄国铁路提供火车机车，莫斯科-喀山铁路的主工程师E.诺尔台（E.Noltein，生卒不详）负责了许多火车设计的革新。
+  claim_scope: basic_fact
+  accessed_date: null
+- evidence_id: evd-red-arrow-train-003
+  field: 创作过程/FD与IS
+  source_id: ch27-italy-germany-ussr-portugal
+  source_span: L725
+  original_quote: Lebedyansky，生卒不详）在20世纪二三十年代，负责了一些重要的货运和客运火车的设计。
+  claim_scope: basic_fact
+  accessed_date: null
+- evidence_id: evd-red-arrow-train-004
+  field: 创作过程/FD与IS
+  source_id: ch27-italy-germany-ussr-portugal
+  source_span: L725
+  original_quote: 他设计的圆润的流线型FD机车是20世纪30年代工业迅猛发展的标志，而他的IS机车显示了美国流线型的早期影响。
+  claim_scope: basic_fact
+  accessed_date: null
+- evidence_id: evd-red-arrow-train-005
+  field: 创作过程/红箭
+  source_id: ch27-italy-germany-ussr-portugal
+  source_span: L725
+  original_quote: 力比将斯基进一步将这种流线型设计用在了他的“红箭”火车上，这款火车的第一辆样车1937年在科洛姆纳火车厂完成。
+  claim_scope: basic_fact
+  accessed_date: null
+- evidence_id: evd-red-arrow-train-006
+  field: 创作过程/红箭
+  source_id: ch27-italy-germany-ussr-portugal
+  source_span: L725
+  original_quote: 当它搭载旅客奔跑于著名的莫斯科-斯大林格勒铁路上时，向后倾斜的外观以及空气动力学外壳使这款机车成为苏联现代化的醒目标志。
+  claim_scope: basic_fact
+  accessed_date: null
+- evidence_id: evd-red-arrow-train-007
+  field: 创作过程/2-3-2V
+  source_id: ch27-italy-germany-ussr-portugal
+  source_span: L725
+  original_quote: 流线型在其他火车上也有所体现，如1938年在伏罗希洛夫格勒工厂制造的2-3-2V子弹头火车车头，让人联想起1936年雷蒙德·罗维为宾夕法尼亚铁路火车所做的设计（图27.37）。
+  claim_scope: basic_fact
+  accessed_date: null

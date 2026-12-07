@@ -1,0 +1,46 @@
+# 证据表 · siegfried-bing
+# 生成：scripts/build_evidence.py（evidence_id / source_id / source_span / original_quote 不要手改）
+# 手填：field =「<字段组>/<项目>」，claim_scope = 五级之一
+# 空 field 或空 claim_scope 视为未登记，check_evidence.py 报 E。
+schema_version: 1
+kind: evidence-table
+ku_id: persons/siegfried-bing.md
+ku_type: person
+doc_id: ch12-art-nouveau
+independence_group: book_ch12-art-nouveau
+evidence:
+- evidence_id: evd-siegfried-bing-001
+  field: 题名/中文名
+  source_id: ch12-art-nouveau
+  source_span: L133
+  original_quote: 在巴黎，新艺术最强有力的推动者是德国艺术品商人希格菲尔德·宾（Siegfried Bing, 1838—1905年）。
+  claim_scope: basic_fact
+  accessed_date: null
+- evidence_id: evd-siegfried-bing-002
+  field: 创作过程/亚洲艺术
+  source_id: ch12-art-nouveau
+  source_span: L133
+  original_quote: 随后，他成为一名成功的日本艺术品进口商，1888年他发行了一本名为《风雅日本》（Le Japon Artistique）的杂志，把日本艺术介绍给法国的广大公众。
+  claim_scope: basic_fact
+  accessed_date: null
+- evidence_id: evd-siegfried-bing-003
+  field: 创作过程/主张
+  source_id: ch12-art-nouveau
+  source_span: L133
+  original_quote: 他反对传统中法国对艺术进行等级分层的观点，即把纯艺术放在应用艺术之上。
+  claim_scope: source_claim
+  accessed_date: null
+- evidence_id: evd-siegfried-bing-004
+  field: 创作过程/美国考察
+  source_id: ch12-art-nouveau
+  source_span: L135
+  original_quote: 1894年，法国政府派遣宾去美国研究应用艺术，他的题为《美国的艺术文化》（La Culture Artistique en Amerique）的报告在随后一年得以出版。
+  claim_scope: basic_fact
+  accessed_date: null
+- evidence_id: evd-siegfried-bing-005
+  field: 创作过程/店铺与工作室
+  source_id: ch12-art-nouveau
+  source_span: L137
+  original_quote: 宾将他对一种新装饰艺术的想法付诸实践于他1895年所开的店铺，他称之为“新艺术”（L'Art Nouveau）。
+  claim_scope: basic_fact
+  accessed_date: null

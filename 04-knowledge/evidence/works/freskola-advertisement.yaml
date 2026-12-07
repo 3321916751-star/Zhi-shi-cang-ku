@@ -1,0 +1,32 @@
+# 证据表 · freskola-advertisement
+# 生成：scripts/build_evidence.py（evidence_id / source_id / source_span / original_quote 不要手改）
+# 手填：field =「<字段组>/<项目>」，claim_scope = 五级之一
+# 空 field 或空 claim_scope 视为未登记，check_evidence.py 报 E。
+schema_version: 1
+kind: evidence-table
+ku_id: works/freskola-advertisement.md
+ku_type: work
+doc_id: ch30-latin-america-south
+independence_group: book_ch30-latin-america-south
+evidence:
+- evidence_id: evd-freskola-advertisement-001
+  field: 创作过程/委托
+  source_id: ch30-latin-america-south
+  source_span: L368
+  original_quote: 同样在 1925 年，另一家制造软饮料的麦德林公司珀斯托博恩（Postobón），雇佣了佩佩·墨西亚为其新产品弗里斯克拉(Freskola)制作广告。
+  claim_scope: basic_fact
+  accessed_date: null
+- evidence_id: evd-freskola-advertisement-002
+  field: 创作过程/画面
+  source_id: ch30-latin-america-south
+  source_span: L368
+  original_quote: 墨西亚创造了一个怪诞的广告，以线条勾勒出的两名男子各自坐在一张咖啡桌旁，其中一人桌上放着四瓶这种新饮料。
+  claim_scope: basic_fact
+  accessed_date: null
+- evidence_id: evd-freskola-advertisement-003
+  field: 创作过程/台词
+  source_id: ch30-latin-america-south
+  source_span: L368
+  original_quote: 该广告中还加入了一条漫画风格的台词，来鼓吹弗里斯克拉是一种在过量饮酒后能起醒酒作用的饮料。
+  claim_scope: basic_fact
+  accessed_date: null

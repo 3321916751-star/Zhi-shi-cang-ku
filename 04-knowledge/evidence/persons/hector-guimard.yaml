@@ -1,0 +1,46 @@
+# 证据表 · hector-guimard
+# 生成：scripts/build_evidence.py（evidence_id / source_id / source_span / original_quote 不要手改）
+# 手填：field =「<字段组>/<项目>」，claim_scope = 五级之一
+# 空 field 或空 claim_scope 视为未登记，check_evidence.py 报 E。
+schema_version: 1
+kind: evidence-table
+ku_id: persons/hector-guimard.md
+ku_type: person
+doc_id: ch12-art-nouveau
+independence_group: book_ch12-art-nouveau
+evidence:
+- evidence_id: evd-hector-guimard-001
+  field: 题名/中文名
+  source_id: ch12-art-nouveau
+  source_span: L160
+  original_quote: 正是建筑师赫克托·吉玛德（Hector Guimard, 1867—1942年），无论如何，对鞭条线的运用最大程度地体现了法国家具及应用艺术中的新艺术风格。
+  claim_scope: basic_fact
+  accessed_date: null
+- evidence_id: evd-hector-guimard-002
+  field: 创作过程/霍塔影响
+  source_id: ch12-art-nouveau
+  source_span: L162
+  original_quote: 1895年在去比利时的旅途中，他结识了维克多·霍塔，这次相识被证实对于他将鞭条线用作主要装饰主题有着很重要的意 义。
+  claim_scope: basic_fact
+  accessed_date: null
+- evidence_id: evd-hector-guimard-003
+  field: 创作过程/理论来源
+  source_id: ch12-art-nouveau
+  source_span: L162
+  original_quote: 作为一名建筑学生，像霍塔一样，吉玛德受到了维欧勒·勒·杜克（Viollet-le-Duc）的影响。
+  claim_scope: basic_fact
+  accessed_date: null
+- evidence_id: evd-hector-guimard-004
+  field: 创作过程/抽象自然主义
+  source_id: ch12-art-nouveau
+  source_span: L162
+  original_quote: 自然成为吉玛德的一种主要设计源头，但他偏好于采用一种表达着生命的充沛活力而不是模仿自然形式的“抽象自然主义”。
+  claim_scope: source_claim
+  accessed_date: null
+- evidence_id: evd-hector-guimard-005
+  field: 创作过程/代表作
+  source_id: ch12-art-nouveau
+  source_span: L164
+  original_quote: 贝郎榭公寓，是吉玛德于1895年至1898年间在巴黎设计的豪华公寓，是他想要创造除建筑之外所有家具和一个项目中所有装饰元素的一个范例。
+  claim_scope: basic_fact
+  accessed_date: null

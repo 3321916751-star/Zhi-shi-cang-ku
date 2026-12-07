@@ -1,0 +1,46 @@
+# 证据表 · maori-design
+# 生成：scripts/build_evidence.py（evidence_id / source_id / source_span / original_quote 不要手改）
+# 手填：field =「<字段组>/<项目>」，claim_scope = 五级之一
+# 空 field 或空 claim_scope 视为未登记，check_evidence.py 报 E。
+schema_version: 1
+kind: evidence-table
+ku_id: terms/maori-design.md
+ku_type: term
+doc_id: ch14-canada-australia-nz
+independence_group: book_ch14-canada-australia-nz
+evidence:
+- evidence_id: evd-maori-design-001
+  field: 题名/中文名
+  source_id: ch14-canada-australia-nz
+  source_span: L325
+  original_quote: 第一批来到这片后来被称为新西兰的土地上的定居者是毛利人，他们是来自南太平洋的波利尼西亚族群。
+  claim_scope: basic_fact
+  accessed_date: null
+- evidence_id: evd-maori-design-002
+  field: 基本信息/到达
+  source_id: ch14-canada-australia-nz
+  source_span: L325
+  original_quote: 目前有人认为他们是在1300年左右开始到达这里的。
+  claim_scope: basic_fact
+  accessed_date: null
+- evidence_id: evd-maori-design-003
+  field: 创作过程/雕刻
+  source_id: ch14-canada-australia-nz
+  source_span: L325
+  original_quote: 毛利人非常善于雕刻。他们坐着空心独木舟来到新西兰，这种船名为“瓦卡奥拉”（waka hourua），要靠许多桨手划船行进（图14.15）。
+  claim_scope: basic_fact
+  accessed_date: null
+- evidence_id: evd-maori-design-004
+  field: 创作过程/工具武器
+  source_id: ch14-canada-australia-nz
+  source_span: L325
+  original_quote: 他们是实践的民族，能够用新西兰亚麻织成渔网，用石头和骨头刻成鱼钩。
+  claim_scope: basic_fact
+  accessed_date: null
+- evidence_id: evd-maori-design-005
+  field: 创作过程/土灶
+  source_id: ch14-canada-australia-nz
+  source_span: L325
+  original_quote: 他们发明了一种土灶，名为“杭吉”（hangi）或“乌姆”（umu），使用烧热的石头来蒸烤埋在地下的食物。
+  claim_scope: basic_fact
+  accessed_date: null

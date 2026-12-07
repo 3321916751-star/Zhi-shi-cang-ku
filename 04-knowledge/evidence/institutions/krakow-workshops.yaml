@@ -1,0 +1,32 @@
+# 证据表 · krakow-workshops
+# 生成：scripts/build_evidence.py（evidence_id / source_id / source_span / original_quote 不要手改）
+# 手填：field =「<字段组>/<项目>」，claim_scope = 五级之一
+# 空 field 或空 claim_scope 视为未登记，check_evidence.py 报 E。
+schema_version: 1
+kind: evidence-table
+ku_id: institutions/krakow-workshops.md
+ku_type: institution
+doc_id: ch25-central-eastern-europe
+independence_group: book_ch25-central-eastern-europe
+evidence:
+- evidence_id: evd-krakow-workshops-001
+  field: 基本信息/成立
+  source_id: ch25-central-eastern-europe
+  source_span: L308
+  original_quote: 在1913年，一些协会成员同他们的同事组成了克拉科夫工作坊（Warsztaty Krakówskie），以创建一个更具凝聚力和社交专注度的工作环境。
+  claim_scope: basic_fact
+  accessed_date: null
+- evidence_id: evd-krakow-workshops-002
+  field: 创作过程/对抗
+  source_id: ch25-central-eastern-europe
+  source_span: L308
+  original_quote: 同英国、德国、奥地利和俄国的工作坊相似，克拉科夫工坊倡议提升手工艺产品的水准以对抗批量生产商品对加利西亚市场的冲击。
+  claim_scope: basic_fact
+  accessed_date: null
+- evidence_id: evd-krakow-workshops-003
+  field: 评价与研究/定位
+  source_id: ch25-central-eastern-europe
+  source_span: L308
+  original_quote: 在1914年战争爆发之前，这些车间只完成了一小部分，但是它们在战后新波兰共和国早期发展装饰艺术方面发挥了突出的作用。
+  claim_scope: basic_fact
+  accessed_date: null

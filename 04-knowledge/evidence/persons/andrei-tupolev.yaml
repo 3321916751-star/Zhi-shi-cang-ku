@@ -1,0 +1,32 @@
+# 证据表 · andrei-tupolev
+# 生成：scripts/build_evidence.py（evidence_id / source_id / source_span / original_quote 不要手改）
+# 手填：field =「<字段组>/<项目>」，claim_scope = 五级之一
+# 空 field 或空 claim_scope 视为未登记，check_evidence.py 报 E。
+schema_version: 1
+kind: evidence-table
+ku_id: persons/andrei-tupolev.md
+ku_type: person
+doc_id: ch20-soviet-union
+independence_group: book_ch20-soviet-union
+evidence:
+- evidence_id: evd-andrei-tupolev-001
+  field: 基本信息/生卒
+  source_id: ch20-soviet-union
+  source_span: L280
+  original_quote: 十月革命后，安德烈·图波列夫（Andrei Tupolev, 1889—1972）成为苏联主要的飞机设计师。
+  claim_scope: basic_fact
+  accessed_date: null
+- evidence_id: evd-andrei-tupolev-002
+  field: 创作过程/职务
+  source_id: ch20-soviet-union
+  source_span: L280
+  original_quote: 由于他有与航空先驱尼古拉·茹科夫斯基（Nikolai Zhukovsky, 1847—1921）共同研究的经历，图波列夫在1922年被任命为中央航空水动力研究院（Central Aero-Hydrodynamic Institute）飞机设计局（Aircraft Design Bureau）局长之前曾担任过几个学术职位。
+  claim_scope: basic_fact
+  accessed_date: null
+- evidence_id: evd-andrei-tupolev-003
+  field: 创作过程/设计
+  source_id: ch20-soviet-union
+  source_span: L282
+  original_quote: 第二架飞机ANT-2是苏联生产的第一架全金属飞机，与属于模型机的ANT-1不同的是，ANT-2与20世纪20年代图波列夫团队设计的其他7架飞机一起投入了生产。
+  claim_scope: basic_fact
+  accessed_date: null

@@ -1,0 +1,25 @@
+# 证据表 · carrack
+# 生成：scripts/build_evidence.py（evidence_id / source_id / source_span / original_quote 不要手改）
+# 手填：field =「<字段组>/<项目>」，claim_scope = 五级之一
+# 空 field 或空 claim_scope 视为未登记，check_evidence.py 报 E。
+schema_version: 1
+kind: evidence-table
+ku_id: works/carrack.md
+ku_type: work
+doc_id: ch06-renaissance-ottoman
+independence_group: book_ch06-renaissance-ottoman
+evidence:
+- evidence_id: evd-carrack-001
+  field: 创作过程/形制
+  source_id: ch06-renaissance-ottoman
+  source_span: L100
+  original_quote: 到了15世纪末期，卡拉维尔轻帆船被克拉克（carrack）大帆船所取代，新型船只吨位更大、操作更复杂，配备有三到四根桅杆，设计主要用来适应印度航线和横跨大西洋等远途航行。
+  claim_scope: basic_fact
+  accessed_date: null
+- evidence_id: evd-carrack-002
+  field: 创作过程/帆索具
+  source_id: ch06-renaissance-ottoman
+  source_span: L100
+  original_quote: 为了制造克拉克大帆船，葡萄牙船舶设计师融合了已知船只类型的各方面设计，加入了一种更先进的新式帆索具帮助船只在大风大浪中保持稳定。
+  claim_scope: source_claim
+  accessed_date: null

@@ -1,0 +1,18 @@
+# 证据表 · kodak-1931-indian-woman
+# 生成：scripts/build_evidence.py（evidence_id / source_id / source_span / original_quote 不要手改）
+# 手填：field =「<字段组>/<项目>」，claim_scope = 五级之一
+# 空 field 或空 claim_scope 视为未登记，check_evidence.py 报 E。
+schema_version: 1
+kind: evidence-table
+ku_id: works/kodak-1931-indian-woman.md
+ku_type: work
+doc_id: ch34-asia-india-burma
+independence_group: book_ch34-asia-india-burma
+evidence:
+- evidence_id: evd-kodak-1931-indian-woman-001
+  field: 创作过程/方法
+  source_id: ch34-asia-india-burma
+  source_span: L237
+  original_quote: 同的方法，这是因为它的相机显然更具现代性而非传统性，手册中的图片描绘了一位被英国化了的印度女性手持柯达相机站立在耍蛇人的面前，在她身后，其他女性头顶陶罐正在行走，正如耍蛇人一样，他们在手持相机的现代女性形象的映衬下成为了印度文化充满异国情调的象征（图34.07）。
+  claim_scope: basic_fact
+  accessed_date: null

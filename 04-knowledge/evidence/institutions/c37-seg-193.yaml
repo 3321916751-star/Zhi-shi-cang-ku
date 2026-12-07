@@ -1,0 +1,39 @@
+# 证据表 · c37-seg-193
+# 生成：scripts/build_evidence.py（evidence_id / source_id / source_span / original_quote 不要手改）
+# 手填：field =「<字段组>/<项目>」，claim_scope = 五级之一
+# 空 field 或空 claim_scope 视为未登记，check_evidence.py 报 E。
+schema_version: 1
+kind: evidence-table
+ku_id: institutions/c37-seg-193.md
+ku_type: institution
+doc_id: ch37-second-world-war
+independence_group: book_ch37-second-world-war
+evidence:
+- evidence_id: evd-c37-seg-193-001
+  field: 创作过程/要点1
+  source_id: ch37-second-world-war
+  source_span: L548
+  original_quote: 美国科学研究与发展局（OSRD）的航空医学部（NDRC）合作研究了飞机事故的原因，并建议重新设计飞机座椅、控制面板、安全带和逃生舱。
+  claim_scope: basic_fact
+  accessed_date: null
+- evidence_id: evd-c37-seg-193-002
+  field: 创作过程/要点2
+  source_id: ch37-second-world-war
+  source_span: L548
+  original_quote: 这项研究推动了对于飞机硬件设备的设计和使用者之间关系的思考。
+  claim_scope: basic_fact
+  accessed_date: null
+- evidence_id: evd-c37-seg-193-003
+  field: 创作过程/要点3
+  source_id: ch37-second-world-war
+  source_span: L548
+  original_quote: 进行该研究的一个主要的部门是位于俄亥俄州代顿市（Dayton）的空军航空医学实验室。
+  claim_scope: basic_fact
+  accessed_date: null
+- evidence_id: evd-c37-seg-193-004
+  field: 创作过程/要点4
+  source_id: ch37-second-world-war
+  source_span: L548
+  original_quote: 该实验室对B-17控制面板进行了重新设计，控制面板上的起落装置开关在形状上相似，使得飞行员经常会发生混淆，而导致了一些跑道事故。
+  claim_scope: basic_fact
+  accessed_date: null

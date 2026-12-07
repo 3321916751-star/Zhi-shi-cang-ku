@@ -1,0 +1,39 @@
+# 证据表 · atf-type-monopoly
+# 生成：scripts/build_evidence.py（evidence_id / source_id / source_span / original_quote 不要手改）
+# 手填：field =「<字段组>/<项目>」，claim_scope = 五级之一
+# 空 field 或空 claim_scope 视为未登记，check_evidence.py 报 E。
+schema_version: 1
+kind: evidence-table
+ku_id: institutions/atf-type-monopoly.md
+ku_type: institution
+doc_id: ch28-united-states
+independence_group: book_ch28-united-states
+evidence:
+- evidence_id: evd-atf-type-monopoly-001
+  field: 创作过程/购并
+  source_id: ch28-united-states
+  source_span: L980
+  original_quote: 第一次世界大战时，纽约美国铸字公司（ATF）购买了大多数美国其他的铸字厂，在美国占据了近乎独家的字体设计权。
+  claim_scope: basic_fact
+  accessed_date: null
+- evidence_id: evd-atf-type-monopoly-002
+  field: 创作过程/样品书
+  source_id: ch28-united-states
+  source_span: L980
+  original_quote: 1923年ATF制作了一本特别的样品书，目录超过1100页，其中许多页包括两三种颜色的字体构成。
+  claim_scope: basic_fact
+  accessed_date: null
+- evidence_id: evd-atf-type-monopoly-003
+  field: 创作过程/抵制
+  source_id: ch28-united-states
+  source_span: L980
+  original_quote: 芝加哥大型的铸字厂巴恩哈特兄弟和斯平德勒（BB & S）抵制ATF的“字体权威”，但最终1911年它被卖给了ATF，只得到了一个附加条件，就是它能保留自己的名字20年。
+  claim_scope: basic_fact
+  accessed_date: null
+- evidence_id: evd-atf-type-monopoly-004
+  field: 创作过程/竞争
+  source_id: ch28-united-states
+  source_span: L980
+  original_quote: 他们和ATF在凸版印刷的字体设计方面没有竞争对手，但面临整行铸排公司的竞争，这些铸排公司看到了设计自己的字体的优势。
+  claim_scope: basic_fact
+  accessed_date: null

@@ -1,0 +1,32 @@
+# 证据表 · nova-scotia-craft-project
+# 生成：scripts/build_evidence.py（evidence_id / source_id / source_span / original_quote 不要手改）
+# 手填：field =「<字段组>/<项目>」，claim_scope = 五级之一
+# 空 field 或空 claim_scope 视为未登记，check_evidence.py 报 E。
+schema_version: 1
+kind: evidence-table
+ku_id: institutions/nova-scotia-craft-project.md
+ku_type: institution
+doc_id: ch31-commonwealth
+independence_group: book_ch31-commonwealth
+evidence:
+- evidence_id: evd-nova-scotia-craft-project-001
+  field: 创作过程/计划
+  source_id: ch31-commonwealth
+  source_span: L93
+  original_quote: 1943年，新斯科舍省贸易和工业部（the Nova Scotia Department of Trade and Industry）开展了一个手工艺项目，提供政府教员教授织造、纺纱、皮革工具制造、木雕和首饰制作。
+  claim_scope: basic_fact
+  accessed_date: null
+- evidence_id: evd-nova-scotia-craft-project-002
+  field: 创作过程/中心
+  source_id: ch31-commonwealth
+  source_span: L93
+  original_quote: 政府还创办了一个手工艺品中心，尽管政府并非最终产品的买主，但他们期待通过该中心尝试通过将工匠与潜在的客户联系起来。
+  claim_scope: basic_fact
+  accessed_date: null
+- evidence_id: evd-nova-scotia-craft-project-003
+  field: 创作过程/出版
+  source_id: ch31-commonwealth
+  source_span: L93
+  original_quote: 手工艺推广的形式之一，是《手工艺品》（Handicrafts）的出版，在这份小报中从地方到国际各个层面的手工艺品都得到了介绍。
+  claim_scope: basic_fact
+  accessed_date: null

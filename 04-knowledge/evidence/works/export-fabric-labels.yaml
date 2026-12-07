@@ -1,0 +1,60 @@
+# 证据表 · export-fabric-labels
+# 生成：scripts/build_evidence.py（evidence_id / source_id / source_span / original_quote 不要手改）
+# 手填：field =「<字段组>/<项目>」，claim_scope = 五级之一
+# 空 field 或空 claim_scope 视为未登记，check_evidence.py 报 E。
+schema_version: 1
+kind: evidence-table
+ku_id: works/export-fabric-labels.md
+ku_type: work
+doc_id: ch33-africa
+independence_group: book_ch33-africa
+evidence:
+- evidence_id: evd-export-fabric-labels-001
+  field: 创作过程/结合
+  source_id: ch33-africa
+  source_span: L383
+  original_quote: 商家们经常将商标结合到他们生产的产品上，如用于出口的棉质面料。
+  claim_scope: basic_fact
+  accessed_date: null
+- evidence_id: evd-export-fabric-labels-002
+  field: 创作过程/图案
+  source_id: ch33-africa
+  source_span: L383
+  original_quote: 面料上不同的设计看似来自非洲传统图案，并拥有相应的名称，如茶卡印刷、班图印刷或彩虹印刷。
+  claim_scope: basic_fact
+  accessed_date: null
+- evidence_id: evd-export-fabric-labels-003
+  field: 创作过程/绘制
+  source_id: ch33-africa
+  source_span: L383
+  original_quote: 英国艺术家绘制的这些标签，都带有印刷公司的名称以及描述产品的插画。
+  claim_scope: basic_fact
+  accessed_date: null
+- evidence_id: evd-export-fabric-labels-004
+  field: 创作过程/正面
+  source_id: ch33-africa
+  source_span: L383
+  original_quote: 相较于经常被使用在欧洲本土销售的产品上的非洲黑人的消极刻板形象，这些标签的形象多是充满赞誉的正面描绘，尽管它们美化了非洲当地生活的传统品质，但是确保了非洲人仍能够服从于欧洲白人殖民者。
+  claim_scope: basic_fact
+  accessed_date: null
+- evidence_id: evd-export-fabric-labels-005
+  field: 创作过程/umfaan
+  source_id: ch33-africa
+  source_span: L385
+  original_quote: 名为“umfaan”的面料标签描绘了如下内容：站在圆形祖鲁屋前面的非洲男人，身着卡其布的衬衫、短裤和高袜的粗糙衣服；而“班图印刷”的标签以及“蓝色幻想”（Fancy Blue）的标签描绘着身着进口布料服装的村妇们。
+  claim_scope: basic_fact
+  accessed_date: null
+- evidence_id: evd-export-fabric-labels-006
+  field: 创作过程/Star Toto
+  source_id: ch33-africa
+  source_span: L385
+  original_quote: “Star Toto”的一个标签以一个裸体小男孩作为原始非洲文化的象征（彩图68）。
+  claim_scope: basic_fact
+  accessed_date: null
+- evidence_id: evd-export-fabric-labels-007
+  field: 创作过程/查卡
+  source_id: ch33-africa
+  source_span: L385
+  original_quote: 在“茶卡印刷”的一个标签中，手法明显有所不同，刻画了一个祖鲁部落的神话故事人物——手执盾牌祖鲁武士“查卡”（Chaka），“查卡”被认为是祖鲁部 落的祖先，该盾牌的设计原型便来自进口英国面料的图案（图33.08）。
+  claim_scope: basic_fact
+  accessed_date: null

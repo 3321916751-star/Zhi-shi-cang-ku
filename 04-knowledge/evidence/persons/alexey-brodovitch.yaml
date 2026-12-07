@@ -1,0 +1,39 @@
+# 证据表 · alexey-brodovitch
+# 生成：scripts/build_evidence.py（evidence_id / source_id / source_span / original_quote 不要手改）
+# 手填：field =「<字段组>/<项目>」，claim_scope = 五级之一
+# 空 field 或空 claim_scope 视为未登记，check_evidence.py 报 E。
+schema_version: 1
+kind: evidence-table
+ku_id: persons/alexey-brodovitch.md
+ku_type: person
+doc_id: ch22-france
+independence_group: book_ch22-france
+evidence:
+- evidence_id: evd-alexey-brodovitch-001
+  field: 基本信息/身份
+  source_id: ch22-france
+  source_span: L382
+  original_quote: 其中重要的实践者中有两名移民设计师，一名是在乌克兰出生的土耳其人穆罕默德·费迈·阿迦博士（Mehemed Fehmy Agha, 1896—1978），还有一名是布尔什维克革命造成的俄国难民阿列 克谢·布罗多维奇。
+  claim_scope: basic_fact
+  accessed_date: null
+- evidence_id: evd-alexey-brodovitch-002
+  field: 创作过程/任职
+  source_id: ch22-france
+  source_span: L384
+  original_quote: 1928年，巴黎百货公司“奥克斯第三区”（Aux Trois Quartiers）聘请布罗多维奇为他们新建的设计工作室“阿瑟利亚”（Athélia）工作。
+  claim_scope: basic_fact
+  accessed_date: null
+- evidence_id: evd-alexey-brodovitch-003
+  field: 创作过程/风格
+  source_id: ch22-france
+  source_span: L388
+  original_quote: 和卡桑德拉一样，他使 用喷笔实现色调的微妙过度，这为整体的几何设计注入了一种梦幻般的品质。
+  claim_scope: basic_fact
+  accessed_date: null
+- evidence_id: evd-alexey-brodovitch-004
+  field: 评价与研究/定位
+  source_id: ch22-france
+  source_span: L388
+  original_quote: 这种将几何造型和情绪的模糊感合并在一起是布罗多维奇为“奥克斯第三区”所做的设计的典型特点，它代表了两次世界大战之间法国广告和平面设计的一种特殊手法。
+  claim_scope: basic_fact
+  accessed_date: null

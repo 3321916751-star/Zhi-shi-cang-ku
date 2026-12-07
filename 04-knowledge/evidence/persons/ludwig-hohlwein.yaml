@@ -1,0 +1,32 @@
+# 证据表 · ludwig-hohlwein
+# 生成：scripts/build_evidence.py（evidence_id / source_id / source_span / original_quote 不要手改）
+# 手填：field =「<字段组>/<项目>」，claim_scope = 五级之一
+# 空 field 或空 claim_scope 视为未登记，check_evidence.py 报 E。
+schema_version: 1
+kind: evidence-table
+ku_id: persons/ludwig-hohlwein.md
+ku_type: person
+doc_id: ch21-weimar-germany
+independence_group: book_ch21-weimar-germany
+evidence:
+- evidence_id: evd-ludwig-hohlwein-001
+  field: 基本信息/身份
+  source_id: ch21-weimar-germany
+  source_span: L446
+  original_quote: 路德维希·霍尔韦恩是海报设计的领头人，在战前，他已是慕尼黑著名的设计师。
+  claim_scope: basic_fact
+  accessed_date: null
+- evidence_id: evd-ludwig-hohlwein-002
+  field: 创作过程/风格
+  source_id: ch21-weimar-germany
+  source_span: L446
+  original_quote: 在早期的职业生涯中，他尤为擅长使用色彩设计海报，但是在20世纪20年代间，随着专业声望的崛起，他开始在更多的细节中展现个人风格，他特别喜欢表现德国上流社会中那些自信的男性与女性，他们身着优雅的服饰，吃着精美的食物，在世界各地旅游休闲（图21.22）。
+  claim_scope: basic_fact
+  accessed_date: null
+- evidence_id: evd-ludwig-hohlwein-003
+  field: 创作过程/领域
+  source_id: ch21-weimar-germany
+  source_span: L448
+  original_quote: 正如许多商业艺术家那样，霍尔韦恩也是一位多才多艺的字体设计师，从精细的法国曲线到粗笨的块状形体在他的手下都可成为展现字体多变样貌的设计元素。
+  claim_scope: basic_fact
+  accessed_date: null

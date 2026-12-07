@@ -1,0 +1,32 @@
+# 证据表 · paul-schuitema
+# 生成：scripts/build_evidence.py（evidence_id / source_id / source_span / original_quote 不要手改）
+# 手填：field =「<字段组>/<项目>」，claim_scope = 五级之一
+# 空 field 或空 claim_scope 视为未登记，check_evidence.py 报 E。
+schema_version: 1
+kind: evidence-table
+ku_id: persons/paul-schuitema.md
+ku_type: person
+doc_id: ch24-western-southern-europe
+independence_group: book_ch24-western-southern-europe
+evidence:
+- evidence_id: evd-paul-schuitema-001
+  field: 基本信息/身份
+  source_id: ch24-western-southern-europe
+  source_span: L300
+  original_quote: 保罗·舒特马借鉴了很多兹瓦特那样的灵感来源，尽管俄国构成主义尤其是亚历山大·罗钦可（Alexander Rodchenko）对他的影响在设计中更明显。
+  claim_scope: basic_fact
+  accessed_date: null
+- evidence_id: evd-paul-schuitema-002
+  field: 创作过程/标志
+  source_id: ch24-western-southern-europe
+  source_span: L302
+  original_quote: 他为贝克尔公司设计的标志简单大方——白色字体配上一颗红色子弹。
+  claim_scope: basic_fact
+  accessed_date: null
+- evidence_id: evd-paul-schuitema-003
+  field: 创作过程/教学
+  source_id: ch24-western-southern-europe
+  source_span: L312
+  original_quote: 他认为摄影是阶级斗争的一种武器，强调其实事求是描绘生活的能力。
+  claim_scope: basic_fact
+  accessed_date: null

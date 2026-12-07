@@ -1,0 +1,32 @@
+# 证据表 · siam-advertising-art
+# 生成：scripts/build_evidence.py（evidence_id / source_id / source_span / original_quote 不要手改）
+# 手填：field =「<字段组>/<项目>」，claim_scope = 五级之一
+# 空 field 或空 claim_scope 视为未登记，check_evidence.py 报 E。
+schema_version: 1
+kind: evidence-table
+ku_id: terms/siam-advertising-art.md
+ku_type: term
+doc_id: ch35-asia-china-siam
+independence_group: book_ch35-asia-china-siam
+evidence:
+- evidence_id: evd-siam-advertising-art-001
+  field: 创作过程/模仿
+  source_id: ch35-asia-china-siam
+  source_span: L368
+  original_quote: 萨尼赫·克莱克鲁安和亨·维察孔都是十分活跃的广告艺术家，然而，这一时期的暹罗广告都未能有新的突破，虽然其中也会包含暹罗的图像，但其中最多的仍然是对西方广告的模仿。
+  claim_scope: basic_fact
+  accessed_date: null
+- evidence_id: evd-siam-advertising-art-002
+  field: 创作过程/标志
+  source_id: ch35-asia-china-siam
+  source_span: L368
+  original_quote: 此时最具特色的标志是由天赐劳德啤酒厂（Boon Rawd Brewery）生产的山嘎啤酒上的红色狮子，在最初的广告中，瓶子上的高光有不同的位置。
+  claim_scope: basic_fact
+  accessed_date: null
+- evidence_id: evd-siam-advertising-art-003
+  field: 创作过程/月份牌
+  source_id: ch35-asia-china-siam
+  source_span: L368
+  original_quote: 全部以中文和暹罗文写成的中国月份牌广为流传，向居住于暹罗的中国人推广着各式各样“中国制造”的商品，如香烟、药品，或是化妆品。
+  claim_scope: basic_fact
+  accessed_date: null

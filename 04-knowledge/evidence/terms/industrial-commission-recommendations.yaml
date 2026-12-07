@@ -1,0 +1,32 @@
+# 证据表 · industrial-commission-recommendations
+# 生成：scripts/build_evidence.py（evidence_id / source_id / source_span / original_quote 不要手改）
+# 手填：field =「<字段组>/<项目>」，claim_scope = 五级之一
+# 空 field 或空 claim_scope 视为未登记，check_evidence.py 报 E。
+schema_version: 1
+kind: evidence-table
+ku_id: terms/industrial-commission-recommendations.md
+ku_type: term
+doc_id: ch34-asia-india-burma
+independence_group: book_ch34-asia-india-burma
+evidence:
+- evidence_id: evd-industrial-commission-recommendations-001
+  field: 创作过程/建议
+  source_id: ch34-asia-india-burma
+  source_span: L141
+  original_quote: 这份详细的建议中还写到应当在省内设立工业部，以协调帝国工业服务（Imperial Industrial Service），提高技术教育，并为新兴的示范工厂提供技术及经济目标。
+  claim_scope: basic_fact
+  accessed_date: null
+- evidence_id: evd-industrial-commission-recommendations-002
+  field: 创作过程/阻碍
+  source_id: ch34-asia-india-burma
+  source_span: L141
+  original_quote: 然而，尽管曾有成功的互 动，英国政府却并不支持在工业化进程中确立印度的民族地位，因此，省政府无法得到充足的资源，也无法开展那些委员会报告中曾提到过的充满野心的项目。
+  claim_scope: basic_fact
+  accessed_date: null
+- evidence_id: evd-industrial-commission-recommendations-003
+  field: 创作过程/放任
+  source_id: ch34-asia-india-burma
+  source_span: L141
+  original_quote: 由于无法实现委员会提出的建议，想要对新型且具有奋斗精神的企业显著提高的政府支持力度的预设也只能成为空想，政府重新使用了早前的经济放任政策，这无疑对老牌的英国企业是有利的，同时，也提高了新兴的印度企业与之竞争时的难度。
+  claim_scope: basic_fact
+  accessed_date: null

@@ -1,0 +1,32 @@
+# 证据表 · cardenas-craft-idealism
+# 生成：scripts/build_evidence.py（evidence_id / source_id / source_span / original_quote 不要手改）
+# 手填：field =「<字段组>/<项目>」，claim_scope = 五级之一
+# 空 field 或空 claim_scope 视为未登记，check_evidence.py 报 E。
+schema_version: 1
+kind: evidence-table
+ku_id: persons/cardenas-craft-idealism.md
+ku_type: person
+doc_id: ch29-latin-america-caribbean
+independence_group: book_ch29-latin-america-caribbean
+evidence:
+- evidence_id: evd-cardenas-craft-idealism-001
+  field: 基本信息/思想来源
+  source_id: ch29-latin-america-caribbean
+  source_span: L196
+  original_quote: 像莫里斯一样，卡德纳斯将资本主义与工业化的斑斑劣迹相联系，其中包括都市化、开发、浪费、劣质商品等等。
+  claim_scope: basic_fact
+  accessed_date: null
+- evidence_id: evd-cardenas-craft-idealism-002
+  field: 创作过程/社团
+  source_id: ch29-latin-america-caribbean
+  source_span: L196
+  original_quote: 同样，在工艺与美术精神上，他青睐小型工业社团，在那里满足人们需求的产品才会被制造出来。
+  claim_scope: basic_fact
+  accessed_date: null
+- evidence_id: evd-cardenas-craft-idealism-003
+  field: 创作过程/机器
+  source_id: ch29-latin-america-caribbean
+  source_span: L196
+  original_quote: 他赞颂工匠是美的缔造者，并观察到如果他们能够恰到好处地使用机器，工匠的艺术感仍将得以表现。
+  claim_scope: basic_fact
+  accessed_date: null

@@ -1,0 +1,39 @@
+# 证据表 · summerly-art-manufactures
+# 生成：scripts/build_evidence.py（evidence_id / source_id / source_span / original_quote 不要手改）
+# 手填：field =「<字段组>/<项目>」，claim_scope = 五级之一
+# 空 field 或空 claim_scope 视为未登记，check_evidence.py 报 E。
+schema_version: 1
+kind: evidence-table
+ku_id: institutions/summerly-art-manufactures.md
+ku_type: institution
+doc_id: ch09-exhibitions-britain
+independence_group: book_ch09-exhibitions-britain
+evidence:
+- evidence_id: evd-summerly-art-manufactures-001
+  field: 创作过程/宗旨
+  source_id: ch09-exhibitions-britain
+  source_span: L44
+  original_quote: 1847年，科尔创建了英国最早的设计公司之一——萨默利艺术产品公司（Summerly's Art Manufactures），希望借此机会重扬“将最好的艺术与日常用具结合起来”的古老而优秀的传统。
+  claim_scope: basic_fact
+  accessed_date: null
+- evidence_id: evd-summerly-art-manufactures-002
+  field: 创作过程/产品
+  source_id: ch09-exhibitions-britain
+  source_span: L46
+  original_quote: 作为一名中间人，科尔将优秀的艺术家和英国顶尖的制造商们聚集在一起，生产出了花瓶、陶土罐、盛面包的盘子、面包切片刀、台灯、衣帽架、洗礼仪式杯具以及书信架、刷握盒与墨水台等用具。
+  claim_scope: basic_fact
+  accessed_date: null
+- evidence_id: evd-summerly-art-manufactures-003
+  field: 基本信息/性质
+  source_id: ch09-exhibitions-britain
+  source_span: L48
+  original_quote: 1849年前，费列克斯·萨默利的艺术产品公司一直在艺术协会的展览上展出作品。
+  claim_scope: basic_fact
+  accessed_date: null
+- evidence_id: evd-summerly-art-manufactures-004
+  field: 评价与研究/角色
+  source_id: ch09-exhibitions-britain
+  source_span: L48
+  original_quote: 相较于制造商身份，他更像是一个设计推动者。
+  claim_scope: interpretive_claim
+  accessed_date: null

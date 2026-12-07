@@ -1,0 +1,39 @@
+# 证据表 · taiwan-exhibition-1935
+# 生成：scripts/build_evidence.py（evidence_id / source_id / source_span / original_quote 不要手改）
+# 手填：field =「<字段组>/<项目>」，claim_scope = 五级之一
+# 空 field 或空 claim_scope 视为未登记，check_evidence.py 报 E。
+schema_version: 1
+kind: evidence-table
+ku_id: events/taiwan-exhibition-1935.md
+ku_type: event
+doc_id: ch36-asia-japan
+independence_group: book_ch36-asia-japan
+evidence:
+- evidence_id: evd-taiwan-exhibition-1935-001
+  field: 创作过程/缘起
+  source_id: ch36-asia-japan
+  source_span: L504
+  original_quote: 受殖民统治时期举行的最重要的展会便是台湾展会，此次展会是日本总督为了纪念日本侵占台湾40年而举行的纪念展会。
+  claim_scope: basic_fact
+  accessed_date: null
+- evidence_id: evd-taiwan-exhibition-1935-002
+  field: 创作过程/政治
+  source_id: ch36-asia-japan
+  source_span: L504
+  original_quote: 展会在1935年举行并持续了两个月，这次展会是为了庆祝日本统治所取得的成果，同时也是为了促进新的政治议程《南方扩张主义》的推进。
+  claim_scope: basic_fact
+  accessed_date: null
+- evidence_id: evd-taiwan-exhibition-1935-003
+  field: 创作过程/展馆
+  source_id: ch36-asia-japan
+  source_span: L504
+  original_quote: 这次展会共有四个展馆。第一个展馆展示了日本在韩国及中国台湾以及其傀儡政权统治的中国东北的发展状况。
+  claim_scope: basic_fact
+  accessed_date: null
+- evidence_id: evd-taiwan-exhibition-1935-004
+  field: 创作过程/主题
+  source_id: ch36-asia-japan
+  source_span: L504
+  original_quote: 展会上40多个不同的战区争奇斗艳，展示了韩国、受殖民统治的中国东北以及日本京都地区的特色，同时也展出了一些重要的主题，如工业、交通及森林经济等。
+  claim_scope: basic_fact
+  accessed_date: null

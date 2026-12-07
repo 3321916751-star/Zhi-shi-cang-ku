@@ -1,0 +1,32 @@
+# 证据表 · wg-armstrong-company
+# 生成：scripts/build_evidence.py（evidence_id / source_id / source_span / original_quote 不要手改）
+# 手填：field =「<字段组>/<项目>」，claim_scope = 五级之一
+# 空 field 或空 claim_scope 视为未登记，check_evidence.py 报 E。
+schema_version: 1
+kind: evidence-table
+ku_id: institutions/wg-armstrong-company.md
+ku_type: institution
+doc_id: ch09-exhibitions-britain
+independence_group: book_ch09-exhibitions-britain
+evidence:
+- evidence_id: evd-wg-armstrong-company-001
+  field: 基本信息/性质
+  source_id: ch09-exhibitions-britain
+  source_span: L173
+  original_quote: W. G. 阿姆斯特朗公司（W. G. Armstrong）是泰晤士钢铁公司的竞争对手，在19世纪90年代把海军舰船纳入自己的军备产品生产范围。
+  claim_scope: basic_fact
+  accessed_date: null
+- evidence_id: evd-wg-armstrong-company-002
+  field: 基本信息/成立年
+  source_id: ch09-exhibitions-britain
+  source_span: L173
+  original_quote: 该公司成立于1847年，原先是一家生产液压机器的机械制造厂，成立不久即受到英国军队委托改 图 9.06：阿姆斯特朗火炮，1862 年。
+  claim_scope: basic_fact
+  accessed_date: null
+- evidence_id: evd-wg-armstrong-company-003
+  field: 评价与研究/声誉
+  source_id: ch09-exhibitions-britain
+  source_span: L179
+  original_quote: 在19世纪末，该公司在弹道和抛射剂上的深入研究为其赢得了声誉，还推出了从来复枪到110吨重战船火炮等多类型的军事装备产品。
+  claim_scope: basic_fact
+  accessed_date: null

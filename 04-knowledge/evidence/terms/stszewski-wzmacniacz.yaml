@@ -1,0 +1,25 @@
+# 证据表 · stszewski-wzmacniacz
+# 生成：scripts/build_evidence.py（evidence_id / source_id / source_span / original_quote 不要手改）
+# 手填：field =「<字段组>/<项目>」，claim_scope = 五级之一
+# 空 field 或空 claim_scope 视为未登记，check_evidence.py 报 E。
+schema_version: 1
+kind: evidence-table
+ku_id: terms/stszewski-wzmacniacz.md
+ku_type: term
+doc_id: ch25-central-eastern-europe
+independence_group: book_ch25-central-eastern-europe
+evidence:
+- evidence_id: evd-stszewski-wzmacniacz-001
+  field: 基本信息/性质
+  source_id: ch25-central-eastern-europe
+  source_span: L349
+  original_quote: 对于斯杜卡派而言，工业设计、舞台设计、建筑和电影都是值得现代艺术家参与的活动。
+  claim_scope: basic_fact
+  accessed_date: null
+- evidence_id: evd-stszewski-wzmacniacz-002
+  field: 创作过程/宣言
+  source_id: ch25-central-eastern-europe
+  source_span: L349
+  original_quote: 宣言还摒弃克拉科夫学院派所倡导的手工形式，转而推进机械化成为“形式的绝对客观主义”。
+  claim_scope: basic_fact
+  accessed_date: null

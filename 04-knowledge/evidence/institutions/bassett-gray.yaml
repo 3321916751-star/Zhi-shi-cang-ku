@@ -1,0 +1,39 @@
+# 证据表 · bassett-gray
+# 生成：scripts/build_evidence.py（evidence_id / source_id / source_span / original_quote 不要手改）
+# 手填：field =「<字段组>/<项目>」，claim_scope = 五级之一
+# 空 field 或空 claim_scope 视为未登记，check_evidence.py 报 E。
+schema_version: 1
+kind: evidence-table
+ku_id: institutions/bassett-gray.md
+ku_type: institution
+doc_id: ch23-britain
+independence_group: book_ch23-britain
+evidence:
+- evidence_id: evd-bassett-gray-001
+  field: 基本信息/成立
+  source_id: ch23-britain
+  source_span: L18
+  original_quote: 协会发起人之一是米尔纳·格雷（Milner Gray, 1899—1997），他是长期活跃在工业艺术协会的成员，米尔纳·格雷也是伦敦第一个多功能设计工作室“巴西特-格雷”（Bassett-Gray）的合伙创立人，这个工作室成立于1921年，其业务最开始集中在书籍装帧、画图设计和广告设计，不过后来扩展到了包装工程和陶瓷工业。
+  claim_scope: basic_fact
+  accessed_date: null
+- evidence_id: evd-bassett-gray-002
+  field: 创作过程/产品
+  source_id: ch23-britain
+  source_span: L20
+  original_quote: 另外，这个工作室还做纤维和地毯方面的产品设计，还有出色的工业产业设计，如收音机盒和室内取暖器。
+  claim_scope: basic_fact
+  accessed_date: null
+- evidence_id: evd-bassett-gray-003
+  field: 创作过程/空间
+  source_id: ch23-britain
+  source_span: L20
+  original_quote: 他们还做商业室内设计和展示设计。
+  claim_scope: basic_fact
+  accessed_date: null
+- evidence_id: evd-bassett-gray-004
+  field: 评价与研究/定位
+  source_id: ch23-britain
+  source_span: L20
+  original_quote: 作为英国一种新型的设计工作室，工业设计公司（Industrial Design Partnership）是非常重要的，或许唯一可以与其媲美的是美国顾问设计师的多功能设计工作室，因为大概也正是在这同一时间美国顾问设计工作室在纽约成立了。
+  claim_scope: basic_fact
+  accessed_date: null

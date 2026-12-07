@@ -1,0 +1,39 @@
+# 证据表 · toronto-art-students-league
+# 生成：scripts/build_evidence.py（evidence_id / source_id / source_span / original_quote 不要手改）
+# 手填：field =「<字段组>/<项目>」，claim_scope = 五级之一
+# 空 field 或空 claim_scope 视为未登记，check_evidence.py 报 E。
+schema_version: 1
+kind: evidence-table
+ku_id: institutions/toronto-art-students-league.md
+ku_type: institution
+doc_id: ch14-canada-australia-nz
+independence_group: book_ch14-canada-australia-nz
+evidence:
+- evidence_id: evd-toronto-art-students-league-001
+  field: 题名/中文名
+  source_id: ch14-canada-australia-nz
+  source_span: L120
+  original_quote: 有一些格里普有限公司的职员从属于多伦多艺术学生联盟，该联盟在1893年至1904年之间出版的年历成为工艺美术运动和新艺术运动对加拿大施加影响的端口。
+  claim_scope: basic_fact
+  accessed_date: null
+- evidence_id: evd-toronto-art-students-league-002
+  field: 基本信息/更名
+  source_id: ch14-canada-australia-nz
+  source_span: L120
+  original_quote: 该联盟在1898年更名为多伦多美术联盟，主要负责描绘加拿大主题。
+  claim_scope: basic_fact
+  accessed_date: null
+- evidence_id: evd-toronto-art-students-league-003
+  field: 创作过程/设计师
+  source_id: ch14-canada-australia-nz
+  source_span: L120
+  original_quote: 这种影响在A.H.霍华德（A.H.Howard,1854—1916年）设计的1896年年历的封面和封底上显而易见，其图案由风格化的叶饰组成。
+  claim_scope: basic_fact
+  accessed_date: null
+- evidence_id: evd-toronto-art-students-league-004
+  field: 创作过程/效应
+  source_id: ch14-canada-australia-nz
+  source_span: L120
+  original_quote: 这些日历设计得优雅大方，使得加拿大的出版商们开始关注本国的插画家，而不像以前那样只依赖英美画家。
+  claim_scope: basic_fact
+  accessed_date: null

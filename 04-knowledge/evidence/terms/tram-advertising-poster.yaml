@@ -1,0 +1,39 @@
+# 证据表 · tram-advertising-poster
+# 生成：scripts/build_evidence.py（evidence_id / source_id / source_span / original_quote 不要手改）
+# 手填：field =「<字段组>/<项目>」，claim_scope = 五级之一
+# 空 field 或空 claim_scope 视为未登记，check_evidence.py 报 E。
+schema_version: 1
+kind: evidence-table
+ku_id: terms/tram-advertising-poster.md
+ku_type: term
+doc_id: ch29-latin-america-caribbean
+independence_group: book_ch29-latin-america-caribbean
+evidence:
+- evidence_id: evd-tram-advertising-poster-001
+  field: 创作过程/公司
+  source_id: ch29-latin-america-caribbean
+  source_span: L636
+  original_quote: 1917年，一家名为电车广告公司（Companhia dos Annuncios em Bondes）的专业代理公司在里约成立，专门进行有轨电车的广告海报设计。
+  claim_scope: basic_fact
+  accessed_date: null
+- evidence_id: evd-tram-advertising-poster-002
+  field: 创作过程/总监
+  source_id: ch29-latin-america-caribbean
+  source_span: L636
+  original_quote: 1927年，公司聘请恩里克·明加洛夫斯基（Henrique Mirgalowsky，生卒不详）作为艺术总监。
+  claim_scope: basic_fact
+  accessed_date: null
+- evidence_id: evd-tram-advertising-poster-003
+  field: 创作过程/团队
+  source_id: ch29-latin-america-caribbean
+  source_span: L636
+  original_quote: 他管理着由该公司聚集到一起的一群颇具天分的艺术家。
+  claim_scope: basic_fact
+  accessed_date: null
+- evidence_id: evd-tram-advertising-poster-004
+  field: 创作过程/人物
+  source_id: ch29-latin-america-caribbean
+  source_span: L636
+  original_quote: 明加洛夫斯基是一位移民到巴西的波兰艺术家，是现代巴西海报风格创立的至关重要的人物。
+  claim_scope: basic_fact
+  accessed_date: null

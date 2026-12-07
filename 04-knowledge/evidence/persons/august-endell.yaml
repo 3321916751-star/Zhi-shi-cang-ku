@@ -1,0 +1,39 @@
+# 证据表 · august-endell
+# 生成：scripts/build_evidence.py（evidence_id / source_id / source_span / original_quote 不要手改）
+# 手填：field =「<字段组>/<项目>」，claim_scope = 五级之一
+# 空 field 或空 claim_scope 视为未登记，check_evidence.py 报 E。
+schema_version: 1
+kind: evidence-table
+ku_id: persons/august-endell.md
+ku_type: person
+doc_id: ch12-art-nouveau
+independence_group: book_ch12-art-nouveau
+evidence:
+- evidence_id: evd-august-endell-001
+  field: 题名/中文名
+  source_id: ch12-art-nouveau
+  source_span: L421
+  original_quote: 被他这种想法所触动的人有奥古斯特·恩代尔（August Endell, 1871—1925年），他在认识奥布里斯特之后放弃了学术研究而变成一名艺术家。
+  claim_scope: basic_fact
+  accessed_date: null
+- evidence_id: evd-august-endell-002
+  field: 创作过程/艾薇拉工作室
+  source_id: ch12-art-nouveau
+  source_span: L421
+  original_quote: 在1897至1898年间，恩代尔为一个慕尼黑摄影师的工作室“艾薇拉工作室”（Atelier Elvira）设计的建筑外观和室内设计无疑应被列入宾的“为艺术而艺术”一类里。
+  claim_scope: basic_fact
+  accessed_date: null
+- evidence_id: evd-august-endell-003
+  field: 创作过程/艾薇拉工作室
+  source_id: ch12-art-nouveau
+  source_span: L421
+  original_quote: 当时的批评家指责建筑外观上变幻不定的石膏“龙”装饰与支撑它的朴素无华的建筑之间缺乏关联。
+  claim_scope: source_claim
+  accessed_date: null
+- evidence_id: evd-august-endell-004
+  field: 评价与研究/定位
+  source_id: ch12-art-nouveau
+  source_span: L421
+  original_quote: 在它的室内里，有着耀眼灯光和扭曲花卉图案的起伏楼梯与宾对一种冷静的“实用艺术”的呼吁背道而驰。
+  claim_scope: source_claim
+  accessed_date: null

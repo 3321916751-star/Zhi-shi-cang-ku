@@ -1,0 +1,39 @@
+# 证据表 · panama-line-ships
+# 生成：scripts/build_evidence.py（evidence_id / source_id / source_span / original_quote 不要手改）
+# 手填：field =「<字段组>/<项目>」，claim_scope = 五级之一
+# 空 field 或空 claim_scope 视为未登记，check_evidence.py 报 E。
+schema_version: 1
+kind: evidence-table
+ku_id: works/panama-line-ships.md
+ku_type: work
+doc_id: ch28-united-states
+independence_group: book_ch28-united-states
+evidence:
+- evidence_id: evd-panama-line-ships-001
+  field: 基本信息/委托方
+  source_id: ch28-united-states
+  source_span: L683
+  original_quote: 为了庆祝运河开放25周年，属于巴拿马铁路公司的巴拿马航线推出了由造船工程师乔治·夏普（George Sharp，生卒不详）设计的三艘新船。
+  claim_scope: basic_fact
+  accessed_date: null
+- evidence_id: evd-panama-line-ships-002
+  field: 创作过程/风格
+  source_id: ch28-united-states
+  source_span: L685
+  original_quote: 为了削弱其他国家的设计师也抗拒的历史风格，罗维采用了与纽约现代餐厅或酒吧的设计风格相似的现代装饰风格。
+  claim_scope: basic_fact
+  accessed_date: null
+- evidence_id: evd-panama-line-ships-003
+  field: 创作过程/材料
+  source_id: ch28-united-states
+  source_span: L685
+  original_quote: 不锈钢、铝、胶木等其他一些工业材料被广泛用于室内装饰。
+  claim_scope: basic_fact
+  accessed_date: null
+- evidence_id: evd-panama-line-ships-004
+  field: 创作过程/材料
+  source_id: ch28-united-states
+  source_span: L685
+  original_quote: 很明显，罗维同时为宾夕法尼亚铁路设计的新火车与这三艘轮船的设计有些关联，毕竟所有 这些交通工具都试图为富裕的乘客提供奢侈而舒适的体验。
+  claim_scope: basic_fact
+  accessed_date: null

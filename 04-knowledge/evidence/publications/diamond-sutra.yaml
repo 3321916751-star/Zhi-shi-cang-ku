@@ -1,0 +1,18 @@
+# 证据表 · diamond-sutra
+# 生成：scripts/build_evidence.py（evidence_id / source_id / source_span / original_quote 不要手改）
+# 手填：field =「<字段组>/<项目>」，claim_scope = 五级之一
+# 空 field 或空 claim_scope 视为未登记，check_evidence.py 报 E。
+schema_version: 1
+kind: evidence-table
+ku_id: publications/diamond-sutra.md
+ku_type: publication
+doc_id: ch05-asia-africa-americas
+independence_group: book_ch05-asia-africa-americas
+evidence:
+- evidence_id: evd-diamond-sutra-001
+  field: 基本信息/年代
+  source_id: ch05-asia-africa-americas
+  source_span: L82
+  original_quote: 雕版印刷被用于印刷最古老的书籍——中国版的《金刚经》（Diamond Sutra）；这是一本早期手卷形式的佛教文本，在868年的唐朝（图5.04）时期出版。
+  claim_scope: basic_fact
+  accessed_date: null

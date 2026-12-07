@@ -1,0 +1,39 @@
+# 证据表 · porset-black-mountain
+# 生成：scripts/build_evidence.py（evidence_id / source_id / source_span / original_quote 不要手改）
+# 手填：field =「<字段组>/<项目>」，claim_scope = 五级之一
+# 空 field 或空 claim_scope 视为未登记，check_evidence.py 报 E。
+schema_version: 1
+kind: evidence-table
+ku_id: persons/porset-black-mountain.md
+ku_type: person
+doc_id: ch29-latin-america-caribbean
+independence_group: book_ch29-latin-america-caribbean
+evidence:
+- evidence_id: evd-porset-black-mountain-001
+  field: 创作过程/赴美
+  source_id: ch29-latin-america-caribbean
+  source_span: L80
+  original_quote: 虽然在古巴获得了商业成功，但波塞特依旧保留了对包豪斯起源的功能主义的兴趣，并于1933年，前往美国追随约瑟夫·阿尔伯斯（Joseph Albers），一位流亡到北卡罗来纳州黑山学院（Black Mountain College）的前包豪斯教师学习。
+  claim_scope: basic_fact
+  accessed_date: null
+- evidence_id: evd-porset-black-mountain-002
+  field: 创作过程/教育
+  source_id: ch29-latin-america-caribbean
+  source_span: L80
+  original_quote: 在黑山待了一个夏季，波塞特返回了古巴，不仅依旧继续着自己的设计实践，而且开始关注年轻女性的设计教育，并成为妇女技术学校（Escuela Tecnicapara Mujeres）的艺术总监。
+  claim_scope: basic_fact
+  accessed_date: null
+- evidence_id: evd-porset-black-mountain-003
+  field: 创作过程/抗议
+  source_id: ch29-latin-america-caribbean
+  source_span: L80
+  original_quote: 由于积极参与公共抗议活动，反对巴蒂斯塔政权，波塞特丢掉了教职和一些职业机遇。
+  claim_scope: basic_fact
+  accessed_date: null
+- evidence_id: evd-porset-black-mountain-004
+  field: 创作过程/移居
+  source_id: ch29-latin-america-caribbean
+  source_span: L80
+  original_quote: 1936年，在纽约短暂停留后，她移民墨西哥，在那里她作为一名职业设计师、教师和文化活动家展开了一段辉煌的职业生涯。
+  claim_scope: basic_fact
+  accessed_date: null

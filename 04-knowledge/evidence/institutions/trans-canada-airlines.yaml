@@ -1,0 +1,39 @@
+# 证据表 · trans-canada-airlines
+# 生成：scripts/build_evidence.py（evidence_id / source_id / source_span / original_quote 不要手改）
+# 手填：field =「<字段组>/<项目>」，claim_scope = 五级之一
+# 空 field 或空 claim_scope 视为未登记，check_evidence.py 报 E。
+schema_version: 1
+kind: evidence-table
+ku_id: institutions/trans-canada-airlines.md
+ku_type: institution
+doc_id: ch31-commonwealth
+independence_group: book_ch31-commonwealth
+evidence:
+- evidence_id: evd-trans-canada-airlines-001
+  field: 创作过程/成立
+  source_id: ch31-commonwealth
+  source_span: L167
+  original_quote: 1937年，加拿大议会成立了第一家客运航 空公司环加拿大航空（Trans-Canada Airlines）。
+  claim_scope: basic_fact
+  accessed_date: null
+- evidence_id: evd-trans-canada-airlines-002
+  field: 创作过程/子公司
+  source_id: ch31-commonwealth
+  source_span: L167
+  original_quote: 它是加拿大国家铁路的一个子公司，成立之初，仅有两架客机。
+  claim_scope: basic_fact
+  accessed_date: null
+- evidence_id: evd-trans-canada-airlines-003
+  field: 创作过程/豪
+  source_id: ch31-commonwealth
+  source_span: L167
+  original_quote: 1935年，总理威廉·麦肯齐·金（Prime Minister William Mackenzie King）任命谷物升降机巨头C.D.豪为铁路和运河部部长，豪也是这家航空公司坚定的支持者。
+  claim_scope: basic_fact
+  accessed_date: null
+- evidence_id: evd-trans-canada-airlines-004
+  field: 创作过程/扩张
+  source_id: ch31-commonwealth
+  source_span: L167
+  original_quote: 在担任部长期间，豪一直支持着该航空公司的业务，并持续到战后年代里该公司的扩张。
+  claim_scope: basic_fact
+  accessed_date: null

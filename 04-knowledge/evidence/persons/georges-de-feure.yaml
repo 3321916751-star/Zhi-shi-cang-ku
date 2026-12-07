@@ -1,0 +1,39 @@
+# 证据表 · georges-de-feure
+# 生成：scripts/build_evidence.py（evidence_id / source_id / source_span / original_quote 不要手改）
+# 手填：field =「<字段组>/<项目>」，claim_scope = 五级之一
+# 空 field 或空 claim_scope 视为未登记，check_evidence.py 报 E。
+schema_version: 1
+kind: evidence-table
+ku_id: persons/georges-de-feure.md
+ku_type: person
+doc_id: ch12-art-nouveau
+independence_group: book_ch12-art-nouveau
+evidence:
+- evidence_id: evd-georges-de-feure-001
+  field: 题名/中文名
+  source_id: ch12-art-nouveau
+  source_span: L145
+  original_quote: 宾工作室中的三位首席设计师是曾在纽约为蒂芙尼工作的爱多尔德·卡拉那（Edouard Colonna, 1862—1948年）；乔治·德·弗赫(Georges de Feure, 1868—1928年），他是一位曾到巴黎学习艺术的荷兰画家；欧仁·盖拉德（Eugène Gaillard, 1862—1933年），他是法国的一名家具制造商。
+  claim_scope: basic_fact
+  accessed_date: null
+- evidence_id: evd-georges-de-feure-002
+  field: 创作过程/宾工作室
+  source_id: ch12-art-nouveau
+  source_span: L145
+  original_quote: 卡拉那和德·弗赫除家具之外还设计首饰、玻璃器、纺织品、陶瓷和彩绘玻璃，德·弗赫也设计海报和其他平面作品。
+  claim_scope: basic_fact
+  accessed_date: null
+- evidence_id: evd-georges-de-feure-003
+  field: 创作过程/平面作品
+  source_id: ch12-art-nouveau
+  source_span: L221
+  original_quote: 为宾生产家具的乔治·德·弗赫（Georges de Feure）也是一位海报设计师和书籍插图 师。
+  claim_scope: basic_fact
+  accessed_date: null
+- evidence_id: evd-georges-de-feure-004
+  field: 创作过程/平面作品
+  source_id: ch12-art-nouveau
+  source_span: L221
+  original_quote: 他在朱尔斯·谢雷特（Jules Chéret）的指导下学习设计海报，受到了尤金·格拉谢特（Eugène Grasset）和奥博利·比亚兹莱（Aubrey Beardsley）作品的影响。
+  claim_scope: basic_fact
+  accessed_date: null

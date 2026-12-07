@@ -1,0 +1,32 @@
+# 证据表 · rolls-royce-silver-ghost
+# 生成：scripts/build_evidence.py（evidence_id / source_id / source_span / original_quote 不要手改）
+# 手填：field =「<字段组>/<项目>」，claim_scope = 五级之一
+# 空 field 或空 claim_scope 视为未登记，check_evidence.py 报 E。
+schema_version: 1
+kind: evidence-table
+ku_id: works/rolls-royce-silver-ghost.md
+ku_type: work
+doc_id: ch23-britain
+independence_group: book_ch23-britain
+evidence:
+- evidence_id: evd-rolls-royce-silver-ghost-001
+  field: 基本信息/发布
+  source_id: ch23-britain
+  source_span: L206
+  original_quote: 1907年，劳斯莱斯发布了其有名的“银魅”（Silver Ghost），喷上银色或采用镀银配件，这类小汽车因其出色的工程技术和低噪音驾驶而闻名。
+  claim_scope: basic_fact
+  accessed_date: null
+- evidence_id: evd-rolls-royce-silver-ghost-002
+  field: 基本信息/停产
+  source_id: ch23-britain
+  source_span: L206
+  original_quote: 直到1925年停止生产，“银魅”建立了汽车设计的最高标准。
+  claim_scope: basic_fact
+  accessed_date: null
+- evidence_id: evd-rolls-royce-silver-ghost-003
+  field: 创作过程/竞争
+  source_id: ch23-britain
+  source_span: L206
+  original_quote: 在奢侈品市场中，“银魅”最主要的竞争对手是“宾利”，这是在由W.O.宾利（1888—1971）20世纪20年代早期建立的工厂所制造的。
+  claim_scope: basic_fact
+  accessed_date: null

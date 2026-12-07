@@ -1,0 +1,46 @@
+# 证据表 · regional-magazines
+# 生成：scripts/build_evidence.py（evidence_id / source_id / source_span / original_quote 不要手改）
+# 手填：field =「<字段组>/<项目>」，claim_scope = 五级之一
+# 空 field 或空 claim_scope 视为未登记，check_evidence.py 报 E。
+schema_version: 1
+kind: evidence-table
+ku_id: terms/regional-magazines.md
+ku_type: term
+doc_id: ch30-latin-america-south
+independence_group: book_ch30-latin-america-south
+evidence:
+- evidence_id: evd-regional-magazines-001
+  field: 创作过程/中心
+  source_id: ch30-latin-america-south
+  source_span: L134
+  original_quote: 圣地亚哥和瓦尔帕莱索是杂志出版的主要中心，但是佩德罗·阿尔瓦雷斯·卡塞利指出，智利一些小型城市里也出现了大量插图杂志。
+  claim_scope: basic_fact
+  accessed_date: null
+- evidence_id: evd-regional-magazines-002
+  field: 创作过程/极地
+  source_id: ch30-latin-america-south
+  source_span: L134
+  original_quote: 例如，1905年在蓬塔阿雷纳斯（Punta Arenas）首次发行的评论刊物《极地》（El Polar）。
+  claim_scope: basic_fact
+  accessed_date: null
+- evidence_id: evd-regional-magazines-003
+  field: 创作过程/封面
+  source_id: ch30-latin-america-south
+  source_span: L134
+  original_quote: 这是一本关于文学与商业的周刊杂志，其封面上是由粗纹刻制或胶麻版印制的插图，并配上含混不清的刊头，这种制作方式可以追溯到19世纪。
+  claim_scope: basic_fact
+  accessed_date: null
+- evidence_id: evd-regional-magazines-004
+  field: 创作过程/南方
+  source_id: ch30-latin-america-south
+  source_span: L134
+  original_quote: 又如，1913年首次在瓦尔迪维亚（Valdiva）出版的《南方》（Austral），采用了与蜿蜒出版社出版的最成功的出版物类似的平面设计方式。
+  claim_scope: basic_fact
+  accessed_date: null
+- evidence_id: evd-regional-magazines-005
+  field: 创作过程/智利版
+  source_id: ch30-latin-america-south
+  source_span: L134
+  original_quote: 在智利最北地区的首府伊基克（Iquique），还出现了阿根廷周刊插图杂志《明爱面孔》（Caras y Caritas）的智利版，这本杂志模仿的是布宜诺斯艾利斯原版杂志的编辑及艺术风格。
+  claim_scope: basic_fact
+  accessed_date: null

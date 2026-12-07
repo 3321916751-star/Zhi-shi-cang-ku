@@ -1,0 +1,25 @@
+# 证据表 · c37-seg-077
+# 生成：scripts/build_evidence.py（evidence_id / source_id / source_span / original_quote 不要手改）
+# 手填：field =「<字段组>/<项目>」，claim_scope = 五级之一
+# 空 field 或空 claim_scope 视为未登记，check_evidence.py 报 E。
+schema_version: 1
+kind: evidence-table
+ku_id: events/c37-seg-077.md
+ku_type: event
+doc_id: ch37-second-world-war
+independence_group: book_ch37-second-world-war
+evidence:
+- evidence_id: evd-c37-seg-077-001
+  field: 创作过程/要点1
+  source_id: ch37-second-world-war
+  source_span: L214
+  original_quote: 电信研究所的带头人罗伯特·科克本（Robert Cockburn, 1909—1994）设计了一种拦截德国无线电台的方法，他们将薄的金属箔条释放到空气中来干扰无线电波束。
+  claim_scope: basic_fact
+  accessed_date: null
+- evidence_id: evd-c37-seg-077-002
+  field: 创作过程/要点2
+  source_id: ch37-second-world-war
+  source_span: L214
+  original_quote: 这些金属箔条会产生雷达回波，这样德国飞行员便无法发现他们的目标。
+  claim_scope: basic_fact
+  accessed_date: null

@@ -1,0 +1,32 @@
+# 证据表 · argentina-large-industry-1930s
+# 生成：scripts/build_evidence.py（evidence_id / source_id / source_span / original_quote 不要手改）
+# 手填：field =「<字段组>/<项目>」，claim_scope = 五级之一
+# 空 field 或空 claim_scope 视为未登记，check_evidence.py 报 E。
+schema_version: 1
+kind: evidence-table
+ku_id: terms/argentina-large-industry-1930s.md
+ku_type: term
+doc_id: ch30-latin-america-south
+independence_group: book_ch30-latin-america-south
+evidence:
+- evidence_id: evd-argentina-large-industry-1930s-001
+  field: 创作过程/小企
+  source_id: ch30-latin-america-south
+  source_span: L217
+  original_quote: 20 世纪 30 年代，小型企业继续主宰工业经济，但许多大型企业也取得了成功。
+  claim_scope: basic_fact
+  accessed_date: null
+- evidence_id: evd-argentina-large-industry-1930s-002
+  field: 创作过程/产品
+  source_id: ch30-latin-america-south
+  source_span: L217
+  original_quote: 大多数企业生产啤酒、香烟、火柴或加工食品，但托尔夸托·迪特拉（Torcuato Di Tella）的美国工业机械学会（Sociedad Industrial Americana de Maquinarias）根据美国公司的许可制造了各种家用电器。
+  claim_scope: basic_fact
+  accessed_date: null
+- evidence_id: evd-argentina-large-industry-1930s-003
+  field: 创作过程/许可
+  source_id: ch30-latin-america-south
+  source_span: L217
+  original_quote: 从 1940 年开始，美国公司电冰箱（Frigidaire）开始在布宜诺斯艾利斯的一家大型工厂制造冰箱，其母公司通用汽车公司也在那生产汽车。
+  claim_scope: basic_fact
+  accessed_date: null

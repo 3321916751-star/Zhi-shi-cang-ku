@@ -1,0 +1,32 @@
+# 证据表 · c37-seg-150
+# 生成：scripts/build_evidence.py（evidence_id / source_id / source_span / original_quote 不要手改）
+# 手填：field =「<字段组>/<项目>」，claim_scope = 五级之一
+# 空 field 或空 claim_scope 视为未登记，check_evidence.py 报 E。
+schema_version: 1
+kind: evidence-table
+ku_id: procedures/c37-seg-150.md
+ku_type: procedure
+doc_id: ch37-second-world-war
+independence_group: book_ch37-second-world-war
+evidence:
+- evidence_id: evd-c37-seg-150-001
+  field: 创作过程/要点1
+  source_id: ch37-second-world-war
+  source_span: L409
+  original_quote: 美国战时动员的关键就是协调，军事机关、研究所和工业企业的通力合作在德国、意大利、日本甚至是英国都是不常见的。
+  claim_scope: basic_fact
+  accessed_date: null
+- evidence_id: evd-c37-seg-150-002
+  field: 创作过程/要点2
+  source_id: ch37-second-world-war
+  source_span: L409
+  original_quote: 经济紧缩也离不开公众的支持，因为大量的资源都分配到了战场上。
+  claim_scope: basic_fact
+  accessed_date: null
+- evidence_id: evd-c37-seg-150-003
+  field: 创作过程/要点3
+  source_id: ch37-second-world-war
+  source_span: L409
+  original_quote: 作为对简朴生活的补偿，无数公司，还包括政府都承诺战时研究会带来一个更好的战后世界以及更多的新产品，当然承诺也确实得到了兑现。
+  claim_scope: basic_fact
+  accessed_date: null

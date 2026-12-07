@@ -1,0 +1,39 @@
+# 证据表 · max-dalang
+# 生成：scripts/build_evidence.py（evidence_id / source_id / source_span / original_quote 不要手改）
+# 手填：field =「<字段组>/<项目>」，claim_scope = 五级之一
+# 空 field 或空 claim_scope 视为未登记，check_evidence.py 报 E。
+schema_version: 1
+kind: evidence-table
+ku_id: persons/max-dalang.md
+ku_type: person
+doc_id: ch24-western-southern-europe
+independence_group: book_ch24-western-southern-europe
+evidence:
+- evidence_id: evd-max-dalang-001
+  field: 基本信息/身份
+  source_id: ch24-western-southern-europe
+  source_span: L561
+  original_quote: 商人达兰以一种美国式的高效率在1916年创立了艺术广告局（Atelier für Künstlerische Reklame）。
+  claim_scope: basic_fact
+  accessed_date: null
+- evidence_id: evd-max-dalang-002
+  field: 创作过程/美国经验
+  source_id: ch24-western-southern-europe
+  source_span: L561
+  original_quote: 在美国，他除了学到弗雷德里克·温斯洛·泰勒（Frederick Winslow Taylor）的科学管理理论，还见识了这一理论在亨利·福特汽车厂的实际应用，此外，达兰对纽约广告领袖J.沃尔特·汤普森（J. Walter Thompson）的理念和心理学家雨果·闵斯特伯 格（Hugo Münsterberg）的“广告策划”（planned advertising）理论产生了浓厚的兴趣。
+  claim_scope: basic_fact
+  accessed_date: null
+- evidence_id: evd-max-dalang-003
+  field: 创作过程/方法
+  source_id: ch24-western-southern-europe
+  source_span: L561
+  original_quote: 回到苏黎世后，他将自己的艺术工作室改为基于分工和战略计划的广告代理机构，这一计划正来源于闵斯特伯格的理论，强调根据所针对的特定目标群体协调文本和图像。
+  claim_scope: basic_fact
+  accessed_date: null
+- evidence_id: evd-max-dalang-004
+  field: 创作过程/团队
+  source_id: ch24-western-southern-europe
+  source_span: L571
+  original_quote: 20世纪30年代初，构成主义的三大重要实践者——斯坦科夫斯基、诺伊堡和洛斯都在达兰工作。
+  claim_scope: basic_fact
+  accessed_date: null

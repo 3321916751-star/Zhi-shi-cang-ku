@@ -1,0 +1,39 @@
+# 证据表 · dagobert-peche
+# 生成：scripts/build_evidence.py（evidence_id / source_id / source_span / original_quote 不要手改）
+# 手填：field =「<字段组>/<项目>」，claim_scope = 五级之一
+# 空 field 或空 claim_scope 视为未登记，check_evidence.py 报 E。
+schema_version: 1
+kind: evidence-table
+ku_id: persons/dagobert-peche.md
+ku_type: person
+doc_id: ch25-central-eastern-europe
+independence_group: book_ch25-central-eastern-europe
+evidence:
+- evidence_id: evd-dagobert-peche-001
+  field: 基本信息/身份
+  source_id: ch25-central-eastern-europe
+  source_span: L531
+  original_quote: 新车间的装饰风格的塑造是由达戈贝特·贝奇（Dagobert Peche, 1887—1923）完成的，他是霍夫曼在1915年雇佣的一名多才多艺的工匠。
+  claim_scope: basic_fact
+  accessed_date: null
+- evidence_id: evd-dagobert-peche-002
+  field: 创作过程/风格
+  source_id: ch25-central-eastern-europe
+  source_span: L533
+  original_quote: 贝奇欣赏巴洛克风格和洛可可时期的华丽装 饰，这对他的工作具有强烈影响。
+  claim_scope: basic_fact
+  accessed_date: null
+- evidence_id: evd-dagobert-peche-003
+  field: 创作过程/产品
+  source_id: ch25-central-eastern-europe
+  source_span: L533
+  original_quote: 他采用不同材料制作了各式各样的产品，从茶具和灯具到陶瓷花瓶、玻璃器皿、家具、服装、珠宝和壁纸。
+  claim_scope: basic_fact
+  accessed_date: null
+- evidence_id: evd-dagobert-peche-004
+  field: 评价与研究/定位
+  source_id: ch25-central-eastern-europe
+  source_span: L535
+  original_quote: 他在1923年的早亡对工作室造成了极大的损失。
+  claim_scope: basic_fact
+  accessed_date: null

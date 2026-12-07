@@ -1,0 +1,32 @@
+# 证据表 · baishan-trade-hanyang-textile
+# 生成：scripts/build_evidence.py（evidence_id / source_id / source_span / original_quote 不要手改）
+# 手填：field =「<字段组>/<项目>」，claim_scope = 五级之一
+# 空 field 或空 claim_scope 视为未登记，check_evidence.py 报 E。
+schema_version: 1
+kind: evidence-table
+ku_id: institutions/baishan-trade-hanyang-textile.md
+ku_type: institution
+doc_id: ch36-asia-japan
+independence_group: book_ch36-asia-japan
+evidence:
+- evidence_id: evd-baishan-trade-hanyang-textile-001
+  field: 创作过程/资助
+  source_id: ch36-asia-japan
+  source_span: L531
+  original_quote: 当时的白山贸易公司拿出了大部分的资金资助韩国的独立事业，1919年由金宋苏成立的汉阳纺织公司则生产了大批的耐用厚实的布料，深受韩国乡村民众的喜爱。
+  claim_scope: basic_fact
+  accessed_date: null
+- evidence_id: evd-baishan-trade-hanyang-textile-002
+  field: 创作过程/教育
+  source_id: ch36-asia-japan
+  source_span: L531
+  original_quote: 金宋苏为当时的年轻人成立了一所中学，同时他也是韩国《通亚日报》的创办者。
+  claim_scope: basic_fact
+  accessed_date: null
+- evidence_id: evd-baishan-trade-hanyang-textile-003
+  field: 创作过程/报刊
+  source_id: ch36-asia-japan
+  source_span: L531
+  original_quote: 《通亚日报》是当时表达韩国公众观点的平台，是韩国公民发表言论的工具。
+  claim_scope: basic_fact
+  accessed_date: null

@@ -1,0 +1,60 @@
+# 证据表 · zeppelin-hindenburg
+# 生成：scripts/build_evidence.py（evidence_id / source_id / source_span / original_quote 不要手改）
+# 手填：field =「<字段组>/<项目>」，claim_scope = 五级之一
+# 空 field 或空 claim_scope 视为未登记，check_evidence.py 报 E。
+schema_version: 1
+kind: evidence-table
+ku_id: works/zeppelin-hindenburg.md
+ku_type: work
+doc_id: ch27-italy-germany-ussr-portugal
+independence_group: book_ch27-italy-germany-ussr-portugal
+evidence:
+- evidence_id: evd-zeppelin-hindenburg-001
+  field: 创作过程/航线
+  source_id: ch27-italy-germany-ussr-portugal
+  source_span: L570
+  original_quote: 纳粹在交通工具的另一方面，主要是促进巨型飞艇的商用飞行，首先是常规航线前往南美洲的“齐柏林伯爵号”，接着是更大的“LZ 129兴登堡号”。
+  claim_scope: basic_fact
+  accessed_date: null
+- evidence_id: evd-zeppelin-hindenburg-002
+  field: 创作过程/内饰
+  source_id: ch27-italy-germany-ussr-portugal
+  source_span: L570
+  original_quote: 1936年完工的“兴登堡号”专门为北大西洋航线设计，几乎和当时最大的远洋客轮“玛丽皇后号”一样长。
+  claim_scope: basic_fact
+  accessed_date: null
+- evidence_id: evd-zeppelin-hindenburg-003
+  field: 创作过程/内饰
+  source_id: ch27-italy-germany-ussr-portugal
+  source_span: L570
+  original_quote: 飞艇室内由建筑师弗里茨·奥古斯特·布罗豪斯·德·格鲁特（Fritz August Breuhaus de Groot, 1883—1960）设计，他以设计豪华别墅和客轮、火车、飞机内饰闻名。
+  claim_scope: basic_fact
+  accessed_date: null
+- evidence_id: evd-zeppelin-hindenburg-004
+  field: 创作过程/内饰
+  source_id: ch27-italy-germany-ussr-portugal
+  source_span: L570
+  original_quote: 这艘巨型飞艇沿位于腹部的乘客区两侧甲板分布着优雅的餐厅、用于写作和吸烟的公共区、25对客舱、厨房和船员的房间（图27.29）。
+  claim_scope: basic_fact
+  accessed_date: null
+- evidence_id: evd-zeppelin-hindenburg-005
+  field: 创作过程/内饰
+  source_id: ch27-italy-germany-ussr-portugal
+  source_span: L570
+  original_quote: 因为飞艇需要减轻重量，家具主要采用铝材制作，包括钢琴，它的金属构架上覆盖着黄色的皮革。
+  claim_scope: basic_fact
+  accessed_date: null
+- evidence_id: evd-zeppelin-hindenburg-007
+  field: 创作过程/内饰
+  source_id: ch27-italy-germany-ussr-portugal
+  source_span: L572
+  original_quote: Groot），根据现有的样式设计了这些椅子，采用带衬垫的座椅和靠背增加了舒适性。
+  claim_scope: basic_fact
+  accessed_date: null
+- evidence_id: evd-zeppelin-hindenburg-008
+  field: 创作过程/结局
+  source_id: ch27-italy-germany-ussr-portugal
+  source_span: L590
+  original_quote: 大西洋航空旅行的重点转向新型飞机的设计上。
+  claim_scope: basic_fact
+  accessed_date: null

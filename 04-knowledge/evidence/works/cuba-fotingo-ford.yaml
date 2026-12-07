@@ -1,0 +1,32 @@
+# 证据表 · cuba-fotingo-ford
+# 生成：scripts/build_evidence.py（evidence_id / source_id / source_span / original_quote 不要手改）
+# 手填：field =「<字段组>/<项目>」，claim_scope = 五级之一
+# 空 field 或空 claim_scope 视为未登记，check_evidence.py 报 E。
+schema_version: 1
+kind: evidence-table
+ku_id: works/cuba-fotingo-ford.md
+ku_type: work
+doc_id: ch29-latin-america-caribbean
+independence_group: book_ch29-latin-america-caribbean
+evidence:
+- evidence_id: evd-cuba-fotingo-ford-001
+  field: 创作过程/受欢迎
+  source_id: ch29-latin-america-caribbean
+  source_span: L54
+  original_quote: 早在 1900 年左右，美国汽车在古巴就很受欢迎了，一些早期汽车制造商在古巴也拥有经销商。
+  claim_scope: basic_fact
+  accessed_date: null
+- evidence_id: evd-cuba-fotingo-ford-002
+  field: 创作过程/老爷车
+  source_id: ch29-latin-america-caribbean
+  source_span: L54
+  original_quote: 就像在美国一样，在古巴被称为“老爷车”（el fotingo）的福特车，由于价格低廉，许多古巴人也有机会拥有汽车。
+  claim_scope: basic_fact
+  accessed_date: null
+- evidence_id: evd-cuba-fotingo-ford-003
+  field: 创作过程/普及
+  source_id: ch29-latin-america-caribbean
+  source_span: L54
+  original_quote: 到了 20 世纪 30 年代末，福特经销商已然遍布全岛。
+  claim_scope: basic_fact
+  accessed_date: null

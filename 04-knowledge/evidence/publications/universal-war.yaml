@@ -1,0 +1,39 @@
+# 证据表 · universal-war
+# 生成：scripts/build_evidence.py（evidence_id / source_id / source_span / original_quote 不要手改）
+# 手填：field =「<字段组>/<项目>」，claim_scope = 五级之一
+# 空 field 或空 claim_scope 视为未登记，check_evidence.py 报 E。
+schema_version: 1
+kind: evidence-table
+ku_id: publications/universal-war.md
+ku_type: publication
+doc_id: ch18-avant-garde
+independence_group: book_ch18-avant-garde
+evidence:
+- evidence_id: evd-universal-war-001
+  field: 基本信息/出版
+  source_id: ch18-avant-garde
+  source_span: L506
+  original_quote: 1916年，她和克鲁乔内赫制作了一种不同的书，他们称之为《宇宙战争》（Universal War）。
+  claim_scope: basic_fact
+  accessed_date: null
+- evidence_id: evd-universal-war-002
+  field: 创作过程/内容
+  source_id: ch18-avant-garde
+  source_span: L506
+  original_quote: 然而，与马里内蒂的《Zang Tumb Tumb》不同，这本书既不提倡也不批评战争，即使它发表在第一次世界大战肆虐欧洲之后。
+  claim_scope: basic_fact
+  accessed_date: null
+- evidence_id: evd-universal-war-003
+  field: 创作过程/制作
+  source_id: ch18-avant-garde
+  source_span: L517
+  original_quote: 这本书只发行了100册，每一本都是完全由手工制作而成。
+  claim_scope: basic_fact
+  accessed_date: null
+- evidence_id: evd-universal-war-004
+  field: 创作过程/制作
+  source_id: ch18-avant-garde
+  source_span: L517
+  original_quote: 这些拼贴画是在深蓝色的背景下将各种彩色纸拼贴成型，极有可能是罗赞诺伐创作的，不过也有一些评论家认为克鲁乔内赫也有参与。
+  claim_scope: basic_fact
+  accessed_date: null

@@ -1,0 +1,32 @@
+# 证据表 · achimota-craft-curriculum
+# 生成：scripts/build_evidence.py（evidence_id / source_id / source_span / original_quote 不要手改）
+# 手填：field =「<字段组>/<项目>」，claim_scope = 五级之一
+# 空 field 或空 claim_scope 视为未登记，check_evidence.py 报 E。
+schema_version: 1
+kind: evidence-table
+ku_id: institutions/achimota-craft-curriculum.md
+ku_type: institution
+doc_id: ch33-africa
+independence_group: book_ch33-africa
+evidence:
+- evidence_id: evd-achimota-craft-curriculum-001
+  field: 创作过程/教授
+  source_id: ch33-africa
+  source_span: L111
+  original_quote: 非洲手工艺人教授学生雕刻刀具、礼仪凳子、汤勺以及其他传统的日常用物。
+  claim_scope: basic_fact
+  accessed_date: null
+- evidence_id: evd-achimota-craft-curriculum-002
+  field: 创作过程/分离
+  source_id: ch33-africa
+  source_span: L111
+  original_quote: 但在阿奇莫塔学院，传统语境与实际应用的现状相分离，这些物品单纯地被当作非洲文化的符号对待。
+  claim_scope: basic_fact
+  accessed_date: null
+- evidence_id: evd-achimota-craft-curriculum-003
+  field: 创作过程/课程
+  source_id: ch33-africa
+  source_span: L111
+  original_quote: 其他课程还包括编织、装订、金工和银器制作。
+  claim_scope: basic_fact
+  accessed_date: null

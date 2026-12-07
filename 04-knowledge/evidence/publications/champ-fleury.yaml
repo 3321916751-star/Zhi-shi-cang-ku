@@ -1,0 +1,32 @@
+# 证据表 · champ-fleury
+# 生成：scripts/build_evidence.py（evidence_id / source_id / source_span / original_quote 不要手改）
+# 手填：field =「<字段组>/<项目>」，claim_scope = 五级之一
+# 空 field 或空 claim_scope 视为未登记，check_evidence.py 报 E。
+schema_version: 1
+kind: evidence-table
+ku_id: publications/champ-fleury.md
+ku_type: publication
+doc_id: ch06-renaissance-ottoman
+independence_group: book_ch06-renaissance-ottoman
+evidence:
+- evidence_id: evd-champ-fleury-001
+  field: 基本信息/年代
+  source_id: ch06-renaissance-ottoman
+  source_span: L461
+  original_quote: 1529年，托里完成了一件重要的字体创作——《鲜花遍野》（Champ Fleury），这很可能是促使弗朗西斯一世在1530年任命他为“国王印刷匠”的原因。
+  claim_scope: basic_fact
+  accessed_date: null
+- evidence_id: evd-champ-fleury-002
+  field: 创作过程/记号
+  source_id: ch06-renaissance-ottoman
+  source_span: L461
+  original_quote: 《鲜花遍野》是以字体为主题的第一份理论文本，托里还希望通过它达到几个目的：第一，他提出了一些形象符号，如重音、
+  claim_scope: source_claim
+  accessed_date: null
+- evidence_id: evd-champ-fleury-003
+  field: 创作过程/网格
+  source_id: ch06-renaissance-ottoman
+  source_span: L527
+  original_quote: 撇号、变音符号以及简单的标点符号来促进法语更加精确地表示语言的细微差别；第二，他重新审视了罗马字体的发展历史，对比研究了字体与人体的比例；第三，他建议对彼时罗马字母表中的23个字母在 $10 \times 10$ 的网格中进行构建并给出了方法。
+  claim_scope: basic_fact
+  accessed_date: null

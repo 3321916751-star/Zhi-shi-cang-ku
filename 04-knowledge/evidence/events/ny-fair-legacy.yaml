@@ -1,0 +1,39 @@
+# 证据表 · ny-fair-legacy
+# 生成：scripts/build_evidence.py（evidence_id / source_id / source_span / original_quote 不要手改）
+# 手填：field =「<字段组>/<项目>」，claim_scope = 五级之一
+# 空 field 或空 claim_scope 视为未登记，check_evidence.py 报 E。
+schema_version: 1
+kind: evidence-table
+ku_id: events/ny-fair-legacy.md
+ku_type: event
+doc_id: ch28-united-states
+independence_group: book_ch28-united-states
+evidence:
+- evidence_id: evd-ny-fair-legacy-001
+  field: 创作过程/销售
+  source_id: ch28-united-states
+  source_span: L807
+  original_quote: 与这些国家的展览相比，美国工业设计师设计的展厅非常注重销售和市场策略，虽然这个事实被掩盖在他们的公司客户可能带来的灿烂未来的华丽辞藻之下。
+  claim_scope: basic_fact
+  accessed_date: null
+- evidence_id: evd-ny-fair-legacy-002
+  field: 创作过程/目的
+  source_id: ch28-united-states
+  source_span: L807
+  original_quote: 和“世纪进程展”一样，纽约世博会的目的是提升国家精神，传达对未来的乐观情绪。
+  claim_scope: basic_fact
+  accessed_date: null
+- evidence_id: evd-ny-fair-legacy-003
+  field: 创作过程/目的
+  source_id: ch28-united-states
+  source_span: L807
+  original_quote: 然而，第二年博览会的财务困难和欧洲与亚洲的战争破坏了这一目的。
+  claim_scope: basic_fact
+  accessed_date: null
+- evidence_id: evd-ny-fair-legacy-004
+  field: 创作过程/战后
+  source_id: ch28-united-states
+  source_span: L807
+  original_quote: 战后，广告公司努力重新激发美国人的消费冲动，在战后大批量制造的条件下，再次说服美国大众相信，通过购买，更美好的明天将属于他们。
+  claim_scope: basic_fact
+  accessed_date: null

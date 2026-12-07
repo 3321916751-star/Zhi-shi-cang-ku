@@ -1,0 +1,46 @@
+# 证据表 · rotary-hoe
+# 生成：scripts/build_evidence.py（evidence_id / source_id / source_span / original_quote 不要手改）
+# 手填：field =「<字段组>/<项目>」，claim_scope = 五级之一
+# 空 field 或空 claim_scope 视为未登记，check_evidence.py 报 E。
+schema_version: 1
+kind: evidence-table
+ku_id: works/rotary-hoe.md
+ku_type: work
+doc_id: ch31-commonwealth
+independence_group: book_ch31-commonwealth
+evidence:
+- evidence_id: evd-rotary-hoe-001
+  field: 创作过程/研发
+  source_id: ch31-commonwealth
+  source_span: L306
+  original_quote: 更为成功的设备是由克利夫·霍华德（Cliff Howard, 1893—1971）发明的旋转锄（rotaryhoe），从1912年开始，此人就一直在进行旋耕机的研发。
+  claim_scope: basic_fact
+  accessed_date: null
+- evidence_id: evd-rotary-hoe-002
+  field: 创作过程/刀片
+  source_id: ch31-commonwealth
+  source_span: L306
+  original_quote: 通过一系列的设计，霍尔德将L型刀片安装于固定在小转子上的法兰盘（flange）上。
+  claim_scope: basic_fact
+  accessed_date: null
+- evidence_id: evd-rotary-hoe-003
+  field: 创作过程/专利
+  source_id: ch31-commonwealth
+  source_span: L306
+  original_quote: 在第一次世界大战后，他为自己设计的带有五个旋转式锄耕机叶片的一个机器和一台内燃机申请了专利。
+  claim_scope: basic_fact
+  accessed_date: null
+- evidence_id: evd-rotary-hoe-004
+  field: 创作过程/公司
+  source_id: ch31-commonwealth
+  source_span: L306
+  original_quote: 1922年，霍华德成立了澳大利亚自动耕耘机有限公司（Austral Auto Cultivators Pty. Ltd），后来被称为霍华德自动耕作机公司（Howard Auto Cultivators）。
+  claim_scope: basic_fact
+  accessed_date: null
+- evidence_id: evd-rotary-hoe-005
+  field: 创作过程/全球
+  source_id: ch31-commonwealth
+  source_span: L306
+  original_quote: 为了满足全球日益增长的对旋转锄需求，他在英国成立了旋转锄有限公司（Rotary Hoes Ltd），并在世界各地设立了分公司。
+  claim_scope: basic_fact
+  accessed_date: null

@@ -1,0 +1,32 @@
+# 证据表 · metaxas
+# 生成：scripts/build_evidence.py（evidence_id / source_id / source_span / original_quote 不要手改）
+# 手填：field =「<字段组>/<项目>」，claim_scope = 五级之一
+# 空 field 或空 claim_scope 视为未登记，check_evidence.py 报 E。
+schema_version: 1
+kind: evidence-table
+ku_id: persons/metaxas.md
+ku_type: person
+doc_id: ch24-western-southern-europe
+independence_group: book_ch24-western-southern-europe
+evidence:
+- evidence_id: evd-metaxas-001
+  field: 基本信息/任期
+  source_id: ch24-western-southern-europe
+  source_span: L814
+  original_quote: 1936年，右翼将军伊万尼斯·梅塔克萨斯（Ioannis Metaxas）成为总理，说服国王暂停宪法中关键条款的实施，从而使得自己能够建立独裁统治并一直持续到1941年他去世之时。
+  claim_scope: basic_fact
+  accessed_date: null
+- evidence_id: evd-metaxas-002
+  field: 创作过程/意识形态
+  source_id: ch24-western-southern-europe
+  source_span: L814
+  original_quote: 和他们一样，他重拾过去的价值观，赞美古希腊，特别是斯巴达人的成就，试图把这些价值观与中世纪拜占庭帝国的价值观结合，并将其融入他称之为“第三希腊文明”（Third Hellenic Civilization）的新的民族主义视野中去。
+  claim_scope: basic_fact
+  accessed_date: null
+- evidence_id: evd-metaxas-003
+  field: 创作过程/组织
+  source_id: ch24-western-southern-europe
+  source_span: L816
+  original_quote: 他学习墨索里尼和希特勒的做法，建立了一个“国家青年组织”（Ethniki Organosis Neolaeas），简称“EON”。
+  claim_scope: basic_fact
+  accessed_date: null

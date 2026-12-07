@@ -1,0 +1,53 @@
+# 证据表 · lucien-henry
+# 生成：scripts/build_evidence.py（evidence_id / source_id / source_span / original_quote 不要手改）
+# 手填：field =「<字段组>/<项目>」，claim_scope = 五级之一
+# 空 field 或空 claim_scope 视为未登记，check_evidence.py 报 E。
+schema_version: 1
+kind: evidence-table
+ku_id: persons/lucien-henry.md
+ku_type: person
+doc_id: ch14-canada-australia-nz
+independence_group: book_ch14-canada-australia-nz
+evidence:
+- evidence_id: evd-lucien-henry-001
+  field: 题名/中文名
+  source_id: ch14-canada-australia-nz
+  source_span: L250
+  original_quote: 学院里一位表现突出的教师是法国流亡者吕西安·亨利（Lucien Henry, 1850—1896年），他是从附近的法国流亡地加多利来到澳大利亚的。
+  claim_scope: basic_fact
+  accessed_date: null
+- evidence_id: evd-lucien-henry-002
+  field: 创作过程/师承
+  source_id: ch14-canada-australia-nz
+  source_span: L250
+  original_quote: 他在法国时曾经师从建筑师维欧勒·勒·杜克（Viollet-le-Duc），后来因为是1871年巴黎公社的活跃分子被判处死刑，被流放到了加多利。
+  claim_scope: basic_fact
+  accessed_date: null
+- evidence_id: evd-lucien-henry-003
+  field: 创作过程/柱式
+  source_id: ch14-canada-australia-nz
+  source_span: L250
+  original_quote: 亨利以其别具一格的装饰柱式而著称，这种柱式采用了澳大利亚原生动植物图样。
+  claim_scope: basic_fact
+  accessed_date: null
+- evidence_id: evd-lucien-henry-004
+  field: 创作过程/民族艺术
+  source_id: ch14-canada-australia-nz
+  source_span: L250
+  original_quote: 他拒绝采用希腊罗马式传统，并试图创造一种不委身于欧洲先例的民族艺术。
+  claim_scope: basic_fact
+  accessed_date: null
+- evidence_id: evd-lucien-henry-005
+  field: 创作过程/著述
+  source_id: ch14-canada-australia-nz
+  source_span: L250
+  original_quote: 在作于1888年的文章《澳大利亚艺术》（Australian Art）中，亨利品鉴了各种本土植物、花卉和灌木，认为它们可以在澳大利亚民族装饰艺术的创造中取代希腊罗马式范例。
+  claim_scope: basic_fact
+  accessed_date: null
+- evidence_id: evd-lucien-henry-006
+  field: 创作过程/传承
+  source_id: ch14-canada-australia-nz
+  source_span: L250
+  original_quote: 他的影响通过他的学生们得以扩大，他们在毕业后相继成为装饰艺术家或教师。
+  claim_scope: basic_fact
+  accessed_date: null

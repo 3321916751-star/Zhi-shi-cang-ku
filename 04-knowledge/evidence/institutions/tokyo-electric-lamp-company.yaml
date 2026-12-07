@@ -1,0 +1,39 @@
+# 证据表 · tokyo-electric-lamp-company
+# 生成：scripts/build_evidence.py（evidence_id / source_id / source_span / original_quote 不要手改）
+# 手填：field =「<字段组>/<项目>」，claim_scope = 五级之一
+# 空 field 或空 claim_scope 视为未登记，check_evidence.py 报 E。
+schema_version: 1
+kind: evidence-table
+ku_id: institutions/tokyo-electric-lamp-company.md
+ku_type: institution
+doc_id: ch36-asia-japan
+independence_group: book_ch36-asia-japan
+evidence:
+- evidence_id: evd-tokyo-electric-lamp-company-001
+  field: 创作过程/台灯
+  source_id: ch36-asia-japan
+  source_span: L106
+  original_quote: 一战前，隶属于美国通用电气公司的东京电灯公司为日本生产了大量的家居台灯。
+  claim_scope: basic_fact
+  accessed_date: null
+- evidence_id: evd-tokyo-electric-lamp-company-002
+  field: 创作过程/专利到期
+  source_id: ch36-asia-japan
+  source_span: L106
+  original_quote: 当通用电气于1927钨丝台灯专利到期后，新兴日本公司进入该市场，囊括了广泛的电力产品和家用电力产品。
+  claim_scope: basic_fact
+  accessed_date: null
+- evidence_id: evd-tokyo-electric-lamp-company-003
+  field: 创作过程/自给
+  source_id: ch36-asia-japan
+  source_span: L106
+  original_quote: 到1931年，东京电灯公司已经拥有大量自给自足的工厂，用以生产从电灯零件到包装的所有产品。
+  claim_scope: basic_fact
+  accessed_date: null
+- evidence_id: evd-tokyo-electric-lamp-company-004
+  field: 创作过程/生产收益
+  source_id: ch36-asia-japan
+  source_span: L106
+  original_quote: 通常来说，公司并未从设计师的设计中受益，其大部分收益来源于高效的生产方法。
+  claim_scope: basic_fact
+  accessed_date: null

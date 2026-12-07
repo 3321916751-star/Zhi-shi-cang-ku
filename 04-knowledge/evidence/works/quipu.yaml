@@ -1,0 +1,39 @@
+# 证据表 · quipu
+# 生成：scripts/build_evidence.py（evidence_id / source_id / source_span / original_quote 不要手改）
+# 手填：field =「<字段组>/<项目>」，claim_scope = 五级之一
+# 空 field 或空 claim_scope 视为未登记，check_evidence.py 报 E。
+schema_version: 1
+kind: evidence-table
+ku_id: works/quipu.md
+ku_type: work
+doc_id: ch07-cultural-encounters
+independence_group: book_ch07-cultural-encounters
+evidence:
+- evidence_id: evd-quipu-001
+  field: 基本信息/类别
+  source_id: ch07-cultural-encounters
+  source_span: L70
+  original_quote: 印加文明中最独特的工具不是由黏土、金属或其他硬质材料制作的，而是一种叫作Quipu的 结绳记事的记录工具，它是由美洲驼或羊驼的毛或棉纱捻织出来的彩色结绳。
+  claim_scope: source_claim
+  accessed_date: null
+- evidence_id: evd-quipu-002
+  field: 创作过程/记数
+  source_id: ch07-cultural-encounters
+  source_span: L70
+  original_quote: 绳结的数量代表了事情的数量，而不同的颜色可能代表了非数值类的信息，其含义还需人们进行继续解读。
+  claim_scope: source_claim
+  accessed_date: null
+- evidence_id: evd-quipu-003
+  field: 创作过程/表意
+  source_id: ch07-cultural-encounters
+  source_span: L70
+  original_quote: 最近有学者提出，绳结可能也包含着语义信息。
+  claim_scope: interpretive_claim
+  accessed_date: null
+- evidence_id: evd-quipu-004
+  field: 评价与研究/专业人员
+  source_id: ch07-cultural-encounters
+  source_span: L70
+  original_quote: 编织、解码绳结需要特殊的专家，他们被称为“结绳官”（Quipucamayocs）。
+  claim_scope: basic_fact
+  accessed_date: null

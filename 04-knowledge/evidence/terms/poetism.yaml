@@ -1,0 +1,32 @@
+# 证据表 · poetism
+# 生成：scripts/build_evidence.py（evidence_id / source_id / source_span / original_quote 不要手改）
+# 手填：field =「<字段组>/<项目>」，claim_scope = 五级之一
+# 空 field 或空 claim_scope 视为未登记，check_evidence.py 报 E。
+schema_version: 1
+kind: evidence-table
+ku_id: terms/poetism.md
+ku_type: term
+doc_id: ch25-central-eastern-europe
+independence_group: book_ch25-central-eastern-europe
+evidence:
+- evidence_id: evd-poetism-001
+  field: 基本信息/性质
+  source_id: ch25-central-eastern-europe
+  source_span: L199
+  original_quote: 泰格于1924年将这种理念融入他包含社会与审美两个维度的诗学主义（Poetism）理论中。
+  claim_scope: basic_fact
+  accessed_date: null
+- evidence_id: evd-poetism-002
+  field: 创作过程/构成主义
+  source_id: ch25-central-eastern-europe
+  source_span: L199
+  original_quote: 泰格为此将构成主义（Constructivism）中政治和思想的严谨性与诗学主义的自由和诗性并列而论。
+  claim_scope: basic_fact
+  accessed_date: null
+- evidence_id: evd-poetism-003
+  field: 评价与研究/定位
+  source_id: ch25-central-eastern-europe
+  source_span: L199
+  original_quote: 他相信构成主义是生活的基础，而诗学主义是“生命之冠”，后者代表着诗性的崇高，其目的是愉悦而非政治。
+  claim_scope: basic_fact
+  accessed_date: null

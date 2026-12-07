@@ -1,0 +1,32 @@
+# 证据表 · mexican-centenary-1910
+# 生成：scripts/build_evidence.py（evidence_id / source_id / source_span / original_quote 不要手改）
+# 手填：field =「<字段组>/<项目>」，claim_scope = 五级之一
+# 空 field 或空 claim_scope 视为未登记，check_evidence.py 报 E。
+schema_version: 1
+kind: evidence-table
+ku_id: events/mexican-centenary-1910.md
+ku_type: event
+doc_id: ch29-latin-america-caribbean
+independence_group: book_ch29-latin-america-caribbean
+evidence:
+- evidence_id: evd-mexican-centenary-1910-001
+  field: 创作过程/筹备
+  source_id: ch29-latin-america-caribbean
+  source_span: L180
+  original_quote: 1910 年，为了庆祝墨西哥独立一百周年，迪亚斯准备举行一场盛大的庆典，来展现该国取得的进步成就。
+  claim_scope: basic_fact
+  accessed_date: null
+- evidence_id: evd-mexican-centenary-1910-002
+  field: 创作过程/方案
+  source_id: ch29-latin-america-caribbean
+  source_span: L180
+  original_quote: 除了落成一些新公园和纪念碑之外，迪亚斯引进了不少工业项目，并成立了一个国立大学，还开始建设一座全新的宏伟的立法院（Legislative Palace）。
+  claim_scope: basic_fact
+  accessed_date: null
+- evidence_id: evd-mexican-centenary-1910-003
+  field: 创作过程/缺席
+  source_id: ch29-latin-america-caribbean
+  source_span: L180
+  original_quote: 与其他拉丁美洲国家的百年庆典不同，墨西哥并没有打算展示国内的工业产品。
+  claim_scope: basic_fact
+  accessed_date: null

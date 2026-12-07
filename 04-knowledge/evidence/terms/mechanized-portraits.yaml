@@ -1,0 +1,32 @@
+# 证据表 · mechanized-portraits
+# 生成：scripts/build_evidence.py（evidence_id / source_id / source_span / original_quote 不要手改）
+# 手填：field =「<字段组>/<项目>」，claim_scope = 五级之一
+# 空 field 或空 claim_scope 视为未登记，check_evidence.py 报 E。
+schema_version: 1
+kind: evidence-table
+ku_id: terms/mechanized-portraits.md
+ku_type: term
+doc_id: ch18-avant-garde
+independence_group: book_ch18-avant-garde
+evidence:
+- evidence_id: evd-mechanized-portraits-001
+  field: 基本信息/作者
+  source_id: ch18-avant-garde
+  source_span: L613
+  original_quote: 皮比亚为《291》创作了一组他称之为“机械化”的肖像画，像杜尚的作品“Apolinère Enameled”一样，“机械化”的肖像是人的替代物，经常带有性暗示。
+  claim_scope: basic_fact
+  accessed_date: null
+- evidence_id: evd-mechanized-portraits-002
+  field: 创作过程/方法
+  source_id: ch18-avant-garde
+  source_span: L613
+  original_quote: 皮比亚自己代表斯蒂格利茨作为一个破碎的波纹管相机，在工作状态下由汽车制动器在空挡中变速。
+  claim_scope: basic_fact
+  accessed_date: null
+- evidence_id: evd-mechanized-portraits-003
+  field: 创作过程/意味
+  source_id: ch18-avant-garde
+  source_span: L613
+  original_quote: 随附的文字“这里，斯蒂格利茨，信仰和爱”表明了对图像的性解释，就像杜尚的作品中将阿波利奈尔用床来隐喻一样（图18.23）。
+  claim_scope: basic_fact
+  accessed_date: null

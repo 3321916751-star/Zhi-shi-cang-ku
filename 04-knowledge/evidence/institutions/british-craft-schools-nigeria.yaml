@@ -1,0 +1,32 @@
+# 证据表 · british-craft-schools-nigeria
+# 生成：scripts/build_evidence.py（evidence_id / source_id / source_span / original_quote 不要手改）
+# 手填：field =「<字段组>/<项目>」，claim_scope = 五级之一
+# 空 field 或空 claim_scope 视为未登记，check_evidence.py 报 E。
+schema_version: 1
+kind: evidence-table
+ku_id: institutions/british-craft-schools-nigeria.md
+ku_type: institution
+doc_id: ch33-africa
+independence_group: book_ch33-africa
+evidence:
+- evidence_id: evd-british-craft-schools-nigeria-001
+  field: 创作过程/课程
+  source_id: ch33-africa
+  source_span: L99
+  original_quote: 英国政府的学校在尼日利亚培训学生制作家具、办公室设备、鞋子以及一些工具，同样也培训装订技术。
+  claim_scope: basic_fact
+  accessed_date: null
+- evidence_id: evd-british-craft-schools-nigeria-002
+  field: 创作过程/工厂
+  source_id: ch33-africa
+  source_span: L99
+  original_quote: 在农村地区，手工艺人和技工受雇于政府开办的工厂，包括铁路、公共工程部门和印刷业。
+  claim_scope: basic_fact
+  accessed_date: null
+- evidence_id: evd-british-craft-schools-nigeria-003
+  field: 创作过程/掌控
+  source_id: ch33-africa
+  source_span: L99
+  original_quote: 手工艺人逐步熟练掌控机械设备，并最终取代了许多欧洲工人。
+  claim_scope: basic_fact
+  accessed_date: null

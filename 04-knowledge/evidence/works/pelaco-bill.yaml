@@ -1,0 +1,53 @@
+# 证据表 · pelaco-bill
+# 生成：scripts/build_evidence.py（evidence_id / source_id / source_span / original_quote 不要手改）
+# 手填：field =「<字段组>/<项目>」，claim_scope = 五级之一
+# 空 field 或空 claim_scope 视为未登记，check_evidence.py 报 E。
+schema_version: 1
+kind: evidence-table
+ku_id: works/pelaco-bill.md
+ku_type: work
+doc_id: ch31-commonwealth
+independence_group: book_ch31-commonwealth
+evidence:
+- evidence_id: evd-pelaco-bill-001
+  field: 创作过程/商标
+  source_id: ch31-commonwealth
+  source_span: L434
+  original_quote: 在诺斯菲尔德的广告海报中，值得注意的是他为一家衬衫制造商佩拉科（Pelaco）设计的海报，这家公司采用了一个地道的土著人穆尔格·弗雷德（Mulga Fred）的形象作为商标。
+  claim_scope: basic_fact
+  accessed_date: null
+- evidence_id: evd-pelaco-bill-002
+  field: 创作过程/绘制
+  source_id: ch31-commonwealth
+  source_span: L434
+  original_quote: 不过，设计师并没有将弗雷德画成一个近乎裸露的原始人，而是让他穿着正式衬衫，并用装饰线连接着一段故意写错的洋泾浜英语，上面用标准演说字体（standard speech）写着，诸如“我想，他们适合”（Mine tink it, they fit）。
+  claim_scope: basic_fact
+  accessed_date: null
+- evidence_id: evd-pelaco-bill-003
+  field: 创作过程/变化
+  source_id: ch31-commonwealth
+  source_span: L434
+  original_quote: 不过，在佩拉科的某些广告中，穆尔格·弗雷德仅穿衬衫，戴着一顶草帽，没有穿裤子，而在其他广告中他都穿戴整齐。
+  claim_scope: basic_fact
+  accessed_date: null
+- evidence_id: evd-pelaco-bill-004
+  field: 创作过程/广告牌
+  source_id: ch31-commonwealth
+  source_span: L434
+  original_quote: 其中有个广告牌，弗雷德穿着全套的板球装，融入白人的世界；而在另一幅诺斯菲尔德的海报中，他怒目圆睁，保持着凶狠的姿势，从工厂建筑上出现，一只手准备投掷飞镖，另一只手握着几个飞镖（图31.08）。
+  claim_scope: basic_fact
+  accessed_date: null
+- evidence_id: evd-pelaco-bill-005
+  field: 创作过程/类比
+  source_id: ch31-commonwealth
+  source_span: L436
+  original_quote: 佩拉科选择穆尔格·弗雷德化身为广告中的佩拉科·比尔（Pelaco Bill），非常类似于美国指代黑人社会的标志，例如耶米玛阿姨（Aunt Jemimah）和本叔叔（Uncle Ben）。
+  claim_scope: basic_fact
+  accessed_date: null
+- evidence_id: evd-pelaco-bill-006
+  field: 创作过程/替换
+  source_id: ch31-commonwealth
+  source_span: L436
+  original_quote: 几年中，穆尔格·弗雷德的形象通过海报、广告牌、购物点陈列和新闻广告等进行了广泛的宣传，后来一个名为帕特里夏·塔克韦尔（Patricia Tuckwell）的著名白人女模特取代了他，她被称作“斑比·史密斯”（Bambi Shmith），并且洋泾浜英语也替换成了升级版的复制线与标准散文字体（standard prose）的结合。
+  claim_scope: basic_fact
+  accessed_date: null

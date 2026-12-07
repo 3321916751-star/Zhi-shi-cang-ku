@@ -1,0 +1,32 @@
+# 证据表 · lucian-bernhard-billboards
+# 生成：scripts/build_evidence.py（evidence_id / source_id / source_span / original_quote 不要手改）
+# 手填：field =「<字段组>/<项目>」，claim_scope = 五级之一
+# 空 field 或空 claim_scope 视为未登记，check_evidence.py 报 E。
+schema_version: 1
+kind: evidence-table
+ku_id: persons/lucian-bernhard-billboards.md
+ku_type: person
+doc_id: ch28-united-states
+independence_group: book_ch28-united-states
+evidence:
+- evidence_id: evd-lucian-bernhard-billboards-001
+  field: 创作过程/赴美
+  source_id: ch28-united-states
+  source_span: L862
+  original_quote: 卢西安·伯恩哈德是战前德国的“商品海报”运动中的重要的海报艺术家，20世纪20年代来到纽约，但作为一名平面设计师他很难找到工作，因为美国广告公司认为他的作品对客户而言太过超前。
+  claim_scope: basic_fact
+  accessed_date: null
+- evidence_id: evd-lucian-bernhard-billboards-002
+  field: 创作过程/困境
+  source_id: ch28-united-states
+  source_span: L862
+  original_quote: 伯恩哈德确实也得到了一些公司订单，他为REM止咳糖浆公司和阿莫科（石油）公司制作每个月的户外广告牌，差不多持续了20年。
+  claim_scope: basic_fact
+  accessed_date: null
+- evidence_id: evd-lucian-bernhard-billboards-003
+  field: 创作过程/客户
+  source_id: ch28-united-states
+  source_span: L862
+  original_quote: 其他偶尔设计现代风格广告牌的欧洲设计师还有阿列克谢·布罗多维奇、桑迪·沙文斯基、A.M.卡桑德拉和埃里克·尼奇（Eric Nitsche, 1908—1998）。
+  claim_scope: basic_fact
+  accessed_date: null

@@ -1,0 +1,39 @@
+# 证据表 · art-workers-guild
+# 生成：scripts/build_evidence.py（evidence_id / source_id / source_span / original_quote 不要手改）
+# 手填：field =「<字段组>/<项目>」，claim_scope = 五级之一
+# 空 field 或空 claim_scope 视为未登记，check_evidence.py 报 E。
+schema_version: 1
+kind: evidence-table
+ku_id: institutions/art-workers-guild.md
+ku_type: institution
+doc_id: ch10-arts-crafts
+independence_group: book_ch10-arts-crafts
+evidence:
+- evidence_id: evd-art-workers-guild-001
+  field: 创作过程/目的
+  source_id: ch10-arts-crafts
+  source_span: L209
+  original_quote: 1884年，工作于诺曼·肖（Norman Shaw）设计事务所的一群年轻设计师和设计助理决定成立“艺术工作者协会”（Art Workers' Guild），以促进艺术家、建筑师、手工艺人之间的合作，相对于更加专业的组织，如“皇家艺术学会”（the Royal Society of Arts）和“伦敦建筑师协会”（the Institute of British Architects），提供另一种选择。
+  claim_scope: basic_fact
+  accessed_date: null
+- evidence_id: evd-art-workers-guild-002
+  field: 创作过程/关联群体
+  source_id: ch10-arts-crafts
+  source_span: L209
+  original_quote: 一群被称作“第十五”（The Fifteen）的艺术家加入该协会，他们由路易斯·戴依组织起来讨论对于日常生活而言艺术与设计之间的关系。
+  claim_scope: basic_fact
+  accessed_date: null
+- evidence_id: evd-art-workers-guild-003
+  field: 基本信息/成员
+  source_id: ch10-arts-crafts
+  source_span: L211
+  original_quote: 最初，协会成员均为男性，认为这主要是一个研讨群体，是一个发表关于技术与风格内容演讲的平台。
+  claim_scope: basic_fact
+  accessed_date: null
+- evidence_id: evd-art-workers-guild-004
+  field: 评价与研究/定位
+  source_id: ch10-arts-crafts
+  source_span: L211
+  original_quote: 实际上，它从未像它的成立者所相信的那样，公开主张消解艺术与手工艺之间的等级。
+  claim_scope: source_claim
+  accessed_date: null

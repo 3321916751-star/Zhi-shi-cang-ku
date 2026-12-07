@@ -1,0 +1,25 @@
+# 证据表 · simultaneous-poem
+# 生成：scripts/build_evidence.py（evidence_id / source_id / source_span / original_quote 不要手改）
+# 手填：field =「<字段组>/<项目>」，claim_scope = 五级之一
+# 空 field 或空 claim_scope 视为未登记，check_evidence.py 报 E。
+schema_version: 1
+kind: evidence-table
+ku_id: terms/simultaneous-poem.md
+ku_type: term
+doc_id: ch18-avant-garde
+independence_group: book_ch18-avant-garde
+evidence:
+- evidence_id: evd-simultaneous-poem-001
+  field: 基本信息/发表
+  source_id: ch18-avant-garde
+  source_span: L565
+  original_quote: 杂志最具创新性的贡献是其出版的理查德·胡森贝克、马塞 尔·简科和特里斯坦·扎拉的“同时诗”（poème simultanée）。
+  claim_scope: basic_fact
+  accessed_date: null
+- evidence_id: evd-simultaneous-poem-002
+  field: 创作过程/形式
+  source_id: ch18-avant-garde
+  source_span: L565
+  original_quote: 题为“海军上将寻找出租的房子”（L'Amiral cherche une maison à louer），这首诗的排版是普通的，但其布局描绘了三位诗人的独立的声音，并回忆起了一个乐谱。
+  claim_scope: basic_fact
+  accessed_date: null

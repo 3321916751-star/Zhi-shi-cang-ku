@@ -1,0 +1,46 @@
+# 证据表 · morris-textile-dyeing
+# 生成：scripts/build_evidence.py（evidence_id / source_id / source_span / original_quote 不要手改）
+# 手填：field =「<字段组>/<项目>」，claim_scope = 五级之一
+# 空 field 或空 claim_scope 视为未登记，check_evidence.py 报 E。
+schema_version: 1
+kind: evidence-table
+ku_id: procedures/morris-textile-dyeing.md
+ku_type: procedure
+doc_id: ch10-arts-crafts
+independence_group: book_ch10-arts-crafts
+evidence:
+- evidence_id: evd-morris-textile-dyeing-001
+  field: 创作过程/合作
+  source_id: ch10-arts-crafts
+  source_span: L92
+  original_quote: 在公司的壁纸产品具备了坚实的基础之后，莫里斯又对织物设计产生了兴趣，最终他与斯塔福德郡（Staffordshire）的商业纺织印刷商托马斯·瓦德（Tomas Wardle, 1831—1909年）建立起密切的合作关系。
+  claim_scope: basic_fact
+  accessed_date: null
+- evidence_id: evd-morris-textile-dyeing-002
+  field: 基本信息/启动
+  source_id: ch10-arts-crafts
+  source_span: L92
+  original_quote: 1876年，他在伦敦建立了自己的印染工作室。
+  claim_scope: basic_fact
+  accessed_date: null
+- evidence_id: evd-morris-textile-dyeing-003
+  field: 创作过程/技术
+  source_id: ch10-arts-crafts
+  source_span: L92
+  original_quote: 受南肯辛顿博物馆中历史上的纺织品的丰富颜色所启发，莫里斯学习使用自然染料，将古代配方与现代技术结合起来。
+  claim_scope: source_claim
+  accessed_date: null
+- evidence_id: evd-morris-textile-dyeing-004
+  field: 创作过程/搬迁
+  source_id: ch10-arts-crafts
+  source_span: L94
+  original_quote: 1881年，商行搬到了莫顿修道院（Merton Abbey），一个位于萨里（Surrey）靠近旺德尔河（River Wandle）的老纺织品印刷厂，莫里斯开始印制他自己的印花棉布。
+  claim_scope: basic_fact
+  accessed_date: null
+- evidence_id: evd-morris-textile-dyeing-005
+  field: 评价与研究/特点
+  source_id: ch10-arts-crafts
+  source_span: L94
+  original_quote: 与商会的其他批量生产的产品不同，编织工作室里的产品都是用手工完成的。
+  claim_scope: basic_fact
+  accessed_date: null

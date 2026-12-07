@@ -1,0 +1,32 @@
+# 证据表 · richard-paul-lohse
+# 生成：scripts/build_evidence.py（evidence_id / source_id / source_span / original_quote 不要手改）
+# 手填：field =「<字段组>/<项目>」，claim_scope = 五级之一
+# 空 field 或空 claim_scope 视为未登记，check_evidence.py 报 E。
+schema_version: 1
+kind: evidence-table
+ku_id: persons/richard-paul-lohse.md
+ku_type: person
+doc_id: ch24-western-southern-europe
+independence_group: book_ch24-western-southern-europe
+evidence:
+- evidence_id: evd-richard-paul-lohse-001
+  field: 基本信息/身份
+  source_id: ch24-western-southern-europe
+  source_span: L563
+  original_quote: 在美国之行前不久，达兰雇用了理查德·保罗·洛斯（Richard Paul Lohse, 1902—1988）。
+  claim_scope: basic_fact
+  accessed_date: null
+- evidence_id: evd-richard-paul-lohse-002
+  field: 创作过程/理论
+  source_id: ch24-western-southern-europe
+  source_span: L581
+  original_quote: 他吸收了马克斯·达兰对“广告策划”（planned advertising）的重视和斯坦科夫斯基的工业制图方法，他开始考虑将绘画视作一种客观策划的形式，其中画布上的元素根据一系列规则或原则进行排列。
+  claim_scope: basic_fact
+  accessed_date: null
+- evidence_id: evd-richard-paul-lohse-003
+  field: 创作过程/组织
+  source_id: ch24-western-southern-europe
+  source_span: L583
+  original_quote: 除此之外，1933年，他成为独立平面设计师协会的联合创始人，该协会在1938年正式成为官方认可的瑞士平面设计师协会。
+  claim_scope: basic_fact
+  accessed_date: null

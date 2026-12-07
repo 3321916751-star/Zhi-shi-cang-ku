@@ -1,0 +1,32 @@
+# 证据表 · japanese-horizontal-writing
+# 生成：scripts/build_evidence.py（evidence_id / source_id / source_span / original_quote 不要手改）
+# 手填：field =「<字段组>/<项目>」，claim_scope = 五级之一
+# 空 field 或空 claim_scope 视为未登记，check_evidence.py 报 E。
+schema_version: 1
+kind: evidence-table
+ku_id: events/japanese-horizontal-writing.md
+ku_type: event
+doc_id: ch36-asia-japan
+independence_group: book_ch36-asia-japan
+evidence:
+- evidence_id: evd-japanese-horizontal-writing-001
+  field: 创作过程/横排
+  source_id: ch36-asia-japan
+  source_span: L210
+  original_quote: 但到20世纪20年代，作为更宏伟的现代化进程的一部分，排字机有时候打印西文时需要水平印刷文本。
+  claim_scope: basic_fact
+  accessed_date: null
+- evidence_id: evd-japanese-horizontal-writing-002
+  field: 创作过程/不连贯
+  source_id: ch36-asia-japan
+  source_span: L210
+  original_quote: 由于并没有明文规定水平阅读是从左到右还是右到左，排字机的文字有时候并不连贯。
+  claim_scope: basic_fact
+  accessed_date: null
+- evidence_id: evd-japanese-horizontal-writing-003
+  field: 创作过程/规定
+  source_id: ch36-asia-japan
+  source_span: L210
+  original_quote: 理查德·阿米蒂奇指出，第二次世界大战时，日本政府规定文字阅读须从左到右水平阅读，这一问题才圆满解决了。
+  claim_scope: basic_fact
+  accessed_date: null

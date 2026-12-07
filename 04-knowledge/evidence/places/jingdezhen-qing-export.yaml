@@ -1,0 +1,32 @@
+# 证据表 · jingdezhen-qing-export
+# 生成：scripts/build_evidence.py（evidence_id / source_id / source_span / original_quote 不要手改）
+# 手填：field =「<字段组>/<项目>」，claim_scope = 五级之一
+# 空 field 或空 claim_scope 视为未登记，check_evidence.py 报 E。
+schema_version: 1
+kind: evidence-table
+ku_id: places/jingdezhen-qing-export.md
+ku_type: place
+doc_id: ch07-cultural-encounters
+independence_group: book_ch07-cultural-encounters
+evidence:
+- evidence_id: evd-jingdezhen-qing-export-001
+  field: 基本信息/地位
+  source_id: ch07-cultural-encounters
+  source_span: L434
+  original_quote: 位于江西省东北部的景德镇是当时中国最大的瓷器生产地，这里生产了数量巨大并在日后被世界统称为“china”的瓷器。
+  claim_scope: basic_fact
+  accessed_date: null
+- evidence_id: evd-jingdezhen-qing-export-002
+  field: 评价与研究/市场地位
+  source_id: ch07-cultural-encounters
+  source_span: L434
+  original_quote: 随着 16 世纪国际贸易规模的不断扩大，中国以超越欧洲的制瓷技术和设计水平在世界陶瓷 市场中成为佼佼者。
+  claim_scope: source_claim
+  accessed_date: null
+- evidence_id: evd-jingdezhen-qing-export-003
+  field: 创作过程/生产工艺
+  source_id: ch07-cultural-encounters
+  source_span: L434
+  original_quote: 受益于模块化的生产工艺，中国人将海量的瓷器卖向欧洲，欧洲人也第一次见识到中国的系列产品。
+  claim_scope: source_claim
+  accessed_date: null

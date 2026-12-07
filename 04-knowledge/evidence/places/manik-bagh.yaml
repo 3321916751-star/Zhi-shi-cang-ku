@@ -1,0 +1,32 @@
+# 证据表 · manik-bagh
+# 生成：scripts/build_evidence.py（evidence_id / source_id / source_span / original_quote 不要手改）
+# 手填：field =「<字段组>/<项目>」，claim_scope = 五级之一
+# 空 field 或空 claim_scope 视为未登记，check_evidence.py 报 E。
+schema_version: 1
+kind: evidence-table
+ku_id: places/manik-bagh.md
+ku_type: place
+doc_id: ch34-asia-india-burma
+independence_group: book_ch34-asia-india-burma
+evidence:
+- evidence_id: evd-manik-bagh-001
+  field: 创作过程/代表
+  source_id: ch34-asia-india-burma
+  source_span: L81
+  original_quote: 在以欧洲现代风格设计的宫殿中，最具代表性的当属马尼克花园（Manik Bagh），这是印多尔王公叶什旺特·饶·霍尔卡尔二世（Maharaja Yeshwant Rao Holkar II）及其夫人的住所。
+  claim_scope: basic_fact
+  accessed_date: null
+- evidence_id: evd-manik-bagh-002
+  field: 创作过程/建筑师
+  source_id: ch34-asia-india-burma
+  source_span: L81
+  original_quote: 这座宫殿的建筑师是德意志制造联盟创立者赫尔曼·穆特修斯的儿子，德国人埃卡特·穆特修斯（Eckart Muthesius, 1904—1989）。
+  claim_scope: basic_fact
+  accessed_date: null
+- evidence_id: evd-manik-bagh-003
+  field: 创作过程/家具
+  source_id: ch34-asia-india-burma
+  source_span: L91
+  original_quote: Corbusier）和贝里安（Perriand）的长躺椅，装饰有几何纹样的地毯则由法国家具及地毯设计师伊凡·达·希瓦尔·布鲁恩斯（Ivan Da Silva Bruhns, 1881—1980）设计（图34.02）。
+  claim_scope: basic_fact
+  accessed_date: null

@@ -1,0 +1,35 @@
+# 证据表 · shanghai-modern-bibliography
+# 生成：scripts/build_evidence.py（evidence_id / source_id / source_span / original_quote 不要手改）
+# 手填：field =「<字段组>/<项目>」，claim_scope = 五级之一
+# 空 field 或空 claim_scope 视为未登记，check_evidence.py 报 E。
+schema_version: 1
+kind: evidence-table
+ku_id: publications/shanghai-modern-bibliography.md
+ku_type: publication
+doc_id: ch35-asia-china-siam
+independence_group: book_ch35-asia-china-siam
+evidence:
+- evidence_id: evd-shanghai-modern-bibliography-001
+  field: 创作过程/著作
+  source_id: ch35-asia-china-siam
+  source_span: L376
+  original_quote: 这里还有许多专著是介绍了中国的现代化进程，特别是其在上海的表现形式。
+  claim_scope: basic_fact
+  accessed_date: null
+- evidence_id: evd-shanghai-modern-bibliography-002
+  field: 创作过程/论文
+  source_id: ch35-asia-china-siam
+  source_span: L376
+  original_quote: '在乔-尼·伯尼·丹兹克（Jo-Anne Birnie Danzker）、林荫庭（Ken Lum）和郑胜天（Zheng Shengtian）等人的《摩登上海，1919—1945》（Shanghai Modern, 1919—1945）；爱德华·丹尼森（Edward Denison）和任广宇（Guang Yu Ren）的《中国 现代主义：建筑视觉与革命》（Modernism
+    in China: Architectural Visions and Revolutions）；潘翎（Lynn Pan）的《上海风格：战争中的艺术与设计》（Shanghai Style: Art and Design Between the Wars）；安娜·杰克逊（Anna Jackson）的论文《东亚的艺术装饰运动》（Art Deco in East Asia），发表于夏洛特·本顿（Charlotte
+    Benton）、蒂姆·本顿（Tim Benton）以及吉斯林·伍德（Ghislaine Wood）等人编著的《装饰艺术：1910—1939》（Art Deco, 1910—1939）中；以及叶文心（Wen-hsin Yeh）发表于《中国季刊》第150期［The China Quarterly, no. 150（June 1997）］上的文章《上海的现代性：一个共和城市的商业与文化》（Shanghai
+    Modernity: Commerce and Culture in a Republican City）。'
+  claim_scope: basic_fact
+  accessed_date: null
+- evidence_id: evd-shanghai-modern-bibliography-003
+  field: 创作过程/商业
+  source_id: ch35-asia-china-siam
+  source_span: L376
+  original_quote: '在舍曼·科克伦等人撰写的《创造南京路：上海的商业文化，1900—1945》（Inventing Nanjing Road: Commercial Culture in Shanghai, 1900—1945）中讨论了上海的商业。'
+  claim_scope: basic_fact
+  accessed_date: null

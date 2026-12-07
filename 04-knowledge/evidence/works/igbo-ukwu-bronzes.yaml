@@ -1,0 +1,32 @@
+# 证据表 · igbo-ukwu-bronzes
+# 生成：scripts/build_evidence.py（evidence_id / source_id / source_span / original_quote 不要手改）
+# 手填：field =「<字段组>/<项目>」，claim_scope = 五级之一
+# 空 field 或空 claim_scope 视为未登记，check_evidence.py 报 E。
+schema_version: 1
+kind: evidence-table
+ku_id: works/igbo-ukwu-bronzes.md
+ku_type: work
+doc_id: ch05-asia-africa-americas
+independence_group: book_ch05-asia-africa-americas
+evidence:
+- evidence_id: evd-igbo-ukwu-bronzes-001
+  field: 基本信息/年代
+  source_id: ch05-asia-africa-americas
+  source_span: L170
+  original_quote: 在尼日利亚东南部的一个小镇伊博乌科渥（Igbo-Ukwu）和其他附近的遗址考古发掘中，人们发现青铜铸造在9世纪逐渐兴盛繁荣起来， 考古学家找到了不同类型的黄铜、青铜和铁制的工艺品（图5.08）。
+  claim_scope: basic_fact
+  accessed_date: null
+- evidence_id: evd-igbo-ukwu-bronzes-002
+  field: 创作者/生产者
+  source_id: ch05-asia-africa-americas
+  source_span: L170
+  original_quote: 伊博乌科渥的铁匠率先在西非使用了铜及其合金。
+  claim_scope: basic_fact
+  accessed_date: null
+- evidence_id: evd-igbo-ukwu-bronzes-003
+  field: 版本与存世/器物种类
+  source_id: ch05-asia-africa-americas
+  source_span: L170
+  original_quote: 他们生产的日用金属物品包括盆、碗、刀、剑以及统治者坟墓中的随葬品。
+  claim_scope: basic_fact
+  accessed_date: null

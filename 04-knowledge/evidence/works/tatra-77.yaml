@@ -1,0 +1,39 @@
+# 证据表 · tatra-77
+# 生成：scripts/build_evidence.py（evidence_id / source_id / source_span / original_quote 不要手改）
+# 手填：field =「<字段组>/<项目>」，claim_scope = 五级之一
+# 空 field 或空 claim_scope 视为未登记，check_evidence.py 报 E。
+schema_version: 1
+kind: evidence-table
+ku_id: works/tatra-77.md
+ku_type: work
+doc_id: ch25-central-eastern-europe
+independence_group: book_ch25-central-eastern-europe
+evidence:
+- evidence_id: evd-tatra-77-001
+  field: 基本信息/设计者
+  source_id: ch25-central-eastern-europe
+  source_span: L152
+  original_quote: 莱德温卡设计的并于1933年推出的塔特拉77是一个重大突破，这款汽车第一个根据空气动力学原理设计，采用流线型车身并装配有后置空气冷却发动机（图25.06）。
+  claim_scope: basic_fact
+  accessed_date: null
+- evidence_id: evd-tatra-77-002
+  field: 创作过程/车身
+  source_id: ch25-central-eastern-europe
+  source_span: L152
+  original_quote: 塔特拉77车身由匈牙利工程师保罗·杰瑞（Paul Jaray, 1889—1974）设计，作为引领了流线型车身设计发展的设计师，杰瑞在特塔拉77这款多乘客的豪华汽车中，将散热片外露在车身后部作为设计的一部分。
+  claim_scope: basic_fact
+  accessed_date: null
+- evidence_id: evd-tatra-77-003
+  field: 创作过程/评价
+  source_id: ch25-central-eastern-europe
+  source_span: L152
+  original_quote: 虽然生产数量少，但是塔特拉77收到了极好的媒体评价，并且为后续的几款车型塔特拉86、塔特拉97做好了铺垫，后续两款车型有了一些改进并且被大量生产。
+  claim_scope: basic_fact
+  accessed_date: null
+- evidence_id: evd-tatra-77-004
+  field: 创作过程/争议
+  source_id: ch25-central-eastern-europe
+  source_span: L152
+  original_quote: 流线型塔特拉97在1939年德 国人占领捷克斯洛伐克之后便停止了生产，因为希特勒（Hitler）认为它与大众汽车（Volksagen）中费迪南德·保时捷（Ferdinand Porsche）的设计太过相似，而希特拉正准备大量生产后者。
+  claim_scope: basic_fact
+  accessed_date: null

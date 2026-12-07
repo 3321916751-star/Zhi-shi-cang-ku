@@ -1,0 +1,39 @@
+# 证据表 · seven-arts
+# 生成：scripts/build_evidence.py（evidence_id / source_id / source_span / original_quote 不要手改）
+# 手填：field =「<字段组>/<项目>」，claim_scope = 五级之一
+# 空 field 或空 claim_scope 视为未登记，check_evidence.py 报 E。
+schema_version: 1
+kind: evidence-table
+ku_id: institutions/seven-arts.md
+ku_type: institution
+doc_id: ch24-western-southern-europe
+independence_group: book_ch24-western-southern-europe
+evidence:
+- evidence_id: evd-seven-arts-001
+  field: 基本信息/活跃
+  source_id: ch24-western-southern-europe
+  source_span: L380
+  original_quote: 比利时建筑设计界的主流是保守主义，与 之相反的是活跃于1922年到1929年间前卫的“7艺术”运动。
+  claim_scope: basic_fact
+  accessed_date: null
+- evidence_id: evd-seven-arts-002
+  field: 创作过程/成员
+  source_id: ch24-western-southern-europe
+  source_span: L382
+  original_quote: 不同于未来派、构成主义及风格派等其他先锋运动，“7艺术”没有单一的、在其成员作品中清晰可见的视觉风格。
+  claim_scope: basic_fact
+  accessed_date: null
+- evidence_id: evd-seven-arts-003
+  field: 创作过程/立场
+  source_id: ch24-western-southern-europe
+  source_span: L382
+  original_quote: 相比于其他建筑及应用艺术领域的诸多比利时同行，他们是现代设计及批量生产的忠实拥护者。
+  claim_scope: basic_fact
+  accessed_date: null
+- evidence_id: evd-seven-arts-004
+  field: 评价与研究/定位
+  source_id: ch24-western-southern-europe
+  source_span: L382
+  original_quote: 与之相反，他们支持由社会需求决定的标准化和设计。
+  claim_scope: basic_fact
+  accessed_date: null

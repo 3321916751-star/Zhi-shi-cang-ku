@@ -1,0 +1,39 @@
+# 证据表 · radical-and-white-press
+# 生成：scripts/build_evidence.py（evidence_id / source_id / source_span / original_quote 不要手改）
+# 手填：field =「<字段组>/<项目>」，claim_scope = 五级之一
+# 空 field 或空 claim_scope 视为未登记，check_evidence.py 报 E。
+schema_version: 1
+kind: evidence-table
+ku_id: publications/radical-and-white-press.md
+ku_type: publication
+doc_id: ch33-africa
+independence_group: book_ch33-africa
+evidence:
+- evidence_id: evd-radical-and-white-press-001
+  field: 创作过程/工人先驱
+  source_id: ch33-africa
+  source_span: L357
+  original_quote: 《工人先驱》（Workers'Herald）是较为激进的报纸之一，它不定期地以四种语言发行。
+  claim_scope: basic_fact
+  accessed_date: null
+- evidence_id: evd-radical-and-white-press-002
+  field: 创作过程/工会
+  source_id: ch33-africa
+  source_span: L357
+  original_quote: 1923年，工商业工会（the Industrial and Commercial Workers' Union）正式创刊该报纸，到20世纪20年代后期，该工会已成为最重要的黑人政治组织。
+  claim_scope: basic_fact
+  accessed_date: null
+- evidence_id: evd-radical-and-white-press-003
+  field: 创作过程/白人报
+  source_id: ch33-africa
+  source_span: L359
+  original_quote: 也有许多报纸用英语和南非荷兰语为南非白人撰写文章，其中的大多数都与采矿业相联，如20世纪初首版发行的《兰德每日邮报》（the Rand Daily Mail）和《周日时光报》（the Sunday Times）。
+  claim_scope: basic_fact
+  accessed_date: null
+- evidence_id: evd-radical-and-white-press-004
+  field: 创作过程/早期报纸
+  source_id: ch33-africa
+  source_span: L359
+  original_quote: 比南非第一家报纸《开普敦公报与非洲广告主》（the Cape Town Gazette and African Advertiser）晚了近100年的时间，该报刊由两个奴隶贩子创办，于1800年出版发行。
+  claim_scope: basic_fact
+  accessed_date: null

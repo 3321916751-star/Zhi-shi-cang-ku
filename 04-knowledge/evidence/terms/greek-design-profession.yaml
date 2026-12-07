@@ -1,0 +1,32 @@
+# 证据表 · greek-design-profession
+# 生成：scripts/build_evidence.py（evidence_id / source_id / source_span / original_quote 不要手改）
+# 手填：field =「<字段组>/<项目>」，claim_scope = 五级之一
+# 空 field 或空 claim_scope 视为未登记，check_evidence.py 报 E。
+schema_version: 1
+kind: evidence-table
+ku_id: terms/greek-design-profession.md
+ku_type: term
+doc_id: ch24-western-southern-europe
+independence_group: book_ch24-western-southern-europe
+evidence:
+- evidence_id: evd-greek-design-profession-001
+  field: 基本信息/时期
+  source_id: ch24-western-southern-europe
+  source_span: L846
+  original_quote: 由于工业化和与制造有关的技术专业之间存在着国家层面上的矛盾冲突，在两次世界大战之间的几年里，设计在希腊并没有发展成一场实际活动。
+  claim_scope: basic_fact
+  accessed_date: null
+- evidence_id: evd-greek-design-profession-002
+  field: 创作过程/冲突
+  source_id: ch24-western-southern-europe
+  source_span: L846
+  original_quote: 亚戈认为这是“基础的，更成熟的职业的雏形期”。
+  claim_scope: basic_fact
+  accessed_date: null
+- evidence_id: evd-greek-design-profession-003
+  field: 创作过程/替代
+  source_id: ch24-western-southern-europe
+  source_span: L846
+  original_quote: 当需要设计的专业知识时，通常由在其他领域，如艺术——尤其是在商业艺术或与制造业更相关的工程领域里经过培训的人来提供。
+  claim_scope: basic_fact
+  accessed_date: null

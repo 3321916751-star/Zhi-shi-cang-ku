@@ -1,0 +1,32 @@
+# 证据表 · bki
+# 生成：scripts/build_evidence.py（evidence_id / source_id / source_span / original_quote 不要手改）
+# 手填：field =「<字段组>/<项目>」，claim_scope = 五级之一
+# 空 field 或空 claim_scope 视为未登记，check_evidence.py 报 E。
+schema_version: 1
+kind: evidence-table
+ku_id: institutions/bki.md
+ku_type: institution
+doc_id: ch24-western-southern-europe
+independence_group: book_ch24-western-southern-europe
+evidence:
+- evidence_id: evd-bki-001
+  field: 基本信息/成立
+  source_id: ch24-western-southern-europe
+  source_span: L36
+  original_quote: 它由一群理想主义的艺术制造商创立于1924年，被称为“BKI”，关注的重点是工业产品。
+  claim_scope: basic_fact
+  accessed_date: null
+- evidence_id: evd-bki-002
+  field: 创作过程/主张
+  source_id: ch24-western-southern-europe
+  source_span: L36
+  original_quote: BKI的创始人希望创造具有美感的产品，就像工艺美术运动的前辈那样，但他们希望通过机器生产而不是手工实现。
+  claim_scope: basic_fact
+  accessed_date: null
+- evidence_id: evd-bki-003
+  field: 创作过程/背景
+  source_id: ch24-western-southern-europe
+  source_span: L36
+  original_quote: 因此大多数制造商，尤其是家具制造业，仍继续以工坊形式进行生产。
+  claim_scope: basic_fact
+  accessed_date: null

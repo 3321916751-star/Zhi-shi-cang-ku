@@ -1,0 +1,32 @@
+# 证据表 · woodcut-groups-persecution
+# 生成：scripts/build_evidence.py（evidence_id / source_id / source_span / original_quote 不要手改）
+# 手填：field =「<字段组>/<项目>」，claim_scope = 五级之一
+# 空 field 或空 claim_scope 视为未登记，check_evidence.py 报 E。
+schema_version: 1
+kind: evidence-table
+ku_id: terms/woodcut-groups-persecution.md
+ku_type: term
+doc_id: ch35-asia-china-siam
+independence_group: book_ch35-asia-china-siam
+evidence:
+- evidence_id: evd-woodcut-groups-persecution-001
+  field: 创作过程/团体
+  source_id: ch35-asia-china-siam
+  source_span: L322
+  original_quote: 在鲁迅的鼓舞下，涌现出了许多木刻艺术家团体，但是国民政府不满他们的左翼形象，对这些团体横加迫害。
+  claim_scope: basic_fact
+  accessed_date: null
+- evidence_id: evd-woodcut-groups-persecution-002
+  field: 创作过程/宣传
+  source_id: ch35-asia-china-siam
+  source_span: L322
+  original_quote: 许多艺术家都受到了作家郭沫若（Kuo Mojo）的影响，他认为艺术首先应当是一种宣传的手段。
+  claim_scope: basic_fact
+  accessed_date: null
+- evidence_id: evd-woodcut-groups-persecution-003
+  field: 创作过程/灵感
+  source_id: ch35-asia-china-siam
+  source_span: L322
+  original_quote: 德国版画家凯绥·珂勒惠 支（Käthe Kollwitz）为激进的苏联社会主义现实主义艺术家所设计的营养不良的妇女和儿童形象，成为他们的灵感来源。
+  claim_scope: basic_fact
+  accessed_date: null

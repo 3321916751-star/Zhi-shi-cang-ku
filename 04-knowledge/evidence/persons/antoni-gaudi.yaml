@@ -1,0 +1,46 @@
+# 证据表 · antoni-gaudi
+# 生成：scripts/build_evidence.py（evidence_id / source_id / source_span / original_quote 不要手改）
+# 手填：field =「<字段组>/<项目>」，claim_scope = 五级之一
+# 空 field 或空 claim_scope 视为未登记，check_evidence.py 报 E。
+schema_version: 1
+kind: evidence-table
+ku_id: persons/antoni-gaudi.md
+ku_type: person
+doc_id: ch12-art-nouveau
+independence_group: book_ch12-art-nouveau
+evidence:
+- evidence_id: evd-antoni-gaudi-001
+  field: 题名/中文名
+  source_id: ch12-art-nouveau
+  source_span: L639
+  original_quote: （Eusebi Güell i Bacigalupi, 1846—1918 年），他是建筑师安东尼·高迪·艾·科耐特（Antoni Gaudí i Cornet，1852—1926 年）的主要支持者。
+  claim_scope: basic_fact
+  accessed_date: null
+- evidence_id: evd-antoni-gaudi-002
+  field: 创作过程/戈埃尔
+  source_id: ch12-art-nouveau
+  source_span: L639
+  original_quote: 高迪把公园设计成一个奇幻庄园，其特点是喷泉外形像龙，广场被弯曲的马赛克台阶所环绕。
+  claim_scope: basic_fact
+  accessed_date: null
+- evidence_id: evd-antoni-gaudi-003
+  field: 创作过程/住宅
+  source_id: ch12-art-nouveau
+  source_span: L639
+  original_quote: 除了戈埃尔，巴塞罗那其他那些富有的中产阶级也将他们的房屋设计委托给高迪，包括卡萨·文森（Casa Vicens, 1883—1885 年）、卡萨·卡尔文特（Casa Calvet（1898—1900 年）、卡萨·巴特罗（Casa Batlló, 1904—1906 年）。
+  claim_scope: basic_fact
+  accessed_date: null
+- evidence_id: evd-antoni-gaudi-004
+  field: 创作过程/想象力
+  source_id: ch12-art-nouveau
+  source_span: L641
+  original_quote: 无论如何，高迪与他们相区别的是他的多产和兼收并蓄的想象力，这使他创造出了不同于当时欧洲任何人的外形奇怪、装饰丰富的建 筑。
+  claim_scope: source_claim
+  accessed_date: null
+- evidence_id: evd-antoni-gaudi-005
+  field: 创作过程/圣家族
+  source_id: ch12-art-nouveau
+  source_span: L641
+  original_quote: 高迪的典范之作是至今仍未完工的圣家族大教堂（Catedral de la Sagrada Familia），对此，他从 1883 年一直工作到 1926 年他去世。
+  claim_scope: basic_fact
+  accessed_date: null

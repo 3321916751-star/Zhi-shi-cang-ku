@@ -1,0 +1,18 @@
+# 证据表 · marian-peplar
+# 生成：scripts/build_evidence.py（evidence_id / source_id / source_span / original_quote 不要手改）
+# 手填：field =「<字段组>/<项目>」，claim_scope = 五级之一
+# 空 field 或空 claim_scope 视为未登记，check_evidence.py 报 E。
+schema_version: 1
+kind: evidence-table
+ku_id: persons/marian-peplar.md
+ku_type: person
+doc_id: ch23-britain
+independence_group: book_ch23-britain
+evidence:
+- evidence_id: evd-marian-peplar-001
+  field: 基本信息/身份
+  source_id: ch23-britain
+  source_span: L166
+  original_quote: 玛丽安·佩普拉与戈登拉塞尔有限责任公司有联系，她最开始所受的是建筑师方面的专业训练，但后来的职业生涯却是设计师，她设计过垫毯、地毯和窗帘，还有装饰织品。
+  claim_scope: basic_fact
+  accessed_date: null

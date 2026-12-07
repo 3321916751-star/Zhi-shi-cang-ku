@@ -1,0 +1,46 @@
+# 证据表 · egypt-book-publishing
+# 生成：scripts/build_evidence.py（evidence_id / source_id / source_span / original_quote 不要手改）
+# 手填：field =「<字段组>/<项目>」，claim_scope = 五级之一
+# 空 field 或空 claim_scope 视为未登记，check_evidence.py 报 E。
+schema_version: 1
+kind: evidence-table
+ku_id: publications/egypt-book-publishing.md
+ku_type: publication
+doc_id: ch32-middle-east
+independence_group: book_ch32-middle-east
+evidence:
+- evidence_id: evd-egypt-book-publishing-001
+  field: 创作过程/市场
+  source_id: ch32-middle-east
+  source_span: L270
+  original_quote: 与报纸和杂志市场同时发展的，还有图书出版业。
+  claim_scope: basic_fact
+  accessed_date: null
+- evidence_id: evd-egypt-book-publishing-002
+  field: 创作过程/氛围
+  source_id: ch32-middle-east
+  source_span: L270
+  original_quote: 1922年的独立，以及中产阶级的形成共同孕育了振奋人心的学术氛围，其中为数众多的知识分子在政治、科学、艺术领域拥护自由世俗的观念。
+  claim_scope: basic_fact
+  accessed_date: null
+- evidence_id: evd-egypt-book-publishing-003
+  field: 创作过程/创作
+  source_id: ch32-middle-east
+  source_span: L270
+  original_quote: 埃及小说家、短篇小说家以及诗人采用 阿拉伯语创作的新写作市场也繁荣起来。
+  claim_scope: basic_fact
+  accessed_date: null
+- evidence_id: evd-egypt-book-publishing-004
+  field: 创作过程/设计
+  source_id: ch32-middle-east
+  source_span: L270
+  original_quote: 通常，书籍的封面更多采用文字标题而不是插图，书籍正文文本的设计倾向于遵循标准的格式。
+  claim_scope: basic_fact
+  accessed_date: null
+- evidence_id: evd-egypt-book-publishing-005
+  field: 创作过程/童书
+  source_id: ch32-middle-east
+  source_span: L270
+  original_quote: 1912年，马里夫出版公司（The Dar al-Maarif）首次出版了面向儿童的阿拉伯图画书，主要包括《苏苏》（Zouzou）和《弗弗》（Foufou）、《农民的乡村》（The Peasants' Country）和《红色女孩》（The Red Girl），封面和内页的双色插图在当时是具有创新性的。
+  claim_scope: basic_fact
+  accessed_date: null

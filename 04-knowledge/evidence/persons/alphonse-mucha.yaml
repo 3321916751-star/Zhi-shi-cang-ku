@@ -1,0 +1,47 @@
+# 证据表 · alphonse-mucha
+# 生成：scripts/build_evidence.py（evidence_id / source_id / source_span / original_quote 不要手改）
+# 手填：field =「<字段组>/<项目>」，claim_scope = 五级之一
+# 空 field 或空 claim_scope 视为未登记，check_evidence.py 报 E。
+schema_version: 1
+kind: evidence-table
+ku_id: persons/alphonse-mucha.md
+ku_type: person
+doc_id: ch12-art-nouveau
+independence_group: book_ch12-art-nouveau
+evidence:
+- evidence_id: evd-alphonse-mucha-001
+  field: 题名/中文名
+  source_id: ch12-art-nouveau
+  source_span: L231
+  original_quote: 最能展现新艺术风格的平面艺术家是阿方斯·穆夏（Alphonse Mucha, 1860—1939 年），一位 1888 年来到巴黎后在朱利安学院（Académie Julian）学习艺术的捷克人。
+  claim_scope: basic_fact
+  accessed_date: null
+- evidence_id: evd-alphonse-mucha-002
+  field: 创作过程/风格
+  source_id: ch12-art-nouveau
+  source_span: L233
+  original_quote: 这些海报往往是长而窄的幅面，每一幅都以被广告的歌剧中身着主角服装的贝恩哈特为特色。
+  claim_scope: basic_fact
+  accessed_date: null
+- evidence_id: evd-alphonse-mucha-003
+  field: 创作过程/风格
+  source_id: ch12-art-nouveau
+  source_span: L233
+  original_quote: 穆夏借用了鞭形线，这或许来自于吉玛德，将它作为文本和贝恩哈特自己的边框。
+  claim_scope: basic_fact
+  accessed_date: null
+- evidence_id: evd-alphonse-mucha-004
+  field: 创作过程/商业化
+  source_id: ch12-art-nouveau
+  source_span: L235
+  original_quote: 香槟还将穆夏的设计改编为日历、菜单和明信片。
+  claim_scope: basic_fact
+  accessed_date: null
+- evidence_id: evd-alphonse-mucha-005
+  field: 创作过程/商业化
+  source_id: ch12-art-nouveau
+  source_span: L248
+  original_quote: 他将鞭形线和装饰字体以及从中衍生出来的装饰图案商业化地汇集于一些图案书籍中，如与乔治·奥理奥勒（Georges Auriol, 1863—1938年）和毛里斯·沃讷维尔（Maurice Verneuil, 1869—1942年）合著，出版于1900年的《装饰组合》（Combinaisons Ornamentales）以及1902年的《装饰文档》（Documents
+    Décoratifs）。
+  claim_scope: basic_fact
+  accessed_date: null

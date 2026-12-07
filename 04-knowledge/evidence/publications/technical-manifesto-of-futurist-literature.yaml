@@ -1,0 +1,25 @@
+# 证据表 · technical-manifesto-of-futurist-literature
+# 生成：scripts/build_evidence.py（evidence_id / source_id / source_span / original_quote 不要手改）
+# 手填：field =「<字段组>/<项目>」，claim_scope = 五级之一
+# 空 field 或空 claim_scope 视为未登记，check_evidence.py 报 E。
+schema_version: 1
+kind: evidence-table
+ku_id: publications/technical-manifesto-of-futurist-literature.md
+ku_type: publication
+doc_id: ch18-avant-garde
+independence_group: book_ch18-avant-garde
+evidence:
+- evidence_id: evd-technical-manifesto-of-futurist-literature-001
+  field: 创作过程/语言
+  source_id: ch18-avant-garde
+  source_span: L420
+  original_quote: 在他写于1912年的《未来主义文学的技术宣言》（Technical Manifesto of Futurist Literature）中，马里内蒂呼吁破坏语法，独家采用不定式，废除副词和形容词，用标点符号和惯例的数学符号来传达运动。
+  claim_scope: basic_fact
+  accessed_date: null
+- evidence_id: evd-technical-manifesto-of-futurist-literature-002
+  field: 创作过程/符号
+  source_id: ch18-avant-garde
+  source_span: L431
+  original_quote: 用二十种不同字体”，他认为这两个元素会增强语言的表现力。
+  claim_scope: basic_fact
+  accessed_date: null

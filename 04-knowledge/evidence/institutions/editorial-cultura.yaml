@@ -1,0 +1,32 @@
+# 证据表 · editorial-cultura
+# 生成：scripts/build_evidence.py（evidence_id / source_id / source_span / original_quote 不要手改）
+# 手填：field =「<字段组>/<项目>」，claim_scope = 五级之一
+# 空 field 或空 claim_scope 视为未登记，check_evidence.py 报 E。
+schema_version: 1
+kind: evidence-table
+ku_id: institutions/editorial-cultura.md
+ku_type: institution
+doc_id: ch29-latin-america-caribbean
+independence_group: book_ch29-latin-america-caribbean
+evidence:
+- evidence_id: evd-editorial-cultura-001
+  field: 创作过程/创办
+  source_id: ch29-latin-america-caribbean
+  source_span: L343
+  original_quote: 1916年，胡里奥·托里（Julio Torri）、拉斐尔·洛拉和查韦斯（Rafael Loera y Chávez）、阿古斯丁·洛拉和查韦斯（Agustín Loera y Chávez），以及历史学家曼努埃尔·图森（Manuel Toussaint），所有当时的文化领军人物，合办了编辑文化（Editorial Cultura）。
+  claim_scope: basic_fact
+  accessed_date: null
+- evidence_id: evd-editorial-cultura-002
+  field: 创作过程/宗旨
+  source_id: ch29-latin-america-caribbean
+  source_span: L343
+  original_quote: 在革命精神的主导下，他们不仅对在国内传播经典文学著作，而且对关于墨西哥文化的书籍有着浓厚的兴趣。
+  claim_scope: basic_fact
+  accessed_date: null
+- evidence_id: evd-editorial-cultura-003
+  field: 创作过程/出版
+  source_id: ch29-latin-america-caribbean
+  source_span: L343
+  original_quote: 他们出版了许多由墨西哥艺术新革命的有力支持者杰拉尔多·马利洛（Gerardo Murillo）以笔名阿托博士出版（Dr. Atl）的著作，以及不少关于艺术、建筑和文学的其他书籍。
+  claim_scope: basic_fact
+  accessed_date: null

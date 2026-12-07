@@ -1,0 +1,32 @@
+# 证据表 · commonwealth-shared-design-conditions
+# 生成：scripts/build_evidence.py（evidence_id / source_id / source_span / original_quote 不要手改）
+# 手填：field =「<字段组>/<项目>」，claim_scope = 五级之一
+# 空 field 或空 claim_scope 视为未登记，check_evidence.py 报 E。
+schema_version: 1
+kind: evidence-table
+ku_id: terms/commonwealth-shared-design-conditions.md
+ku_type: term
+doc_id: ch31-commonwealth
+independence_group: book_ch31-commonwealth
+evidence:
+- evidence_id: evd-commonwealth-shared-design-conditions-001
+  field: 创作过程/共通
+  source_id: ch31-commonwealth
+  source_span: L5
+  original_quote: 尽管三个国家在经济发展历史上有些不同，但它们确实有着一些共通的因素，特别是它们都说英语，并有着类似的与欧洲和美国联系的活动。
+  claim_scope: basic_fact
+  accessed_date: null
+- evidence_id: evd-commonwealth-shared-design-conditions-002
+  field: 创作过程/地缘
+  source_id: ch31-commonwealth
+  source_span: L5
+  original_quote: 美国制造商在各国都进行了商品市场开拓，但加拿大凭借毗邻美国的地缘优势，在美加两国间发展出远远超过澳大利亚、新西兰与美国之间的密切联系。
+  claim_scope: basic_fact
+  accessed_date: null
+- evidence_id: evd-commonwealth-shared-design-conditions-003
+  field: 创作过程/法国
+  source_id: ch31-commonwealth
+  source_span: L5
+  original_quote: 法裔加拿大人还与法国建立了联系，这种关系在三国之中也是独一无二的。
+  claim_scope: basic_fact
+  accessed_date: null

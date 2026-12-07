@@ -1,0 +1,39 @@
+# 证据表 · dekorative-kunst
+# 生成：scripts/build_evidence.py（evidence_id / source_id / source_span / original_quote 不要手改）
+# 手填：field =「<字段组>/<项目>」，claim_scope = 五级之一
+# 空 field 或空 claim_scope 视为未登记，check_evidence.py 报 E。
+schema_version: 1
+kind: evidence-table
+ku_id: publications/dekorative-kunst.md
+ku_type: publication
+doc_id: ch12-art-nouveau
+independence_group: book_ch12-art-nouveau
+evidence:
+- evidence_id: evd-dekorative-kunst-001
+  field: 题名/中文名
+  source_id: ch12-art-nouveau
+  source_span: L417
+  original_quote: 同一年，麦耶-格拉非在慕尼黑开办了一份重要杂志——《装饰艺术》（Dekorative Kunst），该杂志成为关于来自于德国及国外的新艺术方面文章的传播媒介。
+  claim_scope: basic_fact
+  accessed_date: null
+- evidence_id: evd-dekorative-kunst-002
+  field: 创作过程/刊载
+  source_id: ch12-art-nouveau
+  source_span: L417
+  original_quote: 在这份杂志里，麦耶-格拉非发表了由宾所写的一篇含有三个主要部分的文章。
+  claim_scope: basic_fact
+  accessed_date: null
+- evidence_id: evd-dekorative-kunst-003
+  field: 创作过程/主张
+  source_id: ch12-art-nouveau
+  source_span: L417
+  original_quote: 宾在文章中认为一个对象的结构和它的制造可能性一定要在考虑外部装饰之前解决掉。
+  claim_scope: source_claim
+  accessed_date: null
+- evidence_id: evd-dekorative-kunst-004
+  field: 评价与研究/定位
+  source_id: ch12-art-nouveau
+  source_span: L417
+  original_quote: 该文的重要性在于，它为一种冷静的美学建立了基础。
+  claim_scope: source_claim
+  accessed_date: null

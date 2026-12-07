@@ -1,0 +1,39 @@
+# 证据表 · dada
+# 生成：scripts/build_evidence.py（evidence_id / source_id / source_span / original_quote 不要手改）
+# 手填：field =「<字段组>/<项目>」，claim_scope = 五级之一
+# 空 field 或空 claim_scope 视为未登记，check_evidence.py 报 E。
+schema_version: 1
+kind: evidence-table
+ku_id: terms/dada.md
+ku_type: term
+doc_id: ch18-avant-garde
+independence_group: book_ch18-avant-garde
+evidence:
+- evidence_id: evd-dada-001
+  field: 基本信息/活跃
+  source_id: ch18-avant-garde
+  source_span: L563
+  original_quote: 这些都是达达运动的主要发起人，这场运动从1916年到1919年活跃在苏黎世。
+  claim_scope: basic_fact
+  accessed_date: null
+- evidence_id: evd-dada-002
+  field: 创作过程/名称
+  source_id: ch18-avant-garde
+  source_span: L563
+  original_quote: “达达”（dada）这一术语，在法国是儿童对“木马”（hobby horse）的称谓，是从词典中随机抽取的，虽然现在还不确定谁发现了它。
+  claim_scope: basic_fact
+  accessed_date: null
+- evidence_id: evd-dada-003
+  field: 创作过程/方向
+  source_id: ch18-avant-garde
+  source_span: L563
+  original_quote: 不像其他前卫运动的名字，“达达”没有明确定义该组织的纲领，事实上创立者们是朝几个不同的方向发展的，其一是从1918年开始在柏林开展明显的政治行动；另一个发展方向是在1919年后，在巴黎向美学的终端这个方向发展。
+  claim_scope: basic_fact
+  accessed_date: null
+- evidence_id: evd-dada-004
+  field: 评价与研究/定位
+  source_id: ch18-avant-garde
+  source_span: L567
+  original_quote: 他的 “达达宣言” 于 1918 年发表在第三期, 以最为普通的方式表达达达主义, 作为对现状的否定和对资产阶级的批判。
+  claim_scope: basic_fact
+  accessed_date: null

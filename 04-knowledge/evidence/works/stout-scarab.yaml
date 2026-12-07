@@ -1,0 +1,39 @@
+# 证据表 · stout-scarab
+# 生成：scripts/build_evidence.py（evidence_id / source_id / source_span / original_quote 不要手改）
+# 手填：field =「<字段组>/<项目>」，claim_scope = 五级之一
+# 空 field 或空 claim_scope 视为未登记，check_evidence.py 报 E。
+schema_version: 1
+kind: evidence-table
+ku_id: works/stout-scarab.md
+ku_type: work
+doc_id: ch28-united-states
+independence_group: book_ch28-united-states
+evidence:
+- evidence_id: evd-stout-scarab-001
+  field: 基本信息/设计者
+  source_id: ch28-united-states
+  source_span: L554
+  original_quote: 史陶特由工程师威廉姆·巴斯海尔·斯托特（William Busnhell Stout, 1880—1956）设计，他最初是航空业的先驱，后来进入汽车设计行业，“史陶特”车也是由他的制造公司完成的，它具有流线型的造型，按照约翰·加尔达的原型开发而成，在许多方式上脱离了汽车制造的常规。
+  claim_scope: basic_fact
+  accessed_date: null
+- evidence_id: evd-stout-scarab-002
+  field: 创作过程/设计
+  source_id: ch28-united-states
+  source_span: L554
+  original_quote: 斯托特将发动机放在后部，取消了发动机上通常覆盖的长前引擎盖。
+  claim_scope: basic_fact
+  accessed_date: null
+- evidence_id: evd-stout-scarab-003
+  field: 创作过程/空间
+  source_id: ch28-united-states
+  source_span: L554
+  original_quote: 斯托特取消了踏板来得到更大的内部空间，并且除了驾驶员之外，没有固定任何座位，以提供灵活的座位排列。
+  claim_scope: basic_fact
+  accessed_date: null
+- evidence_id: evd-stout-scarab-004
+  field: 创作过程/生产
+  source_id: ch28-united-states
+  source_span: L554
+  original_quote: 尽管“史陶特”车受到了正负参半的评价，但它价格昂贵，是克莱斯勒的豪华车“帝王”价格的4倍，不适合大批量制造，只生产了9辆，而且是全手工。
+  claim_scope: basic_fact
+  accessed_date: null

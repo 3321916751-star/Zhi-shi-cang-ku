@@ -1,0 +1,39 @@
+# 证据表 · claridad-magazine
+# 生成：scripts/build_evidence.py（evidence_id / source_id / source_span / original_quote 不要手改）
+# 手填：field =「<字段组>/<项目>」，claim_scope = 五级之一
+# 空 field 或空 claim_scope 视为未登记，check_evidence.py 报 E。
+schema_version: 1
+kind: evidence-table
+ku_id: publications/claridad-magazine.md
+ku_type: publication
+doc_id: ch30-latin-america-south
+independence_group: book_ch30-latin-america-south
+evidence:
+- evidence_id: evd-claridad-magazine-001
+  field: 创作过程/创刊
+  source_id: ch30-latin-america-south
+  source_span: L297
+  original_quote: 1926年，萨莫拉开始出版一本名为《明晰》（Claridad）的杂志，这本杂志很快成为左翼作家的喉舌。
+  claim_scope: basic_fact
+  accessed_date: null
+- evidence_id: evd-claridad-magazine-002
+  field: 创作过程/封面
+  source_id: ch30-latin-america-south
+  source_span: L297
+  original_quote: 每期的封面都配以大幅图片，有时是一张照片，有时是一幅带有政治挑衅主题的绘画。
+  claim_scope: basic_fact
+  accessed_date: null
+- evidence_id: evd-claridad-magazine-003
+  field: 创作过程/原型
+  source_id: ch30-latin-america-south
+  source_span: L297
+  original_quote: 报头的字母和所有大写字母都遵循《明晰》的法国原型，双周刊《明晰》（Clarté）的设计，是由左翼知识分子亨利·巴布斯（Henri Barbusse）编辑的。
+  claim_scope: basic_fact
+  accessed_date: null
+- evidence_id: evd-claridad-magazine-004
+  field: 创作过程/改造
+  source_id: ch30-latin-america-south
+  source_span: L297
+  original_quote: 然而，随着时间的推移，报头被改造成一种脚本形式，这样一来报头就被清除了，而且从头至尾得到了“明晰”。
+  claim_scope: basic_fact
+  accessed_date: null

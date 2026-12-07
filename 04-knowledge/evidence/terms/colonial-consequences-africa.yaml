@@ -1,0 +1,32 @@
+# 证据表 · colonial-consequences-africa
+# 生成：scripts/build_evidence.py（evidence_id / source_id / source_span / original_quote 不要手改）
+# 手填：field =「<字段组>/<项目>」，claim_scope = 五级之一
+# 空 field 或空 claim_scope 视为未登记，check_evidence.py 报 E。
+schema_version: 1
+kind: evidence-table
+ku_id: terms/colonial-consequences-africa.md
+ku_type: term
+doc_id: ch33-africa
+independence_group: book_ch33-africa
+evidence:
+- evidence_id: evd-colonial-consequences-africa-001
+  field: 创作过程/强加
+  source_id: ch33-africa
+  source_span: L14
+  original_quote: 一方面，欧洲列强占领了属于非洲人的领土，强加了外来的政治和经济的条件。
+  claim_scope: basic_fact
+  accessed_date: null
+- evidence_id: evd-colonial-consequences-africa-002
+  field: 创作过程/边界
+  source_id: ch33-africa
+  source_span: L14
+  original_quote: 另一方面，殖民地的领地划分边界，成为了之后非洲新独立国家的疆域依据。
+  claim_scope: basic_fact
+  accessed_date: null
+- evidence_id: evd-colonial-consequences-africa-003
+  field: 创作过程/市场
+  source_id: ch33-africa
+  source_span: L14
+  original_quote: 受殖民地经济政策的影响，越来越多的非洲人逐步参与到国际市场经济之中，尽管大多数人只是提供原材料或者在国外企业（如采矿业）担任劳工。
+  claim_scope: basic_fact
+  accessed_date: null

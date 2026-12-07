@@ -1,0 +1,25 @@
+# 证据表 · joost-schmidt
+# 生成：scripts/build_evidence.py（evidence_id / source_id / source_span / original_quote 不要手改）
+# 手填：field =「<字段组>/<项目>」，claim_scope = 五级之一
+# 空 field 或空 claim_scope 视为未登记，check_evidence.py 报 E。
+schema_version: 1
+kind: evidence-table
+ku_id: persons/joost-schmidt.md
+ku_type: person
+doc_id: ch21-weimar-germany
+independence_group: book_ch21-weimar-germany
+evidence:
+- evidence_id: evd-joost-schmidt-001
+  field: 创作过程/设计
+  source_id: ch21-weimar-germany
+  source_span: L208
+  original_quote: 伊顿的对比关系理论在约斯特·施密特为1923年展览所做的海报中得到了明确的展示，这是一种在多种组合元素，如造型、质感、尺寸和色调中追求协调感的理念（彩图07）。
+  claim_scope: basic_fact
+  accessed_date: null
+- evidence_id: evd-joost-schmidt-002
+  field: 创作过程/职务
+  source_id: ch21-weimar-germany
+  source_span: L347
+  original_quote: 施密特制定了一个成功的教学方法来给学生传授视觉基本原理，同时，他也更加重视展览设计。
+  claim_scope: basic_fact
+  accessed_date: null

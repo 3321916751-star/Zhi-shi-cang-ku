@@ -1,0 +1,501 @@
+schema_version: 1
+kind: evidence-fill
+note: 键：ku_id → evidence_id → [field, claim_scope]；由 scripts/make_cards.py 生成，可人工修订。
+fill:
+  events/great-exhibition-1851.md:
+    evd-great-exhibition-1851-001:
+    - 基本信息/时间
+    - basic_fact
+    evd-great-exhibition-1851-002:
+    - 创作过程/组织
+    - basic_fact
+    evd-great-exhibition-1851-003:
+    - 创作过程/目的
+    - source_claim
+    evd-great-exhibition-1851-004:
+    - 基本信息/规模
+    - basic_fact
+    evd-great-exhibition-1851-005:
+    - 评价与研究/影响
+    - source_claim
+  places/crystal-palace.md:
+    evd-crystal-palace-001:
+    - 评价与研究/命名
+    - source_claim
+    evd-crystal-palace-002:
+    - 创作过程/设计
+    - basic_fact
+    evd-crystal-palace-003:
+    - 创作过程/设计
+    - interpretive_claim
+    evd-crystal-palace-004:
+    - 创作过程/建造
+    - basic_fact
+  persons/henry-cole.md:
+    evd-henry-cole-001:
+    - 基本信息/身份
+    - basic_fact
+    evd-henry-cole-002:
+    - 评价与研究/角色
+    - interpretive_claim
+    evd-henry-cole-003:
+    - 创作过程/展览倡议
+    - basic_fact
+    evd-henry-cole-004:
+    - 创作过程/博物馆
+    - basic_fact
+  institutions/select-committee-arts-manufactures.md:
+    evd-select-committee-arts-manufactures-001:
+    - 创作过程/起因
+    - basic_fact
+    evd-select-committee-arts-manufactures-002:
+    - 评价与研究/术语史
+    - source_claim
+  institutions/schools-of-design.md:
+    evd-schools-of-design-001:
+    - 创作过程/宗旨
+    - source_claim
+    evd-schools-of-design-002:
+    - 基本信息/首建时间
+    - basic_fact
+    evd-schools-of-design-003:
+    - 创作过程/扩张
+    - basic_fact
+    evd-schools-of-design-004:
+    - 评价与研究/规模
+    - basic_fact
+  institutions/female-school-of-design.md:
+    evd-female-school-of-design-001:
+    - 基本信息/成立时间
+    - basic_fact
+    evd-female-school-of-design-002:
+    - 创作过程/学生
+    - basic_fact
+    evd-female-school-of-design-003:
+    - 创作过程/诉求
+    - source_claim
+    evd-female-school-of-design-004:
+    - 评价与研究/结局
+    - basic_fact
+  terms/grammar-of-ornament-concept.md:
+    evd-grammar-of-ornament-concept-001:
+    - 创作过程/来源
+    - source_claim
+    evd-grammar-of-ornament-concept-002:
+    - 基本信息/性质
+    - basic_fact
+    evd-grammar-of-ornament-concept-003:
+    - 评价与研究/称谓
+    - source_claim
+  persons/william-dyce.md:
+    evd-william-dyce-001:
+    - 创作过程/教学主张
+    - basic_fact
+  institutions/summerly-art-manufactures.md:
+    evd-summerly-art-manufactures-001:
+    - 创作过程/宗旨
+    - basic_fact
+    evd-summerly-art-manufactures-002:
+    - 创作过程/产品
+    - basic_fact
+    evd-summerly-art-manufactures-003:
+    - 基本信息/性质
+    - basic_fact
+    evd-summerly-art-manufactures-004:
+    - 评价与研究/角色
+    - interpretive_claim
+  works/cole-tea-service-1846.md:
+    evd-cole-tea-service-1846-001:
+    - 基本信息/年代
+    - basic_fact
+    evd-cole-tea-service-1846-002:
+    - 基本信息/材质
+    - basic_fact
+    evd-cole-tea-service-1846-003:
+    - 创作过程/装饰
+    - basic_fact
+    evd-cole-tea-service-1846-004:
+    - 创作过程/生产
+    - basic_fact
+  works/first-christmas-card.md:
+    evd-first-christmas-card-001:
+    - 创作过程/制作
+    - basic_fact
+    evd-first-christmas-card-002:
+    - 创作过程/插图
+    - basic_fact
+    evd-first-christmas-card-003:
+    - 评价与研究/争议
+    - basic_fact
+  persons/augustus-pugin.md:
+    evd-augustus-pugin-001:
+    - 创作过程/主张
+    - source_claim
+    evd-augustus-pugin-002:
+    - 创作过程/主张
+    - source_claim
+    evd-augustus-pugin-003:
+    - 创作过程/宗教
+    - basic_fact
+    evd-augustus-pugin-004:
+    - 创作过程/作品
+    - basic_fact
+    evd-augustus-pugin-005:
+    - 评价与研究/影响
+    - interpretive_claim
+  publications/contrasts-pugin.md:
+    evd-contrasts-pugin-001:
+    - 基本信息/出版年
+    - basic_fact
+    evd-contrasts-pugin-002:
+    - 创作过程/内容
+    - source_claim
+  publications/true-principles-pugin.md:
+    evd-true-principles-pugin-001:
+    - 创作过程/主张
+    - basic_fact
+    evd-true-principles-pugin-002:
+    - 评价与研究/支持者
+    - basic_fact
+    evd-true-principles-pugin-003:
+    - 创作过程/原则
+    - interpretive_claim
+    evd-true-principles-pugin-004:
+    - 创作过程/原则
+    - source_claim
+    evd-true-principles-pugin-005:
+    - 评价与研究/辨析
+    - source_claim
+  places/houses-of-parliament.md:
+    evd-houses-of-parliament-001:
+    - 创作过程/设计
+    - basic_fact
+    evd-houses-of-parliament-002:
+    - 基本信息/始建
+    - basic_fact
+    evd-houses-of-parliament-003:
+    - 创作过程/普金负责
+    - source_claim
+  publications/journal-of-design-manufactures.md:
+    evd-journal-of-design-manufactures-001:
+    - 创作过程/创办
+    - basic_fact
+    evd-journal-of-design-manufactures-002:
+    - 创作过程/主编
+    - basic_fact
+    evd-journal-of-design-manufactures-003:
+    - 评价与研究/意义
+    - interpretive_claim
+    evd-journal-of-design-manufactures-004:
+    - 创作过程/主张
+    - source_claim
+  institutions/south-kensington-museum.md:
+    evd-south-kensington-museum-001:
+    - 创作过程/计划
+    - basic_fact
+    evd-south-kensington-museum-002:
+    - 基本信息/改名时间
+    - basic_fact
+    evd-south-kensington-museum-003:
+    - 创作过程/宗旨
+    - source_claim
+    evd-south-kensington-museum-004:
+    - 评价与研究/双重意义
+    - source_claim
+  works/cornelius-gas-chandelier.md:
+    evd-cornelius-gas-chandelier-001:
+    - 创作过程/装饰方式
+    - source_claim
+  works/daydreamer-chair.md:
+    evd-daydreamer-chair-001:
+    - 创作过程/材料创新
+    - basic_fact
+  works/garrard-hercules-ewer.md:
+    evd-garrard-hercules-ewer-001:
+    - 评价与研究/风格定位
+    - source_claim
+    evd-garrard-hercules-ewer-002:
+    - 创作过程/装饰
+    - basic_fact
+  persons/gottfried-semper.md:
+    evd-gottfried-semper-001:
+    - 基本信息/身份
+    - basic_fact
+    evd-gottfried-semper-002:
+    - 创作过程/伦敦活动
+    - basic_fact
+    evd-gottfried-semper-003:
+    - 评价与研究/定位
+    - interpretive_claim
+    evd-gottfried-semper-004:
+    - 创作过程/教育主张
+    - source_claim
+    evd-gottfried-semper-005:
+    - 创作过程/理论
+    - source_claim
+    evd-gottfried-semper-006:
+    - 评价与研究/结局
+    - basic_fact
+  publications/wissenschaft-industrie-kunst.md:
+    evd-wissenschaft-industrie-kunst-001:
+    - 基本信息/出版年
+    - basic_fact
+    evd-wissenschaft-industrie-kunst-002:
+    - 创作过程/可能起因
+    - source_claim
+    evd-wissenschaft-industrie-kunst-003:
+    - 创作过程/主张
+    - source_claim
+    evd-wissenschaft-industrie-kunst-004:
+    - 评价与研究/立场
+    - source_claim
+  persons/owen-jones.md:
+    evd-owen-jones-001:
+    - 基本信息/身份
+    - basic_fact
+    evd-owen-jones-002:
+    - 创作过程/早期著作
+    - basic_fact
+    evd-owen-jones-003:
+    - 评价与研究/定位
+    - interpretive_claim
+  publications/grammar-of-ornament-book.md:
+    evd-grammar-of-ornament-book-001:
+    - 基本信息/出版年
+    - basic_fact
+    evd-grammar-of-ornament-book-002:
+    - 基本信息/篇幅
+    - basic_fact
+    evd-grammar-of-ornament-book-003:
+    - 基本信息/篇幅
+    - basic_fact
+    evd-grammar-of-ornament-book-004:
+    - 创作过程/目的
+    - source_claim
+    evd-grammar-of-ornament-book-005:
+    - 创作过程/原则
+    - source_claim
+    evd-grammar-of-ornament-book-006:
+    - 创作过程/原则
+    - source_claim
+    evd-grammar-of-ornament-book-007:
+    - 创作过程/原则
+    - source_claim
+    evd-grammar-of-ornament-book-008:
+    - 评价与研究/定位
+    - interpretive_claim
+    evd-grammar-of-ornament-book-009:
+    - 评价与研究/立场
+    - source_claim
+  publications/alhambra-plans-book.md:
+    evd-alhambra-plans-book-001:
+    - 创作过程/内容
+    - basic_fact
+  persons/christopher-dresser.md:
+    evd-christopher-dresser-001:
+    - 评价与研究/定位
+    - interpretive_claim
+    evd-christopher-dresser-002:
+    - 创作过程/教育
+    - basic_fact
+    evd-christopher-dresser-003:
+    - 创作过程/学术
+    - basic_fact
+    evd-christopher-dresser-004:
+    - 创作过程/实践
+    - basic_fact
+    evd-christopher-dresser-005:
+    - 创作过程/实践
+    - source_claim
+    evd-christopher-dresser-006:
+    - 评价与研究/定位
+    - interpretive_claim
+  publications/art-of-decoration-dresser.md:
+    evd-art-of-decoration-dresser-001:
+    - 创作过程/观点
+    - source_claim
+    evd-art-of-decoration-dresser-002:
+    - 评价与研究/影响
+    - source_claim
+  works/hukin-heath-wine-jug.md:
+    evd-hukin-heath-wine-jug-001:
+    - 评价与研究/定位
+    - source_claim
+    evd-hukin-heath-wine-jug-002:
+    - 创作过程/形式
+    - basic_fact
+  works/dixon-electroplated-tea-set.md:
+    evd-dixon-electroplated-tea-set-001:
+    - 创作过程/生产
+    - basic_fact
+    evd-dixon-electroplated-tea-set-002:
+    - 创作过程/组成
+    - basic_fact
+    evd-dixon-electroplated-tea-set-003:
+    - 创作过程/功能
+    - source_claim
+  publications/modern-ornamentation.md:
+    evd-modern-ornamentation-001:
+    - 创作过程/背景
+    - basic_fact
+    evd-modern-ornamentation-002:
+    - 基本信息/出版年
+    - basic_fact
+    evd-modern-ornamentation-003:
+    - 创作过程/观点
+    - source_claim
+  works/penny-farthing.md:
+    evd-penny-farthing-001:
+    - 创作过程/改进动机
+    - basic_fact
+    evd-penny-farthing-002:
+    - 评价与研究/命名
+    - source_claim
+  works/rover-safety-bicycle.md:
+    evd-rover-safety-bicycle-001:
+    - 评价与研究/定位
+    - basic_fact
+    evd-rover-safety-bicycle-002:
+    - 创作过程/家族背景
+    - basic_fact
+    evd-rover-safety-bicycle-003:
+    - 基本信息/推出年
+    - basic_fact
+    evd-rover-safety-bicycle-004:
+    - 创作过程/结构
+    - basic_fact
+  works/dunlop-pneumatic-tyre.md:
+    evd-dunlop-pneumatic-tyre-001:
+    - 基本信息/发明年
+    - basic_fact
+  institutions/thames-ironworks.md:
+    evd-thames-ironworks-001:
+    - 基本信息/成立年
+    - basic_fact
+    evd-thames-ironworks-002:
+    - 创作过程/工种
+    - basic_fact
+    evd-thames-ironworks-003:
+    - 创作过程/组织
+    - basic_fact
+  works/hms-warrior.md:
+    evd-hms-warrior-001:
+    - 创作过程/委托
+    - basic_fact
+    evd-hms-warrior-002:
+    - 评价与研究/影响
+    - basic_fact
+  institutions/wg-armstrong-company.md:
+    evd-wg-armstrong-company-001:
+    - 基本信息/性质
+    - basic_fact
+    evd-wg-armstrong-company-002:
+    - 基本信息/成立年
+    - basic_fact
+    evd-wg-armstrong-company-003:
+    - 评价与研究/声誉
+    - basic_fact
+  works/armstrong-breech-loading-gun.md:
+    evd-armstrong-breech-loading-gun-001:
+    - 基本信息/年份
+    - basic_fact
+    evd-armstrong-breech-loading-gun-002:
+    - 评价与研究/传播
+    - basic_fact
+    evd-armstrong-breech-loading-gun-003:
+    - 评价与研究/传播
+    - basic_fact
+  procedures/printing-industrial-change.md:
+    evd-printing-industrial-change-001:
+    - 创作过程/设备
+    - basic_fact
+    evd-printing-industrial-change-002:
+    - 创作过程/社会条件
+    - source_claim
+    evd-printing-industrial-change-003:
+    - 评价与研究/结果
+    - source_claim
+  publications/illustrated-london-news.md:
+    evd-illustrated-london-news-001:
+    - 基本信息/创刊年
+    - basic_fact
+    evd-illustrated-london-news-002:
+    - 基本信息/地位
+    - source_claim
+    evd-illustrated-london-news-003:
+    - 创作过程/技术
+    - basic_fact
+    evd-illustrated-london-news-004:
+    - 创作过程/内容演变
+    - basic_fact
+    evd-illustrated-london-news-005:
+    - 评价与研究/意义
+    - interpretive_claim
+  terms/art-director.md:
+    evd-art-director-001:
+    - 创作过程/成因
+    - source_claim
+    evd-art-director-002:
+    - 基本信息/最早记录
+    - basic_fact
+    evd-art-director-003:
+    - 评价与研究/趋势
+    - interpretive_claim
+  publications/industrial-art-nineteenth-century.md:
+    evd-industrial-art-nineteenth-century-001:
+    - 基本信息/内容
+    - basic_fact
+    evd-industrial-art-nineteenth-century-002:
+    - 基本信息/出版
+    - basic_fact
+    evd-industrial-art-nineteenth-century-003:
+    - 创作过程/绘制
+    - basic_fact
+    evd-industrial-art-nineteenth-century-004:
+    - 创作过程/统筹
+    - basic_fact
+    evd-industrial-art-nineteenth-century-005:
+    - 评价与研究/意义
+    - interpretive_claim
+    evd-industrial-art-nineteenth-century-006:
+    - 评价与研究/意义
+    - source_claim
+  works/woman-in-white-poster.md:
+    evd-woman-in-white-poster-001:
+    - 评价与研究/地位
+    - source_claim
+    evd-woman-in-white-poster-002:
+    - 创作过程/绘制
+    - basic_fact
+    evd-woman-in-white-poster-003:
+    - 创作过程/画面
+    - basic_fact
+    evd-woman-in-white-poster-004:
+    - 评价与研究/地位
+    - basic_fact
+  works/pears-soap-bubbles-poster.md:
+    evd-pears-soap-bubbles-poster-001:
+    - 评价与研究/典型性
+    - source_claim
+    evd-pears-soap-bubbles-poster-002:
+    - 创作过程/购画
+    - basic_fact
+    evd-pears-soap-bubbles-poster-003:
+    - 创作过程/加工
+    - basic_fact
+  works/beggarstaff-brothers-posters.md:
+    evd-beggarstaff-brothers-posters-001:
+    - 创作过程/方法
+    - basic_fact
+    evd-beggarstaff-brothers-posters-002:
+    - 创作过程/客户
+    - basic_fact
+    evd-beggarstaff-brothers-posters-003:
+    - 评价与研究/意义
+    - source_claim
+    evd-beggarstaff-brothers-posters-004:
+    - 创作过程/代表作
+    - basic_fact
+    evd-beggarstaff-brothers-posters-005:
+    - 评价与研究/意义
+    - interpretive_claim

@@ -1,0 +1,8035 @@
+doc_id: ch33-africa
+generated_by: scripts/scan_candidates.py
+rule: 词形信号只用于召回；type_hint 不构成类型判断，见 decisions.yaml
+counts:
+  candidates: 507
+candidates:
+- name: 手工业
+  name_en: ''
+  names_in_text:
+  - 手工业
+  type_hint: procedure
+  hint_by:
+  - 词尾「工业」
+  segments:
+  - c33.s03.p02
+  - c33.s03.p05
+  - c33.s03.p11
+  - c33.s03.p16
+  - c33.s03.p19
+  - c33.s06.p07
+  - c33.s06.p09
+  - c33.s06.p17
+  lines:
+  - 42
+  - 48
+  - 60
+  - 70
+  - 83
+  - 169
+  - 173
+  - 189
+  sample_sentence: 在自给自足的经济体系里，贸易对整个经济体系的影响不大，但是，一些手工业人员也参与 到更大的商业活动中，沿着各种交易线路，将多余的产品销售到遥远的市场。
+  mentions: 9
+  status: candidate
+  figures: []
+- name: 马库斯·加维
+  name_en: Marcus Garvey
+  names_in_text:
+  - 马库斯·加维
+  - Marcus Garvey
+  type_hint: person
+  hint_by:
+  - 中文名+括号英文名
+  segments:
+  - c33.s05.p12
+  - c33.s05.p13
+  - c33.s10.p11
+  lines:
+  - 145
+  - 147
+  - 363
+  sample_sentence: 法国和英国政府不太愿意支持东非或西非的本土制造企业，使得经济发展的需求变成了非洲的政治自由华丽辞藻的一部分。
+  mentions: 8
+  status: candidate
+  figures: []
+- name: 《班图世界》
+  name_en: ''
+  names_in_text:
+  - 《班图世界》
+  type_hint: publication
+  hint_by:
+  - 书名号
+  segments:
+  - c33.s10.p06
+  - c33.s10.p07
+  - c33.s10.p10
+  - c33.s11.p02
+  lines:
+  - 353
+  - 355
+  - 361
+  - 375
+  sample_sentence: 早期黑人报纸的读者群主要是中产阶级，这些读者也是《班图世界》（Bantu World，创办于1932年）周报的目标群体。
+  mentions: 7
+  status: candidate
+  figures: []
+- name: 杰拉德
+  name_en: Jonnart
+  names_in_text:
+  - 杰拉德
+  - Jonnart
+  type_hint: term
+  hint_by:
+  - 中文名+括号英文名
+  segments:
+  - c33.s06.p04
+  - c33.s06.p05
+  - c33.s06.p06
+  - c33.s06.p08
+  - c33.s06.p09
+  lines:
+  - 163
+  - 165
+  - 167
+  - 171
+  - 173
+  sample_sentence: 亚森·亚历山大（Arsène Alexandre, 1859—1937）是一位杰出的巴黎艺术评论家，他强调加强当地手工艺品的重要性。
+  mentions: 7
+  status: candidate
+  figures: []
+- name: 利奥泰
+  name_en: Lyautey
+  names_in_text:
+  - 利奥泰
+  - Lyautey
+  type_hint: term
+  hint_by:
+  - 中文名+括号英文名
+  segments:
+  - c33.s06.p08
+  - c33.s06.p09
+  - c33.s06.p12
+  - c33.s06.p15
+  lines:
+  - 171
+  - 173
+  - 179
+  - 185
+  sample_sentence: 1912年到1925年在职的摩洛哥总督路易斯-赫伯特·利奥泰（Louis-Hubert Lyautey），将杰拉德（Jonnart）在阿尔及利亚保护装饰艺术的尝
+  mentions: 5
+  status: candidate
+  figures: []
+- name: 阿奇莫塔学院
+  name_en: Achimota College
+  names_in_text:
+  - 阿奇莫塔学院
+  - Achimota College
+  - Achimbota College
+  type_hint: person
+  hint_by:
+  - 中文名+括号英文名
+  segments:
+  - c33.s04.p05
+  - c33.s04.p06
+  - c33.s04.p09
+  - c33.s05.p01
+  - c33.s15.p04
+  lines:
+  - 101
+  - 103
+  - 109
+  - 123
+  - 477
+  sample_sentence: 政府的教育规划遵循传统惯例，但在很大程度上并没有为非洲人在手工艺和机械工艺方面提供新的环境。
+  mentions: 5
+  status: candidate
+  figures: []
+- name: 传统手工业
+  name_en: ''
+  names_in_text:
+  - 传统手工业
+  type_hint: procedure
+  hint_by:
+  - 词尾「工业」
+  segments:
+  - c33.s03.p16
+  - c33.s04.p12
+  - c33.s08.p04
+  - c33.s08.p05
+  lines:
+  - 70
+  - 115
+  - 250
+  - 252
+  sample_sentence: 欧洲的进口商品破坏了非洲的传统手工业，在具体破坏程度的认识上，学者们存在分歧。
+  mentions: 4
+  status: candidate
+  figures: []
+- name: 迈耶罗维茨
+  name_en: H.V.Meyerowitz
+  names_in_text:
+  - 迈耶罗维茨
+  - H.V.Meyerowitz
+  - Meyerowitz
+  type_hint: term
+  hint_by:
+  - 中文名+括号英文名+生卒年1900—1945
+  - 中文名+括号英文名
+  segments:
+  - c33.s04.p11
+  - c33.s04.p12
+  - c33.s04.p13
+  lines:
+  - 113
+  - 115
+  - 117
+  sample_sentence: 最初，这些课程只是为了补充学院的正规课程，当H.V.迈耶罗维茨（H.V.Meyerowitz,1900—1945）被聘为艺术与手工艺的主管后，这一切在1937年
+  mentions: 4
+  status: candidate
+  figures: []
+- name: 内罗毕
+  name_en: Nairobi
+  names_in_text:
+  - 内罗毕
+  - Nairobi
+  type_hint: term
+  hint_by:
+  - 中文名+括号英文名
+  segments:
+  - c33.s01.p14
+  - c33.s03.p10
+  - c33.s03.p14
+  lines:
+  - 34
+  - 58
+  - 66
+  sample_sentence: 殖民主义导致了较大规模的城市化。
+  mentions: 3
+  status: candidate
+  figures: []
+- name: 努佩
+  name_en: Nupe
+  names_in_text:
+  - 努佩
+  - Nupe
+  type_hint: term
+  hint_by:
+  - 中文名+括号英文名
+  segments:
+  - c33.s03.p06
+  - c33.s03.p07
+  - c33.s03.p08
+  lines:
+  - 50
+  - 52
+  - 54
+  sample_sentence: 除行会从业者以外，个体手工业者也是这一系统的参与者。
+  mentions: 3
+  status: candidate
+  figures: []
+- name: 普洛斯珀·里卡德
+  name_en: Prosper Ricard
+  names_in_text:
+  - 普洛斯珀·里卡德
+  - Prosper Ricard
+  type_hint: person
+  hint_by:
+  - 中文名+括号英文名
+  segments:
+  - c33.s06.p07
+  - c33.s06.p10
+  - c33.s06.p11
+  lines:
+  - 169
+  - 175
+  - 177
+  sample_sentence: 突尼斯的法国官员模仿阿尔及利亚的做法，也创建了许多妇女职业学校。
+  mentions: 3
+  status: candidate
+  figures: []
+- name: 本土文化
+  name_en: ''
+  names_in_text:
+  - 本土文化
+  type_hint: procedure
+  hint_by:
+  - 词尾「文化」
+  segments:
+  - c33.s07.p12
+  - c33.s07.p13
+  - c33.s12.p15
+  lines:
+  - 232
+  - 234
+  - 439
+  sample_sentence: 比本土工匠在满足当地居民日常需求方面的作用更重要的是，他们是“真正”本土文化的典范。
+  mentions: 3
+  status: candidate
+  figures: []
+- name: 欧洲工业
+  name_en: ''
+  names_in_text:
+  - 欧洲工业
+  type_hint: procedure
+  hint_by:
+  - 词尾「工业」
+  segments:
+  - c33.s01.p11
+  - c33.s01.p13
+  - c33.s06.p14
+  lines:
+  - 28
+  - 32
+  - 183
+  sample_sentence: 工业体系在非洲没有得到发展。
+  mentions: 3
+  status: candidate
+  figures: []
+- name: 现代工业
+  name_en: ''
+  names_in_text:
+  - 现代工业
+  type_hint: procedure
+  hint_by:
+  - 词尾「工业」
+  segments:
+  - c33.s03.p08
+  - c33.s08.p05
+  - c33.s08.p15
+  lines:
+  - 54
+  - 252
+  - 286
+  sample_sentence: 其次，手工业者与本地消费者之间拥有密切的家庭或社会关系，与那些把产品运到更遥远的市场进行销售的商人也存在私人关系。
+  mentions: 3
+  status: candidate
+  figures: []
+- name: 纳德尔
+  name_en: S. F. Nadel
+  names_in_text:
+  - 纳德尔
+  - S. F. Nadel
+  - Nadel
+  type_hint: term
+  hint_by:
+  - 中文名+括号英文名
+  segments:
+  - c33.s03.p03
+  - c33.s03.p07
+  - c33.s03.p08
+  lines:
+  - 44
+  - 52
+  - 54
+  sample_sentence: 在人类学家 S. F. 纳德尔（S. F. Nadel）的《黑色拜占庭》一书中，作者描述了至迟在 20 世纪 40 年代，尼日利亚的努佩人（Nupe）如何在当地
+  mentions: 3
+  status: candidate
+  figures: []
+- name: 艺术政府办公室
+  name_en: ''
+  names_in_text:
+  - 艺术政府办公室
+  type_hint: term
+  hint_by:
+  - 引号内术语
+  segments:
+  - c33.s07.p05
+  - c33.s07.p08
+  - c33.s07.p09
+  lines:
+  - 212
+  - 224
+  - 226
+  sample_sentence: 朱塞佩·沃尔皮（Giuseppe Volpi）发展地方产业（主要包括农业）的举措之一，是成立了“本土应用艺术政府办公室”（the Ufficio Governa
+  mentions: 3
+  status: candidate
+  figures: []
+- name: 马凯雷雷学院
+  name_en: Makerere College
+  names_in_text:
+  - 马凯雷雷学院
+  - Makerere College
+  type_hint: person
+  hint_by:
+  - 中文名+括号英文名
+  segments:
+  - c33.s04.p05
+  - c33.s04.p08
+  lines:
+  - 101
+  - 107
+  sample_sentence: 政府的教育规划遵循传统惯例，但在很大程度上并没有为非洲人在手工艺和机械工艺方面提供新的环境。
+  mentions: 3
+  status: candidate
+  figures: []
+- name: 《利比亚》
+  name_en: ''
+  names_in_text:
+  - 《利比亚》
+  type_hint: publication
+  hint_by:
+  - 书名号
+  segments:
+  - c33.s12.p15
+  lines:
+  - 439
+  sample_sentence: 在 ETAL 总局内设有一个宣传和宣传服务机构，负责管理该组织的所有宣传活动，其中包括出版物，如小册子、指南、明信片、广告牌和电影，以及在意大利和其他地方的展览
+  mentions: 2
+  status: candidate
+  figures: []
+- name: 《黑人世界》
+  name_en: ''
+  names_in_text:
+  - 《黑人世界》
+  type_hint: publication
+  hint_by:
+  - 书名号
+  segments:
+  - c33.s05.p13
+  - c33.s10.p11
+  lines:
+  - 147
+  - 363
+  sample_sentence: 马库斯·加维（Marcus Garvey）创办了航运企业——黑人之星航线，在美国和非洲两地之间运送人和货物。
+  mentions: 2
+  status: candidate
+  figures: []
+- name: 丹卡
+  name_en: J.B.Danquah
+  names_in_text:
+  - 丹卡
+  - J.B.Danquah
+  - Danquah
+  type_hint: term
+  hint_by:
+  - 中文名+括号英文名+生卒年1895—1965
+  - 中文名+括号英文名
+  segments:
+  - c33.s05.p15
+  - c33.s05.p16
+  lines:
+  - 151
+  - 153
+  sample_sentence: 其他呼吁经济解放的非洲领导人包括J.B.丹卡（J.B.Danquah,1895—1965）。
+  mentions: 2
+  status: candidate
+  figures: []
+- name: 体手工业
+  name_en: ''
+  names_in_text:
+  - 体手工业
+  type_hint: procedure
+  hint_by:
+  - 词尾「工业」
+  segments:
+  - c33.s03.p03
+  - c33.s03.p06
+  lines:
+  - 44
+  - 50
+  sample_sentence: 在人类学家 S. F. 纳德尔（S. F. Nadel）的《黑色拜占庭》一书中，作者描述了至迟在 20 世纪 40 年代，尼日利亚的努佩人（Nupe）如何在当地
+  mentions: 2
+  status: candidate
+  figures: []
+- name: 利时刚果
+  name_en: Belgian Congo
+  names_in_text:
+  - 利时刚果
+  - Belgian Congo
+  type_hint: person
+  hint_by:
+  - 中文名+括号英文名
+  segments:
+  - c33.s01.p14
+  - c33.s04.p01
+  lines:
+  - 34
+  - 93
+  sample_sentence: 殖民主义导致了较大规模的城市化。
+  mentions: 2
+  status: candidate
+  figures: []
+- name: 南非
+  name_en: South Africa
+  names_in_text:
+  - 南非
+  - South Africa
+  type_hint: person
+  hint_by:
+  - 中文名+括号英文名
+  segments:
+  - c33.s01.p03
+  - c33.s08.p01
+  lines:
+  - 12
+  - 244
+  sample_sentence: 葡萄牙的主要殖民地是安哥拉（Angola）和莫桑比克（Mozambique）。
+  mentions: 2
+  status: candidate
+  figures: []
+- name: 基佐国王
+  name_en: Gezo
+  names_in_text:
+  - 基佐国王
+  - Gezo
+  type_hint: term
+  hint_by:
+  - 中文名+括号英文名
+  segments:
+  - c33.s11.p04
+  lines:
+  - 379
+  sample_sentence: 战前，欧洲的艺术家负责非洲其他类型的广告，特别是贸易公司的商标和标志，这些商标和标志或描述企业特点，或成为进口货物上的商标。
+  mentions: 2
+  status: candidate
+  figures: []
+- name: 奥斯丁
+  name_en: Austen
+  names_in_text:
+  - 奥斯丁
+  - Austen
+  - Ralph A. Austen
+  type_hint: term
+  hint_by:
+  - 中文名+括号英文名
+  segments:
+  - c33.s03.p22
+  - c33.s15.p03
+  lines:
+  - 89
+  - 475
+  sample_sentence: 对新耕作模式的抵制令殖民地的农业专家倍感沮丧，他们无权改变各自殖民地的农业管理部门。
+  mentions: 2
+  status: candidate
+  figures: []
+- name: 安哥拉
+  name_en: Angola
+  names_in_text:
+  - 安哥拉
+  - Angola
+  type_hint: term
+  hint_by:
+  - 中文名+括号英文名
+  segments:
+  - c33.s01.p01
+  - c33.s01.p03
+  lines:
+  - 8
+  - 12
+  sample_sentence: 在1880年至第一次世界大战期间，一群欧洲强国巩固了对非洲大部分地区的控制。
+  mentions: 2
+  status: candidate
+  figures: []
+- name: 年轻安替列群岛
+  name_en: Antillean
+  names_in_text:
+  - 年轻安替列群岛
+  - Antillean
+  type_hint: place
+  hint_by:
+  - 中文名+括号英文名
+  - 地名后缀「岛」
+  segments:
+  - c33.s13.p06
+  lines:
+  - 463
+  sample_sentence: 用黑人形象关联产品的一个最经典的形象，是一名拿着用可可粉、香蕉粉、糖和其他几种配料制成的巧克力饮品的非洲士兵。
+  mentions: 2
+  status: candidate
+  figures: []
+- name: 当地手工业
+  name_en: ''
+  names_in_text:
+  - 当地手工业
+  type_hint: procedure
+  hint_by:
+  - 词尾「工业」
+  segments:
+  - c33.s06.p03
+  lines:
+  - 161
+  sample_sentence: 正如罗杰·本杰明（Roger Benjamin）和哈米德·伊尔布（Hamid Irbouh）所表明的，在阿尔及利亚和摩洛哥，早期手工业政策在殖民统治的整体政策中
+  mentions: 2
+  status: candidate
+  figures: []
+- name: 恩萨
+  name_en: Winifried Tete-Ansa
+  names_in_text:
+  - 恩萨
+  - Winifried Tete-Ansa
+  - Tete-Ansa
+  type_hint: person
+  hint_by:
+  - 中文名+括号英文名+生卒年1889—1941
+  - 中文名+括号英文名
+  segments:
+  - c33.s05.p14
+  - c33.s05.p16
+  lines:
+  - 149
+  - 153
+  sample_sentence: 1920年，在黄金海岸举行的英属西非国民议会第一次会议上，经济自制的呼吁被发起。
+  mentions: 2
+  status: candidate
+  figures: []
+- name: 拉尔夫·奥斯丁
+  name_en: Ralph Austen
+  names_in_text:
+  - 拉尔夫·奥斯丁
+  - Ralph Austen
+  - Austen
+  type_hint: person
+  hint_by:
+  - 中文名+括号英文名
+  segments:
+  - c33.s03.p21
+  - c33.s03.p22
+  lines:
+  - 87
+  - 89
+  sample_sentence: 农业领域的变化要缓慢得多，这与农民对变革的抵制有关。
+  mentions: 2
+  status: candidate
+  figures: []
+- name: 昔兰尼加
+  name_en: Cyrenaica
+  names_in_text:
+  - 昔兰尼加
+  - Cyrenaica
+  type_hint: term
+  hint_by:
+  - 中文名+括号英文名
+  segments:
+  - c33.s07.p03
+  - c33.s07.p09
+  lines:
+  - 208
+  - 226
+  sample_sentence: 殖民者与被殖民者的显著差异，在一年一度（1927—1939）的黎波里（Tripoli）贸易展览会（Tripoli Trade Fair）设计中体现得十分明显。
+  mentions: 2
+  status: candidate
+  figures: []
+- name: 本土手工业
+  name_en: ''
+  names_in_text:
+  - 本土手工业
+  type_hint: procedure
+  hint_by:
+  - 词尾「工业」
+  segments:
+  - c33.s03.p07
+  - c33.s07.p13
+  lines:
+  - 52
+  - 234
+  sample_sentence: 纳德尔（Nadel）所描述的努佩（Nupe）手工业生产，其显著的特点是实际工作被嵌入在社会系统中，这个系统包含着复杂的因素并均产生明确的影响。
+  mentions: 2
+  status: candidate
+  figures: []
+- name: 朱塞佩·沃尔皮
+  name_en: Giuseppe Volpi
+  names_in_text:
+  - 朱塞佩·沃尔皮
+  - Giuseppe Volpi
+  type_hint: person
+  hint_by:
+  - 中文名+括号英文名
+  segments:
+  - c33.s07.p03
+  - c33.s07.p05
+  lines:
+  - 208
+  - 212
+  sample_sentence: 殖民者与被殖民者的显著差异，在一年一度（1927—1939）的黎波里（Tripoli）贸易展览会（Tripoli Trade Fair）设计中体现得十分明显。
+  mentions: 2
+  status: candidate
+  figures: []
+- name: 查卡
+  name_en: ''
+  names_in_text:
+  - 查卡
+  type_hint: term
+  hint_by:
+  - 引号内术语
+  segments:
+  - c33.s11.p07
+  lines:
+  - 385
+  sample_sentence: 名为“umfaan”的面料标签描绘了如下内容：站在圆形祖鲁屋前面的非洲男人，身着卡其布的衬衫、短裤和高袜的粗糙衣服；而“班图印刷”的标签以及“蓝色幻想”（Fan
+  mentions: 2
+  status: candidate
+  figures: []
+- name: 爱德华·布莱登
+  name_en: Edward Blyden
+  names_in_text:
+  - 爱德华·布莱登
+  - Edward Blyden
+  type_hint: person
+  hint_by:
+  - 中文名+括号英文名
+  segments:
+  - c33.s10.p11
+  lines:
+  - 363
+  sample_sentence: 在东非和西非的英属殖民地，想要开展报纸业的黑人企业家比在南非拥有更多的机会。
+  mentions: 2
+  status: candidate
+  figures: []
+- name: 特罗韦尔
+  name_en: Trowell
+  names_in_text:
+  - 特罗韦尔
+  - Trowell
+  type_hint: term
+  hint_by:
+  - 中文名+括号英文名
+  segments:
+  - c33.s04.p07
+  - c33.s04.p08
+  lines:
+  - 105
+  - 107
+  sample_sentence: 1937年，特罗韦尔（Trowell）出版了一本重要著作——《非洲艺术与手工艺：在学校的发展》，她在书中提出了非洲学生的艺术教学的指导原则。
+  mentions: 2
+  status: candidate
+  figures: []
+- name: 真实
+  name_en: ''
+  names_in_text:
+  - 真实
+  type_hint: term
+  hint_by:
+  - 引号内术语
+  segments:
+  - c33.s07.p06
+  - c33.s07.p11
+  lines:
+  - 220
+  - 230
+  sample_sentence: 的黎波里塔尼亚“真实”生活的象征，本土手工艺成为了20世纪20年代末至30年代旅游业扩张发展中的主旨。
+  mentions: 2
+  status: candidate
+  figures: []
+- name: 祖鲁基督教工业
+  name_en: ''
+  names_in_text:
+  - 祖鲁基督教工业
+  type_hint: procedure
+  hint_by:
+  - 词尾「工业」
+  segments:
+  - c33.s08.p02
+  - c33.s08.p03
+  lines:
+  - 246
+  - 248
+  sample_sentence: 第一届南非原住民国民大会（SANNC）主席约翰·杜比（John Langalibalele Dube, 1871—1946，祖鲁人，基督徒），也是祖鲁基督教工业
+  mentions: 2
+  status: candidate
+  figures: []
+- name: 祖鲁基督教工业学校
+  name_en: Zulu Christian Industrial School
+  names_in_text:
+  - 祖鲁基督教工业学校
+  - Zulu Christian Industrial School
+  type_hint: person
+  hint_by:
+  - 中文名+括号英文名
+  segments:
+  - c33.s08.p02
+  - c33.s08.p03
+  lines:
+  - 246
+  - 248
+  sample_sentence: 第一届南非原住民国民大会（SANNC）主席约翰·杜比（John Langalibalele Dube, 1871—1946，祖鲁人，基督徒），也是祖鲁基督教工业
+  mentions: 2
+  status: candidate
+  figures: []
+- name: 穆斯林土著工艺美术学校
+  name_en: ''
+  names_in_text:
+  - 穆斯林土著工艺美术学校
+  type_hint: term
+  hint_by:
+  - 引号内术语
+  segments:
+  - c33.s07.p11
+  - c33.s07.p12
+  lines:
+  - 230
+  - 232
+  sample_sentence: Arts and Crafts），其中这有一个独立的妇女专区，年轻女孩在那里接受各种装饰艺术的培训。
+  mentions: 2
+  status: candidate
+  figures: []
+- name: 约翰·朗格里巴拉勒·杜博
+  name_en: John Langalibalele Dube
+  names_in_text:
+  - 约翰·朗格里巴拉勒·杜博
+  - John Langalibalele Dube
+  type_hint: person
+  hint_by:
+  - 中文名+括号英文名
+  segments:
+  - c33.s10.p03
+  - c33.s10.p05
+  lines:
+  - 347
+  - 351
+  sample_sentence: '其他的黑人报纸编辑的前辈们包括所罗门·普拉特耶（Solomon Tshekisho Plaatje, 1876—1932）和约翰·朗格里巴拉勒·杜博（John '
+  mentions: 2
+  status: candidate
+  figures: []
+- name: 约翰内斯堡
+  name_en: Maghreb
+  names_in_text:
+  - 约翰内斯堡
+  - Maghreb
+  - Jocelyne's of Johannesburg
+  type_hint: term
+  hint_by:
+  - 中文名+括号英文名
+  segments:
+  - c33.s01.p14
+  - c33.s08.p11
+  lines:
+  - 34
+  - 270
+  sample_sentence: 殖民主义导致了较大规模的城市化。
+  mentions: 2
+  status: candidate
+  figures: []
+- name: 经济体系
+  name_en: ''
+  names_in_text:
+  - 经济体系
+  type_hint: term
+  hint_by:
+  - 词尾「体系」
+  segments:
+  - c33.s03.p02
+  lines:
+  - 42
+  sample_sentence: 在自给自足的经济体系里，贸易对整个经济体系的影响不大，但是，一些手工业人员也参与 到更大的商业活动中，沿着各种交易线路，将多余的产品销售到遥远的市场。
+  mentions: 2
+  status: candidate
+  figures: []
+- name: 萨奇·马弗恩迪克瓦
+  name_en: Saki Mafundikwa
+  names_in_text:
+  - 萨奇·马弗恩迪克瓦
+  - Saki Mafundikwa
+  type_hint: person
+  hint_by:
+  - 中文名+括号英文名
+  segments:
+  - c33.s09.p11
+  - c33.s09.p13
+  lines:
+  - 335
+  - 339
+  sample_sentence: 除了把口头语言翻译成罗马文字（如 Samuel Crowther 项目），或翻译成阿拉伯字母外，还有一些非洲人发起的创建由音标组成的音节表计划。
+  mentions: 2
+  status: candidate
+  figures: []
+- name: 蒙巴萨
+  name_en: Mombasa
+  names_in_text:
+  - 蒙巴萨
+  - Mombasa
+  type_hint: term
+  hint_by:
+  - 中文名+括号英文名
+  segments:
+  - c33.s01.p14
+  - c33.s03.p10
+  lines:
+  - 34
+  - 58
+  sample_sentence: 殖民主义导致了较大规模的城市化。
+  mentions: 2
+  status: candidate
+  figures: []
+- name: 酒店协会
+  name_en: Libyan Tourism and Hotel Association
+  names_in_text:
+  - 酒店协会
+  - Libyan Tourism and Hotel Association
+  - ETAL
+  type_hint: term
+  hint_by:
+  - 中文名+括号英文名
+  segments:
+  - c33.s07.p11
+  - c33.s12.p14
+  lines:
+  - 230
+  - 437
+  sample_sentence: Arts and Crafts），其中这有一个独立的妇女专区，年轻女孩在那里接受各种装饰艺术的培训。
+  mentions: 2
+  status: candidate
+  figures: []
+- name: 雅屈埃·马若雷勒
+  name_en: Jacques Majorelle
+  names_in_text:
+  - 雅屈埃·马若雷勒
+  - Jacques Majorelle
+  type_hint: person
+  hint_by:
+  - 中文名+括号英文名+生卒年1886—1962
+  - 中文名+括号英文名
+  segments:
+  - c33.s12.p09
+  - c33.s12.p11
+  lines:
+  - 420
+  - 424
+  sample_sentence: '这些艺术家包括: 雅屈埃·马若雷勒(Jacques Majorelle, 1886—1962)——新艺术家具设计师路易斯·马若雷勒(Louis Majorell'
+  mentions: 2
+  status: candidate
+  figures: []
+- name: 非洲手工业
+  name_en: ''
+  names_in_text:
+  - 非洲手工业
+  type_hint: procedure
+  hint_by:
+  - 词尾「工业」
+  segments:
+  - c33.s03.p02
+  - c33.s03.p09
+  lines:
+  - 42
+  - 56
+  sample_sentence: 在自给自足的经济体系里，贸易对整个经济体系的影响不大，但是，一些手工业人员也参与 到更大的商业活动中，沿着各种交易线路，将多余的产品销售到遥远的市场。
+  mentions: 2
+  status: candidate
+  figures: []
+- name: 马格里布地区
+  name_en: Maghreb
+  names_in_text:
+  - 马格里布地区
+  - Maghreb
+  type_hint: place
+  hint_by:
+  - 中文名+括号英文名
+  - 地名后缀「地区」
+  segments:
+  - c33.s01.p02
+  lines:
+  - 10
+  sample_sentence: 1884年，由德国总理奥托·冯·俾斯麦（Otto Von Bismarck）主持召开的柏林会议（Berlin Conference），确定了欧洲强国瓜分非洲大陆
+  mentions: 2
+  status: candidate
+  figures: []
+- name: 黎波里塔尼亚
+  name_en: Tripolitania
+  names_in_text:
+  - 黎波里塔尼亚
+  - Tripolitania
+  type_hint: term
+  hint_by:
+  - 中文名+括号英文名
+  segments:
+  - c33.s07.p03
+  - c33.s07.p09
+  lines:
+  - 208
+  - 226
+  sample_sentence: 殖民者与被殖民者的显著差异，在一年一度（1927—1939）的黎波里（Tripoli）贸易展览会（Tripoli Trade Fair）设计中体现得十分明显。
+  mentions: 2
+  status: candidate
+  figures: []
+- name: SHü-mom
+  name_en: ''
+  names_in_text:
+  - SHü-mom
+  type_hint: term
+  hint_by:
+  - 引号内术语
+  segments:
+  - c33.s09.p13
+  lines:
+  - 339
+  sample_sentence: 和他的大臣们不仅发明了文字，而且还用它记录了大量的关于人民的历史手稿。
+  mentions: 1
+  status: candidate
+  figures: []
+- name: Star Toto
+  name_en: ''
+  names_in_text:
+  - Star Toto
+  type_hint: term
+  hint_by:
+  - 引号内术语
+  segments:
+  - c33.s11.p07
+  lines:
+  - 385
+  sample_sentence: 名为“umfaan”的面料标签描绘了如下内容：站在圆形祖鲁屋前面的非洲男人，身着卡其布的衬衫、短裤和高袜的粗糙衣服；而“班图印刷”的标签以及“蓝色幻想”（Fan
+  mentions: 1
+  status: candidate
+  figures: []
+- name: umfaan
+  name_en: ''
+  names_in_text:
+  - umfaan
+  type_hint: term
+  hint_by:
+  - 引号内术语
+  segments:
+  - c33.s11.p07
+  lines:
+  - 385
+  sample_sentence: 名为“umfaan”的面料标签描绘了如下内容：站在圆形祖鲁屋前面的非洲男人，身着卡其布的衬衫、短裤和高袜的粗糙衣服；而“班图印刷”的标签以及“蓝色幻想”（Fan
+  mentions: 1
+  status: candidate
+  figures: []
+- name: y'a bon
+  name_en: ''
+  names_in_text:
+  - y'a bon
+  type_hint: term
+  hint_by:
+  - 引号内术语
+  segments:
+  - c33.s13.p06
+  lines:
+  - 463
+  sample_sentence: 用黑人形象关联产品的一个最经典的形象，是一名拿着用可可粉、香蕉粉、糖和其他几种配料制成的巧克力饮品的非洲士兵。
+  mentions: 1
+  status: candidate
+  figures: []
+- name: 《1845年他的随从》
+  name_en: ''
+  names_in_text:
+  - 《1845年他的随从》
+  type_hint: publication
+  hint_by:
+  - 书名号
+  segments:
+  - c33.s12.p07
+  lines:
+  - 416
+  sample_sentence: 罗姆伯格的海报让人联想到德拉克罗瓦（Delacroix）的早期作品《摩洛哥的苏丹》和《1845年他的随从》。
+  mentions: 1
+  status: candidate
+  figures: []
+- name: 《Art Deco, 1910—1939》
+  name_en: ''
+  names_in_text:
+  - 《Art Deco, 1910—1939》
+  type_hint: publication
+  hint_by:
+  - 书名号
+  segments:
+  - c33.s15.p05
+  lines:
+  - 479
+  sample_sentence: 艺术、建筑和装饰艺术史学家的著作和文章也很有帮助。
+  mentions: 1
+  status: candidate
+  figures: []
+- name: 《Berhanena Salam》
+  name_en: ''
+  names_in_text:
+  - 《Berhanena Salam》
+  type_hint: publication
+  hint_by:
+  - 书名号
+  segments:
+  - c33.s10.p13
+  lines:
+  - 367
+  sample_sentence: '在埃塞俄比亚，报纸以多种语言出版，使用法语的报纸有《埃塞俄比亚信使》（Le Courrier d''Ethiopie）和《埃塞俄比亚商业》（L''Ethiopie '
+  mentions: 1
+  status: candidate
+  figures: []
+- name: 《La Démocratie du Sénégal》
+  name_en: ''
+  names_in_text:
+  - 《La Démocratie du Sénégal》
+  type_hint: publication
+  hint_by:
+  - 书名号
+  segments:
+  - c33.s10.p12
+  lines:
+  - 365
+  sample_sentence: 在法属殖民地，本土报纸很少，因为法国政府对当地报纸的控制比英国政府要严格。
+  mentions: 1
+  status: candidate
+  figures: []
+- name: '《NégriPub: 广告中的黑人形象》'
+  name_en: ''
+  names_in_text:
+  - '《NégriPub: 广告中的黑人形象》'
+  type_hint: publication
+  hint_by:
+  - 书名号
+  segments:
+  - c33.s15.p07
+  lines:
+  - 483
+  sample_sentence: 关于非洲图像研究的文章并不多。
+  mentions: 1
+  status: candidate
+  figures: []
+- name: 《O Africano》
+  name_en: ''
+  names_in_text:
+  - 《O Africano》
+  type_hint: publication
+  hint_by:
+  - 书名号
+  segments:
+  - c33.s10.p14
+  lines:
+  - 369
+  sample_sentence: 在莫桑比克的葡萄牙殖民地，桑托斯·阿尔帕萨尼（João dos Santos Albasani, 1876—1922）于1908年创办了一份支持政治社团“非洲工
+  mentions: 1
+  status: candidate
+  figures: []
+- name: 《不同的色调：为什么肤色很重要》
+  name_en: ''
+  names_in_text:
+  - 《不同的色调：为什么肤色很重要》
+  type_hint: publication
+  hint_by:
+  - 书名号
+  segments:
+  - c33.s15.p07
+  lines:
+  - 483
+  sample_sentence: 关于非洲图像研究的文章并不多。
+  mentions: 1
+  status: candidate
+  figures: []
+- name: 《东方主义海报》
+  name_en: ''
+  names_in_text:
+  - 《东方主义海报》
+  type_hint: publication
+  hint_by:
+  - 书名号
+  segments:
+  - c33.s15.p07
+  lines:
+  - 483
+  sample_sentence: 关于非洲图像研究的文章并不多。
+  mentions: 1
+  status: candidate
+  figures: []
+- name: 《东方主义美学：艺术、殖民主义和法国北非1880—1930》
+  name_en: ''
+  names_in_text:
+  - 《东方主义美学：艺术、殖民主义和法国北非1880—1930》
+  type_hint: publication
+  hint_by:
+  - 书名号
+  segments:
+  - c33.s15.p05
+  lines:
+  - 479
+  sample_sentence: 艺术、建筑和装饰艺术史学家的著作和文章也很有帮助。
+  mentions: 1
+  status: candidate
+  figures: []
+- name: 《东非殖民主义与不发达：经济变革的政治，1919—1939》
+  name_en: ''
+  names_in_text:
+  - 《东非殖民主义与不发达：经济变革的政治，1919—1939》
+  type_hint: publication
+  hint_by:
+  - 书名号
+  segments:
+  - c33.s15.p02
+  lines:
+  - 473
+  sample_sentence: '该阶段非洲经济的更为专业的研究包括阿帕纳（Adeline Apena）的《尼日利亚的，殖民化，商业和企业家精神：西部三角洲，1914—1960》、布雷特（E. '
+  mentions: 1
+  status: candidate
+  figures: []
+- name: 《乌干达的部落手工艺》
+  name_en: ''
+  names_in_text:
+  - 《乌干达的部落手工艺》
+  type_hint: publication
+  hint_by:
+  - 书名号
+  segments:
+  - c33.s15.p03
+  lines:
+  - 475
+  sample_sentence: 有关非洲技术的书籍和文章中，包含着许多有价值的材料。
+  mentions: 1
+  status: candidate
+  figures: []
+- name: 《乌干达阿格斯》
+  name_en: ''
+  names_in_text:
+  - 《乌干达阿格斯》
+  type_hint: publication
+  hint_by:
+  - 书名号
+  segments:
+  - c33.s10.p11
+  lines:
+  - 363
+  sample_sentence: 在东非和西非的英属殖民地，想要开展报纸业的黑人企业家比在南非拥有更多的机会。
+  mentions: 1
+  status: candidate
+  figures: []
+- name: 《人民之友》
+  name_en: ''
+  names_in_text:
+  - 《人民之友》
+  type_hint: publication
+  hint_by:
+  - 书名号
+  segments:
+  - c33.s10.p04
+  lines:
+  - 349
+  sample_sentence: 为了发表文章，普拉特耶创建了贝专纳印刷厂（the Bechuana Printing Works），它涉及购买印刷机和雇佣印刷工。
+  mentions: 1
+  status: candidate
+  figures: []
+- name: 《人民行动》
+  name_en: ''
+  names_in_text:
+  - 《人民行动》
+  type_hint: publication
+  hint_by:
+  - 书名号
+  segments:
+  - c33.s10.p12
+  lines:
+  - 365
+  sample_sentence: 在法属殖民地，本土报纸很少，因为法国政府对当地报纸的控制比英国政府要严格。
+  mentions: 1
+  status: candidate
+  figures: []
+- name: 《公告》
+  name_en: ''
+  names_in_text:
+  - 《公告》
+  type_hint: publication
+  hint_by:
+  - 书名号
+  segments:
+  - c33.s10.p13
+  lines:
+  - 367
+  sample_sentence: '在埃塞俄比亚，报纸以多种语言出版，使用法语的报纸有《埃塞俄比亚信使》（Le Courrier d''Ethiopie）和《埃塞俄比亚商业》（L''Ethiopie '
+  mentions: 1
+  status: candidate
+  figures: []
+- name: 《兰德每日邮报》
+  name_en: ''
+  names_in_text:
+  - 《兰德每日邮报》
+  type_hint: publication
+  hint_by:
+  - 书名号
+  segments:
+  - c33.s10.p09
+  lines:
+  - 359
+  sample_sentence: 也有许多报纸用英语和南非荷兰语为南非白人撰写文章，其中的大多数都与采矿业相联，如20世纪初首版发行的《兰德每日邮报》（the Rand Daily Mail）和
+  mentions: 1
+  status: candidate
+  figures: []
+- name: 《加纳的殖民主义和欠发达》
+  name_en: ''
+  names_in_text:
+  - 《加纳的殖民主义和欠发达》
+  type_hint: publication
+  hint_by:
+  - 书名号
+  segments:
+  - c33.s15.p02
+  lines:
+  - 473
+  sample_sentence: '该阶段非洲经济的更为专业的研究包括阿帕纳（Adeline Apena）的《尼日利亚的，殖民化，商业和企业家精神：西部三角洲，1914—1960》、布雷特（E. '
+  mentions: 1
+  status: candidate
+  figures: []
+- name: 《南非商业广告报》
+  name_en: ''
+  names_in_text:
+  - 《南非商业广告报》
+  type_hint: publication
+  hint_by:
+  - 书名号
+  segments:
+  - c33.s09.p02
+  lines:
+  - 317
+  sample_sentence: 用于各种用途的出版社创立起来。
+  mentions: 1
+  status: candidate
+  figures: []
+- name: 《南非的另类新闻：抗议与抵抗之声1880—1960》
+  name_en: ''
+  names_in_text:
+  - 《南非的另类新闻：抗议与抵抗之声1880—1960》
+  type_hint: publication
+  hint_by:
+  - 书名号
+  segments:
+  - c33.s15.p07
+  lines:
+  - 483
+  sample_sentence: 关于非洲图像研究的文章并不多。
+  mentions: 1
+  status: candidate
+  figures: []
+- name: 《南非研究期刊》
+  name_en: ''
+  names_in_text:
+  - 《南非研究期刊》
+  type_hint: publication
+  hint_by:
+  - 书名号
+  segments:
+  - c33.s15.p06
+  lines:
+  - 481
+  sample_sentence: 'Exhibition: Interaction, Segregation and Modernity in a South African City),《南非研'
+  mentions: 1
+  status: candidate
+  figures: []
+- name: 《南非经济史研究》
+  name_en: ''
+  names_in_text:
+  - 《南非经济史研究》
+  type_hint: publication
+  hint_by:
+  - 书名号
+  segments:
+  - c33.s15.p02
+  lines:
+  - 473
+  sample_sentence: '该阶段非洲经济的更为专业的研究包括阿帕纳（Adeline Apena）的《尼日利亚的，殖民化，商业和企业家精神：西部三角洲，1914—1960》、布雷特（E. '
+  mentions: 1
+  status: candidate
+  figures: []
+- name: 《周日时光报》
+  name_en: ''
+  names_in_text:
+  - 《周日时光报》
+  type_hint: publication
+  hint_by:
+  - 书名号
+  segments:
+  - c33.s10.p09
+  lines:
+  - 359
+  sample_sentence: 也有许多报纸用英语和南非荷兰语为南非白人撰写文章，其中的大多数都与采矿业相联，如20世纪初首版发行的《兰德每日邮报》（the Rand Daily Mail）和
+  mentions: 1
+  status: candidate
+  figures: []
+- name: 《哨兵》
+  name_en: ''
+  names_in_text:
+  - 《哨兵》
+  type_hint: publication
+  hint_by:
+  - 书名号
+  segments:
+  - c33.s10.p11
+  lines:
+  - 363
+  sample_sentence: 在东非和西非的英属殖民地，想要开展报纸业的黑人企业家比在南非拥有更多的机会。
+  mentions: 1
+  status: candidate
+  figures: []
+- name: 《地理研究》
+  name_en: ''
+  names_in_text:
+  - 《地理研究》
+  type_hint: publication
+  hint_by:
+  - 书名号
+  segments:
+  - c33.s15.p03
+  lines:
+  - 475
+  sample_sentence: 有关非洲技术的书籍和文章中，包含着许多有价值的材料。
+  mentions: 1
+  status: candidate
+  figures: []
+- name: 《埃塞俄比亚信使》
+  name_en: ''
+  names_in_text:
+  - 《埃塞俄比亚信使》
+  type_hint: publication
+  hint_by:
+  - 书名号
+  segments:
+  - c33.s10.p13
+  lines:
+  - 367
+  sample_sentence: '在埃塞俄比亚，报纸以多种语言出版，使用法语的报纸有《埃塞俄比亚信使》（Le Courrier d''Ethiopie）和《埃塞俄比亚商业》（L''Ethiopie '
+  mentions: 1
+  status: candidate
+  figures: []
+- name: 《埃塞俄比亚商业》
+  name_en: ''
+  names_in_text:
+  - 《埃塞俄比亚商业》
+  type_hint: publication
+  hint_by:
+  - 书名号
+  segments:
+  - c33.s10.p13
+  lines:
+  - 367
+  sample_sentence: '在埃塞俄比亚，报纸以多种语言出版，使用法语的报纸有《埃塞俄比亚信使》（Le Courrier d''Ethiopie）和《埃塞俄比亚商业》（L''Ethiopie '
+  mentions: 1
+  status: candidate
+  figures: []
+- name: 《塞拉利昂周刊》
+  name_en: ''
+  names_in_text:
+  - 《塞拉利昂周刊》
+  type_hint: publication
+  hint_by:
+  - 书名号
+  segments:
+  - c33.s10.p11
+  lines:
+  - 363
+  sample_sentence: 在东非和西非的英属殖民地，想要开展报纸业的黑人企业家比在南非拥有更多的机会。
+  mentions: 1
+  status: candidate
+  figures: []
+- name: 《奥罗拉》
+  name_en: ''
+  names_in_text:
+  - 《奥罗拉》
+  type_hint: publication
+  hint_by:
+  - 书名号
+  segments:
+  - c33.s10.p11
+  lines:
+  - 363
+  sample_sentence: 在东非和西非的英属殖民地，想要开展报纸业的黑人企业家比在南非拥有更多的机会。
+  mentions: 1
+  status: candidate
+  figures: []
+- name: 《安哥拉商业》
+  name_en: ''
+  names_in_text:
+  - 《安哥拉商业》
+  type_hint: publication
+  hint_by:
+  - 书名号
+  segments:
+  - c33.s09.p02
+  lines:
+  - 317
+  sample_sentence: 用于各种用途的出版社创立起来。
+  mentions: 1
+  status: candidate
+  figures: []
+- name: 《尼亚萨时报》
+  name_en: ''
+  names_in_text:
+  - 《尼亚萨时报》
+  type_hint: publication
+  hint_by:
+  - 书名号
+  segments:
+  - c33.s10.p11
+  lines:
+  - 363
+  sample_sentence: 在东非和西非的英属殖民地，想要开展报纸业的黑人企业家比在南非拥有更多的机会。
+  mentions: 1
+  status: candidate
+  figures: []
+- name: 《尼日利亚的，殖民化，商业和企业家精神：西部三角洲，1914—1960》
+  name_en: ''
+  names_in_text:
+  - 《尼日利亚的，殖民化，商业和企业家精神：西部三角洲，1914—1960》
+  type_hint: publication
+  hint_by:
+  - 书名号
+  segments:
+  - c33.s15.p02
+  lines:
+  - 473
+  sample_sentence: '该阶段非洲经济的更为专业的研究包括阿帕纳（Adeline Apena）的《尼日利亚的，殖民化，商业和企业家精神：西部三角洲，1914—1960》、布雷特（E. '
+  mentions: 1
+  status: candidate
+  figures: []
+- name: 《展示中的种族：法国表现的殖民地人民，1886—1940》
+  name_en: ''
+  names_in_text:
+  - 《展示中的种族：法国表现的殖民地人民，1886—1940》
+  type_hint: publication
+  hint_by:
+  - 书名号
+  segments:
+  - c33.s15.p07
+  lines:
+  - 483
+  sample_sentence: 关于非洲图像研究的文章并不多。
+  mentions: 1
+  status: candidate
+  figures: []
+- name: 《工人先驱》
+  name_en: ''
+  names_in_text:
+  - 《工人先驱》
+  type_hint: publication
+  hint_by:
+  - 书名号
+  segments:
+  - c33.s10.p08
+  lines:
+  - 357
+  sample_sentence: 《工人先驱》（Workers'Herald）是较为激进的报纸之一，它不定期地以四种语言发行。
+  mentions: 1
+  status: candidate
+  figures: []
+- name: 《帝国的销售：英国和法国的帝国主义宣传1890—1940》
+  name_en: ''
+  names_in_text:
+  - 《帝国的销售：英国和法国的帝国主义宣传1890—1940》
+  type_hint: publication
+  hint_by:
+  - 书名号
+  segments:
+  - c33.s15.p07
+  lines:
+  - 483
+  sample_sentence: 关于非洲图像研究的文章并不多。
+  mentions: 1
+  status: candidate
+  figures: []
+- name: 《帝国说 客：英国广告中的非洲和亚洲形象》
+  name_en: ''
+  names_in_text:
+  - 《帝国说 客：英国广告中的非洲和亚洲形象》
+  type_hint: publication
+  hint_by:
+  - 书名号
+  segments:
+  - c33.s15.p07
+  lines:
+  - 483
+  sample_sentence: 关于非洲图像研究的文章并不多。
+  mentions: 1
+  status: candidate
+  figures: []
+- name: 《开普敦公报与非洲广告主》
+  name_en: ''
+  names_in_text:
+  - 《开普敦公报与非洲广告主》
+  type_hint: publication
+  hint_by:
+  - 书名号
+  segments:
+  - c33.s10.p09
+  lines:
+  - 359
+  sample_sentence: 也有许多报纸用英语和南非荷兰语为南非白人撰写文章，其中的大多数都与采矿业相联，如20世纪初首版发行的《兰德每日邮报》（the Rand Daily Mail）和
+  mentions: 1
+  status: candidate
+  figures: []
+- name: 《异国情调的海报》
+  name_en: ''
+  names_in_text:
+  - 《异国情调的海报》
+  type_hint: publication
+  hint_by:
+  - 书名号
+  segments:
+  - c33.s15.p07
+  lines:
+  - 483
+  sample_sentence: 关于非洲图像研究的文章并不多。
+  mentions: 1
+  status: candidate
+  figures: []
+- name: 《意大利殖民地利比亚的建筑和旅游业：一个矛盾的现代主义》
+  name_en: ''
+  names_in_text:
+  - 《意大利殖民地利比亚的建筑和旅游业：一个矛盾的现代主义》
+  type_hint: publication
+  hint_by:
+  - 书名号
+  segments:
+  - c33.s15.p05
+  lines:
+  - 479
+  sample_sentence: 艺术、建筑和装饰艺术史学家的著作和文章也很有帮助。
+  mentions: 1
+  status: candidate
+  figures: []
+- name: 《技术和热带非洲边境的经济发展》
+  name_en: ''
+  names_in_text:
+  - 《技术和热带非洲边境的经济发展》
+  type_hint: publication
+  hint_by:
+  - 书名号
+  segments:
+  - c33.s15.p03
+  lines:
+  - 475
+  sample_sentence: 有关非洲技术的书籍和文章中，包含着许多有价值的材料。
+  mentions: 1
+  status: candidate
+  figures: []
+- name: 《拉各斯周录》
+  name_en: ''
+  names_in_text:
+  - 《拉各斯周录》
+  type_hint: publication
+  hint_by:
+  - 书名号
+  segments:
+  - c33.s10.p11
+  lines:
+  - 363
+  sample_sentence: 在东非和西非的英属殖民地，想要开展报纸业的黑人企业家比在南非拥有更多的机会。
+  mentions: 1
+  status: candidate
+  figures: []
+- name: 《拉各斯标准》
+  name_en: ''
+  names_in_text:
+  - 《拉各斯标准》
+  type_hint: publication
+  hint_by:
+  - 书名号
+  segments:
+  - c33.s10.p11
+  lines:
+  - 363
+  sample_sentence: 在东非和西非的英属殖民地，想要开展报纸业的黑人企业家比在南非拥有更多的机会。
+  mentions: 1
+  status: candidate
+  figures: []
+- name: 《摩洛哥的苏丹》
+  name_en: ''
+  names_in_text:
+  - 《摩洛哥的苏丹》
+  type_hint: publication
+  hint_by:
+  - 书名号
+  segments:
+  - c33.s12.p07
+  lines:
+  - 416
+  sample_sentence: 罗姆伯格的海报让人联想到德拉克罗瓦（Delacroix）的早期作品《摩洛哥的苏丹》和《1845年他的随从》。
+  mentions: 1
+  status: candidate
+  figures: []
+- name: 《新闻发布者》
+  name_en: ''
+  names_in_text:
+  - 《新闻发布者》
+  type_hint: publication
+  hint_by:
+  - 书名号
+  segments:
+  - c33.s09.p05
+  lines:
+  - 323
+  sample_sentence: 出版社主要出版一些书籍、短文、小册子和本地成语期刊。
+  mentions: 1
+  status: candidate
+  figures: []
+- name: 《旅行者的故事：家庭和迁徙的叙述》
+  name_en: ''
+  names_in_text:
+  - 《旅行者的故事：家庭和迁徙的叙述》
+  type_hint: publication
+  hint_by:
+  - 书名号
+  segments:
+  - c33.s15.p07
+  lines:
+  - 483
+  sample_sentence: 关于非洲图像研究的文章并不多。
+  mentions: 1
+  status: candidate
+  figures: []
+- name: 《晨光》
+  name_en: ''
+  names_in_text:
+  - 《晨光》
+  type_hint: publication
+  hint_by:
+  - 书名号
+  segments:
+  - c33.s09.p05
+  lines:
+  - 323
+  sample_sentence: 出版社主要出版一些书籍、短文、小册子和本地成语期刊。
+  mentions: 1
+  status: candidate
+  figures: []
+- name: 《本命太阳》
+  name_en: ''
+  names_in_text:
+  - 《本命太阳》
+  type_hint: publication
+  hint_by:
+  - 书名号
+  segments:
+  - c33.s10.p05
+  lines:
+  - 351
+  sample_sentence: 1903年，约翰·朗格里巴拉勒·杜博（John Langalibalele Dube）与人联合创办了第一家祖鲁人的报纸《本命太阳》（Illanga Lase N
+  mentions: 1
+  status: candidate
+  figures: []
+- name: 《殖民主义服务艺术：摩洛哥的法国艺术教育1912—1956》
+  name_en: ''
+  names_in_text:
+  - 《殖民主义服务艺术：摩洛哥的法国艺术教育1912—1956》
+  type_hint: publication
+  hint_by:
+  - 书名号
+  segments:
+  - c33.s15.p05
+  lines:
+  - 479
+  sample_sentence: 艺术、建筑和装饰艺术史学家的著作和文章也很有帮助。
+  mentions: 1
+  status: candidate
+  figures: []
+- name: 《殖民地发展法案》
+  name_en: ''
+  names_in_text:
+  - 《殖民地发展法案》
+  type_hint: publication
+  hint_by:
+  - 书名号
+  segments:
+  - c33.s01.p06
+  lines:
+  - 18
+  sample_sentence: 在英国，1929年通过了《殖民地发展法案》（the Colonial Development Act），但几乎没有一项资金用于本地工业。
+  mentions: 1
+  status: candidate
+  figures: []
+- name: 《沙卡》
+  name_en: ''
+  names_in_text:
+  - 《沙卡》
+  type_hint: publication
+  hint_by:
+  - 书名号
+  segments:
+  - c33.s09.p06
+  lines:
+  - 325
+  sample_sentence: 在19世纪后期，对于促进南非本土人传教出版物发展起到重大作用的是两大主要中心，一个是开普殖民地的勒弗戴尔，1861年长老会在此创办勒弗戴尔传教出版社；另外一个是
+  mentions: 1
+  status: candidate
+  figures: []
+- name: 《津巴布韦的物质文化》
+  name_en: ''
+  names_in_text:
+  - 《津巴布韦的物质文化》
+  type_hint: publication
+  hint_by:
+  - 书名号
+  segments:
+  - c33.s15.p03
+  lines:
+  - 475
+  sample_sentence: 有关非洲技术的书籍和文章中，包含着许多有价值的材料。
+  mentions: 1
+  status: candidate
+  figures: []
+- name: 《海角家具和金属制品》
+  name_en: ''
+  names_in_text:
+  - 《海角家具和金属制品》
+  type_hint: publication
+  hint_by:
+  - 书名号
+  segments:
+  - c33.s15.p05
+  lines:
+  - 479
+  sample_sentence: 艺术、建筑和装饰艺术史学家的著作和文章也很有帮助。
+  mentions: 1
+  status: candidate
+  figures: []
+- name: 《热带非洲的法国殖民主义1900—1945》
+  name_en: ''
+  names_in_text:
+  - 《热带非洲的法国殖民主义1900—1945》
+  type_hint: publication
+  hint_by:
+  - 书名号
+  segments:
+  - c33.s15.p02
+  lines:
+  - 473
+  sample_sentence: '该阶段非洲经济的更为专业的研究包括阿帕纳（Adeline Apena）的《尼日利亚的，殖民化，商业和企业家精神：西部三角洲，1914—1960》、布雷特（E. '
+  mentions: 1
+  status: candidate
+  figures: []
+- name: 《社会斗争》
+  name_en: ''
+  names_in_text:
+  - 《社会斗争》
+  type_hint: publication
+  hint_by:
+  - 书名号
+  segments:
+  - c33.s10.p12
+  lines:
+  - 365
+  sample_sentence: 在法属殖民地，本土报纸很少，因为法国政府对当地报纸的控制比英国政府要严格。
+  mentions: 1
+  status: candidate
+  figures: []
+- name: 《祖鲁手工艺》
+  name_en: ''
+  names_in_text:
+  - 《祖鲁手工艺》
+  type_hint: publication
+  hint_by:
+  - 书名号
+  segments:
+  - c33.s15.p03
+  lines:
+  - 475
+  sample_sentence: 有关非洲技术的书籍和文章中，包含着许多有价值的材料。
+  mentions: 1
+  status: candidate
+  figures: []
+- name: 《突尼斯人》
+  name_en: ''
+  names_in_text:
+  - 《突尼斯人》
+  type_hint: publication
+  hint_by:
+  - 书名号
+  segments:
+  - c33.s10.p12
+  lines:
+  - 365
+  sample_sentence: 在法属殖民地，本土报纸很少，因为法国政府对当地报纸的控制比英国政府要严格。
+  mentions: 1
+  status: candidate
+  figures: []
+- name: 《约翰内斯堡风格：建筑和社会，1880—1960》
+  name_en: ''
+  names_in_text:
+  - 《约翰内斯堡风格：建筑和社会，1880—1960》
+  type_hint: publication
+  hint_by:
+  - 书名号
+  segments:
+  - c33.s15.p05
+  lines:
+  - 479
+  sample_sentence: 艺术、建筑和装饰艺术史学家的著作和文章也很有帮助。
+  mentions: 1
+  status: candidate
+  figures: []
+- name: 《联合利华的历史：经济增长和社会变革研究》
+  name_en: ''
+  names_in_text:
+  - 《联合利华的历史：经济增长和社会变革研究》
+  type_hint: publication
+  hint_by:
+  - 书名号
+  segments:
+  - c33.s15.p01
+  lines:
+  - 471
+  sample_sentence: 关于非洲殖民主义诸多方面的背景资料十分丰富，但几乎没有关于设计主题的文章。
+  mentions: 1
+  status: candidate
+  figures: []
+- name: 《肯尼亚和乌干达经济史，1800—1970》
+  name_en: ''
+  names_in_text:
+  - 《肯尼亚和乌干达经济史，1800—1970》
+  type_hint: publication
+  hint_by:
+  - 书名号
+  segments:
+  - c33.s15.p02
+  lines:
+  - 473
+  sample_sentence: '该阶段非洲经济的更为专业的研究包括阿帕纳（Adeline Apena）的《尼日利亚的，殖民化，商业和企业家精神：西部三角洲，1914—1960》、布雷特（E. '
+  mentions: 1
+  status: candidate
+  figures: []
+- name: 《自助和扩张》
+  name_en: ''
+  names_in_text:
+  - 《自助和扩张》
+  type_hint: publication
+  hint_by:
+  - 书名号
+  segments:
+  - c33.s05.p15
+  lines:
+  - 151
+  sample_sentence: 其他呼吁经济解放的非洲领导人包括J.B.丹卡（J.B.Danquah,1895—1965）。
+  mentions: 1
+  status: candidate
+  figures: []
+- name: 《英国和尼日利亚：剥削或者发展？》
+  name_en: ''
+  names_in_text:
+  - 《英国和尼日利亚：剥削或者发展？》
+  type_hint: publication
+  hint_by:
+  - 书名号
+  segments:
+  - c33.s15.p02
+  lines:
+  - 473
+  sample_sentence: '该阶段非洲经济的更为专业的研究包括阿帕纳（Adeline Apena）的《尼日利亚的，殖民化，商业和企业家精神：西部三角洲，1914—1960》、布雷特（E. '
+  mentions: 1
+  status: candidate
+  figures: []
+- name: 《英国小报》
+  name_en: ''
+  names_in_text:
+  - 《英国小报》
+  type_hint: publication
+  hint_by:
+  - 书名号
+  segments:
+  - c33.s10.p06
+  lines:
+  - 353
+  sample_sentence: 早期黑人报纸的读者群主要是中产阶级，这些读者也是《班图世界》（Bantu World，创办于1932年）周报的目标群体。
+  mentions: 1
+  status: candidate
+  figures: []
+- name: 《西非》
+  name_en: ''
+  names_in_text:
+  - 《西非》
+  type_hint: publication
+  hint_by:
+  - 书名号
+  segments:
+  - c33.s10.p11
+  lines:
+  - 363
+  sample_sentence: 在东非和西非的英属殖民地，想要开展报纸业的黑人企业家比在南非拥有更多的机会。
+  mentions: 1
+  status: candidate
+  figures: []
+- name: 《西非经济史》
+  name_en: ''
+  names_in_text:
+  - 《西非经济史》
+  type_hint: publication
+  hint_by:
+  - 书名号
+  segments:
+  - c33.s15.p01
+  lines:
+  - 471
+  sample_sentence: 关于非洲殖民主义诸多方面的背景资料十分丰富，但几乎没有关于设计主题的文章。
+  mentions: 1
+  status: candidate
+  figures: []
+- name: 《西非飞行员》
+  name_en: ''
+  names_in_text:
+  - 《西非飞行员》
+  type_hint: publication
+  hint_by:
+  - 书名号
+  segments:
+  - c33.s10.p11
+  lines:
+  - 363
+  sample_sentence: 在东非和西非的英属殖民地，想要开展报纸业的黑人企业家比在南非拥有更多的机会。
+  mentions: 1
+  status: candidate
+  figures: []
+- name: 《设计史杂志》
+  name_en: ''
+  names_in_text:
+  - 《设计史杂志》
+  type_hint: publication
+  hint_by:
+  - 书名号
+  segments:
+  - c33.s15.p04
+  lines:
+  - 477
+  sample_sentence: Cardew and the Development of Studio Pottery in the 1930s and 1940s），《设计史杂志》第2、第
+  mentions: 1
+  status: candidate
+  figures: []
+- name: 《访问摩洛哥》
+  name_en: ''
+  names_in_text:
+  - 《访问摩洛哥》
+  type_hint: publication
+  hint_by:
+  - 书名号
+  segments:
+  - c33.s12.p12
+  lines:
+  - 426
+  sample_sentence: 其中最多产的海报艺术家之一是乔治斯·塔博瑞安（Georges Taboureau, 1879—1960，笔名桑迪·胡克，Sandy Hook）。
+  mentions: 1
+  status: candidate
+  figures: []
+- name: 《谈论我的祖国》
+  name_en: ''
+  names_in_text:
+  - 《谈论我的祖国》
+  type_hint: publication
+  hint_by:
+  - 书名号
+  segments:
+  - c33.s08.p02
+  lines:
+  - 246
+  sample_sentence: 第一届南非原住民国民大会（SANNC）主席约翰·杜比（John Langalibalele Dube, 1871—1946，祖鲁人，基督徒），也是祖鲁基督教工业
+  mentions: 1
+  status: candidate
+  figures: []
+- name: 《贝专纳人之友》
+  name_en: ''
+  names_in_text:
+  - 《贝专纳人之友》
+  type_hint: publication
+  hint_by:
+  - 书名号
+  segments:
+  - c33.s10.p04
+  lines:
+  - 349
+  sample_sentence: 为了发表文章，普拉特耶创建了贝专纳印刷厂（the Bechuana Printing Works），它涉及购买印刷机和雇佣印刷工。
+  mentions: 1
+  status: candidate
+  figures: []
+- name: 《贝邱瓦纳人公报》
+  name_en: ''
+  names_in_text:
+  - 《贝邱瓦纳人公报》
+  type_hint: publication
+  hint_by:
+  - 书名号
+  segments:
+  - c33.s10.p03
+  lines:
+  - 347
+  sample_sentence: '其他的黑人报纸编辑的前辈们包括所罗门·普拉特耶（Solomon Tshekisho Plaatje, 1876—1932）和约翰·朗格里巴拉勒·杜博（John '
+  mentions: 1
+  status: candidate
+  figures: []
+- name: 《身体的政治制度：法西斯主义下的意大利广告》
+  name_en: ''
+  names_in_text:
+  - 《身体的政治制度：法西斯主义下的意大利广告》
+  type_hint: publication
+  hint_by:
+  - 书名号
+  segments:
+  - c33.s15.p07
+  lines:
+  - 483
+  sample_sentence: 关于非洲图像研究的文章并不多。
+  mentions: 1
+  status: candidate
+  figures: []
+- name: 《进步的触手：帝国主义时代的技术转移 1850—1940》
+  name_en: ''
+  names_in_text:
+  - 《进步的触手：帝国主义时代的技术转移 1850—1940》
+  type_hint: publication
+  hint_by:
+  - 书名号
+  segments:
+  - c33.s15.p03
+  lines:
+  - 475
+  sample_sentence: 有关非洲技术的书籍和文章中，包含着许多有价值的材料。
+  mentions: 1
+  status: candidate
+  figures: []
+- name: 《非洲之声》
+  name_en: ''
+  names_in_text:
+  - 《非洲之声》
+  type_hint: publication
+  hint_by:
+  - 书名号
+  segments:
+  - c33.s10.p14
+  lines:
+  - 369
+  sample_sentence: 在莫桑比克的葡萄牙殖民地，桑托斯·阿尔帕萨尼（João dos Santos Albasani, 1876—1922）于1908年创办了一份支持政治社团“非洲工
+  mentions: 1
+  status: candidate
+  figures: []
+- name: 《非洲历史杂志》
+  name_en: ''
+  names_in_text:
+  - 《非洲历史杂志》
+  type_hint: publication
+  hint_by:
+  - 书名号
+  segments:
+  - c33.s15.p07
+  lines:
+  - 483
+  sample_sentence: 关于非洲图像研究的文章并不多。
+  mentions: 1
+  status: candidate
+  figures: []
+- name: 《非洲和世界经济，1800—1960》
+  name_en: ''
+  names_in_text:
+  - 《非洲和世界经济，1800—1960》
+  type_hint: publication
+  hint_by:
+  - 书名号
+  segments:
+  - c33.s15.p01
+  lines:
+  - 471
+  sample_sentence: 关于非洲殖民主义诸多方面的背景资料十分丰富，但几乎没有关于设计主题的文章。
+  mentions: 1
+  status: candidate
+  figures: []
+- name: 《非洲字母表：非洲的书写历史》
+  name_en: ''
+  names_in_text:
+  - 《非洲字母表：非洲的书写历史》
+  type_hint: publication
+  hint_by:
+  - 书名号
+  segments:
+  - c33.s15.p07
+  lines:
+  - 483
+  sample_sentence: 关于非洲图像研究的文章并不多。
+  mentions: 1
+  status: candidate
+  figures: []
+- name: 《非洲家具及家居用品》
+  name_en: ''
+  names_in_text:
+  - 《非洲家具及家居用品》
+  type_hint: publication
+  hint_by:
+  - 书名号
+  segments:
+  - c33.s15.p03
+  lines:
+  - 475
+  sample_sentence: 有关非洲技术的书籍和文章中，包含着许多有价值的材料。
+  mentions: 1
+  status: candidate
+  figures: []
+- name: 《非洲手工艺和工匠》
+  name_en: ''
+  names_in_text:
+  - 《非洲手工艺和工匠》
+  type_hint: publication
+  hint_by:
+  - 书名号
+  segments:
+  - c33.s15.p03
+  lines:
+  - 475
+  sample_sentence: 有关非洲技术的书籍和文章中，包含着许多有价值的材料。
+  mentions: 1
+  status: candidate
+  figures: []
+- name: 《非洲的狮子和独角 兽：联合非洲公司发展史》
+  name_en: ''
+  names_in_text:
+  - 《非洲的狮子和独角 兽：联合非洲公司发展史》
+  type_hint: publication
+  hint_by:
+  - 书名号
+  segments:
+  - c33.s15.p02
+  lines:
+  - 473
+  sample_sentence: '该阶段非洲经济的更为专业的研究包括阿帕纳（Adeline Apena）的《尼日利亚的，殖民化，商业和企业家精神：西部三角洲，1914—1960》、布雷特（E. '
+  mentions: 1
+  status: candidate
+  figures: []
+- name: 《非洲的艺术和工艺》
+  name_en: ''
+  names_in_text:
+  - 《非洲的艺术和工艺》
+  type_hint: publication
+  hint_by:
+  - 书名号
+  segments:
+  - c33.s15.p03
+  lines:
+  - 475
+  sample_sentence: 有关非洲技术的书籍和文章中，包含着许多有价值的材料。
+  mentions: 1
+  status: candidate
+  figures: []
+- name: 《非洲的观点》
+  name_en: ''
+  names_in_text:
+  - 《非洲的观点》
+  type_hint: publication
+  hint_by:
+  - 书名号
+  segments:
+  - c33.s10.p02
+  lines:
+  - 345
+  sample_sentence: 在南非，传教士团体首先使用非洲语言出版报纸，因而成为非洲本土出版业的先驱。
+  mentions: 1
+  status: candidate
+  figures: []
+- name: 《非洲研究评论》
+  name_en: ''
+  names_in_text:
+  - 《非洲研究评论》
+  type_hint: publication
+  hint_by:
+  - 书名号
+  segments:
+  - c33.s15.p03
+  lines:
+  - 475
+  sample_sentence: 有关非洲技术的书籍和文章中，包含着许多有价值的材料。
+  mentions: 1
+  status: candidate
+  figures: []
+- name: 《非洲经济史：内部发展和外部依赖》
+  name_en: ''
+  names_in_text:
+  - 《非洲经济史：内部发展和外部依赖》
+  type_hint: publication
+  hint_by:
+  - 书名号
+  segments:
+  - c33.s15.p01
+  lines:
+  - 471
+  sample_sentence: 关于非洲殖民主义诸多方面的背景资料十分丰富，但几乎没有关于设计主题的文章。
+  mentions: 1
+  status: candidate
+  figures: []
+- name: 《非洲艺术与手工艺：在学校的发展》
+  name_en: ''
+  names_in_text:
+  - 《非洲艺术与手工艺：在学校的发展》
+  type_hint: publication
+  hint_by:
+  - 书名号
+  segments:
+  - c33.s04.p07
+  lines:
+  - 105
+  sample_sentence: 1937年，特罗韦尔（Trowell）出版了一本重要著作——《非洲艺术与手工艺：在学校的发展》，她在书中提出了非洲学生的艺术教学的指导原则。
+  mentions: 1
+  status: candidate
+  figures: []
+- name: 《非洲装饰艺术》
+  name_en: ''
+  names_in_text:
+  - 《非洲装饰艺术》
+  type_hint: publication
+  hint_by:
+  - 书名号
+  segments:
+  - c33.s15.p03
+  lines:
+  - 475
+  sample_sentence: 有关非洲技术的书籍和文章中，包含着许多有价值的材料。
+  mentions: 1
+  status: candidate
+  figures: []
+- name: 《非洲设计》
+  name_en: ''
+  names_in_text:
+  - 《非洲设计》
+  type_hint: publication
+  hint_by:
+  - 书名号
+  segments:
+  - c33.s15.p03
+  lines:
+  - 475
+  sample_sentence: 有关非洲技术的书籍和文章中，包含着许多有价值的材料。
+  mentions: 1
+  status: candidate
+  figures: []
+- name: 《非洲：幽默插图年鉴》
+  name_en: ''
+  names_in_text:
+  - 《非洲：幽默插图年鉴》
+  type_hint: publication
+  hint_by:
+  - 书名号
+  segments:
+  - c33.s10.p14
+  lines:
+  - 369
+  sample_sentence: 在莫桑比克的葡萄牙殖民地，桑托斯·阿尔帕萨尼（João dos Santos Albasani, 1876—1922）于1908年创办了一份支持政治社团“非洲工
+  mentions: 1
+  status: candidate
+  figures: []
+- name: 《马利克的三个遗嘱》
+  name_en: ''
+  names_in_text:
+  - 《马利克的三个遗嘱》
+  type_hint: publication
+  hint_by:
+  - 书名号
+  segments:
+  - c33.s09.p04
+  lines:
+  - 321
+  sample_sentence: 欧洲语言的传播有不同的来源，特别是殖民政府需要一些初级职员办公，殖民者的语言教学是把当地人融入殖民系统的一种方式。
+  mentions: 1
+  status: candidate
+  figures: []
+- name: 《黄金海岸领袖》
+  name_en: ''
+  names_in_text:
+  - 《黄金海岸领袖》
+  type_hint: publication
+  hint_by:
+  - 书名号
+  segments:
+  - c33.s10.p11
+  lines:
+  - 363
+  sample_sentence: 在东非和西非的英属殖民地，想要开展报纸业的黑人企业家比在南非拥有更多的机会。
+  mentions: 1
+  status: candidate
+  figures: []
+- name: 《黑色拜占庭》
+  name_en: ''
+  names_in_text:
+  - 《黑色拜占庭》
+  type_hint: publication
+  hint_by:
+  - 书名号
+  segments:
+  - c33.s03.p03
+  lines:
+  - 44
+  sample_sentence: 在人类学家 S. F. 纳德尔（S. F. Nadel）的《黑色拜占庭》一书中，作者描述了至迟在 20 世纪 40 年代，尼日利亚的努佩人（Nupe）如何在当地
+  mentions: 1
+  status: candidate
+  figures: []
+- name: 《黑色拜占庭：尼日利亚的努比王国》
+  name_en: ''
+  names_in_text:
+  - 《黑色拜占庭：尼日利亚的努比王国》
+  type_hint: publication
+  hint_by:
+  - 书名号
+  segments:
+  - c33.s15.p03
+  lines:
+  - 475
+  sample_sentence: 有关非洲技术的书籍和文章中，包含着许多有价值的材料。
+  mentions: 1
+  status: candidate
+  figures: []
+- name: 一位名叫皮耶尔·拉德特
+  name_en: Pierre Lardet
+  names_in_text:
+  - 一位名叫皮耶尔·拉德特
+  - Pierre Lardet
+  type_hint: person
+  hint_by:
+  - 中文名+括号英文名
+  segments:
+  - c33.s13.p06
+  lines:
+  - 463
+  sample_sentence: 用黑人形象关联产品的一个最经典的形象，是一名拿着用可可粉、香蕉粉、糖和其他几种配料制成的巧克力饮品的非洲士兵。
+  mentions: 1
+  status: candidate
+  figures: []
+- name: 一位殖民地时期
+  name_en: ''
+  names_in_text:
+  - 一位殖民地时期
+  type_hint: term
+  hint_by:
+  - 词尾「时期」
+  segments:
+  - c33.s07.p13
+  lines:
+  - 234
+  sample_sentence: 将本土手工业描绘为本土文化的象征，与现代建筑和设计形成了鲜明对比，后者旨在表明意大利殖民者在殖民地的存在。
+  mentions: 1
+  status: candidate
+  figures: []
+- name: 一名扮演约翰牛
+  name_en: John Bull
+  names_in_text:
+  - 一名扮演约翰牛
+  - John Bull
+  type_hint: person
+  hint_by:
+  - 中文名+括号英文名
+  segments:
+  - c33.s13.p03
+  lines:
+  - 457
+  sample_sentence: 源自非洲当地的产品，如由棕榈油制成的可可和肥皂，也会在产品广告中使用非洲儿童形象。
+  mentions: 1
+  status: candidate
+  figures: []
+- name: 一本班图
+  name_en: Bantu
+  names_in_text:
+  - 一本班图
+  - Bantu
+  type_hint: term
+  hint_by:
+  - 中文名+括号英文名
+  segments:
+  - c33.s09.p05
+  lines:
+  - 323
+  sample_sentence: 出版社主要出版一些书籍、短文、小册子和本地成语期刊。
+  mentions: 1
+  status: candidate
+  figures: []
+- name: 三位创始人曼纽尔·洛佩斯
+  name_en: Manuel Lopes
+  names_in_text:
+  - 三位创始人曼纽尔·洛佩斯
+  - Manuel Lopes
+  type_hint: person
+  hint_by:
+  - 中文名+括号英文名
+  segments:
+  - c33.s10.p14
+  lines:
+  - 369
+  sample_sentence: 在莫桑比克的葡萄牙殖民地，桑托斯·阿尔帕萨尼（João dos Santos Albasani, 1876—1922）于1908年创办了一份支持政治社团“非洲工
+  mentions: 1
+  status: candidate
+  figures: []
+- name: 上工业
+  name_en: ''
+  names_in_text:
+  - 上工业
+  type_hint: procedure
+  hint_by:
+  - 词尾「工业」
+  segments:
+  - c33.s01.p14
+  lines:
+  - 34
+  sample_sentence: 殖民主义导致了较大规模的城市化。
+  mentions: 1
+  status: candidate
+  figures: []
+- name: 业文化
+  name_en: ''
+  names_in_text:
+  - 业文化
+  type_hint: procedure
+  hint_by:
+  - 词尾「文化」
+  segments:
+  - c33.s08.p01
+  lines:
+  - 244
+  sample_sentence: 1900年到第二次世界大战期间，南非（South Africa）和南罗得西亚（Southern Rhodesia）都曾创造过成熟的制造业文化。
+  mentions: 1
+  status: candidate
+  figures: []
+- name: 东部大部分地区
+  name_en: ''
+  names_in_text:
+  - 东部大部分地区
+  type_hint: place
+  hint_by:
+  - 地名后缀「地区」
+  segments:
+  - c33.s01.p02
+  lines:
+  - 10
+  sample_sentence: 1884年，由德国总理奥托·冯·俾斯麦（Otto Von Bismarck）主持召开的柏林会议（Berlin Conference），确定了欧洲强国瓜分非洲大陆
+  mentions: 1
+  status: candidate
+  figures: []
+- name: 中近东地区
+  name_en: ''
+  names_in_text:
+  - 中近东地区
+  type_hint: place
+  hint_by:
+  - 地名后缀「地区」
+  segments:
+  - c33.s01.p02
+  lines:
+  - 10
+  sample_sentence: 1884年，由德国总理奥托·冯·俾斯麦（Otto Von Bismarck）主持召开的柏林会议（Berlin Conference），确定了欧洲强国瓜分非洲大陆
+  mentions: 1
+  status: candidate
+  figures: []
+- name: 主人
+  name_en: ''
+  names_in_text:
+  - 主人
+  type_hint: term
+  hint_by:
+  - 引号内术语
+  segments:
+  - c33.s13.p03
+  lines:
+  - 457
+  sample_sentence: 源自非洲当地的产品，如由棕榈油制成的可可和肥皂，也会在产品广告中使用非洲儿童形象。
+  mentions: 1
+  status: candidate
+  figures: []
+- name: 主体
+  name_en: ''
+  names_in_text:
+  - 主体
+  type_hint: term
+  hint_by:
+  - 引号内术语
+  segments:
+  - c33.s06.p08
+  lines:
+  - 171
+  sample_sentence: 1912年到1925年在职的摩洛哥总督路易斯-赫伯特·利奥泰（Louis-Hubert Lyautey），将杰拉德（Jonnart）在阿尔及利亚保护装饰艺术的尝
+  mentions: 1
+  status: candidate
+  figures: []
+- name: 主要包括泛大西洋总公司
+  name_en: C. G. T.
+  names_in_text:
+  - 主要包括泛大西洋总公司
+  - C. G. T.
+  type_hint: term
+  hint_by:
+  - 中文名+括号英文名
+  segments:
+  - c33.s12.p02
+  lines:
+  - 391
+  sample_sentence: 海报在殖民地的复杂局面中扮演着重要的推 动角色。
+  mentions: 1
+  status: candidate
+  figures: []
+- name: 乌干达
+  name_en: Uganda
+  names_in_text:
+  - 乌干达
+  - Uganda
+  type_hint: term
+  hint_by:
+  - 中文名+括号英文名
+  segments:
+  - c33.s04.p05
+  lines:
+  - 101
+  sample_sentence: 政府的教育规划遵循传统惯例，但在很大程度上并没有为非洲人在手工艺和机械工艺方面提供新的环境。
+  mentions: 1
+  status: candidate
+  figures: []
+- name: 乔治·威廉姆斯
+  name_en: George Alfred Williams
+  names_in_text:
+  - 乔治·威廉姆斯
+  - George Alfred Williams
+  type_hint: person
+  hint_by:
+  - 中文名+括号英文名
+  segments:
+  - c33.s10.p11
+  lines:
+  - 363
+  sample_sentence: 在东非和西非的英属殖民地，想要开展报纸业的黑人企业家比在南非拥有更多的机会。
+  mentions: 1
+  status: candidate
+  figures: []
+- name: 乔治·巴尔博扎
+  name_en: Jorge Barbosa
+  names_in_text:
+  - 乔治·巴尔博扎
+  - Jorge Barbosa
+  type_hint: person
+  hint_by:
+  - 中文名+括号英文名
+  segments:
+  - c33.s10.p14
+  lines:
+  - 369
+  sample_sentence: 在莫桑比克的葡萄牙殖民地，桑托斯·阿尔帕萨尼（João dos Santos Albasani, 1876—1922）于1908年创办了一份支持政治社团“非洲工
+  mentions: 1
+  status: candidate
+  figures: []
+- name: 也关注茨瓦纳语
+  name_en: Setswana language
+  names_in_text:
+  - 也关注茨瓦纳语
+  - Setswana language
+  type_hint: term
+  hint_by:
+  - 中文名+括号英文名
+  segments:
+  - c33.s10.p03
+  lines:
+  - 347
+  sample_sentence: '其他的黑人报纸编辑的前辈们包括所罗门·普拉特耶（Solomon Tshekisho Plaatje, 1876—1932）和约翰·朗格里巴拉勒·杜博（John '
+  mentions: 1
+  status: candidate
+  figures: []
+- name: 乡村家
+  name_en: ''
+  names_in_text:
+  - 乡村家
+  type_hint: term
+  hint_by:
+  - 引号内术语
+  segments:
+  - c33.s08.p11
+  lines:
+  - 270
+  sample_sentence: 20世纪初，开普敦及其周边地区仍然是南非主要的家具生产区域，主要是由于开普家具制造的悠久传统，并且该市拥有大量本土木材和丰 富的熟练劳动力供应。
+  mentions: 1
+  status: candidate
+  figures: []
+- name: 亚传统文化
+  name_en: ''
+  names_in_text:
+  - 亚传统文化
+  type_hint: procedure
+  hint_by:
+  - 词尾「文化」
+  segments:
+  - c33.s07.p16
+  lines:
+  - 240
+  sample_sentence: 拉瓦支持手工艺复兴，但反对延续利比亚民俗主题，他认为这些是利比亚传统文化的典范。
+  mentions: 1
+  status: candidate
+  figures: []
+- name: 亚历山大·安德雷伊斯
+  name_en: Alexandre De Andreis
+  names_in_text:
+  - 亚历山大·安德雷伊斯
+  - Alexandre De Andreis
+  type_hint: person
+  hint_by:
+  - 中文名+括号英文名
+  segments:
+  - c33.s13.p06
+  lines:
+  - 463
+  sample_sentence: 用黑人形象关联产品的一个最经典的形象，是一名拿着用可可粉、香蕉粉、糖和其他几种配料制成的巧克力饮品的非洲士兵。
+  mentions: 1
+  status: candidate
+  figures: []
+- name: 亚历山大·路诺伊斯
+  name_en: Alexander Lunois
+  names_in_text:
+  - 亚历山大·路诺伊斯
+  - Alexander Lunois
+  type_hint: person
+  hint_by:
+  - 中文名+括号英文名+生卒年1863—1916
+  segments:
+  - c33.s12.p06
+  lines:
+  - 414
+  sample_sentence: 创作早期东方主义风格海报的其他艺术家有：吉尔伯特·加兰德（Gilbert Galland, 1870—1956）——曾为 P. L. M. 位于巴黎里昂火车站的
+  mentions: 1
+  status: candidate
+  figures: []
+- name: 亨利·杰索特
+  name_en: Gustave-Henri Jossot
+  names_in_text:
+  - 亨利·杰索特
+  - Gustave-Henri Jossot
+  type_hint: person
+  hint_by:
+  - 中文名+括号英文名+生卒年1866—1951
+  segments:
+  - c33.s12.p09
+  lines:
+  - 420
+  sample_sentence: '这些艺术家包括: 雅屈埃·马若雷勒(Jacques Majorelle, 1886—1962)——新艺术家具设计师路易斯·马若雷勒(Louis Majorell'
+  mentions: 1
+  status: candidate
+  figures: []
+- name: 人类学家纳尔逊·格拉伯恩
+  name_en: Nelson Graburn
+  names_in_text:
+  - 人类学家纳尔逊·格拉伯恩
+  - Nelson Graburn
+  type_hint: person
+  hint_by:
+  - 中文名+括号英文名
+  segments:
+  - c33.s03.p07
+  lines:
+  - 52
+  sample_sentence: 纳德尔（Nadel）所描述的努佩（Nupe）手工业生产，其显著的特点是实际工作被嵌入在社会系统中，这个系统包含着复杂的因素并均产生明确的影响。
+  mentions: 1
+  status: candidate
+  figures: []
+- name: 人青年学习手工业
+  name_en: ''
+  names_in_text:
+  - 人青年学习手工业
+  type_hint: procedure
+  hint_by:
+  - 词尾「工业」
+  segments:
+  - c33.s05.p12
+  lines:
+  - 145
+  sample_sentence: 法国和英国政府不太愿意支持东非或西非的本土制造企业，使得经济发展的需求变成了非洲的政治自由华丽辞藻的一部分。
+  mentions: 1
+  status: candidate
+  figures: []
+- name: 仅能够通过撒哈拉沙漠
+  name_en: ''
+  names_in_text:
+  - 仅能够通过撒哈拉沙漠
+  type_hint: place
+  hint_by:
+  - 地名后缀「沙漠」
+  segments:
+  - c33.s12.p13
+  lines:
+  - 428
+  sample_sentence: 总的来说，北非旅行海报没有幽默感，但布罗代尔（Broders）的一幅作品是个例外，该作品为 C. G. T. 赞助的汽车旅游以其所用的定制款 雷诺汽车所创作。
+  mentions: 1
+  status: candidate
+  figures: []
+- name: 代部落艺术家来自本土培训学校
+  name_en: Native Training Schools
+  names_in_text:
+  - 代部落艺术家来自本土培训学校
+  - Native Training Schools
+  type_hint: person
+  hint_by:
+  - 中文名+括号英文名
+  segments:
+  - c33.s08.p05
+  lines:
+  - 252
+  sample_sentence: 与非洲其他地区类似，南非教育专家鼓励非洲手工艺学生采用西方图案。
+  mentions: 1
+  status: candidate
+  figures: []
+- name: 伊曼纽二世时代
+  name_en: ''
+  names_in_text:
+  - 伊曼纽二世时代
+  type_hint: term
+  hint_by:
+  - 词尾「时代」
+  segments:
+  - c33.s07.p01
+  lines:
+  - 193
+  sample_sentence: 19世纪末期，为了与其他欧洲国家竞争非洲殖民地，意大利入侵厄立特里亚（Eritrea），其于1890年成为意大利殖民地。
+  mentions: 1
+  status: candidate
+  figures: []
+- name: 众多部落文化
+  name_en: ''
+  names_in_text:
+  - 众多部落文化
+  type_hint: procedure
+  hint_by:
+  - 词尾「文化」
+  segments:
+  - c33.s03.p01
+  lines:
+  - 40
+  sample_sentence: 沦为殖民地之前的东非和西非，手工业是以众多部落文化为特征的多元经济的核心。
+  mentions: 1
+  status: candidate
+  figures: []
+- name: 伯德
+  name_en: Jon Bird
+  names_in_text:
+  - 伯德
+  - Jon Bird
+  type_hint: person
+  hint_by:
+  - 中文名+括号英文名
+  segments:
+  - c33.s15.p07
+  lines:
+  - 483
+  sample_sentence: 关于非洲图像研究的文章并不多。
+  mentions: 1
+  status: candidate
+  figures: []
+- name: 伯纳德·利奇
+  name_en: Bernard Leach
+  names_in_text:
+  - 伯纳德·利奇
+  - Bernard Leach
+  type_hint: person
+  hint_by:
+  - 中文名+括号英文名
+  segments:
+  - c33.s04.p13
+  lines:
+  - 117
+  sample_sentence: 1943年，在获得黄金海岸政府的启动资金之前，迈耶罗维茨（Meyerowitz）已经做了大量准备工作。
+  mentions: 1
+  status: candidate
+  figures: []
+- name: 伯罗尔迪
+  name_en: Matteo Brondy
+  names_in_text:
+  - 伯罗尔迪
+  - Matteo Brondy
+  type_hint: person
+  hint_by:
+  - 中文名+括号英文名+生卒年1866—1954
+  segments:
+  - c33.s12.p10
+  lines:
+  - 422
+  sample_sentence: 约瑟夫·德拉内塞尔（Joseph de la Nézière, 1873—1944），艺术家，积极地推动利奥泰（Maréchal Lyautey）统治下的摩洛哥
+  mentions: 1
+  status: candidate
+  figures: []
+- name: 但布罗代尔
+  name_en: Broders
+  names_in_text:
+  - 但布罗代尔
+  - Broders
+  type_hint: term
+  hint_by:
+  - 中文名+括号英文名
+  segments:
+  - c33.s12.p13
+  lines:
+  - 428
+  sample_sentence: 总的来说，北非旅行海报没有幽默感，但布罗代尔（Broders）的一幅作品是个例外，该作品为 C. G. T. 赞助的汽车旅游以其所用的定制款 雷诺汽车所创作。
+  mentions: 1
+  status: candidate
+  figures: []
+- name: 佛得角岛
+  name_en: ''
+  names_in_text:
+  - 佛得角岛
+  type_hint: place
+  hint_by:
+  - 地名后缀「岛」
+  segments:
+  - c33.s10.p14
+  lines:
+  - 369
+  sample_sentence: 在莫桑比克的葡萄牙殖民地，桑托斯·阿尔帕萨尼（João dos Santos Albasani, 1876—1922）于1908年创办了一份支持政治社团“非洲工
+  mentions: 1
+  status: candidate
+  figures: []
+- name: 佩布克·华盛顿
+  name_en: Booker T. Washington
+  names_in_text:
+  - 佩布克·华盛顿
+  - Booker T. Washington
+  type_hint: person
+  hint_by:
+  - 中文名+括号英文名
+  segments:
+  - c33.s05.p12
+  lines:
+  - 145
+  sample_sentence: 法国和英国政府不太愿意支持东非或西非的本土制造企业，使得经济发展的需求变成了非洲的政治自由华丽辞藻的一部分。
+  mentions: 1
+  status: candidate
+  figures: []
+- name: 佩德拉
+  name_en: Frederick Pedlar
+  names_in_text:
+  - 佩德拉
+  - Frederick Pedlar
+  type_hint: person
+  hint_by:
+  - 中文名+括号英文名
+  segments:
+  - c33.s15.p02
+  lines:
+  - 473
+  sample_sentence: '该阶段非洲经济的更为专业的研究包括阿帕纳（Adeline Apena）的《尼日利亚的，殖民化，商业和企业家精神：西部三角洲，1914—1960》、布雷特（E. '
+  mentions: 1
+  status: candidate
+  figures: []
+- name: 例如卡马拉
+  name_en: Kisimi Kamara
+  names_in_text:
+  - 例如卡马拉
+  - Kisimi Kamara
+  type_hint: person
+  hint_by:
+  - 中文名+括号英文名+生卒年1890—1962
+  segments:
+  - c33.s09.p11
+  lines:
+  - 335
+  sample_sentence: 除了把口头语言翻译成罗马文字（如 Samuel Crowther 项目），或翻译成阿拉伯字母外，还有一些非洲人发起的创建由音标组成的音节表计划。
+  mentions: 1
+  status: candidate
+  figures: []
+- name: 例如托马斯·姆弗罗
+  name_en: Thomas Mfolo
+  names_in_text:
+  - 例如托马斯·姆弗罗
+  - Thomas Mfolo
+  type_hint: person
+  hint_by:
+  - 中文名+括号英文名
+  segments:
+  - c33.s09.p06
+  lines:
+  - 325
+  sample_sentence: 在19世纪后期，对于促进南非本土人传教出版物发展起到重大作用的是两大主要中心，一个是开普殖民地的勒弗戴尔，1861年长老会在此创办勒弗戴尔传教出版社；另外一个是
+  mentions: 1
+  status: candidate
+  figures: []
+- name: 例如突尼斯铁路
+  name_en: Chemins de Fer Tunisiens
+  names_in_text:
+  - 例如突尼斯铁路
+  - Chemins de Fer Tunisiens
+  type_hint: term
+  hint_by:
+  - 中文名+括号英文名
+  segments:
+  - c33.s12.p02
+  lines:
+  - 391
+  sample_sentence: 海报在殖民地的复杂局面中扮演着重要的推 动角色。
+  mentions: 1
+  status: candidate
+  figures: []
+- name: 例如阿尔萨斯洛林
+  name_en: Alsace Lorraine
+  names_in_text:
+  - 例如阿尔萨斯洛林
+  - Alsace Lorraine
+  type_hint: person
+  hint_by:
+  - 中文名+括号英文名
+  segments:
+  - c33.s12.p12
+  lines:
+  - 426
+  sample_sentence: 其中最多产的海报艺术家之一是乔治斯·塔博瑞安（Georges Taboureau, 1879—1960，笔名桑迪·胡克，Sandy Hook）。
+  mentions: 1
+  status: candidate
+  figures: []
+- name: 促进本土工业
+  name_en: ''
+  names_in_text:
+  - 促进本土工业
+  type_hint: procedure
+  hint_by:
+  - 词尾「工业」
+  segments:
+  - c33.s07.p03
+  lines:
+  - 208
+  sample_sentence: 殖民者与被殖民者的显著差异，在一年一度（1927—1939）的黎波里（Tripoli）贸易展览会（Tripoli Trade Fair）设计中体现得十分明显。
+  mentions: 1
+  status: candidate
+  figures: []
+- name: 保罗·柯林
+  name_en: Paul Colin
+  names_in_text:
+  - 保罗·柯林
+  - Paul Colin
+  type_hint: person
+  hint_by:
+  - 中文名+括号英文名
+  segments:
+  - c33.s12.p12
+  lines:
+  - 426
+  sample_sentence: 其中最多产的海报艺术家之一是乔治斯·塔博瑞安（Georges Taboureau, 1879—1960，笔名桑迪·胡克，Sandy Hook）。
+  mentions: 1
+  status: candidate
+  figures: []
+- name: 值阿拉伯印刷文化
+  name_en: ''
+  names_in_text:
+  - 值阿拉伯印刷文化
+  type_hint: procedure
+  hint_by:
+  - 词尾「文化」
+  segments:
+  - c33.s09.p01
+  lines:
+  - 307
+  sample_sentence: 尽管整个非洲大陆的部落群体使用了大量的口头语言，但文本的制作经历了漫长的历史，首先是手工制作，然后是机械手段。
+  mentions: 1
+  status: candidate
+  figures: []
+- name: 先锋油磨
+  name_en: Pioneer Oil Mill
+  names_in_text:
+  - 先锋油磨
+  - Pioneer Oil Mill
+  type_hint: person
+  hint_by:
+  - 中文名+括号英文名
+  segments:
+  - c33.s05.p08
+  lines:
+  - 137
+  sample_sentence: 1929年后，非洲联合公司（the United Africa Company）在尼日利亚控制着超过 $40\%$ 的殖民地进出口贸易，该公司要求其工程部设计更
+  mentions: 1
+  status: candidate
+  figures: []
+- name: 克拉迪亚斯·梅
+  name_en: J. Claudius May
+  names_in_text:
+  - 克拉迪亚斯·梅
+  - J. Claudius May
+  type_hint: person
+  hint_by:
+  - 中文名+括号英文名
+  segments:
+  - c33.s10.p11
+  lines:
+  - 363
+  sample_sentence: 在东非和西非的英属殖民地，想要开展报纸业的黑人企业家比在南非拥有更多的机会。
+  mentions: 1
+  status: candidate
+  figures: []
+- name: 公理会
+  name_en: Congregationalists
+  names_in_text:
+  - 公理会
+  - Congregationalists
+  type_hint: term
+  hint_by:
+  - 中文名+括号英文名
+  segments:
+  - c33.s09.p05
+  lines:
+  - 323
+  sample_sentence: 出版社主要出版一些书籍、短文、小册子和本地成语期刊。
+  mentions: 1
+  status: candidate
+  figures: []
+- name: 关非洲技术
+  name_en: ''
+  names_in_text:
+  - 关非洲技术
+  type_hint: procedure
+  hint_by:
+  - 词尾「技术」
+  segments:
+  - c33.s15.p03
+  lines:
+  - 475
+  sample_sentence: 有关非洲技术的书籍和文章中，包含着许多有价值的材料。
+  mentions: 1
+  status: candidate
+  figures: []
+- name: 内陆地区河流
+  name_en: ''
+  names_in_text:
+  - 内陆地区河流
+  type_hint: place
+  hint_by:
+  - 地名后缀「河流」
+  segments:
+  - c33.s03.p19
+  lines:
+  - 83
+  sample_sentence: 和其他手工业一样，东非和西非的制船工艺有着悠久的历史，并在20世纪二三十年代得到广泛应用。
+  mentions: 1
+  status: candidate
+  figures: []
+- name: 农村地区
+  name_en: ''
+  names_in_text:
+  - 农村地区
+  type_hint: place
+  hint_by:
+  - 地名后缀「地区」
+  segments:
+  - c33.s04.p04
+  lines:
+  - 99
+  sample_sentence: 英国政府的学校在尼日利亚培训学生制作家具、办公室设备、鞋子以及一些工具，同样也培训装订技术。
+  mentions: 1
+  status: candidate
+  figures: []
+- name: 凡·万恩伯格
+  name_en: R. M. A. Van Zwanenberg
+  names_in_text:
+  - 凡·万恩伯格
+  - R. M. A. Van Zwanenberg
+  type_hint: person
+  hint_by:
+  - 中文名+括号英文名
+  segments:
+  - c33.s15.p02
+  lines:
+  - 473
+  sample_sentence: '该阶段非洲经济的更为专业的研究包括阿帕纳（Adeline Apena）的《尼日利亚的，殖民化，商业和企业家精神：西部三角洲，1914—1960》、布雷特（E. '
+  mentions: 1
+  status: candidate
+  figures: []
+- name: 利亚
+  name_en: Algeria
+  names_in_text:
+  - 利亚
+  - Algeria
+  type_hint: term
+  hint_by:
+  - 中文名+括号英文名
+  segments:
+  - c33.s01.p02
+  lines:
+  - 10
+  sample_sentence: 1884年，由德国总理奥托·冯·俾斯麦（Otto Von Bismarck）主持召开的柏林会议（Berlin Conference），确定了欧洲强国瓜分非洲大陆
+  mentions: 1
+  status: candidate
+  figures: []
+- name: 利时航空
+  name_en: Sabena
+  names_in_text:
+  - 利时航空
+  - Sabena
+  type_hint: term
+  hint_by:
+  - 中文名+括号英文名
+  segments:
+  - c33.s12.p03
+  lines:
+  - 401
+  sample_sentence: 随着1919年航空旅行的起步，Latécoère公司（后更名为GénéraleAérospatiale）首次提供摩洛哥航班，诸多航空公司如非洲航空（AirAfr
+  mentions: 1
+  status: candidate
+  figures: []
+- name: 利昂·考维
+  name_en: Leon Cauvy
+  names_in_text:
+  - 利昂·考维
+  - Leon Cauvy
+  type_hint: person
+  hint_by:
+  - 中文名+括号英文名+生卒年1874—1933
+  segments:
+  - c33.s12.p10
+  lines:
+  - 422
+  sample_sentence: 约瑟夫·德拉内塞尔（Joseph de la Nézière, 1873—1944），艺术家，积极地推动利奥泰（Maréchal Lyautey）统治下的摩洛哥
+  mentions: 1
+  status: candidate
+  figures: []
+- name: 制陶技术
+  name_en: ''
+  names_in_text:
+  - 制陶技术
+  type_hint: procedure
+  hint_by:
+  - 词尾「技术」
+  segments:
+  - c33.s03.p06
+  lines:
+  - 50
+  sample_sentence: 除行会从业者以外，个体手工业者也是这一系统的参与者。
+  mentions: 1
+  status: candidate
+  figures: []
+- name: 前工业
+  name_en: ''
+  names_in_text:
+  - 前工业
+  type_hint: procedure
+  hint_by:
+  - 词尾「工业」
+  segments:
+  - c33.s15.p03
+  lines:
+  - 475
+  sample_sentence: 有关非洲技术的书籍和文章中，包含着许多有价值的材料。
+  mentions: 1
+  status: candidate
+  figures: []
+- name: 前波尔省
+  name_en: Boer provinces
+  names_in_text:
+  - 前波尔省
+  - Boer provinces
+  type_hint: term
+  hint_by:
+  - 中文名+括号英文名
+  segments:
+  - c33.s01.p03
+  lines:
+  - 12
+  sample_sentence: 葡萄牙的主要殖民地是安哥拉（Angola）和莫桑比克（Mozambique）。
+  mentions: 1
+  status: candidate
+  figures: []
+- name: 加尔文派
+  name_en: Calvinist
+  names_in_text:
+  - 加尔文派
+  - Calvinist
+  type_hint: term
+  hint_by:
+  - 中文名+括号英文名
+  segments:
+  - c33.s08.p08
+  lines:
+  - 264
+  sample_sentence: 18世纪初，开普敦的工匠们已经开发出了独特风格的木制家具，这种清冷的审美使许多荷兰殖民者想起自己的加尔文派（Calvinist）过往。
+  mentions: 1
+  status: candidate
+  figures: []
+- name: 加蓬
+  name_en: Gabon
+  names_in_text:
+  - 加蓬
+  - Gabon
+  type_hint: term
+  hint_by:
+  - 中文名+括号英文名
+  segments:
+  - c33.s04.p01
+  lines:
+  - 93
+  sample_sentence: 乡村经济模式中手工业者所遵循的传统学徒制，以及城市移民开设的临时企业，这两者与19世纪开始的基督教传教士对手工艺的专业培训存在差异，传教士的做法被之后的殖民政府
+  mentions: 1
+  status: candidate
+  figures: []
+- name: 加达姆斯
+  name_en: Tripoli-Gadames
+  names_in_text:
+  - 加达姆斯
+  - Tripoli-Gadames
+  type_hint: person
+  hint_by:
+  - 中文名+括号英文名
+  segments:
+  - c33.s12.p15
+  lines:
+  - 439
+  sample_sentence: 在 ETAL 总局内设有一个宣传和宣传服务机构，负责管理该组织的所有宣传活动，其中包括出版物，如小册子、指南、明信片、广告牌和电影，以及在意大利和其他地方的展览
+  mentions: 1
+  status: candidate
+  figures: []
+- name: 努佩人
+  name_en: Nupe
+  names_in_text:
+  - 努佩人
+  - Nupe
+  type_hint: term
+  hint_by:
+  - 中文名+括号英文名
+  segments:
+  - c33.s03.p03
+  lines:
+  - 44
+  sample_sentence: 在人类学家 S. F. 纳德尔（S. F. Nadel）的《黑色拜占庭》一书中，作者描述了至迟在 20 世纪 40 年代，尼日利亚的努佩人（Nupe）如何在当地
+  mentions: 1
+  status: candidate
+  figures: []
+- name: 勒雷尔
+  name_en: Anne-Claude Lelieur
+  names_in_text:
+  - 勒雷尔
+  - Anne-Claude Lelieur
+  type_hint: person
+  hint_by:
+  - 中文名+括号英文名
+  segments:
+  - c33.s15.p07
+  lines:
+  - 483
+  sample_sentence: 关于非洲图像研究的文章并不多。
+  mentions: 1
+  status: candidate
+  figures: []
+- name: 包括格雷戈里
+  name_en: Thomas R. De Gregori
+  names_in_text:
+  - 包括格雷戈里
+  - Thomas R. De Gregori
+  type_hint: person
+  hint_by:
+  - 中文名+括号英文名
+  segments:
+  - c33.s15.p03
+  lines:
+  - 475
+  sample_sentence: 有关非洲技术的书籍和文章中，包含着许多有价值的材料。
+  mentions: 1
+  status: candidate
+  figures: []
+- name: 包括玛格丽特·特罗威尔
+  name_en: Margaret Trowell
+  names_in_text:
+  - 包括玛格丽特·特罗威尔
+  - Margaret Trowell
+  type_hint: person
+  hint_by:
+  - 中文名+括号英文名
+  segments:
+  - c33.s15.p03
+  lines:
+  - 475
+  sample_sentence: 有关非洲技术的书籍和文章中，包含着许多有价值的材料。
+  mentions: 1
+  status: candidate
+  figures: []
+- name: 北罗得西亚
+  name_en: Northern Rhodesia
+  names_in_text:
+  - 北罗得西亚
+  - Northern Rhodesia
+  type_hint: person
+  hint_by:
+  - 中文名+括号英文名
+  segments:
+  - c33.s01.p14
+  lines:
+  - 34
+  sample_sentence: 殖民主义导致了较大规模的城市化。
+  mentions: 1
+  status: candidate
+  figures: []
+- name: 北非艺术联盟
+  name_en: Union Artistique de l'Afrique du Nord
+  names_in_text:
+  - 北非艺术联盟
+  - Union Artistique de l'Afrique du Nord
+  type_hint: person
+  hint_by:
+  - 中文名+括号英文名
+  segments:
+  - c33.s12.p10
+  lines:
+  - 422
+  sample_sentence: 约瑟夫·德拉内塞尔（Joseph de la Nézière, 1873—1944），艺术家，积极地推动利奥泰（Maréchal Lyautey）统治下的摩洛哥
+  mentions: 1
+  status: candidate
+  figures: []
+- name: 南罗得西亚
+  name_en: Southern Rhodesia
+  names_in_text:
+  - 南罗得西亚
+  - Southern Rhodesia
+  type_hint: person
+  hint_by:
+  - 中文名+括号英文名
+  segments:
+  - c33.s08.p01
+  lines:
+  - 244
+  sample_sentence: 1900年到第二次世界大战期间，南非（South Africa）和南罗得西亚（Southern Rhodesia）都曾创造过成熟的制造业文化。
+  mentions: 1
+  status: candidate
+  figures: []
+- name: 卡桑德
+  name_en: A. M. Cassandre
+  names_in_text:
+  - 卡桑德
+  - A. M. Cassandre
+  type_hint: term
+  hint_by:
+  - 中文名+括号英文名
+  segments:
+  - c33.s12.p12
+  lines:
+  - 426
+  sample_sentence: 其中最多产的海报艺术家之一是乔治斯·塔博瑞安（Georges Taboureau, 1879—1960，笔名桑迪·胡克，Sandy Hook）。
+  mentions: 1
+  status: candidate
+  figures: []
+- name: 卡洛·恩里科·拉瓦
+  name_en: Carlo Enrico Rava
+  names_in_text:
+  - 卡洛·恩里科·拉瓦
+  - Carlo Enrico Rava
+  type_hint: person
+  hint_by:
+  - 中文名+括号英文名+生卒年1903—1986
+  segments:
+  - c33.s07.p13
+  lines:
+  - 234
+  sample_sentence: 将本土手工业描绘为本土文化的象征，与现代建筑和设计形成了鲜明对比，后者旨在表明意大利殖民者在殖民地的存在。
+  mentions: 1
+  status: candidate
+  figures: []
+- name: 卡萨布兰卡美术学院
+  name_en: Casablanca School of Fine Arts
+  names_in_text:
+  - 卡萨布兰卡美术学院
+  - Casablanca School of Fine Arts
+  type_hint: person
+  hint_by:
+  - 中文名+括号英文名
+  segments:
+  - c33.s06.p13
+  lines:
+  - 181
+  sample_sentence: 在20世纪20年代初，法国政府创建了卡萨布兰卡美术学院（Casablanca School of Fine Arts），培训摩洛哥高中毕业生成为应用艺术方面的职
+  mentions: 1
+  status: candidate
+  figures: []
+- name: 卫斯理卫理公会
+  name_en: Wesleyan Methodists
+  names_in_text:
+  - 卫斯理卫理公会
+  - Wesleyan Methodists
+  type_hint: person
+  hint_by:
+  - 中文名+括号英文名
+  segments:
+  - c33.s09.p05
+  lines:
+  - 323
+  sample_sentence: 出版社主要出版一些书籍、短文、小册子和本地成语期刊。
+  mentions: 1
+  status: candidate
+  figures: []
+- name: 印度圣经
+  name_en: Kama Sutra
+  names_in_text:
+  - 印度圣经
+  - Kama Sutra
+  type_hint: person
+  hint_by:
+  - 中文名+括号英文名
+  segments:
+  - c33.s09.p13
+  lines:
+  - 339
+  sample_sentence: 和他的大臣们不仅发明了文字，而且还用它记录了大量的关于人民的历史手稿。
+  mentions: 1
+  status: candidate
+  figures: []
+- name: 印度工艺技术
+  name_en: ''
+  names_in_text:
+  - 印度工艺技术
+  type_hint: procedure
+  hint_by:
+  - 词尾「技术」
+  segments:
+  - c33.s03.p10
+  lines:
+  - 58
+  sample_sentence: 印度手工业者雇佣非洲人为学徒，并对其进行长时间的印度工艺技术的训练。
+  mentions: 1
+  status: candidate
+  figures: []
+- name: 印度手工业
+  name_en: ''
+  names_in_text:
+  - 印度手工业
+  type_hint: procedure
+  hint_by:
+  - 词尾「工业」
+  segments:
+  - c33.s03.p10
+  lines:
+  - 58
+  sample_sentence: 印度手工业者雇佣非洲人为学徒，并对其进行长时间的印度工艺技术的训练。
+  mentions: 1
+  status: candidate
+  figures: []
+- name: 厄立特里亚
+  name_en: Eritrean
+  names_in_text:
+  - 厄立特里亚
+  - Eritrean
+  type_hint: term
+  hint_by:
+  - 中文名+括号英文名
+  segments:
+  - c33.s07.p02
+  lines:
+  - 195
+  sample_sentence: 从19世纪90年代开始，意大利建筑师设计标志性的建筑以容纳殖民地办事处、酒店、市场、 银行以及剧院。
+  mentions: 1
+  status: candidate
+  figures: []
+- name: 历史文化
+  name_en: ''
+  names_in_text:
+  - 历史文化
+  type_hint: procedure
+  hint_by:
+  - 词尾「文化」
+  segments:
+  - c33.s08.p05
+  lines:
+  - 252
+  sample_sentence: 与非洲其他地区类似，南非教育专家鼓励非洲手工艺学生采用西方图案。
+  mentions: 1
+  status: candidate
+  figures: []
+- name: 原始非洲文化
+  name_en: ''
+  names_in_text:
+  - 原始非洲文化
+  type_hint: procedure
+  hint_by:
+  - 词尾「文化」
+  segments:
+  - c33.s11.p07
+  lines:
+  - 385
+  sample_sentence: 名为“umfaan”的面料标签描绘了如下内容：站在圆形祖鲁屋前面的非洲男人，身着卡其布的衬衫、短裤和高袜的粗糙衣服；而“班图印刷”的标签以及“蓝色幻想”（Fan
+  mentions: 1
+  status: candidate
+  figures: []
+- name: 参观工业
+  name_en: ''
+  names_in_text:
+  - 参观工业
+  type_hint: procedure
+  hint_by:
+  - 词尾「工业」
+  segments:
+  - c33.s12.p01
+  lines:
+  - 389
+  sample_sentence: 在殖民统治时期，旅游业成为实现掌权者各种目的的手段。
+  mentions: 1
+  status: candidate
+  figures: []
+- name: 反而支持利弗兄弟公司
+  name_en: Lever Brothers
+  names_in_text:
+  - 反而支持利弗兄弟公司
+  - Lever Brothers
+  type_hint: person
+  hint_by:
+  - 中文名+括号英文名
+  segments:
+  - c33.s05.p04
+  lines:
+  - 129
+  sample_sentence: 1912年，W.安苏明·维拉（W.EssumanGwira,生卒不详）发明了一种小型棕榈油加工机，这种机械具有价格低廉、易于生产和操作简单的特点，这使得更多非洲
+  mentions: 1
+  status: candidate
+  figures: []
+- name: 发展中地区
+  name_en: ''
+  names_in_text:
+  - 发展中地区
+  type_hint: place
+  hint_by:
+  - 地名后缀「地区」
+  segments:
+  - c33.s05.p16
+  lines:
+  - 153
+  sample_sentence: 丹卡（Danquah）、特特-恩萨（Tete-Ansa）、阿德尼依-琼斯（Adeniyi-Jones）和其他有关非洲经济独立的强烈倡导者都雄心壮志，但缺乏足够的
+  mentions: 1
+  status: candidate
+  figures: []
+- name: 受布克·华盛顿
+  name_en: Booker T. Washington
+  names_in_text:
+  - 受布克·华盛顿
+  - Booker T. Washington
+  type_hint: person
+  hint_by:
+  - 中文名+括号英文名
+  segments:
+  - c33.s10.p11
+  lines:
+  - 363
+  sample_sentence: 在东非和西非的英属殖民地，想要开展报纸业的黑人企业家比在南非拥有更多的机会。
+  mentions: 1
+  status: candidate
+  figures: []
+- name: 受摩洛哥手工业
+  name_en: ''
+  names_in_text:
+  - 受摩洛哥手工业
+  type_hint: procedure
+  hint_by:
+  - 词尾「工业」
+  segments:
+  - c33.s06.p16
+  lines:
+  - 187
+  sample_sentence: 受摩洛哥手工业成果在1931年巴黎殖民地展览会上大获成功的鼓舞，手工业委员会讨论寻求加强这些行业的方法。
+  mentions: 1
+  status: candidate
+  figures: []
+- name: 口商品销往各工业
+  name_en: ''
+  names_in_text:
+  - 口商品销往各工业
+  type_hint: procedure
+  hint_by:
+  - 词尾「工业」
+  segments:
+  - c33.s03.p12
+  lines:
+  - 62
+  sample_sentence: 它们的主要角色是向非洲市场推销欧洲商品，并确保将非洲的出口商品销往各工业国。
+  mentions: 1
+  status: candidate
+  figures: []
+- name: 古埃塞俄比亚圣经
+  name_en: ''
+  names_in_text:
+  - 古埃塞俄比亚圣经
+  type_hint: work
+  hint_by:
+  - 图版图33.07
+  segments: []
+  lines:
+  - 313
+  sample_sentence: 古埃塞俄比亚圣经，18 世纪。
+  mentions: 1
+  status: candidate
+  figures:
+  - 图33.07
+- name: 吉尔伯特·加兰德
+  name_en: Gilbert Galland
+  names_in_text:
+  - 吉尔伯特·加兰德
+  - Gilbert Galland
+  type_hint: person
+  hint_by:
+  - 中文名+括号英文名+生卒年1870—1956
+  segments:
+  - c33.s12.p06
+  lines:
+  - 414
+  sample_sentence: 创作早期东方主义风格海报的其他艺术家有：吉尔伯特·加兰德（Gilbert Galland, 1870—1956）——曾为 P. L. M. 位于巴黎里昂火车站的
+  mentions: 1
+  status: candidate
+  figures: []
+- name: 周边地区
+  name_en: ''
+  names_in_text:
+  - 周边地区
+  type_hint: place
+  hint_by:
+  - 地名后缀「地区」
+  segments:
+  - c33.s08.p11
+  lines:
+  - 270
+  sample_sentence: 20世纪初，开普敦及其周边地区仍然是南非主要的家具生产区域，主要是由于开普家具制造的悠久传统，并且该市拥有大量本土木材和丰 富的熟练劳动力供应。
+  mentions: 1
+  status: candidate
+  figures: []
+- name: 哈勒
+  name_en: Dana S. Hale
+  names_in_text:
+  - 哈勒
+  - Dana S. Hale
+  type_hint: person
+  hint_by:
+  - 中文名+括号英文名
+  segments:
+  - c33.s15.p07
+  lines:
+  - 483
+  sample_sentence: 关于非洲图像研究的文章并不多。
+  mentions: 1
+  status: candidate
+  figures: []
+- name: 哈德里克
+  name_en: Daniel Headrick
+  names_in_text:
+  - 哈德里克
+  - Daniel Headrick
+  type_hint: person
+  hint_by:
+  - 中文名+括号英文名
+  segments:
+  - c33.s15.p03
+  lines:
+  - 475
+  sample_sentence: 有关非洲技术的书籍和文章中，包含着许多有价值的材料。
+  mentions: 1
+  status: candidate
+  figures: []
+- name: 哈米德
+  name_en: Hamid Irbouh
+  names_in_text:
+  - 哈米德
+  - Hamid Irbouh
+  type_hint: person
+  hint_by:
+  - 中文名+括号英文名
+  segments:
+  - c33.s15.p05
+  lines:
+  - 479
+  sample_sentence: 艺术、建筑和装饰艺术史学家的著作和文章也很有帮助。
+  mentions: 1
+  status: candidate
+  figures: []
+- name: 哈米德·伊尔布
+  name_en: Hamid Irbouh
+  names_in_text:
+  - 哈米德·伊尔布
+  - Hamid Irbouh
+  type_hint: person
+  hint_by:
+  - 中文名+括号英文名
+  segments:
+  - c33.s06.p03
+  lines:
+  - 161
+  sample_sentence: 正如罗杰·本杰明（Roger Benjamin）和哈米德·伊尔布（Hamid Irbouh）所表明的，在阿尔及利亚和摩洛哥，早期手工业政策在殖民统治的整体政策中
+  mentions: 1
+  status: candidate
+  figures: []
+- name: 哈罗德
+  name_en: Tanya Harrod
+  names_in_text:
+  - 哈罗德
+  - Tanya Harrod
+  type_hint: person
+  hint_by:
+  - 中文名+括号英文名
+  segments:
+  - c33.s15.p03
+  lines:
+  - 475
+  sample_sentence: 有关非洲技术的书籍和文章中，包含着许多有价值的材料。
+  mentions: 1
+  status: candidate
+  figures: []
+- name: 商威廉姆·利华
+  name_en: William Lever
+  names_in_text:
+  - 商威廉姆·利华
+  - William Lever
+  type_hint: person
+  hint_by:
+  - 中文名+括号英文名
+  segments:
+  - c33.s03.p15
+  lines:
+  - 68
+  sample_sentence: 欧洲商贸企业中有一个失败的例子，即肥皂制造商威廉姆·利华（William Lever）试图在非洲建立类似英国伍尔沃思商店（British Woolworth s
+  mentions: 1
+  status: candidate
+  figures: []
+- name: 喀纳勒
+  name_en: Jean Suret-Canale
+  names_in_text:
+  - 喀纳勒
+  - Jean Suret-Canale
+  type_hint: person
+  hint_by:
+  - 中文名+括号英文名
+  segments:
+  - c33.s15.p02
+  lines:
+  - 473
+  sample_sentence: '该阶段非洲经济的更为专业的研究包括阿帕纳（Adeline Apena）的《尼日利亚的，殖民化，商业和企业家精神：西部三角洲，1914—1960》、布雷特（E. '
+  mentions: 1
+  status: candidate
+  figures: []
+- name: 喀麦隆
+  name_en: Cameroon
+  names_in_text:
+  - 喀麦隆
+  - Cameroon
+  type_hint: term
+  hint_by:
+  - 中文名+括号英文名
+  segments:
+  - c33.s09.p12
+  lines:
+  - 337
+  sample_sentence: 使用音节进行的最广泛的出版计划，是兴建于19世纪末的喀麦隆（Cameroon）巴姆穆王国（Bamum Kingdom，最初是德国殖民地）。
+  mentions: 1
+  status: candidate
+  figures: []
+- name: 围裙
+  name_en: ''
+  names_in_text:
+  - 围裙
+  type_hint: term
+  hint_by:
+  - 引号内术语
+  segments:
+  - c33.s03.p14
+  lines:
+  - 66
+  sample_sentence: 进口商品从中间商到本地分销商以及小商贩之间的流动，是一个非常复杂的系统。
+  mentions: 1
+  status: candidate
+  figures: []
+- name: 国家工业
+  name_en: ''
+  names_in_text:
+  - 国家工业
+  type_hint: procedure
+  hint_by:
+  - 词尾「工业」
+  segments:
+  - c33.s05.p15
+  lines:
+  - 151
+  sample_sentence: 其他呼吁经济解放的非洲领导人包括J.B.丹卡（J.B.Danquah,1895—1965）。
+  mentions: 1
+  status: candidate
+  figures: []
+- name: 地中海文化
+  name_en: ''
+  names_in_text:
+  - 地中海文化
+  type_hint: procedure
+  hint_by:
+  - 词尾「文化」
+  segments:
+  - c33.s07.p16
+  lines:
+  - 240
+  sample_sentence: 拉瓦支持手工艺复兴，但反对延续利比亚民俗主题，他认为这些是利比亚传统文化的典范。
+  mentions: 1
+  status: candidate
+  figures: []
+- name: 地人进行欧洲技术
+  name_en: ''
+  names_in_text:
+  - 地人进行欧洲技术
+  type_hint: procedure
+  hint_by:
+  - 词尾「技术」
+  segments:
+  - c33.s04.p07
+  lines:
+  - 105
+  sample_sentence: 1937年，特罗韦尔（Trowell）出版了一本重要著作——《非洲艺术与手工艺：在学校的发展》，她在书中提出了非洲学生的艺术教学的指导原则。
+  mentions: 1
+  status: candidate
+  figures: []
+- name: 地区如拉各斯
+  name_en: Lagos
+  names_in_text:
+  - 地区如拉各斯
+  - Lagos
+  type_hint: term
+  hint_by:
+  - 中文名+括号英文名
+  segments:
+  - c33.s01.p14
+  lines:
+  - 34
+  sample_sentence: 殖民主义导致了较大规模的城市化。
+  mentions: 1
+  status: candidate
+  figures: []
+- name: 坎纳德
+  name_en: Yaasiin Cismaan Kenadiid
+  names_in_text:
+  - 坎纳德
+  - Yaasiin Cismaan Kenadiid
+  type_hint: person
+  hint_by:
+  - 中文名+括号英文名+生卒年1919—1988
+  segments:
+  - c33.s09.p11
+  lines:
+  - 335
+  sample_sentence: 除了把口头语言翻译成罗马文字（如 Samuel Crowther 项目），或翻译成阿拉伯字母外，还有一些非洲人发起的创建由音标组成的音节表计划。
+  mentions: 1
+  status: candidate
+  figures: []
+- name: 坚强支持者纳姆迪·阿兹珂瓦
+  name_en: Dr. Nnamdi Azikewe
+  names_in_text:
+  - 坚强支持者纳姆迪·阿兹珂瓦
+  - Dr. Nnamdi Azikewe
+  type_hint: person
+  hint_by:
+  - 中文名+括号英文名
+  segments:
+  - c33.s10.p11
+  lines:
+  - 363
+  sample_sentence: 在东非和西非的英属殖民地，想要开展报纸业的黑人企业家比在南非拥有更多的机会。
+  mentions: 1
+  status: candidate
+  figures: []
+- name: 埃勒特
+  name_en: H. Ellert
+  names_in_text:
+  - 埃勒特
+  - H. Ellert
+  type_hint: term
+  hint_by:
+  - 中文名+括号英文名
+  segments:
+  - c33.s15.p03
+  lines:
+  - 475
+  sample_sentence: 有关非洲技术的书籍和文章中，包含着许多有价值的材料。
+  mentions: 1
+  status: candidate
+  figures: []
+- name: 塞伦尼亚
+  name_en: Cyrenaica
+  names_in_text:
+  - 塞伦尼亚
+  - Cyrenaica
+  type_hint: term
+  hint_by:
+  - 中文名+括号英文名
+  segments:
+  - c33.s07.p01
+  lines:
+  - 193
+  sample_sentence: 19世纪末期，为了与其他欧洲国家竞争非洲殖民地，意大利入侵厄立特里亚（Eritrea），其于1890年成为意大利殖民地。
+  mentions: 1
+  status: candidate
+  figures: []
+- name: 塞内加尔
+  name_en: Senegal
+  names_in_text:
+  - 塞内加尔
+  - Senegal
+  type_hint: term
+  hint_by:
+  - 中文名+括号英文名
+  segments:
+  - c33.s04.p01
+  lines:
+  - 93
+  sample_sentence: 乡村经济模式中手工业者所遵循的传统学徒制，以及城市移民开设的临时企业，这两者与19世纪开始的基督教传教士对手工艺的专业培训存在差异，传教士的做法被之后的殖民政府
+  mentions: 1
+  status: candidate
+  figures: []
+- name: 塞内加尔首府达喀尔
+  name_en: Dakar
+  names_in_text:
+  - 塞内加尔首府达喀尔
+  - Dakar
+  type_hint: term
+  hint_by:
+  - 中文名+括号英文名
+  segments:
+  - c33.s01.p14
+  lines:
+  - 34
+  sample_sentence: 殖民主义导致了较大规模的城市化。
+  mentions: 1
+  status: candidate
+  figures: []
+- name: 外围资本主义
+  name_en: ''
+  names_in_text:
+  - 外围资本主义
+  type_hint: term
+  hint_by:
+  - 引号内术语
+  segments:
+  - c33.s01.p13
+  lines:
+  - 32
+  sample_sentence: 经济学家萨米尔·阿明（Samir Amin）引入了“外围资本主义”（peripheral capitalism）这一术语，来描述非洲的殖民经济体系。
+  mentions: 1
+  status: candidate
+  figures: []
+- name: 大利海报艺术家基诺·博卡赛尔
+  name_en: Gino Boccasile
+  names_in_text:
+  - 大利海报艺术家基诺·博卡赛尔
+  - Gino Boccasile
+  type_hint: person
+  hint_by:
+  - 中文名+括号英文名
+  segments:
+  - c33.s13.p02
+  lines:
+  - 449
+  sample_sentence: 另一个常见的是非洲黑人儿童，他们通常被描绘成裸体或穿着紧身束带。
+  mentions: 1
+  status: candidate
+  figures: []
+- name: 奇普金
+  name_en: Clive Chipkin
+  names_in_text:
+  - 奇普金
+  - Clive Chipkin
+  type_hint: person
+  hint_by:
+  - 中文名+括号英文名
+  segments:
+  - c33.s15.p05
+  lines:
+  - 479
+  sample_sentence: 艺术、建筑和装饰艺术史学家的著作和文章也很有帮助。
+  mentions: 1
+  status: candidate
+  figures: []
+- name: 奥泰
+  name_en: Lyautey
+  names_in_text:
+  - 奥泰
+  - Lyautey
+  type_hint: term
+  hint_by:
+  - 中文名+括号英文名
+  segments:
+  - c33.s07.p09
+  lines:
+  - 226
+  sample_sentence: 1929年，“本土应用艺术政府办公室”成为艺术与手工艺学校，其目的是在推广活动的同时增加对应用艺术教学的参与。
+  mentions: 1
+  status: candidate
+  figures: []
+- name: 奴隶塞缪尔·克罗塞
+  name_en: Samuel Crowther
+  names_in_text:
+  - 奴隶塞缪尔·克罗塞
+  - Samuel Crowther
+  type_hint: person
+  hint_by:
+  - 中文名+括号英文名+生卒年1809—1891
+  segments:
+  - c33.s09.p07
+  lines:
+  - 327
+  sample_sentence: Irohim 于 1859 年发行。
+  mentions: 1
+  status: candidate
+  figures: []
+- name: 如丹纳·希尔
+  name_en: Dana S. Hale
+  names_in_text:
+  - 如丹纳·希尔
+  - Dana S. Hale
+  type_hint: person
+  hint_by:
+  - 中文名+括号英文名
+  segments:
+  - c33.s13.p01
+  lines:
+  - 447
+  sample_sentence: 在非洲大陆拥有殖民地的所有欧洲国家，都在产品广告中采用了非洲人的形象。
+  mentions: 1
+  status: candidate
+  figures: []
+- name: 如布莱恩·麦克拉恩
+  name_en: Brian McLaren
+  names_in_text:
+  - 如布莱恩·麦克拉恩
+  - Brian McLaren
+  type_hint: person
+  hint_by:
+  - 中文名+括号英文名
+  segments:
+  - c33.s07.p03
+  lines:
+  - 208
+  sample_sentence: 殖民者与被殖民者的显著差异，在一年一度（1927—1939）的黎波里（Tripoli）贸易展览会（Tripoli Trade Fair）设计中体现得十分明显。
+  mentions: 1
+  status: candidate
+  figures: []
+- name: 如托马斯·克里斯托弗·法尔克
+  name_en: Thomas Christopher Falck
+  names_in_text:
+  - 如托马斯·克里斯托弗·法尔克
+  - Thomas Christopher Falck
+  type_hint: person
+  hint_by:
+  - 中文名+括号英文名
+  segments:
+  - c33.s08.p09
+  lines:
+  - 266
+  sample_sentence: 19世纪开普敦金属匠用黄铜、铁和铜制作了很多功能性的产品，包括咖啡罐、咖啡壶、茶壶、水壶、耐热锅、马克杯、电熨斗。
+  mentions: 1
+  status: candidate
+  figures: []
+- name: 如阿里迪纳·卫斯兰
+  name_en: Allidina Visram
+  names_in_text:
+  - 如阿里迪纳·卫斯兰
+  - Allidina Visram
+  type_hint: person
+  hint_by:
+  - 中文名+括号英文名+生卒年1863—1916
+  segments:
+  - c33.s05.p01
+  lines:
+  - 123
+  sample_sentence: 在阿奇莫塔学院（Achimbota College）创办本地手工艺企业的尝试是探索的更大一部分，虽然这不具有普遍性，却拉开了不依赖殖民者支持的本土企业的发展序幕
+  mentions: 1
+  status: candidate
+  figures: []
+- name: 学生奥德特·布吕诺
+  name_en: Odette Bruneau
+  names_in_text:
+  - 学生奥德特·布吕诺
+  - Odette Bruneau
+  type_hint: person
+  hint_by:
+  - 中文名+括号英文名+生卒年1891—1984
+  segments:
+  - c33.s12.p11
+  lines:
+  - 424
+  sample_sentence: 这些艺术家中有几位女性艺术家，其中最出名的是雅屈埃·马若雷勒（Jacques Majorelle）以前的学生奥德特·布吕诺（Odette Bruneau, 18
+  mentions: 1
+  status: candidate
+  figures: []
+- name: 安东尼·霍普金斯
+  name_en: Anthony Hopkins
+  names_in_text:
+  - 安东尼·霍普金斯
+  - Anthony Hopkins
+  type_hint: person
+  hint_by:
+  - 中文名+括号英文名
+  segments:
+  - c33.s03.p16
+  lines:
+  - 70
+  sample_sentence: 欧洲的进口商品破坏了非洲的传统手工业，在具体破坏程度的认识上，学者们存在分歧。
+  mentions: 1
+  status: candidate
+  figures: []
+- name: 安妮·金
+  name_en: Anne King
+  names_in_text:
+  - 安妮·金
+  - Anne King
+  type_hint: person
+  hint_by:
+  - 中文名+括号英文名
+  segments:
+  - c33.s15.p02
+  lines:
+  - 473
+  sample_sentence: '该阶段非洲经济的更为专业的研究包括阿帕纳（Adeline Apena）的《尼日利亚的，殖民化，商业和企业家精神：西部三角洲，1914—1960》、布雷特（E. '
+  mentions: 1
+  status: candidate
+  figures: []
+- name: 安苏明·维拉
+  name_en: W.EssumanGwira
+  names_in_text:
+  - 安苏明·维拉
+  - W.EssumanGwira
+  type_hint: person
+  hint_by:
+  - 中文名+括号英文名
+  segments:
+  - c33.s05.p04
+  lines:
+  - 129
+  sample_sentence: 1912年，W.安苏明·维拉（W.EssumanGwira,生卒不详）发明了一种小型棕榈油加工机，这种机械具有价格低廉、易于生产和操作简单的特点，这使得更多非洲
+  mentions: 1
+  status: candidate
+  figures: []
+- name: 官方公告
+  name_en: Boletins Oficiais
+  names_in_text:
+  - 官方公告
+  - Boletins Oficiais
+  type_hint: person
+  hint_by:
+  - 中文名+括号英文名
+  segments:
+  - c33.s09.p03
+  lines:
+  - 319
+  sample_sentence: 葡萄牙可能是第一个在其殖民地创立官方出 版物的殖民政府。
+  mentions: 1
+  status: candidate
+  figures: []
+- name: 实现手工业
+  name_en: ''
+  names_in_text:
+  - 实现手工业
+  type_hint: procedure
+  hint_by:
+  - 词尾「工业」
+  segments:
+  - c33.s06.p07
+  lines:
+  - 169
+  sample_sentence: 突尼斯的法国官员模仿阿尔及利亚的做法，也创建了许多妇女职业学校。
+  mentions: 1
+  status: candidate
+  figures: []
+- name: 密歇根州
+  name_en: ''
+  names_in_text:
+  - 密歇根州
+  type_hint: place
+  hint_by:
+  - 地名后缀「州」
+  segments:
+  - c33.s08.p11
+  lines:
+  - 270
+  sample_sentence: 20世纪初，开普敦及其周边地区仍然是南非主要的家具生产区域，主要是由于开普家具制造的悠久传统，并且该市拥有大量本土木材和丰 富的熟练劳动力供应。
+  mentions: 1
+  status: candidate
+  figures: []
+- name: 富拉尼族妇女用于盛放奶制品的精美葫芦器皿
+  name_en: ''
+  names_in_text:
+  - 富拉尼族妇女用于盛放奶制品的精美葫芦器皿
+  type_hint: work
+  hint_by:
+  - 图版图33.01
+  segments: []
+  lines:
+  - 78
+  sample_sentence: 富拉尼族妇女用于盛放奶制品的精美葫芦器皿，尼日利亚。版权信息：Nigeria.Hausaland UIG via Getty Images。
+  mentions: 1
+  status: candidate
+  figures:
+  - 图33.01
+- name: 尤尔根殖民地产品
+  name_en: Jurgen Colonial Products
+  names_in_text:
+  - 尤尔根殖民地产品
+  - Jurgen Colonial Products
+  type_hint: person
+  hint_by:
+  - 中文名+括号英文名
+  segments:
+  - c33.s11.p05
+  lines:
+  - 381
+  sample_sentence: '欧洲贸易公司采用的其他非洲徽章和符号有：狮子头，理查德和威廉姆国王公司（the firm of Richard and William King）；独角兽，最 '
+  mentions: 1
+  status: candidate
+  figures: []
+- name: 尼日利亚橡胶工业
+  name_en: ''
+  names_in_text:
+  - 尼日利亚橡胶工业
+  type_hint: procedure
+  hint_by:
+  - 词尾「工业」
+  segments:
+  - c33.s04.p14
+  lines:
+  - 119
+  sample_sentence: (Michael Cardew, 1901—1983)扩大了陶器生产，包括尼日利亚橡胶工业订购的用来收集乳胶的釉面陶瓷碗，还有绝缘设备和黄金海岸的一个可可粉研究
+  mentions: 1
+  status: candidate
+  figures: []
+- name: 崇拜布克·华盛顿
+  name_en: Booker T. Washington
+  names_in_text:
+  - 崇拜布克·华盛顿
+  - Booker T. Washington
+  type_hint: person
+  hint_by:
+  - 中文名+括号英文名
+  segments:
+  - c33.s05.p12
+  lines:
+  - 145
+  sample_sentence: 法国和英国政府不太愿意支持东非或西非的本土制造企业，使得经济发展的需求变成了非洲的政治自由华丽辞藻的一部分。
+  mentions: 1
+  status: candidate
+  figures: []
+- name: 崇真会
+  name_en: The Basel Mission
+  names_in_text:
+  - 崇真会
+  - The Basel Mission
+  type_hint: person
+  hint_by:
+  - 中文名+括号英文名
+  segments:
+  - c33.s04.p02
+  lines:
+  - 95
+  sample_sentence: 崇真会（The Basel Mission）在黄金海岸的对许多分支机构对非洲儿童进行培训，还开放了若干处为加入者提供工作机会的工业企业，包括轮匠、木匠、铁匠和受
+  mentions: 1
+  status: candidate
+  figures: []
+- name: 工业体系
+  name_en: ''
+  names_in_text:
+  - 工业体系
+  type_hint: term
+  hint_by:
+  - 词尾「体系」
+  segments:
+  - c33.s01.p11
+  lines:
+  - 28
+  sample_sentence: 工业体系在非洲没有得到发展。
+  mentions: 1
+  status: candidate
+  figures: []
+- name: 工业化
+  name_en: ''
+  names_in_text:
+  - 工业化
+  type_hint: term
+  hint_by:
+  - 引号内术语
+  segments:
+  - c33.s15.p02
+  lines:
+  - 473
+  sample_sentence: '该阶段非洲经济的更为专业的研究包括阿帕纳（Adeline Apena）的《尼日利亚的，殖民化，商业和企业家精神：西部三角洲，1914—1960》、布雷特（E. '
+  mentions: 1
+  status: candidate
+  figures: []
+- name: 工艺中心地区
+  name_en: ''
+  names_in_text:
+  - 工艺中心地区
+  type_hint: place
+  hint_by:
+  - 地名后缀「地区」
+  segments:
+  - c33.s06.p14
+  lines:
+  - 183
+  sample_sentence: 到 1930 年，法国在摩洛哥建立了 14 所职业学校。
+  mentions: 1
+  status: candidate
+  figures: []
+- name: 工艺工业
+  name_en: ''
+  names_in_text:
+  - 工艺工业
+  type_hint: procedure
+  hint_by:
+  - 词尾「工业」
+  segments:
+  - c33.s06.p03
+  lines:
+  - 161
+  sample_sentence: 正如罗杰·本杰明（Roger Benjamin）和哈米德·伊尔布（Hamid Irbouh）所表明的，在阿尔及利亚和摩洛哥，早期手工业政策在殖民统治的整体政策中
+  mentions: 1
+  status: candidate
+  figures: []
+- name: 巴加特
+  name_en: Dipti Baghat
+  names_in_text:
+  - 巴加特
+  - Dipti Baghat
+  type_hint: person
+  hint_by:
+  - 中文名+括号英文名
+  segments:
+  - c33.s15.p05
+  lines:
+  - 479
+  sample_sentence: 艺术、建筑和装饰艺术史学家的著作和文章也很有帮助。
+  mentions: 1
+  status: candidate
+  figures: []
+- name: 巴尔博时期
+  name_en: ''
+  names_in_text:
+  - 巴尔博时期
+  type_hint: term
+  hint_by:
+  - 词尾「时期」
+  segments:
+  - c33.s07.p09
+  lines:
+  - 226
+  sample_sentence: 1929年，“本土应用艺术政府办公室”成为艺术与手工艺学校，其目的是在推广活动的同时增加对应用艺术教学的参与。
+  mentions: 1
+  status: candidate
+  figures: []
+- name: 巴尔塔萨·洛佩斯·德·席尔瓦
+  name_en: Baltasar Lopes da Silva
+  names_in_text:
+  - 巴尔塔萨·洛佩斯·德·席尔瓦
+  - Baltasar Lopes da Silva
+  type_hint: person
+  hint_by:
+  - 中文名+括号英文名
+  segments:
+  - c33.s10.p14
+  lines:
+  - 369
+  sample_sentence: 在莫桑比克的葡萄牙殖民地，桑托斯·阿尔帕萨尼（João dos Santos Albasani, 1876—1922）于1908年创办了一份支持政治社团“非洲工
+  mentions: 1
+  status: candidate
+  figures: []
+- name: 巴纳尼阿
+  name_en: Banania
+  names_in_text:
+  - 巴纳尼阿
+  - Banania
+  type_hint: term
+  hint_by:
+  - 中文名+括号英文名
+  segments:
+  - c33.s13.p06
+  lines:
+  - 463
+  sample_sentence: 用黑人形象关联产品的一个最经典的形象，是一名拿着用可可粉、香蕉粉、糖和其他几种配料制成的巧克力饮品的非洲士兵。
+  mentions: 1
+  status: candidate
+  figures: []
+- name: 布罗代尔
+  name_en: Broders
+  names_in_text:
+  - 布罗代尔
+  - Broders
+  type_hint: term
+  hint_by:
+  - 中文名+括号英文名
+  segments:
+  - c33.s12.p12
+  lines:
+  - 426
+  sample_sentence: 其中最多产的海报艺术家之一是乔治斯·塔博瑞安（Georges Taboureau, 1879—1960，笔名桑迪·胡克，Sandy Hook）。
+  mentions: 1
+  status: candidate
+  figures:
+  - 图33.10
+- name: 布赖恩·麦克拉伦
+  name_en: Brian McLaren
+  names_in_text:
+  - 布赖恩·麦克拉伦
+  - Brian McLaren
+  type_hint: person
+  hint_by:
+  - 中文名+括号英文名
+  segments:
+  - c33.s12.p15
+  lines:
+  - 439
+  sample_sentence: 在 ETAL 总局内设有一个宣传和宣传服务机构，负责管理该组织的所有宣传活动，其中包括出版物，如小册子、指南、明信片、广告牌和电影，以及在意大利和其他地方的展览
+  mentions: 1
+  status: candidate
+  figures: []
+- name: 布雷特
+  name_en: E. A. Brett
+  names_in_text:
+  - 布雷特
+  - E. A. Brett
+  type_hint: term
+  hint_by:
+  - 中文名+括号英文名
+  segments:
+  - c33.s15.p02
+  lines:
+  - 473
+  sample_sentence: '该阶段非洲经济的更为专业的研究包括阿帕纳（Adeline Apena）的《尼日利亚的，殖民化，商业和企业家精神：西部三角洲，1914—1960》、布雷特（E. '
+  mentions: 1
+  status: candidate
+  figures: []
+- name: 帕帕特
+  name_en: Jane L. Parpart
+  names_in_text:
+  - 帕帕特
+  - Jane L. Parpart
+  type_hint: person
+  hint_by:
+  - 中文名+括号英文名
+  segments:
+  - c33.s15.p02
+  lines:
+  - 473
+  sample_sentence: '该阶段非洲经济的更为专业的研究包括阿帕纳（Adeline Apena）的《尼日利亚的，殖民化，商业和企业家精神：西部三角洲，1914—1960》、布雷特（E. '
+  mentions: 1
+  status: candidate
+  figures: []
+- name: 帕特南
+  name_en: Tim Putnam
+  names_in_text:
+  - 帕特南
+  - Tim Putnam
+  type_hint: person
+  hint_by:
+  - 中文名+括号英文名
+  segments:
+  - c33.s15.p07
+  lines:
+  - 483
+  sample_sentence: 关于非洲图像研究的文章并不多。
+  mentions: 1
+  status: candidate
+  figures: []
+- name: 帝国主义时代
+  name_en: ''
+  names_in_text:
+  - 帝国主义时代
+  type_hint: term
+  hint_by:
+  - 词尾「时代」
+  segments:
+  - c33.s15.p03
+  lines:
+  - 475
+  sample_sentence: 有关非洲技术的书籍和文章中，包含着许多有价值的材料。
+  mentions: 1
+  status: candidate
+  figures: []
+- name: 帝国航空
+  name_en: Imperial Airways
+  names_in_text:
+  - 帝国航空
+  - Imperial Airways
+  type_hint: person
+  hint_by:
+  - 中文名+括号英文名
+  segments:
+  - c33.s12.p03
+  lines:
+  - 401
+  sample_sentence: 随着1919年航空旅行的起步，Latécoère公司（后更名为GénéraleAérospatiale）首次提供摩洛哥航班，诸多航空公司如非洲航空（AirAfr
+  mentions: 1
+  status: candidate
+  figures: []
+- name: 平克斯
+  name_en: Karen Pincus
+  names_in_text:
+  - 平克斯
+  - Karen Pincus
+  type_hint: person
+  hint_by:
+  - 中文名+括号英文名
+  segments:
+  - c33.s15.p07
+  lines:
+  - 483
+  sample_sentence: 关于非洲图像研究的文章并不多。
+  mentions: 1
+  status: candidate
+  figures: []
+- name: 年入侵索马里
+  name_en: Somalia
+  names_in_text:
+  - 年入侵索马里
+  - Somalia
+  type_hint: term
+  hint_by:
+  - 中文名+括号英文名
+  segments:
+  - c33.s07.p01
+  lines:
+  - 193
+  sample_sentence: 19世纪末期，为了与其他欧洲国家竞争非洲殖民地，意大利入侵厄立特里亚（Eritrea），其于1890年成为意大利殖民地。
+  mentions: 1
+  status: candidate
+  figures: []
+- name: 年南非原住民国民大会
+  name_en: SANNC
+  names_in_text:
+  - 年南非原住民国民大会
+  - SANNC
+  type_hint: term
+  hint_by:
+  - 中文名+括号英文名
+  segments:
+  - c33.s08.p01
+  lines:
+  - 244
+  sample_sentence: 1900年到第二次世界大战期间，南非（South Africa）和南罗得西亚（Southern Rhodesia）都曾创造过成熟的制造业文化。
+  mentions: 1
+  status: candidate
+  figures: []
+- name: 年占领特里波利塔尼亚
+  name_en: Tripolitania
+  names_in_text:
+  - 年占领特里波利塔尼亚
+  - Tripolitania
+  type_hint: term
+  hint_by:
+  - 中文名+括号英文名
+  segments:
+  - c33.s07.p01
+  lines:
+  - 193
+  sample_sentence: 19世纪末期，为了与其他欧洲国家竞争非洲殖民地，意大利入侵厄立特里亚（Eritrea），其于1890年成为意大利殖民地。
+  mentions: 1
+  status: candidate
+  figures: []
+- name: 年年初穿越撒哈拉沙漠
+  name_en: ''
+  names_in_text:
+  - 年年初穿越撒哈拉沙漠
+  type_hint: place
+  hint_by:
+  - 地名后缀「沙漠」
+  segments:
+  - c33.s12.p13
+  lines:
+  - 428
+  sample_sentence: 总的来说，北非旅行海报没有幽默感，但布罗代尔（Broders）的一幅作品是个例外，该作品为 C. G. T. 赞助的汽车旅游以其所用的定制款 雷诺汽车所创作。
+  mentions: 1
+  status: candidate
+  figures: []
+- name: 年莫纳利克二世
+  name_en: Menalik
+  names_in_text:
+  - 年莫纳利克二世
+  - Menalik
+  type_hint: term
+  hint_by:
+  - 中文名+括号英文名
+  segments:
+  - c33.s09.p08
+  lines:
+  - 329
+  sample_sentence: 第一台印刷机在1863年被引进到埃塞俄比亚，但直到1911年莫纳利克二世（Menalik）才建立了一个政府出版社，这为以后出版业的发展提供了主要动力。
+  mentions: 1
+  status: candidate
+  figures: []
+- name: 开普殖民地
+  name_en: Cape Colony
+  names_in_text:
+  - 开普殖民地
+  - Cape Colony
+  type_hint: person
+  hint_by:
+  - 中文名+括号英文名
+  segments:
+  - c33.s08.p06
+  lines:
+  - 254
+  sample_sentence: 在19世纪，黄金和钻石的发现有助于足够的财富的积累，并创造出一个白人消费阶层，他们有能力经营与欧洲中产阶级相当的生活方式。
+  mentions: 1
+  status: candidate
+  figures: []
+- name: 异国文化
+  name_en: ''
+  names_in_text:
+  - 异国文化
+  type_hint: procedure
+  hint_by:
+  - 词尾「文化」
+  segments:
+  - c33.s07.p12
+  lines:
+  - 232
+  sample_sentence: 比本土工匠在满足当地居民日常需求方面的作用更重要的是，他们是“真正”本土文化的典范。
+  mentions: 1
+  status: candidate
+  figures: []
+- name: 弗伯斯
+  name_en: Robert H. Forbes
+  names_in_text:
+  - 弗伯斯
+  - Robert H. Forbes
+  type_hint: person
+  hint_by:
+  - 中文名+括号英文名
+  segments:
+  - c33.s15.p03
+  lines:
+  - 475
+  sample_sentence: 有关非洲技术的书籍和文章中，包含着许多有价值的材料。
+  mentions: 1
+  status: candidate
+  figures: []
+- name: 弗里德里克·潘德拉
+  name_en: Frederick Pedlar
+  names_in_text:
+  - 弗里德里克·潘德拉
+  - Frederick Pedlar
+  type_hint: person
+  hint_by:
+  - 中文名+括号英文名
+  segments:
+  - c33.s11.p04
+  lines:
+  - 379
+  sample_sentence: 战前，欧洲的艺术家负责非洲其他类型的广告，特别是贸易公司的商标和标志，这些商标和标志或描述企业特点，或成为进口货物上的商标。
+  mentions: 1
+  status: candidate
+  figures: []
+- name: 弗雷德里克·戈登·格吉斯伯格
+  name_en: Frederick Gordon Guggisberg
+  names_in_text:
+  - 弗雷德里克·戈登·格吉斯伯格
+  - Frederick Gordon Guggisberg
+  type_hint: person
+  hint_by:
+  - 中文名+括号英文名
+  segments:
+  - c33.s04.p05
+  lines:
+  - 101
+  sample_sentence: 政府的教育规划遵循传统惯例，但在很大程度上并没有为非洲人在手工艺和机械工艺方面提供新的环境。
+  mentions: 1
+  status: candidate
+  figures: []
+- name: 弗雷泽
+  name_en: Rev. A. G. Fraser
+  names_in_text:
+  - 弗雷泽
+  - Rev. A. G. Fraser
+  type_hint: term
+  hint_by:
+  - 中文名+括号英文名
+  segments:
+  - c33.s04.p05
+  lines:
+  - 101
+  sample_sentence: 政府的教育规划遵循传统惯例，但在很大程度上并没有为非洲人在手工艺和机械工艺方面提供新的环境。
+  mentions: 1
+  status: candidate
+  figures: []
+- name: 归入中东地区
+  name_en: ''
+  names_in_text:
+  - 归入中东地区
+  type_hint: place
+  hint_by:
+  - 地名后缀「地区」
+  segments:
+  - c33.s01.p02
+  lines:
+  - 10
+  sample_sentence: 1884年，由德国总理奥托·冯·俾斯麦（Otto Von Bismarck）主持召开的柏林会议（Berlin Conference），确定了欧洲强国瓜分非洲大陆
+  mentions: 1
+  status: candidate
+  figures: []
+- name: 当作非洲文化
+  name_en: ''
+  names_in_text:
+  - 当作非洲文化
+  type_hint: procedure
+  hint_by:
+  - 词尾「文化」
+  segments:
+  - c33.s04.p10
+  lines:
+  - 111
+  sample_sentence: 非洲手工艺人教授学生雕刻刀具、礼仪凳子、汤勺以及其他传统的日常用物。
+  mentions: 1
+  status: candidate
+  figures: []
+- name: 当手工业
+  name_en: ''
+  names_in_text:
+  - 当手工业
+  type_hint: procedure
+  hint_by:
+  - 词尾「工业」
+  segments:
+  - c33.s03.p07
+  lines:
+  - 52
+  sample_sentence: 纳德尔（Nadel）所描述的努佩（Nupe）手工业生产，其显著的特点是实际工作被嵌入在社会系统中，这个系统包含着复杂的因素并均产生明确的影响。
+  mentions: 1
+  status: candidate
+  figures: []
+- name: 当时佛得角
+  name_en: Cape Verde
+  names_in_text:
+  - 当时佛得角
+  - Cape Verde
+  type_hint: person
+  hint_by:
+  - 中文名+括号英文名
+  segments:
+  - c33.s09.p03
+  lines:
+  - 319
+  sample_sentence: 葡萄牙可能是第一个在其殖民地创立官方出 版物的殖民政府。
+  mentions: 1
+  status: candidate
+  figures: []
+- name: 德国总理奥托·冯·俾斯麦
+  name_en: Otto Von Bismarck
+  names_in_text:
+  - 德国总理奥托·冯·俾斯麦
+  - Otto Von Bismarck
+  type_hint: person
+  hint_by:
+  - 中文名+括号英文名
+  segments:
+  - c33.s01.p02
+  lines:
+  - 10
+  sample_sentence: 1884年，由德国总理奥托·冯·俾斯麦（Otto Von Bismarck）主持召开的柏林会议（Berlin Conference），确定了欧洲强国瓜分非洲大陆
+  mentions: 1
+  status: candidate
+  figures: []
+- name: 德律风根收音机
+  name_en: Telefunken
+  names_in_text:
+  - 德律风根收音机
+  - Telefunken
+  type_hint: term
+  hint_by:
+  - 中文名+括号英文名
+  segments:
+  - c33.s11.p03
+  lines:
+  - 377
+  sample_sentence: 在 20 世纪 30 年代，虽然南非有相当多的广告公司，但是广告文案和插图往往来自英国和美国。
+  mentions: 1
+  status: candidate
+  figures: []
+- name: 意大利东非
+  name_en: Italian East Africa
+  names_in_text:
+  - 意大利东非
+  - Italian East Africa
+  type_hint: person
+  hint_by:
+  - 中文名+括号英文名
+  segments:
+  - c33.s07.p01
+  lines:
+  - 193
+  sample_sentence: 19世纪末期，为了与其他欧洲国家竞争非洲殖民地，意大利入侵厄立特里亚（Eritrea），其于1890年成为意大利殖民地。
+  mentions: 1
+  status: candidate
+  figures: []
+- name: 意大利入侵厄立特里亚
+  name_en: Eritrea
+  names_in_text:
+  - 意大利入侵厄立特里亚
+  - Eritrea
+  type_hint: term
+  hint_by:
+  - 中文名+括号英文名
+  segments:
+  - c33.s07.p01
+  lines:
+  - 193
+  sample_sentence: 19世纪末期，为了与其他欧洲国家竞争非洲殖民地，意大利入侵厄立特里亚（Eritrea），其于1890年成为意大利殖民地。
+  mentions: 1
+  status: candidate
+  figures: []
+- name: 我也广泛依赖迈克拉伦
+  name_en: Brian McLaren
+  names_in_text:
+  - 我也广泛依赖迈克拉伦
+  - Brian McLaren
+  type_hint: person
+  hint_by:
+  - 中文名+括号英文名
+  segments:
+  - c33.s15.p05
+  lines:
+  - 479
+  sample_sentence: 艺术、建筑和装饰艺术史学家的著作和文章也很有帮助。
+  mentions: 1
+  status: candidate
+  figures: []
+- name: 手工棉卡诺布
+  name_en: Kano cloth
+  names_in_text:
+  - 手工棉卡诺布
+  - Kano cloth
+  type_hint: term
+  hint_by:
+  - 中文名+括号英文名
+  segments:
+  - c33.s05.p03
+  lines:
+  - 127
+  sample_sentence: 尼日利亚纺织业也获得了蓬勃发展，它们生产耐用的手工棉卡诺布（Kano cloth），这是用白色或彩色纺线纺织的布料。
+  mentions: 1
+  status: candidate
+  figures: []
+- name: 手工艺建筑师威廉·莱瑟
+  name_en: William Lethaby
+  names_in_text:
+  - 手工艺建筑师威廉·莱瑟
+  - William Lethaby
+  type_hint: person
+  hint_by:
+  - 中文名+括号英文名
+  segments:
+  - c33.s04.p06
+  lines:
+  - 103
+  sample_sentence: 成立后不久，阿奇莫塔学院（Achimota College）的教学内容扩展到其他领域，1939年开设了艺术学校。
+  mentions: 1
+  status: candidate
+  figures: []
+- name: 托马斯
+  name_en: Lynn M. Thomas
+  names_in_text:
+  - 托马斯
+  - Lynn M. Thomas
+  type_hint: person
+  hint_by:
+  - 中文名+括号英文名
+  segments:
+  - c33.s15.p07
+  lines:
+  - 483
+  sample_sentence: 关于非洲图像研究的文章并不多。
+  mentions: 1
+  status: candidate
+  figures: []
+- name: 托马斯·克里斯托弗·法尔克
+  name_en: ''
+  names_in_text:
+  - 托马斯·克里斯托弗·法尔克
+  type_hint: work
+  hint_by:
+  - 图版图33.05
+  segments: []
+  lines:
+  - 278
+  sample_sentence: 托马斯·克里斯托弗·法尔克，咖啡壶。
+  mentions: 1
+  status: candidate
+  figures:
+  - 图33.05
+- name: 承认当地手工业
+  name_en: ''
+  names_in_text:
+  - 承认当地手工业
+  type_hint: procedure
+  hint_by:
+  - 词尾「工业」
+  segments:
+  - c33.s03.p16
+  lines:
+  - 70
+  sample_sentence: 欧洲的进口商品破坏了非洲的传统手工业，在具体破坏程度的认识上，学者们存在分歧。
+  mentions: 1
+  status: candidate
+  figures: []
+- name: 拉尔夫·奥斯汀
+  name_en: Ralph Austen
+  names_in_text:
+  - 拉尔夫·奥斯汀
+  - Ralph Austen
+  type_hint: person
+  hint_by:
+  - 中文名+括号英文名
+  segments:
+  - c33.s15.p01
+  lines:
+  - 471
+  sample_sentence: 关于非洲殖民主义诸多方面的背景资料十分丰富，但几乎没有关于设计主题的文章。
+  mentions: 1
+  status: candidate
+  figures: []
+- name: 拉巴特
+  name_en: Rabat
+  names_in_text:
+  - 拉巴特
+  - Rabat
+  type_hint: term
+  hint_by:
+  - 中文名+括号英文名
+  segments:
+  - c33.s06.p10
+  lines:
+  - 175
+  sample_sentence: 为了开发针对国外市场的产品，法国政府在拉巴特（Rabat）和菲斯（Fez）设立了办事处，以提升种类丰富的本地手工制品的质量。
+  mentions: 1
+  status: candidate
+  figures: []
+- name: 拉德特
+  name_en: Pierre Lardet
+  names_in_text:
+  - 拉德特
+  - Pierre Lardet
+  type_hint: person
+  hint_by:
+  - 中文名+括号英文名
+  segments:
+  - c33.s13.p06
+  lines:
+  - 463
+  sample_sentence: 用黑人形象关联产品的一个最经典的形象，是一名拿着用可可粉、香蕉粉、糖和其他几种配料制成的巧克力饮品的非洲士兵。
+  mentions: 1
+  status: candidate
+  figures: []
+- name: 拉曼蒂
+  name_en: Anandi Ramamurthy
+  names_in_text:
+  - 拉曼蒂
+  - Anandi Ramamurthy
+  type_hint: person
+  hint_by:
+  - 中文名+括号英文名
+  segments:
+  - c33.s15.p07
+  lines:
+  - 483
+  sample_sentence: 关于非洲图像研究的文章并不多。
+  mentions: 1
+  status: candidate
+  figures: []
+- name: 拉瓦尔
+  name_en: A. A. Lawal
+  names_in_text:
+  - 拉瓦尔
+  - A. A. Lawal
+  type_hint: term
+  hint_by:
+  - 中文名+括号英文名
+  segments:
+  - c33.s15.p02
+  lines:
+  - 473
+  sample_sentence: '该阶段非洲经济的更为专业的研究包括阿帕纳（Adeline Apena）的《尼日利亚的，殖民化，商业和企业家精神：西部三角洲，1914—1960》、布雷特（E. '
+  mentions: 1
+  status: candidate
+  figures: []
+- name: 拉贝
+  name_en: Pier Rabe
+  names_in_text:
+  - 拉贝
+  - Pier Rabe
+  type_hint: person
+  hint_by:
+  - 中文名+括号英文名
+  segments:
+  - c33.s15.p05
+  lines:
+  - 479
+  sample_sentence: 艺术、建筑和装饰艺术史学家的著作和文章也很有帮助。
+  mentions: 1
+  status: candidate
+  figures: []
+- name: 拥护海尔塞拉西
+  name_en: Haile Selassie
+  names_in_text:
+  - 拥护海尔塞拉西
+  - Haile Selassie
+  type_hint: person
+  hint_by:
+  - 中文名+括号英文名
+  segments:
+  - c33.s10.p13
+  lines:
+  - 367
+  sample_sentence: '在埃塞俄比亚，报纸以多种语言出版，使用法语的报纸有《埃塞俄比亚信使》（Le Courrier d''Ethiopie）和《埃塞俄比亚商业》（L''Ethiopie '
+  mentions: 1
+  status: candidate
+  figures: []
+- name: 捍卫者迈耶罗维茨
+  name_en: Meyerowitz
+  names_in_text:
+  - 捍卫者迈耶罗维茨
+  - Meyerowitz
+  type_hint: term
+  hint_by:
+  - 中文名+括号英文名
+  segments:
+  - c33.s04.p14
+  lines:
+  - 119
+  sample_sentence: (Michael Cardew, 1901—1983)扩大了陶器生产，包括尼日利亚橡胶工业订购的用来收集乳胶的釉面陶瓷碗，还有绝缘设备和黄金海岸的一个可可粉研究
+  mentions: 1
+  status: candidate
+  figures: []
+- name: 推动工业
+  name_en: ''
+  names_in_text:
+  - 推动工业
+  type_hint: procedure
+  hint_by:
+  - 词尾「工业」
+  segments:
+  - c33.s08.p19
+  lines:
+  - 299
+  sample_sentence: 1938年进行普查的制造业企业大约有300家，但大多数规模较小。
+  mentions: 1
+  status: candidate
+  figures: []
+- name: 提出非洲手工业
+  name_en: ''
+  names_in_text:
+  - 提出非洲手工业
+  type_hint: procedure
+  hint_by:
+  - 词尾「工业」
+  segments:
+  - c33.s03.p16
+  lines:
+  - 70
+  sample_sentence: 欧洲的进口商品破坏了非洲的传统手工业，在具体破坏程度的认识上，学者们存在分歧。
+  mentions: 1
+  status: candidate
+  figures: []
+- name: 摄政王出版社
+  name_en: Berhanena Salam
+  names_in_text:
+  - 摄政王出版社
+  - Berhanena Salam
+  type_hint: person
+  hint_by:
+  - 中文名+括号英文名
+  segments:
+  - c33.s09.p09
+  lines:
+  - 331
+  sample_sentence: 莫纳利克二世死于1913年，随后海尔·塞拉西（Haile Selassie）于1916年至1930年摄政，其实是该时期埃塞俄比亚的皇帝。
+  mentions: 1
+  status: candidate
+  figures: []
+- name: 摩洛哥
+  name_en: Morocco
+  names_in_text:
+  - 摩洛哥
+  - Morocco
+  type_hint: term
+  hint_by:
+  - 中文名+括号英文名
+  segments:
+  - c33.s01.p02
+  lines:
+  - 10
+  sample_sentence: 1884年，由德国总理奥托·冯·俾斯麦（Otto Von Bismarck）主持召开的柏林会议（Berlin Conference），确定了欧洲强国瓜分非洲大陆
+  mentions: 1
+  status: candidate
+  figures: []
+- name: 摩洛哥工业
+  name_en: ''
+  names_in_text:
+  - 摩洛哥工业
+  type_hint: procedure
+  hint_by:
+  - 词尾「工业」
+  segments:
+  - c33.s06.p09
+  lines:
+  - 173
+  sample_sentence: 与杰拉德（Jonnart）所做的一样，利奥泰（Lyautey）也委托了对传统艺术进行调查。
+  mentions: 1
+  status: candidate
+  figures: []
+- name: 撒哈拉沙漠
+  name_en: ''
+  names_in_text:
+  - 撒哈拉沙漠
+  type_hint: place
+  hint_by:
+  - 地名后缀「沙漠」
+  segments:
+  - c33.s13.p07
+  lines:
+  - 465
+  sample_sentence: 对比非洲黑人的大多数贬义描述，北非阿拉伯人形象在产品广告中的应用，尤其在法国，要积极得多。
+  mentions: 1
+  status: candidate
+  figures: []
+- name: 撒哈拉附属地区
+  name_en: ''
+  names_in_text:
+  - 撒哈拉附属地区
+  type_hint: place
+  hint_by:
+  - 地名后缀「地区」
+  segments:
+  - c33.s01.p02
+  lines:
+  - 10
+  sample_sentence: 1884年，由德国总理奥托·冯·俾斯麦（Otto Von Bismarck）主持召开的柏林会议（Berlin Conference），确定了欧洲强国瓜分非洲大陆
+  mentions: 1
+  status: candidate
+  figures: []
+- name: 收到法国经济体系
+  name_en: ''
+  names_in_text:
+  - 收到法国经济体系
+  type_hint: term
+  hint_by:
+  - 词尾「体系」
+  segments:
+  - c33.s06.p09
+  lines:
+  - 173
+  sample_sentence: 与杰拉德（Jonnart）所做的一样，利奥泰（Lyautey）也委托了对传统艺术进行调查。
+  mentions: 1
+  status: candidate
+  figures: []
+- name: 改善当地工业
+  name_en: ''
+  names_in_text:
+  - 改善当地工业
+  type_hint: procedure
+  hint_by:
+  - 词尾「工业」
+  segments:
+  - c33.s07.p09
+  lines:
+  - 226
+  sample_sentence: 1929年，“本土应用艺术政府办公室”成为艺术与手工艺学校，其目的是在推广活动的同时增加对应用艺术教学的参与。
+  mentions: 1
+  status: candidate
+  figures: []
+- name: 政府工业
+  name_en: ''
+  names_in_text:
+  - 政府工业
+  type_hint: procedure
+  hint_by:
+  - 词尾「工业」
+  segments:
+  - c33.s08.p15
+  lines:
+  - 286
+  sample_sentence: 詹尼弗·罗宾逊（Jennifer Robinson）指出，展品本身倾向于坚持传统的新旧对比，例如牛车和汽车的对比、传统手工和现代工业的对比、约翰内斯堡原始的棚户
+  mentions: 1
+  status: candidate
+  figures: []
+- name: 斐逊
+  name_en: Louise Jefferson
+  names_in_text:
+  - 斐逊
+  - Louise Jefferson
+  type_hint: person
+  hint_by:
+  - 中文名+括号英文名
+  segments:
+  - c33.s03.p19
+  lines:
+  - 83
+  sample_sentence: 和其他手工业一样，东非和西非的制船工艺有着悠久的历史，并在20世纪二三十年代得到广泛应用。
+  mentions: 1
+  status: candidate
+  figures: []
+- name: 斯亚贝巴
+  name_en: Addis Ababa
+  names_in_text:
+  - 斯亚贝巴
+  - Addis Ababa
+  type_hint: person
+  hint_by:
+  - 中文名+括号英文名
+  segments:
+  - c33.s07.p02
+  lines:
+  - 195
+  sample_sentence: 从19世纪90年代开始，意大利建筑师设计标志性的建筑以容纳殖民地办事处、酒店、市场、 银行以及剧院。
+  mentions: 1
+  status: candidate
+  figures: []
+- name: 斯拉维
+  name_en: Abderrahman Slaoui
+  names_in_text:
+  - 斯拉维
+  - Abderrahman Slaoui
+  type_hint: person
+  hint_by:
+  - 中文名+括号英文名
+  segments:
+  - c33.s15.p07
+  lines:
+  - 483
+  sample_sentence: 关于非洲图像研究的文章并不多。
+  mentions: 1
+  status: candidate
+  figures: []
+- name: 斯沃
+  name_en: Timothy M. Shaw
+  names_in_text:
+  - 斯沃
+  - Timothy M. Shaw
+  type_hint: person
+  hint_by:
+  - 中文名+括号英文名
+  segments:
+  - c33.s15.p02
+  lines:
+  - 473
+  sample_sentence: '该阶段非洲经济的更为专业的研究包括阿帕纳（Adeline Apena）的《尼日利亚的，殖民化，商业和企业家精神：西部三角洲，1914—1960》、布雷特（E. '
+  mentions: 1
+  status: candidate
+  figures: []
+- name: 斯维特斯
+  name_en: Les Switzer
+  names_in_text:
+  - 斯维特斯
+  - Les Switzer
+  type_hint: person
+  hint_by:
+  - 中文名+括号英文名
+  segments:
+  - c33.s15.p07
+  lines:
+  - 483
+  sample_sentence: 关于非洲图像研究的文章并不多。
+  mentions: 1
+  status: candidate
+  figures: []
+- name: 旅游系统
+  name_en: ''
+  names_in_text:
+  - 旅游系统
+  type_hint: term
+  hint_by:
+  - 引号内术语
+  segments:
+  - c33.s12.p14
+  lines:
+  - 437
+  sample_sentence: 法国私营企业在法属北非洲殖民地旅游业的发展过程中，占据着领先地位。
+  mentions: 1
+  status: candidate
+  figures: []
+- name: 旅游艺术
+  name_en: ''
+  names_in_text:
+  - 旅游艺术
+  type_hint: term
+  hint_by:
+  - 引号内术语
+  segments:
+  - c33.s03.p07
+  lines:
+  - 52
+  sample_sentence: 纳德尔（Nadel）所描述的努佩（Nupe）手工业生产，其显著的特点是实际工作被嵌入在社会系统中，这个系统包含着复杂的因素并均产生明确的影响。
+  mentions: 1
+  status: candidate
+  figures: []
+- name: 早期手工业
+  name_en: ''
+  names_in_text:
+  - 早期手工业
+  type_hint: procedure
+  hint_by:
+  - 词尾「工业」
+  segments:
+  - c33.s06.p03
+  lines:
+  - 161
+  sample_sentence: 正如罗杰·本杰明（Roger Benjamin）和哈米德·伊尔布（Hamid Irbouh）所表明的，在阿尔及利亚和摩洛哥，早期手工业政策在殖民统治的整体政策中
+  mentions: 1
+  status: candidate
+  figures: []
+- name: 木材工业
+  name_en: ''
+  names_in_text:
+  - 木材工业
+  type_hint: procedure
+  hint_by:
+  - 词尾「工业」
+  segments:
+  - c33.s08.p18
+  lines:
+  - 297
+  sample_sentence: 英国南非公司在促进食品加工、水泥制造、面粉加工等企业的发展中发挥了重要的作用，尽管它的大部分投资是针对采矿、农业和木材工业。
+  mentions: 1
+  status: candidate
+  figures: []
+- name: 本土工艺工业
+  name_en: ''
+  names_in_text:
+  - 本土工艺工业
+  type_hint: procedure
+  hint_by:
+  - 词尾「工业」
+  segments:
+  - c33.s06.p12
+  lines:
+  - 179
+  sample_sentence: 1918年，正如哈米德·伊尔布（Hamid Irbouh）所写到的，利奥泰（Lyautey）建立了一个本土工艺工业办事处，其目的是集中管理所有与生产摩洛哥工艺品
+  mentions: 1
+  status: candidate
+  figures: []
+- name: 本地工业
+  name_en: ''
+  names_in_text:
+  - 本地工业
+  type_hint: procedure
+  hint_by:
+  - 词尾「工业」
+  segments:
+  - c33.s01.p06
+  lines:
+  - 18
+  sample_sentence: 在英国，1929年通过了《殖民地发展法案》（the Colonial Development Act），但几乎没有一项资金用于本地工业。
+  mentions: 1
+  status: candidate
+  figures: []
+- name: 本杰明
+  name_en: Roger Benjamin
+  names_in_text:
+  - 本杰明
+  - Roger Benjamin
+  type_hint: person
+  hint_by:
+  - 中文名+括号英文名
+  segments:
+  - c33.s15.p05
+  lines:
+  - 479
+  sample_sentence: 艺术、建筑和装饰艺术史学家的著作和文章也很有帮助。
+  mentions: 1
+  status: candidate
+  figures: []
+- name: 机械技术
+  name_en: ''
+  names_in_text:
+  - 机械技术
+  type_hint: procedure
+  hint_by:
+  - 词尾「技术」
+  segments:
+  - c33.s05.p12
+  lines:
+  - 145
+  sample_sentence: 法国和英国政府不太愿意支持东非或西非的本土制造企业，使得经济发展的需求变成了非洲的政治自由华丽辞藻的一部分。
+  mentions: 1
+  status: candidate
+  figures: []
+- name: 杜·波依斯
+  name_en: W. E. B. Du Bois
+  names_in_text:
+  - 杜·波依斯
+  - W. E. B. Du Bois
+  type_hint: person
+  hint_by:
+  - 中文名+括号英文名
+  segments:
+  - c33.s10.p11
+  lines:
+  - 363
+  sample_sentence: 在东非和西非的英属殖民地，想要开展报纸业的黑人企业家比在南非拥有更多的机会。
+  mentions: 1
+  status: candidate
+  figures: []
+- name: 杜洛斯
+  name_en: Duros
+  names_in_text:
+  - 杜洛斯
+  - Duros
+  type_hint: term
+  hint_by:
+  - 中文名+括号英文名
+  segments:
+  - c33.s08.p12
+  lines:
+  - 272
+  sample_sentence: 1925年的巴黎装饰艺术博览会结束后，犹太移民海曼·奥斯波瓦特（Hyman Ospovat，生卒不详）于1903年在开普敦成立了杜洛斯（Duros）公司，开始生
+  mentions: 1
+  status: candidate
+  figures: []
+- name: 来标识英联邦
+  name_en: ''
+  names_in_text:
+  - 来标识英联邦
+  type_hint: place
+  hint_by:
+  - 地名后缀「邦」
+  segments:
+  - c33.s08.p14
+  lines:
+  - 284
+  sample_sentence: 展览的标志建筑是灯塔（the Tower of Light），一个引人注目的照明柱，方圆几英里都可以看到。
+  mentions: 1
+  status: candidate
+  figures: []
+- name: 来派艺术家福尔图纳托·德佩罗
+  name_en: Fortunato Depero
+  names_in_text:
+  - 来派艺术家福尔图纳托·德佩罗
+  - Fortunato Depero
+  type_hint: person
+  hint_by:
+  - 中文名+括号英文名
+  segments:
+  - c33.s08.p14
+  lines:
+  - 284
+  sample_sentence: 展览的标志建筑是灯塔（the Tower of Light），一个引人注目的照明柱，方圆几英里都可以看到。
+  mentions: 1
+  status: candidate
+  figures: []
+- name: 来自格伦
+  name_en: Evelyn Nakano Glenn
+  names_in_text:
+  - 来自格伦
+  - Evelyn Nakano Glenn
+  type_hint: person
+  hint_by:
+  - 中文名+括号英文名
+  segments:
+  - c33.s15.p07
+  lines:
+  - 483
+  sample_sentence: 关于非洲图像研究的文章并不多。
+  mentions: 1
+  status: candidate
+  figures: []
+- name: 来自罗伯森
+  name_en: George Robertson
+  names_in_text:
+  - 来自罗伯森
+  - George Robertson
+  type_hint: person
+  hint_by:
+  - 中文名+括号英文名
+  segments:
+  - c33.s15.p07
+  lines:
+  - 483
+  sample_sentence: 关于非洲图像研究的文章并不多。
+  mentions: 1
+  status: candidate
+  figures: []
+- name: 杰佛逊
+  name_en: Jefferson
+  names_in_text:
+  - 杰佛逊
+  - Jefferson
+  type_hint: term
+  hint_by:
+  - 中文名+括号英文名
+  segments:
+  - c33.s03.p20
+  lines:
+  - 85
+  sample_sentence: 这种船在浅水区域以撑篙前行，在深水航线则划桨。
+  mentions: 1
+  status: candidate
+  figures: []
+- name: 杰弗逊
+  name_en: Louise E. Jefferson
+  names_in_text:
+  - 杰弗逊
+  - Louise E. Jefferson
+  type_hint: person
+  hint_by:
+  - 中文名+括号英文名
+  segments:
+  - c33.s15.p03
+  lines:
+  - 475
+  sample_sentence: 有关非洲技术的书籍和文章中，包含着许多有价值的材料。
+  mentions: 1
+  status: candidate
+  figures: []
+- name: 柏林会议
+  name_en: Berlin Conference
+  names_in_text:
+  - 柏林会议
+  - Berlin Conference
+  type_hint: person
+  hint_by:
+  - 中文名+括号英文名
+  segments:
+  - c33.s01.p02
+  lines:
+  - 10
+  sample_sentence: 1884年，由德国总理奥托·冯·俾斯麦（Otto Von Bismarck）主持召开的柏林会议（Berlin Conference），确定了欧洲强国瓜分非洲大陆
+  mentions: 1
+  status: candidate
+  figures: []
+- name: 查卡出品的棉花包标签
+  name_en: ''
+  names_in_text:
+  - 查卡出品的棉花包标签
+  type_hint: work
+  hint_by:
+  - 图版图33.08
+  segments: []
+  lines:
+  - 397
+  sample_sentence: 查卡出品的棉花包标签，20 世纪 20 年代。
+  mentions: 1
+  status: candidate
+  figures:
+  - 图33.08
+- name: 查尔斯·威尔逊
+  name_en: Charles Wilson
+  names_in_text:
+  - 查尔斯·威尔逊
+  - Charles Wilson
+  type_hint: person
+  hint_by:
+  - 中文名+括号英文名
+  segments:
+  - c33.s15.p01
+  lines:
+  - 471
+  sample_sentence: 关于非洲殖民主义诸多方面的背景资料十分丰富，但几乎没有关于设计主题的文章。
+  mentions: 1
+  status: candidate
+  figures: []
+- name: 柯蒂斯
+  name_en: Barry Curtis
+  names_in_text:
+  - 柯蒂斯
+  - Barry Curtis
+  type_hint: person
+  hint_by:
+  - 中文名+括号英文名
+  segments:
+  - c33.s15.p07
+  lines:
+  - 483
+  sample_sentence: 关于非洲图像研究的文章并不多。
+  mentions: 1
+  status: candidate
+  figures: []
+- name: 样也培训装订技术
+  name_en: ''
+  names_in_text:
+  - 样也培训装订技术
+  type_hint: procedure
+  hint_by:
+  - 词尾「技术」
+  segments:
+  - c33.s04.p04
+  lines:
+  - 99
+  sample_sentence: 英国政府的学校在尼日利亚培训学生制作家具、办公室设备、鞋子以及一些工具，同样也培训装订技术。
+  mentions: 1
+  status: candidate
+  figures: []
+- name: 格罗塞特
+  name_en: J. W. Grossert
+  names_in_text:
+  - 格罗塞特
+  - J. W. Grossert
+  type_hint: term
+  hint_by:
+  - 中文名+括号英文名
+  segments:
+  - c33.s15.p03
+  lines:
+  - 475
+  sample_sentence: 有关非洲技术的书籍和文章中，包含着许多有价值的材料。
+  mentions: 1
+  status: candidate
+  figures: []
+- name: 梅耶
+  name_en: Laure Meyer
+  names_in_text:
+  - 梅耶
+  - Laure Meyer
+  type_hint: person
+  hint_by:
+  - 中文名+括号英文名
+  segments:
+  - c33.s15.p03
+  lines:
+  - 475
+  sample_sentence: 有关非洲技术的书籍和文章中，包含着许多有价值的材料。
+  mentions: 1
+  status: candidate
+  figures: []
+- name: 棕榈油加工技术
+  name_en: ''
+  names_in_text:
+  - 棕榈油加工技术
+  type_hint: procedure
+  hint_by:
+  - 词尾「技术」
+  segments:
+  - c33.s05.p09
+  lines:
+  - 139
+  sample_sentence: 虽然这类马达驱动的油磨被大量投入使用，其最初的试验却引出一系列问题。
+  mentions: 1
+  status: candidate
+  figures: []
+- name: 棚车
+  name_en: ''
+  names_in_text:
+  - 棚车
+  type_hint: work
+  hint_by:
+  - 图版图33.04
+  segments: []
+  lines:
+  - 259
+  sample_sentence: 棚车，大迁徙，南非。
+  mentions: 1
+  status: candidate
+  figures:
+  - 图33.04
+- name: 模仿华盛顿塔斯克基学院
+  name_en: Washington's Tuskegee Institute
+  names_in_text:
+  - 模仿华盛顿塔斯克基学院
+  - Washington's Tuskegee Institute
+  type_hint: term
+  hint_by:
+  - 中文名+括号英文名
+  segments:
+  - c33.s08.p03
+  lines:
+  - 248
+  sample_sentence: Washington）关于黑人自给自足的理念。
+  mentions: 1
+  status: candidate
+  figures: []
+- name: 欧兰芝研究
+  name_en: Ohlange Institute
+  names_in_text:
+  - 欧兰芝研究
+  - Ohlange Institute
+  type_hint: person
+  hint_by:
+  - 中文名+括号英文名
+  segments:
+  - c33.s08.p02
+  lines:
+  - 246
+  sample_sentence: 第一届南非原住民国民大会（SANNC）主席约翰·杜比（John Langalibalele Dube, 1871—1946，祖鲁人，基督徒），也是祖鲁基督教工业
+  mentions: 1
+  status: candidate
+  figures: []
+- name: 欧内斯特·班茨
+  name_en: Ernest Beoku Betts
+  names_in_text:
+  - 欧内斯特·班茨
+  - Ernest Beoku Betts
+  type_hint: person
+  hint_by:
+  - 中文名+括号英文名
+  segments:
+  - c33.s10.p11
+  lines:
+  - 363
+  sample_sentence: 在东非和西非的英属殖民地，想要开展报纸业的黑人企业家比在南非拥有更多的机会。
+  mentions: 1
+  status: candidate
+  figures: []
+- name: 正如丹纳·霍尔
+  name_en: Dana S. Hale
+  names_in_text:
+  - 正如丹纳·霍尔
+  - Dana S. Hale
+  type_hint: person
+  hint_by:
+  - 中文名+括号英文名
+  segments:
+  - c33.s13.p07
+  lines:
+  - 465
+  sample_sentence: 对比非洲黑人的大多数贬义描述，北非阿拉伯人形象在产品广告中的应用，尤其在法国，要积极得多。
+  mentions: 1
+  status: candidate
+  figures: []
+- name: 正如乔治·阿依奇·阿劳
+  name_en: George Ayiki Alao
+  names_in_text:
+  - 正如乔治·阿依奇·阿劳
+  - George Ayiki Alao
+  type_hint: person
+  hint_by:
+  - 中文名+括号英文名
+  segments:
+  - c33.s09.p06
+  lines:
+  - 325
+  sample_sentence: 在19世纪后期，对于促进南非本土人传教出版物发展起到重大作用的是两大主要中心，一个是开普殖民地的勒弗戴尔，1861年长老会在此创办勒弗戴尔传教出版社；另外一个是
+  mentions: 1
+  status: candidate
+  figures: []
+- name: 正如勒斯·斯威泽
+  name_en: Les Switzer
+  names_in_text:
+  - 正如勒斯·斯威泽
+  - Les Switzer
+  type_hint: person
+  hint_by:
+  - 中文名+括号英文名
+  segments:
+  - c33.s10.p05
+  lines:
+  - 351
+  sample_sentence: 1903年，约翰·朗格里巴拉勒·杜博（John Langalibalele Dube）与人联合创办了第一家祖鲁人的报纸《本命太阳》（Illanga Lase N
+  mentions: 1
+  status: candidate
+  figures: []
+- name: 正如哈米德·伊尔布
+  name_en: Hamid Irbouh
+  names_in_text:
+  - 正如哈米德·伊尔布
+  - Hamid Irbouh
+  type_hint: person
+  hint_by:
+  - 中文名+括号英文名
+  segments:
+  - c33.s06.p12
+  lines:
+  - 179
+  sample_sentence: 1918年，正如哈米德·伊尔布（Hamid Irbouh）所写到的，利奥泰（Lyautey）建立了一个本土工艺工业办事处，其目的是集中管理所有与生产摩洛哥工艺品
+  mentions: 1
+  status: candidate
+  figures: []
+- name: 正如罗杰·本杰明
+  name_en: Roger Benjamin
+  names_in_text:
+  - 正如罗杰·本杰明
+  - Roger Benjamin
+  type_hint: person
+  hint_by:
+  - 中文名+括号英文名
+  segments:
+  - c33.s06.p03
+  lines:
+  - 161
+  sample_sentence: 正如罗杰·本杰明（Roger Benjamin）和哈米德·伊尔布（Hamid Irbouh）所表明的，在阿尔及利亚和摩洛哥，早期手工业政策在殖民统治的整体政策中
+  mentions: 1
+  status: candidate
+  figures: []
+- name: 正如肯尼思·金
+  name_en: Kenneth King
+  names_in_text:
+  - 正如肯尼思·金
+  - Kenneth King
+  type_hint: person
+  hint_by:
+  - 中文名+括号英文名
+  segments:
+  - c33.s03.p09
+  lines:
+  - 56
+  sample_sentence: 非洲手工业者的竞争对手来自拥有熟练技能的印度人，他们在殖民时期开始前移民至了东非，尤其是肯尼亚（Kenya）。
+  mentions: 1
+  status: candidate
+  figures: []
+- name: 正如苏珊·马汀
+  name_en: Susan Martin
+  names_in_text:
+  - 正如苏珊·马汀
+  - Susan Martin
+  type_hint: person
+  hint_by:
+  - 中文名+括号英文名
+  segments:
+  - c33.s05.p10
+  lines:
+  - 141
+  sample_sentence: 直到第二次世界大战结束，少数的榨油坊才得以开办。
+  mentions: 1
+  status: candidate
+  figures: []
+- name: 正如迪波提·巴贾特
+  name_en: Dipti Bhagat
+  names_in_text:
+  - 正如迪波提·巴贾特
+  - Dipti Bhagat
+  type_hint: person
+  hint_by:
+  - 中文名+括号英文名
+  segments:
+  - c33.s08.p12
+  lines:
+  - 272
+  sample_sentence: 1925年的巴黎装饰艺术博览会结束后，犹太移民海曼·奥斯波瓦特（Hyman Ospovat，生卒不详）于1903年在开普敦成立了杜洛斯（Duros）公司，开始生
+  mentions: 1
+  status: candidate
+  figures: []
+- name: 殖民地工业
+  name_en: ''
+  names_in_text:
+  - 殖民地工业
+  type_hint: procedure
+  hint_by:
+  - 词尾「工业」
+  segments:
+  - c33.s04.p03
+  lines:
+  - 97
+  sample_sentence: 法国和英国在手工艺教育方面的相关政策，与基督教学校的宗旨一样，前者是为了满足殖民需求，后者的服务对象是赞助他们的诸多教派。
+  mentions: 1
+  status: candidate
+  figures: []
+- name: 殖民地建筑宣言
+  name_en: ''
+  names_in_text:
+  - 殖民地建筑宣言
+  type_hint: term
+  hint_by:
+  - 引号内术语
+  segments:
+  - c33.s07.p14
+  lines:
+  - 236
+  sample_sentence: 在1940年米兰第七届建筑与设计三年展上，拉瓦展出了自己的殖民地设计方案。
+  mentions: 1
+  status: candidate
+  figures: []
+- name: 殖民地推进工业
+  name_en: ''
+  names_in_text:
+  - 殖民地推进工业
+  type_hint: procedure
+  hint_by:
+  - 词尾「工业」
+  segments:
+  - c33.s01.p06
+  lines:
+  - 18
+  sample_sentence: 在英国，1929年通过了《殖民地发展法案》（the Colonial Development Act），但几乎没有一项资金用于本地工业。
+  mentions: 1
+  status: candidate
+  figures: []
+- name: 殖民地时期
+  name_en: ''
+  names_in_text:
+  - 殖民地时期
+  type_hint: term
+  hint_by:
+  - 词尾「时期」
+  segments:
+  - c33.s01.p05
+  lines:
+  - 16
+  sample_sentence: 欧洲的主要殖民手段是从非洲进口原材料，再出口欧洲产品到非洲。
+  mentions: 1
+  status: candidate
+  figures: []
+- name: 殖民时期
+  name_en: ''
+  names_in_text:
+  - 殖民时期
+  type_hint: term
+  hint_by:
+  - 词尾「时期」
+  segments:
+  - c33.s03.p09
+  lines:
+  - 56
+  sample_sentence: 非洲手工业者的竞争对手来自拥有熟练技能的印度人，他们在殖民时期开始前移民至了东非，尤其是肯尼亚（Kenya）。
+  mentions: 1
+  status: candidate
+  figures: []
+- name: 殖民经济体系
+  name_en: ''
+  names_in_text:
+  - 殖民经济体系
+  type_hint: term
+  hint_by:
+  - 词尾「体系」
+  segments:
+  - c33.s01.p13
+  lines:
+  - 32
+  sample_sentence: 经济学家萨米尔·阿明（Samir Amin）引入了“外围资本主义”（peripheral capitalism）这一术语，来描述非洲的殖民经济体系。
+  mentions: 1
+  status: candidate
+  figures: []
+- name: 殖民统治时期
+  name_en: ''
+  names_in_text:
+  - 殖民统治时期
+  type_hint: term
+  hint_by:
+  - 词尾「时期」
+  segments:
+  - c33.s12.p01
+  lines:
+  - 389
+  sample_sentence: 在殖民统治时期，旅游业成为实现掌权者各种目的的手段。
+  mentions: 1
+  status: candidate
+  figures: []
+- name: 汝拉
+  name_en: Jura
+  names_in_text:
+  - 汝拉
+  - Jura
+  type_hint: term
+  hint_by:
+  - 中文名+括号英文名
+  segments:
+  - c33.s12.p12
+  lines:
+  - 426
+  sample_sentence: 其中最多产的海报艺术家之一是乔治斯·塔博瑞安（Georges Taboureau, 1879—1960，笔名桑迪·胡克，Sandy Hook）。
+  mentions: 1
+  status: candidate
+  figures: []
+- name: 沃克斯曼
+  name_en: K. P. Wachsmann
+  names_in_text:
+  - 沃克斯曼
+  - K. P. Wachsmann
+  type_hint: term
+  hint_by:
+  - 中文名+括号英文名
+  segments:
+  - c33.s15.p03
+  lines:
+  - 475
+  sample_sentence: 有关非洲技术的书籍和文章中，包含着许多有价值的材料。
+  mentions: 1
+  status: candidate
+  figures: []
+- name: 沙漠
+  name_en: ''
+  names_in_text:
+  - 沙漠
+  type_hint: place
+  hint_by:
+  - 地名后缀「沙漠」
+  segments:
+  - c33.s12.p13
+  lines:
+  - 428
+  sample_sentence: 总的来说，北非旅行海报没有幽默感，但布罗代尔（Broders）的一幅作品是个例外，该作品为 C. G. T. 赞助的汽车旅游以其所用的定制款 雷诺汽车所创作。
+  mentions: 1
+  status: candidate
+  figures: []
+- name: 法国殖民地工业
+  name_en: ''
+  names_in_text:
+  - 法国殖民地工业
+  type_hint: procedure
+  hint_by:
+  - 词尾「工业」
+  segments:
+  - c33.s06.p11
+  lines:
+  - 177
+  sample_sentence: 普洛斯珀·里卡德（Prosper Ricard）指导摩洛哥地毯的大型产品目录的编撰，并在1923年和1934年之间以一套四卷本的形式出版。
+  mentions: 1
+  status: candidate
+  figures: []
+- name: 法国阿尔卑斯
+  name_en: French Alps
+  names_in_text:
+  - 法国阿尔卑斯
+  - French Alps
+  type_hint: person
+  hint_by:
+  - 中文名+括号英文名
+  segments:
+  - c33.s12.p12
+  lines:
+  - 426
+  sample_sentence: 其中最多产的海报艺术家之一是乔治斯·塔博瑞安（Georges Taboureau, 1879—1960，笔名桑迪·胡克，Sandy Hook）。
+  mentions: 1
+  status: candidate
+  figures: []
+- name: 法谛哈
+  name_en: Fatiha
+  names_in_text:
+  - 法谛哈
+  - Fatiha
+  type_hint: term
+  hint_by:
+  - 中文名+括号英文名
+  segments:
+  - c33.s13.p07
+  lines:
+  - 465
+  sample_sentence: 对比非洲黑人的大多数贬义描述，北非阿拉伯人形象在产品广告中的应用，尤其在法国，要积极得多。
+  mentions: 1
+  status: candidate
+  figures: []
+- name: 海报让人联想到德拉克罗瓦
+  name_en: Delacroix
+  names_in_text:
+  - 海报让人联想到德拉克罗瓦
+  - Delacroix
+  type_hint: term
+  hint_by:
+  - 中文名+括号英文名
+  segments:
+  - c33.s12.p07
+  lines:
+  - 416
+  sample_sentence: 罗姆伯格的海报让人联想到德拉克罗瓦（Delacroix）的早期作品《摩洛哥的苏丹》和《1845年他的随从》。
+  mentions: 1
+  status: candidate
+  figures: []
+- name: 游牧
+  name_en: ''
+  names_in_text:
+  - 游牧
+  type_hint: term
+  hint_by:
+  - 引号内术语
+  segments:
+  - c33.s07.p15
+  lines:
+  - 238
+  sample_sentence: 拉瓦将展品分类，包括家具、家居用品和旅行设备。
+  mentions: 1
+  status: candidate
+  figures: []
+- name: 爱德华·哈尔奇兹
+  name_en: Edouard Herzig
+  names_in_text:
+  - 爱德华·哈尔奇兹
+  - Edouard Herzig
+  type_hint: person
+  hint_by:
+  - 中文名+括号英文名+生卒年1860—1926
+  segments:
+  - c33.s12.p10
+  lines:
+  - 422
+  sample_sentence: 约瑟夫·德拉内塞尔（Joseph de la Nézière, 1873—1944），艺术家，积极地推动利奥泰（Maréchal Lyautey）统治下的摩洛哥
+  mentions: 1
+  status: candidate
+  figures: []
+- name: 物质文化
+  name_en: ''
+  names_in_text:
+  - 物质文化
+  type_hint: procedure
+  hint_by:
+  - 词尾「文化」
+  segments:
+  - c33.s15.p03
+  lines:
+  - 475
+  sample_sentence: 有关非洲技术的书籍和文章中，包含着许多有价值的材料。
+  mentions: 1
+  status: candidate
+  figures: []
+- name: 特罗维尔
+  name_en: Margaret Trowell
+  names_in_text:
+  - 特罗维尔
+  - Margaret Trowell
+  type_hint: person
+  hint_by:
+  - 中文名+括号英文名
+  segments:
+  - c33.s15.p03
+  lines:
+  - 475
+  sample_sentence: 有关非洲技术的书籍和文章中，包含着许多有价值的材料。
+  mentions: 1
+  status: candidate
+  figures: []
+- name: 特里波利塔尼亚
+  name_en: Tripolitania
+  names_in_text:
+  - 特里波利塔尼亚
+  - Tripolitania
+  type_hint: term
+  hint_by:
+  - 中文名+括号英文名
+  segments:
+  - c33.s07.p02
+  lines:
+  - 195
+  sample_sentence: 从19世纪90年代开始，意大利建筑师设计标志性的建筑以容纳殖民地办事处、酒店、市场、 银行以及剧院。
+  mentions: 1
+  status: candidate
+  figures: []
+- name: 独立地区
+  name_en: ''
+  names_in_text:
+  - 独立地区
+  type_hint: place
+  hint_by:
+  - 地名后缀「地区」
+  segments:
+  - c33.s01.p03
+  lines:
+  - 12
+  sample_sentence: 葡萄牙的主要殖民地是安哥拉（Angola）和莫桑比克（Mozambique）。
+  mentions: 1
+  status: candidate
+  figures: []
+- name: 现代平面设计技术
+  name_en: ''
+  names_in_text:
+  - 现代平面设计技术
+  type_hint: procedure
+  hint_by:
+  - 词尾「技术」
+  segments:
+  - c33.s12.p15
+  lines:
+  - 439
+  sample_sentence: 在 ETAL 总局内设有一个宣传和宣传服务机构，负责管理该组织的所有宣传活动，其中包括出版物，如小册子、指南、明信片、广告牌和电影，以及在意大利和其他地方的展览
+  mentions: 1
+  status: candidate
+  figures: []
+- name: 现代技术
+  name_en: ''
+  names_in_text:
+  - 现代技术
+  type_hint: procedure
+  hint_by:
+  - 词尾「技术」
+  segments:
+  - c33.s04.p12
+  lines:
+  - 115
+  sample_sentence: 迈耶罗维茨（Meyerowitz）同时对发展基于手工艺技能的企业感兴趣。
+  mentions: 1
+  status: candidate
+  figures: []
+- name: 班克罗特
+  name_en: Raymond Bachellot
+  names_in_text:
+  - 班克罗特
+  - Raymond Bachellot
+  type_hint: person
+  hint_by:
+  - 中文名+括号英文名
+  segments:
+  - c33.s15.p07
+  lines:
+  - 483
+  sample_sentence: 关于非洲图像研究的文章并不多。
+  mentions: 1
+  status: candidate
+  figures: []
+- name: 班图印刷
+  name_en: ''
+  names_in_text:
+  - 班图印刷
+  type_hint: term
+  hint_by:
+  - 引号内术语
+  segments:
+  - c33.s11.p07
+  lines:
+  - 385
+  sample_sentence: 名为“umfaan”的面料标签描绘了如下内容：站在圆形祖鲁屋前面的非洲男人，身着卡其布的衬衫、短裤和高袜的粗糙衣服；而“班图印刷”的标签以及“蓝色幻想”（Fan
+  mentions: 1
+  status: candidate
+  figures: []
+- name: 琼斯
+  name_en: Adeniyi-Jones
+  names_in_text:
+  - 琼斯
+  - Adeniyi-Jones
+  type_hint: person
+  hint_by:
+  - 中文名+括号英文名
+  segments:
+  - c33.s05.p16
+  lines:
+  - 153
+  sample_sentence: 丹卡（Danquah）、特特-恩萨（Tete-Ansa）、阿德尼依-琼斯（Adeniyi-Jones）和其他有关非洲经济独立的强烈倡导者都雄心壮志，但缺乏足够的
+  mentions: 1
+  status: candidate
+  figures: []
+- name: 瓦格依·阿格雷
+  name_en: Kwegyir Aggrey
+  names_in_text:
+  - 瓦格依·阿格雷
+  - Kwegyir Aggrey
+  type_hint: person
+  hint_by:
+  - 中文名+括号英文名
+  segments:
+  - c33.s04.p05
+  lines:
+  - 101
+  sample_sentence: 政府的教育规划遵循传统惯例，但在很大程度上并没有为非洲人在手工艺和机械工艺方面提供新的环境。
+  mentions: 1
+  status: candidate
+  figures: []
+- name: 瓦赫
+  name_en: ''
+  names_in_text:
+  - 瓦赫
+  type_hint: term
+  hint_by:
+  - 引号内术语
+  segments:
+  - c33.s09.p11
+  lines:
+  - 335
+  sample_sentence: 除了把口头语言翻译成罗马文字（如 Samuel Crowther 项目），或翻译成阿拉伯字母外，还有一些非洲人发起的创建由音标组成的音节表计划。
+  mentions: 1
+  status: candidate
+  figures: []
+- name: 生产体系
+  name_en: ''
+  names_in_text:
+  - 生产体系
+  type_hint: term
+  hint_by:
+  - 词尾「体系」
+  segments:
+  - c33.s01.p11
+  lines:
+  - 28
+  sample_sentence: 工业体系在非洲没有得到发展。
+  mentions: 1
+  status: candidate
+  figures: []
+- name: 生计而学习技术
+  name_en: ''
+  names_in_text:
+  - 生计而学习技术
+  type_hint: procedure
+  hint_by:
+  - 词尾「技术」
+  segments:
+  - c33.s04.p02
+  lines:
+  - 95
+  sample_sentence: 崇真会（The Basel Mission）在黄金海岸的对许多分支机构对非洲儿童进行培训，还开放了若干处为加入者提供工作机会的工业企业，包括轮匠、木匠、铁匠和受
+  mentions: 1
+  status: candidate
+  figures: []
+- name: 白人伯特伦·佩弗
+  name_en: Bertram Paver
+  names_in_text:
+  - 白人伯特伦·佩弗
+  - Bertram Paver
+  type_hint: person
+  hint_by:
+  - 中文名+括号英文名
+  segments:
+  - c33.s10.p06
+  lines:
+  - 353
+  sample_sentence: 早期黑人报纸的读者群主要是中产阶级，这些读者也是《班图世界》（Bantu World，创办于1932年）周报的目标群体。
+  mentions: 1
+  status: candidate
+  figures: []
+- name: 的黎波里的展览会
+  name_en: ''
+  names_in_text:
+  - 的黎波里的展览会
+  type_hint: work
+  hint_by:
+  - 图版图33.03
+  segments: []
+  lines:
+  - 217
+  sample_sentence: 的黎波里的展览会，海报，1930 年。
+  mentions: 1
+  status: candidate
+  figures:
+  - 图33.03
+- name: 皮埃特罗·巴多利奥
+  name_en: Pietro Badoglio
+  names_in_text:
+  - 皮埃特罗·巴多利奥
+  - Pietro Badoglio
+  type_hint: person
+  hint_by:
+  - 中文名+括号英文名
+  segments:
+  - c33.s07.p09
+  lines:
+  - 226
+  sample_sentence: 1929年，“本土应用艺术政府办公室”成为艺术与手工艺学校，其目的是在推广活动的同时增加对应用艺术教学的参与。
+  mentions: 1
+  status: candidate
+  figures: []
+- name: 真正
+  name_en: ''
+  names_in_text:
+  - 真正
+  type_hint: term
+  hint_by:
+  - 引号内术语
+  segments:
+  - c33.s07.p12
+  lines:
+  - 232
+  sample_sentence: 比本土工匠在满足当地居民日常需求方面的作用更重要的是，他们是“真正”本土文化的典范。
+  mentions: 1
+  status: candidate
+  figures: []
+- name: 石板印刷染色技术
+  name_en: ''
+  names_in_text:
+  - 石板印刷染色技术
+  type_hint: procedure
+  hint_by:
+  - 词尾「技术」
+  segments:
+  - c33.s12.p06
+  lines:
+  - 414
+  sample_sentence: 创作早期东方主义风格海报的其他艺术家有：吉尔伯特·加兰德（Gilbert Galland, 1870—1956）——曾为 P. L. M. 位于巴黎里昂火车站的
+  mentions: 1
+  status: candidate
+  figures: []
+- name: 研究包括阿帕纳
+  name_en: Adeline Apena
+  names_in_text:
+  - 研究包括阿帕纳
+  - Adeline Apena
+  type_hint: person
+  hint_by:
+  - 中文名+括号英文名
+  segments:
+  - c33.s15.p02
+  lines:
+  - 473
+  sample_sentence: '该阶段非洲经济的更为专业的研究包括阿帕纳（Adeline Apena）的《尼日利亚的，殖民化，商业和企业家精神：西部三角洲，1914—1960》、布雷特（E. '
+  mentions: 1
+  status: candidate
+  figures: []
+- name: 社会交换体系
+  name_en: ''
+  names_in_text:
+  - 社会交换体系
+  type_hint: term
+  hint_by:
+  - 词尾「体系」
+  segments:
+  - c33.s03.p08
+  lines:
+  - 54
+  sample_sentence: 其次，手工业者与本地消费者之间拥有密切的家庭或社会关系，与那些把产品运到更遥远的市场进行销售的商人也存在私人关系。
+  mentions: 1
+  status: candidate
+  figures: []
+- name: 福布斯·芒罗
+  name_en: J. Forbes Munro
+  names_in_text:
+  - 福布斯·芒罗
+  - J. Forbes Munro
+  type_hint: person
+  hint_by:
+  - 中文名+括号英文名
+  segments:
+  - c33.s15.p01
+  lines:
+  - 471
+  sample_sentence: 关于非洲殖民主义诸多方面的背景资料十分丰富，但几乎没有关于设计主题的文章。
+  mentions: 1
+  status: candidate
+  figures: []
+- name: 福德
+  name_en: Joseph Casely-Hayford
+  names_in_text:
+  - 福德
+  - Joseph Casely-Hayford
+  type_hint: person
+  hint_by:
+  - 中文名+括号英文名
+  segments:
+  - c33.s10.p11
+  lines:
+  - 363
+  sample_sentence: 在东非和西非的英属殖民地，想要开展报纸业的黑人企业家比在南非拥有更多的机会。
+  mentions: 1
+  status: candidate
+  figures: []
+- name: 程中教授非洲文化
+  name_en: ''
+  names_in_text:
+  - 程中教授非洲文化
+  type_hint: procedure
+  hint_by:
+  - 词尾「文化」
+  segments:
+  - c33.s04.p09
+  lines:
+  - 109
+  sample_sentence: 1927 年，阿奇莫塔学院（Achimota College）开始教学活动，成立 3 年后，这所学院成为黄金海岸的非洲人精英学校。
+  mentions: 1
+  status: candidate
+  figures: []
+- name: 穿越沙漠
+  name_en: ''
+  names_in_text:
+  - 穿越沙漠
+  type_hint: place
+  hint_by:
+  - 地名后缀「沙漠」
+  segments:
+  - c33.s12.p04
+  lines:
+  - 403
+  sample_sentence: 19世纪末的旅游海报，大多数是宣传北非旅游业的，由从事东方传统主义绘画的画家制作。
+  mentions: 1
+  status: candidate
+  figures: []
+- name: 突尼斯
+  name_en: Tunisia
+  names_in_text:
+  - 突尼斯
+  - Tunisia
+  type_hint: term
+  hint_by:
+  - 中文名+括号英文名
+  segments:
+  - c33.s01.p02
+  lines:
+  - 10
+  sample_sentence: 1884年，由德国总理奥托·冯·俾斯麦（Otto Von Bismarck）主持召开的柏林会议（Berlin Conference），确定了欧洲强国瓜分非洲大陆
+  mentions: 1
+  status: candidate
+  figures: []
+- name: 突尼斯郊区苏咖拉
+  name_en: La Soukra
+  names_in_text:
+  - 突尼斯郊区苏咖拉
+  - La Soukra
+  type_hint: person
+  hint_by:
+  - 中文名+括号英文名
+  segments:
+  - c33.s12.p12
+  lines:
+  - 426
+  sample_sentence: 其中最多产的海报艺术家之一是乔治斯·塔博瑞安（Georges Taboureau, 1879—1960，笔名桑迪·胡克，Sandy Hook）。
+  mentions: 1
+  status: candidate
+  figures: []
+- name: 立特里亚
+  name_en: Eritrea
+  names_in_text:
+  - 立特里亚
+  - Eritrea
+  type_hint: term
+  hint_by:
+  - 中文名+括号英文名
+  segments:
+  - c33.s01.p03
+  lines:
+  - 12
+  sample_sentence: 葡萄牙的主要殖民地是安哥拉（Angola）和莫桑比克（Mozambique）。
+  mentions: 1
+  status: candidate
+  figures: []
+- name: 第一届南非原住民国民大会
+  name_en: SANNC
+  names_in_text:
+  - 第一届南非原住民国民大会
+  - SANNC
+  type_hint: term
+  hint_by:
+  - 中文名+括号英文名
+  segments:
+  - c33.s08.p02
+  lines:
+  - 246
+  sample_sentence: 第一届南非原住民国民大会（SANNC）主席约翰·杜比（John Langalibalele Dube, 1871—1946，祖鲁人，基督徒），也是祖鲁基督教工业
+  mentions: 1
+  status: candidate
+  figures: []
+- name: 管理者重视手工业
+  name_en: ''
+  names_in_text:
+  - 管理者重视手工业
+  type_hint: procedure
+  hint_by:
+  - 词尾「工业」
+  segments:
+  - c33.s06.p02
+  lines:
+  - 159
+  sample_sentence: 英国没有给予东非和西非殖民地手工业发展以较高的优先权，但是法国殖民地管理者重视手工业生产，尽管他们致力于从当地自主的行会系统中进行争夺，进而将其整合到明确由法国
+  mentions: 1
+  status: candidate
+  figures: []
+- name: 索马里
+  name_en: Somaliland
+  names_in_text:
+  - 索马里
+  - Somaliland
+  type_hint: term
+  hint_by:
+  - 中文名+括号英文名
+  segments:
+  - c33.s01.p03
+  lines:
+  - 12
+  sample_sentence: 葡萄牙的主要殖民地是安哥拉（Angola）和莫桑比克（Mozambique）。
+  mentions: 1
+  status: candidate
+  figures: []
+- name: 约翰·坦恩格·伽巴乌
+  name_en: John Tengo Jabavu
+  names_in_text:
+  - 约翰·坦恩格·伽巴乌
+  - John Tengo Jabavu
+  type_hint: person
+  hint_by:
+  - 中文名+括号英文名+生卒年1869—1921
+  segments:
+  - c33.s10.p02
+  lines:
+  - 345
+  sample_sentence: 在南非，传教士团体首先使用非洲语言出版报纸，因而成为非洲本土出版业的先驱。
+  mentions: 1
+  status: candidate
+  figures: []
+- name: 约翰·杰克逊
+  name_en: John Payne Jackson
+  names_in_text:
+  - 约翰·杰克逊
+  - John Payne Jackson
+  type_hint: person
+  hint_by:
+  - 中文名+括号英文名
+  segments:
+  - c33.s10.p11
+  lines:
+  - 363
+  sample_sentence: 在东非和西非的英属殖民地，想要开展报纸业的黑人企业家比在南非拥有更多的机会。
+  mentions: 1
+  status: candidate
+  figures: []
+- name: 约翰·沃克登
+  name_en: John Walkden
+  names_in_text:
+  - 约翰·沃克登
+  - John Walkden
+  type_hint: person
+  hint_by:
+  - 中文名+括号英文名
+  segments:
+  - c33.s11.p04
+  lines:
+  - 379
+  sample_sentence: 战前，欧洲的艺术家负责非洲其他类型的广告，特别是贸易公司的商标和标志，这些商标和标志或描述企业特点，或成为进口货物上的商标。
+  mentions: 1
+  status: candidate
+  figures: []
+- name: 约翰内斯堡周边地区
+  name_en: ''
+  names_in_text:
+  - 约翰内斯堡周边地区
+  type_hint: place
+  hint_by:
+  - 地名后缀「地区」
+  segments:
+  - c33.s08.p13
+  lines:
+  - 282
+  sample_sentence: 约翰内斯堡在1886年才得以建立，但发展迅速，部分原因是金山附近金矿的发现。
+  mentions: 1
+  status: candidate
+  figures: []
+- name: 约翰牛
+  name_en: John Bull
+  names_in_text:
+  - 约翰牛
+  - John Bull
+  type_hint: person
+  hint_by:
+  - 中文名+括号英文名
+  segments:
+  - c33.s13.p03
+  lines:
+  - 457
+  sample_sentence: 源自非洲当地的产品，如由棕榈油制成的可可和肥皂，也会在产品广告中使用非洲儿童形象。
+  mentions: 1
+  status: candidate
+  figures: []
+- name: 约鲁巴语
+  name_en: Yoruba
+  names_in_text:
+  - 约鲁巴语
+  - Yoruba
+  type_hint: term
+  hint_by:
+  - 中文名+括号英文名
+  segments:
+  - c33.s09.p06
+  lines:
+  - 325
+  sample_sentence: 在19世纪后期，对于促进南非本土人传教出版物发展起到重大作用的是两大主要中心，一个是开普殖民地的勒弗戴尔，1861年长老会在此创办勒弗戴尔传教出版社；另外一个是
+  mentions: 1
+  status: candidate
+  figures: []
+- name: 纳达尔
+  name_en: S. F. Nadel
+  names_in_text:
+  - 纳达尔
+  - S. F. Nadel
+  type_hint: term
+  hint_by:
+  - 中文名+括号英文名
+  segments:
+  - c33.s15.p03
+  lines:
+  - 475
+  sample_sentence: 有关非洲技术的书籍和文章中，包含着许多有价值的材料。
+  mentions: 1
+  status: candidate
+  figures: []
+- name: 经济学家萨米尔·阿明
+  name_en: Samir Amin
+  names_in_text:
+  - 经济学家萨米尔·阿明
+  - Samir Amin
+  type_hint: person
+  hint_by:
+  - 中文名+括号英文名
+  segments:
+  - c33.s01.p13
+  lines:
+  - 32
+  sample_sentence: 经济学家萨米尔·阿明（Samir Amin）引入了“外围资本主义”（peripheral capitalism）这一术语，来描述非洲的殖民经济体系。
+  mentions: 1
+  status: candidate
+  figures: []
+- name: 经济模式中手工业
+  name_en: ''
+  names_in_text:
+  - 经济模式中手工业
+  type_hint: procedure
+  hint_by:
+  - 词尾「工业」
+  segments:
+  - c33.s04.p01
+  lines:
+  - 93
+  sample_sentence: 乡村经济模式中手工业者所遵循的传统学徒制，以及城市移民开设的临时企业，这两者与19世纪开始的基督教传教士对手工艺的专业培训存在差异，传教士的做法被之后的殖民政府
+  mentions: 1
+  status: candidate
+  figures: []
+- name: 统治体系
+  name_en: ''
+  names_in_text:
+  - 统治体系
+  type_hint: term
+  hint_by:
+  - 词尾「体系」
+  segments:
+  - c33.s01.p01
+  lines:
+  - 8
+  sample_sentence: 在1880年至第一次世界大战期间，一群欧洲强国巩固了对非洲大部分地区的控制。
+  mentions: 1
+  status: candidate
+  figures: []
+- name: 维尔容
+  name_en: Deon Viljoen
+  names_in_text:
+  - 维尔容
+  - Deon Viljoen
+  type_hint: person
+  hint_by:
+  - 中文名+括号英文名
+  segments:
+  - c33.s15.p05
+  lines:
+  - 479
+  sample_sentence: 艺术、建筑和装饰艺术史学家的著作和文章也很有帮助。
+  mentions: 1
+  status: candidate
+  figures: []
+- name: 维希
+  name_en: Vichy
+  names_in_text:
+  - 维希
+  - Vichy
+  type_hint: term
+  hint_by:
+  - 中文名+括号英文名
+  segments:
+  - c33.s12.p12
+  lines:
+  - 426
+  sample_sentence: 其中最多产的海报艺术家之一是乔治斯·塔博瑞安（Georges Taboureau, 1879—1960，笔名桑迪·胡克，Sandy Hook）。
+  mentions: 1
+  status: candidate
+  figures: []
+- name: 罗伯特·洛森
+  name_en: Robert Louzon
+  names_in_text:
+  - 罗伯特·洛森
+  - Robert Louzon
+  type_hint: person
+  hint_by:
+  - 中文名+括号英文名
+  segments:
+  - c33.s10.p12
+  lines:
+  - 365
+  sample_sentence: 在法属殖民地，本土报纸很少，因为法国政府对当地报纸的控制比英国政府要严格。
+  mentions: 1
+  status: candidate
+  figures: []
+- name: 罗伯特·福布斯
+  name_en: Robert Forbes
+  names_in_text:
+  - 罗伯特·福布斯
+  - Robert Forbes
+  type_hint: person
+  hint_by:
+  - 中文名+括号英文名
+  segments:
+  - c33.s03.p19
+  lines:
+  - 83
+  sample_sentence: 和其他手工业一样，东非和西非的制船工艺有着悠久的历史，并在20世纪二三十年代得到广泛应用。
+  mentions: 1
+  status: candidate
+  figures: []
+- name: 罗宾逊
+  name_en: Jennifer Robinson
+  names_in_text:
+  - 罗宾逊
+  - Jennifer Robinson
+  type_hint: person
+  hint_by:
+  - 中文名+括号英文名
+  segments:
+  - c33.s15.p05
+  lines:
+  - 479
+  sample_sentence: 艺术、建筑和装饰艺术史学家的著作和文章也很有帮助。
+  mentions: 1
+  status: candidate
+  figures: []
+- name: 罗杰·布罗代尔
+  name_en: Roger Broders
+  names_in_text:
+  - 罗杰·布罗代尔
+  - Roger Broders
+  type_hint: person
+  hint_by:
+  - 中文名+括号英文名+生卒年1883—1953
+  segments:
+  - c33.s12.p12
+  lines:
+  - 426
+  sample_sentence: 其中最多产的海报艺术家之一是乔治斯·塔博瑞安（Georges Taboureau, 1879—1960，笔名桑迪·胡克，Sandy Hook）。
+  mentions: 1
+  status: candidate
+  figures: []
+- name: 罗杰·本杰明
+  name_en: Roger Benjamin
+  names_in_text:
+  - 罗杰·本杰明
+  - Roger Benjamin
+  type_hint: person
+  hint_by:
+  - 中文名+括号英文名
+  segments:
+  - c33.s06.p11
+  lines:
+  - 177
+  sample_sentence: 普洛斯珀·里卡德（Prosper Ricard）指导摩洛哥地毯的大型产品目录的编撰，并在1923年和1934年之间以一套四卷本的形式出版。
+  mentions: 1
+  status: candidate
+  figures: []
+- name: 罗达·霍华德
+  name_en: Rhoda Howard
+  names_in_text:
+  - 罗达·霍华德
+  - Rhoda Howard
+  type_hint: person
+  hint_by:
+  - 中文名+括号英文名
+  segments:
+  - c33.s15.p02
+  lines:
+  - 473
+  sample_sentence: '该阶段非洲经济的更为专业的研究包括阿帕纳（Adeline Apena）的《尼日利亚的，殖民化，商业和企业家精神：西部三角洲，1914—1960》、布雷特（E. '
+  mentions: 1
+  status: candidate
+  figures: []
+- name: 罗门·普拉特耶
+  name_en: Solomon Tshekisho Plaatje
+  names_in_text:
+  - 罗门·普拉特耶
+  - Solomon Tshekisho Plaatje
+  type_hint: person
+  hint_by:
+  - 中文名+括号英文名+生卒年1876—1932
+  segments:
+  - c33.s10.p03
+  lines:
+  - 347
+  sample_sentence: '其他的黑人报纸编辑的前辈们包括所罗门·普拉特耶（Solomon Tshekisho Plaatje, 1876—1932）和约翰·朗格里巴拉勒·杜博（John '
+  mentions: 1
+  status: candidate
+  figures: []
+- name: 美国阿拉巴马州
+  name_en: ''
+  names_in_text:
+  - 美国阿拉巴马州
+  type_hint: place
+  hint_by:
+  - 地名后缀「州」
+  segments:
+  - c33.s05.p12
+  lines:
+  - 145
+  sample_sentence: 法国和英国政府不太愿意支持东非或西非的本土制造企业，使得经济发展的需求变成了非洲的政治自由华丽辞藻的一部分。
+  mentions: 1
+  status: candidate
+  figures: []
+- name: 者地区
+  name_en: ''
+  names_in_text:
+  - 者地区
+  type_hint: place
+  hint_by:
+  - 地名后缀「地区」
+  segments:
+  - c33.s03.p01
+  lines:
+  - 40
+  sample_sentence: 沦为殖民地之前的东非和西非，手工业是以众多部落文化为特征的多元经济的核心。
+  mentions: 1
+  status: candidate
+  figures: []
+- name: 耐心征服世界
+  name_en: ''
+  names_in_text:
+  - 耐心征服世界
+  type_hint: term
+  hint_by:
+  - 引号内术语
+  segments:
+  - c33.s11.p05
+  lines:
+  - 381
+  sample_sentence: '欧洲贸易公司采用的其他非洲徽章和符号有：狮子头，理查德和威廉姆国王公司（the firm of Richard and William King）；独角兽，最 '
+  mentions: 1
+  status: candidate
+  figures: []
+- name: 聘请普洛斯珀·里卡德
+  name_en: Prosper Ricard
+  names_in_text:
+  - 聘请普洛斯珀·里卡德
+  - Prosper Ricard
+  type_hint: person
+  hint_by:
+  - 中文名+括号英文名+生卒年1874—1952
+  segments:
+  - c33.s06.p05
+  lines:
+  - 165
+  sample_sentence: 杰拉德（Jonnart）赞助一个团队收集地毯和刺绣的图案书籍，以及纺织染料的传统配方。
+  mentions: 1
+  status: candidate
+  figures: []
+- name: 肯尼亚
+  name_en: Kenya
+  names_in_text:
+  - 肯尼亚
+  - Kenya
+  type_hint: term
+  hint_by:
+  - 中文名+括号英文名
+  segments:
+  - c33.s03.p09
+  lines:
+  - 56
+  sample_sentence: 非洲手工业者的竞争对手来自拥有熟练技能的印度人，他们在殖民时期开始前移民至了东非，尤其是肯尼亚（Kenya）。
+  mentions: 1
+  status: candidate
+  figures: []
+- name: 肯尼思·金
+  name_en: Kenneth King
+  names_in_text:
+  - 肯尼思·金
+  - Kenneth King
+  type_hint: person
+  hint_by:
+  - 中文名+括号英文名
+  segments:
+  - c33.s03.p18
+  lines:
+  - 81
+  sample_sentence: 铁匠也需要面对与国外进口锄头的激烈竞争。
+  mentions: 1
+  status: candidate
+  figures: []
+- name: 自我技术
+  name_en: ''
+  names_in_text:
+  - 自我技术
+  type_hint: procedure
+  hint_by:
+  - 词尾「技术」
+  segments:
+  - c33.s15.p07
+  lines:
+  - 483
+  sample_sentence: 关于非洲图像研究的文章并不多。
+  mentions: 1
+  status: candidate
+  figures: []
+- name: 艺术家雨果·阿莱西
+  name_en: Hugo d'Alesi
+  names_in_text:
+  - 艺术家雨果·阿莱西
+  - Hugo d'Alesi
+  type_hint: person
+  hint_by:
+  - 中文名+括号英文名+生卒年1849—1906
+  segments:
+  - c33.s12.p05
+  lines:
+  - 405
+  sample_sentence: 早在19世纪90年代，P.L.M.铁路等公司委托东方主义画家为它们的旅行海报进行创作，这些画家中的一些人就生活在北非。
+  mentions: 1
+  status: candidate
+  figures: []
+- name: 艾德琳·厄派纳
+  name_en: Adeline Apena
+  names_in_text:
+  - 艾德琳·厄派纳
+  - Adeline Apena
+  type_hint: person
+  hint_by:
+  - 中文名+括号英文名
+  segments:
+  - c33.s03.p13
+  lines:
+  - 64
+  sample_sentence: 艾德琳·厄派纳（Adeline Apena）记录了这一过程，即尼日利亚的渐趋复杂丰富的进口商品，以及本地人是如何对这些商品日益产生依赖的，尽管在充足的金融、教育
+  mentions: 1
+  status: candidate
+  figures: []
+- name: 艾恩斯特·路易斯·莱斯乌克斯
+  name_en: Ernst Louis Lessieux
+  names_in_text:
+  - 艾恩斯特·路易斯·莱斯乌克斯
+  - Ernst Louis Lessieux
+  type_hint: person
+  hint_by:
+  - 中文名+括号英文名+生卒年1848—1925
+  segments:
+  - c33.s12.p06
+  lines:
+  - 414
+  sample_sentence: 创作早期东方主义风格海报的其他艺术家有：吉尔伯特·加兰德（Gilbert Galland, 1870—1956）——曾为 P. L. M. 位于巴黎里昂火车站的
+  mentions: 1
+  status: candidate
+  figures: []
+- name: 英国陶艺家哈里·戴维斯
+  name_en: Harry Davis
+  names_in_text:
+  - 英国陶艺家哈里·戴维斯
+  - Harry Davis
+  type_hint: person
+  hint_by:
+  - 中文名+括号英文名+生卒年1910—1986
+  segments:
+  - c33.s04.p13
+  lines:
+  - 117
+  sample_sentence: 1943年，在获得黄金海岸政府的启动资金之前，迈耶罗维茨（Meyerowitz）已经做了大量准备工作。
+  mentions: 1
+  status: candidate
+  figures: []
+- name: 英联邦
+  name_en: ''
+  names_in_text:
+  - 英联邦
+  type_hint: place
+  hint_by:
+  - 地名后缀「邦」
+  segments:
+  - c33.s01.p03
+  lines:
+  - 12
+  sample_sentence: 葡萄牙的主要殖民地是安哥拉（Angola）和莫桑比克（Mozambique）。
+  mentions: 1
+  status: candidate
+  figures: []
+- name: 茶卡印刷
+  name_en: ''
+  names_in_text:
+  - 茶卡印刷
+  type_hint: term
+  hint_by:
+  - 引号内术语
+  segments:
+  - c33.s11.p07
+  lines:
+  - 385
+  sample_sentence: 名为“umfaan”的面料标签描绘了如下内容：站在圆形祖鲁屋前面的非洲男人，身着卡其布的衬衫、短裤和高袜的粗糙衣服；而“班图印刷”的标签以及“蓝色幻想”（Fan
+  mentions: 1
+  status: candidate
+  figures: []
+- name: 莫纳利克二世
+  name_en: Menelik
+  names_in_text:
+  - 莫纳利克二世
+  - Menelik
+  type_hint: term
+  hint_by:
+  - 中文名+括号英文名
+  segments:
+  - c33.s09.p09
+  lines:
+  - 331
+  sample_sentence: 莫纳利克二世死于1913年，随后海尔·塞拉西（Haile Selassie）于1916年至1930年摄政，其实是该时期埃塞俄比亚的皇帝。
+  mentions: 1
+  status: candidate
+  figures: []
+- name: 莫里斯·罗姆伯格
+  name_en: Maurice Romberg
+  names_in_text:
+  - 莫里斯·罗姆伯格
+  - Maurice Romberg
+  type_hint: person
+  hint_by:
+  - 中文名+括号英文名+生卒年1862—1943
+  segments:
+  - c33.s12.p06
+  lines:
+  - 414
+  sample_sentence: 创作早期东方主义风格海报的其他艺术家有：吉尔伯特·加兰德（Gilbert Galland, 1870—1956）——曾为 P. L. M. 位于巴黎里昂火车站的
+  mentions: 1
+  status: candidate
+  figures: []
+- name: 菲利斯·诺里（Felice Nori）
+  name_en: ''
+  names_in_text:
+  - 菲利斯·诺里（Felice Nori）
+  type_hint: work
+  hint_by:
+  - 图版图33.02
+  segments: []
+  lines:
+  - 201
+  sample_sentence: 菲利斯·诺里（Felice Nori），的黎波里贸易展览会，罗马厅，1927年。
+  mentions: 1
+  status: candidate
+  figures:
+  - 图33.02
+- name: 菲斯
+  name_en: Fez
+  names_in_text:
+  - 菲斯
+  - Fez
+  type_hint: term
+  hint_by:
+  - 中文名+括号英文名
+  segments:
+  - c33.s06.p10
+  lines:
+  - 175
+  sample_sentence: 为了开发针对国外市场的产品，法国政府在拉巴特（Rabat）和菲斯（Fez）设立了办事处，以提升种类丰富的本地手工制品的质量。
+  mentions: 1
+  status: candidate
+  figures: []
+- name: 蒂尔
+  name_en: Thil
+  names_in_text:
+  - 蒂尔
+  - Thil
+  type_hint: term
+  hint_by:
+  - 中文名+括号英文名
+  segments:
+  - c33.s12.p11
+  lines:
+  - 424
+  sample_sentence: 这些艺术家中有几位女性艺术家，其中最出名的是雅屈埃·马若雷勒（Jacques Majorelle）以前的学生奥德特·布吕诺（Odette Bruneau, 18
+  mentions: 1
+  status: candidate
+  figures: []
+- name: 蓝色幻想
+  name_en: ''
+  names_in_text:
+  - 蓝色幻想
+  type_hint: term
+  hint_by:
+  - 引号内术语
+  segments:
+  - c33.s11.p07
+  lines:
+  - 385
+  sample_sentence: 名为“umfaan”的面料标签描绘了如下内容：站在圆形祖鲁屋前面的非洲男人，身着卡其布的衬衫、短裤和高袜的粗糙衣服；而“班图印刷”的标签以及“蓝色幻想”（Fan
+  mentions: 1
+  status: candidate
+  figures: []
+- name: 蓝色航空
+  name_en: AirBleu
+  names_in_text:
+  - 蓝色航空
+  - AirBleu
+  type_hint: term
+  hint_by:
+  - 中文名+括号英文名
+  segments:
+  - c33.s12.p03
+  lines:
+  - 401
+  sample_sentence: 随着1919年航空旅行的起步，Latécoère公司（后更名为GénéraleAérospatiale）首次提供摩洛哥航班，诸多航空公司如非洲航空（AirAfr
+  mentions: 1
+  status: candidate
+  figures: []
+- name: 虽然利奥泰
+  name_en: Lyautey
+  names_in_text:
+  - 虽然利奥泰
+  - Lyautey
+  type_hint: term
+  hint_by:
+  - 中文名+括号英文名
+  segments:
+  - c33.s06.p15
+  lines:
+  - 185
+  sample_sentence: 利奥泰（Lyautey）于1925年离开摩洛哥后，他所实施的政府项目还在持续，但是失去了强有力的倡导者。
+  mentions: 1
+  status: candidate
+  figures: []
+- name: 装饰艺术
+  name_en: ''
+  names_in_text:
+  - 装饰艺术
+  type_hint: term
+  hint_by:
+  - 引号内术语
+  segments:
+  - c33.s15.p05
+  lines:
+  - 479
+  sample_sentence: 艺术、建筑和装饰艺术史学家的著作和文章也很有帮助。
+  mentions: 1
+  status: candidate
+  figures: []
+- name: 装饰艺术建筑
+  name_en: Art Deco
+  names_in_text:
+  - 装饰艺术建筑
+  - Art Deco
+  type_hint: person
+  hint_by:
+  - 中文名+括号英文名
+  segments:
+  - c33.s07.p02
+  lines:
+  - 195
+  sample_sentence: 从19世纪90年代开始，意大利建筑师设计标志性的建筑以容纳殖民地办事处、酒店、市场、 银行以及剧院。
+  mentions: 1
+  status: candidate
+  figures: []
+- name: 西贝尔
+  name_en: Roy Sieber
+  names_in_text:
+  - 西贝尔
+  - Roy Sieber
+  type_hint: person
+  hint_by:
+  - 中文名+括号英文名
+  segments:
+  - c33.s15.p03
+  lines:
+  - 475
+  sample_sentence: 有关非洲技术的书籍和文章中，包含着许多有价值的材料。
+  mentions: 1
+  status: candidate
+  figures: []
+- name: 西部部分地区
+  name_en: ''
+  names_in_text:
+  - 西部部分地区
+  type_hint: place
+  hint_by:
+  - 地名后缀「地区」
+  segments:
+  - c33.s01.p02
+  lines:
+  - 10
+  sample_sentence: 1884年，由德国总理奥托·冯·俾斯麦（Otto Von Bismarck）主持召开的柏林会议（Berlin Conference），确定了欧洲强国瓜分非洲大陆
+  mentions: 1
+  status: candidate
+  figures: []
+- name: 西非殖民地手工业
+  name_en: ''
+  names_in_text:
+  - 西非殖民地手工业
+  type_hint: procedure
+  hint_by:
+  - 词尾「工业」
+  segments:
+  - c33.s06.p02
+  lines:
+  - 159
+  sample_sentence: 英国没有给予东非和西非殖民地手工业发展以较高的优先权，但是法国殖民地管理者重视手工业生产，尽管他们致力于从当地自主的行会系统中进行争夺，进而将其整合到明确由法国
+  mentions: 1
+  status: candidate
+  figures: []
+- name: 詹尼弗·罗宾逊
+  name_en: Jennifer Robinson
+  names_in_text:
+  - 詹尼弗·罗宾逊
+  - Jennifer Robinson
+  type_hint: person
+  hint_by:
+  - 中文名+括号英文名
+  segments:
+  - c33.s08.p15
+  lines:
+  - 286
+  sample_sentence: 詹尼弗·罗宾逊（Jennifer Robinson）指出，展品本身倾向于坚持传统的新旧对比，例如牛车和汽车的对比、传统手工和现代工业的对比、约翰内斯堡原始的棚户
+  mentions: 1
+  status: candidate
+  figures: []
+- name: 让·卡路
+  name_en: Jean Carlu
+  names_in_text:
+  - 让·卡路
+  - Jean Carlu
+  type_hint: person
+  hint_by:
+  - 中文名+括号英文名
+  segments:
+  - c33.s12.p12
+  lines:
+  - 426
+  sample_sentence: 其中最多产的海报艺术家之一是乔治斯·塔博瑞安（Georges Taboureau, 1879—1960，笔名桑迪·胡克，Sandy Hook）。
+  mentions: 1
+  status: candidate
+  figures: []
+- name: 让·哈洛
+  name_en: Charles-Jean Hallo
+  names_in_text:
+  - 让·哈洛
+  - Charles-Jean Hallo
+  type_hint: person
+  hint_by:
+  - 中文名+括号英文名+生卒年1882—1969
+  segments:
+  - c33.s12.p17
+  lines:
+  - 443
+  sample_sentence: 在巩固殖民关系方面，英国皇家航空的海报不像非洲的法国航空公司那样明目张胆，非洲的法国航空公司是当时法国航空公司的一个强大的竞争对手。
+  mentions: 1
+  status: candidate
+  figures: []
+- name: 许多非洲手工业
+  name_en: ''
+  names_in_text:
+  - 许多非洲手工业
+  type_hint: procedure
+  hint_by:
+  - 词尾「工业」
+  segments:
+  - c33.s03.p02
+  lines:
+  - 42
+  sample_sentence: 在自给自足的经济体系里，贸易对整个经济体系的影响不大，但是，一些手工业人员也参与 到更大的商业活动中，沿着各种交易线路，将多余的产品销售到遥远的市场。
+  mentions: 1
+  status: candidate
+  figures: []
+- name: 许多非洲部落文化
+  name_en: ''
+  names_in_text:
+  - 许多非洲部落文化
+  type_hint: procedure
+  hint_by:
+  - 词尾「文化」
+  segments:
+  - c33.s03.p16
+  lines:
+  - 70
+  sample_sentence: 欧洲的进口商品破坏了非洲的传统手工业，在具体破坏程度的认识上，学者们存在分歧。
+  mentions: 1
+  status: candidate
+  figures: []
+- name: 设计师包括路易吉
+  name_en: Luigi Piccinato
+  names_in_text:
+  - 设计师包括路易吉
+  - Luigi Piccinato
+  type_hint: person
+  hint_by:
+  - 中文名+括号英文名+生卒年1899—1983
+  segments:
+  - c33.s07.p14
+  lines:
+  - 236
+  sample_sentence: 在1940年米兰第七届建筑与设计三年展上，拉瓦展出了自己的殖民地设计方案。
+  mentions: 1
+  status: candidate
+  figures: []
+- name: 设计师路易斯·马若雷勒
+  name_en: Louis Majorelle
+  names_in_text:
+  - 设计师路易斯·马若雷勒
+  - Louis Majorelle
+  type_hint: person
+  hint_by:
+  - 中文名+括号英文名
+  segments:
+  - c33.s12.p09
+  lines:
+  - 420
+  sample_sentence: '这些艺术家包括: 雅屈埃·马若雷勒(Jacques Majorelle, 1886—1962)——新艺术家具设计师路易斯·马若雷勒(Louis Majorell'
+  mentions: 1
+  status: candidate
+  figures: []
+- name: 诸多航空公司如非洲航空
+  name_en: AirAfrique
+  names_in_text:
+  - 诸多航空公司如非洲航空
+  - AirAfrique
+  type_hint: term
+  hint_by:
+  - 中文名+括号英文名
+  segments:
+  - c33.s12.p03
+  lines:
+  - 401
+  sample_sentence: 随着1919年航空旅行的起步，Latécoère公司（后更名为GénéraleAérospatiale）首次提供摩洛哥航班，诸多航空公司如非洲航空（AirAfr
+  mentions: 1
+  status: candidate
+  figures: []
+- name: 诸如苏格穆希尔
+  name_en: Suq al-Mushir
+  names_in_text:
+  - 诸如苏格穆希尔
+  - Suq al-Mushir
+  type_hint: term
+  hint_by:
+  - 中文名+括号英文名
+  segments:
+  - c33.s07.p12
+  lines:
+  - 232
+  sample_sentence: 比本土工匠在满足当地居民日常需求方面的作用更重要的是，他们是“真正”本土文化的典范。
+  mentions: 1
+  status: candidate
+  figures: []
+- name: 贸易展览会
+  name_en: Tripoli Trade Fair
+  names_in_text:
+  - 贸易展览会
+  - Tripoli Trade Fair
+  type_hint: person
+  hint_by:
+  - 中文名+括号英文名
+  segments:
+  - c33.s07.p03
+  lines:
+  - 208
+  sample_sentence: 殖民者与被殖民者的显著差异，在一年一度（1927—1939）的黎波里（Tripoli）贸易展览会（Tripoli Trade Fair）设计中体现得十分明显。
+  mentions: 1
+  status: candidate
+  figures: []
+- name: 赫伯特·利奥泰
+  name_en: Louis-Hubert Lyautey
+  names_in_text:
+  - 赫伯特·利奥泰
+  - Louis-Hubert Lyautey
+  type_hint: person
+  hint_by:
+  - 中文名+括号英文名
+  segments:
+  - c33.s06.p08
+  lines:
+  - 171
+  sample_sentence: 1912年到1925年在职的摩洛哥总督路易斯-赫伯特·利奥泰（Louis-Hubert Lyautey），将杰拉德（Jonnart）在阿尔及利亚保护装饰艺术的尝
+  mentions: 1
+  status: candidate
+  figures: []
+- name: 身处沙漠
+  name_en: ''
+  names_in_text:
+  - 身处沙漠
+  type_hint: place
+  hint_by:
+  - 地名后缀「沙漠」
+  segments:
+  - c33.s12.p11
+  lines:
+  - 424
+  sample_sentence: 这些艺术家中有几位女性艺术家，其中最出名的是雅屈埃·马若雷勒（Jacques Majorelle）以前的学生奥德特·布吕诺（Odette Bruneau, 18
+  mentions: 1
+  status: candidate
+  figures: []
+- name: 辛格缝纫机
+  name_en: Singer
+  names_in_text:
+  - 辛格缝纫机
+  - Singer
+  type_hint: term
+  hint_by:
+  - 中文名+括号英文名
+  segments:
+  - c33.s11.p03
+  lines:
+  - 377
+  sample_sentence: 在 20 世纪 30 年代，虽然南非有相当多的广告公司，但是广告文案和插图往往来自英国和美国。
+  mentions: 1
+  status: candidate
+  figures: []
+- name: 达喀尔
+  name_en: Dakar
+  names_in_text:
+  - 达喀尔
+  - Dakar
+  type_hint: term
+  hint_by:
+  - 中文名+括号英文名
+  segments:
+  - c33.s04.p01
+  lines:
+  - 93
+  sample_sentence: 乡村经济模式中手工业者所遵循的传统学徒制，以及城市移民开设的临时企业，这两者与19世纪开始的基督教传教士对手工艺的专业培训存在差异，传教士的做法被之后的殖民政府
+  mentions: 1
+  status: candidate
+  figures: []
+- name: 进分子华莱士·约翰逊
+  name_en: Wallace Johnson
+  names_in_text:
+  - 进分子华莱士·约翰逊
+  - Wallace Johnson
+  type_hint: person
+  hint_by:
+  - 中文名+括号英文名
+  segments:
+  - c33.s10.p11
+  lines:
+  - 363
+  sample_sentence: 在东非和西非的英属殖民地，想要开展报纸业的黑人企业家比在南非拥有更多的机会。
+  mentions: 1
+  status: candidate
+  figures: []
+- name: 迪克纳
+  name_en: Lisa Tickner
+  names_in_text:
+  - 迪克纳
+  - Lisa Tickner
+  type_hint: person
+  hint_by:
+  - 中文名+括号英文名
+  segments:
+  - c33.s15.p07
+  lines:
+  - 483
+  sample_sentence: 关于非洲图像研究的文章并不多。
+  mentions: 1
+  status: candidate
+  figures: []
+- name: 邮政航空
+  name_en: Aeropostale
+  names_in_text:
+  - 邮政航空
+  - Aeropostale
+  type_hint: term
+  hint_by:
+  - 中文名+括号英文名
+  segments:
+  - c33.s12.p03
+  lines:
+  - 401
+  sample_sentence: 随着1919年航空旅行的起步，Latécoère公司（后更名为GénéraleAérospatiale）首次提供摩洛哥航班，诸多航空公司如非洲航空（AirAfr
+  mentions: 1
+  status: candidate
+  figures: []
+- name: 部分地区
+  name_en: ''
+  names_in_text:
+  - 部分地区
+  type_hint: place
+  hint_by:
+  - 地名后缀「地区」
+  segments:
+  - c33.s01.p03
+  lines:
+  - 12
+  sample_sentence: 葡萄牙的主要殖民地是安哥拉（Angola）和莫桑比克（Mozambique）。
+  mentions: 1
+  status: candidate
+  figures: []
+- name: 部门生产出米勒手动压油机
+  name_en: Miller Hand Press
+  names_in_text:
+  - 部门生产出米勒手动压油机
+  - Miller Hand Press
+  type_hint: person
+  hint_by:
+  - 中文名+括号英文名
+  segments:
+  - c33.s05.p08
+  lines:
+  - 137
+  sample_sentence: 1929年后，非洲联合公司（the United Africa Company）在尼日利亚控制着超过 $40\%$ 的殖民地进出口贸易，该公司要求其工程部设计更
+  mentions: 1
+  status: candidate
+  figures: []
+- name: 里亚
+  name_en: Liberia
+  names_in_text:
+  - 里亚
+  - Liberia
+  type_hint: term
+  hint_by:
+  - 中文名+括号英文名
+  segments:
+  - c33.s01.p03
+  lines:
+  - 12
+  sample_sentence: 葡萄牙的主要殖民地是安哥拉（Angola）和莫桑比克（Mozambique）。
+  mentions: 1
+  status: candidate
+  figures: []
+- name: 里卡德
+  name_en: Ricard
+  names_in_text:
+  - 里卡德
+  - Ricard
+  type_hint: term
+  hint_by:
+  - 中文名+括号英文名
+  segments:
+  - c33.s06.p12
+  lines:
+  - 179
+  sample_sentence: 1918年，正如哈米德·伊尔布（Hamid Irbouh）所写到的，利奥泰（Lyautey）建立了一个本土工艺工业办事处，其目的是集中管理所有与生产摩洛哥工艺品
+  mentions: 1
+  status: candidate
+  figures: []
+- name: 铁企业
+  name_en: ISCOR
+  names_in_text:
+  - 铁企业
+  - ISCOR
+  type_hint: term
+  hint_by:
+  - 中文名+括号英文名
+  segments:
+  - c33.s08.p15
+  lines:
+  - 286
+  sample_sentence: 詹尼弗·罗宾逊（Jennifer Robinson）指出，展品本身倾向于坚持传统的新旧对比，例如牛车和汽车的对比、传统手工和现代工业的对比、约翰内斯堡原始的棚户
+  mentions: 1
+  status: candidate
+  figures: []
+- name: 阳光肥皂
+  name_en: ''
+  names_in_text:
+  - 阳光肥皂
+  type_hint: work
+  hint_by:
+  - 图版图33.11
+  segments: []
+  lines:
+  - 454
+  sample_sentence: 阳光肥皂，广告，1906 年。
+  mentions: 1
+  status: candidate
+  figures:
+  - 图33.11
+- name: 阳光肥皂洗衣服
+  name_en: ''
+  names_in_text:
+  - 阳光肥皂洗衣服
+  type_hint: term
+  hint_by:
+  - 引号内术语
+  segments:
+  - c33.s13.p04
+  lines:
+  - 459
+  sample_sentence: 一般情况下，产品广告中的黑人穿的衣服都比较少。
+  mentions: 1
+  status: candidate
+  figures: []
+- name: 阿克拉
+  name_en: Accra
+  names_in_text:
+  - 阿克拉
+  - Accra
+  type_hint: term
+  hint_by:
+  - 中文名+括号英文名
+  segments:
+  - c33.s01.p14
+  lines:
+  - 34
+  sample_sentence: 殖民主义导致了较大规模的城市化。
+  mentions: 1
+  status: candidate
+  figures: []
+- name: 阿吉姆
+  name_en: Akim
+  names_in_text:
+  - 阿吉姆
+  - Akim
+  type_hint: term
+  hint_by:
+  - 中文名+括号英文名
+  segments:
+  - c33.s05.p13
+  lines:
+  - 147
+  sample_sentence: 马库斯·加维（Marcus Garvey）创办了航运企业——黑人之星航线，在美国和非洲两地之间运送人和货物。
+  mentions: 1
+  status: candidate
+  figures: []
+- name: 阿斯马拉镇
+  name_en: Asmara
+  names_in_text:
+  - 阿斯马拉镇
+  - Asmara
+  type_hint: term
+  hint_by:
+  - 中文名+括号英文名
+  segments:
+  - c33.s07.p02
+  lines:
+  - 195
+  sample_sentence: 从19世纪90年代开始，意大利建筑师设计标志性的建筑以容纳殖民地办事处、酒店、市场、 银行以及剧院。
+  mentions: 1
+  status: candidate
+  figures: []
+- name: 阿特拉斯航空
+  name_en: AirAtlas
+  names_in_text:
+  - 阿特拉斯航空
+  - AirAtlas
+  type_hint: term
+  hint_by:
+  - 中文名+括号英文名
+  segments:
+  - c33.s12.p03
+  lines:
+  - 401
+  sample_sentence: 随着1919年航空旅行的起步，Latécoère公司（后更名为GénéraleAérospatiale）首次提供摩洛哥航班，诸多航空公司如非洲航空（AirAfr
+  mentions: 1
+  status: candidate
+  figures: []
+- name: 阿莱西
+  name_en: ''
+  names_in_text:
+  - 阿莱西
+  type_hint: work
+  hint_by:
+  - 图版图33.09
+  segments: []
+  lines:
+  - 411
+  sample_sentence: 阿莱西, Compagnie Generale Transatlantique and P. L. M., poster, 约 1900 年。
+  mentions: 1
+  status: candidate
+  figures:
+  - 图33.09
+- name: 随后海尔·塞拉西
+  name_en: Haile Selassie
+  names_in_text:
+  - 随后海尔·塞拉西
+  - Haile Selassie
+  type_hint: person
+  hint_by:
+  - 中文名+括号英文名
+  segments:
+  - c33.s09.p09
+  lines:
+  - 331
+  sample_sentence: 莫纳利克二世死于1913年，随后海尔·塞拉西（Haile Selassie）于1916年至1930年摄政，其实是该时期埃塞俄比亚的皇帝。
+  mentions: 1
+  status: candidate
+  figures: []
+- name: 震教徒
+  name_en: Shakers
+  names_in_text:
+  - 震教徒
+  - Shakers
+  type_hint: term
+  hint_by:
+  - 中文名+括号英文名
+  segments:
+  - c33.s08.p08
+  lines:
+  - 264
+  sample_sentence: 18世纪初，开普敦的工匠们已经开发出了独特风格的木制家具，这种清冷的审美使许多荷兰殖民者想起自己的加尔文派（Calvinist）过往。
+  mentions: 1
+  status: candidate
+  figures: []
+- name: 霍普金斯
+  name_en: A. G. Hopkins
+  names_in_text:
+  - 霍普金斯
+  - A. G. Hopkins
+  type_hint: term
+  hint_by:
+  - 中文名+括号英文名
+  segments:
+  - c33.s15.p01
+  lines:
+  - 471
+  sample_sentence: 关于非洲殖民主义诸多方面的背景资料十分丰富，但几乎没有关于设计主题的文章。
+  mentions: 1
+  status: candidate
+  figures: []
+- name: 非出自当地文化
+  name_en: ''
+  names_in_text:
+  - 非出自当地文化
+  type_hint: procedure
+  hint_by:
+  - 词尾「文化」
+  segments:
+  - c33.s09.p02
+  lines:
+  - 317
+  sample_sentence: 用于各种用途的出版社创立起来。
+  mentions: 1
+  status: candidate
+  figures: []
+- name: 非洲传统手工业
+  name_en: ''
+  names_in_text:
+  - 非洲传统手工业
+  type_hint: procedure
+  hint_by:
+  - 词尾「工业」
+  segments:
+  - c33.s03.p09
+  lines:
+  - 56
+  sample_sentence: 非洲手工业者的竞争对手来自拥有熟练技能的印度人，他们在殖民时期开始前移民至了东非，尤其是肯尼亚（Kenya）。
+  mentions: 1
+  status: candidate
+  figures: []
+- name: 非洲南部部分地区
+  name_en: ''
+  names_in_text:
+  - 非洲南部部分地区
+  type_hint: place
+  hint_by:
+  - 地名后缀「地区」
+  segments:
+  - c33.s01.p02
+  lines:
+  - 10
+  sample_sentence: 1884年，由德国总理奥托·冯·俾斯麦（Otto Von Bismarck）主持召开的柏林会议（Berlin Conference），确定了欧洲强国瓜分非洲大陆
+  mentions: 1
+  status: candidate
+  figures: []
+- name: 非洲大部分地区
+  name_en: ''
+  names_in_text:
+  - 非洲大部分地区
+  type_hint: place
+  hint_by:
+  - 地名后缀「地区」
+  segments:
+  - c33.s01.p01
+  lines:
+  - 8
+  sample_sentence: 在1880年至第一次世界大战期间，一群欧洲强国巩固了对非洲大部分地区的控制。
+  mentions: 1
+  status: candidate
+  figures: []
+- name: 非洲工会
+  name_en: ''
+  names_in_text:
+  - 非洲工会
+  type_hint: term
+  hint_by:
+  - 引号内术语
+  segments:
+  - c33.s10.p14
+  lines:
+  - 369
+  sample_sentence: 在莫桑比克的葡萄牙殖民地，桑托斯·阿尔帕萨尼（João dos Santos Albasani, 1876—1922）于1908年创办了一份支持政治社团“非洲工
+  mentions: 1
+  status: candidate
+  figures: []
+- name: 非洲建立类似英国伍尔沃思商店
+  name_en: British Woolworth stores
+  names_in_text:
+  - 非洲建立类似英国伍尔沃思商店
+  - British Woolworth stores
+  type_hint: person
+  hint_by:
+  - 中文名+括号英文名
+  segments:
+  - c33.s03.p15
+  lines:
+  - 68
+  sample_sentence: 欧洲商贸企业中有一个失败的例子，即肥皂制造商威廉姆·利华（William Lever）试图在非洲建立类似英国伍尔沃思商店（British Woolworth s
+  mentions: 1
+  status: candidate
+  figures: []
+- name: 非洲技术
+  name_en: ''
+  names_in_text:
+  - 非洲技术
+  type_hint: procedure
+  hint_by:
+  - 词尾「技术」
+  segments:
+  - c33.s15.p03
+  lines:
+  - 475
+  sample_sentence: 有关非洲技术的书籍和文章中，包含着许多有价值的材料。
+  mentions: 1
+  status: candidate
+  figures: []
+- name: 非洲文化
+  name_en: ''
+  names_in_text:
+  - 非洲文化
+  type_hint: procedure
+  hint_by:
+  - 词尾「文化」
+  segments:
+  - c33.s08.p20
+  lines:
+  - 301
+  sample_sentence: 20世纪初，非洲文化仍然主要是口头的，尽管在世界大战期间有所扩大，但是印刷和出版仍然受限。
+  mentions: 1
+  status: candidate
+  figures: []
+- name: 饰艺术改革专家马里乌斯·瓦尚
+  name_en: Marius Vachon
+  names_in_text:
+  - 饰艺术改革专家马里乌斯·瓦尚
+  - Marius Vachon
+  type_hint: person
+  hint_by:
+  - 中文名+括号英文名+生卒年1850—1928
+  segments:
+  - c33.s06.p03
+  lines:
+  - 161
+  sample_sentence: 正如罗杰·本杰明（Roger Benjamin）和哈米德·伊尔布（Hamid Irbouh）所表明的，在阿尔及利亚和摩洛哥，早期手工业政策在殖民统治的整体政策中
+  mentions: 1
+  status: candidate
+  figures: []
+- name: 饶纳尔
+  name_en: Jonnart
+  names_in_text:
+  - 饶纳尔
+  - Jonnart
+  type_hint: term
+  hint_by:
+  - 中文名+括号英文名
+  segments:
+  - c33.s07.p09
+  lines:
+  - 226
+  sample_sentence: 1929年，“本土应用艺术政府办公室”成为艺术与手工艺学校，其目的是在推广活动的同时增加对应用艺术教学的参与。
+  mentions: 1
+  status: candidate
+  figures: []
+- name: 马什
+  name_en: Melinda Mash
+  names_in_text:
+  - 马什
+  - Melinda Mash
+  type_hint: person
+  hint_by:
+  - 中文名+括号英文名
+  segments:
+  - c33.s15.p07
+  lines:
+  - 483
+  sample_sentence: 关于非洲图像研究的文章并不多。
+  mentions: 1
+  status: candidate
+  figures: []
+- name: 马州
+  name_en: ''
+  names_in_text:
+  - 马州
+  type_hint: place
+  hint_by:
+  - 地名后缀「州」
+  segments:
+  - c33.s05.p13
+  lines:
+  - 147
+  sample_sentence: 马库斯·加维（Marcus Garvey）创办了航运企业——黑人之星航线，在美国和非洲两地之间运送人和货物。
+  mentions: 1
+  status: candidate
+  figures: []
+- name: 马格里布
+  name_en: Maghreb
+  names_in_text:
+  - 马格里布
+  - Maghreb
+  type_hint: term
+  hint_by:
+  - 中文名+括号英文名
+  segments:
+  - c33.s01.p14
+  lines:
+  - 34
+  sample_sentence: 殖民主义导致了较大规模的城市化。
+  mentions: 1
+  status: candidate
+  figures: []
+- name: 麦克林托克
+  name_en: Anne McClintock
+  names_in_text:
+  - 麦克林托克
+  - Anne McClintock
+  type_hint: person
+  hint_by:
+  - 中文名+括号英文名
+  segments:
+  - c33.s15.p07
+  lines:
+  - 483
+  sample_sentence: 关于非洲图像研究的文章并不多。
+  mentions: 1
+  status: candidate
+  figures: []
+- name: 黎波里
+  name_en: Tripoli
+  names_in_text:
+  - 黎波里
+  - Tripoli
+  type_hint: term
+  hint_by:
+  - 中文名+括号英文名
+  segments:
+  - c33.s07.p03
+  lines:
+  - 208
+  sample_sentence: 殖民者与被殖民者的显著差异，在一年一度（1927—1939）的黎波里（Tripoli）贸易展览会（Tripoli Trade Fair）设计中体现得十分明显。
+  mentions: 1
+  status: candidate
+  figures: []
+- name: 黎波里苏克穆西尔
+  name_en: Suq al-Mushir
+  names_in_text:
+  - 黎波里苏克穆西尔
+  - Suq al-Mushir
+  type_hint: term
+  hint_by:
+  - 中文名+括号英文名
+  segments:
+  - c33.s07.p11
+  lines:
+  - 230
+  sample_sentence: Arts and Crafts），其中这有一个独立的妇女专区，年轻女孩在那里接受各种装饰艺术的培训。
+  mentions: 1
+  status: candidate
+  figures: []
+- name: 黑人领袖布克·华盛顿
+  name_en: Booker T. Washington
+  names_in_text:
+  - 黑人领袖布克·华盛顿
+  - Booker T. Washington
+  type_hint: person
+  hint_by:
+  - 中文名+括号英文名
+  segments:
+  - c33.s10.p05
+  lines:
+  - 351
+  sample_sentence: 1903年，约翰·朗格里巴拉勒·杜博（John Langalibalele Dube）与人联合创办了第一家祖鲁人的报纸《本命太阳》（Illanga Lase N
+  mentions: 1
+  status: candidate
+  figures: []

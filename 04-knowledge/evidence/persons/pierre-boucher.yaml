@@ -1,0 +1,32 @@
+# 证据表 · pierre-boucher
+# 生成：scripts/build_evidence.py（evidence_id / source_id / source_span / original_quote 不要手改）
+# 手填：field =「<字段组>/<项目>」，claim_scope = 五级之一
+# 空 field 或空 claim_scope 视为未登记，check_evidence.py 报 E。
+schema_version: 1
+kind: evidence-table
+ku_id: persons/pierre-boucher.md
+ku_type: person
+doc_id: ch22-france
+independence_group: book_ch22-france
+evidence:
+- evidence_id: evd-pierre-boucher-001
+  field: 创作过程/搭档
+  source_id: ch22-france
+  source_span: L286
+  original_quote: 雷内·朱伯（René Zuber, 1902—1979）最初着迷于德国摄影家阿尔伯特·伦格-帕契拍摄的连续排列、轮廓清晰的照片，但在20世纪30年代，他与皮埃尔·布歇（Pierre Boucher, 1908—2000）成为搭档，开始制作更多报道。
+  claim_scope: basic_fact
+  accessed_date: null
+- evidence_id: evd-pierre-boucher-002
+  field: 创作过程/影响
+  source_id: ch22-france
+  source_span: L286
+  original_quote: 布歇对亚历山大·罗德钦科的构成主义摄影作品和包豪斯导师拉兹洛·莫霍利-纳吉的“新视角”特别有兴趣。
+  claim_scope: basic_fact
+  accessed_date: null
+- evidence_id: evd-pierre-boucher-003
+  field: 创作过程/技术
+  source_id: ch22-france
+  source_span: L288
+  original_quote: 布歇在摄影技术上投入了大量精力，对一些实验性的技术抱有浓厚的兴趣，如摄影蒙太奇、曝光过度，以及将一个图像叠加到另一个图像上。
+  claim_scope: basic_fact
+  accessed_date: null

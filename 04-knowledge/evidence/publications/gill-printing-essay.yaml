@@ -1,0 +1,46 @@
+# 证据表 · gill-printing-essay
+# 生成：scripts/build_evidence.py（evidence_id / source_id / source_span / original_quote 不要手改）
+# 手填：field =「<字段组>/<项目>」，claim_scope = 五级之一
+# 空 field 或空 claim_scope 视为未登记，check_evidence.py 报 E。
+schema_version: 1
+kind: evidence-table
+ku_id: publications/gill-printing-essay.md
+ku_type: publication
+doc_id: ch23-britain
+independence_group: book_ch23-britain
+evidence:
+- evidence_id: evd-gill-printing-essay-001
+  field: 基本信息/出版
+  source_id: ch23-britain
+  source_span: L362
+  original_quote: 在1946年的小册子《印刷术随笔》中，吉尔阐述了自己的印刷设计哲学，有两个方面，分别是“工业印刷”与“人工印刷”。
+  claim_scope: basic_fact
+  accessed_date: null
+- evidence_id: evd-gill-printing-essay-002
+  field: 创作过程/工业印刷
+  source_id: ch23-britain
+  source_span: L362
+  original_quote: 对于吉尔来说，前者是绝对朴素明细的，而且因为其高效而显得很好看。
+  claim_scope: basic_fact
+  accessed_date: null
+- evidence_id: evd-gill-printing-essay-003
+  field: 创作过程/人工印刷
+  source_id: ch23-britain
+  source_span: L362
+  original_quote: 根据吉尔的描述，“人工印刷”永远也达不到机器制作的完美，与机械印刷相比终究看起来都是粗糙的。
+  claim_scope: basic_fact
+  accessed_date: null
+- evidence_id: evd-gill-printing-essay-004
+  field: 评价与研究/局限
+  source_id: ch23-britain
+  source_span: L362
+  original_quote: 吉尔的争论并没有意识到技术工人的技能的重要性，因为技术工人还要在使用机器的时候将他的设计进行调整以适应机器的制作。
+  claim_scope: basic_fact
+  accessed_date: null
+- evidence_id: evd-gill-printing-essay-005
+  field: 评价与研究/定位
+  source_id: ch23-britain
+  source_span: L362
+  original_quote: 不过，他还是因为对工匠的罗曼蒂克式的言论将自身与莫里森区别开来，莫里森也崇拜精致的印刷但并不否定精致印刷与机器之间的协作。
+  claim_scope: basic_fact
+  accessed_date: null

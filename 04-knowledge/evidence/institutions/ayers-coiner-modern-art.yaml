@@ -1,0 +1,32 @@
+# 证据表 · ayers-coiner-modern-art
+# 生成：scripts/build_evidence.py（evidence_id / source_id / source_span / original_quote 不要手改）
+# 手填：field =「<字段组>/<项目>」，claim_scope = 五级之一
+# 空 field 或空 claim_scope 视为未登记，check_evidence.py 报 E。
+schema_version: 1
+kind: evidence-table
+ku_id: institutions/ayers-coiner-modern-art.md
+ku_type: institution
+doc_id: ch28-united-states
+independence_group: book_ch28-united-states
+evidence:
+- evidence_id: evd-ayers-coiner-modern-art-001
+  field: 创作过程/先驱
+  source_id: ch28-united-states
+  source_span: L831
+  original_quote: 也许其中最成功的是艾耶父子广告公司，它是美国历史最悠久的广告公司，也是第一家聘请美术总监的广告公司。
+  claim_scope: basic_fact
+  accessed_date: null
+- evidence_id: evd-ayers-coiner-modern-art-002
+  field: 创作过程/科恩
+  source_id: ch28-united-states
+  source_span: L831
+  original_quote: 许多年中，艾耶父子广告公司美术部最著名的人物是查尔斯·T.科恩（Charles T. Coiner, 1898—1989），他的广告人生涯超过40年。
+  claim_scope: basic_fact
+  accessed_date: null
+- evidence_id: evd-ayers-coiner-modern-art-003
+  field: 创作过程/科恩
+  source_id: ch28-united-states
+  source_span: L831
+  original_quote: 1924年科恩作为一名版式设计师加入艾耶父子广告公司，1929年升为美术总监，1936年成为副总裁。
+  claim_scope: basic_fact
+  accessed_date: null

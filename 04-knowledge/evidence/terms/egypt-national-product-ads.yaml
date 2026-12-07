@@ -1,0 +1,39 @@
+# 证据表 · egypt-national-product-ads
+# 生成：scripts/build_evidence.py（evidence_id / source_id / source_span / original_quote 不要手改）
+# 手填：field =「<字段组>/<项目>」，claim_scope = 五级之一
+# 空 field 或空 claim_scope 视为未登记，check_evidence.py 报 E。
+schema_version: 1
+kind: evidence-table
+ku_id: terms/egypt-national-product-ads.md
+ku_type: term
+doc_id: ch32-middle-east
+independence_group: book_ch32-middle-east
+evidence:
+- evidence_id: evd-egypt-national-product-ads-001
+  field: 创作过程/现代
+  source_id: ch32-middle-east
+  source_span: L293
+  original_quote: 与许多国家一样，埃及的广告文本和插图经常将所宣传的商品与现代生活方式联系起来，这里通常指的是西方的生活方式。
+  claim_scope: basic_fact
+  accessed_date: null
+- evidence_id: evd-egypt-national-product-ads-002
+  field: 创作过程/本地
+  source_id: ch32-middle-east
+  source_span: L293
+  original_quote: 虽然，关于本地产品的广告少得多，但其有着不同的宣传方式。
+  claim_scope: basic_fact
+  accessed_date: null
+- evidence_id: evd-egypt-national-product-ads-003
+  field: 创作过程/国货
+  source_id: ch32-middle-east
+  source_span: L293
+  original_quote: 埃及人被鼓励购买国货，将此视为一种爱国行 为；同时，广告商也试图将产品的产地与消费者的民族认同感联系起来。
+  claim_scope: basic_fact
+  accessed_date: null
+- evidence_id: evd-egypt-national-product-ads-004
+  field: 创作过程/香烟
+  source_id: ch32-middle-east
+  source_span: L293
+  original_quote: 这在一则埃及香烟广告中表现得一览无余，该广告描绘了一位举着香烟的男士，如同举着步枪一样，随时准备战斗。
+  claim_scope: basic_fact
+  accessed_date: null

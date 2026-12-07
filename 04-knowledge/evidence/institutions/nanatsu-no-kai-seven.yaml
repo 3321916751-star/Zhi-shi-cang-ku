@@ -1,0 +1,39 @@
+# 证据表 · nanatsu-no-kai-seven
+# 生成：scripts/build_evidence.py（evidence_id / source_id / source_span / original_quote 不要手改）
+# 手填：field =「<字段组>/<项目>」，claim_scope = 五级之一
+# 空 field 或空 claim_scope 视为未登记，check_evidence.py 报 E。
+schema_version: 1
+kind: evidence-table
+ku_id: institutions/nanatsu-no-kai-seven.md
+ku_type: institution
+doc_id: ch36-asia-japan
+independence_group: book_ch36-asia-japan
+evidence:
+- evidence_id: evd-nanatsu-no-kai-seven-001
+  field: 创作过程/成立
+  source_id: ch36-asia-japan
+  source_span: L298
+  original_quote: 1926年，杉浦成立了设计师协会并命名为“七人帮”。
+  claim_scope: basic_fact
+  accessed_date: null
+- evidence_id: evd-nanatsu-no-kai-seven-002
+  field: 创作过程/目的
+  source_id: ch36-asia-japan
+  source_span: L298
+  original_quote: 他成立这个协会的主要目的是研究和记录美术设计的所闻所见，而非提高成员们的专业能力。
+  claim_scope: basic_fact
+  accessed_date: null
+- evidence_id: evd-nanatsu-no-kai-seven-003
+  field: 创作过程/杂志
+  source_id: ch36-asia-japan
+  source_span: L298
+  original_quote: 1927年至1930年期间，七人帮发行杂志《海报》，主要展示日本和国外设计师的作品，而杉浦为该杂志设计了很多封面图片。
+  claim_scope: basic_fact
+  accessed_date: null
+- evidence_id: evd-nanatsu-no-kai-seven-004
+  field: 创作过程/展览
+  source_id: ch36-asia-japan
+  source_span: L298
+  original_quote: 除此之外，这个协会每年举行一次日本和国外海报展。
+  claim_scope: basic_fact
+  accessed_date: null

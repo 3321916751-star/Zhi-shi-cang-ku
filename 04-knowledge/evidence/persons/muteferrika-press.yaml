@@ -1,0 +1,46 @@
+# 证据表 · muteferrika-press
+# 生成：scripts/build_evidence.py（evidence_id / source_id / source_span / original_quote 不要手改）
+# 手填：field =「<字段组>/<项目>」，claim_scope = 五级之一
+# 空 field 或空 claim_scope 视为未登记，check_evidence.py 报 E。
+schema_version: 1
+kind: evidence-table
+ku_id: persons/muteferrika-press.md
+ku_type: person
+doc_id: ch06-renaissance-ottoman
+independence_group: book_ch06-renaissance-ottoman
+evidence:
+- evidence_id: evd-muteferrika-press-001
+  field: 基本信息/年代
+  source_id: ch06-renaissance-ottoman
+  source_span: L724
+  original_quote: 在伊斯兰政府的资助下，第一份印刷品于1729年由易卜拉欣·穆特菲卡（Ibrahim Muteferrika, 1674—1745年）设立于伊斯坦布尔的出版社出版。
+  claim_scope: basic_fact
+  accessed_date: null
+- evidence_id: evd-muteferrika-press-002
+  field: 创作过程/背景
+  source_id: ch06-renaissance-ottoman
+  source_span: L724
+  original_quote: 穆特菲卡出生于特兰西瓦尼亚（Transylvania），他原先是匈牙利一神论教徒，后来皈依了伊斯兰教。
+  claim_scope: basic_fact
+  accessed_date: null
+- evidence_id: evd-muteferrika-press-003
+  field: 评价与研究/反对
+  source_id: ch06-renaissance-ottoman
+  source_span: L724
+  original_quote: 宗教领袖为印刷行业可能会排挤大量以抄写《古兰经》为生的抄写员而担忧，因此反对其设立出版社的提议。
+  claim_scope: source_claim
+  accessed_date: null
+- evidence_id: evd-muteferrika-press-004
+  field: 评价与研究/《印刷的效用》
+  source_id: ch06-renaissance-ottoman
+  source_span: L726
+  original_quote: 在穆特菲卡呈给苏丹的请愿书中，一篇标题为《印刷的效用》（The Utility of Printing）的论文强调了保存政府文档的必要性，以及艺术和科学类的知识需要通过图书来保存，以防战争对其的破坏。
+  claim_scope: source_claim
+  accessed_date: null
+- evidence_id: evd-muteferrika-press-005
+  field: 创作过程/字体
+  source_id: ch06-renaissance-ottoman
+  source_span: L730
+  original_quote: 奥斯曼的文件显示，穆特菲卡花费了很长时 间学习印刷技术，之后设计制作了自己的阿拉伯文字字体。
+  claim_scope: basic_fact
+  accessed_date: null

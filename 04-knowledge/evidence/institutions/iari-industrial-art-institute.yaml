@@ -1,0 +1,53 @@
+# 证据表 · iari-industrial-art-institute
+# 生成：scripts/build_evidence.py（evidence_id / source_id / source_span / original_quote 不要手改）
+# 手填：field =「<字段组>/<项目>」，claim_scope = 五级之一
+# 空 field 或空 claim_scope 视为未登记，check_evidence.py 报 E。
+schema_version: 1
+kind: evidence-table
+ku_id: institutions/iari-industrial-art-institute.md
+ku_type: institution
+doc_id: ch36-asia-japan
+independence_group: book_ch36-asia-japan
+evidence:
+- evidence_id: evd-iari-industrial-art-institute-001
+  field: 创作过程/成立
+  source_id: ch36-asia-japan
+  source_span: L49
+  original_quote: 1928年3月，在吉野信次的大力支持下，商工部成立了工业艺术研究所（IARI），以提高出口产品质量，调整日本收支平衡。
+  claim_scope: basic_fact
+  accessed_date: null
+- evidence_id: evd-iari-industrial-art-institute-002
+  field: 创作过程/逆向工程
+  source_id: ch36-asia-japan
+  source_span: L49
+  original_quote: 日本公司由此转向生产比西方产品更廉价简单的产品，并通过逆向工程或将原型拆解重组学习设计产品。
+  claim_scope: basic_fact
+  accessed_date: null
+- evidence_id: evd-iari-industrial-art-institute-003
+  field: 创作过程/选址
+  source_id: ch36-asia-japan
+  source_span: L51
+  original_quote: 当时的日本并不主张发展如日用电器和汽车等工业产品制造基地，而战后，这些产品却成为了日本的主要出口产品。
+  claim_scope: basic_fact
+  accessed_date: null
+- evidence_id: evd-iari-industrial-art-institute-004
+  field: 创作过程/工业艺术
+  source_id: ch36-asia-japan
+  source_span: L51
+  original_quote: 机构部长国井喜太郎（Kunni Kitaro，1883—1967）认为机构的研究将会孕育新的技术，他将之称为工业艺术而非美术工艺。
+  claim_scope: basic_fact
+  accessed_date: null
+- evidence_id: evd-iari-industrial-art-institute-005
+  field: 创作过程/材料
+  source_id: ch36-asia-japan
+  source_span: L51
+  original_quote: 工业艺术研究所主要致力于木材、金属、竹子、陶瓷和纺织等材料的家用生产。
+  claim_scope: basic_fact
+  accessed_date: null
+- evidence_id: evd-iari-industrial-art-institute-006
+  field: 创作过程/传播
+  source_id: ch36-asia-japan
+  source_span: L51
+  original_quote: 通过赞助艺术展览，组织工匠训练工坊和外派工程师和设计师到全国各地提出工艺生产意见，工业艺术研究所将其成果传播到国内的各个学校、公司、商会和专业组织。
+  claim_scope: basic_fact
+  accessed_date: null

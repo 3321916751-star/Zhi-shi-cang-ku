@@ -1,0 +1,32 @@
+# 证据表 · hem-wetchakon-book-illustrator
+# 生成：scripts/build_evidence.py（evidence_id / source_id / source_span / original_quote 不要手改）
+# 手填：field =「<字段组>/<项目>」，claim_scope = 五级之一
+# 空 field 或空 claim_scope 视为未登记，check_evidence.py 报 E。
+schema_version: 1
+kind: evidence-table
+ku_id: persons/hem-wetchakon-book-illustrator.md
+ku_type: person
+doc_id: ch35-asia-china-siam
+independence_group: book_ch35-asia-china-siam
+evidence:
+- evidence_id: evd-hem-wetchakon-book-illustrator-001
+  field: 创作过程/翻译
+  source_id: ch35-asia-china-siam
+  source_span: L364
+  original_quote: 作为最早引起暹罗人兴趣的一种西方文化类别，大量如亨利·莱特·哈葛德（H. Rider Haggard）和阿瑟·柯南·道尔（Arthur Conan Doyle）等作家撰写的西方流行小说都在20世纪初被翻译成了缅甸文。
+  claim_scope: basic_fact
+  accessed_date: null
+- evidence_id: evd-hem-wetchakon-book-illustrator-002
+  field: 创作过程/封面
+  source_id: ch35-asia-china-siam
+  source_span: L364
+  original_quote: 这些画家中最为重要的当属绘制了数千幅书刊插画的亨·维察孔（Hem Wetchakon, 1903—1969），1924年左右，他为国防部绘制了一些教科书，在20世纪20年代晚期，他成为了一位多产的小说封面插画家。
+  claim_scope: basic_fact
+  accessed_date: null
+- evidence_id: evd-hem-wetchakon-book-illustrator-003
+  field: 创作过程/立宪
+  source_id: ch35-asia-china-siam
+  source_span: L364
+  original_quote: 在1932年建立君主立宪制后，阅读兴趣得到了广泛的传 播，各种精装本非小说书籍和更为严肃的小说书被出版，虽然其中仍有一些封面保持了通俗小说中常用的情色图像，但另一些则以较为严肃的状态尝试展现内容图示。
+  claim_scope: basic_fact
+  accessed_date: null

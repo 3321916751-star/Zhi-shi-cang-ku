@@ -1,0 +1,39 @@
+# 证据表 · electrotype-advertising-layout
+# 生成：scripts/build_evidence.py（evidence_id / source_id / source_span / original_quote 不要手改）
+# 手填：field =「<字段组>/<项目>」，claim_scope = 五级之一
+# 空 field 或空 claim_scope 视为未登记，check_evidence.py 报 E。
+schema_version: 1
+kind: evidence-table
+ku_id: procedures/electrotype-advertising-layout.md
+ku_type: procedure
+doc_id: ch31-commonwealth
+independence_group: book_ch31-commonwealth
+evidence:
+- evidence_id: evd-electrotype-advertising-layout-001
+  field: 创作过程/早期
+  source_id: ch31-commonwealth
+  source_span: L183
+  original_quote: 最初，广告排版是由没有设计经验的报刊排字人员编排的，这导致许多广告运用了过多的文字和字体，这使版面显得十分难看。
+  claim_scope: basic_fact
+  accessed_date: null
+- evidence_id: evd-electrotype-advertising-layout-002
+  field: 创作过程/电铸版
+  source_id: ch31-commonwealth
+  source_span: L183
+  original_quote: 因此，广告公司开始坚持单独编排广告，并将其以电铸版（electrotype）印刷形式（容纳了整个广告的金属板）发表。
+  claim_scope: basic_fact
+  accessed_date: null
+- evidence_id: evd-electrotype-advertising-layout-003
+  field: 创作过程/复制
+  source_id: ch31-commonwealth
+  source_span: L183
+  original_quote: 这使广告在全国各地的推广得以使用相同的广告，而不再是由当地排字人员编排的各不相同的版面。
+  claim_scope: basic_fact
+  accessed_date: null
+- evidence_id: evd-electrotype-advertising-layout-004
+  field: 创作过程/铅版
+  source_id: ch31-commonwealth
+  source_span: L183
+  original_quote: 在电铸版印刷后是铅版（stereotype），它是一种用纸浆模具（papier mâché mold）浇铸的印版。
+  claim_scope: basic_fact
+  accessed_date: null

@@ -1,0 +1,46 @@
+# 证据表 · morris-marshall-faulkner
+# 生成：scripts/build_evidence.py（evidence_id / source_id / source_span / original_quote 不要手改）
+# 手填：field =「<字段组>/<项目>」，claim_scope = 五级之一
+# 空 field 或空 claim_scope 视为未登记，check_evidence.py 报 E。
+schema_version: 1
+kind: evidence-table
+ku_id: institutions/morris-marshall-faulkner.md
+ku_type: institution
+doc_id: ch10-arts-crafts
+independence_group: book_ch10-arts-crafts
+evidence:
+- evidence_id: evd-morris-marshall-faulkner-001
+  field: 基本信息/成立
+  source_id: ch10-arts-crafts
+  source_span: L45
+  original_quote: 这次经历促使两年后“莫里斯－马歇尔－福克纳公司”（Morris, Marshall, Faulkner and Co.）的成立，这家公司一般也被称作“商行”。
+  claim_scope: basic_fact
+  accessed_date: null
+- evidence_id: evd-morris-marshall-faulkner-002
+  field: 创作过程/成员
+  source_id: ch10-arts-crafts
+  source_span: L47
+  original_quote: 当莫里斯开办自己公司的时候，罗塞蒂和福特·马多克斯·布朗不是着手自己的公司， 而是加入莫里斯那里。
+  claim_scope: basic_fact
+  accessed_date: null
+- evidence_id: evd-morris-marshall-faulkner-003
+  field: 创作过程/业务
+  source_id: ch10-arts-crafts
+  source_span: L57
+  original_quote: 商行头几年的许多业务是私人委托的彩绘玻璃、家具和室内设计。
+  claim_scope: basic_fact
+  accessed_date: null
+- evidence_id: evd-morris-marshall-faulkner-004
+  field: 创作过程/委托
+  source_id: ch10-arts-crafts
+  source_span: L63
+  original_quote: 1867年，商会获得了它最重要委托中的一项：为南肯辛顿博物馆“绿色餐厅”（Green Dining Room）进行装饰。
+  claim_scope: basic_fact
+  accessed_date: null
+- evidence_id: evd-morris-marshall-faulkner-005
+  field: 创作过程/更名
+  source_id: ch10-arts-crafts
+  source_span: L86
+  original_quote: 1875年，莫里斯成为商会的唯一所有人，于是商会被更名为“莫里斯公司”（Morris &
+  claim_scope: basic_fact
+  accessed_date: null

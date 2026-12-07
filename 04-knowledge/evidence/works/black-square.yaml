@@ -1,0 +1,25 @@
+# 证据表 · black-square
+# 生成：scripts/build_evidence.py（evidence_id / source_id / source_span / original_quote 不要手改）
+# 手填：field =「<字段组>/<项目>」，claim_scope = 五级之一
+# 空 field 或空 claim_scope 视为未登记，check_evidence.py 报 E。
+schema_version: 1
+kind: evidence-table
+ku_id: works/black-square.md
+ku_type: work
+doc_id: ch20-soviet-union
+independence_group: book_ch20-soviet-union
+evidence:
+- evidence_id: evd-black-square-001
+  field: 基本信息/作者
+  source_id: ch20-soviet-union
+  source_span: L107
+  original_quote: 典型的至上主义画作就是他1913年创作的《黑方块》（Black Square），一个以白色为底色的直线构成的图形。
+  claim_scope: basic_fact
+  accessed_date: null
+- evidence_id: evd-black-square-002
+  field: 评价与研究/含义
+  source_id: ch20-soviet-union
+  source_span: L107
+  original_quote: 对于马列维奇来说，黑方块代表“零度作画”，它是一种纯粹的感觉呈现，而不是自然或是社会的视觉化。
+  claim_scope: basic_fact
+  accessed_date: null

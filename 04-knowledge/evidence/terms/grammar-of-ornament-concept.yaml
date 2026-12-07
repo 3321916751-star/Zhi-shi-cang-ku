@@ -1,0 +1,32 @@
+# 证据表 · grammar-of-ornament-concept
+# 生成：scripts/build_evidence.py（evidence_id / source_id / source_span / original_quote 不要手改）
+# 手填：field =「<字段组>/<项目>」，claim_scope = 五级之一
+# 空 field 或空 claim_scope 视为未登记，check_evidence.py 报 E。
+schema_version: 1
+kind: evidence-table
+ku_id: terms/grammar-of-ornament-concept.md
+ku_type: term
+doc_id: ch09-exhibitions-britain
+independence_group: book_ch09-exhibitions-britain
+evidence:
+- evidence_id: evd-grammar-of-ornament-concept-001
+  field: 创作过程/来源
+  source_id: ch09-exhibitions-britain
+  source_span: L19
+  original_quote: 关于如何将“装饰品艺术”（ornamental art）这一学院派对于设计的命名与传统的室内艺术区分开来这一话题，他们进行过长时间的讨论。
+  claim_scope: source_claim
+  accessed_date: null
+- evidence_id: evd-grammar-of-ornament-concept-002
+  field: 基本信息/性质
+  source_id: ch09-exhibitions-britain
+  source_span: L19
+  original_quote: 这场辩论中产生了“装饰规则”（grammar of ornament）的概念，它指的是一系列可用于产品设计的装饰性元素的合集。
+  claim_scope: basic_fact
+  accessed_date: null
+- evidence_id: evd-grammar-of-ornament-concept-003
+  field: 评价与研究/称谓
+  source_id: ch09-exhibitions-britain
+  source_span: L19
+  original_quote: 如果设计师在这个概念下进行产品和艺术创造，那么就会被称作装饰设计师。
+  claim_scope: source_claim
+  accessed_date: null

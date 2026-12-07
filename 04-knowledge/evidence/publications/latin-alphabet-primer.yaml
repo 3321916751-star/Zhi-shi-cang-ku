@@ -1,0 +1,25 @@
+# 证据表 · latin-alphabet-primer
+# 生成：scripts/build_evidence.py（evidence_id / source_id / source_span / original_quote 不要手改）
+# 手填：field =「<字段组>/<项目>」，claim_scope = 五级之一
+# 空 field 或空 claim_scope 视为未登记，check_evidence.py 报 E。
+schema_version: 1
+kind: evidence-table
+ku_id: publications/latin-alphabet-primer.md
+ku_type: publication
+doc_id: ch32-middle-east
+independence_group: book_ch32-middle-east
+evidence:
+- evidence_id: evd-latin-alphabet-primer-001
+  field: 创作过程/教科书
+  source_id: ch32-middle-east
+  source_span: L137
+  original_quote: 由于阿拉伯字母被拉丁字母代替，教科书的编写和设计得到了重视，必须使用插图，并用拉丁字母印刷。
+  claim_scope: basic_fact
+  accessed_date: null
+- evidence_id: evd-latin-alphabet-primer-002
+  field: 创作过程/插图
+  source_id: ch32-middle-east
+  source_span: L137
+  original_quote: 1934年，政府委托伊哈珀·胡鲁斯·戈里（Ihap Hulusi Gorey）为进行字母教学的全国统一的教科书绘制插图。
+  claim_scope: basic_fact
+  accessed_date: null

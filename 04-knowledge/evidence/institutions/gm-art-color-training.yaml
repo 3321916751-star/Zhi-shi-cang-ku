@@ -1,0 +1,46 @@
+# 证据表 · gm-art-color-training
+# 生成：scripts/build_evidence.py（evidence_id / source_id / source_span / original_quote 不要手改）
+# 手填：field =「<字段组>/<项目>」，claim_scope = 五级之一
+# 空 field 或空 claim_scope 视为未登记，check_evidence.py 报 E。
+schema_version: 1
+kind: evidence-table
+ku_id: institutions/gm-art-color-training.md
+ku_type: institution
+doc_id: ch28-united-states
+independence_group: book_ch28-united-states
+evidence:
+- evidence_id: evd-gm-art-color-training-001
+  field: 基本信息/性质
+  source_id: ch28-united-states
+  source_span: L508
+  original_quote: 厄尔建立了一支包括设计工程师、油泥模型师、车身布局师以及其他人员组成的团队。
+  claim_scope: basic_fact
+  accessed_date: null
+- evidence_id: evd-gm-art-color-training-002
+  field: 创作过程/团队
+  source_id: ch28-united-states
+  source_span: L508
+  original_quote: 他也寻找一些商业和广告艺术家、室内装饰家、建筑师、游艇设计师，甚至珠宝设计师，将他们培养成汽车造型设计师。
+  claim_scope: basic_fact
+  accessed_date: null
+- evidence_id: evd-gm-art-color-training-003
+  field: 创作过程/试用
+  source_id: ch28-united-states
+  source_span: L508
+  original_quote: 在试用阶段，这些人被要求设计一些细节，例如格栅、车灯或挡泥板的造型，许多人并不能胜任长期工作，但确实有些人可以胜任。
+  claim_scope: basic_fact
+  accessed_date: null
+- evidence_id: evd-gm-art-color-training-004
+  field: 创作过程/输出
+  source_id: ch28-united-states
+  source_span: L508
+  original_quote: 事实上，“艺术和色彩部”成为了设计师的培训基地，他们带着从亨利·厄尔那里学到的技术，散布整个汽车工业界。
+  claim_scope: basic_fact
+  accessed_date: null
+- evidence_id: evd-gm-art-color-training-005
+  field: 创作过程/输出
+  source_id: ch28-united-states
+  source_span: L508
+  original_quote: 在经历过这个部门的设计师中，有约翰·加尔达、E.T.格里高利以及戈登·布厄瑞格（Gordon Buehrig, 1904—1990），他的职业生涯非常成功，首先担任度森堡和奥本的设计师，二战后成为福特汽车的设计师。
+  claim_scope: basic_fact
+  accessed_date: null

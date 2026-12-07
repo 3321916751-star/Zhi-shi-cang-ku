@@ -1,0 +1,46 @@
+# 证据表 · diwani-calligraphy
+# 生成：scripts/build_evidence.py（evidence_id / source_id / source_span / original_quote 不要手改）
+# 手填：field =「<字段组>/<项目>」，claim_scope = 五级之一
+# 空 field 或空 claim_scope 视为未登记，check_evidence.py 报 E。
+schema_version: 1
+kind: evidence-table
+ku_id: terms/diwani-calligraphy.md
+ku_type: term
+doc_id: ch06-renaissance-ottoman
+independence_group: book_ch06-renaissance-ottoman
+evidence:
+- evidence_id: evd-diwani-calligraphy-001
+  field: 基本信息/性质
+  source_id: ch06-renaissance-ottoman
+  source_span: L701
+  original_quote: 在奥斯曼帝国，书法是一种地位的象征。
+  claim_scope: source_claim
+  accessed_date: null
+- evidence_id: evd-diwani-calligraphy-002
+  field: 创作过程/迪瓦尼
+  source_id: ch06-renaissance-ottoman
+  source_span: L701
+  original_quote: 这是15世纪晚期到17世纪早期发展起来的一种草体字，由胡萨姆·卢米（Husam Rumi，生卒年不详）发明，并在苏莱曼大帝统治时期流行开来。
+  claim_scope: basic_fact
+  accessed_date: null
+- evidence_id: evd-diwani-calligraphy-003
+  field: 创作过程/图格拉
+  source_id: ch06-renaissance-ottoman
+  source_span: L703
+  original_quote: 另外，官员使用的书法是社会传播的重要形式，图格拉（Tughra）等同于玉玺图章或皇家印章。
+  claim_scope: basic_fact
+  accessed_date: null
+- evidence_id: evd-diwani-calligraphy-004
+  field: 创作过程/抄写员
+  source_id: ch06-renaissance-ottoman
+  source_span: L703
+  original_quote: 仅为皇家服务的皇室抄写员被称为“tughrakesh”，他们为每个公文文件设计一种新的图格拉。
+  claim_scope: basic_fact
+  accessed_date: null
+- evidence_id: evd-diwani-calligraphy-005
+  field: 评价与研究/功能
+  source_id: ch06-renaissance-ottoman
+  source_span: L703
+  original_quote: 它标志着苏丹或其他受封徽章官员的权威。
+  claim_scope: source_claim
+  accessed_date: null

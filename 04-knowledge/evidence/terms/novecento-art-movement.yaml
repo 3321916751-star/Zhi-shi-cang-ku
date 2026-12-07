@@ -1,0 +1,39 @@
+# 证据表 · novecento-art-movement
+# 生成：scripts/build_evidence.py（evidence_id / source_id / source_span / original_quote 不要手改）
+# 手填：field =「<字段组>/<项目>」，claim_scope = 五级之一
+# 空 field 或空 claim_scope 视为未登记，check_evidence.py 报 E。
+schema_version: 1
+kind: evidence-table
+ku_id: terms/novecento-art-movement.md
+ku_type: term
+doc_id: ch27-italy-germany-ussr-portugal
+independence_group: book_ch27-italy-germany-ussr-portugal
+evidence:
+- evidence_id: evd-novecento-art-movement-001
+  field: 基本信息/性质
+  source_id: ch27-italy-germany-ussr-portugal
+  source_span: L137
+  original_quote: 这些都体现在“伦巴第地区装饰艺术博览会”上，它是一战后意大利首次装饰艺术的集中展示。
+  claim_scope: basic_fact
+  accessed_date: null
+- evidence_id: evd-novecento-art-movement-002
+  field: 创作过程/背景
+  source_id: ch27-italy-germany-ussr-portugal
+  source_span: L145
+  original_quote: 1927年的三年展上，最引人注目的意大利参展商都是一些应用艺术家，一马当先的是建筑师吉奥·庞帝（Gio Ponti, 1891—1979），他曾经与“20世纪艺术运动”联系在一起。
+  claim_scope: basic_fact
+  accessed_date: null
+- evidence_id: evd-novecento-art-movement-003
+  field: 创作过程/发起
+  source_id: ch27-italy-germany-ussr-portugal
+  source_span: L145
+  original_quote: 虽然，许多建筑师和应用艺术家支持这个团体的价值，但1922年它作为一场画家、雕塑家和作家的运动，从开始就受到墨索里尼的情妇艺术批评家玛格丽塔·萨尔法季（Margharita Sarfatti, 1880—1961）的推动。
+  claim_scope: basic_fact
+  accessed_date: null
+- evidence_id: evd-novecento-art-movement-004
+  field: 创作过程/主张
+  source_id: ch27-italy-germany-ussr-portugal
+  source_span: L145
+  original_quote: “20世纪艺术运动”的艺术家们寻求一种现代风格，能保留强烈的意大利传统元素，尤其是新古典主义元素。
+  claim_scope: basic_fact
+  accessed_date: null

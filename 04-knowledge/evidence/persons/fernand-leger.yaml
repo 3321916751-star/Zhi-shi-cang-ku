@@ -1,0 +1,39 @@
+# 证据表 · fernand-leger
+# 生成：scripts/build_evidence.py（evidence_id / source_id / source_span / original_quote 不要手改）
+# 手填：field =「<字段组>/<项目>」，claim_scope = 五级之一
+# 空 field 或空 claim_scope 视为未登记，check_evidence.py 报 E。
+schema_version: 1
+kind: evidence-table
+ku_id: persons/fernand-leger.md
+ku_type: person
+doc_id: ch18-avant-garde
+independence_group: book_ch18-avant-garde
+evidence:
+- evidence_id: evd-fernand-leger-001
+  field: 基本信息/身份
+  source_id: ch18-avant-garde
+  source_span: L78
+  original_quote: 在这个阶段，其他的艺术家，像胡安·格里斯（Juan Gris, 1887—1927年）、阿尔伯特·格瑞兹（Albert Gleizes, 1881—1953年）、吉恩·梅青格尔（Jean Metzinger, 1883—1956年）、费尔南德·莱热（Fernand Léger, 1881—1955年）和罗伯特·德劳内（Robert Delaunay, 1885—1941年），他们开始研究布拉克和毕加索创始的立体主义，并把立体主义向不同的方向发展。
+  claim_scope: basic_fact
+  accessed_date: null
+- evidence_id: evd-fernand-leger-002
+  field: 创作过程/风格
+  source_id: ch18-avant-garde
+  source_span: L78
+  original_quote: 格里斯把物体片段嵌入到整齐分布的线性构图中，但莱热更喜欢描绘当代生活，所以他融合了现实主义的技艺，朝着更具解释性和装饰性的风格发展，这很快成为向
+  claim_scope: basic_fact
+  accessed_date: null
+- evidence_id: evd-fernand-leger-003
+  field: 创作过程/合作
+  source_id: ch18-avant-garde
+  source_span: L89
+  original_quote: 1918年，费尔南德·莱热开始与诗人布莱斯·桑德拉尔（Blaise Cendrars, 1897—1961年）合作。
+  claim_scope: basic_fact
+  accessed_date: null
+- evidence_id: evd-fernand-leger-004
+  field: 创作过程/合作
+  source_id: ch18-avant-garde
+  source_span: L89
+  original_quote: 在这两本书中，费尔南德·莱热所画插画的构图都是虚实结合，并像乔治·布拉克和毕加索之前使用的一样，用了一些文字的片段。
+  claim_scope: basic_fact
+  accessed_date: null

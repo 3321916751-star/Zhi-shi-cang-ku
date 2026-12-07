@@ -1,0 +1,46 @@
+# 证据表 · aino-aalto-bolgeblick
+# 生成：scripts/build_evidence.py（evidence_id / source_id / source_span / original_quote 不要手改）
+# 手填：field =「<字段组>/<项目>」，claim_scope = 五级之一
+# 空 field 或空 claim_scope 视为未登记，check_evidence.py 报 E。
+schema_version: 1
+kind: evidence-table
+ku_id: works/aino-aalto-bolgeblick.md
+ku_type: work
+doc_id: ch26-scandinavia
+independence_group: book_ch26-scandinavia
+evidence:
+- evidence_id: evd-aino-aalto-bolgeblick-001
+  field: 基本信息/性质
+  source_id: ch26-scandinavia
+  source_span: L227
+  original_quote: 比赛有一个压制玻璃的类别，这是唯一在那个时代可以批量生产的类别。
+  claim_scope: basic_fact
+  accessed_date: null
+- evidence_id: evd-aino-aalto-bolgeblick-002
+  field: 创作过程/类别
+  source_id: ch26-scandinavia
+  source_span: L227
+  original_quote: 那一类别的一个奖项被设计师艾诺·阿尔托（Aino Aalto, 1894—1949）获得，其入围的作品由一个喝水杯、瓶樽、小碗、糖罐和奶油浅盘构成。
+  claim_scope: basic_fact
+  accessed_date: null
+- evidence_id: evd-aino-aalto-bolgeblick-003
+  field: 创作过程/设计
+  source_id: ch26-scandinavia
+  source_span: L227
+  original_quote: 被称作“波纹状容器”（Bölgeblick）的玻璃容器表面由阶状螺纹构成（图26.12）。
+  claim_scope: basic_fact
+  accessed_date: null
+- evidence_id: evd-aino-aalto-bolgeblick-004
+  field: 创作过程/意义
+  source_id: ch26-scandinavia
+  source_span: L227
+  original_quote: 这种玻璃器皿造型简单且耐用，展现了与“为所有人设计良品”的特征，这与北欧功能主义向呼应。
+  claim_scope: basic_fact
+  accessed_date: null
+- evidence_id: evd-aino-aalto-bolgeblick-005
+  field: 创作过程/意义
+  source_id: ch26-scandinavia
+  source_span: L229
+  original_quote: 阿尔托的波纹系列的盛行为其他朴素的功能主义器皿铺就了道路。
+  claim_scope: basic_fact
+  accessed_date: null

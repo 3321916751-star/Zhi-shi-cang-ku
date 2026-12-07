@@ -1,0 +1,25 @@
+# 证据表 · el-mundo-newspaper
+# 生成：scripts/build_evidence.py（evidence_id / source_id / source_span / original_quote 不要手改）
+# 手填：field =「<字段组>/<项目>」，claim_scope = 五级之一
+# 空 field 或空 claim_scope 视为未登记，check_evidence.py 报 E。
+schema_version: 1
+kind: evidence-table
+ku_id: publications/el-mundo-newspaper.md
+ku_type: publication
+doc_id: ch30-latin-america-south
+independence_group: book_ch30-latin-america-south
+evidence:
+- evidence_id: evd-el-mundo-newspaper-001
+  field: 创作过程/竞争
+  source_id: ch30-latin-america-south
+  source_span: L267
+  original_quote: 海恩斯所创办的报纸《世界》（El Mundo），与拥有《面孔与面具》和《更超级》的布宜诺斯艾利斯两家最老的报纸《新闻》（La Prensa）和《国家》（La Nación）展开竞争。
+  claim_scope: basic_fact
+  accessed_date: null
+- evidence_id: evd-el-mundo-newspaper-002
+  field: 创作过程/合作
+  source_id: ch30-latin-america-south
+  source_span: L267
+  original_quote: 亚历杭德罗·西里奥与这两家出版商都有过广泛的合作，并取代何塞·玛丽亚·曹，担任了多年《国家》的职业艺术家。
+  claim_scope: basic_fact
+  accessed_date: null

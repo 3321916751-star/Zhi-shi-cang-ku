@@ -1,0 +1,32 @@
+# 证据表 · henri-pacon
+# 生成：scripts/build_evidence.py（evidence_id / source_id / source_span / original_quote 不要手改）
+# 手填：field =「<字段组>/<项目>」，claim_scope = 五级之一
+# 空 field 或空 claim_scope 视为未登记，check_evidence.py 报 E。
+schema_version: 1
+kind: evidence-table
+ku_id: persons/henri-pacon.md
+ku_type: person
+doc_id: ch22-france
+independence_group: book_ch22-france
+evidence:
+- evidence_id: evd-henri-pacon-001
+  field: 基本信息/身份
+  source_id: ch22-france
+  source_span: L178
+  original_quote: 多特里是一名火车工程师，他1926年委托建筑师和设计师亨利·帕孔（Henri Pacon, 1882—1946）监督铁路机车和客车车厢，以及许多火车站的设计。
+  claim_scope: basic_fact
+  accessed_date: null
+- evidence_id: evd-henri-pacon-002
+  field: 创作过程/作品
+  source_id: ch22-france
+  source_span: L178
+  original_quote: 帕孔重新设计了1931年到1932年的241-101 Etat火车，它成为法国火车的模板，尽管和美国设计师诺曼·贝尔·盖迪斯仅仅一年后在经典著作《地平线》中提出的火车相比，它大大缺乏火车应有的流线型。
+  claim_scope: basic_fact
+  accessed_date: null
+- evidence_id: evd-henri-pacon-003
+  field: 创作过程/风格
+  source_id: ch22-france
+  source_span: L180
+  original_quote: 多特里和帕孔在法国铁路中起到的作用类似英国的弗兰克·皮克之于伦敦地铁。
+  claim_scope: basic_fact
+  accessed_date: null

@@ -1,0 +1,39 @@
+# 证据表 · casablanca-school-fine-arts
+# 生成：scripts/build_evidence.py（evidence_id / source_id / source_span / original_quote 不要手改）
+# 手填：field =「<字段组>/<项目>」，claim_scope = 五级之一
+# 空 field 或空 claim_scope 视为未登记，check_evidence.py 报 E。
+schema_version: 1
+kind: evidence-table
+ku_id: institutions/casablanca-school-fine-arts.md
+ku_type: institution
+doc_id: ch33-africa
+independence_group: book_ch33-africa
+evidence:
+- evidence_id: evd-casablanca-school-fine-arts-001
+  field: 创作过程/创建
+  source_id: ch33-africa
+  source_span: L181
+  original_quote: 在20世纪20年代初，法国政府创建了卡萨布兰卡美术学院（Casablanca School of Fine Arts），培训摩洛哥高中毕业生成为应用艺术方面的职业人才。
+  claim_scope: basic_fact
+  accessed_date: null
+- evidence_id: evd-casablanca-school-fine-arts-002
+  field: 创作过程/需求
+  source_id: ch33-africa
+  source_span: L181
+  original_quote: 当时正在为法国等欧洲移民建造新城镇的建筑需求，决定了卡萨布兰卡美术学院所开设的课程。
+  claim_scope: basic_fact
+  accessed_date: null
+- evidence_id: evd-casablanca-school-fine-arts-003
+  field: 创作过程/分轨
+  source_id: ch33-africa
+  source_span: L181
+  original_quote: 因此，当欧洲学生学习美术准备参加在巴黎的艺术学院的考试时，摩洛哥人被引导学习工艺课程，训练木工、金属冶金和石工技艺。
+  claim_scope: basic_fact
+  accessed_date: null
+- evidence_id: evd-casablanca-school-fine-arts-004
+  field: 创作过程/职业
+  source_id: ch33-africa
+  source_span: L181
+  original_quote: 他们被培训成为法国建筑师的绘图助手以及建筑模型师。
+  claim_scope: basic_fact
+  accessed_date: null

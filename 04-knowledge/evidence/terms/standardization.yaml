@@ -1,0 +1,39 @@
+# 证据表 · standardization
+# 生成：scripts/build_evidence.py（evidence_id / source_id / source_span / original_quote 不要手改）
+# 手填：field =「<字段组>/<项目>」，claim_scope = 五级之一
+# 空 field 或空 claim_scope 视为未登记，check_evidence.py 报 E。
+schema_version: 1
+kind: evidence-table
+ku_id: terms/standardization.md
+ku_type: term
+doc_id: ch04-medieval-islamic
+independence_group: book_ch04-medieval-islamic
+evidence:
+- evidence_id: evd-standardization-001
+  field: 基本信息/最早文本
+  source_id: ch04-medieval-islamic
+  source_span: L32
+  original_quote: 15世纪出版了一些早期关于枪支结构的手册，值得一提的是康拉德·凯泽（Konrad Keyser）的《战争防御工事》（Bellifortis），它涵盖了广阔的军事技术内容，其中叙述了枪支制造的问题。
+  claim_scope: bibliographic_fact
+  accessed_date: null
+- evidence_id: evd-standardization-002
+  field: 历史用法/起点
+  source_id: ch04-medieval-islamic
+  source_span: L32
+  original_quote: 此外，它还强调了枪支生产的标准方法。
+  claim_scope: source_claim
+  accessed_date: null
+- evidence_id: evd-standardization-003
+  field: 基本信息/分类系统
+  source_id: ch04-medieval-islamic
+  source_span: L32
+  original_quote: 1540年设计的一套系统补充完善了《战争防御工事》中提出的标准化概念，这一系统根据标准内径及慕黎斯王子（Prince Maurice）手枪膛内的子弹数量为标准对枪支进行分类。
+  claim_scope: basic_fact
+  accessed_date: null
+- evidence_id: evd-standardization-004
+  field: 历史用法/扩展
+  source_id: ch04-medieval-islamic
+  source_span: L32
+  original_quote: 随着战争的机械化发展，标准化在战争其他领域被应用开来，如组织演习、制服及批量生产可替换的机器部件。
+  claim_scope: source_claim
+  accessed_date: null

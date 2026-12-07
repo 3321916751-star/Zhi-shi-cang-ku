@@ -1,0 +1,39 @@
+# 证据表 · jean-dunand
+# 生成：scripts/build_evidence.py（evidence_id / source_id / source_span / original_quote 不要手改）
+# 手填：field =「<字段组>/<项目>」，claim_scope = 五级之一
+# 空 field 或空 claim_scope 视为未登记，check_evidence.py 报 E。
+schema_version: 1
+kind: evidence-table
+ku_id: persons/jean-dunand.md
+ku_type: person
+doc_id: ch22-france
+independence_group: book_ch22-france
+evidence:
+- evidence_id: evd-jean-dunand-001
+  field: 创作过程/作品
+  source_id: ch22-france
+  source_span: L39
+  original_quote: 而趋向更功能化的设计的是弗朗西斯·茹尔丹设计的吸烟室和其中布置的书柜、壁柜和座椅，立体主义的影响也可以在让·杜南（Jean Dunand, 1877—1942）设计的黑色漆艺吸烟室中看到。
+  claim_scope: basic_fact
+  accessed_date: null
+- evidence_id: evd-jean-dunand-002
+  field: 创作过程/师承
+  source_id: ch22-france
+  source_span: L39
+  original_quote: 瑞士出生的杜南最初学习雕塑，后在巴黎跟随日本漆艺师菅原精造（Sugawara Seizo, 1884—1937）学习漆艺。
+  claim_scope: basic_fact
+  accessed_date: null
+- evidence_id: evd-jean-dunand-003
+  field: 评价与研究/定位
+  source_id: ch22-france
+  source_span: L39
+  original_quote: 他的一些设计，如包含角度元素的屏风，体现了20世纪20年代装饰风格的几何倾向。
+  claim_scope: basic_fact
+  accessed_date: null
+- evidence_id: evd-jean-dunand-004
+  field: 创作过程/工艺
+  source_id: ch22-france
+  source_span: L39
+  original_quote: 杜南还开发了在镀铜 花瓶上做漆艺的特殊工艺，特别是一种将碎蛋壳嵌在漆面上创作装饰图案的工艺（图22.02）。
+  claim_scope: basic_fact
+  accessed_date: null

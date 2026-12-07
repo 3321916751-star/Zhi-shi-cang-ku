@@ -1,0 +1,32 @@
+# 证据表 · c37-seg-265
+# 生成：scripts/build_evidence.py（evidence_id / source_id / source_span / original_quote 不要手改）
+# 手填：field =「<字段组>/<项目>」，claim_scope = 五级之一
+# 空 field 或空 claim_scope 视为未登记，check_evidence.py 报 E。
+schema_version: 1
+kind: evidence-table
+ku_id: events/c37-seg-265.md
+ku_type: event
+doc_id: ch37-second-world-war
+independence_group: book_ch37-second-world-war
+evidence:
+- evidence_id: evd-c37-seg-265-001
+  field: 创作过程/要点1
+  source_id: ch37-second-world-war
+  source_span: L746
+  original_quote: 英国在宣传运动中花了很大的精力，在节省宝贵资源，改良习惯，提高个人和集体的健康和安全方面都有很大的成效。
+  claim_scope: basic_fact
+  accessed_date: null
+- evidence_id: evd-c37-seg-265-002
+  field: 创作过程/要点2
+  source_id: ch37-second-world-war
+  source_span: L746
+  original_quote: 人们被鼓励更加努力地工作，为战斗部队提供支持，少用燃料，建造“胜利菜园”，修补自己的旧衣服避免买新的，并且要避免不必要的旅行等。
+  claim_scope: basic_fact
+  accessed_date: null
+- evidence_id: evd-c37-seg-265-003
+  field: 创作过程/要点3
+  source_id: ch37-second-world-war
+  source_span: L746
+  original_quote: 一个特别敏感的主 题就是告诫人民尽量避免不必要的闲谈，几项重要的海报宣传都表达了这一主题。
+  claim_scope: basic_fact
+  accessed_date: null

@@ -1,0 +1,32 @@
+# 证据表 · hang-zhiying-studio
+# 生成：scripts/build_evidence.py（evidence_id / source_id / source_span / original_quote 不要手改）
+# 手填：field =「<字段组>/<项目>」，claim_scope = 五级之一
+# 空 field 或空 claim_scope 视为未登记，check_evidence.py 报 E。
+schema_version: 1
+kind: evidence-table
+ku_id: institutions/hang-zhiying-studio.md
+ku_type: institution
+doc_id: ch35-asia-china-siam
+independence_group: book_ch35-asia-china-siam
+evidence:
+- evidence_id: evd-hang-zhiying-studio-001
+  field: 创作过程/经历
+  source_id: ch35-asia-china-siam
+  source_span: L171
+  original_quote: 超越周慕桥成为上海最重要月份牌画家的非 杭穉英（Hang Zhiying, 1900—1947）莫属。
+  claim_scope: basic_fact
+  accessed_date: null
+- evidence_id: evd-hang-zhiying-studio-002
+  field: 创作过程/团队
+  source_id: ch35-asia-china-siam
+  source_span: L171
+  original_quote: 一般而言，非受雇于公司下属艺术部的月份牌画家都是单独工作的，他们为不同的客户提供画作，杭穉英工作室内就聚集了这样一个画家团队，针对不同的订单会组织相应的专家团队来完成。
+  claim_scope: basic_fact
+  accessed_date: null
+- evidence_id: evd-hang-zhiying-studio-003
+  field: 创作过程/订单
+  source_id: ch35-asia-china-siam
+  source_span: L171
+  original_quote: 作为上海首屈一指的商业美术工作室，这里每年除了创作80余幅月份牌以外，还承担了众多上海商业客户的其他订单，其中包括烟卡、包装、广告以及杂志封面的时尚女性照片设计。
+  claim_scope: basic_fact
+  accessed_date: null

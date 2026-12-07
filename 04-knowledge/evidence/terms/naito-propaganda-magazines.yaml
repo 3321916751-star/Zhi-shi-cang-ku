@@ -1,0 +1,25 @@
+# 证据表 · naito-propaganda-magazines
+# 生成：scripts/build_evidence.py（evidence_id / source_id / source_span / original_quote 不要手改）
+# 手填：field =「<字段组>/<项目>」，claim_scope = 五级之一
+# 空 field 或空 claim_scope 视为未登记，check_evidence.py 报 E。
+schema_version: 1
+kind: evidence-table
+ku_id: terms/naito-propaganda-magazines.md
+ku_type: term
+doc_id: ch36-asia-japan
+independence_group: book_ch36-asia-japan
+evidence:
+- evidence_id: evd-naito-propaganda-magazines-001
+  field: 创作过程/寻找
+  source_id: ch36-asia-japan
+  source_span: L439
+  original_quote: 自1937年日本向中国宣战后，名取不断在寻找其他的宣传杂志以支持日本政府的扩张计划，其中包括1938年著名的英语图像杂志《上海》，以及接下来一年出版的《商业日本》《满洲国》和《坎顿》。
+  claim_scope: basic_fact
+  accessed_date: null
+- evidence_id: evd-naito-propaganda-magazines-002
+  field: 创作过程/王国
+  source_id: ch36-asia-japan
+  source_span: L439
+  original_quote: 在很短的一段时间内，名取便建立了自己的广告出版王国，成为日本建立大东亚共荣圈，促进日本国外法制发展的重要媒介。
+  claim_scope: basic_fact
+  accessed_date: null

@@ -1,0 +1,18 @@
+# 证据表 · mendez-political-woodcut
+# 生成：scripts/build_evidence.py（evidence_id / source_id / source_span / original_quote 不要手改）
+# 手填：field =「<字段组>/<项目>」，claim_scope = 五级之一
+# 空 field 或空 claim_scope 视为未登记，check_evidence.py 报 E。
+schema_version: 1
+kind: evidence-table
+ku_id: persons/mendez-political-woodcut.md
+ku_type: person
+doc_id: ch29-latin-america-caribbean
+independence_group: book_ch29-latin-america-caribbean
+evidence:
+- evidence_id: evd-mendez-political-woodcut-001
+  field: 创作过程/开创
+  source_id: ch29-latin-america-caribbean
+  source_span: L435
+  original_quote: 由门迪兹为这些简报创作的木刻版画，开创了一种以鲜明、暴力的视觉语言表现戏剧化的政治冲突的政治版画新类型。
+  claim_scope: basic_fact
+  accessed_date: null

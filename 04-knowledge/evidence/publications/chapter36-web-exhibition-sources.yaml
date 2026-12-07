@@ -1,0 +1,26 @@
+# 证据表 · chapter36-web-exhibition-sources
+# 生成：scripts/build_evidence.py（evidence_id / source_id / source_span / original_quote 不要手改）
+# 手填：field =「<字段组>/<项目>」，claim_scope = 五级之一
+# 空 field 或空 claim_scope 视为未登记，check_evidence.py 报 E。
+schema_version: 1
+kind: evidence-table
+ku_id: publications/chapter36-web-exhibition-sources.md
+ku_type: publication
+doc_id: ch36-asia-japan
+independence_group: book_ch36-asia-japan
+evidence:
+- evidence_id: evd-chapter36-web-exhibition-sources-001
+  field: 创作过程/论文
+  source_id: ch36-asia-japan
+  source_span: L933
+  original_quote: 'Allen, Joseph R., Exhibiting the Colony, Suggesting the Nation: e Taiwan Exhibition, 1935, http://www.cwru.edu/affil/sce/Texts_2005/Allen%20 MLA%202005%20w%20illustrations.pdf (accessed
+    July 12, 2013).'
+  claim_scope: basic_fact
+  accessed_date: null
+- evidence_id: evd-chapter36-web-exhibition-sources-002
+  field: 创作过程/网站
+  source_id: ch36-asia-japan
+  source_span: L941
+  original_quote: Taiwan's Most Prominent Exhibition, Digital Taiwan—Culture & Nature, http://culture.teldap.tw/culture (accessed April 6, 2012).
+  claim_scope: basic_fact
+  accessed_date: null

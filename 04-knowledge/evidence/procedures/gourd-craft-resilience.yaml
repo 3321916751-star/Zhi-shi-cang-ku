@@ -1,0 +1,18 @@
+# 证据表 · gourd-craft-resilience
+# 生成：scripts/build_evidence.py（evidence_id / source_id / source_span / original_quote 不要手改）
+# 手填：field =「<字段组>/<项目>」，claim_scope = 五级之一
+# 空 field 或空 claim_scope 视为未登记，check_evidence.py 报 E。
+schema_version: 1
+kind: evidence-table
+ku_id: procedures/gourd-craft-resilience.md
+ku_type: procedure
+doc_id: ch33-africa
+independence_group: book_ch33-africa
+evidence:
+- evidence_id: evd-gourd-craft-resilience-001
+  field: 创作过程/竞争
+  source_id: ch33-africa
+  source_span: L81
+  original_quote: 相比之下，生产制作种类丰富的容器的葫芦业，因其价格低廉以及小型化生产，这些器皿比铁匠的铁制品更成功地经受住了来自欧洲的陶瓷和搪瓷的冲击。由于其重量较轻，备受游牧部落青睐。
+  claim_scope: basic_fact
+  accessed_date: null

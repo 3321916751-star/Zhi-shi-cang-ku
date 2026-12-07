@@ -1,0 +1,39 @@
+# 证据表 · british-mandate-palestine
+# 生成：scripts/build_evidence.py（evidence_id / source_id / source_span / original_quote 不要手改）
+# 手填：field =「<字段组>/<项目>」，claim_scope = 五级之一
+# 空 field 或空 claim_scope 视为未登记，check_evidence.py 报 E。
+schema_version: 1
+kind: evidence-table
+ku_id: events/british-mandate-palestine.md
+ku_type: event
+doc_id: ch32-middle-east
+independence_group: book_ch32-middle-east
+evidence:
+- evidence_id: evd-british-mandate-palestine-001
+  field: 创作过程/军事
+  source_id: ch32-middle-east
+  source_span: L401
+  original_quote: 1917年，英国在巴勒斯坦建立了一个军事管理机构。
+  claim_scope: basic_fact
+  accessed_date: null
+- evidence_id: evd-british-mandate-palestine-002
+  field: 创作过程/托管
+  source_id: ch32-middle-east
+  source_span: L401
+  original_quote: 没有征求大多数阿拉伯居民的意见，列强在圣莫雷会议上授予英国对巴勒斯坦的托管权，紧接着，英国在此建立了一个民事管理机构。
+  claim_scope: basic_fact
+  accessed_date: null
+- evidence_id: evd-british-mandate-palestine-003
+  field: 创作过程/设施
+  source_id: ch32-middle-east
+  source_span: L401
+  original_quote: 他们建立邮政系统、修筑道路和建设电信基础设施，并设立学校。
+  claim_scope: basic_fact
+  accessed_date: null
+- evidence_id: evd-british-mandate-palestine-004
+  field: 创作过程/语言
+  source_id: ch32-middle-east
+  source_span: L401
+  original_quote: 英语、阿拉伯语和希伯来语成为这里的三种官方语言。
+  claim_scope: basic_fact
+  accessed_date: null

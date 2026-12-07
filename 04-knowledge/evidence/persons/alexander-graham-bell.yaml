@@ -1,0 +1,46 @@
+# 证据表 · alexander-graham-bell
+# 生成：scripts/build_evidence.py（evidence_id / source_id / source_span / original_quote 不要手改）
+# 手填：field =「<字段组>/<项目>」，claim_scope = 五级之一
+# 空 field 或空 claim_scope 视为未登记，check_evidence.py 报 E。
+schema_version: 1
+kind: evidence-table
+ku_id: persons/alexander-graham-bell.md
+ku_type: person
+doc_id: ch13-united-states
+independence_group: book_ch13-united-states
+evidence:
+- evidence_id: evd-alexander-graham-bell-001
+  field: 题名/中文名
+  source_id: ch13-united-states
+  source_span: L398
+  original_quote: 它的发明者是亚历山大·格拉汉姆·贝尔（Alexander Graham Bell, 1847—1922 年），他是苏格兰人，后来移民到了波士顿。
+  claim_scope: basic_fact
+  accessed_date: null
+- evidence_id: evd-alexander-graham-bell-002
+  field: 创作过程/电话
+  source_id: ch13-united-states
+  source_span: L398
+  original_quote: 贝尔在1876年获得了美国的发明专利。
+  claim_scope: basic_fact
+  accessed_date: null
+- evidence_id: evd-alexander-graham-bell-003
+  field: 基本信息/公司
+  source_id: ch13-united-states
+  source_span: L398
+  original_quote: 贝尔电话公司（Bell Telephone Company）成立于1877年，它的成长说明一个企业必须学会销售服务，而这种服务也必须可以通过实存的设施得以获取。
+  claim_scope: basic_fact
+  accessed_date: null
+- evidence_id: evd-alexander-graham-bell-004
+  field: 创作过程/服务设计
+  source_id: ch13-united-states
+  source_span: L398
+  original_quote: 这就要求一个空前的营销和计费策略，这种策略在今天的服务设计的概念之下也是可以理解的。
+  claim_scope: source_claim
+  accessed_date: null
+- evidence_id: evd-alexander-graham-bell-005
+  field: 创作过程/其他发明
+  source_id: ch13-united-states
+  source_span: L398
+  original_quote: 一旦获得专利，贝尔就将目光转向了其他的发明：一台可以通过线偏振光束传输声音的无线“光电话”；一种可以定位埋入体内的子弹或其他金属装置的电话探测装置以及真空套——一种包裹在胸部，用以施行人工呼吸的机械装置。
+  claim_scope: basic_fact
+  accessed_date: null

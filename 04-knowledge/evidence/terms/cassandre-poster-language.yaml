@@ -1,0 +1,32 @@
+# 证据表 · cassandre-poster-language
+# 生成：scripts/build_evidence.py（evidence_id / source_id / source_span / original_quote 不要手改）
+# 手填：field =「<字段组>/<项目>」，claim_scope = 五级之一
+# 空 field 或空 claim_scope 视为未登记，check_evidence.py 报 E。
+schema_version: 1
+kind: evidence-table
+ku_id: terms/cassandre-poster-language.md
+ku_type: term
+doc_id: ch22-france
+independence_group: book_ch22-france
+evidence:
+- evidence_id: evd-cassandre-poster-language-001
+  field: 基本信息/性质
+  source_id: ch22-france
+  source_span: L314
+  original_quote: 卡桑德拉的海报精于通过图像和文字的片段创造一种全新的海报语言。
+  claim_scope: basic_fact
+  accessed_date: null
+- evidence_id: evd-cassandre-poster-language-002
+  field: 创作过程/优点
+  source_id: ch22-france
+  source_span: L314
+  original_quote: 首先，它通过去除不相关的细节使陈述更加直接。
+  claim_scope: basic_fact
+  accessed_date: null
+- evidence_id: evd-cassandre-poster-language-003
+  field: 创作过程/优点
+  source_id: ch22-france
+  source_span: L314
+  original_quote: 第三，通过夸张这样的修辞手法，可以使陈述更加精彩，正如卡桑德拉的海报中，“电线”强调了《不妥协者》（L'Intransigeant）传播新闻的速度。
+  claim_scope: basic_fact
+  accessed_date: null

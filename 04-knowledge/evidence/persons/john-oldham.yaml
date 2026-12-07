@@ -1,0 +1,39 @@
+# 证据表 · john-oldham
+# 生成：scripts/build_evidence.py（evidence_id / source_id / source_span / original_quote 不要手改）
+# 手填：field =「<字段组>/<项目>」，claim_scope = 五级之一
+# 空 field 或空 claim_scope 视为未登记，check_evidence.py 报 E。
+schema_version: 1
+kind: evidence-table
+ku_id: persons/john-oldham.md
+ku_type: person
+doc_id: ch31-commonwealth
+independence_group: book_ch31-commonwealth
+evidence:
+- evidence_id: evd-john-oldham-001
+  field: 创作过程/指导
+  source_id: ch31-commonwealth
+  source_span: L562
+  original_quote: 史蒂芬森（Stephenson）和特纳（Turner）是建筑师，而他们的员工，曾作为建筑绘图员接受培训，后又在和悉尼创办了平面设计工作室的约翰·奥尔德姆（John Oldham, 1907—1999），负责指导展览规划。
+  claim_scope: basic_fact
+  accessed_date: null
+- evidence_id: evd-john-oldham-002
+  field: 创作过程/包豪斯
+  source_id: ch31-commonwealth
+  source_span: L562
+  original_quote: 奥尔德姆曾经通过杂志和建筑刊物接触过包豪斯设计，并对莫霍利·纳吉的作品很感兴趣。
+  claim_scope: basic_fact
+  accessed_date: null
+- evidence_id: evd-john-oldham-003
+  field: 创作过程/海报
+  source_id: ch31-commonwealth
+  source_span: L562
+  original_quote: 1930年，他和哈罗德·克兰茨（Harold Krantz，生卒不详）在珀斯建立了海报工作室，并开发了一种制作海报的油毡浮雕技术，比用金属板更便宜。
+  claim_scope: basic_fact
+  accessed_date: null
+- evidence_id: evd-john-oldham-004
+  field: 创作过程/出版
+  source_id: ch31-commonwealth
+  source_span: L562
+  original_quote: 两年后，奥尔德姆搬到了悉尼，并在那里创办了奥尔德姆出版公司，制作海报、宣传册和广告材料。
+  claim_scope: basic_fact
+  accessed_date: null

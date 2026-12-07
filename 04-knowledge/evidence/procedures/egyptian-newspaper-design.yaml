@@ -1,0 +1,39 @@
+# 证据表 · egyptian-newspaper-design
+# 生成：scripts/build_evidence.py（evidence_id / source_id / source_span / original_quote 不要手改）
+# 手填：field =「<字段组>/<项目>」，claim_scope = 五级之一
+# 空 field 或空 claim_scope 视为未登记，check_evidence.py 报 E。
+schema_version: 1
+kind: evidence-table
+ku_id: procedures/egyptian-newspaper-design.md
+ku_type: procedure
+doc_id: ch32-middle-east
+independence_group: book_ch32-middle-east
+evidence:
+- evidence_id: evd-egyptian-newspaper-design-001
+  field: 创作过程/版式
+  source_id: ch32-middle-east
+  source_span: L232
+  original_quote: 在20世纪20年代以前，报纸尚未开始广泛使用图片，版式设计上模仿西方，在头版页，顶部大多是由书法家绘制的报头，接下来是大字标题，然后是刊登的专栏。
+  claim_scope: basic_fact
+  accessed_date: null
+- evidence_id: evd-egyptian-newspaper-design-002
+  field: 创作过程/广告
+  source_id: ch32-middle-east
+  source_span: L232
+  original_quote: 这些报纸上也开始刊登广告，早期只有印刷，之后开始加入插图。
+  claim_scope: basic_fact
+  accessed_date: null
+- evidence_id: evd-egyptian-newspaper-design-003
+  field: 创作过程/印刷
+  source_id: ch32-middle-east
+  source_span: L232
+  original_quote: 亚密·阿亚隆（Ami Ayalon）指出，1906年，阿里·约瑟夫（Ali Yusuf）最早使用电力轮转印刷机代替了手动或者蒸汽动力的印刷机。
+  claim_scope: basic_fact
+  accessed_date: null
+- evidence_id: evd-egyptian-newspaper-design-004
+  field: 创作过程/团队
+  source_id: ch32-middle-east
+  source_span: L232
+  original_quote: 规模较大的报纸开始建立团队，如专业写作、商业运营、生产及设计等。
+  claim_scope: basic_fact
+  accessed_date: null

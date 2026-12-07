@@ -1,0 +1,18 @@
+# 证据表 · john-hassall
+# 生成：scripts/build_evidence.py（evidence_id / source_id / source_span / original_quote 不要手改）
+# 手填：field =「<字段组>/<项目>」，claim_scope = 五级之一
+# 空 field 或空 claim_scope 视为未登记，check_evidence.py 报 E。
+schema_version: 1
+kind: evidence-table
+ku_id: persons/john-hassall.md
+ku_type: person
+doc_id: ch23-britain
+independence_group: book_ch23-britain
+evidence:
+- evidence_id: evd-john-hassall-001
+  field: 创作过程/风格
+  source_id: ch23-britain
+  source_span: L428
+  original_quote: 一些插画师继续做一些带有民间风味的幽默作品，比如约翰·哈索尔（John Hassall），他就将插画风格引入他的招贴设计和书籍装帧设计中。
+  claim_scope: basic_fact
+  accessed_date: null

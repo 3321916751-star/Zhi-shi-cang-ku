@@ -1,0 +1,117 @@
+# 第一章 证据判读填充表（人工）
+# ---------------------------------------------------------------
+# 每条引文判一件事：它最直接支持卡上的哪个字段，以及它属于哪一级 claim。
+# field 必须是卡上真实存在的「字段组/项目」字符串（脚本会回卡核对，对不上即 E）。
+# claim_scope 依据 00-config/evidence-adaptation.yaml §2 的决策顺序与 §8 的先例。
+#
+# 只填「主支持字段」。一条证据同时支持多个字段的关系，留给 _review.yml 的 claim_ids 多对多，
+# 不在这里复制成多行——复制行会让 evidence 数量虚高，看起来证据很多，实际是一条。
+
+doc_id: ch01-prehistory
+decided: 2026-12-01
+rules_ref: 00-config/evidence-adaptation.yaml
+
+fill:
+  persons/christian-jurgensen-thomsen.md:
+    evd-christian-jurgensen-thomsen-001: [职业与生平履历/系统总结三时代, basic_fact]
+    evd-christian-jurgensen-thomsen-002: [职业与生平履历/分类目的, source_claim]
+    evd-christian-jurgensen-thomsen-003: [职业与生平履历/方法, source_claim]
+
+  persons/daniel-wilson.md:
+    evd-daniel-wilson-001: [职业与生平履历/依据, basic_fact]
+    evd-daniel-wilson-002: [职业与生平履历/出版, basic_fact]
+
+  persons/louis-leakey.md:
+    evd-louis-leakey-001: [职业与生平履历/1930 年代, basic_fact]
+
+  places/olduvai-gorge.md:
+    evd-olduvai-gorge-001: [历史角色/命名地, basic_fact]
+    evd-olduvai-gorge-002: [历史角色/扩散起点, basic_fact]
+
+  procedures/aurignacian-industry.md:
+    evd-aurignacian-industry-001: [基本信息/年代, basic_fact]
+    evd-aurignacian-industry-002: [名称/命名来源, basic_fact]
+    evd-aurignacian-industry-003: [步骤/四 装饰制作, basic_fact]
+    evd-aurignacian-industry-004: [评价与研究/装饰的意义, interpretive_claim]
+    evd-aurignacian-industry-005: [基本信息/年代, basic_fact]
+
+  procedures/levallois-technique.md:
+    evd-levallois-technique-001: [名称/所属工业, basic_fact]
+    evd-levallois-technique-002: [步骤/一 修核, source_claim]
+    evd-levallois-technique-003: [基本信息/关联人群, basic_fact]
+
+  procedures/oldowan-industry.md:
+    evd-oldowan-industry-001: [基本信息/制造者年代, basic_fact]
+    evd-oldowan-industry-002: [名称/命名来源, basic_fact]
+    evd-oldowan-industry-003: [步骤/二 剥片, basic_fact]
+    evd-oldowan-industry-004: [基本信息/原料, basic_fact]
+
+  terms/composite-tool.md:
+    evd-composite-tool-001: [释义/判定标准, source_claim]
+    evd-composite-tool-002: [释义/连接手段, basic_fact]
+    evd-composite-tool-003: [概念辨析/一处表述需注意, interpretive_claim]
+    evd-composite-tool-004: [来源实例/扁斧, basic_fact]
+    evd-composite-tool-005: [来源实例/镰刀, basic_fact]
+
+  terms/three-age-system.md:
+    evd-three-age-system-001: [释义/划分依据, basic_fact]
+    evd-three-age-system-002: [释义/建立者, basic_fact]
+    evd-three-age-system-003: [基本信息/次级划分, basic_fact]
+    evd-three-age-system-004: [基本信息/年代区间, basic_fact]
+
+  works/acheulean-handaxe.md:
+    evd-acheulean-handaxe-001: [题名/命名来源, basic_fact]
+    evd-acheulean-handaxe-002: [基本信息/器形分型, basic_fact]
+    evd-acheulean-handaxe-003: [题名/别名, basic_fact]
+    evd-acheulean-handaxe-004: [评价与研究/象征说, interpretive_claim]
+    evd-acheulean-handaxe-005: [基本信息/年代, basic_fact]
+
+  works/holmgaard-bow.md:
+    evd-holmgaard-bow-001: [基本信息/年代, basic_fact]
+    evd-holmgaard-bow-002: [创作过程/一 取料, source_claim]
+    evd-holmgaard-bow-003: [评价与研究/技术评价, interpretive_claim]
+
+  works/jomon-pottery.md:
+    evd-jomon-pottery-001: [基本信息/年代, basic_fact]
+    evd-jomon-pottery-002: [版本与存世/同章其他证据, basic_fact]
+    evd-jomon-pottery-003: [评价与研究/与工具的区别, source_claim]
+    evd-jomon-pottery-004: [评价与研究/功能恒定性, source_claim]
+    evd-jomon-pottery-005: [基本信息/年代, basic_fact]
+
+  works/langdale-polished-axe.md:
+    evd-langdale-polished-axe-001: [基本信息/工艺, basic_fact]
+    evd-langdale-polished-axe-002: [基本信息/原料来源, basic_fact]
+    evd-langdale-polished-axe-003: [基本信息/并出器类, basic_fact]
+    evd-langdale-polished-axe-004: [题名/产地, basic_fact]
+
+  # 2026-12-02 补建卡：阿舍利工业（11 条）
+  procedures/acheulean-industry.md:
+    evd-acheulean-industry-001: [基本信息/年代, basic_fact]
+    evd-acheulean-industry-002: [参与角色/制造者, basic_fact]
+    evd-acheulean-industry-003: [名称/命名来源, basic_fact]
+    evd-acheulean-industry-004: [名称/类型编号, basic_fact]
+    evd-acheulean-industry-005: [基本信息/原料, basic_fact]
+    evd-acheulean-industry-006: [基本信息/与奥杜韦的差别, basic_fact]
+    evd-acheulean-industry-007: [基本信息/器物组合, basic_fact]
+    evd-acheulean-industry-008: [基本信息/工具与锤具, basic_fact]
+    evd-acheulean-industry-009: [评价与研究/工序规划（推测）, source_claim]
+    evd-acheulean-industry-010: [实施案例/图版, basic_fact]
+    evd-acheulean-industry-011: [历史变化/后续, basic_fact]
+
+# ---------------------------------------------------------------
+# 判读理由摘要（只写有争议的几条）
+# ---------------------------------------------------------------
+notes:
+  - id: evd-composite-tool-003
+    why: |
+      「一些学者认为弓和箭是第一种复合的抛射武器，尽管箭本身就被定义为一种复合工具」
+      这句本身就是两个并存的说法，卡片也把它单列为「一处表述需注意」。
+      判 interpretive_claim 而不是 basic_fact，是因为它记录的是「谁在争」，不是「哪种说法对」。
+  - id: evd-aurignacian-industry-004
+    why: 「暗示着人开始有意识地注意自己在他人面前的形象」中的「暗示」是解释动作，归属本书，不是史料直陈。
+  - id: evd-holmgaard-bow-002
+    why: |
+      「必须由大木块削制」「木材必须有弹性」是规范性陈述（怎么做才对），不是对某件实物的观测。
+      判 source_claim：来源这样规定工艺，不证明每件弓都如此。
+  - id: evd-composite-tool-001
+    why: 「被认为是复合式工具」带归属语，且定义本身是学界约定，判 source_claim 比 basic_fact 稳。

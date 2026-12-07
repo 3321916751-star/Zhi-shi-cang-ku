@@ -1,0 +1,32 @@
+# 证据表 · iran-wwii-neutrality
+# 生成：scripts/build_evidence.py（evidence_id / source_id / source_span / original_quote 不要手改）
+# 手填：field =「<字段组>/<项目>」，claim_scope = 五级之一
+# 空 field 或空 claim_scope 视为未登记，check_evidence.py 报 E。
+schema_version: 1
+kind: evidence-table
+ku_id: events/iran-wwii-neutrality.md
+ku_type: event
+doc_id: ch32-middle-east
+independence_group: book_ch32-middle-east
+evidence:
+- evidence_id: evd-iran-wwii-neutrality-001
+  field: 创作过程/中立
+  source_id: ch32-middle-east
+  source_span: L995
+  original_quote: 不管德国的经济多么强大，伊朗在第二次世界大战爆发时保持中立。
+  claim_scope: basic_fact
+  accessed_date: null
+- evidence_id: evd-iran-wwii-neutrality-002
+  field: 创作过程/退位
+  source_id: ch32-middle-east
+  source_span: L995
+  original_quote: 那时候，英国曾经强迫沙哈(Shah)退位，由他的儿子穆罕穆德·礼萨·帕列维（Mohammad Reza Pahlavi）取而代之担任国王。
+  claim_scope: basic_fact
+  accessed_date: null
+- evidence_id: evd-iran-wwii-neutrality-003
+  field: 创作过程/宣战
+  source_id: ch32-middle-east
+  source_span: L995
+  original_quote: 1943年，伊朗对德国宣战，因此在战争结束时伊朗被当作同盟国国家。
+  claim_scope: basic_fact
+  accessed_date: null

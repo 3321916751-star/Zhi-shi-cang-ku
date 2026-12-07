@@ -1,0 +1,6996 @@
+doc_id: ch21-weimar-germany
+generated_by: scripts/scan_candidates.py
+rule: 词形信号只用于召回；type_hint 不构成类型判断，见 decisions.yaml
+counts:
+  candidates: 444
+candidates:
+- name: 手工业
+  name_en: ''
+  names_in_text:
+  - 手工业
+  type_hint: procedure
+  hint_by:
+  - 词尾「工业」
+  segments:
+  - c21.s02.p02
+  - c21.s02.p04
+  - c21.s02.p05
+  - c21.s04.p03
+  - c21.s04.p19
+  - c21.s12.p12
+  lines:
+  - 19
+  - 23
+  - 25
+  - 134
+  - 208
+  - 404
+  sample_sentence: 制造联盟在战后重建时，其中的一部分成员也开始倾向于手工生产方式。
+  mentions: 9
+  status: candidate
+  figures: []
+- name: 新版式
+  name_en: ''
+  names_in_text:
+  - 新版式
+  type_hint: term
+  hint_by:
+  - 引号内术语
+  segments:
+  - c21.s08.p10
+  - c21.s08.p14
+  - c21.s13.p01
+  - c21.s13.p02
+  - c21.s15.p03
+  - c21.s16.p01
+  - c21.s16.p04
+  - c21.s16.p05
+  lines:
+  - 326
+  - 337
+  - 434
+  - 436
+  - 487
+  - 505
+  - 511
+  - 513
+  sample_sentence: 赫伯特·拜耳将绘画作坊改变为以海报、广告和宣传资料为对象的现代设计工作室，他负责整个包豪斯所有的图像设计工作，其中包括文具、手册和日程表。
+  mentions: 8
+  status: candidate
+  figures: []
+- name: 魏玛时期
+  name_en: ''
+  names_in_text:
+  - 魏玛时期
+  type_hint: term
+  hint_by:
+  - 词尾「时期」
+  segments:
+  - c21.s08.p01
+  - c21.s11.p02
+  - c21.s11.p07
+  - c21.s20.p01
+  - c21.s20.p02
+  - c21.s20.p04
+  lines:
+  - 284
+  - 361
+  - 371
+  - 600
+  - 602
+  - 606
+  sample_sentence: 魏玛时期包豪斯的工作室形式是“大教堂”的构建范本，但德绍时期则是包豪斯现代产品风格诞生的温床。
+  mentions: 7
+  status: candidate
+  figures: []
+- name: 《柏林画报》
+  name_en: ''
+  names_in_text:
+  - 《柏林画报》
+  type_hint: publication
+  hint_by:
+  - 书名号
+  segments:
+  - c21.s03.p07
+  - c21.s17.p01
+  - c21.s17.p02
+  - c21.s17.p03
+  - c21.s18.p07
+  lines:
+  - 54
+  - 532
+  - 534
+  - 536
+  - 573
+  sample_sentence: 达达主义的风格可能并不统一，但“达达们”却善于通过使用一定的技术，如用蒙太奇来表达自己对魏玛共和国政治及文化价值的强烈不满。
+  mentions: 5
+  status: candidate
+  figures: []
+- name: 德国工业
+  name_en: ''
+  names_in_text:
+  - 德国工业
+  type_hint: procedure
+  hint_by:
+  - 词尾「工业」
+  segments:
+  - c21.s02.p01
+  - c21.s02.p06
+  - c21.s05.p03
+  - c21.s11.p01
+  lines:
+  - 17
+  - 27
+  - 220
+  - 359
+  sample_sentence: 在一战中的失败使德国的海外商贸事业受到了挫折。
+  mentions: 5
+  status: candidate
+  figures: []
+- name: 卡贝尔
+  name_en: ''
+  names_in_text:
+  - 卡贝尔
+  type_hint: term
+  hint_by:
+  - 引号内术语
+  segments:
+  - c21.s15.p04
+  - c21.s15.p05
+  lines:
+  - 489
+  - 499
+  sample_sentence: 1927年，鲍尔铸字厂使用了“未来”字体，因此，它很快就成为广告设计和现代文学作品中最为常用的字体。
+  mentions: 4
+  status: candidate
+  figures: []
+- name: 新法兰克福
+  name_en: ''
+  names_in_text:
+  - 新法兰克福
+  type_hint: term
+  hint_by:
+  - 引号内术语
+  segments:
+  - c21.s12.p04
+  - c21.s12.p10
+  - c21.s12.p11
+  - c21.s12.p12
+  lines:
+  - 381
+  - 393
+  - 402
+  - 404
+  sample_sentence: 梅组建了一个名为“新法兰克福”（The New Frankfurt）的多学科设计团队，其中包括建筑师、规划师、家具设计师和图形设计师。
+  mentions: 4
+  status: candidate
+  figures: []
+- name: 《人人足球》
+  name_en: ''
+  names_in_text:
+  - 《人人足球》
+  type_hint: publication
+  hint_by:
+  - 书名号
+  segments:
+  - c21.s03.p08
+  - c21.s18.p01
+  lines:
+  - 56
+  - 544
+  sample_sentence: 哈特菲尔德将蒙太奇发展成为了一种具有政治鼓动性的手段，在他看来，较之于其艺术属性而言，蒙太奇更应当被划归于大众传播媒体的范畴。
+  mentions: 3
+  status: candidate
+  figures: []
+- name: 《机械》
+  name_en: ''
+  names_in_text:
+  - 《机械》
+  type_hint: publication
+  hint_by:
+  - 书名号
+  segments:
+  - c21.s03.p20
+  - c21.s03.p21
+  lines:
+  - 97
+  - 99
+  sample_sentence: 凡·杜斯伯格既是风格派的创始人，也是 德国构成派的核心成员，他同时还在《机械》（Mécano）杂志中表明了自己达达主义者的身份，这本杂志在1922年至1923年
+  mentions: 3
+  status: candidate
+  figures: []
+- name: 《物象》
+  name_en: ''
+  names_in_text:
+  - 《物象》
+  type_hint: publication
+  hint_by:
+  - 书名号
+  segments:
+  - c21.s03.p17
+  - c21.s03.p18
+  lines:
+  - 86
+  - 88
+  sample_sentence: 德国构成派主要进行绘画及雕塑创作，但李西茨基和凡·杜斯伯格也会通过书籍封面及期刊设计来展现构成艺术的价值。
+  mentions: 3
+  status: candidate
+  figures: []
+- name: 标准家
+  name_en: ''
+  names_in_text:
+  - 标准家
+  type_hint: term
+  hint_by:
+  - 引号内术语
+  segments:
+  - c21.s08.p06
+  - c21.s12.p20
+  lines:
+  - 302
+  - 426
+  sample_sentence: 布劳耶的设计灵感可能来源于自行车的钢管车把。
+  mentions: 3
+  status: candidate
+  figures: []
+- name: 霍恩街住宅
+  name_en: ''
+  names_in_text:
+  - 霍恩街住宅
+  type_hint: term
+  hint_by:
+  - 引号内术语
+  segments:
+  - c21.s04.p15
+  - c21.s04.p16
+  - c21.s04.p18
+  lines:
+  - 200
+  - 202
+  - 206
+  sample_sentence: 家具工作室拥有大量成功的设计作品，这些家具被放置于萨默菲尔德别墅、儿童之家试验基地以及1923年为包豪斯展会而设计建造的“霍恩街住宅”（Haus am Horn
+  mentions: 3
+  status: candidate
+  figures: []
+- name: 魏玛文化
+  name_en: ''
+  names_in_text:
+  - 魏玛文化
+  type_hint: procedure
+  hint_by:
+  - 词尾「文化」
+  segments:
+  - c21.s03.p13
+  - c21.s03.p16
+  - c21.s20.p01
+  lines:
+  - 70
+  - 84
+  - 600
+  sample_sentence: 他在《达达征服者》（Dada siegt）与《达达影院》（Dada Cino）上的其他蒙太奇作品也具有相似的神秘色彩。
+  mentions: 3
+  status: candidate
+  figures: []
+- name: 《工人画报》
+  name_en: ''
+  names_in_text:
+  - 《工人画报》
+  type_hint: publication
+  hint_by:
+  - 书名号
+  segments:
+  - c21.s18.p07
+  lines:
+  - 573
+  sample_sentence: 这两个图书协会的政治观点有着十分明显的差异，其核心思想就在德国共产党人和苏联的拥趸之间产生。
+  mentions: 2
+  status: candidate
+  figures: []
+- name: 《慕尼黑画报》
+  name_en: ''
+  names_in_text:
+  - 《慕尼黑画报》
+  type_hint: publication
+  hint_by:
+  - 书名号
+  segments:
+  - c21.s17.p05
+  - c21.s18.p07
+  lines:
+  - 540
+  - 573
+  sample_sentence: 科尔夫的主要竞争对手是《慕尼黑画报》驻柏林办公室的主编斯蒂凡·洛伦特（Stefan Lorant, 1901—1997）。
+  mentions: 2
+  status: candidate
+  figures: []
+- name: 《新版式》
+  name_en: ''
+  names_in_text:
+  - 《新版式》
+  type_hint: publication
+  hint_by:
+  - 书名号
+  segments:
+  - c21.s04.p20
+  - c21.s16.p04
+  lines:
+  - 210
+  - 511
+  sample_sentence: 较之而言，拜耳使用巨大的无衬线字体标题创造了一种具有鲜明现代风格的封面形式，这些字母都被交替地涂上了蓝色与红色（彩图08）。
+  mentions: 2
+  status: candidate
+  figures: []
+- name: 《新青年》
+  name_en: ''
+  names_in_text:
+  - 《新青年》
+  type_hint: publication
+  hint_by:
+  - 书名号
+  segments:
+  - c21.s03.p03
+  - c21.s18.p01
+  lines:
+  - 35
+  - 544
+  sample_sentence: 1917年年初，当理查德·胡尔森贝克（Richard Huelsenbeck）从苏黎世回到柏林后便带回了“达达”这个名字。
+  mentions: 2
+  status: candidate
+  figures: []
+- name: 《法兰克福记录者》
+  name_en: ''
+  names_in_text:
+  - 《法兰克福记录者》
+  type_hint: publication
+  hint_by:
+  - 书名号
+  segments:
+  - c21.s12.p06
+  - c21.s12.p07
+  lines:
+  - 385
+  - 387
+  sample_sentence: 人们还可以在《法兰克福记录者》(Frankfurt
+  mentions: 2
+  status: candidate
+  figures: []
+- name: 《红旗》
+  name_en: ''
+  names_in_text:
+  - 《红旗》
+  type_hint: publication
+  hint_by:
+  - 书名号
+  segments:
+  - c21.s18.p08
+  lines:
+  - 575
+  sample_sentence: 明岑贝格的宣传战略是建立一个广泛的左翼前沿阵线，同时在政治上传达对苏联共产国际和德国共产党的支持。
+  mentions: 2
+  status: candidate
+  figures: []
+- name: 乌托邦
+  name_en: ''
+  names_in_text:
+  - 乌托邦
+  type_hint: place
+  hint_by:
+  - 地名后缀「邦」
+  segments:
+  - c21.s04.p02
+  - c21.s20.p03
+  lines:
+  - 132
+  - 604
+  sample_sentence: 在包豪斯成立宣言中，他展现了自己的乌托邦理想。
+  mentions: 2
+  status: candidate
+  figures: []
+- name: 乌拉尔山脉
+  name_en: Ural Mountains
+  names_in_text:
+  - 乌拉尔山脉
+  - Ural Mountains
+  type_hint: place
+  hint_by:
+  - 中文名+括号英文名
+  - 地名后缀「山脉」
+  segments:
+  - c21.s12.p11
+  lines:
+  - 402
+  sample_sentence: 标示系统组合而成的城市整体环境设计项目。
+  mentions: 2
+  status: candidate
+  figures: []
+- name: 前工业
+  name_en: ''
+  names_in_text:
+  - 前工业
+  type_hint: procedure
+  hint_by:
+  - 词尾「工业」
+  segments:
+  - c21.s02.p03
+  - c21.s02.p04
+  lines:
+  - 21
+  - 23
+  sample_sentence: 波尔兹格将工业设计认定为无情的资本主义产物，也解释了战后大量左翼文化团体出现的原因，如左翼艺术与建筑家团体艺术委员会和激进艺术组织十一月学社（十一月组织），他们
+  mentions: 2
+  status: candidate
+  figures: []
+- name: 埃里希·迪克曼
+  name_en: Erich Dieckmann
+  names_in_text:
+  - 埃里希·迪克曼
+  - Erich Dieckmann
+  type_hint: person
+  hint_by:
+  - 中文名+括号英文名+生卒年1896—1944
+  segments:
+  - c21.s04.p17
+  - c21.s11.p03
+  lines:
+  - 204
+  - 363
+  sample_sentence: 在格罗皮乌斯的建筑设计搭档阿道夫·迈耶的帮助下，乔格·穆赫（Georg Muche, 1895—1987）设计的这所屋舍运用了德国当时最新的材料和厨房设备，与萨
+  mentions: 2
+  status: candidate
+  figures: []
+- name: 墨茨
+  name_en: ''
+  names_in_text:
+  - 墨茨
+  type_hint: term
+  hint_by:
+  - 引号内术语
+  segments:
+  - c21.s03.p21
+  - c21.s03.p22
+  lines:
+  - 99
+  - 101
+  sample_sentence: 库尔特·施维特斯（Kurt Schwitters, 1887—1949）是一位在出版《机械》时与凡·杜斯伯格通力合作的艺术家，他最为人所知的也许就是那些用废纸制
+  mentions: 2
+  status: candidate
+  figures: []
+- name: 弗雷德里克·温斯洛·泰勒
+  name_en: Frederick Winslow Taylor
+  names_in_text:
+  - 弗雷德里克·温斯洛·泰勒
+  - Frederick Winslow Taylor
+  type_hint: person
+  hint_by:
+  - 中文名+括号英文名
+  segments:
+  - c21.s02.p06
+  - c21.s05.p03
+  lines:
+  - 27
+  - 220
+  sample_sentence: 在制造联盟之内，陶特和格罗皮乌斯是不断对组织内传统思想发出挑战的激进派代表。
+  mentions: 2
+  status: candidate
+  figures: []
+- name: 德国图书印刷大师学校
+  name_en: Master School for German Book Printers
+  names_in_text:
+  - 德国图书印刷大师学校
+  - Master School for German Book Printers
+  type_hint: term
+  hint_by:
+  - 引号内术语
+  - 中文名+括号英文名
+  segments:
+  - c21.s15.p03
+  - c21.s16.p02
+  lines:
+  - 487
+  - 507
+  sample_sentence: 1926年，伦纳离开法兰克福前往慕尼黑，在那里他成为为印刷商业服务的图形艺术职业学校（Graphische Berufsschule）的校长。
+  mentions: 2
+  status: candidate
+  figures: []
+- name: 树蛙
+  name_en: ''
+  names_in_text:
+  - 树蛙
+  type_hint: term
+  hint_by:
+  - 引号内术语
+  segments:
+  - c21.s06.p09
+  - c21.s06.p10
+  lines:
+  - 258
+  - 260
+  sample_sentence: 欧宝在 1909 年设计的 “医生汽车”（Doctor's Car）标志着其在廉价汽车领域中所做的第一步探索。
+  mentions: 2
+  status: candidate
+  figures: []
+- name: 海报风
+  name_en: ''
+  names_in_text:
+  - 海报风
+  type_hint: term
+  hint_by:
+  - 引号内术语
+  segments:
+  - c21.s06.p06
+  - c21.s14.p06
+  lines:
+  - 247
+  - 459
+  sample_sentence: 德国的戴姆勒奔驰公司是最早研发出全冲程引擎的汽车生产商，但他们从未想象过汽车能成为大工业产品，而亨利·福特却在汽车生产中引进了流水线，从而开创了廉价汽车的生产方
+  mentions: 2
+  status: candidate
+  figures: []
+- name: 第一国际达达展
+  name_en: ''
+  names_in_text:
+  - 第一国际达达展
+  type_hint: term
+  hint_by:
+  - 引号内术语
+  segments:
+  - c21.s03.p14
+  - c21.s03.p15
+  lines:
+  - 80
+  - 82
+  sample_sentence: 1920年的夏天，柏林达达派走到了顶点。
+  mentions: 2
+  status: candidate
+  figures: []
+- name: 蒂姆
+  name_en: Tim
+  names_in_text:
+  - 蒂姆
+  - Tim
+  - Tim N. Gidal
+  type_hint: person
+  hint_by:
+  - 中文名+括号英文名+生卒年1900—1996
+  - 中文名+括号英文名
+  segments:
+  - c21.s17.p04
+  - c21.s20.p04
+  lines:
+  - 538
+  - 606
+  sample_sentence: 为科尔夫及其他杂志工作的摄影记者包括艾瑞克·萨洛蒙（Eric Salomon, 1886—1944）、蒂姆（Tim, 1900—1996）、乔格·锡达尔（Geo
+  mentions: 2
+  status: candidate
+  figures: []
+- name: 蒙太奇技术
+  name_en: ''
+  names_in_text:
+  - 蒙太奇技术
+  type_hint: procedure
+  hint_by:
+  - 词尾「技术」
+  segments:
+  - c21.s03.p07
+  - c21.s16.p07
+  lines:
+  - 54
+  - 517
+  sample_sentence: 达达主义的风格可能并不统一，但“达达们”却善于通过使用一定的技术，如用蒙太奇来表达自己对魏玛共和国政治及文化价值的强烈不满。
+  mentions: 2
+  status: candidate
+  figures: []
+- name: 诺伊兰
+  name_en: ''
+  names_in_text:
+  - 诺伊兰
+  type_hint: term
+  hint_by:
+  - 引号内术语
+  segments:
+  - c21.s15.p05
+  lines:
+  - 499
+  sample_sentence: 1923年，在设计“卡贝尔”数年之前，柯赫曾亲自切削冲压机，创造了一款名为“诺伊兰”（Neuland）的薄型无衬线黑体字母表，当字母组成一整块文本时，这种有着粗
+  mentions: 2
+  status: candidate
+  figures: []
+- name: 达达
+  name_en: ''
+  names_in_text:
+  - 达达
+  type_hint: term
+  hint_by:
+  - 引号内术语
+  segments:
+  - c21.s03.p03
+  - c21.s03.p15
+  lines:
+  - 35
+  - 82
+  sample_sentence: 1917年年初，当理查德·胡尔森贝克（Richard Huelsenbeck）从苏黎世回到柏林后便带回了“达达”这个名字。
+  mentions: 2
+  status: candidate
+  figures: []
+- name: 魏玛时代
+  name_en: ''
+  names_in_text:
+  - 魏玛时代
+  type_hint: term
+  hint_by:
+  - 词尾「时代」
+  segments:
+  - c21.s16.p08
+  - c21.s20.p01
+  lines:
+  - 526
+  - 600
+  sample_sentence: 1928年，库尔特·施维特斯创立了“新广告设计师环（circle of new advertising designers）”，这个团体内的设计师都对新版式推崇
+  mentions: 2
+  status: candidate
+  figures: []
+- name: DIN
+  name_en: ''
+  names_in_text:
+  - DIN
+  type_hint: term
+  hint_by:
+  - 引号内术语
+  segments:
+  - c21.s05.p03
+  lines:
+  - 220
+  sample_sentence: 至于为什么20世纪20年代德国大型公司对设计的关注度远不如战前的通用电气公司，弗雷德里克·温斯洛·泰勒（Frederick Winslow Taylor）在他的
+  mentions: 1
+  status: candidate
+  figures: []
+- name: Signum
+  name_en: ''
+  names_in_text:
+  - Signum
+  type_hint: term
+  hint_by:
+  - 引号内术语
+  segments:
+  - c21.s18.p06
+  lines:
+  - 571
+  sample_sentence: City”和“Signum”）。
+  mentions: 1
+  status: candidate
+  figures: []
+- name: 《20 世纪的代表性设计师》
+  name_en: ''
+  names_in_text:
+  - 《20 世纪的代表性设计师》
+  type_hint: publication
+  hint_by:
+  - 书名号
+  segments:
+  - c21.s20.p04
+  lines:
+  - 606
+  sample_sentence: Sebastian Carter 在《20 世纪的代表性设计师》（Twentieth Century Type Designers）中介绍了版式设计师鲁道夫·柯
+  mentions: 1
+  status: candidate
+  figures: []
+- name: 《20 世纪的功能性图像设计》
+  name_en: ''
+  names_in_text:
+  - 《20 世纪的功能性图像设计》
+  type_hint: publication
+  hint_by:
+  - 书名号
+  segments:
+  - c21.s20.p03
+  lines:
+  - 604
+  sample_sentence: 在有关于魏玛共和国图像设计的专题研究中，最具前沿性的著作当属 Eckhard Neumann 的《20 世纪的功能性图像设计》（Functional Graph
+  mentions: 1
+  status: candidate
+  figures: []
+- name: 《为了声音》
+  name_en: ''
+  names_in_text:
+  - 《为了声音》
+  type_hint: publication
+  hint_by:
+  - 书名号
+  segments:
+  - c21.s16.p01
+  lines:
+  - 505
+  sample_sentence: 扬·奇肖尔德是“新版式”的主要倡导者，这是现代图像设计的准则所在。
+  mentions: 1
+  status: candidate
+  figures: []
+- name: 《乌托邦的奋斗：罗德琴科、李西茨基、莫霍利·纳吉，1917—1946》
+  name_en: ''
+  names_in_text:
+  - 《乌托邦的奋斗：罗德琴科、李西茨基、莫霍利·纳吉，1917—1946》
+  type_hint: publication
+  hint_by:
+  - 书名号
+  segments:
+  - c21.s20.p03
+  lines:
+  - 604
+  sample_sentence: 在有关于魏玛共和国图像设计的专题研究中，最具前沿性的著作当属 Eckhard Neumann 的《20 世纪的功能性图像设计》（Functional Graph
+  mentions: 1
+  status: candidate
+  figures: []
+- name: 《保罗·伦纳：版式的艺术》
+  name_en: ''
+  names_in_text:
+  - 《保罗·伦纳：版式的艺术》
+  type_hint: publication
+  hint_by:
+  - 书名号
+  segments:
+  - c21.s20.p04
+  lines:
+  - 606
+  sample_sentence: Sebastian Carter 在《20 世纪的代表性设计师》（Twentieth Century Type Designers）中介绍了版式设计师鲁道夫·柯
+  mentions: 1
+  status: candidate
+  figures: []
+- name: 《先锋派页面设计，1900—1950》
+  name_en: ''
+  names_in_text:
+  - 《先锋派页面设计，1900—1950》
+  type_hint: publication
+  hint_by:
+  - 书名号
+  segments:
+  - c21.s20.p03
+  lines:
+  - 604
+  sample_sentence: 在有关于魏玛共和国图像设计的专题研究中，最具前沿性的著作当属 Eckhard Neumann 的《20 世纪的功能性图像设计》（Functional Graph
+  mentions: 1
+  status: candidate
+  figures: []
+- name: 《关于两个正方形》
+  name_en: ''
+  names_in_text:
+  - 《关于两个正方形》
+  type_hint: publication
+  hint_by:
+  - 书名号
+  segments:
+  - c21.s16.p01
+  lines:
+  - 505
+  sample_sentence: 扬·奇肖尔德是“新版式”的主要倡导者，这是现代图像设计的准则所在。
+  mentions: 1
+  status: candidate
+  figures: []
+- name: 《写生教学》
+  name_en: ''
+  names_in_text:
+  - 《写生教学》
+  type_hint: publication
+  hint_by:
+  - 书名号
+  segments:
+  - c21.s08.p14
+  lines:
+  - 337
+  sample_sentence: 在包豪斯迁至德绍之前，格罗皮乌斯曾要求莫霍利·纳吉与其合作编辑一套有关于包豪斯的系列丛书，这套丛书将全面地介绍包豪斯，其中既包括包豪斯教师们的思想与理念，也对现
+  mentions: 1
+  status: candidate
+  figures: []
+- name: 《别在混乱中扼死新生的自由和你的兄弟，你的孩子会挨饿》
+  name_en: ''
+  names_in_text:
+  - 《别在混乱中扼死新生的自由和你的兄弟，你的孩子会挨饿》
+  type_hint: publication
+  hint_by:
+  - 书名号
+  segments:
+  - c21.s01.p01
+  lines:
+  - 7
+  sample_sentence: 德国在第一次世界大战失利后，德皇威廉二世（Kaiser Wilhelm II）出逃至荷兰，这终结了自1871年德国建国后延续了两代的君主政权。
+  mentions: 1
+  status: candidate
+  figures: []
+- name: 《包豪斯》
+  name_en: ''
+  names_in_text:
+  - 《包豪斯》
+  type_hint: publication
+  hint_by:
+  - 书名号
+  segments:
+  - c21.s20.p02
+  lines:
+  - 602
+  sample_sentence: 有关于包豪斯的文献可谓卷帙浩繁，在此，笔者仅选择了其中极少数的研究成果。
+  mentions: 1
+  status: candidate
+  figures: []
+- name: 《包豪斯和包豪斯的人们》
+  name_en: ''
+  names_in_text:
+  - 《包豪斯和包豪斯的人们》
+  type_hint: publication
+  hint_by:
+  - 书名号
+  segments:
+  - c21.s20.p02
+  lines:
+  - 602
+  sample_sentence: 有关于包豪斯的文献可谓卷帙浩繁，在此，笔者仅选择了其中极少数的研究成果。
+  mentions: 1
+  status: candidate
+  figures: []
+- name: 《包豪斯现代社会主义：追随与崇拜》
+  name_en: ''
+  names_in_text:
+  - 《包豪斯现代社会主义：追随与崇拜》
+  type_hint: publication
+  hint_by:
+  - 书名号
+  segments:
+  - c21.s20.p02
+  lines:
+  - 602
+  sample_sentence: 有关于包豪斯的文献可谓卷帙浩繁，在此，笔者仅选择了其中极少数的研究成果。
+  mentions: 1
+  status: candidate
+  figures: []
+- name: 《包豪斯：魏玛、德绍、柏林、芝加哥》
+  name_en: ''
+  names_in_text:
+  - 《包豪斯：魏玛、德绍、柏林、芝加哥》
+  type_hint: publication
+  hint_by:
+  - 书名号
+  segments:
+  - c21.s20.p02
+  lines:
+  - 602
+  sample_sentence: 有关于包豪斯的文献可谓卷帙浩繁，在此，笔者仅选择了其中极少数的研究成果。
+  mentions: 1
+  status: candidate
+  figures: []
+- name: 《印刷信息》
+  name_en: ''
+  names_in_text:
+  - 《印刷信息》
+  type_hint: publication
+  hint_by:
+  - 书名号
+  segments:
+  - c21.s08.p10
+  lines:
+  - 326
+  sample_sentence: 赫伯特·拜耳将绘画作坊改变为以海报、广告和宣传资料为对象的现代设计工作室，他负责整个包豪斯所有的图像设计工作，其中包括文具、手册和日程表。
+  mentions: 1
+  status: candidate
+  figures: []
+- name: 《友好》
+  name_en: ''
+  names_in_text:
+  - 《友好》
+  type_hint: publication
+  hint_by:
+  - 书名号
+  segments:
+  - c21.s17.p02
+  lines:
+  - 534
+  sample_sentence: Hamburger Illustrierte）、《斯图加特画报》（Die Stuttgarter Illustrierte）以及法兰克福的《布拉特画报》（Ill
+  mentions: 1
+  status: candidate
+  figures: []
+- name: 《反对者》
+  name_en: ''
+  names_in_text:
+  - 《反对者》
+  type_hint: publication
+  hint_by:
+  - 书名号
+  segments:
+  - c21.s18.p01
+  lines:
+  - 544
+  sample_sentence: 魏玛共和国的左翼图像设计最初与达达运动有着紧密的联系，较早对政府发表批判意见的出版物是《新青年》（Neue Jugend）与《人人足球》（Jederman se
+  mentions: 1
+  status: candidate
+  figures: []
+- name: 《哈雷艺术和设计学院：德国艺术史，1915—1933》
+  name_en: ''
+  names_in_text:
+  - 《哈雷艺术和设计学院：德国艺术史，1915—1933》
+  type_hint: publication
+  hint_by:
+  - 书名号
+  segments:
+  - c21.s20.p02
+  lines:
+  - 602
+  sample_sentence: 有关于包豪斯的文献可谓卷帙浩繁，在此，笔者仅选择了其中极少数的研究成果。
+  mentions: 1
+  status: candidate
+  figures: []
+- name: 《国际广告艺术》
+  name_en: ''
+  names_in_text:
+  - 《国际广告艺术》
+  type_hint: publication
+  hint_by:
+  - 书名号
+  segments:
+  - c21.s14.p11
+  lines:
+  - 469
+  sample_sentence: 德国的商业艺术从《国际广告艺术》(Gebrauchsgraphik，译者注：这本杂志的英文 名为 International Advertising Art）的
+  mentions: 1
+  status: candidate
+  figures: []
+- name: 《图像设计在德国，1890—1945》
+  name_en: ''
+  names_in_text:
+  - 《图像设计在德国，1890—1945》
+  type_hint: publication
+  hint_by:
+  - 书名号
+  segments:
+  - c21.s20.p03
+  lines:
+  - 604
+  sample_sentence: 在有关于魏玛共和国图像设计的专题研究中，最具前沿性的著作当属 Eckhard Neumann 的《20 世纪的功能性图像设计》（Functional Graph
+  mentions: 1
+  status: candidate
+  figures: []
+- name: 《图片邮报》
+  name_en: ''
+  names_in_text:
+  - 《图片邮报》
+  type_hint: publication
+  hint_by:
+  - 书名号
+  segments:
+  - c21.s17.p05
+  lines:
+  - 540
+  sample_sentence: 科尔夫的主要竞争对手是《慕尼黑画报》驻柏林办公室的主编斯蒂凡·洛伦特（Stefan Lorant, 1901—1997）。
+  mentions: 1
+  status: candidate
+  figures: []
+- name: 《城市的解散》
+  name_en: ''
+  names_in_text:
+  - 《城市的解散》
+  type_hint: publication
+  hint_by:
+  - 书名号
+  segments:
+  - c21.s02.p05
+  lines:
+  - 25
+  sample_sentence: 在工作者协会中，格罗皮乌斯与协会的创建者之一建筑师布朗诺·陶特（Bruno Taut, 1880—1938）观点一致。
+  mentions: 1
+  status: candidate
+  figures: []
+- name: 《塔特林在家中》
+  name_en: ''
+  names_in_text:
+  - 《塔特林在家中》
+  type_hint: publication
+  hint_by:
+  - 书名号
+  segments:
+  - c21.s03.p12
+  lines:
+  - 68
+  sample_sentence: 1920年，他创作的《塔特林在家中》（Tatlin at Home）描绘了一个有着机械大脑的男子，这幅作品的名称指向那位设计了第三国际纪念塔的苏俄艺术家塔特林，
+  mentions: 1
+  status: candidate
+  figures:
+  - 图21.03
+- name: 《墙上的鬼脸：反布尔什维克的海报和媚俗的辩论（设计期刊14，1998年夏第2期）》
+  name_en: ''
+  names_in_text:
+  - 《墙上的鬼脸：反布尔什维克的海报和媚俗的辩论（设计期刊14，1998年夏第2期）》
+  type_hint: publication
+  hint_by:
+  - 书名号
+  segments:
+  - c21.s20.p03
+  lines:
+  - 604
+  sample_sentence: 在有关于魏玛共和国图像设计的专题研究中，最具前沿性的著作当属 Eckhard Neumann 的《20 世纪的功能性图像设计》（Functional Graph
+  mentions: 1
+  status: candidate
+  figures: []
+- name: 《墨茨的流亡和超越：20 世纪的先锋派杂志设计》
+  name_en: ''
+  names_in_text:
+  - 《墨茨的流亡和超越：20 世纪的先锋派杂志设计》
+  type_hint: publication
+  hint_by:
+  - 书名号
+  segments:
+  - c21.s20.p03
+  lines:
+  - 604
+  sample_sentence: 在有关于魏玛共和国图像设计的专题研究中，最具前沿性的著作当属 Eckhard Neumann 的《20 世纪的功能性图像设计》（Functional Graph
+  mentions: 1
+  status: candidate
+  figures: []
+- name: 《失败》
+  name_en: ''
+  names_in_text:
+  - 《失败》
+  type_hint: publication
+  hint_by:
+  - 书名号
+  segments:
+  - c21.s18.p01
+  lines:
+  - 544
+  sample_sentence: 魏玛共和国的左翼图像设计最初与达达运动有着紧密的联系，较早对政府发表批判意见的出版物是《新青年》（Neue Jugend）与《人人足球》（Jederman se
+  mentions: 1
+  status: candidate
+  figures: []
+- name: 《奥赛罗》
+  name_en: ''
+  names_in_text:
+  - 《奥赛罗》
+  type_hint: publication
+  hint_by:
+  - 书名号
+  segments:
+  - c21.s15.p05
+  lines:
+  - 499
+  sample_sentence: 1923年，在设计“卡贝尔”数年之前，柯赫曾亲自切削冲压机，创造了一款名为“诺伊兰”（Neuland）的薄型无衬线黑体字母表，当字母组成一整块文本时，这种有着粗
+  mentions: 1
+  status: candidate
+  figures: []
+- name: 《女士》
+  name_en: ''
+  names_in_text:
+  - 《女士》
+  type_hint: publication
+  hint_by:
+  - 书名号
+  segments:
+  - c21.s17.p02
+  lines:
+  - 534
+  sample_sentence: Hamburger Illustrierte）、《斯图加特画报》（Die Stuttgarter Illustrierte）以及法兰克福的《布拉特画报》（Ill
+  mentions: 1
+  status: candidate
+  figures: []
+- name: 《布拉特画报》
+  name_en: ''
+  names_in_text:
+  - 《布拉特画报》
+  type_hint: publication
+  hint_by:
+  - 书名号
+  segments:
+  - c21.s17.p02
+  lines:
+  - 534
+  sample_sentence: Hamburger Illustrierte）、《斯图加特画报》（Die Stuttgarter Illustrierte）以及法兰克福的《布拉特画报》（Ill
+  mentions: 1
+  status: candidate
+  figures: []
+- name: 《德国现代：从威廉时期到魏玛时期的图像设计》
+  name_en: ''
+  names_in_text:
+  - 《德国现代：从威廉时期到魏玛时期的图像设计》
+  type_hint: publication
+  hint_by:
+  - 书名号
+  segments:
+  - c21.s20.p03
+  lines:
+  - 604
+  sample_sentence: 在有关于魏玛共和国图像设计的专题研究中，最具前沿性的著作当属 Eckhard Neumann 的《20 世纪的功能性图像设计》（Functional Graph
+  mentions: 1
+  status: candidate
+  figures: []
+- name: 《德国设计的历史：产品设计经验，20世纪家具设计》
+  name_en: ''
+  names_in_text:
+  - 《德国设计的历史：产品设计经验，20世纪家具设计》
+  type_hint: publication
+  hint_by:
+  - 书名号
+  segments:
+  - c21.s20.p01
+  lines:
+  - 600
+  sample_sentence: 约翰·威利（John Willett）撰写的《魏玛时代的艺术和政治：新的清醒，1917—1933》（Art and Politics in the Weimar
+  mentions: 1
+  status: candidate
+  figures: []
+- name: 《德意志制造联盟：工艺美术中的政治改革》
+  name_en: ''
+  names_in_text:
+  - 《德意志制造联盟：工艺美术中的政治改革》
+  type_hint: publication
+  hint_by:
+  - 书名号
+  segments:
+  - c21.s20.p01
+  lines:
+  - 600
+  sample_sentence: 约翰·威利（John Willett）撰写的《魏玛时代的艺术和政治：新的清醒，1917—1933》（Art and Politics in the Weimar
+  mentions: 1
+  status: candidate
+  figures: []
+- name: 《扬·奇肖尔德：版式设计师》
+  name_en: ''
+  names_in_text:
+  - 《扬·奇肖尔德：版式设计师》
+  type_hint: publication
+  hint_by:
+  - 书名号
+  segments:
+  - c21.s20.p04
+  lines:
+  - 606
+  sample_sentence: Sebastian Carter 在《20 世纪的代表性设计师》（Twentieth Century Type Designers）中介绍了版式设计师鲁道夫·柯
+  mentions: 1
+  status: candidate
+  figures: []
+- name: 《抽象世界》
+  name_en: ''
+  names_in_text:
+  - 《抽象世界》
+  type_hint: publication
+  hint_by:
+  - 书名号
+  segments:
+  - c21.s08.p14
+  lines:
+  - 337
+  sample_sentence: 在包豪斯迁至德绍之前，格罗皮乌斯曾要求莫霍利·纳吉与其合作编辑一套有关于包豪斯的系列丛书，这套丛书将全面地介绍包豪斯，其中既包括包豪斯教师们的思想与理念，也对现
+  mentions: 1
+  status: candidate
+  figures: []
+- name: 《斯图加特画报》
+  name_en: ''
+  names_in_text:
+  - 《斯图加特画报》
+  type_hint: publication
+  hint_by:
+  - 书名号
+  segments:
+  - c21.s17.p02
+  lines:
+  - 534
+  sample_sentence: Hamburger Illustrierte）、《斯图加特画报》（Die Stuttgarter Illustrierte）以及法兰克福的《布拉特画报》（Ill
+  mentions: 1
+  status: candidate
+  figures: []
+- name: 《新俄罗斯》
+  name_en: ''
+  names_in_text:
+  - 《新俄罗斯》
+  type_hint: publication
+  hint_by:
+  - 书名号
+  segments:
+  - c21.s18.p08
+  lines:
+  - 575
+  sample_sentence: 明岑贝格的宣传战略是建立一个广泛的左翼前沿阵线，同时在政治上传达对苏联共产国际和德国共产党的支持。
+  mentions: 1
+  status: candidate
+  figures: []
+- name: 《新家政：家庭管理中的效率研究》
+  name_en: ''
+  names_in_text:
+  - 《新家政：家庭管理中的效率研究》
+  type_hint: publication
+  hint_by:
+  - 书名号
+  segments:
+  - c21.s12.p08
+  lines:
+  - 389
+  sample_sentence: 法兰克福厨房是这些公寓中的代表，其设计师玛格丽特·许特·利霍茨基（Grete Schütte-Lihotzky, 1897—2000，译者注：大部分文献记载的法
+  mentions: 1
+  status: candidate
+  figures: []
+- name: 《新建筑，新设计：新法兰克福/新的城市。从1926年至1933年的一本杂志》
+  name_en: ''
+  names_in_text:
+  - 《新建筑，新设计：新法兰克福/新的城市。从1926年至1933年的一本杂志》
+  type_hint: publication
+  hint_by:
+  - 书名号
+  segments:
+  - c21.s20.p01
+  lines:
+  - 600
+  sample_sentence: 约翰·威利（John Willett）撰写的《魏玛时代的艺术和政治：新的清醒，1917—1933》（Art and Politics in the Weimar
+  mentions: 1
+  status: candidate
+  figures: []
+- name: 《无名女人》
+  name_en: ''
+  names_in_text:
+  - 《无名女人》
+  type_hint: publication
+  hint_by:
+  - 书名号
+  segments:
+  - c21.s16.p03
+  lines:
+  - 509
+  sample_sentence: 他在为乔格·雅各比（Georg Jacoby）的海报《无名女人》（Die Frau ohne Namen）中运用了折角线与电影中的截图，这些自消失点扩散开来的线
+  mentions: 1
+  status: candidate
+  figures: []
+- name: 《日报》
+  name_en: ''
+  names_in_text:
+  - 《日报》
+  type_hint: publication
+  hint_by:
+  - 书名号
+  segments:
+  - c21.s03.p07
+  lines:
+  - 54
+  sample_sentence: 达达主义的风格可能并不统一，但“达达们”却善于通过使用一定的技术，如用蒙太奇来表达自己对魏玛共和国政治及文化价值的强烈不满。
+  mentions: 1
+  status: candidate
+  figures: []
+- name: 《柏林190C—1933：建筑和设计》
+  name_en: ''
+  names_in_text:
+  - 《柏林190C—1933：建筑和设计》
+  type_hint: publication
+  hint_by:
+  - 书名号
+  segments:
+  - c21.s20.p01
+  lines:
+  - 600
+  sample_sentence: 约翰·威利（John Willett）撰写的《魏玛时代的艺术和政治：新的清醒，1917—1933》（Art and Politics in the Weimar
+  mentions: 1
+  status: candidate
+  figures: []
+- name: 《棍棒》
+  name_en: ''
+  names_in_text:
+  - 《棍棒》
+  type_hint: publication
+  hint_by:
+  - 书名号
+  segments:
+  - c21.s18.p08
+  lines:
+  - 575
+  sample_sentence: 明岑贝格的宣传战略是建立一个广泛的左翼前沿阵线，同时在政治上传达对苏联共产国际和德国共产党的支持。
+  mentions: 1
+  status: candidate
+  figures: []
+- name: 《死亡记分牌》
+  name_en: ''
+  names_in_text:
+  - 《死亡记分牌》
+  type_hint: publication
+  hint_by:
+  - 书名号
+  segments:
+  - c21.s14.p07
+  lines:
+  - 461
+  sample_sentence: 虽然绝大多数商业艺术家都是男性，但仅有的几位女性也十分活跃，其中最重要的当属居住于德累斯顿的朵拉·蒙克梅耶·科蒂（Dora Mönkmeyer Corty, 1
+  mentions: 1
+  status: candidate
+  figures: []
+- name: 《汉堡画报》
+  name_en: ''
+  names_in_text:
+  - 《汉堡画报》
+  type_hint: publication
+  hint_by:
+  - 书名号
+  segments:
+  - c21.s17.p01
+  lines:
+  - 532
+  sample_sentence: 在20世纪20年代，魏玛的大众传媒以一种特殊的速度增长，德国的报纸和杂志比世界上任何其他国家都多。
+  mentions: 1
+  status: candidate
+  figures: []
+- name: 《注视》
+  name_en: ''
+  names_in_text:
+  - 《注视》
+  type_hint: publication
+  hint_by:
+  - 书名号
+  segments:
+  - c21.s16.p08
+  lines:
+  - 526
+  sample_sentence: 1928年，库尔特·施维特斯创立了“新广告设计师环（circle of new advertising designers）”，这个团体内的设计师都对新版式推崇
+  mentions: 1
+  status: candidate
+  figures:
+  - 图21.25
+- name: 《演讲与写作》
+  name_en: ''
+  names_in_text:
+  - 《演讲与写作》
+  type_hint: publication
+  hint_by:
+  - 书名号
+  segments:
+  - c21.s08.p11
+  lines:
+  - 331
+  sample_sentence: 尔特·博斯曼博士(Dr. Walter Portsmann)的意见，他在1920年出版的专著《演讲与写作》（Sprach und Schrift）中认为大写字母
+  mentions: 1
+  status: candidate
+  figures: []
+- name: 《点线面》
+  name_en: ''
+  names_in_text:
+  - 《点线面》
+  type_hint: publication
+  hint_by:
+  - 书名号
+  segments:
+  - c21.s08.p14
+  lines:
+  - 337
+  sample_sentence: 在包豪斯迁至德绍之前，格罗皮乌斯曾要求莫霍利·纳吉与其合作编辑一套有关于包豪斯的系列丛书，这套丛书将全面地介绍包豪斯，其中既包括包豪斯教师们的思想与理念，也对现
+  mentions: 1
+  status: candidate
+  figures: []
+- name: 《照片与社会》
+  name_en: ''
+  names_in_text:
+  - 《照片与社会》
+  type_hint: publication
+  hint_by:
+  - 书名号
+  segments:
+  - c21.s20.p04
+  lines:
+  - 606
+  sample_sentence: Sebastian Carter 在《20 世纪的代表性设计师》（Twentieth Century Type Designers）中介绍了版式设计师鲁道夫·柯
+  mentions: 1
+  status: candidate
+  figures: []
+- name: 《版式传播》
+  name_en: ''
+  names_in_text:
+  - 《版式传播》
+  type_hint: publication
+  hint_by:
+  - 书名号
+  segments:
+  - c21.s16.p01
+  lines:
+  - 505
+  sample_sentence: 扬·奇肖尔德是“新版式”的主要倡导者，这是现代图像设计的准则所在。
+  mentions: 1
+  status: candidate
+  figures: []
+- name: 《版式形貌》
+  name_en: ''
+  names_in_text:
+  - 《版式形貌》
+  type_hint: publication
+  hint_by:
+  - 书名号
+  segments:
+  - c21.s03.p22
+  lines:
+  - 101
+  sample_sentence: 在与杜斯伯格、李西茨基和莫霍利·纳吉的交往中，施维特斯逐渐对印刷产生了兴趣，在完成“墨茨”运动后，他于1923年开始不定期出版一本同名的在小范围内流传的杂志，与
+  mentions: 1
+  status: candidate
+  figures: []
+- name: 《版式设计师扬·奇肖尔德的生活与工作》
+  name_en: ''
+  names_in_text:
+  - 《版式设计师扬·奇肖尔德的生活与工作》
+  type_hint: publication
+  hint_by:
+  - 书名号
+  segments:
+  - c21.s20.p04
+  lines:
+  - 606
+  sample_sentence: Sebastian Carter 在《20 世纪的代表性设计师》（Twentieth Century Type Designers）中介绍了版式设计师鲁道夫·柯
+  mentions: 1
+  status: candidate
+  figures: []
+- name: 《现代摄影报道：起源与演化，1910—1933》
+  name_en: ''
+  names_in_text:
+  - 《现代摄影报道：起源与演化，1910—1933》
+  type_hint: publication
+  hint_by:
+  - 书名号
+  segments:
+  - c21.s20.p04
+  lines:
+  - 606
+  sample_sentence: Sebastian Carter 在《20 世纪的代表性设计师》（Twentieth Century Type Designers）中介绍了版式设计师鲁道夫·柯
+  mentions: 1
+  status: candidate
+  figures: []
+- name: 《生活》
+  name_en: ''
+  names_in_text:
+  - 《生活》
+  type_hint: publication
+  hint_by:
+  - 书名号
+  segments:
+  - c21.s17.p05
+  lines:
+  - 540
+  sample_sentence: 科尔夫的主要竞争对手是《慕尼黑画报》驻柏林办公室的主编斯蒂凡·洛伦特（Stefan Lorant, 1901—1997）。
+  mentions: 1
+  status: candidate
+  figures: []
+- name: 《用达达牌厨刀割 掉德国最后的魏玛冗余文化时代》
+  name_en: ''
+  names_in_text:
+  - 《用达达牌厨刀割 掉德国最后的魏玛冗余文化时代》
+  type_hint: publication
+  hint_by:
+  - 书名号
+  segments:
+  - c21.s03.p13
+  lines:
+  - 70
+  sample_sentence: 他在《达达征服者》（Dada siegt）与《达达影院》（Dada Cino）上的其他蒙太奇作品也具有相似的神秘色彩。
+  mentions: 1
+  status: candidate
+  figures: []
+- name: 《科隆画报》
+  name_en: ''
+  names_in_text:
+  - 《科隆画报》
+  type_hint: publication
+  hint_by:
+  - 书名号
+  segments:
+  - c21.s17.p01
+  lines:
+  - 532
+  sample_sentence: 在20世纪20年代，魏玛的大众传媒以一种特殊的速度增长，德国的报纸和杂志比世界上任何其他国家都多。
+  mentions: 1
+  status: candidate
+  figures: []
+- name: 《竞技》
+  name_en: ''
+  names_in_text:
+  - 《竞技》
+  type_hint: publication
+  hint_by:
+  - 书名号
+  segments:
+  - c21.s17.p02
+  lines:
+  - 534
+  sample_sentence: Hamburger Illustrierte）、《斯图加特画报》（Die Stuttgarter Illustrierte）以及法兰克福的《布拉特画报》（Ill
+  mentions: 1
+  status: candidate
+  figures: []
+- name: 《管理与意识：国际科学管理运动的遗产》
+  name_en: ''
+  names_in_text:
+  - 《管理与意识：国际科学管理运动的遗产》
+  type_hint: publication
+  hint_by:
+  - 书名号
+  segments:
+  - c21.s20.p01
+  lines:
+  - 600
+  sample_sentence: 约翰·威利（John Willett）撰写的《魏玛时代的艺术和政治：新的清醒，1917—1933》（Art and Politics in the Weimar
+  mentions: 1
+  status: candidate
+  figures: []
+- name: 《约翰·哈特菲尔德》
+  name_en: ''
+  names_in_text:
+  - 《约翰·哈特菲尔德》
+  type_hint: publication
+  hint_by:
+  - 书名号
+  segments:
+  - c21.s20.p04
+  lines:
+  - 606
+  sample_sentence: Sebastian Carter 在《20 世纪的代表性设计师》（Twentieth Century Type Designers）中介绍了版式设计师鲁道夫·柯
+  mentions: 1
+  status: candidate
+  figures: []
+- name: 《绘画摄影》
+  name_en: ''
+  names_in_text:
+  - 《绘画摄影》
+  type_hint: publication
+  hint_by:
+  - 书名号
+  segments:
+  - c21.s08.p14
+  lines:
+  - 337
+  sample_sentence: 在包豪斯迁至德绍之前，格罗皮乌斯曾要求莫霍利·纳吉与其合作编辑一套有关于包豪斯的系列丛书，这套丛书将全面地介绍包豪斯，其中既包括包豪斯教师们的思想与理念，也对现
+  mentions: 1
+  status: candidate
+  figures: []
+- name: 《艺术是可以印刷的》
+  name_en: ''
+  names_in_text:
+  - 《艺术是可以印刷的》
+  type_hint: publication
+  hint_by:
+  - 书名号
+  segments:
+  - c21.s20.p03
+  lines:
+  - 604
+  sample_sentence: 在有关于魏玛共和国图像设计的专题研究中，最具前沿性的著作当属 Eckhard Neumann 的《20 世纪的功能性图像设计》（Functional Graph
+  mentions: 1
+  status: candidate
+  figures: []
+- name: 《苏联画报》
+  name_en: ''
+  names_in_text:
+  - 《苏联画报》
+  type_hint: publication
+  hint_by:
+  - 书名号
+  segments:
+  - c21.s18.p07
+  lines:
+  - 573
+  sample_sentence: 这两个图书协会的政治观点有着十分明显的差异，其核心思想就在德国共产党人和苏联的拥趸之间产生。
+  mentions: 1
+  status: candidate
+  figures: []
+- name: 《莉莉·赖希：设计师和建筑师》
+  name_en: ''
+  names_in_text:
+  - 《莉莉·赖希：设计师和建筑师》
+  type_hint: publication
+  hint_by:
+  - 书名号
+  segments:
+  - c21.s20.p01
+  lines:
+  - 600
+  sample_sentence: 约翰·威利（John Willett）撰写的《魏玛时代的艺术和政治：新的清醒，1917—1933》（Art and Politics in the Weimar
+  mentions: 1
+  status: candidate
+  figures: []
+- name: 《超人阿道夫，吞下金子并喷出锡》
+  name_en: ''
+  names_in_text:
+  - 《超人阿道夫，吞下金子并喷出锡》
+  type_hint: publication
+  hint_by:
+  - 书名号
+  segments:
+  - c21.s18.p09
+  lines:
+  - 577
+  sample_sentence: 1930年，哈特菲尔德开始为发行量已达到45万册的AIZ杂志工作，他创造的蒙太奇图配文方式不仅被用于封面设计，还可单独用于封底。
+  mentions: 1
+  status: candidate
+  figures: []
+- name: 《路德维希·霍尔维恩》
+  name_en: ''
+  names_in_text:
+  - 《路德维希·霍尔维恩》
+  type_hint: publication
+  hint_by:
+  - 书名号
+  segments:
+  - c21.s20.p03
+  lines:
+  - 604
+  sample_sentence: 在有关于魏玛共和国图像设计的专题研究中，最具前沿性的著作当属 Eckhard Neumann 的《20 世纪的功能性图像设计》（Functional Graph
+  mentions: 1
+  status: candidate
+  figures: []
+- name: 《路德维希·霍尔维恩：1906—1940 年的海报》
+  name_en: ''
+  names_in_text:
+  - 《路德维希·霍尔维恩：1906—1940 年的海报》
+  type_hint: publication
+  hint_by:
+  - 书名号
+  segments:
+  - c21.s20.p03
+  lines:
+  - 604
+  sample_sentence: 在有关于魏玛共和国图像设计的专题研究中，最具前沿性的著作当属 Eckhard Neumann 的《20 世纪的功能性图像设计》（Functional Graph
+  mentions: 1
+  status: candidate
+  figures: []
+- name: 《达达》
+  name_en: ''
+  names_in_text:
+  - 《达达》
+  type_hint: publication
+  hint_by:
+  - 书名号
+  segments:
+  - c21.s03.p06
+  lines:
+  - 52
+  sample_sentence: 尽管豪斯曼在为达达俱乐部章程所做的设计中采用了表现主义和未来主义的技法，但他的版式设计却向我们展示出达达主义者们试图创造全新艺术范式的决心。
+  mentions: 1
+  status: candidate
+  figures: []
+- name: 《达达余象：反抗的辩证法》
+  name_en: ''
+  names_in_text:
+  - 《达达余象：反抗的辩证法》
+  type_hint: publication
+  hint_by:
+  - 书名号
+  segments:
+  - c21.s20.p03
+  lines:
+  - 604
+  sample_sentence: 在有关于魏玛共和国图像设计的专题研究中，最具前沿性的著作当属 Eckhard Neumann 的《20 世纪的功能性图像设计》（Functional Graph
+  mentions: 1
+  status: candidate
+  figures: []
+- name: 《达达影院》
+  name_en: ''
+  names_in_text:
+  - 《达达影院》
+  type_hint: publication
+  hint_by:
+  - 书名号
+  segments:
+  - c21.s03.p13
+  lines:
+  - 70
+  sample_sentence: 他在《达达征服者》（Dada siegt）与《达达影院》（Dada Cino）上的其他蒙太奇作品也具有相似的神秘色彩。
+  mentions: 1
+  status: candidate
+  figures: []
+- name: 《达达征服者》
+  name_en: ''
+  names_in_text:
+  - 《达达征服者》
+  type_hint: publication
+  hint_by:
+  - 书名号
+  segments:
+  - c21.s03.p13
+  lines:
+  - 70
+  sample_sentence: 他在《达达征服者》（Dada siegt）与《达达影院》（Dada Cino）上的其他蒙太奇作品也具有相似的神秘色彩。
+  mentions: 1
+  status: candidate
+  figures: []
+- name: 《达达派》
+  name_en: ''
+  names_in_text:
+  - 《达达派》
+  type_hint: publication
+  hint_by:
+  - 书名号
+  segments:
+  - c21.s03.p06
+  lines:
+  - 52
+  sample_sentence: 尽管豪斯曼在为达达俱乐部章程所做的设计中采用了表现主义和未来主义的技法，但他的版式设计却向我们展示出达达主义者们试图创造全新艺术范式的决心。
+  mentions: 1
+  status: candidate
+  figures: []
+- name: 《进步的德国图像 1900—1937》
+  name_en: ''
+  names_in_text:
+  - 《进步的德国图像 1900—1937》
+  type_hint: publication
+  hint_by:
+  - 书名号
+  segments:
+  - c21.s20.p03
+  lines:
+  - 604
+  sample_sentence: 在有关于魏玛共和国图像设计的专题研究中，最具前沿性的著作当属 Eckhard Neumann 的《20 世纪的功能性图像设计》（Functional Graph
+  mentions: 1
+  status: candidate
+  figures: []
+- name: 《阿尔卑斯山的建筑》
+  name_en: ''
+  names_in_text:
+  - 《阿尔卑斯山的建筑》
+  type_hint: publication
+  hint_by:
+  - 书名号
+  segments:
+  - c21.s02.p05
+  lines:
+  - 25
+  sample_sentence: 在工作者协会中，格罗皮乌斯与协会的创建者之一建筑师布朗诺·陶特（Bruno Taut, 1880—1938）观点一致。
+  mentions: 1
+  status: candidate
+  figures: []
+- name: 《风格》
+  name_en: ''
+  names_in_text:
+  - 《风格》
+  type_hint: publication
+  hint_by:
+  - 书名号
+  segments:
+  - c21.s03.p16
+  lines:
+  - 84
+  sample_sentence: 鉴于表现主义试图在艺术与建筑领域内重建精神形态，而达达主义是魏玛文化及政治的批评者，德国的构成主义者则希望在艺术、建筑及设计中找到一种具有客观性的艺术语言来表现
+  mentions: 1
+  status: candidate
+  figures: []
+- name: 《马利克出版社，1916—1947：柏林、布拉格、纽约》
+  name_en: ''
+  names_in_text:
+  - 《马利克出版社，1916—1947：柏林、布拉格、纽约》
+  type_hint: publication
+  hint_by:
+  - 书名号
+  segments:
+  - c21.s20.p04
+  lines:
+  - 606
+  sample_sentence: Sebastian Carter 在《20 世纪的代表性设计师》（Twentieth Century Type Designers）中介绍了版式设计师鲁道夫·柯
+  mentions: 1
+  status: candidate
+  figures: []
+- name: 《魏森霍夫国际建筑展：德意志制造联盟的住宅建造实验》
+  name_en: ''
+  names_in_text:
+  - 《魏森霍夫国际建筑展：德意志制造联盟的住宅建造实验》
+  type_hint: publication
+  hint_by:
+  - 书名号
+  segments:
+  - c21.s20.p01
+  lines:
+  - 600
+  sample_sentence: 约翰·威利（John Willett）撰写的《魏玛时代的艺术和政治：新的清醒，1917—1933》（Art and Politics in the Weimar
+  mentions: 1
+  status: candidate
+  figures: []
+- name: 《魏玛时代的艺术和政治：新的清醒，1917—1933》
+  name_en: ''
+  names_in_text:
+  - 《魏玛时代的艺术和政治：新的清醒，1917—1933》
+  type_hint: publication
+  hint_by:
+  - 书名号
+  segments:
+  - c21.s20.p01
+  lines:
+  - 600
+  sample_sentence: 约翰·威利（John Willett）撰写的《魏玛时代的艺术和政治：新的清醒，1917—1933》（Art and Politics in the Weimar
+  mentions: 1
+  status: candidate
+  figures: []
+- name: 《鲁 道夫·柯赫：文字、版式设计师，教师》
+  name_en: ''
+  names_in_text:
+  - 《鲁 道夫·柯赫：文字、版式设计师，教师》
+  type_hint: publication
+  hint_by:
+  - 书名号
+  segments:
+  - c21.s20.p04
+  lines:
+  - 606
+  sample_sentence: Sebastian Carter 在《20 世纪的代表性设计师》（Twentieth Century Type Designers）中介绍了版式设计师鲁道夫·柯
+  mentions: 1
+  status: candidate
+  figures: []
+- name: 《黎曼学校在柏林》
+  name_en: ''
+  names_in_text:
+  - 《黎曼学校在柏林》
+  type_hint: publication
+  hint_by:
+  - 书名号
+  segments:
+  - c21.s20.p02
+  lines:
+  - 602
+  sample_sentence: 有关于包豪斯的文献可谓卷帙浩繁，在此，笔者仅选择了其中极少数的研究成果。
+  mentions: 1
+  status: candidate
+  figures: []
+- name: 一位深谙工业
+  name_en: ''
+  names_in_text:
+  - 一位深谙工业
+  type_hint: procedure
+  hint_by:
+  - 词尾「工业」
+  segments:
+  - c21.s02.p04
+  lines:
+  - 23
+  sample_sentence: 沃尔特·格罗皮乌斯（Walter Gropius, 1883—1969）是工作者协会主旨的忠实拥护者，他在1919年4月成为包豪斯的校长，同时也是德意志制造联盟
+  mentions: 1
+  status: candidate
+  figures: []
+- name: 一座工业
+  name_en: ''
+  names_in_text:
+  - 一座工业
+  type_hint: procedure
+  hint_by:
+  - 词尾「工业」
+  segments:
+  - c21.s16.p07
+  lines:
+  - 517
+  sample_sentence: 1900—1992）、库尔特·施维特斯以及安东·斯坦科夫斯基（Anton Stankowski, 1906—1998），1924年，深受构成主义与风格派影响的画
+  mentions: 1
+  status: candidate
+  figures: []
+- name: 一系列工业
+  name_en: ''
+  names_in_text:
+  - 一系列工业
+  type_hint: procedure
+  hint_by:
+  - 词尾「工业」
+  segments:
+  - c21.s05.p03
+  lines:
+  - 220
+  sample_sentence: 至于为什么20世纪20年代德国大型公司对设计的关注度远不如战前的通用电气公司，弗雷德里克·温斯洛·泰勒（Frederick Winslow Taylor）在他的
+  mentions: 1
+  status: candidate
+  figures: []
+- name: 下发展手工业
+  name_en: ''
+  names_in_text:
+  - 下发展手工业
+  type_hint: procedure
+  hint_by:
+  - 词尾「工业」
+  segments:
+  - c21.s04.p12
+  lines:
+  - 179
+  sample_sentence: 虽然格罗皮乌斯宣称要在建筑的体系下发展手工业，但直到1927年学校搬至德绍之前，他都无法组建成立一个建筑系。
+  mentions: 1
+  status: candidate
+  figures: []
+- name: 业艺术家还包括瓦伦汀·兹特拉
+  name_en: Valentin Zietara
+  names_in_text:
+  - 业艺术家还包括瓦伦汀·兹特拉
+  - Valentin Zietara
+  type_hint: person
+  hint_by:
+  - 中文名+括号英文名+生卒年1883—1935
+  segments:
+  - c21.s14.p05
+  lines:
+  - 450
+  sample_sentence: 慕尼黑的其他商业艺术家还包括瓦伦汀·兹特拉（Valentin Zietara, 1883—1935）和奥托·欧特勒（Otto Ottler, 1891—1965
+  mentions: 1
+  status: candidate
+  figures: []
+- name: 两期文化
+  name_en: ''
+  names_in_text:
+  - 两期文化
+  type_hint: procedure
+  hint_by:
+  - 词尾「文化」
+  segments:
+  - c21.s03.p17
+  lines:
+  - 86
+  sample_sentence: 德国构成派主要进行绘画及雕塑创作，但李西茨基和凡·杜斯伯格也会通过书籍封面及期刊设计来展现构成艺术的价值。
+  mentions: 1
+  status: candidate
+  figures: []
+- name: 中包括马克斯·布肖茨
+  name_en: Max Burchartz
+  names_in_text:
+  - 中包括马克斯·布肖茨
+  - Max Burchartz
+  type_hint: person
+  hint_by:
+  - 中文名+括号英文名+生卒年1887—1961
+  segments:
+  - c21.s16.p06
+  lines:
+  - 515
+  sample_sentence: 在主要的设计师群体中，对于新版式的认同在他们大多数人的艺术创作实践中都得以呈现，其中包括马克斯·布肖茨（Max Burchartz, 1887—1961）、约翰
+  mentions: 1
+  status: candidate
+  figures: []
+- name: 主编斯蒂凡·洛伦特
+  name_en: Stefan Lorant
+  names_in_text:
+  - 主编斯蒂凡·洛伦特
+  - Stefan Lorant
+  type_hint: person
+  hint_by:
+  - 中文名+括号英文名+生卒年1901—1997
+  segments:
+  - c21.s17.p05
+  lines:
+  - 540
+  sample_sentence: 科尔夫的主要竞争对手是《慕尼黑画报》驻柏林办公室的主编斯蒂凡·洛伦特（Stefan Lorant, 1901—1997）。
+  mentions: 1
+  status: candidate
+  figures: []
+- name: 丽特·弗里德兰德·维尔登海恩
+  name_en: Marguerite Friedlander-Wildenhain
+  names_in_text:
+  - 丽特·弗里德兰德·维尔登海恩
+  - Marguerite Friedlander-Wildenhain
+  type_hint: person
+  hint_by:
+  - 中文名+括号英文名+生卒年1896—1985
+  segments:
+  - c21.s06.p03
+  lines:
+  - 236
+  sample_sentence: 在陶瓷方面，玛格丽特·弗里德兰德·维尔登海恩（Marguerite Friedlander-Wildenhain, 1896—1985）和特鲁多·佩特里（Tru
+  mentions: 1
+  status: candidate
+  figures: []
+- name: 久洛·帕普
+  name_en: Gyula Pap
+  names_in_text:
+  - 久洛·帕普
+  - Gyula Pap
+  type_hint: person
+  hint_by:
+  - 中文名+括号英文名+生卒年1899—1983
+  segments:
+  - c21.s11.p05
+  lines:
+  - 367
+  sample_sentence: 除了法兰克福的这些工艺美术学校，在斯图加特、哈雷以及其他的城市中还有许多成功完成过设计项目的私人艺术学校，其中最具代表性的是伊顿学校和黎曼学校。
+  mentions: 1
+  status: candidate
+  figures: []
+- name: 乌德琴
+  name_en: J. J. P. Oud
+  names_in_text:
+  - 乌德琴
+  - J. J. P. Oud
+  type_hint: person
+  hint_by:
+  - 中文名+括号英文名+生卒年1890—1963
+  segments:
+  - c21.s12.p12
+  lines:
+  - 404
+  sample_sentence: 到了1926年，德意志制造联盟已将注意力从手工业和机器生产转移到了建筑问题上来。
+  mentions: 1
+  status: candidate
+  figures: []
+- name: 乔格·穆赫
+  name_en: Georg Muche
+  names_in_text:
+  - 乔格·穆赫
+  - Georg Muche
+  type_hint: person
+  hint_by:
+  - 中文名+括号英文名+生卒年1895—1987
+  segments:
+  - c21.s04.p17
+  lines:
+  - 204
+  sample_sentence: 在格罗皮乌斯的建筑设计搭档阿道夫·迈耶的帮助下，乔格·穆赫（Georg Muche, 1895—1987）设计的这所屋舍运用了德国当时最新的材料和厨房设备，与萨
+  mentions: 1
+  status: candidate
+  figures: []
+- name: 乔格·雅各
+  name_en: Georg Jacoby
+  names_in_text:
+  - 乔格·雅各
+  - Georg Jacoby
+  type_hint: person
+  hint_by:
+  - 中文名+括号英文名
+  segments:
+  - c21.s16.p03
+  lines:
+  - 509
+  sample_sentence: 他在为乔格·雅各比（Georg Jacoby）的海报《无名女人》（Die Frau ohne Namen）中运用了折角线与电影中的截图，这些自消失点扩散开来的线
+  mentions: 1
+  status: candidate
+  figures: []
+- name: 也纳航空工程师爱德蒙·仑普勒
+  name_en: Edmund Rumpler
+  names_in_text:
+  - 也纳航空工程师爱德蒙·仑普勒
+  - Edmund Rumpler
+  type_hint: person
+  hint_by:
+  - 中文名+括号英文名+生卒年1872—1940
+  segments:
+  - c21.s06.p07
+  lines:
+  - 249
+  sample_sentence: 最初的轿车车厢如同盒子一样，在它的木质框架上通常搭置着一个金属板制成的顶篷。
+  mentions: 1
+  status: candidate
+  figures: []
+- name: 书籍装帧设计师沃尔特·蒂曼
+  name_en: Walter Tiemann
+  names_in_text:
+  - 书籍装帧设计师沃尔特·蒂曼
+  - Walter Tiemann
+  type_hint: person
+  hint_by:
+  - 中文名+括号英文名+生卒年1876—1951
+  segments:
+  - c21.s16.p01
+  lines:
+  - 505
+  sample_sentence: 扬·奇肖尔德是“新版式”的主要倡导者，这是现代图像设计的准则所在。
+  mentions: 1
+  status: candidate
+  figures: []
+- name: 五年计划
+  name_en: ''
+  names_in_text:
+  - 五年计划
+  type_hint: term
+  hint_by:
+  - 引号内术语
+  segments:
+  - c21.s09.p04
+  lines:
+  - 349
+  sample_sentence: 格罗皮乌斯在任职期间始终希望能够保持包豪斯在政治上的中立态度，然而，迈耶却容许共 产党员进入到学校中来，并与莫斯科保持着紧密的联系。
+  mentions: 1
+  status: candidate
+  figures: []
+- name: 交流
+  name_en: ''
+  names_in_text:
+  - 交流
+  type_hint: term
+  hint_by:
+  - 引号内术语
+  segments:
+  - c21.s04.p20
+  lines:
+  - 210
+  sample_sentence: 较之而言，拜耳使用巨大的无衬线字体标题创造了一种具有鲜明现代风格的封面形式，这些字母都被交替地涂上了蓝色与红色（彩图08）。
+  mentions: 1
+  status: candidate
+  figures: []
+- name: 亨利·凡·德·威尔德
+  name_en: Henry Van de Velde
+  names_in_text:
+  - 亨利·凡·德·威尔德
+  - Henry Van de Velde
+  type_hint: person
+  hint_by:
+  - 中文名+括号英文名
+  segments:
+  - c21.s02.p01
+  lines:
+  - 17
+  sample_sentence: 在一战中的失败使德国的海外商贸事业受到了挫折。
+  mentions: 1
+  status: candidate
+  figures: []
+- name: 人包括北德意志劳埃德船运公司
+  name_en: Norddeutscher Lloyd
+  names_in_text:
+  - 人包括北德意志劳埃德船运公司
+  - Norddeutscher Lloyd
+  type_hint: person
+  hint_by:
+  - 中文名+括号英文名
+  segments:
+  - c21.s14.p06
+  lines:
+  - 459
+  sample_sentence: 在柏林，弗里茨·罗森（Fritz Rosen, 1856—1935）在1922年鲁西安·伯恩哈特（Lucian Bernhard）前往纽约后接手了他的工作室，但
+  mentions: 1
+  status: candidate
+  figures: []
+- name: 人民公寓
+  name_en: ''
+  names_in_text:
+  - 人民公寓
+  type_hint: term
+  hint_by:
+  - 引号内术语
+  segments:
+  - c21.s09.p02
+  lines:
+  - 345
+  sample_sentence: 虽然迈耶对科学与技术的注重，以及他极端的左翼政治主张令不少师生产生了对立情绪。
+  mentions: 1
+  status: candidate
+  figures: []
+- name: 介绍魏玛时期
+  name_en: ''
+  names_in_text:
+  - 介绍魏玛时期
+  type_hint: term
+  hint_by:
+  - 词尾「时期」
+  segments:
+  - c21.s20.p03
+  lines:
+  - 604
+  sample_sentence: 在有关于魏玛共和国图像设计的专题研究中，最具前沿性的著作当属 Eckhard Neumann 的《20 世纪的功能性图像设计》（Functional Graph
+  mentions: 1
+  status: candidate
+  figures: []
+- name: 令奥地利托尼特
+  name_en: Tonet
+  names_in_text:
+  - 令奥地利托尼特
+  - Tonet
+  type_hint: term
+  hint_by:
+  - 中文名+括号英文名
+  segments:
+  - c21.s12.p20
+  lines:
+  - 426
+  sample_sentence: 无论是斯坦、布劳耶，还是其他的钢管家具设计师都共享了米斯对“正式的优雅”的关注，他们相信钢管椅将成为现代生活的范本，拉近大众与设计之间的关系。
+  mentions: 1
+  status: candidate
+  figures: []
+- name: 优雅
+  name_en: ''
+  names_in_text:
+  - 优雅
+  type_hint: term
+  hint_by:
+  - 引号内术语
+  segments:
+  - c21.s12.p20
+  lines:
+  - 426
+  sample_sentence: 无论是斯坦、布劳耶，还是其他的钢管家具设计师都共享了米斯对“正式的优雅”的关注，他们相信钢管椅将成为现代生活的范本，拉近大众与设计之间的关系。
+  mentions: 1
+  status: candidate
+  figures: []
+- name: 但德绍时期
+  name_en: ''
+  names_in_text:
+  - 但德绍时期
+  type_hint: term
+  hint_by:
+  - 词尾「时期」
+  segments:
+  - c21.s08.p01
+  lines:
+  - 284
+  sample_sentence: 魏玛时期包豪斯的工作室形式是“大教堂”的构建范本，但德绍时期则是包豪斯现代产品风格诞生的温床。
+  mentions: 1
+  status: candidate
+  figures: []
+- name: 作文体
+  name_en: ''
+  names_in_text:
+  - 作文体
+  type_hint: term
+  hint_by:
+  - 引号内术语
+  segments:
+  - c21.s08.p13
+  lines:
+  - 335
+  sample_sentence: 拜耳设计字母表并非为了创造出一种绝对的模板，而是为了展示其在版式设计中所支持的观点。
+  mentions: 1
+  status: candidate
+  figures: []
+- name: 俄罗斯作家伊利亚·爱伦堡
+  name_en: Ilya Ehrenburg
+  names_in_text:
+  - 俄罗斯作家伊利亚·爱伦堡
+  - Ilya Ehrenburg
+  type_hint: person
+  hint_by:
+  - 中文名+括号英文名
+  segments:
+  - c21.s03.p17
+  lines:
+  - 86
+  sample_sentence: 德国构成派主要进行绘画及雕塑创作，但李西茨基和凡·杜斯伯格也会通过书籍封面及期刊设计来展现构成艺术的价值。
+  mentions: 1
+  status: candidate
+  figures: []
+- name: 俄罗斯艺术家瓦西里·康定斯基
+  name_en: Wassily Kandinsky
+  names_in_text:
+  - 俄罗斯艺术家瓦西里·康定斯基
+  - Wassily Kandinsky
+  type_hint: person
+  hint_by:
+  - 中文名+括号英文名+生卒年1866—1944
+  segments:
+  - c21.s04.p08
+  lines:
+  - 163
+  sample_sentence: 成为教员的艺术家还有德国的奥斯卡·施莱 默（Oskar Schlemmer, 1888—1943）和乔格·穆赫（Georg Muche, 1895—1986，译
+  mentions: 1
+  status: candidate
+  figures: []
+- name: 保罗·伦纳
+  name_en: ''
+  names_in_text:
+  - 保罗·伦纳
+  type_hint: work
+  hint_by:
+  - 图版图21.24
+  segments: []
+  lines:
+  - 495
+  sample_sentence: 保罗·伦纳，未来，促销材料，1929 年。
+  mentions: 1
+  status: candidate
+  figures:
+  - 图21.24
+- name: 保罗·史克尔巴特
+  name_en: Paul Scheerbart
+  names_in_text:
+  - 保罗·史克尔巴特
+  - Paul Scheerbart
+  type_hint: person
+  hint_by:
+  - 中文名+括号英文名
+  segments:
+  - c21.s02.p05
+  lines:
+  - 25
+  sample_sentence: 在工作者协会中，格罗皮乌斯与协会的创建者之一建筑师布朗诺·陶特（Bruno Taut, 1880—1938）观点一致。
+  mentions: 1
+  status: candidate
+  figures: []
+- name: 保罗·泰尔施
+  name_en: Paul Tiersch
+  names_in_text:
+  - 保罗·泰尔施
+  - Paul Tiersch
+  type_hint: person
+  hint_by:
+  - 中文名+括号英文名+生卒年1879—1928
+  segments:
+  - c21.s11.p02
+  lines:
+  - 361
+  sample_sentence: 与包豪斯关系最为紧密的当属成立于1915年的哈雷艺术和设计学院（Burg Giebichenstein in Halle），保罗·泰尔施（Paul Tiersc
+  mentions: 1
+  status: candidate
+  figures: []
+- name: 克劳斯
+  name_en: Klaus Honef
+  names_in_text:
+  - 克劳斯
+  - Klaus Honef
+  type_hint: person
+  hint_by:
+  - 中文名+括号英文名
+  segments:
+  - c21.s20.p04
+  lines:
+  - 606
+  sample_sentence: Sebastian Carter 在《20 世纪的代表性设计师》（Twentieth Century Type Designers）中介绍了版式设计师鲁道夫·柯
+  mentions: 1
+  status: candidate
+  figures: []
+- name: 克莱默加热器
+  name_en: ''
+  names_in_text:
+  - 克莱默加热器
+  type_hint: term
+  hint_by:
+  - 引号内术语
+  segments:
+  - c21.s12.p05
+  lines:
+  - 383
+  sample_sentence: 为了全面实现他的计划，梅开始关注设计在新的平面空间中依然能够保持舒适度的标准化廉价家具。
+  mentions: 1
+  status: candidate
+  figures: []
+- name: 克里斯汀·弗雷德里克
+  name_en: Christine Frederick
+  names_in_text:
+  - 克里斯汀·弗雷德里克
+  - Christine Frederick
+  type_hint: person
+  hint_by:
+  - 中文名+括号英文名
+  segments:
+  - c21.s12.p08
+  lines:
+  - 389
+  sample_sentence: 法兰克福厨房是这些公寓中的代表，其设计师玛格丽特·许特·利霍茨基（Grete Schütte-Lihotzky, 1897—2000，译者注：大部分文献记载的法
+  mentions: 1
+  status: candidate
+  figures: []
+- name: 克里斯汀·戴尔
+  name_en: Christian Dell
+  names_in_text:
+  - 克里斯汀·戴尔
+  - Christian Dell
+  type_hint: person
+  hint_by:
+  - 中文名+括号英文名+生卒年1893—1974
+  segments:
+  - c21.s11.p01
+  lines:
+  - 359
+  sample_sentence: 无论最终的成果如何，包豪斯始终只曾在极为有限的范围内服务于欧洲的工业生产。
+  mentions: 1
+  status: candidate
+  figures: []
+- name: 公共艺术
+  name_en: ''
+  names_in_text:
+  - 公共艺术
+  type_hint: term
+  hint_by:
+  - 引号内术语
+  segments:
+  - c21.s14.p01
+  lines:
+  - 442
+  sample_sentence: 魏玛的许多商业艺术家都是多面手，他们中的一些人曾参与过艺术训练，而另一些则学习过海报设计，或参加过字体设计等其他商业设计领域内的课程，他们大多是成立于1919年
+  mentions: 1
+  status: candidate
+  figures: []
+- name: 关新工业
+  name_en: ''
+  names_in_text:
+  - 关新工业
+  type_hint: procedure
+  hint_by:
+  - 词尾「工业」
+  segments:
+  - c21.s12.p11
+  lines:
+  - 402
+  sample_sentence: 标示系统组合而成的城市整体环境设计项目。
+  mentions: 1
+  status: candidate
+  figures: []
+- name: 关注魏玛时期
+  name_en: ''
+  names_in_text:
+  - 关注魏玛时期
+  type_hint: term
+  hint_by:
+  - 词尾「时期」
+  segments:
+  - c21.s20.p01
+  lines:
+  - 600
+  sample_sentence: 约翰·威利（John Willett）撰写的《魏玛时代的艺术和政治：新的清醒，1917—1933》（Art and Politics in the Weimar
+  mentions: 1
+  status: candidate
+  figures: []
+- name: 分离派建筑家约瑟夫·奥布里奇
+  name_en: Joseph Olbrich
+  names_in_text:
+  - 分离派建筑家约瑟夫·奥布里奇
+  - Joseph Olbrich
+  type_hint: person
+  hint_by:
+  - 中文名+括号英文名
+  segments:
+  - c21.s06.p06
+  lines:
+  - 247
+  sample_sentence: 德国的戴姆勒奔驰公司是最早研发出全冲程引擎的汽车生产商，但他们从未想象过汽车能成为大工业产品，而亨利·福特却在汽车生产中引进了流水线，从而开创了廉价汽车的生产方
+  mentions: 1
+  status: candidate
+  figures: []
+- name: 列宁
+  name_en: Lenin
+  names_in_text:
+  - 列宁
+  - Lenin
+  type_hint: term
+  hint_by:
+  - 中文名+括号英文名
+  segments:
+  - c21.s18.p07
+  lines:
+  - 573
+  sample_sentence: 这两个图书协会的政治观点有着十分明显的差异，其核心思想就在德国共产党人和苏联的拥趸之间产生。
+  mentions: 1
+  status: candidate
+  figures: []
+- name: 创办者凡·杜斯伯格
+  name_en: Teovan Doesburg
+  names_in_text:
+  - 创办者凡·杜斯伯格
+  - Teovan Doesburg
+  type_hint: person
+  hint_by:
+  - 中文名+括号英文名+生卒年1883—1931
+  segments:
+  - c21.s03.p16
+  lines:
+  - 84
+  sample_sentence: 鉴于表现主义试图在艺术与建筑领域内重建精神形态，而达达主义是魏玛文化及政治的批评者，德国的构成主义者则希望在艺术、建筑及设计中找到一种具有客观性的艺术语言来表现
+  mentions: 1
+  status: candidate
+  figures: []
+- name: 创建者之一建筑师布朗诺·陶特
+  name_en: Bruno Taut
+  names_in_text:
+  - 创建者之一建筑师布朗诺·陶特
+  - Bruno Taut
+  type_hint: person
+  hint_by:
+  - 中文名+括号英文名+生卒年1880—1938
+  segments:
+  - c21.s02.p05
+  lines:
+  - 25
+  sample_sentence: 在工作者协会中，格罗皮乌斯与协会的创建者之一建筑师布朗诺·陶特（Bruno Taut, 1880—1938）观点一致。
+  mentions: 1
+  status: candidate
+  figures: []
+- name: 创建者奥古斯特·霍希
+  name_en: August Horch
+  names_in_text:
+  - 创建者奥古斯特·霍希
+  - August Horch
+  type_hint: person
+  hint_by:
+  - 中文名+括号英文名
+  segments:
+  - c21.s06.p12
+  lines:
+  - 264
+  sample_sentence: 创办于 1899 年的霍希公司是一家专门生产豪华型汽车的厂家，其高品质车身通常都来自著名的车身制造商格拉泽（Glaser）和诺伊斯（Neuss）。
+  mentions: 1
+  status: candidate
+  figures: []
+- name: 利贝尔
+  name_en: Libelle
+  names_in_text:
+  - 利贝尔
+  - Libelle
+  type_hint: term
+  hint_by:
+  - 中文名+括号英文名
+  segments:
+  - c21.s06.p15
+  lines:
+  - 278
+  sample_sentence: 1922年，德国境内有超过100家汽车制造厂家，他们生产的绝大多数产品都如弗瑞雅（Freia）、格雷迪（Gridi）、利贝尔（Libelle）和萨瓦（Szawe
+  mentions: 1
+  status: candidate
+  figures: []
+- name: 到魏玛时期
+  name_en: ''
+  names_in_text:
+  - 到魏玛时期
+  type_hint: term
+  hint_by:
+  - 词尾「时期」
+  segments:
+  - c21.s20.p03
+  lines:
+  - 604
+  sample_sentence: 在有关于魏玛共和国图像设计的专题研究中，最具前沿性的著作当属 Eckhard Neumann 的《20 世纪的功能性图像设计》（Functional Graph
+  mentions: 1
+  status: candidate
+  figures: []
+- name: 劳尔·豪斯曼
+  name_en: ''
+  names_in_text:
+  - 劳尔·豪斯曼
+  type_hint: work
+  hint_by:
+  - 图版图21.01
+  segments: []
+  lines:
+  - 43
+  sample_sentence: 劳尔·豪斯曼，《达达俱乐部计划书》，1918 年，Merrill C. Berman 收藏。
+  mentions: 1
+  status: candidate
+  figures:
+  - 图21.01
+- name: 勒·柯布西耶
+  name_en: Le Corbusier
+  names_in_text:
+  - 勒·柯布西耶
+  - Le Corbusier
+  type_hint: person
+  hint_by:
+  - 中文名+括号英文名
+  segments:
+  - c21.s12.p12
+  lines:
+  - 404
+  sample_sentence: 到了1926年，德意志制造联盟已将注意力从手工业和机器生产转移到了建筑问题上来。
+  mentions: 1
+  status: candidate
+  figures: []
+- name: 包豪斯
+  name_en: ''
+  names_in_text:
+  - 包豪斯
+  type_hint: term
+  hint_by:
+  - 引号内术语
+  segments:
+  - c21.s08.p04
+  lines:
+  - 298
+  sample_sentence: 许多的室内设计项目都是由家具工作室完成的，布劳耶设计了一系列钢管桌椅，其中包括他为大礼堂设计的椅子，这些搭配了织物椅面和靠背的钢管桌椅同时也被运用于食堂中。
+  mentions: 1
+  status: candidate
+  figures: []
+- name: 包豪斯教员里奥奈尔·法宁格
+  name_en: Lyonel Feininger
+  names_in_text:
+  - 包豪斯教员里奥奈尔·法宁格
+  - Lyonel Feininger
+  type_hint: person
+  hint_by:
+  - 中文名+括号英文名+生卒年1871—1956
+  segments:
+  - c21.s04.p02
+  lines:
+  - 132
+  sample_sentence: 在包豪斯成立宣言中，他展现了自己的乌托邦理想。
+  mentions: 1
+  status: candidate
+  figures: []
+- name: 包豪斯旅
+  name_en: ''
+  names_in_text:
+  - 包豪斯旅
+  type_hint: term
+  hint_by:
+  - 引号内术语
+  segments:
+  - c21.s09.p04
+  lines:
+  - 349
+  sample_sentence: 格罗皮乌斯在任职期间始终希望能够保持包豪斯在政治上的中立态度，然而，迈耶却容许共 产党员进入到学校中来，并与莫斯科保持着紧密的联系。
+  mentions: 1
+  status: candidate
+  figures: []
+- name: 区分大小写
+  name_en: ''
+  names_in_text:
+  - 区分大小写
+  type_hint: term
+  hint_by:
+  - 引号内术语
+  segments:
+  - c21.s08.p11
+  lines:
+  - 331
+  sample_sentence: 尔特·博斯曼博士(Dr. Walter Portsmann)的意见，他在1920年出版的专著《演讲与写作》（Sprach und Schrift）中认为大写字母
+  mentions: 1
+  status: candidate
+  figures: []
+- name: 医生汽车
+  name_en: ''
+  names_in_text:
+  - 医生汽车
+  type_hint: term
+  hint_by:
+  - 引号内术语
+  segments:
+  - c21.s06.p09
+  lines:
+  - 258
+  sample_sentence: 欧宝在 1909 年设计的 “医生汽车”（Doctor's Car）标志着其在廉价汽车领域中所做的第一步探索。
+  mentions: 1
+  status: candidate
+  figures: []
+- name: 卡尔·施匹克
+  name_en: Karl Schulpig
+  names_in_text:
+  - 卡尔·施匹克
+  - Karl Schulpig
+  type_hint: person
+  hint_by:
+  - 中文名+括号英文名+生卒年1884—1948
+  segments:
+  - c21.s14.p09
+  lines:
+  - 465
+  sample_sentence: 大多数商业艺术家都会接到一定数量的委托订单，其中只有极少数有着活跃的实践项目。
+  mentions: 1
+  status: candidate
+  figures: []
+- name: 卡尔·雅各布·尤克尔
+  name_en: Karl Jacob Jucker
+  names_in_text:
+  - 卡尔·雅各布·尤克尔
+  - Karl Jacob Jucker
+  type_hint: person
+  hint_by:
+  - 中文名+括号英文名+生卒年1902—1997
+  segments:
+  - c21.s04.p11
+  lines:
+  - 177
+  sample_sentence: 莫霍利还常常鼓励他的学生们设计照明用具，这令他们得以直接进入工业设计的领域。
+  mentions: 1
+  status: candidate
+  figures: []
+- name: 卡尔·雅各布·尤克尔和威廉·华根菲尔德
+  name_en: ''
+  names_in_text:
+  - 卡尔·雅各布·尤克尔和威廉·华根菲尔德
+  type_hint: work
+  hint_by:
+  - 图版图21.10
+  segments: []
+  lines:
+  - 185
+  sample_sentence: 卡尔·雅各布·尤克尔和威廉·华根菲尔德，台灯，1924 年。
+  mentions: 1
+  status: candidate
+  figures:
+  - 图21.10
+- name: 卡尔斯鲁厄
+  name_en: Karlsruhe
+  names_in_text:
+  - 卡尔斯鲁厄
+  - Karlsruhe
+  type_hint: term
+  hint_by:
+  - 中文名+括号英文名
+  segments:
+  - c21.s03.p23
+  lines:
+  - 120
+  sample_sentence: 除了进行艺术创作之外，施维特斯在自己经营的墨茨广告中心里还是一位图形设计师，他有许多重要的商业客户，例如在汉诺威生产百利金（Pelikan）墨水及相关产品的古勒
+  mentions: 1
+  status: candidate
+  figures: []
+- name: 卡洛德玛
+  name_en: Kaloderma
+  names_in_text:
+  - 卡洛德玛
+  - Kaloderma
+  type_hint: term
+  hint_by:
+  - 中文名+括号英文名
+  segments:
+  - c21.s14.p10
+  lines:
+  - 467
+  sample_sentence: O.W.H. 哈丹克为人所熟知的是在商标和包装设计上的成就，其特点为针对不同委托订单而变化的精美字体，他为香烟生产商以及葡萄酒和烈酒制造商提供了大量的设计（见第
+  mentions: 1
+  status: candidate
+  figures: []
+- name: 卡琳·基尔希
+  name_en: Karin Kirsch
+  names_in_text:
+  - 卡琳·基尔希
+  - Karin Kirsch
+  type_hint: person
+  hint_by:
+  - 中文名+括号英文名
+  segments:
+  - c21.s20.p01
+  lines:
+  - 600
+  sample_sentence: 约翰·威利（John Willett）撰写的《魏玛时代的艺术和政治：新的清醒，1917—1933》（Art and Politics in the Weimar
+  mentions: 1
+  status: candidate
+  figures: []
+- name: 卡西米尔·马列维奇
+  name_en: Kazimir Malevich
+  names_in_text:
+  - 卡西米尔·马列维奇
+  - Kazimir Malevich
+  type_hint: person
+  hint_by:
+  - 中文名+括号英文名
+  segments:
+  - c21.s08.p14
+  lines:
+  - 337
+  sample_sentence: 在包豪斯迁至德绍之前，格罗皮乌斯曾要求莫霍利·纳吉与其合作编辑一套有关于包豪斯的系列丛书，这套丛书将全面地介绍包豪斯，其中既包括包豪斯教师们的思想与理念，也对现
+  mentions: 1
+  status: candidate
+  figures: []
+- name: 印刷主管海因里希·约斯特
+  name_en: Heinrich Jost
+  names_in_text:
+  - 印刷主管海因里希·约斯特
+  - Heinrich Jost
+  type_hint: person
+  hint_by:
+  - 中文名+括号英文名+生卒年1889—1949
+  segments:
+  - c21.s15.p05
+  lines:
+  - 499
+  sample_sentence: 1923年，在设计“卡贝尔”数年之前，柯赫曾亲自切削冲压机，创造了一款名为“诺伊兰”（Neuland）的薄型无衬线黑体字母表，当字母组成一整块文本时，这种有着粗
+  mentions: 1
+  status: candidate
+  figures: []
+- name: 发展手工业
+  name_en: ''
+  names_in_text:
+  - 发展手工业
+  type_hint: procedure
+  hint_by:
+  - 词尾「工业」
+  segments:
+  - c21.s08.p07
+  lines:
+  - 304
+  sample_sentence: '在木材商阿道夫·萨默菲尔德的资助下，包豪斯成立了一家公司用以将自己的工业设计推广到市场上，在格罗皮乌斯担任校长时期，包豪斯最为成功的产品应当是由玛丽安·布兰德 '
+  mentions: 1
+  status: candidate
+  figures: []
+- name: 受墙纸生产商埃米尔·拉施
+  name_en: Emil Rasch
+  names_in_text:
+  - 受墙纸生产商埃米尔·拉施
+  - Emil Rasch
+  type_hint: person
+  hint_by:
+  - 中文名+括号英文名
+  segments:
+  - c21.s09.p03
+  lines:
+  - 347
+  sample_sentence: 在迈耶的管理下，包豪斯曾经的学生约斯特·施密特成为雕塑工作室的负责人，拜耳则被调到了广告、商业艺术及印刷实验室。
+  mentions: 1
+  status: candidate
+  figures: []
+- name: 古斯塔夫·哈森福鲁格
+  name_en: Gustav Hassenpfug
+  names_in_text:
+  - 古斯塔夫·哈森福鲁格
+  - Gustav Hassenpfug
+  type_hint: person
+  hint_by:
+  - 中文名+括号英文名+生卒年1907—1997
+  segments:
+  - c21.s09.p02
+  lines:
+  - 345
+  sample_sentence: 虽然迈耶对科学与技术的注重，以及他极端的左翼政治主张令不少师生产生了对立情绪。
+  mentions: 1
+  status: candidate
+  figures: []
+- name: 另一位商标设计师威廉·德夫克
+  name_en: Wilhelm Defke
+  names_in_text:
+  - 另一位商标设计师威廉·德夫克
+  - Wilhelm Defke
+  type_hint: person
+  hint_by:
+  - 中文名+括号英文名
+  segments:
+  - c21.s14.p09
+  lines:
+  - 465
+  sample_sentence: 大多数商业艺术家都会接到一定数量的委托订单，其中只有极少数有着活跃的实践项目。
+  mentions: 1
+  status: candidate
+  figures: []
+- name: 另一位艺术家罗伯特·米歇尔
+  name_en: Robert Michel
+  names_in_text:
+  - 另一位艺术家罗伯特·米歇尔
+  - Robert Michel
+  type_hint: person
+  hint_by:
+  - 中文名+括号英文名+生卒年1897—1983
+  segments:
+  - c21.s12.p11
+  lines:
+  - 402
+  sample_sentence: 标示系统组合而成的城市整体环境设计项目。
+  mentions: 1
+  status: candidate
+  figures: []
+- name: 同一时期
+  name_en: ''
+  names_in_text:
+  - 同一时期
+  type_hint: term
+  hint_by:
+  - 词尾「时期」
+  segments:
+  - c21.s08.p15
+  lines:
+  - 339
+  sample_sentence: 1928年年初，格罗皮乌斯决定辞职，一部分原因是他想要获得更多的时间来进行建筑实 践，但更为重要的原因是他已经耗费了过多的精力来保护学校不受众多无端指责的伤害，
+  mentions: 1
+  status: candidate
+  figures: []
+- name: 同时代
+  name_en: ''
+  names_in_text:
+  - 同时代
+  type_hint: term
+  hint_by:
+  - 词尾「时代」
+  segments:
+  - c21.s03.p22
+  lines:
+  - 101
+  sample_sentence: 在与杜斯伯格、李西茨基和莫霍利·纳吉的交往中，施维特斯逐渐对印刷产生了兴趣，在完成“墨茨”运动后，他于1923年开始不定期出版一本同名的在小范围内流传的杂志，与
+  mentions: 1
+  status: candidate
+  figures: []
+- name: 同时还学习特里斯唐·查拉
+  name_en: Tristan Tzara
+  names_in_text:
+  - 同时还学习特里斯唐·查拉
+  - Tristan Tzara
+  type_hint: person
+  hint_by:
+  - 中文名+括号英文名
+  segments:
+  - c21.s03.p20
+  lines:
+  - 97
+  sample_sentence: 凡·杜斯伯格既是风格派的创始人，也是 德国构成派的核心成员，他同时还在《机械》（Mécano）杂志中表明了自己达达主义者的身份，这本杂志在1922年至1923年
+  mentions: 1
+  status: candidate
+  figures: []
+- name: 君主政权时代
+  name_en: ''
+  names_in_text:
+  - 君主政权时代
+  type_hint: term
+  hint_by:
+  - 词尾「时代」
+  segments:
+  - c21.s01.p03
+  lines:
+  - 11
+  sample_sentence: 尽管社会党取得了胜利，然而，在魏玛共和国内部还是充满了包括左翼和右翼在内的极端组织。
+  mentions: 1
+  status: candidate
+  figures: []
+- name: 哈丹克
+  name_en: O. W. H. Hadank
+  names_in_text:
+  - 哈丹克
+  - O. W. H. Hadank
+  type_hint: term
+  hint_by:
+  - 中文名+括号英文名
+  segments:
+  - c21.s06.p12
+  lines:
+  - 264
+  sample_sentence: 创办于 1899 年的霍希公司是一家专门生产豪华型汽车的厂家，其高品质车身通常都来自著名的车身制造商格拉泽（Glaser）和诺伊斯（Neuss）。
+  mentions: 1
+  status: candidate
+  figures: []
+- name: 哈雷
+  name_en: Halle
+  names_in_text:
+  - 哈雷
+  - Halle
+  type_hint: person
+  hint_by:
+  - 中文名+括号英文名
+  segments:
+  - c21.s06.p03
+  lines:
+  - 236
+  sample_sentence: 在陶瓷方面，玛格丽特·弗里德兰德·维尔登海恩（Marguerite Friedlander-Wildenhain, 1896—1985）和特鲁多·佩特里（Tru
+  mentions: 1
+  status: candidate
+  figures: []
+- name: 哥哥赫尔穆特·赫兹菲尔德
+  name_en: Helmut Herzfelde
+  names_in_text:
+  - 哥哥赫尔穆特·赫兹菲尔德
+  - Helmut Herzfelde
+  type_hint: person
+  hint_by:
+  - 中文名+括号英文名+生卒年1891—1968
+  segments:
+  - c21.s03.p03
+  lines:
+  - 35
+  sample_sentence: 1917年年初，当理查德·胡尔森贝克（Richard Huelsenbeck）从苏黎世回到柏林后便带回了“达达”这个名字。
+  mentions: 1
+  status: candidate
+  figures: []
+- name: 哥特黑体
+  name_en: Schwabacher
+  names_in_text:
+  - 哥特黑体
+  - Schwabacher
+  type_hint: term
+  hint_by:
+  - 中文名+括号英文名
+  segments:
+  - c21.s14.p08
+  lines:
+  - 463
+  sample_sentence: 20世纪20年代，弗里茨·海尔默特·埃姆克（Fritz Hellmut Ehmcke）在德国商业艺术中占有不寻常的地位，他在版式和书籍设计中有着相当于教师的背景
+  mentions: 1
+  status: candidate
+  figures: []
+- name: 商业
+  name_en: ''
+  names_in_text:
+  - 商业
+  type_hint: term
+  hint_by:
+  - 引号内术语
+  segments:
+  - c21.s03.p21
+  lines:
+  - 99
+  sample_sentence: 库尔特·施维特斯（Kurt Schwitters, 1887—1949）是一位在出版《机械》时与凡·杜斯伯格通力合作的艺术家，他最为人所知的也许就是那些用废纸制
+  mentions: 1
+  status: candidate
+  figures: []
+- name: 商业异体
+  name_en: ''
+  names_in_text:
+  - 商业异体
+  type_hint: term
+  hint_by:
+  - 引号内术语
+  segments:
+  - c21.s15.p01
+  lines:
+  - 483
+  sample_sentence: 字体设计师的地位有所不同，在20世纪20年代间，德国产生了一大批现代字体，其中有一些后来在海外得到了广泛地运用，“商业异体”（Akzidenz Grotesk）
+  mentions: 1
+  status: candidate
+  figures: []
+- name: 商格拉泽
+  name_en: Glaser
+  names_in_text:
+  - 商格拉泽
+  - Glaser
+  type_hint: term
+  hint_by:
+  - 中文名+括号英文名
+  segments:
+  - c21.s06.p12
+  lines:
+  - 264
+  sample_sentence: 创办于 1899 年的霍希公司是一家专门生产豪华型汽车的厂家，其高品质车身通常都来自著名的车身制造商格拉泽（Glaser）和诺伊斯（Neuss）。
+  mentions: 1
+  status: candidate
+  figures: []
+- name: 国家图形艺术学院
+  name_en: State Academy for the Graphic Arts
+  names_in_text:
+  - 国家图形艺术学院
+  - State Academy for the Graphic Arts
+  type_hint: person
+  hint_by:
+  - 中文名+括号英文名
+  segments:
+  - c21.s16.p01
+  lines:
+  - 505
+  sample_sentence: 扬·奇肖尔德是“新版式”的主要倡导者，这是现代图像设计的准则所在。
+  mentions: 1
+  status: candidate
+  figures: []
+- name: 国际工人救济组织
+  name_en: Internationale Arbeiterhilfe
+  names_in_text:
+  - 国际工人救济组织
+  - Internationale Arbeiterhilfe
+  type_hint: person
+  hint_by:
+  - 中文名+括号英文名
+  segments:
+  - c21.s18.p07
+  lines:
+  - 573
+  sample_sentence: 这两个图书协会的政治观点有着十分明显的差异，其核心思想就在德国共产党人和苏联的拥趸之间产生。
+  mentions: 1
+  status: candidate
+  figures: []
+- name: 国际广告艺术
+  name_en: ''
+  names_in_text:
+  - 国际广告艺术
+  type_hint: term
+  hint_by:
+  - 引号内术语
+  segments:
+  - c21.s14.p01
+  lines:
+  - 442
+  sample_sentence: 魏玛的许多商业艺术家都是多面手，他们中的一些人曾参与过艺术训练，而另一些则学习过海报设计，或参加过字体设计等其他商业设计领域内的课程，他们大多是成立于1919年
+  mentions: 1
+  status: candidate
+  figures: []
+- name: 图像排版技术
+  name_en: ''
+  names_in_text:
+  - 图像排版技术
+  type_hint: procedure
+  hint_by:
+  - 词尾「技术」
+  segments:
+  - c21.s03.p08
+  lines:
+  - 56
+  sample_sentence: 哈特菲尔德将蒙太奇发展成为了一种具有政治鼓动性的手段，在他看来，较之于其艺术属性而言，蒙太奇更应当被划归于大众传播媒体的范畴。
+  mentions: 1
+  status: candidate
+  figures: []
+- name: 图形艺术职业学校
+  name_en: Graphische Berufsschule
+  names_in_text:
+  - 图形艺术职业学校
+  - Graphische Berufsschule
+  type_hint: person
+  hint_by:
+  - 中文名+括号英文名
+  segments:
+  - c21.s15.p03
+  lines:
+  - 487
+  sample_sentence: 1926年，伦纳离开法兰克福前往慕尼黑，在那里他成为为印刷商业服务的图形艺术职业学校（Graphische Berufsschule）的校长。
+  mentions: 1
+  status: candidate
+  figures: []
+- name: 埃克哈德·纽曼
+  name_en: Eckhard Neumann
+  names_in_text:
+  - 埃克哈德·纽曼
+  - Eckhard Neumann
+  type_hint: person
+  hint_by:
+  - 中文名+括号英文名
+  segments:
+  - c21.s20.p02
+  lines:
+  - 602
+  sample_sentence: 有关于包豪斯的文献可谓卷帙浩繁，在此，笔者仅选择了其中极少数的研究成果。
+  mentions: 1
+  status: candidate
+  figures: []
+- name: 埃尔·李西茨基
+  name_en: El Lissitzky
+  names_in_text:
+  - 埃尔·李西茨基
+  - El Lissitzky
+  type_hint: person
+  hint_by:
+  - 中文名+括号英文名
+  segments:
+  - c21.s03.p16
+  lines:
+  - 84
+  sample_sentence: 鉴于表现主义试图在艺术与建筑领域内重建精神形态，而达达主义是魏玛文化及政治的批评者，德国的构成主义者则希望在艺术、建筑及设计中找到一种具有客观性的艺术语言来表现
+  mentions: 1
+  status: candidate
+  figures:
+  - 图21.04
+  - 图21.06
+- name: 城市
+  name_en: ''
+  names_in_text:
+  - 城市
+  type_hint: term
+  hint_by:
+  - 引号内术语
+  segments:
+  - c21.s15.p06
+  lines:
+  - 501
+  sample_sentence: 特朗普（Trump, 1896—1985）跟随斯图加特艺术学院的字体设计教师 F. H. 恩斯特·施耐德勒（F. H. Ernst Schneider, 188
+  mentions: 1
+  status: candidate
+  figures: []
+- name: 士官
+  name_en: ''
+  names_in_text:
+  - 士官
+  type_hint: term
+  hint_by:
+  - 引号内术语
+  segments:
+  - c21.s06.p10
+  lines:
+  - 260
+  sample_sentence: 正如一位作家曾提到的，这款敞篷式汽车不再是粗笨的黑色造型，而是以小巧的绿色车身征服消费者。
+  mentions: 1
+  status: candidate
+  figures: []
+- name: 够通过复兴手工业
+  name_en: ''
+  names_in_text:
+  - 够通过复兴手工业
+  type_hint: procedure
+  hint_by:
+  - 词尾「工业」
+  segments:
+  - c21.s02.p04
+  lines:
+  - 23
+  sample_sentence: 沃尔特·格罗皮乌斯（Walter Gropius, 1883—1969）是工作者协会主旨的忠实拥护者，他在1919年4月成为包豪斯的校长，同时也是德意志制造联盟
+  mentions: 1
+  status: candidate
+  figures: []
+- name: 大工业
+  name_en: ''
+  names_in_text:
+  - 大工业
+  type_hint: procedure
+  hint_by:
+  - 词尾「工业」
+  segments:
+  - c21.s06.p06
+  lines:
+  - 247
+  sample_sentence: 德国的戴姆勒奔驰公司是最早研发出全冲程引擎的汽车生产商，但他们从未想象过汽车能成为大工业产品，而亨利·福特却在汽车生产中引进了流水线，从而开创了廉价汽车的生产方
+  mentions: 1
+  status: candidate
+  figures: []
+- name: 大教堂
+  name_en: ''
+  names_in_text:
+  - 大教堂
+  type_hint: term
+  hint_by:
+  - 引号内术语
+  segments:
+  - c21.s08.p01
+  lines:
+  - 284
+  sample_sentence: 魏玛时期包豪斯的工作室形式是“大教堂”的构建范本，但德绍时期则是包豪斯现代产品风格诞生的温床。
+  mentions: 1
+  status: candidate
+  figures: []
+- name: 奥地利设计师弗兰兹·舒斯特
+  name_en: Franz Schuster
+  names_in_text:
+  - 奥地利设计师弗兰兹·舒斯特
+  - Franz Schuster
+  type_hint: person
+  hint_by:
+  - 中文名+括号英文名+生卒年1892—1972
+  segments:
+  - c21.s12.p05
+  lines:
+  - 383
+  sample_sentence: 为了全面实现他的计划，梅开始关注设计在新的平面空间中依然能够保持舒适度的标准化廉价家具。
+  mentions: 1
+  status: candidate
+  figures: []
+- name: 奥托·欧特勒
+  name_en: Otto Ottler
+  names_in_text:
+  - 奥托·欧特勒
+  - Otto Ottler
+  type_hint: person
+  hint_by:
+  - 中文名+括号英文名+生卒年1891—1965
+  segments:
+  - c21.s14.p05
+  lines:
+  - 450
+  sample_sentence: 慕尼黑的其他商业艺术家还包括瓦伦汀·兹特拉（Valentin Zietara, 1883—1935）和奥托·欧特勒（Otto Ottler, 1891—1965
+  mentions: 1
+  status: candidate
+  figures: []
+- name: 奥托·阿尔佩克
+  name_en: Otto Arpke
+  names_in_text:
+  - 奥托·阿尔佩克
+  - Otto Arpke
+  type_hint: person
+  hint_by:
+  - 中文名+括号英文名+生卒年1886—1943
+  segments:
+  - c21.s14.p06
+  lines:
+  - 459
+  sample_sentence: 在柏林，弗里茨·罗森（Fritz Rosen, 1856—1935）在1922年鲁西安·伯恩哈特（Lucian Bernhard）前往纽约后接手了他的工作室，但
+  mentions: 1
+  status: candidate
+  figures: []
+- name: 奥斯卡·施莱默
+  name_en: Oskar Schlemmer
+  names_in_text:
+  - 奥斯卡·施莱默
+  - Oskar Schlemmer
+  type_hint: person
+  hint_by:
+  - 中文名+括号英文名
+  segments:
+  - c21.s04.p03
+  lines:
+  - 134
+  sample_sentence: 在格罗皮乌斯看来，这座遵循着共同目的而建的大教堂，是由不同的手工业门类汇聚到一起后所呈现出来的伟大建筑奇迹。
+  mentions: 1
+  status: candidate
+  figures:
+  - 图21.08
+- name: 奥赛罗
+  name_en: ''
+  names_in_text:
+  - 奥赛罗
+  type_hint: term
+  hint_by:
+  - 引号内术语
+  segments:
+  - c21.s15.p05
+  lines:
+  - 499
+  sample_sentence: 1923年，在设计“卡贝尔”数年之前，柯赫曾亲自切削冲压机，创造了一款名为“诺伊兰”（Neuland）的薄型无衬线黑体字母表，当字母组成一整块文本时，这种有着粗
+  mentions: 1
+  status: candidate
+  figures: []
+- name: 奥迪
+  name_en: ''
+  names_in_text:
+  - 奥迪
+  type_hint: term
+  hint_by:
+  - 引号内术语
+  segments:
+  - c21.s06.p12
+  lines:
+  - 264
+  sample_sentence: 创办于 1899 年的霍希公司是一家专门生产豪华型汽车的厂家，其高品质车身通常都来自著名的车身制造商格拉泽（Glaser）和诺伊斯（Neuss）。
+  mentions: 1
+  status: candidate
+  figures: []
+- name: 女学生阿尔玛·布赫
+  name_en: Alma Buscher
+  names_in_text:
+  - 女学生阿尔玛·布赫
+  - Alma Buscher
+  type_hint: person
+  hint_by:
+  - 中文名+括号英文名+生卒年1899—1944
+  segments:
+  - c21.s04.p18
+  lines:
+  - 206
+  sample_sentence: 家具工作室唯一的女学生阿尔玛·布赫（Alma Buscher, 1899—1944）专注于儿童实木家具和玩具的设计，她为“霍恩街住宅”儿童房所做的设计并非简单地
+  mentions: 1
+  status: candidate
+  figures: []
+- name: 如弗瑞雅
+  name_en: Freia
+  names_in_text:
+  - 如弗瑞雅
+  - Freia
+  type_hint: term
+  hint_by:
+  - 中文名+括号英文名
+  segments:
+  - c21.s06.p15
+  lines:
+  - 278
+  sample_sentence: 1922年，德国境内有超过100家汽车制造厂家，他们生产的绝大多数产品都如弗瑞雅（Freia）、格雷迪（Gridi）、利贝尔（Libelle）和萨瓦（Szawe
+  mentions: 1
+  status: candidate
+  figures: []
+- name: 如西泽·克莱因
+  name_en: Cesar Klein
+  names_in_text:
+  - 如西泽·克莱因
+  - Cesar Klein
+  type_hint: person
+  hint_by:
+  - 中文名+括号英文名+生卒年1881—1955
+  segments:
+  - c21.s01.p01
+  lines:
+  - 7
+  sample_sentence: 德国在第一次世界大战失利后，德皇威廉二世（Kaiser Wilhelm II）出逃至荷兰，这终结了自1871年德国建国后延续了两代的君主政权。
+  mentions: 1
+  status: candidate
+  figures: []
+- name: 如贝妮塔·奥特
+  name_en: Benita Otte
+  names_in_text:
+  - 如贝妮塔·奥特
+  - Benita Otte
+  type_hint: person
+  hint_by:
+  - 中文名+括号英文名+生卒年1892—1976
+  segments:
+  - c21.s11.p03
+  lines:
+  - 363
+  sample_sentence: 一些包豪斯曾经的学生，如贝妮塔·奥特（Benita Otte, 1892—1976）、埃里希·迪克曼（Erich Dieckmann, 1896—1944）和玛
+  mentions: 1
+  status: candidate
+  figures: []
+- name: 妻子内利
+  name_en: Nellie
+  names_in_text:
+  - 妻子内利
+  - Nellie
+  type_hint: term
+  hint_by:
+  - 中文名+括号英文名
+  segments:
+  - c21.s03.p21
+  lines:
+  - 99
+  sample_sentence: 库尔特·施维特斯（Kurt Schwitters, 1887—1949）是一位在出版《机械》时与凡·杜斯伯格通力合作的艺术家，他最为人所知的也许就是那些用废纸制
+  mentions: 1
+  status: candidate
+  figures: []
+- name: 妻子路西娅
+  name_en: Lucia
+  names_in_text:
+  - 妻子路西娅
+  - Lucia
+  type_hint: term
+  hint_by:
+  - 中文名+括号英文名
+  segments:
+  - c21.s08.p14
+  lines:
+  - 337
+  sample_sentence: 在包豪斯迁至德绍之前，格罗皮乌斯曾要求莫霍利·纳吉与其合作编辑一套有关于包豪斯的系列丛书，这套丛书将全面地介绍包豪斯，其中既包括包豪斯教师们的思想与理念，也对现
+  mentions: 1
+  status: candidate
+  figures: []
+- name: 威利·鲍迈斯特
+  name_en: Willi Baumeister
+  names_in_text:
+  - 威利·鲍迈斯特
+  - Willi Baumeister
+  type_hint: person
+  hint_by:
+  - 中文名+括号英文名+生卒年1889—1955
+  segments:
+  - c21.s16.p06
+  lines:
+  - 515
+  sample_sentence: 在主要的设计师群体中，对于新版式的认同在他们大多数人的艺术创作实践中都得以呈现，其中包括马克斯·布肖茨（Max Burchartz, 1887—1961）、约翰
+  mentions: 1
+  status: candidate
+  figures: []
+- name: 威廉
+  name_en: Wilhelm Nauhaus
+  names_in_text:
+  - 威廉
+  - Wilhelm Nauhaus
+  type_hint: person
+  hint_by:
+  - 中文名+括号英文名
+  segments:
+  - c21.s20.p02
+  lines:
+  - 602
+  sample_sentence: 有关于包豪斯的文献可谓卷帙浩繁，在此，笔者仅选择了其中极少数的研究成果。
+  mentions: 1
+  status: candidate
+  figures: []
+- name: 威廉·德夫克
+  name_en: ''
+  names_in_text:
+  - 威廉·德夫克
+  type_hint: work
+  hint_by:
+  - 图版图21.23
+  segments: []
+  lines:
+  - 475
+  sample_sentence: 威廉·德夫克，《朱克》，海报，1925年。
+  mentions: 1
+  status: candidate
+  figures:
+  - 图21.23
+- name: 威廉时期
+  name_en: ''
+  names_in_text:
+  - 威廉时期
+  type_hint: term
+  hint_by:
+  - 词尾「时期」
+  segments:
+  - c21.s20.p03
+  lines:
+  - 604
+  sample_sentence: 在有关于魏玛共和国图像设计的专题研究中，最具前沿性的著作当属 Eckhard Neumann 的《20 世纪的功能性图像设计》（Functional Graph
+  mentions: 1
+  status: candidate
+  figures: []
+- name: 学生威廉·华根菲尔德
+  name_en: Wilhelm Wagenfeld
+  names_in_text:
+  - 学生威廉·华根菲尔德
+  - Wilhelm Wagenfeld
+  type_hint: person
+  hint_by:
+  - 中文名+括号英文名+生卒年1900—1990
+  segments:
+  - c21.s06.p01
+  lines:
+  - 224
+  sample_sentence: 在通用电气和西门子这些大公司中，强调科学生产和标准化的结果就是设计者们在日益缩小的市场内引发了巨大的震动，尤其是如玻璃和陶瓷这些经过现代化改良的传统工艺美术产品
+  mentions: 1
+  status: candidate
+  figures: []
+- name: 学生安娜·西蒙斯
+  name_en: Anna Simons
+  names_in_text:
+  - 学生安娜·西蒙斯
+  - Anna Simons
+  type_hint: person
+  hint_by:
+  - 中文名+括号英文名
+  segments:
+  - c21.s15.p01
+  lines:
+  - 483
+  sample_sentence: 字体设计师的地位有所不同，在20世纪20年代间，德国产生了一大批现代字体，其中有一些后来在海外得到了广泛地运用，“商业异体”（Akzidenz Grotesk）
+  mentions: 1
+  status: candidate
+  figures: []
+- name: 学生约瑟夫·亚伯斯
+  name_en: Joseph Albers
+  names_in_text:
+  - 学生约瑟夫·亚伯斯
+  - Joseph Albers
+  type_hint: person
+  hint_by:
+  - 中文名+括号英文名+生卒年1888—1976
+  segments:
+  - c21.s08.p02
+  lines:
+  - 286
+  sample_sentence: 德绍的工作室数量有所减少，作为魏玛的地方产业，陶器工作室得以保留，然而，由于无法 适应批量生产，彩色玻璃工作室被关闭了。
+  mentions: 1
+  status: candidate
+  figures: []
+- name: 学生贝妮塔·奥特
+  name_en: Benita Otte
+  names_in_text:
+  - 学生贝妮塔·奥特
+  - Benita Otte
+  type_hint: person
+  hint_by:
+  - 中文名+括号英文名+生卒年1892—1976
+  segments:
+  - c21.s04.p06
+  lines:
+  - 159
+  sample_sentence: 41 对比色之间的关系，并且使用如羽毛、软藤乃至绳子之类的特殊材质进行雕塑创作。
+  mentions: 1
+  status: candidate
+  figures: []
+- name: 学生赫伯特·拜耳
+  name_en: Herbert Bayer
+  names_in_text:
+  - 学生赫伯特·拜耳
+  - Herbert Bayer
+  type_hint: person
+  hint_by:
+  - 中文名+括号英文名+生卒年1900—1985
+  segments:
+  - c21.s04.p19
+  lines:
+  - 208
+  sample_sentence: 另一项可表现格罗皮乌斯在办学第一年时所倡导的手工业幻想有所变化的事例当为学生赫伯特·拜耳（Herbert Bayer, 1900—1985）设计的展览图册封面。
+  mentions: 1
+  status: candidate
+  figures: []
+- name: 学生阿尔弗雷德·阿恩特
+  name_en: Alfred Arndt
+  names_in_text:
+  - 学生阿尔弗雷德·阿恩特
+  - Alfred Arndt
+  type_hint: person
+  hint_by:
+  - 中文名+括号英文名+生卒年1896—1976
+  segments:
+  - c21.s10.p02
+  lines:
+  - 355
+  sample_sentence: 米斯将学校划分为两个主要的发展领域：建筑与室内设计。
+  mentions: 1
+  status: candidate
+  figures: []
+- name: 安东·斯坦科夫斯基
+  name_en: Anton Stankowski
+  names_in_text:
+  - 安东·斯坦科夫斯基
+  - Anton Stankowski
+  type_hint: person
+  hint_by:
+  - 中文名+括号英文名+生卒年1906—1998
+  segments:
+  - c21.s16.p07
+  lines:
+  - 517
+  sample_sentence: 1900—1992）、库尔特·施维特斯以及安东·斯坦科夫斯基（Anton Stankowski, 1906—1998），1924年，深受构成主义与风格派影响的画
+  mentions: 1
+  status: candidate
+  figures: []
+- name: 宝马
+  name_en: ''
+  names_in_text:
+  - 宝马
+  type_hint: term
+  hint_by:
+  - 引号内术语
+  segments:
+  - c21.s06.p13
+  lines:
+  - 266
+  sample_sentence: “宝马”（BMW）是巴伐利亚汽车制造厂的简称，较之于20世纪20年代其他重要的生产商而言，这家成立于1928年的公司可谓后起之秀，及至30年代后期，首席设计师威
+  mentions: 1
+  status: candidate
+  figures: []
+- name: 室内建筑师丽丽·莱许
+  name_en: Lilly Reich
+  names_in_text:
+  - 室内建筑师丽丽·莱许
+  - Lilly Reich
+  type_hint: person
+  hint_by:
+  - 中文名+括号英文名+生卒年1885—1947
+  segments:
+  - c21.s10.p01
+  lines:
+  - 353
+  sample_sentence: 建筑师米斯·凡·德·罗（Mies van der Rohe, 1886—1969）取代了迈耶的位置，在学校发展的最后阶段，他将研究的重心转移到了建筑的方向，家具
+  mentions: 1
+  status: candidate
+  figures: []
+- name: 尔夫通过发展技术
+  name_en: ''
+  names_in_text:
+  - 尔夫通过发展技术
+  type_hint: procedure
+  hint_by:
+  - 词尾「技术」
+  segments:
+  - c21.s17.p05
+  lines:
+  - 540
+  sample_sentence: 科尔夫的主要竞争对手是《慕尼黑画报》驻柏林办公室的主编斯蒂凡·洛伦特（Stefan Lorant, 1901—1997）。
+  mentions: 1
+  status: candidate
+  figures: []
+- name: 尔特·博斯曼博士
+  name_en: Dr. Walter Portsmann
+  names_in_text:
+  - 尔特·博斯曼博士
+  - Dr. Walter Portsmann
+  type_hint: person
+  hint_by:
+  - 中文名+括号英文名
+  segments:
+  - c21.s08.p11
+  lines:
+  - 331
+  sample_sentence: 尔特·博斯曼博士(Dr. Walter Portsmann)的意见，他在1920年出版的专著《演讲与写作》（Sprach und Schrift）中认为大写字母
+  mentions: 1
+  status: candidate
+  figures: []
+- name: 尼安德
+  name_en: Ernst Neumann-Neander
+  names_in_text:
+  - 尼安德
+  - Ernst Neumann-Neander
+  type_hint: person
+  hint_by:
+  - 中文名+括号英文名
+  segments:
+  - c21.s06.p07
+  lines:
+  - 249
+  sample_sentence: 最初的轿车车厢如同盒子一样，在它的木质框架上通常搭置着一个金属板制成的顶篷。
+  mentions: 1
+  status: candidate
+  figures: []
+- name: 工业文化
+  name_en: ''
+  names_in_text:
+  - 工业文化
+  type_hint: procedure
+  hint_by:
+  - 词尾「文化」
+  segments:
+  - c21.s03.p13
+  lines:
+  - 70
+  sample_sentence: 他在《达达征服者》（Dada siegt）与《达达影院》（Dada Cino）上的其他蒙太奇作品也具有相似的神秘色彩。
+  mentions: 1
+  status: candidate
+  figures: []
+- name: 工作室导师
+  name_en: ''
+  names_in_text:
+  - 工作室导师
+  type_hint: term
+  hint_by:
+  - 引号内术语
+  segments:
+  - c21.s04.p01
+  lines:
+  - 130
+  sample_sentence: 1919年年初，当沃尔特·格罗皮乌斯仍然活跃于艺术工作者协会和德意志制造联盟时，他已是魏玛包豪斯的校长了。
+  mentions: 1
+  status: candidate
+  figures: []
+- name: 巴伐利亚家居生活
+  name_en: ''
+  names_in_text:
+  - 巴伐利亚家居生活
+  type_hint: term
+  hint_by:
+  - 引号内术语
+  segments:
+  - c21.s12.p13
+  lines:
+  - 406
+  sample_sentence: 展览中为不同住宅设计的陈设品呈现出魏玛家具设计中两种最为强势的发展方向，这表现在为工薪阶层设计的廉价标准化木条地板和高端 的钢管家具，马塞尔·布劳耶在包豪斯完成
+  mentions: 1
+  status: candidate
+  figures: []
+- name: 布朗诺·德雷斯勒
+  name_en: Bruno Dressler
+  names_in_text:
+  - 布朗诺·德雷斯勒
+  - Bruno Dressler
+  type_hint: person
+  hint_by:
+  - 中文名+括号英文名
+  segments:
+  - c21.s18.p05
+  lines:
+  - 552
+  sample_sentence: 其他一些左倾导向的出版团体则希望为大众提供廉价的书籍。
+  mentions: 1
+  status: candidate
+  figures: []
+- name: 布里茨住宅
+  name_en: ''
+  names_in_text:
+  - 布里茨住宅
+  type_hint: term
+  hint_by:
+  - 引号内术语
+  segments:
+  - c21.s12.p02
+  lines:
+  - 377
+  sample_sentence: 在柏林，布朗诺·陶特将自己对大众表现主义的期望展现在了“布里茨住宅”这个大型项目中，这座马蹄形环状建筑物被开放式的公共绿地所围绕，社会主义建筑组织（GEHAG）
+  mentions: 1
+  status: candidate
+  figures: []
+- name: 席勒
+  name_en: Schiller
+  names_in_text:
+  - 席勒
+  - Schiller
+  type_hint: term
+  hint_by:
+  - 中文名+括号英文名
+  segments:
+  - c21.s01.p02
+  lines:
+  - 9
+  sample_sentence: 虽然部分海报的创作以失败告终，但选民们依然支持着社会民主党，它逐渐成为国会中最大的政党。
+  mentions: 1
+  status: candidate
+  figures: []
+- name: 年奥斯卡·巴纳克
+  name_en: Oskar Barnack
+  names_in_text:
+  - 年奥斯卡·巴纳克
+  - Oskar Barnack
+  type_hint: person
+  hint_by:
+  - 中文名+括号英文名+生卒年1879—1936
+  segments:
+  - c21.s17.p04
+  lines:
+  - 538
+  sample_sentence: 为科尔夫及其他杂志工作的摄影记者包括艾瑞克·萨洛蒙（Eric Salomon, 1886—1944）、蒂姆（Tim, 1900—1996）、乔格·锡达尔（Geo
+  mentions: 1
+  status: candidate
+  figures: []
+- name: 年鲁西安·伯恩哈特
+  name_en: Lucian Bernhard
+  names_in_text:
+  - 年鲁西安·伯恩哈特
+  - Lucian Bernhard
+  type_hint: person
+  hint_by:
+  - 中文名+括号英文名
+  segments:
+  - c21.s14.p06
+  lines:
+  - 459
+  sample_sentence: 在柏林，弗里茨·罗森（Fritz Rosen, 1856—1935）在1922年鲁西安·伯恩哈特（Lucian Bernhard）前往纽约后接手了他的工作室，但
+  mentions: 1
+  status: candidate
+  figures: []
+- name: 广告构造
+  name_en: ''
+  names_in_text:
+  - 广告构造
+  type_hint: term
+  hint_by:
+  - 引号内术语
+  segments:
+  - c21.s16.p07
+  lines:
+  - 517
+  sample_sentence: 1900—1992）、库尔特·施维特斯以及安东·斯坦科夫斯基（Anton Stankowski, 1906—1998），1924年，深受构成主义与风格派影响的画
+  mentions: 1
+  status: candidate
+  figures: []
+- name: 广告艺术
+  name_en: ''
+  names_in_text:
+  - 广告艺术
+  type_hint: term
+  hint_by:
+  - 引号内术语
+  segments:
+  - c21.s14.p01
+  lines:
+  - 442
+  sample_sentence: 魏玛的许多商业艺术家都是多面手，他们中的一些人曾参与过艺术训练，而另一些则学习过海报设计，或参加过字体设计等其他商业设计领域内的课程，他们大多是成立于1919年
+  mentions: 1
+  status: candidate
+  figures: []
+- name: 库尔特·施维特斯
+  name_en: Kurt Schwitters
+  names_in_text:
+  - 库尔特·施维特斯
+  - Kurt Schwitters
+  type_hint: person
+  hint_by:
+  - 中文名+括号英文名+生卒年1887—1949
+  segments:
+  - c21.s03.p21
+  lines:
+  - 99
+  sample_sentence: 库尔特·施维特斯（Kurt Schwitters, 1887—1949）是一位在出版《机械》时与凡·杜斯伯格通力合作的艺术家，他最为人所知的也许就是那些用废纸制
+  mentions: 1
+  status: candidate
+  figures:
+  - 图21.05
+- name: 康登
+  name_en: ''
+  names_in_text:
+  - 康登
+  type_hint: term
+  hint_by:
+  - 引号内术语
+  segments:
+  - c21.s08.p07
+  lines:
+  - 304
+  sample_sentence: '在木材商阿道夫·萨默菲尔德的资助下，包豪斯成立了一家公司用以将自己的工业设计推广到市场上，在格罗皮乌斯担任校长时期，包豪斯最为成功的产品应当是由玛丽安·布兰德 '
+  mentions: 1
+  status: candidate
+  figures: []
+- name: 建筑师汉斯·波尔兹格
+  name_en: Hans Polzig
+  names_in_text:
+  - 建筑师汉斯·波尔兹格
+  - Hans Polzig
+  type_hint: person
+  hint_by:
+  - 中文名+括号英文名+生卒年1869—1936
+  segments:
+  - c21.s02.p02
+  lines:
+  - 19
+  sample_sentence: 制造联盟在战后重建时，其中的一部分成员也开始倾向于手工生产方式。
+  mentions: 1
+  status: candidate
+  figures: []
+- name: 建筑师米斯·凡·德·罗
+  name_en: Mies van der Rohe
+  names_in_text:
+  - 建筑师米斯·凡·德·罗
+  - Mies van der Rohe
+  type_hint: person
+  hint_by:
+  - 中文名+括号英文名+生卒年1886—1969
+  segments:
+  - c21.s10.p01
+  lines:
+  - 353
+  sample_sentence: 建筑师米斯·凡·德·罗（Mies van der Rohe, 1886—1969）取代了迈耶的位置，在学校发展的最后阶段，他将研究的重心转移到了建筑的方向，家具
+  mentions: 1
+  status: candidate
+  figures: []
+- name: 建筑师费迪南·克莱默
+  name_en: Ferdinand Kramer
+  names_in_text:
+  - 建筑师费迪南·克莱默
+  - Ferdinand Kramer
+  type_hint: person
+  hint_by:
+  - 中文名+括号英文名+生卒年1898—1985
+  segments:
+  - c21.s12.p05
+  lines:
+  - 383
+  sample_sentence: 为了全面实现他的计划，梅开始关注设计在新的平面空间中依然能够保持舒适度的标准化廉价家具。
+  mentions: 1
+  status: candidate
+  figures: []
+- name: 弗伦策尔
+  name_en: H.K.Frenzel
+  names_in_text:
+  - 弗伦策尔
+  - H.K.Frenzel
+  type_hint: term
+  hint_by:
+  - 中文名+括号英文名
+  segments:
+  - c21.s14.p11
+  lines:
+  - 469
+  sample_sentence: 德国的商业艺术从《国际广告艺术》(Gebrauchsgraphik，译者注：这本杂志的英文 名为 International Advertising Art）的
+  mentions: 1
+  status: candidate
+  figures: []
+- name: 弗兰兹·荣格
+  name_en: Franz Jung
+  names_in_text:
+  - 弗兰兹·荣格
+  - Franz Jung
+  type_hint: person
+  hint_by:
+  - 中文名+括号英文名+生卒年1888—1961
+  segments:
+  - c21.s03.p04
+  lines:
+  - 37
+  sample_sentence: 1918年，胡尔森贝克加入了有哈特菲尔德和其他一些艺术家及作家的团体，这里还包括劳尔·豪斯曼（Raoul Hausmann, 1886—1971）、汉娜·霍克（
+  mentions: 1
+  status: candidate
+  figures: []
+- name: 弗里茨·海尔默特·埃姆克
+  name_en: Fritz Hellmut Ehmcke
+  names_in_text:
+  - 弗里茨·海尔默特·埃姆克
+  - Fritz Hellmut Ehmcke
+  type_hint: person
+  hint_by:
+  - 中文名+括号英文名
+  segments:
+  - c21.s14.p08
+  lines:
+  - 463
+  sample_sentence: 20世纪20年代，弗里茨·海尔默特·埃姆克（Fritz Hellmut Ehmcke）在德国商业艺术中占有不寻常的地位，他在版式和书籍设计中有着相当于教师的背景
+  mentions: 1
+  status: candidate
+  figures: []
+- name: 弗里茨·罗森
+  name_en: Fritz Rosen
+  names_in_text:
+  - 弗里茨·罗森
+  - Fritz Rosen
+  type_hint: person
+  hint_by:
+  - 中文名+括号英文名+生卒年1856—1935
+  segments:
+  - c21.s14.p06
+  lines:
+  - 459
+  sample_sentence: 在柏林，弗里茨·罗森（Fritz Rosen, 1856—1935）在1922年鲁西安·伯恩哈特（Lucian Bernhard）前往纽约后接手了他的工作室，但
+  mentions: 1
+  status: candidate
+  figures: []
+- name: 弗里茨·赫西
+  name_en: Fritz Hesse
+  names_in_text:
+  - 弗里茨·赫西
+  - Fritz Hesse
+  type_hint: person
+  hint_by:
+  - 中文名+括号英文名
+  segments:
+  - c21.s04.p21
+  lines:
+  - 212
+  sample_sentence: 在1923年的展览中，包豪斯已表明了新的发展方向，但它依然还有许多敌对的势力，尤其是在1924年时入选图林根议会的一些右翼分子。
+  mentions: 1
+  status: candidate
+  figures: []
+- name: 当属赫尔曼·格雷奇
+  name_en: Herman Gretsch
+  names_in_text:
+  - 当属赫尔曼·格雷奇
+  - Herman Gretsch
+  type_hint: person
+  hint_by:
+  - 中文名+括号英文名+生卒年1895—1950
+  segments:
+  - c21.s06.p05
+  lines:
+  - 245
+  sample_sentence: 当弗里德兰德·维尔登海恩和佩特里还是包豪斯的学生时，她们就开始了简约的陶瓷造型风格，在格哈德·马克斯担任形式导师的陶器工作室中，弗里德兰德·维尔登海恩便极为活跃
+  mentions: 1
+  status: candidate
+  figures: []
+- name: 当理查德·胡尔森贝克
+  name_en: Richard Huelsenbeck
+  names_in_text:
+  - 当理查德·胡尔森贝克
+  - Richard Huelsenbeck
+  type_hint: person
+  hint_by:
+  - 中文名+括号英文名
+  segments:
+  - c21.s03.p03
+  lines:
+  - 35
+  sample_sentence: 1917年年初，当理查德·胡尔森贝克（Richard Huelsenbeck）从苏黎世回到柏林后便带回了“达达”这个名字。
+  mentions: 1
+  status: candidate
+  figures: []
+- name: 形式导师
+  name_en: ''
+  names_in_text:
+  - 形式导师
+  type_hint: term
+  hint_by:
+  - 引号内术语
+  segments:
+  - c21.s04.p01
+  lines:
+  - 130
+  sample_sentence: 1919年年初，当沃尔特·格罗皮乌斯仍然活跃于艺术工作者协会和德意志制造联盟时，他已是魏玛包豪斯的校长了。
+  mentions: 1
+  status: candidate
+  figures: []
+- name: 形式导师格哈德·马克斯
+  name_en: Gerhard Marcks
+  names_in_text:
+  - 形式导师格哈德·马克斯
+  - Gerhard Marcks
+  type_hint: person
+  hint_by:
+  - 中文名+括号英文名+生卒年1889—1981
+  segments:
+  - c21.s06.p01
+  lines:
+  - 224
+  sample_sentence: 在通用电气和西门子这些大公司中，强调科学生产和标准化的结果就是设计者们在日益缩小的市场内引发了巨大的震动，尤其是如玻璃和陶瓷这些经过现代化改良的传统工艺美术产品
+  mentions: 1
+  status: candidate
+  figures: []
+- name: 彭思特
+  name_en: I.K. Bonset
+  names_in_text:
+  - 彭思特
+  - I.K. Bonset
+  type_hint: term
+  hint_by:
+  - 中文名+括号英文名
+  segments:
+  - c21.s03.p20
+  lines:
+  - 97
+  sample_sentence: 凡·杜斯伯格既是风格派的创始人，也是 德国构成派的核心成员，他同时还在《机械》（Mécano）杂志中表明了自己达达主义者的身份，这本杂志在1922年至1923年
+  mentions: 1
+  status: candidate
+  figures: []
+- name: 彼得·贝伦斯
+  name_en: Peter Behrens
+  names_in_text:
+  - 彼得·贝伦斯
+  - Peter Behrens
+  type_hint: person
+  hint_by:
+  - 中文名+括号英文名
+  segments:
+  - c21.s02.p04
+  lines:
+  - 23
+  sample_sentence: 沃尔特·格罗皮乌斯（Walter Gropius, 1883—1969）是工作者协会主旨的忠实拥护者，他在1919年4月成为包豪斯的校长，同时也是德意志制造联盟
+  mentions: 1
+  status: candidate
+  figures: []
+- name: 德国人
+  name_en: ''
+  names_in_text:
+  - 德国人
+  type_hint: term
+  hint_by:
+  - 引号内术语
+  segments:
+  - c21.s15.p06
+  lines:
+  - 501
+  sample_sentence: 特朗普（Trump, 1896—1985）跟随斯图加特艺术学院的字体设计教师 F. H. 恩斯特·施耐德勒（F. H. Ernst Schneider, 188
+  mentions: 1
+  status: candidate
+  figures: []
+- name: 德国哥特体
+  name_en: Fraktur
+  names_in_text:
+  - 德国哥特体
+  - Fraktur
+  type_hint: term
+  hint_by:
+  - 中文名+括号英文名
+  segments:
+  - c21.s14.p08
+  lines:
+  - 463
+  sample_sentence: 20世纪20年代，弗里茨·海尔默特·埃姆克（Fritz Hellmut Ehmcke）在德国商业艺术中占有不寻常的地位，他在版式和书籍设计中有着相当于教师的背景
+  mentions: 1
+  status: candidate
+  figures: []
+- name: 德国图书印刷协会
+  name_en: Bildungsverband der Deutschen Buchdrucker
+  names_in_text:
+  - 德国图书印刷协会
+  - Bildungsverband der Deutschen Buchdrucker
+  type_hint: term
+  hint_by:
+  - 中文名+括号英文名
+  segments:
+  - c21.s18.p05
+  lines:
+  - 552
+  sample_sentence: 其他一些左倾导向的出版团体则希望为大众提供廉价的书籍。
+  mentions: 1
+  status: candidate
+  figures: []
+- name: 德国工业标准
+  name_en: ''
+  names_in_text:
+  - 德国工业标准
+  type_hint: term
+  hint_by:
+  - 引号内术语
+  segments:
+  - c21.s05.p03
+  lines:
+  - 220
+  sample_sentence: 至于为什么20世纪20年代德国大型公司对设计的关注度远不如战前的通用电气公司，弗雷德里克·温斯洛·泰勒（Frederick Winslow Taylor）在他的
+  mentions: 1
+  status: candidate
+  figures: []
+- name: 德国广告艺术协会会员
+  name_en: Bund der Deutschen Gebrauchsgraphiker
+  names_in_text:
+  - 德国广告艺术协会会员
+  - Bund der Deutschen Gebrauchsgraphiker
+  type_hint: term
+  hint_by:
+  - 中文名+括号英文名
+  segments:
+  - c21.s14.p01
+  lines:
+  - 442
+  sample_sentence: 魏玛的许多商业艺术家都是多面手，他们中的一些人曾参与过艺术训练，而另一些则学习过海报设计，或参加过字体设计等其他商业设计领域内的课程，他们大多是成立于1919年
+  mentions: 1
+  status: candidate
+  figures: []
+- name: 德国汽车工业
+  name_en: ''
+  names_in_text:
+  - 德国汽车工业
+  type_hint: procedure
+  hint_by:
+  - 词尾「工业」
+  segments:
+  - c21.s06.p07
+  lines:
+  - 249
+  sample_sentence: 最初的轿车车厢如同盒子一样，在它的木质框架上通常搭置着一个金属板制成的顶篷。
+  mentions: 1
+  status: candidate
+  figures: []
+- name: 德国鲁尔地区
+  name_en: ''
+  names_in_text:
+  - 德国鲁尔地区
+  type_hint: place
+  hint_by:
+  - 地名后缀「地区」
+  segments:
+  - c21.s16.p07
+  lines:
+  - 517
+  sample_sentence: 1900—1992）、库尔特·施维特斯以及安东·斯坦科夫斯基（Anton Stankowski, 1906—1998），1924年，深受构成主义与风格派影响的画
+  mentions: 1
+  status: candidate
+  figures: []
+- name: 德皇威廉二世
+  name_en: Kaiser Wilhelm II
+  names_in_text:
+  - 德皇威廉二世
+  - Kaiser Wilhelm II
+  type_hint: person
+  hint_by:
+  - 中文名+括号英文名
+  segments:
+  - c21.s01.p01
+  lines:
+  - 7
+  sample_sentence: 德国在第一次世界大战失利后，德皇威廉二世（Kaiser Wilhelm II）出逃至荷兰，这终结了自1871年德国建国后延续了两代的君主政权。
+  mentions: 1
+  status: candidate
+  figures: []
+- name: 必要
+  name_en: ''
+  names_in_text:
+  - 必要
+  type_hint: term
+  hint_by:
+  - 引号内术语
+  segments:
+  - c21.s12.p14
+  lines:
+  - 408
+  sample_sentence: 施内克相信只有家具的主要配件才应当使用标准化的方式生产，“并非所有的家具都是必要的”他写道：“这是一个奢侈的命题，而在此之下的标准化就是我们所说的媚俗。
+  mentions: 1
+  status: candidate
+  figures: []
+- name: 恩斯特·施耐德勒
+  name_en: F. H. Ernst Schneider
+  names_in_text:
+  - 恩斯特·施耐德勒
+  - F. H. Ernst Schneider
+  type_hint: person
+  hint_by:
+  - 中文名+括号英文名+生卒年1882—1956
+  segments:
+  - c21.s15.p06
+  lines:
+  - 501
+  sample_sentence: 特朗普（Trump, 1896—1985）跟随斯图加特艺术学院的字体设计教师 F. H. 恩斯特·施耐德勒（F. H. Ernst Schneider, 188
+  mentions: 1
+  status: candidate
+  figures: []
+- name: 恩斯特·梅
+  name_en: Ernst May
+  names_in_text:
+  - 恩斯特·梅
+  - Ernst May
+  type_hint: person
+  hint_by:
+  - 中文名+括号英文名
+  segments:
+  - c21.s12.p11
+  lines:
+  - 402
+  sample_sentence: 标示系统组合而成的城市整体环境设计项目。
+  mentions: 1
+  status: candidate
+  figures: []
+- name: 战后大量左翼文化
+  name_en: ''
+  names_in_text:
+  - 战后大量左翼文化
+  type_hint: procedure
+  hint_by:
+  - 词尾「文化」
+  segments:
+  - c21.s02.p03
+  lines:
+  - 21
+  sample_sentence: 波尔兹格将工业设计认定为无情的资本主义产物，也解释了战后大量左翼文化团体出现的原因，如左翼艺术与建筑家团体艺术委员会和激进艺术组织十一月学社（十一月组织），他们
+  mentions: 1
+  status: candidate
+  figures: []
+- name: 戴姆勒工程师威廉·迈巴赫
+  name_en: Wilhelm Maybach
+  names_in_text:
+  - 戴姆勒工程师威廉·迈巴赫
+  - Wilhelm Maybach
+  type_hint: person
+  hint_by:
+  - 中文名+括号英文名+生卒年1846—1929
+  segments:
+  - c21.s06.p11
+  lines:
+  - 262
+  sample_sentence: 梅赛德斯奔驰、宝马、奥迪、霍希和阿德勒是最为知名的大型高档汽车生产商。
+  mentions: 1
+  status: candidate
+  figures: []
+- name: 手工工坊
+  name_en: German Workshops for Arts and Crafts
+  names_in_text:
+  - 手工工坊
+  - German Workshops for Arts and Crafts
+  type_hint: person
+  hint_by:
+  - 中文名+括号英文名
+  segments:
+  - c21.s12.p14
+  lines:
+  - 408
+  sample_sentence: 施内克相信只有家具的主要配件才应当使用标准化的方式生产，“并非所有的家具都是必要的”他写道：“这是一个奢侈的命题，而在此之下的标准化就是我们所说的媚俗。
+  mentions: 1
+  status: candidate
+  figures: []
+- name: 托厂内造型设计师鲁道夫·柯赫
+  name_en: Rudolf Koch
+  names_in_text:
+  - 托厂内造型设计师鲁道夫·柯赫
+  - Rudolf Koch
+  type_hint: person
+  hint_by:
+  - 中文名+括号英文名+生卒年1876—1934
+  segments:
+  - c21.s15.p04
+  lines:
+  - 489
+  sample_sentence: 1927年，鲍尔铸字厂使用了“未来”字体，因此，它很快就成为广告设计和现代文学作品中最为常用的字体。
+  mentions: 1
+  status: candidate
+  figures: []
+- name: 技术员
+  name_en: ''
+  names_in_text:
+  - 技术员
+  type_hint: term
+  hint_by:
+  - 引号内术语
+  segments:
+  - c21.s03.p08
+  lines:
+  - 56
+  sample_sentence: 哈特菲尔德将蒙太奇发展成为了一种具有政治鼓动性的手段，在他看来，较之于其艺术属性而言，蒙太奇更应当被划归于大众传播媒体的范畴。
+  mentions: 1
+  status: candidate
+  figures: []
+- name: 拜火教
+  name_en: Mazdaznan
+  names_in_text:
+  - 拜火教
+  - Mazdaznan
+  type_hint: term
+  hint_by:
+  - 中文名+括号英文名
+  segments:
+  - c21.s04.p09
+  lines:
+  - 173
+  sample_sentence: 直到1923年拉兹洛·莫霍利·纳吉加入到教员团队之前，这些艺术家们几乎都是来自表现主义阵营的，因此，包豪斯的教学经验中并未受到如达达或结构主义之类其他先锋派艺术
+  mentions: 1
+  status: candidate
+  figures: []
+- name: 掌管者沃尔特·佩德汉斯
+  name_en: Walter Pederhans
+  names_in_text:
+  - 掌管者沃尔特·佩德汉斯
+  - Walter Pederhans
+  type_hint: person
+  hint_by:
+  - 中文名+括号英文名+生卒年1897—1960
+  segments:
+  - c21.s09.p03
+  lines:
+  - 347
+  sample_sentence: 在迈耶的管理下，包豪斯曾经的学生约斯特·施密特成为雕塑工作室的负责人，拜耳则被调到了广告、商业艺术及印刷实验室。
+  mentions: 1
+  status: candidate
+  figures: []
+- name: 插画师沃尔特·施纳肯伯格
+  name_en: Walter Schnackenberg
+  names_in_text:
+  - 插画师沃尔特·施纳肯伯格
+  - Walter Schnackenberg
+  type_hint: person
+  hint_by:
+  - 中文名+括号英文名+生卒年1880—1961
+  segments:
+  - c21.s14.p05
+  lines:
+  - 450
+  sample_sentence: 慕尼黑的其他商业艺术家还包括瓦伦汀·兹特拉（Valentin Zietara, 1883—1935）和奥托·欧特勒（Otto Ottler, 1891—1965
+  mentions: 1
+  status: candidate
+  figures: []
+- name: 摄影记者包括艾瑞克·萨洛蒙
+  name_en: Eric Salomon
+  names_in_text:
+  - 摄影记者包括艾瑞克·萨洛蒙
+  - Eric Salomon
+  type_hint: person
+  hint_by:
+  - 中文名+括号英文名+生卒年1886—1944
+  segments:
+  - c21.s17.p04
+  lines:
+  - 538
+  sample_sentence: 为科尔夫及其他杂志工作的摄影记者包括艾瑞克·萨洛蒙（Eric Salomon, 1886—1944）、蒂姆（Tim, 1900—1996）、乔格·锡达尔（Geo
+  mentions: 1
+  status: candidate
+  figures: []
+- name: 文学作品
+  name_en: ''
+  names_in_text:
+  - 文学作品
+  type_hint: term
+  hint_by:
+  - 引号内术语
+  segments:
+  - c21.s14.p11
+  lines:
+  - 469
+  sample_sentence: 德国的商业艺术从《国际广告艺术》(Gebrauchsgraphik，译者注：这本杂志的英文 名为 International Advertising Art）的
+  mentions: 1
+  status: candidate
+  figures: []
+- name: 文学巨擘歌德
+  name_en: Goethe
+  names_in_text:
+  - 文学巨擘歌德
+  - Goethe
+  type_hint: term
+  hint_by:
+  - 中文名+括号英文名
+  segments:
+  - c21.s01.p02
+  lines:
+  - 9
+  sample_sentence: 虽然部分海报的创作以失败告终，但选民们依然支持着社会民主党，它逐渐成为国会中最大的政党。
+  mentions: 1
+  status: candidate
+  figures: []
+- name: 斯图加特学校
+  name_en: ''
+  names_in_text:
+  - 斯图加特学校
+  type_hint: term
+  hint_by:
+  - 引号内术语
+  segments:
+  - c21.s15.p06
+  lines:
+  - 501
+  sample_sentence: 特朗普（Trump, 1896—1985）跟随斯图加特艺术学院的字体设计教师 F. H. 恩斯特·施耐德勒（F. H. Ernst Schneider, 188
+  mentions: 1
+  status: candidate
+  figures: []
+- name: 新写实主义
+  name_en: ''
+  names_in_text:
+  - 新写实主义
+  type_hint: term
+  hint_by:
+  - 引号内术语
+  segments:
+  - c21.s05.p01
+  lines:
+  - 216
+  sample_sentence: 1924年，德国经济再一次得到了发展，在道威斯计划的实施过程中，它获得了来自美国的一笔巨额贷款。
+  mentions: 1
+  status: candidate
+  figures: []
+- name: 新埃
+  name_en: ''
+  names_in_text:
+  - 新埃
+  type_hint: term
+  hint_by:
+  - 引号内术语
+  segments:
+  - c21.s15.p05
+  lines:
+  - 499
+  sample_sentence: 1923年，在设计“卡贝尔”数年之前，柯赫曾亲自切削冲压机，创造了一款名为“诺伊兰”（Neuland）的薄型无衬线黑体字母表，当字母组成一整块文本时，这种有着粗
+  mentions: 1
+  status: candidate
+  figures: []
+- name: 新式技术
+  name_en: ''
+  names_in_text:
+  - 新式技术
+  type_hint: procedure
+  hint_by:
+  - 词尾「技术」
+  segments:
+  - c21.s04.p21
+  lines:
+  - 212
+  sample_sentence: 在1923年的展览中，包豪斯已表明了新的发展方向，但它依然还有许多敌对的势力，尤其是在1924年时入选图林根议会的一些右翼分子。
+  mentions: 1
+  status: candidate
+  figures: []
+- name: 新德国出版社
+  name_en: Neue Deutsche Verlag
+  names_in_text:
+  - 新德国出版社
+  - Neue Deutsche Verlag
+  type_hint: person
+  hint_by:
+  - 中文名+括号英文名
+  segments:
+  - c21.s18.p07
+  lines:
+  - 573
+  sample_sentence: 这两个图书协会的政治观点有着十分明显的差异，其核心思想就在德国共产党人和苏联的拥趸之间产生。
+  mentions: 1
+  status: candidate
+  figures: []
+- name: 新技术
+  name_en: ''
+  names_in_text:
+  - 新技术
+  type_hint: procedure
+  hint_by:
+  - 词尾「技术」
+  segments:
+  - c21.s16.p08
+  lines:
+  - 526
+  sample_sentence: 1928年，库尔特·施维特斯创立了“新广告设计师环（circle of new advertising designers）”，这个团体内的设计师都对新版式推崇
+  mentions: 1
+  status: candidate
+  figures: []
+- name: 新故事
+  name_en: ''
+  names_in_text:
+  - 新故事
+  type_hint: term
+  hint_by:
+  - 引号内术语
+  segments:
+  - c21.s04.p20
+  lines:
+  - 210
+  sample_sentence: 较之而言，拜耳使用巨大的无衬线字体标题创造了一种具有鲜明现代风格的封面形式，这些字母都被交替地涂上了蓝色与红色（彩图08）。
+  mentions: 1
+  status: candidate
+  figures: []
+- name: 新法兰克福风格
+  name_en: ''
+  names_in_text:
+  - 新法兰克福风格
+  type_hint: term
+  hint_by:
+  - 引号内术语
+  segments:
+  - c21.s12.p11
+  lines:
+  - 402
+  sample_sentence: 标示系统组合而成的城市整体环境设计项目。
+  mentions: 1
+  status: candidate
+  figures: []
+- name: 方式来削减技术
+  name_en: ''
+  names_in_text:
+  - 方式来削减技术
+  type_hint: procedure
+  hint_by:
+  - 词尾「技术」
+  segments:
+  - c21.s12.p04
+  lines:
+  - 381
+  sample_sentence: 梅组建了一个名为“新法兰克福”（The New Frankfurt）的多学科设计团队，其中包括建筑师、规划师、家具设计师和图形设计师。
+  mentions: 1
+  status: candidate
+  figures: []
+- name: 方式来摆脱工业
+  name_en: ''
+  names_in_text:
+  - 方式来摆脱工业
+  type_hint: procedure
+  hint_by:
+  - 词尾「工业」
+  segments:
+  - c21.s02.p04
+  lines:
+  - 23
+  sample_sentence: 沃尔特·格罗皮乌斯（Walter Gropius, 1883—1969）是工作者协会主旨的忠实拥护者，他在1919年4月成为包豪斯的校长，同时也是德意志制造联盟
+  mentions: 1
+  status: candidate
+  figures: []
+- name: 施密特式结构
+  name_en: Schmidt's
+  names_in_text:
+  - 施密特式结构
+  - Schmidt's
+  type_hint: term
+  hint_by:
+  - 中文名+括号英文名
+  segments:
+  - c21.s04.p19
+  lines:
+  - 208
+  sample_sentence: 另一项可表现格罗皮乌斯在办学第一年时所倡导的手工业幻想有所变化的事例当为学生赫伯特·拜耳（Herbert Bayer, 1900—1985）设计的展览图册封面。
+  mentions: 1
+  status: candidate
+  figures: []
+- name: 无相机摄影技术
+  name_en: ''
+  names_in_text:
+  - 无相机摄影技术
+  type_hint: procedure
+  hint_by:
+  - 词尾「技术」
+  segments:
+  - c21.s08.p14
+  lines:
+  - 337
+  sample_sentence: 在包豪斯迁至德绍之前，格罗皮乌斯曾要求莫霍利·纳吉与其合作编辑一套有关于包豪斯的系列丛书，这套丛书将全面地介绍包豪斯，其中既包括包豪斯教师们的思想与理念，也对现
+  mentions: 1
+  status: candidate
+  figures: []
+- name: 无风格
+  name_en: ''
+  names_in_text:
+  - 无风格
+  type_hint: term
+  hint_by:
+  - 引号内术语
+  segments:
+  - c21.s12.p18
+  lines:
+  - 422
+  sample_sentence: 在魏森霍夫国际展的规划过程中，米斯全然没有隐藏他对于廉价木质家具的反感，在他看来这是贫穷的象征，正如他曾经对一位同事说过，他建造的是房屋而非锡罐。
+  mentions: 1
+  status: candidate
+  figures: []
+- name: 早期德绍时代
+  name_en: ''
+  names_in_text:
+  - 早期德绍时代
+  type_hint: term
+  hint_by:
+  - 词尾「时代」
+  segments:
+  - c21.s08.p05
+  lines:
+  - 300
+  sample_sentence: 早期德绍时代影响最为深远的一件作品当属1925年由马塞尔·布劳耶设计的瓦西里椅，在他最初的设计中，这把椅子有着镀镍钢管制成的框架和织物质地的椅面与靠背，然而后来
+  mentions: 1
+  status: candidate
+  figures: []
+- name: 早期支持者保罗·伦纳
+  name_en: Paul Renner
+  names_in_text:
+  - 早期支持者保罗·伦纳
+  - Paul Renner
+  type_hint: person
+  hint_by:
+  - 中文名+括号英文名+生卒年1878—1956
+  segments:
+  - c21.s15.p02
+  lines:
+  - 485
+  sample_sentence: 德意志制造联盟的早期支持者保罗·伦纳（Paul Renner, 1878—1956）也是工艺美术运动的倾慕者，在法兰克福工艺美术学校为期一年的教学时间里，他首次
+  mentions: 1
+  status: candidate
+  figures: []
+- name: 时髦
+  name_en: ''
+  names_in_text:
+  - 时髦
+  type_hint: term
+  hint_by:
+  - 引号内术语
+  segments:
+  - c21.s04.p13
+  lines:
+  - 188
+  sample_sentence: 综合运用了木刻、彩色玻璃和家具设计等多种元素。
+  mentions: 1
+  status: candidate
+  figures: []
+- name: 旺工艺美术学校
+  name_en: Folkwangschule
+  names_in_text:
+  - 旺工艺美术学校
+  - Folkwangschule
+  type_hint: term
+  hint_by:
+  - 中文名+括号英文名
+  segments:
+  - c21.s16.p07
+  lines:
+  - 517
+  sample_sentence: 1900—1992）、库尔特·施维特斯以及安东·斯坦科夫斯基（Anton Stankowski, 1906—1998），1924年，深受构成主义与风格派影响的画
+  mentions: 1
+  status: candidate
+  figures: []
+- name: 普利斯玛
+  name_en: ''
+  names_in_text:
+  - 普利斯玛
+  type_hint: term
+  hint_by:
+  - 引号内术语
+  segments:
+  - c21.s15.p04
+  lines:
+  - 489
+  sample_sentence: 1927年，鲍尔铸字厂使用了“未来”字体，因此，它很快就成为广告设计和现代文学作品中最为常用的字体。
+  mentions: 1
+  status: candidate
+  figures: []
+- name: 普利茅斯
+  name_en: ''
+  names_in_text:
+  - 普利茅斯
+  type_hint: term
+  hint_by:
+  - 引号内术语
+  segments:
+  - c21.s06.p10
+  lines:
+  - 260
+  sample_sentence: 正如一位作家曾提到的，这款敞篷式汽车不再是粗笨的黑色造型，而是以小巧的绿色车身征服消费者。
+  mentions: 1
+  status: candidate
+  figures: []
+- name: 普朗恩
+  name_en: ''
+  names_in_text:
+  - 普朗恩
+  type_hint: term
+  hint_by:
+  - 引号内术语
+  segments:
+  - c21.s16.p01
+  lines:
+  - 505
+  sample_sentence: 扬·奇肖尔德是“新版式”的主要倡导者，这是现代图像设计的准则所在。
+  mentions: 1
+  status: candidate
+  figures: []
+- name: 普罗多斯
+  name_en: ''
+  names_in_text:
+  - 普罗多斯
+  type_hint: term
+  hint_by:
+  - 引号内术语
+  segments:
+  - c21.s05.p02
+  lines:
+  - 218
+  sample_sentence: 例如，作为德国最大的电器产品生产商，德国通用电气公司并未能超越其战前由设计指导彼得·贝伦斯所创造的成绩。
+  mentions: 1
+  status: candidate
+  figures: []
+- name: 普罗大众设计廉价住宅
+  name_en: ''
+  names_in_text:
+  - 普罗大众设计廉价住宅
+  type_hint: term
+  hint_by:
+  - 引号内术语
+  segments:
+  - c21.s12.p01
+  lines:
+  - 375
+  sample_sentence: 有关现代与传统的冲突在魏玛德国愈演愈烈，以至于在1924年道威斯计划之后出现的那些充满野心的建筑项目都无法与之相比。
+  mentions: 1
+  status: candidate
+  figures: []
+- name: 普遍
+  name_en: ''
+  names_in_text:
+  - 普遍
+  type_hint: term
+  hint_by:
+  - 引号内术语
+  segments:
+  - c21.s15.p04
+  lines:
+  - 489
+  sample_sentence: 1927年，鲍尔铸字厂使用了“未来”字体，因此，它很快就成为广告设计和现代文学作品中最为常用的字体。
+  mentions: 1
+  status: candidate
+  figures: []
+- name: 未来
+  name_en: ''
+  names_in_text:
+  - 未来
+  type_hint: term
+  hint_by:
+  - 引号内术语
+  segments:
+  - c21.s15.p04
+  lines:
+  - 489
+  sample_sentence: 1927年，鲍尔铸字厂使用了“未来”字体，因此，它很快就成为广告设计和现代文学作品中最为常用的字体。
+  mentions: 1
+  status: candidate
+  figures: []
+- name: 未来体
+  name_en: ''
+  names_in_text:
+  - 未来体
+  type_hint: term
+  hint_by:
+  - 引号内术语
+  segments:
+  - c21.s15.p02
+  lines:
+  - 485
+  sample_sentence: 德意志制造联盟的早期支持者保罗·伦纳（Paul Renner, 1878—1956）也是工艺美术运动的倾慕者，在法兰克福工艺美术学校为期一年的教学时间里，他首次
+  mentions: 1
+  status: candidate
+  figures: []
+- name: 本美国左翼作家厄普顿·辛克莱
+  name_en: Upton Sinclair
+  names_in_text:
+  - 本美国左翼作家厄普顿·辛克莱
+  - Upton Sinclair
+  type_hint: person
+  hint_by:
+  - 中文名+括号英文名
+  segments:
+  - c21.s18.p03
+  lines:
+  - 548
+  sample_sentence: 从1922年到1933年间，马利克出版了一系列虚构及非虚构类的书籍，其中一些展现了作者的泛左翼观点，而另一些则直接支持苏联的政治主张。
+  mentions: 1
+  status: candidate
+  figures: []
+- name: 机械师
+  name_en: ''
+  names_in_text:
+  - 机械师
+  type_hint: term
+  hint_by:
+  - 引号内术语
+  segments:
+  - c21.s03.p08
+  lines:
+  - 56
+  sample_sentence: 哈特菲尔德将蒙太奇发展成为了一种具有政治鼓动性的手段，在他看来，较之于其艺术属性而言，蒙太奇更应当被划归于大众传播媒体的范畴。
+  mentions: 1
+  status: candidate
+  figures: []
+- name: 极端左翼组织斯巴达克斯联盟
+  name_en: Spartacus League
+  names_in_text:
+  - 极端左翼组织斯巴达克斯联盟
+  - Spartacus League
+  type_hint: person
+  hint_by:
+  - 中文名+括号英文名
+  segments:
+  - c21.s01.p01
+  lines:
+  - 7
+  sample_sentence: 德国在第一次世界大战失利后，德皇威廉二世（Kaiser Wilhelm II）出逃至荷兰，这终结了自1871年德国建国后延续了两代的君主政权。
+  mentions: 1
+  status: candidate
+  figures: []
+- name: 构成派
+  name_en: ''
+  names_in_text:
+  - 构成派
+  type_hint: term
+  hint_by:
+  - 引号内术语
+  segments:
+  - c21.s16.p07
+  lines:
+  - 517
+  sample_sentence: 1900—1992）、库尔特·施维特斯以及安东·斯坦科夫斯基（Anton Stankowski, 1906—1998），1924年，深受构成主义与风格派影响的画
+  mentions: 1
+  status: candidate
+  figures: []
+- name: 构成艺术
+  name_en: ''
+  names_in_text:
+  - 构成艺术
+  type_hint: term
+  hint_by:
+  - 引号内术语
+  segments:
+  - c21.s03.p17
+  lines:
+  - 86
+  sample_sentence: 德国构成派主要进行绘画及雕塑创作，但李西茨基和凡·杜斯伯格也会通过书籍封面及期刊设计来展现构成艺术的价值。
+  mentions: 1
+  status: candidate
+  figures: []
+- name: 柏林木材商阿道夫·萨默菲尔德
+  name_en: Adolf Sommerfield
+  names_in_text:
+  - 柏林木材商阿道夫·萨默菲尔德
+  - Adolf Sommerfield
+  type_hint: person
+  hint_by:
+  - 中文名+括号英文名
+  segments:
+  - c21.s04.p12
+  lines:
+  - 179
+  sample_sentence: 虽然格罗皮乌斯宣称要在建筑的体系下发展手工业，但直到1927年学校搬至德绍之前，他都无法组建成立一个建筑系。
+  mentions: 1
+  status: candidate
+  figures: []
+- name: 柏林皇家瓷厂
+  name_en: KPM
+  names_in_text:
+  - 柏林皇家瓷厂
+  - KPM
+  type_hint: term
+  hint_by:
+  - 中文名+括号英文名
+  segments:
+  - c21.s06.p03
+  lines:
+  - 236
+  sample_sentence: 在陶瓷方面，玛格丽特·弗里德兰德·维尔登海恩（Marguerite Friedlander-Wildenhain, 1896—1985）和特鲁多·佩特里（Tru
+  mentions: 1
+  status: candidate
+  figures: []
+- name: 柯尼斯堡
+  name_en: Konigsberg
+  names_in_text:
+  - 柯尼斯堡
+  - Konigsberg
+  type_hint: term
+  hint_by:
+  - 中文名+括号英文名
+  segments:
+  - c21.s02.p04
+  lines:
+  - 23
+  sample_sentence: 沃尔特·格罗皮乌斯（Walter Gropius, 1883—1969）是工作者协会主旨的忠实拥护者，他在1919年4月成为包豪斯的校长，同时也是德意志制造联盟
+  mentions: 1
+  status: candidate
+  figures: []
+- name: 柯文纳斯
+  name_en: ''
+  names_in_text:
+  - 柯文纳斯
+  type_hint: term
+  hint_by:
+  - 引号内术语
+  segments:
+  - c21.s15.p06
+  lines:
+  - 501
+  sample_sentence: 特朗普（Trump, 1896—1985）跟随斯图加特艺术学院的字体设计教师 F. H. 恩斯特·施耐德勒（F. H. Ernst Schneider, 188
+  mentions: 1
+  status: candidate
+  figures: []
+- name: 校长时期
+  name_en: ''
+  names_in_text:
+  - 校长时期
+  type_hint: term
+  hint_by:
+  - 词尾「时期」
+  segments:
+  - c21.s08.p07
+  lines:
+  - 304
+  sample_sentence: '在木材商阿道夫·萨默菲尔德的资助下，包豪斯成立了一家公司用以将自己的工业设计推广到市场上，在格罗皮乌斯担任校长时期，包豪斯最为成功的产品应当是由玛丽安·布兰德 '
+  mentions: 1
+  status: candidate
+  figures: []
+- name: 核心
+  name_en: ''
+  names_in_text:
+  - 核心
+  type_hint: term
+  hint_by:
+  - 引号内术语
+  segments:
+  - c21.s04.p20
+  lines:
+  - 210
+  sample_sentence: 较之而言，拜耳使用巨大的无衬线字体标题创造了一种具有鲜明现代风格的封面形式，这些字母都被交替地涂上了蓝色与红色（彩图08）。
+  mentions: 1
+  status: candidate
+  figures: []
+- name: 格哈德·马克斯与威廉·华根菲尔德
+  name_en: ''
+  names_in_text:
+  - 格哈德·马克斯与威廉·华根菲尔德
+  type_hint: work
+  hint_by:
+  - 图版图21.12
+  segments: []
+  lines:
+  - 230
+  sample_sentence: 格哈德·马克斯与威廉·华根菲尔德，辛特拉（Sintrax）咖啡壶，20世纪30年代初。
+  mentions: 1
+  status: candidate
+  figures:
+  - 图21.12
+- name: 格特·塞勒
+  name_en: Gert Selle
+  names_in_text:
+  - 格特·塞勒
+  - Gert Selle
+  type_hint: person
+  hint_by:
+  - 中文名+括号英文名
+  segments:
+  - c21.s20.p01
+  lines:
+  - 600
+  sample_sentence: 约翰·威利（John Willett）撰写的《魏玛时代的艺术和政治：新的清醒，1917—1933》（Art and Politics in the Weimar
+  mentions: 1
+  status: candidate
+  figures: []
+- name: 格雷迪
+  name_en: Gridi
+  names_in_text:
+  - 格雷迪
+  - Gridi
+  type_hint: term
+  hint_by:
+  - 中文名+括号英文名
+  segments:
+  - c21.s06.p15
+  lines:
+  - 278
+  sample_sentence: 1922年，德国境内有超过100家汽车制造厂家，他们生产的绝大多数产品都如弗瑞雅（Freia）、格雷迪（Gridi）、利贝尔（Libelle）和萨瓦（Szawe
+  mentions: 1
+  status: candidate
+  figures: []
+- name: 格鲁斯
+  name_en: ''
+  names_in_text:
+  - 格鲁斯
+  type_hint: term
+  hint_by:
+  - 引号内术语
+  segments:
+  - c21.s06.p11
+  lines:
+  - 262
+  sample_sentence: 梅赛德斯奔驰、宝马、奥迪、霍希和阿德勒是最为知名的大型高档汽车生产商。
+  mentions: 1
+  status: candidate
+  figures: []
+- name: 梅寇
+  name_en: Judith A. Merkle
+  names_in_text:
+  - 梅寇
+  - Judith A. Merkle
+  type_hint: person
+  hint_by:
+  - 中文名+括号英文名
+  segments:
+  - c21.s20.p01
+  lines:
+  - 600
+  sample_sentence: 约翰·威利（John Willett）撰写的《魏玛时代的艺术和政治：新的清醒，1917—1933》（Art and Politics in the Weimar
+  mentions: 1
+  status: candidate
+  figures: []
+- name: 梅赛德 斯
+  name_en: ''
+  names_in_text:
+  - 梅赛德 斯
+  type_hint: term
+  hint_by:
+  - 引号内术语
+  segments:
+  - c21.s06.p11
+  lines:
+  - 262
+  sample_sentence: 梅赛德斯奔驰、宝马、奥迪、霍希和阿德勒是最为知名的大型高档汽车生产商。
+  mentions: 1
+  status: candidate
+  figures: []
+- name: 梅赛德斯-奔驰
+  name_en: ''
+  names_in_text:
+  - 梅赛德斯-奔驰
+  type_hint: term
+  hint_by:
+  - 引号内术语
+  segments:
+  - c21.s06.p11
+  lines:
+  - 262
+  sample_sentence: 梅赛德斯奔驰、宝马、奥迪、霍希和阿德勒是最为知名的大型高档汽车生产商。
+  mentions: 1
+  status: candidate
+  figures:
+  - 图21.15
+- name: 欣·布雷登迪克
+  name_en: Hin Bredendieck
+  names_in_text:
+  - 欣·布雷登迪克
+  - Hin Bredendieck
+  type_hint: person
+  hint_by:
+  - 中文名+括号英文名+生卒年1904—1995
+  segments:
+  - c21.s09.p02
+  lines:
+  - 345
+  sample_sentence: 虽然迈耶对科学与技术的注重，以及他极端的左翼政治主张令不少师生产生了对立情绪。
+  mentions: 1
+  status: candidate
+  figures: []
+- name: 欧宝
+  name_en: Opel
+  names_in_text:
+  - 欧宝
+  - Opel
+  type_hint: term
+  hint_by:
+  - 中文名+括号英文名
+  segments:
+  - c21.s06.p06
+  lines:
+  - 247
+  sample_sentence: 德国的戴姆勒奔驰公司是最早研发出全冲程引擎的汽车生产商，但他们从未想象过汽车能成为大工业产品，而亨利·福特却在汽车生产中引进了流水线，从而开创了廉价汽车的生产方
+  mentions: 1
+  status: candidate
+  figures: []
+- name: 欧宝蛋
+  name_en: ''
+  names_in_text:
+  - 欧宝蛋
+  type_hint: term
+  hint_by:
+  - 引号内术语
+  segments:
+  - c21.s06.p07
+  lines:
+  - 249
+  sample_sentence: 最初的轿车车厢如同盒子一样，在它的木质框架上通常搭置着一个金属板制成的顶篷。
+  mentions: 1
+  status: candidate
+  figures: []
+- name: 欧瓷宝
+  name_en: ''
+  names_in_text:
+  - 欧瓷宝
+  type_hint: term
+  hint_by:
+  - 引号内术语
+  segments:
+  - c21.s06.p05
+  lines:
+  - 245
+  sample_sentence: 当弗里德兰德·维尔登海恩和佩特里还是包豪斯的学生时，她们就开始了简约的陶瓷造型风格，在格哈德·马克斯担任形式导师的陶器工作室中，弗里德兰德·维尔登海恩便极为活跃
+  mentions: 1
+  status: candidate
+  figures: []
+- name: 正如作家库尔特·图霍夫斯基
+  name_en: Kurt Tucholsky
+  names_in_text:
+  - 正如作家库尔特·图霍夫斯基
+  - Kurt Tucholsky
+  type_hint: person
+  hint_by:
+  - 中文名+括号英文名
+  segments:
+  - c21.s18.p04
+  lines:
+  - 550
+  sample_sentence: 蒙太奇照片特别适合马利克出版社的封面，因为照片碎片的纪实性强调了作者想要表达的真实世界中的社会现状。
+  mentions: 1
+  status: candidate
+  figures: []
+- name: 汉娜·霍克
+  name_en: Hannah Hoch
+  names_in_text:
+  - 汉娜·霍克
+  - Hannah Hoch
+  type_hint: person
+  hint_by:
+  - 中文名+括号英文名+生卒年1889—1978
+  segments:
+  - c21.s03.p04
+  lines:
+  - 37
+  sample_sentence: 1918年，胡尔森贝克加入了有哈特菲尔德和其他一些艺术家及作家的团体，这里还包括劳尔·豪斯曼（Raoul Hausmann, 1886—1971）、汉娜·霍克（
+  mentions: 1
+  status: candidate
+  figures: []
+- name: 汉尼克·舍佩尔
+  name_en: Hinnerk Scheper
+  names_in_text:
+  - 汉尼克·舍佩尔
+  - Hinnerk Scheper
+  type_hint: person
+  hint_by:
+  - 中文名+括号英文名+生卒年1897—1957
+  segments:
+  - c21.s08.p02
+  lines:
+  - 286
+  sample_sentence: 德绍的工作室数量有所减少，作为魏玛的地方产业，陶器工作室得以保留，然而，由于无法 适应批量生产，彩色玻璃工作室被关闭了。
+  mentions: 1
+  status: candidate
+  figures: []
+- name: 汉斯·夏隆
+  name_en: Hans Scharoun
+  names_in_text:
+  - 汉斯·夏隆
+  - Hans Scharoun
+  type_hint: person
+  hint_by:
+  - 中文名+括号英文名+生卒年1893—1972
+  segments:
+  - c21.s12.p12
+  lines:
+  - 404
+  sample_sentence: 到了1926年，德意志制造联盟已将注意力从手工业和机器生产转移到了建筑问题上来。
+  mentions: 1
+  status: candidate
+  figures: []
+- name: 汉斯·温勒
+  name_en: Hans Wingler
+  names_in_text:
+  - 汉斯·温勒
+  - Hans Wingler
+  type_hint: person
+  hint_by:
+  - 中文名+括号英文名
+  segments:
+  - c21.s20.p02
+  lines:
+  - 602
+  sample_sentence: 有关于包豪斯的文献可谓卷帙浩繁，在此，笔者仅选择了其中极少数的研究成果。
+  mentions: 1
+  status: candidate
+  figures: []
+- name: 汉斯·莱斯蒂科
+  name_en: Hans Leistikow
+  names_in_text:
+  - 汉斯·莱斯蒂科
+  - Hans Leistikow
+  type_hint: person
+  hint_by:
+  - 中文名+括号英文名+生卒年1880—1962
+  segments:
+  - c21.s12.p11
+  lines:
+  - 402
+  sample_sentence: 标示系统组合而成的城市整体环境设计项目。
+  mentions: 1
+  status: candidate
+  figures: []
+- name: 汉诺威生产百利金
+  name_en: Pelikan
+  names_in_text:
+  - 汉诺威生产百利金
+  - Pelikan
+  type_hint: term
+  hint_by:
+  - 中文名+括号英文名
+  segments:
+  - c21.s03.p23
+  lines:
+  - 120
+  sample_sentence: 除了进行艺术创作之外，施维特斯在自己经营的墨茨广告中心里还是一位图形设计师，他有许多重要的商业客户，例如在汉诺威生产百利金（Pelikan）墨水及相关产品的古勒
+  mentions: 1
+  status: candidate
+  figures: []
+- name: 汽车文化
+  name_en: ''
+  names_in_text:
+  - 汽车文化
+  type_hint: procedure
+  hint_by:
+  - 词尾「文化」
+  segments:
+  - c21.s06.p15
+  lines:
+  - 278
+  sample_sentence: 1922年，德国境内有超过100家汽车制造厂家，他们生产的绝大多数产品都如弗瑞雅（Freia）、格雷迪（Gridi）、利贝尔（Libelle）和萨瓦（Szawe
+  mentions: 1
+  status: candidate
+  figures: []
+- name: 汽车生产工业
+  name_en: ''
+  names_in_text:
+  - 汽车生产工业
+  type_hint: procedure
+  hint_by:
+  - 词尾「工业」
+  segments:
+  - c21.s06.p11
+  lines:
+  - 262
+  sample_sentence: 梅赛德斯奔驰、宝马、奥迪、霍希和阿德勒是最为知名的大型高档汽车生产商。
+  mentions: 1
+  status: candidate
+  figures: []
+- name: 沃尔特·布鲁迪
+  name_en: Walter Brudi
+  names_in_text:
+  - 沃尔特·布鲁迪
+  - Walter Brudi
+  type_hint: person
+  hint_by:
+  - 中文名+括号英文名+生卒年1907—1987
+  segments:
+  - c21.s15.p06
+  lines:
+  - 501
+  sample_sentence: 特朗普（Trump, 1896—1985）跟随斯图加特艺术学院的字体设计教师 F. H. 恩斯特·施耐德勒（F. H. Ernst Schneider, 188
+  mentions: 1
+  status: candidate
+  figures: []
+- name: 沃尔特·格罗皮乌斯
+  name_en: Walter Gropius
+  names_in_text:
+  - 沃尔特·格罗皮乌斯
+  - Walter Gropius
+  type_hint: person
+  hint_by:
+  - 中文名+括号英文名+生卒年1883—1969
+  segments:
+  - c21.s02.p04
+  lines:
+  - 23
+  sample_sentence: 沃尔特·格罗皮乌斯（Walter Gropius, 1883—1969）是工作者协会主旨的忠实拥护者，他在1919年4月成为包豪斯的校长，同时也是德意志制造联盟
+  mentions: 1
+  status: candidate
+  figures:
+  - 图21.16
+- name: 法尔本
+  name_en: I.G.Farben
+  names_in_text:
+  - 法尔本
+  - I.G.Farben
+  type_hint: term
+  hint_by:
+  - 中文名+括号英文名
+  segments:
+  - c21.s09.p03
+  lines:
+  - 347
+  sample_sentence: 在迈耶的管理下，包豪斯曾经的学生约斯特·施密特成为雕塑工作室的负责人，拜耳则被调到了广告、商业艺术及印刷实验室。
+  mentions: 1
+  status: candidate
+  figures: []
+- name: 泪滴车
+  name_en: ''
+  names_in_text:
+  - 泪滴车
+  type_hint: term
+  hint_by:
+  - 引号内术语
+  segments:
+  - c21.s06.p07
+  lines:
+  - 249
+  sample_sentence: 最初的轿车车厢如同盒子一样，在它的木质框架上通常搭置着一个金属板制成的顶篷。
+  mentions: 1
+  status: candidate
+  figures: []
+- name: 海因茨·富克斯
+  name_en: Heinz Fuchs
+  names_in_text:
+  - 海因茨·富克斯
+  - Heinz Fuchs
+  type_hint: person
+  hint_by:
+  - 中文名+括号英文名+生卒年1886—1961
+  segments:
+  - c21.s01.p01
+  lines:
+  - 7
+  sample_sentence: 德国在第一次世界大战失利后，德皇威廉二世（Kaiser Wilhelm II）出逃至荷兰，这终结了自1871年德国建国后延续了两代的君主政权。
+  mentions: 1
+  status: candidate
+  figures: []
+- name: 温弗里德·奈丁格
+  name_en: Winfried Nerdinger
+  names_in_text:
+  - 温弗里德·奈丁格
+  - Winfried Nerdinger
+  type_hint: person
+  hint_by:
+  - 中文名+括号英文名
+  segments:
+  - c21.s20.p02
+  lines:
+  - 602
+  sample_sentence: 有关于包豪斯的文献可谓卷帙浩繁，在此，笔者仅选择了其中极少数的研究成果。
+  mentions: 1
+  status: candidate
+  figures: []
+- name: 版式元素
+  name_en: ''
+  names_in_text:
+  - 版式元素
+  type_hint: term
+  hint_by:
+  - 引号内术语
+  segments:
+  - c21.s16.p04
+  lines:
+  - 511
+  sample_sentence: 1928年，奇肖尔德出版了他最为重要的著作《新版式》（Die Neue Typographie），他在这本书里解释了他的准则应当如何被应用于包括信笺抬头、海报、
+  mentions: 1
+  status: candidate
+  figures: []
+- name: 版式设计师扬·奇肖尔德
+  name_en: Jan Tschichold
+  names_in_text:
+  - 版式设计师扬·奇肖尔德
+  - Jan Tschichold
+  type_hint: person
+  hint_by:
+  - 中文名+括号英文名
+  segments:
+  - c21.s04.p20
+  lines:
+  - 210
+  sample_sentence: 较之而言，拜耳使用巨大的无衬线字体标题创造了一种具有鲜明现代风格的封面形式，这些字母都被交替地涂上了蓝色与红色（彩图08）。
+  mentions: 1
+  status: candidate
+  figures: []
+- name: 特朗普
+  name_en: Trump
+  names_in_text:
+  - 特朗普
+  - Trump
+  type_hint: person
+  hint_by:
+  - 中文名+括号英文名+生卒年1896—1985
+  segments:
+  - c21.s15.p06
+  lines:
+  - 501
+  sample_sentence: 特朗普（Trump, 1896—1985）跟随斯图加特艺术学院的字体设计教师 F. H. 恩斯特·施耐德勒（F. H. Ernst Schneider, 188
+  mentions: 1
+  status: candidate
+  figures: []
+- name: 特福
+  name_en: Max Bittrof
+  names_in_text:
+  - 特福
+  - Max Bittrof
+  type_hint: person
+  hint_by:
+  - 中文名+括号英文名+生卒年1890—1972
+  segments:
+  - c21.s14.p06
+  lines:
+  - 459
+  sample_sentence: 在柏林，弗里茨·罗森（Fritz Rosen, 1856—1935）在1922年鲁西安·伯恩哈特（Lucian Bernhard）前往纽约后接手了他的工作室，但
+  mentions: 1
+  status: candidate
+  figures: []
+- name: 特鲁多·佩特里
+  name_en: Trude Petri
+  names_in_text:
+  - 特鲁多·佩特里
+  - Trude Petri
+  type_hint: person
+  hint_by:
+  - 中文名+括号英文名+生卒年1906—1989
+  segments:
+  - c21.s06.p03
+  lines:
+  - 236
+  sample_sentence: 在陶瓷方面，玛格丽特·弗里德兰德·维尔登海恩（Marguerite Friedlander-Wildenhain, 1896—1985）和特鲁多·佩特里（Tru
+  mentions: 1
+  status: candidate
+  figures: []
+- name: 玛格丽特
+  name_en: ''
+  names_in_text:
+  - 玛格丽特
+  type_hint: term
+  hint_by:
+  - 引号内术语
+  segments:
+  - c21.s12.p08
+  lines:
+  - 389
+  sample_sentence: 法兰克福厨房是这些公寓中的代表，其设计师玛格丽特·许特·利霍茨基（Grete Schütte-Lihotzky, 1897—2000，译者注：大部分文献记载的法
+  mentions: 1
+  status: candidate
+  figures: []
+- name: 玛格丽特·许特·利霍茨基
+  name_en: ''
+  names_in_text:
+  - 玛格丽特·许特·利霍茨基
+  type_hint: work
+  hint_by:
+  - 图版图21.20
+  segments: []
+  lines:
+  - 399
+  sample_sentence: 玛格丽特·许特·利霍茨基，法兰克福厨房，1926 年。版权信息：akg-images/ullstein bild.
+  mentions: 1
+  status: candidate
+  figures:
+  - 图21.20
+- name: 玛瑞安·布兰德
+  name_en: Marianne Brandt
+  names_in_text:
+  - 玛瑞安·布兰德
+  - Marianne Brandt
+  type_hint: person
+  hint_by:
+  - 中文名+括号英文名+生卒年1893—1983
+  segments:
+  - c21.s04.p10
+  lines:
+  - 175
+  sample_sentence: 莫霍利·纳吉接管了伊顿的基础课程，并成为金属工作室的形式导师，他是第一位对工业设计产生浓厚兴趣的教员，在他的努力下，包豪斯开始成为工业产品蓝本设计的引领者。
+  mentions: 1
+  status: candidate
+  figures:
+  - 图21.18
+- name: 玛蒂尔达·麦奎德
+  name_en: Matilda McQuaid
+  names_in_text:
+  - 玛蒂尔达·麦奎德
+  - Matilda McQuaid
+  type_hint: person
+  hint_by:
+  - 中文名+括号英文名
+  segments:
+  - c21.s20.p01
+  lines:
+  - 600
+  sample_sentence: 约翰·威利（John Willett）撰写的《魏玛时代的艺术和政治：新的清醒，1917—1933》（Art and Politics in the Weimar
+  mentions: 1
+  status: candidate
+  figures: []
+- name: 现代保守主义者
+  name_en: ''
+  names_in_text:
+  - 现代保守主义者
+  type_hint: term
+  hint_by:
+  - 引号内术语
+  segments:
+  - c21.s14.p08
+  lines:
+  - 463
+  sample_sentence: 20世纪20年代，弗里茨·海尔默特·埃姆克（Fritz Hellmut Ehmcke）在德国商业艺术中占有不寻常的地位，他在版式和书籍设计中有着相当于教师的背景
+  mentions: 1
+  status: candidate
+  figures: []
+- name: 现创建现代化工业
+  name_en: ''
+  names_in_text:
+  - 现创建现代化工业
+  type_hint: procedure
+  hint_by:
+  - 词尾「工业」
+  segments:
+  - c21.s04.p21
+  lines:
+  - 212
+  sample_sentence: 在1923年的展览中，包豪斯已表明了新的发展方向，但它依然还有许多敌对的势力，尤其是在1924年时入选图林根议会的一些右翼分子。
+  mentions: 1
+  status: candidate
+  figures: []
+- name: 琼·坎贝尔
+  name_en: Joan Campbell
+  names_in_text:
+  - 琼·坎贝尔
+  - Joan Campbell
+  type_hint: person
+  hint_by:
+  - 中文名+括号英文名
+  segments:
+  - c21.s20.p01
+  lines:
+  - 600
+  sample_sentence: 约翰·威利（John Willett）撰写的《魏玛时代的艺术和政治：新的清醒，1917—1933》（Art and Politics in the Weimar
+  mentions: 1
+  status: candidate
+  figures: []
+- name: 瑞士建筑师汉斯·迈耶
+  name_en: Hannes Meyer
+  names_in_text:
+  - 瑞士建筑师汉斯·迈耶
+  - Hannes Meyer
+  type_hint: person
+  hint_by:
+  - 中文名+括号英文名+生卒年1889—1954
+  segments:
+  - c21.s08.p02
+  lines:
+  - 286
+  sample_sentence: 德绍的工作室数量有所减少，作为魏玛的地方产业，陶器工作室得以保留，然而，由于无法 适应批量生产，彩色玻璃工作室被关闭了。
+  mentions: 1
+  status: candidate
+  figures: []
+- name: 瑞士画家保罗·克利
+  name_en: Paul Klee
+  names_in_text:
+  - 瑞士画家保罗·克利
+  - Paul Klee
+  type_hint: person
+  hint_by:
+  - 中文名+括号英文名+生卒年1879—1940
+  segments:
+  - c21.s04.p08
+  lines:
+  - 163
+  sample_sentence: 成为教员的艺术家还有德国的奥斯卡·施莱 默（Oskar Schlemmer, 1888—1943）和乔格·穆赫（Georg Muche, 1895—1986，译
+  mentions: 1
+  status: candidate
+  figures: []
+- name: 瑞士艺术家约翰内斯·伊顿
+  name_en: Johannes Itten
+  names_in_text:
+  - 瑞士艺术家约翰内斯·伊顿
+  - Johannes Itten
+  type_hint: person
+  hint_by:
+  - 中文名+括号英文名+生卒年1888—1967
+  segments:
+  - c21.s04.p04
+  lines:
+  - 147
+  sample_sentence: 基础课是包豪斯教程中至关重要的一个环节，它为学生们进入专业工作室打下了基础，瑞士艺术家约翰内斯·伊顿（Johannes Itten, 1888—1967）被格罗
+  mentions: 1
+  status: candidate
+  figures: []
+- name: 瓦西里椅
+  name_en: ''
+  names_in_text:
+  - 瓦西里椅
+  type_hint: term
+  hint_by:
+  - 引号内术语
+  segments:
+  - c21.s08.p06
+  lines:
+  - 302
+  sample_sentence: 布劳耶的设计灵感可能来源于自行车的钢管车把。
+  mentions: 1
+  status: candidate
+  figures: []
+- name: 生产体系
+  name_en: ''
+  names_in_text:
+  - 生产体系
+  type_hint: term
+  hint_by:
+  - 词尾「体系」
+  segments:
+  - c21.s05.p03
+  lines:
+  - 220
+  sample_sentence: 至于为什么20世纪20年代德国大型公司对设计的关注度远不如战前的通用电气公司，弗雷德里克·温斯洛·泰勒（Frederick Winslow Taylor）在他的
+  mentions: 1
+  status: candidate
+  figures: []
+- name: 生产商罗伯特·博世
+  name_en: Robert Bosch
+  names_in_text:
+  - 生产商罗伯特·博世
+  - Robert Bosch
+  type_hint: person
+  hint_by:
+  - 中文名+括号英文名+生卒年1861—1942
+  segments:
+  - c21.s02.p02
+  lines:
+  - 19
+  sample_sentence: 制造联盟在战后重建时，其中的一部分成员也开始倾向于手工生产方式。
+  mentions: 1
+  status: candidate
+  figures: []
+- name: 生产工作
+  name_en: ''
+  names_in_text:
+  - 生产工作
+  type_hint: term
+  hint_by:
+  - 引号内术语
+  segments:
+  - c21.s12.p09
+  lines:
+  - 391
+  sample_sentence: 许特·利霍茨基的设计减少了不必要的元素并推动了功能之间的过渡，法兰克福厨房对传统厨房理念发起了挑战，它要创造的是一个舒适健康且能被定义为“生产工作”的空间。
+  mentions: 1
+  status: candidate
+  figures: []
+- name: 电气公司
+  name_en: AEG
+  names_in_text:
+  - 电气公司
+  - AEG
+  type_hint: term
+  hint_by:
+  - 中文名+括号英文名
+  segments:
+  - c21.s02.p04
+  lines:
+  - 23
+  sample_sentence: 沃尔特·格罗皮乌斯（Walter Gropius, 1883—1969）是工作者协会主旨的忠实拥护者，他在1919年4月成为包豪斯的校长，同时也是德意志制造联盟
+  mentions: 1
+  status: candidate
+  figures: []
+- name: 画廊负责人沃尔特·德雷赛尔
+  name_en: Walter Dexel
+  names_in_text:
+  - 画廊负责人沃尔特·德雷赛尔
+  - Walter Dexel
+  type_hint: person
+  hint_by:
+  - 中文名+括号英文名+生卒年1890—1973
+  segments:
+  - c21.s12.p11
+  lines:
+  - 402
+  sample_sentence: 标示系统组合而成的城市整体环境设计项目。
+  mentions: 1
+  status: candidate
+  figures: []
+- name: 皮特
+  name_en: Peter Pachnicke
+  names_in_text:
+  - 皮特
+  - Peter Pachnicke
+  type_hint: person
+  hint_by:
+  - 中文名+括号英文名
+  segments:
+  - c21.s20.p04
+  lines:
+  - 606
+  sample_sentence: Sebastian Carter 在《20 世纪的代表性设计师》（Twentieth Century Type Designers）中介绍了版式设计师鲁道夫·柯
+  mentions: 1
+  status: candidate
+  figures: []
+- name: 直接进入工业
+  name_en: ''
+  names_in_text:
+  - 直接进入工业
+  type_hint: procedure
+  hint_by:
+  - 词尾「工业」
+  segments:
+  - c21.s04.p11
+  lines:
+  - 177
+  sample_sentence: 莫霍利还常常鼓励他的学生们设计照明用具，这令他们得以直接进入工业设计的领域。
+  mentions: 1
+  status: candidate
+  figures: []
+- name: 社会主义建筑组织
+  name_en: GEHAG
+  names_in_text:
+  - 社会主义建筑组织
+  - GEHAG
+  type_hint: term
+  hint_by:
+  - 中文名+括号英文名
+  segments:
+  - c21.s12.p02
+  lines:
+  - 377
+  sample_sentence: 在柏林，布朗诺·陶特将自己对大众表现主义的期望展现在了“布里茨住宅”这个大型项目中，这座马蹄形环状建筑物被开放式的公共绿地所围绕，社会主义建筑组织（GEHAG）
+  mentions: 1
+  status: candidate
+  figures: []
+- name: 社会形态手工业
+  name_en: ''
+  names_in_text:
+  - 社会形态手工业
+  type_hint: procedure
+  hint_by:
+  - 词尾「工业」
+  segments:
+  - c21.s02.p04
+  lines:
+  - 23
+  sample_sentence: 沃尔特·格罗皮乌斯（Walter Gropius, 1883—1969）是工作者协会主旨的忠实拥护者，他在1919年4月成为包豪斯的校长，同时也是德意志制造联盟
+  mentions: 1
+  status: candidate
+  figures: []
+- name: 社会时期
+  name_en: ''
+  names_in_text:
+  - 社会时期
+  type_hint: term
+  hint_by:
+  - 词尾「时期」
+  segments:
+  - c21.s02.p03
+  lines:
+  - 21
+  sample_sentence: 波尔兹格将工业设计认定为无情的资本主义产物，也解释了战后大量左翼文化团体出现的原因，如左翼艺术与建筑家团体艺术委员会和激进艺术组织十一月学社（十一月组织），他们
+  mentions: 1
+  status: candidate
+  figures: []
+- name: 福玻斯皇宫
+  name_en: Phoebus Palast
+  names_in_text:
+  - 福玻斯皇宫
+  - Phoebus Palast
+  type_hint: person
+  hint_by:
+  - 中文名+括号英文名
+  segments:
+  - c21.s16.p02
+  lines:
+  - 507
+  sample_sentence: 1927年，保罗·伦纳邀请奇肖尔德前往慕尼黑的德国图书印刷大师学校（Master School for German Book Printers）教授书法和版式
+  mentions: 1
+  status: candidate
+  figures: []
+- name: 符号
+  name_en: ''
+  names_in_text:
+  - 符号
+  type_hint: term
+  hint_by:
+  - 引号内术语
+  segments:
+  - c21.s15.p06
+  lines:
+  - 501
+  sample_sentence: 特朗普（Trump, 1896—1985）跟随斯图加特艺术学院的字体设计教师 F. H. 恩斯特·施耐德勒（F. H. Ernst Schneider, 188
+  mentions: 1
+  status: candidate
+  figures: []
+- name: 第一届俄罗斯博览会
+  name_en: ''
+  names_in_text:
+  - 第一届俄罗斯博览会
+  type_hint: term
+  hint_by:
+  - 引号内术语
+  segments:
+  - c21.s03.p19
+  lines:
+  - 95
+  sample_sentence: 李西茨基是视觉秩序的忠实拥护者，为了强调这一点，他在封面设计中运用黑色斜线来装饰译自俄语的法语和德语。
+  mentions: 1
+  status: candidate
+  figures: []
+- name: 第一款无衬线字体
+  name_en: Feder-Grotesk
+  names_in_text:
+  - 第一款无衬线字体
+  - Feder-Grotesk
+  type_hint: person
+  hint_by:
+  - 中文名+括号英文名
+  segments:
+  - c21.s15.p01
+  lines:
+  - 483
+  sample_sentence: 字体设计师的地位有所不同，在20世纪20年代间，德国产生了一大批现代字体，其中有一些后来在海外得到了广泛地运用，“商业异体”（Akzidenz Grotesk）
+  mentions: 1
+  status: candidate
+  figures: []
+- name: 米斯·凡·德·罗
+  name_en: ''
+  names_in_text:
+  - 米斯·凡·德·罗
+  type_hint: work
+  hint_by:
+  - 图版图21.21
+  segments: []
+  lines:
+  - 413
+  sample_sentence: 米斯·凡·德·罗，MR10 型悬臂钢管椅，1927 年。
+  mentions: 1
+  status: candidate
+  figures:
+  - 图21.21
+- name: 约斯特·施密特
+  name_en: Joost Schmidt
+  names_in_text:
+  - 约斯特·施密特
+  - Joost Schmidt
+  type_hint: person
+  hint_by:
+  - 中文名+括号英文名+生卒年1893—1948
+  segments:
+  - c21.s04.p13
+  lines:
+  - 188
+  sample_sentence: 综合运用了木刻、彩色玻璃和家具设计等多种元素。
+  mentions: 1
+  status: candidate
+  figures: []
+- name: 约瑟夫·亚伯斯
+  name_en: Josef Albers
+  names_in_text:
+  - 约瑟夫·亚伯斯
+  - Josef Albers
+  type_hint: person
+  hint_by:
+  - 中文名+括号英文名+生卒年1888—1976
+  segments:
+  - c21.s04.p13
+  lines:
+  - 188
+  sample_sentence: 综合运用了木刻、彩色玻璃和家具设计等多种元素。
+  mentions: 1
+  status: candidate
+  figures: []
+- name: 约翰·哈特菲尔德
+  name_en: John Heartfeld
+  names_in_text:
+  - 约翰·哈特菲尔德
+  - John Heartfeld
+  type_hint: person
+  hint_by:
+  - 中文名+括号英文名
+  segments:
+  - c21.s03.p03
+  lines:
+  - 35
+  sample_sentence: 1917年年初，当理查德·胡尔森贝克（Richard Huelsenbeck）从苏黎世回到柏林后便带回了“达达”这个名字。
+  mentions: 1
+  status: candidate
+  figures:
+  - 图21.26
+  - 图21.27
+- name: 约翰·威利
+  name_en: John Willett
+  names_in_text:
+  - 约翰·威利
+  - John Willett
+  type_hint: person
+  hint_by:
+  - 中文名+括号英文名
+  segments:
+  - c21.s20.p01
+  lines:
+  - 600
+  sample_sentence: 约翰·威利（John Willett）撰写的《魏玛时代的艺术和政治：新的清醒，1917—1933》（Art and Politics in the Weimar
+  mentions: 1
+  status: candidate
+  figures: []
+- name: 约翰内斯·墨赞
+  name_en: Johannes Mohlzahn
+  names_in_text:
+  - 约翰内斯·墨赞
+  - Johannes Mohlzahn
+  type_hint: person
+  hint_by:
+  - 中文名+括号英文名+生卒年1892—1965
+  segments:
+  - c21.s16.p06
+  lines:
+  - 515
+  sample_sentence: 在主要的设计师群体中，对于新版式的认同在他们大多数人的艺术创作实践中都得以呈现，其中包括马克斯·布肖茨（Max Burchartz, 1887—1961）、约翰
+  mentions: 1
+  status: candidate
+  figures: []
+- name: 约翰内斯·巴德
+  name_en: Johannes Baader
+  names_in_text:
+  - 约翰内斯·巴德
+  - Johannes Baader
+  type_hint: person
+  hint_by:
+  - 中文名+括号英文名+生卒年1875—1955
+  segments:
+  - c21.s03.p04
+  lines:
+  - 37
+  sample_sentence: 1918年，胡尔森贝克加入了有哈特菲尔德和其他一些艺术家及作家的团体，这里还包括劳尔·豪斯曼（Raoul Hausmann, 1886—1971）、汉娜·霍克（
+  mentions: 1
+  status: candidate
+  figures: []
+- name: 约翰内斯·肯尼斯
+  name_en: Johannes Canis
+  names_in_text:
+  - 约翰内斯·肯尼斯
+  - Johannes Canis
+  type_hint: person
+  hint_by:
+  - 中文名+括号英文名+生卒年1895—1977
+  segments:
+  - c21.s16.p06
+  lines:
+  - 515
+  sample_sentence: 在主要的设计师群体中，对于新版式的认同在他们大多数人的艺术创作实践中都得以呈现，其中包括马克斯·布肖茨（Max Burchartz, 1887—1961）、约翰
+  mentions: 1
+  status: candidate
+  figures: []
+- name: 维也纳人尤里乌斯·克林格
+  name_en: Julius Klinger
+  names_in_text:
+  - 维也纳人尤里乌斯·克林格
+  - Julius Klinger
+  type_hint: person
+  hint_by:
+  - 中文名+括号英文名+生卒年1876—1920
+  segments:
+  - c21.s14.p06
+  lines:
+  - 459
+  sample_sentence: 在柏林，弗里茨·罗森（Fritz Rosen, 1856—1935）在1922年鲁西安·伯恩哈特（Lucian Bernhard）前往纽约后接手了他的工作室，但
+  mentions: 1
+  status: candidate
+  figures: []
+- name: 维克托·布儒瓦
+  name_en: Victor Bourgeois
+  names_in_text:
+  - 维克托·布儒瓦
+  - Victor Bourgeois
+  type_hint: person
+  hint_by:
+  - 中文名+括号英文名+生卒年1897—1972
+  segments:
+  - c21.s12.p12
+  lines:
+  - 404
+  sample_sentence: 到了1926年，德意志制造联盟已将注意力从手工业和机器生产转移到了建筑问题上来。
+  mentions: 1
+  status: candidate
+  figures: []
+- name: 维兰特·赫兹菲尔德
+  name_en: Wieland Herzfelde
+  names_in_text:
+  - 维兰特·赫兹菲尔德
+  - Wieland Herzfelde
+  type_hint: person
+  hint_by:
+  - 中文名+括号英文名+生卒年1896—1988
+  segments:
+  - c21.s03.p03
+  lines:
+  - 35
+  sample_sentence: 1917年年初，当理查德·胡尔森贝克（Richard Huelsenbeck）从苏黎世回到柏林后便带回了“达达”这个名字。
+  mentions: 1
+  status: candidate
+  figures: []
+- name: 罗兹
+  name_en: George Grosz
+  names_in_text:
+  - 罗兹
+  - George Grosz
+  type_hint: person
+  hint_by:
+  - 中文名+括号英文名+生卒年1893—1959
+  segments:
+  - c21.s03.p04
+  lines:
+  - 37
+  sample_sentence: 1918年，胡尔森贝克加入了有哈特菲尔德和其他一些艺术家及作家的团体，这里还包括劳尔·豪斯曼（Raoul Hausmann, 1886—1971）、汉娜·霍克（
+  mentions: 1
+  status: candidate
+  figures: []
+- name: 美？
+  name_en: ''
+  names_in_text:
+  - 美？
+  type_hint: term
+  hint_by:
+  - 引号内术语
+  segments:
+  - c21.s03.p09
+  lines:
+  - 62
+  sample_sentence: 后粘贴在一把女式折扇的扇面上，通过搭配哥特式字体的标题“谁更美？
+  mentions: 1
+  status: candidate
+  figures: []
+- name: 而弗兰克·怀特佛德
+  name_en: Frank Whitford
+  names_in_text:
+  - 而弗兰克·怀特佛德
+  - Frank Whitford
+  type_hint: person
+  hint_by:
+  - 中文名+括号英文名
+  segments:
+  - c21.s20.p02
+  lines:
+  - 602
+  sample_sentence: 有关于包豪斯的文献可谓卷帙浩繁，在此，笔者仅选择了其中极少数的研究成果。
+  mentions: 1
+  status: candidate
+  figures: []
+- name: 耶钠玻璃制品公司
+  name_en: Jena Glass Company
+  names_in_text:
+  - 耶钠玻璃制品公司
+  - Jena Glass Company
+  type_hint: person
+  hint_by:
+  - 中文名+括号英文名
+  segments:
+  - c21.s11.p02
+  lines:
+  - 361
+  sample_sentence: 与包豪斯关系最为紧密的当属成立于1915年的哈雷艺术和设计学院（Burg Giebichenstein in Halle），保罗·泰尔施（Paul Tiersc
+  mentions: 1
+  status: candidate
+  figures: []
+- name: 联盟成员赫尔曼·穆特休斯
+  name_en: Herman Muthesius
+  names_in_text:
+  - 联盟成员赫尔曼·穆特休斯
+  - Herman Muthesius
+  type_hint: person
+  hint_by:
+  - 中文名+括号英文名
+  segments:
+  - c21.s02.p01
+  lines:
+  - 17
+  sample_sentence: 在一战中的失败使德国的海外商贸事业受到了挫折。
+  mentions: 1
+  status: candidate
+  figures: []
+- name: 能够生产工业
+  name_en: ''
+  names_in_text:
+  - 能够生产工业
+  type_hint: procedure
+  hint_by:
+  - 词尾「工业」
+  segments:
+  - c21.s11.p02
+  lines:
+  - 361
+  sample_sentence: 与包豪斯关系最为紧密的当属成立于1915年的哈雷艺术和设计学院（Burg Giebichenstein in Halle），保罗·泰尔施（Paul Tiersc
+  mentions: 1
+  status: candidate
+  figures: []
+- name: 色彩体系
+  name_en: ''
+  names_in_text:
+  - 色彩体系
+  type_hint: term
+  hint_by:
+  - 词尾「体系」
+  segments:
+  - c21.s08.p04
+  lines:
+  - 298
+  sample_sentence: 许多的室内设计项目都是由家具工作室完成的，布劳耶设计了一系列钢管桌椅，其中包括他为大礼堂设计的椅子，这些搭配了织物椅面和靠背的钢管桌椅同时也被运用于食堂中。
+  mentions: 1
+  status: candidate
+  figures: []
+- name: 艺术家卡尔·彼得·罗尔
+  name_en: Karl Peter Rohl
+  names_in_text:
+  - 艺术家卡尔·彼得·罗尔
+  - Karl Peter Rohl
+  type_hint: person
+  hint_by:
+  - 中文名+括号英文名+生卒年1890—1975
+  segments:
+  - c21.s12.p11
+  lines:
+  - 402
+  sample_sentence: 标示系统组合而成的城市整体环境设计项目。
+  mentions: 1
+  status: candidate
+  figures: []
+- name: 艺术家汉斯·鲁迪·埃尔特
+  name_en: Hans Rudi Erdt
+  names_in_text:
+  - 艺术家汉斯·鲁迪·埃尔特
+  - Hans Rudi Erdt
+  type_hint: person
+  hint_by:
+  - 中文名+括号英文名
+  segments:
+  - c21.s06.p06
+  lines:
+  - 247
+  sample_sentence: 德国的戴姆勒奔驰公司是最早研发出全冲程引擎的汽车生产商，但他们从未想象过汽车能成为大工业产品，而亨利·福特却在汽车生产中引进了流水线，从而开创了廉价汽车的生产方
+  mentions: 1
+  status: candidate
+  figures: []
+- name: 艺术时期
+  name_en: ''
+  names_in_text:
+  - 艺术时期
+  type_hint: term
+  hint_by:
+  - 词尾「时期」
+  segments:
+  - c21.s12.p15
+  lines:
+  - 416
+  sample_sentence: 艺术时期，1927年，这家采用了机器生产的工坊成为标准化家具生产中的领军者。
+  mentions: 1
+  status: candidate
+  figures: []
+- name: 花体
+  name_en: Rustica
+  names_in_text:
+  - 花体
+  - Rustica
+  type_hint: term
+  hint_by:
+  - 中文名+括号英文名
+  segments:
+  - c21.s14.p08
+  lines:
+  - 463
+  sample_sentence: 20世纪20年代，弗里茨·海尔默特·埃姆克（Fritz Hellmut Ehmcke）在德国商业艺术中占有不寻常的地位，他在版式和书籍设计中有着相当于教师的背景
+  mentions: 1
+  status: candidate
+  figures: []
+- name: 荷兰建筑师马特·斯坦
+  name_en: Mart Stam
+  names_in_text:
+  - 荷兰建筑师马特·斯坦
+  - Mart Stam
+  type_hint: person
+  hint_by:
+  - 中文名+括号英文名+生卒年1899—1986
+  segments:
+  - c21.s12.p12
+  lines:
+  - 404
+  sample_sentence: 到了1926年，德意志制造联盟已将注意力从手工业和机器生产转移到了建筑问题上来。
+  mentions: 1
+  status: candidate
+  figures: []
+- name: 菲利克斯·曼
+  name_en: Felix Man
+  names_in_text:
+  - 菲利克斯·曼
+  - Felix Man
+  type_hint: person
+  hint_by:
+  - 中文名+括号英文名+生卒年1893—1985
+  segments:
+  - c21.s17.p04
+  lines:
+  - 538
+  sample_sentence: 为科尔夫及其他杂志工作的摄影记者包括艾瑞克·萨洛蒙（Eric Salomon, 1886—1944）、蒂姆（Tim, 1900—1996）、乔格·锡达尔（Geo
+  mentions: 1
+  status: candidate
+  figures: []
+- name: 萨瓦
+  name_en: Szawe
+  names_in_text:
+  - 萨瓦
+  - Szawe
+  type_hint: term
+  hint_by:
+  - 中文名+括号英文名
+  segments:
+  - c21.s06.p15
+  lines:
+  - 278
+  sample_sentence: 1922年，德国境内有超过100家汽车制造厂家，他们生产的绝大多数产品都如弗瑞雅（Freia）、格雷迪（Gridi）、利贝尔（Libelle）和萨瓦（Szawe
+  mentions: 1
+  status: candidate
+  figures: []
+- name: 蒂尔曼·布登西格
+  name_en: Tilmann Buddensieg
+  names_in_text:
+  - 蒂尔曼·布登西格
+  - Tilmann Buddensieg
+  type_hint: person
+  hint_by:
+  - 中文名+括号英文名
+  segments:
+  - c21.s20.p01
+  lines:
+  - 600
+  sample_sentence: 约翰·威利（John Willett）撰写的《魏玛时代的艺术和政治：新的清醒，1917—1933》（Art and Politics in the Weimar
+  mentions: 1
+  status: candidate
+  figures: []
+- name: 蒙太奇摄影技术
+  name_en: ''
+  names_in_text:
+  - 蒙太奇摄影技术
+  type_hint: procedure
+  hint_by:
+  - 词尾「技术」
+  segments:
+  - c21.s18.p03
+  lines:
+  - 548
+  sample_sentence: 从1922年到1933年间，马利克出版了一系列虚构及非虚构类的书籍，其中一些展现了作者的泛左翼观点，而另一些则直接支持苏联的政治主张。
+  mentions: 1
+  status: candidate
+  figures: []
+- name: 表现主义雕塑家格哈德·马克斯
+  name_en: Gerhard Marcks
+  names_in_text:
+  - 表现主义雕塑家格哈德·马克斯
+  - Gerhard Marcks
+  type_hint: person
+  hint_by:
+  - 中文名+括号英文名+生卒年1889—1981
+  segments:
+  - c21.s04.p07
+  lines:
+  - 161
+  sample_sentence: 包豪斯的工作室显然与其他工艺美术学校中的有所不同，其中最为主要的差别就在于形式导师的主要任务是介绍新思想。
+  mentions: 1
+  status: candidate
+  figures: []
+- name: 西文粗体字
+  name_en: Antiqua
+  names_in_text:
+  - 西文粗体字
+  - Antiqua
+  type_hint: term
+  hint_by:
+  - 中文名+括号英文名
+  segments:
+  - c21.s14.p08
+  lines:
+  - 463
+  sample_sentence: 20世纪20年代，弗里茨·海尔默特·埃姆克（Fritz Hellmut Ehmcke）在德国商业艺术中占有不寻常的地位，他在版式和书籍设计中有着相当于教师的背景
+  mentions: 1
+  status: candidate
+  figures: []
+- name: 西斯卡椅
+  name_en: ''
+  names_in_text:
+  - 西斯卡椅
+  type_hint: term
+  hint_by:
+  - 引号内术语
+  segments:
+  - c21.s12.p18
+  lines:
+  - 422
+  sample_sentence: 在魏森霍夫国际展的规划过程中，米斯全然没有隐藏他对于廉价木质家具的反感，在他看来这是贫穷的象征，正如他曾经对一位同事说过，他建造的是房屋而非锡罐。
+  mentions: 1
+  status: candidate
+  figures: []
+- name: 观念
+  name_en: ''
+  names_in_text:
+  - 观念
+  type_hint: term
+  hint_by:
+  - 引号内术语
+  segments:
+  - c21.s12.p18
+  lines:
+  - 422
+  sample_sentence: 在魏森霍夫国际展的规划过程中，米斯全然没有隐藏他对于廉价木质家具的反感，在他看来这是贫穷的象征，正如他曾经对一位同事说过，他建造的是房屋而非锡罐。
+  mentions: 1
+  status: candidate
+  figures: []
+- name: 视觉技术
+  name_en: ''
+  names_in_text:
+  - 视觉技术
+  type_hint: procedure
+  hint_by:
+  - 词尾「技术」
+  segments:
+  - c21.s14.p06
+  lines:
+  - 459
+  sample_sentence: 在柏林，弗里茨·罗森（Fritz Rosen, 1856—1935）在1922年鲁西安·伯恩哈特（Lucian Bernhard）前往纽约后接手了他的工作室，但
+  mentions: 1
+  status: candidate
+  figures: []
+- name: 詹姆斯
+  name_en: James Fraser
+  names_in_text:
+  - 詹姆斯
+  - James Fraser
+  type_hint: person
+  hint_by:
+  - 中文名+括号英文名
+  segments:
+  - c21.s20.p04
+  lines:
+  - 606
+  sample_sentence: Sebastian Carter 在《20 世纪的代表性设计师》（Twentieth Century Type Designers）中介绍了版式设计师鲁道夫·柯
+  mentions: 1
+  status: candidate
+  figures: []
+- name: 讨论工业
+  name_en: ''
+  names_in_text:
+  - 讨论工业
+  type_hint: procedure
+  hint_by:
+  - 词尾「工业」
+  segments:
+  - c21.s02.p02
+  lines:
+  - 19
+  sample_sentence: 制造联盟在战后重建时，其中的一部分成员也开始倾向于手工生产方式。
+  mentions: 1
+  status: candidate
+  figures: []
+- name: 设计学院
+  name_en: Burg Giebichenstein in Halle
+  names_in_text:
+  - 设计学院
+  - Burg Giebichenstein in Halle
+  type_hint: person
+  hint_by:
+  - 中文名+括号英文名
+  segments:
+  - c21.s11.p02
+  lines:
+  - 361
+  sample_sentence: 与包豪斯关系最为紧密的当属成立于1915年的哈雷艺术和设计学院（Burg Giebichenstein in Halle），保罗·泰尔施（Paul Tiersc
+  mentions: 1
+  status: candidate
+  figures: []
+- name: 设计师伯恩哈德·潘科
+  name_en: Bernhard Pankok
+  names_in_text:
+  - 设计师伯恩哈德·潘科
+  - Bernhard Pankok
+  type_hint: person
+  hint_by:
+  - 中文名+括号英文名+生卒年1872—1943
+  segments:
+  - c21.s11.p01
+  lines:
+  - 359
+  sample_sentence: 无论最终的成果如何，包豪斯始终只曾在极为有限的范围内服务于欧洲的工业生产。
+  mentions: 1
+  status: candidate
+  figures: []
+- name: 设计师曾追随爱德华·约翰斯顿
+  name_en: Edward Johnston
+  names_in_text:
+  - 设计师曾追随爱德华·约翰斯顿
+  - Edward Johnston
+  type_hint: person
+  hint_by:
+  - 中文名+括号英文名
+  segments:
+  - c21.s15.p01
+  lines:
+  - 483
+  sample_sentence: 字体设计师的地位有所不同，在20世纪20年代间，德国产生了一大批现代字体，其中有一些后来在海外得到了广泛地运用，“商业异体”（Akzidenz Grotesk）
+  mentions: 1
+  status: candidate
+  figures: []
+- name: 设计师格里特·里特维尔德
+  name_en: Gerrit Rietveld
+  names_in_text:
+  - 设计师格里特·里特维尔德
+  - Gerrit Rietveld
+  type_hint: person
+  hint_by:
+  - 中文名+括号英文名
+  segments:
+  - c21.s04.p14
+  lines:
+  - 190
+  sample_sentence: 布劳耶当时还是家具工作室中的一位匈牙利籍学生，在他早期的家具作品中呈现出十分明显的非洲风格和匈牙利民间艺术传统，不过，他的兴趣点很快就转移到了荷兰家具设计师格里
+  mentions: 1
+  status: candidate
+  figures: []
+- name: 诺伊斯
+  name_en: Neuss
+  names_in_text:
+  - 诺伊斯
+  - Neuss
+  type_hint: term
+  hint_by:
+  - 中文名+括号英文名
+  segments:
+  - c21.s06.p12
+  lines:
+  - 264
+  sample_sentence: 创办于 1899 年的霍希公司是一家专门生产豪华型汽车的厂家，其高品质车身通常都来自著名的车身制造商格拉泽（Glaser）和诺伊斯（Neuss）。
+  mentions: 1
+  status: candidate
+  figures: []
+- name: 豪斯曼还像雨果·鲍尔
+  name_en: Hugo Ball
+  names_in_text:
+  - 豪斯曼还像雨果·鲍尔
+  - Hugo Ball
+  type_hint: person
+  hint_by:
+  - 中文名+括号英文名
+  segments:
+  - c21.s03.p05
+  lines:
+  - 50
+  sample_sentence: 从文本表现上来看，他糅合了未来主义的特征并将字母切割为碎片。
+  mentions: 1
+  status: candidate
+  figures: []
+- name: 贝妮塔·奥特
+  name_en: ''
+  names_in_text:
+  - 贝妮塔·奥特
+  type_hint: work
+  hint_by:
+  - 图版图21.09
+  segments: []
+  lines:
+  - 169
+  sample_sentence: 贝妮塔·奥特，儿童房小地毯，1923 年。
+  mentions: 1
+  status: candidate
+  figures:
+  - 图21.09
+- name: 贝通
+  name_en: Beton
+  names_in_text:
+  - 贝通
+  - Beton
+  type_hint: term
+  hint_by:
+  - 中文名+括号英文名
+  segments:
+  - c21.s15.p05
+  lines:
+  - 499
+  sample_sentence: 1923年，在设计“卡贝尔”数年之前，柯赫曾亲自切削冲压机，创造了一款名为“诺伊兰”（Neuland）的薄型无衬线黑体字母表，当字母组成一整块文本时，这种有着粗
+  mentions: 1
+  status: candidate
+  figures: []
+- name: 贾博·维尔兹
+  name_en: Jupp Wiertz
+  names_in_text:
+  - 贾博·维尔兹
+  - Jupp Wiertz
+  type_hint: person
+  hint_by:
+  - 中文名+括号英文名+生卒年1888—1939
+  segments:
+  - c21.s14.p06
+  lines:
+  - 459
+  sample_sentence: 在柏林，弗里茨·罗森（Fritz Rosen, 1856—1935）在1922年鲁西安·伯恩哈特（Lucian Bernhard）前往纽约后接手了他的工作室，但
+  mentions: 1
+  status: candidate
+  figures: []
+- name: 赫伯特·拜耳
+  name_en: Herbert Bayer
+  names_in_text:
+  - 赫伯特·拜耳
+  - Herbert Bayer
+  type_hint: person
+  hint_by:
+  - 中文名+括号英文名+生卒年1900—1985
+  segments:
+  - c21.s08.p02
+  lines:
+  - 286
+  sample_sentence: 德绍的工作室数量有所减少，作为魏玛的地方产业，陶器工作室得以保留，然而，由于无法 适应批量生产，彩色玻璃工作室被关闭了。
+  mentions: 1
+  status: candidate
+  figures: []
+- name: 路德维希·霍尔韦恩
+  name_en: Ludwig Hohlwein
+  names_in_text:
+  - 路德维希·霍尔韦恩
+  - Ludwig Hohlwein
+  type_hint: person
+  hint_by:
+  - 中文名+括号英文名
+  segments:
+  - c21.s03.p03
+  lines:
+  - 35
+  sample_sentence: 1917年年初，当理查德·胡尔森贝克（Richard Huelsenbeck）从苏黎世回到柏林后便带回了“达达”这个名字。
+  mentions: 1
+  status: candidate
+  figures:
+  - 图21.22
+- name: 辛特拉咖啡渗滤壶
+  name_en: Sintrax coffee percolator
+  names_in_text:
+  - 辛特拉咖啡渗滤壶
+  - Sintrax coffee percolator
+  type_hint: term
+  hint_by:
+  - 中文名+括号英文名
+  segments:
+  - c21.s11.p02
+  lines:
+  - 361
+  sample_sentence: 与包豪斯关系最为紧密的当属成立于1915年的哈雷艺术和设计学院（Burg Giebichenstein in Halle），保罗·泰尔施（Paul Tiersc
+  mentions: 1
+  status: candidate
+  figures: []
+- name: 达达们
+  name_en: ''
+  names_in_text:
+  - 达达们
+  type_hint: term
+  hint_by:
+  - 引号内术语
+  segments:
+  - c21.s03.p07
+  lines:
+  - 54
+  sample_sentence: 达达主义的风格可能并不统一，但“达达们”却善于通过使用一定的技术，如用蒙太奇来表达自己对魏玛共和国政治及文化价值的强烈不满。
+  mentions: 1
+  status: candidate
+  figures: []
+- name: 达达俱乐部
+  name_en: ''
+  names_in_text:
+  - 达达俱乐部
+  type_hint: term
+  hint_by:
+  - 引号内术语
+  segments:
+  - c21.s03.p04
+  lines:
+  - 37
+  sample_sentence: 1918年，胡尔森贝克加入了有哈特菲尔德和其他一些艺术家及作家的团体，这里还包括劳尔·豪斯曼（Raoul Hausmann, 1886—1971）、汉娜·霍克（
+  mentions: 1
+  status: candidate
+  figures: []
+- name: 迈耶时期
+  name_en: ''
+  names_in_text:
+  - 迈耶时期
+  type_hint: term
+  hint_by:
+  - 词尾「时期」
+  segments:
+  - c21.s09.p02
+  lines:
+  - 345
+  sample_sentence: 虽然迈耶对科学与技术的注重，以及他极端的左翼政治主张令不少师生产生了对立情绪。
+  mentions: 1
+  status: candidate
+  figures: []
+- name: 还包括版式设计师伊姆雷·赖纳
+  name_en: Imre Reiner
+  names_in_text:
+  - 还包括版式设计师伊姆雷·赖纳
+  - Imre Reiner
+  type_hint: person
+  hint_by:
+  - 中文名+括号英文名+生卒年1900—1987
+  segments:
+  - c21.s15.p06
+  lines:
+  - 501
+  sample_sentence: 特朗普（Trump, 1896—1985）跟随斯图加特艺术学院的字体设计教师 F. H. 恩斯特·施耐德勒（F. H. Ernst Schneider, 188
+  mentions: 1
+  status: candidate
+  figures: []
+- name: 里奥奈尔·法宁格
+  name_en: ''
+  names_in_text:
+  - 里奥奈尔·法宁格
+  type_hint: work
+  hint_by:
+  - 图版图21.07
+  segments: []
+  lines:
+  - 140
+  sample_sentence: 里奥奈尔·法宁格，《包豪斯宣言》，插图，1919 年。
+  mentions: 1
+  status: candidate
+  figures:
+  - 图21.07
+- name: 里还包括劳尔·豪斯曼
+  name_en: Raoul Hausmann
+  names_in_text:
+  - 里还包括劳尔·豪斯曼
+  - Raoul Hausmann
+  type_hint: person
+  hint_by:
+  - 中文名+括号英文名+生卒年1886—1971
+  segments:
+  - c21.s03.p04
+  lines:
+  - 37
+  sample_sentence: 1918年，胡尔森贝克加入了有哈特菲尔德和其他一些艺术家及作家的团体，这里还包括劳尔·豪斯曼（Raoul Hausmann, 1886—1971）、汉娜·霍克（
+  mentions: 1
+  status: candidate
+  figures: []
+- name: 重工业
+  name_en: ''
+  names_in_text:
+  - 重工业
+  type_hint: procedure
+  hint_by:
+  - 词尾「工业」
+  segments:
+  - c21.s16.p07
+  lines:
+  - 517
+  sample_sentence: 1900—1992）、库尔特·施维特斯以及安东·斯坦科夫斯基（Anton Stankowski, 1906—1998），1924年，深受构成主义与风格派影响的画
+  mentions: 1
+  status: candidate
+  figures: []
+- name: 重建经济新时代
+  name_en: ''
+  names_in_text:
+  - 重建经济新时代
+  type_hint: term
+  hint_by:
+  - 词尾「时代」
+  segments:
+  - c21.s01.p04
+  lines:
+  - 13
+  sample_sentence: 直到1923年，德国民众不得不面对食物与能源短缺的困境，第一次世界大战战胜国的粗暴赔款要求与国内越来越糟糕的通货膨胀，令一块面包的价格在短短数小时内上涨40至5
+  mentions: 1
+  status: candidate
+  figures: []
+- name: 阴影
+  name_en: ''
+  names_in_text:
+  - 阴影
+  type_hint: term
+  hint_by:
+  - 引号内术语
+  segments:
+  - c21.s15.p06
+  lines:
+  - 501
+  sample_sentence: 特朗普（Trump, 1896—1985）跟随斯图加特艺术学院的字体设计教师 F. H. 恩斯特·施耐德勒（F. H. Ernst Schneider, 188
+  mentions: 1
+  status: candidate
+  figures: []
+- name: 阿曼诺克斯
+  name_en: Ermanox
+  names_in_text:
+  - 阿曼诺克斯
+  - Ermanox
+  type_hint: term
+  hint_by:
+  - 中文名+括号英文名
+  segments:
+  - c21.s17.p04
+  lines:
+  - 538
+  sample_sentence: 为科尔夫及其他杂志工作的摄影记者包括艾瑞克·萨洛蒙（Eric Salomon, 1886—1944）、蒂姆（Tim, 1900—1996）、乔格·锡达尔（Geo
+  mentions: 1
+  status: candidate
+  figures: []
+- name: 阿道夫·希特勒
+  name_en: Adolf Hitler
+  names_in_text:
+  - 阿道夫·希特勒
+  - Adolf Hitler
+  type_hint: person
+  hint_by:
+  - 中文名+括号英文名
+  segments:
+  - c21.s01.p03
+  lines:
+  - 11
+  sample_sentence: 尽管社会党取得了胜利，然而，在魏玛共和国内部还是充满了包括左翼和右翼在内的极端组织。
+  mentions: 1
+  status: candidate
+  figures: []
+- name: 阿道夫·施内克
+  name_en: Adolf Schneck
+  names_in_text:
+  - 阿道夫·施内克
+  - Adolf Schneck
+  type_hint: person
+  hint_by:
+  - 中文名+括号英文名+生卒年1883—1971
+  segments:
+  - c21.s12.p13
+  lines:
+  - 406
+  sample_sentence: 展览中为不同住宅设计的陈设品呈现出魏玛家具设计中两种最为强势的发展方向，这表现在为工薪阶层设计的廉价标准化木条地板和高端 的钢管家具，马塞尔·布劳耶在包豪斯完成
+  mentions: 1
+  status: candidate
+  figures: []
+- name: 阿道夫·迈耶
+  name_en: Adolf Meyer
+  names_in_text:
+  - 阿道夫·迈耶
+  - Adolf Meyer
+  type_hint: person
+  hint_by:
+  - 中文名+括号英文名
+  segments:
+  - c21.s02.p04
+  lines:
+  - 23
+  sample_sentence: 沃尔特·格罗皮乌斯（Walter Gropius, 1883—1969）是工作者协会主旨的忠实拥护者，他在1919年4月成为包豪斯的校长，同时也是德意志制造联盟
+  mentions: 1
+  status: candidate
+  figures: []
+- name: 雅各布·艾尔巴尔
+  name_en: Jacob Erbar
+  names_in_text:
+  - 雅各布·艾尔巴尔
+  - Jacob Erbar
+  type_hint: person
+  hint_by:
+  - 中文名+括号英文名+生卒年1878—1935
+  segments:
+  - c21.s15.p01
+  lines:
+  - 483
+  sample_sentence: 字体设计师的地位有所不同，在20世纪20年代间，德国产生了一大批现代字体，其中有一些后来在海外得到了广泛地运用，“商业异体”（Akzidenz Grotesk）
+  mentions: 1
+  status: candidate
+  figures: []
+- name: 雨果·博世
+  name_en: Hugo Buderus
+  names_in_text:
+  - 雨果·博世
+  - Hugo Buderus
+  type_hint: person
+  hint_by:
+  - 中文名+括号英文名
+  segments:
+  - c21.s12.p05
+  lines:
+  - 383
+  sample_sentence: 为了全面实现他的计划，梅开始关注设计在新的平面空间中依然能够保持舒适度的标准化廉价家具。
+  mentions: 1
+  status: candidate
+  figures: []
+- name: 青年风格（新艺术）
+  name_en: ''
+  names_in_text:
+  - 青年风格（新艺术）
+  type_hint: term
+  hint_by:
+  - 引号内术语
+  segments:
+  - c21.s11.p01
+  lines:
+  - 359
+  sample_sentence: 无论最终的成果如何，包豪斯始终只曾在极为有限的范围内服务于欧洲的工业生产。
+  mentions: 1
+  status: candidate
+  figures: []
+- name: 非营利性生产商豪斯特
+  name_en: Hausrat
+  names_in_text:
+  - 非营利性生产商豪斯特
+  - Hausrat
+  type_hint: term
+  hint_by:
+  - 中文名+括号英文名
+  segments:
+  - c21.s12.p05
+  lines:
+  - 383
+  sample_sentence: 为了全面实现他的计划，梅开始关注设计在新的平面空间中依然能够保持舒适度的标准化廉价家具。
+  mentions: 1
+  status: candidate
+  figures: []
+- name: 首席设计师威廉·梅耶胡佛
+  name_en: Wilhelm Meyerhuber
+  names_in_text:
+  - 首席设计师威廉·梅耶胡佛
+  - Wilhelm Meyerhuber
+  type_hint: person
+  hint_by:
+  - 中文名+括号英文名+生卒年1888—1978
+  segments:
+  - c21.s06.p13
+  lines:
+  - 266
+  sample_sentence: “宝马”（BMW）是巴伐利亚汽车制造厂的简称，较之于20世纪20年代其他重要的生产商而言，这家成立于1928年的公司可谓后起之秀，及至30年代后期，首席设计师威
+  mentions: 1
+  status: candidate
+  figures: []
+- name: 香烟生产商豪斯诺伊尔堡
+  name_en: Haus Neuerburg
+  names_in_text:
+  - 香烟生产商豪斯诺伊尔堡
+  - Haus Neuerburg
+  type_hint: person
+  hint_by:
+  - 中文名+括号英文名
+  segments:
+  - c21.s14.p10
+  lines:
+  - 467
+  sample_sentence: O.W.H. 哈丹克为人所熟知的是在商标和包装设计上的成就，其特点为针对不同委托订单而变化的精美字体，他为香烟生产商以及葡萄酒和烈酒制造商提供了大量的设计（见第
+  mentions: 1
+  status: candidate
+  figures: []
+- name: 马克思·佩克斯坦
+  name_en: Max Pechstein
+  names_in_text:
+  - 马克思·佩克斯坦
+  - Max Pechstein
+  type_hint: person
+  hint_by:
+  - 中文名+括号英文名+生卒年1881—1955
+  segments:
+  - c21.s01.p01
+  lines:
+  - 7
+  sample_sentence: 德国在第一次世界大战失利后，德皇威廉二世（Kaiser Wilhelm II）出逃至荷兰，这终结了自1871年德国建国后延续了两代的君主政权。
+  mentions: 1
+  status: candidate
+  figures: []
+- name: 马克斯·布肖茨
+  name_en: Max Burchartz
+  names_in_text:
+  - 马克斯·布肖茨
+  - Max Burchartz
+  type_hint: person
+  hint_by:
+  - 中文名+括号英文名
+  segments:
+  - c21.s16.p01
+  lines:
+  - 505
+  sample_sentence: 扬·奇肖尔德是“新版式”的主要倡导者，这是现代图像设计的准则所在。
+  mentions: 1
+  status: candidate
+  figures: []
+- name: 马塞尔·布劳耶
+  name_en: Marcel Breuer
+  names_in_text:
+  - 马塞尔·布劳耶
+  - Marcel Breuer
+  type_hint: person
+  hint_by:
+  - 中文名+括号英文名+生卒年1902—1981
+  segments:
+  - c21.s08.p02
+  lines:
+  - 286
+  sample_sentence: 德绍的工作室数量有所减少，作为魏玛的地方产业，陶器工作室得以保留，然而，由于无法 适应批量生产，彩色玻璃工作室被关闭了。
+  mentions: 1
+  status: candidate
+  figures:
+  - 图21.11
+  - 图21.17
+- name: 马格尼托格尔斯克
+  name_en: Magnitogorsk
+  names_in_text:
+  - 马格尼托格尔斯克
+  - Magnitogorsk
+  type_hint: term
+  hint_by:
+  - 中文名+括号英文名
+  segments:
+  - c21.s12.p11
+  lines:
+  - 402
+  sample_sentence: 标示系统组合而成的城市整体环境设计项目。
+  mentions: 1
+  status: candidate
+  figures: []
+- name: 马特·斯坦
+  name_en: Mart Stam
+  names_in_text:
+  - 马特·斯坦
+  - Mart Stam
+  type_hint: person
+  hint_by:
+  - 中文名+括号英文名
+  segments:
+  - c21.s12.p13
+  lines:
+  - 406
+  sample_sentence: 展览中为不同住宅设计的陈设品呈现出魏玛家具设计中两种最为强势的发展方向，这表现在为工薪阶层设计的廉价标准化木条地板和高端 的钢管家具，马塞尔·布劳耶在包豪斯完成
+  mentions: 1
+  status: candidate
+  figures: []
+- name: 魏玛
+  name_en: Weimar
+  names_in_text:
+  - 魏玛
+  - Weimar
+  type_hint: term
+  hint_by:
+  - 中文名+括号英文名
+  segments:
+  - c21.s01.p02
+  lines:
+  - 9
+  sample_sentence: 虽然部分海报的创作以失败告终，但选民们依然支持着社会民主党，它逐渐成为国会中最大的政党。
+  mentions: 1
+  status: candidate
+  figures: []
+- name: 魏玛冗余文化
+  name_en: ''
+  names_in_text:
+  - 魏玛冗余文化
+  type_hint: procedure
+  hint_by:
+  - 词尾「文化」
+  segments:
+  - c21.s03.p13
+  lines:
+  - 70
+  sample_sentence: 他在《达达征服者》（Dada siegt）与《达达影院》（Dada Cino）上的其他蒙太奇作品也具有相似的神秘色彩。
+  mentions: 1
+  status: candidate
+  figures: []
+- name: 鲁道夫·施力希特
+  name_en: Rudolf Schlichter
+  names_in_text:
+  - 鲁道夫·施力希特
+  - Rudolf Schlichter
+  type_hint: person
+  hint_by:
+  - 中文名+括号英文名
+  segments:
+  - c21.s03.p14
+  lines:
+  - 80
+  sample_sentence: 1920年的夏天，柏林达达派走到了顶点。
+  mentions: 1
+  status: candidate
+  figures: []
+- name: 黎曼夫妇
+  name_en: Albert and Klara Riemann
+  names_in_text:
+  - 黎曼夫妇
+  - Albert and Klara Riemann
+  type_hint: term
+  hint_by:
+  - 中文名+括号英文名
+  segments:
+  - c21.s11.p07
+  lines:
+  - 371
+  sample_sentence: Schule），它由黎曼夫妇（Albert and Klara Riemann）创办于1902年，主要开设实用美术方面的课程，包括时尚、海报设计、金属制造、舞台
+  mentions: 1
+  status: candidate
+  figures: []
+- name: 黑人
+  name_en: ''
+  names_in_text:
+  - 黑人
+  type_hint: term
+  hint_by:
+  - 引号内术语
+  segments:
+  - c21.s15.p05
+  lines:
+  - 499
+  sample_sentence: 1923年，在设计“卡贝尔”数年之前，柯赫曾亲自切削冲压机，创造了一款名为“诺伊兰”（Neuland）的薄型无衬线黑体字母表，当字母组成一整块文本时，这种有着粗
+  mentions: 1
+  status: candidate
+  figures: []
+- name: 齐柏林
+  name_en: ''
+  names_in_text:
+  - 齐柏林
+  type_hint: term
+  hint_by:
+  - 引号内术语
+  segments:
+  - c21.s15.p04
+  lines:
+  - 489
+  sample_sentence: 1927年，鲍尔铸字厂使用了“未来”字体，因此，它很快就成为广告设计和现代文学作品中最为常用的字体。
+  mentions: 1
+  status: candidate
+  figures: []

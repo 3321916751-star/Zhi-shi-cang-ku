@@ -1,0 +1,32 @@
+# 证据表 · takehisa-yumeji-illustrator
+# 生成：scripts/build_evidence.py（evidence_id / source_id / source_span / original_quote 不要手改）
+# 手填：field =「<字段组>/<项目>」，claim_scope = 五级之一
+# 空 field 或空 claim_scope 视为未登记，check_evidence.py 报 E。
+schema_version: 1
+kind: evidence-table
+ku_id: persons/takehisa-yumeji-illustrator.md
+ku_type: person
+doc_id: ch36-asia-japan
+independence_group: book_ch36-asia-japan
+evidence:
+- evidence_id: evd-takehisa-yumeji-illustrator-001
+  field: 创作过程/插画
+  source_id: ch36-asia-japan
+  source_span: L227
+  original_quote: 竹久梦二（Yumeji Takehisa, 1884—1934）是一名自学成才的艺术家，先后为报纸、杂志、明信片和乐谱（图36.04）设计商业插画。
+  claim_scope: basic_fact
+  accessed_date: null
+- evidence_id: evd-takehisa-yumeji-illustrator-002
+  field: 创作过程/包装
+  source_id: ch36-asia-japan
+  source_span: L227
+  original_quote: 除此之外，他以设计包装布和花纹纸而著称。
+  claim_scope: basic_fact
+  accessed_date: null
+- evidence_id: evd-takehisa-yumeji-illustrator-003
+  field: 创作过程/称誉
+  source_id: ch36-asia-japan
+  source_span: L227
+  original_quote: 一些人称他是“现代的喜多川哥磨”和日本的图卢兹-劳特累克。
+  claim_scope: basic_fact
+  accessed_date: null

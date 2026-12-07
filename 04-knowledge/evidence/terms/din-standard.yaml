@@ -1,0 +1,25 @@
+# 证据表 · din-standard
+# 生成：scripts/build_evidence.py（evidence_id / source_id / source_span / original_quote 不要手改）
+# 手填：field =「<字段组>/<项目>」，claim_scope = 五级之一
+# 空 field 或空 claim_scope 视为未登记，check_evidence.py 报 E。
+schema_version: 1
+kind: evidence-table
+ku_id: terms/din-standard.md
+ku_type: term
+doc_id: ch21-weimar-germany
+independence_group: book_ch21-weimar-germany
+evidence:
+- evidence_id: evd-din-standard-001
+  field: 基本信息/倡导
+  source_id: ch21-weimar-germany
+  source_span: L220
+  original_quote: 这项合理化运动由德国标准委员会所倡导，他们在全国范围内推行效率方案及标准化生产。
+  claim_scope: basic_fact
+  accessed_date: null
+- evidence_id: evd-din-standard-002
+  field: 创作过程/内容
+  source_id: ch21-weimar-germany
+  source_span: L220
+  original_quote: 该委员会成立于1916年，起初是为了在军用设备的生产中设定制作标准，此后，这一标准逐步覆盖到了零部件生产及其他所有制造业，为此所出版的一系列工业标准被称为“德国工业标准”或称“DIN”，它在图形设计中最大的影响就是引入了纸张的标准尺寸，这样就可以以一个基本单位为母本，通过改变倍数来获得不同尺寸的产品。
+  claim_scope: basic_fact
+  accessed_date: null

@@ -1,0 +1,39 @@
+# 证据表 · guild-social-agenda
+# 生成：scripts/build_evidence.py（evidence_id / source_id / source_span / original_quote 不要手改）
+# 手填：field =「<字段组>/<项目>」，claim_scope = 五级之一
+# 空 field 或空 claim_scope 视为未登记，check_evidence.py 报 E。
+schema_version: 1
+kind: evidence-table
+ku_id: institutions/guild-social-agenda.md
+ku_type: institution
+doc_id: ch31-commonwealth
+independence_group: book_ch31-commonwealth
+evidence:
+- evidence_id: evd-guild-social-agenda-001
+  field: 创作过程/社会
+  source_id: ch31-commonwealth
+  source_span: L87
+  original_quote: 该行会强大的社会议程影响了其对工艺生产的态度：强调多元文化方面，并支持那些被孤立的、残疾的和移民群体的工作。
+  claim_scope: basic_fact
+  accessed_date: null
+- evidence_id: evd-guild-social-agenda-002
+  field: 创作过程/印度
+  source_id: ch31-commonwealth
+  source_span: L87
+  original_quote: 行会尤其支持加拿大印度人的工艺品。
+  claim_scope: basic_fact
+  accessed_date: null
+- evidence_id: evd-guild-social-agenda-003
+  field: 创作过程/工匠
+  source_id: ch31-commonwealth
+  source_span: L87
+  original_quote: 同时，它还支持独立工匠的工作，如雪鞋制造商、锻造工和藤条椅编织工。
+  claim_scope: basic_fact
+  accessed_date: null
+- evidence_id: evd-guild-social-agenda-004
+  field: 创作过程/教育
+  source_id: ch31-commonwealth
+  source_span: L87
+  original_quote: 除了年度展览，行会成员还开展了许多其他教育性质方面的展览，而这所有的活动都是为了推进工艺品和手工艺人的发展。
+  claim_scope: basic_fact
+  accessed_date: null

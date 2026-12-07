@@ -1,0 +1,32 @@
+# 证据表 · shell-early-poster-campaign
+# 生成：scripts/build_evidence.py（evidence_id / source_id / source_span / original_quote 不要手改）
+# 手填：field =「<字段组>/<项目>」，claim_scope = 五级之一
+# 空 field 或空 claim_scope 视为未登记，check_evidence.py 报 E。
+schema_version: 1
+kind: evidence-table
+ku_id: events/shell-early-poster-campaign.md
+ku_type: event
+doc_id: ch23-britain
+independence_group: book_ch23-britain
+evidence:
+- evidence_id: evd-shell-early-poster-campaign-001
+  field: 创作过程/领导
+  source_id: ch23-britain
+  source_span: L229
+  original_quote: 在伦敦地铁系统中的弗兰克·皮克的领导下，壳牌公司发起了一场招贴活动，以鼓励汽车司机到英国各地的城镇与乡村观光，弗兰克·皮克委派当时有名的艺术家与设计师们进行旅行方面的海报策划设计。
+  claim_scope: basic_fact
+  accessed_date: null
+- evidence_id: evd-shell-early-poster-campaign-002
+  field: 评价与研究/定位
+  source_id: ch23-britain
+  source_span: L229
+  original_quote: 很大程度上，20世纪20年代的广告开始于借助壳牌和汽油推广而进行的传播活动。
+  claim_scope: basic_fact
+  accessed_date: null
+- evidence_id: evd-shell-early-poster-campaign-003
+  field: 创作过程/艺术家
+  source_id: ch23-britain
+  source_span: L229
+  original_quote: 壳牌公司主要雇用了艺术家乔治·德诺姆·阿默（George Denholm Armour, 1864—1949），这名艺术家在画英国运动员方面很有名，还有漫画师H. M. 贝特曼（1887—1970），这名漫画师是将壳牌产品与上层中产阶级联接在一起的人。
+  claim_scope: basic_fact
+  accessed_date: null

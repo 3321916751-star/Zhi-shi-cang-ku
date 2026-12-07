@@ -1,0 +1,67 @@
+# 证据表 · metalsmiths-noxon
+# 生成：scripts/build_evidence.py（evidence_id / source_id / source_span / original_quote 不要手改）
+# 手填：field =「<字段组>/<项目>」，claim_scope = 五级之一
+# 空 field 或空 claim_scope 视为未登记，check_evidence.py 报 E。
+schema_version: 1
+kind: evidence-table
+ku_id: persons/metalsmiths-noxon.md
+ku_type: person
+doc_id: ch31-commonwealth
+independence_group: book_ch31-commonwealth
+evidence:
+- evidence_id: evd-metalsmiths-noxon-001
+  field: 创作过程/公司
+  source_id: ch31-commonwealth
+  source_span: L29
+  original_quote: 从20世纪20年代中期开始，多伦多的一家小公司——金工有限公司（Metalsmiths Co. Ltd）也开始生产现代家具。
+  claim_scope: basic_fact
+  accessed_date: null
+- evidence_id: evd-metalsmiths-noxon-002
+  field: 创作过程/身份
+  source_id: ch31-commonwealth
+  source_span: L29
+  original_quote: 该公司的董事长肯尼思·诺克森（Kenneth Noxon, 1900—1979）是一名建筑师。
+  claim_scope: basic_fact
+  accessed_date: null
+- evidence_id: evd-metalsmiths-noxon-003
+  field: 创作过程/产品
+  source_id: ch31-commonwealth
+  source_span: L29
+  original_quote: 金工有限公司是一家专业从事家庭定制金属制品的企业，它不仅生产家具，还制造门廊和室内楼梯栏杆、火炉栏、壁炉柴架、植物架和许多其他物件。
+  claim_scope: basic_fact
+  accessed_date: null
+- evidence_id: evd-metalsmiths-noxon-004
+  field: 创作过程/风格
+  source_id: ch31-commonwealth
+  source_span: L29
+  original_quote: 诺克森（Noxon）的家具风格多变。
+  claim_scope: basic_fact
+  accessed_date: null
+- evidence_id: evd-metalsmiths-noxon-005
+  field: 创作过程/图案
+  source_id: ch31-commonwealth
+  source_span: L29
+  original_quote: 例如，涂漆的铸铁框架上也许会有现代或历史的图案，又或许是完全通过幻想而来的图案。
+  claim_scope: basic_fact
+  accessed_date: null
+- evidence_id: evd-metalsmiths-noxon-006
+  field: 创作过程/结构
+  source_id: ch31-commonwealth
+  source_span: L29
+  original_quote: 椅子可以完全采用铁制成，也可以采用可承托坐垫的铁框架。
+  claim_scope: basic_fact
+  accessed_date: null
+- evidence_id: evd-metalsmiths-noxon-007
+  field: 创作过程/材料
+  source_id: ch31-commonwealth
+  source_span: L29
+  original_quote: 除了铸铁，诺克森还运用藤和玻璃来创作。
+  claim_scope: basic_fact
+  accessed_date: null
+- evidence_id: evd-metalsmiths-noxon-008
+  field: 创作过程/零售
+  source_id: ch31-commonwealth
+  source_span: L29
+  original_quote: 他曾一度经营自己的零售店，在那里可以购买或订购家具。
+  claim_scope: basic_fact
+  accessed_date: null

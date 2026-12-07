@@ -1,0 +1,18 @@
+# 证据表 · shanghai-modern-women-1920s
+# 生成：scripts/build_evidence.py（evidence_id / source_id / source_span / original_quote 不要手改）
+# 手填：field =「<字段组>/<项目>」，claim_scope = 五级之一
+# 空 field 或空 claim_scope 视为未登记，check_evidence.py 报 E。
+schema_version: 1
+kind: evidence-table
+ku_id: terms/shanghai-modern-women-1920s.md
+ku_type: term
+doc_id: ch35-asia-china-siam
+independence_group: book_ch35-asia-china-siam
+evidence:
+- evidence_id: evd-shanghai-modern-women-1920s-001
+  field: 创作过程/西化
+  source_id: ch35-asia-china-siam
+  source_span: L156
+  original_quote: 在20世纪20年代，许多上海女性都烫发、着礼服、穿高跟鞋，除了这种西化的服饰以外， 还有一些女性选择穿着短袖开衩的紧身旗袍（图35.07）。
+  claim_scope: basic_fact
+  accessed_date: null

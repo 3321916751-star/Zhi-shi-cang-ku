@@ -1,0 +1,25 @@
+# 证据表 · ganz-electric-locomotives
+# 生成：scripts/build_evidence.py（evidence_id / source_id / source_span / original_quote 不要手改）
+# 手填：field =「<字段组>/<项目>」，claim_scope = 五级之一
+# 空 field 或空 claim_scope 视为未登记，check_evidence.py 报 E。
+schema_version: 1
+kind: evidence-table
+ku_id: works/ganz-electric-locomotives.md
+ku_type: work
+doc_id: ch25-central-eastern-europe
+independence_group: book_ch25-central-eastern-europe
+evidence:
+- evidence_id: evd-ganz-electric-locomotives-001
+  field: 基本信息/设计者
+  source_id: ch25-central-eastern-europe
+  source_span: L642
+  original_quote: 卡曼·康多（Kálman Kandó, 1869—1931）在意大利工作几年后于1917年重新加入Ganz工厂成为工作人员。
+  claim_scope: basic_fact
+  accessed_date: null
+- evidence_id: evd-ganz-electric-locomotives-002
+  field: 创作过程/机车
+  source_id: ch25-central-eastern-europe
+  source_span: L642
+  original_quote: 1929年，匈牙利国家铁路公司MÁV电气化了其中的一条主线，卡曼·康多设计了两个新的电力机车，一个用于快速列车，一个用于慢速列车。
+  claim_scope: basic_fact
+  accessed_date: null

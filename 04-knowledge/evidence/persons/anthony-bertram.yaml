@@ -1,0 +1,32 @@
+# 证据表 · anthony-bertram
+# 生成：scripts/build_evidence.py（evidence_id / source_id / source_span / original_quote 不要手改）
+# 手填：field =「<字段组>/<项目>」，claim_scope = 五级之一
+# 空 field 或空 claim_scope 视为未登记，check_evidence.py 报 E。
+schema_version: 1
+kind: evidence-table
+ku_id: persons/anthony-bertram.md
+ku_type: person
+doc_id: ch23-britain
+independence_group: book_ch23-britain
+evidence:
+- evidence_id: evd-anthony-bertram-001
+  field: 创作过程/广播
+  source_id: ch23-britain
+  source_span: L192
+  original_quote: 小说家和艺术评论家安东尼·伯特伦（Anthony Bertram, 1897—1978）也写了一些关于设计的文章，1937年，他在BBC的系列广播访谈节目中就谈到了设计，当时他曾出版了一本关于设计的小册子，名为《日常生活的设计》。
+  claim_scope: basic_fact
+  accessed_date: null
+- evidence_id: evd-anthony-bertram-002
+  field: 创作过程/观点
+  source_id: ch23-britain
+  source_span: L192
+  original_quote: 随后，他还出版了一本以《设计》为名的册子，伯特伦在册子中宣称了设计在生活的各个方面都是很明显的，从都市规划到包装设计到处可见。
+  claim_scope: basic_fact
+  accessed_date: null
+- evidence_id: evd-anthony-bertram-003
+  field: 创作过程/原则
+  source_id: ch23-britain
+  source_span: L192
+  original_quote: 像当时其他设计评论家一样，他关注好的设计与差的设计之间的区分，并将19世纪查尔斯·特雷克（Charles Eastlake）和其他设计改革者所建立的原则联系 起来，这些改革者曾经提出朴素美学、适用性设计和材料。
+  claim_scope: basic_fact
+  accessed_date: null

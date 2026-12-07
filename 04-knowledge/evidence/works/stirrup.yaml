@@ -1,0 +1,32 @@
+# 证据表 · stirrup
+# 生成：scripts/build_evidence.py（evidence_id / source_id / source_span / original_quote 不要手改）
+# 手填：field =「<字段组>/<项目>」，claim_scope = 五级之一
+# 空 field 或空 claim_scope 视为未登记，check_evidence.py 报 E。
+schema_version: 1
+kind: evidence-table
+ku_id: works/stirrup.md
+ku_type: work
+doc_id: ch04-medieval-islamic
+independence_group: book_ch04-medieval-islamic
+evidence:
+- evidence_id: evd-stirrup-001
+  field: 基本信息/来源
+  source_id: ch04-medieval-islamic
+  source_span: L28
+  original_quote: 马镫和马具可能也是从中国传入欧洲的。
+  claim_scope: source_claim
+  accessed_date: null
+- evidence_id: evd-stirrup-002
+  field: 评价与研究/具名观点
+  source_id: ch04-medieval-islamic
+  source_span: L28
+  original_quote: 历史学家小林恩·怀特（Lynn White Jr.）认为，中世纪时的马镫有助于马匹和骑手在作战中达到最完美的状态。
+  claim_scope: interpretive_claim
+  accessed_date: null
+- evidence_id: evd-stirrup-003
+  field: 基本信息/形制
+  source_id: ch04-medieval-islamic
+  source_span: L28
+  original_quote: 马镫是悬挂在马鞍两侧的轻型框架或吊环，用于固定骑手脚部，使骑手能够在投掷物品或者挥舞刀剑时将身体稳定地倚靠在马匹上。
+  claim_scope: basic_fact
+  accessed_date: null

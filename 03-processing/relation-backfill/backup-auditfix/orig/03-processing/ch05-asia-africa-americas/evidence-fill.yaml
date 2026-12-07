@@ -1,0 +1,327 @@
+schema_version: 1
+kind: evidence-fill
+note: 键：ku_id → evidence_id → [field, claim_scope]；由 scripts/make_cards.py 生成，可人工修订。
+fill:
+  works/terracotta-army.md:
+    evd-terracotta-army-001:
+    - 基本信息/年代
+    - basic_fact
+    evd-terracotta-army-002:
+    - 创作者/生产组织
+    - basic_fact
+    evd-terracotta-army-003:
+    - 创作过程/模块化
+    - basic_fact
+    evd-terracotta-army-004:
+    - 创作过程/组合方式
+    - source_claim
+  procedures/chinese-modular-production.md:
+    evd-chinese-modular-production-001:
+    - 基本信息/性质
+    - source_claim
+    evd-chinese-modular-production-002:
+    - 基本信息/最早证据
+    - basic_fact
+    evd-chinese-modular-production-003:
+    - 实施案例/秦朝
+    - source_claim
+  works/han-lacquerware.md:
+    evd-han-lacquerware-001:
+    - 基本信息/年代
+    - basic_fact
+    evd-han-lacquerware-002:
+    - 基本信息/生产主体
+    - basic_fact
+    evd-han-lacquerware-003:
+    - 创作者/工种
+    - basic_fact
+  works/blue-and-white-porcelain.md:
+    evd-blue-and-white-porcelain-001:
+    - 基本信息/年代
+    - basic_fact
+  works/junk-ship.md:
+    evd-junk-ship-001:
+    - 题名/中文名
+    - entity_identity_only
+    evd-junk-ship-002:
+    - 创作过程/形制
+    - basic_fact
+    evd-junk-ship-003:
+    - 创作者/评价者
+    - interpretive_claim
+    evd-junk-ship-004:
+    - 创作过程/帆装
+    - basic_fact
+    evd-junk-ship-005:
+    - 评价与研究/明代规模
+    - source_claim
+  works/horse-collar.md:
+    evd-horse-collar-001:
+    - 基本信息/功能
+    - basic_fact
+    evd-horse-collar-002:
+    - 基本信息/年代
+    - basic_fact
+  works/chinese-waterwheel.md:
+    evd-chinese-waterwheel-001:
+    - 创作者/争论方
+    - interpretive_claim
+  works/song-paper-money.md:
+    evd-song-paper-money-001:
+    - 基本信息/地位
+    - source_claim
+  institutions/ding-kiln.md:
+    evd-ding-kiln-001:
+    - 基本信息/产品
+    - basic_fact
+    evd-ding-kiln-002:
+    - 活动与变更/地位
+    - source_claim
+    evd-ding-kiln-003:
+    - 创设与组织/重要发明
+    - basic_fact
+  works/gunpowder-weapons-song.md:
+    evd-gunpowder-weapons-song-001:
+    - 基本信息/技术基础
+    - source_claim
+    evd-gunpowder-weapons-song-002:
+    - 版本与存世/文献
+    - basic_fact
+    evd-gunpowder-weapons-song-003:
+    - 评价与研究/时间差
+    - source_claim
+    evd-gunpowder-weapons-song-004:
+    - 创作过程/火器种类
+    - basic_fact
+    evd-gunpowder-weapons-song-005:
+    - 创作过程/爆炸装备
+    - basic_fact
+  publications/wujing-zongyao.md:
+    evd-wujing-zongyao-001:
+    - 基本信息/年代
+    - basic_fact
+    evd-wujing-zongyao-002:
+    - 版本/印刷
+    - source_claim
+  procedures/bi-sheng-movable-type.md:
+    evd-bi-sheng-movable-type-001:
+    - 基本信息/记载文献
+    - basic_fact
+    evd-bi-sheng-movable-type-002:
+    - 步骤/一 刻字
+    - basic_fact
+    evd-bi-sheng-movable-type-003:
+    - 规则与例外/动因
+    - basic_fact
+  persons/bi-sheng.md:
+    evd-bi-sheng-001:
+    - 作品/论断：发明活字
+    - basic_fact
+    evd-bi-sheng-002:
+    - 职业与生平履历/发明
+    - basic_fact
+  works/wang-zhen-type-case.md:
+    evd-wang-zhen-type-case-001:
+    - 基本信息/材质
+    - basic_fact
+    evd-wang-zhen-type-case-002:
+    - 评价与研究/地位
+    - source_claim
+    evd-wang-zhen-type-case-003:
+    - 创作过程/排字法
+    - basic_fact
+  procedures/cai-lun-paper.md:
+    evd-cai-lun-paper-001:
+    - 基本信息/年代
+    - basic_fact
+    evd-cai-lun-paper-002:
+    - 步骤/一 浸泡
+    - basic_fact
+    evd-cai-lun-paper-003:
+    - 实施案例/书写卷轴
+    - basic_fact
+  procedures/woodblock-printing-china.md:
+    evd-woodblock-printing-china-001:
+    - 基本信息/年代
+    - source_claim
+    evd-woodblock-printing-china-002:
+    - 步骤/一 绘写
+    - basic_fact
+    evd-woodblock-printing-china-003:
+    - 实施案例/《金刚经》
+    - basic_fact
+  publications/diamond-sutra.md:
+    evd-diamond-sutra-001:
+    - 基本信息/年代
+    - basic_fact
+  persons/warrington-smyth.md:
+    evd-warrington-smyth-001:
+    - 评价与研究/判断
+    - interpretive_claim
+  works/chinese-horse-collar.md:
+    evd-chinese-horse-collar-001:
+    - 基本信息/功能
+    - basic_fact
+    evd-chinese-horse-collar-002:
+    - 基本信息/年代
+    - basic_fact
+  works/japanese-sword.md:
+    evd-japanese-sword-001:
+    - 创作过程/技术来源
+    - basic_fact
+    evd-japanese-sword-002:
+    - 创作过程/形制
+    - basic_fact
+    evd-japanese-sword-003:
+    - 评价与研究/战术优势
+    - source_claim
+  terms/kana-syllabaries.md:
+    evd-kana-syllabaries-001:
+    - 基本信息/年代
+    - basic_fact
+    evd-kana-syllabaries-002:
+    - 释义/平假名来源
+    - basic_fact
+    evd-kana-syllabaries-003:
+    - 历史用法/性别分工
+    - source_claim
+    evd-kana-syllabaries-004:
+    - 历史用法/onnade
+    - source_claim
+    evd-kana-syllabaries-005:
+    - 评价与研究/书面日语
+    - source_claim
+  persons/minamoto-yoritomo.md:
+    evd-minamoto-yoritomo-001:
+    - 职业与生平履历/建政
+    - basic_fact
+  terms/caste-system-india.md:
+    evd-caste-system-india-001:
+    - 释义/核心约束
+    - source_claim
+    evd-caste-system-india-002:
+    - 历史用法/社会层级
+    - source_claim
+  terms/damascus-steel.md:
+    evd-damascus-steel-001:
+    - 基本信息/年代
+    - basic_fact
+    evd-damascus-steel-002:
+    - 历史用法/产品
+    - basic_fact
+  terms/vishwakarma.md:
+    evd-vishwakarma-001:
+    - 释义/工艺群体
+    - basic_fact
+    evd-vishwakarma-002:
+    - 历史用法/工作场所
+    - basic_fact
+    evd-vishwakarma-003:
+    - 历史用法/起源
+    - basic_fact
+  terms/brahmi-script.md:
+    evd-brahmi-script-001:
+    - 释义/来源
+    - basic_fact
+    evd-brahmi-script-002:
+    - 基本信息/年代
+    - basic_fact
+    evd-brahmi-script-003:
+    - 历史用法/使用者
+    - basic_fact
+    evd-brahmi-script-004:
+    - 评价与研究/性质判断
+    - source_claim
+  terms/gupta-script.md:
+    evd-gupta-script-001:
+    - 基本信息/年代
+    - basic_fact
+    evd-gupta-script-002:
+    - 释义/来源
+    - basic_fact
+    evd-gupta-script-003:
+    - 评价与研究/梵文特征
+    - basic_fact
+  terms/nok-culture.md:
+    evd-nok-culture-001:
+    - 释义/铁器
+    - basic_fact
+    evd-nok-culture-002:
+    - 评价与研究/陶俑
+    - source_claim
+  works/igbo-ukwu-bronzes.md:
+    evd-igbo-ukwu-bronzes-001:
+    - 基本信息/年代
+    - basic_fact
+    evd-igbo-ukwu-bronzes-002:
+    - 创作者/生产者
+    - basic_fact
+    evd-igbo-ukwu-bronzes-003:
+    - 版本与存世/器物种类
+    - basic_fact
+  terms/tifinagh.md:
+    evd-tifinagh-001:
+    - 释义/来源
+    - source_claim
+    evd-tifinagh-002:
+    - 基本信息/年代
+    - basic_fact
+  institutions/ghana-empire.md:
+    evd-ghana-empire-001:
+    - 基本信息/建立者
+    - basic_fact
+    evd-ghana-empire-002:
+    - 创设与组织/财富来源
+    - source_claim
+    evd-ghana-empire-003:
+    - 活动与变更/贸易角色
+    - source_claim
+  places/teotihuacan.md:
+    evd-teotihuacan-001:
+    - 基本信息/人口
+    - basic_fact
+    evd-teotihuacan-002:
+    - 历史角色/地位
+    - source_claim
+    evd-teotihuacan-003:
+    - 历史角色/人口规模
+    - basic_fact
+    evd-teotihuacan-004:
+    - 相关活动/陶器生产
+    - basic_fact
+    evd-teotihuacan-005:
+    - 相关活动/贸易
+    - source_claim
+  terms/moche-culture.md:
+    evd-moche-culture-001:
+    - 基本信息/年代
+    - basic_fact
+    evd-moche-culture-002:
+    - 历史用法/器物
+    - basic_fact
+    evd-moche-culture-003:
+    - 评价与研究/叙事性
+    - source_claim
+  terms/maya-culture.md:
+    evd-maya-culture-001:
+    - 基本信息/年代
+    - basic_fact
+    evd-maya-culture-002:
+    - 释义/独特成就
+    - source_claim
+    evd-maya-culture-003:
+    - 评价与研究/图像题材
+    - source_claim
+    evd-maya-culture-004:
+    - 历史用法/记录者
+    - basic_fact
+  works/thule-igloo.md:
+    evd-thule-igloo-001:
+    - 评价与研究/先驱文化
+    - basic_fact
+    evd-thule-igloo-002:
+    - 基本信息/年代
+    - basic_fact
+    evd-thule-igloo-003:
+    - 创作过程/材料
+    - basic_fact

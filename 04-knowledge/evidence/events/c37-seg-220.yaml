@@ -1,0 +1,32 @@
+# 证据表 · c37-seg-220
+# 生成：scripts/build_evidence.py（evidence_id / source_id / source_span / original_quote 不要手改）
+# 手填：field =「<字段组>/<项目>」，claim_scope = 五级之一
+# 空 field 或空 claim_scope 视为未登记，check_evidence.py 报 E。
+schema_version: 1
+kind: evidence-table
+ku_id: events/c37-seg-220.md
+ku_type: event
+doc_id: ch37-second-world-war
+independence_group: book_ch37-second-world-war
+evidence:
+- evidence_id: evd-c37-seg-220-001
+  field: 创作过程/要点1
+  source_id: ch37-second-world-war
+  source_span: L627
+  original_quote: 德国宣传的另一中心主题是妖魔化犹太人， 这不仅体现在海报上，而且也体现在电影中。
+  claim_scope: basic_fact
+  accessed_date: null
+- evidence_id: evd-c37-seg-220-002
+  field: 创作过程/要点2
+  source_id: ch37-second-world-war
+  source_span: L627
+  original_quote: 主要的反犹太人电影之一是1940年发行的哈兰（Viet Harlan）的《犹太人苏斯》，这部电影把犹太人刻画成了卑鄙小人，而这一概念又被它的电影海报加强了。
+  claim_scope: basic_fact
+  accessed_date: null
+- evidence_id: evd-c37-seg-220-003
+  field: 创作过程/要点3
+  source_id: ch37-second-world-war
+  source_span: L627
+  original_quote: 海报上充斥着一个有着狡猾眼睛和绿色脸庞的大胡子男人的大脑袋（彩图84）。
+  claim_scope: basic_fact
+  accessed_date: null

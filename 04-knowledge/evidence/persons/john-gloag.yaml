@@ -1,0 +1,18 @@
+# 证据表 · john-gloag
+# 生成：scripts/build_evidence.py（evidence_id / source_id / source_span / original_quote 不要手改）
+# 手填：field =「<字段组>/<项目>」，claim_scope = 五级之一
+# 空 field 或空 claim_scope 视为未登记，check_evidence.py 报 E。
+schema_version: 1
+kind: evidence-table
+ku_id: persons/john-gloag.md
+ku_type: person
+doc_id: ch23-britain
+independence_group: book_ch23-britain
+evidence:
+- evidence_id: evd-john-gloag-001
+  field: 创作过程/立场
+  source_id: ch23-britain
+  source_span: L190
+  original_quote: 一个对工业设计协会有影响的是批评家约翰·格劳克（John Gloag, 1896—1981），他是一个在设计和建筑方面多产的作家，他寻求一种英国风格与大众生产和现代性新理念感觉相糅合的风格。
+  claim_scope: basic_fact
+  accessed_date: null

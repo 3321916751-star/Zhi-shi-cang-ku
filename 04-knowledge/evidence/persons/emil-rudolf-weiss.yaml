@@ -1,0 +1,46 @@
+# 证据表 · emil-rudolf-weiss
+# 生成：scripts/build_evidence.py（evidence_id / source_id / source_span / original_quote 不要手改）
+# 手填：field =「<字段组>/<项目>」，claim_scope = 五级之一
+# 空 field 或空 claim_scope 视为未登记，check_evidence.py 报 E。
+schema_version: 1
+kind: evidence-table
+ku_id: persons/emil-rudolf-weiss.md
+ku_type: person
+doc_id: ch17-modern-design
+independence_group: book_ch17-modern-design
+evidence:
+- evidence_id: evd-emil-rudolf-weiss-001
+  field: 题名/中文名
+  source_id: ch17-modern-design
+  source_span: L329
+  original_quote: 这种字体由印刷专家、书法家、字体设计师埃米尔·鲁道夫·韦斯（Emil Rudolf Weiss, 1875—1942年）设计。
+  claim_scope: basic_fact
+  accessed_date: null
+- evidence_id: evd-emil-rudolf-weiss-002
+  field: 创作过程/特点
+  source_id: ch17-modern-design
+  source_span: L331
+  original_quote: 韦斯的铅字样可以说是在所有将罗马文字的明晰和德文活字相结合的尝试中最成功的一个。
+  claim_scope: basic_fact
+  accessed_date: null
+- evidence_id: evd-emil-rudolf-weiss-003
+  field: 创作过程/字体
+  source_id: ch17-modern-design
+  source_span: L331
+  original_quote: 1908年，韦斯开始从事铅字样设计工作，并在1913年通过鲍尔公司发布这些铅字样。
+  claim_scope: basic_fact
+  accessed_date: null
+- evidence_id: evd-emil-rudolf-weiss-004
+  field: 创作过程/封面
+  source_id: ch17-modern-design
+  source_span: L331
+  original_quote: 作为一名图书设计师，韦斯对书籍封面设计具有重要影响，考虑到封面是书中最具个性和表现力的部分，因此必须为每本书设计独特的封面，同时寻求适合该书的印刷方式和编排设计。
+  claim_scope: basic_fact
+  accessed_date: null
+- evidence_id: evd-emil-rudolf-weiss-005
+  field: 创作过程/寺经项目
+  source_id: ch17-modern-design
+  source_span: L331
+  original_quote: 韦斯从事图书设计工作时接手的最大一个项目是为一本叫《寺经》（Temple Classics）的书设计封面，但这本书涵盖了巴洛克式、古典派、罗马时期的德国文章与诗歌，让我们很难把封面确定为一个固定的风格，但是维斯哥特字体就像璀璨的装饰品一样，帮我们解决了这个问题。
+  claim_scope: basic_fact
+  accessed_date: null

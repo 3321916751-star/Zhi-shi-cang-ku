@@ -1,0 +1,32 @@
+# 证据表 · cuban-advertising-agencies
+# 生成：scripts/build_evidence.py（evidence_id / source_id / source_span / original_quote 不要手改）
+# 手填：field =「<字段组>/<项目>」，claim_scope = 五级之一
+# 空 field 或空 claim_scope 视为未登记，check_evidence.py 报 E。
+schema_version: 1
+kind: evidence-table
+ku_id: terms/cuban-advertising-agencies.md
+ku_type: term
+doc_id: ch29-latin-america-caribbean
+independence_group: book_ch29-latin-america-caribbean
+evidence:
+- evidence_id: evd-cuban-advertising-agencies-001
+  field: 创作过程/饱和
+  source_id: ch29-latin-america-caribbean
+  source_span: L86
+  original_quote: 因此，早在19世纪末，来自美国的广告代理公司就在古巴展开了经营。
+  claim_scope: basic_fact
+  accessed_date: null
+- evidence_id: evd-cuban-advertising-agencies-002
+  field: 创作过程/涌入
+  source_id: ch29-latin-america-caribbean
+  source_span: L86
+  original_quote: 在古巴实现独立后，美国广告公司如潮涌入，在哈瓦那开摊设点，其中就有艾耶尔（N. W. Ayer）、麦卡恩-埃里克森（McCann-Erikson）以及沃特·汤普森（J. Walter Thompson）等大牌公司。
+  claim_scope: basic_fact
+  accessed_date: null
+- evidence_id: evd-cuban-advertising-agencies-003
+  field: 创作过程/本地
+  source_id: ch29-latin-america-caribbean
+  source_span: L86
+  original_quote: 此外，还有一 些不为人熟知的公司也纷纷兴起，如西印度群岛广告公司（West Indies Advertising Company）、哈瓦那广告公司以及专门从事广告牌广告业务的艾略特公司（W. B. Elliott Company）公司。
+  claim_scope: basic_fact
+  accessed_date: null

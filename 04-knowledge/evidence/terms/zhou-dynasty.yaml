@@ -1,0 +1,46 @@
+# 证据表 · zhou-dynasty
+# 生成：scripts/build_evidence.py（evidence_id / source_id / source_span / original_quote 不要手改）
+# 手填：field =「<字段组>/<项目>」，claim_scope = 五级之一
+# 空 field 或空 claim_scope 视为未登记，check_evidence.py 报 E。
+schema_version: 1
+kind: evidence-table
+ku_id: terms/zhou-dynasty.md
+ku_type: term
+doc_id: ch02-early-civilizations
+independence_group: book_ch02-early-civilizations
+evidence:
+- evidence_id: evd-zhou-dynasty-001
+  field: 基本信息/政治变化
+  source_id: ch02-early-civilizations
+  source_span: L250
+  original_quote: 在周代，皇权和豪族的统治都陷入了崩塌。
+  claim_scope: basic_fact
+  accessed_date: null
+- evidence_id: evd-zhou-dynasty-002
+  field: 基本信息/统一方式
+  source_id: ch02-early-civilizations
+  source_span: L250
+  original_quote: 交战各方——家族、宗族甚至城邦——都被统一到中央集权政府，这成为后来朝代沿袭的模板。
+  claim_scope: basic_fact
+  accessed_date: null
+- evidence_id: evd-zhou-dynasty-003
+  field: 基本信息/战国时期
+  source_id: ch02-early-civilizations
+  source_span: L250
+  original_quote: 周代末期，即战国时代，科技和知识文化生活繁荣兴盛。
+  claim_scope: basic_fact
+  accessed_date: null
+- evidence_id: evd-zhou-dynasty-004
+  field: 基本信息/诸子学说
+  source_id: ch02-early-civilizations
+  source_span: L250
+  original_quote: 这一时期出现了几种主要的中国哲学思想：儒家思想，强调个人美德；道家，强调人和宇宙的关系；法家，认为只有严厉的法律才能管理人民生活的各个方面。
+  claim_scope: basic_fact
+  accessed_date: null
+- evidence_id: evd-zhou-dynasty-005
+  field: 基本信息/秦的接替
+  source_id: ch02-early-civilizations
+  source_span: L250
+  original_quote: 随着周朝的衰败，其取代者秦朝通过法家的改革变得强大起来，法家为秦帝国的统治提供了政治架构。
+  claim_scope: basic_fact
+  accessed_date: null

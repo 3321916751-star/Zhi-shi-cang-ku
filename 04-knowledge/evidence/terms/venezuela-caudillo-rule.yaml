@@ -1,0 +1,32 @@
+# 证据表 · venezuela-caudillo-rule
+# 生成：scripts/build_evidence.py（evidence_id / source_id / source_span / original_quote 不要手改）
+# 手填：field =「<字段组>/<项目>」，claim_scope = 五级之一
+# 空 field 或空 claim_scope 视为未登记，check_evidence.py 报 E。
+schema_version: 1
+kind: evidence-table
+ku_id: terms/venezuela-caudillo-rule.md
+ku_type: term
+doc_id: ch30-latin-america-south
+independence_group: book_ch30-latin-america-south
+evidence:
+- evidence_id: evd-venezuela-caudillo-rule-001
+  field: 创作过程/延续
+  source_id: ch30-latin-america-south
+  source_span: L392
+  original_quote: 19世纪大部分时间里，委内瑞拉都饱受着军阀（caudillos）或军事强人的统治。
+  claim_scope: basic_fact
+  accessed_date: null
+- evidence_id: evd-venezuela-caudillo-rule-002
+  field: 创作过程/接管
+  source_id: ch30-latin-america-south
+  source_span: L392
+  original_quote: 这种情况一直延续至20世纪，直到西普里亚诺·卡斯特罗将军（Cipriano Castro）将他的军队从安第斯坦加拉州调到加拉加斯，并于1899年接管了政府。
+  claim_scope: basic_fact
+  accessed_date: null
+- evidence_id: evd-venezuela-caudillo-rule-003
+  field: 创作过程/据点
+  source_id: ch30-latin-america-south
+  source_span: L392
+  original_quote: 因此，卡斯特罗为其他来自塔奇拉州的军阀建立了据点，并在此后将近59年的时间内统治了委内瑞拉。
+  claim_scope: basic_fact
+  accessed_date: null

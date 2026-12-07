@@ -1,0 +1,39 @@
+# 证据表 · grenfell-mission
+# 生成：scripts/build_evidence.py（evidence_id / source_id / source_span / original_quote 不要手改）
+# 手填：field =「<字段组>/<项目>」，claim_scope = 五级之一
+# 空 field 或空 claim_scope 视为未登记，check_evidence.py 报 E。
+schema_version: 1
+kind: evidence-table
+ku_id: institutions/grenfell-mission.md
+ku_type: institution
+doc_id: ch31-commonwealth
+independence_group: book_ch31-commonwealth
+evidence:
+- evidence_id: evd-grenfell-mission-001
+  field: 创作过程/创立
+  source_id: ch31-commonwealth
+  source_span: L91
+  original_quote: 格伦费尔使命组织（Grenfell Mission）由威廉·格伦费尔医生（Dr. William Grenfell）于1907年创立，此人是一名致力于改善纽芬兰和拉布拉多人民生活的内科医生。
+  claim_scope: basic_fact
+  accessed_date: null
+- evidence_id: evd-grenfell-mission-002
+  field: 创作过程/工业
+  source_id: ch31-commonwealth
+  source_span: L91
+  original_quote: 他建立了工业部门来发展家庭手工业，包括生 产毛皮大衣、靴子和地毯。
+  claim_scope: basic_fact
+  accessed_date: null
+- evidence_id: evd-grenfell-mission-003
+  field: 创作过程/中心
+  source_id: ch31-commonwealth
+  source_span: L91
+  original_quote: 20世纪30年代初，该组织建造了一个大型的工业中心，来培训当地人专业的工艺技术。
+  claim_scope: basic_fact
+  accessed_date: null
+- evidence_id: evd-grenfell-mission-004
+  field: 创作过程/补偿
+  source_id: ch31-commonwealth
+  source_span: L91
+  original_quote: 这项活动有助于补偿当地人季节性的工作，如捕鱼、狩猎和伐木。
+  claim_scope: basic_fact
+  accessed_date: null

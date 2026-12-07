@@ -1,0 +1,39 @@
+# 证据表 · lecturas-para-mujeres
+# 生成：scripts/build_evidence.py（evidence_id / source_id / source_span / original_quote 不要手改）
+# 手填：field =「<字段组>/<项目>」，claim_scope = 五级之一
+# 空 field 或空 claim_scope 视为未登记，check_evidence.py 报 E。
+schema_version: 1
+kind: evidence-table
+ku_id: publications/lecturas-para-mujeres.md
+ku_type: publication
+doc_id: ch29-latin-america-caribbean
+independence_group: book_ch29-latin-america-caribbean
+evidence:
+- evidence_id: evd-lecturas-para-mujeres-001
+  field: 创作过程/邀请
+  source_id: ch29-latin-america-caribbean
+  source_span: L373
+  original_quote: 其中非常重要的一本是由智利诗人兼教育家加布里埃拉·米斯特拉尔（Gabriela Mistral）所作的《女性读物》（Lecturas para Mujeres），他当时是被瓦斯康塞洛斯邀请到墨西哥的。
+  claim_scope: basic_fact
+  accessed_date: null
+- evidence_id: evd-lecturas-para-mujeres-002
+  field: 创作过程/影响
+  source_id: ch29-latin-america-caribbean
+  source_span: L373
+  original_quote: 这本书虽然没有莫里斯在排印品位上的一致性，却尤其体现出受到来自凯尔姆斯科特出版社的影响。
+  claim_scope: basic_fact
+  accessed_date: null
+- evidence_id: evd-lecturas-para-mujeres-003
+  field: 创作过程/封面
+  source_id: ch29-latin-america-caribbean
+  source_span: L373
+  original_quote: 装饰和标题压印在封面上，而折中风格的扉页则以装饰边框环绕书名。
+  claim_scope: basic_fact
+  accessed_date: null
+- evidence_id: evd-lecturas-para-mujeres-004
+  field: 创作过程/字体
+  source_id: ch29-latin-america-caribbean
+  source_span: L373
+  original_quote: 而字母却是用奇特的装饰线条绘制，这些线条更接近于19世纪的展示排版而非时代更早些时候的经典书籍。
+  claim_scope: basic_fact
+  accessed_date: null

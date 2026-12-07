@@ -1,0 +1,278 @@
+# 第一章「史前时代」准入裁决
+# ---------------------------------------------------------------
+# candidates.yaml 是机器召回（72 个），本文件是人做的裁决：建卡、缓建、排除。
+# 每条给出四问的答案——断言问（来源里有没有这句断言）、端点问（能不能当关系端点）、
+# 区分问（和近似对象分得开吗）、角色问（在知识结构里干什么）。
+# 排除也要给理由，且理由必须能对上原契约的分工，而不是"看着不重要"。
+
+doc_id: ch01-prehistory
+decided: 2026-12-01
+basis: 本章 38 段 / 159 句 / 5 幅图版；候选 72 个
+rules_ref: 01-domain/ku-field-contract.md 准入四问；02-instance/instance-contract.md
+
+summary:
+  build: 13
+  defer: 22
+  exclude: 37
+  note: 建卡先补被关系引用的端点（利基、奥杜韦峡谷），再建器物与技术卡，最后建体系与人物卡
+
+decisions:
+  # ---------------- 建卡 13 ----------------
+  - name: 奥杜韦文化
+    card: procedures/oldowan-industry.md
+    type: procedure
+    sub_type: craft_process
+    action: build
+    q:
+      assertion: L38「与“能人”以及亚种东非直立人、直立猿人相关的石器工具制造被考古学家称为奥杜韦文化（Oldowan）」——命名与制造者均为来源直陈
+      endpoint: 技术传统端点，被阿舍利手斧（derived_from）、奥杜韦峡谷（namesake_of）引用
+      distinction: 与奥杜韦峡谷（命名地）分开；Mode 1 是同指编号，不另建卡；与阿舍利工业分开
+      role: 技术层起点，串起人—地—器物
+    reason: 本章对它有完整交代（命名、分布、原料、打法、用途），且有图1.01 示例
+
+  - name: 阿舍利手斧
+    aliases: [阿舍利手斧]
+    card: works/acheulean-handaxe.md
+    type: work
+    sub_type: tool
+    action: build
+    q:
+      assertion: L42–46 具体记心形／锥形／卵形三类、两面器命名、材质、用途推测与象征说
+      endpoint: 器物端点，被勒瓦卢瓦技术（derived_from）引用
+      distinction: 只记手斧这一器形，不包阿舍利工业整体（切肉刀、刮刀另计）；与图1.02 示例品分开
+      role: 器物层，是本章唯一有器形分类与用途争论的石器
+    reason: 器形、命名、用途争议三层内容齐备，是本领域"形式—功能"讨论的典型对象
+
+  - name: 勒瓦卢瓦技术
+    card: procedures/levallois-technique.md
+    type: procedure
+    sub_type: craft_process
+    action: build
+    q:
+      assertion: L75「由一种被称为勒瓦卢瓦技术（Levallois technique）的复杂工序制作而成」
+      endpoint: 技术端点，接阿舍利（derived_from）与奥瑞纳（precedes）
+      distinction: 只记技术，不记莫斯特类型（Mode 3 是同层工业名，待与阿舍利工业一并建）
+      role: 工艺层，把"工序"从"器物"里分出来
+    reason: 本章给了做法（龟甲状通体磨光）与关联人群（穴居人），是可核的技术条目
+
+  - name: 奥瑞纳文化
+    aliases: [奥瑞纳]
+    card: procedures/aurignacian-industry.md
+    type: procedure
+    sub_type: craft_process
+    action: build
+    q:
+      assertion: L77 记年代（47,000–41,000 年前）、地域、代表器物、命名地、制造者与身体装饰
+      endpoint: 技术端点，接勒瓦卢瓦（follows）
+      distinction: 与奥瑞纳克（村名）、奥瑞纳时期（分期口语）分开
+      role: 技术层，且是本章唯一把"装饰"写进技术传统的条目
+    reason: 内容密度高，且有图1.03 与"自我意识"论断，可支撑后续设计起源讨论
+
+  - name: 候姆皋弓
+    card: works/holmgaard-bow.md
+    type: work
+    sub_type: weapon
+    action: build
+    q:
+      assertion: L79「现存最古老完好的弓是来自丹麦的候姆皋弓（Holmgaard bow），它可以追溯到大约公元前9,000年」
+      endpoint: 器物端点，接复合工具（instance_of）
+      distinction: 与其他弓不混；与"复合工具"是类与实例之别，不是部件关系
+      role: 器物层，本章唯一给出存世状态的完整器物
+    reason: 年代、出土地、构造与设计意图（弹性、削制、各部件配合）都写到了
+
+  - name: 绿岩斧
+    card: works/langdale-polished-axe.md
+    type: work
+    sub_type: tool
+    action: build
+    q:
+      assertion: L98 记新石器时代对玄武岩、绿岩的打磨抛光，湖区为原料地，斧头与扁斧并出；图1.04 题注记年代 前3500—前2100
+      endpoint: 器物端点，located_at 兰代尔派克（待建）
+      distinction: 与扁斧分卡（本章明确分述：斧 vs 带横向石片的扁斧）；与"绿岩"（材料）分开
+      role: 器物层，代表新石器时代由打制转向磨制的转折
+    reason: 材料—工艺—产地三要素齐备，是石器工艺断代的实证对象
+
+  - name: 绳文陶器
+    aliases: [陶制炊具]
+    card: works/jomon-pottery.md
+    type: work
+    sub_type: vessel
+    action: build
+    q:
+      assertion: L110 记绳文时代陶器（约前12000–前300）、湖南 18,000 年前陶片、器形与功能、装饰纹样；图1.05 题注约前5000
+      endpoint: 器物端点
+      distinction: 只记绳文陶器；湖南陶片作为同期证据写进正文，不并成同一器物；与"陶器"通名分开
+      role: 器物层，本章唯一的容器类，且作者用它区分"工具"与"器皿"
+    reason: 作者在此提出"装盛器皿的用途先于材料技术"这一设计史命题，值得单独立卡
+
+  - name: 复合工具
+    card: terms/composite-tool.md
+    type: term
+    sub_type: craft_terminology
+    action: build
+    q:
+      assertion: L79「矛和箭头被认为是复合式工具，因为它们是由两种不同材料结合在一起组成的」——有定义
+      endpoint: 概念端点，被弓、镰刀、扁斧引用
+      distinction: 与"复合式抛射武器"（弓箭，子集）分开
+      role: 概念层，把散在四处的器物（矛、箭、镰、扁斧）收在一个可判定的定义下
+    reason: 本章至少四处用这个概念，且给了判定标准（两种材料结合）
+
+  - name: 三时代体系
+    aliases: [三时代, 三时代体系]
+    card: terms/three-age-system.md
+    type: term
+    sub_type: periodization
+    action: build
+    q:
+      assertion: L81 记托姆森于 19 世纪初系统总结石／青铜／铁三时代及其分类目的；L16 记该体系与"文明"出现的对应
+      endpoint: 概念端点，接托姆森（formulated_by）、威尔逊（被引用）
+      distinction: 与石器时代内部三期（旧／中／新石器）分开——后者是次级划分
+      role: 框架层，全章断代都建立在此
+    reason: 没有它，本章所有年代坐标都无法解释来源
+
+  - name: 克里斯蒂安斯泰恩森·托姆森
+    card: persons/christian-jurgensen-thomsen.md
+    type: person
+    sub_type: scholar
+    action: build
+    q:
+      assertion: L81 记国籍、生卒（1788—1865）、身份（考古学家）、事迹（19 世纪初系统总结三时代）与目的
+      endpoint: 人物端点，被三时代体系（formulated_by）引用
+      distinction: 原文中文名写作"克里斯蒂安斯泰恩森·托姆森"，与通译不同；按原样登记并注异写，不擅自改写
+      role: 人物层，三时代体系的提出者
+    reason: 生卒、身份、贡献齐备，可直接成卡
+
+  - name: 丹尼尔·威尔逊
+    card: persons/daniel-wilson.md
+    type: person
+    sub_type: scholar
+    action: build
+    q:
+      assertion: L81 记国籍（苏格兰）、生卒（1816—1892）、以三时代系统为依据、模仿托姆森排列、1851 年出版专著并向英语读者介绍"史前"一词
+      endpoint: 人物端点
+      distinction: 与托姆森分开：托姆森建立体系，威尔逊是英语世界的接受与转介
+      role: 人物层，概念跨语传播的节点
+    reason: 一句话里有国籍、生卒、行为、年份、影响，信息密度足够
+
+  - name: 路易斯·利基
+    card: persons/louis-leakey.md
+    type: person
+    sub_type: scholar
+    action: build
+    q:
+      assertion: L38 记其为考古学家，20 世纪 30 年代在奥杜韦峡谷发现第一批奥杜韦类型工具
+      endpoint: 人物端点，被奥杜韦文化（discovered_by）引用
+      distinction: 本章只提 Louis Leakey 一人，不得据此推断其家族成员，family 卡不建
+      role: 人物层，把"发现"这一动作挂到具体人身上
+    reason: 是奥杜韦卡唯一的发现者端点，缺它关系只能悬空
+
+  - name: 奥杜韦峡谷
+    card: places/olduvai-gorge.md
+    type: place
+    sub_type: site
+    action: build
+    q:
+      assertion: L38 记其在坦桑尼亚，是奥杜韦文化的命名地，也是首批此类工具的发现地
+      endpoint: 地点端点，被奥杜韦文化（named_after）引用
+      distinction: 与"奥杜韦文化"严格分开：地点不等于工业
+      role: 地点层，也是命名来源
+    reason: 命名地与发现地合一，是本章唯一有明确地理与事件双重要素的地点
+
+  # ---------------- 缓建 22 ----------------
+  - names: [哥姆洞穴, 佩什摩尔, 卡斯蒂约, 拉斯科, 阿尔塔米拉, 瓦隆蓬达尔克, 中央邦礼堂洞穴, 中央邦, 礼堂洞穴, 澳大利亚北部阿纳姆地, 澳大利亚南部欧莱里, 撒哈拉沙漠, 撒哈拉沙漠地区, 阿杰尔高原]
+    action: defer
+    reason: >-
+      岩画遗址群。本章只列地名与年代区间，对象描述集中在"洞穴和岩石绘画"一节的整体论述里，
+      没有逐址交代。要建卡必须先在 place（遗址）与 work（岩画图像）之间定类型（见 Q10），
+      否则会把同一段话拆成十几张互抄的卡。阿杰尔高原（L126，前2500–前1500，畜牧场景）内容最多，排在下批首位。
+
+  - names: [阿舍利, 莫斯特, 日本绳文, 奥杜韦时期, 奥瑞纳时期]
+    action: defer
+    reason: >-
+      工业／分期层面的名。阿舍利工业与手斧卡内容高度重叠，先建器物卡、再建工业卡，
+      避免同一段落拆成两张互抄的卡；莫斯特（Mode 3）与勒瓦卢瓦技术分层不清，等下一章；
+      奥杜韦时期、奥瑞纳时期是口语分期，归入三时代体系卡的分期字段而不单独立卡。
+
+  - names: [奥杜韦文化砍斫器, 奥瑞纳Mode4工具]
+    action: defer
+    reason: >-
+      图版对象。题注只给发掘地／国别／年代区间，无收藏号、尺寸、材质描述，
+      建卡只能把题注抄一遍。等有博物馆著录或图录来源再建；其内容已写进对应 procedure 卡的图版字段。
+
+  - names: [走出非洲, 克里斯托弗·斯特林格, 米尔福德·沃尔波夫]
+    action: defer
+    reason: >-
+      人类起源理论及其提出者。本章一段并列两说并给出 DNA 证据的方向，但没有引原论文。
+      建 term 卡会把"本书的转述"当"学说的定义"，须补原始文献。
+
+  - names: [马雷克·科恩, 史蒂芬·米森]
+    action: defer
+    reason: 其象征性假说已写入阿舍利手斧卡的"评价与研究"组并注明归属；人物本身本章只有一句，资料不足独立成卡。
+
+  - names: [《人类进化过程》]
+    action: defer
+    reason: >-
+      本章只有转述（芒福德把文明活动与文化分开），没有原文引文。
+      建 publication 卡必须引用原书，而现在只能引本书的转述，会迫使引文造假。
+
+  - names: [五阶段体系]
+    action: defer
+    reason: 文献综述提到石器时代工具制造的五阶段体系，未给出提出者与内容，无法建卡。
+
+  - names: [碳年代测定技术]
+    action: defer
+    reason: 仅一句提及（用于判断岩画年代上限），无技术细节；属术语但证据不足。
+
+  # ---------------- 排除 37 ----------------
+  - names: [Mode 1, Mode 2, Mode 3, Mode 4, Mode 5, Holmgaard, Levallois]
+    action: exclude
+    reason: 编号与西文名，是已建卡条目的别称，写进对应卡的"名称"组，不另建卡（否则同一对象五张卡）。
+
+  - names: [能人, Homo habilis]
+    action: exclude
+    reason: >-
+      物种名，不是设计史对象。本书用它作叙事起点（第一个工具制造者），
+      但物种的体质与演化不属本库收载范围；其工具制造行为已记在奥杜韦文化卡。
+
+  - names: [《世界历史》, 《世界历史：新观点》, 《艺术史》, 《视觉艺术：历史（第四版）》, 克莱夫·庞廷, 罗伯茨, 约翰·弗莱明, 玛丽琳·斯托克斯塔德]
+    action: exclude
+    reason: >-
+      本书的参考书目与作者，属"本书怎么写"的文献综述，不是"设计史对象"。
+      建卡会把二手史学著作混进一手知识层；若要收，应另立"史学著作"目录，不进 04-knowledge。
+
+  - names: [史前时代, 新时期时代, 新石器时期, 欧洲旧石器时代, 转换时期]
+    action: exclude
+    reason: 分期名或泛称。分期体系见三时代体系卡；单章出现的口语分期不作独立条目。
+
+  - names: [定居文化, 早期东南亚文化, 岩石文化]
+    action: exclude
+    reason: 泛称（指一类社会或一类遗存），本章未给定义与范围，建卡即为空壳。
+
+  - names: [河流, 诸多地区, 西南亚地区]
+    action: exclude
+    reason: 通名与地理泛称，不是可消歧的实体。
+
+  - names: [而旧石器时代, 而石器时代]
+    action: exclude
+    reason: 词形噪声——提取器把连词"而"吃进了名字，对应的实体是"旧石器时代／石器时代"，本身也属排除项。
+
+# ===============================================================
+# 本章新增的待裁决问题（进下一轮，不边读边改契约）
+# ===============================================================
+open_questions:
+  - id: Q9
+    question: 器物类型（手斧、扁斧、镰刀）与具体器物（候姆皋弓、图1.02 那件手斧）在 work 类型里如何分开？
+    current: 都按 work，靠 sub_type 与"版本与存世"组的措辞区分
+    need: 第二章出现批量产品后，看是否需要在 work 下设 object_type 子类，或另立 type
+  - id: Q10
+    question: 岩画该按"遗址（place）"还是"图像（work）"建卡？
+    current: 已裁决（2026-12-02，见 00-config/domain-adaptation.yaml#Q10）——遗址建 place，图像不建 work 卡，类别论述归 term
+    need: 已了结；遗留的"一面洞壁算一件还是整窟算一件"本库不回答，因为不收图像层
+  - id: Q11
+    question: 印刷页码缺失（MinerU 导出无页码）如何记 location？
+    current: 用段落锚点 c01.s0x.p0y + 行号，印刷页留空
+    need: 拿到纸质版或 PDF 后补页码；在此之前任何"页码级"引注都不可写
+  - id: Q12
+    question: 本书书名与版本未确认，citation 怎么写才不失真？
+    current: 写"设计史（书名与版本待确认）"+ doc_id，并在 sources.yaml 标 unverified
+    need: 需要版权页或书名页；在此之前不得写成正式书目，也不得据内容反推版本

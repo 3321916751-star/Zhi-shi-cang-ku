@@ -1,0 +1,32 @@
+# 证据表 · sen-no-rikyu-tea-room
+# 生成：scripts/build_evidence.py（evidence_id / source_id / source_span / original_quote 不要手改）
+# 手填：field =「<字段组>/<项目>」，claim_scope = 五级之一
+# 空 field 或空 claim_scope 视为未登记，check_evidence.py 报 E。
+schema_version: 1
+kind: evidence-table
+ku_id: persons/sen-no-rikyu-tea-room.md
+ku_type: person
+doc_id: ch07-cultural-encounters
+independence_group: book_ch07-cultural-encounters
+evidence:
+- evidence_id: evd-sen-no-rikyu-tea-room-001
+  field: 创作过程/茶室
+  source_id: ch07-cultural-encounters
+  source_span: L492
+  original_quote: 千利休构想了一种独立的茶室，其中的一个房间可用来清洗茶具。
+  claim_scope: basic_fact
+  accessed_date: null
+- evidence_id: evd-sen-no-rikyu-tea-room-002
+  field: 创作过程/入口
+  source_id: ch07-cultural-encounters
+  source_span: L492
+  original_quote: 茶室有两个入口，一个为主人使用，一个为客人使用。
+  claim_scope: basic_fact
+  accessed_date: null
+- evidence_id: evd-sen-no-rikyu-tea-room-003
+  field: 创作过程/礼仪
+  source_id: ch07-cultural-encounters
+  source_span: L492
+  original_quote: 进行茶道时，因为门楣较低，客人要弯腰进入以示谦恭。
+  claim_scope: basic_fact
+  accessed_date: null

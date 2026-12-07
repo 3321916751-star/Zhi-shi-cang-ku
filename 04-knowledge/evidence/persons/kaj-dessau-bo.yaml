@@ -1,0 +1,39 @@
+# 证据表 · kaj-dessau-bo
+# 生成：scripts/build_evidence.py（evidence_id / source_id / source_span / original_quote 不要手改）
+# 手填：field =「<字段组>/<项目>」，claim_scope = 五级之一
+# 空 field 或空 claim_scope 视为未登记，check_evidence.py 报 E。
+schema_version: 1
+kind: evidence-table
+ku_id: persons/kaj-dessau-bo.md
+ku_type: person
+doc_id: ch26-scandinavia
+independence_group: book_ch26-scandinavia
+evidence:
+- evidence_id: evd-kaj-dessau-bo-001
+  field: 基本信息/性质
+  source_id: ch26-scandinavia
+  source_span: L178
+  original_quote: 卡耶·德绍（Kaj Dessau）在哥本哈根创建了BO（生活），这是一个贩卖室内家具和家居用品的零售店，对丹麦接受现代设计的进程产生了强烈的影响。
+  claim_scope: basic_fact
+  accessed_date: null
+- evidence_id: evd-kaj-dessau-bo-002
+  field: 创作过程/BO商店
+  source_id: ch26-scandinavia
+  source_span: L178
+  original_quote: 这家商店为提供一切家居用品：家具、室内装潢织物、陶瓷、玻璃和照明装置。
+  claim_scope: basic_fact
+  accessed_date: null
+- evidence_id: evd-kaj-dessau-bo-003
+  field: 创作过程/理念
+  source_id: ch26-scandinavia
+  source_span: L178
+  original_quote: 德绍基于他对包豪斯、德意志协会和英国设计与工业协会的了解，兑现承诺，以吸引人的价格销售那些精心设计的商品。
+  claim_scope: basic_fact
+  accessed_date: null
+- evidence_id: evd-kaj-dessau-bo-004
+  field: 创作过程/结局
+  source_id: ch26-scandinavia
+  source_span: L182
+  original_quote: 到1941年，BO通过其网格化的商品和创意的展品已经成为丹麦现代设计的重要推动者，但是由于1940年德国对丹麦的入侵，导致在那接下来的几年德绍关闭了他的商店。
+  claim_scope: basic_fact
+  accessed_date: null

@@ -1,0 +1,39 @@
+# 证据表 · paimio-chairs
+# 生成：scripts/build_evidence.py（evidence_id / source_id / source_span / original_quote 不要手改）
+# 手填：field =「<字段组>/<项目>」，claim_scope = 五级之一
+# 空 field 或空 claim_scope 视为未登记，check_evidence.py 报 E。
+schema_version: 1
+kind: evidence-table
+ku_id: works/paimio-chairs.md
+ku_type: work
+doc_id: ch26-scandinavia
+independence_group: book_ch26-scandinavia
+evidence:
+- evidence_id: evd-paimio-chairs-001
+  field: 基本信息/性质
+  source_id: ch26-scandinavia
+  source_span: L290
+  original_quote: 这种技术在奥托的拜米欧椅子上很明显，最简单的51号扶手椅，坐垫和靠背只由一片弯曲压合木组成，并由弯曲的层压桦木框架做支撑。
+  claim_scope: basic_fact
+  accessed_date: null
+- evidence_id: evd-paimio-chairs-002
+  field: 创作过程/41号
+  source_id: ch26-scandinavia
+  source_span: L290
+  original_quote: 更为人熟知的41号扶手椅基于相似的想法，坐垫和靠背采取更多弯曲的单张压合木板，而且椅背放得更低，使人感觉更加舒适。
+  claim_scope: basic_fact
+  accessed_date: null
+- evidence_id: evd-paimio-chairs-003
+  field: 创作过程/41号
+  source_id: ch26-scandinavia
+  source_span: L290
+  original_quote: 代替四条腿，框架支撑由闭合弯曲榉木构成，其有机形式使曲线形的胶合板更加完美（图26.15）。
+  claim_scope: basic_fact
+  accessed_date: null
+- evidence_id: evd-paimio-chairs-004
+  field: 创作过程/悬臂试验
+  source_id: ch26-scandinavia
+  source_span: L290
+  original_quote: 第三把椅子是奥托和柯霍勒的第一个悬臂扶手椅试验，他们用弯曲的层压桦木代替弹性钢管。
+  claim_scope: basic_fact
+  accessed_date: null

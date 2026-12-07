@@ -1,0 +1,88 @@
+# -*- coding: utf-8 -*- """第15章 分片1：简介、世界中心、拉美工业化背景、奥夫拉赫"""
+
+CARDS = [
+    dict(
+        slug="world-center-divide", title="世界中心与外围的分野", name_en="The world centre and its periphery",
+        type="term", sub_type="periodization", section="简介",
+        summary="记19世纪后期欧美工业文明制造出“世界中心”与世界其他地区的分野；中心由快速工业化国家组成并有中产阶级消费文化；最远的是靠出口原材料的殖民地和前工业化国家；拉美、日本、中国、奥斯曼帝国等较接近中心但缺少促进现代化的关键因素，工业发展很不稳定。",
+        desc_zh="本章记19世纪后期在欧洲和美国出现的工业文明制造出一种“世界中心”和世界其他地区之间的分野。“中心”由快速工业化的国家组成，这些国家出现了中产阶级消费文化。离中心最远的是殖民地和前工业化国家，它们全靠出口原材料过活；其中少数富人进口想要的产品，其他人将就使用自己生产的或通过国际贸易获得的东西。有一些国家、地区或帝国与工业化民族较为接近，从事松散的工业活动并开始生成初始消费阶级，但都缺少促进现代化的重要因素，工业发展很不稳定。拉丁美洲新建国家对现代化很感兴趣但缺乏经济和技术基础设施；日本想工业化并在国外搜寻发展模式；中国有出口制成品经验却无建立科技化工业生产的政令；奥斯曼帝国在军工和海军舰船上有产业优势但无广义消费文明的基础构架。",
+        desc_en="The chapter records that late-19th-century industrial civilisation in Europe and America created a divide between a 'world centre' and the rest of the world. The 'centre' consisted of rapidly industrialising nations with middle-class consumer cultures. Furthest out were colonies and pre-industrial countries living on raw-material exports, where a few rich people imported desired goods and others made do with local or traded products. Some countries, regions or empires were closer to the industrialised nations, undertaking loose industrial activity and forming incipient consumer classes, but lacking key ingredients of modernisation, so their industrial development was unstable. Latin America's new states wanted modernisation but lacked economic and technical infrastructure; Japan sought industrialisation and searched abroad for models; China exported manufactures but lacked the decree to build scientific industry; the Ottoman Empire had strengths in munitions and naval shipbuilding but no framework for a broad consumer civilisation.",
+        fields={
+            "题名": [["中文名", "世界中心与外围的分野"], ["英文名", "The world centre and its periphery"]],
+            "基本信息": [["时期", "19世纪后期"], ["中心", "快速工业化的欧美国家"], ["外围", "殖民地与前工业化国家"]],
+            "创作过程": [["中心特征", "中产阶级消费文化"], ["外围处境", "靠出口原材料，少数富人进口商品"], ["半外围", "拉美日本中国奥斯曼较接近但发展不稳定"]],
+            "评价与研究": [["定位", "理解19世纪后期全球工业化格局的框架"]],
+        },
+        relations=[["（本章未记可与既有知识元相接的直陈关系）", "—", "S1：本章未以登记谓词直陈其与既有知识元的关系，不造边（H6）"]],
+        quotes=[
+            dict(sq=[9, 0], field="题名/中文名", scope="basic_fact", claims=["题名/中文名", "题名/英文名", "基本信息/时期", "基本信息/中心", "创作过程/中心特征", "评价与研究/定位"]),
+            dict(sq=[9, 1], field="基本信息/外围", scope="basic_fact", claims=["基本信息/外围", "创作过程/外围处境"]),
+            dict(sq=[9, 5], field="创作过程/半外围", scope="basic_fact", claims=["创作过程/半外围"]),
+            dict(sq=[9, 8], field="创作过程/半外围", scope="source_claim", claims=[]),
+        ],
+    ),
+    dict(
+        slug="latin-america-independence", title="拉丁美洲独立与基础设施", name_en="Latin American independence and infrastructure",
+        type="event", sub_type="reform", section="简介",
+        summary="记1810年统治拉美300年的西班牙葡萄牙日薄西山，除古巴波多黎各外各国走向建立自己政权，南美分成十几个国家，巴西为葡殖民地；新领导人受启蒙运动启发建宪法却多创立高度集权政府；独立运动与脆弱经济形成对照，对公路铁路远程通讯需求显著，法国施耐德公司1890年与智利签约建约2000英里铁路以获取硝酸盐；外国政府公司1870年左右起投资，建电车煤气路灯电力网络，英国先控制拉美，1910年美国成最主要外部势力。",
+        desc_zh="本章记1810年统治拉丁美洲300年之久的西班牙和葡萄牙已日薄西山，殖民地精英受到鼓舞，除古巴和波多黎各外各国都在向建立自己政权方向前行；南美大陆分成十几个国家，遵循以前殖民划分，多为西班牙统治，最大的巴西是葡萄牙殖民地。新领导人受欧洲启蒙运动启发建立宪法，但往往创立高度集权政府，多由元首或政治强人主导。独立运动与脆弱经济形成鲜明对照，随着新生国家走向世界经济体系，对公路、铁路、远程通讯需求显著；原材料需从南美腹地运到城市和沿海转运欧洲，法国施耐德公司1890年与智利签约建约2000英里铁路，动机之一是获取制火药的硝酸盐。外国政府和公司1870年左右起投资，除铁路外在大城建有轨电车、煤气路灯和电力网络，换来利益保证和优惠；英国在19世纪大部分时间控制拉美，1910年美国成为最主要外部势力。",
+        desc_en="The chapter records that by 1810 Spain and Portugal, which had ruled Latin America for 300 years, were in decline; colonial elites moved towards independent governments everywhere except Cuba and Puerto Rico. The continent split into a dozen or more states following colonial divisions, mostly formerly Spanish, with Brazil the largest formerly Portuguese. Inspired by the Enlightenment, new leaders wrote constitutions but often created highly centralised governments led by strongmen. Independence contrasted with fragile economies; as new states entered the world economy, demand for roads, railways and telecommunications grew, with Schneider of France contracting in 1890 to build some 2,000 miles of railway in Chile to obtain nitrates for gunpowder. Foreign governments and firms invested from about 1870, building railways, trams, gas lighting and electricity networks in exchange for guarantees; Britain dominated Latin America for most of the century, with the United States the leading external power by 1910.",
+        fields={
+            "题名": [["中文名", "拉丁美洲独立与基础设施"], ["英文名", "Latin American independence and infrastructure"]],
+            "基本信息": [["独立", "1810年起西班牙葡萄牙殖民体系瓦解"], ["政治", "新建集权政府"], ["外部势力", "英国先，1910年美国为主"]],
+            "创作过程": [["独立运动", "除古巴波多黎各外各国建立政权"], ["基础设施", "公路铁路远程通讯需求显著"], ["铁路", "法国施耐德公司1890年与智利签约建2000英里"], ["外资", "1870年起投资建电车煤气路灯电网"]],
+            "评价与研究": [["定位", "独立后依赖外资与基础设施的拉美现代化路径"]],
+        },
+        relations=[["（本章未记可与既有知识元相接的直陈关系）", "—", "S1：本章未以登记谓词直陈其与既有知识元的关系，不造边（H6）"]],
+        quotes=[
+            dict(sq=[11, 0], field="题名/中文名", scope="basic_fact", claims=["题名/中文名", "题名/英文名", "基本信息/独立", "评价与研究/定位"]),
+            dict(sq=[11, 4], field="基本信息/政治", scope="basic_fact", claims=["基本信息/政治"]),
+            dict(sq=[13, 1], field="创作过程/基础设施", scope="basic_fact", claims=["创作过程/基础设施"]),
+            dict(sq=[13, 4], field="创作过程/铁路", scope="basic_fact", claims=["创作过程/铁路"]),
+            dict(sq=[15, 0], field="创作过程/外资", scope="basic_fact", claims=["创作过程/外资"]),
+            dict(sq=[15, 8], field="基本信息/外部势力", scope="basic_fact", claims=["基本信息/外部势力"]),
+        ],
+    ),
+    dict(
+        slug="obraje", title="奥夫拉赫", name_en="Obraje",
+        type="institution", sub_type="factory", section="简介",
+        summary="记最典型的殖民地工业企业是奥夫拉赫，可雇佣几百名工人；原为可上溯17世纪的殖民机构、一种血汗工厂，最早使用奴隶和偏远地区购买的劳工，殖民时代后改雇付薪工人多为新移民；核心产品是纺织，主要毛织品也有棉织品；纺织品是首批全国分销产品之一，有的销往国际市场；皮革也被加工成鞋围裙长裤缰绳皮带包桶等满足家用产业需求。",
+        desc_zh="本章记最典型的殖民地工业企业是奥夫拉赫（obraje），这种工厂可以雇佣几百名工人。奥夫拉赫原本是一种可上溯至17世纪的殖民机构，一种血汗工厂，最早时使用奴隶和在偏远地区购买的劳工。在殖民时代之后，这些工厂开始雇佣付薪工人，其中许多都是新移民。它们的核心产品是纺织，主要是毛织品，但棉织品也有一定比重。纺织品是首批全国分销的产品之一，有的还销往地区外的国际市场。此外，皮革也被加工制成各种产品以满足家用或产业需求，包括鞋子、围裙和长裤，以及养马用的缰绳、皮带、包和桶。",
+        desc_en="The chapter records that the most typical colonial industrial enterprise was the obraje, a factory employing several hundred workers. Originally a colonial institution dating to the 17th century, a kind of sweatshop, it first used slaves and labourers bought in remote areas; after the colonial era it hired wage workers, many of them new immigrants. Its core product was textiles, mainly woollen but with some cotton. Textiles were among the first goods distributed nationally, some reaching international markets. Leather was also processed into products for domestic or industrial use, including shoes, aprons and trousers, and harnesses, belts, bags and buckets for horses.",
+        fields={
+            "题名": [["中文名", "奥夫拉赫"], ["英文名", "Obraje"]],
+            "基本信息": [["性质", "殖民地工业企业与血汗工厂"], ["规模", "可雇佣几百名工人"], ["起源", "可上溯17世纪"]],
+            "创作过程": [["劳工", "最初用奴隶，殖民时代后雇付薪工人"], ["纺织", "核心产品毛织品与棉织品，首批全国分销"], ["皮革", "加工成鞋围裙长裤缰绳皮带包桶"]],
+            "评价与研究": [["定位", "拉美殖民工业向现代工厂过渡的典型"]],
+        },
+        relations=[["（本章未记可与既有知识元相接的直陈关系）", "—", "S1：本章未以登记谓词直陈其与既有知识元的关系，不造边（H6）"]],
+        quotes=[
+            dict(sq=[21, 0], field="题名/中文名", scope="basic_fact", claims=["题名/中文名", "题名/英文名", "基本信息/性质", "基本信息/规模", "评价与研究/定位"]),
+            dict(sq=[21, 1], field="基本信息/起源", scope="basic_fact", claims=["基本信息/起源"]),
+            dict(sq=[21, 2], field="创作过程/劳工", scope="basic_fact", claims=["创作过程/劳工"]),
+            dict(sq=[21, 3], field="创作过程/纺织", scope="basic_fact", claims=["创作过程/纺织"]),
+            dict(sq=[21, 5], field="创作过程/皮革", scope="basic_fact", claims=["创作过程/皮革"]),
+        ],
+    ),
+    dict(
+        slug="latin-america-consumer-goods", title="拉美消费品与本地制造", name_en="Consumer goods and local manufacture in Latin America",
+        type="term", sub_type="periodization", section="简介",
+        summary="记有些工厂生产农业马车，其他生产陶器瓷器玻璃，购买者主要是下层民众和19世纪后期出现的中产阶级；这些物件非设计师创造，遵循工艺品传统后转型于大中型工业系统；1870年后因国外投资增多和工厂难与进口竞争经济深刻变化；新兴城市中产阶级买不起昂贵进口家具，需要国产媲美产品，如巴西里约的Fabrica Progresso a Vapor等本地供货；20世纪初巴西阿根廷墨西哥成拉美首屈一指工业国。",
+        desc_zh="本章记有些工厂生产供小规模农业使用的马车，而其他工厂生产陶器、瓷器和玻璃，主要购买者是下层民众以及19世纪后期出现的中产阶级。这些物件并不是由设计师创造的，它们遵循工艺品的传统做法，而后转型于大中型工业生产系统。1870年后拉丁美洲经济经历深刻变化，主要由于国外投资增多以及一些工厂无法与不断增长的进口竞争；有些新企业得以建立并创出本地产品牌子，如啤酒厂和面粉厂。尽管工厂越办越大、生产越来越机械化，许多中小型作坊和工厂仍生存甚至拓展产品范围，因为消费市场不断增长；新兴城市中产阶级买不起昂贵进口家具，需要国产能媲美的产品，如巴西家具由里约热内卢的Fabrica Progresso a Vapor和Moreiro Carval（等本地生产商）供货。到20世纪初，巴西、阿根廷和墨西哥成为拉美首屈一指的工业国，而哥伦比亚等国制造业仅占很小比重。",
+        desc_en="The chapter records that some factories made carts for small-scale farming while others produced pottery, porcelain and glass, bought mainly by lower classes and the middle class emerging in the later 19th century. These objects were not created by designers but followed craft traditions before transitioning to large and medium industrial systems. After 1870 Latin America's economy changed deeply owing to increased foreign investment and factories unable to compete with imports; some new enterprises established local brands such as breweries and flour mills. As factories grew and mechanised, many small and medium workshops survived and expanded because consumer markets grew; the new urban middle class could not afford expensive imported furniture and wanted local equivalents, as in Brazil where furniture came from local producers such as Rio's Fabrica Progresso a Vapor and Moreiro Carval. By the early 20th century Brazil, Argentina and Mexico were Latin America's leading industrial nations, while manufacturing remained a small share in countries like Colombia.",
+        fields={
+            "题名": [["中文名", "拉美消费品与本地制造"], ["英文名", "Consumer goods and local manufacture in Latin America"]],
+            "基本信息": [["产品", "马车陶器瓷器玻璃"], ["购买者", "下层民众与新兴中产阶级"], ["时期", "19世纪后期至20世纪初"]],
+            "创作过程": [["工艺传统", "非设计师创造，遵循工艺品传统"], ["经济变化", "1870年后外资增多与进口竞争"], ["本地品牌", "中产阶级需要国产媲美产品"], ["工业国", "巴西阿根廷墨西哥居拉美首位"]],
+            "评价与研究": [["定位", "进口替代与本土消费市场驱动下的拉美制造"]],
+        },
+        relations=[["（本章未记可与既有知识元相接的直陈关系）", "—", "S1：本章未以登记谓词直陈其与既有知识元的关系，不造边（H6）"]],
+        quotes=[
+            dict(sq=[23, 0], field="题名/中文名", scope="basic_fact", claims=["题名/中文名", "题名/英文名", "基本信息/产品", "基本信息/购买者", "评价与研究/定位"]),
+            dict(sq=[23, 1], field="创作过程/工艺传统", scope="basic_fact", claims=["创作过程/工艺传统"]),
+            dict(sq=[23, 2], field="创作过程/经济变化", scope="basic_fact", claims=["创作过程/经济变化"]),
+            dict(sq=[23, 5], field="创作过程/本地品牌", scope="basic_fact", claims=["创作过程/本地品牌"]),
+            dict(sq=[23, 7], field="创作过程/工业国", scope="basic_fact", claims=["创作过程/工业国", "基本信息/时期"]),
+        ],
+    ),
+]

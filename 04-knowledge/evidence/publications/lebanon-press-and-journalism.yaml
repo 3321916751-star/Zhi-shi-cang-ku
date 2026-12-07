@@ -1,0 +1,39 @@
+# 证据表 · lebanon-press-and-journalism
+# 生成：scripts/build_evidence.py（evidence_id / source_id / source_span / original_quote 不要手改）
+# 手填：field =「<字段组>/<项目>」，claim_scope = 五级之一
+# 空 field 或空 claim_scope 视为未登记，check_evidence.py 报 E。
+schema_version: 1
+kind: evidence-table
+ku_id: publications/lebanon-press-and-journalism.md
+ku_type: publication
+doc_id: ch32-middle-east
+independence_group: book_ch32-middle-east
+evidence:
+- evidence_id: evd-lebanon-press-and-journalism-001
+  field: 创作过程/中心
+  source_id: ch32-middle-east
+  source_span: L866
+  original_quote: 除了在印刷业和书籍出版方面独占鳌头，黎巴嫩也是19世纪末重要的阿拉伯新闻业中心之一。
+  claim_scope: basic_fact
+  accessed_date: null
+- evidence_id: evd-lebanon-press-and-journalism-002
+  field: 创作过程/散文
+  source_id: ch32-middle-east
+  source_span: L866
+  original_quote: 布斯塔尼（Butrus al-Bustani，马龙派基督徒）等人帮助创建了现代新闻业的阿拉伯散文。
+  claim_scope: basic_fact
+  accessed_date: null
+- evidence_id: evd-lebanon-press-and-journalism-003
+  field: 创作过程/报纸
+  source_id: ch32-middle-east
+  source_span: L866
+  original_quote: 1880年至1908年，黎巴嫩出版商出版了297份报纸，虽然只有68份保持在黎巴嫩发行，其他的报纸大部分都在别的国家发行。
+  claim_scope: basic_fact
+  accessed_date: null
+- evidence_id: evd-lebanon-press-and-journalism-004
+  field: 创作过程/叙利亚
+  source_id: ch32-middle-east
+  source_span: L866
+  original_quote: 在叙利亚，只有一小部分报纸在这段时间发行，不过在这两个地区，埃及报纸皆被广泛阅读。
+  claim_scope: basic_fact
+  accessed_date: null

@@ -1,0 +1,32 @@
+# 证据表 · josep-renau-poster
+# 生成：scripts/build_evidence.py（evidence_id / source_id / source_span / original_quote 不要手改）
+# 手填：field =「<字段组>/<项目>」，claim_scope = 五级之一
+# 空 field 或空 claim_scope 视为未登记，check_evidence.py 报 E。
+schema_version: 1
+kind: evidence-table
+ku_id: persons/josep-renau-poster.md
+ku_type: person
+doc_id: ch29-latin-america-caribbean
+independence_group: book_ch29-latin-america-caribbean
+evidence:
+- evidence_id: evd-josep-renau-poster-001
+  field: 基本信息/身份
+  source_id: ch29-latin-america-caribbean
+  source_span: L335
+  original_quote: 该风格主要由因西班牙内战而作为难民移民至墨西哥的约瑟夫·雷诺（Josep Renau, 1907—1982）塑造，同时也吸收了来自其他西班牙艺术家的影响。
+  claim_scope: basic_fact
+  accessed_date: null
+- evidence_id: evd-josep-renau-poster-002
+  field: 创作过程/影响
+  source_id: ch29-latin-america-caribbean
+  source_span: L335
+  original_quote: 雷诺曾受约翰·哈特菲尔德（John Heartfield）的照片蒙太奇技术、各类先锋艺术家充满棱角的绘画风格以及俄罗斯先锋派平面设计的影响。
+  claim_scope: basic_fact
+  accessed_date: null
+- evidence_id: evd-josep-renau-poster-003
+  field: 创作过程/方法
+  source_id: ch29-latin-america-caribbean
+  source_span: L335
+  original_quote: 虽然这些影响在他的电影海报中并没有大张旗鼓地显现出来，但它们确实潜移默化地影响了他的海报设计方式：将海报视为一个整体，而不仅是饰以字体的插画。
+  claim_scope: basic_fact
+  accessed_date: null

@@ -1,0 +1,25 @@
+# 证据表 · postwar-foreign-companies-india
+# 生成：scripts/build_evidence.py（evidence_id / source_id / source_span / original_quote 不要手改）
+# 手填：field =「<字段组>/<项目>」，claim_scope = 五级之一
+# 空 field 或空 claim_scope 视为未登记，check_evidence.py 报 E。
+schema_version: 1
+kind: evidence-table
+ku_id: terms/postwar-foreign-companies-india.md
+ku_type: term
+doc_id: ch34-asia-india-burma
+independence_group: book_ch34-asia-india-burma
+evidence:
+- evidence_id: evd-postwar-foreign-companies-india-001
+  field: 创作过程/吸引
+  source_id: ch34-asia-india-burma
+  source_span: L187
+  original_quote: 在一战即将结束的时候，印度中产阶级狂热的消费倾向吸引了海外众多大型公司前来设厂或拓展营销业务。
+  claim_scope: basic_fact
+  accessed_date: null
+- evidence_id: evd-postwar-foreign-companies-india-002
+  field: 创作过程/公司
+  source_id: ch34-asia-india-burma
+  source_span: L187
+  original_quote: 在英国的企业中，联合利华饼干厂（Lever and Associated Biscuit Manufacturers）旨在单独销售肥皂和饼干，捷克的巴塔公司（Bata）则致力于与本地的制革工厂和制鞋市场展开竞争，邓禄普（Dunlop）专注于轮胎制造，而通用电气（General Electric）与菲利普（Philips）则售卖灯泡，柯达（Kodak）也面对印度正处于上升期的中产阶级展开了相机的销售活动。
+  claim_scope: basic_fact
+  accessed_date: null

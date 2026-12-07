@@ -1,0 +1,39 @@
+# 证据表 · french-rail-design
+# 生成：scripts/build_evidence.py（evidence_id / source_id / source_span / original_quote 不要手改）
+# 手填：field =「<字段组>/<项目>」，claim_scope = 五级之一
+# 空 field 或空 claim_scope 视为未登记，check_evidence.py 报 E。
+schema_version: 1
+kind: evidence-table
+ku_id: events/french-rail-design.md
+ku_type: event
+doc_id: ch22-france
+independence_group: book_ch22-france
+evidence:
+- evidence_id: evd-french-rail-design-001
+  field: 基本信息/性质
+  source_id: ch22-france
+  source_span: L178
+  original_quote: 两次世界大战之间，法国少有的复杂设计项目之一是拉乌尔·多特里（Raoul Dautry, 1880—1951）在20世纪20年代后期为法国国家铁路所做的火车设计。
+  claim_scope: basic_fact
+  accessed_date: null
+- evidence_id: evd-french-rail-design-002
+  field: 创作过程/团队
+  source_id: ch22-france
+  source_span: L178
+  original_quote: 他们努力的成果的一部分是一套复杂的铁路设计策略，多特里和帕孔聘请了知名海报设计师A.M.卡桑德拉、皮埃尔·菲克斯-马尔索（Pierre Fix-Masseau, 1869—1967）和J.P.朱诺（生卒不详）宣传铁路。
+  claim_scope: basic_fact
+  accessed_date: null
+- evidence_id: evd-french-rail-design-003
+  field: 创作过程/成果
+  source_id: ch22-france
+  source_span: L178
+  original_quote: 帕孔重新设计了1931年到1932年的241-101 Etat火车，它成为法国火车的模板，尽管和美国设计师诺曼·贝尔·盖迪斯仅仅一年后在经典著作《地平线》中提出的火车相比，它大大缺乏火车应有的流线型。
+  claim_scope: basic_fact
+  accessed_date: null
+- evidence_id: evd-french-rail-design-004
+  field: 评价与研究/评价
+  source_id: ch22-france
+  source_span: L180
+  original_quote: 遗憾的是，战后这个项目没能得到同样的关注。
+  claim_scope: basic_fact
+  accessed_date: null

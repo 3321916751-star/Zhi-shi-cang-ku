@@ -1,0 +1,39 @@
+# 证据表 · henry-dreyfuss-function
+# 生成：scripts/build_evidence.py（evidence_id / source_id / source_span / original_quote 不要手改）
+# 手填：field =「<字段组>/<项目>」，claim_scope = 五级之一
+# 空 field 或空 claim_scope 视为未登记，check_evidence.py 报 E。
+schema_version: 1
+kind: evidence-table
+ku_id: persons/henry-dreyfuss-function.md
+ku_type: person
+doc_id: ch28-united-states
+independence_group: book_ch28-united-states
+evidence:
+- evidence_id: evd-henry-dreyfuss-function-001
+  field: 创作过程/取向
+  source_id: ch28-united-states
+  source_span: L287
+  original_quote: 尽管亨利·德雷夫斯（Henry Dreyfuss, 1904—1972）曾作为一名舞台设计师在贝尔·盖迪斯手下工作，但他更愿意考虑制造商客户的需求，拒绝简单的风格方案，重视产品的功能。
+  claim_scope: basic_fact
+  accessed_date: null
+- evidence_id: evd-henry-dreyfuss-function-002
+  field: 创作过程/同侪
+  source_id: ch28-united-states
+  source_span: L287
+  original_quote: 来自法国的移民雷蒙德·罗维（Raymond Loewy, 1893—1986）和沃尔特·道文·提革一样，开始是插图画家。
+  claim_scope: basic_fact
+  accessed_date: null
+- evidence_id: evd-henry-dreyfuss-function-003
+  field: 创作过程/同侪
+  source_id: ch28-united-states
+  source_span: L287
+  original_quote: 罗维也曾受过电力工程师的教育，他在为《时尚》（Vogue）、《时尚芭莎》（Harper's Bazaar）以及《萨克斯第五大道》（Saks Fifth Avenue）等杂志设计插图时，将法国的装饰艺术风格带入作品中，而提革在成为工业设计师前，长期为卡尔金斯 & 霍尔登广告公司担任广告艺术家。
+  claim_scope: basic_fact
+  accessed_date: null
+- evidence_id: evd-henry-dreyfuss-function-004
+  field: 创作过程/同侪
+  source_id: ch28-united-states
+  source_span: L287
+  original_quote: 作为插画家，提革以设计装饰花边而出名，这是基于他对动态韵律和法国古典装饰图案的研究。
+  claim_scope: basic_fact
+  accessed_date: null

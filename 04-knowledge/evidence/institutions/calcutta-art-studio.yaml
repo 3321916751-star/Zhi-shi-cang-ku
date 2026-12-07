@@ -1,0 +1,46 @@
+# 证据表 · calcutta-art-studio
+# 生成：scripts/build_evidence.py（evidence_id / source_id / source_span / original_quote 不要手改）
+# 手填：field =「<字段组>/<项目>」，claim_scope = 五级之一
+# 空 field 或空 claim_scope 视为未登记，check_evidence.py 报 E。
+schema_version: 1
+kind: evidence-table
+ku_id: institutions/calcutta-art-studio.md
+ku_type: institution
+doc_id: ch16-asia-africa-preindustrial
+independence_group: book_ch16-asia-africa-preindustrial
+evidence:
+- evidence_id: evd-calcutta-art-studio-001
+  field: 题名/中文名
+  source_id: ch16-asia-africa-preindustrial
+  source_span: L144
+  original_quote: 艺术家安纳达·普拉萨·巴各吉（Annada Prasad Bagchi, 1849—1905年）是加尔各答艺术学院的毕业生，现为学校教授。
+  claim_scope: basic_fact
+  accessed_date: null
+- evidence_id: evd-calcutta-art-studio-002
+  field: 题名/中文名
+  source_id: ch16-asia-africa-preindustrial
+  source_span: L162
+  original_quote: 吉同他的几名学生一起成立了加尔各答艺术工作室。
+  claim_scope: basic_fact
+  accessed_date: null
+- evidence_id: evd-calcutta-art-studio-003
+  field: 创作过程/主题
+  source_id: ch16-asia-africa-preindustrial
+  source_span: L162
+  original_quote: 专注于廉价的广泛受欢迎的神话主题绘画作品，工作室的主题表达的是印度教的神和女神。
+  claim_scope: basic_fact
+  accessed_date: null
+- evidence_id: evd-calcutta-art-studio-004
+  field: 创作过程/媒介
+  source_id: ch16-asia-africa-preindustrial
+  source_span: L162
+  original_quote: 平版印刷因其画面色彩丰富，已替代了木版和金属雕刻，成为流行图像主要的印刷媒介。
+  claim_scope: basic_fact
+  accessed_date: null
+- evidence_id: evd-calcutta-art-studio-005
+  field: 创作过程/产品
+  source_id: ch16-asia-africa-preindustrial
+  source_span: L162
+  original_quote: 除绘画外，加尔各答艺术学校还为学校的孩子们制作了装饰有孟加拉语装饰字母的肖像画、书籍插图和临摹书（彩图55）。
+  claim_scope: basic_fact
+  accessed_date: null

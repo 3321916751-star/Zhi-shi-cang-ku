@@ -1,0 +1,564 @@
+schema_version: 1
+kind: evidence-fill
+note: 键：ku_id → evidence_id → [field, claim_scope]；由 scripts/make_cards.py 生成，可人工修订。
+fill:
+  events/bloody-sunday.md:
+    evd-bloody-sunday-001:
+    - 基本信息/时间
+    - basic_fact
+    evd-bloody-sunday-002:
+    - 创作过程/经过
+    - basic_fact
+  publications/gadfly-journal.md:
+    evd-gadfly-journal-001:
+    - 基本信息/创办背景
+    - basic_fact
+    evd-gadfly-journal-002:
+    - 创作过程/表现手段
+    - basic_fact
+    evd-gadfly-journal-003:
+    - 创作过程/视觉特征
+    - basic_fact
+    evd-gadfly-journal-004:
+    - 评价与研究/结局
+    - basic_fact
+  persons/ilya-repin.md:
+    evd-ilya-repin-001:
+    - 创作过程/身份
+    - basic_fact
+  persons/valentin-serov.md:
+    evd-valentin-serov-001:
+    - 创作过程/身份
+    - basic_fact
+    evd-valentin-serov-002:
+    - 创作过程/团体
+    - basic_fact
+  institutions/world-of-art.md:
+    evd-world-of-art-001:
+    - 基本信息/性质
+    - basic_fact
+    evd-world-of-art-002:
+    - 创作过程/成员
+    - basic_fact
+  persons/boris-kustodiev.md:
+    evd-boris-kustodiev-001:
+    - 基本信息/所属团体
+    - basic_fact
+    evd-boris-kustodiev-002:
+    - 创作过程/后期
+    - basic_fact
+  events/october-revolution.md:
+    evd-october-revolution-001:
+    - 基本信息/时间
+    - basic_fact
+    evd-october-revolution-002:
+    - 基本信息/领导
+    - basic_fact
+    evd-october-revolution-003:
+    - 创作过程/过程
+    - basic_fact
+  persons/lenin.md:
+    evd-lenin-001:
+    - 基本信息/身份
+    - basic_fact
+    evd-lenin-002:
+    - 创作过程/政治举措
+    - basic_fact
+    evd-lenin-003:
+    - 基本信息/艺术偏好
+    - basic_fact
+    evd-lenin-004:
+    - 创作过程/文化举措
+    - basic_fact
+    evd-lenin-005:
+    - 创作过程/经济举措
+    - basic_fact
+  institutions/narkompros.md:
+    evd-narkompros-001:
+    - 基本信息/性质
+    - basic_fact
+    evd-narkompros-002:
+    - 创作过程/下属机构
+    - basic_fact
+    evd-narkompros-003:
+    - 评价与研究/业绩
+    - basic_fact
+  institutions/vsenkha.md:
+    evd-vsenkha-001:
+    - 基本信息/性质
+    - basic_fact
+    evd-vsenkha-002:
+    - 创作过程/下属机构
+    - basic_fact
+    evd-vsenkha-003:
+    - 创作过程/规模
+    - basic_fact
+  works/hammer-and-sickle.md:
+    evd-hammer-and-sickle-001:
+    - 基本信息/性质
+    - basic_fact
+    evd-hammer-and-sickle-002:
+    - 基本信息/公布时间
+    - basic_fact
+    evd-hammer-and-sickle-003:
+    - 创作过程/变更
+    - basic_fact
+    evd-hammer-and-sickle-004:
+    - 评价与研究/定位
+    - basic_fact
+  events/monumental-propaganda.md:
+    evd-monumental-propaganda-001:
+    - 基本信息/时间
+    - basic_fact
+    evd-monumental-propaganda-002:
+    - 评价与研究/艺术取向
+    - basic_fact
+  terms/lubok-poster.md:
+    evd-lubok-poster-001:
+    - 基本信息/性质
+    - basic_fact
+    evd-lubok-poster-002:
+    - 创作过程/形式
+    - basic_fact
+  persons/alexander-apsit.md:
+    evd-alexander-apsit-001:
+    - 基本信息/生卒
+    - basic_fact
+    evd-alexander-apsit-002:
+    - 创作过程/题材
+    - basic_fact
+    evd-alexander-apsit-003:
+    - 评价与研究/事迹
+    - basic_fact
+  persons/dmitry-moor.md:
+    evd-dmitry-moor-001:
+    - 基本信息/生卒
+    - basic_fact
+    evd-dmitry-moor-002:
+    - 创作过程/技术
+    - basic_fact
+    evd-dmitry-moor-003:
+    - 评价与研究/参照
+    - basic_fact
+  persons/viktor-deni.md:
+    evd-viktor-deni-001:
+    - 基本信息/身份
+    - basic_fact
+    evd-viktor-deni-002:
+    - 创作过程/风格
+    - basic_fact
+    evd-viktor-deni-003:
+    - 创作过程/合作
+    - basic_fact
+  works/rosta-windows.md:
+    evd-rosta-windows-001:
+    - 基本信息/发起
+    - basic_fact
+    evd-rosta-windows-002:
+    - 创作过程/形式
+    - basic_fact
+    evd-rosta-windows-003:
+    - 评价与研究/创意来源
+    - basic_fact
+    evd-rosta-windows-004:
+    - 评价与研究/创意来源
+    - basic_fact
+  persons/mikhail-cheremnykh.md:
+    evd-mikhail-cheremnykh-001:
+    - 创作过程/贡献
+    - basic_fact
+  works/agitation-train.md:
+    evd-agitation-train-001:
+    - 基本信息/代表
+    - basic_fact
+    evd-agitation-train-002:
+    - 创作过程/装备
+    - basic_fact
+    evd-agitation-train-003:
+    - 评价与研究/效果
+    - basic_fact
+  terms/agit-porcelain.md:
+    evd-agit-porcelain-001:
+    - 基本信息/性质
+    - basic_fact
+    evd-agit-porcelain-002:
+    - 创作过程/生产
+    - basic_fact
+    evd-agit-porcelain-003:
+    - 评价与研究/定位
+    - basic_fact
+  terms/agitprop.md:
+    evd-agitprop-001:
+    - 基本信息/性质
+    - basic_fact
+    evd-agitprop-002:
+    - 创作过程/机构
+    - basic_fact
+    evd-agitprop-003:
+    - 评价与研究/终止
+    - basic_fact
+  institutions/vitebsk-art-institute.md:
+    evd-vitebsk-art-institute-001:
+    - 基本信息/性质
+    - basic_fact
+    evd-vitebsk-art-institute-002:
+    - 创作过程/代表人物
+    - basic_fact
+    evd-vitebsk-art-institute-003:
+    - 创作过程/代表人物
+    - basic_fact
+  persons/kazimir-malevich.md:
+    evd-kazimir-malevich-001:
+    - 基本信息/生卒
+    - basic_fact
+    evd-kazimir-malevich-002:
+    - 创作过程/作品
+    - basic_fact
+    evd-kazimir-malevich-003:
+    - 评价与研究/艺术观
+    - basic_fact
+  works/black-square.md:
+    evd-black-square-001:
+    - 基本信息/作者
+    - basic_fact
+    evd-black-square-002:
+    - 评价与研究/含义
+    - basic_fact
+  terms/suprematism.md:
+    evd-suprematism-001:
+    - 基本信息/创始人
+    - basic_fact
+    evd-suprematism-002:
+    - 创作过程/艺术语言
+    - basic_fact
+    evd-suprematism-003:
+    - 评价与研究/应用
+    - basic_fact
+  persons/el-lissitzky.md:
+    evd-el-lissitzky-001:
+    - 基本信息/生卒
+    - basic_fact
+    evd-el-lissitzky-002:
+    - 创作过程/创造
+    - basic_fact
+    evd-el-lissitzky-003:
+    - 创作过程/作品
+    - basic_fact
+    evd-el-lissitzky-004:
+    - 评价与研究/定位
+    - basic_fact
+  terms/proun.md:
+    evd-proun-001:
+    - 基本信息/创造者
+    - basic_fact
+    evd-proun-002:
+    - 创作过程/延伸
+    - basic_fact
+  works/red-wedge-poster.md:
+    evd-red-wedge-poster-001:
+    - 基本信息/作者
+    - basic_fact
+    evd-red-wedge-poster-002:
+    - 创作过程/图像
+    - basic_fact
+  publications/about-two-squares.md:
+    evd-about-two-squares-001:
+    - 基本信息/作者/设计
+    - basic_fact
+    evd-about-two-squares-002:
+    - 基本信息/出版
+    - basic_fact
+    evd-about-two-squares-003:
+    - 创作过程/设计方法
+    - basic_fact
+  institutions/izo-art-department.md:
+    evd-izo-art-department-001:
+    - 基本信息/性质
+    - basic_fact
+    evd-izo-art-department-002:
+    - 创作过程/职责
+    - basic_fact
+    evd-izo-art-department-003:
+    - 评价与研究/地位
+    - basic_fact
+    evd-izo-art-department-004:
+    - 创作过程/目标
+    - basic_fact
+  institutions/inkhuk.md:
+    evd-inkhuk-001:
+    - 基本信息/性质
+    - basic_fact
+    evd-inkhuk-002:
+    - 创作过程/研究转向
+    - basic_fact
+    evd-inkhuk-003:
+    - 创作过程/事件
+    - basic_fact
+  institutions/constructivism-first-group.md:
+    evd-constructivism-first-group-001:
+    - 基本信息/组建
+    - basic_fact
+    evd-constructivism-first-group-002:
+    - 创作过程/成员
+    - basic_fact
+    evd-constructivism-first-group-003:
+    - 创作过程/主张
+    - basic_fact
+    evd-constructivism-first-group-004:
+    - 评价与研究/成果
+    - basic_fact
+  publications/alexei-gan-constructivism-manifesto.md:
+    evd-alexei-gan-constructivism-manifesto-001:
+    - 基本信息/作者
+    - basic_fact
+    evd-alexei-gan-constructivism-manifesto-002:
+    - 创作过程/封面
+    - basic_fact
+  persons/alexander-rodchenko.md:
+    evd-alexander-rodchenko-001:
+    - 基本信息/生卒
+    - basic_fact
+    evd-alexander-rodchenko-002:
+    - 创作过程/设计
+    - basic_fact
+    evd-alexander-rodchenko-003:
+    - 评价与研究/设计观
+    - basic_fact
+  works/tatlin-tower.md:
+    evd-tatlin-tower-001:
+    - 基本信息/作者
+    - basic_fact
+    evd-tatlin-tower-002:
+    - 基本信息/展出
+    - basic_fact
+    evd-tatlin-tower-003:
+    - 创作过程/结构
+    - basic_fact
+    evd-tatlin-tower-004:
+    - 创作过程/旋转
+    - basic_fact
+    evd-tatlin-tower-005:
+    - 评价与研究/定位
+    - basic_fact
+  persons/vladimir-tatlin.md:
+    evd-vladimir-tatlin-001:
+    - 基本信息/生卒
+    - basic_fact
+    evd-vladimir-tatlin-002:
+    - 创作过程/设计
+    - basic_fact
+    evd-vladimir-tatlin-003:
+    - 评价与研究/风格
+    - basic_fact
+  events/new-economic-policy.md:
+    evd-new-economic-policy-001:
+    - 基本信息/时间
+    - basic_fact
+    evd-new-economic-policy-002:
+    - 创作过程/内容
+    - basic_fact
+    evd-new-economic-policy-003:
+    - 创作过程/影响
+    - basic_fact
+  events/goelro.md:
+    evd-goelro-001:
+    - 基本信息/性质
+    - basic_fact
+    evd-goelro-002:
+    - 创作过程/成效
+    - basic_fact
+  institutions/vkhutemas.md:
+    evd-vkhutemas-001:
+    - 基本信息/性质
+    - basic_fact
+    evd-vkhutemas-002:
+    - 创作过程/前身
+    - basic_fact
+    evd-vkhutemas-003:
+    - 创作过程/院系
+    - basic_fact
+    evd-vkhutemas-004:
+    - 评价与研究/关闭
+    - basic_fact
+  persons/vladimir-favorsky.md:
+    evd-vladimir-favorsky-001:
+    - 基本信息/生卒
+    - basic_fact
+    evd-vladimir-favorsky-002:
+    - 创作过程/教学
+    - basic_fact
+    evd-vladimir-favorsky-003:
+    - 评价与研究/立场
+    - basic_fact
+  persons/pavel-novitsky.md:
+    evd-pavel-novitsky-001:
+    - 基本信息/生卒
+    - basic_fact
+    evd-pavel-novitsky-002:
+    - 创作过程/举措
+    - basic_fact
+  works/bykov-bookshelf.md:
+    evd-bykov-bookshelf-001:
+    - 基本信息/设计者
+    - basic_fact
+    evd-bykov-bookshelf-002:
+    - 评价与研究/定位
+    - basic_fact
+  works/workers-club-model.md:
+    evd-workers-club-model-001:
+    - 基本信息/设计者
+    - basic_fact
+    evd-workers-club-model-002:
+    - 创作过程/功能
+    - basic_fact
+    evd-workers-club-model-003:
+    - 创作过程/风格
+    - basic_fact
+  institutions/stretpanova-popova-workshop.md:
+    evd-stretpanova-popova-workshop-001:
+    - 基本信息/性质
+    - basic_fact
+    evd-stretpanova-popova-workshop-002:
+    - 创作过程/设计
+    - basic_fact
+    evd-stretpanova-popova-workshop-003:
+    - 评价与研究/定位
+    - basic_fact
+  persons/varvara-stepanova.md:
+    evd-varvara-stepanova-001:
+    - 基本信息/生卒
+    - basic_fact
+    evd-varvara-stepanova-002:
+    - 创作过程/理论
+    - basic_fact
+    evd-varvara-stepanova-003:
+    - 创作过程/作品
+    - basic_fact
+  persons/liubov-popova.md:
+    evd-liubov-popova-001:
+    - 基本信息/生卒
+    - basic_fact
+    evd-liubov-popova-002:
+    - 创作过程/舞台设计
+    - basic_fact
+  publications/present-day-dress.md:
+    evd-present-day-dress-001:
+    - 基本信息/作者
+    - basic_fact
+    evd-present-day-dress-002:
+    - 创作过程/主张
+    - basic_fact
+    evd-present-day-dress-003:
+    - 评价与研究/分类
+    - basic_fact
+  persons/nadezhda-lamanova.md:
+    evd-nadezhda-lamanova-001:
+    - 基本信息/生卒
+    - basic_fact
+    evd-nadezhda-lamanova-002:
+    - 创作过程/设计
+    - basic_fact
+  works/suprematist-ceramics.md:
+    evd-suprematist-ceramics-001:
+    - 基本信息/地点
+    - basic_fact
+    evd-suprematist-ceramics-002:
+    - 创作过程/方法
+    - basic_fact
+    evd-suprematist-ceramics-003:
+    - 创作过程/设计者
+    - basic_fact
+  persons/dziga-vertov.md:
+    evd-dziga-vertov-001:
+    - 基本信息/生卒
+    - basic_fact
+    evd-dziga-vertov-002:
+    - 创作过程/作品
+    - basic_fact
+    evd-dziga-vertov-003:
+    - 创作过程/观点
+    - basic_fact
+  publications/kino-pravda.md:
+    evd-kino-pravda-001:
+    - 基本信息/作者
+    - basic_fact
+    evd-kino-pravda-002:
+    - 创作过程/字幕设计
+    - basic_fact
+    evd-kino-pravda-003:
+    - 评价与研究/定位
+    - basic_fact
+  persons/vsevolod-meyerhold.md:
+    evd-vsevolod-meyerhold-001:
+    - 基本信息/生卒
+    - basic_fact
+    evd-vsevolod-meyerhold-002:
+    - 创作过程/贡献
+    - basic_fact
+    evd-vsevolod-meyerhold-003:
+    - 创作过程/合作
+    - basic_fact
+  terms/biomechanics.md:
+    evd-biomechanics-001:
+    - 基本信息/发明者
+    - basic_fact
+    evd-biomechanics-002:
+    - 创作过程/方法
+    - basic_fact
+  events/ieropolis-exhibition.md:
+    evd-ieropolis-exhibition-001:
+    - 基本信息/时间
+    - basic_fact
+    evd-ieropolis-exhibition-002:
+    - 创作过程/特点
+    - basic_fact
+    evd-ieropolis-exhibition-003:
+    - 评价与研究/定位
+    - basic_fact
+  persons/igor-sikorsky.md:
+    evd-igor-sikorsky-001:
+    - 基本信息/生卒
+    - basic_fact
+    evd-igor-sikorsky-002:
+    - 创作过程/设计
+    - basic_fact
+    evd-igor-sikorsky-003:
+    - 评价与研究/结局
+    - basic_fact
+  persons/andrei-tupolev.md:
+    evd-andrei-tupolev-001:
+    - 基本信息/生卒
+    - basic_fact
+    evd-andrei-tupolev-002:
+    - 创作过程/职务
+    - basic_fact
+    evd-andrei-tupolev-003:
+    - 创作过程/设计
+    - basic_fact
+  institutions/mosselprom.md:
+    evd-mosselprom-001:
+    - 基本信息/性质
+    - basic_fact
+    evd-mosselprom-002:
+    - 评价与研究/形象设计
+    - basic_fact
+    evd-mosselprom-003:
+    - 创作过程/口号
+    - basic_fact
+  institutions/gosizdat.md:
+    evd-gosizdat-001:
+    - 基本信息/性质
+    - basic_fact
+    evd-gosizdat-002:
+    - 评价与研究/定位
+    - basic_fact
+    evd-gosizdat-003:
+    - 创作过程/设计
+    - basic_fact
+  publications/novyi-lef.md:
+    evd-novyi-lef-001:
+    - 基本信息/编辑
+    - basic_fact
+    evd-novyi-lef-002:
+    - 创作过程/封面
+    - basic_fact

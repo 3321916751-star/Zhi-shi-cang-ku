@@ -1,0 +1,46 @@
+# 证据表 · husqvarna-motorcycle
+# 生成：scripts/build_evidence.py（evidence_id / source_id / source_span / original_quote 不要手改）
+# 手填：field =「<字段组>/<项目>」，claim_scope = 五级之一
+# 空 field 或空 claim_scope 视为未登记，check_evidence.py 报 E。
+schema_version: 1
+kind: evidence-table
+ku_id: institutions/husqvarna-motorcycle.md
+ku_type: institution
+doc_id: ch26-scandinavia
+independence_group: book_ch26-scandinavia
+evidence:
+- evidence_id: evd-husqvarna-motorcycle-001
+  field: 基本信息/性质
+  source_id: ch26-scandinavia
+  source_span: L93
+  original_quote: 该公司成立于1689年，是瑞典最古老的工业公司之一。
+  claim_scope: basic_fact
+  accessed_date: null
+- evidence_id: evd-husqvarna-motorcycle-002
+  field: 创作过程/产品史
+  source_id: ch26-scandinavia
+  source_span: L93
+  original_quote: 在1896年，该公司生产了第一辆自行车，从1903开始生产摩托车。
+  claim_scope: basic_fact
+  accessed_date: null
+- evidence_id: evd-husqvarna-motorcycle-003
+  field: 创作过程/设计师
+  source_id: ch26-scandinavia
+  source_span: L97
+  original_quote: 他善于在发动机以及车身设计上利用轻质合金，曼纳斯特帮助公司逐渐发展壮大，成为市场的佼佼者。
+  claim_scope: basic_fact
+  accessed_date: null
+- evidence_id: evd-husqvarna-motorcycle-004
+  field: 创作过程/转向
+  source_id: ch26-scandinavia
+  source_span: L97
+  original_quote: 然而在20世纪30年代中期，该公司不再参加这场摩托车的追逐赛，并停止其大型发动机的生产，而主要集中在二冲程发动机小循环机的生产制造。
+  claim_scope: basic_fact
+  accessed_date: null
+- evidence_id: evd-husqvarna-motorcycle-005
+  field: 创作过程/转向
+  source_id: ch26-scandinavia
+  source_span: L97
+  original_quote: 部分原因是这些设备不需要驾照就可以运行，富世华卖出了好几千台，这也证明了其非常受大众欢迎。
+  claim_scope: basic_fact
+  accessed_date: null

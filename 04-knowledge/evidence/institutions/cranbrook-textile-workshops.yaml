@@ -1,0 +1,32 @@
+# 证据表 · cranbrook-textile-workshops
+# 生成：scripts/build_evidence.py（evidence_id / source_id / source_span / original_quote 不要手改）
+# 手填：field =「<字段组>/<项目>」，claim_scope = 五级之一
+# 空 field 或空 claim_scope 视为未登记，check_evidence.py 报 E。
+schema_version: 1
+kind: evidence-table
+ku_id: institutions/cranbrook-textile-workshops.md
+ku_type: institution
+doc_id: ch28-united-states
+independence_group: book_ch28-united-states
+evidence:
+- evidence_id: evd-cranbrook-textile-workshops-001
+  field: 创作过程/洛哈
+  source_id: ch28-united-states
+  source_span: L703
+  original_quote: 她除了领导编织车间，还为包括院长住宅在内的许多克兰布鲁克学院的建筑物设计和编织灵感来自斯堪的纳维亚民族主题的地毯和挂毯。
+  claim_scope: basic_fact
+  accessed_date: null
+- evidence_id: evd-cranbrook-textile-workshops-002
+  field: 创作过程/斯特伦格尔
+  source_id: ch28-united-states
+  source_span: L703
+  original_quote: 她在学校的几年中，设计了许多商业成功的纺织品，被诺尔家具、联合航空、拉塞尔·赖特和通用汽车等客户采用。
+  claim_scope: basic_fact
+  accessed_date: null
+- evidence_id: evd-cranbrook-textile-workshops-003
+  field: 创作过程/其他
+  source_id: ch28-united-states
+  source_span: L703
+  original_quote: 另一位芬兰工艺家麦 加·格罗泰尔（Maija Grotell, 1899—1973）教授陶瓷，而瑞典雕塑家卡尔·米勒斯（Carl Milles, 1875—1955）领导了雕塑车间，并为克兰布鲁克校园和当地其他一些地方制作了大量单一人物和群体雕塑。
+  claim_scope: basic_fact
+  accessed_date: null

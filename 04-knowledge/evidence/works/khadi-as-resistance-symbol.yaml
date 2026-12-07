@@ -1,0 +1,32 @@
+# 证据表 · khadi-as-resistance-symbol
+# 生成：scripts/build_evidence.py（evidence_id / source_id / source_span / original_quote 不要手改）
+# 手填：field =「<字段组>/<项目>」，claim_scope = 五级之一
+# 空 field 或空 claim_scope 视为未登记，check_evidence.py 报 E。
+schema_version: 1
+kind: evidence-table
+ku_id: works/khadi-as-resistance-symbol.md
+ku_type: work
+doc_id: ch34-asia-india-burma
+independence_group: book_ch34-asia-india-burma
+evidence:
+- evidence_id: evd-khadi-as-resistance-symbol-001
+  field: 创作过程/拒绝
+  source_id: ch34-asia-india-burma
+  source_span: L113
+  original_quote: 自从确认了英国社会无法成为自由印度的可行范本之后，甘地就开始拒绝使用欧洲的布料，而是穿着以印度土布制成的服装，其中包括一种可环绕在身上的腰布（dhoti），偶尔地，他还会戴着一顶以几片土布缝制而成的白色“甘地帽”。
+  claim_scope: basic_fact
+  accessed_date: null
+- evidence_id: evd-khadi-as-resistance-symbol-002
+  field: 创作过程/象征
+  source_id: ch34-asia-india-burma
+  source_span: L115
+  original_quote: 对于印度人，尤其是接受过教育的那些人而言，土布逐渐成为了抵抗的象征。
+  claim_scope: basic_fact
+  accessed_date: null
+- evidence_id: evd-khadi-as-resistance-symbol-003
+  field: 创作过程/制服
+  source_id: ch34-asia-india-burma
+  source_span: L115
+  original_quote: 到了1921年，印度国民大会党的所有成员都穿着土布服装，此后，这种服装就成了印度独立后的第一位总理贾瓦拉哈尔·尼赫鲁（Jawaharlal Nehru）所说的“自由的制服”。
+  claim_scope: basic_fact
+  accessed_date: null

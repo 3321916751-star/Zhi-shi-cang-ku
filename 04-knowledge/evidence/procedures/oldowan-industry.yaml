@@ -1,0 +1,74 @@
+# 证据表 · oldowan-industry
+# 生成：scripts/build_evidence.py（evidence_id / source_id / source_span / original_quote 不要手改）
+# 手填：field =「<字段组>/<项目>」，claim_scope = 五级之一
+# 空 field 或空 claim_scope 视为未登记，check_evidence.py 报 E。
+schema_version: 1
+kind: evidence-table
+ku_id: procedures/oldowan-industry.md
+ku_type: procedure
+doc_id: ch01-prehistory
+independence_group: book_ch01-prehistory
+evidence:
+- evidence_id: evd-oldowan-industry-001
+  field: 基本信息/制造者年代
+  source_id: ch01-prehistory
+  source_span: L8
+  original_quote: 被称为“能人”（Homo habilis），这一物种生存在260万年到170万年前的旧石器时代早期
+  claim_scope: basic_fact
+  accessed_date: null
+- evidence_id: evd-oldowan-industry-002
+  field: 名称/命名来源
+  source_id: ch01-prehistory
+  source_span: L38
+  original_quote: 与“能人”以及亚种东非直立人、直立猿人相关的石器工具制造被考古学家称为奥杜韦文化（Oldowan），该文化得名于坦桑尼亚的奥杜韦峡谷
+  claim_scope: basic_fact
+  accessed_date: null
+- evidence_id: evd-oldowan-industry-003
+  field: 步骤/二 剥片
+  source_id: ch01-prehistory
+  source_span: L38
+  original_quote: 工具制造者用球面的石锤击打岩心以去除其断裂处的碎片，即薄鳞片石。鳞片石锋利的边缘可以用来切割，岩心可以用来砍东西
+  claim_scope: basic_fact
+  accessed_date: null
+- evidence_id: evd-oldowan-industry-004
+  field: 基本信息/原料
+  source_id: ch01-prehistory
+  source_span: L38
+  original_quote: 他们制造工具的原材料多半是在溪流或河流中找到的光滑的岩心，有时亦被称为鹅卵石或圆石
+  claim_scope: basic_fact
+  accessed_date: null
+- evidence_id: evd-oldowan-industry-005
+  field: 名称/编号别名
+  source_id: ch01-prehistory
+  source_span: L40
+  original_quote: 奥杜韦工具另一个更具时代感的名称是“Mode 1”，从而将其与阿舍利（Acheulean）石器“Mode 2”以及奥杜韦文化后续其他文化“Modes”相区分
+  claim_scope: basic_fact
+  accessed_date: null
+- evidence_id: evd-oldowan-industry-006
+  field: 基本信息/分布
+  source_id: ch01-prehistory
+  source_span: L40
+  original_quote: 奥杜韦文化在东非繁盛起来之后传播到了南非。在南亚、西南亚地区和欧洲多地也发现了这种工具。
+  claim_scope: basic_fact
+  accessed_date: null
+- evidence_id: evd-oldowan-industry-007
+  field: 基本信息/考古地位
+  source_id: ch01-prehistory
+  source_span: L40
+  original_quote: 考古学家认为在奥杜韦文化前很可能已经开始应用工具了，但是奥杜韦的样品是现存最早可辨识的工具。
+  claim_scope: basic_fact
+  accessed_date: null
+- evidence_id: evd-oldowan-industry-008
+  field: 实施案例/图版
+  source_id: ch01-prehistory
+  source_span: L56
+  original_quote: 图1.01：玛卡龚杜雷（Melka Kunrure）出土的奥杜韦文化砍斫器，埃塞俄比亚。
+  claim_scope: basic_fact
+  accessed_date: null
+- evidence_id: evd-oldowan-industry-009
+  field: 评价与研究/与后续工业的关系
+  source_id: ch01-prehistory
+  source_span: L42
+  original_quote: 奥杜韦工具之后的新式工具属于阿舍利工具，该类工具在170万年前，也就是奥杜韦工具制造逐渐衰落的时期，开始传播到整个非洲和亚洲及欧洲的大多数地方。
+  claim_scope: basic_fact
+  accessed_date: null

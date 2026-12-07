@@ -1,0 +1,39 @@
+# 证据表 · mingei-guild-and-interiors
+# 生成：scripts/build_evidence.py（evidence_id / source_id / source_span / original_quote 不要手改）
+# 手填：field =「<字段组>/<项目>」，claim_scope = 五级之一
+# 空 field 或空 claim_scope 视为未登记，check_evidence.py 报 E。
+schema_version: 1
+kind: evidence-table
+ku_id: institutions/mingei-guild-and-interiors.md
+ku_type: institution
+doc_id: ch36-asia-japan
+independence_group: book_ch36-asia-japan
+evidence:
+- evidence_id: evd-mingei-guild-and-interiors-001
+  field: 创作过程/工会
+  source_id: ch36-asia-japan
+  source_span: L130
+  original_quote: 受柳宗悦文章启迪，一小群手工艺者创造了大量的民间艺术风格的家具，并且他们还在京都成立了一个类似于阿什比的工艺品工会和罗斯金的圣佐治工会，名为民间艺术工会。
+  claim_scope: basic_fact
+  accessed_date: null
+- evidence_id: evd-mingei-guild-and-interiors-002
+  field: 创作过程/妥协
+  source_id: ch36-asia-japan
+  source_span: L130
+  original_quote: 随着民间艺术理论的引进，住房和陈设设计表明了柳宗悦对民间艺术的原始定义的妥协，即为普通人设计平凡的家庭日用品。
+  claim_scope: basic_fact
+  accessed_date: null
+- evidence_id: evd-mingei-guild-and-interiors-003
+  field: 创作过程/陈设
+  source_id: ch36-asia-japan
+  source_span: L130
+  original_quote: 独具特色的中产家庭客厅陈列着工会成员黑田龙秋（1904—1982）设计的桌子和椅子。
+  claim_scope: basic_fact
+  accessed_date: null
+- evidence_id: evd-mingei-guild-and-interiors-004
+  field: 创作过程/对比
+  source_id: ch36-asia-japan
+  source_span: L130
+  original_quote: 相比之下，妻子的房间则是以榻榻米床垫、蒲团和传统上漆木盒为特色。
+  claim_scope: basic_fact
+  accessed_date: null

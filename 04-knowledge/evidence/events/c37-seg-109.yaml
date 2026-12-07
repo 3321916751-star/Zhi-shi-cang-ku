@@ -1,0 +1,25 @@
+# 证据表 · c37-seg-109
+# 生成：scripts/build_evidence.py（evidence_id / source_id / source_span / original_quote 不要手改）
+# 手填：field =「<字段组>/<项目>」，claim_scope = 五级之一
+# 空 field 或空 claim_scope 视为未登记，check_evidence.py 报 E。
+schema_version: 1
+kind: evidence-table
+ku_id: events/c37-seg-109.md
+ku_type: event
+doc_id: ch37-second-world-war
+independence_group: book_ch37-second-world-war
+evidence:
+- evidence_id: evd-c37-seg-109-001
+  field: 创作过程/要点1
+  source_id: ch37-second-world-war
+  source_span: L293
+  original_quote: 在1936年年底，苏联成立了国防工业人民 委员会来监督坦克、飞机、武力装备和其他军事装备的设计和生产。
+  claim_scope: basic_fact
+  accessed_date: null
+- evidence_id: evd-c37-seg-109-002
+  field: 创作过程/要点2
+  source_id: ch37-second-world-war
+  source_span: L293
+  original_quote: 德国发动攻击之前6个月，最高苏维埃主席团刚刚颁布了一项法令，将国防工业人民委员会划分成了四个独立的部门并分别成立人民委员会，负责航空、造船、武器或常规武器和弹药。
+  claim_scope: basic_fact
+  accessed_date: null

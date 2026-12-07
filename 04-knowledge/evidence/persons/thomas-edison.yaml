@@ -1,0 +1,53 @@
+# 证据表 · thomas-edison
+# 生成：scripts/build_evidence.py（evidence_id / source_id / source_span / original_quote 不要手改）
+# 手填：field =「<字段组>/<项目>」，claim_scope = 五级之一
+# 空 field 或空 claim_scope 视为未登记，check_evidence.py 报 E。
+schema_version: 1
+kind: evidence-table
+ku_id: persons/thomas-edison.md
+ku_type: person
+doc_id: ch13-united-states
+independence_group: book_ch13-united-states
+evidence:
+- evidence_id: evd-thomas-edison-001
+  field: 题名/中文名
+  source_id: ch13-united-states
+  source_span: L400
+  original_quote: 贝尔本能地开发出一套发明的程序，他凭借这种程序可以创造出现有成就的新的应用，但使发明成为一种职业的是托马斯·阿尔瓦·爱迪生（Thomas Alva Edison, 1847—1931年）。
+  claim_scope: basic_fact
+  accessed_date: null
+- evidence_id: evd-thomas-edison-002
+  field: 创作过程/实验室
+  source_id: ch13-united-states
+  source_span: L400
+  original_quote: 作为一位独立发明家兼企业家，爱迪生创立了第一家产业研究实验室。
+  claim_scope: basic_fact
+  accessed_date: null
+- evidence_id: evd-thomas-edison-003
+  field: 基本信息/专利
+  source_id: ch13-united-states
+  source_span: L400
+  original_quote: 在他的有生之年，他一共获得了1,093项专利。
+  claim_scope: basic_fact
+  accessed_date: null
+- evidence_id: evd-thomas-edison-004
+  field: 创作过程/发明
+  source_id: ch13-united-states
+  source_span: L402
+  original_quote: 爱迪生和他的职员们的发明包括留声机、白炽灯、电话和麦克风的碳精按钮、实验性电气铁路以及电影设备的主要元件。
+  claim_scope: basic_fact
+  accessed_date: null
+- evidence_id: evd-thomas-edison-005
+  field: 创作过程/照明系统
+  source_id: ch13-united-states
+  source_span: L404
+  original_quote: 1879年，爱迪生首次展示了一只碳丝玻璃灯泡，它在被电流激活后发出光亮。
+  claim_scope: basic_fact
+  accessed_date: null
+- evidence_id: evd-thomas-edison-006
+  field: 创作过程/设计观
+  source_id: ch13-united-states
+  source_span: L404
+  original_quote: 而这成了一个综合产业模式中唯一的缺失，而那个产业模式本可以提早一个世纪明白，好设计就是好生意。
+  claim_scope: source_claim
+  accessed_date: null

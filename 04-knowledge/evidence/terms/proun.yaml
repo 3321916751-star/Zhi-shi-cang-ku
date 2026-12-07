@@ -1,0 +1,25 @@
+# 证据表 · proun
+# 生成：scripts/build_evidence.py（evidence_id / source_id / source_span / original_quote 不要手改）
+# 手填：field =「<字段组>/<项目>」，claim_scope = 五级之一
+# 空 field 或空 claim_scope 视为未登记，check_evidence.py 报 E。
+schema_version: 1
+kind: evidence-table
+ku_id: terms/proun.md
+ku_type: term
+doc_id: ch20-soviet-union
+independence_group: book_ch20-soviet-union
+evidence:
+- evidence_id: evd-proun-001
+  field: 基本信息/创造者
+  source_id: ch20-soviet-union
+  source_span: L109
+  original_quote: 画家马克·夏加尔（Marc Chagall）把利西茨基带到了维特伯斯克艺术学院，让他领导一个建筑与视觉艺术工作室，在那里他创造了一种新形式的抽象画，称之为“Proun”，它是“Project for a New Art”的首字母缩略词，意为“新艺术项目”。
+  claim_scope: basic_fact
+  accessed_date: null
+- evidence_id: evd-proun-002
+  field: 创作过程/延伸
+  source_id: ch20-soviet-union
+  source_span: L274
+  original_quote: 在1927年之前他已经在欧洲创造了几个引人关注的三维空间结构，特别是1923年他在柏林设计的“普罗恩房间”（Proun Room）。
+  claim_scope: basic_fact
+  accessed_date: null

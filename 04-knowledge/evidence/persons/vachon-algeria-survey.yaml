@@ -1,0 +1,18 @@
+# 证据表 · vachon-algeria-survey
+# 生成：scripts/build_evidence.py（evidence_id / source_id / source_span / original_quote 不要手改）
+# 手填：field =「<字段组>/<项目>」，claim_scope = 五级之一
+# 空 field 或空 claim_scope 视为未登记，check_evidence.py 报 E。
+schema_version: 1
+kind: evidence-table
+ku_id: persons/vachon-algeria-survey.md
+ku_type: person
+doc_id: ch33-africa
+independence_group: book_ch33-africa
+evidence:
+- evidence_id: evd-vachon-algeria-survey-001
+  field: 创作过程/评估
+  source_id: ch33-africa
+  source_span: L161
+  original_quote: 瓦尚给出了一个积极的评估，以此反击那些认为当地手工业即将消亡的预测，这种预测认为当地手工业产品难以抵挡机械化和国外产品的竞争，如来自德国的假冒金属制品和从突尼斯与摩洛哥偷运到阿尔及利亚的违禁地毯。
+  claim_scope: basic_fact
+  accessed_date: null

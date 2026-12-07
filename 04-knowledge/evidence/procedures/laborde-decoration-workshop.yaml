@@ -1,0 +1,25 @@
+# 证据表 · laborde-decoration-workshop
+# 生成：scripts/build_evidence.py（evidence_id / source_id / source_span / original_quote 不要手改）
+# 手填：field =「<字段组>/<项目>」，claim_scope = 五级之一
+# 空 field 或空 claim_scope 视为未登记，check_evidence.py 报 E。
+schema_version: 1
+kind: evidence-table
+ku_id: procedures/laborde-decoration-workshop.md
+ku_type: procedure
+doc_id: ch30-latin-america-south
+independence_group: book_ch30-latin-america-south
+evidence:
+- evidence_id: evd-laborde-decoration-workshop-001
+  field: 创作过程/物品
+  source_id: ch30-latin-america-south
+  source_span: L474
+  original_quote: 在拉博德的工业学校装饰画工作室中，他让学生设计了挂毯、窗帘、靠垫、建筑装饰腰线和其他装饰物品，这些设计中都运用了一套固定的 装饰母题，有点像顶尖法国装饰艺术风格的设计师运用的装饰图案。
+  claim_scope: basic_fact
+  accessed_date: null
+- evidence_id: evd-laborde-decoration-workshop-002
+  field: 创作过程/参照
+  source_id: ch30-latin-america-south
+  source_span: L474
+  original_quote: 例如，在保罗·波雷特（Paul Poiret）的马丁学校（École Martine）的设计中，拉博德的学生们采用了风格化的花朵、叶子、鸟类和其他自然形式的一系列图案。
+  claim_scope: basic_fact
+  accessed_date: null

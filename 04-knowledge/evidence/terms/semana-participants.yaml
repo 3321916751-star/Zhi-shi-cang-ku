@@ -1,0 +1,41 @@
+# 证据表 · semana-participants
+# 生成：scripts/build_evidence.py（evidence_id / source_id / source_span / original_quote 不要手改）
+# 手填：field =「<字段组>/<项目>」，claim_scope = 五级之一
+# 空 field 或空 claim_scope 视为未登记，check_evidence.py 报 E。
+schema_version: 1
+kind: evidence-table
+ku_id: terms/semana-participants.md
+ku_type: term
+doc_id: ch29-latin-america-caribbean
+independence_group: book_ch29-latin-america-caribbean
+evidence:
+- evidence_id: evd-semana-participants-001
+  field: 创作过程/成员
+  source_id: ch29-latin-america-caribbean
+  source_span: L534
+  original_quote: 参加过现代艺术周的主要艺术家及理论家，除了迪·卡瓦尔坎蒂之外，还包括诗人和辩论家奥斯瓦尔德·德·安德拉德（Oswald de Andrade, 1890—1954），1924年的宣言《巴西木》（Pau-Brasil）和1928年《食人族宣言》（Manifesto Antropófago）的作者；诗人、小说家、艺术历史学家兼批评家的马里奥·德·安德拉德（Mário de
+    Andrade, 1893—1945），他曾于1928年出版了开创性的小说《Macunaíma》；画家阿妮塔·马尔法蒂（Anita Malfatti, 1889—1964），被视为从国外引入现代插图理念的巴西艺术家第一人；塔马拉·杜·阿马拉尔（Tarsila do Amaral, 1886—1973）；还有诗人兼画家保罗·梅诺蒂·皮克西亚（Paulo Menotti Del Picchia,
+    1892—1988）。
+  claim_scope: basic_fact
+  accessed_date: null
+- evidence_id: evd-semana-participants-002
+  field: 创作过程/出版
+  source_id: ch29-latin-america-caribbean
+  source_span: L534
+  original_quote: 上述艺术家要么作为作家、书籍设计师，要么作为插画家广泛活跃在出版界中，他们的书如今都成为了拉丁美洲现代设计的里程碑。
+  claim_scope: basic_fact
+  accessed_date: null
+- evidence_id: evd-semana-participants-003
+  field: 创作过程/宣言
+  source_id: ch29-latin-america-caribbean
+  source_span: L534
+  original_quote: 在《巴西木》宣言和《食人族宣言》中，奥斯瓦尔德描绘了巴西现代主义的特征，即其通过拆解欧洲文化，化为己用的能力。
+  claim_scope: basic_fact
+  accessed_date: null
+- evidence_id: evd-semana-participants-004
+  field: 创作过程/立场
+  source_id: ch29-latin-america-caribbean
+  source_span: L534
+  original_quote: 在这一论调下，他和其他同巴西现代运动相关的人都同时表达了自己对现代化的渴望和对效仿欧洲范例的抗拒。
+  claim_scope: basic_fact
+  accessed_date: null

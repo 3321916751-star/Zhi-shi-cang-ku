@@ -1,0 +1,39 @@
+# 证据表 · c37-seg-080
+# 生成：scripts/build_evidence.py（evidence_id / source_id / source_span / original_quote 不要手改）
+# 手填：field =「<字段组>/<项目>」，claim_scope = 五级之一
+# 空 field 或空 claim_scope 视为未登记，check_evidence.py 报 E。
+schema_version: 1
+kind: evidence-table
+ku_id: events/c37-seg-080.md
+ku_type: event
+doc_id: ch37-second-world-war
+independence_group: book_ch37-second-world-war
+evidence:
+- evidence_id: evd-c37-seg-080-001
+  field: 创作过程/要点1
+  source_id: ch37-second-world-war
+  source_span: L220
+  original_quote: 尽管电信研究所科学家不是第一个对飞行模拟器进行计算的人，但是他们是设计与制造飞行模拟器的第一人。
+  claim_scope: basic_fact
+  accessed_date: null
+- evidence_id: evd-c37-seg-080-002
+  field: 创作过程/要点2
+  source_id: ch37-second-world-war
+  source_span: L220
+  original_quote: 飞行模拟器于1941年生产，并作为雷达操作人员的培训设备。
+  claim_scope: basic_fact
+  accessed_date: null
+- evidence_id: evd-c37-seg-080-003
+  field: 创作过程/要点3
+  source_id: ch37-second-world-war
+  source_span: L220
+  original_quote: 飞行模拟器是基于F.C.威廉姆斯（F.C.Williams,1911—1977）的观点设计的计算设备。
+  claim_scope: basic_fact
+  accessed_date: null
+- evidence_id: evd-c37-seg-080-004
+  field: 创作过程/要点4
+  source_id: ch37-second-world-war
+  source_span: L220
+  original_quote: 他是电信研究所的主要人员，并在许多项目中做出了卓越的贡献，其中包括敌友识别系统（IFF）、飞机空中拦截系统（AI）以及更先进的拦截系统“威力登”（velodyne）。
+  claim_scope: basic_fact
+  accessed_date: null

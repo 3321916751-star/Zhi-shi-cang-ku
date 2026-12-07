@@ -1,0 +1,32 @@
+# 证据表 · douglas-mcmurtrie-typography
+# 生成：scripts/build_evidence.py（evidence_id / source_id / source_span / original_quote 不要手改）
+# 手填：field =「<字段组>/<项目>」，claim_scope = 五级之一
+# 空 field 或空 claim_scope 视为未登记，check_evidence.py 报 E。
+schema_version: 1
+kind: evidence-table
+ku_id: persons/douglas-mcmurtrie-typography.md
+ku_type: person
+doc_id: ch28-united-states
+independence_group: book_ch28-united-states
+evidence:
+- evidence_id: evd-douglas-mcmurtrie-typography-001
+  field: 创作过程/联系
+  source_id: ch28-united-states
+  source_span: L982
+  original_quote: 麦克默特里与欧洲“新排版设计”运动最重要的实践者建立了联系，从沃尔特·德克塞尔（Walter Dexel）、李茨斯基、杜斯伯格、卡列·泰格（Karel Teige）等人那里收集案例。
+  claim_scope: basic_fact
+  accessed_date: null
+- evidence_id: evd-douglas-mcmurtrie-typography-002
+  field: 创作过程/案例
+  source_id: ch28-united-states
+  source_span: L982
+  original_quote: 他还用美国广告版面的案例充实这本书，其中多数源自法国装饰艺术风格。
+  claim_scope: basic_fact
+  accessed_date: null
+- evidence_id: evd-douglas-mcmurtrie-typography-003
+  field: 创作过程/提醒
+  source_id: ch28-united-states
+  source_span: L982
+  original_quote: 麦克默特里提醒不要盲目采用欧洲的革新设计，敦促美国版面设计师关注基本实质，如动态的平衡、功能、简约和清楚的表达。
+  claim_scope: basic_fact
+  accessed_date: null

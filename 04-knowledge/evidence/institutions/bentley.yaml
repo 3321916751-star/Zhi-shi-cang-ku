@@ -1,0 +1,39 @@
+# 证据表 · bentley
+# 生成：scripts/build_evidence.py（evidence_id / source_id / source_span / original_quote 不要手改）
+# 手填：field =「<字段组>/<项目>」，claim_scope = 五级之一
+# 空 field 或空 claim_scope 视为未登记，check_evidence.py 报 E。
+schema_version: 1
+kind: evidence-table
+ku_id: institutions/bentley.md
+ku_type: institution
+doc_id: ch23-britain
+independence_group: book_ch23-britain
+evidence:
+- evidence_id: evd-bentley-001
+  field: 基本信息/创办
+  source_id: ch23-britain
+  source_span: L206
+  original_quote: 在奢侈品市场中，“银魅”最主要的竞争对手是“宾利”，这是在由W.O.宾利（1888—1971）20世纪20年代早期建立的工厂所制造的。
+  claim_scope: basic_fact
+  accessed_date: null
+- evidence_id: evd-bentley-002
+  field: 创作过程/车型
+  source_id: ch23-britain
+  source_span: L206
+  original_quote: 宾利推出的第一辆轿车，它可以作为观光游览车也可以作为赛车使用，但是这个工厂逐渐转向轿车生产，就是当时有着封闭驾驶室的游览车。
+  claim_scope: basic_fact
+  accessed_date: null
+- evidence_id: evd-bentley-003
+  field: 创作过程/车身
+  source_id: ch23-britain
+  source_span: L206
+  original_quote: 当时，独立的车厢制造工厂都为宾利的 汽车主体做了不少基础工作，比如H.J.马利纳（H.J.Mulliner）、格尼·尼坦（Gurney Nuttin）和范登·普拉斯（Vanden Plas）。
+  claim_scope: basic_fact
+  accessed_date: null
+- evidence_id: evd-bentley-004
+  field: 创作过程/收购
+  source_id: ch23-britain
+  source_span: L206
+  original_quote: 由于这些公司的财政困难问题，1931年劳斯莱斯买下这些公司的全部产权。
+  claim_scope: basic_fact
+  accessed_date: null

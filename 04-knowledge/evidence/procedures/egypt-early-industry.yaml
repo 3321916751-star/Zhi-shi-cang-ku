@@ -1,0 +1,46 @@
+# 证据表 · egypt-early-industry
+# 生成：scripts/build_evidence.py（evidence_id / source_id / source_span / original_quote 不要手改）
+# 手填：field =「<字段组>/<项目>」，claim_scope = 五级之一
+# 空 field 或空 claim_scope 视为未登记，check_evidence.py 报 E。
+schema_version: 1
+kind: evidence-table
+ku_id: procedures/egypt-early-industry.md
+ku_type: procedure
+doc_id: ch32-middle-east
+independence_group: book_ch32-middle-east
+evidence:
+- evidence_id: evd-egypt-early-industry-001
+  field: 创作过程/企业
+  source_id: ch32-middle-east
+  source_span: L174
+  original_quote: 埃及只有为数不多的成功的企业，如酿酒厂、比利时水泥厂和繁荣的烟草工业，主要的国民经济是农业，而且大部分的人们都没有受过正规教育。
+  claim_scope: basic_fact
+  accessed_date: null
+- evidence_id: evd-egypt-early-industry-002
+  field: 创作过程/识字
+  source_id: ch32-middle-east
+  source_span: L174
+  original_quote: 根据1907年的人口普查结果，男性识字率仅有3%，而女性则为0.3%。
+  claim_scope: basic_fact
+  accessed_date: null
+- evidence_id: evd-egypt-early-industry-003
+  field: 创作过程/棉花
+  source_id: ch32-middle-east
+  source_span: L174
+  original_quote: 1917年时，棉花是主要出口产品，而只有5.9%的劳动力参与制造业。
+  claim_scope: basic_fact
+  accessed_date: null
+- evidence_id: evd-egypt-early-industry-004
+  field: 创作过程/加工
+  source_id: ch32-middle-east
+  source_span: L174
+  original_quote: 大多数人在一些小商店打工或者在工厂对农业产品进行精加工，制造水泥、陶瓷、砖或肥皂，抑或受雇于小型卷烟厂，生产“欧洲”品牌用于出口或者内销。
+  claim_scope: basic_fact
+  accessed_date: null
+- evidence_id: evd-egypt-early-industry-005
+  field: 创作过程/工程
+  source_id: ch32-middle-east
+  source_span: L174
+  original_quote: 还有一些生产、维修大型仪器的工程和铸造车间，这些大型设备主要用于灌溉、清淤和开垦土地。
+  claim_scope: basic_fact
+  accessed_date: null

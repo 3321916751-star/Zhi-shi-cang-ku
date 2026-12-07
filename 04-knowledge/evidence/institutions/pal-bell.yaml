@@ -1,0 +1,53 @@
+# 证据表 · pal-bell
+# 生成：scripts/build_evidence.py（evidence_id / source_id / source_span / original_quote 不要手改）
+# 手填：field =「<字段组>/<项目>」，claim_scope = 五级之一
+# 空 field 或空 claim_scope 视为未登记，check_evidence.py 报 E。
+schema_version: 1
+kind: evidence-table
+ku_id: institutions/pal-bell.md
+ku_type: institution
+doc_id: ch32-middle-east
+independence_group: book_ch32-middle-east
+evidence:
+- evidence_id: evd-pal-bell-001
+  field: 创作过程/工厂
+  source_id: ch32-middle-east
+  source_span: L487
+  original_quote: 从20世纪20年代开始，生产机器零部件、金属餐具和包括金属箱、床架在内的其他物品的工厂开始陆续开办。
+  claim_scope: basic_fact
+  accessed_date: null
+- evidence_id: evd-pal-bell-002
+  field: 创作过程/例外
+  source_id: ch32-middle-east
+  source_span: L487
+  original_quote: 虽然大部分企业都注重实用， 不过也有例外，帕尔-贝尔公司（Pal-Bell Co. Ltd，也称Palbell）专门生产供艺术家欣赏的青铜和黄铜物件——装饰性的碗、大口水壶、容器、花瓶、水罐、三脚架和烟灰缸等，这里所列只是其中几个例子。
+  claim_scope: basic_fact
+  accessed_date: null
+- evidence_id: evd-pal-bell-003
+  field: 创作过程/创立
+  source_id: ch32-middle-east
+  source_span: L487
+  original_quote: 帕尔-贝尔由雕刻家莫里斯·阿斯卡隆（Maurice Ascalon, 1913—2003）创立，并担任该公司的首席设计师。
+  claim_scope: basic_fact
+  accessed_date: null
+- evidence_id: evd-pal-bell-004
+  field: 创作过程/铜绿
+  source_id: ch32-middle-east
+  source_span: L487
+  original_quote: 这样能够使物品看起来年代更为久远，随即成为了整个金属工艺品行业的标准。
+  claim_scope: basic_fact
+  accessed_date: null
+- evidence_id: evd-pal-bell-005
+  field: 创作过程/宗教
+  source_id: ch32-middle-east
+  source_span: L487
+  original_quote: 帕尔-贝尔公司还制作宗教物品，其中包括阿斯卡隆（Ascalon）设计的传统橄榄枝烛台。
+  claim_scope: basic_fact
+  accessed_date: null
+- evidence_id: evd-pal-bell-006
+  field: 创作过程/合作
+  source_id: ch32-middle-east
+  source_span: L487
+  original_quote: 它还与艺术家罗宾（Ze'ev Raban）合作，共同生产其他的犹太教有关物品，罗宾在以撒列（Bezalel）开设了一家压花作坊。
+  claim_scope: basic_fact
+  accessed_date: null

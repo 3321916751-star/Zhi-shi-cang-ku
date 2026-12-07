@@ -1,0 +1,39 @@
+# 证据表 · renault
+# 生成：scripts/build_evidence.py（evidence_id / source_id / source_span / original_quote 不要手改）
+# 手填：field =「<字段组>/<项目>」，claim_scope = 五级之一
+# 空 field 或空 claim_scope 视为未登记，check_evidence.py 报 E。
+schema_version: 1
+kind: evidence-table
+ku_id: institutions/renault.md
+ku_type: institution
+doc_id: ch22-france
+independence_group: book_ch22-france
+evidence:
+- evidence_id: evd-renault-001
+  field: 基本信息/起始
+  source_id: ch22-france
+  source_span: L199
+  original_quote: 1899年，在标致公司在巴黎展出第一款蒸汽动力交通工具10年后，路易斯·雷诺在巴黎车展上推出了他的两款新车。
+  claim_scope: basic_fact
+  accessed_date: null
+- evidence_id: evd-renault-002
+  field: 创作过程/早期
+  source_id: ch22-france
+  source_span: L199
+  original_quote: 到1925年，这家公司因为汽车的耐久性赢得声誉。
+  claim_scope: basic_fact
+  accessed_date: null
+- evidence_id: evd-renault-003
+  field: 创作过程/产品
+  source_id: ch22-france
+  source_span: L199
+  original_quote: 这款汽车耐用的品质和经济的油耗使它非常适合作为出租车，20世纪20年代后期有5000多辆充当了出租车。
+  claim_scope: basic_fact
+  accessed_date: null
+- evidence_id: evd-renault-004
+  field: 创作过程/策略
+  source_id: ch22-france
+  source_span: L203
+  original_quote: 20世纪30年代，雷诺谨慎地加入空气动力学元素，和标致相比，它更愿意保持较为实用、不那么奢华的造型。
+  claim_scope: basic_fact
+  accessed_date: null

@@ -1,0 +1,32 @@
+# 证据表 · midva
+# 生成：scripts/build_evidence.py（evidence_id / source_id / source_span / original_quote 不要手改）
+# 手填：field =「<字段组>/<项目>」，claim_scope = 五级之一
+# 空 field 或空 claim_scope 视为未登记，check_evidence.py 报 E。
+schema_version: 1
+kind: evidence-table
+ku_id: institutions/midva.md
+ku_type: institution
+doc_id: ch24-western-southern-europe
+independence_group: book_ch24-western-southern-europe
+evidence:
+- evidence_id: evd-midva-001
+  field: 基本信息/性质
+  source_id: ch24-western-southern-europe
+  source_span: L709
+  original_quote: 为此，他们开了一家名为“今日住所家具装饰”（Muebles y Decoración para la Vivienda Actual，简称MIDVA）的商店，他们在那里出售构架简单、标准化的便宜家具。
+  claim_scope: basic_fact
+  accessed_date: null
+- evidence_id: evd-midva-002
+  field: 创作过程/背景
+  source_id: ch24-western-southern-europe
+  source_span: L709
+  original_quote: 参考德国的先例和1925年巴黎的艺术装饰展览上勒·柯布西耶的“新精神”（de l'Esprit Nouveau）场馆的装饰风格，巴塞罗那的建筑师认识到需要为他们正在设计的新建筑增添具有理性主义线条的家具。
+  claim_scope: basic_fact
+  accessed_date: null
+- evidence_id: evd-midva-003
+  field: 创作过程/经营
+  source_id: ch24-western-southern-europe
+  source_span: L709
+  original_quote: 和苏黎世的wohnbedarf公司一样，他们也售卖进口产品，如马谢·布鲁尔和阿尔瓦·阿尔托的家具，还有索耐特（Thonet）的椅子。
+  claim_scope: basic_fact
+  accessed_date: null

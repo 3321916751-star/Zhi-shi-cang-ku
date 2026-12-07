@@ -1,0 +1,32 @@
+# 证据表 · japanese-mon
+# 生成：scripts/build_evidence.py（evidence_id / source_id / source_span / original_quote 不要手改）
+# 手填：field =「<字段组>/<项目>」，claim_scope = 五级之一
+# 空 field 或空 claim_scope 视为未登记，check_evidence.py 报 E。
+schema_version: 1
+kind: evidence-table
+ku_id: terms/japanese-mon.md
+ku_type: term
+doc_id: ch07-cultural-encounters
+independence_group: book_ch07-cultural-encounters
+evidence:
+- evidence_id: evd-japanese-mon-001
+  field: 基本信息/类别
+  source_id: ch07-cultural-encounters
+  source_span: L494
+  original_quote: 家纹（mon，亦作“kamon”“monsho”）是日本历史上一个家族或部落的纹饰，和欧洲的纹章盾类似。
+  claim_scope: basic_fact
+  accessed_date: null
+- evidence_id: evd-japanese-mon-002
+  field: 创作过程/形式
+  source_id: ch07-cultural-encounters
+  source_span: L494
+  original_quote: 它是一种单色的图标，如以一朵花、一只鸟或是一支箭、一只水轮、一个风扇等物件封缩在圆形边框里面。
+  claim_scope: basic_fact
+  accessed_date: null
+- evidence_id: evd-japanese-mon-003
+  field: 评价与研究/用途
+  source_id: ch07-cultural-encounters
+  source_span: L494
+  original_quote: 最古老的家族家纹可追溯到1100年前后，当时为天皇服务的贵族阶层开始使用标记来区分推车、匣子、家具和衣物。
+  claim_scope: basic_fact
+  accessed_date: null

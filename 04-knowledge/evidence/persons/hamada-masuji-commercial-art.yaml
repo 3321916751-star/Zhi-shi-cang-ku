@@ -1,0 +1,32 @@
+# 证据表 · hamada-masuji-commercial-art
+# 生成：scripts/build_evidence.py（evidence_id / source_id / source_span / original_quote 不要手改）
+# 手填：field =「<字段组>/<项目>」，claim_scope = 五级之一
+# 空 field 或空 claim_scope 视为未登记，check_evidence.py 报 E。
+schema_version: 1
+kind: evidence-table
+ku_id: persons/hamada-masuji-commercial-art.md
+ku_type: person
+doc_id: ch36-asia-japan
+independence_group: book_ch36-asia-japan
+evidence:
+- evidence_id: evd-hamada-masuji-commercial-art-001
+  field: 创作过程/协会
+  source_id: ch36-asia-japan
+  source_span: L300
+  original_quote: 在杉浦非水创办七人帮时，滨田也在同年创办了商业艺术家协会。
+  claim_scope: basic_fact
+  accessed_date: null
+- evidence_id: evd-hamada-masuji-commercial-art-002
+  field: 创作过程/杂志
+  source_id: ch36-asia-japan
+  source_span: L300
+  original_quote: 1930年，他们开始发表日本的第一本美术设计杂志《商业艺术》。
+  claim_scope: basic_fact
+  accessed_date: null
+- evidence_id: evd-hamada-masuji-commercial-art-003
+  field: 创作过程/培训
+  source_id: ch36-asia-japan
+  source_span: L300
+  original_quote: 1932年，滨田开办了个人的商业艺术所并开设了三年的商业艺术家培训项目。
+  claim_scope: basic_fact
+  accessed_date: null

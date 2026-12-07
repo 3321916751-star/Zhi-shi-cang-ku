@@ -1,0 +1,53 @@
+# 证据表 · rookwood-pottery
+# 生成：scripts/build_evidence.py（evidence_id / source_id / source_span / original_quote 不要手改）
+# 手填：field =「<字段组>/<项目>」，claim_scope = 五级之一
+# 空 field 或空 claim_scope 视为未登记，check_evidence.py 报 E。
+schema_version: 1
+kind: evidence-table
+ku_id: institutions/rookwood-pottery.md
+ku_type: institution
+doc_id: ch13-united-states
+independence_group: book_ch13-united-states
+evidence:
+- evidence_id: evd-rookwood-pottery-001
+  field: 题名/中文名
+  source_id: ch13-united-states
+  source_span: L230
+  original_quote: 再有就是建立小规模的艺术陶瓷厂，其中最为突出的是辛辛那提的鲁克伍德陶瓷厂（Rookwood Pottery），在那里首度出现了艺术陶瓷的萌芽。
+  claim_scope: basic_fact
+  accessed_date: null
+- evidence_id: evd-rookwood-pottery-002
+  field: 创作过程/缘起
+  source_id: ch13-united-states
+  source_span: L230
+  original_quote: 玛丽·路易丝·麦克劳林（Marie Louise McLaughlin, 1847—1939年）的法国釉下彩技术的试验促使玛丽亚·朗沃思·尼克尔斯（Maria Longworth Nichols, 1849—1932年）在1880年建立了鲁克伍德陶瓷厂。
+  claim_scope: basic_fact
+  accessed_date: null
+- evidence_id: evd-rookwood-pottery-003
+  field: 创作过程/风格
+  source_id: ch13-united-states
+  source_span: L230
+  original_quote: 她对于日本美学有着强烈的兴趣，尽管鲁克伍德的产品，尤其是花瓶，往往有着更多的图解性，而不是那种日本式的形式的简约。
+  claim_scope: basic_fact
+  accessed_date: null
+- evidence_id: evd-rookwood-pottery-004
+  field: 创作过程/风格
+  source_id: ch13-united-states
+  source_span: L230
+  original_quote: 鲁克伍德陶瓷厂创建后的几年之间，尼克尔斯的程式化的设计演进成为更为自然主义的植物和动物的描绘，这比不得那种釉彩形成的微妙的色调那样动人。
+  claim_scope: basic_fact
+  accessed_date: null
+- evidence_id: evd-rookwood-pottery-005
+  field: 创作过程/经营
+  source_id: ch13-united-states
+  source_span: L230
+  original_quote: 尼克尔斯醉心于企业的艺术层面，她将商务事宜交托给经理威廉·沃 茨·泰勒（William Watts Taylor），此人使得陶瓷在商业上取得了成功。
+  claim_scope: basic_fact
+  accessed_date: null
+- evidence_id: evd-rookwood-pottery-006
+  field: 创作过程/经营
+  source_id: ch13-united-states
+  source_span: L230
+  original_quote: 在鲁克伍德，只有少数的女性被允许设计陶瓷实体并对其进行装饰，劳拉·弗莱是其中之一。
+  claim_scope: basic_fact
+  accessed_date: null

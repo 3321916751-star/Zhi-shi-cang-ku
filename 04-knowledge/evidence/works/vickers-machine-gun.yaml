@@ -1,0 +1,39 @@
+# 证据表 · vickers-machine-gun
+# 生成：scripts/build_evidence.py（evidence_id / source_id / source_span / original_quote 不要手改）
+# 手填：field =「<字段组>/<项目>」，claim_scope = 五级之一
+# 空 field 或空 claim_scope 视为未登记，check_evidence.py 报 E。
+schema_version: 1
+kind: evidence-table
+ku_id: works/vickers-machine-gun.md
+ku_type: work
+doc_id: ch19-first-world-war
+independence_group: book_ch19-first-world-war
+evidence:
+- evidence_id: evd-vickers-machine-gun-001
+  field: 基本信息/来源
+  source_id: ch19-first-world-war
+  source_span: L15
+  original_quote: 这种枪机通过减轻重量、引入由高强度金属合金制成的组件来改进设计。
+  claim_scope: basic_fact
+  accessed_date: null
+- evidence_id: evd-vickers-machine-gun-002
+  field: 基本信息/采用
+  source_id: ch19-first-world-war
+  source_span: L15
+  original_quote: 1912年，英国军队采用维氏枪为标准机枪，并在整个战争中使用。
+  claim_scope: basic_fact
+  accessed_date: null
+- evidence_id: evd-vickers-machine-gun-003
+  field: 创作过程/用途
+  source_id: ch19-first-world-war
+  source_span: L15
+  original_quote: 它后来成为英国和法国军用飞机的一个标准武器，尤其是1916年之后，这也是首次将机枪安装到飞机上使用。
+  claim_scope: basic_fact
+  accessed_date: null
+- evidence_id: evd-vickers-machine-gun-004
+  field: 创作过程/用途
+  source_id: ch19-first-world-war
+  source_span: L15
+  original_quote: 在原有基础上改良后的维氏机枪，也用于英国的坦克和高射炮。
+  claim_scope: basic_fact
+  accessed_date: null

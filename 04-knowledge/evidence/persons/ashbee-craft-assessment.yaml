@@ -1,0 +1,39 @@
+# 证据表 · ashbee-craft-assessment
+# 生成：scripts/build_evidence.py（evidence_id / source_id / source_span / original_quote 不要手改）
+# 手填：field =「<字段组>/<项目>」，claim_scope = 五级之一
+# 空 field 或空 claim_scope 视为未登记，check_evidence.py 报 E。
+schema_version: 1
+kind: evidence-table
+ku_id: persons/ashbee-craft-assessment.md
+ku_type: person
+doc_id: ch32-middle-east
+independence_group: book_ch32-middle-east
+evidence:
+- evidence_id: evd-ashbee-craft-assessment-001
+  field: 创作过程/成就
+  source_id: ch32-middle-east
+  source_span: L424
+  original_quote: 历史学家诺亚·瓦斯勒-罗宾（Noah Hysler-Rubin）指出，阿什比（Chares Robert Ashbee）就任耶路撒冷的短暂时期内（1918—1922）最大的成就体现在手工艺方面，而非城市的规划，因为他没能实现自己最初设想的大多数工程。
+  claim_scope: basic_fact
+  accessed_date: null
+- evidence_id: evd-ashbee-craft-assessment-002
+  field: 创作过程/认同
+  source_id: ch32-middle-east
+  source_span: L424
+  original_quote: 在推进手工艺时，阿什比（Ashbee）已经对贝扎雷工艺美术学校有深入了解，他认同学校 反对工业体系的目的，但是不喜欢它的宗教色彩和对犹太人的偏重。
+  claim_scope: basic_fact
+  accessed_date: null
+- evidence_id: evd-ashbee-craft-assessment-003
+  field: 创作过程/分歧
+  source_id: ch32-middle-east
+  source_span: L424
+  original_quote: 他还认为犹太人的天赋更多体现在规划领域而非手工艺方面。
+  claim_scope: basic_fact
+  accessed_date: null
+- evidence_id: evd-ashbee-craft-assessment-004
+  field: 创作过程/立场
+  source_id: ch32-middle-east
+  source_span: L424
+  original_quote: 尽管阿什比自己拥有犹太人血统，但是他和巴勒斯坦其他的英国殖民者一样，同情阿拉伯人，反对建立一个独立的犹太家园。
+  claim_scope: basic_fact
+  accessed_date: null

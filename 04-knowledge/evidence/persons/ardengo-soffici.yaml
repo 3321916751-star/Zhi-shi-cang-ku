@@ -1,0 +1,39 @@
+# 证据表 · ardengo-soffici
+# 生成：scripts/build_evidence.py（evidence_id / source_id / source_span / original_quote 不要手改）
+# 手填：field =「<字段组>/<项目>」，claim_scope = 五级之一
+# 空 field 或空 claim_scope 视为未登记，check_evidence.py 报 E。
+schema_version: 1
+kind: evidence-table
+ku_id: persons/ardengo-soffici.md
+ku_type: person
+doc_id: ch18-avant-garde
+independence_group: book_ch18-avant-garde
+evidence:
+- evidence_id: evd-ardengo-soffici-001
+  field: 基本信息/身份
+  source_id: ch18-avant-garde
+  source_span: L456
+  original_quote: Soffici, 1879—1964年）开创了一份文化和政治报纸《拉谢巴》（Lacerba），此报纸的出版一直持续到1915年（图18.14）。
+  claim_scope: basic_fact
+  accessed_date: null
+- evidence_id: evd-ardengo-soffici-002
+  field: 创作过程/作品
+  source_id: ch18-avant-garde
+  source_span: L471
+  original_quote: 索菲奇为《拉谢巴》页面创作的词语组合，有点类似于马里内蒂的，尽管他的创作更为克制。
+  claim_scope: basic_fact
+  accessed_date: null
+- evidence_id: evd-ardengo-soffici-003
+  field: 创作过程/方法
+  source_id: ch18-avant-garde
+  source_span: L471
+  original_quote: 对角线从图片的顶部延伸至咖啡杯，这也是桌子的线，在桌上有茶杯、茶托和报纸。
+  claim_scope: basic_fact
+  accessed_date: null
+- evidence_id: evd-ardengo-soffici-004
+  field: 创作过程/方法
+  source_id: ch18-avant-garde
+  source_span: L471
+  original_quote: 索菲奇提供的无文字照片在形式上与立体派拼贴是最接近的。
+  claim_scope: basic_fact
+  accessed_date: null

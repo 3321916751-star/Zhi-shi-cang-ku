@@ -1,0 +1,39 @@
+# 证据表 · guimard-metro-entrances
+# 生成：scripts/build_evidence.py（evidence_id / source_id / source_span / original_quote 不要手改）
+# 手填：field =「<字段组>/<项目>」，claim_scope = 五级之一
+# 空 field 或空 claim_scope 视为未登记，check_evidence.py 报 E。
+schema_version: 1
+kind: evidence-table
+ku_id: works/guimard-metro-entrances.md
+ku_type: work
+doc_id: ch12-art-nouveau
+independence_group: book_ch12-art-nouveau
+evidence:
+- evidence_id: evd-guimard-metro-entrances-001
+  field: 题名/中文名
+  source_id: ch12-art-nouveau
+  source_span: L166
+  original_quote: 使鞭形线在巴黎人中流行起来的是吉玛德为巴黎地铁公司（Paris Métro）设计的地铁入口，在1900年至1913年间，这些入口得以安装。
+  claim_scope: basic_fact
+  accessed_date: null
+- evidence_id: evd-guimard-metro-entrances-002
+  field: 基本信息/材料
+  source_id: ch12-art-nouveau
+  source_span: L166
+  original_quote: 他发展出一套用铸铁、瓷和玻璃制成的模块化预制构件系列，该系列被组合成超过140个不同的出口，安装在这座城市的不同地点。
+  claim_scope: basic_fact
+  accessed_date: null
+- evidence_id: evd-guimard-metro-entrances-003
+  field: 创作过程/字体
+  source_id: ch12-art-nouveau
+  source_span: L166
+  original_quote: 同样值得注意的是吉玛德为大都会（Métropolitan）标志所设计的黄色背景上的绿色曲线形字体，该字体体现了他以形象的方式对线条所做的流畅演绎。
+  claim_scope: basic_fact
+  accessed_date: null
+- evidence_id: evd-guimard-metro-entrances-004
+  field: 评价与研究/定位
+  source_id: ch12-art-nouveau
+  source_span: L200
+  original_quote: 吉玛德的地铁入口是艺术原则应用于城市手工物品设计的早期范例。
+  claim_scope: source_claim
+  accessed_date: null

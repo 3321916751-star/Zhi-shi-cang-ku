@@ -1,0 +1,25 @@
+# 证据表 · afro-cuban-magazine-covers
+# 生成：scripts/build_evidence.py（evidence_id / source_id / source_span / original_quote 不要手改）
+# 手填：field =「<字段组>/<项目>」，claim_scope = 五级之一
+# 空 field 或空 claim_scope 视为未登记，check_evidence.py 报 E。
+schema_version: 1
+kind: evidence-table
+ku_id: terms/afro-cuban-magazine-covers.md
+ku_type: term
+doc_id: ch29-latin-america-caribbean
+independence_group: book_ch29-latin-america-caribbean
+evidence:
+- evidence_id: evd-afro-cuban-magazine-covers-001
+  field: 创作过程/接受
+  source_id: ch29-latin-america-caribbean
+  source_span: L113
+  original_quote: 20 世纪 30 年代中期，一些古巴的现代艺术家接受了古巴黑人（Afro-Cuban）的主题，譬如对黑皮肤舞者和乡村生活场景的描绘。
+  claim_scope: basic_fact
+  accessed_date: null
+- evidence_id: evd-afro-cuban-magazine-covers-002
+  field: 创作过程/运用
+  source_id: ch29-latin-america-caribbean
+  source_span: L113
+  original_quote: 安德烈斯和其他商业艺术家也不失时机地将这个意象运用到杂志封面上，从而与之前封面上那些身着惹眼的美国或欧洲最新时装的都市女性形象形成了鲜明的对比（彩图 50）。
+  claim_scope: basic_fact
+  accessed_date: null

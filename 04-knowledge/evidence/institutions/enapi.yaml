@@ -1,0 +1,32 @@
+# 证据表 · enapi
+# 生成：scripts/build_evidence.py（evidence_id / source_id / source_span / original_quote 不要手改）
+# 手填：field =「<字段组>/<项目>」，claim_scope = 五级之一
+# 空 field 或空 claim_scope 视为未登记，check_evidence.py 报 E。
+schema_version: 1
+kind: evidence-table
+ku_id: institutions/enapi.md
+ku_type: institution
+doc_id: ch27-italy-germany-ussr-portugal
+independence_group: book_ch27-italy-germany-ussr-portugal
+evidence:
+- evidence_id: evd-enapi-001
+  field: 基本信息/性质
+  source_id: ch27-italy-germany-ussr-portugal
+  source_span: L143
+  original_quote: 20 世纪 20 年代法西斯经济政策鼓励小手工艺公司，并且政府组建了两个组织为手工艺者提供课程，一个是国家手工艺与小工业组织，ENAPI（National Organization for Craftsmanship and Small Industries），另一个是国家工余组织，OND（National Afterwork Organization）。
+  claim_scope: basic_fact
+  accessed_date: null
+- evidence_id: evd-enapi-002
+  field: 创作过程/活动
+  source_id: ch27-italy-germany-ussr-portugal
+  source_span: L143
+  original_quote: ENAPI 也推动举办竞赛、鼓励艺术家设计、工匠制作产品，然后销售这些产品，并最终举办装饰艺术展和贸易展会。
+  claim_scope: basic_fact
+  accessed_date: null
+- evidence_id: evd-enapi-003
+  field: 创作过程/领导
+  source_id: ch27-italy-germany-ussr-portugal
+  source_span: L143
+  original_quote: 从 1928 年起，这个组织的领导是艺术家、建筑师乔瓦尼·盖里尼（Giovanni Guerrini, 1887—1972），他为 1925 年蒙扎装饰艺术展设计了海报，并且他自己的艺术趣味是明确的新古典主义。
+  claim_scope: basic_fact
+  accessed_date: null

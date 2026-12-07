@@ -1,0 +1,46 @@
+# 证据表 · emery-walker
+# 生成：scripts/build_evidence.py（evidence_id / source_id / source_span / original_quote 不要手改）
+# 手填：field =「<字段组>/<项目>」，claim_scope = 五级之一
+# 空 field 或空 claim_scope 视为未登记，check_evidence.py 报 E。
+schema_version: 1
+kind: evidence-table
+ku_id: persons/emery-walker.md
+ku_type: person
+doc_id: ch10-arts-crafts
+independence_group: book_ch10-arts-crafts
+evidence:
+- evidence_id: evd-emery-walker-001
+  field: 基本信息/身份
+  source_id: ch10-arts-crafts
+  source_span: L295
+  original_quote: 马克穆多在设计和字体排印方面的顾问是艾莫瑞·沃克（Emery Walker, 1851—1933年），奇西威克印刷厂（Chiswick Press）的印刷和字体排印大师，他以对高质量印刷的注重而闻名。
+  claim_scope: basic_fact
+  accessed_date: null
+- evidence_id: evd-emery-walker-002
+  field: 创作过程/影响莫里斯
+  source_id: ch10-arts-crafts
+  source_span: L304
+  original_quote: 莫里斯对字体排印的兴趣是因为1884年他与艾莫利·沃克的相遇而激发出来，那一年《木马》首次问世。
+  claim_scope: basic_fact
+  accessed_date: null
+- evidence_id: evd-emery-walker-003
+  field: 创作过程/影响莫里斯
+  source_id: ch10-arts-crafts
+  source_span: L304
+  original_quote: 1888年，对印刷史有着广泛知识和许多实践经验的沃克，受邀为“艺术与手工艺展览协会”举办了一次关于印刷的讲座。
+  claim_scope: basic_fact
+  accessed_date: null
+- evidence_id: evd-emery-walker-004
+  field: 创作过程/创办
+  source_id: ch10-arts-crafts
+  source_span: L351
+  original_quote: 该印刷厂由书籍装订商库布顿·桑德森（T. J. Cobden-Sanderson, 1840—1922年）和私人印刷厂运动的“灰衣主教”（éminence grise）艾莫瑞·沃克于1900年创办。
+  claim_scope: basic_fact
+  accessed_date: null
+- evidence_id: evd-emery-walker-005
+  field: 评价与研究/定位
+  source_id: ch10-arts-crafts
+  source_span: L351
+  original_quote: 正是沃克首先指导了莫里斯，后来不断影响着其他大多数私人印刷厂创办人，或者是提出建议或者是为其设计字体，指导他们的书籍具体设计。
+  claim_scope: interpretive_claim
+  accessed_date: null

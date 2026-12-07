@@ -1,0 +1,32 @@
+# 证据表 · british-art-in-industry-1935
+# 生成：scripts/build_evidence.py（evidence_id / source_id / source_span / original_quote 不要手改）
+# 手填：field =「<字段组>/<项目>」，claim_scope = 五级之一
+# 空 field 或空 claim_scope 视为未登记，check_evidence.py 报 E。
+schema_version: 1
+kind: evidence-table
+ku_id: events/british-art-in-industry-1935.md
+ku_type: event
+doc_id: ch23-britain
+independence_group: book_ch23-britain
+evidence:
+- evidence_id: evd-british-art-in-industry-1935-001
+  field: 基本信息/时间
+  source_id: ch23-britain
+  source_span: L108
+  original_quote: 1935年，“工业中的英国艺术”展览在伦敦举行，这是由皇家艺术研究院和柏林顿议会的英国皇家艺术学会（Royal Academy and the Royal Society of Arts）赞助的。
+  claim_scope: basic_fact
+  accessed_date: null
+- evidence_id: evd-british-art-in-industry-1935-002
+  field: 评价与研究/评价
+  source_id: ch23-britain
+  source_span: L108
+  original_quote: 批评家认为该展览展出的作品很独特，只是有的作品构思比较差。
+  claim_scope: basic_fact
+  accessed_date: null
+- evidence_id: evd-british-art-in-industry-1935-003
+  field: 评价与研究/影响
+  source_id: ch23-britain
+  source_span: L110
+  original_quote: 1933 年的多兰大厅展（Dorland Hall Exhibition）和两年之后的柏林顿宫展（Burlington House），它们在很大程度上传播了关于优秀设计的概念，但是相比这些产品的更广泛的商业展览来说，这些展览在吸引大众方面并不成功，比如相比 1915 年开始的年度英国工业展会，以及 1908 年由《每日邮报》发起的“理想家居展”。
+  claim_scope: basic_fact
+  accessed_date: null

@@ -1,0 +1,448 @@
+generated_by: scripts/discover_types.py
+generated_at: 2026-12-04 18:46
+doc_id: ch04-medieval-islamic
+types:
+  person:
+    zh: 人物
+    role: core
+    cards: 25
+    card_files:
+    - abu-bakr.md
+    - adam-lucas.md
+    - al-jazari.md
+    - archimedes.md
+    - behzad.md
+    - bint-al-ibari.md
+    - charlemagne.md
+    - christian-jurgensen-thomsen.md
+    - ctesibius.md
+    - daniel-wilson.md
+    - henri-pirenne.md
+    - hero-of-alexandria.md
+    - ibn-al-bawwab.md
+    - ibn-muqlah.md
+    - jean-gimpel.md
+    - konrad-keyser.md
+    - louis-leakey.md
+    - lynn-white.md
+    - mumford.md
+    - philon-of-byzantium.md
+    - robert-grosseteste.md
+    - roger-bacon.md
+    - shazi.md
+    - villard-de-honnecourt.md
+    - yaqut-al-mustasimi.md
+    candidates_hinted: 25
+    candidate_mentions: 26
+    candidates_uncovered: []
+    decided:
+      build: 14
+    signal_hits: []
+    status: active
+  family:
+    zh: 家族
+    role: conditional
+    cards: 0
+    card_files: []
+    candidates_hinted: 0
+    candidate_mentions: 0
+    candidates_uncovered: []
+    decided: {}
+    signal_hits: []
+    status: unused
+  institution:
+    zh: 机构与政治实体
+    role: core
+    cards: 0
+    card_files: []
+    candidates_hinted: 0
+    candidate_mentions: 0
+    candidates_uncovered: []
+    decided: {}
+    signal_hits:
+    - word: 大学
+      segment: c04.s12.p01
+      line: 229
+      text: 对于研究中世纪欧洲，小林恩·怀特（Lynn White Jr.）的《中世纪科技和社会变革》（Medieval Technology and Social Change）是一篇标准文
+    - word: 学院
+      segment: c04.s04.p04
+      line: 103
+      text: Morris) 和沃尔特·格罗皮乌斯 (Walter Gropius) 等带来灵感。作为德国包豪斯的第一位代表人物，格罗皮乌斯在学院宣言中把教堂视作匠人间为了崇高的目标合作的典范。
+    - word: 公司
+      segment: c04.s06.p01
+      line: 145
+      text: 中世纪城镇延续了罗马时代的做法，用公共标志来辨别旅馆或手工艺人工坊，实际上这种做法在该时期得到了进一步的发展。除了简单地用工具或产品来代表某一买卖行为，有时人们也会用夸张的语句或者
+    - word: 作坊
+      segment: c04.s03.p19
+      line: 53
+      text: 虽然中世纪经济主要以农业为主，传统手工生产阻碍创新的出现，但是消费文化继续发展，制造业活动也依然进行。这些活动表明，相比于希腊和罗马文化，中世纪文化对省力设备的兴趣更浓。这在弗兰德
+    - word: 协会
+      segment: c04.s06.p01
+      line: 145
+      text: 中世纪城镇延续了罗马时代的做法，用公共标志来辨别旅馆或手工艺人工坊，实际上这种做法在该时期得到了进一步的发展。除了简单地用工具或产品来代表某一买卖行为，有时人们也会用夸张的语句或者
+    status: blind
+  place:
+    zh: 地点及建筑空间
+    role: core
+    cards: 12
+    card_files:
+    - ajjer-plateau.md
+    - arnhem-land.md
+    - auditorium-cave.md
+    - byblos.md
+    - byzantium.md
+    - erlitou.md
+    - mohenjo-daro.md
+    - olary.md
+    - olduvai-gorge.md
+    - rome.md
+    - saint-acheul.md
+    - vallon-pont-d-arc.md
+    candidates_hinted: 13
+    candidate_mentions: 13
+    candidates_uncovered: []
+    decided:
+      build: 4
+    signal_hits:
+    - word: 学院
+      segment: c04.s04.p04
+      line: 103
+      text: Morris) 和沃尔特·格罗皮乌斯 (Walter Gropius) 等带来灵感。作为德国包豪斯的第一位代表人物，格罗皮乌斯在学院宣言中把教堂视作匠人间为了崇高的目标合作的典范。
+    - word: 公司
+      segment: c04.s06.p01
+      line: 145
+      text: 中世纪城镇延续了罗马时代的做法，用公共标志来辨别旅馆或手工艺人工坊，实际上这种做法在该时期得到了进一步的发展。除了简单地用工具或产品来代表某一买卖行为，有时人们也会用夸张的语句或者
+    - word: 协会
+      segment: c04.s06.p01
+      line: 145
+      text: 中世纪城镇延续了罗马时代的做法，用公共标志来辨别旅馆或手工艺人工坊，实际上这种做法在该时期得到了进一步的发展。除了简单地用工具或产品来代表某一买卖行为，有时人们也会用夸张的语句或者
+    - word: 政府
+      segment: c04.s03.p02
+      line: 16
+      text: 中世纪社会主要以农业社会为主，而这段时期也见证了城镇的早期发展。罗马衰落之后不得不重建城市生活，需要重新确立及定位城市居民的身份。若没有强大的中央政府及军队的保护，欧洲民众几个世纪
+    status: active
+  work:
+    zh: 艺术作品与设计对象
+    role: core
+    cards: 45
+    card_files:
+    - acheulean-handaxe.md
+    - aegean-inlaid-dagger.md
+    - aeolipile.md
+    - albarello.md
+    - bedside-cabinet.md
+    - body-armour.md
+    - book-of-kells.md
+    - bronze-ding.md
+    - castle-clock.md
+    - cretan-seal.md
+    - crosby-garrett-helmet.md
+    - cylinder-seal.md
+    - dagobert-folding-chair.md
+    - eyeglasses.md
+    - folding-stool.md
+    - gui-vessel.md
+    - gundestrup-cauldron.md
+    - harvester-vase.md
+    - heavy-plough.md
+    - hetepheres-furniture.md
+    - holmgaard-bow.md
+    - horse-collar.md
+    - horseshoe.md
+    - indus-seal.md
+    - isleham-hoard.md
+    - jomon-pottery.md
+    - kamares-ware.md
+    - klismos.md
+    - kylix.md
+    - langdale-polished-axe.md
+    - lydian-coin.md
+    - mechanical-clock.md
+    - metal-pen-box.md
+    - parthenon.md
+    - plough.md
+    - portland-vase.md
+    - potters-wheel.md
+    - stirrup.md
+    - trebuchet.md
+    - tres-riches-heures.md
+    - trireme.md
+    - tutankhamun-throne.md
+    - viking-longship.md
+    - villard-sketchbook.md
+    - water-mill.md
+    candidates_hinted: 4
+    candidate_mentions: 4
+    candidates_uncovered: []
+    decided:
+      build: 28
+    signal_hits: []
+    status: active
+  publication:
+    zh: 出版物
+    role: core
+    cards: 4
+    card_files:
+    - bellifortis.md
+    - book-of-ingenious-devices.md
+    - book-of-knowledge-of-ingenious-mechanical-devices.md
+    - kaogongji.md
+    candidates_hinted: 25
+    candidate_mentions: 34
+    candidates_uncovered: []
+    decided:
+      build: 4
+    signal_hits: []
+    status: active
+  archive:
+    zh: 文献与档案
+    role: core
+    cards: 0
+    card_files: []
+    candidates_hinted: 0
+    candidate_mentions: 0
+    candidates_uncovered: []
+    decided: {}
+    signal_hits: []
+    status: unused
+  term:
+    zh: 概念与术语
+    role: core
+    cards: 60
+    card_files:
+    - aegean-civilization.md
+    - aniconism.md
+    - banausoi.md
+    - bantu-expansion.md
+    - books-of-hours.md
+    - carolingian-minuscule.md
+    - chinese-script.md
+    - city-state.md
+    - civilization-concept.md
+    - composite-tool.md
+    - craft-guild.md
+    - cretan-script.md
+    - cuneiform.md
+    - dawenkou-culture.md
+    - egyptian-civilization.md
+    - egyptian-furniture-design.md
+    - egyptian-state-craft.md
+    - epigraphic-ware.md
+    - european-bronze-age.md
+    - european-iron-age.md
+    - gothic.md
+    - greek-alphabet.md
+    - greek-public-statuary.md
+    - hallstatt-culture.md
+    - heraldry.md
+    - herat-school.md
+    - incipient-market-economy.md
+    - indus-script.md
+    - invention.md
+    - islamic-calligraphy.md
+    - kufic.md
+    - la-tene-culture.md
+    - libelli.md
+    - longshan-culture.md
+    - lusterware.md
+    - manorialism.md
+    - middle-ages.md
+    - migration-period.md
+    - north-american-copper.md
+    - olmec-culture.md
+    - oracle-bone-script.md
+    - ordinator.md
+    - paper.md
+    - papyrus.md
+    - phoenician-alphabet.md
+    - proportional-writing.md
+    - rock-art.md
+    - roman-alphabet.md
+    - roman-capitals.md
+    - roman-furniture.md
+    - roman-law.md
+    - roman-shop-signs.md
+    - scriptorium.md
+    - siege-machinery.md
+    - standardization.md
+    - star-and-crescent.md
+    - three-age-system.md
+    - ubaid-culture.md
+    - uncials.md
+    - zhou-dynasty.md
+    candidates_hinted: 48
+    candidate_mentions: 51
+    candidates_uncovered: []
+    decided:
+      build: 39
+    signal_hits:
+    - word: 技术
+      segment: c04.s01.p01
+      line: 8
+      text: 近些年，新的史学研究认为，欧洲与同期发展的世界其他地方存在较为密切的关系。公元前800年之前很久，远途贸易已经开始把不同地区联系在一起，与伊斯兰教及后来的基督教在非洲和中东地区所起
+    - word: 工艺
+      segment: c04.s01.p01
+      line: 8
+      text: 近些年，新的史学研究认为，欧洲与同期发展的世界其他地方存在较为密切的关系。公元前800年之前很久，远途贸易已经开始把不同地区联系在一起，与伊斯兰教及后来的基督教在非洲和中东地区所起
+    - word: 做法
+      segment: c04.s06.p01
+      line: 145
+      text: 中世纪城镇延续了罗马时代的做法，用公共标志来辨别旅馆或手工艺人工坊，实际上这种做法在该时期得到了进一步的发展。除了简单地用工具或产品来代表某一买卖行为，有时人们也会用夸张的语句或者
+    - word: 制造
+      segment: c04.s03.p03
+      line: 18
+      text: 相比之下，西欧农业经济主要在封建领主所有的大型庄园周围得以发展。教会也不断扩展，并填补了罗马世俗权力结构消失留下的空白。封建领主及神职人员受最低阶层农民的供养。农民为封建领主耕种土
+    status: active
+  procedure:
+    zh: 程序、机制与惯例
+    role: core
+    cards: 19
+    card_files:
+    - acheulean-industry.md
+    - aurignacian-industry.md
+    - bronze-casting.md
+    - cathedral-construction.md
+    - glassblowing.md
+    - glassmaking.md
+    - greek-shipbuilding.md
+    - greek-vase-painting.md
+    - indus-craft-production.md
+    - ironworking.md
+    - islamic-metalwork.md
+    - levallois-technique.md
+    - manuscript-production.md
+    - oldowan-industry.md
+    - phoenician-shipbuilding.md
+    - roman-metalworking.md
+    - textile-mechanization.md
+    - water-powered-milling.md
+    - yangshao-pottery.md
+    candidates_hinted: 24
+    candidate_mentions: 25
+    candidates_uncovered: []
+    decided:
+      build: 10
+    signal_hits: []
+    status: active
+  event:
+    zh: 事件
+    role: core
+    cards: 0
+    card_files: []
+    candidates_hinted: 0
+    candidate_mentions: 0
+    candidates_uncovered: []
+    decided: {}
+    signal_hits: []
+    status: blind
+findings:
+  event_blind_spot:
+    segments: 7
+    sample:
+    - segment: c04.s03.p10
+      line: 32
+      verbs:
+      - 出版
+      - 提出
+      text: 15世纪出版了一些早期关于枪支结构的手册，值得一提的是康拉德·凯泽（Konrad Keyser）的《战争防御工事》（Bellifortis），它涵盖了广阔的军事技术内容，其中叙述了
+    - segment: c04.s03.p16
+      line: 44
+      verbs:
+      - 建立
+      text: 行会条例甚至会精确到一英寸布条上纺织线的数量，而其中大部分强调的是工资及工作环境，但也关注行会成员的个人行为包括向什么慈善机构捐赠、怎样着装及如何履行公民职责等。行会体系直到13世
+    - segment: c04.s03.p31
+      line: 89
+      verbs:
+      - 发表
+      text: 除了早期技术在新型工业过程中的应用，中世纪的另一特点便是科技创新的出现，即能够在尚不存在的科技基础上预见新发明。虽然早期社会在某些程度上也曾出现过类似的创新人物，例如拜占庭时期的菲
+    - segment: c04.s05.p05
+      line: 131
+      verbs:
+      - 出版
+      text: 15 世纪早期法国贝里公爵（Duc du Berry）开办的书写室便是一个很好的例子。贝里公爵招募了来自荷兰林堡家（Limbourgs）的三兄弟在其书写室工作。1412 至 141
+    - segment: c04.s08.p06
+      line: 163
+      verbs:
+      - 建立
+      text: 阿拉伯书法拥有悠久的历史，成百上千的字体因其名称或范例而被熟知。最初的字体被称为库法体（Kufic，因库法城得名，位于现今伊拉克地区），其行笔刚劲有力、棱角突出，并作为建筑碑文字体
+    - segment: c04.s10.p08
+      line: 219
+      verbs:
+      - 出版
+      text: 相较同类型的另一本较晚出的书《精巧机械装置知识》（Book of Knowledge of Ingenious Mechanical Devices）于1206年出版，作者艾尔·加
+    - segment: c04.s12.p01
+      line: 229
+      verbs:
+      - 发表
+      text: 对于研究中世纪欧洲，小林恩·怀特（Lynn White Jr.）的《中世纪科技和社会变革》（Medieval Technology and Social Change）是一篇标准文
+  taxon_as_actor:
+    segments: 0
+    excluded:
+    - 能人
+    sample: []
+  hint_vs_decision:
+  - name: 城镇内手工业
+    hinted: procedure
+    decided: term
+    action: build
+    by: ''
+  - name: 《祈祷书》
+    hinted: publication
+    decided: term
+    action: build
+    by: ''
+  - name: 《凯尔经》
+    hinted: publication
+    decided: work
+    action: build
+    by: ''
+  - name: 《贝里公爵的豪华时祷书》
+    hinted: publication
+    decided: work
+    action: build
+    by: ''
+  - name: 法兰克国王查理曼大帝
+    hinted: term
+    decided: person
+    action: build
+    by: ''
+  - name: 艾尔·加扎利
+    hinted: work
+    decided: person
+    action: build
+    by: ''
+  - name: 萨迪克
+    hinted: term
+    decided: person
+    action: build
+    by: ''
+  sub_type_usage:
+    designer: 7
+    scholar: 10
+    engineer: 4
+    patron: 1
+    critic: 2
+    craftsman: 1
+    site: 7
+    city: 4
+    district: 1
+    craft_process: 13
+    manufacturing: 6
+    manual: 1
+    monograph: 3
+    craft_terminology: 10
+    style: 4
+    technique: 4
+    periodization: 4
+    material: 2
+    professional_title: 1
+    tool: 6
+    weapon: 4
+    vessel: 4
+    furniture: 6
+    graphic: 3
+    metalwork: 7
+    product: 9
+    ceramics: 1
+    glass: 1
+    vehicle: 2

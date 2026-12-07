@@ -1,0 +1,54 @@
+# 证据表 · beirut-mission-presses
+# 生成：scripts/build_evidence.py（evidence_id / source_id / source_span / original_quote 不要手改）
+# 手填：field =「<字段组>/<项目>」，claim_scope = 五级之一
+# 空 field 或空 claim_scope 视为未登记，check_evidence.py 报 E。
+schema_version: 1
+kind: evidence-table
+ku_id: institutions/beirut-mission-presses.md
+ku_type: institution
+doc_id: ch32-middle-east
+independence_group: book_ch32-middle-east
+evidence:
+- evidence_id: evd-beirut-mission-presses-001
+  field: 创作过程/成立
+  source_id: ch32-middle-east
+  source_span: L860
+  original_quote: 19世纪中期，两个重要的宗教出版社在贝鲁特成立：美国出版社（the American Mission Press of the Presbyterian Board of Foreign Missions）和天主教出版社（L'Imprimerie Catholique des Pères Jésuites, The Catholic Press of the Jesuit
+    Fathers）。
+  claim_scope: basic_fact
+  accessed_date: null
+- evidence_id: evd-beirut-mission-presses-002
+  field: 创作过程/出版
+  source_id: ch32-middle-east
+  source_span: L860
+  original_quote: 1869年，这两个出版社共出版了30种图书，共计360000本。
+  claim_scope: basic_fact
+  accessed_date: null
+- evidence_id: evd-beirut-mission-presses-003
+  field: 创作过程/语言
+  source_id: ch32-middle-east
+  source_span: L860
+  original_quote: 这些书印有阿拉伯语、法语和英语版，并使用国外进口的印刷机。
+  claim_scope: basic_fact
+  accessed_date: null
+- evidence_id: evd-beirut-mission-presses-004
+  field: 创作过程/圣经
+  source_id: ch32-middle-east
+  source_span: L860
+  original_quote: 天主 教出版社（L'Imprimerie Catholique）最主要的书册是《圣经》的第一个阿拉伯版本，这一版在1878年巴黎展会上获奖。
+  claim_scope: basic_fact
+  accessed_date: null
+- evidence_id: evd-beirut-mission-presses-005
+  field: 创作过程/中心
+  source_id: ch32-middle-east
+  source_span: L860
+  original_quote: 宗教出版社的活动，也包括出版非宗教类书籍，促使贝鲁特成为阿拉伯世界的主要出版中心。
+  claim_scope: basic_fact
+  accessed_date: null
+- evidence_id: evd-beirut-mission-presses-006
+  field: 创作过程/并存
+  source_id: ch32-middle-east
+  source_span: L860
+  original_quote: 其他出版社也同时出版宗教和世俗类书籍。
+  claim_scope: basic_fact
+  accessed_date: null

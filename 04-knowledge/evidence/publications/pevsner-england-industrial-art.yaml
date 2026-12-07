@@ -1,0 +1,32 @@
+# 证据表 · pevsner-england-industrial-art
+# 生成：scripts/build_evidence.py（evidence_id / source_id / source_span / original_quote 不要手改）
+# 手填：field =「<字段组>/<项目>」，claim_scope = 五级之一
+# 空 field 或空 claim_scope 视为未登记，check_evidence.py 报 E。
+schema_version: 1
+kind: evidence-table
+ku_id: publications/pevsner-england-industrial-art.md
+ku_type: publication
+doc_id: ch23-britain
+independence_group: book_ch23-britain
+evidence:
+- evidence_id: evd-pevsner-england-industrial-art-001
+  field: 创作过程/结论
+  source_id: ch23-britain
+  source_span: L16
+  original_quote: 在《英格兰工业设计探索》这本书的最后章节里，也就是在这本1937年出版的研究册子里，尼古拉·佩夫斯纳（1902—1983）总结了他关于英国设计与制造业两年的研究成果，在这一研究成果中他发表了较为激进的结论，即认为“90%的英国工业产业在艺术品位上是有异议的”。
+  claim_scope: basic_fact
+  accessed_date: null
+- evidence_id: evd-pevsner-england-industrial-art-002
+  field: 创作过程/问题
+  source_id: ch23-britain
+  source_span: L16
+  original_quote: 佩夫斯纳发现，英国大多数工厂中的设计通常情况下都是缺席的，产品基本上都是来自销售商、管理者、店员的意愿，或者其他没有经过设计专业训练的人。
+  claim_scope: basic_fact
+  accessed_date: null
+- evidence_id: evd-pevsner-england-industrial-art-003
+  field: 评价与研究/适用
+  source_id: ch23-britain
+  source_span: L16
+  original_quote: 尽管佩夫斯纳的调研聚焦于英国中部，但是也没有证据说明英国其他地方是乐观的，因此他的发现与研究对于英国整体设计情况也是适用的。
+  claim_scope: basic_fact
+  accessed_date: null

@@ -1,0 +1,39 @@
+# 证据表 · jaime-valls-cuba
+# 生成：scripts/build_evidence.py（evidence_id / source_id / source_span / original_quote 不要手改）
+# 手填：field =「<字段组>/<项目>」，claim_scope = 五级之一
+# 空 field 或空 claim_scope 视为未登记，check_evidence.py 报 E。
+schema_version: 1
+kind: evidence-table
+ku_id: persons/jaime-valls-cuba.md
+ku_type: person
+doc_id: ch29-latin-america-caribbean
+independence_group: book_ch29-latin-america-caribbean
+evidence:
+- evidence_id: evd-jaime-valls-cuba-001
+  field: 创作过程/赴古
+  source_id: ch29-latin-america-caribbean
+  source_span: L107
+  original_quote: 瓦尔斯出生于西班牙的加泰罗尼亚地区，1901年他18岁时来到哈瓦那。
+  claim_scope: basic_fact
+  accessed_date: null
+- evidence_id: evd-jaime-valls-cuba-002
+  field: 创作过程/成长
+  source_id: ch29-latin-america-caribbean
+  source_span: L107
+  original_quote: 在哈瓦那，瓦尔斯很快成长为一名成功的漫画家、插画家和海报设计师，并迅速发展成古巴最为杰出的广告艺术家，创造各类杂志广告和海报。
+  claim_scope: basic_fact
+  accessed_date: null
+- evidence_id: evd-jaime-valls-cuba-003
+  field: 创作过程/讽刺
+  source_id: ch29-latin-america-caribbean
+  source_span: L107
+  original_quote: 与此同时，瓦尔斯也受聘为杂志《讨论》（La Discussion）的政治讽刺漫画家，并任职多年。
+  claim_scope: basic_fact
+  accessed_date: null
+- evidence_id: evd-jaime-valls-cuba-004
+  field: 创作过程/技法
+  source_id: ch29-latin-america-caribbean
+  source_span: L107
+  original_quote: 在古巴艺术家中，他最了解最新的各类欧洲海报运动，因此，在哈瓦那举办的各类海报竞赛中，回回都能独占鳌头。
+  claim_scope: basic_fact
+  accessed_date: null

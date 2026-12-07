@@ -1,0 +1,32 @@
+# 证据表 · vladimir-favorsky
+# 生成：scripts/build_evidence.py（evidence_id / source_id / source_span / original_quote 不要手改）
+# 手填：field =「<字段组>/<项目>」，claim_scope = 五级之一
+# 空 field 或空 claim_scope 视为未登记，check_evidence.py 报 E。
+schema_version: 1
+kind: evidence-table
+ku_id: persons/vladimir-favorsky.md
+ku_type: person
+doc_id: ch20-soviet-union
+independence_group: book_ch20-soviet-union
+evidence:
+- evidence_id: evd-vladimir-favorsky-001
+  field: 基本信息/生卒
+  source_id: ch20-soviet-union
+  source_span: L183
+  original_quote: 第二任校长弗拉基米尔·法沃尔斯基（Vladimir Favorsky, 1886—1964）是一位专攻传统技艺的木刻艺术家。
+  claim_scope: basic_fact
+  accessed_date: null
+- evidence_id: evd-vladimir-favorsky-002
+  field: 创作过程/教学
+  source_id: ch20-soviet-union
+  source_span: L183
+  original_quote: 他在学校的印刷、活字体及插画系任教并且他还让学生追随自己的保守风格。
+  claim_scope: basic_fact
+  accessed_date: null
+- evidence_id: evd-vladimir-favorsky-003
+  field: 评价与研究/立场
+  source_id: ch20-soviet-union
+  source_span: L208
+  original_quote: 早期平面艺术系由弗拉基米尔·法沃尔斯基主导，他教授书籍印刷，但专注于木刻插图，并结合传统印刷术来设计书籍和期刊。
+  claim_scope: basic_fact
+  accessed_date: null

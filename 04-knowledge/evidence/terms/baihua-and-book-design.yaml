@@ -1,0 +1,25 @@
+# 证据表 · baihua-and-book-design
+# 生成：scripts/build_evidence.py（evidence_id / source_id / source_span / original_quote 不要手改）
+# 手填：field =「<字段组>/<项目>」，claim_scope = 五级之一
+# 空 field 或空 claim_scope 视为未登记，check_evidence.py 报 E。
+schema_version: 1
+kind: evidence-table
+ku_id: terms/baihua-and-book-design.md
+ku_type: term
+doc_id: ch35-asia-china-siam
+independence_group: book_ch35-asia-china-siam
+evidence:
+- evidence_id: evd-baihua-and-book-design-001
+  field: 创作过程/改良
+  source_id: ch35-asia-china-siam
+  source_span: L256
+  original_quote: 在民国成立之后，这场政治与文化的改良运动对文学产生了极大的推动作用，进而也影响了书籍的物质形态。
+  claim_scope: basic_fact
+  accessed_date: null
+- evidence_id: evd-baihua-and-book-design-002
+  field: 创作过程/封面
+  source_id: ch35-asia-china-siam
+  source_span: L256
+  original_quote: 在文学上的改变主要集中于白话文的使用，白话的出现是对清代八股文的一种改良，在大众文化中，民间传说与民间歌曲，以及从传统纹样中提取的视觉图案和源自石雕的造 型都重新引起了人们的兴趣，新文学中固有的文化民族主义也在书籍与杂志封面的设计中得到了明显的表现。
+  claim_scope: basic_fact
+  accessed_date: null

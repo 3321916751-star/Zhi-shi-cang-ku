@@ -1,0 +1,32 @@
+# 证据表 · bratislava-faculties
+# 生成：scripts/build_evidence.py（evidence_id / source_id / source_span / original_quote 不要手改）
+# 手填：field =「<字段组>/<项目>」，claim_scope = 五级之一
+# 空 field 或空 claim_scope 视为未登记，check_evidence.py 报 E。
+schema_version: 1
+kind: evidence-table
+ku_id: institutions/bratislava-faculties.md
+ku_type: institution
+doc_id: ch25-central-eastern-europe
+independence_group: book_ch25-central-eastern-europe
+evidence:
+- evidence_id: evd-bratislava-faculties-001
+  field: 基本信息/性质
+  source_id: ch25-central-eastern-europe
+  source_span: L133
+  original_quote: 学校院系由维德拉根据材料和功能划分为：纺织、金属、木材、陶瓷、平面设计与广告、摄影、装饰画和橱窗设计。
+  claim_scope: basic_fact
+  accessed_date: null
+- evidence_id: evd-bratislava-faculties-002
+  field: 创作过程/师资
+  source_id: ch25-central-eastern-europe
+  source_span: L133
+  original_quote: 著名的国外艺术家和建筑师包括包豪斯院长汉斯·迈耶、拉兹洛·莫霍利-纳吉（László Moholy-Nagy）、杨·奇肖尔德（Jan Tschichold）；拉霍斯·卡萨克（Lajos Kassák）也曾在学校进行过演讲。
+  claim_scope: basic_fact
+  accessed_date: null
+- evidence_id: evd-bratislava-faculties-003
+  field: 创作过程/重点
+  source_id: ch25-central-eastern-europe
+  source_span: L137
+  original_quote: 学院的平面设计系和摄影系是捷克功能主义设计和广告艺术领域领先的推动者。
+  claim_scope: basic_fact
+  accessed_date: null

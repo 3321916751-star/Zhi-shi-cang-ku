@@ -1,0 +1,32 @@
+# 证据表 · portuguese-official-presses
+# 生成：scripts/build_evidence.py（evidence_id / source_id / source_span / original_quote 不要手改）
+# 手填：field =「<字段组>/<项目>」，claim_scope = 五级之一
+# 空 field 或空 claim_scope 视为未登记，check_evidence.py 报 E。
+schema_version: 1
+kind: evidence-table
+ku_id: events/portuguese-official-presses.md
+ku_type: event
+doc_id: ch33-africa
+independence_group: book_ch33-africa
+evidence:
+- evidence_id: evd-portuguese-official-presses-001
+  field: 创作过程/目的
+  source_id: ch33-africa
+  source_span: L319
+  original_quote: 葡萄牙可能是第一个在其殖民地创立官方出 版物的殖民政府。
+  claim_scope: basic_fact
+  accessed_date: null
+- evidence_id: evd-portuguese-official-presses-002
+  field: 创作过程/法令
+  source_id: ch33-africa
+  source_span: L319
+  original_quote: 1836年，葡萄牙政府颁布了一项法令，为了官方公告（Boletins Oficiais）以及其他文件的颁布，殖民地政府应该拥有在当地的出版社。
+  claim_scope: basic_fact
+  accessed_date: null
+- evidence_id: evd-portuguese-official-presses-003
+  field: 创作过程/执行
+  source_id: ch33-africa
+  source_span: L319
+  original_quote: 这项法令直到1842年才执行，当时佛得角（Cape Verde）成立了第一家出版社，随后1845年在安哥拉、1854年在美国分别成立了一家出版社。
+  claim_scope: basic_fact
+  accessed_date: null

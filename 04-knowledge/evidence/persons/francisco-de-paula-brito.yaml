@@ -1,0 +1,39 @@
+# 证据表 · francisco-de-paula-brito
+# 生成：scripts/build_evidence.py（evidence_id / source_id / source_span / original_quote 不要手改）
+# 手填：field =「<字段组>/<项目>」，claim_scope = 五级之一
+# 空 field 或空 claim_scope 视为未登记，check_evidence.py 报 E。
+schema_version: 1
+kind: evidence-table
+ku_id: persons/francisco-de-paula-brito.md
+ku_type: person
+doc_id: ch15-other-industrialization
+independence_group: book_ch15-other-industrialization
+evidence:
+- evidence_id: evd-francisco-de-paula-brito-001
+  field: 题名/中文名
+  source_id: ch15-other-industrialization
+  source_span: L240
+  original_quote: 弗朗西斯科·德·保拉·布里托（Francisco de Paula Brito, 1809—1861 年）原先是 Impressão 或 Tipografia Nacional（国家铸造厂）的学徒。
+  claim_scope: basic_fact
+  accessed_date: null
+- evidence_id: evd-francisco-de-paula-brito-002
+  field: 创作过程/工坊
+  source_id: ch15-other-industrialization
+  source_span: L240
+  original_quote: 1831 年至 1861 年期间，他在里约经营一家印刷工坊，这成为巴西知识分子和音乐家们群英荟萃的地方，他们都对现代性的问题很感兴趣。
+  claim_scope: basic_fact
+  accessed_date: null
+- evidence_id: evd-francisco-de-paula-brito-003
+  field: 创作过程/出版设计
+  source_id: ch15-other-industrialization
+  source_span: L240
+  original_quote: 德·保拉·布里托出版了一些重要的书籍、杂志和评论，它们都是在工坊内进行设计的，设计者要么是他，要么就是他的助手们。
+  claim_scope: basic_fact
+  accessed_date: null
+- evidence_id: evd-francisco-de-paula-brito-004
+  field: 创作过程/工坊
+  source_id: ch15-other-industrialization
+  source_span: L224
+  original_quote: 印刷所在1808年出版了第一份巴西报纸，即《里约热内卢公报》（Gazeta de Rio de Janeiro），尽管这份报纸汲取了以前在葡萄牙和英国新闻界出现过的文章。
+  claim_scope: source_claim
+  accessed_date: null

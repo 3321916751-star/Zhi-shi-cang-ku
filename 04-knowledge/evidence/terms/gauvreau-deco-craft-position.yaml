@@ -1,0 +1,25 @@
+# 证据表 · gauvreau-deco-craft-position
+# 生成：scripts/build_evidence.py（evidence_id / source_id / source_span / original_quote 不要手改）
+# 手填：field =「<字段组>/<项目>」，claim_scope = 五级之一
+# 空 field 或空 claim_scope 视为未登记，check_evidence.py 报 E。
+schema_version: 1
+kind: evidence-table
+ku_id: terms/gauvreau-deco-craft-position.md
+ku_type: term
+doc_id: ch31-commonwealth
+independence_group: book_ch31-commonwealth
+evidence:
+- evidence_id: evd-gauvreau-deco-craft-position-001
+  field: 创作过程/激励
+  source_id: ch31-commonwealth
+  source_span: L47
+  original_quote: 高夫雷认为，法国装饰艺术运动可以激发魁北克的设计师去设计高质量的装饰艺术产品，尤其是家具这一块。
+  claim_scope: basic_fact
+  accessed_date: null
+- evidence_id: evd-gauvreau-deco-craft-position-002
+  field: 创作过程/推崇
+  source_id: ch31-commonwealth
+  source_span: L47
+  original_quote: 他强烈反对美国家具制造商的批量化生产方式，推崇使用当地材料来进行原创手工艺制作，尤其是魁北克丰富的木材原料。
+  claim_scope: basic_fact
+  accessed_date: null

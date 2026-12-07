@@ -1,0 +1,95 @@
+# 证据表 · klismos
+# 生成：scripts/build_evidence.py（evidence_id / source_id / source_span / original_quote 不要手改）
+# 手填：field =「<字段组>/<项目>」，claim_scope = 五级之一
+# 空 field 或空 claim_scope 视为未登记，check_evidence.py 报 E。
+schema_version: 1
+kind: evidence-table
+ku_id: works/klismos.md
+ku_type: work
+doc_id: ch03-classical-byzantine
+independence_group: book_ch03-classical-byzantine
+evidence:
+- evidence_id: evd-klismos-001
+  field: 评价与研究/与埃及家具
+  source_id: ch03-classical-byzantine
+  source_span: L43
+  original_quote: 在埃及，我们知道大多数家具是为王室生产制造的，如在图坦卡蒙法老墓穴中发现的王座、椅子和床等器物。
+  claim_scope: source_claim
+  accessed_date: null
+- evidence_id: evd-klismos-002
+  field: 基本信息/文化归属
+  source_id: ch03-classical-byzantine
+  source_span: L43
+  original_quote: 相似的形式在希腊文化中也可见一斑，只有执政官等权贵才能拥有仪式用椅。
+  claim_scope: basic_fact
+  accessed_date: null
+- evidence_id: evd-klismos-003
+  field: 题名/原文拼写
+  source_id: ch03-classical-byzantine
+  source_span: L43
+  original_quote: 但希腊也出现了新式椅子，比如同女性相关的克里斯莫斯椅（kismos）或者轻便座椅（图3.02）。
+  claim_scope: entity_identity_only
+  accessed_date: null
+- evidence_id: evd-klismos-004
+  field: 基本信息/型式年代
+  source_id: ch03-classical-byzantine
+  source_span: L45
+  original_quote: 希腊早期，为设计这类座椅的形制进行了大量实验，但直到公元前5世纪才实现规格统一。
+  claim_scope: basic_fact
+  accessed_date: null
+- evidence_id: evd-klismos-005
+  field: 基本信息/使用场合
+  source_id: ch03-classical-byzantine
+  source_span: L45
+  original_quote: 克里斯莫斯椅是为了居家舒适和美观需要而设计的，并非仪式所需。
+  claim_scope: source_claim
+  accessed_date: null
+- evidence_id: evd-klismos-006
+  field: 创作过程/结构
+  source_id: ch03-classical-byzantine
+  source_span: L45
+  original_quote: 从弧形椅背到曲形椅腿，所有部分比例精巧，反映了希腊人对结构元素间平衡美的关注，这种关注也体现在对帕特农神庙的设计上（彩图5）。
+  claim_scope: basic_fact
+  accessed_date: null
+- evidence_id: evd-klismos-007
+  field: 创作过程/设计原则
+  source_id: ch03-classical-byzantine
+  source_span: L47
+  original_quote: 家具设计师和建筑师都相当注重朴素之美，这对希腊人来说具有深远的哲学含义。
+  claim_scope: source_claim
+  accessed_date: null
+- evidence_id: evd-klismos-008
+  field: 创作过程/与叙事的关系
+  source_id: ch03-classical-byzantine
+  source_span: L57
+  original_quote: 从克里斯莫斯椅可以看出，美的观念已同叙事功能分离开来，而后者曾是希腊大多数应用艺术的重要组成部分。
+  claim_scope: interpretive_claim
+  accessed_date: null
+- evidence_id: evd-klismos-009
+  field: 基本信息/类别
+  source_id: ch03-classical-byzantine
+  source_span: L57
+  original_quote: 其他家具类型包括板凳、沙发、床头柜及小桌子，还有专为婴儿设计的高脚椅子。
+  claim_scope: source_claim
+  accessed_date: null
+- evidence_id: evd-klismos-010
+  field: 评价与研究/与埃及家具
+  source_id: ch03-classical-byzantine
+  source_span: L57
+  original_quote: X型折叠椅同埃及早期的椅子具有相似之处，它的造型和克里斯莫斯椅一样简单。
+  claim_scope: source_claim
+  accessed_date: null
+- evidence_id: evd-klismos-011
+  field: 评价与研究/设计史地位
+  source_id: ch03-classical-byzantine
+  source_span: L57
+  original_quote: 从克里斯莫斯椅和X型折叠椅上不难发 现设计美学的萌芽，而其主要特点是功能和外形之间的联系，装饰性元素依附于结构性设计，形态上更倾向于流线型。
+  claim_scope: interpretive_claim
+  accessed_date: null
+- evidence_id: evd-klismos-012
+  field: 题名/图版
+  source_id: ch03-classical-byzantine
+  source_span: L53
+  original_quote: 图3.02：赫格索（Hegeso）石碑上的克里斯莫斯椅浮雕，约公元前420年。
+  claim_scope: bibliographic_fact
+  accessed_date: null

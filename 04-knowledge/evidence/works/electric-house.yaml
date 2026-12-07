@@ -1,0 +1,46 @@
+# 证据表 · electric-house
+# 生成：scripts/build_evidence.py（evidence_id / source_id / source_span / original_quote 不要手改）
+# 手填：field =「<字段组>/<项目>」，claim_scope = 五级之一
+# 空 field 或空 claim_scope 视为未登记，check_evidence.py 报 E。
+schema_version: 1
+kind: evidence-table
+ku_id: works/electric-house.md
+ku_type: work
+doc_id: ch27-italy-germany-ussr-portugal
+independence_group: book_ch27-italy-germany-ussr-portugal
+evidence:
+- evidence_id: evd-electric-house-001
+  field: 基本信息/设计者
+  source_id: ch27-italy-germany-ussr-portugal
+  source_span: L179
+  original_quote: 这座别墅由爱迪生公司资助建造，向公众展示现代化生活。
+  claim_scope: basic_fact
+  accessed_date: null
+- evidence_id: evd-electric-house-002
+  field: 创作过程/展示
+  source_id: ch27-italy-germany-ussr-portugal
+  source_span: L181
+  original_quote: 这座小别墅由包括一部分玻璃立面和一个平屋顶的直线型表面构成，它引起人们争论什么是适合工业时代的新建筑（图27.08）。
+  claim_scope: basic_fact
+  accessed_date: null
+- evidence_id: evd-electric-house-003
+  field: 创作过程/厨房
+  source_id: ch27-italy-germany-ussr-portugal
+  source_span: L181
+  original_quote: 别墅的屋顶阳台强化了它的现代性，两层的起居室以及皮耶罗·勃通尼（Piero Bottoni）设计的厨房，都基于弗雷德里克·温斯洛·泰勒（Frederick Winslow Taylor）的提高效率的方法。
+  claim_scope: basic_fact
+  accessed_date: null
+- evidence_id: evd-electric-house-004
+  field: 创作过程/厨房
+  source_id: ch27-italy-germany-ussr-portugal
+  source_span: L181
+  original_quote: 它也加入了法国的法兰克福厨房的特点，代表了整个欧洲对现代化生活的追求。
+  claim_scope: basic_fact
+  accessed_date: null
+- evidence_id: evd-electric-house-005
+  field: 创作过程/展示
+  source_id: ch27-italy-germany-ussr-portugal
+  source_span: L181
+  original_quote: 虽然当时电 器在意大利家庭还很稀缺，双年展周围的建筑和设计圈子中也只有少数人支持它们，“电屋”还是向新的生活方式吹响了“号角”。
+  claim_scope: basic_fact
+  accessed_date: null

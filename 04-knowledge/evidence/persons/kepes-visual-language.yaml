@@ -1,0 +1,32 @@
+# 证据表 · kepes-visual-language
+# 生成：scripts/build_evidence.py（evidence_id / source_id / source_span / original_quote 不要手改）
+# 手填：field =「<字段组>/<项目>」，claim_scope = 五级之一
+# 空 field 或空 claim_scope 视为未登记，check_evidence.py 报 E。
+schema_version: 1
+kind: evidence-table
+ku_id: persons/kepes-visual-language.md
+ku_type: person
+doc_id: ch28-united-states
+independence_group: book_ch28-united-states
+evidence:
+- evidence_id: evd-kepes-visual-language-001
+  field: 创作过程/领域
+  source_id: ch28-united-states
+  source_span: L717
+  original_quote: 这些领域包括摄影、产品设计、纺织品、室内设计和建筑以及杰奥杰·凯普斯领导的特殊照明车间，这个车间整合了摄影、电影、字体和版式设计。
+  claim_scope: basic_fact
+  accessed_date: null
+- evidence_id: evd-kepes-visual-language-002
+  field: 创作过程/车间
+  source_id: ch28-united-states
+  source_span: L717
+  original_quote: 凯普斯课程的基础是熟练运用各种抽象元素，如灯光、空间、线条、色彩以及蒙太奇等技术。
+  claim_scope: basic_fact
+  accessed_date: null
+- evidence_id: evd-kepes-visual-language-003
+  field: 创作过程/著作
+  source_id: ch28-united-states
+  source_span: L717
+  original_quote: 他将他的教学方法描述为《视觉语言》，这是1944年他在芝加哥移民出版商保罗·西奥博尔德（Paul Theobaldi）那里出版的一本非常有影响力的著作。
+  claim_scope: basic_fact
+  accessed_date: null

@@ -1,0 +1,18 @@
+# 证据表 · november-group
+# 生成：scripts/build_evidence.py（evidence_id / source_id / source_span / original_quote 不要手改）
+# 手填：field =「<字段组>/<项目>」，claim_scope = 五级之一
+# 空 field 或空 claim_scope 视为未登记，check_evidence.py 报 E。
+schema_version: 1
+kind: evidence-table
+ku_id: institutions/november-group.md
+ku_type: institution
+doc_id: ch21-weimar-germany
+independence_group: book_ch21-weimar-germany
+evidence:
+- evidence_id: evd-november-group-001
+  field: 基本信息/性质
+  source_id: ch21-weimar-germany
+  source_span: L21
+  original_quote: 波尔兹格将工业设计认定为无情的资本主义产物，也解释了战后大量左翼文化团体出现的原因，如左翼艺术与建筑家团体艺术委员会和激进艺术组织十一月学社（十一月组织），他们对工业设计无比反感，并试图营造出一个具有前工业社会时期特征的理想世界。
+  claim_scope: basic_fact
+  accessed_date: null

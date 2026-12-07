@@ -1,0 +1,32 @@
+# 证据表 · praesens
+# 生成：scripts/build_evidence.py（evidence_id / source_id / source_span / original_quote 不要手改）
+# 手填：field =「<字段组>/<项目>」，claim_scope = 五级之一
+# 空 field 或空 claim_scope 视为未登记，check_evidence.py 报 E。
+schema_version: 1
+kind: evidence-table
+ku_id: institutions/praesens.md
+ku_type: institution
+doc_id: ch25-central-eastern-europe
+independence_group: book_ch25-central-eastern-europe
+evidence:
+- evidence_id: evd-praesens-001
+  field: 基本信息/性质
+  source_id: ch25-central-eastern-europe
+  source_span: L355
+  original_quote: 最开始由建筑师斯奇蒙·西库斯（Szymon Syrkus, 1893—1964）发起，《现在》比《方块》更注重实效。
+  claim_scope: basic_fact
+  accessed_date: null
+- evidence_id: evd-praesens-002
+  field: 创作过程/主张
+  source_id: ch25-central-eastern-europe
+  source_span: L355
+  original_quote: 西库斯和国外多位现代主义建筑师联系，并希望将波兰住房和城镇规划问题与常规的欧洲讨论对接。
+  claim_scope: basic_fact
+  accessed_date: null
+- evidence_id: evd-praesens-003
+  field: 创作过程/展览
+  source_id: ch25-central-eastern-europe
+  source_span: L359
+  original_quote: 《现在》建筑师关于现代住房的想法在1930年举行的华沙最小单元展中表现得更加明显。
+  claim_scope: basic_fact
+  accessed_date: null

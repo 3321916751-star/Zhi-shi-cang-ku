@@ -1,0 +1,32 @@
+# 证据表 · olympia-national-exhibition
+# 生成：scripts/build_evidence.py（evidence_id / source_id / source_span / original_quote 不要手改）
+# 手填：field =「<字段组>/<项目>」，claim_scope = 五级之一
+# 空 field 或空 claim_scope 视为未登记，check_evidence.py 报 E。
+schema_version: 1
+kind: evidence-table
+ku_id: events/olympia-national-exhibition.md
+ku_type: event
+doc_id: ch11-exhibitions-europe
+independence_group: book_ch11-exhibitions-europe
+evidence:
+- evidence_id: evd-olympia-national-exhibition-001
+  field: 创作过程/目的
+  source_id: ch11-exhibitions-europe
+  source_span: L386
+  original_quote: 对于尝试工业化的希腊来说，水晶宫的一个显著影响是被称作奥林匹亚的国家展览的组织，该展览是为了推销希腊本国的工业、农业以及畜牧业产品。
+  claim_scope: basic_fact
+  accessed_date: null
+- evidence_id: evd-olympia-national-exhibition-002
+  field: 创作过程/届次
+  source_id: ch11-exhibitions-europe
+  source_span: L386
+  original_quote: 第一届是1859年在雅典，随后直到1888年举办了另外四次，尽管这个国家展最初是想办成年度展的。
+  claim_scope: basic_fact
+  accessed_date: null
+- evidence_id: evd-olympia-national-exhibition-003
+  field: 评价与研究/意义
+  source_id: ch11-exhibitions-europe
+  source_span: L386
+  original_quote: 在伦敦参展的另一个结果是确认希腊能够在欧洲国家找到一个自己的位置，这种不定时的成果对于经济现代化而言是有价值的。
+  claim_scope: source_claim
+  accessed_date: null

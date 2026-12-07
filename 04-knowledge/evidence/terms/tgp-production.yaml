@@ -1,0 +1,40 @@
+# 证据表 · tgp-production
+# 生成：scripts/build_evidence.py（evidence_id / source_id / source_span / original_quote 不要手改）
+# 手填：field =「<字段组>/<项目>」，claim_scope = 五级之一
+# 空 field 或空 claim_scope 视为未登记，check_evidence.py 报 E。
+schema_version: 1
+kind: evidence-table
+ku_id: terms/tgp-production.md
+ku_type: term
+doc_id: ch29-latin-america-caribbean
+independence_group: book_ch29-latin-america-caribbean
+evidence:
+- evidence_id: evd-tgp-production-001
+  field: 创作过程/范围
+  source_id: ch29-latin-america-caribbean
+  source_span: L439
+  original_quote: 除了单张的版画、成套的版画和偶尔的书籍插图，成员们还制作了许多用于政治示威、劳工集会和其他公共活动的小册子、单页材料、传单、海报、横幅以及背景幕布。
+  claim_scope: basic_fact
+  accessed_date: null
+- evidence_id: evd-tgp-production-002
+  field: 创作过程/媒介
+  source_id: ch29-latin-america-caribbean
+  source_span: L439
+  original_quote: 最受欢迎的媒介是传单或茶盘，因为它可以结合各种媒体制作，且造价低廉。
+  claim_scope: basic_fact
+  accessed_date: null
+- evidence_id: evd-tgp-production-003
+  field: 创作过程/工艺
+  source_id: ch29-latin-america-caribbean
+  source_span: L439
+  original_quote: 许多传单用亚麻油毡浮雕版制作插画，通常还与平版印刷及手绘字体结合，这成为当时最受欢迎的一种制作方式。
+  claim_scope: basic_fact
+  accessed_date: null
+- evidence_id: evd-tgp-production-004
+  field: 创作过程/艺术家
+  source_id: ch29-latin-america-caribbean
+  source_span: L439
+  original_quote: 早期活跃的艺术家包括阿尔贝托·贝尔川（Alberto Beltrán, 1923—2002）、安杰尔·布雷科（Angel Bracho, 1911—2005）、弗朗西斯科·杜萨门迪斯（Francisco Dosamentos, 1911—1986）、弗朗西斯科·莫拉（Francisco Mora, 1922—2002）、伊西多罗·奥坎普、乔斯·查韦斯·莫拉多（José
+    Chavez Morado, 1909—2002）以及阿尔弗雷多·萨斯。
+  claim_scope: basic_fact
+  accessed_date: null

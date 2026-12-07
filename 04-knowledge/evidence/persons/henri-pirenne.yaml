@@ -1,0 +1,39 @@
+# 证据表 · henri-pirenne
+# 生成：scripts/build_evidence.py（evidence_id / source_id / source_span / original_quote 不要手改）
+# 手填：field =「<字段组>/<项目>」，claim_scope = 五级之一
+# 空 field 或空 claim_scope 视为未登记，check_evidence.py 报 E。
+schema_version: 1
+kind: evidence-table
+ku_id: persons/henri-pirenne.md
+ku_type: person
+doc_id: ch04-medieval-islamic
+independence_group: book_ch04-medieval-islamic
+evidence:
+- evidence_id: evd-henri-pirenne-001
+  field: 评价与研究/本章用法
+  source_id: ch04-medieval-islamic
+  source_span: L24
+  original_quote: 为了反抗土地所有者，商人阶级伴随着9世纪初城镇的发展崛起。
+  claim_scope: source_claim
+  accessed_date: null
+- evidence_id: evd-henri-pirenne-002
+  field: 作品/论断
+  source_id: ch04-medieval-islamic
+  source_span: L24
+  original_quote: 亨利·皮雷纳（Henri Pirenne）认为，相比土地所有权的保障，这一阶层的存在具有很大的不确定性。
+  claim_scope: interpretive_claim
+  accessed_date: null
+- evidence_id: evd-henri-pirenne-003
+  field: 作品/补充
+  source_id: ch04-medieval-islamic
+  source_span: L24
+  original_quote: 事实上，在实现独立且寻求工作的人中，只有一小部分成功了，原因在于这些成功的人善于抓住眼前的机会。
+  claim_scope: source_claim
+  accessed_date: null
+- evidence_id: evd-henri-pirenne-004
+  field: 作品/著作一
+  source_id: ch04-medieval-islamic
+  source_span: L229
+  original_quote: 研究中世纪生活的法国伟大学者亨利·皮雷纳（Henri Pirenne）撰写的两本书《中世纪城市》（Medieval Cities）和《中世纪欧洲经济社会史》（Economic and Social History of Medieval Europe）提供了中世纪日常生活方方面面的有用描述。
+  claim_scope: bibliographic_fact
+  accessed_date: null

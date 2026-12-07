@@ -1,0 +1,18 @@
+# 证据表 · hal-woolf
+# 生成：scripts/build_evidence.py（evidence_id / source_id / source_span / original_quote 不要手改）
+# 手填：field =「<字段组>/<项目>」，claim_scope = 五级之一
+# 空 field 或空 claim_scope 视为未登记，check_evidence.py 报 E。
+schema_version: 1
+kind: evidence-table
+ku_id: persons/hal-woolf.md
+ku_type: person
+doc_id: ch23-britain
+independence_group: book_ch23-britain
+evidence:
+- evidence_id: evd-hal-woolf-001
+  field: 创作过程/作品
+  source_id: ch23-britain
+  source_span: L335
+  original_quote: 招贴广告旨在说服大众前往有着异域风情的遥远目的地去旅行，但这也强化了一种帝国主义愿景，正如插画家哈尔·伍尔夫（Hal Woolf, 1902—1962）在其招贴作品中描绘的，一群面带微笑的非洲人身穿本国服饰，正在欢迎他们身后停落飞机上下来的游客。
+  claim_scope: basic_fact
+  accessed_date: null

@@ -1,0 +1,53 @@
+# 证据表 · nz-government-publicity
+# 生成：scripts/build_evidence.py（evidence_id / source_id / source_span / original_quote 不要手改）
+# 手填：field =「<字段组>/<项目>」，claim_scope = 五级之一
+# 空 field 或空 claim_scope 视为未登记，check_evidence.py 报 E。
+schema_version: 1
+kind: evidence-table
+ku_id: institutions/nz-government-publicity.md
+ku_type: institution
+doc_id: ch31-commonwealth
+independence_group: book_ch31-commonwealth
+evidence:
+- evidence_id: evd-nz-government-publicity-001
+  field: 创作过程/旅游
+  source_id: ch31-commonwealth
+  source_span: L684
+  original_quote: 1901年，成立了一个包含政府铁路部门在内的旅游办公室，这就是铁路办公室的前身，几年以后，这个办公室并入了一个独立部门——旅行者和疗养胜地部（Department of Tourist and Health Resorts）。
+  claim_scope: basic_fact
+  accessed_date: null
+- evidence_id: evd-nz-government-publicity-002
+  field: 创作过程/景点
+  source_id: ch31-commonwealth
+  source_span: L684
+  original_quote: 早期的旅游景点主要是温泉，通常还配备有适合户外休闲和运动的优美环境。
+  claim_scope: basic_fact
+  accessed_date: null
+- evidence_id: evd-nz-government-publicity-003
+  field: 创作过程/宣传处
+  source_id: ch31-commonwealth
+  source_span: L684
+  original_quote: 1923年，政府成立了一个隶属于内政部门的宣传处。
+  claim_scope: basic_fact
+  accessed_date: null
+- evidence_id: evd-nz-government-publicity-004
+  field: 创作过程/纪录片
+  source_id: ch31-commonwealth
+  source_span: L684
+  original_quote: 其工作内容之一是运用简短的旅行纪录片来促进国内和海外的旅游。
+  claim_scope: basic_fact
+  accessed_date: null
+- evidence_id: evd-nz-government-publicity-005
+  field: 创作过程/电影部门
+  source_id: ch31-commonwealth
+  source_span: L684
+  original_quote: 但在1930年，宣传处收购了电影工艺工作室，它也就成为了成立于1941年的国家电影部门的前身，用于记录新西兰的战争。
+  claim_scope: basic_fact
+  accessed_date: null
+- evidence_id: evd-nz-government-publicity-006
+  field: 创作过程/海报
+  source_id: ch31-commonwealth
+  source_span: L684
+  original_quote: 国家电影部门有自己的宣传部门，为其制作海报和其他材料。
+  claim_scope: basic_fact
+  accessed_date: null

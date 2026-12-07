@@ -1,0 +1,46 @@
+# 证据表 · castleton-zeisel-commission
+# 生成：scripts/build_evidence.py（evidence_id / source_id / source_span / original_quote 不要手改）
+# 手填：field =「<字段组>/<项目>」，claim_scope = 五级之一
+# 空 field 或空 claim_scope 视为未登记，check_evidence.py 报 E。
+schema_version: 1
+kind: evidence-table
+ku_id: institutions/castleton-zeisel-commission.md
+ku_type: institution
+doc_id: ch28-united-states
+independence_group: book_ch28-united-states
+evidence:
+- evidence_id: evd-castleton-zeisel-commission-001
+  field: 创作过程/委托
+  source_id: ch28-united-states
+  source_span: L181
+  original_quote: 作为这次展览的结果，新组建的卡斯尔顿瓷器公司（Castleton China Company）联系到现代 艺术博物馆，请他们为一套新的晚宴餐具推荐一名设计师。
+  claim_scope: basic_fact
+  accessed_date: null
+- evidence_id: evd-castleton-zeisel-commission-002
+  field: 创作过程/委托
+  source_id: ch28-united-states
+  source_span: L181
+  original_quote: 这家公司试图创新，他们相信一套由知名设计师设计的餐具能帮助他们达成所愿。
+  claim_scope: basic_fact
+  accessed_date: null
+- evidence_id: evd-castleton-zeisel-commission-003
+  field: 创作过程/推荐
+  source_id: ch28-united-states
+  source_span: L181
+  original_quote: 诺伊斯推荐了在欧洲享有盛誉，曾在苏联工作，1938年移民到纽约的匈牙利陶瓷艺术家伊娃·蔡塞尔（Eva Zeisel）（见第20章）。
+  claim_scope: basic_fact
+  accessed_date: null
+- evidence_id: evd-castleton-zeisel-commission-004
+  field: 创作过程/协议
+  source_id: ch28-united-states
+  source_span: L181
+  original_quote: 现代艺术博物馆试图树立其对公众趣味的影响力，与卡斯尔顿公司签订了一个不同寻常的协议。
+  claim_scope: basic_fact
+  accessed_date: null
+- evidence_id: evd-castleton-zeisel-commission-005
+  field: 创作过程/协议
+  source_id: ch28-united-states
+  source_span: L181
+  original_quote: 博物馆允许公司使用它的名字，作为交换条件，他们保留投产前审核每一件蔡塞尔设计的产品的权利。
+  claim_scope: basic_fact
+  accessed_date: null

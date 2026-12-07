@@ -1,0 +1,18 @@
+# 证据表 · cornelius-gas-chandelier
+# 生成：scripts/build_evidence.py（evidence_id / source_id / source_span / original_quote 不要手改）
+# 手填：field =「<字段组>/<项目>」，claim_scope = 五级之一
+# 空 field 或空 claim_scope 视为未登记，check_evidence.py 报 E。
+schema_version: 1
+kind: evidence-table
+ku_id: works/cornelius-gas-chandelier.md
+ku_type: work
+doc_id: ch09-exhibitions-britain
+independence_group: book_ch09-exhibitions-britain
+evidence:
+- evidence_id: evd-cornelius-gas-chandelier-001
+  field: 创作过程/装饰方式
+  source_id: ch09-exhibitions-britain
+  source_span: L87
+  original_quote: 科尼利厄斯（Cornelius）的燃气水晶吊灯（Gas Chandelier）展示了一种将产品的外部装饰细节融入其基本结构的方式，承重柱和基座向外延伸出很多装饰性部分，而这种方式曾遭到普金和《设计与制造学报》的反对。
+  claim_scope: source_claim
+  accessed_date: null

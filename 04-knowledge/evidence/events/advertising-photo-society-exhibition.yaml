@@ -1,0 +1,32 @@
+# 证据表 · advertising-photo-society-exhibition
+# 生成：scripts/build_evidence.py（evidence_id / source_id / source_span / original_quote 不要手改）
+# 手填：field =「<字段组>/<项目>」，claim_scope = 五级之一
+# 空 field 或空 claim_scope 视为未登记，check_evidence.py 报 E。
+schema_version: 1
+kind: evidence-table
+ku_id: events/advertising-photo-society-exhibition.md
+ku_type: event
+doc_id: ch36-asia-japan
+independence_group: book_ch36-asia-japan
+evidence:
+- evidence_id: evd-advertising-photo-society-exhibition-001
+  field: 创作过程/两事件
+  source_id: ch36-asia-japan
+  source_span: L401
+  original_quote: 1930年发生了两起重大事件，一是一群摄影家成立了广告摄影协会，另一件是东京举办了第一届国际广告摄影展览。
+  claim_scope: basic_fact
+  accessed_date: null
+- evidence_id: evd-advertising-photo-society-exhibition-002
+  field: 创作过程/获奖
+  source_id: ch36-asia-japan
+  source_span: L401
+  original_quote: 在此次展览中，一名曾在纽约、巴黎和柏林待过长达10年的日本摄影家荣获了一等奖，而在1931年的摄影展上，获得一等奖的也是一位日本摄影家。
+  claim_scope: basic_fact
+  accessed_date: null
+- evidence_id: evd-advertising-photo-society-exhibition-003
+  field: 创作过程/德国展
+  source_id: ch36-asia-japan
+  source_span: L401
+  original_quote: 同年，德国1929年拍摄与摄影展览在东京与大阪举行，日本的摄影家们也因此获得一睹最新德国新摄影术的机会。
+  claim_scope: basic_fact
+  accessed_date: null

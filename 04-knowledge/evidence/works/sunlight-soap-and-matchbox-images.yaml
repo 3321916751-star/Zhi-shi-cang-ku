@@ -1,0 +1,25 @@
+# 证据表 · sunlight-soap-and-matchbox-images
+# 生成：scripts/build_evidence.py（evidence_id / source_id / source_span / original_quote 不要手改）
+# 手填：field =「<字段组>/<项目>」，claim_scope = 五级之一
+# 空 field 或空 claim_scope 视为未登记，check_evidence.py 报 E。
+schema_version: 1
+kind: evidence-table
+ku_id: works/sunlight-soap-and-matchbox-images.md
+ku_type: work
+doc_id: ch34-asia-india-burma
+independence_group: book_ch34-asia-india-burma
+evidence:
+- evidence_id: evd-sunlight-soap-and-matchbox-images-001
+  field: 创作过程/香皂
+  source_id: ch34-asia-india-burma
+  source_span: L216
+  original_quote: 类似的策略也被日光牌香皂（Sunlight Soap）所采用，它以印度的毗湿奴神与两位配偶为海报主体（彩图72）。
+  claim_scope: basic_fact
+  accessed_date: null
+- evidence_id: evd-sunlight-soap-and-matchbox-images-002
+  field: 创作过程/火柴盒
+  source_id: ch34-asia-india-burma
+  source_span: L216
+  original_quote: 对于天神与女神的描绘还常常出现在火柴盒上，国内的火柴厂此时已至臻繁荣（图34.05）。
+  claim_scope: basic_fact
+  accessed_date: null

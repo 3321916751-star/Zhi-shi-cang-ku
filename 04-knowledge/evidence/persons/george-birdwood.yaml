@@ -1,0 +1,53 @@
+# 证据表 · george-birdwood
+# 生成：scripts/build_evidence.py（evidence_id / source_id / source_span / original_quote 不要手改）
+# 手填：field =「<字段组>/<项目>」，claim_scope = 五级之一
+# 空 field 或空 claim_scope 视为未登记，check_evidence.py 报 E。
+schema_version: 1
+kind: evidence-table
+ku_id: persons/george-birdwood.md
+ku_type: person
+doc_id: ch16-asia-africa-preindustrial
+independence_group: book_ch16-asia-africa-preindustrial
+evidence:
+- evidence_id: evd-george-birdwood-001
+  field: 题名/中文名
+  source_id: ch16-asia-africa-preindustrial
+  source_span: L84
+  original_quote: 印度手工技术教育的帝国主义政策通过乔治·伯德伍德（George Birdwood, 1832—1917年）爵士的思想理念得到强化，伯德伍德是亨利·科尔交际圈中的一员，他曾经帮助过南肯辛顿博物馆设计印度展区。
+  claim_scope: basic_fact
+  accessed_date: null
+- evidence_id: evd-george-birdwood-002
+  field: 创作过程/工业艺术
+  source_id: ch16-asia-africa-preindustrial
+  source_span: L84
+  original_quote: 他在自己称之为“工业艺术”的领域成为相当的权威人物，但是实际上这一领域在他看来不过是印度的手工艺品罢了。
+  claim_scope: basic_fact
+  accessed_date: null
+- evidence_id: evd-george-birdwood-003
+  field: 创作过程/反器械
+  source_id: ch16-asia-africa-preindustrial
+  source_span: L84
+  original_quote: 他强烈谴责一种吸收了伯明翰和曼彻斯特生产工艺的“混合形式”（mongrel forms），从而坚决反对向印度引进大型器械。
+  claim_scope: basic_fact
+  accessed_date: null
+- evidence_id: evd-george-birdwood-004
+  field: 创作过程/浪漫化
+  source_id: ch16-asia-africa-preindustrial
+  source_span: L86
+  original_quote: 伯德伍德把村镇手工匠人视为满足于简单生活的特定群体。
+  claim_scope: basic_fact
+  accessed_date: null
+- evidence_id: evd-george-birdwood-005
+  field: 创作过程/对照
+  source_id: ch16-asia-africa-preindustrial
+  source_span: L88
+  original_quote: 矛盾的是，帝国主义的坚决拥趸者拉斯金，把印度人批判得体无完肤。
+  claim_scope: basic_fact
+  accessed_date: null
+- evidence_id: evd-george-birdwood-006
+  field: 创作过程/对照
+  source_id: ch16-asia-africa-preindustrial
+  source_span: L88
+  original_quote: 在一场1879年伯明翰举办的面向教育工作者的讲座中，莫里斯力挺印度工艺品，他认为这些珍贵的工艺品遭到了英国生产的廉价流水线产品的毁灭。
+  claim_scope: source_claim
+  accessed_date: null

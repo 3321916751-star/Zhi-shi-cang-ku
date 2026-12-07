@@ -1,0 +1,39 @@
+# 证据表 · moholy-nagy-idealist
+# 生成：scripts/build_evidence.py（evidence_id / source_id / source_span / original_quote 不要手改）
+# 手填：field =「<字段组>/<项目>」，claim_scope = 五级之一
+# 空 field 或空 claim_scope 视为未登记，check_evidence.py 报 E。
+schema_version: 1
+kind: evidence-table
+ku_id: persons/moholy-nagy-idealist.md
+ku_type: person
+doc_id: ch28-united-states
+independence_group: book_ch28-united-states
+evidence:
+- evidence_id: evd-moholy-nagy-idealist-001
+  field: 基本信息/身份
+  source_id: ch28-united-states
+  source_span: L713
+  original_quote: 莫霍利是一位画家和雕塑家，也是一位摄影家、工业设计师和平面艺术家。
+  claim_scope: basic_fact
+  accessed_date: null
+- evidence_id: evd-moholy-nagy-idealist-002
+  field: 创作过程/实验
+  source_id: ch28-united-states
+  source_span: L713
+  original_quote: 和克兰布鲁克学院的埃利尔·沙里宁不同，他并不在课程中强调传统手工艺技艺。
+  claim_scope: basic_fact
+  accessed_date: null
+- evidence_id: evd-moholy-nagy-idealist-003
+  field: 创作过程/理想
+  source_id: ch28-united-states
+  source_span: L713
+  original_quote: 莫霍利是一位理想主义者，他相信工业应该受到更创新的视野的引导，因此学校侧重鼓励学生以新的方式思考他们的作品。
+  claim_scope: basic_fact
+  accessed_date: null
+- evidence_id: evd-moholy-nagy-idealist-004
+  field: 创作过程/理想
+  source_id: ch28-united-states
+  source_span: L713
+  original_quote: 由于学校是私立，财务支持总是个问题，这所学校从来没有稳定的根 基，直到 1949 年并入伊利诺伊理工大学。
+  claim_scope: basic_fact
+  accessed_date: null

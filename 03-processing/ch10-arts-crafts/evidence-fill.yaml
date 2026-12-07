@@ -1,0 +1,676 @@
+schema_version: 1
+kind: evidence-fill
+note: 键：ku_id → evidence_id → [field, claim_scope]；由 scripts/make_cards.py 生成，可人工修订。
+fill:
+  persons/thomas-carlyle.md:
+    evd-thomas-carlyle-001:
+    - 评价与研究/影响
+    - basic_fact
+    evd-thomas-carlyle-002:
+    - 创作过程/代表作
+    - basic_fact
+    evd-thomas-carlyle-003:
+    - 创作过程/观点
+    - source_claim
+  publications/signs-of-the-times.md:
+    evd-signs-of-the-times-001:
+    - 基本信息/发表年
+    - basic_fact
+    evd-signs-of-the-times-002:
+    - 评价与研究/批评
+    - source_claim
+  terms/mechanical-age.md:
+    evd-mechanical-age-001:
+    - 创作过程/出处
+    - source_claim
+    evd-mechanical-age-002:
+    - 创作过程/内涵
+    - source_claim
+  persons/john-ruskin.md:
+    evd-john-ruskin-001:
+    - 基本信息/身份
+    - basic_fact
+    evd-john-ruskin-002:
+    - 创作过程/早期
+    - basic_fact
+    evd-john-ruskin-003:
+    - 创作过程/代表作
+    - basic_fact
+    evd-john-ruskin-004:
+    - 创作过程/教学
+    - basic_fact
+    evd-john-ruskin-005:
+    - 创作过程/政治经济学
+    - basic_fact
+    evd-john-ruskin-006:
+    - 创作过程/政治经济学
+    - source_claim
+    evd-john-ruskin-007:
+    - 评价与研究/贡献
+    - interpretive_claim
+  publications/seven-lamps-of-architecture.md:
+    evd-seven-lamps-of-architecture-001:
+    - 创作过程/准则
+    - basic_fact
+  publications/stones-of-venice.md:
+    evd-stones-of-venice-001:
+    - 基本信息/出版年
+    - basic_fact
+    evd-stones-of-venice-002:
+    - 创作过程/与普金关系
+    - source_claim
+    evd-stones-of-venice-003:
+    - 创作过程/与普金关系
+    - interpretive_claim
+    evd-stones-of-venice-004:
+    - 评价与研究/重点
+    - source_claim
+  terms/nature-of-gothic.md:
+    evd-nature-of-gothic-001:
+    - 创作过程/主张
+    - source_claim
+    evd-nature-of-gothic-002:
+    - 创作过程/批评
+    - source_claim
+    evd-nature-of-gothic-003:
+    - 创作过程/批评
+    - source_claim
+    evd-nature-of-gothic-004:
+    - 创作过程/规则
+    - basic_fact
+    evd-nature-of-gothic-005:
+    - 创作过程/规则
+    - source_claim
+  terms/division-of-labour-critique.md:
+    evd-division-of-labour-critique-001:
+    - 基本信息/批评对象
+    - basic_fact
+    evd-division-of-labour-critique-002:
+    - 创作过程/论点
+    - source_claim
+    evd-division-of-labour-critique-003:
+    - 创作过程/论点
+    - source_claim
+  institutions/pre-raphaelite-brotherhood.md:
+    evd-pre-raphaelite-brotherhood-001:
+    - 基本信息/活动期
+    - basic_fact
+    evd-pre-raphaelite-brotherhood-002:
+    - 创作过程/立场
+    - source_claim
+    evd-pre-raphaelite-brotherhood-003:
+    - 评价与研究/成员影响
+    - basic_fact
+  institutions/working-mens-college.md:
+    evd-working-mens-college-001:
+    - 基本信息/成立年
+    - basic_fact
+    evd-working-mens-college-002:
+    - 创作过程/目的
+    - source_claim
+    evd-working-mens-college-003:
+    - 创作过程/课程
+    - basic_fact
+    evd-working-mens-college-004:
+    - 创作过程/教师
+    - basic_fact
+    evd-working-mens-college-005:
+    - 评价与研究/延伸
+    - basic_fact
+  publications/unto-this-last.md:
+    evd-unto-this-last-001:
+    - 基本信息/文章发表
+    - basic_fact
+    evd-unto-this-last-002:
+    - 基本信息/结集出版
+    - basic_fact
+    evd-unto-this-last-003:
+    - 创作过程/主张
+    - source_claim
+    evd-unto-this-last-004:
+    - 创作过程/反响
+    - basic_fact
+  terms/arts-and-crafts-term.md:
+    evd-arts-and-crafts-term-001:
+    - 基本信息/术语启用
+    - basic_fact
+    evd-arts-and-crafts-term-002:
+    - 评价与研究/共同信念
+    - source_claim
+    evd-arts-and-crafts-term-003:
+    - 评价与研究/思想来源
+    - source_claim
+  persons/william-morris.md:
+    evd-william-morris-001:
+    - 评价与研究/定位
+    - interpretive_claim
+    evd-william-morris-002:
+    - 创作过程/早年
+    - basic_fact
+    evd-william-morris-003:
+    - 创作过程/早年
+    - basic_fact
+    evd-william-morris-004:
+    - 创作过程/图案
+    - basic_fact
+    evd-william-morris-005:
+    - 创作过程/政治
+    - basic_fact
+    evd-william-morris-006:
+    - 评价与研究/定位
+    - interpretive_claim
+  places/red-house.md:
+    evd-red-house-001:
+    - 创作过程/设计
+    - basic_fact
+    evd-red-house-002:
+    - 创作过程/材料
+    - basic_fact
+    evd-red-house-003:
+    - 评价与研究/意义
+    - source_claim
+    evd-red-house-004:
+    - 评价与研究/意义
+    - basic_fact
+  persons/philip-webb.md:
+    evd-philip-webb-001:
+    - 基本信息/身份
+    - basic_fact
+    evd-philip-webb-002:
+    - 创作过程/彩绘玻璃
+    - basic_fact
+    evd-philip-webb-003:
+    - 创作过程/家具
+    - basic_fact
+    evd-philip-webb-004:
+    - 创作过程/家具
+    - basic_fact
+  institutions/morris-marshall-faulkner.md:
+    evd-morris-marshall-faulkner-001:
+    - 基本信息/成立
+    - basic_fact
+    evd-morris-marshall-faulkner-002:
+    - 创作过程/成员
+    - basic_fact
+    evd-morris-marshall-faulkner-003:
+    - 创作过程/业务
+    - basic_fact
+    evd-morris-marshall-faulkner-004:
+    - 创作过程/委托
+    - basic_fact
+    evd-morris-marshall-faulkner-005:
+    - 创作过程/更名
+    - basic_fact
+  procedures/firm-stained-glass.md:
+    evd-firm-stained-glass-001:
+    - 基本信息/性质
+    - basic_fact
+    evd-firm-stained-glass-002:
+    - 创作过程/韦伯
+    - basic_fact
+    evd-firm-stained-glass-003:
+    - 创作过程/莫里斯
+    - basic_fact
+    evd-firm-stained-glass-004:
+    - 基本信息/特点
+    - source_claim
+    evd-firm-stained-glass-005:
+    - 评价与研究/意义
+    - interpretive_claim
+  works/faulkner-pattern-tiles.md:
+    evd-faulkner-pattern-tiles-001:
+    - 基本信息/设计者
+    - basic_fact
+    evd-faulkner-pattern-tiles-002:
+    - 创作过程/露西
+    - basic_fact
+    evd-faulkner-pattern-tiles-003:
+    - 创作过程/牡丹图案
+    - source_claim
+  works/green-dining-room.md:
+    evd-green-dining-room-001:
+    - 基本信息/委托年
+    - basic_fact
+    evd-green-dining-room-002:
+    - 评价与研究/意义
+    - source_claim
+    evd-green-dining-room-003:
+    - 创作过程/色彩
+    - basic_fact
+    evd-green-dining-room-004:
+    - 创作过程/墙面
+    - basic_fact
+    evd-green-dining-room-005:
+    - 创作过程/墙面
+    - basic_fact
+  works/trellis-wallpaper.md:
+    evd-trellis-wallpaper-001:
+    - 创作过程/图案
+    - basic_fact
+    evd-trellis-wallpaper-002:
+    - 创作过程/合作
+    - basic_fact
+    evd-trellis-wallpaper-003:
+    - 创作过程/印制
+    - basic_fact
+  procedures/morris-textile-dyeing.md:
+    evd-morris-textile-dyeing-001:
+    - 创作过程/合作
+    - basic_fact
+    evd-morris-textile-dyeing-002:
+    - 基本信息/启动
+    - basic_fact
+    evd-morris-textile-dyeing-003:
+    - 创作过程/技术
+    - source_claim
+    evd-morris-textile-dyeing-004:
+    - 创作过程/搬迁
+    - basic_fact
+    evd-morris-textile-dyeing-005:
+    - 评价与研究/特点
+    - basic_fact
+  works/holy-grail-tapestries.md:
+    evd-holy-grail-tapestries-001:
+    - 基本信息/题材
+    - basic_fact
+    evd-holy-grail-tapestries-002:
+    - 创作过程/委托
+    - basic_fact
+    evd-holy-grail-tapestries-003:
+    - 创作过程/分工
+    - basic_fact
+    evd-holy-grail-tapestries-004:
+    - 基本信息/完成
+    - basic_fact
+  works/sussex-chair.md:
+    evd-sussex-chair-001:
+    - 创作过程/发展
+    - source_claim
+    evd-sussex-chair-002:
+    - 基本信息/原型
+    - basic_fact
+    evd-sussex-chair-003:
+    - 创作过程/部件
+    - basic_fact
+    evd-sussex-chair-004:
+    - 评价与研究/价格
+    - interpretive_claim
+  publications/lesser-arts-lecture.md:
+    evd-lesser-arts-lecture-001:
+    - 创作过程/主张
+    - basic_fact
+    evd-lesser-arts-lecture-002:
+    - 创作过程/批评
+    - source_claim
+    evd-lesser-arts-lecture-003:
+    - 评价与研究/立场
+    - source_claim
+  publications/news-from-nowhere.md:
+    evd-news-from-nowhere-001:
+    - 创作过程/思想背景
+    - source_claim
+    evd-news-from-nowhere-002:
+    - 基本信息/出版年
+    - basic_fact
+  persons/arthur-mackmurdo.md:
+    evd-arthur-mackmurdo-001:
+    - 基本信息/身份
+    - basic_fact
+    evd-arthur-mackmurdo-002:
+    - 创作过程/世纪行会
+    - basic_fact
+    evd-arthur-mackmurdo-003:
+    - 创作过程/主张
+    - source_claim
+    evd-arthur-mackmurdo-004:
+    - 评价与研究/风格
+    - source_claim
+    evd-arthur-mackmurdo-005:
+    - 创作过程/作品
+    - basic_fact
+  institutions/century-guild.md:
+    evd-century-guild-001:
+    - 基本信息/成立年
+    - basic_fact
+    evd-century-guild-002:
+    - 创作过程/生产
+    - basic_fact
+    evd-century-guild-003:
+    - 创作过程/业务
+    - basic_fact
+    evd-century-guild-004:
+    - 基本信息/解散年
+    - basic_fact
+  works/wrens-city-churches-titlepage.md:
+    evd-wrens-city-churches-titlepage-001:
+    - 基本信息/年份
+    - basic_fact
+    evd-wrens-city-churches-titlepage-002:
+    - 创作过程/背景
+    - basic_fact
+    evd-wrens-city-churches-titlepage-003:
+    - 评价与研究/争议
+    - source_claim
+    evd-wrens-city-churches-titlepage-004:
+    - 评价与研究/争议
+    - interpretive_claim
+  institutions/art-workers-guild.md:
+    evd-art-workers-guild-001:
+    - 创作过程/目的
+    - basic_fact
+    evd-art-workers-guild-002:
+    - 创作过程/关联群体
+    - basic_fact
+    evd-art-workers-guild-003:
+    - 基本信息/成员
+    - basic_fact
+    evd-art-workers-guild-004:
+    - 评价与研究/定位
+    - source_claim
+  institutions/arts-crafts-exhibition-society.md:
+    evd-arts-crafts-exhibition-society-001:
+    - 基本信息/成立年
+    - basic_fact
+    evd-arts-crafts-exhibition-society-002:
+    - 基本信息/首任主席
+    - basic_fact
+    evd-arts-crafts-exhibition-society-003:
+    - 创作过程/主张
+    - source_claim
+    evd-arts-crafts-exhibition-society-004:
+    - 评价与研究/传播
+    - basic_fact
+  institutions/home-arts-industries-association.md:
+    evd-home-arts-industries-association-001:
+    - 基本信息/成立年
+    - basic_fact
+    evd-home-arts-industries-association-002:
+    - 创作过程/目的
+    - source_claim
+    evd-home-arts-industries-association-003:
+    - 评价与研究/意义
+    - source_claim
+  persons/e-w-godwin.md:
+    evd-e-w-godwin-001:
+    - 创作过程/美学立场
+    - source_claim
+    evd-e-w-godwin-002:
+    - 创作过程/美学立场
+    - source_claim
+    evd-e-w-godwin-003:
+    - 创作过程/作品
+    - basic_fact
+    evd-e-w-godwin-004:
+    - 评价与研究/风格
+    - source_claim
+    evd-e-w-godwin-005:
+    - 创作过程/合作
+    - basic_fact
+  terms/art-movement.md:
+    evd-art-movement-001:
+    - 基本信息/流行期
+    - basic_fact
+    evd-art-movement-002:
+    - 创作过程/立场
+    - source_claim
+    evd-art-movement-003:
+    - 创作过程/推动
+    - source_claim
+    evd-art-movement-004:
+    - 评价与研究/意义
+    - interpretive_claim
+  publications/hints-on-household-taste.md:
+    evd-hints-on-household-taste-001:
+    - 基本信息/出版年
+    - basic_fact
+    evd-hints-on-household-taste-002:
+    - 创作过程/重点
+    - source_claim
+    evd-hints-on-household-taste-003:
+    - 创作过程/范例
+    - basic_fact
+  procedures/toy-books-colour-printing.md:
+    evd-toy-books-colour-printing-001:
+    - 基本信息/时段
+    - basic_fact
+    evd-toy-books-colour-printing-002:
+    - 创作过程/印刷
+    - basic_fact
+    evd-toy-books-colour-printing-003:
+    - 创作过程/技术
+    - basic_fact
+    evd-toy-books-colour-printing-004:
+    - 评价与研究/影响
+    - source_claim
+  persons/aubrey-beardsley.md:
+    evd-aubrey-beardsley-001:
+    - 基本信息/身份
+    - basic_fact
+    evd-aubrey-beardsley-002:
+    - 创作过程/重要委托
+    - basic_fact
+    evd-aubrey-beardsley-003:
+    - 评价与研究/定位
+    - interpretive_claim
+    evd-aubrey-beardsley-004:
+    - 创作过程/其他作品
+    - basic_fact
+  institutions/guild-and-school-of-handicraft.md:
+    evd-guild-and-school-of-handicraft-001:
+    - 基本信息/创办年
+    - basic_fact
+    evd-guild-and-school-of-handicraft-002:
+    - 创作过程/产品
+    - basic_fact
+    evd-guild-and-school-of-handicraft-003:
+    - 创作过程/迁徙
+    - basic_fact
+    evd-guild-and-school-of-handicraft-004:
+    - 评价与研究/结局
+    - interpretive_claim
+  institutions/liberty-and-co.md:
+    evd-liberty-and-co-001:
+    - 评价与研究/定位
+    - basic_fact
+    evd-liberty-and-co-002:
+    - 创作过程/早期
+    - basic_fact
+    evd-liberty-and-co-003:
+    - 创作过程/转向
+    - basic_fact
+    evd-liberty-and-co-004:
+    - 创作过程/部门
+    - basic_fact
+    evd-liberty-and-co-005:
+    - 评价与研究/定位
+    - interpretive_claim
+  works/cymric-tudric-series.md:
+    evd-cymric-tudric-series-001:
+    - 基本信息/产品
+    - basic_fact
+    evd-cymric-tudric-series-002:
+    - 创作过程/Cymric
+    - basic_fact
+    evd-cymric-tudric-series-003:
+    - 评价与研究/定位
+    - source_claim
+    evd-cymric-tudric-series-004:
+    - 创作过程/推动者
+    - basic_fact
+  publications/hobby-horse.md:
+    evd-hobby-horse-001:
+    - 基本信息/创办年
+    - basic_fact
+    evd-hobby-horse-002:
+    - 基本信息/编辑
+    - basic_fact
+    evd-hobby-horse-003:
+    - 评价与研究/定位
+    - interpretive_claim
+    evd-hobby-horse-004:
+    - 创作过程/设计
+    - basic_fact
+    evd-hobby-horse-005:
+    - 评价与研究/定位
+    - source_claim
+  persons/emery-walker.md:
+    evd-emery-walker-001:
+    - 基本信息/身份
+    - basic_fact
+    evd-emery-walker-002:
+    - 创作过程/影响莫里斯
+    - basic_fact
+    evd-emery-walker-003:
+    - 创作过程/影响莫里斯
+    - basic_fact
+    evd-emery-walker-004:
+    - 创作过程/创办
+    - basic_fact
+    evd-emery-walker-005:
+    - 评价与研究/定位
+    - interpretive_claim
+  institutions/kelmscott-press.md:
+    evd-kelmscott-press-001:
+    - 基本信息/创办
+    - basic_fact
+    evd-kelmscott-press-002:
+    - 基本信息/出版
+    - basic_fact
+    evd-kelmscott-press-003:
+    - 创作过程/动机
+    - source_claim
+    evd-kelmscott-press-004:
+    - 创作过程/装饰
+    - basic_fact
+    evd-kelmscott-press-005:
+    - 创作过程/工艺
+    - source_claim
+    evd-kelmscott-press-006:
+    - 评价与研究/定位
+    - source_claim
+  works/golden-type.md:
+    evd-golden-type-001:
+    - 创作过程/命名
+    - basic_fact
+    evd-golden-type-002:
+    - 创作过程/来源
+    - basic_fact
+    evd-golden-type-003:
+    - 创作过程/方法
+    - source_claim
+    evd-golden-type-004:
+    - 评价与研究/偏好
+    - source_claim
+  publications/kelmscott-chaucer.md:
+    evd-kelmscott-chaucer-001:
+    - 评价与研究/定位
+    - interpretive_claim
+    evd-kelmscott-chaucer-002:
+    - 基本信息/页数
+    - basic_fact
+    evd-kelmscott-chaucer-003:
+    - 创作过程/装饰
+    - basic_fact
+    evd-kelmscott-chaucer-004:
+    - 创作过程/印刷
+    - basic_fact
+    evd-kelmscott-chaucer-005:
+    - 评价与研究/定位
+    - interpretive_claim
+  institutions/doves-press.md:
+    evd-doves-press-001:
+    - 创作过程/风格
+    - source_claim
+    evd-doves-press-002:
+    - 基本信息/创办年
+    - basic_fact
+    evd-doves-press-003:
+    - 创作过程/风格
+    - basic_fact
+    evd-doves-press-004:
+    - 创作过程/字体
+    - basic_fact
+    evd-doves-press-005:
+    - 基本信息/出版
+    - basic_fact
+  publications/doves-bible.md:
+    evd-doves-bible-001:
+    - 基本信息/卷数
+    - basic_fact
+    evd-doves-bible-002:
+    - 基本信息/出版
+    - basic_fact
+    evd-doves-bible-003:
+    - 评价与研究/定位
+    - source_claim
+    evd-doves-bible-004:
+    - 创作过程/首字母
+    - basic_fact
+  institutions/essex-house-press.md:
+    evd-essex-house-press-001:
+    - 基本信息/创办
+    - basic_fact
+    evd-essex-house-press-002:
+    - 创作过程/人力
+    - basic_fact
+    evd-essex-house-press-003:
+    - 创作过程/出版
+    - basic_fact
+    evd-essex-house-press-004:
+    - 评价与研究/定位
+    - source_claim
+  institutions/central-school-of-arts-crafts.md:
+    evd-central-school-of-arts-crafts-001:
+    - 基本信息/任命年
+    - basic_fact
+    evd-central-school-of-arts-crafts-002:
+    - 创作过程/教学
+    - basic_fact
+    evd-central-school-of-arts-crafts-003:
+    - 评价与研究/意义
+    - source_claim
+    evd-central-school-of-arts-crafts-004:
+    - 创作过程/系科
+    - basic_fact
+    evd-central-school-of-arts-crafts-005:
+    - 创作过程/学生
+    - basic_fact
+  persons/william-lethaby.md:
+    evd-william-lethaby-001:
+    - 创作过程/转向
+    - basic_fact
+    evd-william-lethaby-002:
+    - 创作过程/信念
+    - source_claim
+    evd-william-lethaby-003:
+    - 创作过程/任职
+    - basic_fact
+    evd-william-lethaby-004:
+    - 评价与研究/影响
+    - source_claim
+  publications/the-studio-journal.md:
+    evd-the-studio-journal-001:
+    - 基本信息/性质
+    - basic_fact
+    evd-the-studio-journal-002:
+    - 基本信息/推动者
+    - basic_fact
+    evd-the-studio-journal-003:
+    - 创作过程/内容
+    - basic_fact
+    evd-the-studio-journal-004:
+    - 评价与研究/影响
+    - source_claim
+  persons/hermann-muthesius.md:
+    evd-hermann-muthesius-001:
+    - 评价与研究/影响
+    - source_claim
+    evd-hermann-muthesius-002:
+    - 创作过程/赴英
+    - basic_fact
+    evd-hermann-muthesius-003:
+    - 创作过程/著作
+    - basic_fact
+    evd-hermann-muthesius-004:
+    - 创作过程/组织
+    - basic_fact

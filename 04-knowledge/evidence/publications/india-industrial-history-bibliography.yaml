@@ -1,0 +1,34 @@
+# 证据表 · india-industrial-history-bibliography
+# 生成：scripts/build_evidence.py（evidence_id / source_id / source_span / original_quote 不要手改）
+# 手填：field =「<字段组>/<项目>」，claim_scope = 五级之一
+# 空 field 或空 claim_scope 视为未登记，check_evidence.py 报 E。
+schema_version: 1
+kind: evidence-table
+ku_id: publications/india-industrial-history-bibliography.md
+ku_type: publication
+doc_id: ch34-asia-india-burma
+independence_group: book_ch34-asia-india-burma
+evidence:
+- evidence_id: evd-india-industrial-history-bibliography-001
+  field: 创作过程/著作
+  source_id: ch34-asia-india-burma
+  source_span: L302
+  original_quote: '由印度学者撰写的有关于印度工业化经济历史的材料数量极多，其中包括D.R.甘吉尔（D.R.Gadgil）的《近代印度工业变革，1860—1939》（The Industrial Evolution of India in Recent Times, 1860—1939）；拉贾特·康塔雷（Rajat Kanta Ray）等人的《印度的企业与工业，1800—1947》（Entrepreneurship
+    and Industry in India, 1800—1947）以及雷的自述《印度的工业化：私人企业的增长与冲突，1914—1947》（Industrialization in India: Growth and Conflict in the Private Corporate Sector, 1914—1947）、萨米特·萨卡尔（Sumit Sarkar）的《“抵制英国货运动”在孟加拉，1903—1908》（The
+    Swadeshi Movement in Bengal, 1903—1908）以及苏尼尔·库马尔·森（Sunil Kumar Sen）的《印度经济政策与发展研究（1848—1939）》（Studies in Economic Policy and Development of India 1848—1939）。'
+  claim_scope: basic_fact
+  accessed_date: null
+- evidence_id: evd-india-industrial-history-bibliography-002
+  field: 创作过程/安斯蒂
+  source_id: ch34-asia-india-burma
+  source_span: L302
+  original_quote: 薇拉·安丝蒂写于1929年的《印度的经济发展》（The Economic Development of India）一书提供了有用的信息，却是从殖民者的角度去看印度的经济历史。
+  claim_scope: basic_fact
+  accessed_date: null
+- evidence_id: evd-india-industrial-history-bibliography-003
+  field: 创作过程/布朗
+  source_id: ch34-asia-india-burma
+  source_span: L302
+  original_quote: '朱迪斯·布朗（Judith Brown）的《甘地：囚犯的希望》（Gandhi: Prisoner of Hope）是有关这位印度领导者的传记。'
+  claim_scope: basic_fact
+  accessed_date: null

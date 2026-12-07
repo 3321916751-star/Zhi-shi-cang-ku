@@ -1,0 +1,32 @@
+# 证据表 · moria-and-lefaye-presses
+# 生成：scripts/build_evidence.py（evidence_id / source_id / source_span / original_quote 不要手改）
+# 手填：field =「<字段组>/<项目>」，claim_scope = 五级之一
+# 空 field 或空 claim_scope 视为未登记，check_evidence.py 报 E。
+schema_version: 1
+kind: evidence-table
+ku_id: institutions/moria-and-lefaye-presses.md
+ku_type: institution
+doc_id: ch33-africa
+independence_group: book_ch33-africa
+evidence:
+- evidence_id: evd-moria-and-lefaye-presses-001
+  field: 创作过程/中心
+  source_id: ch33-africa
+  source_span: L325
+  original_quote: 在19世纪后期，对于促进南非本土人传教出版物发展起到重大作用的是两大主要中心，一个是开普殖民地的勒弗戴尔，1861年长老会在此创办勒弗戴尔传教出版社；另外一个是巴苏陀兰的莫里亚，1874年巴黎福音传教士协会在这里建立莫里亚印刷厂。
+  claim_scope: basic_fact
+  accessed_date: null
+- evidence_id: evd-moria-and-lefaye-presses-002
+  field: 创作过程/语言
+  source_id: ch33-africa
+  source_span: L325
+  original_quote: 勒弗戴尔传教出版社印刷的材料主要使用英语和科萨语，而莫里亚印刷厂出版的书籍、小册子和期刊等却用到多达45种语言，面向整个撒哈拉以南非洲的殖民地。
+  claim_scope: basic_fact
+  accessed_date: null
+- evidence_id: evd-moria-and-lefaye-presses-003
+  field: 创作过程/文学
+  source_id: ch33-africa
+  source_span: L325
+  original_quote: 虽然早期使用母语的出版物的主要目的是传播基督教教义，但是正如乔治·阿依奇·阿劳（George Ayiki Alao）所说，他们也为非洲本土世俗文学的发展做了准备，例如托马斯·姆弗罗（Thomas Mfolo）使用塞索托语写的小说《沙卡》（Chaka），于1925年由巴黎福音传道会出版。
+  claim_scope: basic_fact
+  accessed_date: null

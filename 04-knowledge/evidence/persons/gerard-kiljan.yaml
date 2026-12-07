@@ -1,0 +1,32 @@
+# 证据表 · gerard-kiljan
+# 生成：scripts/build_evidence.py（evidence_id / source_id / source_span / original_quote 不要手改）
+# 手填：field =「<字段组>/<项目>」，claim_scope = 五级之一
+# 空 field 或空 claim_scope 视为未登记，check_evidence.py 报 E。
+schema_version: 1
+kind: evidence-table
+ku_id: persons/gerard-kiljan.md
+ku_type: person
+doc_id: ch24-western-southern-europe
+independence_group: book_ch24-western-southern-europe
+evidence:
+- evidence_id: evd-gerard-kiljan-001
+  field: 创作过程/教育
+  source_id: ch24-western-southern-europe
+  source_span: L314
+  original_quote: 1931年，舒特马开始在海牙皇家艺术学院（Royal Academy of Fine Arts）教授广告设计，杰勒德·基尔扬前一年在该校创立了广告学院。
+  claim_scope: basic_fact
+  accessed_date: null
+- evidence_id: evd-gerard-kiljan-002
+  field: 创作过程/邮局
+  source_id: ch24-western-southern-europe
+  source_span: L314
+  original_quote: 作为一名设计师，他为荷兰邮局的工作付出过大量心血，在那里他设计了融入摄影和“新版面”运动基本原则的海报、宣传册和邮票。
+  claim_scope: basic_fact
+  accessed_date: null
+- evidence_id: evd-gerard-kiljan-003
+  field: 创作过程/邮票
+  source_id: ch24-western-southern-europe
+  source_span: L340
+  original_quote: 其中，基尔扬1931年在白色背景上以大胆的颜色描述残疾儿童的摄影设计无疑最为引人注目。
+  claim_scope: basic_fact
+  accessed_date: null

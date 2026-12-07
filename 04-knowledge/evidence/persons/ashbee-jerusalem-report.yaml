@@ -1,0 +1,53 @@
+# 证据表 · ashbee-jerusalem-report
+# 生成：scripts/build_evidence.py（evidence_id / source_id / source_span / original_quote 不要手改）
+# 手填：field =「<字段组>/<项目>」，claim_scope = 五级之一
+# 空 field 或空 claim_scope 视为未登记，check_evidence.py 报 E。
+schema_version: 1
+kind: evidence-table
+ku_id: persons/ashbee-jerusalem-report.md
+ku_type: person
+doc_id: ch32-middle-east
+independence_group: book_ch32-middle-east
+evidence:
+- evidence_id: evd-ashbee-jerusalem-report-001
+  field: 创作过程/邀请
+  source_id: ch32-middle-east
+  source_span: L411
+  original_quote: 1918年，罗纳德·斯托尔斯（Ronald Storrs）时任英国在巴勒斯坦的军事长官，他邀 请英国工艺美术运动的领袖查尔斯·罗伯特·阿什比（Chares Robert Ashbee, 1863—1942）到耶路撒冷担任他的民事顾问。
+  claim_scope: basic_fact
+  accessed_date: null
+- evidence_id: evd-ashbee-jerusalem-report-002
+  field: 创作过程/兴趣
+  source_id: ch32-middle-east
+  source_span: L411
+  original_quote: 此前，阿什比（Chares Robert Ashbee）在开罗教授英语时曾鼓励学生们穿着传统服饰，那时的他也开始对阿拉伯手工艺产生兴趣。
+  claim_scope: basic_fact
+  accessed_date: null
+- evidence_id: evd-ashbee-jerusalem-report-003
+  field: 创作过程/重建
+  source_id: ch32-middle-east
+  source_span: L411
+  original_quote: 遭到奥斯曼冷落和破坏的耶路撒冷，因为阿什比的就职而获得了重建。
+  claim_scope: basic_fact
+  accessed_date: null
+- evidence_id: evd-ashbee-jerusalem-report-004
+  field: 创作过程/调查
+  source_id: ch32-middle-east
+  source_span: L411
+  original_quote: 在阿什比的报告中，他对耶路撒冷的工艺美术进行了全面的调查，描述了那些接收学生并教授手工艺技术的工厂、学校和宗教组织。
+  claim_scope: basic_fact
+  accessed_date: null
+- evidence_id: evd-ashbee-jerusalem-report-005
+  field: 创作过程/理想
+  source_id: ch32-middle-east
+  source_span: L411
+  original_quote: 他希望重新把工艺美术建设成一种社会再生方式，从而实现他在19世纪90年代创立手工艺协会时对工艺美术的理想。
+  claim_scope: basic_fact
+  accessed_date: null
+- evidence_id: evd-ashbee-jerusalem-report-006
+  field: 创作过程/计划
+  source_id: ch32-middle-east
+  source_span: L411
+  original_quote: 报告还包括了一个对耶路撒冷废弃的建筑、市场和露天市场的详细重建计划，这为耶路撒冷的发展提供了广阔的前景。
+  claim_scope: basic_fact
+  accessed_date: null

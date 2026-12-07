@@ -1,0 +1,46 @@
+# 证据表 · erlitou
+# 生成：scripts/build_evidence.py（evidence_id / source_id / source_span / original_quote 不要手改）
+# 手填：field =「<字段组>/<项目>」，claim_scope = 五级之一
+# 空 field 或空 claim_scope 视为未登记，check_evidence.py 报 E。
+schema_version: 1
+kind: evidence-table
+ku_id: places/erlitou.md
+ku_type: place
+doc_id: ch02-early-civilizations
+independence_group: book_ch02-early-civilizations
+evidence:
+- evidence_id: evd-erlitou-001
+  field: 基本信息/年代
+  source_id: ch02-early-civilizations
+  source_span: L222
+  original_quote: 然而在商朝之前是二里头文化，即一个存在于公元前2000到公元前1500年间的早期青铜时代社会，位于华中北部的黄河附近地区。
+  claim_scope: basic_fact
+  accessed_date: null
+- evidence_id: evd-erlitou-002
+  field: 历史角色/城市结构
+  source_id: ch02-early-civilizations
+  source_span: L222
+  original_quote: 如莎拉·艾兰所说，发掘工作揭示了一个带有围墙的中央宫殿在内的有序城市结构。道路也显露出车 轮的痕迹。
+  claim_scope: basic_fact
+  accessed_date: null
+- evidence_id: evd-erlitou-003
+  field: 相关活动/制漆
+  source_id: ch02-early-civilizations
+  source_span: L222
+  original_quote: 早期漆器的样例，即一种发源于中国的器物，在二里头文化遗址也有所发现，虽然最早的漆碗可追溯至公元前5000至公元前4500年间的某一时间。
+  claim_scope: basic_fact
+  accessed_date: null
+- evidence_id: evd-erlitou-004
+  field: 相关活动/铸造
+  source_id: ch02-early-civilizations
+  source_span: L224
+  original_quote: 考古学家在二里头发现了青铜工坊，表明那些青铜器是在现场进行浇铸的。
+  claim_scope: basic_fact
+  accessed_date: null
+- evidence_id: evd-erlitou-005
+  field: 分期归属/与夏朝的关系
+  source_id: ch02-early-civilizations
+  source_span: L220
+  original_quote: 根据传统年代学和中国夏商周年表工程的发现得知，中国第一个朝代是公元前2070至公元前1600年的夏朝，与龙山文化的年代有所重叠。然而，诸多学者如莎拉·艾兰（Sarah Allan）对夏朝的存在还有很大争议，艾兰教授认为，商朝即夏商周年表工程中推断年代为公元前1600到公元前1046年的时期，是考古发现能证实存在的第一个朝代。
+  claim_scope: source_claim
+  accessed_date: null

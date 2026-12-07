@@ -1,0 +1,32 @@
+# 证据表 · bang-olufsen
+# 生成：scripts/build_evidence.py（evidence_id / source_id / source_span / original_quote 不要手改）
+# 手填：field =「<字段组>/<项目>」，claim_scope = 五级之一
+# 空 field 或空 claim_scope 视为未登记，check_evidence.py 报 E。
+schema_version: 1
+kind: evidence-table
+ku_id: institutions/bang-olufsen.md
+ku_type: institution
+doc_id: ch26-scandinavia
+independence_group: book_ch26-scandinavia
+evidence:
+- evidence_id: evd-bang-olufsen-001
+  field: 基本信息/性质
+  source_id: ch26-scandinavia
+  source_span: L174
+  original_quote: Grøn Olufsen, 1897—1949）创办。
+  claim_scope: basic_fact
+  accessed_date: null
+- evidence_id: evd-bang-olufsen-002
+  field: 创作过程/产品
+  source_id: ch26-scandinavia
+  source_span: L174
+  original_quote: 他们的产品包括早期按钮式收音机，从一开始就展现出创新性，将复杂的技术和优雅的视觉效果完美结合起来。
+  claim_scope: basic_fact
+  accessed_date: null
+- evidence_id: evd-bang-olufsen-003
+  field: 创作过程/代表
+  source_id: ch26-scandinavia
+  source_span: L174
+  original_quote: 这点在他们1939年产的流线型Bakelite收音机中非常显著（图26.10）。
+  claim_scope: basic_fact
+  accessed_date: null

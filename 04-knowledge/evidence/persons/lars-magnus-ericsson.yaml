@@ -1,0 +1,46 @@
+# 证据表 · lars-magnus-ericsson
+# 生成：scripts/build_evidence.py（evidence_id / source_id / source_span / original_quote 不要手改）
+# 手填：field =「<字段组>/<项目>」，claim_scope = 五级之一
+# 空 field 或空 claim_scope 视为未登记，check_evidence.py 报 E。
+schema_version: 1
+kind: evidence-table
+ku_id: persons/lars-magnus-ericsson.md
+ku_type: person
+doc_id: ch11-exhibitions-europe
+independence_group: book_ch11-exhibitions-europe
+evidence:
+- evidence_id: evd-lars-magnus-ericsson-001
+  field: 基本信息/身份
+  source_id: ch11-exhibitions-europe
+  source_span: L332
+  original_quote: 斯堪的纳维亚在19世纪最为人所知的是它的手工艺工厂，瑞典人拉斯·马格纳斯·爱立信（Lars Magnus Ericsson, 1846—1926年）还是创造了一种有着更多“技术-逻辑”模式的通讯产品生产方式。
+  claim_scope: basic_fact
+  accessed_date: null
+- evidence_id: evd-lars-magnus-ericsson-002
+  field: 创作过程/改进
+  source_id: ch11-exhibitions-europe
+  source_span: L332
+  original_quote: 他改进了美国贝尔公司和德国西门子-哈尔斯克公司（Siemens & Halske）的电话机，生产出有着高标准处理方式和华丽装饰设计的样机，该设计将他的电话与其竞争者区分开来（图11.15）。
+  claim_scope: basic_fact
+  accessed_date: null
+- evidence_id: evd-lars-magnus-ericsson-003
+  field: 创作过程/设计
+  source_id: ch11-exhibitions-europe
+  source_span: L334
+  original_quote: 爱立信是一位自力更生的设计师，他解决了电话机的技术和形式两方面的问题。
+  claim_scope: source_claim
+  accessed_date: null
+- evidence_id: evd-lars-magnus-ericsson-004
+  field: 评价与研究/规模
+  source_id: ch11-exhibitions-europe
+  source_span: L334
+  original_quote: 到19世纪90年代中期，爱立信公司有大约500名雇员，在国内及出口市场上树立了稳固的地位。
+  claim_scope: basic_fact
+  accessed_date: null
+- evidence_id: evd-lars-magnus-ericsson-005
+  field: 评价与研究/规模
+  source_id: ch11-exhibitions-europe
+  source_span: L334
+  original_quote: 爱立信公司成为斯堪的纳维亚电话机的主要供货商，随着公司产品在本土市场的饱和，它在其他国家包括英国和俄罗斯也建立起工厂，还在拉丁美洲、南非和中国建立起早期影响。
+  claim_scope: basic_fact
+  accessed_date: null

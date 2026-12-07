@@ -1,0 +1,32 @@
+# 证据表 · taiwan-mingei-movement
+# 生成：scripts/build_evidence.py（evidence_id / source_id / source_span / original_quote 不要手改）
+# 手填：field =「<字段组>/<项目>」，claim_scope = 五级之一
+# 空 field 或空 claim_scope 视为未登记，check_evidence.py 报 E。
+schema_version: 1
+kind: evidence-table
+ku_id: events/taiwan-mingei-movement.md
+ku_type: event
+doc_id: ch36-asia-japan
+independence_group: book_ch36-asia-japan
+evidence:
+- evidence_id: evd-taiwan-mingei-movement-001
+  field: 创作过程/博物馆
+  source_id: ch36-asia-japan
+  source_span: L475
+  original_quote: 日本侵占台湾后，1908年在台湾当地建立了博物馆，开始将其收集的一系列民族艺术品进行分类。
+  claim_scope: basic_fact
+  accessed_date: null
+- evidence_id: evd-taiwan-mingei-movement-002
+  field: 创作过程/柳宗悦
+  source_id: ch36-asia-japan
+  source_span: L475
+  original_quote: 实际上，1943年，柳宗悦曾在台湾停留一个月，学习台湾民间艺术，他回到日本之后，便参加了日本民俗艺术博物馆举行的原始纺织展览。
+  claim_scope: basic_fact
+  accessed_date: null
+- evidence_id: evd-taiwan-mingei-movement-003
+  field: 创作过程/发起
+  source_id: ch36-asia-japan
+  source_span: L475
+  original_quote: 台湾民艺运动是由台湾民俗与工艺期刊《台湾民俗》的创立者，药学专家金閔丈夫（Kanaseki Takeo, 1897—1983）所发起的，《台湾民俗》期刊在1941年至1945年一直都在出版，日本艺术家铁臣（Tetsuomi, 1905—1980）以及日本画家、设计师颜水龙（1903—1997）也是此运动的兴起人。
+  claim_scope: basic_fact
+  accessed_date: null

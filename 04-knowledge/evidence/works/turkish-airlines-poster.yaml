@@ -1,0 +1,39 @@
+# 证据表 · turkish-airlines-poster
+# 生成：scripts/build_evidence.py（evidence_id / source_id / source_span / original_quote 不要手改）
+# 手填：field =「<字段组>/<项目>」，claim_scope = 五级之一
+# 空 field 或空 claim_scope 视为未登记，check_evidence.py 报 E。
+schema_version: 1
+kind: evidence-table
+ku_id: works/turkish-airlines-poster.md
+ku_type: work
+doc_id: ch32-middle-east
+independence_group: book_ch32-middle-east
+evidence:
+- evidence_id: evd-turkish-airlines-poster-001
+  field: 创作过程/现代主义
+  source_id: ch32-middle-east
+  source_span: L127
+  original_quote: 伊哈珀·胡鲁斯·戈里（Ihap Hulusi Gorey）在新土耳其国家航空公司的海报设计中，完全支持现代主义的宏图大略。
+  claim_scope: basic_fact
+  accessed_date: null
+- evidence_id: evd-turkish-airlines-poster-002
+  field: 创作过程/飞机
+  source_id: ch32-middle-east
+  source_span: L127
+  original_quote: 海报中展示了一架鼻翼上扬的飞机，其两侧是目光向着远方的乘客。
+  claim_scope: basic_fact
+  accessed_date: null
+- evidence_id: evd-turkish-airlines-poster-003
+  field: 创作过程/商标
+  source_id: ch32-middle-east
+  source_span: L127
+  original_quote: 他很有可能为航空公司设计了这个商标：一只抽象的飞行中的鸟，几乎直接脱胎于德国汉莎 航空公司(Lufthansa)的标志。
+  claim_scope: basic_fact
+  accessed_date: null
+- evidence_id: evd-turkish-airlines-poster-004
+  field: 创作过程/旅行
+  source_id: ch32-middle-east
+  source_span: L127
+  original_quote: 伊哈珀·胡鲁斯·戈里（Ihap Hulusi Gorey）也通过某些为土耳其旅游和汽车俱乐部（图32.06）所设计的海报来推广汽车旅行。
+  claim_scope: basic_fact
+  accessed_date: null

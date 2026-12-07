@@ -1,0 +1,18 @@
+# 证据表 · boycott-foreign-goods-precursor
+# 生成：scripts/build_evidence.py（evidence_id / source_id / source_span / original_quote 不要手改）
+# 手填：field =「<字段组>/<项目>」，claim_scope = 五级之一
+# 空 field 或空 claim_scope 视为未登记，check_evidence.py 报 E。
+schema_version: 1
+kind: evidence-table
+ku_id: events/boycott-foreign-goods-precursor.md
+ku_type: event
+doc_id: ch34-asia-india-burma
+independence_group: book_ch34-asia-india-burma
+evidence:
+- evidence_id: evd-boycott-foreign-goods-precursor-001
+  field: 创作过程/愿望
+  source_id: ch34-asia-india-burma
+  source_span: L9
+  original_quote: 在孟加拉开展的“抵制英国货运动”（Swadeshi Movement）虽然短暂，却进一步扩大了在19世纪便已产生的从英国货中获得自由的渴望，同时也是对甘地提出的“自治”（Swaraj）目标的前期准备，这一运动不仅寻求经济上的自给自足，还成为了从政治上对抗英国的广阔前线。
+  claim_scope: basic_fact
+  accessed_date: null

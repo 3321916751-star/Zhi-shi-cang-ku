@@ -1,0 +1,53 @@
+# 证据表 · industrial-art-nineteenth-century
+# 生成：scripts/build_evidence.py（evidence_id / source_id / source_span / original_quote 不要手改）
+# 手填：field =「<字段组>/<项目>」，claim_scope = 五级之一
+# 空 field 或空 claim_scope 视为未登记，check_evidence.py 报 E。
+schema_version: 1
+kind: evidence-table
+ku_id: publications/industrial-art-nineteenth-century.md
+ku_type: publication
+doc_id: ch09-exhibitions-britain
+independence_group: book_ch09-exhibitions-britain
+evidence:
+- evidence_id: evd-industrial-art-nineteenth-century-001
+  field: 基本信息/内容
+  source_id: ch09-exhibitions-britain
+  source_span: L197
+  original_quote: 马修·迪格比·怀亚特（Matthew Digby Wyatt）的《十九世纪工业艺术》（The Industrial Art of the Nineteenth Century）是一个典型案例，这是一套两卷的作品集，收录了水晶宫博览会的产品图片。
+  claim_scope: basic_fact
+  accessed_date: null
+- evidence_id: evd-industrial-art-nineteenth-century-002
+  field: 基本信息/出版
+  source_id: ch09-exhibitions-britain
+  source_span: L197
+  original_quote: 这套书在1851年到1853年被分部出版，每部分都依时发行来维持公众的兴趣。
+  claim_scope: basic_fact
+  accessed_date: null
+- evidence_id: evd-industrial-art-nineteenth-century-003
+  field: 创作过程/绘制
+  source_id: ch09-exhibitions-britain
+  source_span: L197
+  original_quote: 20名艺术家组成的队伍在博览会上绘出展品，以确保图片被按时制作出来。
+  claim_scope: basic_fact
+  accessed_date: null
+- evidence_id: evd-industrial-art-nineteenth-century-004
+  field: 创作过程/统筹
+  source_id: ch09-exhibitions-britain
+  source_span: L197
+  original_quote: 怀亚特维持着整个生产流程的正常运转，同时也要自己处理绘图、印刷和排版的细节问题。
+  claim_scope: basic_fact
+  accessed_date: null
+- evidence_id: evd-industrial-art-nineteenth-century-005
+  field: 评价与研究/意义
+  source_id: ch09-exhibitions-britain
+  source_span: L197
+  original_quote: 最终，《十九世纪工业艺术》成为评估水晶宫博览会展品的一个无价宝库。
+  claim_scope: interpretive_claim
+  accessed_date: null
+- evidence_id: evd-industrial-art-nineteenth-century-006
+  field: 评价与研究/意义
+  source_id: ch09-exhibitions-britain
+  source_span: L197
+  original_quote: 相比博览会目录所用的木刻雕版，怀亚特使用的彩色雕版在展现产品上更为生动，细节的还原度也更高。
+  claim_scope: source_claim
+  accessed_date: null

@@ -1,0 +1,25 @@
+# 证据表 · german-blackletter
+# 生成：scripts/build_evidence.py（evidence_id / source_id / source_span / original_quote 不要手改）
+# 手填：field =「<字段组>/<项目>」，claim_scope = 五级之一
+# 空 field 或空 claim_scope 视为未登记，check_evidence.py 报 E。
+schema_version: 1
+kind: evidence-table
+ku_id: terms/german-blackletter.md
+ku_type: term
+doc_id: ch19-first-world-war
+independence_group: book_ch19-first-world-war
+evidence:
+- evidence_id: evd-german-blackletter-001
+  field: 创作过程/比较
+  source_id: ch19-first-world-war
+  source_span: L90
+  original_quote: 尽管与其他国家相比，德国还是比较保守的，与战前海报的一个重要区别是频繁采用传统的德国黑字母。
+  claim_scope: basic_fact
+  accessed_date: null
+- evidence_id: evd-german-blackletter-002
+  field: 创作过程/理由
+  source_id: ch19-first-world-war
+  source_span: L90
+  original_quote: 比起早期著名的世界性的罗马字母，他们宣称具有强烈的民族认同感的德国黑字母更适合战时使用。
+  claim_scope: basic_fact
+  accessed_date: null

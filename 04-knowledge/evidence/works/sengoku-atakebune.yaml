@@ -1,0 +1,32 @@
+# 证据表 · sengoku-atakebune
+# 生成：scripts/build_evidence.py（evidence_id / source_id / source_span / original_quote 不要手改）
+# 手填：field =「<字段组>/<项目>」，claim_scope = 五级之一
+# 空 field 或空 claim_scope 视为未登记，check_evidence.py 报 E。
+schema_version: 1
+kind: evidence-table
+ku_id: works/sengoku-atakebune.md
+ku_type: work
+doc_id: ch07-cultural-encounters
+independence_group: book_ch07-cultural-encounters
+evidence:
+- evidence_id: evd-sengoku-atakebune-001
+  field: 创作过程/海军
+  source_id: ch07-cultural-encounters
+  source_span: L474
+  original_quote: 每一位将军都拥有几百艘船只，其中最大的船只叫作“安宅船”（Atakebune）。
+  claim_scope: basic_fact
+  accessed_date: null
+- evidence_id: evd-sengoku-atakebune-002
+  field: 创作过程/建造
+  source_id: ch07-cultural-encounters
+  source_span: L474
+  original_quote: 1576年，织田信长下令建造六艘铁甲安宅船，这是历史上的第一艘铁甲战船。
+  claim_scope: source_claim
+  accessed_date: null
+- evidence_id: evd-sengoku-atakebune-003
+  field: 基本信息/背景
+  source_id: ch07-cultural-encounters
+  source_span: L472
+  original_quote: 从15世纪中叶到16世纪晚期的这段时期被称为战国时代（Sengoku），此时期社会动荡、战争频繁。
+  claim_scope: basic_fact
+  accessed_date: null

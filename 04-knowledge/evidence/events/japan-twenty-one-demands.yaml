@@ -1,0 +1,25 @@
+# 证据表 · japan-twenty-one-demands
+# 生成：scripts/build_evidence.py（evidence_id / source_id / source_span / original_quote 不要手改）
+# 手填：field =「<字段组>/<项目>」，claim_scope = 五级之一
+# 空 field 或空 claim_scope 视为未登记，check_evidence.py 报 E。
+schema_version: 1
+kind: evidence-table
+ku_id: events/japan-twenty-one-demands.md
+ku_type: event
+doc_id: ch35-asia-china-siam
+independence_group: book_ch35-asia-china-siam
+evidence:
+- evidence_id: evd-japan-twenty-one-demands-001
+  field: 创作过程/占领
+  source_id: ch35-asia-china-siam
+  source_span: L13
+  original_quote: 1914年，日本对德国宣战并占领了其在中国山东省的租借地——胶州，在之后的时间里，日本提出了对华“二十一条”。
+  claim_scope: basic_fact
+  accessed_date: null
+- evidence_id: evd-japan-twenty-one-demands-002
+  field: 创作过程/谈判
+  source_id: ch35-asia-china-siam
+  source_span: L13
+  original_quote: 尽管这个条约从未被批准，但中国政府随后便接受了谈判的要求。
+  claim_scope: basic_fact
+  accessed_date: null

@@ -1,0 +1,32 @@
+# 证据表 · indigenous-applied-art-office
+# 生成：scripts/build_evidence.py（evidence_id / source_id / source_span / original_quote 不要手改）
+# 手填：field =「<字段组>/<项目>」，claim_scope = 五级之一
+# 空 field 或空 claim_scope 视为未登记，check_evidence.py 报 E。
+schema_version: 1
+kind: evidence-table
+ku_id: institutions/indigenous-applied-art-office.md
+ku_type: institution
+doc_id: ch33-africa
+independence_group: book_ch33-africa
+evidence:
+- evidence_id: evd-indigenous-applied-art-office-001
+  field: 创作过程/成立
+  source_id: ch33-africa
+  source_span: L212
+  original_quote: 朱塞佩·沃尔皮（Giuseppe Volpi）发展地方产业（主要包括农业）的举措之一，是成立了“本土应用艺术政府办公室”（the Ufficio Governativo delle Arte Applicate Indigene），以增强地方应用艺术的发展，特别是珠宝制作、金属加工和织毯。
+  claim_scope: basic_fact
+  accessed_date: null
+- evidence_id: evd-indigenous-applied-art-office-002
+  field: 创作过程/展示
+  source_id: ch33-africa
+  source_span: L212
+  original_quote: 在1927年举办的首次的黎波里贸易博览会上，本土手工艺在一个殖民村庄得以展示，展品来自的黎波里塔尼亚的不同地区。
+  claim_scope: basic_fact
+  accessed_date: null
+- evidence_id: evd-indigenous-applied-art-office-003
+  field: 创作过程/旅游
+  source_id: ch33-africa
+  source_span: L220
+  original_quote: 的黎波里塔尼亚“真实”生活的象征，本土手工艺成为了20世纪20年代末至30年代旅游业扩张发展中的主旨。
+  claim_scope: basic_fact
+  accessed_date: null

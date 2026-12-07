@@ -1,0 +1,46 @@
+# 证据表 · didot-family-type
+# 生成：scripts/build_evidence.py（evidence_id / source_id / source_span / original_quote 不要手改）
+# 手填：field =「<字段组>/<项目>」，claim_scope = 五级之一
+# 空 field 或空 claim_scope 视为未登记，check_evidence.py 报 E。
+schema_version: 1
+kind: evidence-table
+ku_id: families/didot-family-type.md
+ku_type: family
+doc_id: ch08-industrial-revolution
+independence_group: book_ch08-industrial-revolution
+evidence:
+- evidence_id: evd-didot-family-type-001
+  field: 评价与研究/风格
+  source_id: ch08-industrial-revolution
+  source_span: L616
+  original_quote: 迪多家族的字体和书籍设计与富尼尔·勒·热纳的洛可可风格倾向相反。
+  claim_scope: source_claim
+  accessed_date: null
+- evidence_id: evd-didot-family-type-002
+  field: 基本信息/起源
+  source_id: ch08-industrial-revolution
+  source_span: L616
+  original_quote: 该家族在弗朗西斯·迪多（François Didot, 1689—1757年）1713年建立巴黎印刷和图书销售生意后，开始对法国排版和图书设计施加影响。
+  claim_scope: basic_fact
+  accessed_date: null
+- evidence_id: evd-didot-family-type-003
+  field: 创作过程/传承
+  source_id: ch08-industrial-revolution
+  source_span: L616
+  original_quote: 其子弗朗西斯·安布鲁瓦兹（François-Ambroise, 1730—1804年）也取得了一系列成就。
+  claim_scope: basic_fact
+  accessed_date: null
+- evidence_id: evd-didot-family-type-004
+  field: 创作过程/字体
+  source_id: ch08-industrial-revolution
+  source_span: L618
+  original_quote: 迪多铸字厂持续设计传统的罗马正体字母，并没有因洛可可风格而改变方向。
+  claim_scope: basic_fact
+  accessed_date: null
+- evidence_id: evd-didot-family-type-005
+  field: 评价与研究/特征
+  source_id: ch08-industrial-revolution
+  source_span: L628
+  original_quote: 皮埃尔·莱内在这些作品中使用的迪多字体与传统字体形态截然不同，这些字体的衬线细如发丝，并且笔画的粗细对比非常夸张。
+  claim_scope: source_claim
+  accessed_date: null

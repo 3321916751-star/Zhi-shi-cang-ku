@@ -1,0 +1,32 @@
+# 证据表 · purism
+# 生成：scripts/build_evidence.py（evidence_id / source_id / source_span / original_quote 不要手改）
+# 手填：field =「<字段组>/<项目>」，claim_scope = 五级之一
+# 空 field 或空 claim_scope 视为未登记，check_evidence.py 报 E。
+schema_version: 1
+kind: evidence-table
+ku_id: terms/purism.md
+ku_type: term
+doc_id: ch22-france
+independence_group: book_ch22-france
+evidence:
+- evidence_id: evd-purism-001
+  field: 基本信息/性质
+  source_id: ch22-france
+  source_span: L86
+  original_quote: 在第四期杂志上，勒·柯布西耶和奥泽方刊出了一篇名为《纯粹主义》的文章，他们宣传一种艺术，能“代表感觉和思想的普遍属性”。
+  claim_scope: basic_fact
+  accessed_date: null
+- evidence_id: evd-purism-002
+  field: 创作过程/创作
+  source_id: ch22-france
+  source_span: L86
+  original_quote: 虽然他们设想的纯粹主义的哲学不仅适用于艺术，也适用于建筑和设计，但他们最初创作的例子是绘画——仍旧是日常生活的主题，但受到立体主义的影响，呈现为体量的构成而不是碎片。
+  claim_scope: basic_fact
+  accessed_date: null
+- evidence_id: evd-purism-003
+  field: 评价与研究/影响
+  source_id: ch22-france
+  source_span: L310
+  original_quote: 勒·柯布西耶和奥泽方的剥离一切的纯粹主义构成也是这些设计师的重要灵感来源。
+  claim_scope: basic_fact
+  accessed_date: null

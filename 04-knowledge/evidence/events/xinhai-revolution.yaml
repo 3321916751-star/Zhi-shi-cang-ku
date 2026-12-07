@@ -1,0 +1,25 @@
+# 证据表 · xinhai-revolution
+# 生成：scripts/build_evidence.py（evidence_id / source_id / source_span / original_quote 不要手改）
+# 手填：field =「<字段组>/<项目>」，claim_scope = 五级之一
+# 空 field 或空 claim_scope 视为未登记，check_evidence.py 报 E。
+schema_version: 1
+kind: evidence-table
+ku_id: events/xinhai-revolution.md
+ku_type: event
+doc_id: ch35-asia-china-siam
+independence_group: book_ch35-asia-china-siam
+evidence:
+- evidence_id: evd-xinhai-revolution-001
+  field: 创作过程/革命
+  source_id: ch35-asia-china-siam
+  source_span: L11
+  original_quote: 清王朝统治者反对改革的态度引起了当时社会的不满，这也直接引发了一场由孙中山（Sun Yat-sen）领导的革命运动，清王朝由此覆灭。
+  claim_scope: basic_fact
+  accessed_date: null
+- evidence_id: evd-xinhai-revolution-002
+  field: 创作过程/总统
+  source_id: ch35-asia-china-siam
+  source_span: L11
+  original_quote: 在军队领导人袁世凯（Yuan Shikai）之前，孙中山曾短暂地担任过新民主共和国的总统，后来，曾任清政府总理的袁世凯取代了他的职位，孙中山便成为了全新的政治党派——国民党的领导者，在随后的政治斗争中，这个党派扮演了重要的角色。
+  claim_scope: basic_fact
+  accessed_date: null

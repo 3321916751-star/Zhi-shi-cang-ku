@@ -1,0 +1,32 @@
+# 证据表 · union-pacific-fleet-refinement
+# 生成：scripts/build_evidence.py（evidence_id / source_id / source_span / original_quote 不要手改）
+# 手填：field =「<字段组>/<项目>」，claim_scope = 五级之一
+# 空 field 或空 claim_scope 视为未登记，check_evidence.py 报 E。
+schema_version: 1
+kind: evidence-table
+ku_id: institutions/union-pacific-fleet-refinement.md
+ku_type: institution
+doc_id: ch28-united-states
+independence_group: book_ch28-united-states
+evidence:
+- evidence_id: evd-union-pacific-fleet-refinement-001
+  field: 创作过程/引擎
+  source_id: ch28-united-states
+  source_span: L588
+  original_quote: 为了拖挂更多车厢，柴油发动机被重新设计，带有了按照汽车造型风格设计的更长的引擎罩和垂直格栅。
+  claim_scope: basic_fact
+  accessed_date: null
+- evidence_id: evd-union-pacific-fleet-refinement-002
+  field: 创作过程/观景
+  source_id: ch28-united-states
+  source_span: L588
+  original_quote: “洛杉矶市”列车有一节休息—观景车厢，装有覆盖偏振片玻璃的圆形舷窗，玻璃能旋转角度减少外面的眩光，而“多佛市”列车的卧铺休息观景车厢在最远的一端装有玻璃封闭的大阳台。
+  claim_scope: basic_fact
+  accessed_date: null
+- evidence_id: evd-union-pacific-fleet-refinement-003
+  field: 创作过程/方式
+  source_id: ch28-united-states
+  source_span: L588
+  original_quote: 虽然联合太平洋铁路的火车设计不像一些配置更高的火车那么受到关注，但它采用了一种公司式的方式使列车整体现代化，不仅如其火车的名字所体现的那样，提供了一种统一的公共关系规划和机车先进的流线型设计，各列火车上也采用了不同设计和舒适性的革新。
+  claim_scope: basic_fact
+  accessed_date: null

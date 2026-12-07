@@ -1,0 +1,46 @@
+# 证据表 · trade-company-trademarks
+# 生成：scripts/build_evidence.py（evidence_id / source_id / source_span / original_quote 不要手改）
+# 手填：field =「<字段组>/<项目>」，claim_scope = 五级之一
+# 空 field 或空 claim_scope 视为未登记，check_evidence.py 报 E。
+schema_version: 1
+kind: evidence-table
+ku_id: terms/trade-company-trademarks.md
+ku_type: term
+doc_id: ch33-africa
+independence_group: book_ch33-africa
+evidence:
+- evidence_id: evd-trade-company-trademarks-001
+  field: 创作过程/图标
+  source_id: ch33-africa
+  source_span: L379
+  original_quote: 战前，欧洲的艺术家负责非洲其他类型的广告，特别是贸易公司的商标和标志，这些商标和标志或描述企业特点，或成为进口货物上的商标。
+  claim_scope: basic_fact
+  accessed_date: null
+- evidence_id: evd-trade-company-trademarks-002
+  field: 创作过程/动物
+  source_id: ch33-africa
+  source_span: L379
+  original_quote: 弗里德里克·潘德拉（Frederick Pedlar）指出，许多非洲部落使用动物形象做自身标识，而国王也有自己的标志，如阿散蒂金凳子和多孔罐，是达荷美共和国（Dahomey）基佐国王（Gezo）的徽章。
+  claim_scope: basic_fact
+  accessed_date: null
+- evidence_id: evd-trade-company-trademarks-003
+  field: 创作过程/借鉴
+  source_id: ch33-africa
+  source_span: L379
+  original_quote: 为了表达和非洲贸易伙伴的牢固关系，约翰·沃克登（John Walkden）的拉各斯商店借鉴了基佐国王（Gezo）的徽章，并重新诠释了这种含义。
+  claim_scope: basic_fact
+  accessed_date: null
+- evidence_id: evd-trade-company-trademarks-004
+  field: 创作过程/其他符号
+  source_id: ch33-africa
+  source_span: L381
+  original_quote: 欧洲贸易公司采用的其他非洲徽章和符号有：狮子头，理查德和威廉姆国王公司（the firm of Richard and William King）；独角兽，最 初由 F. and A. Swanzy 和 G. B. Ollivant 相继使用（后者最终选择了一个骑手形象）；野猪头，尼日利亚南部的 W. B. MacIver 采用。
+  claim_scope: basic_fact
+  accessed_date: null
+- evidence_id: evd-trade-company-trademarks-005
+  field: 创作过程/穆斯林
+  source_id: ch33-africa
+  source_span: L381
+  original_quote: 在尼日利亚，为了吸引穆斯林消费者，拉各斯商店同时拥有多个标志，并早在 1893 年就投入使用，一个是梳子和新月，另一个是石板——伊斯兰学校的传统阅读板——用阿拉伯语写着“耐心征服世界”。
+  claim_scope: basic_fact
+  accessed_date: null

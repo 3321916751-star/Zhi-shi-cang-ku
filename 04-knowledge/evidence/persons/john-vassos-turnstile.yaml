@@ -1,0 +1,32 @@
+# 证据表 · john-vassos-turnstile
+# 生成：scripts/build_evidence.py（evidence_id / source_id / source_span / original_quote 不要手改）
+# 手填：field =「<字段组>/<项目>」，claim_scope = 五级之一
+# 空 field 或空 claim_scope 视为未登记，check_evidence.py 报 E。
+schema_version: 1
+kind: evidence-table
+ku_id: persons/john-vassos-turnstile.md
+ku_type: person
+doc_id: ch28-united-states
+independence_group: book_ch28-united-states
+evidence:
+- evidence_id: evd-john-vassos-turnstile-001
+  field: 创作过程/领域
+  source_id: ch28-united-states
+  source_span: L371
+  original_quote: 约翰·瓦索（John Vassos, 1898—1985）游移在插画、包装、产品和室内设计等领域。
+  claim_scope: basic_fact
+  accessed_date: null
+- evidence_id: evd-john-vassos-turnstile-002
+  field: 创作过程/产品
+  source_id: ch28-united-states
+  source_span: L371
+  original_quote: 可能他最知名的作品是他撰写并绘制了一些装饰艺术风格的著作，如《当代和登月：在地球下生活的富有想象力的叙事》，但1932年，他为纽约的佩西公司（Perey Company）设计了一款旋转栅门，这款产品首先用于布鲁克林博物馆，接着用在1933年芝加哥“世纪进程展”上。
+  claim_scope: basic_fact
+  accessed_date: null
+- evidence_id: evd-john-vassos-turnstile-003
+  field: 创作过程/效果
+  source_id: ch28-united-states
+  source_span: L371
+  original_quote: 这款产品成为了旋转栅门的标准模式，不仅降低了佩西公司的制造成本而且显著提升了销售业绩。
+  claim_scope: basic_fact
+  accessed_date: null

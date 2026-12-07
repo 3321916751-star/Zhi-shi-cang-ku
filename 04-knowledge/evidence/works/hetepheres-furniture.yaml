@@ -1,0 +1,39 @@
+# 证据表 · hetepheres-furniture
+# 生成：scripts/build_evidence.py（evidence_id / source_id / source_span / original_quote 不要手改）
+# 手填：field =「<字段组>/<项目>」，claim_scope = 五级之一
+# 空 field 或空 claim_scope 视为未登记，check_evidence.py 报 E。
+schema_version: 1
+kind: evidence-table
+ku_id: works/hetepheres-furniture.md
+ku_type: work
+doc_id: ch02-early-civilizations
+independence_group: book_ch02-early-civilizations
+evidence:
+- evidence_id: evd-hetepheres-furniture-001
+  field: 题名/中文名
+  source_id: ch02-early-civilizations
+  source_span: L146
+  original_quote: 在吉萨大金字塔附近，考古学家发现了属于王后赫特弗瑞丝（Hetepheres）——金字塔的建造者法老基奥普斯（Cheops，译者注：即法老胡夫）母亲的一套家具。
+  claim_scope: basic_fact
+  accessed_date: null
+- evidence_id: evd-hetepheres-furniture-002
+  field: 基本信息/构成
+  source_id: ch02-early-civilizations
+  source_span: L146
+  original_quote: 发现的碎片包括一个镀金扶手椅，一个轿子或运输用的椅子，一个木制头靠，一张嵌入了踏足板但没有床头板的床，以及放置梳妆用品和珠宝的储物箱等。
+  claim_scope: basic_fact
+  accessed_date: null
+- evidence_id: evd-hetepheres-furniture-003
+  field: 评价与研究/奢侈程度
+  source_id: ch02-early-civilizations
+  source_span: L146
+  original_quote: 这些碎片体现了只有最富有的埃及人才能享受到的奢侈和舒适。
+  claim_scope: basic_fact
+  accessed_date: null
+- evidence_id: evd-hetepheres-furniture-004
+  field: 评价与研究/对照作用
+  source_id: ch02-early-civilizations
+  source_span: L146
+  original_quote: 而住在简单泥房中的穷人只拥有很少的家具，可能有固定的砖制长凳或用于挂衣服的木制墙钉。
+  claim_scope: basic_fact
+  accessed_date: null

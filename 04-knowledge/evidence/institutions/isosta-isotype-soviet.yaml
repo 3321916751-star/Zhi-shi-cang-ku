@@ -1,0 +1,39 @@
+# 证据表 · isosta-isotype-soviet
+# 生成：scripts/build_evidence.py（evidence_id / source_id / source_span / original_quote 不要手改）
+# 手填：field =「<字段组>/<项目>」，claim_scope = 五级之一
+# 空 field 或空 claim_scope 视为未登记，check_evidence.py 报 E。
+schema_version: 1
+kind: evidence-table
+ku_id: institutions/isosta-isotype-soviet.md
+ku_type: institution
+doc_id: ch27-italy-germany-ussr-portugal
+independence_group: book_ch27-italy-germany-ussr-portugal
+evidence:
+- evidence_id: evd-isosta-isotype-soviet-001
+  field: 创作过程/特色
+  source_id: ch27-italy-germany-ussr-portugal
+  source_span: L684
+  original_quote: 这本杂志的一大特色是地图和统计图表的使用。
+  claim_scope: basic_fact
+  accessed_date: null
+- evidence_id: evd-isosta-isotype-soviet-002
+  field: 创作过程/来源
+  source_id: ch27-italy-germany-ussr-portugal
+  source_span: L684
+  original_quote: 图表主要基于伊索体系的技术，即20世纪20年代奥托·纽拉特在维也纳开发的用图形 呈现统计数据的方式（见第25章）。
+  claim_scope: basic_fact
+  accessed_date: null
+- evidence_id: evd-isosta-isotype-soviet-003
+  field: 创作过程/机构
+  source_id: ch27-italy-germany-ussr-portugal
+  source_span: L684
+  original_quote: 20世纪30年代早期，纽拉特以及实际设计了许多伊索图形的他聘请的德国设计师格尔德·阿提兹，被邀请到莫斯创办一个协会，培训苏联设计师使用伊索体系的方法。
+  claim_scope: basic_fact
+  accessed_date: null
+- evidence_id: evd-isosta-isotype-soviet-004
+  field: 创作过程/机构
+  source_id: ch27-italy-germany-ussr-portugal
+  source_span: L684
+  original_quote: 这个称为ISOSTA的协会，直接向共产党中央委员会汇报，组织人员在全国各地的办公室工作。
+  claim_scope: basic_fact
+  accessed_date: null

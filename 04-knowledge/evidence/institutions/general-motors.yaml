@@ -1,0 +1,18 @@
+# 证据表 · general-motors
+# 生成：scripts/build_evidence.py（evidence_id / source_id / source_span / original_quote 不要手改）
+# 手填：field =「<字段组>/<项目>」，claim_scope = 五级之一
+# 空 field 或空 claim_scope 视为未登记，check_evidence.py 报 E。
+schema_version: 1
+kind: evidence-table
+ku_id: institutions/general-motors.md
+ku_type: institution
+doc_id: ch17-modern-design
+independence_group: book_ch17-modern-design
+evidence:
+- evidence_id: evd-general-motors-001
+  field: 题名/中文名
+  source_id: ch17-modern-design
+  source_span: L104
+  original_quote: 1908年，美国汽车工业经历了第一次的大规模合并，合并后的别克、奥兹、凯迪拉克和其他一些小公司组成了通用汽车集团公司。
+  claim_scope: basic_fact
+  accessed_date: null

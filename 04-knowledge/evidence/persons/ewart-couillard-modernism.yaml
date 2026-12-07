@@ -1,0 +1,39 @@
+# 证据表 · ewart-couillard-modernism
+# 生成：scripts/build_evidence.py（evidence_id / source_id / source_span / original_quote 不要手改）
+# 手填：field =「<字段组>/<项目>」，claim_scope = 五级之一
+# 空 field 或空 claim_scope 视为未登记，check_evidence.py 报 E。
+schema_version: 1
+kind: evidence-table
+ku_id: persons/ewart-couillard-modernism.md
+ku_type: person
+doc_id: ch31-commonwealth
+independence_group: book_ch31-commonwealth
+evidence:
+- evidence_id: evd-ewart-couillard-modernism-001
+  field: 创作过程/霍尔
+  source_id: ch31-commonwealth
+  source_span: L243
+  original_quote: 他是一名野生动物画家兼商业艺术家，他的画作曾促进了对麋鹿、野鹿和灰熊的大型狩猎。
+  claim_scope: basic_fact
+  accessed_date: null
+- evidence_id: evd-ewart-couillard-modernism-002
+  field: 创作过程/两人
+  source_id: ch31-commonwealth
+  source_span: L245
+  original_quote: 库勒德或许是这些年来唯一一位在CPR工作的法裔加拿大人。
+  claim_scope: basic_fact
+  accessed_date: null
+- evidence_id: evd-ewart-couillard-modernism-003
+  field: 创作过程/库勒德
+  source_id: ch31-commonwealth
+  source_span: L245
+  original_quote: 艾瓦特在纽约的商业插画工作室学习时曾接触过卡桑德尔、约瑟夫·宾德（Josef Binder）、麦克奈特·考费尔（E. McKnight Kaufer）和汤姆·普维斯的作品。
+  claim_scope: basic_fact
+  accessed_date: null
+- evidence_id: evd-ewart-couillard-modernism-004
+  field: 创作过程/方法
+  source_id: ch31-commonwealth
+  source_span: L245
+  original_quote: 为了创造出更具吸引力的作品，他不仅强调了海报绢网印刷（serigraphy）的平面色彩，还抹去了不必要的细节，就如宣传加拿大落基山脉滑雪的海报那样（彩图59）。
+  claim_scope: basic_fact
+  accessed_date: null

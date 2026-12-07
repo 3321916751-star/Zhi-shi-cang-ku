@@ -1,0 +1,39 @@
+# 证据表 · world-center-divide
+# 生成：scripts/build_evidence.py（evidence_id / source_id / source_span / original_quote 不要手改）
+# 手填：field =「<字段组>/<项目>」，claim_scope = 五级之一
+# 空 field 或空 claim_scope 视为未登记，check_evidence.py 报 E。
+schema_version: 1
+kind: evidence-table
+ku_id: terms/world-center-divide.md
+ku_type: term
+doc_id: ch15-other-industrialization
+independence_group: book_ch15-other-industrialization
+evidence:
+- evidence_id: evd-world-center-divide-001
+  field: 题名/中文名
+  source_id: ch15-other-industrialization
+  source_span: L9
+  original_quote: 19世纪后期，在欧洲和美国出现的工业文明制造出一种“世界中心”和世界其他地区之间的分野；“中心”是由快速工业化的国家组成的，这些国家出现了中产阶级消费文化。
+  claim_scope: basic_fact
+  accessed_date: null
+- evidence_id: evd-world-center-divide-002
+  field: 基本信息/外围
+  source_id: ch15-other-industrialization
+  source_span: L9
+  original_quote: 离中心最远的是殖民地和前工业化国家，它们全靠出口原材料过活。
+  claim_scope: basic_fact
+  accessed_date: null
+- evidence_id: evd-world-center-divide-003
+  field: 创作过程/半外围
+  source_id: ch15-other-industrialization
+  source_span: L9
+  original_quote: 有一些国家、地区或帝国与那些工业化民族较为接近，它们从事着松散的工业活动，并开始生成初始的消费阶级，或是历史学家丹尼尔·布尔斯廷（Daniel Boorstin）所说的“消费群落”。
+  claim_scope: basic_fact
+  accessed_date: null
+- evidence_id: evd-world-center-divide-004
+  field: 创作过程/半外围
+  source_id: ch15-other-industrialization
+  source_span: L9
+  original_quote: 拉丁美洲那些新建国家对现代化是很感兴趣的，但经济和技术的基础设施的缺乏却拖了后腿。
+  claim_scope: source_claim
+  accessed_date: null

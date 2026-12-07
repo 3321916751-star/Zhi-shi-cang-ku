@@ -1,0 +1,32 @@
+# 证据表 · fap-poster-division
+# 生成：scripts/build_evidence.py（evidence_id / source_id / source_span / original_quote 不要手改）
+# 手填：field =「<字段组>/<项目>」，claim_scope = 五级之一
+# 空 field 或空 claim_scope 视为未登记，check_evidence.py 报 E。
+schema_version: 1
+kind: evidence-table
+ku_id: institutions/fap-poster-division.md
+ku_type: institution
+doc_id: ch28-united-states
+independence_group: book_ch28-united-states
+evidence:
+- evidence_id: evd-fap-poster-division-001
+  field: 创作过程/支持
+  source_id: ch28-united-states
+  source_span: L1088
+  original_quote: “联邦艺术项目”（FAP）除了资助纽约的“设计实验室”和“社区艺术中心”，还通过它的海报部支持艺术家，这个部门在1935年到1943年之间制作了35000张海报。
+  claim_scope: basic_fact
+  accessed_date: null
+- evidence_id: evd-fap-poster-division-002
+  field: 创作过程/工作室
+  source_id: ch28-united-states
+  source_span: L1088
+  original_quote: 它的主工作室在纽约，但到了1938年，有18个州建立了工作室。
+  claim_scope: basic_fact
+  accessed_date: null
+- evidence_id: evd-fap-poster-division-003
+  field: 创作过程/领导
+  source_id: ch28-united-states
+  source_span: L1088
+  original_quote: 曾在魏玛包豪斯学习的德国印刷工艺师和插画师理查德·弗洛斯（Richard Floethe, 1901—1988）领导了纽约工作室，这个工作室比其他工作室创作了更多海报。
+  claim_scope: basic_fact
+  accessed_date: null

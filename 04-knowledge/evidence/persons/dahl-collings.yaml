@@ -1,0 +1,39 @@
+# 证据表 · dahl-collings
+# 生成：scripts/build_evidence.py（evidence_id / source_id / source_span / original_quote 不要手改）
+# 手填：field =「<字段组>/<项目>」，claim_scope = 五级之一
+# 空 field 或空 claim_scope 视为未登记，check_evidence.py 报 E。
+schema_version: 1
+kind: evidence-table
+ku_id: persons/dahl-collings.md
+ku_type: person
+doc_id: ch31-commonwealth
+independence_group: book_ch31-commonwealth
+evidence:
+- evidence_id: evd-dahl-collings-001
+  field: 创作过程/学习
+  source_id: ch31-commonwealth
+  source_span: L550
+  original_quote: 达尔曾在悉尼技术学院学习过艺术和设计，并在安东尼·霍登父子百货公司获得了自己的第一份设计工作，开始为公司家庭杂志和目录绘制插图。
+  claim_scope: basic_fact
+  accessed_date: null
+- evidence_id: evd-dahl-collings-002
+  field: 创作过程/自由
+  source_id: ch31-commonwealth
+  source_span: L552
+  original_quote: 1935年，柯林斯夫妇去了伦敦，杰夫在一家美国的广告公司担任设计总监，而达尔成为了一名自由职业设计师，从事壁画、展览和著名时尚杂志的插图等工作。
+  claim_scope: basic_fact
+  accessed_date: null
+- evidence_id: evd-dahl-collings-003
+  field: 创作过程/莫霍利
+  source_id: ch31-commonwealth
+  source_span: L552
+  original_quote: 莫霍利·纳 吉负责了辛普森百货公司（Simpson's department store）的整体形象设计，涉及从外部宣传到室内设计的各个方面。
+  claim_scope: basic_fact
+  accessed_date: null
+- evidence_id: evd-dahl-collings-004
+  field: 创作过程/推荐
+  source_id: ch31-commonwealth
+  source_span: L552
+  original_quote: 达尔还向莫霍利-纳吉推荐了另外一位澳大利亚人，阿利斯泰尔·莫里森（Alistair Morrison, 1911—1998），并得到录用。
+  claim_scope: basic_fact
+  accessed_date: null

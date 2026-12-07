@@ -1,0 +1,39 @@
+# 证据表 · toyota-founded
+# 生成：scripts/build_evidence.py（evidence_id / source_id / source_span / original_quote 不要手改）
+# 手填：field =「<字段组>/<项目>」，claim_scope = 五级之一
+# 空 field 或空 claim_scope 视为未登记，check_evidence.py 报 E。
+schema_version: 1
+kind: evidence-table
+ku_id: institutions/toyota-founded.md
+ku_type: institution
+doc_id: ch36-asia-japan
+independence_group: book_ch36-asia-japan
+evidence:
+- evidence_id: evd-toyota-founded-001
+  field: 创作过程/创立
+  source_id: ch36-asia-japan
+  source_span: L176
+  original_quote: 1933年，他的父亲开办的纺织企业“丰田自动纺织企业”取得了成功，于是他便在其企业下创立了汽车产业部。
+  claim_scope: basic_fact
+  accessed_date: null
+- evidence_id: evd-toyota-founded-002
+  field: 创作过程/A-1
+  source_id: ch36-asia-japan
+  source_span: L176
+  original_quote: 他模仿克劳斯勒“气流”，设计了第一个模型丰田A-1。
+  claim_scope: basic_fact
+  accessed_date: null
+- evidence_id: evd-toyota-founded-003
+  field: 创作过程/丰田AA
+  source_id: ch36-asia-japan
+  source_span: L176
+  original_quote: 它有两种版本——轿车和敞篷汽车，截至1943年停产，共生产了1400辆。
+  claim_scope: basic_fact
+  accessed_date: null
+- evidence_id: evd-toyota-founded-004
+  field: 创作过程/公司
+  source_id: ch36-asia-japan
+  source_span: L176
+  original_quote: 他认为这个公司名比以姓氏命名有更大的市场吸引力。
+  claim_scope: basic_fact
+  accessed_date: null

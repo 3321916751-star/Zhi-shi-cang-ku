@@ -1,0 +1,32 @@
+# 证据表 · integral-journal
+# 生成：scripts/build_evidence.py（evidence_id / source_id / source_span / original_quote 不要手改）
+# 手填：field =「<字段组>/<项目>」，claim_scope = 五级之一
+# 空 field 或空 claim_scope 视为未登记，check_evidence.py 报 E。
+schema_version: 1
+kind: evidence-table
+ku_id: publications/integral-journal.md
+ku_type: publication
+doc_id: ch25-central-eastern-europe
+independence_group: book_ch25-central-eastern-europe
+evidence:
+- evidence_id: evd-integral-journal-001
+  field: 基本信息/性质
+  source_id: ch25-central-eastern-europe
+  source_span: L771
+  original_quote: 在《庞克特》创立的同一时间，又成立了另一本名为《积分》（Integral）的杂志。
+  claim_scope: basic_fact
+  accessed_date: null
+- evidence_id: evd-integral-journal-002
+  field: 创作过程/封面
+  source_id: ch25-central-eastern-europe
+  source_span: L771
+  original_quote: 其编辑是瓦洛卡（Voronca）和画家马克思·赫曼·马克西（Max Herman Maxy, 1895—1971），他们以强烈的构造主义格式只为15期做了浮雕封面，回顾了罗钦可在莫斯科的《左翼艺术》封面的声明性设计。
+  claim_scope: basic_fact
+  accessed_date: null
+- evidence_id: evd-integral-journal-003
+  field: 评价与研究/定位
+  source_id: ch25-central-eastern-europe
+  source_span: L771
+  original_quote: 《积分》对所有前卫运动的想法都是开放的，但是由于它从未形成足够强大的自身定位，因此削弱了其影响力。
+  claim_scope: basic_fact
+  accessed_date: null

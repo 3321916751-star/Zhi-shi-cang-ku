@@ -1,0 +1,18 @@
+# 证据表 · metropolitaines-typeface
+# 生成：scripts/build_evidence.py（evidence_id / source_id / source_span / original_quote 不要手改）
+# 手填：field =「<字段组>/<项目>」，claim_scope = 五级之一
+# 空 field 或空 claim_scope 视为未登记，check_evidence.py 报 E。
+schema_version: 1
+kind: evidence-table
+ku_id: works/metropolitaines-typeface.md
+ku_type: work
+doc_id: ch12-art-nouveau
+independence_group: book_ch12-art-nouveau
+evidence:
+- evidence_id: evd-metropolitaines-typeface-001
+  field: 题名/中文名
+  source_id: ch12-art-nouveau
+  source_span: L198
+  original_quote: 吉玛德的字体启迪了巴黎字体铸造厂贝尔蒂尔和杜雷公司（Berthier and Durey），他们以此为基础，于1905年发布一种大写字体，被称作大都会体（Metropolitaines）（图12.10）。
+  claim_scope: basic_fact
+  accessed_date: null

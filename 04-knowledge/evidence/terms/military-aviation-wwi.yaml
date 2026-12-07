@@ -1,0 +1,46 @@
+# 证据表 · military-aviation-wwi
+# 生成：scripts/build_evidence.py（evidence_id / source_id / source_span / original_quote 不要手改）
+# 手填：field =「<字段组>/<项目>」，claim_scope = 五级之一
+# 空 field 或空 claim_scope 视为未登记，check_evidence.py 报 E。
+schema_version: 1
+kind: evidence-table
+ku_id: terms/military-aviation-wwi.md
+ku_type: term
+doc_id: ch19-first-world-war
+independence_group: book_ch19-first-world-war
+evidence:
+- evidence_id: evd-military-aviation-wwi-001
+  field: 评价与研究/定位
+  source_id: ch19-first-world-war
+  source_span: L29
+  original_quote: 第一次世界大战期间飞机设计取得了质的飞越。
+  claim_scope: basic_fact
+  accessed_date: null
+- evidence_id: evd-military-aviation-wwi-002
+  field: 基本信息/初期功能
+  source_id: ch19-first-world-war
+  source_span: L29
+  original_quote: 虽然军事战略家最初认为飞机最重要的是观察功能。
+  claim_scope: basic_fact
+  accessed_date: null
+- evidence_id: evd-military-aviation-wwi-003
+  field: 基本信息/末期功能
+  source_id: ch19-first-world-war
+  source_span: L29
+  original_quote: 直到战争结束，它们已经成为高度发达的攻击工具。
+  claim_scope: basic_fact
+  accessed_date: null
+- evidence_id: evd-military-aviation-wwi-004
+  field: 创作过程/结构
+  source_id: ch19-first-world-war
+  source_span: L29
+  original_quote: 从结构上看，他们变化并不大，就像莱特兄弟双翼飞机最初的原型一样，在木质框架上用帆布盖住。
+  claim_scope: basic_fact
+  accessed_date: null
+- evidence_id: evd-military-aviation-wwi-005
+  field: 创作过程/乘员
+  source_id: ch19-first-world-war
+  source_span: L29
+  original_quote: 早期的军用飞机是双座型的，可带一个飞行员和一个观察者，但很快观察者成为了炮手，尽管他手里拿着的是附着在飞机上的小型武器。
+  claim_scope: basic_fact
+  accessed_date: null

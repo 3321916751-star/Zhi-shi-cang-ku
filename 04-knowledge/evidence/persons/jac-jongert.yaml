@@ -1,0 +1,39 @@
+# 证据表 · jac-jongert
+# 生成：scripts/build_evidence.py（evidence_id / source_id / source_span / original_quote 不要手改）
+# 手填：field =「<字段组>/<项目>」，claim_scope = 五级之一
+# 空 field 或空 claim_scope 视为未登记，check_evidence.py 报 E。
+schema_version: 1
+kind: evidence-table
+ku_id: persons/jac-jongert.md
+ku_type: person
+doc_id: ch24-western-southern-europe
+independence_group: book_ch24-western-southern-europe
+evidence:
+- evidence_id: evd-jac-jongert-001
+  field: 基本信息/身份
+  source_id: ch24-western-southern-europe
+  source_span: L257
+  original_quote: 第一个与荷兰工业紧密合作的商业广告艺术家是雅各·琼戈特(Jac Jongert)，他曾是罗兰·霍尔斯特的助手。
+  claim_scope: basic_fact
+  accessed_date: null
+- evidence_id: evd-jac-jongert-002
+  field: 创作过程/转型
+  source_id: ch24-western-southern-europe
+  source_span: L257
+  original_quote: 琼戈特早期的平面设计显现出新艺术派美学的强烈迹象，但1914年，当他参加完科隆的德意志工业同盟展览会后，他开始探索一种更适合广告的风格。
+  claim_scope: basic_fact
+  accessed_date: null
+- evidence_id: evd-jac-jongert-003
+  field: 创作过程/任职
+  source_id: ch24-western-southern-europe
+  source_span: L269
+  original_quote: 到1940年离开范内尔前，琼戈特设计或负责了公司所有的平面设计，包括海报、包装、釉质路标、广告卡片、柜台展示架甚至餐厅和咖啡厅的账单。
+  claim_scope: basic_fact
+  accessed_date: null
+- evidence_id: evd-jac-jongert-004
+  field: 创作过程/方法
+  source_id: ch24-western-southern-europe
+  source_span: L271
+  original_quote: 琼戈特继续使用几年前皮特·贝伦斯（Peter Behrens）在柏林AEG公司开创的方法进行企业形象设计。
+  claim_scope: basic_fact
+  accessed_date: null

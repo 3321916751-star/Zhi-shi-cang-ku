@@ -1,0 +1,25 @@
+# 证据表 · morris-oxford
+# 生成：scripts/build_evidence.py（evidence_id / source_id / source_span / original_quote 不要手改）
+# 手填：field =「<字段组>/<项目>」，claim_scope = 五级之一
+# 空 field 或空 claim_scope 视为未登记，check_evidence.py 报 E。
+schema_version: 1
+kind: evidence-table
+ku_id: works/morris-oxford.md
+ku_type: work
+doc_id: ch23-britain
+independence_group: book_ch23-britain
+evidence:
+- evidence_id: evd-morris-oxford-001
+  field: 基本信息/上市
+  source_id: ch23-britain
+  source_span: L212
+  original_quote: 英国第一个汽车制造厂效仿亨利·福特（Henry Ford），重视汽车体量设计与低价销售，莫里斯努力了三年的汽车“牛津”（Oxford）在1913年开始进入市场。
+  claim_scope: basic_fact
+  accessed_date: null
+- evidence_id: evd-morris-oxford-002
+  field: 评价与研究/局限
+  source_id: ch23-britain
+  source_span: L212
+  original_quote: 这辆汽车因其圆形牛板鼻设计而出名，很快因其安全舒适性而获得声誉，尽管这辆汽车只有两个座位，甚至不能当作家庭出行的工具。
+  claim_scope: basic_fact
+  accessed_date: null

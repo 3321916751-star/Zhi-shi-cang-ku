@@ -1,0 +1,32 @@
+# 证据表 · eladio-rivadulla-silkscreen
+# 生成：scripts/build_evidence.py（evidence_id / source_id / source_span / original_quote 不要手改）
+# 手填：field =「<字段组>/<项目>」，claim_scope = 五级之一
+# 空 field 或空 claim_scope 视为未登记，check_evidence.py 报 E。
+schema_version: 1
+kind: evidence-table
+ku_id: persons/eladio-rivadulla-silkscreen.md
+ku_type: person
+doc_id: ch29-latin-america-caribbean
+independence_group: book_ch29-latin-america-caribbean
+evidence:
+- evidence_id: evd-eladio-rivadulla-silkscreen-001
+  field: 创作过程/技术
+  source_id: ch29-latin-america-caribbean
+  source_span: L154
+  original_quote: Rivadulla）开始用低成本的丝网印刷技术来设计和印刷海报。
+  claim_scope: basic_fact
+  accessed_date: null
+- evidence_id: evd-eladio-rivadulla-silkscreen-002
+  field: 创作过程/委托
+  source_id: ch29-latin-america-caribbean
+  source_span: L154
+  original_quote: 里瓦达拉获得了来自电影分销商的设计委托，并和他们一起协商创意理念、预算和其他事项。
+  claim_scope: basic_fact
+  accessed_date: null
+- evidence_id: evd-eladio-rivadulla-silkscreen-003
+  field: 创作过程/制作
+  source_id: ch29-latin-america-caribbean
+  source_span: L154
+  original_quote: 随着他设计的完成，海报由一位熟练技工制作，随后交付给电影分销商。
+  claim_scope: basic_fact
+  accessed_date: null

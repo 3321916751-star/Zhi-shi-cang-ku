@@ -1,0 +1,46 @@
+# 证据表 · jens-bang-holmegaard
+# 生成：scripts/build_evidence.py（evidence_id / source_id / source_span / original_quote 不要手改）
+# 手填：field =「<字段组>/<项目>」，claim_scope = 五级之一
+# 空 field 或空 claim_scope 视为未登记，check_evidence.py 报 E。
+schema_version: 1
+kind: evidence-table
+ku_id: persons/jens-bang-holmegaard.md
+ku_type: person
+doc_id: ch26-scandinavia
+independence_group: book_ch26-scandinavia
+evidence:
+- evidence_id: evd-jens-bang-holmegaard-001
+  field: 基本信息/身份
+  source_id: ch26-scandinavia
+  source_span: L154
+  original_quote: 与尼尔森简易朴实风格的银制品相对应的是詹森·邦（Jens Bang, 1890—1965）于20世纪20年代为霍姆加德（Holmegaard）玻璃工厂设计的玻璃器皿。
+  claim_scope: basic_fact
+  accessed_date: null
+- evidence_id: evd-jens-bang-holmegaard-002
+  field: 创作过程/任职
+  source_id: ch26-scandinavia
+  source_span: L154
+  original_quote: 邦于1924年加入霍姆加德的设计室并在1928年成为设计总监。
+  claim_scope: basic_fact
+  accessed_date: null
+- evidence_id: evd-jens-bang-holmegaard-003
+  field: 创作过程/风格对比
+  source_id: ch26-scandinavia
+  source_span: L154
+  original_quote: 20世纪20年代，他为霍姆加德工厂设计的干净纯粹风格与精心装饰的玻璃器皿形成鲜明对比，后者由西蒙·戈特和爱德华德·哈尔德于同年代在瑞典为奥列佛设计。
+  claim_scope: basic_fact
+  accessed_date: null
+- evidence_id: evd-jens-bang-holmegaard-004
+  field: 创作过程/作品
+  source_id: ch26-scandinavia
+  source_span: L154
+  original_quote: 邦于1928年设计的霍格拉啤酒杯（Hogla），以其带有厚重透明支撑和基座的绝美雕塑造型，标志着霍姆加德向大批量生产的转变。
+  claim_scope: basic_fact
+  accessed_date: null
+- evidence_id: evd-jens-bang-holmegaard-005
+  field: 创作过程/作品
+  source_id: ch26-scandinavia
+  source_span: L154
+  original_quote: 他1930年设计的Primula玻璃器皿更多用曲线形式和不同形状的杯干来表达，但仍保留了形式的原始感，这成为他在1942年离开霍姆加德前的工作标志。
+  claim_scope: basic_fact
+  accessed_date: null

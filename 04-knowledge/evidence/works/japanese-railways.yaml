@@ -1,0 +1,25 @@
+# 证据表 · japanese-railways
+# 生成：scripts/build_evidence.py（evidence_id / source_id / source_span / original_quote 不要手改）
+# 手填：field =「<字段组>/<项目>」，claim_scope = 五级之一
+# 空 field 或空 claim_scope 视为未登记，check_evidence.py 报 E。
+schema_version: 1
+kind: evidence-table
+ku_id: works/japanese-railways.md
+ku_type: work
+doc_id: ch15-other-industrialization
+independence_group: book_ch15-other-industrialization
+evidence:
+- evidence_id: evd-japanese-railways-001
+  field: 题名/中文名
+  source_id: ch15-other-industrialization
+  source_span: L285
+  original_quote: 第一条铁路线在1872年开通，它往来于东京与横滨之间。
+  claim_scope: basic_fact
+  accessed_date: null
+- evidence_id: evd-japanese-railways-002
+  field: 创作过程/进口
+  source_id: ch15-other-industrialization
+  source_span: L285
+  original_quote: 日本人一直使用英国、德国和美国的铁路车辆，直到1893年，他们在理查德·弗朗西斯·特里维西克（Richard Francis Trevithick, 1845—1913年）的指导下建造了自己的火车机车。
+  claim_scope: basic_fact
+  accessed_date: null

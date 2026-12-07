@@ -1,0 +1,33 @@
+# 证据表 · chapter35-excerpts
+# 生成：scripts/build_evidence.py（evidence_id / source_id / source_span / original_quote 不要手改）
+# 手填：field =「<字段组>/<项目>」，claim_scope = 五级之一
+# 空 field 或空 claim_scope 视为未登记，check_evidence.py 报 E。
+schema_version: 1
+kind: evidence-table
+ku_id: publications/chapter35-excerpts.md
+ku_type: publication
+doc_id: ch35-asia-china-siam
+independence_group: book_ch35-asia-china-siam
+evidence:
+- evidence_id: evd-chapter35-excerpts-001
+  field: 创作过程/杰克逊
+  source_id: ch35-asia-china-siam
+  source_span: L652
+  original_quote: 'Jackson, Anna, Art Deco in East Asia, in Charlotte Benton, Tim Benton, and Ghislaine Wood, eds. Art Deco 1910—1939. Boston, New York, and London: Bulfinch Press, 2003.'
+  claim_scope: basic_fact
+  accessed_date: null
+- evidence_id: evd-chapter35-excerpts-002
+  field: 创作过程/东方灵感
+  source_id: ch35-asia-china-siam
+  source_span: L654
+  original_quote: '—Inspiration from the East, in Charlotte Benton, Tim Benton, and Ghislaine Wood, eds. Art Deco 1910—1939. Boston, New York, and London: Bulfinch Press, 2003.'
+  claim_scope: basic_fact
+  accessed_date: null
+- evidence_id: evd-chapter35-excerpts-003
+  field: 创作过程/泰式
+  source_id: ch35-asia-china-siam
+  source_span: L656
+  original_quote: 'Michaelsen, Helen, State Building and Thai Painting and Sculpture in the 1930s and 1940s, in John Clark, ed. Modernity in Asian Art. Broadway, NSW: Wild Peony, 1993 (University of Sydney
+    East Asian Series No. 7).'
+  claim_scope: basic_fact
+  accessed_date: null

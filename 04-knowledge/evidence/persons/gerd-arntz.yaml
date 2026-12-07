@@ -1,0 +1,32 @@
+# 证据表 · gerd-arntz
+# 生成：scripts/build_evidence.py（evidence_id / source_id / source_span / original_quote 不要手改）
+# 手填：field =「<字段组>/<项目>」，claim_scope = 五级之一
+# 空 field 或空 claim_scope 视为未登记，check_evidence.py 报 E。
+schema_version: 1
+kind: evidence-table
+ku_id: persons/gerd-arntz.md
+ku_type: person
+doc_id: ch25-central-eastern-europe
+independence_group: book_ch25-central-eastern-europe
+evidence:
+- evidence_id: evd-gerd-arntz-001
+  field: 基本信息/身份
+  source_id: ch25-central-eastern-europe
+  source_span: L510
+  original_quote: 最终，1929年，纽拉特聘请德国艺术家吉尔德·安茨（Gerd Arntz, 1902—1988），将绘画的风格数字化。
+  claim_scope: basic_fact
+  accessed_date: null
+- evidence_id: evd-gerd-arntz-002
+  field: 创作过程/贡献
+  source_id: ch25-central-eastern-europe
+  source_span: L510
+  original_quote: 自此，绘画逐渐变得更加抽象，但是不同的种族、宗教 或职业有所区分。
+  claim_scope: basic_fact
+  accessed_date: null
+- evidence_id: evd-gerd-arntz-003
+  field: 创作过程/图表
+  source_id: ch25-central-eastern-europe
+  source_span: L510
+  original_quote: 安茨还设计了代表工业和农产品的图表。
+  claim_scope: basic_fact
+  accessed_date: null

@@ -1,0 +1,67 @@
+# 证据表 · greek-vase-painting
+# 生成：scripts/build_evidence.py（evidence_id / source_id / source_span / original_quote 不要手改）
+# 手填：field =「<字段组>/<项目>」，claim_scope = 五级之一
+# 空 field 或空 claim_scope 视为未登记，check_evidence.py 报 E。
+schema_version: 1
+kind: evidence-table
+ku_id: procedures/greek-vase-painting.md
+ku_type: procedure
+doc_id: ch03-classical-byzantine
+independence_group: book_ch03-classical-byzantine
+evidence:
+- evidence_id: evd-greek-vase-painting-001
+  field: 参与角色/陶艺家与画家
+  source_id: ch03-classical-byzantine
+  source_span: L26
+  original_quote: 陶艺家及画家通常会在容器上署名，有时他们是同一个人，例如埃克塞基亚斯（Exekias）既是陶艺家也是画家，而其他人如欧弗洛尼奥斯（Euphronios）或用首字母缩写A.D.的只是画家。
+  claim_scope: basic_fact
+  accessed_date: null
+- evidence_id: evd-greek-vase-painting-002
+  field: 步骤/绘制
+  source_id: ch03-classical-byzantine
+  source_span: L41
+  original_quote: 他不仅仅是在烧制完成的黏土陶坯上绘制图案，还需要跟化妆土（泥土和水的混合物）打交道。
+  claim_scope: basic_fact
+  accessed_date: null
+- evidence_id: evd-greek-vase-painting-003
+  field: 步骤/显色
+  source_id: ch03-classical-byzantine
+  source_span: L41
+  original_quote: 陶器烧制之前几乎看不清化妆土上绘制的图案，烧制后才会出现所需的颜色。
+  claim_scope: basic_fact
+  accessed_date: null
+- evidence_id: evd-greek-vase-painting-004
+  field: 规则与例外/黑绘与红绘
+  source_id: ch03-classical-byzantine
+  source_span: L41
+  original_quote: 早期画家在红色陶器上绘制黑色图形，但之后则变成了在黑色陶器上绘制红色图形。
+  claim_scope: basic_fact
+  accessed_date: null
+- evidence_id: evd-greek-vase-painting-005
+  field: 规则与例外/题材范围
+  source_id: ch03-classical-byzantine
+  source_span: L41
+  original_quote: 陶器画家描绘了希腊神话中的场景，例如阿亚克斯（Ajax）或赫拉克勒斯（Hercules）的功绩，或者日常生活中的图像，内容包括妇女们聚集在公共水井旁，或者匠人在工厂铸造不朽的铜像。
+  claim_scope: basic_fact
+  accessed_date: null
+- evidence_id: evd-greek-vase-painting-006
+  field: 基本信息/性质
+  source_id: ch03-classical-byzantine
+  source_span: L41
+  original_quote: 如同早期制作告示板的画家或雕刻师一样，陶艺画家作为商业性手工艺人，擅长为公共消费创作图像。
+  claim_scope: source_claim
+  accessed_date: null
+- evidence_id: evd-greek-vase-painting-007
+  field: 历史变化/功能替代
+  source_id: ch03-classical-byzantine
+  source_span: L41
+  original_quote: 陶瓷器皿肩负着记录公众生活的功能，而直到希腊时代晚期读写能力得以广泛发展，书籍才取代它记录、保存及传播某一文化中的重要载体。
+  claim_scope: source_claim
+  accessed_date: null
+- evidence_id: evd-greek-vase-painting-008
+  field: 历史变化/题材消退
+  source_id: ch03-classical-byzantine
+  source_span: L41
+  original_quote: 随着公众文化修养的提高，希腊陶器上的神话故 事逐渐减少，并在希腊晚期完全消失。
+  claim_scope: source_claim
+  accessed_date: null

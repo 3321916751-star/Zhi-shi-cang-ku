@@ -1,0 +1,25 @@
+# 证据表 · art-of-decoration-dresser
+# 生成：scripts/build_evidence.py（evidence_id / source_id / source_span / original_quote 不要手改）
+# 手填：field =「<字段组>/<项目>」，claim_scope = 五级之一
+# 空 field 或空 claim_scope 视为未登记，check_evidence.py 报 E。
+schema_version: 1
+kind: evidence-table
+ku_id: publications/art-of-decoration-dresser.md
+ku_type: publication
+doc_id: ch09-exhibitions-britain
+independence_group: book_ch09-exhibitions-britain
+evidence:
+- evidence_id: evd-art-of-decoration-dresser-001
+  field: 创作过程/观点
+  source_id: ch09-exhibitions-britain
+  source_span: L129
+  original_quote: 在1862年他出版的第一本装饰理论书籍《装饰艺术》（The Art of Decoration）中，他这样写道：“少数几种兴盛的装饰风格，如果确实存在的话，也缺乏某些美学特点。
+  claim_scope: source_claim
+  accessed_date: null
+- evidence_id: evd-art-of-decoration-dresser-002
+  field: 评价与研究/影响
+  source_id: ch09-exhibitions-britain
+  source_span: L139
+  original_quote: 产品的外形也是根据他在《装饰艺术》中所提及的顺应性理论设计而成。
+  claim_scope: source_claim
+  accessed_date: null

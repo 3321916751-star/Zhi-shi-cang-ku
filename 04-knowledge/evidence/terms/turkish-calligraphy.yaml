@@ -1,0 +1,53 @@
+# 证据表 · turkish-calligraphy
+# 生成：scripts/build_evidence.py（evidence_id / source_id / source_span / original_quote 不要手改）
+# 手填：field =「<字段组>/<项目>」，claim_scope = 五级之一
+# 空 field 或空 claim_scope 视为未登记，check_evidence.py 报 E。
+schema_version: 1
+kind: evidence-table
+ku_id: terms/turkish-calligraphy.md
+ku_type: term
+doc_id: ch15-other-industrialization
+independence_group: book_ch15-other-industrialization
+evidence:
+- evidence_id: evd-turkish-calligraphy-001
+  field: 题名/中文名
+  source_id: ch15-other-industrialization
+  source_span: L534
+  original_quote: 19世纪，印刷业扩张，这大大减少了对于誊写手稿的书法家的需求。
+  claim_scope: basic_fact
+  accessed_date: null
+- evidence_id: evd-turkish-calligraphy-002
+  field: 基本信息/载体
+  source_id: ch15-other-industrialization
+  source_span: L534
+  original_quote: 当然，他们还会在称为levhas的纸张上书写悬挂在清真寺、家里和商业场所的铭文。
+  claim_scope: basic_fact
+  accessed_date: null
+- evidence_id: evd-turkish-calligraphy-003
+  field: 创作过程/公共建筑
+  source_id: ch15-other-industrialization
+  source_span: L534
+  original_quote: 刻在石板上的铭文则可以用来装饰许多公共建筑的外部环境，包括学校、僧舍、图书馆、公共浴室、喷泉以及墓碑。
+  claim_scope: basic_fact
+  accessed_date: null
+- evidence_id: evd-turkish-calligraphy-004
+  field: 基本信息/大师
+  source_id: ch15-other-industrialization
+  source_span: L534
+  original_quote: 尽管书法传统深厚，但新的风格还是形成了，那种富于表情的文字形态一直是奥斯曼视觉图景的重要组成部分。
+  claim_scope: basic_fact
+  accessed_date: null
+- evidence_id: evd-turkish-calligraphy-005
+  field: 创作过程/画报
+  source_id: ch15-other-industrialization
+  source_span: L532
+  original_quote: 在所有批量刊发的出版物中，廉价的妇女画报非常流行，例如《女子公报》（Hanimlara Mahsus Gazette）。
+  claim_scope: basic_fact
+  accessed_date: null
+- evidence_id: evd-turkish-calligraphy-006
+  field: 创作过程/广告
+  source_id: ch15-other-industrialization
+  source_span: L532
+  original_quote: 土耳其制药公司和化妆品公司的广告会满纸都是华美的书法，而手套、扇子、服装生产商则会使用插图。
+  claim_scope: basic_fact
+  accessed_date: null

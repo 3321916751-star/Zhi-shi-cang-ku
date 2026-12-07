@@ -1,0 +1,53 @@
+# 证据表 · crystal-palace-colonial-display
+# 生成：scripts/build_evidence.py（evidence_id / source_id / source_span / original_quote 不要手改）
+# 手填：field =「<字段组>/<项目>」，claim_scope = 五级之一
+# 空 field 或空 claim_scope 视为未登记，check_evidence.py 报 E。
+schema_version: 1
+kind: evidence-table
+ku_id: events/crystal-palace-colonial-display.md
+ku_type: event
+doc_id: ch16-asia-africa-preindustrial
+independence_group: book_ch16-asia-africa-preindustrial
+evidence:
+- evidence_id: evd-crystal-palace-colonial-display-001
+  field: 题名/中文名
+  source_id: ch16-asia-africa-preindustrial
+  source_span: L20
+  original_quote: 在 1851 年英国伦敦水晶宫博览会上，亨 利·科尔（Henry Cole）计划把英属殖民地展示成英国自然资源的巨型贮藏库。
+  claim_scope: basic_fact
+  accessed_date: null
+- evidence_id: evd-crystal-palace-colonial-display-002
+  field: 创作过程/资源
+  source_id: ch16-asia-africa-preindustrial
+  source_span: L20
+  original_quote: 博览会的样本里包含了英国在亚洲、非洲、美洲和澳洲占有的资源。
+  claim_scope: basic_fact
+  accessed_date: null
+- evidence_id: evd-crystal-palace-colonial-display-003
+  field: 创作过程/经贸
+  source_id: ch16-asia-africa-preindustrial
+  source_span: L20
+  original_quote: 他们之间的贸易往来不是自由贸易，而是基于国家之间的殖民从属关系。
+  claim_scope: basic_fact
+  accessed_date: null
+- evidence_id: evd-crystal-palace-colonial-display-004
+  field: 创作过程/印度会场
+  source_id: ch16-asia-africa-preindustrial
+  source_span: L24
+  original_quote: 皇宫展区的中心是印度会场，在那里陈列着大量珍奇的印度产品，打算以此使得印度商品风靡英国消费市场。
+  claim_scope: basic_fact
+  accessed_date: null
+- evidence_id: evd-crystal-palace-colonial-display-005
+  field: 创作过程/印度会场
+  source_id: ch16-asia-africa-preindustrial
+  source_span: L24
+  original_quote: 约翰·福布斯·罗耶尔（John Forbes Royale, 1799—1858年）是一名东印度公司雇佣的植物学家，他负责协调各种国际展览中的印度展区，并负责整个展览的组织工作。
+  claim_scope: source_claim
+  accessed_date: null
+- evidence_id: evd-crystal-palace-colonial-display-006
+  field: 创作过程/印度会场
+  source_id: ch16-asia-africa-preindustrial
+  source_span: L24
+  original_quote: 但是，这些奢侈品和手工艺品的展示没有发挥预想的作用，反而是包括煤、宝石、香料和油在内的大量原材料的展示暗示了英国对印度的真正兴趣。
+  claim_scope: source_claim
+  accessed_date: null

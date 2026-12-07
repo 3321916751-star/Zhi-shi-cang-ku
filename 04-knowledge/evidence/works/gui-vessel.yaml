@@ -1,0 +1,53 @@
+# 证据表 · gui-vessel
+# 生成：scripts/build_evidence.py（evidence_id / source_id / source_span / original_quote 不要手改）
+# 手填：field =「<字段组>/<项目>」，claim_scope = 五级之一
+# 空 field 或空 claim_scope 视为未登记，check_evidence.py 报 E。
+schema_version: 1
+kind: evidence-table
+ku_id: works/gui-vessel.md
+ku_type: work
+doc_id: ch02-early-civilizations
+independence_group: book_ch02-early-civilizations
+evidence:
+- evidence_id: evd-gui-vessel-001
+  field: 基本信息/类别
+  source_id: ch02-early-civilizations
+  source_span: L242
+  original_quote: 周朝延续了青铜器制造，而且与前代统治者一样，周朝也将青铜应用于武器和礼器。
+  claim_scope: source_claim
+  accessed_date: null
+- evidence_id: evd-gui-vessel-002
+  field: 评价与研究/工艺变化
+  source_id: ch02-early-civilizations
+  source_span: L242
+  original_quote: 最初，青铜制造在器型种类、装饰和铸造质量方面都有所下降，但是到周朝末期，青铜器制造又达到一个新的高度。
+  claim_scope: source_claim
+  accessed_date: null
+- evidence_id: evd-gui-vessel-003
+  field: 基本信息/构造
+  source_id: ch02-early-civilizations
+  source_span: L242
+  original_quote: 新器型中最著名的是“簋”，即一种由碗和圆盘组成的盛食器，每个都带有三足，当两个“簋”相叠时能够形成一个球体。
+  claim_scope: source_claim
+  accessed_date: null
+- evidence_id: evd-gui-vessel-004
+  field: 创作过程/器足
+  source_id: ch02-early-civilizations
+  source_span: L244
+  original_quote: 这些器皿采用了不同的外形。其中一些器足是抽象的，而另外一些器皿的足是由小的动物形铸件组成，既是一种装饰又兼具功能性。
+  claim_scope: basic_fact
+  accessed_date: null
+- evidence_id: evd-gui-vessel-005
+  field: 创作过程/纹饰
+  source_id: ch02-early-civilizations
+  source_span: L244
+  original_quote: 纹饰，即龙纹、动物纹和精致的窃曲纹，比之前更为复杂精巧。
+  claim_scope: basic_fact
+  accessed_date: null
+- evidence_id: evd-gui-vessel-006
+  field: 评价与研究/功能转变
+  source_id: ch02-early-civilizations
+  source_span: L244
+  original_quote: 工艺水平新高度的出现很大程度上是由于青铜器的功能从礼器转变为财富和地位的象征。
+  claim_scope: interpretive_claim
+  accessed_date: null

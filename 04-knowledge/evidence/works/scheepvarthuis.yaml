@@ -1,0 +1,25 @@
+# 证据表 · scheepvarthuis
+# 生成：scripts/build_evidence.py（evidence_id / source_id / source_span / original_quote 不要手改）
+# 手填：field =「<字段组>/<项目>」，claim_scope = 五级之一
+# 空 field 或空 claim_scope 视为未登记，check_evidence.py 报 E。
+schema_version: 1
+kind: evidence-table
+ku_id: works/scheepvarthuis.md
+ku_type: work
+doc_id: ch24-western-southern-europe
+independence_group: book_ch24-western-southern-europe
+evidence:
+- evidence_id: evd-scheepvarthuis-001
+  field: 基本信息/性质
+  source_id: ch24-western-southern-europe
+  source_span: L42
+  original_quote: 这两种原则在阿姆斯特丹学派的建筑与室内设计的首个案例——船屋（Scheepvarthuis）中可见一斑。
+  claim_scope: basic_fact
+  accessed_date: null
+- evidence_id: evd-scheepvarthuis-002
+  field: 评价与研究/定位
+  source_id: ch24-western-southern-europe
+  source_span: L44
+  original_quote: 这栋建筑不论室内还是室外，装饰风格都极为丰富，支持了建筑和工艺可以相结合创造伟大艺术的理论，后来这也成为包豪斯设计宣言的基础。
+  claim_scope: basic_fact
+  accessed_date: null

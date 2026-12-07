@@ -1,0 +1,46 @@
+# 证据表 · geddes-standard-gas-stove
+# 生成：scripts/build_evidence.py（evidence_id / source_id / source_span / original_quote 不要手改）
+# 手填：field =「<字段组>/<项目>」，claim_scope = 五级之一
+# 空 field 或空 claim_scope 视为未登记，check_evidence.py 报 E。
+schema_version: 1
+kind: evidence-table
+ku_id: works/geddes-standard-gas-stove.md
+ku_type: work
+doc_id: ch28-united-states
+independence_group: book_ch28-united-states
+evidence:
+- evidence_id: evd-geddes-standard-gas-stove-001
+  field: 基本信息/委托方
+  source_id: ch28-united-states
+  source_span: L293
+  original_quote: 也许他早期最成功的项目，并得以投入生产的是1933年为标准燃气设备公司设计的金属电炉。
+  claim_scope: basic_fact
+  accessed_date: null
+- evidence_id: evd-geddes-standard-gas-stove-002
+  field: 创作过程/调研
+  source_id: ch28-united-states
+  source_span: L293
+  original_quote: 贝尔·盖迪斯通过问卷调查，揭示了电炉清洁是女性消费者最关心的问题。
+  claim_scope: basic_fact
+  accessed_date: null
+- evidence_id: evd-geddes-standard-gas-stove-003
+  field: 创作过程/设计
+  source_id: ch28-united-states
+  source_span: L293
+  original_quote: 根据调查结果，他设计了一片延伸到地面的金属挡板，还为炉面设计了盖子。
+  claim_scope: basic_fact
+  accessed_date: null
+- evidence_id: evd-geddes-standard-gas-stove-004
+  field: 创作过程/色彩
+  source_id: ch28-united-states
+  source_span: L293
+  original_quote: 出于心理学考虑，贝尔·盖迪斯还提出釉面使用白色，因为它与清洁相关，这种设计与传统的黑色铸铁电炉形成鲜明对比。
+  claim_scope: basic_fact
+  accessed_date: null
+- evidence_id: evd-geddes-standard-gas-stove-005
+  field: 创作过程/影响
+  source_id: ch28-united-states
+  source_span: L293
+  original_quote: 也许由于贝尔·盖迪斯的设计，其他一些制造商，如通用电气和西屋也开始偏爱白色作为厨房家电的颜色，多年来白色成为这类产品的主要色彩。
+  claim_scope: basic_fact
+  accessed_date: null

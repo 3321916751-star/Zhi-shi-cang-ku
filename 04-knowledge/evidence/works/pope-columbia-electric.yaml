@@ -1,0 +1,39 @@
+# 证据表 · pope-columbia-electric
+# 生成：scripts/build_evidence.py（evidence_id / source_id / source_span / original_quote 不要手改）
+# 手填：field =「<字段组>/<项目>」，claim_scope = 五级之一
+# 空 field 或空 claim_scope 视为未登记，check_evidence.py 报 E。
+schema_version: 1
+kind: evidence-table
+ku_id: works/pope-columbia-electric.md
+ku_type: work
+doc_id: ch17-modern-design
+independence_group: book_ch17-modern-design
+evidence:
+- evidence_id: evd-pope-columbia-electric-001
+  field: 题名/中文名
+  source_id: ch17-modern-design
+  source_span: L102
+  original_quote: 这项技术的主要投资者是教皇制造公司（Pope Manufacturing Company），它之前是国内领先的自行车制造公司。
+  claim_scope: basic_fact
+  accessed_date: null
+- evidence_id: evd-pope-columbia-electric-002
+  field: 基本信息/销售
+  source_id: ch17-modern-design
+  source_span: L102
+  original_quote: 该公司于1897年开始销售“哥伦比亚牌”（Columbia）电动汽车。
+  claim_scope: basic_fact
+  accessed_date: null
+- evidence_id: evd-pope-columbia-electric-003
+  field: 创作过程/用途
+  source_id: ch17-modern-design
+  source_span: L102
+  original_quote: 它们作为出租车特别受欢迎，1899年仅纽约就有100多辆。
+  claim_scope: basic_fact
+  accessed_date: null
+- evidence_id: evd-pope-columbia-electric-004
+  field: 创作过程/衰退
+  source_id: ch17-modern-design
+  source_span: L102
+  original_quote: 他们合并了皇家公司的汽车部和电动车辆公司，但是1901年以后因为财政问题只制作了一些电动车，同时在其他城市中原本盈利的电动出租车项目上也失败了。
+  claim_scope: basic_fact
+  accessed_date: null

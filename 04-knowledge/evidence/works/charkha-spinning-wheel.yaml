@@ -1,0 +1,25 @@
+# 证据表 · charkha-spinning-wheel
+# 生成：scripts/build_evidence.py（evidence_id / source_id / source_span / original_quote 不要手改）
+# 手填：field =「<字段组>/<项目>」，claim_scope = 五级之一
+# 空 field 或空 claim_scope 视为未登记，check_evidence.py 报 E。
+schema_version: 1
+kind: evidence-table
+ku_id: works/charkha-spinning-wheel.md
+ku_type: work
+doc_id: ch34-asia-india-burma
+independence_group: book_ch34-asia-india-burma
+evidence:
+- evidence_id: evd-charkha-spinning-wheel-001
+  field: 创作过程/介绍
+  source_id: ch34-asia-india-burma
+  source_span: L111
+  original_quote: 为了制作这种布料，甘地向公众介绍了一种后来成为民族象征的，名为“纱车”（charkha）的木质手摇纺车（图34.03）。
+  claim_scope: basic_fact
+  accessed_date: null
+- evidence_id: evd-charkha-spinning-wheel-002
+  field: 创作过程/演示
+  source_id: ch34-asia-india-burma
+  source_span: L111
+  original_quote: 每天，他在纺车边工作半个小时，以此向他的追随者们证明可以用一种非暴力的方式抵抗英国的生产制造，不过，纺织并非甘地的一项行为艺术，他将之视为逐步灌输抗争理念的方法，并可为穷人提供经济资助。
+  claim_scope: basic_fact
+  accessed_date: null

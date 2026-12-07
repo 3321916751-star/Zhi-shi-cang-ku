@@ -1,0 +1,32 @@
+# 证据表 · state-school-of-graphic-art
+# 生成：scripts/build_evidence.py（evidence_id / source_id / source_span / original_quote 不要手改）
+# 手填：field =「<字段组>/<项目>」，claim_scope = 五级之一
+# 空 field 或空 claim_scope 视为未登记，check_evidence.py 报 E。
+schema_version: 1
+kind: evidence-table
+ku_id: institutions/state-school-of-graphic-art.md
+ku_type: institution
+doc_id: ch25-central-eastern-europe
+independence_group: book_ch25-central-eastern-europe
+evidence:
+- evidence_id: evd-state-school-of-graphic-art-001
+  field: 基本信息/性质
+  source_id: ch25-central-eastern-europe
+  source_span: L237
+  original_quote: 1932年，苏特纳尔成为国家平面设计艺术学院（State School of Graphic Art）的院长，他在该校为现代平面设计师开设课程。
+  claim_scope: basic_fact
+  accessed_date: null
+- evidence_id: evd-state-school-of-graphic-art-002
+  field: 创作过程/改革
+  source_id: ch25-central-eastern-europe
+  source_span: L237
+  original_quote: 在他引进的课程改革中，包括摄影、现代艺术和喷枪、胶印、轮转凹版印刷等印刷术。
+  claim_scope: basic_fact
+  accessed_date: null
+- evidence_id: evd-state-school-of-graphic-art-003
+  field: 创作过程/装订
+  source_id: ch25-central-eastern-europe
+  source_span: L237
+  original_quote: 他还添设了摄影和报纸设计的课程，同时将装订课程的重心从使用昂贵的皮革订装转移到可大量生产的布料订装。
+  claim_scope: basic_fact
+  accessed_date: null

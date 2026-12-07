@@ -1,0 +1,46 @@
+# 证据表 · morocco-quality-offices
+# 生成：scripts/build_evidence.py（evidence_id / source_id / source_span / original_quote 不要手改）
+# 手填：field =「<字段组>/<项目>」，claim_scope = 五级之一
+# 空 field 或空 claim_scope 视为未登记，check_evidence.py 报 E。
+schema_version: 1
+kind: evidence-table
+ku_id: institutions/morocco-quality-offices.md
+ku_type: institution
+doc_id: ch33-africa
+independence_group: book_ch33-africa
+evidence:
+- evidence_id: evd-morocco-quality-offices-001
+  field: 创作过程/办事处
+  source_id: ch33-africa
+  source_span: L175
+  original_quote: 为了开发针对国外市场的产品，法国政府在拉巴特（Rabat）和菲斯（Fez）设立了办事处，以提升种类丰富的本地手工制品的质量。
+  claim_scope: basic_fact
+  accessed_date: null
+- evidence_id: evd-morocco-quality-offices-002
+  field: 创作过程/博物馆
+  source_id: ch33-africa
+  source_span: L175
+  original_quote: 在普洛斯珀·里卡德（Prosper Ricard）的指导下，在几个城市建立了博物馆，展示传统物品的复制品。
+  claim_scope: basic_fact
+  accessed_date: null
+- evidence_id: evd-morocco-quality-offices-003
+  field: 创作过程/工作坊
+  source_id: ch33-africa
+  source_span: L175
+  original_quote: 政府巡视员委托最优秀的手工艺人来工作，并成立了为专家级手工艺人提供薪水和材料的国家工作坊。
+  claim_scope: basic_fact
+  accessed_date: null
+- evidence_id: evd-morocco-quality-offices-004
+  field: 创作过程/范本
+  source_id: ch33-africa
+  source_span: L175
+  original_quote: 巡视员还搜集可以作为未来生产范本（模本）的最精良的旧地毯。
+  claim_scope: basic_fact
+  accessed_date: null
+- evidence_id: evd-morocco-quality-offices-005
+  field: 创作过程/效果
+  source_id: ch33-africa
+  source_span: L175
+  original_quote: 这一策略的效果显著，使得地毯在巴黎的几个展览中深受喜爱。
+  claim_scope: basic_fact
+  accessed_date: null

@@ -1,0 +1,32 @@
+# 证据表 · dibujos-indigenas-chile
+# 生成：scripts/build_evidence.py（evidence_id / source_id / source_span / original_quote 不要手改）
+# 手填：field =「<字段组>/<项目>」，claim_scope = 五级之一
+# 空 field 或空 claim_scope 视为未登记，check_evidence.py 报 E。
+schema_version: 1
+kind: evidence-table
+ku_id: publications/dibujos-indigenas-chile.md
+ku_type: publication
+doc_id: ch30-latin-america-south
+independence_group: book_ch30-latin-america-south
+evidence:
+- evidence_id: evd-dibujos-indigenas-chile-001
+  field: 创作过程/图案
+  source_id: ch30-latin-america-south
+  source_span: L75
+  original_quote: 1931年，应用艺术学院所在的智利大学建筑师兼教授亚伯·古铁雷斯（Abel Gutiérrez，生卒不详）出版了一本名为《智利土著绘画》（Dibujos Indigenas de Chile）的著作，其中包含一系列从土著陶器中提取的，可用作工业产品或建筑装饰的图案。
+  claim_scope: basic_fact
+  accessed_date: null
+- evidence_id: evd-dibujos-indigenas-chile-002
+  field: 创作过程/案例
+  source_id: ch30-latin-america-south
+  source_span: L75
+  original_quote: 除了图案绘画本身，这本书还包括古铁雷斯教授的学生们受图案启发所设计的地毯、彩色玻璃和建筑细节等项目的案例。
+  claim_scope: basic_fact
+  accessed_date: null
+- evidence_id: evd-dibujos-indigenas-chile-003
+  field: 创作过程/字母
+  source_id: ch30-latin-america-south
+  source_span: L75
+  original_quote: 书的封底上则印着一个受同样灵感启发的字母表（图30.01）。
+  claim_scope: basic_fact
+  accessed_date: null

@@ -1,0 +1,46 @@
+# 证据表 · zig-zag-launch
+# 生成：scripts/build_evidence.py（evidence_id / source_id / source_span / original_quote 不要手改）
+# 手填：field =「<字段组>/<项目>」，claim_scope = 五级之一
+# 空 field 或空 claim_scope 视为未登记，check_evidence.py 报 E。
+schema_version: 1
+kind: evidence-table
+ku_id: publications/zig-zag-launch.md
+ku_type: publication
+doc_id: ch30-latin-america-south
+independence_group: book_ch30-latin-america-south
+evidence:
+- evidence_id: evd-zig-zag-launch-001
+  field: 创作过程/设备
+  source_id: ch30-latin-america-south
+  source_span: L124
+  original_quote: 在推出《蜿蜒》（Zig-Zag）杂志之前，爱德华兹·马克-克鲁尔前往美国购买了最先进的印刷设备，并带回了熟谙操作的美国经理威廉·菲利普斯（William Phillips）。
+  claim_scope: basic_fact
+  accessed_date: null
+- evidence_id: evd-zig-zag-launch-002
+  field: 创作过程/刊物
+  source_id: ch30-latin-america-south
+  source_span: L124
+  original_quote: 这本刊物是全彩的，而且售价很低。
+  claim_scope: basic_fact
+  accessed_date: null
+- evidence_id: evd-zig-zag-launch-003
+  field: 创作过程/封面
+  source_id: ch30-latin-america-south
+  source_span: L124
+  original_quote: 《蜿蜒》的创刊号封面用一个婴儿代表新刊诞生，描绘了婴儿破壳而出的场景。
+  claim_scope: basic_fact
+  accessed_date: null
+- evidence_id: evd-zig-zag-launch-004
+  field: 创作过程/形象
+  source_id: ch30-latin-america-south
+  source_span: L124
+  original_quote: 画面上那位手捧蛋壳，头戴翼盔的人 可能正是希腊神祇赫尔墨斯（Hermes）。
+  claim_scope: basic_fact
+  accessed_date: null
+- evidence_id: evd-zig-zag-launch-005
+  field: 创作过程/设计
+  source_id: ch30-latin-america-south
+  source_span: L124
+  original_quote: 该封面的设计者是法国艺术家保罗·杜弗雷斯（Paul Dufresne，生卒不详），爱德华兹·马克-克鲁尔从巴黎聘了他，并请他担任了杂志的艺术总监（彩图55）。
+  claim_scope: basic_fact
+  accessed_date: null

@@ -1,0 +1,25 @@
+# 证据表 · revista-de-avance
+# 生成：scripts/build_evidence.py（evidence_id / source_id / source_span / original_quote 不要手改）
+# 手填：field =「<字段组>/<项目>」，claim_scope = 五级之一
+# 空 field 或空 claim_scope 视为未登记，check_evidence.py 报 E。
+schema_version: 1
+kind: evidence-table
+ku_id: publications/revista-de-avance.md
+ku_type: publication
+doc_id: ch29-latin-america-caribbean
+independence_group: book_ch29-latin-america-caribbean
+evidence:
+- evidence_id: evd-revista-de-avance-001
+  field: 创作过程/刊物
+  source_id: ch29-latin-america-caribbean
+  source_span: L115
+  original_quote: 1927年，零售集团的成员创办了一本名为《前进杂志》（Revista De Avance）的先锋刊物，直至1930年停刊。
+  claim_scope: basic_fact
+  accessed_date: null
+- evidence_id: evd-revista-de-avance-002
+  field: 创作过程/宣言
+  source_id: ch29-latin-america-caribbean
+  source_span: L115
+  original_quote: 同年他们还在《海报》上发表了一份宣言，表达了成员们对于格拉多·马查多独裁政权的强烈反对，并呼吁艺术、科学和教育领域的改革。
+  claim_scope: basic_fact
+  accessed_date: null

@@ -1,0 +1,32 @@
+# 证据表 · cardenas-exiles-meyer
+# 生成：scripts/build_evidence.py（evidence_id / source_id / source_span / original_quote 不要手改）
+# 手填：field =「<字段组>/<项目>」，claim_scope = 五级之一
+# 空 field 或空 claim_scope 视为未登记，check_evidence.py 报 E。
+schema_version: 1
+kind: evidence-table
+ku_id: persons/cardenas-exiles-meyer.md
+ku_type: person
+doc_id: ch29-latin-america-caribbean
+independence_group: book_ch29-latin-america-caribbean
+evidence:
+- evidence_id: evd-cardenas-exiles-meyer-001
+  field: 创作过程/难民
+  source_id: ch29-latin-america-caribbean
+  source_span: L198
+  original_quote: 卡德纳斯也向西班牙内战中成千上万的共和党难民敞开墨西哥国门，其中就有不少声名卓著的艺术家、设计师和知识分子。
+  claim_scope: basic_fact
+  accessed_date: null
+- evidence_id: evd-cardenas-exiles-meyer-002
+  field: 创作过程/麦耶
+  source_id: ch29-latin-america-caribbean
+  source_span: L198
+  original_quote: 他还邀请曾于1938年第一次访问墨西哥的包豪斯前任校长汉斯·麦耶（Hannes Meyer）为墨西哥城的国立理工学院设立一个城市规划研究所。
+  claim_scope: basic_fact
+  accessed_date: null
+- evidence_id: evd-cardenas-exiles-meyer-003
+  field: 创作过程/规范
+  source_id: ch29-latin-america-caribbean
+  source_span: L198
+  original_quote: 1944年至1945年间，麦耶成为医 院规划委员会的主管，并为墨西哥全国所有医院确定了建筑规范。
+  claim_scope: basic_fact
+  accessed_date: null

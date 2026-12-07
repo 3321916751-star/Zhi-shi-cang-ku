@@ -1,0 +1,25 @@
+# 证据表 · city-of-portland
+# 生成：scripts/build_evidence.py（evidence_id / source_id / source_span / original_quote 不要手改）
+# 手填：field =「<字段组>/<项目>」，claim_scope = 五级之一
+# 空 field 或空 claim_scope 视为未登记，check_evidence.py 报 E。
+schema_version: 1
+kind: evidence-table
+ku_id: works/city-of-portland.md
+ku_type: work
+doc_id: ch28-united-states
+independence_group: book_ch28-united-states
+evidence:
+- evidence_id: evd-city-of-portland-001
+  field: 创作过程/投用
+  source_id: ch28-united-states
+  source_span: L588
+  original_quote: 委托设计M-10000之后，联合太平洋铁路又为一辆更长的火车订购了其他的流线型设计，1935年这款“波特兰市”列车投入使用。
+  claim_scope: basic_fact
+  accessed_date: null
+- evidence_id: evd-city-of-portland-002
+  field: 创作过程/首创
+  source_id: ch28-united-states
+  source_span: L588
+  original_quote: 这辆新火车叫作M-10001，保留了上一代的大部分外观特征，它是第一辆包含一节全餐车和三节分为包厢和卧室的卧铺车厢的流线型火车，还带有餐车和邮局包裹车厢。
+  claim_scope: basic_fact
+  accessed_date: null

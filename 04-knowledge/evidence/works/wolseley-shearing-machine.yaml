@@ -1,0 +1,39 @@
+# 证据表 · wolseley-shearing-machine
+# 生成：scripts/build_evidence.py（evidence_id / source_id / source_span / original_quote 不要手改）
+# 手填：field =「<字段组>/<项目>」，claim_scope = 五级之一
+# 空 field 或空 claim_scope 视为未登记，check_evidence.py 报 E。
+schema_version: 1
+kind: evidence-table
+ku_id: works/wolseley-shearing-machine.md
+ku_type: work
+doc_id: ch14-canada-australia-nz
+independence_group: book_ch14-canada-australia-nz
+evidence:
+- evidence_id: evd-wolseley-shearing-machine-001
+  field: 题名/中文名
+  source_id: ch14-canada-australia-nz
+  source_span: L189
+  original_quote: 剪羊毛工序是非常耗时的，但一个名叫弗里德里克·约克·沃尔斯利（Frederick York Wolseley, 1837—1889年）的爱尔兰移民和几名助手使其速度加快，他们发明了一种机械羊毛剪，使工人能够剪得更快，并且更加贴近羊皮，从而增加了可以剪的数量，减少了所需时间。
+  claim_scope: basic_fact
+  accessed_date: null
+- evidence_id: evd-wolseley-shearing-machine-002
+  field: 基本信息/专利
+  source_id: ch14-canada-australia-nz
+  source_span: L189
+  original_quote: 沃尔斯利在1877年为其发明申请了专利，并在十年之后创业，在澳大利亚生产羊毛剪。
+  claim_scope: basic_fact
+  accessed_date: null
+- evidence_id: evd-wolseley-shearing-machine-003
+  field: 创作过程/迁英
+  source_id: ch14-canada-australia-nz
+  source_span: L189
+  original_quote: 1889年，他将企业迁往英国伯明翰，那里建立起沃尔斯利剪毛机有限公司。
+  claim_scope: basic_fact
+  accessed_date: null
+- evidence_id: evd-wolseley-shearing-machine-004
+  field: 创作过程/批量
+  source_id: ch14-canada-australia-nz
+  source_span: L189
+  original_quote: 他最终认识到，在英国，他有机会批量生产羊毛剪，并从那里销往其他生产羊毛的国家。
+  claim_scope: basic_fact
+  accessed_date: null

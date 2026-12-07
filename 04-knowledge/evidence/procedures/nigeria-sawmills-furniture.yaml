@@ -1,0 +1,32 @@
+# 证据表 · nigeria-sawmills-furniture
+# 生成：scripts/build_evidence.py（evidence_id / source_id / source_span / original_quote 不要手改）
+# 手填：field =「<字段组>/<项目>」，claim_scope = 五级之一
+# 空 field 或空 claim_scope 视为未登记，check_evidence.py 报 E。
+schema_version: 1
+kind: evidence-table
+ku_id: procedures/nigeria-sawmills-furniture.md
+ku_type: procedure
+doc_id: ch33-africa
+independence_group: book_ch33-africa
+evidence:
+- evidence_id: evd-nigeria-sawmills-furniture-001
+  field: 创作过程/困难
+  source_id: ch33-africa
+  source_span: L125
+  original_quote: 在尼日利亚，由于第一次世界大战造成的经济困难，促使英国创办了一些工厂来生产某些难以进口的商品。
+  claim_scope: basic_fact
+  accessed_date: null
+- evidence_id: evd-nigeria-sawmills-furniture-002
+  field: 创作过程/锯木
+  source_id: ch33-africa
+  source_span: L125
+  original_quote: 其中的一个例子是锯木厂，这些锯木厂可以将原木变成用于家具生产的廉价木材。
+  claim_scope: basic_fact
+  accessed_date: null
+- evidence_id: evd-nigeria-sawmills-furniture-003
+  field: 创作过程/家具厂
+  source_id: ch33-africa
+  source_span: L125
+  original_quote: 在拉各斯建立了一个为所有政府办公楼以及其他一些木工车间制造家具的工厂，该工厂的车 间装配有进口的动力传动的机械化设备，利用当地木材生产木桶、门、窗框和家具。
+  claim_scope: basic_fact
+  accessed_date: null

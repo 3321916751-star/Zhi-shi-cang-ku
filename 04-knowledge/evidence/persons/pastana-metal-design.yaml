@@ -1,0 +1,46 @@
+# 证据表 · pastana-metal-design
+# 生成：scripts/build_evidence.py（evidence_id / source_id / source_span / original_quote 不要手改）
+# 手填：field =「<字段组>/<项目>」，claim_scope = 五级之一
+# 空 field 或空 claim_scope 视为未登记，check_evidence.py 报 E。
+schema_version: 1
+kind: evidence-table
+ku_id: persons/pastana-metal-design.md
+ku_type: person
+doc_id: ch29-latin-america-caribbean
+independence_group: book_ch29-latin-america-caribbean
+evidence:
+- evidence_id: evd-pastana-metal-design-001
+  field: 创作过程/金属
+  source_id: ch29-latin-america-caribbean
+  source_span: L459
+  original_quote: 像罗布拉加一样，马努尔·帕斯塔纳也用金属创作了许多运用了动物造型的花瓶和其他物品。
+  claim_scope: basic_fact
+  accessed_date: null
+- evidence_id: evd-pastana-metal-design-002
+  field: 创作过程/再创造
+  source_id: ch29-latin-america-caribbean
+  source_span: L459
+  original_quote: 这些东西很多都是对源自亚马逊部落的符号和传说的再创造。
+  claim_scope: basic_fact
+  accessed_date: null
+- evidence_id: evd-pastana-metal-design-003
+  field: 创作过程/效果图
+  source_id: ch29-latin-america-caribbean
+  source_span: L459
+  original_quote: 除了完成的作品，帕斯塔纳还绘制了许多产品设计效果图，通常也是以亚马逊植物和动物形象进行装饰的。
+  claim_scope: basic_fact
+  accessed_date: null
+- evidence_id: evd-pastana-metal-design-004
+  field: 创作过程/奇特
+  source_id: ch29-latin-america-caribbean
+  source_span: L459
+  original_quote: 要是这些产品得到生产，人们会将之视为新鲜事物，而非现代装饰品。
+  claim_scope: basic_fact
+  accessed_date: null
+- evidence_id: evd-pastana-metal-design-005
+  field: 创作过程/茶具
+  source_id: ch29-latin-america-caribbean
+  source_span: L459
+  original_quote: 例如，他绘制的饰以巨嘴鸟和棕榈树装饰母题的一套咖啡及茶具，便让人联想到从水果和蔬菜中获得造型灵感的韦奇伍德（Wedgwood）茶壶。
+  claim_scope: basic_fact
+  accessed_date: null

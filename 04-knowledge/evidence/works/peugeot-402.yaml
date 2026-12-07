@@ -1,0 +1,32 @@
+# 证据表 · peugeot-402
+# 生成：scripts/build_evidence.py（evidence_id / source_id / source_span / original_quote 不要手改）
+# 手填：field =「<字段组>/<项目>」，claim_scope = 五级之一
+# 空 field 或空 claim_scope 视为未登记，check_evidence.py 报 E。
+schema_version: 1
+kind: evidence-table
+ku_id: works/peugeot-402.md
+ku_type: work
+doc_id: ch22-france
+independence_group: book_ch22-france
+evidence:
+- evidence_id: evd-peugeot-402-001
+  field: 基本信息/设计者
+  source_id: ch22-france
+  source_span: L193
+  original_quote: 1935年，标致公司在“标致402”上推出了它的第一款空气动力学车身设计，设计师之一是亨利·托马斯（生卒不详），他在加入标致公司新成立的设计部之前，曾为许多定制车身制造厂工作；另一位设计师是精通空气动力学造型，20世纪30年代曾和许多汽车公司合作过的法国工程师让·安捷尔（Jean Andreau, 1890—1953）。
+  claim_scope: basic_fact
+  accessed_date: null
+- evidence_id: evd-peugeot-402-002
+  field: 创作过程/设计
+  source_id: ch22-france
+  source_span: L195
+  original_quote: 标致 402 具有流畅的线条和圆润的盾牌形护罩，它保护了大灯。
+  claim_scope: basic_fact
+  accessed_date: null
+- evidence_id: evd-peugeot-402-003
+  field: 创作过程/系列
+  source_id: ch22-france
+  source_span: L197
+  original_quote: 这款运动车型有四个版本：跑车、敞篷车、轿车和赛车。
+  claim_scope: basic_fact
+  accessed_date: null

@@ -1,0 +1,2516 @@
+doc_id: ch02-early-civilizations
+generated_by: scripts/scan_candidates.py
+rule: 词形信号只用于召回；type_hint 不构成类型判断，见 decisions.yaml
+counts:
+  candidates: 162
+candidates:
+- name: 印度河流
+  name_en: ''
+  names_in_text:
+  - 印度河流
+  type_hint: place
+  hint_by:
+  - 地名后缀「河流」
+  segments:
+  - c02.s02.p02
+  - c02.s02.p15
+  - c02.s06.p01
+  - c02.s06.p03
+  - c02.s06.p05
+  - c02.s06.p06
+  lines:
+  - 13
+  - 53
+  - 181
+  - 185
+  - 200
+  - 210
+  sample_sentence: 归于“文明”概念下的生活方式首次出现于底格里斯河和幼发拉底河附近的美索不达米亚，即现今叙利亚和土耳其的一部分以及伊拉克的大部分地区。
+  mentions: 9
+  status: candidate
+  figures: []
+- name: 二里头文化
+  name_en: ''
+  names_in_text:
+  - 二里头文化
+  type_hint: procedure
+  hint_by:
+  - 词尾「文化」
+  segments:
+  - c02.s07.p05
+  - c02.s07.p07
+  lines:
+  - 222
+  - 226
+  sample_sentence: 然而在商朝之前是二里头文化，即一个存在于公元前2000到公元前1500年间的早期青铜时代社会，位于华中北部的黄河附近地区。
+  mentions: 5
+  status: candidate
+  figures: []
+- name: 仰韶文化
+  name_en: ''
+  names_in_text:
+  - 仰韶文化
+  type_hint: procedure
+  hint_by:
+  - 词尾「文化」
+  segments:
+  - c02.s07.p01
+  - c02.s07.p02
+  - c02.s07.p03
+  lines:
+  - 214
+  - 216
+  - 218
+  sample_sentence: 数量众多的新石器时代文化存在于现今的中国，其中最古老的是磁山文化和裴李岗文化，可追溯至约公元前7000年。
+  mentions: 5
+  status: candidate
+  figures: []
+- name: 克里特岛
+  name_en: ''
+  names_in_text:
+  - 克里特岛
+  type_hint: place
+  hint_by:
+  - 地名后缀「岛」
+  segments:
+  - c02.s05.p01
+  - c02.s05.p02
+  - c02.s05.p04
+  - c02.s05.p05
+  lines:
+  - 169
+  - 171
+  - 175
+  - 177
+  sample_sentence: 公元前3000年到公元前1000年间，出现在爱琴海附近的文明包含了基克拉迪群岛及其他岛屿、克里特岛和希腊大陆。
+  mentions: 4
+  status: candidate
+  figures: []
+- name: 城邦
+  name_en: ''
+  names_in_text:
+  - 城邦
+  type_hint: place
+  hint_by:
+  - 地名后缀「邦」
+  segments:
+  - c02.s02.p07
+  - c02.s04.p01
+  - c02.s07.p15
+  lines:
+  - 31
+  - 128
+  - 250
+  sample_sentence: 约从公元前4000年延续至公元前3100年的乌鲁克文化（Uruk）与早期苏美尔文明有重叠之处。
+  mentions: 4
+  status: candidate
+  figures: []
+- name: 同时期
+  name_en: ''
+  names_in_text:
+  - 同时期
+  type_hint: term
+  hint_by:
+  - 词尾「时期」
+  segments:
+  - c02.s04.p07
+  - c02.s05.p01
+  - c02.s07.p07
+  lines:
+  - 140
+  - 169
+  - 226
+  sample_sentence: 和之前及同时期的其他社会一样，埃及有大量的工匠制作不同的工艺品，在这之中就有陶器的制作。
+  mentions: 3
+  status: candidate
+  figures: []
+- name: 龙山文化
+  name_en: ''
+  names_in_text:
+  - 龙山文化
+  type_hint: procedure
+  hint_by:
+  - 词尾「文化」
+  segments:
+  - c02.s07.p03
+  - c02.s07.p04
+  lines:
+  - 218
+  - 220
+  sample_sentence: 除了仰韶文化，黄河流域还存在其他类型的新石器文化。
+  mentions: 3
+  status: candidate
+  figures: []
+- name: 《死亡之书》
+  name_en: ''
+  names_in_text:
+  - 《死亡之书》
+  type_hint: publication
+  hint_by:
+  - 书名号
+  segments:
+  - c02.s04.p06
+  lines:
+  - 138
+  sample_sentence: 埃及人开始将文本和图片组合在一起，意识到图像可以在叙述时对更抽象的象形文字符号进行补充。
+  mentions: 2
+  status: candidate
+  figures: []
+- name: 《考工记》
+  name_en: ''
+  names_in_text:
+  - 《考工记》
+  type_hint: publication
+  hint_by:
+  - 书名号
+  segments:
+  - c02.s07.p14
+  lines:
+  - 248
+  sample_sentence: 周代的《考工记》（工匠检测记录）是中国手工业史上最早的书籍。
+  mentions: 2
+  status: candidate
+  figures: []
+- name: 乌鲁克文化
+  name_en: Uruk
+  names_in_text:
+  - 乌鲁克文化
+  - Uruk
+  type_hint: procedure
+  hint_by:
+  - 中文名+括号英文名
+  - 词尾「文化」
+  segments:
+  - c02.s02.p07
+  lines:
+  - 31
+  sample_sentence: 约从公元前4000年延续至公元前3100年的乌鲁克文化（Uruk）与早期苏美尔文明有重叠之处。
+  mentions: 2
+  status: candidate
+  figures: []
+- name: 二里岗文化
+  name_en: ''
+  names_in_text:
+  - 二里岗文化
+  type_hint: procedure
+  hint_by:
+  - 词尾「文化」
+  segments:
+  - c02.s07.p07
+  lines:
+  - 226
+  sample_sentence: 青铜器制造在二里头文化之后的二里岗文化（公元前1600—公元前1400年）时期依然延续存在。
+  mentions: 2
+  status: candidate
+  figures: []
+- name: 哈拉帕
+  name_en: Harappan
+  names_in_text:
+  - 哈拉帕
+  - Harappan
+  - Harappa
+  type_hint: term
+  hint_by:
+  - 中文名+括号英文名
+  segments:
+  - c02.s06.p02
+  lines:
+  - 183
+  sample_sentence: 在该地区发现了自石器时代以来各个时期的早期工具，从而为公元前5000年左右农耕聚居的出现奠定了基础。
+  mentions: 2
+  status: candidate
+  figures: []
+- name: 喀麦隆地区
+  name_en: ''
+  names_in_text:
+  - 喀麦隆地区
+  type_hint: place
+  hint_by:
+  - 地名后缀「地区」
+  segments:
+  - c02.s09.p04
+  lines:
+  - 276
+  sample_sentence: 一些学者认为，农业从近东地区传到非洲，中间可能途经埃及。
+  mentions: 2
+  status: candidate
+  figures: []
+- name: 布鲁斯
+  name_en: Byblos
+  names_in_text:
+  - 布鲁斯
+  - Byblos
+  type_hint: term
+  hint_by:
+  - 中文名+括号英文名
+  segments:
+  - c02.s03.p01
+  - c02.s03.p08
+  lines:
+  - 95
+  - 124
+  sample_sentence: 定居于包括美索不达米亚的新月沃地（Fertile Crescent）的其他民族中包括腓尼基人（Phoenicians）。
+  mentions: 2
+  status: candidate
+  figures: []
+- name: 爱琴海地区
+  name_en: ''
+  names_in_text:
+  - 爱琴海地区
+  type_hint: place
+  hint_by:
+  - 地名后缀「地区」
+  segments:
+  - c02.s05.p02
+  - c02.s05.p05
+  lines:
+  - 171
+  - 177
+  sample_sentence: 该地区早期的工匠徒手制作陶器，用斧子、凿子等塑形工具磨制石器。
+  mentions: 2
+  status: candidate
+  figures: []
+- name: 符号体系
+  name_en: ''
+  names_in_text:
+  - 符号体系
+  type_hint: term
+  hint_by:
+  - 词尾「体系」
+  segments:
+  - c02.s02.p19
+  - c02.s02.p23
+  lines:
+  - 61
+  - 91
+  sample_sentence: 苏美尔印章所导致的结果之一是公元前7世纪安纳托利亚西部的吕底亚人（Lydians）制造出的标准重量的硬币。
+  mentions: 2
+  status: candidate
+  figures: []
+- name: 苏美尔地区
+  name_en: ''
+  names_in_text:
+  - 苏美尔地区
+  type_hint: place
+  hint_by:
+  - 地名后缀「地区」
+  segments:
+  - c02.s02.p15
+  - c02.s06.p03
+  lines:
+  - 53
+  - 185
+  sample_sentence: 楔形文字的发明是在苏美尔地区可视化表达的一种类型。
+  mentions: 2
+  status: candidate
+  figures: []
+- name: 裴李岗文化
+  name_en: ''
+  names_in_text:
+  - 裴李岗文化
+  type_hint: procedure
+  hint_by:
+  - 词尾「文化」
+  segments:
+  - c02.s07.p01
+  lines:
+  - 214
+  sample_sentence: 数量众多的新石器时代文化存在于现今的中国，其中最古老的是磁山文化和裴李岗文化，可追溯至约公元前7000年。
+  mentions: 2
+  status: candidate
+  figures: []
+- name: Demotic
+  name_en: ''
+  names_in_text:
+  - Demotic
+  type_hint: term
+  hint_by:
+  - 引号内术语
+  segments:
+  - c02.s04.p05
+  lines:
+  - 136
+  sample_sentence: 然而，埃及人发展了一种与苏美尔人相比更实用的记录书写方式。
+  mentions: 1
+  status: candidate
+  figures: []
+- name: Lou
+  name_en: ''
+  names_in_text:
+  - Lou
+  type_hint: term
+  hint_by:
+  - 引号内术语
+  segments:
+  - c02.s07.p03
+  lines:
+  - 218
+  sample_sentence: 除了仰韶文化，黄河流域还存在其他类型的新石器文化。
+  mentions: 1
+  status: candidate
+  figures: []
+- name: demos
+  name_en: ''
+  names_in_text:
+  - demos
+  type_hint: term
+  hint_by:
+  - 引号内术语
+  segments:
+  - c02.s04.p05
+  lines:
+  - 136
+  sample_sentence: 然而，埃及人发展了一种与苏美尔人相比更实用的记录书写方式。
+  mentions: 1
+  status: candidate
+  figures: []
+- name: glyphein
+  name_en: ''
+  names_in_text:
+  - glyphein
+  type_hint: term
+  hint_by:
+  - 引号内术语
+  segments:
+  - c02.s04.p04
+  lines:
+  - 134
+  sample_sentence: 作为一种文字系统，埃及人并没有采用楔形文字发展成的抽象音标符号。
+  mentions: 1
+  status: candidate
+  figures: []
+- name: hieroglyphs
+  name_en: ''
+  names_in_text:
+  - hieroglyphs
+  type_hint: term
+  hint_by:
+  - 引号内术语
+  segments:
+  - c02.s04.p04
+  lines:
+  - 134
+  sample_sentence: 作为一种文字系统，埃及人并没有采用楔形文字发展成的抽象音标符号。
+  mentions: 1
+  status: candidate
+  figures: []
+- name: hieros
+  name_en: ''
+  names_in_text:
+  - hieros
+  type_hint: term
+  hint_by:
+  - 引号内术语
+  segments:
+  - c02.s04.p04
+  lines:
+  - 134
+  sample_sentence: 作为一种文字系统，埃及人并没有采用楔形文字发展成的抽象音标符号。
+  mentions: 1
+  status: candidate
+  figures: []
+- name: 《世界历史：新观点》
+  name_en: ''
+  names_in_text:
+  - 《世界历史：新观点》
+  type_hint: publication
+  hint_by:
+  - 书名号
+  segments:
+  - c02.s11.p01
+  lines:
+  - 290
+  sample_sentence: '克莱夫·庞廷的《世界历史：新观点》（World History: A New Perspective）以及玛丽琳·斯托克斯塔德的《艺术史》（Art Histor'
+  mentions: 1
+  status: candidate
+  figures: []
+- name: 《中国传统工艺：历史、技艺与形式》
+  name_en: ''
+  names_in_text:
+  - 《中国传统工艺：历史、技艺与形式》
+  type_hint: publication
+  hint_by:
+  - 书名号
+  segments:
+  - c02.s11.p01
+  lines:
+  - 290
+  sample_sentence: '克莱夫·庞廷的《世界历史：新观点》（World History: A New Perspective）以及玛丽琳·斯托克斯塔德的《艺术史》（Art Histor'
+  mentions: 1
+  status: candidate
+  figures: []
+- name: 《二里头和中国文明的形成：新的范例》
+  name_en: ''
+  names_in_text:
+  - 《二里头和中国文明的形成：新的范例》
+  type_hint: publication
+  hint_by:
+  - 书名号
+  segments:
+  - c02.s11.p01
+  lines:
+  - 290
+  sample_sentence: '克莱夫·庞廷的《世界历史：新观点》（World History: A New Perspective）以及玛丽琳·斯托克斯塔德的《艺术史》（Art Histor'
+  mentions: 1
+  status: candidate
+  figures: []
+- name: 《亚洲研究期刊》
+  name_en: ''
+  names_in_text:
+  - 《亚洲研究期刊》
+  type_hint: publication
+  hint_by:
+  - 书名号
+  segments:
+  - c02.s11.p01
+  lines:
+  - 290
+  sample_sentence: '克莱夫·庞廷的《世界历史：新观点》（World History: A New Perspective）以及玛丽琳·斯托克斯塔德的《艺术史》（Art Histor'
+  mentions: 1
+  status: candidate
+  figures: []
+- name: 《他们是否发明了它？撒哈拉以南的非洲地区的铁》
+  name_en: ''
+  names_in_text:
+  - 《他们是否发明了它？撒哈拉以南的非洲地区的铁》
+  type_hint: publication
+  hint_by:
+  - 书名号
+  segments:
+  - c02.s11.p01
+  lines:
+  - 290
+  sample_sentence: '克莱夫·庞廷的《世界历史：新观点》（World History: A New Perspective）以及玛丽琳·斯托克斯塔德的《艺术史》（Art Histor'
+  mentions: 1
+  status: candidate
+  figures: []
+- name: 《古代世界的科技》
+  name_en: ''
+  names_in_text:
+  - 《古代世界的科技》
+  type_hint: publication
+  hint_by:
+  - 书名号
+  segments:
+  - c02.s11.p01
+  lines:
+  - 290
+  sample_sentence: '克莱夫·庞廷的《世界历史：新观点》（World History: A New Perspective）以及玛丽琳·斯托克斯塔德的《艺术史》（Art Histor'
+  mentions: 1
+  status: candidate
+  figures: []
+- name: 《家具简史》
+  name_en: ''
+  names_in_text:
+  - 《家具简史》
+  type_hint: publication
+  hint_by:
+  - 书名号
+  segments:
+  - c02.s11.p01
+  lines:
+  - 290
+  sample_sentence: '克莱夫·庞廷的《世界历史：新观点》（World History: A New Perspective）以及玛丽琳·斯托克斯塔德的《艺术史》（Art Histor'
+  mentions: 1
+  status: candidate
+  figures: []
+- name: 《艺术史》
+  name_en: ''
+  names_in_text:
+  - 《艺术史》
+  type_hint: publication
+  hint_by:
+  - 书名号
+  segments:
+  - c02.s11.p01
+  lines:
+  - 290
+  sample_sentence: '克莱夫·庞廷的《世界历史：新观点》（World History: A New Perspective）以及玛丽琳·斯托克斯塔德的《艺术史》（Art Histor'
+  mentions: 1
+  status: candidate
+  figures: []
+- name: 《青铜时代的斯堪的纳维亚：青铜使用的发展》
+  name_en: ''
+  names_in_text:
+  - 《青铜时代的斯堪的纳维亚：青铜使用的发展》
+  type_hint: publication
+  hint_by:
+  - 书名号
+  segments:
+  - c02.s11.p01
+  lines:
+  - 290
+  sample_sentence: '克莱夫·庞廷的《世界历史：新观点》（World History: A New Perspective）以及玛丽琳·斯托克斯塔德的《艺术史》（Art Histor'
+  mentions: 1
+  status: candidate
+  figures: []
+- name: 《非洲历史》
+  name_en: ''
+  names_in_text:
+  - 《非洲历史》
+  type_hint: publication
+  hint_by:
+  - 书名号
+  segments:
+  - c02.s11.p01
+  lines:
+  - 290
+  sample_sentence: '克莱夫·庞廷的《世界历史：新观点》（World History: A New Perspective）以及玛丽琳·斯托克斯塔德的《艺术史》（Art Histor'
+  mentions: 1
+  status: candidate
+  figures: []
+- name: 世俗体
+  name_en: ''
+  names_in_text:
+  - 世俗体
+  type_hint: term
+  hint_by:
+  - 引号内术语
+  segments:
+  - c02.s04.p05
+  lines:
+  - 136
+  sample_sentence: 然而，埃及人发展了一种与苏美尔人相比更实用的记录书写方式。
+  mentions: 1
+  status: candidate
+  figures: []
+- name: 中国手工业
+  name_en: ''
+  names_in_text:
+  - 中国手工业
+  type_hint: procedure
+  hint_by:
+  - 词尾「工业」
+  segments:
+  - c02.s07.p14
+  lines:
+  - 248
+  sample_sentence: 周代的《考工记》（工匠检测记录）是中国手工业史上最早的书籍。
+  mentions: 1
+  status: candidate
+  figures: []
+- name: 中王朝时期
+  name_en: ''
+  names_in_text:
+  - 中王朝时期
+  type_hint: term
+  hint_by:
+  - 词尾「时期」
+  segments:
+  - c02.s04.p12
+  lines:
+  - 150
+  sample_sentence: 中王朝时期，具体是在公元前2040至公元前1674年的某个时间，出现了一种有着独特用途的木质折椅（图2.07）。
+  mentions: 1
+  status: candidate
+  figures: []
+- name: 中迦太基人
+  name_en: Carthage
+  names_in_text:
+  - 中迦太基人
+  - Carthage
+  type_hint: term
+  hint_by:
+  - 中文名+括号英文名
+  segments:
+  - c02.s03.p01
+  lines:
+  - 95
+  sample_sentence: 定居于包括美索不达米亚的新月沃地（Fertile Crescent）的其他民族中包括腓尼基人（Phoenicians）。
+  mentions: 1
+  status: candidate
+  figures: []
+- name: 丰收者陶罐
+  name_en: ''
+  names_in_text:
+  - 丰收者陶罐
+  type_hint: term
+  hint_by:
+  - 引号内术语
+  segments:
+  - c02.s05.p02
+  lines:
+  - 171
+  sample_sentence: 该地区早期的工匠徒手制作陶器，用斧子、凿子等塑形工具磨制石器。
+  mentions: 1
+  status: candidate
+  figures: []
+- name: 之王
+  name_en: ''
+  names_in_text:
+  - 之王
+  type_hint: term
+  hint_by:
+  - 引号内术语
+  segments:
+  - c02.s04.p11
+  lines:
+  - 148
+  sample_sentence: 在王后赫特弗瑞丝生活的第四王朝（公元前2686—公元前2613年）和法老图坦卡蒙（Tutankhamen）统治的新王朝（公元前1333— 公元前1323年）之间
+  mentions: 1
+  status: candidate
+  figures: []
+- name: 乌鲁克物质文化
+  name_en: ''
+  names_in_text:
+  - 乌鲁克物质文化
+  type_hint: procedure
+  hint_by:
+  - 词尾「文化」
+  segments:
+  - c02.s02.p09
+  lines:
+  - 35
+  sample_sentence: 奥贝德和乌鲁克物质文化的主要区别在于是否引入了应用变速轮原理的制陶快轮。
+  mentions: 1
+  status: candidate
+  figures: []
+- name: 二里头文化遗址
+  name_en: ''
+  names_in_text:
+  - 二里头文化遗址
+  type_hint: place
+  hint_by:
+  - 地名后缀「遗址」
+  segments:
+  - c02.s07.p05
+  lines:
+  - 222
+  sample_sentence: 然而在商朝之前是二里头文化，即一个存在于公元前2000到公元前1500年间的早期青铜时代社会，位于华中北部的黄河附近地区。
+  mentions: 1
+  status: candidate
+  figures: []
+- name: 交换体系
+  name_en: ''
+  names_in_text:
+  - 交换体系
+  type_hint: term
+  hint_by:
+  - 词尾「体系」
+  segments:
+  - c02.s02.p19
+  lines:
+  - 61
+  sample_sentence: 苏美尔印章所导致的结果之一是公元前7世纪安纳托利亚西部的吕底亚人（Lydians）制造出的标准重量的硬币。
+  mentions: 1
+  status: candidate
+  figures: []
+- name: 亨利·霍奇
+  name_en: Henry Hodge
+  names_in_text:
+  - 亨利·霍奇
+  - Henry Hodge
+  type_hint: person
+  hint_by:
+  - 中文名+括号英文名
+  segments:
+  - c02.s11.p01
+  lines:
+  - 290
+  sample_sentence: '克莱夫·庞廷的《世界历史：新观点》（World History: A New Perspective）以及玛丽琳·斯托克斯塔德的《艺术史》（Art Histor'
+  mentions: 1
+  status: candidate
+  figures: []
+- name: 供奉城邦
+  name_en: ''
+  names_in_text:
+  - 供奉城邦
+  type_hint: place
+  hint_by:
+  - 地名后缀「邦」
+  segments:
+  - c02.s02.p07
+  lines:
+  - 31
+  sample_sentence: 约从公元前4000年延续至公元前3100年的乌鲁克文化（Uruk）与早期苏美尔文明有重叠之处。
+  mentions: 1
+  status: candidate
+  figures: []
+- name: 俯瞰斐斯托斯
+  name_en: Phaistos
+  names_in_text:
+  - 俯瞰斐斯托斯
+  - Phaistos
+  type_hint: term
+  hint_by:
+  - 中文名+括号英文名
+  segments:
+  - c02.s05.p02
+  lines:
+  - 171
+  sample_sentence: 该地区早期的工匠徒手制作陶器，用斧子、凿子等塑形工具磨制石器。
+  mentions: 1
+  status: candidate
+  figures: []
+- name: 先前青铜技术
+  name_en: ''
+  names_in_text:
+  - 先前青铜技术
+  type_hint: procedure
+  hint_by:
+  - 词尾「技术」
+  segments:
+  - c02.s07.p13
+  lines:
+  - 246
+  sample_sentence: 中国人自西周晚期就开始冶铁，并径直向铁器铸造发展，铸造方式和青铜一样，是倒入陶范中塑形的。
+  mentions: 1
+  status: candidate
+  figures: []
+- name: 克诺索斯
+  name_en: Knossos
+  names_in_text:
+  - 克诺索斯
+  - Knossos
+  type_hint: term
+  hint_by:
+  - 中文名+括号英文名
+  segments:
+  - c02.s05.p01
+  lines:
+  - 169
+  sample_sentence: 公元前3000年到公元前1000年间，出现在爱琴海附近的文明包含了基克拉迪群岛及其他岛屿、克里特岛和希腊大陆。
+  mentions: 1
+  status: candidate
+  figures: []
+- name: 克诺索斯地区
+  name_en: ''
+  names_in_text:
+  - 克诺索斯地区
+  type_hint: place
+  hint_by:
+  - 地名后缀「地区」
+  segments:
+  - c02.s05.p04
+  lines:
+  - 175
+  sample_sentence: 爱琴海人日常使用铜制物品，如手工工具、饮水杯以及包括能够蒸煮整头羊的大锅在内的烹饪器具。
+  mentions: 1
+  status: candidate
+  figures: []
+- name: 克里特
+  name_en: Crete
+  names_in_text:
+  - 克里特
+  - Crete
+  type_hint: term
+  hint_by:
+  - 中文名+括号英文名
+  segments:
+  - c02.s05.p01
+  lines:
+  - 169
+  sample_sentence: 公元前3000年到公元前1000年间，出现在爱琴海附近的文明包含了基克拉迪群岛及其他岛屿、克里特岛和希腊大陆。
+  mentions: 1
+  status: candidate
+  figures: []
+- name: 克里特岛地区
+  name_en: ''
+  names_in_text:
+  - 克里特岛地区
+  type_hint: place
+  hint_by:
+  - 地名后缀「地区」
+  segments:
+  - c02.s05.p05
+  lines:
+  - 177
+  sample_sentence: 爱琴海文明确曾拥有一个文字系统，即克里特线形文字（Cretan script），但是至今还没有被破译。
+  mentions: 1
+  status: candidate
+  figures: []
+- name: 克里特线形文字
+  name_en: Cretan script
+  names_in_text:
+  - 克里特线形文字
+  - Cretan script
+  type_hint: term
+  hint_by:
+  - 中文名+括号英文名
+  segments:
+  - c02.s05.p05
+  lines:
+  - 177
+  sample_sentence: 爱琴海文明确曾拥有一个文字系统，即克里特线形文字（Cretan script），但是至今还没有被破译。
+  mentions: 1
+  status: candidate
+  figures: []
+- name: 冶铁技术
+  name_en: ''
+  names_in_text:
+  - 冶铁技术
+  type_hint: procedure
+  hint_by:
+  - 词尾「技术」
+  segments:
+  - c02.s09.p05
+  lines:
+  - 278
+  sample_sentence: 虽然对非洲冶铁的起源还没有形成一致的意见，学界普遍认为非洲直接从石器时代跨越到了铁器时代，其间生产了一些铜或青铜手工艺品。
+  mentions: 1
+  status: candidate
+  figures: []
+- name: 剑桥郡
+  name_en: Cambridgeshire
+  names_in_text:
+  - 剑桥郡
+  - Cambridgeshire
+  type_hint: term
+  hint_by:
+  - 中文名+括号英文名
+  segments:
+  - c02.s09.p07
+  lines:
+  - 282
+  sample_sentence: 与非洲不同，欧洲的青铜时代是以工具发展为代表的。
+  mentions: 1
+  status: candidate
+  figures: []
+- name: 北美洲地区
+  name_en: ''
+  names_in_text:
+  - 北美洲地区
+  type_hint: place
+  hint_by:
+  - 地名后缀「地区」
+  segments:
+  - c02.s09.p02
+  lines:
+  - 272
+  sample_sentence: 在中美洲，起源于约公元前1400年的奥尔梅克（Olmec）文化因生产玉、黑曜石和磁铁矿制成的奢侈手工艺品而闻名。
+  mentions: 1
+  status: candidate
+  figures: []
+- name: 北非尼罗河流
+  name_en: ''
+  names_in_text:
+  - 北非尼罗河流
+  type_hint: place
+  hint_by:
+  - 地名后缀「河流」
+  segments:
+  - c02.s04.p01
+  lines:
+  - 128
+  sample_sentence: 公元前3100年左右，埃及文明发源于北非尼罗河流域。
+  mentions: 1
+  status: candidate
+  figures: []
+- name: 半坡文化
+  name_en: ''
+  names_in_text:
+  - 半坡文化
+  type_hint: procedure
+  hint_by:
+  - 词尾「文化」
+  segments:
+  - c02.s07.p02
+  lines:
+  - 216
+  sample_sentence: 陶器制造是仰韶文化的一项核心活动，对西安东部半坡文化村落的发掘显示，这里曾存在一个致力于陶瓷制造的特殊地区。
+  mentions: 1
+  status: candidate
+  figures: []
+- name: 南非洲地区
+  name_en: ''
+  names_in_text:
+  - 南非洲地区
+  type_hint: place
+  hint_by:
+  - 地名后缀「地区」
+  segments:
+  - c02.s09.p04
+  lines:
+  - 276
+  sample_sentence: 一些学者认为，农业从近东地区传到非洲，中间可能途经埃及。
+  mentions: 1
+  status: candidate
+  figures: []
+- name: 卡马瑞斯神圣洞穴
+  name_en: ''
+  names_in_text:
+  - 卡马瑞斯神圣洞穴
+  type_hint: place
+  hint_by:
+  - 地名后缀「洞穴」
+  segments:
+  - c02.s05.p02
+  lines:
+  - 171
+  sample_sentence: 该地区早期的工匠徒手制作陶器，用斧子、凿子等塑形工具磨制石器。
+  mentions: 1
+  status: candidate
+  figures: []
+- name: 卡马瑞斯陶罐
+  name_en: Kamares Ware
+  names_in_text:
+  - 卡马瑞斯陶罐
+  - Kamares Ware
+  type_hint: person
+  hint_by:
+  - 中文名+括号英文名
+  segments:
+  - c02.s05.p02
+  lines:
+  - 171
+  sample_sentence: 该地区早期的工匠徒手制作陶器，用斧子、凿子等塑形工具磨制石器。
+  mentions: 1
+  status: candidate
+  figures: []
+- name: 印度东北部地区
+  name_en: ''
+  names_in_text:
+  - 印度东北部地区
+  type_hint: place
+  hint_by:
+  - 地名后缀「地区」
+  segments:
+  - c02.s06.p01
+  lines:
+  - 181
+  sample_sentence: 在东南亚，最早期的文明出现于印度河流域，即今天的巴基斯坦东部和印度东北部地区。
+  mentions: 1
+  status: candidate
+  figures: []
+- name: 印度婆罗米
+  name_en: Brahmi
+  names_in_text:
+  - 印度婆罗米
+  - Brahmi
+  type_hint: term
+  hint_by:
+  - 中文名+括号英文名
+  segments:
+  - c02.s03.p08
+  lines:
+  - 124
+  sample_sentence: 除了船的创造，腓尼基人还在叙利亚北闪米特（North Semitic）字母的基础上发明了一种被认为是首个字母文字系统的音标字母系统。
+  mentions: 1
+  status: candidate
+  figures: []
+- name: 印度河流域印模
+  name_en: ''
+  names_in_text:
+  - 印度河流域印模
+  type_hint: work
+  hint_by:
+  - 图版图2.08
+  segments: []
+  lines:
+  - 191
+  sample_sentence: 印度河流域印模，摩亨佐达罗，印度河流域文明，公元前 2500—公元前 1700 年。
+  mentions: 1
+  status: candidate
+  figures:
+  - 图2.08
+- name: 受到二里头文化
+  name_en: ''
+  names_in_text:
+  - 受到二里头文化
+  type_hint: procedure
+  hint_by:
+  - 词尾「文化」
+  segments:
+  - c02.s07.p07
+  lines:
+  - 226
+  sample_sentence: 青铜器制造在二里头文化之后的二里岗文化（公元前1600—公元前1400年）时期依然延续存在。
+  mentions: 1
+  status: candidate
+  figures: []
+- name: 叙利亚北闪米特
+  name_en: North Semitic
+  names_in_text:
+  - 叙利亚北闪米特
+  - North Semitic
+  type_hint: person
+  hint_by:
+  - 中文名+括号英文名
+  segments:
+  - c02.s03.p08
+  lines:
+  - 124
+  sample_sentence: 除了船的创造，腓尼基人还在叙利亚北闪米特（North Semitic）字母的基础上发明了一种被认为是首个字母文字系统的音标字母系统。
+  mentions: 1
+  status: candidate
+  figures: []
+- name: 古王朝时期
+  name_en: ''
+  names_in_text:
+  - 古王朝时期
+  type_hint: term
+  hint_by:
+  - 词尾「时期」
+  segments:
+  - c02.s06.p01
+  lines:
+  - 181
+  sample_sentence: 在东南亚，最早期的文明出现于印度河流域，即今天的巴基斯坦东部和印度东北部地区。
+  mentions: 1
+  status: candidate
+  figures: []
+- name: 史密斯
+  name_en: Edward Lucie-Smith
+  names_in_text:
+  - 史密斯
+  - Edward Lucie-Smith
+  type_hint: person
+  hint_by:
+  - 中文名+括号英文名
+  segments:
+  - c02.s11.p01
+  lines:
+  - 290
+  sample_sentence: '克莱夫·庞廷的《世界历史：新观点》（World History: A New Perspective）以及玛丽琳·斯托克斯塔德的《艺术史》（Art Histor'
+  mentions: 1
+  status: candidate
+  figures: []
+- name: 各城邦
+  name_en: ''
+  names_in_text:
+  - 各城邦
+  type_hint: place
+  hint_by:
+  - 地名后缀「邦」
+  segments:
+  - c02.s02.p21
+  lines:
+  - 65
+  sample_sentence: 早期的苏美尔城市生活伴随着各城邦的聚合与种种野心勃勃的建筑规划，这激发了人力和材料方面的运输需求。
+  mentions: 1
+  status: candidate
+  figures: []
+- name: 吕底亚人
+  name_en: Lydians
+  names_in_text:
+  - 吕底亚人
+  - Lydians
+  type_hint: term
+  hint_by:
+  - 中文名+括号英文名
+  segments:
+  - c02.s02.p19
+  lines:
+  - 61
+  sample_sentence: 苏美尔印章所导致的结果之一是公元前7世纪安纳托利亚西部的吕底亚人（Lydians）制造出的标准重量的硬币。
+  mentions: 1
+  status: candidate
+  figures: []
+- name: 吕底亚国王克利萨斯王
+  name_en: Croesus
+  names_in_text:
+  - 吕底亚国王克利萨斯王
+  - Croesus
+  type_hint: term
+  hint_by:
+  - 中文名+括号英文名
+  segments:
+  - c02.s02.p20
+  lines:
+  - 63
+  sample_sentence: 最早的硬币之一铸造于公元前560年到公元前546年间的吕底亚国王克利萨斯王（Croesus）统治时期，它描绘了一头牛和一头狮子面对面的情景（图2.04）。
+  mentions: 1
+  status: candidate
+  figures: []
+- name: 吕底亚金币
+  name_en: ''
+  names_in_text:
+  - 吕底亚金币
+  type_hint: work
+  hint_by:
+  - 图版图2.04
+  segments: []
+  lines:
+  - 82
+  sample_sentence: 吕底亚金币，公元前560—公元前546年。
+  mentions: 1
+  status: candidate
+  figures:
+  - 图2.04
+- name: 吹制玻璃技术
+  name_en: ''
+  names_in_text:
+  - 吹制玻璃技术
+  type_hint: procedure
+  hint_by:
+  - 词尾「技术」
+  segments:
+  - c02.s03.p01
+  lines:
+  - 95
+  sample_sentence: 定居于包括美索不达米亚的新月沃地（Fertile Crescent）的其他民族中包括腓尼基人（Phoenicians）。
+  mentions: 1
+  status: candidate
+  figures: []
+- name: 周朝时期
+  name_en: ''
+  names_in_text:
+  - 周朝时期
+  type_hint: term
+  hint_by:
+  - 词尾「时期」
+  segments:
+  - c02.s07.p16
+  lines:
+  - 252
+  sample_sentence: 中国首个文字记载出现在商朝。
+  mentions: 1
+  status: candidate
+  figures: []
+- name: 商朝文化
+  name_en: ''
+  names_in_text:
+  - 商朝文化
+  type_hint: procedure
+  hint_by:
+  - 词尾「文化」
+  segments:
+  - c02.s07.p08
+  lines:
+  - 228
+  sample_sentence: 工艺品生产在新石器时代就已颇具规模，但是与公元前1600到公元前1046年左右的商朝相比则逊色不少。
+  mentions: 1
+  status: candidate
+  figures: []
+- name: 商朝时期
+  name_en: ''
+  names_in_text:
+  - 商朝时期
+  type_hint: term
+  hint_by:
+  - 词尾「时期」
+  segments:
+  - c02.s07.p12
+  lines:
+  - 244
+  sample_sentence: 这些器皿采用了不同的外形。
+  mentions: 1
+  status: candidate
+  figures: []
+- name: 国王阿希雷姆
+  name_en: Ahiram
+  names_in_text:
+  - 国王阿希雷姆
+  - Ahiram
+  type_hint: term
+  hint_by:
+  - 中文名+括号英文名
+  segments:
+  - c02.s03.p08
+  lines:
+  - 124
+  sample_sentence: 除了船的创造，腓尼基人还在叙利亚北闪米特（North Semitic）字母的基础上发明了一种被认为是首个字母文字系统的音标字母系统。
+  mentions: 1
+  status: candidate
+  figures: []
+- name: 地中海地区
+  name_en: ''
+  names_in_text:
+  - 地中海地区
+  type_hint: place
+  hint_by:
+  - 地名后缀「地区」
+  segments:
+  - c02.s03.p08
+  lines:
+  - 124
+  sample_sentence: 除了船的创造，腓尼基人还在叙利亚北闪米特（North Semitic）字母的基础上发明了一种被认为是首个字母文字系统的音标字母系统。
+  mentions: 1
+  status: candidate
+  figures: []
+- name: 埃斯勒姆
+  name_en: Isleham
+  names_in_text:
+  - 埃斯勒姆
+  - Isleham
+  type_hint: term
+  hint_by:
+  - 中文名+括号英文名
+  segments:
+  - c02.s09.p07
+  lines:
+  - 282
+  sample_sentence: 与非洲不同，欧洲的青铜时代是以工具发展为代表的。
+  mentions: 1
+  status: candidate
+  figures: []
+- name: 基克拉迪群岛
+  name_en: ''
+  names_in_text:
+  - 基克拉迪群岛
+  type_hint: place
+  hint_by:
+  - 地名后缀「岛」
+  segments:
+  - c02.s05.p01
+  lines:
+  - 169
+  sample_sentence: 公元前3000年到公元前1000年间，出现在爱琴海附近的文明包含了基克拉迪群岛及其他岛屿、克里特岛和希腊大陆。
+  mentions: 1
+  status: candidate
+  figures: []
+- name: 多地区
+  name_en: ''
+  names_in_text:
+  - 多地区
+  type_hint: place
+  hint_by:
+  - 地名后缀「地区」
+  segments:
+  - c02.s02.p08
+  lines:
+  - 33
+  sample_sentence: 无论是在制陶、雕刻石印抑或是建造手推车和战车，这些工匠都能将全部精力集中到物品制 造上。
+  mentions: 1
+  status: candidate
+  figures: []
+- name: 大汶口文化
+  name_en: ''
+  names_in_text:
+  - 大汶口文化
+  type_hint: procedure
+  hint_by:
+  - 词尾「文化」
+  segments:
+  - c02.s07.p03
+  lines:
+  - 218
+  sample_sentence: 除了仰韶文化，黄河流域还存在其他类型的新石器文化。
+  mentions: 1
+  status: candidate
+  figures: []
+- name: 大汶口遗址
+  name_en: ''
+  names_in_text:
+  - 大汶口遗址
+  type_hint: place
+  hint_by:
+  - 地名后缀「遗址」
+  segments:
+  - c02.s07.p03
+  lines:
+  - 218
+  sample_sentence: 除了仰韶文化，黄河流域还存在其他类型的新石器文化。
+  mentions: 1
+  status: candidate
+  figures: []
+- name: 大部分地区
+  name_en: ''
+  names_in_text:
+  - 大部分地区
+  type_hint: place
+  hint_by:
+  - 地名后缀「地区」
+  segments:
+  - c02.s02.p02
+  lines:
+  - 13
+  sample_sentence: 归于“文明”概念下的生活方式首次出现于底格里斯河和幼发拉底河附近的美索不达米亚，即现今叙利亚和土耳其的一部分以及伊拉克的大部分地区。
+  mentions: 1
+  status: candidate
+  figures: []
+- name: 奥尔梅克
+  name_en: Olmec
+  names_in_text:
+  - 奥尔梅克
+  - Olmec
+  type_hint: term
+  hint_by:
+  - 中文名+括号英文名
+  segments:
+  - c02.s09.p02
+  lines:
+  - 272
+  sample_sentence: 在中美洲，起源于约公元前1400年的奥尔梅克（Olmec）文化因生产玉、黑曜石和磁铁矿制成的奢侈手工艺品而闻名。
+  mentions: 1
+  status: candidate
+  figures: []
+- name: 奥贝德时期
+  name_en: ''
+  names_in_text:
+  - 奥贝德时期
+  type_hint: term
+  hint_by:
+  - 词尾「时期」
+  segments:
+  - c02.s02.p03
+  lines:
+  - 15
+  sample_sentence: 奥贝德人建立了一个聚居社会。
+  mentions: 1
+  status: candidate
+  figures: []
+- name: 奥贝德碗
+  name_en: ''
+  names_in_text:
+  - 奥贝德碗
+  type_hint: work
+  hint_by:
+  - 图版图2.01
+  segments: []
+  lines:
+  - 21
+  sample_sentence: 奥贝德碗, 出自《Tell Abr》, 叙利亚, 公元前 4500 年。
+  mentions: 1
+  status: candidate
+  figures:
+  - 图2.01
+- name: 如莎拉·艾兰
+  name_en: Sarah Allan
+  names_in_text:
+  - 如莎拉·艾兰
+  - Sarah Allan
+  type_hint: person
+  hint_by:
+  - 中文名+括号英文名
+  segments:
+  - c02.s07.p04
+  lines:
+  - 220
+  sample_sentence: 龙山文化是黄河流域最晚的新石器时代文化。
+  mentions: 1
+  status: candidate
+  figures: []
+- name: 定居农耕文化
+  name_en: ''
+  names_in_text:
+  - 定居农耕文化
+  type_hint: procedure
+  hint_by:
+  - 词尾「文化」
+  segments:
+  - c02.s07.p01
+  lines:
+  - 214
+  sample_sentence: 数量众多的新石器时代文化存在于现今的中国，其中最古老的是磁山文化和裴李岗文化，可追溯至约公元前7000年。
+  mentions: 1
+  status: candidate
+  figures: []
+- name: 小篆
+  name_en: ''
+  names_in_text:
+  - 小篆
+  type_hint: term
+  hint_by:
+  - 引号内术语
+  segments:
+  - c02.s08.p01
+  lines:
+  - 266
+  sample_sentence: 中文作为一种语标文字系统得以发展，这意味着每个文字都代表一种不同的东西，不是代表一个物体就是代表一个语法要素。
+  mentions: 1
+  status: candidate
+  figures: []
+- name: 居鲁士大帝
+  name_en: Cyrus the Great
+  names_in_text:
+  - 居鲁士大帝
+  - Cyrus the Great
+  type_hint: term
+  hint_by:
+  - 中文名+括号英文名
+  segments:
+  - c02.s02.p23
+  lines:
+  - 91
+  sample_sentence: 公元前539年，居鲁士大帝（Cyrus the Great）发动战争，波斯人征服了巴比伦。
+  mentions: 1
+  status: candidate
+  figures: []
+- name: 巅峰时期
+  name_en: ''
+  names_in_text:
+  - 巅峰时期
+  type_hint: term
+  hint_by:
+  - 词尾「时期」
+  segments:
+  - c02.s06.p02
+  lines:
+  - 183
+  sample_sentence: 在该地区发现了自石器时代以来各个时期的早期工具，从而为公元前5000年左右农耕聚居的出现奠定了基础。
+  mentions: 1
+  status: candidate
+  figures: []
+- name: 平民
+  name_en: ''
+  names_in_text:
+  - 平民
+  type_hint: term
+  hint_by:
+  - 引号内术语
+  segments:
+  - c02.s04.p05
+  lines:
+  - 136
+  sample_sentence: 然而，埃及人发展了一种与苏美尔人相比更实用的记录书写方式。
+  mentions: 1
+  status: candidate
+  figures: []
+- name: 康沃尔
+  name_en: Cornwall
+  names_in_text:
+  - 康沃尔
+  - Cornwall
+  type_hint: term
+  hint_by:
+  - 中文名+括号英文名
+  segments:
+  - c02.s09.p07
+  lines:
+  - 282
+  sample_sentence: 与非洲不同，欧洲的青铜时代是以工具发展为代表的。
+  mentions: 1
+  status: candidate
+  figures: []
+- name: 弥诺斯王
+  name_en: King Minos
+  names_in_text:
+  - 弥诺斯王
+  - King Minos
+  type_hint: person
+  hint_by:
+  - 中文名+括号英文名
+  segments:
+  - c02.s05.p01
+  lines:
+  - 169
+  sample_sentence: 公元前3000年到公元前1000年间，出现在爱琴海附近的文明包含了基克拉迪群岛及其他岛屿、克里特岛和希腊大陆。
+  mentions: 1
+  status: candidate
+  figures: []
+- name: 战国时代
+  name_en: ''
+  names_in_text:
+  - 战国时代
+  type_hint: term
+  hint_by:
+  - 词尾「时代」
+  segments:
+  - c02.s07.p15
+  lines:
+  - 250
+  sample_sentence: 在周代，皇权和豪族的统治都陷入了崩塌。
+  mentions: 1
+  status: candidate
+  figures: []
+- name: 折叠椅
+  name_en: ''
+  names_in_text:
+  - 折叠椅
+  type_hint: work
+  hint_by:
+  - 图版图2.07
+  segments: []
+  lines:
+  - 162
+  sample_sentence: 图坦卡蒙墓中出土的折叠椅，公元前 1333—公元前 1323 年。
+  mentions: 1
+  status: candidate
+  figures:
+  - 图2.07
+- name: 拉丁美洲早期文化
+  name_en: ''
+  names_in_text:
+  - 拉丁美洲早期文化
+  type_hint: procedure
+  hint_by:
+  - 词尾「文化」
+  segments:
+  - c02.s09.p02
+  lines:
+  - 272
+  sample_sentence: 在中美洲，起源于约公元前1400年的奥尔梅克（Olmec）文化因生产玉、黑曜石和磁铁矿制成的奢侈手工艺品而闻名。
+  mentions: 1
+  status: candidate
+  figures: []
+- name: 摩亨佐达罗
+  name_en: Mohenjo-Daro
+  names_in_text:
+  - 摩亨佐达罗
+  - Mohenjo-Daro
+  type_hint: person
+  hint_by:
+  - 中文名+括号英文名
+  segments:
+  - c02.s06.p02
+  lines:
+  - 183
+  sample_sentence: 在该地区发现了自石器时代以来各个时期的早期工具，从而为公元前5000年左右农耕聚居的出现奠定了基础。
+  mentions: 1
+  status: candidate
+  figures: []
+- name: 斯坦利·艾尔彭
+  name_en: Stanley Alpern
+  names_in_text:
+  - 斯坦利·艾尔彭
+  - Stanley Alpern
+  type_hint: person
+  hint_by:
+  - 中文名+括号英文名
+  segments:
+  - c02.s11.p01
+  lines:
+  - 290
+  sample_sentence: '克莱夫·庞廷的《世界历史：新观点》（World History: A New Perspective）以及玛丽琳·斯托克斯塔德的《艺术史》（Art Histor'
+  mentions: 1
+  status: candidate
+  figures: []
+- name: 新月沃地
+  name_en: Fertile Crescent
+  names_in_text:
+  - 新月沃地
+  - Fertile Crescent
+  type_hint: person
+  hint_by:
+  - 中文名+括号英文名
+  segments:
+  - c02.s03.p01
+  lines:
+  - 95
+  sample_sentence: 定居于包括美索不达米亚的新月沃地（Fertile Crescent）的其他民族中包括腓尼基人（Phoenicians）。
+  mentions: 1
+  status: candidate
+  figures: []
+- name: 新王朝时期
+  name_en: ''
+  names_in_text:
+  - 新王朝时期
+  type_hint: term
+  hint_by:
+  - 词尾「时期」
+  segments:
+  - c02.s04.p08
+  lines:
+  - 142
+  sample_sentence: 埃及也因玻璃制造而闻名。
+  mentions: 1
+  status: candidate
+  figures: []
+- name: 新石器文化
+  name_en: ''
+  names_in_text:
+  - 新石器文化
+  type_hint: procedure
+  hint_by:
+  - 词尾「文化」
+  segments:
+  - c02.s07.p03
+  lines:
+  - 218
+  sample_sentence: 除了仰韶文化，黄河流域还存在其他类型的新石器文化。
+  mentions: 1
+  status: candidate
+  figures: []
+- name: 新石器时期
+  name_en: ''
+  names_in_text:
+  - 新石器时期
+  type_hint: term
+  hint_by:
+  - 词尾「时期」
+  segments:
+  - c02.s04.p10
+  lines:
+  - 146
+  sample_sentence: 在吉萨大金字塔附近，考古学家发现了属于王后赫特弗瑞丝（Hetepheres）——金字塔的建造者法老基奥普斯（Cheops，译者注：即法老胡夫）母亲的一套家具。
+  mentions: 1
+  status: candidate
+  figures: []
+- name: 早期北欧青铜时代
+  name_en: ''
+  names_in_text:
+  - 早期北欧青铜时代
+  type_hint: term
+  hint_by:
+  - 词尾「时代」
+  segments:
+  - c02.s11.p02
+  lines:
+  - 292
+  sample_sentence: Bronze Use"）为研究早期北欧青铜时代提供了有用的信息。
+  mentions: 1
+  status: candidate
+  figures: []
+- name: 早期新石器文化
+  name_en: ''
+  names_in_text:
+  - 早期新石器文化
+  type_hint: procedure
+  hint_by:
+  - 词尾「文化」
+  segments:
+  - c02.s07.p01
+  lines:
+  - 214
+  sample_sentence: 数量众多的新石器时代文化存在于现今的中国，其中最古老的是磁山文化和裴李岗文化，可追溯至约公元前7000年。
+  mentions: 1
+  status: candidate
+  figures: []
+- name: 早期青铜时代
+  name_en: ''
+  names_in_text:
+  - 早期青铜时代
+  type_hint: term
+  hint_by:
+  - 词尾「时代」
+  segments:
+  - c02.s07.p05
+  lines:
+  - 222
+  sample_sentence: 然而在商朝之前是二里头文化，即一个存在于公元前2000到公元前1500年间的早期青铜时代社会，位于华中北部的黄河附近地区。
+  mentions: 1
+  status: candidate
+  figures: []
+- name: 昌胡达罗
+  name_en: Chanhu-Daro
+  names_in_text:
+  - 昌胡达罗
+  - Chanhu-Daro
+  type_hint: person
+  hint_by:
+  - 中文名+括号英文名
+  segments:
+  - c02.s06.p02
+  lines:
+  - 183
+  sample_sentence: 在该地区发现了自石器时代以来各个时期的早期工具，从而为公元前5000年左右农耕聚居的出现奠定了基础。
+  mentions: 1
+  status: candidate
+  figures: []
+- name: 来描述商朝时期
+  name_en: ''
+  names_in_text:
+  - 来描述商朝时期
+  type_hint: term
+  hint_by:
+  - 词尾「时期」
+  segments:
+  - c02.s07.p09
+  lines:
+  - 230
+  sample_sentence: 石犁、锹和镰刀被广泛应用于农耕，而青铜则被赋予多重用途，最重要的是用于武器和适配战车的挽具。
+  mentions: 1
+  status: candidate
+  figures: []
+- name: 楔形
+  name_en: ''
+  names_in_text:
+  - 楔形
+  type_hint: term
+  hint_by:
+  - 引号内术语
+  segments:
+  - c02.s02.p11
+  lines:
+  - 39
+  sample_sentence: 苏美尔人以众多的发明而闻名，但其中最重要的还是楔形文字的发明。
+  mentions: 1
+  status: candidate
+  figures: []
+- name: 楔形文字
+  name_en: ''
+  names_in_text:
+  - 楔形文字
+  type_hint: term
+  hint_by:
+  - 引号内术语
+  segments:
+  - c02.s02.p11
+  lines:
+  - 39
+  sample_sentence: 苏美尔人以众多的发明而闻名，但其中最重要的还是楔形文字的发明。
+  mentions: 1
+  status: candidate
+  figures: []
+- name: 楷书
+  name_en: ''
+  names_in_text:
+  - 楷书
+  type_hint: term
+  hint_by:
+  - 引号内术语
+  segments:
+  - c02.s08.p01
+  lines:
+  - 266
+  sample_sentence: 中文作为一种语标文字系统得以发展，这意味着每个文字都代表一种不同的东西，不是代表一个物体就是代表一个语法要素。
+  mentions: 1
+  status: candidate
+  figures: []
+- name: 比布鲁斯国王阿希雷姆石棺
+  name_en: ''
+  names_in_text:
+  - 比布鲁斯国王阿希雷姆石棺
+  type_hint: work
+  hint_by:
+  - 图版图2.06
+  segments: []
+  lines:
+  - 119
+  sample_sentence: 比布鲁斯国王阿希雷姆石棺，石灰岩制，刻有腓尼基铭文，公元前 10 世纪。版权信息：The Art Archive/Alamy
+  mentions: 1
+  status: candidate
+  figures:
+  - 图2.06
+- name: 民族中包括腓尼基人
+  name_en: Phoenicians
+  names_in_text:
+  - 民族中包括腓尼基人
+  - Phoenicians
+  type_hint: term
+  hint_by:
+  - 中文名+括号英文名
+  segments:
+  - c02.s03.p01
+  lines:
+  - 95
+  sample_sentence: 定居于包括美索不达米亚的新月沃地（Fertile Crescent）的其他民族中包括腓尼基人（Phoenicians）。
+  mentions: 1
+  status: candidate
+  figures: []
+- name: 法老图坦卡蒙
+  name_en: Tutankhamen
+  names_in_text:
+  - 法老图坦卡蒙
+  - Tutankhamen
+  type_hint: term
+  hint_by:
+  - 中文名+括号英文名
+  segments:
+  - c02.s04.p11
+  lines:
+  - 148
+  sample_sentence: 在王后赫特弗瑞丝生活的第四王朝（公元前2686—公元前2613年）和法老图坦卡蒙（Tutankhamen）统治的新王朝（公元前1333— 公元前1323年）之间
+  mentions: 1
+  status: candidate
+  figures: []
+- name: 波斯人统治时代
+  name_en: ''
+  names_in_text:
+  - 波斯人统治时代
+  type_hint: term
+  hint_by:
+  - 词尾「时代」
+  segments:
+  - c02.s03.p01
+  lines:
+  - 95
+  sample_sentence: 定居于包括美索不达米亚的新月沃地（Fertile Crescent）的其他民族中包括腓尼基人（Phoenicians）。
+  mentions: 1
+  status: candidate
+  figures: []
+- name: 泰尔
+  name_en: Tyre
+  names_in_text:
+  - 泰尔
+  - Tyre
+  type_hint: term
+  hint_by:
+  - 中文名+括号英文名
+  segments:
+  - c02.s03.p01
+  lines:
+  - 95
+  sample_sentence: 定居于包括美索不达米亚的新月沃地（Fertile Crescent）的其他民族中包括腓尼基人（Phoenicians）。
+  mentions: 1
+  status: candidate
+  figures: []
+- name: 爱琴海文明时期
+  name_en: ''
+  names_in_text:
+  - 爱琴海文明时期
+  type_hint: term
+  hint_by:
+  - 词尾「时期」
+  segments:
+  - c02.s05.p01
+  lines:
+  - 169
+  sample_sentence: 公元前3000年到公元前1000年间，出现在爱琴海附近的文明包含了基克拉迪群岛及其他岛屿、克里特岛和希腊大陆。
+  mentions: 1
+  status: candidate
+  figures: []
+- name: 特殊地区
+  name_en: ''
+  names_in_text:
+  - 特殊地区
+  type_hint: place
+  hint_by:
+  - 地名后缀「地区」
+  segments:
+  - c02.s07.p02
+  lines:
+  - 216
+  sample_sentence: 陶器制造是仰韶文化的一项核心活动，对西安东部半坡文化村落的发掘显示，这里曾存在一个致力于陶瓷制造的特殊地区。
+  mentions: 1
+  status: candidate
+  figures: []
+- name: 王后赫特弗瑞丝
+  name_en: Hetepheres
+  names_in_text:
+  - 王后赫特弗瑞丝
+  - Hetepheres
+  type_hint: term
+  hint_by:
+  - 中文名+括号英文名
+  segments:
+  - c02.s04.p10
+  lines:
+  - 146
+  sample_sentence: 在吉萨大金字塔附近，考古学家发现了属于王后赫特弗瑞丝（Hetepheres）——金字塔的建造者法老基奥普斯（Cheops，译者注：即法老胡夫）母亲的一套家具。
+  mentions: 1
+  status: candidate
+  figures: []
+- name: 瓮棺
+  name_en: Umfield
+  names_in_text:
+  - 瓮棺
+  - Umfield
+  type_hint: term
+  hint_by:
+  - 中文名+括号英文名
+  segments:
+  - c02.s09.p08
+  lines:
+  - 284
+  sample_sentence: 斯堪的纳维亚人还专门从欧洲中部和东部进口了金属锅和马具。
+  mentions: 1
+  status: candidate
+  figures: []
+- name: 瓮棺文化时期
+  name_en: ''
+  names_in_text:
+  - 瓮棺文化时期
+  type_hint: term
+  hint_by:
+  - 词尾「时期」
+  segments:
+  - c02.s09.p08
+  lines:
+  - 284
+  sample_sentence: 斯堪的纳维亚人还专门从欧洲中部和东部进口了金属锅和马具。
+  mentions: 1
+  status: candidate
+  figures: []
+- name: 甲骨文
+  name_en: ''
+  names_in_text:
+  - 甲骨文
+  type_hint: work
+  hint_by:
+  - 图版图2.11
+  segments: []
+  lines:
+  - 260
+  sample_sentence: 甲骨文，商朝，中国。
+  mentions: 1
+  status: candidate
+  figures:
+  - 图2.11
+- name: 真书
+  name_en: ''
+  names_in_text:
+  - 真书
+  type_hint: term
+  hint_by:
+  - 引号内术语
+  segments:
+  - c02.s08.p01
+  lines:
+  - 266
+  sample_sentence: 中文作为一种语标文字系统得以发展，这意味着每个文字都代表一种不同的东西，不是代表一个物体就是代表一个语法要素。
+  mentions: 1
+  status: candidate
+  figures: []
+- name: 知识文化
+  name_en: ''
+  names_in_text:
+  - 知识文化
+  type_hint: procedure
+  hint_by:
+  - 词尾「文化」
+  segments:
+  - c02.s07.p15
+  lines:
+  - 250
+  sample_sentence: 在周代，皇权和豪族的统治都陷入了崩塌。
+  mentions: 1
+  status: candidate
+  figures: []
+- name: 石器时代洞穴
+  name_en: ''
+  names_in_text:
+  - 石器时代洞穴
+  type_hint: place
+  hint_by:
+  - 地名后缀「洞穴」
+  segments:
+  - c02.s05.p04
+  lines:
+  - 175
+  sample_sentence: 爱琴海人日常使用铜制物品，如手工工具、饮水杯以及包括能够蒸煮整头羊的大锅在内的烹饪器具。
+  mentions: 1
+  status: candidate
+  figures: []
+- name: 磁山文化
+  name_en: ''
+  names_in_text:
+  - 磁山文化
+  type_hint: procedure
+  hint_by:
+  - 词尾「文化」
+  segments:
+  - c02.s07.p01
+  lines:
+  - 214
+  sample_sentence: 数量众多的新石器时代文化存在于现今的中国，其中最古老的是磁山文化和裴李岗文化，可追溯至约公元前7000年。
+  mentions: 1
+  status: candidate
+  figures: []
+- name: 祭祀体
+  name_en: ''
+  names_in_text:
+  - 祭祀体
+  type_hint: term
+  hint_by:
+  - 引号内术语
+  segments:
+  - c02.s04.p05
+  lines:
+  - 136
+  sample_sentence: 然而，埃及人发展了一种与苏美尔人相比更实用的记录书写方式。
+  mentions: 1
+  status: candidate
+  figures: []
+- name: 纸莎草纸
+  name_en: ''
+  names_in_text:
+  - 纸莎草纸
+  type_hint: term
+  hint_by:
+  - 引号内术语
+  segments:
+  - c02.s04.p05
+  lines:
+  - 136
+  sample_sentence: 然而，埃及人发展了一种与苏美尔人相比更实用的记录书写方式。
+  mentions: 1
+  status: candidate
+  figures: []
+- name: 线形文字A
+  name_en: ''
+  names_in_text:
+  - 线形文字A
+  type_hint: term
+  hint_by:
+  - 引号内术语
+  segments:
+  - c02.s05.p05
+  lines:
+  - 177
+  sample_sentence: 爱琴海文明确曾拥有一个文字系统，即克里特线形文字（Cretan script），但是至今还没有被破译。
+  mentions: 1
+  status: candidate
+  figures: []
+- name: 线形文字B
+  name_en: ''
+  names_in_text:
+  - 线形文字B
+  type_hint: term
+  hint_by:
+  - 引号内术语
+  segments:
+  - c02.s05.p05
+  lines:
+  - 177
+  sample_sentence: 爱琴海文明确曾拥有一个文字系统，即克里特线形文字（Cretan script），但是至今还没有被破译。
+  mentions: 1
+  status: candidate
+  figures: []
+- name: 统治时期
+  name_en: ''
+  names_in_text:
+  - 统治时期
+  type_hint: term
+  hint_by:
+  - 词尾「时期」
+  segments:
+  - c02.s02.p20
+  lines:
+  - 63
+  sample_sentence: 最早的硬币之一铸造于公元前560年到公元前546年间的吕底亚国王克利萨斯王（Croesus）统治时期，它描绘了一头牛和一头狮子面对面的情景（图2.04）。
+  mentions: 1
+  status: candidate
+  figures: []
+- name: 罗马时期
+  name_en: ''
+  names_in_text:
+  - 罗马时期
+  type_hint: term
+  hint_by:
+  - 词尾「时期」
+  segments:
+  - c02.s02.p23
+  lines:
+  - 91
+  sample_sentence: 公元前539年，居鲁士大帝（Cyrus the Great）发动战争，波斯人征服了巴比伦。
+  mentions: 1
+  status: candidate
+  figures: []
+- name: 美索不达米亚文化
+  name_en: ''
+  names_in_text:
+  - 美索不达米亚文化
+  type_hint: procedure
+  hint_by:
+  - 词尾「文化」
+  segments:
+  - c02.s06.p05
+  lines:
+  - 200
+  sample_sentence: 在印度河流域工作的考古学家们发掘出了手工艺工坊的遗迹，包括陶瓷窑炉、染色用的染料桶，以及金属工、首饰工劳作的遗迹。
+  mentions: 1
+  status: candidate
+  figures: []
+- name: 腓尼基文化
+  name_en: ''
+  names_in_text:
+  - 腓尼基文化
+  type_hint: procedure
+  hint_by:
+  - 词尾「文化」
+  segments:
+  - c02.s03.p01
+  lines:
+  - 95
+  sample_sentence: 定居于包括美索不达米亚的新月沃地（Fertile Crescent）的其他民族中包括腓尼基人（Phoenicians）。
+  mentions: 1
+  status: candidate
+  figures: []
+- name: 自石器时代
+  name_en: ''
+  names_in_text:
+  - 自石器时代
+  type_hint: term
+  hint_by:
+  - 词尾「时代」
+  segments:
+  - c02.s06.p02
+  lines:
+  - 183
+  sample_sentence: 在该地区发现了自石器时代以来各个时期的早期工具，从而为公元前5000年左右农耕聚居的出现奠定了基础。
+  mentions: 1
+  status: candidate
+  figures: []
+- name: 色列部分地区
+  name_en: ''
+  names_in_text:
+  - 色列部分地区
+  type_hint: place
+  hint_by:
+  - 地名后缀「地区」
+  segments:
+  - c02.s03.p01
+  lines:
+  - 95
+  sample_sentence: 定居于包括美索不达米亚的新月沃地（Fertile Crescent）的其他民族中包括腓尼基人（Phoenicians）。
+  mentions: 1
+  status: candidate
+  figures: []
+- name: 苏美尔圆柱印章
+  name_en: ''
+  names_in_text:
+  - 苏美尔圆柱印章
+  type_hint: work
+  hint_by:
+  - 图版图2.03
+  segments: []
+  lines:
+  - 71
+  sample_sentence: 苏美尔圆柱印章，公元前2350—公元前2150年及现代印记。
+  mentions: 1
+  status: candidate
+  figures:
+  - 图2.03
+- name: 苏美尔文（Sumerian）和阿卡德文（Akkadian）双语楔形铭文
+  name_en: ''
+  names_in_text:
+  - 苏美尔文（Sumerian）和阿卡德文（Akkadian）双语楔形铭文
+  type_hint: work
+  hint_by:
+  - 图版图2.02
+  segments: []
+  lines:
+  - 46
+  sample_sentence: 苏美尔文（Sumerian）和阿卡德文（Akkadian）双语楔形铭文，美索不达米亚，巴比伦，公元前4世纪至公元前1世纪。
+  mentions: 1
+  status: candidate
+  figures:
+  - 图2.02
+- name: 范铸法
+  name_en: ''
+  names_in_text:
+  - 范铸法
+  type_hint: term
+  hint_by:
+  - 引号内术语
+  segments:
+  - c02.s07.p06
+  lines:
+  - 224
+  sample_sentence: 考古学家在二里头发现了青铜工坊，表明那些青铜器是在现场进行浇铸的。
+  mentions: 1
+  status: candidate
+  figures: []
+- name: 莎拉·艾伦
+  name_en: Sarah Allan
+  names_in_text:
+  - 莎拉·艾伦
+  - Sarah Allan
+  type_hint: person
+  hint_by:
+  - 中文名+括号英文名
+  segments:
+  - c02.s11.p01
+  lines:
+  - 290
+  sample_sentence: '克莱夫·庞廷的《世界历史：新观点》（World History: A New Perspective）以及玛丽琳·斯托克斯塔德的《艺术史》（Art Histor'
+  mentions: 1
+  status: candidate
+  figures: []
+- name: 萨巴特克
+  name_en: Zapotec
+  names_in_text:
+  - 萨巴特克
+  - Zapotec
+  type_hint: term
+  hint_by:
+  - 中文名+括号英文名
+  segments:
+  - c02.s09.p02
+  lines:
+  - 272
+  sample_sentence: 在中美洲，起源于约公元前1400年的奥尔梅克（Olmec）文化因生产玉、黑曜石和磁铁矿制成的奢侈手工艺品而闻名。
+  mentions: 1
+  status: candidate
+  figures: []
+- name: 褐色雕像证明印度河流
+  name_en: ''
+  names_in_text:
+  - 褐色雕像证明印度河流
+  type_hint: place
+  hint_by:
+  - 地名后缀「河流」
+  segments:
+  - c02.s06.p04
+  lines:
+  - 198
+  sample_sentence: 许多印章上的标记似乎是尚未破译的文字，迄今为止，仅确定了400到600个字符。
+  mentions: 1
+  status: candidate
+  figures: []
+- name: 西安东部半坡文化
+  name_en: ''
+  names_in_text:
+  - 西安东部半坡文化
+  type_hint: procedure
+  hint_by:
+  - 词尾「文化」
+  segments:
+  - c02.s07.p02
+  lines:
+  - 216
+  sample_sentence: 陶器制造是仰韶文化的一项核心活动，对西安东部半坡文化村落的发掘显示，这里曾存在一个致力于陶瓷制造的特殊地区。
+  mentions: 1
+  status: candidate
+  figures: []
+- name: 西部地区
+  name_en: ''
+  names_in_text:
+  - 西部地区
+  type_hint: place
+  hint_by:
+  - 地名后缀「地区」
+  segments:
+  - c02.s03.p01
+  lines:
+  - 95
+  sample_sentence: 定居于包括美索不达米亚的新月沃地（Fertile Crescent）的其他民族中包括腓尼基人（Phoenicians）。
+  mentions: 1
+  status: candidate
+  figures: []
+- name: 西顿
+  name_en: Sidon
+  names_in_text:
+  - 西顿
+  - Sidon
+  type_hint: term
+  hint_by:
+  - 中文名+括号英文名
+  segments:
+  - c02.s03.p01
+  lines:
+  - 95
+  sample_sentence: 定居于包括美索不达米亚的新月沃地（Fertile Crescent）的其他民族中包括腓尼基人（Phoenicians）。
+  mentions: 1
+  status: candidate
+  figures: []
+- name: 规范
+  name_en: ''
+  names_in_text:
+  - 规范
+  type_hint: term
+  hint_by:
+  - 引号内术语
+  segments:
+  - c02.s08.p01
+  lines:
+  - 266
+  sample_sentence: 中文作为一种语标文字系统得以发展，这意味着每个文字都代表一种不同的东西，不是代表一个物体就是代表一个语法要素。
+  mentions: 1
+  status: candidate
+  figures: []
+- name: 谓城邦
+  name_en: ''
+  names_in_text:
+  - 谓城邦
+  type_hint: place
+  hint_by:
+  - 地名后缀「邦」
+  segments:
+  - c02.s02.p07
+  lines:
+  - 31
+  sample_sentence: 约从公元前4000年延续至公元前3100年的乌鲁克文化（Uruk）与早期苏美尔文明有重叠之处。
+  mentions: 1
+  status: candidate
+  figures: []
+- name: 边界地区
+  name_en: ''
+  names_in_text:
+  - 边界地区
+  type_hint: place
+  hint_by:
+  - 地名后缀「地区」
+  segments:
+  - c02.s02.p07
+  lines:
+  - 31
+  sample_sentence: 约从公元前4000年延续至公元前3100年的乌鲁克文化（Uruk）与早期苏美尔文明有重叠之处。
+  mentions: 1
+  status: candidate
+  figures: []
+- name: 过奥贝德文明
+  name_en: Ubaid
+  names_in_text:
+  - 过奥贝德文明
+  - Ubaid
+  type_hint: term
+  hint_by:
+  - 中文名+括号英文名
+  segments:
+  - c02.s02.p02
+  lines:
+  - 13
+  sample_sentence: 归于“文明”概念下的生活方式首次出现于底格里斯河和幼发拉底河附近的美索不达米亚，即现今叙利亚和土耳其的一部分以及伊拉克的大部分地区。
+  mentions: 1
+  status: candidate
+  figures: []
+- name: 迈锡尼
+  name_en: Mycenaean
+  names_in_text:
+  - 迈锡尼
+  - Mycenaean
+  type_hint: term
+  hint_by:
+  - 中文名+括号英文名
+  segments:
+  - c02.s05.p01
+  lines:
+  - 169
+  sample_sentence: 公元前3000年到公元前1000年间，出现在爱琴海附近的文明包含了基克拉迪群岛及其他岛屿、克里特岛和希腊大陆。
+  mentions: 1
+  status: candidate
+  figures: []
+- name: 近东地区
+  name_en: ''
+  names_in_text:
+  - 近东地区
+  type_hint: place
+  hint_by:
+  - 地名后缀「地区」
+  segments:
+  - c02.s09.p04
+  lines:
+  - 276
+  sample_sentence: 一些学者认为，农业从近东地区传到非洲，中间可能途经埃及。
+  mentions: 1
+  status: candidate
+  figures: []
+- name: 通过海路传到沿海地区
+  name_en: ''
+  names_in_text:
+  - 通过海路传到沿海地区
+  type_hint: place
+  hint_by:
+  - 地名后缀「地区」
+  segments:
+  - c02.s09.p05
+  lines:
+  - 278
+  sample_sentence: 虽然对非洲冶铁的起源还没有形成一致的意见，学界普遍认为非洲直接从石器时代跨越到了铁器时代，其间生产了一些铜或青铜手工艺品。
+  mentions: 1
+  status: candidate
+  figures: []
+- name: 重要地区
+  name_en: ''
+  names_in_text:
+  - 重要地区
+  type_hint: place
+  hint_by:
+  - 地名后缀「地区」
+  segments:
+  - c02.s09.p07
+  lines:
+  - 282
+  sample_sentence: 与非洲不同，欧洲的青铜时代是以工具发展为代表的。
+  mentions: 1
+  status: candidate
+  figures: []
+- name: 铁加工技术
+  name_en: ''
+  names_in_text:
+  - 铁加工技术
+  type_hint: procedure
+  hint_by:
+  - 词尾「技术」
+  segments:
+  - c02.s09.p06
+  lines:
+  - 280
+  sample_sentence: 不同的社会中，冶铁匠和铁匠拥有不同的社会地位。
+  mentions: 1
+  status: candidate
+  figures: []
+- name: 雅典三排桨座战船
+  name_en: ''
+  names_in_text:
+  - 雅典三排桨座战船
+  type_hint: work
+  hint_by:
+  - 图版图2.05
+  segments: []
+  lines:
+  - 98
+  sample_sentence: 雅典三排桨座战船，浅浮雕，希腊，公元前400年。
+  mentions: 1
+  status: candidate
+  figures:
+  - 图2.05
+- name: 青铜方鼎
+  name_en: ''
+  names_in_text:
+  - 青铜方鼎
+  type_hint: work
+  hint_by:
+  - 图版图2.10
+  segments: []
+  lines:
+  - 238
+  sample_sentence: 青铜方鼎，商朝，公元前 16 世纪。
+  mentions: 1
+  status: candidate
+  figures:
+  - 图2.10
+- name: 非洲地区
+  name_en: ''
+  names_in_text:
+  - 非洲地区
+  type_hint: place
+  hint_by:
+  - 地名后缀「地区」
+  segments:
+  - c02.s11.p01
+  lines:
+  - 290
+  sample_sentence: '克莱夫·庞廷的《世界历史：新观点》（World History: A New Perspective）以及玛丽琳·斯托克斯塔德的《艺术史》（Art Histor'
+  mentions: 1
+  status: candidate
+  figures: []
+- name: 饕餮
+  name_en: ''
+  names_in_text:
+  - 饕餮
+  type_hint: term
+  hint_by:
+  - 引号内术语
+  segments:
+  - c02.s07.p09
+  lines:
+  - 230
+  sample_sentence: 石犁、锹和镰刀被广泛应用于农耕，而青铜则被赋予多重用途，最重要的是用于武器和适配战车的挽具。
+  mentions: 1
+  status: candidate
+  figures: []
+- name: 黄河流
+  name_en: ''
+  names_in_text:
+  - 黄河流
+  type_hint: place
+  hint_by:
+  - 地名后缀「河流」
+  segments:
+  - c02.s07.p04
+  lines:
+  - 220
+  sample_sentence: 龙山文化是黄河流域最晚的新石器时代文化。
+  mentions: 1
+  status: candidate
+  figures: []
+- name: 黄河附近地区
+  name_en: ''
+  names_in_text:
+  - 黄河附近地区
+  type_hint: place
+  hint_by:
+  - 地名后缀「地区」
+  segments:
+  - c02.s07.p05
+  lines:
+  - 222
+  sample_sentence: 然而在商朝之前是二里头文化，即一个存在于公元前2000到公元前1500年间的早期青铜时代社会，位于华中北部的黄河附近地区。
+  mentions: 1
+  status: candidate
+  figures: []
+- name: 黎凡特人
+  name_en: Levantine
+  names_in_text:
+  - 黎凡特人
+  - Levantine
+  type_hint: term
+  hint_by:
+  - 中文名+括号英文名
+  segments:
+  - c02.s05.p02
+  lines:
+  - 171
+  sample_sentence: 该地区早期的工匠徒手制作陶器，用斧子、凿子等塑形工具磨制石器。
+  mentions: 1
+  status: candidate
+  figures: []
+- name: 黏土牛车模型
+  name_en: ''
+  names_in_text:
+  - 黏土牛车模型
+  type_hint: work
+  hint_by:
+  - 图版图2.09
+  segments: []
+  lines:
+  - 206
+  sample_sentence: 黏土牛车模型，摩亨佐达罗，印度河流域文明，约公元前2400年。
+  mentions: 1
+  status: candidate
+  figures:
+  - 图2.09

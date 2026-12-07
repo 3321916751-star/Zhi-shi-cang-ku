@@ -1,0 +1,32 @@
+# 证据表 · tnca-decline
+# 生成：scripts/build_evidence.py（evidence_id / source_id / source_span / original_quote 不要手改）
+# 手填：field =「<字段组>/<项目>」，claim_scope = 五级之一
+# 空 field 或空 claim_scope 视为未登记，check_evidence.py 报 E。
+schema_version: 1
+kind: evidence-table
+ku_id: institutions/tnca-decline.md
+ku_type: institution
+doc_id: ch29-latin-america-caribbean
+independence_group: book_ch29-latin-america-caribbean
+evidence:
+- evidence_id: evd-tnca-decline-001
+  field: 创作过程/支持
+  source_id: ch29-latin-america-caribbean
+  source_span: L224
+  original_quote: 工厂得到了卡兰萨总统的无条件支持。
+  claim_scope: basic_fact
+  accessed_date: null
+- evidence_id: evd-tnca-decline-002
+  field: 创作过程/转变
+  source_id: ch29-latin-america-caribbean
+  source_span: L224
+  original_quote: 虽然TNCA继续设计并生产了包括B系列和E系列在内的一些新机型，但也开始拷贝外国飞机机型，并将进口发动机用于自己原有的机型中。
+  claim_scope: basic_fact
+  accessed_date: null
+- evidence_id: evd-tnca-decline-003
+  field: 创作过程/关闭
+  source_id: ch29-latin-america-caribbean
+  source_span: L224
+  original_quote: 到1940年工厂关闭时，政府关停了本国飞机的生产，并恢复了之前购买进口飞机的政策。
+  claim_scope: basic_fact
+  accessed_date: null

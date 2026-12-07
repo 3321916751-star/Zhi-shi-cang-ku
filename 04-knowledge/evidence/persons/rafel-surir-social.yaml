@@ -1,0 +1,39 @@
+# 证据表 · rafel-surir-social
+# 生成：scripts/build_evidence.py（evidence_id / source_id / source_span / original_quote 不要手改）
+# 手填：field =「<字段组>/<项目>」，claim_scope = 五级之一
+# 空 field 或空 claim_scope 视为未登记，check_evidence.py 报 E。
+schema_version: 1
+kind: evidence-table
+ku_id: persons/rafel-surir-social.md
+ku_type: person
+doc_id: ch29-latin-america-caribbean
+independence_group: book_ch29-latin-america-caribbean
+evidence:
+- evidence_id: evd-rafel-surir-social-001
+  field: 基本信息/身份
+  source_id: ch29-latin-america-caribbean
+  source_span: L98
+  original_quote: 1921年，马萨格尔聘请画家兼作家拉斐尔·安吉尔·萨里斯（Rafael Angel Suris，生卒不详）担任《社交》杂志的助理艺术总监，并负责版面设计。
+  claim_scope: basic_fact
+  accessed_date: null
+- evidence_id: evd-rafel-surir-social-002
+  field: 创作过程/创新
+  source_id: ch29-latin-america-caribbean
+  source_span: L98
+  original_quote: 萨里斯的诸多创新设计之一便是为目录设 计了各种主题。
+  claim_scope: basic_fact
+  accessed_date: null
+- evidence_id: evd-rafel-surir-social-003
+  field: 创作过程/星座
+  source_id: ch29-latin-america-caribbean
+  source_span: L98
+  original_quote: 在以十二星座为主题的系列设计中，他增加了一些小幅钢笔画，画中裸女飘动的长发触及页边空白处，暗示了与新艺术运动的内在联系。
+  claim_scope: basic_fact
+  accessed_date: null
+- evidence_id: evd-rafel-surir-social-004
+  field: 创作过程/去向
+  source_id: ch29-latin-america-caribbean
+  source_span: L98
+  original_quote: 在《社交》任职几年后，萨里斯移居纽约，成为了《时尚芭莎》（Harper's Bazaar）和其他出版物的设计师。
+  claim_scope: basic_fact
+  accessed_date: null

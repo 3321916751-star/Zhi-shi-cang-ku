@@ -1,0 +1,39 @@
+# 证据表 · h-n-werkman
+# 生成：scripts/build_evidence.py（evidence_id / source_id / source_span / original_quote 不要手改）
+# 手填：field =「<字段组>/<项目>」，claim_scope = 五级之一
+# 空 field 或空 claim_scope 视为未登记，check_evidence.py 报 E。
+schema_version: 1
+kind: evidence-table
+ku_id: persons/h-n-werkman.md
+ku_type: person
+doc_id: ch24-western-southern-europe
+independence_group: book_ch24-western-southern-europe
+evidence:
+- evidence_id: evd-h-n-werkman-001
+  field: 基本信息/身份
+  source_id: ch24-western-southern-europe
+  source_span: L346
+  original_quote: 昂德里克·尼古拉斯·沃克曼（Hendrik Nicolaas Werkman, 1882—1945）——与其说他是一个设计师，不如说他是一个艺术家与印刷工人——就是一个出色的例子。
+  claim_scope: basic_fact
+  accessed_date: null
+- evidence_id: evd-h-n-werkman-002
+  field: 创作过程/刊物
+  source_id: ch24-western-southern-europe
+  source_span: L348
+  original_quote: 沃克曼的坚强后盾是他在常规印刷品设计方面的丰富经验——结婚证和出生证、宣传册、信笺、海报等等，因此1923年他开始出版一种小杂志，英文名为《下一个电话》（The Next Call）。
+  claim_scope: basic_fact
+  accessed_date: null
+- evidence_id: evd-h-n-werkman-003
+  field: 创作过程/方法
+  source_id: ch24-western-southern-europe
+  source_span: L348
+  original_quote: 他将线性文本与铅字盘里字体和元素富有表现力的构成形态结合，以字母大小、粗细和位置的变换创造出一种崭新的设计。
+  claim_scope: basic_fact
+  accessed_date: null
+- evidence_id: evd-h-n-werkman-004
+  field: 创作过程/立场
+  source_id: ch24-western-southern-europe
+  source_span: L350
+  original_quote: 他还特意突出手工印制的不完美之处，而对机械复制的清晰度并不感兴趣（彩图 22）。
+  claim_scope: basic_fact
+  accessed_date: null

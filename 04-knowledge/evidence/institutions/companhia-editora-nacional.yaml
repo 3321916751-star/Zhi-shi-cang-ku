@@ -1,0 +1,32 @@
+# 证据表 · companhia-editora-nacional
+# 生成：scripts/build_evidence.py（evidence_id / source_id / source_span / original_quote 不要手改）
+# 手填：field =「<字段组>/<项目>」，claim_scope = 五级之一
+# 空 field 或空 claim_scope 视为未登记，check_evidence.py 报 E。
+schema_version: 1
+kind: evidence-table
+ku_id: institutions/companhia-editora-nacional.md
+ku_type: institution
+doc_id: ch29-latin-america-caribbean
+independence_group: book_ch29-latin-america-caribbean
+evidence:
+- evidence_id: evd-companhia-editora-nacional-001
+  field: 创作过程/创办
+  source_id: ch29-latin-america-caribbean
+  source_span: L563
+  original_quote: 在短短几年之内，蒙泰罗·洛巴托在印刷设备上掷以重金，并在1926年左右，与另一个商业伙伴合作成立了国家出版公司（Companhia Editora Nacional），这是一家选题广泛出版不同领域书籍的出版社。
+  claim_scope: basic_fact
+  accessed_date: null
+- evidence_id: evd-companhia-editora-nacional-002
+  field: 创作过程/选题
+  source_id: ch29-latin-america-caribbean
+  source_span: L563
+  original_quote: 随着出版内容的拓展，蒙泰罗也拓展了封面设计任务所委托的艺术家的范畴。
+  claim_scope: basic_fact
+  accessed_date: null
+- evidence_id: evd-companhia-editora-nacional-003
+  field: 创作过程/幸免
+  source_id: ch29-latin-america-caribbean
+  source_span: L565
+  original_quote: 1930年前后，巴西书籍的印刷和设计陷入低谷，唯一幸免的是蒙泰罗·洛巴托的国家出版公司，这是他在自己的第一家出版公司蒙泰罗·洛巴托出版公司（Companhia Editora Monteiro Lobato）失败后创办的。
+  claim_scope: basic_fact
+  accessed_date: null

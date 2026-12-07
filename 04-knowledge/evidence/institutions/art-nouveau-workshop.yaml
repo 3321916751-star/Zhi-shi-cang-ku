@@ -1,0 +1,39 @@
+# 证据表 · art-nouveau-workshop
+# 生成：scripts/build_evidence.py（evidence_id / source_id / source_span / original_quote 不要手改）
+# 手填：field =「<字段组>/<项目>」，claim_scope = 五级之一
+# 空 field 或空 claim_scope 视为未登记，check_evidence.py 报 E。
+schema_version: 1
+kind: evidence-table
+ku_id: institutions/art-nouveau-workshop.md
+ku_type: institution
+doc_id: ch12-art-nouveau
+independence_group: book_ch12-art-nouveau
+evidence:
+- evidence_id: evd-art-nouveau-workshop-001
+  field: 题名/中文名
+  source_id: ch12-art-nouveau
+  source_span: L143
+  original_quote: 1898年， 他建起了一个设计家具和装饰艺术的工作室，门类包括地毯、纺织品、挂毯和陶瓷。
+  claim_scope: basic_fact
+  accessed_date: null
+- evidence_id: evd-art-nouveau-workshop-002
+  field: 创作过程/首席设计师
+  source_id: ch12-art-nouveau
+  source_span: L145
+  original_quote: 宾工作室中的三位首席设计师是曾在纽约为蒂芙尼工作的爱多尔德·卡拉那（Edouard Colonna, 1862—1948年）；乔治·德·弗赫(Georges de Feure, 1868—1928年），他是一位曾到巴黎学习艺术的荷兰画家；欧仁·盖拉德（Eugène Gaillard, 1862—1933年），他是法国的一名家具制造商。
+  claim_scope: basic_fact
+  accessed_date: null
+- evidence_id: evd-art-nouveau-workshop-003
+  field: 创作过程/设计语言
+  source_id: ch12-art-nouveau
+  source_span: L145
+  original_quote: 据卡拉那所说，“源自比利时人（凡·德·维尔德）的很有特色的弧线被宾吸收当作‘新艺术之家’的特有主题”。
+  claim_scope: source_claim
+  accessed_date: null
+- evidence_id: evd-art-nouveau-workshop-004
+  field: 创作过程/代表项目
+  source_id: ch12-art-nouveau
+  source_span: L147
+  original_quote: 受宾委托的三位设计师设计的家具在风格上很明显，这些家具是为了在宾1900年巴黎国际博览会上的新艺术之家展厅中展示的。
+  claim_scope: basic_fact
+  accessed_date: null

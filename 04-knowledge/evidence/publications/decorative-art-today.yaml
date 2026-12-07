@@ -1,0 +1,32 @@
+# 证据表 · decorative-art-today
+# 生成：scripts/build_evidence.py（evidence_id / source_id / source_span / original_quote 不要手改）
+# 手填：field =「<字段组>/<项目>」，claim_scope = 五级之一
+# 空 field 或空 claim_scope 视为未登记，check_evidence.py 报 E。
+schema_version: 1
+kind: evidence-table
+ku_id: publications/decorative-art-today.md
+ku_type: publication
+doc_id: ch22-france
+independence_group: book_ch22-france
+evidence:
+- evidence_id: evd-decorative-art-today-001
+  field: 基本信息/出版
+  source_id: ch22-france
+  source_span: L138
+  original_quote: 1925年装饰艺术博览会时，勒·柯布西耶出版了《今日装饰艺术》，这是一本收录《新精神》杂志过往论文的合集。
+  claim_scope: basic_fact
+  accessed_date: null
+- evidence_id: evd-decorative-art-today-002
+  field: 创作过程/主张
+  source_id: ch22-france
+  source_span: L138
+  original_quote: 他呼吁家具设计应该更多考虑人的需要，他赞扬传统办公家具，如文件柜和卷盖式书桌，将它们作为有效率的工具的范例。
+  claim_scope: basic_fact
+  accessed_date: null
+- evidence_id: evd-decorative-art-today-003
+  field: 创作过程/主张
+  source_id: ch22-france
+  source_span: L138
+  original_quote: 这些听起来很像阿道夫·卢斯，他将直截了当的英国设计与他的维也纳同行过度紧张的设计进行比较，勒·柯布西耶也赞美法国奢侈品制造商爱马仕生产的优雅而功能化的皮革商品。
+  claim_scope: basic_fact
+  accessed_date: null

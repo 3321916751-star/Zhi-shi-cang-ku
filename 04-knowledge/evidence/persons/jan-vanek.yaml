@@ -1,0 +1,32 @@
+# 证据表 · jan-vanek
+# 生成：scripts/build_evidence.py（evidence_id / source_id / source_span / original_quote 不要手改）
+# 手填：field =「<字段组>/<项目>」，claim_scope = 五级之一
+# 空 field 或空 claim_scope 视为未登记，check_evidence.py 报 E。
+schema_version: 1
+kind: evidence-table
+ku_id: persons/jan-vanek.md
+ku_type: person
+doc_id: ch25-central-eastern-europe
+independence_group: book_ch25-central-eastern-europe
+evidence:
+- evidence_id: evd-jan-vanek-001
+  field: 基本信息/身份
+  source_id: ch25-central-eastern-europe
+  source_span: L82
+  original_quote: 在布尔诺的工业园区，杨·瓦涅克（Jan Vaněk, 1891—1962）利用他在标准化住房生产上的经验，早在1924年便创建了现代家具的连续生产系统，为此他组建了一个面向大范围客户，生产标准化家具套装的家族性制造公司联盟，即工业化艺术工厂UP。
+  claim_scope: basic_fact
+  accessed_date: null
+- evidence_id: evd-jan-vanek-002
+  field: 创作过程/灵活性
+  source_id: ch25-central-eastern-europe
+  source_span: L82
+  original_quote: 家具由可变单元组成，强调最大限度的灵活性。
+  claim_scope: basic_fact
+  accessed_date: null
+- evidence_id: evd-jan-vanek-003
+  field: 创作过程/杂志
+  source_id: ch25-central-eastern-europe
+  source_span: L82
+  original_quote: 瓦涅克在1923年和1924年出版了杂志《房屋文化》（Bytová kultura）来补充其制造活动。
+  claim_scope: basic_fact
+  accessed_date: null

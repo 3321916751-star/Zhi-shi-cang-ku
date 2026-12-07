@@ -1,0 +1,25 @@
+# 证据表 · kandem-lamp
+# 生成：scripts/build_evidence.py（evidence_id / source_id / source_span / original_quote 不要手改）
+# 手填：field =「<字段组>/<项目>」，claim_scope = 五级之一
+# 空 field 或空 claim_scope 视为未登记，check_evidence.py 报 E。
+schema_version: 1
+kind: evidence-table
+ku_id: works/kandem-lamp.md
+ku_type: work
+doc_id: ch21-weimar-germany
+independence_group: book_ch21-weimar-germany
+evidence:
+- evidence_id: evd-kandem-lamp-001
+  field: 基本信息/设计者
+  source_id: ch21-weimar-germany
+  source_span: L304
+  original_quote: 莱比锡城的康汀·马修（Körting & Matthiesen）公司生产了布兰德的知名设计——床头灯“康登”（Kandem），这款灯具的高度与其他同类产品相似，灯罩与底座间的可旋转支架令使用者能够自由地变换灯光的照射角度（图21.18）。
+  claim_scope: basic_fact
+  accessed_date: null
+- evidence_id: evd-kandem-lamp-002
+  field: 评价与研究/定位
+  source_id: ch21-weimar-germany
+  source_span: L314
+  original_quote: 金属工作室生产的所有灯具都简洁明了且无装饰的形式，其中有使用金属灯罩的吊灯、磨砂玻璃制成的球形吸顶灯以及有着可调节臂杆的壁灯，最具革新意义的举措当属用玻璃浅盘组成灯具以便使其更接近天花板。
+  claim_scope: basic_fact
+  accessed_date: null

@@ -1,0 +1,39 @@
+# 证据表 · fuller-deployment-unit
+# 生成：scripts/build_evidence.py（evidence_id / source_id / source_span / original_quote 不要手改）
+# 手填：field =「<字段组>/<项目>」，claim_scope = 五级之一
+# 空 field 或空 claim_scope 视为未登记，check_evidence.py 报 E。
+schema_version: 1
+kind: evidence-table
+ku_id: works/fuller-deployment-unit.md
+ku_type: work
+doc_id: ch28-united-states
+independence_group: book_ch28-united-states
+evidence:
+- evidence_id: evd-fuller-deployment-unit-001
+  field: 创作过程/威奇塔
+  source_id: ch28-united-states
+  source_span: L426
+  original_quote: 富勒也继续发展他在家具设计方面的兴趣，开发了威奇塔住宅（Wichita House），这是一栋圆形的住宅，地板就像前面的“节能住宅”那样，从中间桅杆处悬空。
+  claim_scope: basic_fact
+  accessed_date: null
+- evidence_id: evd-fuller-deployment-unit-002
+  field: 创作过程/单元
+  source_id: ch28-united-states
+  source_span: L426
+  original_quote: 他还将一些从工业建筑中获得的设计原则用到1940年到1941年他与巴特勒制造公司（Butler Manufacturing Company）合作制造“节能部署单元”（Dymaxion Deployment Unit）中。
+  claim_scope: basic_fact
+  accessed_date: null
+- evidence_id: evd-fuller-deployment-unit-003
+  field: 创作过程/单元
+  source_id: ch28-united-states
+  source_span: L426
+  original_quote: “节能部署单元”的目的是将巴特勒公司的瓦楞钢板粮食储存箱改为单元房屋。
+  claim_scope: basic_fact
+  accessed_date: null
+- evidence_id: evd-fuller-deployment-unit-004
+  field: 创作过程/战时
+  source_id: ch28-united-states
+  source_span: L426
+  original_quote: 后来1000多个这样的房屋被设计出来作为战时的临时房屋，充当雷达站、医院和宿舍，直到钢材要被配置到更高优先级的项目上去后，它的生产才被缩减。
+  claim_scope: basic_fact
+  accessed_date: null

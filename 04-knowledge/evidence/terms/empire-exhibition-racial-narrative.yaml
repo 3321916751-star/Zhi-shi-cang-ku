@@ -1,0 +1,32 @@
+# 证据表 · empire-exhibition-racial-narrative
+# 生成：scripts/build_evidence.py（evidence_id / source_id / source_span / original_quote 不要手改）
+# 手填：field =「<字段组>/<项目>」，claim_scope = 五级之一
+# 空 field 或空 claim_scope 视为未登记，check_evidence.py 报 E。
+schema_version: 1
+kind: evidence-table
+ku_id: terms/empire-exhibition-racial-narrative.md
+ku_type: term
+doc_id: ch33-africa
+independence_group: book_ch33-africa
+evidence:
+- evidence_id: evd-empire-exhibition-racial-narrative-001
+  field: 创作过程/特权
+  source_id: ch33-africa
+  source_span: L288
+  original_quote: 詹尼弗·罗宾逊也指出，在某些地区展馆和声势浩大的非洲盛会等展览中所呈现的历史性描述里，赋予了白人一些特权，包括南非白人和英国人，而将非洲人作为国家发展的边缘化代表。
+  claim_scope: basic_fact
+  accessed_date: null
+- evidence_id: evd-empire-exhibition-racial-narrative-002
+  field: 创作过程/异国情调
+  source_id: ch33-africa
+  source_span: L288
+  original_quote: 这些描述构成了南非具有异国情调的过去，尽管如此，对于那些渴望有一次真实的非洲体验的游客们来说，南非依然能勾起他们的兴趣。
+  claim_scope: basic_fact
+  accessed_date: null
+- evidence_id: evd-empire-exhibition-racial-narrative-003
+  field: 创作过程/对比
+  source_id: ch33-africa
+  source_span: L288
+  original_quote: 从这一层面上来说，帝国展览与欧洲殖民展览的情况不相上下，不同的是，南非的黑人不是住在远离繁华区的殖民地的臣民，而是被所在地少数白人剥夺了作为合法公民权利的南非本土大多数居民。
+  claim_scope: basic_fact
+  accessed_date: null

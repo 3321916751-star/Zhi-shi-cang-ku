@@ -1,0 +1,25 @@
+# 证据表 · central-weaving-institute
+# 生成：scripts/build_evidence.py（evidence_id / source_id / source_span / original_quote 不要手改）
+# 手填：field =「<字段组>/<项目>」，claim_scope = 五级之一
+# 空 field 或空 claim_scope 视为未登记，check_evidence.py 报 E。
+schema_version: 1
+kind: evidence-table
+ku_id: institutions/central-weaving-institute.md
+ku_type: institution
+doc_id: ch34-asia-india-burma
+independence_group: book_ch34-asia-india-burma
+evidence:
+- evidence_id: evd-central-weaving-institute-001
+  field: 创作过程/标志
+  source_id: ch34-asia-india-burma
+  source_span: L59
+  original_quote: 哈弗尔也成立了这样一个训练中心，即中央纺织学院，这标志着他有关于印度手工业浪漫主义观点的确立，即印度的民族主义者们试图通过生产自己的产品来改变之前不得不屈服于英国商人的境况。
+  claim_scope: basic_fact
+  accessed_date: null
+- evidence_id: evd-central-weaving-institute-002
+  field: 创作过程/失败
+  source_id: ch34-asia-india-burma
+  source_span: L59
+  original_quote: 然而，1908年有关于飞梭织布机的推广并未如预想那样获得巨大的成功，上层社会的年轻人对织造已失去兴趣，而本土织户则认为织布机过于昂贵。
+  claim_scope: basic_fact
+  accessed_date: null

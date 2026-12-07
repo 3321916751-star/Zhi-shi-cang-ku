@@ -1,0 +1,46 @@
+# 证据表 · adolf-loos
+# 生成：scripts/build_evidence.py（evidence_id / source_id / source_span / original_quote 不要手改）
+# 手填：field =「<字段组>/<项目>」，claim_scope = 五级之一
+# 空 field 或空 claim_scope 视为未登记，check_evidence.py 报 E。
+schema_version: 1
+kind: evidence-table
+ku_id: persons/adolf-loos.md
+ku_type: person
+doc_id: ch12-art-nouveau
+independence_group: book_ch12-art-nouveau
+evidence:
+- evidence_id: evd-adolf-loos-001
+  field: 题名/中文名
+  source_id: ch12-art-nouveau
+  source_span: L516
+  original_quote: 作为“维也纳工作室”的艺术指导，霍夫曼和穆萨用艺术包围他们顾客的倾向被霍夫曼的对手阿道夫·卢斯（Adolf Loos, 1870—1933年）所讽刺。
+  claim_scope: basic_fact
+  accessed_date: null
+- evidence_id: evd-adolf-loos-002
+  field: 创作过程/批评
+  source_id: ch12-art-nouveau
+  source_span: L516
+  original_quote: 卢斯不喜欢艺术性的做作，尤其反对“分离派”所信奉的整体性艺术观念。
+  claim_scope: source_claim
+  accessed_date: null
+- evidence_id: evd-adolf-loos-003
+  field: 创作过程/寓言
+  source_id: ch12-art-nouveau
+  source_span: L516
+  original_quote: 在他的寓言“可怜的小富翁”（The Poor Little Rich Man）中，卢斯通过描述一个富人买了一双拖鞋却不被建筑师允许穿，因为它们与他的装饰相冲突，嘲笑了霍夫曼想要掌控室内整个美学氛围的想法。
+  claim_scope: basic_fact
+  accessed_date: null
+- evidence_id: evd-adolf-loos-004
+  field: 创作过程/实践
+  source_id: ch12-art-nouveau
+  source_span: L518
+  original_quote: 在他 1910 年的“斯坦纳住宅”（Steiner House）中，他试图将质朴的信念应用于实践之中。
+  claim_scope: basic_fact
+  accessed_date: null
+- evidence_id: evd-adolf-loos-005
+  field: 创作过程/实践
+  source_id: ch12-art-nouveau
+  source_span: L518
+  original_quote: 实际上，他于 1899 年为咖啡博物馆（Café Museum）设计的椅子直接借鉴了索耐特家具的曲木形式。
+  claim_scope: basic_fact
+  accessed_date: null

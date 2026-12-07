@@ -1,0 +1,18 @@
+# 证据表 · itten-school
+# 生成：scripts/build_evidence.py（evidence_id / source_id / source_span / original_quote 不要手改）
+# 手填：field =「<字段组>/<项目>」，claim_scope = 五级之一
+# 空 field 或空 claim_scope 视为未登记，check_evidence.py 报 E。
+schema_version: 1
+kind: evidence-table
+ku_id: institutions/itten-school.md
+ku_type: institution
+doc_id: ch21-weimar-germany
+independence_group: book_ch21-weimar-germany
+evidence:
+- evidence_id: evd-itten-school-001
+  field: 基本信息/性质
+  source_id: ch21-weimar-germany
+  source_span: L367
+  original_quote: 1923年，约翰内斯·伊顿离开了包豪斯，1926年，他在柏林开办了自己的学校，这里为有志于艺术、建筑、摄影、广告艺术、时尚设计以及其他设计类型的学生提供基础艺术教育，教师团队包括在包豪斯就曾协助过伊顿讲授基础课程的乔格·穆赫，在这里，他依然是纺织工作室的主管。
+  claim_scope: basic_fact
+  accessed_date: null

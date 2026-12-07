@@ -1,0 +1,53 @@
+# 证据表 · australian-bulletin
+# 生成：scripts/build_evidence.py（evidence_id / source_id / source_span / original_quote 不要手改）
+# 手填：field =「<字段组>/<项目>」，claim_scope = 五级之一
+# 空 field 或空 claim_scope 视为未登记，check_evidence.py 报 E。
+schema_version: 1
+kind: evidence-table
+ku_id: publications/australian-bulletin.md
+ku_type: publication
+doc_id: ch14-canada-australia-nz
+independence_group: book_ch14-canada-australia-nz
+evidence:
+- evidence_id: evd-australian-bulletin-001
+  field: 题名/中文名
+  source_id: ch14-canada-australia-nz
+  source_span: L286
+  original_quote: 在所有19世纪的刊物中，无论是幽默、文学，还是画报，对澳大利亚受众影响最大的是一种名为《公报》（Bulletin）的周刊。
+  claim_scope: basic_fact
+  accessed_date: null
+- evidence_id: evd-australian-bulletin-002
+  field: 基本信息/创刊
+  source_id: ch14-canada-australia-nz
+  source_span: L286
+  original_quote: 这家悉尼期刊是由两名新闻记者在1880年创建的，他们是J.F.阿奇博尔德（J.F.Archibald,1856—1919年）和约翰·海恩斯（John Haynes,1850—1917年）。
+  claim_scope: basic_fact
+  accessed_date: null
+- evidence_id: evd-australian-bulletin-003
+  field: 创作过程/民族主义
+  source_id: ch14-canada-australia-nz
+  source_span: L286
+  original_quote: 在最初几年中，《公报》体现出强烈的民族主义，宣称要脱离英国，支持各殖民地建立联邦，宣传本土工业及其关税保护，并颂扬内陆生活，这本杂志由此获得了一个绰号：“布须曼人的圣经”。
+  claim_scope: basic_fact
+  accessed_date: null
+- evidence_id: evd-australian-bulletin-004
+  field: 创作过程/种族主义
+  source_id: ch14-canada-australia-nz
+  source_span: L286
+  original_quote: 它的刊头语是“白 人的澳大利亚”，这是还没有正式成形的白人澳大利亚政策的证供。
+  claim_scope: basic_fact
+  accessed_date: null
+- evidence_id: evd-australian-bulletin-005
+  field: 创作过程/民族文学
+  source_id: ch14-canada-australia-nz
+  source_span: L286
+  original_quote: 它还培植了一种民族文学，同时出版和褒扬一些作家的作品，诸如亨利·劳森(Henry Lawson)和安得鲁·巴顿·“班卓琴”·帕特森（Andrew Barton “Banjo” Patterson）。
+  claim_scope: basic_fact
+  accessed_date: null
+- evidence_id: evd-australian-bulletin-006
+  field: 创作过程/视觉形象
+  source_id: ch14-canada-australia-nz
+  source_span: L286
+  original_quote: 他最初以对开报纸的形式出版，在变为杂志模式之后采用了一种红色封面，并在很多年中一直保留着这种视觉形象。
+  claim_scope: basic_fact
+  accessed_date: null

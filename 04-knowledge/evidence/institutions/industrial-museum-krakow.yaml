@@ -1,0 +1,32 @@
+# 证据表 · industrial-museum-krakow
+# 生成：scripts/build_evidence.py（evidence_id / source_id / source_span / original_quote 不要手改）
+# 手填：field =「<字段组>/<项目>」，claim_scope = 五级之一
+# 空 field 或空 claim_scope 视为未登记，check_evidence.py 报 E。
+schema_version: 1
+kind: evidence-table
+ku_id: institutions/industrial-museum-krakow.md
+ku_type: institution
+doc_id: ch25-central-eastern-europe
+independence_group: book_ch25-central-eastern-europe
+evidence:
+- evidence_id: evd-industrial-museum-krakow-001
+  field: 基本信息/成立
+  source_id: ch25-central-eastern-europe
+  source_span: L292
+  original_quote: 于是在1868年，他决定用市长提供的资金建立工业博物馆，使克拉科夫市成为波兰艺术与工艺中心。
+  claim_scope: basic_fact
+  accessed_date: null
+- evidence_id: evd-industrial-museum-krakow-002
+  field: 创作过程/目标
+  source_id: ch25-central-eastern-europe
+  source_span: L292
+  original_quote: 巴拉涅茨基的目标是展示工艺卓越的模型，以应对来自奥匈帝国工业中心的产品向农业领域大批量涌入的浪潮，即来自波希米亚和摩拉维亚的捷克领土的廉价量产商 品。
+  claim_scope: basic_fact
+  accessed_date: null
+- evidence_id: evd-industrial-museum-krakow-003
+  field: 创作过程/收藏
+  source_id: ch25-central-eastern-europe
+  source_span: L292
+  original_quote: 他为加利西亚工匠和公众积累了大量人工制品，从制造挂毯的工具到进阶的教育课程，应有尽有。
+  claim_scope: basic_fact
+  accessed_date: null

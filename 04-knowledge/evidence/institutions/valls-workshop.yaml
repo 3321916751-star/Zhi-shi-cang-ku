@@ -1,0 +1,32 @@
+# 证据表 · valls-workshop
+# 生成：scripts/build_evidence.py（evidence_id / source_id / source_span / original_quote 不要手改）
+# 手填：field =「<字段组>/<项目>」，claim_scope = 五级之一
+# 空 field 或空 claim_scope 视为未登记，check_evidence.py 报 E。
+schema_version: 1
+kind: evidence-table
+ku_id: institutions/valls-workshop.md
+ku_type: institution
+doc_id: ch29-latin-america-caribbean
+independence_group: book_ch29-latin-america-caribbean
+evidence:
+- evidence_id: evd-valls-workshop-001
+  field: 创作过程/工作室
+  source_id: ch29-latin-america-caribbean
+  source_span: L126
+  original_quote: 刚开始，瓦尔斯是与很多哈瓦那的广告公司合作，但最终他建立了自己的工作室：瓦尔斯之家（La Casa Valls）。
+  claim_scope: basic_fact
+  accessed_date: null
+- evidence_id: evd-valls-workshop-002
+  field: 创作过程/理念
+  source_id: ch29-latin-america-caribbean
+  source_span: L126
+  original_quote: 他把自己的广告称为“图形宣传”（graphic propaganda），并受美国模式的影响，成立了自己的“宣传局”（publicity bureau）。
+  claim_scope: basic_fact
+  accessed_date: null
+- evidence_id: evd-valls-workshop-003
+  field: 创作过程/风格
+  source_id: ch29-latin-america-caribbean
+  source_span: L126
+  original_quote: 不像马萨格尔速写形式的绘画那样能迅速完成，瓦尔斯的广告画往往极其细致，其中还包括着通常采用美国或欧洲的装饰艺术风格、精致描绘的字体。
+  claim_scope: basic_fact
+  accessed_date: null

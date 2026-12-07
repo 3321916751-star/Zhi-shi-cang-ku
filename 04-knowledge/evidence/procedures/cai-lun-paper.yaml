@@ -1,0 +1,32 @@
+# 证据表 · cai-lun-paper
+# 生成：scripts/build_evidence.py（evidence_id / source_id / source_span / original_quote 不要手改）
+# 手填：field =「<字段组>/<项目>」，claim_scope = 五级之一
+# 空 field 或空 claim_scope 视为未登记，check_evidence.py 报 E。
+schema_version: 1
+kind: evidence-table
+ku_id: procedures/cai-lun-paper.md
+ku_type: procedure
+doc_id: ch05-asia-africa-americas
+independence_group: book_ch05-asia-africa-americas
+evidence:
+- evidence_id: evd-cai-lun-paper-001
+  field: 基本信息/年代
+  source_id: ch05-asia-africa-americas
+  source_span: L80
+  original_quote: 中国在汉朝的一项主要创新发明是纸，这要归功于汉和帝时期的一位官员蔡伦（50-121年）在105年的发明。
+  claim_scope: basic_fact
+  accessed_date: null
+- evidence_id: evd-cai-lun-paper-002
+  field: 步骤/一 浸泡
+  source_id: ch05-asia-africa-americas
+  source_span: L80
+  original_quote: 将不同种类的天然纤维浸泡在大水桶里，然后捣碎成浆稀释，之后用筛子浸入纸浆溶液中提取一定量的纸浆淋去水份，然后提取直到晾干。
+  claim_scope: basic_fact
+  accessed_date: null
+- evidence_id: evd-cai-lun-paper-003
+  field: 实施案例/书写卷轴
+  source_id: ch05-asia-africa-americas
+  source_span: L80
+  original_quote: 书写的卷轴是由纸张黏合而成，类似于埃及人之前制作的纸莎草卷轴。
+  claim_scope: basic_fact
+  accessed_date: null

@@ -1,0 +1,46 @@
+# 证据表 · nz-farm-electrification
+# 生成：scripts/build_evidence.py（evidence_id / source_id / source_span / original_quote 不要手改）
+# 手填：field =「<字段组>/<项目>」，claim_scope = 五级之一
+# 空 field 或空 claim_scope 视为未登记，check_evidence.py 报 E。
+schema_version: 1
+kind: evidence-table
+ku_id: procedures/nz-farm-electrification.md
+ku_type: procedure
+doc_id: ch31-commonwealth
+independence_group: book_ch31-commonwealth
+evidence:
+- evidence_id: evd-nz-farm-electrification-001
+  field: 创作过程/机械
+  source_id: ch31-commonwealth
+  source_span: L640
+  original_quote: 在没有任何政府鼓励的情况下，农业反而成为了一个倡导工业化的经济部门。
+  claim_scope: basic_fact
+  accessed_date: null
+- evidence_id: evd-nz-farm-electrification-002
+  field: 创作过程/乳业
+  source_id: ch31-commonwealth
+  source_span: L640
+  original_quote: 在19至20世纪之交，乳制品工业的机械化一直持续发展。
+  claim_scope: basic_fact
+  accessed_date: null
+- evidence_id: evd-nz-farm-electrification-003
+  field: 创作过程/电动机
+  source_id: ch31-commonwealth
+  source_span: L640
+  original_quote: 1920年，新西兰的农场很少有电动机，但到了1941年这些农场拥有电动机的数量却跃升至60000台以上。
+  claim_scope: basic_fact
+  accessed_date: null
+- evidence_id: evd-nz-farm-electrification-004
+  field: 创作过程/挤奶
+  source_id: ch31-commonwealth
+  source_span: L640
+  original_quote: 这些电动机主要用在20世纪初开发的挤奶机上，但是初期质量低劣的橡胶部件和不靠谱的马达都阻碍了它们的推广。
+  claim_scope: basic_fact
+  accessed_date: null
+- evidence_id: evd-nz-farm-electrification-005
+  field: 创作过程/普及
+  source_id: ch31-commonwealth
+  source_span: L640
+  original_quote: 不过，在第一次世界大战结束时，挤奶器被运用到全国约50%的奶牛上，到1942年，这个数量增至了86%。
+  claim_scope: basic_fact
+  accessed_date: null

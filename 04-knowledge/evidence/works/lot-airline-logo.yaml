@@ -1,0 +1,25 @@
+# 证据表 · lot-airline-logo
+# 生成：scripts/build_evidence.py（evidence_id / source_id / source_span / original_quote 不要手改）
+# 手填：field =「<字段组>/<项目>」，claim_scope = 五级之一
+# 空 field 或空 claim_scope 视为未登记，check_evidence.py 报 E。
+schema_version: 1
+kind: evidence-table
+ku_id: works/lot-airline-logo.md
+ku_type: work
+doc_id: ch25-central-eastern-europe
+independence_group: book_ch25-central-eastern-europe
+evidence:
+- evidence_id: evd-lot-airline-logo-001
+  field: 基本信息/设计者
+  source_id: ch25-central-eastern-europe
+  source_span: L389
+  original_quote: 格诺夫斯基为航空公司设计了第一个标志，这是飞行中起重机的抽象图像，之后通过一些海报，同时给航空公司和乘客一个时尚的体验，从而鼓励了航空公司推进旅客商业活动。
+  claim_scope: basic_fact
+  accessed_date: null
+- evidence_id: evd-lot-airline-logo-002
+  field: 创作过程/海报
+  source_id: ch25-central-eastern-europe
+  source_span: L389
+  original_quote: 他还为各种流行杂志做插图，从而定义了一种不同的现代平面设计，这在波兰从来未有过。
+  claim_scope: basic_fact
+  accessed_date: null

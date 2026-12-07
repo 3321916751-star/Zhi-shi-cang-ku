@@ -1,0 +1,32 @@
+# 证据表 · shazi
+# 生成：scripts/build_evidence.py（evidence_id / source_id / source_span / original_quote 不要手改）
+# 手填：field =「<字段组>/<项目>」，claim_scope = 五级之一
+# 空 field 或空 claim_scope 视为未登记，check_evidence.py 报 E。
+schema_version: 1
+kind: evidence-table
+ku_id: persons/shazi.md
+ku_type: person
+doc_id: ch04-medieval-islamic
+independence_group: book_ch04-medieval-islamic
+evidence:
+- evidence_id: evd-shazi-001
+  field: 作品/署名
+  source_id: ch04-medieval-islamic
+  source_span: L183
+  original_quote: 艺术家沙兹（Shazi，生卒年不详）也在盒子上签名并注有日期，从而成为伊斯兰装饰艺术署名的第一人。
+  claim_scope: basic_fact
+  accessed_date: null
+- evidence_id: evd-shazi-002
+  field: 作品/代表作
+  source_id: ch04-medieval-islamic
+  source_span: L183
+  original_quote: 例如13世纪出自波斯或阿富汗的金属笔盒，其内部绘有用库法体书写的、装饰形式统一的赞颂所有者的短句。
+  claim_scope: basic_fact
+  accessed_date: null
+- evidence_id: evd-shazi-003
+  field: 评价与研究/制度意义
+  source_id: ch04-medieval-islamic
+  source_span: L185
+  original_quote: 就像沙兹的笔盒那样，在金属器物上镶嵌铭文及纹章来赞美资助人的做法非常普遍。
+  claim_scope: source_claim
+  accessed_date: null

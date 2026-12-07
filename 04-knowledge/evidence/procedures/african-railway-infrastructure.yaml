@@ -1,0 +1,32 @@
+# 证据表 · african-railway-infrastructure
+# 生成：scripts/build_evidence.py（evidence_id / source_id / source_span / original_quote 不要手改）
+# 手填：field =「<字段组>/<项目>」，claim_scope = 五级之一
+# 空 field 或空 claim_scope 视为未登记，check_evidence.py 报 E。
+schema_version: 1
+kind: evidence-table
+ku_id: procedures/african-railway-infrastructure.md
+ku_type: procedure
+doc_id: ch33-africa
+independence_group: book_ch33-africa
+evidence:
+- evidence_id: evd-african-railway-infrastructure-001
+  field: 创作过程/建设
+  source_id: ch33-africa
+  source_span: L24
+  original_quote: 两者都进行了类似的基础设施建设，特别是道路、港口、铁路以及为货物运输而引进的机械化设备。
+  claim_scope: basic_fact
+  accessed_date: null
+- evidence_id: evd-african-railway-infrastructure-002
+  field: 创作过程/铁轨
+  source_id: ch33-africa
+  source_span: L24
+  original_quote: 在1870年至20世纪30年代期间，非洲铺设了数千英里的铁轨，其主要目的是确保任何偏远的地方或港口的原材料可以顺利运往欧洲。
+  claim_scope: basic_fact
+  accessed_date: null
+- evidence_id: evd-african-railway-infrastructure-003
+  field: 创作过程/目的
+  source_id: ch33-africa
+  source_span: L24
+  original_quote: 因此，运输路线建设多有利于出口市场的发展，而不是以促进殖民地内部贸易为目的。
+  claim_scope: basic_fact
+  accessed_date: null

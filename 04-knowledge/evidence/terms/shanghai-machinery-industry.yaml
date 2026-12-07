@@ -1,0 +1,39 @@
+# 证据表 · shanghai-machinery-industry
+# 生成：scripts/build_evidence.py（evidence_id / source_id / source_span / original_quote 不要手改）
+# 手填：field =「<字段组>/<项目>」，claim_scope = 五级之一
+# 空 field 或空 claim_scope 视为未登记，check_evidence.py 报 E。
+schema_version: 1
+kind: evidence-table
+ku_id: terms/shanghai-machinery-industry.md
+ku_type: term
+doc_id: ch35-asia-china-siam
+independence_group: book_ch35-asia-china-siam
+evidence:
+- evidence_id: evd-shanghai-machinery-industry-001
+  field: 创作过程/集中
+  source_id: ch35-asia-china-siam
+  source_span: L43
+  original_quote: 还有少数企业也如大隆一样获得了成功，托马斯·罗斯基（Tomas Rawski）认为，这类正处于萌芽的工程业几乎都位于上海，除大隆以外的其他公司还为棉纺厂和火柴厂生产机泵、机床以及其他相关产品。
+  claim_scope: basic_fact
+  accessed_date: null
+- evidence_id: evd-shanghai-machinery-industry-002
+  field: 创作过程/规模
+  source_id: ch35-asia-china-siam
+  source_span: L45
+  original_quote: 1933 年，上海有超过 300 家机械工厂正处于运营状态，同时，在中国的一些次级工业中心如无锡、杭州及重庆，机械商店的发展亦如火如荼。
+  claim_scope: basic_fact
+  accessed_date: null
+- evidence_id: evd-shanghai-machinery-industry-003
+  field: 创作过程/替代
+  source_id: ch35-asia-china-siam
+  source_span: L45
+  original_quote: 在许多工业中，中国生产的机器得到了长足的发展，逐渐取代了国外的竞争者。
+  claim_scope: basic_fact
+  accessed_date: null
+- evidence_id: evd-shanghai-machinery-industry-004
+  field: 创作过程/优势
+  source_id: ch35-asia-china-siam
+  source_span: L45
+  original_quote: 根据罗斯基所说，中国的机器虽然在质量上不如国外产品，但它们却因低廉的价格获得了市场优势。
+  claim_scope: basic_fact
+  accessed_date: null

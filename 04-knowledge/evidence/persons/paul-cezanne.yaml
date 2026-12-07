@@ -1,0 +1,39 @@
+# 证据表 · paul-cezanne
+# 生成：scripts/build_evidence.py（evidence_id / source_id / source_span / original_quote 不要手改）
+# 手填：field =「<字段组>/<项目>」，claim_scope = 五级之一
+# 空 field 或空 claim_scope 视为未登记，check_evidence.py 报 E。
+schema_version: 1
+kind: evidence-table
+ku_id: persons/paul-cezanne.md
+ku_type: person
+doc_id: ch18-avant-garde
+independence_group: book_ch18-avant-garde
+evidence:
+- evidence_id: evd-paul-cezanne-001
+  field: 创作过程/空间
+  source_id: ch18-avant-garde
+  source_span: L9
+  original_quote: 而保罗·塞尚（Paul Cézanne, 1839—1906年）在普罗旺斯艾克斯，通过用平色画蒙特·圣-维克多（Mont Sainte-Victoire），激进地改变了错觉图片空间的传统。
+  claim_scope: basic_fact
+  accessed_date: null
+- evidence_id: evd-paul-cezanne-002
+  field: 创作过程/方法
+  source_id: ch18-avant-garde
+  source_span: L9
+  original_quote: 这些试验颠覆了主体素材和技巧间的关系，使得乔治·修拉或保罗·塞尚的作品可以更容易被理解成是颜色、线条和平面的有机结合，这也适用于描绘具象的物体。
+  claim_scope: basic_fact
+  accessed_date: null
+- evidence_id: evd-paul-cezanne-003
+  field: 评价与研究/定位
+  source_id: ch18-avant-garde
+  source_span: L15
+  original_quote: 之前已经提到，塞尚颠覆了主体事物与技巧间的关系，因此，他比之前更强调画中的形式元素，为像毕加索（Picasso）和乔治·布拉克这样的艺术家铺了路。
+  claim_scope: basic_fact
+  accessed_date: null
+- evidence_id: evd-paul-cezanne-004
+  field: 创作过程/方法
+  source_id: ch18-avant-garde
+  source_span: L25
+  original_quote: 塞尚的艺术更多的源于理性而不是情感，但他反对自然主义，像马拉美和高更那样，用普遍的艺术和文学的准则，推进了对先锋派的不满。
+  claim_scope: basic_fact
+  accessed_date: null

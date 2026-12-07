@@ -1,0 +1,32 @@
+# 证据表 · women-ge-inventors
+# 生成：scripts/build_evidence.py（evidence_id / source_id / source_span / original_quote 不要手改）
+# 手填：field =「<字段组>/<项目>」，claim_scope = 五级之一
+# 空 field 或空 claim_scope 视为未登记，check_evidence.py 报 E。
+schema_version: 1
+kind: evidence-table
+ku_id: persons/women-ge-inventors.md
+ku_type: person
+doc_id: ch28-united-states
+independence_group: book_ch28-united-states
+evidence:
+- evidence_id: evd-women-ge-inventors-001
+  field: 创作过程/亚当斯
+  source_id: ch28-united-states
+  source_span: L448
+  original_quote: 玛迪·亚当斯（Maude Adams, 1872—1953）在通用电气公司开发了一种白炽灯泡，被广泛应用在彩色电影放映机中，并且她还对播放彩色电影的投射灯做了其他改进设计。
+  claim_scope: basic_fact
+  accessed_date: null
+- evidence_id: evd-women-ge-inventors-002
+  field: 创作过程/克拉克
+  source_id: ch28-united-states
+  source_span: L448
+  original_quote: 伊迪丝·克拉克（Edith Clarke, 1883—1959）也曾在通用电气公司工作，1925年获得了一项专利，是一台能够监控和预测电力传输线和其他设备的运行情况的计算机。
+  claim_scope: basic_fact
+  accessed_date: null
+- evidence_id: evd-women-ge-inventors-003
+  field: 创作过程/结论
+  source_id: ch28-united-states
+  source_span: L448
+  original_quote: 女 性和有色人群并非因为缺乏天赋，才在工业设计师的领域中并不活跃，而是由于各种偏见导致缺乏机会。
+  claim_scope: basic_fact
+  accessed_date: null

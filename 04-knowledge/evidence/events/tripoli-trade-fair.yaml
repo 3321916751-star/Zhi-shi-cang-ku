@@ -1,0 +1,39 @@
+# 证据表 · tripoli-trade-fair
+# 生成：scripts/build_evidence.py（evidence_id / source_id / source_span / original_quote 不要手改）
+# 手填：field =「<字段组>/<项目>」，claim_scope = 五级之一
+# 空 field 或空 claim_scope 视为未登记，check_evidence.py 报 E。
+schema_version: 1
+kind: evidence-table
+ku_id: events/tripoli-trade-fair.md
+ku_type: event
+doc_id: ch33-africa
+independence_group: book_ch33-africa
+evidence:
+- evidence_id: evd-tripoli-trade-fair-001
+  field: 创作过程/差异
+  source_id: ch33-africa
+  source_span: L208
+  original_quote: 殖民者与被殖民者的显著差异，在一年一度（1927—1939）的黎波里（Tripoli）贸易展览会（Tripoli Trade Fair）设计中体现得十分明显。
+  claim_scope: basic_fact
+  accessed_date: null
+- evidence_id: evd-tripoli-trade-fair-002
+  field: 创作过程/起源
+  source_id: ch33-africa
+  source_span: L208
+  original_quote: 的黎波里贸易展览会源于的黎波里塔尼亚（Tripolitania）和昔兰尼加（Cyrenaica）经济发展的宏伟计划，该计划由朱塞佩·沃尔皮（Giuseppe Volpi）在1921年至1925年担任州长期间发起。
+  claim_scope: basic_fact
+  accessed_date: null
+- evidence_id: evd-tripoli-trade-fair-003
+  field: 创作过程/宣传
+  source_id: ch33-africa
+  source_span: L208
+  original_quote: 展览会具有重要的宣传功能，这体现在它的布局、展馆的设计以及其附带的图像系统中。
+  claim_scope: basic_fact
+  accessed_date: null
+- evidence_id: evd-tripoli-trade-fair-004
+  field: 创作过程/目的
+  source_id: ch33-africa
+  source_span: L208
+  original_quote: 如布莱恩·麦克拉恩（Brian McLaren）所说，对于意大利的本国人以及外国观众来说，展会旨在展示意大利作为殖民势力的潜力，促进本土工业的发展以及创造意大利商品的市场。
+  claim_scope: basic_fact
+  accessed_date: null

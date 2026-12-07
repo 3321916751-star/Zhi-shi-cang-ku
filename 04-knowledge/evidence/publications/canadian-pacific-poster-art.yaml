@@ -1,0 +1,19 @@
+# 证据表 · canadian-pacific-poster-art
+# 生成：scripts/build_evidence.py（evidence_id / source_id / source_span / original_quote 不要手改）
+# 手填：field =「<字段组>/<项目>」，claim_scope = 五级之一
+# 空 field 或空 claim_scope 视为未登记，check_evidence.py 报 E。
+schema_version: 1
+kind: evidence-table
+ku_id: publications/canadian-pacific-poster-art.md
+ku_type: publication
+doc_id: ch31-commonwealth
+independence_group: book_ch31-commonwealth
+evidence:
+- evidence_id: evd-canadian-pacific-poster-art-001
+  field: 创作过程/主题
+  source_id: ch31-commonwealth
+  source_span: L1211
+  original_quote: 'Canadian Pacific Poster Art, 1881—1955: An Exhibition of Posters by Canadian Pacific Corporate Archives/L''Art de l''Affiche au Canadien Pacifique de 1881 à 1955. Montreal: Canadian Pacific
+    Corporate Archives, n.d.'
+  claim_scope: basic_fact
+  accessed_date: null

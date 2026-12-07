@@ -1,0 +1,39 @@
+# 证据表 · vasconcelos-education
+# 生成：scripts/build_evidence.py（evidence_id / source_id / source_span / original_quote 不要手改）
+# 手填：field =「<字段组>/<项目>」，claim_scope = 五级之一
+# 空 field 或空 claim_scope 视为未登记，check_evidence.py 报 E。
+schema_version: 1
+kind: evidence-table
+ku_id: persons/vasconcelos-education.md
+ku_type: person
+doc_id: ch29-latin-america-caribbean
+independence_group: book_ch29-latin-america-caribbean
+evidence:
+- evidence_id: evd-vasconcelos-education-001
+  field: 创作过程/任命
+  source_id: ch29-latin-america-caribbean
+  source_span: L190
+  original_quote: 奥布里贡任命作家、哲学家和政治人物乔斯·瓦斯康塞洛斯（José Vasconcelos）为公共教育部长，并拨出大笔资金用于一个雄心勃勃的教育工程，其中包括学校建设、招聘并培训教师，以及诸如露天学校（Open Air Schools）等特殊项目。
+  claim_scope: basic_fact
+  accessed_date: null
+- evidence_id: evd-vasconcelos-education-002
+  field: 创作过程/工程
+  source_id: ch29-latin-america-caribbean
+  source_span: L190
+  original_quote: 成千上万的儿童，特别是农村地区的孩子们，从而有机 会在非正式的户外设施里接受艺术培训。
+  claim_scope: basic_fact
+  accessed_date: null
+- evidence_id: evd-vasconcelos-education-003
+  field: 创作过程/人民之家
+  source_id: ch29-latin-america-caribbean
+  source_span: L190
+  original_quote: 瓦斯康塞洛斯创造了一种新型的乡村学校——人民之家（La Casa del Pueblo），它不仅能为当地孩子提供艺术和体育方面各种各样的活动，还能为他们进行卫生和农业方面的培训。
+  claim_scope: basic_fact
+  accessed_date: null
+- evidence_id: evd-vasconcelos-education-004
+  field: 创作过程/人民之家
+  source_id: ch29-latin-america-caribbean
+  source_span: L190
+  original_quote: 在瓦斯康塞洛斯出任教育部长的四年任期内，他创办了一千多所这样的学校。
+  claim_scope: basic_fact
+  accessed_date: null

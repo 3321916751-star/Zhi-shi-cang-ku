@@ -1,0 +1,39 @@
+# 证据表 · leonardo-da-vinci-workshop
+# 生成：scripts/build_evidence.py（evidence_id / source_id / source_span / original_quote 不要手改）
+# 手填：field =「<字段组>/<项目>」，claim_scope = 五级之一
+# 空 field 或空 claim_scope 视为未登记，check_evidence.py 报 E。
+schema_version: 1
+kind: evidence-table
+ku_id: persons/leonardo-da-vinci-workshop.md
+ku_type: person
+doc_id: ch06-renaissance-ottoman
+independence_group: book_ch06-renaissance-ottoman
+evidence:
+- evidence_id: evd-leonardo-da-vinci-workshop-001
+  field: 创作过程/学徒
+  source_id: ch06-renaissance-ottoman
+  source_span: L66
+  original_quote: 李奥纳多·达·芬奇（1452—1519年）是韦罗基奥众多年轻学徒中的一个，他在15岁左右进入了工坊。
+  claim_scope: basic_fact
+  accessed_date: null
+- evidence_id: evd-leonardo-da-vinci-workshop-002
+  field: 创作过程/独立
+  source_id: ch06-renaissance-ottoman
+  source_span: L66
+  original_quote: 1472年，达·芬奇加入了佛罗伦萨画师行会，但仍在波拉约洛的工坊中待了五年，之后才于1481年开始独立工作。
+  claim_scope: basic_fact
+  accessed_date: null
+- evidence_id: evd-leonardo-da-vinci-workshop-003
+  field: 评价与研究/自我定位
+  source_id: ch06-renaissance-ottoman
+  source_span: L68
+  original_quote: 在寄给公爵的申请信中，达·芬奇评价自己是一位有经验的建筑师、军事工程师和液压工程师。
+  claim_scope: source_claim
+  accessed_date: null
+- evidence_id: evd-leonardo-da-vinci-workshop-004
+  field: 创作过程/米兰
+  source_id: ch06-renaissance-ottoman
+  source_span: L70
+  original_quote: 达·芬奇在米兰度过了十七年光阴，在此期间，他管理着一间大型工坊，里面不仅有画师，还有制造灯台、弹簧和拴锁的工匠。
+  claim_scope: basic_fact
+  accessed_date: null

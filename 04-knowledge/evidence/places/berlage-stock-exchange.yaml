@@ -1,0 +1,33 @@
+# 证据表 · berlage-stock-exchange
+# 生成：scripts/build_evidence.py（evidence_id / source_id / source_span / original_quote 不要手改）
+# 手填：field =「<字段组>/<项目>」，claim_scope = 五级之一
+# 空 field 或空 claim_scope 视为未登记，check_evidence.py 报 E。
+schema_version: 1
+kind: evidence-table
+ku_id: places/berlage-stock-exchange.md
+ku_type: place
+doc_id: ch12-art-nouveau
+independence_group: book_ch12-art-nouveau
+evidence:
+- evidence_id: evd-berlage-stock-exchange-001
+  field: 题名/中文名
+  source_id: ch12-art-nouveau
+  source_span: L266
+  original_quote: 追随着库帕斯，亨德里克·皮塔斯·贝尔拉格（Hendrik Petrus Berlage）于1897年至1903年间设计的阿姆斯特丹证券交易所（Amsterdam Beurs）同样突出的是建造结构而不是装饰。
+  claim_scope: basic_fact
+  accessed_date: null
+- evidence_id: evd-berlage-stock-exchange-002
+  field: 创作过程/总体艺术
+  source_id: ch12-art-nouveau
+  source_span: L266
+  original_quote: 贝尔拉格（Berlage, 1856—1934年）将建筑看作是一种总体的艺术（Gesamtkunstwerk），在建造交易所时，他与一群艺术家合作，包括制作雕塑的兰伯特斯·兹吉（Lambertus Zijl, 1866—1947年），绘制装饰壁画的扬·托岁普（Jan Toorop, 1858—1928年）和理查德·尼古拉斯·罗兰·霍斯特（Richard Nikolaus
+    Roland Holst, 1868—1938年）以及设计彩绘玻璃的比利时艺术家安顿·德肯德仁（Anton Derkinderen, 1859—1925年）。
+  claim_scope: basic_fact
+  accessed_date: null
+- evidence_id: evd-berlage-stock-exchange-003
+  field: 创作过程/总体艺术
+  source_id: ch12-art-nouveau
+  source_span: L266
+  original_quote: 贝尔拉格自己设计了证券交易所的家具，并将他的结构方法归纳如下：“一件家具包含着将部分组合成一个坚实整体的结构，对于这种结构而言，部分的作用就像是镶嵌板的框架。
+  claim_scope: source_claim
+  accessed_date: null

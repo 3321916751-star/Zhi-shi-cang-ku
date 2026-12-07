@@ -1,0 +1,46 @@
+# 证据表 · billboard-advertising
+# 生成：scripts/build_evidence.py（evidence_id / source_id / source_span / original_quote 不要手改）
+# 手填：field =「<字段组>/<项目>」，claim_scope = 五级之一
+# 空 field 或空 claim_scope 视为未登记，check_evidence.py 报 E。
+schema_version: 1
+kind: evidence-table
+ku_id: institutions/billboard-advertising.md
+ku_type: institution
+doc_id: ch28-united-states
+independence_group: book_ch28-united-states
+evidence:
+- evidence_id: evd-billboard-advertising-001
+  field: 创作过程/产业
+  source_id: ch28-united-states
+  source_span: L856
+  original_quote: 这些广告牌属于一些公司，它们就像杂志一样销售广告空间。
+  claim_scope: basic_fact
+  accessed_date: null
+- evidence_id: evd-billboard-advertising-002
+  field: 创作过程/产业
+  source_id: ch28-united-states
+  source_span: L856
+  original_quote: 1925年，广告牌的所有者组成了一个交易组织“美国户外广告联盟”，为建立这个产业的规则和标准做了很多工作。
+  claim_scope: basic_fact
+  accessed_date: null
+- evidence_id: evd-billboard-advertising-003
+  field: 创作过程/插画师
+  source_id: ch28-united-states
+  source_span: L856
+  original_quote: 其中包括：J.C.莱恩德克、诺曼·洛克威尔、克拉伦斯·安德伍德和麦克理兰·巴克莱（McClelland Barclay, 1891—1943）。
+  claim_scope: basic_fact
+  accessed_date: null
+- evidence_id: evd-billboard-advertising-004
+  field: 创作过程/特点
+  source_id: ch28-united-states
+  source_span: L856
+  original_quote: 广告牌与出版广告不同之处在于，广告牌以图像为主，减少了文案。
+  claim_scope: basic_fact
+  accessed_date: null
+- evidence_id: evd-billboard-advertising-005
+  field: 创作过程/特点
+  source_id: ch28-united-states
+  source_span: L856
+  original_quote: 与出版广告不同，图像对传递信息起主导作用，而文字只是通过简单的文案条定义产品，也可能是讲明功能。
+  claim_scope: basic_fact
+  accessed_date: null

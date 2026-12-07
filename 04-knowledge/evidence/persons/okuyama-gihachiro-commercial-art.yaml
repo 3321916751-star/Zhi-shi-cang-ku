@@ -1,0 +1,39 @@
+# 证据表 · okuyama-gihachiro-commercial-art
+# 生成：scripts/build_evidence.py（evidence_id / source_id / source_span / original_quote 不要手改）
+# 手填：field =「<字段组>/<项目>」，claim_scope = 五级之一
+# 空 field 或空 claim_scope 视为未登记，check_evidence.py 报 E。
+schema_version: 1
+kind: evidence-table
+ku_id: persons/okuyama-gihachiro-commercial-art.md
+ku_type: person
+doc_id: ch36-asia-japan
+independence_group: book_ch36-asia-japan
+evidence:
+- evidence_id: evd-okuyama-gihachiro-commercial-art-001
+  field: 创作过程/工作室
+  source_id: ch36-asia-japan
+  source_span: L325
+  original_quote: 1931年，版画家冈山（Okuyama Gihachiro, 1907—1981）活跃于现代印刷运动中并成立了商业艺术工作室，命名为东京广告艺术协会，后来改为东京广告创造者俱乐部。
+  claim_scope: basic_fact
+  accessed_date: null
+- evidence_id: evd-okuyama-gihachiro-commercial-art-002
+  field: 创作过程/浮世绘
+  source_id: ch36-asia-japan
+  source_span: L325
+  original_quote: 不同于多田，杉浦和山明清贵、广重和铃木春信等浮世绘版画匠的美术风格深深地吸引着冈山。
+  claim_scope: basic_fact
+  accessed_date: null
+- evidence_id: evd-okuyama-gihachiro-commercial-art-003
+  field: 创作过程/哥特体
+  source_id: ch36-asia-japan
+  source_span: L325
+  original_quote: 冈山同时也将哥特体融合于他的设计中，在他的羊毛产品海报中，他将字体放大使其和木版画的视觉效果一致。
+  claim_scope: basic_fact
+  accessed_date: null
+- evidence_id: evd-okuyama-gihachiro-commercial-art-004
+  field: 创作过程/独立
+  source_id: ch36-asia-japan
+  source_span: L325
+  original_quote: 作为一名美术设计师，他并不是 任何一个大型运动的附属品，他设计的海报，宛似一幅幅独立的设计作品。
+  claim_scope: basic_fact
+  accessed_date: null

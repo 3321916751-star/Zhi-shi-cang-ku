@@ -1,0 +1,39 @@
+# 证据表 · cic-beds
+# 生成：scripts/build_evidence.py（evidence_id / source_id / source_span / original_quote 不要手改）
+# 手填：field =「<字段组>/<项目>」，claim_scope = 五级之一
+# 空 field 或空 claim_scope 视为未登记，check_evidence.py 报 E。
+schema_version: 1
+kind: evidence-table
+ku_id: institutions/cic-beds.md
+ku_type: institution
+doc_id: ch30-latin-america-south
+independence_group: book_ch30-latin-america-south
+evidence:
+- evidence_id: evd-cic-beds-001
+  field: 创作过程/合并
+  source_id: ch30-latin-america-south
+  source_span: L33
+  original_quote: 1912年，奥斯卡·斯密斯·龙顿（Oscar Smits Longton）将几家小型床具制造商合并到工业化床具公司（Compañía Industrial de Catres，简称CIC）。
+  claim_scope: basic_fact
+  accessed_date: null
+- evidence_id: evd-cic-beds-002
+  field: 创作过程/份额
+  source_id: ch30-latin-america-south
+  source_span: L33
+  original_quote: 到一战结束时，CIC已经在家具市场占据了相当大的份额。
+  claim_scope: basic_fact
+  accessed_date: null
+- evidence_id: evd-cic-beds-003
+  field: 创作过程/扩张
+  source_id: ch30-latin-america-south
+  source_span: L33
+  original_quote: 凭借其在生产金属家具方面的专业知识，公司在20世纪30年代末扩大了产品线，涉及冰箱、自行车和摩托车。
+  claim_scope: basic_fact
+  accessed_date: null
+- evidence_id: evd-cic-beds-004
+  field: 创作过程/对比
+  source_id: ch30-latin-america-south
+  source_span: L33
+  original_quote: 这些便宜的国产货与奢侈品形成了鲜明的对比，例如由1865年成立的法国家族公司西撒·穆扎得（Casa Muzard）所进口的银质餐具。
+  claim_scope: basic_fact
+  accessed_date: null

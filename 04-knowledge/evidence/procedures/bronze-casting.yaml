@@ -1,0 +1,74 @@
+# 证据表 · bronze-casting
+# 生成：scripts/build_evidence.py（evidence_id / source_id / source_span / original_quote 不要手改）
+# 手填：field =「<字段组>/<项目>」，claim_scope = 五级之一
+# 空 field 或空 claim_scope 视为未登记，check_evidence.py 报 E。
+schema_version: 1
+kind: evidence-table
+ku_id: procedures/bronze-casting.md
+ku_type: procedure
+doc_id: ch02-early-civilizations
+independence_group: book_ch02-early-civilizations
+evidence:
+- evidence_id: evd-bronze-casting-001
+  field: 规则与例外/就地铸造
+  source_id: ch02-early-civilizations
+  source_span: L224
+  original_quote: 考古学家在二里头发现了青铜工坊，表明那些青铜器是在现场进行浇铸的。
+  claim_scope: basic_fact
+  accessed_date: null
+- evidence_id: evd-bronze-casting-002
+  field: 基本信息/类别
+  source_id: ch02-early-civilizations
+  source_span: L224
+  original_quote: 他们极有可能利用商朝最先应用的“范铸法”生产铸造青铜器。
+  claim_scope: basic_fact
+  accessed_date: null
+- evidence_id: evd-bronze-casting-003
+  field: 步骤/二 翻范
+  source_id: ch02-early-civilizations
+  source_span: L224
+  original_quote: 这一铸造方法始于制模。当母模阴干硬化的时候，就将软黏土按压在母模上，然后硬化的黏土泥范就形成了陶范。
+  claim_scope: basic_fact
+  accessed_date: null
+- evidence_id: evd-bronze-casting-004
+  field: 步骤/四 浇铸
+  source_id: ch02-early-civilizations
+  source_span: L224
+  original_quote: 在剥离中心陶范的表皮后，熔化的青铜即被倒入陶范范腔内。
+  claim_scope: basic_fact
+  accessed_date: null
+- evidence_id: evd-bronze-casting-005
+  field: 步骤/五 合件
+  source_id: ch02-early-civilizations
+  source_span: L224
+  original_quote: 预先浇铸的部件，例如手柄，被安插进范腔中，熔化的金属在冷却之后与主体结合在一起。
+  claim_scope: basic_fact
+  accessed_date: null
+- evidence_id: evd-bronze-casting-006
+  field: 历史变化/二里岗
+  source_id: ch02-early-civilizations
+  source_span: L226
+  original_quote: 二里岗文化青铜器的器型与二里头文化相比更为统一，并且使用更为广泛。
+  claim_scope: basic_fact
+  accessed_date: null
+- evidence_id: evd-bronze-casting-007
+  field: 评价与研究/产品去向
+  source_id: ch02-early-civilizations
+  source_span: L230
+  original_quote: 然而，青铜还是被更多地用于制作各种礼器。
+  claim_scope: basic_fact
+  accessed_date: null
+- evidence_id: evd-bronze-casting-008
+  field: 评价与研究/工艺地位
+  source_id: ch02-early-civilizations
+  source_span: L228
+  original_quote: 制造各式青铜器是商朝文化的核心活动。
+  claim_scope: source_claim
+  accessed_date: null
+- evidence_id: evd-bronze-casting-009
+  field: 历史变化/周朝
+  source_id: ch02-early-civilizations
+  source_span: L242
+  original_quote: 周朝延续了青铜器制造，而且与前代统治者一样，周朝也将青铜应用于武器和礼器。
+  claim_scope: basic_fact
+  accessed_date: null

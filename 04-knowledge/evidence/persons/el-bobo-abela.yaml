@@ -1,0 +1,32 @@
+# 证据表 · el-bobo-abela
+# 生成：scripts/build_evidence.py（evidence_id / source_id / source_span / original_quote 不要手改）
+# 手填：field =「<字段组>/<项目>」，claim_scope = 五级之一
+# 空 field 或空 claim_scope 视为未登记，check_evidence.py 报 E。
+schema_version: 1
+kind: evidence-table
+ku_id: persons/el-bobo-abela.md
+ku_type: person
+doc_id: ch29-latin-america-caribbean
+independence_group: book_ch29-latin-america-caribbean
+evidence:
+- evidence_id: evd-el-bobo-abela-001
+  field: 创作过程/题材
+  source_id: ch29-latin-america-caribbean
+  source_span: L130
+  original_quote: 还在巴黎的时候，爱德华多·阿贝拉就开始在他的素描和油画里描绘古巴黑人和农村题材了。
+  claim_scope: basic_fact
+  accessed_date: null
+- evidence_id: evd-el-bobo-abela-002
+  field: 创作过程/形象
+  source_id: ch29-latin-america-caribbean
+  source_span: L130
+  original_quote: 但回到哈瓦那后，他却成了一名漫画家，还创造了一个名为“傻瓜”（El Bobo）的人物。
+  claim_scope: basic_fact
+  accessed_date: null
+- evidence_id: evd-el-bobo-abela-003
+  field: 创作过程/批评
+  source_id: ch29-latin-america-caribbean
+  source_span: L130
+  original_quote: 在此期间，这一形象也被人们普遍视为反对马查多政权的一种批评的声音。
+  claim_scope: basic_fact
+  accessed_date: null

@@ -1,0 +1,32 @@
+# 证据表 · nippon-magazine
+# 生成：scripts/build_evidence.py（evidence_id / source_id / source_span / original_quote 不要手改）
+# 手填：field =「<字段组>/<项目>」，claim_scope = 五级之一
+# 空 field 或空 claim_scope 视为未登记，check_evidence.py 报 E。
+schema_version: 1
+kind: evidence-table
+ku_id: publications/nippon-magazine.md
+ku_type: publication
+doc_id: ch36-asia-japan
+independence_group: book_ch36-asia-japan
+evidence:
+- evidence_id: evd-nippon-magazine-001
+  field: 创作过程/出版
+  source_id: ch36-asia-japan
+  source_span: L433
+  original_quote: 因此，1934年，《日本》杂志开始进入大众视野。
+  claim_scope: basic_fact
+  accessed_date: null
+- evidence_id: evd-nippon-magazine-002
+  field: 创作过程/内容
+  source_id: ch36-asia-japan
+  source_span: L433
+  original_quote: 其发行目的是促进日本旅游业的发展，因此杂志的大部分内容都在宣传日本文化，其中包括日本寺庙、樱花以及穿和服的日本女郎及其传统木屐的照片。
+  claim_scope: basic_fact
+  accessed_date: null
+- evidence_id: evd-nippon-magazine-003
+  field: 创作过程/先前
+  source_id: ch36-asia-japan
+  source_span: L433
+  original_quote: 《日本》杂志出现以前，市场上已经有很多的德国摄影风格的杂志在发行。
+  claim_scope: basic_fact
+  accessed_date: null

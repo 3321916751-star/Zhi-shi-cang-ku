@@ -1,0 +1,39 @@
+# 证据表 · panhard-levassor
+# 生成：scripts/build_evidence.py（evidence_id / source_id / source_span / original_quote 不要手改）
+# 手填：field =「<字段组>/<项目>」，claim_scope = 五级之一
+# 空 field 或空 claim_scope 视为未登记，check_evidence.py 报 E。
+schema_version: 1
+kind: evidence-table
+ku_id: institutions/panhard-levassor.md
+ku_type: institution
+doc_id: ch17-modern-design
+independence_group: book_ch17-modern-design
+evidence:
+- evidence_id: evd-panhard-levassor-001
+  field: 题名/中文名
+  source_id: ch17-modern-design
+  source_span: L38
+  original_quote: 在戴姆勒说服法国机械制造商潘哈德勒瓦所公司为他生产发动机的同时，将汽车制造业也传播到了法国。
+  claim_scope: basic_fact
+  accessed_date: null
+- evidence_id: evd-panhard-levassor-002
+  field: 创作过程/布局
+  source_id: ch17-modern-design
+  source_span: L38
+  original_quote: 1891年，勒瓦所做出了一个新设计是将发动机前置并采用后轮驱动。
+  claim_scope: basic_fact
+  accessed_date: null
+- evidence_id: evd-panhard-levassor-003
+  field: 创作过程/引擎盖
+  source_id: ch17-modern-design
+  source_span: L46
+  original_quote: 潘哈德－勒瓦索尔（Panhard-Levassor）1895年的设计即是明证，他将引擎封闭在前部为轻微曲面的一个金属箱内。
+  claim_scope: basic_fact
+  accessed_date: null
+- evidence_id: evd-panhard-levassor-004
+  field: 创作过程/转向
+  source_id: ch17-modern-design
+  source_span: L46
+  original_quote: 1900年，绝大多数法国汽车都用方向盘取代了方向舵，很多也安装了挡泥板。
+  claim_scope: basic_fact
+  accessed_date: null

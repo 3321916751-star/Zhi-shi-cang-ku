@@ -1,0 +1,39 @@
+# 证据表 · thoreau-book-design-career
+# 生成：scripts/build_evidence.py（evidence_id / source_id / source_span / original_quote 不要手改）
+# 手填：field =「<字段组>/<项目>」，claim_scope = 五级之一
+# 空 field 或空 claim_scope 视为未登记，check_evidence.py 报 E。
+schema_version: 1
+kind: evidence-table
+ku_id: persons/thoreau-book-design-career.md
+ku_type: person
+doc_id: ch31-commonwealth
+independence_group: book_ch31-commonwealth
+evidence:
+- evidence_id: evd-thoreau-book-design-career-001
+  field: 创作过程/首席
+  source_id: ch31-commonwealth
+  source_span: L215
+  original_quote: 梭罗大概是20世纪20年代到40年代加拿大的首席书籍设计师和插画师。
+  claim_scope: basic_fact
+  accessed_date: null
+- evidence_id: evd-thoreau-book-design-career-002
+  field: 创作过程/设计
+  source_id: ch31-commonwealth
+  source_span: L215
+  original_quote: 像他的父亲一样，他设计封面和扉页，同样也为多伦多出版商麦克莱伦斯图尔和瑞尔森出版社以及其他公司，如詹姆斯·麦克米伦公司（J.M.Dent and Macmillan）设计插图。
+  claim_scope: basic_fact
+  accessed_date: null
+- evidence_id: evd-thoreau-book-design-career-003
+  field: 创作过程/皮尔斯
+  source_id: ch31-commonwealth
+  source_span: L215
+  original_quote: 瑞尔森出版社的主编洛恩皮尔斯（Lorne Pearce,1890—1961），这位加拿大的最好的作家，对图书设计有着有极高的标准要求，他极为推崇梭罗·麦克唐纳设计的具有优雅刻字和说明性黑白插图的扉页。
+  claim_scope: basic_fact
+  accessed_date: null
+- evidence_id: evd-thoreau-book-design-career-004
+  field: 创作过程/成名
+  source_id: ch31-commonwealth
+  source_span: L215
+  original_quote: 梭罗之所以能名声鹊起，是由于他曾为路易·赫蒙（Louis Hémon）的那本关于法裔加拿大人农村生活的通俗小说《玛丽亚·查德尔莱恩》（Maria Chapdelaine）进行过插图设计。
+  claim_scope: basic_fact
+  accessed_date: null

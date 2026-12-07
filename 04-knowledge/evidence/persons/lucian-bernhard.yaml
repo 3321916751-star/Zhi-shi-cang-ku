@@ -1,0 +1,46 @@
+# 证据表 · lucian-bernhard
+# 生成：scripts/build_evidence.py（evidence_id / source_id / source_span / original_quote 不要手改）
+# 手填：field =「<字段组>/<项目>」，claim_scope = 五级之一
+# 空 field 或空 claim_scope 视为未登记，check_evidence.py 报 E。
+schema_version: 1
+kind: evidence-table
+ku_id: persons/lucian-bernhard.md
+ku_type: person
+doc_id: ch17-modern-design
+independence_group: book_ch17-modern-design
+evidence:
+- evidence_id: evd-lucian-bernhard-001
+  field: 题名/中文名
+  source_id: ch17-modern-design
+  source_span: L257
+  original_quote: 卢西恩·伯恩哈德（Lucian Bernhard, 1883—1972年）作为赛奇艺术的顾问，提出了平面海报这一想法，而这正是“适当的海报派”（sachplakat）或“实情招贴”（fact poster）的 雏形。
+  claim_scope: basic_fact
+  accessed_date: null
+- evidence_id: evd-lucian-bernhard-002
+  field: 创作过程/影响
+  source_id: ch17-modern-design
+  source_span: L257
+  original_quote: 但对他今后发展起到重大影响的是他偶然看见比格斯塔夫兄弟（Beggarstaff Brothers）的艺术设计草图。
+  claim_scope: basic_fact
+  accessed_date: null
+- evidence_id: evd-lucian-bernhard-003
+  field: 创作过程/风格
+  source_id: ch17-modern-design
+  source_span: L259
+  original_quote: 伯恩哈德将比格斯塔夫兄弟的写实图片单调颜色和少量的文字组合成了一种新的艺术形式。
+  claim_scope: basic_fact
+  accessed_date: null
+- evidence_id: evd-lucian-bernhard-004
+  field: 创作过程/获奖
+  source_id: ch17-modern-design
+  source_span: L259
+  original_quote: 抵达德国柏林后不久，他参加了普里斯特火柴（Priester Match Company）公司发起的海报设计大赛，而这种新的艺术形式也使他成为比赛中的佼佼者。
+  claim_scope: basic_fact
+  accessed_date: null
+- evidence_id: evd-lucian-bernhard-005
+  field: 创作过程/字体
+  source_id: ch17-modern-design
+  source_span: L261
+  original_quote: 而弗林施铸造印刷公司1913年推出了这款字体的铅字样（图17.13）。
+  claim_scope: basic_fact
+  accessed_date: null

@@ -1,0 +1,39 @@
+# 证据表 · spanish-illustrated-magazines
+# 生成：scripts/build_evidence.py（evidence_id / source_id / source_span / original_quote 不要手改）
+# 手填：field =「<字段组>/<项目>」，claim_scope = 五级之一
+# 空 field 或空 claim_scope 视为未登记，check_evidence.py 报 E。
+schema_version: 1
+kind: evidence-table
+ku_id: publications/spanish-illustrated-magazines.md
+ku_type: publication
+doc_id: ch24-western-southern-europe
+independence_group: book_ch24-western-southern-europe
+evidence:
+- evidence_id: evd-spanish-illustrated-magazines-001
+  field: 基本信息/时期
+  source_id: ch24-western-southern-europe
+  source_span: L764
+  original_quote: 在中产阶级的流行杂志中，装饰风格的插图占主导地位。
+  claim_scope: basic_fact
+  accessed_date: null
+- evidence_id: evd-spanish-illustrated-magazines-002
+  field: 创作过程/代表
+  source_id: ch24-western-southern-europe
+  source_span: L764
+  original_quote: 这一点在《新世界》（Nuevo Mundo）、《反思》（Reflejos）、《黑白》（Blanco y Negro）和《八方》（D'Acii d'Allà）的许多封面上都显而易见。
+  claim_scope: basic_fact
+  accessed_date: null
+- evidence_id: evd-spanish-illustrated-magazines-003
+  field: 创作过程/八方
+  source_id: ch24-western-southern-europe
+  source_span: L764
+  original_quote: 《八方》在巴塞罗那出版，具有醒目的内页插图和封面，是创造性地使用图像的领导者。
+  claim_scope: basic_fact
+  accessed_date: null
+- evidence_id: evd-spanish-illustrated-magazines-004
+  field: 创作过程/摄影
+  source_id: ch24-western-southern-europe
+  source_span: L766
+  original_quote: 1932年，《八方》开始将摄影与其封面和内页版式结合。
+  claim_scope: basic_fact
+  accessed_date: null

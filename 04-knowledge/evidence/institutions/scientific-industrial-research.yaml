@@ -1,0 +1,53 @@
+# 证据表 · scientific-industrial-research
+# 生成：scripts/build_evidence.py（evidence_id / source_id / source_span / original_quote 不要手改）
+# 手填：field =「<字段组>/<项目>」，claim_scope = 五级之一
+# 空 field 或空 claim_scope 视为未登记，check_evidence.py 报 E。
+schema_version: 1
+kind: evidence-table
+ku_id: institutions/scientific-industrial-research.md
+ku_type: institution
+doc_id: ch31-commonwealth
+independence_group: book_ch31-commonwealth
+evidence:
+- evidence_id: evd-scientific-industrial-research-001
+  field: 创作过程/裁撤
+  source_id: ch31-commonwealth
+  source_span: L269
+  original_quote: 在休斯下台之后的迪金政权更有利于商品出口，迪金还于1923年上台后裁撤了工商局。
+  claim_scope: basic_fact
+  accessed_date: null
+- evidence_id: evd-scientific-industrial-research-002
+  field: 创作过程/理事会
+  source_id: ch31-commonwealth
+  source_span: L269
+  original_quote: 1926年，由S.M.布鲁斯（S.M.Bruce）和厄尔·佩奇（Earle Page）领导的政府成立了科学和工业研究理事会（Council of Scientific and Industrial Research），最初该理事会面向的是农村农业生产。
+  claim_scope: basic_fact
+  accessed_date: null
+- evidence_id: evd-scientific-industrial-research-003
+  field: 创作过程/营销
+  source_id: ch31-commonwealth
+  source_span: L269
+  original_quote: 此外，政府还致力于为当地的生产商提供海外广告和营销服务，并组建了众多的委员会来推广各种农产品。
+  claim_scope: basic_fact
+  accessed_date: null
+- evidence_id: evd-scientific-industrial-research-004
+  field: 创作过程/移民
+  source_id: ch31-commonwealth
+  source_span: L269
+  original_quote: 20世纪20年代的移民运动中有接近300 000英国人移民至澳大利亚，虽然他们在农村安居的计划没有成功实现。
+  claim_scope: basic_fact
+  accessed_date: null
+- evidence_id: evd-scientific-industrial-research-005
+  field: 创作过程/外资
+  source_id: ch31-commonwealth
+  source_span: L269
+  original_quote: 20世纪20年代见证了大量的外商投资，促进了汽车和电子产品等制造业的发展。
+  claim_scope: basic_fact
+  accessed_date: null
+- evidence_id: evd-scientific-industrial-research-006
+  field: 创作过程/依赖
+  source_id: ch31-commonwealth
+  source_span: L269
+  original_quote: 尽管如此，20世纪30年代澳大利亚贸易的一个主要特点还是对国外商品依赖的逐渐减少。
+  claim_scope: basic_fact
+  accessed_date: null

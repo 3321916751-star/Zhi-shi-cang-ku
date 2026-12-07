@@ -1,0 +1,25 @@
+# 证据表 · kanto-earthquake-reconstruction
+# 生成：scripts/build_evidence.py（evidence_id / source_id / source_span / original_quote 不要手改）
+# 手填：field =「<字段组>/<项目>」，claim_scope = 五级之一
+# 空 field 或空 claim_scope 视为未登记，check_evidence.py 报 E。
+schema_version: 1
+kind: evidence-table
+ku_id: events/kanto-earthquake-reconstruction.md
+ku_type: event
+doc_id: ch36-asia-japan
+independence_group: book_ch36-asia-japan
+evidence:
+- evidence_id: evd-kanto-earthquake-reconstruction-001
+  field: 创作过程/灾难
+  source_id: ch36-asia-japan
+  source_span: L9
+  original_quote: 1923年的关东大地震，使日本陷入了一个巨大的灾难。
+  claim_scope: basic_fact
+  accessed_date: null
+- evidence_id: evd-kanto-earthquake-reconstruction-002
+  field: 创作过程/重建
+  source_id: ch36-asia-japan
+  source_span: L9
+  original_quote: 这次地震震毁了东京的许多区域，也迫使日本制定了包括道路、交通、公园和新住房等方面的现代化重建计划。
+  claim_scope: basic_fact
+  accessed_date: null

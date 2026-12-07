@@ -1,0 +1,32 @@
+# 证据表 · minimum-unit-exhibition
+# 生成：scripts/build_evidence.py（evidence_id / source_id / source_span / original_quote 不要手改）
+# 手填：field =「<字段组>/<项目>」，claim_scope = 五级之一
+# 空 field 或空 claim_scope 视为未登记，check_evidence.py 报 E。
+schema_version: 1
+kind: evidence-table
+ku_id: events/minimum-unit-exhibition.md
+ku_type: event
+doc_id: ch25-central-eastern-europe
+independence_group: book_ch25-central-eastern-europe
+evidence:
+- evidence_id: evd-minimum-unit-exhibition-001
+  field: 基本信息/性质
+  source_id: ch25-central-eastern-europe
+  source_span: L359
+  original_quote: 展览的前提是探讨当前正处于国际建筑师协会激烈辩论中的最小住宅空间问题。
+  claim_scope: basic_fact
+  accessed_date: null
+- evidence_id: evd-minimum-unit-exhibition-002
+  field: 创作过程/家具
+  source_id: ch25-central-eastern-europe
+  source_span: L359
+  original_quote: 西库斯夫妇为每一套住房都设计了定制的管状铁质家具，并由卡拉德·亚努斯凯维奇公司制造，同时这家公司也为总统的夏日宅邸提供镀铬家具。
+  claim_scope: basic_fact
+  accessed_date: null
+- evidence_id: evd-minimum-unit-exhibition-003
+  field: 创作过程/代表
+  source_id: ch25-central-eastern-europe
+  source_span: L359
+  original_quote: 据一位记者说，最小住宅展的最佳内部装饰由两名其他《现在》成员设计，即建筑师斯坦尼斯洛·布鲁卡尔斯基（Stanisrabr Brukalski, 1894—1967）和他的妻子芭芭拉·布鲁卡尔斯卡（Barbara Brukalska, 1899—1980），他们均是华沙理工学院的毕业生。
+  claim_scope: basic_fact
+  accessed_date: null

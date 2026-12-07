@@ -1,0 +1,46 @@
+# 证据表 · french-tourism-posters
+# 生成：scripts/build_evidence.py（evidence_id / source_id / source_span / original_quote 不要手改）
+# 手填：field =「<字段组>/<项目>」，claim_scope = 五级之一
+# 空 field 或空 claim_scope 视为未登记，check_evidence.py 报 E。
+schema_version: 1
+kind: evidence-table
+ku_id: terms/french-tourism-posters.md
+ku_type: term
+doc_id: ch33-africa
+independence_group: book_ch33-africa
+evidence:
+- evidence_id: evd-french-tourism-posters-001
+  field: 创作过程/角色
+  source_id: ch33-africa
+  source_span: L391
+  original_quote: 海报在殖民地的复杂局面中扮演着重要的推 动角色。
+  claim_scope: basic_fact
+  accessed_date: null
+- evidence_id: evd-french-tourism-posters-002
+  field: 创作过程/设计
+  source_id: ch33-africa
+  source_span: L391
+  original_quote: 在法国殖民地政府和法国企业之间，海报是至关重要。
+  claim_scope: basic_fact
+  accessed_date: null
+- evidence_id: evd-french-tourism-posters-003
+  field: 创作过程/机构
+  source_id: ch33-africa
+  source_span: L391
+  original_quote: 负责法属殖民地旅游海报设计任务的机构和企业，主要有殖民地办事处（法国政府殖民部的一个机构），巴黎、里昂和地中海铁路公司，以及轮船公司，主要包括泛大西洋总公司（C. G. T.）、Messageryies Maritime 和 Compagnie de Navigation Paquet 在内。
+  claim_scope: basic_fact
+  accessed_date: null
+- evidence_id: evd-french-tourism-posters-004
+  field: 创作过程/地方
+  source_id: ch33-africa
+  source_span: L391
+  original_quote: 殖民地铁路也创作了很多海报，例如突尼斯铁路（Chemins de Fer Tunisiens）和众多地方旅游局，尤其在摩洛哥，设立了有一个代表保护国内诸多城市和区域的组织完善的旅游业协会。
+  claim_scope: basic_fact
+  accessed_date: null
+- evidence_id: evd-french-tourism-posters-005
+  field: 创作过程/航空
+  source_id: ch33-africa
+  source_span: L401
+  original_quote: 随着1919年航空旅行的起步，Latécoère公司（后更名为GénéraleAérospatiale）首次提供摩洛哥航班，诸多航空公司如非洲航空（AirAfrique）、阿特拉斯航空（AirAtlas）、蓝色航空（AirBleu）、邮政航空（Aeropostale）、帝国航空（Imperial Airways）、比利时航空（Sabena）和南非航空公司也制作了许多海报，以鼓励游客去光顾它们的新航线。
+  claim_scope: basic_fact
+  accessed_date: null

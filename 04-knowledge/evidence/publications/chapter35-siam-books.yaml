@@ -1,0 +1,32 @@
+# 证据表 · chapter35-siam-books
+# 生成：scripts/build_evidence.py（evidence_id / source_id / source_span / original_quote 不要手改）
+# 手填：field =「<字段组>/<项目>」，claim_scope = 五级之一
+# 空 field 或空 claim_scope 视为未登记，check_evidence.py 报 E。
+schema_version: 1
+kind: evidence-table
+ku_id: publications/chapter35-siam-books.md
+ku_type: publication
+doc_id: ch35-asia-china-siam
+independence_group: book_ch35-asia-china-siam
+evidence:
+- evidence_id: evd-chapter35-siam-books-001
+  field: 创作过程/设计
+  source_id: ch35-asia-china-siam
+  source_span: L644
+  original_quote: 'Anake, Nawigamune. A Century of Thai Graphic Design. Bangkok: River Books, 2000.'
+  claim_scope: basic_fact
+  accessed_date: null
+- evidence_id: evd-chapter35-siam-books-002
+  field: 创作过程/通史
+  source_id: ch35-asia-china-siam
+  source_span: L646
+  original_quote: 'Tarling, Nicholas, ed. The Cambridge History of Southeast Asia, Vol. 2pt. 1: From c. 1800 to the 1930s. Cambridge: Cambridge University Press, 1999 (c. 1992).'
+  claim_scope: basic_fact
+  accessed_date: null
+- evidence_id: evd-chapter35-siam-books-003
+  field: 创作过程/民族主义
+  source_id: ch35-asia-china-siam
+  source_span: L648
+  original_quote: ' King Vajiravudh and the Development of Thai Nationalism. Honolulu: University Press of Hawaii, 1978.'
+  claim_scope: basic_fact
+  accessed_date: null

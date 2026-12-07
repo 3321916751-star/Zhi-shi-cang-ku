@@ -1,0 +1,46 @@
+# 证据表 · robie-house-furniture
+# 生成：scripts/build_evidence.py（evidence_id / source_id / source_span / original_quote 不要手改）
+# 手填：field =「<字段组>/<项目>」，claim_scope = 五级之一
+# 空 field 或空 claim_scope 视为未登记，check_evidence.py 报 E。
+schema_version: 1
+kind: evidence-table
+ku_id: works/robie-house-furniture.md
+ku_type: work
+doc_id: ch13-united-states
+independence_group: book_ch13-united-states
+evidence:
+- evidence_id: evd-robie-house-furniture-001
+  field: 题名/中文名
+  source_id: ch13-united-states
+  source_span: L378
+  original_quote: 赖特为其早先设计的许多房屋构思了家具样式。
+  claim_scope: basic_fact
+  accessed_date: null
+- evidence_id: evd-robie-house-furniture-002
+  field: 创作过程/统一空间
+  source_id: ch13-united-states
+  source_span: L378
+  original_quote: 他将他的室内设计看作统一的空间，桌椅、灯具、壁柜和橱柜都要与彩色玻璃窗的设计交相辉映。
+  claim_scope: basic_fact
+  accessed_date: null
+- evidence_id: evd-robie-house-furniture-003
+  field: 创作过程/平正家具
+  source_id: ch13-united-states
+  source_span: L378
+  original_quote: 赖特很喜欢平正的家具，有些椅背和桌子支架上还用了板条。
+  claim_scope: basic_fact
+  accessed_date: null
+- evidence_id: evd-robie-house-furniture-004
+  field: 基本信息/住宅
+  source_id: ch13-united-states
+  source_span: L378
+  original_quote: 这在他为芝加哥的罗比住宅设计的餐厅套件中显而易见，这幢房子建于1908年至1910年（图13.11）。
+  claim_scope: basic_fact
+  accessed_date: null
+- evidence_id: evd-robie-house-furniture-005
+  field: 创作过程/合作
+  source_id: ch13-united-states
+  source_span: L378
+  original_quote: 为了设计罗比住宅的家具以及其他房屋的装修，赖特还与乔治·聂德肯（George Niedecken, 1878—1945年）合作，后者是位于密尔沃基的一家公司的合伙人，即聂德肯-沃尔布里奇公司（Niedecken-Walbridge Company）。
+  claim_scope: basic_fact
+  accessed_date: null

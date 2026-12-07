@@ -1,0 +1,25 @@
+# 证据表 · supercoops
+# 生成：scripts/build_evidence.py（evidence_id / source_id / source_span / original_quote 不要手改）
+# 手填：field =「<字段组>/<项目>」，claim_scope = 五级之一
+# 空 field 或空 claim_scope 视为未登记，check_evidence.py 报 E。
+schema_version: 1
+kind: evidence-table
+ku_id: institutions/supercoops.md
+ku_type: institution
+doc_id: ch30-latin-america-south
+independence_group: book_ch30-latin-america-south
+evidence:
+- evidence_id: evd-supercoops-001
+  field: 创作过程/网络
+  source_id: ch30-latin-america-south
+  source_span: L231
+  original_quote: 除了建设房屋，工人住房合作社还在整个阿根廷建立了一个名为“超级合作”（Supercoops）的合作超市网络。
+  claim_scope: basic_fact
+  accessed_date: null
+- evidence_id: evd-supercoops-002
+  field: 创作过程/比较
+  source_id: ch30-latin-america-south
+  source_span: L231
+  original_quote: 合作社解决住房和工人阶级需求问题的宽泛方法与德国的新法兰克福项目有一些相似之处，不同之处在于，新法兰克福限于单一城市的住房开发，其服务人数远远少于工人住房合作社。
+  claim_scope: basic_fact
+  accessed_date: null

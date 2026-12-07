@@ -1,0 +1,46 @@
+# 证据表 · otto-wagner
+# 生成：scripts/build_evidence.py（evidence_id / source_id / source_span / original_quote 不要手改）
+# 手填：field =「<字段组>/<项目>」，claim_scope = 五级之一
+# 空 field 或空 claim_scope 视为未登记，check_evidence.py 报 E。
+schema_version: 1
+kind: evidence-table
+ku_id: persons/otto-wagner.md
+ku_type: person
+doc_id: ch12-art-nouveau
+independence_group: book_ch12-art-nouveau
+evidence:
+- evidence_id: evd-otto-wagner-001
+  field: 题名/中文名
+  source_id: ch12-art-nouveau
+  source_span: L453
+  original_quote: 奥布里兹和霍夫曼都曾是维也纳美术学院建筑系主任奥托·瓦格纳（Otto Wagner, 1841—1918）的学生和宠儿。
+  claim_scope: basic_fact
+  accessed_date: null
+- evidence_id: evd-otto-wagner-002
+  field: 创作过程/早年
+  source_id: ch12-art-nouveau
+  source_span: L453
+  original_quote: 在职业生涯的开始阶段，瓦格纳用历史性风格为维也纳环城大道设计了建筑，环城大道的建设始于1859年。
+  claim_scope: basic_fact
+  accessed_date: null
+- evidence_id: evd-otto-wagner-003
+  field: 创作过程/转向
+  source_id: ch12-art-nouveau
+  source_span: L455
+  original_quote: 瓦格纳或许是第一位从令人倒胃口的历史主义中跳出来的维也纳建筑师，他以一种更为理性和有秩序的风格进行设计，这种风格在他承担的大工程中展现出来。
+  claim_scope: source_claim
+  accessed_date: null
+- evidence_id: evd-otto-wagner-004
+  field: 创作过程/城市铁路
+  source_id: ch12-art-nouveau
+  source_span: L455
+  original_quote: 1894至1901年间，他为维也纳新的城市铁路系统设计了超过30座车站以及许多也是这个系统构成部分的高架桥、桥梁和隧道。
+  claim_scope: basic_fact
+  accessed_date: null
+- evidence_id: evd-otto-wagner-005
+  field: 创作过程/著作
+  source_id: ch12-art-nouveau
+  source_span: L457
+  original_quote: 瓦格纳1895年的书籍《现代建筑》（Moderne Architektur）以及他在美术学院的教学对随后一代建筑师产生了强大的影响，其中最重要的是奥布里奇和霍夫曼。
+  claim_scope: basic_fact
+  accessed_date: null

@@ -1,0 +1,60 @@
+# 证据表 · city-state
+# 生成：scripts/build_evidence.py（evidence_id / source_id / source_span / original_quote 不要手改）
+# 手填：field =「<字段组>/<项目>」，claim_scope = 五级之一
+# 空 field 或空 claim_scope 视为未登记，check_evidence.py 报 E。
+schema_version: 1
+kind: evidence-table
+ku_id: terms/city-state.md
+ku_type: term
+doc_id: ch02-early-civilizations
+independence_group: book_ch02-early-civilizations
+evidence:
+- evidence_id: evd-city-state-001
+  field: 历史用法/出现
+  source_id: ch02-early-civilizations
+  source_span: L31
+  original_quote: 约从公元前4000年延续至公元前3100年的乌鲁克文化（Uruk）与早期苏美尔文明有重叠之处。在此期间，由于美索不达米亚南部的贸易日渐增长，大量社会阶层分明的城市开始出现。
+  claim_scope: basic_fact
+  accessed_date: null
+- evidence_id: evd-city-state-002
+  field: 基本信息/数量
+  source_id: ch02-early-civilizations
+  source_span: L31
+  original_quote: 苏美尔文明由大约12个城邦组成；由于运河和边界地区贸易增长，阶层分化的城市兴起并形成了所谓城邦。
+  claim_scope: basic_fact
+  accessed_date: null
+- evidence_id: evd-city-state-003
+  field: 基本信息/核心设施
+  source_id: ch02-early-civilizations
+  source_span: L31
+  original_quote: 每个城邦都有各自的神庙，用以供奉城邦的保护神、祭司和国王。
+  claim_scope: basic_fact
+  accessed_date: null
+- evidence_id: evd-city-state-004
+  field: 来源实例/工匠
+  source_id: ch02-early-civilizations
+  source_span: L31
+  original_quote: 工匠亦是苏美尔社会的特征之一，他们能够将全部时间用来制造满足不同用途的物品，如家用、战争和贸易用途等。
+  claim_scope: source_claim
+  accessed_date: null
+- evidence_id: evd-city-state-005
+  field: 来源实例/社会层级
+  source_id: ch02-early-civilizations
+  source_span: L33
+  original_quote: 他们都是以国王和祭司为阶级社会的最高阶层。
+  claim_scope: source_claim
+  accessed_date: null
+- evidence_id: evd-city-state-006
+  field: 来源实例/社会层级
+  source_id: ch02-early-civilizations
+  source_span: L33
+  original_quote: 富有的地主、政府官员和商人组成了上级阶层，规模庞大的奴隶构成了下级阶层，而农民、工匠和涉及设计的其他人则处于二者之间，属于中间阶层。
+  claim_scope: source_claim
+  accessed_date: null
+- evidence_id: evd-city-state-007
+  field: 概念辨析/与埃及
+  source_id: ch02-early-civilizations
+  source_span: L128
+  original_quote: 埃及也没有类似于苏美尔的城邦体制。
+  claim_scope: basic_fact
+  accessed_date: null

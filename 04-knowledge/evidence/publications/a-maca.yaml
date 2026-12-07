@@ -1,0 +1,39 @@
+# 证据表 · a-maca
+# 生成：scripts/build_evidence.py（evidence_id / source_id / source_span / original_quote 不要手改）
+# 手填：field =「<字段组>/<项目>」，claim_scope = 五级之一
+# 空 field 或空 claim_scope 视为未登记，check_evidence.py 报 E。
+schema_version: 1
+kind: evidence-table
+ku_id: publications/a-maca.md
+ku_type: publication
+doc_id: ch29-latin-america-caribbean
+independence_group: book_ch29-latin-america-caribbean
+evidence:
+- evidence_id: evd-a-maca-001
+  field: 创作过程/流行
+  source_id: ch29-latin-america-caribbean
+  source_span: L600
+  original_quote: 《苹果》（A Maçã），首次出现于1922年，并迅速成为里约热内卢最受欢迎的周刊，虽然它只持续了短短的7年。
+  claim_scope: basic_fact
+  accessed_date: null
+- evidence_id: evd-a-maca-002
+  field: 创作过程/发行
+  source_id: ch29-latin-america-caribbean
+  source_span: L600
+  original_quote: 这是一本讽刺杂志，由以批评文章和讽刺故事闻名的著名作家温贝托·德·坎波斯（Humberto de Campos, 1886—1934）发行。
+  claim_scope: basic_fact
+  accessed_date: null
+- evidence_id: evd-a-maca-003
+  field: 创作过程/设计
+  source_id: ch29-latin-america-caribbean
+  source_span: L600
+  original_quote: 它的流行与其活泼生动的设计不无关系。
+  claim_scope: basic_fact
+  accessed_date: null
+- evidence_id: evd-a-maca-004
+  field: 创作过程/总监
+  source_id: ch29-latin-america-caribbean
+  source_span: L600
+  original_quote: 其设计既采用了法国时尚出版物的许多元素，也包含不少原创内容。
+  claim_scope: basic_fact
+  accessed_date: null

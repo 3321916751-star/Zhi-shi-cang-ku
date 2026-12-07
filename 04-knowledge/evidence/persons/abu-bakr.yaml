@@ -1,0 +1,25 @@
+# 证据表 · abu-bakr
+# 生成：scripts/build_evidence.py（evidence_id / source_id / source_span / original_quote 不要手改）
+# 手填：field =「<字段组>/<项目>」，claim_scope = 五级之一
+# 空 field 或空 claim_scope 视为未登记，check_evidence.py 报 E。
+schema_version: 1
+kind: evidence-table
+ku_id: persons/abu-bakr.md
+ku_type: person
+doc_id: ch04-medieval-islamic
+independence_group: book_ch04-medieval-islamic
+evidence:
+- evidence_id: evd-abu-bakr-001
+  field: 身份/工种位置
+  source_id: ch04-medieval-islamic
+  source_span: L167
+  original_quote: 同犹太教和基督教手抄本基于宗教文本一样，阿拉伯书籍创作人员也分成两部分，即书法家、彩饰书稿人或手抄本插图画家。
+  claim_scope: source_claim
+  accessed_date: null
+- evidence_id: evd-abu-bakr-002
+  field: 作品/水准
+  source_id: ch04-medieval-islamic
+  source_span: L167
+  original_quote: 在14世纪的埃及马木路克风格彩饰书稿艺人的作品中，人称“萨迪克”（Sandal，译者注：忠贞者）的艾布·伯克尔（Abu Bakr，生卒年不详）所做的几何及植物图案装饰在丰富性及复杂度方面都达到了较高水平（彩图8）。
+  claim_scope: source_claim
+  accessed_date: null

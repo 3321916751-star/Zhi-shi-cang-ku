@@ -1,0 +1,32 @@
+# 证据表 · british-big-four-railways
+# 生成：scripts/build_evidence.py（evidence_id / source_id / source_span / original_quote 不要手改）
+# 手填：field =「<字段组>/<项目>」，claim_scope = 五级之一
+# 空 field 或空 claim_scope 视为未登记，check_evidence.py 报 E。
+schema_version: 1
+kind: evidence-table
+ku_id: institutions/british-big-four-railways.md
+ku_type: institution
+doc_id: ch23-britain
+independence_group: book_ch23-britain
+evidence:
+- evidence_id: evd-british-big-four-railways-001
+  field: 创作过程/公司
+  source_id: ch23-britain
+  source_span: L250
+  original_quote: 1921年，铁路法实施之后，英国相当多的铁路建设主要由以下四个公司进行管理：伦敦、英格兰中部和苏格兰铁路公司（LMS）、伦敦与东北地区铁路公司（LNER）、大西部铁路公 司（GWR）和南部铁路公司（SR）。
+  claim_scope: basic_fact
+  accessed_date: null
+- evidence_id: evd-british-big-four-railways-002
+  field: 创作过程/投资
+  source_id: ch23-britain
+  source_span: L250
+  original_quote: 为了与汽车和空中旅行竞争，铁路投资了新的引擎与车辆，同时也很强调公共宣传。
+  claim_scope: basic_fact
+  accessed_date: null
+- evidence_id: evd-british-big-four-railways-003
+  field: 评价与研究/定位
+  source_id: ch23-britain
+  source_span: L250
+  original_quote: 尽管管理不同的路线，这些公司下的铁路系统都渴望成为英国最现代最舒适最快捷的铁路线。
+  claim_scope: basic_fact
+  accessed_date: null

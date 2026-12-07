@@ -1,0 +1,32 @@
+# 证据表 · citroen-2cv
+# 生成：scripts/build_evidence.py（evidence_id / source_id / source_span / original_quote 不要手改）
+# 手填：field =「<字段组>/<项目>」，claim_scope = 五级之一
+# 空 field 或空 claim_scope 视为未登记，check_evidence.py 报 E。
+schema_version: 1
+kind: evidence-table
+ku_id: works/citroen-2cv.md
+ku_type: work
+doc_id: ch22-france
+independence_group: book_ch22-france
+evidence:
+- evidence_id: evd-citroen-2cv-001
+  field: 创作过程/缘起
+  source_id: ch22-france
+  source_span: L219
+  original_quote: 米其林公司总监皮埃尔·朱尔斯·博兰格尔接管了这家公司，并且一直管理它直到1935年安德烈·雪铁龙去世，他选择开发一款“微型车”作为他的第一个项目。
+  claim_scope: basic_fact
+  accessed_date: null
+- evidence_id: evd-citroen-2cv-002
+  field: 创作过程/设计
+  source_id: ch22-france
+  source_span: L219
+  original_quote: 雪铁龙这款车被称为2CV或“两匹马力”，贝托尼设计的倾斜的线条风格与他的“开路先锋”车（Traction Avant）更丰富的曲线截然不同。
+  claim_scope: basic_fact
+  accessed_date: null
+- evidence_id: evd-citroen-2cv-003
+  field: 创作过程/投产
+  source_id: ch22-france
+  source_span: L219
+  original_quote: 但由于第二次世界大战爆发，这款汽车一直只是原型，直到1948年才投放市场。
+  claim_scope: basic_fact
+  accessed_date: null

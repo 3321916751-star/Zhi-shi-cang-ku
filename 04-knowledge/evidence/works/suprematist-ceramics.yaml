@@ -1,0 +1,32 @@
+# 证据表 · suprematist-ceramics
+# 生成：scripts/build_evidence.py（evidence_id / source_id / source_span / original_quote 不要手改）
+# 手填：field =「<字段组>/<项目>」，claim_scope = 五级之一
+# 空 field 或空 claim_scope 视为未登记，check_evidence.py 报 E。
+schema_version: 1
+kind: evidence-table
+ku_id: works/suprematist-ceramics.md
+ku_type: work
+doc_id: ch20-soviet-union
+independence_group: book_ch20-soviet-union
+evidence:
+- evidence_id: evd-suprematist-ceramics-001
+  field: 基本信息/地点
+  source_id: ch20-soviet-union
+  source_span: L228
+  original_quote: 1923年，来自维特伯斯克艺术学院的两个学生尼古拉·苏丁（Nikolai Suetin, 1897—1954）和伊利亚·查什尼克（Ilya Chashnik, 1902—1929）跟随他们的老师来到列宁格勒，开始在罗蒙诺索夫瓷器厂工作。
+  claim_scope: basic_fact
+  accessed_date: null
+- evidence_id: evd-suprematist-ceramics-002
+  field: 创作过程/方法
+  source_id: ch20-soviet-union
+  source_span: L228
+  original_quote: 他们将至上主义设计应用于茶壶、 茶杯和茶碟的现有形态，使它们适合这些物体的弯曲表面（图20.10）。
+  claim_scope: basic_fact
+  accessed_date: null
+- evidence_id: evd-suprematist-ceramics-003
+  field: 创作过程/设计者
+  source_id: ch20-soviet-union
+  source_span: L238
+  original_quote: 作为一位前包豪斯建筑学派的学生，斯特里克随后用伊娃·齐塞尔（Eva Zeisel）这个名字在国际上收获很多赞誉。
+  claim_scope: basic_fact
+  accessed_date: null

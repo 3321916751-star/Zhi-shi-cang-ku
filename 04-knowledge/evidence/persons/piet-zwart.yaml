@@ -1,0 +1,39 @@
+# 证据表 · piet-zwart
+# 生成：scripts/build_evidence.py（evidence_id / source_id / source_span / original_quote 不要手改）
+# 手填：field =「<字段组>/<项目>」，claim_scope = 五级之一
+# 空 field 或空 claim_scope 视为未登记，check_evidence.py 报 E。
+schema_version: 1
+kind: evidence-table
+ku_id: persons/piet-zwart.md
+ku_type: person
+doc_id: ch24-western-southern-europe
+independence_group: book_ch24-western-southern-europe
+evidence:
+- evidence_id: evd-piet-zwart-001
+  field: 创作过程/背景
+  source_id: ch24-western-southern-europe
+  source_span: L277
+  original_quote: 在1923年转行做平面设计之前，兹瓦特是一名家具和室内设计师。
+  claim_scope: basic_fact
+  accessed_date: null
+- evidence_id: evd-piet-zwart-002
+  field: 创作过程/NKF
+  source_id: ch24-western-southern-europe
+  source_span: L279
+  original_quote: 兹瓦特称自己为“typotekt”，以建筑学或结构方式布置印刷版面。
+  claim_scope: basic_fact
+  accessed_date: null
+- evidence_id: evd-piet-zwart-003
+  field: 创作过程/手法
+  source_id: ch24-western-southern-europe
+  source_span: L296
+  original_quote: 到20世纪20年代中期时，兹瓦特开始在他的NKF广告中融入照片和蒙太奇照片。
+  claim_scope: basic_fact
+  accessed_date: null
+- evidence_id: evd-piet-zwart-004
+  field: 评价与研究/定位
+  source_id: ch24-western-southern-europe
+  source_span: L298
+  original_quote: 作为左翼政治激进分子，他更多地受到俄国革命而非更早期主张理想社会主义的威廉·莫里斯的影响。
+  claim_scope: basic_fact
+  accessed_date: null

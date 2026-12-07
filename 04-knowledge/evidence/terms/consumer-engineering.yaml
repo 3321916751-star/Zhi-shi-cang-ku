@@ -1,0 +1,53 @@
+# 证据表 · consumer-engineering
+# 生成：scripts/build_evidence.py（evidence_id / source_id / source_span / original_quote 不要手改）
+# 手填：field =「<字段组>/<项目>」，claim_scope = 五级之一
+# 空 field 或空 claim_scope 视为未登记，check_evidence.py 报 E。
+schema_version: 1
+kind: evidence-table
+ku_id: terms/consumer-engineering.md
+ku_type: term
+doc_id: ch28-united-states
+independence_group: book_ch28-united-states
+evidence:
+- evidence_id: evd-consumer-engineering-001
+  field: 创作过程/代表
+  source_id: ch28-united-states
+  source_span: L34
+  original_quote: 蔡斯提出经济地使用资源，减少废弃物的观点遭到广告业的代言人的反对，最著名的有罗伊·谢尔顿（Roy Sheldon）和埃格蒙特·阿伦 斯（Egmont Arens），他们在其著作《消费者工程》（1932）中指出美国经济的真正问题是消费不足。
+  claim_scope: basic_fact
+  accessed_date: null
+- evidence_id: evd-consumer-engineering-002
+  field: 创作过程/主张
+  source_id: ch28-united-states
+  source_span: L34
+  original_quote: 他们提出广告代理的功能是使美国消费者相信，新产品即使还能使用也应该经常被替换。
+  claim_scope: basic_fact
+  accessed_date: null
+- evidence_id: evd-consumer-engineering-003
+  field: 创作过程/主张
+  source_id: ch28-united-states
+  source_span: L34
+  original_quote: 对这些广告人而言，设计仅仅是一种让产品看起来更诱人，从而提升消费吸引力的技巧。
+  claim_scope: basic_fact
+  accessed_date: null
+- evidence_id: evd-consumer-engineering-004
+  field: 创作过程/代表
+  source_id: ch28-united-states
+  source_span: L36
+  original_quote: “消费者工程”这个词最初来自广告经理人尼斯特·埃尔莫·卡尔金斯（Ernest Elmo Calkins, 1868—1964）1932年以前某次对广告职业规则的论述。
+  claim_scope: basic_fact
+  accessed_date: null
+- evidence_id: evd-consumer-engineering-005
+  field: 创作过程/代表
+  source_id: ch28-united-states
+  source_span: L36
+  original_quote: 谢尔顿和阿伦斯在其著作中进一步发展了这个概念，称“消费者工程”为新的商业科学。
+  claim_scope: basic_fact
+  accessed_date: null
+- evidence_id: evd-consumer-engineering-006
+  field: 创作过程/争议
+  source_id: ch28-united-states
+  source_span: L36
+  original_quote: 他们的方法对设计的正面作用之处在于，他们强调改进产品质量使其更具吸引力，但他们做出这样的声明，完全无视蔡斯和其他人所称的“有计划废止制”将带来大量废物，为未来后代子孙留下不得不偿还的债务。
+  claim_scope: basic_fact
+  accessed_date: null

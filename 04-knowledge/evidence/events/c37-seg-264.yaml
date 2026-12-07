@@ -1,0 +1,32 @@
+# 证据表 · c37-seg-264
+# 生成：scripts/build_evidence.py（evidence_id / source_id / source_span / original_quote 不要手改）
+# 手填：field =「<字段组>/<项目>」，claim_scope = 五级之一
+# 空 field 或空 claim_scope 视为未登记，check_evidence.py 报 E。
+schema_version: 1
+kind: evidence-table
+ku_id: events/c37-seg-264.md
+ku_type: event
+doc_id: ch37-second-world-war
+independence_group: book_ch37-second-world-war
+evidence:
+- evidence_id: evd-c37-seg-264-001
+  field: 创作过程/要点1
+  source_id: ch37-second-world-war
+  source_span: L744
+  original_quote: 还有一些针对工厂工人的更具侵略性的海报上面写着“给他们支持”以及“战争从工厂开始”。
+  claim_scope: basic_fact
+  accessed_date: null
+- evidence_id: evd-c37-seg-264-002
+  field: 创作过程/要点2
+  source_id: ch37-second-world-war
+  source_span: L744
+  original_quote: 这些海报由各类艺术家以戏剧性绘画组成，展示了战斗中的英国军队，与采用了粗体黑体字的竞选口号形成鲜明的对照。
+  claim_scope: basic_fact
+  accessed_date: null
+- evidence_id: evd-c37-seg-264-003
+  field: 创作过程/要点3
+  source_id: ch37-second-world-war
+  source_span: L744
+  original_quote: 这两种海报的目标都是增强军队各部门的勇气和效能，并且强调给他们提供武器的工厂、工人，以及弹药是英国军事成功的关键。
+  claim_scope: basic_fact
+  accessed_date: null

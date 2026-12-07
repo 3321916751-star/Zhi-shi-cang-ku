@@ -1,0 +1,39 @@
+# 证据表 · brazil-small-industry
+# 生成：scripts/build_evidence.py（evidence_id / source_id / source_span / original_quote 不要手改）
+# 手填：field =「<字段组>/<项目>」，claim_scope = 五级之一
+# 空 field 或空 claim_scope 视为未登记，check_evidence.py 报 E。
+schema_version: 1
+kind: evidence-table
+ku_id: terms/brazil-small-industry.md
+ku_type: term
+doc_id: ch29-latin-america-caribbean
+independence_group: book_ch29-latin-america-caribbean
+evidence:
+- evidence_id: evd-brazil-small-industry-001
+  field: 创作过程/扩大
+  source_id: ch29-latin-america-caribbean
+  source_span: L485
+  original_quote: 尽管直到新国家体制（Estado Novo）建立之前，工业领域并没有任何重大的飞跃或惊人的创新，但工业生产却一直在扩大。
+  claim_scope: basic_fact
+  accessed_date: null
+- evidence_id: evd-brazil-small-industry-002
+  field: 创作过程/传统
+  source_id: ch29-latin-america-caribbean
+  source_span: L485
+  original_quote: 小型制造商使用传统工艺技术制造了手推车、货车和帆船。
+  claim_scope: basic_fact
+  accessed_date: null
+- evidence_id: evd-brazil-small-industry-003
+  field: 创作过程/冰箱
+  source_id: ch29-latin-america-caribbean
+  source_span: L485
+  original_quote: 冰箱的生产在第一次世界大战之前已经开始，并在此之后继续发展。
+  claim_scope: basic_fact
+  accessed_date: null
+- evidence_id: evd-brazil-small-industry-004
+  field: 创作过程/农机
+  source_id: ch29-latin-america-caribbean
+  source_span: L485
+  original_quote: 简单工具的制造逐渐发展成了为咖啡和水稻生产服务的农业机器设计。
+  claim_scope: basic_fact
+  accessed_date: null

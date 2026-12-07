@@ -1,0 +1,32 @@
+# 证据表 · taiwan-commodity-art-exhibition-1932
+# 生成：scripts/build_evidence.py（evidence_id / source_id / source_span / original_quote 不要手改）
+# 手填：field =「<字段组>/<项目>」，claim_scope = 五级之一
+# 空 field 或空 claim_scope 视为未登记，check_evidence.py 报 E。
+schema_version: 1
+kind: evidence-table
+ku_id: events/taiwan-commodity-art-exhibition-1932.md
+ku_type: event
+doc_id: ch36-asia-japan
+independence_group: book_ch36-asia-japan
+evidence:
+- evidence_id: evd-taiwan-commodity-art-exhibition-1932-001
+  field: 创作过程/规模
+  source_id: ch36-asia-japan
+  source_span: L502
+  original_quote: 受殖民统治时期，在台湾举行的最大规模的展会之一便是1932年举行的商品艺术展。
+  claim_scope: basic_fact
+  accessed_date: null
+- evidence_id: evd-taiwan-commodity-art-exhibition-1932-002
+  field: 创作过程/展品
+  source_id: ch36-asia-japan
+  source_span: L502
+  original_quote: 那次 展会展出了许多欧洲国家、美国、日本以及中国台湾的设计作品，包括海报、广告、宣传单、包装以及产品等等。
+  claim_scope: basic_fact
+  accessed_date: null
+- evidence_id: evd-taiwan-commodity-art-exhibition-1932-003
+  field: 创作过程/影响
+  source_id: ch36-asia-japan
+  source_span: L502
+  original_quote: 在其他的展会上，具有现代风格的作品也陆续被展出，促进了现代思想和平面设计对台湾当地居民的影响力，使得现代设计风格闻名于台湾设计领域。
+  claim_scope: basic_fact
+  accessed_date: null

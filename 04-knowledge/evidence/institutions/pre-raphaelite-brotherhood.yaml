@@ -1,0 +1,32 @@
+# 证据表 · pre-raphaelite-brotherhood
+# 生成：scripts/build_evidence.py（evidence_id / source_id / source_span / original_quote 不要手改）
+# 手填：field =「<字段组>/<项目>」，claim_scope = 五级之一
+# 空 field 或空 claim_scope 视为未登记，check_evidence.py 报 E。
+schema_version: 1
+kind: evidence-table
+ku_id: institutions/pre-raphaelite-brotherhood.md
+ku_type: institution
+doc_id: ch10-arts-crafts
+independence_group: book_ch10-arts-crafts
+evidence:
+- evidence_id: evd-pre-raphaelite-brotherhood-001
+  field: 基本信息/活动期
+  source_id: ch10-arts-crafts
+  source_span: L21
+  original_quote: 在1851至1854年间，他支持一群自称为“拉斐尔前派兄弟会”（Pre-Raphaelite Brotherhood）的画家，因为他们受到了15世纪和16世纪意大利艺术的启发。
+  claim_scope: basic_fact
+  accessed_date: null
+- evidence_id: evd-pre-raphaelite-brotherhood-002
+  field: 创作过程/立场
+  source_id: ch10-arts-crafts
+  source_span: L21
+  original_quote: 因为反对皇家学院的生硬绘画，所以他们在所推崇的中世纪主题中寻找对生活更富有浪漫和精神视角的描绘。
+  claim_scope: source_claim
+  accessed_date: null
+- evidence_id: evd-pre-raphaelite-brotherhood-003
+  field: 评价与研究/成员影响
+  source_id: ch10-arts-crafts
+  source_span: L21
+  original_quote: 在这群人中，但丁·迦百利·罗塞蒂（Dante Gabriel Rosetti, 1828—1882年）、福特·马多克斯·布朗（Ford Maddox Brown, 1821—1893年）后来积极地与设计师威廉·莫里斯和他的朋友爱德华·伯恩·琼斯（Edward Burne-Jones, 1833—1898年）进行联系。
+  claim_scope: basic_fact
+  accessed_date: null

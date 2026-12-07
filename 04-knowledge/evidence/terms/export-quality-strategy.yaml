@@ -1,0 +1,39 @@
+# 证据表 · export-quality-strategy
+# 生成：scripts/build_evidence.py（evidence_id / source_id / source_span / original_quote 不要手改）
+# 手填：field =「<字段组>/<项目>」，claim_scope = 五级之一
+# 空 field 或空 claim_scope 视为未登记，check_evidence.py 报 E。
+schema_version: 1
+kind: evidence-table
+ku_id: terms/export-quality-strategy.md
+ku_type: term
+doc_id: ch36-asia-japan
+independence_group: book_ch36-asia-japan
+evidence:
+- evidence_id: evd-export-quality-strategy-001
+  field: 创作过程/战略
+  source_id: ch36-asia-japan
+  source_span: L21
+  original_quote: 明治时期，日本考虑以提高出口产品的质量来作为向工业化国家转变的战略。
+  claim_scope: basic_fact
+  accessed_date: null
+- evidence_id: evd-export-quality-strategy-002
+  field: 创作过程/重点
+  source_id: ch36-asia-japan
+  source_span: L21
+  original_quote: 但是这一时期日本在工业上最大的成功，不是大规模生产消费品（因为它认为这不是经济发展的主要方面），而是发展重工业和生产制造军事装备。
+  claim_scope: basic_fact
+  accessed_date: null
+- evidence_id: evd-export-quality-strategy-003
+  field: 创作过程/农商部
+  source_id: ch36-asia-japan
+  source_span: L21
+  original_quote: 尽管如此，1881年成立的农业部和商业部，仍表现出了对于发展国际贸易的重大兴趣。
+  claim_scope: basic_fact
+  accessed_date: null
+- evidence_id: evd-export-quality-strategy-004
+  field: 创作过程/市场
+  source_id: ch36-asia-japan
+  source_span: L21
+  original_quote: 初期，它们最成功的战略就是将西方消费市场定位为商业目标。
+  claim_scope: basic_fact
+  accessed_date: null

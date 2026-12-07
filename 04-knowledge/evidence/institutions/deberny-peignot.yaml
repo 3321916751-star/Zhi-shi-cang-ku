@@ -1,0 +1,32 @@
+# 证据表 · deberny-peignot
+# 生成：scripts/build_evidence.py（evidence_id / source_id / source_span / original_quote 不要手改）
+# 手填：field =「<字段组>/<项目>」，claim_scope = 五级之一
+# 空 field 或空 claim_scope 视为未登记，check_evidence.py 报 E。
+schema_version: 1
+kind: evidence-table
+ku_id: institutions/deberny-peignot.md
+ku_type: institution
+doc_id: ch22-france
+independence_group: book_ch22-france
+evidence:
+- evidence_id: evd-deberny-peignot-001
+  field: 基本信息/成立
+  source_id: ch22-france
+  source_span: L368
+  original_quote: 1923年，两个重要的字体公司合并组成了“德贝尔尼和佩尼奥”公司，这是20世纪二三十年代最重要的造字公司。
+  claim_scope: basic_fact
+  accessed_date: null
+- evidence_id: evd-deberny-peignot-002
+  field: 基本信息/领导者
+  source_id: ch22-france
+  source_span: L368
+  original_quote: 乔治的儿子，查尔斯·佩尼奥（Charles Peignot, 1897—1983）在合并后领导了新的造字厂，延续了以往的传统，委托著名艺术家和设计师设计字体。
+  claim_scope: basic_fact
+  accessed_date: null
+- evidence_id: evd-deberny-peignot-003
+  field: 创作过程/理念
+  source_id: ch22-france
+  source_span: L368
+  original_quote: 佩尼奥强烈感到他的造字厂应该创造现代字体，而不是依靠过去的设计。
+  claim_scope: basic_fact
+  accessed_date: null

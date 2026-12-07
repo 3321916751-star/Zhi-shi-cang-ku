@@ -1,0 +1,39 @@
+# 证据表 · scandinavia-interwar-overview
+# 生成：scripts/build_evidence.py（evidence_id / source_id / source_span / original_quote 不要手改）
+# 手填：field =「<字段组>/<项目>」，claim_scope = 五级之一
+# 空 field 或空 claim_scope 视为未登记，check_evidence.py 报 E。
+schema_version: 1
+kind: evidence-table
+ku_id: terms/scandinavia-interwar-overview.md
+ku_type: term
+doc_id: ch26-scandinavia
+independence_group: book_ch26-scandinavia
+evidence:
+- evidence_id: evd-scandinavia-interwar-overview-001
+  field: 基本信息/性质
+  source_id: ch26-scandinavia
+  source_span: L7
+  original_quote: 一战爆发时，瑞典、丹麦和挪威宣布中立，而曾作为俄罗斯一部分的芬兰，在1917年俄国革命中也获得了独立。
+  claim_scope: basic_fact
+  accessed_date: null
+- evidence_id: evd-scandinavia-interwar-overview-002
+  field: 创作过程/经济
+  source_id: ch26-scandinavia
+  source_span: L7
+  original_quote: 20世纪20年代，瑞典伴随着贸易条件的改善而变得繁荣；虽然挪威工业产值不断增加，但丹麦和挪威仍出现了失业问题；由于芬兰作为新建立的国家，在依附于俄国时期极少有机会促进工业基础的建立，其经济结构相较于其他斯堪的纳维亚国家而言仍以农业为主。
+  claim_scope: basic_fact
+  accessed_date: null
+- evidence_id: evd-scandinavia-interwar-overview-003
+  field: 创作过程/大萧条
+  source_id: ch26-scandinavia
+  source_span: L7
+  original_quote: 20世纪30年代初的经济大萧条影响了所有的北欧国家，即使瑞典经济在30年代末已近乎完全复苏。
+  claim_scope: basic_fact
+  accessed_date: null
+- evidence_id: evd-scandinavia-interwar-overview-004
+  field: 评价与研究/定位
+  source_id: ch26-scandinavia
+  source_span: L9
+  original_quote: 大量改革被施行，包括保证女性的投票权，增加社会服务和规范化工作周时间。
+  claim_scope: basic_fact
+  accessed_date: null

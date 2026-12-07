@@ -1,0 +1,32 @@
+# 证据表 · oliver-percy-bernard
+# 生成：scripts/build_evidence.py（evidence_id / source_id / source_span / original_quote 不要手改）
+# 手填：field =「<字段组>/<项目>」，claim_scope = 五级之一
+# 空 field 或空 claim_scope 视为未登记，check_evidence.py 报 E。
+schema_version: 1
+kind: evidence-table
+ku_id: persons/oliver-percy-bernard.md
+ku_type: person
+doc_id: ch23-britain
+independence_group: book_ch23-britain
+evidence:
+- evidence_id: evd-oliver-percy-bernard-001
+  field: 创作过程/任职
+  source_id: ch23-britain
+  source_span: L94
+  original_quote: 最初，这个公司雇用剧场影院设计师奥利弗·柏西·伯纳德（Oliver Percy Bernard, 1881—1939）来设计椅子，1931年至1933年，在这位设计师加盟P.E.L.期间，这种椅子很多也被投入生产。
+  claim_scope: basic_fact
+  accessed_date: null
+- evidence_id: evd-oliver-percy-bernard-002
+  field: 创作过程/SP4B
+  source_id: ch23-britain
+  source_span: L94
+  original_quote: P.E.L.原本是想让传统的扶手椅使用钢制结构之后变得更加舒适，在SP4B扶手椅中，伯纳德采用绿色人造皮——一种人造塑料——设计了一套软椅，在这套软椅中采用钢管结构进行支撑。
+  claim_scope: basic_fact
+  accessed_date: null
+- evidence_id: evd-oliver-percy-bernard-003
+  field: 创作过程/另一款
+  source_id: ch23-britain
+  source_span: L94
+  original_quote: 然后，大家更熟悉的是他所设计的椅子，椅子非常优雅，其中有一个黑色的软垫和背部支撑，这些外套设计可以用来装饰其内部结构，即由德国勒克哈特兄弟公司（Luckhardt brothers）所供应的椅子框架模型。
+  claim_scope: basic_fact
+  accessed_date: null

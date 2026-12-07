@@ -1,0 +1,46 @@
+# 证据表 · yaqut-al-mustasimi
+# 生成：scripts/build_evidence.py（evidence_id / source_id / source_span / original_quote 不要手改）
+# 手填：field =「<字段组>/<项目>」，claim_scope = 五级之一
+# 空 field 或空 claim_scope 视为未登记，check_evidence.py 报 E。
+schema_version: 1
+kind: evidence-table
+ku_id: persons/yaqut-al-mustasimi.md
+ku_type: person
+doc_id: ch04-medieval-islamic
+independence_group: book_ch04-medieval-islamic
+evidence:
+- evidence_id: evd-yaqut-al-mustasimi-001
+  field: 评价与研究/本章定位
+  source_id: ch04-medieval-islamic
+  source_span: L165
+  original_quote: 在创建阿拉伯书法现代风格的过程中，第三个重要人物便是雅古特·穆斯泰阿绥米（Yaqut al-Mustasimi，13世纪早期—1298年）。
+  claim_scope: source_claim
+  accessed_date: null
+- evidence_id: evd-yaqut-al-mustasimi-002
+  field: 职业与生平履历/技术改良
+  source_id: ch04-medieval-islamic
+  source_span: L165
+  original_quote: 他在遵循伊本·穆格莱的几何原理和伊本·巴瓦卜的优雅美学的基础上，对书写工具进行了改良，如缩短了盖兰（qalam，译者注：伊斯兰书法使用的蘸水笔）或书法笔的笔尖，从而可以写出更为精细且多变的线条。
+  claim_scope: basic_fact
+  accessed_date: null
+- evidence_id: evd-yaqut-al-mustasimi-003
+  field: 称号与头衔/行业称号
+  source_id: ch04-medieval-islamic
+  source_span: L165
+  original_quote: 雅古特·穆斯泰阿绥米通常被称为书法家“苏丹”。
+  claim_scope: source_claim
+  accessed_date: null
+- evidence_id: evd-yaqut-al-mustasimi-004
+  field: 作品/作品地位
+  source_id: ch04-medieval-islamic
+  source_span: L165
+  original_quote: 直到今天，他的书法作品也被认为是重要的书写风格模版。
+  claim_scope: source_claim
+  accessed_date: null
+- evidence_id: evd-yaqut-al-mustasimi-005
+  field: 教育与师承/老师
+  source_id: ch04-medieval-islamic
+  source_span: L165
+  original_quote: 他师从本特·艾巴瑞（Bint Al-‘Ibari，？—1178年），这是一位曾跟随伊本·巴瓦卜学习的杰出女性书法家，据说其《古兰经》抄写复本达数千卷。
+  claim_scope: basic_fact
+  accessed_date: null

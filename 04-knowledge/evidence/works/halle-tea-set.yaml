@@ -1,0 +1,25 @@
+# 证据表 · halle-tea-set
+# 生成：scripts/build_evidence.py（evidence_id / source_id / source_span / original_quote 不要手改）
+# 手填：field =「<字段组>/<项目>」，claim_scope = 五级之一
+# 空 field 或空 claim_scope 视为未登记，check_evidence.py 报 E。
+schema_version: 1
+kind: evidence-table
+ku_id: works/halle-tea-set.md
+ku_type: work
+doc_id: ch21-weimar-germany
+independence_group: book_ch21-weimar-germany
+evidence:
+- evidence_id: evd-halle-tea-set-001
+  field: 基本信息/设计者
+  source_id: ch21-weimar-germany
+  source_span: L236
+  original_quote: 在陶瓷方面，玛格丽特·弗里德兰德·维尔登海恩（Marguerite Friedlander-Wildenhain, 1896—1985）和特鲁多·佩特里（Trude Petri, 1906—1989）为柏林皇家瓷厂（KPM）提供的设计使其成为现代陶瓷生产中的引领者。
+  claim_scope: basic_fact
+  accessed_date: null
+- evidence_id: evd-halle-tea-set-002
+  field: 创作过程/形制
+  source_id: ch21-weimar-germany
+  source_span: L245
+  original_quote: 设计师在茶壶和糖缸上添加了一些附属造型以弱化结合处的缝隙，茶杯、茶碟以及盘子则被切削得又矮又宽以便装饰优雅的刻花。
+  claim_scope: basic_fact
+  accessed_date: null

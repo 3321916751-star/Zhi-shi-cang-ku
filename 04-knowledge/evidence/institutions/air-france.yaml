@@ -1,0 +1,25 @@
+# 证据表 · air-france
+# 生成：scripts/build_evidence.py（evidence_id / source_id / source_span / original_quote 不要手改）
+# 手填：field =「<字段组>/<项目>」，claim_scope = 五级之一
+# 空 field 或空 claim_scope 视为未登记，check_evidence.py 报 E。
+schema_version: 1
+kind: evidence-table
+ku_id: institutions/air-france.md
+ku_type: institution
+doc_id: ch22-france
+independence_group: book_ch22-france
+evidence:
+- evidence_id: evd-air-france-001
+  field: 基本信息/成立
+  source_id: ch22-france
+  source_span: L221
+  original_quote: 1933年8月，五家法国航空公司联合起来 组成法国航空，几年后成为法国国家乘用飞机公司。
+  claim_scope: basic_fact
+  accessed_date: null
+- evidence_id: evd-air-france-002
+  field: 评价与研究/定位
+  source_id: ch22-france
+  source_span: L221
+  original_quote: 虽然，两次世界大战之间，道格拉斯、波音和其他国外飞机制造商在设计和销售商用飞机方面处于领导地位，但法国拥有自己先进的飞机设计师和制造商，他们在国际上不像美国公司那么成功，但是无论在制造军用还是商用飞机方面都很活跃。
+  claim_scope: basic_fact
+  accessed_date: null

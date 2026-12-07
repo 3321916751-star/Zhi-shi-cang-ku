@@ -1,0 +1,46 @@
+# 证据表 · salazar-estado-novo
+# 生成：scripts/build_evidence.py（evidence_id / source_id / source_span / original_quote 不要手改）
+# 手填：field =「<字段组>/<项目>」，claim_scope = 五级之一
+# 空 field 或空 claim_scope 视为未登记，check_evidence.py 报 E。
+schema_version: 1
+kind: evidence-table
+ku_id: events/salazar-estado-novo.md
+ku_type: event
+doc_id: ch27-italy-germany-ussr-portugal
+independence_group: book_ch27-italy-germany-ussr-portugal
+evidence:
+- evidence_id: evd-salazar-estado-novo-001
+  field: 创作过程/掌权
+  source_id: ch27-italy-germany-ussr-portugal
+  source_span: L765
+  original_quote: 1932年，安东尼奥·德·奥利维拉·萨拉查（Antônio de Oliveira Salazar）担任葡萄牙首相，铁腕统治这个国家直至1968年。
+  claim_scope: basic_fact
+  accessed_date: null
+- evidence_id: evd-salazar-estado-novo-002
+  field: 创作过程/掌权
+  source_id: ch27-italy-germany-ussr-portugal
+  source_span: L765
+  original_quote: 萨拉查是一名经济学家，1928年当他被军政府指定为财政部长后，给葡萄牙混乱的经济带来了秩序。
+  claim_scope: basic_fact
+  accessed_date: null
+- evidence_id: evd-salazar-estado-novo-003
+  field: 创作过程/帝国
+  source_id: ch27-italy-germany-ussr-portugal
+  source_span: L765
+  original_quote: 1930年，他将葡萄牙的殖民地纳入他复杂的经济系统中，并且1933年在新宪法获得批准后，继续将这些殖民地纳入一个更大的葡萄牙帝国版图中，建立了“新国家体制”。
+  claim_scope: basic_fact
+  accessed_date: null
+- evidence_id: evd-salazar-estado-novo-004
+  field: 创作过程/统治
+  source_id: ch27-italy-germany-ussr-portugal
+  source_span: L767
+  original_quote: 萨拉查并不是大肆毁灭反对者的独裁者，但是他不惜代价要治理国内秩序和保持稳定，因而制定了审查和镇压的计划，确保不再有反对之声。
+  claim_scope: basic_fact
+  accessed_date: null
+- evidence_id: evd-salazar-estado-novo-005
+  field: 创作过程/统治
+  source_id: ch27-italy-germany-ussr-portugal
+  source_span: L767
+  original_quote: 他也培育年轻团体，发展教育改革，举办许多庆典，在葡萄牙人民中宣传一个稳定、富饶的帝国的正面形象。
+  claim_scope: basic_fact
+  accessed_date: null

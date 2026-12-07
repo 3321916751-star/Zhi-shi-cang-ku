@@ -1,0 +1,32 @@
+# 证据表 · coltabaco-art-direction
+# 生成：scripts/build_evidence.py（evidence_id / source_id / source_span / original_quote 不要手改）
+# 手填：field =「<字段组>/<项目>」，claim_scope = 五级之一
+# 空 field 或空 claim_scope 视为未登记，check_evidence.py 报 E。
+schema_version: 1
+kind: evidence-table
+ku_id: institutions/coltabaco-art-direction.md
+ku_type: institution
+doc_id: ch30-latin-america-south
+independence_group: book_ch30-latin-america-south
+evidence:
+- evidence_id: evd-coltabaco-art-direction-001
+  field: 创作过程/部门
+  source_id: ch30-latin-america-south
+  source_span: L364
+  original_quote: 1924年，之前那家被称为哥伦比亚烟草公司的麦德林烟草公司柯塔巴科（Coltabaco），创建了一个广告部，画家、插画师兼漫画家何塞·波萨达·埃切维里被委任为艺术总监。
+  claim_scope: basic_fact
+  accessed_date: null
+- evidence_id: evd-coltabaco-art-direction-002
+  field: 创作过程/插画
+  source_id: ch30-latin-america-south
+  source_span: L364
+  original_quote: 波萨达·埃切维里在职的40多年期间，也为许多出版物如《图形》《明晰》《科洛莫斯》《静物》（El Bodegón）和《潘》（Pan）制作插画。
+  claim_scope: basic_fact
+  accessed_date: null
+- evidence_id: evd-coltabaco-art-direction-003
+  field: 创作过程/风格
+  source_id: ch30-latin-america-south
+  source_span: L364
+  original_quote: 波萨达·埃切维里的风格类似于吉尔特、乔治·莱皮佩（Georges Lepape）和其他为法国时尚杂志绘画的艺术家，尽管他有时会在自己的绘画中添加一些神秘元素，让人联想起象征主义和新艺术风格。
+  claim_scope: basic_fact
+  accessed_date: null

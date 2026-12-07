@@ -1,0 +1,39 @@
+# 证据表 · john-henry-belter
+# 生成：scripts/build_evidence.py（evidence_id / source_id / source_span / original_quote 不要手改）
+# 手填：field =「<字段组>/<项目>」，claim_scope = 五级之一
+# 空 field 或空 claim_scope 视为未登记，check_evidence.py 报 E。
+schema_version: 1
+kind: evidence-table
+ku_id: persons/john-henry-belter.md
+ku_type: person
+doc_id: ch13-united-states
+independence_group: book_ch13-united-states
+evidence:
+- evidence_id: evd-john-henry-belter-001
+  field: 题名/中文名
+  source_id: ch13-united-states
+  source_span: L175
+  original_quote: 在欧洲1848年革命前后的数年中，德国和法国的木刻师傅和细木工大举移民美国，这其中 包括德国人约翰·亨利·贝尔特（German John Henry Belter, 1804—1863年），他是在1844年来到纽约的。
+  claim_scope: basic_fact
+  accessed_date: null
+- evidence_id: evd-john-henry-belter-002
+  field: 创作过程/风格
+  source_id: ch13-united-states
+  source_span: L175
+  original_quote: 贝尔特成为洛可可复兴潮流中的领军人物。
+  claim_scope: basic_fact
+  accessed_date: null
+- evidence_id: evd-john-henry-belter-003
+  field: 创作过程/工艺
+  source_id: ch13-united-states
+  source_span: L175
+  original_quote: 贝尔特发明了一种生产曲线形态的技巧，他将薄红木木板黏合在一起，热蒸，然后用模子弯曲成一定的形状（图13.07）。
+  claim_scope: basic_fact
+  accessed_date: null
+- evidence_id: evd-john-henry-belter-004
+  field: 创作过程/装饰
+  source_id: ch13-united-states
+  source_span: L175
+  original_quote: '为装饰这些家具，他雇用了大批的德国雕刻师，他们 图 13.07: 约翰·亨利·贝尔特，镂花层叠红木沙发，1856 年左右。'
+  claim_scope: basic_fact
+  accessed_date: null

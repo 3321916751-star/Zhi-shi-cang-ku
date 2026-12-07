@@ -1,0 +1,32 @@
+# 证据表 · willem-sandberg
+# 生成：scripts/build_evidence.py（evidence_id / source_id / source_span / original_quote 不要手改）
+# 手填：field =「<字段组>/<项目>」，claim_scope = 五级之一
+# 空 field 或空 claim_scope 视为未登记，check_evidence.py 报 E。
+schema_version: 1
+kind: evidence-table
+ku_id: persons/willem-sandberg.md
+ku_type: person
+doc_id: ch24-western-southern-europe
+independence_group: book_ch24-western-southern-europe
+evidence:
+- evidence_id: evd-willem-sandberg-001
+  field: 基本信息/身份
+  source_id: ch24-western-southern-europe
+  source_span: L352
+  original_quote: 沃克曼的影响在威廉·桑德伯格（Willem Sandberg, 1897—1984）的作品中十分明显，桑德伯格认为沃克曼是其良师益友。
+  claim_scope: basic_fact
+  accessed_date: null
+- evidence_id: evd-willem-sandberg-002
+  field: 创作过程/理念
+  source_id: ch24-western-southern-europe
+  source_span: L356
+  original_quote: 通过与VANK年轻的设计师和“八与建设”的成员们接触，桑德伯格开始将设计理解为一种社会改良的方式。
+  claim_scope: basic_fact
+  accessed_date: null
+- evidence_id: evd-willem-sandberg-003
+  field: 创作过程/博物馆
+  source_id: ch24-western-southern-europe
+  source_span: L356
+  original_quote: 1928年，他为阿姆斯特丹市立博物馆（Stedelijk Museum）关于残疾人就业的展览会设计了一张图表；这家博物馆致力于展示现代艺术，1936年，博物馆聘请他担任策展人。
+  claim_scope: basic_fact
+  accessed_date: null

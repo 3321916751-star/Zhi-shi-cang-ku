@@ -1,0 +1,39 @@
+# 证据表 · julius-klinger
+# 生成：scripts/build_evidence.py（evidence_id / source_id / source_span / original_quote 不要手改）
+# 手填：field =「<字段组>/<项目>」，claim_scope = 五级之一
+# 空 field 或空 claim_scope 视为未登记，check_evidence.py 报 E。
+schema_version: 1
+kind: evidence-table
+ku_id: persons/julius-klinger.md
+ku_type: person
+doc_id: ch25-central-eastern-europe
+independence_group: book_ch25-central-eastern-europe
+evidence:
+- evidence_id: evd-julius-klinger-001
+  field: 基本信息/身份
+  source_id: ch25-central-eastern-europe
+  source_span: L567
+  original_quote: 海报风格（Sachplakat）的强烈的支持者朱利叶斯·克林格尔，他在1897年到1915年期间在柏林当一名商业设计师。
+  claim_scope: basic_fact
+  accessed_date: null
+- evidence_id: evd-julius-klinger-002
+  field: 创作过程/工作室
+  source_id: ch25-central-eastern-europe
+  source_span: L569
+  original_quote: 在一战之后，克林格尔在维也纳开设了一家商业艺术工作室，在那里他还教别人现代广告艺术。
+  claim_scope: basic_fact
+  accessed_date: null
+- evidence_id: evd-julius-klinger-003
+  field: 创作过程/设计
+  source_id: ch25-central-eastern-europe
+  source_span: L573
+  original_quote: 克林格尔反对独立风格，相反，他支持简单的美学，他相信这符合阿道夫·路斯的想法。
+  claim_scope: basic_fact
+  accessed_date: null
+- evidence_id: evd-julius-klinger-004
+  field: 创作过程/集团
+  source_id: ch25-central-eastern-europe
+  source_span: L575
+  original_quote: 1923年，他创立了一支名为维也纳集团的设计师队伍。
+  claim_scope: basic_fact
+  accessed_date: null

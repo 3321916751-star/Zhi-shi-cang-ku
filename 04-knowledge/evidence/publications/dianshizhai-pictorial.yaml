@@ -1,0 +1,53 @@
+# 证据表 · dianshizhai-pictorial
+# 生成：scripts/build_evidence.py（evidence_id / source_id / source_span / original_quote 不要手改）
+# 手填：field =「<字段组>/<项目>」，claim_scope = 五级之一
+# 空 field 或空 claim_scope 视为未登记，check_evidence.py 报 E。
+schema_version: 1
+kind: evidence-table
+ku_id: publications/dianshizhai-pictorial.md
+ku_type: publication
+doc_id: ch15-other-industrialization
+independence_group: book_ch15-other-industrialization
+evidence:
+- evidence_id: evd-dianshizhai-pictorial-001
+  field: 题名/中文名
+  source_id: ch15-other-industrialization
+  source_span: L408
+  original_quote: 弗雷德里克·梅杰通过点石斋（收购公司之一）推行《点石斋画报》，这是中国第一家旬刊画报，自1884年至1898年，每月出三期。
+  claim_scope: basic_fact
+  accessed_date: null
+- evidence_id: evd-dianshizhai-pictorial-002
+  field: 创作过程/印刷背景
+  source_id: ch15-other-industrialization
+  source_span: L398
+  original_quote: 在19世纪中叶，将平版印刷术引入中国的也是传教士，它立即取代了木版，成为大家青睐的印刷工具。
+  claim_scope: basic_fact
+  accessed_date: null
+- evidence_id: evd-dianshizhai-pictorial-003
+  field: 创作过程/画刊
+  source_id: ch15-other-industrialization
+  source_span: L400
+  original_quote: 五年以后，他们发行了中国第一份画刊，即不定期发行的《寰瀛画报》，这很可能是受到了《伦敦新闻画报》的启示。
+  claim_scope: basic_fact
+  accessed_date: null
+- evidence_id: evd-dianshizhai-pictorial-004
+  field: 创作过程/内容
+  source_id: ch15-other-industrialization
+  source_span: L408
+  original_quote: 每一期都有八幅白描，以石版平版和照相平版印在特制的毛边纸上。
+  claim_scope: basic_fact
+  accessed_date: null
+- evidence_id: evd-dianshizhai-pictorial-005
+  field: 创作过程/画家
+  source_id: ch15-other-industrialization
+  source_span: L408
+  original_quote: 首席画家是吴友如（生年不详—1893年），一位兼作商业插图的画家。
+  claim_scope: basic_fact
+  accessed_date: null
+- evidence_id: evd-dianshizhai-pictorial-006
+  field: 创作过程/影响
+  source_id: ch15-other-industrialization
+  source_span: L412
+  original_quote: 吴友如19世纪后期对于现代生活场景和美女的描绘一定对数年之后中国月份牌中那些身处现代场景中的妩媚女子的形象产生了影响。
+  claim_scope: basic_fact
+  accessed_date: null

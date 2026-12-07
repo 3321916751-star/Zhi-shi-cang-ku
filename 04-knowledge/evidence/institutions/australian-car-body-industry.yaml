@@ -1,0 +1,60 @@
+# 证据表 · australian-car-body-industry
+# 生成：scripts/build_evidence.py（evidence_id / source_id / source_span / original_quote 不要手改）
+# 手填：field =「<字段组>/<项目>」，claim_scope = 五级之一
+# 空 field 或空 claim_scope 视为未登记，check_evidence.py 报 E。
+schema_version: 1
+kind: evidence-table
+ku_id: institutions/australian-car-body-industry.md
+ku_type: institution
+doc_id: ch31-commonwealth
+independence_group: book_ch31-commonwealth
+evidence:
+- evidence_id: evd-australian-car-body-industry-001
+  field: 创作过程/限制
+  source_id: ch31-commonwealth
+  source_span: L325
+  original_quote: 由于对外国汽车的进口限制，车身设计行业得以发展活跃。
+  claim_scope: basic_fact
+  accessed_date: null
+- evidence_id: evd-australian-car-body-industry-002
+  field: 创作过程/底盘
+  source_id: ch31-commonwealth
+  source_span: L325
+  original_quote: 由于国外底盘可以免税进口，所以它们可以结合本土设计的车身一同售卖。
+  claim_scope: basic_fact
+  accessed_date: null
+- evidence_id: evd-australian-car-body-industry-003
+  field: 创作过程/普及
+  source_id: ch31-commonwealth
+  source_span: L325
+  original_quote: 然而，直到20世纪20年代，汽车市场才开始发展起来。
+  claim_scope: basic_fact
+  accessed_date: null
+- evidence_id: evd-australian-car-body-industry-004
+  field: 创作过程/马车
+  source_id: ch31-commonwealth
+  source_span: L325
+  original_quote: 在第一次世界大战结束时，汽车只被少数享有特权的人士所拥有，但仅用了不到10年的时间，汽车已经得到普及。
+  claim_scope: basic_fact
+  accessed_date: null
+- evidence_id: evd-australian-car-body-industry-005
+  field: 创作过程/标准
+  source_id: ch31-commonwealth
+  source_span: L325
+  original_quote: 汽车的普及导致马车行业的 败落，到20世纪20年代末几近灭绝。
+  claim_scope: basic_fact
+  accessed_date: null
+- evidence_id: evd-australian-car-body-industry-006
+  field: 创作过程/厂商
+  source_id: ch31-commonwealth
+  source_span: L327
+  original_quote: 最初，这些车身制造商主打的是安装在进口底盘上的定制车身，但逐渐从定制转变为在工厂中的标准化制造。
+  claim_scope: basic_fact
+  accessed_date: null
+- evidence_id: evd-australian-car-body-industry-007
+  field: 创作过程/福特
+  source_id: ch31-commonwealth
+  source_span: L327
+  original_quote: 引导标准化车身生产行业的是霍尔顿汽身制造公司（Holden's Motor Body Builders），该公司和理查兹父子公司（T.J. Richards and Sons）、联合汽车利益公司（Allied Motor Interests）、史密斯和瓦丁顿公司（Smith and Waddington）和加勒特有限公司（Garrett's Ltd）等一起是当时为数不多的大型制造商之一。
+  claim_scope: basic_fact
+  accessed_date: null

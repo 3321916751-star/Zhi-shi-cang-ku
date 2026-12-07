@@ -1,0 +1,6383 @@
+doc_id: ch36-asia-japan
+generated_by: scripts/scan_candidates.py
+rule: 词形信号只用于召回；type_hint 不构成类型判断，见 decisions.yaml
+counts:
+  candidates: 414
+candidates:
+- name: 大正时代
+  name_en: The Taisho era
+  names_in_text:
+  - 大正时代
+  - The Taisho era
+  type_hint: term
+  hint_by:
+  - 中文名+括号英文名
+  - 词尾「时代」
+  segments:
+  - c36.s01.p02
+  - c36.s01.p03
+  - c36.s02.p02
+  - c36.s02.p03
+  - c36.s05.p01
+  - c36.s10.p05
+  - c36.s12.p10
+  lines:
+  - 9
+  - 11
+  - 23
+  - 25
+  - 94
+  - 263
+  - 374
+  sample_sentence: 直到二战结束甚至更长的时期内，日本都是唯一拥有工业化政策的亚洲国家。
+  mentions: 9
+  status: candidate
+  figures: []
+- name: 《日本》
+  name_en: ''
+  names_in_text:
+  - 《日本》
+  type_hint: publication
+  hint_by:
+  - 书名号
+  segments:
+  - c36.s11.p11
+  - c36.s13.p16
+  - c36.s13.p17
+  - c36.s13.p18
+  lines:
+  - 321
+  - 433
+  - 435
+  - 437
+  sample_sentence: 1929年，资生堂公司聘用山明清贵（1897—1980）后，资生堂广告不再是往日法国时尚插画的风格。
+  mentions: 8
+  status: candidate
+  figures: []
+- name: 明治时代
+  name_en: The Meiji era
+  names_in_text:
+  - 明治时代
+  - The Meiji era
+  type_hint: term
+  hint_by:
+  - 中文名+括号英文名
+  - 词尾「时代」
+  segments:
+  - c36.s01.p01
+  - c36.s02.p03
+  - c36.s07.p01
+  - c36.s07.p07
+  lines:
+  - 7
+  - 25
+  - 140
+  - 152
+  sample_sentence: 日本在从1868年到1912年明治天皇逝世的明治时代（The Meiji era）开始崛起成为亚洲主要的经济军事力量强国。
+  mentions: 5
+  status: candidate
+  figures: []
+- name: 重工业
+  name_en: ''
+  names_in_text:
+  - 重工业
+  type_hint: procedure
+  hint_by:
+  - 词尾「工业」
+  segments:
+  - c36.s01.p04
+  - c36.s02.p03
+  - c36.s07.p23
+  - c36.s14.p29
+  - c36.s14.p30
+  lines:
+  - 13
+  - 25
+  - 184
+  - 512
+  - 514
+  sample_sentence: 日本财阀的控制领域主要集中于重工业和军事技术，而维持国内日常生活的消费品大多都由小公司生产，这一点非常不同于美国和欧洲。
+  mentions: 5
+  status: candidate
+  figures: []
+- name: 《通亚日报》
+  name_en: ''
+  names_in_text:
+  - 《通亚日报》
+  type_hint: publication
+  hint_by:
+  - 书名号
+  segments:
+  - c36.s14.p35
+  - c36.s14.p43
+  lines:
+  - 531
+  - 547
+  sample_sentence: 20世纪20年代，在当时那个年代，韩国人有机会可以开展爱国事业，许多韩国的企业家在当时也确实做出了相应的努力。
+  mentions: 4
+  status: candidate
+  figures: []
+- name: 日本工业
+  name_en: ''
+  names_in_text:
+  - 日本工业
+  type_hint: procedure
+  hint_by:
+  - 词尾「工业」
+  segments:
+  - c36.s04.p03
+  - c36.s14.p05
+  - c36.s16.p03
+  lines:
+  - 47
+  - 455
+  - 561
+  sample_sentence: 新的商工部成立后，吉野信次始终将焦点放在国际贸易上。
+  mentions: 4
+  status: candidate
+  figures: []
+- name: 《东京小精灵》
+  name_en: ''
+  names_in_text:
+  - 《东京小精灵》
+  type_hint: publication
+  hint_by:
+  - 书名号
+  segments:
+  - c36.s08.p02
+  - c36.s08.p03
+  - c36.s08.p04
+  lines:
+  - 198
+  - 200
+  - 202
+  sample_sentence: 1905年，插画幽默杂志《东京小精灵》开始发行。
+  mentions: 3
+  status: candidate
+  figures: []
+- name: 《古贺》
+  name_en: ''
+  names_in_text:
+  - 《古贺》
+  type_hint: publication
+  hint_by:
+  - 书名号
+  segments:
+  - c36.s13.p09
+  - c36.s13.p10
+  - c36.s13.p15
+  lines:
+  - 411
+  - 413
+  - 431
+  sample_sentence: 1932年，受摄影展会的影响，一批摄影家和批判评论家成立了《古贺》摄影周刊，通过此报刊的文章及其发表的摄影图片，日本的新摄影前进了一步。
+  mentions: 3
+  status: candidate
+  figures: []
+- name: 《圣经》
+  name_en: ''
+  names_in_text:
+  - 《圣经》
+  type_hint: publication
+  hint_by:
+  - 书名号
+  segments:
+  - c36.s14.p45
+  lines:
+  - 551
+  sample_sentence: 响。
+  mentions: 3
+  status: candidate
+  figures: []
+- name: 《女性指南》
+  name_en: ''
+  names_in_text:
+  - 《女性指南》
+  type_hint: publication
+  hint_by:
+  - 书名号
+  segments:
+  - c36.s05.p10
+  - c36.s05.p11
+  - c36.s12.p08
+  lines:
+  - 112
+  - 114
+  - 370
+  sample_sentence: 1915年左右，克里斯丁·弗雷德里克（Christine Frederick）在美国掀起了一场家庭效率的改革之风。
+  mentions: 3
+  status: candidate
+  figures: []
+- name: 《晨星》
+  name_en: ''
+  names_in_text:
+  - 《晨星》
+  type_hint: publication
+  hint_by:
+  - 书名号
+  segments:
+  - c36.s09.p01
+  lines:
+  - 214
+  sample_sentence: 20世纪初，新的平面设计风格的主要模范为《晨星》和《白桦》等小杂志。
+  mentions: 3
+  status: candidate
+  figures: []
+- name: 《设计史刊》
+  name_en: ''
+  names_in_text:
+  - 《设计史刊》
+  type_hint: publication
+  hint_by:
+  - 书名号
+  segments:
+  - c36.s16.p04
+  - c36.s16.p05
+  lines:
+  - 563
+  - 565
+  sample_sentence: 讨论这一话题的书籍包括1853—1964版的伊恩·布鲁马的《日本发明》，里德·达尔蒙的《日本制造》，艾马尔·拉希的《日本现代主义》，杰基·梦希思的《现代男孩，现
+  mentions: 3
+  status: candidate
+  figures: []
+- name: 《韩国日报》
+  name_en: ''
+  names_in_text:
+  - 《韩国日报》
+  type_hint: publication
+  hint_by:
+  - 书名号
+  segments:
+  - c36.s14.p42
+  - c36.s14.p43
+  lines:
+  - 545
+  - 547
+  sample_sentence: 在日本正式宣布韩国为其殖民地之前，为了反抗日本对韩国官方语言的限制和审查，一名英国记者欧内斯特·贝瑟尔与其韩国同事一起，于1905年刊发了双语版的《韩国日报》。
+  mentions: 3
+  status: candidate
+  figures: []
+- name: 太平洋C51
+  name_en: ''
+  names_in_text:
+  - 太平洋C51
+  type_hint: term
+  hint_by:
+  - 引号内术语
+  segments:
+  - c36.s07.p10
+  - c36.s07.p11
+  lines:
+  - 158
+  - 160
+  sample_sentence: 到20世纪20年代，尽管火车设计更偏向于技术层面而非风格层面的设计，但日本在蒸汽火车方面已经开创了自己独有的特色。
+  mentions: 3
+  status: candidate
+  figures: []
+- name: 日本文化
+  name_en: ''
+  names_in_text:
+  - 日本文化
+  type_hint: procedure
+  hint_by:
+  - 词尾「文化」
+  segments:
+  - c36.s02.p04
+  - c36.s09.p01
+  - c36.s16.p01
+  lines:
+  - 27
+  - 214
+  - 557
+  sample_sentence: 20世纪20年代至30年代，提高出口产品质量的挑战仍然被摆在农业部和商业部的主要议程之上，并成为其后工商业部门的主要事务之一。
+  mentions: 3
+  status: candidate
+  figures: []
+- name: 达特之子
+  name_en: ''
+  names_in_text:
+  - 达特之子
+  type_hint: term
+  hint_by:
+  - 引号内术语
+  segments:
+  - c36.s07.p15
+  - c36.s07.p17
+  lines:
+  - 168
+  - 172
+  sample_sentence: 在日本汽车行业中，威廉·R.戈勒姆（William R.Gorham, 1888—1949）占据了一席之地。
+  mentions: 3
+  status: candidate
+  figures: []
+- name: 《台湾民俗》
+  name_en: ''
+  names_in_text:
+  - 《台湾民俗》
+  type_hint: publication
+  hint_by:
+  - 书名号
+  segments:
+  - c36.s14.p15
+  lines:
+  - 475
+  sample_sentence: 日本侵占台湾后，1908年在台湾当地建立了博物馆，开始将其收集的一系列民族艺术品进行分类。
+  mentions: 2
+  status: candidate
+  figures: []
+- name: 《商业艺术》
+  name_en: ''
+  names_in_text:
+  - 《商业艺术》
+  type_hint: publication
+  hint_by:
+  - 书名号
+  segments:
+  - c36.s11.p04
+  - c36.s11.p12
+  lines:
+  - 300
+  - 323
+  sample_sentence: 与此同时，杉浦非水还和画家艺术家兼理论家的滨田增治（Hamafa Masuji）一起合作。
+  mentions: 2
+  status: candidate
+  figures: []
+- name: 《国会公报》
+  name_en: ''
+  names_in_text:
+  - 《国会公报》
+  type_hint: publication
+  hint_by:
+  - 书名号
+  segments:
+  - c36.s14.p40
+  lines:
+  - 541
+  sample_sentence: 第一份韩文报纸于1883年得以发行，在韩国进步党的努力下，日本政府文化与信息部决定每月三次发行《汉城新闻报》。
+  mentions: 2
+  status: candidate
+  figures: []
+- name: 《女人和胡子》
+  name_en: ''
+  names_in_text:
+  - 《女人和胡子》
+  type_hint: publication
+  hint_by:
+  - 书名号
+  segments:
+  - c36.s11.p17
+  - c36.s11.p18
+  lines:
+  - 340
+  - 342
+  sample_sentence: 1931年，在河野贵至为小津安二郎设计的海报《女人和胡子》中，他的设计风格尤为明显。
+  mentions: 2
+  status: candidate
+  figures: []
+- name: 《广告世界》
+  name_en: ''
+  names_in_text:
+  - 《广告世界》
+  type_hint: publication
+  hint_by:
+  - 书名号
+  segments:
+  - c36.s11.p07
+  - c36.s11.p12
+  lines:
+  - 306
+  - 323
+  sample_sentence: 另一位日本现代美术设计的推动者是室田库造（Murota Kuraza，生卒不详）。
+  mentions: 2
+  status: candidate
+  figures: []
+- name: 《摄影时报》
+  name_en: ''
+  names_in_text:
+  - 《摄影时报》
+  type_hint: publication
+  hint_by:
+  - 书名号
+  segments:
+  - c36.s13.p02
+  lines:
+  - 397
+  sample_sentence: 《摄影时报》于1924年开刊。
+  mentions: 2
+  status: candidate
+  figures: []
+- name: 《新女性》
+  name_en: ''
+  names_in_text:
+  - 《新女性》
+  type_hint: publication
+  hint_by:
+  - 书名号
+  segments:
+  - c36.s13.p01
+  - c36.s14.p43
+  lines:
+  - 384
+  - 547
+  sample_sentence: 与传统的画意摄影模式不同，德国新摄影术将重心放在画面、新颖的拍摄角度以及城市印象 方面，因此受到日本人的追捧。
+  mentions: 2
+  status: candidate
+  figures: []
+- name: 《柏林画报》
+  name_en: ''
+  names_in_text:
+  - 《柏林画报》
+  type_hint: publication
+  hint_by:
+  - 书名号
+  segments:
+  - c36.s13.p01
+  - c36.s13.p14
+  lines:
+  - 384
+  - 429
+  sample_sentence: 与传统的画意摄影模式不同，德国新摄影术将重心放在画面、新颖的拍摄角度以及城市印象 方面，因此受到日本人的追捧。
+  mentions: 2
+  status: candidate
+  figures: []
+- name: 《死刑宣告》
+  name_en: ''
+  names_in_text:
+  - 《死刑宣告》
+  type_hint: publication
+  hint_by:
+  - 书名号
+  segments:
+  - c36.s12.p03
+  - c36.s12.p06
+  lines:
+  - 352
+  - 366
+  sample_sentence: 1925年，马沃艺术小组还曾为无政府主义者兼新达达主义诗人秋原恭次郎的书籍《死刑宣告》集体创造。
+  mentions: 2
+  status: candidate
+  figures: []
+- name: 《汉城周刊》
+  name_en: ''
+  names_in_text:
+  - 《汉城周刊》
+  type_hint: publication
+  hint_by:
+  - 书名号
+  segments:
+  - c36.s14.p40
+  lines:
+  - 541
+  sample_sentence: 第一份韩文报纸于1883年得以发行，在韩国进步党的努力下，日本政府文化与信息部决定每月三次发行《汉城新闻报》。
+  mentions: 2
+  status: candidate
+  figures: []
+- name: 《汉城报》
+  name_en: ''
+  names_in_text:
+  - 《汉城报》
+  type_hint: publication
+  hint_by:
+  - 书名号
+  segments:
+  - c36.s14.p40
+  lines:
+  - 541
+  sample_sentence: 第一份韩文报纸于1883年得以发行，在韩国进步党的努力下，日本政府文化与信息部决定每月三次发行《汉城新闻报》。
+  mentions: 2
+  status: candidate
+  figures: []
+- name: 《汉城新闻报》
+  name_en: ''
+  names_in_text:
+  - 《汉城新闻报》
+  type_hint: publication
+  hint_by:
+  - 书名号
+  segments:
+  - c36.s14.p40
+  lines:
+  - 541
+  sample_sentence: 第一份韩文报纸于1883年得以发行，在韩国进步党的努力下，日本政府文化与信息部决定每月三次发行《汉城新闻报》。
+  mentions: 2
+  status: candidate
+  figures: []
+- name: 《白桦》
+  name_en: ''
+  names_in_text:
+  - 《白桦》
+  type_hint: publication
+  hint_by:
+  - 书名号
+  segments:
+  - c36.s09.p01
+  lines:
+  - 214
+  sample_sentence: 20世纪初，新的平面设计风格的主要模范为《晨星》和《白桦》等小杂志。
+  mentions: 2
+  status: candidate
+  figures: []
+- name: 《白潮》
+  name_en: ''
+  names_in_text:
+  - 《白潮》
+  type_hint: publication
+  hint_by:
+  - 书名号
+  segments:
+  - c36.s14.p43
+  lines:
+  - 547
+  sample_sentence: 1910年韩国合并之后，《韩国日报》是少数存活下来的报刊之一。
+  mentions: 2
+  status: candidate
+  figures: []
+- name: 中岛
+  name_en: ''
+  names_in_text:
+  - 中岛
+  type_hint: place
+  hint_by:
+  - 地名后缀「岛」
+  segments:
+  - c36.s07.p25
+  - c36.s07.p26
+  lines:
+  - 188
+  - 190
+  sample_sentence: 如果说军队和海军推动了日本空军的主要发展，其最伟大的设计发明主要是用于军事，而非民用。
+  mentions: 2
+  status: candidate
+  figures: []
+- name: 十字军
+  name_en: ''
+  names_in_text:
+  - 十字军
+  type_hint: term
+  hint_by:
+  - 引号内术语
+  segments:
+  - c36.s07.p18
+  lines:
+  - 174
+  sample_sentence: 1932 年的大产为 1931 年款的改良版，是一款小型的汽车。
+  mentions: 2
+  status: candidate
+  figures: []
+- name: 受殖民统治时期
+  name_en: ''
+  names_in_text:
+  - 受殖民统治时期
+  type_hint: term
+  hint_by:
+  - 词尾「时期」
+  segments:
+  - c36.s14.p24
+  - c36.s14.p25
+  lines:
+  - 502
+  - 504
+  sample_sentence: 受殖民统治时期，在台湾举行的最大规模的展会之一便是1932年举行的商品艺术展。
+  mentions: 2
+  status: candidate
+  figures: []
+- name: 大正时期
+  name_en: ''
+  names_in_text:
+  - 大正时期
+  type_hint: term
+  hint_by:
+  - 词尾「时期」
+  segments:
+  - c36.s06.p02
+  - c36.s10.p06
+  lines:
+  - 126
+  - 265
+  sample_sentence: 民间艺术在日本现代化的进程中扮演着一个特殊的角色。
+  mentions: 2
+  status: candidate
+  figures: []
+- name: 日伪政府
+  name_en: ''
+  names_in_text:
+  - 日伪政府
+  type_hint: term
+  hint_by:
+  - 引号内术语
+  segments:
+  - c36.s01.p06
+  - c36.s14.p02
+  lines:
+  - 17
+  - 445
+  sample_sentence: 783 代改革与西化的开明风气。
+  mentions: 2
+  status: candidate
+  figures: []
+- name: 日本技术
+  name_en: ''
+  names_in_text:
+  - 日本技术
+  type_hint: procedure
+  hint_by:
+  - 词尾「技术」
+  segments:
+  - c36.s14.p40
+  - c36.s16.p03
+  lines:
+  - 541
+  - 561
+  sample_sentence: 第一份韩文报纸于1883年得以发行，在韩国进步党的努力下，日本政府文化与信息部决定每月三次发行《汉城新闻报》。
+  mentions: 2
+  status: candidate
+  figures: []
+- name: 民俗文化
+  name_en: ''
+  names_in_text:
+  - 民俗文化
+  type_hint: procedure
+  hint_by:
+  - 词尾「文化」
+  segments:
+  - c36.s14.p19
+  lines:
+  - 492
+  sample_sentence: 第二次世界大战期间，日本政府对国家防御中起重要作用的金属制品替代品产生了浓烈的兴趣。
+  mentions: 2
+  status: candidate
+  figures: []
+- name: 让·杜南
+  name_en: Jean Dunand
+  names_in_text:
+  - 让·杜南
+  - Jean Dunand
+  type_hint: person
+  hint_by:
+  - 中文名+括号英文名
+  segments:
+  - c36.s03.p02
+  - c36.s03.p03
+  lines:
+  - 33
+  - 35
+  sample_sentence: 20世纪20年代，漆器工艺师菅原（Sugawara Seizo）、艾琳·格瑞（Eileen Gray）教授和让·杜南（Jean Dunand）致力于如何将漆技术
+  mentions: 2
+  status: candidate
+  figures: []
+- name: 《17世纪到21世纪日本的技术性转变》
+  name_en: ''
+  names_in_text:
+  - 《17世纪到21世纪日本的技术性转变》
+  type_hint: publication
+  hint_by:
+  - 书名号
+  segments:
+  - c36.s16.p03
+  lines:
+  - 561
+  sample_sentence: 与少量的日本工业设计参考材料相比，讲述 日本工业化进程的文献数量要多得多。
+  mentions: 1
+  status: candidate
+  figures: []
+- name: 《1920年依赖的亚洲航空》
+  name_en: ''
+  names_in_text:
+  - 《1920年依赖的亚洲航空》
+  type_hint: publication
+  hint_by:
+  - 书名号
+  segments:
+  - c36.s16.p03
+  lines:
+  - 561
+  sample_sentence: 与少量的日本工业设计参考材料相比，讲述 日本工业化进程的文献数量要多得多。
+  mentions: 1
+  status: candidate
+  figures: []
+- name: 《20世纪初到20世纪末日本海报》
+  name_en: ''
+  names_in_text:
+  - 《20世纪初到20世纪末日本海报》
+  type_hint: publication
+  hint_by:
+  - 书名号
+  segments:
+  - c36.s16.p06
+  lines:
+  - 567
+  sample_sentence: 在室内设计方面，理查德·桑顿的《日本室内设计精神》是极其重要的一部参考文献。
+  mentions: 1
+  status: candidate
+  figures: []
+- name: 《20世纪第6卷》
+  name_en: ''
+  names_in_text:
+  - 《20世纪第6卷》
+  type_hint: publication
+  hint_by:
+  - 书名号
+  segments:
+  - c36.s16.p01
+  lines:
+  - 557
+  sample_sentence: 对1900年至1939年期间日本历史做了最好的概括的作品便是彼得杜思的《剑桥日本史》，以及《20世纪第6卷》，而这一时代备受关注的作品其实是路易斯·阳的《日本帝
+  mentions: 1
+  status: candidate
+  figures: []
+- name: 《上海》
+  name_en: ''
+  names_in_text:
+  - 《上海》
+  type_hint: publication
+  hint_by:
+  - 书名号
+  segments:
+  - c36.s13.p19
+  lines:
+  - 439
+  sample_sentence: 自1937年日本向中国宣战后，名取不断在寻找其他的宣传杂志以支持日本政府的扩张计划，其中包括1938年著名的英语图像杂志《上海》，以及接下来一年出版的《商业日本
+  mentions: 1
+  status: candidate
+  figures: []
+- name: 《世界发展史》
+  name_en: ''
+  names_in_text:
+  - 《世界发展史》
+  type_hint: publication
+  hint_by:
+  - 书名号
+  segments:
+  - c36.s16.p07
+  lines:
+  - 569
+  sample_sentence: 在受日本殖民统治的中国台湾以及韩国境内，以西方语言形式呈现的设计，生产以及出版物文献很少。
+  mentions: 1
+  status: candidate
+  figures: []
+- name: 《东京特色-动力之城》
+  name_en: ''
+  names_in_text:
+  - 《东京特色-动力之城》
+  type_hint: publication
+  hint_by:
+  - 书名号
+  segments:
+  - c36.s13.p02
+  lines:
+  - 397
+  sample_sentence: 《摄影时报》于1924年开刊。
+  mentions: 1
+  status: candidate
+  figures: []
+- name: 《东京莫库贝观光》
+  name_en: ''
+  names_in_text:
+  - 《东京莫库贝观光》
+  type_hint: publication
+  hint_by:
+  - 书名号
+  segments:
+  - c36.s08.p03
+  lines:
+  - 200
+  sample_sentence: 《东京小精灵》由北泽乐天（1876—1955）创作。
+  mentions: 1
+  status: candidate
+  figures: []
+- name: 《中央周刊》
+  name_en: ''
+  names_in_text:
+  - 《中央周刊》
+  type_hint: publication
+  hint_by:
+  - 书名号
+  segments:
+  - c36.s13.p02
+  lines:
+  - 397
+  sample_sentence: 《摄影时报》于1924年开刊。
+  mentions: 1
+  status: candidate
+  figures: []
+- name: 《主妇手册》
+  name_en: ''
+  names_in_text:
+  - 《主妇手册》
+  type_hint: publication
+  hint_by:
+  - 书名号
+  segments:
+  - c36.s04.p15
+  lines:
+  - 71
+  sample_sentence: 通过在《主妇手册》等畅销女性杂志上推广邮购标准化家具，他们希望扩大业内行家以外的受众群。
+  mentions: 1
+  status: candidate
+  figures: []
+- name: 《乌有乡的消息》
+  name_en: ''
+  names_in_text:
+  - 《乌有乡的消息》
+  type_hint: publication
+  hint_by:
+  - 书名号
+  segments:
+  - c36.s06.p02
+  lines:
+  - 126
+  sample_sentence: 民间艺术在日本现代化的进程中扮演着一个特殊的角色。
+  mentions: 1
+  status: candidate
+  figures: []
+- name: 《书籍之窗》
+  name_en: ''
+  names_in_text:
+  - 《书籍之窗》
+  type_hint: publication
+  hint_by:
+  - 书名号
+  segments:
+  - c36.s09.p07
+  lines:
+  - 251
+  sample_sentence: 同时，他也为其他出版商设计书籍。
+  mentions: 1
+  status: candidate
+  figures: []
+- name: 《亚洲及中东铁轨》
+  name_en: ''
+  names_in_text:
+  - 《亚洲及中东铁轨》
+  type_hint: publication
+  hint_by:
+  - 书名号
+  segments:
+  - c36.s16.p03
+  lines:
+  - 561
+  sample_sentence: 与少量的日本工业设计参考材料相比，讲述 日本工业化进程的文献数量要多得多。
+  mentions: 1
+  status: candidate
+  figures: []
+- name: 《亚洲艺术中的现代特色》
+  name_en: ''
+  names_in_text:
+  - 《亚洲艺术中的现代特色》
+  type_hint: publication
+  hint_by:
+  - 书名号
+  segments:
+  - c36.s16.p06
+  lines:
+  - 567
+  sample_sentence: 在室内设计方面，理查德·桑顿的《日本室内设计精神》是极其重要的一部参考文献。
+  mentions: 1
+  status: candidate
+  figures: []
+- name: 《从孩子第一次洗澡开始》
+  name_en: ''
+  names_in_text:
+  - 《从孩子第一次洗澡开始》
+  type_hint: publication
+  hint_by:
+  - 书名号
+  segments:
+  - c36.s16.p06
+  lines:
+  - 567
+  sample_sentence: 在室内设计方面，理查德·桑顿的《日本室内设计精神》是极其重要的一部参考文献。
+  mentions: 1
+  status: candidate
+  figures: []
+- name: 《公众精神：制作工艺之美》
+  name_en: ''
+  names_in_text:
+  - 《公众精神：制作工艺之美》
+  type_hint: publication
+  hint_by:
+  - 书名号
+  segments:
+  - c36.s16.p07
+  lines:
+  - 569
+  sample_sentence: 在受日本殖民统治的中国台湾以及韩国境内，以西方语言形式呈现的设计，生产以及出版物文献很少。
+  mentions: 1
+  status: candidate
+  figures: []
+- name: 《刘浩太郎出生地的神话》
+  name_en: ''
+  names_in_text:
+  - 《刘浩太郎出生地的神话》
+  type_hint: publication
+  hint_by:
+  - 书名号
+  segments:
+  - c36.s16.p05
+  lines:
+  - 565
+  sample_sentence: 研究民间艺术理论的两部代表作是基姆·勃兰特的《美丽王国：帝国主义日本的民俗艺术和民间艺术政策》以及菊池裕子的《日本现代化和民俗艺术理论：文化民族主义及东方主义》
+  mentions: 1
+  status: candidate
+  figures: []
+- name: 《创作》
+  name_en: ''
+  names_in_text:
+  - 《创作》
+  type_hint: publication
+  hint_by:
+  - 书名号
+  segments:
+  - c36.s14.p43
+  lines:
+  - 547
+  sample_sentence: 1910年韩国合并之后，《韩国日报》是少数存活下来的报刊之一。
+  mentions: 1
+  status: candidate
+  figures: []
+- name: 《初夏神经》
+  name_en: ''
+  names_in_text:
+  - 《初夏神经》
+  type_hint: publication
+  hint_by:
+  - 书名号
+  segments:
+  - c36.s13.p02
+  lines:
+  - 397
+  sample_sentence: 《摄影时报》于1924年开刊。
+  mentions: 1
+  status: candidate
+  figures: []
+- name: 《剑桥日本史》
+  name_en: ''
+  names_in_text:
+  - 《剑桥日本史》
+  type_hint: publication
+  hint_by:
+  - 书名号
+  segments:
+  - c36.s16.p01
+  lines:
+  - 557
+  sample_sentence: 对1900年至1939年期间日本历史做了最好的概括的作品便是彼得杜思的《剑桥日本史》，以及《20世纪第6卷》，而这一时代备受关注的作品其实是路易斯·阳的《日本帝
+  mentions: 1
+  status: candidate
+  figures: []
+- name: 《勃洛克》
+  name_en: ''
+  names_in_text:
+  - 《勃洛克》
+  type_hint: publication
+  hint_by:
+  - 书名号
+  segments:
+  - c36.s12.p02
+  lines:
+  - 350
+  sample_sentence: 村山的“意识流结构主义”理论即马沃所代表的含义，表达着一种包罗万象的更加广泛的艺术定义。
+  mentions: 1
+  status: candidate
+  figures: []
+- name: 《南方扩张主义》
+  name_en: ''
+  names_in_text:
+  - 《南方扩张主义》
+  type_hint: publication
+  hint_by:
+  - 书名号
+  segments:
+  - c36.s14.p25
+  lines:
+  - 504
+  sample_sentence: 受殖民统治时期举行的最重要的展会便是台湾展会，此次展会是日本总督为了纪念日本侵占台湾40年而举行的纪念展会。
+  mentions: 1
+  status: candidate
+  figures: []
+- name: 《博纳特·里奇和日本民族技艺运动：成型时期》
+  name_en: ''
+  names_in_text:
+  - 《博纳特·里奇和日本民族技艺运动：成型时期》
+  type_hint: publication
+  hint_by:
+  - 书名号
+  segments:
+  - c36.s16.p05
+  lines:
+  - 565
+  sample_sentence: 研究民间艺术理论的两部代表作是基姆·勃兰特的《美丽王国：帝国主义日本的民俗艺术和民间艺术政策》以及菊池裕子的《日本现代化和民俗艺术理论：文化民族主义及东方主义》
+  mentions: 1
+  status: candidate
+  figures: []
+- name: 《双重生活的意义：西式化和国际化时代日本家居和室内设计》
+  name_en: ''
+  names_in_text:
+  - 《双重生活的意义：西式化和国际化时代日本家居和室内设计》
+  type_hint: publication
+  hint_by:
+  - 书名号
+  segments:
+  - c36.s16.p02
+  lines:
+  - 559
+  sample_sentence: 这一时期工业设计研究在佩妮·斯帕克的《现代日本设计》中也有所涉及。
+  mentions: 1
+  status: candidate
+  figures: []
+- name: 《古玩盒》
+  name_en: ''
+  names_in_text:
+  - 《古玩盒》
+  type_hint: publication
+  hint_by:
+  - 书名号
+  segments:
+  - c36.s08.p03
+  lines:
+  - 200
+  sample_sentence: 《东京小精灵》由北泽乐天（1876—1955）创作。
+  mentions: 1
+  status: candidate
+  figures: []
+- name: 《商业日本》
+  name_en: ''
+  names_in_text:
+  - 《商业日本》
+  type_hint: publication
+  hint_by:
+  - 书名号
+  segments:
+  - c36.s13.p19
+  lines:
+  - 439
+  sample_sentence: 自1937年日本向中国宣战后，名取不断在寻找其他的宣传杂志以支持日本政府的扩张计划，其中包括1938年著名的英语图像杂志《上海》，以及接下来一年出版的《商业日本
+  mentions: 1
+  status: candidate
+  figures: []
+- name: 《商店设计选择》
+  name_en: ''
+  names_in_text:
+  - 《商店设计选择》
+  type_hint: publication
+  hint_by:
+  - 书名号
+  segments:
+  - c36.s11.p07
+  lines:
+  - 306
+  sample_sentence: 另一位日本现代美术设计的推动者是室田库造（Murota Kuraza，生卒不详）。
+  mentions: 1
+  status: candidate
+  figures: []
+- name: 《回到摄影》
+  name_en: ''
+  names_in_text:
+  - 《回到摄影》
+  type_hint: publication
+  hint_by:
+  - 书名号
+  segments:
+  - c36.s13.p09
+  lines:
+  - 411
+  sample_sentence: 1932年，受摄影展会的影响，一批摄影家和批判评论家成立了《古贺》摄影周刊，通过此报刊的文章及其发表的摄影图片，日本的新摄影前进了一步。
+  mentions: 1
+  status: candidate
+  figures: []
+- name: 《地位：东亚文化评论8》
+  name_en: ''
+  names_in_text:
+  - 《地位：东亚文化评论8》
+  type_hint: publication
+  hint_by:
+  - 书名号
+  segments:
+  - c36.s16.p06
+  lines:
+  - 567
+  sample_sentence: 在室内设计方面，理查德·桑顿的《日本室内设计精神》是极其重要的一部参考文献。
+  mentions: 1
+  status: candidate
+  figures: []
+- name: 《坎顿》
+  name_en: ''
+  names_in_text:
+  - 《坎顿》
+  type_hint: publication
+  hint_by:
+  - 书名号
+  segments:
+  - c36.s13.p19
+  lines:
+  - 439
+  sample_sentence: 自1937年日本向中国宣战后，名取不断在寻找其他的宣传杂志以支持日本政府的扩张计划，其中包括1938年著名的英语图像杂志《上海》，以及接下来一年出版的《商业日本
+  mentions: 1
+  status: candidate
+  figures: []
+- name: 《基础设计教育》
+  name_en: ''
+  names_in_text:
+  - 《基础设计教育》
+  type_hint: publication
+  hint_by:
+  - 书名号
+  segments:
+  - c36.s04.p18
+  lines:
+  - 88
+  sample_sentence: 1934年，川喜田七郎和小学教师竹由川（Takei Katsuo）（生卒不详）出版了艺术与设计教育的相关书籍，名为《基础设计教育》（Kosei Kyoku Ta
+  mentions: 1
+  status: candidate
+  figures: []
+- name: 《女 性指南》
+  name_en: ''
+  names_in_text:
+  - 《女 性指南》
+  type_hint: publication
+  hint_by:
+  - 书名号
+  segments:
+  - c36.s05.p10
+  lines:
+  - 112
+  sample_sentence: 1915年左右，克里斯丁·弗雷德里克（Christine Frederick）在美国掀起了一场家庭效率的改革之风。
+  mentions: 1
+  status: candidate
+  figures: []
+- name: 《字体指南》
+  name_en: ''
+  names_in_text:
+  - 《字体指南》
+  type_hint: publication
+  hint_by:
+  - 书名号
+  segments:
+  - c36.s08.p06
+  lines:
+  - 206
+  sample_sentence: 一批日本设计师渴望创造个人独有的现代化广告，激励了传统明朝体和哥特体的字体现代化进程。
+  mentions: 1
+  status: candidate
+  figures: []
+- name: 《家具设计与制造》
+  name_en: ''
+  names_in_text:
+  - 《家具设计与制造》
+  type_hint: publication
+  hint_by:
+  - 书名号
+  segments:
+  - c36.s04.p11
+  lines:
+  - 63
+  sample_sentence: 在陶特来日本之前，日本艺术与技术高校的小暮穰一（1882—1943）和森谷延雄（1893—1927）教授积极地参与工业合理化运动。
+  mentions: 1
+  status: candidate
+  figures: []
+- name: 《家庭日历》
+  name_en: ''
+  names_in_text:
+  - 《家庭日历》
+  type_hint: publication
+  hint_by:
+  - 书名号
+  segments:
+  - c36.s11.p09
+  lines:
+  - 310
+  sample_sentence: 在这些众多制造商中，著名的化妆品制造商资生堂充分利用现代化设计和来源于法国时尚广告和插画的艺术广告宣传产品。
+  mentions: 1
+  status: candidate
+  figures: []
+- name: 《工业艺术指南》
+  name_en: ''
+  names_in_text:
+  - 《工业艺术指南》
+  type_hint: publication
+  hint_by:
+  - 书名号
+  segments:
+  - c36.s04.p05
+  lines:
+  - 51
+  sample_sentence: 工业艺术研究所最初成立于日本北部城市仙 台市，1930年迁往东京。
+  mentions: 1
+  status: candidate
+  figures: []
+- name: 《工业艺术新闻》
+  name_en: ''
+  names_in_text:
+  - 《工业艺术新闻》
+  type_hint: publication
+  hint_by:
+  - 书名号
+  segments:
+  - c36.s04.p05
+  lines:
+  - 51
+  sample_sentence: 工业艺术研究所最初成立于日本北部城市仙 台市，1930年迁往东京。
+  mentions: 1
+  status: candidate
+  figures: []
+- name: 《工业设计历史》
+  name_en: ''
+  names_in_text:
+  - 《工业设计历史》
+  type_hint: publication
+  hint_by:
+  - 书名号
+  segments:
+  - c36.s16.p01
+  lines:
+  - 557
+  sample_sentence: 对1900年至1939年期间日本历史做了最好的概括的作品便是彼得杜思的《剑桥日本史》，以及《20世纪第6卷》，而这一时代备受关注的作品其实是路易斯·阳的《日本帝
+  mentions: 1
+  status: candidate
+  figures: []
+- name: 《工艺与设计新时代》
+  name_en: ''
+  names_in_text:
+  - 《工艺与设计新时代》
+  type_hint: publication
+  hint_by:
+  - 书名号
+  segments:
+  - c36.s16.p04
+  lines:
+  - 563
+  sample_sentence: 讨论这一话题的书籍包括1853—1964版的伊恩·布鲁马的《日本发明》，里德·达尔蒙的《日本制造》，艾马尔·拉希的《日本现代主义》，杰基·梦希思的《现代男孩，现
+  mentions: 1
+  status: candidate
+  figures: []
+- name: 《工艺品工艺》
+  name_en: ''
+  names_in_text:
+  - 《工艺品工艺》
+  type_hint: publication
+  hint_by:
+  - 书名号
+  segments:
+  - c36.s06.p04
+  lines:
+  - 130
+  sample_sentence: 1927年，柳宗悦开始发布一系列的文章，并收录于书籍《工艺品工艺》，公众这才对民间艺术熟悉起来了。
+  mentions: 1
+  status: candidate
+  figures: []
+- name: 《建筑使用主义》
+  name_en: ''
+  names_in_text:
+  - 《建筑使用主义》
+  type_hint: publication
+  hint_by:
+  - 书名号
+  segments:
+  - c36.s13.p18
+  lines:
+  - 437
+  sample_sentence: 《日本》以多语言版本出版，与苏联《建筑使用主义》一样，它在世界多个国家得以发行。
+  mentions: 1
+  status: candidate
+  figures: []
+- name: 《彻底的商业艺术家》
+  name_en: ''
+  names_in_text:
+  - 《彻底的商业艺术家》
+  type_hint: publication
+  hint_by:
+  - 书名号
+  segments:
+  - c36.s11.p05
+  lines:
+  - 302
+  sample_sentence: 历史学家珍妮弗·威森菲尔德评论道，滨田发表的24册商业艺术集《彻底的商业艺术家》对日本的美术发展产生了深远的影响。
+  mentions: 1
+  status: candidate
+  figures: []
+- name: 《德绍复兴》
+  name_en: ''
+  names_in_text:
+  - 《德绍复兴》
+  type_hint: publication
+  hint_by:
+  - 书名号
+  segments:
+  - c36.s16.p02
+  lines:
+  - 559
+  sample_sentence: 这一时期工业设计研究在佩妮·斯帕克的《现代日本设计》中也有所涉及。
+  mentions: 1
+  status: candidate
+  figures: []
+- name: 《快速发展的政治经济究竟从何而来？日本对韩国发展的影响》
+  name_en: ''
+  names_in_text:
+  - 《快速发展的政治经济究竟从何而来？日本对韩国发展的影响》
+  type_hint: publication
+  hint_by:
+  - 书名号
+  segments:
+  - c36.s16.p07
+  lines:
+  - 569
+  sample_sentence: 在受日本殖民统治的中国台湾以及韩国境内，以西方语言形式呈现的设计，生产以及出版物文献很少。
+  mentions: 1
+  status: candidate
+  figures: []
+- name: 《思乡》
+  name_en: ''
+  names_in_text:
+  - 《思乡》
+  type_hint: publication
+  hint_by:
+  - 书名号
+  segments:
+  - c36.s16.p04
+  lines:
+  - 563
+  sample_sentence: 讨论这一话题的书籍包括1853—1964版的伊恩·布鲁马的《日本发明》，里德·达尔蒙的《日本制造》，艾马尔·拉希的《日本现代主义》，杰基·梦希思的《现代男孩，现
+  mentions: 1
+  status: candidate
+  figures: []
+- name: 《怪谈》
+  name_en: ''
+  names_in_text:
+  - 《怪谈》
+  type_hint: publication
+  hint_by:
+  - 书名号
+  segments:
+  - c36.s16.p04
+  lines:
+  - 563
+  sample_sentence: 讨论这一话题的书籍包括1853—1964版的伊恩·布鲁马的《日本发明》，里德·达尔蒙的《日本制造》，艾马尔·拉希的《日本现代主义》，杰基·梦希思的《现代男孩，现
+  mentions: 1
+  status: candidate
+  figures: []
+- name: 《恩地·孝斯郎的室内设计风格：创新与传统》
+  name_en: ''
+  names_in_text:
+  - 《恩地·孝斯郎的室内设计风格：创新与传统》
+  type_hint: publication
+  hint_by:
+  - 书名号
+  segments:
+  - c36.s16.p06
+  lines:
+  - 567
+  sample_sentence: 在室内设计方面，理查德·桑顿的《日本室内设计精神》是极其重要的一部参考文献。
+  mentions: 1
+  status: candidate
+  figures: []
+- name: 《我们，我们自己》
+  name_en: ''
+  names_in_text:
+  - 《我们，我们自己》
+  type_hint: publication
+  hint_by:
+  - 书名号
+  segments:
+  - c36.s12.p09
+  lines:
+  - 372
+  sample_sentence: 柳濑正梦是日本众多多产和政治激进的现代美术设计师之一。
+  mentions: 1
+  status: candidate
+  figures: []
+- name: 《我是猫》
+  name_en: ''
+  names_in_text:
+  - 《我是猫》
+  type_hint: publication
+  hint_by:
+  - 书名号
+  segments:
+  - c36.s10.p02
+  lines:
+  - 257
+  sample_sentence: 东京三越百货商场是利用美人画海报宣传和服的领军者。
+  mentions: 1
+  status: candidate
+  figures: []
+- name: 《战斗的旗帜》
+  name_en: ''
+  names_in_text:
+  - 《战斗的旗帜》
+  type_hint: publication
+  hint_by:
+  - 书名号
+  segments:
+  - c36.s12.p12
+  lines:
+  - 378
+  sample_sentence: 虽然苏联结构主义美术继续为柳濑正梦和冈本土岐（1903—1986）等运动设计师提供了设计源泉，但社会主义现代主义对日本设计师的影响最为明显。
+  mentions: 1
+  status: candidate
+  figures: []
+- name: 《摄影机，眼睛和钢铁：构造》
+  name_en: ''
+  names_in_text:
+  - 《摄影机，眼睛和钢铁：构造》
+  type_hint: publication
+  hint_by:
+  - 书名号
+  segments:
+  - c36.s13.p02
+  lines:
+  - 397
+  sample_sentence: 《摄影时报》于1924年开刊。
+  mentions: 1
+  status: candidate
+  figures: []
+- name: 《新妇女》
+  name_en: ''
+  names_in_text:
+  - 《新妇女》
+  type_hint: publication
+  hint_by:
+  - 书名号
+  segments:
+  - c36.s14.p43
+  lines:
+  - 547
+  sample_sentence: 1910年韩国合并之后，《韩国日报》是少数存活下来的报刊之一。
+  mentions: 1
+  status: candidate
+  figures: []
+- name: 《新线》
+  name_en: ''
+  names_in_text:
+  - 《新线》
+  type_hint: publication
+  hint_by:
+  - 书名号
+  segments:
+  - c36.s13.p01
+  lines:
+  - 384
+  sample_sentence: 与传统的画意摄影模式不同，德国新摄影术将重心放在画面、新颖的拍摄角度以及城市印象 方面，因此受到日本人的追捧。
+  mentions: 1
+  status: candidate
+  figures: []
+- name: 《无产阶级报纸》
+  name_en: ''
+  names_in_text:
+  - 《无产阶级报纸》
+  type_hint: publication
+  hint_by:
+  - 书名号
+  segments:
+  - c36.s12.p12
+  lines:
+  - 378
+  sample_sentence: 虽然苏联结构主义美术继续为柳濑正梦和冈本土岐（1903—1986）等运动设计师提供了设计源泉，但社会主义现代主义对日本设计师的影响最为明显。
+  mentions: 1
+  status: candidate
+  figures: []
+- name: 《无厘头》
+  name_en: ''
+  names_in_text:
+  - 《无厘头》
+  type_hint: publication
+  hint_by:
+  - 书名号
+  segments:
+  - c36.s11.p18
+  lines:
+  - 342
+  sample_sentence: 20世纪30年代，小津安二郎以其微妙的家庭戏剧摄影作品而著称，但是他为松竹株式会社设计的早期电影已经略带一些诙谐风格，代表作为《无厘头》。
+  mentions: 1
+  status: candidate
+  figures: []
+- name: 《日报》
+  name_en: ''
+  names_in_text:
+  - 《日报》
+  type_hint: publication
+  hint_by:
+  - 书名号
+  segments:
+  - c36.s14.p43
+  lines:
+  - 547
+  sample_sentence: 1910年韩国合并之后，《韩国日报》是少数存活下来的报刊之一。
+  mentions: 1
+  status: candidate
+  figures: []
+- name: 《日本20世纪30年代的现代主义公关与宣传》
+  name_en: ''
+  names_in_text:
+  - 《日本20世纪30年代的现代主义公关与宣传》
+  type_hint: publication
+  hint_by:
+  - 书名号
+  segments:
+  - c36.s16.p06
+  lines:
+  - 567
+  sample_sentence: 在室内设计方面，理查德·桑顿的《日本室内设计精神》是极其重要的一部参考文献。
+  mentions: 1
+  status: candidate
+  figures: []
+- name: 《日本为什么能成功？》
+  name_en: ''
+  names_in_text:
+  - 《日本为什么能成功？》
+  type_hint: publication
+  hint_by:
+  - 书名号
+  segments:
+  - c36.s16.p03
+  lines:
+  - 561
+  sample_sentence: 与少量的日本工业设计参考材料相比，讲述 日本工业化进程的文献数量要多得多。
+  mentions: 1
+  status: candidate
+  figures: []
+- name: 《日本企业的发展》
+  name_en: ''
+  names_in_text:
+  - 《日本企业的发展》
+  type_hint: publication
+  hint_by:
+  - 书名号
+  segments:
+  - c36.s16.p03
+  lines:
+  - 561
+  sample_sentence: 与少量的日本工业设计参考材料相比，讲述 日本工业化进程的文献数量要多得多。
+  mentions: 1
+  status: candidate
+  figures: []
+- name: 《日本创新》
+  name_en: ''
+  names_in_text:
+  - 《日本创新》
+  type_hint: publication
+  hint_by:
+  - 书名号
+  segments:
+  - c36.s16.p04
+  lines:
+  - 563
+  sample_sentence: 讨论这一话题的书籍包括1853—1964版的伊恩·布鲁马的《日本发明》，里德·达尔蒙的《日本制造》，艾马尔·拉希的《日本现代主义》，杰基·梦希思的《现代男孩，现
+  mentions: 1
+  status: candidate
+  figures: []
+- name: 《日本制造》
+  name_en: ''
+  names_in_text:
+  - 《日本制造》
+  type_hint: publication
+  hint_by:
+  - 书名号
+  segments:
+  - c36.s16.p04
+  lines:
+  - 563
+  sample_sentence: 讨论这一话题的书籍包括1853—1964版的伊恩·布鲁马的《日本发明》，里德·达尔蒙的《日本制造》，艾马尔·拉希的《日本现代主义》，杰基·梦希思的《现代男孩，现
+  mentions: 1
+  status: candidate
+  figures: []
+- name: 《日本包装》
+  name_en: ''
+  names_in_text:
+  - 《日本包装》
+  type_hint: publication
+  hint_by:
+  - 书名号
+  segments:
+  - c36.s16.p06
+  lines:
+  - 567
+  sample_sentence: 在室内设计方面，理查德·桑顿的《日本室内设计精神》是极其重要的一部参考文献。
+  mentions: 1
+  status: candidate
+  figures: []
+- name: 《日本发明》
+  name_en: ''
+  names_in_text:
+  - 《日本发明》
+  type_hint: publication
+  hint_by:
+  - 书名号
+  segments:
+  - c36.s16.p04
+  lines:
+  - 563
+  sample_sentence: 讨论这一话题的书籍包括1853—1964版的伊恩·布鲁马的《日本发明》，里德·达尔蒙的《日本制造》，艾马尔·拉希的《日本现代主义》，杰基·梦希思的《现代男孩，现
+  mentions: 1
+  status: candidate
+  figures: []
+- name: 《日本史刊》
+  name_en: ''
+  names_in_text:
+  - 《日本史刊》
+  type_hint: publication
+  hint_by:
+  - 书名号
+  segments:
+  - c36.s16.p04
+  lines:
+  - 563
+  sample_sentence: 讨论这一话题的书籍包括1853—1964版的伊恩·布鲁马的《日本发明》，里德·达尔蒙的《日本制造》，艾马尔·拉希的《日本现代主义》，杰基·梦希思的《现代男孩，现
+  mentions: 1
+  status: candidate
+  figures: []
+- name: 《日本和伪满洲国的工业化》
+  name_en: ''
+  names_in_text:
+  - 《日本和伪满洲国的工业化》
+  type_hint: publication
+  hint_by:
+  - 书名号
+  segments:
+  - c36.s16.p03
+  lines:
+  - 561
+  sample_sentence: 与少量的日本工业设计参考材料相比，讲述 日本工业化进程的文献数量要多得多。
+  mentions: 1
+  status: candidate
+  figures: []
+- name: 《日本室内设计精神》
+  name_en: ''
+  names_in_text:
+  - 《日本室内设计精神》
+  type_hint: publication
+  hint_by:
+  - 书名号
+  segments:
+  - c36.s16.p06
+  lines:
+  - 567
+  sample_sentence: 在室内设计方面，理查德·桑顿的《日本室内设计精神》是极其重要的一部参考文献。
+  mentions: 1
+  status: candidate
+  figures: []
+- name: 《日本帝国》
+  name_en: ''
+  names_in_text:
+  - 《日本帝国》
+  type_hint: publication
+  hint_by:
+  - 书名号
+  segments:
+  - c36.s16.p01
+  lines:
+  - 557
+  sample_sentence: 对1900年至1939年期间日本历史做了最好的概括的作品便是彼得杜思的《剑桥日本史》，以及《20世纪第6卷》，而这一时代备受关注的作品其实是路易斯·阳的《日本帝
+  mentions: 1
+  status: candidate
+  figures: []
+- name: 《日本建筑师》
+  name_en: ''
+  names_in_text:
+  - 《日本建筑师》
+  type_hint: publication
+  hint_by:
+  - 书名号
+  segments:
+  - c36.s03.p05
+  lines:
+  - 39
+  sample_sentence: 在日本，艺术装饰风格，又被称为法国现代风格，由百货公司引入，以三越百货公司为例，1928年在那里举办了法国艺术展（Furansu Bijutsu Tenrank
+  mentions: 1
+  status: candidate
+  figures: []
+- name: 《日本技术创新与交通发展》
+  name_en: ''
+  names_in_text:
+  - 《日本技术创新与交通发展》
+  type_hint: publication
+  hint_by:
+  - 书名号
+  segments:
+  - c36.s16.p03
+  lines:
+  - 561
+  sample_sentence: 与少量的日本工业设计参考材料相比，讲述 日本工业化进程的文献数量要多得多。
+  mentions: 1
+  status: candidate
+  figures: []
+- name: 《日本摄影史》
+  name_en: ''
+  names_in_text:
+  - 《日本摄影史》
+  type_hint: publication
+  hint_by:
+  - 书名号
+  segments:
+  - c36.s16.p06
+  lines:
+  - 567
+  sample_sentence: 在室内设计方面，理查德·桑顿的《日本室内设计精神》是极其重要的一部参考文献。
+  mentions: 1
+  status: candidate
+  figures: []
+- name: 《日本摄影的历史》
+  name_en: ''
+  names_in_text:
+  - 《日本摄影的历史》
+  type_hint: publication
+  hint_by:
+  - 书名号
+  segments:
+  - c36.s16.p06
+  lines:
+  - 567
+  sample_sentence: 在室内设计方面，理查德·桑顿的《日本室内设计精神》是极其重要的一部参考文献。
+  mentions: 1
+  status: candidate
+  figures: []
+- name: 《日本政府历史——企业关系：载人汽车产业》
+  name_en: ''
+  names_in_text:
+  - 《日本政府历史——企业关系：载人汽车产业》
+  type_hint: publication
+  hint_by:
+  - 书名号
+  segments:
+  - c36.s16.p03
+  lines:
+  - 561
+  sample_sentence: 与少量的日本工业设计参考材料相比，讲述 日本工业化进程的文献数量要多得多。
+  mentions: 1
+  status: candidate
+  figures: []
+- name: 《日本明治维新期间的商品贸易和本质：高岛屋商场的京都日本画艺术设计》
+  name_en: ''
+  names_in_text:
+  - 《日本明治维新期间的商品贸易和本质：高岛屋商场的京都日本画艺术设计》
+  type_hint: publication
+  hint_by:
+  - 书名号
+  segments:
+  - c36.s16.p04
+  lines:
+  - 563
+  sample_sentence: 讨论这一话题的书籍包括1853—1964版的伊恩·布鲁马的《日本发明》，里德·达尔蒙的《日本制造》，艾马尔·拉希的《日本现代主义》，杰基·梦希思的《现代男孩，现
+  mentions: 1
+  status: candidate
+  figures: []
+- name: 《日本汽车》
+  name_en: ''
+  names_in_text:
+  - 《日本汽车》
+  type_hint: publication
+  hint_by:
+  - 书名号
+  segments:
+  - c36.s16.p03
+  lines:
+  - 561
+  sample_sentence: 与少量的日本工业设计参考材料相比，讲述 日本工业化进程的文献数量要多得多。
+  mentions: 1
+  status: candidate
+  figures: []
+- name: 《日本汽车产业》
+  name_en: ''
+  names_in_text:
+  - 《日本汽车产业》
+  type_hint: publication
+  hint_by:
+  - 书名号
+  segments:
+  - c36.s16.p03
+  lines:
+  - 561
+  sample_sentence: 与少量的日本工业设计参考材料相比，讲述 日本工业化进程的文献数量要多得多。
+  mentions: 1
+  status: candidate
+  figures: []
+- name: 《日本现代主义》
+  name_en: ''
+  names_in_text:
+  - 《日本现代主义》
+  type_hint: publication
+  hint_by:
+  - 书名号
+  segments:
+  - c36.s16.p04
+  lines:
+  - 563
+  sample_sentence: 讨论这一话题的书籍包括1853—1964版的伊恩·布鲁马的《日本发明》，里德·达尔蒙的《日本制造》，艾马尔·拉希的《日本现代主义》，杰基·梦希思的《现代男孩，现
+  mentions: 1
+  status: candidate
+  figures: []
+- name: 《日本现代主义进程：20世纪初至20世纪30年代的文化及社会状况》
+  name_en: ''
+  names_in_text:
+  - 《日本现代主义进程：20世纪初至20世纪30年代的文化及社会状况》
+  type_hint: publication
+  hint_by:
+  - 书名号
+  segments:
+  - c36.s16.p06
+  lines:
+  - 567
+  sample_sentence: 在室内设计方面，理查德·桑顿的《日本室内设计精神》是极其重要的一部参考文献。
+  mentions: 1
+  status: candidate
+  figures: []
+- name: 《日本现代主义：战争中的室内设计》
+  name_en: ''
+  names_in_text:
+  - 《日本现代主义：战争中的室内设计》
+  type_hint: publication
+  hint_by:
+  - 书名号
+  segments:
+  - c36.s16.p06
+  lines:
+  - 567
+  sample_sentence: 在室内设计方面，理查德·桑顿的《日本室内设计精神》是极其重要的一部参考文献。
+  mentions: 1
+  status: candidate
+  figures: []
+- name: 《日本现代化》
+  name_en: ''
+  names_in_text:
+  - 《日本现代化》
+  type_hint: publication
+  hint_by:
+  - 书名号
+  segments:
+  - c36.s16.p04
+  lines:
+  - 563
+  sample_sentence: 讨论这一话题的书籍包括1853—1964版的伊恩·布鲁马的《日本发明》，里德·达尔蒙的《日本制造》，艾马尔·拉希的《日本现代主义》，杰基·梦希思的《现代男孩，现
+  mentions: 1
+  status: candidate
+  figures: []
+- name: 《日本现代化和民俗艺术理论：文化民族主义及东方主义》
+  name_en: ''
+  names_in_text:
+  - 《日本现代化和民俗艺术理论：文化民族主义及东方主义》
+  type_hint: publication
+  hint_by:
+  - 书名号
+  segments:
+  - c36.s16.p05
+  lines:
+  - 565
+  sample_sentence: 研究民间艺术理论的两部代表作是基姆·勃兰特的《美丽王国：帝国主义日本的民俗艺术和民间艺术政策》以及菊池裕子的《日本现代化和民俗艺术理论：文化民族主义及东方主义》
+  mentions: 1
+  status: candidate
+  figures: []
+- name: 《日本现代化和民俗艺术：文化民族主义和东方主义》
+  name_en: ''
+  names_in_text:
+  - 《日本现代化和民俗艺术：文化民族主义和东方主义》
+  type_hint: publication
+  hint_by:
+  - 书名号
+  segments:
+  - c36.s16.p07
+  lines:
+  - 569
+  sample_sentence: 在受日本殖民统治的中国台湾以及韩国境内，以西方语言形式呈现的设计，生产以及出版物文献很少。
+  mentions: 1
+  status: candidate
+  figures: []
+- name: 《日本现代化进程：20世纪初到20世纪30年代文化和社会状况》
+  name_en: ''
+  names_in_text:
+  - 《日本现代化进程：20世纪初到20世纪30年代文化和社会状况》
+  type_hint: publication
+  hint_by:
+  - 书名号
+  segments:
+  - c36.s16.p06
+  lines:
+  - 567
+  sample_sentence: 在室内设计方面，理查德·桑顿的《日本室内设计精神》是极其重要的一部参考文献。
+  mentions: 1
+  status: candidate
+  figures: []
+- name: 《日本现代化进程：20世纪初到30年代日本的文化及社会状况》
+  name_en: ''
+  names_in_text:
+  - 《日本现代化进程：20世纪初到30年代日本的文化及社会状况》
+  type_hint: publication
+  hint_by:
+  - 书名号
+  segments:
+  - c36.s16.p04
+  lines:
+  - 563
+  sample_sentence: 讨论这一话题的书籍包括1853—1964版的伊恩·布鲁马的《日本发明》，里德·达尔蒙的《日本制造》，艾马尔·拉希的《日本现代主义》，杰基·梦希思的《现代男孩，现
+  mentions: 1
+  status: candidate
+  figures: []
+- name: 《日本现代化进程：20世纪初期到30年代的日本文化及社会状况》
+  name_en: ''
+  names_in_text:
+  - 《日本现代化进程：20世纪初期到30年代的日本文化及社会状况》
+  type_hint: publication
+  hint_by:
+  - 书名号
+  segments:
+  - c36.s16.p01
+  lines:
+  - 557
+  sample_sentence: 对1900年至1939年期间日本历史做了最好的概括的作品便是彼得杜思的《剑桥日本史》，以及《20世纪第6卷》，而这一时代备受关注的作品其实是路易斯·阳的《日本帝
+  mentions: 1
+  status: candidate
+  figures: []
+- name: 《日本现代大众文化》
+  name_en: ''
+  names_in_text:
+  - 《日本现代大众文化》
+  type_hint: publication
+  hint_by:
+  - 书名号
+  segments:
+  - c36.s16.p04
+  lines:
+  - 563
+  sample_sentence: 讨论这一话题的书籍包括1853—1964版的伊恩·布鲁马的《日本发明》，里德·达尔蒙的《日本制造》，艾马尔·拉希的《日本现代主义》，杰基·梦希思的《现代男孩，现
+  mentions: 1
+  status: candidate
+  figures: []
+- name: 《日本的居所与人》
+  name_en: ''
+  names_in_text:
+  - 《日本的居所与人》
+  type_hint: publication
+  hint_by:
+  - 书名号
+  segments:
+  - c36.s04.p08
+  lines:
+  - 57
+  sample_sentence: 1933年，工业艺术研究所聘请闻名遐迩的德国建筑师布鲁诺·陶特担任了数月的设计顾问。
+  mentions: 1
+  status: candidate
+  figures: []
+- name: 《日本的技术与工业发展：通过学习，创新以及公共政策培养能力》
+  name_en: ''
+  names_in_text:
+  - 《日本的技术与工业发展：通过学习，创新以及公共政策培养能力》
+  type_hint: publication
+  hint_by:
+  - 书名号
+  segments:
+  - c36.s16.p03
+  lines:
+  - 561
+  sample_sentence: 与少量的日本工业设计参考材料相比，讲述 日本工业化进程的文献数量要多得多。
+  mentions: 1
+  status: candidate
+  figures: []
+- name: 《日本的经济和金融评估》
+  name_en: ''
+  names_in_text:
+  - 《日本的经济和金融评估》
+  type_hint: publication
+  hint_by:
+  - 书名号
+  segments:
+  - c36.s16.p03
+  lines:
+  - 561
+  sample_sentence: 与少量的日本工业设计参考材料相比，讲述 日本工业化进程的文献数量要多得多。
+  mentions: 1
+  status: candidate
+  figures: []
+- name: 《日本简史》
+  name_en: ''
+  names_in_text:
+  - 《日本简史》
+  type_hint: publication
+  hint_by:
+  - 书名号
+  segments:
+  - c36.s16.p01
+  lines:
+  - 557
+  sample_sentence: 对1900年至1939年期间日本历史做了最好的概括的作品便是彼得杜思的《剑桥日本史》，以及《20世纪第6卷》，而这一时代备受关注的作品其实是路易斯·阳的《日本帝
+  mentions: 1
+  status: candidate
+  figures: []
+- name: 《日本经济史》
+  name_en: ''
+  names_in_text:
+  - 《日本经济史》
+  type_hint: publication
+  hint_by:
+  - 书名号
+  segments:
+  - c36.s16.p03
+  lines:
+  - 561
+  sample_sentence: 与少量的日本工业设计参考材料相比，讲述 日本工业化进程的文献数量要多得多。
+  mentions: 1
+  status: candidate
+  figures: []
+- name: 《日本艺术史》
+  name_en: ''
+  names_in_text:
+  - 《日本艺术史》
+  type_hint: publication
+  hint_by:
+  - 书名号
+  segments:
+  - c36.s16.p06
+  lines:
+  - 567
+  sample_sentence: 在室内设计方面，理查德·桑顿的《日本室内设计精神》是极其重要的一部参考文献。
+  mentions: 1
+  status: candidate
+  figures: []
+- name: 《日本贸易霸权的来源：1540年亚洲发展和技术到太平洋战争》
+  name_en: ''
+  names_in_text:
+  - 《日本贸易霸权的来源：1540年亚洲发展和技术到太平洋战争》
+  type_hint: publication
+  hint_by:
+  - 书名号
+  segments:
+  - c36.s16.p03
+  lines:
+  - 561
+  sample_sentence: 与少量的日本工业设计参考材料相比，讲述 日本工业化进程的文献数量要多得多。
+  mentions: 1
+  status: candidate
+  figures: []
+- name: 《日本：从无名技艺到西方典范的成长史》
+  name_en: ''
+  names_in_text:
+  - 《日本：从无名技艺到西方典范的成长史》
+  type_hint: publication
+  hint_by:
+  - 书名号
+  segments:
+  - c36.s16.p01
+  lines:
+  - 557
+  sample_sentence: 对1900年至1939年期间日本历史做了最好的概括的作品便是彼得杜思的《剑桥日本史》，以及《20世纪第6卷》，而这一时代备受关注的作品其实是路易斯·阳的《日本帝
+  mentions: 1
+  status: candidate
+  figures: []
+- name: 《时尚日本》
+  name_en: ''
+  names_in_text:
+  - 《时尚日本》
+  type_hint: publication
+  hint_by:
+  - 书名号
+  segments:
+  - c36.s16.p06
+  lines:
+  - 567
+  sample_sentence: 在室内设计方面，理查德·桑顿的《日本室内设计精神》是极其重要的一部参考文献。
+  mentions: 1
+  status: candidate
+  figures: []
+- name: 《朝日图集》
+  name_en: ''
+  names_in_text:
+  - 《朝日图集》
+  type_hint: publication
+  hint_by:
+  - 书名号
+  segments:
+  - c36.s13.p16
+  lines:
+  - 433
+  sample_sentence: 虽然承接了许多的广告项目，但是工作室把 其重点放在了宣传类期刊杂志的出版上。
+  mentions: 1
+  status: candidate
+  figures: []
+- name: 《朝日新闻》
+  name_en: ''
+  names_in_text:
+  - 《朝日新闻》
+  type_hint: publication
+  hint_by:
+  - 书名号
+  segments:
+  - c36.s13.p16
+  lines:
+  - 433
+  sample_sentence: 虽然承接了许多的广告项目，但是工作室把 其重点放在了宣传类期刊杂志的出版上。
+  mentions: 1
+  status: candidate
+  figures: []
+- name: 《条约》
+  name_en: ''
+  names_in_text:
+  - 《条约》
+  type_hint: publication
+  hint_by:
+  - 书名号
+  segments:
+  - c36.s14.p01
+  lines:
+  - 443
+  sample_sentence: 1869年合并北海道及10年后合并琉球群岛，日本开始创建海外王国基地，此时的基地成长比较温和，在面积上没有触犯任何欧洲国家的权利。
+  mentions: 1
+  status: candidate
+  figures: []
+- name: 《毁灭》
+  name_en: ''
+  names_in_text:
+  - 《毁灭》
+  type_hint: publication
+  hint_by:
+  - 书名号
+  segments:
+  - c36.s14.p43
+  lines:
+  - 547
+  sample_sentence: 1910年韩国合并之后，《韩国日报》是少数存活下来的报刊之一。
+  mentions: 1
+  status: candidate
+  figures: []
+- name: 《民俗台湾》
+  name_en: ''
+  names_in_text:
+  - 《民俗台湾》
+  type_hint: publication
+  hint_by:
+  - 书名号
+  segments:
+  - c36.s14.p19
+  lines:
+  - 492
+  sample_sentence: 第二次世界大战期间，日本政府对国家防御中起重要作用的金属制品替代品产生了浓烈的兴趣。
+  mentions: 1
+  status: candidate
+  figures: []
+- name: 《民俗艺术的混合以及东方化》
+  name_en: ''
+  names_in_text:
+  - 《民俗艺术的混合以及东方化》
+  type_hint: publication
+  hint_by:
+  - 书名号
+  segments:
+  - c36.s16.p05
+  lines:
+  - 565
+  sample_sentence: 研究民间艺术理论的两部代表作是基姆·勃兰特的《美丽王国：帝国主义日本的民俗艺术和民间艺术政策》以及菊池裕子的《日本现代化和民俗艺术理论：文化民族主义及东方主义》
+  mentions: 1
+  status: candidate
+  figures: []
+- name: 《民族史刊》
+  name_en: ''
+  names_in_text:
+  - 《民族史刊》
+  type_hint: publication
+  hint_by:
+  - 书名号
+  segments:
+  - c36.s16.p05
+  lines:
+  - 565
+  sample_sentence: 研究民间艺术理论的两部代表作是基姆·勃兰特的《美丽王国：帝国主义日本的民俗艺术和民间艺术政策》以及菊池裕子的《日本现代化和民俗艺术理论：文化民族主义及东方主义》
+  mentions: 1
+  status: candidate
+  figures: []
+- name: 《汽车制造企业法》
+  name_en: ''
+  names_in_text:
+  - 《汽车制造企业法》
+  type_hint: publication
+  hint_by:
+  - 书名号
+  segments:
+  - c36.s07.p20
+  lines:
+  - 178
+  sample_sentence: 日本在与经验丰富的美国企业激烈竞争中脱颖而出，取决于两大因素。
+  mentions: 1
+  status: candidate
+  figures: []
+- name: 《流行复印术呈现方式的改变》
+  name_en: ''
+  names_in_text:
+  - 《流行复印术呈现方式的改变》
+  type_hint: publication
+  hint_by:
+  - 书名号
+  segments:
+  - c36.s16.p06
+  lines:
+  - 567
+  sample_sentence: 在室内设计方面，理查德·桑顿的《日本室内设计精神》是极其重要的一部参考文献。
+  mentions: 1
+  status: candidate
+  figures: []
+- name: 《海报》
+  name_en: ''
+  names_in_text:
+  - 《海报》
+  type_hint: publication
+  hint_by:
+  - 书名号
+  segments:
+  - c36.s11.p03
+  lines:
+  - 298
+  sample_sentence: 1926年，杉浦成立了设计师协会并命名为“七人帮”。
+  mentions: 1
+  status: candidate
+  figures: []
+- name: 《游历日本史：日本及其他日本帝国主义旅行意见》
+  name_en: ''
+  names_in_text:
+  - 《游历日本史：日本及其他日本帝国主义旅行意见》
+  type_hint: publication
+  hint_by:
+  - 书名号
+  segments:
+  - c36.s16.p06
+  lines:
+  - 567
+  sample_sentence: 在室内设计方面，理查德·桑顿的《日本室内设计精神》是极其重要的一部参考文献。
+  mentions: 1
+  status: candidate
+  figures: []
+- name: 《满洲国》
+  name_en: ''
+  names_in_text:
+  - 《满洲国》
+  type_hint: publication
+  hint_by:
+  - 书名号
+  segments:
+  - c36.s13.p19
+  lines:
+  - 439
+  sample_sentence: 自1937年日本向中国宣战后，名取不断在寻找其他的宣传杂志以支持日本政府的扩张计划，其中包括1938年著名的英语图像杂志《上海》，以及接下来一年出版的《商业日本
+  mentions: 1
+  status: candidate
+  figures: []
+- name: 《独立公报》
+  name_en: ''
+  names_in_text:
+  - 《独立公报》
+  type_hint: publication
+  hint_by:
+  - 书名号
+  segments:
+  - c36.s14.p40
+  lines:
+  - 541
+  sample_sentence: 第一份韩文报纸于1883年得以发行，在韩国进步党的努力下，日本政府文化与信息部决定每月三次发行《汉城新闻报》。
+  mentions: 1
+  status: candidate
+  figures: []
+- name: 《玛沃：日本艺术家和前沿风尚》
+  name_en: ''
+  names_in_text:
+  - 《玛沃：日本艺术家和前沿风尚》
+  type_hint: publication
+  hint_by:
+  - 书名号
+  segments:
+  - c36.s16.p06
+  lines:
+  - 567
+  sample_sentence: 在室内设计方面，理查德·桑顿的《日本室内设计精神》是极其重要的一部参考文献。
+  mentions: 1
+  status: candidate
+  figures: []
+- name: 《玫瑰村庄》
+  name_en: ''
+  names_in_text:
+  - 《玫瑰村庄》
+  type_hint: publication
+  hint_by:
+  - 书名号
+  segments:
+  - c36.s14.p43
+  lines:
+  - 547
+  sample_sentence: 1910年韩国合并之后，《韩国日报》是少数存活下来的报刊之一。
+  mentions: 1
+  status: candidate
+  figures: []
+- name: 《现代主义神话：日本建筑，室内设计和西方特色》
+  name_en: ''
+  names_in_text:
+  - 《现代主义神话：日本建筑，室内设计和西方特色》
+  type_hint: publication
+  hint_by:
+  - 书名号
+  segments:
+  - c36.s16.p04
+  lines:
+  - 563
+  sample_sentence: 讨论这一话题的书籍包括1853—1964版的伊恩·布鲁马的《日本发明》，里德·达尔蒙的《日本制造》，艾马尔·拉希的《日本现代主义》，杰基·梦希思的《现代男孩，现
+  mentions: 1
+  status: candidate
+  figures: []
+- name: 《现代亚洲艺术》
+  name_en: ''
+  names_in_text:
+  - 《现代亚洲艺术》
+  type_hint: publication
+  hint_by:
+  - 书名号
+  segments:
+  - c36.s16.p06
+  lines:
+  - 567
+  sample_sentence: 在室内设计方面，理查德·桑顿的《日本室内设计精神》是极其重要的一部参考文献。
+  mentions: 1
+  status: candidate
+  figures: []
+- name: 《现代日本家庭及房屋：建筑，国内空间以及资本文化》
+  name_en: ''
+  names_in_text:
+  - 《现代日本家庭及房屋：建筑，国内空间以及资本文化》
+  type_hint: publication
+  hint_by:
+  - 书名号
+  segments:
+  - c36.s16.p04
+  lines:
+  - 563
+  sample_sentence: 讨论这一话题的书籍包括1853—1964版的伊恩·布鲁马的《日本发明》，里德·达尔蒙的《日本制造》，艾马尔·拉希的《日本现代主义》，杰基·梦希思的《现代男孩，现
+  mentions: 1
+  status: candidate
+  figures: []
+- name: 《现代日本设计》
+  name_en: ''
+  names_in_text:
+  - 《现代日本设计》
+  type_hint: publication
+  hint_by:
+  - 书名号
+  segments:
+  - c36.s16.p02
+  lines:
+  - 559
+  sample_sentence: 这一时期工业设计研究在佩妮·斯帕克的《现代日本设计》中也有所涉及。
+  mentions: 1
+  status: candidate
+  figures: []
+- name: 《现代男孩，现代女孩：日本艺术的现代化》
+  name_en: ''
+  names_in_text:
+  - 《现代男孩，现代女孩：日本艺术的现代化》
+  type_hint: publication
+  hint_by:
+  - 书名号
+  segments:
+  - c36.s16.p04
+  lines:
+  - 563
+  sample_sentence: 讨论这一话题的书籍包括1853—1964版的伊恩·布鲁马的《日本发明》，里德·达尔蒙的《日本制造》，艾马尔·拉希的《日本现代主义》，杰基·梦希思的《现代男孩，现
+  mentions: 1
+  status: candidate
+  figures: []
+- name: 《皇家公报》
+  name_en: ''
+  names_in_text:
+  - 《皇家公报》
+  type_hint: publication
+  hint_by:
+  - 书名号
+  segments:
+  - c36.s14.p40
+  lines:
+  - 541
+  sample_sentence: 第一份韩文报纸于1883年得以发行，在韩国进步党的努力下，日本政府文化与信息部决定每月三次发行《汉城新闻报》。
+  mentions: 1
+  status: candidate
+  figures: []
+- name: 《皇家工艺》
+  name_en: ''
+  names_in_text:
+  - 《皇家工艺》
+  type_hint: publication
+  hint_by:
+  - 书名号
+  segments:
+  - c36.s04.p05
+  lines:
+  - 51
+  sample_sentence: 工业艺术研究所最初成立于日本北部城市仙 台市，1930年迁往东京。
+  mentions: 1
+  status: candidate
+  figures: []
+- name: 《社会历史状况下民俗艺术理论的形成》
+  name_en: ''
+  names_in_text:
+  - 《社会历史状况下民俗艺术理论的形成》
+  type_hint: publication
+  hint_by:
+  - 书名号
+  segments:
+  - c36.s16.p05
+  lines:
+  - 565
+  sample_sentence: 研究民间艺术理论的两部代表作是基姆·勃兰特的《美丽王国：帝国主义日本的民俗艺术和民间艺术政策》以及菊池裕子的《日本现代化和民俗艺术理论：文化民族主义及东方主义》
+  mentions: 1
+  status: candidate
+  figures: []
+- name: 《竞争空间文化生活：20世纪20年代的居住环境状况》
+  name_en: ''
+  names_in_text:
+  - 《竞争空间文化生活：20世纪20年代的居住环境状况》
+  type_hint: publication
+  hint_by:
+  - 书名号
+  segments:
+  - c36.s16.p04
+  lines:
+  - 563
+  sample_sentence: 讨论这一话题的书籍包括1853—1964版的伊恩·布鲁马的《日本发明》，里德·达尔蒙的《日本制造》，艾马尔·拉希的《日本现代主义》，杰基·梦希思的《现代男孩，现
+  mentions: 1
+  status: candidate
+  figures: []
+- name: 《米佐》
+  name_en: ''
+  names_in_text:
+  - 《米佐》
+  type_hint: publication
+  hint_by:
+  - 书名号
+  segments:
+  - c36.s04.p16
+  lines:
+  - 73
+  sample_sentence: 欧洲现代设计给予了形而工坊深厚的影响，但并没有明确的证据表明包豪斯对该工作室的具体影响。
+  mentions: 1
+  status: candidate
+  figures: []
+- name: 《绘画、摄影和电影》
+  name_en: ''
+  names_in_text:
+  - 《绘画、摄影和电影》
+  type_hint: publication
+  hint_by:
+  - 书名号
+  segments:
+  - c36.s09.p07
+  lines:
+  - 251
+  sample_sentence: 同时，他也为其他出版商设计书籍。
+  mentions: 1
+  status: candidate
+  figures: []
+- name: 《美丽王国：帝国主义日本的民俗艺术和民间艺术政策》
+  name_en: ''
+  names_in_text:
+  - 《美丽王国：帝国主义日本的民俗艺术和民间艺术政策》
+  type_hint: publication
+  hint_by:
+  - 书名号
+  segments:
+  - c36.s16.p05
+  lines:
+  - 565
+  sample_sentence: 研究民间艺术理论的两部代表作是基姆·勃兰特的《美丽王国：帝国主义日本的民俗艺术和民间艺术政策》以及菊池裕子的《日本现代化和民俗艺术理论：文化民族主义及东方主义》
+  mentions: 1
+  status: candidate
+  figures: []
+- name: 《美化现代都市：森谷信夫的室内设计风格1922—1927》
+  name_en: ''
+  names_in_text:
+  - 《美化现代都市：森谷信夫的室内设计风格1922—1927》
+  type_hint: publication
+  hint_by:
+  - 书名号
+  segments:
+  - c36.s16.p02
+  lines:
+  - 559
+  sample_sentence: 这一时期工业设计研究在佩妮·斯帕克的《现代日本设计》中也有所涉及。
+  mentions: 1
+  status: candidate
+  figures: []
+- name: 《艺术公告86》
+  name_en: ''
+  names_in_text:
+  - 《艺术公告86》
+  type_hint: publication
+  hint_by:
+  - 书名号
+  segments:
+  - c36.s16.p06
+  lines:
+  - 567
+  sample_sentence: 在室内设计方面，理查德·桑顿的《日本室内设计精神》是极其重要的一部参考文献。
+  mentions: 1
+  status: candidate
+  figures: []
+- name: 《花王肥皂和日本商业设计》
+  name_en: ''
+  names_in_text:
+  - 《花王肥皂和日本商业设计》
+  type_hint: publication
+  hint_by:
+  - 书名号
+  segments:
+  - c36.s16.p06
+  lines:
+  - 567
+  sample_sentence: 在室内设计方面，理查德·桑顿的《日本室内设计精神》是极其重要的一部参考文献。
+  mentions: 1
+  status: candidate
+  figures: []
+- name: 《萩原》
+  name_en: ''
+  names_in_text:
+  - 《萩原》
+  type_hint: publication
+  hint_by:
+  - 书名号
+  segments:
+  - c36.s12.p05
+  lines:
+  - 364
+  sample_sentence: 次郎通过字体表达情感。
+  mentions: 1
+  status: candidate
+  figures: []
+- name: 《装饰派艺术》
+  name_en: ''
+  names_in_text:
+  - 《装饰派艺术》
+  type_hint: publication
+  hint_by:
+  - 书名号
+  segments:
+  - c36.s16.p04
+  lines:
+  - 563
+  sample_sentence: 讨论这一话题的书籍包括1853—1964版的伊恩·布鲁马的《日本发明》，里德·达尔蒙的《日本制造》，艾马尔·拉希的《日本现代主义》，杰基·梦希思的《现代男孩，现
+  mentions: 1
+  status: candidate
+  figures: []
+- name: 《装饰艺术风格》
+  name_en: ''
+  names_in_text:
+  - 《装饰艺术风格》
+  type_hint: publication
+  hint_by:
+  - 书名号
+  segments:
+  - c36.s16.p04
+  lines:
+  - 563
+  sample_sentence: 讨论这一话题的书籍包括1853—1964版的伊恩·布鲁马的《日本发明》，里德·达尔蒙的《日本制造》，艾马尔·拉希的《日本现代主义》，杰基·梦希思的《现代男孩，现
+  mentions: 1
+  status: candidate
+  figures: []
+- name: 《西方技术与日本民族》
+  name_en: ''
+  names_in_text:
+  - 《西方技术与日本民族》
+  type_hint: publication
+  hint_by:
+  - 书名号
+  segments:
+  - c36.s16.p03
+  lines:
+  - 561
+  sample_sentence: 与少量的日本工业设计参考材料相比，讲述 日本工业化进程的文献数量要多得多。
+  mentions: 1
+  status: candidate
+  figures: []
+- name: 《论理性主义和民族生活方式》
+  name_en: ''
+  names_in_text:
+  - 《论理性主义和民族生活方式》
+  type_hint: publication
+  hint_by:
+  - 书名号
+  segments:
+  - c36.s16.p01
+  lines:
+  - 557
+  sample_sentence: 对1900年至1939年期间日本历史做了最好的概括的作品便是彼得杜思的《剑桥日本史》，以及《20世纪第6卷》，而这一时代备受关注的作品其实是路易斯·阳的《日本帝
+  mentions: 1
+  status: candidate
+  figures: []
+- name: 《论装饰风格艺术》
+  name_en: ''
+  names_in_text:
+  - 《论装饰风格艺术》
+  type_hint: publication
+  hint_by:
+  - 书名号
+  segments:
+  - c36.s16.p04
+  lines:
+  - 563
+  sample_sentence: 讨论这一话题的书籍包括1853—1964版的伊恩·布鲁马的《日本发明》，里德·达尔蒙的《日本制造》，艾马尔·拉希的《日本现代主义》，杰基·梦希思的《现代男孩，现
+  mentions: 1
+  status: candidate
+  figures: []
+- name: 《设计领域》
+  name_en: ''
+  names_in_text:
+  - 《设计领域》
+  type_hint: publication
+  hint_by:
+  - 书名号
+  segments:
+  - c36.s16.p01
+  lines:
+  - 557
+  sample_sentence: 对1900年至1939年期间日本历史做了最好的概括的作品便是彼得杜思的《剑桥日本史》，以及《20世纪第6卷》，而这一时代备受关注的作品其实是路易斯·阳的《日本帝
+  mentions: 1
+  status: candidate
+  figures: []
+- name: 《贵妇画像》
+  name_en: ''
+  names_in_text:
+  - 《贵妇画像》
+  type_hint: publication
+  hint_by:
+  - 书名号
+  segments:
+  - c36.s10.p02
+  lines:
+  - 257
+  sample_sentence: 东京三越百货商场是利用美人画海报宣传和服的领军者。
+  mentions: 1
+  status: candidate
+  figures: []
+- name: 《资生堂月刊》
+  name_en: ''
+  names_in_text:
+  - 《资生堂月刊》
+  type_hint: publication
+  hint_by:
+  - 书名号
+  segments:
+  - c36.s11.p09
+  lines:
+  - 310
+  sample_sentence: 在这些众多制造商中，著名的化妆品制造商资生堂充分利用现代化设计和来源于法国时尚广告和插画的艺术广告宣传产品。
+  mentions: 1
+  status: candidate
+  figures: []
+- name: 《资生堂美术》
+  name_en: ''
+  names_in_text:
+  - 《资生堂美术》
+  type_hint: publication
+  hint_by:
+  - 书名号
+  segments:
+  - c36.s11.p09
+  lines:
+  - 310
+  sample_sentence: 在这些众多制造商中，著名的化妆品制造商资生堂充分利用现代化设计和来源于法国时尚广告和插画的艺术广告宣传产品。
+  mentions: 1
+  status: candidate
+  figures: []
+- name: 《金星》
+  name_en: ''
+  names_in_text:
+  - 《金星》
+  type_hint: publication
+  hint_by:
+  - 书名号
+  segments:
+  - c36.s14.p43
+  lines:
+  - 547
+  sample_sentence: 1910年韩国合并之后，《韩国日报》是少数存活下来的报刊之一。
+  mentions: 1
+  status: candidate
+  figures: []
+- name: 《铁路国有法案》
+  name_en: ''
+  names_in_text:
+  - 《铁路国有法案》
+  type_hint: publication
+  hint_by:
+  - 书名号
+  segments:
+  - c36.s07.p09
+  lines:
+  - 156
+  sample_sentence: 和造船业一样，日本的铁路建设也由国家垄断。
+  mentions: 1
+  status: candidate
+  figures: []
+- name: 《附录：年代学，19世纪60年代至20世纪30年代的日本印刷、出版和印刷品》
+  name_en: ''
+  names_in_text:
+  - 《附录：年代学，19世纪60年代至20世纪30年代的日本印刷、出版和印刷品》
+  type_hint: publication
+  hint_by:
+  - 书名号
+  segments:
+  - c36.s16.p06
+  lines:
+  - 567
+  sample_sentence: 在室内设计方面，理查德·桑顿的《日本室内设计精神》是极其重要的一部参考文献。
+  mentions: 1
+  status: candidate
+  figures: []
+- name: 《面对现代：日本陶艺的复兴》
+  name_en: ''
+  names_in_text:
+  - 《面对现代：日本陶艺的复兴》
+  type_hint: publication
+  hint_by:
+  - 书名号
+  segments:
+  - c36.s16.p04
+  lines:
+  - 563
+  sample_sentence: 讨论这一话题的书籍包括1853—1964版的伊恩·布鲁马的《日本发明》，里德·达尔蒙的《日本制造》，艾马尔·拉希的《日本现代主义》，杰基·梦希思的《现代男孩，现
+  mentions: 1
+  status: candidate
+  figures: []
+- name: 《韩国新历史》
+  name_en: ''
+  names_in_text:
+  - 《韩国新历史》
+  type_hint: publication
+  hint_by:
+  - 书名号
+  segments:
+  - c36.s16.p07
+  lines:
+  - 569
+  sample_sentence: 在受日本殖民统治的中国台湾以及韩国境内，以西方语言形式呈现的设计，生产以及出版物文献很少。
+  mentions: 1
+  status: candidate
+  figures: []
+- name: 《飞行官能》
+  name_en: ''
+  names_in_text:
+  - 《飞行官能》
+  type_hint: publication
+  hint_by:
+  - 书名号
+  segments:
+  - c36.s09.p07
+  lines:
+  - 251
+  sample_sentence: 同时，他也为其他出版商设计书籍。
+  mentions: 1
+  status: candidate
+  figures: []
+- name: 《马关条约》
+  name_en: ''
+  names_in_text:
+  - 《马关条约》
+  type_hint: publication
+  hint_by:
+  - 书名号
+  segments:
+  - c36.s14.p01
+  lines:
+  - 443
+  sample_sentence: 1869年合并北海道及10年后合并琉球群岛，日本开始创建海外王国基地，此时的基地成长比较温和，在面积上没有触犯任何欧洲国家的权利。
+  mentions: 1
+  status: candidate
+  figures: []
+- name: 《马沃1》
+  name_en: ''
+  names_in_text:
+  - 《马沃1》
+  type_hint: work
+  hint_by:
+  - 图版图36.09
+  segments: []
+  lines:
+  - 360
+  sample_sentence: 《马沃1》，封面，1924年。
+  mentions: 1
+  status: candidate
+  figures:
+  - 图36.09
+- name: 《高丽新闻》
+  name_en: ''
+  names_in_text:
+  - 《高丽新闻》
+  type_hint: publication
+  hint_by:
+  - 书名号
+  segments:
+  - c36.s14.p39
+  lines:
+  - 539
+  sample_sentence: 时韩国境内如报纸、杂志及书本等各类出版物都没有使用纯韩语字符。
+  mentions: 1
+  status: candidate
+  figures: []
+- name: 《高丽日报》
+  name_en: ''
+  names_in_text:
+  - 《高丽日报》
+  type_hint: publication
+  hint_by:
+  - 书名号
+  segments:
+  - c36.s14.p43
+  lines:
+  - 547
+  sample_sentence: 1910年韩国合并之后，《韩国日报》是少数存活下来的报刊之一。
+  mentions: 1
+  status: candidate
+  figures: []
+- name: 《高山建筑》
+  name_en: ''
+  names_in_text:
+  - 《高山建筑》
+  type_hint: publication
+  hint_by:
+  - 书名号
+  segments:
+  - c36.s04.p08
+  lines:
+  - 57
+  sample_sentence: 1933年，工业艺术研究所聘请闻名遐迩的德国建筑师布鲁诺·陶特担任了数月的设计顾问。
+  mentions: 1
+  status: candidate
+  figures: []
+- name: 《高贵品质》
+  name_en: ''
+  names_in_text:
+  - 《高贵品质》
+  type_hint: publication
+  hint_by:
+  - 书名号
+  segments:
+  - c36.s11.p10
+  lines:
+  - 319
+  sample_sentence: 福原信三首次聘用的设计师是艺术家矢部季（Yabe Sue，生卒不详），他于1917年加入资生堂公司直到1925年离职。
+  mentions: 1
+  status: candidate
+  figures: []
+- name: 《黄孩子》
+  name_en: ''
+  names_in_text:
+  - 《黄孩子》
+  type_hint: publication
+  hint_by:
+  - 书名号
+  segments:
+  - c36.s08.p03
+  lines:
+  - 200
+  sample_sentence: 《东京小精灵》由北泽乐天（1876—1955）创作。
+  mentions: 1
+  status: candidate
+  figures: []
+- name: 一名自行车技术
+  name_en: ''
+  names_in_text:
+  - 一名自行车技术
+  type_hint: procedure
+  hint_by:
+  - 词尾「技术」
+  segments:
+  - c36.s07.p13
+  lines:
+  - 164
+  sample_sentence: 1901 年，美国机车公司在东京开设销售展览室，从而汽车才首次进入日本的视野。
+  mentions: 1
+  status: candidate
+  figures: []
+- name: 一套完善体系
+  name_en: ''
+  names_in_text:
+  - 一套完善体系
+  type_hint: term
+  hint_by:
+  - 词尾「体系」
+  segments:
+  - c36.s07.p16
+  lines:
+  - 170
+  sample_sentence: 20世纪20年代期间，日本汽车制造商遭遇艰难时期。
+  mentions: 1
+  status: candidate
+  figures: []
+- name: 一时代
+  name_en: ''
+  names_in_text:
+  - 一时代
+  type_hint: term
+  hint_by:
+  - 词尾「时代」
+  segments:
+  - c36.s16.p01
+  lines:
+  - 557
+  sample_sentence: 对1900年至1939年期间日本历史做了最好的概括的作品便是彼得杜思的《剑桥日本史》，以及《20世纪第6卷》，而这一时代备受关注的作品其实是路易斯·阳的《日本帝
+  mentions: 1
+  status: candidate
+  figures: []
+- name: 一时期工业
+  name_en: ''
+  names_in_text:
+  - 一时期工业
+  type_hint: procedure
+  hint_by:
+  - 词尾「工业」
+  segments:
+  - c36.s16.p02
+  lines:
+  - 559
+  sample_sentence: 这一时期工业设计研究在佩妮·斯帕克的《现代日本设计》中也有所涉及。
+  mentions: 1
+  status: candidate
+  figures: []
+- name: 七人帮
+  name_en: ''
+  names_in_text:
+  - 七人帮
+  type_hint: term
+  hint_by:
+  - 引号内术语
+  segments:
+  - c36.s11.p03
+  lines:
+  - 298
+  sample_sentence: 1926年，杉浦成立了设计师协会并命名为“七人帮”。
+  mentions: 1
+  status: candidate
+  figures: []
+- name: 三卡
+  name_en: Sanka
+  names_in_text:
+  - 三卡
+  - Sanka
+  type_hint: term
+  hint_by:
+  - 中文名+括号英文名
+  segments:
+  - c36.s12.p07
+  lines:
+  - 368
+  sample_sentence: 马沃的海报、前卫艺术展的广告和戏剧表演 海报使用了复杂的字体作品，和抽象元素一样复杂。
+  mentions: 1
+  status: candidate
+  figures: []
+- name: 三大书写体系
+  name_en: ''
+  names_in_text:
+  - 三大书写体系
+  type_hint: term
+  hint_by:
+  - 词尾「体系」
+  segments:
+  - c36.s08.p05
+  lines:
+  - 204
+  sample_sentence: 在字体设计方面，日本也颇有建树并运用了三大日本书写体系——日本汉字、平假名和片假名（见第5章）。
+  mentions: 1
+  status: candidate
+  figures: []
+- name: 三大日本书写体系
+  name_en: ''
+  names_in_text:
+  - 三大日本书写体系
+  type_hint: term
+  hint_by:
+  - 词尾「体系」
+  segments:
+  - c36.s08.p05
+  lines:
+  - 204
+  sample_sentence: 在字体设计方面，日本也颇有建树并运用了三大日本书写体系——日本汉字、平假名和片假名（见第5章）。
+  mentions: 1
+  status: candidate
+  figures: []
+- name: 上海地区
+  name_en: ''
+  names_in_text:
+  - 上海地区
+  type_hint: place
+  hint_by:
+  - 地名后缀「地区」
+  segments:
+  - c36.s13.p17
+  lines:
+  - 435
+  sample_sentence: 1934年，当杂志《日本》第一次进入人们的视野，日本已经占领了中国东北，并建立了满洲国傀儡政权。
+  mentions: 1
+  status: candidate
+  figures: []
+- name: 世纪江户时代
+  name_en: ''
+  names_in_text:
+  - 世纪江户时代
+  type_hint: term
+  hint_by:
+  - 词尾「时代」
+  segments:
+  - c36.s10.p01
+  lines:
+  - 255
+  sample_sentence: Bijin-ga 意为 “美人”，本义为描述 18 世纪江户时代的木版画中的妓女形象。
+  mentions: 1
+  status: candidate
+  figures: []
+- name: 东亚文化
+  name_en: ''
+  names_in_text:
+  - 东亚文化
+  type_hint: procedure
+  hint_by:
+  - 词尾「文化」
+  segments:
+  - c36.s16.p06
+  lines:
+  - 567
+  sample_sentence: 在室内设计方面，理查德·桑顿的《日本室内设计精神》是极其重要的一部参考文献。
+  mentions: 1
+  status: candidate
+  figures: []
+- name: 东京美术学校
+  name_en: Bijutsu Gakko
+  names_in_text:
+  - 东京美术学校
+  - Bijutsu Gakko
+  type_hint: person
+  hint_by:
+  - 中文名+括号英文名
+  segments:
+  - c36.s03.p03
+  lines:
+  - 35
+  sample_sentence: 1925年艺术博览会上的日本馆展馆设计处处诠释着巴黎新现代风格的设计。
+  mentions: 1
+  status: candidate
+  figures: []
+- name: 东京艺术学校毕业生河野贵
+  name_en: Kono Takashi
+  names_in_text:
+  - 东京艺术学校毕业生河野贵
+  - Kono Takashi
+  type_hint: person
+  hint_by:
+  - 中文名+括号英文名+生卒年1906—1999
+  segments:
+  - c36.s11.p16
+  lines:
+  - 338
+  sample_sentence: 1929年，松竹株式会社聘用东京艺术学校毕业生河野贵至（Kono Takashi, 1906—1999）担任创意部部长，包括设计戏剧集、舞蹈表演、电影和广告创造
+  mentions: 1
+  status: candidate
+  figures: []
+- name: 东方主义精神
+  name_en: ''
+  names_in_text:
+  - 东方主义精神
+  type_hint: term
+  hint_by:
+  - 引号内术语
+  segments:
+  - c36.s06.p05
+  lines:
+  - 132
+  sample_sentence: 博览会结束时，柳宗悦发布了一篇文章，表明对批量生产桌子、椅子和其他西式家具的支持。
+  mentions: 1
+  status: candidate
+  figures: []
+- name: 中国东北地区
+  name_en: ''
+  names_in_text:
+  - 中国东北地区
+  type_hint: place
+  hint_by:
+  - 地名后缀「地区」
+  segments:
+  - c36.s14.p02
+  lines:
+  - 445
+  sample_sentence: 1904年到1905年日俄战争后，俄国战败，日本强行夺取了对中国东北地区的掌控权。
+  mentions: 1
+  status: candidate
+  figures: []
+- name: 中国台湾地区
+  name_en: ''
+  names_in_text:
+  - 中国台湾地区
+  type_hint: place
+  hint_by:
+  - 地名后缀「地区」
+  segments:
+  - c36.s14.p26
+  lines:
+  - 506
+  sample_sentence: 展会的举行促进了一大批平面设计作品，包括海报、街标以及其他宣传作品的涌现。
+  mentions: 1
+  status: candidate
+  figures: []
+- name: 中小型工业
+  name_en: ''
+  names_in_text:
+  - 中小型工业
+  type_hint: procedure
+  hint_by:
+  - 词尾「工业」
+  segments:
+  - c36.s07.p01
+  lines:
+  - 140
+  sample_sentence: 如果说日本的中小型工业发展进程比西方批量生产的现代技术发展缓慢，那么在明治时代晚期，钢铁化工生产等重工业大企业则迅速地吸收西方技术，到20世纪初期已大大地减少了
+  mentions: 1
+  status: candidate
+  figures: []
+- name: 中就包括中岛
+  name_en: ''
+  names_in_text:
+  - 中就包括中岛
+  type_hint: place
+  hint_by:
+  - 地名后缀「岛」
+  segments:
+  - c36.s07.p24
+  lines:
+  - 186
+  sample_sentence: 另一类就是雄心勃勃的航空工程师创立的公司或是从事其他领域的公司。
+  mentions: 1
+  status: candidate
+  figures: []
+- name: 中心地区
+  name_en: ''
+  names_in_text:
+  - 中心地区
+  type_hint: place
+  hint_by:
+  - 地名后缀「地区」
+  segments:
+  - c36.s04.p05
+  lines:
+  - 51
+  sample_sentence: 工业艺术研究所最初成立于日本北部城市仙 台市，1930年迁往东京。
+  mentions: 1
+  status: candidate
+  figures: []
+- name: 中日本工业
+  name_en: ''
+  names_in_text:
+  - 中日本工业
+  type_hint: procedure
+  hint_by:
+  - 词尾「工业」
+  segments:
+  - c36.s13.p16
+  lines:
+  - 433
+  sample_sentence: 虽然承接了许多的广告项目，但是工作室把 其重点放在了宣传类期刊杂志的出版上。
+  mentions: 1
+  status: candidate
+  figures: []
+- name: 丰口克平
+  name_en: Katsuhei
+  names_in_text:
+  - 丰口克平
+  - Katsuhei
+  type_hint: person
+  hint_by:
+  - 中文名+括号英文名+生卒年1905—1991
+  segments:
+  - c36.s04.p06
+  lines:
+  - 53
+  sample_sentence: 相比于工业艺术研究所的地理位置，它的设计师则主要来源于东京学校，大部分就读于东京高等艺术与技术大学。
+  mentions: 1
+  status: candidate
+  figures: []
+- name: 丰田章一郎
+  name_en: Kiichiro Toyada
+  names_in_text:
+  - 丰田章一郎
+  - Kiichiro Toyada
+  type_hint: person
+  hint_by:
+  - 中文名+括号英文名
+  segments:
+  - c36.s07.p19
+  lines:
+  - 176
+  sample_sentence: 在丰田喜一郎（1894—1952）的努力下，丰田公司孕育而生。
+  mentions: 1
+  status: candidate
+  figures: []
+- name: 丰田自动纺织企业
+  name_en: ''
+  names_in_text:
+  - 丰田自动纺织企业
+  type_hint: term
+  hint_by:
+  - 引号内术语
+  segments:
+  - c36.s07.p19
+  lines:
+  - 176
+  sample_sentence: 在丰田喜一郎（1894—1952）的努力下，丰田公司孕育而生。
+  mentions: 1
+  status: candidate
+  figures: []
+- name: 丸善雄松堂株式会社
+  name_en: ''
+  names_in_text:
+  - 丸善雄松堂株式会社
+  type_hint: term
+  hint_by:
+  - 引号内术语
+  segments:
+  - c36.s12.p08
+  lines:
+  - 370
+  sample_sentence: 除了为他们自己和前卫组织工作外，马沃的成员还是商业艺术家。
+  mentions: 1
+  status: candidate
+  figures: []
+- name: 之父恩地孝四郎
+  name_en: Onchi Koshiro
+  names_in_text:
+  - 之父恩地孝四郎
+  - Onchi Koshiro
+  type_hint: person
+  hint_by:
+  - 中文名+括号英文名+生卒年1891—1955
+  segments:
+  - c36.s09.p05
+  lines:
+  - 247
+  sample_sentence: '日本有一位设计师寻求将日本书籍中的文本与图片融合起来，他便是日本现代印刷运动的汉加佐助（Sosaku Hanga）之父恩地孝四郎（Onchi Koshiro, '
+  mentions: 1
+  status: candidate
+  figures: []
+- name: 乌托邦
+  name_en: ''
+  names_in_text:
+  - 乌托邦
+  type_hint: place
+  hint_by:
+  - 地名后缀「邦」
+  segments:
+  - c36.s06.p02
+  lines:
+  - 126
+  sample_sentence: 民间艺术在日本现代化的进程中扮演着一个特殊的角色。
+  mentions: 1
+  status: candidate
+  figures: []
+- name: 乔丹·桑迪
+  name_en: Jordan Sand
+  names_in_text:
+  - 乔丹·桑迪
+  - Jordan Sand
+  type_hint: person
+  hint_by:
+  - 中文名+括号英文名
+  segments:
+  - c36.s05.p03
+  lines:
+  - 98
+  sample_sentence: 根据乔丹·桑迪（Jordan Sand）的提议，
+  mentions: 1
+  status: candidate
+  figures: []
+- name: 也想加快台湾工业
+  name_en: ''
+  names_in_text:
+  - 也想加快台湾工业
+  type_hint: procedure
+  hint_by:
+  - 词尾「工业」
+  segments:
+  - c36.s14.p23
+  lines:
+  - 500
+  sample_sentence: 为了提高台湾制品的质量，当时的统治当局组织了许多工业设计展览会。
+  mentions: 1
+  status: candidate
+  figures: []
+- name: 二十一条
+  name_en: ''
+  names_in_text:
+  - 二十一条
+  type_hint: term
+  hint_by:
+  - 引号内术语
+  segments:
+  - c36.s01.p05
+  lines:
+  - 15
+  sample_sentence: 1915年，日本对中国提出了“二十一条”，迫使中国承认日本在中国特定区域的特殊权利。
+  mentions: 1
+  status: candidate
+  figures: []
+- name: 二次世界大战时期
+  name_en: ''
+  names_in_text:
+  - 二次世界大战时期
+  type_hint: term
+  hint_by:
+  - 词尾「时期」
+  segments:
+  - c36.s16.p01
+  lines:
+  - 557
+  sample_sentence: 对1900年至1939年期间日本历史做了最好的概括的作品便是彼得杜思的《剑桥日本史》，以及《20世纪第6卷》，而这一时代备受关注的作品其实是路易斯·阳的《日本帝
+  mentions: 1
+  status: candidate
+  figures: []
+- name: 井上福一郎
+  name_en: Inoue Fusaichiro
+  names_in_text:
+  - 井上福一郎
+  - Inoue Fusaichiro
+  type_hint: person
+  hint_by:
+  - 中文名+括号英文名+生卒年1898—1993
+  segments:
+  - c36.s04.p09
+  lines:
+  - 59
+  sample_sentence: 在东京三越百货展览时，陶特公开对研究所的设计发表了批评，由此引起了工业艺术研究所部长国井喜太郎的关注。
+  mentions: 1
+  status: candidate
+  figures: []
+- name: 仁慈
+  name_en: ''
+  names_in_text:
+  - 仁慈
+  type_hint: term
+  hint_by:
+  - 引号内术语
+  segments:
+  - c36.s14.p34
+  lines:
+  - 529
+  sample_sentence: 物的涌入。
+  mentions: 1
+  status: candidate
+  figures: []
+- name: 伊娃
+  name_en: Eva
+  names_in_text:
+  - 伊娃
+  - Eva
+  type_hint: term
+  hint_by:
+  - 中文名+括号英文名
+  segments:
+  - c36.s04.p15
+  lines:
+  - 71
+  sample_sentence: 通过在《主妇手册》等畅销女性杂志上推广邮购标准化家具，他们希望扩大业内行家以外的受众群。
+  mentions: 1
+  status: candidate
+  figures: []
+- name: 优越技术
+  name_en: ''
+  names_in_text:
+  - 优越技术
+  type_hint: procedure
+  hint_by:
+  - 词尾「技术」
+  segments:
+  - c36.s08.p02
+  lines:
+  - 198
+  sample_sentence: 1905年，插画幽默杂志《东京小精灵》开始发行。
+  mentions: 1
+  status: candidate
+  figures: []
+- name: 传统台湾民俗文化
+  name_en: ''
+  names_in_text:
+  - 传统台湾民俗文化
+  type_hint: procedure
+  hint_by:
+  - 词尾「文化」
+  segments:
+  - c36.s14.p16
+  lines:
+  - 477
+  sample_sentence: 铁臣是一名多产的插画家，是传统台湾民俗文化的忠实爱好者，他将台湾的民俗风情和文化内涵记录于木版画之中。
+  mentions: 1
+  status: candidate
+  figures: []
+- name: 传统工艺技术
+  name_en: ''
+  names_in_text:
+  - 传统工艺技术
+  type_hint: procedure
+  hint_by:
+  - 词尾「技术」
+  segments:
+  - c36.s03.p04
+  lines:
+  - 37
+  sample_sentence: 但松田冈依旧从属于无相团体，并成为并木（Namiki）制造公司的艺术总监，他开发了一系列漆艺钢笔，并在全世界范围内推出。
+  mentions: 1
+  status: candidate
+  figures: []
+- name: 体现设计师梶田惠
+  name_en: Kajita Megumi
+  names_in_text:
+  - 体现设计师梶田惠
+  - Kajita Megumi
+  type_hint: person
+  hint_by:
+  - 中文名+括号英文名+生卒年1890—1948
+  segments:
+  - c36.s03.p05
+  lines:
+  - 39
+  sample_sentence: 在日本，艺术装饰风格，又被称为法国现代风格，由百货公司引入，以三越百货公司为例，1928年在那里举办了法国艺术展（Furansu Bijutsu Tenrank
+  mentions: 1
+  status: candidate
+  figures: []
+- name: 促进生活方式展
+  name_en: Seikatsu Kaizen-ten
+  names_in_text:
+  - 促进生活方式展
+  - Seikatsu Kaizen-ten
+  type_hint: person
+  hint_by:
+  - 中文名+括号英文名
+  segments:
+  - c36.s05.p14
+  lines:
+  - 120
+  sample_sentence: 历史学家藤原浩（Kashiwagi Hiroshi）指出，私人企业和政府同样都是改革运动的倡导者。
+  mentions: 1
+  status: candidate
+  figures: []
+- name: 保存当地文化
+  name_en: ''
+  names_in_text:
+  - 保存当地文化
+  type_hint: procedure
+  hint_by:
+  - 词尾「文化」
+  segments:
+  - c36.s14.p17
+  lines:
+  - 479
+  sample_sentence: 山本鼎（1882—1946），是日本著名的画家和木刻版画艺术家。
+  mentions: 1
+  status: candidate
+  figures: []
+- name: 克里斯丁·弗雷德里克
+  name_en: Christine Frederick
+  names_in_text:
+  - 克里斯丁·弗雷德里克
+  - Christine Frederick
+  type_hint: person
+  hint_by:
+  - 中文名+括号英文名
+  segments:
+  - c36.s05.p10
+  lines:
+  - 112
+  sample_sentence: 1915年左右，克里斯丁·弗雷德里克（Christine Frederick）在美国掀起了一场家庭效率的改革之风。
+  mentions: 1
+  status: candidate
+  figures: []
+- name: 克里斯多佛·德雷瑟
+  name_en: Christopher Dresser
+  names_in_text:
+  - 克里斯多佛·德雷瑟
+  - Christopher Dresser
+  type_hint: person
+  hint_by:
+  - 中文名+括号英文名
+  segments:
+  - c36.s02.p01
+  lines:
+  - 21
+  sample_sentence: 明治时期，日本考虑以提高出口产品的质量来作为向工业化国家转变的战略。
+  mentions: 1
+  status: candidate
+  figures: []
+- name: 入亚洲工业欠发达地区
+  name_en: ''
+  names_in_text:
+  - 入亚洲工业欠发达地区
+  type_hint: place
+  hint_by:
+  - 地名后缀「地区」
+  segments:
+  - c36.s04.p04
+  lines:
+  - 49
+  sample_sentence: 1928年3月，在吉野信次的大力支持下，商工部成立了工业艺术研究所（IARI），以提高出口产品质量，调整日本收支平衡。
+  mentions: 1
+  status: candidate
+  figures: []
+- name: 冈山
+  name_en: ''
+  names_in_text:
+  - 冈山
+  type_hint: work
+  hint_by:
+  - 图版图36.08
+  segments: []
+  lines:
+  - 331
+  sample_sentence: 冈山，日经（Nikke）羊毛产品，海报，1937年。版权信息：CPA Media Co. Ltd./Pictures From History。
+  mentions: 1
+  status: candidate
+  figures:
+  - 图36.08
+- name: 冈田达夫
+  name_en: Okada Tatsuo
+  names_in_text:
+  - 冈田达夫
+  - Okada Tatsuo
+  type_hint: person
+  hint_by:
+  - 中文名+括号英文名+生卒年1900—1937
+  segments:
+  - c36.s12.p01
+  lines:
+  - 348
+  sample_sentence: 20世纪20年代和30年代期间，从法国的立体主义和未来主义到德国的表达主义、达达主义和苏维埃的结构主义，日本艺术家积极地参与到欧洲前卫运动中。
+  mentions: 1
+  status: candidate
+  figures: []
+- name: 军事技术
+  name_en: ''
+  names_in_text:
+  - 军事技术
+  type_hint: procedure
+  hint_by:
+  - 词尾「技术」
+  segments:
+  - c36.s01.p04
+  lines:
+  - 13
+  sample_sentence: 日本财阀的控制领域主要集中于重工业和军事技术，而维持国内日常生活的消费品大多都由小公司生产，这一点非常不同于美国和欧洲。
+  mentions: 1
+  status: candidate
+  figures: []
+- name: 农商部工业
+  name_en: ''
+  names_in_text:
+  - 农商部工业
+  type_hint: procedure
+  hint_by:
+  - 词尾「工业」
+  segments:
+  - c36.s04.p02
+  lines:
+  - 45
+  sample_sentence: 786 交给了商工部（MCI）。
+  mentions: 1
+  status: candidate
+  figures: []
+- name: 凹版印刷技术
+  name_en: ''
+  names_in_text:
+  - 凹版印刷技术
+  type_hint: procedure
+  hint_by:
+  - 词尾「技术」
+  segments:
+  - c36.s10.p09
+  lines:
+  - 286
+  sample_sentence: 身体的海报，但自从日本艺术家在19世纪学习了西方艺术后，他们便开始绘画女性裸体。
+  mentions: 1
+  status: candidate
+  figures: []
+- name: 创新技术
+  name_en: ''
+  names_in_text:
+  - 创新技术
+  type_hint: procedure
+  hint_by:
+  - 词尾「技术」
+  segments:
+  - c36.s07.p09
+  lines:
+  - 156
+  sample_sentence: 和造船业一样，日本的铁路建设也由国家垄断。
+  mentions: 1
+  status: candidate
+  figures: []
+- name: 创造日本本土文化
+  name_en: ''
+  names_in_text:
+  - 创造日本本土文化
+  type_hint: procedure
+  hint_by:
+  - 词尾「文化」
+  segments:
+  - c36.s11.p06
+  lines:
+  - 304
+  sample_sentence: 滨田的设计范本摘要主要有以下几个用途。
+  mentions: 1
+  status: candidate
+  figures: []
+- name: 刺激重工业
+  name_en: ''
+  names_in_text:
+  - 刺激重工业
+  type_hint: procedure
+  hint_by:
+  - 词尾「工业」
+  segments:
+  - c36.s01.p01
+  lines:
+  - 7
+  sample_sentence: 日本在从1868年到1912年明治天皇逝世的明治时代（The Meiji era）开始崛起成为亚洲主要的经济军事力量强国。
+  mentions: 1
+  status: candidate
+  figures: []
+- name: 加快日本工业
+  name_en: ''
+  names_in_text:
+  - 加快日本工业
+  type_hint: procedure
+  hint_by:
+  - 词尾「工业」
+  segments:
+  - c36.s02.p02
+  lines:
+  - 23
+  sample_sentence: 1911年，农业部和商业部部长Makino Nobuaki（1861—1949）提出了一项加快日本工业品市场化的提案，以促进日本对外出口。
+  mentions: 1
+  status: candidate
+  figures: []
+- name: 加高效技术
+  name_en: ''
+  names_in_text:
+  - 加高效技术
+  type_hint: procedure
+  hint_by:
+  - 词尾「技术」
+  segments:
+  - c36.s05.p08
+  lines:
+  - 108
+  sample_sentence: 随着文化改革的进展，西式家具逐渐取代日本的传统习惯，如吃睡坐于地板上。
+  mentions: 1
+  status: candidate
+  figures: []
+- name: 化工生产等重工业
+  name_en: ''
+  names_in_text:
+  - 化工生产等重工业
+  type_hint: procedure
+  hint_by:
+  - 词尾「工业」
+  segments:
+  - c36.s07.p01
+  lines:
+  - 140
+  sample_sentence: 如果说日本的中小型工业发展进程比西方批量生产的现代技术发展缓慢，那么在明治时代晚期，钢铁化工生产等重工业大企业则迅速地吸收西方技术，到20世纪初期已大大地减少了
+  mentions: 1
+  status: candidate
+  figures: []
+- name: 北野
+  name_en: Tsunetomi Kitano
+  names_in_text:
+  - 北野
+  - Tsunetomi Kitano
+  type_hint: person
+  hint_by:
+  - 中文名+括号英文名+生卒年1880—1947
+  segments:
+  - c36.s09.p01
+  lines:
+  - 214
+  sample_sentence: 20世纪初，新的平面设计风格的主要模范为《晨星》和《白桦》等小杂志。
+  mentions: 1
+  status: candidate
+  figures: []
+- name: 历史学家藤原浩
+  name_en: Kashiwagi Hiroshi
+  names_in_text:
+  - 历史学家藤原浩
+  - Kashiwagi Hiroshi
+  type_hint: person
+  hint_by:
+  - 中文名+括号英文名
+  segments:
+  - c36.s05.p14
+  lines:
+  - 120
+  sample_sentence: 历史学家藤原浩（Kashiwagi Hiroshi）指出，私人企业和政府同样都是改革运动的倡导者。
+  mentions: 1
+  status: candidate
+  figures: []
+- name: 原创日本视觉文化
+  name_en: ''
+  names_in_text:
+  - 原创日本视觉文化
+  type_hint: procedure
+  hint_by:
+  - 词尾「文化」
+  segments:
+  - c36.s12.p07
+  lines:
+  - 368
+  sample_sentence: 马沃的海报、前卫艺术展的广告和戏剧表演 海报使用了复杂的字体作品，和抽象元素一样复杂。
+  mentions: 1
+  status: candidate
+  figures: []
+- name: 原村弘（Hara Hiromu）
+  name_en: ''
+  names_in_text:
+  - 原村弘（Hara Hiromu）
+  type_hint: work
+  hint_by:
+  - 图版图36.11
+  segments: []
+  lines:
+  - 425
+  sample_sentence: 原村弘（Hara Hiromu），人体模特展海报，1935 年。
+  mentions: 1
+  status: candidate
+  figures:
+  - 图36.11
+- name: 发展切合日本文化
+  name_en: ''
+  names_in_text:
+  - 发展切合日本文化
+  type_hint: procedure
+  hint_by:
+  - 词尾「文化」
+  segments:
+  - c36.s13.p12
+  lines:
+  - 417
+  sample_sentence: 纳之、赫伯特·拜耶、扬·奇肖尔德以及埃尔·利希斯基的忠实粉丝。
+  mentions: 1
+  status: candidate
+  figures: []
+- name: 发展重工业
+  name_en: ''
+  names_in_text:
+  - 发展重工业
+  type_hint: procedure
+  hint_by:
+  - 词尾「工业」
+  segments:
+  - c36.s02.p01
+  lines:
+  - 21
+  sample_sentence: 明治时期，日本考虑以提高出口产品的质量来作为向工业化国家转变的战略。
+  mentions: 1
+  status: candidate
+  figures: []
+- name: 台湾地区
+  name_en: ''
+  names_in_text:
+  - 台湾地区
+  type_hint: place
+  hint_by:
+  - 地名后缀「地区」
+  segments:
+  - c36.s14.p19
+  lines:
+  - 492
+  sample_sentence: 第二次世界大战期间，日本政府对国家防御中起重要作用的金属制品替代品产生了浓烈的兴趣。
+  mentions: 1
+  status: candidate
+  figures: []
+- name: 台湾岛
+  name_en: ''
+  names_in_text:
+  - 台湾岛
+  type_hint: place
+  hint_by:
+  - 地名后缀「岛」
+  segments:
+  - c36.s14.p22
+  lines:
+  - 498
+  sample_sentence: 台北作为台湾的中心城市，同时也是台湾岛的商业中心。
+  mentions: 1
+  status: candidate
+  figures: []
+- name: 台湾推车
+  name_en: ''
+  names_in_text:
+  - 台湾推车
+  type_hint: work
+  hint_by:
+  - 图版图36.13
+  segments: []
+  lines:
+  - 485
+  sample_sentence: 台湾推车，20 世纪 20 年代。
+  mentions: 1
+  status: candidate
+  figures:
+  - 图36.13
+- name: 同化政策
+  name_en: ''
+  names_in_text:
+  - 同化政策
+  type_hint: term
+  hint_by:
+  - 引号内术语
+  segments:
+  - c36.s14.p09
+  lines:
+  - 463
+  sample_sentence: 而第二个阶段在西莱庵事件及卢沟桥事件发生之间。
+  mentions: 1
+  status: candidate
+  figures: []
+- name: 同年瑞典设计师布鲁诺·马特森
+  name_en: Bruno Matthson
+  names_in_text:
+  - 同年瑞典设计师布鲁诺·马特森
+  - Bruno Matthson
+  type_hint: person
+  hint_by:
+  - 中文名+括号英文名
+  segments:
+  - c36.s04.p15
+  lines:
+  - 71
+  sample_sentence: 通过在《主妇手册》等畅销女性杂志上推广邮购标准化家具，他们希望扩大业内行家以外的受众群。
+  mentions: 1
+  status: candidate
+  figures: []
+- name: 哥特式
+  name_en: ''
+  names_in_text:
+  - 哥特式
+  type_hint: term
+  hint_by:
+  - 引号内术语
+  segments:
+  - c36.s08.p05
+  lines:
+  - 204
+  sample_sentence: 在字体设计方面，日本也颇有建树并运用了三大日本书写体系——日本汉字、平假名和片假名（见第5章）。
+  mentions: 1
+  status: candidate
+  figures: []
+- name: 商工部
+  name_en: MCI
+  names_in_text:
+  - 商工部
+  - MCI
+  type_hint: term
+  hint_by:
+  - 中文名+括号英文名
+  segments:
+  - c36.s04.p02
+  lines:
+  - 45
+  sample_sentence: 786 交给了商工部（MCI）。
+  mentions: 1
+  status: candidate
+  figures: []
+- name: 喜多川哥磨
+  name_en: ''
+  names_in_text:
+  - 喜多川哥磨
+  type_hint: term
+  hint_by:
+  - 引号内术语
+  segments:
+  - c36.s09.p02
+  lines:
+  - 227
+  sample_sentence: 1905年，藤岛武二（Fujishima Takeji）去欧洲继续艺术学习之路前，他是一名书本封面设计师，主要是为女性诗人谢野晶子（Yosano Akiko）设
+  mentions: 1
+  status: candidate
+  figures: []
+- name: 喷漆技术
+  name_en: ''
+  names_in_text:
+  - 喷漆技术
+  type_hint: procedure
+  hint_by:
+  - 词尾「技术」
+  segments:
+  - c36.s03.p03
+  lines:
+  - 35
+  sample_sentence: 1925年艺术博览会上的日本馆展馆设计处处诠释着巴黎新现代风格的设计。
+  mentions: 1
+  status: candidate
+  figures: []
+- name: 四大
+  name_en: ''
+  names_in_text:
+  - 四大
+  type_hint: term
+  hint_by:
+  - 引号内术语
+  segments:
+  - c36.s01.p03
+  lines:
+  - 11
+  sample_sentence: 大正时代见证了城市新型中产阶级的出现，但是强大的经济命脉依旧掌握在少数富有的商人手中，他们带领着财阀或者家族式大企业，在诸如银行、造船、炼铁、采矿和化学行业等不
+  mentions: 1
+  status: candidate
+  figures: []
+- name: 国际化时代
+  name_en: ''
+  names_in_text:
+  - 国际化时代
+  type_hint: term
+  hint_by:
+  - 词尾「时代」
+  segments:
+  - c36.s16.p02
+  lines:
+  - 559
+  sample_sentence: 这一时期工业设计研究在佩妮·斯帕克的《现代日本设计》中也有所涉及。
+  mentions: 1
+  status: candidate
+  figures: []
+- name: 土著工业
+  name_en: ''
+  names_in_text:
+  - 土著工业
+  type_hint: procedure
+  hint_by:
+  - 词尾「工业」
+  segments:
+  - c36.s14.p17
+  lines:
+  - 479
+  sample_sentence: 山本鼎（1882—1946），是日本著名的画家和木刻版画艺术家。
+  mentions: 1
+  status: candidate
+  figures: []
+- name: 坂田俊雄
+  name_en: Kataoka Toshiro
+  names_in_text:
+  - 坂田俊雄
+  - Kataoka Toshiro
+  type_hint: person
+  hint_by:
+  - 中文名+括号英文名+生卒年1882—1946
+  segments:
+  - c36.s10.p09
+  lines:
+  - 286
+  sample_sentence: 身体的海报，但自从日本艺术家在19世纪学习了西方艺术后，他们便开始绘画女性裸体。
+  mentions: 1
+  status: candidate
+  figures: []
+- name: 基诺美莎
+  name_en: Kinome-sha
+  names_in_text:
+  - 基诺美莎
+  - Kinome-sha
+  type_hint: term
+  hint_by:
+  - 中文名+括号英文名
+  segments:
+  - c36.s04.p13
+  lines:
+  - 67
+  sample_sentence: 然而，就像莎拉·塔斯利(Sarah Teasley)所说，森谷并非彻彻底底的理性主义者。
+  mentions: 1
+  status: candidate
+  figures: []
+- name: 夏普-达因
+  name_en: ''
+  names_in_text:
+  - 夏普-达因
+  type_hint: term
+  hint_by:
+  - 引号内术语
+  segments:
+  - c36.s05.p12
+  lines:
+  - 116
+  sample_sentence: 收音机也是那时风靡日本的家电之一。
+  mentions: 1
+  status: candidate
+  figures: []
+- name: 多技术
+  name_en: ''
+  names_in_text:
+  - 多技术
+  type_hint: procedure
+  hint_by:
+  - 词尾「技术」
+  segments:
+  - c36.s07.p01
+  lines:
+  - 140
+  sample_sentence: 如果说日本的中小型工业发展进程比西方批量生产的现代技术发展缓慢，那么在明治时代晚期，钢铁化工生产等重工业大企业则迅速地吸收西方技术，到20世纪初期已大大地减少了
+  mentions: 1
+  status: candidate
+  figures: []
+- name: 多田北乌
+  name_en: ''
+  names_in_text:
+  - 多田北乌
+  type_hint: work
+  hint_by:
+  - 图版图36.05
+  segments: []
+  lines:
+  - 270
+  sample_sentence: 多田北乌，麒麟啤酒，海报，1937 年。
+  mentions: 1
+  status: candidate
+  figures:
+  - 图36.05
+- name: 大东亚共荣圈
+  name_en: ''
+  names_in_text:
+  - 大东亚共荣圈
+  type_hint: term
+  hint_by:
+  - 引号内术语
+  segments:
+  - c36.s01.p06
+  lines:
+  - 17
+  sample_sentence: 783 代改革与西化的开明风气。
+  mentions: 1
+  status: candidate
+  figures: []
+- name: 大利亚艺术家弗兰克·南基维尔
+  name_en: Frank Nankivell
+  names_in_text:
+  - 大利亚艺术家弗兰克·南基维尔
+  - Frank Nankivell
+  type_hint: person
+  hint_by:
+  - 中文名+括号英文名
+  segments:
+  - c36.s08.p03
+  lines:
+  - 200
+  sample_sentence: 《东京小精灵》由北泽乐天（1876—1955）创作。
+  mentions: 1
+  status: candidate
+  figures: []
+- name: 大浦周造
+  name_en: Oura Shuzo
+  names_in_text:
+  - 大浦周造
+  - Oura Shuzo
+  type_hint: person
+  hint_by:
+  - 中文名+括号英文名+生卒年1890—1928
+  segments:
+  - c36.s12.p01
+  lines:
+  - 348
+  sample_sentence: 20世纪20年代和30年代期间，从法国的立体主义和未来主义到德国的表达主义、达达主义和苏维埃的结构主义，日本艺术家积极地参与到欧洲前卫运动中。
+  mentions: 1
+  status: candidate
+  figures: []
+- name: 大野正雄（Horino Masao）
+  name_en: ''
+  names_in_text:
+  - 大野正雄（Horino Masao）
+  type_hint: work
+  hint_by:
+  - 图版图36.10
+  segments: []
+  lines:
+  - 390
+  sample_sentence: 大野正雄（Horino Masao），《大东京品质》，传播资料，中央评论，1932 年。
+  mentions: 1
+  status: candidate
+  figures:
+  - 图36.10
+- name: 女性诗人谢野晶子
+  name_en: Yosano Akiko
+  names_in_text:
+  - 女性诗人谢野晶子
+  - Yosano Akiko
+  type_hint: person
+  hint_by:
+  - 中文名+括号英文名
+  segments:
+  - c36.s09.p02
+  lines:
+  - 227
+  sample_sentence: 1905年，藤岛武二（Fujishima Takeji）去欧洲继续艺术学习之路前，他是一名书本封面设计师，主要是为女性诗人谢野晶子（Yosano Akiko）设
+  mentions: 1
+  status: candidate
+  figures: []
+- name: 如南亚地区
+  name_en: ''
+  names_in_text:
+  - 如南亚地区
+  type_hint: place
+  hint_by:
+  - 地名后缀「地区」
+  segments:
+  - c36.s14.p25
+  lines:
+  - 504
+  sample_sentence: 受殖民统治时期举行的最重要的展会便是台湾展会，此次展会是日本总督为了纪念日本侵占台湾40年而举行的纪念展会。
+  mentions: 1
+  status: candidate
+  figures: []
+- name: 学生丰口克平
+  name_en: Katsuhei
+  names_in_text:
+  - 学生丰口克平
+  - Katsuhei
+  type_hint: term
+  hint_by:
+  - 中文名+括号英文名
+  segments:
+  - c36.s04.p14
+  lines:
+  - 69
+  sample_sentence: 1928年10月，工业艺术研究所成立短短几个月后，东京艺术与技术高校室内设计教授藏田周忠（Kurata Chitata，1895—1966）便成立了一个新的设计
+  mentions: 1
+  status: candidate
+  figures: []
+- name: 客船西石丸号
+  name_en: Nishiki Maru
+  names_in_text:
+  - 客船西石丸号
+  - Nishiki Maru
+  type_hint: person
+  hint_by:
+  - 中文名+括号英文名
+  segments:
+  - c36.s07.p08
+  lines:
+  - 154
+  sample_sentence: 到 20 世纪 30 年代，日本邮船会社不再依赖国外的室内设计企业，转而依赖国内的设计师并邀请他们为邮船打造现代本土风格。
+  mentions: 1
+  status: candidate
+  figures: []
+- name: 宣传日本文化
+  name_en: ''
+  names_in_text:
+  - 宣传日本文化
+  type_hint: procedure
+  hint_by:
+  - 词尾「文化」
+  segments:
+  - c36.s13.p16
+  lines:
+  - 433
+  sample_sentence: 虽然承接了许多的广告项目，但是工作室把 其重点放在了宣传类期刊杂志的出版上。
+  mentions: 1
+  status: candidate
+  figures: []
+- name: 就像莎拉·塔斯利
+  name_en: Sarah Teasley
+  names_in_text:
+  - 就像莎拉·塔斯利
+  - Sarah Teasley
+  type_hint: person
+  hint_by:
+  - 中文名+括号英文名
+  segments:
+  - c36.s04.p13
+  lines:
+  - 67
+  sample_sentence: 然而，就像莎拉·塔斯利(Sarah Teasley)所说，森谷并非彻彻底底的理性主义者。
+  mentions: 1
+  status: candidate
+  figures: []
+- name: 尾形龟之助
+  name_en: Ogata Kamenosuke
+  names_in_text:
+  - 尾形龟之助
+  - Ogata Kamenosuke
+  type_hint: person
+  hint_by:
+  - 中文名+括号英文名+生卒年1900—1942
+  segments:
+  - c36.s12.p01
+  lines:
+  - 348
+  sample_sentence: 20世纪20年代和30年代期间，从法国的立体主义和未来主义到德国的表达主义、达达主义和苏维埃的结构主义，日本艺术家积极地参与到欧洲前卫运动中。
+  mentions: 1
+  status: candidate
+  figures: []
+- name: 山崎（Yamawaki Iwao）
+  name_en: ''
+  names_in_text:
+  - 山崎（Yamawaki Iwao）
+  type_hint: work
+  hint_by:
+  - 图版图36.01
+  segments: []
+  lines:
+  - 81
+  sample_sentence: 山崎（Yamawaki Iwao），《德绍包豪斯的结束》，蒙太奇照片，1932年。
+  mentions: 1
+  status: candidate
+  figures:
+  - 图36.01
+- name: 山明清贵
+  name_en: ''
+  names_in_text:
+  - 山明清贵
+  type_hint: work
+  hint_by:
+  - 图版图36.07
+  segments: []
+  lines:
+  - 316
+  sample_sentence: 山明清贵，资生堂广告。
+  mentions: 1
+  status: candidate
+  figures:
+  - 图36.07
+- name: 山田信一
+  name_en: Yamada Shinkichi
+  names_in_text:
+  - 山田信一
+  - Yamada Shinkichi
+  type_hint: person
+  hint_by:
+  - 中文名+括号英文名+生卒年1904—1982
+  segments:
+  - c36.s11.p15
+  lines:
+  - 336
+  sample_sentence: 20世纪20年代，LM成为日本最流行的娱乐形式。
+  mentions: 1
+  status: candidate
+  figures: []
+- name: 川岛奥利莫诺
+  name_en: Kawashima Orimono
+  names_in_text:
+  - 川岛奥利莫诺
+  - Kawashima Orimono
+  type_hint: person
+  hint_by:
+  - 中文名+括号英文名
+  segments:
+  - c36.s07.p07
+  lines:
+  - 152
+  sample_sentence: 船内的装饰则是欧洲风格，但并非最前卫时尚的欧洲风。
+  mentions: 1
+  status: candidate
+  figures: []
+- name: 工业技术
+  name_en: ''
+  names_in_text:
+  - 工业技术
+  type_hint: procedure
+  hint_by:
+  - 词尾「技术」
+  segments:
+  - c36.s04.p05
+  lines:
+  - 51
+  sample_sentence: 工业艺术研究所最初成立于日本北部城市仙 台市，1930年迁往东京。
+  mentions: 1
+  status: candidate
+  figures: []
+- name: 工业艺术研究
+  name_en: IARI
+  names_in_text:
+  - 工业艺术研究
+  - IARI
+  type_hint: term
+  hint_by:
+  - 中文名+括号英文名
+  segments:
+  - c36.s04.p04
+  lines:
+  - 49
+  sample_sentence: 1928年3月，在吉野信次的大力支持下，商工部成立了工业艺术研究所（IARI），以提高出口产品质量，调整日本收支平衡。
+  mentions: 1
+  status: candidate
+  figures: []
+- name: 工作室松岛
+  name_en: ''
+  names_in_text:
+  - 工作室松岛
+  type_hint: place
+  hint_by:
+  - 地名后缀「岛」
+  segments:
+  - c36.s11.p14
+  lines:
+  - 334
+  sample_sentence: 除了大型和小型的公司外，坐落于东京和京都的LM工作室也是另一个广告客户群。
+  mentions: 1
+  status: candidate
+  figures: []
+- name: 工程技术
+  name_en: ''
+  names_in_text:
+  - 工程技术
+  type_hint: procedure
+  hint_by:
+  - 词尾「技术」
+  segments:
+  - c36.s07.p23
+  lines:
+  - 184
+  sample_sentence: 1917年到1925年，大量私人公司开始生产飞机。
+  mentions: 1
+  status: candidate
+  figures: []
+- name: 工艺技术
+  name_en: ''
+  names_in_text:
+  - 工艺技术
+  type_hint: procedure
+  hint_by:
+  - 词尾「技术」
+  segments:
+  - c36.s03.p03
+  lines:
+  - 35
+  sample_sentence: 1925年艺术博览会上的日本馆展馆设计处处诠释着巴黎新现代风格的设计。
+  mentions: 1
+  status: candidate
+  figures: []
+- name: 平冈
+  name_en: Hiraoka Gompachiro
+  names_in_text:
+  - 平冈
+  - Hiraoka Gompachiro
+  type_hint: person
+  hint_by:
+  - 中文名+括号英文名
+  segments:
+  - c36.s10.p04
+  lines:
+  - 261
+  sample_sentence: 桥口五叶美人画海报的成功让三越决定聘用其他海报设计师。
+  mentions: 1
+  status: candidate
+  figures: []
+- name: 年代文化
+  name_en: ''
+  names_in_text:
+  - 年代文化
+  type_hint: procedure
+  hint_by:
+  - 词尾「文化」
+  segments:
+  - c36.s16.p06
+  lines:
+  - 567
+  sample_sentence: 在室内设计方面，理查德·桑顿的《日本室内设计精神》是极其重要的一部参考文献。
+  mentions: 1
+  status: candidate
+  figures: []
+- name: 年特奥·凡·杜斯伯格
+  name_en: Theo Van Doesburg
+  names_in_text:
+  - 年特奥·凡·杜斯伯格
+  - Theo Van Doesburg
+  type_hint: person
+  hint_by:
+  - 中文名+括号英文名
+  segments:
+  - c36.s12.p07
+  lines:
+  - 368
+  sample_sentence: 马沃的海报、前卫艺术展的广告和戏剧表演 海报使用了复杂的字体作品，和抽象元素一样复杂。
+  mentions: 1
+  status: candidate
+  figures: []
+- name: 广告技术
+  name_en: ''
+  names_in_text:
+  - 广告技术
+  type_hint: procedure
+  hint_by:
+  - 词尾「技术」
+  segments:
+  - c36.s10.p07
+  lines:
+  - 273
+  sample_sentence: 更加现代化的广告技术，这种技术也在当时的美国风靡一时，描绘社交场景中女性或男性对于产品进行宣传的绘画。
+  mentions: 1
+  status: candidate
+  figures: []
+- name: 建筑师三岛
+  name_en: ''
+  names_in_text:
+  - 建筑师三岛
+  type_hint: place
+  hint_by:
+  - 地名后缀「岛」
+  segments:
+  - c36.s04.p16
+  lines:
+  - 73
+  sample_sentence: 欧洲现代设计给予了形而工坊深厚的影响，但并没有明确的证据表明包豪斯对该工作室的具体影响。
+  mentions: 1
+  status: candidate
+  figures: []
+- name: 建筑师兼三岛
+  name_en: ''
+  names_in_text:
+  - 建筑师兼三岛
+  type_hint: place
+  hint_by:
+  - 地名后缀「岛」
+  segments:
+  - c36.s04.p16
+  lines:
+  - 73
+  sample_sentence: 欧洲现代设计给予了形而工坊深厚的影响，但并没有明确的证据表明包豪斯对该工作室的具体影响。
+  mentions: 1
+  status: candidate
+  figures: []
+- name: 建设韩国工业
+  name_en: ''
+  names_in_text:
+  - 建设韩国工业
+  type_hint: procedure
+  hint_by:
+  - 词尾「工业」
+  segments:
+  - c36.s14.p29
+  lines:
+  - 512
+  sample_sentence: 在 20 世纪 20 年代后期和 30 年代初期，日本政府着力于建设韩国工业基础设施，特别是重工业产品方面的设施，如化学产品研究基地、钢铁工厂以及军需品生产基地
+  mentions: 1
+  status: candidate
+  figures: []
+- name: 当属羽仁元子
+  name_en: Hani Motoko
+  names_in_text:
+  - 当属羽仁元子
+  - Hani Motoko
+  type_hint: person
+  hint_by:
+  - 中文名+括号英文名+生卒年1873—1957
+  segments:
+  - c36.s05.p10
+  lines:
+  - 112
+  sample_sentence: 1915年左右，克里斯丁·弗雷德里克（Christine Frederick）在美国掀起了一场家庭效率的改革之风。
+  mentions: 1
+  status: candidate
+  figures: []
+- name: 形而工坊
+  name_en: Keiji Kobo
+  names_in_text:
+  - 形而工坊
+  - Keiji Kobo
+  type_hint: person
+  hint_by:
+  - 中文名+括号英文名
+  segments:
+  - c36.s04.p14
+  lines:
+  - 69
+  sample_sentence: 1928年10月，工业艺术研究所成立短短几个月后，东京艺术与技术高校室内设计教授藏田周忠（Kurata Chitata，1895—1966）便成立了一个新的设计
+  mentions: 1
+  status: candidate
+  figures: []
+- name: 影家抛掉摄影技术
+  name_en: ''
+  names_in_text:
+  - 影家抛掉摄影技术
+  type_hint: procedure
+  hint_by:
+  - 词尾「技术」
+  segments:
+  - c36.s13.p09
+  lines:
+  - 411
+  sample_sentence: 1932年，受摄影展会的影响，一批摄影家和批判评论家成立了《古贺》摄影周刊，通过此报刊的文章及其发表的摄影图片，日本的新摄影前进了一步。
+  mentions: 1
+  status: candidate
+  figures: []
+- name: 心勃勃地开展工业
+  name_en: ''
+  names_in_text:
+  - 心勃勃地开展工业
+  type_hint: procedure
+  hint_by:
+  - 词尾「工业」
+  segments:
+  - c36.s01.p01
+  lines:
+  - 7
+  sample_sentence: 日本在从1868年到1912年明治天皇逝世的明治时代（The Meiji era）开始崛起成为亚洲主要的经济军事力量强国。
+  mentions: 1
+  status: candidate
+  figures: []
+- name: 怀旧、静默、保守主义
+  name_en: ''
+  names_in_text:
+  - 怀旧、静默、保守主义
+  type_hint: term
+  hint_by:
+  - 引号内术语
+  segments:
+  - c36.s03.p03
+  lines:
+  - 35
+  sample_sentence: 1925年艺术博览会上的日本馆展馆设计处处诠释着巴黎新现代风格的设计。
+  mentions: 1
+  status: candidate
+  figures: []
+- name: 意识流结构主义
+  name_en: ''
+  names_in_text:
+  - 意识流结构主义
+  type_hint: term
+  hint_by:
+  - 引号内术语
+  segments:
+  - c36.s12.p02
+  lines:
+  - 350
+  sample_sentence: 村山的“意识流结构主义”理论即马沃所代表的含义，表达着一种包罗万象的更加广泛的艺术定义。
+  mentions: 1
+  status: candidate
+  figures: []
+- name: 戈勒姆
+  name_en: William R.Gorham
+  names_in_text:
+  - 戈勒姆
+  - William R.Gorham
+  type_hint: person
+  hint_by:
+  - 中文名+括号英文名+生卒年1888—1949
+  segments:
+  - c36.s07.p15
+  lines:
+  - 168
+  sample_sentence: 在日本汽车行业中，威廉·R.戈勒姆（William R.Gorham, 1888—1949）占据了一席之地。
+  mentions: 1
+  status: candidate
+  figures: []
+- name: 戈德温
+  name_en: E.W.Godwin
+  names_in_text:
+  - 戈德温
+  - E.W.Godwin
+  type_hint: term
+  hint_by:
+  - 中文名+括号英文名
+  segments:
+  - c36.s02.p01
+  lines:
+  - 21
+  sample_sentence: 明治时期，日本考虑以提高出口产品的质量来作为向工业化国家转变的战略。
+  mentions: 1
+  status: candidate
+  figures: []
+- name: 成品流入亚洲工业
+  name_en: ''
+  names_in_text:
+  - 成品流入亚洲工业
+  type_hint: procedure
+  hint_by:
+  - 词尾「工业」
+  segments:
+  - c36.s04.p04
+  lines:
+  - 49
+  sample_sentence: 1928年3月，在吉野信次的大力支持下，商工部成立了工业艺术研究所（IARI），以提高出口产品质量，调整日本收支平衡。
+  mentions: 1
+  status: candidate
+  figures: []
+- name: 成型时期
+  name_en: ''
+  names_in_text:
+  - 成型时期
+  type_hint: term
+  hint_by:
+  - 词尾「时期」
+  segments:
+  - c36.s16.p05
+  lines:
+  - 565
+  sample_sentence: 研究民间艺术理论的两部代表作是基姆·勃兰特的《美丽王国：帝国主义日本的民俗艺术和民间艺术政策》以及菊池裕子的《日本现代化和民俗艺术理论：文化民族主义及东方主义》
+  mentions: 1
+  status: candidate
+  figures: []
+- name: 战后时期
+  name_en: ''
+  names_in_text:
+  - 战后时期
+  type_hint: term
+  hint_by:
+  - 词尾「时期」
+  segments:
+  - c36.s16.p01
+  lines:
+  - 557
+  sample_sentence: 对1900年至1939年期间日本历史做了最好的概括的作品便是彼得杜思的《剑桥日本史》，以及《20世纪第6卷》，而这一时代备受关注的作品其实是路易斯·阳的《日本帝
+  mentions: 1
+  status: candidate
+  figures: []
+- name: 才会认识到前工业
+  name_en: ''
+  names_in_text:
+  - 才会认识到前工业
+  type_hint: procedure
+  hint_by:
+  - 词尾「工业」
+  segments:
+  - c36.s06.p02
+  lines:
+  - 126
+  sample_sentence: 民间艺术在日本现代化的进程中扮演着一个特殊的角色。
+  mentions: 1
+  status: candidate
+  figures: []
+- name: 批判家中田真之介
+  name_en: Nakata Sadanosuke
+  names_in_text:
+  - 批判家中田真之介
+  - Nakata Sadanosuke
+  type_hint: person
+  hint_by:
+  - 中文名+括号英文名+生卒年1888—1970
+  segments:
+  - c36.s04.p16
+  lines:
+  - 73
+  sample_sentence: 欧洲现代设计给予了形而工坊深厚的影响，但并没有明确的证据表明包豪斯对该工作室的具体影响。
+  mentions: 1
+  status: candidate
+  figures: []
+- name: 插花建筑
+  name_en: ''
+  names_in_text:
+  - 插花建筑
+  type_hint: term
+  hint_by:
+  - 引号内术语
+  segments:
+  - c36.s03.p03
+  lines:
+  - 35
+  sample_sentence: 1925年艺术博览会上的日本馆展馆设计处处诠释着巴黎新现代风格的设计。
+  mentions: 1
+  status: candidate
+  figures: []
+- name: 摄影技术
+  name_en: ''
+  names_in_text:
+  - 摄影技术
+  type_hint: procedure
+  hint_by:
+  - 词尾「技术」
+  segments:
+  - c36.s10.p10
+  lines:
+  - 288
+  sample_sentence: 这张海报使得后来的美人画海报更加倾向于展示色情方面的内容，更重要的是使那些传统的海报打破了视觉常规。
+  mentions: 1
+  status: candidate
+  figures: []
+- name: 改革
+  name_en: ''
+  names_in_text:
+  - 改革
+  type_hint: term
+  hint_by:
+  - 引号内术语
+  segments:
+  - c36.s05.p14
+  lines:
+  - 120
+  sample_sentence: 历史学家藤原浩（Kashiwagi Hiroshi）指出，私人企业和政府同样都是改革运动的倡导者。
+  mentions: 1
+  status: candidate
+  figures: []
+- name: 新印刷技术
+  name_en: ''
+  names_in_text:
+  - 新印刷技术
+  type_hint: procedure
+  hint_by:
+  - 词尾「技术」
+  segments:
+  - c36.s08.p04
+  lines:
+  - 202
+  sample_sentence: 在《东京小精灵》10年的发展期间，也出现了其他的印刷界里程碑作品。
+  mentions: 1
+  status: candidate
+  figures: []
+- name: 新型印刷技术
+  name_en: ''
+  names_in_text:
+  - 新型印刷技术
+  type_hint: procedure
+  hint_by:
+  - 词尾「技术」
+  segments:
+  - c36.s14.p45
+  lines:
+  - 551
+  sample_sentence: 响。
+  mentions: 1
+  status: candidate
+  figures: []
+- name: 新型工业
+  name_en: ''
+  names_in_text:
+  - 新型工业
+  type_hint: procedure
+  hint_by:
+  - 词尾「工业」
+  segments:
+  - c36.s14.p27
+  lines:
+  - 508
+  sample_sentence: 18世纪后期，受益于对外贸易，当时韩国的汉城，也就是韩国的首都，成为了东亚第一个拥有电力、汽车以及电报系统（图36.14）的城市。
+  mentions: 1
+  status: candidate
+  figures: []
+- name: 新建筑工业
+  name_en: ''
+  names_in_text:
+  - 新建筑工业
+  type_hint: procedure
+  hint_by:
+  - 词尾「工业」
+  segments:
+  - c36.s04.p17
+  lines:
+  - 75
+  sample_sentence: 1931年，基于包豪斯的创校原则，设计师川喜田七郎（1902—1975）在东京开办了一个短期的私人学校，名为新建筑工业艺术大学（Shin-kenchiku-Ko
+  mentions: 1
+  status: candidate
+  figures: []
+- name: 新建筑工业艺术大学
+  name_en: Shin-kenchiku-Kogei-Gakuin
+  names_in_text:
+  - 新建筑工业艺术大学
+  - Shin-kenchiku-Kogei-Gakuin
+  type_hint: term
+  hint_by:
+  - 中文名+括号英文名
+  segments:
+  - c36.s04.p17
+  lines:
+  - 75
+  sample_sentence: 1931年，基于包豪斯的创校原则，设计师川喜田七郎（1902—1975）在东京开办了一个短期的私人学校，名为新建筑工业艺术大学（Shin-kenchiku-Ko
+  mentions: 1
+  status: candidate
+  figures: []
+- name: 新美术技术
+  name_en: ''
+  names_in_text:
+  - 新美术技术
+  type_hint: procedure
+  hint_by:
+  - 词尾「技术」
+  segments:
+  - c36.s10.p10
+  lines:
+  - 288
+  sample_sentence: 这张海报使得后来的美人画海报更加倾向于展示色情方面的内容，更重要的是使那些传统的海报打破了视觉常规。
+  mentions: 1
+  status: candidate
+  figures: []
+- name: 新艺术风格明信片 Muse and Musical Score in Commemoration of the Goni Fair
+  name_en: ''
+  names_in_text:
+  - 新艺术风格明信片 Muse and Musical Score in Commemoration of the Goni Fair
+  type_hint: work
+  hint_by:
+  - 图版图36.02
+  segments: []
+  lines:
+  - 220
+  sample_sentence: 新艺术风格明信片 Muse and Musical Score in Commemoration of the Goni Fair, 1906 年。
+  mentions: 1
+  status: candidate
+  figures:
+  - 图36.02
+- name: 新财阀
+  name_en: ''
+  names_in_text:
+  - 新财阀
+  type_hint: term
+  hint_by:
+  - 引号内术语
+  segments:
+  - c36.s01.p03
+  lines:
+  - 11
+  sample_sentence: 大正时代见证了城市新型中产阶级的出现，但是强大的经济命脉依旧掌握在少数富有的商人手中，他们带领着财阀或者家族式大企业，在诸如银行、造船、炼铁、采矿和化学行业等不
+  mentions: 1
+  status: candidate
+  figures: []
+- name: 新鲜感、生动性、生命力
+  name_en: ''
+  names_in_text:
+  - 新鲜感、生动性、生命力
+  type_hint: term
+  hint_by:
+  - 引号内术语
+  segments:
+  - c36.s03.p03
+  lines:
+  - 35
+  sample_sentence: 1925年艺术博览会上的日本馆展馆设计处处诠释着巴黎新现代风格的设计。
+  mentions: 1
+  status: candidate
+  figures: []
+- name: 无相
+  name_en: Mukei
+  names_in_text:
+  - 无相
+  - Mukei
+  type_hint: term
+  hint_by:
+  - 中文名+括号英文名
+  segments:
+  - c36.s03.p03
+  lines:
+  - 35
+  sample_sentence: 1925年艺术博览会上的日本馆展馆设计处处诠释着巴黎新现代风格的设计。
+  mentions: 1
+  status: candidate
+  figures: []
+- name: 日本占领中国东北地区
+  name_en: ''
+  names_in_text:
+  - 日本占领中国东北地区
+  type_hint: place
+  hint_by:
+  - 地名后缀「地区」
+  segments:
+  - c36.s14.p29
+  lines:
+  - 512
+  sample_sentence: 在 20 世纪 20 年代后期和 30 年代初期，日本政府着力于建设韩国工业基础设施，特别是重工业产品方面的设施，如化学产品研究基地、钢铁工厂以及军需品生产基地
+  mentions: 1
+  status: candidate
+  figures: []
+- name: 日本小说家西川满
+  name_en: Nishiwaka Mitsuru
+  names_in_text:
+  - 日本小说家西川满
+  - Nishiwaka Mitsuru
+  type_hint: person
+  hint_by:
+  - 中文名+括号英文名
+  segments:
+  - c36.s14.p20
+  lines:
+  - 494
+  sample_sentence: 台湾平面设计在日本艺术家到来之后受到了冲击。
+  mentions: 1
+  status: candidate
+  figures: []
+- name: 日本政府文化
+  name_en: ''
+  names_in_text:
+  - 日本政府文化
+  type_hint: procedure
+  hint_by:
+  - 词尾「文化」
+  segments:
+  - c36.s14.p40
+  lines:
+  - 541
+  sample_sentence: 第一份韩文报纸于1883年得以发行，在韩国进步党的努力下，日本政府文化与信息部决定每月三次发行《汉城新闻报》。
+  mentions: 1
+  status: candidate
+  figures: []
+- name: 日本新摄影技术
+  name_en: ''
+  names_in_text:
+  - 日本新摄影技术
+  type_hint: procedure
+  hint_by:
+  - 词尾「技术」
+  segments:
+  - c36.s13.p15
+  lines:
+  - 431
+  sample_sentence: 日本设计工作室开创了日本新摄影技术的先河，模糊了先锋派艺术、新闻摄影术、广告设计以及国家宣传之间的界限。
+  mentions: 1
+  status: candidate
+  figures: []
+- name: 日本现代大众文化
+  name_en: ''
+  names_in_text:
+  - 日本现代大众文化
+  type_hint: procedure
+  hint_by:
+  - 词尾「文化」
+  segments:
+  - c36.s16.p04
+  lines:
+  - 563
+  sample_sentence: 讨论这一话题的书籍包括1853—1964版的伊恩·布鲁马的《日本发明》，里德·达尔蒙的《日本制造》，艾马尔·拉希的《日本现代主义》，杰基·梦希思的《现代男孩，现
+  mentions: 1
+  status: candidate
+  figures: []
+- name: 日本艺术家铁臣
+  name_en: Tetsuomi
+  names_in_text:
+  - 日本艺术家铁臣
+  - Tetsuomi
+  type_hint: person
+  hint_by:
+  - 中文名+括号英文名+生卒年1905—1980
+  segments:
+  - c36.s14.p15
+  lines:
+  - 475
+  sample_sentence: 日本侵占台湾后，1908年在台湾当地建立了博物馆，开始将其收集的一系列民族艺术品进行分类。
+  mentions: 1
+  status: candidate
+  figures: []
+- name: 日本视觉文化
+  name_en: ''
+  names_in_text:
+  - 日本视觉文化
+  type_hint: procedure
+  hint_by:
+  - 词尾「文化」
+  segments:
+  - c36.s08.p01
+  lines:
+  - 196
+  sample_sentence: 自20世纪起，欧洲的新艺术和设计运动深深地影响着日本的平面设计。
+  mentions: 1
+  status: candidate
+  figures: []
+- name: 日本风
+  name_en: ''
+  names_in_text:
+  - 日本风
+  type_hint: term
+  hint_by:
+  - 引号内术语
+  segments:
+  - c36.s04.p09
+  lines:
+  - 59
+  sample_sentence: 在东京三越百货展览时，陶特公开对研究所的设计发表了批评，由此引起了工业艺术研究所部长国井喜太郎的关注。
+  mentions: 1
+  status: candidate
+  figures: []
+- name: 时尚文化
+  name_en: ''
+  names_in_text:
+  - 时尚文化
+  type_hint: procedure
+  hint_by:
+  - 词尾「文化」
+  segments:
+  - c36.s11.p09
+  lines:
+  - 310
+  sample_sentence: 在这些众多制造商中，著名的化妆品制造商资生堂充分利用现代化设计和来源于法国时尚广告和插画的艺术广告宣传产品。
+  mentions: 1
+  status: candidate
+  figures: []
+- name: 明治时期
+  name_en: ''
+  names_in_text:
+  - 明治时期
+  type_hint: term
+  hint_by:
+  - 词尾「时期」
+  segments:
+  - c36.s02.p01
+  lines:
+  - 21
+  sample_sentence: 明治时期，日本考虑以提高出口产品的质量来作为向工业化国家转变的战略。
+  mentions: 1
+  status: candidate
+  figures: []
+- name: 朱尔斯·莱勒
+  name_en: Jules Leleu
+  names_in_text:
+  - 朱尔斯·莱勒
+  - Jules Leleu
+  type_hint: person
+  hint_by:
+  - 中文名+括号英文名
+  segments:
+  - c36.s03.p05
+  lines:
+  - 39
+  sample_sentence: 在日本，艺术装饰风格，又被称为法国现代风格，由百货公司引入，以三越百货公司为例，1928年在那里举办了法国艺术展（Furansu Bijutsu Tenrank
+  mentions: 1
+  status: candidate
+  figures: []
+- name: 机器时代
+  name_en: ''
+  names_in_text:
+  - 机器时代
+  type_hint: term
+  hint_by:
+  - 词尾「时代」
+  segments:
+  - c36.s06.p02
+  lines:
+  - 126
+  sample_sentence: 民间艺术在日本现代化的进程中扮演着一个特殊的角色。
+  mentions: 1
+  status: candidate
+  figures: []
+- name: 松田冈
+  name_en: Matsuda Gonroku
+  names_in_text:
+  - 松田冈
+  - Matsuda Gonroku
+  type_hint: person
+  hint_by:
+  - 中文名+括号英文名+生卒年1896—1986
+  segments:
+  - c36.s03.p03
+  lines:
+  - 35
+  sample_sentence: 1925年艺术博览会上的日本馆展馆设计处处诠释着巴黎新现代风格的设计。
+  mentions: 1
+  status: candidate
+  figures: []
+- name: 板古波山
+  name_en: Itaya Hazan
+  names_in_text:
+  - 板古波山
+  - Itaya Hazan
+  type_hint: person
+  hint_by:
+  - 中文名+括号英文名+生卒年1872—1963
+  segments:
+  - c36.s03.p01
+  lines:
+  - 31
+  sample_sentence: 19世纪末期，一些日本艺术家和工艺师开始对西方的绘画和装饰艺术感兴趣。
+  mentions: 1
+  status: candidate
+  figures: []
+- name: 横贯台湾西部地区
+  name_en: ''
+  names_in_text:
+  - 横贯台湾西部地区
+  type_hint: place
+  hint_by:
+  - 地名后缀「地区」
+  segments:
+  - c36.s14.p13
+  lines:
+  - 471
+  sample_sentence: 日本政府引入的其中一项技术是轻车轨道，此轨道在日本侵占台湾期间一直都在使用。
+  mentions: 1
+  status: candidate
+  figures: []
+- name: 欧洲复兴时期
+  name_en: ''
+  names_in_text:
+  - 欧洲复兴时期
+  type_hint: term
+  hint_by:
+  - 词尾「时期」
+  segments:
+  - c36.s02.p01
+  lines:
+  - 21
+  sample_sentence: 明治时期，日本考虑以提高出口产品的质量来作为向工业化国家转变的战略。
+  mentions: 1
+  status: candidate
+  figures: []
+- name: 殖民地商业主义
+  name_en: ''
+  names_in_text:
+  - 殖民地商业主义
+  type_hint: term
+  hint_by:
+  - 引号内术语
+  segments:
+  - c36.s14.p28
+  lines:
+  - 510
+  sample_sentence: 日本当时采取了“殖民地商业主义”的政策，将重心放在殖民地基础设施的建设上。
+  mentions: 1
+  status: candidate
+  figures: []
+- name: 殖民统治时期
+  name_en: ''
+  names_in_text:
+  - 殖民统治时期
+  type_hint: term
+  hint_by:
+  - 词尾「时期」
+  segments:
+  - c36.s14.p21
+  lines:
+  - 496
+  sample_sentence: 殖民统治时期，日本企业开始使用现代化的市场推广方法来拍广告，设计产品包装，构思零售途径以及橱窗布置。
+  mentions: 1
+  status: candidate
+  figures: []
+- name: 气流
+  name_en: ''
+  names_in_text:
+  - 气流
+  type_hint: term
+  hint_by:
+  - 引号内术语
+  segments:
+  - c36.s07.p19
+  lines:
+  - 176
+  sample_sentence: 在丰田喜一郎（1894—1952）的努力下，丰田公司孕育而生。
+  mentions: 1
+  status: candidate
+  figures: []
+- name: 汉加佐助
+  name_en: Sosaku Hanga
+  names_in_text:
+  - 汉加佐助
+  - Sosaku Hanga
+  type_hint: person
+  hint_by:
+  - 中文名+括号英文名
+  segments:
+  - c36.s09.p05
+  lines:
+  - 247
+  sample_sentence: '日本有一位设计师寻求将日本书籍中的文本与图片融合起来，他便是日本现代印刷运动的汉加佐助（Sosaku Hanga）之父恩地孝四郎（Onchi Koshiro, '
+  mentions: 1
+  status: candidate
+  figures: []
+- name: 汉城的路面电车
+  name_en: ''
+  names_in_text:
+  - 汉城的路面电车
+  type_hint: work
+  hint_by:
+  - 图版图36.14
+  segments: []
+  lines:
+  - 525
+  sample_sentence: 汉城的路面电车，20 世纪初。
+  mentions: 1
+  status: candidate
+  figures:
+  - 图36.14
+- name: 江户时代
+  name_en: ''
+  names_in_text:
+  - 江户时代
+  type_hint: term
+  hint_by:
+  - 词尾「时代」
+  segments:
+  - c36.s08.p01
+  lines:
+  - 196
+  sample_sentence: 自20世纪起，欧洲的新艺术和设计运动深深地影响着日本的平面设计。
+  mentions: 1
+  status: candidate
+  figures: []
+- name: 汽车等工业
+  name_en: ''
+  names_in_text:
+  - 汽车等工业
+  type_hint: procedure
+  hint_by:
+  - 词尾「工业」
+  segments:
+  - c36.s04.p05
+  lines:
+  - 51
+  sample_sentence: 工业艺术研究所最初成立于日本北部城市仙 台市，1930年迁往东京。
+  mentions: 1
+  status: candidate
+  figures: []
+- name: 法国艺术展
+  name_en: Furansu Bijutsu Tenrankai
+  names_in_text:
+  - 法国艺术展
+  - Furansu Bijutsu Tenrankai
+  type_hint: person
+  hint_by:
+  - 中文名+括号英文名
+  segments:
+  - c36.s03.p05
+  lines:
+  - 39
+  sample_sentence: 在日本，艺术装饰风格，又被称为法国现代风格，由百货公司引入，以三越百货公司为例，1928年在那里举办了法国艺术展（Furansu Bijutsu Tenrank
+  mentions: 1
+  status: candidate
+  figures: []
+- name: 津田信夫
+  name_en: Tsuda Shinobu
+  names_in_text:
+  - 津田信夫
+  - Tsuda Shinobu
+  type_hint: person
+  hint_by:
+  - 中文名+括号英文名+生卒年1875—1946
+  segments:
+  - c36.s03.p03
+  lines:
+  - 35
+  sample_sentence: 1925年艺术博览会上的日本馆展馆设计处处诠释着巴黎新现代风格的设计。
+  mentions: 1
+  status: candidate
+  figures: []
+- name: 流传到战后时期
+  name_en: ''
+  names_in_text:
+  - 流传到战后时期
+  type_hint: term
+  hint_by:
+  - 词尾「时期」
+  segments:
+  - c36.s10.p11
+  lines:
+  - 290
+  sample_sentence: 美人画海报使用的文本大量地采用不同的文字字体，但其本质上是插画，文字在它的设计中作用微乎其微。
+  mentions: 1
+  status: candidate
+  figures: []
+- name: 流行工艺
+  name_en: ''
+  names_in_text:
+  - 流行工艺
+  type_hint: term
+  hint_by:
+  - 引号内术语
+  segments:
+  - c36.s06.p01
+  lines:
+  - 124
+  sample_sentence: 设计领域对宣传西式生活做出了巨大的努力，与此同时，由柳宗悦为首以及其他设计师则大力发展民间艺术理论，大力推广日本的本土 工艺传统。
+  mentions: 1
+  status: candidate
+  figures: []
+- name: 浓郁文化
+  name_en: ''
+  names_in_text:
+  - 浓郁文化
+  type_hint: procedure
+  hint_by:
+  - 词尾「文化」
+  segments:
+  - c36.s06.p07
+  lines:
+  - 136
+  sample_sentence: 基姆·勃兰特呼吁公众对新兴民间艺术工艺品的阶级和性别基础的关注。
+  mentions: 1
+  status: candidate
+  figures: []
+- name: 海事技术
+  name_en: ''
+  names_in_text:
+  - 海事技术
+  type_hint: procedure
+  hint_by:
+  - 词尾「技术」
+  segments:
+  - c36.s07.p02
+  lines:
+  - 142
+  sample_sentence: 在政府尤其是海陆军队的大力支持下，日本的造船业、铁路用车、机动车和飞机业取得了卓越的进展。
+  mentions: 1
+  status: candidate
+  figures: []
+- name: 滨田增治
+  name_en: Hamafa Masuji
+  names_in_text:
+  - 滨田增治
+  - Hamafa Masuji
+  type_hint: person
+  hint_by:
+  - 中文名+括号英文名
+  segments:
+  - c36.s11.p04
+  lines:
+  - 300
+  sample_sentence: 与此同时，杉浦非水还和画家艺术家兼理论家的滨田增治（Hamafa Masuji）一起合作。
+  mentions: 1
+  status: candidate
+  figures: []
+- name: 漆器工艺师菅原
+  name_en: Sugawara Seizo
+  names_in_text:
+  - 漆器工艺师菅原
+  - Sugawara Seizo
+  type_hint: person
+  hint_by:
+  - 中文名+括号英文名
+  segments:
+  - c36.s03.p02
+  lines:
+  - 33
+  sample_sentence: 20世纪20年代，漆器工艺师菅原（Sugawara Seizo）、艾琳·格瑞（Eileen Gray）教授和让·杜南（Jean Dunand）致力于如何将漆技术
+  mentions: 1
+  status: candidate
+  figures: []
+- name: 漆器艺术家山崎
+  name_en: Yamazaki Kakutaro
+  names_in_text:
+  - 漆器艺术家山崎
+  - Yamazaki Kakutaro
+  type_hint: person
+  hint_by:
+  - 中文名+括号英文名+生卒年1899—1984
+  segments:
+  - c36.s03.p03
+  lines:
+  - 35
+  sample_sentence: 1925年艺术博览会上的日本馆展馆设计处处诠释着巴黎新现代风格的设计。
+  mentions: 1
+  status: candidate
+  figures: []
+- name: 漆技术
+  name_en: ''
+  names_in_text:
+  - 漆技术
+  type_hint: procedure
+  hint_by:
+  - 词尾「技术」
+  segments:
+  - c36.s03.p02
+  lines:
+  - 33
+  sample_sentence: 20世纪20年代，漆器工艺师菅原（Sugawara Seizo）、艾琳·格瑞（Eileen Gray）教授和让·杜南（Jean Dunand）致力于如何将漆技术
+  mentions: 1
+  status: candidate
+  figures: []
+- name: 照国丸
+  name_en: Terukuni-maru
+  names_in_text:
+  - 照国丸
+  - Terukuni-maru
+  type_hint: term
+  hint_by:
+  - 中文名+括号英文名
+  segments:
+  - c36.s03.p03
+  lines:
+  - 35
+  sample_sentence: 1925年艺术博览会上的日本馆展馆设计处处诠释着巴黎新现代风格的设计。
+  mentions: 1
+  status: candidate
+  figures: []
+- name: 版画家冈山
+  name_en: Okuyama Gihachiro
+  names_in_text:
+  - 版画家冈山
+  - Okuyama Gihachiro
+  type_hint: person
+  hint_by:
+  - 中文名+括号英文名+生卒年1907—1981
+  segments:
+  - c36.s11.p13
+  lines:
+  - 325
+  sample_sentence: 1931年，版画家冈山（Okuyama Gihachiro, 1907—1981）活跃于现代印刷运动中并成立了商业艺术工作室，命名为东京广告艺术协会，后来改为东
+  mentions: 1
+  status: candidate
+  figures: []
+- name: 现代东方
+  name_en: ''
+  names_in_text:
+  - 现代东方
+  type_hint: term
+  hint_by:
+  - 引号内术语
+  segments:
+  - c36.s04.p09
+  lines:
+  - 59
+  sample_sentence: 在东京三越百货展览时，陶特公开对研究所的设计发表了批评，由此引起了工业艺术研究所部长国井喜太郎的关注。
+  mentions: 1
+  status: candidate
+  figures: []
+- name: 现代工业
+  name_en: ''
+  names_in_text:
+  - 现代工业
+  type_hint: procedure
+  hint_by:
+  - 词尾「工业」
+  segments:
+  - c36.s14.p30
+  lines:
+  - 514
+  sample_sentence: 经济学家艾图·克里认为，日本对韩国工业发展的推动在殖民历史上是前所未有的。
+  mentions: 1
+  status: candidate
+  figures: []
+- name: 现代技术
+  name_en: ''
+  names_in_text:
+  - 现代技术
+  type_hint: procedure
+  hint_by:
+  - 词尾「技术」
+  segments:
+  - c36.s07.p01
+  lines:
+  - 140
+  sample_sentence: 如果说日本的中小型工业发展进程比西方批量生产的现代技术发展缓慢，那么在明治时代晚期，钢铁化工生产等重工业大企业则迅速地吸收西方技术，到20世纪初期已大大地减少了
+  mentions: 1
+  status: candidate
+  figures: []
+- name: 理化加工处理技术
+  name_en: ''
+  names_in_text:
+  - 理化加工处理技术
+  type_hint: procedure
+  hint_by:
+  - 词尾「技术」
+  segments:
+  - c36.s04.p05
+  lines:
+  - 51
+  sample_sentence: 工业艺术研究所最初成立于日本北部城市仙 台市，1930年迁往东京。
+  mentions: 1
+  status: candidate
+  figures: []
+- name: 理工学院视觉文化
+  name_en: ''
+  names_in_text:
+  - 理工学院视觉文化
+  type_hint: procedure
+  hint_by:
+  - 词尾「文化」
+  segments:
+  - c36.s16.p06
+  lines:
+  - 567
+  sample_sentence: 在室内设计方面，理查德·桑顿的《日本室内设计精神》是极其重要的一部参考文献。
+  mentions: 1
+  status: candidate
+  figures: []
+- name: 琉球群岛
+  name_en: ''
+  names_in_text:
+  - 琉球群岛
+  type_hint: place
+  hint_by:
+  - 地名后缀「岛」
+  segments:
+  - c36.s14.p01
+  lines:
+  - 443
+  sample_sentence: 1869年合并北海道及10年后合并琉球群岛，日本开始创建海外王国基地，此时的基地成长比较温和，在面积上没有触犯任何欧洲国家的权利。
+  mentions: 1
+  status: candidate
+  figures: []
+- name: 生产技术
+  name_en: ''
+  names_in_text:
+  - 生产技术
+  type_hint: procedure
+  hint_by:
+  - 词尾「技术」
+  segments:
+  - c36.s04.p15
+  lines:
+  - 71
+  sample_sentence: 通过在《主妇手册》等畅销女性杂志上推广邮购标准化家具，他们希望扩大业内行家以外的受众群。
+  mentions: 1
+  status: candidate
+  figures: []
+- name: 电气
+  name_en: General Electric
+  names_in_text:
+  - 电气
+  - General Electric
+  type_hint: person
+  hint_by:
+  - 中文名+括号英文名
+  segments:
+  - c36.s01.p04
+  lines:
+  - 13
+  sample_sentence: 日本财阀的控制领域主要集中于重工业和军事技术，而维持国内日常生活的消费品大多都由小公司生产，这一点非常不同于美国和欧洲。
+  mentions: 1
+  status: candidate
+  figures: []
+- name: 积极地进行工业
+  name_en: ''
+  names_in_text:
+  - 积极地进行工业
+  type_hint: procedure
+  hint_by:
+  - 词尾「工业」
+  segments:
+  - c36.s02.p01
+  lines:
+  - 21
+  sample_sentence: 明治时期，日本考虑以提高出口产品的质量来作为向工业化国家转变的战略。
+  mentions: 1
+  status: candidate
+  figures: []
+- name: 稻穗森岛
+  name_en: ''
+  names_in_text:
+  - 稻穗森岛
+  type_hint: place
+  hint_by:
+  - 地名后缀「岛」
+  segments:
+  - c36.s16.p03
+  lines:
+  - 561
+  sample_sentence: 与少量的日本工业设计参考材料相比，讲述 日本工业化进程的文献数量要多得多。
+  mentions: 1
+  status: candidate
+  figures: []
+- name: 竞争空间文化
+  name_en: ''
+  names_in_text:
+  - 竞争空间文化
+  type_hint: procedure
+  hint_by:
+  - 词尾「文化」
+  segments:
+  - c36.s16.p04
+  lines:
+  - 563
+  sample_sentence: 讨论这一话题的书籍包括1853—1964版的伊恩·布鲁马的《日本发明》，里德·达尔蒙的《日本制造》，艾马尔·拉希的《日本现代主义》，杰基·梦希思的《现代男孩，现
+  mentions: 1
+  status: candidate
+  figures: []
+- name: 竹久梦二
+  name_en: Yumeji Takehisa
+  names_in_text:
+  - 竹久梦二
+  - Yumeji Takehisa
+  type_hint: person
+  hint_by:
+  - 中文名+括号英文名+生卒年1884—1934
+  segments:
+  - c36.s09.p02
+  lines:
+  - 227
+  sample_sentence: 1905年，藤岛武二（Fujishima Takeji）去欧洲继续艺术学习之路前，他是一名书本封面设计师，主要是为女性诗人谢野晶子（Yosano Akiko）设
+  mentions: 1
+  status: candidate
+  figures:
+  - 图36.04
+- name: 第五届工业
+  name_en: ''
+  names_in_text:
+  - 第五届工业
+  type_hint: procedure
+  hint_by:
+  - 词尾「工业」
+  segments:
+  - c36.s14.p14
+  lines:
+  - 473
+  sample_sentence: 早在 1903 年，日本在大阪举行的第五届工业展中，台湾本土居民所创作的特色手工艺品，包括被称为史上最发达精致的部落泰雅族创作的原始纺织便受到日本人的追捧。
+  mentions: 1
+  status: candidate
+  figures: []
+- name: 管控需要复杂技术
+  name_en: ''
+  names_in_text:
+  - 管控需要复杂技术
+  type_hint: procedure
+  hint_by:
+  - 词尾「技术」
+  segments:
+  - c36.s07.p01
+  lines:
+  - 140
+  sample_sentence: 如果说日本的中小型工业发展进程比西方批量生产的现代技术发展缓慢，那么在明治时代晚期，钢铁化工生产等重工业大企业则迅速地吸收西方技术，到20世纪初期已大大地减少了
+  mentions: 1
+  status: candidate
+  figures: []
+- name: 纪夫
+  name_en: Mizutani Takehito
+  names_in_text:
+  - 纪夫
+  - Mizutani Takehito
+  type_hint: person
+  hint_by:
+  - 中文名+括号英文名+生卒年1902—1969
+  segments:
+  - c36.s04.p16
+  lines:
+  - 73
+  sample_sentence: 欧洲现代设计给予了形而工坊深厚的影响，但并没有明确的证据表明包豪斯对该工作室的具体影响。
+  mentions: 1
+  status: candidate
+  figures: []
+- name: 罐装制品展览
+  name_en: ''
+  names_in_text:
+  - 罐装制品展览
+  type_hint: term
+  hint_by:
+  - 引号内术语
+  segments:
+  - c36.s14.p23
+  lines:
+  - 500
+  sample_sentence: 为了提高台湾制品的质量，当时的统治当局组织了许多工业设计展览会。
+  mentions: 1
+  status: candidate
+  figures: []
+- name: 美丽王国
+  name_en: ''
+  names_in_text:
+  - 美丽王国
+  type_hint: term
+  hint_by:
+  - 引号内术语
+  segments:
+  - c36.s06.p02
+  lines:
+  - 126
+  sample_sentence: 民间艺术在日本现代化的进程中扮演着一个特殊的角色。
+  mentions: 1
+  status: candidate
+  figures: []
+- name: 美人
+  name_en: ''
+  names_in_text:
+  - 美人
+  type_hint: term
+  hint_by:
+  - 引号内术语
+  segments:
+  - c36.s10.p01
+  lines:
+  - 255
+  sample_sentence: Bijin-ga 意为 “美人”，本义为描述 18 世纪江户时代的木版画中的妓女形象。
+  mentions: 1
+  status: candidate
+  figures: []
+- name: 美国西屋
+  name_en: Westinghouse
+  names_in_text:
+  - 美国西屋
+  - Westinghouse
+  type_hint: term
+  hint_by:
+  - 中文名+括号英文名
+  segments:
+  - c36.s01.p04
+  lines:
+  - 13
+  sample_sentence: 日本财阀的控制领域主要集中于重工业和军事技术，而维持国内日常生活的消费品大多都由小公司生产，这一点非常不同于美国和欧洲。
+  mentions: 1
+  status: candidate
+  figures: []
+- name: 美术设计师野田佳一郎
+  name_en: Kamekura Yusaku
+  names_in_text:
+  - 美术设计师野田佳一郎
+  - Kamekura Yusaku
+  type_hint: person
+  hint_by:
+  - 中文名+括号英文名+生卒年1915—1997
+  segments:
+  - c36.s04.p17
+  lines:
+  - 75
+  sample_sentence: 1931年，基于包豪斯的创校原则，设计师川喜田七郎（1902—1975）在东京开办了一个短期的私人学校，名为新建筑工业艺术大学（Shin-kenchiku-Ko
+  mentions: 1
+  status: candidate
+  figures: []
+- name: 耐尔公司改良工业
+  name_en: ''
+  names_in_text:
+  - 耐尔公司改良工业
+  type_hint: procedure
+  hint_by:
+  - 词尾「工业」
+  segments:
+  - c36.s04.p03
+  lines:
+  - 47
+  sample_sentence: 新的商工部成立后，吉野信次始终将焦点放在国际贸易上。
+  mentions: 1
+  status: candidate
+  figures: []
+- name: 能够拉动台湾地区
+  name_en: ''
+  names_in_text:
+  - 能够拉动台湾地区
+  type_hint: place
+  hint_by:
+  - 地名后缀「地区」
+  segments:
+  - c36.s14.p23
+  lines:
+  - 500
+  sample_sentence: 为了提高台湾制品的质量，当时的统治当局组织了许多工业设计展览会。
+  mentions: 1
+  status: candidate
+  figures: []
+- name: 自明治时代
+  name_en: ''
+  names_in_text:
+  - 自明治时代
+  type_hint: term
+  hint_by:
+  - 词尾「时代」
+  segments:
+  - c36.s05.p01
+  lines:
+  - 94
+  sample_sentence: 自明治时代起，西方的风俗习惯和文化物质便在日本占有举足轻重的地位。
+  mentions: 1
+  status: candidate
+  figures: []
+- name: 艺术家柳濑正梦
+  name_en: Yanase Masamu
+  names_in_text:
+  - 艺术家柳濑正梦
+  - Yanase Masamu
+  type_hint: person
+  hint_by:
+  - 中文名+括号英文名+生卒年1900—1945
+  segments:
+  - c36.s12.p01
+  lines:
+  - 348
+  sample_sentence: 20世纪20年代和30年代期间，从法国的立体主义和未来主义到德国的表达主义、达达主义和苏维埃的结构主义，日本艺术家积极地参与到欧洲前卫运动中。
+  mentions: 1
+  status: candidate
+  figures: []
+- name: 艺术家藤岛
+  name_en: ''
+  names_in_text:
+  - 艺术家藤岛
+  type_hint: place
+  hint_by:
+  - 地名后缀「岛」
+  segments:
+  - c36.s09.p01
+  lines:
+  - 214
+  sample_sentence: 20世纪初，新的平面设计风格的主要模范为《晨星》和《白桦》等小杂志。
+  mentions: 1
+  status: candidate
+  figures: []
+- name: 艺术家藤岛武二
+  name_en: Fujishima Takeji
+  names_in_text:
+  - 艺术家藤岛武二
+  - Fujishima Takeji
+  type_hint: person
+  hint_by:
+  - 中文名+括号英文名+生卒年1867—1943
+  segments:
+  - c36.s09.p01
+  lines:
+  - 214
+  sample_sentence: 20世纪初，新的平面设计风格的主要模范为《晨星》和《白桦》等小杂志。
+  mentions: 1
+  status: candidate
+  figures: []
+- name: 艺术总监坂田俊雄（Kataoka Toshiro）和设计师井上茂（Inoue Mokuda）
+  name_en: ''
+  names_in_text:
+  - 艺术总监坂田俊雄（Kataoka Toshiro）和设计师井上茂（Inoue Mokuda）
+  type_hint: work
+  hint_by:
+  - 图版图36.06
+  segments: []
+  lines:
+  - 281
+  sample_sentence: 艺术总监坂田俊雄（Kataoka Toshiro）和设计师井上茂（Inoue Mokuda），赤玉波特酒（Akadama Port），海报，1922 年。
+  mentions: 1
+  status: candidate
+  figures:
+  - 图36.06
+- name: 艾琳·格瑞
+  name_en: Eileen Gray
+  names_in_text:
+  - 艾琳·格瑞
+  - Eileen Gray
+  type_hint: person
+  hint_by:
+  - 中文名+括号英文名
+  segments:
+  - c36.s03.p02
+  lines:
+  - 33
+  sample_sentence: 20世纪20年代，漆器工艺师菅原（Sugawara Seizo）、艾琳·格瑞（Eileen Gray）教授和让·杜南（Jean Dunand）致力于如何将漆技术
+  mentions: 1
+  status: candidate
+  figures: []
+- name: 药学专家金閔丈夫
+  name_en: Kanaseki Takeo
+  names_in_text:
+  - 药学专家金閔丈夫
+  - Kanaseki Takeo
+  type_hint: person
+  hint_by:
+  - 中文名+括号英文名+生卒年1897—1983
+  segments:
+  - c36.s14.p15
+  lines:
+  - 475
+  sample_sentence: 日本侵占台湾后，1908年在台湾当地建立了博物馆，开始将其收集的一系列民族艺术品进行分类。
+  mentions: 1
+  status: candidate
+  figures: []
+- name: 莳绘技术
+  name_en: ''
+  names_in_text:
+  - 莳绘技术
+  type_hint: procedure
+  hint_by:
+  - 词尾「技术」
+  segments:
+  - c36.s03.p04
+  lines:
+  - 37
+  sample_sentence: 但松田冈依旧从属于无相团体，并成为并木（Namiki）制造公司的艺术总监，他开发了一系列漆艺钢笔，并在全世界范围内推出。
+  mentions: 1
+  status: candidate
+  figures: []
+- name: 藤岛
+  name_en: ''
+  names_in_text:
+  - 藤岛
+  type_hint: work
+  hint_by:
+  - 图版图36.03
+  segments: []
+  lines:
+  - 233
+  sample_sentence: 藤岛，《纠缠的头发》封面，1901 年。
+  mentions: 1
+  status: candidate
+  figures:
+  - 图36.03
+- name: 藤岛武二
+  name_en: Fujishima Takeji
+  names_in_text:
+  - 藤岛武二
+  - Fujishima Takeji
+  type_hint: person
+  hint_by:
+  - 中文名+括号英文名
+  segments:
+  - c36.s09.p02
+  lines:
+  - 227
+  sample_sentence: 1905年，藤岛武二（Fujishima Takeji）去欧洲继续艺术学习之路前，他是一名书本封面设计师，主要是为女性诗人谢野晶子（Yosano Akiko）设
+  mentions: 1
+  status: candidate
+  figures: []
+- name: 西式感
+  name_en: ''
+  names_in_text:
+  - 西式感
+  type_hint: term
+  hint_by:
+  - 引号内术语
+  segments:
+  - c36.s05.p04
+  lines:
+  - 100
+  sample_sentence: 1906年，三越百货聘请草井由一（Hayashi Kohei，生卒不详）为其室内设计师，继而成为第一家拥有室内设计师的百货商场。
+  mentions: 1
+  status: candidate
+  figures: []
+- name: 西方技术
+  name_en: ''
+  names_in_text:
+  - 西方技术
+  type_hint: procedure
+  hint_by:
+  - 词尾「技术」
+  segments:
+  - c36.s16.p03
+  lines:
+  - 561
+  sample_sentence: 与少量的日本工业设计参考材料相比，讲述 日本工业化进程的文献数量要多得多。
+  mentions: 1
+  status: candidate
+  figures: []
+- name: 西门子
+  name_en: Siemens
+  names_in_text:
+  - 西门子
+  - Siemens
+  type_hint: term
+  hint_by:
+  - 中文名+括号英文名
+  segments:
+  - c36.s01.p04
+  lines:
+  - 13
+  sample_sentence: 日本财阀的控制领域主要集中于重工业和军事技术，而维持国内日常生活的消费品大多都由小公司生产，这一点非常不同于美国和欧洲。
+  mentions: 1
+  status: candidate
+  figures: []
+- name: 视觉技术
+  name_en: ''
+  names_in_text:
+  - 视觉技术
+  type_hint: procedure
+  hint_by:
+  - 词尾「技术」
+  segments:
+  - c36.s09.p01
+  lines:
+  - 214
+  sample_sentence: 20世纪初，新的平面设计风格的主要模范为《晨星》和《白桦》等小杂志。
+  mentions: 1
+  status: candidate
+  figures: []
+- name: 许多工业
+  name_en: ''
+  names_in_text:
+  - 许多工业
+  type_hint: procedure
+  hint_by:
+  - 词尾「工业」
+  segments:
+  - c36.s14.p23
+  lines:
+  - 500
+  sample_sentence: 为了提高台湾制品的质量，当时的统治当局组织了许多工业设计展览会。
+  mentions: 1
+  status: candidate
+  figures: []
+- name: 设计师记者川本优子
+  name_en: Kuwasawa Yoko
+  names_in_text:
+  - 设计师记者川本优子
+  - Kuwasawa Yoko
+  type_hint: person
+  hint_by:
+  - 中文名+括号英文名+生卒年1916—1977
+  segments:
+  - c36.s04.p17
+  lines:
+  - 75
+  sample_sentence: 1931年，基于包豪斯的创校原则，设计师川喜田七郎（1902—1975）在东京开办了一个短期的私人学校，名为新建筑工业艺术大学（Shin-kenchiku-Ko
+  mentions: 1
+  status: candidate
+  figures: []
+- name: 设计教育家木桧恕一
+  name_en: Kogure Joich
+  names_in_text:
+  - 设计教育家木桧恕一
+  - Kogure Joich
+  type_hint: person
+  hint_by:
+  - 中文名+括号英文名
+  segments:
+  - c36.s05.p14
+  lines:
+  - 120
+  sample_sentence: 历史学家藤原浩（Kashiwagi Hiroshi）指出，私人企业和政府同样都是改革运动的倡导者。
+  mentions: 1
+  status: candidate
+  figures: []
+- name: 设计教育者福田正一
+  name_en: Fukuchi Mataichi
+  names_in_text:
+  - 设计教育者福田正一
+  - Fukuchi Mataichi
+  type_hint: person
+  hint_by:
+  - 中文名+括号英文名+生卒年1862—1909
+  segments:
+  - c36.s03.p01
+  lines:
+  - 31
+  sample_sentence: 19世纪末期，一些日本艺术家和工艺师开始对西方的绘画和装饰艺术感兴趣。
+  mentions: 1
+  status: candidate
+  figures: []
+- name: 设计新时代
+  name_en: ''
+  names_in_text:
+  - 设计新时代
+  type_hint: term
+  hint_by:
+  - 词尾「时代」
+  segments:
+  - c36.s16.p04
+  lines:
+  - 563
+  sample_sentence: 讨论这一话题的书籍包括1853—1964版的伊恩·布鲁马的《日本发明》，里德·达尔蒙的《日本制造》，艾马尔·拉希的《日本现代主义》，杰基·梦希思的《现代男孩，现
+  mentions: 1
+  status: candidate
+  figures: []
+- name: 设计问题25
+  name_en: ''
+  names_in_text:
+  - 设计问题25
+  type_hint: term
+  hint_by:
+  - 引号内术语
+  segments:
+  - c36.s16.p06
+  lines:
+  - 567
+  sample_sentence: 在室内设计方面，理查德·桑顿的《日本室内设计精神》是极其重要的一部参考文献。
+  mentions: 1
+  status: candidate
+  figures: []
+- name: 诗人萩原恭次郎
+  name_en: Hagiwara Kyojiro
+  names_in_text:
+  - 诗人萩原恭次郎
+  - Hagiwara Kyojiro
+  type_hint: person
+  hint_by:
+  - 中文名+括号英文名+生卒年1899—1938
+  segments:
+  - c36.s12.p01
+  lines:
+  - 348
+  sample_sentence: 20世纪20年代和30年代期间，从法国的立体主义和未来主义到德国的表达主义、达达主义和苏维埃的结构主义，日本艺术家积极地参与到欧洲前卫运动中。
+  mentions: 1
+  status: candidate
+  figures: []
+- name: 诺滕
+  name_en: Noten
+  names_in_text:
+  - 诺滕
+  - Noten
+  type_hint: term
+  hint_by:
+  - 中文名+括号英文名
+  segments:
+  - c36.s02.p02
+  lines:
+  - 23
+  sample_sentence: 1911年，农业部和商业部部长Makino Nobuaki（1861—1949）提出了一项加快日本工业品市场化的提案，以促进日本对外出口。
+  mentions: 1
+  status: candidate
+  figures: []
+- name: 资本文化
+  name_en: ''
+  names_in_text:
+  - 资本文化
+  type_hint: procedure
+  hint_by:
+  - 词尾「文化」
+  segments:
+  - c36.s16.p04
+  lines:
+  - 563
+  sample_sentence: 讨论这一话题的书籍包括1853—1964版的伊恩·布鲁马的《日本发明》，里德·达尔蒙的《日本制造》，艾马尔·拉希的《日本现代主义》，杰基·梦希思的《现代男孩，现
+  mentions: 1
+  status: candidate
+  figures: []
+- name: 资生堂摄影师井深亮
+  name_en: Ibuka Akira
+  names_in_text:
+  - 资生堂摄影师井深亮
+  - Ibuka Akira
+  type_hint: person
+  hint_by:
+  - 中文名+括号英文名
+  segments:
+  - c36.s11.p10
+  lines:
+  - 319
+  sample_sentence: 福原信三首次聘用的设计师是艺术家矢部季（Yabe Sue，生卒不详），他于1917年加入资生堂公司直到1925年离职。
+  mentions: 1
+  status: candidate
+  figures: []
+- name: 过商工部复兴工业
+  name_en: ''
+  names_in_text:
+  - 过商工部复兴工业
+  type_hint: procedure
+  hint_by:
+  - 词尾「工业」
+  segments:
+  - c36.s04.p05
+  lines:
+  - 51
+  sample_sentence: 工业艺术研究所最初成立于日本北部城市仙 台市，1930年迁往东京。
+  mentions: 1
+  status: candidate
+  figures: []
+- name: 速地吸收西方技术
+  name_en: ''
+  names_in_text:
+  - 速地吸收西方技术
+  type_hint: procedure
+  hint_by:
+  - 词尾「技术」
+  segments:
+  - c36.s07.p01
+  lines:
+  - 140
+  sample_sentence: 如果说日本的中小型工业发展进程比西方批量生产的现代技术发展缓慢，那么在明治时代晚期，钢铁化工生产等重工业大企业则迅速地吸收西方技术，到20世纪初期已大大地减少了
+  mentions: 1
+  status: candidate
+  figures: []
+- name: 造商遭遇艰难时期
+  name_en: ''
+  names_in_text:
+  - 造商遭遇艰难时期
+  type_hint: term
+  hint_by:
+  - 词尾「时期」
+  segments:
+  - c36.s07.p16
+  lines:
+  - 170
+  sample_sentence: 20世纪20年代期间，日本汽车制造商遭遇艰难时期。
+  mentions: 1
+  status: candidate
+  figures: []
+- name: 部工业航空局部门主管吉野信次
+  name_en: Yoshino Shinji
+  names_in_text:
+  - 部工业航空局部门主管吉野信次
+  - Yoshino Shinji
+  type_hint: person
+  hint_by:
+  - 中文名+括号英文名+生卒年1888—1971
+  segments:
+  - c36.s04.p02
+  lines:
+  - 45
+  sample_sentence: 786 交给了商工部（MCI）。
+  mentions: 1
+  status: candidate
+  figures: []
+- name: 重工业发展总公司
+  name_en: ''
+  names_in_text:
+  - 重工业发展总公司
+  type_hint: term
+  hint_by:
+  - 引号内术语
+  segments:
+  - c36.s14.p05
+  lines:
+  - 455
+  sample_sentence: 重新定义为日本工业的发展基地，一大批的工业实施计划被制定并吸引了大批的日本企业。
+  mentions: 1
+  status: candidate
+  figures: []
+- name: 野岛
+  name_en: ''
+  names_in_text:
+  - 野岛
+  type_hint: place
+  hint_by:
+  - 地名后缀「岛」
+  segments:
+  - c36.s13.p09
+  lines:
+  - 411
+  sample_sentence: 1932年，受摄影展会的影响，一批摄影家和批判评论家成立了《古贺》摄影周刊，通过此报刊的文章及其发表的摄影图片，日本的新摄影前进了一步。
+  mentions: 1
+  status: candidate
+  figures: []
+- name: 金属工艺师内藤春治
+  name_en: Naito Haruji
+  names_in_text:
+  - 金属工艺师内藤春治
+  - Naito Haruji
+  type_hint: person
+  hint_by:
+  - 中文名+括号英文名+生卒年1895—1979
+  segments:
+  - c36.s03.p03
+  lines:
+  - 35
+  sample_sentence: 1925年艺术博览会上的日本馆展馆设计处处诠释着巴黎新现代风格的设计。
+  mentions: 1
+  status: candidate
+  figures: []
+- name: 金瑞沙
+  name_en: ''
+  names_in_text:
+  - 金瑞沙
+  type_hint: term
+  hint_by:
+  - 引号内术语
+  segments:
+  - c36.s13.p03
+  lines:
+  - 399
+  sample_sentence: 到20世纪20年代中期，摄影开始撼动插画与图标在广告中的地位。
+  mentions: 1
+  status: candidate
+  figures: []
+- name: 阪第五届全国工业
+  name_en: ''
+  names_in_text:
+  - 阪第五届全国工业
+  type_hint: procedure
+  hint_by:
+  - 词尾「工业」
+  segments:
+  - c36.s03.p01
+  lines:
+  - 31
+  sample_sentence: 19世纪末期，一些日本艺术家和工艺师开始对西方的绘画和装饰艺术感兴趣。
+  mentions: 1
+  status: candidate
+  figures: []
+- name: 附属岛
+  name_en: ''
+  names_in_text:
+  - 附属岛
+  type_hint: place
+  hint_by:
+  - 地名后缀「岛」
+  segments:
+  - c36.s14.p01
+  lines:
+  - 443
+  sample_sentence: 1869年合并北海道及10年后合并琉球群岛，日本开始创建海外王国基地，此时的基地成长比较温和，在面积上没有触犯任何欧洲国家的权利。
+  mentions: 1
+  status: candidate
+  figures: []
+- name: 靖国丸
+  name_en: Yasukuni-maru
+  names_in_text:
+  - 靖国丸
+  - Yasukuni-maru
+  type_hint: term
+  hint_by:
+  - 中文名+括号英文名
+  segments:
+  - c36.s03.p03
+  lines:
+  - 35
+  sample_sentence: 1925年艺术博览会上的日本馆展馆设计处处诠释着巴黎新现代风格的设计。
+  mentions: 1
+  status: candidate
+  figures: []
+- name: 韩国工业
+  name_en: ''
+  names_in_text:
+  - 韩国工业
+  type_hint: procedure
+  hint_by:
+  - 词尾「工业」
+  segments:
+  - c36.s14.p30
+  lines:
+  - 514
+  sample_sentence: 经济学家艾图·克里认为，日本对韩国工业发展的推动在殖民历史上是前所未有的。
+  mentions: 1
+  status: candidate
+  figures: []
+- name: 须贺海军航空技术
+  name_en: ''
+  names_in_text:
+  - 须贺海军航空技术
+  type_hint: procedure
+  hint_by:
+  - 词尾「技术」
+  segments:
+  - c36.s07.p24
+  lines:
+  - 186
+  sample_sentence: 另一类就是雄心勃勃的航空工程师创立的公司或是从事其他领域的公司。
+  mentions: 1
+  status: candidate
+  figures: []
+- name: 飞行员制笔公司
+  name_en: Pilot Pen Company
+  names_in_text:
+  - 飞行员制笔公司
+  - Pilot Pen Company
+  type_hint: person
+  hint_by:
+  - 中文名+括号英文名
+  segments:
+  - c36.s03.p04
+  lines:
+  - 37
+  sample_sentence: 但松田冈依旧从属于无相团体，并成为并木（Namiki）制造公司的艺术总监，他开发了一系列漆艺钢笔，并在全世界范围内推出。
+  mentions: 1
+  status: candidate
+  figures: []
+- name: 马沃
+  name_en: Mavo
+  names_in_text:
+  - 马沃
+  - Mavo
+  type_hint: term
+  hint_by:
+  - 中文名+括号英文名
+  segments:
+  - c36.s12.p01
+  lines:
+  - 348
+  sample_sentence: 20世纪20年代和30年代期间，从法国的立体主义和未来主义到德国的表达主义、达达主义和苏维埃的结构主义，日本艺术家积极地参与到欧洲前卫运动中。
+  mentions: 1
+  status: candidate
+  figures: []
+- name: 高岛
+  name_en: ''
+  names_in_text:
+  - 高岛
+  type_hint: place
+  hint_by:
+  - 地名后缀「岛」
+  segments:
+  - c36.s05.p05
+  lines:
+  - 102
+  sample_sentence: 1910年，三越百货开始生产自主品牌的家具。
+  mentions: 1
+  status: candidate
+  figures: []
+- name: 高效
+  name_en: ''
+  names_in_text:
+  - 高效
+  type_hint: term
+  hint_by:
+  - 引号内术语
+  segments:
+  - c36.s05.p11
+  lines:
+  - 114
+  sample_sentence: 在 1917 年的 “高效” 活动中，《女性指南》出台计划，意欲将两个厨房整合成一个高效工作台。
+  mentions: 1
+  status: candidate
+  figures: []
+- name: 高村丰周
+  name_en: Takamura Toyochika
+  names_in_text:
+  - 高村丰周
+  - Takamura Toyochika
+  type_hint: person
+  hint_by:
+  - 中文名+括号英文名+生卒年1890—1972
+  segments:
+  - c36.s03.p03
+  lines:
+  - 35
+  sample_sentence: 1925年艺术博览会上的日本馆展馆设计处处诠释着巴黎新现代风格的设计。
+  mentions: 1
+  status: candidate
+  figures: []
+- name: 高科技地区
+  name_en: ''
+  names_in_text:
+  - 高科技地区
+  type_hint: place
+  hint_by:
+  - 地名后缀「地区」
+  segments:
+  - c36.s02.p03
+  lines:
+  - 25
+  sample_sentence: 相比之下，出口什么东西成为了大正时代官员们考虑的核心问题。
+  mentions: 1
+  status: candidate
+  figures: []

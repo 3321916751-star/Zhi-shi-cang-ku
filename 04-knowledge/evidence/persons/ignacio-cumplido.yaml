@@ -1,0 +1,46 @@
+# 证据表 · ignacio-cumplido
+# 生成：scripts/build_evidence.py（evidence_id / source_id / source_span / original_quote 不要手改）
+# 手填：field =「<字段组>/<项目>」，claim_scope = 五级之一
+# 空 field 或空 claim_scope 视为未登记，check_evidence.py 报 E。
+schema_version: 1
+kind: evidence-table
+ku_id: persons/ignacio-cumplido.md
+ku_type: person
+doc_id: ch15-other-industrialization
+independence_group: book_ch15-other-industrialization
+evidence:
+- evidence_id: evd-ignacio-cumplido-001
+  field: 题名/中文名
+  source_id: ch15-other-industrialization
+  source_span: L41
+  original_quote: 墨西哥人伊格纳西奥·甘布里多（Ignacio Cumplido, 1811—1887年）见证了这些服务于城市客户的印刷商的方法和品位。
+  claim_scope: basic_fact
+  accessed_date: null
+- evidence_id: evd-ignacio-cumplido-002
+  field: 创作过程/开业
+  source_id: ch15-other-industrialization
+  source_span: L41
+  original_quote: 甘布里多来自于瓜达拉哈拉，于1832年开始在墨西哥城作印刷商。
+  claim_scope: basic_fact
+  accessed_date: null
+- evidence_id: evd-ignacio-cumplido-003
+  field: 创作过程/采购
+  source_id: ch15-other-industrialization
+  source_span: L41
+  original_quote: 为备足字盘，他多次去欧洲等国购买字体和装饰图案，尤其是法国和英国。
+  claim_scope: basic_fact
+  accessed_date: null
+- evidence_id: evd-ignacio-cumplido-004
+  field: 创作过程/墨西哥专辑
+  source_id: ch15-other-industrialization
+  source_span: L43
+  original_quote: 在甘氏编辑出版的1849年《墨西哥专辑》(El Album Mexicano，图15.01)中，他将多种装饰字体呈现在页面上，两边饰以站在基座上的纪念碑式人像，他们托着花丛，形成边框的拱顶。
+  claim_scope: basic_fact
+  accessed_date: null
+- evidence_id: evd-ignacio-cumplido-005
+  field: 创作过程/风格
+  source_id: ch15-other-industrialization
+  source_span: L45
+  original_quote: 这体现在他对于装饰性边框有节制的使用上，体现在更多留白的运用上，也体现在免除了装饰元素字体的选用上。
+  claim_scope: basic_fact
+  accessed_date: null

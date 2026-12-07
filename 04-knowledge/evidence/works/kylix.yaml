@@ -1,0 +1,53 @@
+# 证据表 · kylix
+# 生成：scripts/build_evidence.py（evidence_id / source_id / source_span / original_quote 不要手改）
+# 手填：field =「<字段组>/<项目>」，claim_scope = 五级之一
+# 空 field 或空 claim_scope 视为未登记，check_evidence.py 报 E。
+schema_version: 1
+kind: evidence-table
+ku_id: works/kylix.md
+ku_type: work
+doc_id: ch03-classical-byzantine
+independence_group: book_ch03-classical-byzantine
+evidence:
+- evidence_id: evd-kylix-001
+  field: 评价与研究/图版用途
+  source_id: ch03-classical-byzantine
+  source_span: L26
+  original_quote: 除了雕刻家，希腊文化中另一重要的视觉形象创造者是陶艺画家。
+  claim_scope: source_claim
+  accessed_date: null
+- evidence_id: evd-kylix-002
+  field: 创作过程/绘制方式
+  source_id: ch03-classical-byzantine
+  source_span: L26
+  original_quote: 他们根据常规在陶土花瓶上创作图像。
+  claim_scope: source_claim
+  accessed_date: null
+- evidence_id: evd-kylix-003
+  field: 基本信息/器形
+  source_id: ch03-classical-byzantine
+  source_span: L26
+  original_quote: 这其中，双耳瓶是一个带有凸起把手的大体量圆形贮存容器（彩图4）；大酒壶是一个像水壶一样的容器，底部为圆形，瓶颈处较薄且有壶口；基里克斯（kylix）是一种颈短面宽的水杯（图3.01）。
+  claim_scope: basic_fact
+  accessed_date: null
+- evidence_id: evd-kylix-004
+  field: 创作者/署名惯例
+  source_id: ch03-classical-byzantine
+  source_span: L26
+  original_quote: 陶艺家及画家通常会在容器上署名，有时他们是同一个人，例如埃克塞基亚斯（Exekias）既是陶艺家也是画家，而其他人如欧弗洛尼奥斯（Euphronios）或用首字母缩写A.D.的只是画家。
+  claim_scope: source_claim
+  accessed_date: null
+- evidence_id: evd-kylix-005
+  field: 基本信息/年代
+  source_id: ch03-classical-byzantine
+  source_span: L34
+  original_quote: 图 3.01：希腊雅典赤陶基里克斯（水杯），杯面显示一个马厩的场景，马厩内有四匹马及两名骑手，约公元前 540 年。作者为画家阿玛西斯（Amasis）。
+  claim_scope: basic_fact
+  accessed_date: null
+- evidence_id: evd-kylix-006
+  field: 版本与存世/收藏
+  source_id: ch03-classical-byzantine
+  source_span: L38
+  original_quote: 版权信息：The Metropolitan Museum of Art, Gift of Norbert Schimmel Trust, 1989 (1989.281.62)
+  claim_scope: bibliographic_fact
+  accessed_date: null

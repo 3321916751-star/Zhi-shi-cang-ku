@@ -1,0 +1,32 @@
+# 证据表 · times-new-roman
+# 生成：scripts/build_evidence.py（evidence_id / source_id / source_span / original_quote 不要手改）
+# 手填：field =「<字段组>/<项目>」，claim_scope = 五级之一
+# 空 field 或空 claim_scope 视为未登记，check_evidence.py 报 E。
+schema_version: 1
+kind: evidence-table
+ku_id: works/times-new-roman.md
+ku_type: work
+doc_id: ch23-britain
+independence_group: book_ch23-britain
+evidence:
+- evidence_id: evd-times-new-roman-001
+  field: 基本信息/设计
+  source_id: ch23-britain
+  source_span: L364
+  original_quote: 当1929年他开始在《泰晤士报》当顾问的时候，他对报纸的印刷和布局进行了批评，在这个过程中他设计了一种新的字体，即新罗马字体（图23.17），这一新的字体很大程度上受到一种早期“Plantin”印刷体的影响。
+  claim_scope: basic_fact
+  accessed_date: null
+- evidence_id: evd-times-new-roman-002
+  field: 基本信息/采用
+  source_id: ch23-britain
+  source_span: L372
+  original_quote: 纳公司却让这种字体获得更广泛的用处。
+  claim_scope: basic_fact
+  accessed_date: null
+- evidence_id: evd-times-new-roman-003
+  field: 评价与研究/定位
+  source_id: ch23-britain
+  source_span: L372
+  original_quote: 这种字体在市场上很受欢迎，很是满足了现代字体的需求，却又植根于传统字体。
+  claim_scope: basic_fact
+  accessed_date: null

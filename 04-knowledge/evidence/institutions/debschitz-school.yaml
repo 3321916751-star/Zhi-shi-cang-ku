@@ -1,0 +1,46 @@
+# 证据表 · debschitz-school
+# 生成：scripts/build_evidence.py（evidence_id / source_id / source_span / original_quote 不要手改）
+# 手填：field =「<字段组>/<项目>」，claim_scope = 五级之一
+# 空 field 或空 claim_scope 视为未登记，check_evidence.py 报 E。
+schema_version: 1
+kind: evidence-table
+ku_id: institutions/debschitz-school.md
+ku_type: institution
+doc_id: ch12-art-nouveau
+independence_group: book_ch12-art-nouveau
+evidence:
+- evidence_id: evd-debschitz-school-001
+  field: 题名/中文名
+  source_id: ch12-art-nouveau
+  source_span: L437
+  original_quote: 1902年，奥布里斯特与一位教育家威廉·凡·德布茨（Wilhelm von Debschitz, 1871—1948年）一起成立了一所应用艺术学校，后来被称作“德布茨学校”（Debschitz School），虽然它的正式名字是“应用艺术和美术教学与实验工作室”（Lehr-und Versuch Ateliers für Angewandte und Freie Kunst）。
+  claim_scope: basic_fact
+  accessed_date: null
+- evidence_id: evd-debschitz-school-002
+  field: 创作过程/目标
+  source_id: ch12-art-nouveau
+  source_span: L437
+  original_quote: 它或许是德国第一个质疑国家专门化专业体系的学校，它的目标是建立艺术和商业世界之间的联系。
+  claim_scope: source_claim
+  accessed_date: null
+- evidence_id: evd-debschitz-school-003
+  field: 创作过程/推广
+  source_id: ch12-art-nouveau
+  source_span: L437
+  original_quote: 作为校长的凡·德布茨设法开办商店和业务以推销并出售他的学生们的作 品。
+  claim_scope: basic_fact
+  accessed_date: null
+- evidence_id: evd-debschitz-school-004
+  field: 创作过程/课程
+  source_id: ch12-art-nouveau
+  source_span: L437
+  original_quote: 与在它之后几年出现的包豪斯（Bauhaus）相似，所有学生被要求学习初步课程，然后进入更专业的高级课程，如绘画、平面艺术、室内设计以及金属工艺、纺织、木工艺陶瓷和摄影。
+  claim_scope: basic_fact
+  accessed_date: null
+- evidence_id: evd-debschitz-school-005
+  field: 评价与研究/定位
+  source_id: ch12-art-nouveau
+  source_span: L437
+  original_quote: 学校鼓励学生尽可能多地到吸引他们的工作室中操作，这种工作室课程后来对德国的许多学校都有影响。
+  claim_scope: source_claim
+  accessed_date: null

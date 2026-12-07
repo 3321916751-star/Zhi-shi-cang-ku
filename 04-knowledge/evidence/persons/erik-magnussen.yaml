@@ -1,0 +1,46 @@
+# 证据表 · erik-magnussen
+# 生成：scripts/build_evidence.py（evidence_id / source_id / source_span / original_quote 不要手改）
+# 手填：field =「<字段组>/<项目>」，claim_scope = 五级之一
+# 空 field 或空 claim_scope 视为未登记，check_evidence.py 报 E。
+schema_version: 1
+kind: evidence-table
+ku_id: persons/erik-magnussen.md
+ku_type: person
+doc_id: ch28-united-states
+independence_group: book_ch28-united-states
+evidence:
+- evidence_id: evd-erik-magnussen-001
+  field: 创作过程/纽约
+  source_id: ch28-united-states
+  source_span: L119
+  original_quote: 1925年，丹麦的一位自学成才的银匠埃里克·马格努森（Erik Magnussen, 1884—1960）来到纽约，在戈勒姆银器公司（Gorham Silver Company）短暂担任美术总监，这家公司以传统的美国殖民地风格的保守设计而闻名。
+  claim_scope: basic_fact
+  accessed_date: null
+- evidence_id: evd-erik-magnussen-002
+  field: 创作过程/咖啡具
+  source_id: ch28-united-states
+  source_span: L119
+  original_quote: 马格努森不同于戈勒姆公司的其他设计师，他以现代主义 风格设计产品，并且特别值得一提的是他的一款抛光银质多面方形咖啡具，他称之为“曼哈顿的光影”。
+  claim_scope: basic_fact
+  accessed_date: null
+- evidence_id: evd-erik-magnussen-003
+  field: 创作过程/咖啡具
+  source_id: ch28-united-states
+  source_span: L119
+  original_quote: 这套咖啡具按照马格努森的风格设计，受立体主义的强烈影响，这使一些美国批评家将其归为一种“曲折的现代主义”。
+  claim_scope: basic_fact
+  accessed_date: null
+- evidence_id: evd-erik-magnussen-004
+  field: 创作过程/离开
+  source_id: ch28-united-states
+  source_span: L119
+  original_quote: 然而在戈勒姆公司的文化中，其他一些设计师反对马格努森的现代主义的感觉，1929年他离开那里开始自己创业。
+  claim_scope: basic_fact
+  accessed_date: null
+- evidence_id: evd-erik-magnussen-005
+  field: 创作过程/离开
+  source_id: ch28-united-states
+  source_span: L119
+  original_quote: 1939年马格努森回到丹麦，二战后作为一名珠宝设计师闻名于世。
+  claim_scope: basic_fact
+  accessed_date: null

@@ -1,0 +1,39 @@
+# 证据表 · ford-river-rouge
+# 生成：scripts/build_evidence.py（evidence_id / source_id / source_span / original_quote 不要手改）
+# 手填：field =「<字段组>/<项目>」，claim_scope = 五级之一
+# 空 field 或空 claim_scope 视为未登记，check_evidence.py 报 E。
+schema_version: 1
+kind: evidence-table
+ku_id: places/ford-river-rouge.md
+ku_type: place
+doc_id: ch28-united-states
+independence_group: book_ch28-united-states
+evidence:
+- evidence_id: evd-ford-river-rouge-001
+  field: 创作过程/理念
+  source_id: ch28-united-states
+  source_span: L468
+  original_quote: 他是一位垂直整合的大师，擅长协调制造和销售产品所需的所有要素，并且将这一点体现在建造他的巨型的红河工厂上。
+  claim_scope: basic_fact
+  accessed_date: null
+- evidence_id: evd-ford-river-rouge-002
+  field: 创作过程/规模
+  source_id: ch28-united-states
+  source_span: L468
+  original_quote: 它是一家巨大的企业，包括93栋建筑，占地1英里长，1.5英里宽。
+  claim_scope: basic_fact
+  accessed_date: null
+- evidence_id: evd-ford-river-rouge-003
+  field: 创作过程/规模
+  source_id: ch28-united-states
+  source_span: L468
+  original_quote: 为了运输这个巨大综合建筑群所需的材料，福特铺设了120多英里的传送带、100英里的铁轨以及15英里的公路。
+  claim_scope: basic_fact
+  accessed_date: null
+- evidence_id: evd-ford-river-rouge-004
+  field: 创作过程/建筑
+  source_id: ch28-united-states
+  source_span: L468
+  original_quote: 公司擅长工业建筑的建筑师阿尔伯特·卡恩（Albert Kahn, 1869—1942）设计了大部分工厂建筑，使用钢筋混凝土替代了当时许多工厂结构使用的木材。
+  claim_scope: basic_fact
+  accessed_date: null

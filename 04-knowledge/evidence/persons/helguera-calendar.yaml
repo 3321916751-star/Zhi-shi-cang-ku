@@ -1,0 +1,25 @@
+# 证据表 · helguera-calendar
+# 生成：scripts/build_evidence.py（evidence_id / source_id / source_span / original_quote 不要手改）
+# 手填：field =「<字段组>/<项目>」，claim_scope = 五级之一
+# 空 field 或空 claim_scope 视为未登记，check_evidence.py 报 E。
+schema_version: 1
+kind: evidence-table
+ku_id: persons/helguera-calendar.md
+ku_type: person
+doc_id: ch29-latin-america-caribbean
+independence_group: book_ch29-latin-america-caribbean
+evidence:
+- evidence_id: evd-helguera-calendar-001
+  field: 基本信息/身份
+  source_id: ch29-latin-america-caribbean
+  source_span: L316
+  original_quote: 埃尔格拉，这位最受欢迎的日历画家，出生于墨西哥，在西班牙长大。
+  claim_scope: basic_fact
+  accessed_date: null
+- evidence_id: evd-helguera-calendar-002
+  field: 创作过程/生涯
+  source_id: ch29-latin-america-caribbean
+  source_span: L316
+  original_quote: 1936年西班牙内战爆发时，他回到家乡，并展开了自己作为一名杰出日历艺术家的职业生涯，直到20世纪60年代日历销量下滑为止。
+  claim_scope: basic_fact
+  accessed_date: null

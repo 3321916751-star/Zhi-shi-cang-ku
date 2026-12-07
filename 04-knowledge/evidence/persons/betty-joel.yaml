@@ -1,0 +1,32 @@
+# 证据表 · betty-joel
+# 生成：scripts/build_evidence.py（evidence_id / source_id / source_span / original_quote 不要手改）
+# 手填：field =「<字段组>/<项目>」，claim_scope = 五级之一
+# 空 field 或空 claim_scope 视为未登记，check_evidence.py 报 E。
+schema_version: 1
+kind: evidence-table
+ku_id: persons/betty-joel.md
+ku_type: person
+doc_id: ch23-britain
+independence_group: book_ch23-britain
+evidence:
+- evidence_id: evd-betty-joel-001
+  field: 基本信息/身份
+  source_id: ch23-britain
+  source_span: L140
+  original_quote: 按照法国室内装饰的路子，贝蒂·乔尔（Betty Joel, 1894—1985）设计了更多的奢侈家具。
+  claim_scope: basic_fact
+  accessed_date: null
+- evidence_id: evd-betty-joel-002
+  field: 创作过程/材料
+  source_id: ch23-britain
+  source_span: L140
+  original_quote: 她尤其喜欢利用殖民国家的带有异国情调的木头进行自己的设计，不过同时也使用铬合金与玻璃。
+  claim_scope: basic_fact
+  accessed_date: null
+- evidence_id: evd-betty-joel-003
+  field: 创作过程/产品
+  source_id: ch23-britain
+  source_span: L140
+  original_quote: 乔尔还设计几何主题的地毯、收音机和其他相关的产品。
+  claim_scope: basic_fact
+  accessed_date: null

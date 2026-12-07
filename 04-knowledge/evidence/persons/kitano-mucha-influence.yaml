@@ -1,0 +1,25 @@
+# 证据表 · kitano-mucha-influence
+# 生成：scripts/build_evidence.py（evidence_id / source_id / source_span / original_quote 不要手改）
+# 手填：field =「<字段组>/<项目>」，claim_scope = 五级之一
+# 空 field 或空 claim_scope 视为未登记，check_evidence.py 报 E。
+schema_version: 1
+kind: evidence-table
+ku_id: persons/kitano-mucha-influence.md
+ku_type: person
+doc_id: ch36-asia-japan
+independence_group: book_ch36-asia-japan
+evidence:
+- evidence_id: evd-kitano-mucha-influence-001
+  field: 创作过程/影响
+  source_id: ch36-asia-japan
+  source_span: L214
+  original_quote: 在神户的外销产品展览会中，穆夏对画家兼版画家的北野（Tsunetomi Kitano, 1880—1947）的平版海报设计产生了显著的影响。
+  claim_scope: basic_fact
+  accessed_date: null
+- evidence_id: evd-kitano-mucha-influence-002
+  field: 创作过程/作品
+  source_id: ch36-asia-japan
+  source_span: L214
+  original_quote: 他曾经绘画了一幅穆夏似的日本女子，身着轻盈的薄纱礼服，飘浮在神户港口上空，并用花边装饰图画（彩图78）。
+  claim_scope: basic_fact
+  accessed_date: null

@@ -1,0 +1,46 @@
+# 证据表 · augustus-pugin
+# 生成：scripts/build_evidence.py（evidence_id / source_id / source_span / original_quote 不要手改）
+# 手填：field =「<字段组>/<项目>」，claim_scope = 五级之一
+# 空 field 或空 claim_scope 视为未登记，check_evidence.py 报 E。
+schema_version: 1
+kind: evidence-table
+ku_id: persons/augustus-pugin.md
+ku_type: person
+doc_id: ch09-exhibitions-britain
+independence_group: book_ch09-exhibitions-britain
+evidence:
+- evidence_id: evd-augustus-pugin-001
+  field: 创作过程/主张
+  source_id: ch09-exhibitions-britain
+  source_span: L52
+  original_quote: 制造商们倾向于以装饰的手法使用复兴风格，建筑师奥古斯塔斯·威尔比·诺斯摩尔·普金（Augustus Welby Northmore Pugin, 1812—1852年）却提倡哥特风格的整体回归，原因是他认为从高耸的哥特式天主教堂提炼出的建筑形式蕴藏着精神内涵，这种形式与内涵之间的联系很早就存在，且至今不变。
+  claim_scope: source_claim
+  accessed_date: null
+- evidence_id: evd-augustus-pugin-002
+  field: 创作过程/主张
+  source_id: ch09-exhibitions-britain
+  source_span: L59
+  original_quote: 相反，普金强调的是建筑结构的重要性，并且主张装饰应被用来丰富结构而不是简单充当装饰的功能。
+  claim_scope: source_claim
+  accessed_date: null
+- evidence_id: evd-augustus-pugin-003
+  field: 创作过程/宗教
+  source_id: ch09-exhibitions-britain
+  source_span: L59
+  original_quote: 1835年，普金加入天主教，他穷尽其职业生涯致力于创造出能够表达出中世纪般强烈信念的设计，且不仅仅限于教堂建筑，装饰品和家具也力求有所体现。
+  claim_scope: basic_fact
+  accessed_date: null
+- evidence_id: evd-augustus-pugin-004
+  field: 创作过程/作品
+  source_id: ch09-exhibitions-britain
+  source_span: L59
+  original_quote: 普金全身心投入到了天主教礼拜仪式的意义探寻中，他设计了很多与弥撒有关的仪式用具，如祭坛布、教堂的彩色玻璃、烛台、圣餐杯等等。
+  claim_scope: basic_fact
+  accessed_date: null
+- evidence_id: evd-augustus-pugin-005
+  field: 评价与研究/影响
+  source_id: ch09-exhibitions-britain
+  source_span: L65
+  original_quote: 对于普金同时代和之后的艺术家们来说，他的重点在于强调装饰品和建筑结构的整体关系，强调对细节的关注以及在设计各方面所提出的真诚主张，这些比他所提倡的复兴哥特风格的观点影响更为深远。
+  claim_scope: interpretive_claim
+  accessed_date: null

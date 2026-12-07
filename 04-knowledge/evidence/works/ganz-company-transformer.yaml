@@ -1,0 +1,39 @@
+# 证据表 · ganz-company-transformer
+# 生成：scripts/build_evidence.py（evidence_id / source_id / source_span / original_quote 不要手改）
+# 手填：field =「<字段组>/<项目>」，claim_scope = 五级之一
+# 空 field 或空 claim_scope 视为未登记，check_evidence.py 报 E。
+schema_version: 1
+kind: evidence-table
+ku_id: works/ganz-company-transformer.md
+ku_type: work
+doc_id: ch11-exhibitions-europe
+independence_group: book_ch11-exhibitions-europe
+evidence:
+- evidence_id: evd-ganz-company-transformer-001
+  field: 基本信息/发明年
+  source_id: ch11-exhibitions-europe
+  source_span: L220
+  original_quote: 约在1885年，与另外两位电器工程师米科萨·戴瑞（Miksa Déry, 1854—1938年）和奥托·布莱希（Ottó Bláthy, 1860—1931年）一起，齐博洛夫斯基发明了用于长距离配电的变压器。
+  claim_scope: basic_fact
+  accessed_date: null
+- evidence_id: evd-ganz-company-transformer-002
+  field: 创作过程/应用
+  source_id: ch11-exhibitions-europe
+  source_span: L220
+  original_quote: 在之后的几十年里，岗茨公司利用他们自己的配件将几百个配电系统付诸使用。
+  claim_scope: basic_fact
+  accessed_date: null
+- evidence_id: evd-ganz-company-transformer-003
+  field: 创作过程/发电厂
+  source_id: ch11-exhibitions-europe
+  source_span: L220
+  original_quote: 1886年，他们建立了罗马-瑟其（Rome-Cerchi）发电厂，这是第一个供应大城市电力的发电厂。
+  claim_scope: basic_fact
+  accessed_date: null
+- evidence_id: evd-ganz-company-transformer-004
+  field: 评价与研究/延伸
+  source_id: ch11-exhibitions-europe
+  source_span: L220
+  original_quote: 这份专利包括各类发热器具的描述与设计，如电熨斗、厨具系列以及散热器。
+  claim_scope: basic_fact
+  accessed_date: null

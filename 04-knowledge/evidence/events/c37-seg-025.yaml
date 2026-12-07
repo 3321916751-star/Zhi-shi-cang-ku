@@ -1,0 +1,32 @@
+# 证据表 · c37-seg-025
+# 生成：scripts/build_evidence.py（evidence_id / source_id / source_span / original_quote 不要手改）
+# 手填：field =「<字段组>/<项目>」，claim_scope = 五级之一
+# 空 field 或空 claim_scope 视为未登记，check_evidence.py 报 E。
+schema_version: 1
+kind: evidence-table
+ku_id: events/c37-seg-025.md
+ku_type: event
+doc_id: ch37-second-world-war
+independence_group: book_ch37-second-world-war
+evidence:
+- evidence_id: evd-c37-seg-025-001
+  field: 创作过程/要点1
+  source_id: ch37-second-world-war
+  source_span: L63
+  original_quote: 民间制造此时仍然隶属于经济部，它也因计 划不周而造成种种失败事例。
+  claim_scope: basic_fact
+  accessed_date: null
+- evidence_id: evd-c37-seg-025-002
+  field: 创作过程/要点2
+  source_id: ch37-second-world-war
+  source_span: L63
+  original_quote: 但还有一个不同于低效生产的例子，这个例子常被用于说明武器学本身的概念，而不是用以说明设计或开发难度。
+  claim_scope: basic_fact
+  accessed_date: null
+- evidence_id: evd-c37-seg-025-003
+  field: 创作过程/要点3
+  source_id: ch37-second-world-war
+  source_span: L63
+  original_quote: 这就是克虏伯（Krupp）工厂生产的“胖子古斯塔夫”（Fat Gustav），这是有史以来最大的枪支，它是可以从25英里外击穿5英尺厚的装甲钢板和11英尺厚的混凝土的超级武器。
+  claim_scope: basic_fact
+  accessed_date: null

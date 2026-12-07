@@ -1,0 +1,25 @@
+# 证据表 · queen-anne-furniture
+# 生成：scripts/build_evidence.py（evidence_id / source_id / source_span / original_quote 不要手改）
+# 手填：field =「<字段组>/<项目>」，claim_scope = 五级之一
+# 空 field 或空 claim_scope 视为未登记，check_evidence.py 报 E。
+schema_version: 1
+kind: evidence-table
+ku_id: works/queen-anne-furniture.md
+ku_type: work
+doc_id: ch07-cultural-encounters
+independence_group: book_ch07-cultural-encounters
+evidence:
+- evidence_id: evd-queen-anne-furniture-001
+  field: 创作过程/背景
+  source_id: ch07-cultural-encounters
+  source_span: L228
+  original_quote: 17世纪时，殖民地的家具，比如木质凳子、长椅、桌子、碗橱等等都还是最原始的造型和风格，富裕的阶级则追求更精美的物件。
+  claim_scope: basic_fact
+  accessed_date: null
+- evidence_id: evd-queen-anne-furniture-002
+  field: 评价与研究/地位
+  source_id: ch07-cultural-encounters
+  source_span: L230
+  original_quote: 殖民地另一种典雅的家具风格是安妮女王（Queen Anne）风格。
+  claim_scope: basic_fact
+  accessed_date: null

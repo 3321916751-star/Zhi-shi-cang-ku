@@ -1,0 +1,25 @@
+# 证据表 · kalyan-and-illustrated-weekly
+# 生成：scripts/build_evidence.py（evidence_id / source_id / source_span / original_quote 不要手改）
+# 手填：field =「<字段组>/<项目>」，claim_scope = 五级之一
+# 空 field 或空 claim_scope 视为未登记，check_evidence.py 报 E。
+schema_version: 1
+kind: evidence-table
+ku_id: publications/kalyan-and-illustrated-weekly.md
+ku_type: publication
+doc_id: ch34-asia-india-burma
+independence_group: book_ch34-asia-india-burma
+evidence:
+- evidence_id: evd-kalyan-and-illustrated-weekly-001
+  field: 创作过程/民众
+  source_id: ch34-asia-india-burma
+  source_span: L177
+  original_quote: 正如卡贾力·杰恩（Kajri Jain）注意到的，这些杂志接近了更多不识字的民众，《卡利安》（Kalyan）是第一个在北印度出版并以全英文编辑为海外印度人传播宗教意象的刊物，杰恩认为它帮助解决了日常生活中的一些困境。
+  claim_scope: basic_fact
+  accessed_date: null
+- evidence_id: evd-kalyan-and-illustrated-weekly-002
+  field: 创作过程/周报
+  source_id: ch34-asia-india-burma
+  source_span: L177
+  original_quote: 接受过教育的人群也同样阅读如《印度周报》（Illustrated Weekly of India）这样 的英文画报，这本杂志在1880年出版时曾被命名为《印度时报周刊版》（Times of India Weekly Edition），后于1923年改名。
+  claim_scope: basic_fact
+  accessed_date: null

@@ -1,0 +1,39 @@
+# 证据表 · scramble-for-africa
+# 生成：scripts/build_evidence.py（evidence_id / source_id / source_span / original_quote 不要手改）
+# 手填：field =「<字段组>/<项目>」，claim_scope = 五级之一
+# 空 field 或空 claim_scope 视为未登记，check_evidence.py 报 E。
+schema_version: 1
+kind: evidence-table
+ku_id: terms/scramble-for-africa.md
+ku_type: term
+doc_id: ch33-africa
+independence_group: book_ch33-africa
+evidence:
+- evidence_id: evd-scramble-for-africa-001
+  field: 创作过程/控制
+  source_id: ch33-africa
+  source_span: L8
+  original_quote: 在1880年至第一次世界大战期间，一群欧洲强国巩固了对非洲大部分地区的控制。
+  claim_scope: basic_fact
+  accessed_date: null
+- evidence_id: evd-scramble-for-africa-002
+  field: 创作过程/制度
+  source_id: ch33-africa
+  source_span: L8
+  original_quote: 通过军事征服以及其他手段，他们建立了一个包括殖民地、保护国、委任国在内的统治体系，这使得列强获得了新非洲财富的决定权。
+  claim_scope: basic_fact
+  accessed_date: null
+- evidence_id: evd-scramble-for-africa-003
+  field: 创作过程/先例
+  source_id: ch33-africa
+  source_span: L8
+  original_quote: 葡萄牙是率先在非洲建立殖民地的欧洲国家，16世纪时于安哥拉（Angola）建立。
+  claim_scope: basic_fact
+  accessed_date: null
+- evidence_id: evd-scramble-for-africa-004
+  field: 创作过程/晚期
+  source_id: ch33-africa
+  source_span: L8
+  original_quote: 而最终控制了大部分非洲大陆的两个国家——英国和法国，在19世纪晚期才积极参与到这场对非洲殖民地的争夺中来。
+  claim_scope: basic_fact
+  accessed_date: null

@@ -1,0 +1,39 @@
+# 证据表 · cranbrook-baermann-report
+# 生成：scripts/build_evidence.py（evidence_id / source_id / source_span / original_quote 不要手改）
+# 手填：field =「<字段组>/<项目>」，claim_scope = 五级之一
+# 空 field 或空 claim_scope 视为未登记，check_evidence.py 报 E。
+schema_version: 1
+kind: evidence-table
+ku_id: persons/cranbrook-baermann-report.md
+ku_type: person
+doc_id: ch28-united-states
+independence_group: book_ch28-united-states
+evidence:
+- evidence_id: evd-cranbrook-baermann-report-001
+  field: 创作过程/受邀
+  source_id: ch28-united-states
+  source_span: L703
+  original_quote: 1941年，沙里宁从帕萨迪纳邀请沃尔特·贝尔曼领导新建立的工业设计系。
+  claim_scope: basic_fact
+  accessed_date: null
+- evidence_id: evd-cranbrook-baermann-report-002
+  field: 创作过程/报告
+  source_id: ch28-united-states
+  source_span: L703
+  original_quote: 贝尔曼被要求就克兰布鲁克学院的现在和未来准备一份报告，贝尔曼提出学校最大的成绩来自成就卓越的教师和他们学徒式的学生之间的关系。
+  claim_scope: basic_fact
+  accessed_date: null
+- evidence_id: evd-cranbrook-baermann-report-003
+  field: 创作过程/报告
+  source_id: ch28-united-states
+  source_span: L703
+  original_quote: 他觉得这种氛围非常“浪漫”，并建议为本科、研究生以及大专项目设置一套严格的课程体系。
+  claim_scope: basic_fact
+  accessed_date: null
+- evidence_id: evd-cranbrook-baermann-report-004
+  field: 创作过程/受挫
+  source_id: ch28-united-states
+  source_span: L703
+  original_quote: 他的建议受到了很大抵触，他在克兰布鲁克短期任教后离开，在华盛顿的国防办公室找到了一份工作。
+  claim_scope: basic_fact
+  accessed_date: null

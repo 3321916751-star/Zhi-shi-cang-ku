@@ -1,0 +1,46 @@
+# 证据表 · olivetti
+# 生成：scripts/build_evidence.py（evidence_id / source_id / source_span / original_quote 不要手改）
+# 手填：field =「<字段组>/<项目>」，claim_scope = 五级之一
+# 空 field 或空 claim_scope 视为未登记，check_evidence.py 报 E。
+schema_version: 1
+kind: evidence-table
+ku_id: institutions/olivetti.md
+ku_type: institution
+doc_id: ch17-modern-design
+independence_group: book_ch17-modern-design
+evidence:
+- evidence_id: evd-olivetti-001
+  field: 题名/中文名
+  source_id: ch17-modern-design
+  source_span: L488
+  original_quote: 意大利的小机器设计和制作公司的领头羊是奥利维蒂公司（Olivetti & Company），于1908年由卡米约·奥利维蒂（Camillo Olivetti, 1868—1943年）建立来生产打字机。
+  claim_scope: basic_fact
+  accessed_date: null
+- evidence_id: evd-olivetti-002
+  field: 创作过程/理念
+  source_id: ch17-modern-design
+  source_span: L490
+  original_quote: 奥利维蒂较美国人的优势在于，他理解科技的文化内涵，并且能够使其在他的设计里、他的公司组织内、他的产品宣传中体现出来。
+  claim_scope: basic_fact
+  accessed_date: null
+- evidence_id: evd-olivetti-003
+  field: 创作过程/MI型
+  source_id: ch17-modern-design
+  source_span: L490
+  original_quote: 在1911年的都灵展览会上，他展示了自己设计的第一个模型——MI。
+  claim_scope: basic_fact
+  accessed_date: null
+- evidence_id: evd-olivetti-004
+  field: 创作过程/广告
+  source_id: ch17-modern-design
+  source_span: L492
+  original_quote: 这一点在艺术家特奥多罗·沃尔夫·法拉利（Teodoro Wolf Ferrari, 1878—1945年）为MI设计的海报上有着明显的体现。
+  claim_scope: basic_fact
+  accessed_date: null
+- evidence_id: evd-olivetti-005
+  field: 创作过程/员工
+  source_id: ch17-modern-design
+  source_span: L492
+  original_quote: 从公司建立之初，他就提供了一个干净、明亮的工作场所，并配备了最新款的工作设备。
+  claim_scope: basic_fact
+  accessed_date: null

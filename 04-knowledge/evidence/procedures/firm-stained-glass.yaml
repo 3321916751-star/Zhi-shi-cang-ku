@@ -1,0 +1,46 @@
+# 证据表 · firm-stained-glass
+# 生成：scripts/build_evidence.py（evidence_id / source_id / source_span / original_quote 不要手改）
+# 手填：field =「<字段组>/<项目>」，claim_scope = 五级之一
+# 空 field 或空 claim_scope 视为未登记，check_evidence.py 报 E。
+schema_version: 1
+kind: evidence-table
+ku_id: procedures/firm-stained-glass.md
+ku_type: procedure
+doc_id: ch10-arts-crafts
+independence_group: book_ch10-arts-crafts
+evidence:
+- evidence_id: evd-firm-stained-glass-001
+  field: 基本信息/性质
+  source_id: ch10-arts-crafts
+  source_span: L57
+  original_quote: 起初，彩绘玻璃被证明是他们最成功的业务，是合作设计完成的。
+  claim_scope: basic_fact
+  accessed_date: null
+- evidence_id: evd-firm-stained-glass-002
+  field: 创作过程/韦伯
+  source_id: ch10-arts-crafts
+  source_span: L57
+  original_quote: 韦伯先对窗户进行规划，并绘画动物、字母以及纹章的细部。
+  claim_scope: basic_fact
+  accessed_date: null
+- evidence_id: evd-firm-stained-glass-003
+  field: 创作过程/莫里斯
+  source_id: ch10-arts-crafts
+  source_span: L57
+  original_quote: 莫里斯选择颜色，制作边框，并核准用于最终设计的玻璃。
+  claim_scope: basic_fact
+  accessed_date: null
+- evidence_id: evd-firm-stained-glass-004
+  field: 基本信息/特点
+  source_id: ch10-arts-crafts
+  source_span: L57
+  original_quote: 于是，一种独特风格的彩绘玻璃出现了，它以强烈的颜色、精心的形象设定以及对历史细节的关注为特点。
+  claim_scope: source_claim
+  accessed_date: null
+- evidence_id: evd-firm-stained-glass-005
+  field: 评价与研究/意义
+  source_id: ch10-arts-crafts
+  source_span: L57
+  original_quote: 融汇于拉斐尔前派绘画之中的关于中世纪文化的知识现在正被用作一种主要的装饰艺术形式。
+  claim_scope: interpretive_claim
+  accessed_date: null

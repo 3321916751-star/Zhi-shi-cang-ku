@@ -1,0 +1,32 @@
+# 证据表 · zenitism-manifesto
+# 生成：scripts/build_evidence.py（evidence_id / source_id / source_span / original_quote 不要手改）
+# 手填：field =「<字段组>/<项目>」，claim_scope = 五级之一
+# 空 field 或空 claim_scope 视为未登记，check_evidence.py 报 E。
+schema_version: 1
+kind: evidence-table
+ku_id: terms/zenitism-manifesto.md
+ku_type: term
+doc_id: ch25-central-eastern-europe
+independence_group: book_ch25-central-eastern-europe
+evidence:
+- evidence_id: evd-zenitism-manifesto-001
+  field: 基本信息/性质
+  source_id: ch25-central-eastern-europe
+  source_span: L731
+  original_quote: 1921年，密西奇组建了由艺术家、诗人和评论家组成的顶点团体(Zenith)。
+  claim_scope: basic_fact
+  accessed_date: null
+- evidence_id: evd-zenitism-manifesto-002
+  field: 创作过程/风格
+  source_id: ch25-central-eastern-europe
+  source_span: L735
+  original_quote: 最初，他的杂志的外观受到表现主义出版物的手势和情感布局的影响，但在1922年访问德国之后，他采用了建构主义的设计方式，同时还插入了达达和未来主义的元素。
+  claim_scope: basic_fact
+  accessed_date: null
+- evidence_id: evd-zenitism-manifesto-003
+  field: 评价与研究/定位
+  source_id: ch25-central-eastern-europe
+  source_span: L739
+  original_quote: 《顶点》是南斯拉夫战前前卫期刊中第一个也是最重要的。
+  claim_scope: basic_fact
+  accessed_date: null

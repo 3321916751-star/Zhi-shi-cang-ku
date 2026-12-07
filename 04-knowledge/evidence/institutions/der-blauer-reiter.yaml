@@ -1,0 +1,32 @@
+# 证据表 · der-blauer-reiter
+# 生成：scripts/build_evidence.py（evidence_id / source_id / source_span / original_quote 不要手改）
+# 手填：field =「<字段组>/<项目>」，claim_scope = 五级之一
+# 空 field 或空 claim_scope 视为未登记，check_evidence.py 报 E。
+schema_version: 1
+kind: evidence-table
+ku_id: institutions/der-blauer-reiter.md
+ku_type: institution
+doc_id: ch18-avant-garde
+independence_group: book_ch18-avant-garde
+evidence:
+- evidence_id: evd-der-blauer-reiter-001
+  field: 创作过程/媒材
+  source_id: ch18-avant-garde
+  source_span: L58
+  original_quote: 同时，创作木版画成为那些与“青骑士社”（The Blue Rider）有关联的艺术家们重要的表达方式。
+  claim_scope: basic_fact
+  accessed_date: null
+- evidence_id: evd-der-blauer-reiter-002
+  field: 基本信息/核心人物
+  source_id: ch18-avant-garde
+  source_span: L58
+  original_quote: “青骑士社”是慕尼黑的一个艺术家组织，社里的核心人物是来自俄罗斯的瓦西里·康定斯基（Wassily Kandinsky, 1866—1944年），他被很多学者认为是第一个画纯抽象画的人。
+  claim_scope: basic_fact
+  accessed_date: null
+- evidence_id: evd-der-blauer-reiter-003
+  field: 创作过程/出版物
+  source_id: ch18-avant-garde
+  source_span: L58
+  original_quote: 他用木版画制成1912年出版的《青骑士年历》（Blaue Reiter Almanach）的封面以及他自己1913年出版的著作《和谐》（Klänge）的插图。
+  claim_scope: basic_fact
+  accessed_date: null

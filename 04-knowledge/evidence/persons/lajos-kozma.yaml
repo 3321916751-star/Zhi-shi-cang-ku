@@ -1,0 +1,32 @@
+# 证据表 · lajos-kozma
+# 生成：scripts/build_evidence.py（evidence_id / source_id / source_span / original_quote 不要手改）
+# 手填：field =「<字段组>/<项目>」，claim_scope = 五级之一
+# 空 field 或空 claim_scope 视为未登记，check_evidence.py 报 E。
+schema_version: 1
+kind: evidence-table
+ku_id: persons/lajos-kozma.md
+ku_type: person
+doc_id: ch25-central-eastern-europe
+independence_group: book_ch25-central-eastern-europe
+evidence:
+- evidence_id: evd-lajos-kozma-001
+  field: 基本信息/身份
+  source_id: ch25-central-eastern-europe
+  source_span: L624
+  original_quote: 作为一名20世纪20年代的家具设计师，克兹玛采用了华丽的审美。
+  claim_scope: basic_fact
+  accessed_date: null
+- evidence_id: evd-lajos-kozma-002
+  field: 创作过程/弹簧椅
+  source_id: ch25-central-eastern-europe
+  source_span: L630
+  original_quote: 在 1931 年的布达佩斯家具博览会上，拉齐斯·克兹玛推出了一种用于大规模生产的弹簧椅，可以有多样变化。
+  claim_scope: basic_fact
+  accessed_date: null
+- evidence_id: evd-lajos-kozma-003
+  field: 创作过程/钢管
+  source_id: ch25-central-eastern-europe
+  source_span: L630
+  original_quote: 不久之后，克兹玛为另一家制造商创造了几件钢管家具，从而巩固了他从巴洛克装饰家到现代设计师的挪位。
+  claim_scope: basic_fact
+  accessed_date: null

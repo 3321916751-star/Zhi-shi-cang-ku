@@ -1,0 +1,18 @@
+# 证据表 · sun-sun-needle-tower
+# 生成：scripts/build_evidence.py（evidence_id / source_id / source_span / original_quote 不要手改）
+# 手填：field =「<字段组>/<项目>」，claim_scope = 五级之一
+# 空 field 或空 claim_scope 视为未登记，check_evidence.py 报 E。
+schema_version: 1
+kind: evidence-table
+ku_id: places/sun-sun-needle-tower.md
+ku_type: place
+doc_id: ch35-asia-china-siam
+independence_group: book_ch35-asia-china-siam
+evidence:
+- evidence_id: evd-sun-sun-needle-tower-001
+  field: 创作过程/新新
+  source_id: ch35-asia-china-siam
+  source_span: L98
+  original_quote: 被称为“尖塔商店”（The Store with the Needle Tower）的新新百货由匈牙利籍建筑师C.H.贡达（C.H.Gonda，生卒不详）设计，而之前便 已建成的永安及先施大楼均设有高耸的装饰外墙（图 35.04）。
+  claim_scope: basic_fact
+  accessed_date: null

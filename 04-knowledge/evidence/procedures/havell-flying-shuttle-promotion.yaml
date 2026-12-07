@@ -1,0 +1,25 @@
+# 证据表 · havell-flying-shuttle-promotion
+# 生成：scripts/build_evidence.py（evidence_id / source_id / source_span / original_quote 不要手改）
+# 手填：field =「<字段组>/<项目>」，claim_scope = 五级之一
+# 空 field 或空 claim_scope 视为未登记，check_evidence.py 报 E。
+schema_version: 1
+kind: evidence-table
+ku_id: procedures/havell-flying-shuttle-promotion.md
+ku_type: procedure
+doc_id: ch34-asia-india-burma
+independence_group: book_ch34-asia-india-burma
+evidence:
+- evidence_id: evd-havell-flying-shuttle-promotion-001
+  field: 创作过程/推广
+  source_id: ch34-asia-india-burma
+  source_span: L59
+  original_quote: 为了加快孟加拉棉纺织工业的发展，哈弗尔于1902年开始推广飞梭织布机，1733年，英国人约翰·凯（John Kay, 1704—1779）发明了这款机器，由此也成为了工业革命发展的主要动力，这种织布机不仅加快了工匠织造的速度，也显著地提高了产量。
+  claim_scope: basic_fact
+  accessed_date: null
+- evidence_id: evd-havell-flying-shuttle-promotion-002
+  field: 创作过程/接受
+  source_id: ch34-asia-india-burma
+  source_span: L59
+  original_quote: 民族主义领导人接受了这种新型的织布机，并成立了一批学校来训练孟加拉精英阶层的年轻人学会使用它。
+  claim_scope: basic_fact
+  accessed_date: null

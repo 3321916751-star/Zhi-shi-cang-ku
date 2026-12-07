@@ -1,0 +1,60 @@
+# 证据表 · john-baskerville-press
+# 生成：scripts/build_evidence.py（evidence_id / source_id / source_span / original_quote 不要手改）
+# 手填：field =「<字段组>/<项目>」，claim_scope = 五级之一
+# 空 field 或空 claim_scope 视为未登记，check_evidence.py 报 E。
+schema_version: 1
+kind: evidence-table
+ku_id: persons/john-baskerville-press.md
+ku_type: person
+doc_id: ch08-industrial-revolution
+independence_group: book_ch08-industrial-revolution
+evidence:
+- evidence_id: evd-john-baskerville-press-001
+  field: 基本信息/身份
+  source_id: ch08-industrial-revolution
+  source_span: L143
+  original_quote: 卡斯隆的精力主要放在了字体设计上，而巴斯克维尔的兴趣则在于整个印刷的过程；后者因其对纸张、墨水、设计和排版质量的关注而名声斐然。
+  claim_scope: basic_fact
+  accessed_date: null
+- evidence_id: evd-john-baskerville-press-002
+  field: 基本信息/字体风格
+  source_id: ch08-industrial-revolution
+  source_span: L143
+  original_quote: 另一方面，巴斯克维尔的字体被认为是“古体字”和现代字体之间的过渡形态。
+  claim_scope: source_claim
+  accessed_date: null
+- evidence_id: evd-john-baskerville-press-003
+  field: 创作过程/出版社
+  source_id: ch08-industrial-revolution
+  source_span: L147
+  original_quote: 巴斯克维尔在伯明翰度过了青年时期，他通过生产日式风格的涂漆和装饰物件获得了利润，并借此开设了自己的出版社。
+  claim_scope: basic_fact
+  accessed_date: null
+- evidence_id: evd-john-baskerville-press-004
+  field: 创作过程/印刷改良
+  source_id: ch08-industrial-revolution
+  source_span: L147
+  original_quote: 在出版社中，他参与到了印刷流程中的各个步骤，包括高光泽白纸和浓厚黑墨水的改良。
+  claim_scope: basic_fact
+  accessed_date: null
+- evidence_id: evd-john-baskerville-press-005
+  field: 创作过程/版面
+  source_id: ch08-industrial-revolution
+  source_span: L147
+  original_quote: 他迈向现代图书设计，而有意规避了当时欧洲大陆的主流插图和繁复边框装饰的设计。
+  claim_scope: source_claim
+  accessed_date: null
+- evidence_id: evd-john-baskerville-press-006
+  field: 评价与研究/代表作
+  source_id: ch08-industrial-revolution
+  source_span: L149
+  original_quote: 总体而言，巴斯克维尔在1763年为剑桥大学刊印的大约50册对开本《圣经》被认为是其代表作。
+  claim_scope: basic_fact
+  accessed_date: null
+- evidence_id: evd-john-baskerville-press-007
+  field: 评价与研究/影响
+  source_id: ch08-industrial-revolution
+  source_span: L151
+  original_quote: 卡斯隆和巴斯克维尔的字体设计为英国图书和期刊的大规模出版打下了坚实的基础，而且也正如出版商和印刷商约翰·贝尔（John Bell, 1745—1831年）于1788年所宣传的那样，他们为更现代的字体亦贡献颇多。
+  claim_scope: source_claim
+  accessed_date: null

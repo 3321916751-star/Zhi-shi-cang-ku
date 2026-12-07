@@ -1,0 +1,18 @@
+# 证据表 · zheng-mantuo-1930s-westernization
+# 生成：scripts/build_evidence.py（evidence_id / source_id / source_span / original_quote 不要手改）
+# 手填：field =「<字段组>/<项目>」，claim_scope = 五级之一
+# 空 field 或空 claim_scope 视为未登记，check_evidence.py 报 E。
+schema_version: 1
+kind: evidence-table
+ku_id: works/zheng-mantuo-1930s-westernization.md
+ku_type: work
+doc_id: ch35-asia-china-siam
+independence_group: book_ch35-asia-china-siam
+evidence:
+- evidence_id: evd-zheng-mantuo-1930s-westernization-001
+  field: 创作过程/记录
+  source_id: ch35-asia-china-siam
+  source_span: L154
+  original_quote: 直到20世纪30年代，当郑曼陀重执画笔时，他为南洋兄弟及其他客户绘制的月份牌上真实地纪录下了西方服饰及生活方式在上海日渐提高的接受度（图35.06）。
+  claim_scope: basic_fact
+  accessed_date: null

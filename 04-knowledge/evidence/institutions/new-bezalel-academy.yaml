@@ -1,0 +1,32 @@
+# 证据表 · new-bezalel-academy
+# 生成：scripts/build_evidence.py（evidence_id / source_id / source_span / original_quote 不要手改）
+# 手填：field =「<字段组>/<项目>」，claim_scope = 五级之一
+# 空 field 或空 claim_scope 视为未登记，check_evidence.py 报 E。
+schema_version: 1
+kind: evidence-table
+ku_id: institutions/new-bezalel-academy.md
+ku_type: institution
+doc_id: ch32-middle-east
+independence_group: book_ch32-middle-east
+evidence:
+- evidence_id: evd-new-bezalel-academy-001
+  field: 创作过程/创立
+  source_id: ch32-middle-east
+  source_span: L493
+  original_quote: 1935年，新贝扎雷工艺美术学校（the New Bezalel Academy of Arts and Crafts）在耶路撒冷创立。
+  claim_scope: basic_fact
+  accessed_date: null
+- evidence_id: evd-new-bezalel-academy-002
+  field: 创作过程/创办者
+  source_id: ch32-middle-east
+  source_span: L493
+  original_quote: 新贝扎雷的创办者来自德国，为躲避纳粹而来到这里。
+  claim_scope: basic_fact
+  accessed_date: null
+- evidence_id: evd-new-bezalel-academy-003
+  field: 创作过程/取向
+  source_id: ch32-middle-east
+  source_span: L493
+  original_quote: 他们对于斯科特斯（Schatz）圣经式的浪漫主义没有多少兴趣，反而追求对新一代的巴勒斯坦年轻学生进行技能培训，并不强调美学知识的传授。
+  claim_scope: basic_fact
+  accessed_date: null

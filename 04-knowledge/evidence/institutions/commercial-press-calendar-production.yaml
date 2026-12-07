@@ -1,0 +1,25 @@
+# 证据表 · commercial-press-calendar-production
+# 生成：scripts/build_evidence.py（evidence_id / source_id / source_span / original_quote 不要手改）
+# 手填：field =「<字段组>/<项目>」，claim_scope = 五级之一
+# 空 field 或空 claim_scope 视为未登记，check_evidence.py 报 E。
+schema_version: 1
+kind: evidence-table
+ku_id: institutions/commercial-press-calendar-production.md
+ku_type: institution
+doc_id: ch35-asia-china-siam
+independence_group: book_ch35-asia-china-siam
+evidence:
+- evidence_id: evd-commercial-press-calendar-production-001
+  field: 创作过程/地位
+  source_id: ch35-asia-china-siam
+  source_span: L167
+  original_quote: 1897年成立于上海的商务印书馆（Commercial Press）也是十分重要的月份牌及广告生产者，这家印书馆的出版活动极为丰富，无论是教材、技术手册，还是短篇小说杂志和特殊盈利型期刊均有涉及。
+  claim_scope: basic_fact
+  accessed_date: null
+- evidence_id: evd-commercial-press-calendar-production-002
+  field: 创作过程/服务
+  source_id: ch35-asia-china-siam
+  source_span: L167
+  original_quote: 随着印刷技术的进步，它们也为商业簿记、账本和广告印刷这类商业需求提供服务。
+  claim_scope: basic_fact
+  accessed_date: null

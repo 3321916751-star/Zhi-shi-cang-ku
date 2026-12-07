@@ -1,0 +1,32 @@
+# 证据表 · bohemia-glass-ceramics
+# 生成：scripts/build_evidence.py（evidence_id / source_id / source_span / original_quote 不要手改）
+# 手填：field =「<字段组>/<项目>」，claim_scope = 五级之一
+# 空 field 或空 claim_scope 视为未登记，check_evidence.py 报 E。
+schema_version: 1
+kind: evidence-table
+ku_id: terms/bohemia-glass-ceramics.md
+ku_type: term
+doc_id: ch25-central-eastern-europe
+independence_group: book_ch25-central-eastern-europe
+evidence:
+- evidence_id: evd-bohemia-glass-ceramics-001
+  field: 基本信息/性质
+  source_id: ch25-central-eastern-europe
+  source_span: L53
+  original_quote: 捷克斯洛伐克的玻璃制造业至少可以追溯到中世纪。
+  claim_scope: basic_fact
+  accessed_date: null
+- evidence_id: evd-bohemia-glass-ceramics-002
+  field: 创作过程/教育
+  source_id: ch25-central-eastern-europe
+  source_span: L53
+  original_quote: 布拉格应用艺术学院有为玻璃切割和陶瓷制作而设置的重要院系，分别由玻璃雕刻专家约瑟夫·德雷霍诺夫斯基（Josef Drahoňovsky, 1877—1938）和艾泰尔创始人之一海琳娜·约诺娃担任。
+  claim_scope: basic_fact
+  accessed_date: null
+- evidence_id: evd-bohemia-glass-ceramics-003
+  field: 创作过程/1925
+  source_id: ch25-central-eastern-europe
+  source_span: L53
+  original_quote: 在1925年的巴黎展览上，包括德雷霍诺夫斯基教授和他的学生们设计在内的捷克玻璃制品获得了无数奖项。
+  claim_scope: basic_fact
+  accessed_date: null

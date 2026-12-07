@@ -1,0 +1,46 @@
+# 证据表 · peter-behrens
+# 生成：scripts/build_evidence.py（evidence_id / source_id / source_span / original_quote 不要手改）
+# 手填：field =「<字段组>/<项目>」，claim_scope = 五级之一
+# 空 field 或空 claim_scope 视为未登记，check_evidence.py 报 E。
+schema_version: 1
+kind: evidence-table
+ku_id: persons/peter-behrens.md
+ku_type: person
+doc_id: ch17-modern-design
+independence_group: book_ch17-modern-design
+evidence:
+- evidence_id: evd-peter-behrens-001
+  field: 题名/中文名
+  source_id: ch17-modern-design
+  source_span: L161
+  original_quote: 彼得·贝伦斯（Peyer Behrens）任杜塞尔多夫工艺美院（Kunstgewerbeschule）董事；汉斯·波尔兹格（Hans Poelzig, 1869—1936年）任布雷斯劳皇家工艺美院董事；布鲁诺·保罗（Bruno Paul）任柏林应用艺术学院董事。
+  claim_scope: basic_fact
+  accessed_date: null
+- evidence_id: evd-peter-behrens-002
+  field: 创作过程/教学
+  source_id: ch17-modern-design
+  source_span: L161
+  original_quote: 在杜塞尔多夫，贝伦斯为所有设计专业的学生设置了与一战之后包豪斯学院类似的预科课程，在这些课程中学生得以实际感受不同的材料。
+  claim_scope: basic_fact
+  accessed_date: null
+- evidence_id: evd-peter-behrens-003
+  field: 创作过程/网格
+  source_id: ch17-modern-design
+  source_span: L161
+  original_quote: 劳依里克斯带来的基于几何学网格的新教学模式对贝伦斯产生了很大的影响。
+  claim_scope: basic_fact
+  accessed_date: null
+- evidence_id: evd-peter-behrens-004
+  field: 创作过程/AEG
+  source_id: ch17-modern-design
+  source_span: L181
+  original_quote: 1907 年至 1914 年间，贝伦斯为德国通用电力公司所做的工作是首次应邀设计师去掌控一个 大公司的整个设计过程。
+  claim_scope: basic_fact
+  accessed_date: null
+- evidence_id: evd-peter-behrens-005
+  field: 创作过程/分工
+  source_id: ch17-modern-design
+  source_span: L183
+  original_quote: 他把设计工作分为工厂建筑设计、展示和工人住房设计，公司旗下众多工业产品的外观设计，以及无数的平面设计如小册子、海报、书签以及其他用于产品提升及内部交流用的各种印刷材料。
+  claim_scope: basic_fact
+  accessed_date: null

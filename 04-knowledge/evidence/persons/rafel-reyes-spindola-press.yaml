@@ -1,0 +1,32 @@
+# 证据表 · rafel-reyes-spindola-press
+# 生成：scripts/build_evidence.py（evidence_id / source_id / source_span / original_quote 不要手改）
+# 手填：field =「<字段组>/<项目>」，claim_scope = 五级之一
+# 空 field 或空 claim_scope 视为未登记，check_evidence.py 报 E。
+schema_version: 1
+kind: evidence-table
+ku_id: persons/rafel-reyes-spindola-press.md
+ku_type: person
+doc_id: ch29-latin-america-caribbean
+independence_group: book_ch29-latin-america-caribbean
+evidence:
+- evidence_id: evd-rafel-reyes-spindola-press-001
+  field: 创作过程/报纸
+  source_id: ch29-latin-america-caribbean
+  source_span: L255
+  original_quote: 日报的龙头老大是1888年创刊的《环球报》（El Universal）和1896年创刊的《公正报》（El Imparcial）。
+  claim_scope: basic_fact
+  accessed_date: null
+- evidence_id: evd-rafel-reyes-spindola-press-002
+  field: 创作过程/批评
+  source_id: ch29-latin-america-caribbean
+  source_span: L255
+  original_quote: 两份报纸均由拉斐尔·雷耶斯·斯夫多蓝（Rafael Reyes Spíndola）创办，他是迪亚斯政府的智囊团或所谓的“科学家”团队中的成员，因此，这两份报纸都倾向于支持迪亚斯政权。
+  claim_scope: basic_fact
+  accessed_date: null
+- evidence_id: evd-rafel-reyes-spindola-press-003
+  field: 创作过程/波萨达
+  source_id: ch29-latin-america-caribbean
+  source_span: L255
+  original_quote: 这本杂志创刊于1885年，并以讽刺漫画见长，它曾刊载过被视为墨西哥讽刺漫画和政治卡通之父的乔斯·瓜达卢佩·波萨达（José Guadalupe Posada）的许多作品。
+  claim_scope: basic_fact
+  accessed_date: null

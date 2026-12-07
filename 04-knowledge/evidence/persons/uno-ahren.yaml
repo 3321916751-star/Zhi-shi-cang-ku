@@ -1,0 +1,39 @@
+# 证据表 · uno-ahren
+# 生成：scripts/build_evidence.py（evidence_id / source_id / source_span / original_quote 不要手改）
+# 手填：field =「<字段组>/<项目>」，claim_scope = 五级之一
+# 空 field 或空 claim_scope 视为未登记，check_evidence.py 报 E。
+schema_version: 1
+kind: evidence-table
+ku_id: persons/uno-ahren.md
+ku_type: person
+doc_id: ch26-scandinavia
+independence_group: book_ch26-scandinavia
+evidence:
+- evidence_id: evd-uno-ahren-001
+  field: 创作过程/渊源
+  source_id: ch26-scandinavia
+  source_span: L38
+  original_quote: 波尔森是一个实用主义者，提议瑞典政府的意图是基于传统展现国际形象，但是事实上他如乌诺·阿伦（Uno Åhrén, 1897—199）同样模仿了勒·柯布西耶设计的新精神亭子（Pavillon de l'Esprit Nouveau）。
+  claim_scope: basic_fact
+  accessed_date: null
+- evidence_id: evd-uno-ahren-002
+  field: 创作过程/角色
+  source_id: ch26-scandinavia
+  source_span: L38
+  original_quote: 乌诺·阿伦是一名瑞典的最早的现代建筑师之一，跟从阿斯普朗德，在1930年的斯德哥尔摩展览会中扮演主要角色。
+  claim_scope: basic_fact
+  accessed_date: null
+- evidence_id: evd-uno-ahren-003
+  field: 创作过程/设计项目
+  source_id: ch26-scandinavia
+  source_span: L38
+  original_quote: 他之后在1930—1931年间为福特汽车公司设计了一个瑞典式厂房。
+  claim_scope: basic_fact
+  accessed_date: null
+- evidence_id: evd-uno-ahren-004
+  field: 评价与研究/定位
+  source_id: ch26-scandinavia
+  source_span: L38
+  original_quote: 他还在一个1934年社会公共住宅设计中与瑞典社会学家和社会改革者贡纳尔·默达尔进行合作，这一项目使其后来在瑞典社会民主化计划中成为有影响力的人物。
+  claim_scope: basic_fact
+  accessed_date: null

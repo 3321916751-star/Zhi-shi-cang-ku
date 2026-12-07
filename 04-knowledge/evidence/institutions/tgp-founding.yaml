@@ -1,0 +1,32 @@
+# 证据表 · tgp-founding
+# 生成：scripts/build_evidence.py（evidence_id / source_id / source_span / original_quote 不要手改）
+# 手填：field =「<字段组>/<项目>」，claim_scope = 五级之一
+# 空 field 或空 claim_scope 视为未登记，check_evidence.py 报 E。
+schema_version: 1
+kind: evidence-table
+ku_id: institutions/tgp-founding.md
+ku_type: institution
+doc_id: ch29-latin-america-caribbean
+independence_group: book_ch29-latin-america-caribbean
+evidence:
+- evidence_id: evd-tgp-founding-001
+  field: 创作过程/诞生
+  source_id: ch29-latin-america-caribbean
+  source_span: L439
+  original_quote: 从LEAR的灰烬中，大众图形工作室（Taller de Gráfica Popular，缩写为TGP）得以降生。
+  claim_scope: basic_fact
+  accessed_date: null
+- evidence_id: evd-tgp-founding-002
+  field: 创作过程/创办
+  source_id: ch29-latin-america-caribbean
+  source_span: L439
+  original_quote: 创办工作室的想法来自莱奥波多·门迪兹，他与路易斯·阿雷纳尔（Luis Arenal，1908/1909—1985）和保罗·O.希金斯（Pablo O'Higgins, 1904—1983）一起，成立了这个工作室，在这里艺术家们不仅能够设计平面图形，还能制作自己的版画来宣传政治事件，促进社会事业。
+  claim_scope: basic_fact
+  accessed_date: null
+- evidence_id: evd-tgp-founding-003
+  field: 创作过程/宣言
+  source_id: ch29-latin-america-caribbean
+  source_span: L439
+  original_quote: 在其成立宣言中，TGP的成员们宣布了他们的承诺：为了服务墨西哥人民，而共同合作。
+  claim_scope: basic_fact
+  accessed_date: null

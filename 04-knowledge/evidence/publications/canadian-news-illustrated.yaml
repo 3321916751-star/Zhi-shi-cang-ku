@@ -1,0 +1,40 @@
+# 证据表 · canadian-news-illustrated
+# 生成：scripts/build_evidence.py（evidence_id / source_id / source_span / original_quote 不要手改）
+# 手填：field =「<字段组>/<项目>」，claim_scope = 五级之一
+# 空 field 或空 claim_scope 视为未登记，check_evidence.py 报 E。
+schema_version: 1
+kind: evidence-table
+ku_id: publications/canadian-news-illustrated.md
+ku_type: publication
+doc_id: ch14-canada-australia-nz
+independence_group: book_ch14-canada-australia-nz
+evidence:
+- evidence_id: evd-canadian-news-illustrated-001
+  field: 题名/中文名
+  source_id: ch14-canada-australia-nz
+  source_span: L116
+  original_quote: 《加拿大新闻画报》使得画家和插画家第一次有机会接触到全国的读者。
+  claim_scope: basic_fact
+  accessed_date: null
+- evidence_id: evd-canadian-news-illustrated-002
+  field: 创作过程/插画家
+  source_id: ch14-canada-australia-nz
+  source_span: L116
+  original_quote: 在该杂志中发表过插画的人包括威廉·阿姆斯特朗（William Armstrong, 1882—1914年），一位多伦多油画家和水彩画家；弗里德里克·马利特·贝尔史密斯（Frederic Marlett Bell-Smith, 1846—1923年），一位描绘加拿大风光的画家；威廉·克鲁克尚克（William Cruikshank, 1848—1922年），多伦多画家和插画家；以及亨利·朱利安（Henri
+    Julien, 1852—1908年），蒙特利尔画家、插画家和漫画家，他也为《蒙特利尔明星报》（Montreal Star）绘制政治漫画，他还为许多关于法裔加拿大人生活的图书画过插图。
+  claim_scope: basic_fact
+  accessed_date: null
+- evidence_id: evd-canadian-news-illustrated-003
+  field: 创作过程/被模仿
+  source_id: ch14-canada-australia-nz
+  source_span: L118
+  original_quote: 有些刊物在模仿《加拿大新闻画报》，包括《多米宁画报》（Dominion Illustrated）、《图说加拿大》（Canadian Graphic）以及开始时是一种宽幅周报的《星期六夜报》（Saturday Night）。
+  claim_scope: basic_fact
+  accessed_date: null
+- evidence_id: evd-canadian-news-illustrated-004
+  field: 基本信息/特色
+  source_id: ch14-canada-australia-nz
+  source_span: L106
+  original_quote: 杂志的总部设在蒙特利尔，其格局追随先前的《伦敦新闻画报》（Illustrated LondonNews），但它是第一个带有 印刷照片的加拿大出版物。
+  claim_scope: basic_fact
+  accessed_date: null

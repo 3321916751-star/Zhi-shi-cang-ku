@@ -1,0 +1,18 @@
+# 证据表 · song-paper-money
+# 生成：scripts/build_evidence.py（evidence_id / source_id / source_span / original_quote 不要手改）
+# 手填：field =「<字段组>/<项目>」，claim_scope = 五级之一
+# 空 field 或空 claim_scope 视为未登记，check_evidence.py 报 E。
+schema_version: 1
+kind: evidence-table
+ku_id: works/song-paper-money.md
+ku_type: work
+doc_id: ch05-asia-africa-americas
+independence_group: book_ch05-asia-africa-americas
+evidence:
+- evidence_id: evd-song-paper-money-001
+  field: 基本信息/地位
+  source_id: ch05-asia-africa-americas
+  source_span: L60
+  original_quote: 为了促进国内贸易和弥补铸币出现的铜缺口，宋朝廷推出了世界上最早的纸币，这最初在特定的区域有限使用，但在金银储备的支撑下，纸币开始在全国范围内使用。
+  claim_scope: source_claim
+  accessed_date: null

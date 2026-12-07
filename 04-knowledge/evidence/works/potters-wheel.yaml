@@ -1,0 +1,81 @@
+# 证据表 · potters-wheel
+# 生成：scripts/build_evidence.py（evidence_id / source_id / source_span / original_quote 不要手改）
+# 手填：field =「<字段组>/<项目>」，claim_scope = 五级之一
+# 空 field 或空 claim_scope 视为未登记，check_evidence.py 报 E。
+schema_version: 1
+kind: evidence-table
+ku_id: works/potters-wheel.md
+ku_type: work
+doc_id: ch02-early-civilizations
+independence_group: book_ch02-early-civilizations
+evidence:
+- evidence_id: evd-potters-wheel-001
+  field: 基本信息/使用者
+  source_id: ch02-early-civilizations
+  source_span: L27
+  original_quote: 奥贝德人可能是最早使用陶轮的人，当用泥条盘筑陶泥制壶时，他们会用手或脚慢慢转动陶轮。
+  claim_scope: basic_fact
+  accessed_date: null
+- evidence_id: evd-potters-wheel-002
+  field: 评价与研究/机械史地位
+  source_id: ch02-early-civilizations
+  source_span: L27
+  original_quote: 一些学者将这看作是第一个机械装置，因为部件可以在人力驱动下进行转动。
+  claim_scope: basic_fact
+  accessed_date: null
+- evidence_id: evd-potters-wheel-003
+  field: 基本信息/可能起源地
+  source_id: ch02-early-civilizations
+  source_span: L27
+  original_quote: 中国和欧洲东南部也被认为可能是陶轮的起源地。
+  claim_scope: basic_fact
+  accessed_date: null
+- evidence_id: evd-potters-wheel-004
+  field: 基本信息/装置性质
+  source_id: ch02-early-civilizations
+  source_span: L35
+  original_quote: 奥贝德和乌鲁克物质文化的主要区别在于是否引入了应用变速轮原理的制陶快轮。
+  claim_scope: basic_fact
+  accessed_date: null
+- evidence_id: evd-potters-wheel-005
+  field: 创作过程/快轮用法
+  source_id: ch02-early-civilizations
+  source_span: L35
+  original_quote: 一个圆形装置上紧发条以储存旋转所引发的动能，继而由陶艺工人将其释放出来。
+  claim_scope: basic_fact
+  accessed_date: null
+- evidence_id: evd-potters-wheel-006
+  field: 评价与研究/与工具的区别
+  source_id: ch02-early-civilizations
+  source_span: L35
+  original_quote: 从机械过程中产生能量的方法为机器的发展贡献良多，这也是它和工具之间的主要区别。
+  claim_scope: basic_fact
+  accessed_date: null
+- evidence_id: evd-potters-wheel-007
+  field: 评价与研究/对产品的影响
+  source_id: ch02-early-civilizations
+  source_span: L37
+  original_quote: 快轮的应用不仅可以在更短时间内制造更多的陶器，而且能够让人们建立起一种产量与高效机器发明之间关系的早期认识。
+  claim_scope: basic_fact
+  accessed_date: null
+- evidence_id: evd-potters-wheel-008
+  field: 评价与研究/对产品的影响
+  source_id: ch02-early-civilizations
+  source_span: L37
+  original_quote: 产量增加所导致的结果就是乌鲁克陶瓷的装饰不如之前。
+  claim_scope: basic_fact
+  accessed_date: null
+- evidence_id: evd-potters-wheel-009
+  field: 创作过程/慢转用法
+  source_id: ch02-early-civilizations
+  source_span: L140
+  original_quote: 在古王朝应用陶轮之前，工匠们将黏土片贴敷于木芯上，晒干后移除木芯。
+  claim_scope: basic_fact
+  accessed_date: null
+- evidence_id: evd-potters-wheel-010
+  field: 基本信息/年代
+  source_id: ch02-early-civilizations
+  source_span: L15
+  original_quote: 在其之前出现过奥贝德文明（Ubaid），可追溯到约公元前5300年，并一直延续到公元前4000年。
+  claim_scope: basic_fact
+  accessed_date: null

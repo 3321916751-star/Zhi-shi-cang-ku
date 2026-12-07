@@ -1,0 +1,39 @@
+# 证据表 · iraq-british-mandate
+# 生成：scripts/build_evidence.py（evidence_id / source_id / source_span / original_quote 不要手改）
+# 手填：field =「<字段组>/<项目>」，claim_scope = 五级之一
+# 空 field 或空 claim_scope 视为未登记，check_evidence.py 报 E。
+schema_version: 1
+kind: evidence-table
+ku_id: events/iraq-british-mandate.md
+ku_type: event
+doc_id: ch32-middle-east
+independence_group: book_ch32-middle-east
+evidence:
+- evidence_id: evd-iraq-british-mandate-001
+  field: 创作过程/入侵
+  source_id: ch32-middle-east
+  source_span: L326
+  original_quote: 第一次世界大战开始时，英国入侵了伊拉克。
+  claim_scope: basic_fact
+  accessed_date: null
+- evidence_id: evd-iraq-british-mandate-002
+  field: 创作过程/控制
+  source_id: ch32-middle-east
+  source_span: L326
+  original_quote: 一战结束时奥斯曼帝国瓦解，英国最终取得该地区的控制权。
+  claim_scope: basic_fact
+  accessed_date: null
+- evidence_id: evd-iraq-british-mandate-003
+  field: 创作过程/君主
+  source_id: ch32-middle-east
+  source_span: L326
+  original_quote: 1921年建立君主政体，是伊拉克人向独立迈出的第一步，直至1932年完成独立。
+  claim_scope: basic_fact
+  accessed_date: null
+- evidence_id: evd-iraq-british-mandate-004
+  field: 创作过程/评价
+  source_id: ch32-middle-east
+  source_span: L326
+  original_quote: 除去米德哈特·帕沙的现代化尝试，一些作者认为奥斯曼的统治抑制了伊拉克现代经济的发展。
+  claim_scope: basic_fact
+  accessed_date: null

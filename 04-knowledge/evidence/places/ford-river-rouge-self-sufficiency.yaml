@@ -1,0 +1,39 @@
+# 证据表 · ford-river-rouge-self-sufficiency
+# 生成：scripts/build_evidence.py（evidence_id / source_id / source_span / original_quote 不要手改）
+# 手填：field =「<字段组>/<项目>」，claim_scope = 五级之一
+# 空 field 或空 claim_scope 视为未登记，check_evidence.py 报 E。
+schema_version: 1
+kind: evidence-table
+ku_id: places/ford-river-rouge-self-sufficiency.md
+ku_type: place
+doc_id: ch28-united-states
+independence_group: book_ch28-united-states
+evidence:
+- evidence_id: evd-ford-river-rouge-self-sufficiency-001
+  field: 基本信息/目标
+  source_id: ch28-united-states
+  source_span: L470
+  original_quote: 福特对红河工厂的目标是，一家拥有超10万名员工的企业，能控制从原料处理到最终成品的所有汽车制造所需的资源。
+  claim_scope: basic_fact
+  accessed_date: null
+- evidence_id: evd-ford-river-rouge-self-sufficiency-002
+  field: 创作过程/炼铁
+  source_id: ch28-united-states
+  source_span: L470
+  original_quote: 1926年又建造了炼钢炉和轧钢厂。
+  claim_scope: basic_fact
+  accessed_date: null
+- evidence_id: evd-ford-river-rouge-self-sufficiency-003
+  field: 创作过程/制造
+  source_id: ch28-united-states
+  source_span: L470
+  original_quote: 福特通过建成工具和模具车间，添置了轮胎制造、铸造机、制造变速器和散热器的设备，并且还生产汽车的其他必要部件，减少了外部采购，因而降低部件成本，保证了质量控制。
+  claim_scope: basic_fact
+  accessed_date: null
+- evidence_id: evd-ford-river-rouge-self-sufficiency-004
+  field: 创作过程/创新
+  source_id: ch28-united-states
+  source_span: L470
+  original_quote: 例如他的玻璃工厂制造了第一种用于低价汽车上的夹层安全玻璃。
+  claim_scope: basic_fact
+  accessed_date: null

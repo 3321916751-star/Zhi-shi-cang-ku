@@ -1,0 +1,39 @@
+# 证据表 · joseph-moran
+# 生成：scripts/build_evidence.py（evidence_id / source_id / source_span / original_quote 不要手改）
+# 手填：field =「<字段组>/<项目>」，claim_scope = 五级之一
+# 空 field 或空 claim_scope 视为未登记，check_evidence.py 报 E。
+schema_version: 1
+kind: evidence-table
+ku_id: persons/joseph-moran.md
+ku_type: person
+doc_id: ch31-commonwealth
+independence_group: book_ch31-commonwealth
+evidence:
+- evidence_id: evd-joseph-moran-001
+  field: 创作过程/水果
+  source_id: ch31-commonwealth
+  source_span: L690
+  original_quote: 约瑟夫·莫兰（Joseph Moran, 1874—1953）为水果销售部门做各项工作，负责为新西兰农民种植的多种水果，如苹果、梨、葡萄柚和橙子等制作海报和标签。
+  claim_scope: basic_fact
+  accessed_date: null
+- evidence_id: evd-joseph-moran-002
+  field: 创作过程/风格
+  source_id: ch31-commonwealth
+  source_span: L690
+  original_quote: 他作为一名商业插画师，而不是画家，其风格不同于其他新西兰的海报艺术家，更接近于美国的现实主义插画或是偶尔类似法国的装饰艺术风格。
+  claim_scope: basic_fact
+  accessed_date: null
+- evidence_id: evd-joseph-moran-003
+  field: 创作过程/漫画
+  source_id: ch31-commonwealth
+  source_span: L690
+  original_quote: 莫兰也为其他客户设计海报，这些海报大多是漫画的形式。
+  claim_scope: basic_fact
+  accessed_date: null
+- evidence_id: evd-joseph-moran-004
+  field: 创作过程/字体
+  source_id: ch31-commonwealth
+  source_span: L690
+  original_quote: 他比其他有绘画背景的海报艺术家更懂字体在海报设计中的位置。
+  claim_scope: basic_fact
+  accessed_date: null

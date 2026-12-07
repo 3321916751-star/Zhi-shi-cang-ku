@@ -1,0 +1,60 @@
+# 证据表 · campo-grafico
+# 生成：scripts/build_evidence.py（evidence_id / source_id / source_span / original_quote 不要手改）
+# 手填：field =「<字段组>/<项目>」，claim_scope = 五级之一
+# 空 field 或空 claim_scope 视为未登记，check_evidence.py 报 E。
+schema_version: 1
+kind: evidence-table
+ku_id: publications/campo-grafico.md
+ku_type: publication
+doc_id: ch27-italy-germany-ussr-portugal
+independence_group: book_ch27-italy-germany-ussr-portugal
+evidence:
+- evidence_id: evd-campo-grafico-001
+  field: 基本信息/性质
+  source_id: ch27-italy-germany-ussr-portugal
+  source_span: L423
+  original_quote: 奥·罗西（Attilio Rossi, 1909—1994）和卡洛·德莱迪（Carlo Dradi, 1908—1982），两人于1933年创办了《坎普画报》（Campo Grafico），这本杂志在意大利宣传现代平面设计风格。
+  claim_scope: basic_fact
+  accessed_date: null
+- evidence_id: evd-campo-grafico-002
+  field: 创作过程/编辑
+  source_id: ch27-italy-germany-ussr-portugal
+  source_span: L448
+  original_quote: 他们两位曾在“书籍学院”跟随艺术家和插画家吉度·玛乌斯基（Guido Marussig, 1885—1971）学习，他将他的课程从传统的书籍装饰改为一种结构式的书籍设计方法。
+  claim_scope: basic_fact
+  accessed_date: null
+- evidence_id: evd-campo-grafico-003
+  field: 创作过程/编辑
+  source_id: ch27-italy-germany-ussr-portugal
+  source_span: L448
+  original_quote: 《坎普画报》的编辑政策或设计方式都不固定，编辑们给每一期都改变封面、布局、字体，保持一种实验精神（图27.21）。
+  claim_scope: basic_fact
+  accessed_date: null
+- evidence_id: evd-campo-grafico-004
+  field: 创作过程/编辑
+  source_id: ch27-italy-germany-ussr-portugal
+  source_span: L448
+  original_quote: 他们也将他们对平面设计的定义拓展到了日常生活的平常物品上，如火车票、优惠券、商务卡等。
+  claim_scope: basic_fact
+  accessed_date: null
+- evidence_id: evd-campo-grafico-005
+  field: 创作过程/影响
+  source_id: ch27-italy-germany-ussr-portugal
+  source_span: L450
+  original_quote: 《坎普画报》成为有兴趣将平面设计和现代艺术联系起来的设计师、艺术家和批评家聚会的舞台。
+  claim_scope: basic_fact
+  accessed_date: null
+- evidence_id: evd-campo-grafico-006
+  field: 创作过程/影响
+  source_id: ch27-italy-germany-ussr-portugal
+  source_span: L450
+  original_quote: 根据罗西所言，他们源自包豪斯，勒·柯布西耶和奥赞方（Ozenfant）的“新精神”以及阿道夫·卢斯的《装饰和罪恶》。
+  claim_scope: basic_fact
+  accessed_date: null
+- evidence_id: evd-campo-grafico-007
+  field: 创作过程/结局
+  source_id: ch27-italy-germany-ussr-portugal
+  source_span: L450
+  original_quote: 《坎普画报》一直正常出版，直到1939年由于财务问题关闭。
+  claim_scope: basic_fact
+  accessed_date: null

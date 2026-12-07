@@ -1,0 +1,32 @@
+# 证据表 · stavba-journal
+# 生成：scripts/build_evidence.py（evidence_id / source_id / source_span / original_quote 不要手改）
+# 手填：field =「<字段组>/<项目>」，claim_scope = 五级之一
+# 空 field 或空 claim_scope 视为未登记，check_evidence.py 报 E。
+schema_version: 1
+kind: evidence-table
+ku_id: publications/stavba-journal.md
+ku_type: publication
+doc_id: ch25-central-eastern-europe
+independence_group: book_ch25-central-eastern-europe
+evidence:
+- evidence_id: evd-stavba-journal-001
+  field: 基本信息/编辑
+  source_id: ch25-central-eastern-europe
+  source_span: L61
+  original_quote: 《生活》出现一年后，泰格成为建筑类杂志《建筑》(Stavba)的编辑，通过经常刊登沃尔特·格罗皮乌斯(Walter Gropius)，密斯·凡·德·罗(Mies van der Rohe）及其他海外建筑师的文章来宣传 纯粹主义（Purist）和构成主义（Constructivist）建筑。
+  claim_scope: basic_fact
+  accessed_date: null
+- evidence_id: evd-stavba-journal-002
+  field: 创作过程/包豪斯
+  source_id: ch25-central-eastern-europe
+  source_span: L61
+  original_quote: 他也见证了德夫采勒的建筑师参与1923年在威玛举行的包豪斯国际建筑展览。
+  claim_scope: basic_fact
+  accessed_date: null
+- evidence_id: evd-stavba-journal-003
+  field: 创作过程/争辩
+  source_id: ch25-central-eastern-europe
+  source_span: L61
+  original_quote: 在布拉格和布尔诺的德夫采勒团体中，一些建筑师之间产生着积极的争辩，这些辩论为捷克20年代中期的功能主义发展做好了铺垫。
+  claim_scope: basic_fact
+  accessed_date: null

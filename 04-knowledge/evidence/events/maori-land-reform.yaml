@@ -1,0 +1,39 @@
+# 证据表 · maori-land-reform
+# 生成：scripts/build_evidence.py（evidence_id / source_id / source_span / original_quote 不要手改）
+# 手填：field =「<字段组>/<项目>」，claim_scope = 五级之一
+# 空 field 或空 claim_scope 视为未登记，check_evidence.py 报 E。
+schema_version: 1
+kind: evidence-table
+ku_id: events/maori-land-reform.md
+ku_type: event
+doc_id: ch31-commonwealth
+independence_group: book_ch31-commonwealth
+evidence:
+- evidence_id: evd-maori-land-reform-001
+  field: 创作过程/土地法
+  source_id: ch31-commonwealth
+  source_span: L593
+  original_quote: 在1900年至1909年间，自由党政府推行了一系列毛利土地法（Maori Land Acts），最终使毛利人的土地买卖和租赁更加公正。
+  claim_scope: basic_fact
+  accessed_date: null
+- evidence_id: evd-maori-land-reform-002
+  field: 创作过程/青年党
+  source_id: ch31-commonwealth
+  source_span: L593
+  original_quote: 一些毛利的改革者成立了青年毛利党（the Young Maori Party），他们肯定并鼓励传统习俗的革新，对毛利文化产生了重大影响。
+  claim_scope: basic_fact
+  accessed_date: null
+- evidence_id: evd-maori-land-reform-003
+  field: 创作过程/学院
+  source_id: ch31-commonwealth
+  source_span: L593
+  original_quote: 这些改革者大部分都与特奥特学院（Te Aute College）有关，这是一所成立于1854年的英国圣公会毛利学校。
+  claim_scope: basic_fact
+  accessed_date: null
+- evidence_id: evd-maori-land-reform-004
+  field: 创作过程/居住
+  source_id: ch31-commonwealth
+  source_span: L593
+  original_quote: 虽然在二战之后移居城市的毛利人数量迅速增多，但在这之前，许多毛利人仍然是居住在农村地区的。
+  claim_scope: basic_fact
+  accessed_date: null

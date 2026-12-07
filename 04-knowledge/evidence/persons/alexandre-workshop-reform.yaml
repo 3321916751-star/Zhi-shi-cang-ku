@@ -1,0 +1,39 @@
+# 证据表 · alexandre-workshop-reform
+# 生成：scripts/build_evidence.py（evidence_id / source_id / source_span / original_quote 不要手改）
+# 手填：field =「<字段组>/<项目>」，claim_scope = 五级之一
+# 空 field 或空 claim_scope 视为未登记，check_evidence.py 报 E。
+schema_version: 1
+kind: evidence-table
+ku_id: persons/alexandre-workshop-reform.md
+ku_type: person
+doc_id: ch33-africa
+independence_group: book_ch33-africa
+evidence:
+- evidence_id: evd-alexandre-workshop-reform-001
+  field: 创作过程/强调
+  source_id: ch33-africa
+  source_span: L163
+  original_quote: 亚森·亚历山大（Arsène Alexandre, 1859—1937）是一位杰出的巴黎艺术评论家，他强调加强当地手工艺品的重要性。
+  claim_scope: basic_fact
+  accessed_date: null
+- evidence_id: evd-alexandre-workshop-reform-002
+  field: 创作过程/调查
+  source_id: ch33-africa
+  source_span: L163
+  original_quote: 杰拉德（Jonnart）委托亚历山大（Arsène Alexandre）对本土艺术进行了第二次调查。
+  claim_scope: basic_fact
+  accessed_date: null
+- evidence_id: evd-alexandre-workshop-reform-003
+  field: 创作过程/判断
+  source_id: ch33-africa
+  source_span: L163
+  original_quote: 但是亚历山大（Arsène Alexandre）认为传统学徒制比学院绘画教学的效率低。
+  claim_scope: basic_fact
+  accessed_date: null
+- evidence_id: evd-alexandre-workshop-reform-004
+  field: 创作过程/改革
+  source_id: ch33-africa
+  source_span: L163
+  original_quote: 他对此进行了尝试，将设置在阿拉伯麦地那市进行本土学徒制培训的作坊，重新安置到使用法国教学方法进行教学的学校里。
+  claim_scope: basic_fact
+  accessed_date: null

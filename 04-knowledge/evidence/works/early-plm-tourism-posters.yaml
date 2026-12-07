@@ -1,0 +1,46 @@
+# 证据表 · early-plm-tourism-posters
+# 生成：scripts/build_evidence.py（evidence_id / source_id / source_span / original_quote 不要手改）
+# 手填：field =「<字段组>/<项目>」，claim_scope = 五级之一
+# 空 field 或空 claim_scope 视为未登记，check_evidence.py 报 E。
+schema_version: 1
+kind: evidence-table
+ku_id: works/early-plm-tourism-posters.md
+ku_type: work
+doc_id: ch33-africa
+independence_group: book_ch33-africa
+evidence:
+- evidence_id: evd-early-plm-tourism-posters-001
+  field: 创作过程/委托
+  source_id: ch33-africa
+  source_span: L405
+  original_quote: 早在19世纪90年代，P.L.M.铁路等公司委托东方主义画家为它们的旅行海报进行创作，这些画家中的一些人就生活在北非。
+  claim_scope: basic_fact
+  accessed_date: null
+- evidence_id: evd-early-plm-tourism-posters-002
+  field: 创作过程/印刷
+  source_id: ch33-africa
+  source_span: L405
+  original_quote: 那时的印刷品采用平版印刷，图像中间添加文字。
+  claim_scope: basic_fact
+  accessed_date: null
+- evidence_id: evd-early-plm-tourism-posters-003
+  field: 创作过程/风景
+  source_id: ch33-africa
+  source_span: L405
+  original_quote: 对于那些并非直接来自东方主义印刷品的海报来说，其特征之一是重点描绘风景，无论是棕榈树、海湾或 一些历史古迹都被推广为旅游景点。
+  claim_scope: basic_fact
+  accessed_date: null
+- evidence_id: evd-early-plm-tourism-posters-004
+  field: 创作过程/阿莱西
+  source_id: ch33-africa
+  source_span: L405
+  original_quote: 在P.L.M.和C.G.T.共同运营的航运线的早期旅行海报中，以欧洲旅行海报而闻名的艺术家雨果·阿莱西（Hugo d'Alesi, 1849—1906），为C.G.T.创作了一幅海报，画面中描绘了漫步于阿尔及尔湾附近沙滩的几位女性，她们几乎完全被burquas包裹（图33.09）。
+  claim_scope: basic_fact
+  accessed_date: null
+- evidence_id: evd-early-plm-tourism-posters-005
+  field: 创作过程/服装
+  source_id: ch33-africa
+  source_span: L405
+  original_quote: 在阿莱西为C.G.T.设计的更早的海报中，一位伫立阳台的女人身着东方服装（不是burqua），而她身后是美丽的海湾景色。
+  claim_scope: basic_fact
+  accessed_date: null

@@ -1,0 +1,39 @@
+# 证据表 · rios-state-companies
+# 生成：scripts/build_evidence.py（evidence_id / source_id / source_span / original_quote 不要手改）
+# 手填：field =「<字段组>/<项目>」，claim_scope = 五级之一
+# 空 field 或空 claim_scope 视为未登记，check_evidence.py 报 E。
+schema_version: 1
+kind: evidence-table
+ku_id: terms/rios-state-companies.md
+ku_type: term
+doc_id: ch30-latin-america-south
+independence_group: book_ch30-latin-america-south
+evidence:
+- evidence_id: evd-rios-state-companies-001
+  field: 创作过程/继任
+  source_id: ch30-latin-america-south
+  source_span: L21
+  original_quote: 其继任者是胡安·安东尼奥·里奥斯（Juan Antonio Ríos），他通过智利经济发展局继续发展国家资本主义。
+  claim_scope: basic_fact
+  accessed_date: null
+- evidence_id: evd-rios-state-companies-002
+  field: 创作过程/公司
+  source_id: ch30-latin-america-south
+  source_span: L21
+  original_quote: 这一举措促成了三个国家公司的诞生，分别是1943年的国家电力公司（Empresa Nacional de Electricidad，简称Endesa）、1945年的国家石油公司（Empresa Nacional de Petróleos，简称ENAP）和1946年的太平洋钢铁公司（Compañía de Aceros del Pacífico，简称CAP）。
+  claim_scope: basic_fact
+  accessed_date: null
+- evidence_id: evd-rios-state-companies-003
+  field: 创作过程/钢铁
+  source_id: ch30-latin-america-south
+  source_span: L21
+  original_quote: 这三家公司开始联合运营一家规模巨大的钢铁厂，即毗邻塔尔卡瓦诺(Talcahuano)港的瓦奇巴托(Huachipato)钢铁厂。
+  claim_scope: basic_fact
+  accessed_date: null
+- evidence_id: evd-rios-state-companies-004
+  field: 创作过程/影响
+  source_id: ch30-latin-america-south
+  source_span: L21
+  original_quote: 虽然里奥斯不是一位铁腕总统，但他对政府介入工业发展的支持使智利经济在二战后成为拉美经济最强的国家之一。
+  claim_scope: basic_fact
+  accessed_date: null

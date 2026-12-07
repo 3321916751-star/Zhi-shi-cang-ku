@@ -1,0 +1,32 @@
+# 证据表 · wassily-chair
+# 生成：scripts/build_evidence.py（evidence_id / source_id / source_span / original_quote 不要手改）
+# 手填：field =「<字段组>/<项目>」，claim_scope = 五级之一
+# 空 field 或空 claim_scope 视为未登记，check_evidence.py 报 E。
+schema_version: 1
+kind: evidence-table
+ku_id: works/wassily-chair.md
+ku_type: work
+doc_id: ch21-weimar-germany
+independence_group: book_ch21-weimar-germany
+evidence:
+- evidence_id: evd-wassily-chair-001
+  field: 基本信息/设计者
+  source_id: ch21-weimar-germany
+  source_span: L300
+  original_quote: 早期德绍时代影响最为深远的一件作品当属1925年由马塞尔·布劳耶设计的瓦西里椅，在他最初的设计中，这把椅子有着镀镍钢管制成的框架和织物质地的椅面与靠背，然而后来，这些织物被更换为皮革（图21.17）。
+  claim_scope: basic_fact
+  accessed_date: null
+- evidence_id: evd-wassily-chair-002
+  field: 创作过程/灵感
+  source_id: ch21-weimar-germany
+  source_span: L302
+  original_quote: 布劳耶的设计灵感可能来源于自行车的钢管车把。
+  claim_scope: basic_fact
+  accessed_date: null
+- evidence_id: evd-wassily-chair-003
+  field: 评价与研究/市场化
+  source_id: ch21-weimar-germany
+  source_span: L302
+  original_quote: 椅子并非在包豪斯的家具工作室中创作而成，而且，布劳耶后来是通过他与合作者在柏林开设的“标准家具”公司将其引入市场的。
+  claim_scope: basic_fact
+  accessed_date: null

@@ -1,0 +1,32 @@
+# 证据表 · hangul
+# 生成：scripts/build_evidence.py（evidence_id / source_id / source_span / original_quote 不要手改）
+# 手填：field =「<字段组>/<项目>」，claim_scope = 五级之一
+# 空 field 或空 claim_scope 视为未登记，check_evidence.py 报 E。
+schema_version: 1
+kind: evidence-table
+ku_id: terms/hangul.md
+ku_type: term
+doc_id: ch07-cultural-encounters
+independence_group: book_ch07-cultural-encounters
+evidence:
+- evidence_id: evd-hangul-001
+  field: 创作过程/目的
+  source_id: ch07-cultural-encounters
+  source_span: L545
+  original_quote: 虽然朝鲜使用中国书法作为其书写语言的基础，但为了提高民众的识字率，1418年至1450年间的统治者世宗大王（Sejong the Great）召集了一众学者研究书写文字的简化。
+  claim_scope: basic_fact
+  accessed_date: null
+- evidence_id: evd-hangul-002
+  field: 基本信息/推广
+  source_id: ch07-cultural-encounters
+  source_span: L545
+  original_quote: 1446年，他推广了一种被称为“朝鲜语字母表书写符”（Hangul）的拼音字母。
+  claim_scope: basic_fact
+  accessed_date: null
+- evidence_id: evd-hangul-003
+  field: 评价与研究/特点
+  source_id: ch07-cultural-encounters
+  source_span: L545
+  original_quote: 与希腊和罗马字母不同，朝鲜语字母不是线性书写的，而是以字块集合形成音节。
+  claim_scope: source_claim
+  accessed_date: null

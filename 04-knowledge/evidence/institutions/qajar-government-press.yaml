@@ -1,0 +1,46 @@
+# 证据表 · qajar-government-press
+# 生成：scripts/build_evidence.py（evidence_id / source_id / source_span / original_quote 不要手改）
+# 手填：field =「<字段组>/<项目>」，claim_scope = 五级之一
+# 空 field 或空 claim_scope 视为未登记，check_evidence.py 报 E。
+schema_version: 1
+kind: evidence-table
+ku_id: institutions/qajar-government-press.md
+ku_type: institution
+doc_id: ch32-middle-east
+independence_group: book_ch32-middle-east
+evidence:
+- evidence_id: evd-qajar-government-press-001
+  field: 创作过程/允许
+  source_id: ch32-middle-east
+  source_span: L1003
+  original_quote: 19 世纪的卡加王朝（Qajar）君主纳赛尔·阿丁·沙哈（Naser al-Din Shah）允许天主教和新 教教徒在那布里斯、德黑兰、伊斯法罕和其他城市建立出版社。
+  claim_scope: basic_fact
+  accessed_date: null
+- evidence_id: evd-qajar-government-press-002
+  field: 创作过程/部门
+  source_id: ch32-middle-east
+  source_span: L1003
+  original_quote: 他还成立了政府印刷部门，印刷了大量书籍，涉及了军队指南、穆斯林领袖列传、欧洲文学作品的翻译和他自己的欧洲游记。
+  claim_scope: basic_fact
+  accessed_date: null
+- evidence_id: evd-qajar-government-press-003
+  field: 创作过程/文件
+  source_id: ch32-middle-east
+  source_span: L1003
+  original_quote: 这类文件可能会配有王冠、狮子、太阳或者纳赛尔·阿-丁（Naser al-Din）自己的图片。
+  claim_scope: basic_fact
+  accessed_date: null
+- evidence_id: evd-qajar-government-press-004
+  field: 创作过程/公报
+  source_id: ch32-middle-east
+  source_span: L1003
+  original_quote: 卡加王朝（Qajar）君主体制的官方公报是《大事年表》（Vaqaye'-e Ettefaqiyeh），该报创建于1851年。
+  claim_scope: basic_fact
+  accessed_date: null
+- evidence_id: evd-qajar-government-press-005
+  field: 创作过程/插图
+  source_id: ch32-middle-east
+  source_span: L1003
+  original_quote: 1860年开始出现插图，大部分都画有国王、男性政府工作人员、法庭举行的仪式或公共建筑。
+  claim_scope: basic_fact
+  accessed_date: null

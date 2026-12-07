@@ -1,0 +1,18 @@
+# 证据表 · minamoto-yoritomo
+# 生成：scripts/build_evidence.py（evidence_id / source_id / source_span / original_quote 不要手改）
+# 手填：field =「<字段组>/<项目>」，claim_scope = 五级之一
+# 空 field 或空 claim_scope 视为未登记，check_evidence.py 报 E。
+schema_version: 1
+kind: evidence-table
+ku_id: persons/minamoto-yoritomo.md
+ku_type: person
+doc_id: ch05-asia-africa-americas
+independence_group: book_ch05-asia-africa-americas
+evidence:
+- evidence_id: evd-minamoto-yoritomo-001
+  field: 职业与生平履历/建政
+  source_id: ch05-asia-africa-americas
+  source_span: L117
+  original_quote: 当源赖朝（Minamoto Yoritomo）在长期的部落战争中胜利后，在镰仓建立了一个军事政府，开始了一直持续到1868年明治维新时期的长期军事力量割据。
+  claim_scope: basic_fact
+  accessed_date: null

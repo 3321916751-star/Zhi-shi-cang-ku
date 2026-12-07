@@ -1,0 +1,32 @@
+# 证据表 · rocketport-food-zone
+# 生成：scripts/build_evidence.py（evidence_id / source_id / source_span / original_quote 不要手改）
+# 手填：field =「<字段组>/<项目>」，claim_scope = 五级之一
+# 空 field 或空 claim_scope 视为未登记，check_evidence.py 报 E。
+schema_version: 1
+kind: evidence-table
+ku_id: works/rocketport-food-zone.md
+ku_type: work
+doc_id: ch28-united-states
+independence_group: book_ch28-united-states
+evidence:
+- evidence_id: evd-rocketport-food-zone-001
+  field: 创作过程/火箭港
+  source_id: ch28-united-states
+  source_span: L779
+  original_quote: 他没有考虑如何将汽车、公交车和火车加入到高效的国家交通系统中，而是创造了一个“火箭港”（Rocketport），精彩地展现了在未来的世界，火箭如何将乘客迅速地从一个大洲带到另一个大洲。
+  claim_scope: basic_fact
+  accessed_date: null
+- evidence_id: evd-rocketport-food-zone-002
+  field: 创作过程/食品
+  source_id: ch28-united-states
+  source_span: L779
+  original_quote: 在食品展区，拉塞尔·赖特设计了一个展位，用娱乐性的戏剧手段解释1879年以来食品种植、加工和销售的过程。
+  claim_scope: basic_fact
+  accessed_date: null
+- evidence_id: evd-rocketport-food-zone-003
+  field: 创作过程/食品
+  source_id: ch28-united-states
+  source_span: L779
+  original_quote: 它的最高潮是一个巨大的带窗户的卵形造型，通过窗户，参观者能看到超现实主义风格的宝石迷阵排列的鳄梨、飞行的龙虾和其他一些精彩场面的展示。
+  claim_scope: basic_fact
+  accessed_date: null

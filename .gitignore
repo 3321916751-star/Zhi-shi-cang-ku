@@ -1,0 +1,17 @@
+# 浏览器配置缓存（含隐私数据，不上传）
+.tmp-edge/
+
+# 脱敏备份与临时文件（可回滚记录，不上传）
+.tmp-redact-backup/
+.tmp-all-fill.yaml
+.tmp_ch21.txt
+.tmp-*/
+
+# Python 字节码缓存
+__pycache__/
+*.py[cod]
+
+# 编辑器和系统文件
+.DS_Store
+Thumbs.db
+*.swp

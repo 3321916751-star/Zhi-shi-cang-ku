@@ -1,0 +1,46 @@
+# 证据表 · true-principles-pugin
+# 生成：scripts/build_evidence.py（evidence_id / source_id / source_span / original_quote 不要手改）
+# 手填：field =「<字段组>/<项目>」，claim_scope = 五级之一
+# 空 field 或空 claim_scope 视为未登记，check_evidence.py 报 E。
+schema_version: 1
+kind: evidence-table
+ku_id: publications/true-principles-pugin.md
+ku_type: publication
+doc_id: ch09-exhibitions-britain
+independence_group: book_ch09-exhibitions-britain
+evidence:
+- evidence_id: evd-true-principles-pugin-001
+  field: 创作过程/主张
+  source_id: ch09-exhibitions-britain
+  source_span: L61
+  original_quote: 在普金1841年出版的《尖顶或基督教建筑的真正原理》（The True Principles of Pointed or Christian Architecture）中，他清楚地表明了将中世纪的形式作为当代建筑和装饰艺术源泉的主张。
+  claim_scope: basic_fact
+  accessed_date: null
+- evidence_id: evd-true-principles-pugin-002
+  field: 评价与研究/支持者
+  source_id: ch09-exhibitions-britain
+  source_span: L61
+  original_quote: 他在书中提倡的几点原则也得到了其他维多利亚时代的设计评论家的支持，如约翰·拉斯金、查尔斯·伊斯特莱克（Charles Eastlake）和威廉·莫里斯。
+  claim_scope: basic_fact
+  accessed_date: null
+- evidence_id: evd-true-principles-pugin-003
+  field: 创作过程/原则
+  source_id: ch09-exhibitions-britain
+  source_span: L61
+  original_quote: 基本上，普金澄清了材料的本质，对于材料支撑的建筑细节和结构 之间的关系也做出了中肯的说明。
+  claim_scope: interpretive_claim
+  accessed_date: null
+- evidence_id: evd-true-principles-pugin-004
+  field: 创作过程/原则
+  source_id: ch09-exhibitions-britain
+  source_span: L61
+  original_quote: 他相信，建筑室内设计和外观形态应该与建筑的目的相一致。
+  claim_scope: source_claim
+  accessed_date: null
+- evidence_id: evd-true-principles-pugin-005
+  field: 评价与研究/辨析
+  source_id: ch09-exhibitions-britain
+  source_span: L61
+  original_quote: 事实上，普金认为，通过哥特式的建筑和物品才能充分体现设计的完整性，但是在《真正原理》一书中他并没有明确地提倡哥特式建筑的回归。
+  claim_scope: source_claim
+  accessed_date: null

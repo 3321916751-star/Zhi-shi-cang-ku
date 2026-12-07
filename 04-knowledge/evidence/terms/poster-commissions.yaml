@@ -1,0 +1,32 @@
+# 证据表 · poster-commissions
+# 生成：scripts/build_evidence.py（evidence_id / source_id / source_span / original_quote 不要手改）
+# 手填：field =「<字段组>/<项目>」，claim_scope = 五级之一
+# 空 field 或空 claim_scope 视为未登记，check_evidence.py 报 E。
+schema_version: 1
+kind: evidence-table
+ku_id: terms/poster-commissions.md
+ku_type: term
+doc_id: ch30-latin-america-south
+independence_group: book_ch30-latin-america-south
+evidence:
+- evidence_id: evd-poster-commissions-001
+  field: 创作过程/委托
+  source_id: ch30-latin-america-south
+  source_span: L176
+  original_quote: 20世纪30年代末海报运动的快速发展，是由于得到大量来自民间组织和活动以及各地方政府和联邦政府的委托任务支持，这也让海报得以深入地与经济和许多社会项目结合在一起。
+  claim_scope: basic_fact
+  accessed_date: null
+- evidence_id: evd-poster-commissions-002
+  field: 创作过程/政府
+  source_id: ch30-latin-america-south
+  source_span: L176
+  original_quote: 政府委托了不少海报设计任务，如全国人口普查、扫盲运动、铁路旅行和旅游，同时圣地亚哥市也用海报来宣传第4届百年独立庆典，艺术博物馆展览会，以及声援团结欧洲被占领国家的政治团体，诸如壳牌、拜耳（Bayer）和智利轮船线公司（Chilean Steamship Line）这样的企业，也开始借助海报来宣传自己的产品和服务。
+  claim_scope: basic_fact
+  accessed_date: null
+- evidence_id: evd-poster-commissions-003
+  field: 创作过程/硝酸盐
+  source_id: ch30-latin-america-south
+  source_span: L176
+  original_quote: 智利的硝酸盐生产商有着通过各种宣传材料推广其产品的悠久历史，随着时间的推移，也诞生了许多为了宣传其产品而委托设计的大量海报。
+  claim_scope: basic_fact
+  accessed_date: null

@@ -1,0 +1,18 @@
+# 证据表 · fernandez-ledesma-gallery-poster
+# 生成：scripts/build_evidence.py（evidence_id / source_id / source_span / original_quote 不要手改）
+# 手填：field =「<字段组>/<项目>」，claim_scope = 五级之一
+# 空 field 或空 claim_scope 视为未登记，check_evidence.py 报 E。
+schema_version: 1
+kind: evidence-table
+ku_id: works/fernandez-ledesma-gallery-poster.md
+ku_type: work
+doc_id: ch29-latin-america-caribbean
+independence_group: book_ch29-latin-america-caribbean
+evidence:
+- evidence_id: evd-fernandez-ledesma-gallery-poster-001
+  field: 创作过程/混合
+  source_id: ch29-latin-america-caribbean
+  source_span: L392
+  original_quote: 这种混合排版很明显地体现在费尔南德斯·莱德斯马为公共教育部的这家画廊的一个展览所做的海报中，他在该设计中将大埃及字体与无衬线字体相结合，并将所有字体以水平和垂直的方式进行排版（图29.11）。
+  claim_scope: basic_fact
+  accessed_date: null

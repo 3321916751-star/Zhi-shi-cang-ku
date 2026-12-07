@@ -1,0 +1,32 @@
+# 证据表 · caras-y-caretas-layout
+# 生成：scripts/build_evidence.py（evidence_id / source_id / source_span / original_quote 不要手改）
+# 手填：field =「<字段组>/<项目>」，claim_scope = 五级之一
+# 空 field 或空 claim_scope 视为未登记，check_evidence.py 报 E。
+schema_version: 1
+kind: evidence-table
+ku_id: terms/caras-y-caretas-layout.md
+ku_type: term
+doc_id: ch30-latin-america-south
+independence_group: book_ch30-latin-america-south
+evidence:
+- evidence_id: evd-caras-y-caretas-layout-001
+  field: 创作过程/封面
+  source_id: ch30-latin-america-south
+  source_span: L252
+  original_quote: 多彩多姿的封面以幽默的图画或漫画为特色，而内页排版则变化很大，有从整页漫画到插图与文章、小说结合的各种排版。
+  claim_scope: basic_fact
+  accessed_date: null
+- evidence_id: evd-caras-y-caretas-layout-002
+  field: 创作过程/版面
+  source_id: ch30-latin-america-south
+  source_span: L252
+  original_quote: 和排版一样，绘画质量也有波动，既有精细微妙的描绘也有一些拙劣的表现，例如在有的版面上，有时候会模仿新艺术风格的字体，并添上由边线组成的边框。
+  claim_scope: basic_fact
+  accessed_date: null
+- evidence_id: evd-caras-y-caretas-layout-003
+  field: 创作过程/称谓
+  source_id: ch30-latin-america-south
+  source_span: L252
+  original_quote: 一些艺术家采用的来自新艺术运动的绘画风格，在布宜诺斯艾利斯被称为现代艺术（arte moderno）。
+  claim_scope: basic_fact
+  accessed_date: null

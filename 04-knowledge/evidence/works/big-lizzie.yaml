@@ -1,0 +1,46 @@
+# 证据表 · big-lizzie
+# 生成：scripts/build_evidence.py（evidence_id / source_id / source_span / original_quote 不要手改）
+# 手填：field =「<字段组>/<项目>」，claim_scope = 五级之一
+# 空 field 或空 claim_scope 视为未登记，check_evidence.py 报 E。
+schema_version: 1
+kind: evidence-table
+ku_id: works/big-lizzie.md
+ku_type: work
+doc_id: ch31-commonwealth
+independence_group: book_ch31-commonwealth
+evidence:
+- evidence_id: evd-big-lizzie-001
+  field: 创作过程/驱动轮
+  source_id: ch31-commonwealth
+  source_span: L304
+  original_quote: 另一项重要的创新是由弗兰克·博特里尔（Frank Bottrill, 1871—1953）发明的驱动轮（traction wheel），它可以在崎岖的地形上进行耕作。
+  claim_scope: basic_fact
+  accessed_date: null
+- evidence_id: evd-big-lizzie-002
+  field: 创作过程/委托
+  source_id: ch31-commonwealth
+  source_span: L304
+  original_quote: 为完成南澳大利亚政府的委托，博特里尔将他设计的驱动轮安装在现有的拖拉机上，紧接着，他又设计出了一款名为“大利兹”（Big Lizzie）的大型拖拉机，它能够适应各种地形并承受重荷。
+  claim_scope: basic_fact
+  accessed_date: null
+- evidence_id: evd-big-lizzie-003
+  field: 创作过程/制造
+  source_id: ch31-commonwealth
+  source_span: L304
+  original_quote: 由于博特里尔曾接受过铁匠培训，因此由他来负责制造拖拉机结构的金属部件，随后又得到来自麦克唐纳公司（A. H. McDonald & Co.）为其他部件制造提供的支持。
+  claim_scope: basic_fact
+  accessed_date: null
+- evidence_id: evd-big-lizzie-004
+  field: 创作过程/停用
+  source_id: ch31-commonwealth
+  source_span: L304
+  original_quote: 尽管借助巨型拖拉机许多工作才得以完成，但1928年，博特里尔仍旧停用了这台设备。
+  claim_scope: basic_fact
+  accessed_date: null
+- evidence_id: evd-big-lizzie-005
+  field: 创作过程/一次性
+  source_id: ch31-commonwealth
+  source_span: L304
+  original_quote: 这样一来，这台拖拉机就成为了一件从未投入批量生产的一次性设备（图31.04）。
+  claim_scope: basic_fact
+  accessed_date: null

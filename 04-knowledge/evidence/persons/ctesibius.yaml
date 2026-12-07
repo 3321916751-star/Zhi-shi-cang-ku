@@ -1,0 +1,25 @@
+# 证据表 · ctesibius
+# 生成：scripts/build_evidence.py（evidence_id / source_id / source_span / original_quote 不要手改）
+# 手填：field =「<字段组>/<项目>」，claim_scope = 五级之一
+# 空 field 或空 claim_scope 视为未登记，check_evidence.py 报 E。
+schema_version: 1
+kind: evidence-table
+ku_id: persons/ctesibius.md
+ku_type: person
+doc_id: ch03-classical-byzantine
+independence_group: book_ch03-classical-byzantine
+evidence:
+- evidence_id: evd-ctesibius-001
+  field: 职业与生平履历/著作
+  source_id: ch03-classical-byzantine
+  source_span: L59
+  original_quote: 亚历山大的特西比乌斯（Ctesibius，公元前285—公元前222年）撰写了第一本关于压缩空气的论著，并制造了第一台气泵。
+  claim_scope: basic_fact
+  accessed_date: null
+- evidence_id: evd-ctesibius-002
+  field: 身份/主要角色
+  source_id: ch03-classical-byzantine
+  source_span: L61
+  original_quote: 包括菲隆、特西比乌斯及希罗在内的一些希腊理论型发明家为机械装置运转构思新的理论，并基于这些理论设计或发明新的设备。
+  claim_scope: source_claim
+  accessed_date: null

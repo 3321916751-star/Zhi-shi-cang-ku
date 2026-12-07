@@ -1,0 +1,25 @@
+# 证据表 · tugendhat-chair
+# 生成：scripts/build_evidence.py（evidence_id / source_id / source_span / original_quote 不要手改）
+# 手填：field =「<字段组>/<项目>」，claim_scope = 五级之一
+# 空 field 或空 claim_scope 视为未登记，check_evidence.py 报 E。
+schema_version: 1
+kind: evidence-table
+ku_id: works/tugendhat-chair.md
+ku_type: work
+doc_id: ch25-central-eastern-europe
+independence_group: book_ch25-central-eastern-europe
+evidence:
+- evidence_id: evd-tugendhat-chair-001
+  field: 基本信息/设计者
+  source_id: ch25-central-eastern-europe
+  source_span: L102
+  original_quote: 最有生命力的功能主义家具并非由捷克人设计，而是密斯·凡·德·罗于1932年在布尔诺为图跟哈特别墅（Villa Tugendhat）设计的钢制皮革餐椅（图25.03）。
+  claim_scope: basic_fact
+  accessed_date: null
+- evidence_id: evd-tugendhat-chair-002
+  field: 创作过程/构造
+  source_id: ch25-central-eastern-europe
+  source_span: L102
+  original_quote: 密斯通过采用钢条支撑皮质座椅和靠背来构造这种悬臂椅，这借鉴了几年前他为1929年巴塞罗那展馆设计的先例。
+  claim_scope: basic_fact
+  accessed_date: null

@@ -1,0 +1,32 @@
+# 证据表 · persia-technical-college
+# 生成：scripts/build_evidence.py（evidence_id / source_id / source_span / original_quote 不要手改）
+# 手填：field =「<字段组>/<项目>」，claim_scope = 五级之一
+# 空 field 或空 claim_scope 视为未登记，check_evidence.py 报 E。
+schema_version: 1
+kind: evidence-table
+ku_id: institutions/persia-technical-college.md
+ku_type: institution
+doc_id: ch32-middle-east
+independence_group: book_ch32-middle-east
+evidence:
+- evidence_id: evd-persia-technical-college-001
+  field: 创作过程/关税
+  source_id: ch32-middle-east
+  source_span: L971
+  original_quote: 政府为这些工厂提供了一些支持，其中包括减免那些成立不足一年、雇佣当地劳动力的工厂进口机器的关税。
+  claim_scope: basic_fact
+  accessed_date: null
+- evidence_id: evd-persia-technical-college-002
+  field: 创作过程/学院
+  source_id: ch32-middle-east
+  source_span: L971
+  original_quote: 为了提高新兴工人阶级的能力，政府在1924年成立了一家技术学院，聘请外国专家对一批波斯的精英学生进行培训。
+  claim_scope: basic_fact
+  accessed_date: null
+- evidence_id: evd-persia-technical-college-003
+  field: 创作过程/评价
+  source_id: ch32-middle-east
+  source_span: L971
+  original_quote: 尽管和从事传统工业的工匠和农民的庞大队伍比，这些努力微不足道，但是这一小部分人为早期的工业经济提供了必要的了解大工厂生产技术的工人。
+  claim_scope: basic_fact
+  accessed_date: null

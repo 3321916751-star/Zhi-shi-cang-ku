@@ -1,0 +1,32 @@
+# 证据表 · igor-sikorsky
+# 生成：scripts/build_evidence.py（evidence_id / source_id / source_span / original_quote 不要手改）
+# 手填：field =「<字段组>/<项目>」，claim_scope = 五级之一
+# 空 field 或空 claim_scope 视为未登记，check_evidence.py 报 E。
+schema_version: 1
+kind: evidence-table
+ku_id: persons/igor-sikorsky.md
+ku_type: person
+doc_id: ch20-soviet-union
+independence_group: book_ch20-soviet-union
+evidence:
+- evidence_id: evd-igor-sikorsky-001
+  field: 基本信息/生卒
+  source_id: ch20-soviet-union
+  source_span: L278
+  original_quote: 在这个政策之下，一名叫伊戈尔·西科斯基（Igor Sikorsky, 1889—1972）的工程师是个例外，1909年他建造了第一架试验性的双叶旋翼直升机。
+  claim_scope: basic_fact
+  accessed_date: null
+- evidence_id: evd-igor-sikorsky-002
+  field: 创作过程/设计
+  source_id: ch20-soviet-union
+  source_span: L278
+  original_quote: 随后西科斯基设计了一个更大的飞机S-22——取名伊利亚·穆罗梅茨（Ilya Muromets），源自一位俄罗斯民间英雄。
+  claim_scope: basic_fact
+  accessed_date: null
+- evidence_id: evd-igor-sikorsky-003
+  field: 评价与研究/结局
+  source_id: ch20-soviet-union
+  source_span: L278
+  original_quote: 西科斯基在十月革命时离开俄国，并且很快移民美国，1939年他最终在美国成功生产了第一架直升机。
+  claim_scope: basic_fact
+  accessed_date: null

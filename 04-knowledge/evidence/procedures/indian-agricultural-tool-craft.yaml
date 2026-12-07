@@ -1,0 +1,18 @@
+# 证据表 · indian-agricultural-tool-craft
+# 生成：scripts/build_evidence.py（evidence_id / source_id / source_span / original_quote 不要手改）
+# 手填：field =「<字段组>/<项目>」，claim_scope = 五级之一
+# 空 field 或空 claim_scope 视为未登记，check_evidence.py 报 E。
+schema_version: 1
+kind: evidence-table
+ku_id: procedures/indian-agricultural-tool-craft.md
+ku_type: procedure
+doc_id: ch34-asia-india-burma
+independence_group: book_ch34-asia-india-burma
+evidence:
+- evidence_id: evd-indian-agricultural-tool-craft-001
+  field: 创作过程/份额
+  source_id: ch34-asia-india-burma
+  source_span: L21
+  original_quote: 为数众多的农村人口和明显的农业优势，令农具成为印度市场中份额最大的一个种类，其主要制造者为铁匠与木匠，他们同时也掌握了娴熟的维修技巧。
+  claim_scope: basic_fact
+  accessed_date: null

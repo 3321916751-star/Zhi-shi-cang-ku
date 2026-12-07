@@ -1,0 +1,53 @@
+# 证据表 · african-household-craft
+# 生成：scripts/build_evidence.py（evidence_id / source_id / source_span / original_quote 不要手改）
+# 手填：field =「<字段组>/<项目>」，claim_scope = 五级之一
+# 空 field 或空 claim_scope 视为未登记，check_evidence.py 报 E。
+schema_version: 1
+kind: evidence-table
+ku_id: terms/african-household-craft.md
+ku_type: term
+doc_id: ch16-asia-africa-preindustrial
+independence_group: book_ch16-asia-africa-preindustrial
+evidence:
+- evidence_id: evd-african-household-craft-001
+  field: 题名/中文名
+  source_id: ch16-asia-africa-preindustrial
+  source_span: L206
+  original_quote: 非洲人对家庭用品的设计并未因为殖民而出现显著变化，在这段时期，传统形式、材料和技术仍被使用。
+  claim_scope: basic_fact
+  accessed_date: null
+- evidence_id: evd-african-household-craft-002
+  field: 基本信息/艺人
+  source_id: ch16-asia-africa-preindustrial
+  source_span: L206
+  original_quote: 其他旅行家的报告中提到铁匠和雕木工，他们作为主要的手艺人生产家庭用品。
+  claim_scope: basic_fact
+  accessed_date: null
+- evidence_id: evd-african-household-craft-003
+  field: 创作过程/传承
+  source_id: ch16-asia-africa-preindustrial
+  source_span: L206
+  original_quote: 技艺传授通常是通过学徒的方式进行，手艺在家庭中由父亲 传给儿子或者叔叔传给侄子。
+  claim_scope: basic_fact
+  accessed_date: null
+- evidence_id: evd-african-household-craft-004
+  field: 创作过程/分工
+  source_id: ch16-asia-africa-preindustrial
+  source_span: L206
+  original_quote: 手工艺有明确的性别划分，打铁和雕木通常被认为是男人的活计，而女人则主要负责制陶和编织。
+  claim_scope: basic_fact
+  accessed_date: null
+- evidence_id: evd-african-household-craft-005
+  field: 创作过程/产品
+  source_id: ch16-asia-africa-preindustrial
+  source_span: L208
+  original_quote: 产品种类包括农业生产工具如锄头和斧子，陶器器皿如食物烹饪和贮藏工具，以及捕鱼的器具、高脚凳、椅子、头枕和床架。
+  claim_scope: basic_fact
+  accessed_date: null
+- evidence_id: evd-african-household-craft-006
+  field: 创作过程/区域
+  source_id: ch16-asia-africa-preindustrial
+  source_span: L210
+  original_quote: 在非洲的一些地方，如尼日利亚，对制陶工和铁匠所产家庭用品的需求不仅局限于当地社区，而且延伸到周边的城镇。
+  claim_scope: basic_fact
+  accessed_date: null

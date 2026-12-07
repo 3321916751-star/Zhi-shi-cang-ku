@@ -1,0 +1,39 @@
+# 证据表 · taut-critique-imitation
+# 生成：scripts/build_evidence.py（evidence_id / source_id / source_span / original_quote 不要手改）
+# 手填：field =「<字段组>/<项目>」，claim_scope = 五级之一
+# 空 field 或空 claim_scope 视为未登记，check_evidence.py 报 E。
+schema_version: 1
+kind: evidence-table
+ku_id: terms/taut-critique-imitation.md
+ku_type: term
+doc_id: ch36-asia-japan
+independence_group: book_ch36-asia-japan
+evidence:
+- evidence_id: evd-taut-critique-imitation-001
+  field: 创作过程/批评
+  source_id: ch36-asia-japan
+  source_span: L59
+  original_quote: 他指出大部分的模型都是欧美产品的粗劣仿制品。
+  claim_scope: basic_fact
+  accessed_date: null
+- evidence_id: evd-taut-critique-imitation-002
+  field: 创作过程/主张
+  source_id: ch36-asia-japan
+  source_span: L59
+  original_quote: 1933年到1934年，在其担任设计顾问期间，陶特中肯地提出“日本应该充分运用其独一无二的精神内涵和独一无二的技术工艺”，停止一味地模仿西方产品。
+  claim_scope: basic_fact
+  accessed_date: null
+- evidence_id: evd-taut-critique-imitation-003
+  field: 创作过程/视角
+  source_id: ch36-asia-japan
+  source_span: L59
+  original_quote: 洋子菊地和其他设计师指出，作为工艺艺术研究所的顾问，陶特采用了一种“现代东方学者”的视角来看待日本工艺并提出一系列革新现代化日本风格的建议。
+  claim_scope: basic_fact
+  accessed_date: null
+- evidence_id: evd-taut-critique-imitation-004
+  field: 创作过程/传统
+  source_id: ch36-asia-japan
+  source_span: L59
+  original_quote: 对于陶特而言，创造现代化的产品和保留“原汁原味的日本风”并不矛盾。
+  claim_scope: basic_fact
+  accessed_date: null

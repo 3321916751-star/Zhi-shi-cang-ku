@@ -1,0 +1,32 @@
+# 证据表 · epigraphic-ware
+# 生成：scripts/build_evidence.py（evidence_id / source_id / source_span / original_quote 不要手改）
+# 手填：field =「<字段组>/<项目>」，claim_scope = 五级之一
+# 空 field 或空 claim_scope 视为未登记，check_evidence.py 报 E。
+schema_version: 1
+kind: evidence-table
+ku_id: terms/epigraphic-ware.md
+ku_type: term
+doc_id: ch04-medieval-islamic
+independence_group: book_ch04-medieval-islamic
+evidence:
+- evidence_id: evd-epigraphic-ware-001
+  field: 基本信息/时段
+  source_id: ch04-medieval-islamic
+  source_span: L189
+  original_quote: 与此同时，在9世纪到11世纪，用阿拉伯铭文进行装饰的陶器风格特征鲜明，史称“铭文器”（epigraphic ware）。
+  claim_scope: basic_fact
+  accessed_date: null
+- evidence_id: evd-epigraphic-ware-002
+  field: 历史用法/前史
+  source_id: ch04-medieval-islamic
+  source_span: L189
+  original_quote: 8世纪，釉彩开始盛行，并延续了几个世纪。
+  claim_scope: basic_fact
+  accessed_date: null
+- evidence_id: evd-epigraphic-ware-003
+  field: 历史用法/研究状况
+  source_id: ch04-medieval-islamic
+  source_span: L189
+  original_quote: 由于现存器物极少，伊斯兰陶器发源地仍在探索中。
+  claim_scope: source_claim
+  accessed_date: null

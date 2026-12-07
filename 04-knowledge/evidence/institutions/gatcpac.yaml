@@ -1,0 +1,40 @@
+# 证据表 · gatcpac
+# 生成：scripts/build_evidence.py（evidence_id / source_id / source_span / original_quote 不要手改）
+# 手填：field =「<字段组>/<项目>」，claim_scope = 五级之一
+# 空 field 或空 claim_scope 视为未登记，check_evidence.py 报 E。
+schema_version: 1
+kind: evidence-table
+ku_id: institutions/gatcpac.md
+ku_type: institution
+doc_id: ch24-western-southern-europe
+independence_group: book_ch24-western-southern-europe
+evidence:
+- evidence_id: evd-gatcpac-001
+  field: 基本信息/性质
+  source_id: ch24-western-southern-europe
+  source_span: L703
+  original_quote: 一些巴塞罗那的理性主义（rationalist）建筑师将现代设计引入西班牙。
+  claim_scope: basic_fact
+  accessed_date: null
+- evidence_id: evd-gatcpac-002
+  field: 基本信息/成立
+  source_id: ch24-western-southern-europe
+  source_span: L703
+  original_quote: 他们自称为“加泰罗尼亚当代建筑进步建筑师和技工团”（Grupo de Artistas y Tecnicos Catalanes para el Progreso de la Arquitectura Contemporanea/Group of Catalan Architects and Technicians for the Progress of Contemporary
+    Architecture，简称GATCPAC）。
+  claim_scope: basic_fact
+  accessed_date: null
+- evidence_id: evd-gatcpac-003
+  field: 创作过程/扩展
+  source_id: ch24-western-southern-europe
+  source_span: L705
+  original_quote: 普里莫·德·里维拉的统治结束时，理性主义运动已经扩展到其他城市——圣塞巴斯蒂安（San Sebastian）、萨拉戈萨（Zaragoza）、毕尔巴鄂（Bilbao）以及马德里。
+  claim_scope: basic_fact
+  accessed_date: null
+- evidence_id: evd-gatcpac-004
+  field: 创作过程/延伸
+  source_id: ch24-western-southern-europe
+  source_span: L705
+  original_quote: 这个组织吸纳了包括“巴塞罗那核心”（Barcelona nucleus）在内的其他所有组织，并沿用了这一名称。
+  claim_scope: basic_fact
+  accessed_date: null

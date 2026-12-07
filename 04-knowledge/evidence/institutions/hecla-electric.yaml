@@ -1,0 +1,67 @@
+# 证据表 · hecla-electric
+# 生成：scripts/build_evidence.py（evidence_id / source_id / source_span / original_quote 不要手改）
+# 手填：field =「<字段组>/<项目>」，claim_scope = 五级之一
+# 空 field 或空 claim_scope 视为未登记，check_evidence.py 报 E。
+schema_version: 1
+kind: evidence-table
+ku_id: institutions/hecla-electric.md
+ku_type: institution
+doc_id: ch31-commonwealth
+independence_group: book_ch31-commonwealth
+evidence:
+- evidence_id: evd-hecla-electric-001
+  field: 创作过程/成功
+  source_id: ch31-commonwealth
+  source_span: L273
+  original_quote: 然而，本土制造商在电热家电和烹饪家电的生产方面更加成功。
+  claim_scope: basic_fact
+  accessed_date: null
+- evidence_id: evd-hecla-electric-002
+  field: 创作过程/产品
+  source_id: ch31-commonwealth
+  source_span: L273
+  original_quote: 在墨尔本，生产这类家电的主要制造商是赫克拉电气有限公司（Hecla Electric Pty Ltd），该公司在20世纪20年代末已经生产了成千上万的电热水壶和茶壶，以及大量的散热器、电暖脚器、电煎锅、瓮、渗滤咖啡壶、烤面包机、炉具和面向咖啡馆、医院和办公室的商业加热设备。
+  claim_scope: basic_fact
+  accessed_date: null
+- evidence_id: evd-hecla-electric-003
+  field: 创作过程/镍铬
+  source_id: ch31-commonwealth
+  source_span: L277
+  original_quote: 经过广泛的实验，马里奥特于1916年开始使用新的镍铬加热元件来制造一系列的加热器。
+  claim_scope: basic_fact
+  accessed_date: null
+- evidence_id: evd-hecla-electric-004
+  field: 创作过程/品牌
+  source_id: ch31-commonwealth
+  source_span: L277
+  original_quote: 3年后，他将加热器的品牌命名为赫克拉（Hecla），源自1919年爆发的冰岛赫克拉火山。
+  claim_scope: basic_fact
+  accessed_date: null
+- evidence_id: evd-hecla-electric-005
+  field: 创作过程/联系
+  source_id: ch31-commonwealth
+  source_span: L277
+  original_quote: 对于马里奥特而言，赫克拉将电和热联系在一起，这也成为了其产品的两大亮点。
+  claim_scope: basic_fact
+  accessed_date: null
+- evidence_id: evd-hecla-electric-006
+  field: 创作过程/销售
+  source_id: ch31-commonwealth
+  source_span: L277
+  original_quote: 到1924年年底，他在澳大利亚各地共销售了8万多台电加热器，并最终将其市场扩大到新西兰、南非和南太平洋。
+  claim_scope: basic_fact
+  accessed_date: null
+- evidence_id: evd-hecla-electric-007
+  field: 创作过程/通用
+  source_id: ch31-commonwealth
+  source_span: L277
+  original_quote: 1930年，美国通用电气公司（General Electric）获得了对该公司的控股权益，不过，赫克拉还是保留了对其本地公司的管理权和标识。
+  claim_scope: basic_fact
+  accessed_date: null
+- evidence_id: evd-hecla-electric-008
+  field: 创作过程/战时
+  source_id: ch31-commonwealth
+  source_span: L277
+  original_quote: 在第二次世界大战期间，赫克拉是军需用品如钢铝盒、海军船用烤箱和飞机零件的主要生产商。
+  claim_scope: basic_fact
+  accessed_date: null

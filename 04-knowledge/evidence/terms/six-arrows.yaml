@@ -1,0 +1,53 @@
+# 证据表 · six-arrows
+# 生成：scripts/build_evidence.py（evidence_id / source_id / source_span / original_quote 不要手改）
+# 手填：field =「<字段组>/<项目>」，claim_scope = 五级之一
+# 空 field 或空 claim_scope 视为未登记，check_evidence.py 报 E。
+schema_version: 1
+kind: evidence-table
+ku_id: terms/six-arrows.md
+ku_type: term
+doc_id: ch32-middle-east
+independence_group: book_ch32-middle-east
+evidence:
+- evidence_id: evd-six-arrows-001
+  field: 创作过程/提出
+  source_id: ch32-middle-east
+  source_span: L57
+  original_quote: 在 1931 年的革命人民党（土耳其人民党）代表大会上，阿塔图尔克提出了 6 条基本原则作为其执政基础，被称为六支箭（Altı Ok）。
+  claim_scope: basic_fact
+  accessed_date: null
+- evidence_id: evd-six-arrows-002
+  field: 创作过程/徽标
+  source_id: ch32-middle-east
+  source_span: L57
+  original_quote: 在党徽中表现为从一个由负空间描绘的范围向西面八方射出的六枝箭。
+  claim_scope: basic_fact
+  accessed_date: null
+- evidence_id: evd-six-arrows-003
+  field: 创作过程/原则
+  source_id: ch32-middle-east
+  source_span: L57
+  original_quote: 箭头所代表的 6 个基本原则规定了建立在现代体系基础上的宪政共和国，共和国以服务国家利益为目的。
+  claim_scope: basic_fact
+  accessed_date: null
+- evidence_id: evd-six-arrows-004
+  field: 创作过程/政府
+  source_id: ch32-middle-east
+  source_span: L57
+  original_quote: 实施 6 项原则的核心是以阿塔图尔克为核心的强有力的政府。
+  claim_scope: basic_fact
+  accessed_date: null
+- evidence_id: evd-six-arrows-005
+  field: 创作过程/国家主义
+  source_id: ch32-middle-east
+  source_span: L57
+  original_quote: 作为 6 大原则之一的国家主义，宣布政府在土耳其经济发展中承担主要责任。
+  claim_scope: basic_fact
+  accessed_date: null
+- evidence_id: evd-six-arrows-006
+  field: 创作过程/民营
+  source_id: ch32-middle-east
+  source_span: L57
+  original_quote: 阿塔图尔克曾用优选的民营企业来推动土耳其经济发展，但这种策略在整个 20 世纪 20 年代都没有获得成功。
+  claim_scope: basic_fact
+  accessed_date: null

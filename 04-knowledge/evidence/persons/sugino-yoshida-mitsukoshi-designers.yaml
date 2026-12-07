@@ -1,0 +1,32 @@
+# 证据表 · sugino-yoshida-mitsukoshi-designers
+# 生成：scripts/build_evidence.py（evidence_id / source_id / source_span / original_quote 不要手改）
+# 手填：field =「<字段组>/<项目>」，claim_scope = 五级之一
+# 空 field 或空 claim_scope 视为未登记，check_evidence.py 报 E。
+schema_version: 1
+kind: evidence-table
+ku_id: persons/sugino-yoshida-mitsukoshi-designers.md
+ku_type: person
+doc_id: ch36-asia-japan
+independence_group: book_ch36-asia-japan
+evidence:
+- evidence_id: evd-sugino-yoshida-mitsukoshi-designers-001
+  field: 创作过程/平冈
+  source_id: ch36-asia-japan
+  source_span: L261
+  original_quote: 1913年，平冈（Hiraoka Gompachiro）（生卒不详）运用桥口五叶的方式，绘画了一名身着华丽图样和服，手拿日本传统琵琶的女子。
+  claim_scope: basic_fact
+  accessed_date: null
+- evidence_id: evd-sugino-yoshida-mitsukoshi-designers-002
+  field: 创作过程/全球性
+  source_id: ch36-asia-japan
+  source_span: L261
+  original_quote: 在她的旁边，摆放着三越所宣传的分离主义椅子、桌子以及新艺术花瓶，墙上是欧洲风的印花，表明了百货超市家庭陈列和室内装修的全球性特征。
+  claim_scope: basic_fact
+  accessed_date: null
+- evidence_id: evd-sugino-yoshida-mitsukoshi-designers-003
+  field: 创作过程/首席
+  source_id: ch36-asia-japan
+  source_span: L261
+  original_quote: 不同于独立艺术家桥口五叶和平冈，杉浦非水于1910年加入了三越1909年创立的艺术部，成为了首席设计师。
+  claim_scope: basic_fact
+  accessed_date: null

@@ -1,0 +1,32 @@
+# 证据表 · dadabhai-naroji
+# 生成：scripts/build_evidence.py（evidence_id / source_id / source_span / original_quote 不要手改）
+# 手填：field =「<字段组>/<项目>」，claim_scope = 五级之一
+# 空 field 或空 claim_scope 视为未登记，check_evidence.py 报 E。
+schema_version: 1
+kind: evidence-table
+ku_id: persons/dadabhai-naroji.md
+ku_type: person
+doc_id: ch16-asia-africa-preindustrial
+independence_group: book_ch16-asia-africa-preindustrial
+evidence:
+- evidence_id: evd-dadabhai-naroji-001
+  field: 题名/中文名
+  source_id: ch16-asia-africa-preindustrial
+  source_span: L119
+  original_quote: 在多种抵抗政策的缘由之中，达达拜·那鲁吉（Dadabhai Naroji, 1825—1917年）经济理论影响较大。
+  claim_scope: basic_fact
+  accessed_date: null
+- evidence_id: evd-dadabhai-naroji-002
+  field: 基本信息/生卒
+  source_id: ch16-asia-africa-preindustrial
+  source_span: L119
+  original_quote: 达达拜·那鲁吉是国会的创始人，也是第一个在19世纪60年代提出印度贫困问题的学者。
+  claim_scope: basic_fact
+  accessed_date: null
+- evidence_id: evd-dadabhai-naroji-003
+  field: 创作过程/转向
+  source_id: ch16-asia-africa-preindustrial
+  source_span: L119
+  original_quote: 最初，那鲁吉呼吁英国政府需要负主要责任，但随后他成为独立运动的领袖。
+  claim_scope: basic_fact
+  accessed_date: null

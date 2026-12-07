@@ -1,0 +1,39 @@
+# 证据表 · rickshaw-china
+# 生成：scripts/build_evidence.py（evidence_id / source_id / source_span / original_quote 不要手改）
+# 手填：field =「<字段组>/<项目>」，claim_scope = 五级之一
+# 空 field 或空 claim_scope 视为未登记，check_evidence.py 报 E。
+schema_version: 1
+kind: evidence-table
+ku_id: works/rickshaw-china.md
+ku_type: work
+doc_id: ch35-asia-china-siam
+independence_group: book_ch35-asia-china-siam
+evidence:
+- evidence_id: evd-rickshaw-china-001
+  field: 创作过程/普及
+  source_id: ch35-asia-china-siam
+  source_span: L51
+  original_quote: 民国时期现代交通运输发展缓慢，在20世纪初期的城市中，使用最为广泛的交通工具是人力车。
+  claim_scope: basic_fact
+  accessed_date: null
+- evidence_id: evd-rickshaw-china-002
+  field: 创作过程/改良
+  source_id: ch35-asia-china-siam
+  source_span: L51
+  original_quote: 第一辆人力车是在19世纪80年代由其发源地日本进口的，但是，中国的设计师和工匠随后就对这种原初形式进行了改良，他们用更轻质的材料取代了原有的铁质框架，并添加了辐条车轮（图35.01）。
+  claim_scope: basic_fact
+  accessed_date: null
+- evidence_id: evd-rickshaw-china-003
+  field: 创作过程/路面
+  source_id: ch35-asia-china-siam
+  source_span: L53
+  original_quote: 当城市中原有的粗糙土路被重新铺设后，人力车也变得更便于推拉了。
+  claim_scope: basic_fact
+  accessed_date: null
+- evidence_id: evd-rickshaw-china-004
+  field: 创作过程/职业
+  source_id: ch35-asia-china-siam
+  source_span: L53
+  original_quote: 这一交通工具也催 生出了人力车夫这种职业，在1915年的北京，人力车夫的数量便已超过20000人，在没有机动车的情况下，他们将乘客送往城市的各个角落。
+  claim_scope: basic_fact
+  accessed_date: null

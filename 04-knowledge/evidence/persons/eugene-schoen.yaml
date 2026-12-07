@@ -1,0 +1,39 @@
+# 证据表 · eugene-schoen
+# 生成：scripts/build_evidence.py（evidence_id / source_id / source_span / original_quote 不要手改）
+# 手填：field =「<字段组>/<项目>」，claim_scope = 五级之一
+# 空 field 或空 claim_scope 视为未登记，check_evidence.py 报 E。
+schema_version: 1
+kind: evidence-table
+ku_id: persons/eugene-schoen.md
+ku_type: person
+doc_id: ch28-united-states
+independence_group: book_ch28-united-states
+evidence:
+- evidence_id: evd-eugene-schoen-001
+  field: 创作过程/风格
+  source_id: ch28-united-states
+  source_span: L127
+  original_quote: 与罗德相比，尤金·舍恩（Eugene Schoen, 1880—1957）更多致力于受奥地利、德国和法国风格的影响的高品位家具。
+  claim_scope: basic_fact
+  accessed_date: null
+- evidence_id: evd-eugene-schoen-002
+  field: 创作过程/风格
+  source_id: ch28-united-states
+  source_span: L127
+  original_quote: 舍恩早期学习建筑，擅长为私人住宅、银行、剧院和百货公司做室内设计。
+  claim_scope: basic_fact
+  accessed_date: null
+- evidence_id: evd-eugene-schoen-003
+  field: 创作过程/委托
+  source_id: ch28-united-states
+  source_span: L127
+  original_quote: 他也为远洋轮船“利维坦”号（Leviathan）设计了夜总会，并且为芝加哥“世纪进程展”的纽约州展厅提供设计咨询。
+  claim_scope: basic_fact
+  accessed_date: null
+- evidence_id: evd-eugene-schoen-004
+  field: 创作过程/品味
+  source_id: ch28-united-states
+  source_span: L127
+  original_quote: 在纽约的所有设计师中，舍恩的品味更像法国装饰家，因为他对新古典主义的形式感兴趣，喜欢奢侈的材料。
+  claim_scope: basic_fact
+  accessed_date: null

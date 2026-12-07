@@ -1,0 +1,46 @@
+# 证据表 · gunpowder-weapons-song
+# 生成：scripts/build_evidence.py（evidence_id / source_id / source_span / original_quote 不要手改）
+# 手填：field =「<字段组>/<项目>」，claim_scope = 五级之一
+# 空 field 或空 claim_scope 视为未登记，check_evidence.py 报 E。
+schema_version: 1
+kind: evidence-table
+ku_id: works/gunpowder-weapons-song.md
+ku_type: work
+doc_id: ch05-asia-africa-americas
+independence_group: book_ch05-asia-africa-americas
+evidence:
+- evidence_id: evd-gunpowder-weapons-song-001
+  field: 基本信息/技术基础
+  source_id: ch05-asia-africa-americas
+  source_span: L72
+  original_quote: 在宋朝时期，最具突破性的发明是武器，而各种武器的发明则建立于火药的发明之上。
+  claim_scope: source_claim
+  accessed_date: null
+- evidence_id: evd-gunpowder-weapons-song-002
+  field: 版本与存世/文献
+  source_id: ch05-asia-africa-americas
+  source_span: L72
+  original_quote: 火药的配方最早被记录于1044年出版的《武经总要》（最重要军事技术的集合）中，早早领先于1250年罗吉尔·培根的《论艺术和自然界的秘密以及论魔法的荒诞的信》中提到的火药成分。
+  claim_scope: basic_fact
+  accessed_date: null
+- evidence_id: evd-gunpowder-weapons-song-003
+  field: 评价与研究/时间差
+  source_id: ch05-asia-africa-americas
+  source_span: L74
+  original_quote: 火药战争的开始远早于黑火药配方的出版。
+  claim_scope: source_claim
+  accessed_date: null
+- evidence_id: evd-gunpowder-weapons-song-004
+  field: 创作过程/火器种类
+  source_id: ch05-asia-africa-americas
+  source_span: L74
+  original_quote: 在宋代，有生产使用火药的“火器”大型制造厂，其中包括火长矛、火箭、火焰喷射器和火攻船。
+  claim_scope: basic_fact
+  accessed_date: null
+- evidence_id: evd-gunpowder-weapons-song-005
+  field: 创作过程/爆炸装备
+  source_id: ch05-asia-africa-americas
+  source_span: L74
+  original_quote: 其他火药驱动的装备包括装满炸药和铸铁外壳的炸弹、在空中爆炸的信号弹、扔向敌人的装满火药的陶瓷或金属容器的早期手榴弹和发射小型炮弹的青铜大炮。
+  claim_scope: basic_fact
+  accessed_date: null

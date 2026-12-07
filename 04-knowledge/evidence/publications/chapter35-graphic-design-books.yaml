@@ -1,0 +1,32 @@
+# 证据表 · chapter35-graphic-design-books
+# 生成：scripts/build_evidence.py（evidence_id / source_id / source_span / original_quote 不要手改）
+# 手填：field =「<字段组>/<项目>」，claim_scope = 五级之一
+# 空 field 或空 claim_scope 视为未登记，check_evidence.py 报 E。
+schema_version: 1
+kind: evidence-table
+ku_id: publications/chapter35-graphic-design-books.md
+ku_type: publication
+doc_id: ch35-asia-china-siam
+independence_group: book_ch35-asia-china-siam
+evidence:
+- evidence_id: evd-chapter35-graphic-design-books-001
+  field: 创作过程/梁庄爱伦
+  source_id: ch35-asia-china-siam
+  source_span: L556
+  original_quote: 'Twentieth-Century Shanghai. Honolulu: University of Hawaii Press, 2004.'
+  claim_scope: basic_fact
+  accessed_date: null
+- evidence_id: evd-chapter35-graphic-design-books-002
+  field: 创作过程/米尼克
+  source_id: ch35-asia-china-siam
+  source_span: L592
+  original_quote: 'Minick, Scott and Jiao Ping. Chinese Graphic Design in the Twentieth Century. New York: Van Nostrand Reinhold, 2010 (c. 1990).'
+  claim_scope: basic_fact
+  accessed_date: null
+- evidence_id: evd-chapter35-graphic-design-books-003
+  field: 创作过程/伦特
+  source_id: ch35-asia-china-siam
+  source_span: L568
+  original_quote: 'Lent, John A. Illustrating Asia: Comics, Humor Magazines, and Picture Books. Honolulu: University of Hawaii Press, 2001.'
+  claim_scope: basic_fact
+  accessed_date: null

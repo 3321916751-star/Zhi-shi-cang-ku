@@ -1,0 +1,32 @@
+# 证据表 · vsevolod-meyerhold
+# 生成：scripts/build_evidence.py（evidence_id / source_id / source_span / original_quote 不要手改）
+# 手填：field =「<字段组>/<项目>」，claim_scope = 五级之一
+# 空 field 或空 claim_scope 视为未登记，check_evidence.py 报 E。
+schema_version: 1
+kind: evidence-table
+ku_id: persons/vsevolod-meyerhold.md
+ku_type: person
+doc_id: ch20-soviet-union
+independence_group: book_ch20-soviet-union
+evidence:
+- evidence_id: evd-vsevolod-meyerhold-001
+  field: 基本信息/生卒
+  source_id: ch20-soviet-union
+  source_span: L251
+  original_quote: 维尔托夫与剧院导演弗谢沃洛德·梅耶赫德（Vsevolod Meyerhold, 1874—1940）都渴望突破传统电影的桎梏。
+  claim_scope: basic_fact
+  accessed_date: null
+- evidence_id: evd-vsevolod-meyerhold-002
+  field: 创作过程/贡献
+  source_id: ch20-soviet-union
+  source_span: L251
+  original_quote: 取而代之的是他发明的一种名为“生物力学”（biomechanics）的表演技巧，这是从弗雷德里克·温斯洛·泰勒（Frederick Winslow Taylor）提高工人工作效率的做法中得到的灵感。
+  claim_scope: basic_fact
+  accessed_date: null
+- evidence_id: evd-vsevolod-meyerhold-003
+  field: 创作过程/合作
+  source_id: ch20-soviet-union
+  source_span: L253
+  original_quote: 梅耶赫德关于表演和编剧的激进理论与构成主义的“雕塑是艺术家用原材料创造出一种外在结构”的观点完美契合。
+  claim_scope: basic_fact
+  accessed_date: null

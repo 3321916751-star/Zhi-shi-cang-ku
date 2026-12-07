@@ -1,0 +1,74 @@
+# 证据表 · philon-of-byzantium
+# 生成：scripts/build_evidence.py（evidence_id / source_id / source_span / original_quote 不要手改）
+# 手填：field =「<字段组>/<项目>」，claim_scope = 五级之一
+# 空 field 或空 claim_scope 视为未登记，check_evidence.py 报 E。
+schema_version: 1
+kind: evidence-table
+ku_id: persons/philon-of-byzantium.md
+ku_type: person
+doc_id: ch03-classical-byzantine
+independence_group: book_ch03-classical-byzantine
+evidence:
+- evidence_id: evd-philon-of-byzantium-001
+  field: 基本信息/身份
+  source_id: ch03-classical-byzantine
+  source_span: L59
+  original_quote: 拜占庭的菲隆（Philon，约公元前280—公元前220年）是其中最为著名的发明家。
+  claim_scope: interpretive_claim
+  accessed_date: null
+- evidence_id: evd-philon-of-byzantium-002
+  field: 身份/主要角色
+  source_id: ch03-classical-byzantine
+  source_span: L61
+  original_quote: 包括菲隆、特西比乌斯及希罗在内的一些希腊理论型发明家为机械装置运转构思新的理论，并基于这些理论设计或发明新的设备。
+  claim_scope: source_claim
+  accessed_date: null
+- evidence_id: evd-philon-of-byzantium-003
+  field: 职业与生平履历/著作
+  source_id: ch03-classical-byzantine
+  source_span: L170
+  original_quote: 拜占庭的早期居民希腊工程师菲隆（约公元前280—公元前220），编撰了大型力学著作《力学纲要》（Mechanike Syntaxis）。
+  claim_scope: basic_fact
+  accessed_date: null
+- evidence_id: evd-philon-of-byzantium-004
+  field: 职业与生平履历/工程范围
+  source_id: ch03-classical-byzantine
+  source_span: L170
+  original_quote: 它旨在将力学的一般原理用于特定工程中，包括军事及民用项目，例如修建港口、制造大炮、建造堡垒及制作机械玩具。
+  claim_scope: basic_fact
+  accessed_date: null
+- evidence_id: evd-philon-of-byzantium-005
+  field: 身份/主要角色
+  source_id: ch03-classical-byzantine
+  source_span: L172
+  original_quote: 正如之前提到的，菲隆是最早的一批机械装置理论家。
+  claim_scope: source_claim
+  accessed_date: null
+- evidence_id: evd-philon-of-byzantium-006
+  field: 职业与生平履历/水力装置
+  source_id: ch03-classical-byzantine
+  source_span: L172
+  original_quote: 他随后又将目光转向了其他领域的物品上，如首次出现在他所著的《气体力学》（Pneumatics）一书中的水磨；弩上的链条装置，让弓可以不断射箭直到射完为止；流体动力卡纵装置，可以使得盥洗盆内的水自动流出。
+  claim_scope: basic_fact
+  accessed_date: null
+- evidence_id: evd-philon-of-byzantium-007
+  field: 职业与生平履历/自动装置
+  source_id: ch03-classical-byzantine
+  source_span: L172
+  original_quote: 他还对自动装置感兴趣，包括像机器人那样右手持有酒壶的类似人类的自动装置，当把杯子放在左手时，可激发酒壶自动倾倒装置，之后按照预期将水同酒混合在一起。
+  claim_scope: basic_fact
+  accessed_date: null
+- evidence_id: evd-philon-of-byzantium-008
+  field: 职业与生平履历/方法特征
+  source_id: ch03-classical-byzantine
+  source_span: L172
+  original_quote: 菲隆依据基础机械原理设想了多种应用方式，这种能力是在物质世界建构多样化手工艺品综合思考的早期案例。
+  claim_scope: source_claim
+  accessed_date: null
+- evidence_id: evd-philon-of-byzantium-009
+  field: 评价与研究/流传判断
+  source_id: ch03-classical-byzantine
+  source_span: L172
+  original_quote: 这种思想极为罕见，并随着时间的推移被保留下来。
+  claim_scope: source_claim
+  accessed_date: null

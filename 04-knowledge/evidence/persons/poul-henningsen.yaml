@@ -1,0 +1,53 @@
+# 证据表 · poul-henningsen
+# 生成：scripts/build_evidence.py（evidence_id / source_id / source_span / original_quote 不要手改）
+# 手填：field =「<字段组>/<项目>」，claim_scope = 五级之一
+# 空 field 或空 claim_scope 视为未登记，check_evidence.py 报 E。
+schema_version: 1
+kind: evidence-table
+ku_id: persons/poul-henningsen.md
+ku_type: person
+doc_id: ch26-scandinavia
+independence_group: book_ch26-scandinavia
+evidence:
+- evidence_id: evd-poul-henningsen-001
+  field: 基本信息/身份
+  source_id: ch26-scandinavia
+  source_span: L138
+  original_quote: 1926年，波尔·亨明森（Poul Henningsen, 1894—1967）和一群同行建筑师发起了一个激进 的呼吁，要求一种新的社会设计方法。
+  claim_scope: basic_fact
+  accessed_date: null
+- evidence_id: evd-poul-henningsen-002
+  field: 创作过程/社会设计
+  source_id: ch26-scandinavia
+  source_span: L138
+  original_quote: 他们创办杂志《批评评论》以宣传这一呼吁，并出版到1928年。
+  claim_scope: basic_fact
+  accessed_date: null
+- evidence_id: evd-poul-henningsen-003
+  field: 创作过程/PH灯
+  source_id: ch26-scandinavia
+  source_span: L138
+  original_quote: 为大家所熟悉的PH系列灯具在漫射光线时要通过数层的金属罩片，这些金属罩片的曲率需经过亨明森仔细严格的调试以保证最大限度地过滤掉电灯泡的眩光。
+  claim_scope: basic_fact
+  accessed_date: null
+- evidence_id: evd-poul-henningsen-004
+  field: 创作过程/工业美学
+  source_id: ch26-scandinavia
+  source_span: L138
+  original_quote: 他反对对工艺品大力颂扬并致力于设计能够大批量生产的灯具。
+  claim_scope: basic_fact
+  accessed_date: null
+- evidence_id: evd-poul-henningsen-005
+  field: 创作过程/工业美学
+  source_id: ch26-scandinavia
+  source_span: L138
+  original_quote: 这些灯具的现代工业美学特点使其在丹麦国外大受欢迎，尤其是在德国的德意志制造联盟和新法兰克福计划（Neue Frankfurt）的设计者们极力推动发展这些灯具。
+  claim_scope: basic_fact
+  accessed_date: null
+- evidence_id: evd-poul-henningsen-006
+  field: 评价与研究/定位
+  source_id: ch26-scandinavia
+  source_span: L140
+  original_quote: 亨明森以其基于激进社会进程的工业美学思想彻底颠覆了对标准物质和家具种类的惯例。
+  claim_scope: basic_fact
+  accessed_date: null

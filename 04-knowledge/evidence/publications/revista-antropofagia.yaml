@@ -1,0 +1,39 @@
+# 证据表 · revista-antropofagia
+# 生成：scripts/build_evidence.py（evidence_id / source_id / source_span / original_quote 不要手改）
+# 手填：field =「<字段组>/<项目>」，claim_scope = 五级之一
+# 空 field 或空 claim_scope 视为未登记，check_evidence.py 报 E。
+schema_version: 1
+kind: evidence-table
+ku_id: publications/revista-antropofagia.md
+ku_type: publication
+doc_id: ch29-latin-america-caribbean
+independence_group: book_ch29-latin-america-caribbean
+evidence:
+- evidence_id: evd-revista-antropofagia-001
+  field: 创作过程/创刊
+  source_id: ch29-latin-america-caribbean
+  source_span: L547
+  original_quote: 1928年，《食人族评论》（Revista de Antropofagia）第一期出版，德·安德拉德的《食人族宣言》成为了卖点。
+  claim_scope: basic_fact
+  accessed_date: null
+- evidence_id: evd-revista-antropofagia-002
+  field: 创作过程/阶段
+  source_id: ch29-latin-america-caribbean
+  source_span: L547
+  original_quote: 该评论发展的第一阶段延续了十期，随后《食人族评论》变成了一份画报，并由《圣保罗日报》（Diário de Sao Paulo）以周刊的形式发行了一小段时间。
+  claim_scope: basic_fact
+  accessed_date: null
+- evidence_id: evd-revista-antropofagia-003
+  field: 创作过程/排版
+  source_id: ch29-latin-america-caribbean
+  source_span: L547
+  original_quote: 以这种形式，编辑们还是进行了不少排版实验，他们常常喜欢单独使用大加粗文本的引号以及在有序排列的两栏布局中混合使用各类字体。
+  claim_scope: basic_fact
+  accessed_date: null
+- evidence_id: evd-revista-antropofagia-004
+  field: 创作过程/中止
+  source_id: ch29-latin-america-caribbean
+  source_span: L547
+  original_quote: 1930年，随着热图利奥·瓦加斯掌权，知识分子世界大同和政治大不敬的氛围发生了改变，先锋派期待创造一种“Brasilidade”或巴西人的现代表达方式的冲动逐渐偃旗息鼓。
+  claim_scope: basic_fact
+  accessed_date: null

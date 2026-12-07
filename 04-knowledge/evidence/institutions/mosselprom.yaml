@@ -1,0 +1,32 @@
+# 证据表 · mosselprom
+# 生成：scripts/build_evidence.py（evidence_id / source_id / source_span / original_quote 不要手改）
+# 手填：field =「<字段组>/<项目>」，claim_scope = 五级之一
+# 空 field 或空 claim_scope 视为未登记，check_evidence.py 报 E。
+schema_version: 1
+kind: evidence-table
+ku_id: institutions/mosselprom.md
+ku_type: institution
+doc_id: ch20-soviet-union
+independence_group: book_ch20-soviet-union
+evidence:
+- evidence_id: evd-mosselprom-001
+  field: 基本信息/性质
+  source_id: ch20-soviet-union
+  source_span: L296
+  original_quote: 广告代理的客户包括销售轻工业产品的国营企业“雷兹诺切斯特”（Rezinotrest）、位于莫斯科的大型百货商场古姆（GUM）、国营出版社戈斯达特出版社和大型国营农产品分销机构“莫塞普罗姆”（Mosselprom）。
+  claim_scope: basic_fact
+  accessed_date: null
+- evidence_id: evd-mosselprom-002
+  field: 评价与研究/形象设计
+  source_id: ch20-soviet-union
+  source_span: L300
+  original_quote: 他雇用了很多艺术家试图直观地创造出一个识别形象，这个项目涉及的领域从描画有抱持丰盛产品农场工人的徽章到设计海报、包装和价目表，甚至还有国营商店中烟草销售人员的彩色罩衫等。
+  claim_scope: basic_fact
+  accessed_date: null
+- evidence_id: evd-mosselprom-003
+  field: 创作过程/口号
+  source_id: ch20-soviet-union
+  source_span: L302
+  original_quote: 马雅科夫斯基创作了一句口号，“只在‘莫塞普罗姆’才有”。
+  claim_scope: basic_fact
+  accessed_date: null

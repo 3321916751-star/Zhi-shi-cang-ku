@@ -1,0 +1,32 @@
+# 证据表 · ford-model-t-decline
+# 生成：scripts/build_evidence.py（evidence_id / source_id / source_span / original_quote 不要手改）
+# 手填：field =「<字段组>/<项目>」，claim_scope = 五级之一
+# 空 field 或空 claim_scope 视为未登记，check_evidence.py 报 E。
+schema_version: 1
+kind: evidence-table
+ku_id: persons/ford-model-t-decline.md
+ku_type: person
+doc_id: ch28-united-states
+independence_group: book_ch28-united-states
+evidence:
+- evidence_id: evd-ford-model-t-decline-001
+  field: 创作过程/领先
+  source_id: ch28-united-states
+  source_span: L466
+  original_quote: 1921 年，亨利·福特在大批量汽车制造占据领先地位，保持了美国销售的主要份额，达到 55%，比最接近的竞争对手通用汽车领先了 12 个百分点。
+  claim_scope: basic_fact
+  accessed_date: null
+- evidence_id: evd-ford-model-t-decline-002
+  field: 创作过程/下滑
+  source_id: ch28-united-states
+  source_span: L466
+  original_quote: 然而到了 1924 年，福特的销售开始下滑，很大程度是因为亨利·福特拒绝更改 T 型车的设计，而其他公司，特别是通用汽车开始 推出年度款式更新，事实证明这对公众更有吸引力。
+  claim_scope: basic_fact
+  accessed_date: null
+- evidence_id: evd-ford-model-t-decline-003
+  field: 创作过程/偏好
+  source_id: ch28-united-states
+  source_span: L466
+  original_quote: 重要的变化之一是公众喜欢封闭的车身和更具雕塑感的设计。
+  claim_scope: basic_fact
+  accessed_date: null

@@ -1,0 +1,18 @@
+# 证据表 · chocolat-poulain-siam-card
+# 生成：scripts/build_evidence.py（evidence_id / source_id / source_span / original_quote 不要手改）
+# 手填：field =「<字段组>/<项目>」，claim_scope = 五级之一
+# 空 field 或空 claim_scope 视为未登记，check_evidence.py 报 E。
+schema_version: 1
+kind: evidence-table
+ku_id: works/chocolat-poulain-siam-card.md
+ku_type: work
+doc_id: ch16-asia-africa-preindustrial
+independence_group: book_ch16-asia-africa-preindustrial
+evidence:
+- evidence_id: evd-chocolat-poulain-siam-card-001
+  field: 题名/中文名
+  source_id: ch16-asia-africa-preindustrial
+  source_span: L274
+  original_quote: 尽管大部分这样的卡片都将暹罗人以最异域和最刻板的方式来描绘，但是至少有一个公司，即法国的普兰巧克力公司（Chocolat Poulain），采用了一种更尊重暹罗文化的方式，它将公司产品与朱拉隆功国王及他的家人联系在一起（图16.12）。
+  claim_scope: basic_fact
+  accessed_date: null

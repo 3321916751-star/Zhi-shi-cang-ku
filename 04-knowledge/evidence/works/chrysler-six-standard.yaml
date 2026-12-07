@@ -1,0 +1,32 @@
+# 证据表 · chrysler-six-standard
+# 生成：scripts/build_evidence.py（evidence_id / source_id / source_span / original_quote 不要手改）
+# 手填：field =「<字段组>/<项目>」，claim_scope = 五级之一
+# 空 field 或空 claim_scope 视为未登记，check_evidence.py 报 E。
+schema_version: 1
+kind: evidence-table
+ku_id: works/chrysler-six-standard.md
+ku_type: work
+doc_id: ch28-united-states
+independence_group: book_ch28-united-states
+evidence:
+- evidence_id: evd-chrysler-six-standard-001
+  field: 创作过程/性能
+  source_id: ch28-united-states
+  source_span: L534
+  original_quote: 它能达到70迈/小时的高速，仅仅低于价格是它两倍的帕卡德汽车，它的效率可以与价格贵5倍的达森伯格汽车形成竞争。
+  claim_scope: basic_fact
+  accessed_date: null
+- evidence_id: evd-chrysler-six-standard-002
+  field: 创作过程/装备
+  source_id: ch28-united-states
+  source_span: L534
+  original_quote: “克莱斯勒6”也比中档汽车中的主要竞争对手——通用别克汽车拥有更多装备。
+  claim_scope: basic_fact
+  accessed_date: null
+- evidence_id: evd-chrysler-six-standard-003
+  field: 创作过程/评价
+  source_id: ch28-united-states
+  source_span: L534
+  original_quote: 至少，某位作家将“克莱斯勒6”视为大众汽车的新技术标准。
+  claim_scope: basic_fact
+  accessed_date: null

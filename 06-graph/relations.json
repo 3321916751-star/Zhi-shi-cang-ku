@@ -1,0 +1,4770 @@
+{
+  "meta": {
+    "source": "04-knowledge/units",
+    "cards": 3792,
+    "nodes": 231,
+    "edges": 154,
+    "independent_facts": 142,
+    "reciprocal_pairs": 12,
+    "dangling_targets": 3,
+    "placeholder_rows": 3661,
+    "cards_without_out_edges": 3654,
+    "predicate_arrow_conflicts": [
+      "based_on",
+      "created_by",
+      "designed_by",
+      "influenced_by",
+      "named_after"
+    ]
+  },
+  "relations": [
+    {
+      "id": "rel-cfde5ef0",
+      "subject": "events/sarajevo-assassination",
+      "predicate": "precedes",
+      "object": "events/first-world-war",
+      "subject_label": "萨拉热窝刺杀",
+      "object_label": "first-world-war",
+      "subject_type": "event",
+      "object_type": "event",
+      "object_built": true,
+      "predicate_registered": true,
+      "doc_id": "ch19-first-world-war",
+      "evidence": {
+        "source_span": [
+          "L7"
+        ],
+        "note": "S1，L7：萨拉热窝刺杀事件引起第一次世界大战"
+      },
+      "declared_in": [
+        {
+          "channel": "table",
+          "file": "events/sarajevo-assassination.md",
+          "line": 68,
+          "heading": "→ 先于（`precedes`）",
+          "direction": "→"
+        }
+      ],
+      "reciprocal": null
+    },
+    {
+      "id": "rel-34b2c457",
+      "subject": "institutions/companhia-editora-nacional",
+      "predicate": "created_by",
+      "object": "persons/monteiro-lobato",
+      "subject_label": "国家出版公司",
+      "object_label": "monteiro-lobato",
+      "subject_type": "institution",
+      "object_type": "person",
+      "object_built": true,
+      "predicate_registered": true,
+      "doc_id": "ch29-latin-america-caribbean",
+      "evidence": {
+        "source_span": [
+          "L563"
+        ],
+        "note": "S1，L563：蒙泰罗·洛巴托与伙伴成立国家出版公司"
+      },
+      "declared_in": [
+        {
+          "channel": "table",
+          "file": "institutions/companhia-editora-nacional.md",
+          "line": 69,
+          "heading": "`created_by`",
+          "direction": ""
+        }
+      ],
+      "reciprocal": null
+    },
+    {
+      "id": "rel-0610aec1",
+      "subject": "persons/bi-sheng",
+      "predicate": "formulates",
+      "object": "procedures/bi-sheng-movable-type",
+      "subject_label": "毕昇",
+      "object_label": "bi-sheng-movable-type",
+      "subject_type": "person",
+      "object_type": "procedure",
+      "object_built": true,
+      "predicate_registered": true,
+      "doc_id": "ch05-asia-africa-americas",
+      "evidence": {
+        "source_span": [],
+        "note": "S1：毕昇发明活字印刷"
+      },
+      "declared_in": [
+        {
+          "channel": "table",
+          "file": "persons/bi-sheng.md",
+          "line": 65,
+          "heading": "`formulates` （→）",
+          "direction": ""
+        }
+      ],
+      "reciprocal": {
+        "id": "rel-7d7948a6",
+        "predicate": "formulated_by"
+      }
+    },
+    {
+      "id": "rel-4faedcff",
+      "subject": "persons/bint-al-ibari",
+      "predicate": "trained_by",
+      "object": "persons/ibn-al-bawwab",
+      "subject_label": "本特·艾巴瑞",
+      "object_label": "伊本·巴瓦卜",
+      "subject_type": "person",
+      "object_type": "person",
+      "object_built": true,
+      "predicate_registered": true,
+      "doc_id": "ch04-medieval-islamic",
+      "evidence": {
+        "source_span": [
+          "L165"
+        ],
+        "note": "S1：原文作「曾跟随伊本·巴瓦卜学习」，师承方向与她同伊本·巴瓦卜的关系一致"
+      },
+      "declared_in": [
+        {
+          "channel": "frontmatter",
+          "file": "persons/bint-al-ibari.md",
+          "role": "老师"
+        },
+        {
+          "channel": "table",
+          "file": "persons/bint-al-ibari.md",
+          "line": 92,
+          "heading": "→ 师从（`trained_by`）",
+          "direction": "→"
+        }
+      ],
+      "reciprocal": null
+    },
+    {
+      "id": "rel-71127a80",
+      "subject": "persons/christian-jurgensen-thomsen",
+      "predicate": "formulates",
+      "object": "terms/three-age-system",
+      "subject_label": "克里斯蒂安斯泰恩森·托姆森",
+      "object_label": "三时代体系",
+      "subject_type": "person",
+      "object_type": "term",
+      "object_built": true,
+      "predicate_registered": true,
+      "doc_id": "ch01-prehistory",
+      "evidence": {
+        "source_span": [
+          "L81"
+        ],
+        "note": "S1，L81：托姆森于 19 世纪初系统总结三个时代，目的为建立古器物分类体系"
+      },
+      "declared_in": [
+        {
+          "channel": "frontmatter",
+          "file": "persons/christian-jurgensen-thomsen.md",
+          "role": "三时代体系的系统总结者"
+        },
+        {
+          "channel": "table",
+          "file": "persons/christian-jurgensen-thomsen.md",
+          "line": 89,
+          "heading": "→ 提出了（`formulates`）",
+          "direction": "→"
+        }
+      ],
+      "reciprocal": {
+        "id": "rel-f2fdaffc",
+        "predicate": "formulated_by"
+      }
+    },
+    {
+      "id": "rel-0ae5bf93",
+      "subject": "persons/frank-pick",
+      "predicate": "member_of",
+      "object": "institutions/design-and-industries-association",
+      "subject_label": "弗兰克·皮克",
+      "object_label": "design-and-industries-association",
+      "subject_type": "person",
+      "object_type": "institution",
+      "object_built": true,
+      "predicate_registered": false,
+      "doc_id": "ch23-britain",
+      "evidence": {
+        "source_span": [
+          "L104"
+        ],
+        "note": "S1，L104：弗兰克·皮克任工业设计协会主席"
+      },
+      "declared_in": [
+        {
+          "channel": "table",
+          "file": "persons/frank-pick.md",
+          "line": 94,
+          "heading": "`member_of`",
+          "direction": ""
+        }
+      ],
+      "reciprocal": null
+    },
+    {
+      "id": "rel-88e84277",
+      "subject": "persons/frederick-brigden",
+      "predicate": "influenced_by",
+      "object": "persons/john-ruskin",
+      "subject_label": "弗雷德里克·布里格登",
+      "object_label": "john-ruskin",
+      "subject_type": "person",
+      "object_type": "person",
+      "object_built": true,
+      "predicate_registered": true,
+      "doc_id": "ch14-canada-australia-nz",
+      "evidence": {
+        "source_span": [
+          "L90"
+        ],
+        "note": "S1，L90：布里格登向拉斯金学素描，受其艺术工匠观念影响很深"
+      },
+      "declared_in": [
+        {
+          "channel": "table",
+          "file": "persons/frederick-brigden.md",
+          "line": 74,
+          "heading": "← 受…影响（`influenced_by`）",
+          "direction": "←"
+        }
+      ],
+      "reciprocal": null
+    },
+    {
+      "id": "rel-5e32eeb7",
+      "subject": "persons/gerhard-marcks",
+      "predicate": "creator_of",
+      "object": "works/sintrax-coffee-percolator",
+      "subject_label": "格哈德·马克斯",
+      "object_label": "sintrax-coffee-percolator",
+      "subject_type": "person",
+      "object_type": "work",
+      "object_built": true,
+      "predicate_registered": true,
+      "doc_id": "ch21-weimar-germany",
+      "evidence": {
+        "source_span": [
+          "L361"
+        ],
+        "note": "S1，L361：格哈德·马克斯与华根菲尔德为耶钠玻璃制品公司设计了辛特拉咖啡渗滤壶"
+      },
+      "declared_in": [
+        {
+          "channel": "table",
+          "file": "persons/gerhard-marcks.md",
+          "line": 68,
+          "heading": "`creator_of`",
+          "direction": ""
+        }
+      ],
+      "reciprocal": null
+    },
+    {
+      "id": "rel-8f2c5923",
+      "subject": "persons/gustave-stickley",
+      "predicate": "creator_of",
+      "object": "publications/the-craftsman",
+      "subject_label": "古斯塔夫·斯蒂克利",
+      "object_label": "the-craftsman",
+      "subject_type": "person",
+      "object_type": "publication",
+      "object_built": true,
+      "predicate_registered": true,
+      "doc_id": "ch13-united-states",
+      "evidence": {
+        "source_span": [
+          "L260"
+        ],
+        "note": "S1，L260：斯蒂克利在1901年创办了自己的杂志《手工艺者》"
+      },
+      "declared_in": [
+        {
+          "channel": "table",
+          "file": "persons/gustave-stickley.md",
+          "line": 74,
+          "heading": "`creator_of`",
+          "direction": ""
+        }
+      ],
+      "reciprocal": null
+    },
+    {
+      "id": "rel-721c204a",
+      "subject": "persons/gustavo-carrasco",
+      "predicate": "employed_by",
+      "object": "institutions/editorial-zig-zag",
+      "subject_label": "古斯塔夫·卡拉斯科",
+      "object_label": "editorial-zig-zag",
+      "subject_type": "person",
+      "object_type": "institution",
+      "object_built": true,
+      "predicate_registered": false,
+      "doc_id": "ch30-latin-america-south",
+      "evidence": {
+        "source_span": [
+          "L140"
+        ],
+        "note": "S1，L140：卡拉斯科开始为蜿蜒出版社工作"
+      },
+      "declared_in": [
+        {
+          "channel": "table",
+          "file": "persons/gustavo-carrasco.md",
+          "line": 66,
+          "heading": "`employed_by`",
+          "direction": ""
+        }
+      ],
+      "reciprocal": null
+    },
+    {
+      "id": "rel-b6a032cc",
+      "subject": "persons/henry-cole",
+      "predicate": "creator_of",
+      "object": "institutions/south-kensington-museum",
+      "subject_label": "亨利·科尔",
+      "object_label": "south-kensington-museum",
+      "subject_type": "person",
+      "object_type": "institution",
+      "object_built": true,
+      "predicate_registered": true,
+      "doc_id": "ch09-exhibitions-britain",
+      "evidence": {
+        "source_span": [
+          "L103"
+        ],
+        "note": "S1，L103：森佩尔提出建立装饰艺术博物馆，很可能是促使亨利·科尔建立南肯辛顿博物馆的原因"
+      },
+      "declared_in": [
+        {
+          "channel": "table",
+          "file": "persons/henry-cole.md",
+          "line": 72,
+          "heading": "→ 创立（`creator_of`）",
+          "direction": "→"
+        }
+      ],
+      "reciprocal": null
+    },
+    {
+      "id": "rel-acad123f",
+      "subject": "persons/henry-cole",
+      "predicate": "creator_of",
+      "object": "publications/journal-of-design-manufactures",
+      "subject_label": "亨利·科尔",
+      "object_label": "journal-of-design-manufactures",
+      "subject_type": "person",
+      "object_type": "publication",
+      "object_built": true,
+      "predicate_registered": true,
+      "doc_id": "ch09-exhibitions-britain",
+      "evidence": {
+        "source_span": [
+          "L69"
+        ],
+        "note": "S1，L69：科尔在1849年创办了一份设计杂志《设计与制造学报》"
+      },
+      "declared_in": [
+        {
+          "channel": "table",
+          "file": "persons/henry-cole.md",
+          "line": 71,
+          "heading": "`creator_of`",
+          "direction": ""
+        }
+      ],
+      "reciprocal": null
+    },
+    {
+      "id": "rel-907a333f",
+      "subject": "persons/herbert-austin",
+      "predicate": "creator_of",
+      "object": "works/austin-seven",
+      "subject_label": "赫伯特·奥斯丁",
+      "object_label": "austin-seven",
+      "subject_type": "person",
+      "object_type": "work",
+      "object_built": true,
+      "predicate_registered": true,
+      "doc_id": "ch23-britain",
+      "evidence": {
+        "source_span": [
+          "L216"
+        ],
+        "note": "S1，L216：奥斯丁与斯坦利·埃奇设计奥斯丁7"
+      },
+      "declared_in": [
+        {
+          "channel": "table",
+          "file": "persons/herbert-austin.md",
+          "line": 70,
+          "heading": "`creator_of`",
+          "direction": ""
+        }
+      ],
+      "reciprocal": null
+    },
+    {
+      "id": "rel-19ea1d0d",
+      "subject": "persons/jean-andreau",
+      "predicate": "creator_of",
+      "object": "works/peugeot-402",
+      "subject_label": "让·安捷尔",
+      "object_label": "peugeot-402",
+      "subject_type": "person",
+      "object_type": "work",
+      "object_built": true,
+      "predicate_registered": true,
+      "doc_id": "ch22-france",
+      "evidence": {
+        "source_span": [
+          "L193"
+        ],
+        "note": "S1，L193：安捷尔是标致402空气动力学车身设计师之一"
+      },
+      "declared_in": [
+        {
+          "channel": "table",
+          "file": "persons/jean-andreau.md",
+          "line": 67,
+          "heading": "`creator_of`",
+          "direction": ""
+        }
+      ],
+      "reciprocal": null
+    },
+    {
+      "id": "rel-c8116885",
+      "subject": "persons/kaj-bojesen",
+      "predicate": "creator_of",
+      "object": "institutions/den-permanente",
+      "subject_label": "卡耶·博乔森",
+      "object_label": "den-permanente",
+      "subject_type": "person",
+      "object_type": "institution",
+      "object_built": true,
+      "predicate_registered": true,
+      "doc_id": "ch26-scandinavia",
+      "evidence": {
+        "source_span": [
+          "L178"
+        ],
+        "note": "S1，L178：博乔森致力于建立合作协会登·普尔莫特"
+      },
+      "declared_in": [
+        {
+          "channel": "table",
+          "file": "persons/kaj-bojesen.md",
+          "line": 73,
+          "heading": "`creator_of`",
+          "direction": ""
+        }
+      ],
+      "reciprocal": null
+    },
+    {
+      "id": "rel-7a98a897",
+      "subject": "persons/kazimir-malevich",
+      "predicate": "creator_of",
+      "object": "works/black-square",
+      "subject_label": "卡希米尔·马列维奇",
+      "object_label": "black-square",
+      "subject_type": "person",
+      "object_type": "work",
+      "object_built": true,
+      "predicate_registered": true,
+      "doc_id": "ch20-soviet-union",
+      "evidence": {
+        "source_span": [
+          "L107"
+        ],
+        "note": "S1，L107：马列维奇1913年创作《黑方块》"
+      },
+      "declared_in": [
+        {
+          "channel": "table",
+          "file": "persons/kazimir-malevich.md",
+          "line": 69,
+          "heading": "`creator_of`",
+          "direction": ""
+        }
+      ],
+      "reciprocal": null
+    },
+    {
+      "id": "rel-969f3d22",
+      "subject": "persons/kazimir-malevich",
+      "predicate": "formulates",
+      "object": "terms/suprematism",
+      "subject_label": "卡希米尔·马列维奇",
+      "object_label": "suprematism",
+      "subject_type": "person",
+      "object_type": "term",
+      "object_built": true,
+      "predicate_registered": true,
+      "doc_id": "ch20-soviet-union",
+      "evidence": {
+        "source_span": [
+          "L107"
+        ],
+        "note": "S1，L107：马列维奇1915年发起至上主义运动"
+      },
+      "declared_in": [
+        {
+          "channel": "table",
+          "file": "persons/kazimir-malevich.md",
+          "line": 68,
+          "heading": "`formulates`",
+          "direction": ""
+        }
+      ],
+      "reciprocal": null
+    },
+    {
+      "id": "rel-2a758fd5",
+      "subject": "persons/ladislav-sutnar",
+      "predicate": "trained_by",
+      "object": "institutions/school-of-applied-arts-prague",
+      "subject_label": "拉迪斯拉夫·苏特纳尔",
+      "object_label": "school-of-applied-arts-prague",
+      "subject_type": "person",
+      "object_type": "institution",
+      "object_built": true,
+      "predicate_registered": true,
+      "doc_id": "ch25-central-eastern-europe",
+      "evidence": {
+        "source_span": [
+          "L104"
+        ],
+        "note": "S1，L104：苏特纳尔曾就读于布拉格应用艺术学院"
+      },
+      "declared_in": [
+        {
+          "channel": "table",
+          "file": "persons/ladislav-sutnar.md",
+          "line": 69,
+          "heading": "`trained_by`",
+          "direction": ""
+        }
+      ],
+      "reciprocal": null
+    },
+    {
+      "id": "rel-b1a2b4a3",
+      "subject": "persons/le-corbusier",
+      "predicate": "creator_of",
+      "object": "publications/esprit-nouveau-magazine",
+      "subject_label": "勒·柯布西耶",
+      "object_label": "esprit-nouveau-magazine",
+      "subject_type": "person",
+      "object_type": "publication",
+      "object_built": true,
+      "predicate_registered": true,
+      "doc_id": "ch22-france",
+      "evidence": {
+        "source_span": [
+          "L86"
+        ],
+        "note": "S1，L86：勒·柯布西耶、奥泽方和德尔梅创办了《新精神》杂志"
+      },
+      "declared_in": [
+        {
+          "channel": "table",
+          "file": "persons/le-corbusier.md",
+          "line": 76,
+          "heading": "`creator_of`",
+          "direction": ""
+        }
+      ],
+      "reciprocal": null
+    },
+    {
+      "id": "rel-51d1a7fa",
+      "subject": "persons/liubov-popova",
+      "predicate": "creator_of",
+      "object": "institutions/stretpanova-popova-workshop",
+      "subject_label": "柳博芙·波波娃",
+      "object_label": "stretpanova-popova-workshop",
+      "subject_type": "person",
+      "object_type": "institution",
+      "object_built": true,
+      "predicate_registered": true,
+      "doc_id": "ch20-soviet-union",
+      "evidence": {
+        "source_span": [
+          "L214"
+        ],
+        "note": "S1，L214：波波娃与斯捷潘诺娃成立纺织设计车间"
+      },
+      "declared_in": [
+        {
+          "channel": "table",
+          "file": "persons/liubov-popova.md",
+          "line": 66,
+          "heading": "`creator_of`",
+          "direction": ""
+        }
+      ],
+      "reciprocal": null
+    },
+    {
+      "id": "rel-83d1be23",
+      "subject": "persons/louis-kalff",
+      "predicate": "member_of",
+      "object": "institutions/philips",
+      "subject_label": "路易斯·卡尔夫",
+      "object_label": "philips",
+      "subject_type": "person",
+      "object_type": "institution",
+      "object_built": true,
+      "predicate_registered": false,
+      "doc_id": "ch24-western-southern-europe",
+      "evidence": {
+        "source_span": [
+          "L172"
+        ],
+        "note": "S1，L172：卡尔夫1925年加入飞利浦公司"
+      },
+      "declared_in": [
+        {
+          "channel": "table",
+          "file": "persons/louis-kalff.md",
+          "line": 70,
+          "heading": "`member_of`",
+          "direction": ""
+        }
+      ],
+      "reciprocal": null
+    },
+    {
+      "id": "rel-00a76e81",
+      "subject": "persons/maharaja-sawai-madho-singh-ii",
+      "predicate": "creator_of",
+      "object": "institutions/jaipur-school",
+      "subject_label": "沙哇依·玛德侯·辛格王公二世",
+      "object_label": "jaipur-school",
+      "subject_type": "person",
+      "object_type": "institution",
+      "object_built": true,
+      "predicate_registered": true,
+      "doc_id": "ch16-asia-africa-preindustrial",
+      "evidence": {
+        "source_span": [
+          "L90"
+        ],
+        "note": "S1，L90：斋浦尔学校由当地统治者沙哇依·玛德侯·辛格王公二世建立"
+      },
+      "declared_in": [
+        {
+          "channel": "table",
+          "file": "persons/maharaja-sawai-madho-singh-ii.md",
+          "line": 71,
+          "heading": "→ 创立（`creator_of`）",
+          "direction": "→"
+        }
+      ],
+      "reciprocal": null
+    },
+    {
+      "id": "rel-3d1c74ae",
+      "subject": "persons/norman-lindsay",
+      "predicate": "creator_of",
+      "object": "institutions/fanfrolico-press",
+      "subject_label": "诺曼·林赛",
+      "object_label": "fanfrolico-press",
+      "subject_type": "person",
+      "object_type": "institution",
+      "object_built": true,
+      "predicate_registered": true,
+      "doc_id": "ch31-commonwealth",
+      "evidence": {
+        "source_span": [
+          "L544"
+        ],
+        "note": "S1，L544：诺曼·林赛等人于1923年前后创办范芙洛利克出版社"
+      },
+      "declared_in": [
+        {
+          "channel": "table",
+          "file": "persons/norman-lindsay.md",
+          "line": 75,
+          "heading": "`creator_of`",
+          "direction": ""
+        }
+      ],
+      "reciprocal": null
+    },
+    {
+      "id": "rel-cdc0f91f",
+      "subject": "persons/roger-bacon",
+      "predicate": "trained_by",
+      "object": "persons/robert-grosseteste",
+      "subject_label": "罗吉尔·培根",
+      "object_label": "罗伯特·格罗斯泰斯特",
+      "subject_type": "person",
+      "object_type": "person",
+      "object_built": true,
+      "predicate_registered": true,
+      "doc_id": "ch04-medieval-islamic",
+      "evidence": {
+        "source_span": [
+          "L91"
+        ],
+        "note": "S4：原文直陈「培根还是…格罗斯泰斯特的学生」；本库暂未为格罗斯泰斯特立卡，边先悬空"
+      },
+      "declared_in": [
+        {
+          "channel": "frontmatter",
+          "file": "persons/roger-bacon.md",
+          "role": "老师"
+        },
+        {
+          "channel": "table",
+          "file": "persons/roger-bacon.md",
+          "line": 99,
+          "heading": "→ 师从（`trained_by`）",
+          "direction": "→"
+        }
+      ],
+      "reciprocal": null
+    },
+    {
+      "id": "rel-12bb838b",
+      "subject": "persons/stanley-edge",
+      "predicate": "creator_of",
+      "object": "works/austin-seven",
+      "subject_label": "斯坦利·埃奇",
+      "object_label": "austin-seven",
+      "subject_type": "person",
+      "object_type": "work",
+      "object_built": true,
+      "predicate_registered": true,
+      "doc_id": "ch23-britain",
+      "evidence": {
+        "source_span": [
+          "L216"
+        ],
+        "note": "S1，L216：斯坦利·埃奇与奥斯丁共同设计奥斯丁7"
+      },
+      "declared_in": [
+        {
+          "channel": "table",
+          "file": "persons/stanley-edge.md",
+          "line": 63,
+          "heading": "`creator_of`",
+          "direction": ""
+        }
+      ],
+      "reciprocal": null
+    },
+    {
+      "id": "rel-afdd933d",
+      "subject": "persons/thomas-carlyle",
+      "predicate": "influences",
+      "object": "persons/john-ruskin",
+      "subject_label": "托马斯·卡莱尔",
+      "object_label": "john-ruskin",
+      "subject_type": "person",
+      "object_type": "person",
+      "object_built": true,
+      "predicate_registered": true,
+      "doc_id": "ch10-arts-crafts",
+      "evidence": {
+        "source_span": [
+          "L9"
+        ],
+        "note": "S1，L9：见卡内证据字段「评价与研究/影响」"
+      },
+      "declared_in": [
+        {
+          "channel": "table",
+          "file": "persons/thomas-carlyle.md",
+          "line": 69,
+          "heading": "→ 影响（`influences`）",
+          "direction": "→"
+        }
+      ],
+      "reciprocal": null
+    },
+    {
+      "id": "rel-b32b0311",
+      "subject": "persons/varvara-stepanova",
+      "predicate": "creator_of",
+      "object": "institutions/stretpanova-popova-workshop",
+      "subject_label": "瓦尔瓦拉·斯捷潘诺娃",
+      "object_label": "stretpanova-popova-workshop",
+      "subject_type": "person",
+      "object_type": "institution",
+      "object_built": true,
+      "predicate_registered": true,
+      "doc_id": "ch20-soviet-union",
+      "evidence": {
+        "source_span": [
+          "L214"
+        ],
+        "note": "S1，L214：斯捷潘诺娃与波波娃在莫斯科第一印花厂成立设计车间"
+      },
+      "declared_in": [
+        {
+          "channel": "table",
+          "file": "persons/varvara-stepanova.md",
+          "line": 70,
+          "heading": "`creator_of`",
+          "direction": ""
+        }
+      ],
+      "reciprocal": null
+    },
+    {
+      "id": "rel-1767d17c",
+      "subject": "persons/vladimir-tatlin",
+      "predicate": "creator_of",
+      "object": "works/tatlin-tower",
+      "subject_label": "弗拉基米尔·塔特林",
+      "object_label": "tatlin-tower",
+      "subject_type": "person",
+      "object_type": "work",
+      "object_built": true,
+      "predicate_registered": true,
+      "doc_id": "ch20-soviet-union",
+      "evidence": {
+        "source_span": [
+          "L151"
+        ],
+        "note": "S1，L151：塔特林创作《第三国际纪念塔》"
+      },
+      "declared_in": [
+        {
+          "channel": "table",
+          "file": "persons/vladimir-tatlin.md",
+          "line": 69,
+          "heading": "`creator_of`",
+          "direction": ""
+        }
+      ],
+      "reciprocal": null
+    },
+    {
+      "id": "rel-92441438",
+      "subject": "persons/warrington-smyth",
+      "predicate": "creator_of",
+      "object": "works/junk-ship",
+      "subject_label": "H.沃灵顿·史密斯",
+      "object_label": "junk-ship",
+      "subject_type": "person",
+      "object_type": "work",
+      "object_built": true,
+      "predicate_registered": true,
+      "doc_id": "ch05-asia-africa-americas",
+      "evidence": {
+        "source_span": [],
+        "note": "S1：其对中式帆船的效率评价"
+      },
+      "declared_in": [
+        {
+          "channel": "table",
+          "file": "persons/warrington-smyth.md",
+          "line": 55,
+          "heading": "`creator_of` （←）",
+          "direction": ""
+        }
+      ],
+      "reciprocal": null
+    },
+    {
+      "id": "rel-bba6ee6f",
+      "subject": "persons/wells-coates",
+      "predicate": "creator_of",
+      "object": "works/lawn-road-flats",
+      "subject_label": "威尔斯·科茨",
+      "object_label": "lawn-road-flats",
+      "subject_type": "person",
+      "object_type": "work",
+      "object_built": true,
+      "predicate_registered": true,
+      "doc_id": "ch23-britain",
+      "evidence": {
+        "source_span": [
+          "L118"
+        ],
+        "note": "S1，L118：科茨设计了朗街公寓的室内与单元"
+      },
+      "declared_in": [
+        {
+          "channel": "table",
+          "file": "persons/wells-coates.md",
+          "line": 76,
+          "heading": "`creator_of`",
+          "direction": ""
+        }
+      ],
+      "reciprocal": null
+    },
+    {
+      "id": "rel-0aa0ad7b",
+      "subject": "persons/yaqut-al-mustasimi",
+      "predicate": "influenced_by",
+      "object": "persons/ibn-al-bawwab",
+      "subject_label": "雅古特·穆斯泰阿绥米",
+      "object_label": "伊本·巴瓦卜",
+      "subject_type": "person",
+      "object_type": "person",
+      "object_built": true,
+      "predicate_registered": true,
+      "doc_id": "ch04-medieval-islamic",
+      "evidence": {
+        "source_span": [
+          "L165"
+        ],
+        "note": "S2：同句「和伊本·巴瓦卜的优雅美学」，与上一条同级并置"
+      },
+      "declared_in": [
+        {
+          "channel": "frontmatter",
+          "file": "persons/yaqut-al-mustasimi.md",
+          "role": "取法其优雅美学"
+        },
+        {
+          "channel": "table",
+          "file": "persons/yaqut-al-mustasimi.md",
+          "line": 118,
+          "heading": "→ 受…影响（`influenced_by`）",
+          "direction": "→"
+        }
+      ],
+      "reciprocal": null
+    },
+    {
+      "id": "rel-128df2f1",
+      "subject": "persons/yaqut-al-mustasimi",
+      "predicate": "influenced_by",
+      "object": "persons/ibn-muqlah",
+      "subject_label": "雅古特·穆斯泰阿绥米",
+      "object_label": "伊本·穆格莱",
+      "subject_type": "person",
+      "object_type": "person",
+      "object_built": true,
+      "predicate_registered": true,
+      "doc_id": "ch04-medieval-islamic",
+      "evidence": {
+        "source_span": [
+          "L165"
+        ],
+        "note": "S2：原文作「在遵循伊本·穆格莱的几何原理…的基础上」，是明确的取法句"
+      },
+      "declared_in": [
+        {
+          "channel": "frontmatter",
+          "file": "persons/yaqut-al-mustasimi.md",
+          "role": "取法其几何原理"
+        },
+        {
+          "channel": "table",
+          "file": "persons/yaqut-al-mustasimi.md",
+          "line": 117,
+          "heading": "→ 受…影响（`influenced_by`）",
+          "direction": "→"
+        }
+      ],
+      "reciprocal": null
+    },
+    {
+      "id": "rel-c18a9ace",
+      "subject": "persons/yaqut-al-mustasimi",
+      "predicate": "trained_by",
+      "object": "persons/bint-al-ibari",
+      "subject_label": "雅古特·穆斯泰阿绥米",
+      "object_label": "本特·艾巴瑞",
+      "subject_type": "person",
+      "object_type": "person",
+      "object_built": true,
+      "predicate_registered": true,
+      "doc_id": "ch04-medieval-islamic",
+      "evidence": {
+        "source_span": [
+          "L165"
+        ],
+        "note": "S5：原文直陈「他师从本特·艾巴瑞」"
+      },
+      "declared_in": [
+        {
+          "channel": "frontmatter",
+          "file": "persons/yaqut-al-mustasimi.md",
+          "role": "老师"
+        },
+        {
+          "channel": "table",
+          "file": "persons/yaqut-al-mustasimi.md",
+          "line": 119,
+          "heading": "→ 师从（`trained_by`）",
+          "direction": "→"
+        }
+      ],
+      "reciprocal": null
+    },
+    {
+      "id": "rel-ddbbbb1c",
+      "subject": "persons/ye-qianyu-zhang-guangyu-cartoonists",
+      "predicate": "creator_of",
+      "object": "institutions/shanghai-cartoon-society",
+      "subject_label": "叶浅予与张光宇",
+      "object_label": "shanghai-cartoon-society",
+      "subject_type": "person",
+      "object_type": "institution",
+      "object_built": true,
+      "predicate_registered": true,
+      "doc_id": "ch35-asia-china-siam",
+      "evidence": {
+        "source_span": [
+          "L299"
+        ],
+        "note": "S1，L299：漫画会创办者包括叶浅予、张光宇和鲁少飞"
+      },
+      "declared_in": [
+        {
+          "channel": "table",
+          "file": "persons/ye-qianyu-zhang-guangyu-cartoonists.md",
+          "line": 70,
+          "heading": "`creator_of`",
+          "direction": ""
+        }
+      ],
+      "reciprocal": null
+    },
+    {
+      "id": "rel-3da62978",
+      "subject": "places/ajjer-plateau",
+      "predicate": "bears",
+      "object": "terms/rock-art",
+      "subject_label": "阿杰尔高原（撒哈拉）",
+      "object_label": "岩画",
+      "subject_type": "place",
+      "object_type": "term",
+      "object_built": true,
+      "predicate_registered": true,
+      "doc_id": "ch01-prehistory",
+      "evidence": {
+        "source_span": [
+          "L126"
+        ],
+        "note": "S1，L126：阿杰尔高原的岩画以畜牧场景为主"
+      },
+      "declared_in": [
+        {
+          "channel": "frontmatter",
+          "file": "places/ajjer-plateau.md",
+          "role": "出有以畜牧场景为主的岩画"
+        },
+        {
+          "channel": "table",
+          "file": "places/ajjer-plateau.md",
+          "line": 93,
+          "heading": "→ 出有（`bears`）",
+          "direction": "→"
+        }
+      ],
+      "reciprocal": {
+        "id": "rel-ab518e75",
+        "predicate": "attested_at"
+      }
+    },
+    {
+      "id": "rel-307b0981",
+      "subject": "places/arnhem-land",
+      "predicate": "bears",
+      "object": "terms/rock-art",
+      "subject_label": "阿纳姆地",
+      "object_label": "岩画",
+      "subject_type": "place",
+      "object_type": "term",
+      "object_built": true,
+      "predicate_registered": true,
+      "doc_id": "ch01-prehistory",
+      "evidence": {
+        "source_span": [
+          "L114"
+        ],
+        "note": "S1，L114：阿纳姆地的岩石艺术尤其丰富，数百处遗迹、上千幅图画，其中大多数是绘画"
+      },
+      "declared_in": [
+        {
+          "channel": "frontmatter",
+          "file": "places/arnhem-land.md",
+          "role": "出有以绘画为主的岩画群（数百处遗迹、上千幅图画）"
+        },
+        {
+          "channel": "table",
+          "file": "places/arnhem-land.md",
+          "line": 90,
+          "heading": "→ 出有（`bears`）",
+          "direction": "→"
+        }
+      ],
+      "reciprocal": {
+        "id": "rel-aebeb9f4",
+        "predicate": "attested_at"
+      }
+    },
+    {
+      "id": "rel-ccd81730",
+      "subject": "places/auditorium-cave",
+      "predicate": "bears",
+      "object": "terms/rock-art",
+      "subject_label": "礼堂洞穴（Auditorium Cave，中央邦）",
+      "object_label": "岩画",
+      "subject_type": "place",
+      "object_type": "term",
+      "object_built": true,
+      "predicate_registered": true,
+      "doc_id": "ch01-prehistory",
+      "evidence": {
+        "source_span": [
+          "L114"
+        ],
+        "note": "S1，L114：许多学者称最古老的岩石文化是中央邦礼堂洞穴的石刻，至少 290,000 年历史"
+      },
+      "declared_in": [
+        {
+          "channel": "frontmatter",
+          "file": "places/auditorium-cave.md",
+          "role": "出有本章所记最古老的岩石文化石刻（学者称至少 29 万年）"
+        },
+        {
+          "channel": "table",
+          "file": "places/auditorium-cave.md",
+          "line": 97,
+          "heading": "→ 出有（`bears`）",
+          "direction": "→"
+        }
+      ],
+      "reciprocal": {
+        "id": "rel-00d1977b",
+        "predicate": "attested_at"
+      }
+    },
+    {
+      "id": "rel-53abc399",
+      "subject": "places/bloemenwerf",
+      "predicate": "designed_by",
+      "object": "persons/henry-van-de-velde",
+      "subject_label": "居住的房子",
+      "object_label": "henry-van-de-velde",
+      "subject_type": "place",
+      "object_type": "person",
+      "object_built": true,
+      "predicate_registered": true,
+      "doc_id": "ch12-art-nouveau",
+      "evidence": {
+        "source_span": [
+          "L67"
+        ],
+        "note": "S1，L67：见卡内证据字段「基本信息/设计者」"
+      },
+      "declared_in": [
+        {
+          "channel": "table",
+          "file": "places/bloemenwerf.md",
+          "line": 72,
+          "heading": "← 由…设计（`designed_by`）",
+          "direction": "←"
+        }
+      ],
+      "reciprocal": null
+    },
+    {
+      "id": "rel-3ac86cfb",
+      "subject": "places/byzantium",
+      "predicate": "named_after",
+      "object": "persons/byzas",
+      "subject_label": "拜占庭",
+      "object_label": "拜占斯",
+      "subject_type": "place",
+      "object_type": null,
+      "object_built": false,
+      "predicate_registered": true,
+      "doc_id": "ch03-classical-byzantine",
+      "evidence": {
+        "source_span": [
+          "L166"
+        ],
+        "note": "S2：原文直陈「以希腊国王『拜占斯』（Byzas）之名为其命名」；拜占斯在本章只有名字与「希腊国王」身份，尚无独立卡，端点进入待建卡队列"
+      },
+      "declared_in": [
+        {
+          "channel": "frontmatter",
+          "file": "places/byzantium.md",
+          "role": "命名来源"
+        },
+        {
+          "channel": "table",
+          "file": "places/byzantium.md",
+          "line": 107,
+          "heading": "→ 得名于（`named_after`）",
+          "direction": "→"
+        }
+      ],
+      "reciprocal": null
+    },
+    {
+      "id": "rel-795ff510",
+      "subject": "places/castel-beranger",
+      "predicate": "designed_by",
+      "object": "persons/hector-guimard",
+      "subject_label": "贝郎榭公寓",
+      "object_label": "hector-guimard",
+      "subject_type": "place",
+      "object_type": "person",
+      "object_built": true,
+      "predicate_registered": true,
+      "doc_id": "ch12-art-nouveau",
+      "evidence": {
+        "source_span": [
+          "L164"
+        ],
+        "note": "S1，L164：见卡内证据字段「基本信息/设计者」"
+      },
+      "declared_in": [
+        {
+          "channel": "table",
+          "file": "places/castel-beranger.md",
+          "line": 71,
+          "heading": "← 由…设计（`designed_by`）",
+          "direction": "←"
+        }
+      ],
+      "reciprocal": null
+    },
+    {
+      "id": "rel-85e6400b",
+      "subject": "places/erlitou",
+      "predicate": "site_of_manifestation",
+      "object": "procedures/bronze-casting",
+      "subject_label": "二里头",
+      "object_label": "范铸法",
+      "subject_type": "place",
+      "object_type": "procedure",
+      "object_built": true,
+      "predicate_registered": true,
+      "doc_id": "ch02-early-civilizations",
+      "evidence": {
+        "source_span": [
+          "L224"
+        ],
+        "note": "S1，L224：二里头发现青铜工坊、青铜器现场浇铸，「极有可能利用范铸法」——遗址与工艺的关系原文直陈"
+      },
+      "declared_in": [
+        {
+          "channel": "frontmatter",
+          "file": "places/erlitou.md",
+          "role": "铸造工坊所在"
+        },
+        {
+          "channel": "table",
+          "file": "places/erlitou.md",
+          "line": 109,
+          "heading": "→ 体现于（`site_of_manifestation`）",
+          "direction": "→"
+        }
+      ],
+      "reciprocal": null
+    },
+    {
+      "id": "rel-0b69e23d",
+      "subject": "places/hill-house",
+      "predicate": "designed_by",
+      "object": "persons/charles-rennie-mackintosh",
+      "subject_label": "希尔住宅",
+      "object_label": "charles-rennie-mackintosh",
+      "subject_type": "place",
+      "object_type": "person",
+      "object_built": true,
+      "predicate_registered": true,
+      "doc_id": "ch12-art-nouveau",
+      "evidence": {
+        "source_span": [
+          "L309"
+        ],
+        "note": "S1，L309：见卡内证据字段「基本信息/设计者」"
+      },
+      "declared_in": [
+        {
+          "channel": "table",
+          "file": "places/hill-house.md",
+          "line": 70,
+          "heading": "← 由…设计（`designed_by`）",
+          "direction": "←"
+        }
+      ],
+      "reciprocal": null
+    },
+    {
+      "id": "rel-ac006c14",
+      "subject": "places/hotel-tassel",
+      "predicate": "designed_by",
+      "object": "persons/victor-horta",
+      "subject_label": "塔塞尔公馆",
+      "object_label": "victor-horta",
+      "subject_type": "place",
+      "object_type": "person",
+      "object_built": true,
+      "predicate_registered": true,
+      "doc_id": "ch12-art-nouveau",
+      "evidence": {
+        "source_span": [
+          "L39"
+        ],
+        "note": "S1，L39：见卡内证据字段「基本信息/设计者」"
+      },
+      "declared_in": [
+        {
+          "channel": "table",
+          "file": "places/hotel-tassel.md",
+          "line": 69,
+          "heading": "← 由…设计（`designed_by`）",
+          "direction": "←"
+        }
+      ],
+      "reciprocal": null
+    },
+    {
+      "id": "rel-918035e1",
+      "subject": "places/olary",
+      "predicate": "bears",
+      "object": "terms/rock-art",
+      "subject_label": "欧莱里",
+      "object_label": "岩画",
+      "subject_type": "place",
+      "object_type": "term",
+      "object_built": true,
+      "predicate_registered": true,
+      "doc_id": "ch01-prehistory",
+      "evidence": {
+        "source_span": [
+          "L114"
+        ],
+        "note": "S1，L114：欧莱里地区的石刻是「更多早期岩石艺术的例子」，含圆形、轨道形、杯形等几何形状"
+      },
+      "declared_in": [
+        {
+          "channel": "frontmatter",
+          "file": "places/olary.md",
+          "role": "出有早期岩石艺术的几何母题石刻（圆形、轨道形、杯形）"
+        },
+        {
+          "channel": "table",
+          "file": "places/olary.md",
+          "line": 92,
+          "heading": "→ 出有（`bears`）",
+          "direction": "→"
+        }
+      ],
+      "reciprocal": {
+        "id": "rel-3a69c625",
+        "predicate": "attested_at"
+      }
+    },
+    {
+      "id": "rel-66163404",
+      "subject": "places/olduvai-gorge",
+      "predicate": "namesake_of",
+      "object": "procedures/oldowan-industry",
+      "subject_label": "奥杜韦峡谷",
+      "object_label": "奥杜韦文化",
+      "subject_type": "place",
+      "object_type": "procedure",
+      "object_built": true,
+      "predicate_registered": true,
+      "doc_id": "ch01-prehistory",
+      "evidence": {
+        "source_span": [
+          "L38"
+        ],
+        "note": "S1，L38：该文化得名于坦桑尼亚的奥杜韦峡谷，命名关系与\"发现地\"分开记"
+      },
+      "declared_in": [
+        {
+          "channel": "frontmatter",
+          "file": "places/olduvai-gorge.md",
+          "role": "命名的来源地"
+        },
+        {
+          "channel": "table",
+          "file": "places/olduvai-gorge.md",
+          "line": 89,
+          "heading": "→ 是…的命名来源（`namesake_of`）",
+          "direction": "→"
+        }
+      ],
+      "reciprocal": {
+        "id": "rel-66ed22c0",
+        "predicate": "named_after"
+      }
+    },
+    {
+      "id": "rel-d603cbc9",
+      "subject": "places/sagrada-familia",
+      "predicate": "designed_by",
+      "object": "persons/antoni-gaudi",
+      "subject_label": "圣家族大教堂",
+      "object_label": "antoni-gaudi",
+      "subject_type": "place",
+      "object_type": "person",
+      "object_built": true,
+      "predicate_registered": true,
+      "doc_id": "ch12-art-nouveau",
+      "evidence": {
+        "source_span": [
+          "L641"
+        ],
+        "note": "S1，L641：见卡内证据字段「基本信息/设计者」"
+      },
+      "declared_in": [
+        {
+          "channel": "table",
+          "file": "places/sagrada-familia.md",
+          "line": 68,
+          "heading": "← 由…设计（`designed_by`）",
+          "direction": "←"
+        }
+      ],
+      "reciprocal": null
+    },
+    {
+      "id": "rel-2cd4b283",
+      "subject": "places/saint-acheul",
+      "predicate": "namesake_of",
+      "object": "procedures/acheulean-industry",
+      "subject_label": "圣阿舍利",
+      "object_label": "阿舍利工业",
+      "subject_type": "place",
+      "object_type": "procedure",
+      "object_built": true,
+      "predicate_registered": true,
+      "doc_id": "ch01-prehistory",
+      "evidence": {
+        "source_span": [
+          "L42"
+        ],
+        "note": "S1，L42：阿舍利工具的名字起源于法国亚眠的圣阿舍利郊区，19 世纪在此发现样品"
+      },
+      "declared_in": [
+        {
+          "channel": "frontmatter",
+          "file": "places/saint-acheul.md",
+          "role": "阿舍利工业的命名来源地"
+        },
+        {
+          "channel": "table",
+          "file": "places/saint-acheul.md",
+          "line": 99,
+          "heading": "→ 是…的命名来源（`namesake_of`）",
+          "direction": "→"
+        }
+      ],
+      "reciprocal": {
+        "id": "rel-5699bc03",
+        "predicate": "named_after"
+      }
+    },
+    {
+      "id": "rel-8c3dc65f",
+      "subject": "places/stoclet-palace",
+      "predicate": "designed_by",
+      "object": "persons/joseph-hoffmann",
+      "subject_label": "斯托克雷特宫",
+      "object_label": "joseph-hoffmann",
+      "subject_type": "place",
+      "object_type": "person",
+      "object_built": true,
+      "predicate_registered": true,
+      "doc_id": "ch12-art-nouveau",
+      "evidence": {
+        "source_span": [
+          "L505"
+        ],
+        "note": "S1，L505：见卡内证据字段「基本信息/设计者」"
+      },
+      "declared_in": [
+        {
+          "channel": "table",
+          "file": "places/stoclet-palace.md",
+          "line": 75,
+          "heading": "← 由…设计（`designed_by`）",
+          "direction": "←"
+        }
+      ],
+      "reciprocal": null
+    },
+    {
+      "id": "rel-b0a53e0f",
+      "subject": "places/vallon-pont-d-arc",
+      "predicate": "bears",
+      "object": "terms/rock-art",
+      "subject_label": "瓦隆蓬达尔克",
+      "object_label": "岩画",
+      "subject_type": "place",
+      "object_type": "term",
+      "object_built": true,
+      "predicate_registered": true,
+      "doc_id": "ch01-prehistory",
+      "evidence": {
+        "source_span": [
+          "L116"
+        ],
+        "note": "S1，L116：瓦隆蓬达尔克的岩画是本章所记「获得最多关注」的一处，与佩什摩尔、拉斯科等同属首批岩画"
+      },
+      "declared_in": [
+        {
+          "channel": "frontmatter",
+          "file": "places/vallon-pont-d-arc.md",
+          "role": "出有首批岩画中「获得最多关注」的一处"
+        },
+        {
+          "channel": "table",
+          "file": "places/vallon-pont-d-arc.md",
+          "line": 96,
+          "heading": "→ 出有（`bears`）",
+          "direction": "→"
+        }
+      ],
+      "reciprocal": {
+        "id": "rel-2596347c",
+        "predicate": "attested_at"
+      }
+    },
+    {
+      "id": "rel-68bc85e5",
+      "subject": "places/willow-tea-rooms",
+      "predicate": "designed_by",
+      "object": "persons/charles-rennie-mackintosh",
+      "subject_label": "柳茶茶馆",
+      "object_label": "charles-rennie-mackintosh",
+      "subject_type": "place",
+      "object_type": "person",
+      "object_built": true,
+      "predicate_registered": true,
+      "doc_id": "ch12-art-nouveau",
+      "evidence": {
+        "source_span": [
+          "L324"
+        ],
+        "note": "S1，L324：见卡内证据字段「基本信息/设计者」"
+      },
+      "declared_in": [
+        {
+          "channel": "table",
+          "file": "places/willow-tea-rooms.md",
+          "line": 70,
+          "heading": "← 由…设计（`designed_by`）",
+          "direction": "←"
+        }
+      ],
+      "reciprocal": null
+    },
+    {
+      "id": "rel-06bcd585",
+      "subject": "procedures/acheulean-industry",
+      "predicate": "follows",
+      "object": "procedures/oldowan-industry",
+      "subject_label": "阿舍利工业",
+      "object_label": "奥杜韦文化",
+      "subject_type": "procedure",
+      "object_type": "procedure",
+      "object_built": true,
+      "predicate_registered": true,
+      "doc_id": "ch01-prehistory",
+      "evidence": {
+        "source_span": [
+          "L42"
+        ],
+        "note": "S1，L42：奥杜韦工具之后的新式工具属于阿舍利工具，在其制造衰落期开始传播"
+      },
+      "declared_in": [
+        {
+          "channel": "frontmatter",
+          "file": "procedures/acheulean-industry.md",
+          "role": "奥杜韦工具之后的新式工具，在奥杜韦制造衰落期开始传播"
+        },
+        {
+          "channel": "table",
+          "file": "procedures/acheulean-industry.md",
+          "line": 134,
+          "heading": "→ 晚于（`follows`）",
+          "direction": "→"
+        }
+      ],
+      "reciprocal": null
+    },
+    {
+      "id": "rel-5699bc03",
+      "subject": "procedures/acheulean-industry",
+      "predicate": "named_after",
+      "object": "places/saint-acheul",
+      "subject_label": "阿舍利工业",
+      "object_label": "圣阿舍利",
+      "subject_type": "procedure",
+      "object_type": "place",
+      "object_built": true,
+      "predicate_registered": true,
+      "doc_id": "ch01-prehistory",
+      "evidence": {
+        "source_span": [
+          "L42"
+        ],
+        "note": "S1，L42：名字起源于法国亚眠的圣阿舍利郊区"
+      },
+      "declared_in": [
+        {
+          "channel": "frontmatter",
+          "file": "procedures/acheulean-industry.md",
+          "role": "命名来源地：法国亚眠的圣阿舍利郊区，19 世纪在此发现样品"
+        },
+        {
+          "channel": "table",
+          "file": "procedures/acheulean-industry.md",
+          "line": 135,
+          "heading": "→ 得名于（`named_after`）",
+          "direction": "→"
+        }
+      ],
+      "reciprocal": {
+        "id": "rel-2cd4b283",
+        "predicate": "namesake_of"
+      }
+    },
+    {
+      "id": "rel-a89733ec",
+      "subject": "procedures/aurignacian-industry",
+      "predicate": "follows",
+      "object": "procedures/levallois-technique",
+      "subject_label": "奥瑞纳文化",
+      "object_label": "勒瓦卢瓦技术",
+      "subject_type": "procedure",
+      "object_type": "procedure",
+      "object_built": true,
+      "predicate_registered": true,
+      "doc_id": "ch01-prehistory",
+      "evidence": {
+        "source_span": [
+          "L75–L77"
+        ],
+        "note": "S1，L75–77：本章按 Mode 3 → Mode 4 顺序叙述，奥瑞纳承接莫斯特"
+      },
+      "declared_in": [
+        {
+          "channel": "frontmatter",
+          "file": "procedures/aurignacian-industry.md",
+          "role": "Mode 4 晚于 Mode 3"
+        },
+        {
+          "channel": "table",
+          "file": "procedures/aurignacian-industry.md",
+          "line": 99,
+          "heading": "→ 晚于（`follows`）",
+          "direction": "→"
+        }
+      ],
+      "reciprocal": {
+        "id": "rel-f361672c",
+        "predicate": "precedes"
+      }
+    },
+    {
+      "id": "rel-f45df4c0",
+      "subject": "procedures/bi-sheng-movable-type",
+      "predicate": "documented_in",
+      "object": "../publications/mengxi-bitan",
+      "subject_label": "毕昇活字印刷术",
+      "object_label": "mengxi-bitan",
+      "subject_type": "procedure",
+      "object_type": null,
+      "object_built": false,
+      "predicate_registered": true,
+      "doc_id": "ch05-asia-africa-americas",
+      "evidence": {
+        "source_span": [],
+        "note": "S1：沈括《梦溪笔谈》记载"
+      },
+      "declared_in": [
+        {
+          "channel": "table",
+          "file": "procedures/bi-sheng-movable-type.md",
+          "line": 76,
+          "heading": "`documented_in` （→）",
+          "direction": ""
+        }
+      ],
+      "reciprocal": null
+    },
+    {
+      "id": "rel-7d7948a6",
+      "subject": "procedures/bi-sheng-movable-type",
+      "predicate": "formulated_by",
+      "object": "persons/bi-sheng",
+      "subject_label": "毕昇活字印刷术",
+      "object_label": "bi-sheng",
+      "subject_type": "procedure",
+      "object_type": "person",
+      "object_built": true,
+      "predicate_registered": true,
+      "doc_id": "ch05-asia-africa-americas",
+      "evidence": {
+        "source_span": [],
+        "note": "S1：毕昇发明此法"
+      },
+      "declared_in": [
+        {
+          "channel": "table",
+          "file": "procedures/bi-sheng-movable-type.md",
+          "line": 75,
+          "heading": "`formulated_by` （→）",
+          "direction": ""
+        }
+      ],
+      "reciprocal": {
+        "id": "rel-0610aec1",
+        "predicate": "formulates"
+      }
+    },
+    {
+      "id": "rel-4f77611b",
+      "subject": "procedures/cai-lun-paper",
+      "predicate": "formulated_by",
+      "object": "../persons/cai-lun",
+      "subject_label": "蔡伦造纸术",
+      "object_label": "cai-lun",
+      "subject_type": "procedure",
+      "object_type": null,
+      "object_built": false,
+      "predicate_registered": true,
+      "doc_id": "ch05-asia-africa-americas",
+      "evidence": {
+        "source_span": [],
+        "note": "S1：蔡伦发明造纸"
+      },
+      "declared_in": [
+        {
+          "channel": "table",
+          "file": "procedures/cai-lun-paper.md",
+          "line": 70,
+          "heading": "`formulated_by` （→）",
+          "direction": ""
+        }
+      ],
+      "reciprocal": null
+    },
+    {
+      "id": "rel-e428dea4",
+      "subject": "procedures/cai-lun-paper",
+      "predicate": "precedes",
+      "object": "procedures/woodblock-printing-china",
+      "subject_label": "蔡伦造纸术",
+      "object_label": "woodblock-printing-china",
+      "subject_type": "procedure",
+      "object_type": "procedure",
+      "object_built": true,
+      "predicate_registered": true,
+      "doc_id": "ch05-asia-africa-americas",
+      "evidence": {
+        "source_span": [],
+        "note": "S1：纸为印刷提供载体"
+      },
+      "declared_in": [
+        {
+          "channel": "table",
+          "file": "procedures/cai-lun-paper.md",
+          "line": 71,
+          "heading": "`precedes` （←）",
+          "direction": ""
+        }
+      ],
+      "reciprocal": null
+    },
+    {
+      "id": "rel-d296388d",
+      "subject": "procedures/chinese-modular-production",
+      "predicate": "used_by",
+      "object": "works/terracotta-army",
+      "subject_label": "中国模块化生产",
+      "object_label": "terracotta-army",
+      "subject_type": "procedure",
+      "object_type": "work",
+      "object_built": true,
+      "predicate_registered": true,
+      "doc_id": "ch05-asia-africa-americas",
+      "evidence": {
+        "source_span": [],
+        "note": "S1：兵马俑是这一生产方法的实例"
+      },
+      "declared_in": [
+        {
+          "channel": "table",
+          "file": "procedures/chinese-modular-production.md",
+          "line": 75,
+          "heading": "`used_by` （←）",
+          "direction": ""
+        }
+      ],
+      "reciprocal": null
+    },
+    {
+      "id": "rel-8eab8c8b",
+      "subject": "procedures/greek-shipbuilding",
+      "predicate": "based_on",
+      "object": "procedures/phoenician-shipbuilding",
+      "subject_label": "希腊造船",
+      "object_label": "腓尼基造船",
+      "subject_type": "procedure",
+      "object_type": "procedure",
+      "object_built": true,
+      "predicate_registered": true,
+      "doc_id": "ch03-classical-byzantine",
+      "evidence": {
+        "source_span": [
+          "L75"
+        ],
+        "note": "S2：原文直陈「大量借鉴了腓尼基人和埃及人的早期设计」；`derived_from` 只允许 work 与 publication，procedure 不在域内。原文同时提到埃及，本章无埃及造船卡，故本边只落腓尼基一端，埃及一端记在卡内，不另造端点"
+      },
+      "declared_in": [
+        {
+          "channel": "frontmatter",
+          "file": "procedures/greek-shipbuilding.md",
+          "role": "借鉴的早期设计"
+        },
+        {
+          "channel": "table",
+          "file": "procedures/greek-shipbuilding.md",
+          "line": 99,
+          "heading": "→ 取材于（`based_on`）",
+          "direction": "→"
+        }
+      ],
+      "reciprocal": null
+    },
+    {
+      "id": "rel-02710deb",
+      "subject": "procedures/levallois-technique",
+      "predicate": "evolved_from",
+      "object": "procedures/acheulean-industry",
+      "subject_label": "勒瓦卢瓦技术",
+      "object_label": "阿舍利工业",
+      "subject_type": "procedure",
+      "object_type": "procedure",
+      "object_built": true,
+      "predicate_registered": true,
+      "doc_id": "ch01-prehistory",
+      "evidence": {
+        "source_span": [
+          "L75"
+        ],
+        "note": "S1，L75：Mode 3 由阿舍利石器演变而来"
+      },
+      "declared_in": [
+        {
+          "channel": "frontmatter",
+          "file": "procedures/levallois-technique.md",
+          "role": "由阿舍利石器演变，属 Mode 3"
+        },
+        {
+          "channel": "table",
+          "file": "procedures/levallois-technique.md",
+          "line": 97,
+          "heading": "→ 由…演变而来（`evolved_from`）",
+          "direction": "→"
+        }
+      ],
+      "reciprocal": null
+    },
+    {
+      "id": "rel-f361672c",
+      "subject": "procedures/levallois-technique",
+      "predicate": "precedes",
+      "object": "procedures/aurignacian-industry",
+      "subject_label": "勒瓦卢瓦技术",
+      "object_label": "奥瑞纳文化",
+      "subject_type": "procedure",
+      "object_type": "procedure",
+      "object_built": true,
+      "predicate_registered": true,
+      "doc_id": "ch01-prehistory",
+      "evidence": {
+        "source_span": [
+          "L75–L77"
+        ],
+        "note": "S1，L75–77：本章按 Mode 3 → Mode 4 顺序叙述两类技术"
+      },
+      "declared_in": [
+        {
+          "channel": "frontmatter",
+          "file": "procedures/levallois-technique.md",
+          "role": "Mode 3 早于 Mode 4"
+        },
+        {
+          "channel": "table",
+          "file": "procedures/levallois-technique.md",
+          "line": 98,
+          "heading": "→ 早于（`precedes`）",
+          "direction": "→"
+        }
+      ],
+      "reciprocal": {
+        "id": "rel-a89733ec",
+        "predicate": "follows"
+      }
+    },
+    {
+      "id": "rel-66ed22c0",
+      "subject": "procedures/oldowan-industry",
+      "predicate": "named_after",
+      "object": "places/olduvai-gorge",
+      "subject_label": "奥杜韦文化",
+      "object_label": "奥杜韦峡谷",
+      "subject_type": "procedure",
+      "object_type": "place",
+      "object_built": true,
+      "predicate_registered": true,
+      "doc_id": "ch01-prehistory",
+      "evidence": {
+        "source_span": [
+          "L38"
+        ],
+        "note": "S1，L38：该文化得名于坦桑尼亚的奥杜韦峡谷，地名与工业名同源"
+      },
+      "declared_in": [
+        {
+          "channel": "frontmatter",
+          "file": "procedures/oldowan-industry.md",
+          "role": "命名来源地"
+        },
+        {
+          "channel": "table",
+          "file": "procedures/oldowan-industry.md",
+          "line": 110,
+          "heading": "→ 得名于（`named_after`）",
+          "direction": "→"
+        }
+      ],
+      "reciprocal": {
+        "id": "rel-66163404",
+        "predicate": "namesake_of"
+      }
+    },
+    {
+      "id": "rel-3241816d",
+      "subject": "procedures/water-powered-milling",
+      "predicate": "based_on",
+      "object": "works/water-mill",
+      "subject_label": "水力碾磨与锻锤",
+      "object_label": "水磨",
+      "subject_type": "procedure",
+      "object_type": "work",
+      "object_built": true,
+      "predicate_registered": true,
+      "doc_id": "ch04-medieval-islamic",
+      "evidence": {
+        "source_span": [
+          "L83"
+        ],
+        "note": "S6：原文直陈「中世纪工程师进一步开发了罗马水磨的潜力」，主体是此条所记的应用工序，对象是罗马水磨，`based_on` 的域与值域都允许 procedure→work"
+      },
+      "declared_in": [
+        {
+          "channel": "frontmatter",
+          "file": "procedures/water-powered-milling.md",
+          "role": "沿用并改造"
+        },
+        {
+          "channel": "table",
+          "file": "procedures/water-powered-milling.md",
+          "line": 118,
+          "heading": "→ 取材于（`based_on`）",
+          "direction": "→"
+        }
+      ],
+      "reciprocal": null
+    },
+    {
+      "id": "rel-000d14b1",
+      "subject": "publications/about-two-squares",
+      "predicate": "published_by",
+      "object": "institutions/gosizdat",
+      "subject_label": "《两个正方形的故事》",
+      "object_label": "gosizdat",
+      "subject_type": "publication",
+      "object_type": "institution",
+      "object_built": true,
+      "predicate_registered": false,
+      "doc_id": "ch20-soviet-union",
+      "evidence": {
+        "source_span": [
+          "L120"
+        ],
+        "note": "S1，L120：直到1922年苏联戈斯达特出版社才在柏林出版此书"
+      },
+      "declared_in": [
+        {
+          "channel": "table",
+          "file": "publications/about-two-squares.md",
+          "line": 69,
+          "heading": "`published_by`",
+          "direction": ""
+        }
+      ],
+      "reciprocal": null
+    },
+    {
+      "id": "rel-a2e24f31",
+      "subject": "publications/bellifortis",
+      "predicate": "created_by",
+      "object": "persons/konrad-keyser",
+      "subject_label": "战争防御工事",
+      "object_label": "康拉德·凯泽",
+      "subject_type": "publication",
+      "object_type": "person",
+      "object_built": true,
+      "predicate_registered": true,
+      "doc_id": "ch04-medieval-islamic",
+      "evidence": {
+        "source_span": [
+          "L32"
+        ],
+        "note": "S1：原文作「康拉德·凯泽（Konrad Keyser）的《战争防御工事》」，作者与书名同句且为所属结构"
+      },
+      "declared_in": [
+        {
+          "channel": "frontmatter",
+          "file": "publications/bellifortis.md",
+          "role": "作者"
+        },
+        {
+          "channel": "table",
+          "file": "publications/bellifortis.md",
+          "line": 84,
+          "heading": "→ 由…创作（`created_by`）",
+          "direction": "→"
+        }
+      ],
+      "reciprocal": null
+    },
+    {
+      "id": "rel-24b1caac",
+      "subject": "publications/book-of-knowledge-of-ingenious-mechanical-devices",
+      "predicate": "created_by",
+      "object": "persons/al-jazari",
+      "subject_label": "精巧机械装置知识",
+      "object_label": "艾尔·加扎利",
+      "subject_type": "publication",
+      "object_type": "person",
+      "object_built": true,
+      "predicate_registered": true,
+      "doc_id": "ch04-medieval-islamic",
+      "evidence": {
+        "source_span": [
+          "L219"
+        ],
+        "note": "S2：原文作「作者艾尔·加扎利」，作者与书名同句"
+      },
+      "declared_in": [
+        {
+          "channel": "frontmatter",
+          "file": "publications/book-of-knowledge-of-ingenious-mechanical-devices.md",
+          "role": "作者"
+        },
+        {
+          "channel": "table",
+          "file": "publications/book-of-knowledge-of-ingenious-mechanical-devices.md",
+          "line": 94,
+          "heading": "→ 由…创作（`created_by`）",
+          "direction": "→"
+        }
+      ],
+      "reciprocal": null
+    },
+    {
+      "id": "rel-7c117227",
+      "subject": "publications/book-of-knowledge-of-ingenious-mechanical-devices",
+      "predicate": "documents",
+      "object": "works/castle-clock",
+      "subject_label": "精巧机械装置知识",
+      "object_label": "城堡时钟",
+      "subject_type": "publication",
+      "object_type": "work",
+      "object_built": true,
+      "predicate_registered": true,
+      "doc_id": "ch04-medieval-islamic",
+      "evidence": {
+        "source_span": [
+          "L213"
+        ],
+        "note": "S1：图 4.08 题注「艾尔·加扎利，水钟，《精巧机械装置知识》，1206 年」把该件水钟系于此书"
+      },
+      "declared_in": [
+        {
+          "channel": "frontmatter",
+          "file": "publications/book-of-knowledge-of-ingenious-mechanical-devices.md",
+          "role": "记载对象"
+        },
+        {
+          "channel": "table",
+          "file": "publications/book-of-knowledge-of-ingenious-mechanical-devices.md",
+          "line": 95,
+          "heading": "→ 记载（`documents`）",
+          "direction": "→"
+        }
+      ],
+      "reciprocal": null
+    },
+    {
+      "id": "rel-6ae58096",
+      "subject": "publications/canadian-news-illustrated",
+      "predicate": "based_on",
+      "object": "publications/illustrated-london-news",
+      "subject_label": "《加拿大新闻画报》",
+      "object_label": "illustrated-london-news",
+      "subject_type": "publication",
+      "object_type": "publication",
+      "object_built": true,
+      "predicate_registered": true,
+      "doc_id": "ch14-canada-australia-nz",
+      "evidence": {
+        "source_span": [
+          "L106"
+        ],
+        "note": "S1，L106：加拿大画报的格局追随先前的《伦敦新闻画报》"
+      },
+      "declared_in": [
+        {
+          "channel": "table",
+          "file": "publications/canadian-news-illustrated.md",
+          "line": 76,
+          "heading": "← 依据（`based_on`）",
+          "direction": "←"
+        }
+      ],
+      "reciprocal": null
+    },
+    {
+      "id": "rel-33d07e04",
+      "subject": "publications/das-englische-haus",
+      "predicate": "created_by",
+      "object": "persons/hermann-muthesius",
+      "subject_label": "《英国之家》",
+      "object_label": "hermann-muthesius",
+      "subject_type": "publication",
+      "object_type": "person",
+      "object_built": true,
+      "predicate_registered": true,
+      "doc_id": "ch17-modern-design",
+      "evidence": {
+        "source_span": [
+          "L157"
+        ],
+        "note": "S1，L157：见卡内证据字段「基本信息/作者」"
+      },
+      "declared_in": [
+        {
+          "channel": "table",
+          "file": "publications/das-englische-haus.md",
+          "line": 71,
+          "heading": "← 由…创作（`created_by`）",
+          "direction": "←"
+        }
+      ],
+      "reciprocal": null
+    },
+    {
+      "id": "rel-409e477b",
+      "subject": "publications/doves-bible",
+      "predicate": "created_by",
+      "object": "institutions/doves-press",
+      "subject_label": "《丹弗圣经》",
+      "object_label": "doves-press",
+      "subject_type": "publication",
+      "object_type": "institution",
+      "object_built": true,
+      "predicate_registered": true,
+      "doc_id": "ch10-arts-crafts",
+      "evidence": {
+        "source_span": [
+          "L353"
+        ],
+        "note": "S1，L353：见卡内证据字段「基本信息/出版者」"
+      },
+      "declared_in": [
+        {
+          "channel": "table",
+          "file": "publications/doves-bible.md",
+          "line": 71,
+          "heading": "← 由…创作（`created_by`）",
+          "direction": "←"
+        }
+      ],
+      "reciprocal": null
+    },
+    {
+      "id": "rel-df835ae2",
+      "subject": "publications/estampa-photojournalism",
+      "predicate": "designed_by",
+      "object": "persons/santiago-martinez-delgado",
+      "subject_label": "《印刷》杂志与摄影",
+      "object_label": "santiago-martinez-delgado",
+      "subject_type": "publication",
+      "object_type": "person",
+      "object_built": true,
+      "predicate_registered": true,
+      "doc_id": "ch30-latin-america-south",
+      "evidence": {
+        "source_span": [
+          "L384"
+        ],
+        "note": "S1，L384：圣地亚哥·马丁内斯·德尔加多为《印刷》杂志进行了版式设计"
+      },
+      "declared_in": [
+        {
+          "channel": "table",
+          "file": "publications/estampa-photojournalism.md",
+          "line": 71,
+          "heading": "`designed_by`",
+          "direction": ""
+        }
+      ],
+      "reciprocal": null
+    },
+    {
+      "id": "rel-08b546cf",
+      "subject": "publications/grammar-of-ornament-book",
+      "predicate": "created_by",
+      "object": "persons/owen-jones",
+      "subject_label": "《装饰法则》",
+      "object_label": "owen-jones",
+      "subject_type": "publication",
+      "object_type": "person",
+      "object_built": true,
+      "predicate_registered": true,
+      "doc_id": "ch09-exhibitions-britain",
+      "evidence": {
+        "source_span": [
+          "L111"
+        ],
+        "note": "S1，L111：1856年《装饰法则》为欧文·琼斯所著"
+      },
+      "declared_in": [
+        {
+          "channel": "table",
+          "file": "publications/grammar-of-ornament-book.md",
+          "line": 83,
+          "heading": "← 由…创作（`created_by`）",
+          "direction": "←"
+        }
+      ],
+      "reciprocal": null
+    },
+    {
+      "id": "rel-88da26cf",
+      "subject": "publications/journal-of-design-manufactures",
+      "predicate": "documents",
+      "object": "persons/gottfried-semper",
+      "subject_label": "《设计与制造学报》",
+      "object_label": "gottfried-semper",
+      "subject_type": "publication",
+      "object_type": "person",
+      "object_built": true,
+      "predicate_registered": true,
+      "doc_id": "ch09-exhibitions-britain",
+      "evidence": {
+        "source_span": [
+          "L103"
+        ],
+        "note": "S1，L103：森佩尔在《设计与制造学报》上发表过文章"
+      },
+      "declared_in": [
+        {
+          "channel": "table",
+          "file": "publications/journal-of-design-manufactures.md",
+          "line": 73,
+          "heading": "→ 记载（`documents`）",
+          "direction": "→"
+        }
+      ],
+      "reciprocal": null
+    },
+    {
+      "id": "rel-8aa8735c",
+      "subject": "publications/la-prose-du-transsiberien",
+      "predicate": "created_by",
+      "object": "persons/sonia-delaunay-terk",
+      "subject_label": "《跨西伯利亚和法国小珍妮的散文》",
+      "object_label": "sonia-delaunay-terk",
+      "subject_type": "publication",
+      "object_type": "person",
+      "object_built": true,
+      "predicate_registered": true,
+      "doc_id": "ch18-avant-garde",
+      "evidence": {
+        "source_span": [
+          "L101"
+        ],
+        "note": "S1，L101：见卡内证据字段「基本信息/作者」"
+      },
+      "declared_in": [
+        {
+          "channel": "table",
+          "file": "publications/la-prose-du-transsiberien.md",
+          "line": 73,
+          "heading": "← 由…创作（`created_by`）",
+          "direction": "←"
+        }
+      ],
+      "reciprocal": null
+    },
+    {
+      "id": "rel-add7cdbc",
+      "subject": "publications/les-peintres-cubistes",
+      "predicate": "created_by",
+      "object": "persons/guillaume-apollinaire",
+      "subject_label": "《立体主义画家》",
+      "object_label": "guillaume-apollinaire",
+      "subject_type": "publication",
+      "object_type": "person",
+      "object_built": true,
+      "predicate_registered": true,
+      "doc_id": "ch18-avant-garde",
+      "evidence": {
+        "source_span": [
+          "L64"
+        ],
+        "note": "S1，L64：见卡内证据字段「基本信息/作者」"
+      },
+      "declared_in": [
+        {
+          "channel": "table",
+          "file": "publications/les-peintres-cubistes.md",
+          "line": 67,
+          "heading": "← 由…创作（`created_by`）",
+          "direction": "←"
+        }
+      ],
+      "reciprocal": null
+    },
+    {
+      "id": "rel-0de72705",
+      "subject": "publications/lettre-ocean",
+      "predicate": "created_by",
+      "object": "persons/guillaume-apollinaire",
+      "subject_label": "《文字海洋》",
+      "object_label": "guillaume-apollinaire",
+      "subject_type": "publication",
+      "object_type": "person",
+      "object_built": true,
+      "predicate_registered": true,
+      "doc_id": "ch18-avant-garde",
+      "evidence": {
+        "source_span": [
+          "L111"
+        ],
+        "note": "S1，L111：见卡内证据字段「基本信息/作者」"
+      },
+      "declared_in": [
+        {
+          "channel": "table",
+          "file": "publications/lettre-ocean.md",
+          "line": 68,
+          "heading": "← 由…创作（`created_by`）",
+          "direction": "←"
+        }
+      ],
+      "reciprocal": null
+    },
+    {
+      "id": "rel-24206e15",
+      "subject": "publications/manifesto-of-futurist-architecture",
+      "predicate": "created_by",
+      "object": "persons/antonio-sant-elia",
+      "subject_label": "《未来派建筑宣言》",
+      "object_label": "antonio-sant-elia",
+      "subject_type": "publication",
+      "object_type": "person",
+      "object_built": true,
+      "predicate_registered": true,
+      "doc_id": "ch18-avant-garde",
+      "evidence": {
+        "source_span": [
+          "L407"
+        ],
+        "note": "S1，L407：见卡内证据字段「基本信息/作者」"
+      },
+      "declared_in": [
+        {
+          "channel": "table",
+          "file": "publications/manifesto-of-futurist-architecture.md",
+          "line": 68,
+          "heading": "← 由…创作（`created_by`）",
+          "direction": "←"
+        }
+      ],
+      "reciprocal": null
+    },
+    {
+      "id": "rel-6a555daa",
+      "subject": "publications/revista-de-revistas-cabral",
+      "predicate": "designed_by",
+      "object": "persons/ernesto-garcia-cabral",
+      "subject_label": "《精品杂志》与卡布拉尔封面",
+      "object_label": "ernesto-garcia-cabral",
+      "subject_type": "publication",
+      "object_type": "person",
+      "object_built": true,
+      "predicate_registered": true,
+      "doc_id": "ch29-latin-america-caribbean",
+      "evidence": {
+        "source_span": [
+          "L274"
+        ],
+        "note": "S1，L274：许多《精品杂志》的封面都是由埃内斯托·加西亚·卡布拉尔完成的"
+      },
+      "declared_in": [
+        {
+          "channel": "table",
+          "file": "publications/revista-de-revistas-cabral.md",
+          "line": 69,
+          "heading": "`designed_by`",
+          "direction": ""
+        }
+      ],
+      "reciprocal": null
+    },
+    {
+      "id": "rel-42ea68c5",
+      "subject": "publications/seven-lamps-of-architecture",
+      "predicate": "based_on",
+      "object": "terms/arts-and-crafts-term",
+      "subject_label": "《建筑的七盏灯》",
+      "object_label": "arts-and-crafts-term",
+      "subject_type": "publication",
+      "object_type": "term",
+      "object_built": true,
+      "predicate_registered": true,
+      "doc_id": "ch10-arts-crafts",
+      "evidence": {
+        "source_span": [
+          "L11"
+        ],
+        "note": "S1，L11：见卡内证据字段「评价与研究/影响」"
+      },
+      "declared_in": [
+        {
+          "channel": "table",
+          "file": "publications/seven-lamps-of-architecture.md",
+          "line": 63,
+          "heading": "← 依据（`based_on`）",
+          "direction": "←"
+        }
+      ],
+      "reciprocal": null
+    },
+    {
+      "id": "rel-428cdac4",
+      "subject": "publications/shanghai-manhua-magazine",
+      "predicate": "published_by",
+      "object": "institutions/shanghai-cartoon-society",
+      "subject_label": "《上海漫画》",
+      "object_label": "shanghai-cartoon-society",
+      "subject_type": "publication",
+      "object_type": "institution",
+      "object_built": true,
+      "predicate_registered": false,
+      "doc_id": "ch35-asia-china-siam",
+      "evidence": {
+        "source_span": [
+          "L299"
+        ],
+        "note": "S1，L299：《上海漫画》为协会的讽刺周刊"
+      },
+      "declared_in": [
+        {
+          "channel": "table",
+          "file": "publications/shanghai-manhua-magazine.md",
+          "line": 70,
+          "heading": "`published_by`",
+          "direction": ""
+        }
+      ],
+      "reciprocal": null
+    },
+    {
+      "id": "rel-5e274c81",
+      "subject": "publications/technical-manifesto-of-futurist-literature",
+      "predicate": "created_by",
+      "object": "persons/filippo-tommaso-marinetti",
+      "subject_label": "《未来主义文学的技术宣言》",
+      "object_label": "filippo-tommaso-marinetti",
+      "subject_type": "publication",
+      "object_type": "person",
+      "object_built": true,
+      "predicate_registered": true,
+      "doc_id": "ch18-avant-garde",
+      "evidence": {
+        "source_span": [
+          "L420"
+        ],
+        "note": "S1，L420：见卡内证据字段「基本信息/作者」"
+      },
+      "declared_in": [
+        {
+          "channel": "table",
+          "file": "publications/technical-manifesto-of-futurist-literature.md",
+          "line": 66,
+          "heading": "← 由…创作（`created_by`）",
+          "direction": "←"
+        }
+      ],
+      "reciprocal": null
+    },
+    {
+      "id": "rel-849829f8",
+      "subject": "publications/ver-sacrum",
+      "predicate": "created_by",
+      "object": "institutions/vienna-secession",
+      "subject_label": "《圣春》",
+      "object_label": "vienna-secession",
+      "subject_type": "publication",
+      "object_type": "institution",
+      "object_built": true,
+      "predicate_registered": true,
+      "doc_id": "ch12-art-nouveau",
+      "evidence": {
+        "source_span": [
+          "L522"
+        ],
+        "note": "S1，L522：见卡内证据字段「基本信息/出版者」"
+      },
+      "declared_in": [
+        {
+          "channel": "table",
+          "file": "publications/ver-sacrum.md",
+          "line": 74,
+          "heading": "← 由…创作（`created_by`）",
+          "direction": "←"
+        }
+      ],
+      "reciprocal": null
+    },
+    {
+      "id": "rel-32d825f6",
+      "subject": "publications/wissenschaft-industrie-kunst",
+      "predicate": "created_by",
+      "object": "persons/gottfried-semper",
+      "subject_label": "《科学、工业与艺术》",
+      "object_label": "gottfried-semper",
+      "subject_type": "publication",
+      "object_type": "person",
+      "object_built": true,
+      "predicate_registered": true,
+      "doc_id": "ch09-exhibitions-britain",
+      "evidence": {
+        "source_span": [
+          "L103"
+        ],
+        "note": "S1，L103：1852年森佩尔用德语出版《科学、工业与艺术》"
+      },
+      "declared_in": [
+        {
+          "channel": "table",
+          "file": "publications/wissenschaft-industrie-kunst.md",
+          "line": 73,
+          "heading": "← 由…创作（`created_by`）",
+          "direction": "←"
+        }
+      ],
+      "reciprocal": null
+    },
+    {
+      "id": "rel-480d8219",
+      "subject": "publications/wujing-zongyao",
+      "predicate": "documents",
+      "object": "works/gunpowder-weapons-song",
+      "subject_label": "《武经总要》",
+      "object_label": "gunpowder-weapons-song",
+      "subject_type": "publication",
+      "object_type": "work",
+      "object_built": true,
+      "predicate_registered": true,
+      "doc_id": "ch05-asia-africa-americas",
+      "evidence": {
+        "source_span": [],
+        "note": "S1：该书记载宋代火药武器与配方"
+      },
+      "declared_in": [
+        {
+          "channel": "table",
+          "file": "publications/wujing-zongyao.md",
+          "line": 70,
+          "heading": "`documents` （→）",
+          "direction": ""
+        }
+      ],
+      "reciprocal": {
+        "id": "rel-f81abd7a",
+        "predicate": "documented_in"
+      }
+    },
+    {
+      "id": "rel-b0ff63f5",
+      "subject": "publications/zang-tumb-tumb",
+      "predicate": "created_by",
+      "object": "persons/filippo-tommaso-marinetti",
+      "subject_label": "《Zang Tumb Tumb》",
+      "object_label": "filippo-tommaso-marinetti",
+      "subject_type": "publication",
+      "object_type": "person",
+      "object_built": true,
+      "predicate_registered": true,
+      "doc_id": "ch18-avant-garde",
+      "evidence": {
+        "source_span": [
+          "L433"
+        ],
+        "note": "S1，L433：见卡内证据字段「基本信息/作者」"
+      },
+      "declared_in": [
+        {
+          "channel": "table",
+          "file": "publications/zang-tumb-tumb.md",
+          "line": 70,
+          "heading": "← 由…创作（`created_by`）",
+          "direction": "←"
+        }
+      ],
+      "reciprocal": null
+    },
+    {
+      "id": "rel-e8e8f7f3",
+      "subject": "terms/calligramme",
+      "predicate": "formulated_by",
+      "object": "persons/guillaume-apollinaire",
+      "subject_label": "视觉诗",
+      "object_label": "guillaume-apollinaire",
+      "subject_type": "term",
+      "object_type": "person",
+      "object_built": true,
+      "predicate_registered": true,
+      "doc_id": "ch18-avant-garde",
+      "evidence": {
+        "source_span": [
+          "L111"
+        ],
+        "note": "S1，L111：见卡内证据字段「基本信息/提出者」"
+      },
+      "declared_in": [
+        {
+          "channel": "table",
+          "file": "terms/calligramme.md",
+          "line": 70,
+          "heading": "← 由…提出（`formulated_by`）",
+          "direction": "←"
+        }
+      ],
+      "reciprocal": null
+    },
+    {
+      "id": "rel-cc8db6b6",
+      "subject": "terms/composite-tool",
+      "predicate": "has_instance",
+      "object": "works/holmgaard-bow",
+      "subject_label": "复合工具",
+      "object_label": "候姆皋弓",
+      "subject_type": "term",
+      "object_type": "work",
+      "object_built": true,
+      "predicate_registered": true,
+      "doc_id": "ch01-prehistory",
+      "evidence": {
+        "source_span": [
+          "L79"
+        ],
+        "note": "S1，L79：本书把弓与箭合称第一种复合抛射武器；本边只表组合归属，弓身材料本章未断"
+      },
+      "declared_in": [
+        {
+          "channel": "frontmatter",
+          "file": "terms/composite-tool.md",
+          "role": "弓箭组合属此类的实例"
+        },
+        {
+          "channel": "table",
+          "file": "terms/composite-tool.md",
+          "line": 100,
+          "heading": "→ 实例（`has_instance`）",
+          "direction": "→"
+        }
+      ],
+      "reciprocal": {
+        "id": "rel-1399525e",
+        "predicate": "instance_of"
+      }
+    },
+    {
+      "id": "rel-54f796df",
+      "subject": "terms/division-of-labour-critique",
+      "predicate": "based_on",
+      "object": "publications/stones-of-venice",
+      "subject_label": "拉斯金对劳动分工的批评",
+      "object_label": "stones-of-venice",
+      "subject_type": "term",
+      "object_type": "publication",
+      "object_built": true,
+      "predicate_registered": true,
+      "doc_id": "ch10-arts-crafts",
+      "evidence": {
+        "source_span": [
+          "L15"
+        ],
+        "note": "S1，L15：见卡内证据字段「创作过程/依据」"
+      },
+      "declared_in": [
+        {
+          "channel": "table",
+          "file": "terms/division-of-labour-critique.md",
+          "line": 68,
+          "heading": "← 依据（`based_on`）",
+          "direction": "←"
+        }
+      ],
+      "reciprocal": null
+    },
+    {
+      "id": "rel-abb092d2",
+      "subject": "terms/favrile-glass",
+      "predicate": "formulated_by",
+      "object": "persons/louis-comfort-tiffany",
+      "subject_label": "法夫赖尔玻璃",
+      "object_label": "louis-comfort-tiffany",
+      "subject_type": "term",
+      "object_type": "person",
+      "object_built": true,
+      "predicate_registered": true,
+      "doc_id": "ch12-art-nouveau",
+      "evidence": {
+        "source_span": [
+          "L665"
+        ],
+        "note": "S1，L665：见卡内证据字段「基本信息/创作者」"
+      },
+      "declared_in": [
+        {
+          "channel": "table",
+          "file": "terms/favrile-glass.md",
+          "line": 69,
+          "heading": "← 由…提出（`formulated_by`）",
+          "direction": "←"
+        }
+      ],
+      "reciprocal": null
+    },
+    {
+      "id": "rel-511f332a",
+      "subject": "terms/greek-alphabet",
+      "predicate": "evolved_from",
+      "object": "terms/phoenician-alphabet",
+      "subject_label": "希腊字母",
+      "object_label": "腓尼基字母",
+      "subject_type": "term",
+      "object_type": "term",
+      "object_built": true,
+      "predicate_registered": true,
+      "doc_id": "ch03-classical-byzantine",
+      "evidence": {
+        "source_span": [
+          "L79"
+        ],
+        "note": "S3、S4：原文直陈「早期希腊人采用了腓尼基字母」并「把一些腓尼基语辅音变成元音」；第二章腓尼基字母卡亦记其「直接促进了希腊和罗马字母的形成」，两章口径一致"
+      },
+      "declared_in": [
+        {
+          "channel": "frontmatter",
+          "file": "terms/greek-alphabet.md",
+          "role": "来源字母系统"
+        },
+        {
+          "channel": "table",
+          "file": "terms/greek-alphabet.md",
+          "line": 109,
+          "heading": "→ 由…演变而来（`evolved_from`）",
+          "direction": "→"
+        }
+      ],
+      "reciprocal": null
+    },
+    {
+      "id": "rel-bea1d9ff",
+      "subject": "terms/gupta-script",
+      "predicate": "evolved_from",
+      "object": "terms/brahmi-script",
+      "subject_label": "笈多文",
+      "object_label": "brahmi-script",
+      "subject_type": "term",
+      "object_type": "term",
+      "object_built": true,
+      "predicate_registered": true,
+      "doc_id": "ch05-asia-africa-americas",
+      "evidence": {
+        "source_span": [],
+        "note": "S1：笈多文发源于婆罗米文"
+      },
+      "declared_in": [
+        {
+          "channel": "table",
+          "file": "terms/gupta-script.md",
+          "line": 72,
+          "heading": "`evolved_from` （→）",
+          "direction": ""
+        }
+      ],
+      "reciprocal": null
+    },
+    {
+      "id": "rel-d08b324b",
+      "subject": "terms/jugendstil",
+      "predicate": "named_after",
+      "object": "publications/jugend-magazine",
+      "subject_label": "青年风格",
+      "object_label": "jugend-magazine",
+      "subject_type": "term",
+      "object_type": "publication",
+      "object_built": true,
+      "predicate_registered": true,
+      "doc_id": "ch12-art-nouveau",
+      "evidence": {
+        "source_span": [
+          "L328"
+        ],
+        "note": "S1，L328：见卡内证据字段「基本信息/名称来源」"
+      },
+      "declared_in": [
+        {
+          "channel": "table",
+          "file": "terms/jugendstil.md",
+          "line": 70,
+          "heading": "← 得名于（`named_after`）",
+          "direction": "←"
+        }
+      ],
+      "reciprocal": null
+    },
+    {
+      "id": "rel-a4acd5c8",
+      "subject": "terms/mechanical-age",
+      "predicate": "based_on",
+      "object": "terms/arts-and-crafts-term",
+      "subject_label": "机械时代",
+      "object_label": "arts-and-crafts-term",
+      "subject_type": "term",
+      "object_type": "term",
+      "object_built": true,
+      "predicate_registered": true,
+      "doc_id": "ch10-arts-crafts",
+      "evidence": {
+        "source_span": [
+          "L9"
+        ],
+        "note": "S1，L9：见卡内证据字段「评价与研究/影响」"
+      },
+      "declared_in": [
+        {
+          "channel": "table",
+          "file": "terms/mechanical-age.md",
+          "line": 67,
+          "heading": "← 依据（`based_on`）",
+          "direction": "←"
+        }
+      ],
+      "reciprocal": null
+    },
+    {
+      "id": "rel-442cda96",
+      "subject": "terms/mechanical-age",
+      "predicate": "formulated_by",
+      "object": "persons/thomas-carlyle",
+      "subject_label": "机械时代",
+      "object_label": "thomas-carlyle",
+      "subject_type": "term",
+      "object_type": "person",
+      "object_built": true,
+      "predicate_registered": true,
+      "doc_id": "ch10-arts-crafts",
+      "evidence": {
+        "source_span": [
+          "L9"
+        ],
+        "note": "S1，L9：见卡内证据字段「基本信息/提出者」"
+      },
+      "declared_in": [
+        {
+          "channel": "table",
+          "file": "terms/mechanical-age.md",
+          "line": 68,
+          "heading": "← 由…提出（`formulated_by`）",
+          "direction": "←"
+        }
+      ],
+      "reciprocal": null
+    },
+    {
+      "id": "rel-5e7cc3d1",
+      "subject": "terms/mechanized-portraits",
+      "predicate": "formulated_by",
+      "object": "persons/francis-picabia",
+      "subject_label": "机械化肖像",
+      "object_label": "francis-picabia",
+      "subject_type": "term",
+      "object_type": "person",
+      "object_built": true,
+      "predicate_registered": true,
+      "doc_id": "ch18-avant-garde",
+      "evidence": {
+        "source_span": [
+          "L613"
+        ],
+        "note": "S1，L613：见卡内证据字段「基本信息/作者」"
+      },
+      "declared_in": [
+        {
+          "channel": "table",
+          "file": "terms/mechanized-portraits.md",
+          "line": 68,
+          "heading": "← 由…提出（`formulated_by`）",
+          "direction": "←"
+        }
+      ],
+      "reciprocal": null
+    },
+    {
+      "id": "rel-97b50683",
+      "subject": "terms/nature-of-gothic",
+      "predicate": "based_on",
+      "object": "terms/arts-and-crafts-term",
+      "subject_label": "哥特的天性",
+      "object_label": "arts-and-crafts-term",
+      "subject_type": "term",
+      "object_type": "term",
+      "object_built": true,
+      "predicate_registered": true,
+      "doc_id": "ch10-arts-crafts",
+      "evidence": {
+        "source_span": [
+          "L11"
+        ],
+        "note": "S1，L11：见卡内证据字段「评价与研究/影响」"
+      },
+      "declared_in": [
+        {
+          "channel": "table",
+          "file": "terms/nature-of-gothic.md",
+          "line": 73,
+          "heading": "← 依据（`based_on`）",
+          "direction": "←"
+        }
+      ],
+      "reciprocal": null
+    },
+    {
+      "id": "rel-823a3a34",
+      "subject": "terms/orphism",
+      "predicate": "formulated_by",
+      "object": "persons/guillaume-apollinaire",
+      "subject_label": "俄耳甫斯主义",
+      "object_label": "guillaume-apollinaire",
+      "subject_type": "term",
+      "object_type": "person",
+      "object_built": true,
+      "predicate_registered": true,
+      "doc_id": "ch18-avant-garde",
+      "evidence": {
+        "source_span": [
+          "L101"
+        ],
+        "note": "S1，L101：见卡内证据字段「基本信息/提出者」"
+      },
+      "declared_in": [
+        {
+          "channel": "table",
+          "file": "terms/orphism.md",
+          "line": 70,
+          "heading": "← 由…提出（`formulated_by`）",
+          "direction": "←"
+        }
+      ],
+      "reciprocal": null
+    },
+    {
+      "id": "rel-ab44cca3",
+      "subject": "terms/parole-in-liberta",
+      "predicate": "formulated_by",
+      "object": "persons/filippo-tommaso-marinetti",
+      "subject_label": "自由词",
+      "object_label": "filippo-tommaso-marinetti",
+      "subject_type": "term",
+      "object_type": "person",
+      "object_built": true,
+      "predicate_registered": true,
+      "doc_id": "ch18-avant-garde",
+      "evidence": {
+        "source_span": [
+          "L420"
+        ],
+        "note": "S1，L420：见卡内证据字段「基本信息/提出者」"
+      },
+      "declared_in": [
+        {
+          "channel": "table",
+          "file": "terms/parole-in-liberta.md",
+          "line": 73,
+          "heading": "← 由…提出（`formulated_by`）",
+          "direction": "←"
+        }
+      ],
+      "reciprocal": null
+    },
+    {
+      "id": "rel-be09403a",
+      "subject": "terms/proportional-writing",
+      "predicate": "formulated_by",
+      "object": "persons/ibn-muqlah",
+      "subject_label": "比例书写",
+      "object_label": "伊本·穆格莱",
+      "subject_type": "term",
+      "object_type": "person",
+      "object_built": true,
+      "predicate_registered": true,
+      "doc_id": "ch04-medieval-islamic",
+      "evidence": {
+        "source_span": [
+          "L163"
+        ],
+        "note": "S1：原文直陈他「编撰」六种字体并建立规则，规则与人同句"
+      },
+      "declared_in": [
+        {
+          "channel": "frontmatter",
+          "file": "terms/proportional-writing.md",
+          "role": "提出者"
+        },
+        {
+          "channel": "table",
+          "file": "terms/proportional-writing.md",
+          "line": 105,
+          "heading": "`formulated_by` 由…提出",
+          "direction": ""
+        }
+      ],
+      "reciprocal": null
+    },
+    {
+      "id": "rel-ab693383",
+      "subject": "terms/readymade",
+      "predicate": "formulated_by",
+      "object": "persons/marcel-duchamp",
+      "subject_label": "现成品",
+      "object_label": "marcel-duchamp",
+      "subject_type": "term",
+      "object_type": "person",
+      "object_built": true,
+      "predicate_registered": true,
+      "doc_id": "ch18-avant-garde",
+      "evidence": {
+        "source_span": [
+          "L590"
+        ],
+        "note": "S1，L590：见卡内证据字段「基本信息/提出者」"
+      },
+      "declared_in": [
+        {
+          "channel": "table",
+          "file": "terms/readymade.md",
+          "line": 70,
+          "heading": "← 由…提出（`formulated_by`）",
+          "direction": "←"
+        }
+      ],
+      "reciprocal": null
+    },
+    {
+      "id": "rel-ab518e75",
+      "subject": "terms/rock-art",
+      "predicate": "attested_at",
+      "object": "places/ajjer-plateau",
+      "subject_label": "岩画（岩石艺术）",
+      "object_label": "阿杰尔高原",
+      "subject_type": "term",
+      "object_type": "place",
+      "object_built": true,
+      "predicate_registered": true,
+      "doc_id": "ch01-prehistory",
+      "evidence": {
+        "source_span": [
+          "L126"
+        ],
+        "note": "S1，L126：阿杰尔高原的岩画以畜牧场景为主"
+      },
+      "declared_in": [
+        {
+          "channel": "frontmatter",
+          "file": "terms/rock-art.md",
+          "role": "见于阿杰尔高原"
+        },
+        {
+          "channel": "table",
+          "file": "terms/rock-art.md",
+          "line": 167,
+          "heading": "→ 见于（`attested_at`）",
+          "direction": "→"
+        }
+      ],
+      "reciprocal": {
+        "id": "rel-3da62978",
+        "predicate": "bears"
+      }
+    },
+    {
+      "id": "rel-aebeb9f4",
+      "subject": "terms/rock-art",
+      "predicate": "attested_at",
+      "object": "places/arnhem-land",
+      "subject_label": "岩画（岩石艺术）",
+      "object_label": "阿纳姆地",
+      "subject_type": "term",
+      "object_type": "place",
+      "object_built": true,
+      "predicate_registered": true,
+      "doc_id": "ch01-prehistory",
+      "evidence": {
+        "source_span": [
+          "L114"
+        ],
+        "note": "S1，L114：阿纳姆地的岩石艺术尤其丰富，有数百处遗迹、上千幅图画"
+      },
+      "declared_in": [
+        {
+          "channel": "frontmatter",
+          "file": "terms/rock-art.md",
+          "role": "见于阿纳姆地"
+        },
+        {
+          "channel": "table",
+          "file": "terms/rock-art.md",
+          "line": 165,
+          "heading": "→ 见于（`attested_at`）",
+          "direction": "→"
+        }
+      ],
+      "reciprocal": {
+        "id": "rel-307b0981",
+        "predicate": "bears"
+      }
+    },
+    {
+      "id": "rel-00d1977b",
+      "subject": "terms/rock-art",
+      "predicate": "attested_at",
+      "object": "places/auditorium-cave",
+      "subject_label": "岩画（岩石艺术）",
+      "object_label": "礼堂洞穴",
+      "subject_type": "term",
+      "object_type": "place",
+      "object_built": true,
+      "predicate_registered": true,
+      "doc_id": "ch01-prehistory",
+      "evidence": {
+        "source_span": [
+          "L114"
+        ],
+        "note": "S1，L114：最古老的岩石文化是中央邦礼堂洞穴的石刻"
+      },
+      "declared_in": [
+        {
+          "channel": "frontmatter",
+          "file": "terms/rock-art.md",
+          "role": "见于礼堂洞穴"
+        },
+        {
+          "channel": "table",
+          "file": "terms/rock-art.md",
+          "line": 163,
+          "heading": "→ 见于（`attested_at`）",
+          "direction": "→"
+        }
+      ],
+      "reciprocal": {
+        "id": "rel-ccd81730",
+        "predicate": "bears"
+      }
+    },
+    {
+      "id": "rel-3a69c625",
+      "subject": "terms/rock-art",
+      "predicate": "attested_at",
+      "object": "places/olary",
+      "subject_label": "岩画（岩石艺术）",
+      "object_label": "欧莱里",
+      "subject_type": "term",
+      "object_type": "place",
+      "object_built": true,
+      "predicate_registered": true,
+      "doc_id": "ch01-prehistory",
+      "evidence": {
+        "source_span": [
+          "L114"
+        ],
+        "note": "S1，L114：欧莱里地区的石刻是更多早期岩石艺术的例子"
+      },
+      "declared_in": [
+        {
+          "channel": "frontmatter",
+          "file": "terms/rock-art.md",
+          "role": "见于欧莱里"
+        },
+        {
+          "channel": "table",
+          "file": "terms/rock-art.md",
+          "line": 164,
+          "heading": "→ 见于（`attested_at`）",
+          "direction": "→"
+        }
+      ],
+      "reciprocal": {
+        "id": "rel-918035e1",
+        "predicate": "bears"
+      }
+    },
+    {
+      "id": "rel-2596347c",
+      "subject": "terms/rock-art",
+      "predicate": "attested_at",
+      "object": "places/vallon-pont-d-arc",
+      "subject_label": "岩画（岩石艺术）",
+      "object_label": "瓦隆蓬达尔克",
+      "subject_type": "term",
+      "object_type": "place",
+      "object_built": true,
+      "predicate_registered": true,
+      "doc_id": "ch01-prehistory",
+      "evidence": {
+        "source_span": [
+          "L116"
+        ],
+        "note": "S1，L116：首批岩画中获最多关注的一处"
+      },
+      "declared_in": [
+        {
+          "channel": "frontmatter",
+          "file": "terms/rock-art.md",
+          "role": "见于瓦隆蓬达尔克"
+        },
+        {
+          "channel": "table",
+          "file": "terms/rock-art.md",
+          "line": 166,
+          "heading": "→ 见于（`attested_at`）",
+          "direction": "→"
+        }
+      ],
+      "reciprocal": {
+        "id": "rel-b0a53e0f",
+        "predicate": "bears"
+      }
+    },
+    {
+      "id": "rel-de16c20a",
+      "subject": "terms/roman-alphabet",
+      "predicate": "evolved_from",
+      "object": "terms/greek-alphabet",
+      "subject_label": "罗马字母",
+      "object_label": "希腊字母",
+      "subject_type": "term",
+      "object_type": "term",
+      "object_built": true,
+      "predicate_registered": true,
+      "doc_id": "ch03-classical-byzantine",
+      "evidence": {
+        "source_span": [
+          "L124"
+        ],
+        "note": "S2：原文直陈罗马字母「从一种西方样式——希腊文字系统发展而来」；`derived_from` 只允许 work 与 publication，term 不在域内，故用 `evolved_from`"
+      },
+      "declared_in": [
+        {
+          "channel": "frontmatter",
+          "file": "terms/roman-alphabet.md",
+          "role": "来源文字系统"
+        },
+        {
+          "channel": "table",
+          "file": "terms/roman-alphabet.md",
+          "line": 104,
+          "heading": "→ 由…演变而来（`evolved_from`）",
+          "direction": "→"
+        }
+      ],
+      "reciprocal": null
+    },
+    {
+      "id": "rel-e01fd5a4",
+      "subject": "terms/standardization",
+      "predicate": "documented_in",
+      "object": "publications/bellifortis",
+      "subject_label": "标准化",
+      "object_label": "《战争防御工事》",
+      "subject_type": "term",
+      "object_type": "publication",
+      "object_built": true,
+      "predicate_registered": true,
+      "doc_id": "ch04-medieval-islamic",
+      "evidence": {
+        "source_span": [
+          "L32"
+        ],
+        "note": "S1：原文说手册「强调了枪支生产的标准方法」，标准化在这一文本中被提出"
+      },
+      "declared_in": [
+        {
+          "channel": "frontmatter",
+          "file": "terms/standardization.md",
+          "role": "记载于"
+        },
+        {
+          "channel": "table",
+          "file": "terms/standardization.md",
+          "line": 99,
+          "heading": "→ 记载于（`documented_in`）",
+          "direction": "→"
+        }
+      ],
+      "reciprocal": null
+    },
+    {
+      "id": "rel-90db253b",
+      "subject": "terms/swadeshi",
+      "predicate": "formulated_by",
+      "object": "persons/mahadev-govind-ranade",
+      "subject_label": "斯瓦黛西（本土产品运动）",
+      "object_label": "mahadev-govind-ranade",
+      "subject_type": "term",
+      "object_type": "person",
+      "object_built": true,
+      "predicate_registered": true,
+      "doc_id": "ch16-asia-africa-preindustrial",
+      "evidence": {
+        "source_span": [
+          "L115"
+        ],
+        "note": "S1，L115：改革者拉内德提出 Swadeshi（自产运动）"
+      },
+      "declared_in": [
+        {
+          "channel": "table",
+          "file": "terms/swadeshi.md",
+          "line": 71,
+          "heading": "← 由…提出（`formulated_by`）",
+          "direction": "←"
+        }
+      ],
+      "reciprocal": null
+    },
+    {
+      "id": "rel-f2fdaffc",
+      "subject": "terms/three-age-system",
+      "predicate": "formulated_by",
+      "object": "persons/christian-jurgensen-thomsen",
+      "subject_label": "三时代体系",
+      "object_label": "克里斯蒂安斯泰恩森·托姆森",
+      "subject_type": "term",
+      "object_type": "person",
+      "object_built": true,
+      "predicate_registered": true,
+      "doc_id": "ch01-prehistory",
+      "evidence": {
+        "source_span": [
+          "L81"
+        ],
+        "note": "S1，L81：托姆森于 19 世纪初系统总结三个时代；其目的为建立分类体系"
+      },
+      "declared_in": [
+        {
+          "channel": "frontmatter",
+          "file": "terms/three-age-system.md",
+          "role": "体系的系统总结者"
+        },
+        {
+          "channel": "table",
+          "file": "terms/three-age-system.md",
+          "line": 108,
+          "heading": "← 由…提出（`formulated_by`）",
+          "direction": "←"
+        }
+      ],
+      "reciprocal": {
+        "id": "rel-71127a80",
+        "predicate": "formulates"
+      }
+    },
+    {
+      "id": "rel-182442c8",
+      "subject": "works/acheulean-handaxe",
+      "predicate": "belongs_to",
+      "object": "procedures/acheulean-industry",
+      "subject_label": "阿舍利手斧",
+      "object_label": "阿舍利工业",
+      "subject_type": "work",
+      "object_type": "procedure",
+      "object_built": true,
+      "predicate_registered": true,
+      "doc_id": "ch01-prehistory",
+      "evidence": {
+        "source_span": [
+          "L42"
+        ],
+        "note": "S1，L42：与「Mode 2」工具相关的，是以心形、锥形、卵形划分的几种手斧"
+      },
+      "declared_in": [
+        {
+          "channel": "frontmatter",
+          "file": "works/acheulean-handaxe.md",
+          "role": "属阿舍利工业（Mode 2）组合中的主要器型"
+        },
+        {
+          "channel": "table",
+          "file": "works/acheulean-handaxe.md",
+          "line": 115,
+          "heading": "→ 属于（`belongs_to`）",
+          "direction": "→"
+        }
+      ],
+      "reciprocal": null
+    },
+    {
+      "id": "rel-39a3c673",
+      "subject": "works/aeg-electric-kettle",
+      "predicate": "created_by",
+      "object": "persons/peter-behrens",
+      "subject_label": "AEG电水壶",
+      "object_label": "peter-behrens",
+      "subject_type": "work",
+      "object_type": "person",
+      "object_built": true,
+      "predicate_registered": true,
+      "doc_id": "ch17-modern-design",
+      "evidence": {
+        "source_span": [
+          "L197"
+        ],
+        "note": "S1，L197：见卡内证据字段「基本信息/设计者」"
+      },
+      "declared_in": [
+        {
+          "channel": "table",
+          "file": "works/aeg-electric-kettle.md",
+          "line": 71,
+          "heading": "← 由…创作（`created_by`）",
+          "direction": "←"
+        }
+      ],
+      "reciprocal": null
+    },
+    {
+      "id": "rel-81e9bd81",
+      "subject": "works/aeg-metal-filament-lamp-poster",
+      "predicate": "created_by",
+      "object": "persons/peter-behrens",
+      "subject_label": "AEG金属丝灯海报",
+      "object_label": "peter-behrens",
+      "subject_type": "work",
+      "object_type": "person",
+      "object_built": true,
+      "predicate_registered": true,
+      "doc_id": "ch17-modern-design",
+      "evidence": {
+        "source_span": [
+          "L222"
+        ],
+        "note": "S1，L222：见卡内证据字段「基本信息/设计者」"
+      },
+      "declared_in": [
+        {
+          "channel": "table",
+          "file": "works/aeg-metal-filament-lamp-poster.md",
+          "line": 72,
+          "heading": "← 由…创作（`created_by`）",
+          "direction": "←"
+        }
+      ],
+      "reciprocal": null
+    },
+    {
+      "id": "rel-296960ef",
+      "subject": "works/aeolipile",
+      "predicate": "designed_by",
+      "object": "persons/hero-of-alexandria",
+      "subject_label": "汽转球",
+      "object_label": "希罗",
+      "subject_type": "work",
+      "object_type": "person",
+      "object_built": true,
+      "predicate_registered": true,
+      "doc_id": "ch03-classical-byzantine",
+      "evidence": {
+        "source_span": [
+          "L67"
+        ],
+        "note": "S4：图3.03 题注「最初由希罗（亚历山大）设计」为直陈；正文只说他「设想」该装置，故用 `designed_by` 而非 `created_by`，不把「设想」升格为「制造」"
+      },
+      "declared_in": [
+        {
+          "channel": "frontmatter",
+          "file": "works/aeolipile.md",
+          "role": "设计者"
+        },
+        {
+          "channel": "table",
+          "file": "works/aeolipile.md",
+          "line": 117,
+          "heading": "→ 由…设计（`designed_by`）",
+          "direction": "→"
+        }
+      ],
+      "reciprocal": null
+    },
+    {
+      "id": "rel-ade4d034",
+      "subject": "works/aubette",
+      "predicate": "designed_by",
+      "object": "persons/hans-arp",
+      "subject_label": "斯特拉斯堡黎明宫",
+      "object_label": "hans-arp",
+      "subject_type": "work",
+      "object_type": "person",
+      "object_built": true,
+      "predicate_registered": true,
+      "doc_id": "ch22-france",
+      "evidence": {
+        "source_span": [
+          "L78"
+        ],
+        "note": "S1，L78：这个项目交给了达达派艺术家汉斯·阿尔普设计"
+      },
+      "declared_in": [
+        {
+          "channel": "table",
+          "file": "works/aubette.md",
+          "line": 71,
+          "heading": "`designed_by`",
+          "direction": ""
+        }
+      ],
+      "reciprocal": null
+    },
+    {
+      "id": "rel-8d5da74e",
+      "subject": "works/auriol-typeface",
+      "predicate": "created_by",
+      "object": "persons/georges-auriol",
+      "subject_label": "奥理奥勒体",
+      "object_label": "georges-auriol",
+      "subject_type": "work",
+      "object_type": "person",
+      "object_built": true,
+      "predicate_registered": true,
+      "doc_id": "ch12-art-nouveau",
+      "evidence": {
+        "source_span": [
+          "L254"
+        ],
+        "note": "S1，L254：见卡内证据字段「基本信息/设计者」"
+      },
+      "declared_in": [
+        {
+          "channel": "table",
+          "file": "works/auriol-typeface.md",
+          "line": 72,
+          "heading": "← 由…创作（`created_by`）",
+          "direction": "←"
+        }
+      ],
+      "reciprocal": null
+    },
+    {
+      "id": "rel-05fcfaa2",
+      "subject": "works/benz-patent-motorwagen",
+      "predicate": "created_by",
+      "object": "persons/karl-benz",
+      "subject_label": "本茨专利机动车",
+      "object_label": "karl-benz",
+      "subject_type": "work",
+      "object_type": "person",
+      "object_built": true,
+      "predicate_registered": true,
+      "doc_id": "ch17-modern-design",
+      "evidence": {
+        "source_span": [
+          "L34"
+        ],
+        "note": "S1，L34：见卡内证据字段「基本信息/设计者」"
+      },
+      "declared_in": [
+        {
+          "channel": "table",
+          "file": "works/benz-patent-motorwagen.md",
+          "line": 67,
+          "heading": "← 由…创作（`created_by`）",
+          "direction": "←"
+        }
+      ],
+      "reciprocal": null
+    },
+    {
+      "id": "rel-bf18751c",
+      "subject": "works/blue-lily-service",
+      "predicate": "designed_by",
+      "object": "persons/wilhelm-kage",
+      "subject_label": "蓝色百合餐具",
+      "object_label": "wilhelm-kage",
+      "subject_type": "work",
+      "object_type": "person",
+      "object_built": true,
+      "predicate_registered": true,
+      "doc_id": "ch26-scandinavia",
+      "evidence": {
+        "source_span": [
+          "L19"
+        ],
+        "note": "S1，L19：威廉·科格在1917年设计了名为「蓝色百合」的成套餐具"
+      },
+      "declared_in": [
+        {
+          "channel": "table",
+          "file": "works/blue-lily-service.md",
+          "line": 71,
+          "heading": "`designed_by`",
+          "direction": ""
+        }
+      ],
+      "reciprocal": null
+    },
+    {
+      "id": "rel-0c53c87c",
+      "subject": "works/breguet-14",
+      "predicate": "created_by",
+      "object": "persons/louis-charles-breguet",
+      "subject_label": "宝玑14型飞机",
+      "object_label": "louis-charles-breguet",
+      "subject_type": "work",
+      "object_type": "person",
+      "object_built": true,
+      "predicate_registered": true,
+      "doc_id": "ch19-first-world-war",
+      "evidence": {
+        "source_span": [
+          "L46"
+        ],
+        "note": "S1，L46：见卡内证据字段「基本信息/设计者」"
+      },
+      "declared_in": [
+        {
+          "channel": "table",
+          "file": "works/breguet-14.md",
+          "line": 68,
+          "heading": "← 由…创作（`created_by`）",
+          "direction": "←"
+        }
+      ],
+      "reciprocal": null
+    },
+    {
+      "id": "rel-b14ed193",
+      "subject": "works/castle-clock",
+      "predicate": "created_by",
+      "object": "persons/al-jazari",
+      "subject_label": "城堡水钟",
+      "object_label": "艾尔·加扎利",
+      "subject_type": "work",
+      "object_type": "person",
+      "object_built": true,
+      "predicate_registered": true,
+      "doc_id": "ch04-medieval-islamic",
+      "evidence": {
+        "source_span": [
+          "L213"
+        ],
+        "note": "S4：图 4.08 题注写明「艾尔·加扎利，水钟」，作者与器物同句"
+      },
+      "declared_in": [
+        {
+          "channel": "frontmatter",
+          "file": "works/castle-clock.md",
+          "role": "制作者"
+        },
+        {
+          "channel": "table",
+          "file": "works/castle-clock.md",
+          "line": 81,
+          "heading": "`created_by` 由…制作",
+          "direction": ""
+        }
+      ],
+      "reciprocal": null
+    },
+    {
+      "id": "rel-5baa8f17",
+      "subject": "works/chinese-waterwheel",
+      "predicate": "based_on",
+      "object": "procedures/water-powered-milling",
+      "subject_label": "中国水车",
+      "object_label": "water-powered-milling",
+      "subject_type": "work",
+      "object_type": "procedure",
+      "object_built": true,
+      "predicate_registered": true,
+      "doc_id": "ch05-asia-africa-americas",
+      "evidence": {
+        "source_span": [],
+        "note": "S1：水车用于去壳与风箱，属水力磨粉工序传统"
+      },
+      "declared_in": [
+        {
+          "channel": "table",
+          "file": "works/chinese-waterwheel.md",
+          "line": 68,
+          "heading": "`based_on` （←）",
+          "direction": ""
+        }
+      ],
+      "reciprocal": null
+    },
+    {
+      "id": "rel-28e9a3a5",
+      "subject": "works/collectors-house",
+      "predicate": "designed_by",
+      "object": "persons/pierre-patout",
+      "subject_label": "“收藏家之家”展厅",
+      "object_label": "pierre-patout",
+      "subject_type": "work",
+      "object_type": "person",
+      "object_built": true,
+      "predicate_registered": true,
+      "doc_id": "ch22-france",
+      "evidence": {
+        "source_span": [
+          "L48"
+        ],
+        "note": "S1，L48：皮埃尔·帕图和雅克-埃米尔·鲁尔曼设计了「收藏家之家」"
+      },
+      "declared_in": [
+        {
+          "channel": "table",
+          "file": "works/collectors-house.md",
+          "line": 71,
+          "heading": "`designed_by`",
+          "direction": ""
+        }
+      ],
+      "reciprocal": null
+    },
+    {
+      "id": "rel-56c8d2de",
+      "subject": "works/collectors-house",
+      "predicate": "designed_by",
+      "object": "persons/ruhlmann",
+      "subject_label": "“收藏家之家”展厅",
+      "object_label": "ruhlmann",
+      "subject_type": "work",
+      "object_type": "person",
+      "object_built": true,
+      "predicate_registered": true,
+      "doc_id": "ch22-france",
+      "evidence": {
+        "source_span": [
+          "L48"
+        ],
+        "note": "S1，L48：皮埃尔·帕图和雅克-埃米尔·鲁尔曼设计了「收藏家之家」"
+      },
+      "declared_in": [
+        {
+          "channel": "table",
+          "file": "works/collectors-house.md",
+          "line": 72,
+          "heading": "`designed_by`",
+          "direction": ""
+        }
+      ],
+      "reciprocal": null
+    },
+    {
+      "id": "rel-f85b3863",
+      "subject": "works/delftsche-slaolie-poster",
+      "predicate": "created_by",
+      "object": "persons/jan-toorop",
+      "subject_label": "代尔夫特色拉油海报",
+      "object_label": "jan-toorop",
+      "subject_type": "work",
+      "object_type": "person",
+      "object_built": true,
+      "predicate_registered": true,
+      "doc_id": "ch12-art-nouveau",
+      "evidence": {
+        "source_span": [
+          "L274"
+        ],
+        "note": "S1，L274：见卡内证据字段「基本信息/设计者」"
+      },
+      "declared_in": [
+        {
+          "channel": "table",
+          "file": "works/delftsche-slaolie-poster.md",
+          "line": 70,
+          "heading": "← 由…创作（`created_by`）",
+          "direction": "←"
+        }
+      ],
+      "reciprocal": null
+    },
+    {
+      "id": "rel-0cca5dd7",
+      "subject": "works/eckmann-typeface",
+      "predicate": "created_by",
+      "object": "persons/otto-eckmann",
+      "subject_label": "艾克曼体",
+      "object_label": "otto-eckmann",
+      "subject_type": "work",
+      "object_type": "person",
+      "object_built": true,
+      "predicate_registered": true,
+      "doc_id": "ch12-art-nouveau",
+      "evidence": {
+        "source_span": [
+          "L334"
+        ],
+        "note": "S1，L334：见卡内证据字段「基本信息/设计者」"
+      },
+      "declared_in": [
+        {
+          "channel": "table",
+          "file": "works/eckmann-typeface.md",
+          "line": 71,
+          "heading": "← 由…创作（`created_by`）",
+          "direction": "←"
+        }
+      ],
+      "reciprocal": null
+    },
+    {
+      "id": "rel-2d413ceb",
+      "subject": "works/fruit-dish-and-glass",
+      "predicate": "created_by",
+      "object": "persons/georges-braque",
+      "subject_label": "《水果盘和玻璃盘》",
+      "object_label": "georges-braque",
+      "subject_type": "work",
+      "object_type": "person",
+      "object_built": true,
+      "predicate_registered": true,
+      "doc_id": "ch18-avant-garde",
+      "evidence": {
+        "source_span": [
+          "L74"
+        ],
+        "note": "S1，L74：见卡内证据字段「基本信息/作者」"
+      },
+      "declared_in": [
+        {
+          "channel": "table",
+          "file": "works/fruit-dish-and-glass.md",
+          "line": 69,
+          "heading": "← 由…创作（`created_by`）",
+          "direction": "←"
+        }
+      ],
+      "reciprocal": null
+    },
+    {
+      "id": "rel-12a4cab7",
+      "subject": "works/futurist-stationery",
+      "predicate": "created_by",
+      "object": "persons/filippo-tommaso-marinetti",
+      "subject_label": "未来主义文具与明信片",
+      "object_label": "filippo-tommaso-marinetti",
+      "subject_type": "work",
+      "object_type": "person",
+      "object_built": true,
+      "predicate_registered": true,
+      "doc_id": "ch18-avant-garde",
+      "evidence": {
+        "source_span": [
+          "L484"
+        ],
+        "note": "S1，L484：见卡内证据字段「基本信息/设计者」"
+      },
+      "declared_in": [
+        {
+          "channel": "table",
+          "file": "works/futurist-stationery.md",
+          "line": 68,
+          "heading": "← 由…创作（`created_by`）",
+          "direction": "←"
+        }
+      ],
+      "reciprocal": null
+    },
+    {
+      "id": "rel-4c1fd94d",
+      "subject": "works/golden-type",
+      "predicate": "created_by",
+      "object": "persons/william-morris",
+      "subject_label": "金色字体",
+      "object_label": "william-morris",
+      "subject_type": "work",
+      "object_type": "person",
+      "object_built": true,
+      "predicate_registered": true,
+      "doc_id": "ch10-arts-crafts",
+      "evidence": {
+        "source_span": [
+          "L314"
+        ],
+        "note": "S1，L314：见卡内证据字段「基本信息/设计者」"
+      },
+      "declared_in": [
+        {
+          "channel": "table",
+          "file": "works/golden-type.md",
+          "line": 71,
+          "heading": "← 由…创作（`created_by`）",
+          "direction": "←"
+        }
+      ],
+      "reciprocal": null
+    },
+    {
+      "id": "rel-7f9faa9f",
+      "subject": "works/gorey-state-graphics",
+      "predicate": "designed_by",
+      "object": "persons/ihap-hulusi-gorey",
+      "subject_label": "戈里政府与企业海报",
+      "object_label": "ihap-hulusi-gorey",
+      "subject_type": "work",
+      "object_type": "person",
+      "object_built": true,
+      "predicate_registered": true,
+      "doc_id": "ch32-middle-east",
+      "evidence": {
+        "source_span": [
+          "L115"
+        ],
+        "note": "S1，L115：戈里为苏美尔银行及其子公司设计了大量的海报"
+      },
+      "declared_in": [
+        {
+          "channel": "table",
+          "file": "works/gorey-state-graphics.md",
+          "line": 78,
+          "heading": "`designed_by`",
+          "direction": ""
+        }
+      ],
+      "reciprocal": null
+    },
+    {
+      "id": "rel-63c3c1ca",
+      "subject": "works/guimard-metro-entrances",
+      "predicate": "created_by",
+      "object": "persons/hector-guimard",
+      "subject_label": "巴黎地铁入口",
+      "object_label": "hector-guimard",
+      "subject_type": "work",
+      "object_type": "person",
+      "object_built": true,
+      "predicate_registered": true,
+      "doc_id": "ch12-art-nouveau",
+      "evidence": {
+        "source_span": [
+          "L166"
+        ],
+        "note": "S1，L166：见卡内证据字段「基本信息/设计者」"
+      },
+      "declared_in": [
+        {
+          "channel": "table",
+          "file": "works/guimard-metro-entrances.md",
+          "line": 72,
+          "heading": "← 由…创作（`created_by`）",
+          "direction": "←"
+        }
+      ],
+      "reciprocal": null
+    },
+    {
+      "id": "rel-f81abd7a",
+      "subject": "works/gunpowder-weapons-song",
+      "predicate": "documented_in",
+      "object": "publications/wujing-zongyao",
+      "subject_label": "宋代火药武器",
+      "object_label": "wujing-zongyao",
+      "subject_type": "work",
+      "object_type": "publication",
+      "object_built": true,
+      "predicate_registered": true,
+      "doc_id": "ch05-asia-africa-americas",
+      "evidence": {
+        "source_span": [],
+        "note": "S1：配方与武器记载于《武经总要》"
+      },
+      "declared_in": [
+        {
+          "channel": "table",
+          "file": "works/gunpowder-weapons-song.md",
+          "line": 78,
+          "heading": "`documented_in` （→）",
+          "direction": ""
+        }
+      ],
+      "reciprocal": {
+        "id": "rel-480d8219",
+        "predicate": "documents"
+      }
+    },
+    {
+      "id": "rel-ee45cf8c",
+      "subject": "works/han-lacquerware",
+      "predicate": "uses_procedure",
+      "object": "procedures/chinese-modular-production",
+      "subject_label": "汉代漆器",
+      "object_label": "chinese-modular-production",
+      "subject_type": "work",
+      "object_type": "procedure",
+      "object_built": true,
+      "predicate_registered": true,
+      "doc_id": "ch05-asia-africa-americas",
+      "evidence": {
+        "source_span": [],
+        "note": "S1：漆器生产沿用组合模具与分工的批量生产逻辑"
+      },
+      "declared_in": [
+        {
+          "channel": "table",
+          "file": "works/han-lacquerware.md",
+          "line": 76,
+          "heading": "`uses_procedure` （←）",
+          "direction": ""
+        }
+      ],
+      "reciprocal": null
+    },
+    {
+      "id": "rel-1399525e",
+      "subject": "works/holmgaard-bow",
+      "predicate": "instance_of",
+      "object": "terms/composite-tool",
+      "subject_label": "候姆皋弓",
+      "object_label": "复合工具",
+      "subject_type": "work",
+      "object_type": "term",
+      "object_built": true,
+      "predicate_registered": true,
+      "doc_id": "ch01-prehistory",
+      "evidence": {
+        "source_span": [
+          "L79"
+        ],
+        "note": "S1，L79：本章把弓与箭合称第一种复合抛射武器；本边只表组合关系，弓身是否多材料本章未断"
+      },
+      "declared_in": [
+        {
+          "channel": "frontmatter",
+          "file": "works/holmgaard-bow.md",
+          "role": "弓箭组合属复合抛射武器"
+        },
+        {
+          "channel": "table",
+          "file": "works/holmgaard-bow.md",
+          "line": 92,
+          "heading": "→ 属于（类）（`instance_of`）",
+          "direction": "→"
+        }
+      ],
+      "reciprocal": {
+        "id": "rel-cc8db6b6",
+        "predicate": "has_instance"
+      }
+    },
+    {
+      "id": "rel-196948f9",
+      "subject": "works/jules-cheret-zulu-poster",
+      "predicate": "created_by",
+      "object": "persons/jules-cheret",
+      "subject_label": "谢雷特祖鲁战士海报",
+      "object_label": "jules-cheret",
+      "subject_type": "work",
+      "object_type": "person",
+      "object_built": true,
+      "predicate_registered": true,
+      "doc_id": "ch16-asia-africa-preindustrial",
+      "evidence": {
+        "source_span": [
+          "L235"
+        ],
+        "note": "S1，L235：见卡内证据字段「基本信息/作者」"
+      },
+      "declared_in": [
+        {
+          "channel": "table",
+          "file": "works/jules-cheret-zulu-poster.md",
+          "line": 70,
+          "heading": "← 由…创作（`created_by`）",
+          "direction": "←"
+        }
+      ],
+      "reciprocal": null
+    },
+    {
+      "id": "rel-8439a536",
+      "subject": "works/l-h-o-o-q",
+      "predicate": "created_by",
+      "object": "persons/marcel-duchamp",
+      "subject_label": "《L.H.O.O.Q.》",
+      "object_label": "marcel-duchamp",
+      "subject_type": "work",
+      "object_type": "person",
+      "object_built": true,
+      "predicate_registered": true,
+      "doc_id": "ch18-avant-garde",
+      "evidence": {
+        "source_span": [
+          "L604"
+        ],
+        "note": "S1，L604：见卡内证据字段「基本信息/作者」"
+      },
+      "declared_in": [
+        {
+          "channel": "table",
+          "file": "works/l-h-o-o-q.md",
+          "line": 68,
+          "heading": "← 由…创作（`created_by`）",
+          "direction": "←"
+        }
+      ],
+      "reciprocal": null
+    },
+    {
+      "id": "rel-0e282258",
+      "subject": "works/la-dame-aux-camelias-poster",
+      "predicate": "created_by",
+      "object": "persons/alphonse-mucha",
+      "subject_label": "《茶花女》海报",
+      "object_label": "alphonse-mucha",
+      "subject_type": "work",
+      "object_type": "person",
+      "object_built": true,
+      "predicate_registered": true,
+      "doc_id": "ch12-art-nouveau",
+      "evidence": {
+        "source_span": [
+          "L233"
+        ],
+        "note": "S1，L233：见卡内证据字段「基本信息/设计者」"
+      },
+      "declared_in": [
+        {
+          "channel": "table",
+          "file": "works/la-dame-aux-camelias-poster.md",
+          "line": 71,
+          "heading": "← 由…创作（`created_by`）",
+          "direction": "←"
+        }
+      ],
+      "reciprocal": null
+    },
+    {
+      "id": "rel-184076ec",
+      "subject": "works/leash-in-motion",
+      "predicate": "created_by",
+      "object": "persons/giacomo-balla",
+      "subject_label": "《运动的皮带》",
+      "object_label": "giacomo-balla",
+      "subject_type": "work",
+      "object_type": "person",
+      "object_built": true,
+      "predicate_registered": true,
+      "doc_id": "ch18-avant-garde",
+      "evidence": {
+        "source_span": [
+          "L403"
+        ],
+        "note": "S1，L403：见卡内证据字段「基本信息/作者」"
+      },
+      "declared_in": [
+        {
+          "channel": "table",
+          "file": "works/leash-in-motion.md",
+          "line": 66,
+          "heading": "← 由…创作（`created_by`）",
+          "direction": "←"
+        }
+      ],
+      "reciprocal": null
+    },
+    {
+      "id": "rel-c6231ee0",
+      "subject": "works/les-demoiselles-d-avignon",
+      "predicate": "created_by",
+      "object": "persons/pablo-picasso",
+      "subject_label": "《亚维农的少女》",
+      "object_label": "pablo-picasso",
+      "subject_type": "work",
+      "object_type": "person",
+      "object_built": true,
+      "predicate_registered": true,
+      "doc_id": "ch18-avant-garde",
+      "evidence": {
+        "source_span": [
+          "L68"
+        ],
+        "note": "S1，L68：见卡内证据字段「基本信息/作者」"
+      },
+      "declared_in": [
+        {
+          "channel": "table",
+          "file": "works/les-demoiselles-d-avignon.md",
+          "line": 70,
+          "heading": "← 由…创作（`created_by`）",
+          "direction": "←"
+        }
+      ],
+      "reciprocal": null
+    },
+    {
+      "id": "rel-fe7ddc3e",
+      "subject": "works/lydian-coin",
+      "predicate": "derived_from",
+      "object": "works/cylinder-seal",
+      "subject_label": "吕底亚金币",
+      "object_label": "苏美尔圆柱印章",
+      "subject_type": "work",
+      "object_type": "work",
+      "object_built": true,
+      "predicate_registered": true,
+      "doc_id": "ch02-early-civilizations",
+      "evidence": {
+        "source_span": [
+          "L61"
+        ],
+        "note": "S1，L61：「硬币是价值的象征……它秉承于苏美尔印章的外形」——外形相承是原文直陈"
+      },
+      "declared_in": [
+        {
+          "channel": "frontmatter",
+          "file": "works/lydian-coin.md",
+          "role": "外形来源"
+        },
+        {
+          "channel": "table",
+          "file": "works/lydian-coin.md",
+          "line": 135,
+          "heading": "→ 源自（`derived_from`）",
+          "direction": "→"
+        }
+      ],
+      "reciprocal": null
+    },
+    {
+      "id": "rel-d08b5e15",
+      "subject": "works/metal-pen-box",
+      "predicate": "created_by",
+      "object": "persons/shazi",
+      "subject_label": "伊斯兰金属笔盒（13 世纪，波斯或阿富汗）",
+      "object_label": "沙兹",
+      "subject_type": "work",
+      "object_type": "person",
+      "object_built": true,
+      "predicate_registered": true,
+      "doc_id": "ch04-medieval-islamic",
+      "evidence": {
+        "source_span": [
+          "L183"
+        ],
+        "note": "S5：原文作「艺术家沙兹…也在盒子上签名并注有日期」，作者与器物同句且为归属关系"
+      },
+      "declared_in": [
+        {
+          "channel": "frontmatter",
+          "file": "works/metal-pen-box.md",
+          "role": "制作者"
+        },
+        {
+          "channel": "table",
+          "file": "works/metal-pen-box.md",
+          "line": 102,
+          "heading": "→ 由…制作（`created_by`）",
+          "direction": "→"
+        }
+      ],
+      "reciprocal": null
+    },
+    {
+      "id": "rel-3e9d38d6",
+      "subject": "works/metal-pen-box",
+      "predicate": "uses_procedure",
+      "object": "procedures/islamic-metalwork",
+      "subject_label": "伊斯兰金属笔盒（13 世纪，波斯或阿富汗）",
+      "object_label": "伊斯兰金属工艺",
+      "subject_type": "work",
+      "object_type": "procedure",
+      "object_built": true,
+      "predicate_registered": true,
+      "doc_id": "ch04-medieval-islamic",
+      "evidence": {
+        "source_span": [
+          "L185"
+        ],
+        "note": "S6、S7：原文记它在金属器物上作镶嵌铭文与纹章，镶嵌匠人按庇护人供料工作，属该工艺的实施案例"
+      },
+      "declared_in": [
+        {
+          "channel": "frontmatter",
+          "file": "works/metal-pen-box.md",
+          "role": "所用工艺"
+        },
+        {
+          "channel": "table",
+          "file": "works/metal-pen-box.md",
+          "line": 103,
+          "heading": "→ 采用…工艺（`uses_procedure`）",
+          "direction": "→"
+        }
+      ],
+      "reciprocal": null
+    },
+    {
+      "id": "rel-94809dda",
+      "subject": "works/noa-noa",
+      "predicate": "created_by",
+      "object": "persons/paul-gauguin",
+      "subject_label": "《香味》",
+      "object_label": "paul-gauguin",
+      "subject_type": "work",
+      "object_type": "person",
+      "object_built": true,
+      "predicate_registered": true,
+      "doc_id": "ch18-avant-garde",
+      "evidence": {
+        "source_span": [
+          "L31"
+        ],
+        "note": "S1，L31：见卡内证据字段「基本信息/作者」"
+      },
+      "declared_in": [
+        {
+          "channel": "table",
+          "file": "works/noa-noa.md",
+          "line": 66,
+          "heading": "← 由…创作（`created_by`）",
+          "direction": "←"
+        }
+      ],
+      "reciprocal": null
+    },
+    {
+      "id": "rel-26a47a39",
+      "subject": "works/nude-descending-a-staircase",
+      "predicate": "created_by",
+      "object": "persons/marcel-duchamp",
+      "subject_label": "《下楼梯的裸女》",
+      "object_label": "marcel-duchamp",
+      "subject_type": "work",
+      "object_type": "person",
+      "object_built": true,
+      "predicate_registered": true,
+      "doc_id": "ch18-avant-garde",
+      "evidence": {
+        "source_span": [
+          "L590"
+        ],
+        "note": "S1，L590：见卡内证据字段「基本信息/作者」"
+      },
+      "declared_in": [
+        {
+          "channel": "table",
+          "file": "works/nude-descending-a-staircase.md",
+          "line": 69,
+          "heading": "← 由…创作（`created_by`）",
+          "direction": "←"
+        }
+      ],
+      "reciprocal": null
+    },
+    {
+      "id": "rel-a3acfc06",
+      "subject": "works/pears-soap-africa-ad",
+      "predicate": "published_in",
+      "object": "publications/illustrated-london-news",
+      "subject_label": "皮尔斯肥皂非洲广告",
+      "object_label": "illustrated-london-news",
+      "subject_type": "work",
+      "object_type": "publication",
+      "object_built": true,
+      "predicate_registered": true,
+      "doc_id": "ch16-asia-africa-preindustrial",
+      "evidence": {
+        "source_span": [
+          "L222"
+        ],
+        "note": "S1，L222：见卡内证据字段「基本信息/刊载」"
+      },
+      "declared_in": [
+        {
+          "channel": "table",
+          "file": "works/pears-soap-africa-ad.md",
+          "line": 71,
+          "heading": "← 刊载于（`published_in`）",
+          "direction": "←"
+        }
+      ],
+      "reciprocal": null
+    },
+    {
+      "id": "rel-3a82e149",
+      "subject": "works/priester-match-poster",
+      "predicate": "created_by",
+      "object": "persons/lucian-bernhard",
+      "subject_label": "普里斯特火柴海报",
+      "object_label": "lucian-bernhard",
+      "subject_type": "work",
+      "object_type": "person",
+      "object_built": true,
+      "predicate_registered": true,
+      "doc_id": "ch17-modern-design",
+      "evidence": {
+        "source_span": [
+          "L259"
+        ],
+        "note": "S1，L259：见卡内证据字段「基本信息/设计者」"
+      },
+      "declared_in": [
+        {
+          "channel": "table",
+          "file": "works/priester-match-poster.md",
+          "line": 69,
+          "heading": "← 由…创作（`created_by`）",
+          "direction": "←"
+        }
+      ],
+      "reciprocal": null
+    },
+    {
+      "id": "rel-e216019f",
+      "subject": "works/shaker-ladder-back-chair",
+      "predicate": "created_by",
+      "object": "institutions/shakers",
+      "subject_label": "震颤派梯式靠背椅",
+      "object_label": "shakers",
+      "subject_type": "work",
+      "object_type": "institution",
+      "object_built": true,
+      "predicate_registered": true,
+      "doc_id": "ch13-united-states",
+      "evidence": {
+        "source_span": [
+          "L37"
+        ],
+        "note": "S1，L37：见卡内证据字段「基本信息/制作者」"
+      },
+      "declared_in": [
+        {
+          "channel": "table",
+          "file": "works/shaker-ladder-back-chair.md",
+          "line": 69,
+          "heading": "← 由…创作（`created_by`）",
+          "direction": "←"
+        }
+      ],
+      "reciprocal": null
+    },
+    {
+      "id": "rel-442b5edc",
+      "subject": "works/still-life-with-chair-caning",
+      "predicate": "created_by",
+      "object": "persons/pablo-picasso",
+      "subject_label": "《有藤椅的静物》",
+      "object_label": "pablo-picasso",
+      "subject_type": "work",
+      "object_type": "person",
+      "object_built": true,
+      "predicate_registered": true,
+      "doc_id": "ch18-avant-garde",
+      "evidence": {
+        "source_span": [
+          "L72"
+        ],
+        "note": "S1，L72：见卡内证据字段「基本信息/作者」"
+      },
+      "declared_in": [
+        {
+          "channel": "table",
+          "file": "works/still-life-with-chair-caning.md",
+          "line": 72,
+          "heading": "← 由…创作（`created_by`）",
+          "direction": "←"
+        }
+      ],
+      "reciprocal": null
+    },
+    {
+      "id": "rel-e7665f13",
+      "subject": "works/toulouse-lautrec-moulin-rouge",
+      "predicate": "based_on",
+      "object": "terms/ukiyo-e",
+      "subject_label": "《红磨坊》海报",
+      "object_label": "ukiyo-e",
+      "subject_type": "work",
+      "object_type": "term",
+      "object_built": true,
+      "predicate_registered": true,
+      "doc_id": "ch11-exhibitions-europe",
+      "evidence": {
+        "source_span": [
+          "L94"
+        ],
+        "note": "S1，L94：见卡内证据字段「创作过程/风格来源」"
+      },
+      "declared_in": [
+        {
+          "channel": "table",
+          "file": "works/toulouse-lautrec-moulin-rouge.md",
+          "line": 71,
+          "heading": "← 依据（`based_on`）",
+          "direction": "←"
+        }
+      ],
+      "reciprocal": null
+    },
+    {
+      "id": "rel-cdef6ce3",
+      "subject": "works/trellis-wallpaper",
+      "predicate": "created_by",
+      "object": "persons/william-morris",
+      "subject_label": "格子壁纸",
+      "object_label": "william-morris",
+      "subject_type": "work",
+      "object_type": "person",
+      "object_built": true,
+      "predicate_registered": true,
+      "doc_id": "ch10-arts-crafts",
+      "evidence": {
+        "source_span": [
+          "L88"
+        ],
+        "note": "S1，L88：见卡内证据字段「基本信息/设计者」"
+      },
+      "declared_in": [
+        {
+          "channel": "table",
+          "file": "works/trellis-wallpaper.md",
+          "line": 70,
+          "heading": "← 由…创作（`created_by`）",
+          "direction": "←"
+        }
+      ],
+      "reciprocal": null
+    },
+    {
+      "id": "rel-f597e9fb",
+      "subject": "works/tres-riches-heures",
+      "predicate": "instance_of",
+      "object": "terms/books-of-hours",
+      "subject_label": "贝里公爵的豪华时祷书",
+      "object_label": "时祷书",
+      "subject_type": "work",
+      "object_type": "term",
+      "object_built": true,
+      "predicate_registered": true,
+      "doc_id": "ch04-medieval-islamic",
+      "evidence": {
+        "source_span": [
+          "L131"
+        ],
+        "note": "S4：原文把它列为「私人祷告书」流行后的杰作，时祷书条亦以本件为代表实例；类与件分卡，此处只挂实例边"
+      },
+      "declared_in": [
+        {
+          "channel": "frontmatter",
+          "file": "works/tres-riches-heures.md",
+          "role": "实例（时祷书类）"
+        },
+        {
+          "channel": "table",
+          "file": "works/tres-riches-heures.md",
+          "line": 114,
+          "heading": "→ 属于…类（`instance_of`）",
+          "direction": "→"
+        }
+      ],
+      "reciprocal": null
+    },
+    {
+      "id": "rel-6f58355d",
+      "subject": "works/trireme",
+      "predicate": "uses_procedure",
+      "object": "procedures/phoenician-shipbuilding",
+      "subject_label": "三排桨座战船",
+      "object_label": "腓尼基造船",
+      "subject_type": "work",
+      "object_type": "procedure",
+      "object_built": true,
+      "predicate_registered": true,
+      "doc_id": "ch02-early-civilizations",
+      "evidence": {
+        "source_span": [
+          "L102",
+          "L111"
+        ],
+        "note": "S1，L102「腓尼基人擅长造船，发明了多种船舶」+ L111 记三排桨座战船为其船型之一；船型与造船工艺的关系按此建立，不延伸到具体工序"
+      },
+      "declared_in": [
+        {
+          "channel": "frontmatter",
+          "file": "works/trireme.md",
+          "role": "所属船型"
+        },
+        {
+          "channel": "table",
+          "file": "works/trireme.md",
+          "line": 137,
+          "heading": "→ 采用程序（`uses_procedure`）",
+          "direction": "→"
+        }
+      ],
+      "reciprocal": null
+    },
+    {
+      "id": "rel-95468ad3",
+      "subject": "works/un-coup-de-des",
+      "predicate": "created_by",
+      "object": "persons/stephane-mallarme",
+      "subject_label": "《骰子一掷，不会改变偶然》",
+      "object_label": "stephane-mallarme",
+      "subject_type": "work",
+      "object_type": "person",
+      "object_built": true,
+      "predicate_registered": true,
+      "doc_id": "ch18-avant-garde",
+      "evidence": {
+        "source_span": [
+          "L13"
+        ],
+        "note": "S1，L13：见卡内证据字段「基本信息/作者」"
+      },
+      "declared_in": [
+        {
+          "channel": "table",
+          "file": "works/un-coup-de-des.md",
+          "line": 71,
+          "heading": "← 由…创作（`created_by`）",
+          "direction": "←"
+        }
+      ],
+      "reciprocal": null
+    },
+    {
+      "id": "rel-155591f0",
+      "subject": "works/vickers-machine-gun",
+      "predicate": "based_on",
+      "object": "terms/maxim-machine-gun-wwi",
+      "subject_label": "维氏机枪",
+      "object_label": "maxim-machine-gun-wwi",
+      "subject_type": "work",
+      "object_type": "term",
+      "object_built": true,
+      "predicate_registered": true,
+      "doc_id": "ch19-first-world-war",
+      "evidence": {
+        "source_span": [
+          "L15"
+        ],
+        "note": "S1，L15：见卡内证据字段「基本信息/来源」"
+      },
+      "declared_in": [
+        {
+          "channel": "table",
+          "file": "works/vickers-machine-gun.md",
+          "line": 70,
+          "heading": "← 依据（`based_on`）",
+          "direction": "←"
+        }
+      ],
+      "reciprocal": null
+    },
+    {
+      "id": "rel-faf8a27c",
+      "subject": "works/villard-sketchbook",
+      "predicate": "created_by",
+      "object": "persons/villard-de-honnecourt",
+      "subject_label": "维拉尔·德·奥内库尔绘画集",
+      "object_label": "维拉尔·德·奥内库尔",
+      "subject_type": "work",
+      "object_type": "person",
+      "object_built": true,
+      "predicate_registered": true,
+      "doc_id": "ch04-medieval-islamic",
+      "evidence": {
+        "source_span": [
+          "L105"
+        ],
+        "note": "S2：原文直陈「13世纪艺术家维拉尔·德·奥内库尔的绘画集」，作者与作品为同一句"
+      },
+      "declared_in": [
+        {
+          "channel": "frontmatter",
+          "file": "works/villard-sketchbook.md",
+          "role": "作者"
+        },
+        {
+          "channel": "table",
+          "file": "works/villard-sketchbook.md",
+          "line": 96,
+          "heading": "`created_by` 由…创作",
+          "direction": ""
+        }
+      ],
+      "reciprocal": null
+    },
+    {
+      "id": "rel-4473111d",
+      "subject": "works/wang-zhen-type-case",
+      "predicate": "based_on",
+      "object": "procedures/bi-sheng-movable-type",
+      "subject_label": "王祯转轮排字盘",
+      "object_label": "bi-sheng-movable-type",
+      "subject_type": "work",
+      "object_type": "procedure",
+      "object_built": true,
+      "predicate_registered": true,
+      "doc_id": "ch05-asia-africa-americas",
+      "evidence": {
+        "source_span": [],
+        "note": "S1：王祯以木活字替代毕昇胶泥字"
+      },
+      "declared_in": [
+        {
+          "channel": "table",
+          "file": "works/wang-zhen-type-case.md",
+          "line": 70,
+          "heading": "`based_on` （→）",
+          "direction": ""
+        }
+      ],
+      "reciprocal": null
+    }
+  ]
+}

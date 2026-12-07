@@ -1,0 +1,32 @@
+# 证据表 · c37-seg-152
+# 生成：scripts/build_evidence.py（evidence_id / source_id / source_span / original_quote 不要手改）
+# 手填：field =「<字段组>/<项目>」，claim_scope = 五级之一
+# 空 field 或空 claim_scope 视为未登记，check_evidence.py 报 E。
+schema_version: 1
+kind: evidence-table
+ku_id: procedures/c37-seg-152.md
+ku_type: procedure
+doc_id: ch37-second-world-war
+independence_group: book_ch37-second-world-war
+evidence:
+- evidence_id: evd-c37-seg-152-001
+  field: 创作过程/要点1
+  source_id: ch37-second-world-war
+  source_span: L413
+  original_quote: 在美国陆军部，陆地和空中作战武器的开发分别由陆军地面部队和陆军航空队负责，而陆军服务队则负责确保武器生产和交付的复杂工作，隶属于陆军服务队的军械部和辎重队主要负责采购。
+  claim_scope: basic_fact
+  accessed_date: null
+- evidence_id: evd-c37-seg-152-002
+  field: 创作过程/要点2
+  source_id: ch37-second-world-war
+  source_span: L413
+  original_quote: 1941年4月，军械部创建了25个咨询委员会， 其中包括工程师、实业家和军事人员，他们负责审查军需的各个方面，包括新武器的设计、规则和生产。
+  claim_scope: basic_fact
+  accessed_date: null
+- evidence_id: evd-c37-seg-152-003
+  field: 创作过程/要点3
+  source_id: ch37-second-world-war
+  source_span: L413
+  original_quote: 军械部还负责监督新成立的49家武器和弹药制造工厂。
+  claim_scope: basic_fact
+  accessed_date: null

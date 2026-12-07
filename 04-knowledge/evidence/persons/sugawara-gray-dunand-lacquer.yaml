@@ -1,0 +1,25 @@
+# 证据表 · sugawara-gray-dunand-lacquer
+# 生成：scripts/build_evidence.py（evidence_id / source_id / source_span / original_quote 不要手改）
+# 手填：field =「<字段组>/<项目>」，claim_scope = 五级之一
+# 空 field 或空 claim_scope 视为未登记，check_evidence.py 报 E。
+schema_version: 1
+kind: evidence-table
+ku_id: persons/sugawara-gray-dunand-lacquer.md
+ku_type: person
+doc_id: ch36-asia-japan
+independence_group: book_ch36-asia-japan
+evidence:
+- evidence_id: evd-sugawara-gray-dunand-lacquer-001
+  field: 创作过程/合作
+  source_id: ch36-asia-japan
+  source_span: L33
+  original_quote: 20世纪20年代，漆器工艺师菅原（Sugawara Seizo）、艾琳·格瑞（Eileen Gray）教授和让·杜南（Jean Dunand）致力于如何将漆技术应用于法国现代家具的生产制造中。
+  claim_scope: basic_fact
+  accessed_date: null
+- evidence_id: evd-sugawara-gray-dunand-lacquer-002
+  field: 创作过程/移居
+  source_id: ch36-asia-japan
+  source_span: L33
+  original_quote: 菅原1906年左右从日本移居到巴黎，一直打造异国情调的作品，而日本政府则不断将其产品运送至国外。
+  claim_scope: basic_fact
+  accessed_date: null

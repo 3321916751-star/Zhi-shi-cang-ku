@@ -1,0 +1,25 @@
+# 证据表 · c37-seg-011
+# 生成：scripts/build_evidence.py（evidence_id / source_id / source_span / original_quote 不要手改）
+# 手填：field =「<字段组>/<项目>」，claim_scope = 五级之一
+# 空 field 或空 claim_scope 视为未登记，check_evidence.py 报 E。
+schema_version: 1
+kind: evidence-table
+ku_id: events/c37-seg-011.md
+ku_type: event
+doc_id: ch37-second-world-war
+independence_group: book_ch37-second-world-war
+evidence:
+- evidence_id: evd-c37-seg-011-001
+  field: 创作过程/要点1
+  source_id: ch37-second-world-war
+  source_span: L30
+  original_quote: 终只好用民用车型代替了这一车型。
+  claim_scope: basic_fact
+  accessed_date: null
+- evidence_id: evd-c37-seg-011-002
+  field: 创作过程/要点2
+  source_id: ch37-second-world-war
+  source_span: L30
+  original_quote: 军方甚至还征用了国家的其他车型，致使在对俄战争开始以后，德军有多达1500余种的非装甲车辆出现在战场上。
+  claim_scope: basic_fact
+  accessed_date: null

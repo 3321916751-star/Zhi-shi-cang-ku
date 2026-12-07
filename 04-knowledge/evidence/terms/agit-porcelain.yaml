@@ -1,0 +1,32 @@
+# 证据表 · agit-porcelain
+# 生成：scripts/build_evidence.py（evidence_id / source_id / source_span / original_quote 不要手改）
+# 手填：field =「<字段组>/<项目>」，claim_scope = 五级之一
+# 空 field 或空 claim_scope 视为未登记，check_evidence.py 报 E。
+schema_version: 1
+kind: evidence-table
+ku_id: terms/agit-porcelain.md
+ku_type: term
+doc_id: ch20-soviet-union
+independence_group: book_ch20-soviet-union
+evidence:
+- evidence_id: evd-agit-porcelain-001
+  field: 基本信息/性质
+  source_id: ch20-soviet-union
+  source_span: L88
+  original_quote: 人们把刻有锤子与镰刀图案或有列宁画像的瓷器称为“宣传瓷器”（Agit-porcelain），它在装饰艺术史上是前所未有的。
+  claim_scope: basic_fact
+  accessed_date: null
+- evidence_id: evd-agit-porcelain-002
+  field: 创作过程/生产
+  source_id: ch20-soviet-union
+  source_span: L88
+  original_quote: 塞奇·切霍宁（Sergei Chekhonin, 1878—1936）领导彼得格勒罗蒙诺索夫工厂（Lomonosov Factory）的艺术部门，在那制造宣传瓷器
+  claim_scope: basic_fact
+  accessed_date: null
+- evidence_id: evd-agit-porcelain-003
+  field: 评价与研究/定位
+  source_id: ch20-soviet-union
+  source_span: L97
+  original_quote: 切霍宁自己的设计也非常广泛，从革命口号如“工农统治永不终结”，到绘制精美的鲜花与水果背景下的锤子与镰刀图案都有涉猎。
+  claim_scope: basic_fact
+  accessed_date: null

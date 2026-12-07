@@ -1,0 +1,39 @@
+# 证据表 · paris-dada
+# 生成：scripts/build_evidence.py（evidence_id / source_id / source_span / original_quote 不要手改）
+# 手填：field =「<字段组>/<项目>」，claim_scope = 五级之一
+# 空 field 或空 claim_scope 视为未登记，check_evidence.py 报 E。
+schema_version: 1
+kind: evidence-table
+ku_id: terms/paris-dada.md
+ku_type: term
+doc_id: ch22-france
+independence_group: book_ch22-france
+evidence:
+- evidence_id: evd-paris-dada-001
+  field: 基本信息/性质
+  source_id: ch22-france
+  source_span: L105
+  original_quote: 1918年诗人纪尧姆·阿波利奈尔死于流感传播，一个年轻的作家团体继承了他的思想，这个团体成员包括安德烈·布莱顿、波勒·艾吕雅、菲利普·苏波特和路易斯·阿拉贡，他们试图继续阿波利奈尔在文学上的实验。
+  claim_scope: basic_fact
+  accessed_date: null
+- evidence_id: evd-paris-dada-002
+  field: 创作过程/刊物
+  source_id: ch22-france
+  source_span: L105
+  original_quote: 1920年，所有这些艺术家都被邀请来到巴黎， 毕卡比亚在此继续出版他的先锋派报纸《391》，查拉则定下计划要出版一本达达主义杂志。
+  claim_scope: basic_fact
+  accessed_date: null
+- evidence_id: evd-paris-dada-003
+  field: 创作过程/行为
+  source_id: ch22-france
+  source_span: L114
+  original_quote: 但是巴黎的达达主义成员没有政治行为，他们所做的最多只是试图用大胆的语言和刺激性的搞怪使观众感到惊诧。
+  claim_scope: basic_fact
+  accessed_date: null
+- evidence_id: evd-paris-dada-004
+  field: 评价与研究/结局
+  source_id: ch22-france
+  source_span: L114
+  original_quote: 下一年，布莱顿写到“这场第一次超现实主义的表演”，因而开创了一场意义更加深远的，探索人类行为的心理与政治意义的新先锋派运动。
+  claim_scope: basic_fact
+  accessed_date: null

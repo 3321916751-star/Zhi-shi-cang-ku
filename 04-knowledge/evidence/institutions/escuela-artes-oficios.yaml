@@ -1,0 +1,39 @@
+# 证据表 · escuela-artes-oficios
+# 生成：scripts/build_evidence.py（evidence_id / source_id / source_span / original_quote 不要手改）
+# 手填：field =「<字段组>/<项目>」，claim_scope = 五级之一
+# 空 field 或空 claim_scope 视为未登记，check_evidence.py 报 E。
+schema_version: 1
+kind: evidence-table
+ku_id: institutions/escuela-artes-oficios.md
+ku_type: institution
+doc_id: ch30-latin-america-south
+independence_group: book_ch30-latin-america-south
+evidence:
+- evidence_id: evd-escuela-artes-oficios-001
+  field: 创作过程/需求
+  source_id: ch30-latin-america-south
+  source_span: L61
+  original_quote: 和19世纪拉美其他国家一样，智利认识到了工业教育的需求，1849年，政府在圣地亚哥创办了艺术和贸易学院（Escuela de Artes y Oficios）。
+  claim_scope: basic_fact
+  accessed_date: null
+- evidence_id: evd-escuela-artes-oficios-002
+  field: 创作过程/规划
+  source_id: ch30-latin-america-south
+  source_span: L61
+  original_quote: 该规划旨在在全国各地创办类似院校，而在乌拉圭和拉美其他地方此类教育机构的设置业已完成。
+  claim_scope: basic_fact
+  accessed_date: null
+- evidence_id: evd-escuela-artes-oficios-003
+  field: 创作过程/课程
+  source_id: ch30-latin-america-south
+  source_span: L61
+  original_quote: 学校的教学大纲包括一系列持续几年的课程，来培养熟练铸造、金属建材、锅炉制造、木工和电工的工业工人和工匠，然后为掌握电力、机械和化学等领域先进知识的技师颁发资格认证 书。
+  claim_scope: basic_fact
+  accessed_date: null
+- evidence_id: evd-escuela-artes-oficios-004
+  field: 创作过程/刊物
+  source_id: ch30-latin-america-south
+  source_span: L61
+  original_quote: 1905年，学校的部分教授以及另外一群建筑师、工程师和商人，共同创办了一本名为《工业艺术》（El Arte Industrial）的月刊，他们在杂志上刊载了不少适用于广告设计的标签、字体和其他广告图形的案例。
+  claim_scope: basic_fact
+  accessed_date: null

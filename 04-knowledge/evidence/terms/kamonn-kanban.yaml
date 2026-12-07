@@ -1,0 +1,53 @@
+# 证据表 · kamonn-kanban
+# 生成：scripts/build_evidence.py（evidence_id / source_id / source_span / original_quote 不要手改）
+# 手填：field =「<字段组>/<项目>」，claim_scope = 五级之一
+# 空 field 或空 claim_scope 视为未登记，check_evidence.py 报 E。
+schema_version: 1
+kind: evidence-table
+ku_id: terms/kamonn-kanban.md
+ku_type: term
+doc_id: ch15-other-industrialization
+independence_group: book_ch15-other-industrialization
+evidence:
+- evidence_id: evd-kamonn-kanban-001
+  field: 题名/中文名
+  source_id: ch15-other-industrialization
+  source_span: L336
+  original_quote: 在 17 世纪至 19 世纪幕府将军执政的江户时代，直至始于 1868 年的明治时代，家纹这种在 1100 年左右形成的身份标志每每会出现在庆典的旗幡之上，代表着家族谱系。
+  claim_scope: basic_fact
+  accessed_date: null
+- evidence_id: evd-kamonn-kanban-002
+  field: 创作过程/商标化
+  source_id: ch15-other-industrialization
+  source_span: L338
+  original_quote: 18世纪和19世纪商贾阶层的崛起使得家纹被用作商标。
+  claim_scope: basic_fact
+  accessed_date: null
+- evidence_id: evd-kamonn-kanban-003
+  field: 创作过程/看板
+  source_id: ch15-other-industrialization
+  source_span: L340
+  original_quote: 看板的主要功能是为商家在鳞次栉比的售卖同种货品的店铺中建立一种与众不同的形象。
+  claim_scope: basic_fact
+  accessed_date: null
+- evidence_id: evd-kamonn-kanban-004
+  field: 创作过程/引札
+  source_id: ch15-other-industrialization
+  source_span: L344
+  original_quote: 在 江户之末明治之初，一种新的广告形式开始使用，这就是引札，一种商业木刻版画。
+  claim_scope: basic_fact
+  accessed_date: null
+- evidence_id: evd-kamonn-kanban-005
+  field: 创作过程/招贴
+  source_id: ch15-other-industrialization
+  source_span: L344
+  original_quote: 这些招贴被称作番付，与其他商业广告不同，因为它们的信息量很大（图15.06）。
+  claim_scope: basic_fact
+  accessed_date: null
+- evidence_id: evd-kamonn-kanban-006
+  field: 创作过程/平版
+  source_id: ch15-other-industrialization
+  source_span: L346
+  original_quote: 它直到1874年才被启用，人们用它印出了第一本带有平版插图的书籍——一本绘画手册。
+  claim_scope: basic_fact
+  accessed_date: null

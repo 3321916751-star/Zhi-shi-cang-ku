@@ -1,0 +1,53 @@
+# 证据表 · arttu-brummer
+# 生成：scripts/build_evidence.py（evidence_id / source_id / source_span / original_quote 不要手改）
+# 手填：field =「<字段组>/<项目>」，claim_scope = 五级之一
+# 空 field 或空 claim_scope 视为未登记，check_evidence.py 报 E。
+schema_version: 1
+kind: evidence-table
+ku_id: persons/arttu-brummer.md
+ku_type: person
+doc_id: ch26-scandinavia
+independence_group: book_ch26-scandinavia
+evidence:
+- evidence_id: evd-arttu-brummer-001
+  field: 基本信息/身份
+  source_id: ch26-scandinavia
+  source_span: L215
+  original_quote: 奥托·布鲁诺（Arttu Brummer, 1891—1951）是芬兰最强有力的工艺品生产提倡者，同时也是阿多诺的合作伙伴。
+  claim_scope: basic_fact
+  accessed_date: null
+- evidence_id: evd-arttu-brummer-002
+  field: 创作过程/工艺观
+  source_id: ch26-scandinavia
+  source_span: L215
+  original_quote: 作为工业艺术中心学校一名训练有素的家具设计师，布鲁诺于1919年开始在那儿教学，并对几代学生产生深远影响。
+  claim_scope: basic_fact
+  accessed_date: null
+- evidence_id: evd-arttu-brummer-003
+  field: 创作过程/工艺观
+  source_id: ch26-scandinavia
+  source_span: L215
+  original_quote: 他大力提倡手工艺品，认为其比机器生产更具有人性化，当手工艺品能与机器生产在经济上竞争的时候总更容易得到人们的青睐。
+  claim_scope: basic_fact
+  accessed_date: null
+- evidence_id: evd-arttu-brummer-004
+  field: 创作过程/工艺观
+  source_id: ch26-scandinavia
+  source_span: L219
+  original_quote: 与瑞典的格雷戈尔·保罗森（雷格尔·波尔森）相反，他将一件手工制品看作一个“活着的人”，而认为所有的机械制品都是僵硬和冰冷的。
+  claim_scope: basic_fact
+  accessed_date: null
+- evidence_id: evd-arttu-brummer-005
+  field: 评价与研究/定位
+  source_id: ch26-scandinavia
+  source_span: L219
+  original_quote: 布鲁诺作为一名教育家理论家，他的主要目标是培养学生设计出提升人类精神境界的作品，使人生拥有意义。
+  claim_scope: basic_fact
+  accessed_date: null
+- evidence_id: evd-arttu-brummer-006
+  field: 创作过程/影响
+  source_id: ch26-scandinavia
+  source_span: L219
+  original_quote: 在创作过程中，他将自然作为形式资源的信仰以及对民族特征的认同对其他设计师产生强烈影响，很多都是他之前的学生，现在工作在芬兰玻璃、陶瓷、金属、纺织以及家具行业。
+  claim_scope: basic_fact
+  accessed_date: null

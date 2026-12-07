@@ -1,0 +1,32 @@
+# 证据表 · spanish-appliances
+# 生成：scripts/build_evidence.py（evidence_id / source_id / source_span / original_quote 不要手改）
+# 手填：field =「<字段组>/<项目>」，claim_scope = 五级之一
+# 空 field 或空 claim_scope 视为未登记，check_evidence.py 报 E。
+schema_version: 1
+kind: evidence-table
+ku_id: works/spanish-appliances.md
+ku_type: work
+doc_id: ch24-western-southern-europe
+independence_group: book_ch24-western-southern-europe
+evidence:
+- evidence_id: evd-spanish-appliances-001
+  field: 创作过程/Solac
+  source_id: ch24-western-southern-europe
+  source_span: L724
+  original_quote: 例如 Solac 家用电器公司（Electrodomésticos Solac），它建立于 1925 年，专注于制造烤面包机和熨斗等小家电。
+  claim_scope: basic_fact
+  accessed_date: null
+- evidence_id: evd-spanish-appliances-002
+  field: 创作过程/设计
+  source_id: ch24-western-southern-europe
+  source_span: L724
+  original_quote: 设计这些产品的设计师更像艺术家，他们从传统的家具上借鉴装饰元素应用于新的金属家电。
+  claim_scope: basic_fact
+  accessed_date: null
+- evidence_id: evd-spanish-appliances-003
+  field: 创作过程/Iberia
+  source_id: ch24-western-southern-europe
+  source_span: L724
+  original_quote: Iberia 收音机 具有流线型的现代化设计，但是它使用了木制而不是金属外壳，这证明该公司依然没有意识到现代家电不需要使用传统家具的形式和材料。
+  claim_scope: basic_fact
+  accessed_date: null

@@ -1,0 +1,53 @@
+# 证据表 · budko-new-bezalel
+# 生成：scripts/build_evidence.py（evidence_id / source_id / source_span / original_quote 不要手改）
+# 手填：field =「<字段组>/<项目>」，claim_scope = 五级之一
+# 空 field 或空 claim_scope 视为未登记，check_evidence.py 报 E。
+schema_version: 1
+kind: evidence-table
+ku_id: institutions/budko-new-bezalel.md
+ku_type: institution
+doc_id: ch32-middle-east
+independence_group: book_ch32-middle-east
+evidence:
+- evidence_id: evd-budko-new-bezalel-001
+  field: 创作过程/布德科
+  source_id: ch32-middle-east
+  source_span: L497
+  original_quote: 新贝扎雷学校的第一任主管是约瑟夫·布德科（Joseph Budko, 1880—1940），一名德国艺术家，曾参加过木板印刷的复兴。
+  claim_scope: basic_fact
+  accessed_date: null
+- evidence_id: evd-budko-new-bezalel-002
+  field: 创作过程/融合
+  source_id: ch32-middle-east
+  source_span: L497
+  original_quote: 布德科（Budko）将犹太人的传统融入到现代艺术技巧中，促进犹太书本插图向现代媒介转化。
+  claim_scope: basic_fact
+  accessed_date: null
+- evidence_id: evd-budko-new-bezalel-003
+  field: 创作过程/多依奇
+  source_id: ch32-middle-east
+  source_span: L497
+  original_quote: 除了布德科（Budko），新贝扎雷学校的授课老师还有鲁迪·多依奇（Rudy Deutsch, 1908—2004）——图形图像系系主任，学生在此学习商业艺术和广告。
+  claim_scope: basic_fact
+  accessed_date: null
+- evidence_id: evd-budko-new-bezalel-004
+  field: 创作过程/书法
+  source_id: ch32-middle-east
+  source_span: L497
+  original_quote: 学校还设有书法系，由舍希特尔（Yerachmiel Schechter, 1900—1989）担任系主任，他被认为是巴勒斯坦的第一位希伯来书法老师。
+  claim_scope: basic_fact
+  accessed_date: null
+- evidence_id: evd-budko-new-bezalel-005
+  field: 创作过程/舍希特尔
+  source_id: ch32-middle-east
+  source_span: L497
+  original_quote: 在1921年至1927年间，他曾负责犹太主义复国大会（the Zionist Congresses）的所有官方书写。
+  claim_scope: basic_fact
+  accessed_date: null
+- evidence_id: evd-budko-new-bezalel-006
+  field: 创作过程/字体
+  source_id: ch32-middle-east
+  source_span: L510
+  original_quote: 舍希特尔发展了一种新的希伯来书写字体——“Yerushalmi”。
+  claim_scope: basic_fact
+  accessed_date: null

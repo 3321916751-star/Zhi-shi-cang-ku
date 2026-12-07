@@ -1,0 +1,32 @@
+# 证据表 · trellis-wallpaper
+# 生成：scripts/build_evidence.py（evidence_id / source_id / source_span / original_quote 不要手改）
+# 手填：field =「<字段组>/<项目>」，claim_scope = 五级之一
+# 空 field 或空 claim_scope 视为未登记，check_evidence.py 报 E。
+schema_version: 1
+kind: evidence-table
+ku_id: works/trellis-wallpaper.md
+ku_type: work
+doc_id: ch10-arts-crafts
+independence_group: book_ch10-arts-crafts
+evidence:
+- evidence_id: evd-trellis-wallpaper-001
+  field: 创作过程/图案
+  source_id: ch10-arts-crafts
+  source_span: L88
+  original_quote: 他的第一件壁纸图案——格子（Trellis）描绘的是一株开花的植物与蓝色背景上的一个木格子缠绕在一起。
+  claim_scope: basic_fact
+  accessed_date: null
+- evidence_id: evd-trellis-wallpaper-002
+  field: 创作过程/合作
+  source_id: ch10-arts-crafts
+  source_span: L88
+  original_quote: 在这件作品上，合作人韦伯承担的工作是画了一些与设计相融合的小鸟（彩图30）。
+  claim_scope: basic_fact
+  accessed_date: null
+- evidence_id: evd-trellis-wallpaper-003
+  field: 创作过程/印制
+  source_id: ch10-arts-crafts
+  source_span: L90
+  original_quote: 对于他的壁纸，莫里斯将雕版从图纸中分割 出来外包给了杰弗里公司（Jeffrey and Co.）。
+  claim_scope: basic_fact
+  accessed_date: null

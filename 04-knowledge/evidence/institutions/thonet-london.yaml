@@ -1,0 +1,25 @@
+# 证据表 · thonet-london
+# 生成：scripts/build_evidence.py（evidence_id / source_id / source_span / original_quote 不要手改）
+# 手填：field =「<字段组>/<项目>」，claim_scope = 五级之一
+# 空 field 或空 claim_scope 视为未登记，check_evidence.py 报 E。
+schema_version: 1
+kind: evidence-table
+ku_id: institutions/thonet-london.md
+ku_type: institution
+doc_id: ch23-britain
+independence_group: book_ch23-britain
+evidence:
+- evidence_id: evd-thonet-london-001
+  field: 基本信息/时间
+  source_id: ch23-britain
+  source_span: L92
+  original_quote: 可是 1929 年，当索耐特公司在英国伦敦开了一家展厅之后，钢制家具在英国获得更加广泛的注意力。
+  claim_scope: basic_fact
+  accessed_date: null
+- evidence_id: evd-thonet-london-002
+  field: 创作过程/应用
+  source_id: ch23-britain
+  source_span: L92
+  original_quote: 很快，从那以后建筑设计师罗伯特·克罗米（Robert Cromie，生卒不详）在伦敦医院影院餐厅里的家具全部都采用的是索耐特公司生产的钢制家具，也有一些钢制家具出现在斯特兰德酒店（Strand Hotel）的大厅里。
+  claim_scope: basic_fact
+  accessed_date: null

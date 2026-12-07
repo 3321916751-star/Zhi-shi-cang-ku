@@ -1,0 +1,39 @@
+# 证据表 · sutnar-tableware
+# 生成：scripts/build_evidence.py（evidence_id / source_id / source_span / original_quote 不要手改）
+# 手填：field =「<字段组>/<项目>」，claim_scope = 五级之一
+# 空 field 或空 claim_scope 视为未登记，check_evidence.py 报 E。
+schema_version: 1
+kind: evidence-table
+ku_id: works/sutnar-tableware.md
+ku_type: work
+doc_id: ch25-central-eastern-europe
+independence_group: book_ch25-central-eastern-europe
+evidence:
+- evidence_id: evd-sutnar-tableware-001
+  field: 基本信息/性质
+  source_id: ch25-central-eastern-europe
+  source_span: L106
+  original_quote: 苏特奈尔自己设计具有鲜明几何形式的茶具、咖啡用具、杯子和玻璃酒杯，与波希米亚工厂专门生产的切割、雕刻和彩绘玻璃具有很大的不同（图25.04）。
+  claim_scope: basic_fact
+  accessed_date: null
+- evidence_id: evd-sutnar-tableware-002
+  field: 创作过程/陶瓷
+  source_id: ch25-central-eastern-europe
+  source_span: L106
+  original_quote: 大部分苏特奈尔设计的陶瓷制品都为白色，虽然他并不排斥如纯红或白底蓝斑等其他颜色。
+  claim_scope: basic_fact
+  accessed_date: null
+- evidence_id: evd-sutnar-tableware-003
+  field: 创作过程/金属
+  source_id: ch25-central-eastern-europe
+  source_span: L106
+  original_quote: 在金属方面，苏特奈尔的设计范围包括餐具、镀铬蛋杯、烛台以及点心托盘等。
+  claim_scope: basic_fact
+  accessed_date: null
+- evidence_id: evd-sutnar-tableware-004
+  field: 创作过程/来源
+  source_id: ch25-central-eastern-europe
+  source_span: L106
+  original_quote: 他对极简形式的采用在很大程度上源于他多次到德国的旅行，在那里他熟悉了包豪斯理念和新客观性（Neue Sachlichkeit）的现代工业美学。
+  claim_scope: basic_fact
+  accessed_date: null

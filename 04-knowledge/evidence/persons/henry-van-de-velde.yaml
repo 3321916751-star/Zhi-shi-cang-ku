@@ -1,0 +1,46 @@
+# 证据表 · henry-van-de-velde
+# 生成：scripts/build_evidence.py（evidence_id / source_id / source_span / original_quote 不要手改）
+# 手填：field =「<字段组>/<项目>」，claim_scope = 五级之一
+# 空 field 或空 claim_scope 视为未登记，check_evidence.py 报 E。
+schema_version: 1
+kind: evidence-table
+ku_id: persons/henry-van-de-velde.md
+ku_type: person
+doc_id: ch17-modern-design
+independence_group: book_ch17-modern-design
+evidence:
+- evidence_id: evd-henry-van-de-velde-001
+  field: 题名/中文名
+  source_id: ch17-modern-design
+  source_span: L165
+  original_quote: 德国艺术院校变革运动中的另一个重要人物是亨利·凡·德·维尔德（Henry van de Velde），他是新艺术运动的比利时设计师，1899年移居柏林并开立设计公司。
+  claim_scope: basic_fact
+  accessed_date: null
+- evidence_id: evd-henry-van-de-velde-002
+  field: 创作过程/魏玛
+  source_id: ch17-modern-design
+  source_span: L165
+  original_quote: 1902年，凡·德·维尔德受邀来到魏玛为萨克森－魏玛（Saxe-Weimar）大公担任艺术顾问，帮助当地小手工艺商业与大工业竞争。
+  claim_scope: basic_fact
+  accessed_date: null
+- evidence_id: evd-henry-van-de-velde-003
+  field: 创作过程/教学
+  source_id: ch17-modern-design
+  source_span: L165
+  original_quote: 两年后，大公邀请他担任新建的工艺美术学校的校长，在这里他开展了工艺培训，并建立了学生与当地艺术家和企业家的合作关系。
+  claim_scope: basic_fact
+  accessed_date: null
+- evidence_id: evd-henry-van-de-velde-004
+  field: 创作过程/争论
+  source_id: ch17-modern-design
+  source_span: L237
+  original_quote: 亨利·凡·德·维尔德和其他人一起，强烈反对穆特修斯的提议，凡·德·维尔德发表了自己与之相对的主张。
+  claim_scope: basic_fact
+  accessed_date: null
+- evidence_id: evd-henry-van-de-velde-005
+  field: 创作过程/争论
+  source_id: ch17-modern-design
+  source_span: L237
+  original_quote: 对凡·德·维 尔德而言,风格的发展必须要优先于固定的形式,他认为风格不应该是抑制个人艺术家的牢笼,相反它应该是个人的表达。
+  claim_scope: basic_fact
+  accessed_date: null

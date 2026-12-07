@@ -1,0 +1,39 @@
+# 证据表 · salon-arts-menagers
+# 生成：scripts/build_evidence.py（evidence_id / source_id / source_span / original_quote 不要手改）
+# 手填：field =「<字段组>/<项目>」，claim_scope = 五级之一
+# 空 field 或空 claim_scope 视为未登记，check_evidence.py 报 E。
+schema_version: 1
+kind: evidence-table
+ku_id: events/salon-arts-menagers.md
+ku_type: event
+doc_id: ch22-france
+independence_group: book_ch22-france
+evidence:
+- evidence_id: evd-salon-arts-menagers-001
+  field: 基本信息/成立
+  source_id: ch22-france
+  source_span: L159
+  original_quote: 1923年年度“家居艺术沙龙”成立，成为一个完全独立于艺术家-装饰家协会的组织，表明两次世界大战之间法国设计理念如何分裂。
+  claim_scope: basic_fact
+  accessed_date: null
+- evidence_id: evd-salon-arts-menagers-002
+  field: 创作过程/定位
+  source_id: ch22-france
+  source_span: L159
+  original_quote: 在SDA主要关注工艺师以限量版的方式制作奢侈家具和装饰品的同时，家居艺术沙龙则试图展示各种大批量制造的家居用品。
+  claim_scope: basic_fact
+  accessed_date: null
+- evidence_id: evd-salon-arts-menagers-003
+  field: 创作过程/受众
+  source_id: ch22-france
+  source_span: L159
+  original_quote: 正如历史学家马丁·塞加朗所指出的，年度展览的首要对象是家庭主妇，展览试图向她们介绍一些省力的家用设 备，以及高效率的方法和优良品位的评价标准。
+  claim_scope: basic_fact
+  accessed_date: null
+- evidence_id: evd-salon-arts-menagers-004
+  field: 评价与研究/意义
+  source_id: ch22-france
+  source_span: L168
+  original_quote: 在这个意义上，“家居艺术沙龙”作为制造商与消费者之间的媒介，作用与德意志制造联盟类似。
+  claim_scope: basic_fact
+  accessed_date: null

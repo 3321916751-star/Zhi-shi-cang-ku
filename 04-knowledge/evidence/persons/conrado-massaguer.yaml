@@ -1,0 +1,39 @@
+# 证据表 · conrado-massaguer
+# 生成：scripts/build_evidence.py（evidence_id / source_id / source_span / original_quote 不要手改）
+# 手填：field =「<字段组>/<项目>」，claim_scope = 五级之一
+# 空 field 或空 claim_scope 视为未登记，check_evidence.py 报 E。
+schema_version: 1
+kind: evidence-table
+ku_id: persons/conrado-massaguer.md
+ku_type: person
+doc_id: ch29-latin-america-caribbean
+independence_group: book_ch29-latin-america-caribbean
+evidence:
+- evidence_id: evd-conrado-massaguer-001
+  field: 基本信息/身份
+  source_id: ch29-latin-america-caribbean
+  source_span: L94
+  original_quote: 《社交》杂志由康纳德·马萨格尔（Conrado Massaguer, 1889—1965）创刊，他是一名才华横溢的多面手，并以其设计的各种尖锐的政治漫画、杂志封面插画和广告而著称。
+  claim_scope: basic_fact
+  accessed_date: null
+- evidence_id: evd-conrado-massaguer-002
+  field: 创作过程/公司
+  source_id: ch29-latin-america-caribbean
+  source_span: L94
+  original_quote: 1910年，他与劳雷亚诺·罗德里格斯·卡斯特（Laureano Rodríguez Castells，生卒不详）合伙成立了一家名为墨丘利奥（Mercurio）的广告公司。
+  claim_scope: basic_fact
+  accessed_date: null
+- evidence_id: evd-conrado-massaguer-003
+  field: 创作过程/个展
+  source_id: ch29-latin-america-caribbean
+  source_span: L94
+  original_quote: 随后的1913年，他与自己的兄弟奥斯卡（Oscar）一起，创办了自己的第一本杂志，《图像》（Gráfico），并直到1918年都一直参与该杂志的运营与设计。
+  claim_scope: basic_fact
+  accessed_date: null
+- evidence_id: evd-conrado-massaguer-004
+  field: 创作过程/广告
+  source_id: ch29-latin-america-caribbean
+  source_span: L94
+  original_quote: 在那里，马萨格尔绘制了大量广告设计，这些设计都刊登在哈瓦那最受欢迎的周刊和月刊杂志上。
+  claim_scope: basic_fact
+  accessed_date: null

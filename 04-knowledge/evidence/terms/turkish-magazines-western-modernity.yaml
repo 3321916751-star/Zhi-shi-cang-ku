@@ -1,0 +1,39 @@
+# 证据表 · turkish-magazines-western-modernity
+# 生成：scripts/build_evidence.py（evidence_id / source_id / source_span / original_quote 不要手改）
+# 手填：field =「<字段组>/<项目>」，claim_scope = 五级之一
+# 空 field 或空 claim_scope 视为未登记，check_evidence.py 报 E。
+schema_version: 1
+kind: evidence-table
+ku_id: terms/turkish-magazines-western-modernity.md
+ku_type: term
+doc_id: ch32-middle-east
+independence_group: book_ch32-middle-east
+evidence:
+- evidence_id: evd-turkish-magazines-western-modernity-001
+  field: 创作过程/目标
+  source_id: ch32-middle-east
+  source_span: L148
+  original_quote: 正如Sibel Bozdoğan所显示的那样，与西方的同类期刊最大的区别在于其编辑政策不同，它们强调的西方生活方式是作为奋斗的目标，而不是像西方社会那样自然而然的东西。
+  claim_scope: basic_fact
+  accessed_date: null
+- evidence_id: evd-turkish-magazines-western-modernity-002
+  field: 创作过程/社论
+  source_id: ch32-middle-east
+  source_span: L148
+  original_quote: 因此，它们经常刊登社论或文章来称赞西方的进步，与之相伴的还有摩天大楼、工厂、高科技产品等图片。
+  claim_scope: basic_fact
+  accessed_date: null
+- evidence_id: evd-turkish-magazines-western-modernity-003
+  field: 创作过程/对比
+  source_id: ch32-middle-east
+  source_span: L148
+  original_quote: 与伊哈珀·胡鲁斯·戈里（Ihap Hulusi Gorey）的海报中鲜明地将新旧社会进行对比的方式类似，这些杂志也发行图片来对比传统的与现代的生活方式。
+  claim_scope: basic_fact
+  accessed_date: null
+- evidence_id: evd-turkish-magazines-western-modernity-004
+  field: 创作过程/住宅
+  source_id: ch32-middle-east
+  source_span: L148
+  original_quote: Yedigun及同类杂志积极倡导现代居住建筑，它们不仅出版现代室内设计效果图，还展望了未来的住房里全部使用现代电器的场景。
+  claim_scope: basic_fact
+  accessed_date: null

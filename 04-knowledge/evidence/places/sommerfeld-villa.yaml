@@ -1,0 +1,25 @@
+# 证据表 · sommerfeld-villa
+# 生成：scripts/build_evidence.py（evidence_id / source_id / source_span / original_quote 不要手改）
+# 手填：field =「<字段组>/<项目>」，claim_scope = 五级之一
+# 空 field 或空 claim_scope 视为未登记，check_evidence.py 报 E。
+schema_version: 1
+kind: evidence-table
+ku_id: places/sommerfeld-villa.md
+ku_type: place
+doc_id: ch21-weimar-germany
+independence_group: book_ch21-weimar-germany
+evidence:
+- evidence_id: evd-sommerfeld-villa-001
+  field: 基本信息/设计者
+  source_id: ch21-weimar-germany
+  source_span: L179
+  original_quote: 虽然格罗皮乌斯宣称要在建筑的体系下发展手工业，但直到1927年学校搬至德绍之前，他都无法组建成立一个建筑系。
+  claim_scope: basic_fact
+  accessed_date: null
+- evidence_id: evd-sommerfeld-villa-002
+  field: 创作过程/合作者
+  source_id: ch21-weimar-germany
+  source_span: L188
+  original_quote: 萨默菲尔德回收的柚木木材在很大程度上决定了这座别墅的原始面貌，约斯特·施密特（Joost Schmidt, 1893—1948）设计了雕花外梁及室内的门与墙，有着细密图案的彩色玻璃画则由约瑟夫·亚伯斯（Josef Albers, 1888—1976）设计，马塞尔·布劳耶设计的形式端庄的大厅家具令这座房屋有了一个雄浑大气的门厅，而非仅是一座肤浅的“时髦”居所。
+  claim_scope: basic_fact
+  accessed_date: null

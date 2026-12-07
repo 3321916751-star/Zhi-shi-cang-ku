@@ -1,0 +1,32 @@
+# 证据表 · peignot-type
+# 生成：scripts/build_evidence.py（evidence_id / source_id / source_span / original_quote 不要手改）
+# 手填：field =「<字段组>/<项目>」，claim_scope = 五级之一
+# 空 field 或空 claim_scope 视为未登记，check_evidence.py 报 E。
+schema_version: 1
+kind: evidence-table
+ku_id: works/peignot-type.md
+ku_type: work
+doc_id: ch22-france
+independence_group: book_ch22-france
+evidence:
+- evidence_id: evd-peignot-type-001
+  field: 基本信息/发布
+  source_id: ch22-france
+  source_span: L372
+  original_quote: 1933年或1934年左右，卡桑德拉开始为这家造字厂设计第三种字体，1937年发布时称为“佩尼奥”体（Peignot）。
+  claim_scope: basic_fact
+  accessed_date: null
+- evidence_id: evd-peignot-type-002
+  field: 创作过程/设计
+  source_id: ch22-france
+  source_span: L372
+  original_quote: 与早期的仿安色尔字体相似，字体的许多字母都有相同的大小写，它使设置为“佩尼奥”体的文字具有威严感，同时字母的粗细笔画和延伸出上下字体线的特别长的笔画所具有的优雅感又对其形成了补充。
+  claim_scope: basic_fact
+  accessed_date: null
+- evidence_id: evd-peignot-type-003
+  field: 评价与研究/定位
+  source_id: ch22-france
+  source_span: L372
+  original_quote: 1937年“佩尼奥”体被巴黎国际展选为官方字体，大张旗鼓地隆重推出，定义了一种与20世纪30年代相联系的特殊的法国字体的优雅。
+  claim_scope: basic_fact
+  accessed_date: null

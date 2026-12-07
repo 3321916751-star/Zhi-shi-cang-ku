@@ -1,0 +1,46 @@
+# 证据表 · iran-mehregan-magazine
+# 生成：scripts/build_evidence.py（evidence_id / source_id / source_span / original_quote 不要手改）
+# 手填：field =「<字段组>/<项目>」，claim_scope = 五级之一
+# 空 field 或空 claim_scope 视为未登记，check_evidence.py 报 E。
+schema_version: 1
+kind: evidence-table
+ku_id: publications/iran-mehregan-magazine.md
+ku_type: publication
+doc_id: ch32-middle-east
+independence_group: book_ch32-middle-east
+evidence:
+- evidence_id: evd-iran-mehregan-magazine-001
+  field: 创作过程/黑白
+  source_id: ch32-middle-east
+  source_span: L1037
+  original_quote: 20世纪30年代以前，不管是社论还是广告画图，一般都是黑白制图。
+  claim_scope: basic_fact
+  accessed_date: null
+- evidence_id: evd-iran-mehregan-magazine-002
+  field: 创作过程/照片
+  source_id: ch32-middle-east
+  source_span: L1037
+  original_quote: 照片开始在《迈赫尔甘》(Mehregan)等杂志中流行，《迈赫尔甘》的目标读者是十几岁的青少年读者。
+  claim_scope: basic_fact
+  accessed_date: null
+- evidence_id: evd-iran-mehregan-magazine-003
+  field: 创作过程/封面
+  source_id: ch32-middle-east
+  source_span: L1037
+  original_quote: 封面通常配有好莱坞明星或欧洲美女的图片，而现代女性的照片也在杂志的内页经常出现。
+  claim_scope: basic_fact
+  accessed_date: null
+- evidence_id: evd-iran-mehregan-magazine-004
+  field: 创作过程/条件
+  source_id: ch32-middle-east
+  source_span: L1037
+  original_quote: 《迈赫尔甘》和其他杂志里的此类图片在礼萨王国时期摘除妇女的面纱、开办了女性觉醒项目之前是不可能实现的，女性觉醒项目从1936年开始，1941年随着国王被流放而结束。
+  claim_scope: basic_fact
+  accessed_date: null
+- evidence_id: evd-iran-mehregan-magazine-005
+  field: 创作过程/广告
+  source_id: ch32-middle-east
+  source_span: L1037
+  original_quote: 广告中对女性的描述更加自由，1936年以后，在某些场合甚至会有一些大胆的描述。
+  claim_scope: basic_fact
+  accessed_date: null

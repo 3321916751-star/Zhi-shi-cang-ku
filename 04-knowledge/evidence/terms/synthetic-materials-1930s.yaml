@@ -1,0 +1,53 @@
+# 证据表 · synthetic-materials-1930s
+# 生成：scripts/build_evidence.py（evidence_id / source_id / source_span / original_quote 不要手改）
+# 手填：field =「<字段组>/<项目>」，claim_scope = 五级之一
+# 空 field 或空 claim_scope 视为未登记，check_evidence.py 报 E。
+schema_version: 1
+kind: evidence-table
+ku_id: terms/synthetic-materials-1930s.md
+ku_type: term
+doc_id: ch28-united-states
+independence_group: book_ch28-united-states
+evidence:
+- evidence_id: evd-synthetic-materials-1930s-001
+  field: 基本信息/性质
+  source_id: ch28-united-states
+  source_span: L14
+  original_quote: 杜邦实验室出品的这些新材料是20世纪二三十年代大量被用于新产品制造的合成材料的一部分。
+  claim_scope: basic_fact
+  accessed_date: null
+- evidence_id: evd-synthetic-materials-1930s-002
+  field: 创作过程/早期
+  source_id: ch28-united-states
+  source_span: L14
+  original_quote: 许多属于各种赛璐珞材料，它是一种于19世纪中期发明出来的热塑性塑料，还有一些出现较晚，如蒙乃尔合金，它是于1901年发明的一种不锈钢合金，最初以镍和铜合成；胶木，是于1909年左右发明的一种合成塑料；以及富美家塑料，这是1912年西屋公司两名研究者发明的合成材料。
+  claim_scope: basic_fact
+  accessed_date: null
+- evidence_id: evd-synthetic-materials-1930s-003
+  field: 创作过程/重要
+  source_id: ch28-united-states
+  source_span: L16
+  original_quote: 两次大战之间发明出来的最重要的两种材料分别是有机玻璃和玻璃纤维。
+  claim_scope: basic_fact
+  accessed_date: null
+- evidence_id: evd-synthetic-materials-1930s-004
+  field: 创作过程/重要
+  source_id: ch28-united-states
+  source_span: L16
+  original_quote: 有机玻璃是1933年发明的一种丙烯酸树脂塑料，玻璃纤维是1938年由欧文斯-康宁公司（Owens-Corning）的研究员罗素·斯拉伊特（Russell Slayter, 1896—1964）发明的一种用成束玻璃纤维制成的耐用材料。
+  claim_scope: basic_fact
+  accessed_date: null
+- evidence_id: evd-synthetic-materials-1930s-005
+  field: 创作过程/应用
+  source_id: ch28-united-states
+  source_span: L16
+  original_quote: 玻璃纤维最初用于绝缘，后来被用于家具、汽车，甚至冲浪板的制造。
+  claim_scope: basic_fact
+  accessed_date: null
+- evidence_id: evd-synthetic-materials-1930s-006
+  field: 创作过程/应用
+  source_id: ch28-united-states
+  source_span: L16
+  original_quote: 通常而言，制造商会很快将所有新材料用于制造各种产品，从梳子、浴室配件到钟表和收音机。
+  claim_scope: basic_fact
+  accessed_date: null

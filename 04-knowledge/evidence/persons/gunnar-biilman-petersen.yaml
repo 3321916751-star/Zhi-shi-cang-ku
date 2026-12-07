@@ -1,0 +1,46 @@
+# 证据表 · gunnar-biilman-petersen
+# 生成：scripts/build_evidence.py（evidence_id / source_id / source_span / original_quote 不要手改）
+# 手填：field =「<字段组>/<项目>」，claim_scope = 五级之一
+# 空 field 或空 claim_scope 视为未登记，check_evidence.py 报 E。
+schema_version: 1
+kind: evidence-table
+ku_id: persons/gunnar-biilman-petersen.md
+ku_type: person
+doc_id: ch26-scandinavia
+independence_group: book_ch26-scandinavia
+evidence:
+- evidence_id: evd-gunnar-biilman-petersen-001
+  field: 基本信息/身份
+  source_id: ch26-scandinavia
+  source_span: L359
+  original_quote: 冈纳尔·比尔曼·彼得森（Gunnar Biilman Petersen, 1897—1968）曾在因格哈特工作室工作过一段时间，故因格哈特的多面倾向性在其作品中也很明显。
+  claim_scope: basic_fact
+  accessed_date: null
+- evidence_id: evd-gunnar-biilman-petersen-002
+  field: 创作过程/作品
+  source_id: ch26-scandinavia
+  source_span: L359
+  original_quote: 彼得森曾设计图书、标识、广告和字母表。
+  claim_scope: basic_fact
+  accessed_date: null
+- evidence_id: evd-gunnar-biilman-petersen-003
+  field: 创作过程/字体
+  source_id: ch26-scandinavia
+  source_span: L359
+  original_quote: 他早期的字母表设计采用无衬线字母，后来他开始对拉丁文字感兴趣。
+  claim_scope: basic_fact
+  accessed_date: null
+- evidence_id: evd-gunnar-biilman-petersen-004
+  field: 创作过程/教学
+  source_id: ch26-scandinavia
+  source_span: L359
+  original_quote: 从1925年开始，彼得森开始在丹麦皇家美术学院教图形艺术，在那里他影响了许多学生，尤其是在排版方面。
+  claim_scope: basic_fact
+  accessed_date: null
+- evidence_id: evd-gunnar-biilman-petersen-005
+  field: 创作过程/教学
+  source_id: ch26-scandinavia
+  source_span: L359
+  original_quote: 1949年，他成为新成立的工业艺术学院的院长，但排版仍然是他的主要兴趣。
+  claim_scope: basic_fact
+  accessed_date: null

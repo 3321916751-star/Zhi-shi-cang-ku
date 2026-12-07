@@ -1,0 +1,32 @@
+# 证据表 · jan-kotera
+# 生成：scripts/build_evidence.py（evidence_id / source_id / source_span / original_quote 不要手改）
+# 手填：field =「<字段组>/<项目>」，claim_scope = 五级之一
+# 空 field 或空 claim_scope 视为未登记，check_evidence.py 报 E。
+schema_version: 1
+kind: evidence-table
+ku_id: persons/jan-kotera.md
+ku_type: person
+doc_id: ch25-central-eastern-europe
+independence_group: book_ch25-central-eastern-europe
+evidence:
+- evidence_id: evd-jan-kotera-001
+  field: 基本信息/身份
+  source_id: ch25-central-eastern-europe
+  source_span: L21
+  original_quote: 捷克最有力的维也纳精神传递者也许是建筑师扬·科特拉（Jan Kotēra, 1871—1923），他作为奥托·瓦格纳（Otto Wagner）的弟子，学会了拒绝用体现在维也纳环形大道上的历史主义（Historicism）风格进行创作。
+  claim_scope: basic_fact
+  accessed_date: null
+- evidence_id: evd-jan-kotera-002
+  field: 创作过程/教学
+  source_id: ch25-central-eastern-europe
+  source_span: L21
+  original_quote: 对分离主义方法的采用，对历史主义的摒弃，以及对程式化装饰的强调，帮助他们为捷克室内装饰领域开辟了一个新的方向。
+  claim_scope: basic_fact
+  accessed_date: null
+- evidence_id: evd-jan-kotera-003
+  field: 创作过程/功能优先
+  source_id: ch25-central-eastern-europe
+  source_span: L23
+  original_quote: 到1908年，科特拉作品中的功能性已优先于装饰性，这不仅体现在他设计的一些房屋上，还体现在他对布拉格市政电车和火车车厢的设计上。
+  claim_scope: basic_fact
+  accessed_date: null

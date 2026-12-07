@@ -1,0 +1,25 @@
+# 证据表 · tifinagh
+# 生成：scripts/build_evidence.py（evidence_id / source_id / source_span / original_quote 不要手改）
+# 手填：field =「<字段组>/<项目>」，claim_scope = 五级之一
+# 空 field 或空 claim_scope 视为未登记，check_evidence.py 报 E。
+schema_version: 1
+kind: evidence-table
+ku_id: terms/tifinagh.md
+ku_type: term
+doc_id: ch05-asia-africa-americas
+independence_group: book_ch05-asia-africa-americas
+evidence:
+- evidence_id: evd-tifinagh-001
+  field: 释义/来源
+  source_id: ch05-asia-africa-americas
+  source_span: L180
+  original_quote: 柏柏尔语被认为是提非纳文（Tifinagh）的起源。
+  claim_scope: source_claim
+  accessed_date: null
+- evidence_id: evd-tifinagh-002
+  field: 基本信息/年代
+  source_id: ch05-asia-africa-americas
+  source_span: L180
+  original_quote: 提非纳文被发现于公元前3世纪，现在以一种改良后的形式在北非的图瓦雷克（Taureg）被继续使用。
+  claim_scope: basic_fact
+  accessed_date: null

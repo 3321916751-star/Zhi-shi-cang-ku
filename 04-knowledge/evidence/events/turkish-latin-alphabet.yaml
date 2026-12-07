@@ -1,0 +1,53 @@
+# 证据表 · turkish-latin-alphabet
+# 生成：scripts/build_evidence.py（evidence_id / source_id / source_span / original_quote 不要手改）
+# 手填：field =「<字段组>/<项目>」，claim_scope = 五级之一
+# 空 field 或空 claim_scope 视为未登记，check_evidence.py 报 E。
+schema_version: 1
+kind: evidence-table
+ku_id: events/turkish-latin-alphabet.md
+ku_type: event
+doc_id: ch32-middle-east
+independence_group: book_ch32-middle-east
+evidence:
+- evidence_id: evd-turkish-latin-alphabet-001
+  field: 创作过程/替代
+  source_id: ch32-middle-east
+  source_span: L51
+  original_quote: 阿塔图尔克改革中最为显著的变化是土耳其语言，以罗马字母（拉丁字母）取代了阿拉伯字母，而阿拉伯语和阿拉伯正字法在前奥斯曼帝国一直被广泛使用。
+  claim_scope: basic_fact
+  accessed_date: null
+- evidence_id: evd-turkish-latin-alphabet-002
+  field: 创作过程/早期
+  source_id: ch32-middle-east
+  source_span: L51
+  original_quote: 此类改革早在1851年就被提出过。
+  claim_scope: basic_fact
+  accessed_date: null
+- evidence_id: evd-turkish-latin-alphabet-003
+  field: 创作过程/恩韦
+  source_id: ch32-middle-east
+  source_span: L51
+  original_quote: 在第一次世界大战期间，恩韦·帕夏（Enver Pasha, 1881—1922，奥斯曼帝国陆军总司令）曾推行过一个简化的阿拉伯字母表来提高士兵的阅读能力，这种字母表被用于官方的军事文书，只是战后没有持续。
+  claim_scope: basic_fact
+  accessed_date: null
+- evidence_id: evd-turkish-latin-alphabet-004
+  field: 创作过程/宣布
+  source_id: ch32-middle-east
+  source_span: L53
+  original_quote: 1928年，阿塔图尔克宣布 土耳其从此使用拉丁字母书写。
+  claim_scope: basic_fact
+  accessed_date: null
+- evidence_id: evd-turkish-latin-alphabet-005
+  field: 创作过程/割裂
+  source_id: ch32-middle-east
+  source_span: L53
+  original_quote: 对阿塔图尔克而言，这是最高效的现代化变革，同步实行了一套被新共和国所认同的土耳其语书写系统，同时逐步减少并最终割裂了与原奥斯曼帝国时期使用阿拉伯字母书写和印刷的文学的联系。
+  claim_scope: basic_fact
+  accessed_date: null
+- evidence_id: evd-turkish-latin-alphabet-006
+  field: 创作过程/扫盲
+  source_id: ch32-middle-east
+  source_span: L53
+  original_quote: 而且，阿塔图尔克宣称，相比阿拉伯字母，拉丁字母在发音及书写方面都更为简单，会使不识字的人们更容易阅读和书写（图32.01）。
+  claim_scope: basic_fact
+  accessed_date: null

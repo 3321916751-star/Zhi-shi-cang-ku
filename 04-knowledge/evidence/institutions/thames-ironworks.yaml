@@ -1,0 +1,32 @@
+# 证据表 · thames-ironworks
+# 生成：scripts/build_evidence.py（evidence_id / source_id / source_span / original_quote 不要手改）
+# 手填：field =「<字段组>/<项目>」，claim_scope = 五级之一
+# 空 field 或空 claim_scope 视为未登记，check_evidence.py 报 E。
+schema_version: 1
+kind: evidence-table
+ku_id: institutions/thames-ironworks.md
+ku_type: institution
+doc_id: ch09-exhibitions-britain
+independence_group: book_ch09-exhibitions-britain
+evidence:
+- evidence_id: evd-thames-ironworks-001
+  field: 基本信息/成立年
+  source_id: ch09-exhibitions-britain
+  source_span: L169
+  original_quote: 泰晤士钢铁与造船公司（Thames Ironworks and Ship Building Company）成立于1857年，曾是英国最大的造船厂之一，设计建造了很多商用船只以及皇家海军的新式战船。
+  claim_scope: basic_fact
+  accessed_date: null
+- evidence_id: evd-thames-ironworks-002
+  field: 创作过程/工种
+  source_id: ch09-exhibitions-britain
+  source_span: L169
+  original_quote: 军舰设计师完成设计后，由大批的木工、接合工、铁匠、画工和船帆索具装配工相互配合将船只制造出来。
+  claim_scope: basic_fact
+  accessed_date: null
+- evidence_id: evd-thames-ironworks-003
+  field: 创作过程/组织
+  source_id: ch09-exhibitions-britain
+  source_span: L169
+  original_quote: 船厂的组织类似于大型工厂，由相互独立的不同部门协同工作，如车间、铸造厂和设计办公室等等。
+  claim_scope: basic_fact
+  accessed_date: null

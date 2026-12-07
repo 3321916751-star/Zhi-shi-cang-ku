@@ -1,0 +1,53 @@
+# 证据表 · jaguar-ss1
+# 生成：scripts/build_evidence.py（evidence_id / source_id / source_span / original_quote 不要手改）
+# 手填：field =「<字段组>/<项目>」，claim_scope = 五级之一
+# 空 field 或空 claim_scope 视为未登记，check_evidence.py 报 E。
+schema_version: 1
+kind: evidence-table
+ku_id: works/jaguar-ss1.md
+ku_type: work
+doc_id: ch23-britain
+independence_group: book_ch23-britain
+evidence:
+- evidence_id: evd-jaguar-ss1-001
+  field: 基本信息/前身
+  source_id: ch23-britain
+  source_span: L210
+  original_quote: 捷豹起源于燕子边车公司（Swallow Sidecar Company），这是1922年由威廉·里昂斯（William Lyons, 1901—1985）和威廉·沃姆斯利（William Walmsley, 1892—1961）所创立的公司，是生产摩托车和双轮马车的。
+  claim_scope: basic_fact
+  accessed_date: null
+- evidence_id: evd-jaguar-ss1-002
+  field: 创作过程/早期
+  source_id: ch23-britain
+  source_span: L210
+  original_quote: 他们最初的设计都是铝制的双轮马车——齐柏林硬式飞艇（the Zeppelin）——有着鱼雷一样的流线型。
+  claim_scope: basic_fact
+  accessed_date: null
+- evidence_id: evd-jaguar-ss1-003
+  field: 基本信息/发布
+  source_id: ch23-britain
+  source_span: L210
+  original_quote: 九年后，这家公司发布第一辆跑车，即SS1，不过直到1936年才生产出来。
+  claim_scope: basic_fact
+  accessed_date: null
+- evidence_id: evd-jaguar-ss1-004
+  field: 创作过程/造型
+  source_id: ch23-britain
+  source_span: L210
+  original_quote: 这辆汽车有着瘦长的车身，开很低的挡风玻璃，以及圆形的背面。
+  claim_scope: basic_fact
+  accessed_date: null
+- evidence_id: evd-jaguar-ss1-005
+  field: 评价与研究/影响
+  source_id: ch23-britain
+  source_span: L210
+  original_quote: 四座SS1汽车的特征后来也出现20世纪30年代美国流线型汽车中，不过这款汽车依然保持着传统游览车的一些特征踪迹，尤其是在尺寸和配件上。
+  claim_scope: basic_fact
+  accessed_date: null
+- evidence_id: evd-jaguar-ss1-006
+  field: 创作过程/改名
+  source_id: ch23-britain
+  source_span: L210
+  original_quote: 1933年，公司将其名字更改为SS汽车有限公司，为了避免有与德国SS痕迹的任何相似，就再次改为捷豹汽车公司，不过该公司在20世纪30年代中期才首次使用了捷豹这个名字。
+  claim_scope: basic_fact
+  accessed_date: null

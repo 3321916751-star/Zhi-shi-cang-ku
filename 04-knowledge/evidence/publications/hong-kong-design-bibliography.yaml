@@ -1,0 +1,25 @@
+# 证据表 · hong-kong-design-bibliography
+# 生成：scripts/build_evidence.py（evidence_id / source_id / source_span / original_quote 不要手改）
+# 手填：field =「<字段组>/<项目>」，claim_scope = 五级之一
+# 空 field 或空 claim_scope 视为未登记，check_evidence.py 报 E。
+schema_version: 1
+kind: evidence-table
+ku_id: publications/hong-kong-design-bibliography.md
+ku_type: publication
+doc_id: ch34-asia-india-burma
+independence_group: book_ch34-asia-india-burma
+evidence:
+- evidence_id: evd-hong-kong-design-bibliography-001
+  field: 创作过程/图册
+  source_id: ch34-asia-india-burma
+  source_span: L308
+  original_quote: '展览图册《香港制造：香港出口设计的历史，1900—1960》（Made in Hong Kong: A History of Export Design in Hong Kong, 1900—1960）提供了有关于香港设计与生产的优质资源'
+  claim_scope: basic_fact
+  accessed_date: null
+- evidence_id: evd-hong-kong-design-bibliography-002
+  field: 创作过程/包装
+  source_id: ch34-asia-india-burma
+  source_span: L310
+  original_quote: 'Packaging）在药品包装设计方面提供了有用的资料；舍曼·科克伦（Sherman Cochran）的专著《中医：中国及东南亚的消费文化》（Chinese Medicine Men: Consumer Culture in China and Southeast Asia）在介绍胡文虎及其他区域性企业家的内容上最为翔实。'
+  claim_scope: basic_fact
+  accessed_date: null

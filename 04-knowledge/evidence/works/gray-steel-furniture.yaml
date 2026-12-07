@@ -1,0 +1,39 @@
+# 证据表 · gray-steel-furniture
+# 生成：scripts/build_evidence.py（evidence_id / source_id / source_span / original_quote 不要手改）
+# 手填：field =「<字段组>/<项目>」，claim_scope = 五级之一
+# 空 field 或空 claim_scope 视为未登记，check_evidence.py 报 E。
+schema_version: 1
+kind: evidence-table
+ku_id: works/gray-steel-furniture.md
+ku_type: work
+doc_id: ch22-france
+independence_group: book_ch22-france
+evidence:
+- evidence_id: evd-gray-steel-furniture-001
+  field: 创作过程/材料
+  source_id: ch22-france
+  source_span: L138
+  original_quote: 勒·柯布西耶对功能的关注，与荷兰和德国包豪斯为魏森霍夫展设计的新钢管家具一起， 对法国的一些设计师产生了影响，如艾琳·格雷，她在1926年前后停止创作漆艺家具，开始大量用钢管、玻璃等现代材料制作家具原型。
+  claim_scope: basic_fact
+  accessed_date: null
+- evidence_id: evd-gray-steel-furniture-002
+  field: 创作过程/特征
+  source_id: ch22-france
+  source_span: L138
+  original_quote: 无论这些家具是固定的还是可以移动的，灵活和可折叠都成为主要特征。
+  claim_scope: basic_fact
+  accessed_date: null
+- evidence_id: evd-gray-steel-furniture-003
+  field: 创作过程/作品
+  source_id: ch22-france
+  source_span: L140
+  original_quote: 可移动的家具中包括一张钢管制成的圆形玻璃床头桌，它可以升降到你想要的高度；一张带有折叠可收纳的方形软木桌面的茶几；以及一张也带着软木桌面和镀铬的钢质桌腿的餐桌，桌子的最下端有两个覆盖皮革的支撑物用来支撑餐盘。
+  claim_scope: basic_fact
+  accessed_date: null
+- evidence_id: evd-gray-steel-furniture-004
+  field: 评价与研究/定位
+  source_id: ch22-france
+  source_span: L140
+  original_quote: 格雷是最早设计钢管家具的设计师之一，也是少数探索灵活家具而非固定的雕塑般造型的设计师之一。
+  claim_scope: basic_fact
+  accessed_date: null

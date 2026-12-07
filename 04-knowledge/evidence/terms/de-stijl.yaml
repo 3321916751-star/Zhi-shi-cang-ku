@@ -1,0 +1,39 @@
+# 证据表 · de-stijl
+# 生成：scripts/build_evidence.py（evidence_id / source_id / source_span / original_quote 不要手改）
+# 手填：field =「<字段组>/<项目>」，claim_scope = 五级之一
+# 空 field 或空 claim_scope 视为未登记，check_evidence.py 报 E。
+schema_version: 1
+kind: evidence-table
+ku_id: terms/de-stijl.md
+ku_type: term
+doc_id: ch24-western-southern-europe
+independence_group: book_ch24-western-southern-europe
+evidence:
+- evidence_id: evd-de-stijl-001
+  field: 基本信息/创立
+  source_id: ch24-western-southern-europe
+  source_span: L89
+  original_quote: 风格派（De Stijl）是由荷兰人特奥·凡·杜斯伯格（Theo van Doesburg, 1888—1931）于1917年创立的先锋运动。
+  claim_scope: basic_fact
+  accessed_date: null
+- evidence_id: evd-de-stijl-002
+  field: 创作过程/宣言
+  source_id: ch24-western-southern-europe
+  source_span: L89
+  original_quote: 1918年签署第一个风格派宣言的画家、雕刻家、建筑家和诗人是被他们的共同信仰吸引到一起的，他们相信一种全球通用的形式语言可以克服战争所带来的破坏，这预示着一种新的精神意识的到来。
+  claim_scope: basic_fact
+  accessed_date: null
+- evidence_id: evd-de-stijl-003
+  field: 创作过程/成员
+  source_id: ch24-western-southern-europe
+  source_span: L89
+  original_quote: 正如杂志《曲折》表达了阿姆斯特丹学派的价值观，凡·杜斯伯格创办的期刊《风格》(De Stijl)也传达了他的理念。
+  claim_scope: basic_fact
+  accessed_date: null
+- evidence_id: evd-de-stijl-004
+  field: 评价与研究/定位
+  source_id: ch24-western-southern-europe
+  source_span: L89
+  original_quote: 事实上，风格派运动的理念对家具设计、室内设计、印刷品和建筑设计都产生了极大的影响。
+  claim_scope: basic_fact
+  accessed_date: null

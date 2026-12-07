@@ -1,0 +1,18 @@
+# 证据表 · jackson-discipline-without-name
+# 生成：scripts/build_evidence.py（evidence_id / source_id / source_span / original_quote 不要手改）
+# 手填：field =「<字段组>/<项目>」，claim_scope = 五级之一
+# 空 field 或空 claim_scope 视为未登记，check_evidence.py 报 E。
+schema_version: 1
+kind: evidence-table
+ku_id: publications/jackson-discipline-without-name.md
+ku_type: publication
+doc_id: ch31-commonwealth
+independence_group: book_ch31-commonwealth
+evidence:
+- evidence_id: evd-jackson-discipline-without-name-001
+  field: 创作过程/主题
+  source_id: ch31-commonwealth
+  source_span: L1227
+  original_quote: 'Jackson, Simon. The Discipline Without a Name: A History of Industrial Design in Australia. PhD dissertation, Monash University, 1998.'
+  claim_scope: basic_fact
+  accessed_date: null
