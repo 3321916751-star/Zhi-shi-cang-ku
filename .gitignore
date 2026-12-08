@@ -7,6 +7,10 @@
 .tmp_ch21.txt
 .tmp-*/
 
+# CDP 截图临时缓存与日志（浏览器 profile/调试日志，不上传）
+.cdp-*/
+*.log
+
 # Python 字节码缓存
 __pycache__/
 *.py[cod]
